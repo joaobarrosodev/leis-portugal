@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -143,7 +145,7 @@ A GALP não considera adequado atribuir ao GGS a responsabilidade pela verifica�
 
 No mercado de resolução de restrições após o Programa Diário Viável Definitivo (PDVD), a REN propôs a clarificação de que, caso o GGS solicite uma antecipação ou prolongamento de funcionamento de uma central termoelétrica, o termo fixo a aplicar ao primeiro arranque solicitado neste mercado de restrições deve corresponder ao segundo termo fixo da oferta, porque dá a possibilidade ao AM de atualizar a oferta, após a solicitação de antecipação ou prolongamento. A REN propôs ainda uma clarificação da valorização aplicável às antecipações e prolongamentos da programação das centrais termoelétricas.
 
-Também sobre a resolução de restrições após o PDVD, a EDP alerta que pode não ser possível ao AM habilitado a participar nos serviços de balanço e outros serviços de sistema (BSP) programar as energias correspondentes ao arranque da central termoelétrica, tendo em consideração o limite horário de receção de ofertas (Gate Closure Time) do Mercado Intradiário Contínuo e/ou pela falta de liquidez do mercado. Acrescenta que, em caso de prolongamento posterior do funcionamento da Unidade Física, as energias teriam tratamentos distintos no que respeita à venda de energia para a rampa de saída e energia de prolongamento. Solicita ainda a clarificação de que, sempre que os grupos termoelétricos passem por períodos com energia em zero, num ou mais períodos de mercado, deve ser pago um novo custo de arranque.
+Também sobre a resolução de restrições após o PDVD, a EDP alerta que pode não ser possível ao AM habilitado a participar nos serviços de balanço e outros serviços de sistema (BSP) programar as energias correspondentes ao arranque da central termoelétrica, tendo em consideração o limite horário de receção de ofertas ([nome]) do Mercado Intradiário Contínuo e/ou pela falta de liquidez do mercado. Acrescenta que, em caso de prolongamento posterior do funcionamento da Unidade Física, as energias teriam tratamentos distintos no que respeita à venda de energia para a rampa de saída e energia de prolongamento. Solicita ainda a clarificação de que, sempre que os grupos termoelétricos passem por períodos com energia em zero, num ou mais períodos de mercado, deve ser pago um novo custo de arranque.
 
 A ERSE reconhece a pertinência da referência ao risco de preço em que o BSP pode incorrer, ao ter de programar o arranque da sua Unidade Física no mercado intradiário contínuo com um pré-aviso curto. Visando mitigar esse efeito, a ERSE irá promover, em conjunto com o GGS, uma solução mais estrutural para reduzir o risco de preço das rampas de subida e de descida associado aos arranques de grupos de centrais termoelétricas por restrição. Foi ainda alargado de três para quatro horas o período de pré-aviso mínimo para que o BSP seja responsável pela programação do arranque.
 

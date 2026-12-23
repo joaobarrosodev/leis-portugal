@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 180/2001 (2.ª série)
 
-Portaria n.º 180/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército nomear, nos termos dos n.os 2 do artigo 258.º e do artigo 233.º, ambos do Código de Justiça Militar, defensor oficioso do 2.º Tribunal Militar Territorial do Porto o TCOR SAM NIM 09622873, José Luís Neves de Almeida.
+Portaria n.º 180/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército nomear, nos termos dos n.os 2 do artigo 258.º e do artigo 233.º, ambos do Código de Justiça Militar, defensor oficioso do 2.º Tribunal Militar Territorial do Porto o TCOR SAM NIM [número], [nome].
 
 Inícia o biénio em 13 de Fevereiro de 2001, com termo a 12 de Fevereiro de 2003.
 

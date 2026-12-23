@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -317,19 +319,19 @@ Pelo Empregador Público:
 
 Pela Junta de Freguesia de Pias:
 
-José Augusto Martins Moreira, na qualidade de Presidente da Junta de Freguesia.
+[nome], na qualidade de Presidente da Junta de Freguesia.
 
-Maria Rosalina Angélica Caeiro, na qualidade de Secretário da Junta de Freguesia.
+[nome], na qualidade de Secretário da Junta de Freguesia.
 
-António Fernando Limpo Moita, na qualidade de Tesoureiro da Junta de Freguesia.
+[nome], na qualidade de Tesoureiro da Junta de Freguesia.
 
 Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Vasco de Brito Soares Santana, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
-Henrique Jesus Robalo Vilallonga, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º
 
 e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -186,7 +188,7 @@ No n.º 9 - Composição do júri, onde se lê:
 
 [...]
 
-2.º Vogal Suplente: Catarina Isabel Curtinhas Batista, técnica superior.»
+2.º Vogal Suplente: [nome], técnica superior.»
 
 deve ler-se:
 
@@ -194,91 +196,91 @@ deve ler-se:
 
 [...]
 
-2.º vogal suplente: Catarina Isabel Cortinhas Batista, técnica superior.»
+2.º vogal suplente: [nome], técnica superior.»
 
 No n.º 9 - Composição do júri, onde se lê:
 
 «Referência n.º 16/PCC/2010:
 
-Presidente: Maria Manuela Tomás Ribeiro, Chefe da Divisão de Esgotos;»
+Presidente: [nome], Chefe da Divisão de Esgotos;»
 
 deve ler-se:
 
 «Referência n.º 16/PCC/2010:
 
-Presidente - Maria Amélia Tomás Ribeiro, chefe da Divisão de Esgotos.»
+Presidente - [nome], chefe da Divisão de Esgotos.»
 
 No n.º 9 - Composição do júri, onde se lê:
 
 «Referência n.º 17/PCC/2010:
 
-Presidente: Jorge Manuel Cardoso Raposo, Chefe da Divisão de Património Histórico-natural;»
+Presidente: [nome], Chefe da Divisão de Património Histórico-natural;»
 
 deve ler-se:
 
 «Referência n.º 17/PCC/2010:
 
-Presidente - Jorge Manuel Cordeiro Raposo, chefe da Divisão de Património Histórico-Natural.»
+Presidente - [nome], chefe da Divisão de Património Histórico-Natural.»
 
 No n.º 9 - Composição do júri, onde se lê:
 
 «Referência n.º 18/PCC/2010:
 
-Presidente: Jorge Manuel Cardoso Raposo, Chefe da Divisão de Património Histórico-natural;»
+Presidente: [nome], Chefe da Divisão de Património Histórico-natural;»
 
 deve ler-se:
 
 «Referência n.º 18/PCC/2010:
 
-Presidente - Jorge Manuel Cordeiro Raposo, chefe da Divisão de Património Histórico-Natural.»
+Presidente - [nome], chefe da Divisão de Património Histórico-Natural.»
 
 No n.º 9 - Composição do júri, onde se lê:
 
 «Referência n.º 21/PCC/2010:
 
-Presidente: Miguel Abreu Nunes Almeida, Chefe do Gabinete do Partido Médico-veterinário;»
+Presidente: [nome], Chefe do Gabinete do Partido Médico-veterinário;»
 
 deve ler-se:
 
 «Referência n.º 21/PCC/2010:
 
-Presidente - Miguel Abreu Nunes Almeida, médico veterinário do Gabinete do Partido Médico-Veterinário.»
+Presidente - [nome], médico veterinário do Gabinete do Partido Médico-Veterinário.»
 
 No n.º 9 - Composição do júri, onde se lê:
 
 «Referência n.º 23/PCC/2010:
 
-Presidente: Jorge Manuel Cardoso Raposo, Chefe da Divisão de Património Histórico-natural;»
+Presidente: [nome], Chefe da Divisão de Património Histórico-natural;»
 
 deve ler-se:
 
 «Referência n.º 23/PCC/2010:
 
-Presidente - Jorge Manuel Cordeiro Raposo, chefe da Divisão de Património Histórico-Natural.»
+Presidente - [nome], chefe da Divisão de Património Histórico-Natural.»
 
 No n.º 9 - Composição do júri, onde se lê:
 
 «Referência n.º 24/PCC/2010:
 
-Presidente: Jorge Manuel Cardoso Raposo, Chefe da Divisão de Património Histórico-natural;»
+Presidente: [nome], Chefe da Divisão de Património Histórico-natural;»
 
 deve ler-se:
 
 «Referência n.º 24/PCC/2010:
 
-Presidente - Jorge Manuel Cordeiro Raposo, chefe da Divisão de Património Histórico-Natural.»
+Presidente - [nome], chefe da Divisão de Património Histórico-Natural.»
 
 No n.º 9 - Composição do júri, onde se lê:
 
 «Referência n.º 25/PCC/2010:
 
-Presidente: Miguel Abreu Nunes Almeida, Chefe do Gabinete do Partido Médico-veterinário;»
+Presidente: [nome], Chefe do Gabinete do Partido Médico-veterinário;»
 
 deve ler-se:
 
 «Referência n.º 25/PCC/2010:
 
-Presidente - Miguel Abreu Nunes Almeida, médico veterinário do Gabinete do Partido Médico-Veterinário.»
+Presidente - [nome], médico veterinário do Gabinete do Partido Médico-Veterinário.»
 
 Atendendo à importância das rectificações a efectuar em dois procedimentos concursais, o prazo da apresentação das candidaturas, estabelecido no aviso de abertura em causa, recomeça a sua contagem a partir da data da publicação da presente rectificação para o procedimento concursal referência n.º 04/PCC/2010 e procedimento concursal referência n.º 17/PCC/2010.
 

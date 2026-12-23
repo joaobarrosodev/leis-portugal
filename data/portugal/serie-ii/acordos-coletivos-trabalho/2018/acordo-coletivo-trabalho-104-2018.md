@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Dr. Basílio Adolfo Mendonça Horta da Franca, na qualidade de Presidente da Câ
 
 Pelo Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins,
 
-Sr. José Joaquim de Miranda Correia, na qualidade de Presidente, Membro da Direcção Nacional e Mandatário por efeito do disposto do Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22 de Janeiro de 2014.
+Sr. [nome], na qualidade de Presidente, Membro da Direcção Nacional e Mandatário por efeito do disposto do Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22 de Janeiro de 2014.
 
-Sr. João Carlos Quintino Samina Coelho, na qualidade de Vice-Tesoureiro, Membro da Direcção Nacional e Mandatário, por efeito do disposto do Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22 de Janeiro de 2014.
+Sr. [nome], na qualidade de Vice-Tesoureiro, Membro da Direcção Nacional e Mandatário, por efeito do disposto do Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22 de Janeiro de 2014.
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -706,9 +708,9 @@ Pela Associação Sindical:
 
 Pelo Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-José Joaquim de Miranda Correia, na qualidade de Presidente, Membro da Direcção Nacional e Mandatário por efeito do disposto do Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22 de Janeiro de 2014.
+[nome], na qualidade de Presidente, Membro da Direcção Nacional e Mandatário por efeito do disposto do Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22 de Janeiro de 2014.
 
-João Carlos Quintino Samina Coelho, na qualidade de Vice-Tesoureiro, Membro da Direcção Nacional e Mandatário, por efeito do disposto do Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22 de Janeiro de 2014.
+[nome], na qualidade de Vice-Tesoureiro, Membro da Direcção Nacional e Mandatário, por efeito do disposto do Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22 de Janeiro de 2014.
 
 Depositado em 23 de maio de 2018, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 85/2018, a fls. 85 do Livro n.º 2.
 

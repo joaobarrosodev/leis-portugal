@@ -4,7 +4,7 @@ id: pt:dre:993053603:por
 title: Deliberação n.º 1592/2025
 short_title: null
 summary: Delegação de competências no diretor executivo do Centro de Educação e Desenvolvimento de Santa Catarina, mestre
-  Francisco Eduardo Durão Carreiro.
+  [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Deliberação n.º 1592/2025
 
-Torna-se público que, em reunião ordinária, realizada no dia 30 de outubro de 2025, em que estiveram presentes todos os seus membros, o Conselho Diretivo, da Casa Pia de Lisboa, I. P. (CPL, IP), nos termos e ao abrigo das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, do n.º 6 do art. 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e do art. 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, ambos, na sua versão atualizada, delibera delegar no Mestre Francisco Eduardo Durão Carreiro, designado em regime de substituição, no cargo de Diretor Executivo do Centro de Educação e Desenvolvimento de Santa Catarina, cargo de direção intermédia de 1.º grau, pela [Deliberação n.º 1336/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/1336-2025-941565477), publicada na 2.ª série do Diário da República, n.º 204, de 22 de outubro, a competência para praticar os seguintes atos:
+Torna-se público que, em reunião ordinária, realizada no dia 30 de outubro de 2025, em que estiveram presentes todos os seus membros, o Conselho Diretivo, da Casa Pia de Lisboa, I. P. (CPL, IP), nos termos e ao abrigo das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, do n.º 6 do art. 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e do art. 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, ambos, na sua versão atualizada, delibera delegar no Mestre [nome], designado em regime de substituição, no cargo de Diretor Executivo do Centro de Educação e Desenvolvimento de Santa Catarina, cargo de direção intermédia de 1.º grau, pela [Deliberação n.º 1336/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/1336-2025-941565477), publicada na 2.ª série do Diário da República, n.º 204, de 22 de outubro, a competência para praticar os seguintes atos:
 
 1 - Em matéria de gestão de Recursos Humanos, e desde que observados os condicionalismos legais, os regulamentos aplicáveis e as orientações do Conselho Diretivo sobre a matéria:
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,7 +160,7 @@ b) Documento com o número de identificação fiscal;
 
 c) Boletim de vacinas com a vacina antitetânica atualizada;
 
-d) Ficha ENES, no caso de serem alunos colocados no ISCSP ao abrigo de concurso nacional ou especial de ingresso no ensino superior.
+d) [nome], no caso de serem alunos colocados no ISCSP ao abrigo de concurso nacional ou especial de ingresso no ensino superior.
 
 2) O aluno já inscrito no ISCSP no ano anterior, no ato de inscrição deve apresentar os documentos referidos no n.º 1 que tenham, entretanto, sido alterados ou renovados.
 
@@ -346,7 +348,7 @@ b) Ver avaliados os seus conhecimentos sobre as matérias lecionadas e sumariada
 
 c) Utilizar, respeitando os respetivos regulamentos de utilização, a Biblioteca, as salas de informática, as salas de estudo e outras estruturas de apoio ao ensino existentes.
 
-4) No ato de matrícula e de inscrição nas unidades curriculares do 2.º e 3.º ano do ciclo de estudos o aluno deve apresentar os documentos referidos no n.º 1 do artigo 7.º, com exceção da Ficha ENES.
+4) No ato de matrícula e de inscrição nas unidades curriculares do 2.º e 3.º ano do ciclo de estudos o aluno deve apresentar os documentos referidos no n.º 1 do artigo 7.º, com exceção da [nome].
 
 5) O aluno já inscrito no ISCSP no ano anterior, no ato de inscrição deve entregar os documentos referidos no n.º 1 do artigo 7 que tenham, entretanto, sido alterados ou renovados.
 
@@ -458,6 +460,6 @@ O presente Regulamento entra em vigor a 1 de setembro de 2019.
 
 Aprovado pelo Presidente do ISCSP em 30 de julho de 2019.
 
-30 de julho de 2019. - O Presidente, Prof. Cat. Manuel Meirinho.
+30 de julho de 2019. - O Presidente, Prof. Cat. [nome].
 
 312543274

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Parcela de terreno identificada na planta parcelar, que se anexa, com o n.º 7, 
 
 Parcela de terreno identificada na planta parcelar, que se anexa, com o n.º 8, com a área de 280 m2, pertencente a [nome], residente na [morada];
 
-Parcela de terreno com o n.º 10, com a área de 600 m2, a destacar do prédio rústico sito na freguesia de Buarcos, inscrito na respectiva matriz da referida freguesia de Buarcos sob o artigo 1689 e descrito na 1.ª Conservatória do Registo Predial da Figueira da Foz sob a ficha n.º 1011 da mesma freguesia, pertencente a [nome], residente na [morada], e a [nome], residente em Chãs, Carapinheira, Montemor-o-Velho;
+Parcela de terreno com o n.º 10, com a área de 600 m2, a destacar do prédio rústico sito na freguesia de Buarcos, inscrito na respectiva matriz da referida freguesia de Buarcos sob o artigo 1689 e descrito na 1.ª Conservatória do Registo Predial da Figueira da Foz sob a ficha n.º 1011 da mesma freguesia, pertencente a [nome], residente na [morada], e a [nome], residente em [morada], Montemor-o-Velho;
 
 Parcela de terreno com o n.º 11, com a área de 880 m2, a destacar do prédio rústico sito no Monte Alto, na freguesia de Buarcos, inscrito na respectiva matriz da referida freguesia de Buarcos sob o artigo 1783, descrito na 1.ª Conservatória do Registo Predial sob o n.º 57 175, a fl. 157 v.º do livro B-147, e do prédio urbano sito na freguesia de Buarcos, inscrito na respectiva matriz sob o artigo 3107, omisso na 1.ª Conservatória do Registo Predial da Figueira da Foz, pertencentes a [nome], residente na [morada];
 
-Parcela de terreno com o n.º 12, com a área de 820 m2, a destacar do prédio urbano sito na freguesia de Buarcos, omisso na respectiva matriz e descrito na 1.ª Conservatória do Registo Predial da Figueira da Foz sob a ficha n.º 3292 da referida freguesia, pertencente a [nome], residente na 1.ª Travessa de São Lourenço, 4, Figueira da Foz. Sobre este prédio incide uma hipoteca a favor do Banco Santander;
+Parcela de terreno com o n.º 12, com a área de 820 m2, a destacar do prédio urbano sito na freguesia de Buarcos, omisso na respectiva matriz e descrito na 1.ª Conservatória do Registo Predial da Figueira da Foz sob a ficha n.º 3292 da referida freguesia, pertencente a [nome], residente na [morada].ª Travessa [morada], Figueira da Foz. Sobre este prédio incide uma hipoteca a favor do Banco Santander;
 
 Parcela de terreno com o n.º 13, com a área de 1860 m2, a destacar do prédio rústico sito na Privada, freguesia de Buarcos, inscrito na respectiva matriz da referida freguesia de Buarcos sob o artigo 1784 e descrito na 1.ª Conservatória do Registo Predial da Figueira da Foz sob o n.º 51 078, a fl. 131 v.º do livro B-131, pertencente a [nome], residente na [morada];
 
@@ -112,7 +114,7 @@ Parcela de terreno com o n.º 14, com a área de 1380 m2, a destacar do prédio 
 
 Parcela de terreno com o n.º 15, com a área de 960 m2, a destacar do prédio rústico sito na Privada, freguesia de Buarcos, inscrito na respectiva matriz da referida freguesia de Buarcos sob o artigo 5438, descrito na 1.ª Conservatória do Registo Predial da Figueira da Foz sob a ficha n.º 2860 da mesma freguesia, pertencente a [nome], residente na [morada];
 
-Parcela de terreno identificada na planta parcelar, que se anexa com o n.º 16, com a área de 880 m2, a destacar do prédio rústico sito na freguesia de Buarcos, pertencente aos herdeiros de [nome], residentes em Buarcos, na Figueira da Foz;
+Parcela de terreno identificada na planta parcelar, que se anexa com o n.º 16, com a área de 880 m2, a destacar do prédio rústico sito na freguesia de Buarcos, pertencente aos herdeiros de [nome], residentes em [morada], na Figueira da Foz;
 
 Parcela de terreno com o n.º 17, com a área de 2507 m2, a destacar do prédio rústico sito na Privada, freguesia de Buarcos, inscrito na respectiva matriz da referida freguesia de Buarcos sob o artigo 1773, omisso na 1.ª Conservatória do Registo Predial da Figueira da Foz, pertencente a [nome], residente na [morada];
 

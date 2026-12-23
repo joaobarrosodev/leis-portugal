@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 976/2000 - AP. - Por deliberação do conselho de administração de 24 de Maio de 2000 deste Hospital:
 
-Maria Jorge dos Santos - nomeada, precedendo concurso interno de ingresso, assistente hospitalar de anestesiologia, para lugar do quadro deste Hospital, em regime de dedicação exclusiva de 42 horas semanais. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso interno de ingresso, assistente hospitalar de anestesiologia, para lugar do quadro deste Hospital, em regime de dedicação exclusiva de 42 horas semanais. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 26 de Maio de 2000. - O Administrador-Delegado, Fernando Neto.

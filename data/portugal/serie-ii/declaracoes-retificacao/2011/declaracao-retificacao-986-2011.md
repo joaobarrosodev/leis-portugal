@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 986/2011
 
-Por ter saído com inexactidão o edital n.º 669/2009, publicado no Diário da República, 2.ª série, n.º 132, de 10 de Julho de 2009, rectifica-se que onde se lê «Doutor Eurice Cirne Lima Basto, Professor Coordenador do Instituto Superior de Contabilidade e Administração do Instituto Politécnico do Porto» deve ler-se «Doutor Eurico Cirne Lima Basto, professor-coordenador do Instituto Superior de Contabilidade e Administração do Instituto Politécnico do Porto».
+Por ter saído com inexactidão o edital n.º 669/2009, publicado no Diário da República, 2.ª série, n.º 132, de 10 de Julho de 2009, rectifica-se que onde se lê «Doutor [nome], Professor Coordenador do Instituto Superior de Contabilidade e Administração do Instituto Politécnico do Porto» deve ler-se «Doutor [nome], professor-coordenador do Instituto Superior de Contabilidade e Administração do Instituto Politécnico do Porto».
 
 2 de Junho de 2011. - O Presidente, Rui Jorge da Silva Antunes.
 

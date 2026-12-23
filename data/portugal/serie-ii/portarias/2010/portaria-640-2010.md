@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de Oficiais NAV
 
 ALF GRAD TEN, o:
 
-TENTODCI 131718 A, Tânia Maria Lourenço Ribeiro - AFA
+TENTODCI [número] A, [nome] - AFA
 
 ALF, o:
 
-ASPOFG NAV 132146 D, Márcio Mendes Martins - AFA
+ASPOFG NAV [número] D, [nome] - AFA
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT09.
 

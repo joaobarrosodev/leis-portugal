@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,15 +101,15 @@ No quadro apresentado, onde se lê:
 
 | Nome | Carreira/categoria | PR | NR | Data de efeitos |
 | --- | --- | --- | --- | --- |
-| Inácia Maria Oliveira Brites Vieira | Assistente Operacional | 1 | 5 | 01/09/2023 |
-| Catarina Almeida Teixeira | Técnico Superior | 2 | 16 | 01/07/2022 |
+| [nome] | Assistente Operacional | 1 | 5 | 01/09/2023 |
+| [nome] | Técnico Superior | 2 | 16 | 01/07/2022 |
 
 deve ler-se:
 
 | Nome | Carreira/categoria | PR | NR | Data de efeitos |
 | --- | --- | --- | --- | --- |
-| Inácia Maria Oliveira Brites Vieira | Assistente Operacional | 3 | 7 | 01/09/2023 |
-| Catarina Almeida Teixeira | Técnico Superior | 3 | 19 | 01/07/2022 |
+| [nome] | Assistente Operacional | 3 | 7 | 01/09/2023 |
+| [nome] | Técnico Superior | 3 | 19 | 01/07/2022 |
 
 26 de fevereiro de 2025. - A Diretora de Serviços de Recursos Humanos, Maria José Cruz e Silva.
 

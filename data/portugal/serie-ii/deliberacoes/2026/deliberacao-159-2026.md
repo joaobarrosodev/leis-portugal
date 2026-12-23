@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1049253860:por
 title: Deliberação n.º 159/2026
 short_title: null
-summary: Delibera expressar louvor ao técnico José Vítor Rebelo do Nascimento.
+summary: Delibera expressar louvor ao técnico [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 159/2026
 
-Considerando ter cessado funções no Instituto da Mobilidade e dos Transportes, I. P., por aposentação em 21 de dezembro de 2025, o Conselho Diretivo do IMT, I. P., em reunião de 28 de janeiro de 2026, deliberou expressar público louvor ao técnico superior, José Vítor Rebelo do Nascimento, pela dedicação e compromisso pessoal com o serviço, no respeito pelos valores e princípios éticos do serviço público com que desempenhou as suas funções, na sua longa carreira de mais de 36 anos ao serviço da Administração Pública.
+Considerando ter cessado funções no Instituto da Mobilidade e dos Transportes, I. P., por aposentação em 21 de dezembro de 2025, o Conselho Diretivo do IMT, I. P., em reunião de 28 de janeiro de 2026, deliberou expressar público louvor ao técnico superior, [nome], pela dedicação e compromisso pessoal com o serviço, no respeito pelos valores e princípios éticos do serviço público com que desempenhou as suas funções, na sua longa carreira de mais de 36 anos ao serviço da Administração Pública.
 
 Tendo iniciado as suas funções na ex-Direção-Geral de Transportes Terrestres em 1989, assumiu funções dirigentes naquele organismo logo em 1994.
 

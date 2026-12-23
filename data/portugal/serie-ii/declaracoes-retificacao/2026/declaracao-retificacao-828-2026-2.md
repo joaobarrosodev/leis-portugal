@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 # Declaração de Retificação n.º 828/2026/2
 
-Por ter saído com inexatidão o [Aviso (extrato) n.º 22506/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/22506-2026-1169857322), publicado no Diário da República, 2.ª série, n.º 177, de 11 de setembro de 2026, referente à prorrogação da nomeação, em regime de substituição, para os cargos de direção intermédia de 2.º e 3.º graus, publica-se a presente retificação. Assim, no referido aviso, onde se lê «Maria Margarida Romão Martins» deve ler-se «Margarida Isabel Romão Martins».
+Por ter saído com inexatidão o [Aviso (extrato) n.º 22506/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/22506-2026-1169857322), publicado no Diário da República, 2.ª série, n.º 177, de 11 de setembro de 2026, referente à prorrogação da nomeação, em regime de substituição, para os cargos de direção intermédia de 2.º e 3.º graus, publica-se a presente retificação. Assim, no referido aviso, onde se lê «[nome]» deve ler-se «[nome]».
 
 11 de setembro de 2026. - O Presidente da Câmara Municipal, Dr. José Tadeu Sebastião Figueira de Freitas.
 

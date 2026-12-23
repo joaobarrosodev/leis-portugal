@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,21 +86,21 @@ validation:
 
 Deliberação n.º 743/2001 - AP. - Por despacho do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde de 14 de Dezembro de 2000 foram autorizados os contratos a termo certo, pelo período de seis meses, renováveis, celebrados com os seguintes enfermeiros:
 
-Sandra Cristina Gomes Marques Santos - com efeitos desde 11 de Fevereiro de 2001.
+[nome] - com efeitos desde 11 de Fevereiro de 2001.
 
-Vânia Maria Oliveira Coimbra - com efeitos desde 17 de Janeiro de 2001.
+[nome] - com efeitos desde 17 de Janeiro de 2001.
 
-Lucinda Maria Carvalho Pimenta - com efeitos desde 17 de Janeiro de 2001.
+[nome] - com efeitos desde 17 de Janeiro de 2001.
 
-Liliana Alves Vieira - com efeitos desde 17 de Janeiro de 2001.
+[nome] - com efeitos desde 17 de Janeiro de 2001.
 
-Susana Isabel Almeida Sá - com efeitos desde 16 de Fevereiro de 2001.
+[nome] - com efeitos desde 16 de Fevereiro de 2001.
 
-Sílvia Daniela Teixeira Palavra - com efeitos desde 1 de Novembro de 2000.
+[nome] - com efeitos desde 1 de Novembro de 2000.
 
-Sara Cristina Silva Ruivo - com efeitos desde 1 de Fevereiro de 2001.
+[nome] - com efeitos desde 1 de Fevereiro de 2001.
 
-Catarina Maria Martins Cavalheiro - com efeitos desde 16 de Fevereiro de 2001.
+[nome] - com efeitos desde 16 de Fevereiro de 2001.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

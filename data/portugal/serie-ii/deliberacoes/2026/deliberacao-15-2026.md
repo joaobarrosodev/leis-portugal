@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ Considerando que o Plano de Atividades do INE e das entidades com delegação de
 
 Considerando que o Plano de Atividade Estatística do Banco de Portugal para 2026 procura responder aos objetivos estratégicos definidos a nível do Sistema Europeu de Bancos Centrais (SEBC).
 
-Considerando ainda que as AE - INE e EDC, SREA e DREM - observam os respetivos referenciais de qualidade em estatística de acordo com os princípios estabelecidos no Código de Conduta para as Estatísticas Europeias; e o Banco de Portugal de acordo com os princípios consagrados no «Compromisso público do SEBC no domínio das estatísticas europeias».
+Considerando ainda que as AE - [nome], SREA e DREM - observam os respetivos referenciais de qualidade em estatística de acordo com os princípios estabelecidos no Código de Conduta para as Estatísticas Europeias; e o Banco de Portugal de acordo com os princípios consagrados no «Compromisso público do SEBC no domínio das estatísticas europeias».
 
 Considerando o «Princípio 3 - Adequação de recursos» do Código de Conduta para as Estatísticas Europeias que determina que «os recursos postos à disposição das autoridades estatísticas são suficientes para satisfazer as exigências das estatísticas europeias».
 
@@ -323,7 +325,7 @@ Cooperação para o desenvolvimento dos sistemas estatísticos de outros países
 
 Ao nível dos recursos humanos:
 
-A execução do Plano de Atividades para 2026 do INE e das EDC prevê 786 trabalhadores/as:
+A execução do Plano de Atividades para 2026 do [nome] prevê 786 trabalhadores/as:
 
 INE: 687 trabalhadores/as (técnicos superiores especialistas em estatística, assistentes técnicos e assistentes operacionais), de acordo com o mapa de pessoal aprovado para 2026 (adicionalmente está prevista a contração até um máximo de 850 prestadores de serviço (contratos de tarefa) para a realização de entrevistas em operações de recolha direta).
 

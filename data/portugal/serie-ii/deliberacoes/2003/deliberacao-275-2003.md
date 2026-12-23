@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Considerando que, quer devido à hepatotoxicidade, por um lado, quer devido ao i
 
 Considerando que, não obstante em Portugal não existam medicamentos autorizados contendo Piper methysticum (kawa-kawa ou kava), são comercializados PFH contendo na sua composição esta substância em diluições inferiores à 5.ª centesimal Hahnemaniana (CH5 ou 5CH), ao abrigo do período transitório previsto no n.º 2 do artigo 13.º do [Decreto-Lei n.º 94/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-1995-513873), de 9 de Maio:
 
-O conselho de administração do INFARMED, considerando o previsto na alínea h) do n.º 2 do artigo 10.º da Lei Orgânica do INFARMED, aprovada pelo [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, delibera renovar a suspensão, pelo prazo de um ano, da comercialização, ao abrigo do período transitório previsto no n.º 2 do artigo 13.º do [Decreto-Lei n.º 94/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-1995-513873), de 9 de Maio, de produtos farmacêuticos homeopáticos que contenham na sua composição Piper methysticum (kawa-kawa) ou kavaína sintética em diluições inferiores à 5.ª centesimal Hahnemaniana (CH5 ou 5HC), colocados no mercado português pelas seguintes empresas: DHU - Arzneimittel G. m. b. H. & Co., KG.; Meckel-Spendglersan G. m. b. H.; Pekana - Naturheilmittel G. m. b. H.; Homonatura Dois - Laboratório Homeopático e Produtos Naturais, Lda.; Homviora Arzneimittel; Raúl Vieira, Lda.; Dolisos; Nova Flora - Investigação Portuguesa em Produtos Naturais; Pfluger G. m. b. H.; WELEDA, AG.; Biogalénica, Lab. Farmacêuticos Homeopáticos e de Produtos Biológicos, Lda.; Dr. Reckeweg G. m. b. H.; BOIRON.
+O conselho de administração do INFARMED, considerando o previsto na alínea h) do n.º 2 do artigo 10.º da Lei Orgânica do INFARMED, aprovada pelo [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, delibera renovar a suspensão, pelo prazo de um ano, da comercialização, ao abrigo do período transitório previsto no n.º 2 do artigo 13.º do [Decreto-Lei n.º 94/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-1995-513873), de 9 de Maio, de produtos farmacêuticos homeopáticos que contenham na sua composição Piper methysticum (kawa-kawa) ou kavaína sintética em diluições inferiores à 5.ª centesimal Hahnemaniana (CH5 ou 5HC), colocados no mercado português pelas seguintes empresas: DHU - Arzneimittel G. m. b. H. & Co., KG.; Meckel-Spendglersan G. m. b. H.; Pekana - Naturheilmittel G. m. b. H.; Homonatura Dois - Laboratório Homeopático e Produtos Naturais, Lda.; [nome]; [nome], Lda.; Dolisos; Nova Flora - Investigação Portuguesa em Produtos Naturais; Pfluger G. m. b. H.; WELEDA, AG.; Biogalénica, Lab. Farmacêuticos Homeopáticos e de Produtos Biológicos, Lda.; Dr. Reckeweg G. m. b. H.; BOIRON.
 
 A presente deliberação deverá ser notificada aos responsáveis pela comercialização aos armazenistas, aos distribuidores, aos profissionais de saúde, à Comissão Europeia e às autoridades competentes dos restantes Estados membros da União Europeia.
 

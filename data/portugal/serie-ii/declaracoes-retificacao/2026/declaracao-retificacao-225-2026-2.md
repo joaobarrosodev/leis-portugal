@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +93,13 @@ Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 2369/2026](htt
 
 «foram autorizados os contratos de trabalho em funções públicas a termo resolutivo certo com a categoria de Assistente Convidado, no período de 09.02.2026 a 24.07.2026, para a Escola Superior de Educação de Lisboa, auferindo o vencimento correspondente ao índice 100 da tabela do pessoal docente do ensino superior politécnico aos docentes:
 
-Marta Ramíres Cores, em regime de tempo parcial 15 %;»
+[nome], em regime de tempo parcial 15 %;»
 
 deve ler-se:
 
 «foi autorizado o contrato de trabalho em funções públicas a termo resolutivo certo com a categoria de Professor Adjunto Convidado, no período de 09.02.2026 a 24.07.2026, para a Escola Superior de Educação de Lisboa, auferindo o vencimento correspondente ao escalão 1 índice 185 da tabela do pessoal docente do ensino superior politécnico ao docente:
 
-Marta Ramíres Cores, em regime de tempo parcial 15 %;»
+[nome], em regime de tempo parcial 15 %;»
 
 12 de março de 2026. - A Administradora do IPL, Dr.ª Sílvia Sousa Alves.
 

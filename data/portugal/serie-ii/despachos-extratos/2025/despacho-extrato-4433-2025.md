@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Despacho (extrato) n.º 4433/2025
 
-Por despacho do Presidente do Instituto Politécnico de Santarém de 29/02/2024 e nos termos do n.º 9 do artigo 21.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado ([Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15/01, na sua redação atual), atento o disposto nos artigos 155.º e 156.º do Código do Procedimento Administrativo ([Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7/1, na sua redação atual), foi autorizada a renovação da comissão de serviço, no cargo de Diretora de Serviços da Divisão de Serviços de Assessoria Jurídica deste Instituto, a Maria Feliciana Marques Gomes Cardoso, pelo período de 3 anos, desde 25/03/2024.
+Por despacho do Presidente do Instituto Politécnico de Santarém de 29/02/2024 e nos termos do n.º 9 do artigo 21.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado ([Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15/01, na sua redação atual), atento o disposto nos artigos 155.º e 156.º do Código do Procedimento Administrativo ([Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7/1, na sua redação atual), foi autorizada a renovação da comissão de serviço, no cargo de Diretora de Serviços da Divisão de Serviços de Assessoria Jurídica deste Instituto, a [nome], pelo período de 3 anos, desde 25/03/2024.
 
 3 de abril de 2025. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João Miguel Raimundo Peres Moutão.
 

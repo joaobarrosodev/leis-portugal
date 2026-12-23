@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,13 +127,13 @@ g) As normas constantes dos artigos 35.º a 41.º do Código do Procedimento Adm
 
 O conselho de gestão do Instituto Politécnico de Leiria, reunido em 9 de Setembro de 2010, delibera:
 
-1 - Delegar nos Directores das Escolas, concretamente no Professor Luís Filipe Tomás Barbeiro, Director da ESECS; Professor Doutor Luís Miguel de Oliveira Pegado de Noronha e Távora, Director da ESTG; Professora Doutora Susana Cristina Serrano Fernandes Rodrigues, Directora da ESAD.CR., Professora Doutora Teresa Margarida Lopes da Silva Mouga, Directora da ESTM e no Professor Elísio Augusto Gomes Pinto, Director da ESSLei, com a faculdade de subdelegar, a competência para autorizar despesas e respectivos pagamentos enquadráveis no fundo de maneio da respectiva Escola.
+1 - Delegar nos Directores das Escolas, concretamente no Professor [nome], Director da ESECS; Professor Doutor [nome], Director da ESTG; Professora [nome], Directora da ESAD.CR., Professora [nome], Directora da ESTM e no Professor [nome], Director da ESSLei, com a faculdade de subdelegar, a competência para autorizar despesas e respectivos pagamentos enquadráveis no fundo de maneio da respectiva Escola.
 
 2 - Delegar nos Directores identificados no número anterior a movimentação das contas bancárias abertas em nome do Instituto e afectas ao respectivo fundo de maneio.
 
 3 - Nos termos do n.º 3 do artigo 41.º do CPA, a presente delegação é extensiva aos Subdirectores das Escolas, quando no exercício de funções em regime de substituição.
 
-4 - Delegar na Directora dos Serviços de Documentação, Maria Dulce Rosário Correia, a competência para autorizar despesas e respectivos pagamentos enquadráveis no fundo de maneio da Direcção de Serviços de Documentação e a competência para a movimentação das contas bancárias abertas em nome do Instituto afectas ao respectivo fundo de maneio.
+4 - Delegar na Directora dos Serviços de Documentação, [nome], a competência para autorizar despesas e respectivos pagamentos enquadráveis no fundo de maneio da Direcção de Serviços de Documentação e a competência para a movimentação das contas bancárias abertas em nome do Instituto afectas ao respectivo fundo de maneio.
 
 5 - De acordo com o n.º 1 do artigo 36.º e o n.º 3 do artigo 109.º do CCP a delegação da competência para autorizar a despesa inerente ao contrato a celebrar implica a delegação das demais competências do órgão competente para a decisão de contratar atribuídas pelo referido Código.
 

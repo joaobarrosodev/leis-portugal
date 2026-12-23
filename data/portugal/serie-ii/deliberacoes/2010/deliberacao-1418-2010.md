@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2213470:por
 title: Deliberação n.º 1418/2010
 short_title: null
-summary: Técnica especialista de análises clínicas Maria Jesus Teixeira Melo Patrício, autorizada a acumulação de funções
-  públicas na Universidade do Algarve, Escola Superior de Saúde de Faro
+summary: Técnica especialista de análises clínicas [nome], autorizada a acumulação de funções públicas na Universidade do
+  Algarve, Escola Superior de Saúde de Faro
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,8 +87,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 28.07.2010:
 
-Maria Jesus Teixeira Melo Patrício, Técnico Especialista de Análises Clínicas em regime de contrato de trabalho por tempo indeterminado neste Hospital, autorizado a acumulação de funções públicas na Universidade do Algarve, Escola Superior de Saúde de Faro, nos termos do artigo 27.º da Lei n.º.12-A/2008 de 27/2.
+[nome], Técnico Especialista de Análises Clínicas em regime de contrato de trabalho por tempo indeterminado neste Hospital, autorizado a acumulação de funções públicas na Universidade do Algarve, Escola Superior de Saúde de Faro, nos termos do artigo 27.º da Lei n.º.12-A/2008 de 27/2.
 
-06.08.2010. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+06.08.2010. - A Técnica Superior de Recursos Humanos, [nome].
 
 203579289

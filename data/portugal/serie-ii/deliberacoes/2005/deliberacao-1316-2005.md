@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,19 +86,19 @@ validation:
 
 Deliberação n.º 1316/2005. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 29 de Setembro de 2005:
 
-Dr.ª Maria Fernanda Antunes Aparício Duarte Brandão, juíza de direito, a exercer funções no 2.º Juízo do Tribunal Administrativo e Fiscal do Porto - nomeada, em comissão permanente de serviço, juíza desembargadora da Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte.
+Dr.ª [nome], juíza de direito, a exercer funções no 2.º Juízo do Tribunal Administrativo e Fiscal do Porto - nomeada, em comissão permanente de serviço, juíza desembargadora da Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte.
 
-Dr. Rui Fernando Belfo Pereira, juiz de direito, a exercer funções no Tribunal Administrativo e Fiscal de Lisboa, afecto ao 1.º Juízo Liquidatário - nomeado, em comissão permanente de serviço, juiz desembargador da Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte.
+Dr. [nome], juiz de direito, a exercer funções no Tribunal Administrativo e Fiscal de Lisboa, afecto ao 1.º Juízo Liquidatário - nomeado, em comissão permanente de serviço, juiz desembargador da Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte.
 
-Dr. José Luís Paulo Escudeiro, juiz de direito, a exercer funções no Tribunal Administrativo e Fiscal do Porto, afecto ao 1.º Juízo Liquidatário - nomeado, em comissão permanente de serviço, juiz desembargador da Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte.
+Dr. [nome], juiz de direito, a exercer funções no Tribunal Administrativo e Fiscal do Porto, afecto ao 1.º Juízo Liquidatário - nomeado, em comissão permanente de serviço, juiz desembargador da Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte.
 
-Dr. José Augusto Araújo Veloso, juiz de direito, a exercer funções no Tribunal Administrativo e Fiscal do Porto, afecto ao 1.º Juízo
+Dr. [nome], juiz de direito, a exercer funções no Tribunal Administrativo e Fiscal do Porto, afecto ao 1.º Juízo
 
 Liquidatário - nomeado, em comissão permanente de serviço, juiz desembargador da Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte.
 
-Dr.ª Maria Ivone Mendes Martins, juíza de direito, a exercer funções no 2.º Juízo do Tribunal Administrativo e Fiscal de Lisboa - nomeada, em comissão permanente de serviço, juíza desembargadora da Secção de Contencioso Tributário do Tribunal Central Administrativo Norte.
+Dr.ª [nome], juíza de direito, a exercer funções no 2.º Juízo do Tribunal Administrativo e Fiscal de Lisboa - nomeada, em comissão permanente de serviço, juíza desembargadora da Secção de Contencioso Tributário do Tribunal Central Administrativo Norte.
 
-Dr. Aníbal Ruivo Ferraz, juiz de direito, a exercer funções no Tribunal Administrativo e Fiscal de Coimbra, afecto ao 1.º Juízo Liquidatário - nomeado, em comissão permanente de serviço, juiz desembargador da Secção de Contencioso Tributário do Tribunal Central Administrativo Norte.
+Dr. [nome], juiz de direito, a exercer funções no Tribunal Administrativo e Fiscal de Coimbra, afecto ao 1.º Juízo Liquidatário - nomeado, em comissão permanente de serviço, juiz desembargador da Secção de Contencioso Tributário do Tribunal Central Administrativo Norte.
 
 Prazo para a posse: cinco dias.
 

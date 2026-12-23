@@ -4,8 +4,7 @@ id: pt:dre:1805349:por
 title: Deliberação n.º 511/2008
 short_title: null
 summary: Nomeação de dirigentes em regime de substituição director de serviços da Direcção de Serviços da Administração Geral
-  - Dr. Manuel Adalberto Gonçalves da Silva e de chefe de divisão da Divisão de Apoio Técnico - Engenheiro Paulo David de
-  Oliveira Cardoso David de Oliveira Cardoso
+  - Dr. [nome] e de chefe de divisão da Divisão de Apoio Técnico - Engenheiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +85,7 @@ validation:
 
 # Deliberação n.º 511/2008
 
-Por deliberação de 26/12/2007 do Conselho Directivo da Administração Regional de Saúde do Norte, I.P., foram nomeados, em regime de substituição, para os cargos de Director de Serviços da Direcção de Serviços de Administração Geral e de Chefe de Divisão da Divisão de Apoio Técnico, respectivamente: Dr. Manuel Adalberto Gonçalves da Silva e Eng.º Paulo David de Oliveira Cardoso, com efeitos a 02 de Novembro de 2007.
+Por deliberação de 26/12/2007 do Conselho Directivo da Administração Regional de Saúde do Norte, I.P., foram nomeados, em regime de substituição, para os cargos de Director de Serviços da Direcção de Serviços de Administração Geral e de Chefe de Divisão da Divisão de Apoio Técnico, respectivamente: Dr. [nome].º [nome], com efeitos a 02 de Novembro de 2007.
 
 Não carece de fiscalização prévia. Não são devidos emolumentos.
 

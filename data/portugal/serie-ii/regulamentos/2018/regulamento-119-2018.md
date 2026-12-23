@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Fernando Marques Jorge, Presidente da Câmara Municipal de Oleiros, torna públi
 
 Deliberação
 
-Paulino José Antunes Mendes, Primeiro Secretário da Assembleia Municipal de Oleiros:
+[nome], Primeiro Secretário da Assembleia Municipal de Oleiros:
 
 Declaro que foi presente para deliberação em Sessão de Assembleia Municipal de Oleiros, realizada no dia vinte e oito de dezembro de dois mil e dezassete, a proposta número cento e trinta e dois barra dois mil e dezassete, datada de quinze de novembro de dois mil e dezassete 1.ª Alteração ao Plano de Pormenor da Zona Industrial de Alverca/Oleiros, com a seguinte redação:
 

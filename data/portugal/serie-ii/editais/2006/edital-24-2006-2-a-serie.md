@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,14 +176,14 @@ Adequação do currículo do candidato para se integrar nos projectos de interve
 
 16 - A composição do júri, aprovada pelo conselho científico da Escola Superior de Tecnologia da Saúde de Lisboa em 14 de Setembro de 2005, é a seguinte:
 
-Presidente - Professor associado António Caetano, do Instituto Superior de Ciências do Trabalho e Empresa.
+Presidente - Professor associado [nome], do Instituto Superior de Ciências do Trabalho e Empresa.
 
 Vogais efectivos:
 
-Professor-coordenador David José Oliveira Cabral Tavares, da Escola Superior de Tecnologia da Saúde de Lisboa.
+Professor-coordenador [nome], da Escola Superior de Tecnologia da Saúde de Lisboa.
 
-Professora-coordenadora Margarida Maria Cabugueira Custódio dos Santos da Escola Superior de Tecnologia da Saúde de Lisboa.
+Professora-coordenadora [nome] Superior de Tecnologia da Saúde de Lisboa.
 
-Vogal suplente - Professora-coordenadora Maria da Graça Vinagre da Escola Superior de Enfermagem Calouste Gulbenkian.
+Vogal suplente - Professora-coordenadora [nome] da Escola Superior de Enfermagem Calouste Gulbenkian.
 
 29 de Dezembro de 2005. - O Presidente do Conselho Directivo, Manuel de Almeida Correia.

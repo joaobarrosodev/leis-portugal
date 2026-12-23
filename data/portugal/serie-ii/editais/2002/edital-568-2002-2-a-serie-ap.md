@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -214,7 +216,7 @@ Assim, no uso da competência que está cometida às câmaras municipais, nos te
 
 ###### Artigo 2.º — Conceitos
 
-Para além do previsto no Regime Jurídico da Urbanização e da Edificação, para efeitos do presente diploma e tendo como referência o "Vocabulário do Ordenamento do Território - Colecção Informação 5 da DGOTDU" e "SIOU - Sistema de Informações das Operações Urbanísticas do INE" e salvo disposição específica em contrário, entende-se por:
+Para além do previsto no Regime Jurídico da Urbanização e da Edificação, para efeitos do presente diploma e tendo como referência o "Vocabulário do Ordenamento do Território - Colecção Informação 5 da DGOTDU" e "SIOU - Sistema de Informações das Operações Urbanísticas [nome]" e salvo disposição específica em contrário, entende-se por:
 
 Anexo - construção destinada a uso complementar da construção principal, como por exemplo garagem ou arrumos, desde que localizado no mesmo lote ou prédio, com entrada autónoma pelo logradouro ou pelo espaço público e que não possua título autónomo de propriedade nem constitua uma unidade de ocupação;
 

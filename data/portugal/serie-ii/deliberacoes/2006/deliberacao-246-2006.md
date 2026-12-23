@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Deliberação n.º 246/2006. - A firma Home Products de Portugal, Lda., titular das autorizações de introdução no mercado (AIM) dos medicamentos:
 
-Centrum, comprimido revestido, associação, concedida em 21 de Outubro de 1993, consubstanciada na autorização com os registos n.os 8573642 e 3159886;
+Centrum, comprimido revestido, associação, concedida em 21 de Outubro de 1993, consubstanciada na autorização com os registos n.os 8573642 e [número];
 
-Centrum Júnior, comprimido para mastigar, associação, concedida em 17 de Novembro de 1986, consubstanciada na autorização com o registo n.º 8573659;
+[nome], comprimido para mastigar, associação, concedida em 17 de Novembro de 1986, consubstanciada na autorização com o registo n.º 8573659;
 
 requereu ao INFARMED a revogação dos mesmos, conforme ofícios de 16 de Janeiro de 2006.
 

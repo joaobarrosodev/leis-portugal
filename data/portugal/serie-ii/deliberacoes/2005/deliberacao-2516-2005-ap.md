@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Deliberação n.º 2516/2005 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Bragança:
 
-Madalena Fernandes Pássaro, técnica de diagnóstico e terapêutica - fisioterapia - início a 1 de Março de 2005.
+[nome], técnica de diagnóstico e terapêutica - fisioterapia - início a 1 de Março de 2005.
 
 Centro de Saúde de Macedo de Cavaleiros:
 
-Ana Lúcia Branco Morgado, técnica superior de 2.ª classe - início a 1 de Março de 2005.
+[nome], técnica superior de 2.ª classe - início a 1 de Março de 2005.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

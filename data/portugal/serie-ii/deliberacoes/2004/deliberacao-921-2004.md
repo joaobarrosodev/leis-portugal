@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 921/2004. - Por deliberação do conselho de administração do Instituto Português de Oncologia Francisco Gentil - Centro Regional do Porto, S. A., de 9 de Junho de 2004, no uso das competências delegadas:
 
-Maria José de Oliveira Pinho da Costa Nóbrega, enfermeira graduada - passa a licença sem vencimento de longa duração com efeitos a 1 de Julho de 2004, tendo em atenção o despacho n.º 13 319/2003 (2.ª série) de subdelegação de competências, de 8 de Julho de 2003, publicado no Diário da República, 2.ª série, do artigo 16.º dos Decretos-Leis n.os [273/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2002-438214), de 9 de Dezembro, e [282/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2002-438183), de 10 de Dezembro, em conjugação com os artigos 21.º e 22.º do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro. (Isento de declaração de conformidade do Tribunal de Contas.)
+[nome], enfermeira graduada - passa a licença sem vencimento de longa duração com efeitos a 1 de Julho de 2004, tendo em atenção o despacho n.º 13 319/2003 (2.ª série) de subdelegação de competências, de 8 de Julho de 2003, publicado no Diário da República, 2.ª série, do artigo 16.º dos Decretos-Leis n.os [273/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2002-438214), de 9 de Dezembro, e [282/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2002-438183), de 10 de Dezembro, em conjugação com os artigos 21.º e 22.º do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro. (Isento de declaração de conformidade do Tribunal de Contas.)
 
 16 de Junho de 2004. - A Administradora, Marta Araújo.

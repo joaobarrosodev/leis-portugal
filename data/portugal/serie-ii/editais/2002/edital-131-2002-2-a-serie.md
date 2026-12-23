@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,17 +142,17 @@ ED=experiência na docência.
 
 10 - Constituição do júri:
 
-Presidente - Professor catedrático António Almeida Monteiro (ISA/UTL).
+Presidente - Professor catedrático [nome] (ISA/UTL).
 
 Vogais efectivos:
 
-Professor-coordenador António Maria dos Santos Ramos (ESACB).
+Professor-coordenador [nome] (ESACB).
 
-Professor-adjunto João Paulo Baptista Carneiro (ESACB).
+Professor-adjunto [nome] (ESACB).
 
 Vogal suplente:
 
-Professora-adjunta Fernanda Maria Grácio Delgado Ferreira de Sousa (ESACB).
+Professora-adjunta [nome] (ESACB).
 
 11 - O júri poderá exigir aos candidatos a apresentação dos documentos comprovativos das suas declarações.
 

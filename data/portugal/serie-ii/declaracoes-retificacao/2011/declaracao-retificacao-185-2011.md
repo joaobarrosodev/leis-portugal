@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,33 +90,33 @@ Por ter sido publicado com inexactidão o aviso n.º 1015/2011, no Diário da Re
 
 «Vogais efectivos:
 
-Prof. Doutor Agostinho José Carvalho dos Santos - Chefe de Serviço de Medicina Legal e Director do Serviço de Patologia Forense da Delegação do Norte do INML, I. P.
+Prof. [nome] - Chefe de Serviço de Medicina Legal e Director do Serviço de Patologia Forense da Delegação do Norte do INML, I. P.
 
-Dr.ª Maria Fernanda Coutinho Rodrigues - Chefe de Serviço de Medicina Legal e Directora do Serviço de Clínica Forense da Delegação do Norte do INML, I. P.
+Dr.ª [nome] - Chefe de Serviço de Medicina Legal e Directora do Serviço de Clínica Forense da Delegação do Norte do INML, I. P.
 
 Vogais suplentes:
 
-Dr. José Fernando Bessa de Sousa Oliveira - Chefe de Serviço de Medicina Legal da Delegação do Norte do INML, I. P.
+Dr. [nome] - Chefe de Serviço de Medicina Legal da Delegação do Norte do INML, I. P.
 
-Dr.ª Ana Clara da Silva Gomes Grams - Chefe de Serviço de Medicina Legal da Delegação do Norte do INML, I. P.»
+Dr.ª [nome] - Chefe de Serviço de Medicina Legal da Delegação do Norte do INML, I. P.»
 
 deve ler-se:
 
 «Vogais efectivos:
 
-Prof. Doutor Agostinho José Carvalho dos Santos - chefe de serviço de medicina legal e director do serviço de patologia forense da Delegação do Norte do INML, I. P.
+Prof. [nome] - chefe de serviço de medicina legal e director do serviço de patologia forense da Delegação do Norte do INML, I. P.
 
-Dr.ª Maria Fernanda Coutinho Rodrigues - chefe de serviço de medicina legal e directora do serviço de clínica forense da Delegação do Norte do INML, I. P.
+Dr.ª [nome] - chefe de serviço de medicina legal e directora do serviço de clínica forense da Delegação do Norte do INML, I. P.
 
-Dr. José Fernando Bessa de Sousa Oliveira - chefe de serviço de medicina legal da Delegação do Norte do INML, I. P.
+Dr. [nome] - chefe de serviço de medicina legal da Delegação do Norte do INML, I. P.
 
-Dr.ª Ana Clara da Silva Gomes Grams - chefe de serviço de medicina legal da Delegação do Norte do INML, I. P."
+Dr.ª [nome] - chefe de serviço de medicina legal da Delegação do Norte do INML, I. P."
 
 Vogais suplentes:
 
-Dr.ª Graça Maria Pessa Batista dos Santos Costa - chefe de serviço de medicina legal e directora do serviço de clínica forense da Delegação do Centro do INML, I. P.
+Dr.ª [nome] - chefe de serviço de medicina legal e directora do serviço de clínica forense da Delegação do Centro do INML, I. P.
 
-Prof.ª Doutora Maria Cristina Nunes de Mendonça - chefe de serviço de medicina legal da Delegação do Centro do INML, I. P.»
+Prof.ª [nome] - chefe de serviço de medicina legal da Delegação do Centro do INML, I. P.»
 
 12 de Janeiro de 2011. - O Director do Departamento de Administração Geral, Carlos Dias.
 

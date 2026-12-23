@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,21 +90,21 @@ validation:
 
 Deliberação n.º 2783/2005 - AP. - Declaração de utilidade pública. - Torna-se público que, nos termos do disposto no artigo 17.º do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, atenta a deliberação da Assembleia Municipal da Amadora, de 2 de Dezembro de 2004, que aprovou o Plano de Pormenor da Ribeira da Falagueira, município da Amadora, publicado no Diário da República, 2.ª série, n.º 83, de 29 de Abril de 2005, foi declarada pela Assembleia Municipal da Amadora a utilidade pública com o carácter de urgência, ao abrigo dos n.os 1 e 2 do artigo 15.º do mesmo diploma legal, conforme deliberações de 19 de Junho de 2002, de 2 de Outubro de 2002, de 18 de Dezembro de 2002, de 19 de Março de 2003, de 7 de Março de 2004 e de 8 de Junho de 2005 da Câmara Municipal da Amadora, e da deliberação de 23 de Junho da Assembleia Municipal da Amadora, da expropriação das parcelas de terreno constantes da planta em anexo, e que seguidamente se identificam:
 
-Parcela n.º 75-I - com a área de 12 005 m2 e que corresponde ao remanescente do prédio inscrito na matriz predial rústica sob o artigo 75.º, secção I, da freguesia da Mina, descrito na 1.ª Conservatória do Registo Predial da Amadora sob o n.º 3884.
+Parcela n.º 75-I - com a área de 12 005 m2 e que corresponde ao remanescente do prédio inscrito na matriz predial rústica sob o artigo [número].º, secção I, da freguesia da Mina, descrito na 1.ª Conservatória do Registo Predial da Amadora sob o n.º 3884.
 
-A proprietária da parcela identificada e a expropriar é: Maria Leonor Cardoso Sotto Mayor Mégre.
+A proprietária da parcela identificada e a expropriar é: [nome].
 
-Parcela referente ao prédio com a área de 548,35 m2, descrito na 1.ª Conservatória do Registo Predial da Amadora sob o n.º 3178, da freguesia da Falagueira, Amadora, e inscrito na matriz predial urbana sob os artigos 1284.º, 1285.º e 1286.º
+Parcela referente ao prédio com a área de 548,35 m2, descrito na 1.ª Conservatória do Registo Predial da Amadora sob o n.º 3178, da freguesia da Falagueira, Amadora, e inscrito na matriz predial urbana sob os artigos [número].º, 1285.º e 1286.º
 
-Os proprietários da parcela identificada e a expropriar são: António Monteiro Valente, Alfredo Monteiro Valente, Amadeu Monteiro Valente, Abílio Monteiro Valente e Alberto Monteiro Valente.
+Os proprietários da parcela identificada e a expropriar são: [nome], [nome], [nome], [nome].
 
-Parcela referente ao prédio com a área de 236,75 m2, descrito na 1.ª Conservatória do Registo Predial da Amadora sob o n.º 4929 e inscrito na matriz predial rústica sob o artigo 14.º, secção A, da freguesia da Falagueira, Venda-Nova.
+Parcela referente ao prédio com a área de 236,75 m2, descrito na 1.ª Conservatória do Registo Predial da Amadora sob o n.º 4929 e inscrito na matriz predial rústica sob o artigo [número].º, secção A, da freguesia da Falagueira, Venda-Nova.
 
-Os proprietários da parcela identificada e a expropriar são: António Monteiro Valente, Alfredo Monteiro Valente, Amadeu Monteiro Valente, Abílio Monteiro Valente e Alberto Monteiro Valente.
+Os proprietários da parcela identificada e a expropriar são: [nome], [nome], [nome], [nome].
 
-Parcela n.º 27-A - corresponde ao prédio com a área de 6762,05 m2, inscrito na matriz predial rústica sob o artigo 27.º, secção A, da freguesia da Falagueira, Venda-Nova e descrito na 1.ª Conservatória do Registo Predial da Amadora sob o n.º 671.
+Parcela n.º 27-A - corresponde ao prédio com a área de 6762,05 m2, inscrito na matriz predial rústica sob o artigo [número].º, secção A, da freguesia da Falagueira, Venda-Nova e descrito na 1.ª Conservatória do Registo Predial da Amadora sob o n.º 671.
 
-Os proprietários da parcela identificada e a expropriar são: Jacques Asser Romano, Henrique A. Adler e Jaime Gomes Duarte.
+Os proprietários da parcela identificada e a expropriar são: [nome], [nome].
 
 Todas as parcelas supra-identificadas se destinam às obras necessárias à execução do Parque Urbano da Ribeira da Falagueira.
 

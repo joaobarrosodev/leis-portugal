@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2430333:por
 title: Deliberação n.º 1967/2008
 short_title: null
-summary: Autorizada a atribuição do regime do horário acrescido à enfermeira-supervisora Maria do Carmo Moreira Ferreira
+summary: Autorizada a atribuição do regime do horário acrescido à enfermeira-supervisora [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1967/2008
 
-Por deliberação de 28/04/2008, do conselho directivo da Administração Regional de Saúde do Norte, I. P, foi autorizada a Maria do Carmo Moreira Ferreira, Enfermeira Supervisora, a atribuição do regime de horário acrescido (quarenta e duas horas semanais), pelo período de um ano, com efeitos a 2008/07/01.
+Por deliberação de 28/04/2008, do conselho directivo da Administração Regional de Saúde do Norte, I. P, foi autorizada a [nome], Enfermeira Supervisora, a atribuição do regime de horário acrescido (quarenta e duas horas semanais), pelo período de um ano, com efeitos a 2008/07/01.
 
 16 de Julho de 2008. - O Vice-Presidente do Conselho Directivo, Fernando Manuel Ferreira Araújo.

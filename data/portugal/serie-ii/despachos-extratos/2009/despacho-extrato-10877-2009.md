@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2900766:por
 title: Despacho (extracto) n.º 10877/2009
 short_title: null
-summary: Contrato em funções públicas, por tempo indeterminado, como professor auxiliar do Doutor João Manuel Pires da Silva
-  e Almeida Veloso
+summary: Contrato em funções públicas, por tempo indeterminado, como professor auxiliar do Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +92,11 @@ validation:
 
 # Despacho (extracto) n.º 10877/2009
 
-Por despacho de 23 de Janeiro de 2009, do Director da Faculdade de Letras da Universidade do Porto, por delegação, foi o Doutor João Manuel Pires da Silva e Almeida Veloso, contratado em funções públicas, por tempo indeterminado, ao abrigo do artigo 20.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, como Professor Auxiliar desta Faculdade, com efeitos a partir de 27 de Fevereiro de 2009, dia seguinte ao termo do período inicial de 5 anos nas condições previstas no artigo 25.º do Estatuto da Carreira Docente Universitária. (Não carece de visto do Tribunal de Contas. Não são devidos emolumentos).
+Por despacho de 23 de Janeiro de 2009, do Director da Faculdade de Letras da Universidade do Porto, por delegação, foi o Doutor [nome], contratado em funções públicas, por tempo indeterminado, ao abrigo do artigo 20.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, como Professor Auxiliar desta Faculdade, com efeitos a partir de 27 de Fevereiro de 2009, dia seguinte ao termo do período inicial de 5 anos nas condições previstas no artigo 25.º do Estatuto da Carreira Docente Universitária. (Não carece de visto do Tribunal de Contas. Não são devidos emolumentos).
 
 Relatório do conselho científico nos termos do n.º 2 do artigo 25.º do Estatuto da Carreira Docente Universitária, publicado em anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho
 
-De acordo com o parecer que as Professoras Catedráticas, Doutoras Clarinda de Azevedo Maia, da Faculdade de Letras da Universidade de Coimbra e Maria da Graça Lisboa Castro Pinto, da Faculdade de Letras da Universidade do Porto, emitiram sobre o Relatório apresentado pelo Doutor João Manuel Pires da Silva e Almeida Veloso, o conselho científico deliberou que o mesmo Professor reúne as condições exigidas pela lei para ser contratado em funções públicas, por tempo indeterminado, como Professor Auxiliar.
+De acordo com o parecer que as [nome], [nome], da Faculdade de Letras da Universidade de Coimbra e [nome], da Faculdade de Letras da Universidade do Porto, emitiram sobre o Relatório apresentado pelo Doutor [nome], o conselho científico deliberou que o mesmo Professor reúne as condições exigidas pela lei para ser contratado em funções públicas, por tempo indeterminado, como Professor Auxiliar.
 
 17 de Fevereiro de 2009. - A Presidente do Conselho Científico, Maria de Fátima Aires Pereira Marinho Saraiva.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3260950:por
 title: Declaração de Rectificação n.º 1680/2009
 short_title: null
-summary: Rectificação do despacho n.º 10895/2009, referente à promoção do 9307707, primeiro grumete C RC Mário André Amaro
-  Silva
+summary: Rectificação do despacho n.º 10895/2009, referente à promoção do [número], primeiro grumete C RC [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1680/2009
 
-Por ter sido publicado com inexactidão o despacho (texto integral) n.º 10895/2009 (2.ª série), publicado no Diário da República, 2.ª série, n.º 83 de 29 de Abril de 2009, a p. 17141, rectifica-se que onde se lê "primeiro grumete C RC (9301407) Mário André Amaro Silva" deve ler-se "primeiro-grumete C RC (9307707) Mário André Amaro Silva".
+Por ter sido publicado com inexactidão o despacho (texto integral) n.º 10895/2009 (2.ª série), publicado no Diário da República, 2.ª série, n.º 83 de 29 de Abril de 2009, a p. [número], rectifica-se que onde se lê "primeiro grumete C RC ([número]) [nome]" deve ler-se "primeiro-grumete C RC ([número]) [nome]".
 
 6 de Julho de 2009. - O Chefe da Repartição, interino, José Cardoso da Cruz Gomes, capitão-de-fragata.
 

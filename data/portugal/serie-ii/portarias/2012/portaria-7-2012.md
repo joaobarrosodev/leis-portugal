@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do disposto na alínea c) do n.º 1 do artigo 68.º e de acordo com o n.º 1 do artigo 213.º do Estatuto dos Militares das Forças Armadas (EMFAR), ingressar na categoria de oficial na classe de Médicos Navais os seguintes segundos-tenentes alunos:
 
-26203, Maria Ana Cabral Belard Kopke Túlio
+[número], [nome]
 
-26103, Sílvia Sofia Rodrigues e Silva
+[número], [nome]
 
-20403, André de Medeiros Grenho no posto de segundo-tenente, em 01 de janeiro de 2012, com antiguidade a contar de 01 de outubro de 2009.
+[número], [nome] no posto de segundo-tenente, em 01 de janeiro de 2012, com antiguidade a contar de 01 de outubro de 2009.
 
-Estes oficiais, uma vez ingressados, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe, à esquerda do 7100108 segundo-tenente da classe de Médicos Navais Olavo da Costa Gomes.
+Estes oficiais, uma vez ingressados, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe, à esquerda do [número] segundo-tenente da classe de Médicos Navais [nome].
 
 12 de janeiro de 2012. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

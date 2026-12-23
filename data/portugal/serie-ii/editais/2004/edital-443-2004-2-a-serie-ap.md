@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Projecto de regulamento a vigorar na concessão de pesca desportiva do rio Unhai
 
 Preâmbulo
 
-Considerando que foi concedido à Câmara Municipal de Pampilhosa da Serra o exclusivo da pesca desportiva no troço do rio Unhais, nas freguesias de Pampilhosa da Serra e Pessegueiro, concelho de Pampilhosa da Serra, com uma área de 12,95 ha, limitada a montante pelo açude do Chão Cimeiro e a jusante pela ponte pedonal do Picoto, englobando parte dos afluentes da ribeira de Praçais, ribeira de Moninho e ribeira de Carvalho, atento o Despacho n.º 5612/2004, do Ministro da Agricultura, Desenvolvimento Rural e Pescas, publicado no Diário da República, 2.ª série, n.º 70, em 23 de Março de 2004;
+Considerando que foi concedido à Câmara Municipal de Pampilhosa da Serra o exclusivo da pesca desportiva no troço do rio Unhais, nas freguesias de Pampilhosa da Serra e Pessegueiro, concelho de Pampilhosa da Serra, com uma área de 12,95 ha, limitada a montante pelo açude do [nome] e a jusante pela ponte pedonal do Picoto, englobando parte dos afluentes da ribeira de Praçais, ribeira de Moninho e ribeira de Carvalho, atento o Despacho n.º 5612/2004, do Ministro da Agricultura, Desenvolvimento Rural e Pescas, publicado no Diário da República, 2.ª série, n.º 70, em 23 de Março de 2004;
 
 Atendendo a que a concessão de pesca desportiva do município de Pampilhosa da Serra se destina à pesca desportiva individual e ou de competição. Neste âmbito, são objectivos da Câmara Municipal de Pampilhosa da Serra, como entidade concessionária, proceder a uma gestão ordenada dos recursos aquícolas, zelar pelo cumprimento da legislação aplicável na zona concessionada e promover a concessão de pesca, contribuindo para o incremento do turismo na região. Pretende-se, assim, com o presente Regulamento condicionar a pesca desportiva na área de concessão quer quando praticada individualmente, quer quando praticada em competição.
 
@@ -128,7 +130,7 @@ c) Promover a concessão de pesca, contribuindo para o incremento do turismo da 
 
 ###### Artigo 2.º — Localização, extensão, limites e âmbito de aplicação
 
-A concessão de pesca desportiva, cuja entidade responsável e titular do respectivo alvará é o município de Pampilhosa da Serra, situa-se num troço de um afluente do rio Zêzere, na margem direita, designado por rio Unhais, nas freguesias de Pampilhosa da Serra e Pessegueiro, concelho de Pampilhosa da Serra, em forma de rio, com uma área de 12,95 ha e uma extensão de 11 584 m, limitada a montante pelo açude do Chão Cimeiro e a jusante pela ponte pedonal do Picoto, englobando parte dos afluentes da ribeira de Praçais, ribeira de Moninho e ribeira de Carvalho.
+A concessão de pesca desportiva, cuja entidade responsável e titular do respectivo alvará é o município de Pampilhosa da Serra, situa-se num troço de um afluente do rio Zêzere, na margem direita, designado por rio Unhais, nas freguesias de Pampilhosa da Serra e Pessegueiro, concelho de Pampilhosa da Serra, em forma de rio, com uma área de 12,95 ha e uma extensão de 11 584 m, limitada a montante pelo açude do [nome] e a jusante pela ponte pedonal do Picoto, englobando parte dos afluentes da ribeira de Praçais, ribeira de Moninho e ribeira de Carvalho.
 
 § único. Este Regulamento condiciona a pesca desportiva na área de concessão quer quando praticada individualmente, quer quando praticada em competição.
 
@@ -138,7 +140,7 @@ a) Na ribeira de Moninho, e na ribeira de Carvalho (afluentes do rio Unhais), in
 
 b) A restante zona concessionada está dividida em sete lotes:
 
-Lote 1 - desde o açude do Chão Cimeiro até ao açude da Revessa, com uma extensão de 1090,5 m;
+Lote 1 - desde o açude do [nome] até ao açude da Revessa, com uma extensão de 1090,5 m;
 
 Lote 2 - desde o açude da Revessa até ao açude do Munho, com uma extensão de 1288,8 m;
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -444,7 +446,7 @@ b) Uma deficiência do regulamento ou das suas normas de execução.
 
 O presente Regulamento entra em vigor no dia seguinte ao da sua publicação.
 
-31 de outubro de 2014. - A Autoridade Aeronáutica Nacional, José António de Magalhães Araújo Pinheiro, general.
+31 de outubro de 2014. - A Autoridade Aeronáutica Nacional, [nome], general.
 
 ## ANEXO I — Requisitos essenciais de Aeronavegabilidade previstos no artigo 8.º
 

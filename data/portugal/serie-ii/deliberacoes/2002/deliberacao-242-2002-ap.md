@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 242/2002 - AP. - Por deliberações dos conselhos de administração da Administração Regional de Saúde do Norte e da Administração Regional de Saúde de Lisboa e Vale do Tejo, respectivamente de 12 de Setembro e de 10 de Outubro de 2001:
 
-José Joaquim Mota Lérias, assistente administrativo do Hospital de Santa Maria - colocado neste Centro Hospitalar em regime de requisição, com efeitos a 20 de Dezembro de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativo do Hospital de Santa Maria - colocado neste Centro Hospitalar em regime de requisição, com efeitos a 20 de Dezembro de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 27 de Dezembro de 2001. - O Presidente do Conselho de Administração, António Joaquim Sousa e Silva.

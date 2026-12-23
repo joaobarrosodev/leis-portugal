@@ -4,7 +4,7 @@ id: pt:dre:902227014:por
 title: Deliberação n.º 42/2025
 short_title: null
 summary: Nomeação, em regime de substituição, para cargo de direção intermédia de 2.º grau, como secretária do conselho diretivo
-  do Instituto de Informática, I.P., da licenciada Ana Rita da Silva Azevedo Barroso.
+  do Instituto de Informática, I.P., da licenciada [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Encontrando-se vago o cargo de Secretário do Conselho Diretivo, previsto no n.º 2 do artigo 13.º do [Decreto-Lei n.º 196/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2012-175335), de 23 de agosto e no n.º 3 do artigo 2.º dos Estatutos do Instituto de Informática, I. P., aprovados pela Portaria n.º 138/2013, de 2 de abril, o Conselho Diretivo delibera, nos termos e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o seguinte:
 
-1) Nomear, em regime de substituição, a licenciada Ana Rita da Silva Azevedo Barroso, como Secretária do Conselho Diretivo do Instituto de Informática, I. P., cargo de direção intermédia de 2.º grau, com efeitos a 16 de dezembro de 2024, por deter a competência técnica e a aptidão para o exercício das referidas funções, conforme evidencia a respetiva nota curricular anexa à presente Deliberação;
+1) Nomear, em regime de substituição, a licenciada [nome], como Secretária do Conselho Diretivo do Instituto de Informática, I. P., cargo de direção intermédia de 2.º grau, com efeitos a 16 de dezembro de 2024, por deter a competência técnica e a aptidão para o exercício das referidas funções, conforme evidencia a respetiva nota curricular anexa à presente Deliberação;
 
 2) O mencionado cargo tem as seguintes competências:
 
@@ -113,6 +115,6 @@ e) Coordenar a equipa de secretariado.
 
 Nota curricular
 
-Ana Rita da Silva Azevedo Barroso, nascida em [data], licenciada em Sociologia, pela Universidade Lusófona de Humanidades e Tecnologias, é técnica superior do mapa de pessoal do Instituto de Informática, I. P.. Iniciou funções em 1997, na Instância Nacional de Coordenação do Programa Comunitário para o Desenvolvimento da Formação Profissional Leonardo da Vinci, como secretária. De 1999 a 2001, no Ministério do Trabalho e da Solidariedade, Gabinete do Secretário de Estado do Trabalho e Formação e Gabinete do Ministro do Trabalho e da Solidariedade, secretária de Adjuntos e Assessores. De 2002 a 2008, no Instituto de Gestão do Fundo Social Europeu, secretária do Conselho Diretivo. De 2008 a 2011, no Ministério do Trabalho e da Solidariedade Social, Gabinete do Senhor Ministro e Gabinete da Senhora Ministra, secretária de Chefes de Gabinete. Em 2011, no Instituto de Informática, I. P., técnica na Área de Aquisições de Contratos. Em 2012, Instituto de Gestão do Fundo Social Europeu, I. P., técnica do Núcleo de Gestão Financeira e Patrimonial. Em 2013, no Instituto de Informática, I. P. - Departamento de Organização e Gestão de Pessoas, técnica na Área de Organização. Em 2015, Ministério do Ambiente - Secretaria-Geral - Unidade Ministerial de Compras, técnica da Divisão de Contratação Pública. De 2016 a 2021, Instituto de Informática, I. P. - Departamento de Organização e Gestão de Pessoas, técnica da Área de Organização. Em 2022, na Direção-Geral do Emprego e das Relações de trabalho - técnica na Divisão para a Promoção do Diálogo Social. Em 2023, na Autoridade Nacional de Segurança Rodoviária, técnica no Núcleo de Contratação Pública. Em 2024, no Instituto de Informática, I. P. - Departamento de Organização e Gestão de Pessoas, técnica na Área de Contratação Pública.
+[…]
 
 318501189

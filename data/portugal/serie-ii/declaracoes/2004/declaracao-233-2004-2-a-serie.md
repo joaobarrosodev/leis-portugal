@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 233/2004 (2.ª série)
 
-Declaração n.º 233/2004 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 01.13.14.00/01-04.PU, em 4 de Agosto de 2004, o Plano de Urbanização das Margens do Ave, no município de Santo Tirso, ratificada pela [Resolução do Conselho de Ministros n.º 131/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/131-2003-633277), publicada no Diário da República, 1.ª série-B, n.º 198, de 28 de Agosto de 2003.
+Declaração n.º 233/2004 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 01.13.14.00/01-04.PU, em 4 de Agosto de 2004, o Plano de Urbanização das Margens [nome], no município de Santo Tirso, ratificada pela [Resolução do Conselho de Ministros n.º 131/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/131-2003-633277), publicada no Diário da República, 1.ª série-B, n.º 198, de 28 de Agosto de 2003.
 
 10 de Agosto de 2004. - Pelo Director-Geral, o Subdirector-Geral, Jorge Reis Martins.

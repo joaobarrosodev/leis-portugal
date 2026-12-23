@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -276,7 +278,7 @@ Deste modo, atendendo às novas condições e procedimentos legais importa atual
 
 De salientar que embora as infraestruturas municipais no âmbito do parque das feiras e do mercado impliquem custos para a autarquia decorrentes da sua própria criação, remodelação e manutenção há todo um conjunto de benefícios/vantagens para a comunidade, na qual se encontra fortemente enraizado este tipo de atividades.
 
-Dando cumprimento ao estabelecido no n.º 3 do artigo 70.º e n.º 2 do artigo 79.º ambos do Regime Jurídico de Acesso e Exercício de Atividades de Comércio, Serviços e Restauração (RJACSR) aprovado pelo [Decreto-Lei n.º 10/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), de 16 de janeiro, foram enviadas cópias do Projeto de Regulamento à Associação Portuguesa para Defesa do Consumidor (DECO); à Federação Nacional das Associações de Feirantes, a qual remeteu para a Associação das Beiras afeirantesdasbeiras@sapo.pt; à Associação dos Vendedores Ambulantes Portugueses e à ACICB - Associação Comercial e Empresarial da Beira Baixa.
+Dando cumprimento ao estabelecido no n.º 3 do artigo 70.º e n.º 2 do artigo 79.º ambos do Regime Jurídico de Acesso e Exercício de Atividades de Comércio, Serviços e Restauração (RJACSR) aprovado pelo [Decreto-Lei n.º 10/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), de 16 de janeiro, foram enviadas cópias do Projeto de Regulamento à Associação Portuguesa para Defesa do Consumidor (DECO); à Federação Nacional das Associações de Feirantes, a qual remeteu para a Associação das Beiras [número]; à Associação dos Vendedores Ambulantes Portugueses e à ACICB - Associação Comercial e Empresarial da Beira Baixa.
 
 O Regulamento será divulgado na página da internet da Câmara Municipal e no "Balcão do Empreendedor", conforme estipula o n.º 4 do artigo 70.º e o n.º 4 do artigo 79.º do Anexo do [Decreto-Lei n.º 10/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), de 16 de janeiro.
 

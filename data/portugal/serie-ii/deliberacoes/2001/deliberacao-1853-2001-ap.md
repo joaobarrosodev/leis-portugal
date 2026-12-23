@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1853/2001 - AP. - Por deliberação de 31 de Agosto de 2001 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Anabela Costa Azevedo Coutinho e Domingos Teixeira, assistente administrativa, pertencente ao quadro de pessoal da Direcção-Geral das Condições do Trabalho/delegação da Figueira da Foz - autorizada a sua transferência para o Centro de Saúde da Figueira da Foz, em lugar vago do quadro de pessoal da ARS do Centro/Sub-Região de Saúde de Coimbra, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, publicada no Diário da República, 1.ª série-B, n.º 302, de 31 de Dezembro de 1996. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa, pertencente ao quadro de pessoal da Direcção-Geral das Condições do Trabalho/delegação da Figueira da Foz - autorizada a sua transferência para o Centro de Saúde da Figueira da Foz, em lugar vago do quadro de pessoal da ARS do Centro/Sub-Região de Saúde de Coimbra, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, publicada no Diário da República, 1.ª série-B, n.º 302, de 31 de Dezembro de 1996. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 1 de Outubro de 2001. - A Coordenadora Sub-Regional, Maria Hermínia Trindade Simões.

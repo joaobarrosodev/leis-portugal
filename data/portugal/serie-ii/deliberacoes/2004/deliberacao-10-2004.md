@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Ao então gestor, ora director, foram fixadas, nessas deliberações, as respect
 
 Face à nomeação de um novo director, importa, assim, delegar as competências necessárias ao exercício das referidas funções.
 
-Nestes termos, a comissão executiva, ao abrigo do disposto no artigo 12.º, n.º 2, do Estatuto do Instituto do Emprego e Formação Profissional, aprovado pelo [Decreto-Lei n.º 247/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1985-182655), de 12 de Julho de 1985, na redacção resultante do [Decreto-Lei n.º 374/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-1997-419387), de 23 de Dezembro de 1997, e no artigo 35.º, n.º 2, do Código do Procedimento Administrativo, delibera delegar, sem prejuízo do direito de avocação, no director da Estrutura de Gestão para o Programa REDE (EG - REDE), engenheiro Francisco Dinis Melo Vasconcelos, competência para:
+Nestes termos, a comissão executiva, ao abrigo do disposto no artigo 12.º, n.º 2, do Estatuto do Instituto do Emprego e Formação Profissional, aprovado pelo [Decreto-Lei n.º 247/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1985-182655), de 12 de Julho de 1985, na redacção resultante do [Decreto-Lei n.º 374/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-1997-419387), de 23 de Dezembro de 1997, e no artigo 35.º, n.º 2, do Código do Procedimento Administrativo, delibera delegar, sem prejuízo do direito de avocação, no director da Estrutura de Gestão para o Programa REDE (EG - REDE), engenheiro [nome], competência para:
 
 a) Assinar a correspondência e expediente necessários ao bom funcionamento do Subprograma em actos de gestão corrente, cumprindo as normas legais e de relacionamento interinstitucional, com excepção da correspondência e demais documentos destinados aos órgãos de soberania e respectivos titulares, às entidades e organismos internacionais, ao Provedor de Justiça, aos tribunais e às confederações patronais e sindicais;
 
@@ -138,4 +140,4 @@ m) Autorizar a utilização de automóvel próprio nas deslocações em serviço
 
 § 7.º A presente delegação de competências é de aplicação imediata, considerando-se expressamente ratificados pela comissão executiva os actos que se mostrem conformes praticados pela delegatário até à presente data.
 
-26 de Novembro de 2003. - Pela Comissão Executiva, o Director de Serviços, Antero Brotas.
+26 de Novembro de 2003. - Pela Comissão Executiva, o Director de Serviços, [nome].

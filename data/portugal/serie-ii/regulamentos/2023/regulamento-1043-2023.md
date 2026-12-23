@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -262,7 +264,7 @@ c) Licenças da classe G e H: o dobro da taxa N de profilaxia médica.
 
 2 - A fórmula de cálculo é a seguinte:
 
-TCI = TOI*VH + (CT/N)*TOI
+TCI = [nome] + (CT/N)*TOI
 
 TOI: tempo de ocupação das instalações arredondado, à unidade, por excesso;
 

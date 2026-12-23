@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 761/2009
 
-Foi publicado no Diário da República, 2.ª Série, n.º 30, de 12 de Fevereiro de 2009 a nomeação de Ricardo José Jacinto do Nascimento na categoria de operário principal da carreira de mecânico do grupo de pessoal operário altamente qualificado.
+Foi publicado no Diário da República, 2.ª Série, n.º 30, de 12 de Fevereiro de 2009 a nomeação de [nome] na categoria de operário principal da carreira de mecânico do grupo de pessoal operário altamente qualificado.
 
 No mesmo aviso deverá constar o seguinte parágrafo:
 

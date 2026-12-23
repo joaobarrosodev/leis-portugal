@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 242/2005 - AP. - Por deliberação de 7 de Dezembro de 2004 d
 
 Centro de Saúde de Paredes e Rebordosa/Unidade de Rebordosa:
 
-António Augusto Martins Brandão - início em 23 de Agosto de 2004.
+[nome] - início em 23 de Agosto de 2004.
 
-Cláudia Sofia Coutinho Santos Ferreira - início em 30 de Setembro de 2004.
+[nome] - início em 30 de Setembro de 2004.
 
-Maria Manuela Silva Pimentel - início em 6 de Setembro de 2004.
+[nome] - início em 6 de Setembro de 2004.
 
-Sílvia Carvalhosa Badim - início em 23 de Agosto de 2004.
+[nome] - início em 23 de Agosto de 2004.
 
 6 de Janeiro de 2005. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

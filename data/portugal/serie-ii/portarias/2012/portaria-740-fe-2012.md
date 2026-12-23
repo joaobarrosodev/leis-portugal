@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 # Portaria n.º 740-FE/2012
 
-O Quartel de Santo Ovídio, construído em 1790 para o 2.º Regimento de Infantaria do Porto com projeto atribuído ao engenheiro Reinaldo Oudinot (1747-1807), foi o primeiro edifício militar construído de raiz no Porto, na época Moderna.
+O Quartel de Santo Ovídio, construído em 1790 para o 2.º Regimento de Infantaria do Porto com projeto atribuído ao engenheiro [nome] (1747-1807), foi o primeiro edifício militar construído de raiz no Porto, na época Moderna.
 
-Assinalando um novo eixo de expansão da cidade para os arrabaldes rurais a norte e oeste, a sua construção inscreve-se no plano de renovação urbanística concebido por João de Almada e Melo e realizado através da Junta de Obras Públicas. O caráter utilitário do edifício e os seus objetivos funcionais, transcritos na simplicidade da planta e da organização dos seus volumes constitutivos, revelam, também, o pleno domínio de uma linguagem neoclassicizante que por essa altura se impunha no Porto, revogando em definitivo as convenções da arquitetura barroca e rococó.
+Assinalando um novo eixo de expansão da cidade para os arrabaldes rurais a norte e oeste, a sua construção inscreve-se no plano de renovação urbanística concebido por [nome] e realizado através da Junta de Obras Públicas. O caráter utilitário do edifício e os seus objetivos funcionais, transcritos na simplicidade da planta e da organização dos seus volumes constitutivos, revelam, também, o pleno domínio de uma linguagem neoclassicizante que por essa altura se impunha no Porto, revogando em definitivo as convenções da arquitetura barroca e rococó.
 
 É de assinalar, ainda, o seu valor de memória enquanto palco de acontecimentos políticos de especial importância simbólica - foco de revolta contra os franceses, ligação à Revolução Liberal de 1820, às primeiras sedições republicanas de 1890 e ao 25 de Abril de 1974.
 

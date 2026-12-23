@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ Nos termos do disposto nos artigos 44.º a 50.º do Código do Procedimento Admi
 
 Através do Despacho n.º 1567/2024, de 8 de fevereiro, a Direção Executiva do Serviço Nacional de Saúde, I. P., procedeu à designação dos membros dos órgãos de gestão da Unidade Local Entre o Douro e Vouga, EPE, nos termos do disposto nos artigos 69.º, 70.º e 77.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, e do Estatuto do Gestor Público, aprovado pelo [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março.
 
-Assim, foi renovado o exercício de funções de José Miguel Dias Paiva e Costa, no cargo de Presidente do Conselho de Administração, de Carlos Manuel Ferreira Carvalho, no cargo de Diretor Clínico para a área dos cuidados de saúde hospitalares, de Sara Cristina da Silva Pereira, no cargo de Enfermeira diretora, e de Rita Manuela Lopes Moutinho, no cargo de Vogal Executiva com o pelouro financeiro, cargos para os quais tinham sido nomeados pelo Despacho n.º 2534/2020, publicado no Diário da República, 2.ª série, n.º 38, de 24 de fevereiro. Em paralelo, procedeu, ainda, à designação dos restantes membros do Conselho de Administração, Marisa de Fátima Lemos Carvalho no cargo de Diretora clínica para a área dos cuidados de saúde primários e Paulo Filipe de Almeida e Silva Diz no cargo de Vogal Executivo.
+Assim, foi renovado o exercício de funções de José Miguel Dias Paiva e Costa, no cargo de Presidente do Conselho de Administração, de [nome], no cargo de Diretor Clínico para a área dos cuidados de saúde hospitalares, de [nome], no cargo de Enfermeira diretora, e de [nome], no cargo de Vogal Executiva com o pelouro financeiro, cargos para os quais tinham sido nomeados pelo Despacho n.º 2534/2020, publicado no Diário da República, 2.ª série, n.º 38, de 24 de fevereiro. Em paralelo, procedeu, ainda, à designação dos restantes membros do Conselho de Administração, [nome] no cargo de Diretora clínica para a área dos cuidados de saúde primários e [nome] no cargo de Vogal Executivo.
 
 Neste âmbito, tendo em consideração a renovação do exercício das funções, e com vista a melhor execução administrativa e financeira corrente da ULSEDV, através da presente informação, propõe-se, até homologação do Regulamento Interno pela Tutela, que sejam mantidos os poderes anteriormente delegados em sede de reunião de 5 de março de 2020, conforme [Deliberação n.º 500/2020](https://diariodarepublica.pt/dr/detalhe/deliberacao/500-2020-132138979), publicada no Diário da República, 2.ª série, de 21 de abril de 2020, com as alterações introduzidas pela deliberação do Conselho de Administração de 18 de novembro de 2021 e 21 de setembro de 2023, nos termos do artigo 76.º do Estatuto do Serviço Nacional de Saúde, em:
 
@@ -187,7 +189,7 @@ g) Autorizar os pedidos de concessão de horário para a amamentação e acompan
 
 h) Elaborar propostas referentes à gestão do pessoal assistente técnico, designadamente participar no processo de admissão e de mobilidade desses profissionais dos serviços por si acompanhados.
 
-2 - Competências do Diretor Clínico para a área dos cuidados de saúde hospitalares, Dr. Carlos Carvalho:
+2 - Competências do Diretor Clínico para a área dos cuidados de saúde hospitalares, Dr. [nome]:
 
 2.1 - Ao Diretor Clínico compete a direção de produção clínica da ULSEDV, que compreende a coordenação da assistência prestada aos doentes no âmbito das unidades de prestação de cuidados hospitalares e a qualidade, correção e prontidão dos cuidados de saúde prestados, designadamente:
 
@@ -251,7 +253,7 @@ Unidade de Gestão Cirúrgica;
 
 Centro de Estudos Clínicos.
 
-3 - Competências da Diretora Clínica para a área dos cuidados de saúde primários, Dr.ª Marisa de Fátima Lemos Carvalho:
+3 - Competências da Diretora Clínica para a área dos cuidados de saúde primários, Dr.ª [nome]:
 
 3.1 - À Diretora Clínica compete a direção dos cuidados de saúde primários da ULSEDV, que compreende a coordenação da assistência prestada aos doentes no âmbito das unidades prestadoras de cuidados de saúde primários e a qualidade, correção e prontidão dos cuidados de saúde prestados, designadamente:
 
@@ -303,7 +305,7 @@ Serviço Social;
 
 Serviço de Psicologia.
 
-4 - Competências da Enfermeira Diretora, Enf.ª Sara Pereira:
+4 - Competências da Enfermeira Diretora, Enf.ª [nome]:
 
 4.1 - Compete à Enfermeira Diretora a coordenação técnica da atividade de enfermagem da ULSEDV, velando pela sua qualidade, designadamente:
 
@@ -357,7 +359,7 @@ Centro de Formação;
 
 Serviço de Gestão de Doentes e Arquivo.
 
-5 - Competências do Vogal Executivo, Dr.ª Rita Moutinho:
+5 - Competências do Vogal Executivo, Dr.ª [nome]:
 
 5.1 - De acordo com as diretivas do Conselho de Administração, compete a este Vogal Executivo coordenar e realizar a gestão dos departamentos e serviços abaixo referidos, praticando para tal os atos considerados necessários, desde que não constituam competências exclusivas de outros membros e ou do Conselho de Administração:
 
@@ -411,7 +413,7 @@ Serviço Farmacêutico;
 
 Serviço de Logística e Imobilizado.
 
-6 - Competências do Vogal Executivo, Dr. Paulo Diz:
+6 - Competências do Vogal Executivo, Dr. [nome]:
 
 6.1 - De acordo com as diretivas do Conselho de Administração, compete a este Vogal Executivo coordenar e realizar a gestão dos cuidados de saúde primários.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Regulamento n.º 1030/2016
 
-Paulo César Sanches Casinhas da Silva Vistas, licenciado em Gestão, Presidente da Câmara Municipal de Oeiras
+[nome], licenciado em Gestão, Presidente da Câmara Municipal de Oeiras
 
 Faz público que a Assembleia Municipal de Oeiras aprovou na sessão extraordinária n.º 17, realizada em 18 de julho de 2016, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º da Lei 75/13, de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 29 de junho de 2016, a Alteração ao Regulamento de Permissões Administrativas, Taxas e Outras Receitas do Município de Oeiras e Tabela de Taxas e Outras Receitas do Município de Oeiras (Anexo I), que seguidamente se transcreve:
 

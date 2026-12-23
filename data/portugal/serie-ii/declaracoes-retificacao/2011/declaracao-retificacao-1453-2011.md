@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1453/2011
 
-Por ter saído com inexactidão o aviso n.º 17 798/2011, publicado no Diário da República, 2.ª série, n.º 174, de 9 de Setembro de 2011, procede-se à sua rectificação. Assim, onde se lê «Alexandre Miguel Simões Fernandes (com a remuneração correspondente à da 1.ª posição, nível 1, da tabela remuneratória única» deve ler-se «Alexandre Miguel Simões Fernandes (com a remuneração correspondente à da 2.ª posição, nível 2, da tabela remuneratória única».
+Por ter saído com inexactidão o aviso n.º 17 798/2011, publicado no Diário da República, 2.ª série, n.º 174, de 9 de Setembro de 2011, procede-se à sua rectificação. Assim, onde se lê «[nome] (com a remuneração correspondente à da 1.ª posição, nível 1, da tabela remuneratória única» deve ler-se «[nome] (com a remuneração correspondente à da 2.ª posição, nível 2, da tabela remuneratória única».
 
 13 de Setembro de 2011. - O Presidente do Conselho de Administração, José Gonçalves.
 

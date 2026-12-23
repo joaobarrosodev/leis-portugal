@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -131,7 +133,7 @@ Joaquim Luís Nobre Pereira, Presidente da Câmara Municipal de Viana do Castelo
 
 Mais se informa que o presente Projeto de Regulamento está disponível para consulta no Serviço de Atendimento ao Município (SAM) desta Câmara Municipal, sito no Passeio das Mordomas da Romaria, durante o horário de expediente, bem como na página eletrónica do município, www.cm-viana-castelo.pt.
 
-As sugestões deverão ser formuladas por escrito, dirigidas ao Presidente da Câmara Municipal de Viana do Castelo, podendo ser apresentadas no SAM da Câmara Municipal, enviadas por correio para a Câmara Municipal de Viana do Castelo, Passeio das Mordomas da Romaria, 4904-877 Viana do Castelo, ou por correio eletrónico, para consultapublica@cm-viana-castelo.pt, dentro do prazo suprarreferido.
+As sugestões deverão ser formuladas por escrito, dirigidas ao Presidente da Câmara Municipal de Viana do Castelo, podendo ser apresentadas no [nome], enviadas por correio para a Câmara Municipal de Viana do Castelo, Passeio das Mordomas da Romaria, 4904-877 Viana do Castelo, ou por correio eletrónico, para consultapublica@cm-viana-castelo.pt, dentro do prazo suprarreferido.
 
 Projeto de Alteração ao Regulamento de Liquidação e Cobrança de Taxas Municipais
 
@@ -147,7 +149,7 @@ Finalmente, transferiu, de igual modo, para os órgãos municipais, a competênc
 
 Importa, pois, proceder à necessária alteração do Regulamento de Liquidação e Cobrança de Taxas Municipais, ainda, a ligeiros acertos, sem conteúdo substancial, de algumas taxas da tabela.
 
-Importa também, nesta oportunidade, proceder à atualização das taxas de acordo com o n.º 2 do artigo 2.º do Regulamento, por aplicação do índice de inflação publicado pelo Instituto Nacional de Estatísticas, e, ainda, prever taxas inerentes à contrapartida de outros equipamentos do Município, nomeadamente: Casa Mortuária, Canil/Gatil, Estádio Municipal Manuela Machado (Campo de Relva Natural e Outras Instalações) e Centro de Monitorização e Interpretação (CMIA).
+Importa também, nesta oportunidade, proceder à atualização das taxas de acordo com o n.º 2 do artigo 2.º do Regulamento, por aplicação do índice de inflação publicado pelo Instituto Nacional de Estatísticas, e, ainda, prever taxas inerentes à contrapartida de outros equipamentos do Município, nomeadamente: Casa Mortuária, Canil/Gatil, Estádio Municipal Manuela [nome] (Campo de Relva Natural e Outras Instalações) e Centro de Monitorização e Interpretação (CMIA).
 
 ###### Artigo 1.º — Lei habilitante
 
@@ -181,9 +183,9 @@ Estão sujeitos ao pagamento das taxas previstas no Capítulo VII, quadro xxii, 
 
 Artigo 74.º-A
 
-Estádio Manuela Machado (campo de relva/outras instalações e pista de atletismo)
+Estádio [nome] (campo de relva/outras instalações e pista de atletismo)
 
-1 - A utilização do Estádio Manuela Machado, está sujeito às taxas previstas no Capítulo X, quadro xxxiii, da tabela anexa ao presente Regulamento.
+1 - A utilização do Estádio [nome], está sujeito às taxas previstas no Capítulo X, quadro xxxiii, da tabela anexa ao presente Regulamento.
 
 2 - As Taxas referidas são devidas por hora em todos os períodos em que a instalação está aberta.
 
@@ -578,7 +580,7 @@ Tabela de liquidação de taxas e licenças municipais
 |  | XXVIII | Guarda de volumes e bagagens |  |
 |  |  | 1 - Guarda de volumes achados no Terminal Rodoviário - Por dia... | 1,48 (euro) |
 | X |  | Utilização de equipamentos desportivos e de lazer |  |
-|  | XXIX | Piscina Municipal do Atlântico - Joaquim Batista Alves e de Barroselas |  |
+|  | XXIX | Piscina Municipal do Atlântico - [nome] |  |
 |  |  | 1 - Inscrição Anual... | 7,33 (euro) |
 |  |  | 2 - Renovação Anual... | 5,08 (euro) |
 |  |  | 3 - Cartão 2.ª Via... | 7,33 (euro) |
@@ -645,7 +647,7 @@ Tabela de liquidação de taxas e licenças municipais
 |  |  | 7 - Utilização por Escolas do 2.º e 3.º ciclos do Ensino Básico, Secundário e Superior: |  |
 |  |  | 7.1 - Por pista... | 4,53 (euro) |
 |  |  | 8 - Banhos/balneários... | 1,71 (euro) |
-|  | XXXI | Pavilhão Desportivo Municipal de Santa Maria Maior,José Natário, do Atlântico, Monte da Ola,Pintor José de Brito, David Freitas, Nicolau Veríssimo |  |
+|  | XXXI | Pavilhão Desportivo Municipal de Santa Maria Maior,[nome], do Atlântico, Monte da Ola,[nome], [nome], [nome] |  |
 |  |  | 1 - Utilização por clubes/associações do concelho c/ treino de formação e aprendizagem: |  |
 |  |  | 1.1 - Espaço 3/3 em período diurno e noturno... | 1,71 (euro) |
 |  |  | 2 - Utilização por clubes/associações fora do concelho c/ treino de formação e aprendizagem: |  |
@@ -682,7 +684,7 @@ Tabela de liquidação de taxas e licenças municipais
 |  |  | 8 - Escolas do 2.º e 3.º Ciclos do ensino Básico, Secundário e Superior: |  |
 |  |  | 8.1 - Espaço 3/3... | 17,78 (euro) |
 |  |  | 9 - Banhos/balneários... | 1,71 (euro) |
-|  | XXXII | Pavilhão Desportivo Mestre Luís Braga, Frei Bartolomeu dos Mártires, Barroselas, Abelheira e Foz do Neiva |  |
+|  | XXXII | Pavilhão Desportivo Mestre [nome], [nome], Barroselas, Abelheira e Foz do Neiva |  |
 |  |  | 1 - Utilização por clubes/associações do Concelho com treino de formação e aprendizagem: |  |
 |  |  | 1.1 - Em período diurno e noturno: |  |
 |  |  | 1.1.1 - Polidesportivo Espaço 2/2... | 1,14 (euro) |
@@ -727,7 +729,7 @@ Tabela de liquidação de taxas e licenças municipais
 |  |  | 7.3 - Sala de armas... | 7,52 (euro) |
 |  |  | 7.4 - Squash... | 3,77 (euro) |
 |  |  | 8 - banhos/balneários... | 1,71 (euro) |
-|  | XXXIII | Estádio Municipal Manuela Machado (Campo de Relva Natural e Outras Instalações) |  |
+|  | XXXIII | Estádio Municipal Manuela [nome] (Campo de Relva Natural e Outras Instalações) |  |
 |  |  | 1 - Utilização por clubes/associações com atividades de aprendizagem, formação e competição, valor hora: |  |
 |  |  | 1.1 - Em período diurno... | Isento |
 |  |  | 1.1.1 - Campo de relva natural (seniores). |  |
@@ -761,7 +763,7 @@ Tabela de liquidação de taxas e licenças municipais
 |  |  | 8.1 - Jacuzzi (uso individual) - 1 utilização... | 2,66 (euro) |
 |  |  | 8.2 - Jacuzzi (uso individual) - 15 utilizações... | 31,93 (euro) |
 |  |  | 8.3 - Jacuzzi (uso individual) - 30 utilizações... | 58,54 (euro) |
-|  |  | Estádio Municipal Manuela Machado (Pista de Atletismo). |  |
+|  |  | Estádio Municipal Manuela [nome] (Pista de Atletismo). |  |
 |  |  | 1 - Utilização por clubes/associações com atividades de aprendizagem, formação e competição: |  |
 |  |  | 1.1 - Em período diurno: |  |
 |  |  | 1.1.1 - Grupos até 30 praticantes (mensal)... | 31,93 (euro) |
@@ -821,7 +823,7 @@ Tabela de liquidação de taxas e licenças municipais
 |  |  | Horário normal (10h00 às 13h00 e 14h00 às 18h00), por períodos 4 horas ou fração... | 213,40 (euro) |
 |  |  | Em horário extraordinário, por dia... | 640,16 (euro) |
 |  |  | Sábado, Domingos e feriados, por períodos 4 horas ou fração... | 426,76 (euro) |
-|  |  | Cedência da sala Couto Viana da Biblioteca Municipal: |  |
+|  |  | Cedência da sala [nome]: |  |
 |  |  | De Segunda a Sexta: |  |
 |  |  | Horário normal (9h00 às 17h00), por dia... | 341,41 (euro) |
 |  |  | Em horário extraordinário, por dia... | 512,12 (euro) |

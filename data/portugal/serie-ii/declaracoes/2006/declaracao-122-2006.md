@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 122/2006
 
-Por despacho do Ministro de Estado e da Administração Interna de 26 de Junho de 2006, foi punido com a pena disciplinar de 30 dias de suspensão, por violação dos artigos 11.º, n.os 1, alínea a), e 2, alínea c), e 12.º, n.os 1 e 2, alínea b), 14.º, n.os 1 e 2, alínea a), e 17.º, n.os 1 e 2, alínea a), todos do RDGNR ([Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro), previsto e punido pelas disposições conjugadas dos artigos 30.º e 41.º, n.os 1 e 2, alínea b), ambos do RDGNR, o soldado n.º 1990940, António Jorge Cosme Santos, do Grupo Territorial de Penafiel, da Brigada n.º 4 da Guarda Nacional Republicana, suspendendo a execução da referida pena pelo período de um ano, nos termos do artigo 44.º, n.º 1, do RDGNR.
+Por despacho do Ministro de Estado e da Administração Interna de 26 de Junho de 2006, foi punido com a pena disciplinar de 30 dias de suspensão, por violação dos artigos 11.º, n.os 1, alínea a), e 2, alínea c), e 12.º, n.os 1 e 2, alínea b), 14.º, n.os 1 e 2, alínea a), e 17.º, n.os 1 e 2, alínea a), todos do RDGNR ([Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro), previsto e punido pelas disposições conjugadas dos artigos 30.º e 41.º, n.os 1 e 2, alínea b), ambos do RDGNR, o soldado n.º [número], [nome], do Grupo Territorial de Penafiel, da Brigada n.º 4 da Guarda Nacional Republicana, suspendendo a execução da referida pena pelo período de um ano, nos termos do artigo 44.º, n.º 1, do RDGNR.
 
 Esta declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento.
 

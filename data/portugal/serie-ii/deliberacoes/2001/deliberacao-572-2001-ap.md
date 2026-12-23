@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 572/2001 - AP. - Por deliberação de 14 de Fevereiro de 2001 do conselho de administração da Unidade Local de Saúde de Matosinhos:
 
-Pedro José Lobo Magalhães Gonçalves, assistente de cirurgia geral - promovido a assistente graduado, através do processo de avaliação curricular, com efeitos reportados a 21 de Junho de 2000. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente de cirurgia geral - promovido a assistente graduado, através do processo de avaliação curricular, com efeitos reportados a 21 de Junho de 2000. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 15 de Janeiro de 2001. - O Vogal Executivo, Pedro Esteves.

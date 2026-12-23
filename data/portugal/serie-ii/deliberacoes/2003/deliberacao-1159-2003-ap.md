@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Deliberação n.º 1159/2003 - AP. - Por deliberação de 13 de Agosto de 2002 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, foi autorizada a concessão de regimes de horário acrescido para o Centro de Saúde da Amora, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, conjugado com o estabelecido no Despacho n.º 3/92, de 5 de Fevereiro, do Secretário de Estado Adjunto do Ministro da Saúde, tendo sido atribuídas às profissionais a seguir indicadas, com efeitos a 1 de Agosto de 2003, as concessões do referido regime de trabalho:
 
-Delmina Conceição Carvalho Moreira - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Manuela P. Fernandes Leal - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Zélia Cristina Gonçalves Cardoso - enfermeira graduada.
+[nome] - enfermeira graduada.
 
 (Não carece de fiscalização prévia.)
 

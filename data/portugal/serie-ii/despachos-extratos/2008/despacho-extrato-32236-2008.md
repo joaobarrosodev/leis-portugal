@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3656873:por
 title: Despacho (extracto) n.º 32236/2008
 short_title: null
-summary: Nomeação definitiva da professora auxiliar Doutora Lina Maria Gaspar Morgado
+summary: Nomeação definitiva da professora auxiliar [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Despacho (extracto) n.º 32236/2008
 
-Por despacho reitoral de 02 de Dezembro de 2008, foi a Doutora Lina Maria Gaspar Morgado, professora auxiliar, de nomeação provisória, em regime de contrato administrativo de provimento nesta Universidade, nomeado definitivamente na mesma categoria, com efeitos a partir de 13 de Janeiro de 2008.
+Por despacho reitoral de 02 de Dezembro de 2008, foi a Doutora [nome], professora auxiliar, de nomeação provisória, em regime de contrato administrativo de provimento nesta Universidade, nomeado definitivamente na mesma categoria, com efeitos a partir de 13 de Janeiro de 2008.
 
 Relatório a que se refere o n.º 2 do artigo 25.º do Estatuto da Carreira Docente Universitária, publicado em anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho
 
-Considerando a actividade científica e pedagógica desenvolvida no quinquénio de 2004 a 2009, descrita no relatório apresentado pela Doutora Lina Maria Gaspar Morgado, professora auxiliar da Universidade Aberta, e tendo sido ponderados os pareceres circunstanciados e fundamentados acerca do referido relatório, elaborados e subscritos pelos Doutores Paulo Maria Bastos da Silva Dias, Professor Catedrático do Instituto de Educação e Psicologia da Universidade do Minho e Hermano Duarte de Almeida e Carmo, Professor Catedrático da Universidade Aberta, os professores catedráticos, associados e auxiliares com nomeação definitiva da Universidade Aberta, em exercício efectivo de funções e presentes na reunião do conselho científico de 20 de Novembro do corrente ano deliberaram, por unanimidade, a favor da nomeação definitiva da Doutora Lina Maria Gaspar Morgado.
+Considerando a actividade científica e pedagógica desenvolvida no quinquénio de 2004 a 2009, descrita no relatório apresentado pela Doutora [nome], professora auxiliar da Universidade Aberta, e tendo sido ponderados os pareceres circunstanciados e fundamentados acerca do referido relatório, elaborados e subscritos pelos Doutores [nome], Professor Catedrático do Instituto de Educação e Psicologia da Universidade do Minho e [nome], Professor Catedrático da Universidade Aberta, os professores catedráticos, associados e auxiliares com nomeação definitiva da Universidade Aberta, em exercício efectivo de funções e presentes na reunião do conselho científico de 20 de Novembro do corrente ano deliberaram, por unanimidade, a favor da nomeação definitiva da Doutora [nome].
 
 20 de Novembro de 2008. - O Presidente do Conselho Científico, João Luís Cardoso.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1685/2003. - Por deliberação do conselho de administração de 25 de Setembro de 2003:
 
-Orlando de Jesus Ascenção Pinto, técnico de diagnóstico e terapêutica de 2.ª classe, profissão de radiologia do Hospital Garcia de Orta, S. A. - nomeado definitivamente, na sequência de concurso interno geral, técnico de diagnóstico e terapêutica de 2.ª classe, profissão de radiologia, do quadro de pessoal do Hospital de Nossa Senhora do Rosário, S. A., Barreiro, com efeitos à data de aceitação.
+[nome], técnico de diagnóstico e terapêutica de 2.ª classe, profissão de radiologia do Hospital Garcia de Orta, S. A. - nomeado definitivamente, na sequência de concurso interno geral, técnico de diagnóstico e terapêutica de 2.ª classe, profissão de radiologia, do quadro de pessoal do Hospital de Nossa Senhora do Rosário, S. A., Barreiro, com efeitos à data de aceitação.
 
 8 de Outubro de 2003. - A Administradora Executiva, Izabel Pinto Monteiro.

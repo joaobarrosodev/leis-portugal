@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Quadro de Oficiais PA
 
 ALF GRAD TEN, os:
 
-TEN RHL-OFI 132108 A Hugo Pedro dos Santos AFA
+TEN RHL-OFI [número] A [nome]
 
-TEN RHL-OFI 132109 K Pedro Dinis Rognes Peres Resendes COFA
+TEN RHL-OFI [número] K [nome]
 
 ALF, o:
 
-ALF PA-OFI 133186 J Bruno Luís Salvador Domingos BA1
+ALF PA-OFI [número] J [nome] BA1
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2007.
 

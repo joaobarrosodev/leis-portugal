@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 877/2001 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, proferida por delegação e com a anuência das instituições envolvidas:
 
-Edite Guerra Sampaio, auxiliar de acção médica principal - autorizada a transferência do quadro de pessoal do Hospital de Pulido Valente para a Maternidade do Dr. Alfredo da Costa, com a mesma categoria, escalão e índice, nos termos do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na nova redacção introduzida pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com produção de efeitos a paritr de 1 de Maio de 2001.
+[nome], auxiliar de acção médica principal - autorizada a transferência do quadro de pessoal do Hospital de Pulido Valente para a Maternidade do Dr. Alfredo da Costa, com a mesma categoria, escalão e índice, nos termos do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na nova redacção introduzida pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com produção de efeitos a paritr de 1 de Maio de 2001.
 
 4 de Abril de 2001. - O Administrador-Delegado, Leonel Rodrigues.

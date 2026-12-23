@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1648/2006
 
-Por deliberação de 9 de Setembro de 2005 do conselho de administração da Administração Regional de Saúde do Norte, foi autorizada a passagem ao regime de dedicação exclusiva de quarenta e duas horas de trabalho semanal a Márcia Osório Milet, clínica geral do Centro de Saúde de Braga. Este regime produz efeitos a partir de 1 de Novembro de 2006.
+Por deliberação de 9 de Setembro de 2005 do conselho de administração da Administração Regional de Saúde do Norte, foi autorizada a passagem ao regime de dedicação exclusiva de quarenta e duas horas de trabalho semanal a [nome], clínica geral do Centro de Saúde de Braga. Este regime produz efeitos a partir de 1 de Novembro de 2006.
 
 2 de Novembro de 2006. - O Coordenador, José Agostinho Dias de Castro e Freitas.

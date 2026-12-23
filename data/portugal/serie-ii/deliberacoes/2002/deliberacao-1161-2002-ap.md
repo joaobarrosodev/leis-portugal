@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1161/2002 - AP
 
-Deliberação n.º 1161/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 1 de Abril de 2002 e a requerimento da interessada Madalena Umbelina Ramalho Gomes Ferreira, enfermeira especialista do quadro deste Centro Hospitalar, foi anulada a concessão da prática de horário acrescido, que deveria iniciar em 1 de Abril .
+Deliberação n.º 1161/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 1 de Abril de 2002 e a requerimento da interessada [nome], enfermeira especialista do quadro deste Centro Hospitalar, foi anulada a concessão da prática de horário acrescido, que deveria iniciar em 1 de Abril .
 
 24 de Abril de 2002. - O Director, Jorge Manuel Simões Guerra e Paz.

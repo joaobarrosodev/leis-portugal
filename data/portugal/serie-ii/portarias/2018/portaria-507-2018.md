@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ O Santuário de Nossa Senhora de Porto de Ave resultou da ampliação, em meados
 
 Este complexo religioso integra a igreja, implantada na cota mais baixa do conjunto, um escadório, que parte do adro do templo e define o percurso ascensional de peregrinação inaugurado por um oratório-baldaquino, oito capelas de planta hexagonal com esculturas de vulto representando cenas da Vida da Virgem e da Infância de Jesus, mediadas por patamares arborizados, jardins, lagos e fontes, e uma série de edifícios de apoio aos peregrinos, incluindo o edifício do recolhimento feminino e a Capela de Nossa Senhora da Boa Morte e os edifícios oitocentistas dos Quartéis, originalmente destinados a alojamento de romeiros e do corpo da guarda da romaria.
 
-A planimetria do recinto, de evidente gosto barroco e modelo típico da época, aproxima-o dos característicos santuários erguidos na região de Braga pelo arquiteto André Soares, certamente inspiradores deste projeto mais modesto. O Santuário de Nossa Senhora de Porto de Ave é um bom exemplo da arquitetura religiosa e das formas de devoção locais, cuja romaria anual ainda hoje atrai grande número de assistentes, conjugando celebrações sagradas e manifestações profanas.
+A planimetria do recinto, de evidente gosto barroco e modelo típico da época, aproxima-o dos característicos santuários erguidos na região de Braga pelo arquiteto [nome], certamente inspiradores deste projeto mais modesto. O Santuário de Nossa Senhora de Porto de Ave é um bom exemplo da arquitetura religiosa e das formas de devoção locais, cuja romaria anual ainda hoje atrai grande número de assistentes, conjugando celebrações sagradas e manifestações profanas.
 
 A classificação do Santuário de Nossa Senhora do Porto de Ave reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/web/guest/pesquisa/-/search/629790/details/normal?l=1), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico ou religioso, ao seu interesse como testemunho notável de vivências e factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e paisagística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

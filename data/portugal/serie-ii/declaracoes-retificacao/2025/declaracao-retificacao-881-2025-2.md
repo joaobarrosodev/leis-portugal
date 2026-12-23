@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:936527026:por
 title: Declaração de Retificação n.º 881/2025/2
 short_title: null
-summary: Retifica o Despacho n.º 10602/2025, de 9 de setembro, que designa Luís Miguel da Silva Pardal Lampreia motorista
-  no Gabinete do Secretário de Estado da Presidência.
+summary: Retifica o Despacho n.º 10602/2025, de 9 de setembro, que designa [nome] motorista no Gabinete do Secretário de Estado
+  da Presidência.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ Ao abrigo do disposto na alínea f) do n.º 3 do artigo 5.º do anexo i do [Decr
 
 Onde se lê:
 
-«Luís Miguel Silva Pardal Lampreia»
+«[nome]»
 
 deve ler-se:
 
-«Luís Miguel da Silva Pardal Lampreia»
+«[nome]»
 
 18 de setembro de 2025. - A Secretária-Geral Adjunta, Mafalda Lopes dos Santos.
 

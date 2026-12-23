@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 448/2005
 
-Deliberação n.º 448/2005. - Ao abrigo do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo e no uso da autorização que me foi conferida por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 4 de Janeiro de 2005, subdelego na chefe de divisão de Aprovisionamento, Doutor António de Oliveira Santos, competências para:
+Deliberação n.º 448/2005. - Ao abrigo do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo e no uso da autorização que me foi conferida por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 4 de Janeiro de 2005, subdelego na chefe de divisão de Aprovisionamento, Doutor [nome], competências para:
 
 1.1 - Assinar a correspondência da área da sua responsabilidade, com excepção da endereçada a órgãos de soberania, gabinetes ministeriais ou instâncias de tutela;
 

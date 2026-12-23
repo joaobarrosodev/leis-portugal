@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ O actual sistema de exploração da CREL - Circular Regional Externa de Lisboa, 
 
 Neste contexto, de modo a permitir o fecho desta infra-estrutura rodoviária imprescindível para a região, foi publicado no Diário da República, 2.ª série, n.º 14, de 19 de Janeiro de 2007, o anúncio de concurso público relativa a empreitada designada por ICl7 - CRIL - sublanço Buraca/Pontinha.
 
-A referida empreitada foi adjudicada à empresa Bento Pedroso Construções, S. A., tendo o contrato sido assinado em 16 de Novembro de 2007 e a obra consignada em 18 de Dezembro de 2007.
+A referida empreitada foi adjudicada à empresa [nome], S. A., tendo o contrato sido assinado em 16 de Novembro de 2007 e a obra consignada em 18 de Dezembro de 2007.
 
 Através da resolução do seu Conselho de administração de 8 de Março de 2007, a então EP - Estradas de Portugal, E.P.E. aprovou as plantas parcelares e os mapas de expropriações das parcelas de terreno necessárias à execução da citada obra.
 

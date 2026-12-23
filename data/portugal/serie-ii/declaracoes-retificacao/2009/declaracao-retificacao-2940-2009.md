@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ Artigo 2.º
 
 Âmbito Territorial
 
-As Medidas Preventivas aplicam-se à área a Suspender do PDM de Chamusca, numa área de aproximadamente 50 000 m2, com localização na Freguesia de Carregueira, Casal do Relvão, o qual se encontra delimitado na Carta de Ordenamento anexa.»
+As Medidas Preventivas aplicam-se à área a Suspender do PDM [nome], numa área de aproximadamente 50 000 m2, com localização na Freguesia de Carregueira, Casal do Relvão, o qual se encontra delimitado na Carta de Ordenamento anexa.»
 
 deve ler-se:
 

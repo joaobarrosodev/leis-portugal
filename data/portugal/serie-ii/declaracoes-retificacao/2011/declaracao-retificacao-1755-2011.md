@@ -4,7 +4,7 @@ id: pt:dre:2794339:por
 title: Declaração de Rectificação n.º 1755/2011
 short_title: null
 summary: Rectifica o despacho (extracto) n.º 14955/2011, publicado no Diário da República, 2.ª série, n.º 212, de 4 de Novembro
-  de 2011, a p. 43823, relativo à mobilidade intercarreiras da assistente operacional Maria Luísa Cunha Moreira
+  de 2011, a p. [número], relativo à mobilidade intercarreiras da assistente operacional [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1755/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 212, de 4 de Novembro de 2011, o despacho (extracto) n.º 14955/2011, a p. 43823, rectifica-se que onde se lê «para o exercício de funções de assistente técnica no Tribunal do Trabalho de Penafiel, à Assistente Operacional Maria Luísa Cunha Moreira, na situação de mobilidade interna a exercer funções naquele Tribunal» deve ler-se «para o exercício de funções de assistente técnica, actividade de arquivo até 31 de Dezembro de 2011, no Tribunal da Comarca de Penafiel, à assistente operacional Maria Luísa Cunha Moreira, na situação de mobilidade interna a exercer funções no Tribunal do Trabalho de Penafiel».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 212, de 4 de Novembro de 2011, o despacho (extracto) n.º 14955/2011, a p. 43823, rectifica-se que onde se lê «para o exercício de funções de assistente técnica no Tribunal do Trabalho de Penafiel, à Assistente Operacional [nome], na situação de mobilidade interna a exercer funções naquele Tribunal» deve ler-se «para o exercício de funções de assistente técnica, actividade de arquivo até 31 de Dezembro de 2011, no Tribunal da Comarca de Penafiel, à assistente operacional [nome], na situação de mobilidade interna a exercer funções no Tribunal do Trabalho de Penafiel».
 
 9 de Novembro de 2011. - A Directora de Serviços, Helena Almeida.
 

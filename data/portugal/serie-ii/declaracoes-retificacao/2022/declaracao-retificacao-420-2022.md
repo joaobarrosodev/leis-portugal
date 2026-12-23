@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído com inexatidão o [Louvor n.º 184/2022](https://diariodarepublica.pt/dr/detalhe/louvor/184-2022-180830526), de 10 de março, no Diário da República, 2.ª série, n.º 57, de 22 de março de 2022, retifica-se que, no 3.º parágrafo, onde se lê:
 
-«Tendo sido merecedor de diversos prémios a nível nacional e internacional, a qualidade do seu trabalho alcançou o mais alto reconhecimento na STO/NATO, com a atribuição da Medalha de Von Karman, em setembro de 2021, tornando-se, assim, no primeiro cidadão nacional a consegui-lo.»
+«Tendo sido merecedor de diversos prémios a nível nacional e internacional, a qualidade do seu trabalho alcançou o mais alto reconhecimento na STO/NATO, com a atribuição da Medalha de [nome], em setembro de 2021, tornando-se, assim, no primeiro cidadão nacional a consegui-lo.»
 
 deve ler-se:
 
-«Tendo sido merecedor de diversos prémios a nível nacional e internacional, a qualidade do seu trabalho alcançou o mais alto reconhecimento na STO/NATO, com a atribuição da Medalha de Von Karman, em setembro de 2021, tornando-se, assim, no segundo cidadão nacional a consegui-lo.»
+«Tendo sido merecedor de diversos prémios a nível nacional e internacional, a qualidade do seu trabalho alcançou o mais alto reconhecimento na STO/NATO, com a atribuição da Medalha de [nome], em setembro de 2021, tornando-se, assim, no segundo cidadão nacional a consegui-lo.»
 
 26 de abril de 2022. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

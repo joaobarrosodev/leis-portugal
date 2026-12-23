@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ validation:
 
 # Edital n.º 541/2005 (2.ª série)
 
-Edital n.º 541/2005 (2.ª série). - Nos termos do disposto no artigo 11.º do [Decreto-Lei n.º 353/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-1999-582195), de 3 de Setembro, e em conformidade com o Regulamento Geral dos Cursos de Pós-Licenciatura de Especialização em Enfermagem, segundo a [Portaria n.º 268/2002](https://diariodarepublica.pt/dr/detalhe/portaria/268-2002-265299), de 13 de Março, e demais disposições aplicáveis, faz-se público que está aberto concurso para candidatura à matrícula e inscrição no curso de pós-licenciatura de especialização em Enfermagem de Reabilitação das quatro escolas superiores de enfermagem públicas de Lisboa: Escola Superior de Enfermagem de Artur Ravara, Escola Superior de Enfermagem de Calouste Gulbenkian de Lisboa, Escola Superior de Enfermagem de Francisco Gentil e Escola Superior de Enfermagem de Maria Fernanda Resende, aprovado pela [Portaria n.º 296/2005](https://diariodarepublica.pt/dr/detalhe/portaria/296-2005-579101), de 22 de Março, segundo procedimentos e prazos constantes no anexo II, a ministrar na Escola Superior de Enfermagem de Calouste Gulbenkian, de Lisboa, com início no ano lectivo de 2005-2006.
+Edital n.º 541/2005 (2.ª série). - Nos termos do disposto no artigo 11.º do [Decreto-Lei n.º 353/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-1999-582195), de 3 de Setembro, e em conformidade com o Regulamento Geral dos Cursos de Pós-Licenciatura de Especialização em Enfermagem, segundo a [Portaria n.º 268/2002](https://diariodarepublica.pt/dr/detalhe/portaria/268-2002-265299), de 13 de Março, e demais disposições aplicáveis, faz-se público que está aberto concurso para candidatura à matrícula e inscrição no curso de pós-licenciatura de especialização em Enfermagem de Reabilitação das quatro escolas superiores de enfermagem públicas de Lisboa: Escola Superior de Enfermagem de [nome], Escola Superior de Enfermagem de Calouste Gulbenkian de Lisboa, Escola Superior de Enfermagem de Francisco Gentil e Escola Superior de Enfermagem de [nome], aprovado pela [Portaria n.º 296/2005](https://diariodarepublica.pt/dr/detalhe/portaria/296-2005-579101), de 22 de Março, segundo procedimentos e prazos constantes no anexo II, a ministrar na Escola Superior de Enfermagem de Calouste Gulbenkian, de Lisboa, com início no ano lectivo de 2005-2006.
 
 1 - Candidaturas:
 
@@ -233,7 +235,7 @@ Experiências relevantes no exercício profissional.
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2005/04/083000000/0690506907.pdf)
 
-30 de Março de 2005. - A Presidente do Conselho Directivo da Escola Superior de Enfermagem de Artur Ravara, (Assinatura ilegível.) - Pela Presidente do Conselho Directivo da Escola Superior de Enfermagem de Calouste Gulbenkian de Lisboa, (Assinatura ilegível.) - Pela Presidente do Conselho Directivo da Escola Superior de Enfermagem de Francisco Gentil, (Assinatura ilegível.) - Pela Presidente do Conselho Directivo da Escola Superior de Enfermagem de Maria Fernanda Resende, (Assinatura ilegível.)
+30 de Março de 2005. - A Presidente do Conselho Directivo da Escola Superior de Enfermagem de [nome], (Assinatura ilegível.) - Pela Presidente do Conselho Directivo da Escola Superior de Enfermagem de Calouste Gulbenkian de Lisboa, (Assinatura ilegível.) - Pela Presidente do Conselho Directivo da Escola Superior de Enfermagem de Francisco Gentil, (Assinatura ilegível.) - Pela Presidente do Conselho Directivo da Escola Superior de Enfermagem de [nome], (Assinatura ilegível.)
 
 ## ANEXO I — [(ver documento original)](https://files.diariodarepublica.pt/2s/2005/04/083000000/0690506907.pdf)
 

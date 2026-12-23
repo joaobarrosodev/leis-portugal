@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1689/2011
 
 O aviso n.º 16228/2011, publicado no Diário da República, 2.ª série, n.º 159, de 19 de Agosto de 2011, saiu com a seguinte inexactidão.
 
-Neste sentido, onde se lê «Ana Sofia Purificação Águas Lourenço, Vera Mónica Vieira Coelho, Magna Maria Xavier Alberto Mónica, Carla Marisa Alves Duarte, Maria Lurdes Candeias António Alves, Marina Pereira Rosado Póvoa Calhau, Susana Isabel Palhinha Alves, Tânia Susana Alemão Encarnação Martins, Paula Alexandra Encarnação Guerreiro, Maria Conceição Vicente Rodrigo Costa, com efeitos a 01 de Setembro de 2010, para a categoria de Assistente Operacional, da carreira de Assistente Operacional, com a remuneração correspondente à 5.ª posição remuneratória da categoria e ao 5.º nível remuneratório da tabela remuneratória única, a que corresponde o valor de 683,13 (euro).» deve ler-se «Ana Sofia Purificação Águas Lourenço, Vera Mónica Vieira Coelho, Magna Maria Xavier Alberto Mónica, Carla Marisa Alves Duarte, Maria Lurdes Candeias António Alves, Marina Pereira Rosado Póvoa Calhau, Susana Isabel Palhinha Alves, Tânia Susana Alemão Encarnação Martins e Paula Alexandra Encarnação Guerreiro, com efeitos a 1 de Setembro de 2010, para a categoria de assistente operacional, da carreira de assistente operacional, com a remuneração correspondente à 5.ª posição remuneratória da categoria e ao 5.º nível remuneratório da tabela remuneratória única, a que corresponde o valor de (euro) 683,13.».
+Neste sentido, onde se lê «[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], com efeitos a 01 de Setembro de 2010, para a categoria de Assistente Operacional, da carreira de Assistente Operacional, com a remuneração correspondente à 5.ª posição remuneratória da categoria e ao 5.º nível remuneratório da tabela remuneratória única, a que corresponde o valor de 683,13 (euro).» deve ler-se «[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], com efeitos a 1 de Setembro de 2010, para a categoria de assistente operacional, da carreira de assistente operacional, com a remuneração correspondente à 5.ª posição remuneratória da categoria e ao 5.º nível remuneratório da tabela remuneratória única, a que corresponde o valor de (euro) 683,13.».
 
 23 de Agosto de 2011. - O Vereador do Pelouro dos Recursos Humanos, Jorge Campos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 5/2003
 
-Deliberação n.º 5/2003. - Ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 22 de Janeiro, ex vi, artigo 54.º do [Decreto-Lei n.º 273/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-1992-597569), de 3 de Dezembro, e nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, e no uso da faculdade conferida pelo despacho n.º 24 958/2002 (2.ª série) do Secretário de Estado Adjunto do Ministro da Saúde, o conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil delega no director clínico Dr. João Manuel Lopes Oliveira as seguintes competências:
+Deliberação n.º 5/2003. - Ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 22 de Janeiro, ex vi, artigo 54.º do [Decreto-Lei n.º 273/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-1992-597569), de 3 de Dezembro, e nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, e no uso da faculdade conferida pelo despacho n.º 24 958/2002 (2.ª série) do Secretário de Estado Adjunto do Ministro da Saúde, o conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil delega no director clínico Dr. [nome] as seguintes competências:
 
 1 - Confirmar, relativamente aos pedidos de comissão gratuita de serviço efectuados por médicos, nas condições referidas no n.º 4 do despacho n.º 867/2002 (2.ª série), publicado no Diário da República, 2.ª série, de 14 de Janeiro de 2002, os elementos referidos no n.º 5 do mesmo despacho;
 
@@ -104,4 +106,4 @@ Deliberação n.º 5/2003. - Ao abrigo do disposto no n.º 2 do artigo 5.º do [
 
 A presente deliberação produz efeitos desde a data em que foi tomada e com ela ficam ratificados todos os actos que, no âmbito dos poderes delegados, tenham sido praticados pelo director clínico.
 
-11 de Dezembro de 2002. - O Conselho de Administração: Manuel Abecasis, director - Jorge Varanda, administrador-delegado - Fernanda Azevedo Silva, enfermeira-directora.
+11 de Dezembro de 2002. - O Conselho de Administração: [nome], director - Jorge Varanda, administrador-delegado - [nome], enfermeira-directora.

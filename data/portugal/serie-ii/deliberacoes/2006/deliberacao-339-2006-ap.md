@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 339/2006 - AP. - Por deliberação do conselho de administração de 3 de Fevereiro de 2006:
 
-Dr. José Pedro Nunes de Oliveira Cadilhe, assistente hospitalar de urologia, colocado no Hospital Distrital de Chaves, ao abrigo da alínea b) do n.º 1 do artigo 9.º do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril - autorizado a passar à situação de licença sem vencimento, por um período de 90 dias, com efeitos a partir de 3 de Fevereiro de 2006.
+Dr. [nome], assistente hospitalar de urologia, colocado no Hospital Distrital de Chaves, ao abrigo da alínea b) do n.º 1 do artigo 9.º do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril - autorizado a passar à situação de licença sem vencimento, por um período de 90 dias, com efeitos a partir de 3 de Fevereiro de 2006.
 
 17 de Fevereiro de 2006. - O Presidente do Conselho de Administração, Amílcar Salomão Pires Salgado.

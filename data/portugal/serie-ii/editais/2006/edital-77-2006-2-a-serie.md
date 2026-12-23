@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,16 +142,16 @@ f) Outros documentos que os candidatos entendam convenientes para o concurso.
 
 11 - O júri tem a seguinte composição:
 
-Presidente - Maria do Céu Aguiar Barbieri de Figueiredo, presidente do conselho científico e professora-coordenadora da Escola Superior de Enfermagem Cidade do Porto, por minha delegação, nos termos do artigo 23.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
+Presidente - [nome], presidente do conselho científico e professora-coordenadora da Escola Superior de Enfermagem Cidade do Porto, por minha delegação, nos termos do artigo 23.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
 Vogais efectivos:
 
-Célia Samarina Vilaça de Brito Santos, professora-coordenadora da Escola Superior de Enfermagem de São João.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de São João.
 
-Marina Natália Romeira Prista Guerra, professora associada da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto.
+[nome], professora associada da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto.
 
-Maria Amélia da Costa Lopes, professora associada da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto.
+[nome], professora associada da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto.
 
-Vogal suplente - Manuel Alves Rodrigues, professor-coordenador da Escola Superior de Enfermagem Dr. Ângelo da Fonseca.
+Vogal suplente - [nome], professor-coordenador da Escola Superior de Enfermagem Dr. [nome].
 
 27 de Janeiro de 2006. - A Presidente do Conselho Directivo, Maria Arminda da Silva Mendes Carneiro da Costa.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 458/2011
 
-Tendo sido publicado no Diário da República, 2.ª série, n.º 28, de 9 de Fevereiro de 2011, o louvor n.º 97/2011, em que o nome do funcionário está incorrecto, rectifica-se que onde se lê «Maria Alice Boavista Fraga» deve ler-se «Maria Alice Carvalho Boavista».
+Tendo sido publicado no Diário da República, 2.ª série, n.º 28, de 9 de Fevereiro de 2011, o louvor n.º 97/2011, em que o nome do funcionário está incorrecto, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 9 de Fevereiro de 2011. - O Presidente do Conselho Geral, José Carlos Martins Lopes.
 

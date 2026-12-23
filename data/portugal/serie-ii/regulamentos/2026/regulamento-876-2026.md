@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -229,7 +231,7 @@ b) Documento de identificação (B.I., Cartão de Cidadão ou Passaporte);
 
 c) Historial da candidatura ao ensino superior, emitido pelo Instituto do Ensino Superior, IP;
 
-d) No caso de estudantes provenientes do ensino particular e cooperativo, é necessária a ficha dos exames nacionais do ensino secundário emitida pelo Ministério da Educação (Ficha ENES);
+d) No caso de estudantes provenientes do ensino particular e cooperativo, é necessária a ficha dos exames nacionais do ensino secundário emitida pelo Ministério da Educação ([nome]);
 
 e) Os candidatos provenientes do ensino superior estrangeiro deverão entregar documento(s) comprovativo(s) com a classificação do ensino secundário ou equivalente (ensino pré-universitário) e as classificações das provas específicas (ou exames nacionais equivalentes);
 

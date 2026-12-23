@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1813/2007
 
-1 - O conselho administrativo da Reitoria da Universidade de Lisboa, em reunião realizada no dia 22 de Agosto de 2007, sob presidência do reitor e com a presença dos vogais, deliberou, ao abrigo dos artigos 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e 35.º e 41.º do Código do Procedimento Administrativo, delegar na coordenadora do Núcleo da Politécnica, Prof.ª Doutora Ana Maria de Carvalho Barbosa da Cruz de Sousa Eiró, a competência para autorizar despesas com a aquisição de bens e serviços no Museu Nacional de História Natural, no Instituto Geofísico do Infante D. Luís e no Museu de Ciência até ao montante de Euro 5000 para cada um deles.
+1 - O conselho administrativo da Reitoria da Universidade de Lisboa, em reunião realizada no dia 22 de Agosto de 2007, sob presidência do reitor e com a presença dos vogais, deliberou, ao abrigo dos artigos 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e 35.º e 41.º do Código do Procedimento Administrativo, delegar na coordenadora do Núcleo da Politécnica, Prof.ª [nome], a competência para autorizar despesas com a aquisição de bens e serviços no Museu Nacional de História Natural, no Instituto Geofísico do Infante D. Luís e no Museu de Ciência até ao montante de Euro 5000 para cada um deles.
 
 2 - O conselho administrativo deliberou, em consequência, revogar as alíneas e), f) e g) do n.º 1 e o n.º 2 da deliberação n.º 75/2007, publicada no Diário da República, 2.ª série, n.º 9, de 12 de Janeiro de 2007.
 
@@ -102,13 +104,13 @@ a) No reitor, Prof. Doutor António Manuel Seixas Sampaio da Nóvoa, a competên
 
 b) No vice-reitor, Prof. Doutor António Manuel Barros Gomes de Vallêra, a competência para autorizar despesas no âmbito da Reitoria e dos serviços dependentes, prevista nas alíneas b) do n.º 2 e b) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao montante Euro 200 000;
 
-c) Na administradora, mestre Maria Luísa Machado Cerdeira, a competência para autorizar despesas com a aquisição de bens e serviços no âmbito da Reitoria até ao montante de Euro 50 000;
+c) Na administradora, mestre [nome], a competência para autorizar despesas com a aquisição de bens e serviços no âmbito da Reitoria até ao montante de Euro 50 000;
 
-d) Na directora de Serviços Administrativos, licenciada Maria Isabel Nobre Duarte Cabral, a competência para autorizar despesas com a aquisição de bens e serviços no âmbito da Reitoria até ao montante de Euro 5000 e para autorizar os respectivos pagamentos, bem como todos os restantes pagamentos respeitantes a despesas já autorizadas. Para efeitos de autorização de pagamentos, a directora licenciada Maria Isabel Nobre Duarte Cabral será substituída na sua ausência pelo chefe da Divisão de Recursos Financeiros, licenciado Luís Manuel Lameiro Santos;
+d) Na directora de Serviços Administrativos, licenciada [nome], a competência para autorizar despesas com a aquisição de bens e serviços no âmbito da Reitoria até ao montante de Euro 5000 e para autorizar os respectivos pagamentos, bem como todos os restantes pagamentos respeitantes a despesas já autorizadas. Para efeitos de autorização de pagamentos, a directora licenciada [nome] será substituída na sua ausência pelo chefe da Divisão de Recursos Financeiros, licenciado [nome];
 
-e) Na coordenadora do Núcleo da Politécnica, Prof.ª Doutora Ana Maria de Carvalho Barbosa da Cruz de Sousa Eiró, a competência para autorizar despesas com a aquisição de bens e serviços no Museu Nacional de História Natural, no Instituto Geofísico do Infante D. Luís e no Museu de Ciência até ao montante de Euro 5000 para cada um deles;
+e) Na coordenadora do Núcleo da Politécnica, Prof.ª [nome], a competência para autorizar despesas com a aquisição de bens e serviços no Museu Nacional de História Natural, no Instituto Geofísico do Infante D. Luís e no Museu de Ciência até ao montante de Euro 5000 para cada um deles;
 
-f) No director executivo do Complexo Interdisciplinar, Doutor António Sá Fonseca, a competência para autorizar despesas com a aquisição de bens e serviços até ao montante de Euro 5000.
+f) No director executivo do Complexo Interdisciplinar, Doutor [nome], a competência para autorizar despesas com a aquisição de bens e serviços até ao montante de Euro 5000.
 
 2 - Deliberou, ainda, o conselho administrativo que os meios de pagamento apenas serão válidos com as assinaturas de dois membros do conselho administrativo.
 

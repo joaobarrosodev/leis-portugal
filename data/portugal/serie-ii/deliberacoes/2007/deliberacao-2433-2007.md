@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho E.P.E., de 15/11/2007:
 
-Ana Paula Miranda Silva Santos e António Joaquim Oliveira Carvalho Barbosa nomeados Assistentes Graduados de Ginecologia/Obstetrícia, em regime de trabalho de tempo completo, 1º escalão/índice 145, com efeitos a 11/06/07.
+[nome] nomeados Assistentes Graduados de Ginecologia/Obstetrícia, em regime de trabalho de tempo completo, 1º escalão/índice 145, com efeitos a 11/06/07.
 
 23 de Novembro de 2007. - O Vogal do Conselho de administração, Adelino Paulo Gouveia.

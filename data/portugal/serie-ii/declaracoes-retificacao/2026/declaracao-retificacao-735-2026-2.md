@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,13 +103,13 @@ Onde se lê:
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Telma Lucia de Olivera | 29/09/1990 |
+| [nome] | [data] |
 
 deve ler-se:
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Telma Lucia de Oliveira | 29/09/1990 |
+| [nome] | [data] |
 
 14 de agosto de 2026. - A Vogal do Conselho Diretivo, em substituição do Presidente, Rosário Fernandes.
 

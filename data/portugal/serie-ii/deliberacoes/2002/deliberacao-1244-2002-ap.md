@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1244/2002 - AP. - Por deliberação de 7 de Maio de 2002 do conselho de administração deste Hospital:
 
-Alexandra Maria Januário de Jesus Marques - nomeada, provisoriamente, precedendo concurso, técnica de 2.ª classe de terapia ocupacional, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de Garcia de Orta.
+[nome] - nomeada, provisoriamente, precedendo concurso, técnica de 2.ª classe de terapia ocupacional, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de Garcia de Orta.
 
-Maria da Conceição Rodrigues Lopes de Andrade, técnica de 1.ª classe de terapia da fala - nomeada, definitivamente, precedendo concurso, técnica principal de terapia da fala, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de Garcia de Orta.
+[nome], técnica de 1.ª classe de terapia da fala - nomeada, definitivamente, precedendo concurso, técnica principal de terapia da fala, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de Garcia de Orta.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

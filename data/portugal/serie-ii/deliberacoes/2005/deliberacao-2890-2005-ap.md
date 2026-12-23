@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ Deliberação n.º 2890/2005 - AP. - Por despacho da vogal do conselho de admini
 
 Centro de Saúde de Rio Tinto e São Pedro da Cova - Unidade de Rio Tinto:
 
-Florêncio Santos Pires Freitas - início em 15 de Março de 2005.
+[nome] - início em 15 de Março de 2005.
 
 Unidade de São Pedro da Cova:
 
-Ana Catarina Cardoso Vieira - início em 15 de Março de 2005.
+[nome] - início em 15 de Março de 2005.
 
 Centro de Saúde de Paredes e Rebordosa - Unidade de Rebordosa:
 
-Cláudia Manuel Alves Ferreira Carmo - início em 13 de Março de 2005.
+[nome] - início em 13 de Março de 2005.
 
-Maria Fernanda Brochado Pinto - início em 13 de Março de 2005.
+[nome] - início em 13 de Março de 2005.
 
 18 de Julho de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,6 +97,6 @@ validation:
 
 Resolução n.º 37/2001 (2.ª série). - Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-Delegar nos Ministros da Administração Interna, Nuno Severiano Teixeira, e da Justiça, António Luís Santos Costa, com faculdade de subdelegação, a competência que lhe é conferida pelo artigo 5.º do [Decreto-Lei n.º 308-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/308-a-1975-530841), de 24 de Junho.
+Delegar nos Ministros da Administração Interna, [nome], e da Justiça, [nome], com faculdade de subdelegação, a competência que lhe é conferida pelo artigo 5.º do [Decreto-Lei n.º 308-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/308-a-1975-530841), de 24 de Junho.
 
 15 de Fevereiro de 2001. - O Primeiro-Ministro, António Manuel de Oliveira Guterres.

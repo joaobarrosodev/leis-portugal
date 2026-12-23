@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -204,7 +206,7 @@ As cargas e descargas na via pública, quando destinadas a armazéns, só serão
 
 Para além do previsto no Código da Estrada, é ainda, designadamente, proibido o estacionamento de veículos nos seguintes locais:
 
-1) Todo o lado direito, no sentido descendente, entre os antigos Paços do Concelho, no Largo do Pelourinho e a casa do Sr. Manuel Luz Evangelista, na Rua de D. Jorge da Costa, conforme placas;
+1) Todo o lado direito, no sentido descendente, entre os antigos Paços do Concelho, no Largo do Pelourinho e a casa do Sr. [nome], na Rua de D. Jorge da Costa, conforme placas;
 
 2) No Terreiro de Santo António nos dias de feiras e mercados;
 

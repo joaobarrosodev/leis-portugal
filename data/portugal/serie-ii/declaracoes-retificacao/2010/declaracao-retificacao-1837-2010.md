@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,29 +92,29 @@ Por ter saído com inexactidão o aviso n.º 15651/2010, respeitante ao procedim
 
 O Júri do presente procedimento terá a seguinte composição:
 
-Presidente: Maria da Luz Sousa Pontes Bento Pontes, técnico de diagnóstico e terapêutica, do ACES Grande Lisboa XI - Cascais;
+Presidente: [nome], técnico de diagnóstico e terapêutica, do ACES Grande Lisboa XI - Cascais;
 
-1.º Vogal efectivo: Maria Isabel Barros Júlio Mestre, técnico de diagnóstico e terapêutica, do Centro Hospitalar de Lisboa Ocidental, E. P. E.;
+1.º Vogal efectivo: [nome], técnico de diagnóstico e terapêutica, do Centro Hospitalar de Lisboa Ocidental, E. P. E.;
 
-2.º Vogal efectivo: Ana Cristina da Cunha Pouças A. S. Vaz, técnico de diagnóstico e terapêutica, do ACES Grande Lisboa IX - Algueirão-Rio Mouro;
+2.º Vogal efectivo: [nome], técnico de diagnóstico e terapêutica, do ACES Grande Lisboa IX - [nome];
 
-1.º Vogal suplente: Maria Fernanda dos Santos Moreira, técnico de diagnóstico e terapêutica, do Centro Hospitalar de Lisboa Ocidental, E. P. E.;
+1.º Vogal suplente: [nome], técnico de diagnóstico e terapêutica, do Centro Hospitalar de Lisboa Ocidental, E. P. E.;
 
-2.º Vogal suplente: Rubina Luísa Teixeira Moniz, técnico de diagnóstico e terapêutica, do ACES Península Setúbal IV - Setúbal/Palmela.»
+2.º Vogal suplente: [nome], técnico de diagnóstico e terapêutica, do ACES Península Setúbal IV - Setúbal/Palmela.»
 
 deve ler-se:
 
 «9 - Composição e identificação do júri - o júri do presente procedimento terá a seguinte composição:
 
-Presidente: Maria da Luz de Sousa Pontes Barreto e Pontes, fisioterapeuta especialista de 1.ª classe, do ACES Grande Lisboa XI - Cascais.
+Presidente: [nome], fisioterapeuta especialista de 1.ª classe, do ACES Grande Lisboa XI - Cascais.
 
-1.º vogal efectivo: Maria Isabel Aragão Barros Júlio Mestre, fisioterapeuta especialista de 1.ª classe, do Centro Hospitalar de Lisboa Ocidental, E. P. E.
+1.º vogal efectivo: [nome], fisioterapeuta especialista de 1.ª classe, do Centro Hospitalar de Lisboa Ocidental, E. P. E.
 
-2.º vogal efectivo: Ana Cristina da Cunha Poças Vaz, fisioterapeuta especialista de 1.ª classe, do ACES Grande Lisboa IX - Algueirão - Rio de Mouro.
+2.º vogal efectivo: [nome], fisioterapeuta especialista de 1.ª classe, do ACES Grande Lisboa IX - Algueirão - Rio de Mouro.
 
-1.º vogal suplente: Maria Fernanda Santos Ribeiro Moreira, fisioterapeuta principal, do Centro Hospitalar de Lisboa Ocidental, E. P. E.
+1.º vogal suplente: [nome], fisioterapeuta principal, do Centro Hospitalar de Lisboa Ocidental, E. P. E.
 
-2.º vogal suplente: Rubina Luísa Teixeira Moniz, fisioterapeuta de 1.ª classe, do ACES Península de Setúbal IV - Setúbal/Palmela.»
+2.º vogal suplente: [nome], fisioterapeuta de 1.ª classe, do ACES Península de Setúbal IV - Setúbal/Palmela.»
 
 26 de Agosto de 2010. - O Presidente do Conselho Directivo, Rui Gentil de Portugal e Vasconcelos Fernandes.
 

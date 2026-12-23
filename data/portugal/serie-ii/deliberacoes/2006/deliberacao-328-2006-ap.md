@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 328/2006 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 23 de Novembro de 2005:
 
-Elsa Cristina Monteiro Roda da Silva, enfermeira graduada do quadro do Hospital de D. Estefânia - autorizado o regime de trabalho de horário acrescido, quarenta e duas horas semanais, por um ano, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 9 de Janeiro de 2006.
+[nome], enfermeira graduada do quadro do Hospital de D. Estefânia - autorizado o regime de trabalho de horário acrescido, quarenta e duas horas semanais, por um ano, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 9 de Janeiro de 2006.
 
 14 de Fevereiro de 2006. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -423,7 +425,7 @@ Nota 2. - A ausência de informação total ou parcial ou com a desagregação s
 
 Nota 3. - Caso sejam necessários esclarecimentos, poderá ser utilizado o endereço:
 
-ds@amt-autoridade.pt
+[número]
 
 ## ANEXO II — Tabela a ser preenchida pelas autoridades de transporte
 
@@ -991,7 +993,7 @@ Nota 2. - A ausência de informação total ou parcial ou com a desagregação s
 
 Nota 3. - Caso sejam necessários esclarecimentos, poderá ser utilizado o endereço:
 
-ds@amt-autoridade.pt
+[número]
 
 ## ANEXO II — Tabela a ser preenchida pelas autoridades de transporte
 

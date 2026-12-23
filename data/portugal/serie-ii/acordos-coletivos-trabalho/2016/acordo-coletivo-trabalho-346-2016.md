@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,13 +120,13 @@ n.º 59/2008, de 11 de setembro, diploma que aprovou o Regime do Contrato de Tra
 
 Pela Entidade Empregadora Pública
 
-Corália Viçoso da Conceição Afonso Rodrigues, Presidente da Junta de Freguesia da União das Freguesias de Pontinha e Famões;
+[nome], Presidente da Junta de Freguesia da União das Freguesias de Pontinha e Famões;
 
 Pelas Associações Sindicais
 
-Alexandra Margarida Rebeca Vital e João Carlos Quintino Samina Coelho, na qualidade de mandatários em substituição dos representantes legais estatutariamente definidos do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins;
+[nome], na qualidade de mandatários em substituição dos representantes legais estatutariamente definidos do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins;
 
-Jorge Nobre dos Santos e José Joaquim Abraão, em representação da FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos,
+[nome], em representação da FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos,
 
 Doravante Designadas Partes, Quando Referidas Conjuntamente.
 
@@ -516,19 +518,19 @@ Odivelas, 31 de março de 2014.
 
 Pelo Empregador Público:
 
-Corália Viçoso da Conceição Afonso Rodrigues, Presidente da Junta de Freguesia da União das Freguesias de Pontinha e Famões.
+[nome], Presidente da Junta de Freguesia da União das Freguesias de Pontinha e Famões.
 
 Pelas Associações Sindicais:
 
 STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Alexandra Margarida Rebeca Vital, Membro da Direção Nacional e mandatária João Carlos Quintino Samina Coelho, mandatário.
+[nome], Membro da Direção Nacional e mandatária [nome], mandatário.
 
 FESAP - Federação Sindical da Administração Pública e de Entidades com Fins Públicos:
 
-Jorge Nobre dos Santos, Secretário-Geral.
+[nome], Secretário-Geral.
 
-José Joaquim Abraão, Vice-Secretário-Geral.
+[nome], Vice-Secretário-Geral.
 
 Depositado em 09 de maio de 2016, ao abrigo do artigo 368.º da Lei
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -200,7 +202,7 @@ II - Procedimentos de Atribuição de Cartões de Estacionamento
 
 4 - Após o encerramento da fase de candidaturas, o processo de avaliação e atribuição será concluído no prazo de 30 (trinta) dias, conforme informação disponibilizada no sítio da Internet da Junta de Freguesia de Alcântara e afixado na sede, em local visível.
 
-5 - O procedimento é promovido pela Junta de Freguesia de Alcântara, sita na Rua dos Lusíadas, n.º 13, em Lisboa, telefone 21 361 5200.
+5 - O procedimento é promovido pela Junta de Freguesia de Alcântara, sita na Rua dos Lusíadas, n.º 13, em Lisboa, telefone 21 [número].
 
 6 - Cabe ao executivo da Junta de Freguesia de Alcântara, logo após a conclusão da análise das candidaturas, com base no relatório do procedimento, homologar a lista de candidatos aprovados e, consequentemente, a atribuição do direito de acesso ao Parque de Estacionamento.
 
@@ -214,7 +216,7 @@ II - Procedimentos de Atribuição de Cartões de Estacionamento
 
 1 - Caso existam lugares de estacionamento não ocupados na 1.ª Fase, os mesmos serão atribuídos mediante sorteio público para concessão do direito de utilização do Parque de Estacionamento, a realizar em data e local a anunciar no sítio da internet da Junta de Freguesia de Alcântara e em local visível na sua sede, com uma antecedência mínima de 30 (trinta) dias e a iniciar após a conclusão da 1.ª Fase.
 
-2 - O procedimento é promovido pela Junta de Freguesia de Alcântara, sita na Rua dos Lusíadas, n.º 13, em Lisboa, telefone 21 361 5200.
+2 - O procedimento é promovido pela Junta de Freguesia de Alcântara, sita na Rua dos Lusíadas, n.º 13, em Lisboa, telefone 21 [número].
 
 3 - O sorteio será realizado, de forma imparcial e transparente, por ato público, aberto a residentes na circunscrição geográfica da freguesia de Alcântara.
 

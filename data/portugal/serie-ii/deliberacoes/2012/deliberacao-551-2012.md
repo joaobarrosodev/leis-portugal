@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Alteração de constituição de Equipa Multidisciplinar de Desenvolvimento Municipal
 
-Para os devidos efeitos se torna público, nos termos do artigo 12.º do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de outubro, que em reunião da Câmara Municipal, realizada em 20 de março de 2012, foi deliberado, revogar o ponto 3 do Despacho n.º 27-PR/2010, aprovado por deliberação da Câmara Municipal, na reunião de 4 de janeiro de 2011, relativamente à nomeação do Licenciado Mário Marques Maduro como Chefe de Equipa Multidisciplinar de Desenvolvimento Municipal.
+Para os devidos efeitos se torna público, nos termos do artigo 12.º do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de outubro, que em reunião da Câmara Municipal, realizada em 20 de março de 2012, foi deliberado, revogar o ponto 3 do Despacho n.º 27-PR/2010, aprovado por deliberação da Câmara Municipal, na reunião de 4 de janeiro de 2011, relativamente à nomeação do Licenciado [nome] como Chefe de Equipa Multidisciplinar de Desenvolvimento Municipal.
 
-Mais se publica que foi ainda deliberado manter como Chefe da Equipa Multidisciplinar de Desenvolvimento Municipal, o Licenciado Pedro Manuel Gouveia Lopes, cuja nomeação ocorreu em reunião da Câmara Municipal de 11 de outubro de 2011, equiparado, para efeitos remuneratórios e nos termos do Regulamento de Organização de Serviços da Câmara Municipal da Figueira da Foz, a dirigente intermédio de 2.º grau, Chefe de Divisão.
+Mais se publica que foi ainda deliberado manter como Chefe da Equipa Multidisciplinar de Desenvolvimento Municipal, o Licenciado [nome], cuja nomeação ocorreu em reunião da Câmara Municipal de 11 de outubro de 2011, equiparado, para efeitos remuneratórios e nos termos do Regulamento de Organização de Serviços da Câmara Municipal da Figueira da Foz, a dirigente intermédio de 2.º grau, Chefe de Divisão.
 
 23 de março de 2012. - O Presidente da Câmara Municipal, João Ataíde.
 

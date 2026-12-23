@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -72,7 +74,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:1336596:por
-  label: Confirmado o estatuto de utilidade pública da Fundação Gil Eannes, obtido pelo presente diploma, pelo DESP.2382/2013.12.02.2013.SEPCM-PCM,
+  label: Confirmado o estatuto de utilidade pública da Fundação [nome], obtido pelo presente diploma, pelo DESP.2382/2013.12.02.2013.SEPCM-PCM,
     DR.IIS [30] de 12.02.2013
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/2382-2013-1336596
   date: '2013-02-12'
@@ -98,10 +100,10 @@ validation:
 
 Declaração n.º 296/2001 (2.ª série). - Nos termos do artigo 3.º do [Decreto-Lei n.º 460/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/460-1977-277832), de 7 de Novembro, o Primeiro-Ministro declarou de utilidade pública, por despacho de 14 de Setembro de 2001:
 
-A Fundação Gil Eannes, com sede em Viana do Castelo;
+A Fundação [nome], com sede em Viana do Castelo;
 
 A Sociedade Musical e Recreativa Obidense, com sede em São Pedro, Óbidos;
 
-A Sociedade Operária de Instrução e Recreio Joaquim António de Aguiar, com sede em Évora.
+A Sociedade [nome], com sede em Évora.
 
 20 de Setembro de 2001. - O Secretário-Geral, Alexandre Figueiredo.

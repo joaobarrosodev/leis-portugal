@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Deliberação n.º 400/2004. - A firma TECNIMEDE - Sociedade Técnico-Medicinal, S. A., titular das autorizações de introdução no mercado (AIM) dos medicamentos:
 
-Ceftriaxona Tecnimede, pó e solvente para solução injectável, 500 mg/2 ml, concedida em 18 de Abril de 1999, consubstanciada na autorização com o registo n.º 2901494;
+[nome], pó e solvente para solução injectável, 500 mg/2 ml, concedida em 18 de Abril de 1999, consubstanciada na autorização com o registo n.º [número];
 
-Ceftriaxona Tecnimede, pó e solvente para solução injectável, 500 mg/5 ml, concedida em 18 de Abril de 1999, consubstanciada na autorização com o registo n.º 2901593;
+[nome], pó e solvente para solução injectável, 500 mg/5 ml, concedida em 18 de Abril de 1999, consubstanciada na autorização com o registo n.º [número];
 
-Ceftriaxona Tecnimede, pó e solvente para solução injectável, 1000 mg/3,5 ml, concedida em 18 de Abril de 1999, consubstanciada na autorização com o registo n.º 2901692;
+[nome], pó e solvente para solução injectável, 1000 mg/3,5 ml, concedida em 18 de Abril de 1999, consubstanciada na autorização com o registo n.º [número];
 
-Ceftriaxona Tecnimede, pó e solvente para solução injectável, 1000 mg/10 ml, concedida em 18 de Abril de 1999, consubstanciada na autorização com o registo n.º 2901791;
+[nome], pó e solvente para solução injectável, 1000 mg/10 ml, concedida em 18 de Abril de 1999, consubstanciada na autorização com o registo n.º [número];
 
-Ceftriaxona Tecnimede, pó e solução para perfusão, 2000 mg, concedida em 18 de Abril de 1999, consubstanciada na autorização com o registo n.º 2901890;
+[nome], pó e solução para perfusão, 2000 mg, concedida em 18 de Abril de 1999, consubstanciada na autorização com o registo n.º 2901890;
 
 requereu ao INFARMED a revogação dos mesmos.
 

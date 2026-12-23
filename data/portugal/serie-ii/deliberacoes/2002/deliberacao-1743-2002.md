@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1743/2002
 
-Deliberação n.º 1743/2002. - Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo e no artigo 12.º dos Estatutos do Instituto de Solidariedade e Segurança Social, aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, o conselho directivo do Instituto de Solidariedade e Segurança Social delega no seu vice-presidente e administrador-delegado do Centro Nacional de Pensões (CNP), José Nuno Rangel Cid Proença, a competência para coordenar a actividade do CNP e especificamente, com faculdade de subdelegação, os seguintes poderes:
+Deliberação n.º 1743/2002. - Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo e no artigo 12.º dos Estatutos do Instituto de Solidariedade e Segurança Social, aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, o conselho directivo do Instituto de Solidariedade e Segurança Social delega no seu vice-presidente e administrador-delegado do Centro Nacional de Pensões (CNP), [nome], a competência para coordenar a actividade do CNP e especificamente, com faculdade de subdelegação, os seguintes poderes:
 
 1 - Em matéria de gestão financeira e gestão em geral do CNP:
 

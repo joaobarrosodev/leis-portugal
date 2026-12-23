@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ Deliberação n.º 795/2005 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Paredes e Rebordosa/Unidade de Paredes:
 
-Carlos Alberto Sousa Bessa - com início em 1 de Setembro de 2004.
+[nome] - com início em 1 de Setembro de 2004.
 
-Henrique Daniel Moreira Rocha - com início em 1 de Setembro de 2004.
+[nome] - com início em 1 de Setembro de 2004.
 
-Márcia Raquel Santos Cunha - com início em 1 de Setembro de 2004.
+[nome] - com início em 1 de Setembro de 2004.
 
-Marlene Gabriela Moreira Pacheco - com início em 1 de Setembro de 2004.
+[nome] - com início em 1 de Setembro de 2004.
 
 Centro de Saúde de Paredes e Rebordosa/Unidade de Rebordosa:
 
-Jorge Miguel Pinto Vieira - com início em 1 de Setembro de 2004.
+[nome] - com início em 1 de Setembro de 2004.
 
 21 de Fevereiro de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

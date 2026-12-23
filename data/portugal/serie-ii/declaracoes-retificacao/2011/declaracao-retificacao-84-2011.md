@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 84/2011
 
 Procedimento concursal comum de contratação em regime de contrato de trabalho em funções públicas por tempo indeterminado, para quatro postos de trabalho, sendo dois de técnico superior e dois de assistente técnico.
 
-Para os devidos efeitos, faz-se pública a rectificação a seguir indicada, referente ao concurso em epígrafe, aviso publicado no Diário da República, 2.ª série, n.º 253, Suplemento, de 31 de Dezembro de 2010, o qual passa a ter a seguinte redacção no artigo 21.º, composição do júri, referência A, presidente, onde se lê «Chefe da Divisão Administrativa e Financeira, Eng. César Serrenho Reboleira» deve-se ler-se «Chefe da Divisão de Execução de Obras, Eng. César Serrenho Reboleira».
+Para os devidos efeitos, faz-se pública a rectificação a seguir indicada, referente ao concurso em epígrafe, aviso publicado no Diário da República, 2.ª série, n.º 253, Suplemento, de 31 de Dezembro de 2010, o qual passa a ter a seguinte redacção no artigo 21.º, composição do júri, referência A, presidente, onde se lê «Chefe da Divisão Administrativa e Financeira, Eng. [nome]» deve-se ler-se «Chefe da Divisão de Execução de Obras, Eng. [nome]».
 
 4 de Janeiro de 2011. - O Presidente da Câmara, Dr. Fernando José da Costa.
 

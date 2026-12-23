@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,45 +92,45 @@ Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n
 
 Presidente:
 
-Prof. Doutor Jorge Domingos Carapinha Veríssimo por delegação do Presidente do Instituto Politécnico de Lisboa.
+Prof. [nome] por delegação do Presidente do Instituto Politécnico de Lisboa.
 
 Vogais efectivos:
 
-Prof.ª Doutora Helena Lopes, Professora Associada com Agregação do Instituto Superior de Ciências do Trabalho e da Empresa;
+Prof.ª [nome], Professora Associada com Agregação do Instituto Superior de Ciências do Trabalho e da Empresa;
 
-Prof.ª Doutora Maria Aurora Murcho Galego, Professora Associada da Escola de Ciências Sociais da Universidade de Évora;
+Prof.ª [nome], Professora Associada da Escola de Ciências Sociais da Universidade de Évora;
 
-Prof. Doutor Pedro Calado Dominguinhos, Professor Coordenador da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal;
+Prof. [nome], Professor Coordenador da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal;
 
-Prof.ª Dr.ª Maria Emília Sousa, Professora Coordenadora (aposentada) da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa.
+Prof.ª Dr.ª [nome], Professora Coordenadora (aposentada) da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa.
 
 Vogais suplentes:
 
-Prof. Doutor André do Couto Sendin, Professor Coordenador da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa;
+Prof. [nome], Professor Coordenador da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa;
 
-Prof.ª Doutora Isabel Simões Ferreira, Professora Coordenador da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa.»
+Prof.ª [nome], Professora Coordenador da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa.»
 
 deve ler-se:
 
 «16 - Composição do júri - foram designados para integrar o júri do concurso os seguintes elementos:
 
-Presidente - Prof. Doutor Jorge Domingos Carapinha Veríssimo por delegação do presidente do Instituto Politécnico de Lisboa.
+Presidente - Prof. [nome] por delegação do presidente do Instituto Politécnico de Lisboa.
 
 Vogais efectivos:
 
-Prof.ª Doutora Helena Lopes, professora associada com agregação do Instituto Superior de Ciências do Trabalho e da Empresa;
+Prof.ª [nome], professora associada com agregação do Instituto Superior de Ciências do Trabalho e da Empresa;
 
-Prof.ª Doutora Maria Aurora Murcho Galego, professora associada da Escola de Ciências Sociais da Universidade de Évora;
+Prof.ª [nome], professora associada da Escola de Ciências Sociais da Universidade de Évora;
 
-Prof. Doutor Pedro Calado Dominguinhos, professor coordenador da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal;
+Prof. [nome], professor coordenador da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal;
 
-Prof. Doutor Orlando Manuel da Costa Gomes, professor coordenador do Instituto Superior de Contabilidade e Administração de Lisboa, do Instituto Politécnico de Lisboa.
+Prof. [nome], professor coordenador do Instituto Superior de Contabilidade e Administração de Lisboa, do Instituto Politécnico de Lisboa.
 
 Vogais suplentes:
 
-Prof.ª Dr.ª Maria Emília Sousa, professora coordenadora (aposentada) da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa;
+Prof.ª Dr.ª [nome], professora coordenadora (aposentada) da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa;
 
-Prof. Doutor André do Couto Sendin, professor coordenador da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa.»
+Prof. [nome], professor coordenador da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa.»
 
 22 de Setembro de 2010. - O Administrador, António José Carvalho Marques.
 

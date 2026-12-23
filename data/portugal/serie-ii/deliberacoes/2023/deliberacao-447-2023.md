@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ Procedimentos concursais para provimento, em regime de comissão de serviço, de
 
 Relativamente ao assunto em título, foi deliberado, na sessão ordinária da Assembleia Municipal, realizada a 27 de fevereiro de 2023, a designação de novo júri dos presentes procedimentos concursais, com a seguinte composição:
 
-Presidente - Dr.ª Graça Isabel Henry Robbins, Diretora de Departamento de Administração Geral e Coordenação Jurídica;
+Presidente - Dr.ª [nome], Diretora de Departamento de Administração Geral e Coordenação Jurídica;
 
 Vogais Efetivos:
 
-Dr.ª Patrícia Isabel de Matos Pinto, Chefe de Divisão de Cultura;
+Dr.ª [nome], Chefe de Divisão de Cultura;
 
-Eng.º Joaquim Manuel Louro Carrilho, Chefe de Divisão de Obras.
+Eng.º [nome], Chefe de Divisão de Obras.
 
 Vogais suplentes:
 
-Arq. João de Jesus Martins Marujo, Chefe de Divisão de Planeamento, Equipamentos, Ambiente e Fundos Comunitários do Município de Pinhel;
+Arq. [nome], Chefe de Divisão de Planeamento, Equipamentos, Ambiente e Fundos Comunitários do Município de Pinhel;
 
-Eng.º Paulo Alexandre Saúde Mendonça, Chefe de Divisão de Infraestruturas, Vias, Obras Municipais do Município de Seia.
+Eng.º [nome], Chefe de Divisão de Infraestruturas, Vias, Obras Municipais do Município de Seia.
 
 13 de abril de 2023. - O Presidente da Câmara Municipal, Carlos Manuel da Fonseca Ascensão.
 

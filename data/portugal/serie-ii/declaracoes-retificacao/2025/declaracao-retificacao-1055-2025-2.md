@@ -4,8 +4,7 @@ id: pt:dre:946874334:por
 title: Declaração de Retificação n.º 1055/2025/2
 short_title: null
 summary: Retificação ao Despacho n.º 13006/2025, de 5 de novembro, publicado no Diário da República, 2.ª série, n.º 214, de
-  5 de novembro de 2025, relativo à cessação das comissões de serviço dos oficiais de justiça Maria Joana Barbosa Couto Vilela
-  e Maria Cristina Teixeira Ribeiro.
+  5 de novembro de 2025, relativo à cessação das comissões de serviço dos oficiais de justiça [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +85,7 @@ validation:
 
 # Declaração de Retificação n.º 1055/2025/2
 
-Retificação ao Despacho n.º 13006/2025, de 5 de novembro, publicado no Diário da República, 2.ª série, relativo à cessação das comissões de serviço dos oficiais de justiça Maria Joana Barbosa Couto Vilela e Maria Cristina Teixeira Ribeiro
+Retificação ao Despacho n.º 13006/2025, de 5 de novembro, publicado no Diário da República, 2.ª série, relativo à cessação das comissões de serviço dos oficiais de justiça [nome]
 
 Tendo sido publicado com inexatidão no Diário da República, 2.ª série, n.º 214, de 05 de novembro de 2025, o Despacho n.º 13006/2025, retifica-se que onde se lê:
 

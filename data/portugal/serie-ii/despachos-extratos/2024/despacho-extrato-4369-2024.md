@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,23 +104,23 @@ Por despachos do presidente do Instituto Politécnico de Lisboa, proferidos nas 
 
 De 12 de março de 2024:
 
-José Alberto de Sousa Rodrigues - celebrado contrato de trabalho, em regime de tenure, como professor coordenador, na sequência da homologação do resultado final do concurso interno de promoção à categoria de professor coordenador para o Departamento de Matemática, área disciplinar de Análise Matemática, aberto pelo [Edital n.º 1646/2022](https://diariodarepublica.pt/dr/detalhe/edital/1646-2022-203083397), de 07.11, alterado pela [Declaração de Retificação n.º 969/2022](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/969-2022-203635864), de 18.11, com a remuneração mensal, correspondente ao escalão 2, índice 230, com início a 01.04.2024.
+[nome] - celebrado contrato de trabalho, em regime de tenure, como professor coordenador, na sequência da homologação do resultado final do concurso interno de promoção à categoria de professor coordenador para o Departamento de Matemática, área disciplinar de Análise Matemática, aberto pelo [Edital n.º 1646/2022](https://diariodarepublica.pt/dr/detalhe/edital/1646-2022-203083397), de 07.11, alterado pela [Declaração de Retificação n.º 969/2022](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/969-2022-203635864), de 18.11, com a remuneração mensal, correspondente ao escalão 2, índice 230, com início a 01.04.2024.
 
 De 22 de março de 2024:
 
-João Pedro Barrigana Ramos da Costa - celebrado contrato de trabalho, em regime de tenure, como professor coordenador, na sequência da homologação do resultado final do concurso interno de promoção à categoria de professor coordenador para o Departamento de Engenharia Eletrónica e Telecomunicações e de Computadores, área disciplinar de Eletrónica, aberto pelo [Edital n.º 305/2023](https://diariodarepublica.pt/dr/detalhe/edital/305-2023-207752447), de 23.02, com a remuneração mensal, correspondente ao escalão 1, índice 220, com início a 01.04.2024.
+[nome] - celebrado contrato de trabalho, em regime de tenure, como professor coordenador, na sequência da homologação do resultado final do concurso interno de promoção à categoria de professor coordenador para o Departamento de Engenharia Eletrónica e Telecomunicações e de Computadores, área disciplinar de Eletrónica, aberto pelo [Edital n.º 305/2023](https://diariodarepublica.pt/dr/detalhe/edital/305-2023-207752447), de 23.02, com a remuneração mensal, correspondente ao escalão 1, índice 220, com início a 01.04.2024.
 
 De 22 de março de 2024:
 
-José Manuel Peixoto do Nascimento - celebrado contrato de trabalho, em regime de tenure, como professor coordenador com agregação, na sequência da homologação do resultado final do concurso interno de promoção à categoria de professor coordenador para o Departamento de Engenharia Eletrónica e Telecomunicações e de Computadores, área disciplinar de Telecomunicações, aberto pelo [Edital n.º 297/2023](https://diariodarepublica.pt/dr/detalhe/edital/297-2023-207690893), de 22.02, com a remuneração mensal, correspondente ao escalão 1, índice 245, com início a 01.04.2024.
+[nome] - celebrado contrato de trabalho, em regime de tenure, como professor coordenador com agregação, na sequência da homologação do resultado final do concurso interno de promoção à categoria de professor coordenador para o Departamento de Engenharia Eletrónica e Telecomunicações e de Computadores, área disciplinar de Telecomunicações, aberto pelo [Edital n.º 297/2023](https://diariodarepublica.pt/dr/detalhe/edital/297-2023-207690893), de 22.02, com a remuneração mensal, correspondente ao escalão 1, índice 245, com início a 01.04.2024.
 
 De 22 de março de 2024:
 
-António João Nunes Serrador - celebrado contrato de trabalho, em regime de tenure, como professor coordenador, na sequência da homologação do resultado final do concurso interno de promoção à categoria de professor coordenador para o Departamento de Engenharia Eletrónica e Telecomunicações e de Computadores, área disciplinar de Telecomunicações, aberto pelo [Edital n.º 297/2023](https://diariodarepublica.pt/dr/detalhe/edital/297-2023-207690893), de 22.02, com a remuneração mensal, correspondente ao escalão 1, índice 220, com início a 01.04.2024.
+[nome] - celebrado contrato de trabalho, em regime de tenure, como professor coordenador, na sequência da homologação do resultado final do concurso interno de promoção à categoria de professor coordenador para o Departamento de Engenharia Eletrónica e Telecomunicações e de Computadores, área disciplinar de Telecomunicações, aberto pelo [Edital n.º 297/2023](https://diariodarepublica.pt/dr/detalhe/edital/297-2023-207690893), de 22.02, com a remuneração mensal, correspondente ao escalão 1, índice 220, com início a 01.04.2024.
 
 De 22 de março de 2024:
 
-Pedro Manuel de Almeida Carvalho Vieira - celebrado contrato de trabalho, em regime de tenure, como professor coordenador, na sequência da homologação do resultado final do concurso interno de promoção à categoria de professor coordenador para o Departamento de Engenharia Eletrónica e Telecomunicações e de Computadores, área disciplinar de Telecomunicações, aberto pelo [Edital n.º 297/2023](https://diariodarepublica.pt/dr/detalhe/edital/297-2023-207690893), de 22.02, com a remuneração mensal, correspondente ao escalão 1, índice 220, com início a 01.04.2024.
+[nome] - celebrado contrato de trabalho, em regime de tenure, como professor coordenador, na sequência da homologação do resultado final do concurso interno de promoção à categoria de professor coordenador para o Departamento de Engenharia Eletrónica e Telecomunicações e de Computadores, área disciplinar de Telecomunicações, aberto pelo [Edital n.º 297/2023](https://diariodarepublica.pt/dr/detalhe/edital/297-2023-207690893), de 22.02, com a remuneração mensal, correspondente ao escalão 1, índice 220, com início a 01.04.2024.
 
 3 de abril de 2024. - A Vice-Presidente do Instituto Superior de Engenharia de Lisboa, Prof.ª Doutora Ana Cristina Gaminha Ribeiro Borges de Azevedo.
 

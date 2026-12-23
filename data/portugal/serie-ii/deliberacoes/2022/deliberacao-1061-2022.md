@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:201838755:por
 title: Deliberação n.º 1061/2022
 short_title: null
-summary: Renovação da comissão de serviço de Sónia Andrade Pinheiro no cargo de chefe do Gabinete de Administração da Delegação
-  do Sul do Instituto Nacional de Medicina Legal e Ciências Forenses, I. P.
+summary: Renovação da comissão de serviço de [nome] no cargo de chefe do Gabinete de Administração da Delegação do Sul do
+  Instituto Nacional de Medicina Legal e Ciências Forenses, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por deliberação do Conselho Diretivo do Instituto Nacional de Medicina Legal e Ciências Forenses, I. P. em sessão de 17 de junho de 2022:
 
-Sónia Andrade Pinheiro, renovada a comissão de serviço no cargo de Chefe do Gabinete de Administração da Delegação do Sul do INMLCF, I. P., com efeitos a partir de 01 de outubro de 2022, pelo período de três anos, nos termos das disposições conjugadas nos artigos 23.º e 24.º/1, do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual. (Isento de fiscalização prévia do Tribunal de Contas).
+[nome], renovada a comissão de serviço no cargo de Chefe do Gabinete de Administração da Delegação do Sul do INMLCF, I. P., com efeitos a partir de 01 de outubro de 2022, pelo período de três anos, nos termos das disposições conjugadas nos artigos 23.º e 24.º/1, do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual. (Isento de fiscalização prévia do Tribunal de Contas).
 
 4 de agosto de 2022. - O Diretor do Departamento de Administração Geral, Nuno Ferreira de Almeida.
 

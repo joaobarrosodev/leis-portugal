@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Deliberação do Conselho de Gestão da Universidade de Coimbra, tomada na reuni
 
 Considerando o disposto no artigo 95.º do Regime Jurídico das Instituições do Ensino Superior (RJIES), aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, do n.º 1 do artigo 9.º e do n.º 2 do artigo 51.º dos Estatutos da Universidade de Coimbra, publicados pelo [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382), na 2.ª série do Diário da República, n.º 168, de 1 de setembro, o Conselho de Gestão delega, nos termos e para os efeitos previstos nos artigos 44.º a 50.º do Código do Procedimento Administrativo, as competências seguidamente enunciadas:
 
-1 - No Diretor de Serviços de Gestão Financeira, Mestre Carlos Alberto Pais de Azevedo Aguiar:
+1 - No Diretor de Serviços de Gestão Financeira, Mestre [nome]:
 
 1.1 - Autorizar o processamento de despesas cujas faturas, por motivo justificado, deem entrada nos serviços para além do prazo regulamentar;
 
@@ -106,13 +108,13 @@ Considerando o disposto no artigo 95.º do Regime Jurídico das Instituições d
 
 1.5 - Autorizar a devolução de verbas recebidas e não devidas à Universidade.
 
-2 - No Chefe de Divisão de Orçamento e Conta, Licenciado Nuno Miguel de Sousa e Santos Pereira Patão, e na Chefe de Divisão de Contabilidade Financeira, Mestre Paula Susana Ferraz Marques Rodrigues:
+2 - No Chefe de Divisão de Orçamento e Conta, Licenciado [nome], e na Chefe de Divisão de Contabilidade Financeira, Mestre [nome]:
 
 2.1 - Autorizar o pagamento de despesas que estejam devidamente autorizadas, desde que esteja assegurada a conformidade legal e a regularidade financeira;
 
 3 - Consideram-se ratificados todos os atos praticados pelos ora delegados, desde o dia 1 de março de 2019, no âmbito da presente delegação;
 
-4 - Consideram-se ainda ratificados todos os atos praticados pela Licenciada Ana Sofia Silva Coimbra Martins, desde o dia 1 de março de 2019, no âmbito da presente delegação.
+4 - Consideram-se ainda ratificados todos os atos praticados pela Licenciada [nome], desde o dia 1 de março de 2019, no âmbito da presente delegação.
 
 30 de março de 2023. - O Presidente do Conselho de Gestão, Amílcar Falcão.
 

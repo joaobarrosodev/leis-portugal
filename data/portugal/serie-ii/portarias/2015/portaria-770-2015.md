@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,9 +158,9 @@ Nestes termos, em conformidade com o disposto no n.º 1 do artigo 22.º do [Decr
 
 1) Ficam os Agrupamentos, autorizados a assumir os encargos plurianuais decorrentes da aquisição de serviços de transporte escolar dos alunos com necessidades especiais, durante o ano letivo 2015/2016, com a seguinte distribuição anual:
 
-a) Ano de 2015: Agrupamento de Escolas D. Maria II, Braga - 79.016,00 (euro); Agrupamento de Escolas Eugénio de Andrade, Porto - 70.578,32 (euro); Agrupamento de Escolas Terras de Larus, Seixal - 77.040,00 (euro)
+a) Ano de 2015: Agrupamento de Escolas D. Maria II, Braga - 79.016,00 (euro); Agrupamento de Escolas [nome], Porto - 70.578,32 (euro); Agrupamento de Escolas Terras de Larus, Seixal - 77.040,00 (euro)
 
-b) Ano de 2016: Agrupamento de Escolas D. Maria II, Braga - 115.038,00 (euro); Agrupamento de Escolas Eugénio de Andrade, Porto - 122.942,88 (euro); Agrupamento de Escolas Terras de Larus, Seixal - 125.976,00 (euro).
+b) Ano de 2016: Agrupamento de Escolas D. Maria II, Braga - 115.038,00 (euro); Agrupamento de Escolas [nome], Porto - 122.942,88 (euro); Agrupamento de Escolas Terras de Larus, Seixal - 125.976,00 (euro).
 
 2) As importâncias fixadas na alínea b) do n.º 1 da presente portaria serão acrescidas dos saldos que se apurarem na execução do ano económico anterior.
 

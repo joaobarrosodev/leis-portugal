@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ onde se lê:
 
 [...]
 
-2.º Vogal Suplente: Maria Manuela Gonçalves de Azevedo - Enfermeira Graduada, Agrupamento de Centros de Saúde da Grande Lisboa VIII - Sintra-Mafra.»
+2.º Vogal Suplente: [nome] - Enfermeira Graduada, Agrupamento de Centros de Saúde da Grande Lisboa VIII - Sintra-Mafra.»
 
 deve ler-se:
 
@@ -122,7 +124,7 @@ deve ler-se:
 
 [...]
 
-2.º vogal suplente: Maria Manuela Gonçalves de Azevedo, enfermeira especialista, Agrupamento de Centros de Saúde da Grande Lisboa VIII - Sintra-Mafra.»
+2.º vogal suplente: [nome], enfermeira especialista, Agrupamento de Centros de Saúde da Grande Lisboa VIII - Sintra-Mafra.»
 
 onde se lê, no anexo:
 

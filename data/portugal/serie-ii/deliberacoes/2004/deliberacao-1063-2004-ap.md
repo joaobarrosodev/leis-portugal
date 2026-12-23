@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1063/2004 - AP. - Por deliberação de 3 de Fevereiro de 2004 do conselho de administração da Administração Regional do Centro, ratificado por deliberação de 7 de Maio de 2004 do mesmo conselho de administração:
 
-Maria José Ferreira Fernandes Coimbra Martins, assistente administrativa - autorizada a renovação, por um período de três meses, com efeitos a 16 de Maio de 2004, do contrato de trabalho a termo certo, celebrado em 16 de Fevereiro de 2004.
+[nome], assistente administrativa - autorizada a renovação, por um período de três meses, com efeitos a 16 de Maio de 2004, do contrato de trabalho a termo certo, celebrado em 16 de Fevereiro de 2004.
 
 20 de Maio de 2004. - O Coordenador, Luiz Miguel Santiago.

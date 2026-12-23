@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ validation:
 
 Deliberação n.º 1076/2001. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento, considerando que:
 
-O Laboratório Pátria, Lda., com sede na Farmácia Pátria, sita na Calçada dos Mestres, 30-A, em Lisboa, é titular de autorização de introdução no mercado (AIM) dos medicamentos que constam do anexo I, cujo teor aqui se dá por integralmente reproduzido;
+O Laboratório Pátria, Lda., com sede na [nome], sita na Calçada dos Mestres, 30-A, em Lisboa, é titular de autorização de introdução no mercado (AIM) dos medicamentos que constam do anexo I, cujo teor aqui se dá por integralmente reproduzido;
 
-O Laboratório Pátria, Lda., com sede na Farmácia Pátria, sita na Calçada dos Mestres, 30-A, em Lisboa, foi encerrado no dia 3 de Maio de 2001, por razões de perigo para a saúde pública em virtude de o laboratório em questão não cumprir as suas obrigações legais para o exercício da sua actividade, nomeadamente no que concerne ao [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, com a redacção dada pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, e às normas do Guia das Boas Práticas de Fabrico de Medicamentos, aprovado pela [Portaria n.º 42/92](https://diariodarepublica.pt/dr/detalhe/portaria/42-1992-143325), de 23 de Janeiro;
+O Laboratório Pátria, Lda., com sede na [nome], sita na Calçada dos Mestres, 30-A, em Lisboa, foi encerrado no dia 3 de Maio de 2001, por razões de perigo para a saúde pública em virtude de o laboratório em questão não cumprir as suas obrigações legais para o exercício da sua actividade, nomeadamente no que concerne ao [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, com a redacção dada pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, e às normas do Guia das Boas Práticas de Fabrico de Medicamentos, aprovado pela [Portaria n.º 42/92](https://diariodarepublica.pt/dr/detalhe/portaria/42-1992-143325), de 23 de Janeiro;
 
 Por o Laboratório em questão não se encontrar a exercer a sua actividade em condições que cumpram as suas obrigações legais junto deste Instituto inerentes à sua qualidade de titular de AIM;
 
@@ -126,7 +128,7 @@ Ciproral ... Cápsula dura e de libertação prolongada. ... 4 mg.
 
 Fosfoglucer ... Comprimido ... 250mg+10.
 
-Fridermol ... Pomada ... 50mg/ml.
+Fridermol ... [nome] ... 50mg/ml.
 
 Hairoxidil ... Solução cutânea ... 20mg/ml.
 
@@ -142,7 +144,7 @@ Lentotran ... Cápsula dura de libertação prolongada. ... 15 mg.
 
 Lentotran ... Cápsula dura de libertação prolongada. ... 30 mg.
 
-Mentovite ... Pomada ... Associação.
+Mentovite ... [nome] ... Associação.
 
 Niscolone ... Cápsula dura ... 15mg.
 
@@ -150,7 +152,7 @@ Niscolone ... Cápsula dura ... 5 mg.
 
 Niscolone 5 ... Cápsula dura de libertação prolongada. 5 mg.
 
-Reumatidermol Pomada ... 100mg/g.
+[nome] ... 100mg/g.
 
 Valax ... Cápsula dura de libertação prolongada. 15 mg+5 m.
 

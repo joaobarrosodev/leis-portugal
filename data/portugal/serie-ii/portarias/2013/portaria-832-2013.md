@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ validation:
 
 1 - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º, conjugado com a alínea a) do artigo 304.º, do Estatuto dos Militares das Forças Armadas (EMFAR), ingressar na categoria de oficiais em regime de contrato na classe de fuzileiros os seguintes cadetes graduados em aspirante:
 
-9600913, Nuno Miguel Faustino de Paiva
+[número], [nome]
 
-9600513, Joaquim António Freire Santos Moreira
+[número], [nome]
 
-9600713, Ricardo Filipe Alves Batista
+[número], [nome]
 
-9600413, João Pedro Massano Morais
+[número], [nome]
 
-9600313, Ricardo Alexandre Malhadas Fernandes
+[número], [nome]
 
 que concluíram com aproveitamento a instrução militar, a contar de 10 de outubro de 2013, data a partir da qual deixam de estar graduados, lhes conta a respetiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 

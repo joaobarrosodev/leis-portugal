@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1463/2005
 
-Deliberação n.º 1463/2005. - Por deliberação de 4 de Outubro de 2005 do conselho de administração do Hospital Garcia de Orta, S. A., foi autorizada licença sem vencimento por 90 dias, nos períodos de 18 de Novembro a 31 de Dezembro de 2005 e de 2 de Janeiro a 31 de Março de 2006, conforme o artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, à assistente graduada de pediatria Deolinda da Conceição Machado de Matos.
+Deliberação n.º 1463/2005. - Por deliberação de 4 de Outubro de 2005 do conselho de administração do Hospital Garcia de Orta, S. A., foi autorizada licença sem vencimento por 90 dias, nos períodos de 18 de Novembro a 31 de Dezembro de 2005 e de 2 de Janeiro a 31 de Março de 2006, conforme o artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, à assistente graduada de pediatria [nome].
 
 25 de Outubro de 2005. - Pelo Conselho de Administração, o Presidente, Álvaro Carvalho.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,9 +91,9 @@ validation:
 
 Após homologação por deliberação de 30-05-2025 do Conselho de Administração da Unidade Local de Saúde Viseu Dão Lafões, E. P. E., torna-se pública a lista unitária de ordenação final relativa ao procedimento concursal para recrutamento de pessoal médico, para dois (2) lugares na categoria de assistente de Cirurgia Maxilofacial, da carreira médica, do mapa de pessoal da Unidade Local de Saúde Viseu Dão Lafões, E. P. E., aberto por [Aviso n.º 11526/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/11526-2025-916787714), publicado no Diário da República, n.º 86, 2.ª série, de 06-05-2025.
 
-1.º Joana Filipa Bolinhas Gonçalves - 16,672 Valores
+1.º [nome] - 16,672 Valores
 
-2.º João Ferreira de Melo Santos Oliveira - 15,782 Valores.
+2.º [nome] - 15,782 Valores.
 
 02-06-2025. - O Diretor dos Recursos Humanos, Dr. Fernando José Andrade Ferreira de Almeida.
 

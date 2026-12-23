@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 781/2001 - AP. - Por deliberação do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência de 8 de Março de 2001:
 
-Sílvia Manuela Rosa Ribeiro Dias, enfermeira do quadro de pessoal do Hospital Distrital de Pombal - autorizado o regime de acumulação de funções de dezoito horas semanais, na Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência - CAT de Pombal, com efeitos à data de início de funções.
+[nome], enfermeira do quadro de pessoal do Hospital Distrital de Pombal - autorizado o regime de acumulação de funções de dezoito horas semanais, na Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência - [nome], com efeitos à data de início de funções.
 
 15 de Março de 2001. - A Presidente da Direcção Regional, Maria da Luz Vaz Patto.

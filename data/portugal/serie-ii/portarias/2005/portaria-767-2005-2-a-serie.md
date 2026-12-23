@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,52 +102,52 @@ Alferes:
 
 Oficiais RHL:
 
-ASPOF RHL 132685-G, Ricardo Filipe Farto Barata Moreira, CFMTFA.
+ASPOF RHL [número], [nome], CFMTFA.
 
-ASPOF RHL 132671-G, Ricardo Jorge Oliveira Torres Simões, HFA.
+ASPOF RHL [número], [nome], HFA.
 
-ASPOF RHL 132672-E, Bruno César Diogo Martins Afonso, CFMTFA.
+ASPOF RHL [número], [nome], CFMTFA.
 
-ASPOF RHL 132527-C, Hugo André Teixeira de Sousa Coimbra, DINST.
+ASPOF RHL [número], [nome], DINST.
 
-ASPOF RHL 132669-E, Ana Cristina Fernandes Gomes Custódio, BA 11.
+ASPOF RHL [número], [nome], BA 11.
 
-ASPOF RHL 132676-H, Luís Miguel Rodrigues Genebra, DINST.
+ASPOF RHL [número], [nome], DINST.
 
-ASPOF RHL 132678-D, Cláudia Cristina Pires Martins, BA 1.
+ASPOF RHL [número], [nome], BA 1.
 
-ASPOF RHL 132670-J, Pedro Miguel Mendes Pires, DI.
+ASPOF RHL [número], [nome], DI.
 
-ASPOF RHL 132679-B, Pedro Luís Ferreira Martins, AM 1.
+ASPOF RHL [número], [nome], AM 1.
 
-ASPOF RHL 132687-C, Júlia Carvalho de Sousa Pinto, BA 4.
+ASPOF RHL [número], [nome], BA 4.
 
-ASPOF RHL 132673-C, Eunice Marques da Rocha Barreto, CFMTFA.
+ASPOF RHL [número], [nome], CFMTFA.
 
-ASPOF RHL 132674-A, Ana Rita da Silva Vidal Nunes Barqueiro, BA 11.
+ASPOF RHL [número], [nome], BA 11.
 
 Oficiais TMML:
 
-ASPOF TMML 132683-L, Nuno Manuel da Silva e Sá, DE.
+ASPOF TMML [número], [nome], DE.
 
-ASPOF TMML 132684-J, Helena Isabel Madureira Pinheiro, CFMTFA.
+ASPOF TMML [número], [nome], CFMTFA.
 
-ASPOF TMML 132666-L, Rodrigo Miguel Batalha Machado Sardinha Gonçalves, CME.
+ASPOF TMML [número], [nome], CME.
 
-ASPOF TMML 132675-K, Emanuel da Palma Gonçalves Guerreiro, BA 11.
+ASPOF TMML [número], [nome], BA 11.
 
 Oficiais TOMET:
 
-ASPOF TOMET 132667-J, Daniel Filipe Alves Branco Garrido Zeferino, BA 4.
+ASPOF TOMET [número], [nome], BA 4.
 
-ASPOF TOMET 132668-G, Sara Marisa Pereira da Costa Miranda, BA 4.
+ASPOF TOMET [número], [nome], BA 4.
 
-ASPOF TOMET 132690-C, Marta Neto Janeira, CFMTFA.
+ASPOF TOMET [número], [nome], CFMTFA.
 
-ASPOF TOMET 132689-K, Carla Sofia dos Santos Brandão, BA 11.
+ASPOF TOMET [número], [nome], BA 11.
 
 Contam a antiguidade e os efeitos administrativos desde 21 de Fevereiro de 2005.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-14 de Abril de 2005. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, João Manuel Mendes de Oliveira, TGEN/PILAV.
+14 de Abril de 2005. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

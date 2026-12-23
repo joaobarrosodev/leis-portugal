@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Quadro de Oficiais TOCART:
 
 ALF GRAD TEN:
 
-TEN TOCART 128162-D Andreia Alexandra de Carvalho Teles - BA 4
+TEN TOCART [número] [nome] - BA 4
 
-TEN TOCART 129975-B Rodrigo Miguel da Luz Quintas - COFA
+TEN TOCART [número] [nome] - COFA
 
-TEN TOCART 130011-D Bruno Rafael Vieira Guerra - BA 5
+TEN TOCART [número] [nome] - BA 5
 
 Contam a antiguidade e os efeitos administrativos desde 01 de Outubro de 2007.
 

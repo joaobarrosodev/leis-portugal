@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Portaria n.º 259/2003 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do general Chefe do Estado-Maior da Força Aérea, nos termos da alínea a) do n.º 3 do artigo 1.º, e dos artigos 2.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, conjugado com o n.º 3 do artigo 27.º do [Decreto-Lei n.º 48/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1993-657443), de 26 de Fevereiro:
 
-1 - Nomear o capitão TPAA 043605-E, José António Marques da Costa Ferreira, para o cargo de adjunto na Unidade Nacional de Apoio (NSU) junto da NAEW&C FC E-3A Component em Geilenkirchen, Alemanha, em substituição do capitão TPAA 063551-A, António Carlos Ramalho Fonseca, que fica exonerado do referido cargo.
+1 - Nomear o capitão TPAA [número], [nome], para o cargo de adjunto na Unidade Nacional de Apoio (NSU) junto da NAEW&C FC E-3A Component em Geilenkirchen, Alemanha, em substituição do capitão TPAA [número], [nome], que fica exonerado do referido cargo.
 
 2 - A presente portaria produz efeitos a partir de 1 de Setembro de 2003.
 

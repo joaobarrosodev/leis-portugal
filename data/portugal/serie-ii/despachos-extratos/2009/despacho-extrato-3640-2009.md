@@ -4,7 +4,7 @@ id: pt:dre:3681605:por
 title: Despacho (extracto) n.º 3640/2009
 short_title: null
 summary: Nomeação dos técnicos superiores principais do quadro de pessoal da Direcção-Geral de Pessoal e Recrutamento Militar
-  Jorge Filipe de Oliveira Gonçalves e Cátia Maria Gomes Costa Hilário Lima Dias
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por meu despacho de 19 de Janeiro de 2009:
 
-Prof. Doutor Jorge Filipe de oliveira Gonçalves Cobra e Licenciada Cátia Maria Gomes Costa Hilário Lima Dias, técnicos superiores de 1ª classe do quadro de pessoal da Direcção-Geral de Pessoal e Recrutamento Militar do Ministério da Defesa Nacional - nomeados definitivamente, precedendo concurso, técnicos superiores principais, Escalão 1, Índice 510, do mesmo quadro. A presente nomeação produz efeitos à data do despacho.
+Prof. [nome] de oliveira [nome], técnicos superiores de 1ª classe do quadro de pessoal da Direcção-Geral de Pessoal e Recrutamento Militar do Ministério da Defesa Nacional - nomeados definitivamente, precedendo concurso, técnicos superiores principais, Escalão 1, Índice 510, do mesmo quadro. A presente nomeação produz efeitos à data do despacho.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

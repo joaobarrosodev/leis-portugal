@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,29 +93,29 @@ Por ter saído com inexatidão a [Declaração de Retificação n.º 985/2024/2]
 
 «15 - Composição e identificação do júri:
 
-Presidente: José Joaquim Grosso Abelha, Enfermeiro Gestor do mapa de pessoal da Unidade Local de Saúde de São José, E. P. E., com especialidade em Enfermagem de Reabilitação.
+Presidente: [nome], Enfermeiro Gestor do mapa de pessoal da Unidade Local de Saúde de São José, E. P. E., com especialidade em Enfermagem de Reabilitação.
 
-1.º vogal efetivo: Maria Clara da Silva Oliveira Vital, Enfermeira Gestora do mapa de pessoal da Unidade Local de Saúde de São José, E. P. E., com especialidade em Enfermagem de Saúde Infantil e Pediátrica, que deverá substituir o Presidente nas suas ausências e impedimentos.
+1.º vogal efetivo: [nome], Enfermeira Gestora do mapa de pessoal da Unidade Local de Saúde de São José, E. P. E., com especialidade em Enfermagem de Saúde Infantil e Pediátrica, que deverá substituir o Presidente nas suas ausências e impedimentos.
 
-2.º vogal efetivo: Maria Margarida da Silva Pimenta, Enfermeira Gestora do mapa de pessoal da Unidade Local de Saúde de São José, E. P. E., com especialidade em Enfermagem de Saúde Infantil e Pediátrica.
+2.º vogal efetivo: [nome], Enfermeira Gestora do mapa de pessoal da Unidade Local de Saúde de São José, E. P. E., com especialidade em Enfermagem de Saúde Infantil e Pediátrica.
 
-1.º vogal suplente: Mária Alberto Matos Duque, Enfermeiro Gestor do mapa de pessoal da Unidade Local de Saúde de São José, E. P. E., com especialidade em Enfermagem de Saúde Infantil e Pediátrica.
+1.º vogal suplente: [nome], Enfermeiro Gestor do mapa de pessoal da Unidade Local de Saúde de São José, E. P. E., com especialidade em Enfermagem de Saúde Infantil e Pediátrica.
 
-2.º vogal suplente: Paula Alexandra Rosa Luís, Enfermeira Gestora do mapa de pessoal da Unidade Local de Saúde de São José, E. P. E., com especialidade em Enfermagem de Saúde Comunitária.»
+2.º vogal suplente: [nome], Enfermeira Gestora do mapa de pessoal da Unidade Local de Saúde de São José, E. P. E., com especialidade em Enfermagem de Saúde Comunitária.»
 
 deve ler-se:
 
 «15 - Composição e identificação do júri:
 
-Presidente - Maria José Martins da Costa Dias, Enfermeira Diretora da Unidade Local de Saúde de São José, E. P. E., com especialidade em Enfermagem de Saúde Infantil e Pediátrica.
+Presidente - [nome], Enfermeira Diretora da Unidade Local de Saúde de São José, E. P. E., com especialidade em Enfermagem de Saúde Infantil e Pediátrica.
 
-1.º vogal efetivo: José Joaquim Grosso Abelha, Enfermeiro Gestor do mapa de pessoal da Unidade Local de Saúde de São José, E. P. E., com especialidade em Enfermagem de Reabilitação, que deverá substituir a Presidente nas suas ausências e impedimentos.
+1.º vogal efetivo: [nome], Enfermeiro Gestor do mapa de pessoal da Unidade Local de Saúde de São José, E. P. E., com especialidade em Enfermagem de Reabilitação, que deverá substituir a Presidente nas suas ausências e impedimentos.
 
-2.º vogal efetivo: Maria Clara da Silva Oliveira Vital, Enfermeira Gestora do mapa de pessoal da Unidade Local de Saúde de São José, E. P. E., com especialidade em Enfermagem de Saúde Infantil e Pediátrica.
+2.º vogal efetivo: [nome], Enfermeira Gestora do mapa de pessoal da Unidade Local de Saúde de São José, E. P. E., com especialidade em Enfermagem de Saúde Infantil e Pediátrica.
 
-1.º vogal suplente: Paula Alexandra Rosa Luís, Enfermeira Gestora do mapa de pessoal da Unidade Local de Saúde de São José, E. P. E., com especialidade em Enfermagem de Saúde Comunitária.
+1.º vogal suplente: [nome], Enfermeira Gestora do mapa de pessoal da Unidade Local de Saúde de São José, E. P. E., com especialidade em Enfermagem de Saúde Comunitária.
 
-2.º vogal suplente: Mário Alberto Matos Duque, Enfermeiro Gestor do mapa de pessoal da Unidade Local de Saúde de São José, E. P. E., com especialidade em Enfermagem de Saúde Infantil e Pediátrica.»
+2.º vogal suplente: [nome], Enfermeiro Gestor do mapa de pessoal da Unidade Local de Saúde de São José, E. P. E., com especialidade em Enfermagem de Saúde Infantil e Pediátrica.»
 
 3 de dezembro de 2024. - A Diretora da Área de Gestão de Recursos Humanos, Maria Adelaide Oliveira Canas.
 

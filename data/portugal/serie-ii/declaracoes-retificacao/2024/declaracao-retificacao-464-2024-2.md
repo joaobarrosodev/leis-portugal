@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,8 +100,8 @@ Nos termos do artigo 20.º do [Decreto-Lei n.º 165/2006](https://diariodarepubl
 
 | Nome | País | Data de produção de efeitos |
 | --- | --- | --- |
-| Carla Elizabeth Marques Valente de Abreu | África do Sul | 01/01/2024 |
-| Marta Campos | África do Sul | 01/01/2024 |
+| [nome] | África do Sul | 01/01/2024 |
+| [nome] | África do Sul | 01/01/2024 |
 
 deve ler-se:
 
@@ -107,8 +109,8 @@ Nos termos do artigo 20.º do [Decreto-Lei n.º 165/2006](https://diariodarepubl
 
 | Nome | País | Data de produção de efeitos |
 | --- | --- | --- |
-| Carla Elizabeth Marques Valente de Abreu | África do Sul | 01/03/2024 |
-| Marta Alexandra da Costa Campos | África do Sul | 01/03/2024 |
+| [nome] | África do Sul | 01/03/2024 |
+| [nome] | África do Sul | 01/03/2024 |
 
 4 de junho de 2024. - A Vogal do Conselho Diretivo, Paula Pedro Loureiro.
 

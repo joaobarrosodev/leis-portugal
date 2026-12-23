@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -268,21 +270,21 @@ a) Presidente: Prof. Doutor João Luís Monney de Sá Paiva - Presidente do Inst
 
 b) Vogais:
 
-Abel Avelino de Paiva e Silva - Professor Coordenador da Escola Superior de Enfermagem do Porto;
+[nome] - Professor Coordenador da Escola Superior de Enfermagem do Porto;
 
-Maria Isabel Lajoso Amorim - Professora Coordenadora da Escola Superior de Saúde de Viana do Castelo;
+[nome] - Professora Coordenadora da Escola Superior de Saúde de Viana do Castelo;
 
-Elsa Maria Oliveira Pinheiro Melo - Professora Coordenadora da Escola Superior de Saúde da Universidade de Aveiro;
+[nome] - Professora Coordenadora da Escola Superior de Saúde da Universidade de Aveiro;
 
-Maria de Lurdes Almeida - Professora Coordenadora da Escola Superior de Enfermagem de Coimbra;
+[nome] - Professora Coordenadora da Escola Superior de Enfermagem de Coimbra;
 
-Maria Teresa Pereira Serrano - Professora Coordenadora da Escola Superior de Saúde de Santarém;
+[nome] - Professora Coordenadora da Escola Superior de Saúde de Santarém;
 
 c) Suplentes:
 
-Carlos Manuel Leitão Maia - Professor Coordenador da Escola Superior de Saúde Dr. Lopes Dias do Instituto Politécnico de Castelo Branco;
+[nome] - Professor Coordenador da Escola Superior de Saúde Dr. [nome] do Instituto Politécnico de Castelo Branco;
 
-Paulo José Parente Gonçalves - Professor Coordenador da Escola Superior de Enfermagem do Porto;
+[nome] - Professor Coordenador da Escola Superior de Enfermagem do Porto;
 
 13.2 - O júri pode deliberar quando estiverem presentes pelo menos dois terços dos seus vogais e quando a maioria dos vogais presentes for externa;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Alteração por Adaptação do Plano Diretor Municipal de Arcos de Valdevez (PDM
 
 Transposição dos Planos Especiais do Ordenamento do Território - POPNPG e POATAL
 
-João Manuel do Amaral Esteves, Presidente da Câmara Municipal de Arcos de Valdevez, torna público, que nos termos do disposto no n.º 3, artigo 121.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio (RJIGT - Regime Jurídico dos Instrumentos de Gestão Territorial), a Câmara Municipal deliberou por unanimidade, na reunião ordinária realizada no dia 4 de junho de 2021, aprovar por declaração, a alteração por adaptação do Plano Diretor Municipal (PDM) de Arcos de Valdevez, 1.ª Revisão, relativa à transposição para o Regulamento do referido PDM, das normas dos Planos Especiais - Plano de Ordenamento do Parque Nacional Peneda Gerês (POPNPG) e Plano de Ordenamento das Albufeiras de Touvedo e do Alto Lindoso (POATAL), nos termos previstos no artigo 198.º do supracitado diploma e tendo em consideração das orientações emanada pela Comissão de Coordenação e Desenvolvimento Regional do Norte (CCDR-N) no âmbito do definido no artigo 78.º da [Lei n.º 31/2014](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), de 30 de maio, na sua atual redação.
+João Manuel do Amaral Esteves, Presidente da Câmara Municipal de Arcos de Valdevez, torna público, que nos termos do disposto no n.º 3, artigo 121.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio (RJIGT - Regime Jurídico dos Instrumentos de Gestão Territorial), a Câmara Municipal deliberou por unanimidade, na reunião ordinária realizada no dia 4 de junho de 2021, aprovar por declaração, a alteração por adaptação do Plano Diretor Municipal (PDM) de Arcos de Valdevez, 1.ª Revisão, relativa à transposição para o Regulamento do referido PDM, das normas dos Planos Especiais - Plano de Ordenamento do Parque Nacional [nome] (POPNPG) e Plano de Ordenamento das Albufeiras de Touvedo e do Alto Lindoso (POATAL), nos termos previstos no artigo 198.º do supracitado diploma e tendo em consideração das orientações emanada pela Comissão de Coordenação e Desenvolvimento Regional do Norte (CCDR-N) no âmbito do definido no artigo 78.º da [Lei n.º 31/2014](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), de 30 de maio, na sua atual redação.
 
 De acordo com o disposto no n.º 4 do artigo 121.º do RJIGT, a referida declaração foi transmitida à Assembleia Municipal de Arcos de Valdevez, em 25 de junho de 2021 e, posteriormente, à CCDR-N, por ofício n.º 3361/2021 de 29 de junho de 2021.
 
@@ -112,11 +114,11 @@ Assim, nos termos e para os efeitos do disposto no artigo 191.º do RJIGT, publi
 
 Deliberação
 
-Faustino Gomes Soares, Chefe de Divisão Administrativa e Financeira da Câmara Municipal de Arcos de Valdevez:
+[nome], Chefe de Divisão Administrativa e Financeira da Câmara Municipal de Arcos de Valdevez:
 
 Certifica, que da reunião ordinária desta Câmara Municipal de quatro de junho de dois mil e vinte e um, consta a seguinte deliberação:
 
-A Câmara declarou, por unanimidade, proceder à alteração por adaptação do Plano Diretor Municipal (PDM) de Arcos de Valdevez, 1.ª Revisão, relativa à transposição para o Regulamento do referido PDM, das normas dos Planos Especiais - Plano de Ordenamento do Parque Nacional Peneda Gerês (POPNPG) e Plano de Ordenamento das Albufeiras de Touvedo e do Alto Lindoso (POATAL), nos termos previstos no artigo 198.º do supracitado diploma e tendo em consideração das orientações emanada pela CCDR-N no âmbito do definido no artigo 78.º da [Lei n.º 31/2014](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), de 30 de maio, na sua atual redação.
+A Câmara declarou, por unanimidade, proceder à alteração por adaptação do Plano Diretor Municipal (PDM) de Arcos de Valdevez, 1.ª Revisão, relativa à transposição para o Regulamento do referido PDM, das normas dos Planos Especiais - Plano de Ordenamento do Parque Nacional [nome] (POPNPG) e Plano de Ordenamento das Albufeiras de Touvedo e do Alto Lindoso (POATAL), nos termos previstos no artigo 198.º do supracitado diploma e tendo em consideração das orientações emanada pela CCDR-N no âmbito do definido no artigo 78.º da [Lei n.º 31/2014](https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938), de 30 de maio, na sua atual redação.
 
 Mais foi deliberado transmitir a presente declaração à Assembleia Municipal, nos termos do definido no n.º 4 do artigo 121.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, com as alterações posteriores.
 
@@ -124,7 +126,7 @@ Está conforme o original.
 
 A ata da qual consta a transcrita deliberação foi aprovada, em minuta, e por unanimidade, no final da reunião, estando presentes todos os vereadores.
 
-Divisão Administrativa e Financeira da Câmara Municipal de Arcos de Valdevez, vinte e oito de junho de dois mil e vinte e um. - O Chefe de Divisão Administrativa e Financeira, Faustino Gomes Soares.
+Divisão Administrativa e Financeira da Câmara Municipal de Arcos de Valdevez, vinte e oito de junho de dois mil e vinte e um. - O Chefe de Divisão Administrativa e Financeira, [nome].
 
 Alteração por Adaptação do Plano Diretor Municipal de Arcos de Valdevez (PDMAV) - 1.ª Revisão
 
@@ -494,7 +496,7 @@ i) Associadas a espaços urbanos:
 
 UOPG 1 - Aglomerado de Ermelo;
 
-UOPG 4 - Aglomerado de Vilarinho do Souto;
+UOPG 4 - Aglomerado de [nome];
 
 UOPG 6 - Aglomerado de Gração;
 

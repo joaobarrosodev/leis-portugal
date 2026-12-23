@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ validation:
 
 No Diário da República, 2.ª série, n.º 89, de 8 de maio de 2024, foi publicado com inexatidão o [Aviso n.º 9798/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/9798-2024-864088457). Assim, retifica-se que, no referido aviso, onde se lê:
 
-"Por meu despacho de 11 de abril de 2024, foi autorizada a licença sem vencimento, ao abrigo do disposto nos artigos 280.º e 281.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, do trabalhador, João Gomes Simões, assistente técnico, área funcional desenhador, do Mapa de Pessoal do Município de Salvaterra de Magos, pelo período de 13 meses, com efeitos a 1 de maio de 2024."
+"Por meu despacho de 11 de abril de 2024, foi autorizada a licença sem vencimento, ao abrigo do disposto nos artigos 280.º e 281.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, do trabalhador, [nome], assistente técnico, área funcional desenhador, do Mapa de Pessoal do Município de Salvaterra de Magos, pelo período de 13 meses, com efeitos a 1 de maio de 2024."
 
 deve ler-se:
 
-"Por meu despacho de 8 de maio de 2024, foi autorizada a licença sem vencimento, ao abrigo do disposto nos artigos 280.º e 281.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, do trabalhador João Gomes Simões, assistente técnico, área funcional de desenhador, do mapa de pessoal do Município de Salvaterra de Magos, pelo período de 13 meses, com efeitos a 16 de maio de 2024."
+"Por meu despacho de 8 de maio de 2024, foi autorizada a licença sem vencimento, ao abrigo do disposto nos artigos 280.º e 281.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, do trabalhador [nome], assistente técnico, área funcional de desenhador, do mapa de pessoal do Município de Salvaterra de Magos, pelo período de 13 meses, com efeitos a 16 de maio de 2024."
 
 10 de maio de 2024. - O Presidente da Câmara Municipal, Hélder Manuel Esménio, eng.
 

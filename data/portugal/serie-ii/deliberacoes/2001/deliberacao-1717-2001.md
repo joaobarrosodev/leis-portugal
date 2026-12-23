@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ Deliberação n.º 1717/2001. - Por deliberação do conselho de administração
 
 1 - Constituição do júri:
 
-Presidente - Dr. Luís Manuel Douwens Prats, chefe de serviço.
+Presidente - Dr. [nome], chefe de serviço.
 
 Vogais efectivos:
 
-Dr. António José Viegas Daskalos, assistente graduado.
+Dr. [nome], assistente graduado.
 
-Dr.ª Maria Júlia Pereira Fernandes, técnica superior de 1.ª classe de serviço social.
+Dr.ª [nome], técnica superior de 1.ª classe de serviço social.
 
 Vogais suplentes:
 
-Dr.ª Maria Celestina Caleira Amaro, técnica superior assessora de serviço social.
+Dr.ª [nome], técnica superior assessora de serviço social.
 
-Dr.ª Dulcineia Rosa Chuva Lavrador Gonçalves, técnica superior de 1.ª classe de serviço social.
+Dr.ª [nome], técnica superior de 1.ª classe de serviço social.
 
 2 - Na avaliação e classificação final observar-se-á o disposto no Regulamento de Estágio para Ingresso nas Carreiras Técnica Superior e Técnica dos Hospitais e Administrações Regionais de Saúde, aprovado pelo despacho n.º 23/94, de 10 de Maio, do Ministro da Saúde.
 

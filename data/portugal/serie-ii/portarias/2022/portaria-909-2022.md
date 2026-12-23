@@ -4,7 +4,7 @@ id: pt:dre:204708820:por
 title: Portaria n.º 909/2022
 short_title: null
 summary: Autoriza a Força Aérea a proceder à repartição plurianual dos encargos para a contratação de suporte logístico de
-  12 Targeting Pods Litening G4
+  12 [nome] G4
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,15 +113,15 @@ validation:
 
 # Portaria n.º 909/2022
 
-Considerando que a Força Aérea tem necessidade de assegurar a operacionalidade do Sistema de Armas F-16, nomeadamente dos Targeting Pods Litening G4, para garantir uma capacidade autónoma de Detetar, Identificar, Seguir, bem como para suportar o emprego de armamento contra alvos num ambiente «dia e noite», com um grau de precisão e fiabilidade suficiente para a operação de armamento de precisão, preenchendo os requisitos da Organização do Tratado do Atlântico Norte de Joint Precision Targeting;
+Considerando que a Força Aérea tem necessidade de assegurar a operacionalidade do Sistema de Armas F-16, nomeadamente dos [nome] G4, para garantir uma capacidade autónoma de Detetar, Identificar, Seguir, bem como para suportar o emprego de armamento contra alvos num ambiente «dia e noite», com um grau de precisão e fiabilidade suficiente para a operação de armamento de precisão, preenchendo os requisitos da Organização do Tratado do Atlântico Norte de Joint [nome];
 
 Considerando a vantagem de um criterioso planeamento que permita a prontidão e o aproveitamento integral dos 12 equipamentos disponíveis para o cumprimento das missões a que se destinam;
 
-Considerando que o suporte logístico dos 12 Targeting Pods Litening G4 é indispensável à consecução do objetivo de manutenção imperiosa de uma prontidão operacional de 80 %, implicando a celebração de procedimento cujo prazo de entrega e respetivos encargos financeiros não podem ser acomodados num só ano fiscal, mas que deverão abranger os anos de 2023, 2024 e 2025;
+Considerando que o suporte logístico dos 12 [nome] G4 é indispensável à consecução do objetivo de manutenção imperiosa de uma prontidão operacional de 80 %, implicando a celebração de procedimento cujo prazo de entrega e respetivos encargos financeiros não podem ser acomodados num só ano fiscal, mas que deverão abranger os anos de 2023, 2024 e 2025;
 
 Nos termos do disposto nos n.os 1 e 2 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual, na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, na sua redação atual, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, na sua redação atual, manda o Governo, pela Ministra da Defesa Nacional e pela Secretária de Estado do Orçamento, o seguinte:
 
-1 - Fica a Força Aérea autorizada a proceder à repartição dos encargos relativos à aquisição do serviço Contractor Logistic Support (CLS) dos Targeting Pods Litening G4 do Sistema de Armas F-16 até ao montante de 2 520 000 EUR (dois milhões e quinhentos e vinte mil euros), IVA não incluído por não ser aplicável.
+1 - Fica a Força Aérea autorizada a proceder à repartição dos encargos relativos à aquisição do serviço [nome] (CLS) dos [nome] G4 do Sistema de Armas F-16 até ao montante de 2 520 000 EUR (dois milhões e quinhentos e vinte mil euros), IVA não incluído por não ser aplicável.
 
 2 - Os encargos orçamentais decorrentes da execução do contrato de aquisição dos serviços acima referidos não poderão exceder, em cada ano económico, os seguintes valores:
 

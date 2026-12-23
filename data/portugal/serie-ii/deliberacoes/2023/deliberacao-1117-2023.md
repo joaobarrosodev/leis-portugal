@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,15 +119,15 @@ Assim, ao abrigo do disposto nos artigos 44.º a 50.º do Código do Procediment
 
 Sem prejuízo do exercício colegial das competências conferidas ao órgão de gestão, às duas vogais do conselho de administração é atribuída a responsabilidade pela supervisão da atividade e o acompanhamento do funcionamento do Teatro Nacional São João, E. P. E., de acordo com a repartição de competências a seguir indicadas:
 
-1.1 - A Vogal Sandra Bela de Oliveira Martins mantém a gestão e coordenação do Pelouro de Recursos Humanos, bem como a responsabilidade e coordenação do Pelouro de Contratação Pública, gerindo todos os assuntos relacionados com a contratação pública para a realização das iniciativas que constituem a atividade do TNSJ e para a aquisição dos bens e serviços necessários ao funcionamento regular da instituição, e passa a acumular a responsabilidade pelo Pelouro de Produção, gerindo e coordenando todos os assuntos relacionados com as direções de produção e de palco;
+1.1 - A Vogal [nome] mantém a gestão e coordenação do Pelouro de Recursos Humanos, bem como a responsabilidade e coordenação do Pelouro de Contratação Pública, gerindo todos os assuntos relacionados com a contratação pública para a realização das iniciativas que constituem a atividade do TNSJ e para a aquisição dos bens e serviços necessários ao funcionamento regular da instituição, e passa a acumular a responsabilidade pelo Pelouro de Produção, gerindo e coordenando todos os assuntos relacionados com as direções de produção e de palco;
 
-1.2 - A Vogal Susana Cristina Gonçalves Marques, que exerce as competências financeiras previstas no n.º 4 do artigo 31.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 3 de outubro, mantém a responsabilidade pelo Pelouro de Planeamento e Controlo de Gestão e Sistemas de Informação e pelo Pelouro de Edifícios e Manutenção, gerindo e coordenando todos os assuntos relacionados com a área orçamental e financeira e com o domínio da preservação patrimonial dos edifícios geridos pelo TNSJ e seu funcionamento, e passa a acumular o Pelouro de Comunicação, Relações Externas e Mediação Cultural, gerindo e coordenando todos os assuntos relacionados com a comunicação, edições e mediação de públicos.
+1.2 - A Vogal [nome], que exerce as competências financeiras previstas no n.º 4 do artigo 31.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 3 de outubro, mantém a responsabilidade pelo Pelouro de Planeamento e Controlo de Gestão e Sistemas de Informação e pelo Pelouro de Edifícios e Manutenção, gerindo e coordenando todos os assuntos relacionados com a área orçamental e financeira e com o domínio da preservação patrimonial dos edifícios geridos pelo TNSJ e seu funcionamento, e passa a acumular o Pelouro de Comunicação, Relações Externas e Mediação Cultural, gerindo e coordenando todos os assuntos relacionados com a comunicação, edições e mediação de públicos.
 
 2 - Regras de movimentação das contas bancárias:
 
-2.1 - No que concerne aos dados relativos às contas bancárias do TNSJ, E. P. E., deixa de fazer parte da referida conta o Presidente Pedro Miguel Meleiro Sobrado, passando a mesma a ser constituída pela Vogal Susana Cristina Gonçalves Marques, a Vogal Sandra Bela de Oliveira Martins, Domingos Joaquim Ferreira da Costa, Diretor do Departamento de Contabilidade e Controlo de Gestão, e Cecília Micaela Coelho de Freitas da Silva Ferreira, Técnica de Contabilidade do TNSJ;
+2.1 - No que concerne aos dados relativos às contas bancárias do TNSJ, E. P. E., deixa de fazer parte da referida conta o Presidente Pedro Miguel Meleiro Sobrado, passando a mesma a ser constituída pela Vogal [nome], a Vogal [nome], [nome], Diretor do Departamento de Contabilidade e Controlo de Gestão, e [nome], Técnica de Contabilidade do TNSJ;
 
-2.2 - A movimentação das contas bancárias do TNSJ, E. P. E., obriga a duas assinaturas, sendo uma delas obrigatoriamente de uma das vogais do conselho de administração, Sandra Bela de Oliveira Martins ou Susana Cristina Gonçalves Marques, sendo suficiente uma só assinatura para a requisição e levantamento de livros de cheques e pedidos de saldos.
+2.2 - A movimentação das contas bancárias do TNSJ, E. P. E., obriga a duas assinaturas, sendo uma delas obrigatoriamente de uma das vogais do conselho de administração, [nome] ou [nome], sendo suficiente uma só assinatura para a requisição e levantamento de livros de cheques e pedidos de saldos.
 
 29 de setembro de 2023. - O Presidente do Conselho de Administração, Pedro Miguel Meleiro Sobrado.
 

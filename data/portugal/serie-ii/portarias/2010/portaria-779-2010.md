@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1474527:por
 title: Portaria n.º 779/2010
 short_title: null
-summary: Passagem à situação de reserva do MGEN NIM 04794372, Rui António Faria de Mendonça
+summary: Passagem à situação de reserva do MGEN NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 779/2010
 
-Manda o Chefe do Estado-Maior do Exército que o MGEN NIM 04794372 Rui António Faria de Mendonça, transite para a:
+Manda o Chefe do Estado-Maior do Exército que o MGEN NIM [número] [nome], transite para a:
 
 Situação de reserva
 

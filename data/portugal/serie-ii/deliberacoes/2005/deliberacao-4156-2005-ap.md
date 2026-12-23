@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Deliberação n.º 4156/2005 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Miranda do Douro:
 
-Filipa Manuela Sousa Xastre, enfermeira - início em 2 de Agosto de 2005.
+[nome], enfermeira - início em 2 de Agosto de 2005.
 
 Centro de Saúde de Vila Flor:
 
-Ricardo Jorge Ventura Ribeiro, enfermeiro - início em 8 de Agosto de 2005.
+[nome], enfermeiro - início em 8 de Agosto de 2005.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,15 +180,15 @@ Presidente - Dr. Nuno Manuel Grilo de Oliveira, professor-adjunto, de nomeação
 
 Vogais efectivos:
 
-Prof. Doutor Mário Guerreiro da Silva Ferreira, professor catedrático da Universidade de Aveiro, Departamento de Engenharia Cerâmica e do Vidro.
+Prof. [nome], professor catedrático da Universidade de Aveiro, Departamento de Engenharia Cerâmica e do Vidro.
 
-Prof. Doutor César Augusto Correia Sequeira, professor associado do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Prof. [nome], professor associado do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Prof. Doutor João Carlos Moura Bordado, professor catedrático convidado do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Prof. [nome], professor catedrático convidado do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Prof. Doutor José Inácio Ferrão de Paiva Martins, professor associado, com agregação, da Faculdade de Engenharia da Universidade do Porto.
+Prof. [nome], professor associado, com agregação, da Faculdade de Engenharia da Universidade do Porto.
 
-Mestre José Lopes de Carvalho, professor-coordenador, de nomeação definitiva, da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Portalegre, da área de Engenharia.
+Mestre [nome], professor-coordenador, de nomeação definitiva, da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Portalegre, da área de Engenharia.
 
 Da decisão do júri não cabe recurso, salvo vício de forma.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 1411/2000 (2.ª série)
 
-Portaria n.º 1411/2000 (2.ª série). - Considerando que o licenciado Armando Joaquim da Costa Martins foi nomeado, em 26 de Março de 1997, para exercer, em comissão de serviço, o cargo de director da alfândega do Freixieiro da Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo, e se mantém no exercício daquele cargo em regime de substituição;
+Portaria n.º 1411/2000 (2.ª série). - Considerando que o licenciado [nome] foi nomeado, em 26 de Março de 1997, para exercer, em comissão de serviço, o cargo de director da alfândega do Freixieiro da Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo, e se mantém no exercício daquele cargo em regime de substituição;
 
 Considerando que o mesmo reúne os requisitos legais para o provimento na categoria de reverificador assessor principal da carreira técnica superior aduaneira e requereu a criação do respectivo lugar;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1375/2005. - Por deliberação do conselho de administração de 24 de Agosto de 2005:
 
-Natália Fernanda Carreira Freitas, enfermeira graduada - prorrogada a licença sem vencimento, pelo período de um ano, a partir de 12 de Setembro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada - prorrogada a licença sem vencimento, pelo período de um ano, a partir de 12 de Setembro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 23 de Setembro de 2005. - A Administradora, Célia Gouveia Rosa.

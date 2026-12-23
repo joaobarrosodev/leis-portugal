@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -299,7 +301,7 @@ c) Portuguese B HL;
 
 d) Portuguese B SL.
 
-3 - Os exames Sciences de la Vie et de la Terre - Exame Local, Physique-Chimie - Exame Local e Portugais LVA (exame local Liceu Francês em Portugal) identificados na [Deliberação n.º 677/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/677-2024-865594354), de 22 de maio, como homólogos às provas de ingresso 02 Biologia e Geologia, 07 Física e Química e 18 Português, respetivamente, apenas poderão ser utilizados para substituir as referidas provas de ingresso nacionais na candidatura ao acesso ao ensino superior em Portugal para a matrícula e inscrição no ano letivo 2025/2026.
+3 - Os exames Sciences de la Vie et de la Terre - Exame Local, Physique-Chimie - Exame Local e [nome] (exame local Liceu Francês em Portugal) identificados na [Deliberação n.º 677/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/677-2024-865594354), de 22 de maio, como homólogos às provas de ingresso 02 Biologia e Geologia, 07 Física e Química e 18 Português, respetivamente, apenas poderão ser utilizados para substituir as referidas provas de ingresso nacionais na candidatura ao acesso ao ensino superior em Portugal para a matrícula e inscrição no ano letivo 2025/2026.
 
 4 - Na candidatura ao acesso ao ensino superior em Portugal para a matrícula e inscrição no ano letivo 2026-2027, os exames referidos no número anterior deixam de ser aceites, ao abrigo do disposto no artigo 20.º- A do Decreto-Lei n.º 296.º-A/98, de 25 de setembro, na sua redação atual, para efeitos de substituição de provas de ingresso para acesso ao ensino superior.
 
@@ -345,7 +347,7 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 
 | Prova de ingresso | Países de origem/Sistemas internacionais de ensino | Exame estrangeiro considerado homólogo | Instituições e estabelecimentos de ensino e cursos superiores para cujo acesso se aplica o artigo 20.º-A |
 | --- | --- | --- | --- |
-| 01 ALEMÃO | EUA - AP EXAMS | AP GERMAN LANGUAGE AND CULTURE | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
+| 01 ALEMÃO | EUA - AP EXAMS | [nome] | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
 | 02 BIOLOGIA E GEOLOGIA | TODOS | BIOLOGIA - Exame final de ensino secundário estrangeiro, equivalente ao ensino secundário português devidamente certificado, realizado a nível nacional ou reconhecido a nível nacional. | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado com as seguintes exceções, que exigem igualmente a prova de Geologia:Licenciaturas em Geologia;Licenciatura em Engenharia Geológica;Licenciatura em Engenharia Geológica e de Minas. |
 |  | EUA - CLEP | BIOLOGY |  |
 |  | AUSTRÁLIA | BIOLOGY |  |
@@ -359,24 +361,24 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 |  | TUNÍSIA | SCIENCES DE LA VIE ET DE LA TERRE |  |
 |  | FRANÇA | SCIENCES DE LA VIE ET DE LA TERRE - Terminale Bac Géneral |  |
 |  |  | BIOLOGIE-ECOLOGIE - Terminale Bac Géneral | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado com as seguintes exceções, que exigem igualmente a prova de Geologia:Licenciaturas em Geologia;Licenciatura em Engenharia Geológica;Licenciatura em Engenharia Geológica e de Minas; |
-|  |  | ÉCOLOGIE AGRONOMIE ET TERRITOIRES - Terminale Bac Géneral |  |
-|  |  | CHIMIE - BIOLOGIE ET PHYSIOPATOLOGIE HUMAINES - Baccalauréat technologique Terminale |  |
-|  | LUXEMBURGO | BIOLOGIE HUMAINE |  |
+|  |  | [nome] - Terminale Bac Géneral |  |
+|  |  | CHIMIE - [nome] - Baccalauréat technologique Terminale |  |
+|  | LUXEMBURGO | [nome] |  |
 |  | SUÍÇA | SCIENCES NATURELLES |  |
-|  | CHILE | PAES Ciencias (Prueba de Acesso a la Educacion Superior) |  |
+|  | CHILE | [nome] (Prueba de Acesso a la Educacion Superior) |  |
 | 03 DESENHO | ÁFRICA DO SUL | VISUAL ARTS |  |
 |  | AICE DIPLOMA | ART & DESIGNDESIGN & TECHNOLOGY |  |
 |  | ALEMANHA | KUNST |  |
-|  | BILDENDE KUNST |  |  |
+|  | [nome] |  |  |
 |  | ESCOLAS EUROPEIAS | EDUCAÇÃO ARTÍSTICA - ART |  |
 |  | ESPANHA | DIBUJO TÉCNICO II |  |
-|  | DIBUJO ARTISTICO |  |  |
+|  | [nome] |  |  |
 |  | EUA - AP EXAMS | AP DRAWING |  |
 |  | AP 2-D ART AND DESIGN |  |  |
 |  | AP 3-D ART AND DESIGN |  |  |
 |  | FRANÇA | ARTS PLASTIQUES- Terminale Bac Géneral |  |
-|  | ANALYSE ET MÉTHODES EN DESIGN- Terminale Bac Technologique |  |  |
-|  | CONCEPTION ET CRÉATION EN DESIGN ET MÉTIER D’ART -Terminale Bac Technologique |  |  |
+|  | [nome]- Terminale Bac Technologique |  |  |
+|  | [nome] -Terminale Bac Technologique |  |  |
 |  | INTERNATIONAL BACCALAUREATE DIPLOMA (IB DIPLOMA) | VISUAL ARTS - SL/HL |  |
 |  | DESIGN TECHNOLOGY - SL/HL |  |  |
 |  | NORUEGA | ART AND CREATIVITY |  |
@@ -388,17 +390,17 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 |  | ARGÉLIA | SCIENCES ÉCONOMIQUES ET SOCIALES |  |
 |  | AUSTRÁLIA | BUSINESS MANAGEMENT |  |
 |  | CARIBBEAN SECONDARY EDUCATION CERTIFICATE (CSEC) | ECONOMICS |  |
-|  | ESPANHA | ECONOMIA DE LA EMPRESAEMPRESA Y DESEÑO DE MODELOS DE NEGOCIO |  |
+|  | ESPANHA | ECONOMIA DE [nome] |  |
 |  | EUA - AP EXAMS | AP MICROECONOMICS + AP MACROECONOMICS |  |
 |  | FRANÇA | SCIENCES ECONOMIQUES ET SOCIALES -Terminale Bac GéneralÉCONOMIE ET DROIT |  |
 |  | INTERNATIONAL BACCALAUREATE DIPLOMA (IB DIPLOMA) | BUSINESS AND MANAGEMENT - SL/HL |  |
-|  | LUXEMBURGO | ÉCONOMIE POLITIQUE |  |
+|  | LUXEMBURGO | [nome] |  |
 |  | ÉCONOMIE DE GESTION |  |  |
 |  | REINO UNIDO - GCE | BUSINESS STUDIESECONOMICS A AdvancedECONOMICS B Advanced |  |
 |  | SUÍÇA | INTRODUCTION À L’ ÉCONOMIE ET DROIT |  |
 |  | ECONOMIA E SOCIETÁ |  |  |
 | 05 ESPANHOL | AICE DIPLOMA | SPANISH-LITERATURE | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
-| ESPANHA | COMENTARIO DE TEXTO (LENGUA CASTELLANA Y LITERATURA II) |  |  |
+| ESPANHA | COMENTARIO DE TEXTO ([nome]) |  |  |
 |  | EUA - AP EXAMS | AP SPANISH LITERATURE AND CULTURE |  |
 |  | AP SPANISH LANGUAGE AND CULTURE |  |  |
 | 06 FILOSOFIA | ANDORRA | PROVA OFICIAL DE BATXILLERAT (POB) FILOSOFIA | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
@@ -408,7 +410,7 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 |  | TODOS | FÍSICA - Exame final de ensino secundário estrangeiro, equivalente ao ensino secundário português devidamente certificado, realizado a nível nacional ou reconhecido a nível nacional. | Ciclos de Estudos da área de Educação e Formação CNAEF de Engenharia, Indústrias Transformadoras e Construção (CNAEF 5), os ciclos de estudo da área CNAEF 851 e, ainda, os ciclos de estudo de Engenharia das áreas CNAEF 620 e 862 |
 |  | TODOS | QUÍMICA - Exame final de ensino secundário estrangeiro, equivalente ao ensino secundário português devidamente certificado, realizado a nível nacional ou reconhecido a nível nacional. | Ciclos de Estudos da área de Educação e Formação CNAEF de Saúde e Proteção Social (CNAEF 7) e, ainda, os ciclos de estudo da área CNAEF 640 |
 |  | ÁFRICA DO SUL | PHYSICAL SCIENCES | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
-|  | CHILE | PAES Ciencias (Prueba de Acesso a la Educacion Superior) |  |
+|  | CHILE | [nome] (Prueba de Acesso a la Educacion Superior) |  |
 |  | EUA - AP EXAMES | AP PHYSICS 1: ALGEBRA BASED + AP CHEMISTRY |  |
 |  | FRANÇA | SCIENCES PHYSIQUES ET CHIMIE - Terminale Bac Géneral |  |
 |  | NEPAL | FÍSICA + QUÍMICA - NEB (NEPAL EXAMINATION BOARD) |  |
@@ -419,8 +421,8 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 | FRANÇA | FRANÇAIS ET LITTERATURE - Terminale Bac Géneral |  |  |
 |  |  | LITTERATURE - Terminale Bac Géneral |  |
 | 09 GEOGRAFIA | ÁFRICA DO SUL | WORLD GEOGRAPHY | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
-| FRANÇA | HISTOIRE ET GEOGRAPHIE- Terminale Bac Géneral |  |  |
-| HISTOIRE ET GEOGRAPHIE - BAC INTERNATIONAL FRANCÊS Terminale - Secção portuguesa |  |  |  |
+| FRANÇA | [nome]- Terminale Bac Géneral |  |  |
+| [nome] - BAC INTERNATIONAL FRANCÊS Terminale - Secção portuguesa |  |  |  |
 | 10 GEOMETRIA DESCRITIVA | ÁFRICA DO SUL | ENGINEERING GRAPHICS AND DESIGN DO NATIONAL SENIOR CERTIFICATE | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
 | ESPANHA | DIBUJO TÉCNICO II |  |  |
 | 11 HISTÓRIA | ESPANHA | HISTORIA DEL ARTE | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
@@ -429,12 +431,12 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 |  | ESTÓNIA | HISTORIA - GEOGRAFIA DO GIMNASYUM DIGITAL |  |
 |  | EUA - AP EXAMS | AP WORLD HISTORY: MODERN |  |
 |  | AP EUROPEAN HISTORY |  |  |
-|  | FRANÇA | HISTOIRE ET GÉOGRAPHIE- Terminale Bac Géneral |  |
+|  | FRANÇA | [nome]- Terminale Bac Géneral |  |
 |  | HISTOIRE - GÉOGRAPHIE/GÉOPOLITIQUE ET SCIENCES POLITIQUES- Terminale Bac Géneral |  |  |
-|  | HISTOIRE ET GEOGRAPHIE - BAC INTERNATIONAL FRANCÊS Terminale - Secção portuguesa |  |  |
+|  | [nome] - BAC INTERNATIONAL FRANCÊS Terminale - Secção portuguesa |  |  |
 |  | INTERNATIONAL BACCALAUREATE DIPLOMA (IB DIPLOMA) | HISTORY OF AFRICA AND THE MIDDLE EAST |  |
 |  | HISTORY OF THE AMERICAS |  |  |
-|  | HISTORY OF ASIA AND OCEANIA |  |  |
+|  | [nome] |  |  |
 |  | HISTORY OF EUROPE |  |  |
 |  | LUXEMBURGO | CONNAISSANCES DU MONDE CONTEMPORAIN |  |
 |  | SUÍÇA | HISTÓRIA/CIÊNCIA POLÍTICA |  |
@@ -448,7 +450,7 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 |  | ENGLISH LITERATURE |  |  |
 |  | ENGLISH LANGUAGE 2.0 (1EN2) |  |  |
 |  | CANADÁ | GRADE 12 - ENGLISH LANGUAGE ARTS |  |
-|  | CARIBBEAN ADVANCED PROFICIENCYEXAMINATION (CAPE) | ENGLISH A/ENGLISH B |  |
+|  | [nome] (CAPE) | ENGLISH A/ENGLISH B |  |
 |  | ESLOVÁQUIA | ENGLISH LANGUAGE (AJC1)) |  |
 |  | EUA - AP EXAMS | AP ENGLISH LITERATURE AND COMPOSITION |  |
 |  | AP ENGLISH LANGUAGE AND COMPOSITION |  |  |
@@ -456,15 +458,15 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 |  | INTERNATIONAL BACCALAUREATE DIPLOMA (IB Diploma) | ENGLISH LANGUAGE AND LITERATURE - SL/HL |  |
 |  | ENGLISH LITERATURE - SL/HL |  |  |
 |  | ENGLISH B HL |  |  |
-|  | FRANÇA | LANGUES, LITTÉRATURES ET CULTURES ÉTRANGÈRES ET REGIONALES - ANGLAIS, MONDE CONTEMPORAIN DE TERMINALE GÉNÉRALE |  |
-|  | LANGUES, LITTÉRATURES ET CULTURES ÉTRANGÈRES ET REGIONALES - ANGLAIS DE TERMINALE GÉNÉRALE |  |  |
+|  | FRANÇA | LANGUES, [nome] - ANGLAIS, [nome] |  |
+|  | LANGUES, [nome] - [nome] |  |  |
 |  | LETÓNIA | ENGLISH C1 |  |
-|  | LITUÂNIA | UŽSIENIO KALBOS (ANGLŲ) BRANDOS EGZAMINO PROGRAMA (FOREIGN LANGUAGE (ENGLISH) MATURITY EXAM PROGRAM) |  |
+|  | LITUÂNIA | UŽSIENIO KALBOS (ANGLŲ) [nome] PROGRAMA (FOREIGN LANGUAGE (ENGLISH) MATURITY EXAM PROGRAM) |  |
 | 15 LITERATURA PORTUGUESA | ALEMANHA | PORTUGIESISCH | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
 | ESCOLAS EUROPEIAS | PORTUGUÊS |  |  |
 | ESPANHA | PORTUGUÉS |  |  |
-| FRANÇA | PORTUGAIS LVA - BAC INTERNATIONAL FRANCÊS Terminale - Secção portuguesa |  |  |
-| APPROFONDISSEMENT CULTUREL ET LINGUISTIQUE EN PORTUGAIS - BAC INTERNATIONAL Terminale - Secção portuguesa |  |  |  |
+| FRANÇA | [nome] - BAC INTERNATIONAL FRANCÊS Terminale - Secção portuguesa |  |  |
+| [nome] - BAC INTERNATIONAL Terminale - Secção portuguesa |  |  |  |
 | INTERNATIONAL BACCALAUREATE DIPLOMA (IB Diploma) | PORTUGUESE LANGUAGE AND LITERATURE - HL/SL |  |  |
 | 16 MATEMÁTICA | ÁFRICA DO SUL | MATHEMATICS-FURTHER | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
 |  | AICE DIPLOMA | MATHEMATICS FURTHER |  |
@@ -473,7 +475,7 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 |  | CANADÁ | ADVANCED FUNCTIONS |  |
 |  | CARIBBEAN SECONDARY EDUCATION CERTIFICATE (CSEC) | MATHEMATICS |  |
 |  | ADDITIONAL MATHEMATICS |  |  |
-|  | ANDORRA | PROVA OFICIAL DE BATXILLERAT (POB) MATEMÀTIQUES CIENTIFICOTECNIQUES |  |
+|  | ANDORRA | PROVA OFICIAL DE BATXILLERAT (POB) [nome] |  |
 |  | ESCÓCIA | SQA - HIGHER MATEMATICS |  |
 |  | ESCOLAS EUROPEIAS | MATEMÁTICA 3 PERÍODOS |  |
 |  | MATEMÁTICA 5 PERÍODOS |  |  |
@@ -481,7 +483,7 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 |  | EUA - AP EXAMS | AP CALCULUS AB |  |
 |  | AP CALCULUS BC |  |  |
 |  | EUA - SAT EXAMS | MATHEMATICS |  |
-|  | INTERNATIONAL BACCALAUREATE DIPLOMA (IB Diploma) | MATHEMATICS ANALYSES AND APROACHES - SL/HL |  |
+|  | INTERNATIONAL BACCALAUREATE DIPLOMA (IB Diploma) | [nome] - SL/HL |  |
 |  | MATHEMATICS APPLICATIONS AND INTERPRETATIONS - SL/HL |  |  |
 |  | PAÍSES BAIXOS | MATEMÁTICA A do VWO (Voorbereidend Wetenschappelit Onderwigs) |  |
 |  | MATEMÁTICA B do VWO (Voorbereidend Wetenschappelit Onderwigs) |  |  |
@@ -493,8 +495,8 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 |  | REINO UNIDO | FURTHER MATHEMATICS |  |
 |  |  | MATHEMATICS - FURTHER |  |
 |  | RÚSSIA | МАТЕМАТИКЕ |  |
-|  | SUÍÇA | MATHÉMATIQUES - MATURITÉ FÉDÉRALE SUISSE |  |
-|  | MATHÉMATIQUES - MATURITÉ GYMNASIALE SUISSE |  |  |
+|  | SUÍÇA | MATHÉMATIQUES - [nome] |  |
+|  | MATHÉMATIQUES - [nome] |  |  |
 |  | UCRÂNIA | ALGEBRA - алгебра |  |
 |  | NAMÍBIA | MATHEMATICS do Namibia Senior Secondary Certificate |  |
 |  | AUSTRÁLIA | MATHS: GENERAL MATHEMATICS |  |
@@ -507,9 +509,9 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 |  | NEPAL | MATEMÁTICA - NEB (NEPAL EXAMINATION BOARD) |  |
 |  | WEST AFRICAN SENIOR SCHOOL CERTIFICATE EXAMINATION (WASSCE) | FURTHER MATHEMATICS |  |
 |  | GENERAL MATHEMATICS |  |  |
-|  | TUNÍSIA | MATHÉMATIQUESSECTION MATHÉMATIQUESSECTION SCIENCES EXPÉRIMENTALESSECTION SCIENCES TECHNIQUESSECTION SCIENCES DE L’INFORMATIQUESECTION ECONOMIE ET GESTION |  |
-| 17 MATEMÁTICA APLICADA ÀS CIÊNCIAS SOCIAIS | ANDORRA | PROVA OFICIAL DE BATXILLERAT (POB) MATEMÀTIQUES APLICADES A LES CIENCES SOCIALS | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
-|  | PROVA OFICIAL DE BATXILLERAT (POB) MATEMÀTIQUES CIENTIFICOTECNIQUES |  |  |
+|  | TUNÍSIA | [nome] DE L’[nome] |  |
+| 17 MATEMÁTICA APLICADA ÀS CIÊNCIAS SOCIAIS | ANDORRA | PROVA OFICIAL DE BATXILLERAT (POB) [nome] A [nome] | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
+|  | PROVA OFICIAL DE BATXILLERAT (POB) [nome] |  |  |
 |  | ÁFRICA DO SUL | MATEMATICS-FURTHER |  |
 |  | AICE DIPLOMA | MATHEMATICS |  |
 |  | MATHEMATICS FURTHER |  |  |
@@ -524,7 +526,7 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 |  | EUA - AP EXAMS | AP CALCULUS AB |  |
 |  | AP CALCULUS BC |  |  |
 |  | EUA - SAT EXAMS | MATHEMATICS |  |
-|  | INTERNATIONAL BACCALAUREATE DIPLOMA (IB Diploma) | MATHEMATICS ANALYSES AND APROACHES - SL/HL |  |
+|  | INTERNATIONAL BACCALAUREATE DIPLOMA (IB Diploma) | [nome] - SL/HL |  |
 |  | MATHEMATICS APPLICATIONS AND INTERPRETATIONS - SL/HL |  |  |
 |  | PAÍSES BAIXOS | MATEMÁTICA A do VWO (Voorbereidend Wetenschappelit Onderwigs) |  |
 |  | MATEMÁTICA B do VWO (Voorbereidend Wetenschappelit Onderwigs) |  |  |
@@ -543,22 +545,22 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 |  | MATHS: SPECIALIST MATHEMATICS |  |  |
 |  | ROMÉNIA | MATEMÁTICA MATE-INFO |  |
 |  | MATEMÁTICA - REAL NATURAL SCIENCE |  |  |
-|  | SUÍÇA | MATHÉMATIQUES - MATURITÉ FÉDÉRALE SUISSE |  |
-| MATHÉMATIQUES - MATURITÉ GYMNASIALE SUISSE |  |  |  |
+|  | SUÍÇA | MATHÉMATIQUES - [nome] |  |
+| MATHÉMATIQUES - [nome] |  |  |  |
 |  | ESLOVÉNIA | MATEMATIKA - SPLOŠNA MATURA/MATHEMATICS - GENERAL MATURA |  |
 |  | LÍBANO | MATHÉMATIQUES |  |
 |  | NEPAL | MATEMÁTICA - NEB (NEPAL EXAMINATION BOARD) |  |
 |  | WEST AFRICAN SENIOR SCHOOL CERTIFICATE EXAMINATION (WASSCE) | FURTHER MATHEMATICS |  |
 |  | GENERAL MATHEMATICS |  |  |
-|  | TUNÍSIA | MATHÉMATIQUES:SECTION MATHÉMATIQUESSECTION SCIENCES EXPÉRIMENTALESSECTION SCIENCES TECHNIQUESSECTION SCIENCES DE L’INFORMATIQUESECTION ECONOMIE ET GESTIONSECTION LETTRES |  |
+|  | TUNÍSIA | MATHÉMATIQUES:[nome] DE L’[nome] |  |
 | 18 PORTUGUÊS | CABO VERDE | LÍNGUA PORTUGUESA PGI | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
-| FRANÇA | PORTUGAIS LVA - BAC INTERNATIONAL FRANCÊS Terminale - Secção portuguesa |  |  |
-| APPROFONDISSEMENT CULTUREL ET LINGUISTIQUE EN PORTUGAIS - BAC INTERNATIONAL Terminale - Secção portuguesa |  |  |  |
+| FRANÇA | [nome] - BAC INTERNATIONAL FRANCÊS Terminale - Secção portuguesa |  |  |
+| [nome] - BAC INTERNATIONAL Terminale - Secção portuguesa |  |  |  |
 | INTERNATIONAL BACCALAUREATE DIPLOMA (IB Diploma) | PORTUGUESE LITERATURE - HL/SL |  |  |
 | PORTUGUESE LANGUAGE AND LITERATURE HL/SL |  |  |  |
 | 19 MATEMÁTICA A | ÁFRICA DO SUL | MATHEMATICS | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
 | ALEMANHA | MATHEMATIK |  |  |
-|  | ANDORRA | PROVA OFICIAL DE BATXILLERAT (POB) MATEMATIQUES CIENTIFICOTECNIQUES |  |
+|  | ANDORRA | PROVA OFICIAL DE BATXILLERAT (POB) [nome] |  |
 |  | AICE DIPLOMA | MATHEMATICS A level |  |
 |  | MATHEMATICS AS level |  |  |
 |  | MATEMATICS-FURTHER |  |  |
@@ -580,7 +582,7 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 |  | MATEMÁTICAS APLICADAS A LAS CIENCIAS SOCIALES II (e aprovação na disciplina de AMPLIACIÓN DE LAS MATEMÁTICAS APLICADAS A LAS CIENCIAS SOCIALES II) |  |  |
 |  | FRANÇA | MATHEMATIQUES - Terminale Bac Géneral |  |
 |  | ÍNDIA | MATHEMATICS |  |
-|  | INTERNATIONAL BACCALAUREATE DIPLOMA (IB Diploma) | MATHEMATICS ANALYSES AND APROACHES - HL/ SL |  |
+|  | INTERNATIONAL BACCALAUREATE DIPLOMA (IB Diploma) | [nome] - HL/ SL |  |
 |  | MATHEMATICS APPLICATIONS AND INTERPRETATIONS - HL |  |  |
 |  | IRLANDA | MATHEMATICS HL |  |
 |  | ISRAEL - BAGRUT | MATHEMATICS |  |
@@ -596,13 +598,13 @@ Tabela de correspondência de exames terminais do ensino secundário estrangeiro
 |  | ROMÉNIA | MATEMÁTICA MATE-INFO |  |
 |  | MATEMÁTICA - REAL NATURAL SCIENCE |  |  |
 |  | RÚSSIA | МАТЕМАТИКЕ |  |
-|  | SUÍÇA | MATHÉMATIQUES - MATURITÉ FÉDÉRALE SUISSE |  |
-|  | MATHÉMATIQUES - MATURITÉ GYMNASIALE SUISSE |  |  |
+|  | SUÍÇA | MATHÉMATIQUES - [nome] |  |
+|  | MATHÉMATIQUES - [nome] |  |  |
 |  | ESLOVÉNIA | MATEMATIKA - SPLOŠNA MATURA/MATHEMATICS - GENERAL MATURA |  |
 |  | LÍBANO | MATHÉMATIQUES |  |
 |  | NEPAL | MATEMÁTICA - NEB (NEPAL EXAMINATION BOARD) |  |
 |  | WEST AFRICAN SENIOR SCHOOL CERTIFICATE EXAMINATION (WASSCE) | FURTHER MATHEMATICS |  |
-|  | TUNÍSIA | MATHÉMATIQUESSECTION MATHÉMATIQUESSECTION SCIENCES EXPÉRIMENTALESSECTION SCIENCES TECHNIQUESSECTION SCIENCES DE L’INFORMATIQUE |  |
+|  | TUNÍSIA | [nome] DE L’INFORMATIQUE |  |
 | 20 MANDARIM | REINO UNIDO - GCE | CHINESE |  |
 
 Nota Importante:

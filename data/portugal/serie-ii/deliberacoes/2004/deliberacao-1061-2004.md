@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 1061/2004. - Por deliberação de 20 de Abril de 2004 do conselho de administração deste Centro:
 
-Mário Gonçalves Filho, assistente graduado de estomatologia, da carreira médica hospitalar, do quadro deste Centro, de nomeação definitiva - autorizada a prática do regime de dedicação exclusiva de quarenta e duas horas semanais a partir de 1 de Julho de 2004.
+[nome], assistente graduado de estomatologia, da carreira médica hospitalar, do quadro deste Centro, de nomeação definitiva - autorizada a prática do regime de dedicação exclusiva de quarenta e duas horas semanais a partir de 1 de Julho de 2004.
 
 Por deliberação de 9 de Junho de 2004 do conselho de administração deste Centro:
 
-Maria Isabel Nunes de Oliveira Pereira da Costa, assistente graduada de dermatologia, da carreira médica hospitalar, do quadro deste Centro, de nomeação definitiva - autorizada a prática do regime de dedicação exclusiva de quarenta e duas horas semanais, a partir de 1 de Julho de 2004.
+[nome], assistente graduada de dermatologia, da carreira médica hospitalar, do quadro deste Centro, de nomeação definitiva - autorizada a prática do regime de dedicação exclusiva de quarenta e duas horas semanais, a partir de 1 de Julho de 2004.
 
 20 de Julho de 2004. - O Administrador Hospitalar, Carlos Gante.

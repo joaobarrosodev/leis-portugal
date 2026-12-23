@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 172/2000 - AP. - Por deliberação do conselho de administração de 22 de Dezembro de 1999:
 
-Maria da Conceição Alves Guerreiro Esteves, Maria José Lourenço e Solange Couto Português Eleutério, enfermeiras, deste Hospital - autorizadas a praticar o regime de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a partir de 1 de Janeiro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], enfermeiras, deste Hospital - autorizadas a praticar o regime de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a partir de 1 de Janeiro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 28 de Dezembro de 1999. - O Director, Alfredo Lacerda Cabral.

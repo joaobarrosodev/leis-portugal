@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,17 +96,17 @@ Deliberação n.º 169/2003 - AP. - Por deliberação do conselho de administra�
 
 Autorizada a renovação dos contratos de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º e dos n.os 3 e 4 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção e aditamento dados pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com os seguintes profissionais de enfermagem:
 
-Susana Isabel da Silva Machado - com efeitos a 1 de Agosto de 2002.
+[nome] - com efeitos a 1 de Agosto de 2002.
 
-Hugo Filipe Pereira Santos - com efeitos a 5 de Agosto de 2002.
+[nome] - com efeitos a 5 de Agosto de 2002.
 
-Bianca Rocha Carvalho - com efeitos a 6 de Agosto de 2002.
+[nome] - com efeitos a 6 de Agosto de 2002.
 
-Susana Maria Nascimento Monteiro - com efeitos a 2 de Setembro de 2002.
+[nome] - com efeitos a 2 de Setembro de 2002.
 
-Armando José Oliveira Vieira - com efeitos a 29 de Agosto de 2002.
+[nome] - com efeitos a 29 de Agosto de 2002.
 
-Duarte Nuno Moreira Leal - com efeitos a 8 de Outubro de 2002.
+[nome] - com efeitos a 8 de Outubro de 2002.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

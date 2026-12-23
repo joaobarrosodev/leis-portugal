@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ validation:
 
 # Edital n.º 448/2002 (2.ª série) - AP
 
-Edital n.º 448/2002 (2.ª série) - AP. - Rui Rodrigues Olim Marote, vice-presidente da Câmara Municipal do Funchal, torna público que a Câmara Municipal do Funchal, em reunião ordinária de 1 de Agosto 2002, e a Assembleia Municipal, em sessão ordinária de 13 de Agosto de 2002, e no uso da competência atribuída pelo artigo 53.º, n.º 2, alínea a), da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações da [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Julho, aprovaram, na versão definitiva, decorrido que foi o período de exposição pública, o regulamento municipal e a tabela de taxas de urbanização e edificação, os quais se publicam em anexo.
+Edital n.º 448/2002 (2.ª série) - AP. - [nome], vice-presidente da Câmara Municipal do Funchal, torna público que a Câmara Municipal do Funchal, em reunião ordinária de 1 de Agosto 2002, e a Assembleia Municipal, em sessão ordinária de 13 de Agosto de 2002, e no uso da competência atribuída pelo artigo 53.º, n.º 2, alínea a), da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações da [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Julho, aprovaram, na versão definitiva, decorrido que foi o período de exposição pública, o regulamento municipal e a tabela de taxas de urbanização e edificação, os quais se publicam em anexo.
 
 28 de Agosto de 2002. - O Vice-Presidente, Rui Rodrigues Olim Marote.
 

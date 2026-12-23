@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,79 +94,79 @@ Onde se lê:
 
 "4 - A CTI tem a seguinte composição:
 
-a) Adalberto Campos Fernandes, Universidade NOVA de Lisboa, na qualidade de presidente;
+a) [nome], Universidade NOVA de Lisboa, na qualidade de presidente;
 
-b) José Fragata, Universidade NOVA de Lisboa, na qualidade de vice-presidente;
+b) [nome], Universidade NOVA de Lisboa, na qualidade de vice-presidente;
 
-c) Altamiro da Costa Pereira, Universidade do Porto;
+c) [nome], Universidade do Porto;
 
-d) Carlos das Neves Martins, ULS Santa Maria;
+d) [nome], ULS Santa Maria;
 
-e) Francisco Manuel Lemos Amado, Universidade de Aveiro;
+e) [nome], Universidade de Aveiro;
 
-f) Helena Canhão, Universidade NOVA de Lisboa;
+f) [nome], Universidade NOVA de Lisboa;
 
-g) Henrique Cyrne de Carvalho, Universidade do Porto;
+g) [nome], Universidade do Porto;
 
-h) Inês Araújo, Universidade do Algarve;
+h) [nome], Universidade do Algarve;
 
-i) João Eurico Cortez Cabral da Fonseca, Universidade de Lisboa;
+i) [nome], Universidade de Lisboa;
 
-j) Jorge Manuel Nunes Correia Pinto, Universidade do Minho;
+j) [nome], Universidade do Minho;
 
-k) Joaquim Murta, Universidade de Coimbra;
+k) [nome], Universidade de Coimbra;
 
-l) José Fernandes e Fernandes, Universidade de Lisboa;
+l) [nome], Universidade de Lisboa;
 
-m) Maria do Carmo Fonseca, Universidade de Lisboa;
+m) [nome], Universidade de Lisboa;
 
-n) Maria João Ribeiro Leite Baptista, ULS São João;
+n) [nome], ULS São João;
 
-o) Miguel Castelo-Branco Sousa, Universidade da Beira Interior;
+o) [nome], Universidade da Beira Interior;
 
-p) Paulo Neves, ULS Algarve;
+p) [nome], ULS Algarve;
 
-q) Xavier Barreto, ULS São João."
+q) [nome], ULS São João."
 
 deve ler-se:
 
 "4 - A CTI tem a seguinte composição:
 
-a) Adalberto Campos Fernandes, Universidade NOVA de Lisboa, na qualidade de presidente;
+a) [nome], Universidade NOVA de Lisboa, na qualidade de presidente;
 
-b) José Fragata, Universidade NOVA de Lisboa, na qualidade de vice-presidente;
+b) [nome], Universidade NOVA de Lisboa, na qualidade de vice-presidente;
 
-c) Altamiro da Costa Pereira, Universidade do Porto;
+c) [nome], Universidade do Porto;
 
-d) Carlos das Neves Martins, ULS Santa Maria;
+d) [nome], ULS Santa Maria;
 
-e) Francisco Manuel Lemos Amado, Universidade de Aveiro;
+e) [nome], Universidade de Aveiro;
 
-f) Helena Canhão, Universidade NOVA de Lisboa;
+f) [nome], Universidade NOVA de Lisboa;
 
-g) Henrique Cyrne de Carvalho, Universidade do Porto;
+g) [nome], Universidade do Porto;
 
-h) Inês Araújo, Universidade do Algarve;
+h) [nome], Universidade do Algarve;
 
-i) João Eurico Cortez Cabral da Fonseca, Universidade de Lisboa;
+i) [nome], Universidade de Lisboa;
 
-j) Jorge Manuel Nunes Correia Pinto, Universidade do Minho;
+j) [nome], Universidade do Minho;
 
-k) Joaquim Murta, Universidade de Coimbra;
+k) [nome], Universidade de Coimbra;
 
-l) José Fernandes e Fernandes, Universidade de Lisboa;
+l) [nome], Universidade de Lisboa;
 
-m) Maria do Carmo Fonseca, Universidade de Lisboa;
+m) [nome], Universidade de Lisboa;
 
-n) Maria João Ribeiro Leite Baptista, ULS São João;
+n) [nome], ULS São João;
 
-o) Miguel Castelo-Branco Sousa, Universidade da Beira Interior;
+o) [nome], Universidade da Beira Interior;
 
-p) Paulo Neves, ULS Algarve;
+p) [nome], ULS Algarve;
 
-q) Xavier Barreto, ULS São João;
+q) [nome], ULS São João;
 
-r) Paulo Jorge Barbosa Carvalho, ULS Santo António."
+r) [nome], ULS Santo António."
 
 18 de setembro de 2024. - A Secretária-Geral, Ana Pedroso.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1273/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 30 de Junho de 2000:
 
-Manuel Ricardo Zambujo Caixinha - nomeado, definitivamente, operário da carreira de fogueiro do quadro de pessoal deste Hospital, tendo precedido concurso interno de ingresso geral, ficando exonerado da anterior categoria à data da tomada de posse. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, definitivamente, operário da carreira de fogueiro do quadro de pessoal deste Hospital, tendo precedido concurso interno de ingresso geral, ficando exonerado da anterior categoria à data da tomada de posse. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 6 de Julho de 2000. - O Administrador-Delegado, Manuel Guerreiro Milho.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3581964:por
 title: Declaração de Rectificação n.º 1122/2009
 short_title: null
-summary: Rectificação do despacho n.º 7459/2009 - contrato administrativo de provimento do licenciado Carlos Nuno Fernandes
-  Leitão
+summary: Rectificação do despacho n.º 7459/2009 - contrato administrativo de provimento do licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1122/2009
 
-Por ter saído com inexactidão o [Despacho n.º 7459/2009](https://diariodarepublica.pt/dr/detalhe/despacho/7459-2009-1350717), publicado no Diário da República, 2.ª série, n.º 50, de 12 de Março de 2009, na pág. 9668, relativo ao contrato administrativo de provimento do Licenciado Carlos Nuno Fernandes Simões rectifica-se que onde se lê "Renovação de Contrato Administrativo de Provimento" deve ler-se "Contrato Administrativo de Provimento", e onde se lê "Equiparado a Assistente 2.º Triénio" deve ler-se "Equiparado a Assistente de 1.º Triénio"
+Por ter saído com inexactidão o [Despacho n.º 7459/2009](https://diariodarepublica.pt/dr/detalhe/despacho/7459-2009-1350717), publicado no Diário da República, 2.ª série, n.º 50, de 12 de Março de 2009, na pág. 9668, relativo ao contrato administrativo de provimento do Licenciado [nome] rectifica-se que onde se lê "Renovação de Contrato Administrativo de Provimento" deve ler-se "Contrato Administrativo de Provimento", e onde se lê "Equiparado a Assistente 2.º Triénio" deve ler-se "Equiparado a Assistente de 1.º Triénio"
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

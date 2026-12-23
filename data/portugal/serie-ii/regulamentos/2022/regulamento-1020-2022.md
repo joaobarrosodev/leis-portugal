@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -254,19 +256,19 @@ O âmbito territorial de intervenção do SAAS é o Concelho de Condeixa-a-Nova.
 
 2 - O SAAS na impossibilidade e sempre que se justifique pode ser realizado de forma descentralizada tendo como locais de funcionamento as sedes das seguintes Freguesias:
 
-a) Junta de Freguesia de Anobra, sita no Beco da Junta, 3150-011 Anobra;
+a) Junta de Freguesia de Anobra, sita no Beco [morada]-011 Anobra;
 
-b) União das Freguesias de Condeixa-a-Nova e Condeixa-a-Velha, sita na Rua Dr. Simão da Cunha, 3150-140 Condeixa-a-Nova;
+b) União das Freguesias de Condeixa-a-Nova e Condeixa-a-Velha, sita na Rua [morada]-140 Condeixa-a-Nova;
 
-c) Junta de Freguesia de Ega, sita na Rua Prof. José Maria Gaspar, 3150-256 Ega;
+c) Junta de Freguesia de Ega, sita na Rua [morada]-256 Ega;
 
-d) União das Freguesias de Sebal e Belide, sita no Largo da Casa do Povo, 3150-287 Sebal;
+d) União das Freguesias de Sebal e Belide, sita no Largo [morada]-287 Sebal;
 
-e) Junta de Freguesia de Furadouro, sita no Largo da Junta, 3150-273 Furadouro;
+e) Junta de Freguesia de Furadouro, sita no Largo [morada] Furadouro;
 
-f) União das Freguesias de Vila Seca e Bendafé, sita no Largo Adro da Igreja, 3150-318 Vila Seca;
+f) União das Freguesias de Vila Seca e Bendafé, sita no Largo [morada]-318 Vila Seca;
 
-g) Junta de Freguesia de Zambujal, sita no Largo da Igreja, 3150-334 Zambujal;
+g) Junta de Freguesia de Zambujal, sita no Largo da Igreja, [morada] Zambujal;
 
 3 - O espaço onde funciona o SAAS, bem como o acesso ao mesmo, em matéria de acessibilidades, higiene e segurança no trabalho, obedecem à legislação em vigor aplicável.
 

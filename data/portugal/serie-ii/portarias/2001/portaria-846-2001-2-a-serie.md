@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Portaria n.º 846/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exérci
 
 Passagem à situação de reserva:
 
-CAP MED (19347986) Alberto Manuel Ferreira Dias da Silva, nos termos dos n.º 9 e 10 do artigo 31.º da [Lei n.º 29/82](https://diariodarepublica.pt/dr/detalhe/lei/29-1982-379327), de 11 de Dezembro (LDNFA), devendo ser considerado nesta situação desde 18 de Outubro de 2000. Fica com a remuneração mensal de 178 849$00. Conta 19 anos, 5 meses e 17 dias de serviço, nos termos do artigo 45.º do EMFAR.
+CAP MED ([número]) [nome], nos termos dos n.º 9 e 10 do artigo 31.º da [Lei n.º 29/82](https://diariodarepublica.pt/dr/detalhe/lei/29-1982-379327), de 11 de Dezembro (LDNFA), devendo ser considerado nesta situação desde 18 de Outubro de 2000. Fica com a remuneração mensal de 178 849$00. Conta 19 anos, 5 meses e 17 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
 7 de Fevereiro de 2001. - Pelo Chefe do Estado-Maior do Exército, por subdelegação, o Director de Administração e Mobilização do Pessoal, Eduardo Augusto Carneiro Teixeira, major-general.

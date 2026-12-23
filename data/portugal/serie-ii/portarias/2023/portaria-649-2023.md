@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ validation:
 
 # Portaria n.º 649/2023
 
-O Palácio do Monteiro-Mor, erguido na primeira metade do século xviii em pleno Bairro Alto, então zona da moda entre a nobreza da corte, constitui um dos edifícios de maior erudição da sua época. Do encomendante, D. João Gomes da Silva, 4.º conde de Tarouca e diplomata de carreira, conhece-se o interesse pela arquitetura italiana, de que resultou o desenho barroco romano do palácio.
+O Palácio do Monteiro-Mor, erguido na primeira metade do século xviii em pleno Bairro Alto, então zona da moda entre a nobreza da corte, constitui um dos edifícios de maior erudição da sua época. Do encomendante, [nome], 4.º conde de Tarouca e diplomata de carreira, conhece-se o interesse pela arquitetura italiana, de que resultou o desenho barroco romano do palácio.
 
 O projeto, nunca concluído, corresponderia a um edifício de planta simétrica, com duas alas em torno de um largo pátio de onde arrancariam duas escadas de aparato dando acesso ao grande salão, numa composição cenográfica que recorda a melhor produção italiana da época. O jardim, a tardoz, seria rematado por gruta e fonte com embrechados. As fachadas existentes, de composição clássica, grandiosas e serenas, sintetizam-se no equilíbrio entre a verticalidade dos vãos interligados por vergas e aventais de cantaria e a horizontalidade da sequência de vãos, frisos e cornija.
 
-O requinte da traça, juntamente com as dimensões e proporções, inusitadas no nosso país, tornam-no numa peça de inestimável valor arquitetónico, apesar de não estar confirmada a autoria do projeto (atribuído, recentemente, ao italiano António Canevari, embora seja provável a colaboração de outros arquitetos de nomeada) e apenas existir pouco mais de metade do conjunto na sua forma final. A sua dimensão, compacidade e acentuada simetria, vincada pelo corpo central mais alto, deteriam extraordinário impacto urbano, ocupando a totalidade do quarteirão e resultando, caso tivesse chegado a ser concluído, na maior casa nobre de Lisboa.
+O requinte da traça, juntamente com as dimensões e proporções, inusitadas no nosso país, tornam-no numa peça de inestimável valor arquitetónico, apesar de não estar confirmada a autoria do projeto (atribuído, recentemente, ao italiano [nome], embora seja provável a colaboração de outros arquitetos de nomeada) e apenas existir pouco mais de metade do conjunto na sua forma final. A sua dimensão, compacidade e acentuada simetria, vincada pelo corpo central mais alto, deteriam extraordinário impacto urbano, ocupando a totalidade do quarteirão e resultando, caso tivesse chegado a ser concluído, na maior casa nobre de Lisboa.
 
 A classificação do Palácio do Monteiro-Mor, ou Palácio Marim-Olhão, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, na sua redação atual, relativos ao caráter matricial do bem, ao génio do respetivo criador, ao seu valor estético e material intrínseco, à sua conceção arquitetónica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

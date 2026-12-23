@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Preâmbulo
 
-O setor Turismo em Portugal tem seguido a tendência mundial de forte crescimento, sendo o nosso país um dos que mais cresce. Portugal é um destino amplamente reconhecido e premiado a nível internacional. Esse crescimento reflete-se também no Sardoal e o surgimento simultâneo de um maior número de atores no setor, bem como de uma oferta turística mais estruturada (Rota da Estrada N2, Turismo Religioso, Turismo de Natureza, Turismo Cultural e aposta nos produtos locais e no artesanato), torna evidente a sua importância crescente na economia e desenvolvimento do Concelho.
+O setor Turismo em Portugal tem seguido a tendência mundial de forte crescimento, sendo o nosso país um dos que mais cresce. Portugal é um destino amplamente reconhecido e premiado a nível internacional. Esse crescimento reflete-se também no Sardoal e o surgimento simultâneo de um maior número de atores no setor, bem como de uma oferta turística mais estruturada (Rota da Estrada [morada], Turismo Religioso, Turismo de Natureza, Turismo Cultural e aposta nos produtos locais e no artesanato), torna evidente a sua importância crescente na economia e desenvolvimento do Concelho.
 
 Analisando diversos indicadores, constata-se que um maior envolvimento das autarquias locais no setor do Turismo é potenciador do seu sucesso.
 
@@ -165,7 +167,7 @@ e) Um representante da CIMT do Médio Tejo, designado pela entidade representada
 
 f) Um representante da TAGUS - Associação para o Desenvolvimento Integrado do Ribatejo Interior;
 
-g) Um representante da Rota da Estrada Nacional 2;
+g) Um representante da Rota da Estrada [morada];
 
 h) Um representante da Associação Empresarial Associação Comercial E Empresarial De Abrantes, Constância, Sardoal, Mação E Vila de Rei;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 536/2005. - Por deliberações do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 31 de Março de 2005 e do director-geral da Administração da Justiça de 16 de Março de 2005:
 
-António Augusto Silva Portela, técnico profissional de 2.ª classe do quadro de pessoal da Direcção-Geral da Administração da Justiça - nomeado em comissão de serviço extraordinária na categoria de técnico superior estagiário, remunerado pelo escalão 1, índice 321, com vista à reclassificação profissional na carreira técnica superior, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., nos termos do disposto no n.º 4 do artigo 6.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, com efeitos a 1 de Abril de 2005. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico profissional de 2.ª classe do quadro de pessoal da Direcção-Geral da Administração da Justiça - nomeado em comissão de serviço extraordinária na categoria de técnico superior estagiário, remunerado pelo escalão 1, índice 321, com vista à reclassificação profissional na carreira técnica superior, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., nos termos do disposto no n.º 4 do artigo 6.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, com efeitos a 1 de Abril de 2005. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 4 de Abril de 2005. - A Directora de Carreiras e Desenvolvimento, Isabel Rodrigues.

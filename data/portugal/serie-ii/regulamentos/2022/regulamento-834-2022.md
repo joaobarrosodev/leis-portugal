@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -378,6 +380,6 @@ Declarações das Finanças e Segurança Social que comprovem que se encontram c
 
 Cópia do IBAN da Associação.
 
-Contacto; geral@uf-cvc.pt; 286327277
+Contacto; geral@uf-cvc.pt; [número]
 
 315607634

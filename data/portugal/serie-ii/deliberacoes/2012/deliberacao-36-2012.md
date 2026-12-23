@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2151093:por
 title: Deliberação n.º 36/2012
 short_title: null
-summary: Licença sem remuneração de Márcia Domingos
+summary: Licença sem remuneração de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 30/12/2011:
 
-Márcia Maria Pacheco Custódio Domingos, Técnica de Diagnóstico e Terapêutica 1.ª classe, em Regime de Contrato Funções Públicas deste Hospital - autorizada a prorrogação da licença sem remuneração por um período de onze meses, ao abrigo do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11/09, a partir de 01 de janeiro de 2012.
+[nome], Técnica de Diagnóstico e Terapêutica 1.ª classe, em Regime de Contrato Funções Públicas deste Hospital - autorizada a prorrogação da licença sem remuneração por um período de onze meses, ao abrigo do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11/09, a partir de 01 de janeiro de 2012.
 
 2/01/2012. - A Chefe de Divisão dos Recursos Humanos, Jacinta Charneca.
 

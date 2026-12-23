@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 2237/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 152, de 7 de Agosto de 2009, o [Despacho (extracto) n.º 18356/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/18356-2009-1491983), rectifica-se que onde se lê «Paulo Célio Pereira Martins Alves - 7 a 12 de Setembro de 2009». Deve ler-se «Paulo José Talhadas dos Santos - 7 a 12 de Setembro de 2009».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 152, de 7 de Agosto de 2009, o [Despacho (extracto) n.º 18356/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/18356-2009-1491983), rectifica-se que onde se lê «[nome] - 7 a 12 de Setembro de 2009». Deve ler-se «[nome] - 7 a 12 de Setembro de 2009».
 
 1 de Setembro de 2009. - A Chefe de Divisão, Prazeres Freitas.
 

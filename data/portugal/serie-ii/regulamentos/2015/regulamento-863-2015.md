@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:72933865:por
 title: Regulamento n.º 863/2015
 short_title: null
-summary: Regulamento de Creditação da Escola Superior de Saúde Ribeiro Sanches
+summary: Regulamento de Creditação da Escola Superior de Saúde [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,13 +104,13 @@ validation:
 
 # Regulamento n.º 863/2015
 
-A Escola Superior Ribeiro Sanches, S. A., entidade instituidora da Escola Superior de Saúde Ribeiro Sanches, procede nos termos do n.º 1 do artigo 45.º-A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação que lhe foi dada pelos Decretos-Leis n.os [107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de junho, [230/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2009-489773), de 14 de setembro e [115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto, à publicação do Regulamento de Creditação.
+A Escola Superior Ribeiro [nome], S. A., entidade instituidora da Escola Superior de Saúde [nome], procede nos termos do n.º 1 do artigo 45.º-A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação que lhe foi dada pelos Decretos-Leis n.os [107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de junho, [230/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2009-489773), de 14 de setembro e [115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto, à publicação do Regulamento de Creditação.
 
 9 de dezembro de 2015. - O Presidente do Conselho de Administração, Manuel de Almeida Damásio.
 
-Regulamento de Creditação da Escola Superior de Saúde Ribeiro Sanches - ERISA
+Regulamento de Creditação da Escola Superior de Saúde [nome] - ERISA
 
-Ouvido o Conselho Técnico-Científico, foi aprovado por Despacho do Diretor n.º 4/2015, de 13 de outubro, o Regulamento de Creditação da Escola Superior de Saúde Ribeiro Sanches, nos termos do n.º 1 do artigo 45.º-A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação que lhe foi dada pelos Decretos-Leis n.os [107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de junho, [230/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2009-489773), de 14 de setembro e [115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto.
+Ouvido o Conselho Técnico-Científico, foi aprovado por Despacho do Diretor n.º 4/2015, de 13 de outubro, o Regulamento de Creditação da Escola Superior de Saúde [nome], nos termos do n.º 1 do artigo 45.º-A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação que lhe foi dada pelos Decretos-Leis n.os [107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de junho, [230/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2009-489773), de 14 de setembro e [115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto.
 
 Preâmbulo
 

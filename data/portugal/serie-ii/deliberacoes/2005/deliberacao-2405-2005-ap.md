@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 2405/2005 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Campanhã:
 
-Ana Rosa Alves Ferreira Fernandes - início em 17 de Fevereiro de 2005.
+[nome] - início em 17 de Fevereiro de 2005.
 
-Maria Fernanda Ferreira Santos Gonçalves - início em 17 de Janeiro de 2005.
+[nome] - início em 17 de Janeiro de 2005.
 
 Centro de Saúde de Vila do Conde e Modivas - Unidade de Modivas:
 
-Maria Celina Faria - início em 14 de Janeiro de 2005.
+[nome] - início em 14 de Janeiro de 2005.
 
 27 de Maio de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão, no [Aviso (extrato) n.º 8632/2025/2](ht
 
 Onde se lê:
 
-«[...] da Dr.ª Raquel Maria Pinto Bacharel Bilé, como Diretora Executiva do Departamento do ACES de São Mamede da Unidade Local de Saúde do Alto Alentejo, E. P. E., com efeitos a 01 de setembro de 2024.»
+«[...] da Dr.ª [nome], como Diretora Executiva do Departamento do ACES de São Mamede da Unidade Local de Saúde do Alto Alentejo, E. P. E., com efeitos a 01 de setembro de 2024.»
 
 deve ler-se:
 
-«[...] da Dr.ª Raquel Maria Pinto Bacharel Bilé, como Diretora Executiva do Departamento do ACES de São Mamede da Unidade Local de Saúde do Alto Alentejo, E. P. E., com efeitos a 04 de setembro de 2024.»
+«[...] da Dr.ª [nome], como Diretora Executiva do Departamento do ACES de São Mamede da Unidade Local de Saúde do Alto Alentejo, E. P. E., com efeitos a 04 de setembro de 2024.»
 
 9 de abril de 2025. - O Presidente do Conselho de Administração, Dr. José Miguel da Costa Lopes.
 

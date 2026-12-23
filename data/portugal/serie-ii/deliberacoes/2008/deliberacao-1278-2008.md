@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2610847:por
 title: Deliberação n.º 1278/2008
 short_title: null
-summary: Contrato a termo certo com Paula Cristina Serra Afonso Cordeiro para a categoria de auxiliar de acção médica
+summary: Contrato a termo certo com [nome] para a categoria de auxiliar de acção médica
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por despacho da vogal executiva do conselho de administração deste Hospital, ratificado pelo conselho de administração da Administração Regional de Saúde do Alentejo, por sua deliberação de 19 de Janeiro de 2007:
 
-Paula Cristina Serra Afonso Cordeiro - ratificada a sua contratação no regime de contrato de trabalho a termo certo, pelo período de três meses, com início em 1 de Janeiro de 2007, nos termos do n.º 3, do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, visando o exercício das funções inerentes à categoria de Auxiliar de Acção Médica, da carreira do Pessoal Auxiliar.
+[nome] - ratificada a sua contratação no regime de contrato de trabalho a termo certo, pelo período de três meses, com início em 1 de Janeiro de 2007, nos termos do n.º 3, do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, visando o exercício das funções inerentes à categoria de Auxiliar de Acção Médica, da carreira do Pessoal Auxiliar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

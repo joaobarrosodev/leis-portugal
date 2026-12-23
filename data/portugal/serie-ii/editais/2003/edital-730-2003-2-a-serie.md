@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -176,19 +178,19 @@ Entrevista profissional de selecção (EPS).
 
 13 - O júri do concurso terá a seguinte composição:
 
-Presidente - Carlos Alberto Cruz Oliveira, professor-adjunto.
+Presidente - [nome], professor-adjunto.
 
 Vogais efectivos:
 
-Maria da Graça Campos de Oliveira Branco, professora-adjunta, que substituirá o presidente nas suas faltas e impedimentos.
+[nome], professora-adjunta, que substituirá o presidente nas suas faltas e impedimentos.
 
-Paulo Joaquim Pina Queirós, professor-adjunto.
+[nome], professor-adjunto.
 
 Vogais suplentes:
 
-Maria do Rosário Carreiró de Carvalho e Sá, professora-adjunta.
+[nome], professora-adjunta.
 
-António José Pinto de Morais, professor-coordenador.
+[nome], professor-coordenador.
 
 Todos os elementos do júri são professores da Escola Superior de Enfermagem de Bissaya Barreto.
 

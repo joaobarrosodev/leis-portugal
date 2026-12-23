@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -366,7 +368,7 @@ a) A requerimento fundamentado do promotor, em ações promovidas por Associaç�
 
 b) A requerimento fundamentado do promotor, em ações de interesse municipal.
 
-8 - No Aeródromo Gonçalves Lobato estão isentas de pagamento de taxas as seguintes situações:
+8 - No Aeródromo [nome] estão isentas de pagamento de taxas as seguintes situações:
 
 a) Aeronaves nacionais ou estrangeiras, civis ou militares, em missão oficial;
 
@@ -666,7 +668,7 @@ Os equipamentos de abastecimento de combustível líquido que possuam mais de um
 
 ###### Artigo 52.º — Taxas de aterragem
 
-1 - As taxas de aterragem e descolagem, no Aeródromo Gonçalves Lobato, incluem a utilização e estacionamento durante noventa minutos.
+1 - As taxas de aterragem e descolagem, no Aeródromo [nome], incluem a utilização e estacionamento durante noventa minutos.
 
 2 - A tonelagem da aeronave é a constante do certificado de navegações.
 

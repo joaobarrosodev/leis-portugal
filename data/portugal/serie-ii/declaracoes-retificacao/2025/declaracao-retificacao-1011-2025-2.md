@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 Por ter saído com inexatidão o Despacho n.º 12735/2025, de 27 de setembro, publicado no Diário da República, 2.ª série, n.º 210, de 30 de outubro de 2025, retifica-se que onde se lê:
 
-«Sumário: Delegação e subdelegação de competências do diretor de Finanças de Angra do Heroísmo, António Augusto Ferreira Barros na chefe de Divisão da Inspeção Tributária, Cláudia Cristina Oliveira Pinheiro.»
+«Sumário: Delegação e subdelegação de competências do diretor de Finanças de Angra do Heroísmo, [nome] na chefe de Divisão da Inspeção Tributária, [nome].»
 
 deve ler-se:
 
-«Sumário: Delegação e subdelegação de competências do diretor de Finanças da Horta, António Augusto Ferreira Barros, na chefe de divisão da Inspeção Tributária, Cláudia Cristina Oliveira Pinheiro.»
+«Sumário: Delegação e subdelegação de competências do diretor de Finanças da Horta, [nome], na chefe de divisão da Inspeção Tributária, [nome].»
 
 30 de outubro de 2025. - A Diretora de Serviços, Maria João Rocha Marques.
 

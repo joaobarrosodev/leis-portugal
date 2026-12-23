@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -180,7 +182,7 @@ https://www.ministeriopublico.pt/sites/default/files/2025-01/pp2024031.pdf
 
 Este Parecer foi votado na sessão do Conselho Consultivo da Procuradoria-Geral da República de 28 de novembro de 2024.
 
-Amadeu Francisco Ribeiro Guerra- João Conde Correia dos Santos (Relator) - José Joaquim Arrepia Ferreira - Carlos Alberto Correia de Oliveira - Ricardo Lopes Dinis Pedro - Maria Carolina Durão Pereira - José Manuel Ribeiro de Almeida - Helena Maria de Carvalho Gomes de Melo - Eduardo André Folque da Costa Ferreira.
+[nome]- [nome] (Relator) - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome].
 
 Este parecer foi homologado por despacho de 23 de dezembro de 2024 de Sua Excelência o Chefe de Gabinete da Ministra da Saúde.
 

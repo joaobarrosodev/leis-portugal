@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 309/2022
 
-Por ter sido publicado com inexatidão o [Aviso n.º 4927/2022](https://diariodarepublica.pt/dr/detalhe/aviso/4927-2022-180198562), publicado no Diário da República, 2.ª série, n.º 48, de 9 de março de 2022, relativamente à constituição do júri do procedimento concursal comum para a ocupação de um posto de trabalho na carreira e categoria de técnico superior, na área funcional Higiene e Segurança no Trabalho para a Divisão de Obras Municipais, retifica-se que onde se lê «Vogais efetivos: Dr. Ramiro André Pacheco Carvalho, Chefe da Divisão de Desenvolvimento Social» deve ler-se «Vogais efetivos: Dr. Ramiro André Pacheco Carvalho, Chefe da Divisão de Desenvolvimento Económico».
+Por ter sido publicado com inexatidão o [Aviso n.º 4927/2022](https://diariodarepublica.pt/dr/detalhe/aviso/4927-2022-180198562), publicado no Diário da República, 2.ª série, n.º 48, de 9 de março de 2022, relativamente à constituição do júri do procedimento concursal comum para a ocupação de um posto de trabalho na carreira e categoria de técnico superior, na área funcional Higiene e Segurança no Trabalho para a Divisão de Obras Municipais, retifica-se que onde se lê «Vogais efetivos: Dr. [nome], Chefe da Divisão de Desenvolvimento Social» deve ler-se «Vogais efetivos: Dr. [nome], Chefe da Divisão de Desenvolvimento Económico».
 
 23 de março de 2022. - O Presidente da Câmara Municipal, Francisco Luís Teixeira Alves.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,36 +93,36 @@ Onde se lê:
 
 "Centro de Saúde de Barcelos
 
-Ana Paula da Cunha Milhazes - 16,540"
+[nome] - 16,540"
 
 deve ler-se:
 
 "Centro de Saúde de Barcelos
 
-Ana Paula da Cunha Milhazes Carvalho - 16,540"
+[nome] - 16,540"
 
 Onde se lê:
 
 "Centro de Saúde de Terras de Bouro
 
-Ana Paula da Cunha Milhazes - 16,540"
+[nome] - 16,540"
 
 deve ler-se:
 
 "Centro de Saúde de Terras de Bouro
 
-Ana Paula da Cunha Milhazes Carvalho - 16,540"
+[nome] - 16,540"
 
 Onde se lê:
 
 "Centro de Saúde de V. N. de Famalicão
 
-Ana Paula da Cunha Milhazes - 16,540"
+[nome] - 16,540"
 
 deve ler-se:
 
 "Centro de Saúde de Vila Nova de Famalicão II
 
-Ana Paula da Cunha Milhazes Carvalho - 16,540"
+[nome] - 16,540"
 
 29 de Janeiro de 2009. - O Coordenador, José Agostinho Dias de Castro e Freitas.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 517/2004. - Por deliberação de 5 de Novembro de 2003 do conselho de administração desta Unidade Local de Saúde:
 
-Paulo Jorge Carvalho Moreira, técnico superior de 1.ª classe - autorizada licença sem vencimento de longa duração, ao abrigo do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir de 1 de Janeiro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico superior de 1.ª classe - autorizada licença sem vencimento de longa duração, ao abrigo do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir de 1 de Janeiro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 1 de Abril de 2004. - A Administradora, Cristina Fiuza Branco.

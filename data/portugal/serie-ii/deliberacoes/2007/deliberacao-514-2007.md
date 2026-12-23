@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1208037:por
 title: Deliberação n.º 514/2007
 short_title: null
-summary: Nomeação do enfermeiro especialista em enfermagem de reabilitação José Carlos Moreira Andrade
+summary: Nomeação do enfermeiro especialista em enfermagem de reabilitação [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 514/2007
 
-Por deliberação do conselho de administração de 21 de Fevereiro de 2007, foi José Carlos Moreira Andrade, enfermeiro graduado, nomeado definitivamente, precedendo concurso, enfermeiro especialista em enfermagem de reabilitação do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração de 21 de Fevereiro de 2007, foi [nome], enfermeiro graduado, nomeado definitivamente, precedendo concurso, enfermeiro especialista em enfermagem de reabilitação do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 22 de Fevereiro de 2007. - O Vogal Executivo, Nuno Valença Pinto Ferreira.

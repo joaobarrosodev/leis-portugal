@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,20 +86,20 @@ validation:
 
 Deliberação n.º 295/2003 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 15 de Janeiro de 2003, foram nomeadas definitivamente, por urgente conveniência de serviço, na categoria de costureira principal, do grupo de pessoal operário qualificado, do quadro de pessoal deste Hospital, considerando-se exoneradas da anterior categoria desde a data da nomeação:
 
-Maria Otília Fonseca Bidarra Camurça - índice 245, escalão 5.
+[nome] - índice 245, escalão 5.
 
-Gracinda Pereira Gonçalves André - índice 245, escalão 5.
+[nome] - índice 245, escalão 5.
 
-Dulcelina Brites - índice 245, escalão 5.
+[nome] - índice 245, escalão 5.
 
-Albertina Marques Nunes - índice 245, escalão 5.
+[nome] - índice 245, escalão 5.
 
-Maria Emília Videira Lopes - índice 245, escalão 5.
+[nome] - índice 245, escalão 5.
 
-Maria Ascensão Rabaça do Cabo - índice 207, escalão 2.
+[nome] - índice 207, escalão 2.
 
-Maria Natália Pereira - índice 245, escalão 5.
+[nome] - índice 245, escalão 5.
 
-Maria Adélia Nunes de Sá Macedo - índice 207, escalão 2.
+[nome] - índice 207, escalão 2.
 
 16 de Janeiro de 2003. - A Directora, Isabel Maria Raposo Garção Pires.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Portaria n.º 470/2004 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que o licenciado Miguel Rodrigues Caetano, assessor da carreira de engenheiro, a exercer em comissão de serviço o cargo de chefe de divisão de Instalações e Equipamentos do Hospital Distrital de Chaves, reúne os requisitos necessários para acesso à categoria de assessor principal da carreira de engenheiro e requereu, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do respectivo lugar:
+Considerando que o licenciado [nome], assessor da carreira de engenheiro, a exercer em comissão de serviço o cargo de chefe de divisão de Instalações e Equipamentos do Hospital Distrital de Chaves, reúne os requisitos necessários para acesso à categoria de assessor principal da carreira de engenheiro e requereu, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do respectivo lugar:
 
 Manda o Governo, pelos Ministros de Estado e das Finanças e da Saúde, que seja criado no quadro de pessoal do Hospital Distrital de Chaves, aprovado pela [Portaria n.º 927/94](https://diariodarepublica.pt/dr/detalhe/portaria/927-1994-610179), de 19 de Outubro, posteriormente alterado pela [Portaria n.º 328/97](https://diariodarepublica.pt/dr/detalhe/portaria/328-1997-397519), de 14 de Maio, um lugar de assessor principal do grupo de pessoal técnico superior da carreira de engenheiro, a extinguir quando vagar.
 

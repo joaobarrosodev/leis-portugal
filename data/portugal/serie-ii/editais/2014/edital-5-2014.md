@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -352,21 +354,21 @@ Presidente: Reitor da Universidade de Lisboa
 
 Vogais:
 
-Prof. Doutor Francisco Botella Olcina - Professor Catedrático da Universidade de Valência, Espanha,
+Prof. [nome] - Professor Catedrático da Universidade de Valência, Espanha,
 
-Prof. Doutor Francisco del Aguilla Giménez - Professor Catedrático da Universidade de Granada, Espanha
+Prof. [nome] - Professor Catedrático da Universidade de Granada, Espanha
 
-Prof. Doutor Manuel Joaquim Baptista Fiolhais - Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra
+Prof. [nome] - Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra
 
-Prof. Doutor Rui Ferreira Marques - Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra
+Prof. [nome] - Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra
 
 Prof. Doutor Robertus Josephus Hendrikus Potting - Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade do Algarve
 
-Prof. Doutor Gustavo da Fonseca Castelo Branco - Professor Catedrático do Instituto Superior Técnico da Universidade de Lisboa
+Prof. [nome] - Professor Catedrático do Instituto Superior Técnico da Universidade de Lisboa
 
-Prof. Doutor Jorge Manuel Rodrigues Crispim Romão - Professor Catedrático do Instituto Superior Técnico da Universidade de Lisboa
+Prof. [nome] - Professor Catedrático do Instituto Superior Técnico da Universidade de Lisboa
 
-Prof. Doutor Mário João Martins Pimenta - Professor Catedrático do Instituto Superior Técnico da Universidade de Lisboa
+Prof. [nome] - Professor Catedrático do Instituto Superior Técnico da Universidade de Lisboa
 
 23 de dezembro de 2013. - O Presidente, Prof. Doutor Arlindo Manuel Limede de Oliveira.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -318,7 +320,7 @@ QUADRO N.º 3
 | Arqueologia da Expansão Portuguesa | HIARQ | Semestral | 168 | 38 |  | 26 |  |  |  |  |  | 64 | 6 |  |
 | Arqueologia e História do Médio Oriente Antigo | HIARQ | Semestral | 168 | 38 |  | 26 |  |  |  |  |  | 64 | 6 |  |
 | Arqueologia Industrial | HIARQ | Semestral | 168 | 38 |  | 26 |  |  |  |  |  | 64 | 6 |  |
-| Arqueologia Medieval Cristã | HIARQ | Semestral | 168 | 38 |  | 26 |  |  |  |  |  | 64 | 6 |  |
+| Arqueologia [nome] | HIARQ | Semestral | 168 | 38 |  | 26 |  |  |  |  |  | 64 | 6 |  |
 | Arqueologia Medieval Muçulmana | HIARQ | Semestral | 168 | 38 |  | 26 |  |  |  |  |  | 64 | 6 |  |
 | Arqueologia Moderna | HIARQ | Semestral | 168 | 38 |  | 26 |  |  |  |  |  | 64 | 6 |  |
 | Arqueologia Náutica e Subaquática | HIARQ | Semestral | 168 | 38 |  | 26 |  |  |  |  |  | 64 | 6 |  |
@@ -399,7 +401,7 @@ QUADRO N.º 6
 | Total | Contacto(1) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | T | TP | PL | TC | S | E | OT | O | Horas totais de contacto |  |  |  |  |  |  |  |
 | Opções condicionadas 1 a 5 | Arqueologia Industrial | HIARQ | Semestral | 168 | 38 |  | 26 |  |  |  |  |  | 64 | 6 | a) |
-|  | Arqueologia Medieval Cristã | HIARQ | Semestral | 168 | 38 |  | 26 |  |  |  |  |  | 64 | 6 | a) |
+|  | Arqueologia [nome] | HIARQ | Semestral | 168 | 38 |  | 26 |  |  |  |  |  | 64 | 6 | a) |
 |  | Arqueologia Medieval Muçulmana | HIARQ | Semestral | 168 | 38 |  | 26 |  |  |  |  |  | 64 | 6 | a) |
 |  | Arqueologia Moderna | HIARQ | Semestral | 168 | 38 |  | 26 |  |  |  |  |  | 64 | 6 | a) |
 |  | Arqueologia Náutica e Subaquática | HIARQ | Semestral | 168 | 38 |  | 26 |  |  |  |  |  | 64 | 6 | a) |

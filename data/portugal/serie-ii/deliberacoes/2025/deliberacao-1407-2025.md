@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -205,7 +207,7 @@ validation:
 
 Faz-se pública a seguinte deliberação, de 2 de outubro de 2025, do Conselho Diretivo do Instituto da Conservação da Natureza e das Florestas, I. P. (ICNF, I. P.):
 
-Ao abrigo das competências próprias do Conselho Diretivo do Instituto da Conservação da Natureza e das Florestas, I. P. (ICNF, I. P.), previstas no artigo 6.º do [Decreto-Lei n.º 43/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2019-121712773), de 29 de março e no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, ambos na sua atual redação, no uso da faculdade concedida pelo Despacho n.º 10362/2025, de 2 de setembro, de subdelegação de competências do Secretário de Estado das Florestas, publicado no Diário da República n.º 168, 2.ª série, de 2 de setembro de 2025, nos termos dos artigos 44.º a 48.º do Código do Procedimento Administrativo, sem prejuízo das competências reservadas no Conselho Diretivo nos termos da lei ou da presente deliberação, das competências próprias do Presidente, das competências dos diretores regionais de conservação da natureza e florestas estabelecidas nos n.os6 e 7 do artigo 6.º do referido [Decreto-Lei n.º 43/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2019-121712773), de 29 de março, na sua redação atual e das competências próprias dos titulares de cargos de direção intermédia, delega e subdelega nos membros do Conselho Diretivo, constituído pelo presidente, o mestre Nuno Miguel Soares Banza, pelo vice-presidente, o licenciado Paulo Jorge de Melo Chaves e Mendes Salsa e pelos vogais, o licenciado Nuno Miguel Figueiredo e Silva de Sousa Sequeira Gama, a mestre Sandra Albertina da Silva Nogueira Rodrigues Vinhais Sarmento, o licenciado Paulo Jorge Farinha Luís, o licenciado Carlos Alberto Marcelino de Albuquerque, o Prof. Doutor José Manuel Godinho Calado e o mestre Carlos Augusto Caimoto Amaral Ludovico, nos termos seguintes:
+Ao abrigo das competências próprias do Conselho Diretivo do Instituto da Conservação da Natureza e das Florestas, I. P. (ICNF, I. P.), previstas no artigo 6.º do [Decreto-Lei n.º 43/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2019-121712773), de 29 de março e no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, ambos na sua atual redação, no uso da faculdade concedida pelo Despacho n.º 10362/2025, de 2 de setembro, de subdelegação de competências do Secretário de Estado das Florestas, publicado no Diário da República n.º 168, 2.ª série, de 2 de setembro de 2025, nos termos dos artigos 44.º a 48.º do Código do Procedimento Administrativo, sem prejuízo das competências reservadas no Conselho Diretivo nos termos da lei ou da presente deliberação, das competências próprias do Presidente, das competências dos diretores regionais de conservação da natureza e florestas estabelecidas nos n.os6 e 7 do artigo 6.º do referido [Decreto-Lei n.º 43/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2019-121712773), de 29 de março, na sua redação atual e das competências próprias dos titulares de cargos de direção intermédia, delega e subdelega nos membros do Conselho Diretivo, constituído pelo presidente, o mestre Nuno Miguel Soares Banza, pelo vice-presidente, o licenciado Paulo Jorge de Melo Chaves e Mendes Salsa e pelos vogais, o licenciado [nome], a mestre [nome], o licenciado [nome], o licenciado [nome], o Prof. [nome] e o mestre [nome], nos termos seguintes:
 
 1 - Reserva no Conselho Diretivo do ICNF, I. P., as seguintes competências:
 
@@ -259,17 +261,17 @@ x) Aceitar doações, heranças ou legados, nos termos da lei;
 
 y) Praticar os demais atos necessários à prossecução das atribuições do ICNF, I. P., não cometidos a outro órgão, ao Presidente do conselho diretivo ou aos diretores regionais da conservação da natureza e florestas, nem delegados ou subdelegados nos termos dos números seguintes.
 
-2 - Designa o Presidente do Conselho Diretivo, Eng. Nuno Miguel Soares Banza, em regime de suplência nos termos do artigo 42.º do Código do Procedimento Administrativo e, sucessivamente nas suas ausências, faltas e impedimentos, o Vice-presidente, Dr. Paulo Jorge de Melo Chaves e Mendes Salsa e o Vogal do Conselho Diretivo Eng. Nuno Miguel Figueiredo e Silva de Sousa Sequeira Gama, para agirem no exercício das competências dos diretores regionais das Direções Regionais da Conservação da Natureza e Florestas do Norte, Centro, Lisboa e Vale do Tejo, Alentejo e Algarve, nos casos de ausência, falta ou impedimento destes.
+2 - Designa o Presidente do Conselho Diretivo, Eng. Nuno Miguel Soares Banza, em regime de suplência nos termos do artigo 42.º do Código do Procedimento Administrativo e, sucessivamente nas suas ausências, faltas e impedimentos, o Vice-presidente, Dr. Paulo Jorge de Melo Chaves e Mendes Salsa e o Vogal do Conselho Diretivo Eng. [nome], para agirem no exercício das competências dos diretores regionais das Direções Regionais da Conservação da Natureza e Florestas do Norte, Centro, Lisboa e Vale do Tejo, Alentejo e Algarve, nos casos de ausência, falta ou impedimento destes.
 
-3 - Delega no Presidente do Conselho Diretivo, Eng. Nuno Miguel Soares Banza, no Vice-presidente, Dr. Paulo Jorge de Melo Chaves e Mendes Salsa e nos Vogais Eng. Nuno Miguel Figueiredo e Silva de Sousa Sequeira Gama e Dr. Carlos Alberto Marcelino de Albuquerque, a dependência e gestão corrente da atividade e matérias da competência das unidades orgânicas centrais do ICNF, I. P., nos termos seguintes:
+3 - Delega no Presidente do Conselho Diretivo, Eng. Nuno Miguel Soares Banza, no Vice-presidente, Dr. Paulo Jorge de Melo Chaves e Mendes Salsa e nos Vogais Eng. [nome]. [nome], a dependência e gestão corrente da atividade e matérias da competência das unidades orgânicas centrais do ICNF, I. P., nos termos seguintes:
 
 a) No Presidente, Nuno Banza: o Departamento de Políticas, Planeamento e Relações Externas (DPPRE), o Departamento de Gestão de Recursos Humanos e Capacitação (DGRHC), o Gabinete de Apoio Jurídico e Contencioso (GAJC) e o Gabinete de Assessoria e Comunicação (GAC);
 
-b) No Vice-presidente, Paulo Salsa: o Departamento de Gestão Administrativa, Financeira e de Sistemas de Informação (DGAFSI), o Departamento de Gestão de Projetos e Apoio ao Investimento (DGPAI), a Divisão de Recursos Cinegéticos e Aquícolas (DRCA) e o Gabinete de Auditoria e Desempenho (GAD);
+b) No Vice-presidente, [nome]: o Departamento de Gestão Administrativa, Financeira e de Sistemas de Informação (DGAFSI), o Departamento de Gestão de Projetos e Apoio ao Investimento (DGPAI), a Divisão de Recursos Cinegéticos e Aquícolas (DRCA) e o Gabinete de Auditoria e Desempenho (GAD);
 
-c) No Vogal Nuno Sequeira: a Direção Nacional de Gestão do Programa de Fogos Rurais (DNGPFR), o Departamento de Gestão e Valorização da Floresta (DGVF) com exceção da Divisão de Recursos Cinegéticos e Aquícolas (DRCA), o Departamento de Gestão de Áreas Públicas Florestais (DGAPF) e o Comando Nacional da Força de Sapadores Bombeiros Florestais (CNFSBF);
+c) No Vogal [nome]: a Direção Nacional de Gestão do Programa de Fogos Rurais (DNGPFR), o Departamento de Gestão e Valorização da Floresta (DGVF) com exceção da Divisão de Recursos Cinegéticos e Aquícolas (DRCA), o Departamento de Gestão de Áreas Públicas Florestais (DGAPF) e o Comando Nacional da Força de Sapadores Bombeiros Florestais (CNFSBF);
 
-d) No Vogal Carlos Albuquerque, o Departamento de Conservação da Natureza e Biodiversidade (DCNB).
+d) No Vogal [nome], o Departamento de Conservação da Natureza e Biodiversidade (DCNB).
 
 4 - Delega e subdelega em todos os identificados oito membros do Conselho Diretivo do ICNF, I. P., os poderes para a prática dos seguintes atos, nas áreas, matérias e serviços sob a respetiva responsabilidade e dependência:
 
@@ -527,7 +529,7 @@ xix) Determinar a liberação, reforço ou quebra de eventuais cauções prestad
 
 m) Celebrar, rescindir e denunciar contratos de seguro e de arrendamento e autorizar a respetiva atualização que resulte de imposição legal ou contratual.
 
-7 - Delega e subdelega no Vogal do Conselho Diretivo Eng. Nuno Miguel Figueiredo e Silva de Sousa Sequeira Gama, os poderes para a prática dos seguintes atos no âmbito dos serviços centrais do ICNF, I. P., na sua dependência:
+7 - Delega e subdelega no Vogal do Conselho Diretivo Eng. [nome], os poderes para a prática dos seguintes atos no âmbito dos serviços centrais do ICNF, I. P., na sua dependência:
 
 a) Decidir a criação e o reconhecimento e aprovar a transferência da titularidade das equipas de sapadores florestais nos termos dos artigos 11.º, 12.º e 13.º do [Decreto-Lei n.º 8/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2017-105727475), de 9 de janeiro, na sua redação atual, que estabelece o regime jurídico aplicável à criação e funcionamento das equipas de sapadores florestais no território continental português e regulamenta os apoios à sua atividade;
 
@@ -559,7 +561,7 @@ l) Autorizar a inscrição e participação dos dirigentes intermédios e dos tr
 
 m) Determinar a liberação, reforço ou quebra de eventuais cauções prestadas, verificados os correspondentes condicionalismos legais e contratuais.
 
-8 - Delega e subdelega no Vogal do Conselho Diretivo Dr. Carlos Alberto Marcelino de Albuquerque, os poderes para a prática dos seguintes atos no âmbito do Departamento de Conservação da Natureza e Biodiversidade (DCNB):
+8 - Delega e subdelega no Vogal do Conselho Diretivo Dr. [nome], os poderes para a prática dos seguintes atos no âmbito do Departamento de Conservação da Natureza e Biodiversidade (DCNB):
 
 a) Designar os representantes do ICNF, I. P., em entidades externas com atividade nas áreas e matérias da competência do DCNB;
 
@@ -569,7 +571,7 @@ c) Autorizar a inscrição e participação dos dirigentes intermédios e dos tr
 
 d) Determinar a liberação, reforço ou quebra de eventuais cauções prestadas, verificados os correspondentes condicionalismos legais e contratuais.
 
-9 - Delega e subdelega nos diretores regionais do ICNF, I. P., Dra. Sandra Albertina da Silva Nogueira Rodrigues Vinhais Sarmento, Dr. Paulo Jorge Farinha Luís, Dr. Carlos Alberto Marcelino de Albuquerque, Prof. Doutor José Manuel Godinho Calado e Eng. Carlos Augusto Caimoto Amaral Ludovico, os poderes para a prática dos seguintes atos no âmbito territorial de competência da direção regional de conservação da natureza e florestas sob a sua responsabilidade:
+9 - Delega e subdelega nos diretores regionais do ICNF, I. P., Dra. [nome], Dr. [nome], Dr. [nome], Prof. [nome]. [nome], os poderes para a prática dos seguintes atos no âmbito territorial de competência da direção regional de conservação da natureza e florestas sob a sua responsabilidade:
 
 a) Nomear os representantes do ICNF, I. P., nas comissões municipais de defesa da floresta contra incêndios, nas comissões sub-regionais de gestão integrada de fogos rurais e nas comissões municipais de gestão integrada de fogos rurais, assegurando a representação regional nas entidades intermunicipais e municipais de defesa da floresta e de proteção civil, garantindo o apoio aos dispositivos de combate, vigilância e fiscalização no âmbito do Sistema de Gestão Integrada de Fogos Rurais, nas estruturas desconcentradas de Proteção Civil, bem como designar os representantes nos centros de coordenação distrital de proteção civil e assegurar as competências regionais;
 

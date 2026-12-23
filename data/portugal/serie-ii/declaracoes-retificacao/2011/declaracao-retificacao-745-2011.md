@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ Ao abrigo das disposições conjugadas da alínea h) do n.º 1 e do n.º 2 do ar
 
 Onde se lê «declaro a Associação Cultural Recreativa e Desportiva de Matos» deve ler-se «declaro a APAI - Associação Portuguesa de Avaliação de Impactes».
 
-18 de Abril de 2011. - O Director, em substituição, nos termos do artigo 41.º do Código do Procedimento Administrativo, José Manuel Bento Ferreira de Almeida.
+18 de Abril de 2011. - O Director, em substituição, nos termos do artigo 41.º do Código do Procedimento Administrativo, [nome].
 
 7332011

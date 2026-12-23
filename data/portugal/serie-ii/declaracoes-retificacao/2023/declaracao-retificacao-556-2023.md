@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 114, de 14 de junho de 2023, o [Despacho n.º 6471/2023](https://diariodarepublica.pt/dr/detalhe/despacho/6471-2023-214315141), retifica -se que onde se lê:
 
-«Presidente - Doutor António Carlos Teles de Sousa Gorgulho, Presidente do Departamento de Engenharia Civil do Instituto Superior de Engenharia de Lisboa, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.»
+«Presidente - Doutor [nome], Presidente do Departamento de Engenharia Civil do Instituto Superior de Engenharia de Lisboa, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.»
 
 deve ler-se:
 
-«Presidente - Mestre e Especialista António Carlos Teles de Sousa Gorgulho, Presidente do Departamento de Engenharia Civil do Instituto Superior de Engenharia de Lisboa, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.»
+«Presidente - Mestre e Especialista [nome], Presidente do Departamento de Engenharia Civil do Instituto Superior de Engenharia de Lisboa, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.»
 
 7 de julho de 2023. - O Presidente Substituto do IPL, Prof. Doutor Manuel José de Matos.
 

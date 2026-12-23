@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,21 +98,21 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor José Alberto de Oliveira Quartau, professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
 
-Doutor Jorge Quina Ribeiro de Araújo, professor catedrático da Universidade de Évora.
+Doutor [nome], professor catedrático da Universidade de Évora.
 
-Doutora Maria Ivone Esteves da Clara, professora catedrática da Universidade de Évora.
+Doutora [nome], professora catedrática da Universidade de Évora.
 
-Doutora Loura Monteiro Torres, professora catedrática da Universidade de Trás-os-Montes e Alto Douro.
+[nome], professora catedrática da Universidade de Trás-os-Montes e Alto Douro.
 
-Doutor António José Saraiva de Almeida Monteiro, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutora Joana Maria Canelhas Palminha Duelos, professora catedrática do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Manuel Fernando Belo Moreira, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Mário Fernandes Lousã, professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

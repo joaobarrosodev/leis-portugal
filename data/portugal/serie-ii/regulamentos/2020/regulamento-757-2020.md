@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -803,7 +805,7 @@ Cartões de Membro da Comissão e de Trabalhador ou titular de outros órgãos d
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2020/09/177000000/0002100037.pdf)
 
-1 - O cartão de membro da Comissão é em PVC, com as dimensões de 85 mm x 55 mm x 0,75 mm, com cantos arredondados, impresso em quadricromia na frente e a uma cor (preto) no verso. A fonte utilizada no texto é a Roboto Condensed.
+1 - O cartão de membro da Comissão é em PVC, com as dimensões de 85 mm x 55 mm x 0,75 mm, com cantos arredondados, impresso em quadricromia na frente e a uma cor (preto) no verso. A fonte utilizada no texto é a [nome].
 
 2 - A frente do cartão de membro da Comissão contém:
 
@@ -823,7 +825,7 @@ Por baixo, em maiúsculas e também a preto, consta a data de emissão do cartã
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2020/09/177000000/0002100037.pdf)
 
-1 - O cartão de trabalhador ou titular de outros órgãos é em PVC, com as dimensões de 85 mm x 55 mm x 0,75 mm, com cantos arredondados, impresso em quadricromia na frente e a uma cor (preto) no verso. A fonte utilizada no texto é a Roboto Condensed.
+1 - O cartão de trabalhador ou titular de outros órgãos é em PVC, com as dimensões de 85 mm x 55 mm x 0,75 mm, com cantos arredondados, impresso em quadricromia na frente e a uma cor (preto) no verso. A fonte utilizada no texto é a [nome].
 
 2 - A frente do cartão de trabalhador ou titular de outros órgãos contém:
 

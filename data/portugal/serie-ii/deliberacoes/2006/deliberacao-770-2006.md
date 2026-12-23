@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 770/2006. - Por deliberação do conselho de administração do Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E., de 17 de Maio de 2005, no uso das competências delegadas:
 
-Maria Adelina Silva Monteiro Mota Teixeira - promovida, precedida de concurso, no lugar de enfermeira supervisora, da carreira de enfermagem, em regime de quarenta e duas horas, horário acrescido, do quadro de pessoal deste Instituto, ficando exonerada do lugar anterior à data de aceitação do novo lugar. (Isento de declaração de conformidade do Tribunal de Contas.)
+[nome] - promovida, precedida de concurso, no lugar de enfermeira supervisora, da carreira de enfermagem, em regime de quarenta e duas horas, horário acrescido, do quadro de pessoal deste Instituto, ficando exonerada do lugar anterior à data de aceitação do novo lugar. (Isento de declaração de conformidade do Tribunal de Contas.)
 
 22 de Maio de 2006. - O Administrador, João Aguiar Coelho.

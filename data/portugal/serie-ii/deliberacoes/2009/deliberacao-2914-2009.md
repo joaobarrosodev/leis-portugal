@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por deliberação do Conselho de Administração do Hospital de Magalhães Lemos
 
 Autorizada a celebração do contrato de trabalho sem termo, com inicio em 03 de Agosto de 2009, ao abrigo da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de Fevereiro, com os seguintes trabalhadores:
 
-Enfermeiros - José Manuel Morais Meira, Isabel Patrícia Bernardo Silva, Sofia Isabel Sampaio Vilar, Ruben Ramiro Carvalho Gomes Almeida, Ana Cristina Marques Gonçalves, Carolina Barbosa Forte, Ana Cristina Ventura Santos, Helder Orlando Pimenta Pereira, Luísa Manuela Figueiredo Ervedosa, Mafalda Sofia Gomes Oliveira da Silva, Cláudia Vanessa Nunes Leal Areias, Pedro Miguel Carvalho Pais, Andreia Elisabete Trigo Teixeira, Rodolfo Costa Vieira Castro Duarte e Nídia Raquel Morais Ribeiro.
+Enfermeiros - [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome].
 
-Terapeuta Ocupacionais - Joana Correia Freitas, Teresa Maria Osório Dias Santos.
+Terapeuta Ocupacionais - [nome], [nome].
 
-Técnica Superior de Serviço Social - Amandine de Azeredo Pereira.
+Técnica Superior de Serviço Social - [nome].
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

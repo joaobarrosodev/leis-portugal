@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -180,7 +182,7 @@ c) Para edifícios de habitação ou outros fins com mais de dois pisos - 0,95 +
 
 FIII - Quanto a situação:
 
-a) Marginal da Praia da Nazaré - 1,10;
+a) Marginal da [nome] - 1,10;
 
 b) Restantes arruamentos na Nazaré não incluídos na alínea a) - 1,00;
 

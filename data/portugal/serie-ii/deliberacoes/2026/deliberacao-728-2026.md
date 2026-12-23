@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,21 +150,21 @@ Os dirigentes a seguir enunciados foram designados em comissão de serviço, pel
 
 | Cargo | Qualificação | Titular | Termo | Publicação |
 | --- | --- | --- | --- | --- |
-| Diretor do Departamento de Serviços Partilhados | Direção intermédia de 1.º Grau | Alvaro Eduardo da Costa Amaral | 11/julho/2026 | [Deliberação n.º 681/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/681-2023-215034102), 2.ª série do Diário da República, de 30 de junho de 2023 |
-| Diretor Executivo de nível 1 do CED Nossa Senhora da Conceição | Direção intermédia de 1.º Grau | Ana Mafalda Sardinha Freitas Caetano Nunes | 11/julho/2026 | [Deliberação n.º 681/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/681-2023-215034102), 2.ª série do Diário da República, de 30 de junho de 2023 |
-| Diretor do Departamento de Apoio à Coordenação, atual Diretor do Departamento de Desenvolvimento da Missão | Direção intermédia de 1.º Grau | Ana Sara de Melo dos Santos Baptista | 14/novembro/2028 | [Aviso n.º 30569/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/30569-2025-989267705), 2.ª série do Diário da República, de 17 de dezembro de 2025 |
-| Diretor Técnico do CED Nossa Senhora da Conceição | Direção intermédia de 3.º Grau | Ana Sofia Reis Leite Furtado Gonçalves Nuno | 23/maio/2028 | [Aviso n.º 14061/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/14061-2025-920368290), 2.ª série do Diário da República, de 3 de junho de 2025 |
-| Diretor Técnico do CED Pina Manique | Direção intermédia de 3.º Grau | Jorge Manuel da Silva Frias | 28/setembro/2026 | [Aviso n.º 20998/2023](https://diariodarepublica.pt/dr/detalhe/aviso/20998-2023-223596724), 2.ª série do Diário da República, de 31 de outubro de 2023 |
-| Diretor Técnico do CED Jacob Rodrigues Pereira | Direção intermédia de 3.º Grau | Lúcia Maria Salgado Soares | 28/novembro/2025 | [Aviso n.º 30570/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/30570-2025-989267706), 2.ª série do Diário da República, de 17 de dezembro de 2025 |
-| Diretor Executivo de nível 1 do CED D. Maria Pia | Direção intermédia de 1.º Grau | Manuel António Ramalho Ventura | 11/julho/2026 | [Deliberação n.º 681/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/681-2023-215034102), 2.ª série do Diário da República, de 30 de junho de 2023 |
-| Diretor da Unidade de Qualidade e Auditoria, atual Diretor de Unidade de Planeamento e Qualidade | Direção Intermédia de 2.º Grau | Margarida de Menezes Marcão Cavalheiro das Neves | 03/julho/2027 | [Aviso n.º 9715/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/9715-2024-864088124), 2.ª série do Diário da República, de 8 de maio de 2024 |
-| Diretor Técnico do CED Pina Manique | Direção intermédia de 3.º Grau | Maria do Rosário dos Santos Matos Gamito Ferreira Coimbra | 31/janeiro /2028 | [Aviso n.º 5137/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/5137-2025-908508981), 2.ª série do Diário da República, de 24 de fevereiro de 2025 |
-| Diretor Executivo de nível 1 do CED Pina Manique | Direção intermédia de 1.º Grau | Maria Teresa Pereira Coelho | 02/janeiro/2027 | Deliberação n.º 1141/2023, 2.ª série do Diário da República, de 10 de novembro de 2023 |
-| Diretor da Unidade de Assuntos Jurídicos e Contencioso | Direção intermédia de 2.º Grau | Nelson José dos Santos Alves | 01/julho/2027 | [Aviso n.º 9715/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/9715-2024-864088124), 2.ª série do Diário da República, de 8 de maio de 2024 |
-| Diretor Técnico do CED Santa Catarina | Direção intermédia de 3.º Grau | Patrícia da Conceição Alves David Santos | 22/maio/2027 | [Aviso n.º 7690/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/7690-2024-860142942), 2.ª série do Diário da República, de 11 de abril de 2024 |
-| Diretor Técnico CED António Aurélio da Costa Ferreira | Direção intermédia de 3.º Grau | Paula Cristina Liques da Silva | 19/novembro/2026 | [Aviso n.º 18591/2023](https://diariodarepublica.pt/dr/detalhe/aviso/18591-2023-222107313), 2.ª série do Diário da República, de 27 de setembro de 2023 |
-| Diretor Executivo de nível 1 do CED Jacob Rodrigues Pereira | Direção intermédia de 1.º Grau | Pedro Manuel da Costa Frazão de Faria. | 01/junho/2028 | [Deliberação n.º 785/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/785-2025-922230939), 2.ª série do Diário da República, de 24 de junho de 2025 |
-| Diretor Técnico CED Santa Catarina | Direção intermédia de 3.º Grau | Vanda Maria Pereira Fonseca | 22/setembro/2026 | [Aviso n.º 21909/2023](https://diariodarepublica.pt/dr/detalhe/aviso/21909-2023-224292403), 2.ª série do Diário da República, de 15 de novembro de 2023 |
+| Diretor do Departamento de Serviços Partilhados | Direção intermédia de 1.º Grau | [nome] | 11/julho/2026 | [Deliberação n.º 681/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/681-2023-215034102), 2.ª série do Diário da República, de 30 de junho de 2023 |
+| Diretor Executivo de nível 1 do [nome] Senhora da Conceição | Direção intermédia de 1.º Grau | [nome] | 11/julho/2026 | [Deliberação n.º 681/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/681-2023-215034102), 2.ª série do Diário da República, de 30 de junho de 2023 |
+| Diretor do Departamento de Apoio à Coordenação, atual Diretor do Departamento de Desenvolvimento da Missão | Direção intermédia de 1.º Grau | [nome] | 14/novembro/2028 | [Aviso n.º 30569/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/30569-2025-989267705), 2.ª série do Diário da República, de 17 de dezembro de 2025 |
+| Diretor Técnico do [nome] Senhora da Conceição | Direção intermédia de 3.º Grau | [nome] | 23/maio/2028 | [Aviso n.º 14061/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/14061-2025-920368290), 2.ª série do Diário da República, de 3 de junho de 2025 |
+| Diretor Técnico do [nome] | Direção intermédia de 3.º Grau | [nome] | 28/setembro/2026 | [Aviso n.º 20998/2023](https://diariodarepublica.pt/dr/detalhe/aviso/20998-2023-223596724), 2.ª série do Diário da República, de 31 de outubro de 2023 |
+| Diretor Técnico do [nome] | Direção intermédia de 3.º Grau | [nome] | 28/novembro/2025 | [Aviso n.º 30570/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/30570-2025-989267706), 2.ª série do Diário da República, de 17 de dezembro de 2025 |
+| Diretor Executivo de nível 1 do [nome] | Direção intermédia de 1.º Grau | [nome] | 11/julho/2026 | [Deliberação n.º 681/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/681-2023-215034102), 2.ª série do Diário da República, de 30 de junho de 2023 |
+| Diretor da Unidade de Qualidade e Auditoria, atual Diretor de Unidade de Planeamento e Qualidade | Direção Intermédia de 2.º Grau | [nome] | 03/julho/2027 | [Aviso n.º 9715/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/9715-2024-864088124), 2.ª série do Diário da República, de 8 de maio de 2024 |
+| Diretor Técnico do [nome] | Direção intermédia de 3.º Grau | [nome] | 31/janeiro /2028 | [Aviso n.º 5137/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/5137-2025-908508981), 2.ª série do Diário da República, de 24 de fevereiro de 2025 |
+| Diretor Executivo de nível 1 do [nome] | Direção intermédia de 1.º Grau | [nome] | 02/janeiro/2027 | Deliberação n.º 1141/2023, 2.ª série do Diário da República, de 10 de novembro de 2023 |
+| Diretor da Unidade de Assuntos Jurídicos e Contencioso | Direção intermédia de 2.º Grau | [nome] | 01/julho/2027 | [Aviso n.º 9715/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/9715-2024-864088124), 2.ª série do Diário da República, de 8 de maio de 2024 |
+| Diretor Técnico do [nome] | Direção intermédia de 3.º Grau | [nome] | 22/maio/2027 | [Aviso n.º 7690/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/7690-2024-860142942), 2.ª série do Diário da República, de 11 de abril de 2024 |
+| Diretor Técnico [nome] | Direção intermédia de 3.º Grau | [nome] | 19/novembro/2026 | [Aviso n.º 18591/2023](https://diariodarepublica.pt/dr/detalhe/aviso/18591-2023-222107313), 2.ª série do Diário da República, de 27 de setembro de 2023 |
+| Diretor Executivo de nível 1 do [nome] | Direção intermédia de 1.º Grau | [nome]. | 01/junho/2028 | [Deliberação n.º 785/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/785-2025-922230939), 2.ª série do Diário da República, de 24 de junho de 2025 |
+| Diretor Técnico [nome] | Direção intermédia de 3.º Grau | [nome] | 22/setembro/2026 | [Aviso n.º 21909/2023](https://diariodarepublica.pt/dr/detalhe/aviso/21909-2023-224292403), 2.ª série do Diário da República, de 15 de novembro de 2023 |
 
 Considerando que a reestruturação operada não alterou a natureza jurídica da CPL, I P, nem a organização ao nível das Unidades Orgânicas supramencionadas mantendo-se, por força do artigo 2.º dos Estatutos da CPL, IP os cargos de Diretor Executivo de nível 1 e Diretor de Departamento, bem como de Diretor de Unidade e Diretor Técnico, qualificados os dois primeiros como cargos de direção intermédia de 1.º grau e os restantes como 2.º grau e 3.º grau, respetivamente;
 

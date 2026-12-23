@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1338/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Gonçalo de 8 de Junho de 2001:
 
-Filomena Cristina Alves Andrade e Natália Maria Pereira Macedo - nomeadas, precedendo processo de estágio e por urgente conveniência de serviço a partir de 8 de Junho de 2001, técnicas superiores de 2.ª classe, da carreira técnica superior do regime geral.
+[nome] - nomeadas, precedendo processo de estágio e por urgente conveniência de serviço a partir de 8 de Junho de 2001, técnicas superiores de 2.ª classe, da carreira técnica superior do regime geral.
 
 8 de Junho de 2001. - O Director, Carlos Luís Figueiroa Gonçalves.

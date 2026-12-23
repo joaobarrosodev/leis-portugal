@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 735/2006 (2.ª série)
 
-Portaria n.º 735/2006 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por escolha, ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do EMFAR, os primeiros-tenentes da classe de marinha 24089, José João Sequeira Ramos Rodrigues Pedra, e 23289, Diogo Inácio da Rocha Guerreiro de Oliveira (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de Outubro de 2005, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea d) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, conforme o previsto no n.º 3 do artigo 62.º do EMFAR, ficando na situação de supranumerários ao quadro de acordo com a alínea c) do n.º 2 do artigo 174.º do mencionado Estatuto, ficando colocados no 1.º escalão do novo posto.
+Portaria n.º 735/2006 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por escolha, ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do EMFAR, os primeiros-tenentes da classe de marinha [número], [nome], e [número], [nome] (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de Outubro de 2005, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea d) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, conforme o previsto no n.º 3 do artigo 62.º do EMFAR, ficando na situação de supranumerários ao quadro de acordo com a alínea c) do n.º 2 do artigo 174.º do mencionado Estatuto, ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ficar colocados na lista de antiguidade do seu posto e classe à esquerda do 25389, capitão-tenente da classe de marinha Fernando Manuel Oliveira Té Cavaleiro Ângelo.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ficar colocados na lista de antiguidade do seu posto e classe à esquerda do [número], capitão-tenente da classe de marinha [nome].
 
 16 de Março de 2006. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

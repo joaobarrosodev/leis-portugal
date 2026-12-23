@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Edital n.º 409/2003 (2.ª série) - AP
 
-Edital n.º 409/2003 (2.ª série) - AP. - Carlos Manuel Marta Gonçalves, licenciado em Educação Física pelo ISEF de Lisboa e presidente da Câmara Municipal de Tondela:
+Edital n.º 409/2003 (2.ª série) - AP. - [nome], licenciado em Educação Física pelo ISEF de Lisboa e presidente da Câmara Municipal de Tondela:
 
 Faz saber que esta Câmara Municipal, em sua reunião ordinária realizada no dia 8 de Abril de 2003, deliberou aprovar um projecto de Regulamento denominado Regulamento de Liquidação e Cobrança de Taxas pela Utilização de Infra-Estruturas da Rede Viária Municipal decorrente da Actividade de Exploração de Inertes e Massas Minerais, o qual se publica na íntegra para efeito de apreciação pública, nos termos do disposto no artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro.
 

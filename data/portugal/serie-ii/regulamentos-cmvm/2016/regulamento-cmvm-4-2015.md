@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -238,7 +240,7 @@ l) «Supervisionado», a pessoa ou entidade sujeita ao dever de informação à 
 
 4 - Os ROC que cessem a sua atividade a título individual reportam o facto imediatamente à CMVM para extinção do seu acesso à extranet, salvo no caso de suspensão ou cancelamento do registo, em que a CMVM procede oficiosamente a essa extinção.
 
-5 - A informação é comunicada para o endereço auditores@cmvm.pt enquanto não for atribuído acesso à extranet ou, depois de extinto esse acesso, na medida em que subsistam deveres de comunicação.
+5 - A informação é comunicada para o endereço [número] enquanto não for atribuído acesso à extranet ou, depois de extinto esse acesso, na medida em que subsistam deveres de comunicação.
 
 6 - Os deveres previstos no presente regulamento relativamente a EIP sem personalidade jurídica são cumpridos pelas respetivas entidades gestoras.
 
@@ -254,7 +256,7 @@ Os registos previstos nos artigos 9.º a 14.º e 15.º do RJSA estão sujeitos �
 
 ###### Artigo 5.º — Requerimento
 
-O requerimento do interessado, para registo ou alterações ao mesmo, é apresentado presencialmente ou enviado por correio eletrónico, para o endereço auditores@cmvm.pt, ou para a morada da CMVM, e segue o modelo constante do Anexo 1.
+O requerimento do interessado, para registo ou alterações ao mesmo, é apresentado presencialmente ou enviado por correio eletrónico, para o endereço [número], ou para a morada da CMVM, e segue o modelo constante do Anexo 1.
 
 ###### Artigo 6.º — Averbamentos ao registo
 
@@ -308,7 +310,7 @@ b) No n.º 1 do artigo 13.º, do Regulamento (UE) de Auditoria, é feita em fich
 
 c) No n.º 12 do artigo 77.º do Estatuto OROC, é feita em ficheiro de dados, nos termos do Anexo 9-A, e em ficheiro de texto contendo a informação sobre o serviço que foi autorizado a prestar à entidade auditada, bem como a respetiva fundamentação.
 
-3 - O auditor que decida não divulgar alguma ou algumas das EIP auditadas, nas condições previstas no n.º 2 do artigo 13.º do Regulamento (UE) de Auditoria, comunica à CMVM o facto e os fundamentos dessa não divulgação, imediatamente após a tomada de decisão e sempre antes do termo do prazo da sua publicação, para o endereço auditores@cmvm.pt.
+3 - O auditor que decida não divulgar alguma ou algumas das EIP auditadas, nas condições previstas no n.º 2 do artigo 13.º do Regulamento (UE) de Auditoria, comunica à CMVM o facto e os fundamentos dessa não divulgação, imediatamente após a tomada de decisão e sempre antes do termo do prazo da sua publicação, para o endereço [número].
 
 > Retificado pelo/a [Declaração de Retificação n.º 237/2017 - Diário da República n.º 77/2017, Série II de 2017-04-19](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/237-2017-106896403), em vigor a partir de 2017-05-01
 
@@ -330,7 +332,7 @@ c) No n.º 12 do artigo 77.º do Estatuto OROC, é feita em ficheiro de dados, n
 
 1 - Para efeitos dos deveres previstos nos n.os 1 e 6 do artigo 16.º do Regulamento (UE) de Auditoria, consideram-se EIP as previstas no artigo 3.º do RJSA.
 
-2 - As informações comunicadas pelas EIP à CMVM, nos termos dos n.os 1 e 6 do artigo 16.º do Regulamento (UE) de Auditoria, são prestadas imediatamente por correio eletrónico, para o endereço auditores@cmvm.pt.
+2 - As informações comunicadas pelas EIP à CMVM, nos termos dos n.os 1 e 6 do artigo 16.º do Regulamento (UE) de Auditoria, são prestadas imediatamente por correio eletrónico, para o endereço [número].
 
 3 - As EIP prestam à CMVM informação sobre a identificação do ROC ou SROC, imediatamente após a sua designação e sempre que existam alterações, quer no respeitante ao ROC ou SROC nomeados, quer no referente ao sócio responsável pela auditoria.
 
@@ -428,7 +430,7 @@ c) É recusado, nos restantes casos de violação do número anterior, sendo ger
 
 ###### Artigo 17.º — Meios alternativos
 
-1 - Em caso de impossibilidade de envio através do domínio extranet, os ficheiros são remetidos por correio eletrónico, para o endereço auditores@cmvm.pt, ou em suporte digital (dispositivo USB), garantindo a segurança, a integridade, a confidencialidade e a tempestividade da informação.
+1 - Em caso de impossibilidade de envio através do domínio extranet, os ficheiros são remetidos por correio eletrónico, para o endereço [número], ou em suporte digital (dispositivo USB), garantindo a segurança, a integridade, a confidencialidade e a tempestividade da informação.
 
 2 - [Revogado].
 
@@ -438,7 +440,7 @@ c) É recusado, nos restantes casos de violação do número anterior, sendo ger
 
 ###### Artigo 18.º — Comunicações pela OROC à CMVM
 
-A OROC comunica à CMVM, por correio eletrónico, para o endereço auditores@cmvm.pt:
+A OROC comunica à CMVM, por correio eletrónico, para o endereço [número]:
 
 a) As denúncias que receba contra auditores de EIP, no prazo de três dias após a sua receção;
 
@@ -456,9 +458,9 @@ A CMVM comunica à OROC as decisões de suspensão, de cessação de suspensão 
 
 ###### Artigo 20.º — Requerimento para acesso à extranet
 
-1 - Os supervisionados requerem o acesso à extranet até 30 de junho de 2016, por correio eletrónico, para o endereço auditores@cmvm.pt, nos termos do Anexo 11.
+1 - Os supervisionados requerem o acesso à extranet até 30 de junho de 2016, por correio eletrónico, para o endereço [número], nos termos do Anexo 11.
 
-2 - As EIP ou, quando estas não tenham personalidade jurídica, as respetivas entidades gestoras, requerem o acesso à extranet e o código de EIP até dois meses após a assunção dessa qualidade, por correio eletrónico, para o endereço auditores@cmvm.pt e nos termos do anexo ao regulamento da CMVM relativo aos deveres de reporte de informação à CMVM.
+2 - As EIP ou, quando estas não tenham personalidade jurídica, as respetivas entidades gestoras, requerem o acesso à extranet e o código de EIP até dois meses após a assunção dessa qualidade, por correio eletrónico, para o endereço [número] e nos termos do anexo ao regulamento da CMVM relativo aos deveres de reporte de informação à CMVM.
 
 > Alterado pelo/a Artigo 2.º do/a [Regulamento da CMVM n.º 2/2017 - Diário da República n.º 64/2017, 2º Suplemento, Série II de 2017-03-30](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2017-106804088), em vigor a partir de 2017-05-01
 
@@ -1134,7 +1136,7 @@ Artigo 20.º
 
 1 - [...].
 
-2 - As EIP ou, quando estas não tenham personalidade jurídica, as respetivas entidades gestoras, requerem o acesso à extranet e o código de EIP até dois meses após a assunção dessa qualidade, por correio eletrónico, para o endereço auditores@cmvm.pt e nos termos do anexo ao regulamento da CMVM relativo aos deveres de reporte de informação à CMVM.»
+2 - As EIP ou, quando estas não tenham personalidade jurídica, as respetivas entidades gestoras, requerem o acesso à extranet e o código de EIP até dois meses após a assunção dessa qualidade, por correio eletrónico, para o endereço [número] e nos termos do anexo ao regulamento da CMVM relativo aos deveres de reporte de informação à CMVM.»
 
 Artigo 3.º
 

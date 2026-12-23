@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -140,7 +142,7 @@ Assim, ao abrigo do disposto no n.º 1 do artigo 12.º e na alínea n) do n.º 3
 
 Manda o Governo, pelo Ministro da Defesa Nacional, o seguinte:
 
-1.º É autorizado o Chefe do Estado-Maior-General das Forças Armadas, a aprontar, sustentar e empregar o contingente nacional de apoio à ISAF com o respetivo comandante, perfazendo um efetivo máximo de 235 militares no TO, integrando a Advisor Team (AT) de Divisão (12 militares), as Equipas de Formadores/Instrutores (20 militares), a Unidade de Apoio (93 militares), a Força de Proteção (FP) para o KAIA FP (65 militares), a Célula de Informações Militares (6 militares) e o pessoal destacado no QG e no KAIA (32 militares). As equipas de Formadores/Instrutores incluem uma componente da Guarda Nacional Republicana, com 15 militares;
+1.º É autorizado o Chefe do Estado-Maior-General das Forças Armadas, a aprontar, sustentar e empregar o contingente nacional de apoio à ISAF com o respetivo comandante, perfazendo um efetivo máximo de 235 militares no TO, integrando a Advisor Team (AT) de Divisão (12 militares), as Equipas de Formadores/Instrutores (20 militares), a Unidade de Apoio (93 militares), a Força de Proteção (FP) para o [nome] (65 militares), a Célula de Informações Militares (6 militares) e o pessoal destacado no QG e no KAIA (32 militares). As equipas de Formadores/Instrutores incluem uma componente da Guarda Nacional Republicana, com 15 militares;
 
 > Alterado pelo/a [Portaria n.º 187/2012](https://diariodarepublica.pt/dr/detalhe/portaria/187-2012-2898262), publicado em 2012-04-26.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,21 +96,21 @@ validation:
 
 # Deliberação n.º 392/2006
 
-Deliberação n.º 392/2006. - Considerando que a sociedade Zemir Pharma, Laboratório Farmacêutico, Lda., com sede social na Quinta de Santo António da Serra, lote 47, loja direita, 2685-390 Prior Velho, requereu, em 10 de Outubro de 2003, a obtenção de autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano e de medicamentos veterinários, ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, e ao abrigo do [Decreto-Lei n.º 184/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1997-144639), de 26 de Julho, para instalações sitas na Rua de Aprígio Mafra, 5-A, 1700-051 Lisboa;
+Deliberação n.º 392/2006. - Considerando que a sociedade [nome], Laboratório Farmacêutico, Lda., com sede social na Quinta de Santo António da Serra, lote 47, loja direita, 2685-390 Prior Velho, requereu, em 10 de Outubro de 2003, a obtenção de autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano e de medicamentos veterinários, ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, e ao abrigo do [Decreto-Lei n.º 184/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1997-144639), de 26 de Julho, para instalações sitas na Rua de Aprígio Mafra, 5-A, 1700-051 Lisboa;
 
-Considerando que, posteriormente, a sociedade Zemir Pharma, Laboratório Farmacêutico, Lda., em 5 de Abril de 2004, submeteu a este Instituto um processo para obtenção de autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano e de medicamentos veterinários, conforme determinado pelo [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, e pelo [Decreto-Lei n.º 184/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1997-144639), de 26 de Julho, para instalações sitas na Quinta dos Estrangeiros, sítio Ninho do Mocho, 2665-601 Venda do Pinheiro;
+Considerando que, posteriormente, a sociedade [nome], Laboratório Farmacêutico, Lda., em 5 de Abril de 2004, submeteu a este Instituto um processo para obtenção de autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano e de medicamentos veterinários, conforme determinado pelo [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, e pelo [Decreto-Lei n.º 184/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1997-144639), de 26 de Julho, para instalações sitas na Quinta dos Estrangeiros, sítio Ninho do Mocho, 2665-601 Venda do Pinheiro;
 
 Considerando que a sociedade foi notificada pelo ofício n.º 12 745, de 1 de Março de 2005, para proceder ao envio de documentação necessária à instrução do processo com vista à obtenção da autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano e de medicamentos veterinários, não tendo sido remetida qualquer documentação para a continuidade do processo;
 
-Considerando que a sociedade Zemir Pharma, Laboratório Farmacêutico, Lda., foi notificada pelo nosso ofício n.º 64 324, de 27 de Dezembro de 2005, para proceder ao envio de documentação para a continuidade do processo de obtenção de autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano e de medicamentos veterinários, tendo a correspondência sido devidamente recebida e assinada, sem que, no entanto, tenha sido enviada a documentação solicitada:
+Considerando que a sociedade [nome], Laboratório Farmacêutico, Lda., foi notificada pelo nosso ofício n.º 64 324, de 27 de Dezembro de 2005, para proceder ao envio de documentação para a continuidade do processo de obtenção de autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano e de medicamentos veterinários, tendo a correspondência sido devidamente recebida e assinada, sem que, no entanto, tenha sido enviada a documentação solicitada:
 
 O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e do artigo 111.º, n.º 1, do Código do Procedimento Administrativo, delibera:
 
 Declarar deserto, e consequentemente extinto:
 
-1) O pedido de autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano e de medicamentos veterinários apresentado pela sociedade Zemir Pharma, Laboratório Farmacêutico, Lda., para as instalações sitas na Rua de Aprígio Mafra, 5-A, 1700-051 Lisboa, freguesia do Campo Grande, concelho de Lisboa, distrito de Lisboa;
+1) O pedido de autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano e de medicamentos veterinários apresentado pela sociedade [nome], Laboratório Farmacêutico, Lda., para as instalações sitas na Rua de Aprígio Mafra, 5-A, 1700-051 Lisboa, freguesia do Campo Grande, concelho de Lisboa, distrito de Lisboa;
 
-2) O pedido de autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano e de medicamentos veterinários apresentado pela sociedade Zemir Pharma, Laboratório Farmacêutico, Lda., para as instalações sitas na Quinta dos Estrangeiros, sítio Ninho do Mocho, 2665-601 Venda do Pinheiro, freguesia de Venda do Pinheiro, concelho de Mafra, distrito de Lisboa, com fundamento nos factos supramencionados;
+2) O pedido de autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano e de medicamentos veterinários apresentado pela sociedade [nome], Laboratório Farmacêutico, Lda., para as instalações sitas na Quinta dos Estrangeiros, sítio Ninho do Mocho, 2665-601 Venda do Pinheiro, freguesia de Venda do Pinheiro, concelho de Mafra, distrito de Lisboa, com fundamento nos factos supramencionados;
 
 Ordenar a publicação no Diário da República da presente deliberação, bem como a notificação a todos os interessados da mesma.
 

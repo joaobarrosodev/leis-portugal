@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TOMET:
 
 Major:
 
-CAP TOMET 059784-J, Pedro Gonçalves Pereira da Encarnação, COFA.
+CAP TOMET [número], [nome], COFA.
 
-CAP TOMET 059753-J, Raul Afonso Paixão, BA 11.
+CAP TOMET [número], [nome], BA 11.
 
 Preenchem as vagas em aberto no respectivo quadro especial criadas pelo despacho n.º 32/05/A, de 29 de Julho, do CEMFA.
 

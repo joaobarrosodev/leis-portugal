@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Regulamento para atribuição de subsídio de apoio ao arrendamento
 
 Preâmbulo
 
-Verifica-se, na União de Freguesias de Ovar, São João, Arada e São Vicente de Pereira Jusã (adiante designada por UFO) a existência de famílias carenciadas que vivem em situação de grande precariedade habitacional. Do mesmo modo, a ausência de recursos financeiros por parte de alguns agregados familiares, residentes no território da UFO, impede que os mesmos consigam suportar o custo dos atuais valores das rendas no mercado normal de arrendamento. Com este regulamento pretende-se criar o necessário enquadramento legal e administrativo para apoiar o arrendamento no mercado privado, de famílias com algumas dificuldades económicas e, progressivamente contribuir para a eliminação das situações de precariedade habitacional. Assim, ao abrigo do quadro legal de atribuições e competências das Freguesias, consolidado na [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que estabelece no seu artigo 7.º, n.º 2, alínea f) ação social, permitindo a participação destes programas no domínio do combate à pobreza e à exclusão social, apresenta-se o seguinte Regulamento.
+Verifica-se, na União de Freguesias de Ovar, São João, Arada e São Vicente de [nome] (adiante designada por UFO) a existência de famílias carenciadas que vivem em situação de grande precariedade habitacional. Do mesmo modo, a ausência de recursos financeiros por parte de alguns agregados familiares, residentes no território da UFO, impede que os mesmos consigam suportar o custo dos atuais valores das rendas no mercado normal de arrendamento. Com este regulamento pretende-se criar o necessário enquadramento legal e administrativo para apoiar o arrendamento no mercado privado, de famílias com algumas dificuldades económicas e, progressivamente contribuir para a eliminação das situações de precariedade habitacional. Assim, ao abrigo do quadro legal de atribuições e competências das Freguesias, consolidado na [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que estabelece no seu artigo 7.º, n.º 2, alínea f) ação social, permitindo a participação destes programas no domínio do combate à pobreza e à exclusão social, apresenta-se o seguinte Regulamento.
 
 ###### Artigo 1.º — Objeto
 
@@ -308,7 +310,7 @@ Aprovado em reunião da Assembleia de Freguesia em 28/03/2022
 
 Exmo. Senhor,
 
-Presidente da União das Freguesias de Ovar, São João, Arada e São Vicente de Pereira Jusã
+Presidente da União das Freguesias de Ovar, São João, Arada e São Vicente de [nome]
 
 Formulário
 
@@ -374,6 +376,6 @@ No âmbito do n.º 1 do artigo 5.º do Regulamento de apoio à renda, o requerim
 
 [ ] IBAN
 
-29 de março de 2022. - O Presidente da União das Freguesias de Ovar, São João, Arada e São Vicente de Pereira Jusã, Bruno Manuel Martins Oliveira e Silva.
+29 de março de 2022. - O Presidente da União das Freguesias de Ovar, São João, Arada e São Vicente de [nome], Bruno Manuel Martins Oliveira e Silva.
 
 315173652

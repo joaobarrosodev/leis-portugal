@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Declaração de rectificação n.º 407/2010
 
 Rectificação de alteração excepcional de posição remuneratória de vários trabalhadores
 
-Por ter saído com inexactidão o aviso n.º 3160/2010, publicado no Diário da República, 2.ª série, n.º 29, de 11 de Fevereiro de 2010, rectifica-se que onde se lê «João Manuel Alegria Lima, assistente técnico, posição 10, nível 15» deve ler-se «João Manuel Alegria Lima, assistente técnico, posição 11, nível 16».
+Por ter saído com inexactidão o aviso n.º 3160/2010, publicado no Diário da República, 2.ª série, n.º 29, de 11 de Fevereiro de 2010, rectifica-se que onde se lê «[nome], assistente técnico, posição 10, nível 15» deve ler-se «[nome], assistente técnico, posição 11, nível 16».
 
 Inclui-se ainda na lista publicada o seguinte trabalhador e respectiva alteração de posição remuneratória:
 
-«Mário Joaquim Chagas Martins, assistente técnico, posição 6, nível 11.»
+«[nome], assistente técnico, posição 6, nível 11.»
 
 12 de Fevereiro de 2010. - O Presidente, Nuno Miguel Fernandes Aires.
 

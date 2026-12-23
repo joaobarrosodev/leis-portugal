@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -263,13 +265,13 @@ x) «Inspeção»: atividade conduzida por funcionários da Vimágua ou por esta
 
 y) «Intervalo de medição»: Valor, precedido da letra R, definido pela relação Q3/Q1, e cujo valor é escolhido de uma tabela da norma NP EN 14154-1:2005+A1:2008.
 
-Q1 - Caudal Mínimo: O menor caudal ao qual o contador fornece indicações que satisfazem os requisitos relativos ao valor do Erro Máximo Admissível.
+Q1 - Caudal Mínimo: O menor caudal ao qual o contador fornece indicações que satisfazem os requisitos relativos ao valor do Erro [nome].
 
-Q2 - Caudal de Transição: Caudal que se situa entre os caudais permanente e mínimo e que divide a gama de caudais em duas zonas: a "zona superior" (UFZ) e a "zona inferior" (LFZ), cada uma delas caracterizada pelo seu próprio Erro Máximo Admissível, em que Q2 = 1,6 Q1.
+Q2 - Caudal de Transição: Caudal que se situa entre os caudais permanente e mínimo e que divide a gama de caudais em duas zonas: a "zona superior" (UFZ) e a "zona inferior" (LFZ), cada uma delas caracterizada pelo seu próprio Erro [nome], em que Q2 = 1,6 Q1.
 
-Q3 - Caudal Permanente: Maior caudal ao qual o contador deve funcionar satisfatoriamente nas condições normais de funcionamento, isto é, com caudais estáveis ou intermitentes, satisfazendo o valor do Erro Máximo Admissível. O valor nominal do Caudal Permanente é escolhido de uma tabela da norma NP EN 14154-1:2005+A1:2008.
+Q3 - Caudal Permanente: Maior caudal ao qual o contador deve funcionar satisfatoriamente nas condições normais de funcionamento, isto é, com caudais estáveis ou intermitentes, satisfazendo o valor do Erro [nome]. O valor nominal do Caudal Permanente é escolhido de uma tabela da norma NP EN 14154-1:2005+A1:2008.
 
-Q4 - Caudal de Sobrecarga: Maior caudal ao qual o contador pode funcionar satisfatoriamente durante um curto período de tempo, sem se deteriorar e satisfazendo o valor do Erro Máximo Admissível, em que Q4 = 1,25 Q3.
+Q4 - Caudal de Sobrecarga: Maior caudal ao qual o contador pode funcionar satisfatoriamente durante um curto período de tempo, sem se deteriorar e satisfazendo o valor do Erro [nome], em que Q4 = 1,25 Q3.
 
 z) «Lamas»: mistura de água e de partículas sólidas, separadas dos diversos tipos de água por processos naturais ou artificiais.
 

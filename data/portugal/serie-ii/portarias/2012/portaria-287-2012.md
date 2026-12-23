@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1571425:por
 title: Portaria n.º 287/2012
 short_title: null
-summary: Nomeia o capitão-de-fragata M João António da Cruz Rodrigues Gonçalves para o cargo de capitão do Porto de Ponta
-  Delgada e de Vila do Porto
+summary: Nomeia o capitão-de-fragata M [nome] para o cargo de capitão do Porto de Ponta Delgada e de Vila do Porto
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Portaria n.º 287/2012
 
-Manda o Chefe do Estado-Maior da Armada, nomear o 20481 Capitão-de-fragata da classe de Marinha João António da Cruz Rodrigues Gonçalves, para o cargo de capitão do Porto de Ponta Delgada e de Vila do Porto e, em acumulação, 2.º comandante da Zona Marítima dos Açores, em substituição do 49074 Capitão-de-mar-e-guerra da classe de Marinha na Reserva Carlos Augusto Castro Garcia, que fica exonerado dos referidos cargos pela presente portaria na data em que o oficial agora nomeado assuma funções.
+Manda o Chefe do Estado-Maior da Armada, nomear o [número] Capitão-de-fragata da classe de Marinha [nome], para o cargo de capitão do Porto de Ponta Delgada e de Vila do Porto e, em acumulação, 2.º comandante da Zona Marítima dos Açores, em substituição do [número] Capitão-de-mar-e-guerra da classe de Marinha na Reserva [nome], que fica exonerado dos referidos cargos pela presente portaria na data em que o oficial agora nomeado assuma funções.
 
 20-01-2010. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, Almirante.
 

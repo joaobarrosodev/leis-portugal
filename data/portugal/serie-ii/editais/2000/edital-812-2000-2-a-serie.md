@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,14 +158,14 @@ Entrevista.
 
 13 - O júri terá a seguinte composição:
 
-Presidente - Professor-coordenador Ilídio Duarte Rodrigues.
+Presidente - Professor-coordenador [nome].
 
 Vogais efectivos:
 
-Professora-adjunta Maria Luísa de Matos Reis Pereira de Cabral Sacadura.
+Professora-adjunta [nome].
 
-Professor-adjunto António Rocha Dias de Andrade.
+Professor-adjunto [nome].
 
-Vogal suplente - Professor-adjunto Manuel Neves Pereira.
+Vogal suplente - Professor-adjunto [nome].
 
 20 de Novembro de 2000. - O Presidente, Jorge Alberto Guerra Justino.

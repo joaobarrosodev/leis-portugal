@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2019774:por
 title: Declaração n.º 300/2008
 short_title: null
-summary: Declaração de renúncia do conselheiro Domingos Brandão de Pinho ao cargo de vice-presidente do Supremo Tribunal Administrativo
+summary: Declaração de renúncia do conselheiro [nome] ao cargo de vice-presidente do Supremo Tribunal Administrativo
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 300/2008
 
-Declara-se que o Senhor Conselheiro Domingos Brandão de Pinho, apresentou, nesta data, declaração escrita de renúncia ao cargo de vice-presidente deste Supremo Tribunal, para que fora eleito de entre e pelos juízes da Secção de Contencioso Tributário, mantendo-se, porém, no exercício desse cargo até à tomada de posse do novo vice-presidente.
+Declara-se que o Senhor [nome], apresentou, nesta data, declaração escrita de renúncia ao cargo de vice-presidente deste Supremo Tribunal, para que fora eleito de entre e pelos juízes da Secção de Contencioso Tributário, mantendo-se, porém, no exercício desse cargo até à tomada de posse do novo vice-presidente.
 
 3 de Setembro de 2008. - O Presidente, Manuel Fernando dos Santos Serra.

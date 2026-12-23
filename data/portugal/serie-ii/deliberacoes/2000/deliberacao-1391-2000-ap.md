@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1391/2000 - AP. - Por deliberação do conselho de administração de 5 de Julho de 2000:
 
-Delmina da Conceição Afonso, José Manuel Pereira de Aguiar e Rosa Maria Oliveira Remelhe Ferreira, enfermeiros - nomeados adjuntos do enfermeiro-director dos serviços de enfermagem. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], enfermeiros - nomeados adjuntos do enfermeiro-director dos serviços de enfermagem. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 13 de Julho de 2000. - A Administradora-Delegada, Isabel Tavares Branco.

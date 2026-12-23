@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1194235:por
 title: Declaração n.º 165/2011
 short_title: null
-summary: Reconhece que o Colégio Pedro Arrupe - Actividades Educativas, S. A., é uma entidade que se enquadra na alínea g)
-  do n.º 6 do artigo 62.º do EBF e que prossegue actividades regulares consideradas de interesse educacional
+summary: Reconhece que o Colégio [nome] - Actividades Educativas, S. A., é uma entidade que se enquadra na alínea g) do n.º
+  6 do artigo 62.º do EBF e que prossegue actividades regulares consideradas de interesse educacional
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Declaração n.º 165/2011
 
-Nos termos do n.º 10 do artigo 62.º do capítulo x do Estatuto dos Benefícios Fiscais (EBF), aprovado pelo [Decreto-Lei n.º 215/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928), de 1 de Julho, republicado pelo [Decreto-Lei n.º 108/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), de 26 de Junho, reconhece-se que o Colégio Pedro Arrupe - Actividades Educativas, S. A., com o número de identificação de pessoa colectiva 509138705, é uma entidade que se enquadra na alínea g) do n.º 6 daquele artigo do EBF e que prossegue actividades regulares consideradas de interesse educacional, pelo que os donativos recebidos no ano de 2010 podem beneficiar do regime fiscal previsto no capítulo x do EBF desde que os respectivos mecenas não tenham no final do ano ou do período de tributação em que o donativo é atribuído qualquer dívida de imposto sobre o rendimento, a despesa ou o património e de contribuições relativas à segurança social, ou, tendo-a, sendo exigível, a mesma tenha sido objecto de reclamação, impugnação ou oposição e prestada garantia idónea, quando devida, e sem prejuízo do disposto no artigo 86.º do Código do IRC, se ao caso aplicável.
+Nos termos do n.º 10 do artigo 62.º do capítulo x do Estatuto dos Benefícios Fiscais (EBF), aprovado pelo [Decreto-Lei n.º 215/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928), de 1 de Julho, republicado pelo [Decreto-Lei n.º 108/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), de 26 de Junho, reconhece-se que o Colégio [nome] - Actividades Educativas, S. A., com o número de identificação de pessoa colectiva [número], é uma entidade que se enquadra na alínea g) do n.º 6 daquele artigo do EBF e que prossegue actividades regulares consideradas de interesse educacional, pelo que os donativos recebidos no ano de 2010 podem beneficiar do regime fiscal previsto no capítulo x do EBF desde que os respectivos mecenas não tenham no final do ano ou do período de tributação em que o donativo é atribuído qualquer dívida de imposto sobre o rendimento, a despesa ou o património e de contribuições relativas à segurança social, ou, tendo-a, sendo exigível, a mesma tenha sido objecto de reclamação, impugnação ou oposição e prestada garantia idónea, quando devida, e sem prejuízo do disposto no artigo 86.º do Código do IRC, se ao caso aplicável.
 
 3 de Junho de 2011. - A Ministra da Educação, Maria Isabel Girão de Melo Veiga Vilar.
 

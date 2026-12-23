@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1313/2009
 
-Por ter sido publicado com inexactidão, solicita-se a rectificação do [Despacho (extracto) n.º 10414/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/10414-2009-3047975), publicado no Diário da República, 2.ª Série, n.º 77, de 21/04/2009, pág. 16083, Onde se lê «Doutora Andrea Rodriguez Iglesias» deve ler-se «Licenciada Andrea Rodriguez Iglesias» mantendo-se o restante inalterável.
+Por ter sido publicado com inexactidão, solicita-se a rectificação do [Despacho (extracto) n.º 10414/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/10414-2009-3047975), publicado no Diário da República, 2.ª Série, n.º 77, de 21/04/2009, pág. [número], Onde se lê «Doutora [nome]» deve ler-se «Licenciada [nome]» mantendo-se o restante inalterável.
 
 14 de Maio de 2009. - O Director, Jorge Fernandes Alves.
 

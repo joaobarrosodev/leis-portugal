@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1629438:por
 title: Portaria n.º 77/2010
 short_title: null
-summary: Promove ao posto de segundo-tenente da classe de engenheiros navais o guarda-marinha José Pedro Estácio Marques Correia
+summary: Promove ao posto de segundo-tenente da classe de engenheiros navais o guarda-marinha [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente em conformidade com o previsto na alínea e) do artigo 216.º do mesmo Estatuto, o seguinte guarda-marinha da classe de Engenheiros Navais:
 
-21003 José Pedro Estácio Marques Correia
+[número] [nome]
 
 (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 01 de Outubro de 2009, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º ambos do mesmo Estatuto, ficando colocado no 1.º escalão do novo posto.
 
-Este oficial, uma vez promovido deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 22202 segundo-tenente da classe de Engenheiros Navais João Pedro Soares Grosso e à direita do 24003 segundo-tenente da classe de Engenheiros Navais Fernando André Marques Valente Carreto.
+Este oficial, uma vez promovido deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] segundo-tenente da classe de Engenheiros Navais [nome] e à direita do [número] segundo-tenente da classe de Engenheiros Navais [nome].
 
 Ministério da Defesa Nacional - Marinha, 13-01-2010. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

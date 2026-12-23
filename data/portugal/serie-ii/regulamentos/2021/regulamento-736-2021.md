@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:169175971:por
 title: Regulamento n.º 736/2021
 short_title: null
-summary: Regulamento para atribuição do Prémio João Monjardino
+summary: Regulamento para atribuição do Prémio [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,15 +112,15 @@ O reconhecimento das atividades de investigação e desenvolvimento na área das
 
 A cooperação institucional é uma mais-valia para a promoção e o avanço do conhecimento científico, do desenvolvimento tecnológico e da inovação.
 
-A Fundação para a Ciência e Tecnologia, I. P. (FCT) em cooperação com a Fundação Francisco Pulido Valente (FFPV) instituem o Prémio João Monjardino (PJM) que tem como objetivo estimular a investigação, desenvolvimento experimental e inovação, no domínio das Ciências Biomédicas e da Saúde, através do reconhecimento do mérito de atividades de natureza científica e tecnológica realizadas neste domínio.
+A Fundação para a Ciência e Tecnologia, I. P. (FCT) em cooperação com a Fundação [nome] (FFPV) instituem o Prémio [nome] (PJM) que tem como objetivo estimular a investigação, desenvolvimento experimental e inovação, no domínio das Ciências Biomédicas e da Saúde, através do reconhecimento do mérito de atividades de natureza científica e tecnológica realizadas neste domínio.
 
 O presente regulamento tem em vista fixar um conjunto de regras, por forma a garantir uma correta avaliação das candidaturas que serão apresentadas no âmbito desta iniciativa.
 
 Assim, nos termos do artigo 98.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, foi publicitado o início do procedimento tendente à aprovação do presente regulamento, seguindo-se os ulteriores termos.
 
-Para efeitos do disposto no artigo 99.º do CPA, informa-se que os custos associados às medidas projetadas pelo presente regulamento circunscrevem-se à atribuição do Prémio João Monjardino, visando o mesmo estimular a investigação, desenvolvimento experimental e inovação, no domínio das Ciências Biomédicas e da Saúde, reconhecendo, para esse efeito, o mérito de atividades de natureza científica e tecnológica realizadas neste domínio por investigadores. Assim, o benefício que advirá para a comunidade científica e em especial para os jovens investigadores neste domínio, com a implementação deste regulamento ultrapassa largamente os custos associados.
+Para efeitos do disposto no artigo 99.º do CPA, informa-se que os custos associados às medidas projetadas pelo presente regulamento circunscrevem-se à atribuição do Prémio [nome], visando o mesmo estimular a investigação, desenvolvimento experimental e inovação, no domínio das Ciências Biomédicas e da Saúde, reconhecendo, para esse efeito, o mérito de atividades de natureza científica e tecnológica realizadas neste domínio por investigadores. Assim, o benefício que advirá para a comunidade científica e em especial para os jovens investigadores neste domínio, com a implementação deste regulamento ultrapassa largamente os custos associados.
 
-Assim, nos termos das alíneas b), f), g), h) e i), todas do n.º 2 do artigo 3.º do [Decreto-Lei n.º 55/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2013-260419), de 17 de abril e da alínea h) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual e após analisar e ponderar todos os contributos recebidos no âmbito do processo de consulta pública a que foi objeto o projeto do presente regulamento, nos termos do artigo 101.º do CPA, o Conselho Diretivo da FCT aprovou, por deliberação de 16 de junho de 2021, o presente Regulamento para atribuição do Prémio João Monjardino, que se rege pelos seguintes termos.
+Assim, nos termos das alíneas b), f), g), h) e i), todas do n.º 2 do artigo 3.º do [Decreto-Lei n.º 55/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2013-260419), de 17 de abril e da alínea h) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual e após analisar e ponderar todos os contributos recebidos no âmbito do processo de consulta pública a que foi objeto o projeto do presente regulamento, nos termos do artigo 101.º do CPA, o Conselho Diretivo da FCT aprovou, por deliberação de 16 de junho de 2021, o presente Regulamento para atribuição do Prémio [nome], que se rege pelos seguintes termos.
 
 ###### Artigo 1.º — Lei habilitante
 
@@ -126,7 +128,7 @@ O presente Regulamento é elaborado ao abrigo do disposto nas alíneas b), f), g
 
 ###### Artigo 2.º — Âmbito e objeto
 
-1 - A atribuição do Prémio João Monjardino, doravante designado por PJM, será concretizada na sequência da abertura de concurso, publicitado nas páginas online da Fundação para a Ciência e a Tecnologia, I. P. (FCT) e da Fundação Francisco Pulido Valente (FFPV) e, ainda, na imprensa escrita.
+1 - A atribuição do Prémio [nome], doravante designado por PJM, será concretizada na sequência da abertura de concurso, publicitado nas páginas online da Fundação para a Ciência e a Tecnologia, I. P. (FCT) e da Fundação [nome] (FFPV) e, ainda, na imprensa escrita.
 
 2 - O PJM reconhece, anualmente, um artigo científico numa área específica das Ciências Biomédicas e da Saúde indicada em Edital de abertura de concurso, que descreva os resultados da investigação realizada por um(a) investigador(a) com menos de 35 anos de idade à data de apresentação da candidatura, numa instituição do sistema científico e tecnológico nacional.
 

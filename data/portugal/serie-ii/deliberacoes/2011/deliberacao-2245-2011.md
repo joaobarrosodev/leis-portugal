@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -203,7 +205,7 @@ O conselho directivo do Instituto de Financiamento da Agricultura e Pescas, I. P
 
 2 - Delegar na presidente do conselho directivo, Ana Isabel Caeiro Paulino, com a faculdade de subdelegar, as competências para, conjuntamente com outro membro do conselho directivo, autorizarem as despesas e o pagamento previstas nos n.os 1.1 a 1.3 até aos limites de (euro) 200 000,00, (euro) 300 000,00 e (euro) 1 000 000,00, respectivamente.
 
-3 - Delegar nos vogais do conselho directivo, Luís Souto Barreiros, Fernando Manuel Fernandes Alves e João Carlos Mourão Pastorinho da Rosa com a faculdade de subdelegar, as competências para, individualmente:
+3 - Delegar nos vogais do conselho directivo, [nome], [nome] com a faculdade de subdelegar, as competências para, individualmente:
 
 3.1 - Autorizar as despesas com a aquisição de bens e serviços, no âmbito do orçamento de funcionamento, até ao limite de (euro) 100 000,00, nos termos da alínea b) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, aplicável por força da alínea f) do n.º 1 do artigo 14.º do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, em conjugação com o artigo 109.º do Código dos Contratos Públicos, aprovado por este último decreto-lei e republicado pelo [Decreto-Lei n.º 278/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), de 2 de Outubro, e alterado pela [Lei n.º 3/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-2010-614148), de 27 de Abril e [Decreto-Lei n.º 131/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2010-307201) de 14 de Dezembro;
 
@@ -213,11 +215,11 @@ O conselho directivo do Instituto de Financiamento da Agricultura e Pescas, I. P
 
 3.4 - Autorizar as despesas decorrentes de protocolos celebrados no âmbito das suas atribuições.
 
-4 - Delegar nos vogais do conselho directivo, Luís Souto Barreiros, Fernando Manuel Fernandes Alves e João Carlos Mourão Pastorinho da Rosa com a faculdade de subdelegar, as competências para, conjuntamente com outro vogal do conselho directivo, autorizarem as despesas previstas nos n.os 3.1. a 3.3. até aos limites de (euro) 150 000,00, (euro) 250 000,00 e (euro) 750 000,00, respectivamente.
+4 - Delegar nos vogais do conselho directivo, [nome], [nome] com a faculdade de subdelegar, as competências para, conjuntamente com outro vogal do conselho directivo, autorizarem as despesas previstas nos n.os 3.1. a 3.3. até aos limites de (euro) 150 000,00, (euro) 250 000,00 e (euro) 750 000,00, respectivamente.
 
-5 - Delegar na presidente do conselho directivo, Ana Isabel Caeiro Paulino e nos vogais, Luís Souto Barreiros, Fernando Manuel Fernandes Alves e João Carlos Mourão Pastorinho da Rosa com a faculdade de subdelegar, as competências para autorizar deslocações em serviço, qualquer que seja o meio de transporte, bem como o processamento dos correspondentes abonos ou despesas com a aquisição de bilhetes ou títulos de transporte e de ajudas de custo, antecipadas ou não, nos termos do [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de Abril, e do [Decreto-Lei n.º 192/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1995-484656), de 26 de Julho, ambos alterados pelo [Decreto-Lei n.º 137/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2010-306615), de 28 de Dezembro de 2010.
+5 - Delegar na presidente do conselho directivo, Ana Isabel Caeiro Paulino e nos vogais, [nome], [nome] com a faculdade de subdelegar, as competências para autorizar deslocações em serviço, qualquer que seja o meio de transporte, bem como o processamento dos correspondentes abonos ou despesas com a aquisição de bilhetes ou títulos de transporte e de ajudas de custo, antecipadas ou não, nos termos do [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de Abril, e do [Decreto-Lei n.º 192/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1995-484656), de 26 de Julho, ambos alterados pelo [Decreto-Lei n.º 137/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2010-306615), de 28 de Dezembro de 2010.
 
-6 - Delegar no vogal Luís Souto Barreiros, com a faculdade de subdelegar, as competências para:
+6 - Delegar no vogal [nome], com a faculdade de subdelegar, as competências para:
 
 6.1 - Dirigir, acompanhar e avaliar as actividades desenvolvidas pelo Departamento Jurídico e de Devedores (DJU) e pelo Departamento de Ajudas Directas (DAD);
 
@@ -227,7 +229,7 @@ O conselho directivo do Instituto de Financiamento da Agricultura e Pescas, I. P
 
 6.4 - Decidir a aplicação de coimas, admoestações, sanções acessórias ou arquivamentos dos processos de contra-ordenação, nos termos da alínea h) do n.º 2 do artigo 5.º do [Decreto-Lei n.º 87/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2007-520468), de 29 de Março até ao limite de (euro) 30 000,00, por beneficiário e, conjuntamente com outro membro do conselho directivo, até ao limite de (euro) 50 000,00, por beneficiário.
 
-7 - Delegar no vogal Fernando Manuel Fernandes Alves, com a faculdade de subdelegar, as competências para:
+7 - Delegar no vogal [nome], com a faculdade de subdelegar, as competências para:
 
 7.1 - Dirigir, acompanhar e avaliar as actividades desenvolvidas pelo Departamento Financeiro (DFI), pelo Gabinete de Auditoria (GAU) e pela Unidade do Fundo Florestal Permanente (UFFP);
 
@@ -245,7 +247,7 @@ O conselho directivo do Instituto de Financiamento da Agricultura e Pescas, I. P
 
 7.8 - Autorizar, no âmbito do orçamento de funcionamento, o pagamento de remunerações e de outras atribuições patrimoniais aos trabalhadores do IFAP, até ao limite de (euro)1 700 000,00 e, conjuntamente com outro membro do conselho directivo, até ao limite de (euro)3 100 000,00, bem como a dedução, aos referidos valores, dos descontos obrigatórios e voluntários e a entrega destes às referidas entidades.
 
-8 - Delegar no vogal João Carlos Mourão Pastorinho da Rosa, com a faculdade de subdelegar, as competências para:
+8 - Delegar no vogal [nome], com a faculdade de subdelegar, as competências para:
 
 8.1 - Dirigir, acompanhar e avaliar as actividades desenvolvidas pelo Departamento de Apoios ao Investimento (DAI), pelo Departamento de Apoios Comunitários na Região Autónoma da Madeira (DACM), pelo Departamento de Sistemas de Informação (DSI), e pelo Gabinete de Inovação e Qualidade (GIQ);
 

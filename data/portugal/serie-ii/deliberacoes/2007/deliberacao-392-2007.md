@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2440050:por
 title: Deliberação n.º 392/2007
 short_title: null
-summary: Nomeação de Isabel Maria Rodrigues Pereira como chefe de secção
+summary: Nomeação de [nome] como chefe de secção
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 392/2007
 
-Por deliberação do conselho de administração do Instituto de Oftalmologia do Dr. Gama Pinto de 24 de Janeiro de 2007, Isabel Maria Rodrigues Pereira, assistente administrativa especialista, escalão 1, índice 269, do quadro de pessoal dos Serviços de Acção Social da Universidade de Lisboa, foi nomeada, precedendo concurso, chefe de secção, escalão 1, índice 337, do quadro de pessoal do Instituto de Oftalmologia do Dr. Gama Pinto, com efeitos a 1 de Fevereiro de 2007. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Instituto de Oftalmologia do Dr. [nome] de 24 de Janeiro de 2007, [nome], assistente administrativa especialista, escalão 1, índice 269, do quadro de pessoal dos Serviços de Acção Social da Universidade de Lisboa, foi nomeada, precedendo concurso, chefe de secção, escalão 1, índice 337, do quadro de pessoal do Instituto de Oftalmologia do Dr. [nome], com efeitos a 1 de Fevereiro de 2007. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 7 de Fevereiro de 2007. - O Administrador-Delegado, J. Pereira Né.

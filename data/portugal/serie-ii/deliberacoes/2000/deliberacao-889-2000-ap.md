@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,40 +88,38 @@ Deliberação n.º 889/2000 - AP. - Por deliberação do conselho de administra�
 
 Autorizado o horário acrescido de 42 horas semanais, a partir de 1 de Abril de 2000, pelo período de seis meses, aos seguintes enfermeiros:
 
-Carla Isabel Ferreira Martins.
+[nome].
 
-Catarina Isabel de Sousa Rodrigues.
+[nome].
 
-Cecília Maria Bento da Silva.
+[nome].
 
-Isabel Faustino Balbino.
+[nome].
 
-Jorge Miguel Ferreira Marques.
+[nome].
 
-José Miguel Jesus Silva.
+[nome].
 
-Maria Hortense Mateus Bento.
+[nome].
 
-Maria João Silva Carvalho Santos.
+[nome].
 
-Maria Luísa Batista Pires Cardeal.
+[nome].
 
-Maria Ondina Pinto Ferreira Almeida da Silva.
+[nome].
 
-Mário José Paulo Silva Bem.
+[nome].
 
-Natália Ferrador Santos.
+[nome].
 
-Paula Jesus Mendonça Rodrigues.
+[nome].
 
-Paula Maria Abreu dos Santos Marques.
+[nome].
 
-Rui Pedro Fernandes da Silva.
+[nome].
 
-Susana Isabel Lima Nobre.
+[nome].
 
-Tânia Raquel Marques Rato.
+[nome].
 
-5 de Maio de 2000. - A Administradora-Delegada, Célia de
-
-Jesus Pina Pilão.
+5 de Maio de 2000. - A Administradora-Delegada, [nome].

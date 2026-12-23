@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:181975334:por
 title: Deliberação n.º 463/2022
 short_title: null
-summary: Nomeação, em regime de substituição, da licenciada Maria Teresa Lourenço de Melo Campelo Bairrão Oleiro no cargo
-  de diretora do Departamento de Gestão e Financiamento de Prestações de Saúde
+summary: Nomeação, em regime de substituição, da licenciada [nome] no cargo de diretora do Departamento de Gestão e Financiamento
+  de Prestações de Saúde
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Com a vacatura do cargo de Diretor do Departamento de Gestão e Financiamento de
 
 Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P., na reunião de 31 de março, deliberou:
 
-1 - Nomear em regime de substituição a licenciada Maria Teresa Lourenço de Melo Campelo Bairrão Oleiro no cargo de Diretora do Departamento de Gestão e Financiamento de Prestações de Saúde da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
+1 - Nomear em regime de substituição a licenciada [nome] no cargo de Diretora do Departamento de Gestão e Financiamento de Prestações de Saúde da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
 
 2 - A presente nomeação produz efeitos a 01 de abril de 2022.
 
@@ -113,24 +115,6 @@ Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P
 
 ## ANEXO — Nota curricular
 
-Maria Teresa Lourenço de Melo Campelo Bairrão Oleiro.
-
-Nasceu em Lisboa em 29-07-1957.
-
-Licenciada em História, pela Faculdade de Letras da Universidade de Lisboa, iniciou a sua carreira profissional no Ministério da Saúde e desenvolveu quase toda a sua atividade na Administração Pública/Ministério da Saúde.
-
-Começou por trabalhar na ARS LVT, sendo o seu lugar de quadro de Assessora Principal na Secretaria-Geral do Ministério da Saúde.
-
-Foi membro de gabinetes ministeriais do Ministério da Saúde, (1983-1985; 1995-1999; 2001-2002; 2005-2008; 2008-2009).
-
-Entre 1999 e 2000 foi ainda adjunta e substituta do chefe de gabinete da Ministra da Igualdade, durante a presidência portuguesa da UE, integrando o Grupo de trabalho interministerial para a Estratégia de Lisboa.
-
-Tem experiência de Fundos Estruturais tendo ingressado no Instituto de Gestão do Fundo Social Europeu, onde exerceu funções de Diretora de Unidade do Instituto de Gestão do Fundo Social Europeu, de abril de 2000 a março de 2005 e Chefe de projeto do Programa Operacional de Assistência Técnica do QCA III, eixo prioritário Fundo Social Europeu, de 2 de novembro 2000 a 2005.
-
-Entre 2010 e 2012, foi vogal do Conselho Diretivo do Instituto Nacional de Administração.
-
-Foi chefe de Gabinete do Presidente do Conselho Económico e Social entre 2016 e 2020.
-
-Integra o DPS desde setembro de 2020.
+[…]
 
 315192055

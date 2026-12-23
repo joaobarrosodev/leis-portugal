@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1919/2011
 
-Por ter saído com inexactidão o [Despacho n.º 13511/2011](https://diariodarepublica.pt/dr/detalhe/despacho/13511-2011-2580369), publicado no Diário da República, 2.ª série, n.º 194, de 10 de Outubro de 2011, referente à delegação e subdelegação de poderes na Directora de Unidade de Desenvolvimento Social, Licenciada Maria da Conceição Abreu França, rectifica-se que onde se lê:
+Por ter saído com inexactidão o [Despacho n.º 13511/2011](https://diariodarepublica.pt/dr/detalhe/despacho/13511-2011-2580369), publicado no Diário da República, 2.ª série, n.º 194, de 10 de Outubro de 2011, referente à delegação e subdelegação de poderes na Directora de Unidade de Desenvolvimento Social, Licenciada [nome], rectifica-se que onde se lê:
 
 «3.30 - Autorização para o pagamento de alojamento e rendas de casa para pessoas e famílias em situação de desalojamento e emergência social;»
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 358/2005 (2.ª série)
 
-Portaria n.º 358/2005 (2.ª série). - O tenente-coronel PILAV, NIP 062305 K, Rui José dos Santos Pedroso Pinheiro de Freitas desempenhou as exigentes funções de meu assessor militar da Força Aérea, no Ministério da Defesa Nacional, cargo que cumpriu com elevadíssima dedicação e zelo.
+Portaria n.º 358/2005 (2.ª série). - O tenente-coronel PILAV, NIP [número] K, [nome] desempenhou as exigentes funções de meu assessor militar da Força Aérea, no Ministério da Defesa Nacional, cargo que cumpriu com elevadíssima dedicação e zelo.
 
 Ao longo do período em que me assessorou, demonstrou sempre um elevado sentido de responsabilidade e um oportuno espírito de colaboração. Militar dotado de invulgares características pessoais, manifestou sempre, de forma agradável e simpática, uma disponibilidade total para a resolução dos problemas difíceis e por vezes sensíveis relacionados com os programas de reequipamento em curso para a Força Aérea Portuguesa.
 
@@ -96,8 +98,8 @@ A elevada experiência profissional, a exemplar carreira militar e as caracterí
 
 Ao longo do período que me assessorou, foram notórios o empenho permanente, a dedicação exclusiva e a total disponibilidade, manifestando sempre um elevado sentido de Estado na forma como preparou e conduziu os assuntos da sua área de especialidade.
 
-Por tudo isto, é da mais elementar justiça louvar o tenente-coronel PILAV Rui José dos Santos Pedroso Pinheiro de Freitas, e assim dar público testemunho do meu apreço e da minha gratidão pelos elevadíssimos serviços prestados como meu assessor militar da Força Aérea, pela forma inexcedível como preparou os assuntos da sua área de responsabilidade e pela conduta leal, competente e de extrema dedicação com que sempre pautou o seu empenho, resultando honra e lustre para a Força Aérea Portuguesa, a Defesa Nacional, as Forças Armadas e o País, pelo que classifico os serviços por si prestados como extraordinários, relevantes e distintíssimos.
+Por tudo isto, é da mais elementar justiça louvar o tenente-coronel PILAV [nome], e assim dar público testemunho do meu apreço e da minha gratidão pelos elevadíssimos serviços prestados como meu assessor militar da Força Aérea, pela forma inexcedível como preparou os assuntos da sua área de responsabilidade e pela conduta leal, competente e de extrema dedicação com que sempre pautou o seu empenho, resultando honra e lustre para a Força Aérea Portuguesa, a Defesa Nacional, as Forças Armadas e o País, pelo que classifico os serviços por si prestados como extraordinários, relevantes e distintíssimos.
 
-Assim, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos dos artigos 25.º, 31.º e 62.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de serviços distintos de prata o tenente-coronel PILAV Rui José dos Santos Pedroso Pinheiro de Freitas.
+Assim, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos dos artigos 25.º, 31.º e 62.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de serviços distintos de prata o tenente-coronel PILAV [nome].
 
 8 de Março de 2005. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

@@ -4,7 +4,7 @@ id: pt:dre:858196382:por
 title: Declaração de Retificação n.º 234/2024/2
 short_title: null
 summary: Retifica o Aviso n.º 4667/2024/2, publicado no Diário da República, 2.ª série, n.º 45, de 4 de março de 2024, respeitante
-  a Filipe Gonçalves Dias Mateus.
+  a [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 234/2024/2
 
-Por ter sido publicado com inexatidão o [Aviso n.º 4667/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/4667-2024-854050550) no Diário da República, 2.ª série, n.º 45, de 4 de março de 2024, mediante declaração da entidade emitente, assim se retifica que onde se lê "Filipe Gonçalves Alves Mateus" deve ler-se "Filipe Gonçalves Dias Mateus".
+Por ter sido publicado com inexatidão o [Aviso n.º 4667/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/4667-2024-854050550) no Diário da República, 2.ª série, n.º 45, de 4 de março de 2024, mediante declaração da entidade emitente, assim se retifica que onde se lê "[nome]" deve ler-se "[nome]".
 
 12 de março de 2024. - O Vogal do Conselho Diretivo da ARSC, I. P., Mário Manuel Guedes Teixeira Ruivo.
 

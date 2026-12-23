@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 72/2001 - AP. - Por deliberação do conselho de administração de 1 de Setembro de 2000:
 
-Célia Maria Vieira Martins Marta - nomeada, precedendo concurso, por urgente conveniência de serviço, com efeitos a partir de 6 de Setembro de 2000, para o quadro deste Hospital, técnica de 2.ª classe de análises clínicas.
+[nome] - nomeada, precedendo concurso, por urgente conveniência de serviço, com efeitos a partir de 6 de Setembro de 2000, para o quadro deste Hospital, técnica de 2.ª classe de análises clínicas.
 
 30 de Novembro de 2000. - O Administrador-Delegado, Carlos Alberto.

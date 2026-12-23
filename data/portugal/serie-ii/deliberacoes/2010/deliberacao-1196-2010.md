@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,63 +86,63 @@ validation:
 
 No uso de competência delegada foi autorizada por despacho da Enfermeira Directora de 6 de Dezembro de 2009:
 
-Olga Regina Fernandes Duarte Ribeiro, Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de seis meses, com efeitos a 6 de Dezembro de 2009.
+[nome], Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de seis meses, com efeitos a 6 de Dezembro de 2009.
 
 No uso de competência delegada foi autorizada por despacho da Enfermeira Directora de 22 de Abril de 2010:
 
-Sandra Cristina Silva Neves, Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado neste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de seis meses, com efeitos a 4 de Fevereiro de 2010.
+[nome], Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado neste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de seis meses, com efeitos a 4 de Fevereiro de 2010.
 
 No uso de competência delegada foram autorizados por despacho da Enfermeira Directora de 23 de Abril de 2010:
 
-Ana Margarida Cruz Santos, Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 1 de Fevereiro de 2010.
+[nome], Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 1 de Fevereiro de 2010.
 
-Maria Elisabete Pires Gaspar, Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 3 de Março de 2010.
+[nome], Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 3 de Março de 2010.
 
-Maria Manuel Coelho Tomé, Enfermeira Chefe em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 13 de Março de 2010.
+[nome], Enfermeira Chefe em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 13 de Março de 2010.
 
-Ana Maria Almeida Carvalho Loureiro e Teresa Sofia Nabias Pena, Enfermeiras Graduadas em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada as manutenções de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 27 de Março de 2010.
+[nome], Enfermeiras Graduadas em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada as manutenções de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 27 de Março de 2010.
 
-Luís Miguel Pereira Neto, Enfermeiro Graduado em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 1 de Abril de 2010.
+[nome], Enfermeiro Graduado em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 1 de Abril de 2010.
 
-Maria Manuela Aniceto Flores Duarte Silva, Enfermeira Chefe em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 7 de Abril de 2010.
+[nome], Enfermeira Chefe em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 7 de Abril de 2010.
 
-Maria Manuela Proença Silveira Amaral Gomes, Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de seis meses, com efeitos a 7 de Abril de 2010.
+[nome], Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de seis meses, com efeitos a 7 de Abril de 2010.
 
-Ana Maria Farias Marques Santos Pereira Oliveira, Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de seis meses, com efeitos a 14 de Abril de 2010.
+[nome], Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de seis meses, com efeitos a 14 de Abril de 2010.
 
-Ana Cristina Silva Nunes, Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 1 de Maio de 2010.
+[nome], Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 1 de Maio de 2010.
 
-Isabel Filipa Martins Bispo Macedo Oliveira, Enfermeira Chefe em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 1 de Maio de 2010.
+[nome], Enfermeira Chefe em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 1 de Maio de 2010.
 
-Célia Maria Martins Santos Grades, Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 8 de Maio de 2010.
+[nome], Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 8 de Maio de 2010.
 
 No uso de competência delegada foi autorizada por despacho da Enfermeira Directora de 24 de Abril de 2010:
 
-Maria Teresa Mata Prista Lucas, Enfermeira Chefe em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 1 de Abril de 2010.
+[nome], Enfermeira Chefe em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 1 de Abril de 2010.
 
 No uso de competência delegada foram autorizados por despacho da Enfermeira Directora de 27 de Abril de 2010:
 
-Ana Cristina Fonseca Fernandes Ritto, Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 17 de Março de 2010.
+[nome], Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 17 de Março de 2010.
 
-Maria Fátima Correia Morais, Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 6 de Maio de 2010.
+[nome], Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 6 de Maio de 2010.
 
-Júlio Brito Pinto Ascensão, Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 25 de Maio de 2010.
+[nome], Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 25 de Maio de 2010.
 
-Magda Cátia Santos Melo Soares, Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 11 de Junho de 2010.
+[nome], Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 11 de Junho de 2010.
 
 No uso de competência delegada foi autorizada por despacho da Enfermeira Directora de 30 de Abril de 2010:
 
-Sara Alexandra Bruno Moncarcha Robalo, Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de seis meses, com efeitos a 7 de Abril de 2010.
+[nome], Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de seis meses, com efeitos a 7 de Abril de 2010.
 
 No uso de competência delegada foi autorizado por despacho da Enfermeira Directora de 6 de Maio de 2010:
 
-Paulo Jorge Calado Santos Grades, Enfermeiro Graduado em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 10 de Maio de 2010.
+[nome], Enfermeiro Graduado em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 10 de Maio de 2010.
 
 No uso de competência delegada foram autorizados por despacho da Enfermeira Directora de 20 de Maio de 2010:
 
-Rosália Conceição Palma Pires, Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 20 de Maio de 2010.
+[nome], Enfermeira Graduada em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 20 de Maio de 2010.
 
-Rui Manuel Ribeiro Henriques e Elsa Maria Santos Trigoso Wong, Enfermeiros Graduados em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 1 de Junho de 2010.
+[nome], Enfermeiros Graduados em regime de contrato de trabalho em funções públicas por tempo indeterminado deste Centro - foi autorizada a manutenção de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 1 de Junho de 2010.
 
 05/07/2010. - A Secretária-Geral, Carla Paulo Henriques.
 

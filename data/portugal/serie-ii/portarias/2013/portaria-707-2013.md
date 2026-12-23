@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3238302:por
 title: Portaria n.º 707/2013
 short_title: null
-summary: Nomeação do Tenente-Coronel INF Jorge Manuel dos Reis Gamito Torres
+summary: Nomeação do Tenente-Coronel INF [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: partially_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ validation:
 
 # Portaria n.º 707/2013
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea b) do n.º 1 do artigo 1.º e dos artigos 3.º, 7.º, 8.º e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, com as alterações introduzidas pelos Decretos-[Lei n.º 95/85](https://diariodarepublica.pt/dr/detalhe/lei/95-1985-261709), de 3 de abril, e 62/90, de 20 de fevereiro, e nos termos da Portaria n.º 496/13, de 3 de julho, nomear o tenente-coronel INF (11957487) Jorge Manuel dos Reis Gamito Torres para o cargo de "Oficial de Ligação na Missão Militar junto da OTAN e da UE", a fim de desempenhar funções na Missão Permanente de Portugal junto das Nações Unidas (MPPONU), em Nova Iorque, Estados Unidos da América.
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea b) do n.º 1 do artigo 1.º e dos artigos 3.º, 7.º, 8.º e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, com as alterações introduzidas pelos Decretos-[Lei n.º 95/85](https://diariodarepublica.pt/dr/detalhe/lei/95-1985-261709), de 3 de abril, e 62/90, de 20 de fevereiro, e nos termos da Portaria n.º 496/13, de 3 de julho, nomear o tenente-coronel INF ([número]) [nome] para o cargo de "Oficial de Ligação na Missão Militar junto da OTAN e da UE", a fim de desempenhar funções na Missão Permanente de Portugal junto das Nações Unidas (MPPONU), em Nova Iorque, Estados Unidos da América.
 
 Nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, a duração normal da comissão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

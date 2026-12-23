@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1138879596:por
 title: Despacho (extrato) n.º 8074/2026
 short_title: null
-summary: Autorizo a renovação da comissão de serviço da licenciada Rute Isabel da Silva Fialho.
+summary: Autorizo a renovação da comissão de serviço da licenciada [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Despacho (extrato) n.º 8074/2026
 
-Por despacho do Presidente do Instituto Politécnico de Lisboa de 01.06.2026, foi autorizada a renovação da Comissão de Serviço, pelo período de três anos com efeitos a partir de 10.07.2026, ao abrigo do disposto no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476) de 15 de janeiro, republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045) de 22 de dezembro, e alteradas pelas Leis n.os68/2013 de 29 de agosto, e 128/2015 de 3 de setembro, com a Licenciada Rute Isabel da Silva Fialho, Dirigente de nível intermédio de 4.º grau para Divisão Administrativa - Serviços de Apoio Logístico da Escola Superior de Teatro e Cinema, Unidade Orgânica deste Instituto.
+Por despacho do Presidente do Instituto Politécnico de Lisboa de 01.06.2026, foi autorizada a renovação da Comissão de Serviço, pelo período de três anos com efeitos a partir de 10.07.2026, ao abrigo do disposto no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476) de 15 de janeiro, republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045) de 22 de dezembro, e alteradas pelas Leis n.os68/2013 de 29 de agosto, e 128/2015 de 3 de setembro, com a Licenciada [nome], Dirigente de nível intermédio de 4.º grau para Divisão Administrativa - Serviços de Apoio Logístico da Escola Superior de Teatro e Cinema, Unidade Orgânica deste Instituto.
 
 15.06.2026. - A Vice-Presidente do IPL, Prof.ª Doutora Maria Carlos Annes.
 

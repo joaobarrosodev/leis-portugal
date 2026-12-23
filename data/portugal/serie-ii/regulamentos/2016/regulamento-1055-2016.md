@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ O Plano de Desenvolvimento Social de Vila Nova de Gaia estabeleceu um conjunto d
 
 Na sequência do Programa de Apoio Municipal de Emergência Social, o Município prestou apoio aos agregados familiares mais desfavorecidos de Vila Nova de Gaia, assegurando, entre outros, o pagamento de despesas de renda, luz, água, eletricidade, bens de primeira necessidade, despesas de saúde e de educação a pessoas em situação de carência financeira devidamente comprovada.
 
-A crise socioeconómica que se vive no País não se encontra ainda ultrapassada, subsistindo, pois, em Vila Nova de Gaia, inúmeras situações de carência e emergência social que importa resolver de forma integrada e em articulação com a Rede Social, nomeadamente, as que afetaram de forma abrupta as classes médias.
+A crise socioeconómica que se vive no [morada] não se encontra ainda ultrapassada, subsistindo, pois, em Vila Nova de Gaia, inúmeras situações de carência e emergência social que importa resolver de forma integrada e em articulação com a Rede Social, nomeadamente, as que afetaram de forma abrupta as classes médias.
 
 A crise dos últimos anos fez emergir um conjunto de grupos sociais e agregados com novas formas de empobrecimento e novos modelos de vulnerabilização social, outrora classes médias (classes médias-médias ou classes médias-baixas), cuja realidade, modos de vida e perceções subjetivas da pobreza são substancialmente distintas das velhas formas de pobreza vivenciadas ao longo de décadas em Portugal.
 
@@ -444,7 +446,7 @@ c) Entrega gratuita anual de parte dos livros do 3.º ciclo (do 7.º ao 9.º ano
 
 d) Criação do Banco Municipal de Livros escolares.
 
-5 - A Câmara Municipal de Gaia procurará, ainda, promover e, ou, participar no programa denominado «Cantinho do Estudo» destinado a favorecer a igualdade de oportunidades de acesso e êxito escolar das crianças e alunos pertencentes a famílias de mais baixos recursos socioeconómicos de cada uma das Freguesias de Vila Nova de Gaia, mediante a qualificação das condições básicas de alojamento e estudo nas respetivas habitações.
+5 - A Câmara Municipal de Gaia procurará, ainda, promover e, ou, participar no programa denominado «[nome]» destinado a favorecer a igualdade de oportunidades de acesso e êxito escolar das crianças e alunos pertencentes a famílias de mais baixos recursos socioeconómicos de cada uma das Freguesias de Vila Nova de Gaia, mediante a qualificação das condições básicas de alojamento e estudo nas respetivas habitações.
 
 6 - Para efeitos do disposto no n.º anterior a Câmara deverá estabelecer, preferencialmente, parcerias com as Freguesias e respetivos Agrupamentos de Escolas e com quaisquer entidades públicas ou privadas que pretendam comparticipar financeiramente tais programas no quadro da respetiva política de responsabilidade social.
 

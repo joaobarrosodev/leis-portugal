@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,8 +87,8 @@ validation:
 
 Passagem à situação de reforma
 
-Declara-se que fique sem efeito na Portaria n.º 184/2013 publicada no Diário da República 2.ª série, n.º 67 de 5 de abril de 2013 a passagem à situação de reforma do TCor 61372874 José Henrique Neto Pires.
+Declara-se que fique sem efeito na Portaria n.º 184/2013 publicada no Diário da República 2.ª série, n.º 67 de 5 de abril de 2013 a passagem à situação de reforma do TCor [número] [nome].
 
-29 de abril de 2013. - Por delegação do Diretor de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva, Reforma e Disponibilidade, Jorge Ferreira de Brito, COR INF.
+29 de abril de 2013. - Por delegação do Diretor de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva, Reforma e Disponibilidade, [nome], COR INF.
 
 206929302

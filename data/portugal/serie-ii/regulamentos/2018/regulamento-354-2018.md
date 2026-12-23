@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ validation:
 
 # Regulamento n.º 354/2018
 
-Pedro Miguel Magalhães Ribeiro, licenciado em economia e Presidente da Câmara Municipal do Cartaxo: torna público que, em sessão ordinária, realizada no dia 27 de fevereiro de 2018, a Assembleia Municipal do Cartaxo aprovou, sob proposta da Câmara Municipal, na sua reunião ordinária, realizada em 04 de dezembro de 2017, o Regulamento Municipal de Uso do Fogo e Limpeza de Terrenos, que a seguir se transcreve na íntegra e que entrará em vigor no dia útil seguinte ao da sua publicação na 2.ª série do Diário da República.
+[nome], licenciado em economia e Presidente da Câmara Municipal do Cartaxo: torna público que, em sessão ordinária, realizada no dia 27 de fevereiro de 2018, a Assembleia Municipal do Cartaxo aprovou, sob proposta da Câmara Municipal, na sua reunião ordinária, realizada em 04 de dezembro de 2017, o Regulamento Municipal de Uso do Fogo e Limpeza de Terrenos, que a seguir se transcreve na íntegra e que entrará em vigor no dia útil seguinte ao da sua publicação na 2.ª série do Diário da República.
 
 Mais faz saber que o regulamento se encontra disponível na página eletrónica do Município de Cartaxo em www.cm-cartaxo.pt
 

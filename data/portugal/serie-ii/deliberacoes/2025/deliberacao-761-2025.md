@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:921436613:por
 title: Deliberação n.º 761/2025
 short_title: null
-summary: Delegação de competências do Conselho Geral no Dr. Jorge Humberto Bonifácio, no Dr. Ivo de Almeida, na Dr.ª Ana Rita
-  Babo Pinto, no Dr. Carlos Mateus, na Dr.ª Marta Pinto Figueira, na Dr.ª Felícia Mourinha Ramalho, na Dr.ª Ágata Bulha, na
-  Dr.ª Judith Minas, no Dr. Bernardo Tranquada Gomes e no Dr. Clélio Toste de Meneses.
+summary: Delegação de competências do Conselho Geral no Dr. [nome], no Dr. [nome], na Dr.ª [nome], no Dr. [nome], na Dr.ª
+  [nome], na Dr.ª [nome], na Dr.ª [nome], na Dr.ª [nome], no Dr. [nome] e no Dr. [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,21 +103,21 @@ validation:
 
 O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 4 de junho de 2025, deliberou, por unanimidade, ao abrigo das disposições conjugadas do n.º 1, do artigo 44.º, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e do n.º 2, do artigo 46.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 9 de setembro, com a redação que lhe foi conferida pela [Lei n.º 6/2024](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), de 19 de janeiro, delegar, a competência conferida ao Conselho Geral, pela alínea f), do n.º 1, do artigo 46.º do EOA, para proceder à inscrição dos Advogados e Advogados Estagiários, bem como, para decidir sobre os pedidos de suspensão de inscrição requeridos por Advogados nos termos do n.º 3, do artigo 46.º do Regulamento de Inscrição de Advogados e Advogados Estagiários - [Regulamento n.º 913-C/2015](https://diariodarepublica.pt/dr/detalhe/regulamento/913-c-2015-72963318), de 28 de dezembro, nos seguintes Vogais do Conselho Geral:
 
-1) Senhor Dr. Jorge Humberto Bonifácio e Senhor Dr. Ivo de Almeida, para as inscrições no âmbito do Conselho Regional de Lisboa;
+1) Senhor Dr. [nome] e Senhor Dr. [nome], para as inscrições no âmbito do Conselho Regional de Lisboa;
 
-2) Senhora Dr.ª Ana Rita Babo Pinto e Senhor Dr. Carlos Mateus, para as inscrições no âmbito do Conselho Regional do Porto;
+2) Senhora Dr.ª [nome] Dr. [nome], para as inscrições no âmbito do Conselho Regional do Porto;
 
-3) Senhora Dr.ª Marta Pinto Figueira, para as inscrições no âmbito do Conselho Regional de Coimbra;
+3) Senhora Dr.ª [nome], para as inscrições no âmbito do Conselho Regional de Coimbra;
 
-4) Senhora Dr.ª Felícia Mourinha Ramalho, para as inscrições no âmbito do Conselho Regional de Évora;
+4) Senhora Dr.ª [nome], para as inscrições no âmbito do Conselho Regional de Évora;
 
-5) Senhora Dr.ª Ágata Bulha e Senhora Dra. Judith Minas, para as inscrições no âmbito do Conselho Regional de Faro;
+5) Senhora Dr.ª [nome] e Senhora Dra. [nome], para as inscrições no âmbito do Conselho Regional de Faro;
 
-6) Senhor Dr. Bernardo Tranquada Gomes, para as inscrições no âmbito do Conselho Regional da Madeira;
+6) Senhor Dr. [nome], para as inscrições no âmbito do Conselho Regional da Madeira;
 
-7) Senhor Dr. Clélio Toste de Meneses, para as inscrições no âmbito do Conselho Regional dos Açores.
+7) Senhor Dr. [nome], para as inscrições no âmbito do Conselho Regional dos Açores.
 
-Mais deliberou, ratificar todos os atos que no âmbito das competências ora delegadas, tenham sido praticados pelo Senhor Vogal do Conselho Geral, Dr. Bernardo Tranquada Gomes.
+Mais deliberou, ratificar todos os atos que no âmbito das competências ora delegadas, tenham sido praticados pelo Senhor Vogal do Conselho Geral, Dr. [nome].
 
 6 de junho de 2025. - O Presidente do Conselho Geral, João Massano.
 

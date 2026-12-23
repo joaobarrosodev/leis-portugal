@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ validation:
 
 Resolução n.º 39/2001 (2.ª série). - Nos termos do n.º 1 do artigo 9.º dos Estatutos do Instituto de Seguros de Portugal (ISP), aprovados pelo [Decreto-Lei n.º 251/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-1997-659506), de 26 de Setembro, o presidente e os demais membros do conselho directivo são nomeados pelo Conselho de Ministros, sob proposta do Ministro das Finanças, por um período de três anos, de entre indivíduos com reconhecida capacidade e competência no âmbito das atribuições do ISP.
 
-Tendo presente que o tempo do mandato para que havia sido nomeado o Dr. Luís Domingos Silva Morais já expirou, é necessário proceder à respectiva exoneração.
+Tendo presente que o tempo do mandato para que havia sido nomeado o Dr. [nome] já expirou, é necessário proceder à respectiva exoneração.
 
 Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar o Dr. Luís Domingos Silva Morais do cargo de vogal do conselho directivo do Instituto de Seguros de Portugal, devido ao termo do mandato.
+1 - Exonerar o Dr. [nome] do cargo de vogal do conselho directivo do Instituto de Seguros de Portugal, devido ao termo do mandato.
 
 2 - A presente resolução produz efeitos reportados à data da sua aprovação.
 

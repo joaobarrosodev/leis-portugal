@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1625490:por
 title: Deliberação n.º 36/2008
 short_title: null
-summary: Acumulação de funções privadas do Dr. Fernando Bento
+summary: Acumulação de funções privadas do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de administração do Hospital Distrital da Figueira da Foz, EPE de 11/12/07:
 
-- Fernando Mendes Roseiro Bento, Assistente Graduado de Ortopedia do extinto quadro de pessoal do Hospital Distrital da Figueira da Foz - autorizado a acumular funções privadas nas seguintes Instituições:
+- [nome], Assistente Graduado de Ortopedia do extinto quadro de pessoal do Hospital Distrital da Figueira da Foz - autorizado a acumular funções privadas nas seguintes Instituições:
 
 - CLINIGRANDE, Marinha Grande
 

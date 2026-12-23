@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 33/2004 - AP. - Por deliberação do conselho de administração do Hospital Distrital de Lagos de 19 de Novembro de 2003:
 
-Lina Maria Gomes Ramos Malveiro, técnica profissional de 2.ª classe - nomeada, após concurso interno de ingresso, em comissão de serviço, estagiária da carreira técnica, área de contabilidade e administração, do quadro de pessoal deste Hospital, ficando exonerada do lugar que ocupa à data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica profissional de 2.ª classe - nomeada, após concurso interno de ingresso, em comissão de serviço, estagiária da carreira técnica, área de contabilidade e administração, do quadro de pessoal deste Hospital, ficando exonerada do lugar que ocupa à data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 27 de Novembro de 2003. - A Administradora-Delegada, Anabela Chau.

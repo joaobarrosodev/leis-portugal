@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Portaria n.º 655/2003 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo de estabelecido da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por diuturnidade, ao posto de subtenente as aspirantes da classe de técnicos superiores navais em regime de contrato, que satisfazem as condições gerais e especiais de promoção fixadas respectivamente no artigo 56.º e na alínea a) do n.º 1 do artigo 60.º do mencionado Estatuto, a contar de 27 de Fevereiro de 2003, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto:
 
-9100202, Cristina Neves Ferreira da Silva.
+[número], [nome].
 
-9100102, Ana Rita Rosado da Palma Rosa.
+[número], [nome].
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da 9101001, subtenente da classe de técnicos superiores navais em regime de contrato Rita de Azevedo do Amaral Domingos.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da [número], subtenente da classe de técnicos superiores navais em regime de contrato [nome].
 
 7 de Maio de 2003. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

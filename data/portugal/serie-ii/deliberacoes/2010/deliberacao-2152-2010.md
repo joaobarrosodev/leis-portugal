@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,12 +106,12 @@ Assim, o Conselho Directivo do IMTT, em reunião ordinária, realizada em 2010-0
 
 4 - Os registos das inspecções técnicas de veículos armazenados em suporte digital devem ainda garantir que toda a informação se encontre armazenada num ou mais computadores do CITV/entidade detentora de centro, nomeadamente em disco rígido, ou outro suporte similar, permitindo um acesso e consulta rápida.
 
-5 - Semanalmente, deve ser efectuada uma cópia de todos os dados para suporte físico digital não alterável, nomeadamente, em CD, DVD, Blue Ray, ou outro suporte similar, a qual, por razões de segurança, deverá ser guardada em local diverso e distante das instalações do CITV onde se encontram os registos das inspecções técnicas de veículos.
+5 - Semanalmente, deve ser efectuada uma cópia de todos os dados para suporte físico digital não alterável, nomeadamente, em CD, DVD, [nome], ou outro suporte similar, a qual, por razões de segurança, deverá ser guardada em local diverso e distante das instalações do CITV onde se encontram os registos das inspecções técnicas de veículos.
 
 6 - Para efeitos de acompanhamento, controlo e fiscalização, devem as entidades manter arquivados, pelo período mínimo regulamentado, os registos de todos os relatórios com os resultados das inspecções técnicas realizadas que se encontrem armazenados em suporte digital.
 
 7 - O conteúdo da presente deliberação entra em vigor no dia seguinte ao da sua publicação.
 
-8 de Julho de 2010 - O Vogal, Jorge Batista e Silva, Presidente do IMTT, I. P., nos termos do artigo 15.º do Código do Procedimento Administrativo.
+8 de Julho de 2010 - O Vogal, [nome], Presidente do IMTT, I. P., nos termos do artigo 15.º do Código do Procedimento Administrativo.
 
 203952122

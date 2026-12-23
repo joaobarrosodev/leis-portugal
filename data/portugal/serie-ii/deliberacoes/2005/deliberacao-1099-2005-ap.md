@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,24 +88,24 @@ Deliberação n.º 1099/2005 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Felgueiras:
 
-Catarina Sofia Vieira Magalhães Alves - início em 23 de Agosto de 2004.
+[nome] - início em 23 de Agosto de 2004.
 
-Fernando César Lima Costa - início em 19 de Agosto de 2004.
+[nome] - início em 19 de Agosto de 2004.
 
-Mara Patrícia Moura Maia - início em 6 de Setembro de 2004.
+[nome] - início em 6 de Setembro de 2004.
 
-Marisa Cunha Prado Ramos - início em 6 de Setembro de 2004.
+[nome] - início em 6 de Setembro de 2004.
 
-Patrícia Angelina Azevedo Sousa Ferreira Leite - início em 30 de Setembro de 2004.
+[nome] - início em 30 de Setembro de 2004.
 
-Pedro Manuel Marques Guilherme - início em 23 de Agosto de 2004.
+[nome] - início em 23 de Agosto de 2004.
 
-Susana Irene Carvalho Macedo - início em 8 de Setembro de 2004.
+[nome] - início em 8 de Setembro de 2004.
 
-Susana Manuela Barbosa Ferreira - início em 20 de Setembro de 2004.
+[nome] - início em 20 de Setembro de 2004.
 
 Centro de Saúde de Soares dos Reis e Oliveira do Douro - Unidade de Soares dos Reis:
 
-Márcia Isabel Oliveira Santos - início em 7 de Setembro de 2004.
+[nome] - início em 7 de Setembro de 2004.
 
 23 de Fevereiro de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

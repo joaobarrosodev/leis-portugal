@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2056774:por
 title: Portaria n.º 547/2011
 short_title: null
-summary: Promoção ao posto de ASPOF da ASPOFG TOCC 137638-B, Ana Cláudia Paiva Dinis
+summary: Promoção ao posto de [nome] [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,12 +96,12 @@ Manda o Chefe do Estado-Maior da Força Aérea, que o militar destinado ao regim
 
 TOCC:
 
-ASPOFG TOCC137638 B Ana Cláudia Paiva Dinis BA5
+ASPOFG TOCC137638 B [nome] BA5
 
-Fica colocado na lista de antiguidade imediatamente à esquerda do ASPOF TOCC 137640-D Joana Rita de Brito Beldade do CA.
+Fica colocado na lista de antiguidade imediatamente à esquerda do ASPOF TOCC [número] [nome].
 
 Conta a antiguidade e os efeitos administrativos desde 17JUL2010.
 
-6 de Abril de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o TGEN CPESFA, Carlos José Tia, TGEN/PILAV.
+6 de Abril de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o TGEN CPESFA, [nome], TGEN/PILAV.
 
 204683059

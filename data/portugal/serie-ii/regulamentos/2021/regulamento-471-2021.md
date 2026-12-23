@@ -37,7 +37,9 @@ entry_into_force:
     a ordem sequencial de submissão e apreciação dos pedidos prevista no n.º 3 do artigo 4.º, '
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 # Regulamento n.º 471/2021
 
-Isaltino Afonso Morais, licenciado em Direito, presidente da Câmara Municipal de Oeiras
+[nome], licenciado em Direito, presidente da Câmara Municipal de Oeiras
 
 Faz público que a Assembleia Municipal de Oeiras aprovou na sessão ordinária n.º 2, realizada em 27 de abril de 2021, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º da Lei n.º 75/13, de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 07 de abril de 2021, o Regulamento de Apoio Extraordinário à Recuperação da Atividade Económica no Concelho de Oeiras no âmbito da Pandemia COVID-19 e que seguidamente se transcreve:
 

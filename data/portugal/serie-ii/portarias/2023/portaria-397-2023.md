@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ A Agência para o Investimento e Comércio Externo de Portugal, E. P. E., abrevi
 
 Ficou a AICEP, E. P. E., autorizada, pela [Portaria n.º 459/2021](https://diariodarepublica.pt/dr/detalhe/portaria/459-2021-173280818), publicada em 22 de outubro, a realizar a despesa e a assumir os compromissos plurianuais, relativos à Aquisição de Serviços de Viagens, Alojamentos e Serviços Conexos para o triénio 2022-2024, até ao montante máximo global de (euro) 1 425 000,00, a que acresce IVA, a repartir no montante de (euro) 475 000,00, em cada ano (2022, 2023 e 2024).
 
-No âmbito da execução contratual e de modo a assegurar os compromissos assumidos pela AICEP, E. P. E., designadamente, com a participação de Portugal na EXPO 2025 OSAKA KANSAI, na Feira de HANNOVER MESSE 2023, com o Programa de Estágios do INOV CONTACTO 2023, é indispensável autorizar a reprogramação temporal dos referidos encargos, acomodando no ano de 2023, o saldo inicialmente previsto para o ano de 2024, sem que se verifique um aumento do montante máximo da despesa autorizada.
+No âmbito da execução contratual e de modo a assegurar os compromissos assumidos pela AICEP, E. P. E., designadamente, com a participação de Portugal na EXPO 2025 [nome], na Feira de [nome] 2023, com o Programa de Estágios do INOV CONTACTO 2023, é indispensável autorizar a reprogramação temporal dos referidos encargos, acomodando no ano de 2023, o saldo inicialmente previsto para o ano de 2024, sem que se verifique um aumento do montante máximo da despesa autorizada.
 
 Assim, manda o Governo, pelo Secretário de Estado da Internacionalização e pela Secretária de Estado do Orçamento, em conformidade com o disposto nos termos conjugados dos n.os 1 e 2
 

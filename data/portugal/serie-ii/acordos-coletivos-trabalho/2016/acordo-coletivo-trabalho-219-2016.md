@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Acordo Coletivo de Empregador Público entre os Serviços Intermunicipalizados d
 
 Preâmbulo
 
-O Regime de Contrato de Trabalho em Funções Públicas, doravante abreviadamente designado por RCTFP, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, prevê que determinadas matérias possam ser objeto de regulamentação coletiva de trabalho. Atendendo às especificidades dos serviços que os SIMAS de Oeiras e Amadora prestam a todos os utentes, aos meios disponíveis para a prossecução dos objetivos, e aos interesses legítimos dos trabalhadores, ao abrigo do disposto nas alíneas a) e b) do n.º 3 e dos n.os 6 e 9 do artigo 347.º da citada lei, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública, também designado por ACEEP, entre os SIMAS de Oeiras e Amadora, aqui devidamente representado pelos seus Administradores, Dra. Carla Maria Nunes Tavares, na qualidade de Presidente, Dr. Paulo César Sanches Casinhas da Silva Vistas e Eng.º José Agostinho Marques, o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, aqui devidamente representado pelos Dirigentes Sindicais, Isabel Maria Gabriel Rosa Amor e Ludgero Paulo Nascimento Pintão, na qualidade de membro da Direção Nacional e mandatário por efeito do disposto no artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª serie, n.º 3 de 22 de janeiro de 2014, e o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado pelos secretários nacionais Maria de Fátima Lopes e Mário Henriques Santos na qualidade de mandatário do SINTAP.
+O Regime de Contrato de Trabalho em Funções Públicas, doravante abreviadamente designado por RCTFP, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, prevê que determinadas matérias possam ser objeto de regulamentação coletiva de trabalho. Atendendo às especificidades dos serviços que os [nome] e Amadora prestam a todos os utentes, aos meios disponíveis para a prossecução dos objetivos, e aos interesses legítimos dos trabalhadores, ao abrigo do disposto nas alíneas a) e b) do n.º 3 e dos n.os 6 e 9 do artigo 347.º da citada lei, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública, também designado por ACEEP, entre os [nome] e Amadora, aqui devidamente representado pelos seus Administradores, Dra. [nome], na qualidade de Presidente, Dr. [nome].º [nome], o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, aqui devidamente representado pelos Dirigentes Sindicais, [nome], na qualidade de membro da Direção Nacional e mandatário por efeito do disposto no artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª serie, n.º 3 de 22 de janeiro de 2014, e o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado pelos secretários nacionais [nome] na qualidade de mandatário do SINTAP.
 
 ### CAPÍTULO I — Âmbito e vigência
 
@@ -377,25 +379,25 @@ Oeiras, 7 de julho de 2014.
 
 Pelo empregador público:
 
-Dr.ª Carla Maria Nunes Tavares.
+Dr.ª [nome].
 
-Dr. Paulo César Sanches Casinhas da Silva Vistas.
+Dr. [nome].
 
-Eng. José Agostinho Marques.
+Eng. [nome].
 
 Pelas associações sindicais:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional:
 
-Isabel Maria Gabriel Rosa Amor.
+[nome].
 
-Ludgero Paulo Nascimento Pintão.
+[nome].
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e Entidades com Fins Públicos:
 
-Fátima Aguiar Lopes.
+[nome].
 
-Mário Henriques Santos.
+[nome].
 
 Depositado em 25 de janeiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 66/2016, a fls. 13 do livro n.º 2.
 

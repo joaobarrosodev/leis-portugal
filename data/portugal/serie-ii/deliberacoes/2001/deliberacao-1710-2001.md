@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Deliberação n.º 1710/2001. - Por deliberação do conselho de administração
 
 Contratadas ao abrigo do disposto no artigo 18.º, n.º 2, alínea a), do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo artigo 18.º, n.º 2, alínea a), do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, pelo prazo de seis meses, eventualmente renovável por iguais períodos, se necessário, até ao máximo de dois anos, para exercer funções de enfermeiro, remuneração correspondente ao índice 110 da carreira de enfermagem, com início a partir das datas que se indicam:
 
-Isabel Cristina Cardoso Silva - 23 de Junho de 2001.
+[nome] - 23 de Junho de 2001.
 
-Patrícia Margarida Figueiredo Costa - 1 de Agosto de 2001.
+[nome] - 1 de Agosto de 2001.
 
-Filipa Susana Marques Costa - 1 de Agosto de 2001.
+[nome] - 1 de Agosto de 2001.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

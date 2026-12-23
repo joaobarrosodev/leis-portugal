@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ deve-se ler:
 
 «AC = HA x 25 % + FP x 25 % + EP x 40 % + AD x 10 %»
 
-No n.º 5, na composição do júri, em presidente, onde se lê «assistente administrativo» deve-se ler «técnico superior» e em vogais efectivos, Carlos Martins, onde se lê «assistente administrativo» deve-se ler «assistente operacional».
+No n.º 5, na composição do júri, em presidente, onde se lê «assistente administrativo» deve-se ler «técnico superior» e em vogais efectivos, [nome], onde se lê «assistente administrativo» deve-se ler «assistente operacional».
 
 14 de Outubro de 2009. - O Presidente, Manuel Alves Soares.
 

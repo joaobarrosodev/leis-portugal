@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ Torna-se público que o [Aviso n.º 23101/2026/2](https://diariodarepublica.pt/d
 
 1 - Onde se lê «Divisão da Juventude, Educação e Desporto» deve ler-se «Divisão de Sustentabilidade e Serviços Urbanos».
 
-2 - Onde se lê «Américo Borlidos da Rocha Teixeira» deve ler-se «Américo Borlidos Gonçalves da Rocha Teixeira».
+2 - Onde se lê «[nome]» deve ler-se «[nome]».
 
 21 de setembro de 2026. - O Vereador do Urbanismo e Administração Geral, Hugo João Ribeiro Maravilha.
 

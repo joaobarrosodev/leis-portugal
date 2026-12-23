@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ O presente regulamento destina-se a estabelecer as normas de utilização do sis
 
 ###### Artigo 3.º — Normas de utilização
 
-1 - A utilização do sistema de bicicletas públicas depende de um registo prévio de adesão a efetuar no Centro de Informação ao Turista - Espaço da Castanha e do Castanheiro.
+1 - A utilização do sistema de bicicletas públicas depende de um registo prévio de adesão a efetuar no Centro de Informação ao Turista - Espaço da [nome].
 
 2 - A área de utilização das bicicletas públicas é restrita à localidade de Sernancelhe.
 
@@ -130,7 +132,7 @@ O presente regulamento destina-se a estabelecer as normas de utilização do sis
 
 4 - O Município de Sernancelhe poderá definir outras áreas de implantação geográfica do sistema de bicicletas dentro da área do Município.
 
-5 - A estação de bicicletas elétricas encontra-se na Rua do Colégio, 3640-224, Sernancelhe no edifício designado de Espaço da Castanha e do Castanheiro.
+5 - A estação de bicicletas elétricas encontra-se na Rua do Colégio, 3640-224, Sernancelhe no edifício designado de Espaço da [nome].
 
 6 - É permitido o uso do serviço a cidadãos com idade igual ou superior a 14 anos, mas os utilizadores menores de 18 anos e maiores de 14 anos só poderão usar o sistema de bicicleta elétrica pública, desde que apresentem termo de responsabilidade (Anexo I) assinado pelos pais, encarregados de educação ou tutores, ficando estes responsáveis pelo bom uso da bicicleta e o cumprimento das normas do presente Regulamento.
 

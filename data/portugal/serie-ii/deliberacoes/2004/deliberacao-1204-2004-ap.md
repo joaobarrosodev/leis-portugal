@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1204/2004 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 1 de Junho de 2004:
 
-Noémia Maria Tomás Dias Assunção, chefe de serviço de ginecologia/obstetrícia do quadro do Hospital de D. Estefânia - nomeada directora do serviço de ginecologia/obstetrícia com efeitos a 1 de Junho de 2004.
+[nome], chefe de serviço de ginecologia/obstetrícia do quadro do Hospital de D. Estefânia - nomeada directora do serviço de ginecologia/obstetrícia com efeitos a 1 de Junho de 2004.
 
 17 de Junho de 2004. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 153/2026
 
-O Conselho Administrativo do Instituto de Investigação Aplicada do Instituto Politécnico de Coimbra (i2A), em reunião de 3 de fevereiro de 2026, deliberou delegar no membro do Conselho Administrativo, Carla Sofia Santos Ferreira, a competência para autorização de despesas, no âmbito do orçamento atribuído ao Instituto de Investigação Aplicada, até ao montante máximo de 5.000,00€.
+O Conselho Administrativo do Instituto de Investigação Aplicada do Instituto Politécnico de Coimbra (i2A), em reunião de 3 de fevereiro de 2026, deliberou delegar no membro do Conselho Administrativo, [nome], a competência para autorização de despesas, no âmbito do orçamento atribuído ao Instituto de Investigação Aplicada, até ao montante máximo de 5.000,00€.
 
 03.02.2026. - A Diretora do Instituto de Investigação Aplicada do Instituto Politécnico de Coimbra, Carla Margarida Saraiva de Oliveira Henriques.
 

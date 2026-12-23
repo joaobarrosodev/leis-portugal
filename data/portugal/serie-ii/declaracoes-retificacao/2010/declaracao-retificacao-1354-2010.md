@@ -4,7 +4,7 @@ id: pt:dre:2508159:por
 title: Declaração de Rectificação n.º 1354/2010
 short_title: null
 summary: Rectificação do despacho n.º 8499/2010 - contrato de trabalho em funções públicas por tempo indeterminado do Doutor
-  Paulo José Raimundo Ramos
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1354/2010
 
-Por ter saído com inexactidão o despacho n.º 8499/2010 publicado no Diário da República, 2.ª série, n.º 97, de 19 de Maio de 2010, a p. 27 501, relativo ao contrato de trabalho em funções públicas por tempo indeterminado do Doutor Paulo José Raimundo Ramos, rectifica-se que onde se lê «com efeitos a partir da data do início de funções» deve ler-se «com efeitos a partir de 21 de Abril de 2010».
+Por ter saído com inexactidão o despacho n.º 8499/2010 publicado no Diário da República, 2.ª série, n.º 97, de 19 de Maio de 2010, a p. 27 501, relativo ao contrato de trabalho em funções públicas por tempo indeterminado do Doutor [nome], rectifica-se que onde se lê «com efeitos a partir da data do início de funções» deve ler-se «com efeitos a partir de 21 de Abril de 2010».
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

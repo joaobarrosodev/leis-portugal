@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 456/2002 (2.ª série)
 
-Portaria n.º 456/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército nomear, nos termos das disposições conjugadas dos artigos 258.º, 233.º, n.º 2, e 259.º, todos do Código de Justiça Militar, para o cargo de defensor oficioso do 1.º Tribunal Militar Territorial do Porto o COR ADMIL NIM 06516274 Manuel João de Magalhães Ferreira.
+Portaria n.º 456/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército nomear, nos termos das disposições conjugadas dos artigos 258.º, 233.º, n.º 2, e 259.º, todos do Código de Justiça Militar, para o cargo de defensor oficioso do 1.º Tribunal Militar Territorial do Porto o COR ADMIL NIM [número] [nome].
 
 Inicia o biénio em 2 de Abril de 2002 e termina-o em 1 de Abril de 2004.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,6 +124,6 @@ BDO Binder & C.ª: 1,8; 6; 4; 1,5; 1,5; total - 14,8.
 
 9 - Em conclusão, a Alta Autoridade para a Comunicação Social, cometida pelo n.º 2 do artigo 47.º da [Lei n.º 31-A/98](https://diariodarepublica.pt/dr/detalhe/lei/31-a-1998-601991), de 14 de Julho, a designar a entidade que, relativamente ao ano de 1999, irá avaliar a correspondência entre a prestação das missões do serviço público por parte da RTP e o pagamento do respectivo serviço, designa a BDO Binder & C.ª
 
-Esta deliberação foi aprovada por maioria, com votos a favor de Sebastião Lima Rego (relator), José Maria Gonçalves Pereira, José Garibaldi, Amândio de Oliveira, Fátima Resende, Rui Assis Ferreira, Maria de Lurdes Monteiro e Carlos Veiga Pereira e abstenção de Artur Portela.
+Esta deliberação foi aprovada por maioria, com votos a favor de [nome] (relator), [nome], [nome], [nome], [nome], [nome], [nome] e abstenção de [nome].
 
 29 de Novembro de 2000. - O Vice-Presidente, Rui Assis Ferreira.

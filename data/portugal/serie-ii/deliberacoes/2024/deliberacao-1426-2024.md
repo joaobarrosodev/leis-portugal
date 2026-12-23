@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:894207830:por
 title: Deliberação n.º 1426/2024
 short_title: null
-summary: Cessação da designação de Paula Cristina Linhares da Costa como chefe da Equipa Multidisciplinar Segurança Social
-  Nova Geração (SSNG) com competências específicas para a implementação das reformas e investimentos estruturantes previstos
-  no Plano de Recuperação e Resiliência (PRR).
+summary: Cessação da designação de [nome] como chefe da Equipa Multidisciplinar Segurança Social Nova Geração (SSNG) com competências
+  específicas para a implementação das reformas e investimentos estruturantes previstos no Plano de Recuperação e Resiliência
+  (PRR).
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 # Deliberação n.º 1426/2024
 
-Por deliberação do Conselho Diretivo do Instituto de Informática, I. P., de 26 de junho de 2024, foi criada a Equipa Multidisciplinar Segurança Social Nova Geração (SSNG) com competências específicas para a implementação das reformas e investimentos estruturantes previstos no PRR, tendo sido designada como Chefe de Equipa a trabalhadora Paula Cristina Linhares da Costa.
+Por deliberação do Conselho Diretivo do Instituto de Informática, I. P., de 26 de junho de 2024, foi criada a Equipa Multidisciplinar Segurança Social Nova Geração (SSNG) com competências específicas para a implementação das reformas e investimentos estruturantes previstos no PRR, tendo sido designada como Chefe de Equipa a trabalhadora [nome].
 
-Atendendo a razões supervenientes apresentadas pela trabalhadora, deliberou o Conselho Diretivo, em 26 de setembro de 2024, a cessação de funções da técnica Paula Cristina Linhares da Costa na qualidade de Chefe da Equipa Multidisciplinar Segurança Social Nova Geração (SSNG) com competências específicas para a implementação das reformas e investimentos estruturantes previstos no PRR, com efeitos a 01 de julho de 2024, ficando a respetiva coordenação das tarefas assegurada pela estrutura dirigente do Departamento de Arquitetura e Desenvolvimento.
+Atendendo a razões supervenientes apresentadas pela trabalhadora, deliberou o Conselho Diretivo, em 26 de setembro de 2024, a cessação de funções da técnica [nome] na qualidade de Chefe da Equipa Multidisciplinar Segurança Social Nova Geração (SSNG) com competências específicas para a implementação das reformas e investimentos estruturantes previstos no PRR, com efeitos a 01 de julho de 2024, ficando a respetiva coordenação das tarefas assegurada pela estrutura dirigente do Departamento de Arquitetura e Desenvolvimento.
 
 23 de outubro de 2024. - O Vogal do Conselho Diretivo do Instituto de Informática, I. P., Luís Manuel Lopes de Matos.
 

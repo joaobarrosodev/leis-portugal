@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Homologação da lista de classificação final dos candidatos ao procedimento c
 
 Torna-se público que, por deliberação do Conselho de Administração da Unidade Local de Saúde Almada Seixal, E. P. E., de 12/12/2024, foi homologada a lista de classificação final dos candidatos ao procedimento concursal comum para provimento de um lugar de assistente graduado sénior de hematologia da carreira médica e especial médica, aberto pelo [Aviso n.º 15494/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/15494-2024-873447939), publicado no Diário da República, 2.ª série, n.º 143, de 25 de julho de 2024, tendo a candidata única obtido a seguinte classificação:
 
-1.º Fernanda Paula Monteiro Vargas - 10,7 valores (dez valores e sete décimas).
+1.º [nome] - 10,7 valores (dez valores e sete décimas).
 
 17 de dezembro de 2024. - O Presidente do Conselho de Administração, Teresa Machado Luciano.
 

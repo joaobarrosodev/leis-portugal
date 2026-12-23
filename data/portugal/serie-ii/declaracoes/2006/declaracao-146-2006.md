@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Nos termos do disposto no n.º 1 do artigo 1.º e no n.º 1 do artigo 3.º da [Lei n.º 26/94](https://diariodarepublica.pt/dr/detalhe/lei/26-1994-218491), de 19 de Agosto, publica-se o valor dos subsídios atribuídos no 1.º semestre de 2006 pelos Serviços de Acção Social do Instituto Politécnico da Guarda para realização de actividades de carácter cultural e desportivo:
 
-Ricardo Jorge C. Lemos - Euro 260.
+[nome] - Euro 260.
 
 7 de Setembro de 2006. - O Administrador, António José Martins Afonso.

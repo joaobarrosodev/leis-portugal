@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,8 +166,8 @@ Presidente - Doutora Amália da Conceição Garrido Bárrios, professora-coorden
 
 Vogais:
 
-Doutor Jorge António de Carvalho Sousa Valadares, professor auxiliar da Universidade Aberta.
+Doutor [nome], professor auxiliar da Universidade Aberta.
 
-Doutora Maria das Mercês Carvalho Correia Sousa Ramos, professora-adjunta de nomeação definitiva da Escola Superior de Educação de Lisboa.
+Doutora [nome], professora-adjunta de nomeação definitiva da Escola Superior de Educação de Lisboa.
 
 8 de Novembro de 2002. - A Presidente do Conselho Directivo, Amália da Conceição Garrido Bárrios.

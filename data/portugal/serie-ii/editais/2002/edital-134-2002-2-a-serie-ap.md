@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ validation:
 
 # Edital n.º 134/2002 (2.ª série) - AP
 
-Edital n.º 134/2002 (2.ª série) - AP. - Alteração da licença de operação do loteamento sito nas Ruas de Pedro Álvares Cabral e David Correia da Silva, freguesia de Rio Tinto. Alvará n.º 3/88, em nome de Maria da Conceição Silva Faustino de Andrade Vasconcelos. - Discussão pública. - Major Valentim Loureiro, presidente da Câmara Municipal de Gondomar:
+Edital n.º 134/2002 (2.ª série) - AP. - Alteração da licença de operação do loteamento sito nas Ruas de [nome], freguesia de Rio Tinto. Alvará n.º 3/88, em nome de [nome]. - Discussão pública. - Major Valentim Loureiro, presidente da Câmara Municipal de Gondomar:
 
-Torna público, nos termos do n.º 2 do artigo 27.º e artigo 22.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, e do n.º 3 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que o período de abertura da discussão pública da alteração ao alvará n.º 3/88, do loteamento sito nas Ruas de David Correia da Silva e Pedro Álvares Cabral, freguesia de Rio Tinto e a que respeita o processo n.º 1582/83, em nome de Maria da Conceição Silva Faustino de Andrade de Vasconcelos, terá a duração de 15 dias e iniciar-se-á no 16.º dia posterior ao da publicação deste edital no Diário da República.
+Torna público, nos termos do n.º 2 do artigo 27.º e artigo 22.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, e do n.º 3 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que o período de abertura da discussão pública da alteração ao alvará n.º 3/88, do loteamento sito nas Ruas de [nome], freguesia de Rio Tinto e a que respeita o processo n.º 1582/83, em nome de [nome], terá a duração de 15 dias e iniciar-se-á no 16.º dia posterior ao da publicação deste edital no Diário da República.
 
 A alteração ao loteamento consiste na subdivisão do lote 23 do alvará 3/88 que foi cedido à Câmara para equipamentos públicos, em três lotes destinados a habitação colectiva e comércio com a cércea de subcave, cave e cinco pisos, tendo as seguintes áreas:
 

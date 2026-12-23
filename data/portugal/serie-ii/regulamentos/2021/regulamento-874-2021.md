@@ -41,7 +41,9 @@ legal_status_basis:
   - status: repealed
     provenance: 'norma revogatória: pt:dre:921436588:por#art-29'
     detail: 2 - É revogado o [Regulamento n.º 874/2021], de 23 de setembro.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -216,7 +218,7 @@ b) Declaração válida da situação regularizada perante a Segurança Social, 
 
 c) Fotocópia da ata de tomada de posse dos corpos sociais eleitos através de sufrágio direto e universal e em efetividade de funções.
 
-4 - No caso das candidatas que tenham estatuto de cooperativa, o júri procederá oficiosamente à verificação da sua credenciação junto da CASES - Cooperativa António Sérgio para a Economia Social.
+4 - No caso das candidatas que tenham estatuto de cooperativa, o júri procederá oficiosamente à verificação da sua credenciação junto da CASES - Cooperativa [nome] para a Economia Social.
 
 5 - A ONGPD que se candidate com vários projetos pode enviar apenas um exemplar dos documentos referidos no n.º 3.
 

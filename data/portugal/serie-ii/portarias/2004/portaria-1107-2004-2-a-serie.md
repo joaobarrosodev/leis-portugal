@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,43 +89,43 @@ Portaria n.º 1107/2004 (2.ª série). - Por portaria de 1 de Outubro de 2004 do
 
 Engenharia:
 
-TEN AL ENG (18555896) Carlos Filipe Henriques Pereira - 14,7.
+TEN AL ENG ([número]) [nome] - 14,7.
 
-TEN AL ENG (01888297) Paulo Jorge da Silva Ferreira - 14,59.
+TEN AL ENG ([número]) [nome] - 14,59.
 
-TEN RC ENG (33131893) Rui Miguel Paulo Cordeiro - 14,45.
+TEN RC ENG ([número]) [nome] - 14,45.
 
-TEN AL ENG (19493297) António Carlos dos Santos Ferreira - 14,22.
+TEN AL ENG ([número]) [nome] - 14,22.
 
-TEN AL ENG (06008095) Ricardo Bruno Gil Serôdio - 14,14.
+TEN AL ENG ([número]) [nome] - 14,14.
 
-TEN AL ENG (04688196) Luís Martins Bispo - 13,86.
+TEN AL ENG ([número]) [nome] - 13,86.
 
-TEN AL ENG (03390696) Jerónimo Saraiva Santos - 13,49.
+TEN AL ENG ([número]) [nome] - 13,49.
 
 Transmissões:
 
-TEN AL TMS (07227997) Rafael Jorge Afonso Gonçalves Aranha - 15,37.
+TEN AL TMS ([número]) [nome] - 15,37.
 
-TEN AL TMS (05255596) Claúdio da Silva Alves - 13,82.
+TEN AL TMS ([número]) [nome] - 13,82.
 
-TEN AL TMS (19021196) António Pedro Pereira de Almeida Matos - 13,25.
+TEN AL TMS ([número]) [nome] - 13,25.
 
-TEN AL TMS (07961494) Alfredo Miguel da Costa Silva - 13,02.
+TEN AL TMS ([número]) [nome] - 13,02.
 
 Material:
 
-TEN AL MAT-ELE (30820193) Paulo Jorge Rodrigues Figueiredo - 13,46.
+TEN AL MAT-ELE ([número]) [nome] - 13,46.
 
-TEN AL MAT-ELE (05406596) António Adalberto de Almeida Valente - 12,68.
+TEN AL MAT-ELE ([número]) [nome] - 12,68.
 
-TEN AL MAT-ELE (10437496) Ricardo Jorge de Sousa Albuquerque - 12,07.
+TEN AL MAT-ELE ([número]) [nome] - 12,07.
 
-TEN AL MAT-MEC (05205997) João Paulo Castelão de Abreu - 14,68.
+TEN AL MAT-MEC ([número]) [nome] - 14,68.
 
-TEN AL MAT-MEC (01940395) Paulo Jorge Oliveira Valente - 13,66.
+TEN AL MAT-MEC ([número]) [nome] - 13,66.
 
-TEN AL MAT-MEC (11433797) Nélson José Lopes Gomes - 13,41.
+TEN AL MAT-MEC ([número]) [nome] - 13,41.
 
 Contam a antiguidade no posto de alferes desde 1 de Outubro de 2002.
 

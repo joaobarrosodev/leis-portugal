@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Torna público, para efeitos do que determina o disposto no artigo 91.º da [Lei
 
 O Regulamento em causa entrará em vigor no 1.º dia útil do mês seguinte ao da publicação no Diário da República.
 
-19 de Maio de 2004. - O Presidente da Câmara, António Manuel os Santos Mendes.
+19 de Maio de 2004. - O Presidente da Câmara, António Manuel os [nome].
 
 Regulamento do Espaço Internet de Constância
 

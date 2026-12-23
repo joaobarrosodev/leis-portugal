@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,20 +90,20 @@ validation:
 
 Deliberação n.º 1456/2004. - Por deliberação de 26 de Outubro de 2004 do conselho de administração do Hospital Garcia de Orta, S. A., foi autorizada a equiparação a bolseiro para frequência do curso de pós-licenciatura de especialização em Saúde Materna e Obstétrica, nos termos do [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 3 de Agosto, aos seguintes enfermeiros graduados:
 
-Ana Paula Soares Cunha Godinho.
+[nome].
 
-Maria Amélia Cabrita Louro Gonçalves.
+[nome].
 
-Engrácia Maria Duarte dos Santos.
+[nome].
 
-Guadalupe Nunes Jacinto.
+[nome].
 
-Eulália Jesus Alves Cabaço.
+[nome].
 
-Sónia Isabel Santos Silva Gouveia.
+[nome].
 
-Florbela Maria Pires Reis Mira.
+[nome].
 
-Ana Cristina Marques Lourenço Martins.
+[nome].
 
 30 de Novembro de 2004. - Pelo Conselho de Administração, o Presidente, Álvaro Carvalho.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,49 +102,49 @@ deve ler-se:
 
 «VIII - Júri do concurso:
 
-Presidente: Edmundo Heitor da Silva Monteiro, Professor Catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade de Coimbra
+Presidente: [nome], Professor Catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade de Coimbra
 
 Vogais:
 
-José Alberto Rosado dos Santos Vítor, Professor Catedrático do Instituto Superior Técnico da Universidade de Lisboa
+[nome], Professor Catedrático do Instituto Superior Técnico da Universidade de Lisboa
 
-Armando José Formoso de Pinho, Professor Catedrático da Universidade de Aveiro
+[nome], Professor Catedrático da Universidade de Aveiro
 
-João Abel Peças Lopes, Professor Catedrático da Faculdade de Engenharia da Universidade do Porto
+[nome], Professor Catedrático da Faculdade de Engenharia da Universidade do Porto
 
-Leonel Augusto Pires Seabra de Sousa, Professor Catedrático do Instituto Superior Técnico da Universidade de Lisboa
+[nome], Professor Catedrático do Instituto Superior Técnico da Universidade de Lisboa
 
-Helder de Jesus Araújo, Professor Catedrático da Universidade de Coimbra
+[nome], Professor Catedrático da Universidade de Coimbra
 
-Urbano José Carreira Nunes, Professor Catedrático da Universidade de Coimbra
+Urbano [nome], Professor Catedrático da Universidade de Coimbra
 
-Jorge Manuel Miranda Dias, Professor Catedrático da Universidade de Coimbra.
+[nome], Professor Catedrático da Universidade de Coimbra.
 
-Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a pelo Doutor Luís José Proença de Figueiredo Neves, Professor Catedrático e Vice-reitor da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a Vogal Doutor Helder de Jesus Araújo, Professor Catedrático da Universidade de Coimbra.»
+Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a pelo Doutor [nome], Professor Catedrático e Vice-reitor da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a Vogal Doutor [nome], Professor Catedrático da Universidade de Coimbra.»
 
 deve ler-se:
 
 «VIII - Júri do concurso:
 
-Presidente: Edmundo Heitor da Silva Monteiro, Professor Catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Presidente: [nome], Professor Catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
 Vogais:
 
-José Alberto Rosado dos Santos Vítor, Professor Catedrático do Instituto Superior Técnico da Universidade de Lisboa;
+[nome], Professor Catedrático do Instituto Superior Técnico da Universidade de Lisboa;
 
-Armando José Formoso de Pinho, Professor Catedrático da Universidade de Aveiro;
+[nome], Professor Catedrático da Universidade de Aveiro;
 
-João Abel Peças Lopes, Professor Catedrático da Faculdade de Engenharia da Universidade do Porto;
+[nome], Professor Catedrático da Faculdade de Engenharia da Universidade do Porto;
 
-Leonel Augusto Pires Seabra de Sousa, Professor Catedrático do Instituto Superior Técnico da Universidade de Lisboa;
+[nome], Professor Catedrático do Instituto Superior Técnico da Universidade de Lisboa;
 
-Carlos Alberto Henggeler de Carvalho Antunes, Professor Catedrático da Universidade de Coimbra;
+[nome], Professor Catedrático da Universidade de Coimbra;
 
-Helder de Jesus Araújo, Professor Catedrático da Universidade de Coimbra;
+[nome], Professor Catedrático da Universidade de Coimbra;
 
-Urbano José Carreira Nunes, Professor Catedrático da Universidade de Coimbra.
+Urbano [nome], Professor Catedrático da Universidade de Coimbra.
 
-Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a pelo Doutor Luís José Proença de Figueiredo Neves, Professor Catedrático e Vice-Reitor da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a Vogal Doutor Carlos Alberto Henggeler de Carvalho Antunes, Professor Catedrático da Universidade de Coimbra.»
+Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a pelo Doutor [nome], Professor Catedrático e Vice-Reitor da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a Vogal Doutor [nome], Professor Catedrático da Universidade de Coimbra.»
 
 20 de novembro de 2024. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena da Silva Matos.
 

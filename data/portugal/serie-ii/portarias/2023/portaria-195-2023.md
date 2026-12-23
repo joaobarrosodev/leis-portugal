@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Neste contexto, a área governativa da Administração Interna procura estabelec
 
 Considerando que os Municípios constituem parceiros privilegiados do Governo na manutenção de um Estado seguro, a área governativa da Administração Interna, através da Secretaria-Geral do Ministério da Administração Interna, e a Guarda Nacional Republicana, pretendem formar um Contrato de Cooperação Interadministrativo com o Município de Cinfães, tendo em vista a contratação de uma empreitada de obras públicas para a reabilitação das instalações do Posto Territorial de Cinfães.
 
-O encargo orçamental decorrente da contratação de empreitada para as obras de reabilitação das instalações do Posto Territorial de Figueira de Cinfães, durante os anos económicos 2023 a 2024, tem o valor global de 909 038,07 (euro) (novecentos e nove mil e trinta e oito euros e sete cêntimos), ao qual acresce IVA à taxa legal em vigor.
+O encargo orçamental decorrente da contratação de empreitada para as obras de reabilitação das instalações do Posto Territorial de [nome], durante os anos económicos 2023 a 2024, tem o valor global de 909 038,07 (euro) (novecentos e nove mil e trinta e oito euros e sete cêntimos), ao qual acresce IVA à taxa legal em vigor.
 
 Assim:
 

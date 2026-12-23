@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1045/2000 (2.ª série)
 
-Portaria n.º 1045/2000 (2.ª série). - Manda o Governo, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, exonerar o tenente-coronel de infantaria (03439176) João Manuel de Melo Francês Ferreira dos Santos do cargo "DC TEX-005-Staff Officer, Exercise" na Training Division/HQ LANDSOUTH, em Verona, Itália, por ter terminado a comissão para a qual fora nomeado por portaria conjunta dos Ministros da Defesa Nacional e dos Negócios Estrangeiros de 5 de Fevereiro de 1997, publicada no Diário da República, 2.ª série, n.º 57, de 8 de Março de 1997.
+Portaria n.º 1045/2000 (2.ª série). - Manda o Governo, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, exonerar o tenente-coronel de infantaria ([número]) [nome] do cargo "DC TEX-005-Staff Officer, Exercise" na Training Division/HQ LANDSOUTH, em Verona, Itália, por ter terminado a comissão para a qual fora nomeado por portaria conjunta dos Ministros da Defesa Nacional e dos Negócios Estrangeiros de 5 de Fevereiro de 1997, publicada no Diário da República, 2.ª série, n.º 57, de 8 de Março de 1997.
 
 A presente portaria produz efeitos desde 11 de Junho de 2000. (Isenta de visto do Tribunal de Contas.)
 

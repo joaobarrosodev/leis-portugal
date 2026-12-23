@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:761455:por
 title: Deliberação n.º 1333/2010
 short_title: null
-summary: Prorrogação do prazo para aceitação do lugar de assistente (ramo de psicologia clínica) - Humbertina Fernanda Oliveira
-  Maia
+summary: Prorrogação do prazo para aceitação do lugar de assistente (ramo de psicologia clínica) - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,8 +90,8 @@ validation:
 
 Por deliberação do Conselho de Administração, de 07 de Julho de 2010:
 
-Humbertina Fernanda Oliveira Maia - autorizada a prorrogação do prazo para aceitação da nomeação, do lugar de assistente (ramo de psicologia clínica), do mapa de pessoal deste Hospital, até de 01 de Setembro de 2010, ao abrigo do n.º 2 do artigo 17.º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro. (Isento de fiscalização prévia do Tribunal de Contas)
+[nome] - autorizada a prorrogação do prazo para aceitação da nomeação, do lugar de assistente (ramo de psicologia clínica), do mapa de pessoal deste Hospital, até de 01 de Setembro de 2010, ao abrigo do n.º 2 do artigo 17.º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro. (Isento de fiscalização prévia do Tribunal de Contas)
 
-Data: 21 de Julho de 2010. - Nome: Margarida Madalena Martins França, Cargo: Vogal Executiva.
+Data: 21 de Julho de 2010. - Nome: [nome]: Vogal Executiva.
 
 203516423

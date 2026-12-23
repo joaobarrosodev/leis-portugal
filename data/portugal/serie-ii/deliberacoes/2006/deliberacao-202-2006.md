@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 202/2006. - Por deliberações do conselho de administração deste Hospital de 23 de Novembro de 2005 e de 10 de Janeiro de 2006, esta última ao abrigo da competência estabelecida na alínea o) do n.º 1 do artigo 7.º dos estatutos aprovados pelo [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de Dezembro:
 
-Júlia Adelaide Pitrez Ferreira Lopes, assistente graduada de ginecologia/obstetrícia do quadro de pessoal deste Hospital - autorizada a passagem ao regime especial de prestação de trabalho designado por semana de quatro dias, com início em 1 de Novembro de 2005, ao abrigo do disposto no [Decreto-Lei n.º 325/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1999-434414), de 18 de Agosto. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduada de ginecologia/obstetrícia do quadro de pessoal deste Hospital - autorizada a passagem ao regime especial de prestação de trabalho designado por semana de quatro dias, com início em 1 de Novembro de 2005, ao abrigo do disposto no [Decreto-Lei n.º 325/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1999-434414), de 18 de Agosto. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 17 de Janeiro de 2006. - Pelo Conselho de Administração, a Administradora, Cristina Carvalho.

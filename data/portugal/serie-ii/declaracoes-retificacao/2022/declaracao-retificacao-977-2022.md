@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,18 +94,18 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 11987/2022](https://diariodarepublica.pt/dr/detalhe/despacho/11987-2022-202146153), publicado no Diário da República, 2.ª série, n.º 198, de 13 de outubro de 2022, a p. 25, retifica-se que onde se lê:
 
-«6306192 José Luís Esteves Soares (no quadro)
+«[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 3 de outubro de 2022, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da passagem à situação de reserva do 152185 Cabo-mor TFD João José Carreira da Graça.»
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 3 de outubro de 2022, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da passagem à situação de reserva do [número] Cabo-mor TFD [nome].»
 
 deve ler-se:
 
-«6306192 José Luís Esteves Soares (no quadro)
+«[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 1 de outubro de 2022, data a partir da qual lhe conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 176.º e do para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, em 1 de abril de 2022, resultante da passagem à situação de reserva do 224788 Cabo-Mor TFD Paulo Nuno Fernandes Carvalho.»
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 1 de outubro de 2022, data a partir da qual lhe conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 176.º e do para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, em 1 de abril de 2022, resultante da passagem à situação de reserva do [número] Cabo-Mor TFD [nome].»
 
 Com a delegação de competência conferida no ponto 16) da alínea a) do n.º 1 do [Despacho n.º 11644/2022](https://diariodarepublica.pt/dr/detalhe/despacho/11644-2022-201751098), de 16 de setembro, do diretor de Pessoal, publicado no Diário da República, 2.ª série, n.º 191, de 3 de outubro de 2022.
 
-14 de novembro de 2022. - O Chefe da Repartição de Situações e Efetivos, Adelino Manuel Costa Cabral, Capitão-de-Mar-e-Guerra.
+14 de novembro de 2022. - O Chefe da Repartição de Situações e Efetivos, [nome], Capitão-de-Mar-e-Guerra.
 
 315885246

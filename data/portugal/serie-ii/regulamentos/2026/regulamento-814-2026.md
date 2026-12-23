@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -180,7 +182,7 @@ b) O Conselho Executivo;
 
 c) O Conselho Científico;
 
-d) O MIA Fórum;
+d) O [nome];
 
 e) A Comissão Internacional de Acompanhamento;
 
@@ -234,7 +236,7 @@ k) Propor a criação e extinção dos grupos de investigação, bem como defini
 
 2 - O Conselho Executivo tem como papel principal apoiar o Diretor Científico no desenvolvimento e implementação de estratégias científicas, operacionais, empresariais e de comunicação.
 
-3 - O Conselho Executivo é composto por quatro membros: o Diretor Científico, o Diretor de Comunicação, o Diretor de Inovação e o Diretor de Descobertas, sendo os três últimos nomeados pelo Diretor Científico. Esta estrutura assegura a operacionalização dos eixos estratégicos do MIA-Portugal: MIA Society, MIA Innovation e MIA Discoveries.
+3 - O Conselho Executivo é composto por quatro membros: o Diretor Científico, o Diretor de Comunicação, o Diretor de Inovação e o Diretor de Descobertas, sendo os três últimos nomeados pelo Diretor Científico. Esta estrutura assegura a operacionalização dos eixos estratégicos do MIA-Portugal: [nome], [nome].
 
 4 - Compete ao Diretor de Comunicação liderar as atividades de comunicação e disseminação do Instituto e promover iniciativas de impacto societal, em articulação com os gabinetes de comunicação relevantes da Universidade de Coimbra e com o Ageing@Coimbra.
 
@@ -326,27 +328,27 @@ f) Criar subgrupos de trabalho que integrem membros permanentes e não permanent
 
 g) Pronunciar-se sobre todas as demais matérias que o Diretor entenda submeter-lhe.
 
-#### SECÇÃO IV — MIA FÓRUM
+#### SECÇÃO IV — [nome]
 
 ###### Artigo 12.º — Composição
 
-1 - O MIA Fórum é um órgão consultivo, composto por todos os membros do MIA-Portugal, incluindo o e pessoal administrativo, de forma a garantir uma ampla representação e contributo de todos os segmentos do Instituto.
+1 - O [nome] é um órgão consultivo, composto por todos os membros do MIA-Portugal, incluindo o e pessoal administrativo, de forma a garantir uma ampla representação e contributo de todos os segmentos do Instituto.
 
-2 - O MIA Fórum reúne-se pelo menos uma vez por ano.
+2 - O [nome] reúne-se pelo menos uma vez por ano.
 
-3 - O MIA Fórum pode reunir extraordinariamente sempre que for convocada pelo Reitor, pelo Diretor Científico ou a pedido de pelo menos um terço dos seus membros.
+3 - O [nome] pode reunir extraordinariamente sempre que for convocada pelo Reitor, pelo Diretor Científico ou a pedido de pelo menos um terço dos seus membros.
 
-4 - A ordem de trabalhos das reuniões do MIA Fórum é preparada pelo Diretor Científico e distribuída a todos os membros com antecedência mínima de cinco dias úteis, garantindo transparência e possibilitando uma participação informada.
+4 - A ordem de trabalhos das reuniões do [nome] é preparada pelo Diretor Científico e distribuída a todos os membros com antecedência mínima de cinco dias úteis, garantindo transparência e possibilitando uma participação informada.
 
-5 - O MIA Fórum delibera quando estejam presentes ou a participar através de meios telemáticos a maioria dos seus membros com direito a voto, sendo as deliberações tomadas por maioria absoluta de voto dos membros presentes na reunião.
+5 - O [nome] delibera quando estejam presentes ou a participar através de meios telemáticos a maioria dos seus membros com direito a voto, sendo as deliberações tomadas por maioria absoluta de voto dos membros presentes na reunião.
 
-6 - As deliberações do MIA Forum são não vinculativas.
+6 - As deliberações do [nome] são não vinculativas.
 
 7 - Em caso de empate na votação, o Diretor Científico tem voto de desempate.
 
 ###### Artigo 13.º — Competências
 
-Ao MIA Fórum compete:
+[nome] compete:
 
 a) Servir como um fórum de contributo amplo sobre questões que afetam o Instituto;
 

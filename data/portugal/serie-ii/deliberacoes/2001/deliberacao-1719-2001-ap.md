@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1719/2001 - AP. - Por deliberação do conselho de administração deste Hospital de 23 de Agosto de 2001:
 
-Ema de Jesus Lucas - nomeada definitivamente, precedendo concurso, para a categoria de enfermeiro especialista em enfermagem de saúde infantil e pediátrica do quadro de pessoal deste Hospital, escalão 2, índice 160, única candidata classificada. Esta nomeação é feita nos termos do n.º 3 do artigo 11.º e da alínea b) do artigo 12.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, alterado pelo [Decreto-Lei n.º 411/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/411-1999-667135), de 15 de Novembro.
+[nome] - nomeada definitivamente, precedendo concurso, para a categoria de enfermeiro especialista em enfermagem de saúde infantil e pediátrica do quadro de pessoal deste Hospital, escalão 2, índice 160, única candidata classificada. Esta nomeação é feita nos termos do n.º 3 do artigo 11.º e da alínea b) do artigo 12.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, alterado pelo [Decreto-Lei n.º 411/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/411-1999-667135), de 15 de Novembro.
 
 3 de Setembro de 2001. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

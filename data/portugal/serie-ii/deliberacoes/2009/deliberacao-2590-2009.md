@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,17 +123,17 @@ Aprovação do Júri constante do Convite, e das peças que compõem o processo 
 
 Elementos efectivos:
 
-Director de Departamento: Eng.º Valdemar de Sousa
+Director de Departamento: Eng.º [nome]
 
-Chefe de Divisão: Eng.º Manuel José Silva Alvares da Cunha
+Chefe de Divisão: Eng.º [nome]
 
-Técnico da Divisão: Eng.ª Filipa Isabel Campos Ruão Pereira
+Técnico da Divisão: Eng.ª [nome]
 
 Elementos suplentes:
 
-Técnica da Divisão: Eng.ª Alzira Maria Pinto Macedo Soares
+Técnica da Divisão: Eng.ª [nome]
 
-Técnico da Divisão: Eng.º Manuel Rodrigues Costa
+Técnico da Divisão: Eng.º [nome]
 
 O procedimento será disponibilizado na plataforma electrónica de contratação pública, vortalGOV, acessível através do sítio electrónico http://www.vortalgov.pt.
 

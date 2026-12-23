@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -485,9 +487,9 @@ Nuno Pedro Correia Lopes Granja, Presidente da Freguesia de Santana da Carnota.
 
 Pela Associação Sindical:
 
-Pedro Manuel Dias Salvado, membro do Secretariado Nacional do SINTAP, na qualidade de mandatário.
+[nome], membro do Secretariado Nacional do SINTAP, na qualidade de mandatário.
 
-Mário Henriques dos Santos, membro do Secretariado Nacional do SINTAP, na qualidade de mandatário.
+[nome], membro do Secretariado Nacional do SINTAP, na qualidade de mandatário.
 
 Depositado em 29 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 146/2015, a fls. 54 do Livro n.º 1.
 

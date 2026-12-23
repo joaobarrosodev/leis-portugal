@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,35 +107,35 @@ Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Minis
 
 1 - Dar por findos, com o expresso acordo dos próprios interessados, os mandatos consequentes das nomeações efectuadas pela resolução do Conselho de Ministros n.º 161/98, de 3 de Setembro, publicada no Diário da República, 2.ª série, n.º 217, de 19 de Setembro de 1998, dos seguintes membros do CNAVES actualmente em funções:
 
-a) Prof. Doutor Adriano José Alves Moreira, presidente;
+a) Prof. [nome], presidente;
 
-b) Prof. Doutor José Maria Ribeiro Moreira de Araújo;
+b) Prof. [nome];
 
-c) Dr. Ir. Josef Marie Mathias Ritzen;
+c) Dr. Ir. [nome];
 
-d) Prof. Doutor Júlio Martins Montalvão e Silva;
+d) Prof. [nome];
 
-e) Professor Maurice Kogan;
+e) Professor [nome];
 
-f) Prof. Doutor Sérgio Machado dos Santos.
+f) Prof. [nome].
 
-2 - Nomear, nos termos da alínea a) do n.º 1 do artigo 14.º do [Decreto-Lei n.º 205/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-1998-484842), de 11 de Julho, presidente do CNAVES o Prof. Doutor Adriano José Alves Moreira.
+2 - Nomear, nos termos da alínea a) do n.º 1 do artigo 14.º do [Decreto-Lei n.º 205/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-1998-484842), de 11 de Julho, presidente do CNAVES o Prof. [nome].
 
 3 - Nomear, nos termos da alínea b) do n.º 1 do artigo 14.º do [Decreto-Lei n.º 205/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-1998-484842), de 11 de Julho, membros do CNAVES as personalidades seguintes:
 
-a) Prof. Doutor José Maria Ribeiro Moreira de Araújo;
+a) Prof. [nome];
 
-b) Prof. Doutor Júlio Martins Montalvão e Silva;
+b) Prof. [nome];
 
-c) Prof. Doutor Sérgio Machado dos Santos;
+c) Prof. [nome];
 
-d) Prof.ª Doutora Maria Teresa Vieira Bastos Ramos Ambrósio;
+d) Prof.ª [nome];
 
-e) Prof.ª Doutora Maria da Glória Ferreira Pinto Dias Garcia;
+e) Prof.ª [nome];
 
-f) Prof. Doutor José Álvaro da Cruz de Assis Lopes;
+f) Prof. [nome];
 
-g) Contra-almirante António Maria Pinto de Brito Afonso.
+g) Contra-almirante [nome].
 
 4 - A presente resolução produz efeitos a partir da data da sua aprovação.
 

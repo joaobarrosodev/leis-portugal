@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 A recente nomeação de um chefe de divisão para a Divisão Financeira e Patrimonial obriga a alterar a composição daquele órgão.
 
-Assim, o Conselho Administrativo da Faculdade de Belas Artes da Universidade de Lisboa, passa a ter a seguinte composição: Presidente do Conselho Directivo, Professor Catedrático Miguel Carlos Gomes Arruda, Secretária da Faculdade, Licenciada Ana Paula Costa Carreira e Chefe da Divisão Financeira e Patrimonial, Mestre Margarida Isabel dos Santos Liberato;
+Assim, o Conselho Administrativo da Faculdade de Belas Artes da Universidade de Lisboa, passa a ter a seguinte composição: Presidente do Conselho Directivo, Professor Catedrático Miguel Carlos Gomes Arruda, Secretária da Faculdade, Licenciada [nome] e Chefe da Divisão Financeira e Patrimonial, Mestre [nome];
 
 2 - De seguida o Conselho Administrativo nos termos do artigo 27º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 08 de Junho e dos artigos 35º e 41º do Código do procedimento Administrativo, delegou:
 
@@ -108,7 +110,7 @@ a) A competência para autorizar despesas contratualizadas no âmbito da Faculda
 
 b) A competência para autorizar pagamentos, com a assinatura de um dos membros do Conselho Administrativo, após prévia autorização da despesa por dois membros do Conselho Administrativo.
 
-c) Em Bernardina do Amparo Gomes da Costa Vilarinho, tesoureira da Faculdade de Belas Artes, a competência para substituir um dos membros do Conselho Administrativo na emissão dos meios de pagamento, após formalização dos procedimentos atrás mencionados.
+c) [nome], tesoureira da Faculdade de Belas Artes, a competência para substituir um dos membros do Conselho Administrativo na emissão dos meios de pagamento, após formalização dos procedimentos atrás mencionados.
 
 3 - Esta deliberação revoga a deliberação n.º 967/2002, de 15 de Maio, publicada no Diário da República, 2.ª série, n.º 133, de 11 de Junho e a deliberação n.º 842/2005, de 31 de Maio, publicada no Diário da República, 2.ª série, n.º 115, de 17de Junho.
 

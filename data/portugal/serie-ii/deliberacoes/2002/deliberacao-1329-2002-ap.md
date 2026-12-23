@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,67 +86,67 @@ validation:
 
 Deliberação n.º 1329/2002 - AP. - Por deliberação do conselho de administração de 15 de Maio de 2002, os assistentes administrativos, escalão 1, índice 192, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, a seguir indicados, foram nomeados, precedendo concurso, assistentes administrativos principais, escalão 1, índice 215, do quadro do mesmo Subgrupo Hospitalar, ficando exonerados do anterior lugar, desde a data de aceitação da nomeação:
 
-Alexandre Filipe Silva Ferreira.
+[nome].
 
-Ana Paula Gonçalves Guerreiro Gama Santos.
+[nome].
 
-Ana Paula Vilela Martins.
+[nome].
 
-Anabela Figueiredo Silva.
+[nome].
 
-Anabela Vilela Cruz Figueiredo.
+[nome].
 
-António César Silva Correia Rodrigues.
+[nome].
 
-Carla Alexandra Torres Carmo Almeida.
+[nome].
 
-Cristina Maria Almeida Costa.
+[nome].
 
-Cristina Maria Leonardo Henriques Carvalho.
+[nome].
 
-Cristina Maria Melo Gil Batista Peres Ramires.
+[nome].
 
-Dulce Maria Pires Neves Cardoso.
+[nome].
 
-Fernando Jorge Coelho Carmo.
+[nome].
 
-Graciete de Fátima Codessa Fernandes Silva.
+[nome].
 
-Ilda Ribeiro Silva.
+[nome].
 
-João António Cordas Vaz Oliveira.
+[nome].
 
-Lino Marco Gouveia Martins.
+[nome].
 
-Maria da Conceição Fernandes Redondo.
+[nome].
 
-Maria da Graça César Martins Rodrigues.
+[nome].
 
-Maria de Fátima Lourenço Carvalho Salvado.
+[nome].
 
-Maria do Carmo Silva Lopes Bernardo.
+[nome].
 
-Maria João Marques Rodrigues Luís.
+[nome].
 
-Maria Lucinda Chaves Branco de Sampaio e Melo.
+[nome].
 
-Matilde Gomes Pina.
+[nome].
 
-Munira Amir Ali Alibai Cardoso.
+[nome].
 
-Nísia Alexandra Ferreira Blanco.
+[nome].
 
-Nuno Manuel Ferreira Martins.
+[nome].
 
-Olga Maria Nogueira Figueiredo Pinto.
+[nome].
 
-Paula Cristina Conceição Gama Rodrigues.
+[nome].
 
-Paula Maria Jerónimo Teixeira Lage.
+[nome].
 
-Pedro Miguel Domingues Santos.
+[nome].
 
-Sandra Maria Pedrosa Gonçalves Roque.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

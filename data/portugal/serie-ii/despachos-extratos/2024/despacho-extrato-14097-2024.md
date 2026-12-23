@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:898201735:por
 title: Despacho (extrato) n.º 14097/2024
 short_title: null
-summary: Nomeação na categoria de chefe do agente principal M/154100 Bruno Miguel Cerqueira Antunes.
+summary: Nomeação na categoria de chefe do agente principal M/[número] [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Despacho (extrato) n.º 14097/2024
 
-Por despacho de 05-11-2024, de Sua Exa o Diretor Nacional em Suplência e por terem cessado os motivos que levaram à suspensão da promoção, é nomeado, na sequência do 5.º Curso de Formação de Chefes, na categoria de Chefe, o Agente Principal M/154100 Bruno Miguel Cerqueira Antunes, do Comando Metropolitano de Lisboa, ocupando o seu lugar n.º 112, na lista de classificação final, com efeitos reportados a 27-03-2015 e efeitos remuneratórios reportados a 03-10-2023.
+Por despacho de 05-11-2024, de Sua Exa o Diretor Nacional em Suplência e por terem cessado os motivos que levaram à suspensão da promoção, é nomeado, na sequência do 5.º Curso de Formação de Chefes, na categoria de Chefe, o Agente Principal M/[número] [nome], do Comando Metropolitano de Lisboa, ocupando o seu lugar n.º 112, na lista de classificação final, com efeitos reportados a 27-03-2015 e efeitos remuneratórios reportados a 03-10-2023.
 
-15 de novembro de 2024. - O Diretor do DRH, Luís Filipe Jorge de Almeida Guerra, Superintendente.
+15 de novembro de 2024. - O Diretor do DRH, [nome], Superintendente.
 
 318356078

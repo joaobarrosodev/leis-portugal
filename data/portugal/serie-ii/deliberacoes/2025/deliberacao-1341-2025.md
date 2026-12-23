@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 Nos termos das disposições conjugadas dos artigos 21.º, n.º 6, da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e 44.º, n.º 1, do Código do Procedimento Administrativo (CPA), e no uso dos poderes que lhe são conferidos pelo artigo 38.º, n.º 3, da citada Lei-Quadro, o Conselho Diretivo deliberou, em reunião de 29 de setembro de 2025, subdelegar nos respetivos membros, com a faculdade de subdelegação, as seguintes competências:
 
-No Presidente, Octávio Félix de Oliveira, com efeitos imediatos, os poderes necessários para autorizar, até ao limite de 250 000 €, todas as despesas que se relacionem com as correspondentes áreas de atuação;
+No Presidente, [nome], com efeitos imediatos, os poderes necessários para autorizar, até ao limite de 250 000 €, todas as despesas que se relacionem com as correspondentes áreas de atuação;
 
-No Vice-Presidente, Armindo Telmo Antunes Ferreira, com efeitos imediatos, os poderes necessários para autorizar, até ao limite de 250 000 €, todas as despesas que se relacionem com as correspondentes áreas de atuação;
+No Vice-Presidente, [nome], com efeitos imediatos, os poderes necessários para autorizar, até ao limite de 250 000 €, todas as despesas que se relacionem com as correspondentes áreas de atuação;
 
-Na Vogal, Diva Cristina Esteves de Sousa, com efeitos imediatos, a competência necessária para autorizar, até ao limite de 200 000 €, todas as despesas relacionadas com as correspondentes áreas de atuação;
+Na Vogal, [nome], com efeitos imediatos, a competência necessária para autorizar, até ao limite de 200 000 €, todas as despesas relacionadas com as correspondentes áreas de atuação;
 
-Na Vogal, Aldevina Maria Machado Rodrigues, com efeitos imediatos, a competência necessária para autorizar, até ao limite de 200 000 €, todas as despesas relacionadas com as respetivas áreas de atuação.
+Na Vogal, [nome], com efeitos imediatos, a competência necessária para autorizar, até ao limite de 200 000 €, todas as despesas relacionadas com as respetivas áreas de atuação.
 
 Mais deliberou o Conselho Diretivo, ao abrigo do disposto no artigo 164.º do CPA, ratificar todos os atos entretanto praticados pelos mencionados dirigentes nas matérias a que se refere a presente deliberação.
 

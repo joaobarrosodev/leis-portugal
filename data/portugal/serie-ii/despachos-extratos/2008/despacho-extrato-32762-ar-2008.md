@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por meu despacho de 30 de Dezembro de 2008:
 
-Maria Benedita Roque Lapa Pernas, Paula Cristina Miranda Lopes Vieira, Maria de Fátima dos Santos Palos, Jorge Manuel Maurício Pinhal, Susana Raposo Letras da Luz e Gameiro, Ana Sofia Pires Chieira Norton, Sandra Regina Ribeiro da Graça, Susana Isabel Ramos Moura Romero e Sousa, Paulo Alexandre Teixeira Cunha, João Alberto Meireles Neto, Cristiano Jorge Crespo Cardoso da Silva Oneto, Graziela de Jesus Queimado Ventura Inácio, Sónia Chaves Martins, Eduarda Maria Pereira Costa da Graça, Cristina Isabel dos Santos Aguiar Fontinha, Paulo Jorge de Sousa e Cunha, António Manuel Pinto Morais, Maria Madalena Leitão Gonçalves Lopes, Ana Maria Pires Dias, Maria da Conceição Fernandes Teixeira, Maria Fernanda Rafael Martins Pita, Elisabete Caldeira Santos, Vanda Fátima Nunes Santos, Maria de Fátima Braz Dias, Luis Diamantino Alves, Rui Manuel Gaudêncio Dionísio, Isabel Patrício Duarte Simões, Abel Morgado Macedo, Rita Manuel de Matos e Sousa Rodrigues, Antónia Maria Martins Correia Cordeiro, Mário Alexandre Bento Viegas Francisco, Rui Mendes Guerrinha, Maria Filomena de Brito Coutinho Gomes, Cristina Maria Silveira Francisco Laia, Mário Jorge Morais de Oliveira, Carlos Manuel Sapage Parada, Célia Marina dos Santos e Silva Dias, Maria Isabel Barbosa Pires, Susana Rute Rodrigues da Conceição Teixeira, inspectores do quadro de pessoal do ex-Instituto de Desenvolvimento e Inspecção das Condições de Trabalho, nomeados definitivamente, na categoria de inspector principal do mesmo quadro de pessoal, com efeitos a partir da data do despacho, nos termos da alínea a) do n.º 2 do artigo 128.º do CPA, ficando exonerados da anterior categoria a partir da mesma data. (Isentos de fiscalização prévia do TC.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], inspectores do quadro de pessoal do ex-Instituto de Desenvolvimento e Inspecção das Condições de Trabalho, nomeados definitivamente, na categoria de inspector principal do mesmo quadro de pessoal, com efeitos a partir da data do despacho, nos termos da alínea a) do n.º 2 do artigo 128.º do CPA, ficando exonerados da anterior categoria a partir da mesma data. (Isentos de fiscalização prévia do TC.)
 
 30 de Dezembro de 2008. - O Inspector-Geral do Trabalho, Paulo Jorge Vieira Morgado de Carvalho.

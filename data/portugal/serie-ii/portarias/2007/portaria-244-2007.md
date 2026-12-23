@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2043757:por
 title: Portaria n.º 244/2007
 short_title: null
-summary: Promoção ao posto de TCOR do MAJ MED 096663-A, Paulo José de Figueiredo Pereira das Neves
+summary: Promoção ao posto de TCOR do MAJ MED [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais MED:
 
 Tenente-coronel:
 
-MAJ MED Q 096663-A, Paulo José de Figueiredo Pereira das Neves, BA 5.
+MAJ MED Q [número], [nome], BA 5.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR MED 064567-C, Eduardo Manuel Nunes Torpes Santana, verificada em 31 de Dezembro de 2006.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR MED [número], [nome], verificada em 31 de Dezembro de 2006.
 
 Conta a antiguidade e os efeitos administrativos desde 31 de Dezembro de 2006.
 

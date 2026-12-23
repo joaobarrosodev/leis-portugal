@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:921436612:por
 title: Deliberação n.º 760/2025
 short_title: null
-summary: Delegação de competências do conselho geral no Dr. Filipe Pimenta, no Dr. Carlos de Faria e no Dr. Carlos Mateus.
+summary: Delegação de competências do conselho geral no Dr. [nome], no Dr. [nome] e no Dr. [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 760/2025
 
-O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 4 de junho de 2025, deliberou, por unanimidade, ao abrigo das disposições conjugadas do n.º 1, do artigo 44.º, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, da alínea dd), do n.º 1 e, do n.º 2, do artigo 46.º do Estatuto da Ordem dos Advogados, aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 9 de setembro, com a redação que lhe foi conferida pela [Lei n.º 6/2024](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), de 19 de janeiro, delegar, no Senhor Vice-Presidente do Conselho Geral, Dr. Filipe Pimenta, no Senhor Vogal do Conselho Geral, Dr. Carlos de Faria e no Senhor Vogal do Conselho Geral, Dr. Carlos Mateus, as competências conferidas ao Conselho Geral pelo Regulamento Geral das Especialidades - [Regulamento n.º 9/2016](https://diariodarepublica.pt/dr/detalhe/regulamento/9-2016-73013572), publicado no Diário da República, 2.ª série, n.º 3, de 6 de janeiro de 2016.
+O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 4 de junho de 2025, deliberou, por unanimidade, ao abrigo das disposições conjugadas do n.º 1, do artigo 44.º, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, da alínea dd), do n.º 1 e, do n.º 2, do artigo 46.º do Estatuto da Ordem dos Advogados, aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 9 de setembro, com a redação que lhe foi conferida pela [Lei n.º 6/2024](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), de 19 de janeiro, delegar, no Senhor Vice-Presidente do Conselho Geral, Dr. Filipe Pimenta, no Senhor Vogal do Conselho Geral, Dr. [nome] e no Senhor Vogal do Conselho Geral, Dr. [nome], as competências conferidas ao Conselho Geral pelo Regulamento Geral das Especialidades - [Regulamento n.º 9/2016](https://diariodarepublica.pt/dr/detalhe/regulamento/9-2016-73013572), publicado no Diário da República, 2.ª série, n.º 3, de 6 de janeiro de 2016.
 
 5 de junho de 2025. - O Presidente do Conselho Geral, João Massano.
 

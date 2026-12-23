@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:184108498:por
 title: Regulamento n.º 524/2022
 short_title: null
-summary: Regulamento Municipal Prémio de Fotografia Fernando Paúl
+summary: Regulamento Municipal Prémio de Fotografia [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,25 +101,25 @@ validation:
 
 # Regulamento n.º 524/2022
 
-Joaquim Jorge Ferreira, Presidente da Câmara Municipal de Oliveira de Azeméis, torna público que, nos termos e para os efeitos do artigo 139.º do Código do Procedimento Administrativo, (aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro), e pela alínea c) do n.º 1 do artigo 35.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) (e posteriores alterações), de 12 de setembro, a Assembleia Municipal em sessão ordinária de 29 de abril de 2022, sob proposta da Câmara Municipal na sua reunião ordinária de 11 de março de 2022, aprovou o Regulamento Municipal Prémio de Fotografia Fernando Paúl.
+Joaquim Jorge Ferreira, Presidente da Câmara Municipal de Oliveira de Azeméis, torna público que, nos termos e para os efeitos do artigo 139.º do Código do Procedimento Administrativo, (aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro), e pela alínea c) do n.º 1 do artigo 35.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) (e posteriores alterações), de 12 de setembro, a Assembleia Municipal em sessão ordinária de 29 de abril de 2022, sob proposta da Câmara Municipal na sua reunião ordinária de 11 de março de 2022, aprovou o Regulamento Municipal Prémio de Fotografia [nome].
 
 17 de maio de 2022. - O Presidente da Câmara Municipal, Eng.º Joaquim Jorge Ferreira.
 
-Regulamento Municipal Prémio de Fotografia Fernando Paúl
+Regulamento Municipal Prémio de Fotografia [nome]
 
 Nota Justificativa
 
-O Prémio de Fotografia Fernando Paúl destina-se a homenagear a memória e a produção fotográfica de Fernando Paúl, reconhecido fotógrafo oliveirense.
+O Prémio de Fotografia [nome] destina-se a homenagear a memória e a produção fotográfica de [nome], reconhecido fotógrafo oliveirense.
 
-Fernando Elísio Alves Dias Paúl, nasceu em Oliveira de Azeméis a 10 de fevereiro de 1922, no local onde sempre foi a FOTO-PAÚL.
+[nome], nasceu em Oliveira de Azeméis a [data], no local onde sempre foi a FOTO-PAÚL.
 
-Filho de Eduardo Alves Dias Paúl e de Maria do Carmo Pinto da Gama e Sousa, era o mais velho dos três filhos deste casal, cujo progenitor, o fotógrafo Mestre Eduardo Paúl, de renome já na cidade do Porto, de onde era natural, acabado de chegar a Oliveira de Azeméis, decidira fixar-se e fundar a FOTO-PAÚL.
+[nome], era o mais velho dos três filhos deste casal, cujo progenitor, o fotógrafo Mestre [nome], de renome já na cidade do Porto, de onde era natural, acabado de chegar a Oliveira de Azeméis, decidira fixar-se e fundar a FOTO-PAÚL.
 
-Fernando Paúl fez a sua formação escolar primária na "Escola Primária Masculina" de Oliveira de Azeméis, tendo prosseguido os estudos secundários mais algum tempo na Escola de Artes e Ofícios de "O Comércio de Porto", curso de Desenho, bem como na Casa Escola de Oliveira de Azeméis, primeira designação do Colégio de Oliveira de Azeméis.
+[nome] fez a sua formação escolar primária na "Escola Primária Masculina" de Oliveira de Azeméis, tendo prosseguido os estudos secundários mais algum tempo na Escola de Artes e Ofícios de "O Comércio de Porto", curso de Desenho, bem como na Casa Escola de Oliveira de Azeméis, primeira designação do Colégio de Oliveira de Azeméis.
 
 Em simultâneo, e mostrando já grande amor pela profissão no seio da qual nascera, muito jovem e ao lado de seu pai, iniciou a atividade, aprendendo dele toda a sabedoria, desenvolvendo mais ainda a arte e o gosto pelo que foi a sua grande paixão em toda a sua vida.
 
-Muito jovem também, tomou as rédeas da responsabilidade do estabelecimento e do negócio da Fotografia, dado seu pai ter sido muito cedo vítima de doença prolongada, que o afastou, entretanto, da atividade, tendo este entregue nas mãos de seu filho mais velho, Fernando Paúl, a orientação e responsabilidade da gestão da atividade profissional.
+Muito jovem também, tomou as rédeas da responsabilidade do estabelecimento e do negócio da Fotografia, dado seu pai ter sido muito cedo vítima de doença prolongada, que o afastou, entretanto, da atividade, tendo este entregue nas mãos de seu filho mais velho, [nome], a orientação e responsabilidade da gestão da atividade profissional.
 
 Durante toda a sua vida se dedicou de corpo e alma a esta sua atividade, exercendo-a com todo o desvelo e competência, ensinando e transmitindo os seus saberes a todos quantos manifestavam o gosto e a vontade de aprender e adquirir conhecimentos nesta área artística.
 
@@ -143,11 +145,11 @@ Assim, ao abrigo do disposto no artigo 42.º, 73.º, 112.º e 241.º, da Constit
 
 ###### Artigo 1.º — Leis habilitantes
 
-O Regulamento Municipal do Prémio de Fotografia Fernando Paúl têm como diplomas e normas habilitantes os artigos 42.º, 73.º, 112.º e 241.º, ambos da Constituição da República Portuguesa, conjugados com o preceituado na alínea e) e m) do n.º 2 do artigo 23.º do Anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
+O Regulamento Municipal do Prémio de Fotografia [nome] têm como diplomas e normas habilitantes os artigos 42.º, 73.º, 112.º e 241.º, ambos da Constituição da República Portuguesa, conjugados com o preceituado na alínea e) e m) do n.º 2 do artigo 23.º do Anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
 ###### Artigo 2.º — Objeto e Periodicidade
 
-1 - O presente Regulamento Municipal integra as disposições pelas quais se regerá a atribuição do "Prémio de Fotografia Fernando Paúl", instituído pelo Município de Oliveira de Azeméis, com o objetivo de estimular e promover a fotografia e fomentar a salvaguarda, o conhecimento, a divulgação e a memória do património e tradições do concelho, como homenagem ao fotógrafo Fernando Paúl.
+1 - O presente Regulamento Municipal integra as disposições pelas quais se regerá a atribuição do "Prémio de Fotografia [nome]", instituído pelo Município de Oliveira de Azeméis, com o objetivo de estimular e promover a fotografia e fomentar a salvaguarda, o conhecimento, a divulgação e a memória do património e tradições do concelho, como homenagem ao fotógrafo [nome].
 
 2 - O prémio terá uma periodicidade anual.
 
@@ -161,11 +163,11 @@ O Regulamento Municipal do Prémio de Fotografia Fernando Paúl têm como diplom
 
 ###### Artigo 4.º — Condições de Participação
 
-1 - O Prémio de Fotografia Fernando Paúl está aberto a todas as pessoas participantes, com idade igual ou superior a 18 anos.
+1 - O Prémio de Fotografia [nome] está aberto a todas as pessoas participantes, com idade igual ou superior a 18 anos.
 
 2 - As fotografias a concurso poderão ser entregues pessoalmente no Arquivo Municipal de Oliveira de Azeméis, ou remetidas para a morada:
 
-Prémio Fotográfico Fernando Paúl
+Prémio Fotográfico [nome]
 
 Arquivo Municipal
 
@@ -199,7 +201,7 @@ Dois representantes do Município;
 
 Um Profissional da área da fotografia.
 
-2 - Aos elementos do Júri fica vedada a participação no Prémio de Fotografia Fernando Paúl.
+2 - Aos elementos do Júri fica vedada a participação no Prémio de Fotografia [nome].
 
 3 - Da deliberação do júri será lavrada uma ata onde serão registados os critérios de avaliação e a indicação dos premiados e das fotografias admitidas para exposição.
 
@@ -223,7 +225,7 @@ Um Profissional da área da fotografia.
 
 ###### Artigo 9.º — Disposições Finais
 
-1 - A submissão das fotografias a concurso implica a autorização do/a concorrente para a integração na exposição, bem como a reprodução das fotografias em qualquer suporte que o Município de Oliveira de Azeméis entenda produzir em qualquer altura, para a promoção e divulgação do Prémio de Fotografia Fernando Paúl.
+1 - A submissão das fotografias a concurso implica a autorização do/a concorrente para a integração na exposição, bem como a reprodução das fotografias em qualquer suporte que o Município de Oliveira de Azeméis entenda produzir em qualquer altura, para a promoção e divulgação do Prémio de Fotografia [nome].
 
 2 - O incumprimento de qualquer uma das condições estabelecidas implica a não admissão da inscrição.
 

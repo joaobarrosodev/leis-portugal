@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1773/2006
 
-Por deliberação do Conselho Superior do Ministério Público de 29 de Novembro de 2006, foi renovada a comissão de serviço ao licenciado Vítor Manuel de Matos Franco, procurador-geral-adjunto, a exercer as funções de inspector do Ministério Público, com efeitos a partir de 20 de Janeiro de 2007.
+Por deliberação do Conselho Superior do Ministério Público de 29 de Novembro de 2006, foi renovada a comissão de serviço ao licenciado [nome], procurador-geral-adjunto, a exercer as funções de inspector do Ministério Público, com efeitos a partir de 20 de Janeiro de 2007.
 
 5 de Dezembro de 2006. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes.

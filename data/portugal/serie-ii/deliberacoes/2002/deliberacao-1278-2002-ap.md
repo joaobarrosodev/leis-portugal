@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 1278/2002 - AP. - Por deliberação do conselho de administração deste Hospital de 2 de Maio de 2002:
 
-Manuel Joaquim dos Santos Almeida, enfermeiro especialista do quadro de pessoal deste Hospital - nomeado em regime de substituição e a título transitório como enfermeiro-chefe, escalão 3, índice 210, nos termos do artigo 23.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, por o titular do lugar, Francisco António Fragoso Duarte, se encontrar em regime de requisição na Escola Superior de Enfermagem da Guarda.
+[nome], enfermeiro especialista do quadro de pessoal deste Hospital - nomeado em regime de substituição e a título transitório como enfermeiro-chefe, escalão 3, índice 210, nos termos do artigo 23.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, por o titular do lugar, [nome], se encontrar em regime de requisição na Escola Superior de Enfermagem da Guarda.
 
 Esta nomeação considera-se feita por urgente conveniência de serviço com efeitos a partir da data do despacho e cessará na data em que o titular do lugar retomar funções ou, a qualquer momento, por deliberação do conselho de administração ou a pedido do substituto.
 

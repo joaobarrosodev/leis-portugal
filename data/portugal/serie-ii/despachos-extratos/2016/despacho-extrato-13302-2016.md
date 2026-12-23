@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,10 +150,10 @@ relationships:
   date: '2017-01-31'
 - type: corrected_by
   target: pt:dre:114382636:por
-  label: Retificados os pontos 3, 4, 6, 16, 21, 22, 23, 24, 27, 29, 35 (este retificado pela Decl Ret 83/2017 de 31-jan),
-    43, 45, 47, 52 (este retificado pela Decl Ret 83/2017 de 31-jan), 53, 57 (este retificado pela Decl Ret 83/2017 de 31-jan),
-    68, 70 e 75 (este retificado pela Decl Ret 83/2017 de 31-jan) todos do presente despacho-extrato pelo(a) Declaração de
-    Retificação n.º 871/2017 - Diário da República n.º 243/2017, Série II de 2017-12-20
+  label: Retificados os pontos 3, 4, 6, 16, 21, 22, 23, 24, 27, 29, 35 (este retificado pela [nome] 83/2017 de 31-jan), 43,
+    45, 47, 52 (este retificado pela [nome] 83/2017 de 31-jan), 53, 57 (este retificado pela [nome] 83/2017 de 31-jan), 68,
+    70 e 75 (este retificado pela [nome] 83/2017 de 31-jan) todos do presente despacho-extrato pelo(a) Declaração de Retificação
+    n.º 871/2017 - Diário da República n.º 243/2017, Série II de 2017-12-20
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao-retificacao/871-2017-114382636
   date: '2017-12-20'
 article_structure:
@@ -182,13 +184,13 @@ Por despacho do Ministro dos Negócios Estrangeiros, de 27 de outubro de 2016, n
 
 1) África do Sul
 
-Consulado Geral de Portugal na Cidade do Cabo: Províncias do Cabo Ocidental, Cabo Oriental e Norte do Cabo.
+Consulado Geral de Portugal na Cidade do Cabo: [nome] do Cabo Ocidental, Cabo [nome].
 
 Posto dependente:
 
-Consulado Honorário em Port Elisabeth - Cidade de Port Elisabeth
+Consulado Honorário em [nome] - Cidade de [nome]
 
-Consulado Geral de Portugal em Joanesburgo: Províncias de Gauteng (com a exceção da área metropolitana de Pretória/Tshwane), Free State, Limpopo, Noroeste, Mpumalanga e territórios do Botswana e Lesotho.
+Consulado Geral de Portugal em Joanesburgo: [nome] (com a exceção da área metropolitana de Pretória/Tshwane), Free State, Limpopo, Noroeste, Mpumalanga e territórios do Botswana e Lesotho.
 
 Postos dependentes:
 
@@ -204,7 +206,7 @@ Consulado Honorário em Antananarivo - Território da República de Madagáscar
 
 2) Angola
 
-Consulado Geral de Portugal em Benguela: Províncias de Benguela, Kwanza Sul, Huambo, Bié, Huíla, Cunene, Namibe e Cuando Cubango.
+Consulado Geral de Portugal em Benguela: [nome] de Benguela, Kwanza Sul, Huambo, Bié, Huíla, Cunene, [nome].
 
 Consulado Geral de Portugal em Luanda: Todo o território de Angola com exceção das províncias abrangidas no distrito consular de Benguela
 
@@ -218,7 +220,7 @@ Secção Consular da Embaixada de Portugal em Praia: Ilhas da Brava, Fogo, Maio 
 
 Postos dependentes:
 
-Consulado Honorário na Ilha do Sal - Ilhas da Boavista e do Sal
+Consulado Honorário na Ilha do Sal - Ilhas da [nome]
 
 Consulado Honorário em Mindelo - Ilhas de Santo Antão, São Nicolau e São Vicente
 
@@ -244,7 +246,7 @@ Secção Consular da Embaixada de Portugal em Malabo: Território da Guiné-Equa
 
 7) Moçambique
 
-Consulado Geral de Portugal na Beira: Províncias de Sofala, Zambézia, Cabo Delgado, Manica, Niassa, Nampula, e Tete.
+Consulado Geral de Portugal na Beira: [nome], Zambézia, Cabo Delgado, Manica, Niassa, Nampula, e Tete.
 
 Postos dependentes:
 
@@ -252,11 +254,11 @@ Consulado Honorário em Quelimane - Província da Zambézia
 
 Consulado Honorário em Nampula - Província de Nampula
 
-Consulado Geral de Portugal em Maputo: Províncias da Cidade de Maputo, Maputo, Gaza e Inhambane e territórios da Suazilândia, Tanzânia, Ilhas Seychelles Maurícias e Comores.
+Consulado Geral de Portugal em Maputo: [nome] da Cidade de Maputo, Maputo, Gaza e Inhambane e territórios da Suazilândia, Tanzânia, Ilhas [nome].
 
 Postos dependentes:
 
-Consulado Honorário em Port Louis - Território das Ilhas Maurícias
+Consulado Honorário em [nome] - Território das Ilhas Maurícias
 
 Consulado Honorário em Mbabane - Território da Suazilândia
 
@@ -298,11 +300,11 @@ Consulado Honorário em Bangui - Território da República Centro-Africana
 
 11) São Tomé e Príncipe
 
-Secção Consular da Embaixada de Portugal em São Tomé: Territórios da República Democrática de S. Tomé e Príncipe e do Gabão
+Secção Consular da Embaixada de Portugal em São Tomé: Territórios da República Democrática de [nome]
 
 12) Senegal
 
-Secção Consular da Embaixada de Portugal em Dakar: Territórios do Senegal, Burkina Faso, Costa do Marfim, Gâmbia, Guiné-Conacri, Libéria, Mali, Mauritânia e Serra Leoa
+Secção Consular da Embaixada de Portugal em Dakar: Territórios do Senegal, [nome], Costa do Marfim, Gâmbia, Guiné-Conacri, Libéria, Mali, Mauritânia e Serra Leoa
 
 Postos dependentes:
 
@@ -334,15 +336,15 @@ América
 
 14) Argentina
 
-Secção Consular da Embaixada de Portugal em Buenos Aires: Territórios da Argentina e do Paraguai
+Secção Consular da Embaixada de Portugal em [nome]: Territórios da [nome]
 
 Postos dependentes:
 
-Consulado Honorário em Comodoro Rivadavia - Províncias de Chubut, Santa Cruz, Tierra del Fuego, Antártida e Ilhas do Atlântico Sul.
+Consulado Honorário em Comodoro Rivadavia - [nome], Santa Cruz, Tierra del Fuego, Antártida e Ilhas do Atlântico Sul.
 
 Consulado Honorário em Córdoba - Província de Córdoba
 
-Consulado Honorário em Mendoza - Províncias de Mendoza, San Luís, San Juan e La Rioja
+Consulado Honorário em Mendoza - [nome], [nome], [nome]
 
 Consulado Honorário em Rosário - Província de Santa Fé
 
@@ -350,7 +352,7 @@ Consulado Honorário em Assunção - República do Paraguai
 
 15) Brasil
 
-Vice-Consulado de Portugal em Belém do Pará: Estados do Pará, Amazonas, Amapá, Roraima, Acre e Maranhão
+Vice-Consulado de Portugal em [nome]: Estados do Pará, Amazonas, Amapá, Roraima, Acre e Maranhão
 
 Postos dependentes:
 
@@ -358,17 +360,17 @@ Consulado Honorário em Manaus - Estado do Amazonas
 
 Consulado Honorário em S. Luís do Maranhão - Estado do Maranhão
 
-Consulado de Portugal em Belo Horizonte: Estado de Minas Gerais.
+Consulado de Portugal em [nome]: Estado de Minas Gerais.
 
 Postos dependentes:
 
-Consulado Honorário em Juiz de Fora - Municípios de Bocaina de Minas, Liberdade, Arantina, Bom Jardim de Minas, Lima Duarte, Pedro Teixeira, Juiz de Fora, Ewbank da Câmara, Piau, Tabuleiro, Rio Pomba, Silveirânia, Piraúba, Astolfo Dutra, Dona Eusébia, Cataguases, Leopoldina, Estrela Dalva e Pirapetinga
+Consulado Honorário em Juiz de Fora - Municípios de Bocaina de Minas, Liberdade, Arantina, Bom Jardim de Minas, Lima Duarte, [nome], Juiz de Fora, Ewbank da Câmara, Piau, Tabuleiro, Rio Pomba, Silveirânia, Piraúba, [nome], Dona Eusébia, Cataguases, Leopoldina, [nome]
 
 Consulado Honorário em Montes Claros - Norte do Estado de Minas Gerais e do Vale do Jequitinhonha.
 
-Consulado Honorário de Uberaba - Municípios de S. Tomás de Aquino, Capetinga, Cássia, Delfinópolis, S. Roque de Minas, Medeiros, Ibiá, Rio Paranaíba, Serra do Salitre, Cruzeiro da Fortaleza, Perdizes, Pedrinópolis, Santa Juliana, Sacramento, Uberaba, Veríssimo, Campo Florido, Comendador Gomes, Campina Verde, Santa Vitória e Iturama e pelos limites do Estados de S. Paulo, Mato Grosso e Goiás
+Consulado Honorário de Uberaba - Municípios de [nome], Capetinga, Cássia, Delfinópolis, S. Roque de Minas, Medeiros, Ibiá, Rio Paranaíba, Serra do Salitre, Cruzeiro da Fortaleza, Perdizes, Pedrinópolis, Santa Juliana, Sacramento, Uberaba, Veríssimo, Campo Florido, [nome], [nome], Santa Vitória e Iturama e pelos limites do Estados de S. Paulo, Mato [nome]
 
-Consulado Honorário em Uberlândia - Municípios de Coromandel e Patos de Minas e pelos limites do Estados de Mato Grosso e Goiás e do Consulado Honorário em Uberaba
+Consulado Honorário em Uberlândia - Municípios de Coromandel e Patos de Minas e pelos limites do Estados de Mato [nome] em Uberaba
 
 Consulado Honorário em Varginha - Municípios de Santiago, Bom Sucesso, Santo António do Amparo, Santana do Jacaré, Campo Belo, Cristais, Guapé, Capitólio, S. João Baptista do Glória e pelos limites do Estado de S. Paulo e da área do posto honorário em Uberaba.
 
@@ -414,7 +416,7 @@ Vice-Consulado de Portugal no Recife: Estados de Pernambuco, Paraíba, Alagoas e
 
 Postos dependentes:
 
-Consulado Honorário em João Pessoa - Estado de Paraíba
+Consulado Honorário em [nome] - Estado de Paraíba
 
 Consulado Honorário do Maceió - Estado de Alagoas
 
@@ -436,7 +438,7 @@ Postos dependentes:
 
 Consulado Honorário em Ilhéus - Municípios de Ilhéus e Itabuna
 
-Consulado Honorário em Porto Seguro - Municípios de Porto Seguro, Itagimirim, Eunapólis, Santa Cruz de Cabrália, Guaratinga, Itamaraju, Itanhém, Prado, Medeiros Neto, Alcobaça, Caravelas, Lajedão, Ibirapuã, Nova Viçosa, Mucuri, Arraial d'Ajuda, Belmonte, Ponta do Corumbau, Teixeira de Freitas e Trancoso
+Consulado Honorário em Porto Seguro - Municípios de Porto Seguro, Itagimirim, Eunapólis, Santa Cruz de Cabrália, Guaratinga, Itamaraju, Itanhém, Prado, [nome], Alcobaça, Caravelas, Lajedão, Ibirapuã, Nova Viçosa, Mucuri, Arraial d'Ajuda, Belmonte, Ponta do Corumbau, [nome]
 
 Consulado Honorário em Aracajú - Estado de Sergipe
 
@@ -444,47 +446,47 @@ Consulado Geral de Portugal em São Paulo: Estado de São Paulo (incluindo os mu
 
 Postos dependentes:
 
-Consulado Honorário em Bauru - Municípios de Agudos, Arealva, Avaí, Balbinos, Bariri, Barra Bonita, Bauru, Bocaina, Boracéia, Borborema, Cabrália Paulista, Cafelândia, Duartina, Getulina, Guaiçara, Guaimbé, Guarantã, Iacanga, Ibitinga, Igaraçu do Tietê, Itaju, Itapuí, Júlio Mesquita, Lençois Paulista, Lins, Lucianópolis, Macatuba, Pederneiras, Pirajui, Piratinga, Pongaí, Presidente Alves, Reginópolis, Sabino e Uru.
+Consulado Honorário em Bauru - Municípios de Agudos, Arealva, Avaí, Balbinos, Bariri, Barra Bonita, Bauru, Bocaina, Boracéia, Borborema, Cabrália Paulista, Cafelândia, Duartina, Getulina, Guaiçara, Guaimbé, Guarantã, Iacanga, Ibitinga, Igaraçu do Tietê, Itaju, Itapuí, [nome], Lençois Paulista, Lins, Lucianópolis, Macatuba, Pederneiras, Pirajui, Piratinga, Pongaí, Presidente Alves, Reginópolis, Sabino e Uru.
 
 Consulado Honorário em Botucatu - Municípios de Angatuba, Anhembi, Arandu, Areiópolis, Avaré, Bernardino de Campos, Bofete, Botucatu, Buri, Cerqueira César, Cerquilho, Chavantes, Conchas, Coronel Macedo, Fartura, Guareí, Ipauçu, Itaberá, Itaí, Itapeva, Itapoporanga, Itararé, Itatinga, Laranjal Paulista, Manduri, Óleo, Ourinhos, Paranapanema, Pardinho, Pereiras, Piraju, Ribeirão Branco, Ribeirão do Sul, Ribeirão Vermelho do Sul, Salto Grande, Santa Bárbara do Rio Pardo, S.Manuel, S. Pedro do Turvo, Sarutáia, Taguaí, Tatuí, Taquarituba, Tejupá, Tietê, Timburi e Ubirajara.
 
-Consulado Honorário em Campinas - Municípios de Americana, Amparo, Campinas, Campo Limpo, Capivari, Charqueada, Cordeirópolis, Cosmópolis, Elias Fausto, Iracemápolis, Itupeva, Jaguariuna, Jundiaí, Limeira, Louveira, Mombuca, Monte-Mor, Nova Odessa, Paulínia, Pedreira, Piracicaba, Rafard, Rio das Pedras, Santa Bárbara de Oeste, Socorro, Sumaré, Valinhos, Várzea Paulista e Vinhedo.
+Consulado Honorário em Campinas - Municípios de Americana, Amparo, Campinas, Campo Limpo, Capivari, Charqueada, Cordeirópolis, Cosmópolis, [nome], Iracemápolis, Itupeva, Jaguariuna, Jundiaí, Limeira, Louveira, Mombuca, Monte-Mor, Nova Odessa, Paulínia, Pedreira, Piracicaba, Rafard, Rio das Pedras, Santa Bárbara de Oeste, Socorro, Sumaré, Valinhos, Várzea Paulista e Vinhedo.
 
 Consulado Honorário em Campo Grande - Municípios do estado de Mato Grosso do Sul com exceção dos municípios de Aparecida do Taboado, Cassilândia, Corumbá, Inocência, Ladário e Três Lagoas.
 
 Consulado Honorário em Corumbá - Municípios de Corumbá e Ladário, no estado de Mato Grosso
 
-Consulado Honorário em Marília - Municípios de Álvaro de Carvalho, Alvinlândia, Assis, Borá, Campos Novos Paulista, Cândido Mota, Cruzália, Echaporã, Florínia, Gália, Garça, Ibirarema, Lupércio, Lutécia, Maracaí, Marília, Ocauçu, Oriente, Óscar Bressane, Palmital, Paraguaçu Paulista, Platina, Pompeia, Queirós e Vera Cruz
+Consulado Honorário em Marília - Municípios de [nome], Alvinlândia, Assis, Borá, Campos Novos Paulista, [nome], Cruzália, Echaporã, Florínia, Gália, Garça, Ibirarema, Lupércio, Lutécia, Maracaí, Marília, Ocauçu, Oriente, [nome], Palmital, Paraguaçu Paulista, Platina, Pompeia, [nome]
 
-Consulado Honorário em Presidente Epitácio - Municípios de Bataguassu (MS), Nova Andradina (MS), Presidente Epitácio, Presidente Venceslau, Marabá Paulista, Primavera e Rosana.
+Consulado Honorário em Presidente Epitácio - Municípios de Bataguassu (MS), Nova Andradina (MS), Presidente Epitácio, Presidente Venceslau, Marabá Paulista, [nome].
 
-Consulado Honorário em Presidente Prudente - Municípios de Presidente Prudente, Caiuá, Marabá Paulista, Mirante do Paranapanema, Piquerobi, Rancharia, Santo Anastácio e Teodoro Sampaio.
+Consulado Honorário em Presidente Prudente - Municípios de Presidente Prudente, Caiuá, Marabá Paulista, Mirante do Paranapanema, Piquerobi, Rancharia, Santo Anastácio e [nome].
 
-Consulado Honorário em Ribeirão Preto - Municípios de Altinópolis, Aramina, Barrinha, Batatais, Brodosqui, Buritizal, Caconde, Cajuru, Cássia dos Coqueiros, Cravinhos, Divinolândia, Dumont, Franca, Guaíra, Cristais Paulista (ex-Guapuã), Guará, Igarapava, Ipuã, Itirapuã, Itobi, Ituverava, Jardinópolis, Jeriquara, Luís António, Miguelópolis, Mococa, Morro Agudo, Nuporanga, Orlândia, Patrocínio Paulista, Pedregulho, Pinhal, Pontal, Restinga, Ribeirão Corrente, Ribeirão Preto, Rifaina, Sales Oliveira, Santa Rosa de Viterbo, Santo António da Alegria, Santo António do Jardim, S. Joaquim da Barra, S. José da Bela Vista, S. Simão, Serra Azul, Serrana, Sertãozinho e Tapiratiba.
+Consulado Honorário em Ribeirão Preto - Municípios de Altinópolis, Aramina, Barrinha, Batatais, Brodosqui, Buritizal, Caconde, Cajuru, Cássia dos Coqueiros, Cravinhos, Divinolândia, Dumont, Franca, Guaíra, Cristais Paulista (ex-Guapuã), Guará, Igarapava, Ipuã, Itirapuã, Itobi, Ituverava, Jardinópolis, Jeriquara, [nome], Miguelópolis, Mococa, Morro Agudo, Nuporanga, Orlândia, Patrocínio Paulista, Pedregulho, Pinhal, Pontal, Restinga, Ribeirão Corrente, Ribeirão Preto, Rifaina, [nome], Santa Rosa de Viterbo, Santo António da Alegria, Santo António do Jardim, [nome], S. José da Bela Vista, S. Simão, Serra Azul, Serrana, Sertãozinho e Tapiratiba.
 
-Consulado Honorário em Santos - Municípios de Santos, Apiaí, Barra do Turvo, Cananeia, Capão Bonito, Cubatão, Eldorado, Guapiara, Guarujá, Iguape, Ilhabela, Iporanga, Itanhaém, Itariri, Jacupiranga, Juquiá, Miracatu, Mongaguá, Pariquera-Açu, Pedro de Toledo, Peruibe, Praia Grande
+Consulado Honorário em Santos - Municípios de Santos, Apiaí, Barra do Turvo, Cananeia, Capão Bonito, Cubatão, Eldorado, Guapiara, Guarujá, Iguape, Ilhabela, Iporanga, Itanhaém, Itariri, Jacupiranga, Juquiá, Miracatu, Mongaguá, Pariquera-Açu, [nome], Peruibe, Praia Grande
 
-Consulado Honorário de São José do Rio Preto - Municípios de Adolfo, Álvares Florence, Américo de Campos, Aparecida de Oeste, Aparecida do Taboado (MS) Ariranha, Auriflama, Bálsamo, Borboleta, Buritama, Cardoso, Cassilândia (MS) Catanduva, Catiguá, Cedral, Cosmorama, Docinópolis, Estrela de Oeste, Fernandopolis, Floreal, Gastão Vidigal, General Salgado, Guapiaçu, Guarani de Oeste, Guzolândia, Ibirá, Indiaporã, Inocência (MS) Irapuã, Itajobi, Jaci, Jales, José Bonifácio, Macaubal, Macedônia, Magda, Marinópolis, Mendonça, Meridiano, Mira Estrela, Mirassol, Mirassolândia, Monções, Monte Aprazível, Neves Paulista, Nhandeara, Nipoã, Nova Aliança, Nova Lusitânia, Novo Horizonte, Palmares Paulista, Palmeira do Oeste, Paranapuã, Pedranópolis. Pindorama, Planalto, Polôni, Pontes Gestal, Populina, Potirendaba, Rubineia, Sales, Santa Adélia, Santa Albertina, Santa Clara de Oeste, Santa Fé do Sul, Santana da Ponte Pensa, Santa Rita de Oeste, S. Francisco, S. João das Duas Pontes, S. José do Rio Preto, Sebastianópolis do Sul, Tabapuã, Tanabi, Três Fronteiras, Turiúba, Turmalina, Uchoa, Ucrânia, União Paulista, Urupês, Valentim Gentil e Votuporanga.
+Consulado Honorário de São José do Rio Preto - Municípios de Adolfo, Álvares Florence, Américo de Campos, Aparecida de Oeste, Aparecida do Taboado (MS) Ariranha, Auriflama, Bálsamo, Borboleta, Buritama, Cardoso, Cassilândia (MS) Catanduva, Catiguá, Cedral, Cosmorama, Docinópolis, Estrela de Oeste, Fernandopolis, Floreal, [nome], General [nome], Guapiaçu, Guarani de Oeste, Guzolândia, Ibirá, Indiaporã, Inocência (MS) Irapuã, Itajobi, Jaci, Jales, [nome], Macaubal, Macedônia, Magda, Marinópolis, Mendonça, Meridiano, [nome], Mirassol, Mirassolândia, Monções, Monte Aprazível, [nome], Nhandeara, Nipoã, Nova Aliança, Nova Lusitânia, Novo Horizonte, Palmares Paulista, Palmeira do Oeste, Paranapuã, Pedranópolis. Pindorama, Planalto, Polôni, Pontes Gestal, Populina, Potirendaba, Rubineia, Sales, Santa Adélia, Santa Albertina, Santa Clara de Oeste, Santa Fé do Sul, Santana da Ponte Pensa, Santa Rita de Oeste, S. Francisco, S. João das Duas Pontes, S. José do Rio Preto, Sebastianópolis do Sul, Tabapuã, Tanabi, Três Fronteiras, Turiúba, Turmalina, Uchoa, Ucrânia, União Paulista, Urupês, [nome].
 
-Consulado Honorário em Tupã - Municípios de Adamantina, Bastos, Dracena, Flora Rica, Flórida Paulista, Herculândia, Iacri, Inúbia Paulista, Irapuru, Junqueirópolis, Lucélia, Mariápolis, Monte Castelo, Nova Guataporanga, Osvaldo Cruz, Ouro Verde, Pacaembu, Panorama, Parapuã, Pauliceia, Quintana, Riópolis, Sagres, Salmourão, Santa Mercedes, S. Jorge do Pau de Alho, Tupã e Tupi Paulista
+Consulado Honorário em Tupã - Municípios de Adamantina, Bastos, Dracena, Flora Rica, Flórida Paulista, Herculândia, Iacri, Inúbia Paulista, Irapuru, Junqueirópolis, Lucélia, Mariápolis, Monte Castelo, Nova Guataporanga, [nome], Ouro Verde, Pacaembu, Panorama, Parapuã, Pauliceia, Quintana, Riópolis, Sagres, Salmourão, Santa Mercedes, S. Jorge do Pau de Alho, [nome]
 
 16) Canadá
 
-Consulado Geral de Portugal em Montreal: Província de Quebeque, com exceção da cidade de Gatineau, Províncias da Nova Escócia, New Brunswick, Ilha do Príncipe Eduardo, Terra Nova e Labrador e Cidade da Cornualha na Província de Ontário.
+Consulado Geral de Portugal em Montreal: Província de Quebeque, com exceção da cidade de Gatineau, Províncias da Nova Escócia, New Brunswick, Ilha do [nome], Terra Nova e [nome] na Província de Ontário.
 
 Posto dependente:
 
 Consulado Honorário em Quebeque - Cidade e Distrito de Quebeque
 
-Secção Consular da Embaixada de Portugal em Otava: cidade de Gatineau na Província do Québec e cidades de Otava e Kingston na Província de Ontário, bem como todas as localidades nessa província a leste de e atravessadas pela linha estabelecida entre Arnprior pela estrada n.º 17 até Carleton Place e pela estrada n.º 15 até Kingston, excluindo, porém, a cidade de Cornwall.
+Secção Consular da Embaixada de Portugal em Otava: cidade de Gatineau na Província do Québec e cidades de Otava e Kingston na Província de Ontário, bem como todas as localidades nessa província a leste de e atravessadas pela linha estabelecida entre Arnprior pela estrada n.º 17 até [nome] e pela estrada n.º 15 até Kingston, excluindo, porém, a cidade de Cornwall.
 
-Consulado Geral de Portugal em Toronto: Território do Nunavut e Províncias do Manitoba e do Ontário, com a exceção, nesta, das cidades de Otava, Kingston e Cornwall, bem como de todas as localidades nessa província a leste de e atravessadas pela linha estabelecida entre Arnprior pela estrada n.º 17 até Carleton Place e pela estrada n.º 15 até Kingston.
+Consulado Geral de Portugal em Toronto: Território do [nome], com a exceção, nesta, das cidades de Otava, Kingston e Cornwall, bem como de todas as localidades nessa província a leste de e atravessadas pela linha estabelecida entre Arnprior pela estrada n.º 17 até [nome] e pela estrada n.º 15 até Kingston.
 
 Posto dependente:
 
 Consulado Honorário em Winnipeg - Província de Manitoba
 
-Consulado Geral de Portugal em Vancouver: Províncias de Colúmbia Britânica, de Saskatchewan e de Alberta e Territórios de Yukon e do Noroeste
+Consulado Geral de Portugal em Vancouver: [nome], de [nome]
 
 Posto dependente:
 
@@ -500,15 +502,15 @@ Secção Consular da Embaixada de Portugal em Bogotá: Territórios da Colômbia
 
 Postos dependentes:
 
-Consulado Honorário em Cartagena - Departamentos de Atlântico, Bolívar, Cesar, Córdoba, La Guajira, Magdalena, San Andrés, Providencia, Santa Catalina e Sucre
+Consulado Honorário em Cartagena - Departamentos de Atlântico, Bolívar, Cesar, Córdoba, La Guajira, Magdalena, [nome], Providencia, Santa Catalina e Sucre
 
-Consulado Honorário em Medellín - Departamentos de Antioquia e Chocó
+Consulado Honorário em Medellín - Departamentos de [nome]
 
-Consulado Honorário em Cali - Departamentos do Cauca, Nariño, Putumayo e Valle del Cauca
+Consulado Honorário em Cali - Departamentos do Cauca, Nariño, [nome]
 
-Consulado Honorário em Guayaquil - Províncias de Azuay, Bolivar, Cañar, El Oro, Guayas, Loja, Los Rios, Morona-Santiago e Zamora-Chinchipe (Equador).
+Consulado Honorário em Guayaquil - [nome], Bolivar, Cañar, El Oro, Guayas, Loja, Los Rios, Morona-Santiago e Zamora-Chinchipe (Equador).
 
-Consulado Honorário em Quito - Províncias de Carchi, Chimborazo, Cotopaxi, Esmeraldas, Imbabura, Manabí, Napo Pechincha, Tungurahua, Napo, Pastaza e Ilhas Galápagos (Equador)
+Consulado Honorário em Quito - [nome], Chimborazo, Cotopaxi, Esmeraldas, Imbabura, Manabí, [nome], Tungurahua, Napo, [nome] (Equador)
 
 19) Cuba
 
@@ -530,23 +532,23 @@ Consulado Honorário de Filadélfia - Estado da Pensilvânia
 
 Consulado de Portugal em New Bedford: Condados de Plymouth, Barnstable, Dukes, Nantucket e Bristol, do Estado do Massachusetts.
 
-Consulado Geral de Portugal em Nova Iorque: Estados de Nova Iorque, Michigan, Connecticut e Territórios das Ilhas Virgens, Porto Rico e Bahamas.
+Consulado Geral de Portugal em Nova Iorque: Estados de Nova Iorque, Michigan, Connecticut e Territórios das Ilhas Virgens, Porto [nome].
 
 Postos dependentes:
 
 Consulado Honorário em Waterbury-Naugatuck - Estado de Connecticut
 
-Consulado Honorário em San Juan de Puerto Rico - Território de Porto Rico
+Consulado Honorário em [nome] - Território de Porto Rico
 
 Consulado Honorário em Nassau - Ilhas Bahamas
 
-Consulado Geral de Portugal em São Francisco: Estados da Califórnia, Alasca, Arizona, Montana, Idaho, Wyoming, Colorado, Havai, Utah, Nevada, Washington, Oregon, Novo México e territórios do Guam, Samoa Americana e Ilhas da Micronésia.
+Consulado Geral de Portugal em São Francisco: Estados da Califórnia, Alasca, Arizona, Montana, Idaho, Wyoming, Colorado, Havai, Utah, Nevada, Washington, Oregon, Novo México e territórios do Guam, [nome].
 
 Postos dependentes:
 
-Consulado Honorário em Los Angeles - Estado do Novo México, Arizona e no Estado da Califórnia os Condados de S. Luís Obispo, Kern, S. Bernardino, Santa Bárbara, Ventura, Los Angeles, Orange, Riverside, São Diego e Imperial
+Consulado Honorário em [nome] - Estado do Novo México, Arizona e no Estado da Califórnia os [nome], Kern, [nome], Santa Bárbara, Ventura, [nome], Orange, Riverside, São Diego e Imperial
 
-Consulado Honorário em San Diego - Condado de San Diego
+Consulado Honorário em [nome] - [nome]
 
 Consulado Honorário em Tulare - Condados de Tulare, Kings e Fresno
 
@@ -554,7 +556,7 @@ Consulado Honorário em Honolulu - Estado do Havaí
 
 Consulado Honorário em Phoenix - Estado do Arizona
 
-Secção Consular da Embaixada de Portugal em Washington: Distrito da Columbia e Estados de Arkansas, Alabama, Carolina do Norte, Carolina do Sul, Dakota do Norte, Dakota do Sul, Geórgia, Illinois, Indiana, Iowa, Florida, Kansas, Kentucky, Louisiana, Maryland Michigan, Minnesota, Missouri, Mississípi, Nebrasca, Ohio, Oklahoma, Tennessee, Texas, Wisconsin, Virgínia, West Virgínia.
+Secção Consular da Embaixada de Portugal em Washington: Distrito da Columbia e Estados de Arkansas, Alabama, [nome], [nome], Dakota do Norte, Dakota do Sul, Geórgia, Illinois, Indiana, Iowa, Florida, Kansas, Kentucky, Louisiana, Maryland Michigan, Minnesota, Missouri, Mississípi, Nebrasca, Ohio, Oklahoma, Tennessee, Texas, Wisconsin, Virgínia, [nome].
 
 Postos dependentes:
 
@@ -570,11 +572,11 @@ Consulado Honorário em Miami - Sul do Estado da Flórida
 
 Consulado Honorário em Nova Orleães - Estados do Mississípi, Arkansas e Louisiana
 
-Consulado Honorário em Palm Coast - Norte e Centro do Estado da Florida
+Consulado Honorário em [nome] - Norte e Centro do Estado da Florida
 
 21) México
 
-Secção Consular da Embaixada de Portugal na Cidade do México: Território dos Estados Unidos Mexicanos e Territórios da Guatemala, El Salvador, Honduras, Nicarágua, Belize, da República Dominicana e das Ilhas Turcas e Caicos.
+Secção Consular da Embaixada de Portugal na Cidade do México: Território dos Estados Unidos [nome], El Salvador, Honduras, Nicarágua, Belize, da República [nome].
 
 Postos dependentes:
 
@@ -582,11 +584,11 @@ Consulado Honorário em Cancun - Estado de Quintana Roo
 
 Consulado Honorário em Guadalajara - Estado de Jalisco
 
-Consulado Honorário em Monterrey - Estado de Nuevo Léon
+Consulado Honorário em Monterrey - Estado de [nome]
 
 Consulado Honorário em Vera Cruz - Estado de Vera Cruz
 
-Consulado Honorário em San Salvador - Território de San Salvador
+Consulado Honorário em [nome] - Território de [nome]
 
 Consulado Honorário em Guatemala - Território da Guatemala
 
@@ -600,11 +602,11 @@ Consulado Honorário em Santo Domingo - República Dominicana
 
 22) Panamá
 
-Secção Consular da Embaixada de Portugal na Cidade do Panamá: Territórios do Panamá e da Costa Rica
+Secção Consular da Embaixada de Portugal na Cidade do Panamá: Territórios do [nome]
 
 Posto dependente:
 
-Consulado Honorário em San José da Costa Rica - Território da Costa Rica
+Consulado Honorário em [nome] - Território da Costa Rica
 
 23) Peru
 
@@ -612,7 +614,7 @@ Secção Consular da Embaixada de Portugal em Lima: Territórios do Peru e da Bo
 
 Postos dependentes:
 
-Consulado Honorário em Cusco - Departamentos de Cusco e Puno
+Consulado Honorário em Cusco - Departamentos de [nome]
 
 Consulado Honorário em Iquitos - Departamento de Loreto
 
@@ -630,19 +632,19 @@ Consulado Honorário em Colónia do Sacramento - Território de Colónia do Sacr
 
 25) Venezuela
 
-Consulado Geral de Portugal em Caracas: Território da Venezuela: Distrito Capital, Estados de Miranda, Vargas, Guárico, Anzoátegui, Nueva Esparta, Sucre, Monagas, Delta Amacuro, Bolívar, Amazonas e Dependências Federais.
+Consulado Geral de Portugal em Caracas: Território da Venezuela: Distrito Capital, Estados de Miranda, Vargas, Guárico, Anzoátegui, [nome], Sucre, Monagas, Delta Amacuro, Bolívar, [nome].
 
 Estados: Trinidad e Tobago, Guiana, Suriname, Barbados, Granada, São Vicente e Grenadinas, Antígua e Barbuda, São Cristóvão e Nevis e Jamaica.
 
-Territórios sobre a soberania do Reino Unido: Anguilla, Ilhas Virgens Britânicas e Monserrate.
+Territórios sobre a soberania do Reino Unido: Anguilla, Ilhas [nome].
 
 Postos dependentes:
 
-Consulado Honorário em Ciudad Guyana (Venezuela) - Território do Estado de Bolívar.
+Consulado Honorário em [nome] (Venezuela) - Território do Estado de Bolívar.
 
 Consulado Honorário em Los Teques (Venezuela) - Municípios de Guaicaipuro, Carrizal e Los Salias do Estado de Miranda
 
-Consulado Honorário em Porlamar (Venezuela) - Território do Estado de Nueva Esparta.
+Consulado Honorário em Porlamar (Venezuela) - Território do Estado de [nome].
 
 Consulado Honorário em St.John's - Território de Antígua e Barbuda
 
@@ -676,7 +678,7 @@ Consulado Honorário em Mérida - Cidade de Mérida
 
 Consulado Honorário em Punto Fijo - Estado Falcon
 
-Consulado Honorário em San Cristobal - Região de San Cristobal
+Consulado Honorário em [nome] - Região de [nome]
 
 Ásia
 
@@ -700,9 +702,9 @@ Posto dependente:
 
 Consulado Honorário em Hong-Kong - Território de Hong-Kong
 
-Consulado Geral de Portugal em Cantão: Províncias de Guandgong, Guangxi, Fujian, Hainan e Hunan.
+Consulado Geral de Portugal em Cantão: [nome], Guangxi, Fujian, Hainan e Hunan.
 
-Consulado Geral em Xangai: Município de Xangai e as Províncias de Jiangsu, Anhui, Zhejiang e Jiangxi.
+Consulado Geral em Xangai: Município de Xangai e as [nome], Anhui, Zhejiang e Jiangxi.
 
 28) Coreia do Sul (República da Coreia)
 
@@ -714,13 +716,13 @@ Consulado Honorário em Busan - Cidade de Busan
 
 29) Índia
 
-Consulado Geral de Portugal em Goa: Estados de Goa e Maharastra, territórios de Damão, Diu, Dadrá e Nagar Aveli
+Consulado Geral de Portugal em Goa: Estados de Goa e Maharastra, territórios de Damão, Diu, [nome]
 
-Secção Consular da Embaixada de Portugal em Nova Deli: Estados de Andhra Pradesh, Arunachal Pradesh, Assam, Bengala Ocidental, Bihar, Chhattisgarh, Gujarat, Haryana, Himachal Pradesh, Jammu e Caxemira, Jharkhand, Karnataka, Kerala, Madhya Pradesh, Manipur, Meghalaya, Mizoram, Nagaland, Orissa, Punjab, Rajasthan, Sikkim, Tamil Nadu, Teangana, Tripura, Uttar Pradesh, Utturakhand, território de Andaman e Ilhas Nicobar, território de Chandigarh, território de Lakshadweep (Ilhas Laquedivas), território da capital nacional de Deli, território de Puducherry; Territórios do Butão, Bangladesh, Ilhas Maldivas, Nepal e Sri Lanka.
+Secção Consular da Embaixada de Portugal em Nova Deli: Estados de [nome], [nome], Assam, Bengala Ocidental, Bihar, Chhattisgarh, Gujarat, Haryana, [nome], Jammu e Caxemira, Jharkhand, Karnataka, Kerala, [nome], Manipur, Meghalaya, Mizoram, Nagaland, Orissa, Punjab, Rajasthan, Sikkim, [nome], Teangana, Tripura, [nome], Utturakhand, território de [nome], território de Chandigarh, território de Lakshadweep (Ilhas Laquedivas), território da capital nacional de Deli, território de Puducherry; Territórios do Butão, Bangladesh, Ilhas Maldivas, [nome].
 
 Postos dependentes:
 
-Consulado Honorário em Chennai - Estado de Tamil Nadu
+Consulado Honorário em Chennai - Estado de [nome]
 
 Consulado Honorário em Calcutá - Estado de Bengala Ocidental
 
@@ -728,19 +730,19 @@ Consulado Honorário em Mumbai - Estado de Maharastra
 
 Consulado Honorário em Katmandu - Território do Nepal
 
-Consulado Honorário em Colombo - Território do Sri Lanka
+Consulado Honorário em Colombo - Território do [nome]
 
 Consulado Honorário em Daca - Território do Bangladesh
 
 30) Indonésia
 
-Secção Consular da Embaixada de Portugal em Jacarta: Territórios da Indonésia, do Sultanato do Brunei e das Filipinas
+Secção Consular da Embaixada de Portugal em Jacarta: Territórios da Indonésia, do [nome]
 
 Postos dependentes:
 
 Consulado Honorário em Bali - Ilha de Bali
 
-Consulado Honorário em Cebu - Arquipélago Visayas e Arquipélago de Mindanao
+Consulado Honorário em Cebu - Arquipélago [nome]
 
 Consulado Honorário em Manila - Metro Manila e arquipélago Luzón
 
@@ -752,13 +754,13 @@ Postos dependentes:
 
 Consulado Honorário em Kobe - Prefeituras de Hyogo, Tottori, Shimane, Okayama, Hiroshima e Yamaguchi
 
-Consulado Honorário em Quioto - Prefeituras de Quioto e Shiga
+Consulado Honorário em Quioto - [nome]
 
 Consulado Honorário em Nagasaki - Prefeituras de Nagasaqui, Saga, Fukuoka, Kumamoto, Oita, Miyazaki, Kagoshima e Okinawa.
 
-Consulado Honorário em Nagoya - Prefeituras de Aichi e Mie
+Consulado Honorário em Nagoya - [nome]
 
-Consulado Honorário em Osaka - Prefeituras de Osaka, Nara e Wakayama
+Consulado Honorário em Osaka - Prefeituras de Osaka, [nome]
 
 Consulado Honorário em Tokushima - Prefeituras de Tokushima, Kagawa, Kochi e Ehime
 
@@ -772,15 +774,15 @@ Secção Consular da Embaixada de Portugal em Banguecoque: Territórios do Reino
 
 Postos dependentes:
 
-Consulado Honorário em Chiang Mai - Território do Norte e Nordeste da Tailândia
+Consulado Honorário em [nome] - Território do Norte e Nordeste da Tailândia
 
 Consulado Honorário em Hanói - Territórios Norte do Vietname
 
-Consulado Honorário em Ho Chi Min - Território Sul do Vietname
+Consulado Honorário em [nome] - Território Sul do Vietname
 
 Consulado Honorário em Vientiane - Território do Laos
 
-Consulado Honorário em Kuala Lumpur- Território da Malásia
+Consulado Honorário em [nome]- Território da Malásia
 
 34) Timor-Leste
 
@@ -790,7 +792,7 @@ Europa
 
 35) Alemanha
 
-Consulado Geral de Estugarda: Estados Federados de Baden-Württemberg, Baviera, Renânia Palatinado, Hessen e Sarre.
+Consulado Geral de Estugarda: Estados Federados de Baden-Württemberg, Baviera, [nome], Hessen e Sarre.
 
 Postos dependentes:
 
@@ -798,7 +800,7 @@ Consulado Honorário em Munique - Estado da Baviera
 
 Consulado Honorário em Frankfurt - Estado de Hesse
 
-Consulado Geral de Dusseldórfia: Estado Federado da Renânia do Norte Vestefália
+Consulado Geral de Dusseldórfia: Estado Federado da [nome]
 
 Consulado Geral de Hamburgo: Estados Federados de Hamburgo e de Schleswig-Holstein, Baixa Saxónia, Cidade Estado de Hamburgo e Cidade Estado de Bremen
 
@@ -822,7 +824,7 @@ Postos dependentes:
 
 Consulado Honorário em Innsbruck - Estado do Tirol e Estado de Vorarlberg
 
-Consulado Honorário em Linz - Províncias da Alta Áustria e da Baixa Áustria
+Consulado Honorário em Linz - [nome] da Alta Áustria e da Baixa Áustria
 
 Consulado Honorário em Graz - Estado da Estíria Consulado Honorário em Salzburgo - Estado da Caríntia e Estado de Salzburgo
 
@@ -832,11 +834,11 @@ Secção Consular da Embaixada de Portugal em Bruxelas: Território da Bélgica
 
 Postos dependentes:
 
-Consulado Honorário em Antuérpia - Províncias de Antuérpia, da Flandres Oriental e Limburgo.
+Consulado Honorário em Antuérpia - [nome] de Antuérpia, da [nome].
 
 Consulado Honorário em Bruges - Província da Flandres Ocidental
 
-Consulado Honorário em Liège - Províncias de Liège e do Luxemburgo.
+Consulado Honorário em Liège - [nome].
 
 38) Bulgária
 
@@ -844,7 +846,7 @@ Secção Consular da Embaixada de Portugal em Sófia: Território da República 
 
 Posto dependente:
 
-Consulado Honorário em Burgas - Regiões de Burgas e Varna
+Consulado Honorário em Burgas - Regiões de [nome]
 
 39) Chipre
 
@@ -860,7 +862,7 @@ Consulado Honorário em Beirute - Território do Líbano
 
 Consulado Honorário em Alepo - Territórios de Tartus, Al Ladhiqiyah, Latakia, Hamah, Idlib, Halab o Aleppo, Ar Raqqah, Al-Hasakah
 
-Consulado Honorário em Damasco - Territórios de Dimashq, Rif Dimashq, Al Qunaytirah, Dar'a, As Suwayda o Sweida, Homs, Dayr az Zawr
+Consulado Honorário em Damasco - Territórios de Dimashq, [nome], Al Qunaytirah, Dar'a, As Suwayda o Sweida, Homs, Dayr az Zawr
 
 40) Croácia
 
@@ -886,25 +888,25 @@ Consulado Geral de Portugal em Barcelona:
 
 Espanha: Comunidade Autónoma de Aragão, Comunidade Autónoma das Baleares; Comunidade Autónoma da Catalunha, Comunidade Valenciana, Região de Múrcia.
 
-Andorra: Principado de Andorra
+Andorra: [nome] de Andorra
 
 Posto dependente:
 
-Consulado Honorário em Andorra - Principado de Andorra
+Consulado Honorário em Andorra - [nome] de Andorra
 
-Secção Consular da Embaixada de Portugal em Madrid: Principado das Astúrias, Comunidade Autónoma das Canárias, Comunidade Autónoma da Cantábria, Comunidade Autónoma de Castela e Leão, Comunidade Autónoma de Castela - La Mancha, Comunidade Autónoma da Extremadura, Comunidade Autónoma de La Rioja, Comunidade de Madrid, Comunidade Foral de Navarra, Comunidade Autónoma do País Basco.
+Secção Consular da Embaixada de Portugal em Madrid: [nome], Comunidade Autónoma das Canárias, Comunidade Autónoma da Cantábria, Comunidade Autónoma de Castela e Leão, Comunidade Autónoma de Castela - La Mancha, Comunidade Autónoma da Extremadura, Comunidade Autónoma de La [nome], Comunidade de Madrid, Comunidade Foral de Navarra, Comunidade Autónoma do País Basco.
 
 Postos dependentes:
 
 Consulado Honorário em Badajoz - Província de Badajoz, da Comunidade Autónoma da Estremadura
 
-Consulado Honorário em Bilbau - Comunidade Autónoma da Cantábria, Comunidade Autónoma de La Rioja, Comunidade Floral de Navarra, Comunidade Autónoma do País Basco, Província de Burgos, da Comunidade Autónoma de Castela e Leão
+Consulado Honorário em Bilbau - Comunidade Autónoma da Cantábria, Comunidade Autónoma de La [nome], Comunidade Floral de Navarra, Comunidade Autónoma do País Basco, Província de Burgos, da Comunidade Autónoma de Castela e Leão
 
 Consulado Honorário em Cáceres - Província de Cáceres, da Comunidade Autónoma da Extremadura
 
-Consulado Honorário em Las Palmas de Gran Canaria - Província de Las Palmas, da Comunidade Autónoma das Canárias
+Consulado Honorário em Las [nome] - Província de Las Palmas, da Comunidade Autónoma das Canárias
 
-Consulado Honorário em Leão - Províncias de Leão, Palencia, Valladolid e Zamora, da Comunidade Autónoma de Castela e Leão, Principado das Astúrias
+Consulado Honorário em Leão - [nome], Palencia, Valladolid e Zamora, da Comunidade Autónoma de Castela e Leão, Principado das Astúrias
 
 Consulado Honorário em Santa Cruz de Tenerife - Província de Santa Cruz de Tenerife, da Comunidade Autónoma das Canárias
 
@@ -938,35 +940,35 @@ Consulado Honorário em Dax - Landes
 
 Consulado Honorário em Pau - Pyrénées-Atlantiques
 
-Consulado Geral de Portugal em Estrasburgo: Departamentos de Bas-Rhin, Haute-Rhin; do Doubs, dos Vosges, da Haute-Saône e do Territorio de Belfort e da Haute Marne, da Meurthe-et-Mosselle, da Meuse e da Moselle
+Consulado Geral de Portugal em Estrasburgo: Departamentos de Bas-Rhin, Haute-Rhin; do Doubs, dos Vosges, da [nome], da Meurthe-et-Mosselle, da Meuse e da Moselle
 
 Posto dependente:
 
-Consulado Honorário em Nancy - Departamentos de Haute Marne, Meuse, Meurthe-et-Mosselle.
+Consulado Honorário em Nancy - Departamentos de [nome], Meuse, Meurthe-et-Mosselle.
 
-Consulado Geral de Portugal em Lyon: Departamentos de Ain; Cantal; Corrèze; Creuse; Côte d'Or; Haute-Loire; Haute-Savoie; Jura; Loire; Saône-et-Loire; Savoie; Rhône; Ysère; Nièvre e Puy-de-Dôme e Allier
+Consulado Geral de Portugal em Lyon: Departamentos de Ain; Cantal; Corrèze; Creuse; Côte d'Or; Haute-Loire; Haute-Savoie; Jura; Loire; Saône-et-Loire; Savoie; Rhône; Ysère; [nome]
 
 Posto dependente:
 
-Consulado Honorário em Clermont-Ferrand - Departamentos de Cantal, Corrèze, Creuse, Nièvre e Puy-de-Dôme e Allier
+Consulado Honorário em Clermont-Ferrand - Departamentos de Cantal, Corrèze, Creuse, [nome]
 
 Consulado Geral de Portugal em Marselha:
 
-França: Departamentos de Alpes de Haute Provence, Hautes Alpes, Alpes-Maritimes, Ardèche, Bouches-du-Rhône; Corse-du-Sud, Haute-Corse, Drôme, Gard, Hérault, Lozère, Var e Vaucluse e Principado do Monaco
+França: Departamentos de [nome], Hautes Alpes, Alpes-Maritimes, Ardèche, Bouches-du-Rhône; Corse-du-Sud, Haute-Corse, Drôme, Gard, Hérault, Lozère, [nome]
 
 Postos dependentes:
 
-Consulado Honorário em Ajácio - Departamentos de Corse- du-Sud e Haute Corse.
+Consulado Honorário em Ajácio - Departamentos de Corse- du-[nome].
 
 Consulado Honorário em Nice - Departamentos de Alpes-Maritimes e Var
 
 Consulado Honorário em Montpellier - Departamentos de Gard, Hérault e Lozère
 
-Consulado Honorário no Mónaco - Principado do Mónaco
+Consulado Honorário no Mónaco - [nome] do Mónaco
 
 Consulado Geral de Portugal em Paris:
 
-França: Cidade de Paris, Departamentos de Aisnes, Ardenas; Aube; Calvados; Cher; Côtes d'Armor; Deux Loire-Atlantique; Eure; Eure-et-Loire; Essone; Finistère; Hautes de Seine; Haute Vienne; Indre; Indre-et-Loire; Ille-et-Villaine; Loire-et-Cher; Loiret; Maine-et-Loire; Manche; Mayenne, Morbihan; Nord; Oise; Orne; Pas-de-Calais; Sarthe; Seine Maritime Seine-et-Marne; Seine-et-St.Denis; Sèvres; Somme; Val-de-Marne; Val d'Oise; Yvelines; Yonne Vendée e Vienne.
+França: Cidade de Paris, Departamentos de Aisnes, Ardenas; Aube; Calvados; Cher; [nome]; [nome]; Eure; Eure-et-Loire; Essone; Finistère; Hautes de Seine; [nome]; Indre; Indre-et-Loire; Ille-et-Villaine; Loire-et-Cher; Loiret; Maine-et-Loire; Manche; Mayenne, Morbihan; Nord; Oise; Orne; Pas-de-Calais; Sarthe; Seine Maritime Seine-et-Marne; Seine-et-St.Denis; Sèvres; Somme; Val-de-Marne; Val d'Oise; Yvelines; [nome].
 
 Territórios Ultramarinos:
 
@@ -980,15 +982,15 @@ Postos dependentes:
 
 Consulado Honorário em Lille - Departamentos de Nord e Pas-de-Calais
 
-Consulado Honorário em Orleãs - Departamentos de Loiret e Yonne
+Consulado Honorário em Orleãs - Departamentos de [nome]
 
 Consulado Honorário em Reims - Departamentos de Aisnes, Ardenas e Marne
 
 Consulado Honorário em Rouen - Eure e Seine Maritime
 
-Consulado Honorário em Tours - Departamentos de Cher, Haute Vienne, Indre, Indre-et-Loire, Loire-et-Cher, Mayenne, Sarthe e Vienne
+Consulado Honorário em Tours - Departamentos de Cher, [nome], Indre, Indre-et-Loire, Loire-et-Cher, Mayenne, Sarthe e Vienne
 
-Vice-Consulado de Portugal em Toulouse: Departamentos de Ariège; Aude; Aveyron; Gers; Haute Garonne; Hautes Pyrinées; Pyrinées Orientales; Tarn; Tarn-et-Garonne
+Vice-Consulado de Portugal em Toulouse: Departamentos de Ariège; Aude; Aveyron; Gers; [nome]; Hautes Pyrinées; [nome]; Tarn; Tarn-et-Garonne
 
 46) Grécia
 
@@ -1004,7 +1006,7 @@ Consulado Honorário em Salónica - Prefeituras de Kalkidiki, Salonica, Kilkis, 
 
 47) Holanda
 
-Secção Consular da Embaixada de Portugal em Haia: Território do Reino dos Países Baixos; Territórios Ultramarinos de Aruba, Curaçau, St Martin, Bonaire, S. Eustácio e Saba
+Secção Consular da Embaixada de Portugal em Haia: Território do Reino dos Países Baixos; Territórios [nome], Curaçau, [nome], Bonaire, [nome]
 
 48) Hungria
 
@@ -1022,7 +1024,7 @@ Consulado Honorário em Cork - Condado de Cork
 
 Secção Consular da Embaixada de Portugal em Roma:
 
-Territórios da Itália, Territórios da Albânia, Malta e San Marino.
+Territórios da Itália, Territórios da Albânia, [nome].
 
 Postos dependentes:
 
@@ -1032,11 +1034,11 @@ Consulado Honorário em Bolonha - Emilia-Romagna
 
 Consulado Honorário em Florença - Regiões da Toscana, Marche e Umbria, com exceção do Município de Livorno
 
-Consulado Honorário em Génova - Regiões da Ligúria e da Sardenha
+Consulado Honorário em Génova - Regiões da [nome]
 
 Consulado Honorário em Livorno - Município de Livorno
 
-Consulado Honorário em Milão - Regiões da Lombardia e Trentino-Alto Adige, Toscana, Marche e Úmbria, com exceção do Município de Livorno e Municípios de La Spezia, Trieste e Ventimiglia
+Consulado Honorário em Milão - Regiões da [nome], Toscana, Marche e Úmbria, com exceção do Município de Livorno e Municípios de La Spezia, Trieste e Ventimiglia
 
 Consulado Honorário em Nápoles - Campânia, Basilicata e Calábria
 
@@ -1044,9 +1046,9 @@ Consulado Honorário em Palermo - Região da Sicília
 
 Consulado Honorário em Trieste - Município de Trieste
 
-Consulado Honorário em Turim - Regiões de Piemonte e Valle d'Osta
+Consulado Honorário em Turim - Regiões de [nome]
 
-Consulado Honorário em Veneza - Regiões de Veneto e Friuli-Venezia, com exceção do Município de Trieste
+Consulado Honorário em Veneza - Regiões de [nome], com exceção do Município de Trieste
 
 Consulado Honorário em La Valleta - Território de Malta
 
@@ -1066,19 +1068,19 @@ Postos dependentes:
 
 Consulado Honorário em Alesund - Cidade de Alesund
 
-Consulado Honorário em Bergen - Província de Hordaland e Sogn og Fjordane
+Consulado Honorário em Bergen - [nome] og Fjordane
 
 Consulado Honorário em Frederiskstad - Província de Ostfold Sul
 
-Consulado Honorário em Kristiansand - Províncias de Vest-Agder e de Aust-Agder
+Consulado Honorário em Kristiansand - [nome]
 
 Consulado Honorário em Kristiansund - Província de More og Romsdal, com exceção da cidade de Aalesund
 
 Consulado Honorário em Stavanger - Província de Rogaland
 
-Consulado Honorário em Tromso - Províncias de Nordland e Troms (incluindo as Ilhas Lofoten e Vesterallen) e Finnmark e Arquipélago de Svalbard.
+Consulado Honorário em Tromso - [nome] (incluindo as Ilhas [nome]) e [nome].
 
-Consulado Honorário em Trondheim - Províncias de Nord-Trondelag e Sor-Trondelag.
+Consulado Honorário em Trondheim - [nome].
 
 Consulado Honorário em Reiquejavique - Território da Islândia
 
@@ -1102,7 +1104,7 @@ South East England - Berkshire, Buckinghamshire, East Sussex, Hampshire, Isle of
 
 South West England - Somerset, Bristol, Cornwall, Devon, Dorset, Gloucestershire, Wiltshire
 
-Channel Islands
+[nome]
 
 Jersey
 
@@ -1112,7 +1114,7 @@ Bermuda
 
 Postos dependentes:
 
-Consulado Honorário em Saint Helier - Ilha de Jersey
+Consulado Honorário em [nome] - Ilha de Jersey
 
 Consulado Honorário em Hamilton - Ilhas das Bermudas
 
@@ -1122,7 +1124,7 @@ East Midlands - Derbyshire and Nottinghamshire, Leicestershire, Rutland and Nort
 
 West Midlands - Herefordshire, Worcestershire and Warwickshire, Shropshire and Staffordshire
 
-North East England - Northumberland, County Durham, Tyne and Wear, Teeside, Wearside, and Tyneside
+North East England - Northumberland, [nome], Tyne and Wear, Teeside, Wearside, and Tyneside
 
 North West England - Cumbria, Lancashire, Greater Manchester, Merseyside and Cheshire
 
@@ -1130,7 +1132,7 @@ Yorkshire and the Humber - Yorkshire, Humberside
 
 Isle of Man
 
-Wales, Scotland e Northen Ireland
+Wales, [nome]
 
 Postos dependentes:
 
@@ -1152,7 +1154,7 @@ Secção Consular da Embaixada de Portugal em Moscovo: Território da Federaçã
 
 Postos dependentes:
 
-Consulado Honorário em Nizhniy Novgorod - Região de Nizhniy Novgorod
+Consulado Honorário em [nome] - Região de [nome]
 
 Consulado Honorário em São Petersburgo - Cidade de São Petersburgo e Região de Leningrado
 
@@ -1164,7 +1166,7 @@ Consulado Honorário em Minsk - Território da Bielorrússia
 
 58) Sérvia
 
-Secção Consular da Embaixada de Portugal em Belgrado: Territórios da Sérvia, Montenegro, Antiga República Jugoslava da Macedónia e Bósnia-Herzegovina.
+Secção Consular da Embaixada de Portugal em Belgrado: Territórios da Sérvia, Montenegro, Antiga República [nome].
 
 59) Suécia
 
@@ -1172,7 +1174,7 @@ Secção Consular da Embaixada de Portugal em Estocolmo: Territórios da Suécia
 
 Posto dependente:
 
-Consulado Honorário em Gotemburgo - Províncias de Angermanland, Blekinge, Gotland, Halland, Skane e Smaland.
+Consulado Honorário em Gotemburgo - [nome], Blekinge, Gotland, Halland, Skane e Smaland.
 
 60) Suíça
 
@@ -1180,21 +1182,21 @@ Secção Consular da Embaixada de Portugal em Berna: Cantões de Berna, Neuchât
 
 Consulado Geral de Portugal em Genebra: Cantões de Genebra, Vaud e Valais
 
-Consulado Geral de Portugal em Zurique: Cantões de Zurique, Lucerna, Uri, Schwyz, Obwald, Nidwald, Glaris, Zug, Basileia Campo e Basileia Cidade, Schaffouse, Appenzell Rhodes-Exteriores e Appenzell Rhodes-Interiores, Saint-Gallen, Grisões, Argovia, Turgovia, Tessino e Principado do Liechtenstein
+Consulado Geral de Portugal em Zurique: Cantões de Zurique, Lucerna, Uri, Schwyz, Obwald, Nidwald, Glaris, Zug, Basileia Campo e Basileia Cidade, Schaffouse, [nome], Saint-Gallen, Grisões, Argovia, Turgovia, [nome]
 
 61) Turquia
 
-Secção Consular da Embaixada de Portugal em Ancara: Territórios da Turquia, Afeganistão, Azerbaijão, Geórgia e do Turquemenistão
+Secção Consular da Embaixada de Portugal em Ancara: Territórios da Turquia, Afeganistão, Azerbaijão, [nome]
 
 Postos dependentes:
 
 Consulado Honorário em Antália - Província de Antália
 
-Consulado Honorário em Esmirna - Províncias de Esmirna, Manisa, Usak
+Consulado Honorário em Esmirna - [nome], Manisa, Usak
 
 Consulado Honorário em Istambul - Cidade de Istambul
 
-Consulado Honorário em Mugla - Províncias de Mugla, Aydin e Denizli
+Consulado Honorário em Mugla - [nome], [nome]
 
 Consulado Honorário em Baku - Território do Azerbaijão
 
@@ -1238,9 +1240,9 @@ Secção Consular da Embaixada de Portugal em Abu Dhabi: Território dos Emirado
 
 Postos dependentes:
 
-Consulado Honorário em Erbil - Território do Curdistão Iraquiano
+Consulado Honorário em Erbil - Território do [nome]
 
-Consulado Honorário em Bagdade - Território Iraquiano com exceção do Curdistão Iraquiano
+Consulado Honorário em Bagdade - Território [nome] com exceção do [nome]
 
 67) Irão
 
@@ -1254,7 +1256,7 @@ Postos dependentes:
 
 Consulado Honorário em Haifa - Cidade de Haifa
 
-Consulado Honorário em Tel Aviv - Cidade de Telavive
+Consulado Honorário em [nome] - Cidade de Telavive
 
 69) Líbia
 
@@ -1288,17 +1290,17 @@ Secção Consular da Embaixada de Portugal em Islamabad: Território do Paquist�
 
 Postos dependentes:
 
-Consulado Honorário em Karachi - Províncias de Sindh e do Baloquistão.
+Consulado Honorário em Karachi - [nome].
 
-Consulado Honorário em Lahore - Território do Paquistão excluindo as Províncias de Sindh e do Baloquistão.
+Consulado Honorário em Lahore - Território do Paquistão excluindo as [nome].
 
 73) Qatar
 
-Secção Consular de Portugal em Doha: Território do Qatar e do Sultanato de Omã
+Secção Consular de Portugal em Doha: Território do [nome]
 
 Posto dependente:
 
-Consulado Honorário em Mascate - Sultanato de Omã
+Consulado Honorário em Mascate - [nome]
 
 74) Tunísia
 
@@ -1308,13 +1310,13 @@ Oceânia
 
 75) Austrália
 
-Secção Consular da Embaixada de Portugal em Camberra: Território da Capital Australiana. Territórios das Fiji, Papua Nova Guiné, Ilhas Salomão, Samoa Ocidental, Vanuatu, Tuvalu, Kiribati, Nauru, Palau, Estados Federados da Micronésia e Ilhas Marshall.
+Secção Consular da Embaixada de Portugal em Camberra: Território da Capital Australiana. Territórios das Fiji, Papua Nova Guiné, [nome], Samoa Ocidental, Vanuatu, Tuvalu, Kiribati, Nauru, Palau, Estados Federados da [nome].
 
 Posto dependente:
 
 Consulado Honorário em Majuro - Território das Ilhas Marshall
 
-Consulado Geral da Embaixada de Portugal em Sidney: Estados australianos da Nova Gales do Sul, Austrália do Sul, Queensland, Victória, Austrália Ocidental, Tasmânia e Território do Norte. Territórios da Nova Zelândia, Tonga, Tokelau, Niue, Ilhas Cook e Ilhas Pitcairn.
+Consulado Geral da Embaixada de Portugal em Sidney: Estados australianos da Nova Gales do Sul, Austrália do Sul, Queensland, Victória, Austrália Ocidental, Tasmânia e Território do Norte. Territórios da Nova Zelândia, Tonga, Tokelau, Niue, Ilhas [nome].
 
 Postos dependentes:
 
@@ -1328,7 +1330,7 @@ Consulado Honorário em Melbourne - Estado de Vitória
 
 Consulado Honorário em Perth - Estado da Austrália Ocidental
 
-Consulado Honorário em Auckland - Distritos Northland de Auckland do Sul, Auckland Central e Costa Oriental
+Consulado Honorário em Auckland - Distritos [nome] do Sul, Auckland Central e Costa Oriental
 
 Consulado Honorário em Wellington - Distritos de Hawke's Bay, Nelson, Marlborough, Taranaki e Wellington
 

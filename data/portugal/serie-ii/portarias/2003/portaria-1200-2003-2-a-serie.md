@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 1200/2003 (2.ª série)
 
-Portaria n.º 1200/2003 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea b) do artigo 216.º do EMFAR, os capitães-de-fragata da classe de engenheiros maquinistas navais 292471, Manuel Maria dos Reis das Neves (adido ao quadro), e 292671, José Jaime Gonçalves Ribeiro (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de Setembro de 2003, data a partir da qual contam a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º do mesmo Estatuto, em consequência da vacatura ocorrida nessa data resultante da passagem à situação de reserva do 78367, capitão-de-mar-e-guerra da classe de engenheiros maquinistas navais Armindo da Conceição Godinho, ficando colocados no 1.º escalão do novo posto.
+Portaria n.º 1200/2003 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea b) do artigo 216.º do EMFAR, os capitães-de-fragata da classe de engenheiros maquinistas navais [número], [nome] (adido ao quadro), e [número], [nome] (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de Setembro de 2003, data a partir da qual contam a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º do mesmo Estatuto, em consequência da vacatura ocorrida nessa data resultante da passagem à situação de reserva do [número], capitão-de-mar-e-guerra da classe de engenheiros maquinistas navais [nome], ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 292171, capitão-de-mar-e-guerra da classe de engenheiros maquinistas navais João Mário António Carinhas dos Reis Fernandes.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], capitão-de-mar-e-guerra da classe de engenheiros maquinistas navais [nome].
 
 15 de Setembro de 2003. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

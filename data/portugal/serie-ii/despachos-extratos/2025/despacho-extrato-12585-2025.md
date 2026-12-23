@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista 279/2025
 
 | Nome | Data de Nascimento |
 | --- | --- |
-| Luciana Borges de Paula | 18/09/1984 |
-| Eder Oliveira Fernandes | 27/09/1980 |
-| Hernan Henrique Batista Medeiros Alves Teixeira | 14/11/1990 |
-| Denis Ricardo Pedroso Martinelli | 20/06/1989 |
-| Camila Freitas Diniz | 27/06/1989 |
-| Wallison Campos da Costa | 19/10/1994 |
-| Thamara Alves Matos | 06/08/1995 |
-| Ana Maria Ferreira Sousa | 02/05/1974 |
-| Maria Aparecida Rosa de Sousa Anacleto | 27/08/1989 |
-| Antônia Pinto Mourão Passos | 12/07/1983 |
-| Anderson Oliveira Drehmer | 09/12/1988 |
-| Geovani Ferreira Sena | 18/04/1994 |
-| Fernando Braga da Silva | 30/05/1991 |
-| Rogerio dos Santos Gomes | 01/02/1994 |
-| Raul Antonio Sabino Pereira | 02/02/1994 |
-| Kleilon de Souza Pinto | 09/09/1969 |
-| Guilherme Avilla Gomes de Rivoredo | 15/12/1996 |
-| Magaly de Melo Bezerra | 18/04/1973 |
-| Alexsandro Augusto Galvao Barbosa | 03/04/1973 |
-| Alex Junio Silverio | 26/03/1999 |
-| Cristina Maria Pinheiro Peixoto | 01/03/1969 |
-| Marco Antonio de Toledo Mendes | 20/05/1997 |
-| Claudia Cristiane Fahl | 17/11/1967 |
-| Danica de Toledo | 02/09/1974 |
-| Roberto Costa de Oliveira | 21/02/1984 |
-| Bruno Pereira Lima | 01/04/1989 |
-| Jalvan Andrade da Silva | 18/09/1958 |
-| Bruna Sanches Soares de Andrade | 02/02/1993 |
-| Adriano Cristian Cava Alves | 03/08/1983 |
-| Francisca Francineide Pereira Andrade | 16/08/1957 |
-| Priscila da Costa | 25/01/1993 |
-| Veronica Techmeier Morato | 19/03/1994 |
-| Isamara Gonçalves da Silva | 27/10/1988 |
-| Bruna Maria Mendes Machado Guimaraes | 03/10/1993 |
-| Mauricio Mota da Silva | 25/10/1983 |
-| Sara Cristina Fagundes Dias | 14/02/1979 |
-| Jose Abilio Alves Rocha | 24/04/1980 |
-| Guilherme Braz de Menezes | 22/09/1992 |
-| Eliane Alves | 11/12/1975 |
-| Gilvana de Jesus Batalha Ribeiro | 18/04/1981 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 10 de outubro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1535/2000 - AP. - Por deliberação do conselho de administração de 30 de Novembro de 1999 e ratificação do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde de 13 de Julho de 2000:
 
-Celebrados contratos de trabalho a termo certo ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, eventualmente renovável por um único e igual período, com início em 2 de Dezembro de 1999, com Adelaide Maria Marques Alves Silva Albuquerque, Amélia do Céu Relvas Ferreira, Ana Margarida Vieira Ribeiro, Catarina Inês Brandão de Matos, Cátia Alexandra Carvalho da Silva, Celene Abrantes Coelho, Esmeralda da Conceição Alves Cabaço, Fátima Sofia Ribeiro Martins, Laurinda Silva Pereira, Lídia Cristina Sousa de Oliveira Diogo, Maria Isabel da Conceição Ferreira Tavares, Maria de Jesus Nunes Palmela Rocha, Patrocínia Mendes Maurício de Sousa, Paulo Jorge Veiga Sobreira, Pedro Abílio Gomes Queirós, Rosa Maria de Campos e Teresa Maria Gomes Isidro da Cunha para exercerem as funções correspondentes à categoria de auxiliar de acção médica da carreira de pessoal dos serviços gerais.
+Celebrados contratos de trabalho a termo certo ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, eventualmente renovável por um único e igual período, com início em 2 de Dezembro de 1999, com [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] para exercerem as funções correspondentes à categoria de auxiliar de acção médica da carreira de pessoal dos serviços gerais.
 
 24 de Agosto de 2000. - A Chefe de Repartição, Celeste Gouveia.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1821/2009
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 140, de 22 de Julho de 2009, despacho n.º 16 886/2009 (2.ª série), na p. 28 921, onde se lê «Mestre Fátima Maria Filipe Pereira, assistente, no período de 20 de Setembro de 2009» deve-se ler «Mestre Fátima Maria Filipe Pereira, assistente, no período de 20 de Setembro a 20 de Dezembro de 2009».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 140, de 22 de Julho de 2009, despacho n.º 16 886/2009 (2.ª série), na p. 28 921, onde se lê «Mestre [nome], assistente, no período de 20 de Setembro de 2009» deve-se ler «Mestre [nome], assistente, no período de 20 de Setembro a 20 de Dezembro de 2009».
 
 24 de Julho de 2009. - O Administrador, Rui Manuel Gonçalves Pingo.
 

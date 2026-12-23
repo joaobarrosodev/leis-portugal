@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,17 +140,17 @@ i) Efetuar pagamentos de despesas aprovadas e contabilizadas da Empresa, conjunt
 
 j) Outorgar quaisquer contratos públicos em que a Construção Pública, E. P. E., seja parte, quando para tal designado por deliberação do Conselho de Administração.
 
-2 - São ainda delegados, até à nomeação do Presidente do Conselho de Administração da Construção Pública, E. P. E., no Vogal do Conselho de Administração, Luís Filipe Machado da Silva Andrade, os seguintes poderes:
+2 - São ainda delegados, até à nomeação do Presidente do Conselho de Administração da Construção Pública, E. P. E., no Vogal do Conselho de Administração, [nome], os seguintes poderes:
 
 a) Proceder ao registo da Construção Pública, E. P. E., na plataforma eContas, bem como ao registo de utilizadores da Empresa, à atribuição dos respetivos perfis de utilizador e à gestão de acessos, nos termos e para os efeitos previstos nas Condições Gerais de Utilização da Plataforma eContas do Tribunal de Contas, em sede de Fiscalização Prévia e Concomitante, aprovadas pela Resolução n.º 3/2022-PG, de 8 de abril;
 
 b) Subscrever a correspondência e o expediente necessários à tramitação, junto do Tribunal de Contas, de processos de fiscalização de contratos públicos em que a Construção Pública, E. P. E., seja parte.
 
-3 - Nas ausências e impedimentos da Vogal, Sandra Sofia Coelho Rodrigues, são ainda delegados no Vogal do Conselho de Administração, Luís Filipe Machado da Silva Andrade, os poderes previstos nas alíneas f), j) a l) e n) a u) do artigo 2.º
+3 - Nas ausências e impedimentos da Vogal, [nome], são ainda delegados no Vogal do Conselho de Administração, [nome], os poderes previstos nas alíneas f), j) a l) e n) a u) do artigo 2.º
 
 Artigo 2.º
 
-São delegados na Vogal do Conselho de Administração, Sandra Sofia Coelho Rodrigues, os seguintes poderes, no quadro das atribuições das unidades orgânicas que integram os seus pelouros:
+São delegados na Vogal do Conselho de Administração, [nome], os seguintes poderes, no quadro das atribuições das unidades orgânicas que integram os seus pelouros:
 
 a) ...
 
@@ -210,7 +212,7 @@ Republicação da [Deliberação n.º 444/2022](https://diariodarepublica.pt/dr/
 
 ###### Artigo 1.º
 
-1 - São delegados no Vogal do Conselho de Administração, Luís Filipe Machado da Silva Andrade, os seguintes poderes, no quadro das atribuições das unidades orgânicas que integram os seus pelouros:
+1 - São delegados no Vogal do Conselho de Administração, [nome], os seguintes poderes, no quadro das atribuições das unidades orgânicas que integram os seus pelouros:
 
 a) Praticar todos os atos de gestão de recursos humanos, designadamente a aprovação de férias, a justificação de faltas, a autorização de deslocações em serviço, a aprovação de despesas efetuadas em representação da Empresa e a autorização de realização de despesas com deslocações e estadias em território nacional;
 
@@ -232,17 +234,17 @@ i) Efetuar pagamentos de despesas aprovadas e contabilizadas da Empresa, conjunt
 
 j) Outorgar quaisquer contratos públicos em que a Construção Pública, E. P. E., seja parte, quando para tal designado por deliberação do Conselho de Administração.
 
-2 - São ainda delegados, até à nomeação do Presidente do Conselho de Administração da Construção Pública, E. P. E., no Vogal do Conselho de Administração, Luís Filipe Machado da Silva Andrade, os seguintes poderes:
+2 - São ainda delegados, até à nomeação do Presidente do Conselho de Administração da Construção Pública, E. P. E., no Vogal do Conselho de Administração, [nome], os seguintes poderes:
 
 a) Proceder ao registo da Construção Pública, E. P. E., na plataforma eContas, bem como ao registo de utilizadores da Empresa, à atribuição dos respetivos perfis de utilizador e à gestão de acessos, nos termos e para os efeitos previstos nas Condições Gerais de Utilização da Plataforma eContas do Tribunal de Contas, em sede de Fiscalização Prévia e Concomitante, aprovadas pela Resolução n.º 3/2022-PG, de 8 de abril;
 
 b) Subscrever a correspondência e o expediente necessários à tramitação, junto do Tribunal de Contas, de processos de fiscalização de contratos públicos em que a Construção Pública, E. P. E., seja parte.
 
-3 - Nas ausências e impedimentos da Vogal, Sandra Sofia Coelho Rodrigues, são ainda delegados no Vogal do Conselho de Administração, Luís Filipe Machado da Silva Andrade, os poderes previstos nas alíneas f), j) a l) e n) a u) do artigo 2.º
+3 - Nas ausências e impedimentos da Vogal, [nome], são ainda delegados no Vogal do Conselho de Administração, [nome], os poderes previstos nas alíneas f), j) a l) e n) a u) do artigo 2.º
 
 ###### Artigo 2.º
 
-São delegados na Vogal do Conselho de Administração, Sandra Sofia Coelho Rodrigues, os seguintes poderes, no quadro das atribuições das unidades orgânicas que integram os seus pelouros:
+São delegados na Vogal do Conselho de Administração, [nome], os seguintes poderes, no quadro das atribuições das unidades orgânicas que integram os seus pelouros:
 
 a) Praticar todos os atos de gestão de recursos humanos, designadamente a aprovação de férias, a justificação de faltas, a autorização de deslocações em serviço, a aprovação de despesas efetuadas em representação da Empresa e a autorização de realização de despesas com deslocações e estadias em território nacional;
 

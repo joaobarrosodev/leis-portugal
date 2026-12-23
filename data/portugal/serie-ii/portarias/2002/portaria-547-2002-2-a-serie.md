@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ validation:
 
 # Portaria n.º 547/2002 (2.ª série)
 
-Portaria n.º 547/2002 (2.ª série). - Alteração do estado e situações de armamento e de lotação de unidades navais. - NRP Oliveira e Carmo. - Tornando-se necessário passar o NRP Oliveira e Carmo ao estado de desarmamento, com vista ao seu abate ao efectivo dos navios de guerra e posterior alienação.
+Portaria n.º 547/2002 (2.ª série). - Alteração do estado e situações de armamento e de lotação de unidades navais. - NRP [nome]. - Tornando-se necessário passar o NRP [nome] ao estado de desarmamento, com vista ao seu abate ao efectivo dos navios de guerra e posterior alienação.
 
 No uso da competência que me é conferida pelo disposto na alínea a) do n.º 4 do artigo 8.º da [Lei n.º 111/91](https://diariodarepublica.pt/dr/detalhe/lei/111-1991-404104), de 29 de Agosto, e em conformidade com o despacho de 23 de Maio de 1983 do Ministro da Defesa Nacional:
 
 Determino:
 
-A partir de 13 de Março de 2002 o NRP Oliveira e Carmo passa ao estado de desarmamento para abate.
+A partir de 13 de Março de 2002 o NRP [nome] passa ao estado de desarmamento para abate.
 
 13 de Março de 2002. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:860667393:por
 title: Deliberação n.º 491/2024
 short_title: null
-summary: Nomeação, em regime de substituição, da licenciada Isabel Maria Mariano Victor Ribeiro como coordenadora da Unidade
-  de Apoio às Autorizações de Residência para Estudo e Outras.
+summary: Nomeação, em regime de substituição, da licenciada [nome] como coordenadora da Unidade de Apoio às Autorizações de
+  Residência para Estudo e Outras.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 15 de dezembro de 2023, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação, em regime de substituição, da licenciada Isabel Maria Mariano Victor Ribeiro, como Coordenadora da Unidade de Apoio às Autorizações de Residência para Estudo e Outras (UAREO), do Centro de Competências Jurídicas das Migrações, do Departamento de Procedimentos Administrativos e Qualidade, da AIMA, I. P.
+1 - Proceder à nomeação, em regime de substituição, da licenciada [nome], como Coordenadora da Unidade de Apoio às Autorizações de Residência para Estudo e Outras (UAREO), do Centro de Competências Jurídicas das Migrações, do Departamento de Procedimentos Administrativos e Qualidade, da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Coordenadora da Unidade de Apoio às Autorizações de Residência para Estudo e Outras (UAREO), o cargo de dirigente intermédio de 3.º grau.
 
@@ -119,9 +121,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 15 de dezembro de 2
 
 Nota curricular
 
-Isabel Maria Mariano Victor Ribeiro, nascida a [data], em Alfândega da Fé.
-
-Pós-Graduada em Avaliação e Desenvolvimento Organizacional na Administração Pública, pelo ISCTE - Instituto Universitário de Lisboa e Licenciada em Educação de Infância, pela Escola Superior de Educação de Lisboa.
+[…]
 
 27-05-1996 - 28-10- 2023, exerceu funções no Serviço de Estrangeiros e Fronteiras (SEF).
 
@@ -133,7 +133,7 @@ Ponto de Contacto do SEF no âmbito do Programa “Regressar” que envolve toda
 
 Ponto de Contacto Nacional para a Rede Europeia das Migrações (Plataforma EMN IES European Migration Network Information Exchange System), no âmbito da troca de informações entre Estados - Membros no que respeita à mobilidade intra - UE, no âmbito das Diretivas da União Europeia em matéria de Migração Legal.
 
-Desde outubro de 2023 - Acompanhamento do Dossier da Proteção Temporária a cidadãos deslocados da Ucrânia devido à guerra, do Dossier Brexit - Acordo da Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica e do Dossier CPLP - Acordo de Mobilidade entre os nacionais da Comunidade de Países de Língua Portuguesa (CPLP).
+Desde outubro de 2023 - Acompanhamento do Dossier da Proteção Temporária a cidadãos deslocados da Ucrânia devido à guerra, do Dossier Brexit - Acordo da [nome] Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica e do Dossier CPLP - Acordo de Mobilidade entre os nacionais da Comunidade de Países de Língua Portuguesa (CPLP).
 
 junho de 2017 - abril de 2018, exerceu funções na Direção Regional de Lisboa, Vale do Tejo e Alentejo, no âmbito da instrução dos procedimentos administrativos tendentes à concessão/renovação de autorização de residência e de prorrogação de permanência nos termos da Lei de Estrangeiros em vigor, inseridos no Programa “SEF em Movimento” e no âmbito da realização dos procedimentos inerentes à concessão do Passaporte Português Especial e do Passaporte Português para Estrangeiro.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1467661:por
 title: Portaria n.º 440/2007
 short_title: null
-summary: Concede a medalha de cobre de coragem, abnegação e humanidade ao nadador-salvador Rui Alexandre Marcelo Silva
+summary: Concede a medalha de cobre de coragem, abnegação e humanidade ao nadador-salvador [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 440/2007
 
-Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade ao nadador-salvador Rui Alexandre Marcelo Silva pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada na praia da Figueira da Foz em 28 de Setembro de 2006 onde, ao verificar que uma senhora se encontrava dentro de água com muita dificuldade, a cerca de 25 m da praia, lançou-se à água com uma bóia-torpedo para a socorrer e enfrentando fortes correntes e ondulação e a ressaca da onda conseguiu conduzir a senhora de regresso à praia, prestando-lhe os primeiros socorros, tendo assim resgatado com vida essa sinistrada e constituindo esta acção um importante serviço na salvação de náufragos.
+Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade ao nadador-salvador [nome] pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada na praia da Figueira da Foz em 28 de Setembro de 2006 onde, ao verificar que uma senhora se encontrava dentro de água com muita dificuldade, a cerca de 25 m da praia, lançou-se à água com uma bóia-torpedo para a socorrer e enfrentando fortes correntes e ondulação e a ressaca da onda conseguiu conduzir a senhora de regresso à praia, prestando-lhe os primeiros socorros, tendo assim resgatado com vida essa sinistrada e constituindo esta acção um importante serviço na salvação de náufragos.
 
 19 de Abril de 2007. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

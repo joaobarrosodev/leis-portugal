@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1975944:por
 title: Despacho (extracto) n.º 7217/2009
 short_title: null
-summary: Autorizada a prorrogação da licença parental a Emília da Conceição Martins Ribeiro Pereira, enfermeira graduada
+summary: Autorizada a prorrogação da licença parental a [nome], enfermeira graduada
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por despacho da Vogal Executiva do Conselho de Administração deste Centro Hospitalar, de 16 de Fevereiro de 2009:
 
-Emília da Conceição Martins Ribeiro Pereira, com a categoria de Enfermeira Graduada, do quadro residual de pessoal deste Centro Hospitalar - autorizada a prorrogação da licença parental, com efeitos a 18 de Março de 2009, ao abrigo do artigo 34.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Dezembro, com terminus a 17 de Junho de 2009, inclusive.
+[nome], com a categoria de Enfermeira Graduada, do quadro residual de pessoal deste Centro Hospitalar - autorizada a prorrogação da licença parental, com efeitos a 18 de Março de 2009, ao abrigo do artigo 34.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Dezembro, com terminus a 17 de Junho de 2009, inclusive.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

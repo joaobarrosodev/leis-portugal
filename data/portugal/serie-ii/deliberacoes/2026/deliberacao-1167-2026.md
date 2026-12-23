@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ O Conselho de Administração da Comissão do Mercado de Valores Mobiliários (C
 
 A) A prática de decisões expressas de aprovação e autorização da CMVM previstas no Regulamento (UE) 2017/1129 do Parlamento Europeu e do Conselho, de 14 de junho de 2017 (Regulamento do Prospeto), no Código dos Valores Mobiliários, aprovado pelo [Decreto-Lei n.º 486/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983), de 13 de novembro (CdVM), no Regime Jurídico da Titularização de Créditos, aprovado pelo [Decreto-Lei n.º 453/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/453-1999-693810), de 5 de novembro (RJTC), no Regime Jurídico do Papel Comercial, aprovado pelo [Decreto-Lei n.º 69/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2004-211029), de 25 de março (RJPC), nas pessoas e com respeito às comunicações específicas a seguir identificadas:
 
-1) No Dr. Juliano Ferreira, membro do Conselho de Administração da CMVM:
+1) No Dr. [nome], membro do Conselho de Administração da CMVM:
 
 a) Aprovação de prospetos de base, nos termos do artigo 20.º do Regulamento do Prospeto e do artigo 114.º do CdVM, quando se trate de atualizações a prospetos de base já aprovados pelo Conselho de Administração da CMVM, referentes ao mesmo emitente e para o mesmo tipo de instrumento[s] financeiro[s];
 
@@ -122,13 +124,13 @@ c) Aprovação de nota informativa de papel comercial, nos termos do artigo 12.�
 
 d) Renovação de Código Alfanumérico, nos termos do artigo 62.º do RJTC.
 
-2) Na Dr.ª Sandra Cardoso, Diretora do Departamento de Emitentes (DE):
+2) Na Dr.ª [nome], Diretora do Departamento de Emitentes (DE):
 
 a) Aprovação de peças publicitárias, nos termos do artigo 22.º do Regulamento do Prospeto, tratando-se de peças adicionais a uma campanha publicitária já aprovada pelo Conselho de Administração da CMVM;
 
 b) Aprovação de publicidade de ofertas a trabalhadores, nos termos do artigo 22.º do Regulamento do Prospeto.
 
-B) A prática dos atos a seguir enumerados, na Diretora do Departamento de Emitentes (DE), Dr.ª Sandra Cardoso:
+B) A prática dos atos a seguir enumerados, na Diretora do Departamento de Emitentes (DE), Dr.ª [nome]:
 
 a) Extinção do procedimento administrativo por desistência, nos termos do artigo 131.º do Código do Procedimento Administrativo;
 

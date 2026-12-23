@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,13 +97,13 @@ Nos termos da alínea p) do n.º 1 do artigo 16.º, do n.º 1 do artigo 18.º e 
 
 1 - Delegar nos trabalhadores da ASF seguidamente identificados, os poderes necessários para a realização dos atos compreendidos no perfil de "Utilizador autorizado" - previsto na alínea c) do n.º 1 da Cláusula 1.ª do Anexo II à Resolução n.º 3/2022-PG, do Tribunal de Contas -, em nome e representação da Autoridade de Supervisão de Seguros e Fundos de Pensões:
 
-a) João Santa Rita, Diretor do Departamento Jurídico (DJU);
+a) [nome], Diretor do Departamento Jurídico (DJU);
 
-b) Sofia Viana Fernandes, Coordenadora no DJU;
+b) [nome], Coordenadora no DJU;
 
-c) Andreia Duarte da Costa, Jurista no DJU;
+c) [nome], Jurista no DJU;
 
-d) Susana Ribeiro Moreira, Jurista no DJU.
+d) [nome], Jurista no DJU.
 
 2 - Que a presente deliberação tem efeitos imediatos.
 

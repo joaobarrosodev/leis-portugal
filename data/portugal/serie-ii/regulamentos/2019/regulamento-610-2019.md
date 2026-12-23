@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -887,6 +889,6 @@ Salvo indicação em contrário pela ERSE, toda a informação a enviar à ERSE 
 
 3 - O valor previsional previsto no número anterior, que será sujeito a ajustamento no exercício tarifário de 2021, é integrado na parcela Z dos proveitos permitidos da atividade de Distribuição de Energia Elétrica, para o nível de tensão de BT, em Portugal Continental, na Região Autónoma da Madeira e na Região Autónoma dos Açores, de acordo com o Regulamento Tarifário do setor elétrico.
 
-25 de julho de 2019. - O Conselho de Administração: Maria Cristina Portugal - Mariana Oliveira - Pedro Verdelho.
+25 de julho de 2019. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 312478986

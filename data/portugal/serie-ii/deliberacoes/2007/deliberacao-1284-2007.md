@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1448216:por
 title: Deliberação n.º 1284/2007
 short_title: null
-summary: Delegação de competências do presidente nos vogais António Norberto e Carlos Canhota
+summary: Delegação de competências do presidente nos vogais [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 Por despacho do Primeiro-Ministro e do Ministro da Saúde de 26 de Fevereiro de 2007, foi alterada a composição do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, tendo sido nomeados dois novos vogais para os lugares entretanto declarados vagos.
 
-I - Nestes termos, no uso das faculdades conferidas pelo n.º 3 do artigo 8.º do [Decreto-Lei n.º 335/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/335-1993-651705), de 29 de Setembro, pelo n.º 2 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pelo artigo 39.º do [Decreto Regulamentar n.º 19-A/2004](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/19-a-2004-224850), de 14 de Maio, que regulamentou a [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de Março, pelo n.º 2 do artigo 38.º do [Decreto-Lei n.º 135/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1999-534640), de 22 de Abril, e em conformidade com os artigos 35.º e 36.º do Código de Procedimento Administrativo, delego, com a faculdade de subdelegação, em todos os níveis de pessoal dirigente, nos vogais do conselho de administração licenciados António Norberto da Costa Carregal Queiroz e Carlos Manuel Nogueira da Canhota, as competências por mim delegadas e subdelegadas pelo despacho n.º 23 113/2005, de 13 de Outubro, publicado no Diário da República, 2.ª série, n.º 215, de 9 de Novembro.
+I - Nestes termos, no uso das faculdades conferidas pelo n.º 3 do artigo 8.º do [Decreto-Lei n.º 335/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/335-1993-651705), de 29 de Setembro, pelo n.º 2 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pelo artigo 39.º do [Decreto Regulamentar n.º 19-A/2004](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/19-a-2004-224850), de 14 de Maio, que regulamentou a [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de Março, pelo n.º 2 do artigo 38.º do [Decreto-Lei n.º 135/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1999-534640), de 22 de Abril, e em conformidade com os artigos 35.º e 36.º do Código de Procedimento Administrativo, delego, com a faculdade de subdelegação, em todos os níveis de pessoal dirigente, nos vogais do conselho de administração licenciados [nome], as competências por mim delegadas e subdelegadas pelo despacho n.º 23 113/2005, de 13 de Outubro, publicado no Diário da República, 2.ª série, n.º 215, de 9 de Novembro.
 
 II - O presente despacho produz efeitos a 26 de Fevereiro de 2007, ficando por este meio ratificados todos os actos que, no âmbito dos poderes delegados e subdelegados, tenham sido praticados pelos referidos dirigentes.
 

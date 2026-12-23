@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -145,7 +147,7 @@ II. Os Municípios de Celorico da Beira, Guarda, Manteigas e Sabugal pretendem c
 
 III. A constituição da APAL-SIM assenta em princípios de transparência, eficiência, eficácia e solidariedade intermunicipal, sem os quais não seria possível transformar o “todo” em mais do que “a soma das partes”;
 
-IV. A constituição dos APAL-SIM, foi precedida da realização dos Estudos previstos no n.º 3 do artigo 8.º da [Lei n.º 50/2012](https://diariodarepublica.pt/dr/detalhe/lei/50-2012-174825), de 31 de agosto e no artigo 15.º no [Decreto-Lei n.º 194/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2009-488144), de 20 de agosto, ambos os diplomas, nas suas respetivas versões atualizadas, e mesmo não lhe sendo aplicável, os estudos realizados, assentaram na avaliação da prossecução do interesse público, entre a realidade atual dos serviços individuais de cada Município e a solução agregada futura APAL_SIM, numa lógica integrada de Sistema intermunicipal, sendo os seus pressupostos complexos e interdependentes, visando atingir os efeitos de escala fundamentais a projetos desta natureza;
+IV. A constituição dos APAL-SIM, foi precedida da realização dos Estudos previstos no n.º 3 do artigo 8.º da [Lei n.º 50/2012](https://diariodarepublica.pt/dr/detalhe/lei/50-2012-174825), de 31 de agosto e no artigo 15.º no [Decreto-Lei n.º 194/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2009-488144), de 20 de agosto, ambos os diplomas, nas suas respetivas versões atualizadas, e mesmo não lhe sendo aplicável, os estudos realizados, assentaram na avaliação da prossecução do interesse público, entre a realidade atual dos serviços individuais de cada Município e a solução agregada futura [nome], numa lógica integrada de Sistema intermunicipal, sendo os seus pressupostos complexos e interdependentes, visando atingir os efeitos de escala fundamentais a projetos desta natureza;
 
 V. A APAL-SIM será encarregue da prossecução de atribuições municipais que fundamentam a respetiva gestão sob forma empresarial, competindo-lhe neste objeto e âmbito, a gestão dos serviços municipais de abastecimento público de água, de saneamento de águas residuais e de águas pluviais nos Municípios Participantes;
 
@@ -970,7 +972,7 @@ r) Apoiar o Diretor Delegado na definição dos objetivos estratégicos comercia
 
 s) Recomendar e implementar processos e procedimentos a nível comercial, que maximizem a receita e reduzam os custos dos serviços;
 
-t) Definir e propor ao Conselho de Administração e Diretor Delegado, os regulamentos e tarifários dos Serviços de Abastecimento de Água e do Saneamento de Águas Residuais e de Águas Pluviais da APAL-SIM;
+t) Definir e propor ao Conselho de Administração e Diretor Delegado, os regulamentos e tarifários dos Serviços de Abastecimento de Água e do Saneamento de Águas Residuais e de [nome];
 
 u) Propor critérios de natureza socioeconómica na definição dos tarifários especiais dos serviços de Abastecimento de Água e do Saneamento de Águas Residuais e de Águas Pluviais;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Portaria n.º 207/2018
 
-Das sete capelinhas dos Passos de Cristo de Vila Viçosa, restam apenas as cinco erguidas no século xvii na cintura de expansão da vila medieval, hoje perfeitamente enquadradas na malha urbana do centro histórico. Executadas por ordem da Irmandade do Senhor Jesus dos Passos, destinavam-se a recriar um percurso salvacional de interiorização da Paixão de Cristo ainda hoje regularmente invocado em procissão anual.
+Das sete capelinhas dos Passos de Cristo de Vila Viçosa, restam apenas as cinco erguidas no século xvii na cintura de expansão da vila medieval, hoje perfeitamente enquadradas na malha urbana do centro histórico. Executadas por ordem da Irmandade do Senhor [nome], destinavam-se a recriar um percurso salvacional de interiorização da [nome] ainda hoje regularmente invocado em procissão anual.
 
 Cada templete é rasgado por pórtico barroco em mármore, com frontão profusamente decorado, resultante já de uma campanha de meados de Setecentos, que abre um pequeno espaço quadrangular iluminado por pintura, azulejaria e estuques.
 

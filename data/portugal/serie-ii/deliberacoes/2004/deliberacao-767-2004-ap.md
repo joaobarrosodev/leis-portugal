@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 767/2004 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 17 de Março de 2004:
 
-Dr.ª Isabel da Fonseca Santos - nomeada definitivamente, precedendo concurso, por urgente conveniência de serviço, técnica superior principal da carreira técnica superior de serviço social, a que corresponde o escalão 1, índice 510, com efeitos a partir de 17 de Março de 2004, considerando-se exonerada da anterior categoria a partir da mesma data.
+Dr.ª [nome] - nomeada definitivamente, precedendo concurso, por urgente conveniência de serviço, técnica superior principal da carreira técnica superior de serviço social, a que corresponde o escalão 1, índice 510, com efeitos a partir de 17 de Março de 2004, considerando-se exonerada da anterior categoria a partir da mesma data.
 
 18 de Março de 2004. - A Presidente do Conselho de Administração, Isabel Maria Raposo Garção Pires.

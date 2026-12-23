@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Despacho n.º 7122/2026, publicado no Diário da República, 2.ª série, n.º 1
 
 Onde se lê:
 
-«João David Augusto de Paiva Fernandes fez o seu percurso académico no ISCTE, onde concluiu a licenciatura e mestrado em Sociologia e a pós-graduação em análise de dados para ciências sociais. Chegou ao IST pela primeira vez em 2006 e integrou a equipa do Gabinete de Estudos e Projetos para trabalhar num projeto na área do empreendedorismo até 2007;
+«[nome] fez o seu percurso académico no ISCTE, onde concluiu a licenciatura e mestrado em Sociologia e a pós-graduação em análise de dados para ciências sociais. Chegou ao IST pela primeira vez em 2006 e integrou a equipa do Gabinete de Estudos e Projetos para trabalhar num projeto na área do empreendedorismo até 2007;
 
 Em 2009 regressa ao IST e ao Gabinete de Estudos e Projetos (atual Área de Estudos Planeamento e Qualidade) para trabalhar nos processos de acreditação da A3ES que estavam a decorrer e em 2010 assume a parte operacional do recém-criado Observatório de Empregabilidade do IST, responsabilidade que mantém até à atualidade;
 
@@ -104,7 +106,7 @@ De 2008 a 2017 exerceu funções de Técnica Superior no Núcleo de Compras e Ap
 
 deve ler-se:
 
-«João David Augusto de Paiva Fernandes fez o seu percurso académico no ISCTE, onde concluiu a licenciatura e mestrado em Sociologia e a pós-graduação em análise de dados para ciências sociais. Chegou ao IST pela primeira vez em 2006 e integrou a equipa do Gabinete de Estudos e Projetos para trabalhar num projeto na área do empreendedorismo até 2007;
+«[nome] fez o seu percurso académico no ISCTE, onde concluiu a licenciatura e mestrado em Sociologia e a pós-graduação em análise de dados para ciências sociais. Chegou ao IST pela primeira vez em 2006 e integrou a equipa do Gabinete de Estudos e Projetos para trabalhar num projeto na área do empreendedorismo até 2007;
 
 Em 2009 regressa ao IST e ao Gabinete de Estudos e Projetos (atual Área de Estudos Planeamento e Qualidade) para trabalhar nos processos de acreditação da A3ES que estavam a decorrer e em 2010 assume a parte operacional do recém-criado Observatório de Empregabilidade do IST, responsabilidade que mantém até à atualidade;
 
@@ -152,11 +154,11 @@ Despacho n.º 7203/2026, publicado no Diário da República, 2.ª série, n.º 1
 
 Onde se lê:
 
-«Sumário: Designa em regime de substituição Inês Sofia Arrábida Almeida, coordenadora do Núcleo de Atendimento e Comunicação.»
+«Sumário: Designa em regime de substituição [nome], coordenadora do Núcleo de Atendimento e Comunicação.»
 
 deve ler-se:
 
-«Sumário: Designa em regime de substituição Inês Sofia Arrábida Almeida, coordenadora do Núcleo de Atendimento e Documentação.»
+«Sumário: Designa em regime de substituição [nome], coordenadora do Núcleo de Atendimento e Documentação.»
 
 15 de junho de 2026. - O Presidente do Instituto Superior Técnico, Rogério Anacleto Cordeiro Colaço.
 

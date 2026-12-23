@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,16 +86,16 @@ validation:
 
 Deliberação n.º 483/2000 - AP. - Por deliberação do conselho de administração da Maternidade de 14 de Fevereiro de 2000, proferida por competência delegada:
 
-Deliberado suspender o regime de horário acrescido à enfermeira desta Maternidade, Carla Sofia Gomes de Oliveira Colimão, com efeitos a partir de 1 de Março de 2000.
+Deliberado suspender o regime de horário acrescido à enfermeira desta Maternidade, [nome], com efeitos a partir de 1 de Março de 2000.
 
 Deliberado atribuir o regime de horário acrescido às seguintes enfermeiras desta Maternidade, com efeitos a partir de 1 de Março de 2000 e término em 9 de Junho deste ano:
 
-Idalina da Silva Pereira Vicente - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Ana Maria Garcia de Sousa - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Emília Lopes Francisco Magalhães Coelho - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Sandra Cristina da Conceição Branquinho - enfermeira.
+[nome] - enfermeira.
 
 16 de Fevereiro de 2000. - O Administrador-Delegado, Leonel Rodrigues.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:220169677:por
 title: Portaria n.º 447/2023
 short_title: null
-summary: Nomeação do Capitão-de-Fragata Eduardo Luís Pousadas Godinho para o cargo de capitão do porto de Portimão
+summary: Nomeação do Capitão-de-Fragata [nome] para o cargo de capitão do porto de Portimão
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 ###### Artigo único
 
-Ao abrigo do disposto no n.º 4, do artigo 18.º, do [Decreto-Lei n.º 44/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979), de 2 de março, manda o Almirante Autoridade Marítima Nacional nomear o 21394 Capitão-de-Fragata Eduardo Luís Pousadas Godinho para o cargo de Capitão do Porto de Portimão, com efeitos à data de tomada da posse, em substituição do 22791 Capitão-de-fragata Rodrigo Gonzalez dos Paços, que fica exonerado do referido cargo naquela data.
+Ao abrigo do disposto no n.º 4, do artigo 18.º, do [Decreto-Lei n.º 44/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979), de 2 de março, manda o Almirante Autoridade Marítima Nacional nomear o [número] Capitão-de-Fragata [nome] para o cargo de Capitão do Porto de Portimão, com efeitos à data de tomada da posse, em substituição do [número] Capitão-de-fragata [nome], que fica exonerado do referido cargo naquela data.
 
 18-07-2023. - O Almirante Autoridade Marítima Nacional, Henrique Eduardo Passaláqua de Gouveia e Melo, Almirante.
 

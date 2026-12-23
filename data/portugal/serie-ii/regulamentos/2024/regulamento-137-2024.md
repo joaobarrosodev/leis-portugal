@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -242,7 +244,7 @@ A Câmara Municipal deve:
 
 ###### Artigo 8.º — Contraordenação
 
-1 - É proibida a alimentação de animais em quaisquer espaços públicos ou em espaços privados confinantes com a via pública, com exceção das colónias de gatos inscritas no Programa CED do Município de Soure.
+1 - É proibida a alimentação de animais em quaisquer espaços públicos ou em espaços privados confinantes com a via pública, com exceção das colónias de gatos inscritas no Programa [nome] de Soure.
 
 2 - A infração do disposto no número anterior incorre em contraordenação punível com uma coima que varia entre 50 a 150 euros.
 

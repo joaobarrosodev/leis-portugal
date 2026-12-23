@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista n.º 174/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Manuela Santos da Silva | 28/09/1995 |
-| Lucas Gabriel do Nascimento Lopes | 26/05/2000 |
-| Adeneide Cristiane da Silva | 24/10/1982 |
-| Luciana Fereira Leite | 07/02/1977 |
-| Michel da Silva Farias | 09/06/1981 |
-| Matheus Resende Carrijo | 09/07/1998 |
-| Tatiana Regina de Souza Reis | 11/06/1984 |
-| Yonara Silva de Almeida | 25/11/1996 |
-| Adriana Alves dos Santos Pereira | 07/06/1978 |
-| Luana Cristiano dos Santos | 16/08/1983 |
-| Ricardo Delmiro Dedim Pereira | 17/11/1973 |
-| Herylan Bentes de Sousa | 25/03/1985 |
-| Emanuelle de Nazare Lobato Duarte | 15/10/1986 |
-| Karoline Oliveira da Silva Sousa | 16/10/1988 |
-| Linda Inez Muniz Silva Borba | 01/06/1998 |
-| Lilian Ribeiro da Silva Oliveira | 21/11/1981 |
-| Deisiane Maria da Silva Carvalho | 29/03/1992 |
-| Valdirene Aguida Soares | 28/10/1987 |
-| Gilmar Aguida Soares | 04/10/2002 |
-| Marlon Pereira de Souza | 19/01/1995 |
-| Stephanie da Fonseca Gonçalves | 07/03/1995 |
-| Brenda de Jesus Soto Lisboa | 23/03/1997 |
-| Bruna Stefania Blondin Pires | 17/11/1986 |
-| Fernando Renovato de Souza Dias | 11/11/1992 |
-| João Carlos Silvério | 25/04/1986 |
-| Jaqueline Corrêa Dias Rosa Alves | 22/07/1988 |
-| Carlos Leandro da Silva Alves | 25/02/1980 |
-| Ana Darcia Chaves Alves | 19/01/1977 |
-| Dara Beatriz Alves da Mota | 06/03/2003 |
-| Darkio Lourenço Siqueira Paulo | 05/04/1988 |
-| Terezinha de Jesus Leocádio | 14/08/1964 |
-| Flávio Heitor Costa Garcia | 21/10/1977 |
-| Antonio Henrique de Lima Alberti | 25/06/1992 |
-| Izabel Luiz Francisco Rocha da Silva | 19/05/1966 |
-| Juliana Rocha Corrêa Molisani | 06/11/1984 |
-| Airton Moaris Correa | 15/12/1956 |
-| Edinalva Fernandes da Rocha Correa | 04/09/1961 |
-| Hellen Pricila Cruz Santana | 26/01/1992 |
-| Maria Jacinta Silva Araújo | 04/06/1985 |
-| Rones Carlos da Silva | 13/12/1988 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 02-09-2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

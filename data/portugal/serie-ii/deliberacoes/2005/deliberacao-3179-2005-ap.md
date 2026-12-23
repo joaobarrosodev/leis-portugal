@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3179/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 12 de Agosto de 2005:
 
-Joana Isabel Ferreira Ramos - autorizada a celebração de um contrato de trabalho a termo certo, como enfermeira, no Centro de Saúde de Mortágua, pelo período de três meses, renovável por um único e igual período, a partir de 16 de Agosto de 2005.
+[nome] - autorizada a celebração de um contrato de trabalho a termo certo, como enfermeira, no Centro de Saúde de Mortágua, pelo período de três meses, renovável por um único e igual período, a partir de 16 de Agosto de 2005.
 
 24 de Agosto de 2005. - Pelo Coordenador, o Chefe de Divisão de Gestão Financeira, José António Duarte Pais Varela.

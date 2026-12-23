@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -153,9 +155,9 @@ Nestes termos, em conformidade com o disposto no n.º 1 do artigo 22.º do [Decr
 
 1 - Ficam os agrupamentos autorizados a assumir os encargos plurianuais decorrentes da aquisição de serviços de transporte escolar dos alunos com necessidades educativas especiais, durante o ano letivo 2020/2021, com a seguinte distribuição anual, IVA incluído:
 
-a) Ano de 2020: Agrupamento de Escolas D. Maria II, Braga - 123 876,30 (euro); Agrupamento de Escolas Eugénio de Andrade, Porto - 114 999,59 (euro); Agrupamento de Escolas de Maximinos, Braga - 70 082,00 (euro); Agrupamento de Escolas Rodrigues de Freitas, Porto - 68 273,00 (euro); Agrupamento de Escolas Terras de Larus, Seixal - 134 355,00 (euro); Agrupamento de Escolas Luís de Sttau Monteiro, Loures - 59 850,00 (euro);
+a) Ano de 2020: Agrupamento de Escolas D. Maria II, Braga - 123 876,30 (euro); Agrupamento de Escolas [nome], Porto - 114 999,59 (euro); Agrupamento de Escolas de Maximinos, Braga - 70 082,00 (euro); Agrupamento de Escolas [nome], Porto - 68 273,00 (euro); Agrupamento de Escolas Terras de Larus, Seixal - 134 355,00 (euro); Agrupamento de Escolas [nome], Loures - 59 850,00 (euro);
 
-b) Ano de 2021: Agrupamento de Escolas D. Maria II, Braga - 216 321,30 (euro); Agrupamento de Escolas Eugénio de Andrade, Porto - 203 862,90 (euro); Agrupamento de Escolas de Maximinos, Braga - 122 382,00 (euro); Agrupamento de Escolas Rodrigues de Freitas, Porto - 122 280,00 (euro); Agrupamento de Escolas Terras de Larus, Seixal - 237 705,00 (euro); Agrupamento de Escolas Luís de Sttau Monteiro, Loures - 104 566,00 (euro).
+b) Ano de 2021: Agrupamento de Escolas D. Maria II, Braga - 216 321,30 (euro); Agrupamento de Escolas [nome], Porto - 203 862,90 (euro); Agrupamento de Escolas de Maximinos, Braga - 122 382,00 (euro); Agrupamento de Escolas [nome], Porto - 122 280,00 (euro); Agrupamento de Escolas Terras de Larus, Seixal - 237 705,00 (euro); Agrupamento de Escolas [nome], Loures - 104 566,00 (euro).
 
 2 - As importâncias fixadas na alínea b) do n.º 1 da presente portaria serão acrescidas dos saldos que se apurarem na execução do ano económico anterior.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,8 +87,8 @@ validation:
 
 Declaração de rectificação n.º 650/2011
 
-Por ter saído com inexactidão o aviso (extracto) n.º 7392/2011, publicado no Diário da República, 2.ª série, n.º 59, de 24 de Março de 2011, relativo à celebração de contratos de trabalho em funções públicas por tempo indeterminado para ocupação de quatro postos de trabalho existentes na carreira de enfermagem do mapa de pessoal da Delegação Regional do Algarve do Instituto da Droga e da Toxicodependência, I. P, onde se lê «Susana Maria Manjua dos Santos, com efeitos a 01 de Fevereiro de 2011» deve ler-se «Susana Maria Manjua dos Santos, com efeitos a 1 de Março de 2011».
+Por ter saído com inexactidão o aviso (extracto) n.º 7392/2011, publicado no Diário da República, 2.ª série, n.º 59, de 24 de Março de 2011, relativo à celebração de contratos de trabalho em funções públicas por tempo indeterminado para ocupação de quatro postos de trabalho existentes na carreira de enfermagem do mapa de pessoal da Delegação Regional do Algarve do Instituto da Droga e da Toxicodependência, I. P, onde se lê «[nome], com efeitos a 01 de Fevereiro de 2011» deve ler-se «[nome], com efeitos a 1 de Março de 2011».
 
-28 de Março de 2011. - A Delegada Regional, Paula Marujo.
+28 de Março de 2011. - A Delegada Regional, [nome].
 
 204516733

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,10 +96,10 @@ validation:
 
 # Declaração n.º 76/2016
 
-Nomeação da Sr.ª Dr.ª Maria de Ascensão Ribeiro Pires Arriaga para a realização de atos inspetivos, em coadjuvação, atento o disposto nos artigos 25.º, n.º 2, 65.º, n.º 3 da alínea a) e n.º 4 da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), na redação da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07.
+Nomeação da Sr.ª Dr.ª [nome] para a realização de atos inspetivos, em coadjuvação, atento o disposto nos artigos 25.º, n.º 2, 65.º, n.º 3 da alínea a) e n.º 4 da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), na redação da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07.
 
 Deliberação do Conselho dos Julgados de Paz de 31.05.2016
 
-14 de junho de 2016. - O Presidente, J. O. Cardona Ferreira, Juiz Conselheiro.
+14 de junho de 2016. - O Presidente, [nome], Juiz Conselheiro.
 
 209658128

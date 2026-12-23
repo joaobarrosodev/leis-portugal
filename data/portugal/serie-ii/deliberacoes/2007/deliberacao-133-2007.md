@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2024510:por
 title: Deliberação n.º 133/2007
 short_title: null
-summary: Promoção ao posto de tenente-general do MGEN 09493365, Aníbal José Rocha Ferreira da Silva
+summary: Promoção ao posto de tenente-general do MGEN [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,10 +96,10 @@ validation:
 
 # Deliberação n.º 133/2007
 
-Nos termos da alínea b) do n.º 1 do artigo 68.º e dos n.os 1 e 4 do artigo 214.º do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, foi promovido ao posto de tenente-general o MGEN 09493365, Aníbal José Rocha Ferreira da Silva, conforme deliberação do Conselho de Chefes de Estado-Maior, em 20 de Setembro de 2006, confirmada pelo Conselho Superior de Defesa Nacional em 17 de Novembro de 2006, ao abrigo do dispostso na alínea e) do n.º 2 do artigo 47.º da [Lei n.º 29/82](https://diariodarepublica.pt/dr/detalhe/lei/29-1982-379327), de 11 de Dezembro, com a nova redacção dada pela [Lei n.º 18/95](https://diariodarepublica.pt/dr/detalhe/lei/18-1995-461220), de 13 de Julho.
+Nos termos da alínea b) do n.º 1 do artigo 68.º e dos n.os 1 e 4 do artigo 214.º do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, foi promovido ao posto de tenente-general o MGEN [número], [nome], conforme deliberação do Conselho de Chefes de Estado-Maior, em 20 de Setembro de 2006, confirmada pelo Conselho Superior de Defesa Nacional em 17 de Novembro de 2006, ao abrigo do dispostso na alínea e) do n.º 2 do artigo 47.º da [Lei n.º 29/82](https://diariodarepublica.pt/dr/detalhe/lei/29-1982-379327), de 11 de Dezembro, com a nova redacção dada pela [Lei n.º 18/95](https://diariodarepublica.pt/dr/detalhe/lei/18-1995-461220), de 13 de Julho.
 
 Para efeitos da alínea b) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas, o oficial general promovido conta a antiguidade do novo posto desde 20 de Setembro de 2006, data a partir da qual lhe são devidos os respectivos vencimentos.
 
-Fica colocado imediatamente à esquerda do TGEN 04462665, Américo Pinto da Cunha Lopes.
+Fica colocado imediatamente à esquerda do TGEN [número], [nome].
 
 22 de Novembro de 2006. - O Director, Joaquim Formeiro Monteiro, major-general.

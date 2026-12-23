@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Carlos Carreiras, Presidente da Câmara Municipal de Cascais, torna público que
 
 O período de Consulta Pública, de 30 (trinta) dias úteis, terá início no dia a seguir à data da publicação do presente Aviso no Diário da República, para a formulação de observações, reclamações ou sugestões por escrito de todos os interessados, sobre quaisquer questões que possam ser consideradas no âmbito do Regulamento de serviço de gestão de resíduos urbanos e limpeza urbana no Município de Cascais.
 
-Durante este prazo os interessados poderão consultar o Regulamento na página da Câmara Municipal de Cascais (www.cm-cascais.pt) e participar através do endereço eletrónico atendimento.municipal@cm-cascais.pt, ou por suporte físico escrito, através de via postal ou de entrega pessoal nos balcões de atendimento da Loja Cascais, sita na Rua Manuel Joaquim Avelar, n.º 118, Cascais, dirigidos ao Presidente da Câmara Municipal de Cascais, Praça 5 de Outubro, 2754-501 Cascais, sob a referência em epígrafe.
+Durante este prazo os interessados poderão consultar o Regulamento na página da Câmara Municipal de Cascais (www.cm-cascais.pt) e participar através do endereço eletrónico atendimento.municipal@cm-cascais.pt, ou por suporte físico escrito, através de via postal ou de entrega pessoal nos balcões de atendimento da Loja Cascais, sita na Rua [morada], Cascais, dirigidos ao Presidente da Câmara Municipal de Cascais, Praça 5 de Outubro, 2754-501 Cascais, sob a referência em epígrafe.
 
 E, para que conste, mandei publicar este Aviso no Diário da República e outros de igual teor, que serão afixados nos locais de estilo e publicitados no Boletim Municipal, e na página da internet da Câmara Municipal de Cascais.
 

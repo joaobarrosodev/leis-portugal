@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,113 +101,113 @@ Por portaria de 07 de Outubro de 2010 do major-general director de Administraç�
 
 Infantaria
 
-Alferes 00130402 Daniel Filipe Félix Ferreira da Silva
+Alferes [número] [nome]
 
-Alferes 10738401 David Elias Marcos
+Alferes [número] [nome]
 
-Alferes 03055497 Tiago Miguel Ventura Ferreira
+Alferes [número] [nome]
 
-Alferes 16154303 Ivo Rodrigues Pereira
+Alferes [número] [nome]
 
-Alferes 09208099 João Afonso Costa
+Alferes [número] [nome]
 
-Alferes 07451903 Gonçalo Pedro Neves dos Santos
+Alferes [número] [nome]
 
-Alferes 04941104 Duarte Nuno Soares de Jesus Correia
+Alferes [número] [nome]
 
-Alferes 14487803 Pedro Cristiano de Jesus Miranda
+Alferes [número] [nome]
 
-Alferes 04936404 Rui Pedro Passos Monteiro
+Alferes [número] [nome]
 
-Alferes 00599504 Artur Pepe Clara Meireles da Fonseca
+Alferes [número] [nome]
 
-Alferes 13803304 José Barão Vieira
+Alferes [número] [nome]
 
-Alferes 17440804 Tiago André de Sousa Freitas
+Alferes [número] [nome]
 
-Alferes 11724201 Pedro Manuel de Oliveira Leite
+Alferes [número] [nome]
 
-Alferes 01171804 Jorge António Veloso Bessa
+Alferes [número] [nome]
 
-Alferes 12247804 Severo António Marques Monteiro
+Alferes [número] [nome]
 
-Alferes 16070803 Carlos Alberto Machado Galhano
+Alferes [número] [nome]
 
-Alferes 18956702 Rui Filipe Jesus dos Santos
+Alferes [número] [nome]
 
-Alferes 09141303 José Manuel Gonçalves Martins
+Alferes [número] [nome]
 
-Alferes 10052003 Ivo Pereira Carreira
+Alferes [número] [nome]
 
-Alferes 19957601 Bruno Daniel de Oliveira Caravana
+Alferes [número] [nome]
 
-Alferes 13610503 Bruno Alexandre do Nascimento Vieira Alves Santana
+Alferes [número] [nome]
 
 Artilharia
 
-Tenente GRAD 05732498 Simão Manuel de Sousa Moreira
+Tenente GRAD [número] [nome]
 
-Alferes 02018200 Ricardo Valpaços Dias
+Alferes [número] [nome]
 
-Alferes 02148203 João Paulo Véstia Dias
+Alferes [número] [nome]
 
-Alferes 18393603 Ricardo Jorge Gomes de Carvalho
+Alferes [número] [nome]
 
-Alferes 14288203 Filipa Alexandra Marques da Costa Ferreira
+Alferes [número] [nome]
 
-Alferes 13088102 Renato Filipe Rodrigues Ramos
+Alferes [número] [nome]
 
-Alferes 13200303 Vítor António Pereira Pinto
+Alferes [número] [nome]
 
-Alferes 13076103 Pedro Miguel Rosa Melo
+Alferes [número] [nome]
 
-Alferes 07127003 Bruno José Miranda do Monte
+Alferes [número] [nome]
 
-Alferes 03145103 Ricardo Jorge Gonçalves Rocha
+Alferes [número] [nome]
 
-Alferes 14680302 Mário Jorge Rosado Balão
+Alferes [número] [nome]
 
-Alferes 08217300 Manuel Albano Afonso Gomes da Silva Paula
+Alferes [número] [nome]
 
 Cavalaria
 
-Alferes 02408801 Davide Morgado Magalhães
+Alferes [número] [nome]
 
-Alferes 15901203 João Filipe Bento Silva
+Alferes [número] [nome]
 
-Alferes 12478102 Miguel Pelágio Santos de Almeida
+Alferes [número] [nome]
 
-Alferes 07920502 Fábio António Couceiro do Vale
+Alferes [número] [nome]
 
-Alferes 16845303 António André Cardoso Borges
+Alferes [número] [nome]
 
-Alferes 18252202 Joaquim Manuel Marcelino Algarvio
+Alferes [número] [nome]
 
-Alferes 14054704 João Filipe Sousa Veiga Carvalho
+Alferes [número] [nome]
 
-Alferes 13220102 Paulo Sérgio Cordeiro Rodrigues
+Alferes [número] [nome]
 
-Alferes 10540304 Pedro Miguel Gonçalves da Silva
+Alferes [número] [nome]
 
 Administração militar
 
-Alferes 15873902 Domingos Viriato Pereira de Carvalho
+Alferes [número] [nome]
 
-Alferes 07553704 Horácio José Portela Ferreira
+Alferes [número] [nome]
 
-Alferes 07473503 Rui Miguel Sanguedo Carvalho
+Alferes [número] [nome]
 
-Alferes 15934398 Pedro Mário Ferreira Fontes
+Alferes [número] [nome]
 
-Alferes 07936803 António José Ramos Martins
+Alferes [número] [nome]
 
-Alferes 00357204 Fernando António Rodrigues Cardoso
+Alferes [número] [nome]
 
-Alferes 13609998 Sérgio Miguel Comprido Ganchinho
+Alferes [número] [nome]
 
-Alferes 09325804 João Paulo Lourenço Ferreira
+Alferes [número] [nome]
 
-Alferes 07799004 Flávio José Rodrigues Fernandes
+Alferes [número] [nome]
 
 Estes oficiais contam a antiguidade do novo posto desde 01 de Outubro de 2010, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados na primeira posição da estrutura remuneratória do novo posto conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439) de 14 de Outubro.
 

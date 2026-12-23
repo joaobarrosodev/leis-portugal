@@ -4,7 +4,7 @@ id: pt:dre:203943464:por
 title: Deliberação n.º 1291/2022
 short_title: null
 summary: Cessação de funções no cargo de coordenadora do Setor de Administração de Recursos Humanos do Departamento Recursos
-  Humanos da licenciada Vanessa Massano Cândido
+  Humanos da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 1291/2022
 
-Torna-se público que, por deliberação do Conselho Diretivo do Instituto dos Registos e do Notariado, I. P. (IRN, I. P.), de 03 de outubro de 2022, foi deferida, a seu pedido, a cessação de funções que a técnica superior do mapa de pessoal do Instituto de Informática da Segurança Social, I. P., Lic. Vanessa Massano Cândido, vinha exercendo no cargo de Coordenador do Setor de Administração de Recursos Humanos do Departamento de Recursos Humanos deste Instituto (cargo de direção intermédia de 2.º grau), com efeitos reportados a 01 de outubro de 2022, data em que regressa ao seu serviço de origem. (Não carece do visto do Tribunal de Contas.)
+Torna-se público que, por deliberação do Conselho Diretivo do Instituto dos Registos e do Notariado, I. P. (IRN, I. P.), de 03 de outubro de 2022, foi deferida, a seu pedido, a cessação de funções que a técnica superior do mapa de pessoal do Instituto de Informática da Segurança Social, I. P., Lic. [nome], vinha exercendo no cargo de Coordenador do Setor de Administração de Recursos Humanos do Departamento de Recursos Humanos deste Instituto (cargo de direção intermédia de 2.º grau), com efeitos reportados a 01 de outubro de 2022, data em que regressa ao seu serviço de origem. (Não carece do visto do Tribunal de Contas.)
 
 26 de outubro de 2022. - A Diretora do Departamento de Recursos Humanos, Paula Isabel Duarte Marcelino.
 

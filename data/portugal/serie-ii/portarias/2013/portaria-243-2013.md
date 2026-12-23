@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,111 +150,111 @@ g) Aconselhar medidas de exceção, em termos de vacinação, caso ocorram surto
 
 7 - Integram a CTV:
 
-a) Maria da Graça Gregório de Freitas, médica de saúde pública, que preside;
+a) [nome], médica de saúde pública, que preside;
 
-b) Ana Maria de Esteves de Leça Pereira, pediatra;
+b) [nome], pediatra;
 
-c) António Firmino Queimadela Baptista, médico de saúde pública, responsável pela vacinação na ARS Centro, em representação da Ordem dos Médicos;
+c) [nome], médico de saúde pública, responsável pela vacinação na ARS Centro, em representação da Ordem dos Médicos;
 
-d) António Carlos Megre Sarmento, infeciologista;
+d) [nome], infeciologista;
 
-e) Carlos Daniel Figueiredo Bravo Pinheiro, médico de saúde pública;
+e) [nome], médico de saúde pública;
 
-f) Cristina de Fátima Coradinho Camões, farmacêutica, em representação da Ordem dos Farmacêuticos;
+f) [nome], farmacêutica, em representação da Ordem dos Farmacêuticos;
 
-g) Maria Etelvina Sousa Calé, médica de saúde pública;
+g) [nome], médica de saúde pública;
 
-h) José Gonçalo Duque Pereira Monteiro Marques, pediatra;
+h) [nome], pediatra;
 
-i) Kamal Mansinho, infeciologista;
+i) [nome], infeciologista;
 
-j) Laura Elvira Gonçalves Novo da Hora Marques, pediatra;
+j) [nome], pediatra;
 
-k) Luís Almeida Santos, pediatra;
+k) [nome], pediatra;
 
-l) Luísa Maria Duarte Sousa Rocha Vaz, médica de medicina geral e familiar;
+l) [nome], médica de medicina geral e familiar;
 
-m) Manuel do Carmo Gomes, epidemiologista;
+m) [nome], epidemiologista;
 
-n) Margarida Menezes Ferreira, bióloga, em representação do INFARMED;
+n) [nome], bióloga, em representação do INFARMED;
 
-o) Maria Paula Valente da Conceição Madeira Curvelo, pediatra;
+o) [nome], pediatra;
 
-p) Paula Maria Várzea Ferreira Valente, médica de saúde pública, responsável pela vacinação na ARS Alentejo;
+p) [nome], médica de saúde pública, responsável pela vacinação na ARS Alentejo;
 
-q) José Gabriel Saraiva da Cunha, infeciologista;
+q) [nome], infeciologista;
 
-r) Susana Clara Barão Lopes da Silva Anjos, imunoalergologista;
+r) [nome], imunoalergologista;
 
-s) Maria do Carmo Marques dos Santos, em representação da Ordem dos Enfermeiros.
+s) [nome], em representação da Ordem dos Enfermeiros.
 
 8 - Integram o painel de especialistas:
 
-a) Ana Francisca Machado Jorge, ginecologista oncológica;
+a) [nome], ginecologista oncológica;
 
-b) Ana Margarida do Sameiro de Moutinho Neves, pediatra, em representação da Ordem dos Médicos;
+b) [nome], pediatra, em representação da Ordem dos Médicos;
 
-c) Ana Maria Azevedo Vasconcelos Correia, médica de saúde pública;
+c) [nome], médica de saúde pública;
 
-d) Ana Paula Matias Abreu, farmacêutica;
+d) [nome], farmacêutica;
 
-e) António Celso Dias Pais Pereira, imunoalergologista, em representação da Ordem dos Médicos;
+e) [nome], imunoalergologista, em representação da Ordem dos Médicos;
 
-f) Armando Leal Almeida, enfermeiro, em representação da Região Autónoma dos Açores;
+f) [nome], enfermeiro, em representação da Região Autónoma dos Açores;
 
-g) Maria Assunção Machado Pinto Frutuoso, médica de saúde pública, responsável pela vacinação na ARS Norte;
+g) [nome], médica de saúde pública, responsável pela vacinação na ARS Norte;
 
-h) Catarina Maria Machado França Gouveia, pediatra;
+h) [nome], pediatra;
 
-i) Maria de Fátima Loureiro Fiúza Chumbo, enfermeira;
+i) [nome], enfermeira;
 
-j) Maria Fernanda Jesus Loureiro, médica de saúde pública;
+j) [nome], médica de saúde pública;
 
-k) Fernanda Maria Pereira Rodrigues, pediatra, em representação da Sociedade Portuguesa de Pediatria;
+k) [nome], pediatra, em representação da Sociedade Portuguesa de Pediatria;
 
-I) Filipa Gabriela Cascão Oliveira Mafra Gallo, médica de medicina geral e familiar, em representação da Associação dos Médicos de Medicina Geral e Familiar;
+I) [nome], médica de medicina geral e familiar, em representação da Associação dos Médicos de Medicina Geral e Familiar;
 
-m) Madalena Filipa Forjaz Nobriga Martins Prata, pediatra;
+m) [nome], pediatra;
 
-n) Luis Filipe Leitão da Costa Froes, pneumologista;
+n) [nome], pneumologista;
 
-o) Helena Marina Massena Ferreira, médica de saúde pública, responsável pela vacinação na ARS Algarve;
+o) [nome], médica de saúde pública, responsável pela vacinação na ARS Algarve;
 
-p) Maria Isabel Castelão Pereira Catela Mota, médica de medicina geral e familiar;
+p) [nome], médica de medicina geral e familiar;
 
-q) Jacinta Maria Torres da Silva Azevedo, dermatologista;
+q) [nome], dermatologista;
 
-r) José Luís Oliveira de Boaventura, infeciologista, em representação da Ordem dos Médicos;
+r) [nome], infeciologista, em representação da Ordem dos Médicos;
 
-s) José Maurício da Silva Melim, médico de saúde pública, em representação da Região Autónoma da Madeira;
+s) [nome], médico de saúde pública, em representação da Região Autónoma da Madeira;
 
-t) Lisa Marina Fragoas Ferreira Vicente, obstetra;
+t) Lisa [nome], obstetra;
 
-u) Luciana Soares Bastos, médica de saúde pública, responsável pela vacinação na ARS Lisboa e Vale do Tejo
+u) [nome], médica de saúde pública, responsável pela vacinação na ARS Lisboa e Vale do Tejo
 
-v) Luís Miguel Nabais Borrego, imunoalergologista;
+v) [nome], imunoalergologista;
 
-w) Luís Manuel Varandas, pediatra;
+w) [nome], pediatra;
 
-x) Maria da Graça Domingues Rocha, pediatra;
+x) [nome], pediatra;
 
-y) Maria João Rocha Brito, pediatra;
+y) [nome], pediatra;
 
-z) Maria João Mendes Simões Pedro, bacteriologista, em representação do Instituto Nacional de Saúde Doutor Ricardo Jorge, IP;
+z) [nome], bacteriologista, em representação do Instituto Nacional de Saúde Doutor Ricardo [nome], IP;
 
-aa) Nuno Augusto Alberto de Miranda, oncologista;
+aa) [nome], oncologista;
 
-bb) Ana Paula Cordeiro Palminha, virologista, em representação do Instituto Nacional de Saúde Doutor Ricardo Jorge, IP;
+bb) [nome], virologista, em representação do Instituto Nacional de Saúde Doutor Ricardo [nome], IP;
 
-cc) Paulo Jorge Silva Nogueira, estatista;
+cc) [nome], estatista;
 
-dd) Paulo Jorge Pereira Cruz Paixão, virologista;
+dd) [nome], virologista;
 
-ee) Teresa Maria Alves Fernandes, bióloga;
+ee) [nome], bióloga;
 
-ff) Teresa Isabel Manita Passos da Fonseca, médica de medicina interna, em representação da Ordem dos Médicos;
+ff) [nome], médica de medicina interna, em representação da Ordem dos Médicos;
 
-gg) Maria Teresa Simões Tomé Correia, pediatra neonatalogista.
+gg) [nome], pediatra neonatalogista.
 
 9 - Podem ser chamados a colaborar com a CTV outros elementos, a título individual ou como representantes de serviços ou organismos dependentes do Ministério da Saúde ou de outras instituições.
 

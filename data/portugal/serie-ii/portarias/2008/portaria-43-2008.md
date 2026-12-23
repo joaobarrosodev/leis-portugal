@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,34 +96,34 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 TMMA:
 
-ASPOFG TMMA 134733 A, Bruno João Garcia Dias, DMA
+ASPOFG TMMA [número] A, [nome], DMA
 
-ASPOFG TMMA 134738 B, Nuno Miguel Lopes Brites, BA6
+ASPOFG TMMA [número] B, [nome], BA6
 
-ASPOFG TMMA 134739 L, António Rui Hilario de Azevedo, BA4
+ASPOFG TMMA [número] L, [nome], BA4
 
-ASPOFG TMMA 134734 K, Carla Patrícia Resende Dias Costa Girio, BA6
+ASPOFG TMMA [número] K, [nome], BA6
 
-ASPOFG TMMA 134742 L, Jorge Miguel Palma Ferreira, CZAA
+ASPOFG TMMA [número] L, [nome], CZAA
 
-ASPOFG TMMA 134893 A, João Pedro Ventura Ferreira, BA11
+ASPOFG TMMA [número] A, [nome], BA11
 
 TMMEL:
 
-ASPOFG TMMEL 134736 F, Filipe Ferreira Gomes, CFMTFA
+ASPOFG TMMEL [número] F, [nome], CFMTFA
 
-ASPOFG TMMEL 134743 J, Cláudio Alexandre Ferreira, AFA
+ASPOFG TMMEL [número] J, [nome], AFA
 
-ASPOFG TMMEL 134737 D, Hugo Filipe Carvalho de Oliveira Pinto, BA11
+ASPOFG TMMEL [número] D, [nome], BA11
 
 TMAEQ:
 
-ASPOFG TMAEQ 134729 C, Rui Miguel Amaral Cardoso Farias, BA5
+ASPOFG TMAEQ [número] C, [nome], BA5
 
-ASPOFG TMAEQ 134909 A, Maria Helena Pacheco Marques, CFMTFA
+ASPOFG TMAEQ [número] A, [nome], CFMTFA
 
-ASPOFG TMAEQ 134728 E, Ana Sofia Gouveia Correia, BA11
+ASPOFG TMAEQ [número] E, [nome], BA11
 
 Contam a antiguidade e os efeitos administrativos desde 01DEZ06.
 
-10 de Setembro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante em exercício de funções, João Pedro Azevedo de Oliveira, MGEN/MED.
+10 de Setembro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante em exercício de funções, [nome], MGEN/MED.

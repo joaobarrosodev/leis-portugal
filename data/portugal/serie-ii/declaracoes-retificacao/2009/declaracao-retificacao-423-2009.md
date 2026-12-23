@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,10 +93,10 @@ Por ter sido publicado com inexactidão no Diário da República n.º 21, 2.ª s
 
 no título, onde se lê:
 
-"Subdelegação de competências do Director da Unidade de Prestações e Atendimento, do Centro Distrital de Vila Real, do Instituto da Segurança Social, I. P., Licenciada Helena Maria Campos Ervedosa de Lacerda Pavão"
+"Subdelegação de competências do Director da Unidade de Prestações e Atendimento, do Centro Distrital de Vila Real, do Instituto da Segurança Social, I. P., Licenciada [nome]"
 
 deve ler-se
 
-"Subdelegação de competências da Directora da Unidade de Identificação, Qualificação e Contribuições, do Centro Distrital de Vila Real, do Instituto da Segurança Social, I. P., Licenciada Helena Maria Campos Ervedosa de Lacerda Pavão";
+"Subdelegação de competências da Directora da Unidade de Identificação, Qualificação e Contribuições, do Centro Distrital de Vila Real, do Instituto da Segurança Social, I. P., Licenciada [nome]";
 
 2 de Fevereiro de 2009. - A Directora da Unidade de Identificação, Qualificação e Contribuições, Helena Maria Campos Ervedosa de Lacerda Pavão.

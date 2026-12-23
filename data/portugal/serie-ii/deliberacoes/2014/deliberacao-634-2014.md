@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Deliberação n.º 634/2014
 
-Por deliberação de 19 de fevereiro de 2014 do Conselho Diretivo desta Administração Regional de Saúde do Norte, I. P., e precedendo processo de recrutamento simplificado de médicos, com a especialidade de Saúde Pública, que concluíram o respetivo internato médico na 1.ª época de 2013, foi autorizada a celebração dos contratos de trabalho em funções públicas por tempo indeterminado, para o lugar de assistente da carreira especial médica, da área profissional de Saúde Pública, com os médicos Rui Alberto Capucho Ferreira e Pedro Domingos Cunha Gomes Pereira, para ocupação dos postos de trabalho no ACES Douro II - Douro Sul, sendo posicionados na primeira posição remuneratória do nível 45, a que corresponde a remuneração mensal de 2.746,24(euro) (dois mil setecentos e quarenta e seis euros e vinte e quatro cêntimos), ao abrigo do previsto no [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), de 4 de agosto, na redação conferida pelo [Decreto-Lei n.º 266-D/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-d-2012-632430), de 31 de dezembro e do [Decreto Regulamentar n.º 51-A/2012](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/51-a-2012-632433), de 31 de dezembro, a conjugar com as disposições na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro e o disposto na [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro.
+Por deliberação de 19 de fevereiro de 2014 do Conselho Diretivo desta Administração Regional de Saúde do Norte, I. P., e precedendo processo de recrutamento simplificado de médicos, com a especialidade de Saúde Pública, que concluíram o respetivo internato médico na 1.ª época de 2013, foi autorizada a celebração dos contratos de trabalho em funções públicas por tempo indeterminado, para o lugar de assistente da carreira especial médica, da área profissional de Saúde Pública, com os médicos [nome], para ocupação dos postos de trabalho no ACES Douro II - Douro Sul, sendo posicionados na primeira posição remuneratória do nível 45, a que corresponde a remuneração mensal de 2.746,24(euro) (dois mil setecentos e quarenta e seis euros e vinte e quatro cêntimos), ao abrigo do previsto no [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), de 4 de agosto, na redação conferida pelo [Decreto-Lei n.º 266-D/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-d-2012-632430), de 31 de dezembro e do [Decreto Regulamentar n.º 51-A/2012](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/51-a-2012-632433), de 31 de dezembro, a conjugar com as disposições na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro e o disposto na [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro.
 
 25 de fevereiro de 2014. - O Vogal do Conselho Diretivo, Dr. Ponciano Manuel Castanheira de Oliveira.
 

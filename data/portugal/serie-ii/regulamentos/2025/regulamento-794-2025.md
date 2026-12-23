@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -444,7 +446,7 @@ O IEETA, enquanto unidade de investigação integrada no sistema de investigaç�
 | Painel de avaliação científica: Chair \| Membro | 10 \| 4 |
 | Atividade de divulgação de C&T | 1 |
 | Prémios e reconhecimentos científicos: Internacional \| Nacional | 6 \| 2 |
-| Software disponível no GitHub IEETA ou em portal público | 2 |
+| Software disponível no [nome] ou em portal público | 2 |
 | Tarefas de gestão na UI: Coordenação \| Pelouro | 6 \| 2 |
 | Outros indicadores relevantes para a missão da UI | ver abaixo |
 

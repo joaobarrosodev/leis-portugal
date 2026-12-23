@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2233665:por
 title: Deliberação n.º 867/2013
 short_title: null
-summary: Celebrado contrato de trabalho em funções públicas por tempo indeterminado com José Álvaro R. Santos na categoria
-  de assistente operacional BMI
+summary: Celebrado contrato de trabalho em funções públicas por tempo indeterminado com [nome] na categoria de assistente
+  operacional BMI
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

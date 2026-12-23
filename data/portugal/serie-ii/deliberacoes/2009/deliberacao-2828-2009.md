@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,7 +135,7 @@ Esta delegação é efectuada sem prejuízo da possibilidade da sua avocação e
 
 Assim, o Conselho Directivo delega e subdelega a competência para a prática dos seguintes actos:
 
-1 - Em cada um dos membros do Conselho Directivo, Presidente José Mariano dos Santos Soeiro e Vice-Presidentes, Dina Fernanda Sereno Ferreira e Eliseu Gonçalves Fernandes, relativamente às unidades orgânicas e áreas de actuação que lhes tenham sido cometidas pelo Conselho Directivo:
+1 - Em cada um dos membros do Conselho Directivo, Presidente [nome], [nome], relativamente às unidades orgânicas e áreas de actuação que lhes tenham sido cometidas pelo Conselho Directivo:
 
 1.1 - Despachar e decidir os assuntos de gestão corrente, praticando os actos administrativos definitivos e executórios necessários e assinando a correspondência, sem prejuízo do disposto no ponto 2.5;
 
@@ -167,7 +169,7 @@ Assim, o Conselho Directivo delega e subdelega a competência para a prática do
 
 2.8 - Comunicar às instâncias competentes, nos termos dos normativos nacionais e comunitários aplicáveis, as situações de irregularidades detectadas.
 
-3 - No vice-presidente responsável pela Unidade de Apoio à Gestão Institucional, Eliseu Gonçalves Fernandes:
+3 - No vice-presidente responsável pela Unidade de Apoio à Gestão Institucional, [nome]:
 
 3.1 - Qualificar como acidentes em serviço, os sofridos pelos trabalhadores;
 

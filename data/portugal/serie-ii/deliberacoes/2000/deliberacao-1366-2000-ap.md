@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1366/2000 - AP. - Por deliberação do conselho de administração de 5 de Junho de 2000:
 
-José António Gonçalves de Moura Batista, operador de sistema, estagiário - contratado, por contrato de trabalho a termo certo, nos termos dos n.os 3, 4 e 5 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, por urgente conveniência de serviço, com efeitos reportados a 6 de Junho de 2000, e por um período de 3 meses, passível de renovação, mediante ratificação de autorização do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde, por um único e igual período. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], operador de sistema, estagiário - contratado, por contrato de trabalho a termo certo, nos termos dos n.os 3, 4 e 5 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, por urgente conveniência de serviço, com efeitos reportados a 6 de Junho de 2000, e por um período de 3 meses, passível de renovação, mediante ratificação de autorização do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde, por um único e igual período. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 20 de Julho de 2000. - O Presidente, Domingos Pinto de Araújo.

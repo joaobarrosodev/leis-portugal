@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1312/2004. - Por deliberação do conselho de administração de 22 de Setembro de 2004:
 
-Maria Helena Batista de Almeida Campos Coroa, assistente de oftalmologia do quadro deste Hospital - autorizado o gozo de licença sem vencimento de longa duração, com efeitos a partir de 1 de Outubro de 2004.
+[nome], assistente de oftalmologia do quadro deste Hospital - autorizado o gozo de licença sem vencimento de longa duração, com efeitos a partir de 1 de Outubro de 2004.
 
 25 de Outubro de 2004. - O Vogal Executivo, Pedro Roldão.

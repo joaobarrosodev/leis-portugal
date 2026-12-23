@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1394008:por
 title: Deliberação n.º 334/2008
 short_title: null
-summary: Afectação da enfermeira Audrey Yvette Arlette Edet, pertencente ao quadro de pessoal da ARSLVT, Sub-Região de Saúde
-  de Setúbal, Centro de Saúde de Alcácer do Sal, ao Centro de Saúde de Amora
+summary: Afectação da enfermeira [nome], pertencente ao quadro de pessoal da ARSLVT, Sub-Região de Saúde de Setúbal, Centro
+  de Saúde de Alcácer do Sal, ao Centro de Saúde de Amora
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Deliberação n.º 334/2008
 
-Por despacho de 10/01'08, do Coordenador Sub-Regional de Saúde, no uso da competência subdelegada foi autorizada a afectação, da enfermeira, Audrey Yvette Arlette Edet, pertencente ao quadro de pessoal da ARSLVT, Sub-Região de Saúde de Setúbal, Centro de Saúde de Alcácer do Sal ao Centro de Saúde de Amora.
+Por despacho de 10/01'08, do Coordenador Sub-Regional de Saúde, no uso da competência subdelegada foi autorizada a afectação, da enfermeira, [nome], pertencente ao quadro de pessoal da ARSLVT, Sub-Região de Saúde de Setúbal, Centro de Saúde de Alcácer do Sal ao Centro de Saúde de Amora.
 
 16 de Janeiro de 2008. - O Coordenador, Rui António Correia Monteiro.

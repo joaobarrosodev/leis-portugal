@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 63, 
 
 «ACES Oeste Sul:
 
-Dr.ª Maria Manuela Barbosa Cerejeira de Sousa, assistente graduada da carreira médica de saúde pública.»
+Dr.ª [nome], assistente graduada da carreira médica de saúde pública.»
 
 deve ler-se:
 
 «ACES Oeste Sul:
 
-Dr.ª Maria Manuela Barbosa Cerejeira de Sousa, assistente graduada da carreira médica de saúde pública.»
+Dr.ª [nome], assistente graduada da carreira médica de saúde pública.»
 
 A nomeação desta autoridade de saúde produz efeitos desde 30 de Outubro de 2009.
 

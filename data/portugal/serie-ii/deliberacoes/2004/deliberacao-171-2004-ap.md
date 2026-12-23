@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ Deliberação n.º 171/2004 - AP. - Por deliberação de 19 de Dezembro de 2003 
 
 Autorizada a prorrogação do regime de horário acrescido, pelo período de seis meses, com início em 1 de Outubro de 2003, para os profissionais do Centro de Saúde de Pampilhosa da Serra a seguir designados:
 
-António Jorge Henriques Seco.
+[nome].
 
-João Carlos Ferreira Gouveia.
+[nome].
 
-José Dias Fernandes.
+[nome].
 
-Miguel Ângelo Oliveira dos Santos.
+[nome].
 
 Autorizada a concessão do regime de horário acrescido, pelo período de seis meses, com início em 1 de Outubro de 2003, para as profissionais do Centro de Saúde de Pampilhosa da Serra a seguir designadas:
 
-Tânia de Fátima Simões Rodrigues.
+[nome].
 
-Susana Ribeiro Lavrador.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -4,7 +4,7 @@ id: pt:dre:962543199:por
 title: Deliberação n.º 1509/2025
 short_title: null
 summary: Cessa a seu pedido a comissão de serviço, em regime de substituição, no cargo de diretor de Serviços de infraestruturas,
-  Comunicações e Operação, o licenciado Carlos Alberto Pereira Dias Rodrigues.
+  Comunicações e Operação, o licenciado [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Nos termos do disposto na Orgânica da Agência para a Integração, Migrações
 
 Assim, ao abrigo do n.º 2 do artigo 5.º, do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, conjugado com a alínea a) do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e com o n.º 6 do artigo 27.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, o conselho diretivo da AIMA, IP, na sua sessão de 28 de outubro de 2025, delibera, por unanimidade dos presentes:
 
-Aprovar o pedido de cessação da nomeação em regime de substituição, no cargo de Diretor de Serviços de Infraestruturas, Comunicações e Operação, do licenciado Carlos Alberto Pereira Dias Rodrigues, com efeitos a partir de 1 de janeiro de 2026.
+Aprovar o pedido de cessação da nomeação em regime de substituição, no cargo de Diretor de Serviços de Infraestruturas, Comunicações e Operação, do licenciado [nome], com efeitos a partir de 1 de janeiro de 2026.
 
 26 de novembro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

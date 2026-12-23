@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,4 +94,4 @@ Ponderada a posição transmitida pela CP - Caminhos de Ferro Portugueses, E. P.
 
 O Instituto Nacional do Transporte Ferroviário, no desempenho da competência que lhe é cometida pelo artigo 5.º, alínea g), dos seus Estatutos, e pelo artigo 11.º, n.º 1, do regulamento n.º 19/2000, homologa, por deliberação de 6 de Março de 2001 do seu conselho de administração, a proposta apresentada pela Rede Ferroviária Nacional - REFER, E. P., da taxa devida pela CP - Caminhos de Ferro Portugueses, E. P., pela utilização da infra-estrutura da circulação ferroviária no ano de 2000, que tem o valor global fixo de 14 589 919 977$00.
 
-6 de Março de 2001. - O Conselho de Administração: Álvaro Jaime Neves da Silva - Raul António de Sá Vilaça e Moura - António Vasco Guimarães da Silva.
+6 de Março de 2001. - O Conselho de Administração: [nome] - [nome] - [nome].

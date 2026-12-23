@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -151,7 +153,7 @@ c) Formação em contexto de trabalho - visa a aplicação dos conhecimentos e s
 
 São conceitos:
 
-a) "Agente associativo" - qualquer estudante abrangido pelos artigos 12.º e 16.º do Regulamento de Estatutos Especiais da ESAD;
+a) "Agente associativo" - qualquer estudante abrangido pelos artigos 12.º e 16.º do Regulamento de Estatutos Especiais [nome];
 
 b) "Ano curricular" - as partes do plano de estudos do curso que devem ser realizadas pelo estudante inscrito em regime de tempo integral e regime presencial, no decurso de um ano curricular;
 
@@ -181,7 +183,7 @@ n) "Época normal de exames" - corresponde ao primeiro período de avaliação p
 
 o) "Estágio curricular" - componente curricular do processo de formação académica, desenvolvido em ambiente socioprofissional numa entidade de acolhimento externa à ESAD, com vista à aplicação e aprofundamento das competências adquiridas pelo estudante durante o curso;
 
-p) "Estudante de estatuto especial" - estudante que beneficia de um conjunto de direitos especiais definidos no Regulamento de Estatutos Especiais da ESAD;
+p) "Estudante de estatuto especial" - estudante que beneficia de um conjunto de direitos especiais definidos no Regulamento de Estatutos Especiais [nome];
 
 q) "Estudante em mobilidade" - estudante matriculado e inscrito num dado curso e estabelecimento de ensino que realiza parte desse curso noutro estabelecimento de ensino superior, nacional ou estrangeiro, com o qual a ESAD tenha um acordo de mobilidade;
 

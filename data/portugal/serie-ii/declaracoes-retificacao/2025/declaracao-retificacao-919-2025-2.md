@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,21 +90,21 @@ No anexo A, Pedido de Reprodução e/ou Captação de Imagem, onde consta:
 
 «Exmo. Senhor
 
-Diretor do Museu de Marinha/Biblioteca Central da Marinha/Aquário Vasco da Gama/Planetário de Marinha/Fragata D. Fernando II e Glória (riscar o que não se aplica)»
+Diretor do Museu de Marinha/Biblioteca Central da Marinha/Aquário Vasco da Gama/Planetário de Marinha/[nome] (riscar o que não se aplica)»
 
 deve constar:
 
 «Exmo. Senhor
 
-Diretor do Museu de Marinha/Biblioteca Central da Marinha/Aquário Vasco da Gama/Planetário de Marinha/Fragata D. Fernando II e Glória/Revista da Armada (riscar o que não se aplica)»
+Diretor do Museu de Marinha/Biblioteca Central da Marinha/Aquário Vasco da Gama/Planetário de Marinha/[nome]/Revista da Armada (riscar o que não se aplica)»
 
 No anexo B, Utilização de Imagens e Termo de Responsabilidade, onde consta:
 
-«O Director do Museu de Marinha/Biblioteca Central de Marinha/Aquário Vasco da Gama/ Fragata D. Fernando II e Glória (riscar o que não se aplica) autoriza a utilização das imagens para os fins a seguir designados, a favor de (nome) ___»
+«O Director do Museu de Marinha/Biblioteca Central de Marinha/Aquário Vasco da Gama/ [nome] (riscar o que não se aplica) autoriza a utilização das imagens para os fins a seguir designados, a favor de (nome) ___»
 
 deve constar:
 
-«O Director do Museu de Marinha/Biblioteca Central de Marinha/Aquário Vasco da Gama/Fragata D. Fernando II e Glória/Revista da Armada (riscar o que não se aplica) autoriza a utilização das imagens para os fins a seguir designados, a favor de (nome) ___»
+«O Director do Museu de Marinha/Biblioteca Central de Marinha/Aquário Vasco da Gama/[nome]/Revista da Armada (riscar o que não se aplica) autoriza a utilização das imagens para os fins a seguir designados, a favor de (nome) ___»
 
 Na alínea d) do n.º 2.º, onde consta:
 

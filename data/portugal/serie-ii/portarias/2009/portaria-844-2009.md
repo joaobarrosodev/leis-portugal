@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3203303:por
 title: Portaria n.º 844/2009
 short_title: null
-summary: Nomeação do sargento-ajudante de infantaria Amílcar Nascimento
+summary: Nomeação do sargento-ajudante de infantaria [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 844/2009
 
-Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, que, nos termos do disposto na alínea e) do n.º 1 do artigo 1.º, no artigo 3.º e no n.º 1 do artigo 8.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, e na [Portaria n.º 265/2000](https://diariodarepublica.pt/dr/detalhe/portaria/265-2000-274233), de 17 de Maio, sob proposta do general Chefe do Estado-Maior do Exército, seja nomeado o sargento-ajudante de infantaria NIM 19190684, Amílcar do Nascimento, para o cargo de auxiliar do oficial de ligação junto à NAMSA (Pólo NAMSA), no Luxemburgo, em substituição do primeiro-sargento ABST 083104-C, Alcides António Rouquinho Miranda, que fica exonerado do referido cargo pela presente portaria, na data em que o sargento agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Setembro de 2009. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, que, nos termos do disposto na alínea e) do n.º 1 do artigo 1.º, no artigo 3.º e no n.º 1 do artigo 8.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, e na [Portaria n.º 265/2000](https://diariodarepublica.pt/dr/detalhe/portaria/265-2000-274233), de 17 de Maio, sob proposta do general Chefe do Estado-Maior do Exército, seja nomeado o sargento-ajudante de infantaria NIM [número], [nome], para o cargo de auxiliar do oficial de ligação junto à NAMSA (Pólo NAMSA), no Luxemburgo, em substituição do primeiro-sargento ABST [número], [nome], que fica exonerado do referido cargo pela presente portaria, na data em que o sargento agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Setembro de 2009. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 27 de Julho de 2009. - O Ministro de Estado e dos Negócios Estrangeiros, Luís Filipe Marques Amado. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ validation:
 
 # Edital n.º 748/2002 (2.ª série)
 
-Edital n.º 748/2002 (2.ª série). - Luís de Jesus Santos Soares, professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo do alínea h) do artigo 16.º dos estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de uma vaga de professor-adjunto do Instituto Superior de Contabilidade e Administração na área científica de Contabilidade, grupo de disciplinas de Contabilidade Financeira, aberto pelo edital n.º 622/2000 (2.ª série), publicado no Diário da República, 2.ª série, n.º 198, de 28 de Agosto de 2000, com a rectificação n.º 2513/2000, publicada no Diário da República, 2.ª série, n.º 229, de 3 de Outubro de 2000, é assim constituído:
+Edital n.º 748/2002 (2.ª série). - [nome], professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo do alínea h) do artigo 16.º dos estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de uma vaga de professor-adjunto do Instituto Superior de Contabilidade e Administração na área científica de Contabilidade, grupo de disciplinas de Contabilidade Financeira, aberto pelo edital n.º 622/2000 (2.ª série), publicado no Diário da República, 2.ª série, n.º 198, de 28 de Agosto de 2000, com a rectificação n.º 2513/2000, publicada no Diário da República, 2.ª série, n.º 229, de 3 de Outubro de 2000, é assim constituído:
 
-Presidente - Luís de Jesus Santos Soares, professor catedrático, presidente do Instituto Politécnico do Porto.
+Presidente - [nome], professor catedrático, presidente do Instituto Politécnico do Porto.
 
 Vogais:
 
-João Serrana de Naia Fortes, professor-coordenador do Instituto Superior de Contabilidade e Administração de Aveiro.
+[nome], professor-coordenador do Instituto Superior de Contabilidade e Administração de Aveiro.
 
-Alberto da Silva Barata, professor-coordenador do Instituto Superior de Contabilidade e Administração do Instituto Politécnico de Lisboa.
+[nome], professor-coordenador do Instituto Superior de Contabilidade e Administração do Instituto Politécnico de Lisboa.
 
-António Afonso da Silva Carvalho, professor-coordenador do Instituto Superior de Contabilidade e Administração do Instituto Politécnico do Porto.
+[nome], professor-coordenador do Instituto Superior de Contabilidade e Administração do Instituto Politécnico do Porto.
 
 30 de Abril de 2002. - O Presidente, Luís J. S. Soares.

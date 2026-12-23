@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,17 +91,17 @@ validation:
 
 Por portaria de 07 de Outubro de 2010 de SExa o general Chefe do Estado-Maior do Exército ingressaram no Quadro Permanente da Arma de cavalaria e foram promovidos ao posto de alferes, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Aspirante 00394404 Luís Fernando Sousa Teixeira Pinto 13,72
+Aspirante [número] [nome] 13,72
 
-Aspirante 00486605 André Lucas de Albuquerque 13,69
+Aspirante [número] [nome] 13,69
 
-Aspirante 08090902 Ana Isabel Carvalho Leonardo 13,67
+Aspirante [número] [nome] 13,67
 
-Aspirante 08491403 Sérgio Filipe Correia Duarte 13,44
+Aspirante [número] [nome] 13,44
 
-Aspirante 11358103 Luís Gonzaga Botelho Fernandes 13,05
+Aspirante [número] [nome] 13,05
 
-Aspirante 09305902 Augusto Jorge Cabecinha Quaresma Furtado de Almeida 12,69
+Aspirante [número] [nome] 12,69
 
 Estes oficiais contam a antiguidade no novo posto desde 01 de Outubro de 2010, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados na primeira posição da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de Outubro.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 586/2023
 
-Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 224, de 21 de novembro de 2022, o [Despacho (extrato) n.º 13545/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/13545-2022-203677964), referente à Doutora Cátia Moreira de Sousa, retifica-se que onde se lê «31 de agosto de 2022» deve ler-se «31 de agosto de 2023», referente à Doutora Maria de Guadalupe Gonçalves Cabral, retifica-se que onde se lê «31 de agosto de 2022» deve ler-se «31 de agosto de 2023», referente ao Doutor Gonçalo Maria Morão Neto D'Almeida, retifica-se que onde se lê «31 de agosto de 2022» deve ler-se «31 de agosto de 2023», referente à Doutora Ana Catarina Silva Gregório da Costa Martins, retifica-se que onde se lê «31 de agosto de 2022» deve ler-se «31 de agosto de 2023», e referente ao Doutor António Ferreira de Melo Júnior, retifica-se que onde se lê «31 de agosto de 2022» deve ler-se «31 de agosto de 2023».
+Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 224, de 21 de novembro de 2022, o [Despacho (extrato) n.º 13545/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/13545-2022-203677964), referente à Doutora [nome], retifica-se que onde se lê «31 de agosto de 2022» deve ler-se «31 de agosto de 2023», referente à Doutora [nome], retifica-se que onde se lê «31 de agosto de 2022» deve ler-se «31 de agosto de 2023», referente ao Doutor [nome], retifica-se que onde se lê «31 de agosto de 2022» deve ler-se «31 de agosto de 2023», referente à Doutora [nome], retifica-se que onde se lê «31 de agosto de 2022» deve ler-se «31 de agosto de 2023», e referente ao Doutor [nome], retifica-se que onde se lê «31 de agosto de 2022» deve ler-se «31 de agosto de 2023».
 
 28 de junho de 2023. - A Diretora, Prof.ª Doutora Helena Cristina de Matos Canhão.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1527410:por
 title: Deliberação n.º 3093/2008
 short_title: null
-summary: Rescisão do contrato administrativo de provimento do assistente de imuno-hemoterapia Juan Carlos Calaza Villares
+summary: Rescisão do contrato administrativo de provimento do assistente de imuno-hemoterapia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração de 7 de Outubro de 2008:
 
-Juan Carlos Calaza Villares, assistente eventual de imuno-hemoterapia deste Hospital, em regime de contrato administrativo de provimento - autorizada a rescisão do respectivo contrato, a seu pedido, com efeitos a partir de 12 de Novembro de 2008.
+[nome], assistente eventual de imuno-hemoterapia deste Hospital, em regime de contrato administrativo de provimento - autorizada a rescisão do respectivo contrato, a seu pedido, com efeitos a partir de 12 de Novembro de 2008.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

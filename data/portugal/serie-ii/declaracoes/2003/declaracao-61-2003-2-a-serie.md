@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -137,7 +139,7 @@ validation:
 
 # Declaração n.º 61/2003 (2.ª série)
 
-Declaração n.º 61/2003 (2.ª série). - Torna-se público que, por despacho do director-geral de 22 de Janeiro de 2003, foi registado o Plano de Pormenor do Bairro dos Ferreiros no âmbito do programa Polis Vila Real, no município de Vila Real, cujo regulamento, planta de implantação e planta de condicionantes se publicam em anexo. Nos termos da alínea c) do n.º 3 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, publica-se também em anexo a deliberação da Assembleia Municipal de Vila Real de 18 de Novembro de 2002 que aprovou o Plano. O Plano foi registado com o n.º 01.17.14.24/02.03 - P. P. em 24 de Janeiro de 2003.
+Declaração n.º 61/2003 (2.ª série). - Torna-se público que, por despacho do director-geral de 22 de Janeiro de 2003, foi registado o Plano de Pormenor do Bairro dos Ferreiros no âmbito do programa [nome], no município de Vila Real, cujo regulamento, planta de implantação e planta de condicionantes se publicam em anexo. Nos termos da alínea c) do n.º 3 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, publica-se também em anexo a deliberação da Assembleia Municipal de Vila Real de 18 de Novembro de 2002 que aprovou o Plano. O Plano foi registado com o n.º 01.17.14.24/02.03 - P. P. em 24 de Janeiro de 2003.
 
 28 de Janeiro de 2003. - O Director-Geral, João Biencard Cruz.
 
@@ -145,7 +147,7 @@ Certidão
 
 Maria Elisabete Ferreira Correia de Matos, 1.ª secretária da mesa da Assembleia Municipal de Vila Real, no uso da competência referida no artigo 55.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, certifica que, na segunda reunião da sessão extraordinária da Assembleia Municipal realizada em 18 de Novembro de 2002, consta, entre outros, o assunto seguinte:
 
-Apreciar e deliberar sobre a aprovação do Plano de Pormenor do Bairro dos Ferreiros no âmbito do Programa Polis Vila Real, nos termos do artigo 69.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, em conjugação com a alínea a) do n.º 3 do artigo 53.º do [Decreto-Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1999-323948), de 18 de Setembro, na redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro (deliberação do executivo de 30 de Outubro de 2002).
+Apreciar e deliberar sobre a aprovação do Plano de Pormenor do Bairro dos Ferreiros no âmbito do Programa [nome], nos termos do artigo 69.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, em conjugação com a alínea a) do n.º 3 do artigo 53.º do [Decreto-Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1999-323948), de 18 de Setembro, na redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro (deliberação do executivo de 30 de Outubro de 2002).
 
 Deliberação - aprovado, por maioria.
 

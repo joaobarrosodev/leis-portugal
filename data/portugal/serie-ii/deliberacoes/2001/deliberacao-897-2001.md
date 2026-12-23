@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 897/2001. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 7 de Maio de 2001:
 
-Licenciado Lino José Baptista Rodrigues Ribeiro, juiz desembargador da Secção do Contencioso Administrativo do Tribunal Central Administrativo - prorrogado, por mais seis meses, o período de licença especial de 18 meses, que teve início em 20 de Dezembro de 1999, para o exercício das funções de juiz do Tribunal Administrativo da Região Administrativa Especial de Macau.
+Licenciado [nome], juiz desembargador da Secção do Contencioso Administrativo do Tribunal Central Administrativo - prorrogado, por mais seis meses, o período de licença especial de 18 meses, que teve início em 20 de Dezembro de 1999, para o exercício das funções de juiz do Tribunal Administrativo da Região Administrativa Especial de Macau.
 
 8 de Maio de 2001. - O Presidente, Manuel Fernando dos Santos Serra.

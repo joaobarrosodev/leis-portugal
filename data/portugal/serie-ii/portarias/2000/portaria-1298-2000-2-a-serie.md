@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,6 +100,6 @@ Portaria n.º 1298/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exérc
 
 Passagem à situação de reserva:
 
-1SAR QAMAN 74193873, Júlio Moreno Guimarães Costa, nos termos do artigo 4.º do [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, com vista ao n.º 6 do artigo 207.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, e alínea c) do n.º 4.º do artigo 1.º do [Decreto-Lei n.º 514/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/514-1979-365764), de 28 de Dezembro, devendo ser considerado nesta situação desde 9 de Abril de 1998, fica com a remuneração mensal de 66 451$00. Conta 14 anos, 4 meses e 23 dias de serviço, nos termos do artigo 45.º do EMFAR.
+1SAR QAMAN [número], [nome], nos termos do artigo 4.º do [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, com vista ao n.º 6 do artigo 207.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, e alínea c) do n.º 4.º do artigo 1.º do [Decreto-Lei n.º 514/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/514-1979-365764), de 28 de Dezembro, devendo ser considerado nesta situação desde 9 de Abril de 1998, fica com a remuneração mensal de 66 451$00. Conta 14 anos, 4 meses e 23 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
 27 de Abril de 2000. - Por subdelegação do Chefe do Estado-Maior do Exército, o Director de Administração e Mobilização do Pessoal, António Luciano Fontes Ramos, major-general.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 893/2006
 
-Por deliberação de 10 de Maio de 2006 do conselho de administração do Hospital do Litoral Alentejano, foi autorizada a renovação do regime de horário acrescido, por um período de dois meses, com início a 18 de Maio de 2006, ao técnico de análises clínicas e saúde pública Nuno Miguel Gameiro da Silva Gonçalves de Assunção, técnico de 2.ª classe. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 10 de Maio de 2006 do conselho de administração do Hospital do Litoral Alentejano, foi autorizada a renovação do regime de horário acrescido, por um período de dois meses, com início a 18 de Maio de 2006, ao técnico de análises clínicas e saúde pública [nome], técnico de 2.ª classe. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 19 de Maio de 2006. - A Presidente do Conselho de Administração, Adelaide Belo.

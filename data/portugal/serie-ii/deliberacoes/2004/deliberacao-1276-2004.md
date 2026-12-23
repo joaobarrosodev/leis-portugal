@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1276/2004
 
-Deliberação n.º 1276/2004. - Devidamente homologada por deliberação de 25 de Agosto de 2004 do conselho de administração da Unidade Local de Saúde de Matosinhos, S. A., publica-se para os devidos efeitos a classificação final do internato complementar de pediatria (época de Julho) da médica Marta Esmeralda Simões Rola Reis (19,2 valores). (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 1276/2004. - Devidamente homologada por deliberação de 25 de Agosto de 2004 do conselho de administração da Unidade Local de Saúde de Matosinhos, S. A., publica-se para os devidos efeitos a classificação final do internato complementar de pediatria (época de Julho) da médica [nome] (19,2 valores). (Isento de fiscalização prévia do Tribunal de Contas.)
 
 7 de Outubro de 2004. - O Presidente do Conselho de Administração, Nuno Morujão.

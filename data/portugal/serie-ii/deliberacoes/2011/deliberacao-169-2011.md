@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,51 +101,13 @@ validation:
 
 # Deliberação n.º 169/2011
 
-Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 22 de Novembro de 2010, nos termos e ao abrigo dos Estatutos do IEFP, I. P., aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeado, em regime de comissão de serviço, pelo período de 3 anos, o licenciado, José Afonso Queiró Abrantes de Lima, no cargo de Chefe de Divisão da Divisão de Apoio Técnico e Administrativo da Direcção de Serviços de Gestão da Delegação Regional do Centro, cargo de direcção intermédia de 2.º grau.
+Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 22 de Novembro de 2010, nos termos e ao abrigo dos Estatutos do IEFP, I. P., aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeado, em regime de comissão de serviço, pelo período de 3 anos, o licenciado, [nome], no cargo de Chefe de Divisão da Divisão de Apoio Técnico e Administrativo da Direcção de Serviços de Gestão da Delegação Regional do Centro, cargo de direcção intermédia de 2.º grau.
 
 A presente nomeação é fundamentada no facto de, em sede de procedimento concursal, o licenciado ter revelado comprovada experiência profissional na área de actuação do cargo, formação profissional nas áreas de interesse do lugar a prover, forte motivação, sentido de organização e capacidade de liderança.
 
 Nota Curricular
 
-José Afonso Queiró Abrantes de Lima, nascido a [data].
-
-Licenciado em Direito, pela Faculdade de Direito da Universidade de Coimbra.
-
-No período compreendido entre Março de 1976 e Julho de 1976, Professor de Educação Visual no Ciclo Preparatório de Sátão.
-
-No período compreendido entre Novembro de 1976 e Abril de 1977, Professor de Língua Portuguesa no Ciclo Preparatório de Vagos.
-
-No período compreendido entre Abril de 1977 e Agosto de 1979, Técnico de Contencioso da Caixa de Previdência e Abono de Família do Distrito da Guarda.
-
-No período compreendido entre Agosto de 1979 e Maio de 1980, Técnico Superior da Secretaria Regional do Trabalho da Região Autónoma dos Açores, na Delegação de Angra do Heroísmo e Presidente das Comissões de Conciliação e Julgamento do Distrito de Angra do Heroísmo.
-
-No período compreendido entre Maio de 1980 e Janeiro de 1981, Técnico de Contencioso do Centro Regional de Segurança Social da Guarda.
-
-No período compreendido entre Janeiro de 1981 e Março de 1983, Director do Departamento de Pessoal da AGFA-GEVAERT, Lda., sediada em Coimbra e representante da Associação das Entidades Patronais do Sector Metalomecânico nas Comissões de Conciliação e Julgamento do Distrito de Coimbra.
-
-No período compreendido entre Março de 1983 e Junho 1984, Chefe do sector de pessoal da Divisão internacional da Philips Portuguesa, S. A. R. L., em Ovar.
-
-No período compreendido entre Março de 1984 e Fevereiro de 1987, Chefe de Serviços de Compensação e Relações Laborais na Texas Instruments, Lda., com sede na Maia.
-
-No período compreendido entre Março de 1987 e Junho de 1989, Subdelegado na Delegação Regional do Centro do IEFP, I. P.
-
-No período compreendido entre Junho de 1989 a Setembro de 1993, Presidente do Conselho Directivo do Centro Regional de Segurança Social do Distrito de Coimbra.
-
-No período compreendido entre Setembro de 1993 e Dezembro de 1995, Assessoria ao Sr. Delegado Regional do Centro do IEFP, I. P., como Técnico Superior.
-
-No período compreendido entre Janeiro de 1996 e Janeiro de 1999, Técnico Superior da Divisão de Assessoria Jurídica da Delegação Regional do Centro do EFP, I. P.
-
-No período compreendido entre Fevereiro de 1999 e Maio de 2007, Chefe de Divisão da Assessoria Jurídica da Delegação Regional do Centro do IEFP, I. P.
-
-No período compreendido entre Junho de 2007 e Dezembro de 2009, Chefe de Divisão de Apoio Técnico e Administrativo da Delegação Regional do Centro do IEFP, I. P.
-
-No período compreendido entre 29 de Dezembro de 2009 e 26 de Fevereiro de 2010, exerceu em regime de substituição, o cargo de Chefe de Divisão da Divisão de Apoio Técnico e Administrativo, dos Serviços de Coordenação da Delegação Regional do Centro.
-
-No período compreendido entre 27 de Fevereiro de 2010 e até à presente data, exerceu em regime de substituição, o cargo de Chefe de Divisão da Divisão de Apoio Técnico e Administrativo, dos Serviços de Coordenação da Delegação Regional do Centro.
-
-Desde 2001, formador interno, em acções dirigidas aos trabalhadores do IEFP, I. P.
-
-No período compreendido entre 1987 e 1992 e desde Maio de 2003, membro do Conselho de Administração do CEARTE (Centro de Formação Profissional Protocolar do Artesanato) em representação do IEFP, I. P.
+[…]
 
 7 de Janeiro de 2011. - A Directora de Serviços, Maria Teresa Gonçalves de Matos Vitorino.
 

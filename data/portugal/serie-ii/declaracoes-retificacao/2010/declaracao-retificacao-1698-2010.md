@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,19 +91,19 @@ validation:
 
 Por o júri não se encontrar designado nos termos do disposto no artigo 40.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro, informa-se que, por deliberação do conselho directivo de 3 de Agosto de 2010, foi autorizada a alteração do júri do procedimento concursal aberto pelo aviso n.º 12378/2010, publicado no Diário da República, 2.ª série, n.º 119, de 22 de Junho de 2010, passando a ser constituído de acordo com o seguinte:
 
-Presidente - Fernando Manuel Silva Almeida, técnico especialista, do Agrupamento de Centros de Saúde do Alentejo Litoral.
+Presidente - [nome], técnico especialista, do Agrupamento de Centros de Saúde do Alentejo Litoral.
 
 Vogais efectivos:
 
-1.º Luís José Silva Cravidão, técnico especialista, do Hospital do Espírito Santo de Évora, E. P. E., que substituirá o presidente nas suas faltas e impedimentos.
+1.º [nome], técnico especialista, do Hospital do Espírito Santo de Évora, E. P. E., que substituirá o presidente nas suas faltas e impedimentos.
 
-2.º Ana Maria Campos Caixa, técnica principal, do Hospital do Espírito Santo de Évora, E. P. E.
+2.º [nome], técnica principal, do Hospital do Espírito Santo de Évora, E. P. E.
 
 Vogais suplentes:
 
-1.º Maria Madalena Vidal Sousa Covas Lima Fialho Góis, técnica especialista, da Unidade Local de Saúde do Baixo Alentejo, E. P. E.
+1.º [nome], técnica especialista, da Unidade Local de Saúde do Baixo Alentejo, E. P. E.
 
-2.º Joaquim João Nina Concha, técnico de 1.ª classe, do Hospital do Espírito Santo de Évora, E. P. E.
+2.º [nome], técnico de 1.ª classe, do Hospital do Espírito Santo de Évora, E. P. E.
 
 17 de Agosto de 2010. - O Vogal do Conselho Directivo, José Fernando Correia Gomes Esteves.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,19 +94,19 @@ validation:
 
 O Conselho dos Julgados de Paz proferiu a Deliberação n.º 47/2018, em 16 do corrente, aprovando nomeação e colocação de Juízes de Paz em:
 
-Julgado de Paz do Porto - Dra. Iria de Fátima Teixeira Pinto de Oliveira (vagando o Julgado de Paz da Trofa);
+Julgado de Paz do Porto - Dra. [nome] (vagando o Julgado de Paz da Trofa);
 
-Julgado de Paz da Trofa - Dra. Perpétua Isabel dos Santos Pereira (vagando o Julgado de Paz de Santa Maria da Feira);
+Julgado de Paz da Trofa - Dra. [nome] (vagando o Julgado de Paz de Santa Maria da Feira);
 
-Julgado de Paz de Santa Maria da Feira - Dr.ª Daniela dos Santos Costa Braga de Oliveira (vagando o Julgado de Paz de Coimbra);
+Julgado de Paz de Santa Maria da Feira - Dr.ª [nome] (vagando o Julgado de Paz de Coimbra);
 
-Julgado de Paz de Coimbra - Dr.ª Margarida de Luz Gomes Leitão Simplício (vagando o Julgado de Paz de Vila Nova de Poiares);
+Julgado de Paz de Coimbra - Dr.ª [nome] (vagando o Julgado de Paz de Vila Nova de Poiares);
 
-Julgado de Paz de Vila Nova de Poiares - Dr.ª Cristina Isabel Moreira Eusébio (vagando um lugar no Julgado de Paz do Oeste);
+Julgado de Paz de Vila Nova de Poiares - Dr.ª [nome] (vagando um lugar no Julgado de Paz do Oeste);
 
-Julgado de Paz do Oeste - Dr.ª Amélia Luísa dos Santos Ferreira Saraiva (vagando, interinamente, o Julgado de Paz de Cascais);
+Julgado de Paz do Oeste - Dr.ª [nome] (vagando, interinamente, o Julgado de Paz de Cascais);
 
-Julgado de Paz de Cascais (interinamente, durante o impedimento da Sra. Inspetora Dr.ª Ascensão Arriaga, na medida do prazo legal) - Dr.ª Sónia Isabel dos Santos Pinheiro, da Bolsa dos Concursados.
+Julgado de Paz de Cascais (interinamente, durante o impedimento da Sra. Inspetora Dr.ª [nome], na medida do prazo legal) - Dr.ª [nome], da Bolsa dos Concursados.
 
 Comunique-se a todos os concorrentes, publique-se no Diário da República, 2.ª série, e combinem-se as posses
 
@@ -112,6 +114,6 @@ Não se verificou qualquer impugnação no prazo legal de dez dias.
 
 Assim declara-se definitiva e executória esta Deliberação: artigos 25 n.º 2 e 65 n.º 3 a) da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), revista pela [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.03.
 
-26 de outubro de 2018. - O Presidente do Conselho dos Julgados de Paz, J. O. Cardona Ferreira, Juiz Conselheiro.
+26 de outubro de 2018. - O Presidente do Conselho dos Julgados de Paz, [nome], Juiz Conselheiro.
 
 311770015

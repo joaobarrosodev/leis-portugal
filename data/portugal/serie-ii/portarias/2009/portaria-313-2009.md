@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,31 +91,31 @@ validation:
 
 Por portaria de 30 de Setembro de 2008 do general Chefe do Estado-Maior do Exército, ingressaram no quadro permanente da arma de cavalaria e foram promovidos ao posto de alferes, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Aspirante 09367901, José António da Rocha Isidoro - 14,10.
+Aspirante [número], [nome] - 14,10.
 
-Aspirante 10492198, Bruno Esteves de Carvalho Pinho da Cruz - 13,64.
+Aspirante [número], [nome] - 13,64.
 
-Aspirante 18624203, Fátima Elisabete Vieira da Costa - 13,63.
+Aspirante [número], [nome] - 13,63.
 
-Aspirante 18229099, Alexandre Manuel Moura Parreiras - 13,34.
+Aspirante [número], [nome] - 13,34.
 
-Aspirante 12402602, Veríssimo Manuel Neves Rodrigues - 13,07.
+Aspirante [número], [nome] - 13,07.
 
-Aspirante 16011902, Ivo Miguel Montemor Caseiro - 13,05.
+Aspirante [número], [nome] - 13,05.
 
-Aspirante 03872101, Tiago Manuel Zarazaga Baleia - 12,98.
+Aspirante [número], [nome] - 12,98.
 
-Aspirante 11947301, Hélio Pedro Cordeiro Caetano - 12,97.
+Aspirante [número], [nome] - 12,97.
 
-Aspirante 05524901, João Pedro Gomes Macieira Lemos - 12,74.
+Aspirante [número], [nome] - 12,74.
 
-Aspirante 03555100, Bruno Manuel da Silva Pereira - 12,73.
+Aspirante [número], [nome] - 12,73.
 
-Aspirante 08113200, Pedro Miguel Pereira Martins Seabra Gonçalves - 12,68.
+Aspirante [número], [nome] - 12,68.
 
-Aspirante 05965602, David Miguel Tavares da Costa Garcia - 12,58.
+Aspirante [número], [nome] - 12,58.
 
-Aspirante 15343800, Hélder Fernando Gomes Ferreira - 12,49.
+Aspirante [número], [nome] - 12,49.
 
 Estes oficiais contam a antiguidade no novo posto desde 01 de Outubro de 2008, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 1846/2002. - Por deliberação de 13 de Março de 2002 do con
 
 Centro de Saúde de Barão do Corvo:
 
-Ana Brígida Borges Silva - início em 26 de Março de 2002.
+[nome] - início em 26 de Março de 2002.
 
 Centro de Saúde de Penafiel:
 
-Lígia Celeste Gonçalves Rocha - início em 1 de Março de 2002.
+[nome] - início em 1 de Março de 2002.
 
 23 de Agosto de 2002. - Pelo Coordenador, a Chefe da Divisão da Gestão de Recursos Humanos, Maria Leonor Eirado.

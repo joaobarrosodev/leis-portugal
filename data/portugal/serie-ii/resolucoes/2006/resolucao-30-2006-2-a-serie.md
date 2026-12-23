@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,19 +108,19 @@ O Senado Universitário da Universidade do Minho, em sessão plenária de 30 de 
 
 Criação do curso
 
-É criado na Universidade do Minho o curso de especialização em Poéticas Interartísticas, ministrando, em consequência, o respectivo curso.
+É criado na Universidade do Minho o curso de especialização em [nome], ministrando, em consequência, o respectivo curso.
 
 2.º
 
 Objectivos do curso
 
-O curso de especialização em Poéticas Interartísticas visa fundamentalmente o estudo aprofundado da relação da literatura portuguesa com as outras artes (cinema, música, artes plásticas, etc.), bem como a actualização ao nível da reflexão teórica e metodológica nessas áreas.
+O curso de especialização em [nome] visa fundamentalmente o estudo aprofundado da relação da literatura portuguesa com as outras artes (cinema, música, artes plásticas, etc.), bem como a actualização ao nível da reflexão teórica e metodológica nessas áreas.
 
 3.º
 
 Organização e estrutura curricular
 
-1 - O curso de especialização em Poéticas Interartísticas, adiante designado por curso, organiza-se pelo sistema de unidades de crédito europeus (ECTS).
+1 - O curso de especialização em [nome], adiante designado por curso, organiza-se pelo sistema de unidades de crédito europeus (ECTS).
 
 2 - A estrutura curricular do curso consta do anexo I à presente resolução.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ Deliberação n.º 1522/2000 - AP. - Por deliberação do conselho de administra
 
 Autorizada a prorrogação por mais um ano o regime de horário acrescido, com efeitos a 1 de Setembro de 2000, aos seguintes enfermeiros:
 
-Maria Isabel de Sousa Passos.
+[nome].
 
-Maria José Oliveira Correia.
+[nome].
 
-Maria Rosário Reis Oliveira Silva.
+[nome].
 
-Paula Cristina Silva Vasques Iglésias.
+[nome].
 
-Maria da Conceição Batista Borges.
+[nome].
 
-Maria Fátima Costa Sena Afonso.
+[nome].
 
-Ana Maria Matias da Silva.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

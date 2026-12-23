@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1450,7 +1452,7 @@ I - Generalidades - no caso de a Polícia Municipal ter sido requisitada e os se
 
 ###### Artigo 59.º
 
-Utilização do Campo Municipal de Taveiro (Estádio Sérgio Conceição):
+Utilização do Campo Municipal de Taveiro (Estádio [nome]):
 
 1) Para jogos de federados:
 
@@ -1506,7 +1508,7 @@ Outras entidades ... 100
 
 ###### Artigo 61.º
 
-Utilização do complexo de piscinas Rui Abreu (Eiras/Pedrulha):
+Utilização do complexo de piscinas [nome] (Eiras/Pedrulha):
 
 1) Cartão de utente:
 
@@ -1848,7 +1850,7 @@ b) Cinco pares ... 0,40
 
 ###### Artigo 63.º
 
-Utilização das piscinas do complexo de piscinas Luís Lopes da Conceição:
+Utilização das piscinas do complexo de piscinas [nome]:
 
 1) Cartão de utente:
 
@@ -2016,7 +2018,7 @@ b) Eventos com fins beneméritos - 50%.
 
 Ingresso nos espaços museológicos:
 
-1) Museu da Cidade de Coimbra - Colecção Telo de Morais:
+1) Museu da Cidade de Coimbra - [nome]:
 
 a) Preço normal ... 1,60
 
@@ -2032,7 +2034,7 @@ b) Estudantes ... 1
 
 c) Cidadãos com mais de 60 anos ... 1
 
-3) Colecção Lousã Henriques - Galeria do Turismo:
+3) [nome] - Galeria do Turismo:
 
 a) Preço normal ... 1
 
@@ -2104,19 +2106,19 @@ Observações
 
 I - Instalações desportivas:
 
-1 - As utilizações do campo de futebol do Estádio Sérgio Conceição e das pistas de atletismo do Estádio Municipal, por parte de atletas federados nos escalões de formação, estão isentas de pagamento de taxas.
+1 - As utilizações do campo de futebol do Estádio [nome] e das pistas de atletismo do Estádio Municipal, por parte de atletas federados nos escalões de formação, estão isentas de pagamento de taxas.
 
 2 - Estão isentos do pagamento de taxas relativas aos treinos os atletas sub-18 de clubes do concelho, bem como os atletas com estatuto ou percurso de alta competição, ao abrigo do artigo 31.º do [Decreto-Lei n.º 125/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-1996-405679), de 10 de Agosto.
 
 3 - Não serão sujeitas ao pagamento de taxas a cedência de salas e a utilização de equipamentos municipais por associações e entidades de utilidade pública desportiva para a realização de actividades estatutárias e desde que organizadas em parceria com a Câmara Municipal.
 
-4 - A utilização das instalações do complexo de piscinas Rui Abreu por escolas do 1.º ciclo do ensino básico é gratuita ao abrigo do Programa Curricular de Expressão Físico-Motora, desenvolvido pelo município e ou pelos agrupamentos de escolas.
+4 - A utilização das instalações do complexo de piscinas [nome] por escolas do 1.º ciclo do ensino básico é gratuita ao abrigo do Programa Curricular de Expressão Físico-Motora, desenvolvido pelo município e ou pelos agrupamentos de escolas.
 
-5 - Os termos da utilização das instalações do complexo de piscinas Rui Abreu por escolas dos 2.º e 3.º ciclos do ensino básico e secundárias serão os estabelecidos em protocolo com a Direcção Regional de Educação do Centro.
+5 - Os termos da utilização das instalações do complexo de piscinas [nome] por escolas dos 2.º e 3.º ciclos do ensino básico e secundárias serão os estabelecidos em protocolo com a Direcção Regional de Educação do Centro.
 
-6 - A utilização das instalações do complexo de piscinas Rui Abreu por instituições de solidariedade social e instituições de ensino especial será regulada através de protocolos a celebrar.
+6 - A utilização das instalações do complexo de piscinas [nome] por instituições de solidariedade social e instituições de ensino especial será regulada através de protocolos a celebrar.
 
-7 - A realização de provas de competição nas instalações do complexo de piscinas Rui Abreu será objecto de acordo com a Associação de Natação de Coimbra.
+7 - A realização de provas de competição nas instalações do complexo de piscinas [nome] será objecto de acordo com a Associação de Natação de Coimbra.
 
 8 - Os períodos de utilização a que se refere o artigo 62.º correspondem a quarenta e cinco minutos no regime de utilização livre e sessenta minutos no regime de cedência.
 

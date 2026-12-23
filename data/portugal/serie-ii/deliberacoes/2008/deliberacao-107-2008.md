@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,35 +91,35 @@ Para conhecimento dos interessados e devidos efeitos se publica a lista de class
 
 Candidatos Aprovados:
 
-1º Maria de Fátima Araújo Pinto - 16,53 valores.
+1º [nome] - 16,53 valores.
 
-2º Maria Isabel de Oliveira Martins - 16,26 valores.
+2º [nome] - 16,26 valores.
 
-3º Julieta Celeste Fernandes Cunha Martins da Silva Borges - 16,12 valores.
+3º [nome] - 16,12 valores.
 
-4º Maria Isabel Martins Cordeiro - 15,86 valores.
+4º [nome] - 15,86 valores.
 
-5º Alice Manuela Marques da Silva - 14,78 valores.
+5º [nome] - 14,78 valores.
 
-6º Cristiano João Martins Fernandes - 13,95 valores.
+6º [nome] - 13,95 valores.
 
-7º Natália Pinto Gomes - 13,94 valores.
+7º [nome] - 13,94 valores.
 
-8º Marco Celso Monteiro de Queirós - 13,80 valores.
+8º [nome] - 13,80 valores.
 
-9º Sara Josefina Montenegro Pinto de Queirós - 13,27 valores.
+9º [nome] - 13,27 valores.
 
-10º Sandra Oliveira Rodrigues - 13,08 valores.
+10º [nome] - 13,08 valores.
 
-11º Sandra Cristina Almeida da Costa Freitas - 13,02 valores.
+11º [nome] - 13,02 valores.
 
-12º João Manuel Morais Velasco - 12,65 valores.
+12º [nome] - 12,65 valores.
 
-13º Neuza Eliana Alves Ferreira - 12,59 valores.
+13º [nome] - 12,59 valores.
 
-14º Fátima Cristina Dias Nobre - 12,58 valores.
+14º [nome] - 12,58 valores.
 
-15º Maria Augusta Machado da Silva Robalo - 12,48 valores.
+15º [nome] - 12,48 valores.
 
 A contar da data da publicação do presente aviso, é concedido o prazo 10 dias úteis para eventuais recursos, a interpor ao Ministro da Saúde, que deverão ser entregues no Serviço de Recursos Humanos do Centro Hospitalar Vila Nova de Gaia/Espinho, E. P. E., sito na Rua Conceição Fernandes, 4434-502 Vila Nova de Gaia, ou enviada pelo correio em carta registada com aviso de recepção.
 

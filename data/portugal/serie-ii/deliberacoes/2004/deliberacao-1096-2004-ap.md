@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ Ratificadas as renovações dos contratos de trabalho a termo certo, pelo perío
 
 Centro de Saúde dos Carvalhos:
 
-Pedro Manuel Pereira Quintas - início em 4 de Março de 2004.
+[nome] - início em 4 de Março de 2004.
 
 Centro de Saúde de Vila do Conde e Modivas:
 
-Tiago Castro Ribeiro Campos Monteiro - início em 11 de Março de 2004.
+[nome] - início em 11 de Março de 2004.
 
 27 de Maio de 2004. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

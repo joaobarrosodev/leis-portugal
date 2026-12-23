@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,21 +90,21 @@ Nomeadas, precedendo concurso, enfermeiras-chefes do quadro do Hospital de D. Es
 
 Nomes ... Escalão ... Índice
 
-Maria Odete de Carvalho Lemos e Sousa .................. 2 ... 195
+[nome] .................. 2 ... 195
 
-Filomena da Luz Barbosa Gomes Leal ..................... 6 ... 290
+[nome] ..................... 6 ... 290
 
-Maria de Lurdes Pinto Correia .......................... 6 ... 290
+[nome] .......................... 6 ... 290
 
-Maria Vitória Guerra Lamego ............................ 2 ... 195
+[nome] ............................ 2 ... 195
 
-Fernanda Maria Fragoso Canário Peixoto Alves Cardoso ... 2 ... 195
+[nome] ... 2 ... 195
 
-Maria de Fátima Maciel Rodrigues ....................... 6 ... 290
+[nome] ....................... 6 ... 290
 
-Maria José Viana de Almeida ............................ 5 ... 255
+[nome] ............................ 5 ... 255
 
-Maria das Neves Fernandes Marques ...................... 6 ... 290
+[nome] ...................... 6 ... 290
 
 A presente nomeação produz efeitos a 7 de Fevereiro de 2001.
 

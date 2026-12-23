@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,20 +88,20 @@ Deliberação n.º 430/2005 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Baião:
 
-Ana Rita Ferreira Santos - 1 de Setembro de 2004.
+[nome] - 1 de Setembro de 2004.
 
-Carla Sofia Ferreira Santos - 1 de Setembro de 2004.
+[nome] - 1 de Setembro de 2004.
 
-Liliana Marisa Pinto Sampaio Alves - 1 de Setembro de 2004.
+[nome] - 1 de Setembro de 2004.
 
 Centro de Saúde de Barão do Corvo:
 
-Ana Luísa Ferreira Matos - 23 de Agosto de 2004.
+[nome] - 23 de Agosto de 2004.
 
-Patrícia Daniela Santos Pedrosa - 23 de Agosto de 2004.
+[nome] - 23 de Agosto de 2004.
 
 Centro de Saúde de Santo Tirso:
 
-Sandra Filipa Pinto Costa - 30 de Agosto de 2004.
+[nome] - 30 de Agosto de 2004.
 
 18 de Janeiro de 2005. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

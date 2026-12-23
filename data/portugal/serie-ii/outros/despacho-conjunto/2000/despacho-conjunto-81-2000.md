@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Despacho conjunto n.º 81/2000. - O [Decreto-Lei n.º 357/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-1993-668323), de 14 de Outubro, veio garantir ao pessoal do quadro dos serviços públicos do território de Macau a possibilidade de integração nos serviços da República Portuguesa.
 
-Considerando que foi reconhecido o direito de integração à funcionária Maria Edite dos Santos Francisco Ó, que, por impossibilidade de integração directa, foi afecta à Direcção-Geral da Administração Pública, nos termos da alínea b) do artigo 2.º, conjugado com o n.º 1 do artigo 3.º do [Decreto-Lei n.º 13/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-1997-533395), de 17 de Janeiro, pelo despacho conjunto n.º 562/99, de 7 de Julho, publicado no Diário da República, 2.ª série, n.º 161, de 13 de Julho de 1999;
+Considerando que foi reconhecido o direito de integração à funcionária [nome] Ó, que, por impossibilidade de integração directa, foi afecta à Direcção-Geral da Administração Pública, nos termos da alínea b) do artigo 2.º, conjugado com o n.º 1 do artigo 3.º do [Decreto-Lei n.º 13/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-1997-533395), de 17 de Janeiro, pelo despacho conjunto n.º 562/99, de 7 de Julho, publicado no Diário da República, 2.ª série, n.º 161, de 13 de Julho de 1999;
 
 Considerando que, entretanto, foi publicado o [Decreto-Lei n.º 89-E/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-e-1998-314458), de 13 de Abril, que, para efeitos de integração nos serviços da República de pessoal oriundo de Macau, considera automaticamente alterados os quadros, sendo acrescidos do número de lugares necessários, a extinguir quando vagarem:
 

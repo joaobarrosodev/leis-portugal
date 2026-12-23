@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -573,6 +575,6 @@ O presente Regulamento entra em vigor 15 dias após a sua publicação no Diári
 
 (1) Valor equiparado ao constante do artigo 46.º, n.º 1 do EBF considerado para isenção automática nos casos de prédios urbanos construídos, ampliados, melhorados ou adquiridos a título oneroso, destinados a habitação.
 
-(2) Este montante corresponde ao limite máximo a considerar, tendo em consideração que o ganho médio mensal de um trabalhador por conta de outrem em 2018 foi de 1.170,30 euros, ao qual corresponde o valor anual de 32.768,40 euros (1.170,30 euros x 2 pessoas x 14 meses), que serviu de referência para o limiar aqui fixado. Fonte: PORDATA - Fundação Francisco Manuel dos Santos/https:www.pordata.pt.
+(2) Este montante corresponde ao limite máximo a considerar, tendo em consideração que o ganho médio mensal de um trabalhador por conta de outrem em 2018 foi de 1.170,30 euros, ao qual corresponde o valor anual de 32.768,40 euros (1.170,30 euros x 2 pessoas x 14 meses), que serviu de referência para o limiar aqui fixado. Fonte: PORDATA - Fundação [nome]/https:www.pordata.pt.
 
 313705235

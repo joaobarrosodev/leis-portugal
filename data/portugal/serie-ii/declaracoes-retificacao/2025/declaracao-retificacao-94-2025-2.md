@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Onde se lê:
 | Nome | Serviço |
 | --- | --- |
 | [...] | [...] |
-| Maria Lúcia dos Santos | Museu Monográfico de Conímbriga |
+| [nome] | Museu Monográfico de Conímbriga |
 | [...] | [...] |
 
 deve ler-se:
@@ -106,7 +108,7 @@ deve ler-se:
 | Nome | Serviço |
 | --- | --- |
 | [...] | [...] |
-| Maria Lúcia dos Santos | Museu Nacional Machado de Castro |
+| [nome] | Museu Nacional Machado de Castro |
 | [...] | [...] |
 
 21 de janeiro de 2025. - O Diretor da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, S. A., Bruno Pereira.

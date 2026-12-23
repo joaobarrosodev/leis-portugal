@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,21 +90,21 @@ Por ter saído com inexactidão o anúncio publicado no Diário da República, 2
 
 Onde se lê:
 
-(...Presidente - Anabela Ferreira Augusto de Mira Coelho Gomes Segurado, Dietista Especialista do Mapa de Pessoal do Hospital da Força Aérea;
+(...Presidente - [nome], Dietista Especialista do Mapa de Pessoal do Hospital da Força Aérea;
 
-1.º Vogal Efectivo - Isabel Maria Monteiro Faria Nunes, Dietista Especialista do Mapa de Pessoal do Centro Hospitalar de Torres Vedras...)
+1.º Vogal Efectivo - [nome], Dietista Especialista do Mapa de Pessoal do Centro Hospitalar de Torres Vedras...)
 
-(...1.º Vogal Suplente - Margarida Maria Torre Teigão dos Santos - Dietista Especialista do Mapa de Pessoal do Hospital do Espírito Santo - EPE, Évora...);
+(...1.º Vogal Suplente - [nome] - Dietista Especialista do Mapa de Pessoal do Hospital do Espírito Santo - EPE, Évora...);
 
 (...os métodos de selecção a utilizar será o de discussão curricular:...).
 
 Deve ler-se:
 
-(...Presidente - Anabela Ferreira Augusto de Mira Coelho Gomes Segurado, Dietista Especialista de 1.ª classe, do Mapa de Pessoal do Hospital da Força Aérea;
+(...Presidente - [nome], Dietista Especialista de 1.ª classe, do Mapa de Pessoal do Hospital da Força Aérea;
 
-1.º Vogal Efectivo - Isabel Maria Monteiro Faria Nunes, Dietista Especialista de 1.ª classe, do Mapa de Pessoal do Centro Hospitalar de Torres Vedras...);
+1.º Vogal Efectivo - [nome], Dietista Especialista de 1.ª classe, do Mapa de Pessoal do Centro Hospitalar de Torres Vedras...);
 
-(...1.º Vogal Suplente - Margarida Maria Torre Teigão dos Santos - Dietista Especialista de 1.ª classe do Mapa de Pessoal do Hospital do Espírito Santo - EPE, Évora...).
+(...1.º Vogal Suplente - [nome] - Dietista Especialista de 1.ª classe do Mapa de Pessoal do Hospital do Espírito Santo - EPE, Évora...).
 
 (...os métodos de selecção a utilizar serão o de discussão curricular:...).
 

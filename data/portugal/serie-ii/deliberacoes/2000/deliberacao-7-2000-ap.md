@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 7/2000 - AP. - Por deliberação do conselho de administração de 11 de Novembro de 1999:
 
-Alberto Francisco Araújo Silva - nomeado enfermeiro especialista, área de enfermagem médico-cirurgica, escalão 1, por urgente conveniência de serviço, com efeitos a 11 de Novembro de 1999.
+[nome] - nomeado enfermeiro especialista, área de enfermagem médico-cirurgica, escalão 1, por urgente conveniência de serviço, com efeitos a 11 de Novembro de 1999.
 
-Olinda Margarida Rodrigues de Sousa Faria - nomeada enfermeira especialista, área de enfermagem de reabilitação, escalão 7, por urgente conveniência de serviço, com efeitos a 11 de Novembro de 1999. (Não carecem de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada enfermeira especialista, área de enfermagem de reabilitação, escalão 7, por urgente conveniência de serviço, com efeitos a 11 de Novembro de 1999. (Não carecem de fiscalização prévia do Tribunal de Contas.)
 
 18 de Novembro de 1999. - O Presidente do Conselho de Administração, António Joaquim Sousa e Silva.

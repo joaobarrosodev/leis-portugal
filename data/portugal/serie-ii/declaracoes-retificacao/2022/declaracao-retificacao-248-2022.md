@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 248/2022
 
-Renovação da comissão de serviço da trabalhadora Maria de Fátima Vieira Ventura no cargo de diretora da Unidade de Avaliação Científica (UAC/DAM)
+Renovação da comissão de serviço da trabalhadora [nome] no cargo de diretora da Unidade de Avaliação Científica (UAC/DAM)
 
 Por ter sido publicado com inexatidão o [Aviso n.º 5204/2022](https://diariodarepublica.pt/dr/detalhe/aviso/5204-2022-180329611) no Diário da República, 2.ª série, n.º 50, de 11 de março de 2022, retifica-se o referido aviso. Assim, onde se lê «1 de março de 2022» deve ler-se «1 de abril de 2022».
 

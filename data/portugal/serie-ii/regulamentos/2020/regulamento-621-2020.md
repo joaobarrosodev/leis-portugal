@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,7 +180,7 @@ Mais torna público que, em cumprimento do disposto no artigo 101.º do Código 
 
 Para constar e surtir efeitos, se publica o presente edital, que vai ser afixado nos locais de estilo e disponibilizado na página eletrónica do Município (www.cm-amarante.pt).
 
-E eu, Rui Manuel Moutinho Ferreira, Diretor do Departamento de Administração Geral, o subscrevo.
+E eu, [nome], Diretor do Departamento de Administração Geral, o subscrevo.
 
 30 de junho de 2020. - O Presidente da Câmara, Dr. José Luís Gaspar Jorge.
 
@@ -428,7 +430,7 @@ d) Cálculo do montante a pagar, resultante da conjugação dos elementos referi
 
 6 - O sujeito passivo pode, nas situações previstas no número anterior, solicitar que os serviços competentes prestem informações sobre o montante previsível das taxas a suportar.
 
-7 - O pagamento das taxas municipais resultantes da autoliquidação deverá ser realizado à ordem da Câmara Municipal de Amarante para o Número de Identificação Bancária PT50 0035 0087 00001247130 79 da Caixa Geral de Depósitos, S. A., devendo ser indicada a referência ao procedimento a que respeita e o nome ou denominação social do respetivo titular, ou junto da Tesouraria Municipal durante o horário de expediente.
+7 - O pagamento das taxas municipais resultantes da autoliquidação deverá ser realizado à ordem da Câmara Municipal de Amarante para o Número de Identificação Bancária [número] 79 da Caixa Geral de Depósitos, S. A., devendo ser indicada a referência ao procedimento a que respeita e o nome ou denominação social do respetivo titular, ou junto da Tesouraria Municipal durante o horário de expediente.
 
 8 - A autoliquidação das taxas relativas a operações urbanísticas sujeitas a comunicação prévia deverá ocorrer no prazo de 60 dias a contar da data da comunicação.
 

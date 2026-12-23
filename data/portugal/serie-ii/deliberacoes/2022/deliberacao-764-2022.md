@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:185656713:por
 title: Deliberação n.º 764/2022
 short_title: null
-summary: Recondução do diretor do Agrupamento de Escolas da Lousã
+summary: Recondução do diretor do Agrupamento de Escolas [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 764/2022
 
-Cristina Maria Fernandes Silva, Presidente do Conselho Geral do Agrupamento de Escolas da Lousã, faz saber que, nos termos do n.º 2 do artigo 25.º [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, com as alterações introduzidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, Pedro Filipe da Silva Folhas Balhau, professor do quadro de zona pedagógica 06, do grupo 250, na sequência da deliberação tomada por maioria absoluta em reunião do Conselho Geral, no dia 1 de fevereiro de 2022, foi reconduzido no cargo de Diretor do Agrupamento de Escolas da Lousã, para o quadriénio 2022-2026, com efeitos a partir de 24 de junho de 2022.
+Cristina Maria Fernandes Silva, Presidente do Conselho Geral do Agrupamento de Escolas [nome], faz saber que, nos termos do n.º 2 do artigo 25.º [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, com as alterações introduzidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, [nome], professor do quadro de zona pedagógica 06, do grupo 250, na sequência da deliberação tomada por maioria absoluta em reunião do Conselho Geral, no dia 1 de fevereiro de 2022, foi reconduzido no cargo de Diretor do Agrupamento de Escolas [nome], para o quadriénio 2022-2026, com efeitos a partir de 24 de junho de 2022.
 
 21 de junho de 2022. - A Presidente do Conselho Geral, Cristina Maria Fernandes Silva.
 

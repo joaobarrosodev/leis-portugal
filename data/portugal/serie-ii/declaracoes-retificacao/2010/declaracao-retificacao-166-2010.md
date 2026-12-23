@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,21 +88,21 @@ Declaração de rectificação n.º 166/2010
 
 Torna-se público que no aviso publicado no Diário da República, 2.ª série, n.º 34, de 18 de Fevereiro de 2009, onde se lê «aviso publicado no Diário da República 2.ª série, n.º 250» deve ler-se «aviso publicado no Diário da República, 2.ª série, n.º 250, de 29 de Dezembro de 2008, foram autorizadas as seguintes celebrações de contratos de trabalho em funções públicas por tempo indeterminado, para vários lugares do quadro de pessoal desta autarquia, para o grupo de pessoal técnico superior, categoria de técnico superior de 1.ª classe, das seguintes carreiras:
 
-Para um lugar de técnico superior de 1.ª classe, da carreira de geografia e planeamento urbano - Ana Cristina Rodrigues Andrade;
+Para um lugar de técnico superior de 1.ª classe, da carreira de geografia e planeamento urbano - [nome];
 
-Para um lugar de técnico superior de 1.ª classe, da carreira de planeamento regional e urbano - Tina Maria Freitas Pestana;
+Para um lugar de técnico superior de 1.ª classe, da carreira de planeamento regional e urbano - [nome];
 
-Para um lugar de técnico superior de 1.ª classe, da carreira de química industrial - Sandra Isabel Pereira dos Santos Vasconcelos;
+Para um lugar de técnico superior de 1.ª classe, da carreira de química industrial - [nome];
 
-Para dois lugares de técnico superior de 1.ª classe, da carreira de gestão - Adélia Nélita Spínola Ornelas e Adriana Martins Bettencourt;
+Para dois lugares de técnico superior de 1.ª classe, da carreira de gestão - [nome];
 
-Para um lugar de técnico superior de 1.ª classe, da carreira de história da arte - Filipa Catarina Gouveia Gomes;
+Para um lugar de técnico superior de 1.ª classe, da carreira de história da arte - [nome];
 
-Para um lugar de técnico superior de 1.ª classe, da carreira de desporto/gestão - Liliana do Rosário Freitas;
+Para um lugar de técnico superior de 1.ª classe, da carreira de desporto/gestão - [nome];
 
-Para um lugar de técnico superior de 1.ª classe, da carreira de sociologia - Rui Eleutério Xavier Freitas Gomes Estevinho;
+Para um lugar de técnico superior de 1.ª classe, da carreira de sociologia - [nome];
 
-Para um lugar de técnico superior de 1.ª classe, da carreira de engenharia civil - Isabel Alexandra Santos Charneca,
+Para um lugar de técnico superior de 1.ª classe, da carreira de engenharia civil - [nome],
 
 os quais se integram entre a 3.ª e a 4.ª posição remuneratória e entre o nível 19 e 23 da tabela remuneratória única da Administração Pública, a que corresponde a remuneração mensal de (euro) 1 579,11, respectivamente, com efeitos a partir de 1 de Fevereiro de 2009».
 

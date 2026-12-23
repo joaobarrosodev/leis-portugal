@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ Deliberação n.º 728/2005 - AP. - Por deliberação de 25 de Novembro de 2004 
 
 Com efeitos a 1 de Fevereiro de 2005:
 
-Edite Augusta Molha Amador, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Cristina Ribeiro Caixas, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Guilhermina Rosa S. Pinheiro Lança, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Teresa M. Carvalho C. Alvarenga, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Delfina Magalhães Pereira Ventura, enfermeira graduada.
+[nome], enfermeira graduada.
 
 Com efeitos a 7 de Fevereiro de 2005:
 
-Francine Simone A. Delaunay Gomes, enfermeira graduada.
+[nome], enfermeira graduada.
 
 (Não carece de fiscalização prévia.)
 

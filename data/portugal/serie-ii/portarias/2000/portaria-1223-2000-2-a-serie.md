@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 1223/2000 (2.ª série)
 
-Portaria n.º 1223/2000 (2.ª série). - Considerando que Luís Armando Marques Mendes Barata possui a categoria de primeiro-verificador superior da carreira técnica superior aduaneira do quadro da Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo desde 27 de Abril de 1992, tendo exercido as funções de director de serviços no Departamento Central de Planeamento de 7 de Setembro de 1992 a 7 de Setembro de 1995;
+Portaria n.º 1223/2000 (2.ª série). - Considerando que [nome] possui a categoria de primeiro-verificador superior da carreira técnica superior aduaneira do quadro da Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo desde 27 de Abril de 1992, tendo exercido as funções de director de serviços no Departamento Central de Planeamento de 7 de Setembro de 1992 a 7 de Setembro de 1995;
 
 Considerando o disposto no n.º 1 do artigo 3.º do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

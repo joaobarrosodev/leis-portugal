@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -890,7 +892,7 @@ c) A perda de carga.
 
 4 - Sempre que, por indisponibilidade do utilizador, se revele por duas vezes impossível o acesso ao contador por parte da Entidade Gestora, esta avisa o utilizador, com uma antecedência mínima de dez dias, através de carta registada ou meio equivalente, da data e intervalo horário, com amplitude máxima de duas horas, de terceira deslocação a fazer para o efeito, assim como da cominação da suspensão do fornecimento no caso de não ser possível a leitura.
 
-5 - A Entidade Gestora disponibiliza aos utilizadores meios alternativos para a comunicação de leituras, nomeadamente para o endereço eletrónico disponibilizado na página eletrónica da Entidade Gestora (atendimento@cm-aguiardabeira.pt), através dos serviços online da Entidade Gestora (https://servicosonline.cm-aguiardabeira.pt/), através de contacto telefónico (+351 232 689 100) ou presencialmente no Centro de Atendimento Municipal (Av. Liberdade n.º 21, 3570-018 Aguiar da Beira) as quais são consideradas para efeitos de faturação sempre que realizadas nas datas para o efeito indicadas nas faturas anteriores.
+5 - A Entidade Gestora disponibiliza aos utilizadores meios alternativos para a comunicação de leituras, nomeadamente para o endereço eletrónico disponibilizado na página eletrónica da Entidade Gestora (atendimento@cm-aguiardabeira.pt), através dos serviços online da Entidade Gestora (https://servicosonline.cm-aguiardabeira.pt/), através de contacto telefónico (+[número]) ou presencialmente no Centro de Atendimento Municipal (Av. Liberdade n.º 21, 3570-018 Aguiar da Beira) as quais são consideradas para efeitos de faturação sempre que realizadas nas datas para o efeito indicadas nas faturas anteriores.
 
 ###### Artigo 48.º — Avaliação dos consumos
 
@@ -1364,11 +1366,11 @@ O produto das coimas aplicadas reverte integralmente para a Entidade Gestora.
 
 5 - A reclamação não tem efeito suspensivo, exceto na situação prevista no n.º 5 do Artigo 69.º do presente Regulamento.
 
-6 - Os utilizadores que sejam pessoas singulares, pode submeter eventuais conflitos de consumo que os oponham ao Município de Aguiar da Beira à apreciação do tribunal arbitral do Centro Nacional de Informação e Arbitragem (CNIACC) (Rua D. Afonso Henriques, 1, 4700-030 Braga, telefone: 253 619 107, endereço eletrónico: geral@cniacc.pt).
+6 - Os utilizadores que sejam pessoas singulares, pode submeter eventuais conflitos de consumo que os oponham ao Município de Aguiar da Beira à apreciação do tribunal arbitral do Centro Nacional de Informação e Arbitragem (CNIACC) (Rua D. Afonso Henriques, 1, 4700-030 Braga, telefone: [número], endereço eletrónico: geral@cniacc.pt).
 
 7 - Em caso de litígio resultante dos serviços de águas, optem por recorrer a mecanismos de resolução extrajudicial de conflitos, suspendem-se, no seu decurso, os prazos previstos nos n.os 1 e 4 do artigo 10.º da Lei dos Serviços Públicos Essenciais, aprovada pela [Lei n.º 23/96](https://diariodarepublica.pt/dr/detalhe/lei/23-1996-408366), de 26 de julho, na redação em vigor.
 
-8 - Sem prejuízo do disposto no artigo anterior, os conflitos de consumo entre as entidades gestoras e os utilizadores finais emergentes do relacionamento comercial previsto no presente Regulamento podem ser submetidos aos Julgados de Paz, nos termos da legislação aplicável. (Julgado de Paz do Agrupamento de Aguiar da Beira, Penalva do Castelo, Sátão, Trancoso e Vila Nova de Paiva - Largo do Monumento, 3570-037 Aguiar da Beira, telefone: (232 689 109).
+8 - Sem prejuízo do disposto no artigo anterior, os conflitos de consumo entre as entidades gestoras e os utilizadores finais emergentes do relacionamento comercial previsto no presente Regulamento podem ser submetidos aos Julgados de Paz, nos termos da legislação aplicável. (Julgado de Paz do Agrupamento de Aguiar da Beira, Penalva do Castelo, Sátão, Trancoso e Vila Nova de Paiva - Largo [morada]-037 Aguiar da Beira, telefone: ([número]).
 
 ###### Artigo 78.º — Inspeção aos sistemas prediais no âmbito de reclamações de utilizadores
 

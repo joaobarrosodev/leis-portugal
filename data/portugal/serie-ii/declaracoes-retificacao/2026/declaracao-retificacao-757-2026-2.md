@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com incorreção, retifica-se o [Aviso n.º 18179/2026/2]
 
 Assim, onde se lê:
 
-«foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, com produção de efeitos a 11 de julho de 2026, com José Pedro Ribeiro Fernandes.»
+«foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, com produção de efeitos a 11 de julho de 2026, com [nome].»
 
 deve ler-se:
 
-«foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, com produção de efeitos a 1 de julho de 2026, com José Pedro Ribeiro Fernandes.»
+«foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, com produção de efeitos a 1 de julho de 2026, com [nome].»
 
 Por delegação de competências do Sr. Presidente da Câmara, conferida pelo Despacho n.º 013/P, de 7 de novembro de 2025.
 

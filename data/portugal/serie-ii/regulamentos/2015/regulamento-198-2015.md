@@ -38,7 +38,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,15 +109,15 @@ validation:
 
 # Regulamento n.º 198/2015
 
-Regulamento das provas especialmente adequadas a avaliar a capacidade dos maiores de 23 anos para a frequência do Curso de Licenciatura em Educação Básica da Escola Superior de Educação João de Deus.
+Regulamento das provas especialmente adequadas a avaliar a capacidade dos maiores de 23 anos para a frequência do Curso de Licenciatura em Educação Básica da Escola Superior de Educação [nome].
 
-Nos termos do artigo 14.º do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773) de 21 de março, o Conselho Técnico-Científico da Escola Superior de Educação João de Deus, reunido no dia 11 de março de 2015, aprova o regulamento das provas especialmente adequadas a avaliar a capacidade para a frequência do Curso de Licenciatura em Educação Básica dos maiores de 23 anos, previstas no n.º 5 do artigo 12.º da [Lei n.º 46/86](https://diariodarepublica.pt/dr/detalhe/lei/46-1986-222418), de 14 de outubro (Lei de Bases do Sistema Educativo), alterada pelas Leis n.º 115/97, de 19 de setembro, e n.º 49/2005, de 30 de agosto e [Decreto-Lei n.º 113/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010) de 16 de julho.
+Nos termos do artigo 14.º do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773) de 21 de março, o Conselho Técnico-Científico da Escola Superior de Educação [nome], reunido no dia 11 de março de 2015, aprova o regulamento das provas especialmente adequadas a avaliar a capacidade para a frequência do Curso de Licenciatura em Educação Básica dos maiores de 23 anos, previstas no n.º 5 do artigo 12.º da [Lei n.º 46/86](https://diariodarepublica.pt/dr/detalhe/lei/46-1986-222418), de 14 de outubro (Lei de Bases do Sistema Educativo), alterada pelas Leis n.º 115/97, de 19 de setembro, e n.º 49/2005, de 30 de agosto e [Decreto-Lei n.º 113/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010) de 16 de julho.
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Âmbito de Aplicação
 
-O presente Regulamento aplica-se a todos os candidatos à frequência do ensino superior na Escola Superior de Educação João de Deus, maiores de 23 anos que completem essa idade até ao dia 31 de dezembro do ano que antecede a realização das provas nos termos do estabelecido na Lei de Bases do Sistema Educativo.
+O presente Regulamento aplica-se a todos os candidatos à frequência do ensino superior na Escola Superior de Educação [nome], maiores de 23 anos que completem essa idade até ao dia 31 de dezembro do ano que antecede a realização das provas nos termos do estabelecido na Lei de Bases do Sistema Educativo.
 
 ###### Artigo 2.º — Objetivos
 
@@ -123,13 +125,13 @@ O presente Regulamento tem como objetivo estabelecer o objeto e estrutura das pr
 
 ###### Artigo 3.º — Âmbito
 
-O presente Regulamento só se aplica às provas realizadas pelos candidatos a frequentar o curso de Licenciatura em Educação Básica, ministrado pela Escola Superior de Educação João de Deus.
+O presente Regulamento só se aplica às provas realizadas pelos candidatos a frequentar o curso de Licenciatura em Educação Básica, ministrado pela Escola Superior de Educação [nome].
 
 ### CAPÍTULO II — Objeto, organização, realização e estrutura das provas
 
 ###### Artigo 4.º — Objeto das provas
 
-As provas visam avaliar a capacidade para a frequência dos cursos de Licenciatura em Educação Básica, ministrado na Escola Superior de Educação João de Deus.
+As provas visam avaliar a capacidade para a frequência dos cursos de Licenciatura em Educação Básica, ministrado na Escola Superior de Educação [nome].
 
 ###### Artigo 5.º — Forma
 
@@ -167,7 +169,7 @@ Prova - A avaliação dos conhecimentos e competências consideradas indispensá
 
 ###### Artigo 9.º — Júri
 
-A organização e realização da prova é da competência de júri nomeado pelo Conselho Técnico-Científico da Escola Superior de Educação João de Deus, composto por três elementos - um Presidente e dois vogais que integrem o respetivo Conselho ou outros docentes da Escola na área da especialidade da respetiva prova.
+A organização e realização da prova é da competência de júri nomeado pelo Conselho Técnico-Científico da Escola Superior de Educação [nome], composto por três elementos - um Presidente e dois vogais que integrem o respetivo Conselho ou outros docentes da Escola na área da especialidade da respetiva prova.
 
 ###### Artigo 10.º — Realização da prova
 
@@ -179,7 +181,7 @@ Aos candidatos aprovados é atribuída pelo júri uma classificação final expr
 
 ###### Artigo 12.º — Efeitos e validade
 
-1 - A aprovação na prova para o acesso ao ensino superior produz efeitos para a candidatura ao ingresso, no curso de Licenciatura em Educação Básica, ministrado na Escola Superior de Educação João de Deus.
+1 - A aprovação na prova para o acesso ao ensino superior produz efeitos para a candidatura ao ingresso, no curso de Licenciatura em Educação Básica, ministrado na Escola Superior de Educação [nome].
 
 2 - À prova efetuada não lhe será concedida qualquer equivalência a habilitações escolares.
 
@@ -197,7 +199,7 @@ Podem inscrever-se para a realização da prova os candidatos que completem 23 a
 
 ###### Artigo 15.º — Inscrição
 
-A inscrição para a realização da prova é apresentada na Escola Superior de Educação João de Deus mediante o pagamento de uma taxa e será efetuada até finais de maio, na 1.ª fase e finais de setembro, na 2.ª fase.
+A inscrição para a realização da prova é apresentada na Escola Superior de Educação [nome] mediante o pagamento de uma taxa e será efetuada até finais de maio, na 1.ª fase e finais de setembro, na 2.ª fase.
 
 ###### Artigo 16.º — Documentos
 
@@ -211,7 +213,7 @@ A divulgação das classificações finais será feita 15 dias após a realizaç
 
 ###### Artigo 18.º — Dever de informação
 
-O presente regulamento será publicado na 2.ª série do Diário da República, será divulgado ainda num jornal e constará do site da Escola Superior de Educação João de Deus.
+O presente regulamento será publicado na 2.ª série do Diário da República, será divulgado ainda num jornal e constará do site da Escola Superior de Educação [nome].
 
 ###### Artigo 19.º — Aplicação supletiva
 

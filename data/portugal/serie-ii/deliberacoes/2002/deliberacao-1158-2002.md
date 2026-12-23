@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Deliberação n.º 1158/2002. - Por deliberação de 20 de Junho de 2002 do conselho directivo:
 
-Elvino José Pacheco, José Francisco Igreja Oliveira, Maria Alice Costa Correia Mira Pinto, Noémia Maria Raposo Pereira, Ana Maria Marques Rocha Aleixo, Maria Manuela Silva Patrício Matias e Elisabete Silva Morais Sarmento, do quadro de pessoal deste Instituto, Delegação de Setúbal - nomeados assistentes administrativos especialistas do mesmo quadro, remunerados pelo escalão 5, índice 260, ficando com a presente nomeação posicionados no escalão 2, índice 270, considerando-se exonerados dos lugares anteriores a partir da aceitação do novo lugar.
+[nome], [nome], [nome], [nome], [nome], [nome], do quadro de pessoal deste Instituto, Delegação de Setúbal - nomeados assistentes administrativos especialistas do mesmo quadro, remunerados pelo escalão 5, índice 260, ficando com a presente nomeação posicionados no escalão 2, índice 270, considerando-se exonerados dos lugares anteriores a partir da aceitação do novo lugar.
 
-Maria Cristina Fernandes David T. Piçarra, do quadro de pessoal deste Instituto, Delegação de Setúbal - nomeada assistente administrativa especialista do mesmo quadro, remunerada pelo escalão 6, índice 280, ficando com a presente nomeação posicionada no escalão 4, índice 305, considerando-se exonerada do lugar anterior a partir da aceitação do novo lugar.
+[nome], do quadro de pessoal deste Instituto, Delegação de Setúbal - nomeada assistente administrativa especialista do mesmo quadro, remunerada pelo escalão 6, índice 280, ficando com a presente nomeação posicionada no escalão 4, índice 305, considerando-se exonerada do lugar anterior a partir da aceitação do novo lugar.
 
-Maria Lurdes Piedade Romão Rosário e Maria Adelaide Nascimento B. Valente, do quadro de pessoal deste Instituto, Delegação de Setúbal - nomeadas assistentes administrativas especialistas do mesmo quadro, remuneradas pelo escalão 4, índice 245, ficando com a presente nomeação posicionadas no escalão 1, índice 260, considerando-se exoneradas dos lugares anteriores a partir da aceitação do novo lugar.
+[nome], do quadro de pessoal deste Instituto, Delegação de Setúbal - nomeadas assistentes administrativas especialistas do mesmo quadro, remuneradas pelo escalão 4, índice 245, ficando com a presente nomeação posicionadas no escalão 1, índice 260, considerando-se exoneradas dos lugares anteriores a partir da aceitação do novo lugar.
 
-Anabela Pereira Carvalho Rodrigues, do quadro de pessoal deste Instituto, Delegação de Setúbal - nomeada assistente administrativa especialista do mesmo quadro, remunerada pelo escalão 3, índice 235, ficando com a presente nomeação posicionada no escalão 1, índice 260, considerando-se exonerada do lugar anterior a partir da aceitação do novo lugar.
+[nome], do quadro de pessoal deste Instituto, Delegação de Setúbal - nomeada assistente administrativa especialista do mesmo quadro, remunerada pelo escalão 3, índice 235, ficando com a presente nomeação posicionada no escalão 1, índice 260, considerando-se exonerada do lugar anterior a partir da aceitação do novo lugar.
 
-Edeme do Carmo Gonçalves Correia, do quadro de pessoal do Ministério da Educação - nomeada assistente administrativa especialista do quadro de pessoal deste Instituto, Delegação de Setúbal, remunerada pelo escalão 6, índice 280, ficando com a presente nomeação posicionada no escalão 4, índice 305, considerando-se exonerada do lugar anterior a partir da aceitação do novo lugar.
+[nome], do quadro de pessoal do Ministério da Educação - nomeada assistente administrativa especialista do quadro de pessoal deste Instituto, Delegação de Setúbal, remunerada pelo escalão 6, índice 280, ficando com a presente nomeação posicionada no escalão 4, índice 305, considerando-se exonerada do lugar anterior a partir da aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

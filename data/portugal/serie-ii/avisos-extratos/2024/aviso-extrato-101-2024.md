@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,41 +132,41 @@ A par das atividades assistenciais e da plena integração nas equipas de urgên
 
 7 - A coordenação do Ciclo de Estudos Especiais de Neonatologia é da responsabilidade de:
 
-Dra. Constança Gouvêa Pinto, Assistente Graduada em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
+Dra. [nome], Assistente Graduada em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
 
-Dra. Madalena Lopo Tuna, Assistente Graduada Sénior de Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos e Diretora do Serviço de Pediatria.
+Dra. [nome], Assistente Graduada Sénior de Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos e Diretora do Serviço de Pediatria.
 
 8 - O corpo docente é constituído pelos seguintes médicos integrados na Unidade de Cuidados Intensivos Neonatais do Hospital São Francisco Xavier do Centro Hospitalar Lisboa Ocidental, EPE:
 
-Dra. Madalena Lopo Tuna, Assistente Graduada Sénior de Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos e Diretora do Serviço de Pediatria.
+Dra. [nome], Assistente Graduada Sénior de Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos e Diretora do Serviço de Pediatria.
 
-Dra. Anabela Salazar, Assistente Graduada em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos e Coordenadora da Unidade de Cuidados Intensivos Neonatais.
+Dra. [nome], Assistente Graduada em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos e Coordenadora da Unidade de Cuidados Intensivos Neonatais.
 
-Dra. Constança Gouvêa Pinto, Assistente Graduada em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
+Dra. [nome], Assistente Graduada em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
 
-Dr. Edmundo Santos, Assistente Graduado em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
+Dr. [nome], Assistente Graduado em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
 
-Dra. Marta Aguiar, Assistente Graduada em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
+Dra. [nome], Assistente Graduada em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
 
-Dra. Mónica Marçal de Carvalho, Assistente Graduada em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
+Dra. [nome], Assistente Graduada em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
 
-Dra. Ana Rita Prior, Assistente Graduada em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
+Dra. [nome], Assistente Graduada em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
 
-Dra. Filipa Soares Vieira, Assistente Graduada em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
+Dra. [nome], Assistente Graduada em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
 
-Dr. Duarte Malveiro, Assistente Graduado em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
+Dr. [nome], Assistente Graduado em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
 
-Dra. Cátia Correia, Assistente em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
+Dra. [nome], Assistente em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
 
-Dra. Ana Teresa Maria, Assistente em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
+Dra. [nome], Assistente em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
 
-Dra. Joana Soares, Assistente em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
+Dra. [nome], Assistente em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
 
 9 - Tem como consultores médicos do Centro Hospitalar Lisboa Ocidental, EPE:
 
-Dr. José Carlos da Costa Ferreira, Assistente Graduado de Neurologia Pediátrica do Serviço de Neurologia.
+Dr. [nome], Assistente Graduado de Neurologia Pediátrica do Serviço de Neurologia.
 
-Dr. Rui Manuel Trindade Paulo dos Anjos, Assistente Graduado Sénior de Cardiologia Pediátrica e Diretor do Serviço de Cardiologia Pediátrica.
+Dr. [nome], Assistente Graduado Sénior de Cardiologia Pediátrica e Diretor do Serviço de Cardiologia Pediátrica.
 
 10 - As atividades do Ciclo decorrerão na Unidade de Neonatologia (Unidade Cuidados Intensivos Neonatais) do Serviço de Pediatria do Hospital de São Francisco Xavier do Centro Hospital Lisboa Ocidental, EPE.
 
@@ -182,17 +184,17 @@ São critérios de prioridade na seleção dos candidatos a avaliação curricul
 
 13 - A constituição do júri de seleção é a seguinte:
 
-Dra. Madalena Lopo Tuna, Assistente Graduada Sénior de Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos e Diretora do Serviço de Pediatria.
+Dra. [nome], Assistente Graduada Sénior de Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos e Diretora do Serviço de Pediatria.
 
-Dra. Anabela Salazar, Assistente Graduada em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos e Coordenadora da Unidade de Cuidados Intensivos Neonatais.
+Dra. [nome], Assistente Graduada em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos e Coordenadora da Unidade de Cuidados Intensivos Neonatais.
 
-Dra. Constança Gouvêa Pinto, Assistente Graduada em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
+Dra. [nome], Assistente Graduada em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
 
 Na ausência dos anteriores são elementos vogais suplentes:
 
-Dr. Edmundo Santos, Assistente Graduado em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
+Dr. [nome], Assistente Graduado em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
 
-Dra. Marta Aguiar, Assistente Graduada em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
+Dra. [nome], Assistente Graduada em Pediatria; subespecialidade em Neonatologia atribuída pela Ordem dos Médicos.
 
 14 - Prazo de apresentação de candidatura:
 

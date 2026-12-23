@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,19 +140,19 @@ Outras experiências consideradas relevantes.
 
 13 - Composição do júri:
 
-Presidente - Maria Manuela Guerreiro Passarinho Amaral, directora da Escola Superior de Enfermagem do Instituto Politécnico de Beja.
+Presidente - [nome], directora da Escola Superior de Enfermagem do Instituto Politécnico de Beja.
 
 Vogais efectivos:
 
-Rogério Manuel Ferrinho Ferreira, professor-coordenador da Escola Superior de Enfermagem do Instituto Politécnico de Beja.
+[nome], professor-coordenador da Escola Superior de Enfermagem do Instituto Politécnico de Beja.
 
-Maria Manuela Narciso Pereira Gonçalves, professora-coordenadora da Escola Superior de Enfermagem do Instituto Politécnico de Beja.
+[nome], professora-coordenadora da Escola Superior de Enfermagem do Instituto Politécnico de Beja.
 
 Vogais suplentes:
 
-João Manuel Figueira Rodeia, professor coordenador da Escola Superior de Enfermagem do Instituto Politécnico de Beja.
+[nome], professor coordenador da Escola Superior de Enfermagem do Instituto Politécnico de Beja.
 
-Ana Maria de Barros Pires, professora-adjunta da Escola Superior de Enfermagem do Instituto Politécnico de Beja.
+[nome], professora-adjunta da Escola Superior de Enfermagem do Instituto Politécnico de Beja.
 
 14 - No caso de impedimento, o presidente do júri será substituído pelo 1.º vogal efectivo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1106/2000 - AP. - Por deliberação do conselho de administração de 11 de Maio de 2000 (não carece de fiscalização prévia do Tribunal de Contas):
 
-Dr. Joaquim Anselmo Alves Correia de Sousa, assistente de oncologia médica - autorizada a concessão do regime de exclusividade (42 horas), com efeitos a partir de 1 de Junho de 2000.
+Dr. [nome], assistente de oncologia médica - autorizada a concessão do regime de exclusividade (42 horas), com efeitos a partir de 1 de Junho de 2000.
 
 2 de Junho de 2000. - O Administrador-Delegado, Carlos Alberto Silva.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,21 +102,21 @@ Quadro de oficiais PILAV:
 
 Tenente:
 
-TENG PILAV Q 091845 J, Paulo Jorge Meleiro Soeiro - BA11.
+TENG PILAV Q [número] J, [nome] - BA11.
 
-ALF PILAV Q 108132 C, Miguel José Kol Rodrigues - BA11.
+ALF PILAV Q [número] C, [nome] - BA11.
 
-TENG PILAV Q 090006 A, Jorge Flávio da Silva Gonçalves - BA11.
+TENG PILAV Q [número] A, [nome] - BA11.
 
-ALF PILAV Q 111335 G, Pedro Miguel Correia Rodrigues - BA1.
+ALF PILAV Q [número] G, [nome] - BA1.
 
-ALF PILAV Q 111404 C, Paula Alexandra Baptista Salvador Bento - BA4.
+ALF PILAV Q [número] C, [nome] - BA4.
 
-ALF PILAV Q 109384 D, Bruno Miguel Lobo Queiroga - BA1.
+ALF PILAV Q [número] D, [nome] - BA1.
 
-ALF PILAV Q 111440 K, Hugo Miguel Pereira Cipriano - BA4.
+ALF PILAV Q [número] K, [nome] - BA4.
 
-ALF PILAV Q, 111408 F, Natalino José Rodrigues Pereira - BA1.
+ALF PILAV Q, [número] F, [nome] - BA1.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 1999.
 

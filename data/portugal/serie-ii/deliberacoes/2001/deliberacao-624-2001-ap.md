@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 624/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu, de 8 de Fevereiro de 2001:
 
-Autorizada a transição do auxiliar Albano da Luz Figueiredo, de acordo com o n.º 3 do artigo 3.º do [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro, para a categoria de auxiliar de acção médica principal do grupo de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Julho de 2000. Nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro, é considerado automaticamente alterado o quadro de pessoal na parte correspondente a esta transição.
+Autorizada a transição do auxiliar [nome], de acordo com o n.º 3 do artigo 3.º do [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro, para a categoria de auxiliar de acção médica principal do grupo de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Julho de 2000. Nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro, é considerado automaticamente alterado o quadro de pessoal na parte correspondente a esta transição.
 
 15 de Fevereiro de 2001. - O Chefe da Repartição de Pessoal, António Martins da Silva.

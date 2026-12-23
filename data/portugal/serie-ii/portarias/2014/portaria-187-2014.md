@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,15 +100,15 @@ Quadro de Oficiais TODCI
 
 Alferes graduados em Tenente, os:
 
-TEN TODCI 134427 H, Sandra Patrícia Rego Monteiro Neves - CA
+TEN TODCI [número] H, [nome] - CA
 
-TEN TODCI 135921 F, João José dos Santos Pais Saramago - CA
+TEN TODCI [número] F, [nome] - CA
 
 2 - Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2012.
 
 3 - Preenchem vagas em aberto no respetivo Quadro.
 
-4 - São colocados na respetiva lista de antiguidade, pela ordem indicada, imediatamente à esquerda do TEN/TODCI 112301-H Carlos Manuel Pereira Capela Bernardino.
+4 - São colocados na respetiva lista de antiguidade, pela ordem indicada, imediatamente à esquerda do TEN/TODCI [número] [nome].
 
 5 - Mantêm a posição remuneratória em que se encontram.
 

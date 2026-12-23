@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3056142:por
 title: Portaria n.º 111/2012
 short_title: null
-summary: Portaria de ingresso no quadro do TEN TABST 133520-A, Hélder Francisco de Almeida e Paiva
+summary: Portaria de ingresso no quadro do TEN TABST [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Quadro de Oficiais TABST
 
 Alferes graduado em Tenente, o:
 
-TEN TABST 133520 A, Hélder Francisco de Almeida e Paiva - CFMTFA.
+TEN TABST [número] A, [nome] - CFMTFA.
 
 Conta a antiguidade e os efeitos administrativos desde 01 de outubro de 2010.
 
 Preenche vaga em aberto no respetivo Quadro.
 
-É colocado na respetiva lista de antiguidade imediatamente à esquerda do ALF/TABST 132767-E Ricardo Jorge de Sousa Correia.
+É colocado na respetiva lista de antiguidade imediatamente à esquerda do ALF/TABST [número] [nome].
 
 Mantém a posição remuneratória em que se encontra.
 

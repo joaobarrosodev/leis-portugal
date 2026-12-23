@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,50 +90,50 @@ Autorizada a prorrogação por mais um ano do regime de horário acrescido aos s
 
 Com efeitos a 7 de Outubro de 2000:
 
-Paula Conceição Leão Coutinho Machado.
+[nome].
 
 Com efeitos a 14 de Outubro de 2000:
 
-Ana Paula Dias Silva.
+[nome].
 
-Ana Paula Ferreira Marques Poças.
+[nome].
 
-Carla Susana Pereira Correia.
+[nome].
 
-Dalva Manuela da Silva Pinto Costa.
+[nome].
 
-Isabel Maria Alves Rodrigues.
+[nome].
 
-Jorge Santos Morais.
+[nome].
 
-José António Jorge Miranda.
+[nome].
 
-Laurinda Gracinda Barbosa Silva.
+[nome].
 
-Maria Alice Afonso Martins.
+[nome].
 
-Maria Anatilde Arruela Ramos.
+[nome].
 
-Maria Manuela Ferreira Sousa.
+[nome].
 
-Maria Manuela Ribeiro Alves.
+[nome].
 
-Marta Tavares Camarinha Nunes.
+[nome].
 
-Olinda Rosa Barbosa Alves Pereira.
+[nome].
 
-Paula Maria Vieira Alves.
+[nome].
 
-Paula Susana Teixeira Rodrigues.
+[nome].
 
-Sandra Anécia Silva Alves.
+[nome].
 
-Sandra Ferreira Lima.
+[nome].
 
-Sandra Maria Breia Lima.
+[nome].
 
 Com efeitos a 1 de Novembro de 2000:
 
-Paula Margarida Vila Boas da Silva Ferreira.
+[nome].
 
 26 de Setembro de 2000. - O Administrador-Delegado, Victor Ramalho.

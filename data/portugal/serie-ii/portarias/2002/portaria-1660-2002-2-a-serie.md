@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1660/2002 (2.ª série)
 
-Portaria n.º 1660/2002 (2.ª série). - Louvo o tenente-coronel de infantaria NIM 02326881, Mário Jorge Freire da Silva, pela forma extremamente dedicada e competente como desempenhou as suas funções no Gabinete de Comunicação e Relações Públicas do Ministério da Defesa Nacional durante cerca de dois anos.
+Portaria n.º 1660/2002 (2.ª série). - Louvo o tenente-coronel de infantaria NIM [número], [nome], pela forma extremamente dedicada e competente como desempenhou as suas funções no Gabinete de Comunicação e Relações Públicas do Ministério da Defesa Nacional durante cerca de dois anos.
 
 Oficial com grande sentido das responsabilidades, revelando em permanência elevados dotes de carácter e sentido de abnegação, possuidor de muito bons conhecimentos profissionais e ainda de um trato e relacionamento muito fáceis, cedo conquistou a estima e a confiança dos seus chefes e a admiração dos seus subordinados.
 
@@ -96,6 +98,6 @@ Pelo atrás referido e considerando que deixa as suas actuais funções para pas
 
 Assim:
 
-Manda o Ministro de Estado e da Defesa Nacional, nos termos dos artigos 25.º e 31.º do artigo 62.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o tenente-coronel de infantaria NIM 02326881, Mário Jorge Freire da Silva.
+Manda o Ministro de Estado e da Defesa Nacional, nos termos dos artigos 25.º e 31.º do artigo 62.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o tenente-coronel de infantaria NIM [número], [nome].
 
 28 de Outubro de 2002. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter saído com inexatidão o [Aviso n.º 24804/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/24804-2024-895836058), publicado no Diário da República, 2.ª série, n.º 216, de 7 de novembro de 2024 - consolidação de mobilidade entre órgãos, retifica-se que onde se lê:
 
-«Nuno Miguel Nazário Ribeiro, Assistente Operacional do Município da Barquinha, para a carreira/categoria de Técnico Superior, com efeitos a 24/10/2024;»
+«[nome], Assistente Operacional do Município da Barquinha, para a carreira/categoria de Técnico Superior, com efeitos a 24/10/2024;»
 
 deve ler-se:
 
-«Nuno Miguel Nazário Ribeiro, Assistente Técnico do Município da Barquinha, para a carreira/categoria de Técnico Superior, com efeitos a 24/10/2024;»
+«[nome], Assistente Técnico do Município da Barquinha, para a carreira/categoria de Técnico Superior, com efeitos a 24/10/2024;»
 
 12 de novembro de 2024. - O Presidente da Câmara, Paulo Jorge Mira Lucas Cegonho Queimado, Dr.
 

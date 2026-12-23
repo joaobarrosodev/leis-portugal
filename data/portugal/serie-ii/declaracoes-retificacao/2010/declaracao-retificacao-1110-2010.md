@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3130917:por
 title: Declaração de Rectificação n.º 1110/2010
 short_title: null
-summary: Rectifica o despacho de nomeação da inspectora tributária assessora Ana de Jesus Lopes Mira Salgado
+summary: Rectifica o despacho de nomeação da inspectora tributária assessora [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1110/2010
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 107, de 2 de Junho de 2010, a p. 30 512, o aviso (extracto) n.º 9361/2010 (2.ª série), rectifica-se que onde se lê «a inspectora tributária assessora, Ana de Jesus Lopes Mira Salgado, com efeitos a 1 de Maio de 2010» deve ler-se «a inspectora tributária assessora Ana de Jesus Lopes Mira Salgado, com efeitos a 3 de Maio de 2010».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 107, de 2 de Junho de 2010, a p. 30 512, o aviso (extracto) n.º 9361/2010 (2.ª série), rectifica-se que onde se lê «a inspectora tributária assessora, [nome], com efeitos a 1 de Maio de 2010» deve ler-se «a inspectora tributária assessora [nome], com efeitos a 3 de Maio de 2010».
 
 2 de Junho de 2010. - O Director de Serviços, Laudelino Pinheiro.
 

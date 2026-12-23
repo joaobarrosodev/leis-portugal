@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,43 +96,43 @@ Por ter sido publicada com inexatidão a [Deliberação n.º 448/2026](https://d
 
 «Torna-se público que, por deliberação do Conselho de Administração da Unidade Local de Saúde Almada Seixal, E. P. E. de 04 de novembro de 2025, foi homologada a lista unitária de ordenação final relativa ao procedimento concursal destinado ao preenchimento de 3 (três) postos de trabalho na categoria de enfermeiro especialista da carreira de enfermagem e especial de enfermagem em enfermagem médico-cirúrgica, no âmbito do mapa de pessoal da Unidade Local de Saúde Almada Seixal, E. P. E., a que se reporta o [Aviso (extrato) n.º 14971/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/14971-2025-921436664), publicado na 2.ª série do Diário da República, n.º 114, de 16 de junho.
 
-1 - Noémia Cristina da Silva Almeida - 17,20 valores
+1 - [nome] - 17,20 valores
 
-2 - Teresa Paula Ferreira Teles Nogueira - 15,65 valores
+2 - [nome] - 15,65 valores
 
-3 - Helena Rosa Melo Vasconcelos - 15,50 valores
+3 - [nome] - 15,50 valores
 
-4 - Ana Raquel Margarido Vaz Alves - 15,30 valores
+4 - [nome] - 15,30 valores
 
-5 - Sónia Cristina Alexandre Mendonça Brás - 14,70 valores
+5 - [nome] - 14,70 valores
 
-6 - Liliana Alexandra Gonçalves Barros - 14,63 valores
+6 - [nome] - 14,63 valores
 
-7 - Lídia Raquel Vieira Mouta - 13,91 valores
+7 - [nome] - 13,91 valores
 
-8 - Ana Sofia Ribeiro da Rocha Casal - 13,70 valores
+8 - [nome] - 13,70 valores
 
-9 - Diliana Vera Luísa Iria Mateus - 13,08 valores
+9 - [nome] - 13,08 valores
 
-10 - Micaela Denise da Silva Rodrigues - 12,80 valores
+10 - [nome] - 12,80 valores
 
-11 - Patrícia Isabel Guerreiro Martins - 12,61 valores
+11 - [nome] - 12,61 valores
 
-12 - Mónica Sofia Domingues Martins - 10,87 valores
+12 - [nome] - 10,87 valores
 
-13 - Rita Alexandra Caetano Subtil - 10,86 valores
+13 - [nome] - 10,86 valores
 
-14 - Sérgio Renato Monteiro Domingues - 10,36 valores
+14 - [nome] - 10,36 valores
 
-15 - Mariana Rafael Vieira Graúdo - 10,34 valores
+15 - [nome] - 10,34 valores
 
-16 - Jéssica Carolina Martins dos Santos Oliveira - 10,09 valores
+16 - [nome] - 10,09 valores
 
-17 - Fernando Moisés Parente - 9,94 valores
+17 - [nome] - 9,94 valores
 
-18 - Susana Paula da Silva Francisco - 9,93 valores
+18 - [nome] - 9,93 valores
 
-19 - Sara Catarina Vaz Monteiro - 9,90 valores
+19 - [nome] - 9,90 valores
 
 A presente homologação será disponibilizada na página eletrónica da Unidade Local de Saúde Almada Seixal, E. P. E.
 

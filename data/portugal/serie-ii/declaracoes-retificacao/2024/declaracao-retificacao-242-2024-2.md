@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ Por ter saído com inexatidão o [Despacho n.º 2608/2024](https://diariodarepub
 
 [...]
 
-3 - Delego no gestor tributário aduaneiro (GTA), João Manuel Galamba Nobre as seguintes competências:
+3 - Delego no gestor tributário aduaneiro (GTA), [nome] as seguintes competências:
 
 [...]"
 
@@ -103,7 +105,7 @@ deve ler-se:
 
 [...]
 
-3 - Delego no gestor tributário aduaneiro (GTA), João Miguel Galamba Nobre as seguintes competências:
+3 - Delego no gestor tributário aduaneiro (GTA), [nome] as seguintes competências:
 
 [...]"
 

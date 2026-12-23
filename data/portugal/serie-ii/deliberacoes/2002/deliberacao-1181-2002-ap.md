@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1181/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, no uso de competências subdelegadas, de 21 de Março de 2002:
 
-Catarina Isabel Serrão Balcão, técnca de 2.ª classe - autorizada a renovação do contrato de trabalho a termo certo, por mais três meses, ao abrigo do disposto no [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a alteração que lhe foi introduzida pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com efeitos a 1 de Janeiro de 2002.
+[nome], técnca de 2.ª classe - autorizada a renovação do contrato de trabalho a termo certo, por mais três meses, ao abrigo do disposto no [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a alteração que lhe foi introduzida pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com efeitos a 1 de Janeiro de 2002.
 
 2 de Maio de 2002. - Pelo Conselho de Administração, o Presidente, Luís Nunes.

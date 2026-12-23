@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1812/2001 - AP. - Por deliberação do conselho de administração do Hospital de Cândido de Figueiredo, Tondela, de 11 de Setembro de 2001:
 
-Maria Teresa do Vale Fonseca Gomes de Figueiredo, assistente principal de farmácia - promovida, após concurso, a assessor da carreira de técnico superior de saúde (ramo de farmácia), do quadro de pessoal do Hospital de Cândido de Figueiredo, com efeitos a 1 de Setembro de 2001, com exoneração das actuais funções nesta data. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente principal de farmácia - promovida, após concurso, a assessor da carreira de técnico superior de saúde (ramo de farmácia), do quadro de pessoal do Hospital de Cândido de Figueiredo, com efeitos a 1 de Setembro de 2001, com exoneração das actuais funções nesta data. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 24 de Setembro de 2001. - O Administrador-Delegado, José Manuel Lopes Martins.

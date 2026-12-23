@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,27 +93,27 @@ Por ter saído com inexatidão, procede-se à retificação do [Despacho (extrat
 
 Assim, onde se lê:
 
-«Adjunta da Diretora - Maria da Anunciação Silva Rocha;»
+«Adjunta da Diretora - [nome];»
 
 deve ler-se:
 
-«Adjunta do Diretor - Maria da Anunciação Silva Rocha;»
+«Adjunta do Diretor - [nome];»
 
 Onde se lê:
 
-«Adjunta da Diretora - Maria Edite Curopos Rogão Viana;»
+«Adjunta da Diretora - [nome];»
 
 deve ler-se:
 
-«Adjunta do Diretor - Maria Edite Curopos Rogão Viana;»
+«Adjunta do Diretor - [nome];»
 
 E onde se lê:
 
-«Adjunto da Diretora - Maria João Gomes Moreira.»
+«Adjunto da Diretora - [nome].»
 
 deve ler-se:
 
-«Adjunta do Diretor - Maria João Gomes Moreira.»
+«Adjunta do Diretor - [nome].»
 
 18 de agosto de 2022. - O Diretor, Vítor Manuel de Oliveira Vilela.
 

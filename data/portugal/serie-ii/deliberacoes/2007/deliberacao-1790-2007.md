@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1719063:por
 title: Deliberação n.º 1790/2007
 short_title: null
-summary: Nomeação do Dr. Fernando Duarte Sarmento para director do serviço de oftalmologia
+summary: Nomeação do Dr. [nome] para director do serviço de oftalmologia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1790/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar do Médio Ave, E. P. E., de 18 de Maio de 2007, foi nomeado director do serviço de oftalmologia o Dr. Fernando Duarte Sarmento, chefe de serviço de oftalmologia, com efeitos a partir da data da respectiva deliberação.
+Por deliberação do conselho de administração do Centro Hospitalar do Médio Ave, E. P. E., de 18 de Maio de 2007, foi nomeado director do serviço de oftalmologia o Dr. [nome], chefe de serviço de oftalmologia, com efeitos a partir da data da respectiva deliberação.
 
 24 de Agosto de 2007. - O Presidente do Conselho de Administração, José Maria Dias.

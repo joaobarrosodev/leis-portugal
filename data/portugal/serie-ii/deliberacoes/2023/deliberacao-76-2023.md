@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,21 +118,21 @@ Para que a equipa multidisciplinar possa assegurar o cumprimento das competênci
 
 Neste sentido e em conformidade com o disposto na alínea c) do artigo 7.º e n.º 3 do artigo 12.º do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de outubro, submeto à aprovação da Câmara Municipal:
 
-1 - A designação da Técnica Superior, Susana Marta Velhote Martins Belo da Silva Gomes, para chefiar a equipa multidisciplinar de Projetos Especiais, Redes Colaborativas e Relações Institucionais (PERCRI), cujo estatuto remuneratório, incluindo despesas de representação, é equiparado a dirigente intermédio de 1.º grau.
+1 - A designação da Técnica Superior, [nome], para chefiar a equipa multidisciplinar de Projetos Especiais, Redes Colaborativas e Relações Institucionais (PERCRI), cujo estatuto remuneratório, incluindo despesas de representação, é equiparado a dirigente intermédio de 1.º grau.
 
 2 - A designação dos seguintes colaboradores do Município para exercer funções na equipa multidisciplinar:
 
-Sónia Andreia Sousa Macedo, Técnica Superior;
+[nome], Técnica Superior;
 
-Ana Raquel Dias Alves Martins, Assistente Técnica;
+[nome], Assistente Técnica;
 
-Ana Marta Ribeiro da Silva, Assistente Técnica;
+[nome], Assistente Técnica;
 
-Cláudia Filipa Pereira Vasconcelos, Assistente Técnica;
+[nome], Assistente Técnica;
 
-Paula Maria Fialho Gonçalves, Assistente Técnica;
+[nome], Assistente Técnica;
 
-Francisco Rebelo Leal, Assistente Técnico".
+[nome], Assistente Técnico".
 
 2 de janeiro de 2023. - O Presidente da Câmara, Dr. José Manuel Pereira Ribeiro.
 

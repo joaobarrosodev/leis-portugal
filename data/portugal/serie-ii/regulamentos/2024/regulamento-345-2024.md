@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1375,7 +1377,7 @@ Ano 2024
 | 3.8 | Copo Água | 1 | 0,81 |  |  |  |  |
 | 3.9 | Flutes | 1 | 0,89 |  |  |  |  |
 | 3.10 | Recheaux Chefing Dish | 1 | 30,65 |  |  |  |  |
-| 3.11 | Panela de Sopa Elétrica Aço Inox 10lt | 1 | 24,55 |  |  |  |  |
+| 3.11 | [nome] 10lt | 1 | 24,55 |  |  |  |  |
 | 4 | Aluguer de espaços |  |  |  |  |  |  |
 | 4.1 | Cozinha Restaurante Cavalo Branco (dia) | 1 | 59,59 |  |  |  |  |
 | 4.2 | Bar Hippos (dia) | 1 | 59,59 |  |  |  |  |
@@ -1393,7 +1395,7 @@ Ano 2024
 | 4 | Aplicação de produtos fito ou farmacêuticos | 3 | 38,58 |  |  |  |  |
 | 5 | Remoção de resíduos de construção e remoção (RCD) de obras particulares isenta de licença e não submetidas a comunicação prévia (conforme artigo 3.º do [Decreto-Lei n.º 46/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2008-247037), de 12 de março) por big-bag | 3 | 64,15 |  |  |  |  |
 | 6 | Recolha de estrume de equínos, fora da realização da Feira Nacional do Cavalo, Expoégua e Olégolegã | 1 | 12,20 |  |  |  |  |
-|  | CAPÍTULO XIIICULTURA E DESPORTOSECÇÃO ICULTURAArtigo 55.ºCasa Estúdio Carlos Relvas |  |  |  |  |  |  |
+|  | CAPÍTULO XIIICULTURA E DESPORTOSECÇÃO ICULTURAArtigo 55.ºCasa Estúdio [nome] |  |  |  |  |  |  |
 | 1 | Entrada (normal) | 4 | 6,00 |  |  |  |  |
 | 2 | Jovens > 12 anos < 25 anos | 4 | 3,00 |  |  |  |  |
 | 3 | Cartão jovem | 4 | 3,00 |  |  |  |  |
@@ -1537,7 +1539,7 @@ Ano 2024
 | 5.2.22 | A3 (modo perfeito), a preto com ilustrações | 1 | 5,04 |  |  |  |  |
 | 5.2.23 | A3 (modo perfeito), a cores | 1 | 1,06 |  |  |  |  |
 | 5.2.24 | A3 (modo perfeito), a cores com ilustrações | 1 | 5,85 |  |  |  |  |
-|  | SECÇÃO IIUTILIZAÇÃO DE IMÓVEIS DO DOMÍNIO PRIVADO MUNICIPALArtigo 58.ºCasa Estúdio Carlos Relvas |  |  |  |  |  |  |
+|  | SECÇÃO IIUTILIZAÇÃO DE IMÓVEIS DO DOMÍNIO PRIVADO MUNICIPALArtigo 58.ºCasa Estúdio [nome] |  |  |  |  |  |  |
 | 1 | Filmagens: |  |  |  |  |  |  |
 | 1.1 | Cinema/Televisão: |  |  |  |  |  |  |
 | 1.1.1 | Por dia de filmagem ou fração | 1 | 1 604,07 |  |  |  |  |
@@ -2071,16 +2073,16 @@ Ano 2024
 | 4 | Golegã - Capital do Cavalo | 3 | 35,75 |  |  |  |  |
 | 5 | Casa Relvas e a sua Casa Estúdio | 3 | 29,81 |  |  |  |  |
 | 6 | Vila da Golegã | 3 | 16,70 |  |  |  |  |
-| 7 | Catálogo Martins Correia | 3 | 3,77 |  |  |  |  |
+| 7 | Catálogo [nome] | 3 | 3,77 |  |  |  |  |
 | 8 | Catálogo Museu Máquina de Escrever | 3 | 9,43 |  |  |  |  |
-| 9 | Alves Redol - Fotobiografia | 3 | 30,19 |  |  |  |  |
+| 9 | [nome] - Fotobiografia | 3 | 30,19 |  |  |  |  |
 | 10 | Azinhaga - Livro de Horas | 3 | 11,32 |  |  |  |  |
 | 11 | Desabafos e desencantos de um guarda-rios | 3 | 5,66 |  |  |  |  |
-| 12 | José Coelho | 3 | 34,62 |  |  |  |  |
+| 12 | [nome] | 3 | 34,62 |  |  |  |  |
 | 13 | Luxo e Charme na hotelaria Portuguesa | 3 | 59,39 |  |  |  |  |
-| 14 | Manuel dos Santos | 3 | 19,81 |  |  |  |  |
+| 14 | [nome] | 3 | 19,81 |  |  |  |  |
 | 15 | Marcas de Canteiro | 3 | 5,66 |  |  |  |  |
-| 16 | Martins Correia - Laureatus | 3 | 30,19 |  |  |  |  |
+| 16 | [nome] - Laureatus | 3 | 30,19 |  |  |  |  |
 | 17 | O canto da Hora Perfeita | 3 | 9,43 |  |  |  |  |
 | 18 | Ribatejo - Terra de campeões | 3 | 19,81 |  |  |  |  |
 | 19 | Romeiros de S. Martinho | 3 | 10,52 |  |  |  |  |
@@ -2111,8 +2113,8 @@ Ano 2024
 | 16 | Copo de vidro - Golegã | 1 | 2,85 |  |  |  |  |
 | 17 | Fita lanyard perux azul | 1 | 2,44 |  |  |  |  |
 | 18 | Lenço FNC | 1 | 2,44 |  |  |  |  |
-| 19 | Litografia Álvaro Mendes | 1 | 20,33 |  |  |  |  |
-| 20 | Serigrafia Álvaro Mendes | 1 | 216,75 |  |  |  |  |
+| 19 | [nome] | 1 | 20,33 |  |  |  |  |
+| 20 | [nome] | 1 | 216,75 |  |  |  |  |
 |  | Artigo 71.ºPalco - Miradouro |  |  |  |  |  |  |
 | 1 | Para fins culturais - por dia | 1 | 29,84 |  |  |  |  |
 | 2 | Para outros fins - por dia | 1 | 59,59 |  |  |  |  |

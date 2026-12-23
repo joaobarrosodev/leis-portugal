@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,9 +137,9 @@ Considerando que de acordo com a nova Lei orgânica, foi instituído o conselho 
 
 Considerando que o Conselho Diretivo da CCDR Alentejo, IP, já se encontra constituído, embora não estejam designados todos os seus membros nem aprovados os seus estatutos, este Conselho deliberou, em reunião realizada em 20 de junho de 2023, que a fim de se manter o regular exercício das atribuições e competências bem como o regular funcionamento dos serviços, transitoriamente se mantêm todas as delegações e subdelegações de competências que se encontravam em vigor à data de 31 de maio de 2023, operadas, designadamente, pelos seguintes despachos:
 
-Despacho n.º 19533/2020 da Delegação de Competências no Vice-Presidente, Aníbal Sousa Reis da Costa, publicado no Diário da República, 2.ª série n.º 232, de 27 de novembro de 2020;
+Despacho n.º 19533/2020 da Delegação de Competências no Vice-Presidente, [nome], publicado no Diário da República, 2.ª série n.º 232, de 27 de novembro de 2020;
 
-Despacho n.º 19534/2020 da Subdelegação de competências no diretor de serviços de Comunicação e Gestão Administrativa e Financeira, licenciado José Manuel Figueira Antunes, publicado no Diário da República, 2.ª série n.º 232, de 27 de novembro de 2020;
+Despacho n.º 19534/2020 da Subdelegação de competências no diretor de serviços de Comunicação e Gestão Administrativa e Financeira, licenciado [nome], publicado no Diário da República, 2.ª série n.º 232, de 27 de novembro de 2020;
 
 Despacho n.º 12/2021 da Subdelegação de competências nos responsáveis dos Serviços Sub-regionais, publicado no Diário da República, 2.ª série n.º 1, de 4 de janeiro de 2021;
 
@@ -145,17 +147,17 @@ Despacho n.º 12/2021 da Subdelegação de competências nos responsáveis dos S
 
 [Despacho n.º 794/2021](https://diariodarepublica.pt/dr/detalhe/despacho/794-2021-154488318) da Delegação de Competências do Presidente no Vice-Presidente em matéria de processos de contraordenação, publicado no Diário da República, 2.ª série n.º 12, de 19 de janeiro de 2021;
 
-[Despacho n.º 1080/2021](https://diariodarepublica.pt/dr/detalhe/despacho/1080-2021-155250842) da Subdelegação de competências na Diretora de Serviços de Ordenamento do Território, Licenciada Rosa Maria Travassos Paulo Onofre Ramos, publicado no Diário da República, 2.ª série n.º 17, de 26 de janeiro de 2021;
+[Despacho n.º 1080/2021](https://diariodarepublica.pt/dr/detalhe/despacho/1080-2021-155250842) da Subdelegação de competências na Diretora de Serviços de Ordenamento do Território, Licenciada [nome], publicado no Diário da República, 2.ª série n.º 17, de 26 de janeiro de 2021;
 
-[Despacho n.º 1081/2021](https://diariodarepublica.pt/dr/detalhe/despacho/1081-2021-155250843) da Subdelegação de competências na Chefe de Divisão Gestão Territorial e Qualificação das Cidades, mestre Helena Cristina Peixe Mourato, publicado no Diário da República, 2.ª série n.º 17, de 26 de janeiro de 2021;
+[Despacho n.º 1081/2021](https://diariodarepublica.pt/dr/detalhe/despacho/1081-2021-155250843) da Subdelegação de competências na Chefe de Divisão Gestão Territorial e Qualificação das Cidades, mestre [nome], publicado no Diário da República, 2.ª série n.º 17, de 26 de janeiro de 2021;
 
-[Despacho n.º 2483/2021](https://diariodarepublica.pt/dr/detalhe/despacho/2483-2021-158780655) da Delegação de competências na Vice-Presidente Carmen Geraldo Carvalheira, publicado no Diário da República, 2.ª série n.º 44, de 4 de março de 2021;
+[Despacho n.º 2483/2021](https://diariodarepublica.pt/dr/detalhe/despacho/2483-2021-158780655) da Delegação de competências na Vice-Presidente [nome], publicado no Diário da República, 2.ª série n.º 44, de 4 de março de 2021;
 
-[Despacho n.º 4094/2021](https://diariodarepublica.pt/dr/detalhe/despacho/4094-2021-161928278) da Subdelegação de competências no Chefe de Divisão do Serviço Sub-regional de Beja, Licenciado Pedro Luís Valadas dos Santos, publicado no Diário da República, 2.ª série n.º 78, de 22 de abril de 2021;
+[Despacho n.º 4094/2021](https://diariodarepublica.pt/dr/detalhe/despacho/4094-2021-161928278) da Subdelegação de competências no Chefe de Divisão do Serviço Sub-regional de Beja, Licenciado [nome], publicado no Diário da República, 2.ª série n.º 78, de 22 de abril de 2021;
 
-[Despacho n.º 7216/2021](https://diariodarepublica.pt/dr/detalhe/despacho/7216-2021-167904960) da Delegação de competências na Vice-Presidente, Engª Carmen Geraldo Carvalheira no âmbito do Projeto AURORAL, publicado no Diário da República, 2.ª série n.º 140, de 21 de julho de 2021;
+[Despacho n.º 7216/2021](https://diariodarepublica.pt/dr/detalhe/despacho/7216-2021-167904960) da Delegação de competências na Vice-Presidente, Engª [nome] no âmbito do Projeto AURORAL, publicado no Diário da República, 2.ª série n.º 140, de 21 de julho de 2021;
 
-[Despacho n.º 195/2022](https://diariodarepublica.pt/dr/detalhe/despacho/195-2022-177203495) da Subdelegação de competências na Diretora de Serviços de Ambiente, Licenciada Maria José Delmas Santana, publicado no Diário da República, 2.ª série n.º 4, de 6 de janeiro de 2022;
+[Despacho n.º 195/2022](https://diariodarepublica.pt/dr/detalhe/despacho/195-2022-177203495) da Subdelegação de competências na Diretora de Serviços de Ambiente, Licenciada [nome], publicado no Diário da República, 2.ª série n.º 4, de 6 de janeiro de 2022;
 
 [Despacho n.º 1741/2022](https://diariodarepublica.pt/dr/detalhe/despacho/1741-2022-178947136) de Delegação de competências na Vice-Presidente da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, Carmen Geraldes Carvalheira, no âmbito da Comissão Regional de Gestão Integrada de Fogos Rurais, publicado no Diário da República, 2.ª série n.º 29, de 10 de fevereiro de 2022.
 

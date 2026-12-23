@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:919005379:por
 title: Deliberação n.º 696/2025
 short_title: null
-summary: Renovação das comissões de serviço de Fernando Abílio Gonçalves Pereira como coordenador da Área de Produtividade
-  e Inovação e de Alexandre José de Oliveira Murgueiro como coordenador da Área de Suporte ao Utilizador do Departamento de
-  Apoio ao Utilizador.
+summary: Renovação das comissões de serviço de [nome] como coordenador da Área de Produtividade e Inovação e de [nome] como
+  coordenador da Área de Suporte ao Utilizador do Departamento de Apoio ao Utilizador.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +89,7 @@ validation:
 
 # Deliberação n.º 696/2025
 
-Tendo sido efetuadas análises circunstanciadas dos respetivos desempenhos e dos resultados obtidos evidenciados, designadamente nos relatórios de demonstração das atividades prosseguidas e dos resultados alcançados, de acordo com o n.º 2 do artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, que aprovou o Estatuto do Pessoal Dirigente, o Conselho Diretivo delibera renovar, nos termos do artigo 24.º do mesmo diploma legal, pelo período de 3 anos, as comissões de serviço relativas aos cargos de Coordenador da Área de Produtividade e Inovação e da Área de Suporte ao Utilizador, do Departamento de Apoio ao Utilizador, dos licenciados Fernando Abílio Gonçalves Pereira e Alexandre José de Oliveira Murgueiro, respetivamente, com efeitos a 01 de julho de 2025.
+Tendo sido efetuadas análises circunstanciadas dos respetivos desempenhos e dos resultados obtidos evidenciados, designadamente nos relatórios de demonstração das atividades prosseguidas e dos resultados alcançados, de acordo com o n.º 2 do artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, que aprovou o Estatuto do Pessoal Dirigente, o Conselho Diretivo delibera renovar, nos termos do artigo 24.º do mesmo diploma legal, pelo período de 3 anos, as comissões de serviço relativas aos cargos de Coordenador da Área de Produtividade e Inovação e da Área de Suporte ao Utilizador, do Departamento de Apoio ao Utilizador, dos licenciados [nome], respetivamente, com efeitos a 01 de julho de 2025.
 
 16 de maio de 2025. - O Presidente do Conselho Diretivo do Instituto de Informática, I. P., Luís Farrajota.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,12 +90,12 @@ validation:
 
 Deliberação n.º 2554/2005 - AP. - Por deliberação do conselho de administração de 17 de Maio de 2005, por aplicação do artigo 64.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, são nomeados enfermeiros formadores em serviço:
 
-Ana Maria Gonçalves Machado Reis - cirurgia.
+[nome] - cirurgia.
 
-Fernanda Maria Soares Mota - bloco operatório.
+[nome] - bloco operatório.
 
-Paula Ricardina Costa Vieira de Castro - ortopedia.
+[nome] - ortopedia.
 
-Emília da Piedade Monteiro Carvalho - medicina interna.
+[nome] - medicina interna.
 
 8 de Junho de 2005. - O Presidente do Conselho de Administração, José Alberto Dias dos Santos.

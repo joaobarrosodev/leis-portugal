@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Por despacho de 16 de Dezembro de 2008 do Administrador para a Acção Social da Universidade de Aveiro, proferido ao abrigo das competências conferidas, pelo [Despacho n.º 28289/2008](https://diariodarepublica.pt/dr/detalhe/despacho/28289-2008-3639962), de 01 de Outubro, da M.I. Reitora da Universidade de Aveiro, publicado no Diário da República n.º 214, 2.ª Série, de 04 de Novembro de 2008:
 
-Arminda Maria Marques Gomes e Carla Maria dos Anjos Costa - nomeadas definitivamente, precedendo aprovação em concurso, Técnicas Superiores de Serviço Social de 1.ª Classe do quadro de pessoal dos Serviços de Acção Social da Universidade de Aveiro, com efeitos a partir de 16-12-2008, por se verificarem os pressupostos de retroactividade constantes da alínea a) do n.º 2 do artigo 128.º do Código do Procedimento Administrativo, considerando-se as candidatas exoneradas dos lugares que ocupam a partir daquela data.
+[nome] - nomeadas definitivamente, precedendo aprovação em concurso, Técnicas Superiores de Serviço Social de 1.ª Classe do quadro de pessoal dos Serviços de Acção Social da Universidade de Aveiro, com efeitos a partir de 16-12-2008, por se verificarem os pressupostos de retroactividade constantes da alínea a) do n.º 2 do artigo 128.º do Código do Procedimento Administrativo, considerando-se as candidatas exoneradas dos lugares que ocupam a partir daquela data.
 
 16 de Dezembro de 2008. - O Administrador para a Acção Social, Hélder Castanheira.

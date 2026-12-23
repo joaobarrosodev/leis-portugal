@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -269,7 +271,7 @@ Entende-se por Prolongamento de Horário o serviço de acolhimento e acompanhame
 
 2 - O funcionamento do serviço de prolongamento de horário está condicionado à verificação de condições mínimas de funcionamento, nomeadamente:
 
-a) A frequência por um número de crianças não inferior a dez, nos Centros Escolares de Mota e Fermil e Jardins de Infância de Canedo, Arnoia, Moreira do Castelo, Agilde, Borba da Montanha, Carvalho, Caçarilhe, Gandarela, Ribas e Rego e 20 no Centro Escolar de Celorico de Basto, nos períodos letivos, e 5 alunos nos Centros Escolares de Mota e Fermil e Jardins de Infância de Canedo, Arnoia, Moreira do Castelo, Agilde, Borba da Montanha, Carvalho, Caçarilhe, Gandarela Ribas e Rego e 15 no Centro Escolar de Celorico de Basto nos períodos de interrupção, salvo situações específicas a considerar;
+a) A frequência por um número de crianças não inferior a dez, nos Centros Escolares de [nome] de Infância de Canedo, Arnoia, [nome], Agilde, Borba da Montanha, Carvalho, Caçarilhe, Gandarela, Ribas e Rego e 20 no Centro Escolar de Celorico de Basto, nos períodos letivos, e 5 alunos nos Centros Escolares de [nome] de Infância de Canedo, Arnoia, [nome], Agilde, Borba da Montanha, Carvalho, Caçarilhe, [nome] e 15 no Centro Escolar de Celorico de Basto nos períodos de interrupção, salvo situações específicas a considerar;
 
 b) A existência de instalações adequadas à implementação do serviço, salvo situações específicas a considerar
 

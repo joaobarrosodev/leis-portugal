@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2589/2009
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 22 080/2009, publicado no Diário da República, 2.º série, n.º 192, de 2 de Outubro de 2009, a p. 40 176, rectifica-se que onde se lê «Com efeitos a 1 de Julho de 2008 - Maria Margarida Santos Duarte, Chefe de Secção» deve ler-se «Com efeitos a 1 de Julho de 2009 - Maria Margarida Santos Duarte, coordenador técnico», mantendo-se o restante inalterável.
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 22 080/2009, publicado no Diário da República, 2.º série, n.º 192, de 2 de Outubro de 2009, a p. 40 176, rectifica-se que onde se lê «Com efeitos a 1 de Julho de 2008 - [nome], Chefe de Secção» deve ler-se «Com efeitos a 1 de Julho de 2009 - [nome], coordenador técnico», mantendo-se o restante inalterável.
 
 14 de Outubro de 2009. - O Director, Jorge Fernandes Alves.
 

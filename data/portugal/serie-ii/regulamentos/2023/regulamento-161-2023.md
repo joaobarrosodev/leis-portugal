@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -493,7 +495,7 @@ b) Por cada fotocópia A4 frente e verso - 0,20 (euro)
 
 Cães e Gatos
 
-Licenciamento por Cão e Gato:
+Licenciamento por [nome]:
 
 Categoria A (cão de companhia) - 5,00 (euro)
 

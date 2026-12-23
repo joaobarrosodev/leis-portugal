@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 713/2001 - AP. - Por deliberação do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil, de 15 de Fevereiro de 2001 e no uso da competência delegada pela alínea b) do n.º 1 do despacho da Ministra da Saúde n.º 5562/2000 (2.ª série):
 
-Dr.ª Ana Luísa Simões Figueiras dos Santos, técnica superior de 2.ª classe da carreira de consultor jurídico, nomeada em regime de substituição para o lugar de chefe de divisão de gestão de efectivos e formação profissional deste centro, pelo prazo de seis meses, nos termos do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, com efeitos a 1 de Março de 2001.
+Dr.ª [nome], técnica superior de 2.ª classe da carreira de consultor jurídico, nomeada em regime de substituição para o lugar de chefe de divisão de gestão de efectivos e formação profissional deste centro, pelo prazo de seis meses, nos termos do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, com efeitos a 1 de Março de 2001.
 
 1 de Março de 2001. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

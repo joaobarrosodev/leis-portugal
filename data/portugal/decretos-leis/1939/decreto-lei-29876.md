@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:187157:por
 title: Decreto-Lei n.º 29876
 short_title: null
-summary: Determina que passe Palmira Terra Renda da Costa, viúva, sobrinha do falecido arquitecto Ventura Terra, a usufruir,
-  emquanto os seus filhos forem menores, a pensão mensal de 600$00 que recebia sua mãi, Maria Rosa Terra Renda
+summary: Determina que passe [nome], viúva, sobrinha do falecido arquitecto Ventura Terra, a usufruir,
+  emquanto os seus filhos forem menores, a pensão mensal de 600$00 que recebia sua mãi, [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-lei
@@ -100,7 +100,7 @@ Atendendo a que o arquitecto Ventura Terra dispôs dos seus bens para um fim de 
 
 Atendendo a que, por esta razão imperiosa, o Govêrno, representante legal dos beneficiários do instituïdor do legado, colocado em face de realidades prementes que excediam a previsão de Ventura Terra, tem autorizado actualizações e aumentos das pensões legadas;
 
-Atendendo a que em Abril último faleceu a legatária Maria Rosa Terra Renda, irmã do testador, deixando nas condições mais precárias uma filha viúva, mãi de seis filhos menores, todos com ela convivendo e amparados com a importância da pensão mensal de 600$ que ela recebia de harmonia com o decreto n.º 23:908, de 25 de Maio de 1934;
+Atendendo a que em Abril último faleceu a legatária [nome], irmã do testador, deixando nas condições mais precárias uma filha viúva, mãi de seis filhos menores, todos com ela convivendo e amparados com a importância da pensão mensal de 600$ que ela recebia de harmonia com o decreto n.º 23:908, de 25 de Maio de 1934;
 
 Atendendo a que concorrem para fazer reverter esta pensão para a filha da legatária as mesmas razões que determinaram o Govêrno a decretar as referidas actualizações e aumentos de pensões;
 
@@ -110,7 +110,7 @@ Atendendo a que, se as Escolas de Belas Artes perdem a importância de 7.200$, c
 
 Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, para valer como lei, o seguinte:
 
-Artigo único. A partir da data do presente decreto passará Palmira Terra Renda da Costa, viúva, sobrinha do falecido arquitecto Ventura Terra, a usufruir, emquanto os seus filhos forem menores, a pensão mensal de 600$ que recebia sua mãi, Maria Rosa Terra Renda, de harmonia com o disposto no artigo único do decreto n.º 23:908, de 25 de Maio de 1934.
+Artigo único. A partir da data do presente decreto passará [nome], viúva, sobrinha do falecido arquitecto Ventura Terra, a usufruir, emquanto os seus filhos forem menores, a pensão mensal de 600$ que recebia sua mãi, [nome], de harmonia com o disposto no artigo único do decreto n.º 23:908, de 25 de Maio de 1934.
 
 Publique-se e cumpra-se como nêle se contém.
 

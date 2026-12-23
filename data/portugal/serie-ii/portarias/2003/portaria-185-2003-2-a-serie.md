@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ Quadro de oficiais TMAEQ:
 
 Coronel:
 
-TCOR TMAEQ Q (013952-B) Carlos Dias Rocha, DMA/RA.
+TCOR TMAEQ Q ([número]) [nome], DMA/RA.
 
 Preenche a vaga de COR TMAEQ que, nos termos do n.º 5 do artigo 166.º do EMFAR, já vinha transitoriamente ocupando.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1332/2004 (2.ª série)
 
-Portaria n.º 1332/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade a João de Deus Letras, constante da relação anexa a esta portaria da qual faz parte integrante.
+Portaria n.º 1332/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade a [nome], constante da relação anexa a esta portaria da qual faz parte integrante.
 
 13 de Dezembro de 2004. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.
 
@@ -90,4 +92,4 @@ Portaria n.º 1332/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Armada
 
 Nome ... Serviços prestados
 
-João de Deus Letras ... Pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada na praia da Parede em 25 de Outubro de 2004 onde, ao aperceber-se que uma senhora se tinha atirado ao mar e se encontrava a boiar embrulhada nas ondas e em risco de se afogar, despiu-se, lançou-se à água e, pondo em perigo a própria vida, não só devido ao estado de mar bastante revolto com vagas superiores a 2 m que teve de enfrentar, como também devido à sua já avançada idade de 69 anos, conseguiu alcançar essa pessoa e levou-a para terra sem ferimentos, tendo assim resgatado com vida essa senhora, constituindo esta acção um importante serviço na salvação de náufragos.
+[nome] ... Pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada na praia da Parede em 25 de Outubro de 2004 onde, ao aperceber-se que uma senhora se tinha atirado ao mar e se encontrava a boiar embrulhada nas ondas e em risco de se afogar, despiu-se, lançou-se à água e, pondo em perigo a própria vida, não só devido ao estado de mar bastante revolto com vagas superiores a 2 m que teve de enfrentar, como também devido à sua já avançada idade de 69 anos, conseguiu alcançar essa pessoa e levou-a para terra sem ferimentos, tendo assim resgatado com vida essa senhora, constituindo esta acção um importante serviço na salvação de náufragos.

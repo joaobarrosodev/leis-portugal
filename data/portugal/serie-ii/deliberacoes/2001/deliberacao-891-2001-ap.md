@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,30 +86,30 @@ validation:
 
 Deliberação n.º 891/2001 - AP. - Por deliberação do conselho de administração de 18 de Janeiro de 2001:
 
-Autorizada a cessação da comissão de serviço do Dr. Amândio José Correia Martins Couceiro, director clínico, como director do serviço de ortopedia, com efeitos a 17 de Janeiro de 2001.
+Autorizada a cessação da comissão de serviço do Dr. [nome], director clínico, como director do serviço de ortopedia, com efeitos a 17 de Janeiro de 2001.
 
-Autorizada a nomeação do Dr. Joaquim Artur Fernandes Feteira, chefe de serviço de ortopedia, como director do serviço de ortopedia, em comissão de serviço, por três anos, com efeitos a 18 de Janeiro de 2001.
+Autorizada a nomeação do Dr. [nome], chefe de serviço de ortopedia, como director do serviço de ortopedia, em comissão de serviço, por três anos, com efeitos a 18 de Janeiro de 2001.
 
 Por deliberação do conselho de administração de 1 de Fevereiro de 2001:
 
 Nomeados, em comissão de serviço, os seguintes directores dos serviços de acção médica, por três anos, com efeitos a 1 de Fevereiro de 2001:
 
-Dr. Alberto Ferreira Seabra - director do serviço de cirurgia geral.
+Dr. [nome] - director do serviço de cirurgia geral.
 
-Dr. Fernando dos Santos Almeida - director do serviço de especialidades cirúrgicas.
+Dr. [nome] - director do serviço de especialidades cirúrgicas.
 
-Dr. João Manuel Bento Pinto - director do serviço de medicina interna.
+Dr. [nome] - director do serviço de medicina interna.
 
-Dr. José Miguel Bento Dias Ferreira - director do serviço de imagiologia.
+Dr. [nome] - director do serviço de imagiologia.
 
-Dr. Manuel Francisco Rodrigues Balonas - director do serviço de anestesiologia.
+Dr. [nome] - director do serviço de anestesiologia.
 
-Dr.ª Maria Eduarda Coelho Castanheira Carvalho d'Antas Ferrão - directora do serviço de imunohemoterapia.
+Dr.ª [nome] - directora do serviço de imunohemoterapia.
 
-Dr.ª Maria Elvira Carvalho Achando da Silva Graça - director do serviço de patologia clínica.
+Dr.ª [nome] - director do serviço de patologia clínica.
 
-Dr. Nuno Oliveira Figueiredo - director do serviço de pediatria.
+Dr. [nome] - director do serviço de pediatria.
 
-Dr. Otto Luís Rijo Sousa Prado de Lacerda - director do serviço de ginecologia/obstetrícia.
+Dr. [nome] - director do serviço de ginecologia/obstetrícia.
 
 16 de Abril de 2001. - O Presidente do Conselho de Administração, Fernando Alberto Gonçalves Pereira.

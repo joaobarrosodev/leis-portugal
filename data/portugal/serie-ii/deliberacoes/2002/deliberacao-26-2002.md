@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 26/2002
 
-Deliberação n.º 26/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisada a proposta/DOLI/4886, de 15 de Novembro de 2001, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia Nogueira Sucessores, sita no lugar de Soutelo, Rua da Estrada Nacional 209, 3554, freguesia de Lordelo, concelho de Paredes, distrito do Porto, formulado em 24 de Janeiro de 2001, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, e considerando que:
+Deliberação n.º 26/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisada a proposta/DOLI/4886, de 15 de Novembro de 2001, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia [nome], sita no lugar de Soutelo, Rua da Estrada Nacional 209, 3554, freguesia de Lordelo, concelho de Paredes, distrito do Porto, formulado em 24 de Janeiro de 2001, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, e considerando que:
 
 Para o local pretendido não existe concurso aberto para instalação de farmácia (n.º 16.º, n.º 1, da citada portaria);
 
@@ -98,6 +100,6 @@ Que não houve qualquer outra candidatura à pretendida transferência;
 
 Que foram ouvidas a ARS e a Câmara Municipal interessadas, tendo os respectivos pareceres sido favoráveis à transferência;
 
-delibera deferir o pedido de transferência da Farmácia Nogueira Sucessores para a Rua da Estrada Nacional 209, 3603, freguesia de Lordelo, concelho de Paredes, distrito do Porto, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
+delibera deferir o pedido de transferência da Farmácia [nome] para a Rua [morada], 3603, freguesia de Lordelo, concelho de Paredes, distrito do Porto, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
 
 10 de Dezembro de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

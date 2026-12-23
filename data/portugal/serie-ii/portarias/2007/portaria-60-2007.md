@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1850878:por
 title: Portaria n.º 60/2007
 short_title: null
-summary: Promoção ao posto de major do CAP MED 11244089, Carlos Manuel Lobato Gomes de Sousa
+summary: Promoção ao posto de major do CAP MED [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,12 +89,12 @@ validation:
 
 # Portaria n.º 60/2007
 
-Por portaria de 20 de Novembro de 2006 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de major, nos termos do n.º 1 do artigo 183.º e da alínea c) do artigo 216.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 217.º, n.º 1, alínea c), e 240.º do referido Estatuto, o CAP MED 11244089, Carlos Manuel Lobato Gomes de Sousa.
+Por portaria de 20 de Novembro de 2006 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de major, nos termos do n.º 1 do artigo 183.º e da alínea c) do artigo 216.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 217.º, n.º 1, alínea c), e 240.º do referido Estatuto, o CAP MED [número], [nome].
 
 Este oficial conta a antiguidade do novo posto desde 28 de Julho de 2006, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 É promovido para o quadro.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do MAJ MED 07338391, Alcindo Lucas Carvalho Cruz e Silva.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do MAJ MED [número], [nome].
 
 22 de Novembro de 2006. - O Chefe da Repartição, José Manuel P. Esperança da Silva, COR INF.

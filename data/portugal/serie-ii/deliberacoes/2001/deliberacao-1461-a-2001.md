@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,6 +136,6 @@ Considerando que as graves irregularidades acima referidas podem consubstanciar 
 
 Assim, ao abrigo do disposto no n.º 2 do artigo 9.º do [Decreto-Lei n.º 15/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1993-585178), de 22 de Janeiro, e considerando os fundamentos acima mencionados e por constituir risco significativo para a saúde, o conselho de administração do INFARMED delibera ordenar a suspensão imediata, e pelo período de seis meses, das actividades da sociedade UQUIPA, União Química Portuguesa, Lda., no que respeita à produção, transformação e comercialização das matérias-primas e seus derivados constantes das tabelas anexas ao [Decreto-Lei n.º 15/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1993-585178), de 22 de Janeiro.
 
-Para a execução da presente deliberação o conselho de administração do INFARMED credencia os seguintes funcionários: Maria Fernanda Ralha, Maria de Fátima Faria Oliveira e Costa, Luís Filipe de Matos Aires, Ana Bela Braga Beirão, Ana Maria Donário Miranda, Ana Maria Diogo Simões Aires, Pedro Jorge da Silva Quaresma, António Leandro Fernandes de Ponte e Rita Amieiro, os quais poderão proceder à fiscalização e ou apreensão de todas as matérias-primas, medicamentos, produtos, produtos acabados, equipamentos, acondicionamentos de medicamentos, documentação técnica e demais documentos, bem como praticar todos os actos que se afigurem necessários à execução da presente deliberação.
+Para a execução da presente deliberação o conselho de administração do INFARMED credencia os seguintes funcionários: [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], os quais poderão proceder à fiscalização e ou apreensão de todas as matérias-primas, medicamentos, produtos, produtos acabados, equipamentos, acondicionamentos de medicamentos, documentação técnica e demais documentos, bem como praticar todos os actos que se afigurem necessários à execução da presente deliberação.
 
 5 de Setembro de 2001. - O Conselho de Administração: Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

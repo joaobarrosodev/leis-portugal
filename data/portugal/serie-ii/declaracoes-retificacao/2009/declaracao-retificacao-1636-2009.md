@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1840169:por
 title: Declaração de Rectificação n.º 1636/2009
 short_title: null
-summary: Rectificação da concessão de equiparação a bolseiro à Professora Maria Paula de Pinho Brito Duarte Silva
+summary: Rectificação da concessão de equiparação a bolseiro à Professora [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Declaração de rectificação n.º 1636/2009
 
 Para os devidos efeitos se rectifica que, na publicação (despacho extracto n.º 14170/2009) inserta no Diário da República, 2.ª série, n.º 119 de 23 de Junho de 2009, a p. 24581, onde se lê "no país" deve ler-se "fora do país".
 
-30 de Junho de 2009. - A Técnica Superior, Lídia Soares.
+30 de Junho de 2009. - A Técnica Superior, [nome].
 
 201972701

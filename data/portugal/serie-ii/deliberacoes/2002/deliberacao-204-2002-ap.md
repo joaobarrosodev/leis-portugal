@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 204/2002 - AP. - Por deliberação de 6 de Dezembro de 2001 do conselho de administração deste Centro:
 
-António João Mendes Moreira, enfermeiro especialista, nível II, do quadro de pessoal deste Centro - autorizado a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de seis meses, com efeitos a partir de 1 de Dezembro de 2001.
+[nome], enfermeiro especialista, nível II, do quadro de pessoal deste Centro - autorizado a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de seis meses, com efeitos a partir de 1 de Dezembro de 2001.
 
-Maria Margarida Pacheco Rocha Rocha Ferreira Mendes, enfermeira graduada, nível II, do quadro de pessoal deste Centro - autorizado a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de seis meses, com efeitos a partir de 2 de Novembro de 2001.
+[nome], enfermeira graduada, nível II, do quadro de pessoal deste Centro - autorizado a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de seis meses, com efeitos a partir de 2 de Novembro de 2001.
 
 10 de Dezembro de 2001. - O Presidente, Manuel António L. Silva.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:784614:por
 title: Deliberação n.º 2940/2009
 short_title: null
-summary: Redução de uma hora do seu horário semanal à assistente graduada de patologia clínica Dr.ª Maria Fernanda da Silva
-  Brás Ladeira
+summary: Redução de uma hora do seu horário semanal à assistente graduada de patologia clínica Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 Por despacho, de 22 de Setembro de 2009 da vogal do conselho de administração:
 
-Maria Fernanda da Silva Brás Ladeira, assistente graduada de patologia clínica, a exercer funções no Hospital Curry Cabral, autorizada a redução de uma hora do seu horário semanal (de 42 horas para 41 horas semanais), ao abrigo do n.º 15 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, na redacção dada pelo [Decreto-Lei n.º 44/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2007-517839), de 23 de Fevereiro, com início a 1 de Outubro de 2009.
+[nome], assistente graduada de patologia clínica, a exercer funções no Hospital Curry Cabral, autorizada a redução de uma hora do seu horário semanal (de 42 horas para 41 horas semanais), ao abrigo do n.º 15 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, na redacção dada pelo [Decreto-Lei n.º 44/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2007-517839), de 23 de Fevereiro, com início a 1 de Outubro de 2009.
 
 19 de Outubro de 2009. - A Chefe de Divisão da Gestão de Recursos Humanos, Ana Maria Correia Lopes.
 

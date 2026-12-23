@@ -32,7 +32,9 @@ legal_status_basis:
   - status: repealed
     provenance: 'norma revogatória: pt:dre:220216440:por#n-9'
     detail: 9 - É revogada a [Deliberação n.º 712/2022], publicada no Diário da República, 2.ª série, n.º 118, de 21 de junho.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -137,21 +139,21 @@ Nos termos do disposto no n.º 2 do artigo 23.º da [Lei n.º 3/2004](https://di
 
 1.1.2 - Unidade flexível Centro de Conhecimento no domínio da Administração Pública (Centro de Conhecimento AP).
 
-1.2 - Vogal do Conselho Diretivo, Mestre Sofia Alexandra Gonçalves Geirinhas:
+1.2 - Vogal do Conselho Diretivo, Mestre [nome]:
 
 1.2.1 - Direção de Serviços de Desenvolvimento de Modelos Organizacionais e Promoção da Inovação, com exceção da unidade flexível Centro de Conhecimento no domínio da Administração Pública (Centro de Conhecimento AP);
 
 1.2.2 - Direção de Serviços de Cooperação, Conhecimento e Comunicação
 
-1.3 - Vogal do Conselho Diretivo, Mestre Miguel Martins Agrochão:
+1.3 - Vogal do Conselho Diretivo, Mestre [nome]:
 
 1.3.1 - Direção de Serviços de Gestão de Recursos Humanos, Financeiros e Patrimoniais.
 
 2 - Em matéria de suplência dos membros do Conselho Diretivo observa-se o seguinte:
 
-2.1 - A Presidente do Conselho Diretivo é substituída nos termos do n.º 3 do artigo 19.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, pela Vogal do Conselho Diretivo Mestre Sofia Alexandra Gonçalves Geirinhas;
+2.1 - A Presidente do Conselho Diretivo é substituída nos termos do n.º 3 do artigo 19.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, pela Vogal do Conselho Diretivo Mestre [nome];
 
-2.2 - A Vogal do Conselho Diretivo Mestre Sofia Alexandra Gonçalves Geirinhas é substituída pelo Vogal Mestre Miguel Martins Agrochão.
+2.2 - A Vogal do Conselho Diretivo Mestre [nome] é substituída pelo Vogal Mestre [nome].
 
 3 - A presente deliberação procede ainda à delegação de competências nos membros do Conselho Diretivo, para coordenar e dirigir as unidades orgânicas e atividades atribuídas com os pelouros e praticar os atos inerentes à prossecução das respetivas competências no âmbito das áreas, matérias e serviços sob a sua direta dependência e dentro dos limites orçamentais afetos aos respetivos pelouros, em especial, para:
 
@@ -181,7 +183,7 @@ Nos termos do disposto no n.º 2 do artigo 23.º da [Lei n.º 3/2004](https://di
 
 3.5 - Outorgar os contratos, acordos e protocolos, no âmbito das matérias delegadas, cuja celebração tenha sido previamente autorizada.
 
-4 - São ainda delegadas no Vogal do Conselho Diretivo Mestre Miguel Martins Agrochão, as seguintes competências:
+4 - São ainda delegadas no Vogal do Conselho Diretivo Mestre [nome], as seguintes competências:
 
 4.1 - Promover a elaboração, monitorização e relato, do plano estratégico e demais instrumentos de gestão, financeiros e não financeiros, do INA, I. P.;
 

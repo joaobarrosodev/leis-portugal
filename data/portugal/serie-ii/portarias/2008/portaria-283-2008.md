@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,17 +102,17 @@ Quadro de Oficiais TPAA
 
 ALF GRAD TEN, o
 
-TEN TINF 131707 F Samuel da Rocha Pinho GCEMFA
+TEN TINF [número] F [nome]
 
 ALF, o:
 
-CADJ SS 126110 L Isabel de Fátima Pires Janeiro HFA
+CADJ SS [número] L [nome]
 
 Contam a antiguidade desde 01OUT06 e os efeitos administrativos desde 02OUT06.
 
 Preenchem vaga em aberto no respectivo quadro.
 
-São colocados na respectiva lista de antiguidade pela ordem indicada, imediatamente à esquerda do TEN/TPAA 126214-K João Pedro Silva Rodrigues.
+São colocados na respectiva lista de antiguidade pela ordem indicada, imediatamente à esquerda do TEN/TPAA [número] [nome].
 
 O primeiro militar mantém o escalão remuneratório em que se encontra e o segundo é integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 

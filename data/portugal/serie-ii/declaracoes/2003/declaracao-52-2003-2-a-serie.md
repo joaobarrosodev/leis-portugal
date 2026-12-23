@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 52/2003 (2.ª série)
 
-Declaração n.º 52/2003 (2.ª série). - Para os devidos efeitos se declara que Rogério Lourenço Jorge, classificado em 3.º lugar, de entre os candidatos com vínculo à Administração Pública, não pertencentes ao quadro do IASFA, no concurso interno de acesso misto para assistente administrativo especialista, do quadro de pessoal civil do Instituto de Acção Social das Forças Armadas, aberto por aviso publicado no Diário da República, 2.ª série, n.º 15, de 18 de Janeiro de 2002, desistiu da sua nomeação.
+Declaração n.º 52/2003 (2.ª série). - Para os devidos efeitos se declara que [nome], classificado em 3.º lugar, de entre os candidatos com vínculo à Administração Pública, não pertencentes ao quadro do IASFA, no concurso interno de acesso misto para assistente administrativo especialista, do quadro de pessoal civil do Instituto de Acção Social das Forças Armadas, aberto por aviso publicado no Diário da República, 2.ª série, n.º 15, de 18 de Janeiro de 2002, desistiu da sua nomeação.
 
 23 de Janeiro de 2003. - O Vogal do Conselho de Direcção, Fernando Louzeiro Pires, MAJ GEN.

@@ -4,7 +4,7 @@ id: pt:dre:896173207:por
 title: Deliberação n.º 1483/2024
 short_title: null
 summary: Designa, em comissão de serviço, no cargo de chefe de departamento da Delegação Distrital de Viana do Castelo, a
-  licenciada Cristina Maria da Silva Ferreira.
+  licenciada [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,64 +105,16 @@ validation:
 
 # Deliberação n.º 1483/2024
 
-O Conselho Diretivo do IMT, I. P., em reunião ordinária, realizada no dia 15 de fevereiro de 2023, no exercício dos poderes que lhe são conferidos pela alínea f) do n.º 1 do artigo 21.º da Lei Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, verificando-se todos os requisitos legais exigidos designou em regime de substituição, a licenciada Cristina Maria Silva Ferreira, técnica superior do mapa de pessoal do IMT, I. P., no cargo de Delegada Distrital de Viana do Castelo da Direção Regional da Mobilidade e Transportes do Norte, do Instituto da Mobilidade e dos Transportes, I. P., cargo de direção intermédia de 2.º grau, com efeitos a 1 de março de 2023, publicada no Diário da República, n.º 50/2023, Série II de 10.03, como [Deliberação n.º 273/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/273-2023-208441071), de 10 de março.
+O Conselho Diretivo do IMT, I. P., em reunião ordinária, realizada no dia 15 de fevereiro de 2023, no exercício dos poderes que lhe são conferidos pela alínea f) do n.º 1 do artigo 21.º da Lei Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, verificando-se todos os requisitos legais exigidos designou em regime de substituição, a licenciada [nome], técnica superior do mapa de pessoal do IMT, I. P., no cargo de Delegada Distrital de Viana do Castelo da Direção Regional da Mobilidade e Transportes do Norte, do Instituto da Mobilidade e dos Transportes, I. P., cargo de direção intermédia de 2.º grau, com efeitos a 1 de março de 2023, publicada no Diário da República, n.º 50/2023, Série II de 10.03, como [Deliberação n.º 273/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/273-2023-208441071), de 10 de março.
 
 Pelo [Aviso n.º 6352/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/6352-2024-857146395), publicado no Diário da República, n.º 60, 2.ª série de 25.03.2024 e divulgado na Bolsa de Emprego Público com o Código da Oferta: OE202403/1087, foi aberto procedimento concursal para preenchimento do cargo de direção intermédia do 2.º grau - Chefe de Departamento da Delegação Distrital de Viana do Castelo - conforme n.º 2 do artigo 2.º da Portaria 209/2015, de 16 de julho, que aprovou em anexo os Estatutos do IMT, I. P.
 
-Concluído o procedimento concursal e mediante proposta fundamentada do júri do mesmo, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente (EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, o Conselho Diretivo do IMT, I. P. por deliberação IMT-CD/2024/1512, de 23 de outubro de 2024 designa, em comissão de serviço pelo período de três anos, no cargo de Chefe de Departamento da Delegação Distrital de Viana do Castelo, a licenciada Cristina Maria da Silva Ferreira, com efeitos a 1 de novembro de 2024.
+Concluído o procedimento concursal e mediante proposta fundamentada do júri do mesmo, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente (EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, o Conselho Diretivo do IMT, I. P. por deliberação IMT-CD/2024/1512, de 23 de outubro de 2024 designa, em comissão de serviço pelo período de três anos, no cargo de Chefe de Departamento da Delegação Distrital de Viana do Castelo, a licenciada [nome], com efeitos a 1 de novembro de 2024.
 
 4 de novembro de 2024. - O Conselho Diretivo: João Jesus Caetano, presidente. - Maria da Luz Rodrigues António, vogal. - Pedro Miguel Guerreiro da Silva, vogal.
 
 Nota curricular
 
-I - Dados pessoais:
-
-Nome: Cristina Maria da Silva Ferreira
-
-Data de nascimento: [data]
-
-II - Formação Académica e Profissional:
-
-Formação Académica:
-
-Licenciatura em Administração Pública, obtida na Universidade do Minho.
-
-Formação Profissional:
-
-Formação UCP: Liderança Orientada para Resultados;
-
-Especialização em Violência e Assédio em Ambiente Laboral;
-
-Ação de Formação Interna (INA) - Curso - Lei Geral do Trabalho em Funções Públicas;
-
-Ação de Formação interna sobre o tema: Atendimento e Imagem Organizacional;
-
-Curso de Formação Profissional Tacógrafos;
-
-Ação de Formação Interna (IMT, I. P.) sobre o tema: PLC (Portal de Licenciamento e Certificação);
-
-Formação em Imagem e Comunicação com o Cliente;
-
-Formação em Comunicação Interpessoal - Comunicação Assertiva;
-
-Ação de Formação Interna (IMT, I. P.) sobre o tema: Legislação em Vigor (PLC); Curso de Contabilidade: Organização Empresarial - Documentação Comercial;
-
-Contabilidade Geral - Contabilidade Informatizada - Contabilidade Fiscalidade;
-
-Curso de Aplicações de Informática II.
-
-III - Experiência Profissional:
-
-03/2023 - Atual - Delegada Distrital de Viana do Castelo do IMT, IP., em regime de substituição;
-
-Técnica Superior - Delegação Distrital do IMT, IP. de Braga;
-
-Assistente Técnica - Delegação Distrital do IMT, IP. de Braga;
-
-Administrativa e Comercial (Elaboração de projetos informáticos no programa “Planit” e programa de gestão de contabilidade);
-
-Assistente Administrativa (área de Contabilidade);
-
-Programa Voluntários para a Intervenção Associativa (VIA) - Universidade do Minho.
+[…]
 
 318312815

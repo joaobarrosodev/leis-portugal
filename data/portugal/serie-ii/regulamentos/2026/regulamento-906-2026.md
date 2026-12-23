@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ e) Sustentabilidade e boa conservação das instalações;
 
 f) Inclusão social e acessibilidade universal.
 
-#### SECÇÃO I — COMPOSIÇÃO DO PAVILHÃO PROFESSOR JORGE AMARAL
+#### SECÇÃO I — COMPOSIÇÃO DO PAVILHÃO PROFESSOR [nome]
 
 ###### Artigo 4.º — Composição
 
@@ -322,7 +324,7 @@ c) Atividades organizadas por entidades externas.
 
 4 - Os danos causados a pessoas, equipamentos ou instalações são da responsabilidade da entidade utilizadora, nos termos do artigo 32.º
 
-### CAPÍTULO III — UTILIZAÇÃO E CEDÊNCIA DO PAVILHÃO PROFESSOR JORGE AMARAL
+### CAPÍTULO III — UTILIZAÇÃO E CEDÊNCIA DO PAVILHÃO PROFESSOR [nome]
 
 ###### Artigo 20.º — Utilização, programação e tipo de atividades
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ Tendo presente o disposto na alínea a) do artigo 34.º do [Decreto-Lei n.º 130
 
 Decorridos os prazos legais do artigo 100.º do CPA sem que a Rádio tenha contestado esta decisão, a Alta Autoridade para a Comunciação Social delibera cancelar o alvará da Rádio Lacobrigense, CRL.
 
-Esta deliberação foi aprovada, por unanimidade, com votos de José Garibaldi (relator), José Maria Gonçalves Pereira, Sebastião Lima Rego, Amândio de Oliveira, Fátima Resende, Rui Assis Ferreira, Maria de Lurdes Monteiro e Carlos Veiga Pereira.
+Esta deliberação foi aprovada, por unanimidade, com votos de [nome] (relator), [nome], [nome], [nome], [nome], [nome], [nome].
 
 28 de Setembro de 2000. - O Presidente, José Maria Gonçalves Pereira.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2149660:por
 title: Deliberação n.º 107/2010
 short_title: null
-summary: Fernanda Maria Alves dos Reis, nomeada assistente graduada de radiologia do quadro de pessoal médico do Centro Hospitalar
-  do Porto, E. P. E. precedendo concurso de avaliação curricular
+summary: '[nome], nomeada assistente graduada de radiologia do quadro de pessoal médico do Centro Hospitalar do Porto, E.
+  P. E. precedendo concurso de avaliação curricular'
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,8 +85,8 @@ validation:
 
 # Deliberação n.º 107/2010
 
-Por deliberação do Conselho de Administração de 29 de Setembro de 2009 para produzir efeitos a 12 de Março de 2009, Fernanda Maria Alves dos Reis, nomeada assistente graduada de radiologia do quadro de pessoal médico do Centro Hospitalar do Porto, E. P. E. precedendo concurso de avaliação curricular.
+Por deliberação do Conselho de Administração de 29 de Setembro de 2009 para produzir efeitos a 12 de Março de 2009, [nome], nomeada assistente graduada de radiologia do quadro de pessoal médico do Centro Hospitalar do Porto, E. P. E. precedendo concurso de avaliação curricular.
 
-16 de Novembro de 2009. - Maria Fernanda Ferreira de Oliveira Manarte, Directora do Serviço de Gestão de Recursos Humanos.
+16 de Novembro de 2009. - [nome], Directora do Serviço de Gestão de Recursos Humanos.
 
 202776749

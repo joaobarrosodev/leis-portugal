@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 7 de Maio de 2009:
 
-Ida Maria Silva Neves Cristina Frazoa, Técnico de 1.ª classe de medicina física e reabilitação deste Hospital - autorizada a equiparação a bolseiro a tempo parcial para o período de 19/05/2009 a 10/10/2009, no âmbito do Curso Pós Graduação sobre o tratamento do Neurodesenvolvimento.
+Ida [nome], Técnico de 1.ª classe de medicina física e reabilitação deste Hospital - autorizada a equiparação a bolseiro a tempo parcial para o período de 19/05/2009 a 10/10/2009, no âmbito do Curso Pós Graduação sobre o tratamento do Neurodesenvolvimento.
 
-19 de Maio de 2009. - A Técnica Superior, Maria Noémia R. Sequeira Santos.
+19 de Maio de 2009. - A Técnica Superior, [nome].
 
 201852416

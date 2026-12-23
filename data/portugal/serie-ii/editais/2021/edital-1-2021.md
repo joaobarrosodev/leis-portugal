@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -299,19 +301,19 @@ O prazo para os candidatos se pronunciarem, por escrito, é de dez dias úteis, 
 
 10 - Composição do Júri
 
-Presidente: Doutor João Bernardo de Sena Esteves Falcão e Cunha, Diretor e Professor Catedrático da Faculdade de Engenharia da Universidade do Porto, no uso de competência delegada por [Despacho n.º 9747/2020](https://diariodarepublica.pt/dr/detalhe/despacho/9747-2020-144877836) publicado no Diário da República, 2.ª série, n.º 196, de 8 de outubro de 2020.
+Presidente: Doutor [nome], Diretor e Professor Catedrático da Faculdade de Engenharia da Universidade do Porto, no uso de competência delegada por [Despacho n.º 9747/2020](https://diariodarepublica.pt/dr/detalhe/despacho/9747-2020-144877836) publicado no Diário da República, 2.ª série, n.º 196, de 8 de outubro de 2020.
 
 Vogais:
 
-Doutor Pedro Jorge Martins Coelho, Professor Catedrático, Departamento de Engenharia Mecânica do Instituto Superior Técnico da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático, Departamento de Engenharia Mecânica do Instituto Superior Técnico da Universidade de Lisboa;
 
-Doutor José Carlos Fernandes Teixeira, Professor Catedrático, Departamento de Engenharia Mecânica da Escola de Engenharia da Universidade do Minho;
+Doutor [nome], Professor Catedrático, Departamento de Engenharia Mecânica da Escola de Engenharia da Universidade do Minho;
 
-Doutor Paulo Jorge dos Santos Pimentel de Oliveira, Professor Catedrático, Departamento de Engenharia Electromecânica da Universidade da Beira Interior;
+Doutor [nome], Professor Catedrático, Departamento de Engenharia Electromecânica da Universidade da Beira Interior;
 
-Doutor Fernando Manuel Coutinho Tavares de Pinho, Professor Catedrático, Faculdade de Engenharia, Universidade do Porto;
+Doutor [nome], Professor Catedrático, Faculdade de Engenharia, Universidade do Porto;
 
-Doutor Armando Carlos Figueiredo Coelho de Oliveira, Professor Catedrático, Faculdade de Engenharia, Universidade do Porto.
+Doutor [nome], Professor Catedrático, Faculdade de Engenharia, Universidade do Porto.
 
 11 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove ativamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

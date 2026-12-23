@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 1596/2004 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Carrazeda de Ansiães:
 
-Helena Cristina Figueiredo Lopes Pereira (enfermagem) - início em 22 de Março de 2004.
+[nome] (enfermagem) - início em 22 de Março de 2004.
 
 Centro de Saúde de Freixo de Espada à Cinta:
 
-Sónia Perez Martin (enfermagem) - início em 12 de Abril de 2004.
+[nome] (enfermagem) - início em 12 de Abril de 2004.
 
 13 de Julho de 2004. - O Coordenador, A. Manuel Subtil.

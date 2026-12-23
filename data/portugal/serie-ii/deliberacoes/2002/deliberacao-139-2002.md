@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 139/2002
 
-Deliberação n.º 139/2002. - Na sequência da autorização de requisição do técnico de administração tributária-adjunto a seguir indicado para exercer funções na Delegação de Castelo Branco, o conselho directivo, com vista ao reforço desta Delegação, nomeadamente da sua Secção de Processo, delibera proceder à nomeação, em comissão de serviço, nos termos e ao abrigo do [Decreto-Lei n.º 404/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-1991-289071), de 16 de Outubro, do licenciado Tomás de Aquino Ramalhinho Brás no cargo de coordenador da Secção de Processo daquela Delegação, com efeitos a partir da data de início da sua requisição.
+Deliberação n.º 139/2002. - Na sequência da autorização de requisição do técnico de administração tributária-adjunto a seguir indicado para exercer funções na Delegação de Castelo Branco, o conselho directivo, com vista ao reforço desta Delegação, nomeadamente da sua Secção de Processo, delibera proceder à nomeação, em comissão de serviço, nos termos e ao abrigo do [Decreto-Lei n.º 404/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-1991-289071), de 16 de Outubro, do licenciado [nome] no cargo de coordenador da Secção de Processo daquela Delegação, com efeitos a partir da data de início da sua requisição.
 
 17 de Janeiro de 2002. - O Conselho Directivo: (Assinaturas ilegíveis.)

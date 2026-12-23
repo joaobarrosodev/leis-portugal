@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 Resolução n.º 73/2002 (2.ª série). - Pela [Resolução do Conselho de Ministros n.º 10/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/10-2002-234510), de 1 de Fevereiro, foram designados, para apresentar ao Conselho da União Europeia, os representantes de Portugal no Comité das Regiões, para um novo mandato.
 
-O membro efectivo Isaltino Afonso de Morais, em virtude de ter tomado posse do cargo de Ministro das Cidades, Ordenamento do Território e Ambiente do XV Governo Constitucional, renunciou ao mandato.
+O membro efectivo [nome], em virtude de ter tomado posse do cargo de Ministro das Cidades, Ordenamento do Território e Ambiente do XV Governo Constitucional, renunciou ao mandato.
 
-O membro efectivo José Vieira de Carvalho faleceu na pendência do mandato, já depois da posse do XV Governo Constitucional.
+O membro efectivo [nome] faleceu na pendência do mandato, já depois da posse do XV Governo Constitucional.
 
 Torna-se assim necessário proceder à indicação de dois membros efectivos, em substituição, de forma a assegurar a representação portuguesa no referido Comité.
 

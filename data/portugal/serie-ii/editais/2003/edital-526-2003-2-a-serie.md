@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -258,14 +260,14 @@ Entrevista profissional de selecção.
 
 17 - Constituição do júri - o júri do concurso, que será simultaneamente o júri de estágio, terá a constituição que a seguir se refere, sendo o respectivo presidente substituído, nas suas faltas e ou impedimentos, pelo 1.º vogal efectivo:
 
-Presidente - Mestre João Eduardo Pinto Castro Ribeiro, professor-adjunto da Escola Superior de Tecnologia e Gestão.
+Presidente - Mestre [nome], professor-adjunto da Escola Superior de Tecnologia e Gestão.
 
 Vogais efectivos:
 
-Mestres Paulo Jorge Teixeira Matos e Paulo Alexandre Vara Alves, professores-adjuntos da Escola Superior de Tecnologia e Gestão.
+Mestres [nome], professores-adjuntos da Escola Superior de Tecnologia e Gestão.
 
 Vogais suplentes:
 
-Mestres Rui Pedro Sanches Castro Lopes e Albano Agostinho Gomes Alves, professores-adjuntos da Escola Superior de Tecnologia e Gestão.
+Mestres [nome], professores-adjuntos da Escola Superior de Tecnologia e Gestão.
 
 2 de Abril de 2003. - O Presidente, Dionísio Afonso Gonçalves.

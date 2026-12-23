@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1827621:por
 title: Deliberação n.º 977/2011
 short_title: null
-summary: Autoriza a assistente graduada de cirurgia geral Emília de Jesus Antunes Ferreira Duro a acumular funções
+summary: Autoriza a assistente graduada de cirurgia geral [nome] a acumular funções
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 1 de Março de 2011.
 
-Emília de Jesus Antunes Ferreira Duro, Assistente Graduada de Cirurgia Geral do mapa de pessoal do Hospital José Joaquim Fernandes de Beja, da Unidade Local de Saúde do Baixo Alentejo, E. P. E., foi autorizada a acumulação de funções públicas na Escola Superior de Saúde de Beja, do Instituto Politécnico de Beja. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], Assistente Graduada de Cirurgia Geral do mapa de pessoal do Hospital José Joaquim Fernandes de Beja, da Unidade Local de Saúde do Baixo Alentejo, E. P. E., foi autorizada a acumulação de funções públicas na Escola Superior de Saúde de Beja, do Instituto Politécnico de Beja. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 30 de Março de 2011. - O Presidente Interino do Conselho de Administração, José Manuel Mestre.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1366/2000
 
-Deliberação n.º 1366/2000. - Delegação de competências. - No uso dos poderes que lhe são conferidos pelo artigo 11.º do [Decreto-Lei n.º 260/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1993-346485), de 23 de Julho, e ao abrigo do disposto no artigo 15.º do [Decreto-Lei n.º 64/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-1989-612243), de 25 de Fevereiro, o conselho directivo delega na licenciada Maria Alice Sousa Félix Amorim, directora do Centro de Educação Especial de Latino Coelho, competências para:
+Deliberação n.º 1366/2000. - Delegação de competências. - No uso dos poderes que lhe são conferidos pelo artigo 11.º do [Decreto-Lei n.º 260/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1993-346485), de 23 de Julho, e ao abrigo do disposto no artigo 15.º do [Decreto-Lei n.º 64/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-1989-612243), de 25 de Fevereiro, o conselho directivo delega na licenciada [nome], directora do Centro de Educação Especial de [nome], competências para:
 
 1.1 - Subscrever a correspondência oficial do estabelecimento, qualquer que seja o suporte, com excepção da que for endereçada aos gabinetes dos membros do Governo, governo civil, direcções-gerais e Instituto de Gestão Financeira da Segurança Social;
 
@@ -112,7 +114,7 @@ Deliberação n.º 1366/2000. - Delegação de competências. - No uso dos poder
 
 1.10 - Conferir os valores de caixa do estabelecimento.
 
-2 - Para pagamento de despesas urgentes, é atribuído ao Centro de Educação Especial de Latino Coelho um fundo de maneio, reintegrável, no montante de 60 000$00, a gerir pela directora do estabelecimento.
+2 - Para pagamento de despesas urgentes, é atribuído ao Centro de Educação Especial de [nome] um fundo de maneio, reintegrável, no montante de 60 000$00, a gerir pela directora do estabelecimento.
 
 3 - A presente delegação de competências produz efeitos a partir de 1 de Setembro de 2000, ficando ratificados todos os actos praticados, desde então, que a ela se mostrem conformes.
 

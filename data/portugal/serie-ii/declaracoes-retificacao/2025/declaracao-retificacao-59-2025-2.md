@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 59/2025/2
 
-Por ter saído com inexatidão, retifica-se o aviso, publicado no Diário da República, 2.ª série, n.º 207, de 24 de outubro de 2024, relativo ao [Aviso n.º 23708/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/23708-2024-892738918). Assim, onde se lê «Ana Luísa Costa Magalhães» deve ler-se «Ana Luísa Costa Guimarães». (Isento de visto do Tribunal de Contas.)
+Por ter saído com inexatidão, retifica-se o aviso, publicado no Diário da República, 2.ª série, n.º 207, de 24 de outubro de 2024, relativo ao [Aviso n.º 23708/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/23708-2024-892738918). Assim, onde se lê «[nome]» deve ler-se «[nome]». (Isento de visto do Tribunal de Contas.)
 
 2024-12-04. - O Presidente, Antero Barbosa, Dr.
 

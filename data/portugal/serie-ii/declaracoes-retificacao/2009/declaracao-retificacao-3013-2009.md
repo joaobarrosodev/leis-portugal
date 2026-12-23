@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 # Declaração de rectificação n.º 3013/2009
 
-Por ter sido publicado com inexactidão o aviso (extracto) n.º 21 609/2009 no Diário da República, 2.ª série, n.º 232, de 30 de Novembro de 2009, a pp. 48 782 e 48 783, rectifica-se que onde se lê «3 - Âmbito do recrutamento - [...](com as alterações introduzidas pelo [Decreto-Lei n.º 118/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2004-270806), de 21 de Maio)» deve ler-se «(com a actual redacção)», onde se lê «3.1 - Nos termos dos artigo 33.º do sobredito Regime de Incentivos, os militares que prestaram serviço em regime de contrato pelo período mínimo de três anos beneficiam nos seis anos subsequentes à data da cessação do contrato de um contingente mínimo de 30 % do número total de vagas de admissão no presente procedimento concursal» deve ler-se «3.1 - Nos termos do artigo 33.º do sobredito Regime de Incentivos, os militares que prestem ou tenham prestado serviço em regime de contrato pelo período mínimo de três anos beneficiam, durante e até ao limite dos dois anos subsequentes à data da cessação do contrato, de um contingente mínimo de 30 % do número total de vagas de admissão no presente procedimento concursal», na subalínea iii) da alínea b) do n.º 8, onde se lê «Não exercício de funções públicas ou não interdição para o exercício daquelas que propõe desempenhar» deve ler-se «Não inibição do exercício de funções públicas ou não interdição para o exercício daquelas que se propõe desempenhar» e onde se lê «19 de Novembro de 2009. - O Chefe da Repartição, Manuel Carlos Mira Martins, Cor TM» deve ler-se «19 de Novembro de 2009. - O Chefe da Repartição, Carlos Manuel Mira Martins, Cor TM».
+Por ter sido publicado com inexactidão o aviso (extracto) n.º 21 609/2009 no Diário da República, 2.ª série, n.º 232, de 30 de Novembro de 2009, a pp. 48 782 e 48 783, rectifica-se que onde se lê «3 - Âmbito do recrutamento - [...](com as alterações introduzidas pelo [Decreto-Lei n.º 118/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2004-270806), de 21 de Maio)» deve ler-se «(com a actual redacção)», onde se lê «3.1 - Nos termos dos artigo 33.º do sobredito Regime de Incentivos, os militares que prestaram serviço em regime de contrato pelo período mínimo de três anos beneficiam nos seis anos subsequentes à data da cessação do contrato de um contingente mínimo de 30 % do número total de vagas de admissão no presente procedimento concursal» deve ler-se «3.1 - Nos termos do artigo 33.º do sobredito Regime de Incentivos, os militares que prestem ou tenham prestado serviço em regime de contrato pelo período mínimo de três anos beneficiam, durante e até ao limite dos dois anos subsequentes à data da cessação do contrato, de um contingente mínimo de 30 % do número total de vagas de admissão no presente procedimento concursal», na subalínea iii) da alínea b) do n.º 8, onde se lê «Não exercício de funções públicas ou não interdição para o exercício daquelas que propõe desempenhar» deve ler-se «Não inibição do exercício de funções públicas ou não interdição para o exercício daquelas que se propõe desempenhar» e onde se lê «19 de Novembro de 2009. - O Chefe da Repartição, [nome], Cor TM» deve ler-se «19 de Novembro de 2009. - O Chefe da Repartição, [nome], Cor TM».
 
 9 de Dezembro de 2009. - O Chefe da Repartição, Carlos Manuel Mira Martins, COR TM.
 

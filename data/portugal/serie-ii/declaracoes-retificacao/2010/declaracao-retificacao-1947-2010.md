@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1947/2010
 
 Para os devidos efeitos, torna-se público que no aviso n.º 16 897/2010, referente ao procedimento concursal comum de recrutamento para o preenchimento de três postos de trabalho para a carreira/categoria de técnico superior, foi publicado com um erro de escrita.
 
-Assim, relativo aos técnicos superiores Artur Miguel Roque Andrade Lourenço, Carla Cristina Duarte Figueiredo, Ricardo Filipe Sá Pinto Mostardinha, onde se lê «com a remuneração de 1.373,12(euro), correspondente ao posicionamento entre a segunda e a terceira posição remuneratória da categoria e ao nível remuneratório entre quinze e dezanove da tabela remuneratória única» deve ler-se «com a remuneração de (euro) 1201,48, correspondente ao segundo posicionamento remuneratório e com o nível remuneratório 15 da tabela remuneratória única».
+Assim, relativo aos técnicos superiores [nome], [nome], [nome], onde se lê «com a remuneração de 1.373,12(euro), correspondente ao posicionamento entre a segunda e a terceira posição remuneratória da categoria e ao nível remuneratório entre quinze e dezanove da tabela remuneratória única» deve ler-se «com a remuneração de (euro) 1201,48, correspondente ao segundo posicionamento remuneratório e com o nível remuneratório 15 da tabela remuneratória única».
 
 14 de Setembro de 2010. - O Presidente da Câmara, Joaquim Morão.
 

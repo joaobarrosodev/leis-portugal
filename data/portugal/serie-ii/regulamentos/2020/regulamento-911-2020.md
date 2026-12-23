@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,7 +145,7 @@ b) Apresentar documento comprovativo da existência de animais intervencionados 
 
 c) Terem sido anualmente cumpridas, nos seus efetivos animais, todas as obrigações legais, em termos sanitários, através dos serviços de uma Organização de Produtores Pecuários (OPP) que opere no concelho.
 
-d) Estarem inscritos nos Livros Genealógicos da Raça Ovina Churra Mondegueira ou da Raça Ovina Churra da Terra Quente (apenas os candidatos à ajuda referida na alínea c) do Artigo 6.º).
+d) Estarem inscritos nos Livros [nome] ou da Raça Ovina Churra da Terra Quente (apenas os candidatos à ajuda referida na alínea c) do Artigo 6.º).
 
 e) Possuir o REAP (Registo do Exercício da Atividade Pecuária) atualizado, de acordo com a legislação em vigor à data do pedido, ou apresentar comprovativo válido que iniciou o processo de registo.
 
@@ -167,7 +169,7 @@ a) Bovinos: 10,00 (euro) (dez euros) por cada animal;
 
 b) Ovinos e Caprinos (raças indeterminadas): 3,00 (euro) (três euros) por cada animal;
 
-c) Ovinos das raças Churra Mondegueira ou Churra da Terra Quente, inscritas nos respetivos Livros Genealógicos: 6,00(euro) (seis euros) por cada animal.
+c) Ovinos das raças Churra [nome] ou Churra da Terra Quente, inscritas nos respetivos Livros Genealógicos: 6,00(euro) (seis euros) por cada animal.
 
 ###### Artigo 7.º — Fiscalização
 

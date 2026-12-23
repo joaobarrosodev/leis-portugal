@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1030/2009
 
-Por ter saído com inexactidão o [Despacho n.º 7678/2009](https://diariodarepublica.pt/dr/detalhe/despacho/7678-2009-2123909), publicado no Diário da República, 2.ª Série, n.º 53, de 17 de Março de 2009, relativo à concessão a Paulo Adriano Garcia Taipa licença especial para o exercício de funções transitórias na Região Administrativa Especial de Macau, rectifica-se onde se lê:
+Por ter saído com inexactidão o [Despacho n.º 7678/2009](https://diariodarepublica.pt/dr/detalhe/despacho/7678-2009-2123909), publicado no Diário da República, 2.ª Série, n.º 53, de 17 de Março de 2009, relativo à concessão a [nome] licença especial para o exercício de funções transitórias na Região Administrativa Especial de Macau, rectifica-se onde se lê:
 
 "pelo período de um ano, com efeitos a 1 de Janeiro de 2009".
 

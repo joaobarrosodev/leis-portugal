@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Tendo-se verificado um erro na publicação no Diário da República, 2.ª séri
 
 B - Estrutura Curricular e Plano de Estudos (Formulário)
 
-1 - Estabelecimento de ensino: Escola Superior de Educação Jean Piaget de Arcozelo.
+1 - Estabelecimento de ensino: Escola Superior de Educação [nome].
 
 2 - Unidade orgânica (faculdade, escola, instituto, etc.): não aplicável.
 
@@ -118,7 +120,7 @@ QUADRO N.º 1
 
 11 - Plano de estudos:
 
-Escola Superior de Educação Jean Piaget de Arcozelo
+Escola Superior de Educação [nome]
 
 Tecnologias de Informação e Comunicação - área de especialização em Comunicação Multimédia
 

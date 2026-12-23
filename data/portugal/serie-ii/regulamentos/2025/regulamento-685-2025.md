@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -389,6 +391,6 @@ Nome do Agente Local, no lado no lado direito superior, na frente (facultativo);
 
 Logotipo da Unidade Local de Proteção Civil com 8 cm de diâmetro, estampado a cores, colocado, centrado na zona superior, nas costas;
 
-Designação: UNIDADE LOCAL DE PROTEÇÃO CIVIL e CAMPO DE OURIQUE, em duas linhas, estampada a preto, com altura máxima de 2 cm, em Gill Sans MT bold tamanho 14, colocado centrado na zona superior, abaixo do logótipo ULPC, nas costas.
+Designação: UNIDADE LOCAL DE PROTEÇÃO CIVIL e CAMPO DE OURIQUE, em duas linhas, estampada a preto, com altura máxima de 2 cm, em [nome] bold tamanho 14, colocado centrado na zona superior, abaixo do logótipo ULPC, nas costas.
 
 319092862

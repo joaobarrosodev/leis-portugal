@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ Por ter sido publicado com inexatidão o Despacho n.º 7832/2024, no Diário da 
 
 Onde se lê:
 
-"[...] Jorge Luís Mouta Rodrigues Caldeira, em regime de tempo parcial 65 % no período de 12/02/2024 a 05/07/2024;
+"[...] [nome], em regime de tempo parcial 65 % no período de 12/02/2024 a 05/07/2024;
 
-Sandra Raquel Pinto Alves, em regime de tempo parcial 30 % no período de 12/02/2024 a 05/07/2024."
+[nome], em regime de tempo parcial 30 % no período de 12/02/2024 a 05/07/2024."
 
 deve ler-se:
 
-"[...] Jorge Luís Mouta Rodrigues Caldeira, em regime de tempo parcial 65 % no período de 12/02/2024 a 05/07/2024;"
+"[...] [nome], em regime de tempo parcial 65 % no período de 12/02/2024 a 05/07/2024;"
 
 16 de setembro de 2024. - O Presidente, João Miguel Raimundo Peres Moutão.
 

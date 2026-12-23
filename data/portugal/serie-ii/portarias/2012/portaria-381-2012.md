@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,13 +110,13 @@ Quadro de Oficiais PILAV
 
 Coronel:
 
-TCOR PILAV ADCN 074398-E, João Manuel Cardeiro Caldas - DELNATO
+TCOR PILAV ADCN [número], [nome] - DELNATO
 
-TCOR PILAV ADCN 074378-L, Armando José Bispo dos Santos - MILREP
+TCOR PILAV ADCN [número], [nome] - MILREP
 
-TCOR PILAV Q 074376-D, Helder Nelson Martins Benício da Silva Rebelo - BA11
+TCOR PILAV Q [número], [nome] - BA11
 
-Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o último preenche a vaga em aberto pela passagem à situação de reserva do COR 062310-F José Manuel Batista, verificada em 20 de fevereiro de 2012.
+Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o último preenche a vaga em aberto pela passagem à situação de reserva do COR [número] [nome], verificada em 20 de fevereiro de 2012.
 
 Contam a antiguidade desde 20 de fevereiro de 2012.
 
@@ -122,6 +124,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-7 de agosto de 2012. - O Chefe do Estado-Maior, em exercício de funções, Victor Manuel Lourenço Morato, TGEN/PILAV.
+7 de agosto de 2012. - O Chefe do Estado-Maior, em exercício de funções, [nome], TGEN/PILAV.
 
 206319875

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:807818:por
 title: Portaria n.º 716/2007
 short_title: null
-summary: Classificação, como bem de interesse público, de uma pintura a óleo representando D. João VI
+summary: Classificação, como bem de interesse público, de uma pintura a óleo representando [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ Considerando o disposto no n.º 2 do artigo 28.º da [Lei n.º 107/2001](https:/
 
 1 - A classificação da peça a seguir identificada como bem de interesse público:
 
-Retrato de D. João VI;
+[nome];
 
 Matéria/técnica - óleo sobre tela;
 
-Autor - Albertus Jacob Frans Gregorius (1774-1853);
+Autor - [nome] (1774-1853);
 
 Datação - século XIX;
 
 Dimensões - 117 cm (altura) x 85 cm (largura).
 
-Pintura a óleo sobre tela, representando D. João VI, a mais de meio corpo, voltado a três quartos à esquerda, em pose de grande aparato. O monarca apresenta-se condecorado com a banda e placa das três ordens militares, a placa da Ordem Militar da Torre e Espada, a banda e placa de Carlos III de Espanha; ao pescoço, o Tosão de Ouro. A mão esquerda repousa na parte inferior do punho de um espadim em ouro que traz à cintura. D. João VI aponta com a mão direita para um globo terrestre, aí implicando a localização de Portugal, colocado sobre a mesa em conjunto com o ceptro com a esfera armilar e a Coroa Real. Assinado "Gregorius", no canto inferior direito.
+Pintura a óleo sobre tela, representando [nome], a mais de meio corpo, voltado a três quartos à esquerda, em pose de grande aparato. O monarca apresenta-se condecorado com a banda e placa das três ordens militares, a placa da Ordem Militar da Torre e Espada, a banda e placa de [nome]; ao pescoço, o Tosão de Ouro. A mão esquerda repousa na parte inferior do punho de um espadim em ouro que traz à cintura. [nome] aponta com a mão direita para um globo terrestre, aí implicando a localização de Portugal, colocado sobre a mesa em conjunto com o ceptro com a esfera armilar e a Coroa Real. Assinado "[nome]", no canto inferior direito.
 
 2 - A pintura referida no número anterior integra o acervo do Museu do Palácio Nacional da Ajuda, com o número de inventário 57 035.
 

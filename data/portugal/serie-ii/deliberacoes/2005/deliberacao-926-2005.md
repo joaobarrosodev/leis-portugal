@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ validation:
 
 # Deliberação n.º 926/2005
 
-Deliberação n.º 926/2005. - A empresa Celltech Pharmaceuticals Ltd. é titular da autorização de introdução no mercado (AIM) do medicamento Beclometasona Clickhaler Medeva Pharma, pó para inalação a 50 mg/dose, 100 mg/dose e 250 mg/dose, consubstanciada na autorização com os registos n.os 2972685, 2972784 e 2972883, concedida em 9 de Setembro de 1999, e para a qual solicitou a revogação das respectivas AIM.
+Deliberação n.º 926/2005. - A empresa [nome]. é titular da autorização de introdução no mercado (AIM) do medicamento [nome], pó para inalação a 50 mg/dose, 100 mg/dose e 250 mg/dose, consubstanciada na autorização com os registos n.os [número], 2972784 e 2972883, concedida em 9 de Setembro de 1999, e para a qual solicitou a revogação das respectivas AIM.
 
-Assim, nos termos das disposições conjugadas do artigo 15.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, com a redacção introduzida pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Beclometasona Clickhaler Medeva Pharma, pó para inalação a 50 mg/dose, 100 mg/dose e 250 mg/dose, e em consequência anular os respectivos registos no INFARMED, devendo os serviços competentes actuar em conformidade com a presente deliberação, praticando todos os actos conducentes à sua plena concretização.
+Assim, nos termos das disposições conjugadas do artigo 15.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, com a redacção introduzida pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome], pó para inalação a 50 mg/dose, 100 mg/dose e 250 mg/dose, e em consequência anular os respectivos registos no INFARMED, devendo os serviços competentes actuar em conformidade com a presente deliberação, praticando todos os actos conducentes à sua plena concretização.
 
 9 de Junho de 2005. - O Conselho de Administração: Rui Santos Ivo, presidente - António Faria Vaz, vice-presidente.

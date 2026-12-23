@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 1270/2006
 
-Por deliberação do conselho de administração do Hospital de D. Estefânia de 20 de Julho de 2006, foi autorizada a licença sem vencimento por 90 dias de Vítor Manuel Cunha Lisboa, técnico de informática do grau I, nível 2, pertencente ao quadro de pessoal deste Hospital, nos termos do n.º 1 do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 Agosto, com início em 23 de Agosto de 2006.
+Por deliberação do conselho de administração do Hospital de D. Estefânia de 20 de Julho de 2006, foi autorizada a licença sem vencimento por 90 dias de [nome], técnico de informática do grau I, nível 2, pertencente ao quadro de pessoal deste Hospital, nos termos do n.º 1 do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 Agosto, com início em 23 de Agosto de 2006.
 
 9 de Agosto de 2006. - A Vogal Executiva, Ana Cristina Andrade.

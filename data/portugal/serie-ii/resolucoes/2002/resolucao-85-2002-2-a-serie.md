@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -72,8 +74,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:1843050:por
-  label: "Exonerado o licenciado Arnaldo José Pinto de Oliveira Pimentel pela RES.71/2003(2ªSérie).10.10.2003.PCM, DR.IIS\
-    \ [254] de 03.11.2003\0\0"
+  label: "Exonerado o licenciado [nome] pela RES.71/2003(2ªSérie).10.10.2003.PCM, DR.IIS [254] de 03.11.2003\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/71-2003-1843050
   date: '2002-12-21'
 - type: cites
@@ -108,7 +109,7 @@ Resolução n.º 85/2002 (2.ª série). - Nos termos do n.º 1 do artigo 11.º d
 
 Os membros do conselho de gerência foram nomeados pelas resoluções, do Conselho de Ministros, n.os 120/2000 (2.ª série), de 8 de Setembro, e 115/2001 (2.ª série), de 13 de Setembro.
 
-O Conselho de Ministros, em 7 de Novembro de 2002, aprovou uma resolução pela qual exonerou, a seu pedido, o licenciado Eduardo Martinho Rosado Chalrito do cargo de vogal do conselho de gerência do Metropolitano de Lisboa, E. P., com efeitos a partir de 1 de Outubro de 2002.
+O Conselho de Ministros, em 7 de Novembro de 2002, aprovou uma resolução pela qual exonerou, a seu pedido, o licenciado [nome] do cargo de vogal do conselho de gerência do Metropolitano de Lisboa, E. P., com efeitos a partir de 1 de Outubro de 2002.
 
 Neste contexto, torna-se necessário proceder à nomeação de novo vogal para o conselho de gerência.
 
@@ -118,7 +119,7 @@ Assim:
 
 Nos termos das alíneas d) e e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Habitação, o licenciado Arnaldo José Pinto de Oliveira Pimentel no cargo de vogal do conselho de gerência do Metropolitano de Lisboa, E. P., para um mandato de três anos.
+1 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Habitação, o licenciado [nome] no cargo de vogal do conselho de gerência do Metropolitano de Lisboa, E. P., para um mandato de três anos.
 
 2 - A presente resolução produz efeitos a partir da data da sua aprovação.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 84/2001
 
-Deliberação n.º 84/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento (INFARMED), na sua sessão de 24 de Novembro de 2000 (acta n.º 34/CA/2000), analisada a proposta/DSFIF/311, de 24 de Novembro de 2000, da Comissão de Avaliação de Transferências de Farmácias, relativa ao pedido de transferência da Farmácia Liberal, sita na Avenida da Liberdade, 219, na cidade de Lisboa, formulado em 18 de Julho de 2000, ouvida a ARS e as Câmaras Municipais competentes, deliberou autorizar a sua transferência conforme proposto, para a Rua de Maria Matos, 16, loja esquerda, localidade de Mem Martins, freguesia de Algueirão-Mem Martins, concelho de Sintra, distrito de Lisboa, nos termos do disposto nos n.os 1.º a 6.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro.
+Deliberação n.º 84/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento (INFARMED), na sua sessão de 24 de Novembro de 2000 (acta n.º 34/CA/2000), analisada a proposta/DSFIF/311, de 24 de Novembro de 2000, da Comissão de Avaliação de Transferências de Farmácias, relativa ao pedido de transferência da Farmácia Liberal, sita na Avenida [morada], na cidade de Lisboa, formulado em 18 de Julho de 2000, ouvida a ARS e as Câmaras Municipais competentes, deliberou autorizar a sua transferência conforme proposto, para a Rua [morada], loja esquerda, localidade de Mem Martins, freguesia de Algueirão-Mem Martins, concelho de Sintra, distrito de Lisboa, nos termos do disposto nos n.os 1.º a 6.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro.
 
 20 de Dezembro de 2000. - Pelo Conselho de Administração, o Presidente, Miguel Andrade.

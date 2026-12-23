@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ Onde se lê:
 
 «1 - Delego a competência para a prática dos seguintes atos desde que, em todos os casos, esteja assegurada a prévia cabimentação orçamental, nos seguintes Diretores das Unidades Orgânicas do Instituto:
 
-Prof.ª Doutora Cristina Maria Gomes da Silva - Escola Superior de Educação.»
+Prof.ª [nome] - Escola Superior de Educação.»
 
 deve ler-se:
 
 «1 - Delego a competência para a prática dos seguintes atos desde que, em todos os casos, esteja assegurada a prévia cabimentação orçamental, nos seguintes diretores das unidades orgânicas do instituto:
 
-Professor Doutor João Paulo Rodrigues Pires - Escola Superior de Educação.»
+Professor Doutor [nome] - Escola Superior de Educação.»
 
 25 de fevereiro de 2025. - A Presidente, Prof.ª Doutora Ângela Lemos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1040/2004
 
-Deliberação n.º 1040/2004. - Nos termos do protocolo de cooperação entre a Universidade de Lisboa e as Escolas Superiores de Enfermagem de Artur Ravara, Calouste Gulbenkian de Lisboa, Francisco Gentil e Maria Fernanda Resende e pela deliberação n.º 2/2004, da comissão científica do senado de 26 de Janeiro de 2004, é aprovado o seguinte programa de doutoramento em Enfermagem:
+Deliberação n.º 1040/2004. - Nos termos do protocolo de cooperação entre a Universidade de Lisboa e as Escolas Superiores de Enfermagem de [nome], Calouste Gulbenkian de Lisboa, [nome] e pela deliberação n.º 2/2004, da comissão científica do senado de 26 de Janeiro de 2004, é aprovado o seguinte programa de doutoramento em Enfermagem:
 
 ###### Artigo 1.º
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1121366:por
 title: Despacho (extracto) n.º 3913/2009
 short_title: null
-summary: Renovação do contrato de Cândida Elisa Pereira da Silva como assistente
+summary: Renovação do contrato de [nome] como assistente
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Despacho (extracto) n.º 3913/2009
 
-Por despacho do Vice -Presidente, proferido por delegação de competências: Cândida Elisa Pereira da Silva - renovado o contrato administrativo de provimento como Assistente, da Escola Superior de Estudos Industriais e de Gestão, com efeitos a partir de 2008-10-10 e validade até 2011-10 -09.
+Por despacho do Vice -Presidente, proferido por delegação de competências: [nome] - renovado o contrato administrativo de provimento como Assistente, da Escola Superior de Estudos Industriais e de Gestão, com efeitos a partir de 2008-10-10 e validade até 2011-10 -09.
 
 24 de Janeiro de 2009. - O Vice-Presidente, José Freitas Santos.

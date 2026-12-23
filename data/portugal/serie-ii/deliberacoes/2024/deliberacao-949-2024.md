@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:873052470:por
 title: Deliberação n.º 949/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Ana Maria Duarte Serejo no cargo de chefe da Divisão de Investimento do Interior,
-  da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe da Divisão de Investimento do Interior, da Comissão
+  de Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 07/03/2024, deliberou:
 
-1 - Nomear em regime de substituição Ana Maria Duarte Serejo, no cargo de Chefe da Divisão de Investimento do Interior.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe da Divisão de Investimento do Interior.
 
 2 - A nomeada possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,36 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota curricular
 
-1 - Dados biográficos:
-
-Nome: Ana Maria Duarte Serejo; Data de nascimento: [data];
-
-2 - Habilitações literárias:
-
-Licenciatura em Ciências Agrárias, Escola Superior Agrária de Castelo Branco, 2001;
-
-Bacharelato em Produção Agrícola, Escola Superior Agrária de Castelo Branco, 1990;
-
-Programa de Formação em Gestão Pública (FORGEP), Instituto Nacional de Administração, 2009.
-
-3 - Experiência profissional:
-
-Desde 21 de fevereiro de 2017 - Diretora de Serviços de Investimento da Direção Regional de Agricultura e Pescas do Centro;
-
-De 15 de setembro de 2008 a 20 de fevereiro de 2017 - Chefe de Divisão de Controlo da Direção Regional de Agricultura e Pescas do Centro;
-
-De 2007 a 2008 - Funções de enquadramento técnico e apoio ao Gabinete do Diretor Regional da DRAP Centro;
-
-De 1989 a 2007 - Técnico Superior com funções de supervisão/coordenação no condicionamento da cultura da vinha e com responsabilidade no acompanhamento das candidaturas ao Regime de Apoio à Reconversão e Reestruturação da Vinha, na Direção de Serviços de Agricultura da Direção Regional de Agricultura da Beira Interior. Participação em ações de experimentação e demonstração I&D, no setor vitícola e frutícola;
-
-De 1988 a 1989 - Docente do ensino secundário, lecionou a disciplina de Matemática - 7.º e 10.º anos de escolaridade.
-
-4 - Formação profissional:
-
-Frequentou inúmeros cursos de formação profissional, congressos, seminários e webinars, como participante e como oradora;
-
-Orientou estágios profissionais e organizou várias sessões de promoção e divulgação dos fundos públicos FEADER e FEAMP, com maior relevância do Programa de Desenvolvimento Rural 2014-2020 (PDR2020) e do Programa Operacional Mar2020.
-
-Integrou e é membro ativo de diversas redes colaborativas.
+[…]
 
 317753065

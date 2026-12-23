@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:206347161:por
 title: Despacho n.º 986/2023
 short_title: null
-summary: Procede à designação da licenciada Ana Patrícia de Barros Marques Costa como subcoordenadora do subgrupo responsável
-  pela capacidade operacional de concentração de serviços no âmbito da reforma funcional e orgânica da Administração Pública
+summary: Procede à designação da licenciada [nome] como subcoordenadora do subgrupo responsável pela capacidade operacional
+  de concentração de serviços no âmbito da reforma funcional e orgânica da Administração Pública
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ Por seu turno, a alínea b) do n.º 5 do mencionado despacho prevê que o grupo 
 
 Assim, nos termos do estatuído nas disposições conjugadas da alínea a) do n.º 2, da alínea b) do n.º 5, e do n.º 8 do [Despacho n.º 14408/2022](https://diariodarepublica.pt/dr/detalhe/despacho/14408-2022-204852270), de 16 de dezembro, do n.º 5 do artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de janeiro, na sua atual redação aplicável por remissão do n.º 9 do mesmo artigo, do n.º 1, in fine, do artigo 155.º e da alínea a) do n.º 2 do artigo 156.º, ambas do Código do Procedimento Administrativo, determino o seguinte:
 
-1 - A designação, em regime de comissão de serviço, da licenciada Ana Patrícia de Barros Marques Costa como subcoordenadora do subgrupo responsável por desenvolver a capacidade operacional de concentração de serviços, previsto na alínea a) do n.º 2 do [Despacho n.º 14408/2022](https://diariodarepublica.pt/dr/detalhe/despacho/14408-2022-204852270), de 16 de dezembro, ao qual compete promover a melhor utilização do espaço disponível, assegurar as condições técnicas e de segurança, bem como o equipamento adequado ao desempenho da atividade de cada serviço instalado.
+1 - A designação, em regime de comissão de serviço, da licenciada [nome] como subcoordenadora do subgrupo responsável por desenvolver a capacidade operacional de concentração de serviços, previsto na alínea a) do n.º 2 do [Despacho n.º 14408/2022](https://diariodarepublica.pt/dr/detalhe/despacho/14408-2022-204852270), de 16 de dezembro, ao qual compete promover a melhor utilização do espaço disponível, assegurar as condições técnicas e de segurança, bem como o equipamento adequado ao desempenho da atividade de cada serviço instalado.
 
 2 - A designação ora efetuada fundamenta-se na experiência profissional da designada e na reconhecida aptidão para o exercício do respetivo cargo, conforme se pode alcançar da leitura da nota curricular publicada em anexo ao presente despacho e que dele faz parte integrante.
 
@@ -107,22 +109,6 @@ Assim, nos termos do estatuído nas disposições conjugadas da alínea a) do n.
 
 Nota curricular
 
-I - Dados biográficos:
-
-Nome: Ana Patrícia de Barros Marques Costa.
-
-Data e local de nascimento: 20-06-1975, Lisboa.
-
-II - Habilitações e atividade académica:
-
-Licenciada em Arquitetura pela Faculdade de Arquitetura da Universidade Técnica de Lisboa [1999] e Mestre em Estudos Curatoriais [dissertação A Arquitectura em Exposição] pela Faculdade de Belas Artes da Universidade de Lisboa [2009]. Ainda como estudante, foi bolseira Erasmus na École Nationale Supérieure d'Architecture de Paris La Villette [1998] e venceu o prémio Arquitetura Jov'Arte 97 da Câmara Municipal de Loures.
-
-III - Percurso profissional:
-
-Iniciou a atividade profissional em 1999, no escritório holandês De Zwarte Hond, em Rotterdam e em 2000 inicia a colaboração no escritório Aires Mateus e Associados, em Lisboa, que deixa 10 anos depois, já como coordenadora de projeto.
-
-Depois de um período em regime independente, com colaborações variadas e interdisciplinares, em 2010 funda o atelier Site Specific - Arquitectura, Lda., em parceria com o arquiteto João Paulo Costa, onde têm desenvolvido projetos em diferentes áreas de trabalho, sempre com uma visão transversal do trabalho do arquiteto, como a que a levou a coordenar o evento Lisboa Open House, programado pela Trienal de Arquitetura de Lisboa, em 2012 e 2013.
-
-O trabalho da equipa tem ganhado diversos prémios e nomeações nacionais e internacionais e fez parte da representação nacional na Bienal de Arquitetura de Belgrado BINA, Lisbon Acts, em 2018.
+[…]
 
 316054032

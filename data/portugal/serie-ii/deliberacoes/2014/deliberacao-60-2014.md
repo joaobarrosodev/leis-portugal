@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1274321:por
 title: Deliberação n.º 60/2014
 short_title: null
-summary: Delegação de competências do Conselho de Gestão do Instituto Politécnico de Leiria no presidente, Nuno André Oliveira
-  Mangas Pereira, e no vice-presidente, João Paulo dos Santos Marques, no período de 23 a 31 de dezembro de 2013 e nos dias
-  2 e 3 de janeiro de 2014
+summary: Delegação de competências do Conselho de Gestão do Instituto Politécnico de Leiria no presidente, [nome], e no vice-presidente,
+  [nome], no período de 23 a 31 de dezembro de 2013 e nos dias 2 e 3 de janeiro de 2014
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,7 +147,7 @@ f) O disposto no artigo 23.º do [Decreto-Lei n.º 155/92](https://diariodarepub
 
 g) As normas constantes dos artigos 35.º a 41.º do Código do Procedimento Administrativo;
 
-O Conselho de Gestão do Instituto Politécnico de Leiria, reunido em 19 de dezembro de 2013, deliberou delegar no Presidente, Professor Nuno André Oliveira Mangas Pereira, no período de 23 a 27 de dezembro de 2013 e nos dias 2 e 3 de janeiro de 2014, e no Vice-Presidente, Professor João Paulo dos Santos Marques, nos dias 30 e 31 de dezembro de 2013, a competência para autorizar despesas e pagamentos até ao limite legalmente atribuído ao Conselho de Gestão.
+O Conselho de Gestão do Instituto Politécnico de Leiria, reunido em 19 de dezembro de 2013, deliberou delegar no Presidente, Professor [nome], no período de 23 a 27 de dezembro de 2013 e nos dias 2 e 3 de janeiro de 2014, e no Vice-Presidente, Professor [nome], nos dias 30 e 31 de dezembro de 2013, a competência para autorizar despesas e pagamentos até ao limite legalmente atribuído ao Conselho de Gestão.
 
 A presente deliberação produz efeitos desde a data da sua assinatura.
 

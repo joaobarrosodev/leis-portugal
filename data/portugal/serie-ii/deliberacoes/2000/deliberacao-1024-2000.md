@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1024/2000
 
-Deliberação n.º 1024/2000. - O conselho administrativo da Escola Superior Agrária do Instituto Politécnico de Viseu, na sua reunião de 19 de Julho de 2000, deliberou, nos termos do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Julho, conjugado com os artigos 35.º e 40.º do Código do Procedimento Administrativo, delegar competências para autorizar despesas com a aquisição de bens e serviços até ao montante de 1000 contos no engenheiro Pedro Rodrigues, presidente do conselho directivo da Escola Superior Agrária.
+Deliberação n.º 1024/2000. - O conselho administrativo da Escola Superior Agrária do Instituto Politécnico de Viseu, na sua reunião de 19 de Julho de 2000, deliberou, nos termos do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Julho, conjugado com os artigos 35.º e 40.º do Código do Procedimento Administrativo, delegar competências para autorizar despesas com a aquisição de bens e serviços até ao montante de 1000 contos no engenheiro [nome], presidente do conselho directivo da Escola Superior Agrária.
 
 Consideram-se ratificadas as autorizações dadas pelo presidente do conselho directivo desde 19 de Julho de 2000.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1794/2001 - AP. - Por deliberação do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência de 6 de Setembro de 2001:
 
-Isabel Maria de Assunção Lucas, Susete Faria Alves Rodrigues, Maria Albertina Ribeiro da Conceição Carrilho, Carlos Manuel da Silva Abrantes Massano, Ana Maria Gouveia Amaral de Azevedo e Moura, Licínia Maria André Travesso Madail, Ana Maria de Sousa Monteiro André e Cláudia Regina Jordão da Fonseca Teixeira, assistentes administrativas do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência - promovidas, precedendo concurso, à categoria de assistentes administrativas principais da carreira de assistente administrativo do mesmo quadro, considerando-se exoneradas do cargo anterior, com efeitos à data de início de funções. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], assistentes administrativas do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência - promovidas, precedendo concurso, à categoria de assistentes administrativas principais da carreira de assistente administrativo do mesmo quadro, considerando-se exoneradas do cargo anterior, com efeitos à data de início de funções. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 11 de Setembro de 2001. - Pela Presidente, a Vogal, Adelaide Maria Carvalho China.

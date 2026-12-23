@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -530,13 +532,13 @@ Lisboa, 5 de setembro de 2019.
 
 Pelo Empregador Público:
 
-José António Borges, Presidente da Junta de Freguesia de Alvalade.
+[nome], Presidente da Junta de Freguesia de Alvalade.
 
 Pela Associação Sindical:
 
-José Vítor Reis, na qualidade de Mandatário do Sindicato dos Trabalhadores do Município de Lisboa.
+[nome], na qualidade de Mandatário do Sindicato dos Trabalhadores do Município de Lisboa.
 
-Delfino Navalho Serras, na qualidade de Mandatário do Sindicato dos Trabalhadores do Município de Lisboa.
+[nome], na qualidade de Mandatário do Sindicato dos Trabalhadores do Município de Lisboa.
 
 Depositado em 10 de outubro de 2019, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 78/2019, a fls. 14 do Livro n.º 3.
 

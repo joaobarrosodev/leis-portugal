@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Delegação de competências na Diretora do Unide-IUL
 
-I - Nos termos do disposto no n.º 6 do artigo 34.º dos Estatutos do ISCTE-IUL, aprovados pelo [Despacho Normativo n.º 11/2011](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/11-2011-3227400), de 14 de abril, e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, na redação conferida pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, e para efeitos do disposto no n.º 2 do artigo 60.º dos Estatutos do ISCTE-IUL e nos artigos 4.º e 5.º do Regulamento do Unide-IUL, o Conselho de Gestão delega, sem prejuízo do poder de avocação e revogação e sem possibilidade de subdelegação, na Diretora da Unidade de Investigação em Desenvolvimento Empresarial, Prof.ª Doutora Silvia Agostinho Silva, competências para, sem prejuízo de outras que venham a ser-lhe atribuídas:
+I - Nos termos do disposto no n.º 6 do artigo 34.º dos Estatutos do ISCTE-IUL, aprovados pelo [Despacho Normativo n.º 11/2011](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/11-2011-3227400), de 14 de abril, e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, na redação conferida pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, e para efeitos do disposto no n.º 2 do artigo 60.º dos Estatutos do ISCTE-IUL e nos artigos 4.º e 5.º do Regulamento do Unide-IUL, o Conselho de Gestão delega, sem prejuízo do poder de avocação e revogação e sem possibilidade de subdelegação, na Diretora da Unidade de Investigação em Desenvolvimento Empresarial, Prof.ª [nome], competências para, sem prejuízo de outras que venham a ser-lhe atribuídas:
 
 1) Autorizar despesas, no âmbito do seu orçamento próprio, nos termos da lei, dos Estatutos e dos regulamentos e procedimentos em vigor, para a execução de programas ou projetos de investigação, desenvolvimento e inovação, de programas de doutoramento ou de contratos de prestação de serviços celebrados com o ISCTE-IUL cuja execução esteja a seu cargo, até ao montante fixado para o escalão IV indicado na tabela em anexo, nas seguintes rúbricas:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 535/2004. - Por deliberação da comissão coordenadora do conselho científico desta Faculdade de 31 de Março de 2004:
 
-Mestre José Alberto da Silva Freitas, assistente - concedida dispensa do serviço docente no período de 2 de Janeiro de 2004 a 1 de Janeiro de 2007.
+Mestre [nome], assistente - concedida dispensa do serviço docente no período de 2 de Janeiro de 2004 a 1 de Janeiro de 2007.
 
 7 de Abril de 2004. - O Director, José Manuel Amarante.

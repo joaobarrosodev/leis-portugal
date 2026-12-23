@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,18 +86,18 @@ validation:
 
 Deliberação n.º 557/2004. - Por deliberação de 11 de Março de 2004 do conselho de administração deste Centro:
 
-António Mendes Coelho, enfermeiro-chefe, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Abril de 2004, pelo período de um ano.
+[nome], enfermeiro-chefe, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Abril de 2004, pelo período de um ano.
 
-Maria Filomena Ribeiro Monteiro, enfermeira especialista, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Abril de 2004, pelo período de um ano.
+[nome], enfermeira especialista, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Abril de 2004, pelo período de um ano.
 
-Maria João Tocantins Pais Figueiredo, enfermeira especialista, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Abril de 2004, pelo período de seis meses.
+[nome], enfermeira especialista, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Abril de 2004, pelo período de seis meses.
 
 Por deliberação de 15 de Março de 2004 do conselho de administração deste Centro:
 
-António Alfonso Rodrigues Tavares, enfermeiro especialista, nível 2, do quadro deste Centro - autorizado a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Abril de 2004, pelo período de três meses.
+[nome], enfermeiro especialista, nível 2, do quadro deste Centro - autorizado a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Abril de 2004, pelo período de três meses.
 
-Anunciação Ferreira Dionísio, Cristina Maria Ramos Oliveira, Fernando Manuel Trindade Coelho Rego, Isabel Maria Pinto Lopes, Isaura Silva Pereira Rangel, Maria Isabel Matos Vilhena Sustelo Rosa e Maria Manuela Pereira Ricardo Pires Garimpo, enfermeiros graduados, nível 1, do quadro deste Centro - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Abril de 2004, pelo período de três meses.
+[nome], [nome], [nome], [nome], [nome], [nome], enfermeiros graduados, nível 1, do quadro deste Centro - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Abril de 2004, pelo período de três meses.
 
-Paula Cristina Cabral Esteves, enfermeira, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Abril de 2004, pelo período de três meses.
+[nome], enfermeira, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Abril de 2004, pelo período de três meses.
 
 12 de Abril de 2004. - O Administrador Hospitalar, Carlos Gante.

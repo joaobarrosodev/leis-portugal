@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1242/2003. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 17 de Julho de 2003:
 
-Júlio Rodrigues Correia e Luís Pedro Pires Cardoso, enfermeiros graduados, do quadro de pessoal do extinto Hospital de São Teotónio - Viseu - nomeados, precedendo concurso público, enfermeiros-especialistas, da área de saúde mental e psiquiátrica, da carreira de enfermagem, do quadro de pessoal deste mesmo Hospital, por urgência de serviço, com efeitos a partir de 18 de Julho de 2003 e exonerados na mesma data do lugar de enfermeiros graduados, em que se encontravam providos. (Isento de visto do Tribunal de Contas.)
+[nome], enfermeiros graduados, do quadro de pessoal do extinto Hospital de São Teotónio - Viseu - nomeados, precedendo concurso público, enfermeiros-especialistas, da área de saúde mental e psiquiátrica, da carreira de enfermagem, do quadro de pessoal deste mesmo Hospital, por urgência de serviço, com efeitos a partir de 18 de Julho de 2003 e exonerados na mesma data do lugar de enfermeiros graduados, em que se encontravam providos. (Isento de visto do Tribunal de Contas.)
 
 29 de Julho de 2003. - Pelo Conselho de Administração, o Administrador-Delegado, António Domingues Ferreira Guiné.

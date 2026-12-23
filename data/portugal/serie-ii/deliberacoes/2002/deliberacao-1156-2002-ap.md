@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,17 +94,17 @@ Autorizada a celebração dos contratos de trabalho a termo certo, por urgente c
 
 Auxiliares de apoio e vigilância:
 
-Alcino Patrício Alves - de 6 de Agosto a 5 de Novembro de 2001.
+[nome] - de 6 de Agosto a 5 de Novembro de 2001.
 
-Álvaro Joaquim Silva - de 6 de Agosto a 5 de Novembro de 2001.
+[nome] - de 6 de Agosto a 5 de Novembro de 2001.
 
-António Miguel Vides dos Santos - de 6 de Agosto a 5 de Novembro de 2001.
+[nome] - de 6 de Agosto a 5 de Novembro de 2001.
 
 Auxiliares de acção médica:
 
-Maria Irene Cecílio Rodrigues Loureiro - de 13 de Agosto a 12 de Novembro de 2001.
+[nome] - de 13 de Agosto a 12 de Novembro de 2001.
 
-Paula Cristina Inácio Vicente Rodrigues - de 1 de Agosto a 31 de Outubro de 2001.
+[nome] - de 1 de Agosto a 31 de Outubro de 2001.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

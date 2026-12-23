@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração de rectificação n.º 162/2009
 
-Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 29494/2008](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/29494-2008-2793109), publicado no Diário da República, 2.ª Série, n.º 222, de 14 de Novembro de 2008, pág. 46830, referente à renovação do contrato da docente Maria de Fátima Florentino Gonçalves Ramalho como Equiparada a Professora Adjunta, rectifica-se que onde se lê "com efeitos reportados a 01-09-2008 até 31-07-2010" deve ler-se: "com efeitos reportados a 01-09-2008 até 31-08-2010".
+Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 29494/2008](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/29494-2008-2793109), publicado no Diário da República, 2.ª Série, n.º 222, de 14 de Novembro de 2008, pág. [número], referente à renovação do contrato da docente [nome] como Equiparada a Professora Adjunta, rectifica-se que onde se lê "com efeitos reportados a 01-09-2008 até 31-07-2010" deve ler-se: "com efeitos reportados a 01-09-2008 até 31-08-2010".
 
 15 de Janeiro de 2009. - O Administrador, Pedro Maria Nogueira Carvalho.

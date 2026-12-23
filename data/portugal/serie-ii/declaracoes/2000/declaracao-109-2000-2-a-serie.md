@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 109/2000 (2.ª série)
 
-Declaração n.º 109/2000 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 03.11.10.06/01-00-PP, em 10 de Março de 2000, uma alteração ao Plano de Pormenor do Vale de Algés, publicado no Diário da República, 2.ª série, n.º 142, de 23 de Junho de 1992.
+Declaração n.º 109/2000 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 03.11.10.06/[número], em 10 de Março de 2000, uma alteração ao Plano de Pormenor do Vale de Algés, publicado no Diário da República, 2.ª série, n.º 142, de 23 de Junho de 1992.
 
 A alteração incidiu apenas sobre a planta de implantação (planta de síntese) a fim de possibilitar a construção da sede da Associação Nacional dos Jovens Empresários, publicando-se em anexo a esta declaração, nos termos da alínea c) do n.º 3 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, a deliberação da Assembleia Municipal de Oeiras de 8 de Novembro de 1994, que aprovou a referida alteração e a versão actualizada da planta de implantação (planta de síntese).
 

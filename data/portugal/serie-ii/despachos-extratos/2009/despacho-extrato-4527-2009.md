@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:932896:por
 title: Despacho (extracto) n.º 4527/2009
 short_title: null
-summary: Precedendo concurso, autorizado o CTFP por tempo indeterminado de Pedro Jorge Richheimer Marta de Sequeira, como
-  professor-coordenador da ESDRM, deste Instituto
+summary: Precedendo concurso, autorizado o CTFP por tempo indeterminado de [nome], como professor-coordenador da ESDRM, deste
+  Instituto
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Despacho (extracto) n.º 4527/2009
 
-Por despacho de 20 de Janeiro de 2009, da Presidente deste Instituto foi a Pedro Jorge Richheimer Marta de Sequeira, precedendo concurso, autorizada a celebração de contrato individual de trabalho em funções públicas, por tempo indeterminado, como Professor Coordenador sem agregação, com um período experimental de 3 anos, em regime de tempo integral e exclusividade, para exercer funções na ESDRM, deste Instituto, com a remuneração correspondente ao escalão 1, índice 220, do estatuto remuneratório do pessoal docente do ensino superior politécnico.(Não carece de visto ou anotação do Tribunal de Contas)
+Por despacho de 20 de Janeiro de 2009, da Presidente deste Instituto foi a [nome], precedendo concurso, autorizada a celebração de contrato individual de trabalho em funções públicas, por tempo indeterminado, como Professor Coordenador sem agregação, com um período experimental de 3 anos, em regime de tempo integral e exclusividade, para exercer funções na ESDRM, deste Instituto, com a remuneração correspondente ao escalão 1, índice 220, do estatuto remuneratório do pessoal docente do ensino superior politécnico.(Não carece de visto ou anotação do Tribunal de Contas)
 
 30 de Janeiro de 2009. - O Administrador, Pedro Maria Nogueira Carvalho.

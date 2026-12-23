@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2122536:por
 title: Declaração n.º 101/2008
 short_title: null
-summary: Punição aplicada ao militar da GNR cabo n.º 1810016, Gabriel Duarte da Silva
+summary: Punição aplicada ao militar da GNR cabo n.º [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 101/2008
 
-Por despacho de SS. Ex.ª o Secretário de Estado Adjunto e da Administração Interna, de 11 de Dezembro de 2007, foi punido com a pena disciplinar de Reforma Compulsiva, por violação do n.º 1, alínea a) e n.º 2, alínea a), do artigo 11.º, n.º 1, e n.º 2, alínea a), do artigo 12.º, n.º1, e n.º 2, alíneas a) e j), do artigo 13.º, o n.º1, e n.º 2, alíneas a) e l), do artigo 14.º, e o n.º 1, e n.º 2, alínea a), do artigo 17.º, todos do RDGNR, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o Cabo n.º 1810016 - Gabriel Duarte da Silva, da Brigada Territorial n.º 2 da Guarda Nacional Republicana.
+Por despacho de SS. Ex.ª o Secretário de Estado Adjunto e da Administração Interna, de 11 de Dezembro de 2007, foi punido com a pena disciplinar de Reforma Compulsiva, por violação do n.º 1, alínea a) e n.º 2, alínea a), do artigo 11.º, n.º 1, e n.º 2, alínea a), do artigo 12.º, n.º1, e n.º 2, alíneas a) e j), do artigo 13.º, o n.º1, e n.º 2, alíneas a) e l), do artigo 14.º, e o n.º 1, e n.º 2, alínea a), do artigo 17.º, todos do RDGNR, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o Cabo n.º [número] - [nome], da Brigada Territorial n.º 2 da Guarda Nacional Republicana.
 
 (Esta Declaração é feita nos termos do n.º 2 do artigo 36 do referido Regulamento).
 

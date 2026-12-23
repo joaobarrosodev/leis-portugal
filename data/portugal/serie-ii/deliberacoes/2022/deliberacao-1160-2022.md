@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:202641377:por
 title: Deliberação n.º 1160/2022
 short_title: null
-summary: Redução de horário (39 h/semana) à assistente graduada hospitalar de anestesiologia Isabel Rodrigues Cadete
+summary: Redução de horário (39 h/semana) à assistente graduada hospitalar de anestesiologia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1160/2022
 
-Por deliberação de 10 de março de 2022 do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., foi autorizado à Assistente Graduada Hospitalar de Anestesiologia Isabel Rodrigues Cadete, do mapa de pessoal do Centro Hospitalar de Cascais, em regime de Cedência de Interesse Público na Unidade Local de Saúde do Litoral Alentejano E. P. E., a redução de uma hora do seu horário semanal, com efeitos a 22/06/2022 (passando para 39 horas semanais) nos termos do artigo 5.º n.º 2 alínea c) do Dec. Lei n.º 266-D/2012 de 31/12. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 10 de março de 2022 do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., foi autorizado à Assistente [nome], do mapa de pessoal do Centro Hospitalar de Cascais, em regime de Cedência de Interesse Público na Unidade Local de Saúde do Litoral Alentejano E. P. E., a redução de uma hora do seu horário semanal, com efeitos a 22/06/2022 (passando para 39 horas semanais) nos termos do artigo 5.º n.º 2 alínea c) do Dec. Lei n.º 266-D/2012 de 31/12. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 2022-09-19. - A Presidente do Conselho de Administração, Catarina Arizmendi Filipe.
 

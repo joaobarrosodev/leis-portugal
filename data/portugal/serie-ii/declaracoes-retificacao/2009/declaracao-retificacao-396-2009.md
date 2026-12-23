@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,6 +103,6 @@ Insolvente: Teleretail - Importação e Exportação, Lda., NIF - 506496163, End
 
 Por ter saído com inexactidão o anúncio 408/09 publicado no Diário da República n.º 12 de 19/01/2009 onde, foi designado o dia onde se lê "6/03/2009, pelas 14 horas", deve ler-se "16-03-2009, pelas 15:00 horas," para a realização da reunião de assembleia de credores.
 
-3 de Fevereiro de 2009. - A Juíza de Direito, Maria de Fátima dos Reis Silva. - O Oficial de Justiça, Carla Stattmiller.
+3 de Fevereiro de 2009. - A Juíza de Direito, [nome]. - O Oficial de Justiça, [nome].
 
 301336438

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:108308924:por
 title: Portaria n.º 349/2017
 short_title: null
-summary: Nomeação do Tenente-Coronel Francisco Júlio Timóteo Thó Madeira Monteiro
+summary: Nomeação do Tenente-Coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: partially_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ validation:
 
 Manda o Governo, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea a) do n.º 1 do artigo 1.º e dos artigos 3.º, 7.º, 8.º e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, alterado pelos Decretos-Leis n.os [95/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-1985-325092), de 3 de abril, e [62/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-1990-332907), de 20 de fevereiro, atendendo ainda o disposto nas das Portarias n.os 606/2009, de 22 de junho, e [496/2013](https://diariodarepublica.pt/dr/detalhe/portaria/496-2013-2433704), de 24 de julho, o seguinte:
 
-1 - Nomear o 03740089 Tenente-coronel MAT Francisco Júlio Timóteo Thó Madeira Monteiro para o cargo "121.200.014 - Oficial de Ligação junto da Missão Permanente de Portugal junto da Organização das Nações Unidas (MPPONU)", na Missão Militar junto da OTAN e UE (MILREP), em Bruxelas, Reino da Bélgica, a desempenhar funções como Conselheiro Militar na MPPONU, em Nova Iorque, Estados Unidos da América, em substituição do 11957487 Tenente-coronel INF Jorge Manuel dos Reis Gamito Torres, que fica exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
+1 - Nomear o [número] Tenente-coronel [nome] para o cargo "121.200.014 - Oficial de Ligação junto da Missão Permanente de Portugal junto da Organização das Nações Unidas (MPPONU)", na Missão Militar junto da OTAN e UE (MILREP), em Bruxelas, Reino da Bélgica, a desempenhar funções como Conselheiro Militar na MPPONU, em Nova Iorque, Estados Unidos da América, em substituição do [número] Tenente-coronel INF [nome], que fica exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
 
 2 - Nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

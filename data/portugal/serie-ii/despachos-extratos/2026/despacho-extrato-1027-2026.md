@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,73 +85,73 @@ validation:
 
 # Despacho (extrato) n.º 1027/2026
 
-Por despacho de 29.08.2025 do Presidente Substituto do Instituto Politécnico de Lisboa (nos termos do n.º 1 do artigo 27.º dos Estatutos do IPL e do artigo 42.º do CPA), Professora Maria Carlos Annes, foram autorizadas as renovações dos contratos de trabalho em funções públicas a termo resolutivo certo com a categoria de Professores Adjuntos Convidados, no período de 01.09.2025 a 31.08.2026, para a Escola Superior de Música, auferindo o vencimento correspondente ao escalão 1 índice 185 da tabela do pessoal do ensino superior politécnico dos seguintes docentes:
+Por despacho de 29.08.2025 do Presidente Substituto do Instituto Politécnico de Lisboa (nos termos do n.º 1 do artigo 27.º dos Estatutos do IPL e do artigo 42.º do CPA), Professora [nome], foram autorizadas as renovações dos contratos de trabalho em funções públicas a termo resolutivo certo com a categoria de Professores Adjuntos Convidados, no período de 01.09.2025 a 31.08.2026, para a Escola Superior de Música, auferindo o vencimento correspondente ao escalão 1 índice 185 da tabela do pessoal do ensino superior politécnico dos seguintes docentes:
 
-Pedro Armando Saglimbeni Munoz, em regime de tempo parcial de 50 %,
+[nome], em regime de tempo parcial de 50 %,
 
-Siphiwe Nandi Onika Mckenzie, em regime de tempo parcial de 60 %,
+[nome], em regime de tempo parcial de 60 %,
 
-Charles Richard Buckley, em regime de tempo parcial de 50 %,
+[nome], em regime de tempo parcial de 50 %,
 
-Elisabeth Joyé, em regime de tempo parcial de 50 %,
+[nome], em regime de tempo parcial de 50 %,
 
-Maria Inês Ferreira Pires de Andrade, em regime de tempo parcial de 60 %,
+[nome], em regime de tempo parcial de 60 %,
 
-António Manuel Gonçalves S. Esteireiro, em regime de dedicação exclusiva,
+[nome], em regime de dedicação exclusiva,
 
-André Carvalho Silva Fernandes, em regime de tempo parcial de 60 %,
+[nome], em regime de tempo parcial de 60 %,
 
-Mário Manuel Barrela da Silva Delgado, em regime de tempo parcial de 60 %,
+[nome], em regime de tempo parcial de 60 %,
 
-Maria João Monteiro Grancha, em regime de tempo parcial de 60 %,
+[nome], em regime de tempo parcial de 60 %,
 
-Varoujan Bartiikian, em regime de tempo parcial 60 %,
+[nome], em regime de tempo parcial 60 %,
 
-Vasco Favião Mendonça, em regime de tempo parcial de 50 %,
+[nome], em regime de tempo parcial de 50 %,
 
-Bernardo José Centeno Moreira, em regime de tempo parcial de 50 %,
+[nome], em regime de tempo parcial de 50 %,
 
-Joana Ferreira dos Santos David, em regime de tempo parcial de 50 %,
+[nome], em regime de tempo parcial de 50 %,
 
-Francisco Xavier Mateus Pereira Lopes Santiago, em regime de tempo parcial de 30 %,
+[nome], em regime de tempo parcial de 30 %,
 
-João Paulo Fernandes de Mendonça Esteves, em regime de tempo parcial de 50 %,
+[nome], em regime de tempo parcial de 50 %,
 
-Ricardo Santos Lopes, em regime de tempo parcial de 50 %,
+[nome], em regime de tempo parcial de 50 %,
 
-Olavo Tengner da Costa Barros, em regime de tempo parcial de 30 %,
+[nome], em regime de tempo parcial de 30 %,
 
-Roberto Erculiani, em regime de tempo parcial de 20 %,
+[nome], em regime de tempo parcial de 20 %,
 
-Pedro Ricardo Monteiro Ribeiro, em regime de tempo parcial de 50 %,
+[nome], em regime de tempo parcial de 50 %,
 
-Alexandra Anne Winspear Simpson, em regime de tempo parcial de 50 %,
+[nome], em regime de tempo parcial de 50 %,
 
-Ana Beatriz Manzanilha de Saglimbeni, em regime de tempo parcial de 60 %,
+[nome], em regime de tempo parcial de 60 %,
 
-André Sousa Machado Coelho da Silva, em regime de tempo parcial de 50 %,
+[nome], em regime de tempo parcial de 50 %,
 
-Ricardo Manuel Santos Ramos, em regime de tempo parcial de 50 %,
+[nome], em regime de tempo parcial de 50 %,
 
-Bruno Alexandre Tavares da Silva Pedroso, em regime de tempo parcial de 50 %,
+[nome], em regime de tempo parcial de 50 %,
 
-José Eduardo Poças Gomes, em regime de tempo parcial de 50 %,
+[nome], em regime de tempo parcial de 50 %,
 
-Manon Dina da Cruz de Oliveira Marques, em regime de tempo integral,
+[nome], em regime de tempo integral,
 
-Gonçalo Rodrigues Silvério Marques, em regime de tempo parcial de 55 %,
+[nome], em regime de tempo parcial de 55 %,
 
-Michel Gal, em regime de tempo parcial de 30 %,
+[nome], em regime de tempo parcial de 30 %,
 
-Nuno António Simões Inácio, em regime de tempo parcial de 50 %,
+[nome], em regime de tempo parcial de 50 %,
 
-Stephen John Mason, em regime de tempo parcial de 60 %,
+[nome], em regime de tempo parcial de 60 %,
 
-Jean Marc Burfin, em regime de tempo parcial de 50 %,
+[nome], em regime de tempo parcial de 50 %,
 
-Rui Marcelino Moreira Martins, em regime de tempo parcial de 20 %,
+[nome], em regime de tempo parcial de 20 %,
 
-Ricardo André Gomes Pereira, em regime de tempo parcial de 60 %.
+[nome], em regime de tempo parcial de 60 %.
 
 23.10.2025. - A Administradora do IPL, Dr.ª Sílvia Sousa Alves.
 

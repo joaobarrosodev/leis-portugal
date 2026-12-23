@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:857145470:por
 title: Deliberação n.º 378/2024
 short_title: null
-summary: Nomeação da licenciada Marisa Filipa André Horta, em regime de substituição, como diretora de serviços de Promoção
-  da Integração e Inclusão das Comunidades Ciganas.
+summary: Nomeação da licenciada [nome], em regime de substituição, como diretora de serviços de Promoção da Integração e Inclusão
+  das Comunidades Ciganas.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 2023, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da licenciada Marisa Filipa André Horta, em regime de substituição, como Diretora de Serviços de Promoção da Integração e Inclusão das Comunidades Ciganas (ROMA), na dependência hierárquica do Departamento para a Igualdade e o Combate ao Racismo, à Xenofobia e à Discriminação da AIMA, I. P.
+1 - Proceder à nomeação da licenciada [nome], em regime de substituição, como Diretora de Serviços de Promoção da Integração e Inclusão das Comunidades Ciganas (ROMA), na dependência hierárquica do Departamento para a Igualdade e o Combate ao Racismo, à Xenofobia e à Discriminação da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Diretora de Serviços de Promoção da Integração e Inclusão das Comunidades Ciganas (ROMA), o cargo de dirigente intermédio de 2.º grau.
 
@@ -111,42 +113,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 ## ANEXO — Nota curricular
 
-Marisa Filipa André Horta, nasceu nas Caldas da Rainha, a 01/12/1979.
-
-Habilitações académicas:
-
-Pós-graduada em Sociologia (2008) pelo Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa (anterior UTL);
-
-Licenciada em Política Social (2002), com especialização em Proteção e Segurança Social, pelo Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa (anterior UTL).
-
-Experiência Profissional:
-
-2017-2023 - coordenadora do Núcleo de Apoio às Comunidades Ciganas - Alto Comissariado para as Migrações, I. P.;
-
-2016-2017 - técnica da Zona Lisboa, Sul e Internacional, do Programa Escolhas (6.ª geração) - Alto Comissariado para as Migrações, I. P.;
-
-2011-2015 - coordenadora do Departamento de Acolhimento e Apoio ao Imigrante - Alto Comissariado para a Imigração e Diálogo Intercultural, I. P./ Alto Comissariado para as Migrações, I. P.;
-
-2008-2011 - gestora do Centro Nacional de Apoio ao Imigrante de Lisboa - Alto Comissariado para a Imigração e Diálogo Intercultural, I. P./ Alto Comissariado para as Migrações, I. P.;
-
-2005-2007 - adjunta da direção do Centro Nacional de Apoio ao Imigrante (CNAI) de Lisboa - Alto Comissariado para a Imigração e Diálogo Intercultural, I. P./ Alto Comissariado para as Migrações, I. P.;
-
-2003-2005 - coordenadora do Gabinete de Acolhimento e Triagem do Centro Nacional de Apoio ao Imigrante (CNAI) de Lisboa - Alto Comissariado para a Imigração e Minorias Étnicas;
-
-2002-2003 - técnica de política social, no Serviço de Provedoria Social do Alto Comissariado para a Imigração e Minorias Étnicas.
-
-Formação Profissional mais relevante:
-
-2023 - Ética e prevenção da corrupção, ACM, I. P.;
-
-2023 - Proteção de dados pessoais, ACM, I. P.;
-
-2023 - SIADAP, Companhia Própria;
-
-2022 - Competências de Liderança e Desenvolvimento Organizacional, ISCTE;
-
-2022 - Literacia sobre Racismo e Discriminação Racial, INA;
-
-2021 - 15.º Curso FORGEP - Formação em Gestão Pública, ISCTE.
+[…]
 
 317460477

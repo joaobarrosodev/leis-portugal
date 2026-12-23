@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o nome de um dos membros do júri, inform
 
 1 - No ponto 2 - júri do concurso, onde se lê:
 
-«Doutora Isabel Sá Nogueira, Professora Catedrática do Departamento de Ciências da Vida da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.»
+«Doutora [nome], Professora Catedrática do Departamento de Ciências da Vida da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.»
 
 deve ler-se:
 
-«Doutora Isabel Maria Godinho de Sá Nogueira, professora catedrática do Departamento de Ciências da Vida da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.»
+«Doutora [nome], professora catedrática do Departamento de Ciências da Vida da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.»
 
 30 de agosto de 2023. - O Reitor, Rui Manuel Costa Vieira de Castro.
 

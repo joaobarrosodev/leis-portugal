@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 1904/2004 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 2 de Junho de 2004:
 
-Gumersindo Gomez Gil, enfermeiro de nível 1 do quadro do Hospital de D. Estefânia - autorizado o regime de acumulação de funções na base das dezanove horas semanais com o Instituto de Oftalmologia do Dr. Gama Pinto, nos termos do artigo 32.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com as alterações introduzidas pelos Decretos-Leis n.os [218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, e [413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, com efeitos a 23 de Agosto de 2004.
+[nome], enfermeiro de nível 1 do quadro do Hospital de D. Estefânia - autorizado o regime de acumulação de funções na base das dezanove horas semanais com o Instituto de Oftalmologia do Dr. [nome], nos termos do artigo 32.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com as alterações introduzidas pelos Decretos-Leis n.os [218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, e [413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, com efeitos a 23 de Agosto de 2004.
 
 3 de Setembro de 2004. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

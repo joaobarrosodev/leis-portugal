@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 327/2006 - AP. - Por deliberações do conselho de administração do Centro Hospitalar de Vila Nova de Gaia de 14 de Fevereiro de 2006:
 
-Maria Luísa Simões Proença e Teresa de Jesus Marques Ferreira Freitas - nomeadas assistentes graduadas de gastrenterologia, em regime de trabalho de dedicação exclusiva, 1.º escalão, índice 145, com efeitos a 30 de Dezembro de 2005.
+[nome] - nomeadas assistentes graduadas de gastrenterologia, em regime de trabalho de dedicação exclusiva, 1.º escalão, índice 145, com efeitos a 30 de Dezembro de 2005.
 
-Manuel Pereira Pereira - nomeado assistente graduado de urologia, em regime de trabalho de dedicação exclusiva, 1.º escalão, índice 145, com efeitos a 30 de Dezembro de 2005.
+[nome] - nomeado assistente graduado de urologia, em regime de trabalho de dedicação exclusiva, 1.º escalão, índice 145, com efeitos a 30 de Dezembro de 2005.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

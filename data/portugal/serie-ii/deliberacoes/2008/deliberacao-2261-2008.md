@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2208326:por
 title: Deliberação n.º 2261/2008
 short_title: null
-summary: Nomeação na categoria de assessor principal do mestre Diogo Paulo Lobo Machado Pinto da Costa
+summary: Nomeação na categoria de assessor principal do mestre [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I.P., em sessão de 15/07/2008:
 
-Mestre Diogo Paulo Lobo Machado Pinto da Costa - nomeado na categoria de assessor principal, da carreira técnica superior, independentemente de concurso, com fundamento nas disposições conjugadas da alínea b) do n.º 3 do artigo 15.º da [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de Março e do n.º 3 do artigo 4.º do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, alterado e republicado pela [Lei n.º 44/99](https://diariodarepublica.pt/dr/detalhe/lei/44-1999-308514), de 11 de Junho. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
+Mestre [nome] - nomeado na categoria de assessor principal, da carreira técnica superior, independentemente de concurso, com fundamento nas disposições conjugadas da alínea b) do n.º 3 do artigo 15.º da [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de Março e do n.º 3 do artigo 4.º do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, alterado e republicado pela [Lei n.º 44/99](https://diariodarepublica.pt/dr/detalhe/lei/44-1999-308514), de 11 de Junho. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
 
 4 de Agosto de 2008. - O Presidente do Conselho Directivo, Duarte Nuno Vieira.

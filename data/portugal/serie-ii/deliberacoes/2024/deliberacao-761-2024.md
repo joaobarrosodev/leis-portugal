@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:867970882:por
 title: Deliberação n.º 761/2024
 short_title: null
-summary: Designa a técnica superior Sara Fernandes Garcia como encarregada de proteção de dados.
+summary: Designa a técnica superior [nome] como encarregada de proteção de dados.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 761/2024
 
-Nos termos e para os efeitos do disposto no artigo 37.º do Regulamento (EU)2016/679 do Parlamento Europeu e do Conselho, bem como do artigo 9.º e seguintes da [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de agosto, dá-se adequada publicidade à deliberação do Conselho Diretivo deste Instituto, exarada no ponto 6 da ata 20/2023, de 7 de março, através da qual foi designada como encarregada de proteção de dados a técnica superior Sara Fernandes Garcia.
+Nos termos e para os efeitos do disposto no artigo 37.º do Regulamento (EU)2016/679 do Parlamento Europeu e do Conselho, bem como do artigo 9.º e seguintes da [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de agosto, dá-se adequada publicidade à deliberação do Conselho Diretivo deste Instituto, exarada no ponto 6 da ata 20/2023, de 7 de março, através da qual foi designada como encarregada de proteção de dados a técnica superior [nome].
 
 24 de maio de 2024. - O Vogal do Conselho Diretivo, Telmo Jorge Alves de Carvalho.
 

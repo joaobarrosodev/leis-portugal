@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1793536:por
 title: Portaria n.º 17/2014
 short_title: null
-summary: Passagem à situação de reserva do VALM M João da Cruz de Carvalho Abreu
+summary: Passagem à situação de reserva do VALM M [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 ###### Artigo único
 
-Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea a) do n.º 1 do artigo 152.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto e pelo [Decreto-Lei n.º 166/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2005-147857), de 23 de setembro, passar à situação de reserva, em 24 de novembro de 2013, o 56469 VALM M João da Cruz de Carvalho Abreu.
+Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea a) do n.º 1 do artigo 152.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto e pelo [Decreto-Lei n.º 166/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2005-147857), de 23 de setembro, passar à situação de reserva, em 24 de novembro de 2013, o [número] VALM M [nome].
 
 23 de dezembro de 2013. - O Chefe do Estado-Maior da Armada, Luís Manuel Fourneaux Macieira Fragoso, almirante.
 

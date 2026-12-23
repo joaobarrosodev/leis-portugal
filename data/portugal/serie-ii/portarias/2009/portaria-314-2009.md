@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,27 +91,27 @@ validation:
 
 Por portaria de 30 de Setembro de 2008 de S.Exa. o general Chefe do Estado-Maior do Exército, ingressaram no Quadro Permanente da Arma de artilharia e foram promovidos ao posto de alferes, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Aspirante 00389501, Pedro Filipe Carrazedo Barbosa - 13,67
+Aspirante [número], [nome] - 13,67
 
-Aspirante 18862503, Paulo Francisco Alfaya Ferreira - 13,51
+Aspirante [número], [nome] - 13,51
 
-Aspirante 09019996, Orlando Filipe Fernandes Marques - 13,49
+Aspirante [número], [nome] - 13,49
 
-Aspirante 00550102, Carlos Eduardo Delgado Godinho - 13,32
+Aspirante [número], [nome] - 13,32
 
-Aspirante 06438903, Ana Raquel Garção Maurício - 13,28
+Aspirante [número], [nome] - 13,28
 
-Aspirante 06949502, Tânia Mora Ferreira - 13,12
+Aspirante [número], [nome] - 13,12
 
-Aspirante 08386702, Susi Paula Pereira Azevedo - 13,08
+Aspirante [número], [nome] - 13,08
 
-Aspirante 13460302, André Nuno Gomes Henriques - 12,59
+Aspirante [número], [nome] - 12,59
 
-Aspirante 08645702, Duarte dos Santos Ramos - 12,57
+Aspirante [número], [nome] - 12,57
 
-Aspirante 09732602, Nelson Alexandre Charréu Santos - 12,55
+Aspirante [número], [nome] - 12,55
 
-Aspirante 16865403, Filipe da Silva Abreu - 12,36
+Aspirante [número], [nome] - 12,36
 
 Estes oficiais contam a antiguidade no novo posto desde 01 de Outubro de 2008, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

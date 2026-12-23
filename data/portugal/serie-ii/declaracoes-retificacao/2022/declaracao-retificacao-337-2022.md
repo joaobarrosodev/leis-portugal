@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,24 +94,24 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 560/2022](https://diariodarepublica.pt/dr/detalhe/despacho/560-2022-177584974), publicado no Diário da República, 2.ª série, n.º 10, de 14 de janeiro de 2022, a p. 92, retifica-se que onde se lê:
 
-«9316007, Catarina Neto Lopes (no quadro)
+«[número], [nome] (no quadro)
 
-9320107, Miguel Almeida Fonseca (no quadro)
+[número], [nome] (no quadro)
 
-que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 31 de dezembro de 2021, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas nessa data, resultantes da passagem à situação de reserva, do 107487 Cabo CCT Claúdio Manuel Guerreiro Inácio Câmara e do 904489 Cabo CRO Paulo Jorge da Cruz Simões. Estas praças, uma vez promovidas e tal como vão ordenadas, deverão ser colocadas na lista de antiguidade do seu posto e classe à esquerda da 9315706 Cabo C Cátia Alexandra Gonçalves Simão.»
+que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 31 de dezembro de 2021, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas nessa data, resultantes da passagem à situação de reserva, do [número] Cabo CCT [nome] e do [número] Cabo CRO [nome]. Estas praças, uma vez promovidas e tal como vão ordenadas, deverão ser colocadas na lista de antiguidade do seu posto e classe à esquerda da [número] Cabo C [nome].»
 
 deve ler-se:
 
-«9316007, Catarina Neto Lopes (no quadro)
+«[número], [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 17 de dezembro de 2021, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do 9337495 Cabo CRO Miguel Pais Cabral. Esta praça, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda da 9315706 Cabo C Cátia Alexandra Gonçalves Simão.
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 17 de dezembro de 2021, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do [número] Cabo CRO [nome]. Esta praça, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda da [número] Cabo C [nome].
 
-9320107, Miguel Almeida Fonseca (no quadro)
+[número], [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 30 de dezembro de 2021, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do 818295 Cabo CRO Nuno David Silva Martins. Este praça, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda da 9316007 Cabo C Catarina Neto Lopes.»
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 30 de dezembro de 2021, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do [número] Cabo CRO [nome]. Este praça, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda da [número] Cabo C [nome].»
 
 Com a delegação de competência conferida no ponto xxxvii) da alínea c) do n.º 2 do [Despacho n.º 2403/2022](https://diariodarepublica.pt/dr/detalhe/despacho/2403-2022-179595615), de 17 de fevereiro, do Superintendente do Pessoal, publicado no Diário da República, 2.ª série n.º 39, de 24 de fevereiro de 2022.
 
-12 de abril de 2022. - O Diretor de Pessoal, António José de Jesus Neves Correia, Capitão-de-Mar-e-Guerra.
+12 de abril de 2022. - O Diretor de Pessoal, [nome], Capitão-de-Mar-e-Guerra.
 
 315226383

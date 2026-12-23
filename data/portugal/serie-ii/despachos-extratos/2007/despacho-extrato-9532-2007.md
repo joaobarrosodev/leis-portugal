@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2716830:por
 title: Despacho (extracto) n.º 9532/2007
 short_title: null
-summary: Nomeação definitiva da técnica Paulina Cardoso da Costa
+summary: Nomeação definitiva da técnica [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Despacho (extracto) n.º 9532/2007
 
-Paulina Cardoso da Costa, técnica do quadro único de vinculação do pessoal dos serviços externos do Ministério dos Negócios Estrangeiros, afecta ao Consulado-Geral de Portugal em Lyon, em regime de nomeação, mediante reclassificação, em comissão de serviço extraordinária - despacho do Secretário-Geral do Ministério dos Negócios Estrangeiros de 6 de Março de 2007, nomeando-a definitivamente na referida categoria e no mesmo quadro.
+[nome], técnica do quadro único de vinculação do pessoal dos serviços externos do Ministério dos Negócios Estrangeiros, afecta ao Consulado-Geral de Portugal em Lyon, em regime de nomeação, mediante reclassificação, em comissão de serviço extraordinária - despacho do Secretário-Geral do Ministério dos Negócios Estrangeiros de 6 de Março de 2007, nomeando-a definitivamente na referida categoria e no mesmo quadro.
 
 18 de Abril de 2007. - A Directora-Adjunta, Rosa Batoréu.

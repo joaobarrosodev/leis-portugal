@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,26 +88,26 @@ Deliberação n.º 1751/2004 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Amarante:
 
-Ana Isabel Teixeira Zé Senhor - início em 10 de Fevereiro de 2004.
+[nome] - início em 10 de Fevereiro de 2004.
 
-Marta Cristina Silva Pereira - início em 10 de Fevereiro de 2004.
+[nome] - início em 10 de Fevereiro de 2004.
 
 Centro de Saúde de Castelo da Maia:
 
-Elisabete Cardoso Teixeira Moreira - início em 17 de Fevereiro de 2004.
+[nome] - início em 17 de Fevereiro de 2004.
 
 Centro de Saúde da Maia e Águas Santas - US da Maia:
 
-Ana Paula Fernandes Nogueira Pinho - início em 3 de Fevereiro de 2004.
+[nome] - início em 3 de Fevereiro de 2004.
 
 Centro de Saúde de Valongo e Ermesinde - US de Ermesinde:
 
-Porfíria Paula Reis Ferreira Silva - início em 24 de Fevereiro de 2004.
+[nome] - início em 24 de Fevereiro de 2004.
 
 Centro de Saúde de Vila do Conde e Modivas - US de Vila do Conde.
 
-Patrícia Lopes Bastos - início em 7 de Fevereiro de 2004.
+[nome] - início em 7 de Fevereiro de 2004.
 
-Paula Alexandre Carvalho Monteiro Simão - início em 7 de Fevereiro de 2004.
+[nome] - início em 7 de Fevereiro de 2004.
 
 5 de Agosto de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

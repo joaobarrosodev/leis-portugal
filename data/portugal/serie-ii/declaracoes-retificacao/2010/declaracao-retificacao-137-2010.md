@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,21 +92,21 @@ Assim, onde se lê:
 
 «7 - Composição do júri:
 
-Prof. Doutora Raquel Henriques da Silva, Prof. Auxiliar da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
+Prof. [nome], Prof. Auxiliar da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
 
-Mestre Luís Filipe Coelho, Subdirector do IGESPAR.
+Mestre [nome], Subdirector do IGESPAR.
 
-Prof. Doutor Jorge Freitas Branco, Professor Associado do ISCTE.»
+Prof. [nome], Professor Associado do ISCTE.»
 
 deve ler-se:
 
 «7 - Composição do júri:
 
-Presidente - Mestre Maria da Graça Silveira Filipe, subdirectora do Instituto dos Museus e da Conservação.
+Presidente - Mestre [nome], subdirectora do Instituto dos Museus e da Conservação.
 
-Prof.ª Doutora Raquel Henriques da Silva, professora auxiliar da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
+Prof.ª [nome], professora auxiliar da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
 
-Mestre Luís Filipe Coelho, subdirector do IGESPAR.»
+Mestre [nome], subdirector do IGESPAR.»
 
 19 de Janeiro de 2010. - A Directora do Departamento de Gestão, Cláudia Matos Silva.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -149,7 +151,7 @@ validation:
 
 Apreciação pública do Projecto de Regulamento da Feira Quinzenal de Vale de Cambra
 
-Em cumprimento da deliberação de 2 de Fevereiro de 2009, publica-se em anexo, para apreciação pública nos termos do artigo 118.º do CPA, o projecto de regulamento em epígrafe. As sugestões, propostas, pareceres e ou reclamações, a apresentar obrigatoriamente por escrito, no prazo de 30 dias seguidos a contar da data de publicação deste aviso no Diário da República (DR), serão dirigidas ao presidente da Câmara Municipal de Vale de Cambra, por via postal para Av. Camilo Tavares de Matos, 3730-901 Vale de Cambra, entregues pessoalmente no Serviço de Atendimento ao Munícipe, por fax - 256420519 ou e-mail: daj@cm-valedecambra.pt. Para constar se publica o presente aviso e outros de igual teor que vão ser afixados nos locais públicos do costume, publicado no Diário da República e no sítio electrónico deste município - www.cmvaledecambra.pt.
+Em cumprimento da deliberação de 2 de Fevereiro de 2009, publica-se em anexo, para apreciação pública nos termos do artigo 118.º do CPA, o projecto de regulamento em epígrafe. As sugestões, propostas, pareceres e ou reclamações, a apresentar obrigatoriamente por escrito, no prazo de 30 dias seguidos a contar da data de publicação deste aviso no Diário da República (DR), serão dirigidas ao presidente da Câmara Municipal de Vale de Cambra, por via postal para Av. Camilo Tavares de Matos, 3730-901 Vale de Cambra, entregues pessoalmente no Serviço de Atendimento ao Munícipe, por fax - [número] ou e-mail: daj@cm-valedecambra.pt. Para constar se publica o presente aviso e outros de igual teor que vão ser afixados nos locais públicos do costume, publicado no Diário da República e no sítio electrónico deste município - www.cmvaledecambra.pt.
 
 18 de Fevereiro de 2009. - O Presidente da Câmara, José António Bastos da Silva.
 
@@ -217,7 +219,7 @@ Regulamento da Feira Quinzenal de Vale de Cambra (projecto)
 
 ###### Artigo 6.º
 
-1 - O pagamento das taxas devidas será feito semestralmente, no SAM da Câmara Municipal até ao dia 10 do primeiro mês do período a que respeita. Transferindo-se o termo do prazo que caia em dia em que o Serviço não esteja aberto ao público, ou não funcione durante o período normal, para o primeiro dia útil seguinte.
+1 - O pagamento das taxas devidas será feito semestralmente, no [nome] Municipal até ao dia 10 do primeiro mês do período a que respeita. Transferindo-se o termo do prazo que caia em dia em que o Serviço não esteja aberto ao público, ou não funcione durante o período normal, para o primeiro dia útil seguinte.
 
 2 - A falta de pagamento no prazo estabelecido no número anterior confere ao Presidente da Câmara Municipal, ou do Vereador com competências delegadas, o direito de declarar unilateralmente a vacatura do lugar.
 

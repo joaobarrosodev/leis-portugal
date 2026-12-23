@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,9 +101,9 @@ validation:
 
 Portugal, como membro da NATO, tem satisfeito os compromissos internacionais assumidos no âmbito militar, participando nomeadamente em missões humanitárias e de paz, nos termos do [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de Dezembro.
 
-A difícil situação que presentemente se vive no Afeganistão levou a NATO a organizar uma missão de assistência - NATO International Security Assistance Force (ISAF) -, na qual Portugal participa já com vários militares no Quartel-General e na Força.
+A difícil situação que presentemente se vive no [morada] levou a NATO a organizar uma missão de assistência - NATO International Security Assistance Force (ISAF) -, na qual Portugal participa já com vários militares no Quartel-General e na Força.
 
-Decorrente do convite endereçado a Portugal pelo general SACEUR, para que o nosso país assumisse o cargo de porta-voz da ISAF, foi nomeado o brigadeiro-general Martins Branco, conforme a Portaria n.º 1197/2007, de 4 de Outubro, a quem posteriormente foram atribuídas funções acrescidas (chief of information coordination branch).
+Decorrente do convite endereçado a Portugal pelo general SACEUR, para que o nosso país assumisse o cargo de porta-voz da ISAF, foi nomeado o brigadeiro-general [nome], conforme a Portaria n.º 1197/2007, de 4 de Outubro, a quem posteriormente foram atribuídas funções acrescidas (chief of information coordination branch).
 
 Esta missão, para além de elevada exigência e responsabilidade, implica níveis de perigosidade consideráveis, que exigem cuidados acrescidos com a garantia de integridade física do militar em questão.
 
@@ -111,7 +113,7 @@ Assim, ao abrigo do disposto nos artigos 41.º, n.º 1, 44.º, n.º 1 e n.º 2, 
 
 Manda o Governo, pelo Ministro da Defesa Nacional, o seguinte:
 
-1.º Autorizar o Chefe do Estado-Maior-General das Forças Armadas, com vista ao reforço da participação militar portuguesa na missão ISAF, no Afeganistão, a aprontar e empregar o tenente-coronel de cavalaria (NIM 17860689) José Miguel Moreira Freire na função de military assistant e os seguintes militares na função de force protection: CADJ (NIM 07616796) Paulo Sérgio Casa Nova Silva Rocha, 1CAB (NIM 05660599) Aldo Henrique Nogueira Borges e 1CAB (NIM 19199002) Rui Filipe Martins Lima.
+1.º Autorizar o Chefe do Estado-Maior-General das Forças Armadas, com vista ao reforço da participação militar portuguesa na missão ISAF, no Afeganistão, a aprontar e empregar o tenente-coronel de cavalaria (NIM [número]) [nome] na função de military assistant e os seguintes militares na função de force protection: CADJ (NIM [número]) [nome], 1CAB (NIM [número]) [nome] e 1CAB (NIM [número]) [nome].
 
 2.º A duração da missão será de até seis meses, prorrogável por iguais períodos enquanto se mantiver a condição que deu origem à mesma.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +93,15 @@ Por ter saído com inexactidão, por lapso dos serviços, o aviso n.º 21206/200
 
 Referência A
 
-Presidente - Domingos Laranjeira Mendes, Chefe de Divisão Financeira e Patrimonial;
+Presidente - [nome], Chefe de Divisão Financeira e Patrimonial;
 
-Vogais efectivos - 1.º Ana Maria Louvado Meneses dos Santos, Coordenadora Técnica da Secção Pessoal, Arquivo e Expediente;
+Vogais efectivos - 1.º [nome], Coordenadora Técnica da Secção Pessoal, Arquivo e Expediente;
 
-2.º Maria Manuela dos Santos Ramos Brito, técnica superior (Jurista).
+2.º [nome], técnica superior (Jurista).
 
-Vogais suplentes - 1.º João Paulo Vicente Alves, Técnico Superior (Jurista);
+Vogais suplentes - 1.º [nome], Técnico Superior (Jurista);
 
-2.º - Maria Margarida Prior Dias, Assistente Técnica;»
+2.º - [nome], Assistente Técnica;»
 
 deve ler-se:
 
@@ -107,19 +109,19 @@ deve ler-se:
 
 Referência A:
 
-Presidente - Domingos Laranjeira Mendes, chefe da Divisão Financeira e Patrimonial.
+Presidente - [nome], chefe da Divisão Financeira e Patrimonial.
 
 Vogais efectivos:
 
-1.º Hugo Miguel Freitas Azevedo, técnico superior (engenheiro de ordenamento dos recursos naturais), da C. M. Ferreira do Zêzere.
+1.º [nome], técnico superior (engenheiro de ordenamento dos recursos naturais), da C. M. Ferreira do Zêzere.
 
-2.º Maria Manuela dos Santos Ramos Brito, técnica superior (jurista).
+2.º [nome], técnica superior (jurista).
 
 Vogais suplentes:
 
-1.º João Paulo Vicente Alves, técnico superior (jurista).
+1.º [nome], técnico superior (jurista).
 
-2.º Luís Manuel Cardiga Lopes, técnico superior (engenheiro civil).»
+2.º [nome], técnico superior (engenheiro civil).»
 
 28 de Dezembro de 2009. - A Presidente da Câmara, Maria Irene da Conceição Barata Joaquim.
 

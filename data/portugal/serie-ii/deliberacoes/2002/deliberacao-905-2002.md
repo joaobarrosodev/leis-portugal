@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 905/2002
 
-Deliberação n.º 905/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 15 de Abril de 2002 (acta n.º 14/CA/2002), analisada a proposta/DOLI/1481, de 8 de Abril de 2002, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia Castro, Lda., sita no Lugar de Ribaçais, freguesia de Abragão, concelho de Penafiel, distrito do Porto, formulado em 5 de Setembro de 2001, ao abrigo n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, considerando:
+Deliberação n.º 905/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 15 de Abril de 2002 (acta n.º 14/CA/2002), analisada a proposta/DOLI/1481, de 8 de Abril de 2002, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da [nome], Lda., sita no Lugar de Ribaçais, freguesia de Abragão, concelho de Penafiel, distrito do Porto, formulado em 5 de Setembro de 2001, ao abrigo n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, considerando:
 
 Que para o local pretendido não existe aberto concurso para instalação de farmácia (n.º 16.º, n.º 1, da citada portaria);
 
@@ -98,6 +100,6 @@ Que não houve qualquer outra candidatura à pretendida transferência;
 
 Que foram ouvidas a ARS e a câmara municipal interessadas, tendo os respectivos pareceres sido favoráveis à transferência.
 
-Delibera deferir o pedido de transferência da Farmácia Castro, Lda., para a Fracção C do Edifício de Aragão, Lugar de Ribaçais, freguesia de Abragão, concelho de Penafiel, distrito do Porto, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
+Delibera deferir o pedido de transferência da [nome], Lda., para a Fracção C do Edifício de Aragão, Lugar de Ribaçais, freguesia de Abragão, concelho de Penafiel, distrito do Porto, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
 
 6 de Maio de 2002. - Pelo Conselho de Administração, o Vice-Presidente, Rogério Gaspar.

@@ -4,7 +4,7 @@ id: pt:dre:166484088:por
 title: Portaria n.º 261/2021
 short_title: null
 summary: Autoriza a Casa Pia de Lisboa, I. P., a proceder à repartição de encargos relativos à empreitada de obras públicas
-  «Substituição das divisórias das salas de aulas do 1.º e 2.º ciclo - CED Maria Pia»
+  «Substituição das divisórias das salas de aulas do 1.º e 2.º ciclo - [nome]»
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,19 +98,19 @@ validation:
 
 # Portaria n.º 261/2021
 
-A Casa Pia de Lisboa, I. P., mediante concurso público, procedeu à contratação da empreitada de obras públicas «Substituição das divisórias das salas de aulas do 1.º e 2.º ciclo - CED Maria Pia», pelo valor de (euro) 212 855,77 (duzentos e doze mil, oitocentos e cinquenta e cinco euros e setenta e sete cêntimos), acrescidos de IVA à taxa legal, perspetivando o desenvolvimento e conclusão dos trabalhos durante o ano de 2020.
+A Casa Pia de Lisboa, I. P., mediante concurso público, procedeu à contratação da empreitada de obras públicas «Substituição das divisórias das salas de aulas do 1.º e 2.º ciclo - [nome]», pelo valor de (euro) 212 855,77 (duzentos e doze mil, oitocentos e cinquenta e cinco euros e setenta e sete cêntimos), acrescidos de IVA à taxa legal, perspetivando o desenvolvimento e conclusão dos trabalhos durante o ano de 2020.
 
 Contudo, por fatores exógenos à vontade e responsabilidade da Casa Pia de Lisboa, I. P., intrinsecamente relacionados com a pandemia provocada pelo vírus SARS-CoV-2, sustentou o adjudicatário dificuldades na aquisição e receção de vários tipos de materiais essenciais ao normal desenrolar dos trabalhos, bem como dificuldades acrescidas na disponibilidade plena de mão-de-obra.
 
 Neste contexto, e não obstante as sucessivas reprogramações de execução física da empreitada visando a recuperação dos atrasos verificados, afigura-se que a inicialmente perspetivada data de conclusão se encontra irremediavelmente comprometida, decorrendo, pelos motivos invocados, que todos os trabalhos preconizados venham a ser concluídos no ano de 2021, pelo que os encargos emergentes da empreitada em apreço carecem de reprogramação, distribuindo-os pelos anos de 2020 e 2021.
 
-Considerando que o respetivo procedimento de contratação da empreitada de obras públicas «Substituição das divisórias das salas de aulas do 1.º e 2.º ciclo - CED Maria Pia» passa a compreender pagamentos em dois anos, o que prefigura a assunção de compromisso plurianual, nos termos do disposto na alínea b) do artigo 3.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, na sua redação atual, pelo que carece de prévia autorização conferida por portaria dos membros do Governo responsáveis pela área das Finanças e da tutela:
+Considerando que o respetivo procedimento de contratação da empreitada de obras públicas «Substituição das divisórias das salas de aulas do 1.º e 2.º ciclo - [nome]» passa a compreender pagamentos em dois anos, o que prefigura a assunção de compromisso plurianual, nos termos do disposto na alínea b) do artigo 3.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, na sua redação atual, pelo que carece de prévia autorização conferida por portaria dos membros do Governo responsáveis pela área das Finanças e da tutela:
 
 Assim:
 
 Em conformidade com o disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, e ainda tendo presente a alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, e os n.os 1 e 3 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, manda o Governo, pela Secretária de Estado do Orçamento e pela Secretária de Estado da Inclusão das Pessoas com Deficiência, no uso das competências que lhe foram delegadas, o seguinte:
 
-1 - Fica a Casa Pia de Lisboa, I. P., autorizada a proceder à repartição de encargos relativos à empreitada de obras públicas «Substituição das divisórias das salas de aulas do 1.º e 2.º ciclo - CED Maria Pia», no montante global de (euro) 212 855,77 (duzentos e doze mil, oitocentos e cinquenta e cinco euros e setenta e sete cêntimos), acrescidos de IVA à taxa legal.
+1 - Fica a Casa Pia de Lisboa, I. P., autorizada a proceder à repartição de encargos relativos à empreitada de obras públicas «Substituição das divisórias das salas de aulas do 1.º e 2.º ciclo - [nome]», no montante global de (euro) 212 855,77 (duzentos e doze mil, oitocentos e cinquenta e cinco euros e setenta e sete cêntimos), acrescidos de IVA à taxa legal.
 
 2 - Os encargos resultantes do disposto no número anterior não podem exceder, em cada ano económico, os seguintes montantes, aos quais acresce o IVA à taxa legal em vigor:
 

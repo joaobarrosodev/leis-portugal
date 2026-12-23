@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1010/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 29 de Fevereiro de 2000:
 
-Brigite Miguel Agostinho, Sandra Maria Gonçalves Augusto Miguel, Sandra Manuela Brígida Barata e Lúcia Maria Torres dos Santos - autorizada a renovação de contrato de trabalho a termo certo, ao abrigo dos n.os 3 e 4 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, com a categoria de enfermeiro, nível 1, por urgente conveniência de serviço, por período de três meses, com efeitos a 1 de Março, 1 de Março, 15 de Março e 20 de Março de 2000, respectivamente. Estes contratos foram ratificados por despacho de 16 de Maio de 2000 do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde.
+[nome], [nome], [nome] - autorizada a renovação de contrato de trabalho a termo certo, ao abrigo dos n.os 3 e 4 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, com a categoria de enfermeiro, nível 1, por urgente conveniência de serviço, por período de três meses, com efeitos a 1 de Março, 1 de Março, 15 de Março e 20 de Março de 2000, respectivamente. Estes contratos foram ratificados por despacho de 16 de Maio de 2000 do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde.
 
 26 de Maio de 2000. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

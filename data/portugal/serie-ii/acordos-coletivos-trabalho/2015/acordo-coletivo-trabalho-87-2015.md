@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ Considerando que o Município da Póvoa de Lanhoso, empenhado na maior eficácia
 
 Como empregador público, a Secretaria de Estado da Administração Pública, representada pelo Secretário de Estado da Administração Pública, Dr. José Maria Teixeira Leite Martins, e o Município da Póvoa de Lanhoso, representado pelo Presidente da Câmara Municipal, Sr. Manuel José Torcato Soares Baptista.
 
-Em representação do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP, o Vice-Secretário-Geral, Sr. Fernando Gonçalves Fraga.
+Em representação do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP, o Vice-Secretário-Geral, Sr. [nome].
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -571,7 +573,7 @@ Manuel José Torcato Soares Baptista, Presidente da Câmara da Póvoa de Lanhoso
 
 Pela Associação Sindical:
 
-Fernando Gonçalves Fraga, Vice-Secretário-Geral do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário.
+[nome], Vice-Secretário-Geral do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário.
 
 Depositado em 5 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 86/2015, a fl. 46 do livro n.º 1.
 

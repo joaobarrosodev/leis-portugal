@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 # Alvará n.º 3/2001
 
-Alvará n.º 3/2001. - Jorge Sampaio, Presidente da República e Grão-Mestre das Ordens Honoríficas Portuguesas, faz saber que, nos termos do artigo 26.º da respectiva lei orgânica aprovada pelo [Decreto-Lei n.º 414-A/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/414-a-1986-372798), de 15 de Dezembro, exonera, a seu pedido, o general Amadeu Garcia dos Santos e o almirante João José de Freitas Ribeiro Pacheco dos cargos de vogais do Conselho das Antigas Ordens Militares.
+Alvará n.º 3/2001. - Jorge Sampaio, Presidente da República e Grão-Mestre das Ordens Honoríficas Portuguesas, faz saber que, nos termos do artigo 26.º da respectiva lei orgânica aprovada pelo [Decreto-Lei n.º 414-A/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/414-a-1986-372798), de 15 de Dezembro, exonera, a seu pedido, o general [nome] e o almirante [nome] dos cargos de vogais do Conselho das Antigas Ordens Militares.
 
 Por firmeza do que se lavrou o presente alvará, que vai ser devidamente assinado.
 

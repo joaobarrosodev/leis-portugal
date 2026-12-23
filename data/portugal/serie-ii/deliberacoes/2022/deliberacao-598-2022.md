@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:183672431:por
 title: Deliberação n.º 598/2022
 short_title: null
-summary: Designação da licenciada Carla Isabel Vicente Martins Rodrigues para exercer, em regime de substituição, o cargo
-  de chefe de divisão de Parcerias Estratégicas
+summary: Designação da licenciada [nome] para exercer, em regime de substituição, o cargo de chefe de divisão de Parcerias
+  Estratégicas
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +93,9 @@ Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei
 
 Considerando que o cargo de Chefe de Divisão de Parcerias Estratégicas vai ficar vago e atenta a importância das competências que lhe estão cometidas, torna-se necessário proceder à designação de Chefe de Divisão, em regime de substituição, no referido cargo, de forma a assegurar o funcionamento eficiente daquela unidade orgânica;
 
-Considerando que a licenciada Carla Isabel Vicente Martins Rodrigues possui mais de quatro anos de experiência profissional em carreira para cujo provimento é exigível uma licenciatura, é reconhecidamente dotada de competência técnica, aptidão, experiência profissional e formação adequadas ao perfil pretendido para o titular deste cargo, conforme resulta da nota curricular, anexa à presente deliberação, o Conselho Diretivo do Camões - Instituto da Cooperação e da Língua, I. P., na sua reunião de 17 de março de 2022, deliberou:
+Considerando que a licenciada [nome] possui mais de quatro anos de experiência profissional em carreira para cujo provimento é exigível uma licenciatura, é reconhecidamente dotada de competência técnica, aptidão, experiência profissional e formação adequadas ao perfil pretendido para o titular deste cargo, conforme resulta da nota curricular, anexa à presente deliberação, o Conselho Diretivo do Camões - Instituto da Cooperação e da Língua, I. P., na sua reunião de 17 de março de 2022, deliberou:
 
-1 - Designar a licenciada Carla Isabel Vicente Martins Rodrigues, técnica superior do mapa de pessoal do Camões - Instituto da Cooperação e da Língua, I. P., para exercer, em regime de substituição, o cargo de Chefe da Divisão de Parcerias Estratégicas.
+1 - Designar a licenciada [nome], técnica superior do mapa de pessoal do Camões - Instituto da Cooperação e da Língua, I. P., para exercer, em regime de substituição, o cargo de Chefe da Divisão de Parcerias Estratégicas.
 
 2 - A presente designação produz efeitos a 1 abril de 2022.
 
@@ -101,10 +103,6 @@ Considerando que a licenciada Carla Isabel Vicente Martins Rodrigues possui mais
 
 Nota curricular
 
-Nome: Carla Isabel Vicente Martins Rodrigues.
-
-Formação académica: licenciatura em Direito pela Faculdade de Direito da Universidade de Lisboa, pós-graduação em Direito Bancário, da Bolsa e dos Seguros pela Faculdade de Direito da Universidade de Coimbra, Programa Geral de Gestão pela Universidade Católica de Lisboa, pós-graduação em Direito Contencioso Administrativo e Tributário pela Faculdade de Direito da Universidade de Lisboa, Diplomado em Cooperação Sul-Sul pela Universidad Complutense de Madrid.
-
-Experiência profissional: desde 2018, técnica superior na área de projetos de cooperação delegada e triangular, na Divisão de Parcerias Estratégicas, da Direção de Serviços de Cooperação Multilateral e Europeia, do Camões, I. P.; entre 2016 e 2018, técnica superior na área de projetos de cooperação bilateral, na Divisão de Assuntos Bilaterais, da Direção de Serviços de Cooperação, do Camões, I. P.; entre 2015 e 2016, técnica superior na Divisão de Apoio Jurídico e de Contencioso, do Camões, I. P.; entre 2013 e 2015, chefe da Divisão de Recursos Humanos Internos, do Departamento Geral de Administração, da Secretaria-Geral do MNE; entre 2007 e 2012, técnica superior na área de recursos humanos, no Instituto Português de Apoio ao Desenvolvimento, I. P.
+[…]
 
 315304304

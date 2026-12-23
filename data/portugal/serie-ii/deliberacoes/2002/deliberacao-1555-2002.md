@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,6 +140,6 @@ f) Estatuto editorial.
 
 4 - Nestes termos, a AACS, analisado o processo relativo ao pedido de transmissão do alvará para o exercício da actividade de radiodifusão sonora local de que é titular o Canal 13 - Sociedade de Realização, Produção e Emissão de Programas Audiovisuais, Lda., a favor da Rádio 100 - Sociedade de Produções Audiovisuais, Lda., delibera, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, e nos termos do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, aplicável por força do disposto no n.º 1 do artigo 79.º da [Lei n.º 4/2001](https://diariodarepublica.pt/dr/detalhe/lei/4-2001-386239), de 23 de Fevereiro, autorizar a transmissão do referido alvará, do concelho de Alpiarça, que emite em FM, na frequência de 107,8 MHz.
 
-Esta deliberação foi aprovada por maioria, com votos a favor de Maria de Lurdes Monteiro (relatora), Armando Torres Paulo (presidente), José Garibaldi (vice-presidente), Sebastião Lima Rego, Manuela Matos e José Manuel Mendes e abstenção de Artur Portela e Carlos Veiga Pereira.
+Esta deliberação foi aprovada por maioria, com votos a favor de [nome] (relatora), [nome] (presidente), [nome] (vice-presidente), [nome], [nome] e abstenção de [nome].
 
 23 de Outubro de 2002. - O Presidente, Armando Torres Paulo.

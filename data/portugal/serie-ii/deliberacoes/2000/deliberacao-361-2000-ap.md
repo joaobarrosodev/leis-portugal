@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 361/2000 - AP. - Por deliberação de 20 de Janeiro de 2000 do conselho de administração:
 
-Homologada a acta de passagem à categoria de assistente graduada de anestesiologia/reanimação, do quadro de pessoal deste Hospital, Dr.ª Maria de Jesus Marques Rodrigues Holbech Bastos, ao abrigo da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, que mereceu parecer favorável da comissão de avaliação.
+Homologada a acta de passagem à categoria de assistente graduada de anestesiologia/reanimação, do quadro de pessoal deste Hospital, Dr.ª [nome], ao abrigo da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, que mereceu parecer favorável da comissão de avaliação.
 
 24 de Janeiro de 2000. - O Administrador Hospitalar, Américo Fernando Sereno Afonso.

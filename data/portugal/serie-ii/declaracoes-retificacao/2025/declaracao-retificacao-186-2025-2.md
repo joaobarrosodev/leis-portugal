@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,19 +91,19 @@ validation:
 
 Por ter saído com inexatidão o [Despacho (extrato) n.º 1928/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/1928-2025-906943790), no Diário da República, 2.ª série, n.º 29, de 11 de fevereiro de 2025, retifica-se que onde se lê:
 
-«No Assessor, Raul Aurélio Brás Gomes,»
+«No Assessor, [nome],»
 
 deve ler-se:
 
-«No Adjunto, Raul Aurélio Brás Gomes,»
+«No Adjunto, [nome],»
 
 E onde se lê:
 
-«Na Assessora, Alice Dárida Favas Diegues Lopes,»
+«Na Assessora, [nome],»
 
 deve ler-se:
 
-«Na Adjunta, Alice Dárida Favas Diegues Lopes,»
+«Na Adjunta, [nome],»
 
 13 de fevereiro de 2025. - O Diretor, Carlos Manuel Nascimento Fernandes.
 

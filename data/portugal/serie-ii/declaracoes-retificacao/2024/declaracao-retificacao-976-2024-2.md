@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,133 +91,133 @@ Onde se lê:
 
 «Efetivos:
 
-Ana Rita Abreu Matos Cercas.
+[nome].
 
-Ana Rita Ferro Martins Vargas.
+[nome].
 
-Ana Sofia Gonçalves Ferreira dos Santos Lamy.
+[nome].
 
-Andreia Cristina Correia Tavares de Oliveira.
+[nome].
 
-Andreia Margarida do Carmo Galego.
+[nome].
 
-António da Conceição Marques Barão.
+[nome].
 
-Bruno Alexandre da Palma Inácio.
+[nome].
 
-Leonilde Maria Gonçalves de Jesus Martins.
+[nome].
 
-Luís Filipe Rosado Vicente Beato.
+[nome].
 
-Maria Margarida Santos do Gago Pereira.
+[nome].
 
-Rafaela Sofia Martins Vera.
+[nome].
 
-Sandra Cristina Marques Martins.
+[nome].
 
-Sandra Paula Catarino Marreiros.
+[nome].
 
-Sónia Cristina Pereira Cruz.
+[nome].
 
-Vanda Sofia Gil Balaia.
+[nome].
 
 Suplentes:
 
-Adriana Filipe Guerreiro Romão.
+[nome].
 
-Ana Paula Martinho Pereira Veiga.
+[nome].
 
-Ana Teresa Colaço Parrinha Rocha.
+[nome].
 
-Cláudia Andreia Vaz Milhinhos.
+[nome].
 
-Elisabete da Conceição Bessa Jorge Sousa.
+[nome].
 
-Fátima Cristina do Carmo Monteiro Bento.
+[nome].
 
-João Nuno Correia Arroja Neves.
+[nome].
 
-Célia Marina Nóbrega Soares Reis.
+[nome].
 
-Cristina Maria de Sousa Coelho.
+[nome].
 
-Dora Cristina Valério de Jesus Luís.
+[nome].
 
-Francisco Manuel Mateus Domingos Conde Soares.
+[nome].
 
-Luís Miguel Neves.
+[nome].
 
-Miguel João Gil Andrade.
+[nome].
 
-Mónica Andreia Brandão Gameira Borges.
+[nome].
 
-Susana Cristina da Silva Joaquim.»
+[nome].»
 
 deve ler-se:
 
 «Efetivos:
 
-Ana Rita Abreu Matos Cercas.
+[nome].
 
-Ana Rita Ferro Martins Vargas.
+[nome].
 
-Ana Sofia Gonçalves Ferreira dos Santos Lamy.
+[nome].
 
-Andreia Cristina Correia Tavares de Oliveira.
+[nome].
 
-Andreia Margarida do Carmo Galego.
+[nome].
 
-António da Conceição Marques Barão.
+[nome].
 
-Bruno Alexandre da Palma Inácio.
+[nome].
 
-Célia Marina Nóbrega Soares Reis.
+[nome].
 
-Cristina Maria de Sousa Coelho.
+[nome].
 
-Dora Cristina Valério de Jesus Luís.
+[nome].
 
-Francisco Manuel Mateus Domingos Conde Soares.
+[nome].
 
-Luís Miguel Neves.
+[nome].
 
-Miguel João Gil Andrade.
+[nome].
 
-Mónica Andreia Brandão Gameira Borges.
+[nome].
 
-Susana Cristina da Silva Joaquim.
+[nome].
 
 Suplentes:
 
-Adriana Filipe Guerreiro Romão.
+[nome].
 
-Ana Paula Martinho Pereira Veiga.
+[nome].
 
-Ana Teresa Colaço Parrinha Rocha.
+[nome].
 
-Cláudia Andreia Vaz Milhinhos.
+[nome].
 
-Elisabete da Conceição Bessa Jorge Sousa.
+[nome].
 
-Fátima Cristina do Carmo Monteiro Bento.
+[nome].
 
-João Nuno Correia Arroja Neves.
+[nome].
 
-Leonilde Maria Gonçalves de Jesus Martins.
+[nome].
 
-Luís Filipe Rosado Vicente Beato.
+[nome].
 
-Maria Margarida Santos do Gago Pereira.
+[nome].
 
-Rafaela Sofia Martins Vera.
+[nome].
 
-Sandra Cristina Marques Martins.
+[nome].
 
-Sandra Paula Catarino Marreiros.
+[nome].
 
-Sónia Cristina Pereira Cruz.
+[nome].
 
-Vanda Sofia Gil Balaia.»
+[nome].»
 
 10 de novembro de 2024. - A Secretária de Estado Adjunta e da Justiça, Maria Clara da Silva Maia de Figueiredo.
 

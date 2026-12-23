@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,19 +91,19 @@ A publicação do despacho (extracto) n.º 11 378/2011, inserto no Diário da Re
 
 Assim, onde se lê:
 
-«Mafalda Maria Rodrigues Santos
+«[nome]
 
-Manuel da Silva Conceição
+[nome]
 
-Maria Adelaide Carvalho de Oliveira Meneses»
+[nome]»
 
 deve ler-se:
 
-«Mafalda Maria Simões Rodrigues Santos.
+«[nome].
 
-Manuel da Conceição Silva.
+[nome].
 
-Maria Adelaide Carvalho de Oliveira Amado Meneses.»
+[nome].»
 
 13 de Setembro de 2011. - O Presidente do Conselho de Administração, Fernando Almeida.
 

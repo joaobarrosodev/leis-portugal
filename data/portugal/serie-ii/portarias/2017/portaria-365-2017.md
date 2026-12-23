@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 A Casa Dr. Barata dos Santos constituiu desde a sua origem uma referência obrigatória para o escol de arquitetos de então, apesar de se situar na raia alentejana, muito longe dos grandes centros urbanos do litoral.
 
-Esta casa-pátio unifamiliar, concebida e construída na transição das décadas de 50 e 60 do século XX, destaca-se não apenas pela notoriedade do gabinete do seu autor, o arquiteto Nuno Teotónio Pereira, e dos seus colaboradores Nuno Portas e Pedro Vieira de Almeida, mas igualmente porque a sua conceção foi alvo de uma profunda e inédita reflexão teórica, quando a arquitetura e o urbanismo em Portugal se balizavam pelos paradigmas da «arquitetura de regime» do Estado Novo, que se queria definitivamente superado, e pelo retomar do Movimento Moderno, agora atento à cultura tradicional.
+Esta casa-pátio unifamiliar, concebida e construída na transição das décadas de 50 e 60 do século XX, destaca-se não apenas pela notoriedade do gabinete do seu autor, o arquiteto [nome], e dos seus colaboradores [nome], mas igualmente porque a sua conceção foi alvo de uma profunda e inédita reflexão teórica, quando a arquitetura e o urbanismo em Portugal se balizavam pelos paradigmas da «arquitetura de regime» do Estado Novo, que se queria definitivamente superado, e pelo retomar do Movimento Moderno, agora atento à cultura tradicional.
 
-O projeto, no entanto, ultrapassou estes horizontes, introduzindo referências até então inéditas no país, conjugando citações eruditas (Frank Loyd Wright, Carlo Scarpa, Alvar Aalto) e inovações cultas com uma matriz popular, mediterrânica e intimista. Soube ainda estar exemplarmente à altura da responsabilidade da intervenção moderna no tecido urbano histórico de Vila Viçosa, marcado pela homogeneidade de um casario tradicional pontuado por imóveis de grande valor cultural, cujas vistas foram cuidadosamente integradas na habitação.
+O projeto, no entanto, ultrapassou estes horizontes, introduzindo referências até então inéditas no país, conjugando citações eruditas ([nome], [nome], [nome]) e inovações cultas com uma matriz popular, mediterrânica e intimista. Soube ainda estar exemplarmente à altura da responsabilidade da intervenção moderna no tecido urbano histórico de Vila Viçosa, marcado pela homogeneidade de um casario tradicional pontuado por imóveis de grande valor cultural, cujas vistas foram cuidadosamente integradas na habitação.
 
 A classificação da Casa Dr. Barata dos Santos reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao génio do respetivo criador, à sua conceção arquitetónica, urbanística e paisagística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

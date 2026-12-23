@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,11 +108,11 @@ Quadro de Oficiais TODCI
 
 Tenente-coronel:
 
-MAJ TODCI ADCN 040458 G José António Rendas Graça COA
+MAJ TODCI ADCN [número] G [nome]
 
-MAJ TODCI Q 049926 K Jorge Manuel Jesus dos Santos CA
+MAJ TODCI Q [número] K [nome]
 
-2 - O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do art. 191.º do Estatuto dos Militares das Forças Armadas e o segundo preenche vaga em aberto no respetivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TODCI 049913-H Fernando Manuel Rodrigues Palma Cavaco, verificada em 21 de outubro de 2013.
+2 - O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do art. 191.º do Estatuto dos Militares das Forças Armadas e o segundo preenche vaga em aberto no respetivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TODCI [número] [nome], verificada em 21 de outubro de 2013.
 
 3 - Contam a antiguidade desde 21 de outubro de 2013.
 
@@ -118,6 +120,6 @@ MAJ TODCI Q 049926 K Jorge Manuel Jesus dos Santos CA
 
 5 - São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do art.º 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-15 de novembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+15 de novembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207403654

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -332,7 +334,7 @@ Acompanhados de tradução para língua portuguesa devidamente certificada, quan
 
 3) Documentos relativos aos requisitos habilitacionais, consoante situação do candidato:
 
-a) Estudantes titulares de ensino secundário português: Ficha ENES comprovativa da realização dos exames nacionais do ensino secundário.
+a) Estudantes titulares de ensino secundário português: [nome] comprovativa da realização dos exames nacionais do ensino secundário.
 
 b) Estudantes titulares de ensino secundário estrangeiro (sem exames nacionais): os documentos previstos no anterior art. 13.º
 

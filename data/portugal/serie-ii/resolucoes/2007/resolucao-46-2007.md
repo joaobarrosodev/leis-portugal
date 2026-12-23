@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,11 +109,11 @@ Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, pelo período de três anos, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, o licenciado Augusto José Pereira Luís presidente do conselho de administração da Navegação Aérea de Portugal - NAV Portugal, E. P. E.
+1 - Nomear, pelo período de três anos, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, o licenciado [nome] presidente do conselho de administração da Navegação Aérea de Portugal - NAV Portugal, E. P. E.
 
-2 - Nomear, pelo período de três anos, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, os licenciados Alexandre Ulrich Kuhl de Oliveira, Carlos Alberto Cardoso Rodrigues Beja, António José Santiago de Freitas e José Carlos Costa Infante de la Cerda vogais do órgão referido no número anterior.
+2 - Nomear, pelo período de três anos, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, os licenciados [nome], [nome], [nome] vogais do órgão referido no número anterior.
 
-3 - Determinar que o licenciado Alexandre Ulrich Kuhl de Oliveira exerce as suas funções nos termos do disposto na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de Março, que aprovou o estatuto do gestor público.
+3 - Determinar que o licenciado [nome] exerce as suas funções nos termos do disposto na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de Março, que aprovou o estatuto do gestor público.
 
 4 - Estabelecer que a presente resolução produz efeitos a partir da data da sua aprovação.
 

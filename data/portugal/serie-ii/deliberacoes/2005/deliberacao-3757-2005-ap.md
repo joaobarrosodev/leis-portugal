@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3757/2005 - AP. - Por deliberação do presidente do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 30 de Setembro de 2005, após anuência da Sub-Região de Saúde de Setúbal e do conselho de administração deste Hospital:
 
-Maria Gabriela Correia Lopes, assistente graduada de clínica geral do quadro de pessoal da Sub-Região de Saúde de Setúbal, a exercer funções no Centro de Saúde da Quinta da Lomba - autorizada a renovação do regime de acumulação de funções, doze horas semanais, com efeitos a 1 de Julho de 2005, pelo período de um ano.
+[nome], assistente graduada de clínica geral do quadro de pessoal da Sub-Região de Saúde de Setúbal, a exercer funções no Centro de Saúde da Quinta da Lomba - autorizada a renovação do regime de acumulação de funções, doze horas semanais, com efeitos a 1 de Julho de 2005, pelo período de um ano.
 
 20 de Outubro de 2005. - O Presidente do Conselho de Administração, Serafim Machado e Sousa.

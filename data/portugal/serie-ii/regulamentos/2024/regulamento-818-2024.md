@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -561,7 +563,7 @@ b) O PIN confirmativo, por SMS, e/ou por via eletrónica, enviado com, pelo meno
 
 2 - O e-mail, o número de telemóvel e qualquer outra informação adicional a utilizar nos processos automáticos de reenvio de credenciais são os que constam nos registos da Ordem à data do fecho do universo eleitoral.
 
-3 - O e-mail a utilizar no processo automático de reenvio é o disponibilizado pelo endereço votoeletronico@ordemdosfisioterapeutas.pt - e o número de telemóvel é o registado para efeitos de certificado digital.
+3 - O e-mail a utilizar no processo automático de reenvio é o disponibilizado pelo endereço [número] - e o número de telemóvel é o registado para efeitos de certificado digital.
 
 ###### Artigo 37.º — Da plataforma eleitoral
 

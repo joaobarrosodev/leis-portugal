@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,47 +116,47 @@ Tenente:
 
 Quadro de Oficiais NAV
 
-ALF NAV 131362 C Rui Miguel Alvarez Bastos BA6
+ALF NAV [número] C [nome] BA6
 
-ALF NAV 133500 G Tiago Messias de Cavaco Henriques Lobo BA6
+ALF NAV [número] G [nome] BA6
 
-ALF NAV 134527 D Nuno Ricardo Lopes Marques BA6
+ALF NAV [número] D [nome] BA6
 
 Quadro de Oficiais TOCC
 
-ALF TOCC 125894 L Ricardo Marranita Venancio BA11
+ALF TOCC [número] L [nome] BA11
 
 Quadro de Oficiais TOCART
 
-ALF TOCART 134018 C Helder Oliveira Constantino BA4
+ALF TOCART [número] C [nome] BA4
 
-ALF TOCART 129858 F Ângelo Filipe da Silva Duarte BA4
+ALF TOCART [número] F [nome] BA4
 
 Quadro de Oficiais TODCI
 
-ALF TODCI 128943 J José Manuel de Oliveira Malhão Viralhada CA
+ALF TODCI [número] J [nome]
 
-ALF TODCI 134028 L Rui Artur Paixão Honrado CA
+ALF TODCI [número] L [nome]
 
 Quadro de Oficiais TMMA
 
-ALF TMMA 133206 G Dionísio José Reduto Matias DGMFA
+ALF TMMA [número] G [nome]
 
-ALF TMMA 129350 J Vítor Manuel Barbosa Fonseca BA5
+ALF TMMA [número] J [nome] BA5
 
 Quadro de Oficiais TMMEL
 
-ALF TMMEL 125744 H Daniel Pinto Fernandes Cavadinha CFMTFA
+ALF TMMEL [número] H [nome]
 
 Quadro de Oficiais TABST
 
-ALF TABST 134416 B Rui Pedro Lopes de Oliveira BA4
+ALF TABST [número] B [nome] BA4
 
 Quadro de Oficiais TPAA
 
-ALF TPAA 133171 L Filipa Alexandra Ferreira da Costa BALUM
+ALF TPAA [número] L [nome]
 
-ALF TPAA 129433 E Tiago Pereira Valente BA4
+ALF TPAA [número] E [nome] BA4
 
 2 - As presentes promoções são realizadas ao abrigo do n.º 2 do artigo 6.º da [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, para satisfazerem necessidades de cariz operacional da Força Aérea, nomeadamente de desempenho de funções de comando e chefia em unidades operacionais e para a formação, treino, aprontamento e sustentação operacional, e que são indispensáveis para o cumprimento da missão.
 
@@ -164,6 +166,6 @@ ALF TPAA 129433 E Tiago Pereira Valente BA4
 
 5 - São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-22 de novembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+22 de novembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207418972

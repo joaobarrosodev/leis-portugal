@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 641-A/2000
 
-Deliberação n.º 641-A/2000. - Por deliberações dos conselhos de administração do Hospital de São Pedro Pescador e da Administração Regional de Saúde do Norte de 5 e de 16 de Maio de 2000, respectivamente, e após despacho favorável do conselho de administração do Hospital de São João, Porto, de 27 de Abril de 2000, foi autorizada a transferência do assistente graduado de cirurgia Dr. Antóno Carlos Besteiro Mexedo, do quadro de pessoal do Hospital de São João, Porto, para idêntico lugar do quadro de pessoal do Hospital de São Pedro Pescador, com início de funções à data da publicação da presente deliberação.
+Deliberação n.º 641-A/2000. - Por deliberações dos conselhos de administração do Hospital de São Pedro Pescador e da Administração Regional de Saúde do Norte de 5 e de 16 de Maio de 2000, respectivamente, e após despacho favorável do conselho de administração do Hospital de São João, Porto, de 27 de Abril de 2000, foi autorizada a transferência do assistente graduado de cirurgia Dr. [nome], do quadro de pessoal do Hospital de São João, Porto, para idêntico lugar do quadro de pessoal do Hospital de São Pedro Pescador, com início de funções à data da publicação da presente deliberação.
 
 24 de Maio de 2000. - O Director, Victor Manuel Ramalho Saraiva.

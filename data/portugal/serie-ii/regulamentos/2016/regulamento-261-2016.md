@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,7 +176,7 @@ São destinatários do programa o jovem que reúna, cumulativamente, os seguinte
 
 a) Tenha entre 18 e 30 anos, inclusive, contados à data de início da atividade;
 
-b) Seja residente em Barrancos, há mais de 12 meses, em relação ao início da atividade, confirmada pelo recenseamento eleitoral;
+b) Seja residente em [morada], há mais de 12 meses, em relação ao início da atividade, confirmada pelo recenseamento eleitoral;
 
 c) Esteja desempregado há mais de seis meses, em relação à data de início da atividade, confirmada com informação da Segurança Social;
 

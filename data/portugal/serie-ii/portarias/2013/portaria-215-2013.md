@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,11 +109,11 @@ validation:
 
 # Portaria n.º 215/2013
 
-A Igreja e o Convento de São Francisco foram fundados em 1547, em terrenos doados por D. João III aos frades franciscanos na vila de Moura, tendo-se a edificação prolongado até 1693, ano em que foi concluído o portal da igreja. O templo, anexo ao espaço claustral, é sem dúvida o elemento de maior interesse arquitetónico e artístico do conjunto monumental.
+A Igreja e o Convento de São Francisco foram fundados em 1547, em terrenos doados por [nome] aos frades franciscanos na vila de Moura, tendo-se a edificação prolongado até 1693, ano em que foi concluído o portal da igreja. O templo, anexo ao espaço claustral, é sem dúvida o elemento de maior interesse arquitetónico e artístico do conjunto monumental.
 
 O edifício, de grandes proporções e feição claramente erudita, respeita o modelo regional das ordens mendicantes, de acordo com as diretrizes emanadas do Concílio de Trento. Apesar da cronologia tardia da sua edificação, manteve as linhas austeras e sóbrias do figurino maneirista. Da estrutura destaca-se o portal clássico, em mármore, e a cobertura da nave, com as abóbadas nervuradas de tradição gótica, cuja utilização nos modelos de igrejas-salão se arrastou até à segunda metade do século xvi.
 
-No interior merecem particular referência os retábulos de talha setecentistas, em estilo rococó, dos reinados de D. José I e D. Maria I, entre os quais sobressai o retábulo-mor de tradição franciscana, cujos tons pardos são apenas acentuados por apontamentos de douramento e policromia, bem como a denominada Capela da Vieira, magnífico espaço maneirista de planta semicircular e cobertura em forma de concha, onde a profusa decoração é regida pelo mesmo espírito austero, caracteristicamente pós-tridentino, que preside à composição geral do imóvel.
+No interior merecem particular referência os retábulos de talha setecentistas, em estilo rococó, dos reinados de [nome] I e [nome] I, entre os quais sobressai o retábulo-mor de tradição franciscana, cujos tons pardos são apenas acentuados por apontamentos de douramento e policromia, bem como a denominada Capela da Vieira, magnífico espaço maneirista de planta semicircular e cobertura em forma de concha, onde a profusa decoração é regida pelo mesmo espírito austero, caracteristicamente pós-tridentino, que preside à composição geral do imóvel.
 
 A classificação da Igreja e Convento de São Francisco reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico e religioso, ao seu valor estético, técnico e material intrínseco e à sua conceção arquitetónica e urbanística.
 

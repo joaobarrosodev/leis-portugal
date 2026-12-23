@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Portaria n.º 1862/2000 (2.ª série)
 
-Portaria n.º 1862/2000 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Armada exonerar a contar de 30 de Agosto de 2000, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o 22280, capitão-tenente AN Paulo Jorge do Nascimento Coelho, do cargo "SJ-813 (ex. C-442) purchasing contracting officer" no Quartel-General Regional Sul do Atlântico.
+Portaria n.º 1862/2000 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Armada exonerar a contar de 30 de Agosto de 2000, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o [número], capitão-tenente AN [nome], do cargo "SJ-813 (ex. C-442) purchasing contracting officer" no Quartel-General Regional Sul do Atlântico.
 
 17 de Novembro de 2000. - O Chefe do Estado-Maior-General das Forças Armadas, Manuel José Alvarenga de Sousa Santos, general. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

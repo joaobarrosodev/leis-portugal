@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,29 +91,29 @@ validation:
 
 Portaria n.º 689/2006 (2.ª série). - Por portaria de 23 de Fevereiro de 2006 do GEN CEME, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, ingressaram no QP de medicina e foram promovidos ao posto de alferes e tenente os seguintes militares:
 
-TEN AL MED 06201698, Mafalda Sofia Fernandes Marcelino - 15,29.
+TEN AL MED [número], [nome] - 15,29.
 
-TEN AL MED 13795298, Nuno Miguel Taipa Leandro Dominguez - 14,82.
+TEN AL MED [número], [nome] - 14,82.
 
-TEN AL MED 06202497, Rui Manuel Pereira Fialho - 14,75.
+TEN AL MED [número], [nome] - 14,75.
 
-TEN AL MED 16948798, João Paulo do Amaral Ferreira - 14,69.
+TEN AL MED [número], [nome] - 14,69.
 
-TEN AL MED 04276697, Hugo Rafael Francisco Rodrigues - 14,60.
+TEN AL MED [número], [nome] - 14,60.
 
-TEN AL MED 00606298, Jorge Miguel da Veiga Martinho - 14,55.
+TEN AL MED [número], [nome] - 14,55.
 
-TEN AL MED 03438998, Ana Carina Brandão Amaral - 14,35.
+TEN AL MED [número], [nome] - 14,35.
 
-TEN AL MED 02510098, Ivo Ricardo Soares de Carvalho - 14,31.
+TEN AL MED [número], [nome] - 14,31.
 
-TEN AL MED 03063496, Nuno A. Passarinho Pereira de Oliveira - 14,08.
+TEN AL MED [número], [nome] - 14,08.
 
-TEN AL MED 13966297, Ângela Sofia Gairifo Manuel Dias Pedro - 14,07.
+TEN AL MED [número], [nome] - 14,07.
 
-TEN AL MED 07833797, Raquel Ferreira Alves da Silva Santos - 14,03.
+TEN AL MED [número], [nome] - 14,03.
 
-TEN AL MED 05665797, Frederico Nuno Faro Varandas - 13,69.
+TEN AL MED [número], [nome] - 13,69.
 
 Contam a antiguidade no posto de alferes desde 1 de Outubro de 2003.
 

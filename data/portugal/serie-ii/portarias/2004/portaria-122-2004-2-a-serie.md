@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 122/2004 (2.ª série)
 
-Portaria n.º 122/2004 (2.ª série). - Considerando que em 1 de Abril de 2002 a engenheira Isabel Maria Montes Mertens cessou funções como chefe de divisão do ex-Instituto de Promoção Ambiental, do Ministério das Cidades, Ordenamento do Território e Ambiente;
+Portaria n.º 122/2004 (2.ª série). - Considerando que em 1 de Abril de 2002 a engenheira [nome] cessou funções como chefe de divisão do ex-Instituto de Promoção Ambiental, do Ministério das Cidades, Ordenamento do Território e Ambiente;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

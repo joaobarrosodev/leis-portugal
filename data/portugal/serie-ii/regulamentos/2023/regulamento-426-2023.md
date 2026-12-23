@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,9 +156,9 @@ Serão atribuídas até oito bolsas de criação artística com o valor de até 
 
 2 - Os Formulários de candidatura são submetidos através do(s) seguinte(s) email(s):
 
-rute.nobre@cm-nazare.pt
+[número]
 
-mariana.matias@cm-nazare.pt
+[número]
 
 3 - Sem prejuízo de eventuais alterações na orgânica dos serviços do Município da Nazaré, é da responsabilidade do Gabinete de Património e Cultura e do Gabinete de Gestão de Eventos e Apoio ao Associativismo o acompanhamento das candidaturas, bem como a prestação de informações e esclarecimentos às candidatas e candidatos.
 

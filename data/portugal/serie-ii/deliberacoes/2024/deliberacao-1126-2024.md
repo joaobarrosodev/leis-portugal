@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1126/2024
 
-Na sequência do procedimento concursal destinado ao preenchimento de 1 (um) posto de trabalho na categoria de enfermeiro-gestor para serviços ou unidades das áreas de saúde materna e obstétrica, a preencher por enfermeiros detentores da especialidade de saúde materna e obstétrica, da carreira de enfermagem e especial de enfermagem, no âmbito do mapa de pessoal da Unidade Local de Saúde Almada-Seixal, E. P. E., a que se reporta o [Aviso (extrato) n.º 25336-C/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/25336-c-2023-835864055), publicado na 2.ª série do Diário da República, n.º 250, de 29 de dezembro e por deliberação de 03-07-2024 do Conselho de Administração da Unidade Local de Saúde Almada-Seixal, E. P. E., é nomeada a Enfermeira Especialista Elisabete Garcia da Cunha dos Santos, na categoria de Enfermeira-Gestora, com produção de efeitos a 02-07-2024.
+Na sequência do procedimento concursal destinado ao preenchimento de 1 (um) posto de trabalho na categoria de enfermeiro-gestor para serviços ou unidades das áreas de saúde materna e obstétrica, a preencher por enfermeiros detentores da especialidade de saúde materna e obstétrica, da carreira de enfermagem e especial de enfermagem, no âmbito do mapa de pessoal da Unidade Local de Saúde Almada-Seixal, E. P. E., a que se reporta o [Aviso (extrato) n.º 25336-C/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/25336-c-2023-835864055), publicado na 2.ª série do Diário da República, n.º 250, de 29 de dezembro e por deliberação de 03-07-2024 do Conselho de Administração da Unidade Local de Saúde Almada-Seixal, E. P. E., é nomeada a Enfermeira [nome], na categoria de Enfermeira-Gestora, com produção de efeitos a 02-07-2024.
 
 12 de agosto de 2024. - A Presidente do Conselho de Administração, Teresa Machado Luciano.
 

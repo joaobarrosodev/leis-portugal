@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,16 +132,16 @@ i) Seis exemplares de cada um dos trabalhos científicos e ou pedagógicos refer
 
 10 - O júri terá a constituição que a seguir se refere:
 
-Presidente - Valter Victorino Lemos, professor-coordenador, presidente do Instituto Politécnico de Castelo Branco.
+Presidente - [nome], professor-coordenador, presidente do Instituto Politécnico de Castelo Branco.
 
 Vogais:
 
-Maria João Monteiro Brilhante, professora associada da Faculdade de Letras da Universidade de Lisboa.
+[nome], professora associada da Faculdade de Letras da Universidade de Lisboa.
 
-António Manuel Seixas Sampaio Nóvoa, professor catedrático da Faculdade de Psicologia e de Ciências da Educação Universidade de Lisboa.
+[nome], professor catedrático da Faculdade de Psicologia e de Ciências da Educação Universidade de Lisboa.
 
-Lucília Maria de Oliveira Rodrigues da Costa Valente, professora associada do Departamento de Artes da Universidade de Évora.
+[nome], professora associada do Departamento de Artes da Universidade de Évora.
 
-Maria Eugénia Miranda Afonso Vasques, professora-coordenadora da Escola Superior de Teatro e Cinema do Instituto Politécnico de Lisboa.
+[nome], professora-coordenadora da Escola Superior de Teatro e Cinema do Instituto Politécnico de Lisboa.
 
 8 de Maio de 2003. - O Presidente, Valter Victorino Lemos.

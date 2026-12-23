@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1260/2003. - Por deliberação do conselho de administração do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia de Lisboa, S. A.:
 
-José Eduardo Tavares de Castro, chefe de serviço da carreira médica do quadro deste Centro - autorizada a renovação da licença sem vencimento por um ano a partir de 2 de Maio de 2003.
+[nome], chefe de serviço da carreira médica do quadro deste Centro - autorizada a renovação da licença sem vencimento por um ano a partir de 2 de Maio de 2003.
 
 17 de Junho de 2003. - A Administradora Executiva, Teresa Delgado.

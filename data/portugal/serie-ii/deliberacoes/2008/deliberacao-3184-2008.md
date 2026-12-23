@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1131785:por
 title: Deliberação n.º 3184/2008
 short_title: null
-summary: Acumulação de funções privadas de Maria Adelaide Ramalho Medinas dos Santos - enfermeira-chefe
+summary: Acumulação de funções privadas de [nome] - enfermeira-chefe
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 3184/2008
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, de 22/10/2008, Maria Adelaide Ramalho Medinas dos Santos, Enfermeira Chefe, do quadro de pessoal do Ex-Hospital do Barlavento Algarvio, foi autorizada a exercer funções, no Instituto Piaget em Silves, em regime de acumulação de funções privadas, com horário de trabalho de 4 horas semanais, ao abrigo do artigo 32.º, do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586) de 07/12, e [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23/12. (Isento de fiscalização prévia do Tribunal de Contas)
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento [nome], de 22/10/2008, [nome], Enfermeira Chefe, do quadro de pessoal do Ex-Hospital do [nome], foi autorizada a exercer funções, no Instituto Piaget em Silves, em regime de acumulação de funções privadas, com horário de trabalho de 4 horas semanais, ao abrigo do artigo 32.º, do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586) de 07/12, e [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23/12. (Isento de fiscalização prévia do Tribunal de Contas)
 
 25 de Novembro de 2008. - A Vogal do Conselho de Administração, Maria da Conceição Chagas Saúde.

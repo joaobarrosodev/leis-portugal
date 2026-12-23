@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,95 +96,95 @@ Portaria n.º 1239/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Força
 
 a) TMMA:
 
-SOLCAD TMMA SEN (129421-A) Paulo Fernando Fonseca Costa - CFMTFA.
+SOLCAD TMMA SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TMMA SEN (129444-L) Francisco Joel Correia Gomes - CFMTFA.
+SOLCAD TMMA SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TMMA SEN (129423-H) André Macatrão Limpinho - CFMTFA.
+SOLCAD TMMA SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TMMA SEN (129419-K) Nuno Manuel Monteiro Pereira - CFMTFA.
+SOLCAD TMMA SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TMMA SEN (129435-A) Estêvão José Ribeiro Mendes Antunes - CFMTFA.
+SOLCAD TMMA SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TMMA SEN (129422-K) Dave Manuel Lopes Estêvão - CFMTFA.
+SOLCAD TMMA SEN ([número]) [nome] - CFMTFA.
 
 b) TMMT:
 
-SOLCAD TMMT SEN (129351-G) Paulo Alexandre Couto Teixeira dos Santos - CFMTFA.
+SOLCAD TMMT SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TMMT SEN (129468-H) Nuno Miguel Gomes Correia de Andrade - CFMTFA.
+SOLCAD TMMT SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TMMT SEN (129350-J) Vítor Manuel Barbosa Fonseca - CFMTFA.
+SOLCAD TMMT SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TMMT SEN (129347-J) Bruno Rafael Alves dos Prazeres - CFMTFA.
+SOLCAD TMMT SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TMMT SEN (129346-L) José Manuel Carneiro Nogueira - CFMTFA.
+SOLCAD TMMT SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TMMT SEN (129345-B) Júlio Manuel Marques Sarabanda - CFMTFA.
+SOLCAD TMMT SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TMMT SEN (129349-E) Miguel Varanda Reis de Matos - CFMTFA.
+SOLCAD TMMT SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TMMT SEN (129546-C) Jorge Alberto de Brito Ramalho - CFMTFA.
+SOLCAD TMMT SEN ([número]) [nome] - CFMTFA.
 
 c) TMMEL:
 
-SOLCAD TMMEL SEN (129434-C) Nuno Alexandre Luís Dias - CFMTFA.
+SOLCAD TMMEL SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TMMEL SEN (129425-D) Diogo Nuno da Cruz Amorim - CFMTFA.
+SOLCAD TMMEL SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TMMEL SEN (129440-H) Rui Manuel de Mendonça Lourenço - CFMTFA.
+SOLCAD TMMEL SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TMMEL SEN (129414-J) César Ricardo Duarte das Neves - CFMTFA.
+SOLCAD TMMEL SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TMMEL SEN (129420-C) João Miguel Dias Botelho - CFMTFA.
+SOLCAD TMMEL SEN ([número]) [nome] - CFMTFA.
 
 d) TMAEQ:
 
-SOLCAD TMAEQ SEN (129441-F) Luís Filipe Lopes Guicho - CFMTFA.
+SOLCAD TMAEQ SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TMAEQ SEN (129442-D) Gonçalo Filipe Carreira Reixa - CFMTFA.
+SOLCAD TMAEQ SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TMAEQ SEN (129438-F) Gonçalo Ricardo Ferreira Carreira - CFMTFA.
+SOLCAD TMAEQ SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TMAEQ SEN (129466-A) Clarisse Cândida dos Santos Nogueira - CFMTFA.
+SOLCAD TMAEQ SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TMAEQ SEN (129427-L) Nuno Miguel da Silva Martins - CFMTFA.
+SOLCAD TMAEQ SEN ([número]) [nome] - CFMTFA.
 
 e) TINF:
 
-SOLCAD TINF SEN (129424-F) Adriano da Silva Gaspar - CFMTFA.
+SOLCAD TINF SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TINF SEN (129429-G) Licínio José Zacarias Patrício - CFMTFA.
+SOLCAD TINF SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TINF SEN (129431-J) Marco Miguel Fernandes da Silva - CFMTFA.
+SOLCAD TINF SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TINF SEN (129436-K) Alexandre Cardoso Ruivinho - CFMTFA.
+SOLCAD TINF SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TINF SEN (129430-L) Pedro Jorge da Silva Moutinho - CFMTFA.
+SOLCAD TINF SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TINF SEN (129417-C) Maria Filipa Pinto e Carvalho - CFMTFA.
+SOLCAD TINF SEN ([número]) [nome] - CFMTFA.
 
 f) TPAA:
 
-SOLCAD TPAA SEN (129413-L) Pedro Tiago da Silva Pereira da Terra - CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TPAA SEN (129445-J) Vítor Emanuel de Carvalho Rodrigues de Almeida - CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TPAA SEN (129433-E) Tiago Pereira Valente - CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TPAA SEN (129439-D) Marco Paulo Wong Carvalho - CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TPAA SEN (129428-J) Tiago Miguel Antunes Teotóneo - CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TPAA SEN (129443-B) David Alexandre Alcacarenho Santos - CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TPAA SEN (129415-G) Pedro Nuno Sales Duque - CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TPAA SEN (129418-A) Énia Sueli dos Prazeres Pires Bento - CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TPAA SEN (129432-G) Vanessa Ferreira Borges Gerardo - CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome] - CFMTFA.
 
-SOLCAD TPAA SEN (129437-H) Inês Mesquita de Sousa - CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome] - CFMTFA.
 
 Contam a antiguidade e os efeitos administrativos deste 7 de Junho de 2000.
 

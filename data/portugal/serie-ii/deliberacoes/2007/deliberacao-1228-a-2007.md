@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ e) Competências que lhes permitam uma aprendizagem autónoma ao longo da vida.
 
 2 - São objectivos específicos do Ciclo de Estudos de Mestrado Integrado em Engenharia Física:
 
-a) Formar profissionais habilitados a praticar actos de Engenharia, em particular baseados em conhecimentos profundos nas áreas de especialização do Mestrado Integrado em Engenharia Física, nomeadamente em Materiais, Micro e Nano Dispositivos, Spintrónica, Óptica, Optoelectrónica, Lasers, Instrumentação, quer em aspectos fundamentais, quer em aspectos aplicados e orientados para a Engenharia;
+a) Formar profissionais habilitados a praticar actos de Engenharia, em particular baseados em conhecimentos profundos nas áreas de especialização do Mestrado Integrado em Engenharia Física, nomeadamente em Materiais, Micro e [nome], Spintrónica, Óptica, Optoelectrónica, Lasers, Instrumentação, quer em aspectos fundamentais, quer em aspectos aplicados e orientados para a Engenharia;
 
 b) Dominar técnicas experimentais avançadas nas áreas de Materiais, Optoelectrónica e Lasers;
 
@@ -132,7 +134,7 @@ d) Obter conhecimentos e competências sobre modelização de sistemas físicos 
 
 e) Atingir uma visão abrangente e esclarecida dos fundamentos e do papel das tecnologias avançadas e da inovação tecnológica, e adquirir competências no domínio da gestão de tecnologia e de projectos de I&D
 
-f) Adquirir capacidades para desenvolver actividades de estudo, de concepção, de projecto computacional/experimental e de desenvolvimento, integrando competências adquiridas nas várias áreas de formação (Ciências Básicas, Ciências de Engenharia, Ciências de Especialidade, e Ciências Complementares), orientadas para domínios de aplicação como os de Metrologia, Saúde e Biologia, Sistemas de Informação e Comunicação, Tecnologia de Criogenia e Alto Vácuo, Materiais Funcionais e Micro/Nano Dispositivos, Sensores e Actuadores.
+f) Adquirir capacidades para desenvolver actividades de estudo, de concepção, de projecto computacional/experimental e de desenvolvimento, integrando competências adquiridas nas várias áreas de formação (Ciências Básicas, Ciências de Engenharia, Ciências de Especialidade, e Ciências Complementares), orientadas para domínios de aplicação como os de Metrologia, Saúde e Biologia, Sistemas de Informação e Comunicação, Tecnologia de Criogenia e Alto Vácuo, Materiais Funcionais e Micro/[nome], Sensores e Actuadores.
 
 ###### Artigo 4.º — Direcção e coordenação do curso de mestrado
 

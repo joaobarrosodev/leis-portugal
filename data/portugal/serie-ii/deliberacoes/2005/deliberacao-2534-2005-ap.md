@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,26 +88,26 @@ Deliberação n.º 2534/2005 - AP. - Por deliberação de 28 de Abril de 2005 do
 
 Centro de Saúde de Aldoar:
 
-Carla Maria Claro Teixeira - início em 16 de Fevereiro de 2005.
+[nome] - início em 16 de Fevereiro de 2005.
 
-Débora Gomes Silva - início em 16 de Fevereiro de 2005.
+[nome] - início em 16 de Fevereiro de 2005.
 
-Francisco Manuel Sousa Carvalho - início em 16 de Fevereiro de 2005.
+[nome] - início em 16 de Fevereiro de 2005.
 
-Nélson Sousa Magalhães - início em 16 de Fevereiro de 2005.
+[nome] - início em 16 de Fevereiro de 2005.
 
-Paulo Ribeiro Borges Almeida - início em 16 de Fevereiro de 2005.
+[nome] - início em 16 de Fevereiro de 2005.
 
-Tiago Alexandre Rodrigues Soares - início em 16 de Fevereiro de 2005.
+[nome] - início em 16 de Fevereiro de 2005.
 
-Tiago Filipe Gonçalves Couto - início em 16 de Fevereiro de 2005.
+[nome] - início em 16 de Fevereiro de 2005.
 
 Centro de Saúde do Marco de Canaveses:
 
-Paula Cristina Alves Rocha - início em 9 de Dezembro de 2004.
+[nome] - início em 9 de Dezembro de 2004.
 
 Centro de Saúde de Paranhos:
 
-Tiago Moura Sá Bordalo - início em 25 de Janeiro de 2005.
+[nome] - início em 25 de Janeiro de 2005.
 
 14 de Junho de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

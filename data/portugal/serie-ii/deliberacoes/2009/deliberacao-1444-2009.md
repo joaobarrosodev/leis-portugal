@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2090092:por
 title: Deliberação n.º 1444/2009
 short_title: null
-summary: Designa o licenciado o Arlindo Manuel Simões dos Santos Presidente do Conselho Clínico do Agrupamento de Centros
-  de Saúde do Baixo Mondego I
+summary: Designa o licenciado o [nome] do Conselho Clínico do Agrupamento de Centros de Saúde do Baixo Mondego I
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +96,7 @@ validation:
 
 Nos termos do disposto no artigo25.º do Dec-[Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/lei/28-2008-456484) de 22 de Fevereiro, delibera-se o seguinte:
 
-1 - Designar para presidente do conselho clínico do ACES Baixo Mondego I o Licenciado Arlindo Manuel Simões dos Santos, Assistente Graduado Medicina Geral e Familiar, cuja nota biográfica se anexa, com base na proposta do director executivo.
+1 - Designar para presidente do conselho clínico do ACES Baixo Mondego I o Licenciado [nome], Assistente Graduado Medicina Geral e Familiar, cuja nota biográfica se anexa, com base na proposta do director executivo.
 
 2 - O presente despacho produz efeitos à data da sua assinatura.
 
@@ -103,7 +104,7 @@ Nos termos do disposto no artigo25.º do Dec-[Lei n.º 28/2008](https://diarioda
 
 Breves notas curriculares
 
-Arlindo Manuel Simões dos Santos, nasceu em Ceira, no dia 6 de Abril de 1954.
+[nome], nasceu em Ceira, no dia [data].
 
 Concluiu a sua licenciatura em Medicina, em Coimbra, no dia 31 de Julho de 1979.
 

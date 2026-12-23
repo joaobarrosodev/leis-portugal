@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 1053/2003 - AP. - Por deliberação de 22 de Abril de 2003 do
 
 Centro de Saúde de Campanhã:
 
-Sofia Brigido Gouveia Graça Moura - início em 18 de Dezembro de 2002.
+[nome] - início em 18 de Dezembro de 2002.
 
 Centro de Saúde de Póvoa de Varzim:
 
-Vera Mónica Pontes Correia - início em 27 de Fevereiro de 2003.
+[nome] - início em 27 de Fevereiro de 2003.
 
 31 de Julho de 2003. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

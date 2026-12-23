@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais ENGEL:
 
 Tenente-coronel:
 
-MAJ ENGEL ADCN 082186-B, Armando Carlos Marcos Correia de Barros, DGPDN.
+MAJ ENGEL ADCN [número], [nome], DGPDN.
 
-MAJ ENGEL Q 040401-C, António Manuel de Oliveira Fernandes, IGFA.
+MAJ ENGEL Q [número], [nome], IGFA.
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR ENGEL 079262-E, Domingos Manuel Lopes de Matos, verificada em 18 de Dezembro de 2006.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR ENGEL [número], [nome], verificada em 18 de Dezembro de 2006.
 
 Contam a antiguidade e os efeitos administrativos desde 18 de Dezembro de 2006.
 

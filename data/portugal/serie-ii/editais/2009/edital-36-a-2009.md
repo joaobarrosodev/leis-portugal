@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -169,25 +171,25 @@ Presidente: Vice-Reitor da Universidade de Coimbra, Professor Doutor António Ma
 
 Vogais:
 
-Doutor Carlos Alberto Nieto de Castro, Professor Catedrático da Faculdade de Ciências da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências da Universidade de Lisboa;
 
-Doutor Alírio Egídio Rodrigues, Professor Catedrático da Faculdade de Engenharia da Universidade do Porto;
+Doutor [nome], Professor Catedrático da Faculdade de Engenharia da Universidade do Porto;
 
-Doutor Carlos Albino Veiga da Costa, Professor Catedrático da Faculdade de Engenharia da Universidade do Porto;
+Doutor [nome], Professor Catedrático da Faculdade de Engenharia da Universidade do Porto;
 
-Doutor Sebastião José Cabral Feyo de Azevedo, Professor Catedrático da Faculdade de Engenharia da Universidade do Porto;
+Doutor [nome], Professor Catedrático da Faculdade de Engenharia da Universidade do Porto;
 
-Doutor Francisco Manuel da Silva Lemos, Professor Catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa;
+Doutor [nome], Professor Catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa;
 
-Doutor Manuel José Teixeira Carrondo, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
 
-Doutor José António Couto Teixeira, Professor Catedrático da Universidade do Minho;
+Doutor [nome], Professor Catedrático da Universidade do Minho;
 
-Doutora Maria Margarida Lopes Figueiredo, Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutora [nome], Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutora Maria Helena Mendes Gil, Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutora [nome], Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutor Luís Guilherme Arnaut Moreira, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
 E para constar se lavrou o presente edital, que vai ser afixado na Faculdade e na Porta Férrea.
 

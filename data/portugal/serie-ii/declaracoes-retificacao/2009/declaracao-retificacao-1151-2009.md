@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ Com entrada em vigor, a 1 de Janeiro de 2009, do Regime do Contrato de Trabalho 
 
 Deve ler-se:
 
-«que os candidatos, Luís Manuel Pereira Marques Moura, Cláudia Luciano Martins e Maria Teresa Ferreira Santos, transitam da modalidade de nomeação definitiva, para a modalidade de contrato de trabalho em funções públicas, por tempo indeterminado, na categoria de assistente técnico, da carreira de assistente técnico, ao abrigo do disposto na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro e na [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, para o nível remuneratório 09, subnível 123, a que corresponde a remuneração mensal de 923,42(euro) (novecentos e vinte e três euros e quarenta e dois cêntimos).»
+«que os candidatos, [nome], [nome], transitam da modalidade de nomeação definitiva, para a modalidade de contrato de trabalho em funções públicas, por tempo indeterminado, na categoria de assistente técnico, da carreira de assistente técnico, ao abrigo do disposto na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro e na [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, para o nível remuneratório 09, subnível 123, a que corresponde a remuneração mensal de 923,42(euro) (novecentos e vinte e três euros e quarenta e dois cêntimos).»
 
 21 de Abril de 2009. - O Vogal do Conselho Directivo, António José da Silva Pimenta Marinho.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -301,19 +303,19 @@ Presidente: Professora Doutora Joana Rita Pinho Resende, Vice-Reitora da Univers
 
 Vogais:
 
-Doutora Marília Pascoal Curado, Professora Catedrática da Universidade de Coimbra;
+Doutora [nome], Professora Catedrática da Universidade de Coimbra;
 
-Doutor Luís Manuel Dias Coelho Soares Barbosa, Professor Catedrático da Faculdade de Ciências da Universidade do Minho;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências da Universidade do Minho;
 
-Doutora Susana Isabel Barreto de Miranda Sargento, Professora Catedrática da Universidade de Aveiro;
+Doutora [nome], Professora Catedrática da Universidade de Aveiro;
 
-Doutora Maribel Yasmina Campos Alves Santos, Professora Catedrática da Escola de Engenharia da Universidade do Minho;
+Doutora [nome], Professora Catedrática da Escola de Engenharia da Universidade do Minho;
 
-Doutor Fernando Manuel Augusto da Silva, Professor Catedrático da Faculdade de Ciências da Universidade do Porto;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências da Universidade do Porto;
 
-Doutor Luís Filipe Coelho Antunes, Professor Catedrático da Faculdade de Ciências da Universidade do Porto;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências da Universidade do Porto;
 
-Doutor Alípio Mário Guedes Jorge, Professor Catedrático da Faculdade de Ciências da Universidade do Porto.
+Doutor [nome], Professor Catedrático da Faculdade de Ciências da Universidade do Porto.
 
 9 - Outras Disposições
 

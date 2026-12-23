@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -208,7 +210,7 @@ O prazo terminou em 22 de Setembro último.
 
 Não foram apresentadas quaisquer sugestões ou observações, exteriormente à própria Câmara.
 
-Foi apresentada na reunião de 30 de Junho de 1999 uma declaração do vereador Valdemar Rodrigues Henriques, manifestando a sua preocupação em relação a algumas disposições constantes dos projectos de regulamento em causa.
+Foi apresentada na reunião de 30 de Junho de 1999 uma declaração do vereador [nome], manifestando a sua preocupação em relação a algumas disposições constantes dos projectos de regulamento em causa.
 
 Nos próprios serviços da Câmara foram levantadas algumas observações.
 

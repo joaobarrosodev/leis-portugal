@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 1859/2002 - AP. - Por deliberação de 25 de Março de 2002 d
 
 Ratificadas as renovações dos contratos de trabalho a termo certo, celebradas pelo período de três meses com a Administração Regional de Saúde do Norte/Sub-Região de Saúde do Porto, com as auxiliares de apoio e vigilância abaixo designadas:
 
-Centro de Saúde de Rio Tinto - RRE Fanzeres:
+Centro de Saúde de Rio Tinto - [nome]:
 
-Maria Alice Coelho das Neves - início em 17 de Janeiro de 2002.
+[nome] - início em 17 de Janeiro de 2002.
 
 Centro de Saúde de Santo Tirso:
 
-Maria José Almeida Pereira - início em 22 de Janeiro de 2002.
+[nome] - início em 22 de Janeiro de 2002.
 
 23 de Agosto de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

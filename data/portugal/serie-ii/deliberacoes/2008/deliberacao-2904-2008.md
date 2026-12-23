@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2602869:por
 title: Deliberação n.º 2904/2008
 short_title: null
-summary: Acumulação de funções públicas da técnica principal de terapia da fala Maria de Fátima Calado Vaz Pinto
+summary: Acumulação de funções públicas da técnica principal de terapia da fala [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 26.09.2008:
 
-Maria de Fátima Calado Vaz Pinto, Técnica Principal de Terapia da Fala do Quadro deste Hospital - autorizada a acumular funções públicas na Escola Superior de Saúde de Faro da Universidade do Algarve, com horário de 6 horas semanais, pelo período de seis meses, com efeitos a partir de 01 de Setembro de 2008.
+[nome], Técnica Principal de Terapia da Fala do Quadro deste Hospital - autorizada a acumular funções públicas na Escola Superior de Saúde de Faro da Universidade do Algarve, com horário de 6 horas semanais, pelo período de seis meses, com efeitos a partir de 01 de Setembro de 2008.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 
-22 de Outubro de 2008. - A Técnica Superior de 1.ª Classe de Recursos Humanos, Jacinta Charneca.
+22 de Outubro de 2008. - A Técnica Superior de 1.ª Classe de Recursos Humanos, [nome].

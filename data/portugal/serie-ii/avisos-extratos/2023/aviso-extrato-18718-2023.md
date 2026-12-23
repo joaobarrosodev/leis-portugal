@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 José Manuel Couceiro Barosa Correia Frade, na qualidade de Vice-Presidente, e nos termos da alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna público que, na sequência do procedimento concursal comum de recrutamento tendo em vista a ocupação, por tempo indeterminado, de três postos de trabalho, aberto através do [Aviso (extrato) n.º 18302/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/18302-2022-201352163), publicado no Diário da República, 2.ª série, n.º 184, de 22 de setembro e na BEP, com o código de oferta n.º OE202209/0692, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado na carreira e categoria de técnico superior com:
 
-Zulmira Stefânia Manuel Lima, com início em 22/06/2023;
+[nome], com início em 22/06/2023;
 
-Nicole da Silva Esteves, com início em 01/09/2023
+[nome], com início em 01/09/2023
 
 As trabalhadoras ficam posicionadas no nível remuneratório 16 da tabela remuneratória única dos trabalhadores que exercem funções públicas.
 

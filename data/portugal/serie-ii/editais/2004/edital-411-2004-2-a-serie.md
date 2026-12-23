@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,17 +160,17 @@ k) Um exemplar de cada um dos trabalhos referidos no curriculum vitae.
 
 12 - O júri nomeado para o presente concurso tem a seguinte constituição:
 
-Presidente - Maria Gertrudes Pereira Monteiro Ildefonso Ramalho, presidente do conselho científico da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Beja, por delegação de competência.
+Presidente - [nome], presidente do conselho científico da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Beja, por delegação de competência.
 
 Vogais efectivos:
 
-Paulo Jorge de Melo Matias Faria Vila Real, professor catedrático da Universidade de Aveiro.
+[nome], professor catedrático da Universidade de Aveiro.
 
-José Claudino de Pinho Cardoso, professor associado da Universidade de Aveiro.
+[nome], professor associado da Universidade de Aveiro.
 
-Dinar Reis Zamith Camotim, professor associado da Universidade Técnica de Lisboa.
+[nome], professor associado da Universidade Técnica de Lisboa.
 
-Vogal suplente - João Carlos Gomes Rocha de Almeida, professor associado da Universidade Nova de Lisboa.
+Vogal suplente - [nome], professor associado da Universidade Nova de Lisboa.
 
 13 - O presente concurso considera-se extinto com o preenchimento da vaga em referência.
 

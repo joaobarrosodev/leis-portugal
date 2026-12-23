@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Onde se lê:
 
 [...]
 
-Adelino Moreira Leite, Professor Catedrático da Faculdade de Medicina da Universidade do Porto»
+[nome], Professor Catedrático da Faculdade de Medicina da Universidade do Porto»
 
 deve ler-se:
 
@@ -102,7 +104,7 @@ deve ler-se:
 
 [...]
 
-Adelino Leite Moreira, Professor Catedrático da Faculdade de Medicina da Universidade do Porto»
+[nome], Professor Catedrático da Faculdade de Medicina da Universidade do Porto»
 
 17 de janeiro de 2023. - O Vice-Presidente do Instituto Politécnico de Coimbra, Prof. Doutor José de Jesus Gaspar.
 

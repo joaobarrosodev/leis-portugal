@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 1027/2003 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 11 de Julho de 2003:
 
-Celeste Bravo da Costa Lanvo, técnica principal de análises clínicas e saúde pública do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) no período compreendido entre 1 de Agosto e 31 de Dezembro de 2003.
+[nome], técnica principal de análises clínicas e saúde pública do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) no período compreendido entre 1 de Agosto e 31 de Dezembro de 2003.
 
-Maria Celeste Farinha Santos, técnica de 1.ª classe de análises clínicas e saúde pública do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) no período compreendido entre 1 de Agosto e 31 de Dezembro de 2003.
+[nome], técnica de 1.ª classe de análises clínicas e saúde pública do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) no período compreendido entre 1 de Agosto e 31 de Dezembro de 2003.
 
-Cristina Isabel Agreira Gonçalves de Freitas, técnica de 1.ª classe de análises clínicas e saúde pública do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) no período compreendido entre 1 de Agosto e 31 de Dezembro de 2003.
+[nome], técnica de 1.ª classe de análises clínicas e saúde pública do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) no período compreendido entre 1 de Agosto e 31 de Dezembro de 2003.
 
 16 de Julho de 2003. - O Administrador-Delegado, Amândio Antunes.

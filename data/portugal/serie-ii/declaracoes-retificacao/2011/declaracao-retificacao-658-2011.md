@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Declaração de rectificação n.º 658/2011
 
-Por ter sido publicado com inexactidão o despacho n.º 3836/2011, publicado no Diário da República, 2.ª série, n.º 41, de 28 de Fevereiro de 2011, rectifica-se que onde se lê «Armando Manuel da Silva Simões, técnico de Informática do grupo 2» deve ler-se «Armando Manuel da Silva Simões, técnico de informática de grau 2, nível 2». onde se lê «Clara Maria Pita Caridade Monteiro, Técnica Superior» deve ler-se «Clara Maria Pita Caridade Monteiro, assistente técnico.» onde se lê «Maria Fernanda Pinto Santos Roque, técnica de Informática do grupo 2» deve ler-se «Maria Fernanda Pinto Santos Roque, técnica de informática de grau 2, nível 1.» onde se lê «Maria Luísa Gonçalves Ferreira de Paula, Assistente Técnico» deve ler-se «Maria Luísa Gonçalves Ferreira de Paula, técnica de informática de grau 2, nível 1.» onde se lê «Mário Jorge Salgueiro Amado, Técnico Informático» deve ler-se «Mário Jorge Salgueiro Amado, técnico informático de grau 2, nível 1.».
+Por ter sido publicado com inexactidão o despacho n.º 3836/2011, publicado no Diário da República, 2.ª série, n.º 41, de 28 de Fevereiro de 2011, rectifica-se que onde se lê «[nome], técnico de Informática do grupo 2» deve ler-se «[nome], técnico de informática de grau 2, nível 2». onde se lê «[nome], Técnica Superior» deve ler-se «[nome], assistente técnico.» onde se lê «[nome], técnica de Informática do grupo 2» deve ler-se «[nome], técnica de informática de grau 2, nível 1.» onde se lê «[nome], Assistente Técnico» deve ler-se «[nome], técnica de informática de grau 2, nível 1.» onde se lê «[nome], Técnico Informático» deve ler-se «[nome], técnico informático de grau 2, nível 1.».
 
-Exclui-se por existência de duplicação o nome de Maria Alexandra Machado Gonçalves Dias, assistente técnica.
+Exclui-se por existência de duplicação o nome de [nome], assistente técnica.
 
-Exclui-se por já existir despacho de subdelegação o nome de Maria Graciete Abrantes da Silva, técnica superior, conforme publicação no Diário da República, 2.ª série, n.º 47, de 9 de Março de 2010.
+Exclui-se por já existir despacho de subdelegação o nome de [nome], técnica superior, conforme publicação no Diário da República, 2.ª série, n.º 47, de 9 de Março de 2010.
 
 25 de Março de 2011. - A Directora da Unidade de Prestações e Atendimento, Maria Manuela Barreto de Sousa Correia Veloso.
 

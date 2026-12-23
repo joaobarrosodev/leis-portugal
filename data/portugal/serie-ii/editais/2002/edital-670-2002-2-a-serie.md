@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,19 +148,19 @@ A divulgação das listas de ordenação final dos concorrentes far-se-á por af
 
 13 - Composição do júri:
 
-Presidente - Maria de Oliveira Carvalho Rito, professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian.
+Presidente - [nome], professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian.
 
 Vogais efectivos:
 
-Maria Augusta Martinho Silva Marques Moura, professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian.
 
-Maria Filomena Pereira Gomes, professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian.
 
 Vogais suplentes:
 
-Delfina Pinto de Oliveira, professora-adjunta da Escola Superior de Enfermagem de Viana do Castelo.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Viana do Castelo.
 
-Maria Carminda Soares Morais, professora-adjunta da Escola Superior de Enfermagem de Viana do Castelo.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Viana do Castelo.
 
 14 - O presidente do júri será substituído nas suas faltas ou impedimentos pelo 1.º vogal efectivo.
 

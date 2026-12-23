@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ A Capela dos Ferreiros, anexa à Igreja Matriz de Oliveira do Hospital, com todo
 
 O Pelourinho de Oliveira do Hospital encontra-se classificado como imóvel de interesse público, conforme o Decreto n.º 23 122, publicado no Diário do Governo, 1.ª série, n.º 231, de 1 de outubro de 1933.
 
-Adossada à igreja matriz barroca de Oliveira do Hospital, a Capela dos Ferreiros e o conjunto escultórico funerário que alberga, datável da primeira metade do século xiv e atribuível a Mestre Pero, constituem um dos mais importantes, completos e originais testemunhos do gótico nacional. Na sua proximidade ergue-se o Pelourinho de Oliveira do Hospital, na realidade a antiga picota de Ervedal da Beira, coluna quinhentista para aqui trazida na primeira metade do século xix ou na segunda metade do século xix.
+Adossada à igreja matriz barroca de Oliveira do Hospital, a Capela dos Ferreiros e o conjunto escultórico funerário que alberga, datável da primeira metade do século xiv e atribuível a Mestre [nome], constituem um dos mais importantes, completos e originais testemunhos do gótico nacional. Na sua proximidade ergue-se o Pelourinho de Oliveira do Hospital, na realidade a antiga picota de Ervedal da Beira, coluna quinhentista para aqui trazida na primeira metade do século xix ou na segunda metade do século xix.
 
 Assim, o presente diploma define uma zona especial de proteção (ZEP) que tem em consideração a proximidade entre os imóveis, bem como o respetivo enquadramento, a matriz e identidade histórica da estrutura urbana envolvente, e a existência de outro edificado com interesse patrimonial relevante.
 

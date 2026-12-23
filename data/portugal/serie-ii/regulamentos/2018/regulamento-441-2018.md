@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,7 +158,7 @@ O Município de Vila Nova de Foz Côa dispõe de instrumentos legais que têm vi
 
 A alteração legislativa insere-se no espírito de simplificação administrativa decorrente do [Decreto-Lei n.º 92/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2010-334094), de 26 de julho, que transpõe para o ordenamento jurídico português a diretiva n.º 2006/123/CE, do parlamento e Conselho Europeu, de 12 de dezembro.
 
-Assim, no âmbito das atribuições cometidas aos Municípios e face ao disposto artigo 70.º no [Decreto-Lei n.º 10/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), de 16 de janeiro, a Câmara Municipal de Vila Nova de Foz Côa, elaborou o presente projeto de Regulamento, que irá regulamentar a atividade de comércio a retalho exercida por feirantes e vendedores ambulantes, nas feiras e mercados do Concelho de Vila Nova de Foz Côa, de modo a integrar os eventos ocasionais ou no âmbito de atividades de caráter sazonal, que entretanto forem surgindo, ou que pela sua projeção nacional se forem impondo, como é o caso das Feiras da Festa da Amendoeira em Flor, e dos Patrimónios Mundiais.
+Assim, no âmbito das atribuições cometidas aos Municípios e face ao disposto artigo 70.º no [Decreto-Lei n.º 10/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), de 16 de janeiro, a Câmara Municipal de Vila Nova de Foz Côa, elaborou o presente projeto de Regulamento, que irá regulamentar a atividade de comércio a retalho exercida por feirantes e vendedores ambulantes, nas feiras e mercados do Concelho de Vila Nova de Foz Côa, de modo a integrar os eventos ocasionais ou no âmbito de atividades de caráter sazonal, que entretanto forem surgindo, ou que pela sua projeção nacional se forem impondo, como é o caso das Feiras da Festa [nome] em Flor, e dos Patrimónios Mundiais.
 
 De acordo com o n.º 1 do artigo 79.º do RJACSR, o regulamento municipal contem as regras de funcionamento das feiras do município, as condições para o exercício da venda ambulante, os direitos e obrigações dos feirantes e dos vendedores ambulantes, assim como a listagem dos produtos proibidos ou cuja comercialização, está dependente de condições específicas de venda.
 
@@ -368,9 +370,9 @@ e) Freguesia de Numão, quarto sábado de cada mês, havendo ainda uma feira anu
 
 ###### Artigo 15.º — Locais
 
-1 - Na sede de Concelho, à exceção das mencionadas na alínea c) do n.º 1 do artigo anterior (Feiras das Amendoeiras em Flor), as feiras quinzenais e anuais realizam-se no Largo dos Bombeiros Voluntários, Avenida Dr. Artur de Aguilar, Rua da corredoura, Rua do Mercado, Rua Conde de Pinhel, Rua da Paróquia (ou Padre Castilho), Largo do Rossio e Largo do Cemitério de St. António, ou em outros locais que venham a ser designados por deliberação da Câmara Municipal e divulgados através de edital nos lugares de estilo.
+1 - Na sede de Concelho, à exceção das mencionadas na alínea c) do n.º 1 do artigo anterior (Feiras das Amendoeiras em Flor), as feiras quinzenais e anuais realizam-se no Largo dos Bombeiros Voluntários, Avenida Dr. Artur de Aguilar, Rua da corredoura, Rua do Mercado, Rua Conde de Pinhel, Rua da Paróquia (ou [nome]), Largo do Rossio e Largo do Cemitério de St. António, ou em outros locais que venham a ser designados por deliberação da Câmara Municipal e divulgados através de edital nos lugares de estilo.
 
-2 - As feiras das Festas das Amendoeiras em Flor, realizam-se na Avenida Gago Coutinho e Sacadura Cabral, Avenida Cidade Nova, Rua Conde Ferreira, Rua Drº José Saraiva de Aguilar, Rua Eng. Carlos Lacerda, Rua da Paróquia (ou Padre Castilho), Largo do Rossio e Largo do Cemitério de St. António, ou em outros locais que venham a ser designados por deliberação da Câmara Municipal e divulgados através de edital nos lugares de estilo.
+2 - As feiras das Festas das Amendoeiras em Flor, realizam-se na Avenida Gago Coutinho e Sacadura Cabral, Avenida Cidade Nova, Rua Conde Ferreira, Rua Drº [nome], Rua Eng. Carlos Lacerda, Rua da Paróquia (ou [nome]), Largo do Rossio e Largo do Cemitério de St. António, ou em outros locais que venham a ser designados por deliberação da Câmara Municipal e divulgados através de edital nos lugares de estilo.
 
 3 - Nas restantes freguesias, as feiras realizam-se nos seguintes locais:
 
@@ -398,7 +400,7 @@ e) Freguesia de Numão, no Largo da Igreja.
 
 ###### Artigo 17.º — Regime especial
 
-As Feiras da Amendoeira em Flor, regem-se preferencialmente pelas disposições constantes do presente capitulo e supletivamente pelas demais.
+[nome] em Flor, regem-se preferencialmente pelas disposições constantes do presente capitulo e supletivamente pelas demais.
 
 ###### Artigo 18.º — Documentação
 
@@ -432,7 +434,7 @@ Os valores das taxas a aplicar no âmbito do presente regulamento, encontram-se 
 
 ###### Artigo 21.º — Cálculo das taxas
 
-1 - As taxas devidas pelo exercício da atividade de feirante - ocupação de terrado, são determinadas em função da superfície ocupada, variando ainda em função do tipo de feira, (Mercados Quinzenais, Feiras Anuais e Feiras da Amendoeira em Flor e dos Patrimónios Mundiais).
+1 - As taxas devidas pelo exercício da atividade de feirante - ocupação de terrado, são determinadas em função da superfície ocupada, variando ainda em função do tipo de feira, (Mercados Quinzenais, Feiras Anuais e Feiras [nome] em Flor e dos Patrimónios Mundiais).
 
 2 - A venda feita a partir de veículos é calculada nos mesmos termos da efetuada em banca.
 
@@ -444,7 +446,7 @@ Os valores das taxas a aplicar no âmbito do presente regulamento, encontram-se 
 
 1 - As cobranças serão efetuadas feira a feira, aplicando-se o conceito do utilizador pagador. Assim, a ocupação do terrado será cobrada no próprio dia da feira ou mercado, pelo Fiscal Municipal, após a qual, será entregue um recibo provisório. O recibo final será emitido e enviado por correio logo que o pagamento dê entrada na tesouraria do Município. Este pagamento de terrado também poderá, em caso de impossibilidade do Fiscal Municipal ou de outro impedimento, aqui não especificado, ser efetuado junto da tesouraria da Câmara Municipal.
 
-2 - As taxas relativas às Feiras da Festa da Amendoeira em Flor e dos Patrimónios Mundiais, são pagas por transferência bancária, ou diretamente na tesouraria da Câmara Municipal.
+2 - As taxas relativas às Feiras da Festa [nome] em Flor e dos Patrimónios Mundiais, são pagas por transferência bancária, ou diretamente na tesouraria da Câmara Municipal.
 
 ### CAPÍTULO VII — Fiscalização e Contraordenações
 

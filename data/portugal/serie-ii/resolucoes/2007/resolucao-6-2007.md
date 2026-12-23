@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -77,8 +79,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:828011:por
-  label: "Renovada a designação do mestre João Jorge Arede Correia Neves, pelo DESP.9139/2010.28.05.2010.PCM, DR.IIS [104]\
-    \ de 28.05.2010\0\0"
+  label: "Renovada a designação do mestre [nome], pelo DESP.9139/2010.28.05.2010.PCM, DR.IIS [104] de 28.05.2010\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/9139-2010-828011
   date: '2010-05-28'
 - type: cites
@@ -135,7 +136,8 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-10-23T15:14:03Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -161,25 +163,25 @@ a) Exonerar, a seu pedido, os seguintes membros do conselho directivo, nomeados 
 
 Vogais:
 
-Dr. Luís Filipe dos Santos Costa;
+Dr. [nome];
 
-Dr.ª Maria Clara de Carvalho Rosa Braga da Costa;
+Dr.ª [nome];
 
-b) Nomear membro do conselho directivo do IAPMEI, como vogal, o mestre João Jorge Arede Correia Neves.
+b) Nomear membro do conselho directivo do IAPMEI, como vogal, o mestre [nome].
 
 2 - Sob proposta dos Ministros de Estado e dos Negócios Estrangeiros e da Economia e da Inovação e nos termos do disposto no artigo 9.º dos Estatutos do ICEP Portugal, aprovados pelo [Decreto-Lei n.º 264/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2000-532862), de 18 de Outubro, com a redacção introduzida pelos Decretos-Leis n.os [35-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-a-2003-361880), de 27 de Fevereiro, e [77/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2004-217518), de 31 de Março:
 
 a) Exonerar, a seu pedido, o seguinte membro do conselho directivo, nomeado para o respectivo cargo nos termos da resolução do Conselho de Ministros n.º 28/2005 (2.ª série), de 6 de Junho:
 
-Vogal - Dr.ª Maria Clara de Carvalho Rosa Braga da Costa;
+Vogal - Dr.ª [nome];
 
-b) Nomear membro do conselho directivo do ICEP, como vogal, o Dr. José Manuel Vital Morgado.
+b) Nomear membro do conselho directivo do ICEP, como vogal, o Dr. [nome].
 
 3 - Sob proposta do Ministro da Economia e da Inovação, no âmbito do PRIME - Programa de Incentivos à Modernização da Economia e de acordo com o disposto no artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, conjugado com o artigo 33.º do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, alterada pela [Lei n.º 20/2002](https://diariodarepublica.pt/dr/detalhe/lei/20-2002-172174), de 10 de Agosto, pelo [Decreto-Lei n.º 122/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2001-164205), de 17 de Abril, e pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e nos termos da resolução do Conselho de Ministros n.º 28/2005 (2.ª série), de 6 de Junho, exonerar, a seu pedido, os seguintes membros do Gabinete do PRIME - Programa de Incentivos à Modernização da Economia:
 
-O coordenador da componente para o sector da indústria, energia, construção e transportes, mestre João Jorge Arede Correia Neves;
+O coordenador da componente para o sector da indústria, energia, construção e transportes, mestre [nome];
 
-O coordenador da componente para o sector do turismo, Dr. Hélder Manuel Barreiros Raimundo.
+O coordenador da componente para o sector do turismo, Dr. [nome].
 
 4 - Determinar que a presente resolução produz efeitos no que respeita às exonerações e nomeações dos vogais do IAPMEI e do ICEP desde 15 de Janeiro de 2007 e quanto à exoneração do coordenador da componente para o sector do turismo do Gabinete do PRIME desde 1 de Outubro de 2006.
 
@@ -187,55 +189,11 @@ O coordenador da componente para o sector do turismo, Dr. Hélder Manuel Barreir
 
 ## ANEXO I — Nota curricular
 
-João Jorge Arede Correia Neves, 49 anos.
-
-Habilitações literárias:
-
-Mestre em Administração e Políticas Públicas, pelo ISCTE;
-
-Licenciatura em Economia, pelo Instituto Superior de Economia da Universidade Técnica de Lisboa.
-
-Experiência profissional:
-
-Chefe de Gabinete do Ministro da Economia e da Inovação;
-
-Coordenador da componente para o sector da indústria, energia, construção e transportes do Gabinete do PRIME - Programa de Incentivos à Modernização da Economia;
-
-Director-geral da Empresa do Ministério da Economia e da Inovação;
-
-Director regional de Lisboa e Vale do Tejo do Ministério da Economia;
-
-Gestor da medida "Economia" do Programa Operacional Regional de Lisboa e Vale do Tejo do QCA III;
-
-Director-geral da Indústria;
-
-Director de serviços da Fundação para a Ciência e a Tecnologia (FCT), do Ministério da Ciência e Tecnologia, responsável pelo Serviço de Apoio às Instituições Científicas e Tecnológicas, sendo uma das funções específicas a gestão dos apoios concedidos pela FCT a instituições de I&D
-
-Chefe de gabinete do Ministro da Economia;
-
-Chefe de gabinete do Secretário de Estado da Indústria;
-
-Director de serviços e chefe de divisão na Direcção-Geral da Indústria;
-
-Membro da comissão de contrapartidas;
-
-Delegado nacional do programa "Inovação e PME" do V Programa Quadro de I&D da União Europeia;
-
-Responsável directo pelas medidas do PEDIP afectas à DGI;
-
-Gestão dos programas PRISMA, PERIFRA e RETEX, assegurando a representação da DGI na concepção do PEDIP II e a gestão das suas medidas atribuídas à DGI;
-
-Chefe de gabinete de membros do Governo;
-
-Participação na formulação, negociação e gestão de diversos programas nacionais e ou comunitários dirigidos à indústria em geral, a actividades específicas e as regiões de forte concentração têxtil (PRISMA, RETEX, PERIFRA Programa Têxtil - IMIT), bem como participação na concepção e gestão do PEDIP II (QCA II);
-
-Membro da comissão de investimentos das sociedades de capital de risco NORPEDIP e SULPEDIP;
-
-Participação na concepção e concretização de um conjunto de iniciativas visando a consolidação, a modernização, o crescimento e a internacionalização do sector do calçado, em articulação com a APICCAPS e o Centro Tecnológico do Calçado.
+[…]
 
 ## ANEXO II — Nota curricular
 
-José Manuel Vital Morgado, 53 anos.
+[nome], 53 anos.
 
 Habilitações literárias - licenciatura em 1977 em Engenharia Civil pelo Instituto Superior Técnico.
 
@@ -249,6 +207,6 @@ Director do Departamento de Feiras e Exposições do ICEP Portugal;
 
 SOGEL - Sociedade Geral de Empreitadas, Lda. - director da obra da urbanização da Quinta das Laranjeiras, em Sete Rios;
 
-Ilídio Monteiro Construções, Lda. - director de diversas obras de construção civil em Trípoli, na Líbia, e em Portugal;
+[nome], Lda. - director de diversas obras de construção civil em Trípoli, na Líbia, e em Portugal;
 
 CORUL - Construções e Reparações Urbanas, Lda. - director de diversas obras de construção civil em Portugal.

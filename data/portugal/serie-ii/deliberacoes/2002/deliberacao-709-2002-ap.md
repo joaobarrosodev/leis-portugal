@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 709/2002 - AP. - Por deliberações de 2 e 28 de Janeiro de 2002 dos conselhos de administração das Administrações Regionais de Saúde do Centro e de Lisboa e Vale do Tejo, respectivamente:
 
-Ana Filipa da Silva Dias Duarte, enfermeira de nível 1 do quadro de pessoal do Hospital de Santa Marta - autorizada a transferência na mesma categoria para lugar do quadro de pessoal da Sub-Região de Saúde de Viseu, Centro de Saúde de Carregal do Sal.
+[nome], enfermeira de nível 1 do quadro de pessoal do Hospital de Santa Marta - autorizada a transferência na mesma categoria para lugar do quadro de pessoal da Sub-Região de Saúde de Viseu, Centro de Saúde de Carregal do Sal.
 
 22 de Fevereiro de 2002. - O Coordenador Sub-Regional, Fernando Alberto Tomás Nascimento Girão.

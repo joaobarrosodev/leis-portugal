@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +95,11 @@ Por ter sido publicada com inexatidão a [Deliberação n.º 1111/2026](https://
 
 Onde se lê:
 
-«3.º Dr.ª Sónia Alexandra Lopes Marcelo da Silva - 12,690 valores.»
+«3.º Dr.ª [nome] - 12,690 valores.»
 
 deve ler-se:
 
-«3.º Dr.ª Maria Alcina Bastos Machado - 12,690 valores.»
+«3.º Dr.ª [nome] - 12,690 valores.»
 
 28 de setembro de 2026. - O Presidente do Conselho de Administração, Dr. José Luís Gaspar.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,6 +112,6 @@ Deliberação n.º 1445/2003. - Revogação de licença para o exercício da act
 
 Conclusão. - Ante o exposto, a Alta Autoridade para a Comunicação Social, na sequência da audiência prévia ocorrida por determinação da sua deliberação de 3 de Maio de 2001, e após confirmação do preenchimento dos pressupostos da alínea a) do artigo 70.º da Lei da Rádio, delibera, ao abrigo da referida disposição conjugada com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, revogar a licença para o exercício da actividade de radiodifusão sonora na frequência FM 99,1 MHz, do concelho de Faro, concedida à Cooperativa Rádio Antena Sul, C. R. L., por ausência de emissão há mais de dois meses.
 
-Esta deliberação foi aprovada por maioria com votos a favor de Maria de Lurdes Monteiro (relatora), José Garibaldi (vice-presidente), Artur Portela, Sebastião Lima Rego, Carlos Veiga Pereira, José Manuel Mendes e abstenção de João Amaral.
+Esta deliberação foi aprovada por maioria com votos a favor de [nome] (relatora), [nome] (vice-presidente), [nome], [nome], [nome], [nome] e abstenção de [nome].
 
 3 de Setembro de 2003. - O Vice-Presidente, José Garibaldi.

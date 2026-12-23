@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,23 +98,23 @@ Nomeados, precedendo concurso, nas respectivas categorias, os seguintes funcion�
 
 Técnica superior de 2.ª classe, da carreira técnica superior (área de psicologia clínica):
 
-Anabela Gonçalves Farias Monginho - com efeitos a 1 de Junho de 2000.
+[nome] - com efeitos a 1 de Junho de 2000.
 
 Estagiária da carreira técnica superior (área de contencioso financeiro):
 
-Isabel Cristina Candeias Pereirinha - com efeitos a 1 de Junho de 2000.
+[nome] - com efeitos a 1 de Junho de 2000.
 
 Estagiário da carreira de operador de sistemas:
 
-Rui Dinis Safoeiro Rodrigues Cordeiro - com efeitos a 1 de Junho de 2000.
+[nome] - com efeitos a 1 de Junho de 2000.
 
 Assistente de neurologia, da carreira médica hospitalar:
 
-Álvaro Miguel Soares Lima - com efeitos a partir da data da publicação em Diário da República.
+[nome] - com efeitos a partir da data da publicação em Diário da República.
 
 Técnico especialista principal da carreira de técnico-profissional (área de artes gráficas):
 
-José Manuel Salvação Vieira - com efeitos a partir da data da publicação em Diário da República.
+[nome] - com efeitos a partir da data da publicação em Diário da República.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

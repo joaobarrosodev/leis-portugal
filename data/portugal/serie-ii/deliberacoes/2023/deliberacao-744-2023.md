@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -242,7 +244,7 @@ Acompanhamento do grau de execução das recomendações do RAESEN 2017-2019.
 
 Apreciação favorável dos três Relatórios sobre os Indicadores Compósitos de Condições de Competitividade para a economia portuguesa, de Competitividade das Empresas e do Turismo Português apresentados pelo Grupo de Trabalho sobre Indicadores de Competitividade e Produtividade da Economia Portuguesa, com recomendações para acompanhamento no âmbito da Secção especializada.
 
-Na sequência de uma recomendação, em 2019, ao INE da Secção Eventual para Acompanhamento dos Censos 2021 para que se avaliasse uma solução alternativa que permitisse a caracterização da composição étnica da população portuguesa, o INE desenvolveu uma operação especifica. Em 2022 na sequência de um primeiro ponto de situação sobre o Inquérito às Condições, Origens e Trajetórias da população residente em Portugal (ICOT), apresentado pelo INE, foi feita uma reflexão sobre os resultados do Inquérito Piloto.
+Na sequência de uma recomendação, em 2019, ao [nome] para Acompanhamento dos Censos 2021 para que se avaliasse uma solução alternativa que permitisse a caracterização da composição étnica da população portuguesa, o INE desenvolveu uma operação especifica. Em 2022 na sequência de um primeiro ponto de situação sobre o Inquérito às Condições, Origens e Trajetórias da população residente em Portugal (ICOT), apresentado pelo INE, foi feita uma reflexão sobre os resultados do Inquérito Piloto.
 
 O Conselho continuou a acompanhar a operação censitária Censos 2021 através de pontos de situação apresentados pelo INE e acompanhou a divulgação dos resultados definitivos dos Censos 2021 em 23 de novembro e a série de publicações "O que nos dizem os Censos".
 
@@ -290,7 +292,7 @@ Consolidação da gestão de modos mistos de recolha nos inquéritos às famíli
 
 No âmbito da Produção e Divulgação Estatística:
 
-Disponibilização de 99,0 % da informação estatística prevista no Plano de Atividades, com 96,8 % no calendário previsto ou com antecipação, para o conjunto do INE e EDC (o INE disponibilizou no total 99,4 % do total das ocorrências previstas; e as EDC 97,9 %).
+Disponibilização de 99,0 % da informação estatística prevista no Plano de Atividades, com 96,8 % no calendário previsto ou com antecipação, para o conjunto do [nome] (o INE disponibilizou no total 99,4 % do total das ocorrências previstas; e as EDC 97,9 %).
 
 Disponibilização dos resultados definitivos dos Censos 2021 (23 de novembro), com criação de uma área dedicada no Portal do INE, uma publicação com a análise dos principais resultados dos Censos 2021 incluindo os resultados do Inquérito de Qualidade, um destaque à comunicação social, indicadores estatísticos até ao nível geográfico de freguesia e um conjunto de infografias alusivas aos resultados censitários.
 
@@ -344,7 +346,7 @@ Divulgação da Conta Satélite da Cultura 2018.
 
 Divulgação do Inquérito aos Custos de Contexto 2021.
 
-Divulgação do Inquérito Rápido e Excecional às Empresas 2022 (iniciativa conjunta do INE e do Banco de Portugal).
+Divulgação do Inquérito Rápido e Excecional às Empresas 2022 (iniciativa conjunta do [nome] de Portugal).
 
 Realização do Inquérito à Locação Operacional 2021.
 
@@ -414,7 +416,7 @@ Com o propósito de dar a conhecer a informação estatística que divulga e de 
 
 O Banco disponibiliza à sociedade um conjunto de serviços como o conversor de moeda, a central de responsabilidades de crédito, a base de dados de contas e os quadros do setor. Em 2022, a procura por estes serviços continuou a assumir valores expressivos.
 
-O Banco continuou a apoiar as ações de cooperação de âmbito nacional e internacional, através da dinamização e participação em seminários, workshops e conferências e através da troca de experiências e ações de assistência técnica a outros bancos centrais, destacando-se a participação no XII Encontro de estatísticas dos Bancos Centrais de Países de Língua Portuguesa e a organização da conferência "Communication on central bank statistics: unlocking the next level", em parceria com o Irving Fisher Committee on Central Bank Statistics.
+O Banco continuou a apoiar as ações de cooperação de âmbito nacional e internacional, através da dinamização e participação em seminários, workshops e conferências e através da troca de experiências e ações de assistência técnica a outros bancos centrais, destacando-se a participação no XII Encontro de estatísticas dos Bancos Centrais de Países de Língua Portuguesa e a organização da conferência "Communication on central bank statistics: unlocking the next level", em parceria com o [nome] on Central Bank Statistics.
 
 Serviço Regional de Estatística dos Açores (SREA)
 

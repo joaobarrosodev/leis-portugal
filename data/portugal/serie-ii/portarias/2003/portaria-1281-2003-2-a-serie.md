@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1281/2003 (2.ª série)
 
-Portaria n.º 1281/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército nomear, nos termos das disposições conjugadas dos artigos 252.º, 233.º, n.º 2, e 253.º, todos do Código de Justiça Militar, para a titularidade do cargo de promotor de justiça do Tribunal Militar Territorial de Elvas o MAJ SGE NIM 10977875, Joaquim José Matroca Balsinhas, do Regimento de Infantaria n.º 8, em Elvas, em regime de acumulação de funções com as que vem desempenhando do antecedente naquele Regimento (chefe da Secção de Pessoal).
+Portaria n.º 1281/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército nomear, nos termos das disposições conjugadas dos artigos 252.º, 233.º, n.º 2, e 253.º, todos do Código de Justiça Militar, para a titularidade do cargo de promotor de justiça do Tribunal Militar Territorial de Elvas o MAJ SGE NIM [número], [nome], do Regimento de Infantaria n.º 8, em Elvas, em regime de acumulação de funções com as que vem desempenhando do antecedente naquele Regimento (chefe da Secção de Pessoal).
 
 Inicia a comissão de serviço (biénio) em 29 de Setembro de 2003 e termina-a, previsivelmente, em 28 de Setembro de 2005.
 

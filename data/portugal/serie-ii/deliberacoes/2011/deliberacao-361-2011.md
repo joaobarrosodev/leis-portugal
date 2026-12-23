@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2649510:por
 title: Deliberação n.º 361/2011
 short_title: null
-summary: Renovação da comissão de serviço da Prof.ª Doutora Maria de Fátima Terra Pinheiro Pereira
+summary: Renovação da comissão de serviço da Prof.ª Doutora [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I. P., em sessão de 10/12/2010:
 
-Prof.ª Doutora Maria de Fátima Terra Pinheiro Pereira - autorizada a renovação da comissão de serviço no cargo de directora do Serviço de Genética e Biologia Forense da Delegação do Norte do INML, I. P., com efeitos a partir de 19 de Março de 2011, nos termos das disposições conjugadas dos artigos 23.º e 24.º, n.º 1, do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.
+Prof.ª Doutora [nome] - autorizada a renovação da comissão de serviço no cargo de directora do Serviço de Genética e Biologia Forense da Delegação do Norte do INML, I. P., com efeitos a partir de 19 de Março de 2011, nos termos das disposições conjugadas dos artigos 23.º e 24.º, n.º 1, do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.
 
 7 de Janeiro de 2011. - O Director do Departamento de Administração Geral, Carlos Dias.
 

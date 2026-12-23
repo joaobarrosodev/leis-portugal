@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,28 +96,28 @@ Manda o Governo, pelo Ministro da Administração Interna, que deixem de estar n
 
 Infantaria:
 
-950893, Luís Manuel Paulico Serra Patrício.
+[número], [nome].
 
-950885, Diamantino Manuel Ramos Fernandes.
+[número], [nome].
 
-950882, Nuno Alexandre Carocha Gonçalves.
+[número], [nome].
 
-961018, Marco Paulo Cura Marques.
+[número], [nome].
 
-961043, Paulo Alexandre Silva Azevedo.
+[número], [nome].
 
-961030, Ricardo Jorge Aires Fernandes.
+[número], [nome].
 
 Cavalaria:
 
-961031, Feliciano José Pinto Amaral.
+[número], [nome].
 
-961016, Pedro Miguel Pinto Reis.
+[número], [nome].
 
 Serviço de Administração Militar:
 
-961029, João Carvalho Figueiredo.
+[número], [nome].
 
-961040, Luís Filipe de Carvalho Paiva Cordeiro Dias.
+[número], [nome].
 
 15 de Janeiro de 2003. - O Ministro da Administração Interna, António Jorge de Figueiredo Lopes.

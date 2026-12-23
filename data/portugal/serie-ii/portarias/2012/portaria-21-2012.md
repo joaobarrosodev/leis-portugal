@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1402738:por
 title: Portaria n.º 21/2012
 short_title: null
-summary: Concessão da Medalha da Defesa Nacional de 3.ª classe ao Sargento-Mor Paraquedista José Luís Rosa Gonçalves
+summary: Concessão da Medalha da Defesa Nacional de 3.ª classe ao Sargento-Mor [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 21/2012
 
-Atento o louvor concedido pelo Diretor-Geral da Polícia Judiciária Militar, em substituição, em 19 de dezembro de 2011, ao Sargento-Mor Paraquedista, NIM 11579374, José Luís Rosa Gonçalves, considero que o seu desempenho nas funções de Investigador satisfaz os requisitos expressos no artigo 25.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, porquanto a sua ação contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Atento o louvor concedido pelo Diretor-Geral da Polícia Judiciária Militar, em substituição, em 19 de dezembro de 2011, ao Sargento-Mor Paraquedista, NIM [número], [nome], considero que o seu desempenho nas funções de Investigador satisfaz os requisitos expressos no artigo 25.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, porquanto a sua ação contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 25.º, 26.º e alínea c) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a medalha da defesa nacional, de 3.ª classe, ao Sargento-Mor Paraquedista José Luís Rosa Gonçalves.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 25.º, 26.º e alínea c) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a medalha da defesa nacional, de 3.ª classe, ao Sargento-Mor [nome].
 
 19 de janeiro de 2012. - O Ministro da Defesa Nacional, José Pedro Correia de Aguiar-Branco.
 

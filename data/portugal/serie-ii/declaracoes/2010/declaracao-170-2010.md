@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2213169:por
 title: Declaração n.º 170/2010
 short_title: null
-summary: Subdelegação de competências no comandante operacional distrital de Bragança Major Carlos Alberto Rodrigues Alves
+summary: Subdelegação de competências no comandante operacional distrital de Bragança Major [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 # Declaração n.º 170/2010
 
-1 - Ao abrigo do disposto no n.º 1 do artigo 36.º do Código do Procedimento Administrativo e nos termos no n.º 2 do Despacho n.º 6285/2010, de 30 de Março, publicado no Diário da República, 2.ª série, n.º 69, de 9 de Abril de 2010, subdelego no comandante operacional distrital de Bragança Major Carlos Alberto Rodrigues Alves, a competência para autorizar deslocações em serviço oficial em território nacional dos titulares dos cargos da estrutura operacional, trabalhadores e demais colaboradores afectos ao CDOS de Bragança, durante o ano de 2010.
+1 - Ao abrigo do disposto no n.º 1 do artigo 36.º do Código do Procedimento Administrativo e nos termos no n.º 2 do Despacho n.º 6285/2010, de 30 de Março, publicado no Diário da República, 2.ª série, n.º 69, de 9 de Abril de 2010, subdelego no comandante operacional distrital de Bragança Major [nome], a competência para autorizar deslocações em serviço oficial em território nacional dos titulares dos cargos da estrutura operacional, trabalhadores e demais colaboradores afectos ao CDOS de Bragança, durante o ano de 2010.
 
-2 - Nos termos do artigo 137.º do Código do Procedimento Administrativo, ficam ratificados todos os actos praticados pelo comandante operacional distrital de Bragança, Major Carlos Alberto Rodrigues Alves, no âmbito da presente subdelegação de competências, desde 1 de Junho de 2010 e até à data de publicação do presente despacho.
+2 - Nos termos do artigo 137.º do Código do Procedimento Administrativo, ficam ratificados todos os actos praticados pelo comandante operacional distrital de Bragança, Major [nome], no âmbito da presente subdelegação de competências, desde 1 de Junho de 2010 e até à data de publicação do presente despacho.
 
 3 - O presente despacho entra em vigor na data da sua publicação
 

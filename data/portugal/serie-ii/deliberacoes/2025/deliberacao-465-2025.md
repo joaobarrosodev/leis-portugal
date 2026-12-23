@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:912534761:por
 title: Deliberação n.º 465/2025
 short_title: null
-summary: Determina a cessação da nomeação em regime de substituição da licenciada Madalena Oliveira no cargo de coordenadora
-  da Unidade de Auditoria da Direção de Serviços de Proteção de Dados, Auditoria e Prevenção da Corrupção.
+summary: Determina a cessação da nomeação em regime de substituição da licenciada [nome] no cargo de coordenadora da Unidade
+  de Auditoria da Direção de Serviços de Proteção de Dados, Auditoria e Prevenção da Corrupção.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Nos termos do disposto na Orgânica e nos Estatutos da Agência para a Integraç
 
 Assim, ao abrigo do n.º 2 do artigo 5.º, do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, alterado pelo [Decreto-Lei n.º 41-A/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-a-2024-870297959), de 28 de junho, conjugado com a alínea a) do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, e com o n.º 6 do artigo 27.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, o conselho diretivo da AIMA, IP, na sua sessão 14 de fevereiro de 2025, deliberou por unanimidade:
 
-Determinar a cessação da nomeação em regime de substituição da licenciada Madalena Oliveira, no cargo de coordenadora da Unidade de Auditoria da Direção de Serviços de Proteção de Dados, Auditoria e Prevenção da Corrupção (AUDIT), com efeitos a 1 de março de 2025, retomando a mesma o exercício de funções como técnica superior, em regime de mobilidade interna, na Unidade de Auditoria da AUDIT.
+Determinar a cessação da nomeação em regime de substituição da licenciada [nome], no cargo de coordenadora da Unidade de Auditoria da Direção de Serviços de Proteção de Dados, Auditoria e Prevenção da Corrupção (AUDIT), com efeitos a 1 de março de 2025, retomando a mesma o exercício de funções como técnica superior, em regime de mobilidade interna, na Unidade de Auditoria da AUDIT.
 
 27 de fevereiro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

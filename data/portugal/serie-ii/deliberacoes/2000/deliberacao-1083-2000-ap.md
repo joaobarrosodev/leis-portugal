@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ validation:
 
 Deliberação n.º 1083/2000 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 1 de Junho de 2000, proferida por competência própria e por urgente conveniência de serviço:
 
-Graça Maria Soares Góis Pereira Gonçalves, assistente eventual de pediatria, escalão 1, índice 118, do NSR, a exercer funções no Hospital de Reynaldo dos Santos, Vila Franca de Xira, em regime de contrato administrativo de provimento - nomeada, definitivamente, assistente de pediatria da carreira médica hospitalar, escalão 1, índice 118, do NSR, precedendo concurso, com efeitos a partir de 1 de Junho de 2000.
+[nome], assistente eventual de pediatria, escalão 1, índice 118, do NSR, a exercer funções no Hospital de Reynaldo dos Santos, Vila Franca de Xira, em regime de contrato administrativo de provimento - nomeada, definitivamente, assistente de pediatria da carreira médica hospitalar, escalão 1, índice 118, do NSR, precedendo concurso, com efeitos a partir de 1 de Junho de 2000.
 
-Maria do Rosário de Pinho Cancella de Abreu da Silveira Machado, assistente graduada de pediatria da carreira médica hospitalar, escalão 1, índice 143, do NSR, do quadro de pessoal do Hospital Distrital de Santarém e a exercer funções no Hospital do Professor Doutor Fernando Fonseca, na situação de licença sem vencimento de longa duração, nos termos dos artigos 21.º e 22.º do Decreto-Lei n.º11/93, de 15 de Janeiro - nomeada, definitivamente, assistente graduada de pediatria da carreira médica hospitalar, escalão 1, índice 143, do NSR, do quadro de pessoal desta Maternidade, precedendo concurso, com efeitos a partir de 1 de Junho de 2000.
+[nome], assistente graduada de pediatria da carreira médica hospitalar, escalão 1, índice 143, do NSR, do quadro de pessoal do Hospital Distrital de Santarém e a exercer funções no Hospital do Professor Doutor Fernando Fonseca, na situação de licença sem vencimento de longa duração, nos termos dos artigos 21.º e 22.º do Decreto-Lei n.º11/93, de 15 de Janeiro - nomeada, definitivamente, assistente graduada de pediatria da carreira médica hospitalar, escalão 1, índice 143, do NSR, do quadro de pessoal desta Maternidade, precedendo concurso, com efeitos a partir de 1 de Junho de 2000.
 
-Ana Bettencourt Fagundes, assistente graduada de pediatria da carreira médica hospitalar, escalão 1, índice 143, do NSR, do quadro de pessoal do Hospital de Santo André - Leiria e a exercer funções no Hospital do Professor Doutor Fernando Fonseca, na situação de licença sem vencimento de longa duração, nos termos do disposto nos artigos 21.º e 22.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro - nomeada assistente graduada de pediatria da carreira médica hospitalar, escalão 1, índice 143, do NSR, do quadro de pessoal desta Maternidade, precedendo concurso, com efeitos a partir de 1 de Junho de 2000.
+[nome], assistente graduada de pediatria da carreira médica hospitalar, escalão 1, índice 143, do NSR, do quadro de pessoal do Hospital de Santo André - Leiria e a exercer funções no Hospital do Professor Doutor Fernando Fonseca, na situação de licença sem vencimento de longa duração, nos termos do disposto nos artigos 21.º e 22.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro - nomeada assistente graduada de pediatria da carreira médica hospitalar, escalão 1, índice 143, do NSR, do quadro de pessoal desta Maternidade, precedendo concurso, com efeitos a partir de 1 de Junho de 2000.
 
 2 de Junho de 2000. - O Administrador-Delegado, Leonel Rodrigues.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TMAEQ:
 
 Major:
 
-CAP TMAEQ Q 062178-B, João de Sousa Guimarães, BA 4.
+CAP TMAEQ Q [número], [nome], BA 4.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TMAEQ 058582-D, Carlos Alberto Monteiro de Oliveira, verificada em 11 de Novembro de 2005.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TMAEQ [número], [nome], verificada em 11 de Novembro de 2005.
 
 Conta a antiguidade e os efeitos administrativos desde 11 de Novembro de 2005.
 

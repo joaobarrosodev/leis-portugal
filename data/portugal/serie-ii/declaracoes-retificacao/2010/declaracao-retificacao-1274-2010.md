@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1613121:por
 title: Declaração de Rectificação n.º 1274/2010
 short_title: null
-summary: Rectifica o nome de um dos vice-presidentes da ESELX Rui António Perdigão Covelo
+summary: Rectifica o nome de um dos vice-presidentes da ESELX [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1274/2010
 
-Por ter saído com inexactidão o nome de um dos vice-presidentes da ESELx no despacho n.º 10443/2010, publicado no Diário da República, 2.ª série, n.º 119, de 22 de Junho de 2010, rectifica-se que onde se lê «Rui Manuel Perdigão Covelo» deve ler-se «Rui António Perdigão Covelo».
+Por ter saído com inexactidão o nome de um dos vice-presidentes da ESELx no despacho n.º 10443/2010, publicado no Diário da República, 2.ª série, n.º 119, de 22 de Junho de 2010, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 23 de Junho de 2010. - A Presidente, Maria Cristina da Cunha Santos Loureiro.
 

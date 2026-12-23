@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,7 +172,7 @@ c) Representante do Theatro Circo de Braga, EM. S. A.;
 
 d) Representante da Arquidiocese de Braga;
 
-e) Representante da Confraria do Bom Jesus do Monte;
+e) Representante da [nome];
 
 f) Representante da Santa Casa da Misericórdia de Braga;
 
@@ -190,17 +192,17 @@ m) Representante da CIM Cávado;
 
 n) Representante do Quadrilátero Urbano;
 
-o) Representante da Biblioteca Lúcio Craveiro da Silva;
+o) Representante da Biblioteca [nome];
 
 p) Representante da Associação Empresarial de Braga;
 
 q) Representante da Associação Empresarial do Minho;
 
-r) Representante do Grupo DST/Zet Gallery;
+r) Representante do Grupo DST/[nome];
 
 s) Representante do Conservatório de Música Calouste Gulbenkian;
 
-t) Representante do Conservatório Bomfim;
+t) Representante do [nome];
 
 u) Representante da Companhia de Teatro de Braga;
 
@@ -224,7 +226,7 @@ dd) Representante do Conselho Municipal do Imigrante, Integração e Intercultur
 
 ee) Representante do Conselho Municipal da Juventude;
 
-ff) Representante da Fundação Bracara Augusta;
+ff) Representante da Fundação [nome];
 
 gg) Um representante de cada força política com representação na Assembleia Municipal de Braga.
 

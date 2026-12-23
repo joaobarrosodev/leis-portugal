@@ -4,7 +4,7 @@ id: pt:dre:187454921:por
 title: Despacho (extrato) n.º 10073/2022
 short_title: null
 summary: Manutenção do contrato de trabalho em funções públicas por tempo indeterminado, findo o período experimental, da
-  trabalhadora Sandra Cristina Fanha Pedras
+  trabalhadora [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,8 +87,8 @@ validation:
 
 Por despacho da Reitora da Universidade de Évora de 28/07/2022, foi homologada a ata de avaliação do período experimental, relativa à trabalhadora na carreira e categoria de assistente operacional, em regime de contrato de trabalho em funções públicas por tempo indeterminado, por ter sido concluído com sucesso:
 
-Sandra Cristina Fanha Perdas que decorreu entre 19/04/2022 a 17/07/2022, com a classificação de 16,95 valores.
+[nome] que decorreu entre 19/04/2022 a 17/07/2022, com a classificação de 16,95 valores.
 
-1 de agosto de 2022. - A Diretora de Serviços: Maria José Graça.
+1 de agosto de 2022. - A Diretora de Serviços: [nome].
 
 315576125

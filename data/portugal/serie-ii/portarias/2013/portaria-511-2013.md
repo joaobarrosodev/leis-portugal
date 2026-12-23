@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1740219:por
 title: Portaria n.º 511/2013
 short_title: null
-summary: Classifica como monumento de interesse público o Antigo Liceu de Passos Manuel, incluindo o edifício principal, a
-  residência do reitor, a casa do porteiro, os pátios, a alameda, os jardins e a horta, na Travessa do Convento de Jesus,
-  Lisboa, freguesia das Mercês, concelho e distrito de Lisboa, e fixa a zona especial de proteção do mesmo monumento
+summary: Classifica como monumento de interesse público o Antigo [nome], incluindo o edifício principal, a residência do reitor,
+  a casa do porteiro, os pátios, a alameda, os jardins e a horta, na Travessa do Convento de Jesus, Lisboa, freguesia das
+  Mercês, concelho e distrito de Lisboa, e fixa a zona especial de proteção do mesmo monumento
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,15 +103,15 @@ validation:
 
 # Portaria n.º 511/2013
 
-O antigo Liceu Nacional de Lisboa, depois Liceu Nacional Central e finalmente Liceu de Passos Manuel, foi o primeiro liceu português planeado de raiz a partir dos conceitos defendidos pelo modernizador do ensino público e obrigatório em Portugal, o ministro em cuja homenagem foi nomeada a instituição. A Reforma da Instrução Secundária de Passos Manuel, datada de 1836, apresentava um Plano dos Liceus Nacionais inspirado no paradigma republicano francês dos lycées, vindo substituir todas as aulas de ensino secundário dispersas pelo território por um sistema de liceus localizados nas capitais distritais do reino.
+O antigo Liceu Nacional de Lisboa, depois Liceu Nacional Central e finalmente [nome], foi o primeiro liceu português planeado de raiz a partir dos conceitos defendidos pelo modernizador do ensino público e obrigatório em Portugal, o ministro em cuja homenagem foi nomeada a instituição. A Reforma da Instrução Secundária de [nome], datada de 1836, apresentava um Plano dos Liceus Nacionais inspirado no paradigma republicano francês dos lycées, vindo substituir todas as aulas de ensino secundário dispersas pelo território por um sistema de liceus localizados nas capitais distritais do reino.
 
-O estabelecimento então instituído na capital constituiria o exemplo a utilizar em todo o país, apesar das dificuldades na implantação do modelo proposto. Ocupando provisoriamente diversos edifícios, foi instalado em definitivo apenas cerca de 20 anos após o arranque do projeto, num imóvel erguido nas antigas cercas dos Conventos dos Paulistas e de Jesus, local tradicionalmente dedicado ao ensino, ao lado da Academia das Ciências.
+O estabelecimento então instituído na capital constituiria o exemplo a utilizar em todo o país, apesar das dificuldades na implantação do modelo proposto. Ocupando provisoriamente diversos edifícios, foi instalado em definitivo apenas cerca de 20 anos após o arranque do projeto, num imóvel erguido nas antigas cercas dos [nome], local tradicionalmente dedicado ao ensino, ao lado da Academia das Ciências.
 
-O primeiro plano, da autoria de José Luís Monteiro e datado de 1882, foi primeiramente alterado por Rafael da Silva e Castro em 1888 e por Rosendo Carvalheira em 1896, sendo revisto em 1907 e finalmente inaugurado em 1911. O projeto de José Luís Monteiro, de composição clássica e clara influência francesa, organizava a planta em torno de quatro pátios ou recreios interiores, garantindo a iluminação e ventilação das salas de aula. A intervenção de Rosendo Carvalheira manteve esta estrutura, com uma planta simétrica em função de cujo eixo central se articulam os diversos espaços. O seu projeto final traduz as propostas de uma comissão escolar, nomeada em 1902, conduzindo à simplificação dos processos construtivos e ao aligeiramento e modernização da estrutura com base na utilização das novas tecnologias e dos novos materiais da época, o ferro e o tijolo, bem como à adaptação do edifício às novas exigências higiénico-pedagógicas e de organização funcional dos liceus, orientadas para uma inovadora valorização dos espaços sociais e desportivos e do ensino científico e experimental. Na década de 1950 decorreram obras de conservação no edifício, e nos últimos anos a atual Escola Secundária de Passos Manuel tem sofrido novas intervenções, conservando ainda assim a sua homogeneidade estrutural.
+O primeiro plano, da autoria de [nome] e datado de 1882, foi primeiramente alterado por [nome] em 1888 e por [nome] em 1896, sendo revisto em 1907 e finalmente inaugurado em 1911. O projeto de [nome], de composição clássica e clara influência francesa, organizava a planta em torno de quatro pátios ou recreios interiores, garantindo a iluminação e ventilação das salas de aula. A intervenção de [nome] manteve esta estrutura, com uma planta simétrica em função de cujo eixo central se articulam os diversos espaços. O seu projeto final traduz as propostas de uma comissão escolar, nomeada em 1902, conduzindo à simplificação dos processos construtivos e ao aligeiramento e modernização da estrutura com base na utilização das novas tecnologias e dos novos materiais da época, o ferro e o tijolo, bem como à adaptação do edifício às novas exigências higiénico-pedagógicas e de organização funcional dos liceus, orientadas para uma inovadora valorização dos espaços sociais e desportivos e do ensino científico e experimental. Na década de 1950 decorreram obras de conservação no edifício, e nos últimos anos a atual Escola Secundária de Passos [nome] tem sofrido novas intervenções, conservando ainda assim a sua homogeneidade estrutural.
 
-O Liceu de Passos Manuel tornou-se uma das referências da arquitetura escolar da época, contribuindo para delinear uma cidade mais moderna e detendo papel indiscutível no contexto da educação em Portugal. O processo de conceção e construção do seu edifício monumental, bem destacado na envolvente urbana, representou sem dúvida o primeiro ensaio na formulação de uma verdadeira arquitetura de utilidade pública, funcional e racionalista, capaz de responder às necessidades logísticas e pedagógicas de um liceu urbano e às mais recentes teorias higienistas, assegurando-lhe um caráter exemplar e evidente valor patrimonial.
+O [nome] tornou-se uma das referências da arquitetura escolar da época, contribuindo para delinear uma cidade mais moderna e detendo papel indiscutível no contexto da educação em Portugal. O processo de conceção e construção do seu edifício monumental, bem destacado na envolvente urbana, representou sem dúvida o primeiro ensaio na formulação de uma verdadeira arquitetura de utilidade pública, funcional e racionalista, capaz de responder às necessidades logísticas e pedagógicas de um liceu urbano e às mais recentes teorias higienistas, assegurando-lhe um caráter exemplar e evidente valor patrimonial.
 
-A classificação do Antigo Liceu de Passos Manuel, incluindo o edifício principal, a residência do reitor, a casa do porteiro, os pátios, a alameda, os jardins e a horta, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao génio do respetivo criador, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
+A classificação do Antigo [nome], incluindo o edifício principal, a residência do reitor, a casa do porteiro, os pátios, a alameda, os jardins e a horta, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao génio do respetivo criador, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 
 A zona especial de proteção (ZEP) tem em consideração a sua implantação, a sua inter-relação com a envolvente urbanística próxima e a génese histórica do local, e a sua fixação visa assegurar o seu enquadramento e as leituras de vista.
 
@@ -123,7 +125,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-É classificado como monumento de interesse público o Antigo Liceu de Passos Manuel, incluindo o edifício principal, a residência do reitor, a casa do porteiro, os pátios, a alameda, os jardins e a horta, na Travessa do Convento de Jesus, Lisboa, freguesia das Mercês, concelho e distrito de Lisboa, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+É classificado como monumento de interesse público o Antigo [nome], incluindo o edifício principal, a residência do reitor, a casa do porteiro, os pátios, a alameda, os jardins e a horta, na Travessa do Convento de Jesus, Lisboa, freguesia das Mercês, concelho e distrito de Lisboa, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de proteção
 

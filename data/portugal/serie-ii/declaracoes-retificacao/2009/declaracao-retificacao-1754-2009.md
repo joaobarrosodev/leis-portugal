@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1754/2009
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 72 de 14 de Abril de 2009, despacho n.º 9980/2009 (2.ª Série), na pág. 15101, onde se lê "Por despacho do Director da Escola de Ciências Sócias da Universidade de Évora de 24/03/09, ao abrigo da competência delegada, foi concedida equiparação a bolseiro, fora do país: Doutora Maria Fernanda de Olival, professora auxiliar", deve-se ler "Por despacho do Director da Escola de Ciências Sócias da Universidade de Évora de 24/01/09, ao abrigo da competência delegada, foi concedida equiparação a bolseiro, fora do país: Doutora Maria Fernanda de Olival, professora auxiliar com agregação."
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 72 de 14 de Abril de 2009, despacho n.º 9980/2009 (2.ª Série), na pág. 15101, onde se lê "Por despacho do Director da Escola de Ciências Sócias da Universidade de Évora de 24/03/09, ao abrigo da competência delegada, foi concedida equiparação a bolseiro, fora do país: Doutora [nome], professora auxiliar", deve-se ler "Por despacho do Director da Escola de Ciências Sócias da Universidade de Évora de 24/01/09, ao abrigo da competência delegada, foi concedida equiparação a bolseiro, fora do país: Doutora [nome], professora auxiliar com agregação."
 
 15 de Julho de 2009. - O Administrador, Rui Manuel Gonçalves Pingo.
 

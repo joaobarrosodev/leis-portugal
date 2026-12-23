@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,15 +112,15 @@ No âmbito das suas atribuições, compete à Direção-Geral das Artes (DGARTES
 
 No domínio da internacionalização das artes compete à DGARTES promover a integração da criação artística e a projeção da imagem das artes contemporâneas portuguesas nos circuitos internacionais, valorizando a participação portuguesa em eventos internacionais, nomeadamente, bienais.
 
-Nos termos do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto, na sua redação atual, que estabelece o regime de atribuição de apoios financeiros do Estado às artes através da DGARTES e respetiva regulamentação, encontram-se previstos na tipologia sob a designação de apoio a projetos, entre outros, o financiamento ao projeto curatorial e expositivo para a representação oficial portuguesa na Biennale di Venezia.
+Nos termos do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto, na sua redação atual, que estabelece o regime de atribuição de apoios financeiros do Estado às artes através da DGARTES e respetiva regulamentação, encontram-se previstos na tipologia sob a designação de apoio a projetos, entre outros, o financiamento ao projeto curatorial e expositivo para a representação oficial portuguesa na [nome].
 
-No ano de 2023, a DGARTES irá proceder à abertura de concurso limitado para seleção do projeto curatorial e expositivo para a representação oficial portuguesa na 60.ª Exposição Internacional de Arte - La Biennale di Venezia 2024, cuja repartição de encargos se fixa nos anos de 2023 e 2024.
+No ano de 2023, a DGARTES irá proceder à abertura de concurso limitado para seleção do projeto curatorial e expositivo para a representação oficial portuguesa na 60.ª Exposição Internacional de Arte - [nome] 2024, cuja repartição de encargos se fixa nos anos de 2023 e 2024.
 
 O montante de apoio foi objeto de fixação pelo membro do Governo responsável pela área da cultura no âmbito da declaração anual de apoios prevista no artigo 8.º do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto, na sua redação atual, tendo sido objeto da respetiva publicitação.
 
 Nestes termos, em conformidade com o disposto no artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, nas suas redações atuais, manda o Governo, pelo Ministro da Cultura e pela Secretária de Estado do Orçamento, o seguinte:
 
-1 - Fica a Direção-Geral das Artes autorizada a proceder à assunção de encargos plurianuais referentes ao contrato de apoio às artes que venha a ser celebrado no âmbito da execução do apoio financeiro do Estado, ao abrigo do programa de apoio a projetos relativo ao apoio ao projeto curatorial e expositivo para a representação oficial portuguesa na Biennale di Venezia, a abrir em 2023, até ao montante máximo de (euro) 385 000,00 (trezentos e oitenta e cinco mil euros).
+1 - Fica a Direção-Geral das Artes autorizada a proceder à assunção de encargos plurianuais referentes ao contrato de apoio às artes que venha a ser celebrado no âmbito da execução do apoio financeiro do Estado, ao abrigo do programa de apoio a projetos relativo ao apoio ao projeto curatorial e expositivo para a representação oficial portuguesa na [nome], a abrir em 2023, até ao montante máximo de (euro) 385 000,00 (trezentos e oitenta e cinco mil euros).
 
 2 - Os encargos financeiros resultantes do número anterior não podem exceder, em cada ano económico, os seguintes montantes:
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 # Regulamento n.º 330/2012
 
-Dr. Carlos Alexandre Henriques Saldanha, Diretor de Departamento de Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 6 de junho de 2011.
+Dr. [nome], Diretor de Departamento de Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 6 de junho de 2011.
 
 Torna público que, a Assembleia Municipal de Elvas, em sessão extraordinária de 19 de julho 2012, aprovou o Regulamento Municipal de circuitos Turísticos em trens com cavalos na cidade de Elvas, oportunamente aprovado na reunião de Câmara Municipal do dia 11 de julho de 2012, após terem sido cumpridas as formalidades legais o artigo 118.º do Código do Procedimento Administrativo.
 
@@ -236,11 +238,11 @@ b) A fluidez geral da circulação automóvel.
 
 2 - Os circuitos a cumprir são os seguintes:
 
-a) Praça da República, Pelourinho ou Parada do Castelo (opção a definir pela Câmara Municipal ou pelo Vereador com competência delegada), Castelo e miradouro, Ateliês de artesanato, Casa das Barcas, Quartel do Trem, Senhora da Conceição (paiol e miradouro), Portas da Esquina, Aqueduto, Circular, Belhó, Rui de Melo, Prata, Portas de São Vicente, Largo de São Domingos, Museu Militar de Elvas, Portas de Olivença, Rua de Olivença, Rua da Carreira e Praça da República;
+a) Praça da República, Pelourinho ou Parada do Castelo (opção a definir pela Câmara Municipal ou pelo Vereador com competência delegada), Castelo e miradouro, Ateliês de artesanato, Casa das Barcas, Quartel do Trem, Senhora da Conceição (paiol e miradouro), Portas da Esquina, Aqueduto, Circular, Belhó, [nome], Prata, Portas de São Vicente, Largo de São Domingos, Museu Militar de Elvas, Portas de Olivença, Rua de Olivença, Rua da Carreira e Praça da República;
 
 b) Praça 25 de abril, Largo da Misericórdia, Museu de Arte Contemporânea, Rua da Cadeia, Praça da República, Arco do Bispo, Rua João Pereira de Abreu, Casa das Barcas, Portas da Esquina, Aqueduto, Avenida da Piedade, Parque da Piedade, Santuário, Cidade-Jardim, Rotunda do Tribunal, Viaduto, Jardim militar ou das Laranjeiras e Praça 25 de abril;
 
-c) Avenida de Badajoz, Circular, Rui de Melo, Forte da Graça, Boa-Fé, Circular, Zona Desportiva, Forte de Santa Luzia, Museu Militar do Forte, Fortins de São Mamede e São Pedro, Portas de Olivença, Avenida Garcia de Orta, Viaduto e Avenida de Badajoz.
+c) Avenida de Badajoz, Circular, [nome], Forte da Graça, Boa-Fé, Circular, Zona Desportiva, Forte de Santa Luzia, Museu Militar do Forte, Fortins de São Mamede e São Pedro, Portas de Olivença, Avenida Garcia de Orta, Viaduto e Avenida de Badajoz.
 
 3 - Os circuitos referidos no número anterior podem ser ajustados ou reformulados mediante deliberação de Câmara Municipal, devidamente fundamentada, devendo ser comunicada aos exploradores com a antecedência mínima de oito dias.
 

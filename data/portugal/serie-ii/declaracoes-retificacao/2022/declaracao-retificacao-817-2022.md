@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,12 +90,12 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 183, de 21 de setembro de 2022, o [Despacho n.º 11304/2022](https://diariodarepublica.pt/dr/detalhe/despacho/11304-2022-201313091), retifica-se onde se lê:
 
-«Marco António Ferreira Martins Simões, docente do Quadro de Zona Pedagógica 05».
+«[nome], docente do Quadro de Zona Pedagógica 05».
 
 deve ler-se:
 
-«Marco António Ferreira Martins Simões, docente do Quadro de Agrupamento de Escolas Frei Heitor Pinto.»
+«[nome], docente do Quadro de Agrupamento de Escolas [nome].»
 
-21 de setembro de 2022. - O Diretor do Agrupamento de Escolas Frei Heitor Pinto, Marco Renato Couto Santos.
+21 de setembro de 2022. - O Diretor do Agrupamento de Escolas [nome], Marco Renato Couto Santos.
 
 315713939

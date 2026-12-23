@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,13 +140,13 @@ g) Trabalhos de investigação, técnicos ou didácticos realizados - os element
 
 8 - Constituição do júri - o júri tem a seguinte constituição:
 
-Presidente - Professor-adjunto Paulo Manuel Roque Águas.
+Presidente - Professor-adjunto [nome].
 
 Vogais efectivos:
 
-Professora-adjunta Carla Maria Ferreira de Sousa.
+Professora-adjunta [nome].
 
-Professora-adjunta Ana Maria Alves Pedro Ferreira.
+Professora-adjunta [nome].
 
 O presidente do júri será substituído nas suas faltas e impedimentos pelo 1.º vogal efectivo.
 

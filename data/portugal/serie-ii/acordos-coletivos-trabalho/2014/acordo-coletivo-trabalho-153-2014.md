@@ -31,7 +31,9 @@ legal_status_basis:
   - status: repealed
     provenance: 'DRE repealed_by: pt:dre:107486763:por'
     detail: Revogado pelo Acordo Coletivo de Trabalho n.º 18/2017 - Diário da República n.º 110/2017, Série II de 2017-06-07
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -316,13 +318,13 @@ Nordeste, 22 de outubro de 2014.
 
 Pela Entidade Empregadora Pública:
 
-Sérgio Humberto Rocha de Ávila; Vice-Presidente do Governo Regional dos Açores.
+[nome]; Vice-Presidente do Governo Regional dos Açores.
 
-Alexandra de Fátima Barbosa Cabral Mestre, Presidente da Junta de Freguesia de Algarvia (Nordeste).
+[nome], Presidente da Junta de Freguesia de Algarvia (Nordeste).
 
 Pela Associação Sindical:
 
-Emanuel Jorge Correia Borges de Oliveira e António Fernando Oliveira Costa na qualidade de membros da direção e mandatários do STAL.
+[nome] na qualidade de membros da direção e mandatários do STAL.
 
 Depositado em 4 de dezembro de 2014, ao abrigo do artigo 365.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho sob o n.º 156/2014, a fls. 31 do Livro n.º 1.
 

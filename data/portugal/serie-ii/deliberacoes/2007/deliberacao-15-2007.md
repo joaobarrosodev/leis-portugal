@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,16 +86,16 @@ validation:
 
 Por deliberação do conselho de administração do Hospital de Santa Marta, E. P. E., de 21 de Novembro de 2006, foram autorizadas as prorrogações do regime de horário acrescido (quarenta e duas horas semanais), aos enfermeiros-chefes do quadro deste Hospital abaixo indicados, a partir das datas adiante mencionadas, até 31 de Dezembro de 2006:
 
-Mónica Alexandra Miranda Pereira - 1 de Novembro de 2006;
+[nome] - 1 de Novembro de 2006;
 
-Anabela David Caetano Madaleno - 13 de Novembro de 2006;
+[nome] - 13 de Novembro de 2006;
 
-Maria Clara da Silva Oliveira Vital - 21 de Novembro de 2006;
+[nome] - 21 de Novembro de 2006;
 
-Maria da Graça Silva Quaresma Pessoa - 1 de Dezembro de 2006;
+[nome] - 1 de Dezembro de 2006;
 
-Mário Alberto Matos Duque - 1 de Dezembro de 2006;
+[nome] - 1 de Dezembro de 2006;
 
-Armandina do Carmo Antunes - 10 de Dezembro de 2006.
+[nome] - 10 de Dezembro de 2006.
 
 12 de Dezembro de 2006. - A Vogal do Conselho de Administração, Laura Silveira.

@@ -4,7 +4,7 @@ id: pt:dre:885782996:por
 title: Declaração de Retificação n.º 677/2024/2
 short_title: null
 summary: Declara sem efeito a publicação do Despacho n.º 8732/2023, de 29 de agosto, referente à consolidação definitiva na
-  carreira e categoria da técnica superior Maria Dulce Cabral Grade dos Santos.
+  carreira e categoria da técnica superior [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

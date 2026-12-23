@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 3/2016
 
-Declara-se que fica sem efeito a declaração n.º 172/2015, referente a Sílvia Encarnação Merilha Pinto Deus Gregório, professora do Agrupamento Escolas da Caparica, publicada no Diário da República, n.º 152, 2.ª série, de 6 de agosto de 2015 (aviso n.º 8574/2015), ficando assim represtinada a inclusão da mesma na lista de aposentados publicada no Diário da República, n.º 66, 2.ª série, de 6 de abril de 2015 (aviso n.º 3624/2015).
+Declara-se que fica sem efeito a declaração n.º 172/2015, referente a [nome], professora do Agrupamento Escolas da Caparica, publicada no Diário da República, n.º 152, 2.ª série, de 6 de agosto de 2015 (aviso n.º 8574/2015), ficando assim represtinada a inclusão da mesma na lista de aposentados publicada no Diário da República, n.º 66, 2.ª série, de 6 de abril de 2015 (aviso n.º 3624/2015).
 
 2015-12-29. - O Diretor Central, Serafim R. Amorim.
 

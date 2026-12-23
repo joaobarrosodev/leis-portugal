@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 893/2002 - AP. - Por deliberação do conselho de administra�
 
 Período de 1 de Abril a 30 de Junho de 2002:
 
-Maria Teresa Dias Portela - enfermeira.
+[nome] - enfermeira.
 
-Amaro Fernando Costa e Silva - enfermeiro graduado.
+[nome] - enfermeiro graduado.
 
 Período de 1 de Abril de 2002 a 31 de Março de 2003:
 
-Angelina Santos Costa Maia - técnica de 1.ª classe de análises clínicas e saúde pública.
+[nome] - técnica de 1.ª classe de análises clínicas e saúde pública.
 
 25 de Março de 2002. - O Director, Jorge Manuel Simões Guerra e Paz.

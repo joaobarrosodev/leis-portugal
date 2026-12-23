@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,9 +117,9 @@ validation:
 
 A Livraria Lello e Irmão, considerada uma das mais belas do mundo, constitui um ex-líbris da cidade do Porto e um autêntico santuário das artes editoriais e livreiras, albergando no seu edifício monumental uma das mais antigas e prestigiadas editoras nacionais. Inaugurado no Porto em 1906, o estabelecimento causou grande impacto no meio cultural da época, apesar de ser herdeiro da tradição já bem firmada da Livraria Chardron, fundada no mesmo espaço em 1869.
 
-O edifício foi concebido segundo projeto do engenheiro Xavier Esteves, cujo caráter eclético, em perfeita atualidade com algumas das tipologias estéticas da época, e a que a literatura coeva não foi alheia, se adapta na perfeição ao seu objetivo comercial. A fachada neogótica é rasgada, no piso térreo, por um arco Tudor de grandes dimensões, abrangendo a porta central e as montras laterais, e sobre o qual corre a legenda Lello e Irmão. No registo superior destaca-se uma grande janela tripla, flanqueada por duas figuras representando a Arte e a Ciência, sendo o conjunto da fachada pontuado por decoração vegetalista e geométrica de cariz medievalista, platibandas rendilhadas e pináculos enquadrando um remate em arco conopial.
+O edifício foi concebido segundo projeto do engenheiro [nome], cujo caráter eclético, em perfeita atualidade com algumas das tipologias estéticas da época, e a que a literatura coeva não foi alheia, se adapta na perfeição ao seu objetivo comercial. A fachada neogótica é rasgada, no piso térreo, por um arco Tudor de grandes dimensões, abrangendo a porta central e as montras laterais, e sobre o qual corre a legenda Lello e Irmão. No registo superior destaca-se uma grande janela tripla, flanqueada por duas figuras representando a Arte e a Ciência, sendo o conjunto da fachada pontuado por decoração vegetalista e geométrica de cariz medievalista, platibandas rendilhadas e pináculos enquadrando um remate em arco conopial.
 
-No interior, os arcos em ogiva apoiam-se em pilares esculpidos com bustos de escritores como Antero de Quental, Eça de Queiroz, Camilo Castelo Branco, Teófilo Braga, Tomás Ribeiro e Guerra Junqueiro, sob baldaquinos rendilhados. O amplo vitral revivalista com a divisa da casa, Decus in Labore (Dignidade no Trabalho), da claraboia, os esplêndidos tetos em estuque dourado e o magnífico trabalho de marcenaria, bem representado pela escadaria em madeira de grandes dimensões, constituem os elementos decorativos mais emblemáticos da livraria.
+No interior, os arcos em ogiva apoiam-se em pilares esculpidos com bustos de escritores como Antero de Quental, Eça de Queiroz, Camilo Castelo Branco, [nome], [nome], sob baldaquinos rendilhados. O amplo vitral revivalista com a divisa da casa, Decus in Labore (Dignidade no Trabalho), da claraboia, os esplêndidos tetos em estuque dourado e o magnífico trabalho de marcenaria, bem representado pela escadaria em madeira de grandes dimensões, constituem os elementos decorativos mais emblemáticos da livraria.
 
 A Livraria Lello e Irmão apresenta-se como um dos mais importantes edifícios da arquitetura eclética portuguesa, integrando marcenarias e vitrais sem paralelo no país. Ao seu valor arquitetónico e artístico acresce a importância cultural que tem assumido de forma contínua ao longo do tempo, bem como o seu excelente estado de conservação, a autenticidade e exemplaridade da estrutura e da decoração, e a merecida fama internacional de que desfruta.
 

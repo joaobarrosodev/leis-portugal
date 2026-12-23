@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1037/2001 - AP. - Por deliberação de 15 de Março de 2001 do conselho de administração do Hospital de São Teotónio - Viseu:
 
-Belmiro Fernandes Sequeira, enfermeiro especialista, em exercício de funções na unidade de cuidados intensivos coronários - autorizada a prática do regime de horário acrescido. (Isento de visto do Tribunal de Contas.)
+[nome], enfermeiro especialista, em exercício de funções na unidade de cuidados intensivos coronários - autorizada a prática do regime de horário acrescido. (Isento de visto do Tribunal de Contas.)
 
 10 de Maio de 2001. - O Chefe de Repartição de Pessoal, António Martins da Silva.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +84,9 @@ validation:
 
 # Edital n.º 152/2006 (2.ª série) - AP
 
-Edital n.º 152/2006 (2.ª série) - AP. - Alteração do Regulamento do Concurso Nacional de Poesia Agostinho Gomes do município de Oliveira de Azeméis - inquérito público nos termos do artigo 118.º do Código do Procedimento Administrativo. - Ápio Cláudio Carmo Assunção, presidente da Câmara Municipal de Oliveira de Azeméis, torna público que a Câmara Municipal, na sua reunião ordinária de 27 de Fevereiro de 2006, deliberou submeter à apreciação pública, pelo prazo de 30 dias a contar da data da sua publicação no Diário da República, as seguintes alterações ao Regulamento referido em epígrafe, que se publica, em anexo, na íntegra:
+Edital n.º 152/2006 (2.ª série) - AP. - Alteração do Regulamento do Concurso Nacional de Poesia [nome] do município de Oliveira de Azeméis - inquérito público nos termos do artigo 118.º do Código do Procedimento Administrativo. - Ápio Cláudio Carmo Assunção, presidente da Câmara Municipal de Oliveira de Azeméis, torna público que a Câmara Municipal, na sua reunião ordinária de 27 de Fevereiro de 2006, deliberou submeter à apreciação pública, pelo prazo de 30 dias a contar da data da sua publicação no Diário da República, as seguintes alterações ao Regulamento referido em epígrafe, que se publica, em anexo, na íntegra:
 
-1) Alteração da designação do concurso: Regulamento do Concurso de Poesia Agostinho Gomes;
+1) Alteração da designação do concurso: Regulamento do Concurso de Poesia [nome];
 
 2) Ajustamentos e alteração da redacção dos seguintes artigos: 1.º; 3.º, n.os 1 e 2; 4.º, n.º 1, e 5.º, n.º 1;
 
@@ -96,23 +98,23 @@ Para constar e demais efeitos legais, foi elaborado o presente documento, que va
 
 2 de Março de 2006. - O Presidente da Câmara, Ápio Cláudio Carmo Assunção.
 
-## ANEXO — Proposta de alteração do Regulamento do Concurso Nacional de Poesia Agostinho Gomes
+## ANEXO — Proposta de alteração do Regulamento do Concurso Nacional de Poesia [nome]
 
-Da aplicação prática do Regulamento do Concurso Nacional de Poesia Agostinho Gomes, nas várias edições já realizadas, verificou-se a necessidade de adequar e clarificar alguns preceitos regulamentares, designadamente quanto ao modo de apresentação de candidaturas e âmbito subjectivo de aplicação do próprio Regulamento, adoptando-se novas modalidades para envio de trabalhos e alargamento da participação a nível internacional.
+Da aplicação prática do Regulamento do Concurso Nacional de Poesia [nome], nas várias edições já realizadas, verificou-se a necessidade de adequar e clarificar alguns preceitos regulamentares, designadamente quanto ao modo de apresentação de candidaturas e âmbito subjectivo de aplicação do próprio Regulamento, adoptando-se novas modalidades para envio de trabalhos e alargamento da participação a nível internacional.
 
 Porque os regulamentos devem ser dinâmicos, com a capacidade de se corrigirem e de se adaptarem às novas realidades, é apresentada a presente proposta de alteração:
 
-1) Alteração da designação do concurso: Regulamento do Concurso de Poesia Agostinho Gomes;
+1) Alteração da designação do concurso: Regulamento do Concurso de Poesia [nome];
 
 2) Ajustamentos e alteração da redacção dos seguintes artigos: 1.º; 3.º, n.os 1 e 2; 4.º, n.º 1, e 5.º, n.º 1;
 
 3) Aditamento do n.º 3 ao artigo 3.º e dos n.os 4 e 5 ao artigo 4.º
 
-Regulamento do Concurso de Poesia Agostinho Gomes
+Regulamento do Concurso de Poesia [nome]
 
 ###### Artigo 1.º
 
-O município de Oliveira de Azeméis institui pelo presente Regulamento o concurso de poesia Agostinho Gomes, com a participação da freguesia da Vila de Cucujães, do Núcleo de Atletismo de Cucujães ou outras entidades que se vierem a mostrar interessadas e sejam aceites por deliberação da Câmara Municipal.
+O município de Oliveira de Azeméis institui pelo presente Regulamento o concurso de poesia [nome], com a participação da freguesia da Vila de Cucujães, do Núcleo de Atletismo de Cucujães ou outras entidades que se vierem a mostrar interessadas e sejam aceites por deliberação da Câmara Municipal.
 
 ###### Artigo 3.º
 
@@ -132,7 +134,7 @@ d) ...
 
 ###### Artigo 4.º
 
-1 - Os trabalhos devem ser assinados com pseudónimo e apresentados em envelope fechado e lacrado, sem qualquer identificação, em cujo rosto se deve escrever "Candidatura ao concurso de poesia Agostinho Gomes".
+1 - Os trabalhos devem ser assinados com pseudónimo e apresentados em envelope fechado e lacrado, sem qualquer identificação, em cujo rosto se deve escrever "Candidatura ao concurso de poesia [nome]".
 
 2 - ...
 

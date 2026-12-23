@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:180535607:por
 title: Aviso (extrato) n.º 5559/2022
 short_title: null
-summary: Recondução do diretor do Agrupamento de Escolas Oliveira Júnior, São João da Madeira
+summary: Recondução do diretor do Agrupamento de Escolas [nome], São João da Madeira
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ validation:
 
 # Aviso (extrato) n.º 5559/2022
 
-Nos termos do disposto do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, tendo em consideração as alterações conferidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, por deliberação do Conselho Geral de 23/06/2021 e por homologação tácita da Exma. Diretora-Geral da Administração Escolar, foi reconduzido no cargo de Diretor do Agrupamento de Escolas Oliveira Júnior, o docente Mário António Silva Coelho, iniciando-se o novo mandato a 23/03/2021 e válido para o quadriénio 2022/2026.
+Nos termos do disposto do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, tendo em consideração as alterações conferidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, por deliberação do Conselho Geral de 23/06/2021 e por homologação tácita da Exma. Diretora-Geral da Administração Escolar, foi reconduzido no cargo de Diretor do Agrupamento de Escolas [nome], o docente [nome], iniciando-se o novo mandato a 23/03/2021 e válido para o quadriénio 2022/2026.
 
-25 de fevereiro de 2022. - A Presidente do Conselho Geral do Agrupamento de Escolas Oliveira Júnior, Fernanda Cristina Nogueira da Silva Pinho.
+25 de fevereiro de 2022. - A Presidente do Conselho Geral do Agrupamento de Escolas [nome], Fernanda Cristina Nogueira da Silva Pinho.
 
 315087055

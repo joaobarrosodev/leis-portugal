@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -188,7 +190,7 @@ b) O valor correspondente ao capital de remição das pensões em pagamento à d
 
 ###### Artigo 4.º — Procedimentos de pagamento
 
-1 - As empresas de seguros devem depositar até ao final de cada mês o quantitativo global referente à percentagem incluída nos recibos cobrados no mês anterior, líquido de estornos e anulações, referentes ao mesmo mês, na conta n.º 0697 801572926 da Caixa Geral de Depósitos, denominada Instituto de Seguros de Portugal - FAT.
+1 - As empresas de seguros devem depositar até ao final de cada mês o quantitativo global referente à percentagem incluída nos recibos cobrados no mês anterior, líquido de estornos e anulações, referentes ao mesmo mês, na conta n.º [número] da Caixa Geral de Depósitos, denominada Instituto de Seguros de Portugal - FAT.
 
 2 - As empresas de seguros devem depositar na conta identificada no número anterior até 30 de Junho do ano seguinte o montante correspondente à aplicação das taxas a favor do FAT que incidem sobre o valor do capital de remição das pensões em pagamento à data de 31 de Dezembro de cada ano e sobre o valor da provisão matemática das prestações suplementares por assistência de terceira pessoa em pagamento à data de 31 de Dezembro de cada ano.
 
@@ -318,6 +320,6 @@ O ficheiro deverá apresentar a seguinte estrutura:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2007/09/170000000/2559825600.pdf)
 
-Em caso de dúvida referente aos elementos a fornecer ao ISP, agradecemos o contacto para informaticalisp.pt ou pelo telefone 217982859.
+Em caso de dúvida referente aos elementos a fornecer ao ISP, agradecemos o contacto para informaticalisp.pt ou pelo telefone [número].
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2007/09/170000000/2559825600.pdf)

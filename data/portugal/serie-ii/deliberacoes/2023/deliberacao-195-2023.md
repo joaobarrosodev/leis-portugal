@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,11 +150,11 @@ O conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P.
 
 1 - Delegar nos dirigentes do IFAP, I. P., a seguir discriminados:
 
-a) Maria Fernanda Dionísio Almeida, Diretora do Gabinete de Planeamento Estratégico (GPE);
+a) [nome], Diretora do Gabinete de Planeamento Estratégico (GPE);
 
-b) Gonçalo Nuno Amorim Caetano Nunes, Diretor do Gabinete de Planeamento Estratégico (GPE);
+b) [nome], Diretor do Gabinete de Planeamento Estratégico (GPE);
 
-c) Maria Fernanda Dionísio Almeida, Diretora do Departamento de Apoios de Mercado (DAM), para aplicação no âmbito estrito das respetivas unidades orgânicas, as seguintes competências:
+c) [nome], Diretora do Departamento de Apoios de Mercado (DAM), para aplicação no âmbito estrito das respetivas unidades orgânicas, as seguintes competências:
 
 1.1 - Competências gerais de gestão para aplicação no âmbito estrito das respetivas unidades orgânicas, para:
 
@@ -200,9 +202,9 @@ f) Promover, conjuntamente com um responsável de unidade, preferencialmente o d
 
 2 - Designar os seguintes substitutos dos dirigentes identificados no n.º 1:
 
-a) O Diretor do GPE, Gonçalo Nuno Amorim Caetano Nunes é substituído nas suas ausências e impedimentos por Luísa Gomes Leote;
+a) O Diretor do GPE, [nome] é substituído nas suas ausências e impedimentos por [nome];
 
-b) A Diretora do DAM, Maria Fernanda Dionísio Almeida, é substituída nas suas ausências e impedimentos por Paulo Jorge Ferreira Lafuente Oliveira.
+b) A Diretora do DAM, [nome], é substituída nas suas ausências e impedimentos por [nome].
 
 3 - Determinar que as competências que pela presente deliberação são delegadas podem ser subdelegadas, mediante proposta dos dirigentes identificados no n.º 1 dirigida ao conselho diretivo.
 

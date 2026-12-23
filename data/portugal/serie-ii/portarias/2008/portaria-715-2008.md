@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,7 +145,7 @@ Ao abrigo do artigo 9.º-A do [Decreto-Lei n.º 276/99](https://diariodarepublic
 
 É aprovado o Plano de Melhoria da Qualidade do Ar na Região de Lisboa e Vale do Tejo, cujo relatório síntese é publicado em anexo à presente portaria.
 
-18 de Julho de 2008. - O Secretário de Estado Adjunto e da Administração Local, Eduardo Arménio do Nascimento Cabrita. - O Secretário de Estado da Protecção Civil, José Miguel Abreu de Figueiredo Medeiros. - O Secretário de Estado do Ambiente, Humberto Delgado Ubach Chaves Rosa. - O Secretário de Estado Adjunto, da Indústria e da Inovação, António José de Castro Guerra. - A Secretária de Estado dos Transportes, Ana Paula Mendes Vitorino.
+18 de Julho de 2008. - O Secretário de Estado Adjunto e da Administração Local, Eduardo Arménio do Nascimento Cabrita. - O Secretário de Estado da Protecção Civil, José Miguel Abreu de Figueiredo Medeiros. - O Secretário de Estado do Ambiente, Humberto Delgado [nome]. - O Secretário de Estado Adjunto, da Indústria e da Inovação, António José de Castro Guerra. - A Secretária de Estado dos Transportes, Ana Paula Mendes Vitorino.
 
 ## ANEXO — Relatório síntese do Plano de Melhoria da Qualidade do Ar na Região de Lisboa e Vale do Tejo
 
@@ -155,7 +157,7 @@ Tendo como base o relatório final produzido ao abrigo dos PPar para a região d
 
 A realização dos PPar da RLVT consistiu, essencialmente, no desenvolvimento de um diagnóstico exaustivo da situação em termos de qualidade do ar para o período 2001-2004 e na avaliação do efeito da aplicação progressiva de políticas e medidas (P&M) já contempladas noutros instrumentos, por exemplo, no contexto do Programa Nacional para as Alterações Climáticas - PNAC 2006 (IA, 2006) e de outras propostas, para as áreas onde se identificaram ultrapassagens dos valores limite estabelecidos na legislação.
 
-A análise de conformidade legal para o período 2001-2004 indicou que as aglomerações AML Norte, AML Sul e Setúbal excederam os valores limite acrescidos da respectiva margem de tolerância, para um ou mais anos de avaliação, para as partículas PM10 (fracção PM10 - partículas com diâmetro aerodinâmico equivalente inferior a 10 (mi)m). O mesmo aconteceu no caso da AML Norte para o dióxido de azoto (NO(índice 2)). Estes níveis evidenciaram, à luz da legislação supracitada, a necessidade de avaliar e propor um conjunto de medidas, a curto-médio prazo, que permita o cumprimento destes valores limite.
+A análise de conformidade legal para o período 2001-2004 indicou que as aglomerações [nome], [nome] excederam os valores limite acrescidos da respectiva margem de tolerância, para um ou mais anos de avaliação, para as partículas PM10 (fracção PM10 - partículas com diâmetro aerodinâmico equivalente inferior a 10 (mi)m). O mesmo aconteceu no caso da [nome] para o dióxido de azoto (NO(índice 2)). Estes níveis evidenciaram, à luz da legislação supracitada, a necessidade de avaliar e propor um conjunto de medidas, a curto-médio prazo, que permita o cumprimento destes valores limite.
 
 Os estudos realizados no âmbito do desenvolvimento deste trabalho permitiram concluir que os níveis mais elevados dos poluentes referidos são consequência das emissões do tráfego rodoviário (no caso das partículas inaláveis e dióxido de azoto nos centros urbanos, principalmente em zonas de intenso tráfego) e da indústria (no caso do dióxido de enxofre na zona do Barreiro). O diagnóstico efectuado compilou igualmente dados de inúmeros estudos já realizados, para além de terem sido levados a cabo trabalhos de medição e de caracterização de poluentes. Foi também desenvolvido um inventário regional de emissões que permitiu identificar as fontes mais relevantes e que mais afectam a qualidade do ar das diferentes áreas.
 
@@ -189,7 +191,7 @@ Com o objectivo de desenvolver Planos e Programas para a sua área de jurisdiç�
 
 Figura 2 - Enquadramento das Aglomerações relativamente à Área Metropolitana de Lisboa e Portugal Continental.
 
-Na figura 2 são apresentadas as zonas (Península de Setúbal/Alcácer do Sal e Vale do Tejo e Oeste) e aglomerações (AML Norte, AML Sul e Setúbal) geridas pela CCDR-LVT e objecto de avaliação. Na tabela 1 resumem-se alguns elementos caracterizadores destas unidades territoriais.
+Na figura 2 são apresentadas as zonas (Península de Setúbal/Alcácer do Sal e Vale do Tejo e Oeste) e aglomerações ([nome], [nome]) geridas pela CCDR-LVT e objecto de avaliação. Na tabela 1 resumem-se alguns elementos caracterizadores destas unidades territoriais.
 
 Tabela 1 - Zona e aglomerações definidas na região de LVT
 
@@ -231,13 +233,13 @@ Deste conjunto de estações nem todas foram utilizadas para efeito de análise 
 
 Salientam-se de seguida as situações que conduziram à necessidade de desenvolvimento dos PPar, em termos de excedências aos VL para as partículas PM10 (VL médio anual e diário) e NO(índice 2) (VL médio anual), acrescidos da respectiva margem de tolerância, para o período 2001 a 2004:
 
-Na AML Norte:
+Na [nome]:
 
 Para as PM10 - Loures em 2003 e 2004; Olivais em 2004; Avenida da Liberdade em 2001, 2002, 2003 e 2004; Entrecampos e Cascais-Mercado em 2003 e 2004; Odivelas em 2004;
 
 Para o NO(índice 2) - Avenida da Liberdade em 2002, 2003 e 2004;
 
-Na AML Sul:
+Na [nome]:
 
 Para as PM10 - Escavadeira em 2003 e 2004;
 
@@ -337,7 +339,7 @@ Os factores de emissão utilizados foram calculados com base na metodologia CORI
 
 Os factores de emissão anteriormente referidos foram utilizados para as medidas em que as P&M a implementar implicavam alterações nos níveis de tráfego, assumindo que não haveria alterações na composição do parque automóvel. Para os casos em que as P&M induzem alterações na composição do parque automóvel, por exemplo, incentivos conducentes à introdução antecipada de veículos com menores emissões (EURO III ou EURO IV) em substituição de parte do parque com maior idade (pré-EURO, por exemplo), já se recorreu directamente aos factores de emissão calculados para as diferentes tecnologias, na medida em que os factores ponderados não iriam reflectir a alteração do parque.
 
-A abordagem efectuada para outras categorias de veículos, tais como os ligeiros e pesados de mercadorias e os autocarros (serviço urbano), foi efectuada da mesma forma. Neste caso, a repartição tecnológica para o período 2005 a 2010 recorreu a uma regressão linear que utilizou as estimativas publicadas no relatório Road Traffic Composition (Kyriakis et al., 1998), realizado no âmbito do projecto MEET (3).
+A abordagem efectuada para outras categorias de veículos, tais como os ligeiros e pesados de mercadorias e os autocarros (serviço urbano), foi efectuada da mesma forma. Neste caso, a repartição tecnológica para o período 2005 a 2010 recorreu a uma regressão linear que utilizou as estimativas publicadas no relatório [nome] (Kyriakis et al., 1998), realizado no âmbito do projecto MEET (3).
 
 A composição da frota deste tipo de veículos considerada, à semelhança do que acontece para o caso dos ligeiros de passageiros, apresenta algumas debilidades. A mais importante no caso do parque de ligeiros de passageiros foi identificada no desenvolvimento do PNAC e PTEN e está relacionada com a manutenção percentual de cilindradas ao longo do período de projecção. Deste modo «não incorpora as tendências europeias que reflectem um aumento da percentagem de cilindradas mais elevadas nos parques ligeiros nacionais» (IA, 2002). No que diz respeito às projecções para as restantes classes de veículos, o maior problema reside no não incorporar a introdução das normas EURO IV para pesados de mercadorias e para autocarros, a partir de 2006, nem as normas EURO V para as mesmas categorias de veículos, a partir de 2009. Todavia, dado que na bibliografia consultada não foram encontradas outras estimativas para as composições destas frotas com este nível de desagregação, optou-se por utilizar estas estimativas.
 
@@ -345,33 +347,33 @@ Sempre que possível os dados inerentes à actividade dos transportes foram forn
 
 Para detalhes adicionais sobre as premissas utilizadas em cada uma das estimativas, deverá ser consultado o documento original (edição revista) dos PPar, em particular o seu Anexo VII.
 
-4.2 - Hierarquização das P&M caracterizadas em detalhe. - Em termos de decisão de intervenção é importante estabelecer uma hierarquização deste conjunto alargado de P&M. Com base nas premissas utilizadas, a hierarquização de P&M propostas é apresentada nas tabelas 6, 7 e 8 para as aglomerações AML Norte, AML Sul e Setúbal, respectivamente. A análise custo-eficácia de cada uma das medidas avaliadas foi efectuada de forma simplificada, tendo em conta o potencial de redução de emissões de PM10 (visto este ser o poluente que apresenta maiores problemas nas aglomerações em estudo) e o custo por cada tonelada reduzida, sendo que para medidas ainda não aplicadas em Portugal recorreu-se a diversos estudos de 2004 e 2005 onde se publicam os custos e benefícios de medidas semelhantes aplicadas em outras cidades europeias.
+4.2 - Hierarquização das P&M caracterizadas em detalhe. - Em termos de decisão de intervenção é importante estabelecer uma hierarquização deste conjunto alargado de P&M. Com base nas premissas utilizadas, a hierarquização de P&M propostas é apresentada nas tabelas 6, 7 e 8 para as aglomerações [nome], [nome], respectivamente. A análise custo-eficácia de cada uma das medidas avaliadas foi efectuada de forma simplificada, tendo em conta o potencial de redução de emissões de PM10 (visto este ser o poluente que apresenta maiores problemas nas aglomerações em estudo) e o custo por cada tonelada reduzida, sendo que para medidas ainda não aplicadas em Portugal recorreu-se a diversos estudos de 2004 e 2005 onde se publicam os custos e benefícios de medidas semelhantes aplicadas em outras cidades europeias.
 
 Foi produzida uma ordenação, na qual os valores mais baixos identificam as medidas com maior redução de emissões estimada para o período 2005-2010 e com custo-eficácia estimado mais favorável. Relativamente ao grau de viabilidade, tal como indicado anteriormente (tabela 5), quanto maior for o seu valor mais viável será a medida. Resumidamente, para a hierarquização final uma hipotética medida ideal receberá classificação «1» para a redução de emissões estimada para o período de 2005-2010 e para o custo-eficácia, enquanto o valor numérico obtido para o grau de viabilidade será «3». No critério global (critério de decisão), o qual pondera todos estes elementos, quanto menor for o valor mais adequada é a medida. Por outro lado, quanto menor for a diferença entre o resultado global obtido entre duas medidas, mais estas se equivalem em termos das vantagens decorrentes da sua aplicação.
 
-Tabela 6 - Hierarquização de P&M propostas para a aglomeração AML Norte
+Tabela 6 - Hierarquização de P&M propostas para a aglomeração [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2008/08/151000000/3495934968.pdf)
 
-Aplicando os critérios de análise descritos, para a aglomeração AML Norte, a medida mais prioritária será a do aumento do número de corredores BUS, que se espera poder aumentar a velocidade média de circulação dos TCR, dos actuais 14,9 km/h para 25 km/h.
+Aplicando os critérios de análise descritos, para a aglomeração [nome], a medida mais prioritária será a do aumento do número de corredores BUS, que se espera poder aumentar a velocidade média de circulação dos TCR, dos actuais 14,9 km/h para 25 km/h.
 
 A segunda medida mais relevante, segundo os critérios definidos, passa pela introdução de portagens diferenciadas nos acessos à cidade de Lisboa já existentes. Esta diferenciação do pagamento dever-se-ia fazer por forma que se mantivesse a receita global do sistema de portagens, diminuindo o valor de portagem a veículos com dois ou mais ocupantes, em detrimento de um aumento da portagem para os veículos que circulassem apenas com o condutor. Esta medida aplicar-se-ia apenas em dias úteis e durante um período determinado, tal como acontece na cidade de Roma onde este tipo de medida é aplicado em dias úteis para os períodos das 9 às 12 horas e das 15 às 17 horas. O princípio da manutenção de receitas deveria orientar a adaptação do sistema, pelo menos numa base anual, já que previsivelmente as taxas de ocupação do TI iriam aumentar, obrigando à revisão do sistema de tarifas. A fiscalização, em períodos aleatórios, por agentes de autoridade teria como objectivo diminuir fraudes que se têm verificado em locais onde este tipo de medida foi aplicada.
 
 A terceira medida desta hierarquia consiste na implementação de Vias de Alta Ocupação (VAO) em rodovias estruturantes, sobretudo nos principais acessos à cidade de Lisboa.
 
-Em termos de reduções totais de emissões de PM10 a P&M com maior potencial é uma medida técnica, o plano de renovação das frotas de TCR [substituição total dos veículos EURO 0 pelas melhores tecnologias disponíveis (4) até 2010], mas o seu alto custo traduz-se num custo-eficácia bem mais modesto. Seguem-se o aumento do número de corredores BUS na AML Norte e o aumento da eficácia de fiscalização do estacionamento na cidade de Lisboa.
+Em termos de reduções totais de emissões de PM10 a P&M com maior potencial é uma medida técnica, o plano de renovação das frotas de TCR [substituição total dos veículos EURO 0 pelas melhores tecnologias disponíveis (4) até 2010], mas o seu alto custo traduz-se num custo-eficácia bem mais modesto. Seguem-se o aumento do número de corredores BUS na [nome] e o aumento da eficácia de fiscalização do estacionamento na cidade de Lisboa.
 
-Relativamente às aglomerações AML Sul e Setúbal, a hierarquia das P&M avaliadas encontra-se indicada na tabela 7 e na tabela 8, respectivamente.
+Relativamente às aglomerações [nome], a hierarquia das P&M avaliadas encontra-se indicada na tabela 7 e na tabela 8, respectivamente.
 
-Tabela 7 - Hierarquização de P&M propostas para a aglomeração AML Sul
-
-[(ver documento original)](https://files.diariodarepublica.pt/2s/2008/08/151000000/3495934968.pdf)
-
-Tabela 8 - Hierarquização de P&M propostas para a aglomeração Setúbal
+Tabela 7 - Hierarquização de P&M propostas para a aglomeração [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2008/08/151000000/3495934968.pdf)
 
-Uma vez que não foi possível estimar o efeito de medidas não técnicas, dada a inexistência de dados de tráfego para estas aglomerações (ao contrário do que aconteceu para a cidade de Lisboa), as medidas técnicas associadas às frotas cativas aparecem como as medidas com hierarquia superior. No topo desta surge o plano de retrofit das frotas de TCR, isto é a introdução de filtros de partículas (FP) e de sistemas de recirculação de gases de escape (SRGE) nos autocarros dos operadores de transportes. De referir ainda que a introdução das medidas não técnicas na cidade de Lisboa terá impacte não só ao nível da AML Norte mas também na AML Sul e Setúbal, visto que estas aglomerações também são pontos de origem importantes de deslocações de cariz pendular para Lisboa.
+Tabela 8 - Hierarquização de P&M propostas para a aglomeração [nome]
+
+[(ver documento original)](https://files.diariodarepublica.pt/2s/2008/08/151000000/3495934968.pdf)
+
+Uma vez que não foi possível estimar o efeito de medidas não técnicas, dada a inexistência de dados de tráfego para estas aglomerações (ao contrário do que aconteceu para a cidade de Lisboa), as medidas técnicas associadas às frotas cativas aparecem como as medidas com hierarquia superior. No topo desta surge o plano de retrofit das frotas de TCR, isto é a introdução de filtros de partículas (FP) e de sistemas de recirculação de gases de escape (SRGE) nos autocarros dos operadores de transportes. De referir ainda que a introdução das medidas não técnicas na cidade de Lisboa terá impacte não só ao nível da [nome] mas também na [nome], visto que estas aglomerações também são pontos de origem importantes de deslocações de cariz pendular para Lisboa.
 
 Finalmente, é de destacar que a hierarquização apresentada é o resultado das premissas e informação de base disponível aquando do desenvolvimento deste trabalho, já que outros critérios e diferente informação de entrada poderiam conduzir a distintos resultados.
 
@@ -401,17 +403,17 @@ A aplicação destes Planos e Programas para a melhoria da qualidade do ar na Re
 
 7 - Referências bibliográficas:
 
-AEAT (2003) «The London Low Emission Zone Feasibility Study - A Summary of the Phase 2 Report to the London Low Emission Zone Steering Group». July 2003.
+AEAT (2003) «The [nome] - A Summary of the Phase 2 Report to the [nome]». July 2003.
 
 AEAT (2005)"Technical and Non-technical Options to Reduce Emissions of Air Pollutants from Road Transport". AEA Technology - DEFRA.
 
 André, M., Hammarström, U., Reynaud, I. (1999) «Driving statistics for the assessment of air pollutant emissions from road transport». INRETS report. LTE9906, Bron. France, 191 p.
 
-Ferreira, F., H. Tente, P. Torres, S. Cardoso, J. Oliveira, 2000. Air Quality and Management in Lisbon; Environmental Monitoring and Assessment, vol. 65; pp 443-450.
+Ferreira, F., H. Tente, P. Torres, [nome], [nome], 2000. Air Quality and Management in Lisbon; Environmental Monitoring and Assessment, vol. 65; pp 443-450.
 
-Ferreira, F., P. Torres, J. Neto, and H. Tente, 2004. Ozone Levels in Portugal: the Lisbon Region Assessment. Em Proceedings of Air & Waste Management's 97th Annual Conference & Exhibition. June 22-25, 2004, Indianapolis, Indiana, CD-ROM, pp. 18.
+Ferreira, F., P. Torres, [nome], and H. Tente, 2004. [nome] in Portugal: the [nome]. Em Proceedings of Air & Waste Management's 97th Annual Conference & Exhibition. June 22-25, 2004, Indianapolis, Indiana, CD-ROM, pp. 18.
 
-González, S.R., 2002."Sources and processes affecting levels and composition of atmospheric particulate matter in the Western Mediterranean". Tese de Doutorado. Instituto Ciências da Terra"Jaume Almera" - Universitat Politècnica de Catalunya.
+González, S.R., 2002."Sources and processes affecting levels and composition of atmospheric particulate matter in the Western Mediterranean". Tese de Doutorado. Instituto Ciências da Terra"[nome]" - Universitat Politècnica de Catalunya.
 
 IA e DCEA - FCT/UNL (2004)."Guia para a elaboração de Planos e Programas, de acordo com a Directiva 1996/62/CE relativa à gestão da qualidade do ar ambiente". IA - MCOTA (Instituto do Ambiente - Ministério das Cidades, Ordenamento do Território e Ambiente). Julho 2004.
 
@@ -431,19 +433,19 @@ IA, 2002."Programa para os Tectos de Emissão Nacional: Estudos de Base -Cenári
 
 ICOD, http://www.icod.org.mt/aerosol/dust/med/dld/archive/.
 
-Kyriakis, N. A., Z. C. Samaras, A. E. Andrias, 1998,"Road Traffic Composition". Aristotle University of Thessaloniki. MEET Cost 319. LAT report N. 9823. Thessaloniki. Greece. 144 p.
+Kyriakis, N. A., Z. C. Samaras, A. E. Andrias, 1998,"[nome]". Aristotle University of Thessaloniki. MEET Cost 319. LAT report N. 9823. Thessaloniki. Greece. 144 p.
 
 PrevQualAr, http://www.prevqualar.org.
 
 Quérol, X., A. Alastuey, S. Rodriguez, F. Plana, C.R. Ruiz, N. Cots, G. Massagué, O. Pluig, 2001. PM10 and PM2,5 source apportionment in the Barcelona Metropolitan area, Catalonia, Spain, Atmospheric Environment, 35, pp. 6407-6419.
 
-Reis, M. A., O. R. Oliveira, L. C. Alves, E. M. C. Rita, F. Rodrigues, P. Fialho, C. A. Pio, M. C. Freitas, J.C. Soares, 2002. Comparison of continental Portugal and Azores Islands aerosol during a Sahara dust storm. Nuclear Instruments and Methods in Physics Research, 189, 272-278.
+Reis, M. A., [nome], [nome], [nome], [nome], [nome], [nome], [nome], J.[nome], 2002. Comparison of continental Portugal and Azores Islands aerosol during a Sahara dust storm. Nuclear Instruments and Methods in Physics Research, 189, 272-278.
 
 Rodriguez, S., X. Quérol, A. Alastuey, G. Kallos, O. Kakaliagou, 2000. Saharan dust contributions to PM10 and TSP levels in Southern and Eastern Spain. Atmospheric Environment, 35. 2433-2447.
 
 Tente, H., 2005. «Impacte das partículas em suspensão sobre a saúde humana: uma abordagem multidisciplinar para a cidade de Lisboa», Proposta de dissertação de Mestrado; Departamento de Ambiente e Ordenamento da Universidade de Aveiro Universidade de Aveiro, Aveiro.
 
-Tente, H., J. P. Santos, P. Oliveira, F. Ferreira e L. Nogueira, 2003."Projecto PEOPLE: uma fotografia diferente da poluição pelo benzeno em Lisboa". VII Congresso Nacional de Engenharia do Ambiente. Lisboa. 6-7 Novembro 2003.
+Tente, H., [nome], [nome], [nome], 2003."Projecto PEOPLE: uma fotografia diferente da poluição pelo benzeno em Lisboa". VII Congresso Nacional de Engenharia do Ambiente. Lisboa. 6-7 Novembro 2003.
 
 Thurston, G. D. and J. D. Spengler, 1985."A quantitative assessment of source contributions to inhalable particulate matter pollution in metropolitan Boston", Atmospheric Environment, 19, pp. 9-25.
 

@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,7 +194,7 @@ Alameda de ligação pedonal do bairro 28 de Setembro à Av. Município de Playa
 
 Compete à Entidade Gestora do Plano coordenar os trabalhos necessários para a concretização dos investimentos públicos nele previstos, nomeadamente, promovendo os respectivos projectos, as obras e o seu acompanhamento.
 
-###### Artigo 9.º — Assunção e Distribuição dos Encargos de Urbanização
+###### Artigo 9.º — [nome]
 
 1 - Os custos gerais de urbanização são integralmente imputáveis aos proprietários das parcelas abrangidas pela Unidade de Execução na medida da edificabilidade que lhes for consignada.
 

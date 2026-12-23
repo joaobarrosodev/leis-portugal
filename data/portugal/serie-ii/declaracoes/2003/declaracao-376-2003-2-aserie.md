@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ validation:
 
 Declaração n.º 376/2003 (2.ª série). - Declara-se em conformidade com o disposto no estatuto aprovado pelo [Decreto-Lei n.º 119/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-1983-311401), de 25 de Fevereiro, alterado pelo [Decreto-Lei n.º 402/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/402-1985-178476), de 11 de Outubro, e no regulamento aprovado pela [Portaria n.º 778/83](https://diariodarepublica.pt/dr/detalhe/portaria/778-1983-453834), de 23 de Julho, que se procedeu ao registo da extinção da Casa Miradouro - Promoção Social da Criança, da integração dos seus bens na associação Em Diálogo - Associação para o Desenvolvimento Social da Póvoa de Lanhoso e da nomeação da respectiva comissão liquidatária, com a seguinte composição:
 
-Dr.ª Maria Eduarda Machado da Cunha Oliveira Braga.
+Dr.ª [nome].
 
-Dr. Luís Pereira Martins.
+Dr. [nome].
 
-Dr. Luís Paulo Pereira Correia.
+Dr. [nome].
 
 A extinção, a integração dos bens e a nomeação da comissão liquidatária foram determinadas por despacho de 7 de Novembro de 2003 do Ministro da Segurança Social e do Trabalho, ao abrigo das alíneas a) e e) do n.º 2 do artigo 84.º e dos n.os 1 e 2 do artigo 85.º do estatuto aprovado pelo [Decreto-Lei n.º 119/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-1983-311401), de 25 de Fevereiro, e o respectivo registo foi lavrado em 19 de Novembro de 2003, pelo averbamento n.º 2 à inscrição n.º 18/93, a fls. 16 v.º e 17 do livro n.º 5 das fundações de solidariedade.
 

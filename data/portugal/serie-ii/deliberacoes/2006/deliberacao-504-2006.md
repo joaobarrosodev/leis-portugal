@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,22 +86,22 @@ validation:
 
 Deliberação n.º 504/2006. - Por deliberação do conselho de administração deste Instituto de 24 de Janeiro de 2006:
 
-Dulce Helena Ferreira de Carvalho, enfermeira-chefe, nível 2, do quadro deste Instituto - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 15 de Fevereiro de 2006, pelo período de um ano.
+[nome], enfermeira-chefe, nível 2, do quadro deste Instituto - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 15 de Fevereiro de 2006, pelo período de um ano.
 
-Eduarda Maria Fonseca Cavaleiro e Isabel Maria Ribeiro Morais Araújo Santos, enfermeiras especialistas, nível 2, do quadro deste Instituto - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 2 de Fevereiro de 2006, pelo período de seis meses.
+[nome], enfermeiras especialistas, nível 2, do quadro deste Instituto - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 2 de Fevereiro de 2006, pelo período de seis meses.
 
 Por deliberação do conselho de administração deste Instituto de 31 de Janeiro de 2006:
 
-Idália Maria Monteiro Silva, enfermeira graduada, nível 1, do quadro deste Instituto - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 2 de Fevereiro de 2006, pelo período de seis meses.
+[nome], enfermeira graduada, nível 1, do quadro deste Instituto - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 2 de Fevereiro de 2006, pelo período de seis meses.
 
 Por deliberação do conselho de administração deste Instituto de 14 de Março de 2006:
 
-Clementina Maria Atanásio Varelas, assessora do quadro deste Instituto - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 21 de Março de 2006, pelo período de três meses.
+[nome], assessora do quadro deste Instituto - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 21 de Março de 2006, pelo período de três meses.
 
-César Luís Silva Castanheira, técnico principal de radioterapia do quadro deste Instituto - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 21 de Março de 2006, pelo período de três meses.
+[nome], técnico principal de radioterapia do quadro deste Instituto - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 21 de Março de 2006, pelo período de três meses.
 
 Por deliberação do conselho de administração deste Instituto de 15 de Dezembro de 2005:
 
-José Alberto Fonseca Moutinho, assistente graduado de ginecologia do quadro deste Instituto na situação de licença sem vencimento por um ano - exonerado a seu pedido a partir de 1 de Janeiro de 2006.
+[nome], assistente graduado de ginecologia do quadro deste Instituto na situação de licença sem vencimento por um ano - exonerado a seu pedido a partir de 1 de Janeiro de 2006.
 
 20 de Março de 2006. - O Administrador Hospitalar, Carlos Gante.

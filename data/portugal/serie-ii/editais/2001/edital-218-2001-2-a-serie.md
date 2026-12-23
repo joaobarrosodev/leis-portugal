@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Edital n.º 218/2001 (2.ª série). - 1 - Faz-se público que, por despacho de 1
 
 7.2 - Instruções para o preenchimento do requerimento - deve escrever sempre no início de cada uma das linhas as palavras que antecedem as diversas situações. Exemplo:
 
-Nome: Maria A. ...
+Nome: [nome] ...
 
 Nacionalidade: portuguesa.
 
@@ -194,19 +196,19 @@ Cursos de formação na área de enfermagem (CFAE).
 
 12 - O júri do concurso terá a seguinte composição (todos os elementos do júri são professores da Escola):
 
-Presidente - Isabel Maria Pinheiro Borges Moreira, professora-adjunta.
+Presidente - [nome], professora-adjunta.
 
 Vogais efectivos:
 
-Maria Luísa de Lemos Pinto Coelho, professora-adjunta, que substituirá o presidente nas suas faltas e impedimentos.
+[nome], professora-adjunta, que substituirá o presidente nas suas faltas e impedimentos.
 
-Luís Leitão Sarnadas, professor-adjunto.
+[nome], professor-adjunto.
 
 Vogais suplentes:
 
-Maria do Carmo Martins Fernandes, professora-adjunta.
+[nome], professora-adjunta.
 
-Maria Isabel Domingues Fernandes, professora-adjunta.
+[nome], professora-adjunta.
 
 13 - Ao júri reserva-se a possibilidade de solicitar informações complementares, se tal se considerar necessário.
 

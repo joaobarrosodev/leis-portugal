@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Regulamento Municipal de Utilização
 
 "Casa das Coletividades de Arganil"
 
-O Município de Arganil é dono e legítimo possuidor do prédio urbano destinado à instalação da Casa das coletividades sito em Paço Grande, nesta vila, freguesia e concelho de Arganil, inscrito na matriz sob o artigo 1799.º da freguesia dita.
+O Município de Arganil é dono e legítimo possuidor do prédio urbano destinado à instalação da Casa das coletividades sito em [nome], nesta vila, freguesia e concelho de Arganil, inscrito na matriz sob o artigo [número].º da freguesia dita.
 
 Atendendo à configuração das suas instalações, este espaço mostra-se adequado à sua utilização pelas forças vivas deste Concelho, designadamente por associações de cariz social, recreativo, cultural e desportivo.
 
@@ -112,7 +114,7 @@ Em conformidade com o uso da competência prevista pelo artigo 241.º da Constit
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento define as regras de cedência e utilização das instalações do prédio urbano destinado à instalação da Casa das coletividades, sito no Paço Grande, nesta vila, freguesia e concelho de Arganil, inscrito na matriz sob o artigo 1799.º, da freguesia dita, que passará a ser designado por "Casa das Coletividades de Arganil".
+O presente Regulamento define as regras de cedência e utilização das instalações do prédio urbano destinado à instalação da Casa das coletividades, sito no [nome], nesta vila, freguesia e concelho de Arganil, inscrito na matriz sob o artigo [número].º, da freguesia dita, que passará a ser designado por "Casa das Coletividades de Arganil".
 
 ###### Artigo 2.º — Âmbito
 

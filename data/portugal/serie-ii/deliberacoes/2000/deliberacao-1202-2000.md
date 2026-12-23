@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ validation:
 
 # Deliberação n.º 1202/2000
 
-Deliberação n.º 1202/2000. - Nos termos das disposições conjugadas do artigo 5.º, n.º 2, do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, com os artigos 35.º e seguintes do Código do Procedimento Administrativo, e ainda no uso da faculdade concedida pela Ministra da Saúde no seu despacho n.º 5562/2000, publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000, o conselho de administração do Hospital da Senhora da Oliveira - Guimarães, por deliberação de 11 de Setembro de 2000, delega e subdelega no administrador-delegado deste Hospital, Dr. Luís Gonzaga Machado Ferreira, competência para a prática dos seguintes actos:
+Deliberação n.º 1202/2000. - Nos termos das disposições conjugadas do artigo 5.º, n.º 2, do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, com os artigos 35.º e seguintes do Código do Procedimento Administrativo, e ainda no uso da faculdade concedida pela Ministra da Saúde no seu despacho n.º 5562/2000, publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000, o conselho de administração do Hospital da Senhora da Oliveira - Guimarães, por deliberação de 11 de Setembro de 2000, delega e subdelega no administrador-delegado deste Hospital, Dr. [nome], competência para a prática dos seguintes actos:
 
 1 - Delegação de competências:
 

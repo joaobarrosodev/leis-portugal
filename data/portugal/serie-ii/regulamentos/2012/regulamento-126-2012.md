@@ -4,8 +4,7 @@ id: pt:dre:3563031:por
 title: Regulamento n.º 126/2012
 short_title: null
 summary: Regulamento das provas especialmente adequadas destinadas a avaliar a capacidade para a frequência do curso licenciatura
-  em Enfermagem (CLE), da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado de Chaves (ESEDJTMM), para maiores
-  de 23 anos
+  em Enfermagem (CLE), da Escola Superior de Enfermagem Dr. [nome] (ESEDJTMM), para maiores de 23 anos
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -37,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,15 +107,15 @@ validation:
 
 # Regulamento n.º 126/2012
 
-Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado de Chaves
+Escola Superior de Enfermagem Dr. [nome]
 
-Regulamento das provas especialmente adequadas destinadas a avaliar a capacidade para a frequência do Curso Licenciatura em Enfermagem (CLE), da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado de Chaves, (ESEDJTMM), para maiores de 23 Anos.
+Regulamento das provas especialmente adequadas destinadas a avaliar a capacidade para a frequência do Curso Licenciatura em Enfermagem (CLE), da Escola Superior de Enfermagem Dr. [nome], (ESEDJTMM), para maiores de 23 Anos.
 
 Nos termos do artigo 14.º do Decreto Lei n.º 64/2006, de 21 de março, a Presidente do Conselho de Direção da ESEDJTMM, aprova com parecer favorável do Conselho Técnico - Científico o regulamento das provas destinadas a avaliar capacidade para a frequência do Curso de Licenciatura em Enfermagem (CLE), dos maiores de 23 anos, previstas no n.º 5 do artigo 12.º do Decreto [Lei n.º 46/86](https://diariodarepublica.pt/dr/detalhe/lei/46-1986-222418), de 14 de Outubro, alterado pela [Lei n.º 115/97](https://diariodarepublica.pt/dr/detalhe/lei/115-1997-653145), de 19 de Setembro e pela [Lei n.º 49/2005](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336) de 30 de Agosto.
 
 ###### Artigo 1.º — Objeto e âmbito
 
-1 - O presente regulamento aplica-se ao Curso de Licenciatura em Enfermagem ministrado na Escola Superior De Enfermagem Dr. José Timóteo Montalvão Machado de Chaves para a realização das provas especialmente adequadas destinadas a avaliar a capacidade para a frequência do ensino superior dos candidatos maiores de 23 anos.
+1 - O presente regulamento aplica-se ao Curso de Licenciatura em Enfermagem ministrado na Escola Superior De Enfermagem Dr. [nome] para a realização das provas especialmente adequadas destinadas a avaliar a capacidade para a frequência do ensino superior dos candidatos maiores de 23 anos.
 
 2 - Estabelece o regime geral de acesso ao referido curso para os candidatos maiores de 23 anos, define os procedimentos administrativos, prazos, regras de inscrição, realização de provas, componentes de avaliação, critérios de classificação final e nomeação/constituição do júri.
 
@@ -124,7 +125,7 @@ Nos termos do artigo 14.º do Decreto Lei n.º 64/2006, de 21 de março, a Presi
 
 ###### Artigo 3.º — Inscrição
 
-1 - A inscrição para a realização das provas é apresentada junto dos Serviços Académicos da Escola Superior de Enfermagem D. José Timóteo Montalvão Machado.
+1 - A inscrição para a realização das provas é apresentada junto dos Serviços Académicos da Escola Superior de Enfermagem [nome].
 
 2 - A inscrição será efetuada mediante entrega de requerimento, em modelo próprio dirigido à Presidente do Conselho de Direção da Escola, acompanhado dos seguintes documentos:
 

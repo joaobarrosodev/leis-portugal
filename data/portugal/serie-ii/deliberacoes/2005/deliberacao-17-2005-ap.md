@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,47 +96,47 @@ Deliberação n.º 17/2005 - AP. - Por deliberação de sessão de 14 de Janeiro
 
 Auxiliar de acção médica:
 
-Ana Sara Amoroso de Almeida e Silva Lopes - de 1 de Janeiro de 2004.
+[nome] - de 1 de Janeiro de 2004.
 
-Anabela de Jesus Manique Marcelino - de 2 de Março de 2004.
+[nome] - de 2 de Março de 2004.
 
-António Sérgio Santos Carvalho - de 19 de Fevereiro de 2004.
+[nome] - de 19 de Fevereiro de 2004.
 
-Cláudia Isabel de Oliveira Pereira Guedes - de 2 de Março de 2004.
+[nome] - de 2 de Março de 2004.
 
-Cristina Maria Rebelo Monteiro de Brito - de 10 de Fevereiro de 2004.
+[nome] - de 10 de Fevereiro de 2004.
 
-Diogo Nunes Mano da Silva Rodrigues - de 10 de Fevereiro de 2004.
+[nome] - de 10 de Fevereiro de 2004.
 
-Elsa Maria Marcelino Curva - de 24 de Fevereiro de 2004.
+[nome] - de 24 de Fevereiro de 2004.
 
-Ester Duarte Teixeira Santos - de 1 de Março de 2004.
+[nome] - de 1 de Março de 2004.
 
-João Manuel Salgado Marques - de 16 de Fevereiro de 2004.
+[nome] - de 16 de Fevereiro de 2004.
 
-José António Barreto Gonçalves Pinto - de 1 de Janeiro de 2004.
+[nome] - de 1 de Janeiro de 2004.
 
-José António - de 2 de Março de 2004.
+[nome] - de 2 de Março de 2004.
 
-Maria de Fátima Barreira - de 10 de Fevereiro de 2004.
+[nome] - de 10 de Fevereiro de 2004.
 
-Maria de Nazaré Lopes Ribeiro - de 1 de Janeiro de 2004.
+[nome] - de 1 de Janeiro de 2004.
 
-Maria do Céu Borges Camilo Pinto - de 3 de Fevereiro de 2004.
+[nome] - de 3 de Fevereiro de 2004.
 
-Maria Georgina Berta Martins - de 1 de Março de 2004.
+[nome] - de 1 de Março de 2004.
 
-Maria Helena dos Santos de Campos - de 20 de Fevereiro de 2004.
+[nome] - de 20 de Fevereiro de 2004.
 
-Paula Maria Miguèns Belo - de 10 de Fevereiro de 2004.
+[nome] - de 10 de Fevereiro de 2004.
 
-Sandra Maria Amélia Moreno - de 12 de Fevereiro de 2004.
+[nome] - de 12 de Fevereiro de 2004.
 
-Sofia Alexandra Barbosa de Almeida - de 1 de Março de 2004.
+[nome] - de 1 de Março de 2004.
 
-Tânia Filipa da Graça Correia - de 2 de Março de 2004.
+[nome] - de 2 de Março de 2004.
 
-Vitor Manuel Alves Morgado da Silva - de 19 de Fevereiro de 2004.
+[nome] - de 19 de Fevereiro de 2004.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

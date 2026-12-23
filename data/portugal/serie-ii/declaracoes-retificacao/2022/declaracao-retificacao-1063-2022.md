@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ Por ter sido publicado com inexatidão o [Aviso n.º 23116/2022](https://diariod
 
 Vogais suplentes:
 
-1.ª vogal: Dr.ª Isabel Castro Ribeiro Guimarães [...]
+1.ª vogal: Dr.ª [nome] [...]
 
-2.ª vogal: Teresa Margarida Oliveira Maia [...]»
+2.ª vogal: [nome] [...]»
 
 deve ler-se:
 
@@ -106,9 +108,9 @@ deve ler-se:
 
 Vogais suplentes:
 
-1.ª vogal suplente: Prof.ª Doutora Isabel Maria Pereira Monteiro Castro Ribeiro [...]
+1.ª vogal suplente: Prof.ª [nome] [...]
 
-2.ª vogal suplente: Dr.ª Teresa Margarida de Oliveira Maia [...]»
+2.ª vogal suplente: Dr.ª [nome] [...]»
 
 O prazo de candidatura inicia-se após a publicação desta declaração de retificação. As candidaturas efetuadas dentro do prazo anterior são válidas.
 

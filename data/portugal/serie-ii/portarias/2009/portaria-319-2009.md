@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,15 +91,15 @@ validation:
 
 Por portaria de 30 de Setembro de 2008 de S.Exa. o general Chefe do Estado-Maior do Exército, ingressaram no Quadro Permanente do Serviço de técnicos de pessoal e secretariado e foram promovidos ao posto de alferes, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Aspirante aluno 08348095, Jorge Manuel Coito Nunes - 16,07
+Aspirante aluno [número], [nome] - 16,07
 
-Aspirante aluno 05531692, José António Baleizão Torrão - 15,51
+Aspirante aluno [número], [nome] - 15,51
 
-Aspirante aluno 04480692, Pedro Nuno Pereira Morais - 14,97
+Aspirante aluno [número], [nome] - 14,97
 
-Aspirante aluno 09259492, Alexandre de Jesus Fernandes Carvalho - 14,74
+Aspirante aluno [número], [nome] - 14,74
 
-Aspirante aluno 02862794, João Pedro Garcia da Silva - 14,03
+Aspirante aluno [número], [nome] - 14,03
 
 Estes oficiais contam a antiguidade no novo posto desde 01 de Outubro de 2008, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

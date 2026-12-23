@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ D) Encontra-se vago o cargo de Director do Departamento de Administração Geral
 
 E) A nomeação de cargos de direcção intermédia, em concreto, o de direcção do Departamento de Administração Geral, revela-se fundamental ao normal funcionamento da AMA, tendo em conta que dela depende, entre outros, o exercício das competências previstas no artigo 8.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, com as alterações introduzidas pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro;
 
-Ao abrigo do disposto nos artigos 21.º, n.º 1 alínea g) da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, com as alterações introduzidas pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e 6.º do Decreto-Lei n.º 116/07, de 27 de Abril, o Conselho Directivo delibera nomear, em regime de substituição, o Dr. José Jorge Figueiredo Martins, como Director do Departamento de Administração Geral, com a qualificação de dirigente intermédio de 1.º grau, sem prejuízo do procedimento concursal a desencadear no prazo e termos previstos na lei.
+Ao abrigo do disposto nos artigos 21.º, n.º 1 alínea g) da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, com as alterações introduzidas pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e 6.º do Decreto-Lei n.º 116/07, de 27 de Abril, o Conselho Directivo delibera nomear, em regime de substituição, o Dr. [nome], como Director do Departamento de Administração Geral, com a qualificação de dirigente intermédio de 1.º grau, sem prejuízo do procedimento concursal a desencadear no prazo e termos previstos na lei.
 
 A presente deliberação produz efeitos no 1 de Abril de 2010.
 
@@ -122,22 +124,6 @@ Lisboa, 15 de Março de 2010. - O Conselho Directivo da AMA, I. P.: Elísio Borg
 
 Nota curricular
 
-Nome - José Jorge Figueiredo Martins.
-
-1 - Habilitações académicas:
-
-Pós-graduação em Tecnologias da Informação Aplicadas à Empresa pela Universidade Politécnica de Madrid;
-
-Licenciado em Gestão e Administração Pública com especialização em Planeamento e Controlo de Gestão, pelo Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
-
-2 - Experiência profissional:
-
-Coordenador do Gabinete dos Planos de Investimento, do Instituto de Gestão Financeira e de Infra-estruturas da Justiça do Ministério da Justiça (2007-2010);
-
-Chefe da Divisão de Planeamento e Programação do Investimento, da Secretaria-Geral do Ministério da Justiça (2005-2007);
-
-Técnico superior na Divisão de Planeamento e Programação de Investimento, da Secretaria-Geral do Ministério da Justiça (2001-2005);
-
-Técnico na Divisão Comercial dos SMAS de Almada (1980-2000).
+[…]
 
 203751607

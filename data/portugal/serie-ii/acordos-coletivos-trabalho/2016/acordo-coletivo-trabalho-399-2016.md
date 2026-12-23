@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -456,7 +458,7 @@ Pela Associação Sindical:
 
 Pelo Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Frederico Nuno Silva Vilas Santos Simões e João Carlos Quintino Samina Coelho, Dirigentes Nacionais.
+[nome], Dirigentes Nacionais.
 
 Depositado em 5 de setembro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 257/2016, a fls. 39 do Livro n.º 2, em execução da sentença proferida no processo n.º 1599/14.0BELSB que correu termos na 4.ª Unidade Orgânica do Tribunal Administrativo de Círculo de Lisboa.
 

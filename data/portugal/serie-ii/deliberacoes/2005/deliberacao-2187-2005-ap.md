@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,29 +88,29 @@ Deliberação n.º 2187/2005 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Alfândega da Fé:
 
-Liliana Isabel Ramalho Amado, enfermagem - início a 3 de Fevereiro de 2005.
+[nome], enfermagem - início a 3 de Fevereiro de 2005.
 
 Centro de Saúde de Carrazeda de Ansiães:
 
-Sandrina Jesus Santiago Silva, enfermagem - início a 16 de Fevereiro de 2005.
+[nome], enfermagem - início a 16 de Fevereiro de 2005.
 
-Sandra Marisa dos Reis, enfermagem - início a 23 de Fevereiro de 2005.
+[nome], enfermagem - início a 23 de Fevereiro de 2005.
 
 Centro de Saúde de Macedo de Cavaleiros:
 
-Patrícia Alves Guimarães, enfermagem - início a 9 de Fevereiro de 2005.
+[nome], enfermagem - início a 9 de Fevereiro de 2005.
 
-Ana Sofia Coelho de Carvalho, enfermagem - início a 26 de Janeiro de 2005.
+[nome], enfermagem - início a 26 de Janeiro de 2005.
 
 Centro de Saúde de Mirandela:
 
-Sandra Isabel Braz, enfermagem - início a 23 de Fevereiro de 2005.
+[nome], enfermagem - início a 23 de Fevereiro de 2005.
 
-Hugo dos Santos Alves, enfermagem - início a 16 de Fevereiro de 2005.
+[nome], enfermagem - início a 16 de Fevereiro de 2005.
 
 Centro de Saúde de Vila Flor:
 
-Ricardo Jorge Ventura Ribeiro, enfermagem - início a 1 de Fevereiro de 2005.
+[nome], enfermagem - início a 1 de Fevereiro de 2005.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

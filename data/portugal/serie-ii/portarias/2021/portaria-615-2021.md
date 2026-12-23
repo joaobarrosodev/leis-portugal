@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:174476388:por
 title: Portaria n.º 615/2021
 short_title: null
-summary: Autoriza o Instituto de Oftalmologia Dr. Gama Pinto a assumir um encargo plurianual referente à aquisição de packs
-  de cirurgia para vitrectomia com colocação de equipamentos
+summary: Autoriza o Instituto de Oftalmologia Dr. [nome] a assumir um encargo plurianual referente à aquisição de packs de
+  cirurgia para vitrectomia com colocação de equipamentos
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,13 +97,13 @@ validation:
 
 # Portaria n.º 615/2021
 
-Tendo em vista a aquisição de packs de cirurgia para vitrectomia com colocação de equipamentos pelo Instituto de Oftalmologia Dr. Gama Pinto, que celebrará para o efeito o respetivo contrato pelo período de 29 meses, procede-se à correspondente autorização para assunção do compromisso plurianual.
+Tendo em vista a aquisição de packs de cirurgia para vitrectomia com colocação de equipamentos pelo Instituto de Oftalmologia Dr. [nome], que celebrará para o efeito o respetivo contrato pelo período de 29 meses, procede-se à correspondente autorização para assunção do compromisso plurianual.
 
 Assim:
 
 Manda o Governo, pela Secretária de Estado do Orçamento e pelo Secretário de Estado da Saúde, ao abrigo do disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, nas suas redações atuais, o seguinte:
 
-1 - Fica o Instituto de Oftalmologia Dr. Gama Pinto autorizado a assumir um encargo plurianual referente à aquisição de packs de cirurgia para vitrectomia com colocação de equipamentos, até ao montante de 359 090 EUR, a que acresce IVA à taxa legal em vigor.
+1 - Fica o Instituto de Oftalmologia Dr. [nome] autorizado a assumir um encargo plurianual referente à aquisição de packs de cirurgia para vitrectomia com colocação de equipamentos, até ao montante de 359 090 EUR, a que acresce IVA à taxa legal em vigor.
 
 2 - Os encargos resultantes do contrato referido no número anterior não podem exceder, em cada ano económico, as seguintes importâncias, às quais acresce IVA à taxa legal em vigor:
 
@@ -113,7 +115,7 @@ Manda o Governo, pela Secretária de Estado do Orçamento e pelo Secretário de 
 
 3 - A importância fixada para cada ano económico pode ser acrescida do saldo apurado no ano anterior.
 
-4 - Os encargos objeto da presente portaria são satisfeitos por verbas adequadas inscritas e a inscrever no orçamento do Instituto de Oftalmologia Dr. Gama Pinto.
+4 - Os encargos objeto da presente portaria são satisfeitos por verbas adequadas inscritas e a inscrever no orçamento do Instituto de Oftalmologia Dr. [nome].
 
 5 - A presente portaria entra em vigor no dia seguinte ao da sua publicação.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ f) Praticar os actos necessários à arrecadação de receitas;
 
 g) Autorizar a realização de outras despesas não enquadráveis no regime legal do Código dos Contratos Públicos, mas incluídas no âmbito das atribuições do Instituto, desde que devidamente orçamentadas, nomeadamente no que se refere ao apoio às actividades desenvolvidas por estudantes e suas organizações e docentes, nos domínios da formação, da investigação, do desporto, da cultura e da inserção profissional de diplomados;
 
-h) Autorizar o pagamento de despesas em conjunto com o Vice-Presidente José Carlos Barros Oliveira, observadas as formalidades legais, nomeadamente no que se refere à prévia autorização da respectiva despesa;
+h) Autorizar o pagamento de despesas em conjunto com o Vice-Presidente [nome], observadas as formalidades legais, nomeadamente no que se refere à prévia autorização da respectiva despesa;
 
 i) Superintender na organização das contas anuais, a submeter a julgamento do Tribunal de Contas no prazo legalmente estabelecido;
 
@@ -128,13 +130,13 @@ b) Requisitar as verbas inscritas no Orçamento Geral de Estado a favor do Insti
 
 c) Pronunciar-se sobre qualquer assunto, no âmbito da sua competência, que lhe seja apresentado pelo presidente;
 
-4 - O Conselho deliberou ainda, relativamente à emissão de meios de pagamento, abertura e movimentação de contas bancárias, nomeadamente quanto à emissão de cheques, que não existindo disposição legal ou estatutária que estabeleça a forma de vinculação externa, que aqueles procedimentos exigem sempre duas assinaturas, sendo uma obrigatoriamente do Presidente João Manuel Simões da Rocha ou dos Vice - Presidentes, José Carlos Barros Oliveira e Maria Joana Sampaio.
+4 - O Conselho deliberou ainda, relativamente à emissão de meios de pagamento, abertura e movimentação de contas bancárias, nomeadamente quanto à emissão de cheques, que não existindo disposição legal ou estatutária que estabeleça a forma de vinculação externa, que aqueles procedimentos exigem sempre duas assinaturas, sendo uma obrigatoriamente do Presidente [nome] ou dos Vice - Presidentes, [nome].
 
 5 - Os pagamentos por transferência bancária no sistema homebanking e banking, são efectuados, após autorização da respectiva ordem de pagamento:
 
 a) Pela Tesouraria, no que se refere ao carregamento de dados no sistema;
 
-b) Pela técnica superior Paula Cristina Silva, responsável pela Divisão Económica e Financeira, ou, na sua ausência, pelo Presidente do Conselho, no que se refere à validação dos pagamentos previamente inseridos no sistema pela Tesouraria.
+b) Pela técnica superior [nome], responsável pela Divisão Económica e Financeira, ou, na sua ausência, pelo Presidente do Conselho, no que se refere à validação dos pagamentos previamente inseridos no sistema pela Tesouraria.
 
 6 - No mesmo contexto, ratificar os actos praticados pelos membros do Conselho Administrativo, desde a data de entrada em vigor do Código dos Contratos Públicos, no âmbito das competências agora delegadas.
 

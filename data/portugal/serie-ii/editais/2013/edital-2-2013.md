@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,17 +160,17 @@ O Júri notificará os candidatos da admissão ou exclusão das candidaturas apr
 
 VI - Composição do Júri:
 
-Presidente: Doutor Mário Carlos Fernandes Avelar, Professor Catedrático da Universidade Aberta, por delegação de competências;
+Presidente: Doutor [nome], Professor Catedrático da Universidade Aberta, por delegação de competências;
 
-Doutor Ivo José de Castro, Professor Catedrático da Faculdade de Letras da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático da Faculdade de Letras da Universidade de Lisboa;
 
-Doutora Maria da Graça Lisboa Castro Pinto, Professora Catedrática da Faculdade de Letras da Universidade do Porto;
+Doutora [nome], Professora Catedrática da Faculdade de Letras da Universidade do Porto;
 
-Doutora Ana Maria Barros de Brito, Professora Catedrática da Faculdade de Letras da Universidade do Porto;
+Doutora [nome], Professora Catedrática da Faculdade de Letras da Universidade do Porto;
 
-Doutora Maria Teresa Rijo da Fonseca Lino, Professora Catedrática da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
+Doutora [nome], Professora Catedrática da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
 
-Doutor Augusto Soares da Silva, Professor Catedrático da Faculdade de Filosofia da Universidade Católica - Centro Regional de Braga
+Doutor [nome], Professor Catedrático da Faculdade de Filosofia da Universidade Católica - Centro Regional de Braga
 
 VII - Critérios de avaliação em mérito absoluto:
 

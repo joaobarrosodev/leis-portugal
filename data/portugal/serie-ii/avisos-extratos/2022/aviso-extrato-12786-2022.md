@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,15 +97,15 @@ validation:
 
 # Aviso (extrato) n.º 12786/2022
 
-Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, na sequência do procedimento concursal comum para ocupação de 8 postos de trabalho para a carreira e categoria de assistente operacional na Escola Secundária Dr. José Afonso, com a Ref.ª BEP: OE202201/0345, foram celebrados Contratos de Trabalho em Funções Públicas por Tempo Indeterminado com os seguintes trabalhadores:
+Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, na sequência do procedimento concursal comum para ocupação de 8 postos de trabalho para a carreira e categoria de assistente operacional na Escola Secundária Dr. José [nome], com a Ref.ª BEP: OE202201/0345, foram celebrados Contratos de Trabalho em Funções Públicas por Tempo Indeterminado com os seguintes trabalhadores:
 
 Com efeitos a 30 de maio de 2022:
 
-Pedro Miguel Alves da Silva; Idalina Paula dos Santos Ferreira Soares; Vítor Manuel Ribeiro Jesus; Celine da Silva Conceição dos Anjos; Tânia Dias Martins; Inês de Vasconcelos Mendes e Ana Paula Afonso Correia de Carvalho, para o valor base da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro e atualizada nos termos do [Decreto-Lei n.º 109-A/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-a-2021-175595603), de 7 de dezembro, no valor de (euro) 705,00 (setecentos e cinco euros).
+[nome]; [nome]; [nome]; [nome]; [nome]; [nome], para o valor base da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro e atualizada nos termos do [Decreto-Lei n.º 109-A/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-a-2021-175595603), de 7 de dezembro, no valor de (euro) 705,00 (setecentos e cinco euros).
 
 Com efeitos a 6 de junho de 2022:
 
-Jurydisse Ferreira Soares, para o valor base da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro e atualizada nos termos do [Decreto-Lei n.º 109-A/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-a-2021-175595603), de 7 de dezembro, no valor de (euro) 705,00 (setecentos e cinco euros).
+[nome], para o valor base da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro e atualizada nos termos do [Decreto-Lei n.º 109-A/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-a-2021-175595603), de 7 de dezembro, no valor de (euro) 705,00 (setecentos e cinco euros).
 
 7 de junho de 2022. - A Vereadora do Pelouro da Educação, Mobilidade, Urbanismo e Recursos Humanos, Maria João Varela Macau.
 

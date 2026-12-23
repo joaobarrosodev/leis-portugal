@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:105800718:por
 title: Regulamento n.º 63/2017
 short_title: null
-summary: Alteração ao Regulamento «Constância Maior Valor - Ação 4 - Bolsas de Estudo ao Ensino Superior»
+summary: Alteração ao Regulamento «[nome] - Ação 4 - Bolsas de Estudo ao Ensino Superior»
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ validation:
 
 # Regulamento n.º 63/2017
 
-Alteração ao Regulamento "Constância Maior Valor
+Alteração ao Regulamento "[nome]
 
 Ação 4 - Bolsas de Estudo ao Ensino Superior"
 
-Júlia Maria Gonçalves Lopes de Amorim, Presidente da Câmara Municipal de Constância, torna Público que, nos termos e para os efeitos do artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e pela alínea c) e t) do n.º 1 do artigo 35.º do Anexo à Lei 75/2013, de 12 de setembro, a Assembleia Municipal, na sessão ordinária realizada em 19 de dezembro de 2016, sob proposta da Câmara Municipal na sua reunião ordinária realizada em 08 de setembro de 2016, aprovou, nos termos do disposto no artigo 140.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, a alteração ao Regulamento "Constância Maior Valor" - Ação 4 - Bolsas de Estudo ao Ensino Superior, para entrar em vigor no dia seguinte à sua publicação na 2.ª série do Diário da República, nos termos seguintes:
+Júlia Maria Gonçalves Lopes de Amorim, Presidente da Câmara Municipal de Constância, torna Público que, nos termos e para os efeitos do artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e pela alínea c) e t) do n.º 1 do artigo 35.º do Anexo à Lei 75/2013, de 12 de setembro, a Assembleia Municipal, na sessão ordinária realizada em 19 de dezembro de 2016, sob proposta da Câmara Municipal na sua reunião ordinária realizada em 08 de setembro de 2016, aprovou, nos termos do disposto no artigo 140.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, a alteração ao Regulamento "[nome]" - Ação 4 - Bolsas de Estudo ao Ensino Superior, para entrar em vigor no dia seguinte à sua publicação na 2.ª série do Diário da República, nos termos seguintes:
 
 1 - Objeto
 
@@ -336,7 +338,7 @@ O presente Regulamento entra em vigor no dia seguinte ao da sua publicação nos
 
 21 - Revogação
 
-É revogada a versão da Ação 4. "Valoriza-te, Valoriza-nos" do Regulamento Constância Maior Valor, aprovada pela Assembleia Municipal na sua sessão de 25.09.2016.
+É revogada a versão da Ação 4. "Valoriza-te, Valoriza-nos" do Regulamento [nome], aprovada pela Assembleia Municipal na sua sessão de 25.09.2016.
 
 19 de dezembro de 2016. - A Presidente da Câmara, Júlia Maria Gonçalves Lopes de Amorim.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 41/2004
 
-Deliberação n.º 41/2004. - Por deliberação de 2 de Dezembro de 2003 do conselho de administração do Hospital Garcia de Orta, S. A., foi autorizada a equiparação a bolseiro em regime de tempo parcial de 30%, por um período de três anos, ao assistente hospitalar graduado Jorge Celso Dias Correia da Fonseca.
+Deliberação n.º 41/2004. - Por deliberação de 2 de Dezembro de 2003 do conselho de administração do Hospital Garcia de Orta, S. A., foi autorizada a equiparação a bolseiro em regime de tempo parcial de 30%, por um período de três anos, ao assistente hospitalar graduado [nome].
 
 3 de Dezembro de 2003. - Pelo Conselho de Administração, Paulo Martins.

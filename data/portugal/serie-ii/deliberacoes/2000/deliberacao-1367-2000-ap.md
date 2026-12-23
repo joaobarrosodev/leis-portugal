@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,14 +86,14 @@ validation:
 
 Deliberação n.º 1367/2000 - AP. - Por deliberação do conselho de administração de 17 de Julho de 2000:
 
-Ana Maria Gil Santos Silva Figueiredo, Liliana Fátima Machado Quintas, Lina Maria Azevedo Moreira Dinis e Paula Conceição Pereira Alves - nomeadas, precedendo concurso, para o quadro deste Hospital, para o lugar de enfermeiro especialista em enfermagem de saúde materna e obstétrica, sendo exoneradas do lugar que ocupavam a partir da aceitação.
+[nome], [nome], [nome] - nomeadas, precedendo concurso, para o quadro deste Hospital, para o lugar de enfermeiro especialista em enfermagem de saúde materna e obstétrica, sendo exoneradas do lugar que ocupavam a partir da aceitação.
 
-Susete Morais Pires - nomeada para o quadro deste Hospital, precedendo concurso externo, para o lugar de técnico profissional de 2.ª classe, área de biblioteca e documentação.
+[nome] - nomeada para o quadro deste Hospital, precedendo concurso externo, para o lugar de técnico profissional de 2.ª classe, área de biblioteca e documentação.
 
-Maria Helena Coelho Carreira Gomes Boneco - nomeada, precedendo concurso, para o lugar de chefe de serviço de obstetrícia/ginecologia, não dedicação exclusiva, sendo exonerada do lugar que ocupava a partir da aceitação.
+[nome] - nomeada, precedendo concurso, para o lugar de chefe de serviço de obstetrícia/ginecologia, não dedicação exclusiva, sendo exonerada do lugar que ocupava a partir da aceitação.
 
 Por deliberação do conselho de administração de 8 de Maio de 2000:
 
-Ana Celeste Costa Strecht Monteiro - celebrado contrato administrativo de provimento, como estagiária, para ingresso na carreira técnica, área de contabilidade e administração.
+[nome] - celebrado contrato administrativo de provimento, como estagiária, para ingresso na carreira técnica, área de contabilidade e administração.
 
 21 de Julho de 2000. - O Administrador-Delegado, Carlos Alberto.

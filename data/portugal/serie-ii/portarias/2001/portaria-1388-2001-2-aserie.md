@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -181,7 +183,7 @@ Número do contrato ... Empresa
 
 111152 ... Turismo Cruzeiro, Lda.
 
-111153 ... Viagens Abreu, S. A.
+[número] ... [nome], S. A.
 
 GRUPO N.º 2
 
@@ -209,7 +211,7 @@ Número do contrato ... Empresa
 
 111163 ... Turivisa - Agência de Viagens, Lda.
 
-111164 ... Viagens Abreu, S. A.
+[número] ... [nome], S. A.
 
 GRUPO N.º 3
 
@@ -237,7 +239,7 @@ Número do contrato ... Empresa
 
 111174 ... Turivisa - Agência de Viagens, Lda.
 
-111175 ... Viagens Abreu, S. A.
+[número] ... [nome], S. A.
 
 GRUPO N.º 4
 
@@ -265,4 +267,4 @@ Número do contrato ... Empresa
 
 111185 ... Turivisa - Agência de Viagens, Lda.
 
-111186 ... Viagens Abreu, S. A.
+[número] ... [nome], S. A.

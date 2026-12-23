@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 809/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 5 de Janeiro de 2005:
 
-Nuno Márcio de Campos Pires - ratificado o contrato de trabalho a termo certo, celebrado por três meses, eventualmente renovável por idêntico período, ao abrigo do n.º 4 do artigo 18.º do Estatuto do Serviço Nacional de Saúde, na categoria de técnico superior de 2.ª classe, psicólogo, com efeitos a 1 de Setembro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - ratificado o contrato de trabalho a termo certo, celebrado por três meses, eventualmente renovável por idêntico período, ao abrigo do n.º 4 do artigo 18.º do Estatuto do Serviço Nacional de Saúde, na categoria de técnico superior de 2.ª classe, psicólogo, com efeitos a 1 de Setembro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 18 de Fevereiro de 2005. - Pelo Conselho de Administração, o Vogal Executivo, Luís Matias.

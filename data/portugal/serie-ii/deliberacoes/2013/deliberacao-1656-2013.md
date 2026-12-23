@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1966301:por
 title: Deliberação n.º 1656/2013
 short_title: null
-summary: Acumulação de funções privadas de Nuno Miguel Gatta Pereira
+summary: Acumulação de funções privadas de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,8 +94,8 @@ validation:
 
 Por deliberação do Conselho de Administração de 15 de julho de 2013:
 
-Nuno Miguel Gatta Pereira - Interno do Internato Médico - área de Medicina Interna, em regime de contrato de trabalho a termo resolutivo incerto, autorizado o seu pedido de acumulação de funções privadas, nos termos do disposto nos artigos 28.º e 29.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, nas equipas Médicas do Serviço de Helicópteros de Emergência Médica, do INEM. (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de agosto.)
+[nome] - Interno do Internato Médico - área de Medicina Interna, em regime de contrato de trabalho a termo resolutivo incerto, autorizado o seu pedido de acumulação de funções privadas, nos termos do disposto nos artigos 28.º e 29.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, nas equipas Médicas do Serviço de Helicópteros de Emergência Médica, do INEM. (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de agosto.)
 
-22 de agosto de 2013. - A Técnica Superior do Serviço de Gestão de Recursos Humanos, Aida Maria Marques Teixeira Valente Monteiro.
+22 de agosto de 2013. - A Técnica Superior do Serviço de Gestão de Recursos Humanos, [nome].
 
 207207237

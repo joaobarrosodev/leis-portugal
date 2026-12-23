@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3192369:por
 title: Despacho (extracto) n.º 3193/2009
 short_title: null
-summary: Nomeação da Dr.ª Carla Maria Rodrigues Dinis na categoria de assessor de serviço social
+summary: Nomeação da Dr.ª [nome] na categoria de assessor de serviço social
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Despacho (extracto) n.º 3193/2009
 
-Por despacho do Conselho de Administração dos H.U.C., E.P.E. de 22/12/2008, a Dr.ª Carla Maria Rodrigues Dinis, foi nomeada, com efeitos a partir de 15/12/2008, na categoria de Assessor de Serviço Social. (Não carece de fiscalização prévia do T.C.)
+Por despacho do Conselho de Administração dos H.U.C., E.P.E. de 22/12/2008, a Dr.ª [nome], foi nomeada, com efeitos a partir de 15/12/2008, na categoria de Assessor de Serviço Social. (Não carece de fiscalização prévia do T.C.)
 
 19 de Janeiro de 2009. - A Directora do Serviço de Recursos Humanos, Maria Helena Reis Marques.

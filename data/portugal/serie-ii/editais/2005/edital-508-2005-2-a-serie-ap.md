@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Proceder à publicação em Diário da República, promovendo a abertura de novo
 
 Proceder à publicação em Diário da República e jornais nacionais e locais da deliberação de 25 de Janeiro de 2005 que determinou a elaboração do Plano de Urbanização de Santa Cruz/Póvoa de Penafirme/Silveira e proceder à abertura de um período de auscultação prévia nos termos do n.º 3 do artigo 77.º por remissão do artigo 74.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro;
 
-Determinar a elaboração do Plano de Pormenor do Casal do Seixo e área turística, aprovando os respectivos termos de referência bem como a fundamentação que define a oportunidade para a sua elaboração, e o prazo de nove meses para a sua execução mandando proceder à publicação em Diário da República, jornais nacionais e locais, abrindo um período de auscultação prévia nos termos do n.º 2 do artigo 77.º por remissão do artigo 74.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro;
+Determinar a elaboração do Plano de Pormenor do [nome] e área turística, aprovando os respectivos termos de referência bem como a fundamentação que define a oportunidade para a sua elaboração, e o prazo de nove meses para a sua execução mandando proceder à publicação em Diário da República, jornais nacionais e locais, abrindo um período de auscultação prévia nos termos do n.º 2 do artigo 77.º por remissão do artigo 74.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro;
 
 Proceder à abertura de um novo período de auscultação prévia para o Plano de Pormenor de Foz do Sizandro, nos termos do n.º 2 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, a publicar em jornal de âmbito nacional e local e em Diário da República, por considerar que o anterior foi pouco participado.
 

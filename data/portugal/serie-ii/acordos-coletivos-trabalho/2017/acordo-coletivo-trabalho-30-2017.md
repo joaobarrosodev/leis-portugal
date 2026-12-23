@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Considerando que o Município de Monchique, empenhado na maior eficácia e efici
 
 Pelo Município de Monchique: Rui Miguel da Silva André, Presidente da Câmara Municipal de Monchique
 
-Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos: João Paulo dos Santos Barnabé, na qualidade de Secretario Nacional e mandatário e Victor Manuel dos Santos Correia, na qualidade de Secretário Regional e mandatário.
+Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos: [nome], na qualidade de Secretario Nacional e mandatário e Victor Manuel dos Santos Correia, na qualidade de Secretário Regional e mandatário.
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -647,7 +649,7 @@ Pela Associação Sindical:
 
 Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-João Paulo dos Santos Barnabé, mandatado.
+[nome], mandatado.
 
 Victor Manuel dos Santos Correia, mandatado.
 

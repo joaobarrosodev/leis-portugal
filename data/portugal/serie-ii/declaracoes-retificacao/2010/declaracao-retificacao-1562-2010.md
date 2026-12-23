@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +93,13 @@ Assim, onde se lê:
 
 «19 - Composição do Júri do concurso:
 
-Eng. Ana Margarida Tavares Lopes Pais Loureiro - Eng. Civil dos Serviços Municipalizados de Viseu;»
+Eng. [nome] - Eng. Civil dos Serviços Municipalizados de Viseu;»
 
 deve ler-se:
 
 «19 - Composição do júri do concurso:
 
-Licenciada engenheira Ana Margarida Tavares Lopes Pais Loureiro - técnica superior dos Serviços Municipalizados de Viseu;»
+Licenciada engenheira [nome] - técnica superior dos Serviços Municipalizados de Viseu;»
 
 20 de Julho de 2010. - O Presidente do Conselho de Administração, Fernando de Carvalho Ruas.
 

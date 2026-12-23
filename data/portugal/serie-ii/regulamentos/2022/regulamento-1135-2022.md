@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,9 +148,9 @@ d) Aqueles que, por razões de conflito e deslocados dos seus países de origem 
 
 Sob proposta do Vereador do Pelouro das Finanças, Atividades Económicas e Fiscalização, e do Pelouro da Economia, Emprego e Empreendedorismo, por deliberação de 21 de março de 2022, deu-se início ao procedimento administrativo de revisão do referido Regulamento da Taxa Municipal Turística do Porto, tendo a Câmara Municipal optado por integrar no procedimento, os procedimentos de audiência dos interessados e consulta pública, potenciando, assim, uma ampla participação das entidades e dos munícipes.
 
-Assim, em cumprimento da deliberação do Executivo Municipal de 21 de março de 2022, e nos termos do disposto no n.º 1 do artigo 98.º do Código de Procedimento Administrativo deu-se início ao procedimento administrativo de revisão do Regulamento da Taxa Municipal Turística do Porto, definindo-se um prazo para a constituição de interessados, que decorreu de 30 de março a 12 de abril de 2022, apresentando-se como interessadas as entidades Airbnb Marketing Services, AHRESP - Associação da hotelaria, restauração e similares de Portugal, APHORT - Associação Portuguesa de Hotelaria, Restauração e Turismo, Grupo Pestana, AHP - Associação da Hotelaria de Portugal, Kings Square Oporto Apartments, Lda., cujos contributos foram objeto de análise e constam dos considerandos da proposta enviada a reunião de executivo de 30 de maio de 2022.
+Assim, em cumprimento da deliberação do Executivo Municipal de 21 de março de 2022, e nos termos do disposto no n.º 1 do artigo 98.º do Código de Procedimento Administrativo deu-se início ao procedimento administrativo de revisão do Regulamento da Taxa Municipal Turística do Porto, definindo-se um prazo para a constituição de interessados, que decorreu de 30 de março a 12 de abril de 2022, apresentando-se como interessadas as entidades Airbnb Marketing Services, AHRESP - Associação da hotelaria, restauração e similares de Portugal, APHORT - Associação Portuguesa de Hotelaria, Restauração e Turismo, Grupo Pestana, AHP - Associação da Hotelaria de Portugal, [nome], Lda., cujos contributos foram objeto de análise e constam dos considerandos da proposta enviada a reunião de executivo de 30 de maio de 2022.
 
-Da consulta pública realizada entre 8 de junho a 22 de julho, foi rececionado um contributo de Álvaro Arnaldo Costa Reia Marques de Aguiar, que, por já estar contemplado no Regulamento, não foi considerado na presente proposta de alteração.
+Da consulta pública realizada entre 8 de junho a 22 de julho, foi rececionado um contributo de [nome], que, por já estar contemplado no Regulamento, não foi considerado na presente proposta de alteração.
 
 De acordo com as declarações de cobrança submetidas pelos Exploradores de Empreendimentos Turísticos e Alojamento Local, no primeiro semestre do presente ano foram contabilizadas um total de 3 190 869 dormidas. Destas, 3 873 referem-se às dormidas motivadas por serviços/atos médicos e, 159 correspondem às dormidas relativas a portadores de deficiência.
 

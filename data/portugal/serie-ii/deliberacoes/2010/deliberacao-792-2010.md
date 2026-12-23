@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,14 +104,14 @@ validation:
 
 # Deliberação n.º 792/2010
 
-1 - Nos termos conjugados dos artigos 3.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho, 17.º, n.º 1, alínea a), do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 08 de Junho, 14.º, n.º 1, alínea f), do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, 35.º e 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, delego no Chefe do Departamento Administrativo e Financeiro da Flotilha, Capitão-tenente Mário Alexandre Calheiros Aguiar, a competência, para no âmbito da Flotilha, autorizar despesas:
+1 - Nos termos conjugados dos artigos 3.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho, 17.º, n.º 1, alínea a), do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 08 de Junho, 14.º, n.º 1, alínea f), do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, 35.º e 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, delego no Chefe do Departamento Administrativo e Financeiro da Flotilha, Capitão-tenente [nome], a competência, para no âmbito da Flotilha, autorizar despesas:
 
 a) Com locação e aquisição de bens móveis e serviços até ao limite de 25.000,00(euro).
 
 b) Com empreitadas de obras públicas até ao limite de 25.000,00(euro).
 
-2 - O presente despacho produz efeitos a partir de 03 de Maio de 2010, ficando por este meio ratificados os actos praticados pelo Capitão-tenente Mário Alexandre Calheiros Aguiar que se incluam no âmbito desta delegação de competências.
+2 - O presente despacho produz efeitos a partir de 03 de Maio de 2010, ficando por este meio ratificados os actos praticados pelo Capitão-tenente [nome] que se incluam no âmbito desta delegação de competências.
 
-Data: 22 de Abril de 2010. - Nome: Carlos Manuel Mina Henriques, Cargo: Contra-almirante Comandante da Flotilha.
+Data: 22 de Abril de 2010. - Nome: [nome]: Contra-almirante Comandante da Flotilha.
 
 203176556

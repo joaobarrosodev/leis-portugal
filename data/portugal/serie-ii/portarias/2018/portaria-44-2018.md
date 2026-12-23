@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,13 +130,13 @@ a) Zonamentos:
 
 i) Zona 1, que integra:
 
-O Palace Hotel do Buçaco, constituído pelo edifício original, em conjunto com a Casa dos Arcos, a Casa dos Cedros, a Galeria José Alexandre Soares, a Casa dos Brasões, a Casa dos Embrechados, e ainda a Pousada Pequena, onde se encontra instalado atualmente um posto de informação ao visitante e a loja, o Challet de Santa Teresa, a Pousada Grande, atualmente a sede da Fundação, e a Antiga Garagem do Palace Hotel;
+O Palace Hotel do Buçaco, constituído pelo edifício original, em conjunto com a Casa dos Arcos, a Casa dos Cedros, a Galeria [nome], a Casa dos Brasões, a Casa dos Embrechados, e ainda a Pousada Pequena, onde se encontra instalado atualmente um posto de informação ao visitante e a loja, o Challet de Santa Teresa, a Pousada Grande, atualmente a sede da Fundação, e a Antiga Garagem do Palace Hotel;
 
 Convento de Santa Cruz do Buçaco, constituído pela galilé, a portaria, a igreja, capelas, sacristia e o claustro (tipo corredor).
 
 ii) Zona 2, que integra:
 
-As ermidas, as capelas da Via Sacra (Passos da Prisão e Passos da Paixão); os cruzeiros e outros elementos da Via Sacra; as Portas; as Casas da Guarda, os cruzeiros, as fontes e as cascatas;
+As ermidas, as capelas da Via Sacra ([nome]); os cruzeiros e outros elementos da Via Sacra; as Portas; as Casas da Guarda, os cruzeiros, as fontes e as cascatas;
 
 Zonas de especial interesse paisagístico, nomeadamente a Mata, o Vale dos Fetos, o Lago Grande, a Fonte Fria e o «Jardim Novo».
 

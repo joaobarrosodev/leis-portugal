@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Portaria n.º 155/2000 (2.ª série)
 
-Portaria n.º 155/2000 (2.ª série). - Por portaria de 31 de Dezembro de 1999 do GEN CEME, foi promovido ao posto de coronel, nos termos do n.º 1 do artigo 184.º e da alínea a) do artigo 217.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 218.º, alínea e), e 243.º do referido Estatuto, o TCOR ART 51995911, Rui Teixeira de Freitas, contando a antiguidade do novo posto desde 31 de Dezembro de 1999, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto, mantendo a situação de adido ao quadro após a promoção, pelo que, nos termos do artigo 192.º do EMFAR, não encerra a vaga, e ficando posicionado na lista geral de antiguidade do seu quadro especial à esquerda do COR ART 04357570, Joaquim Formeiro Monteiro.
+Portaria n.º 155/2000 (2.ª série). - Por portaria de 31 de Dezembro de 1999 do GEN CEME, foi promovido ao posto de coronel, nos termos do n.º 1 do artigo 184.º e da alínea a) do artigo 217.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 218.º, alínea e), e 243.º do referido Estatuto, o TCOR ART [número], [nome], contando a antiguidade do novo posto desde 31 de Dezembro de 1999, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto, mantendo a situação de adido ao quadro após a promoção, pelo que, nos termos do artigo 192.º do EMFAR, não encerra a vaga, e ficando posicionado na lista geral de antiguidade do seu quadro especial à esquerda do COR ART [número], [nome].
 
 31 de Dezembro de 1999. - O Chefe da Repartição, Mário Augusto Mourato Cabrita, coronel de artilharia.

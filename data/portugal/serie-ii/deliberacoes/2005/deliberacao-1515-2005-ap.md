@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,139 +94,139 @@ validation:
 
 Deliberação n.º 1515/2005 - AP. - Por deliberação de sessão de 1 de Janeiro de 2004 do conselho de administração do Centro Hospitalar de Lisboa (Zona Central), devidamente ratificada por despacho do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 26 de Janeiro de 2005, foram celebrados contratos de trabalho a termo certo, nos termos do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, eventualmente renováveis por igual período até ao limite de seis meses, para o exercício de funções correspondentes à categoria de auxiliar de acção médica, com efeitos às datas abaixo indicadas:
 
-Aldina Mendes Silva Ferreira - 1 de Março de 2004.
+[nome] - 1 de Março de 2004.
 
-Alexandre Manuel Moita Fonseca - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-Américo José Gaspar Carvalho - 20 de Fevereiro de 2004.
+[nome] - 20 de Fevereiro de 2004.
 
-Ana Cristina Casimiro Dias - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-Ana Cristina Pinto Avelar - 18 de Fevereiro de 2004.
+[nome] - 18 de Fevereiro de 2004.
 
-Ana Maria Pinto Carvalho Ramada - 7 de Abril de 2004.
+[nome] - 7 de Abril de 2004.
 
-Ana Paula Fernandes Cartaxo Teixeira - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-Andreia Maria Paiva Gouveia - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-António Manuel Antunes Caetano - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-Bruno Tiago Carriço Lola - 19 de Abril de 2004.
+[nome] - 19 de Abril de 2004.
 
-Cândida Patrícia Rosa Sousa - 19 de Abril de 2004.
+[nome] - 19 de Abril de 2004.
 
-Carla Alexandra Andrino Pinto Paiva - 1 de Março de 2004.
+[nome] - 1 de Março de 2004.
 
-Carla Marisa Silva Fortes - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-Carolina Maria Rossa Cachola - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-Cecília Jesus Madruga - 28 de Abril de 2004.
+[nome] - 28 de Abril de 2004.
 
-Cecília Cristina Pereira Siquenique - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-Célia Maria Ribeiro Cardoso - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-Cremilde Gamito Calado Pires - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-Dinazarda Patrícia Almeida Seguy - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-Elisabete Céu Oliveira Rodrigues - 20 de Abril de 2004.
+[nome] - 20 de Abril de 2004.
 
-Eloísa Helena Sousa Figueiredo - 17 de Março de 2004.
+[nome] - 17 de Março de 2004.
 
-Eunice Santos Barros - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-Francisca Malheiro Vaz Casal - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-Guilhermina Maria Camelo Bonifácio - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-Joana Manuel Gonçalves Fonseca - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-Joana Rita Nóbrega Ferreira Moita - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-Laurinda Silva Pereira - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-Lígia Maria Teotónio Cardoso Oliveira Marques - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-Lucília Cerveira Nunes - 8 de Março de 2004.
+[nome] - 8 de Março de 2004.
 
-Luís Miguel Ribeiro Borges - 2 de Novembro de 2004.
+[nome] - 2 de Novembro de 2004.
 
-Luzia Guadalupe Amarelinho Cuiça - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-Margarida Vieira Laureano Cruz Salvaterra Dionísio - 28 de Abril de 2004.
+[nome] - 28 de Abril de 2004.
 
-Maria Amália Salgueiro Ribeiro Rodrigues - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-Maria Conceição Pereira Matias Mendes - 17 de Março de 2004.
+[nome] - 17 de Março de 2004.
 
-Maria de Fátima Patrício Sebastião - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-Maria de Fátima Rodrigues Barros Santenico - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-Maria Filomena Jesus Vasconcelos Morais Santos - 19 de Abril de 2004.
+[nome] - 19 de Abril de 2004.
 
-Maria Guilhermina Pascoalinho Rebelo - 21 de Janeiro de 2004.
+[nome] - 21 de Janeiro de 2004.
 
-Maria Lídia Silva Cruz - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-Maria de Lurdes Gonçalves Fortes Ferreira - 3 de Abril de 2004.
+[nome] - 3 de Abril de 2004.
 
-Maria Manuela Vilão Matos - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-Maria Narcisa Faria Rodrigues - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-Maria Perpétua Pereira Conceição Ribeiro - 5 de Março de 2004.
+[nome] - 5 de Março de 2004.
 
-Mário Miguel Pauleta Silva - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-Nuno Miguel Sabino Branco - 6 de Novembro de 2004.
+[nome] - 6 de Novembro de 2004.
 
-Onildo Reis Dias - 4 de Fevereiro de 2004.
+[nome] - 4 de Fevereiro de 2004.
 
-Paula Rodrigues Pereira Gama - 28 de Abril de 2004.
+[nome] - 28 de Abril de 2004.
 
-Paulo Jorge Silva Ferreira - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-Pedro Edgar Lopes Pinheiro - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-Pedro Machado Vieira - 15 de Março de 2004.
+[nome] - 15 de Março de 2004.
 
-Pedro Miguel Andrade Azevedo Veloso - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-Ricardo Nunes Cerqueira - 19 de Abril de 2004.
+[nome] - 19 de Abril de 2004.
 
-Rodrigo Araújo Silvino - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-Rosália Maria Jesus Urbano Cerqueira - 1 de Janeiro de 2004.
+[nome] Urbano [nome] - 1 de Janeiro de 2004.
 
-Rui Daniel Ferreira Marques Silva - 16 de Janeiro de 2004.
+[nome] - 16 de Janeiro de 2004.
 
-Sandra Sofia Ribeiro Gonçalves Godinho - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-Sara Isabel Silva Serrano - 4 de Fevereiro de 2004.
+[nome] - 4 de Fevereiro de 2004.
 
-Sílvia Isabel Ai-Ai Monteiro - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-Sílvia Patrícia Gouveia Borrelfo - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-Sónia Margarida Martins Gomes Fernandes - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-Susana Sofia Cunha Borralho Crespo - 19 de Abril de 2004.
+[nome] - 19 de Abril de 2004.
 
-Susana Tomé Antão Francisco - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-Vanda Marisa Alves - 29 de Abril de 2004.
+[nome] - 29 de Abril de 2004.
 
-Vanda Mónica Pereira Santos Mascarenhas - 1 de Março de 2004.
+[nome] - 1 de Março de 2004.
 
-Vítor Manuel Fernandes Amaral - 1 de Março de 2004.
+[nome] - 1 de Março de 2004.
 
-Vítor Manuel Teixeira Mendes - 29 de Abril de 2004.
+[nome] - 29 de Abril de 2004.
 
-Ulisses Leandro Alves Melo Almada - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

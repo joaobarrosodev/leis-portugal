@@ -37,6 +37,8 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Numeração corrigida: o DRE escreve «Artigo 90.º» entre os artigos 90.º e 92.º; usado o 91.º.'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -653,7 +655,7 @@ b) Utilização por cada caixa + 20 kg - 85$00 - 0,42 euros.
 
 Nota. - Às taxas indicadas acresce o pagamento de uma taxa de serviços, variável por operador, calculada nos termos indicados no anexo 3 à presente tabela.
 
-Horta das Laranjeiras:
+[nome]:
 
 7) Bancas, por licença mensal:
 
@@ -749,7 +751,7 @@ Lugares e parques de estacionamento:
 
 T = 0,4 * (preço/hora do n.º 1 * 11 horas * 24 dias * número lugares)
 
-3) Horta São Domingos - por cada hora - 47$00 - 0,23 euros.
+3) [nome] - por cada hora - 47$00 - 0,23 euros.
 
 4) Selo de pessoa residente - por ano:
 
@@ -871,7 +873,7 @@ a) Jardim das Canas - 41 650$00 - 207,75 euros;
 
 b) Jardim do Paraíso - 11 260$00 - 56,16 euros;
 
-c) Jardim Diana - 14 965$00 - isento até 2001;
+c) [nome] - [número]$00 - isento até 2001;
 
 d) Jardim público - 17 680$00 - 88,19 euros;
 
@@ -1269,11 +1271,11 @@ Por cada período de seis horas - 14 150$00 - 70,58 euros;
 
 Ficam isentas as taxas previstas nesta secção os agentes culturais, educacionais, sociais e desportivos do concelho.
 
-##### SUBSECÇÃO 4 — Taxa pela utilização do Palácio D. Manuel
+##### SUBSECÇÃO 4 — Taxa pela utilização do [nome]
 
 ###### Artigo 92.º
 
-Pela utilização do Palácio D. Manuel, quer por entidades singulares quer colectivas:
+Pela utilização do [nome], quer por entidades singulares quer colectivas:
 
 Cedência de uma sala:
 
@@ -1555,15 +1557,15 @@ Notas:
 
 No tipo 1:
 
-Camião Fuso BB-03-02;
+Camião Fuso [número];
 
-Autocarros Volvo e Mercedes-Benz.
+Autocarros [nome].
 
 No Tipo 2:
 
-Camião DAF XN-07-00;
+Camião DAF [número];
 
-Camião DAF AQ-62-37.
+Camião DAF [número].
 
 No Tipo 3:
 
@@ -1571,7 +1573,7 @@ Camiões Mitsubishi-Canter;
 
 Carrinhas;
 
-Jeep's UMM;
+[nome];
 
 Autocarro Toyota.
 

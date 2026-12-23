@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2934614:por
 title: Decisão n.º 1/2009
 short_title: null
-summary: Autoriza a passagem ao regime de horário acrescido às enfermeiras Carolina Elisabete Tedim Campos, Maria Celeste
-  Monteiro e Maria Conceição Campos, da USF Viver Mais
+summary: Autoriza a passagem ao regime de horário acrescido às enfermeiras [nome], [nome], da USF Viver Mais
 jurisdiction: portugal
 territory: null
 document_type: decisao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Decisão n.º 1/2009
 
-Por decisão da Ministra da Saúde de 22 de Junho de 2009, foi autorizada a passagem ao regime de trabalho de horário acrescido, pelo período de seis meses, às Enfermeiras Graduadas, Carolina Elisabete Tedim Campos, Maria Celeste Sousa Araújo Monteiro e Maria Conceição Torres Campos, para a Administração Regional de Saúde do Norte, I.P. / Agrupamento de Centros de Saúde do Grande Porto IV - Maia - Unidade de Saúde Familiar Viver Mais, a partir de 1 de Janeiro de 2009.
+Por decisão da Ministra da Saúde de 22 de Junho de 2009, foi autorizada a passagem ao regime de trabalho de horário acrescido, pelo período de seis meses, às Enfermeiras Graduadas, [nome], [nome], para a Administração Regional de Saúde do Norte, I.P. / Agrupamento de Centros de Saúde do Grande Porto IV - Maia - Unidade de Saúde Familiar Viver Mais, a partir de 1 de Janeiro de 2009.
 
 23 de Julho de 2009. - O Vice-Presidente do Conselho Directivo, Fernando Manuel Ferreira Araújo.
 

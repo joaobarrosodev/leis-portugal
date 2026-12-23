@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ e) Autorizar o pagamento de despesas, verificando a legalidade dos respectivos p
 
 f) Promover a aplicação de disponibilidades financeiras.
 
-2 - Delegar no vice-presidente do conselho administrativo, Olímpio de Jesus Pereira Sousa Castilho, as competências que lhe são atribuídas para:
+2 - Delegar no vice-presidente do conselho administrativo, [nome], as competências que lhe são atribuídas para:
 
 a) Autorizar alterações orçamentais;
 
@@ -114,7 +116,7 @@ d) Autorizar o pagamento de despesas, verificando a legalidade dos respectivos p
 
 e) Promover a aplicação de disponibilidades financeiras.
 
-3 - Delegar no vogal do conselho administrativo, José Manuel Vaz Marta de Sampaio e Melo, as competências que lhe são atribuídas para:
+3 - Delegar no vogal do conselho administrativo, [nome], as competências que lhe são atribuídas para:
 
 a) Requisitar à competente delegação da Direcção-Geral do Orçamento as importâncias das dotações inscritas no Orçamento do Estado a favor do ISCA;
 

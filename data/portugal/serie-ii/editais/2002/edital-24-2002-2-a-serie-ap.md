@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Edital n.º 24/2002 (2.ª série) - AP. - Engenheiro José Agostinho Ribau Estev
 
 Torna público, nos termos da alínea u) do n.º 1 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, e para os efeitos do artigo 91.º do mesmo diploma legal, que a Câmara Municipal de Ílhavo na sua reunião de 14 de Novembro de 2001, aprovou por unanimidade, a alteração ao Regulamento do Museu de Ílhavo, o qual foi sancionado pela Assembleia Municipal na primeira reunião realizada no dia 30 de Novembro do ano em curso, da sessão ordinária do mês de Fevereiro.
 
-Para constar se lavrou o presente edital e outros de igual teor, que vão ser afixados no lugares públicos do costume e publicados no Diário da República, 2.ª série, e nos jornais locais "Bora Te Beio", "O Ilhavense" e "O Timoneiro".
+Para constar se lavrou o presente edital e outros de igual teor, que vão ser afixados no lugares públicos do costume e publicados no Diário da República, 2.ª série, e nos jornais locais "[nome]", "O Ilhavense" e "O Timoneiro".
 
 E eu, (Assinatura ilegível), chefe da Divisão de Administração Geral, em regime de substituição, o subscrevi.
 

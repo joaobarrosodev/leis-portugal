@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Declaração n.º 260/2001 (2.ª série)
 
-Declaração n.º 260/2001 (2.ª série). - Declara-se que fica sem efeito a inclusão de João Vieira Martins Costinha, condutor de máquinas pesadas e veículos especiais da Câmara Municipal de Oeiras, no Diário da República, 2.ª série, n.º 226, de 30 de Setembro de 1997, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declaração n.º 260/2001 (2.ª série). - Declara-se que fica sem efeito a inclusão de [nome], condutor de máquinas pesadas e veículos especiais da Câmara Municipal de Oeiras, no Diário da República, 2.ª série, n.º 226, de 30 de Setembro de 1997, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de João Luís Gonçalves Rodrigues, professor da Escola dos 2.º e 3.º Ciclos do Ensino Básico Dr. Francisco Gonçalves Carneiro, no Diário da República, 2.ª série, n.º 101, de 30 de Abril de 1999, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], professor da Escola dos 2.º e 3.º Ciclos do Ensino Básico Dr. [nome], no Diário da República, 2.ª série, n.º 101, de 30 de Abril de 1999, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 20 de Agosto de 2001. - O Administrador, António Tomás Correia.

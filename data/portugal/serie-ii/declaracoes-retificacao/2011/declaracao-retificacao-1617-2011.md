@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Declaração de rectificação n.º 1617/2011
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 177, de 14 de Setembro de 2011, a p. 37010, o aviso n.º 18048/2011, rectifica-se que onde se lê «Por despacho de 13.05.2011 do Director-Geral dos Impostos, foi designado como coordenador da equipa de trabalho 6120-20 da Inspecção Tributária da Direcção de Finanças do Porto, o inspector tributário principal António Casimiro Nogueira Gaspar, a partir de 22 de Março de 2010, nos termos do n.º 2 do artigo 23.º do [Decreto-Lei n.º 366/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/366-1999-569887), de 18 de Setembro, na redacção conferida pelo [Decreto-Lei n.º 237/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2004-218365), de 18 de Dezembro, conjugado com alínea c) do n.º 3 do artigo 37.º da Portaria n.º 257/05, de 16 de Março.» deve ler-se «Por despacho de 13 de Maio de 2011 do director-geral dos Impostos, foi designado como coordenador da equipa de trabalho 6120-20 da Inspecção Tributária da Direcção de Finanças do Porto o inspector tributário assessor António Casimiro Nogueira Gaspar, a partir de 22 de Março de 2010, nos termos do n.º 2 do artigo 23.º do [Decreto-Lei n.º 366/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/366-1999-569887), de 18 de Setembro, na redacção conferida pelo [Decreto-Lei n.º 237/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2004-218365), de 18 de Dezembro, conjugado com alínea c) do n.º 3 do artigo 37.º da [Portaria n.º 257/2005](https://diariodarepublica.pt/dr/detalhe/portaria/257-2005-572673), de 16 de Março.»
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 177, de 14 de Setembro de 2011, a p. 37010, o aviso n.º 18048/2011, rectifica-se que onde se lê «Por despacho de 13.05.2011 do Director-Geral dos Impostos, foi designado como coordenador da equipa de trabalho 6120-20 da Inspecção Tributária da Direcção de Finanças do Porto, o inspector tributário principal [nome], a partir de 22 de Março de 2010, nos termos do n.º 2 do artigo 23.º do [Decreto-Lei n.º 366/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/366-1999-569887), de 18 de Setembro, na redacção conferida pelo [Decreto-Lei n.º 237/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2004-218365), de 18 de Dezembro, conjugado com alínea c) do n.º 3 do artigo 37.º da Portaria n.º 257/05, de 16 de Março.» deve ler-se «Por despacho de 13 de Maio de 2011 do director-geral dos Impostos, foi designado como coordenador da equipa de trabalho 6120-20 da Inspecção Tributária da Direcção de Finanças do Porto o inspector tributário assessor [nome], a partir de 22 de Março de 2010, nos termos do n.º 2 do artigo 23.º do [Decreto-Lei n.º 366/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/366-1999-569887), de 18 de Setembro, na redacção conferida pelo [Decreto-Lei n.º 237/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2004-218365), de 18 de Dezembro, conjugado com alínea c) do n.º 3 do artigo 37.º da [Portaria n.º 257/2005](https://diariodarepublica.pt/dr/detalhe/portaria/257-2005-572673), de 16 de Março.»
 
 27 de Setembro de 2011. - A Directora de Serviços, em substituição, Ângela Santos.
 

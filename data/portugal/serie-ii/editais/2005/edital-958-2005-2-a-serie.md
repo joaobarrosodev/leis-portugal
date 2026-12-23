@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,11 +158,11 @@ Presidente - Directora da Escola Superior de Tecnologia da Saúde do Porto.
 
 Vogais:
 
-António Manuel de Sousa Pereira, professor catedrático do Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto.
+[nome], professor catedrático do Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto.
 
-Artur Manuel Perez Neves Águas, professor catedrático do Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto.
+[nome], professor catedrático do Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto.
 
-Piedade Barros, professora-adjunta da Escola Superior de Tecnologia da Saúde do Porto.
+[nome], professora-adjunta da Escola Superior de Tecnologia da Saúde do Porto.
 
 9 - A apresentação das candidaturas pode ser feita directamente nos serviços da Escola Superior de Tecnologia da Saúde do Porto ou enviadas, por correio registado, para o seguinte endereço:
 

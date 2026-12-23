@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração de Retificação n.º 390/2024/2
 
-Por ter sido publicada com lapso a data do despacho autorizador da consolidação da mobilidade na categoria da trabalhadora Anabela Fernanda Alves, no Agrupamento de Escolas Carlos Amarante, Braga, nos termos do artigo 99.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, publicada no Diário da República, 2.ª série, n.º 82, de 26 de abril de 2024, através do [Despacho (extrato) n.º 4538/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/4538-2024-862906337), retifica-se que onde se lê "por meu despacho de 26 de abri de 2024" deve ler-se "por meu despacho de 28 de março de 2024".
+Por ter sido publicada com lapso a data do despacho autorizador da consolidação da mobilidade na categoria da trabalhadora [nome], no Agrupamento de Escolas [nome], Braga, nos termos do artigo 99.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, publicada no Diário da República, 2.ª série, n.º 82, de 26 de abril de 2024, através do [Despacho (extrato) n.º 4538/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/4538-2024-862906337), retifica-se que onde se lê "por meu despacho de 26 de abri de 2024" deve ler-se "por meu despacho de 28 de março de 2024".
 
 7 de maio de 2024. - A Subdiretora-Geral da Administração Escolar, Joana Maria Cachopas Fialho Gião.
 

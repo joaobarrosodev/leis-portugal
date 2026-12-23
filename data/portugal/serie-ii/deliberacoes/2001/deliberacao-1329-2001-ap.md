@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1329/2001 - AP. - Por deliberação do conselho de administração de 13 de Junho de 2001:
 
-Vítor Hugo Fonseca Soeiro - nomeado definitivamente técnico superior de serviço social de 2.ª classe do quadro deste Hospital, após concurso externo geral de ingresso, considerando-se rescindido o contrato administrativo de provimento a partir da data da posse.
+[nome] - nomeado definitivamente técnico superior de serviço social de 2.ª classe do quadro deste Hospital, após concurso externo geral de ingresso, considerando-se rescindido o contrato administrativo de provimento a partir da data da posse.
 
-Rogério Capelo Mira de Almeida, fisioterapeuta do quadro do Instituto de Solidariedade e Segurança Social - nomeado definitivamente fisioterapeuta de 2.ª classe do quadro deste Hospital, após concurso interno geral de ingresso, ficando exonerado do lugar anterior a partir da data do novo lugar.
+[nome], fisioterapeuta do quadro do Instituto de Solidariedade e Segurança Social - nomeado definitivamente fisioterapeuta de 2.ª classe do quadro deste Hospital, após concurso interno geral de ingresso, ficando exonerado do lugar anterior a partir da data do novo lugar.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

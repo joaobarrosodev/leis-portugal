@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1363395:por
 title: Deliberação n.º 2185/2008
 short_title: null
-summary: Nomeação de Isabel Fátima Lopes Martins Pereira como directora de serviço de medicina física e de reabilitação
+summary: Nomeação de [nome] como directora de serviço de medicina física e de reabilitação
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração de 17 de Junho de 2008:
 
-Isabel Fátima Lopes Martins Pereira, chefe de serviço de medicina física e de reabilitação da carreira médica hospitalar deste Hospital - nomeada, em comissão de serviço, como directora de serviço de medicina física e de reabilitação, com efeitos a partir de 1 de Junho de 2008, com acréscimo salarial. (Isento de fiscalização prévia do Tribunal de Contas).
+[nome], chefe de serviço de medicina física e de reabilitação da carreira médica hospitalar deste Hospital - nomeada, em comissão de serviço, como directora de serviço de medicina física e de reabilitação, com efeitos a partir de 1 de Junho de 2008, com acréscimo salarial. (Isento de fiscalização prévia do Tribunal de Contas).
 
 23 de Julho de 2008. - O Presidente do Conselho de Administração, Lino Mesquita Machado.

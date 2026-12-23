@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -271,7 +273,7 @@ Ficam revogados o regulamento n.º 15/2004, aprovado em sessão do conselho gera
 
 1 - O presente regulamento aplica-se aos processos de candidatura que sejam autuados depois da data da publicação no Diário da República.
 
-2 - A confirmação dos títulos de advogado especialista atribuídos ao abrigo do regulamento n.º 15/2004, de 9 de Janeiro, será feita com observância e cominação do disposto no n.º 2 do artigo 4.º e nas alíneas a), b) e c) do n.º 1 e do n.º 2 do artigo 14.º do presente Regulamento.
+2 - A confirmação dos títulos de advogado especialista atribuídos ao abrigo do regulamento n.º [número], de 9 de Janeiro, será feita com observância e cominação do disposto no n.º 2 do artigo 4.º e nas alíneas a), b) e c) do n.º 1 e do n.º 2 do artigo 14.º do presente Regulamento.
 
 17 de Outubro de 2006. - O Presidente do Conselho Geral, Rogério Alves.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1174343285:por
 title: Deliberação n.º 1117/2026
 short_title: null
-summary: Delegação de competências do conselho de administração na diretora-adjunta, Vanda Jesus, no âmbito da autorização
-  de apoios sociais.
+summary: Delegação de competências do conselho de administração na diretora-adjunta, [nome], no âmbito da autorização de apoios
+  sociais.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Delegação de competências do Conselho de Administração do CTE na Diretora-Adjunta
 
-Nos termos do disposto nos artigos 44.º a 47.º do Código do Procedimento Administrativo e ao abrigo da alínea d) da cláusula VIII do Protocolo de criação do CTE - Centro de Formação para a Transição Energética, publicado em anexo à Portaria n.º 163/2023, de 14 de junho, o Conselho de Administração do CTE, na reunião de 31 de outubro de 2025, deliberou delegar, sem prejuízo do poder de avocação, na Diretora-Adjunta, Vanda Isabel Guerreiro Pereira de Jesus, competência para, no âmbito das atribuições do Centro, praticar atos no domínio da autorização de apoios sociais inerentes ao funcionamento e à prossecução das ações formativas do CTE.
+Nos termos do disposto nos artigos 44.º a 47.º do Código do Procedimento Administrativo e ao abrigo da alínea d) da cláusula VIII do Protocolo de criação do CTE - Centro de Formação para a Transição Energética, publicado em anexo à Portaria n.º 163/2023, de 14 de junho, o Conselho de Administração do CTE, na reunião de 31 de outubro de 2025, deliberou delegar, sem prejuízo do poder de avocação, na Diretora-Adjunta, [nome], competência para, no âmbito das atribuições do Centro, praticar atos no domínio da autorização de apoios sociais inerentes ao funcionamento e à prossecução das ações formativas do CTE.
 
 Em especial, são delegados os poderes para:
 

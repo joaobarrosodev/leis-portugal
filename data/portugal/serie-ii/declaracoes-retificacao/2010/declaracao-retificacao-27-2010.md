@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,27 +91,27 @@ Por ter saído com inexactidão a publicação da declaração de rectificação
 
 «Vogais:
 
-Alexandra Maria Soares Ferreira Galhano, Coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Porto;
+[nome], Coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Porto;
 
-Custódio João Pais Dias, Coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Porto.
+[nome], Coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Porto.
 
-José Carlos Lourenço Quadrado, Professor Coordenador do Instituto Superior de Engenharia de Lisboa;
+[nome], Professor Coordenador do Instituto Superior de Engenharia de Lisboa;
 
 Vogal Suplente:
 
-José António Beleza Carvalho, Coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Porto.»
+[nome], Coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Porto.»
 
 deve ler-se:
 
 «Vogais:
 
-Alexandra Maria Soares Ferreira Galhano, professora coordenadora do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Porto.
+[nome], professora coordenadora do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Porto.
 
-Custódio João Pais Dias, professor coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Porto.
+[nome], professor coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Porto.
 
-José Carlos Lourenço Quadrado, professor coordenador do Departamento de Engenharia Electrotécnica e Automação do Instituto Superior de Engenharia de Lisboa.
+[nome], professor coordenador do Departamento de Engenharia Electrotécnica e Automação do Instituto Superior de Engenharia de Lisboa.
 
-Vogal suplente - José António Beleza Carvalho, professor coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Porto.»
+Vogal suplente - [nome], professor coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Porto.»
 
 15 de Dezembro de 2009. - O Vice-Presidente, José de Freitas Santos.
 

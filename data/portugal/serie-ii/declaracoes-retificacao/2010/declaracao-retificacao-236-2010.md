@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 236/2010
 
 No número do Diário da República, a seguir indicado, deve ser considerada a seguinte rectificação:
 
-Por ter saído com inexactidão o aviso n.º 390/2010, publicado na 2.ª série do Diário da República, n.º 4, de 7 de Janeiro de 2010, rectifica-se que, a p. 598, onde se lê «Luís Jesus Lourenço, assistente técnico,» deve ler-se «Luís Jesus Lourenço, técnico superior».
+Por ter saído com inexactidão o aviso n.º 390/2010, publicado na 2.ª série do Diário da República, n.º 4, de 7 de Janeiro de 2010, rectifica-se que, a p. 598, onde se lê «[nome], assistente técnico,» deve ler-se «[nome], técnico superior».
 
 29 de Janeiro de 2010. - O Presidente do Conselho Directivo, Francisco Bandeira.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -468,9 +470,9 @@ Os casos omissos serão decididos, segundo a matéria a que respeitem, pelos ór
 
 Considerando a importância de estreitar laços e desenvolver actividades de cooperação conjuntas,
 
-O Instituto de Ciências Sociais da Universidade de Lisboa, de ora em diante designado por ICS-UL, instituição de Investigação e de formação científica sob tutela do Ministério da Ciência, Tecnologia e Ensino Superior, com sede na Avenida Professor Aníbal de Bettencourt, 9, 1600-189 Lisboa, pessoa colectiva de direito público, representado pelo Presidente do Conselho Directivo Doutor Manuel Villaverde Cabral,
+O Instituto de Ciências Sociais da Universidade de Lisboa, de ora em diante designado por ICS-UL, instituição de Investigação e de formação científica sob tutela do Ministério da Ciência, Tecnologia e Ensino Superior, com sede na Avenida Professor Aníbal de Bettencourt, 9, 1600-189 Lisboa, pessoa colectiva de direito público, representado pelo Presidente do Conselho [nome],
 
-A Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa, através do Departamento de Sociologia, de ora em diante designada por FCSH - UNL/Departamento de Sociologia, com sede na Avenida de Berna 26-C 1069-061 Lisboa, pessoa colectiva de direito público, representado pelo Director da Faculdade de Ciências Sociais e Humanas de Universidade Nova de Lisboa, Prof. Doutor João Sàágua.
+A Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa, através do Departamento de Sociologia, de ora em diante designada por FCSH - UNL/Departamento de Sociologia, com sede na Avenida de Berna 26-C 1069-061 Lisboa, pessoa colectiva de direito público, representado pelo Director da Faculdade de Ciências Sociais e Humanas de Universidade Nova de Lisboa, Prof. [nome].
 
 e
 
@@ -514,6 +516,6 @@ O acordo é assinado em três exemplares, ficando um em posse de cada instituiç
 
 Assinado a... de Maio de 2008.
 
-Pelo Instituto de Ciências Sociais da Universidade de Lisboa, o Presidente do Conselho Directivo, Doutor Manuel Villaverde Cabral. - Pela Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa/Departamento de Sociologia, o Director da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa, Prof. Doutor João Sàágua. - Pelo SOCIUS - Centro de Investigação em Sociologia Económica e das Organizações, o Presidente do Conselho Directivo do Instituto Superior de Economia e Gestão (ISEG) da Universidade Técnica de Lisboa, Prof. Doutor António Augusto da Ascenção Mendonça.
+Pelo Instituto de Ciências Sociais da Universidade de Lisboa, o Presidente do Conselho Directivo, Doutor [nome]. - Pela Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa/Departamento de Sociologia, o Director da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa, Prof. [nome]. - Pelo SOCIUS - Centro de Investigação em Sociologia Económica e das Organizações, o Presidente do Conselho Directivo do Instituto Superior de Economia e Gestão (ISEG) da Universidade Técnica de Lisboa, Prof. Doutor António Augusto da Ascenção Mendonça.
 
 203016604

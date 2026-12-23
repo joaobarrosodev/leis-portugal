@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,32 +94,32 @@ Deliberação n.º 319/2006. - Devidamente homologadas por deliberação do cons
 
 Concurso interno geral de acesso para o provimento de sete lugares de assistente administrativo principal - aviso n.º 3644/2005 (2.ª série), publicado no Diário da República, 2.ª série, n.º 68, de 7 de Abril de 2005:
 
-1 - Carlos Eduardo Raposeiro Pais de Sousa ... 16,38
+1 - [nome] ... 16,38
 
-2 - Maria Natália Mendes da Costa ... 15,82
+2 - [nome] ... 15,82
 
-3 - Maria Idília Mendes Carvalheiro Barreto ... 14,62
+3 - [nome] ... 14,62
 
-4 - Maria de Fátima dos Santos Caetano ... 13,78
+4 - [nome] ... 13,78
 
-5 - Jorge Manuel Rodrigues de Melo ... 13,6
+5 - [nome] ... 13,6
 
-6 - Maria João Monteiro Jorge ... 13,6
+6 - [nome] ... 13,6
 
-7 - Margarida Rosa Andrade Barreto Jorge ... 12,78
+7 - [nome] ... 12,78
 
-8 - Maria Rosário Oliveira Pereira ... 12,44
+8 - [nome] ... 12,44
 
 Concurso interno de acesso limitado para técnico de farmácia de 1.ª classe - aviso n.º 9372/2005 (2.ª série), publicado no Diário da República, 2.ª série, n.º 206, de 26 de Outubro de 2005:
 
-1 - Fernanda Maria Barreira Morais ... 17,3
+1 - [nome] ... 17,3
 
 Concurso interno geral de acesso para técnico de fisioterapia de 1.ª classe - aviso n.º 11 272/2005 (2.ª série), publicado no Diário da República, 2.ª série, n.º 236, de 12 de Dezembro de 2005:
 
-1 - Maritza Flor Domingues Neto ... 17,12
+1 - [nome] ... 17,12
 
 Concurso interno de acesso limitado para técnico de terapia ocupacional de 1.ª classe - aviso n.º 7258/2005 (2.ª série), publicado no Diário da República, 2.ª série, n.º 155, de 12 de Agosto de de 2005:
 
-1 - Estela Maria Júlio Justino ... 16,8
+1 - [nome] ... 16,8
 
 2 de Março de 2006. - O Presidente do Conselho de Administração, Carlos Alberto Raposo de Santana Maia.

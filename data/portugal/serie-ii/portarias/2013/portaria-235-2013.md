@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1692019:por
 title: Portaria n.º 235/2013
 short_title: null
-summary: Concessão da Medalha da Defesa Nacional, de 1.ª classe, ao Major-General Rui Manuel Carlos Clero
+summary: Concessão da Medalha da Defesa Nacional, de 1.ª classe, ao Major-General [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Portaria n.º 235/2013
 
-Louvo o major-general, NIM 03395682, Rui Manuel Carlos Clero, pela forma extraordinariamente competente, leal e empenhada como exerceu as suas funções na Direção-geral de Política de Defesa Nacional no período compreendido entre 1 de abril de 2012 e 15 de fevereiro de 2013.
+Louvo o major-general, NIM [número], [nome], pela forma extraordinariamente competente, leal e empenhada como exerceu as suas funções na Direção-geral de Política de Defesa Nacional no período compreendido entre 1 de abril de 2012 e 15 de fevereiro de 2013.
 
-Durante este período o major-general Rui Clero viu serem congregadas em si um conjunto diversificado de funções decorrentes da recente restruturação da Direção-geral, a que correspondeu com elevada competência e demonstrando excelente conhecimento e domínio das áreas da Segurança e Defesa que, acrescido da grande experiência adquirida numa carreira muito diversificada e exigente, lhe permitiu intervir, com apurada oportunidade e sustentação técnica, nos mais diversos assuntos trabalhados nesta Direção-geral, seja na vertente interna, seja na vertente externa.
+Durante este período o major-general [nome] viu serem congregadas em si um conjunto diversificado de funções decorrentes da recente restruturação da Direção-geral, a que correspondeu com elevada competência e demonstrando excelente conhecimento e domínio das áreas da Segurança e Defesa que, acrescido da grande experiência adquirida numa carreira muito diversificada e exigente, lhe permitiu intervir, com apurada oportunidade e sustentação técnica, nos mais diversos assuntos trabalhados nesta Direção-geral, seja na vertente interna, seja na vertente externa.
 
 Oficial de elevada craveira intelectual e aptidão para bem servir nas mais diferentes circunstâncias, evidenciou ainda uma notável capacidade de análise, espírito crítico e sentido prospetivo, que, aliados à sua disponibilidade, dinamismo e capacidade de trabalho, organização e persistência, refletiram o seu assinalável espírito de Missão e a sua esclarecida noção do dever.
 
-Relevo, como exemplos da inegável qualidade e competência do seu desempenho, a sua participação, em representação do Diretor-geral, em várias reuniões internacionais, a coordenação do apoio aos Gabinetes do Ministro da Defesa Nacional e do Secretário de Estado Adjunto e da Defesa Nacional, em especial na preparação de reuniões internacionais ou visitas oficiais, bem como a gestão interna da Direção-geral de Política de Defesa Nacional e a elaboração de diversos apontamentos e pareceres. Mais recentemente, a preparação da presidência do 5+5 Defesa, que caberá a Portugal no ano de 2013, implicou que o major-general Rui Clero assumisse um papel preponderante na coordenação do processo.
+Relevo, como exemplos da inegável qualidade e competência do seu desempenho, a sua participação, em representação do Diretor-geral, em várias reuniões internacionais, a coordenação do apoio aos Gabinetes do Ministro da Defesa Nacional e do Secretário de Estado Adjunto e da Defesa Nacional, em especial na preparação de reuniões internacionais ou visitas oficiais, bem como a gestão interna da Direção-geral de Política de Defesa Nacional e a elaboração de diversos apontamentos e pareceres. Mais recentemente, a preparação da presidência do 5+5 Defesa, que caberá a Portugal no ano de 2013, implicou que o major-general [nome] assumisse um papel preponderante na coordenação do processo.
 
-A tudo isto, o major-general Rui Clero acrescenta reconhecidas qualidades pessoais e de trato, elevado carácter, sentido de lealdade e correção, sendo respeitado por todos os que com ele trabalharam.
+A tudo isto, o major-general [nome] acrescenta reconhecidas qualidades pessoais e de trato, elevado carácter, sentido de lealdade e correção, sendo respeitado por todos os que com ele trabalharam.
 
-Face ao anteriormente exposto, é muito grato ao Ministro da Defesa Nacional reconhecer e dar público louvor dos serviços que o major-general Rui Clero prestou à Direção-geral de Política de Defesa Nacional, e que revelam elevada competência, extraordinário desempenho e relevantes qualidades pessoais, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Face ao anteriormente exposto, é muito grato ao Ministro da Defesa Nacional reconhecer e dar público louvor dos serviços que o major-general [nome] prestou à Direção-geral de Política de Defesa Nacional, e que revelam elevada competência, extraordinário desempenho e relevantes qualidades pessoais, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º, do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a medalha da defesa nacional, de 1.ª classe, ao major-general Rui Manuel Carlos Clero.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º, do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a medalha da defesa nacional, de 1.ª classe, ao major-general [nome].
 
 21 de março de 2013. - O Ministro da Defesa Nacional, José Pedro Correia de Aguiar-Branco.
 

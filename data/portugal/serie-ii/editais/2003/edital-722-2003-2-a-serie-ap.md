@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -286,7 +288,7 @@ Valongo - Rua de 25 de Abril (junto à entrada do jardim).
 
 a) Freguesia de Avis - 3;
 
-b) Freguesias de Alcórrego, Aldeia Velha, Benavila, Ervedal, Figueira e Barros e Valongo - 1 (em cada freguesia).
+b) Freguesias de Alcórrego, Aldeia Velha, Benavila, Ervedal, [nome] - 1 (em cada freguesia).
 
 2 - A fixação do contingente será feita com uma periodicidade de dois anos e será sempre precedida da audição das entidades representativas do sector.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Aviso (extrato) n.º 22674/2024/2
 
-Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, torno público que foi autorizada a mobilidade na categoria, com efeitos a 01/10/2024, da assistente técnica, Carla Maria Oliveira Catarino, para a Câmara Municipal de Sesimbra, nos termos do artigo 92.º e seguintes da LTFP aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho.
+Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, torno público que foi autorizada a mobilidade na categoria, com efeitos a 01/10/2024, da assistente técnica, [nome], para a Câmara Municipal de Sesimbra, nos termos do artigo 92.º e seguintes da LTFP aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho.
 
 7 de outubro de 2024. - A Vereadora, Maria João Regalo.
 

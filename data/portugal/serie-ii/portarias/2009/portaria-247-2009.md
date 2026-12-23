@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2134862:por
 title: Portaria n.º 247/2009
 short_title: null
-summary: Promoção ao posto de MAJ do MAJG TPAA 059746-F, António José Ferreira Gaspar
+summary: Promoção ao posto de MAJ do MAJG TPAA [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,14 +102,14 @@ Quadro de Oficiais TPAA
 
 Major:
 
-MAJG TPAA 059746- F António José Ferreira Gaspar BA6
+MAJG TPAA [número]- F [nome] BA6
 
 Fica na situação de supranumerário em relação ao respectivo quadro, nos termos da alínea c) do n.º 2 do artigo 174.º do EMFAR.
 
 Conta a antiguidade e os efeitos administrativos desde 28MAI07.
 
-Fica colocado na respectiva lista de antiguidades à esquerda do MAJ TPAA 049744-E Hélio da Silva Mestre.
+Fica colocado na respectiva lista de antiguidades à esquerda do MAJ TPAA [número] [nome].
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-26 de Junho de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+26 de Junho de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

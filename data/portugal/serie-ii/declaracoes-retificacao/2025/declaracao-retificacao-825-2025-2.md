@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:933648942:por
 title: Declaração de Retificação n.º 825/2025/2
 short_title: null
-summary: Declara sem efeito o Aviso n.º 20942/2025/2, de 21 de agosto, referente à contratação do Doutor Diogo Guedes Vidal,
-  na categoria de professor auxiliar, para o Departamento de Ciências Sociais e Gestão.
+summary: Declara sem efeito o Aviso n.º 20942/2025/2, de 21 de agosto, referente à contratação do Doutor [nome], na categoria
+  de professor auxiliar, para o Departamento de Ciências Sociais e Gestão.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração de Retificação n.º 825/2025/2
 
-Para os devidos efeitos, observado o disposto nos n.os2, 5, 6 e 7 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, no uso de competência delegada pelo conselho de administração da Imprensa Nacional-Casa da Moeda, SA, em 1 de março de 2025, e obtido parecer favorável da entidade emitente, declara-se sem efeito o [Aviso n.º 20942/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/20942-2025-932849284), publicado no Diário da República, 2.ª série, n.º 160, de 21 de agosto de 2025, referente à contratação do Doutor Diogo Guedes Vidal, na categoria de professor auxiliar, para o Departamento de Ciências Sociais e Gestão, decorrente de ter sido publicado em duplicado o teor deste ato.
+Para os devidos efeitos, observado o disposto nos n.os2, 5, 6 e 7 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, no uso de competência delegada pelo conselho de administração da Imprensa Nacional-Casa da Moeda, SA, em 1 de março de 2025, e obtido parecer favorável da entidade emitente, declara-se sem efeito o [Aviso n.º 20942/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/20942-2025-932849284), publicado no Diário da República, 2.ª série, n.º 160, de 21 de agosto de 2025, referente à contratação do Doutor [nome], na categoria de professor auxiliar, para o Departamento de Ciências Sociais e Gestão, decorrente de ter sido publicado em duplicado o teor deste ato.
 
 27 de agosto de 2025. - O Diretor da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, SA, Bruno Pereira.
 

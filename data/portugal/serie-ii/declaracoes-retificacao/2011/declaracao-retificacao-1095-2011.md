@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ Declaração de rectificação n.º 1095/2011
 
 Por ter saído com inexactidão a portaria n.º 585/2011, no Diário da República, 2.ª série, n.º 118, de 21 de Junho de 2011, rectifica-se que onde se lê:
 
-«96004002, TEN FZ RC Pedro Alexandre Ramos Afonso Magro
+«[número], TEN FZ RC [nome]
 
-91028052, TEN TSN RC Eduardo José Romão Neves
+[número], TEN TSN RC [nome]
 
-91017062, TEN TSN RC Sónia Alexandra Pereira Godinho»
+[número], TEN TSN RC [nome]»
 
 deve ler-se:
 
-«9600400, 2TEN FZ RC Pedro Alexandre Ramos Afonso Magro.
+«[número], 2TEN FZ RC [nome].
 
-9102805, 2TEN TSN RC Eduardo José Romão Neves.
+[número], 2TEN TSN RC [nome].
 
-9101706, 2TEN TSN RC Sónia Alexandra Pereira Godinho.»
+[número], 2TEN TSN RC [nome].»
 
 21 de Junho de 2011. - O Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

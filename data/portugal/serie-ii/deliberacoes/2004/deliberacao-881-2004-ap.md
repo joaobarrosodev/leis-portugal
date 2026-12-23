@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Deliberação n.º 881/2004 - AP. - Por deliberação do presidente do conselho de administração da Administração Regional de Saúde do Norte de 3 de Março de 2004, foram ratificados os contratos de trabalho a termo certo, celebrados ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde com os profissionais abaixo mencionados e com efeitos às datas que se referem:
 
-Flávio Cláudio Lopes Alves - 29 de Novembro de 2003.
+[nome] - 29 de Novembro de 2003.
 
-Tatiana Sofia da Quinta Vidal Aguiar, técnica de diagnóstico e terapêutica (farmácia) - 2 de Fevereiro de 2004.
+[nome], técnica de diagnóstico e terapêutica (farmácia) - 2 de Fevereiro de 2004.
 
-Elisabete Pereira dos Santos, técnica de diagnóstico e terapêutica (cardiologia) - 2 de Fevereiro de 2004.
+[nome], técnica de diagnóstico e terapêutica (cardiologia) - 2 de Fevereiro de 2004.
 
-Maria Helena Nunes Coelho, auxiliar de apoio e vigilância - 9 de Fevereiro de 2004.
+[nome], auxiliar de apoio e vigilância - 9 de Fevereiro de 2004.
 
-João Miguel Raimundo da Eira, enfermeiro - 11 de Fevereiro de 2004.
+[nome], enfermeiro - 11 de Fevereiro de 2004.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

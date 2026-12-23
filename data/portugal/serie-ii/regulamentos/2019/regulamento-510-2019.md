@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,27 +94,27 @@ validation:
 
 # Regulamento n.º 510/2019
 
-Regulamento Programa Erasmus+
+Regulamento Programa [nome]+
 
-O programa Erasmus+ destina-se a apoiar as atividades de educação, formação, juventude e desporto em todos os setores da aprendizagem ao longo da vida, incluindo o Ensino Superior, Formação Profissional, Educação de Adultos, Ensino Escolar e Atividades para jovens. Este Programa tem como objetivo principal apoiar a criação de um Espaço Europeu de Ensino Superior, reforçando o contributo do ensino superior e do ensino profissional avançado no processo de inovação.
+O programa [nome]+ destina-se a apoiar as atividades de educação, formação, juventude e desporto em todos os setores da aprendizagem ao longo da vida, incluindo o Ensino Superior, Formação Profissional, Educação de Adultos, Ensino Escolar e Atividades para jovens. Este Programa tem como objetivo principal apoiar a criação de um Espaço Europeu de Ensino Superior, reforçando o contributo do ensino superior e do ensino profissional avançado no processo de inovação.
 
-A mobilidade Erasmus+ permite intercâmbios de um semestre, ou de um ano letivo em universidades europeias, com reconhecimento imediato dos créditos realizados e com possibilidade de aceder a uma Bolsa da Comissão Europeia, calculada de acordo com a duração e destino da estadia.
+A mobilidade [nome]+ permite intercâmbios de um semestre, ou de um ano letivo em universidades europeias, com reconhecimento imediato dos créditos realizados e com possibilidade de aceder a uma Bolsa da Comissão Europeia, calculada de acordo com a duração e destino da estadia.
 
-Neste âmbito, foi aprovado o presente regulamento que define as regras de funcionamento administrativo e académico do programa Erasmus+ na Faculdade de Direito da Universidade Nova de Lisboa (discutido em Conselho Pedagógico e aprovado pelo Conselho Científico da Faculdade de Direito da Universidade Nova de Lisboa, em 20 de fevereiro de 2019).
+Neste âmbito, foi aprovado o presente regulamento que define as regras de funcionamento administrativo e académico do programa [nome]+ na Faculdade de Direito da Universidade Nova de Lisboa (discutido em Conselho Pedagógico e aprovado pelo Conselho Científico da Faculdade de Direito da Universidade Nova de Lisboa, em 20 de fevereiro de 2019).
 
 ### Capítulo I — Organização
 
 ###### Artigo 1.º — Objeto
 
-1 - O presente regulamento define as regras de funcionamento administrativo e académico do programa Erasmus+ da Nova Direito.
+1 - O presente regulamento define as regras de funcionamento administrativo e académico do programa [nome]+ da Nova Direito.
 
-2 - O programa Erasmus+ é um programa de ensino e formação da União Europeia (EU), que promove, ao nível do ensino superior, mobilidades de estudantes, pessoal docente e pessoal não docente.
+2 - O programa [nome]+ é um programa de ensino e formação da União Europeia (EU), que promove, ao nível do ensino superior, mobilidades de estudantes, pessoal docente e pessoal não docente.
 
 ###### Artigo 2.º — Coordenação
 
-1 - O programa Erasmus+ da Nova Direito é dirigido por um coordenador nomeado pelo diretor da Nova Direito.
+1 - O programa [nome]+ da Nova Direito é dirigido por um coordenador nomeado pelo diretor da Nova Direito.
 
-2 - Para além de dirigir as atividades do Gabinete Erasmus, ao Coordenador Erasmus compete designadamente:
+2 - Para além de dirigir as atividades do Gabinete [nome], ao [nome] compete designadamente:
 
 a) Aprovar planos de estudos e contratos de estudos (Learning Agreements);
 
@@ -122,19 +124,19 @@ c) Acompanhar docentes em mobilidade na Nova Direito;
 
 d) Homologar propostas de seriação e seleção de estudantes, pessoal docente e pessoal não docente;
 
-e) Homologar propostas de atribuição de bolsas Erasmus;
+e) Homologar propostas de atribuição de bolsas [nome];
 
-3 - O mandato do coordenador Erasmus cessa com o fim do mandato do diretor da Nova Direito ou, a qualquer momento, por renúncia ou a pedido do diretor da Nova Direito.
+3 - O mandato do coordenador [nome] cessa com o fim do mandato do diretor da Nova Direito ou, a qualquer momento, por renúncia ou a pedido do diretor da Nova Direito.
 
 ###### Artigo 3.º — Gestão Administrativa
 
-A gestão administrativa do programa Erasmus é da responsabilidade do Gabinete Erasmus da Nova Direito, a quem compete designadamente:
+A gestão administrativa do programa [nome] é da responsabilidade do Gabinete [nome], a quem compete designadamente:
 
-a) Proceder à abertura de candidaturas ao Programa Erasmus;
+a) Proceder à abertura de candidaturas ao Programa [nome];
 
 b) Elaborar propostas de seriação e seleção de estudantes, pessoal docente e pessoal não docente, aplicando os critérios previstos no presente regulamento;
 
-c) Elaborar propostas de atribuição de bolsas Erasmus, aplicando os critérios de seriação previstos no presente regulamento;
+c) Elaborar propostas de atribuição de bolsas [nome], aplicando os critérios de seriação previstos no presente regulamento;
 
 d) Coadjuvar os estudantes na elaboração de planos de estudos iniciais e de contratos de estudos (Learning Agreements);
 
@@ -166,23 +168,23 @@ g) Enviar o certificado de registo académico (Transcript of Records) emitido pe
 
 4 - Uma vez concluída a primeira fase, é aberta uma segunda fase à qual pode concorrer qualquer estudante da Nova Direito.
 
-5 - Caso não tenham sido atribuídas a totalidade das bolsas Erasmus+ para mobilidade de estudos, o coordenador Erasmus pode decidir abrir nova fase de candidaturas.
+5 - Caso não tenham sido atribuídas a totalidade das bolsas [nome]+ para mobilidade de estudos, o coordenador [nome] pode decidir abrir nova fase de candidaturas.
 
 ###### Artigo 6.º — Processo de candidatura a mobilidade para estágios no âmbito do Erasmus+
 
-1 - A candidatura a mobilidade para estágios é apresentada diretamente junto do Gabinete Erasmus, devendo ser instruída com documento comprovativo da aceitação do estágio pela entidade de acolhimento e o plano de estágio.
+1 - A candidatura a mobilidade para estágios é apresentada diretamente junto do Gabinete [nome], devendo ser instruída com documento comprovativo da aceitação do estágio pela entidade de acolhimento e o plano de estágio.
 
 2 - As bolsas de mobilidade para estágio são atribuídas de acordo com a ordem de chegada dos pedidos de mobilidade.
 
 ###### Artigo 7.º — Processo de candidatura a mobilidade de estudos
 
-1 - A candidatura a mobilidades de estudos é apresentada junto do Gabinete Erasmus.
+1 - A candidatura a mobilidades de estudos é apresentada junto do Gabinete [nome].
 
 2 - A candidatura é feita online no sítio da internet através do preenchimento de um formulário de candidatura.
 
-3 - Os estudantes devem indicar, por ordem de preferência, quatro universidades de destino que constem da listagem que foi divulgada no edital publicado pelo Gabinete Erasmus.
+3 - Os estudantes devem indicar, por ordem de preferência, quatro universidades de destino que constem da listagem que foi divulgada no edital publicado pelo Gabinete [nome].
 
-4 - Desistências devem ser comunicadas de imediato ao Gabinete Erasmus e, se tal for o caso, à universidade de destino.
+4 - Desistências devem ser comunicadas de imediato ao Gabinete [nome] e, se tal for o caso, à universidade de destino.
 
 ###### Artigo 8.º — Seriação
 
@@ -194,7 +196,7 @@ g) Enviar o certificado de registo académico (Transcript of Records) emitido pe
 
 ###### Artigo 9.º — Aceitação dos estudantes colocados pelas universidades de acolhimento
 
-O Gabinete Erasmus desenvolve todos os esforços para obter a aceitação formal dos estudantes colocados pelas universidades de acolhimento.
+O Gabinete [nome] desenvolve todos os esforços para obter a aceitação formal dos estudantes colocados pelas universidades de acolhimento.
 
 ###### Artigo 10.º — Candidatura às universidades de acolhimento
 
@@ -208,13 +210,13 @@ c) Contrato de estudos (Learning Agreement) com um mínimo de 20, 30 ou 60 ECTS,
 
 ###### Artigo 11.º — Alterações ao plano de estudos e prorrogação das mobilidades de estudo
 
-1 - Durante a mobilidade de estudos, apenas são aceites alterações ao plano de estudos inicial autorizadas pelo coordenador Erasmus.
+1 - Durante a mobilidade de estudos, apenas são aceites alterações ao plano de estudos inicial autorizadas pelo coordenador [nome].
 
-2 - A prorrogação de mobilidade de estudos depende da aprovação pelo Coordenador Erasmus do plano de estudo revisto e do novo contrato de estudos (Learning Agreement).
+2 - A prorrogação de mobilidade de estudos depende da aprovação pelo [nome] do plano de estudo revisto e do novo contrato de estudos (Learning Agreement).
 
 ###### Artigo 12.º — Declaração de estadia
 
-Finda a mobilidade, os estudantes têm até 30 dias para entregar no Gabinete Erasmus a declaração de estadia emitida pela universidade de acolhimento.
+Finda a mobilidade, os estudantes têm até 30 dias para entregar no Gabinete [nome] a declaração de estadia emitida pela universidade de acolhimento.
 
 ###### Artigo 13.º — Atribuição de bolsas
 
@@ -236,7 +238,7 @@ c) outros estudantes.
 
 ###### Artigo 14.º — Reconhecimento de créditos, equivalências e classificações
 
-1 - O reconhecimento de créditos e classificações é efetuado por uma comissão composta pelo Coordenador Erasmus e por dois outros membros nomeados pelo Conselho Científico da Nova Direito.
+1 - O reconhecimento de créditos e classificações é efetuado por uma comissão composta pelo [nome] e por dois outros membros nomeados pelo Conselho Científico da Nova Direito.
 
 2 - Às unidades curriculares realizadas com aproveitamento pelo estudante na universidade de acolhimento podem ser reconhecidos créditos e classificações se constarem do contrato de mobilidade (Learning Agreement) e do certificado de registo académico (Transcript of Records).
 
@@ -246,11 +248,11 @@ c) outros estudantes.
 
 5 - Às unidades curriculares realizadas na universidade de acolhimento são conferidos os créditos ECTS atribuídos pela universidade de acolhimento, salvo no caso de equivalências a disciplinas obrigatórias e de opção restrita, que apenas podem ser reconhecidas se preencherem o número de ECTS previstos na Nova Direito, devendo o eventual excesso ser dada equivalência como unidade curricular de opção livre.
 
-6 - No histórico do estudante consta a referência à frequência das disciplinas realizadas no Programa Erasmus+, bem como a menção das disciplinas a que estas correspondem na Nova Direito.
+6 - No histórico do estudante consta a referência à frequência das disciplinas realizadas no Programa [nome]+, bem como a menção das disciplinas a que estas correspondem na Nova Direito.
 
-7 - Ao estudante admitido no programa Erasmus+ que termine a licenciatura num número de semestre não superior a oito é aplicável, para efeitos de classificação final da licenciatura, a bonificação prevista no art. 33.º, n.º 6, do regulamento do primeiro ciclo de estudos na Nova Direito.
+7 - Ao estudante admitido no programa [nome]+ que termine a licenciatura num número de semestre não superior a oito é aplicável, para efeitos de classificação final da licenciatura, a bonificação prevista no art. 33.º, n.º 6, do regulamento do primeiro ciclo de estudos na Nova Direito.
 
-8 - As classificações das unidades curriculares efetuadas obtidas no programa Erasmus são tidas em conta no cálculo da média do curso da Nova Direito, nos termos das normas de conversão legais aplicáveis.
+8 - As classificações das unidades curriculares efetuadas obtidas no programa [nome] são tidas em conta no cálculo da média do curso da Nova Direito, nos termos das normas de conversão legais aplicáveis.
 
 9 - Não podem ser reconhecidas unidades curriculares feitas em mobilidade com um conteúdo programático semelhante às que o estudante tenha concluído na Nova Direito.
 
@@ -278,21 +280,21 @@ As candidaturas para bolsas de mobilidade para missões de ensino (mobility staf
 
 ###### Artigo 19.º — Processo de candidatura
 
-1 - A candidatura ao programa Erasmus é apresentada junto do Gabinete Erasmus.
+1 - A candidatura ao programa [nome] é apresentada junto do Gabinete [nome].
 
 2 - A candidatura é feita online no sítio da internet através do preenchimento de um formulário de candidatura.
 
-3 - Desistências devem ser comunicadas de imediato ao Gabinete Erasmus e, se tal for o caso, à universidade de destino.
+3 - Desistências devem ser comunicadas de imediato ao Gabinete [nome] e, se tal for o caso, à universidade de destino.
 
 ###### Artigo 20.º — Seriação
 
 1 - As candidaturas são seriadas em função dos seguintes critérios:
 
-a) Coordenador Erasmus
+a) [nome]
 
-b) Funcionário do Gabinete Erasmus;
+b) Funcionário do Gabinete [nome];
 
-c) Menor número de bolsas Erasmus atribuídas;
+c) Menor número de bolsas [nome] atribuídas;
 
 d) Maior antiguidade na Nova Direito.
 

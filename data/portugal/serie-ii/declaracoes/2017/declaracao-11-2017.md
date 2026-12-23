@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ Reunião de 16 de janeiro de 2017
 
 «PONTO 22 - 551/17 - ALTERAÇÃO DO PLANO DIRETOR MUNICIPAL POR ADAPTAÇÃO AO PROT OVT
 
-Da Técnica Superior, Dr.ª Sandra Santos, da Divisão de Gestão Urbanística e Obras, foi presente a seguinte informação relativa à alteração do PDM por adaptação ao PROT OVT:
+Da Técnica Superior, Dr.ª [nome], da Divisão de Gestão Urbanística e Obras, foi presente a seguinte informação relativa à alteração do PDM por adaptação ao PROT OVT:
 
 'Decorrente da entrada em vigor a 01/11/2009 do Plano Regional de Ordenamento do Território do Oeste e Vale do Tejo (PROTOVT) e do que dispõe o n.º 8 da Resolução de Conselho de Ministros n.º 64-A/2009, com as alterações introduzidas pela Declaração de Retificação n.º 71-a/2009, propõe-se que a necessária alteração por adaptação do Plano Diretor Municipal do Entroncamento se proceda nos termos que se apresentam e anexo.
 

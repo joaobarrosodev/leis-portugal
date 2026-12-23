@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1172446:por
 title: Portaria n.º 392/2010
 short_title: null
-summary: Passagem à situação de reserva do MAJ SAM NIM 51085911, José Duarte Simões Moura
+summary: Passagem à situação de reserva do MAJ SAM NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ validation:
 
 # Portaria n.º 392/2010
 
-Manda o Chefe do Estado-Maior do Exército que o MAJ SAM NIM 51085911 José Duarte Simões Moura, tenha a situação que a seguir lhe vai indicada:
+Manda o Chefe do Estado-Maior do Exército que o MAJ SAM NIM [número] [nome], tenha a situação que a seguir lhe vai indicada:
 
 Passagem à situação de reserva nos termos da alínea a) do Artigo 167.º do EMFAR [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423) de 24 de Janeiro), devendo ser considerado nesta situação desde 22 de Outubro de 1996.
 
-18 de Maio de 2010. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Director de Administração de Recursos Humanos, Luís Filipe Tavares Nunes, COR TIR INF.
+18 de Maio de 2010. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Director de Administração de Recursos Humanos, [nome], COR TIR INF.
 
 203331913

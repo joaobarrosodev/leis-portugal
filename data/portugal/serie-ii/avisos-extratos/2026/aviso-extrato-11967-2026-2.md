@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1124912015:por
 title: Aviso (extrato) n.º 11967/2026/2
 short_title: null
-summary: Exoneração de adjunta da diretora do Agrupamento de Escolas Francisco de Arruda.
+summary: Exoneração de adjunta da diretora do Agrupamento de Escolas [nome].
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,9 +89,9 @@ validation:
 
 # Aviso (extrato) n.º 11967/2026/2
 
-Exoneração de Adjunta da Diretora do Agrupamento de Escolas Francisco de Arruda
+Exoneração de Adjunta da Diretora do Agrupamento de Escolas [nome]
 
-Ao abrigo do disposto na alínea b), do n.º 1, do artigo 289.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, por meu despacho e com efeitos a doze de abril de 2025, exonero do cargo de Adjunta da Diretora do Agrupamento de Escolas Francisco de Arruda, em Lisboa, a docente do Quadro de Agrupamento, Prof.ª Ana Rita dos Santos Pereira Lourenço, Grupo de Recrutamento 110.
+Ao abrigo do disposto na alínea b), do n.º 1, do artigo 289.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, por meu despacho e com efeitos a doze de abril de 2025, exonero do cargo de Adjunta da Diretora do Agrupamento de Escolas [nome], em Lisboa, a docente do Quadro de Agrupamento, Prof.ª [nome], Grupo de Recrutamento 110.
 
 14 de maio de 2026. - A Diretora, Lília Gomes Aguiar.
 

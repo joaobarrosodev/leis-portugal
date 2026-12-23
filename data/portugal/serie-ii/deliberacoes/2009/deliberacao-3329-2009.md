@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -546,7 +548,7 @@ Cemitério.
 
 Electricidade;
 
-Carpintaria e Pintura;
+[nome];
 
 Serralharia Civil;
 
@@ -2032,7 +2034,7 @@ h) Propor a renovação e medidas de rentabilização dos equipamentos utilizado
 
 i) Exercer as demais funções que lhe forem cometidas por lei, norma, regulamento, deliberação, despacho ou determinação superior.
 
-7.2 - O Serviço de Carpintaria e Pintura, integrado no SPAO, tem as seguintes funções genéricas:
+7.2 - O Serviço de [nome], integrado no SPAO, tem as seguintes funções genéricas:
 
 a) Executar os trabalhos especializados de carpintaria e pintura;
 

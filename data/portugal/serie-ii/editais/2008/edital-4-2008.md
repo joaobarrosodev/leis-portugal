@@ -4,7 +4,7 @@ id: pt:dre:1954864:por
 title: Edital n.º 4/2008
 short_title: null
 summary: Discussão pública de alteração do loteamento com o alvará n.º 08/85 do processo n.º 6304/06 em nome de CAROS - Construções
-  António Rosa, Lda.
+  [nome], Lda.
 jurisdiction: portugal
 territory: null
 document_type: edital
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Alteração de operação de loteamento - Discussão pública
 
-Torna-se público que, em cumprimento do disposto no n.º 2 do artigo 27.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, com a redacção dada pelo [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho, decorrerá um período de discussão pública sobre o pedido de alteração da licença de operação de loteamento, registada na Câmara Municipal da Maia sob o n.º 6304 em 01.08.2006 em nome de CAROS - Construções António Rosa, Lda., proprietário do lote 5, do loteamento titulado pelo alvará n.º 08/85 localizado na Rua Isolino Domingues da Silva, freguesia de Vila Nova da Telha, com a duração de 15 dias e início 8 dias após a data de publicação do presente edital no Diário da República.
+Torna-se público que, em cumprimento do disposto no n.º 2 do artigo 27.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, com a redacção dada pelo [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho, decorrerá um período de discussão pública sobre o pedido de alteração da licença de operação de loteamento, registada na Câmara Municipal da Maia sob o n.º 6304 em 01.08.2006 em nome de CAROS - Construções [nome], Lda., proprietário do lote 5, do loteamento titulado pelo alvará n.º 08/85 localizado na Rua Isolino Domingues da Silva, freguesia de Vila Nova da Telha, com a duração de 15 dias e início 8 dias após a data de publicação do presente edital no Diário da República.
 
 Para os devidos efeitos, o projecto da operação de loteamento, acompanhado da informação técnica elaborada pelos serviços municipais, estará à disposição para quem o pretenda consultar nos Serviços Administrativos de Obras Particulares e Loteamentos desta Câmara Municipal.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 1298/2002 - AP. - Por deliberação de 12 de Dezembro de 2001
 
 Centro de Saúde de Aldoar:
 
-Luísa Catarina Faria Pinto de Almeida - início em 30 de Abril de 2002.
+[nome] - início em 30 de Abril de 2002.
 
 Centro de Saúde de Paranhos:
 
-Nuno Filipe Dias Pereira Inácio - início em 7 de Maio de 2002.
+[nome] - início em 7 de Maio de 2002.
 
 9 de Maio de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

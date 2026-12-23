@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1322,7 +1324,7 @@ b) Consideram-se "árvores insubstituíveis", aquelas em que a transplantação 
 
 3 - Uma árvore é considerada perigosa se apresenta defeitos estruturais que podem causar a rutura de partes ou a sua queda, provocando danos em pessoas, animais ou bens. A gestão do risco de rutura e queda contempla o estabelecimento de um Plano de Gestão do Risco associado a árvores (PGR), que deverá integrar os Planos de Plantação e Manutenção do Arvoredo.
 
-4 - A avaliação da estabilidade mecânica de cada exemplar deve ser conduzida através avaliação visual da árvore (Visual Treme Acesamente - VTA). Este método permite verificar defeitos estruturais, sintomas e danos de pragas e doenças, ao nível da copa, do tronco e do sistema radicular.
+4 - A avaliação da estabilidade mecânica de cada exemplar deve ser conduzida através avaliação visual da árvore (Visual [nome] - VTA). Este método permite verificar defeitos estruturais, sintomas e danos de pragas e doenças, ao nível da copa, do tronco e do sistema radicular.
 
 5 - A avaliação deve ser apresentada sob a forma de relatório escrito, acompanhado de ficheiro informático a introduzir na plataforma informática.
 
@@ -1818,7 +1820,7 @@ Promover o bom estado fitossanitário e biomecânico das árvores, a alcançar a
 
 Estabelecer um processo sistemático e regular de monitorização do arvoredo, que divida a área onde as árvores se inserem em zonas de risco, consoante a tipologia do uso e a frequência de utilização do espaço, defina métodos e cronogramas de avaliação da estabilidade mecânica e do risco de rutura de acordo com as zonas de risco, e implemente ações corretivas de forma atempada, oportuna e sustentável.
 
-A avaliação visual da árvore (Visual Treme Acesamente - VTA).
+A avaliação visual da árvore (Visual [nome] - VTA).
 
 É o método mais antigo, simples e tecnicamente expedito para avaliar árvores, permitindo a análise sistemática de defeitos estruturais, sintomas e danos de pragas e doenças, ao nível da copa, do tronco e do sistema radicular.
 

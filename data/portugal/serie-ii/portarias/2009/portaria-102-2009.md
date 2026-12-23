@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Considerando que, por razões de interesse público, o Governo acordou com os op
 
 Assim, ao abrigo do n.º 2 do artigo 45.º da [Lei n.º 91/2001](https://diariodarepublica.pt/dr/detalhe/lei/91-2001-516051), com as alterações introduzidas pela [Lei n.º 48/2004](https://diariodarepublica.pt/dr/detalhe/lei/48-2004-479597), de 24 de Agosto, manda o Governo, pelo Ministro de Estado e das Finanças e pelo Ministro das Obras Públicas, Transportes e Comunicações, o seguinte:
 
-1.º Os encargos resultantes do acordo celebrado entre o Estado e os operadores de transporte públicos e privados da área metropolitana do Porto - TIP - Transportes Intermodais do Porto, ACE, Sociedade de Transportes Colectivos do Porto, S. A. (STCP), Metro do Porto, S. A., CP - Caminhos de Ferro Portugueses, E. P. (CP-Porto), Resende - Actividades Turísticas, S. A., Espírito Santo, Autocarros de Gaia, designação comercial de J. Espírito Santo & Irmãos, Lda., ValpiBUS, S. A., e Maia Transportes, designação comercial do operador António da Silva Cruz & Filhos, Lda. - não deverão exceder relativamente a cada ano económico as seguintes importâncias, às quais acresce IVA à taxa legal em vigor:
+1.º Os encargos resultantes do acordo celebrado entre o Estado e os operadores de transporte públicos e privados da área metropolitana do Porto - TIP - Transportes Intermodais do Porto, ACE, Sociedade de Transportes Colectivos do Porto, S. A. (STCP), Metro do Porto, S. A., CP - Caminhos de Ferro Portugueses, E. P. (CP-Porto), Resende - Actividades Turísticas, S. A., Espírito Santo, Autocarros de Gaia, designação comercial de J. Espírito Santo & Irmãos, Lda., ValpiBUS, S. A., e Maia Transportes, designação comercial do operador [nome] & Filhos, Lda. - não deverão exceder relativamente a cada ano económico as seguintes importâncias, às quais acresce IVA à taxa legal em vigor:
 
 2006 - (euro) 188 917,20;
 

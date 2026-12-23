@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Assim, ao abrigo da alínea a) do n.º 1 do artigo 18.º da Lei Orgânica de Bas
 
 4 - O presente despacho produz efeitos a partir da data da sua publicação no Diário da República.
 
-28 de novembro de 2023. - O Chefe do Estado-Maior da Força Aérea, João Guilherme Rosado Cartaxo Alves, General,
+28 de novembro de 2023. - O Chefe do Estado-Maior da Força Aérea, [nome], General,
 
 ## ANEXO — Regulamento de Nomeações e Colocações dos Militares da Força Aérea (RNCMFA)
 

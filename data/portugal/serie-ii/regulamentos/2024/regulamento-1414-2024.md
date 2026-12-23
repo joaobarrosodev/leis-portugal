@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Luísa Maria Neves Salgueiro, Presidente da Câmara Municipal de Matosinhos, ao 
 
 Assim, nos termos e para os efeitos do disposto nos artigos 139.º e 140.º do CPA, publica-se em anexo a versão final do Regulamento da Taxa Municipal Turística do Município de Matosinhos, que entrará em vigor no dia 1 de janeiro de 2025, podendo ser consultado no site institucional do Município em www.cm-matosinhos.pt, assim como no Boletim Municipal.
 
-E eu, Ana Cristina Freitas Moreira, Diretora do Departamento Jurídico, subscrevi o presente aviso.
+E eu, [nome], Diretora do Departamento Jurídico, subscrevi o presente aviso.
 
 2 de dezembro de 2024. - A Presidente da Câmara, Dr.ª Luísa Salgueiro.
 
@@ -760,7 +762,7 @@ Amostra de atividades culturais realizadas em Matosinhos, e respetivos visitante
 | Biblioteca Municipal Florbela Espanca | 80.000 | Ateliês regulares e esporádicos/sazonais, lançamento de livros, exposições, dias comemorativas, eventos anuais de cariz internacional (Festa da Poesia, Literatura em Viagem, etc.) |
 | Biblioteca Municipal de S. Mamede Infesta | 15.000 | Encontros com escritores, exposições, Hora do conto, oficinas de criatividade, ateliês sazonais, comemoração de efemérides ligadas ao livro, à leitura e às bibliotecas |
 | Cine Teatro constantino Nery | 15.000 | Teatro, concertos, espetáculos musicais variados, bailado, dança, poesia, leituras encenadas, conferências, lançamento de livros, apresentação de filmes, visitas guiadas, ateliês de verão, espetáculos dedicados às escolas, exposições e outros. (Nota: poderão ser cedidas as instalações a outrem para realização desta tipologia de eventos) |
-| Museu da Quinta de Santiago | 22.507 | Exposições artísticas e atividades culturais e educativas, no edifício e nos jardins da Quinta; Conferência e workshops no Espaço Irene Vilar |
+| Museu da Quinta de Santiago | 22.507 | Exposições artísticas e atividades culturais e educativas, no edifício e nos jardins da Quinta; Conferência e workshops no Espaço [nome] |
 | Casa do Design | 5.000 | Exposições, ateliês, conferências e debates |
 | Museu da Memória de Matosinhos | 11.082 | Exposições artísticas e atividades culturais e educativas, no edifício e nos jardins do Palacete de Trevões; Conferências e apresentações diversa no auditório do museu |
 | Casa da Quinta do Parque Ecológico do Monte de S. Brás | 20.000 | Programas ambientais (hortas, viveiros, rios, floresta, etc.), oficinas regulares e esporádicas/sazonais, visitas guiadas, exposições, dias comemorativas, seminários, eventos anuais de cariz ambiental |
@@ -776,7 +778,7 @@ Fonte: EY-Parthenon, com base em elementos não oficiais disponibilizados pela C
 
 (2) World Travel & Tourism Council (2023), Economic Impact Research.
 
-(3) Excluindo IVA, taxas e serviços (por exemplo refeições e lavandaria).
+(3) [nome], taxas e serviços (por exemplo refeições e lavandaria).
 
 (4) Perspetiva-se a sua implementação entre o final de 2023 e o início de 2024.
 

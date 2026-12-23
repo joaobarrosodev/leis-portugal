@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,24 +86,24 @@ validation:
 
 Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa, proferida na sua reunião de 9 de Janeiro de 2007, foram nomeados os seguintes enfermeiros:
 
-Maria Isabel dos Santos Ribeiro, enfermeira graduada, escalão 1, índice 128, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 1, índice 153, do mesmo quadro de pessoal com produção de efeitos à data de aceitação da nomeação.
+[nome], enfermeira graduada, escalão 1, índice 128, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 1, índice 153, do mesmo quadro de pessoal com produção de efeitos à data de aceitação da nomeação.
 
-Maria de Fátima Santos Baptista Gomes, enfermeira graduada, escalão 3, índice 155, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 2, índice 160, do mesmo quadro de pessoal com produção de efeitos à data de aceitação da nomeação.
+[nome], enfermeira graduada, escalão 3, índice 155, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 2, índice 160, do mesmo quadro de pessoal com produção de efeitos à data de aceitação da nomeação.
 
-Ana Maria Frias da Silvas Coutinho Veiga, enfermeira graduada, escalão 6, índice 195, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 5, índice 205, do mesmo quadro de pessoal com produção de efeitos à data de aceitação da nomeação.
+[nome], enfermeira graduada, escalão 6, índice 195, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 5, índice 205, do mesmo quadro de pessoal com produção de efeitos à data de aceitação da nomeação.
 
-Paula Cristina do Carmo Pereira, enfermeira graduada, escalão 2, índice 140, com nomeação definitiva do quadro de pessoal do Hospital de D. Estefânia para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 1, índice 153, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, com produção de efeitos à data de aceitação da nomeação.
+[nome], enfermeira graduada, escalão 2, índice 140, com nomeação definitiva do quadro de pessoal do Hospital de D. Estefânia para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 1, índice 153, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, com produção de efeitos à data de aceitação da nomeação.
 
-Jofrina Zinaenda Patrício, enfermeira graduada, escalão 3, índice 155, com nomeação definitiva do quadro de pessoal do Centro Hospitalar de Coimbra - para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 2, índice 160, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, com produção de efeitos à data de aceitação da nomeação.
+[nome], enfermeira graduada, escalão 3, índice 155, com nomeação definitiva do quadro de pessoal do Centro Hospitalar de Coimbra - para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 2, índice 160, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, com produção de efeitos à data de aceitação da nomeação.
 
-Maria João Jacinto Guerra, enfermeira graduada, escalão 2, índice 140, com nomeação definitiva do quadro de pessoal da administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto - para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 1, índice 153, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, com produção de efeitos à data de aceitação da nomeação.
+[nome], enfermeira graduada, escalão 2, índice 140, com nomeação definitiva do quadro de pessoal da administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto - para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 1, índice 153, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, com produção de efeitos à data de aceitação da nomeação.
 
-Isabel Maria Lopes Rosa, enfermeira graduada, escalão 2, índice 140, com nomeação definitiva do quadro de pessoal do Hospital de Curry Cabral - para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 1, índice 153, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, com produção de efeitos à data de aceitação da nomeação.
+[nome], enfermeira graduada, escalão 2, índice 140, com nomeação definitiva do quadro de pessoal do Hospital de Curry Cabral - para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 1, índice 153, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, com produção de efeitos à data de aceitação da nomeação.
 
-Mafalda Isabel da Silva Tristão Manauté, enfermeira graduada, escalão 2, índice 140, com nomeação definitiva do quadro de pessoal do Hospital de Santa Maria - para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 1, índice 153, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, com produção de efeitos à data de aceitação da nomeação.
+[nome], enfermeira graduada, escalão 2, índice 140, com nomeação definitiva do quadro de pessoal do Hospital de Santa Maria - para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 1, índice 153, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, com produção de efeitos à data de aceitação da nomeação.
 
-Marco António Ramos Patinha da Costa, enfermeiro graduado, escalão 1, índice 128, com nomeação definitiva do quadro de pessoal da Direcção-Geral dos Serviços Prisionais - para a categoria de enfermeiro especialista em saúde materna e obstétrica, escalão1, índice 153, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, com produção de efeitos à data de aceitação da nomeação.
+[nome], enfermeiro graduado, escalão 1, índice 128, com nomeação definitiva do quadro de pessoal da Direcção-Geral dos Serviços Prisionais - para a categoria de enfermeiro especialista em saúde materna e obstétrica, escalão1, índice 153, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, com produção de efeitos à data de aceitação da nomeação.
 
-César Augusto Cardona Crespo Sequeira Calado, enfermeiro graduado, escalão 3, índice 155, com nomeação definitiva do quadro de pessoal da administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Setúbal - para a categoria de enfermeiro especialista em saúde materna e obstétrica, escalão 2, índice 160, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, com produção de efeitos à data de aceitação da nomeação.
+[nome], enfermeiro graduado, escalão 3, índice 155, com nomeação definitiva do quadro de pessoal da administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Setúbal - para a categoria de enfermeiro especialista em saúde materna e obstétrica, escalão 2, índice 160, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, com produção de efeitos à data de aceitação da nomeação.
 
 10 de Janeiro de 2007. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

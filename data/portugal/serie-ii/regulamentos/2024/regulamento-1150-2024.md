@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -935,7 +937,7 @@ O presente Regulamento e Tabelas de Taxas entram em vigor 15 dias após a sua pu
 | 5.1 | Aluguer do tanque de 16 metros (inclui 2 professores) - 90 minutos | 119,15 € |
 | 5.2 | Aluguer de 2 pistas do tanque de 25 m (inclui 2 professores) - 90 minutos | 112,85 € |
 | 6 | Aluguer de touca | 0,60 € |
-|  | SECÇÃO IIIPAVILHÃO DESPORTIVO MUNICIPAL DR. JOÃO ROCHA |  |
+|  | SECÇÃO IIIPAVILHÃO DESPORTIVO MUNICIPAL DR. [nome] |  |
 | 1 | Taxa de utilização - valor por hora |  |
 | 1.1 | Aluguer do recinto principal | 35,35 € |
 | 1.2 | Aluguer do Ginásio | 12,90 € |

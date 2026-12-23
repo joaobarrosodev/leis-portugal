@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,19 +150,19 @@ c) Três exemplares do curriculum vitae.
 
 9 - Constituição do júri:
 
-Presidente - José Joaquim Penedos Amendoeira Martins, vice-presidente da Escola Superior de Enfermagem de Santarém.
+Presidente - [nome], vice-presidente da Escola Superior de Enfermagem de Santarém.
 
 Vogais efectivos:
 
-Pedro Maria Nogueira Carvalho, secretário da Escola Superior de Enfermagem de Santarém.
+[nome], secretário da Escola Superior de Enfermagem de Santarém.
 
-Abílio José Meneses Dias, técnico profissional especialista da Câmara Municipal de Torres Novas.
+[nome], técnico profissional especialista da Câmara Municipal de Torres Novas.
 
 Vogais suplentes:
 
-Dr.ª Arnaldina Isabel Oliveira Baeta, técnica superior de 1.ª classe de BD da Escola Superior de Gestão de Santarém.
+Dr.ª [nome], técnica superior de 1.ª classe de BD da Escola Superior de Gestão de Santarém.
 
-Maria Albertina Maçarico Pedro da Silva, chefe de repartição da Escola Superior de Enfermagem de Santarém.
+[nome], chefe de repartição da Escola Superior de Enfermagem de Santarém.
 
 9.1 - O 1.º vogal efectivo substitui o presidente do júri nas suas faltas e impedimentos.
 

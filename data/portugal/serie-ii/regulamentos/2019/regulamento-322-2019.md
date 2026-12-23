@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -336,7 +338,7 @@ Artigo 8.º
 
 [...]
 
-1 - A Entidade Gestora dispõe de canais de comunicação institucionais para os utilizadores municipais, de um local de atendimento ao público e de serviço de atendimento telefónico - pelos números 261 86 52 34 ou 913 005 753 (Ecocentro da Ericeira) e 21 005 63 60 (Ecoparque da Abrunheira) ou pela Linha Verde n.º 800 206 759 - através do qual os utilizadores municipais e particulares a podem contactar diretamente. Dispõe ainda, para contacto indireto, do seguinte endereço eletrónico residuos@tratolixo.pt.
+1 - A Entidade Gestora dispõe de canais de comunicação institucionais para os utilizadores municipais, de um local de atendimento ao público e de serviço de atendimento telefónico - pelos números 261 86 52 34 ou [número] (Ecocentro da Ericeira) e 21 005 63 60 (Ecoparque da Abrunheira) ou pela Linha Verde n.º 800 206 759 - através do qual os utilizadores municipais e particulares a podem contactar diretamente. Dispõe ainda, para contacto indireto, do seguinte endereço eletrónico [número].
 
 2 - O atendimento aos utilizadores municipais e particulares é efetuado no horário de funcionamento dos Ecocentros.
 
@@ -670,7 +672,7 @@ Legenda:
 
 10, 11, 12 e 13 - Posição Livre (reserva).
 
-14 - Poliestireno Expandido (tipo esferovite).
+14 - [nome] (tipo esferovite).
 
 15 - Metais/Sucatas.
 
@@ -724,7 +726,7 @@ Legenda:
 
 11 - Óleos Alimentares Usados (OAU)/Óleos Minerais Usados (OU)/Materiais Contaminados.
 
-12 - Poliestireno Expandido (tipo esferovite).
+12 - [nome] (tipo esferovite).
 
 13 - Resíduos Elétricos e Eletrónicos (REEE), Pilhas e Acumuladores (P&A), Roupas.
 
@@ -960,7 +962,7 @@ Artigo 8.º
 
 Atendimento ao público
 
-1 - A Entidade Gestora dispõe de canais de comunicação institucionais para os utilizadores municipais, de um local de atendimento ao público e de serviço de atendimento telefónico - pelos números 261 86 52 34 ou 913 005 753 (Ecocentro da Ericeira) e 21 005 63 60 (Ecoparque da Abrunheira) ou pela Linha Verde n.º 800 206 759 - através do qual os utilizadores municipais e particulares a podem contactar diretamente. Dispõe ainda, para contacto indireto, do seguinte endereço eletrónico residuos@tratolixo.pt.
+1 - A Entidade Gestora dispõe de canais de comunicação institucionais para os utilizadores municipais, de um local de atendimento ao público e de serviço de atendimento telefónico - pelos números 261 86 52 34 ou [número] (Ecocentro da Ericeira) e 21 005 63 60 (Ecoparque da Abrunheira) ou pela Linha Verde n.º 800 206 759 - através do qual os utilizadores municipais e particulares a podem contactar diretamente. Dispõe ainda, para contacto indireto, do seguinte endereço eletrónico [número].
 
 2 - O atendimento aos utilizadores municipais e particulares é efetuado no horário de funcionamento dos Ecocentros.
 

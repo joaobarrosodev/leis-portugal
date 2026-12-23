@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 362/2005 (2.ª série)
 
-Portaria n.º 362/2005 (2.ª série). - Louvo o capitão-de-fragata SEU 70180, Vítor Manuel Dias Martins pela forma muito meritória como ao longo de 18 meses desempenhou as funções de responsável da área de imagem e divulgação do Gabinete de Comunicação e Relações Públicas.
+Portaria n.º 362/2005 (2.ª série). - Louvo o capitão-de-fragata SEU [número], [nome] pela forma muito meritória como ao longo de 18 meses desempenhou as funções de responsável da área de imagem e divulgação do Gabinete de Comunicação e Relações Públicas.
 
 Dotado de sólida personalidade, nobre espírito de bem servir, elevado sentido de responsabilidade e com excelentes capacidades de relacionamento, promoveu um brilhante desenvolvimento da capacidade de resposta da área que chefiou.
 
@@ -94,8 +96,8 @@ No âmbito dos projectos áudio-visuais, nomeadamente aqueles que foram desenvol
 
 As muitas virtudes e qualidades pessoais e militares que, de forma altruísta, sempre evidenciou no âmbito da respectiva acção traduziram-se sempre numa permanente disponibilidade para o serviço e fizeram com que a sua atitude fosse, amiudadas vezes, reconhecida e apreciada de forma notoriamente prestigiante pelas mais diversas entidades.
 
-Por estas razões é o capitão-de-fragata Vítor Manuel Dias Martins merecedor deste público louvor pela forma superiormente elevada como cumpriu a sua missão, devendo os seus serviços, de que resultaram lustre para o Ministério da Defesa Nacional e para as Forças Armada, ser considerados como extraordinários, muito relevantes e distintos.
+Por estas razões é o capitão-de-fragata [nome] merecedor deste público louvor pela forma superiormente elevada como cumpriu a sua missão, devendo os seus serviços, de que resultaram lustre para o Ministério da Defesa Nacional e para as Forças Armada, ser considerados como extraordinários, muito relevantes e distintos.
 
-Atento o presente louvor, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, ao abrigo do n.º 1 do artigo 34.º, do artigo 13.º e da alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de prata de serviços distintos o capitão-de-fragata Vítor Manuel Dias Martins.
+Atento o presente louvor, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, ao abrigo do n.º 1 do artigo 34.º, do artigo 13.º e da alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de prata de serviços distintos o capitão-de-fragata [nome].
 
 11 de Março de 2005. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ validation:
 
 # Declaração n.º 77/2003 (2.ª série)
 
-Declaração n.º 77/2003 (2.ª série). - Para os efeitos previstos na alínea c) do artigo 2.º da [Lei n.º 71/78](https://diariodarepublica.pt/dr/detalhe/lei/71-1978-325307), de 27 de Dezembro, alterada pela [Lei n.º 4/2000](https://diariodarepublica.pt/dr/detalhe/lei/4-2000-495748), de 12 de Abril, declara-se que foi designado para fazer parte da Comissão Nacional de Eleições, em representação do Ministério da Administração Interna, o licenciado Jorge Manuel Ferreira Miguéis.
+Declaração n.º 77/2003 (2.ª série). - Para os efeitos previstos na alínea c) do artigo 2.º da [Lei n.º 71/78](https://diariodarepublica.pt/dr/detalhe/lei/71-1978-325307), de 27 de Dezembro, alterada pela [Lei n.º 4/2000](https://diariodarepublica.pt/dr/detalhe/lei/4-2000-495748), de 12 de Abril, declara-se que foi designado para fazer parte da Comissão Nacional de Eleições, em representação do Ministério da Administração Interna, o licenciado [nome].
 
 16 de Fevereiro de 2003. - A Secretária-Geral, Isabel Corte-Real.

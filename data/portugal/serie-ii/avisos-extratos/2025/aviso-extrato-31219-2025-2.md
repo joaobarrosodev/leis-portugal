@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -244,13 +246,13 @@ b) Desenvolver estratégias de comunicação multimédia online, criar modelos c
 
 c) Assegurar as atividades de prestação de informação à comunidade educativa, sempre que solicitada;
 
-d) Assegurar a promoção e definição dos conteúdos expositivos do Teatro Thalia, nos termos aprovados e em articulação com os eventuais parceiros;
+d) Assegurar a promoção e definição dos conteúdos expositivos do [nome], nos termos aprovados e em articulação com os eventuais parceiros;
 
-e) Assegurar a gestão dos canais de comunicação, designadamente o portal institucional da AGSE, I. P., e do Teatro Thalia, as redes sociais e as publicações;
+e) Assegurar a gestão dos canais de comunicação, designadamente o portal institucional da AGSE, I. P., e do [nome], as redes sociais e as publicações;
 
-f) Programar e apoiar a difusão de informação e de iniciativas comunicacionais relativas à AGSE, I. P., e ao Teatro Thalia;
+f) Programar e apoiar a difusão de informação e de iniciativas comunicacionais relativas à AGSE, I. P., e ao [nome];
 
-g) Desenvolver e implementar a estratégia de identidade da marca AGSE, I. P., e do Teatro Thalia, garantindo a sua coerência gráfica e redatorial, em estreita articulação com as demais unidades orgânicas;
+g) Desenvolver e implementar a estratégia de identidade da marca AGSE, I. P., e do [nome], garantindo a sua coerência gráfica e redatorial, em estreita articulação com as demais unidades orgânicas;
 
 h) Assegurar o apoio administrativo e acompanhar a realização de reuniões e de outras iniciativas, nomeadamente, através da elaboração de atas e outros documentos que lhe sejam solicitados;
 
@@ -294,7 +296,7 @@ p) Participar nos processos de regularização dos estabelecimentos de educaçã
 
 q) Instruir os procedimentos relativos à celebração de contratos de patrocínio no âmbito do ensino artístico especializado;
 
-r) Instruir os procedimentos relativos à celebração de contratos para financiamento das escolas profissionais privadas nas regiões da AML e Algarve;
+r) Instruir os procedimentos relativos à celebração de contratos para financiamento das escolas profissionais privadas nas regiões da [nome];
 
 s) Acompanhar a rede de oferta nos estabelecimentos prisionais e dos centros educativos;
 
@@ -590,7 +592,7 @@ d) Assegurar a gestão, controlo e registo contabilístico das receitas própria
 
 e) Emitir faturas de receitas próprias, no âmbito das atribuições da AGSE, I. P.;
 
-f) Assegurar o cumprimento das obrigações declarativas, designadamente IVA e IRC, junto da Autoridade Tributária;
+f) Assegurar o cumprimento das obrigações declarativas, designadamente [nome], junto da Autoridade Tributária;
 
 g) Efetuar os reportes da informação a prestar à Entidade Orçamental;
 

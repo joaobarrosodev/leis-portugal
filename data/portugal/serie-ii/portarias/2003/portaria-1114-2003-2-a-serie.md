@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,20 +95,20 @@ validation:
 
 Portaria n.º 1114/2003 (2.ª série). - Manda o Chefe de Estado-Maior do Exército promover ao posto de tenente desde 6 de Agosto de 2003, nos termos dos artigos 395.º e 396.º, n.º 1, alínea a), ambos do [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), com as alterações verificadas por força do normativo do artigo 30.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, contando a antiguidade e efeitos administrativos desde a mesma data, os alferes em seguida mencionados:
 
-ALF EF Ed. Física RC (00466496) Ana Rita Martins Folgado dos Santos.
+[nome]. Física RC ([número]) [nome].
 
-ALF SM Tecn. Man. Mat. Aut. RC (22428992) Carlos António Jesus Oliveira Bernardes.
+[nome]. Man. Mat. Aut. RC ([número]) [nome].
 
-ALF AM Intendência RC (39051992) Eugénia Maria da Silva Martins.
+[nome] ([número]) [nome].
 
-ALF I Atirador RC (18267394) José Carlos Monteiro Fernandes.
+ALF I Atirador RC ([número]) [nome].
 
-ALF C PE RC (02444096) Rui Manuel Pinto Gomes.
+ALF C PE RC ([número]) [nome].
 
-ALF AM Intendência RC (16482297) Sandra Isabel Coelho dos Santos.
+[nome] ([número]) [nome].
 
-ALF AM Intendência RC (11082395) Sónia João Fonseca da Silva.
+[nome] ([número]) [nome].
 
-ALF C PE RC (04776198) Vítor Hugo Duarte Valagão.
+ALF C PE RC ([número]) [nome].
 
-7 de Agosto de 2003. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Jorge Manuel Álvaro Conde Rendeiro, COR INF.
+7 de Agosto de 2003. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

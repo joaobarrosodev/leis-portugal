@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:215269529:por
 title: Deliberação n.º 704/2023
 short_title: null
-summary: Designação do licenciado Paulo Jorge Martins Vaz, em comissão de serviço, pelo período de três anos, renovável, no
-  cargo de chefe do Departamento de Formação e Certificação de Profissões e Atividades
+summary: Designação do licenciado [nome], em comissão de serviço, pelo período de três anos, renovável, no cargo de chefe
+  do Departamento de Formação e Certificação de Profissões e Atividades
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Pelo [Aviso n.º 16922/2022](https://diariodarepublica.pt/dr/detalhe/aviso/16922-2022-200433705), de 30 de agosto, publicado na 2.ª série do Diário da República e divulgado na Bolsa de Emprego Público com o código de oferta OE202208/0887, foi aberto procedimento concursal para preenchimento do cargo de direção intermédia do 2.º grau - para provimento do cargo de Chefe do Departamento de Formação e Certificação de Profissões e Atividades, da Direção de Serviços de Formação e Certificação do Instituto da Mobilidade e dos Transportes, I. P.
 
-Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro e republicado em anexo à [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, na sua versão atual, o Conselho Diretivo do IMT, I. P. designa o licenciado Paulo Jorge Martins Vaz, em comissão de serviço pelo período de três anos, renovável, no cargo de Chefe do Departamento de Formação e Certificação de Profissões e Atividades da Direção de Serviços de Formação e Certificação do Instituto da Mobilidade e dos Transportes, I. P., com os seguintes fundamentos:
+Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro e republicado em anexo à [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, na sua versão atual, o Conselho Diretivo do IMT, I. P. designa o licenciado [nome], em comissão de serviço pelo período de três anos, renovável, no cargo de Chefe do Departamento de Formação e Certificação de Profissões e Atividades da Direção de Serviços de Formação e Certificação do Instituto da Mobilidade e dos Transportes, I. P., com os seguintes fundamentos:
 
 Detém os requisitos legais para o exercício de cargos dirigentes; o designado possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotado da necessária competência e aptidão para o exercício do cargo, conforme resulta do respetivo resumo curricular, anexo à presente deliberação, podendo exercer a opção prevista no n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro.
 
@@ -107,30 +109,6 @@ A presente designação, que tem cabimento no orçamento de funcionamento do IMT
 
 Nota curricular
 
-I - Dados pessoais
-
-Paulo Jorge Martins Vaz
-
-Nascido em [data]
-
-II - Formação académica e profissional
-
-Licenciatura em Psicologia, do Trabalho e Organizações, Faculdade de Ciências Humanas e Sociais da Universidade Lusíada de Lisboa, 2006
-
-Programa de Regulamentação Geral de Proteção de Dados, Lisbon School of Business &; Economics da Universidade Católica Portuguesa, 2018
-
-Curso de Estudos Avançados em Gestão Pública, Instituto Nacional de Administração, 2013/14
-
-Pós-Graduação em Segurança e Higiene no Trabalho (fase curricular concluída), Faculdade de Motricidade Humana da Universidade de Lisboa, 2007
-
-Participação em diversas ações de formação no âmbito da reabilitação de condutores infratores - técnicas de intervenção, formação de formadores do projeto Equal Volante XXI, prevenção da fraude e da corrupção - implementação dos canais de denúncias, ética na Administração Pública e auditoria e controlo interno
-
-III - Experiência profissional
-
-Técnico superior no Gabinete de Auditoria Interna do Instituto da Mobilidade e dos Transportes, I. P. (desde 1 de setembro de 2022)
-
-Técnico superior na Direção de Serviços de Fiscalização do Instituto da Mobilidade e dos Transportes, I. P. (de setembro de 2014 a agosto de 2022)
-
-Formador nas áreas de transporte rodoviário de mercadorias e passageiros; ensino de teoria da condução, técnica automóvel e prática da condução; instrutor e diretor de escola de condução (de 1992 a 2013).
+[…]
 
 316574953

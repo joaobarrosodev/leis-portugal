@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 1173/2010
 
-Nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, na sua actual redacção, torna-se público que a Câmara Municipal de Mafra na sua reunião realizada no dia 14/06/2010, deliberou ratificar o despacho do Sr. Presidente da Câmara exarado em 01/06/2010, que decidiu a abertura do procedimento concursal por ajuste directo, ao abrigo do n.º 1 do artigo 5.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), para execução da empreitada de Arranjos Exteriores da Escola do Ensino Básico 2.º e 3.º Ciclo de Mafra, com um preço base de (euro) 1.382.300,00, aprovando o Convite e Caderno de Encargos respectivos e a lista de entidades a convidar, constituída pelas empresas Construtora San José, S. A., AECI - Arquitectura, Construção e Empreendimentos Imobiliários, S. A. e Construtora UDRA, Lda.
+Nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, na sua actual redacção, torna-se público que a Câmara Municipal de Mafra na sua reunião realizada no dia 14/06/2010, deliberou ratificar o despacho do Sr. Presidente da Câmara exarado em 01/06/2010, que decidiu a abertura do procedimento concursal por ajuste directo, ao abrigo do n.º 1 do artigo 5.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), para execução da empreitada de Arranjos Exteriores da Escola do Ensino Básico 2.º e 3.º Ciclo de Mafra, com um preço base de (euro) 1.382.300,00, aprovando o Convite e Caderno de Encargos respectivos e a lista de entidades a convidar, constituída pelas empresas [nome], S. A., AECI - Arquitectura, Construção e Empreendimentos Imobiliários, [nome], Lda.
 
 16 de Junho de 2010. - O Presidente da Câmara, José Maria Ministro dos Santos, Eng.º
 

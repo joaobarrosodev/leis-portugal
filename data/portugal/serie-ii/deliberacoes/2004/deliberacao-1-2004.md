@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1/2004. - Por deliberação da sessão plenária ordinária de 4 de Dezembro de 2003 do Conselho Superior da Magistratura:
 
-Dr. Pedro Silvestre Nazário Emérico Soares, juiz conselheiro, jubilado - cessada, a seu pedido, com efeitos desde 5 de Dezembro de 2003, a comissão de serviço que vinha exercendo Supremo Tribunal de Justiça, nos termos do artigo 3.º da Lei n.º 3/200, de 20 de Março.
+Dr. [nome], juiz conselheiro, jubilado - cessada, a seu pedido, com efeitos desde 5 de Dezembro de 2003, a comissão de serviço que vinha exercendo Supremo Tribunal de Justiça, nos termos do artigo 3.º da Lei n.º 3/200, de 20 de Março.
 
-2 de Dezembro de 2003. - O Juiz-Secretário, José Eduardo Sapateiro.
+2 de Dezembro de 2003. - O Juiz-Secretário, [nome].

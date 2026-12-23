@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 717/2002 - AP. - Por deliberação de 2 de Janeiro de 2002 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Maria José Silva Cerdeira, assistente da carreira médica de clínica geral - autorizada a passagem ao regime de trabalho de dedicação exclusiva e horário de quarenta e duas horas semanais, com efeitos a partir de 25 de Fevereiro de 2002.
+[nome], assistente da carreira médica de clínica geral - autorizada a passagem ao regime de trabalho de dedicação exclusiva e horário de quarenta e duas horas semanais, com efeitos a partir de 25 de Fevereiro de 2002.
 
 22 de Fevereiro de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

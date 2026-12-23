@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Regulamento de Utilização do Parque Vale do Leça
 
 Preâmbulo
 
-O Parque Vale do Leça, em Alfena é atravessado pelo Rio Leça e apresenta as seguintes valências:
+O Parque Vale do Leça, em Alfena é atravessado pelo [nome] e apresenta as seguintes valências:
 
 Parque de merendas;
 

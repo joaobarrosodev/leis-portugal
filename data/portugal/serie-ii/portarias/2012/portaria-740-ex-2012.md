@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ validation:
 
 O início da construção do conjunto monástico dos carmelitas de Braga remonta a 1654, tendo sido concluído, no essencial, no ano seguinte, quando para ali se trasladou o Santíssimo. Após a extinção das Ordens Religiosas e a expulsão dos frades, o edifício conventual albergou um Hospital Militar e o Colégio Dublin, estando hoje ocupado por habitação privada que mantém reconhecíveis, no entanto, algumas das dependências e espaços conventuais de origem, nomeadamente o claustro seiscentista e o tanque barroco disposto ao centro da quadra.
 
-A igreja, posto que com a fachada profundamente alterada pela intervenção do arquiteto João de Moura Coutinho, em 1911, conserva ainda algumas das características arquitetónicas próprias dos carmelitas, bem como mantém íntegro um notável recheio de talha dourada "rocaille" devida, talvez, ao escultor e entalhador bracarense Marceliano de Araújo.
+A igreja, posto que com a fachada profundamente alterada pela intervenção do arquiteto [nome], em 1911, conserva ainda algumas das características arquitetónicas próprias dos carmelitas, bem como mantém íntegro um notável recheio de talha dourada "rocaille" devida, talvez, ao escultor e entalhador bracarense Marceliano de Araújo.
 
 A classificação da Igreja do Carmo e edifício do antigo Convento Carmelita reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o caráter matricial do bem; o seu interesse como testemunho simbólico e religioso; o seu valor estético, técnico e material intrínseco; a sua conceção arquitetónica e urbanística; a sua extensão e o que nela se reflete do ponto de vista da memória coletiva.
 

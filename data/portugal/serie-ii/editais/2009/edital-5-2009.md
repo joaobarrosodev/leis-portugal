@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Edital n.º 5/2009
 
-Doutor António José Marques Guimarães Rodrigues, Professor Catedrático e Reitor da Universidade do Minho, faz saber que, pelo prazo de trinta dias úteis contados do dia imediato àquele em que o presente Edital for publicado no Diário da República, se abre concurso documental para provimento de um lugar de Professor Catedrático no grupo disciplinar de Engenharia Química e Biológica, da Escola de Engenharia Universidade do Minho.
+Doutor [nome], Professor Catedrático e Reitor da Universidade do Minho, faz saber que, pelo prazo de trinta dias úteis contados do dia imediato àquele em que o presente Edital for publicado no Diário da República, se abre concurso documental para provimento de um lugar de Professor Catedrático no grupo disciplinar de Engenharia Química e Biológica, da Escola de Engenharia Universidade do Minho.
 
 Em conformidade com o disposto no Estatuto da Carreira Docente Universitária (E.C.D.U.) aprovado pelo Decreto-Lei nº 448/79, de 13 de Novembro, ratificado pela Lei nº19/80, de 16 de Julho, observar-se-ão as seguintes disposições:
 
@@ -137,17 +139,17 @@ IV - O júri do concurso, nomeado por despacho do Vice-Reitor tem a seguinte con
 
 Presidente - Reitor da Universidade do Minho
 
-Vogais - Manuel José Magalhães Gomes Mota, Professor Catedrático do Departamento de Engenharia Biológica da Universidade do Minho.
+Vogais - [nome], Professor Catedrático do Departamento de Engenharia Biológica da Universidade do Minho.
 
-José António Couto Teixeira, Professor Catedrático do Departamento de Engenharia Biológica da Universidade do Minho.
+[nome], Professor Catedrático do Departamento de Engenharia Biológica da Universidade do Minho.
 
-Domingas do Rosário Veríssimo Jacinto Tavares de Oliveira, Professora Catedrático do Departamento de Engenharia Biológica da Universidade do Minho.
+[nome], Professora Catedrático do Departamento de Engenharia Biológica da Universidade do Minho.
 
-Joaquim Manuel Sampaio Cabral, Professor Catedrático do Departamento de Engenharia Química e Biológica do Instituto Superior Técnico.
+[nome], Professor Catedrático do Departamento de Engenharia Química e Biológica do Instituto Superior Técnico.
 
-Alírio Egídio Rodrigues, Professor Catedrático do Departamento de Engenharia Química da Faculdade de Engenharia da Universidade do Porto.
+[nome], Professor Catedrático do Departamento de Engenharia Química da Faculdade de Engenharia da Universidade do Porto.
 
-Manuel José Teixeira Carrondo, Professor Catedrático do Departamento de Química da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+[nome], Professor Catedrático do Departamento de Química da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
 V - Os critérios de avaliação e ordenação dos candidatos aprovados pelo júri, são os seguintes:
 

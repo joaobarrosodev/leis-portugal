@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ Declaração de rectificação n.º 524/2011
 
 Rectificação do aviso n.º 5328/2011, publicado no Diário da República, 2.ª série, n.º 37, de 22 de Fevereiro de 2011, referente à lista unitária de ordenação final referente ao procedimento concursal comum para constituição de relação jurídica de emprego público, por tempo indeterminado, para contratação de três assistentes técnicos, área funcional de biblioteca e documentação.
 
-Para efeitos de rectificação informa-se que o aviso saiu com inexactidão. Assim, rectifica-se que onde se lê «Fernanda Maria Pereira Duarte» deve ler-se «Fernanda Maria Pereira Mestre».
+Para efeitos de rectificação informa-se que o aviso saiu com inexactidão. Assim, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 22 de Fevereiro de 2011. - O Presidente da Câmara, Francisco José Fernandes Leal.
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,6 +104,6 @@ deve ler-se:
 
 2 - Tendo presente a retificação acima efetuada, e por forma a permitir que eventuais interessados inicialmente não opositores possam pretender, agora, apresentar candidatura ao procedimento aqui em causa, é concedido um novo prazo de 10 dias úteis, a contar da data da publicação da presente declaração de retificação na BEP - bolsa de emprego público, para candidatura ao procedimento concursal para o cargo de direção intermédia de 3.º grau da Unidade de Apreciação de Projetos, sendo aceites as candidaturas tempestivamente já apresentadas.
 
-9 de julho de 2024. - O Presidente da Câmara Municipal de Águeda, Enf. Jorge Almeida.
+9 de julho de 2024. - O Presidente da Câmara Municipal de Águeda, Enf. [nome].
 
 317888644

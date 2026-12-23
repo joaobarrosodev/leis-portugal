@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1368,17 +1370,17 @@ i) Cópia da última declaração ou nota de liquidação do IRS.
 
 2 - (Revogado.)
 
-3 - Os bombeiros, em regime de voluntariado, da Associação Humanitária de Bombeiros Voluntários da Nazaré, poderão beneficiar de um tarifário de saneamento de águas residuais domésticas equiparado ao tarifário social constante do artigo 78.º-A.
+3 - Os bombeiros, em regime de voluntariado, da Associação Humanitária de Bombeiros Voluntários [nome], poderão beneficiar de um tarifário de saneamento de águas residuais domésticas equiparado ao tarifário social constante do artigo 78.º-A.
 
-4 - São elegíveis todos os bombeiros voluntários da Associação Humanitária de Bombeiros Voluntários da Nazaré que integrem o Quadro de Comando, o Quadro Ativo, o Quadro de Honra e o Quadro de Reserva, sendo que deste último só poderão ser elegíveis os elementos que tenham atingido o limite de idade para permanecer na respetiva carreira.
+4 - São elegíveis todos os bombeiros voluntários da Associação Humanitária de Bombeiros Voluntários [nome] que integrem o Quadro de Comando, o Quadro Ativo, o Quadro de Honra e o Quadro de Reserva, sendo que deste último só poderão ser elegíveis os elementos que tenham atingido o limite de idade para permanecer na respetiva carreira.
 
-5 - Não são elegíveis os membros dos Órgãos Sociais da Associação de Bombeiros Voluntários da Nazaré e os membros da Fanfarra dos Bombeiros Voluntários da Nazaré, exceto aqueles que são igualmente bombeiros voluntários.
+5 - Não são elegíveis os membros dos Órgãos Sociais da Associação de Bombeiros Voluntários [nome] e os membros da [nome], exceto aqueles que são igualmente bombeiros voluntários.
 
 6 - Para efeitos do n.º 3, o beneficiário deverá efetuar prova anual dessa condição, através da apresentação à Entidade Gestora, entre setembro e novembro de cada ano, de requerimento em modelo próprio, devidamente instruído com os seguintes documentos:
 
 a) Identificação do requerente;
 
-b) Documento emitido pelo Comandante Operacional da Associação Humanitária de Bombeiros Voluntários da Nazaré que ateste a condição de bombeiro voluntário, e o respetivo quadro onde se insere;
+b) Documento emitido pelo Comandante Operacional da Associação Humanitária de Bombeiros Voluntários [nome] que ateste a condição de bombeiro voluntário, e o respetivo quadro onde se insere;
 
 c) Atestado de residência e atestado de agregado familiar emitido pela Junta de Freguesia da área de residência;
 
@@ -1552,9 +1554,9 @@ Campus de Campolide
 
 1099-032 Lisboa
 
-Tel.: 213 847 484
+Tel.: [número]
 
-E-mail: cniacc@fd.unl.pt
+E-mail: [número]
 
 Web: http://www.arbitragemdeconsumo.org.
 

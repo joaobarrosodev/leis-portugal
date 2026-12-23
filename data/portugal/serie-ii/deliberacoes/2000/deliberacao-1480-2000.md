@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,10 +93,10 @@ validation:
 
 # Deliberação n.º 1480/2000
 
-Deliberação n.º 1480/2000. - Tendo presente o disposto no n.º 4 do artigo 6.º do [Decreto-Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-1997-476878), de 26 de Abril, conjugado com o n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e com os artigos 35.º e 36.º do Código do Procedimento Administrativo, o conselho administrativo da DGFCQA, na sua reunião extraordinária de 15 de Novembro de 2000, deliberou delegar na Dr.ª Maria Cecília Ramalho Marreiros, 2.ª vogal, as seguintes competências:
+Deliberação n.º 1480/2000. - Tendo presente o disposto no n.º 4 do artigo 6.º do [Decreto-Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-1997-476878), de 26 de Abril, conjugado com o n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e com os artigos 35.º e 36.º do Código do Procedimento Administrativo, o conselho administrativo da DGFCQA, na sua reunião extraordinária de 15 de Novembro de 2000, deliberou delegar na Dr.ª [nome], 2.ª vogal, as seguintes competências:
 
 1) Autorizar despesas correntes até ao limite de 1000 contos em cada caso;
 
 2) Autorizar despesas de investimento até ao limite de 1000 contos em cada caso.
 
-15 de Novembro de 2000. - O Conselho Administrativo: António José Nunes Ramos - Pedro Jesus da Silva de Pina Manique - Maria Cecília Ramalho Marreiros.
+15 de Novembro de 2000. - O Conselho Administrativo: [nome] - [nome] - [nome].

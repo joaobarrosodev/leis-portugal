@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:923848281:por
 title: Deliberação n.º 842/2025
 short_title: null
-summary: Nomeação da administradora, a licenciada Cláudia Isabel de Viveiros Sá e Santos, no Conselho de Gestão.
+summary: Nomeação da administradora, a licenciada [nome], no Conselho de Gestão.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 842/2025
 
-Na sequência da nomeação da licenciada Cláudia Isabel de Viveiros Sá e Santos para o cargo de Administradora do ISCTE - Instituto Universitário de Lisboa, publicada no Diário da República, n.º 121, de 26 de junho de 2025, o Conselho de Curadores, no exercício da competência prevista na alínea e) do artigo 9.º dos Estatutos da Fundação, publicados em anexo ao [Decreto-Lei n.º 95/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2009-607751), de 27 de abril, deliberou, por unanimidade dos membros presentes, aprovar a nomeação da licenciada Cláudia Isabel de Viveiros Sá e Santos como membro do Conselho de Gestão na qualidade de Administradora do ISCTE - Instituto Universitário de Lisboa.
+Na sequência da nomeação da licenciada [nome] para o cargo de Administradora do ISCTE - Instituto Universitário de Lisboa, publicada no Diário da República, n.º 121, de 26 de junho de 2025, o Conselho de Curadores, no exercício da competência prevista na alínea e) do artigo 9.º dos Estatutos da Fundação, publicados em anexo ao [Decreto-Lei n.º 95/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2009-607751), de 27 de abril, deliberou, por unanimidade dos membros presentes, aprovar a nomeação da licenciada [nome] como membro do Conselho de Gestão na qualidade de Administradora do ISCTE - Instituto Universitário de Lisboa.
 
 27 de junho de 2025. - O Presidente do Conselho de Curadores, José António de Melo Pinto Ribeiro.
 

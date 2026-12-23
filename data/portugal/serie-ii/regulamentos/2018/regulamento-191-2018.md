@@ -32,7 +32,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:124831308:por#art-13'
     detail: Na sequência da publicação da presente retificação, é revogado o [Regulamento n.º 191/2018], publicado no Diário
       da República, 2.ª série, n.º 60, de 26 de março de 2018, Regulamento de Creditação da Escola Superior Gallaecia.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,7 +127,7 @@ Regulamento de Creditação da Escola Superior Gallaecia
 
 No seguimento da quarta alteração ao [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, introduzida pelo [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro, e em cumprimento do exposto no n.º 1, do artigo 45.º-A, vem a FCO/Fundação Convento da Orada Fundação para Salvaguarda e Reabilitação do Património Arquitectónico, Entidade Instituidora da ESG/ Escola Superior Gallaecia, alterar o Regulamento de Creditação da Escola Superior Gallaecia (ESG).
 
-27 de fevereiro de 2018. - O Membro do Conselho Executivo e Administradora da FCO/Fundação Convento da Orada, Mariana Rita Alberto Rosado Correia.
+27 de fevereiro de 2018. - O Membro do Conselho Executivo e Administradora da FCO/Fundação Convento da Orada, [nome].
 
 Regulamento de Creditação da Escola Superior Gallaecia
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ g) Autorizar os actos da administração relativos ao património do Instituto;
 
 h) Promover a aplicação de disponibilidades financeiras.
 
-2 - Delego na vice-presidente do Instituto Politécnico do Porto, Maria de Fátima Ramos Morgado, a competência para autorizar despesas relativas a projectos com financiamento no âmbito da Acção 3.2 e Acção 5.3 do PRODEP III, bem como dos Programas Sócrates/Erasmus, Sócrates/ODL, Sócrates/Língua, Sócrates/Comenius, Leonardo da Vinci e Alfa ou outros com financiamento comunitário, com observância das normas legais em vigor relativas a despesas públicas, até ao limite de 5000 contos.
+2 - Delego na vice-presidente do Instituto Politécnico do Porto, Maria de Fátima Ramos Morgado, a competência para autorizar despesas relativas a projectos com financiamento no âmbito da Acção 3.2 e Acção 5.3 do PRODEP III, bem como dos Programas Sócrates/Erasmus, Sócrates/ODL, Sócrates/Língua, Sócrates/Comenius, [nome] ou outros com financiamento comunitário, com observância das normas legais em vigor relativas a despesas públicas, até ao limite de 5000 contos.
 
 3 - Delegar no vice-presidente do Instituto Politécnico do Porto, João António Rodrigues de Oliveira, as competências para:
 

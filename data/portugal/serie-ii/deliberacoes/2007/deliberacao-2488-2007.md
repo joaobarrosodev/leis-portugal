@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1214546:por
 title: Deliberação n.º 2488/2007
 short_title: null
-summary: Nomeação para a categoria de enfermeiro especialista de Anabela Marques Oliveira, Maria Olívia Dias Peixoto, Manuel
-  da Costa Novais, Carla Palmira Ferreira Ribeiro da Silva e Carla Inês Soares Ribeiro
+summary: Nomeação para a categoria de enfermeiro especialista de [nome], [nome], [nome], [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,12 +86,12 @@ validation:
 
 Por deliberação do Conselho de administração do Centro Hospitalar do Médio Ave, E.P.E. de 30 de Novembro de 2007:
 
-Anabela Marques Oliveira e Maria Olívia Dias Peixoto, Enfermeiras Graduadas do quadro deste Centro Hospitalar, nomeadas precedendo concurso, para a categoria de Enfermeira Especialista da Área Médico - Cirúrgica, sendo exoneradas do lugar que ocupavam a partir da aceitação;
+[nome], Enfermeiras Graduadas do quadro deste Centro Hospitalar, nomeadas precedendo concurso, para a categoria de Enfermeira Especialista da Área Médico - Cirúrgica, sendo exoneradas do lugar que ocupavam a partir da aceitação;
 
-Manuel da Costa Novais, Enfermeiro Graduado do quadro deste Centro Hospitalar, nomeado precedendo concurso, para a categoria de Enfermeiro Especialista da Área de Saúde Mental e Psiquiátrica, sendo exonerado do lugar que ocupava a partir da aceitação;
+[nome], Enfermeiro Graduado do quadro deste Centro Hospitalar, nomeado precedendo concurso, para a categoria de Enfermeiro Especialista da Área de Saúde Mental e Psiquiátrica, sendo exonerado do lugar que ocupava a partir da aceitação;
 
-Carla Palmira Ferreira Ribeiro da Silva, Enfermeira Graduada do quadro deste Centro Hospitalar, nomeada precedendo concurso, para a categoria de Enfermeira Especialista da Área de Saúde Infantil e Pediátrica, sendo exonerada do lugar que ocupava a partir da aceitação;
+[nome], Enfermeira Graduada do quadro deste Centro Hospitalar, nomeada precedendo concurso, para a categoria de Enfermeira Especialista da Área de Saúde Infantil e Pediátrica, sendo exonerada do lugar que ocupava a partir da aceitação;
 
-Carla Inês Soares Ribeiro, Enfermeira Graduada do quadro do Centro Hospitalar de Vila Nova de Gaia, nomeada precedendo concurso, para a categoria de Enfermeira Especialista da Área de Reabilitação, sendo exonerada do lugar que ocupava a partir da aceitação. (Isentos de Fiscalização Prévia do T.C.)
+[nome], Enfermeira Graduada do quadro do Centro Hospitalar de Vila Nova de Gaia, nomeada precedendo concurso, para a categoria de Enfermeira Especialista da Área de Reabilitação, sendo exonerada do lugar que ocupava a partir da aceitação. (Isentos de Fiscalização Prévia do T.C.)
 
 4 de Dezembro de 2007. - O Presidente do Conselho de Administração, José Maria Dias.

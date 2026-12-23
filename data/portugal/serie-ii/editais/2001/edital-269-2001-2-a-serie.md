@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,20 +84,20 @@ validation:
 
 # Edital n.º 269/2001 (2.ª série)
 
-Edital n.º 269/2001 (2.ª série). - Elda Maria Costa e Melo Guimarães, presidente do conselho Directivo do Instituto Superior de Contabilidade e Administração da Universidade de Aveiro, faz saber que, por despacho de 28 de Março de 2001 do vice-reitor desta Universidade, foi homologado o júri do concurso de provas públicas para provimento de três vagas de professor-adjunto da área científica de Contabilidade, aberto pelo edital n.º 50/2000 (2.ª série), publicado no Diário da República, 2.ª série, n.º 18, de 22 de Janeiro de 2000, e que é constituído por:
+Edital n.º 269/2001 (2.ª série). - [nome], presidente do conselho Directivo do Instituto Superior de Contabilidade e Administração da Universidade de Aveiro, faz saber que, por despacho de 28 de Março de 2001 do vice-reitor desta Universidade, foi homologado o júri do concurso de provas públicas para provimento de três vagas de professor-adjunto da área científica de Contabilidade, aberto pelo edital n.º 50/2000 (2.ª série), publicado no Diário da República, 2.ª série, n.º 18, de 22 de Janeiro de 2000, e que é constituído por:
 
 Presidente - Reitor da Universidade de Aveiro.
 
 Vogais:
 
-Prof. Doutor João Batista da Costa Carvalho.
+Prof. [nome].
 
-Prof. Doutor Vítor Seabra Franco.
+Prof. [nome].
 
-Prof. Doutor José Manuel de Matos Carvalho.
+Prof. [nome].
 
-Prof. Doutor Domingos José da Silva Cravo.
+Prof. [nome].
 
-Prof. Doutor João Serrana da Naia Fortes.
+Prof. [nome].
 
 3 de Abril de 2001. - A Presidente do Conselho Directivo, Elda Guimarães.

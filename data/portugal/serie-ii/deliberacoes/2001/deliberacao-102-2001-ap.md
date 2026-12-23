@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 102/2001 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 22 de Novembro de 2000:
 
-João Fernando da Piedade Bica, técnico de cardiopneumografia de 1.ª classe do quadro do Hospital de Santa Marta, em regime de tempo completo de trinta e cinco horas semanais - promovido a técnico de cardiopneumografia principal do quadro do Hospital de Santa Marta, em regime de tempo completo de trinta e cinco horas semanais, considerando-se exonerado da anterior categoria a partir da data da aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de cardiopneumografia de 1.ª classe do quadro do Hospital de Santa Marta, em regime de tempo completo de trinta e cinco horas semanais - promovido a técnico de cardiopneumografia principal do quadro do Hospital de Santa Marta, em regime de tempo completo de trinta e cinco horas semanais, considerando-se exonerado da anterior categoria a partir da data da aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 28 de Novembro de 2000. - A Administradora-Delegada, Isabel Pinto Monteiro.

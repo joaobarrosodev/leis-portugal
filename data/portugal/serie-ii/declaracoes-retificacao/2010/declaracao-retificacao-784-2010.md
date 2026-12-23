@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3033050:por
 title: Declaração de Rectificação n.º 784/2010
 short_title: null
-summary: Declaração de rectificação do pedido de acumulação de funções da Dr.ª Maria de Assunção de Brito Colaço Dias de Lemos
-  Dionísio
+summary: Declaração de rectificação do pedido de acumulação de funções da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 784/2010
 
-A publicação inserta no Diário da República, 2.ª série, n.º 73, de 15 de Abril de 2010, a p. 19553, saiu com uma incorrecção, que deste modo se rectifica. Assim, onde se lê «Maria da Assunção de Brito Colaço Dias de Lemos Dionísio, Assistente Graduada de Neurologia» deve ler-se «Maria da Assunção de Brito Colaço Dias de Lemos Dionísio, assistente graduada de radiologia».
+A publicação inserta no Diário da República, 2.ª série, n.º 73, de 15 de Abril de 2010, a p. [número], saiu com uma incorrecção, que deste modo se rectifica. Assim, onde se lê «[nome], Assistente Graduada de Neurologia» deve ler-se «[nome], assistente graduada de radiologia».
 
 15 de Abril de 2010. - O Director do Serviço de Gestão de Recursos Humanos, Jorge Teixeira.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1180337919:por
 title: Despacho (extrato) n.º 12526/2026
 short_title: null
-summary: Nomeia Sónia Martins Simões para exercer funções no Grupo Parlamentar do Partido Social Democrata.
+summary: Nomeia [nome] para exercer funções no Grupo Parlamentar do Partido Social Democrata.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -101,7 +103,7 @@ validation:
 
 # Despacho (extrato) n.º 12526/2026
 
-Nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, na sua atual redação, por despacho, datado de 25 de setembro de 2026, do presidente do Grupo Parlamentar do Partido Social Democrata, deputado Hugo Soares, é nomeada para o cargo de assessora, Sónia Alexandra Martins Simões, com efeitos a partir de 1 de outubro de 2026.
+Nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, na sua atual redação, por despacho, datado de 25 de setembro de 2026, do presidente do Grupo Parlamentar do Partido Social Democrata, deputado [nome], é nomeada para o cargo de assessora, [nome], com efeitos a partir de 1 de outubro de 2026.
 
 A nomeada está autorizada a exercer atividades de docência em instituições de ensino superior, bem como exercer atividades compreendidas na respetiva especialidade profissional, nos termos das alíneas a) e b) do n.º 3 do artigo 7.º do Decreto-Lei n.º 11/2012, de 20 de janeiro.
 

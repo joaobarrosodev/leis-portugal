@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,13 +125,13 @@ Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Minis
 
 4 - O Secretariado Técnico é composto por membros dos gabinetes do Secretário de Estado do Orçamento, do Secretário de Estado dos Assuntos Fiscais, da Secretária de Estado do Tesouro e das Finanças, do Secretário de Estado da Administração Local e Reforma Administrativa, do Secretário de Estado Adjunto do Primeiro-Ministro, do Secretário de Estado da Presidência do Conselho de Ministros e ainda pelos especialistas:
 
-Francisco José Veiga;
+[nome];
 
-Joaquim Freitas da Rocha;
+[nome];
 
-Rui Manuel Amaro Alves;
+[nome];
 
-Paulo Alexandre Ferreira.
+[nome].
 
 5 - No decurso dos trabalhos, o Secretariado Técnico poderá requerer o apoio técnico de serviços da administração central, em particular a Inspeção-Geral de Finanças, a Direção-Geral do Tesouro e Finanças, a Autoridade Tributária e Aduaneira, a Direção-Geral das Autarquias Locais e a Direção-Geral do Orçamento, bem como solicitar a colaboração de organismos e entidades cujas atribuições e experiência recomendem a obtenção dos respetivos contributos.
 
@@ -141,25 +143,25 @@ Paulo Alexandre Ferreira.
 
 9 - Fazem parte da Comissão de Acompanhamento os seguintes especialistas:
 
-Pedro António Pimenta Costa Gonçalves;
+[nome];
 
-Carlos Baptista Lobo;
+[nome];
 
-Rui Pedro Costa Melo Medeiros;
+[nome];
 
-João Batista Costa Carvalho.
+[nome].
 
 Integram, ainda, a Comissão de Acompanhamento os seguintes representantes:
 
-Rui Nuno Garcia de Pina Neves Baleiras, em representação do Conselho de Finanças Públicas;
+[nome], em representação do Conselho de Finanças Públicas;
 
-Rui Manuel Teixeira Gonçalves, em representação da Região Autónoma da Madeira;
+[nome], em representação da Região Autónoma da Madeira;
 
-José António Gomes, em representação da Região Autónoma dos Açores, e Rogério Gomes Moitoso, em sua substituição;
+[nome], em representação da Região Autónoma dos Açores, e [nome], em sua substituição;
 
-Artur José Pontvianne Homem da Trindade, em representação da Associação Nacional de Municípios Portugueses;
+[nome], em representação da Associação Nacional de Municípios Portugueses;
 
-Armando Manuel Dinis Vieira, em representação da Associação Nacional de Freguesias.
+[nome], em representação da Associação Nacional de Freguesias.
 
 10 - A atividade desenvolvida pelos membros da Comissão de Acompanhamento e do Secretariado Técnico não é remunerada, salvo no que respeita aos membros especialistas, aos quais é devida a compensação para suportar os encargos com deslocações, nos termos da [Portaria n.º 1553-D/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-d-2008-243733), de 31 de dezembro, com a redução prevista no artigo 4.º do [Decreto-Lei n.º 137/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2010-306615), de 28 de dezembro.
 
@@ -181,41 +183,41 @@ Especialistas da IGF, AT, DGAL, DGO
 
 Especialistas Convidados:
 
-1 - Francisco José Veiga;
+1 - [nome];
 
-2 - Joaquim Freitas da Rocha;
+2 - [nome];
 
-3 - Rui Manuel Amaro Alves;
+3 - [nome];
 
-4 - Paulo Alexandre Ferreira.
+4 - [nome].
 
 Comissão de Acompanhamento
 
 Especialistas Convidados:
 
-5 - Pedro António Pimenta Costa Gonçalves;
+5 - [nome];
 
-6 - Carlos Baptista Lobo;
+6 - [nome];
 
-7 - Rui Pedro Costa Melo Medeiros;
+7 - [nome];
 
-8 - João Batista Costa Carvalho.
+8 - [nome].
 
 Inerências
 
-Rui Nuno Garcia de Pina Neves Baleiras, em representação do Conselho de Finanças Públicas;
+[nome], em representação do Conselho de Finanças Públicas;
 
-Rui Manuel Teixeira Gonçalves, em representação da Região Autónoma da Madeira;
+[nome], em representação da Região Autónoma da Madeira;
 
-José António Gomes, em representação da Região Autónoma dos Açores, e Rogério Gomes Moitoso, em sua substituição;
+[nome], em representação da Região Autónoma dos Açores, e [nome], em sua substituição;
 
-Artur José Pontvianne Homem da Trindade, em representação da Associação Nacional de Municípios Portugueses;
+[nome], em representação da Associação Nacional de Municípios Portugueses;
 
-Armando Manuel Dinis Vieira, em representação da Associação Nacional de Freguesias.
+[nome], em representação da Associação Nacional de Freguesias.
 
 ## ANEXO 1
 
-Francisco José Alves Coelho Veiga.
+[nome].
 
 Doutor em Economia pela Universidade da Carolina Sul, E. U. A.
 
@@ -235,7 +237,7 @@ Exerceu cargos de direção dos Departamentos de Economia e dos Departamentos de
 
 ## ANEXO 2
 
-Joaquim Manuel Freitas da Rocha.
+[nome].
 
 Doutor em Direito, na área de Direito Público, pela Faculdade de Direito da Universidade de Coimbra.
 
@@ -257,7 +259,7 @@ Em exercício de diversos cargos de gestão no domínio universitário.
 
 ## ANEXO 3
 
-Rui Manuel Amaro Alves.
+[nome].
 
 Doutor em Planeamento Regional e Urbano pelo Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
@@ -277,7 +279,7 @@ Como consultor é autor de diversos estudos e pareceres de ordenamento do territ
 
 ## ANEXO 4
 
-Paulo Alexandre dos Santos Ferreira.
+[nome].
 
 Técnico Assessor do Departamento de Estatística do Banco de Portugal.
 
@@ -293,7 +295,7 @@ Foi vogal da Comissão para a Sustentabilidade do Financiamento do Serviço Naci
 
 ## ANEXO 5
 
-Pedro António Pimenta da Costa Gonçalves.
+[nome].
 
 Doutor em Direito pela Faculdade de Direito da Universidade de Coimbra.
 
@@ -311,11 +313,11 @@ Coordenador do Curso de Pós-Graduação em Contratação Pública (CEDIPRE).
 
 Coordenador de Estágios da Licenciatura em Administração Pública, da Faculdade de Direito da Universidade de Coimbra.
 
-Advogado (Morais Leitão, Galvão Teles, Soares da Silva & Associados, Sociedade de Advogados).
+Advogado ([nome], [nome], [nome] & Associados, Sociedade de Advogados).
 
 ## ANEXO 6
 
-Carlos Manuel Baptista Lobo.
+[nome].
 
 Doutorado pela Faculdade de Direito da Universidade de Lisboa.
 
@@ -331,13 +333,13 @@ Em 2007 integra o Conselho de Administração da REN e a Mesa da Assembleia Gera
 
 É assessor jurídico do Grupo de Estudos da Câmara dos Técnicos Oficiais de Contas desde 2001.
 
-Fundador e sócio da Sociedade de Advogados Sousa Franco, Paz Ferreira & Associados, Sociedade de Advogados, que se torna Paz Ferreira & Associados, em 2005.
+Fundador e sócio da Sociedade de Advogados [nome], [nome] & Associados, Sociedade de Advogados, que se torna [nome] & Associados, em 2005.
 
 É membro da Associação Fiscal Portuguesa, assim como, do Conselho de Redação de diversas revistas de especialidade: Direito do Ambiente e Urbanismo; Fiscalidade; Fisco; Cadernos Luso-Africanos de Direito.
 
 ## ANEXO 7
 
-Rui Pedro Costa Melo Medeiros.
+[nome].
 
 Doutoramento em Direito, no ramo de Ciências Jurídico Políticas, pela Faculdade de Direito da Universidade Católica Portuguesa.
 
@@ -355,13 +357,13 @@ Foi adjunto e colaborador do gabinete do Ministro da República para a Região A
 
 Membro da Comissão da Ordem dos Advogados que procedeu à elaboração de um anteprojeto de nova lei sobre a responsabilidade civil do Estado.
 
-Advogado inscrito na Ordem dos Advogados desde 1990. Sócio fundador da Sociedade de Advogados Sérvulo Correia & Associados.
+Advogado inscrito na Ordem dos Advogados desde 1990. Sócio fundador da Sociedade de Advogados [nome] & Associados.
 
 Autor de diversos pareceres de direito no exercício da função de jurisconsulto.
 
 ## ANEXO 8
 
-João Batista da Costa Carvalho.
+[nome].
 
 Doutoramento em Finanças e Contabilidade, Universidade de Zaragoza, Espanha, com equivalência, pela Universidade do Minho, ao grau de doutor em Ciências Empresariais, área de conhecimento de Contabilidade.
 

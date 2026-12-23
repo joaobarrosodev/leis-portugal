@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 125/2003 - AP. - Por deliberação de 11 de Dezembro de 2002 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Miguel Alexandre da Costa Cardoso e Sandra Cristina da Silva Moreira e Ferreira - nomeados definitivamente técnicos superiores de 2.ª classe, com efeitos reportados a 2 de Outubro de 2002.
+[nome] - nomeados definitivamente técnicos superiores de 2.ª classe, com efeitos reportados a 2 de Outubro de 2002.
 
 26 de Dezembro de 2002. - Pelo Conselho de Administração, o Vogal, José R. Rodrigues.

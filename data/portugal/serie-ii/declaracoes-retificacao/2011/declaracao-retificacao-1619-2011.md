@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1619/2011
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 194, de 10 de Outubro de 2011, o contrato (extracto) n.º 964/2011, rectifica-se que onde se lê «Ficando este trabalhador integrado na carreira e categoria de enfermeiro [...] Inês Filipa Cardoso Nerra» deve ler-se «Ficando este trabalhador integrado na categoria de técnico de 2.ª classe, da carreira de técnico de diagnóstico e terapêutica, na área de anatomia patológica, citológica e tanatológica [...] Inês Filipa Cardoso Nerra».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 194, de 10 de Outubro de 2011, o contrato (extracto) n.º 964/2011, rectifica-se que onde se lê «Ficando este trabalhador integrado na carreira e categoria de enfermeiro [...] [nome]» deve ler-se «Ficando este trabalhador integrado na categoria de técnico de 2.ª classe, da carreira de técnico de diagnóstico e terapêutica, na área de anatomia patológica, citológica e tanatológica [...] [nome]».
 
 11 de Outubro de 2011. - O Presidente do Conselho Directivo, Rui Portugal.
 

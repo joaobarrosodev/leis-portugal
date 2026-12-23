@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1426/2006
 
-Por deliberações do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 1 de Junho de 2006 e do conselho de administração do quadro de pessoal do Centro Hospitalar de Lisboa (Zona Central) de 14 de Junho de 2006, foi transferida para idêntico lugar do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., Ana Cristina Pedrosa Gonçalves Roque, assistente administrativa principal do quadro de pessoal do Centro Hospitalar de Lisboa (Zona Central), remunerada pelo escalão 1, índice 233, com efeitos reportados a 1 de Novembro de 2006, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberações do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 1 de Junho de 2006 e do conselho de administração do quadro de pessoal do Centro Hospitalar de Lisboa (Zona Central) de 14 de Junho de 2006, foi transferida para idêntico lugar do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., [nome], assistente administrativa principal do quadro de pessoal do Centro Hospitalar de Lisboa (Zona Central), remunerada pelo escalão 1, índice 233, com efeitos reportados a 1 de Novembro de 2006, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 29 de Setembro de 2006. - A Directora de Carreiras e Desenvolvimento, Isabel Grilo.

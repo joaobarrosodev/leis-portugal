@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1965/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Gonçalo de 3 de Outubro de 2001:
 
-Glória Cristina Pinto Monteiro - nomeada, precedendo concurso, fisioterapêuta de 2.ª classe, da carreira técnica de diagnóstico e terapêutica, considera-se nula a deliberação n.º 1549/2001, publicada no apêndice n.º 106 ao Diário da República, 2.ª série, n.º 205, de 4 de Setembro de 2001.
+[nome] - nomeada, precedendo concurso, fisioterapêuta de 2.ª classe, da carreira técnica de diagnóstico e terapêutica, considera-se nula a deliberação n.º 1549/2001, publicada no apêndice n.º 106 ao Diário da República, 2.ª série, n.º 205, de 4 de Setembro de 2001.
 
 9 de Outubro de 2001. - O Director, Carlos Luís Figueroa Gonçalves.

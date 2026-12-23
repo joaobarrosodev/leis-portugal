@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 1177/2001
 
-Deliberação n.º 1177/2001. - Considerando que no decurso dos últimos anos o Laboratório Saúde Canobbio, Lda., sito na Rua de Damasceno Monteiro, 142, 144 e 144-A, em Lisboa, sofreu várias inspecções sendo notificado para proceder à correcção das não conformidades detectadas no exercício da actividade farmacêutica;
+Deliberação n.º 1177/2001. - Considerando que no decurso dos últimos anos o Laboratório Saúde Canobbio, Lda., sito na Rua [morada], 144 e 144-A, em Lisboa, sofreu várias inspecções sendo notificado para proceder à correcção das não conformidades detectadas no exercício da actividade farmacêutica;
 
 Considerando que na inspecção realizada no dia 8 de Maio de 2001 foi verificado que não foi dado cumprimento às correcções ao nível da implementação do sistema de qualidade no cumprimento das normas aprovadas pela [Portaria n.º 42/92](https://diariodarepublica.pt/dr/detalhe/portaria/42-1992-143325), de 23 de Janeiro (Guia para o Bom Fabrico de Medicamentos) e do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,23 +87,23 @@ validation:
 
 Torna-se público que por meu despacho de 04.07.2024, foi autorizada a abertura do concurso para promoção à categoria de Professor Coordenador, para o Departamento de Engenharia Mecânica, área disciplinar de Mecatrónica e Biomecânica, correspondente a um posto de trabalho previsto no mapa de pessoal do Instituto Politécnico de Lisboa/ Instituto Superior de Engenharia de Lisboa para o ano 2024, sendo designadas as seguintes individualidades para integrarem o júri:
 
-Presidente - João Manuel Ferreira Calado, Professor Coordenador Principal e Presidente do Departamento de Engenharia Mecânica do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa, por delegação de competências do Presidente Substituto do Instituto Politécnico de Lisboa.
+Presidente - [nome], Professor Coordenador Principal e Presidente do Departamento de Engenharia Mecânica do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa, por delegação de competências do Presidente Substituto do Instituto Politécnico de Lisboa.
 
 Vogais efetivos:
 
-Doutora Maria do Rosário Alves Calado, Professora Associada com Agregação da Faculdade de Engenharia, da Universidade da Beira Interior;
+Doutora [nome], Professora Associada com Agregação da Faculdade de Engenharia, da Universidade da Beira Interior;
 
-Doutor Carlos Baptista Cardeira, Professor Associado, do Instituto Superior Técnico da Universidade de Lisboa;
+Doutor [nome], Professor Associado, do Instituto Superior Técnico da Universidade de Lisboa;
 
-Doutora Susana Margarida da Silva Vieira, Professora Associada do Instituto Superior Técnico da Universidade de Lisboa;
+Doutora [nome], Professora Associada do Instituto Superior Técnico da Universidade de Lisboa;
 
-Mestre Especialista, Nuno Paulo Ferreira Henriques, Professor Coordenador do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa.
+Mestre Especialista, [nome], Professor Coordenador do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa.
 
 Vogais suplentes:
 
-Doutora Estela Guerreiro da Silva Bicho Erlhagen, Professora Catedrática da Escola de Engenharia da Universidade do Minho;
+Doutora [nome], Professora Catedrática da Escola de Engenharia da Universidade do Minho;
 
-Doutor Carlos Fernando Couceiro de Sousa Neves, Professor Coordenador da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria.
+Doutor [nome], Professor Coordenador da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria.
 
 4 de julho de 2024. - O Presidente do Instituto Politécnico de Lisboa, Prof. Doutor Elmano da Fonseca Margato.
 

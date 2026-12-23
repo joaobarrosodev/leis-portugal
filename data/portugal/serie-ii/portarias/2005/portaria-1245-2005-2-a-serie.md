@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,19 +84,19 @@ validation:
 
 # Portaria n.º 1245/2005 (2.ª série)
 
-Portaria n.º 1245/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Armada promover no posto de segundo-tenente aluno, pela ordem que vão indicados, a contar de 1 de Outubro de 2005, os guardas-marinhas do curso ALM Sarmento Rodrigues, que concluíram com aproveitamento o 6.º ano de Medicina da Escola Naval:
+Portaria n.º 1245/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Armada promover no posto de segundo-tenente aluno, pela ordem que vão indicados, a contar de 1 de Outubro de 2005, os guardas-marinhas do curso [nome], que concluíram com aproveitamento o 6.º ano de Medicina da Escola Naval:
 
-20099, Bruno José Martins Teixeira Canilho.
+[número], [nome].
 
-20399, Ana Sofia Garcia Rodrigues de Almeida Nunes.
+[número], [nome].
 
-20199, Ana Rita Matias Gregório.
+[número], [nome].
 
-20599, André Aires Ferreira de Barros.
+[número], [nome].
 
-20799, Gabriel Manuel Paiva de Oliveira.
+[número], [nome].
 
-20299, Gonçalo dos Santos Matias.
+[número], [nome].
 
 Os vencimentos do novo posto são devidos a partir de 1 de Outubro de 2005, nos termos do n.º 2 do artigo 68.º do Estatuto dos Militares das Forças Armadas.
 

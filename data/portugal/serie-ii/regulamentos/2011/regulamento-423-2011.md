@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -808,7 +810,7 @@ N.º 34.6 - Outros Actos Administrativos
 
 a) ...
 
-b) Pedido de conjunto constituído por planta de localização/Extractos PMOTs/Cartas REN e RAN - formato até A3
+b) Pedido de conjunto constituído por planta de localização/Extractos PMOTs/Cartas [nome] - formato até A3
 
 c) Fotocópias autenticadas de peças desenhadas ou escritas por folha até formato A3
 

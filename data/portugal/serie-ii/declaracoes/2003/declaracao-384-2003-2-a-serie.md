@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 384/2003 (2.ª série)
 
-Declaração n.º 384/2003 (2.ª série). - Por ter sido publicado com inexactidão o despacho n.º 21 663/2003 (2.ª série), no Diário da República, 2.ª série, n.º 260, de 10 de Novembro de 2003, a p. 16 805, referente à nomeação da licenciada em Direito Dr.ª Susana Luísa Fernandes Chabert Vicente da Silva, para, no âmbito da sua especialidade, assegurar a elaboração de pareceres técnico-jurídicos do Gabinete da Ministra da Ciência e do Ensino Superior, rectifica-se que, no n.º 3 do mencionado despacho, onde se lê "Nos meses de Julho e Novembro, para além da mensalidade referida no número anterior, será paga outra mensalidade de Euro 2700, a título de abono suplementar." deve ler-se "Nos meses de Junho e Novembro, para além da mensalidade referida no número anterior, será paga outra mensalidade de Euro 2700, a título de abono suplementar.".
+Declaração n.º 384/2003 (2.ª série). - Por ter sido publicado com inexactidão o despacho n.º 21 663/2003 (2.ª série), no Diário da República, 2.ª série, n.º 260, de 10 de Novembro de 2003, a p. 16 805, referente à nomeação da licenciada em Direito Dr.ª [nome], para, no âmbito da sua especialidade, assegurar a elaboração de pareceres técnico-jurídicos do Gabinete da Ministra da Ciência e do Ensino Superior, rectifica-se que, no n.º 3 do mencionado despacho, onde se lê "Nos meses de Julho e Novembro, para além da mensalidade referida no número anterior, será paga outra mensalidade de Euro 2700, a título de abono suplementar." deve ler-se "Nos meses de Junho e Novembro, para além da mensalidade referida no número anterior, será paga outra mensalidade de Euro 2700, a título de abono suplementar.".
 
 28 de Novembro de 2003. - O Secretário-Geral, António Raul Capaz Coelho.

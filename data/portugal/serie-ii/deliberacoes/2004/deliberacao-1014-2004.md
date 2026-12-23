@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,30 +90,30 @@ validation:
 
 Deliberação n.º 1014/2004. - Por deliberação do conselho de administração deste Hospital de 30 de Junho, foram nomeados directores de serviço, cessando a gestão corrente em que se encontravam, ao abrigo do disposto no n.º 2 do artigo 41.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, e nos artigos 29.º e seguintes do regulamento interno deste Hospital, com efeitos a 1 de Janeiro de 2003, os médicos abaixo designados:
 
-Agostinho Vicente A. Sanches - anatomia patológica.
+[nome] - anatomia patológica.
 
-Amílcar Varregoso C. Mesquita - cirurgia vascular.
+[nome] - cirurgia vascular.
 
-António José Sousa Dias - imagiologia.
+[nome] - imagiologia.
 
-Carlos Manuel Carvalho Santos - cirurgia geral.
+[nome] - cirurgia geral.
 
-Carlos Manuel Machado Correia - anestesiologia.
+[nome] - anestesiologia.
 
-Francisco Aurélio P. Botelho Moniz - patologia clínica.
+[nome] - patologia clínica.
 
-Isabel Maria Coelho Pimentel - neurologia.
+[nome] - neurologia.
 
-João António de Almeida - cardiologia.
+[nome] - cardiologia.
 
-Joaquim Ferreira Carvalho Ribeiro - ortopedia.
+[nome] - ortopedia.
 
-Laurentina Maria S. G.Queirós - imuno-hemoterapia.
+[nome] G.Queirós - imuno-hemoterapia.
 
-Manuel Francisco Cordeiro Catarino - oftalmologia.
+[nome] - oftalmologia.
 
-Maria da Conceição Monteiro C. A. Príncipe - ginecologia/obstetrícia.
+[nome] - ginecologia/obstetrícia.
 
-Maria Manuel Pacheco Figueiredo - pneumologia.
+[nome] - pneumologia.
 
 16 de Julho de 2004. - Pelo Conselho de Administração, a Administradora, Cristina Carvalho.

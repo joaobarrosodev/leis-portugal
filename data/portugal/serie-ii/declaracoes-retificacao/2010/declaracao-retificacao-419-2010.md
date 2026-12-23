@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,17 +90,17 @@ Para os devidos efeitos rectifica-se o aviso n.º 2615/2010, publicado no Diári
 
 Assim, no n.º 15, onde se lê:
 
-«Composição do júri: Presidente - Francisco José Caipirra Covas, Chefe da Divisão Administrativa/Financeira; vogais efectivos - Jorge Manuel Monteiro Marques Heitor, Chefe de Divisão da DOMA e Elsa Cristina Guerreiro Lopes Agostinho, Técnico Superior. Vogais suplentes: Sérgio Paulo Fernandes Correia, Técnico Superior e Manuela Maria Banza Lopes, Chefe de Divisão da DDPU.»
+«Composição do júri: Presidente - [nome], Chefe da Divisão Administrativa/Financeira; vogais efectivos - [nome], Chefe de Divisão da [nome], Técnico Superior. Vogais suplentes: [nome], Técnico Superior e [nome], Chefe de Divisão da DDPU.»
 
 deve ler-se:
 
 «Composição do júri:
 
-Presidente - Francisco José Caipirra Covas, chefe da Divisão Administrativa/Financeira.
+Presidente - [nome], chefe da Divisão Administrativa/Financeira.
 
-Vogais efectivos - Jorge Manuel Monteiro Marques Heitor, chefe de divisão da DOMA, e Maria Helena Garcia Espadinha Calhau Alves Teixeira, técnica superior.
+Vogais efectivos - [nome], chefe de divisão da DOMA, e [nome], técnica superior.
 
-Vogais suplentes: Manuela Maria Banza Lopes, chefe de divisão da DDPU, e Sérgio Paulo Fernandes Correia, técnico superior.»
+Vogais suplentes: [nome], chefe de divisão da DDPU, e [nome], técnico superior.»
 
 5 de Fevereiro de 2010. - O Presidente da Câmara, Máximo de Jesus Afonso Ferreira.
 

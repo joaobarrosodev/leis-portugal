@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Deliberação n.º 1504/2000 - AP. - Por deliberação de 8 de Agosto de 2000 do conselho de administração, nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 135/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1996-405373), de 13 de Agosto, conjugado com o n.º 10 do mapa II anexo à [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, foi nomeada provisoriamente, precedendo concurso, na categoria de técnica de diagnóstico e terapêutica de 2.ª classe, área de dietética, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de Garcia de Orta, a seguinte funcionária, com efeitos a partir da publicação no Diário da República:
 
-Maria de Fátima Martins da Cunha.
+[nome].
 
 A nomeação efectuou-se ao abrigo do artigo 63.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro, do artigo 6.º, n.º 1, e artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Isenta de fiscalização prévia do Tribunal de Contas.)
 

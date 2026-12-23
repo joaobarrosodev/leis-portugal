@@ -5,8 +5,8 @@ title: Portaria n.º 143/2020
 short_title: null
 summary: Autoriza a Parque Escolar, E. P. E., a assumir os encargos relativos ao contrato para a aquisição de serviços combinados
   de vigilância e segurança humana e de ligação a central de receção e monitorização de alarmes para os imóveis que estão
-  sob a sua gestão operacional na Avenida de Infante Santo, 2, e na Avenida de 24 de Julho, 134 a 142 (partes comuns), para
-  o Palácio Valadares (antiga Escola Veiga Beirão) e para o Antigo Colégio dos Olivais, todos em Lisboa
+  sob a sua gestão operacional na Avenida [morada], e na Avenida de 24 de Julho, 134 a 142 (partes comuns), para o [nome]
+  (antiga Escola Veiga Beirão) e para o Antigo Colégio dos Olivais, todos em Lisboa
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 # Portaria n.º 143/2020
 
-Considerando que a Parque Escolar, E. P. E., tem necessidade de contratar a aquisição de serviços combinados de vigilância e segurança humana e de ligação a central de receção e monitorização de alarmes para os imóveis que estão sob a sua gestão operacional na Avenida do Infante Santo, 2 e na Avenida de 24 de Julho, 134 a 142 (partes comuns), para o Palácio Valadares (antiga Escola Veiga Beirão) e para o Antigo Colégio dos Olivais, todos em Lisboa;
+Considerando que a Parque Escolar, E. P. E., tem necessidade de contratar a aquisição de serviços combinados de vigilância e segurança humana e de ligação a central de receção e monitorização de alarmes para os imóveis que estão sob a sua gestão operacional na Avenida [morada] e na Avenida de 24 de Julho, 134 a 142 (partes comuns), para o [nome] (antiga Escola Veiga Beirão) e para o Antigo Colégio dos Olivais, todos em Lisboa;
 
 Considerando que a Parque Escolar, E. P. E., foi integrada no setor público administrativo, equiparada a serviço e fundo autónomo e assumiu a natureza de Entidade Pública Reclassificada, pela redação dada pela [Lei n.º 22/2011](https://diariodarepublica.pt/dr/detalhe/lei/22-2011-287674), de 20 de maio, ao n.º 5 do artigo 2.º da [Lei n.º 91/2001](https://diariodarepublica.pt/dr/detalhe/lei/91-2001-516051), de 20 de agosto, Lei de Enquadramento Orçamental (LEO), passando a estar listada no anexo i da Circular, série A, n.º 1367, de 1 de agosto de 2011, da Direção-Geral do Orçamento;
 
@@ -121,7 +123,7 @@ Nestes termos, e em conformidade com o disposto na alínea a) do n.º 1 do artig
 
 ###### Artigo 1.º — Objeto
 
-Fica a Parque Escolar, E. P. E., autorizada a assumir os encargos relativos ao contrato para a aquisição de serviços combinados de vigilância e segurança humana e de ligação a central de receção e monitorização de alarmes para os imóveis que estão sob a sua gestão operacional na Avenida do Infante Santo, 2, e na Avenida de 24 de Julho, 134 a 142 (partes comuns), para o Palácio Valadares (antiga Escola Veiga Beirão) e para o Antigo Colégio dos Olivais, todos em Lisboa, até ao montante global de (euro) 609 756,10, não incluindo o IVA.
+Fica a Parque Escolar, E. P. E., autorizada a assumir os encargos relativos ao contrato para a aquisição de serviços combinados de vigilância e segurança humana e de ligação a central de receção e monitorização de alarmes para os imóveis que estão sob a sua gestão operacional na Avenida [morada], e na Avenida de 24 de Julho, 134 a 142 (partes comuns), para o [nome] (antiga Escola Veiga Beirão) e para o Antigo Colégio dos Olivais, todos em Lisboa, até ao montante global de (euro) 609 756,10, não incluindo o IVA.
 
 ###### Artigo 2.º — Repartição e cobertura dos encargos orçamentais
 

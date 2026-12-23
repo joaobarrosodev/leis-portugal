@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Ao abrigo do disposto nos n.os 2 e 3 do artigo 12.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 15/2016](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/15-2016-105579672), de 21 de dezembro, declara-se que o [Despacho n.º 11895/2021](https://diariodarepublica.pt/dr/detalhe/despacho/11895-2021-175264076), publicado no Diário da República, 2.ª série, n.º 233, de 2 de dezembro de 2021, saiu com a seguinte inexatidão, que assim se retifica:
 
-Na alínea c) do n.º 1, onde se lê «A Mestre Maria João Pereira Figueira Alves, em representação do Instituto Nacional de Saúde Dr. Ricardo Jorge, I. P. (INSA);» deve ler-se «A Doutora Maria João Pereira Figueira Alves, em representação do Instituto Nacional de Saúde Dr. Ricardo Jorge, I. P. (INSA);»
+Na alínea c) do n.º 1, onde se lê «A Mestre [nome], em representação do Instituto Nacional de Saúde Dr. Ricardo Jorge, I. P. (INSA);» deve ler-se «A Doutora [nome], em representação do Instituto Nacional de Saúde Dr. Ricardo Jorge, I. P. (INSA);»
 
 28 de fevereiro de 2022. - A Ministra da Agricultura, Maria do Céu de Oliveira Antunes.
 

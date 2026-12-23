@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,11 +118,11 @@ Quadro de oficiais ENGAED
 
 Coronel:
 
-TCOR ENGAED ADCN 032199-A, Vítor Armando Pereira Camacho - EMFADI.
+TCOR ENGAED ADCN [número], [nome] - EMFADI.
 
-TCOR ENGAED Q 021500-H, Adelino Lopes Vaz - DI.
+TCOR ENGAED Q [número], [nome] - DI.
 
-O primeiro destes oficiais mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR ENGAED 018577-K, Hélder Duarte de Barros e Brito, verificada em 17 de Março de 2003.
+O primeiro destes oficiais mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR ENGAED [número], [nome], verificada em 17 de Março de 2003.
 
 Contam a antiguidade e os efeitos administrativos desde 17 de Março de 2003.
 

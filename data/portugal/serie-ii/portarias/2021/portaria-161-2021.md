@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 161/2021
 
-O Comité de Gestão do INTERREG VA Espanha-Portugal (POCTEP), financiado pelo Fundo Europeu de Desenvolvimento Regional (FEDER), acordou a ajuda FEDER de (euro) 20 499 749,98 (vinte milhões, quatrocentos e noventa e nove mil, setecentos e quarenta e nove euros e noventa e oito cêntimos) ao projeto 0752 Magalhães ICC 5 E, do qual a Direção Regional de Cultura do Alentejo é um dos beneficiários principais com o valor de (euro) 1 950 000,00 (um milhão novecentos e cinquenta mil euros);
+O Comité de Gestão do INTERREG VA Espanha-Portugal (POCTEP), financiado pelo Fundo Europeu de Desenvolvimento Regional (FEDER), acordou a ajuda FEDER de (euro) 20 499 749,98 (vinte milhões, quatrocentos e noventa e nove mil, setecentos e quarenta e nove euros e noventa e oito cêntimos) ao projeto 0752 [nome] 5 E, do qual a Direção Regional de Cultura do Alentejo é um dos beneficiários principais com o valor de (euro) 1 950 000,00 (um milhão novecentos e cinquenta mil euros);
 
 Para a execução deste projeto torna-se necessário proceder à repartição plurianual do encargo financeiro no montante total de (euro) 1 914 869,30 (um milhão, novecentos e catorze mil, oitocentos e sessenta e nove euros e trinta cêntimos), com IVA incluído, nos anos económicos de 2019, 2020 e 2021.
 

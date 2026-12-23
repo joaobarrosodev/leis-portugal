@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,13 +140,13 @@ Presidente - Professor Luciano Rodrigues de Almeida, presidente do Instituto Pol
 
 Vogais efectivos:
 
-Professor Paulo Alexandre Lopes Fernandes, professor-adjunto da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria.
+Professor [nome], professor-adjunto da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria.
 
-Professor João Paulo Veludo Vieira Pereira, professor-adjunto da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria.
+Professor [nome], professor-adjunto da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria.
 
-Professor Armando Manuel Matos Araújo, professor-adjunto da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria.
+Professor [nome], professor-adjunto da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria.
 
-Professor Rui Alberto da Silva Martins Isidoro, professor-adjunto da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Beja.
+Professor [nome], professor-adjunto da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Beja.
 
 14 - Na ausência ou impedimento, o presidente do júri será substituído nos termos legais.
 

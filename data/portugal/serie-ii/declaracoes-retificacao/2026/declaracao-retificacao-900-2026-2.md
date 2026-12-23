@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,21 +89,21 @@ Por ter saído com inexatidão o Despacho n.º 12329/2026, publicado no Diário 
 
 «Da classe de Administração Naval:
 
-23719 Gonçalo Filipe Pereira Tomé (no quadro)
+[número] [nome] (no quadro)
 
-22719 Xavier Santos Lopes (no quadro)
+[número] [nome] (no quadro)
 
-24518 Carlos André Louro Agra (no quadro)»
+[número] [nome] (no quadro)»
 
 deve ler-se:
 
 «Da classe de Administração Naval:
 
-22719 Xavier Santos Lopes (no quadro)
+[número] [nome] (no quadro)
 
-23719 Gonçalo Filipe Pereira Tomé (no quadro)
+[número] [nome] (no quadro)
 
-24518 Carlos André Louro Agra (no quadro)»
+[número] [nome] (no quadro)»
 
 13-10-2026. - O Almirante Chefe do Estado-Maior da Armada, Jorge Nobre de Sousa, Almirante.
 

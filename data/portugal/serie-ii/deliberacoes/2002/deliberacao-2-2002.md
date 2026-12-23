@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Deliberação n.º 2/2002. - O conselho de administração do INFARMED - Institu
 
 Não proceder de imediato ao preenchimento dos cargos dirigentes previstos no artigo 17.º do regulamento interno anexo à [Portaria n.º 1087/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1087-2001-631249), de 6 de Setembro;
 
-Designar o Dr. Heitor Costa, para, enquanto durar a mencionada fase transitória, assegurar a coordenação dos serviços da Direcção Operacional de Avaliação de Produtos de Saúde.
+Designar o Dr. [nome], para, enquanto durar a mencionada fase transitória, assegurar a coordenação dos serviços da Direcção Operacional de Avaliação de Produtos de Saúde.
 
 28 de Novembro de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Emília Alves, vogal.

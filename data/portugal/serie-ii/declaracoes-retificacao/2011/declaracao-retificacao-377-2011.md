@@ -4,8 +4,7 @@ id: pt:dre:1404333:por
 title: Declaração de Rectificação n.º 377/2011
 short_title: null
 summary: Rectificação do aviso n.º 2700/2011, publicado em 26 de Janeiro de 2011, respeitante aos funcionários deste Agrupamento
-  de Escolas, Deolinda da Assunção Cosme, José Fernando Rodrigues Sousa, Maria da Luz Apolinário Trindade e Teresa de Jesus
-  Costa
+  de Escolas, [nome], [nome], [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 377/2011
 
-Por inexactidão verificada no aviso n.º 2700/2011, publicado em 26 de Janeiro de 2011, respeitante aos funcionários deste Agrupamento de Escolas, Deolinda da Assunção Cosme, José Fernando Rodrigues Sousa, Maria da Luz Apolinário Trindade e Teresa de Jesus Costa, rectifica-se que onde se lê «por acumulação dos 10 pontos» deve ler-se «por opção gestionária», conforme tabela abaixo apresentada.
+Por inexactidão verificada no aviso n.º 2700/2011, publicado em 26 de Janeiro de 2011, respeitante aos funcionários deste Agrupamento de Escolas, [nome], [nome], [nome], rectifica-se que onde se lê «por acumulação dos 10 pontos» deve ler-se «por opção gestionária», conforme tabela abaixo apresentada.
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/02/031000000/0791907919.pdf)
 

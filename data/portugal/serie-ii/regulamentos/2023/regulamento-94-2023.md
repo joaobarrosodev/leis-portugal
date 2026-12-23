@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2319,7 +2321,7 @@ j) Realizar as correções excecionais dos apoios socioeconómicos, decorrentes 
 
 k) Elaborar e manter atualizada a Carta Educativa Municipal;
 
-l) Articular e colaborar com a CIM AVE nos projetos na área da Educação;
+l) Articular e colaborar com a [nome] nos projetos na área da Educação;
 
 m) Analisar e gerir os processos de atribuição de Bolsas de Estudo;
 
@@ -2599,9 +2601,9 @@ f) Zelar pela conservação e bom uso das instalações do Teatro Cinema;
 
 g) Solicitar o uso da imagem do Teatro Cinema, interna ou externa, para fins comerciais ou institucionais, em produtos, serviços, ou espetáculos realizados com patrocínio do Município;
 
-h) Gerir e manter atualizada a agenda e atualização de cinema a realizar na Sala Manoel de Oliveira;
+h) Gerir e manter atualizada a agenda e atualização de cinema a realizar na Sala [nome];
 
-i) Coordenar, apoiar e geria as atividades realizadas na Sala Manoel de Oliveira tais como: espetáculos nas áreas da música, dança e teatro, bem como conferências e palestras; reuniões, seminários, colóquios, conferências, tertúlias exposições, ações de formação e concertos e colaborar na respetiva programação;
+i) Coordenar, apoiar e geria as atividades realizadas na Sala [nome] tais como: espetáculos nas áreas da música, dança e teatro, bem como conferências e palestras; reuniões, seminários, colóquios, conferências, tertúlias exposições, ações de formação e concertos e colaborar na respetiva programação;
 
 j) Exercer as demais funções, procedimentos, tarefas ou atribuições que lhe forem cometidos por lei, norma, regulamento, deliberação, despacho ou determinação superior.
 

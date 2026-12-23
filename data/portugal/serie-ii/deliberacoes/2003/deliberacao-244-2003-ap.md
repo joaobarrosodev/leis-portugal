@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 244/2003 - AP. - Por deliberação do conselho de administração do Hospital de Cândido de Figueiredo de 3 de Janeiro de 2003:
 
-Ernesto Moreira Castanheira, técnico principal de dietética - autorizada a equiparação a bolseiro a tempo parcial para Frequentar o curso do 2.º ciclo da licenciatura em dietética na Escola Superior de Tecnologia da Saúde de Lisboa, excepto no período das pausas lectivas, para o ano lectivo de 2002-2003. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico principal de dietética - autorizada a equiparação a bolseiro a tempo parcial para Frequentar o curso do 2.º ciclo da licenciatura em dietética na Escola Superior de Tecnologia da Saúde de Lisboa, excepto no período das pausas lectivas, para o ano lectivo de 2002-2003. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Janeiro de 2003. - O Administrador-Delegado, José Manuel Lopes Martins.

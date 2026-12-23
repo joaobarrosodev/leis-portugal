@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Aviso n.º 21540/2023](https://diariodarepublica.pt/dr/detalhe/aviso/21540-2023-223939407), no Diário da República, 2.ª série, n.º 216, de 8 de novembro de 2023, retifica-se que, na deliberação da Assembleia Municipal, onde se lê:
 
-«[...] a proposta que integra o ponto um da Ordem-do-dia: 'Apreciação e votação das Medidas Preventivas no âmbito da Elaboração do Plano de Pormenor do Canal do Paraíso' [...]»
+«[...] a proposta que integra o ponto um da Ordem-do-dia: 'Apreciação e votação das Medidas Preventivas no âmbito da Elaboração do Plano de Pormenor do Canal [nome]' [...]»
 
 deve ler-se:
 
-«[...] a proposta que integra o ponto um da Ordem-do-dia: 'Apreciação e votação das Medidas Preventivas no âmbito da Elaboração do Plano de Pormenor do Caís do Paraíso' [...]»
+«[...] a proposta que integra o ponto um da Ordem-do-dia: 'Apreciação e votação das Medidas Preventivas no âmbito da Elaboração do Plano de Pormenor do [nome]' [...]»
 
 14 de novembro de 2023. - O Presidente da Câmara Municipal, José Agostinho Ribau Esteves, eng.º
 

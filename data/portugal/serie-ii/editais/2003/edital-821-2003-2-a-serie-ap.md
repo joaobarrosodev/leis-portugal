@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ validation:
 
 # Edital n.º 821/2003 (2.ª série) - AP
 
-Edital n.º 821/2003 (2.ª série) - AP. - Para os devidos efeitos e com fundamento na alínea d) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com as alterações do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, aplicável por força do [Decreto-Lei n.º 409/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/409-1991-288869), de 17 de Outubro, se torna público que, por deliberação da Junta de Freguesia de 30 de Abril de 2003, foi celebrado contrato a termo certo com Sofia de Jesus Ribeiro Rodrigues Tavares, para exercer as funções de auxiliar dos serviços gerais com a remuneração mensal ilíquida de 381,71 euros, pelo período de um ano, com início a 1 de Maio de 2003.
+Edital n.º 821/2003 (2.ª série) - AP. - Para os devidos efeitos e com fundamento na alínea d) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com as alterações do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, aplicável por força do [Decreto-Lei n.º 409/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/409-1991-288869), de 17 de Outubro, se torna público que, por deliberação da Junta de Freguesia de 30 de Abril de 2003, foi celebrado contrato a termo certo com [nome], para exercer as funções de auxiliar dos serviços gerais com a remuneração mensal ilíquida de 381,71 euros, pelo período de um ano, com início a 1 de Maio de 2003.
 
 9 de Julho de 2003. - O Presidente da Junta, José Pacheco Álvaro.

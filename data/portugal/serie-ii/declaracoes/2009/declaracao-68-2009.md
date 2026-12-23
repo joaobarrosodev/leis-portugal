@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Declaração n.º 68/2009
 
-Nos termos do [Despacho n.º 7465/2008](https://diariodarepublica.pt/dr/detalhe/despacho/7465-2008-2202612), de 13 de Março, ao abrigo do disposto no n.º 4 do artigo 12.º do [Decreto Regulamentar n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2008-386830), de 10 de Janeiro, delego nos Vice-Presidentes da Comissão Administrativa Provisória, Joaquim de Almeida e Silva e Adérito dos Santos Miguel Lourenço Marques, em exercício de funções nesta Escola Secundária do Cartaxo, no âmbito do processo de avaliação do desempenho dos docentes a competência para a prática dos actos referentes aos parâmetros classificativos constantes do n.º 1 e 2 do artigo 18.º do [Decreto Regulamentar n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2008-386830) de 10 de Janeiro, conforme lista nominal tornada pública nos locais de estilo desta Escola, produzindo efeitos a partir do dia 2 de Fevereiro de 2009.
+Nos termos do [Despacho n.º 7465/2008](https://diariodarepublica.pt/dr/detalhe/despacho/7465-2008-2202612), de 13 de Março, ao abrigo do disposto no n.º 4 do artigo 12.º do [Decreto Regulamentar n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2008-386830), de 10 de Janeiro, delego nos Vice-Presidentes da Comissão Administrativa Provisória, [nome], em exercício de funções nesta Escola Secundária do Cartaxo, no âmbito do processo de avaliação do desempenho dos docentes a competência para a prática dos actos referentes aos parâmetros classificativos constantes do n.º 1 e 2 do artigo 18.º do [Decreto Regulamentar n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2008-386830) de 10 de Janeiro, conforme lista nominal tornada pública nos locais de estilo desta Escola, produzindo efeitos a partir do dia 2 de Fevereiro de 2009.
 
 23 de Fevereiro de 2009. - O Presidente da Comissão Administrativa Provisória, António José Pinto.

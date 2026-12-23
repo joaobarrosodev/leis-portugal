@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1010460:por
 title: Declaração de Rectificação n.º 2620/2010
 short_title: null
-summary: Promoção à categoria de assessora principal (área de recursos humanos) da licenciada Maria Lídia Mítelo Peralta Rama
-  Morão de Paiva Cardoso
+summary: Promoção à categoria de assessora principal (área de recursos humanos) da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +96,7 @@ Por ter sido publicado com inexactidão o despacho (extracto) n.º 12948/2006 (2
 
 «Por despacho de 25 de Maio de 2006 do presidente do conselho directivo:
 
-Licenciada Maria Lídia Mítelo Peralta Rama Morão de Paiva Cardoso, assessora (área de recursos humanos) do quadro dos Serviços Centrais da Faculdade de Ciências e Tecnologia da Universidade de Coimbra - promovida a assessora principal (área de recursos humanos) dos mesmos Serviços nos termos do n.º 6 do artigo 29.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), na redacção dada pelo Decreto-Lei n.º 51/205, sendo remunerada pela nova categoria e escalão a partir do dia 8 de Maio de 2006, nos termos do despacho autorizador a que alude o artigo 30.º do mesmo diploma.
+Licenciada [nome], assessora (área de recursos humanos) do quadro dos Serviços Centrais da Faculdade de Ciências e Tecnologia da Universidade de Coimbra - promovida a assessora principal (área de recursos humanos) dos mesmos Serviços nos termos do n.º 6 do artigo 29.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), na redacção dada pelo Decreto-Lei n.º 51/205, sendo remunerada pela nova categoria e escalão a partir do dia 8 de Maio de 2006, nos termos do despacho autorizador a que alude o artigo 30.º do mesmo diploma.
 
 (Não carece de fiscalização prévia nos termos do n.º 1 do artigo 114.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto).»
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ O conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P.
 
 1 - Revogar o n.º 1.2.2 e as respetivas alíneas da [Deliberação n.º 2233/2011](https://diariodarepublica.pt/dr/detalhe/deliberacao/2233-2011-2006260), publicada no Diário da República, 2.ª série, n.º 230, de 30 de novembro de 2011, com efeitos a partir de 02 de dezembro de 2011.
 
-2 - Delegar na Diretora do Departamento de Apoios ao Investimento (DAI), Dra. Maria do Rosário Gama Martins dos Santos de Sousa Sequeira, as seguintes competências:
+2 - Delegar na Diretora do Departamento de Apoios ao Investimento (DAI), Dra. [nome], as seguintes competências:
 
 a) No âmbito do Programa de Apoios do Fundo Florestal Permanente, e quando for caso disso, outorgar, em representação do IFAP, os contratos relativos às candidaturas, devidamente homologadas, bem como notificar a sua rescisão ou modificação;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Para os devidos efeitos se declara que a [Deliberação n.º 674/2025](https://d
 
 1 - Na página 10 (anexo) da [Deliberação n.º 674/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/674-2025-918884641), da Comissão Nacional de Acesso ao Ensino Superior, publicada no Diário da República, 2.ª série, n.º 98, de 22 de maio de 2025, onde se lê:
 
-| 13 INGLÊS | CARIBBEAN ADVANCED PROFICIENCYEXAMINATION (CAPE) | ENGLISH A/ENGLISH B | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
+| 13 INGLÊS | [nome] (CAPE) | ENGLISH A/ENGLISH B | Todas as Instituições de Ensino Superior Público e Estabelecimentos de Ensino Superior Privado |
 | --- | --- | --- | --- |
 
 deve ler-se:

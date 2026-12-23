@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,18 +88,18 @@ validation:
 
 # Edital n.º 412/2004 (2.ª série)
 
-Edital n.º 412/2004 (2.ª série). - Luís de Jesus Santos Soares, professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de uma vaga de professor-adjunto da Escola Superior de Música e das Artes do Espectáculo, área científica de Música, na especialidade de Acústica e Organologia, aberto pelo edital n.º 46/2004, publicado no Diário da República, 2.ª série, n.º 23, de 28 de Novembro de 2004, é constituído por:
+Edital n.º 412/2004 (2.ª série). - [nome], professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de uma vaga de professor-adjunto da Escola Superior de Música e das Artes do Espectáculo, área científica de Música, na especialidade de Acústica e Organologia, aberto pelo edital n.º 46/2004, publicado no Diário da República, 2.ª série, n.º 23, de 28 de Novembro de 2004, é constituído por:
 
-Presidente - Luís de Jesus Santos Soares, professor catedrático, presidente do Instituto Politécnico do Porto.
+Presidente - [nome], professor catedrático, presidente do Instituto Politécnico do Porto.
 
 Vogais:
 
-João Filipe Soutelo Soeiro de Carvalho, professor associado do Departamento de Ciências Musicais da Universidade Nova de Lisboa.
+[nome], professor associado do Departamento de Ciências Musicais da Universidade Nova de Lisboa.
 
-José Manuel Vieira Antunes, investigador do Instituto Tecnológico e Nuclear e director do Laboratório de Dinâmica Aplicada.
+[nome], investigador do Instituto Tecnológico e Nuclear e director do Laboratório de Dinâmica Aplicada.
 
-Rui Jorge de Sousa Coelho, professor-adjunto da Escola Superior de Música e das Artes do Espectáculo do Instituto Politécnico do Porto.
+[nome], professor-adjunto da Escola Superior de Música e das Artes do Espectáculo do Instituto Politécnico do Porto.
 
-Francisco Eduardo Antunes Soares de Melo, professor-adjunto da Escola Superior de Música e das Artes do Espectáculo do Instituto Politécnico do Porto.
+[nome], professor-adjunto da Escola Superior de Música e das Artes do Espectáculo do Instituto Politécnico do Porto.
 
-3 de Março de 2004. - O Presidente, Luís J.S. Soares.
+3 de Março de 2004. - O Presidente, [nome].

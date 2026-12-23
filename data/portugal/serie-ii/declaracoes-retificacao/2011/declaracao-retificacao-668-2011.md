@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1827611:por
 title: Declaração de Rectificação n.º 668/2011
 short_title: null
-summary: Rectifica a publicação relativa ao docente Pedro Miguel Costa Ribeiro, da Escola Superior de Educação, deste Instituto
+summary: Rectifica a publicação relativa ao docente [nome], da Escola Superior de Educação, deste Instituto
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 668/2011
 
-No despacho (extracto) n.º 5170/2011, publicado no Diário da República, 2.ª série, n.º 59, de 24 de Março de 2011, a p.13891, rectifica-se que onde se lê «[...] Pedro Miguel da Costa Ribeiro, assistente convidado, em regime de tempo parcial, 51,4 %, de 27 de Setembro de 2010 a 31 de Julho de 2011» deve ler-se «[...] Pedro Miguel da Costa Ribeiro, professor adjunto convidado, em regime de tempo parcial, 51,4 %, de 27 de Setembro de 2010 a 31 de Julho de 2011».
+No despacho (extracto) n.º 5170/2011, publicado no Diário da República, 2.ª série, n.º 59, de 24 de Março de 2011, a p.13891, rectifica-se que onde se lê «[...] [nome], assistente convidado, em regime de tempo parcial, 51,4 %, de 27 de Setembro de 2010 a 31 de Julho de 2011» deve ler-se «[...] [nome], professor adjunto convidado, em regime de tempo parcial, 51,4 %, de 27 de Setembro de 2010 a 31 de Julho de 2011».
 
 30 de Março de 2011. - O Vice-Presidente, Pedro Rodrigues.
 

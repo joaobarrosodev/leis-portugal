@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 2206/2004 - AP
 
-Deliberação n.º 2206/2004 - AP. - Por deliberações do conselho de administração do Centro de Medicina de Reabilitação da Região Centro - Rovisco Pais de 11 de Agosto de 2004 e do conselho de administração do Hospital Dr. Francisco Zagalo, Ovar, de 29 de Setembro de 2004, foi autorizada a permuta das fisioterapeutas de 2.ª classe Fernanda Cristina Ferreria Rei da institutição referenciada em primeiro lugar e Maria de Fátima de Oliveira Moleiro Faim do Hospital referenciadado em segundo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 2206/2004 - AP. - Por deliberações do conselho de administração do Centro de Medicina de Reabilitação da Região Centro - [nome] de 11 de Agosto de 2004 e do conselho de administração do Hospital Dr. Francisco Zagalo, Ovar, de 29 de Setembro de 2004, foi autorizada a permuta das fisioterapeutas de 2.ª classe [nome] da institutição referenciada em primeiro lugar e [nome] do Hospital referenciadado em segundo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 25 de Outubro de 2004. - A Vogal Executiva, Ana Lúcia Castro.

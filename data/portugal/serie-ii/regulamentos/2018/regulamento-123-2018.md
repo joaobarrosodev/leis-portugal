@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -216,7 +218,7 @@ validation:
 
 # Regulamento n.º 123/2018
 
-Fernando Fidalgo Caçoilo, licenciado em engenharia mecânica, presidente da Câmara Municipal de Ílhavo,
+[nome], licenciado em engenharia mecânica, presidente da Câmara Municipal de Ílhavo,
 
 Faz público que a Assembleia Municipal de Ílhavo, em sessão extraordinária, realizada a 21 de julho de 2017, nos termos da alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 12 de julho de 2017, aprovou o Regulamento Municipal da Urbanização e da Edificação de Ílhavo.
 
@@ -1864,7 +1866,7 @@ c) Para as instalações existentes e que não foram sujeitas a inspeção, a pa
 
 ###### Artigo 112.º — Acidentes
 
-1 - As EMA e os proprietários das instalações, diretamente ou através daquelas, são obrigados a participar à Câmara Municipal todos os acidentes ocorridos nas instalações, no prazo máximo de 3 dias após a ocorrência, devendo esta comunicação ser imediata no caso de haver vítimas mortais.
+1 - [nome] e os proprietários das instalações, diretamente ou através daquelas, são obrigados a participar à Câmara Municipal todos os acidentes ocorridos nas instalações, no prazo máximo de 3 dias após a ocorrência, devendo esta comunicação ser imediata no caso de haver vítimas mortais.
 
 2 - Sempre que dos acidentes resultem mortes, feridos graves ou prejuízos materiais importantes, deve a instalação ser imobilizada e selada até ser realizada uma inspeção às instalações a fim de ser elaborado um relatório técnico que faça a descrição pormenorizada do acidente.
 

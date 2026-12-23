@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 67/2001 (2.ª série)
 
-Declaração n.º 67/2001 (2.ª série). - Faz-se público que, por despacho da Ministra da Saúde de 22 de Novembro de 2000, a pedido da Administração Regional de Saúde de Lisboa e Vale do Tejo - Sub-Região de Saúde de Setúbal, foi autorizada a expropriação, por utilidade pública com carácter de urgência, de uma parcela de terreno com uma área de 4640 m2, propriedade de Gualdino Lopes Faúlha, localizada na freguesia de Santiago, concelho de Alcácer do Sal, a destacar do prédio inscrito na matriz cadastral rústica da freguesia de Santiago, sob o artigo 53 da Secção AA, descrito na Conservatória do Registo Predial de Alcácer do Sal sob o n.º 1983, a fl. 168 do livro B-3, a confrontar a norte com o artigo 54 da matriz cadastral rústica da referida freguesia, a sul e a nascente com o próprio e a poente com a Azinhaga do Poço Velho e Alameda de José Saramago, destinado a construir o novo centro de saúde de Alcácer do Sal.
+Declaração n.º 67/2001 (2.ª série). - Faz-se público que, por despacho da Ministra da Saúde de 22 de Novembro de 2000, a pedido da Administração Regional de Saúde de Lisboa e Vale do Tejo - Sub-Região de Saúde de Setúbal, foi autorizada a expropriação, por utilidade pública com carácter de urgência, de uma parcela de terreno com uma área de 4640 m2, propriedade de [nome], localizada na freguesia de Santiago, concelho de Alcácer do Sal, a destacar do prédio inscrito na matriz cadastral rústica da freguesia de Santiago, sob o artigo [número] da Secção AA, descrito na Conservatória do Registo Predial de Alcácer do Sal sob o n.º [número], a fl. 168 do livro B-3, a confrontar a norte com o artigo 54 da matriz cadastral rústica da referida freguesia, a sul e a nascente com o próprio e a poente com a [nome], destinado a construir o novo centro de saúde de Alcácer do Sal.
 
 No mesmo despacho foi autorizada a posse administrativa do terreno, uma vez que tal decisão se torna necessária para permitir o início imediato dos trabalhos.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,30 +91,30 @@ validation:
 
 Portaria n.º 877/2005 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de tenente desde 9 de Julho de 2005, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, aprovado pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, contando a antiguidade e efeitos administrativos desde a mesma data, os alferes em seguida mencionados:
 
-ALF C REC.AML.VBL RC (12662399), Armando Vitor Bártolo Pacheco da Silva.
+ALF C REC.AML.VBL RC ([número]), [nome].
 
-ALF C TRANSM.CAV RC (16886500), Cláudio Miguel Rodrigues Lopes.
+ALF C TRANSM.CAV RC ([número]), [nome].
 
-ALF C REC.AML.VBL RC (03426996), Daniel Ferreira da Silva.
+ALF C REC.AML.VBL RC ([número]), [nome].
 
-ALF C REC.AML.VBL RC (07575197), Francisco Seone Condeço Bento.
+ALF C REC.AML.VBL RC ([número]), [nome].
 
-ALF A CAMP.INFO.OBS.LIGAC RC (12574598), Gonçalo Jorge Martins de Carvalho Ferreira.
+ALF A CAMP.INFO.OBS.LIGAC RC ([número]), [nome].
 
-ALF E SAP.Engenharia RC (06133900), Henrique José Mendes Gomes.
+ALF E SAP.Engenharia RC ([número]), [nome].
 
-ALF SP Secretariado RC (15167399), José Frederico Teixeira.
+[nome] ([número]), [nome].
 
-ALF A TRANSM.ART. RC (12875699), Maria Manuela Freitas de Sousa.
+ALF A TRANSM.ART. RC ([número]), [nome].
 
-ALF C REC.AML.VBL RC (09265998), Mauro Alexandre Coelho Martins.
+ALF C REC.AML.VBL RC ([número]), [nome].
 
-ALF AM Intendência RC (02804698), Norberto Augusto Preto.
+[nome] ([número]), [nome].
 
-ALF AM Intendência RC (11092795), Olívia Maria Lourenço Bernardino.
+[nome] ([número]), [nome].
 
-ALF C REC.AML.VBL RC (18040600), Paulo Alexandre Pedreira Eiras.
+ALF C REC.AML.VBL RC ([número]), [nome].
 
-ALF C REC.AML.VBL RC (10757198), Rui Manuel da Silva Rodrigues.
+ALF C REC.AML.VBL RC ([número]), [nome].
 
-10 de Agosto de 2005. - Por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Rui Garcia Simões, COR INF.
+10 de Agosto de 2005. - Por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,17 +92,17 @@ Deliberação n.º 56/2004. - Por deliberação do Conselho Superior dos Tribuna
 
 a) Foram nomeados, para um mandato de cinco anos, com efeitos reportados a 1 de Janeiro de 2004, presidentes dos tribunais administrativos e fiscais indicados, os seguintes juízes conselheiros do Supremo Tribunal Administrativo:
 
-i) Juiz conselheiro Dr. Adelino Lopes - Tribunal Administrativo e Fiscal de Loures e, em acumulação, Tribunal Administrativo e Fiscal de Leiria;
+i) Juiz conselheiro Dr. [nome] - Tribunal Administrativo e Fiscal de Loures e, em acumulação, Tribunal Administrativo e Fiscal de Leiria;
 
-ii) Juiz conselheiro Dr. Abel Ferreira Atanásio - Tribunal Administrativo e Fiscal de Almada e, em acumulação, Tribunal Administrativo e Fiscal de Loulé;
+ii) Juiz conselheiro Dr. [nome] - Tribunal Administrativo e Fiscal de Almada e, em acumulação, Tribunal Administrativo e Fiscal de Loulé;
 
-iii) Juiz conselheiro Dr. João Pedro Araújo Cordeiro - Tribunal Administrativo e Fiscal de Coimbra e, em acumulação, Tribunal Administrativo e Fiscal de Castelo Branco;
+iii) Juiz conselheiro Dr. [nome] - Tribunal Administrativo e Fiscal de Coimbra e, em acumulação, Tribunal Administrativo e Fiscal de Castelo Branco;
 
-iv) Juiz conselheiro Dr. José Joaquim de Almeida Lopes - Tribunal Administrativo e Fiscal do Porto e, em acumulação, Tribunal Administrativo e Fiscal de Viseu;
+iv) Juiz conselheiro Dr. [nome] - Tribunal Administrativo e Fiscal do Porto e, em acumulação, Tribunal Administrativo e Fiscal de Viseu;
 
-v) Juiz conselheiro Dr. Alfredo Aníbal Bravo Coelho Madureira - Tribunal Administrativo e Fiscal de Sintra e, em acumulação, Tribunal Administrativo e Fiscal de Lisboa;
+v) Juiz conselheiro Dr. [nome] - Tribunal Administrativo e Fiscal de Sintra e, em acumulação, Tribunal Administrativo e Fiscal de Lisboa;
 
-vi) Juiz conselheiro Dr. Américo Joaquim Pires Esteves - Tribunal Administrativo e Fiscal de Penafiel e, em acumulação, Tribunal Administrativo e Fiscal de Braga, continuando os referidos juízes conselheiros a exercer funções no Supremo Tribunal Administrativo, de acordo com o artigo 93.º, n.º 2, do ETAF (redacção da [Lei n.º 107-D/2003](https://diariodarepublica.pt/dr/detalhe/lei/107-d-2003-673600), de 31 de Dezembro).
+vi) Juiz conselheiro Dr. [nome] - Tribunal Administrativo e Fiscal de Penafiel e, em acumulação, Tribunal Administrativo e Fiscal de Braga, continuando os referidos juízes conselheiros a exercer funções no Supremo Tribunal Administrativo, de acordo com o artigo 93.º, n.º 2, do ETAF (redacção da [Lei n.º 107-D/2003](https://diariodarepublica.pt/dr/detalhe/lei/107-d-2003-673600), de 31 de Dezembro).
 
 b) Os presidentes dos tribunais administrativos e fiscais serão substituídos pelo juiz por eles designado de entre os que prestam serviço no Tribunal e, na sua falta ou impedimento, pelo juiz mais antigo.
 

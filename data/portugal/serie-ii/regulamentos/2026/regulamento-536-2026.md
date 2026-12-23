@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -372,7 +374,7 @@ h) Compete à Divisão Municipal de Obras Urbanismo e Ambiente, informar o Servi
 
 i) Compete às Bibliotecas Municipais a inventariação dos livros e outras obras adstritas à mesma, que deve ser elaborada de acordo com as normas em vigor nesta matéria;
 
-j) Compete ao Museu Casa Estúdio Carlos Relvas, nos termos do disposto no artigo 37.º do Regulamento Municipal da Casa Estúdio Carlos Relvas, proceder ao registo, marcação e inventariação de todo o espólio incorporado no Museu, fazer o levantamento fotográfico digital do referido espólio para a ficha informática e para o arquivo fotográfico do Museu, bem como informatizar o registo geral de inventário e atualizar a base de dados do Museu e organizar, a nível informático, as informações disponíveis de cada objeto, incluindo os dados a disponibilizar na Internet;
+j) Compete ao Museu Casa Estúdio [nome], nos termos do disposto no artigo 37.º do Regulamento Municipal da Casa Estúdio [nome], proceder ao registo, marcação e inventariação de todo o espólio incorporado no Museu, fazer o levantamento fotográfico digital do referido espólio para a ficha informática e para o arquivo fotográfico do Museu, bem como informatizar o registo geral de inventário e atualizar a base de dados do Museu e organizar, a nível informático, as informações disponíveis de cada objeto, incluindo os dados a disponibilizar na Internet;
 
 k) Sempre que seja adquirido um ativo que passe a fazer parte integrante do ativo imobilizado, o Serviço de Contabilidade procederá à sua regularização contabilística de acordo com o definido nas NCP’s;
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:122184167:por
 title: Regulamento n.º 380/2019
 short_title: null
-summary: Alteração ao Regulamento Municipal do Prémio Literário «Alves Redol»
+summary: Alteração ao Regulamento Municipal do Prémio Literário «[nome]»
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,13 +110,13 @@ validation:
 
 # Regulamento n.º 380/2019
 
-Nos termos do artigo 139.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07/01, a alteração ao Regulamento Municipal do Prémio Literário "Alves Redol", aprovado pela Assembleia Municipal na sua sessão ordinária de 2019/04/04, sob proposta da Câmara Municipal, aprovada na sua reunião ordinária de 2019/03/20, cujo projeto foi submetido a consulta pública mediante publicação do aviso n.º 18327/2018 Diário da República, 2.ª série, n.º 236, de 2018/12/07, conforme consta do edital n.º 170/2019, datado de 2019/04/08.
+Nos termos do artigo 139.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07/01, a alteração ao Regulamento Municipal do Prémio Literário "[nome]", aprovado pela Assembleia Municipal na sua sessão ordinária de 2019/04/04, sob proposta da Câmara Municipal, aprovada na sua reunião ordinária de 2019/03/20, cujo projeto foi submetido a consulta pública mediante publicação do aviso n.º 18327/2018 Diário da República, 2.ª série, n.º 236, de 2018/12/07, conforme consta do edital n.º 170/2019, datado de 2019/04/08.
 
-Alteração ao Regulamento Municipal do Prémio Literário "Alves Redol"
+Alteração ao Regulamento Municipal do Prémio Literário "[nome]"
 
 Preâmbulo
 
-O Prémio Literário Alves Redol tem vindo a ganhar um lugar seguro no panorama de apoio à edição de autores de língua portuguesa.
+O Prémio Literário [nome] tem vindo a ganhar um lugar seguro no panorama de apoio à edição de autores de língua portuguesa.
 
 O presente Regulamento visa atualizar e uniformizar a apresentação com o atual articulado, clarificar a instrução de candidaturas, os critérios de avaliação e divulgação das obras vencedoras.
 
@@ -128,7 +130,7 @@ O presente Regulamento foi submetido a consulta pública, pelo prazo de trinta d
 
 ###### Artigo 1.º — Objeto
 
-A Câmara Municipal de Vila Franca de Xira (doravante CMVFX) institui o concurso denominado Prémio Literário "Alves Redol", prestando assim homenagem à memória do grande romancista vila-franquense.
+A Câmara Municipal de Vila Franca de Xira (doravante CMVFX) institui o concurso denominado Prémio Literário "[nome]", prestando assim homenagem à memória do grande romancista vila-franquense.
 
 ###### Artigo 2.º — Modalidades Literárias
 
@@ -156,15 +158,15 @@ O presente concurso terá como requisito único a apresentação dos trabalhos r
 
 3 - Os três (3) exemplares do trabalho literário deverão ser colocados noutro envelope fechado com o nome da obra e pseudónimo do autor no seu exterior.
 
-4 - Ambos os envelopes deverão ser colocados dentro de um terceiro envelope fechado que no seu exterior deverá conter apenas nome do concurso, Prémio Literário Alves Redol.
+4 - Ambos os envelopes deverão ser colocados dentro de um terceiro envelope fechado que no seu exterior deverá conter apenas nome do concurso, Prémio Literário [nome].
 
 5 - O envelope poderá ser entregue pessoalmente num dos seguintes locais:
 
-a) Loja do Munícipe em Vila Franca de Xira praça Bartolomeu Dias, n.º 9 - Quinta da Mina, 2600-076 Vila Franca de Xira
+a) Loja do Munícipe em Vila Franca de Xira praça [nome], n.º 9 - Quinta da Mina, 2600-076 Vila Franca de Xira
 
-b) Delegação da Câmara Municipal em Alverca do Ribatejo (av. Capitão João de Almeida Meleças, n.º 38, 2615-049 Alverca do Ribatejo);
+b) Delegação da Câmara Municipal em Alverca do Ribatejo (av. Capitão [nome], n.º 38, 2615-049 Alverca do Ribatejo);
 
-c) Delegação da Póvoa de Santa Iria (Palácio Quinta da Piedade, rua Padre Manuel Duarte, 2625 Póvoa de Santa Iria).
+c) Delegação da Póvoa de Santa Iria (Palácio Quinta da Piedade, rua [nome], 2625 Póvoa de Santa Iria).
 
 6 - Em caso de impossibilidade na entrega pessoal do envelope, o mesmo deverá ser enviado por via postal para a morada constante na alínea a) do n.º 5 do presente artigo.
 
@@ -226,7 +228,7 @@ c) Um escritor com obra publicada.
 
 3 - A indicação dos elementos que compõem o júri será efetuada por edital.
 
-4 - Os elementos do júri serão convidados a estarem presentes e participarem na sessão de apresentação do vencedor do concurso Prémio Literário Alves Redol que decorrerá em data, local e hora a indicar em edital.
+4 - Os elementos do júri serão convidados a estarem presentes e participarem na sessão de apresentação do vencedor do concurso Prémio Literário [nome] que decorrerá em data, local e hora a indicar em edital.
 
 ###### Artigo 11.º — Prémios
 
@@ -242,7 +244,7 @@ b) Romance: 7.500,00(euro) (sete mil e quinhentos euros).
 
 4 - O júri pode atribuir duas menções honrosas por cada modalidade literária sem direito a prémio pecuniário.
 
-5 - Sem prejuízo do referido no presente artigo, o júri reserva-se o direito de não atribuir qualquer prémio e/ou menção honrosa se entender que os trabalhos concorrentes ao Prémio Literário Alves Redol não apresentam a qualidade minimamente exigida.
+5 - Sem prejuízo do referido no presente artigo, o júri reserva-se o direito de não atribuir qualquer prémio e/ou menção honrosa se entender que os trabalhos concorrentes ao Prémio Literário [nome] não apresentam a qualidade minimamente exigida.
 
 6 - Das decisões tomadas pelo Júri não cabe recurso.
 
@@ -250,7 +252,7 @@ b) Romance: 7.500,00(euro) (sete mil e quinhentos euros).
 
 ###### Artigo 12.º — Divulgação dos prémios
 
-1 - A ata referida no n.º 1 do artigo anterior é divulgada no último trimestre do ano de edição do Prémio Literário Alves Redol, após apresentação em reunião do executivo.
+1 - A ata referida no n.º 1 do artigo anterior é divulgada no último trimestre do ano de edição do Prémio Literário [nome], após apresentação em reunião do executivo.
 
 2 - O teor da deliberação mencionada no artigo anterior é publicitado por edital e divulgado no website da Câmara Municipal de Vila Franca de Xira (https://www.cm-vfxira.pt/), ou no website da Divisão de Bibliotecas e Arquivo (https://bmvfx.cm-vfxira.pt/), na imprensa local e/ou regional e/ou nacional.
 
@@ -258,7 +260,7 @@ b) Romance: 7.500,00(euro) (sete mil e quinhentos euros).
 
 1 - A Câmara Municipal poderá apoiar a edição e eventual aquisição de um determinado número de exemplares dos trabalhos premiados, devidamente ponderadas, em momento próprio, pelo(a) presidente da câmara municipal ou em quem for delegada a competência para tal.
 
-2 - Para efeitos do apoio à edição, a editora tem de incluir obrigatoriamente no corpo gráfico da obra a menção do Prémio Literário Alves Redol, bem como o logotipo da Câmara Municipal de Vila Franca de Xira.
+2 - Para efeitos do apoio à edição, a editora tem de incluir obrigatoriamente no corpo gráfico da obra a menção do Prémio Literário [nome], bem como o logotipo da Câmara Municipal de Vila Franca de Xira.
 
 ###### Artigo 14.º — Recolha de Dados Pessoais
 
@@ -266,7 +268,7 @@ b) Romance: 7.500,00(euro) (sete mil e quinhentos euros).
 
 2 - A apresentação das candidaturas, deve ser realizada nos termos do artigo 5.º do presente regulamento, sendo necessário para o efeito o consentimento expresso, de forma livre, específica e informada do titular dos dados pessoais no momento da apresentação da ficha de inscrição, conforme Anexo, sendo motivo de rejeição da candidatura a falta de consentimento expresso.
 
-3 - Na ficha de inscrição, deverá ser assinalado o consentimento do titular dos dados cujo texto terá a seguinte redação: "Declaro ao abrigo do Regulamento Geral sobre a Proteção de Dados, que dou o meu consentimento de forma livre, específica e informada, para a recolha e tratamento dos meus dados pessoais por parte do município de Vila Franca de Xira, abrangendo todas as atividades de tratamento realizadas com a finalidade de participar no Prémio Literário "Alves Redol" e que enquanto titular dos dados pessoais, tenho conhecimento que a qualquer momento poderei retirar o consentimento agora facultado, não comprometendo a licitude do tratamento efetuado com base no mesmo e sem prejuízo da necessidade desses dados se manterem arquivados, sempre que se justifique, pelo período legal adequado às razões que o determinem."
+3 - Na ficha de inscrição, deverá ser assinalado o consentimento do titular dos dados cujo texto terá a seguinte redação: "Declaro ao abrigo do Regulamento Geral sobre a Proteção de Dados, que dou o meu consentimento de forma livre, específica e informada, para a recolha e tratamento dos meus dados pessoais por parte do município de Vila Franca de Xira, abrangendo todas as atividades de tratamento realizadas com a finalidade de participar no Prémio Literário "[nome]" e que enquanto titular dos dados pessoais, tenho conhecimento que a qualquer momento poderei retirar o consentimento agora facultado, não comprometendo a licitude do tratamento efetuado com base no mesmo e sem prejuízo da necessidade desses dados se manterem arquivados, sempre que se justifique, pelo período legal adequado às razões que o determinem."
 
 4 - Nos termos previstos no Regulamento Geral sobre a Proteção de Dados, é garantido ao titular dos dados pessoais o direito de acesso, atualização, retificação e eliminação desses mesmos dados.
 
@@ -276,13 +278,13 @@ b) Romance: 7.500,00(euro) (sete mil e quinhentos euros).
 
 7 - Os concorrentes e elementos do júri que participem do evento da entrega de prémios, ficam informados que o município irá proceder à captação e divulgação de imagens, fotografia e/ou vídeo, assim como incorporar estes mesmos conteúdos no seu arquivo fotográfico e audiovisual.
 
-8 - A recolha dos dados pessoais solicitados tem por finalidade a participação no Prémio Literário Alves Redol, sem serem comunicados ou transmitidos para qualquer outra entidade.
+8 - A recolha dos dados pessoais solicitados tem por finalidade a participação no Prémio Literário [nome], sem serem comunicados ou transmitidos para qualquer outra entidade.
 
 9 - O chefe da unidade orgânica do município com competência para a presente iniciativa fica responsável pelos dados pessoais agora recolhidos.
 
 ###### Artigo 15.º — Disposições Finais e Complementares
 
-A inscrição para participação no Prémio Literário "Alves Redol" pressupõe a aceitação tácita do presente Regulamento.
+A inscrição para participação no Prémio Literário "[nome]" pressupõe a aceitação tácita do presente Regulamento.
 
 ###### Artigo 16.º — Dúvidas e Omissões
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1262,7 +1264,7 @@ Assim, no apuramento do custo da contrapartida de uma inumação em sepultura te
 
 Licenciamentos Diversos (Tipo I)
 
-Compreende-se nesta epígrafe as prestações tributáveis concernentes a Condução de Veículos, Mercados e Feiras, Recintos de espectáculos e Divertimentos Públicos, Exercício da Actividade de Transporte de Aluguer em Veículos Ligeiros de Passageiros (Táxis), Exploração de Máquinas Automáticas, Eléctricas e Electromecânicas de Diversão, Exercício das Actividades Transferidas para as Câmaras Municipais da Competência dos Governos Civis, Vistorias Sanitárias e Inspecções a Ascensores.
+Compreende-se nesta epígrafe as prestações tributáveis concernentes a Condução de Veículos, Mercados e Feiras, Recintos de espectáculos e Divertimentos Públicos, Exercício da Actividade de Transporte de Aluguer em Veículos Ligeiros de Passageiros (Táxis), Exploração de Máquinas Automáticas, [nome], Exercício das Actividades Transferidas para as Câmaras Municipais da Competência dos Governos Civis, Vistorias Sanitárias e Inspecções a Ascensores.
 
 Como suporte à fundamentação do valor das taxas fixadas em contrapartida dos actos e licenciamentos referidos foi tido em conta, sobretudo, o custo da contrapartida, designadamente os custos inerentes à actividade de apreciação e licenciamento. Nalguns casos, devidamente identificados no anexo, foi ainda fixado um coeficiente de desincentivo conducente a desincentivar actividades que gerassem externalidades negativas.
 

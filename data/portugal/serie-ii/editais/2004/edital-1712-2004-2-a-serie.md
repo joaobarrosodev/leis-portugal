@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,15 +160,15 @@ Presidente - Maria Filomena Pereira Gomes, professora-coordenadora da Escola Sup
 
 Vogais efectivos:
 
-Maria de Oliveira Carvalho Rito, professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian.
 
-Maria Augusta Martinho da Silva, professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian.
 
 Vogais suplentes:
 
-Maria Goreti Silva Ramos Mendes, professora-adjunta da Escola Superior de Enfermagem de Calouste Gulbenkian.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Calouste Gulbenkian.
 
-Maria Manuela Cunha Silva Melo, professora-adjunta da Escola Superior de Enfermagem de Calouste Gulbenkian.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Calouste Gulbenkian.
 
 18 - No caso de impedimento, a presidente do júri será substituída pelo 1.º vogal efectivo.
 

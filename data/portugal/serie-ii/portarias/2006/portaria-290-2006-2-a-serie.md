@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de oficiais TOMET:
 
 Tenente-Coronel:
 
-MAJ/TOMET ADCN 043608-K, António João Ferreira Nunes, JHQL.
+MAJ/TOMET ADCN [número], [nome], JHQL.
 
-MAJ/TOMET ADCN 043705-A, Rui Alfredo Faustino Campos, EMFADI.
+MAJ/TOMET ADCN [número], [nome], EMFADI.
 
-MAJ/TOMEt Q 043607-A, José Manuel dos Reis Dias, CFMTFA.
+MAJ/TOMEt Q [número], [nome], CFMTFA.
 
-Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o terceiro ocupa a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR TOMET 016585-K, Miguel Mestre Matias, verificada em 30 de Novembro de 2005.
+Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o terceiro ocupa a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR TOMET [número], [nome], verificada em 30 de Novembro de 2005.
 
 Contam a antiguidade e os efeitos administrativos desde 30 de Novembro de 2005.
 

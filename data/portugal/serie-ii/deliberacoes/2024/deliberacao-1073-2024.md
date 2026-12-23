@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ validation:
 
 O Conselho Regional do Porto, reunido em sessão plenária de 15 de março de 2024, deliberou, ao abrigo das disposições conjugadas no artigo 44.º, n.º 1 do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e nos arts. 54.º, n.º 1, als. b) e h), e do n.º 2, do Estatuto da Ordem dos Advogados, aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 9 de setembro, com as alterações subsequentes, delegar com efeitos imediatos:
 
-A competência prevista na alínea b) do n.º 1 do artigo 54.º do Estatuto da Ordem dos Advogados -emitir pareceres sobre os projetos de diplomas legislativos que interessem ao exercício da advocacia e ao patrocínio judiciário em geral, quando tal lhe seja solicitado pelo Conselho Geral - foi delegada, nos termos do disposto no n.º 2 do artigo 54.º do Estatuto da Ordem dos Advogados, no Presidente Jorge Barros Mendes e nos Vogais Olinda Magalhães e Daniel Cardoso da Fonseca.
+A competência prevista na alínea b) do n.º 1 do artigo 54.º do Estatuto da Ordem dos Advogados -emitir pareceres sobre os projetos de diplomas legislativos que interessem ao exercício da advocacia e ao patrocínio judiciário em geral, quando tal lhe seja solicitado pelo Conselho Geral - foi delegada, nos termos do disposto no n.º 2 do artigo 54.º do Estatuto da Ordem dos Advogados, no Presidente Jorge Barros Mendes e nos Vogais [nome].
 
-A competência prevista na alínea h) do n.º 1 do artigo 54.º do Estatuto da Ordem dos Advogados - promover a formação inicial e contínua dos advogados e advogados estagiários, designadamente organizando ou patrocinando conferências e sessões de estudo - foi delegada, nos termos do disposto no n.º 2 do artigo 54.º do Estatuto da Ordem dos Advogados, no Presidente Jorge Barros Mendes e nos Vogais Olinda Magalhães e Daniel Cardoso da Fonseca.
+A competência prevista na alínea h) do n.º 1 do artigo 54.º do Estatuto da Ordem dos Advogados - promover a formação inicial e contínua dos advogados e advogados estagiários, designadamente organizando ou patrocinando conferências e sessões de estudo - foi delegada, nos termos do disposto no n.º 2 do artigo 54.º do Estatuto da Ordem dos Advogados, no Presidente Jorge Barros Mendes e nos Vogais [nome].
 
 A competência prevista nos n.os1, 2 e 3 do artigo 6.º do Regulamento Nacional de Estágio ([Deliberação n.º 1096-A/2017](https://diariodarepublica.pt/dr/detalhe/deliberacao/1096-a-2017-114337028), de 11 de dezembro de 2017), foi delegada no Presidente Jorge Barros Mendes.
 

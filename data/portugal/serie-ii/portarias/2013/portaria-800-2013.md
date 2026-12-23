@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ validation:
 
 ###### Artigo único
 
-1 - Manda o General Chefe do Estado-Maior do Exército, por portaria de 06 de novembro de 2013, promover ao posto de tenente, nos termos dos artigos n.º 56.º, 60.º e 305.º, n.º 1, alínea a), do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, por satisfazer as condições gerais e especiais de promoção, o alferes RC 16285102 Gustavo Rodolfo da Costa Pereira Pinto.
+1 - Manda o General Chefe do Estado-Maior do Exército, por portaria de 06 de novembro de 2013, promover ao posto de tenente, nos termos dos artigos n.º 56.º, 60.º e 305.º, n.º 1, alínea a), do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, por satisfazer as condições gerais e especiais de promoção, o alferes RC [número] [nome].
 
 2 - Este Oficial conta a antiguidade do novo posto desde 01 de outubro de 2013, ficando integrado na primeira posição da estrutura remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

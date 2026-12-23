@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Aida Maria de Matos Pardal, Enfermeira Gestora no Serviço de Psiquiatria, acumulando funções como formadora na empresa Inovinter.
+[nome], Enfermeira Gestora no Serviço de Psiquiatria, acumulando funções como formadora na empresa Inovinter.
 
-Sérgio Paulo Peceguina Franco Carmo Rita, Enfermeiro, acumulando funções na Cercicoa.
+[nome], Enfermeiro, acumulando funções na Cercicoa.
 
-Sérgio Paulo Peceguina Franco Carmo Rita, Enfermeiro, acumulando funções na Associação Humanitária Lar D. Ana Pacheco.
+[nome], Enfermeiro, acumulando funções na Associação Humanitária Lar [nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

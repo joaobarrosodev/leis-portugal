@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1362/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 126, de 1 de Julho de 2010, o aviso n.º 13124/2010, rectifica-se que onde se lê, na composição do júri, 1.º vogal suplente, «Marília Adélia Maurício Gaspar Rodrigues» deve ler-se «Maria Adélia Maurício Gaspar Rodrigues».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 126, de 1 de Julho de 2010, o aviso n.º 13124/2010, rectifica-se que onde se lê, na composição do júri, 1.º vogal suplente, «[nome]» deve ler-se «[nome]».
 
 1 de Julho de 2010. - A Subdirectora-Geral, Sónia Ramalhinho.
 

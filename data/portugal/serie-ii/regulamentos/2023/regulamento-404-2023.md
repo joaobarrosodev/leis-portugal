@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -303,7 +305,7 @@ a) Município de Arganil (AAAF de Côja e AAAF de S. Martinho da Cortiça);
 
 b) Santa Casa da Misericórdia de Arganil (AAAF de Arganil);
 
-c) Cáritas Diocesana de Coimbra (AAAF e CAF de Pomares e AAAF e CAF de Pombeiro da Beira); e
+c) [nome] (AAAF e CAF de Pomares e AAAF e CAF de Pombeiro da Beira); e
 
 d) Centro Social e Paroquial do Sarzedo (AAAF de Sarzedo).
 

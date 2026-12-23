@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,15 +152,15 @@ Considerando que:
 
 a) Nos termos do disposto nos artigos 16.º e 19.º da [Lei n.º 42/98](https://diariodarepublica.pt/dr/detalhe/lei/42-1998-435422), de 6 de Junho, é permitido aos municípios fixar e cobrar taxas, como contrapartida de serviços que prestam aos seus cidadãos;
 
-b) Estas espécies de taxas ou encargos procedimentais são praticados pelos serviços da autarquia, sendo a respectiva previsão constante de lei e os respectivos montantes insertos em regulamentos ou tabelas aprovadas pelos órgãos competentes (Mário Esteves de Oliveira, Pedro Costa Gonçalves e J. Pacheco Amorim, in Código do Procedimento Administrativo, Comentado, 2.ª edição, Almedina, 135);
+b) Estas espécies de taxas ou encargos procedimentais são praticados pelos serviços da autarquia, sendo a respectiva previsão constante de lei e os respectivos montantes insertos em regulamentos ou tabelas aprovadas pelos órgãos competentes ([nome], [nome], in Código do Procedimento Administrativo, Comentado, 2.ª edição, Almedina, 135);
 
 c) Este poder regulamentar é uma expressão da autonomia local, já que "o núcleo essencial da autonomia local consiste no direito e na capacidade efectiva de as autarquias locais regularem e gerirem, nos termos da lei, sob a sua responsabilidade, e no interesse das populações, os interesses que lhe estão confiados" (cfr. Carta Europeia da Autonomia Local, artigo 3.º);
 
 d) Ora, sendo o procedimento administrativo, em regra, gratuito, apenas circunstâncias excepcionais que determinem a prestação de um serviço ou a realização de operações que afastem os serviços da sua actividade normal, justificam a cobrança de taxas;
 
-e) São por isso inconstitucionais as taxas que não correspondam à contraprestação de um serviço concreto e determinado prestado pela administração, por se estar, nestes casos, perante verdadeiros impostos (cfr. Diogo Freitas do Amaral e outros, in Código do Procedimento Administrativo Anotado, 2.ª edição, Almedina, 43);
+e) São por isso inconstitucionais as taxas que não correspondam à contraprestação de um serviço concreto e determinado prestado pela administração, por se estar, nestes casos, perante verdadeiros impostos (cfr. [nome] e outros, in Código do Procedimento Administrativo Anotado, 2.ª edição, Almedina, 43);
 
-f) E, defende Soares Martinez, in Direito Fiscal, 7.ª edição, Coimbra, 1993, pp. 486 e seguintes, que o regime jurídico das finanças locais contido na [Lei n.º 17/79](https://diariodarepublica.pt/dr/detalhe/lei/17-1979-403893), de 2 de Janeiro, e nas suas sucessivas actualizações, nomeadamente a que resulta da publicação da [Lei n.º 1/87](https://diariodarepublica.pt/dr/detalhe/lei/1-1987-599750), de 6 de Janeiro (bem como, aliás, o artigo 95.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que lhe foi dada pela Lei n.º 5-A/2202, de 11 de Janeiro), veda a criação de impostos às autarquias locais, sendo que, nos termos do disposto no n.º 4 do seu artigo 1.º são nulas as deliberações de qualquer órgão das autarquias que criem ou lancem impostos e também as criem taxas, derramas ou mais-valias não previstas na lei;
+f) E, defende [nome], in Direito Fiscal, 7.ª edição, Coimbra, 1993, pp. 486 e seguintes, que o regime jurídico das finanças locais contido na [Lei n.º 17/79](https://diariodarepublica.pt/dr/detalhe/lei/17-1979-403893), de 2 de Janeiro, e nas suas sucessivas actualizações, nomeadamente a que resulta da publicação da [Lei n.º 1/87](https://diariodarepublica.pt/dr/detalhe/lei/1-1987-599750), de 6 de Janeiro (bem como, aliás, o artigo 95.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que lhe foi dada pela Lei n.º 5-A/2202, de 11 de Janeiro), veda a criação de impostos às autarquias locais, sendo que, nos termos do disposto no n.º 4 do seu artigo 1.º são nulas as deliberações de qualquer órgão das autarquias que criem ou lancem impostos e também as criem taxas, derramas ou mais-valias não previstas na lei;
 
 g) Estão neste caso, os agravamentos de taxa previstos:
 

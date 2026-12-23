@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2531362:por
 title: Declaração de Rectificação n.º 1426/2011
 short_title: null
-summary: Rectificação à acumulação de funções públicas de Maria de Lurdes dos Santos Gaspar Capão
+summary: Rectificação à acumulação de funções públicas de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1426/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 154, de 11 de Agosto de 2011, a deliberação (extracto) n.º 1490/2011, rectifica-se que onde se lê «foi a Maria de Jesus dos Santos Gaspar Capão, Enfermeira Graduada do mapa de pessoal deste Hospital, autorizada a acumulação de funções públicas» deve ler-se «foi a Maria de Lurdes dos Santos Gaspar Capão, enfermeira graduada do mapa de pessoal deste Hospital, autorizada a acumulação de funções públicas».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 154, de 11 de Agosto de 2011, a deliberação (extracto) n.º 1490/2011, rectifica-se que onde se lê «foi a [nome], Enfermeira Graduada do mapa de pessoal deste Hospital, autorizada a acumulação de funções públicas» deve ler-se «foi a [nome], enfermeira graduada do mapa de pessoal deste Hospital, autorizada a acumulação de funções públicas».
 
 13 de Setembro de 2011. - O Administrador, Licínio Oliveira de Carvalho.
 

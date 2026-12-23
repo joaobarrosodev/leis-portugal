@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2778050:por
 title: Portaria n.º 990/2009
 short_title: null
-summary: Promove a major o capitão NIM 22371192, Pedro Silva
+summary: Promove a major o capitão NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Por portaria de 09 de Junho de 2009 do general Chefe do Estado-Maior do Exército foi promovido ao posto de major, nos termos do n.º 1 do artigo 183.º e da alínea c) do artigo 216.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea c) do n.º 1 do 217.º e 240.º do referido Estatuto, o:
 
-CAP ART 22371192 - Pedro Luis Raposo Ferreira da Silva
+CAP ART [número] - [nome]
 
 Este oficial conta a antiguidade do novo posto, desde 29 de Janeiro de 2009, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 É promovido para o Quadro.
 
-Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do MAJ ART 10569790 - Armando Manuel Leal Simões.
+Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do MAJ ART [número] - [nome].
 
 13 de Julho de 2009. - O Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
 

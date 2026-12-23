@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,45 +92,45 @@ Deliberação n.º 568/2002 - AP. - Por deliberações do conselho de administra
 
 Com início em 4 de Dezembro de 2001:
 
-Márcia Catarina Inês Alves.
+[nome].
 
 Com início em 8 de Dezembro de 2001:
 
-Ana Isabel Balão Duarte.
+[nome].
 
-Ana Rita Oliveira Romano.
+[nome].
 
-Carla Nogueira Fernandes.
+[nome].
 
-Carla Sofia Moreira Leite Peixoto.
+[nome].
 
-Helena Maria Carvalho Ribeiro.
+[nome].
 
-Isabel Fernanda Silva Pereira.
+[nome].
 
-Laura Filipa Nogueira Lopes.
+[nome].
 
-Lucília Margarida Barreira Teixeira.
+[nome].
 
-Maria Celeste Lopes Silva.
+[nome].
 
-Maria Elisabete Monteiro Silva.
+[nome].
 
-Miguel Ângelo Bento Machado.
+[nome].
 
-Paulo António Correia Oliveira.
+[nome].
 
-Sandrina Maria Fernandes Ribeiro.
+[nome].
 
-Saul Heitor Branquinho.
+[nome].
 
-Sílvia Cunha Rodrigues.
+[nome].
 
-Sónia Raquel Soares Alves.
+[nome].
 
-Susana Paula Ferreira Gomes.
+[nome].
 
-Vanda Sofia Lomba Aguiar Campos.
+[nome].
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

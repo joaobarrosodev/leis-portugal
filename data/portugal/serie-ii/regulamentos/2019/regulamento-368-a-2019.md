@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -219,7 +221,7 @@ b) «Apoio à redução tarifária para grupos alvo específico», nos termos da
 
 3 - O apoio à redução tarifária referido na alínea b) do n.º 1 consiste num desconto de 20 % (vinte por cento) a todos os utilizadores que não beneficiam de qualquer regime especial, legal ou regulamentar, de redução ou isenção tarifária na aquisição de passe(s) mensal(is) que legitimam o acesso a algum dos serviços públicos de transporte de passageiros rodoviário relativamente aos quais a Comunidade Intermunicipal Viseu Dão Lafões é autoridade de transportes.
 
-4 - Para efeitos do disposto no número anterior, consideram-se como "regime especial, legal ou regulamentar, de redução ou isenção tarifária" designadamente os regimes de passes «4_18@escola.tp» e «sub23@superior.tp».
+4 - Para efeitos do disposto no número anterior, consideram-se como "regime especial, legal ou regulamentar, de redução ou isenção tarifária" designadamente os regimes de passes «4_[número]» e «[número]».
 
 5 - Os descontos referidos nos n.os 2 e 3 incidem sobre os preços de venda ao público adotados pelos operadores de serviço público nos respetivos sistemas tarifários para os títulos de transporte abrangidos pelas ações de redução tarifária descritas no presente artigo.
 

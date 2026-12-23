@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ validation:
 
 # Deliberação n.º 358/2004
 
-Deliberação n.º 358/2004. - Por deliberação do conselho de administração deste Hospital de 16 de Fevereiro de 2004, o conselho de administração deste Hospital decidiu delegar, nos termos da legislação vigente e na pessoa da vogal executiva do mesmo conselho, Rosa Maria Martinho Simões do Paço Salgueira, as competências que seguidamente se discriminam:
+Deliberação n.º 358/2004. - Por deliberação do conselho de administração deste Hospital de 16 de Fevereiro de 2004, o conselho de administração deste Hospital decidiu delegar, nos termos da legislação vigente e na pessoa da vogal executiva do mesmo conselho, [nome], as competências que seguidamente se discriminam:
 
 1 - Delegações:
 

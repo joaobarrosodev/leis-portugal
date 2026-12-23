@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Para os devidos efeitos, declara-se que o Despacho n.º 14183/2024, publicado no
 
 Onde se lê:
 
-«1.2 - No Coordenador do Núcleo de Gestão Orçamental (NGO), Bruno Martim do Pereiro Romão Aquino e Sousa, na ausência ou impedimento do Diretor de Departamento de Gestão Financeira (DGF), os poderes previstos nas alíneas c) e d) do ponto 1.1.»
+«1.2 - No Coordenador do Núcleo de Gestão Orçamental (NGO), [nome], na ausência ou impedimento do Diretor de Departamento de Gestão Financeira (DGF), os poderes previstos nas alíneas c) e d) do ponto 1.1.»
 
 deve ler-se:
 
-«1.2 - No coordenador do Núcleo de Gestão Orçamental (NGO), Bruno de Castro Garcia do Couto Cabral, na ausência ou impedimento do Diretor de Departamento de Gestão Financeira (DGF), os poderes necessários para a prática dos atos previstos nas alíneas a) a d) do ponto 1.1.»
+«1.2 - No coordenador do Núcleo de Gestão Orçamental (NGO), [nome], na ausência ou impedimento do Diretor de Departamento de Gestão Financeira (DGF), os poderes necessários para a prática dos atos previstos nas alíneas a) a d) do ponto 1.1.»
 
 9 de dezembro de 2024. - O Vice-Presidente do Conselho Diretivo, João Guedes.
 

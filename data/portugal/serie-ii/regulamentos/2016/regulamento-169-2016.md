@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ Importa tomar medidas a favor desse grupo, promovendo uma maior coesão social e
 
 Nestes termos, a Assembleia Municipal de Alvito, sob proposta da Câmara Municipal, aprovou em 19 de janeiro de 2015, o Regulamento Alvito Social, ao abrigo do disposto no artigo 241.º da Constituição da República Portuguesa, dos artigos 25.º, n.º 1, alínea g) e 33.º, n.º 1, alínea k), ambos do regime jurídico das autarquias locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e dos artigos 99.º e ss. do Código do Procedimento Administrativo aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro.
 
-### CAPÍTULO I — Cartão Alvito Social
+### CAPÍTULO I — [nome]
 
 ###### Artigo 1.º — Âmbito e Projeto
 
@@ -251,7 +253,7 @@ l) Declaração sob compromisso de honra do requerente, da veracidade de todas a
 
 ###### Artigo 6.º — Apoios Sociais
 
-Aos titulares do Cartão Alvito Social são reconhecidos os seguintes apoios sociais:
+Aos titulares do [nome] Social são reconhecidos os seguintes apoios sociais:
 
 a) Redução nas tarifas de abastecimento de água, saneamento e gestão de resíduos, nos termos e condições definidos no regulamento específico;
 
@@ -265,23 +267,23 @@ e) Atribuição de subsídio de renda para habitação nos termos do Capítulo I
 
 f) Comparticipação em 40 % na parte que cabe ao utente na aquisição de medicamentos comparticipados pelo Serviço Nacional de Saúde, justificados com receita médica e com IVA aplicado a 6 %;
 
-g) Comparticipação em 25 % nas despesas de transporte de doentes em ambulância, justificadas com documentos das consultas e Fatura/Recibo da Associação Humanitária dos Bombeiros Voluntários de Alvito a comprovar a deslocação;
+g) Comparticipação em 25 % nas despesas de transporte de doentes em ambulância, justificadas com documentos das consultas e Fatura/Recibo da Associação Humanitária dos Bombeiros Voluntários [nome] a comprovar a deslocação;
 
 h) O total de comparticipações mencionadas nas alíneas f) e g) não poderão exceder, anualmente, por utente, 250,00 (euro) (duzentos e cinquenta euros);
 
 i) O limite máximo de comparticipação por utente será anualmente revisto pela Câmara Municipal de Alvito, de acordo com a disponibilidade financeira da mesma e publicitado nos locais de costume;
 
-j) As comparticipações previstas nas alíneas f) e g) serão pagas aos beneficiários, mediante a entrega, no Serviço de Ação Social da Câmara Municipal de Alvito, de prescrição médica e respetivo recibo emitido pela farmácia e/ou do recibo emitido pela Associação Humanitária dos Bombeiros Voluntários de Alvito.
+j) As comparticipações previstas nas alíneas f) e g) serão pagas aos beneficiários, mediante a entrega, no Serviço de Ação Social da Câmara Municipal de Alvito, de prescrição médica e respetivo recibo emitido pela farmácia e/ou do recibo emitido pela Associação Humanitária dos Bombeiros Voluntários [nome].
 
 ###### Artigo 7.º — Prazo de candidatura
 
-1 - As candidaturas ao Cartão Alvito Social decorrem no período de 1 a 31 de dezembro de cada ano.
+1 - As candidaturas ao [nome] Social decorrem no período de 1 a 31 de dezembro de cada ano.
 
 2 - Em casos excecionais e/ou de caráter urgente, devidamente justificados e comprovados mediante informação social, pode a Câmara Municipal autorizar a apresentação de candidaturas para além do prazo referido no ponto anterior.
 
 ###### Artigo 8.º — Obrigações dos beneficiários
 
-Os portadores do Cartão Alvito Social obrigam-se a:
+Os portadores do [nome] Social obrigam-se a:
 
 a) Informar a Câmara Municipal, por escrito e num prazo máximo de 15 dias úteis, das alterações de residência, bem como das alterações da situação socioeconómica declarada;
 
@@ -321,9 +323,9 @@ Numa sociedade que se pretende justa e igualitária, é essencial garantir aos m
 
 ###### Artigo 10.º — Objeto e âmbito
 
-1 - A Oficina Domiciliária tem como objeto específico, a execução de pequenas reparações domésticas, no domicílio de pessoas com 65 ou mais anos de idade ou que, não atingindo essa idade, sejam portadores de deficiência devidamente comprovada e sejam beneficiárias do Cartão Alvito Social.
+1 - A Oficina Domiciliária tem como objeto específico, a execução de pequenas reparações domésticas, no domicílio de pessoas com 65 ou mais anos de idade ou que, não atingindo essa idade, sejam portadores de deficiência devidamente comprovada e sejam beneficiárias do [nome] Social.
 
-2 - Este apoio pretende minorar ou colmatar as más condições habitacionais, com comprovada influência na qualidade de vida, na saúde ou na segurança dos beneficiários do Cartão Alvito Social.
+2 - Este apoio pretende minorar ou colmatar as más condições habitacionais, com comprovada influência na qualidade de vida, na saúde ou na segurança dos beneficiários do [nome] Social.
 
 ###### Artigo 11.º — Serviços prestados
 

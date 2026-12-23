@@ -37,6 +37,8 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Numeração corrigida: o DRE escreve «Artigo 125.º» entre os artigos 125.º e 127.º; usado o 126.º.'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ O procedimento de revisão dos regulamentos administrativos do município de Oei
 
 No caso dos equipamentos de interesse público propriedade do município, verificava-se não só a proliferação de normas regulamentares, como também a existência de regulamentos individuais, incidentes em cada equipamento, não permitindo uma articulação adequada, nem a possibilidade de aplicação de normas existentes a novos equipamentos, fruto da dinâmica da Câmara Municipal na prossecução da sua política de dotação do concelho destes equipamentos.
 
-Reuniram-se assim as regras relativas aos equipamentos de tipo desportivo, cultural e de lazer. No que respeita aos primeiros, sendo sobretudo pavilhões desportivos e polidesportivos, as regras que constam do capítulo II são aplicáveis subsidiariamente aos equipamentos de lazer, contendo as principais regras de cedência e gestão dos espaços. Quanto aos equipamentos culturais, nomeadamente as bibliotecas, auditórios e galerias, não foram substancialmente alteradas as regras relativas às bibliotecas municipais, apenas se incorporando no regulamento já existente novos serviços disponíveis, designadamente, na área da informática e multimédia, e procedendo a algumas correcções de linguagem. Já quanto aos auditórios municipais, foi tomado como modelo o regulamento existente para o auditório Eunice Muñoz, com as correcções que se impunham, tornando-se extensíveis estas regras aos restantes auditórios.
+Reuniram-se assim as regras relativas aos equipamentos de tipo desportivo, cultural e de lazer. No que respeita aos primeiros, sendo sobretudo pavilhões desportivos e polidesportivos, as regras que constam do capítulo II são aplicáveis subsidiariamente aos equipamentos de lazer, contendo as principais regras de cedência e gestão dos espaços. Quanto aos equipamentos culturais, nomeadamente as bibliotecas, auditórios e galerias, não foram substancialmente alteradas as regras relativas às bibliotecas municipais, apenas se incorporando no regulamento já existente novos serviços disponíveis, designadamente, na área da informática e multimédia, e procedendo a algumas correcções de linguagem. Já quanto aos auditórios municipais, foi tomado como modelo o regulamento existente para o auditório [nome], com as correcções que se impunham, tornando-se extensíveis estas regras aos restantes auditórios.
 
 Em relação às galerias municipais procurou harmonizar-se as regras já existentes, colmatando-se lacunas detectadas.
 
@@ -1303,7 +1305,7 @@ c) O Regulamento de Cedência e de Utilização do Pavilhão Desportivo Municipa
 
 d) O Regulamento das Bibliotecas Municipais, publicado pelo edital n.º 167/93, de 7 de Junho;
 
-e) As Normas Regulamentares para as Galerias Municipais - Lagar de Azeite (Oeiras), e Palácio Anjos (Algés), aprovadas pela Câmara Municipal em 19 de Março de 1997;
+e) As Normas Regulamentares para as Galerias Municipais - Lagar de Azeite (Oeiras), e [nome] (Algés), aprovadas pela Câmara Municipal em 19 de Março de 1997;
 
 f) As Normas Regulamentares de Utilização do Auditório Municipal Eunice Muñoz, aprovadas pela Câmara Municipal em 16 de Abril de 1997;
 

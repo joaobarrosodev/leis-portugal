@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +96,13 @@ Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida menciona
 
 Quadro de Oficiais ENGAED
 
-Alferes, o: ALFG ENGAED 133799 J Henrique Miguel Candeias Rodrigues DI
+Alferes, o: ALFG ENGAED [número] J [nome]
 
 Conta a antiguidade e os efeitos administrativos desde 1 de outubro de 2011.
 
 Fica na situação de supranumerário, nos termos do n.º 1 do artigo 174.º do Estatuto dos Militares das Forças Armadas.
 
-É colocado na respetiva lista de antiguidade, à esquerda do ALF/ENGAED 134656-D Pedro Miguel Marques Pereira.
+É colocado na respetiva lista de antiguidade, à esquerda do ALF/ENGAED [número] [nome].
 
 Mantém a posição remuneratória em que se encontra.
 

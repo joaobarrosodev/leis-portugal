@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 3/2024
 
-Considerando o previsto no n.º 4 do artigo 2.º do Regimento do Conselho Técnico-Científico (CTC), aprovado na reunião de 22 de novembro de 2023, e a competência prevista no artigo 24.º, n.º 1, alínea u), dos Estatutos da Escola Superior de Tecnologia e Gestão do Politécnico de Leiria, o CTC, reunido 22 de novembro de 2023, deliberou, por unanimidade, ao abrigo do n.º 4 do artigo 44.º do Código de Procedimento Administrativo e do n.º 3 do citado artigo 24.º dos Estatutos, delegar no seu presidente, Mário João Gonçalves Antunes, a competência para a prática dos seguintes atos:
+Considerando o previsto no n.º 4 do artigo 2.º do Regimento do Conselho Técnico-Científico (CTC), aprovado na reunião de 22 de novembro de 2023, e a competência prevista no artigo 24.º, n.º 1, alínea u), dos Estatutos da Escola Superior de Tecnologia e Gestão do Politécnico de Leiria, o CTC, reunido 22 de novembro de 2023, deliberou, por unanimidade, ao abrigo do n.º 4 do artigo 44.º do Código de Procedimento Administrativo e do n.º 3 do citado artigo 24.º dos Estatutos, delegar no seu presidente, [nome], a competência para a prática dos seguintes atos:
 
 a) Emissão de parecer sobre pedidos de participação em eventos científicos de curta duração, designadamente, congressos, seminários, colóquios e eventos análogos;
 
@@ -92,6 +94,6 @@ c) Emissão de parecer sobre a participação de docentes em júris de concursos
 
 22 de novembro de 2023. - O Presidente do CTC, Mário João Gonçalves Antunes. -
 
-O Secretário, Rui Filipe Vargas de Sousa Santos.
+O Secretário, [nome].
 
 317174709

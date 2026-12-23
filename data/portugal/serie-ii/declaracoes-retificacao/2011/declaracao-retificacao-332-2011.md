@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +106,9 @@ Por ter sido publicado com inexactidão, republica-se na íntegra o despacho n.�
 
 Despacho
 
-Considerando que o comissário Cristina Marques, por despacho do Director Nacional, de 9 de Setembro de 2010, foi colocada na EPP com efeitos a 13 de Setembro de 2010, cessando, dessa forma, as funções de comandante da Divisão Policial de Angra do Heroísmo, para as quais havia sido nomeado por graduação pelo despacho n.º 14/GDN/2010, de 10 de Maio de 2010, da mesma entidade;
+Considerando que o comissário [nome], por despacho do Director Nacional, de 9 de Setembro de 2010, foi colocada na EPP com efeitos a 13 de Setembro de 2010, cessando, dessa forma, as funções de comandante da Divisão Policial de Angra do Heroísmo, para as quais havia sido nomeado por graduação pelo despacho n.º 14/GDN/2010, de 10 de Maio de 2010, da mesma entidade;
 
-Considerando também que por força dos artigo 41.º, n.º 2, do CPA, na falta de nomeação do titular do cargo, o comissário M/133295, Alfredo Manuel Ramalho Rodrigues, passou a desempenhar as funções de comandante da Divisão Policial de Angra do Heroísmo, em substituição, com efeitos reportados a 13 de Setembro de 2010;
+Considerando também que por força dos artigo 41.º, n.º 2, do CPA, na falta de nomeação do titular do cargo, o comissário M/[número], [nome], passou a desempenhar as funções de comandante da Divisão Policial de Angra do Heroísmo, em substituição, com efeitos reportados a 13 de Setembro de 2010;
 
 Assim:
 

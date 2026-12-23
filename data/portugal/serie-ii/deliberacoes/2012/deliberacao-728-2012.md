@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,6 +127,6 @@ Nos termos e ao abrigo das disposições conjugadas dos artigos 35.º a 37.º do
 
 2 - São ratificados todos os atos que tenham sido praticados desde 1 de junho de 2010 pelos membros do conselho diretivo no âmbito dos poderes ora delegados.
 
-10 de maio de 2012. - O Conselho Diretivo: Jorge Torgal, Presidente - Hélder Mota Filipe, Vice-Presidente - Miguel Vigeant Gomes, Vice-Presidente - Cristina Furtado, Vogal - António Neves, Vogal.
+10 de maio de 2012. - O Conselho Diretivo: [nome], Presidente - [nome], Vice-Presidente - [nome], Vice-Presidente - [nome], Vogal - [nome], Vogal.
 
 206118938

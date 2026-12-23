@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,7 +184,7 @@ d) Aos Bombeiros Voluntários que pertençam ao Quadro de Honra.
 
 a) Seguro de acidentes pessoais - pagamento de encargos com o seguro de acidentes pessoais, por acidentes ocorridos no exercício das funções de bombeiro, ou por causa delas, que abranja os riscos de morte e invalidez permanente, incapacidade temporária e despesas de tratamento, nos termos previstos na alínea f) do n.º 1 do artigo 5.º e no artigo 23.º do [Decreto-Lei n.º 241/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/241-2007-639318), de 21 de junho na sua atual redação;
 
-b) Acesso gratuito aos espaços museológicos (Fluviário de Mora e Museu Interativo do Megalitismo) e a outros equipamentos culturais que estejam sob a gestão do Município de Mora, até 3 entradas por ano civil, em cada equipamento, benefício que é extensível ao seu agregado familiar;
+b) Acesso gratuito aos espaços museológicos ([nome]) e a outros equipamentos culturais que estejam sob a gestão do Município de Mora, até 3 entradas por ano civil, em cada equipamento, benefício que é extensível ao seu agregado familiar;
 
 c) Acesso gratuito a eventos culturais levados a cabo pelo Município de Mora;
 

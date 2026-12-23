@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 957/2001 - AP. - Por deliberação de 4 de Abril de 2001 do conselho de administração:
 
-Autorizada a prorrogação do regime de horário acrescido por um período de seis meses à enfermeira supervisora Ana Maria da Ponte Fravica, do quadro de pessoal deste Hospital, com efeitos a partir de 1 de Abril e até 30 de Setembro de 2001.
+Autorizada a prorrogação do regime de horário acrescido por um período de seis meses à enfermeira supervisora [nome], do quadro de pessoal deste Hospital, com efeitos a partir de 1 de Abril e até 30 de Setembro de 2001.
 
 16 de Abril de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

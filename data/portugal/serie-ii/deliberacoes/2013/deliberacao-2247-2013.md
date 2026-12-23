@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1509865:por
 title: Deliberação n.º 2247/2013
 short_title: null
-summary: Delegação de competências do conselho diretivo do Instituto da Segurança Social, I. P., no vogal Joaquim Luís Esteves
-  Pinto Monteiro
+summary: Delegação de competências do conselho diretivo do Instituto da Segurança Social, I. P., no vogal [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +94,11 @@ validation:
 
 A cessação de funções do Vice-Presidente do Conselho Diretivo alterou os pressupostos em que assentou a distribuição, pelos respetivos membros, das áreas de intervenção deste organismo.
 
-Tornou-se, assim, necessário proceder a uma redistribuição dessas áreas de atuação, que se efetuou pela deliberação n.º 137/2013, de 31 de julho, do Conselho Diretivo deste Instituto, amplamente publicitada pela sua intranet, cabendo ao Vogal Joaquim Luís Esteves Pinto Monteiro, as decorrentes do conteúdo funcional do Centro Nacional de Pensões (CNP) e Gabinete de Análise e Gestão da Informação (GAGI), as quais acrescem às que já detém.
+Tornou-se, assim, necessário proceder a uma redistribuição dessas áreas de atuação, que se efetuou pela deliberação n.º 137/2013, de 31 de julho, do Conselho Diretivo deste Instituto, amplamente publicitada pela sua intranet, cabendo ao Vogal [nome], as decorrentes do conteúdo funcional do Centro Nacional de Pensões (CNP) e Gabinete de Análise e Gestão da Informação (GAGI), as quais acrescem às que já detém.
 
 Certo é, porém, que, sendo a competência definida por lei ou regulamento, nos termos do artigo 29.º do Código do Procedimento Administrativo (CPA), os poderes inerentes a essa gestão são titulados pelo Conselho Diretivo, que, por seu turno e por a lei o permitir, os tem vindo a delegar nos membros sucessivamente responsáveis pelos correspondentes pelouros.
 
-Assim, e tendo presente a orgânica do Instituto da Segurança Social, I. P. (ISS, I. P.), aprovada pelo [Decreto-Lei n.º 83/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2012-553887), de 30 de março, bem como a respetiva missão, atribuições e organização interna, constante dos Estatutos aprovados em anexo à Portaria n.º 135/2012, de 8 de maio; ao abrigo do disposto no artigo 21.º, n.os 1, alínea i) e 6 da lei Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, no artigo 35.º do CPA e na citada Deliberação n.º 137/2013, de 31 de julho, o Conselho Diretivo delibera delegar no Vogal, licenciado Joaquim Luís Esteves Pinto Monteiro, com a faculdade de subdelegação, as seguintes competências:
+Assim, e tendo presente a orgânica do Instituto da Segurança Social, I. P. (ISS, I. P.), aprovada pelo [Decreto-Lei n.º 83/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2012-553887), de 30 de março, bem como a respetiva missão, atribuições e organização interna, constante dos Estatutos aprovados em anexo à Portaria n.º 135/2012, de 8 de maio; ao abrigo do disposto no artigo 21.º, n.os 1, alínea i) e 6 da lei Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, no artigo 35.º do CPA e na citada Deliberação n.º 137/2013, de 31 de julho, o Conselho Diretivo delibera delegar no Vogal, licenciado [nome], com a faculdade de subdelegação, as seguintes competências:
 
 1 - No âmbito do Centro Nacional de Pensões (CNP), decidir todos os processos e assuntos que se insiram nas respetivas áreas de intervenção, enunciadas no artigo 20.º dos Estatutos do ISS, I. P., e que não sejam da competência própria do seu diretor; para superintender e coordenar a atividade deste serviço, praticando os atos e emitindo as instruções e orientações que entender por necessárias e convenientes à boa prossecução das suas finalidades que se destinem, designadamente, a uniformizar e melhorar procedimentos, circuitos e maneiras de agir, quer ao nível dos próprios serviços quer a nível nacional, bem como a divulgar medidas específicas no âmbito das competências da respetiva área, deduzir recursos hierárquicos e aprovar os correspondentes plano de ação anual e relatório de atividades.
 

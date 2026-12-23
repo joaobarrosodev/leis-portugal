@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,8 +94,8 @@ validation:
 
 Delegação de poderes
 
-Nos termos do disposto no artigo 35.º do Código do Procedimento Administrativo e ao abrigo do n.º 1 do artigo 27.º dos Estatutos da Entidade Reguladora para a Comunicação Social, adotados pela [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de novembro, o Conselho Regulador da Entidade Reguladora para a Comunicação Social delega os poderes de classificação das publicações que integram o conceito de imprensa, conforme disposto no artigo 9.º da [Lei n.º 2/99](https://diariodarepublica.pt/dr/detalhe/lei/2-1999-196218), de 13 de janeiro, e os poderes relativos à prática de atos de registo enunciados na lei, ambos previstos nas alíneas aa) e g) do n.º 3 do artigo 24.º dos Estatutos da ERC, na coordenadora da Unidade de Registos, Ana Mira Godinho.
+Nos termos do disposto no artigo 35.º do Código do Procedimento Administrativo e ao abrigo do n.º 1 do artigo 27.º dos Estatutos da Entidade Reguladora para a Comunicação Social, adotados pela [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de novembro, o Conselho Regulador da Entidade Reguladora para a Comunicação Social delega os poderes de classificação das publicações que integram o conceito de imprensa, conforme disposto no artigo 9.º da [Lei n.º 2/99](https://diariodarepublica.pt/dr/detalhe/lei/2-1999-196218), de 13 de janeiro, e os poderes relativos à prática de atos de registo enunciados na lei, ambos previstos nas alíneas aa) e g) do n.º 3 do artigo 24.º dos Estatutos da ERC, na coordenadora da Unidade de Registos, [nome].
 
-10 de novembro de 2011. - O Conselho Regulador da ERC: Carlos Magno - Alberto Arons de Carvalho - Luísa Roseira - Raquel Alexandra Brízida Castro - Rui Gomes.
+10 de novembro de 2011. - O Conselho Regulador da ERC: [nome] - [nome] - [nome] - [nome] - [nome].
 
 205975933

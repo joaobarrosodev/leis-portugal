@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -634,7 +636,7 @@ d) Por cada atleta participante em quadro competitivo internacional: 1 ponto;
 
 e) Por cada atleta em representação da seleção nacional, em competição oficial: 1 ponto;
 
-f) Por cada atleta integrado no Projeto Esperança Olímpica/Paralímpica, Olímpico/Paralímpico ou com estatuto de alta competição: 1 ponto;
+f) Por cada atleta integrado no Projeto [nome]/Paralímpica, Olímpico/Paralímpico ou com estatuto de alta competição: 1 ponto;
 
 g) Por cada atleta participante em quadro competitivo oficial de modalidades adaptadas: 1 ponto;
 

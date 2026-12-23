@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,11 +132,11 @@ A experiência decorrente da entrada em vigor da atual estrutura orgânica dos s
 
 Destacando-se de entre outros, o do setor náutico, pelo reconhecimento da sua crescente importância no desenvolvimento e promoção do nosso território, enquanto destino turístico.
 
-Para esse efeito, consideramos indispensável destacar a importância da Estação Náutica de Moura - Alqueva (ENMA) no quadro da organização dos serviços municipais, pois estamos convictos de que essa decisão é determinante para que, em parceria com os agentes económicos e de promoção turística do nosso concelho, o produto turístico náutico se transforme numa alavanca da economia local e um destino de referência regional e nacional.
+Para esse efeito, consideramos indispensável destacar a importância da Estação Náutica [nome] - Alqueva (ENMA) no quadro da organização dos serviços municipais, pois estamos convictos de que essa decisão é determinante para que, em parceria com os agentes económicos e de promoção turística do nosso concelho, o produto turístico náutico se transforme numa alavanca da economia local e um destino de referência regional e nacional.
 
 Ademais, integrando a ENMA quatro espaços, de entre os quais a Praia Fluvial e a Piscina Flutuante, importa ter em conta de que por força da recente transferência de competências para os municípios, operada pelo [Decreto-Lei n.º 97/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2018-117128623), nomeadamente no que tange às praias fluviais, a limpeza dos espaços balneares e a manutenção, a conservação e reparação das infraestruturas e equipamentos existentes, assim como a fiscalização e a atividade de assistência a banhistas, é da sua responsabilidade.
 
-Competências tais que, como está bom de ver, exigem desde já ao nível do mapa de pessoal o reforço dos efetivos, com vista à criação de uma equipa de trabalho que permita assegurar o pleno funcionamento das várias valências da Estação Náutica de Moura - Alqueva.
+Competências tais que, como está bom de ver, exigem desde já ao nível do mapa de pessoal o reforço dos efetivos, com vista à criação de uma equipa de trabalho que permita assegurar o pleno funcionamento das várias valências da Estação Náutica [nome] - Alqueva.
 
 Assim, tendo em consideração os fundamentos ante ditos, e o desiderato que se realça, propõe-se ao abrigo do disposto nos artigos 6.º, alíneas a), c) e d), 7.º, alínea a) e 8.º do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de outubro, na versão consolidada pela [Lei n.º 71/2018](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), de 31/12, a criação de uma nova Unidade Orgânica flexível, designada por Unidade de Gestão da Estação Náutica, de acordo com a missão prevista na alteração regulamentar que ora se propõe e a nova estrutura organizativa conforme anexo I.
 

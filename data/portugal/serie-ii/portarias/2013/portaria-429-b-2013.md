@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ A ponte e a torre da Portagem, situadas nas imediações de Marvão, constituem 
 
 Erguida sobre o rio Sever, a Ponte da Portagem é inteiramente construída em granito, possuindo cinco arcos de volta perfeita e pegões com talhamares triangulares a montante, apresentando secção quadrangular a jusante. O tabuleiro, rampante, encontra-se pavimentado com pedra irregular e delimitado por altas guardas aparelhadas. Apesar da existência de materiais de origem romana, possivelmente provenientes da cidade de Ammaia ou de uma antiga ponte romana que serviria a via ligando Lisboa a Mérida, situada a montante desta e derrubada no século XVI, a sua construção data já do período Moderno.
 
-A torre aduaneira medieval nas imediações da ponte, onde funcionava a Alfândega de Marvão, já existiria em 1416, quando é referida a propósito da cobrança local de direitos de passagem. Na época, a passagem neste ponto do Sever seria ainda feita a vau, utilizando poldras com empedrado submerso ou o vizinho açude. Nela chegou a ser cobrada portagem a muitos judeus expulsos de Espanha pelos Reis Católicos.
+A torre aduaneira medieval nas imediações da ponte, onde funcionava a Alfândega de Marvão, já existiria em 1416, quando é referida a propósito da cobrança local de direitos de passagem. Na época, a passagem neste ponto do Sever seria ainda feita a vau, utilizando poldras com empedrado submerso ou o vizinho açude. Nela chegou a ser cobrada portagem a muitos judeus expulsos de Espanha pelos [nome].
 
 A classificação da Ponte da Portagem, da Torre da Portagem e da área envolvente reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu valor estético, técnico e material intrínseco e à sua conceção arquitetónica e paisagística.
 

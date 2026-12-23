@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ Data ... Entidade promotora ... Montante (euros)
 
 20-8-2002 ... Centro de Solidariedade Social de Valdozende ... 49 880
 
-20-8-2002 ... Fundação Casa de Repouso D. Maria Madalena Godinho Abreu Benavila ... 49880
+20-8-2002 ... Fundação Casa de Repouso D. Maria [nome] ... [número]
 
 20-8-2002 ... Liga dos Amigos Baraçal ... 17 500
 
@@ -139,13 +141,13 @@ Data ... Entidade promotora ... Montante (euros)
 
 20-8-2002 ... Centro Social e Paroquial de Santa Clara-a-Nova ... 26 430
 
-20-8-2002 ... Centro Social e Paroquial Horta do Douro ... 19 952
+20-8-2002 ... Centro Social e Paroquial [nome] ... 19 952
 
-20-8-2002 ... Centro Social e Paroquial Nossa Senhora das Mercês do Carvalhal ... 34 417
+20-8-2002 ... Centro Social e Paroquial Nossa Senhora das [nome] ... 34 417
 
 20-8-2002 ... Cruz Vermelha Portuguesa de Arcos de Valdevez ... 44 000
 
-20-8-2002 ... APPACDM - Associação Portuguesa de Pais e Amigos do Deficiente Mental de Moura ... 21 586
+20-8-2002 ... APPACDM - Associação Portuguesa de Pais e Amigos do Deficiente Mental [nome] ... 21 586
 
 20-8-2002 ... Centro Social Paroquial do Deão ... 19 952
 
@@ -165,13 +167,13 @@ Data ... Entidade promotora ... Montante (euros)
 
 2-10-2002 ... Associação de Bem Estar para a Terceira Idade Santiago de Litém ... 25 000
 
-2-10-2002 ... Lar Maria Droste ... 20 830
+2-10-2002 ... Lar [nome] ... 20 830
 
 2-10-2002 ... Casa do Povo de Vendas Novas ... 17 835
 
 2-10-2002 ... Centro Social Recreativo de Torre Terrenho ... 24 000
 
-2-10-2002 ... Associação de Apoio aos Doentes Depressivos e Maníaco-Depressivos ... 14 177
+2-10-2002 ... Associação de Apoio aos Doentes [nome] ... 14 177
 
 2-10-2002 ... Irmandade Nossa Senhora do Viso ... 17 458
 
@@ -189,7 +191,7 @@ Data ... Entidade promotora ... Montante (euros)
 
 21-11-2002 ... APADI - Associação de Pais e Amigos do Diminuído Intelectual ... 132 450
 
-29-11-2002 ... Caritas Diocesana de Setúbal ... 230 000
+29-11-2002 ... [nome] ... 230 000
 
 29-11-2002 ... Centro Social Paroquial de Fornelos ... 16 128
 
@@ -227,7 +229,7 @@ Data ... Entidade promotora ... Montante (euros)
 
 28-2-2003 ... Cerci de Lisboa ... 74 820
 
-28-2-2003 ... Centro de Educação Especial Rainha D. Leonor ... 56 700
+28-2-2003 ... Centro de Educação Especial Rainha [nome] ... 56 700
 
 28-2-2003 ... APPACDM de Viana do Castelo ... 56 700
 
@@ -243,7 +245,7 @@ Data ... Entidade promotora ... Montante (euros)
 
 24-4-2003 ... Centro Paroquial de Promoção Social e Cultural de Reboreda ... 15 000
 
-24-4-2003 ... Centro Social Padres Redentoristas ... 47 113
+24-4-2003 ... Centro Social [nome] ... 47 113
 
 24-4-2003 ... Centro Social de Oiã ... 21 026
 
@@ -265,7 +267,7 @@ Data ... Entidade promotora ... Montante (euros)
 
 20-5-2003 ... Santa Casa da Misericórdia de Vendas Novas ... 16 183
 
-20-5-2003 ... Associação dos Jardins-Escola João de Deus ... 19 277
+20-5-2003 ... Associação dos Jardins-Escola [nome] ... 19 277
 
 20-5-2003 ... Creche Popular do Monte da Caparica ... 27 933
 
@@ -317,17 +319,17 @@ Data ... Entidade promotora ... Montante (euros)
 
 30-6-2002 ... Santa Casa Misericórdia Estarreja ... 250 000
 
-30-6-2002 ... Lar Frei Manuel das Entradas ... 69 983
+30-6-2002 ... Lar [nome] ... 69 983
 
-30-6-2002 ... Santa Casa Misericórdia Moura Lar São Francisco ... 116 368,53
+30-6-2002 ... Santa Casa Misericórdia [nome] São Francisco ... 116 368,53
 
-30-6-2002 ... Associação Humanitária 3.ª Idade D. Ana Pacheco - Sabóia ... 57 636,33
+30-6-2002 ... Associação Humanitária 3.ª Idade [nome] - Sabóia ... 57 636,33
 
 30-6-2002 ... Rota do Guadiana - Associação Desenvolvimento Integrado ... 217 596,43
 
 30-6-2002 ... Associação para Estudo e Defesa Património Natural Concelho Mértola ... 103 489,51
 
-30-6-2002 ... Associação Mulheres Concelho de Moura - Moura Salúquia ... 143 355,08
+30-6-2002 ... Associação Mulheres Concelho de Moura - [nome] ... 143 355,08
 
 30-6-2002 ... Santa Casa Misericórdia Cuba ... 58 264,19
 
@@ -367,17 +369,17 @@ Data ... Entidade promotora ... Montante (euros)
 
 30-6-2002 ... Santa Casa Misericórdia Estarreja ... 250 000
 
-30-6-2002 ... Lar Frei Manuel das Entradas ... 69 983
+30-6-2002 ... Lar [nome] ... 69 983
 
-30-6-2002 ... Santa Casa Misericórdia Moura Lar São Francisco ... 116 368,53
+30-6-2002 ... Santa Casa Misericórdia [nome] São Francisco ... 116 368,53
 
-30-6-2002 ... Associação Humanitária 3.ª Idade D. Ana Pacheco Sabóia ... 57 636,33
+30-6-2002 ... Associação Humanitária 3.ª Idade [nome] ... 57 636,33
 
 30-6-2002 ... Rota do Guadiana - Associação Desenvolvimento Integrado ... 217 596,43
 
 30-6-2002 ... Associação p/ Estudo e Defesa Património Natural Concelho Mértola ... 103 489,51
 
-30-6-2002 ... Associação Mulheres Concelho de Moura - Moura Salúquia ... 143 355,08
+30-6-2002 ... Associação Mulheres Concelho de Moura - [nome] ... 143 355,08
 
 30-6-2002 ... Santa Casa Misericórdia Cuba ... 58 264,19
 
@@ -409,11 +411,11 @@ Data ... Entidade promotora ... Montante (euros)
 
 30-6-2002 ... Centro Social Paroquial Santo Condestável ... 70 000
 
-30-6-2002 ... Associação para Desenvolvimento Integrado Macedo Cavaleiros ... 159 383
+30-6-2002 ... Associação para Desenvolvimento Integrado [nome] ... 159 383
 
 30-6-2002 ... Santa Casa Misericórdia Vimioso ... 63 451
 
-30-6-2002 ... Fundação Francisco António Meireles ... 25 400
+30-6-2002 ... Fundação [nome] ... 25 400
 
 30-6-2002 ... Santa Casa Misericórdia Vinhais ... 75 000
 
@@ -463,13 +465,13 @@ Data ... Entidade promotora ... Montante (euros)
 
 30-6-2002 ... Associação Desenvolvimento Integrado Micro Regiões Rurais - Terras Dentro ... 102 493
 
-30-6-2002 ... Fundação Maria Inácia Vogado Perdigão Silva ... 162 229,16
+30-6-2002 ... Fundação [nome] ... 162 229,16
 
 30-6-2002 ... Associação Desenvolvimento Comunitário - Suão ... 41 307,33
 
 30-6-2002 ... Santa Casa Misericórdia Borba ... 249 639
 
-30-6-2002 ... Fundação António Silva Leal ... 23 639,96
+30-6-2002 ... Fundação [nome] ... 23 639,96
 
 30-6-2002 ... Santa Casa Misericórdia Vila Real de Santo António ... 92 606
 
@@ -477,7 +479,7 @@ Data ... Entidade promotora ... Montante (euros)
 
 30-6-2002 ... Casa 1.ª Infância - Loulé ... 55 760
 
-30-6-2002 ... Centro Assistência Social Lucinda Anino dos Santos ... 212 440
+30-6-2002 ... Centro Assistência Social [nome] ... 212 440
 
 30-6-2002 ... Odiana - Associação Desenvolvimento Baixo Guadiana ... 224 458,82
 
@@ -497,7 +499,7 @@ Data ... Entidade promotora ... Montante (euros)
 
 30-6-2002 ... Santa Casa Misericórdia Aguiar da Beira ... 112 630
 
-30-6-2002 ... Fundação Aurora Borges ... 125 000
+30-6-2002 ... Fundação [nome] ... 125 000
 
 30-6-2002 ... Santa Casa Misericórdia Alvaiázere ... 124 231
 
@@ -517,7 +519,7 @@ Data ... Entidade promotora ... Montante (euros)
 
 30-6-2002 ... Associação Desenvolvimento Económico Social Região Marinha Grande ... 105 184
 
-30-6-2002 ... Associação Vida Cristã Filadélfia ... 238 758
+30-6-2002 ... Associação Vida [nome] ... 238 758
 
 30-6-2002 ... Centro Comunitário Paroquial Famões ... 183 176,50
 
@@ -535,7 +537,7 @@ Data ... Entidade promotora ... Montante (euros)
 
 30-6-2002 ... Centro Social Paroquial de Santo António Campolide ... 112 139
 
-30-6-2002 ... Fundação AMI ... 64 296
+30-6-2002 ... [nome] ... 64 296
 
 30-6-2002 ... Associação para a Inserção Sócio Cultural e Profissional da Família ... 164 142,14
 
@@ -547,7 +549,7 @@ Data ... Entidade promotora ... Montante (euros)
 
 30-6-2002 ... Associação Desenvolvimento Sócio Educativo Concelho de Cascais ... 133 828,47
 
-30-6-2002 ... Associação Luís Pereira da Mota ... 106 221,17
+30-6-2002 ... Associação [nome] ... 106 221,17
 
 30-6-2002 ... Associação Cultural Moinho da Juventude ... 98 411,06
 
@@ -591,7 +593,7 @@ Data ... Entidade promotora ... Montante (euros)
 
 30-6-2002 ... Centro Social de Ermesinde ... 204 760
 
-30-6-2002 ... OBER - Obra Bem Estar Rural de Baião ... 79 639
+30-6-2002 ... OBER - Obra Bem Estar Rural [nome] ... 79 639
 
 30-6-2002 ... Casa Povo Penafiel ... 119 663
 
@@ -627,7 +629,7 @@ Data ... Entidade promotora ... Montante (euros)
 
 30-6-2002 ... Centro Social de São Pedro Afonsoeiro ... 105 621,83
 
-30-6-2002 ... Caritas Diocesana Setúbal ... 99 760
+30-6-2002 ... [nome] ... 99 760
 
 30-6-2002 ... UMAR - União Mulheres Alternativa e Resposta ... 39 703,41
 
@@ -655,7 +657,7 @@ Data ... Entidade promotora ... Montante (euros)
 
 30-6-2002 ... Santa Casa Misericórdia Melgaço ... 65 893
 
-30-6-2002 ... Lar de Idosos Irmandade Bom Jesus Mareantes ... 113 092
+30-6-2002 ... Lar de Idosos [nome] ... 113 092
 
 30-6-2002 ... Lar Santa Teresa ... 80 500
 
@@ -685,7 +687,7 @@ Data ... Entidade promotora ... Montante (euros)
 
 30-6-2002 ... Santa Casa Misericórdia Vouzela ... 88 553
 
-30-6-2002 ... Associação Pró Resende ... 25 000
+30-6-2002 ... Associação [nome] ... 25 000
 
 30-6-2002 ... Associação Desenvolvimento da Região de Tondela ... 108 639
 
@@ -701,7 +703,7 @@ Data ... Entidade promotora ... Montante (euros)
 
 30-1-2003 ... Santa Casa Misericórdia Estarreja ... 165 000
 
-30-1-2003 ... Lar Frei Manuel das Entradas ... 107 711,81
+30-1-2003 ... Lar [nome] ... 107 711,81
 
 30-1-2003 ... Santa Casa Misericórdia Moura - Lar de São Francisco ... 94 735,48
 
@@ -709,7 +711,7 @@ Data ... Entidade promotora ... Montante (euros)
 
 30-1-2003 ... Associação p/ Estudo e Defesa Património Natural Concelho Mértola ... 110 168,60
 
-30-1-2003 ... Associação Mulheres Concelho de Moura - Moura Salúquia ... 121 794,77
+30-1-2003 ... Associação Mulheres Concelho de Moura - [nome] ... 121 794,77
 
 30-1-2003 ... Santa Casa Misericórdia Cuba ... 111 191,72
 
@@ -737,11 +739,11 @@ Data ... Entidade promotora ... Montante (euros)
 
 30-1-2003 ... Centro Social Paroquial Santo Condestável ... 212 000
 
-30-1-2003 ... Associação para Desenvolvimento Integrado Macedo Cavaleiros ... 90 000
+30-1-2003 ... Associação para Desenvolvimento Integrado [nome] ... 90 000
 
 30-1-2003 ... Santa Casa Misericórdia Vimioso ... 72 283
 
-30-1-2003 ... Fundação Francisco António Meireles ... 4 000
+30-1-2003 ... Fundação [nome] ... 4 000
 
 30-1-2003 ... Santa Casa Misericórdia Vinhais ... 7 500
 
@@ -771,7 +773,7 @@ Data ... Entidade promotora ... Montante (euros)
 
 30-1-2003 ... Associação Protecção Idosos Reformados S. Sebastião da Giesteira ... 45 000
 
-30-1-2003 ... Fundação Maria Inácia Vogado Perdigão Silva ... 78 831,26
+30-1-2003 ... Fundação [nome] ... 78 831,26
 
 30-1-2003 ... Associação Desenvolvimento Comunitário - Suão ... 114 935,50
 
@@ -781,7 +783,7 @@ Data ... Entidade promotora ... Montante (euros)
 
 30-1-2003 ... GRATO - Grupo Apoio Toxicodependentes ... 203 000
 
-30-1-2003 ... Centro Assistência Social Lucinda Anino dos Santos ... 58 000
+30-1-2003 ... Centro Assistência Social [nome] ... 58 000
 
 30-1-2003 ... Santa Casa Misericórdia Sabugal ... 49 000
 
@@ -799,7 +801,7 @@ Data ... Entidade promotora ... Montante (euros)
 
 30-1-2003 ... Santa Casa Misericórdia Aguiar da Beira ... 69 000
 
-30-1-2003 ... Fundação Aurora Borges ... 29 000
+30-1-2003 ... Fundação [nome] ... 29 000
 
 30-1-2003 ... Santa Casa Misericórdia Alvaiázere ... 53 806
 
@@ -817,7 +819,7 @@ Data ... Entidade promotora ... Montante (euros)
 
 30-1-2003 ... Associação Desenvolvimento Económico Social Região Marinha Grande ... 28 600
 
-30-1-2003 ... Associação Vida Cristã Filadélfia ... 339 183
+30-1-2003 ... Associação Vida [nome] ... 339 183
 
 30-1-2003 ... Centro Comunitário Paroquial Famões ... 155 304,41
 
@@ -863,7 +865,7 @@ Data ... Entidade promotora ... Montante (euros)
 
 30-1-2003 ... Santa Casa Misericórdia Valongo ... 323 650
 
-30-1-2003 ... Associação Desenvolvimento Integral Sobreira ... 45 000
+30-1-2003 ... Associação Desenvolvimento [nome] ... 45 000
 
 30-1-2003 ... ADILO - Agência Desenvolvimento Integrado de Lordelo do Ouro ... 45 000
 
@@ -891,7 +893,7 @@ Data ... Entidade promotora ... Montante (euros)
 
 30-1-2003 ... Centro Social de São Pedro Afonsoeiro ... 97 404,80
 
-30-1-2003 ... Caritas Diocesana Setúbal ... 60 997,76
+30-1-2003 ... [nome] ... 60 997,76
 
 30-1-2003 ... UMAR - União Mulheres Alternativa e Resposta ... 56 385,24
 
@@ -907,7 +909,7 @@ Data ... Entidade promotora ... Montante (euros)
 
 30-1-2003 ... Santa Casa Misericórdia Paredes de Coura ... 118 000
 
-30-1-2003 ... Lar Idosos Irmandade Bom Jesus Mareantes ... 34 000
+30-1-2003 ... Lar Idosos [nome] ... 34 000
 
 30-1-2003 ... Lar Santa Teresa ... 91 000
 
@@ -933,7 +935,7 @@ Data ... Entidade promotora ... Montante (euros)
 
 30-1-2003 ... Santa Casa Misericórdia Vouzela ... 46 313
 
-30-1-2003 ... Associação Pró Resende ... 21 000
+30-1-2003 ... Associação [nome] ... 21 000
 
 30-1-2003 ... Associação Desenvolvimento da Região de Tondela ... 81 000
 

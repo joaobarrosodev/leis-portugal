@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,237 +102,237 @@ A referida lista encontra-se também afixada no placard do Serviço de Gestão d
 
 Candidatos admitidos:
 
-Ana Paula Inácio Baleizão.
+[nome].
 
-Dalila Estrela Valente.
+[nome].
 
-Susana Miguel dos Santos Barriga.
+[nome].
 
 Candidatos excluídos [a)]:
 
-Alexandra Sofia Pinto Freitas.
+[nome].
 
-Ana Bernardina Martins Correia.
+[nome].
 
-Ana Carina Batista Lourenço.
+[nome].
 
-Ana Cristina Henriques Trocato Lopes.
+[nome].
 
-Ana Filipa Batista Martins.
+[nome].
 
-Ana Filipa da Silva Araújo.
+[nome].
 
-Ana Filipa Ferreira da Silva.
+[nome].
 
-Ana Filipa Martins da Costa.
+[nome].
 
-Ana Lisa Costa Teixeira.
+[nome].
 
-Ana Luísa da Costa Carvalho de Abreu.
+[nome].
 
-Ana Margarida Martins Santos.
+[nome].
 
-Ana Maria da Luz Pedrosa.
+[nome].
 
-Ana Rita Curto da Silva.
+[nome].
 
-Ana Rita da Costa Maurício.
+[nome].
 
-Ana Rita Vilela Moura.
+[nome].
 
-Ana Salomé Crispim Gansinho.
+[nome].
 
-Ana Sofia Baião Augusto.
+[nome].
 
-Ana Sofia Lopes Martins.
+[nome].
 
-André dos Santos Leitão.
+[nome].
 
-André Filipe Almeida das Neves.
+[nome].
 
-André Mourão Henriques.
+[nome].
 
-Andreia Cristina Guerreira da Silva.
+[nome].
 
-Andreia Manuela Mesquita Mota.
+[nome].
 
-Andreia Susana Lopes Correia.
+[nome].
 
-António Miguel Ribeiro Paiva.
+[nome].
 
-Bruno José Perdigão Borges.
+[nome].
 
-Carina Alexandra Guerreiro da Silva.
+[nome].
 
-Carina Moreira Oliveira.
+[nome].
 
-Carla Alexandra de Sá Rodrigues.
+[nome].
 
-Carla Sofia Santos Pereira Pires.
+[nome].
 
-Carlos Manuel de Brito Teixeira.
+[nome].
 
-Cátia Alexandra Filipe dos Santos.
+[nome].
 
-Cláudia Conceição de Sá Rodrigues.
+[nome].
 
-Cristiana Amaral Teixeira.
+[nome].
 
-Dânia Leila Reis Sousa.
+[nome].
 
-Daniela Alexandra Monteiro da Silva.
+[nome].
 
-Daniela Sofia Reis da Silva.
+[nome].
 
-Elisabete Maria Parreira Gomes.
+[nome].
 
-Ester Leonor da Silva Viegas da Rocha.
+[nome].
 
-Filipe André Rolo Fragoso Ascenso.
+[nome].
 
-Gil Monteiro Nunes.
+[nome].
 
-Gonçalo Emanuel Pereira Catarino.
+[nome].
 
-Guida Sofia Dionísio Prudêncio.
+[nome].
 
-Inês Farinha Cabrita.
+[nome].
 
-Irina Isabel Conceição Lopes.
+[nome].
 
-Isabel Santos Rabino.
+[nome].
 
-Ismael Cordeiro Barbeito.
+[nome].
 
-Joana Ferreira dos Santos Silva.
+[nome].
 
-Joana Filipa Rita Aleixo.
+[nome].
 
-Joana Maria Dias Alves de Campos.
+[nome].
 
-Joana Salomé Antunes Timóteo.
+[nome].
 
-João Dias da Silva.
+[nome].
 
-João Pires Bicker.
+[nome].
 
-José Emanuel Dias Borges.
+[nome].
 
-José Pedro Maia Santos.
+[nome].
 
-Lia Lobo Teixeira Bastos.
+[nome].
 
-Liliana Andreia Gomes Pombo.
+[nome].
 
-Liliana Catrina Carvalho Alves.
+[nome].
 
-Liliana da Silva Gomes.
+[nome].
 
-Liliane Rodrigues Fernandes.
+[nome].
 
-Lúcia Jacinta Jorge Batata.
+[nome].
 
-Lúcia Maria Pereira Romano.
+[nome].
 
-Mara Lisa Augusto Freire.
+[nome].
 
-Marcos Daniel Rodrigues Sarmento.
+[nome].
 
-Maria de Fátima Costa Ribas.
+[nome].
 
-Maria Luísa Gomes Oliveira.
+[nome].
 
-Maria Nazaré de Sousa Fernandes Pereira.
+[nome].
 
-Marta Isabel Candeias Alves.
+[nome].
 
-Mélanie Denis.
+[nome].
 
-Micaela Diana Barbosa Carneiro.
+[nome].
 
-Nisa Moreira Alves Gonçalves.
+[nome].
 
-Olinda Teresa Duarte Roque.
+[nome].
 
-Óscar Rafael Fernandes Alves.
+[nome].
 
-Patrícia Alexandra Teixeira Gonçalves.
+[nome].
 
-Patrícia Figueiredo Machado.
+[nome].
 
-Patrícia Isabel de Brito Trindade.
+[nome].
 
-Patrícia Manuela Silva Coelho.
+[nome].
 
-Raquel Alves Simões Marques.
+[nome].
 
-Raquel Celeste Pereira Domingues.
+[nome].
 
-Raquel Santos Antunes de Sousa Mendes.
+[nome].
 
-Ricardo Jorge Pinheiro.
+[nome].
 
-Ricardo José Tomas de Amoreira.
+[nome].
 
-Rita da Silva Amaral.
+[nome].
 
-Rita Andreia Colaço Marreiros de Santana.
+[nome].
 
-Rogério Ramos Pereira.
+[nome].
 
-Rui Pedro da Silva António.
+[nome].
 
-Sandra Isabel Caseiro Pires.
+[nome].
 
-Sandra Isabel Rebelo dos Santos.
+[nome].
 
-Sofia da Conceição da Cunha Brandão.
+[nome].
 
-Sofia Quaresma de Oliveira.
+[nome].
 
-Sónia Marília Rego Ferreira Moreira.
+[nome].
 
-Susana Costa Pinto.
+[nome].
 
-Susana dos Santos Vitório.
+[nome].
 
-Susana Isabel Fonte Ferreira Mendes.
+[nome].
 
-Susana Margarida Leitão Martins Almeida.
+[nome].
 
-Tânia Catarina Otero Martins.
+[nome].
 
-Tânia Filipa Piteira Sarilho.
+[nome].
 
-Tânia Margarida Pedro Parreira.
+[nome].
 
-Tânia Sofia de Jesus Arede.
+[nome].
 
-Vanda Lúcia Lopes Gonçalves.
+[nome].
 
-Vanessa Alexandra Santos Pereira.
+[nome].
 
-Vanessa Liliana Cadete Rosa.
+[nome].
 
-Vânia Andreia Cordeiro Silva.
+[nome].
 
-Vera Alexandra Graça Bártolo.
+[nome].
 
-Vera Luciana Oliveira Coutinho.
+[nome].
 
-Viviane Gouveia Braz.
+[nome].
 
 a) Por não ter apresentado o documento exigido na alínea c) do n.º 7.3 da declaração de rectificação n.º 174/2010, publicada no Diário da República, 2.ª série, n.º 20, de 29 de Janeiro de 2010.
 
 Candidatos excluídos [b)]:
 
-Elisabete Leocádio Torres.
+[nome].
 
 b) Por não possuir relação jurídica de emprego público, conforme exigido no n.º 2 da declaração de rectificação n.º 174/2010, publicada no Diário da República, 2.ª série, n.º 20, de 29 de Janeiro de 2010.
 
 Candidatos excluídos [c)]:
 
-Olga Filipa Fonseca Lucas.
+[nome].
 
 c) Por não ter apresentado o documento devidamente actualizado exigido na alínea c) do n.º 7.3 da declaração de rectificação n.º 174/2010, publicada no Diário da República, 2.ª série, n.º 20, de 29 de Janeiro de 2010.
 

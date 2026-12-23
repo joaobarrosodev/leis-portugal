@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1793535:por
 title: Portaria n.º 16/2014
 short_title: null
-summary: Passagem à situação de reserva do CALM MN João Nuno da Rocha e Menezes Cordeiro
+summary: Passagem à situação de reserva do CALM MN [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 ###### Artigo único
 
-Manda o Almirante Chefe do Estado-Maior da Armada ao abrigo da alínea c) do n.º 1 do artigo 152.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto e pelo [Decreto-Lei n.º 166/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2005-147857), de 23 de setembro, tendo em consideração as disposições transitórias previstas no artigo 3.º do último diploma, passar à situação de reserva, em 01 novembro de 2013, o 10382 CALM MN João Nuno da Rocha e Menezes Cordeiro.
+Manda o Almirante Chefe do Estado-Maior da Armada ao abrigo da alínea c) do n.º 1 do artigo 152.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto e pelo [Decreto-Lei n.º 166/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2005-147857), de 23 de setembro, tendo em consideração as disposições transitórias previstas no artigo 3.º do último diploma, passar à situação de reserva, em 01 novembro de 2013, o [número] CALM MN [nome].
 
 23 de dezembro de 2013. - O Chefe do Estado-Maior da Armada, Luís Manuel Fourneaux Macieira Fragoso, almirante.
 

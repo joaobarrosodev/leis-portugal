@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,7 +131,7 @@ Assim:
 
 Ao abrigo do disposto no artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear o Dr. Arlindo Marques da Cunha encarregado de missão para a elaboração do Plano de Desenvolvimento Turístico no Vale do Douro (PDTVD), que acumulará, sem acréscimo de remuneração, o exercício dessas funções com as de presidente da Comissão de Coordenação e Desenvolvimento Regional do Norte.
+1 - Nomear o Dr. [nome] encarregado de missão para a elaboração do Plano de Desenvolvimento Turístico no Vale do Douro (PDTVD), que acumulará, sem acréscimo de remuneração, o exercício dessas funções com as de presidente da Comissão de Coordenação e Desenvolvimento Regional do Norte.
 
 2 - Cometer ao encarregado de missão, nos termos e para os efeitos da [Resolução do Conselho de Ministros n.º 139/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/139-2003-633567), de 29 de Agosto:
 
@@ -191,7 +193,7 @@ r) Instituto da Conservação da Natureza.
 
 9 - Determinar que, para efeitos do estabelecido nos n.os 5 a 8, os encargos são suportados pelas respectivas entidades.
 
-10 - Nomear adjunta do encarregado de missão a Dr.ª Maria Laudomira Figueiredo Gonçalves de Jesus, que desempenhará funções a título gratuito, sendo equiparada, para todos os demais efeitos, à categoria de subdirector-geral.
+10 - Nomear adjunta do encarregado de missão a Dr.ª [nome], que desempenhará funções a título gratuito, sendo equiparada, para todos os demais efeitos, à categoria de subdirector-geral.
 
 11 - Determinar que o encarregado de missão poderá recorrer a consultores externos para o desenvolvimento dos trabalhos de elaboração do PDTVD, sendo os respectivos custos financeiros suportados, em partes iguais, pelo Instituto de Financiamento e Apoio ao Turismo e pela Agência Portuguesa para o Investimento, E. P. E.
 

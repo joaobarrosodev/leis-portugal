@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Rectificação n.º 10/2009
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 231, de 27 de Novembro de 2008, pág. 48341, referente à funcionária Luísa Teixeira Machado dos Santos, [Despacho (extracto) n.º 30776/2008](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/30776-2008-2406665), rectifica-se que onde se lê "...técnica superior principal, escalão 1, índice 460...", deve ler-se "...técnica superior principal, escalão 1, índice 510...".
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 231, de 27 de Novembro de 2008, pág. [número], referente à funcionária [nome], [Despacho (extracto) n.º 30776/2008](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/30776-2008-2406665), rectifica-se que onde se lê "...técnica superior principal, escalão 1, índice 460...", deve ler-se "...técnica superior principal, escalão 1, índice 510...".
 
 10 de Dezembro de 2008. - O Administrador para a Acção Social, Carlos Duarte Oliveira e Silva.

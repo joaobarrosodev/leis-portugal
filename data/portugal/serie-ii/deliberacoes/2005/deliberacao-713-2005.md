@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 713/2005. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 28 de Abril de 2005:
 
-Emanuela Fátima Silva Santos Francisco, enfermeira graduada do quadro de pessoal do Hospital de São Teotónio, Viseu - autorizado o horário a tempo parcial de vinte e quatro horas semanais durante o mês de Junho de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada do quadro de pessoal do Hospital de São Teotónio, Viseu - autorizado o horário a tempo parcial de vinte e quatro horas semanais durante o mês de Junho de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 6 de Maio de 2005. - O Administrador da Área de Recursos Humanos, Luís Botelho.

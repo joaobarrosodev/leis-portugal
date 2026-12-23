@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Declaração de rectificação n.º 696/2010
 
 Por ter saído com inexactidão, rectifica-se que, no sumário do despacho (extracto) n.º 5633/2010, publicado no Diário da República, 2.ª série, n.º 61, parte C, de 29 de Março de 2010, onde se lê:
 
-«Celebração de contrato de trabalho em funções públicas por tempo determinado com o licenciado António Crisóstomo Fernandes»
+«Celebração de contrato de trabalho em funções públicas por tempo determinado com o licenciado [nome]»
 
 deve ler-se:
 
-«Celebração de contrato de trabalho em funções públicas por tempo indeterminado com o licenciado António Crisóstomo Fernandes»
+«Celebração de contrato de trabalho em funções públicas por tempo indeterminado com o licenciado [nome]»
 
 31 de Março de 2010. - A Secretária-Geral-Adjunta, Maria Isabel Baltazar Moreira da Silva Trindade Salgado.
 

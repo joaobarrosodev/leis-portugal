@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2119/2000 - AP. - Por deliberação de 31 de Outubro de 2000 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Maria Benedita Silva Portugal Vasconcelos Ferreira, enfermeira graduada, pertencente ao quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo/Sub-Região de Saúde de Lisboa - Centro de Saúde da Parede - autorizada a sua transferência para lugar do quadro aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, publicado no Diário da República, 1.ª série-B, n.º 302, Centro de Saúde de Norton de Matos, vago e nunca provido. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada, pertencente ao quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo/Sub-Região de Saúde de Lisboa - Centro de Saúde da Parede - autorizada a sua transferência para lugar do quadro aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, publicado no Diário da República, 1.ª série-B, n.º 302, Centro de Saúde de Norton de Matos, vago e nunca provido. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de Novembro de 2000. - A Coordenadora Sub-Regional, Maria Hermínia Simões.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 168/2003 (2.ª série)
 
-Edital n.º 168/2003 (2.ª série). - 1 - João Esaú Toste Dinis, director da Escola Superior de Tecnologia da Saúde de Lisboa, faz saber, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, 7.º, n.º 1, 15.º, 16.º, n.º 1, 17.º, 20.º, 21.º, 24.º e 29.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho, que está aberto pelo prazo de 30 dias concurso de provas públicas para provimento de uma vaga de professor-coordenador para as disciplinas de Química Biológica e Química do Ambiente, aplicadas às Tecnologias da Saúde, da área científica de Química, do Núcleo das Ciências Naturais e Exactas da Escola Superior de Tecnologia da Saúde de Lisboa.
+Edital n.º 168/2003 (2.ª série). - 1 - [nome], director da Escola Superior de Tecnologia da Saúde de Lisboa, faz saber, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, 7.º, n.º 1, 15.º, 16.º, n.º 1, 17.º, 20.º, 21.º, 24.º e 29.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho, que está aberto pelo prazo de 30 dias concurso de provas públicas para provimento de uma vaga de professor-coordenador para as disciplinas de Química Biológica e Química do Ambiente, aplicadas às Tecnologias da Saúde, da área científica de Química, do Núcleo das Ciências Naturais e Exactas da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 2 - A vaga colocada a concurso enquadra-se no despacho n.º 26 876/2002 (2.ª série), de 29 de Novembro, publicado no Diário da República, 2.ª série, n.º 294, de 20 de Dezembro de 2002, que atribui a esta Escola Superior a quota de docentes ETI padrão.
 
@@ -180,14 +182,14 @@ A experiência de coordenação ou responsabilidade pedagógica e ou científica
 
 15 - A composição do júri, aprovada pelo conselho científico da Escola Superior de Tecnologia da Saúde de Lisboa em 23 de Outubro de 2002, é a seguinte:
 
-Presidente - Prof. Doutor Eduardo Jorge da Costa Alves, presidente do conselho científico e professor-coordenador da Escola Superior de Tecnologia da Saúde de Lisboa.
+Presidente - Prof. [nome], presidente do conselho científico e professor-coordenador da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 Vogais:
 
-Prof.ª Doutora Isabel Maria Andrade Martins Galhardas Moura, professora catedrática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Prof.ª [nome], professora catedrática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Prof.ª Doutora Ana Maria Jara Ponces da Costa Freire, professora catedrática da Faculdade de Ciências da Universidade de Lisboa.
+Prof.ª [nome], professora catedrática da Faculdade de Ciências da Universidade de Lisboa.
 
-Prof. Doutor Miguel Augusto Rico Botas Castanho, professor associado com agregação da Faculdade de Ciências da Universidade de Lisboa.
+Prof. [nome], professor associado com agregação da Faculdade de Ciências da Universidade de Lisboa.
 
 17 de Janeiro de 2003. - O Director, (Assinatura ilegível.)

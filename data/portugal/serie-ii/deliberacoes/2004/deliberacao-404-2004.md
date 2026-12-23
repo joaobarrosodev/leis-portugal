@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ validation:
 
 Deliberação n.º 404/2004. - Por deliberação de 9 de Março de 2004 do conselho de administração deste Hospital:
 
-Maria de Fátima Vieira Ribeirinha Queirós, Carla Edite da Cunha Salgueiro Gonçalves, Sandra Isabel Jorge Alexandre, Ana Luísa de Jesus Ameixa Gonçalves e Olímpia Maria Diegues Moreira de Lima - nomeadas definitivamente, precedendo concurso interno de acesso limitado, na categoria de assistente administrativa especialista, da carreira de assistente administrativo, do quadro de pessoal do Hospital Garcia de Orta, S. A., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, e alterado pelas Portarias n.os [674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, [988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e [1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro.
+[nome], [nome], [nome], [nome] - nomeadas definitivamente, precedendo concurso interno de acesso limitado, na categoria de assistente administrativa especialista, da carreira de assistente administrativo, do quadro de pessoal do Hospital Garcia de Orta, S. A., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, e alterado pelas Portarias n.os [674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, [988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e [1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro.
 
 4 de Março de 2004. - Pelo Conselho de Administração, Paulo Martins.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,34 +96,34 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 TMAEQ:
 
-ASPOFG TMAEQ 135611 K, Tiago Luís de Oliveira Regala, BA5.
+ASPOFG TMAEQ [número] K, [nome], BA5.
 
-ASPOFG TMAEQ 135612 H, Ricardo Jorge Silva Domingues, CTA.
+ASPOFG TMAEQ [número] H, [nome], CTA.
 
-ASPOFG TMAEQ 135590 C, José Afonso Cristal Pires, CFMTFA.
+ASPOFG TMAEQ [número] C, [nome], CFMTFA.
 
-ASPOFG TMAEQ 135588 A, Gabriel Alexandre, Batista Cabrinhas, DMA.
+ASPOFG TMAEQ [número] A, [nome], [nome], DMA.
 
 TMMEL:
 
-ASPOFG TMMEL 135594 F, Rui Filipe Ferreira Chantre, CFMTFA.
+ASPOFG TMMEL [número] F, [nome], CFMTFA.
 
-ASPOFG TMMEL 135620 J, Micaelo Filipe Cacheira Barata, BA4.
+ASPOFG TMMEL [número] J, [nome], BA4.
 
 TMMT:
 
-ASPOFG TMMT 135595 D, Carlos Miguel Freixo Calaixo, BA11.
+ASPOFG TMMT [número] D, [nome], BA11.
 
 TMMA:
 
-ASPOFG TMMA 135591 A, Tiago João Vieira Duarte Silva, BA11.
+ASPOFG TMMA [número] A, [nome], BA11.
 
-ASPOFG TMMA 135593 H, Pedro Jorge Ruas Balixa, CZAA.
+ASPOFG TMMA [número] H, [nome], CZAA.
 
-ASPOFG TMMA 135613 F, Alfredo Hugo Chaves De Campos, BA4.
+ASPOFG TMMA [número] F, [nome], BA4.
 
-ASPOFG TMMA 135589 K, Catarina Andreia Rodrigues Paula Aboim, BA11.
+ASPOFG TMMA [número] K, [nome], BA11.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Dezembro de 2007.
 
-29 de Agosto de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, Jorge Manuel da Silva Fernandes Lessa, MGEN/PILAV.
+29 de Agosto de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, [nome], MGEN/PILAV.

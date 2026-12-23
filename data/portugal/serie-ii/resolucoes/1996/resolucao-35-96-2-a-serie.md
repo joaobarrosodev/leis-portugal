@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -72,19 +74,17 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:1717016:por
-  label: "Exonerados João Maria da Cruz Pereira de Moura, Paulo José Fernandes Pedroso e Manuel Tomás Fernandes Pereira pela\
-    \ RES.55/98(2ªSÉRIE).1998.04.02.PCM, DR.IIS [90] de 17/Abr/1998\0\0"
+  label: "Exonerados [nome], [nome] pela RES.55/98(2ªSÉRIE).1998.04.02.PCM, DR.IIS [90] de 17/Abr/1998\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/55-1998-1717016
   date: '1998-04-02'
 - type: amended_by
   target: pt:dre:2046013:por
-  label: "Exonerado o Prof. Doutor Vítor Manuel Silva Santos e o Dr. Gonçalo Duarte Lourenço Caetano, pela RES.7/98(2ªSÉRIE).1998.04.30.PCM\
-    \ DR.IIS [132] DE 08/JUN/1998n\0n\0"
+  label: "Exonerado o Prof. [nome] e o Dr. [nome], pela RES.7/98(2ªSÉRIE).1998.04.30.PCM DR.IIS [132] DE 08/JUN/1998n\0n\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/7-1998-2046013
   date: '1998-04-30'
 - type: amended_by
   target: pt:dre:794195:por
-  label: "Exonerado o Eng. José Armindo Isidoro Cabrita, pela RES.26/99(2ªSÉRIE).1999.02.19.PCM, DR.IIS de 08/Mar/1999\0\0"
+  label: "Exonerado o Eng. [nome], pela RES.26/99(2ªSÉRIE).1999.02.19.PCM, DR.IIS de 08/Mar/1999\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/26-1999-794195
   date: '1999-02-19'
 article_structure:

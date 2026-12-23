@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Quadro de oficiais ADMAER:
 
 Major:
 
-CAP ADMAER Q 060249-D, Carlos Augusto Teixeira Ormonde dos Santos - BA4.
+CAP ADMAER Q [número], [nome] - BA4.
 
-CAP ADMAER Q 100919-C, Maria João dos Santos de Oliveira Fuzeiro - DF.
+CAP ADMAER Q [número], [nome] - DF.
 
 Preenchem vagas em aberto no respectivo quadro especial.
 

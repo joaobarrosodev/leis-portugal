@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Portaria n.º 309/2003 (2.ª série)
 
-Portaria n.º 309/2003 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Força Aérea, em conformidade com o disposto no artigo 284.º do Código de Justiça Militar, reconduzir o tenente-coronel PA António Macedo Alves no cargo de promotor de justiça junto do Supremo Tribunal Militar, no qual foi provido por portaria de 17 de Maio de 2001, publicada no Diário da República, 2.ª série, n.º 135, de 11 de Junho de 2001. (Não carece de visto do Tribunal de Contas.)
+Portaria n.º 309/2003 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Força Aérea, em conformidade com o disposto no artigo 284.º do Código de Justiça Militar, reconduzir o tenente-coronel PA [nome] no cargo de promotor de justiça junto do Supremo Tribunal Militar, no qual foi provido por portaria de 17 de Maio de 2001, publicada no Diário da República, 2.ª série, n.º 135, de 11 de Junho de 2001. (Não carece de visto do Tribunal de Contas.)
 
 10 de Fevereiro de 2003. - O Chefe do Estado-Maior-General das Forças Armadas, José Manuel Garcia Mendes Cabeçadas, almirante. - O Chefe do Estado-Maior da Força Aérea, António José Vaz Afonso, general.

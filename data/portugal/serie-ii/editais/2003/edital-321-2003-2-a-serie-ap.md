@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,7 +146,7 @@ Para constar e para os devidos efeitos se torna público este edital e outros de
 
 17 de Março de 2003. - O Presidente da Câmara, José Lopes Correia.
 
-Regulamento do Transporte Público de Aluguer de Veículos Automóveis Ligueiros de Passageiros - Transportes em Táxi.
+Regulamento do Transporte Público de Aluguer de Veículos [nome] - Transportes em Táxi.
 
 Preâmbulo
 

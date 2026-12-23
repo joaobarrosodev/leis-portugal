@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 Distribuição de Pelouros e Delegação de Competências
 
-Considerando o disposto nos artigos 35.º a 41.º do Código de Procedimento Administrativo, na alínea b) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, mantida em vigor nos termos da alínea f) do n.º 1 do artigo 14.º do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, no n.º 3 do artigo 38.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, com as alterações introduzidas pelo [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, no artigo 5.º da Lei Orgânica do Instituto da Habitação e da Reabilitação Urbana, I. P. (IHRU, I. P.), aprovada pelo [Decreto-Lei n.º 223/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/223-2007-638731), de 30 de Maio, e no despacho do Secretário de Estado do Ordenamento do Território e das Cidades, n.º 19.229/2007, de 3 de Agosto de 2007, publicado no Diário da República, 2.ª série, n.º 164, de 27 de Agosto de 2007, o Conselho Directivo do IHRU, I. P., em reunião de 30 de Janeiro de 2009, considerando a necessidade de assegurar a operacionalidade deste órgão face à aposentação do Vogal, Dr. Mário Gomes de Abreu, a partir de 1 de Fevereiro de 2009, deliberou:
+Considerando o disposto nos artigos 35.º a 41.º do Código de Procedimento Administrativo, na alínea b) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, mantida em vigor nos termos da alínea f) do n.º 1 do artigo 14.º do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, no n.º 3 do artigo 38.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, com as alterações introduzidas pelo [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, no artigo 5.º da Lei Orgânica do Instituto da Habitação e da Reabilitação Urbana, I. P. (IHRU, I. P.), aprovada pelo [Decreto-Lei n.º 223/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/223-2007-638731), de 30 de Maio, e no despacho do Secretário de Estado do Ordenamento do Território e das Cidades, n.º 19.229/2007, de 3 de Agosto de 2007, publicado no Diário da República, 2.ª série, n.º 164, de 27 de Agosto de 2007, o Conselho Directivo do IHRU, I. P., em reunião de 30 de Janeiro de 2009, considerando a necessidade de assegurar a operacionalidade deste órgão face à aposentação do Vogal, Dr. [nome], a partir de 1 de Fevereiro de 2009, deliberou:
 
 1 - Proceder à delegação de competências nos membros do Conselho Directivo mediante atribuição de pelouros, com possibilidade de subdelegação e com referência às unidades orgânicas do IHRU, I. P., e às competências das mesmas definidas na Portaria n.º 662-M /2007, de 31 de Maio, nos seguintes termos:
 
@@ -125,7 +127,7 @@ f) Gabinete de Sistemas de Informação;
 
 g) Gabinete de Gestão de Solos.
 
-1.2 - Vogal do Conselho Directivo, Dra. Maria João Lopes Freitas:
+1.2 - Vogal do Conselho Directivo, Dra. [nome]:
 
 a) Direcção de Arrendamento e Gestão de Património e respectivas unidades orgânicas de segundo nível, com excepção da componente de obras do Departamento de Gestão e Reabilitação do Património;
 
@@ -141,11 +143,11 @@ e) Direcção Jurídica e respectiva unidade orgânica de segundo nível.
 
 a) Assinar quaisquer documentos e outorgar quaisquer contratos;
 
-b) Praticar todos os actos necessários à autorização e à realização de despesas e à contratação relativas a locação e aquisição de bens e de serviços e a realização de empreitadas, incluindo a aprovação do procedimento, a autorização da despesa e consequente execução, até ao valor de 100.000 (euro), no caso da Vogal, Dra. Maria João Freitas, e até ao limite de competência do Conselho Directivo, no caso do Presidente, Eng.º Nuno Vasconcelos;
+b) Praticar todos os actos necessários à autorização e à realização de despesas e à contratação relativas a locação e aquisição de bens e de serviços e a realização de empreitadas, incluindo a aprovação do procedimento, a autorização da despesa e consequente execução, até ao valor de 100.000 (euro), no caso da Vogal, Dra. [nome], e até ao limite de competência do Conselho Directivo, no caso do Presidente, Eng.º Nuno Vasconcelos;
 
 c) Praticar todos os actos de gestão do pessoal afecto às unidades orgânicas, incluindo os relativos a deslocações em serviço, pagamento de ajudas de custo, gozo de férias, justificação de faltas e prestação de trabalho suplementar.
 
-3 - São subdelegadas no Presidente do Conselho Directivo, Eng.º Nuno Vasconcelos, bem como na Vogal do mesmo órgão, Dra. Maria João Freitas, as competências a que se refere o despacho do Secretário de Estado do Ordenamento do Território e das Cidades, n.º 19.229/2007, de 3 de Agosto de 2007, publicado no Diário da República, 2.ª série, n.º 164, de 27 de Agosto de 2007.
+3 - São subdelegadas no Presidente do Conselho Directivo, Eng.º Nuno Vasconcelos, bem como na Vogal do mesmo órgão, Dra. [nome], as competências a que se refere o despacho do Secretário de Estado do Ordenamento do Território e das Cidades, n.º 19.229/2007, de 3 de Agosto de 2007, publicado no Diário da República, 2.ª série, n.º 164, de 27 de Agosto de 2007.
 
 4 - A atribuição do pelouro financeiro inclui a delegação de competências para praticar todos os actos relativos a pedidos de desembolso e de utilização de crédito, alterações orçamentais, operações financeiras e de financiamento, incluindo a respectiva contratação, dentro dos limites de competência do Conselho Directivo para o efeito.
 

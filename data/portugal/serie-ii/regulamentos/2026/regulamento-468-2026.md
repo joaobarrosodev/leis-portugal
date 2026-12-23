@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1103935372:por
 title: Regulamento n.º 468/2026
 short_title: null
-summary: Alteração do Regulamento da Escola Superior de Tecnologia e Gestão de Águeda da Universidade de Aveiro.
+summary: Alteração do Regulamento da Escola Superior de Tecnologia e Gestão de [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,17 +96,17 @@ validation:
 
 # Regulamento n.º 468/2026
 
-Alteração do Regulamento da Escola Superior de Tecnologia e Gestão de Águeda da Universidade de Aveiro
+Alteração do Regulamento da Escola Superior de Tecnologia e Gestão de [nome]
 
 A Universidade de Aveiro procedeu a alterações nos seus Estatutos, conforme consta da versão homologada pelo [Despacho Normativo n.º 2/2025](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/2-2025-905624756), publicado no Diário da República n.º 22, 2.ª série, de 31 de janeiro, e doravante designados por Estatutos. Os artigos 36.º e seguintes estabeleceram mudanças na constituição e funcionamento dos órgãos das unidades orgânicas de ensino e investigação, nomeadamente relativamente à eleição do Diretor, que passa a ser eleito pelo Conselho da Unidade, ao abrigo dos n.os2 e 3 do artigo 37.º, à eliminação da Comissão Executiva, à alteração da presidência do Conselho da Unidade e respetiva composição (cf. n.os1 e 4 do artigo 39.º) e à criação de Comissões Científica e Pedagógica, conforme consta das alíneas c) e d) do n.º 3 do artigo 36.º e artigo 39.º-A.
 
-O Regulamento da Escola Superior de Tecnologia e Gestão de Águeda da Universidade de Aveiro, [Regulamento n.º 629/2010](https://diariodarepublica.pt/dr/detalhe/regulamento/629-2010-1439174), publicado no Diário da República n.º 142, 2.ª série, de 23 de julho, consagra, no n.º 1 do artigo 20.º que [o] presente Regulamento deve ser revisto em decorrência de processo de revisão dos Estatutos da Universidade, motivo pelo qual se procede à respetiva alteração regulamentar.
+O Regulamento da Escola Superior de Tecnologia e Gestão de [nome], [Regulamento n.º 629/2010](https://diariodarepublica.pt/dr/detalhe/regulamento/629-2010-1439174), publicado no Diário da República n.º 142, 2.ª série, de 23 de julho, consagra, no n.º 1 do artigo 20.º que [o] presente Regulamento deve ser revisto em decorrência de processo de revisão dos Estatutos da Universidade, motivo pelo qual se procede à respetiva alteração regulamentar.
 
 Considerando a premência de instalar os novos órgãos, constituídos em conformidade com a alteração estatutária supra identificada, prevê-se, na disposição transitória, o prazo para elaboração dos regulamentos eleitorais, bem como o recurso ao sistema nominal maioritário, ao abrigo do disposto no n.º 4 do artigo 13.º dos Estatutos, à semelhança do que já tinha sucedido na alteração regulamentar ocorrida após a entrada em vigor da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, que aprovou o Regime Jurídico das Instituições do Ensino Superior.
 
-Por iniciativa do Diretor, após a competente pronúncia do Conselho da Escola Superior de Tecnologia e Gestão de Águeda da Universidade de Aveiro, emitida por unanimidade, na sua reunião de 24 de setembro de 2025, nos termos da alínea e) do n.º 5 do artigo 39.º dos Estatutos e artigo 20.º do Regulamento da Escola Superior de Tecnologia e Gestão de Águeda da Universidade de Aveiro, foi proposta a versão que ora se aprova.
+Por iniciativa do Diretor, após a competente pronúncia do Conselho da Escola Superior de Tecnologia e Gestão de [nome], emitida por unanimidade, na sua reunião de 24 de setembro de 2025, nos termos da alínea e) do n.º 5 do artigo 39.º dos Estatutos e artigo 20.º do Regulamento da Escola Superior de Tecnologia e Gestão de [nome], foi proposta a versão que ora se aprova.
 
-Nesta conformidade, no âmbito das competências do Reitor, designadamente as constantes da alínea m), do n.º 3, do artigo 23.º dos Estatutos, decido aprovar a alteração do Regulamento da Escola Superior de Tecnologia e Gestão de Águeda da Universidade de Aveiro (doravante abreviadamente designada por ESTGA ou Escola):
+Nesta conformidade, no âmbito das competências do Reitor, designadamente as constantes da alínea m), do n.º 3, do artigo 23.º dos Estatutos, decido aprovar a alteração do Regulamento da Escola Superior de Tecnologia e Gestão de [nome] (doravante abreviadamente designada por ESTGA ou Escola):
 
 ###### Artigo 1.º — Alterações
 
@@ -456,7 +458,7 @@ São revogados os artigos 9.º (Comissão Executiva), 10.º (Competências da Co
 
 Habilitação e objeto
 
-1 - O presente Regulamento é emitido ao abrigo e para cumprimento do disposto no n.º 2 do artigo 36.º dos Estatutos da Universidade de Aveiro (doravante designados por, respetivamente, Estatutos da Universidade e Universidade), que desenvolve e concretiza no que respeita à estrutura organizativa, composição e competências dos órgãos e regras básicas de organização e funcionamento da Escola Superior de Tecnologia e Gestão de Águeda da Universidade de Aveiro (doravante abreviadamente designada por ESTGA ou Escola).
+1 - O presente Regulamento é emitido ao abrigo e para cumprimento do disposto no n.º 2 do artigo 36.º dos Estatutos da Universidade de Aveiro (doravante designados por, respetivamente, Estatutos da Universidade e Universidade), que desenvolve e concretiza no que respeita à estrutura organizativa, composição e competências dos órgãos e regras básicas de organização e funcionamento da Escola Superior de Tecnologia e Gestão de [nome] (doravante abreviadamente designada por ESTGA ou Escola).
 
 2 - Nos limites da lei, dos Estatutos da Universidade e do presente Regulamento e, designadamente, no âmbito da autonomia de que dispõe a ESTGA, podem os órgãos para o efeito competentes, nos termos adiante previstos, elaborar os regulamentos necessários e ou convenientes à boa execução das normas que visem desenvolver e ou complementar e ou à melhor prossecução das competências que lhes estejam cometidas.
 

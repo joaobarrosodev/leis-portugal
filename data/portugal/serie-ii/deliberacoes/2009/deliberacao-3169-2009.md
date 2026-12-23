@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:909508:por
 title: Deliberação n.º 3169/2009
 short_title: null
-summary: Nomeia na categoria de chefe de serviço da carreira médica de clínica geral o Dr. João José da Silva de Pina Manique
+summary: Nomeia na categoria de chefe de serviço da carreira médica de clínica geral o Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 11 de Novembro de 2009:
 
-João José da Silva de Pina Manique - Assistente Graduado da Carreira Médica de Clínica Geral, do Mapa do Centro de Saúde de Cuba, da extinta Sub-Região de Saúde de Beja, nomeado nos termos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, Chefe de Serviço da Carreira Médica de Clínica Geral, do Mapa do referido Centro de Saúde, com efeitos a 1 de Outubro de 2008.
+[nome] - Assistente Graduado da Carreira Médica de Clínica Geral, do Mapa do Centro de Saúde de Cuba, da extinta Sub-Região de Saúde de Beja, nomeado nos termos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, Chefe de Serviço da Carreira Médica de Clínica Geral, do Mapa do referido Centro de Saúde, com efeitos a 1 de Outubro de 2008.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

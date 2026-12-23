@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2778894:por
 title: Declaração de Rectificação n.º 2566/2009
 short_title: null
-summary: Rectifica o aviso referente ao trabalhador José Manuel da Silva Oliveira
+summary: Rectifica o aviso referente ao trabalhador [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Para os devidos efeitos se torna público que o aviso n.º 16 342/2009, publicado no Diário da República, 2.ª série, n.º 182, de 18 de Setembro de 2009, foi publicado com incorrecções. Nestes termos e no uso das competências que me são conferidas pela alínea a) do n.º 2 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações constantes da [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, procede-se às seguintes correcções:
 
-No aviso acima identificado, referente ao trabalhador José Manuel da Silva Oliveira, rectifica-se que onde se lê «assistente operacional» deverá ler-se «assistente técnico», conforme consta nas restantes referências ao trabalhador;
+No aviso acima identificado, referente ao trabalhador [nome], rectifica-se que onde se lê «assistente operacional» deverá ler-se «assistente técnico», conforme consta nas restantes referências ao trabalhador;
 
 No parecer emitido pelo conselho coordenador de avaliação anexo à respectiva acta, rectifica-se que onde se lê «ao abrigo do disposto no n.º 1 do artigo 48.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27/02, no sentido de alterar o posicionamento remuneratório para a posição imediatamente a seguir à que detém» deverá ler-se «ao abrigo do disposto no n.º 2 do artigo 48.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27/02, no sentido de alterar o posicionamento remuneratório não para a posição seguinte mas sim para a imediatamente superior a esta».
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 A Igreja de São Tiago, paroquial de Valadares, antigo local de passagem dos peregrinos de Santiago, é um pequeno templo característico dos finais do Românico, possivelmente erguido sobre uma capela anterior. Integra algumas características arquitetónicas interessantes da campanha reconstrutiva do século xiii, como o pórtico principal ou a cachorrada que circunda a capela-mor, e talha barroca de boa qualidade.
 
-No entanto, o seu principal motivo de interesse são as raras pinturas a fresco da cabeceira, datadas de finais do século xv, e encomendadas pelo abade João Camelo, futuro bispo de Silves e Lamego, conforme inscrição que as acompanha, e relativamente às quais a presente classificação pode servir de mote à necessária conservação e restauro.
+No entanto, o seu principal motivo de interesse são as raras pinturas a fresco da cabeceira, datadas de finais do século xv, e encomendadas pelo abade [nome], futuro bispo de Silves e Lamego, conforme inscrição que as acompanha, e relativamente às quais a presente classificação pode servir de mote à necessária conservação e restauro.
 
 A classificação da Igreja de São Tiago reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o interesse do bem como testemunho simbólico e religioso, o valor estético e material intrínseco do bem, a sua conceção arquitetónica, a sua importância do ponto de vista da investigação histórica e as circunstâncias suscetíveis de acarretarem diminuição ou perda da perenidade ou da integridade do bem.
 

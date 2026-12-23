@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1195477322:por
 title: Despacho (extrato) n.º 14043/2026
 short_title: null
-summary: Consolidação da mobilidade interna na categoria da assistente técnica ― M/003323 Isa Carla Mendes Lopes Barras.
+summary: Consolidação da mobilidade interna na categoria da assistente técnica ― M/[número] [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -97,7 +99,7 @@ validation:
 
 # Despacho (extrato) n.º 14043/2026
 
-Por despacho de 03-11-2026, de Sua Exa. o Diretor Nacional, e após anuência da Câmara Municipal de Faro, foi autorizada a consolidação da mobilidade interna na categoria da Assistente Técnica - M/003323 Isa Carla Mendes Lopes Barras, no mapa de pessoal da PSP, nos termos dos artigos 92.º e seguintes, da Lei n.º 35/2014, de 20 de junho, sendo as funções exercidas na UNEF-DSACF - Faro, com efeitos a 1 de agosto de 2026, nos termos da mesma legislação.
+Por despacho de 03-11-2026, de Sua Exa. o Diretor Nacional, e após anuência da Câmara Municipal de Faro, foi autorizada a consolidação da mobilidade interna na categoria da Assistente Técnica - M/[número] [nome], no mapa de pessoal da PSP, nos termos dos artigos 92.º e seguintes, da Lei n.º 35/2014, de 20 de junho, sendo as funções exercidas na UNEF-DSACF - Faro, com efeitos a 1 de agosto de 2026, nos termos da mesma legislação.
 
 > Retificado pelo/a [Declaração de Retificação n.º 1016/2026/2 - Diário da República n.º 229/2026, Série II de 2026-11-25](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1016-2026-1197996131), com efeitos a partir de 2026-11-16.
 

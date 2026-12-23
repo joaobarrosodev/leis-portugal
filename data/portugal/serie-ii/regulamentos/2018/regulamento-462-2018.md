@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -371,7 +373,7 @@ d) Administrar, de forma efetiva e permanente, o SMPC da Nazaré, tendo em vista
 
 e) Presidir à CMPC;
 
-f) Determinar o acionamento do PMEPC da Nazaré, ou outros, mesmo sem maioria da CMPC, devendo caso o entenda, consultar os Agentes de Proteção Civil do Concelho, nomeadamente, o Coordenador Municipal de Proteção Civil da Nazaré, o Comandante dos Bombeiros Voluntários da Nazaré, Comandante do posto da Guarda Nacional Republicana de Valado dos Frades, o Comandante da Polícia de Segurança Pública da Nazaré e Comandante da Capitania do Porto da Nazaré, ou alguém por estes designado;
+f) Determinar o acionamento do PMEPC da Nazaré, ou outros, mesmo sem maioria da CMPC, devendo caso o entenda, consultar os Agentes de Proteção Civil do Concelho, nomeadamente, o Coordenador Municipal de Proteção Civil da Nazaré, o Comandante dos Bombeiros Voluntários [nome], Comandante do posto da Guarda Nacional Republicana de Valado dos Frades, o Comandante da Polícia de Segurança Pública da [nome], ou alguém por estes designado;
 
 g) Nomear o Coordenador Municipal de Proteção Civil da Nazaré;
 
@@ -387,7 +389,7 @@ a) Presidente da Câmara Municipal da Nazaré, ou o Vereador com a competência 
 
 b) Coordenador Municipal de Proteção Civil;
 
-c) Um elemento do Comando do Corpo de Bombeiros Voluntário da Nazaré;
+c) Um elemento do Comando do Corpo de Bombeiros Voluntário [nome];
 
 d) Um elemento de cada uma das forças de segurança presentes no Concelho da Nazaré;
 
@@ -423,7 +425,7 @@ a) Acompanhar permanentemente as operações de proteção e socorro que ocorram
 
 b) Promover e acompanhar a elaboração dos Planos gerais e Planos especiais, com vista à articulação de meios face a cenários previsíveis;
 
-c) Promover reuniões periódicas de trabalho sobre matérias de âmbito exclusivamente operacional, com o Comandante Operacional Distrital e Comando do Corpo de Bombeiros Voluntários da Nazaré;
+c) Promover reuniões periódicas de trabalho sobre matérias de âmbito exclusivamente operacional, com o Comandante Operacional Distrital e Comando do Corpo de Bombeiros Voluntários [nome];
 
 d) Dar parecer sobre o material mais adequado à intervenção operacional no Município da Nazaré;
 
@@ -453,7 +455,7 @@ h) Assumir a coordenação e funcionar como agente facilitador entre todas as en
 
 5 - Para além do PMEPC da Nazaré, devem ser elaborados Planos Especiais sempre que se julgue relevante.
 
-6 - Todos os Agentes de Proteção Civil devem participar na elaboração e na execução do PMEPC da Nazaré e de todos os Planos Especiais que no âmbito da CMPC e do SMPC da Nazaré, possam ter de vir a ser elaborados.
+6 - Todos os Agentes de Proteção Civil devem participar na elaboração e na execução do PMEPC da Nazaré e de todos os Planos Especiais que no âmbito da CMPC e do SMPC [nome], possam ter de vir a ser elaborados.
 
 ###### Artigo 16.º — Operações municipais de proteção civil
 

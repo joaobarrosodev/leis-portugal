@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 11, de 16 de janeiro de 2025, referente à celebração de contratos de trabalho em funções públicas por tempo indeterminado, nas carreiras e categorias indicadas no [Despacho (extrato) n.º 777/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/777-2025-903773604), retifica-se que:
 
-Onde se lê «[...] Irene dos Anjos Serra Garrido, na carreira e categoria de técnico superior, com a 1.ª posição remuneratória e o nível remuneratório 16 [...]» deve ler-se «[...] Irene dos Anjos Serra Garrido, na carreira e categoria de assistente técnico, com a 1.ª posição remuneratória e o nível remuneratório 7 [...]»;
+Onde se lê «[...] [nome], na carreira e categoria de técnico superior, com a 1.ª posição remuneratória e o nível remuneratório 16 [...]» deve ler-se «[...] [nome], na carreira e categoria de assistente técnico, com a 1.ª posição remuneratória e o nível remuneratório 7 [...]»;
 
-Onde se lê «[...] Bruno Gonçalo Martins Rocha, na carreira e categoria de técnico superior, com a 1.ª posição remuneratória e o nível remuneratório 16 [...]» deve ler-se «[...] Bruno Gonçalo Martins Rocha, na carreira e categoria de técnico superior, com a 3.ª posição remuneratória e o nível remuneratório 26 [...]»;
+Onde se lê «[...] [nome], na carreira e categoria de técnico superior, com a 1.ª posição remuneratória e o nível remuneratório 16 [...]» deve ler-se «[...] [nome], na carreira e categoria de técnico superior, com a 3.ª posição remuneratória e o nível remuneratório 26 [...]»;
 
-Onde se lê «[...] Rita Isabel Parelho Duarte Adão, na carreira e categoria de assistente técnico, com a 1.ª posição remuneratória e o nível remuneratório 17 [...]» deve ler-se «[...] Rita Isabel Parelho Duarte Adão, na carreira e categoria de assistente técnico, com a 1.ª posição remuneratória e o nível remuneratório 7 [...]».
+Onde se lê «[...] [nome], na carreira e categoria de assistente técnico, com a 1.ª posição remuneratória e o nível remuneratório 17 [...]» deve ler-se «[...] [nome], na carreira e categoria de assistente técnico, com a 1.ª posição remuneratória e o nível remuneratório 7 [...]».
 
 16 de janeiro de 2025. - O Presidente do Instituto Superior Técnico, Prof. Doutor Rogério Anacleto Cordeiro Colaço.
 

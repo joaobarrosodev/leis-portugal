@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ Para o efeito, o Conselho Diretivo Nacional da Ordem dos Arquitetos aprovou o pr
 
 Assim, torna-se público o referido projeto de "Regulamento de Organização e Funcionamento das Estruturas Regionais e Locais da Ordem dos Arquitetos", o qual se encontra igualmente patente no Sítio da Ordem dos Arquitetos, em www.arquitectos.pt.
 
-No âmbito do processo de Consulta Pública, as sugestões devem ser comunicadas, no prazo de 30 dias a contar da presente publicação, por correio eletrónico para o endereço consulta.publica@ordemdosarquitectos.pt ou remetidas sob correio registado ou entregues pessoalmente na sede nacional da Ordem dos Arquitetos ou na sede da Secção Regional Norte da Ordem dos Arquitetos (A/C do Presidente do Conselho Diretivo Nacional da OA).
+No âmbito do processo de Consulta Pública, as sugestões devem ser comunicadas, no prazo de 30 dias a contar da presente publicação, por correio eletrónico para o endereço [número] ou remetidas sob correio registado ou entregues pessoalmente na sede nacional da Ordem dos Arquitetos ou na sede da Secção Regional Norte da Ordem dos Arquitetos (A/C do Presidente do Conselho Diretivo Nacional da OA).
 
 ## ANEXO — Projeto de Regulamento de Organização e Funcionamento das Estruturas Regionais e Locais da Ordem dos Arquitetos
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -218,7 +220,7 @@ f) Os lotes terão obrigatoriamente acesso directo por uma via pública paviment
 
 g) Estacionamento: de acordo com a legislação em vigor.
 
-21 - O espaço industrial potencialmente a reestruturar, devidamente delimitado na planta de ordenamento, compreende as unidades industriais, armazéns, oficinas instaladas ao longo da EN 109 entre Chã e Brenha e destina-se preferencialmente à instalação de unidades dos tipos II ou III constantes de diploma legal que classifica os estabelecimentos industriais, e armazéns que, pelas características de laboração ou tipo de funcionamento, não sejam compatíveis com as malhas urbanas, devendo obedecer aos condicionalismos dos n.os 4 e 5 do artigo 19.º do presente Regulamento.
+21 - O espaço industrial potencialmente a reestruturar, devidamente delimitado na planta de ordenamento, compreende as unidades industriais, armazéns, oficinas instaladas ao longo da EN 109 entre [nome] e destina-se preferencialmente à instalação de unidades dos tipos II ou III constantes de diploma legal que classifica os estabelecimentos industriais, e armazéns que, pelas características de laboração ou tipo de funcionamento, não sejam compatíveis com as malhas urbanas, devendo obedecer aos condicionalismos dos n.os 4 e 5 do artigo 19.º do presente Regulamento.
 
 22 - (anterior n.º 18.)
 

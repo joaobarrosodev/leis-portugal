@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,8 +98,8 @@ validation:
 
 Por ter saído inexacta a publicação no Diário da República, 2.ª série n.º 29 de 11 de Fevereiro de 2009, Lista n.º 162/08, [Despacho n.º 4960/2009](https://diariodarepublica.pt/dr/detalhe/despacho/4960-2009-2714136) (2.º série) relativamente à concessão do Estatuto de Igualdade de Direitos e Deveres previsto no Tratado de Amizade, Cooperação e Consulta entre a República Portuguesa e a República Federativa do Brasil, e nos termos dos artigos 15.º da [Resolução da Assembleia da República n.º 83/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/83-2000-583237) de 14 de Dezembro, conjugado com o n.º 1 do artigo 5.º do [Decreto-Lei n.º 154/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2003-671576), de 15 de Julho, rectifica-se:
 
-Onde se lê: Data Nascimento José Ednaldo Alves 21-07-71
+Onde se lê: Data Nascimento [nome] 21-07-71
 
-Deve ler-se: José Ednaldo Alves 24-07-71
+Deve ler-se: [nome] 24-07-71
 
 14 de Fevereiro de 2009. - Pelo Director Nacional, a Chefe de Departamento de Nacionalidade, Marina Nogueira Portugal.

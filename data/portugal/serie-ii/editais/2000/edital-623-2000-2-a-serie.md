@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,6 +140,6 @@ A este concurso é ainda aplicável o disposto nos artigos 46.º, 47.º, 48.º, 
 
 E para constar se lavrou o presente edital que vai ser afixado nos lugares de estilo.
 
-E eu, Arnaldo António Gomes de Azevedo, director de serviços de Pessoal e Expediente da Reitoria e Serviços Centrais da Universidade do Porto, o subscrevi.
+E eu, [nome], director de serviços de Pessoal e Expediente da Reitoria e Serviços Centrais da Universidade do Porto, o subscrevi.
 
 9 de Agosto de 2000. - O Reitor, José Ângelo Mota Novais Barbosa.

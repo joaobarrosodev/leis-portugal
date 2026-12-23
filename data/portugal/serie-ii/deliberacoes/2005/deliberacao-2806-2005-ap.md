@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,15 +100,15 @@ Deliberação n.º 2806/2005 - AP. - Por deliberação da vogal do conselho de a
 
 Enfermeiros:
 
-Catarina Isabel Monteiro Morais - 1 de Abril de 2005.
+[nome] - 1 de Abril de 2005.
 
-Fátima Andreia Magalhães Capela - 11 de Abril de 2005.
+[nome] - 11 de Abril de 2005.
 
 Técnica de análises clínicas e de saúde pública:
 
-Joana Alexandra Ferreira Barros - 18 de Abril de 2005.
+[nome] - 18 de Abril de 2005.
 
-Elisabete Costa Machado - 18 de Abril de 2005.
+[nome] - 18 de Abril de 2005.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Ao abrigo do disposto no n.º 2 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, nos artigos 44.º a 50.º do Código do Procedimento Administrativo, no artigo 29.º da [Lei n.º 22/2008](https://diariodarepublica.pt/dr/detalhe/lei/22-2008-249237), de 13 de maio e no n.º 4 do artigo 7.º do [Decreto-Lei n.º 136/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2012-178531), de 2 de julho, o Conselho Diretivo do Instituto Nacional de Estatística delibera delegar as seguintes competências:
 
-No Diretor do Departamento de Recolha e Gestão de Dados, Eng.º Paulo Jesus Saraiva Santos, a instrução de processos de contraordenação estatística e aplicação das respetivas coimas.
+No Diretor do Departamento de Recolha e Gestão de Dados, Eng.º [nome], a instrução de processos de contraordenação estatística e aplicação das respetivas coimas.
 
 A presente deliberação produz efeitos a partir da presente data.
 

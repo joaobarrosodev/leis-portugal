@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 432/2006 - AP
 
-João Manuel dos Santos Henriques, vice-presidente do município de Mogadouro, faz público que foi nesta data enviado para publicação na imprensa regional um aviso do seguinte teor:
+[nome], vice-presidente do município de Mogadouro, faz público que foi nesta data enviado para publicação na imprensa regional um aviso do seguinte teor:
 
 "Torna público que, conforme deliberação de reunião de Câmara do dia 27 de Junho de 2006, ratificada em sessão ordinária da Assembleia Municipal, conforme deliberação do dia 29 de Junho de 2006, foi aprovado que a entrada em vigor do RGEU - Regulamento Geral de Edificações Urbanas - [Decreto-Lei n.º 38382](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38382-1951-289214), de 7 de Agosto de 1951, fosse considerada para o concelho de Mogadouro a data de Janeiro de 1980.
 

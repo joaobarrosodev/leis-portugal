@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 A Câmara Municipal de Vinhais, na sua reunião ordinária de dezoito de Abril de 2008, deliberou submeter a discussão pública, em cumprimento do artigo 118.º do Código do Procedimento Administrativo, a presente proposta de rectificação e alteração ao regulamento municipal "Regulamento de Abastecimento de Água, Drenagem de Águas Residuais e Recolha de Resíduos Sólidos Urbanos do Concelho de Vinhais".
 
-As sugestões podem ser apresentadas, durante o prazo de 30 dias, contados da publicação deste aviso / edital no Diário da República, presencialmente, ou por correio, na Divisão Administrativa e Financeira, Paços do Município, Rua das Freiras n.º 13, 5320 - 326 Vinhais, todos os dias úteis das 9 às 16 horas, através do número de fax 273 771 108 ou pelo endereço electrónico c.m.vinhais@mail.telepac.pt.
+As sugestões podem ser apresentadas, durante o prazo de 30 dias, contados da publicação deste aviso / edital no Diário da República, presencialmente, ou por correio, na Divisão Administrativa e Financeira, Paços do Município, Rua das Freiras n.º 13, 5320 - 326 Vinhais, todos os dias úteis das 9 às 16 horas, através do número de fax [número] ou pelo endereço electrónico [número].
 
 22 de Abril de 2008. - O Vice-Presidente da Câmara, Roberto Carlos de Morais Afonso.
 

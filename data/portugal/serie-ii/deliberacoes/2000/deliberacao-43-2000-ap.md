@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 43/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 23 de Novembro de 1999:
 
-Cílio Pereira Correia, assistente da área de saúde ocupacional, do quadro de pessoal deste Hospital - nomeado chefe de equipa de urgência. (Isento de visto do Tribunal de Contas.)
+[nome], assistente da área de saúde ocupacional, do quadro de pessoal deste Hospital - nomeado chefe de equipa de urgência. (Isento de visto do Tribunal de Contas.)
 
 29 de Novembro de 1999. - O Chefe de Repartição de Pessoal, António Martins da Silva.

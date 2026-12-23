@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2429749:por
 title: Deliberação n.º 2159/2009
 short_title: null
-summary: Delegação de competências atribuídas ao director dos Serviços Administrativos, mestre Francisco José Massa Flor Franco,
-  pelo conselho de gestão da Universidade dos Açores
+summary: Delegação de competências atribuídas ao director dos Serviços Administrativos, mestre [nome], pelo conselho de gestão
+  da Universidade dos Açores
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Delegação de competências no Director dos Serviços Administrativos
 
-De harmonia com o disposto no artigo 50.º, n.º 4, dos Estatutos da Universidade dos Açores, homologados pelo [Despacho Normativo n.º 65-A/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/65-a-2008-1196781) e publicados na 2.ª série do Diário da República de 22 de Dezembro, o Conselho de Gestão da Universidade dos Açores delibera que, na ausência ou impedimento do Administrador da Universidade dos Açores, o Director dos Serviços Administrativos, Mestre Francisco José Massa Flor Franco, é competente, para junto com qualquer dos outros membros deste órgão, obrigar financeiramente perante terceiros. Ao abrigo das disposições citadas, o Conselho de Gestão da Universidade dos Açores delibera ainda que o Director dos Serviços Administrativos, Mestre Francisco José Massa Flor Franco, é competente para, isoladamente, efectuar, junto da Direcção-Geral do Orçamento, pedidos de libertação de créditos e de alterações orçamentais que careçam de despacho de S. Ex.ª o Ministro de Estado e das Finanças, bem como para comunicar alterações orçamentais que não careçam da autorização referida.
+De harmonia com o disposto no artigo 50.º, n.º 4, dos Estatutos da Universidade dos Açores, homologados pelo [Despacho Normativo n.º 65-A/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/65-a-2008-1196781) e publicados na 2.ª série do Diário da República de 22 de Dezembro, o Conselho de Gestão da Universidade dos Açores delibera que, na ausência ou impedimento do Administrador da Universidade dos Açores, o Director dos Serviços Administrativos, Mestre [nome], é competente, para junto com qualquer dos outros membros deste órgão, obrigar financeiramente perante terceiros. Ao abrigo das disposições citadas, o Conselho de Gestão da Universidade dos Açores delibera ainda que o Director dos Serviços Administrativos, Mestre [nome], é competente para, isoladamente, efectuar, junto da Direcção-Geral do Orçamento, pedidos de libertação de créditos e de alterações orçamentais que careçam de despacho de S. Ex.ª o Ministro de Estado e das Finanças, bem como para comunicar alterações orçamentais que não careçam da autorização referida.
 
 A presente deliberação produz efeitos a partir da data da sua aprovação.
 

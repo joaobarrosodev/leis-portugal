@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:138762332:por
 title: Portaria n.º 496/2020
 short_title: null
-summary: Classifica como conjunto de bens de interesse público as 85 obras de arte da autoria de Joan Miró que integram a
-  Coleção Joan Miró, propriedade do Estado Português
+summary: Classifica como conjunto de bens de interesse público as 85 obras de arte da autoria de [nome] que integram a Coleção
+  [nome], propriedade do Estado Português
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,13 +97,13 @@ validation:
 
 # Portaria n.º 496/2020
 
-As 85 obras de Joan Miró ora classificadas constituem um conjunto heterogéneo de criações realizadas ao longo de seis décadas, com recurso a diversos materiais, técnicas e suportes, incluindo, entre outros, óleos, aquarelas, desenhos, colagens e peças escultóricas, representando uma extensa e variada amostragem da obra do artista catalão. Desta forma, este grupo de peças pode ser visto como uma autêntica coleção, com o elevado número de trabalhos a contribuir tanto para o seu impacto artístico como para a sua importância enquanto documento para a compreensão dos métodos e investigações plásticas de Miró.
+As 85 obras de [nome] ora classificadas constituem um conjunto heterogéneo de criações realizadas ao longo de seis décadas, com recurso a diversos materiais, técnicas e suportes, incluindo, entre outros, óleos, aquarelas, desenhos, colagens e peças escultóricas, representando uma extensa e variada amostragem da obra do artista catalão. Desta forma, este grupo de peças pode ser visto como uma autêntica coleção, com o elevado número de trabalhos a contribuir tanto para o seu impacto artístico como para a sua importância enquanto documento para a compreensão dos métodos e investigações plásticas de Miró.
 
-Assim se devem entender não apenas as peças mais notáveis, tais como A Bailarina (1924), La Fornarina (1929), Signos e Figurações (1935), Canto dos Pássaros de Outono (1937), Mulher e Pássaro (1959), Personagens e Pássaros na Noite (1963), ou, por exemplo, a série de tecelagens (Sobreteixins) de 1972-73, mas igualmente as restantes obras, incluindo aquelas de menor relevo, que contribuem para uma melhor compreensão das ligações entre períodos artísticos na obra de Joan Miró.
+Assim se devem entender não apenas as peças mais notáveis, tais como A Bailarina (1924), La Fornarina (1929), Signos e Figurações (1935), Canto dos Pássaros de Outono (1937), Mulher e Pássaro (1959), Personagens e Pássaros na Noite (1963), ou, por exemplo, a série de tecelagens (Sobreteixins) de 1972-73, mas igualmente as restantes obras, incluindo aquelas de menor relevo, que contribuem para uma melhor compreensão das ligações entre períodos artísticos na obra de [nome].
 
-Na sua totalidade, estas 85 obras possuem indubitavelmente grande qualidade e valor artístico, constituindo um testemunho inestimável da larga e multifacetada produção de Joan Miró.
+Na sua totalidade, estas 85 obras possuem indubitavelmente grande qualidade e valor artístico, constituindo um testemunho inestimável da larga e multifacetada produção de [nome].
 
-A classificação das 85 obras de arte da autoria de Joan Miró que integram a Coleção Joan Miró, propriedade do Estado português, reflete os critérios constantes do artigo 16.º do [Decreto-Lei n.º 148/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2015-69935161), de 4 de agosto, relativos ao carácter matricial dos bens, ao génio do respetivo criador, ao seu valor estético e técnico intrínseco, e à sua importância na perspetiva da sua investigação histórica, às circunstâncias suscetíveis de provocarem diminuição ou perda da sua integridade.
+A classificação das 85 obras de arte da autoria de [nome] que integram a Coleção [nome], propriedade do Estado português, reflete os critérios constantes do artigo 16.º do [Decreto-Lei n.º 148/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2015-69935161), de 4 de agosto, relativos ao carácter matricial dos bens, ao génio do respetivo criador, ao seu valor estético e técnico intrínseco, e à sua importância na perspetiva da sua investigação histórica, às circunstâncias suscetíveis de provocarem diminuição ou perda da sua integridade.
 
 Nos termos dos artigos 17.º e 20.º do [Decreto-Lei n.º 148/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2015-69935161), de 4 de agosto, foi obtido parecer favorável da Secção dos Museus, da Conservação e Restauro e do Património Imaterial do Conselho Nacional de Cultura, bem como foram cumpridos os procedimentos de audiência prévia previstos de acordo com o disposto no Código do Procedimento Administrativo.
 
@@ -111,7 +113,7 @@ Ao abrigo do disposto no n.º 2 do artigo 28.º da [Lei n.º 107/2001](https://d
 
 ###### Artigo único — Classificação
 
-São classificadas como conjunto de bens de interesse público as 85 obras de arte da autoria de Joan Miró que integram a Coleção Joan Miró, propriedade do Estado português, constantes do anexo à presente portaria, da qual faz parte integrante.
+São classificadas como conjunto de bens de interesse público as 85 obras de arte da autoria de [nome] que integram a Coleção [nome], propriedade do Estado português, constantes do anexo à presente portaria, da qual faz parte integrante.
 
 30 de junho de 2020. - A Secretária de Estado Adjunta e do Património Cultural, Ângela Carvalho Ferreira.
 
@@ -121,7 +123,7 @@ I.
 
 Denominação/título: A Bailarina
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1924
 
@@ -129,13 +131,13 @@ Matéria e técnica: Lápis, pastel e aguarela sobre papel
 
 Dimensões: 62 x 47,3 cm
 
-Proveniência/Historial: Coleção privada (Karoma Marketing LTA)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 II.
 
 Denominação/título: La Fornarina
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1929
 
@@ -143,13 +145,13 @@ Matéria e técnica: Óleo sobre tela
 
 Dimensões: 146,5 x 114 cm
 
-Proveniência/Historial: Coleção privada (Karoma Marketing LTA)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 III.
 
 Denominação/título: Sem título
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1933
 
@@ -157,13 +159,13 @@ Matéria e técnica: Lápis e colagens sobre papel
 
 Dimensões: 62,2 x 46,4 cm
 
-Proveniência/Historial: Coleção privada (Karoma Marketing LTA)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 IV.
 
 Denominação/título: Sem título (monumento a Colon)
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1934
 
@@ -171,13 +173,13 @@ Matéria e técnica: Lápis e colagens sobre papel
 
 Dimensões: 52,7 x 38,3 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/ Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/ Parvalorem, SA
 
 V.
 
 Denominação/título: Metamorfosis
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1936
 
@@ -185,13 +187,13 @@ Matéria e técnica: Lápis, caneta e colagens sobre papel
 
 Dimensões: 48 x 63,9 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 VI.
 
 Denominação/título: Sem título
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1934
 
@@ -199,13 +201,13 @@ Matéria e técnica: Pastel e tinta-da-china sobre papel
 
 Dimensões: 63 x 47 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/ Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/ Parvalorem, SA
 
 VII.
 
 Denominação/título: Sem título
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1934
 
@@ -213,13 +215,13 @@ Matéria e técnica: Pastel e tinta-da-china sobre cartão
 
 Dimensões: 32,4 x 25,9 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/ Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/ Parvalorem, SA
 
 VIII.
 
 Denominação/título: Os Acrobatas
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1937
 
@@ -227,13 +229,13 @@ Matéria e técnica: Aguarela e lápis de cera sobre papel
 
 Dimensões: 75 x 105 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 IX.
 
 Denominação/título: Aparições
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1935
 
@@ -241,13 +243,13 @@ Matéria e técnica: Guache, caneta e tinta-da-china sobre papel
 
 Dimensões: 30,5 x 36,8 cm
 
-Proveniência/Historial: Coleção privada (Karoma Marketing LTA)/ Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/ Parvalorem, SA
 
 X.
 
 Denominação/título: Mulher
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1935
 
@@ -255,13 +257,13 @@ Matéria e técnica: Guache, tinta-da-china e lápis sobre papel
 
 Dimensões: 37 x 30,5 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XI.
 
 Denominação/título: Natureza Morta com Borboleta
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1935
 
@@ -269,13 +271,13 @@ Matéria e técnica: Guache e tinta-da-china sobre papel
 
 Dimensões: 30,5 x 36,8 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XII.
 
 Denominação/título: Signos e Figurações
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1935
 
@@ -283,13 +285,13 @@ Matéria e técnica: Aguarela e tinta-da-china sobre papel
 
 Dimensões: 45 x 34 cm
 
-Proveniência/Historial: Coleção privada (Karoma Marketing LTA)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XIII.
 
 Denominação/título: Cabeça
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1935
 
@@ -297,13 +299,13 @@ Matéria e técnica: Óleo sobre madeira
 
 Dimensões: 106 x 75 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XIV.
 
 Denominação/título: Pintura
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1936
 
@@ -311,13 +313,13 @@ Matéria e técnica: Óleo, caseína sobre aglomerado
 
 Dimensões: 77,8 x 107,8 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XV.
 
 Denominação/título: Pintura
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1936
 
@@ -325,13 +327,13 @@ Matéria e técnica: Óleo, caseína e areia sobre platex
 
 Dimensões: 78 x 108 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XVI.
 
 Denominação/título: Pintura
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1936
 
@@ -339,13 +341,13 @@ Matéria e técnica: Óleo, caseína e areia sobre platex
 
 Dimensões: 78 x 107,7 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XVII.
 
 Denominação/título: Pintura
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1936
 
@@ -353,13 +355,13 @@ Matéria e técnica: Óleo, caseína e areia sobre platex
 
 Dimensões: 77,9 x 107,8 cm
 
-Proveniência/Historial: Coleção privada (Talcott Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XVIII.
 
 Denominação/título: Pintura
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1937
 
@@ -367,13 +369,13 @@ Matéria e técnica: Óleo, tinta-da-china e lápis sobre cartão
 
 Dimensões: 32 x 47.5 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XIX.
 
 Denominação/título: Sem título
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1937
 
@@ -381,13 +383,13 @@ Matéria e técnica: Guache, tinta-da-china e lápis sobre papel colado em cart�
 
 Dimensões: 47,5 x 56,2 cm
 
-Proveniência/Historial: Coleção privada (Karoma Marketing LTA)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XX.
 
 Denominação/título: Canto dos Pássaros de Outono
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1937
 
@@ -395,13 +397,13 @@ Matéria e técnica: Óleo sobre platex
 
 Dimensões: 122 x 91 cm
 
-Proveniência/Historial: Coleção privada (Talcott Holdings LLC)/ Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/ Parvalorem, SA
 
 XXI.
 
 Denominação/título: Desenho de La Grande Chaumière
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1937
 
@@ -409,13 +411,13 @@ Matéria e técnica: Lápis sobre papel
 
 Dimensões: 23 x 31 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/ Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/ Parvalorem, SA
 
 XXII.
 
 Denominação/título: Desenho de La Grande Chaumière
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1937
 
@@ -423,13 +425,13 @@ Matéria e técnica: Lápis sobre papel
 
 Dimensões: 31 x 23 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XXIII.
 
 Denominação/título: Desenho de La Grande Chaumière
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1937
 
@@ -437,13 +439,13 @@ Matéria e técnica: Lápis sobre papel
 
 Dimensões: 31 x 23 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/ Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/ Parvalorem, SA
 
 XXIV.
 
 Denominação/título: Desenho de La Grande Chaumière
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1937
 
@@ -451,13 +453,13 @@ Matéria e técnica: Lápis sobre papel
 
 Dimensões: 31 x 23cm
 
-Proveniência/Historial: Coleção privada (Karoma Marketing LTA)/ Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/ Parvalorem, SA
 
 XXV.
 
 Denominação/titulo: El Pueblecito
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1938
 
@@ -465,13 +467,13 @@ Matéria e técnica: Guache, lápis de cor e giz sobre papel preto
 
 Dimensões: 74 x 108 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XXVI.
 
 Denominação/título: Sem título
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1938
 
@@ -479,13 +481,13 @@ Matéria e técnica: Guache e tinta-da-china sobre cartão
 
 Dimensões: 27 x 19 cm
 
-Proveniência/Historial: Coleção privada (Karoma Marketing LTA)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XXVII.
 
 Denominação/título: Mulher Sentada II
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1939
 
@@ -493,13 +495,13 @@ Matéria e técnica: Lápis, tinta-da-china e aguada sobre papel de parede
 
 Dimensões: 30 x 22 cm
 
-Proveniência/Historial: Coleção privada (Karoma Marketing LTA)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XXVIII.
 
 Denominação/título: Mulher na Noite
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1944
 
@@ -513,7 +515,7 @@ XXIX.
 
 Denominação/título: Sem título
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1949
 
@@ -521,13 +523,13 @@ Matéria e técnica: Lápis de cera e tinta-da-china sobre papel
 
 Dimensões: 63,5 x 47 cm
 
-Proveniência/Historial: Coleção privada (Karoma Marketing LTA)/ Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/ Parvalorem, SA
 
 XXX.
 
 Denominação/título: Sem título
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1949
 
@@ -535,13 +537,13 @@ Matéria e técnica: Aguarela, tinta-da-china e pastel sobre papel
 
 Dimensões: 32 x 25,5 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/ Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/ Parvalorem, SA
 
 XXXI.
 
 Denominação/título: Sem título
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1949
 
@@ -549,13 +551,13 @@ Matéria e técnica: Tinta-da-china sobre papel
 
 Dimensões: 32 x 50,5 cm
 
-Proveniência/Historial: Coleção privada (Karoma Marketing LTA)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XXXII.
 
 Denominação/título: Grafismo Concreto
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1951
 
@@ -563,13 +565,13 @@ Matéria e técnica: Tinta-da-china sobre papel
 
 Dimensões: 49,5 x 66,5 cm
 
-Proveniência/Historial: Coleção privada (Karoma Marketing LTA)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XXXIII.
 
 Denominação/título: Sem título
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1950
 
@@ -577,13 +579,13 @@ Matéria e técnica: Tinta-da-china sobre papel
 
 Dimensões: 44,5 x 56 cm
 
-Proveniência/Historial: Coleção privada (Karoma Marketing LTA)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XXXIV.
 
 Denominação/título: Sem título
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1950
 
@@ -591,13 +593,13 @@ Matéria e técnica: Guache, aguada e tinta-da-china sobre papel
 
 Dimensões: 38 x 56,5 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/ Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/ Parvalorem, SA
 
 XXXV.
 
 Denominação/título: Pintura
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1953
 
@@ -605,13 +607,13 @@ Matéria e técnica: Óleo sobre tela
 
 Dimensões: 56,7 x 499 cm
 
-Proveniência/Historial: Coleção privada (Talcott Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XXXVI.
 
 Denominação/título: Mulher e Pássaro
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1959
 
@@ -619,13 +621,13 @@ Matéria e técnica: Óleo sobre tela
 
 Dimensões: 115,5 x 88,2 cm
 
-Proveniência/Historial: Coleção privada (Talcott Holdings LLC)/ Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/ Parvalorem, SA
 
 XXXVII.
 
 Denominação/título: Personagem
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1960
 
@@ -633,13 +635,13 @@ Matéria e técnica: Óleo, guache e lápis de cera sobre madeira
 
 Dimensões: 103,1 x 74,6 cm
 
-Proveniência/Historial: Coleção privada (Karoma Marketing LTA)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XXXVIII.
 
 Denominação/título: Escrita sobre Fundo Vermelho
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1960
 
@@ -647,13 +649,13 @@ Matéria e técnica: Óleo sobre tela
 
 Dimensões: 195 x 130 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XXXIX.
 
 Denominação/título: Sem título VII
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1963
 
@@ -661,13 +663,13 @@ Matéria e técnica: Lápis de cera, tinta-da-china e aguada sobre papel
 
 Dimensões: 27 x 21,5 cm
 
-Proveniência/Historial: Coleção privada (Karoma Marketing LTA)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XL.
 
 Denominação/título: Pintura V/V
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1960
 
@@ -675,13 +677,13 @@ Matéria e técnica: Óleo e pastel sobre tela
 
 Dimensões: 91,6 x 73 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/ Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/ Parvalorem, SA
 
 XLI.
 
 Denominação/título: Personagens e Pássaros na Noite
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1963
 
@@ -689,13 +691,13 @@ Matéria e técnica: Tinta-da-china e guache sobre papel
 
 Dimensões: 70 x 100 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/ Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/ Parvalorem, SA
 
 XLII.
 
 Denominação/título: Personagens e Estrelas na Noite
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1965
 
@@ -703,13 +705,13 @@ Matéria e técnica: Guache, aguarela, lápis de cor, pastel e colagens sobre pa
 
 Dimensões: 108,3 x 74 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/ Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/ Parvalorem, SA
 
 XLIII.
 
 Denominação/título: Personagens e Pássaros
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1965
 
@@ -717,13 +719,13 @@ Matéria e técnica: Aguarela e lápis de cor sobre papel
 
 Dimensões: 66 x 50,5 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/ Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/ Parvalorem, SA
 
 XLIV.
 
 Denominação/título: Mulher e Pássaro
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1965
 
@@ -731,13 +733,13 @@ Matéria e técnica: Guache, lápis de cera e pastel sobre papel
 
 Dimensões: 100 x 70 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/ Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/ Parvalorem, SA
 
 XLV.
 
 Denominação/título: Sem título 12
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1966
 
@@ -747,13 +749,13 @@ Matéria e técnica: Tinta-da-china sobre papel
 
 Dimensões: 46 x 62 cm
 
-Proveniência/Historial: Coleção privada (Karoma Marketing LTA)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XLVI.
 
 Denominação/título: Sem título 15
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1966
 
@@ -761,13 +763,13 @@ Matéria e técnica: Tinta-da-china sobre papel
 
 Dimensões: 46 x 62 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XLVII.
 
 Denominação/título: Sem título 18
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1966
 
@@ -775,13 +777,13 @@ Matéria e técnica: Tinta-da-china sobre papel
 
 Dimensões: 46 x 62 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XLVIII.
 
 Denominação/título: Sem título IV
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1968
 
@@ -789,13 +791,13 @@ Matéria e técnica: Tinta-da-china sobre papel
 
 Dimensões: 46 x 62 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 XLIX.
 
 Denominação/título: Personagens IV
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1968
 
@@ -803,13 +805,13 @@ Matéria e técnica: Tinta-da-china sobre papel
 
 Dimensões: 46 x 62 cm
 
-Proveniência/Historial: Coleção privada (Karoma Marketing LTA)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 L.
 
 Denominação/título: Mulheres e Pássaros
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1968
 
@@ -817,13 +819,13 @@ Matéria e técnica: Óleo sobre tela
 
 Dimensões: 245,2 x 124,6 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 LI.
 
 Denominação/título: Mulheres e Pássaros
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1968
 
@@ -837,7 +839,7 @@ LII.
 
 Denominação/título: Personagem Numa Paisagem
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1970
 
@@ -845,13 +847,13 @@ Matéria e técnica: Guache, pastel e tinta-da-china sobre papel
 
 Dimensões: 35,5 x 28 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 LIII.
 
 Denominação/título: Sem título
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1970
 
@@ -859,13 +861,13 @@ Matéria e técnica: Guache e tinta-da-china sobre papel
 
 Dimensões: 27,5 x 78,1 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 LIV.
 
 Denominação/título: O Pássaro Ferido
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1970
 
@@ -873,13 +875,13 @@ Matéria e técnica: Guache, tinta-da-china, colagens e lápis de cera sobre pap
 
 Dimensões: 50 x 68 cm
 
-Proveniência/Historial: Coleção privada (Karoma Marketing LTA)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 LV.
 
 Denominação/título: Personagem (2/6)
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1967
 
@@ -887,13 +889,13 @@ Matéria e técnica: Escultura em bronze e pedra
 
 Dimensões: 160 cm
 
-Proveniência/HistoriaI: Colegão privada (Karoma Marketing LTA)/Parvalorem, SA
+Proveniência/HistoriaI: Colegão privada ([nome])/Parvalorem, SA
 
 LVI.
 
 Denominação/título: Sobreteixim 4
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1974
 
@@ -905,9 +907,9 @@ Proveniência/Historial: Coleção privada (BPN IFI, SA)/Parvalorem, SA
 
 LVII.
 
-Denominação/título: Sobreteixim - Sack 5
+Denominação/título: Sobreteixim - [nome] 5
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1973
 
@@ -921,7 +923,7 @@ LVIII.
 
 Denominação/título: Tela Queimada 4
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1973
 
@@ -929,13 +931,13 @@ Matéria e técnica: Acrílico sobre tela queimada
 
 Dimensões: 194,8 x 130,1 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 LIX.
 
 Denominação/título: Cabeça III
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1974
 
@@ -943,13 +945,13 @@ Matéria e técnica: Tinta-da-china e lápis de cera sobre papel
 
 Dimensões: 41 x 55,5 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 LX.
 
 Denominação/título: Cão I
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1974
 
@@ -957,13 +959,13 @@ Matéria e técnica: Óleo e lápis de cera sobre papel
 
 Dimensões: 20,5 x 27,5 cm
 
-Proveniência/HistoriaI: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/HistoriaI: Coleção privada ([nome])/Parvalorem, SA
 
 LXI.
 
 Denominação/título: Mulher II
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1975
 
@@ -971,13 +973,13 @@ Matéria e técnica: Lápis de cera sobre papel
 
 Dimensões: 65,5 x 50 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 LXII.
 
 Denominação/título: Personagem ao Sol
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1975
 
@@ -985,13 +987,13 @@ Matéria e técnica: Lápis de cera, tinta-da-china e aguarela sobre papel
 
 Dimensões: 77 x 57 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 LXIII.
 
 Denominação/título: Constelações
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1976
 
@@ -999,13 +1001,13 @@ Matéria e técnica: Óleo sobre platex
 
 Dimensões: 14 x 78,9 cm
 
-Proveniência/Historial: Coleção privada (Karoma Marketing LTA)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 LXIV.
 
 Denominação/título: Constelações
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1976
 
@@ -1013,13 +1015,13 @@ Matéria e técnica: Óleo sobre platex
 
 Dimensões: 14 x 54 cm
 
-Proveniência/Historial: Coleção privada (Karoma Marketing LTA)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 LXV.
 
 Denominação/título: Mulher e Pássaro Numa Paisagem
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1976
 
@@ -1027,13 +1029,13 @@ Matéria e técnica: Guache e lápis sobre papel
 
 Dimensões: 28,4 x 38,2 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 LXVI.
 
 Denominação/título: Sem título
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1976
 
@@ -1041,13 +1043,13 @@ Matéria e técnica: Aguarela e lápis sobre papel
 
 Dimensões: 17 x 37 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 LXVII.
 
-Denominação/título: Personagem Estrela
+Denominação/título: [nome]
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1978
 
@@ -1055,13 +1057,13 @@ Matéria e técnica: Óleo e carvão sobre cartão
 
 Dimensões: 58,4 x 41,5 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 LXVIII.
 
 Denominação/título: Sem título
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1979
 
@@ -1069,13 +1071,13 @@ Matéria e técnica: Aguada de tinta-da-china, guache e lápis de cera sobre pap
 
 Dimensões: 55,5 x 40 cm
 
-Proveniência/HistoriaI: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/HistoriaI: Coleção privada ([nome])/Parvalorem, SA
 
 LXIX.
 
 Denominação/título: Sem título
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1981
 
@@ -1083,13 +1085,13 @@ Matéria e técnica: Guache e lápis de cera sobre papel
 
 Dimensões: 58 x 45 cm
 
-Proveniência/Historial: Coleção privada (Karoma Marketing LTA)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 LXX.
 
 Denominação/título: Sem título
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1979
 
@@ -1097,13 +1099,13 @@ Matéria e técnica: Óleo e guache sobre papel
 
 Dimensões: 60 x 41 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings L LC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome] L LC)/Parvalorem, SA
 
 LXXI.
 
 Denominação/título: Mulher
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1981
 
@@ -1111,13 +1113,13 @@ Matéria e técnica: Lápis sobre papel de carta
 
 Dimensões: 27,5 x 21,5 cm
 
-Proveniência/Historial: Coleção privada (Karoma Marketing LTA)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 LXXII.
 
 Denominação/título: Mulher
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1981
 
@@ -1125,13 +1127,13 @@ Matéria e técnica: Lápis sobre papel de carta
 
 Dimensões: 27,5 x 21,5 cm
 
-Proveniência/Historial: Coleção privada (Zevin Holdings LLC)/Parvalorem, SA
+Proveniência/Historial: Coleção privada ([nome])/Parvalorem, SA
 
 LXXIII.
 
 Denominação/título: Pintura
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1935
 
@@ -1145,7 +1147,7 @@ LXXIV.
 
 Denominação/título: Signos e Figurações
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1936
 
@@ -1159,7 +1161,7 @@ LXXV.
 
 Denominação/título: Pintura
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1936
 
@@ -1173,7 +1175,7 @@ LXXVI.
 
 Denominação/título: Pintura
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1936
 
@@ -1187,7 +1189,7 @@ LXXVII.
 
 Denominação/título: Sem título
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1960
 
@@ -1201,7 +1203,7 @@ LXXVIII.
 
 Denominação/título: Sobreteixim 10
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1973
 
@@ -1215,7 +1217,7 @@ LXXIX.
 
 Denominação/título: Sobreteixim 12
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1973
 
@@ -1227,9 +1229,9 @@ Proveniência/Historial: Coleção privada/Parups, SA
 
 LXXX.
 
-Denominação/título: Sobreteixim Sack 4
+Denominação/título: [nome] 4
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1973
 
@@ -1241,9 +1243,9 @@ Proveniência/Historial: Coleção privada/Parups, SA
 
 LXXXI.
 
-Denominação/título: Sobreteixim Sack 14
+Denominação/título: [nome] 14
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1973
 
@@ -1257,7 +1259,7 @@ LXXXII.
 
 Denominação/título: Cabeça
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1973
 
@@ -1269,9 +1271,9 @@ Proveniência/Historial: Coleção privada/Parups, SA
 
 LXXXIII.
 
-Denominação/título: A Festa dos Pássaros e das Constelações
+Denominação/título: A Festa dos [nome]
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1974
 
@@ -1285,7 +1287,7 @@ LXXXIV.
 
 Denominação/título: Sem título
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1938
 
@@ -1299,7 +1301,7 @@ LXXXV.
 
 Denominação/título: Sem título
 
-Autoria/produção: Joan Miró
+Autoria/produção: [nome]
 
 Datação: 1934
 

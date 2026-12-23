@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,17 +158,17 @@ Presidente - Vice-Presidente do Instituto Politécnico da Guarda.
 
 Vogais:
 
-Prof. Doutor João Albino Matos da Silva, professor catedrático da Universidade do Algarve.
+Prof. [nome], professor catedrático da Universidade do Algarve.
 
-Prof. Doutor Carlos Manuel Martins da Costa, professor auxiliar da Universidade de Aveiro.
+Prof. [nome], professor auxiliar da Universidade de Aveiro.
 
-Prof. Doutor Rui Armando Santiago, professor auxiliar da Universidade de Aveiro.
+Prof. [nome], professor auxiliar da Universidade de Aveiro.
 
-Prof. Doutor João Félix Martins, professor auxiliar da Universidade do Algarve.
+Prof. [nome], professor auxiliar da Universidade do Algarve.
 
-Mestre Eunice Rute Santos Gonçalves, professora-adjunta da Escola Superior de Hotelaria e Turismo do Estoril.
+Mestre [nome], professora-adjunta da Escola Superior de Hotelaria e Turismo do Estoril.
 
-Mestre José Alexandre dos Santos Vaz Martins, professor-adjunto do Instituto Politécnico da Guarda.
+Mestre [nome], professor-adjunto do Instituto Politécnico da Guarda.
 
 10 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

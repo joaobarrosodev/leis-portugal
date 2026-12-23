@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2125535:por
 title: Despacho Normativo (extracto) n.º 15/2007
 short_title: null
-summary: Programa Sectorial Agrícola para o Perímetro de Rega do Mira
+summary: Programa Sectorial Agrícola para o Perímetro de Rega [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-normativo-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,9 +131,9 @@ A comissão directiva do PNSACV emitiu parecer favorável à aprovação do prog
 
 Assim, nos termos e para os efeitos do disposto na alínea b) do n.º 1 do artigo 26.º e no n.º 1 do artigo 28.º do Regulamento do POPNSACV, determina-se o seguinte:
 
-1 - É aprovado o Programa Sectorial Agrícola do Perímetro de Rega do Mira, que se publica em anexo ao presente despacho normativo e dele faz parte integrante.
+1 - É aprovado o Programa Sectorial Agrícola do Perímetro de Rega [nome], que se publica em anexo ao presente despacho normativo e dele faz parte integrante.
 
-2 - O Programa Sectorial Agrícola do Perímetro de Rega do Mira, ora aprovado, deve ser integrado no Plano de Ordenamento do Parque Natural do Sudoeste Alentejano e Costa Vicentina (POPNSACV), no âmbito do respectivo procedimento de revisão que se encontra presentemente em curso.
+2 - O Programa Sectorial Agrícola do Perímetro de Rega [nome], ora aprovado, deve ser integrado no Plano de Ordenamento do Parque Natural do Sudoeste Alentejano e Costa Vicentina (POPNSACV), no âmbito do respectivo procedimento de revisão que se encontra presentemente em curso.
 
 3 - No âmbito da revisão referida no número anterior, devem ser corrigidas as discrepâncias existentes entre a representação das áreas de intervenção específica de carácter agrícola do perímetro de rega do Mira na carta de zonamento do POPNSACV, que constitui o anexo I do [Decreto Regulamentar n.º 33/95](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/33-1995-632207), e a cartografia do perímetro de rega do Mira produzida pelo Ministério da Agricultura.
 
@@ -139,7 +141,7 @@ Assim, nos termos e para os efeitos do disposto na alínea b) do n.º 1 do artig
 
 24 de Janeiro de 2007. - O Ministro do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional, Francisco Carlos da Graça Nunes Correia. - O Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Jaime de Jesus Lopes Silva.
 
-Programa Sectorial Agrícola do Perímetro de Rega do Mira
+Programa Sectorial Agrícola do Perímetro de Rega [nome]
 
 (Regulamento e carta de zonamento)
 
@@ -147,13 +149,13 @@ Preâmbulo
 
 O presente Programa decorre da execução do despacho conjunto n.º 165/2004, de 10 de Março, dos Secretários de Estado do Desenvolvimento Rural e do Ordenamento do Território, para o cumprimento do estabelecido no Plano de Ordenamento do Parque Natural do Sudoeste Alentejano e Costa Vicentina (POPNSACV), relativamente à área de intervenção específica de carácter agrícola do perímetro de rega do Mira (PRM), nos termos da alínea b) do n.º 1 do artigo 26.º, conjugado com o n.º 1 do artigo 28.º, do Regulamento do POPNSACV, aprovado pelo [Decreto Regulamentar n.º 33/95](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/33-1995-632207), de 11 de Dezembro, revisto pelo [Decreto Regulamentar n.º 9/99](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/9-1999-308993), de 15 de Junho.
 
-O Programa Sectorial Agrícola do Perímetro de Rega do Mira (PSAM) será integrado na revisão do POPNSACV.
+O Programa Sectorial Agrícola do Perímetro de Rega [nome] (PSAM) será integrado na revisão do POPNSACV.
 
 Regulamento
 
 ### CAPÍTULO I — Disposições gerais
 
-1 - O Programa Sectorial Agrícola do Mira (PSAM) é composto pelos seguintes elementos fundamentais, escritos e desenhados:
+1 - O Programa Sectorial Agrícola [nome] (PSAM) é composto pelos seguintes elementos fundamentais, escritos e desenhados:
 
 a) Regulamento;
 

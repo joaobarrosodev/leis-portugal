@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1497/2001 - AP. - Por deliberação de 4 de Junho de 2001 do conselho de administração:
 
-Paula Alexandra Ferreira Pacheco - celebrado contrato a termo certo, ao abrigo da alínea a) do artigo 18.º do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Junho, por três meses, enventualmente renovável, com início em 4 de Junho de 2001, para o exercício de funções correspondentes à categoria de auxiliar de acção médica. (Isenta de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
+[nome] - celebrado contrato a termo certo, ao abrigo da alínea a) do artigo 18.º do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Junho, por três meses, enventualmente renovável, com início em 4 de Junho de 2001, para o exercício de funções correspondentes à categoria de auxiliar de acção médica. (Isenta de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
 
 5 de Julho de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

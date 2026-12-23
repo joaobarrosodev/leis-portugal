@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Unidades Curriculares Opcionais - Opções - Percurso Livre
 |  | Ciência de Redes Complexas | MTP | 3.º | 1.º semestre | 168.0 | 28 |  | 21 |  |  |  |  |  | 6.0 |
 |  | Computação em Nuvem e Edge | ASO | 3.º | 1.º semestre | 168.0 | 28 |  | 21 |  |  |  |  |  | 6.0 |
 |  | Desenho e Modelação Geometrica | PMME | 3.º | 1.º semestre | 84.0 |  |  | 28 |  |  |  |  |  | 3.0 |
-|  | Dosimetria e Blindagem das Radiações | TNPR | 3.º | 1.º semestre | 168.0 | 28 | 21 |  |  |  |  |  |  | 6.0 |
+|  | [nome] | TNPR | 3.º | 1.º semestre | 168.0 | 28 | 21 |  |  |  |  |  |  | 6.0 |
 |  | Empreendedorismo de Base Tecnológica | EGO | 3.º | 1.º semestre | 168.0 | 14 | 35 |  |  |  |  |  |  | 6.0 |
 |  | Engenharia Económica | EGO | 3.º | 1.º semestre | 168.0 |  | 42 |  |  |  |  |  |  | 6.0 |
 |  | Fundamentos de Sistemas de Informação | SI | 3.º | 1.º semestre | 168.0 |  |  |  |  | 42 |  |  |  | 6.0 |
@@ -174,7 +176,7 @@ Unidades Curriculares Opcionais - Opções - Percurso Livre
 |  | Ciência de Redes Complexas | MTP | 3.º | 1.º semestre | 168.0 | 28 |  | 21 |  |  |  |  |  | 6.0 |
 |  | Computação em Nuvem e Edge | ASO | 3.º | 1.º semestre | 168.0 | 28 |  | 21 |  |  |  |  |  | 6.0 |
 |  | Desenho e Modelação Geometrica | PMME | 3.º | 1.º semestre | 84.0 |  |  | 28 |  |  |  |  |  | 3.0 |
-|  | Dosimetria e Blindagem das Radiações | TNPR | 3.º | 1.º semestre | 168.0 | 28 | 21 |  |  |  |  |  |  | 6.0 |
+|  | [nome] | TNPR | 3.º | 1.º semestre | 168.0 | 28 | 21 |  |  |  |  |  |  | 6.0 |
 |  | Empreendedorismo de Base Tecnológica | EGO | 3.º | 1.º semestre | 168.0 | 14 | 35 |  |  |  |  |  |  | 6.0 |
 |  | Engenharia Económica | EGO | 3.º | 1.º semestre | 168.0 |  | 42 |  |  |  |  |  |  | 6.0 |
 |  | Fundamentos de Sistemas de Informação | SI | 3.º | 1.º semestre | 168.0 |  |  |  |  | 42 |  |  |  | 6.0 |

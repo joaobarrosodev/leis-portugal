@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,35 +88,35 @@ Considerando que o Edital n.º 368/2026, publicado no Diário da República, 2.�
 
 Assim, onde se lê, em «VII - Composição do Júri»:
 
-«Presidente: Doutor Tiago André Gonçalves Félix de Oliveira, Professor Catedrático da NOVA Information Management School, da Universidade Nova de Lisboa.
+«Presidente: Doutor [nome], Professor Catedrático da NOVA Information Management School, da Universidade Nova de Lisboa.
 
 Vogais:
 
-Doutor Gurpreet Singh Dhillon, Professor Catedrático da University of Nebraska Omaha;
+Doutor [nome], Professor Catedrático da University of [nome];
 
-Doutor António Maria Palma dos Reis, Professor Catedrático do Instituto Superior de Economia e Gestão, da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático do Instituto Superior de Economia e Gestão, da Universidade de Lisboa;
 
-Doutor Ramiro Manuel Ramos Moreira Gonçalves, Professor Catedrático da Universidade de Trás-os-Montes e Alto Douro;
+Doutor [nome], Professor Catedrático da Universidade de Trás-os-Montes e Alto Douro;
 
-Doutor Marco Octávio Trindade Painho, Professor Catedrático da NOVA Information Management School, da Universidade Nova de Lisboa;
+Doutor [nome], Professor Catedrático da NOVA Information Management School, da Universidade Nova de Lisboa;
 
-Doutor Pedro Miguel Pereira Simões Coelho, Professor Catedrático da NOVA Information Management School, da Universidade Nova de Lisboa.»
+Doutor [nome], Professor Catedrático da NOVA Information Management School, da Universidade Nova de Lisboa.»
 
 deve ler-se:
 
-«Presidente: Doutor Pedro Miguel Pereira Simões Coelho, Professor Catedrático da NOVA Information Management School, da Universidade Nova de Lisboa.
+«Presidente: Doutor [nome], Professor Catedrático da NOVA Information Management School, da Universidade Nova de Lisboa.
 
 Vogais:
 
-Doutor Gurpreet Singh Dhillon, Professor Catedrático da University of Nebraska Omaha;
+Doutor [nome], Professor Catedrático da University of [nome];
 
-Doutor António Maria Palma dos Reis, Professor Catedrático do Instituto Superior de Economia e Gestão, da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático do Instituto Superior de Economia e Gestão, da Universidade de Lisboa;
 
-Doutor Ramiro Manuel Ramos Moreira Gonçalves, Professor Catedrático da Universidade de Trás-os-Montes e Alto Douro;
+Doutor [nome], Professor Catedrático da Universidade de Trás-os-Montes e Alto Douro;
 
-Doutor Marco Octávio Trindade Painho, Professor Catedrático da NOVA Information Management School, da Universidade Nova de Lisboa;
+Doutor [nome], Professor Catedrático da NOVA Information Management School, da Universidade Nova de Lisboa;
 
-Doutor Frederico Miguel Campos Cruz Ribeiro de Jesus, Professor Associado da NOVA Information Management School, da Universidade Nova de Lisboa.»
+Doutor [nome], Professor Associado da NOVA Information Management School, da Universidade Nova de Lisboa.»
 
 1 de abril de 2026. - O Diretor, Miguel de Castro Neto.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Para constar e para devida eficácia, publica-se o presente aviso nos termos da 
 
 Deliberação
 
-A Câmara deliberou, por unanimidade, aprovar a Proposta do Sr. Vereador Fernando Horta, com fundamento no teor da informação da Subdivisão de Planeamento e Ordenamento do Território, no sentido de ser:
+A Câmara deliberou, por unanimidade, aprovar a Proposta do Sr. [nome], com fundamento no teor da informação da Subdivisão de Planeamento e Ordenamento do Território, no sentido de ser:
 
 1 - Aprovar o Conteúdo Material e Documental do Relatório de Fundamentação da Correção Material em anexo (anexo 2), o qual consiste, exclusivamente, na:
 

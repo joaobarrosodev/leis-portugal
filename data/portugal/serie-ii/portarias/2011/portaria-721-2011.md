@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1317569:por
 title: Portaria n.º 721/2011
 short_title: null
-summary: Concede a medalha de prata de Filantropia e Dedicação ao 11511085, motorista principal Joaquim José da Encarnação
+summary: Concede a medalha de prata de Filantropia e Dedicação ao [número], motorista principal [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 721/2011
 
-Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, conceder a medalha de prata de filantropia e dedicação ao 11511085 motorista principal Joaquim José da Encarnação pelas suas qualidades profissionais e virtudes pessoais e humanas, pelo constante empenho em bem servir e pela afirmação de dotes de carácter, dedicação, camaradagem e disponibilidade para o serviço, qualidades estas que se reflectiram num desempenho de excelência que considero ter contribuído muito significativamente para a melhoria do nível de execução e eficácia na manutenção e reposição da operacionalidade das embarcações salva-vidas, assim prestando um muito importante serviço ao Instituto de Socorros a Náufragos.
+Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, conceder a medalha de prata de filantropia e dedicação ao [número] motorista principal [nome] pelas suas qualidades profissionais e virtudes pessoais e humanas, pelo constante empenho em bem servir e pela afirmação de dotes de carácter, dedicação, camaradagem e disponibilidade para o serviço, qualidades estas que se reflectiram num desempenho de excelência que considero ter contribuído muito significativamente para a melhoria do nível de execução e eficácia na manutenção e reposição da operacionalidade das embarcações salva-vidas, assim prestando um muito importante serviço ao Instituto de Socorros a Náufragos.
 
 5-09-2011. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1681/2003 - AP. - Por deliberação do conselho de administração deste Hospital de 26 de Maio de 2003 e precedendo concurso externo de ingresso:
 
-Maria de Fátima de Oliveira Moleiro Faim - nomeada provisoriamente, com efeitos a partir de 24 de Junho de 2003, para lugar do quadro de pessoal na categoria de fisioterapeuta de 2.ª classe da carreira técnica de diagnóstico e terapêutica, em regime de tempo completo. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada provisoriamente, com efeitos a partir de 24 de Junho de 2003, para lugar do quadro de pessoal na categoria de fisioterapeuta de 2.ª classe da carreira técnica de diagnóstico e terapêutica, em regime de tempo completo. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 11 de Novembro de 2003. - O Administrador-Delegado, Jorge Nobre Mourão.

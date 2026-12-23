@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 443/2024/2
 
-Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 12696/2023](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/12696-2023-229911868) no Diário da República, 2.ª série, n.º 238, de 12 de dezembro de 2023, retifica-se que onde se lê "Escola Superior de Educação" deve ler-se "Escola Superior de Tecnologia de Setúbal", relativamente ao docente Mário Luís Rodrigues Fernandes.
+Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 12696/2023](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/12696-2023-229911868) no Diário da República, 2.ª série, n.º 238, de 12 de dezembro de 2023, retifica-se que onde se lê "Escola Superior de Educação" deve ler-se "Escola Superior de Tecnologia de Setúbal", relativamente ao docente [nome].
 
 11 de junho de 2024. - A Administradora, Doutora Lurdes Pedro.
 

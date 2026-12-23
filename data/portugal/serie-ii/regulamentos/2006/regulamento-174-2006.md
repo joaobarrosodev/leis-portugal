@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -274,40 +276,40 @@ Reclamação dos resultados - de 24 a 28 de Julho de 2006.
 
 Prova de cultura geral
 
-Presidente - Celeste Aurora Henriques Fraga.
+Presidente - [nome].
 
 Vogais:
 
-Isabel Luísa Ferreira Pinto.
+[nome].
 
-Fernando Francisco Casal Moreira Gomes.
+[nome].
 
 Júri de Engenharia Química Industrial
 
-Presidente - Diamantino Fernando Azevedo Lopes.
+Presidente - [nome].
 
 Vogais:
 
-José Manuel Martins Nobre Chorão.
+[nome].
 
-Cândida Maria Duarte Manuel.
+[nome].
 
 Júri de Gestão e Contabilidade
 
-Presidente - António dos Santos Pereira.
+Presidente - [nome].
 
 Vogais:
 
-Helena Luísa de Lima Oliveira.
+[nome].
 
-Fernando António de Oliveira Tavares.
+[nome].
 
 Júri de Relações Públicas e Publicidade
 
-Presidente - José Joaquim Pinto Coelho Elvas Lopo.
+Presidente - [nome].
 
 Vogais:
 
-Alina Cândida Eusébio da Silva Veloso Veloso.
+[nome].
 
-Sílvia Mónica Costa Alves.
+[nome].

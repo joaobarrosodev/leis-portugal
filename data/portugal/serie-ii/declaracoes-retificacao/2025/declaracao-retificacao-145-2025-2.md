@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Considerando que o Despacho n.º 936/2025, publicado no Diário da República, 2
 
 Assim, na composição do júri, onde se lê:
 
-«Doutor Joaquim Filipe Ferra Esteves Araújo, Professor Catedrático da Escola de Economia e Gestão da Universidade da Beira Interior;»
+«Doutor [nome], Professor Catedrático da Escola de Economia e Gestão da Universidade da Beira Interior;»
 
 deve ler-se:
 
-«Doutor Joaquim Filipe Ferraz Esteves Araújo, Professor Catedrático da Escola de Economia, Gestão e Ciência Política da Universidade do Minho;»
+«Doutor [nome], Professor Catedrático da Escola de Economia, Gestão e Ciência Política da Universidade do Minho;»
 
 3 de fevereiro de 2025. - O Diretor, Prof. Doutor Luís Baptista.
 

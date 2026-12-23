@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 35, de 17 de fevereiro de 2023, o [Aviso (extrato) n.º 3595/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/3595-2023-207600240), procede-se à seguinte retificação:
 
-Onde se lê «Rubina Luís Teixeira Moniz» deve ler-se «Rubina Luísa Teixeira Moniz».
+Onde se lê «[nome]» deve ler-se «[nome]».
 
 6 de março de 2023. - O Vogal do Conselho Diretivo, Nuno Ribeiro de Matos Venade.
 

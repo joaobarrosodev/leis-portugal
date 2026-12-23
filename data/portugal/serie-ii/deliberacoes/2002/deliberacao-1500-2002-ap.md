@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1500/2002 - AP. - Por deliberação do conselho de administração do Hospital Distrital de Lagos de 3 de Junho de 2002:
 
-Maria Manuela Marreiros de Oliveira Tomás, assistente administrativa especialista - designada para exercer as funções de secretariado do conselho de administração, com efeitos à data da deliberação, sendo-lhe atribuída a gratificação mensal prevista no n.º 4 do artigo 11.º do [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, com a redacção dada pelo artigo 6.º do [Decreto-Lei n.º 393/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-1990-565270), de 11 de Dezembro. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa especialista - designada para exercer as funções de secretariado do conselho de administração, com efeitos à data da deliberação, sendo-lhe atribuída a gratificação mensal prevista no n.º 4 do artigo 11.º do [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, com a redacção dada pelo artigo 6.º do [Decreto-Lei n.º 393/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-1990-565270), de 11 de Dezembro. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 19 de Junho de 2002. - A Administradora-Delegada, Anabela Chau.

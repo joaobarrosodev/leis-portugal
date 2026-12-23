@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Por ter saído com inexactidão o despacho n.º 22 553/2009, publicado no Diário da República, 2.ª série, n.º 198, de 13 de Outubro de 2009, a pp. 41 344, rectifica-se que onde se lê:
 
-«Na chefe da divisão sub-regional de Leiria, na área geográfica correspondente a este distrito, da Comissão de Coordenação e Desenvolvimento Regional do Centro, Eng.ª Rufina Lucília Marques Vilão, a minha competência para praticar os seguintes actos:
+«Na chefe da divisão sub-regional de Leiria, na área geográfica correspondente a este distrito, da Comissão de Coordenação e Desenvolvimento Regional do Centro, Eng.ª [nome], a minha competência para praticar os seguintes actos:
 
 1 - No âmbito de acções relativas ao ordenamento e gestão do território, emitir nos termos da lei, pareceres, autorizações e aprovações ou certidões em matérias de uso, ocupação e transformação do território de processos relativos a:
 
@@ -116,7 +118,7 @@ VI - Equipamentos, recreio e lazer, à excepção das alíneas b), c) e d);»
 
 deve ler-se:
 
-«No chefe da Divisão Sub-Regional de Leiria, na área geográfica correspondente a este distrito, da Comissão de Coordenação e Desenvolvimento Regional do Centro, Eng.ª Rufina Lucília Marques Vilão, a minha competência para praticar os seguintes actos:
+«No chefe da Divisão Sub-Regional de Leiria, na área geográfica correspondente a este distrito, da Comissão de Coordenação e Desenvolvimento Regional do Centro, Eng.ª [nome], a minha competência para praticar os seguintes actos:
 
 1 - No âmbito de acções relativas ao ordenamento e gestão do território, emitir, nos termos da lei, pareceres, autorizações e aprovações ou certidões em matérias de uso, ocupação e transformação do território de processos relativos a:
 

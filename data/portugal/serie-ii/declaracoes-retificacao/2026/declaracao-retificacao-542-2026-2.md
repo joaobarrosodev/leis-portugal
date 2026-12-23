@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 Por se terem verificado lapsos no [Aviso n.º 14935/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/14935-2026-1132818478), publicado em 17 de junho de 2026, referente à abertura do procedimento concursal para quatro postos de trabalho na carreira/categoria de técnico superior - na área funcional de psicólogo - CNAEF 311, procede-se à seguinte retificação:
 
-Onde se lê «a afetar no Agrupamento de Escolas de Pombal» deve ler-se «a afetar no Agrupamento de Escolas de Moimenta da Beira» e onde se lê «na presente ata» deve ler-se «na ata n.º 1».
+Onde se lê «a afetar no Agrupamento de Escolas [nome]» deve ler-se «a afetar no Agrupamento de Escolas de Moimenta da Beira» e onde se lê «na presente ata» deve ler-se «na ata n.º 1».
 
 A presente retificação produz efeitos a partir da data da sua publicação.
 

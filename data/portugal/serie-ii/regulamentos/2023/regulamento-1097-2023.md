@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:222832518:por
 title: Regulamento n.º 1097/2023
 short_title: null
-summary: Aprova o Regulamento do Prémio Jorge Estrela
+summary: Aprova o Regulamento do Prémio [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,27 +102,27 @@ validation:
 
 # Regulamento n.º 1097/2023
 
-Anabela Fernandes da Graça, Vereadora com funções atribuídas no domínio da cultura, pelo Despacho n.º 24/2022, de 4 de março, publicitado pelo [Edital n.º 34/2022](https://diariodarepublica.pt/dr/detalhe/edital/34-2022-177451151), de 7 de março, torna público, no uso da competência prevista na alínea t) do n.º 1 do artigo 35.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, alterada, delegada pelo referido despacho, torna público que a Assembleia Municipal de Leiria em sua sessão ordinária de 22 de setembro de 2023, no uso da competência prevista no disposto na alínea g) do n.º 1 do artigo 25.º do Anexo I da citada Lei, aprovou, sob proposta da Câmara Municipal de Leiria aprovada em sua reunião ordinária de 27 de junho de 2023, o Regulamento do Prémio Jorge Estrela, com o teor que se segue.
+Anabela Fernandes da Graça, Vereadora com funções atribuídas no domínio da cultura, pelo Despacho n.º 24/2022, de 4 de março, publicitado pelo [Edital n.º 34/2022](https://diariodarepublica.pt/dr/detalhe/edital/34-2022-177451151), de 7 de março, torna público, no uso da competência prevista na alínea t) do n.º 1 do artigo 35.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, alterada, delegada pelo referido despacho, torna público que a Assembleia Municipal de Leiria em sua sessão ordinária de 22 de setembro de 2023, no uso da competência prevista no disposto na alínea g) do n.º 1 do artigo 25.º do Anexo I da citada Lei, aprovou, sob proposta da Câmara Municipal de Leiria aprovada em sua reunião ordinária de 27 de junho de 2023, o Regulamento do Prémio [nome], com o teor que se segue.
 
 Mais torna público que este regulamento municipal entra em vigor no dia seguinte ao da sua publicação no Diário da República, podendo também ser consultado na Internet, no sítio institucional do Município de Leiria, em www.cm-leiria.pt, ou no Balcão Único de Atendimento da Câmara Municipal de Leiria.
 
-Regulamento do Prémio Jorge Estrela
+Regulamento do Prémio [nome]
 
 Preâmbulo
 
-O prémio de investigação em História da Arte Jorge Estrela, criado pelo Município de Leiria, tem o propósito de homenagear e divulgar a vida e obra do homem das letras e da cultura, Jorge Estrela, historiador, pintor, especialista em arte, e mestre em pintura holandesa do século XVII pela Sorbonne, que desenvolveu uma relação intrínseca e relevante com a cidade de Leiria, onde tinha as suas raízes familiares;
+O prémio de investigação em História da Arte [nome], criado pelo Município de Leiria, tem o propósito de homenagear e divulgar a vida e obra do homem das letras e da cultura, [nome], historiador, pintor, especialista em arte, e mestre em pintura holandesa do século XVII pela Sorbonne, que desenvolveu uma relação intrínseca e relevante com a cidade de Leiria, onde tinha as suas raízes familiares;
 
 Neste contexto, dedicou grande parte da sua vida não só ao estudo de assuntos relacionados com a História da Arte e Património Cultural, mas, também, ao estudo, acompanhamento das intervenções de conservação e restauro e inventariação da coleção de pintura que atualmente integra o acervo do Museu de Leiria;
 
-O seu entusiasmo, tenacidade e competência em muito contribuíram para a concretização de um avultado investimento por parte do Município de Leiria no restauro de peças de grande relevo artístico, desde telas de pintura flamenga do século XVI até à pintura de Baltazar Gomes Figueira;
+O seu entusiasmo, tenacidade e competência em muito contribuíram para a concretização de um avultado investimento por parte do Município de Leiria no restauro de peças de grande relevo artístico, desde telas de pintura flamenga do século XVI até à pintura de [nome];
 
 A este vulto da cultura leiriense deve-se igualmente o empenho em preservar o antigo Mercado de Santana, como âncora sociocultural, sem esquecer a proteção do espólio do monumento que o antecedeu, o Convento de Sant'Ana;
 
 A ele também se deve a exposição de 1977, dedicada ao tema "O saque da cidade de Leiria", onde se equacionou, porque merecedor de reflexão, o percurso a trilhar ao nível do urbanismo da cidade;
 
-Nota dessa elevada atividade cívica e cultural, são as publicações, crónicas, ensaios, conferências e exposições realizados sobre temas como "A pintura em Leiria no século XVI", "Leiria no tempo das invasões francesas", "Korrodi e o restauro do Castelo de Leiria", "Os Grafitos medievais do Mosteiro da Batalha" e "A Viagem de Cosme III de Medicis em Portugal, no ano de 1669", entre outros;
+Nota dessa elevada atividade cívica e cultural, são as publicações, crónicas, ensaios, conferências e exposições realizados sobre temas como "A pintura em Leiria no século XVI", "Leiria no tempo das invasões francesas", "Korrodi e o restauro do Castelo de Leiria", "Os Grafitos medievais do Mosteiro da Batalha" e "A Viagem de [nome] em Portugal, no ano de 1669", entre outros;
 
-Jorge Estrela foi ainda diretor da Casa-Museu João Soares;
+[nome] foi ainda diretor da Casa-Museu [nome];
 
 O prémio agora instituído deve pautar-se pela prossecução do interesse público, traduzido no respeito pelos princípios da legalidade, da igualdade, da imparcialidade e da transparência, o que implica garantir iguais condições de admissibilidade e clareza dos requisitos respeitantes às obras apresentadas, sem esquecer a composição e competências do júri do concurso;
 
@@ -130,21 +132,21 @@ Assim, em cumprimento da deliberação tomada pela Câmara Municipal, em sua reu
 
 Decorrido o referido período, não se constituíram interessados, mas foram oferecidos contributos, objeto de ponderação e análise na elaboração do regulamento.
 
-Assim, considerando que aos municípios incumbe o desenvolvimento de projetos e atividades dinamizadores na área da cultura, conforme disposto na alínea e) do n.º 2 do artigo 23.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na redação atual, e às câmaras municipais compete elaborar e submeter à aprovação da Assembleia Municipal os regulamentos com eficácia externa, conforme decorre das disposições conjugadas da alínea g) do n.º 1 do artigo 25.º e da alínea k) do n.º 1 do artigo 33.º do referido Anexo I, foi elaborado o presente Regulamento do Prémio Jorge Estrela, por que se rege o respetivo concurso.
+Assim, considerando que aos municípios incumbe o desenvolvimento de projetos e atividades dinamizadores na área da cultura, conforme disposto na alínea e) do n.º 2 do artigo 23.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na redação atual, e às câmaras municipais compete elaborar e submeter à aprovação da Assembleia Municipal os regulamentos com eficácia externa, conforme decorre das disposições conjugadas da alínea g) do n.º 1 do artigo 25.º e da alínea k) do n.º 1 do artigo 33.º do referido Anexo I, foi elaborado o presente Regulamento do Prémio [nome], por que se rege o respetivo concurso.
 
 ### Capítulo I — Disposições gerais
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento estabelece as regras do concurso para atribuição do Prémio Jorge Estrela, instituído pelo Município de Leiria, destinado a divulgar a vida e obra do homem das letras e da cultura, Jorge Estrela, historiador, pintor, especialista em arte e mestre em pintura holandesa do século XVII, e a incentivar o desenvolvimento do estudo da História da Arte, abrangendo a apresentação de obras de investigação relacionadas com a História da Arte e Património Cultural, preferencialmente sobre a Região de Leiria.
+O presente regulamento estabelece as regras do concurso para atribuição do Prémio [nome], instituído pelo Município de Leiria, destinado a divulgar a vida e obra do homem das letras e da cultura, [nome], historiador, pintor, especialista em arte e mestre em pintura holandesa do século XVII, e a incentivar o desenvolvimento do estudo da História da Arte, abrangendo a apresentação de obras de investigação relacionadas com a História da Arte e Património Cultural, preferencialmente sobre a Região de Leiria.
 
 ###### Artigo 2.º — Periodicidade
 
-O Prémio Jorge Estrela tem uma periodicidade bienal.
+O Prémio [nome] tem uma periodicidade bienal.
 
 ###### Artigo 3.º — Prémio
 
-1 - O Prémio Jorge Estrela tem o valor de 5.000,00 euros, distinguindo apenas uma obra.
+1 - O Prémio [nome] tem o valor de 5.000,00 euros, distinguindo apenas uma obra.
 
 2 - Podem ser atribuídas menções honrosas, no máximo de duas.
 
@@ -188,9 +190,9 @@ c) Entrega do prémio.
 
 ###### Artigo 9.º — Apresentação das candidaturas
 
-1 - As candidaturas devem ser apresentadas durante o período de abertura do concurso "Prémio Jorge Estrela".
+1 - As candidaturas devem ser apresentadas durante o período de abertura do concurso "Prémio [nome]".
 
-2 - A abertura do concurso "Prémio Jorge Estrela" é decidida pelo Presidente da Câmara Municipal e publicitada por aviso, através de edital, na Internet, no sítio institucional do Município, bem como noutros meios de comunicação entendidos por relevantes.
+2 - A abertura do concurso "Prémio [nome]" é decidida pelo Presidente da Câmara Municipal e publicitada por aviso, através de edital, na Internet, no sítio institucional do Município, bem como noutros meios de comunicação entendidos por relevantes.
 
 3 - Quando o termo do prazo para apresentação das candidaturas coincida com dia em que o serviço perante o qual deva ser praticado o ato não funcione durante o período normal, transfere-se para o primeiro dia útil seguinte, sendo considerada a data aposta no carimbo do correio, quando seja esse o modo de envio.
 
@@ -200,9 +202,9 @@ c) Entrega do prémio.
 
 1 - As candidaturas são apresentadas através de formulário devidamente preenchido, disponível na Internet, no sítio institucional do Município, acompanhado do curriculum vitae do candidato e da obra a concurso.
 
-2 - O formulário e o curriculum vitae são apresentados em invólucro opaco e fechado, em cujo rosto deve ser escrito o pseudónimo do candidato e a menção "Concurso Prémio Jorge Estrela".
+2 - O formulário e o curriculum vitae são apresentados em invólucro opaco e fechado, em cujo rosto deve ser escrito o pseudónimo do candidato e a menção "Concurso Prémio [nome]".
 
-3 - A obra a concurso é apresentada de acordo com o disposto no artigo 7.º, noutro invólucro, também opaco e fechado, em cujo rosto deve ser escrito o pseudónimo do candidato, o título da obra e a menção "Concurso Prémio Jorge Estrela".
+3 - A obra a concurso é apresentada de acordo com o disposto no artigo 7.º, noutro invólucro, também opaco e fechado, em cujo rosto deve ser escrito o pseudónimo do candidato, o título da obra e a menção "Concurso Prémio [nome]".
 
 4 - Os invólucros a que se referem os números anteriores são colocados em sobrescrito único, em cujo rosto deve ser identificado o concurso e o remetente pelo pseudónimo do candidato.
 
@@ -224,9 +226,9 @@ Na reunião da Câmara Municipal em que sejam apresentadas as deliberações do 
 
 A divulgação da obra premiada e do seu autor é efetuada através dos meios de comunicação social e na Internet, no sítio institucional do Município de Leiria.
 
-###### Artigo 15.º — Entrega do Prémio Jorge Estrela
+###### Artigo 15.º — Entrega do Prémio [nome]
 
-A entrega do Prémio Jorge Estrela e das menções honrosas realiza-se em cerimónia pública organizada pelo Município de Leiria.
+A entrega do Prémio [nome] e das menções honrosas realiza-se em cerimónia pública organizada pelo Município de Leiria.
 
 ### Capítulo III — Júri do concurso
 
@@ -268,7 +270,7 @@ f) Deliberar, fundamentadamente, sobre dúvidas ou omissões que eventualmente s
 
 ###### Artigo 19.º — Garantias de imparcialidade
 
-Estão impedidos de concorrer ao concurso do Prémio Jorge Estrela os membros do júri, os membros da Câmara Municipal e os trabalhadores do Município de Leiria que estejam em estreita ligação com o processo inerente à atribuição dos prémios, seus cônjuges ou pessoas com quem vivam em condições análogas às dos cônjuges, algum parente ou afim em linha reta ou até ao segundo grau da linha colateral, bem como qualquer pessoa com quem vivam em economia comum.
+Estão impedidos de concorrer ao concurso do Prémio [nome] os membros do júri, os membros da Câmara Municipal e os trabalhadores do Município de Leiria que estejam em estreita ligação com o processo inerente à atribuição dos prémios, seus cônjuges ou pessoas com quem vivam em condições análogas às dos cônjuges, algum parente ou afim em linha reta ou até ao segundo grau da linha colateral, bem como qualquer pessoa com quem vivam em economia comum.
 
 ### Capítulo IV — Disposições finais
 

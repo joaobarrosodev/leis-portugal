@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,119 +94,119 @@ Por ter saído com inexactidão a listagem n.º 182/2010, publicada no Diário d
 
 Lista de candidatos admitidos:
 
-Ana Alexandra Fernandes Patrício Diogo.
+[nome].
 
-Ana Carina de Lima Alberto.
+[nome].
 
-Ana Catarina Silva Mourão Teixeira.
+[nome].
 
-Ana Maria Teixeira Andrade.
+[nome].
 
-Andreia Filipa Rafael Afonso.
+[nome].
 
-Ângela Márcia Cardoso Leitão.
+[nome].
 
-Ângelo Marques Braz.
+[nome].
 
-Cármen Filipa Inácio dos Santos Serol.
+[nome].
 
-Catarina da Silva Ferreira.
+[nome].
 
-Cátia Andreia Resende Gonçalves.
+[nome].
 
-Cátia Sofia Ferreira Costa.
+[nome].
 
-Cláudia Isabel Chaves Lopes Castilho.
+[nome].
 
-Cristina Maria Brito Quintas.
+[nome].
 
-Francelina da Conceição Cruz.
+[nome].
 
-Inês Maria Vieira Monteiro Ferreira Baptista.
+[nome].
 
-Karina de Freitas Brás Calisto.
+[nome].
 
-Lúcia Maria Farinha Nogueira.
+[nome].
 
-Manuel Joaquim Soeiro Rebelo.
+[nome].
 
-Margarete Jordão Baptista de Sousa.
+[nome].
 
-Maria João dos Reis da Silva.
+[nome].
 
-Maria Lúcia dos Santos Sousa.
+[nome].
 
-Maria Rosa Barbosa Rodrigues.
+[nome].
 
-Marlene da Conceição Martins Cunha.
+[nome].
 
-Milene Carina de Melo Rosa.
+[nome].
 
-Patrícia Carla Lobo de Aguiar.
+[nome].
 
-Pedro Ricardo Sequeira Daniel.
+[nome].
 
-Raquel Mendes Cerdeira.
+[nome].
 
-Rui Manuel Pereira Alves Coelho.
+[nome].
 
-Rui Miguel Amador Monginho.
+[nome].
 
-Rute Maria dos Santos Rodrigues Graça.
+[nome].
 
-Sara Cristina Alvito Rodrigues Carapeto.
+[nome].
 
-Sónia Marisa dos Santos Martins.
+[nome].
 
-Sophie de Abreu Gonçalves.
+[nome].
 
-Susana Patrícia Alberto Ramos dos Santos.
+[nome].
 
-Tânia Sofia Fernandes Fonseca.
+[nome].
 
-Vânia Isabel Soares Nery da Silva.
+[nome].
 
-Vânia Isabel Sobral de Jesus Rosa dos Santos Pereira.
+[nome].
 
 Lista de candidatos excluídos:
 
-Alexandra Maria Fernandes de Jesus (a).
+[nome] (a).
 
-Ana Lúcia Gonçalves Peixoto (a).
+[nome] (a).
 
-Ana Margarida Brazão Pratas Mirante (a).
+[nome] (a).
 
-Ana Rita Conde Ribeiro (a).
+[nome] (a).
 
-Cláudia Alexandra Bacalhau Ramalho (a).
+[nome] (a).
 
-Cândida Auxiliadora Ribeiro da Silva (a).
+[nome] (a).
 
-Constância d'Alva Teixeira Afonso Moreno Soares (a).
+[nome] (a).
 
-Helena Moreira Lima Semedo (a).
+[nome] (a).
 
-Maria João das Neves do Nascimento (a).
+[nome] (a).
 
-Maria Margarida Casaca Rodrigues (a).
+[nome] (a).
 
-Mariline Sofia Coelho de Almeida (a).
+[nome] (a).
 
-Marta Filipa Santos de Abreu (a).
+[nome] (a).
 
-Natália Maria Leonardes dos Santos (a).
+[nome] (a).
 
-Paula Verónica Faria Salgado (a).
+[nome] (a).
 
-Raquel Sofia Sacramento Rosado (a) (b).
+[nome] (a) (b).
 
-Sandra Silva Cunha (a).
+[nome] (a).
 
-Sandra Tomé Bandeira Fonseca (a).
+[nome] (a).
 
-Vera de Almeida e Cruz Costa (a).
+[nome] (a).
 
-Vera Lúcia Antunes Canas (a).
+[nome] (a).
 
 (a) Sem detenção de relação jurídica de emprego público.
 

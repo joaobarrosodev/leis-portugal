@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 13/2004 - AP
 
-Declaração n.º 13/2004 - AP. - Por meu despacho de 3 de Maio de 2004 e no uso da competência atribuida através do artigo n.º 41 do [Decreto-Lei n.º 515/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/515-1999-643091), de 24 de Novembro, nomeio por urgente conveniência de serviço Maria da Conceição Valente Urbano Primo, assistente administrativa especialista, do quadro de vinculação do distrito de Castelo Branco, chefe de serviços de administração escolar, em regime de substituição, do Agrupamento de Escolas "A Lã e a Neve". Obteve cabimento de verba através do ofício n.º 2427, de 18 de Maio de 2004, do Gabinete de Gestão Financeira.
+Declaração n.º 13/2004 - AP. - Por meu despacho de 3 de Maio de 2004 e no uso da competência atribuida através do artigo n.º 41 do [Decreto-Lei n.º 515/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/515-1999-643091), de 24 de Novembro, nomeio por urgente conveniência de serviço [nome], assistente administrativa especialista, do quadro de vinculação do distrito de Castelo Branco, chefe de serviços de administração escolar, em regime de substituição, do Agrupamento de Escolas "A Lã e a Neve". Obteve cabimento de verba através do ofício n.º 2427, de 18 de Maio de 2004, do Gabinete de Gestão Financeira.
 
 21 de Março de 2004. - A Presidente da Comissão Executiva Instaladora, Carina Duarte Fernandes Franco.

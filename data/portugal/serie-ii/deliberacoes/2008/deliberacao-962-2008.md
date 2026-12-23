@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1154846:por
 title: Deliberação n.º 962/2008
 short_title: null
-summary: Nomeação de Sandra Maria Rodrigues Correia como assistente administrativa principal
+summary: Nomeação de [nome] como assistente administrativa principal
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Nomeada definitivamente, precedendo concurso, na categoria de Assistente Adminis
 
 Pessoal pertencente ao quadro de pessoal do Hospital:
 
-Sandra Maria Rodrigues Correia, escalão 1, índice 222.
+[nome], escalão 1, índice 222.
 
 A mesma considerar-se-á exonerada da anterior categoria à data da aceitação do novo lugar.
 

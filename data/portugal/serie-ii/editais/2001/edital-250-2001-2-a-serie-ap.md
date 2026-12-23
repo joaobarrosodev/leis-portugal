@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -194,7 +196,7 @@ f) Um representante do Agrupamento Horizontal de Escolas de Ílhavo/Cidade;
 
 g) Um representante do Agrupamento Horizontal de Escolas da Gafanha da Encarnação/Carmo;
 
-h) Um representante do Agrupamento Horizontal de Escolas da Gafanha Nazaré;
+h) Um representante do Agrupamento Horizontal de Escolas da [nome];
 
 i) Um representante da Escola Básica do 2.º e 3.º Ciclos da Gafanha da Nazaré;
 

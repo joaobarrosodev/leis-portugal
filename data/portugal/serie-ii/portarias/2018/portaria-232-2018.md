@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,7 +127,7 @@ validation:
 
 Os Municípios constituem parceiros privilegiados do Governo na manutenção de um Estado seguro, pelo que a Área Governativa Administração Interna, através da Secretaria-Geral da Administração Interna e da Guarda Nacional Republicana celebrou, em outubro de 2016, um contrato interadministrativo de cooperação com o Município de Loulé, visando a construção do Posto Territorial da GNR de Almancil, concelho de Loulé, para instalar os efetivos necessários ao seu normal funcionamento, dotado de condições de utilização adequadas.
 
-Pela [Portaria n.º 311-A/2016](https://diariodarepublica.pt/dr/detalhe/portaria/311-a-2016-75492717), de 7 de outubro, foi autorizada a Guarda Nacional Republicana (GNR) a assumir os encargos relativos à construção do Posto Territorial da GNR de Almancil, no prédio rústico, sito em Barros de Almancil, descrito na Conservatória do Registo Predial de Loulé sob o n.º 1119, na Freguesia de Almancil, concelho de Loulé, até ao montante máximo de (euro) 1.150.000, ao qual acresce IVA à taxa legal em vigor.
+Pela [Portaria n.º 311-A/2016](https://diariodarepublica.pt/dr/detalhe/portaria/311-a-2016-75492717), de 7 de outubro, foi autorizada a Guarda Nacional Republicana (GNR) a assumir os encargos relativos à construção do Posto Territorial da GNR de Almancil, no prédio rústico, sito em [nome], descrito na Conservatória do Registo Predial [nome] sob o n.º [número], na Freguesia de Almancil, concelho de Loulé, até ao montante máximo de (euro) 1.150.000, ao qual acresce IVA à taxa legal em vigor.
 
 O procedimento com vista à execução da empreitada encontra-se atualmente em fase de adjudicação, após o que será submetido a visto do Tribunal de Contas, não sendo possível a conclusão do objeto do contrato, no prazo contratualmente fixado, pelo que importa proceder ao reescalonamento plurianual da respetiva despesa para os anos de 2018 a 2020, sem que tal origine um aumento do encargo, previsto na portaria suprarreferida, para a execução da empreitada.
 
@@ -137,7 +139,7 @@ Considerando que as despesas que deem lugar a encargos orçamentais em mais do q
 
 ###### Artigo 1.º
 
-É autorizada a Secretaria-Geral da Administração Interna a assumir os encargos relativos à construção do Posto Territorial da GNR de Almancil, no prédio rústico, sito em Barros de Almancil, descrito na Conservatória do Registo Predial de Loulé sob o n.º 1119, na Freguesia de Almancil, Concelho de Loulé, até ao montante máximo de (euro) 1.149.999,62, ao qual acresce IVA à taxa legal em vigor.
+É autorizada a Secretaria-Geral da Administração Interna a assumir os encargos relativos à construção do Posto Territorial da GNR de Almancil, no prédio rústico, sito em [nome], descrito na Conservatória do Registo Predial [nome] sob o n.º [número], na Freguesia de Almancil, Concelho de Loulé, até ao montante máximo de (euro) 1.149.999,62, ao qual acresce IVA à taxa legal em vigor.
 
 ###### Artigo 2.º
 

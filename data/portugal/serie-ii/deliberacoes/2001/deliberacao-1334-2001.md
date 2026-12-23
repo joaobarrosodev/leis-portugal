@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,6 +95,6 @@ validation:
 
 Deliberação n.º 1334/2001. - Por deliberação de 24 de Abril de 2001 do presidente do conselho directivo do Instituto de Solidariedade e Segurança Social:
 
-Maria Susana Berenguer Gonçalves Soares, em regime de contrato administrativo de provimento, como estagiária da carreira técnica superior da área de serviço social - nomeada, a título definitivo, técnica superior de 2.ª classe de serviço social do quadro de pessoal do ex-Centro Regional de Segurança Social do Algarve, aprovado pela [Portaria n.º 1058/93](https://diariodarepublica.pt/dr/detalhe/portaria/1058-1993-668951), de 21 de Outubro, nos termos do artigo 17.º do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, sendo remunerada pelo escalão 1, índice 400, com efeitos a 24 de Abril de 2001.
+[nome], em regime de contrato administrativo de provimento, como estagiária da carreira técnica superior da área de serviço social - nomeada, a título definitivo, técnica superior de 2.ª classe de serviço social do quadro de pessoal do ex-Centro Regional de Segurança Social do Algarve, aprovado pela [Portaria n.º 1058/93](https://diariodarepublica.pt/dr/detalhe/portaria/1058-1993-668951), de 21 de Outubro, nos termos do artigo 17.º do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, sendo remunerada pelo escalão 1, índice 400, com efeitos a 24 de Abril de 2001.
 
 25 de Julho de 2001. - O Administrador-Delegado Regional, (Assinatura ilegível.)

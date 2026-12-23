@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1232222:por
 title: Declaração de Rectificação n.º 1011/2009
 short_title: null
-summary: Nomeação para os cargos de comandantes de divisão policial do comissário Luís António Cardoso Ribeiro e outros, publicada
-  no Diário da República, 2.ª série, n.º 228, de 24 de Novembro
+summary: Nomeação para os cargos de comandantes de divisão policial do comissário [nome] e outros, publicada no Diário da
+  República, 2.ª série, n.º 228, de 24 de Novembro
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ Por ter saído com inexactidão o despacho (extracto) n.º 30233/2008, publicado
 
 Onde se lê:
 
-M/127283 - Carlos Manuel Arruda Raposo, 2.ª Divisão Policial, ... com efeitos desde 3 de Julho de 2008
+M/[número] - [nome], 2.ª Divisão Policial, ... com efeitos desde 3 de Julho de 2008
 
 Deve ler-se:
 
-M/127283 - Carlos Manuel Arruda Raposo 2.ª Divisão Policial, ... com efeitos desde 21de Julho de 2008
+M/[número] - [nome] 2.ª Divisão Policial, ... com efeitos desde 21de Julho de 2008
 
 1 de Abril de 2009. - O Director, Miguel Mendes.
 

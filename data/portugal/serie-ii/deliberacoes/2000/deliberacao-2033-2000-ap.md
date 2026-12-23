@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 2033/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 26 de Outubro de 2000:
 
-Fernando José Ramos Ferreira Franco, técnico principal de cardiopneumologia, da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeado precedendo concurso público técnico especialista de cardiopneumologia do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções a partir da data de aceitação do novo lugar.
+[nome], técnico principal de cardiopneumologia, da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeado precedendo concurso público técnico especialista de cardiopneumologia do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções a partir da data de aceitação do novo lugar.
 
-Anabela Oliveira de Andrade e Rui Daniel Ribeiro da Cruz Páscoa, técnicos de 2.ª classe, área de farmácia, da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeados precedendo concurso público técnicos de 1.ª classe, área de farmácia do quadro de pessoal deste Hospital, com exoneração das actuais funções a partir da data de aceitação do novo lugar.
+[nome], técnicos de 2.ª classe, área de farmácia, da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeados precedendo concurso público técnicos de 1.ª classe, área de farmácia do quadro de pessoal deste Hospital, com exoneração das actuais funções a partir da data de aceitação do novo lugar.
 
-Lídia da Conceição Costa Martins Teixeira, Ana Maria de Abreu Oliveira e Luís Miguel de Jesus da Silva, técnicos de 2.ª classe de análises clínicas e de saúde pública, da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeados precedendo concurso público técnicos de 1.ª classe de análises clínicas e de saúde pública do quadro de pessoal deste Hospital, com exoneração das actuais funções a partir da data de aceitação do novo lugar.
+[nome], [nome], técnicos de 2.ª classe de análises clínicas e de saúde pública, da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeados precedendo concurso público técnicos de 1.ª classe de análises clínicas e de saúde pública do quadro de pessoal deste Hospital, com exoneração das actuais funções a partir da data de aceitação do novo lugar.
 
 (Isenta de visto do Tribunal de Contas.)
 

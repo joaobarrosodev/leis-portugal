@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Regulamento de Venda de Lotes de Terreno da Zona Industrial da Louriceira
 
 Nota Justificativa
 
-Considerando o papel de importância inigualável dos Municípios na valorização dos seus territórios, pois sendo conhecedores das suas potencialidades e fragilidades, bem como das estratégias/políticas a adotar podem estender as forças e oportunidades do seu concelho. Neste pressuposto, o Município de Penela caracterizado como concelho de baixa densidade pretende fazer uma diferenciação positiva no apoio a prestar ao investimento empresarial. Consciente de todas as variáveis para promoção da valorização do território - o Município de Penela, nos documentos de planeamento existentes designadamente PD-ICE, Plano Estratégico Penela 2020, Diagnóstico Social, Carta Social, Plano de Desenvolvimento Social, etc., realça como motor de desenvolvimento sustentável a inovação e empreendedorismo no Concelho.
+Considerando o papel de importância inigualável dos Municípios na valorização dos seus territórios, pois sendo conhecedores das suas potencialidades e fragilidades, bem como das estratégias/políticas a adotar podem estender as forças e oportunidades do seu concelho. Neste pressuposto, o Município de Penela caracterizado como concelho de baixa densidade pretende fazer uma diferenciação positiva no apoio a prestar ao investimento empresarial. Consciente de todas as variáveis para promoção da valorização do território - o Município de Penela, nos documentos de planeamento existentes designadamente PD-ICE, Plano [nome] 2020, Diagnóstico Social, Carta Social, Plano de Desenvolvimento Social, etc., realça como motor de desenvolvimento sustentável a inovação e empreendedorismo no Concelho.
 
 A elaboração do presente projeto de regulamento tem como objetivo criar um conjunto de princípios e normas gerais e abstratas que permita dotar o Município de Penela de um instrumento de apoio ao desenvolvimento económico.
 
@@ -327,7 +329,7 @@ g) Reparar os danos provocados nos passeios e outras infraestruturas pelos traba
 
 1 - No prazo máximo de seis meses, contados da data de celebração do contrato-promessa de compra e venda do lote, o adquirente deve apresentar à Câmara Municipal comunicação prévia das obras de construção.
 
-2 - O prazo para conclusão da obra é estabelecido em conformidade com a programação proposta pelo requerente, o qual não poderá exceder os dois anos, nos termos previstos no artigo 54.º do Regulamento Municipal da Urbanização e da Edificação de Penela, nunca podendo decorrer, entre a data da celebração do contrato-promessa de compra e venda do lote e a conclusão da obra, um prazo superior a três anos.
+2 - O prazo para conclusão da obra é estabelecido em conformidade com a programação proposta pelo requerente, o qual não poderá exceder os dois anos, nos termos previstos no artigo 54.º do Regulamento Municipal da Urbanização e da Edificação [nome], nunca podendo decorrer, entre a data da celebração do contrato-promessa de compra e venda do lote e a conclusão da obra, um prazo superior a três anos.
 
 3 - O prazo proposto pelo adquirente pode ser alterado pela Câmara Municipal por motivo de interesse público, devidamente fundamentado.
 

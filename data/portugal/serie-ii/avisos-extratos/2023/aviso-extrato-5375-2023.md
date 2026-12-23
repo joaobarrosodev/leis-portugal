@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:208584359:por
 title: Aviso (extrato) n.º 5375/2023
 short_title: null
-summary: Consolidação da mobilidade da técnica superior Maria Isabel Esteves Aires Rosa, na mesma categoria e posição remuneratória,
-  no mapa de pessoal do Instituto da Segurança Social, I. P.
+summary: Consolidação da mobilidade da técnica superior [nome], na mesma categoria e posição remuneratória, no mapa de pessoal
+  do Instituto da Segurança Social, I. P.
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Aviso (extrato) n.º 5375/2023
 
-Por meu despacho de 30 de janeiro de 2023 e nos termos do disposto do n.º 1 e da alínea b) do n.º 3 do artigo 99.º, ambos da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, foi autorizada a consolidação da mobilidade, na mesma categoria e posição remuneratória, no mapa de pessoal do Instituto da Segurança Social, I. P., com efeitos a 01 de janeiro de 2023, da técnica superior Maria Isabel Esteves Aires Rosa, tendo sido celebrado contrato de trabalho em funções públicas por tempo indeterminado.
+Por meu despacho de 30 de janeiro de 2023 e nos termos do disposto do n.º 1 e da alínea b) do n.º 3 do artigo 99.º, ambos da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, foi autorizada a consolidação da mobilidade, na mesma categoria e posição remuneratória, no mapa de pessoal do Instituto da Segurança Social, I. P., com efeitos a 01 de janeiro de 2023, da técnica superior [nome], tendo sido celebrado contrato de trabalho em funções públicas por tempo indeterminado.
 
 16-02-2023. - A Vice-Presidente do Conselho Diretivo, Catarina Marcelino.
 

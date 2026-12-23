@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1220/2006
 
-Por deliberação do conselho de administração do Hospital Amato Lusitano - Castelo Branco de 3 de Agosto de 2006, foram Olinda Maria Cebola Monsanto, Leonel Martins Grencho, David José Almeida Gamanho, Rui Filipe Peres Alves, Nuno António Caldeira da Fonseca, João Pedro Oliveira Valente, Paulo Miguel da Fonseca Santos, Sílvia Manuela Cardoso dos Santos, Sílvia Cristina Gil Mendes Lucas, Queila Santos Peres Guedes, Sandra Isabel Ramos Dé, Luísa Isabel Andrade Vicente, Gina Maria Gouveia Páscoa, Cármen Martins Maria, Liliana Fazenda dos Reis, Filipa Alexandra Lopes Amaro, Marta Cristina Gonçalves Ventura, Luís Carlos Henriques Fernandes e Sofia Maria Barros da Cruz nomeados provisoriamente, precedendo concurso, enfermeiros do nível 1. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Hospital Amato Lusitano - Castelo Branco de 3 de Agosto de 2006, foram [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] nomeados provisoriamente, precedendo concurso, enfermeiros do nível 1. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 1 de Setembro de 2006. - O Presidente do Conselho de Administração, José Manuel Sanches Pires.

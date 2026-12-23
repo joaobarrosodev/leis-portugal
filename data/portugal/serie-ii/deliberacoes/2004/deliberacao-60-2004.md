@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 60/2004. - Por deliberação do conselho de administração do Hospital de São Gonçalo, S. A., de 29 de Dezembro de 2003:
 
-Natália da Silva Freitas - nomeada, precedendo concurso interno limitado de acesso, dietista de 1.ª classe do quadro de pessoal do Hospital de São Gonçalo, S. A. (Não carece de visto nem anotação do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso interno limitado de acesso, dietista de 1.ª classe do quadro de pessoal do Hospital de São Gonçalo, S. A. (Não carece de visto nem anotação do Tribunal de Contas.)
 
 29 de Dezembro de 2003. - O Presidente do Conselho de Administração, Carlos Alberto Vaz.

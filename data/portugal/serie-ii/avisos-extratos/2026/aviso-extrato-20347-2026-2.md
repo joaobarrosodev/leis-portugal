@@ -4,7 +4,7 @@ id: pt:dre:1159035094:por
 title: Aviso (extrato) n.º 20347/2026/2
 short_title: null
 summary: Abertura de concurso limitado para seleção do projeto curatorial e expositivo para a representação oficial portuguesa
-  na 20.ª Exposição Internacional de Arquitetura ― La Biennale di Venezia 2027.
+  na 20.ª Exposição Internacional de Arquitetura ― [nome] 2027.
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Aviso (extrato) n.º 20347/2026/2
 
-A Direção-Geral das Artes (DGARTES) torna público, através do presente aviso, a abertura de concurso limitado para seleção do projeto curatorial e expositivo para a representação oficial portuguesa na 20.ª Exposição Internacional de Arquitetura - La Biennale di Venezia 2027, no âmbito do Programa de Apoio a Projetos, com o montante financeiro global disponível de 500.000,00€ (quinhentos mil euros), com a seguinte distribuição anual: 2025 - 300.000,00€ (trezentos mil euros); 2026 - até 200.000,00€ (duzentos mil euros).
+A Direção-Geral das Artes (DGARTES) torna público, através do presente aviso, a abertura de concurso limitado para seleção do projeto curatorial e expositivo para a representação oficial portuguesa na 20.ª Exposição Internacional de Arquitetura - [nome] 2027, no âmbito do Programa de Apoio a Projetos, com o montante financeiro global disponível de 500.000,00€ (quinhentos mil euros), com a seguinte distribuição anual: 2025 - 300.000,00€ (trezentos mil euros); 2026 - até 200.000,00€ (duzentos mil euros).
 
 O procedimento decorre nos termos do [Decreto-Lei n.º 103/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2017-108051992), de 24 de agosto (Regime de Atribuição de Apoios Financeiros do Estado às Artes), na sua redação atual, e do Regulamento aprovado e em anexo à Portaria n.º 146/2021, de 13 de julho e do respetivo Aviso de Abertura, com todas as condições aplicáveis, encontra-se disponível para consulta no “Balcão Artes”, em https://www.dgartes.gov.pt.
 

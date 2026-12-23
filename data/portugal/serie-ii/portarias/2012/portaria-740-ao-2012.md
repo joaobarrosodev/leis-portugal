@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +106,9 @@ validation:
 
 # Portaria n.º 740-AO/2012
 
-A Casa Lino Gaspar foi delineada em 1953 pelo arquiteto João Andresen, uma das personalidades mais marcantes da arquitetura portuguesa do século XX. O projeto testemunha a grande abertura do encomendante aos princípios do movimento moderno, de resto característicos das obras de Andresen, bem como a permanente atualização técnica e teórica deste arquiteto.
+A Casa Lino Gaspar foi delineada em 1953 pelo arquiteto [nome], uma das personalidades mais marcantes da arquitetura portuguesa do século XX. O projeto testemunha a grande abertura do encomendante aos princípios do movimento moderno, de resto característicos das obras de Andresen, bem como a permanente atualização técnica e teórica deste arquiteto.
 
-A Casa Lino Gaspar é uma obra de charneira no percurso de João Andresen, autor de algumas das mais celebradas casas da época. A sua adequação ao terreno e à envolvente denuncia um sentido agudo de valor do sítio, e o traçado da planta está ao nível do melhor que então se projetava dentro do Movimento Moderno Internacional, fazendo da moradia um perfeito exemplo da dimensão que a arquitetura de expressão moderna do concelho de Oeiras assume no quadro do país.
+A Casa Lino Gaspar é uma obra de charneira no percurso de [nome], autor de algumas das mais celebradas casas da época. A sua adequação ao terreno e à envolvente denuncia um sentido agudo de valor do sítio, e o traçado da planta está ao nível do melhor que então se projetava dentro do Movimento Moderno Internacional, fazendo da moradia um perfeito exemplo da dimensão que a arquitetura de expressão moderna do concelho de Oeiras assume no quadro do país.
 
 A classificação da Casa Lino Gaspar reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o caráter matricial do bem, o valor estético, técnico e material intrínseco do bem, o génio do respetivo criador e a sua conceção arquitetónica, urbanística e paisagística.
 

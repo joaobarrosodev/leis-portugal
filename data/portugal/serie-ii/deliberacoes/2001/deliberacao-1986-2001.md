@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1986/2001
 
-Deliberação n.º 1986/2001. - O conselho de administração do INFARMED, Instituto Nacional da Farmácia e do Medicamento, deliberou, ao abrigo do disposto no artigo 110.º, n.º 1, do Código do Procedimento Administrativo, conjugado com o artigo 13.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual, deferir o pedido formulado pela OCTAPHARMA - Produtos Farmacêuticos Lda., de harmonização de datas de autorização de introdução no mercado do medicamento Albumina Humana 20% Octapharmad, solução para perfusão, de 200 mg/ml, AIM de 7 de Outubro de 1997, que consiste na renúncia a parte do prazo de validade daquela autorização. Em conformidade, a autorização de introdução no mercado do indicado medicamento será válida apenas até 1 de Janeiro de 2002, devendo a OCTAPHARMA - Produtos Farmacêuticos Lda., requerer a sua renovação, nos termos do artigo 13.º citado, até 1 de Outubro de 2001, sob pena de caducidade.
+Deliberação n.º 1986/2001. - O conselho de administração do INFARMED, Instituto Nacional da Farmácia e do Medicamento, deliberou, ao abrigo do disposto no artigo 110.º, n.º 1, do Código do Procedimento Administrativo, conjugado com o artigo 13.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual, deferir o pedido formulado pela OCTAPHARMA - Produtos [nome]., de harmonização de datas de autorização de introdução no mercado do medicamento Albumina Humana 20% Octapharmad, solução para perfusão, de 200 mg/ml, AIM de 7 de Outubro de 1997, que consiste na renúncia a parte do prazo de validade daquela autorização. Em conformidade, a autorização de introdução no mercado do indicado medicamento será válida apenas até 1 de Janeiro de 2002, devendo a OCTAPHARMA - Produtos [nome]., requerer a sua renovação, nos termos do artigo 13.º citado, até 1 de Outubro de 2001, sob pena de caducidade.
 
 17 de Setembro de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2091758:por
 title: Deliberação n.º 843/2007
 short_title: null
-summary: Cessação do regime de dedicação exclusiva do Dr. Fernando Manuel Palma Martelo
+summary: Cessação do regime de dedicação exclusiva do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 843/2007
 
-Por deliberação do conselho de administração do Hospital de Santa Marta de 14 de Março de 2007, foi autorizada a cessação do regime de dedicação exclusiva do Dr. Fernando Manuel Palma Martelo, assistente hospitalar graduado de cirurgia cardiotorácica, do quadro deste Hospital, com o horário de quarenta e duas horas semanais, passando ao regime de trabalho de tempo completo, trinta e cinco horas semanais, a partir de 1 de Abril de 2007.
+Por deliberação do conselho de administração do Hospital de Santa Marta de 14 de Março de 2007, foi autorizada a cessação do regime de dedicação exclusiva do Dr. [nome], assistente hospitalar graduado de cirurgia cardiotorácica, do quadro deste Hospital, com o horário de quarenta e duas horas semanais, passando ao regime de trabalho de tempo completo, trinta e cinco horas semanais, a partir de 1 de Abril de 2007.
 
 19 de Abril de 2007. - O Vogal Executivo, Daniel Ferro.

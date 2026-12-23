@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,7 +164,7 @@ validation:
 
 # Edital n.º 649/2005 (2.ª série) - AP
 
-Edital n.º 649/2005 (2.ª série) - AP. - Regulamento e tabela de taxas e licenças e outras receitas municipais (actualização anual). - Célia de Fátima da Assunção Correia, directora do Departamento de Administração Geral, faz público que a tabela de taxas e licenças e outras receitas municipais em vigor no município de Lagos sofrerá uma actualização a partir de 1 de Janeiro de 2006, nos termos do artigo 16.º do regulamento e tabela de taxas e licenças aprovado pela Assembleia Municipal em sua sessão de 6 de Dezembro de 1999 (quinta reunião de 27 de Dezembro de 1999).
+Edital n.º 649/2005 (2.ª série) - AP. - Regulamento e tabela de taxas e licenças e outras receitas municipais (actualização anual). - [nome], directora do Departamento de Administração Geral, faz público que a tabela de taxas e licenças e outras receitas municipais em vigor no município de Lagos sofrerá uma actualização a partir de 1 de Janeiro de 2006, nos termos do artigo 16.º do regulamento e tabela de taxas e licenças aprovado pela Assembleia Municipal em sua sessão de 6 de Dezembro de 1999 (quinta reunião de 27 de Dezembro de 1999).
 
 A tabela em causa, actualizada e devidamente visada pela Câmara Municipal de Lagos, na sua reunião realizada em 9 de Novembro de 2005, poderá ser consultada no edifício dos Paços do Concelho, no Edifício Trindade e nas juntas de freguesia.
 
@@ -2022,7 +2024,7 @@ a) Grupos de professores e alunos, de qualquer grau de ensino, em visitas de est
 
 b) Funcionários da Câmara Municipal de Lagos, quando devidamente identificados;
 
-c) Residentes em Lagos, devidamente comprovado.
+c) Residentes em [morada], devidamente comprovado.
 
 2 - Os jovens até aos 18 anos, bem como os portadores do Cartão Jovem, pagarão metade das taxas referidas no artigo 118.º
 

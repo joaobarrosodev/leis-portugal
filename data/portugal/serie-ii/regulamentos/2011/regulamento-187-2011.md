@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -378,7 +380,7 @@ O presente Regulamento entra em vigor 15 dias após a sua publicação.
 
 Para constar se lavrou o presente edital e outros de igual teor que também vão ser afixados nos lugares públicos do estilo.
 
-E eu, Paula Cristina Pinheiro Vasconcelos Mateus, Chefe de Divisão Administrativa, em regime de substituição, da Câmara Municipal o subscrevi.
+E eu, [nome], Chefe de Divisão Administrativa, em regime de substituição, da Câmara Municipal o subscrevi.
 
 28 de Fevereiro de 2011. - O Presidente da Câmara, Jorge Salgueiro Mendes.
 

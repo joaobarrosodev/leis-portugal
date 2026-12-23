@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ validation:
 
 Deliberação n.º 633/2001 - AP. - Por deliberação do conselho de administração deste Hospital de 11 de Janeiro de 2001:
 
-Helena Maria Almeida Neves, contratada em regime de contrato administrativo de provimento, por urgente conveniência de serviço, a partir de 15 de Janeiro de 2001, como estagiária da carreia de técnica superior, área jurídica, com vista a um possível provimento no lugar de técnica superior de 2.ª classe, ao abrigo das seguintes disposições legais: Decretos-Leis n.os [427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro [265/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1988-378358), de 28 de Julho, [353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, [404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, e despacho n.º 23/94, do Ministério da Saúde, publicado no Diário da República, 2.ª série, n.º 132, de 8 de Junho de 1994, a que corresponde o escalão 1, índice 310, da estrutura remuneratória da respectiva carreira.
+[nome], contratada em regime de contrato administrativo de provimento, por urgente conveniência de serviço, a partir de 15 de Janeiro de 2001, como estagiária da carreia de técnica superior, área jurídica, com vista a um possível provimento no lugar de técnica superior de 2.ª classe, ao abrigo das seguintes disposições legais: Decretos-Leis n.os [427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro [265/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1988-378358), de 28 de Julho, [353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, [404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, e despacho n.º 23/94, do Ministério da Saúde, publicado no Diário da República, 2.ª série, n.º 132, de 8 de Junho de 1994, a que corresponde o escalão 1, índice 310, da estrutura remuneratória da respectiva carreira.
 
 16 de Fevereiro de 2001. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

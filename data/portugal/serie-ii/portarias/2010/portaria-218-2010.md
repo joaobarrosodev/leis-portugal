@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2298645:por
 title: Portaria n.º 218/2010
 short_title: null
-summary: Classifica como monumento de interesse público (MIP) e fixa a zona especial de protecção do Solar do Conde de Bolhão,
-  sito na freguesia de Ildefonso, concelho e distrito do Porto
+summary: Classifica como monumento de interesse público (MIP) e fixa a zona especial de protecção do Solar do [nome], sito
+  na freguesia de Ildefonso, concelho e distrito do Porto
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,9 +103,9 @@ validation:
 
 # Portaria n.º 218/2010
 
-A classificação do Solar do Conde de Bolhão fundamenta-se no valor arquitectónico e artístico do edifício, um dos mais representativos e luxuosos palacetes oitocentistas da cidade do Porto. Destaca-se ainda o seu valor histórico e social por ter constituído um espaço de referência na vida social portuense do século xix.
+A classificação do Solar do [nome] fundamenta-se no valor arquitectónico e artístico do edifício, um dos mais representativos e luxuosos palacetes oitocentistas da cidade do Porto. Destaca-se ainda o seu valor histórico e social por ter constituído um espaço de referência na vida social portuense do século xix.
 
-Para além de constituir prova demonstrativa da capacidade financeira e empreendedora da burguesia portuense do século xix, o Solar do Conde de Bolhão constitui um elemento cuja qualidade artística mantém a sua autenticidade, sendo assim possível avaliar o quotidiano oitocentista, pois este imóvel é testemunho das vivências daquela época, características de uma camada social que exerceu larga influência no desenvolvimento portuense.
+Para além de constituir prova demonstrativa da capacidade financeira e empreendedora da burguesia portuense do século xix, o Solar do [nome] constitui um elemento cuja qualidade artística mantém a sua autenticidade, sendo assim possível avaliar o quotidiano oitocentista, pois este imóvel é testemunho das vivências daquela época, características de uma camada social que exerceu larga influência no desenvolvimento portuense.
 
 Foram cumpridos os procedimentos de audição de todos os interessados previstos no artigo 27.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, bem como nos artigos 100.º e seguintes do Código de Procedimento Administrativo;
 
@@ -113,7 +115,7 @@ Ao abrigo do disposto no n.º 5 do artigo 15.º, do artigo 18.º, do n.º 2 do a
 
 ###### Artigo único
 
-É classificado como monumento de interesse público (MIP) o Solar do Conde de Bolhão, freguesia de Ildefonso, concelho e distrito do Porto e fixada a respectiva zona especial de protecção, conforme planta de delimitação constante do anexo à presente portaria e da qual faz parte integrante.
+É classificado como monumento de interesse público (MIP) o Solar do [nome], freguesia de Ildefonso, concelho e distrito do Porto e fixada a respectiva zona especial de protecção, conforme planta de delimitação constante do anexo à presente portaria e da qual faz parte integrante.
 
 7 de Janeiro de 2010. - Pela Ministra da Cultura, Elísio Costa Santos Summavielle, Secretário de Estado da Cultura.
 

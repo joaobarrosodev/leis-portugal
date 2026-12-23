@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Avalia o período experimental de trabalhadoras da carreira e categoria de técn
 
 Nos termos da alínea f) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 20/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2021-159432383), de 15 de março, conjugada com o disposto no n.º 1 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, e do artigo 5.º da [Lei n.º 74/98](https://diariodarepublica.pt/dr/detalhe/lei/74-1998-234316), de 11 de novembro, alterada e republicada pela [Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/lei/43-2014-25345900), de 11 de julho, declara-se que o [Aviso n.º 10245/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/10245-2024-864689764), de 14 de maio, da Freguesia de Olivais, publicado na parte H do Diário da República, 2.ª série, n.º 93, de 14 de maio de 2024, saiu com a seguinte inexatidão, pelo que se retifica:
 
-Onde se lê, no primeiro parágrafo, linha 6, "[…] trabalhadoras, […] e Cláudia Cristina de Oliveira Luís Nunes Batata" deve ler-se "[…] trabalhadoras, […] e Cláudia Cristina de Oliveira Luís Nunes Barata", e, no segundo parágrafo, linhas 3 e 4, "[…] as quais passam a ter a classificação de 17,893 valores e de 17,893 valores, respetivamente." deve ler-se "[…] as quais passam a ter a classificação de 17,893 valores e de 17,787 valores, respetivamente.".
+Onde se lê, no primeiro parágrafo, linha 6, "[…] trabalhadoras, […] e [nome]" deve ler-se "[…] trabalhadoras, […] e [nome]", e, no segundo parágrafo, linhas 3 e 4, "[…] as quais passam a ter a classificação de 17,893 valores e de 17,893 valores, respetivamente." deve ler-se "[…] as quais passam a ter a classificação de 17,893 valores e de 17,787 valores, respetivamente.".
 
 24 de maio de 2024. - A Presidente, Rute Lima.
 

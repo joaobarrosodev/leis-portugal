@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Verificando-se inexactidão no aviso (extracto) n.º 20645/2011, publicado no Di
 
 [...]
 
-Lúcia Lopes Rodrigues Lopes.»
+[nome].»
 
 deve ler-se:
 
-«[...] foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, com Lúcia Lopes Rodrigues Lopes, para a categoria e carreira de assistente técnico, ficando posicionada entre a 4.ª e 5.ª posição remuneratória, nível remuneratório entre 9 e 10, com produção de efeitos a 1 de Outubro de 2011.»
+«[...] foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, com [nome], para a categoria e carreira de assistente técnico, ficando posicionada entre a 4.ª e 5.ª posição remuneratória, nível remuneratório entre 9 e 10, com produção de efeitos a 1 de Outubro de 2011.»
 
 7 de Novembro de 2011. - O Presidente do Conselho de Administração, Carlos Manuel Ferreira de Sá.
 

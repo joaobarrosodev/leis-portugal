@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 734/2004
 
-Deliberação n.º 734/2004. - 1 - Ao abrigo da autorização que me é conferida pelo n.º 10 do despacho n.º 15 250/2003 (2.ª série), publicado no Diário da República, 2.ª série, n.º 180, de 6 Agosto de 2003, do tenente-general comandante-geral, subdelego no director do Centro Clínico, tenente-coronel médico Gonçalo Nuno Mendes Spínola, a competência para:
+Deliberação n.º 734/2004. - 1 - Ao abrigo da autorização que me é conferida pelo n.º 10 do despacho n.º 15 250/2003 (2.ª série), publicado no Diário da República, 2.ª série, n.º 180, de 6 Agosto de 2003, do tenente-general comandante-geral, subdelego no director do Centro Clínico, tenente-coronel médico [nome], a competência para:
 
 1) Autorizar as despesas que hajam de efectuar-se com empreitadas de obras públicas, aquisição de serviços e bens até ao limite de Euro 50 000, nos termos da alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
 

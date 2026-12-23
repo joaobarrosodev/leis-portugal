@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1154789054:por
 title: Deliberação n.º 912/2026
 short_title: null
-summary: Acumulação de funções do Dr. Henrique Costa Rosado.
+summary: Acumulação de funções do Dr. [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foi autorizada a acumulação de funções do seguinte trabalhador:
 
-Henrique Costa Rosado, Médico exercendo funções no serviço de Saúde Pública, acumulando funções na SUB Estremoz.
+[nome], Médico exercendo funções no serviço de Saúde Pública, acumulando funções na SUB Estremoz.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

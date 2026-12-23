@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,18 +96,18 @@ Manda o Chefe do Estado-Maior da Força Aérea que os oficiais em seguida mencio
 
 Alferes:
 
-ASPOF TOCART 134433-B, Carlos Alberto Coelho Marinho, BA6
+ASPOF TOCART [número], [nome], BA6
 
-ASPOF TOCART 134434-L, Marco António Guerreiro da Silva, BA4
+ASPOF TOCART [número], [nome], BA4
 
-ASPOF TOCART 134439-A, Cláudia Patrícia da Silva Maeiro, BA11
+ASPOF TOCART [número], [nome], BA11
 
-ASPOF TOCART 134436-G, Catarina Isabel de Jesus Maurício, BA4
+ASPOF TOCART [número], [nome], BA4
 
-ASPOF TOCART 134432-D, Nuno Alexandre Tampinhas Oriola, BA11
+ASPOF TOCART [número], [nome], BA11
 
 Contam a antiguidade e os efeitos administrativos desde 08JUL07.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-27 de Novembro de 2007.- Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+27 de Novembro de 2007.- Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

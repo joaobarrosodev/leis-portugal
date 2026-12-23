@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -463,7 +465,7 @@ Sala 3 - Mar trata-se de pequeno apontamento sobre algumas atividades seculares,
 
 Sala 4 - Tecelagem apresenta uma representação dos utensílios usados desde da transformação e tratamento de fibras de origem animal e vegetal até à confeção do produto final;
 
-Sala 5 - "Os Cunha da Silveira" apontamento histórico sobre a Família dos Cunha da Silveira que está na origem do nome desta Casa Museu;
+Sala 5 - "[nome]" apontamento histórico sobre a Família dos [nome] que está na origem do nome desta Casa Museu;
 
 Sala 7 - Ofícios retrata a temática dos ofícios tradicionais como ferreiro, serrador, carpinteiro e marceneiro.
 

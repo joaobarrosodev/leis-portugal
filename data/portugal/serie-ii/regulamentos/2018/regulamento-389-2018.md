@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,7 +148,7 @@ De outra sorte, áreas preenchidas com manchas de floresta e espécies nelas con
 
 É o caso de inúmeras manchas de arvoredo em áreas como o Corgo de Lavra e de Perafita, Campo Pedroso, Caçadores e Flores em Perafita, das Cavadas e da Cavadinha em São Mamede de Infesta.
 
-É ainda o caso, com maior propriedade, das margens e encostas arborizadas do Rio Leça, compostas por salgueiros, amieiros, carvalho alvarinho, sobreiros e outras folhosas, dos povoamentos de sobreiro (Ponte do Carro e Monte das Pintas), dos povoamentos mistos de carvalho alvarinho, sobreiro, acer, amieiro, entre outras, numa extensão significativa para as características do concelho, da Quinta de Fafiães, em Leça do Balio, do povoamento de carvalho alvarinho - Quinta da Viscondessa, em Santa Cruz do Bispo, das manchas envolventes ao património classificado e que incluí o Castro de Guifões, a Necrópole Medieval de Montedouro, a Ponte do Carro e a Ponte de Guifões, inseridos em área florestal, considerados elementos a preservar.
+É ainda o caso, com maior propriedade, das margens e encostas arborizadas do [nome], compostas por salgueiros, amieiros, carvalho alvarinho, sobreiros e outras folhosas, dos povoamentos de sobreiro (Ponte do Carro e Monte das Pintas), dos povoamentos mistos de carvalho alvarinho, sobreiro, acer, amieiro, entre outras, numa extensão significativa para as características do concelho, da Quinta de Fafiães, em Leça do Balio, do povoamento de carvalho alvarinho - Quinta da Viscondessa, em Santa Cruz do Bispo, das manchas envolventes ao património classificado e que incluí o Castro de Guifões, a Necrópole Medieval de Montedouro, a Ponte do Carro e a Ponte de Guifões, inseridos em área florestal, considerados elementos a preservar.
 
 O Plano Regional de Ordenamento Florestal para aí converge.
 
@@ -464,7 +466,7 @@ iii) Dinamização e ordenamento aquícola.
 
 ###### Artigo 12.º — Modelo de silvicultura a aplicar e espécies a selecionar
 
-1 - No Município de Matosinhos e de acordo com os objetivos do PROF - 2006, devem ser privilegiadas as seguintes espécies florestais no âmbito de um modelo de silvicultura a aplicar com os objetivos de Recreio (RE), Proteção (PT) e Produção (PD) tendo por base a Carta de Pina Manique e Albuquerque a zonagem Ap Cs Pp Qr Qs
+1 - No Município de Matosinhos e de acordo com os objetivos do PROF - 2006, devem ser privilegiadas as seguintes espécies florestais no âmbito de um modelo de silvicultura a aplicar com os objetivos de Recreio (RE), Proteção (PT) e Produção (PD) tendo por base a Carta de [nome] a zonagem Ap Cs Pp Qr Qs
 
 a) Prioritárias:
 
@@ -566,9 +568,9 @@ viii) Salix cinera (Salgueiro);
 
 ix) Acer pseudoplatanus (Falso Platano).
 
-###### Artigo 16.º — Corredor ecológico do Rio Leça
+###### Artigo 16.º — Corredor ecológico do [nome]
 
-1 - O corredor ecológico do Rio Leça contribui para a formação de meta populações de comunidades da fauna e da flora, tendo como objetivo conectar populações, núcleos ou elementos isolados, e integram os principais eixos de conexão, delimitados em mapa síntese a elaborar pelo Gabinete Técnico Florestal do Município com uma largura máxima prevista no Plano Regional de Ordenamento Florestal da Área Metropolitana do Porto e Entre Douro e Vouga (PROF AMPEDV) de 3 km, conforme o mapa constante do Anexo II ao presente regulamento.
+1 - O corredor ecológico do [nome] contribui para a formação de meta populações de comunidades da fauna e da flora, tendo como objetivo conectar populações, núcleos ou elementos isolados, e integram os principais eixos de conexão, delimitados em mapa síntese a elaborar pelo Gabinete Técnico Florestal do Município com uma largura máxima prevista no Plano Regional de Ordenamento Florestal da Área Metropolitana do Porto e Entre Douro e Vouga (PROF AMPEDV) de 3 km, conforme o mapa constante do Anexo II ao presente regulamento.
 
 2 - Dentro da faixa referida no numero anterior são possíveis as atividades humanas permitidas pela legislação em vigor, restringindo-se as medidas de proteção florestal a que se refere o presente regulamento ao seu núcleo de proteção e preservação identificado e delimitado no mapa constante do Anexo II ao presente regulamento.
 
@@ -624,13 +626,13 @@ f) Sem prejuízo de outras condições a estabelecer, os particulares obrigam-se
 
 ###### Artigo 19.º — Regras da exploração florestal
 
-1 - No corredor ecológico do Rio Leça, definido no mapa constante do Anexo II ao presente regulamento, é proibida a florestação e reflorestação de espécies de crescimento rápido, nomeadamente do eucalipto, sendo o abate destas espécies sujeitas a procedimento de licenciamento;
+1 - No corredor ecológico do [nome], definido no mapa constante do Anexo II ao presente regulamento, é proibida a florestação e reflorestação de espécies de crescimento rápido, nomeadamente do eucalipto, sendo o abate destas espécies sujeitas a procedimento de licenciamento;
 
 2 - Por cada abate das espécies referidas no número anterior o proprietário, usufrutuário ou outro titular, conforme a natureza do direito a exercitar, é obrigado à substituição pelas espécies identificadas no artigo 12.º do presente regulamento e de acordo com as orientações do Gabinete Técnico Florestal;
 
 3 - O procedimento será idêntico quando as árvores tenham sido destruídas por incêndio ou por causa natural, caso em que o município colaborará na reflorestação;
 
-4 - É permitida a exploração do eucalipto nas áreas de produção florestal com exclusão dos espaços florestais existentes no corredor ecológico do Rio Leça, das áreas de reserva ecológica nacional, de parque e cortina de proteção ambiental, de proteção aos monumentos e floresta identificados no artigo 14.º;
+4 - É permitida a exploração do eucalipto nas áreas de produção florestal com exclusão dos espaços florestais existentes no corredor ecológico do [nome], das áreas de reserva ecológica nacional, de parque e cortina de proteção ambiental, de proteção aos monumentos e floresta identificados no artigo 14.º;
 
 5 - Os proprietários, usufrutuários, simples detentores, conforme o título e natureza do direito a exercitar, são obrigados à remoção das plantas invasoras com aplicação de herbicida apropriado logo após o abate, devendo fazer prova de tal facto ao Gabinete Técnico Florestal;
 

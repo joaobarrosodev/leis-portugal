@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 181/2000. - Por deliberação de 14 de Janeiro de 2000 do conselho directivo do Centro Regional de Segurança Social do Centro:
 
-Licenciada Maria Túlia Lucena Machado Araújo Torres de Menezes, assessora - nomeada definitivamente na categoria de assessor principal, nos termos da alínea a) do n.º 2 e do n.º 9 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, da portaria n.º 1240/99, publicada no Diário da República, 2.ª série, n.º 277, de 27 de Novembro de 1999, e do artigo 2.º do [Decreto-Lei n.º 129/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-1997-347306), de 24 de Maio. (Isenta de visto do Tribunal de Contas.)
+Licenciada [nome], assessora - nomeada definitivamente na categoria de assessor principal, nos termos da alínea a) do n.º 2 e do n.º 9 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, da portaria n.º 1240/99, publicada no Diário da República, 2.ª série, n.º 277, de 27 de Novembro de 1999, e do artigo 2.º do [Decreto-Lei n.º 129/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-1997-347306), de 24 de Maio. (Isenta de visto do Tribunal de Contas.)
 
 4 de Fevereiro de 2000. - O Director, (Assinatura ilegível.)

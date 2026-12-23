@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Deliberação n.º 255/2003 - AP. - Por deliberação do conselho de administração deste Hospital de 30 de Outubro de 2002, precedendo concurso externo de ingresso para reserva de recrutamento, foram nomeadas, com efeitos a partir de 1 de Novembro de 2002, para lugares aditados ao quadro de pessoal as profissionais abaixo mencionadas:
 
-Carla Heluíza Pinto Borges - assistente administrativa.
+[nome] - assistente administrativa.
 
-Flor Dalila Soares Ribeiro - assistente administrativa.
+[nome] - assistente administrativa.
 
-Margarida Azevedo Almeida Alves - técnica de 2.ª classe, área de secretariado.
+[nome] - técnica de 2.ª classe, área de secretariado.
 
-Maria Cristina Marques Gomes - auxiliar de acção médica.
+[nome] - auxiliar de acção médica.
 
-Maria da Conceição Valente Duarte Vieira Pinto - técnica profissional de 2.ª classe.
+[nome] - técnica profissional de 2.ª classe.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

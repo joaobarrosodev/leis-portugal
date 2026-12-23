@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1314410:por
 title: Deliberação n.º 1673/2010
 short_title: null
-summary: Delegação de competências na licenciada Sandra isabel Nunes Filipe, no âmbito da Secção de Processo Executivo do
-  Sistema de Segurança Social de Castelo Branco
+summary: Delegação de competências na licenciada [nome] isabel [nome], no âmbito da Secção de Processo Executivo do Sistema
+  de Segurança Social de Castelo Branco
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Considerando a cessação de funções da Coordenadora da Secção de Processo Executivo de Castelo Branco, e ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, o Conselho Directivo do Instituto de Gestão Financeira da Segurança Social, I. P., delibera o seguinte:
 
-1 - Delegar na Licenciada Sandra Isabel Nunes Filipe, as competências previstas na deliberação n.º 3056/2009, de 29 de Outubro de 2009, publicada no Diário da República, 2.ª série, n.º 217, de 9 de Novembro de 2009, no que se refere à Secção Processo Executivo da Segurança Social de Castelo Branco;
+1 - Delegar na Licenciada [nome], as competências previstas na deliberação n.º 3056/2009, de 29 de Outubro de 2009, publicada no Diário da República, 2.ª série, n.º 217, de 9 de Novembro de 2009, no que se refere à Secção Processo Executivo da Segurança Social de Castelo Branco;
 
 2 - A presente delegação de competências produz efeitos a 15 de Setembro de 2010.
 

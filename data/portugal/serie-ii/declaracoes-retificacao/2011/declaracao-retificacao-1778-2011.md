@@ -4,7 +4,7 @@ id: pt:dre:1957034:por
 title: Declaração de Rectificação n.º 1778/2011
 short_title: null
 summary: Rectifica o despacho n.º 11945/2011, publicado no Diário da República, 2.ª série, n.º 176, de 13 de Setembro de 2011
-  - nomeação do licenciado João Felício Baptista como chefe da Divisão Administrativa, Patrimonial e Financeira
+  - nomeação do licenciado [nome] como chefe da Divisão Administrativa, Patrimonial e Financeira
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ Para os devidos efeitos se declara que o despacho n.º 11945/2011, publicado no 
 
 Onde se lê:
 
-«Nomear o licenciado João Felício Baptista para exercer, em regime de substituição, o cargo de chefe de divisão administrativa, orçamental e patrimonial (DAPO)»
+«Nomear o licenciado [nome] para exercer, em regime de substituição, o cargo de chefe de divisão administrativa, orçamental e patrimonial (DAPO)»
 
 deve ler-se:
 
-«Nomear o licenciado João Felício Baptista para exercer, em regime de substituição, o cargo de chefe de divisão Administrativa, Orçamental e Patrimonial (DAPO) e autorizar a opção pelo vencimento base da categoria de origem, nos termos previstos no n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com as alterações introduzidas pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.»
+«Nomear o licenciado [nome] para exercer, em regime de substituição, o cargo de chefe de divisão Administrativa, Orçamental e Patrimonial (DAPO) e autorizar a opção pelo vencimento base da categoria de origem, nos termos previstos no n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com as alterações introduzidas pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.»
 
 10 de Novembro de 2011. - O Director Regional, José Alberto Duarte.
 

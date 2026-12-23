@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2238965:por
 title: Deliberação n.º 2826/2008
 short_title: null
-summary: Reclassificação profissional da assistente administrativa Ana Barbára Ramalho Correia Freitas Cardoso na categoria
-  de técnica superior de 2.ª classe da carreira técnica superior, regime geral
+summary: Reclassificação profissional da assistente administrativa [nome] na categoria de técnica superior de 2.ª classe da
+  carreira técnica superior, regime geral
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Deliberação n.º 2826/2008
 
-Por deliberação de 25-09-2008, do Conselho Directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P., foi autorizada a reclassificação profissional da assistente administrativa Ana Bárbara Ramalho Correia Freitas Cardoso, do quadro de pessoal desta Sub-Região de Saúde, na categoria de Técnica de 2.ª classe da carreira Técnica Superior do Regime Geral, com efeitos a 25-09-2008, nos termos da alínea e) do artigo 4.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), 19 de Novembro.
+Por deliberação de 25-09-2008, do Conselho Directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P., foi autorizada a reclassificação profissional da assistente administrativa [nome], do quadro de pessoal desta Sub-Região de Saúde, na categoria de Técnica de 2.ª classe da carreira Técnica Superior do Regime Geral, com efeitos a 25-09-2008, nos termos da alínea e) do artigo 4.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), 19 de Novembro.
 
 22 de Outubro de 2008. - O Director de Serviços de Administração Geral, Carlos Manuel Marques Ferreira.

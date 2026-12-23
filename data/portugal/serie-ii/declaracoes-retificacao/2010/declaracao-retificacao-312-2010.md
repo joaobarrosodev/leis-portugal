@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 312/2010
 
-Para os devidos efeitos se torna público que o aviso n.º 1534/2010, publicado na 2.ª série do Diário da República, n.º 15, de 22 de Janeiro de 2010, saiu com incorrecção. Assim, onde se lê «por proposta, do Exmo. Senhor Presidente, Dr. Carlos Encarnação, à Câmara Municipal, tendo a mesma sido aprovada por unanimidade por deliberação da Câmara Municipal» deve ler-se «por proposta, do Exmo. Senhor Presidente, Dr. Carlos Encarnação, à Câmara Municipal, tendo a mesma sido aprovada por maioria por deliberação da Câmara Municipal».
+Para os devidos efeitos se torna público que o aviso n.º 1534/2010, publicado na 2.ª série do Diário da República, n.º 15, de 22 de Janeiro de 2010, saiu com incorrecção. Assim, onde se lê «por proposta, do Exmo. Senhor Presidente, Dr. [nome], à Câmara Municipal, tendo a mesma sido aprovada por unanimidade por deliberação da Câmara Municipal» deve ler-se «por proposta, do Exmo. Senhor Presidente, Dr. [nome], à Câmara Municipal, tendo a mesma sido aprovada por maioria por deliberação da Câmara Municipal».
 
 23 de Janeiro de 2010. - A Directora Municipal para a Administração e Finanças, Maria Isabel Fraústo Antunes de Azevedo Veiga Ferrão.
 

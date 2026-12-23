@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181459057:por
 title: Portaria n.º 426/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, de 3.ª classe, à licenciada Ana Rita Santos Henriques
+summary: Louvor e concessão da Medalha da Defesa Nacional, de 3.ª classe, à licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ validation:
 
 # Portaria n.º 426/2022
 
-Louvo, por proposta da Secretária de Estado de Recursos Humanos e Antigos Combatentes, a licenciada Ana Rita Santos Henriques pela notável competência e dedicação com que desempenhou as funções de secretária pessoal no seu Gabinete.
+Louvo, por proposta da Secretária de Estado de Recursos Humanos e Antigos Combatentes, a licenciada [nome] pela notável competência e dedicação com que desempenhou as funções de secretária pessoal no seu Gabinete.
 
-No desempenho das suas funções, a licenciada Ana Rita Henriques demonstrou sempre elevado dinamismo, empenho, capacidade de trabalho, suportando e organizando todas as tarefas solicitadas com elevado rigor e qualidade.
+No desempenho das suas funções, a licenciada [nome] demonstrou sempre elevado dinamismo, empenho, capacidade de trabalho, suportando e organizando todas as tarefas solicitadas com elevado rigor e qualidade.
 
 Possuidora de conhecimentos e experiência profissional de relevo, evidenciou sempre grande sentido de serviço público, com afabilidade e simpatia pessoais, fatores que muito contribuíram para a excelência das relações humanas e profissionais do Gabinete. Esta sua atitude diligente e as qualidades pessoais e profissionais evidenciadas permitiram que os vários assuntos, da sua responsabilidade ou a que a ela foram solicitados, tivessem sempre o melhor seguimento ou acompanhamento, pelo que considero que os serviços por si prestados contribuíram significativamente para a eficiência, prestígio e cumprimento da missão da Secretaria de Estado de Recursos Humanos e Antigos Combatentes.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 3.ª classe, à licenciada Ana Rita Santos Henriques.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 3.ª classe, à licenciada [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

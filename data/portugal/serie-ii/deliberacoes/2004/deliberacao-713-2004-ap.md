@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,68 +88,68 @@ Deliberação n.º 713/2004 - AP. - Por deliberação de 22 de Janeiro de 2004 d
 
 Centro de Saúde de Felgueiras:
 
-Irene Conceição Gonçalves Arcos - com início em 10 de Dezembro de 2003.
+[nome] - com início em 10 de Dezembro de 2003.
 
-Mara Patrícia Moura Maias - com início em 25 de Novembro de 2003.
+[nome] - com início em 25 de Novembro de 2003.
 
-Maria Lurdes Costa Martins - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
-Mónica Andreia Carvalho Marinho - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
-Mónica Filipa Ribeiro Morais - com início em 15 de Dezembro de 2003.
+[nome] - com início em 15 de Dezembro de 2003.
 
-Natália Martins Freitas - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
-Patrícia Angelina Azevedo Sousa Ferreira Leite - com início em 15 de Dezembro de 2003.
+[nome] - com início em 15 de Dezembro de 2003.
 
-Pedro Manuel Marques Guilherme - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
-Rui Miguel Barros Cunha Carvalho - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
-Susana Irene Carvalho Macedo - com início em 1 de Dezembro de 2003.
+[nome] - com início em 1 de Dezembro de 2003.
 
 Centro de Saúde de Oliveira do Douro:
 
-Júlia Andreia Almeida Magalhães - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
-Luísa Fernanda Monteiro Lopes - com início em 25 de Novembro de 2003.
+[nome] - com início em 25 de Novembro de 2003.
 
 Centro de Saúde de Paranhos:
 
-Carla Sofia Rodrigues Vilaça - com início em 25 de Novembro de 2003.
+[nome] - com início em 25 de Novembro de 2003.
 
-Isa Andreia Canelas Costa - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
-Liliana Raquel Silva Ribeiro - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
-Sandra Eduarda Carvalho Barros - com início em 25 de Novembro de 2003.
+[nome] - com início em 25 de Novembro de 2003.
 
-Sandra Manuela Silva Miranda - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
 Centro de Saúde de Penafiel:
 
-Ana Carvalho Marinho - com início em 25 de Novembro de 2003.
+[nome] - com início em 25 de Novembro de 2003.
 
-Célia Marisa Lousas Fernandes - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
-Hélder Filipe Ferreira Moreira - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
-Orlanda Marisa Carvalho Costa - com início em 25 de Novembro de 2003.
+[nome] - com início em 25 de Novembro de 2003.
 
-Sandra Isabel Fonseca Vitória - com início em 25 de Novembro de 2003.
+[nome] - com início em 25 de Novembro de 2003.
 
-Sónia Cristina Ribeiro Pinto - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
 Centro de Saúde de Rebordosa:
 
-António Augusto Martins Brandão - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
-Cláudia Sofia Coutinho Santos Ferreira - com início em 15 de Dezembro de 2003.
+[nome] - com início em 15 de Dezembro de 2003.
 
-Elsa Maria Torres Carneiro - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
-Maria Manuela Silva Pimentel - com início em 25 de Novembro de 2003.
+[nome] - com início em 25 de Novembro de 2003.
 
-Sílvia Carvalhosa Badim - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
 4 de Março de 2004. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

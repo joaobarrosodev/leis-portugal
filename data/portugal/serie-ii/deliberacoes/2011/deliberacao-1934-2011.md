@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,23 +86,23 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 27 de Setembro de 2011, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Edmundo José Bragança de Sá, Chefe de Serviço de Clínica Geral, acumulação de funções públicas na Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
+[nome], Chefe de Serviço de Clínica Geral, acumulação de funções públicas na Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
 
-Maurílio Domingos Agostinho Gaspar, Chefe de Serviço de Pediatria, acumulação de funções públicas na Escola Superior de Saúde de Beja do Instituto Politécnico de Beja.
+[nome], Chefe de Serviço de Pediatria, acumulação de funções públicas na Escola Superior de Saúde de Beja do Instituto Politécnico de Beja.
 
-Dulce Maria Pereira Caetano, Enfermeira, acumulação de funções privadas na Nephrocare Portugal, S. A.
+[nome], Enfermeira, acumulação de funções privadas na Nephrocare Portugal, S. A.
 
-Maria de La Salete Silva Albino, Enfermeira, acumulação de funções privadas na Nephrocare Portugal, S. A.
+[nome], Enfermeira, acumulação de funções privadas na Nephrocare Portugal, S. A.
 
-José Manuel Henriques Tomé, Enfermeiro, acumulação de funções privadas nos Lares da Santa Casa da Misericórdia de Ourique e Casa de Povo de Santana da Serra.
+[nome], Enfermeiro, acumulação de funções privadas nos Lares da Santa Casa da Misericórdia de Ourique e Casa de Povo de Santana da Serra.
 
-Fátima Isabel Guerreiro Ribeiro, Enfermeira, acumulação de funções privadas no Laboratório de Análises Clínicas de Beja, Lda.
+[nome], Enfermeira, acumulação de funções privadas no Laboratório de Análises Clínicas de Beja, Lda.
 
-Isabel Maria Sevinate, técnica superior de Serviço Social, acumulação de funções privadas como formadora.
+[nome], técnica superior de Serviço Social, acumulação de funções privadas como formadora.
 
-Rogério Manuel Rosa Matos, Enfermeiro, acumulação de funções privadas na Somincor, S. A.
+[nome], Enfermeiro, acumulação de funções privadas na Somincor, S. A.
 
-Augusta Rosa Cardador das Fontes Estevens, Enfermeira, acumulação de funções públicas na Escola Superior de Saúde de Beja do Instituto Politécnico de Beja.
+[nome], Enfermeira, acumulação de funções públicas na Escola Superior de Saúde de Beja do Instituto Politécnico de Beja.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

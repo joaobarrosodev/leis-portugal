@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 689/2005 - AP. - Por deliberação do conselho de administração de 24 de Janeiro de 2005:
 
-Guilherme Manuel Ribeiro Castro Noval, Maria Leonilde Fernandes Amado, Carlos Filipe Guerra Soares, Maria Lucina Sousa Magalhães, Ana Paula Mendes Oliveira, Estefânia Nogueira Rodrigues, Elsa Maria Castro Jordão, Ana Sofia Rodrigues Alves e Cidália Alves Carvalho, enfermeiro especialista, enfermeiros graduados e enfermeiros do quadro de pessoal do Hospital de São José de Fafe - autorizado o regime de trabalho de horário acrescido, quarenta e duas horas semanais, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, pelo período de seis meses, com início em 1 de Janeiro de 2005.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], enfermeiro especialista, enfermeiros graduados e enfermeiros do quadro de pessoal do Hospital de São José de Fafe - autorizado o regime de trabalho de horário acrescido, quarenta e duas horas semanais, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, pelo período de seis meses, com início em 1 de Janeiro de 2005.
 
 4 de Fevereiro de 2005. - O Presidente do Conselho de Administração, José Alberto Dias dos Santos.

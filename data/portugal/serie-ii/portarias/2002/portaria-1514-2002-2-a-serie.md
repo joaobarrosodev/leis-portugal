@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Portaria n.º 1514/2002 (2.ª série)
 
-Portaria n.º 1514/2002 (2.ª série). - Manda o Chefe do Estado-Maior-General das Forças Armadas, nos termos do artigo 4.º do [Decreto-Lei n.º 325/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-2000-660484), de 22 de Dezembro, condecorar com a cruz de São Jorge, 3.ª classe, o capitão de infantaria José Manuel dos Santos Sá.
+Portaria n.º 1514/2002 (2.ª série). - Manda o Chefe do Estado-Maior-General das Forças Armadas, nos termos do artigo 4.º do [Decreto-Lei n.º 325/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-2000-660484), de 22 de Dezembro, condecorar com a cruz de São Jorge, 3.ª classe, o capitão de infantaria [nome].
 
 A portaria n.º 1073/2002 (2.ª série), de 27 de Julho, publicada no Diário da República, 2.ª série, n.º 170, de 27 de Julho de 2002, é declarada nula e de nenhum efeito.
 

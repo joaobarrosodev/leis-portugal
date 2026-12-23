@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,65 +102,65 @@ Lista de candidatos
 
 Candidatos excluídos:
 
-Ana Catarina Ferreira da Costa (a).
+[nome] (a).
 
-Ana Cristina Calado da Silva (a).
+[nome] (a).
 
-Andreia Isabel Dias Isidoro (a).
+[nome] (a).
 
-Anne Isabelle Duarte Sola (a).
+[nome] (a).
 
-António Manuel Ratão Morais (a).
+[nome] (a).
 
-Carlos Alberto Pires Vaz (a).
+[nome] (a).
 
-Carlos Filipe Escalda Quadrado (a).
+[nome] (a).
 
-Carlos José d' Assunção Janeiro (a).
+[nome] d' [nome] (a).
 
-Daniel Francisco Rainho Maneiras (a).
+[nome] (a).
 
-David Emanuel Rodrigues Sarmento (a).
+[nome] (a).
 
-Fábio Victor Fernandes (a).
+[nome] (a).
 
-Fernando da Silva Assis (a).
+[nome] (a).
 
-Filipa Augusta Henriques Bernardo (a).
+[nome] (a).
 
-Filipe Miguel Ferreira de Oliveira (a).
+[nome] (a).
 
-Francisco Manuel Patola Martins (a).
+[nome] (a).
 
-Joana Isabel Guerreiro da Palma (b).
+[nome] (b).
 
-Joana Salvado Ferreira (a).
+[nome] (a).
 
-João Manuel dos Santos Silva (a).
+[nome] (a).
 
-João Pedro Caldeira (a).
+[nome] (a).
 
-Mafalda Sofia Domingues de Sousa (a).
+[nome] (a).
 
-Marisa Alexandra dos Santos Lourenço (a).
+[nome] (a).
 
-Mónica Alexandra Fernandes José (a).
+[nome] (a).
 
-Mónica Isabel Neves Rodrigues (c).
+[nome] (c).
 
-Nadine João Fernandes Pimentel (a).
+[nome] (a).
 
-Paula Maria Alves Teixeira (a).
+[nome] (a).
 
-Ricardo Jorge Augusto Thily da Silva Lourenço (a).
+[nome] (a).
 
-Sérgio Ferreira de Moura (a).
+[nome] (a).
 
-Sofia Maria Martins Rebelo (a).
+[nome] (a).
 
-Soraia Alexandra Gregório Martins (a).
+[nome] (a).
 
-Vanda Isabel Guimarães Campochão (a).
+[nome] (a).
 
 (a) Candidato excluído por não ser detentor de relação jurídica de emprego público conforme o n.º 7.2 do aviso de abertura do procedimento, publicado no Diário da República, 2.ª série n.º 193, de 1 de Outubro de 2010.
 

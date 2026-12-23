@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2360286:por
 title: Deliberação n.º 78/2013
 short_title: null
-summary: Publicação constituição equipa multidisciplinar de planeamento estratégico e património arquitetónico - Fernando
-  Manuel Matias - chefe de equipa; António Jorge Figueiredo, Joana Serralheiro, Pedro Serra e Sandra Félix - técnicos superiores
+summary: Publicação constituição equipa multidisciplinar de planeamento estratégico e património arquitetónico - [nome] -
+  chefe de equipa; [nome], [nome], [nome] - técnicos superiores
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +93,9 @@ Constituição de equipa multidisciplinar
 
 Para os devidos efeitos se torna público que, por deliberação tomada em reunião extraordinária da Câmara Municipal de Alcobaça realizada no dia 28 de dezembro de 2012, em conformidade com o disposto no n.º 3 do artigo 12.º do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de outubro, na sua atual redação, foi constituída a Equipa Multidisciplinar de Planeamento Estratégico e Património Arquitetónico, composta pelos seguintes elementos:
 
-Fernando Manuel Mateus Matias, Técnico Superior - Chefe de Equipa;
+[nome], Técnico Superior - Chefe de Equipa;
 
-António Jorge Ferreira Figueiredo, Joana Bártolo Marques Serralheiro, Pedro Miguel Botelho Serra e Sandra Cristina Cabim Félix, Técnicos Superiores.
+[nome], [nome], [nome], Técnicos Superiores.
 
 4 de janeiro de 2013. - O Presidente da Câmara Municipal, Paulo Jorge Marques Inácio, Dr.
 

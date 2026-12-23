@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,6 +103,6 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-Exonerar, a seu pedido, o licenciado José Alexandre Lebre Theotónio do cargo de vogal do conselho de administração do IFT, com efeitos reportados a 15 de Setembro de 2000.
+Exonerar, a seu pedido, o licenciado [nome] do cargo de vogal do conselho de administração do IFT, com efeitos reportados a 15 de Setembro de 2000.
 
 19 de Outubro de 2000. - O Primeiro-Ministro, António Manuel de Oliveira Guterres.

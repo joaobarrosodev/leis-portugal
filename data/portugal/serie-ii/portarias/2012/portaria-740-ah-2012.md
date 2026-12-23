@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Pelo artigo 2.º do [Decreto n.º 32973](https://diariodarepublica.pt/dr/detalhe/decreto/32973-1943-399845), publicado no Diário do Governo, I Série, N.º 175, de 18 de agosto de 1943, foi classificado como imóvel de interesse público (IIP) o «Palácio da Mitra, em Santo Antão do Tojal, com os seguintes anexos: a antiga igreja, o chafariz monumental, o aqueduto, o pombal existente na quinta do Palácio, com os seus azulejos decorativos, e o portão que dá entrada direta à quinta e que se encontra à direita e um pouco distanciado da igreja».
 
-O atual Palácio e a respetiva quinta, já referida em documentação do século XIII, resultam da intervenção setecentista do arquiteto italiano Antonio Canevari, que transformou a antiga propriedade rural numa grandiosa quinta de recreio. Utilizado inicialmente como local de veraneio dos Arcebispos e mais tarde dos Patriarcas de Lisboa, o palácio foi também delineado para acolher o rei quando em trânsito entre Lisboa e o novo palácio e convento de Mafra.
+O atual Palácio e a respetiva quinta, já referida em documentação do século XIII, resultam da intervenção setecentista do arquiteto italiano [nome], que transformou a antiga propriedade rural numa grandiosa quinta de recreio. Utilizado inicialmente como local de veraneio dos Arcebispos e mais tarde dos Patriarcas de Lisboa, o palácio foi também delineado para acolher o rei quando em trânsito entre Lisboa e o novo palácio e convento de Mafra.
 
 Para além das salas do interior do palácio, com rico património azulejar, ou da renovação barroca da igreja, destaca-se a praça monumental que articula o conjunto edificado entre si e com a quinta, para onde deita o terraço de acesso à Sala das Bênçãos e o balcão desta última, compondo um programa erudito envolvendo uma clara preocupação urbanística.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ Considerando que a sociedade UNIVETE, no âmbito da recolha do lote em questão,
 
 Considerando que a sociedade UNIVETE declarou ao INFARMED não ter recebido outras reclamações relativamente a este medicamento, quer em Portugal quer noutro país da União Europeia:
 
-Neste contexto, o conselho de administração do INFARMED delibera autorizar a libertação para o circuito normal de distribuição no mercado do medicamento Marbocyl, comprimidos de 80 mg, cujo titular de AIM é a sociedade VETOQUINOL, S. A., com sede em Magny Vernois Lure, em França.
+Neste contexto, o conselho de administração do INFARMED delibera autorizar a libertação para o circuito normal de distribuição no mercado do medicamento Marbocyl, comprimidos de 80 mg, cujo titular de AIM é a sociedade VETOQUINOL, S. A., com sede em [nome], em França.
 
 3 de Setembro de 2002. - O Conselho de Administração: Rui Santos Ivo, presidente - A. Marques da Costa, vice-presidente - António Faria Vaz, vice-presidente - Alexandra Bordalo, vogal - Manuel Neves Dias, vogal.

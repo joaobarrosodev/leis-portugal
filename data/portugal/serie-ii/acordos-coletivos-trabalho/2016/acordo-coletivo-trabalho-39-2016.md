@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Considerando que a Freguesia da Ajuda, empenhada na maior eficácia e eficiênci
 
 É estabelecido, neste contexto, o presente Acordo Coletivo de Empregador Público, entre:
 
-Pela Junta de Freguesia da Ajuda: Senhor José António Videira, Presidente da Junta de Freguesia da Ajuda, e pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, Mário Henriques dos Santos, na qualidade de mandatário e membro do Secretariado Nacional do SINTAP, e Pedro Manuel Dias Salvado, na qualidade de mandatário e membro do Secretariado Nacional do SINTAP.
+Pela Junta de Freguesia da Ajuda: Senhor José António Videira, Presidente da Junta de Freguesia da Ajuda, e pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, [nome], na qualidade de mandatário e membro do Secretariado Nacional do SINTAP, e [nome], na qualidade de mandatário e membro do Secretariado Nacional do SINTAP.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -611,9 +613,9 @@ Pela Associação Sindical:
 
 Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Mário Henriques dos Santos, na qualidade de mandatário e membro do Secretariado Nacional do SINTAP.
+[nome], na qualidade de mandatário e membro do Secretariado Nacional do SINTAP.
 
-Pedro Manuel Dias Salvado, na qualidade de mandatário e membro do Secretariado Nacional do SINTAP.
+[nome], na qualidade de mandatário e membro do Secretariado Nacional do SINTAP.
 
 Depositado em 3 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 364/2015, a fl. 83 do Livro n.º 1.
 

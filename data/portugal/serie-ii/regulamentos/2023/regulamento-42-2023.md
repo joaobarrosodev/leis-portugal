@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:206158197:por
 title: Regulamento n.º 42/2023
 short_title: null
-summary: Aprova o Regulamento do Concurso Nacional de Composição Coral Manuel Emílio Porto
+summary: Aprova o Regulamento do Concurso Nacional de Composição [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,23 +103,23 @@ validation:
 
 # Regulamento n.º 42/2023
 
-Regulamento Concurso Nacional de Composição Coral Manuel Emílio Porto
+Regulamento Concurso Nacional de Composição [nome]
 
 Preâmbulo
 
-O Município das Lajes do Pico, tendo em consideração a extraordinária dimensão artístico musical de um dos maiores maestros e compositores açorianos, o maestro Manuel Emílio Porto, e tendo presente o atual quadro legal de atribuições e competências das autarquias locais, nomeadamente o estabelecido nos arts. 23.º/2, e) e 33.º/1, u) da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, visando-se apoiar ou comparticipar, pelos meios adequados, no apoio a atividades de interesse municipal, de natureza social e cultural, decidiu promover um concurso que estimulasse a criação de composições corais, tendo como designação "Concurso Nacional de Composição Coral Manuel Emílio Porto".
+O Município das Lajes do Pico, tendo em consideração a extraordinária dimensão artístico musical de um dos maiores maestros e compositores açorianos, o maestro [nome], e tendo presente o atual quadro legal de atribuições e competências das autarquias locais, nomeadamente o estabelecido nos arts. 23.º/2, e) e 33.º/1, u) da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, visando-se apoiar ou comparticipar, pelos meios adequados, no apoio a atividades de interesse municipal, de natureza social e cultural, decidiu promover um concurso que estimulasse a criação de composições corais, tendo como designação "Concurso Nacional de Composição [nome]".
 
 Nestes termos,
 
-A Câmara Municipal aprova e propõe para futura aprovação por parte da Assembleia Municipal, de acordo com o que resulta da aplicação conjugada dos artigos 241.º da Constituição da República Portuguesa e ao abrigo do artigo 33.º, n.º 1, alínea k) da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, o seguinte projeto de Regulamento para o Concurso Nacional de Composição Coral Manuel Emílio Porto (e que, apesar de se tratar da aprovação de um regulamento municipal, não contempla matéria ou disposições suscetíveis de afetar de modo direto e imediato direitos e interesses legalmente protegidos dos cidadãos; antes pelo contrário, as matérias que visa concretamente disciplinar relevam de uma manifesta liberalidade do Município, o que, por natureza, não é suscetível de ser ajustado com o universo potencial de interessados a que se destina, não tendo repercussão negativa ou condicionante sobre direitos e interesses legalmente protegidos dos cidadãos. Por consequência, à luz do atualmente disposto nos arts. 100.º e 101.º do novo Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, encontram-se dispensadas quer a audiência de interessados, quer a consulta pública):
+A Câmara Municipal aprova e propõe para futura aprovação por parte da Assembleia Municipal, de acordo com o que resulta da aplicação conjugada dos artigos 241.º da Constituição da República Portuguesa e ao abrigo do artigo 33.º, n.º 1, alínea k) da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, o seguinte projeto de Regulamento para o Concurso Nacional de Composição [nome] (e que, apesar de se tratar da aprovação de um regulamento municipal, não contempla matéria ou disposições suscetíveis de afetar de modo direto e imediato direitos e interesses legalmente protegidos dos cidadãos; antes pelo contrário, as matérias que visa concretamente disciplinar relevam de uma manifesta liberalidade do Município, o que, por natureza, não é suscetível de ser ajustado com o universo potencial de interessados a que se destina, não tendo repercussão negativa ou condicionante sobre direitos e interesses legalmente protegidos dos cidadãos. Por consequência, à luz do atualmente disposto nos arts. 100.º e 101.º do novo Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, encontram-se dispensadas quer a audiência de interessados, quer a consulta pública):
 
 ###### Artigo 1.º — (Objetivo)
 
-O Município das Lajes do Pico e o Grupo Coral das Lajes do Pico, em parceria com o Centro de Investigação & Informação da Música Portuguesa (CIIMP/MIC.PT), organizam o Concurso Nacional de Composição Coral Manuel Emílio Porto, com o objetivo de promover a criação musical de obras para coro, valorizando, simultaneamente, a literatura portuguesa.
+O Município das Lajes do Pico e o Grupo Coral das Lajes do Pico, em parceria com o Centro de Investigação & Informação da Música Portuguesa (CIIMP/MIC.PT), organizam o Concurso Nacional de Composição [nome], com o objetivo de promover a criação musical de obras para coro, valorizando, simultaneamente, a literatura portuguesa.
 
 ###### Artigo 2.º — (Despacho de abertura de edição)
 
-Para cada edição do Concurso Nacional de Composição Coral Manuel Emílio Porto, compete ao(à) Presidente da Câmara Municipal das Lajes do Pico, ou Vereador com competência na área da cultura, a emissão de despacho contendo, obrigatoriamente, as seguintes indicações:
+Para cada edição do Concurso Nacional de Composição [nome], compete ao(à) Presidente da Câmara Municipal das Lajes do Pico, ou Vereador com competência na área da cultura, a emissão de despacho contendo, obrigatoriamente, as seguintes indicações:
 
 a) Nomeação do Júri, em conformidade com o disposto no artigo 6.º do presente regulamento.
 
@@ -149,7 +151,7 @@ e) Local, data e hora da sessão presencial de entrega dos prémios.
 
 4 - As obras terão que ser inéditas, sendo excluídas todas aquelas que tiverem sido tornadas públicas por qualquer meio, encomendadas por qualquer instituição ou que tenham sido premiadas em qualquer outro concurso nacional ou internacional.
 
-5 - Quaisquer futuras interpretações, edição da partitura ou CD/DVD que contenha a obra vencedora, deverão obrigatoriamente incluir nas notas de programa a menção: Obra vencedora do Concurso Nacional de Composição Coral Manuel Emílio Porto - Câmara Municipal das Lajes do Pico e Grupo Coral das Lajes do Pico.
+5 - Quaisquer futuras interpretações, edição da partitura ou CD/DVD que contenha a obra vencedora, deverão obrigatoriamente incluir nas notas de programa a menção: Obra vencedora do Concurso Nacional de Composição [nome] - Câmara Municipal das Lajes do Pico e Grupo Coral das Lajes do Pico.
 
 6 - A participação neste concurso implica a aceitação de todos os artigos deste regulamento.
 

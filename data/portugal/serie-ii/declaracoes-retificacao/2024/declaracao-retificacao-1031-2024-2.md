@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Por ter saído com inexatidão no Despacho n.º 12611/2024, publicado no Diário da República, 2.ª série, n.º 206, de 23 de outubro de 2024, retifica-se que onde se lê:
 
-«ALF PSI 145020-E Helena Sofia Assis Silva - CPSIFA
+«ALF PSI [número] [nome] - CPSIFA
 
 2 - Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2023.
 
@@ -100,7 +102,7 @@ Por ter saído com inexatidão no Despacho n.º 12611/2024, publicado no Diário
 
 deve ler-se:
 
-«TEN PSI 145020-E Helena Sofia Assis Silva - CPSIFA
+«TEN PSI [número] [nome] - CPSIFA
 
 4 - Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2023.
 

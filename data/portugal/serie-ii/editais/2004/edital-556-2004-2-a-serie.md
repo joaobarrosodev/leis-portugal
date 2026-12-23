@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,12 +146,12 @@ h) Listagem de toda a documentação que acompanha a candidatura.
 
 14 - O júri terá a constituição que a seguir se refere, sendo o presidente substituído nas suas faltas e ou impedimentos pelo 1.º vogal:
 
-Presidente - Prof. Doutor Manuel de Medeiros Silva, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Presidente - Prof. [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Prof. Doutor Moisés Simões Piedade, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Prof. [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Prof. Doutor José Manuel Dores Costa, professor-adjunto da Escola Náutica Infante D. Henrique.
+Prof. [nome], professor-adjunto da Escola Náutica Infante D. Henrique.
 
 20 de Abril de 2004. - O Presidente, Válter Victorino Lemos.

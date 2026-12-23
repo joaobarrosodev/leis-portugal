@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,9 +108,9 @@ A organização interna da CCDR Lisboa e Vale do Tejo, I. P, consta dos estatuto
 
 Pelo [Aviso (extrato) n.º 4787/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/4787-2025-908071090), publicado na 2.ª série do Diário da República de 20 de fevereiro de 2025, este Instituto abriu procedimento concursal para o cargo de direção intermédia de 1.º grau da Unidade de Cultura, procedimento que se encontra concluído, conforme resulta da ata de reunião do júri desse procedimento, datada de 9 de maio de 2025.
 
-Nos termos e com os fundamentos constantes da ata dessa reunião, o júri do procedimento deliberou propor a este Conselho Diretivo, em observância do disposto no artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro na sua atual redação (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos), a designação da Mestre Cristina Alexandra Polena Pacheco, para o cargo de direção intermédia de 1.º grau - Diretor da Unidade de Cultura da CCDR Lisboa e Vale do Tejo, I. P.
+Nos termos e com os fundamentos constantes da ata dessa reunião, o júri do procedimento deliberou propor a este Conselho Diretivo, em observância do disposto no artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro na sua atual redação (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos), a designação da Mestre [nome], para o cargo de direção intermédia de 1.º grau - Diretor da Unidade de Cultura da CCDR Lisboa e Vale do Tejo, I. P.
 
-O Conselho Diretivo, na posse da informação e fundamentação invocada pelo Júri do procedimento, conforme resulta da ata já mencionada, em reunião datada de 30 de junho deliberou por unanimidade, pela designação da Mestre Cristina Alexandra Polena Pacheco, para o cargo de direção intermédia de 1.º grau - Diretor da Unidade de Cultura da CCDR Lisboa e Vale do Tejo, I. P. em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo.
+O Conselho Diretivo, na posse da informação e fundamentação invocada pelo Júri do procedimento, conforme resulta da ata já mencionada, em reunião datada de 30 de junho deliberou por unanimidade, pela designação da Mestre [nome], para o cargo de direção intermédia de 1.º grau - Diretor da Unidade de Cultura da CCDR Lisboa e Vale do Tejo, I. P. em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo.
 
 A presente designação é efetuada em observância do disposto no artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos).
 
@@ -118,18 +120,6 @@ A presente deliberação produz efeitos no dia seguinte à data da sua tomada.
 
 Nota Curricular
 
-Nome: Cristina Alexandra Polena Pacheco
-
-Licenciada em História e Mestre em História Contemporânea pela Faculdade de Letras da Universidade de Lisboa.
-
-Iniciou o seu percurso profissional no Instituto de Cultura e Estudos Sociais, sediado em Cascais, sob direção do Prof. Doutor José Manuel Tengarrinha.
-
-Entre 2005 e 2011 exerceu as funções de Chefe de Gabinete do Presidente da Câmara Municipal de Cascais, sendo presidente Dr. António d’Orey Capucho, tendo acompanhado a execução do programa de projetos estruturantes para a valorização do perímetro turístico e cultural da vila de Cascais, com destaque para o processo conducente à criação da Fundação Paula Rego e à Casa das Histórias Paula Rego, inaugurada em 2009.
-
-De 2011 a 2015 exerceu as funções de Chefe de Divisão de Animação, Promoção e Patrimónios Culturais da Câmara Municipal de Cascais, unidade orgânica que, sucessivamente, foi responsável pela gestão de Museus, Património Histórico-Cultural, Auditórios Municipais, Bibliotecas Municipais, Biblioteca Digital, Rede de Bibliotecas Escolares, Arquivo Municipal, Programação Cultural, Protocolos e Parcerias, Coletividades de Cultura e Recreio e Setor de Apoio à Edição. No âmbito da programação cultural desenvolvida neste mesmo âmbito, coordenou, diretamente ou em parceria, diversos ciclos de conferências, cursos, exposições e projetos de investigação sobre temas de história contemporânea com produção bibliográfica associada.
-
-Entre 2017 e 2023 exerceu funções na Direção-Geral do Património Cultural, no Palácio Nacional da Ajuda, nomeadamente como Chefe de Divisão de Museus, Monumentos, Palácios e Credenciação, onde, entre outras matérias, coordenou a Rede Portuguesa de Museus e a circulação nacional e internacional de bens culturais móveis, tendo ainda participado, entre 2017 e 2019, no processo de investigação e regularização da então denominada Coleção SEC, hoje designada Coleção de Arte Contemporânea do Estado.
-
-É, desde janeiro de 2024, Diretora da Unidade de Cultura da Comissão de Coordenação do Desenvolvimento Regional de Lisboa e Vale do Tejo, I. P., que compreende o exercício de atribuições na área da salvaguarda do património cultural e da investigação e dinamização cultural na circunscrição territorial de Lisboa e Vale do Tejo.
+[…]
 
 319233048

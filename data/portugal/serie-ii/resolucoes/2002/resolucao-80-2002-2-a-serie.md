@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,8 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-10-23T15:11:36Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -104,7 +107,7 @@ Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição, e ao abrigo do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, conjugado com o n.º 10 do artigo 33.º do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro das Cidades, Ordenamento do Território e Ambiente, o engenheiro António dos Santos Aguiar Gouveia para o cargo de coordenador da Acção Integrada de Base Territorial Turismo e Património no Vale do Côa, com o estatuto de encarregado de missão junto do Ministério das Cidades, Ordenamento do Território e Ambiente, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, com as competências definidas no artigo 30.º do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, sendo equiparado, para efeitos remuneratórios, incluindo o abono de despesas de representação, a director de serviços, com um acréscimo de montante equivalente a 30% do total desses valores.
+1 - Nomear, sob proposta do Ministro das Cidades, Ordenamento do Território e Ambiente, o engenheiro [nome] para o cargo de coordenador da Acção Integrada de Base Territorial Turismo e Património no Vale do Côa, com o estatuto de encarregado de missão junto do Ministério das Cidades, Ordenamento do Território e Ambiente, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, com as competências definidas no artigo 30.º do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, sendo equiparado, para efeitos remuneratórios, incluindo o abono de despesas de representação, a director de serviços, com um acréscimo de montante equivalente a 30% do total desses valores.
 
 2 - Fazer corresponder o prazo para a execução da missão do coordenador agora nomeado ao da vigência da respectiva acção integrada, incluindo o período necessário à apresentação do relatório final.
 
@@ -116,62 +119,4 @@ Nos termos da alínea d) do artigo 199.º da Constituição, e ao abrigo do arti
 
 Curriculum vitae
 
-1 - Identificação:
-
-Nome - António dos Santos Aguiar Gouveia;
-
-Filiação - Hermano Joaquim Gouveia e Aida Celeste Aguiar;
-
-Data de nascimento - [data];
-
-Bilhete de identidade n.º [número], de [número], emitido pelo Arquivo de Identificação da Guarda;
-
-Contribuinte fiscal n.º [número];
-
-Estado civil - casado;
-
-Natural e residente em [morada].
-
-2 - Habilitações - bacharel em Agricultura.
-
-3 - Formação complementar:
-
-Curso de auditor do Instituto de Defesa Nacional/94;
-
-Frequência de estudos (ano de 1996) sobre regionalização e desenvolvimento, no Instituto Superior de Ciências Sociais e Políticas, da Universidade Técnica de Lisboa.
-
-4 - Funções/cargos:
-
-Director fabril no Complexo Agro-Industrial do Cachão de 1970 a 1981;
-
-Quadro técnico da Direcção Regional de Agricultura de Trás-os-Montes e Alto Douro;
-
-Zona agrária do Douro Sul;
-
-Vereador da Câmara Municipal de Vila Nova de Foz Côa de 1982 a 1985;
-
-Presidente da Câmara Municipal de Vila Nova de Foz Côa de 1986 a 1998;
-
-Presidente do Agrupamento de Municípios do Douro Superior;
-
-Membro do Concelho da Bacia do Rio Douro;
-
-Membro do conselho consultivo da Comissão de Coordenação da Região Norte (CCRN) (1987-1991);
-
-Membro do conselho geral da Associação Nacional de Municípios Portugueses;
-
-Conselheiro do Conselho Económico e Social, em representação dos municípios portugueses;
-
-Presidente da Assembleia Intermunicipal da Associação de Municípios de Trás-os-Montes e Alto Douro - membro fundador;
-
-Membro do conselho de administração da AMTAD;
-
-Deputado à Assembleia da Republica eleito em 1 de Outubro de 1995;
-
-Membro do conselho directivo da Associação Nacional de Municípios Portugueses (ANMP) (1993-1997);
-
-Presidente do conselho de administração da FOZCÔAINVEST, S. A.;
-
-Presidente da assembleia geral da Santa Casa da Misericórdia de Vila Nova de Foz Côa;
-
-Secretário do conselho geral do Centro de Estudos e Formação Autárquica (CEFA) (1993-1997).
+[…]

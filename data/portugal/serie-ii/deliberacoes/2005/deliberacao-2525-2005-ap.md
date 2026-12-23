@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 2525/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 5 de Maio de 2005, foram ratificados os contratos de trabalho a termo certo, por um período de três meses, com a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Penafiel e Termas de São Vicente, Unidade de Penafiel, em trinta e cinco horas semanais, com as assistentes administrativas abaixo mencionadas:
 
-Maria Conceição Moreira - início em 17 de Fevereiro de 2005.
+[nome] - início em 17 de Fevereiro de 2005.
 
-Sónia Teresa Rocha Cunha Teixeira - início em 17 de Fevereiro de 2005.
+[nome] - início em 17 de Fevereiro de 2005.
 
 31 de Maio de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

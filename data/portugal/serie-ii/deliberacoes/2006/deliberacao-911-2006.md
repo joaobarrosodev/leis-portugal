@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 911/2006
 
-Por deliberação do conselho de administração do Hospital de D. Estefânia de 22 de Maio de 2006, foi autorizado o pedido de regime de acumulação de funções de doze horas semanais com o Hospital de Júlio de Matos a Ana Maria da Silva Almeida, enfermeira graduada do quadro de pessoal do Hospital de D. Estefânia, nos termos do n.º 2 do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção introduzida pelo artigo 8.º do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, com efeitos a 15 de Julho de 2006.
+Por deliberação do conselho de administração do Hospital de D. Estefânia de 22 de Maio de 2006, foi autorizado o pedido de regime de acumulação de funções de doze horas semanais com o Hospital de Júlio de Matos a [nome], enfermeira graduada do quadro de pessoal do Hospital de D. Estefânia, nos termos do n.º 2 do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção introduzida pelo artigo 8.º do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, com efeitos a 15 de Julho de 2006.
 
 25 de Maio de 2006. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

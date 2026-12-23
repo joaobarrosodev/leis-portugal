@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,17 +184,17 @@ b) Experiência como docente.
 
 13 - O júri do concurso terá a seguinte composição:
 
-Presidente - Dr. Luís Manuel Capelo Martins, professor-adjunto da Escola Superior de Enfermagem da Guarda.
+Presidente - Dr. [nome], professor-adjunto da Escola Superior de Enfermagem da Guarda.
 
 Vogais:
 
-1.º Dr. Abílio Madeira Figueiredo, professor-adjunto da Escola Superior de Enfermagem da Guarda.
+1.º Dr. [nome], professor-adjunto da Escola Superior de Enfermagem da Guarda.
 
-2.º Ezequiel Martins Carrondo, professor-adjunto da Escola Superior de Enfermagem da Guarda.
+2.º [nome], professor-adjunto da Escola Superior de Enfermagem da Guarda.
 
 Vogal suplente:
 
-Júlia Maria Correia Coelho Moura, assistente do 2.º triénio da Escola Superior de Enfermagem da Guarda.
+[nome], assistente do 2.º triénio da Escola Superior de Enfermagem da Guarda.
 
 O 1.º vogal efectivo substitui o presidente nas suas faltas e impedimentos.
 

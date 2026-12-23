@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -194,9 +196,9 @@ CF = AC x 70 % + EAC x 30 %
 
 Presidente: Germano António Alves Lopes Bagão;
 
-Vogais efectivos: Carlos Manuel Gomes Vargens, que substitui o presidente nas suas faltas e impedimentos;
+Vogais efectivos: [nome], que substitui o presidente nas suas faltas e impedimentos;
 
-Maria Manuela Neves Costa Cabaça.
+[nome].
 
 Vogais suplentes: Maria Alice Cardeira Machado Batista;
 
@@ -212,9 +214,9 @@ Germano António Alves Lopes Bagão, Presidente do Conselho Executivo;
 
 Vogais efectivos:
 
-Carlos Manuel Gomes Vargens, Coordenador do CNO, que substitui o presidente nas suas faltas e impedimentos;
+[nome], Coordenador do CNO, que substitui o presidente nas suas faltas e impedimentos;
 
-Maria Manuela Neves Costa Cabaça, Chefe de Serviços de Administração Escolar;
+[nome], Chefe de Serviços de Administração Escolar;
 
 Vogais suplentes:
 

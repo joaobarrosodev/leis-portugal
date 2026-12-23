@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,7 +135,7 @@ validation:
 
 A [Resolução do Conselho de Ministros n.º 55-A/2014](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-a-2014-56895581), de 15 de setembro, que aprovou a Estratégia para a Reorganização dos Serviços de Atendimento da Administração Pública (Estratégia), preconiza, entre outras soluções, a concentração dos serviços públicos com presença no território com Lojas de Cidadão, prosseguindo-se esta missão com a [Resolução do Conselho de Ministros n.º 1/2017](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/1-2017-105669749), de 24 de novembro de 2016, que, mantendo o essencial de um conceito com inegável sucesso na aproximação da Administração Pública aos cidadãos, reforça o objetivo do Governo de aprofundar um novo modelo de gestão das Lojas de Cidadão.
 
-A Estratégia tem comportado uma implementação por fases, e que ora se prossegue no Município de Aguiar da Beira, integrado na Comunidade Intermunicipal da Região de Viseu, Dão e Lafões, com a celebração da Adenda ao Protocolo para a Loja de Cidadão de Aguiar da Beira.
+A Estratégia tem comportado uma implementação por fases, e que ora se prossegue no Município de Aguiar da Beira, integrado na Comunidade Intermunicipal da Região de Viseu, [nome], com a celebração da Adenda ao Protocolo para a Loja de Cidadão de Aguiar da Beira.
 
 A adesão às Lojas de Cidadão acarreta poupanças significativas para o erário público, na medida em que se verificará uma substancial redução dos montantes despendidos com rendas, o que se reforça com a celebração da Adenda ao Protocolo, para além de permitir libertar um conjunto de imóveis cuja utilização era, até à data, pouco eficiente.
 

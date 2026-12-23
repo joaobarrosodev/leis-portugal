@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1039737:por
 title: Despacho (extracto) n.º 5008/2008
 short_title: null
-summary: Rescisão do contrato administrativo de provimento do doutor José Justino de Matos Barros Gomes como professor auxiliar
-  convidado
+summary: Rescisão do contrato administrativo de provimento do doutor [nome] como professor auxiliar convidado
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Despacho (extracto) n.º 5008/2008
 
-Por despacho de 3 de Setembro de 2007 do Reitor da Universidade da Beira Interior, foi autorizada a rescisão do Contrato Administrativo de Provimento como Professor Auxiliar Convidado, além quadro de pessoal docente desta Universidade ao Doutor José Justino de Matos Barros Gomes, com efeitos a partir de 23 de Setembro de 2008.
+Por despacho de 3 de Setembro de 2007 do Reitor da Universidade da Beira Interior, foi autorizada a rescisão do Contrato Administrativo de Provimento como Professor Auxiliar Convidado, além quadro de pessoal docente desta Universidade ao Doutor [nome], com efeitos a partir de 23 de Setembro de 2008.
 
 (Não carece de Visto ou Anotação do Tribunal de Contas).
 

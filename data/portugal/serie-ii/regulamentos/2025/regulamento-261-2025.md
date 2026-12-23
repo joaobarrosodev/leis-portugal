@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -588,7 +590,7 @@ c) Rendimento médio mensal do agregado familiar entre 2,5 e 3 vezes o valor do 
 
 ###### Artigo 46.º-E — Nota final
 
-A forma de cálculo da nota final do 1.º ciclo de formação teórico-prática é definida por despacho do Diretor e deve refletir a adequação e o aproveitamento revelados durante toda a atividade formativa do auditor de justiça, incluindo no âmbito de programas internacionais de formação proporcionados no quadro da Rede Europeia de Formação Judiciária, nomeadamente os programas THEMIS e AIAKOS.
+A forma de cálculo da nota final do 1.º ciclo de formação teórico-prática é definida por despacho do Diretor e deve refletir a adequação e o aproveitamento revelados durante toda a atividade formativa do auditor de justiça, incluindo no âmbito de programas internacionais de formação proporcionados no quadro da Rede Europeia de Formação Judiciária, nomeadamente os programas [nome].
 
 ###### Artigo 4.º — Revogação
 
@@ -1134,7 +1136,7 @@ ii) Curso para os tribunais administrativos e fiscais
 
 ###### Artigo 46.º-E — Nota final
 
-A forma de cálculo da nota final do 1.º ciclo de formação teórico-prática é definida por despacho do Diretor e deve refletir a adequação e o aproveitamento revelados durante toda a atividade formativa do auditor de justiça, incluindo no âmbito de programas internacionais de formação proporcionados no quadro da Rede Europeia de Formação Judiciária, nomeadamente os programas THEMIS e AIAKOS.
+A forma de cálculo da nota final do 1.º ciclo de formação teórico-prática é definida por despacho do Diretor e deve refletir a adequação e o aproveitamento revelados durante toda a atividade formativa do auditor de justiça, incluindo no âmbito de programas internacionais de formação proporcionados no quadro da Rede Europeia de Formação Judiciária, nomeadamente os programas [nome].
 
 ###### Artigo 47.º — Sessões
 

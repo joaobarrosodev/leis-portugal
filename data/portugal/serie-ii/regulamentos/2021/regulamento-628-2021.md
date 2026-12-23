@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1232,7 +1234,7 @@ Nos edifícios cujas fachadas apresentem características, arquitetónicas, hist
 
 ###### Artigo 63.º — Bairros de valor patrimonial
 
-1 - As intervenções nos vários bairros existentes no Município de Olhão, com valor patrimonial, tais como: Bairro 28 de Setembro, Bairro de casas económicas de Olhão, Bairro de casas económicas da Horta da Cavalinha, Bairro de casas de pescadores de Olhão e Bairro de casas para pescadores na Fuseta, deverão manter as características arquitetónicas e/ou urbanísticas do edifício ou conjunto edificado originais, de modo a preservar a identidade dos mesmos, nomeadamente ao nível da fachada principal.
+1 - As intervenções nos vários bairros existentes no Município de Olhão, com valor patrimonial, tais como: Bairro 28 de Setembro, Bairro de casas económicas de Olhão, Bairro de casas económicas da [nome], Bairro de casas de pescadores de Olhão e Bairro de casas para pescadores na Fuseta, deverão manter as características arquitetónicas e/ou urbanísticas do edifício ou conjunto edificado originais, de modo a preservar a identidade dos mesmos, nomeadamente ao nível da fachada principal.
 
 2 - De modo a criar melhores condições de habitabilidade, são permitidas ampliações/
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1724/2009
 
-Por lapso dos nossos serviços, foi publicado no [Aviso n.º 12225/2009](https://diariodarepublica.pt/dr/detalhe/aviso/12225-2009-2512691), no Diário da República, 2.ª série, n.º 132 de 10 de Julho de 2009, homologação de contrato de pessoal docente, da professora Lúcia Maria dos Santos Rosa - Grupo 110 - rectifica-se que a docente não é contratada, ficando assim sem efeito a sua publicitação.
+Por lapso dos nossos serviços, foi publicado no [Aviso n.º 12225/2009](https://diariodarepublica.pt/dr/detalhe/aviso/12225-2009-2512691), no Diário da República, 2.ª série, n.º 132 de 10 de Julho de 2009, homologação de contrato de pessoal docente, da professora [nome] - Grupo 110 - rectifica-se que a docente não é contratada, ficando assim sem efeito a sua publicitação.
 
 13 de Julho de 2009. - A Directora, Maria Raquel Marques Ferreira.
 

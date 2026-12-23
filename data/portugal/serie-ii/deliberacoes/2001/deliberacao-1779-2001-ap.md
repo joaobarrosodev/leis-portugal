@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,20 +88,20 @@ Deliberação n.º 1779/2001 - AP. - Por deliberação do conselho de administra
 
 Autorizada a renovação do horário acrescido de quarenta e duas horas semanais, por um período de três meses, com início em 1 de Agosto de 2001, aos seguintes enfermeiros do bloco operatório central:
 
-Albino Martins da Cunha.
+[nome].
 
-Custódia Céu Alves Amorim.
+[nome].
 
-Idalina Maria Ferreira Araújo.
+[nome].
 
-Maria Celeste Fonseca Ferreira.
+[nome].
 
-Maria Inês Magalhães Azevedo Reina Dourado.
+[nome].
 
-Maria Paula Araújo Machado.
+[nome].
 
-Mário Luís Ferreira Santos.
+[nome].
 
-Teresa Jesus Silva Macedo.
+[nome].
 
 30 de Agosto de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

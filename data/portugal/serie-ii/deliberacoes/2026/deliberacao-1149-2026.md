@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ validation:
 
 Nos termos do disposto no n.º 5 do artigo 2.º do [Decreto-Lei n.º 15/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2024-837022978), de 17 de janeiro, torna-se público que, por deliberação do Conselho de Administração da Unidade Local de Saúde da Guarda, E. P. E., datada de 30 de setembro de 2026, foi autorizada a constituição de uma junta médica de recurso de avaliação das incapacidades das pessoas com deficiência (JMAI), com a seguinte constituição:
 
-Presidente: Dr. Pedro José Vicente Leite Filipe Morais, Assistente Graduado Sénior de Saúde Pública da Unidade Local de Saúde de Viseu Dão-Lafões, E. P. E.;
+Presidente: Dr. [nome], Assistente Graduado Sénior de Saúde Pública da Unidade Local de Saúde de Viseu Dão-Lafões, E. P. E.;
 
-1.º Vogal Efetivo: Dr.ª Isabela Maria França e Silva de Almeida, Assistente Graduada Sénior de Saúde Pública da Unidade Local de Saúde de Viseu Dão-Lafões, E. P. E.;
+1.º Vogal Efetivo: Dr.ª [nome], Assistente Graduada Sénior de Saúde Pública da Unidade Local de Saúde de Viseu Dão-Lafões, E. P. E.;
 
-2.º Vogal Efetivo: Dr.ª Sara Raquel Pereira Dias, Assistente Graduada de Saúde Pública da Unidade Local de Saúde de Viseu Dão-Lafões, E. P. E.;
+2.º Vogal Efetivo: Dr.ª [nome], Assistente Graduada de Saúde Pública da Unidade Local de Saúde de Viseu Dão-Lafões, E. P. E.;
 
-1.º Vogal Suplente: Dr.ª Joana de Jesus Cardoso, Assistente Graduada de Saúde Pública da Unidade Local de Saúde de Viseu Dão-Lafões, E. P. E.;
+1.º Vogal Suplente: Dr.ª [nome], Assistente Graduada de Saúde Pública da Unidade Local de Saúde de Viseu Dão-Lafões, E. P. E.;
 
-2.º Vogal Suplente: Dr. Carlos Filipe Lemos Ferreira de Almeida, Assistente de Saúde Pública da Unidade Local de Saúde de Viseu Dão-Lafões, E. P. E..
+2.º Vogal Suplente: Dr. [nome], Assistente de Saúde Pública da Unidade Local de Saúde de Viseu Dão-Lafões, E. P. E..
 
 O Presidente do Júri será substituído, nas suas faltas e impedimentos legais pelo 1.º Vogal Efetivo.
 

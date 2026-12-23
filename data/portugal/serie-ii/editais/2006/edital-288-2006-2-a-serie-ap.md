@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 288/2006 (2.ª série) - AP
 
-Edital n.º 288/2006 (2.ª série) - AP. - José Alberto Pereira, vice-presidente da Câmara Municipal de Tábua, torna público que, ao abrigo do disposto no artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, se encontra submetido à apreciação pública, pelo prazo de 30 dias contados da data da presente publicação, o projecto de regulamento de apoio a pequenas soluções habitacionais.
+Edital n.º 288/2006 (2.ª série) - AP. - [nome], vice-presidente da Câmara Municipal de Tábua, torna público que, ao abrigo do disposto no artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, se encontra submetido à apreciação pública, pelo prazo de 30 dias contados da data da presente publicação, o projecto de regulamento de apoio a pequenas soluções habitacionais.
 
 O projecto de regulamento encontra-se patente ao público no edifício dos Paços do Município, na Divisão de Acção Económica, Social e Cultural, onde poderá ser consultado nas horas de expediente e durante o período de inquérito.
 

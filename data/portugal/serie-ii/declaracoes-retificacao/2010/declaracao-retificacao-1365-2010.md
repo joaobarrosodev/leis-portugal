@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,13 +129,13 @@ Por ter havido lapso na redacção do aviso n.º 11 849/2010, publicado no Diár
 
 Procedimento concursal para provimento na categoria de assistente graduado sénior de medicina física e de reabilitação
 
-1 - Para os devidos efeitos, faz-se público que por despacho do conselho de administração de 27 de Janeiro de 2010, nos termos do n.º 3 do artigo 15.º e do artigo 16.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), de 4 de Agosto, e do Regulamento dos Concursos de Provimento na categoria de Chefe de Serviço da Carreira Médica Hospitalar, aprovado pela [Portaria n.º 177/97](https://diariodarepublica.pt/dr/detalhe/portaria/177-1997-515026) de 11 de Março, se encontra aberto concurso interno geral para ocupação de um posto de trabalho na categoria de assistente graduado sénior de medicina física de reabilitação da carreira médica hospitalar, do mapa de pessoal do Centro de Medicina de Reabilitação da Região Centro - Rovisco Pais, pelo prazo de 20 dias úteis contados a partir desta publicação no Diário da República, em regime de contrato por tempo indeterminado, nos termos do artigo 21.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro.
+1 - Para os devidos efeitos, faz-se público que por despacho do conselho de administração de 27 de Janeiro de 2010, nos termos do n.º 3 do artigo 15.º e do artigo 16.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), de 4 de Agosto, e do Regulamento dos Concursos de Provimento na categoria de Chefe de Serviço da Carreira Médica Hospitalar, aprovado pela [Portaria n.º 177/97](https://diariodarepublica.pt/dr/detalhe/portaria/177-1997-515026) de 11 de Março, se encontra aberto concurso interno geral para ocupação de um posto de trabalho na categoria de assistente graduado sénior de medicina física de reabilitação da carreira médica hospitalar, do mapa de pessoal do Centro de Medicina de Reabilitação da Região Centro - [nome], pelo prazo de 20 dias úteis contados a partir desta publicação no Diário da República, em regime de contrato por tempo indeterminado, nos termos do artigo 21.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro.
 
 2 - Caracterização do concurso - o concurso é interno geral, aberto a todos os médicos possuidores dos respectivos requisitos de admissão e já vinculados à função pública, independentemente do serviço a que pertençam, e é válido para o preenchimento do posto de trabalho posto a concurso, extinguindo-se com o seu preenchimento.
 
 3 - Vencimento - o constante do anexo i do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, alterado pelo [Decreto-Lei n.º 198/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-1997-142516), de 2 de Agosto, [Decreto-Lei n.º 19/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1999-180025), de 27 de Janeiro, e actualização resultante da [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de Dezembro.
 
-4 - Local de trabalho - Centro de Medicina de Reabilitação da Região Centro - Rovisco Pais. O candidato admitido pode vir a prestar serviço não só nesta Instituição mas também noutras instituições com as quais este estabelecimento tenha ou venha a ter acordos ou protocolos de colaboração.
+4 - Local de trabalho - Centro de Medicina de Reabilitação da Região Centro - [nome]. O candidato admitido pode vir a prestar serviço não só nesta Instituição mas também noutras instituições com as quais este estabelecimento tenha ou venha a ter acordos ou protocolos de colaboração.
 
 5 - Requisitos especiais de admissão:
 
@@ -143,11 +145,11 @@ Procedimento concursal para provimento na categoria de assistente graduado séni
 
 6 - Apresentação das candidaturas:
 
-6.1 - Forma - as candidaturas devem ser formalizadas mediante requerimento dirigido ao presidente do conselho de administração do Centro de Medicina de Reabilitação da Região Centro - Rovisco Pais, solicitando a sua admissão ao concurso e entregues no Serviço de Gestão de Recursos Humanos, durante as horas normais de expediente (das 9 às 13 e das 14 às 17 horas) até ao último dia do prazo estabelecido neste aviso, podendo ser enviadas pelo correio, sob registo e com aviso de recepção, considerando-se neste caso apresentadas dentro do prazo se tiverem sido expedidas até ao termo do prazo estabelecido neste aviso.
+6.1 - Forma - as candidaturas devem ser formalizadas mediante requerimento dirigido ao presidente do conselho de administração do Centro de Medicina de Reabilitação da Região Centro - [nome], solicitando a sua admissão ao concurso e entregues no Serviço de Gestão de Recursos Humanos, durante as horas normais de expediente (das 9 às 13 e das 14 às 17 horas) até ao último dia do prazo estabelecido neste aviso, podendo ser enviadas pelo correio, sob registo e com aviso de recepção, considerando-se neste caso apresentadas dentro do prazo se tiverem sido expedidas até ao termo do prazo estabelecido neste aviso.
 
 6.2 - Requerimento a utilizar:
 
-Exmo. Sr. Presidente do Conselho de Administração do Centro de Medicina de Reabilitação da Região Centro - Rovisco Pais:
+Exmo. Sr. Presidente do Conselho de Administração do Centro de Medicina de Reabilitação da Região Centro - [nome]:
 
 ... (nome), nascido(a) a .../.../..., portador(a) do BI n.º..., emitido pelo arquivo de identificação de..., em .../.../..., válido até .../.../..., residente em ...(código postal) ...,telefone (...), a exercer funções como assistente graduado de medicina física de reabilitação no Hospital ..., vem solicitar a V. Ex.ª se digne admiti-lo(a) ao concurso, para assistente graduado sénior de medicina física de reabilitação, conforme aviso de abertura publicado no Diário da República, 2.ª série, de .../.../...
 
@@ -183,23 +185,23 @@ Pede deferimento.
 
 10 - Constituição do júri:
 
-Presidente - Dr. Luís Joaquim Lopes André Rodrigues, assistente graduado sénior de medicina física de reabilitação, dos Hospitais da Universidade de Coimbra, E. P. E.
+Presidente - Dr. [nome], assistente graduado sénior de medicina física de reabilitação, dos Hospitais da Universidade de Coimbra, E. P. E.
 
 Vogais efectivos:
 
-Dr. Fernando Jorge Prior Caldas, assistente graduado sénior de medicina física de reabilitação, do Hospital S. Teotónio, E. P. E.
+Dr. [nome], assistente graduado sénior de medicina física de reabilitação, do Hospital S. Teotónio, E. P. E.
 
-Dr.ª Maria Helena Azevedo Santos Teixeira da Silva, assistente graduada sénior de medicina física de reabilitação do Hospital Espírito Santo.
+Dr.ª [nome], assistente graduada sénior de medicina física de reabilitação do Hospital Espírito Santo.
 
-Dr. Francisco José da Silva Sampaio, assistente graduado sénior de medicina física de reabilitação do Hospital Santa Maria, E. P. E.
+Dr. [nome], assistente graduado sénior de medicina física de reabilitação do Hospital Santa Maria, E. P. E.
 
-Dr.ª Maria João Novais de Sousa Andrade, assistente graduada sénior de medicina física de reabilitação do Centro Hospitalar do Porto.
+Dr.ª [nome], assistente graduada sénior de medicina física de reabilitação do Centro Hospitalar do Porto.
 
 Vogais suplentes:
 
-Dr.ª Maria Acilda Mendes dos Santos, assistente graduada sénior de medicina física de reabilitação do Hospital Infante D. Pedro, E. P. E.
+Dr.ª [nome], assistente graduada sénior de medicina física de reabilitação do Hospital Infante D. Pedro, E. P. E.
 
-Dr.ª Fátima Martins, assistente graduada sénior de medicina física de reabilitação do Hospital de Amarante.
+Dr.ª [nome], assistente graduada sénior de medicina física de reabilitação do Hospital de Amarante.
 
 11 - O prazo começará a ser contado a partir da presente publicação do Diário da República.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Portaria n.º 541/2005 (2.ª série). - 1 - Considerando o disposto no n.º 5 do artigo 15.º, no artigo 26.º e no n.º 2 do artigo 28.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, determino a classificação da peça a seguir identificada como bem de interesse público:
 
-D. Duarte, escultura portuguesa do século XVII;
+[nome], escultura portuguesa do século XVII;
 
 Madeira encarnada e com vestígios de policromia;
 
@@ -107,7 +109,7 @@ Inventário n.º 2473 Esc.;
 
 Inscrição (na base) - "D. DVARTE R. DE";
 
-Escultura de madeira, trabalhada em vulto pleno, retrata o rei D. Duarte, conforme identifica a inscrição relevada na base. O rosto, de recorte ovalado, apresenta-se com bigode, emoldurado por cabeleira de caracóis largos;
+Escultura de madeira, trabalhada em vulto pleno, retrata o rei [nome], conforme identifica a inscrição relevada na base. O rosto, de recorte ovalado, apresenta-se com bigode, emoldurado por cabeleira de caracóis largos;
 
 Representada de pé, com o braço esquerdo dobrado e o direito estendido, a figura olha em frente, para o alto. Traja camisa, túnica, sobretúnica cingida por cinto e manto e calça botas;
 

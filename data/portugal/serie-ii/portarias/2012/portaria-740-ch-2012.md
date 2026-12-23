@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 A Ponte dos Mendes, sobre a ribeira de Alfeijós, é integralmente construída em aparelho de xisto, apresentando tabuleiro estreito, de guardas baixas e frestas dispostas ao nível do solo, assente em dois arcos redondos, com talha-mar central encimado por pequeno vão igualmente rematado em arco redondo.
 
-Esta pequena ponte está situada na região em torno da cidade romana de Abelterium (a atual Alter do Chão), nas proximidades da villa romana da Quinta do Pião e da ponte romana de Vila Formosa, servida por um caminho designado como Via Adriana, em memória da lenda segundo a qual o local teria sido visitado pelo Imperador Adriano durante a sua estadia na Lusitânia. Apesar destas circunstâncias, e sendo embora possível que as suas fundações datem do período romano, o aparelho arquitetónico visível parece indicar que a ponte tenha sido pelo menos reerguida na Idade Média, e novamente intervencionada na época moderna.
+Esta pequena ponte está situada na região em torno da cidade romana de Abelterium (a atual Alter do Chão), nas proximidades da villa romana da Quinta do Pião e da ponte romana de Vila Formosa, servida por um caminho designado como [nome], em memória da lenda segundo a qual o local teria sido visitado pelo [nome] durante a sua estadia na Lusitânia. Apesar destas circunstâncias, e sendo embora possível que as suas fundações datem do período romano, o aparelho arquitetónico visível parece indicar que a ponte tenha sido pelo menos reerguida na Idade Média, e novamente intervencionada na época moderna.
 
 A classificação da Ponte dos Mendes reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao valor estético, técnico e material intrínseco do bem, à sua conceção arquitetónica e paisagística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva, às circunstâncias suscetíveis de acarretarem diminuição ou perda da sua perenidade.
 

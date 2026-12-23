@@ -3,10 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1009134424:por
 title: Deliberação n.º 48/2026
 short_title: null
-summary: Delegação de competências nos vice-reitores e pró-reitores, Doutor António José Braga Osório Gomes Salgado, Prof.ª
-  Doutora Cristina Manuela Araújo Dias, Prof. Doutor João Manuel Cardoso Rosas, Prof. Doutor Nuno Filipe Silva Fernandes Castro,
-  Prof. Doutor Raul Manuel Esteves Sousa Fangueiro, Prof.ª Doutora Lígia Raquel Marona Rodrigues, Prof. Doutor Tiago Filipe
-  Silva Miranda, Prof.ª Doutora Sandra Dias Fernandes e Doutor Carlos Alberto da Fonte Videira.
+summary: Delegação de competências nos vice-reitores e pró-reitores, Doutor [nome], Prof.ª [nome], Prof. [nome], Prof. [nome],
+  Prof. [nome], Prof.ª [nome], Prof. [nome], Prof.ª [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -28,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,15 +113,15 @@ Professor Doutor João Manuel Cardoso Rosas, Vice-Reitor para a Cultura, Inclus�
 
 Professor Doutor Nuno Filipe Silva Fernandes Castro, Vice-Reitor para a Modernização Institucional;
 
-Professor Doutor Raul Manuel Esteves Sousa Fangueiro, Pró-Reitor para a Inovação, Empreendedorismo e Transferência de Conhecimento;
+Professor Doutor [nome], Pró-Reitor para a Inovação, Empreendedorismo e Transferência de Conhecimento;
 
-Professora Doutora Lígia Raquel Marona Rodrigues, Pró-Reitora para as Pessoas, Planeamento e Qualidade;
+Professora [nome], Pró-Reitora para as Pessoas, Planeamento e Qualidade;
 
 Professor Doutor Tiago Filipe Silva Miranda, Pró-Reitor para a Sustentabilidade e Infraestruturas Físicas;
 
-Professora Doutora Sandra Dias Fernandes, Pró-Reitora para a Cooperação Internacional;
+Professora [nome], Pró-Reitora para a Cooperação Internacional;
 
-Doutor Carlos Alberto da Fonte Videira, Pró-Reitor para a Participação Universitária e Ligação ao Território;
+Doutor [nome], Pró-Reitor para a Participação Universitária e Ligação ao Território;
 
 no âmbito dos respetivos pelouros, a competência para prática dos atos a seguir indicados:
 

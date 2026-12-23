@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 360/2003. - Por deliberação de 12 de Fevereiro de 2003 do conselho directivo:
 
-Pedro Lopes, auxiliar de acção educativa do quadro distrital de vinculação de Lisboa, afecto à Escola Secundária de Miraflores - nomeado, precedendo concurso, provisoriamente, em comissão de serviço, pelo período de um ano, findo o qual a nomeação se converterá automaticamente em definitiva, na categoria de auxiliar administrativo, da carreira de auxiliar administrativo, do grupo de pessoal auxiliar, do quadro de pessoal deste Centro Nacional, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de acção educativa do quadro distrital de vinculação de Lisboa, afecto à Escola Secundária de Miraflores - nomeado, precedendo concurso, provisoriamente, em comissão de serviço, pelo período de um ano, findo o qual a nomeação se converterá automaticamente em definitiva, na categoria de auxiliar administrativo, da carreira de auxiliar administrativo, do grupo de pessoal auxiliar, do quadro de pessoal deste Centro Nacional, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de Fevereiro de 2003. - A Chefe de Divisão do Gabinete de Gestão de Pessoal, Maria Vitória Costa.

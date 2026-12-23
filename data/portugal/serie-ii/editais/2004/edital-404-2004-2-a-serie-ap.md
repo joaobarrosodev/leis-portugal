@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Edital n.º 404/2004 (2.ª série) - AP. - Alberto Afonso Souto de Miranda, presidente da Câmara Municipal de Aveiro:
 
-Faz público, nos termos e para efeitos do n.º 4 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, na sua redacção actual, que se encontra aberto o período de discussão pública, a partir do 10.º dia a contar da data da presente publicação e pelo período mínimo de 22 dias, o Plano de Pormenor do Parque (Estádio Mário Duarte).
+Faz público, nos termos e para efeitos do n.º 4 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, na sua redacção actual, que se encontra aberto o período de discussão pública, a partir do 10.º dia a contar da data da presente publicação e pelo período mínimo de 22 dias, o Plano de Pormenor do Parque (Estádio [nome]).
 
 Durante este período a proposta acompanhada do parecer da comissão de coordenação e desenvolvimento regional e dos demais pareceres emitidos, encontra-se disponível, para consulta, no edifício dos Paços do Concelho, sito na Praça da República, no Departamento de Desenvolvimento e Planeamento Territorial - DDPT, sito no Centro Cultural e de Congressos de Aveiro (Cais da Fonte Nova), e no edifício da Junta de Freguesia da Glória, sito na Rua do Dr. Mário Sacramento, e ainda na página electrónica da CMA (www.cm-aveiro.pt).
 

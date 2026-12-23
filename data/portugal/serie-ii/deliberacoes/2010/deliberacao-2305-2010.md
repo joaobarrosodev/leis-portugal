@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,15 +120,15 @@ Determina-se:
 
 3 - Para a condução do procedimento, nos termos do artigo 67.º do CCP, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, a designação do seguinte Júri:
 
-Dr.ª Maria Gabriela Cunha Baptista Rodrigues da Fonseca (Presidente);
+Dr.ª [nome] (Presidente);
 
-Dr. Bruno Alberto Vieira Fernandes (1.º Vogal Efectivo);
+Dr. [nome] (1.º Vogal Efectivo);
 
-Eng.º Carlos Fernando Teixeira Marques Marinho (2.º Vogal Efectivo);
+Eng.º [nome] (2.º Vogal Efectivo);
 
-Dr.ª Teresa Maria Borges Palmeira (Vogal Suplente);
+Dr.ª [nome] (Vogal Suplente);
 
-Eng.ª Ana Raquel Rodrigues Almeida (Vogal Suplente).
+Eng.ª [nome] (Vogal Suplente).
 
 Nas falhas ou impedimentos o Presidente do Júri é substituído pelo 1.º Vogal Efectivo.
 
@@ -136,7 +138,7 @@ Nas falhas ou impedimentos o Presidente do Júri é substituído pelo 1.º Vogal
 
 Costeira Empreiteiros, Sociedade de Construções SA;
 
-Lúcio da Silva Azevedo & Filhos, SA;
+[nome] & Filhos, SA;
 
 Britalar. Sociedade de Construções, S. A.
 

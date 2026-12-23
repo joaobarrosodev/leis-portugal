@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:183000885:por
 title: Despacho (extrato) n.º 5412/2022
 short_title: null
-summary: Autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com o Doutor Paulo Jorge
-  dos Santos Sousa
+summary: Autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com o Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Despacho (extrato) n.º 5412/2022
 
-Por despacho de 8 de abril de 2022, do Reitor da Universidade Nova de Lisboa, foi autorizada a celebração do Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, e em regime de tenure, do Doutor Paulo Jorge dos Santos Sousa na categoria de Professor Associado com agregação, na Área Disciplinar de Organizações de Saúde, do mapa de pessoal da Escola Nacional de Saúde Pública, na sequência de procedimento concursal, com efeitos ao despacho reitoral, sendo remunerado pelo 1.º escalão, índice 245, constante do [Decreto-Lei n.º 408/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/408-1989-673395), de 18 de novembro, na redação atualmente em vigor. (Não carece de visto do Tribunal de Contas. Não são devidos emolumentos.)
+Por despacho de 8 de abril de 2022, do Reitor da Universidade Nova de Lisboa, foi autorizada a celebração do Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, e em regime de tenure, do Doutor [nome] na categoria de Professor Associado com agregação, na Área Disciplinar de Organizações de Saúde, do mapa de pessoal da Escola Nacional de Saúde Pública, na sequência de procedimento concursal, com efeitos ao despacho reitoral, sendo remunerado pelo 1.º escalão, índice 245, constante do [Decreto-Lei n.º 408/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/408-1989-673395), de 18 de novembro, na redação atualmente em vigor. (Não carece de visto do Tribunal de Contas. Não são devidos emolumentos.)
 
 27 de abril de 2022. - O Subdiretor, Prof. Doutor Rui Manuel Candeias Santana.
 

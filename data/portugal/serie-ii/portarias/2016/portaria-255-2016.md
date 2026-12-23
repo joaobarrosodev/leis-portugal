@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:75222153:por
 title: Portaria n.º 255/2016
 short_title: null
-summary: Fixa a zona especial de proteção da Igreja de Nossa Senhora da Conceição da Ulgueira, no Largo da Igreja, Ulgueira,
-  freguesia de Colares, concelho de Sintra, distrito de Lisboa, classificada como monumento de interesse público pela Portaria
-  n.º 740-FJ/2012, publicada no Diário da República, 2.ª série, n.º 252 (suplemento), de 31 de dezembro
+summary: Fixa a zona especial de proteção da Igreja de Nossa Senhora da [nome], no Largo da Igreja, Ulgueira, freguesia de
+  Colares, concelho de Sintra, distrito de Lisboa, classificada como monumento de interesse público pela Portaria n.º 740-FJ/2012,
+  publicada no Diário da República, 2.ª série, n.º 252 (suplemento), de 31 de dezembro
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Portaria n.º 255/2016
 
-A Igreja de Nossa Senhora da Conceição da Ulgueira encontra-se classificada como monumento de interesse público, conforme [Portaria n.º 740-FJ/2012](https://diariodarepublica.pt/dr/detalhe/portaria/740-fj-2012-1810350), publicada no Diário da República, 2.ª série, n.º 252 (suplemento), de 31 de dezembro.
+A Igreja de Nossa Senhora da [nome] encontra-se classificada como monumento de interesse público, conforme [Portaria n.º 740-FJ/2012](https://diariodarepublica.pt/dr/detalhe/portaria/740-fj-2012-1810350), publicada no Diário da República, 2.ª série, n.º 252 (suplemento), de 31 de dezembro.
 
 Embora algo descaracterizada por uma campanha de obras setecentista, a igreja maneirista de Nossa Senhora da Conceição da Ulgueira ainda ostenta na fachada um magnífico portal de programa erudito datável de meados do século xvi. No seu interior destaca-se a decoração azulejar e o retábulo da capela-mor, já de finais do século xviii.
 
@@ -122,7 +124,7 @@ Ao abrigo do disposto no n.º 2 do artigo 43.º da [Lei n.º 107/2001](https://d
 
 ###### Artigo único — Zona especial de proteção
 
-1 - É fixada a zona especial de proteção da Igreja de Nossa Senhora da Conceição da Ulgueira, no Largo da Igreja, Ulgueira, freguesia de Colares, concelho de Sintra, distrito de Lisboa, classificada como monumento de interesse público pela [Portaria n.º 740-FJ/2012](https://diariodarepublica.pt/dr/detalhe/portaria/740-fj-2012-1810350), publicada no Diário da República, 2.ª série, n.º 252 (suplemento), de 31 de dezembro, conforme plantas constantes do Anexo I e do Anexo II à presente portaria, da qual fazem parte integrante.
+1 - É fixada a zona especial de proteção da Igreja de Nossa Senhora da [nome], no Largo da Igreja, Ulgueira, freguesia de Colares, concelho de Sintra, distrito de Lisboa, classificada como monumento de interesse público pela [Portaria n.º 740-FJ/2012](https://diariodarepublica.pt/dr/detalhe/portaria/740-fj-2012-1810350), publicada no Diário da República, 2.ª série, n.º 252 (suplemento), de 31 de dezembro, conforme plantas constantes do Anexo I e do Anexo II à presente portaria, da qual fazem parte integrante.
 
 2 - Nos termos do n.º 1 do artigo 43.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, alterado pelos Decretos-Leis n.os 115/2011, de 5 de dezembro, e n.º 265/2012, de 28 de dezembro, são fixadas as seguintes restrições:
 

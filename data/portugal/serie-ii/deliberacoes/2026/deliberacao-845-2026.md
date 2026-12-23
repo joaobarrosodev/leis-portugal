@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Considerando que, ao abrigo do n.º 7 do artigo 1.º daqueles Estatutos, foi cri
 
 Considerando que o cargo de Coordenador do referido Núcleo se encontra vago e que importa assegurar a continuidade da respetiva direção e o regular funcionamento da unidade orgânica até ao respetivo provimento definitivo;
 
-Ao abrigo do disposto nos artigos 20.º, n.º 1, e 27.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado (doravante EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, conjugados com o disposto no n.º 7 do artigo 1.º e no n.º 3 do artigo 2.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 216/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/216-2026-1119818250), de 12 de maio, o Conselho Diretivo delibera designar, em regime de substituição, o Eng.º Hélder António Carvalho Sousa para o cargo de Coordenador do Núcleo de Valorização e Conservação Patrimonial, cargo de direção intermédia de 3.º grau, integrado no Departamento de Serviços Partilhados, com efeitos a 13 de maio de 2026.
+Ao abrigo do disposto nos artigos 20.º, n.º 1, e 27.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado (doravante EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, conjugados com o disposto no n.º 7 do artigo 1.º e no n.º 3 do artigo 2.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 216/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/216-2026-1119818250), de 12 de maio, o Conselho Diretivo delibera designar, em regime de substituição, o Eng.º [nome] para o cargo de Coordenador do Núcleo de Valorização e Conservação Patrimonial, cargo de direção intermédia de 3.º grau, integrado no Departamento de Serviços Partilhados, com efeitos a 13 de maio de 2026.
 
 Nos termos do n.º 3 do artigo 31.º do EPD, o designado fica autorizado a optar pela remuneração correspondente à categoria de origem.
 
@@ -112,14 +114,6 @@ A nota curricular do designado é publicada em anexo à presente deliberação, 
 
 Nota Curricular
 
-Hélder António Carvalho Sousa é licenciado em Engenharia Mecânica pelo Instituto Superior de Engenharia de Lisboa.
-
-Integra a carreira e categoria de técnico superior da Casa Pia de Lisboa, I. P., desde 17 de janeiro de 2011, na sequência de procedimento concursal para constituição de vínculo de emprego público por tempo indeterminado. Desde então, exerce funções na área da engenharia, manutenção e gestão do património edificado.
-
-Desde 1 de setembro de 2022 exerce as funções de Coordenador da Equipa Multidisciplinar de Obras da Casa Pia de Lisboa, I. P., assegurando a coordenação técnica das intervenções de manutenção, conservação, reabilitação e valorização do património imobiliário, bem como o planeamento, acompanhamento e fiscalização de empreitadas, a gestão técnica de edifícios e instalações e a coordenação de equipas multidisciplinares.
-
-É especialista em Qualidade do Ar Interior (QAI), Técnico de Instalação e Manutenção de nível III (TIM III), projetista de Segurança Contra Incêndio em Edifícios (SCIE) para as 3.ª e 4.ª categorias de risco e projetista de redes de gás.
-
-Ao longo do seu percurso profissional adquiriu experiência nas áreas da gestão técnica de edifícios, manutenção de instalações e equipamentos, manutenção de postos de transformação de energia, gestão e acompanhamento de contratos de manutenção, coordenação e fiscalização de obras, planeamento de intervenções técnicas e implementação de soluções orientadas para a conservação, segurança, eficiência energética e sustentabilidade do património edificado.
+[…]
 
 320023932

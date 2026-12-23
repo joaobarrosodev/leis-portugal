@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de Retificação n.º 862/2026/2
 
-Por delegação de competências do presidente da Câmara, efetuada ao abrigo do n.º 2 do artigo 36.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, conferida pelo Despacho n.º 31/P/2025, de 20 de novembro, e pelo Despacho n.º 45/P/2025, de 29 de dezembro (publicados no Boletim Municipal, respetivamente nas separatas n.os 34, de 5 de dezembro de 2025, e 2, de 20 de janeiro de 2026), e para os devidos efeitos, procede-se à retificação do [Aviso n.º 3382/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/3382-2026-1049508947), publicado no Diário da República, 2.ª série, n.º 32, de 16 de fevereiro de 2026, relativo à designação de Ana Cristina de Almeida Claro, técnica superior para o exercício do cargo de chefe da Divisão de Remunerações e Cadastro (DRC).
+Por delegação de competências do presidente da Câmara, efetuada ao abrigo do n.º 2 do artigo 36.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, conferida pelo Despacho n.º 31/P/2025, de 20 de novembro, e pelo Despacho n.º 45/P/2025, de 29 de dezembro (publicados no Boletim Municipal, respetivamente nas separatas n.os 34, de 5 de dezembro de 2025, e 2, de 20 de janeiro de 2026), e para os devidos efeitos, procede-se à retificação do [Aviso n.º 3382/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/3382-2026-1049508947), publicado no Diário da República, 2.ª série, n.º 32, de 16 de fevereiro de 2026, relativo à designação de [nome], técnica superior para o exercício do cargo de chefe da Divisão de Remunerações e Cadastro (DRC).
 
 Assim, onde se lê:
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1574730:por
 title: Portaria n.º 896/2010
 short_title: null
-summary: Promoção ao posto de MAJ dos CAP TMI 042210-L, Carlos Francisco Afonso, e do CAP TMI 057170-K, Adelino Alves
+summary: Promoção ao posto de MAJ dos CAP TMI [número], [nome], e do CAP TMI [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ Quadro de Oficiais TMI
 
 Major:
 
-CAP TMI Q 042210-L Carlos Francisco Afonso DI
+CAP TMI Q [número] [nome]
 
-CAP TMI Q 057170-K Adelino Alves DI
+CAP TMI Q [número] [nome]
 
 Preenchem vagas em aberto previstas no Despacho do CEMFA n.º 68/2010, de 27 de Setembro.
 
@@ -106,6 +108,6 @@ Contam a antiguidade e os efeitos administrativos desde 01OUT2010.
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14OUT.
 
-Alfragide, 1 de Outubro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, MGEN/PILAV.
+Alfragide, 1 de Outubro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], MGEN/PILAV.
 
 203974682

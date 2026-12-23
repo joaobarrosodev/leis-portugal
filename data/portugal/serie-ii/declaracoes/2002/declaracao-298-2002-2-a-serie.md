@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 298/2002 (2.ª série)
 
-Declaração n.º 298/2002 (2.ª série). - Torna-se público que, por despacho do subdirector-geral de 11 de Setembro de 2002, foi registada a alteração ao Plano de Urbanização da Zona Envolvente da Via 8, no município de Vila Nova de Gaia.
+Declaração n.º 298/2002 (2.ª série). - Torna-se público que, por despacho do subdirector-geral de 11 de Setembro de 2002, foi registada a alteração ao Plano de Urbanização [morada], no município de Vila Nova de Gaia.
 
 Trata-se de uma alteração sujeita a regime simplificado, enquadrável na alínea a) do n.º 2 do artigo 97.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, publicando-se em anexo a esta declaração, nos termos da alínea c) do n.º 3 do artigo 148.º do mesmo diploma, a deliberação da Assembleia Municipal de Vila Nova de Gaia de 7 de Março de 2002, que aprovou a alteração e ainda o n.º 1.4 do artigo 20.º e o artigo 28.º do Regulamento alterado.
 
@@ -97,15 +99,15 @@ A alteração foi registada com o n.º 01.13.17.00/01.02-PU/A, em 17 de Setembro
 
 Acta da Assembleia Municipal de Vila Nova de Gaia de 7 de Março de 2002
 
-Aos sete dias do mês de Março de 2002, pelas 9 horas e 20 minutos, teve lugar a 2.ª reunião da sessão ordinária da Assembleia Municipal de Vila Nova de Gaia, iniciada em 21 de Fevereiro de 2002, tendo decorrido na sua sede sita à Rua do General Torres, 1141, desta cidade, presidida pelo Dr. Sílvio Rui Neves Correia Gonçalves Cervan. Integraram e constituíram ainda a mesa o 1.º secretário, Dr. Mário Rui do Carmo Matos, e a 2.ª secretária, Dr.ª Lígia Carla Louro Correia.
+Aos sete dias do mês de Março de 2002, pelas 9 horas e 20 minutos, teve lugar a 2.ª reunião da sessão ordinária da Assembleia Municipal de Vila Nova de Gaia, iniciada em 21 de Fevereiro de 2002, tendo decorrido na sua sede sita à Rua do General Torres, 1141, desta cidade, presidida pelo Dr. [nome]. Integraram e constituíram ainda a mesa o 1.º secretário, Dr. [nome], e a 2.ª secretária, Dr.ª [nome].
 
-Ponto 3.22 - Discussão e votação da alteração sujeita ao regime simplificado do Plano de Urbanização da Zona Envolvente da Via 8.
+Ponto 3.22 - Discussão e votação da alteração sujeita ao regime simplificado do Plano de Urbanização [morada].
 
 O Sr. Presidente da Mesa concedeu a palavra aos Srs. Deputados inscritos.
 
-O Sr. Deputado Dr. Joaquim Sá (PS) pediu a palavra para lembrar que o seu partido não vai abandonar a sala como fizeram os deputados do PSD quando se discutiu pela primeira vez a questão da Via 8.
+O Sr. Deputado Dr. [nome] (PS) pediu a palavra para lembrar que o seu partido não vai abandonar a sala como fizeram os deputados do PSD quando se discutiu pela primeira vez a questão da Via 8.
 
-O Sr. Deputado Dr. Abílio Rocha (PSD), discordando com a intervenção anterior, esclareceu que o PSD não abandonou a discussão sobre a Via 8, mas absteve-se na votação.
+O Sr. Deputado Dr. [nome] (PSD), discordando com a intervenção anterior, esclareceu que o PSD não abandonou a discussão sobre a Via 8, mas absteve-se na votação.
 
 Não havendo mais ninguém inscrito, o Sr. Presidente da Mesa colocou à votação o ponto 3.22 da ordem de trabalhos.
 

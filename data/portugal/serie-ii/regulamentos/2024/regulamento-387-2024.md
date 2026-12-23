@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -220,7 +222,7 @@ c) Que, independentemente da condição económica prevista na alínea c) do n.�
 
 ###### Artigo 10.º — Processo de Candidatura
 
-1 - As candidaturas poderão ser formalizadas a todo o tempo, no Centro de Atendimento Social Integrado (CASI) do Marco de Canaveses situado no edifício Marco Forum XXI, na Rua Dr. Francisco Sá Carneiro, Marco de Canaveses.
+1 - As candidaturas poderão ser formalizadas a todo o tempo, no Centro de Atendimento Social Integrado (CASI) do Marco de Canaveses situado no edifício [nome], na Rua Dr. Francisco Sá Carneiro, Marco de Canaveses.
 
 2 - O pedido de apoio é, de caráter confidencial e dirigido ao/à Presidente da Câmara, por escrito, em Requerimento para o efeito, onde conste o apoio pretendido e os fundamentos que o suportam, bem como os elementos de prova, referentes ao requerente e restantes elementos do agregado familiar, tais como:
 

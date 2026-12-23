@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,22 +87,22 @@ validation:
 
 Manda S. Ex.ª o Chefe de Estado-Maior do Exército promover ao Posto de Alferes desde 14 de Abril de 2009, nos termos da alínea a) do n.º. 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-ASP RC NIM 04677100 António Abel Nunes de Bessa - RTransp;
+ASP RC NIM [número] [nome] - RTransp;
 
-ASP RC NIM 05813799 Maria Isabel dos Santos Joaquim -RTransp;
+ASP RC NIM [número] [nome] -RTransp;
 
-ASP RC NIM 02879400 Marco Alexandre Ireia Parrulas - UnAp/CmdOp;
+ASP RC NIM [número] [nome] - UnAp/CmdOp;
 
-ASP RC NIM 09466200 Sónia Mendes Von Doellinger - RA 5;
+ASP RC NIM [número] [nome] - RA 5;
 
-ASP RC NIM 09820098 Alice Maria Pereira Arantes - RA 5;
+ASP RC NIM [número] [nome] - RA 5;
 
-ASP RC NIM 04485202 Sofia Joaquina Ferreira Mendes - UnAp/CmdPess;
+ASP RC NIM [número] [nome] - UnAp/CmdPess;
 
-ASP RC NIM 12669300 Tiago Corte Real da Silva Bispo - EPI;
+ASP RC NIM [número] [nome] - EPI;
 
-ASP RC NIM 01621699 Wagner Sousa Pereira Gomes - RL 2.
+ASP RC NIM [número] [nome] - RL 2.
 
-17 de Junho de 2009. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+17 de Junho de 2009. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.
 
 202111761

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,11 +122,11 @@ Considerando que, nos termos do artigo 26.º da [Lei n.º 67/2013](https://diari
 
 Considerando que, através do [Despacho n.º 9102/2017](https://diariodarepublica.pt/dr/detalhe/despacho/9102-2017-108315003), de 9 de outubro, publicado no Diário da República, 2.ª série, n.º 200, de 17 de outubro, retificado pela [Declaração de Retificação n.º 721/2017](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/721-2017-114081095), de 17 de outubro, publicada no Diário da República, 2.ª série, n.º 204, de 23 de outubro, foram designados os três membros que compõem a referida comissão.
 
-Considerando a renúncia ao cargo do Professor Doutor Rui Manuel Lopes Nunes, designado membro da comissão de vencimentos da ERS, através da [Deliberação n.º 808/2019](https://diariodarepublica.pt/dr/detalhe/deliberacao/808-2019-123407788), de 14 de fevereiro, publicada no Diário da República, 2.ª série, n.º 139, de 23 de julho, cumpre à ERS indicar um membro, que tenha preferencialmente exercido um cargo num dos órgãos da ERS.
+Considerando a renúncia ao cargo do Professor Doutor [nome], designado membro da comissão de vencimentos da ERS, através da [Deliberação n.º [número]](https://diariodarepublica.pt/dr/detalhe/deliberacao/808-2019-123407788), de 14 de fevereiro, publicada no Diário da República, 2.ª série, n.º 139, de 23 de julho, cumpre à ERS indicar um membro, que tenha preferencialmente exercido um cargo num dos órgãos da ERS.
 
 Nos termos e ao abrigo da alínea c) do n.º 2 do artigo 26.º da [Lei n.º 67/2013](https://diariodarepublica.pt/dr/detalhe/lei/67-2013-499499), de 28 de agosto, alterada pela [Lei n.º 12/2017](https://diariodarepublica.pt/dr/detalhe/lei/12-2017-106955049), de 2 de maio, pela [Lei n.º 71/2018](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), de 31 de dezembro, e pela [Lei n.º 75-B/2020](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), de 31 de dezembro, o Conselho de Administração da ERS determina que:
 
-1 - É indicado membro da comissão de vencimentos o Professor Doutor Pedro Luís de Oliveira Martins Pita Barros.
+1 - É indicado membro da comissão de vencimentos o Professor Doutor [nome].
 
 O referido membro da comissão de vencimentos não será remunerado nem terá direito a qualquer outra vantagem ou regalia, conforme previsto no n.º 6 do artigo 26.º da [Lei n.º 67/2013](https://diariodarepublica.pt/dr/detalhe/lei/67-2013-499499), de 28 de agosto, alterada pela [Lei n.º 12/2017](https://diariodarepublica.pt/dr/detalhe/lei/12-2017-106955049), de 2 de maio, pela [Lei n.º 71/2018](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), de 31 de dezembro, e pela [Lei n.º 75-B/2020](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), de 31 de dezembro.
 

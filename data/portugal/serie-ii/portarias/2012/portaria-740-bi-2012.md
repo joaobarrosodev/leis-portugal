@@ -29,7 +29,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ validation:
 
 As duas primeiras décadas do século XX assistem ao surgimento de uma nova malha urbana na Avenida da República, antiga Avenida Ressano Garcia, fruto dos anseios de uma burguesia que pretendia aliar ao conforto uma estética nostálgica alusiva às construções oitocentistas, plasmada nos palacetes ou nos primeiros prédios de arrendamento que começavam a despontar neste eixo da capital, caso dos dois edifícios aqui considerados.
 
-O edifício sito na Avenida da República, 95 a 95-A, é uma interessante obra residencial da autoria do construtor Joaquim dos Santos, segundo traça de autor desconhecido que remonta a 1911 (datando de 1909 a aprovação camarária do projeto). Trata-se de um harmonioso edifício de estilo eclético, com planta longitudinal vazada por pequeno saguão no lado norte, apresentando volumetria paralelepipédica desenvolvida na fachada de cinco pisos com remate em platibanda e cobertura de telhado a duas águas.
+O edifício sito na Avenida da República, 95 a 95-A, é uma interessante obra residencial da autoria do construtor [nome], segundo traça de autor desconhecido que remonta a 1911 (datando de 1909 a aprovação camarária do projeto). Trata-se de um harmonioso edifício de estilo eclético, com planta longitudinal vazada por pequeno saguão no lado norte, apresentando volumetria paralelepipédica desenvolvida na fachada de cinco pisos com remate em platibanda e cobertura de telhado a duas águas.
 
-O edifício sito na Avenida da República, 97 a 97-C, atualmente classificado como imóvel de interesse municipal, é igualmente uma obra de caráter residencial, esta devida ao construtor Bernardino Lopes, segundo traça de autor desconhecido que remonta a 1920. A planta retangular com volumes articulados dá forma a um edifício elegante, com corpo destacado em forma de torreão coroado de alto coruchéu. A balaustrada dinâmica, a utilização do arco abatido ultrapassado, as janelas-frestas de gosto revivalista e a geral assimetria dos volumes mostram características híbridas entre o espírito neoclássico e a arquitetura Arte Nova, notando-se ainda no remate, de frontão triangular e tímpano lavrado, características de uma intervenção ulterior.
+O edifício sito na Avenida da República, 97 a 97-C, atualmente classificado como imóvel de interesse municipal, é igualmente uma obra de caráter residencial, esta devida ao construtor [nome], segundo traça de autor desconhecido que remonta a 1920. A planta retangular com volumes articulados dá forma a um edifício elegante, com corpo destacado em forma de torreão coroado de alto coruchéu. A balaustrada dinâmica, a utilização do arco abatido ultrapassado, as janelas-frestas de gosto revivalista e a geral assimetria dos volumes mostram características híbridas entre o espírito neoclássico e a arquitetura Arte Nova, notando-se ainda no remate, de frontão triangular e tímpano lavrado, características de uma intervenção ulterior.
 
 A classificação do Edifício sito na Avenida da República, 95 a 95-A, e a reclassificação do Edifício sito na Avenida da República, 97 a 97-C, refletem os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o caráter matricial do bem; o génio do respetivo criador; o seu valor estético, técnico e material intrínseco; a sua conceção arquitetónica e urbanística; a sua importância do ponto de vista da investigação histórica ou científica.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Delegação de poderes
 
-O Conselho de Administração da Comissão do Mercado de Valores Mobiliários (CMVM) deliberou, em reunião de 25 de junho de 2026, delegar, nos termos da alínea j) do artigo 12.º e do n.º 1 do artigo 14.º dos Estatutos da CMVM, aprovados pelo [Decreto-Lei n.º 5/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), de 8 de janeiro, na sua última redação, conjugados com o n.º 1 do artigo 44.º do Código do Procedimento Administrativo, no Doutor José Carlos Fernandes de Azevedo Pereira e na Dra. Teresa Maria Pereira Gil, ambos Vogais do Conselho de Administração da CMVM, o poder de, em conjunto e por unanimidade, autorizar a aplicação/desaplicação de excedentes de tesouraria em Certificados Especiais de Dívida de Curto Prazo (CEDIC), emitidos pelo Instituto de Gestão do Crédito Público (IGCP), até ao limite de 10 milhões de euros.
+O Conselho de Administração da Comissão do Mercado de Valores Mobiliários (CMVM) deliberou, em reunião de 25 de junho de 2026, delegar, nos termos da alínea j) do artigo 12.º e do n.º 1 do artigo 14.º dos Estatutos da CMVM, aprovados pelo [Decreto-Lei n.º 5/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), de 8 de janeiro, na sua última redação, conjugados com o n.º 1 do artigo 44.º do Código do Procedimento Administrativo, no Doutor [nome] e na Dra. [nome], ambos Vogais do Conselho de Administração da CMVM, o poder de, em conjunto e por unanimidade, autorizar a aplicação/desaplicação de excedentes de tesouraria em Certificados Especiais de Dívida de Curto Prazo (CEDIC), emitidos pelo Instituto de Gestão do Crédito Público (IGCP), até ao limite de 10 milhões de euros.
 
 A presente deliberação anula e substitui a Deliberação do Conselho de Administração da CMVM, de 20 de abril de 2023, sobre matéria idêntica, e produz efeitos a partir da data de publicação.
 

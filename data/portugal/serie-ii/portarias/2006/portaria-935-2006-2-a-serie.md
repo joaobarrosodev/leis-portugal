@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 935/2006 (2.ª série)
 
-Portaria n.º 935/2006 (2.ª série). - Por portaria de 11 de Abril de 2006 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de tenente e corrigida a data de antiguidade no posto de alferes, por reconstituição de carreira de acordo com a metodologia definida na alínea c) do n.º 1 do artigo 68.º do EMFAR, [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, o ALF TEDT (29211191) José Pedro Rocha Resende.
+Portaria n.º 935/2006 (2.ª série). - Por portaria de 11 de Abril de 2006 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de tenente e corrigida a data de antiguidade no posto de alferes, por reconstituição de carreira de acordo com a metodologia definida na alínea c) do n.º 1 do artigo 68.º do EMFAR, [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, o ALF TEDT ([número]) [nome].
 
 Com a aplicação da reconstituição da carreira, compete-lhe a correcção da antiguidade conforme se indica:
 
@@ -99,7 +101,7 @@ Alferes - com a antiguidade de 1 de Outubro de 2003;
 
 Tenente - com a antiguidade de 1 de Outubro de 2004.
 
-Fica intercalado na escala de antiguidade do quadro especial de técnico de enfermagem de diagnóstico e terapeuta à esquerda do tenente TEDT (08048390) José Henrique de Jesus Pereira.
+Fica intercalado na escala de antiguidade do quadro especial de técnico de enfermagem de diagnóstico e terapeuta à esquerda do tenente TEDT ([número]) [nome].
 
 Mantém-se na situação de quadro, nos termos do artigo 172.º do EMFAR.
 

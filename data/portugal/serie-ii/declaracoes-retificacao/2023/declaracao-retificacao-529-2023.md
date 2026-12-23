@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por ter saído com inexatidão o [Aviso n.º 13502/2023](https://diariodarepublica.pt/dr/detalhe/aviso/13502-2023-215585737), publicado no Diário da República, 2.ª série, n.º 135, de 13 de julho de 2023, retifica-se que onde se lê «Ref.ª E: Carreira e categoria de Assistente Operacional (2 postos de trabalho) - Área de Limpeza;» deve ler-se «Ref.ª E: Carreira e categoria de Assistente Operacional (1 posto de trabalho) - Área de Limpeza;».
 
-13 de julho de 2023. - O Técnico Superior, Diogo Guerra.
+13 de julho de 2023. - O Técnico Superior, [nome].
 
 316674137

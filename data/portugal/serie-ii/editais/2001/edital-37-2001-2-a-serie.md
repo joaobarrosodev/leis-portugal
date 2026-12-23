@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,25 +92,25 @@ validation:
 
 # Edital n.º 37/2001 (2.ª série)
 
-Edital n.º 37/2001 (2.ª série). - Por despacho de 4 de Janeiro de 2001 do vice-reitor da Universidade Técnica de Lisboa, Prof. F. Ramôa Ribeiro, proferido por delegação, é constituído, de acordo com o estabelecido no artigo 45.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo edital n.º 726/2000 (2.ª série), publicado no Diário da República, n.º 243, de 20 de Outubro de 2000, para provimento de um lugar de professor catedrático do Departamento de Química Agrícola e Ambiental, área científica de Química Agrícola e Ambiental do Instituto Superior de Agronomia, nos seguintes termos:
+Edital n.º 37/2001 (2.ª série). - Por despacho de 4 de Janeiro de 2001 do vice-reitor da Universidade Técnica de Lisboa, Prof. [nome], proferido por delegação, é constituído, de acordo com o estabelecido no artigo 45.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo edital n.º 726/2000 (2.ª série), publicado no Diário da República, n.º 243, de 20 de Outubro de 2000, para provimento de um lugar de professor catedrático do Departamento de Química Agrícola e Ambiental, área científica de Química Agrícola e Ambiental do Instituto Superior de Agronomia, nos seguintes termos:
 
 Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor César Augusto Nunes Viana, professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
 
-Doutor José Filipe Santos Oliveira, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Doutor João Filipe Coutinho Mendes, professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
+Doutor [nome], professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
 
-Doutor Edgar da Conceição e Sousa, professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutor Pedro Augusto Lynce de Faria, professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutora Amarilis Paula Alberti de Varennes e Mendonça, professora catedrática do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutor Raul Filipe Xisto Bruno de Sousa, professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

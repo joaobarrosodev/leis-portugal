@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -147,7 +149,7 @@ Não podem ser admitidos os candidatos que, cumulativamente, se encontrem integr
 
 10 - Formalização das candidaturas:
 
-10.1 - É adoptado o requerimento modelo tipo de admissão ao processo de selecção a utilizar obrigatoriamente pelos candidatos e que se encontra disponível na página online do IPT, no endereço http://portal.ipt.pt/portal/portal/ConcursosRecrutamento e nos Serviços de Expediente dos Serviços Centrais do IPT, sitos na Estrada da Serra, Quinta do Contador, em Tomar, com o telefone n.º 249328100.
+10.1 - É adoptado o requerimento modelo tipo de admissão ao processo de selecção a utilizar obrigatoriamente pelos candidatos e que se encontra disponível na página online do IPT, no endereço http://portal.ipt.pt/portal/portal/ConcursosRecrutamento e nos Serviços de Expediente dos Serviços Centrais do IPT, sitos na Estrada da Serra, Quinta do Contador, em Tomar, com o telefone n.º [número].
 
 10.2 - Cada candidato deverá anexar ao requerimento fotocópias dos seguintes documentos:
 
@@ -241,19 +243,19 @@ EAC = classificação obtida na entrevista de avaliação de competências.
 
 20 - Composição do júri:
 
-Presidente - Dr. José Júlio Mendes Martins Filipe, administrador dos Serviços de Acção Social do IPT.
+Presidente - Dr. [nome], administrador dos Serviços de Acção Social do IPT.
 
 Vogais efectivos:
 
-Dr.ª Margarida Ferreira, directora de serviços dos Serviços de Acção Social do IPT.
+Dr.ª [nome], directora de serviços dos Serviços de Acção Social do IPT.
 
-Dr.ª Isabel Vieira Costa, técnica superior de recursos humanos dos Serviços de Acção Social do IPT.
+Dr.ª [nome], técnica superior de recursos humanos dos Serviços de Acção Social do IPT.
 
 Vogais suplentes:
 
-Dr.ª Adélia Leal, secretária da Escola Superior de Tecnologia de Tomar.
+Dr.ª [nome], secretária da Escola Superior de Tecnologia de Tomar.
 
-Dr. Luís Miguel Cordeiro, técnico superior de serviço social dos Serviços de Acção Social do IPT.
+Dr. [nome], técnico superior de serviço social dos Serviços de Acção Social do IPT.
 
 O presidente do júri será substituído nas suas faltas ou impedimentos pelo vogal efectivo indicado em primeiro lugar.
 

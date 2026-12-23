@@ -4,7 +4,7 @@ id: pt:dre:2168592:por
 title: Declaração de Rectificação n.º 761/2010
 short_title: null
 summary: Rectificação do despacho (extracto) n.º 2601/2010, publicado no Diário da República, de 9 de Fevereiro de 2010, referente
-  à permuta por transição dos oficiais de justiça Eduardo Augusto Teixeira e Maria da Graça Salvador
+  à permuta por transição dos oficiais de justiça [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,19 +89,19 @@ Declaração de rectificação n.º 761/2010
 
 Por ter sido publicado com inexactidão o despacho (extracto) n.º 2601/2010 no Diário da República, 2.ª série, de 9 de Fevereiro de 2010, rectifica-se que onde se lê:
 
-«Eduardo Augusto Pereira Teixeira, escrivão auxiliar (...) - autorizada a permuta para idêntico lugar do Tribunal de Comarca de Mirandela.»
+«[nome], escrivão auxiliar (...) - autorizada a permuta para idêntico lugar do Tribunal de Comarca de Mirandela.»
 
 deve ler-se:
 
-«Eduardo Augusto Pereira Teixeira, (...) - autorizada a permuta por transição para os serviços do Ministério Público do Tribunal de Comarca de Mirandela, cessando o destacamento;»
+«[nome], (...) - autorizada a permuta por transição para os serviços do Ministério Público do Tribunal de Comarca de Mirandela, cessando o destacamento;»
 
 Onde se lê:
 
-«Maria da Graça Alves Medeiros Salvador, escrivã auxiliar (...) - autorizada a permuta para idêntico lugar do Tribunal de Comarca de Valpaços.»
+«[nome], escrivã auxiliar (...) - autorizada a permuta para idêntico lugar do Tribunal de Comarca de Valpaços.»
 
 deve ler-se:
 
-«Maria da Graça Alves Medeiros Salvador, técnica de justiça auxiliar (...) - autorizada a permuta por transição para o Tribunal de Comarca de Valpaços.»
+«[nome], técnica de justiça auxiliar (...) - autorizada a permuta por transição para o Tribunal de Comarca de Valpaços.»
 
 14 de Abril de 2010. - A Directora de Serviços, Helena Almeida.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,259 +92,259 @@ Retifica o [Aviso n.º 5357/2022](https://diariodarepublica.pt/dr/detalhe/aviso/
 
 No anexo B, parágrafo 13, alínea a), «Júri comum às PAC:», onde se lê:
 
-«Presidente: TCOR/TABST/120311-J Paulo Picado;
+«Presidente: TCOR/TABST/[número] [nome];
 
-Vogal: MAJ/ENGEL/132076-K Fernando Leitão;
+Vogal: MAJ/ENGEL/[número] [nome];
 
-Vogal: ALF/RHL/140698-B Ana Baltar.»
+Vogal: ALF/RHL/[número] [nome].»
 
 deve ler-se:
 
-«Presidente: TCOR/TABST/120311-J Paulo Picado;
+«Presidente: TCOR/TABST/[número] [nome];
 
-Vogal: MAJ/ENGEL/132076-K Fernando Leitão;
+Vogal: MAJ/ENGEL/[número] [nome];
 
-Vogal: ALF/RHL/140698-B Ana Baltar;
+Vogal: ALF/RHL/[número] [nome];
 
-Reserva: SCH/SAS/095170-G Virgílio Antunes.»
+Reserva: SCH/SAS/[número] [nome].»
 
 No anexo B, parágrafo 13, alínea b), «Júri da componente da Organização Geral da Força Aérea das PAC Técnico-Militares:», onde se lê:
 
-«Vogal: CAP/TODCI/128943-J José Viralhada;
+«Vogal: CAP/TODCI/[número] [nome];
 
-Vogal: SCH/MARME/066603-D Arlindo Madeira.»
+Vogal: SCH/MARME/[número] [nome].»
 
 deve ler-se:
 
-«Vogal: CAP/TODCI/128943-J José Viralhada;
+«Vogal: CAP/TODCI/[número] [nome];
 
-Vogal: SCH/MARME/066603-D Arlindo Madeira;
+Vogal: SCH/MARME/[número] [nome];
 
-Reserva: ASPOF/RHL/142487-E Sérgio Figueiredo.»
+Reserva: ASPOF/RHL/[número] [nome].»
 
 No anexo B, parágrafo 13, alínea c), «Júri da parte Técnica das PAC Técnico-Militares da especialidade de OPMET:», onde se lê:
 
-«Vogal: CAP/TOMET/134415-D Inês Alpalhão;
+«Vogal: CAP/TOMET/[número] [nome];
 
-Vogal: SCH/OPMET/088376-L Paulo Viana.»
+Vogal: SCH/OPMET/[número] [nome].»
 
 deve ler-se:
 
-«Vogal: CAP/TOMET/134415-D Inês Alpalhão;
+«Vogal: CAP/TOMET/[número] [nome];
 
-Vogal: SCH/OPMET/088376-L Paulo Viana;
+Vogal: SCH/OPMET/[número] [nome];
 
-Reserva: 1SAR/OPMET/130193-E Luís Moreno.»
+Reserva: 1SAR/OPMET/[número] [nome].»
 
 No Anexo B, parágrafo 13, alínea d), «Júri da parte Técnica das PAC Técnico-Militares da especialidade de OPCART:», onde se lê:
 
-«Vogal: CAP/TOCART/131704-A Rodrigo Fagundes;
+«Vogal: CAP/TOCART/[número] [nome];
 
-Vogal: SAJ/OPCART/127619-A Pedro Rodrigues.»
+Vogal: SAJ/OPCART/[número] [nome].»
 
 deve ler-se:
 
-«Vogal: CAP/TOCART/131704-A Rodrigo Fagundes;
+«Vogal: CAP/TOCART/[número] [nome];
 
-Vogal: SAJ/OPCART/127619-A Pedro Rodrigues;
+Vogal: SAJ/OPCART/[número] [nome];
 
-Reserva: CAP/TOCART/137643-J João Queirós.»
+Reserva: CAP/TOCART/[número] [nome].»
 
 No anexo B, parágrafo 13, alínea e), «Júri da parte Técnica das PAC Técnico-Militares da especialidade de OPRDET:», onde se lê:
 
-«Vogal: CAP/TODCI/133505-H Tiago Prudêncio;
+«Vogal: CAP/TODCI/[número] [nome];
 
-Vogal: 1SAR/OPRDET/131583-J Daniel Jesus.»
+Vogal: 1SAR/OPRDET/[número] [nome].»
 
 deve ler-se:
 
-«Vogal: CAP/TODCI/133505-H Tiago Prudêncio;
+«Vogal: CAP/TODCI/[número] [nome];
 
-Vogal: 1SAR/OPRDET/131583-J Daniel Jesus;
+Vogal: 1SAR/OPRDET/[número] [nome];
 
-Reserva: SAJ/OPRDET/111493-L Cláudia Reis.»
+Reserva: SAJ/OPRDET/[número] [nome].»
 
 No Anexo B, parágrafo 13, alínea f), «Júri da parte Técnica das PAC Técnico-Militares da especialidade de OPINF:», onde se lê:
 
-«Vogal: TEN/TINF/139956-L Pedro Rodrigo;
+«Vogal: TEN/TINF/[número] [nome];
 
-Vogal: SCH/OPINF/122241-E Nuno Abano.»
+Vogal: SCH/OPINF/[número] [nome].»
 
 deve ler-se:
 
-«Vogal: TEN/TINF/139956-L Pedro Rodrigo;
+«Vogal: TEN/TINF/[número] [nome];
 
-Vogal: SCH/OPINF/122241-E Nuno Abano;
+Vogal: SCH/OPINF/[número] [nome];
 
-Reserva: SAJ/OPINF/127685-K António Pinheiro.»
+Reserva: SAJ/OPINF/[número] [nome].»
 
 No anexo B, parágrafo 13, alínea g), «Júri da parte Técnica das PAC Técnico-Militares da especialidade de MMA:», onde se lê:
 
-«Vogal: CAP/TMMA/134445-F Ana Mesquita;
+«Vogal: CAP/TMMA/[número] [nome];
 
-Vogal: SAJ/MMA/095392-L Nuno Pássaro.»
+Vogal: SAJ/MMA/[número] [nome].»
 
 deve ler-se:
 
-«Vogal: CAP/TMMA/134445-F Ana Mesquita;
+«Vogal: CAP/TMMA/[número] [nome];
 
-Vogal: SAJ/MMA/095392-L Nuno Pássaro;
+Vogal: SAJ/MMA/[número] [nome];
 
-Reserva: SAJ/MMA/119249-D Luís Maia.»
+Reserva: SAJ/MMA/[número] [nome].»
 
 No anexo B, parágrafo 13, alínea h), «Júri da parte Técnica das PAC Técnico-Militares da especialidade de MMT:», onde se lê:
 
-«Vogal: CAP/TMMT/129546-C Jorge Ramalho;
+«Vogal: CAP/TMMT/[número] [nome];
 
-Vogal: SAJ/MMT/127695-G Ricardo Mendes.»
+Vogal: SAJ/MMT/[número] [nome].»
 
 deve ler-se:
 
-«Vogal: CAP/TMMT/129546-C Jorge Ramalho;
+«Vogal: CAP/TMMT/[número] [nome];
 
-Vogal: SAJ/MMT/127695-G Ricardo Mendes;
+Vogal: SAJ/MMT/[número] [nome];
 
-Reserva: SAJ/MMT/131422-L Luís Domingos.»
+Reserva: SAJ/MMT/[número] [nome].»
 
 No anexo B, parágrafo 13, alínea i), «Júri da parte Técnica das PAC Técnico-Militares da especialidade de MELECT:», onde se lê:
 
-«Vogal: TEN/TMMEL/137773-G Jorge Oliveira;
+«Vogal: TEN/TMMEL/[número] [nome];
 
-Vogal: SCH/MELECT/120482-D Luís Alegrio.»
+Vogal: SCH/MELECT/[número] [nome].»
 
 deve ler-se:
 
-«Vogal: TEN/TMMEL/137773-G Jorge Oliveira;
+«Vogal: TEN/TMMEL/[número] [nome];
 
-Vogal: SCH/MELECT/120482-D Luís Alegrio;
+Vogal: SCH/MELECT/[número] [nome];
 
-Reserva: 1SAR/MELECT/134479-L Ricardo Soares.»
+Reserva: 1SAR/MELECT/[número] [nome].»
 
 No anexo B, parágrafo 13, alínea j), «Júri da parte Técnica das PAC Técnico-Militares da especialidade de MELECA:», onde se lê:
 
-«Vogal: TEN/TMMEL/137773-G Jorge Oliveira;
+«Vogal: TEN/TMMEL/[número] [nome];
 
-Vogal: SAJ/MELECA/ 111822-G Joaquim Domingos.»
+Vogal: SAJ/MELECA/ [número] [nome].»
 
 deve ler-se:
 
-«Vogal: TEN/TMMEL/137773-G Jorge Oliveira;
+«Vogal: TEN/TMMEL/[número] [nome];
 
-Vogal: SAJ/MELECA/ 111822-G Joaquim Domingos;
+Vogal: SAJ/MELECA/ [número] [nome];
 
-Reserva: SAJ/MELECA/114518-F Vítor Cordeiro.»
+Reserva: SAJ/MELECA/[número] [nome].»
 
 No anexo B, parágrafo 13, alínea k), «Júri da parte Técnica das PAC Técnico-Militares da especialidade de MELIAV:», onde se lê:
 
-«Vogal: CAP/TMMEL/125744-H Daniel Cavadinha;
+«Vogal: CAP/TMMEL/[número] [nome];
 
-Vogal: SAJ/MELIAV/128422-D Pedro Torres.»
+Vogal: SAJ/MELIAV/[número] [nome].»
 
 deve ler-se:
 
-«Vogal: CAP/TMMEL/125744-H Daniel Cavadinha;
+«Vogal: CAP/TMMEL/[número] [nome];
 
-Vogal: SAJ/MELIAV/128422-D Pedro Torres;
+Vogal: SAJ/MELIAV/[número] [nome];
 
-Reserva: 1SAR/MELIAV/135123-A Márcio Frias.»
+Reserva: 1SAR/MELIAV/[número] [nome].»
 
 No anexo B, parágrafo 13, alínea l), «Júri da parte Técnica das PAC Técnico-Militares da especialidade de MARME:», onde se lê:
 
-«Vogal: CAP/TMAEQ/133948-G Ricardo Pimentel;
+«Vogal: CAP/TMAEQ/[número] [nome];
 
-Vogal: 1SAR/MARME/132234-G João Avelino.»
+Vogal: 1SAR/MARME/[número] [nome].»
 
 deve ler-se:
 
-«Vogal: CAP/TMAEQ/133948-G Ricardo Pimentel;
+«Vogal: CAP/TMAEQ/[número] [nome];
 
-Vogal: 1SAR/MARME/132234-G João Avelino;
+Vogal: 1SAR/MARME/[número] [nome];
 
-Reserva: 1SAR/MARME/136072-J Flávio Dias.»
+Reserva: 1SAR/MARME/[número] [nome].»
 
 No anexo B, parágrafo 13, alínea m), «Júri da parte Técnica das PAC Técnico-Militares da especialidade de ABST:», onde se lê:
 
-«Vogal: SAJ/ABST/112284-D Rodrigo Martins;
+«Vogal: SAJ/ABST/[número] [nome];
 
-Vogal: 1SAR/ABST/137794-K Rita Neto.»
+Vogal: 1SAR/ABST/[número] [nome].»
 
 deve ler-se:
 
-«Vogal: SAJ/ABST/112284-D Rodrigo Martins;
+«Vogal: SAJ/ABST/[número] [nome];
 
-Vogal: 1SAR/ABST/137794-K Rita Neto;
+Vogal: 1SAR/ABST/[número] [nome];
 
-Reserva: 1SAR/ABST/134517-G Ana Santos.»
+Reserva: 1SAR/ABST/[número] [nome].»
 
 No anexo B, parágrafo 13, alínea n), «Júri da parte Técnica das PAC Técnico-Militares da especialidade de CMI:», onde se lê:
 
-«Vogal: TEN/TMI/139465-H Carlos Pires;
+«Vogal: TEN/TMI/[número] [nome];
 
-Vogal: SCH/CMI/120460-C Maria Carvalho.»
+Vogal: SCH/CMI/[número] [nome].»
 
 deve ler-se:
 
-«Vogal: TEN/TMI/139465-H Carlos Pires;
+«Vogal: TEN/TMI/[número] [nome];
 
-Vogal: SAJ/CMI/120460-C Maria Carvalho;
+Vogal: SAJ/CMI/[número] [nome];
 
-Reserva: SCH/CMI/120658-D Carla Veloso.»
+Reserva: SCH/CMI/[número] [nome].»
 
 No anexo B, parágrafo 13, alínea o), «Júri da parte Técnica das PAC Técnico-Militares da especialidade de SAS:», onde se lê:
 
-«Vogal: TEN/TPAA/139987-L Tânia Nascimento;
+«Vogal: TEN/TPAA/[número] [nome];
 
-Vogal: 1SAR/SAS/130306-G Patrícia Ramos.»
+Vogal: 1SAR/SAS/[número] [nome].»
 
 deve ler-se:
 
-«Vogal: TEN/TPAA/139987-L Tânia Nascimento;
+«Vogal: TEN/TPAA/[número] [nome];
 
-Vogal: 1SAR/SAS/130306-G Patrícia Ramos;
+Vogal: 1SAR/SAS/[número] [nome];
 
-Reserva: 2SAR/SAS/135998-D Marisa Jesus.»
+Reserva: 2SAR/SAS/[número] [nome].»
 
 No anexo B, parágrafo 13, alínea p), «Júri da PAC de Inglês:» onde se lê:
 
-«Vogal: TEN/PA/137676-E Tiago Rodrigues;
+«Vogal: TEN/PA/[número] [nome];
 
-Vogal: ALF/RHL/140699-L Carina Santos.»
+Vogal: ALF/RHL/[número] [nome].»
 
 deve ler-se:
 
-«Vogal: TEN/PA/137676-E Tiago Rodrigues;
+«Vogal: TEN/PA/[número] [nome];
 
-Vogal: ALF/RHL/140699-L Carina Santos;
+Vogal: ALF/RHL/[número] [nome];
 
-Reserva: ASPOF/RHL/142508-A Marcos Lima.»
+Reserva: ASPOF/RHL/[número] [nome].»
 
 No anexo B, parágrafo 13, alínea q), «Júri da PAC de Matemática:» onde se lê:
 
-«Vogal: CAP/TOMET 132667-J Daniel Zeferino;
+«Vogal: CAP/TOMET [número] [nome];
 
-Vogal: ALF/TOMET 140720-B Ema Aldeano.»
+Vogal: ALF/TOMET [número] [nome].»
 
 deve ler-se:
 
-«Vogal: CAP/TOMET 132667-J Daniel Zeferino;
+«Vogal: CAP/TOMET [número] [nome];
 
-Vogal: ALF/TOMET 140720-B Ema Aldeano;
+Vogal: ALF/TOMET [número] [nome];
 
-Reserva: CAP/TODCI/133526-L Susana Cabaço.»
+Reserva: CAP/TODCI/[número] [nome].»
 
 No anexo B, parágrafo 13, alínea r), «Júri da PAC de Português:», onde se lê:
 
-«Vogal: CAP/PA 136049-D Nelson Jesus;
+«Vogal: CAP/PA [número] [nome];
 
-Vogal: TEN/TPAA 133293-H Raquel Santos.»
+Vogal: TEN/TPAA [número] [nome].»
 
 deve ler-se:
 
-«Vogal: TEN/TPAA 133293-H Raquel Santos;
+«Vogal: TEN/TPAA [número] [nome];
 
-Vogal: SAJ/MMA 128907-B Mário Ferreira;
+Vogal: SAJ/MMA [número] [nome];
 
-Reserva: ASPOF/RHL/142512-R Francisco Almeida.»
+Reserva: ASPOF/RHL/[número] [nome].»
 
 27 de abril de 2022. - O General Chefe do Estado-Maior da Força Aérea, João Guilherme Rosado Cartaxo Alves.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -78,7 +80,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:2524109:por
-  label: "Exonerado Pedro da Cunha Pinto, pela RES.9/2006(2ªSérie).23.02.2006.PCM, DR.IIS [49] de 09.03.2006\0\0"
+  label: "Exonerado [nome], pela RES.9/2006(2ªSérie).23.02.2006.PCM, DR.IIS [49] de 09.03.2006\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/9-2006-2524109
   date: '2006-02-23'
 - type: cites
@@ -115,13 +117,13 @@ Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, por conveniência do serviço, o engenheiro António Guilhermino Rodrigues e o licenciado Arnaldo José Pinto de Oliveira Pimentel dos cargos de vogais do conselho de gerência do Metropolitano de Lisboa, E. P.
+1 - Exonerar, por conveniência do serviço, o engenheiro [nome] e o licenciado [nome] dos cargos de vogais do conselho de gerência do Metropolitano de Lisboa, E. P.
 
-2 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Habitação, para um mandato de três anos, o engenheiro Carlos Alberto Mineiro Aires para o cargo de presidente do conselho de gerência do Metropolitano de Lisboa, E. P., e para vogais do mesmo órgão o engenheiro Luís Manuel de Oliveira Gama Prazeres, o licenciado Arnaldo José Pinto de Oliveira Pimentel e o licenciado José Maria Franco O'Neill.
+2 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Habitação, para um mandato de três anos, o engenheiro [nome] para o cargo de presidente do conselho de gerência do Metropolitano de Lisboa, E. P., e para vogais do mesmo órgão o engenheiro [nome], o licenciado [nome] e o licenciado [nome].
 
-3 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Habitação, e por designação do presidente da Câmara Municipal de Lisboa, para um mandato de três anos, Pedro Augusto da Cunha Pinto, para o cargo de vogal do conselho de gerência do Metropolitano de Lisboa, E. P.
+3 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Habitação, e por designação do presidente da Câmara Municipal de Lisboa, para um mandato de três anos, [nome], para o cargo de vogal do conselho de gerência do Metropolitano de Lisboa, E. P.
 
-4 - Para efeitos do n.º 2, o engenheiro Carlos Alberto Mineiro Aires e o engenheiro Luís Manuel de Oliveira Gama Prazeres são nomeados em comissão de serviço, nos termos do artigo 17.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro.
+4 - Para efeitos do n.º 2, o engenheiro [nome] e o engenheiro [nome] são nomeados em comissão de serviço, nos termos do artigo 17.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro.
 
 5 - A presente resolução produz efeitos a partir de 14 de Outubro de 2003.
 

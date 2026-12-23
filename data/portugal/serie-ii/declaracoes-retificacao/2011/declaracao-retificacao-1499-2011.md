@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Declaração de rectificação n.º 1499/2011
 
 Por ter saído com inexactidão o despacho (extracto) n.º 12858/2011, publicado no Diário da República, 2.ª série, n.º 186, de 27 de Setembro de 2011, rectifica-se que onde se lê «tendo obtido a Avaliação Final de 19,93» deve ler-se «tendo obtido a avaliação final de 17,93 valores».
 
-27 de Setembro de 2011. - O Delegado Regional, António Carlos de Paiva Ramalheira.
+27 de Setembro de 2011. - O Delegado Regional, [nome].
 
 205174672

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1350442:por
 title: Deliberação n.º 692/2009
 short_title: null
-summary: Passagem ao regime de tempo completo de trinta e cinco horas semanais da enfermeira graduada Orlanda Maria Santos
-  Manuel Dominguez
+summary: Passagem ao regime de tempo completo de trinta e cinco horas semanais da enfermeira graduada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração da Maternidade Dr. Alfredo da Costa de 17-02-2009:
 
-Autorizada a passagem ao regime de tempo completo de 35 horas semanais à Enfermeira Graduada do mapa de pessoal desta Maternidade Orlanda Maria Santos Manuel Dominguez, com efeitos a partir de 01 de Março de 2009.
+Autorizada a passagem ao regime de tempo completo de 35 horas semanais à Enfermeira Graduada do mapa de pessoal desta Maternidade [nome], com efeitos a partir de 01 de Março de 2009.
 
 5 de Março de 2009. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

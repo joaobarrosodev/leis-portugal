@@ -5,7 +5,7 @@ title: Deliberação n.º 744/2025
 short_title: null
 summary: Extinção do vínculo de emprego público por iniciativa do próprio, na modalidade de contrato de trabalho em funções
   públicas por tempo indeterminado, na categoria de investigador auxiliar, do mapa de pessoal do Laboratório Nacional de Engenharia
-  Civil, I. P., do trabalhador João Pereira Cabanas Gonçalves André, com efeitos a 1 de junho de 2025.
+  Civil, I. P., do trabalhador [nome], com efeitos a 1 de junho de 2025.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 # Deliberação n.º 744/2025
 
-Em cumprimento do disposto na alínea d) do n.º 1 e no n.º 2 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público a extinção do vínculo de emprego público por iniciativa do próprio com aviso prévio, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, na categoria de investigador auxiliar, do mapa de pessoal do Laboratório Nacional de Engenharia Civil, I. P., do trabalhador João Pereira Cabanas Gonçalves André, com efeitos a 01 de junho de 2025.
+Em cumprimento do disposto na alínea d) do n.º 1 e no n.º 2 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público a extinção do vínculo de emprego público por iniciativa do próprio com aviso prévio, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, na categoria de investigador auxiliar, do mapa de pessoal do Laboratório Nacional de Engenharia Civil, I. P., do trabalhador [nome], com efeitos a 01 de junho de 2025.
 
 3 de junho de 2025. - A Diretora de Serviços de Recursos Humanos e Logística, Ana Paula Seixas Morais.
 

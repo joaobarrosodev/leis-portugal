@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 470/2004. - Por deliberação do conselho de administração do Instituto Português de Oncologia de Francisco Gentil - Centro Regional de Oncologia do Porto, S. A., de 3 de Março de 2004, no uso das competências delegadas:
 
-Ana Paula Santos Silva, enfermeira graduada - passa a licença sem vencimento de longa duração com efeitos a 1 de Março de 2004, ao abrigo do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, alterado pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 de Agosto, e pelo [Decreto-Lei n.º 157/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2001-314193), de 11 de Maio. (Isento de declaração de conformidade do Tribunal de Contas.)
+[nome], enfermeira graduada - passa a licença sem vencimento de longa duração com efeitos a 1 de Março de 2004, ao abrigo do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, alterado pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 de Agosto, e pelo [Decreto-Lei n.º 157/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2001-314193), de 11 de Maio. (Isento de declaração de conformidade do Tribunal de Contas.)
 
 26 de Março de 2004. - A Administradora, Marta Araújo.

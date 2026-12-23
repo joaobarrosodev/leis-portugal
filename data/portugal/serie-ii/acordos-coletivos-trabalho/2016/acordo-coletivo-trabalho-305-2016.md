@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Visando prosseguir esse objetivo, na sequência de reuniões entre a Câmara Mun
 
 A outorga deste ACEEP pretende ter em vista uma melhor e mais adequada gestão dos Recursos Humanos, bem como a melhoria da qualidade dos serviços prestados às populações e a racionalização dos recursos disponíveis.
 
-Neste sentido, é estabelecido o presente ACEEP entre o Município de Cascais, representado pelo Presidente da Câmara, Carlos Manuel Lavrador de Jesus Carreiras, e o STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos, representada por Jorge Alves Pereira e Rosa da Silva Fernandes e Sousa.
+Neste sentido, é estabelecido o presente ACEEP entre o Município de Cascais, representado pelo Presidente da Câmara, Carlos Manuel Lavrador de Jesus Carreiras, e o STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos, representada por [nome].
 
 ### Capítulo I — Âmbito e Vigência
 
@@ -548,9 +550,9 @@ Pela Associação Sindical:
 
 Pelo STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos:
 
-Jorge Alves Pereira, Vice-Presidente em suplência da Presidente.
+[nome], Vice-Presidente em suplência da Presidente.
 
-Rosa da Silva Fernandes e Sousa, dirigente e mandatária.
+[nome], dirigente e mandatária.
 
 Depositado em 16 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 433/2015, a fl. 92 do Livro n.º 1.
 

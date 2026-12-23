@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,7 +168,7 @@ c) Por seu turno, última parte (título III), cujo conteúdo se revela como obr
 
 Aqui chegados, quanto ao procedimento regulamentar propriamente dito, há que referir que o mesmo encontra-se definido nos artigos 97.º e seguintes do Código do Procedimento Administrativo (CPA).
 
-Nos termos do artigo 99.º do CPA, do projeto deve constar uma nota justificativa fundamentada que deve incluir uma ponderação dos custos e benefícios das medidas projetadas. Esta exigência constitui uma formalidade essencial do procedimento regulamentar. Com esta exigência pretende-se, apenas, que do projeto de regulamento constem os elementos que permitam uma análise da bondade do regulamento do ponto de vista da sua legalidade enquanto norma a ela sujeita mas também do ponto de vista do seu mérito vazada na referida ponderação entre custos e benefícios do projeto tendo em vista interesses públicos relevantes. É necessário que os interessados possam compreender o porquê que a norma projetada nada deve à legalidade e se justifica do ponto de vista da sua oportunidade. A fundamentação não é só jurídica mas também administrativa. [Luiz S. Cabral da Moncada, Código do Procedimento Administrativo anotado, 1.ª edição, Coimbra Editora, 2015, p. 369].
+Nos termos do artigo 99.º do CPA, do projeto deve constar uma nota justificativa fundamentada que deve incluir uma ponderação dos custos e benefícios das medidas projetadas. Esta exigência constitui uma formalidade essencial do procedimento regulamentar. Com esta exigência pretende-se, apenas, que do projeto de regulamento constem os elementos que permitam uma análise da bondade do regulamento do ponto de vista da sua legalidade enquanto norma a ela sujeita mas também do ponto de vista do seu mérito vazada na referida ponderação entre custos e benefícios do projeto tendo em vista interesses públicos relevantes. É necessário que os interessados possam compreender o porquê que a norma projetada nada deve à legalidade e se justifica do ponto de vista da sua oportunidade. A fundamentação não é só jurídica mas também administrativa. [[nome], Código do Procedimento Administrativo anotado, 1.ª edição, Coimbra Editora, 2015, p. 369].
 
 Tal fundamentação está bem patente no presente preâmbulo, razão pela qual se deve entender o mesmo como nota justificativa regulamentar.
 

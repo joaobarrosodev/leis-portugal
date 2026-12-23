@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -131,7 +133,7 @@ validation:
 
 # Deliberação n.º 2814/2009
 
-O Conselho Directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., delibera, nos termos dos artigos 36.º e 37.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, de harmonia com o n.º 3 do artigo 1.º e o n.º 2 do artigo 5.º do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de Maio, na alínea l) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, republicada em anexo ao [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, no uso da faculdade conferida pelo despacho n.º 11652/2009, de 7 de Maio, da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 93, de 14 de Maio de 2009, subdelegar, com a faculdade de subdelegação, nos licenciados Rui Gentil de Portugal e Vasconcelos Fernandes, presidente, Luís Anastácio Ferreira Afonso, vice-presidente, Margarida de Fátima Palma Feria, vogal, na Mestre Ana Paula Dias Costa Fernandes, vogal, e no Doutorado Casimiro Francisco Ramos, vogal, os poderes necessários para a prática dos seguintes actos:
+O Conselho Directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., delibera, nos termos dos artigos 36.º e 37.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, de harmonia com o n.º 3 do artigo 1.º e o n.º 2 do artigo 5.º do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de Maio, na alínea l) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, republicada em anexo ao [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, no uso da faculdade conferida pelo despacho n.º 11652/2009, de 7 de Maio, da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 93, de 14 de Maio de 2009, subdelegar, com a faculdade de subdelegação, nos licenciados Rui Gentil de Portugal e Vasconcelos Fernandes, presidente, [nome], vice-presidente, [nome], vogal, na Mestre [nome], vogal, e no Doutorado [nome], vogal, os poderes necessários para a prática dos seguintes actos:
 
 1 - No âmbito da gestão interna dos recursos humanos:
 

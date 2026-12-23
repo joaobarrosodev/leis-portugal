@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,27 +88,27 @@ Por deliberação do Conselho de Administração do Centro Hospitalar do Baixo A
 
 Nomeados em Comissão de Serviço como Directores de Serviço nas áreas abaixo indicadas os seguintes médicos:
 
-Emanuel Filipe Pires Cavaleiro Ribeiro de Almeida, Chefe de Serviço de Anestesiologia - área de Anestesiologia;
+[nome], Chefe de Serviço de Anestesiologia - área de Anestesiologia;
 
-José Paulo Caimoto Jácome, Chefe de Serviço de Cirurgia Geral - área de Cirurgia;
+[nome], Chefe de Serviço de Cirurgia Geral - área de Cirurgia;
 
-Maria Isabel Silva Franco Pedreira Reina, Assistente Graduada de Obstetrícia - área de Ginecologia/Obstetrícia;
+[nome], Assistente Graduada de Obstetrícia - área de Ginecologia/Obstetrícia;
 
-José Bernardino Martins Cordeiro Vaz, Assistente Graduado de Medicina Interna - área de Medicina I;
+[nome], Assistente Graduado de Medicina Interna - área de Medicina I;
 
-Carlos Alberto Rodrigues Monteverde, Chefe de Serviço de Medicina Interna - área de Medicina II;
+[nome], Chefe de Serviço de Medicina Interna - área de Medicina II;
 
-João Olajos Hrotkó, Chefe de Serviço de Oftalmologia - área de Oftalmologia;
+[nome], Chefe de Serviço de Oftalmologia - área de Oftalmologia;
 
-Álvaro Manuel Romano Colaço Sabino, Chefe de Serviço de Otorrinolaringologia - área de Otorrinolaringologia;
+[nome], Chefe de Serviço de Otorrinolaringologia - área de Otorrinolaringologia;
 
-Luís Manuel Palma, Chefe de Serviço de Ortopedia - área de Ortopedia;
+[nome], Chefe de Serviço de Ortopedia - área de Ortopedia;
 
-Albano Carmo Portela, Assistente Graduado de Patologia Clínica - área de Patologia Clínica;
+[nome], Assistente Graduado de Patologia Clínica - área de Patologia Clínica;
 
-Maurílio Domingos Agostinho Gaspar, Chefe de Serviço de Pediatria - área de Pediatria;
+[nome], Chefe de Serviço de Pediatria - área de Pediatria;
 
-Manuel Filipe Dias Cunha Matias da Silva, Chefe de Serviço de Radiologia - área de Radiologia.
+[nome], Chefe de Serviço de Radiologia - área de Radiologia.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

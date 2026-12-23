@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 962/2002 (2.ª série)
 
-Portaria n.º 962/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército reconduzir, nos termos das disposições conjugadas dos artigos 233.º, n.º 2, 258.º e 259.º, todos do Código de Justiça Militar, no cargo de defensor oficioso do Tribunal Militar Territorial de Coimbra, o COR ADMIL NIM 00448970, Mário Alexandre Alves de Antunes. Inicia o biénio em 12 de Julho de 2002 e termina-o em 11 de Julho de 2004.
+Portaria n.º 962/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército reconduzir, nos termos das disposições conjugadas dos artigos 233.º, n.º 2, 258.º e 259.º, todos do Código de Justiça Militar, no cargo de defensor oficioso do Tribunal Militar Territorial de Coimbra, o COR ADMIL NIM [número], [nome]. Inicia o biénio em 12 de Julho de 2002 e termina-o em 11 de Julho de 2004.
 
 5 de Junho de 2002. - O Chefe do Estado-Maior do Exército, José Manuel da Silva Viegas, general.

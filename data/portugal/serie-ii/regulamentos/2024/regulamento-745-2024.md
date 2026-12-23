@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,15 +112,15 @@ Regulamento para a Atribuição de Kits Escolares
 
 Preâmbulo
 
-Considerando que a infância e a educação enquanto eixo central do desenvolvimento humano deve merecer uma especial atenção de todos os intervenientes políticos e sociais, nomeadamente na esfera do Poder Local, onde as Juntas de Freguesia se integram, a que está associada a necessidade da estabilidade financeira das famílias, não só das que já se encontram em situação de vulnerabilidade e exclusão social, mas também daquelas que se deparam com novas e inesperadas problemáticas, a Junta de Freguesia de Santa Maria, São Pedro e Sobral da Lagoa pretende adotar medidas com vista a apoiar as famílias com crianças que frequentam as escolas do Agrupamento de Escolas Josefa de Óbidos.
+Considerando que a infância e a educação enquanto eixo central do desenvolvimento humano deve merecer uma especial atenção de todos os intervenientes políticos e sociais, nomeadamente na esfera do Poder Local, onde as Juntas de Freguesia se integram, a que está associada a necessidade da estabilidade financeira das famílias, não só das que já se encontram em situação de vulnerabilidade e exclusão social, mas também daquelas que se deparam com novas e inesperadas problemáticas, a Junta de Freguesia de Santa Maria, São Pedro e Sobral da Lagoa pretende adotar medidas com vista a apoiar as famílias com crianças que frequentam as escolas do Agrupamento de Escolas [nome].
 
 ###### Artigo 1.º — Âmbito e objetivo
 
-O presente regulamento aplica-se às crianças residentes na Freguesia de Santa Maria, São Pedro e Sobral da Lagoa e visa, exclusivamente, apoiar as famílias nas despesas relacionadas com os alunos que frequentem as escolas do Agrupamento de Escolas Josefa de Óbidos (1.º, 2.º e 3.º ciclo do ensino básico e ensino secundário).
+O presente regulamento aplica-se às crianças residentes na Freguesia de Santa Maria, São Pedro e Sobral da Lagoa e visa, exclusivamente, apoiar as famílias nas despesas relacionadas com os alunos que frequentem as escolas do Agrupamento de Escolas [nome] (1.º, 2.º e 3.º ciclo do ensino básico e ensino secundário).
 
 ###### Artigo 2.º — Beneficiários
 
-São beneficiárias todas as crianças inscritas e a frequentar o 1.º, 2.º ou 3.º ciclos ou ensino secundário das escolas do Agrupamento de Escolas Josefa de Óbidos, desde que preencham os requisitos constantes do presente regulamento.
+São beneficiárias todas as crianças inscritas e a frequentar o 1.º, 2.º ou 3.º ciclos ou ensino secundário das escolas do Agrupamento de Escolas [nome], desde que preencham os requisitos constantes do presente regulamento.
 
 ###### Artigo 3.º — Legitimidade
 
@@ -136,7 +138,7 @@ São condições de atribuição do kit de material escolar, o cumprimento cumul
 
 a) Que a criança seja residente na Freguesia de Santa Maria, São Pedro e Sobral da Lagoa;
 
-b) Que a criança frequente o 1.º, 2.º ou 3.º ciclo ou ensino secundário das escolas do Agrupamento de Escolas Josefa de Óbidos;
+b) Que a criança frequente o 1.º, 2.º ou 3.º ciclo ou ensino secundário das escolas do Agrupamento de Escolas [nome];
 
 c) Que o requerente resida na Freguesia de Santa Maria, São Pedro e Sobral da Lagoa, no mínimo há um ano e, estejam recenseados nesta freguesia;
 
@@ -156,7 +158,7 @@ d) Fotocópia de documento comprovativo da residência do requerente;
 
 e) Apresentação do Cartão de Cidadão da criança;
 
-f) Comprovativo de matrícula em escola do Agrupamento de Escolas Josefa de Óbidos.
+f) Comprovativo de matrícula em escola do Agrupamento de Escolas [nome].
 
 2 - Cada criança só pode apresentar um pedido de apoio por cada ano letivo.
 

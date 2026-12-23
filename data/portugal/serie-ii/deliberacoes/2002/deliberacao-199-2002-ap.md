@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 199/2002 - AP. - Por deliberação do conselho de administração da Maternidade Dr. Alfredo da Costa de 26 de Novembro de 2001, proferida por competência própria:
 
-Isabel Maria Pereira de Lima de Freitas e Costa, técnica superior estagiária do regime geral, área de serviço social, escalão 1, índice 310 do NSR a exercer funções na Maternidade do Dr. Alfredo da Costa, em regime de contrato administrativo de provimento - nomeada definitivamente na categoria de técnica superior de 2.ª classe do regime geral, área de serviço social, escalão 1, índice 400 do NSR do mesmo quadro de pessoal, com efeitos a partir de 1 de Janeiro de 2001, na sequência da dispensa parcial do período de estágio autorizada pela deliberação supra referenciada do conselho de administração desta Maternidade. (Processo isento de fiscalização prévia do Tribunal de Contas, nos termos da alínea b) do n.º 1 do artigo 114.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
+[nome], técnica superior estagiária do regime geral, área de serviço social, escalão 1, índice 310 do NSR a exercer funções na Maternidade do Dr. Alfredo da Costa, em regime de contrato administrativo de provimento - nomeada definitivamente na categoria de técnica superior de 2.ª classe do regime geral, área de serviço social, escalão 1, índice 400 do NSR do mesmo quadro de pessoal, com efeitos a partir de 1 de Janeiro de 2001, na sequência da dispensa parcial do período de estágio autorizada pela deliberação supra referenciada do conselho de administração desta Maternidade. (Processo isento de fiscalização prévia do Tribunal de Contas, nos termos da alínea b) do n.º 1 do artigo 114.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 
 3 de Dezembro de 2001. - O Administrador-Delegado, Leonel Rodrigues.

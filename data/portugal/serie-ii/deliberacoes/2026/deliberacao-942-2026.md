@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1160743640:por
 title: Deliberação n.º 942/2026
 short_title: null
-summary: Designação, em regime de substituição, de Carla Alexandre Récio Correia Duque para o cargo de diretora da Unidade
-  de Desenvolvimento Social e Autonomização.
+summary: Designação, em regime de substituição, de [nome] para o cargo de diretora da Unidade de Desenvolvimento Social e
+  Autonomização.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Deliberação n.º 942/2026
 
-Nos termos do disposto no n.º 1 do artigo 20.º e nos n.os1 e 2 do artigo 27.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, conjugado com o n.º 2 do artigo 2.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 216/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/216-2026-1119818250), de 12 de maio, e com a [Deliberação n.º 831/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/831-2026-1150573757), de 22 de julho de 2026, o Conselho Diretivo da Casa Pia de Lisboa, I. P., na reunião realizada em 23 de julho de 2026, deliberou designar, em regime de substituição, Carla Alexandre Récio Correia Duque para exercer o cargo de Diretora da Unidade de Desenvolvimento Social e Autonomização, do Departamento de Desenvolvimento da Missão, cargo de direção intermédia de 2.º grau, com efeitos a 1 de agosto de 2026, podendo a mesma optar pelo vencimento ou retribuição base da sua função, cargo ou categoria de origem, nos termos do n.º 3 do artigo 31.º do Estatuto do Pessoal Dirigente.
+Nos termos do disposto no n.º 1 do artigo 20.º e nos n.os1 e 2 do artigo 27.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, conjugado com o n.º 2 do artigo 2.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 216/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/216-2026-1119818250), de 12 de maio, e com a [Deliberação n.º 831/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/831-2026-1150573757), de 22 de julho de 2026, o Conselho Diretivo da Casa Pia de Lisboa, I. P., na reunião realizada em 23 de julho de 2026, deliberou designar, em regime de substituição, [nome] para exercer o cargo de Diretora da Unidade de Desenvolvimento Social e Autonomização, do Departamento de Desenvolvimento da Missão, cargo de direção intermédia de 2.º grau, com efeitos a 1 de agosto de 2026, podendo a mesma optar pelo vencimento ou retribuição base da sua função, cargo ou categoria de origem, nos termos do n.º 3 do artigo 31.º do Estatuto do Pessoal Dirigente.
 
 Em anexo, publica-se a nota curricular da designada.
 
@@ -103,16 +105,6 @@ Em anexo, publica-se a nota curricular da designada.
 
 ## ANEXO — Nota curricular
 
-Carla Alexandre Récio Correia Duque, nascida em [data], é mestre em Serviço Social pelo Instituto Superior Miguel Torga (2017), pós-graduada em Serviço Social pela Universidade Católica Portuguesa (2006) e licenciada em Serviço Social pelo Instituto Superior de Serviço Social de Lisboa (1995). É membro da Ordem dos Assistentes Sociais, com a cédula profissional n.º 00656.
-
-Desde 2026, coordena projetos transversais nas áreas da ação social e do acolhimento, nos serviços centrais da Casa Pia de Lisboa, I. P. Entre 2014 e 2025, exerceu funções de assistente social no Centro de Educação e Desenvolvimento de Nossa Senhora da Conceição, tendo coordenado a respetiva equipa técnica multidisciplinar nos últimos cinco anos.
-
-Entre 2013 e 2014, exerceu o cargo de Diretora Técnica do Centro de Educação e Desenvolvimento de Santa Clara, cargo de direção intermédia de 3.º grau, tendo igualmente assegurado funções de substituição do respetivo Diretor Executivo e a direção das residências Alfredo Soares e Santa Rita. Entre 1996 e 2013, exerceu funções de assistente social na Casa Pia de Lisboa, I. P., nas áreas do acolhimento residencial, das respostas educativas e da educação especial de pessoas surdas.
-
-Entre 2000 e 2004, exerceu atividade docente na licenciatura em Serviço Social da Universidade Católica Portuguesa. Foi interlocutora e representante da Casa Pia de Lisboa, I. P., em comissões sociais de freguesia, em diversos grupos de trabalho e na Assembleia de Crianças e Jovens da Cidade de Lisboa, tendo ainda orientado estágios curriculares e profissionais e projetos de voluntariado nacional e europeu.
-
-Foi membro eleito da Comissão Paritária da Casa Pia de Lisboa, I. P., entre 2013 e 2017, e integrou júris de procedimentos concursais. Participou, como organizadora e oradora, em conferências, encontros e workshops nas áreas social, comunitária e académica. Os seus interesses de investigação incidem sobre a prática do Serviço Social, designadamente infância e juventude, violência de género, contextos familiares complexos, saúde mental, Objetivos de Desenvolvimento Sustentável da Agenda 2030, direitos das pessoas com deficiência e voluntariado.
-
-Desde dezembro de 2024, exerce funções de secretária da Mesa do Conselho Geral da Ordem dos Assistentes Sociais. Integra a comissão liquidatária da Associação dos Profissionais de Serviço Social (APSS), cuja Direção Nacional integrou anteriormente, tendo desempenhado diversos outros cargos associativos desde 1997.
+[…]
 
 320032576

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por se ter verificado uma incorrecção no teor do [Edital n.º 856/2008](https:
 
 No ponto IV do referido Edital, onde se lê:
 
-"Doutora Isabel Maria Sá-Correia Leite de Almeida, Professora Catedrática Convidada do Instituto Superior Técnico da Universidade Técnica de Lisboa".
+"Doutora [nome], Professora Catedrática Convidada do Instituto Superior Técnico da Universidade Técnica de Lisboa".
 
 deve ler-se:
 
-"Doutora Isabel Maria Sá-Correia Leite de Almeida, Professora Catedrática do Instituto Superior Técnico da Universidade Técnica de Lisboa".
+"Doutora [nome], Professora Catedrática do Instituto Superior Técnico da Universidade Técnica de Lisboa".
 
 6 de Abril de 2009. - O Reitor, A. Guimarães Rodrigues.
 

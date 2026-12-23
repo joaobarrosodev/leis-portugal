@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Nos termos do n.º 2 do artigo 9.º do Regulamento da Publicação de Actos no Diário da República, aprovado pelo despacho normativo n.º 35-A/2008, de 29 de Julho, alterado pelo despacho normativo n.º 13/2009, de 1 de Abril, declara-se que o despacho n.º 406/2010, de 23 de Dezembro, publicado no Diário da República, 2.ª série, n.º 4, de 7 de Janeiro de 2010, saiu com a seguinte inexactidão que, mediante declaração da entidade emitente, assim se rectifica:
 
-No n.º 1, onde se lê «Ao abrigo do disposto no artigo 11.º do [Decreto-Lei n.º 262/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1988-375192), de 23 de Julho, nomeio Natacha Sofia Fonseca Rodrigues para prestar funções de apoio técnico-administrativo» deve ler-se «Ao abrigo do disposto nos n.os 3 e 4 do artigo 2.º do [Decreto-Lei n.º 262/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1988-375192), de 23 de Julho, nomeio Natacha Sofia Fonseca Rodrigues para prestar funções de assessoria ao meu Gabinete».
+No n.º 1, onde se lê «Ao abrigo do disposto no artigo 11.º do [Decreto-Lei n.º 262/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1988-375192), de 23 de Julho, nomeio [nome] para prestar funções de apoio técnico-administrativo» deve ler-se «Ao abrigo do disposto nos n.os 3 e 4 do artigo 2.º do [Decreto-Lei n.º 262/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1988-375192), de 23 de Julho, nomeio [nome] para prestar funções de assessoria ao meu Gabinete».
 
 17 de Novembro de 2010. - A Chefe do Gabinete, Filipa Henriques de Jesus.
 

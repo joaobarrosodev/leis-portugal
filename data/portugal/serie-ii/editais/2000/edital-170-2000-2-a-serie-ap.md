@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ O presente Regulamento tem como legislação habilitante o disposto no artigo 64
 
 ###### Artigo 1.º — Entidade organizadora
 
-A Câmara Municipal de Tavira organiza no 1.º domingo de Janeiro de cada ano o Festival de Charolas da Cidade de Tavira, tendo como patrono Sebastião Leiria.
+A Câmara Municipal de Tavira organiza no 1.º domingo de Janeiro de cada ano o Festival de Charolas da Cidade de Tavira, tendo como patrono [nome].
 
 ###### Artigo 2.º — Local e hora do evento
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1356/2003 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 20 de Agosto de 2003:
 
-Sofia Cidália da Silva Ferreira, enfermeira - autorizada a renovação de um contrato de trabalho a termo certo, pelo período de três meses, ao abrigo do n.º 3 do artigo 18.º e dos n.os 3 e 4 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção e aditamentos dados pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com efeitos a 2 de Março de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira - autorizada a renovação de um contrato de trabalho a termo certo, pelo período de três meses, ao abrigo do n.º 3 do artigo 18.º e dos n.os 3 e 4 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção e aditamentos dados pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com efeitos a 2 de Março de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 11 de Setembro de 2003. - O Director do Hospitalar, António Leuschner.

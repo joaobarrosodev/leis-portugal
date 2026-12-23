@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,7 +158,7 @@ Outras que os SASUA entendam ser necessárias e/ou relevantes.
 
 As IDUA são constituídas por:
 
-1 - Pavilhão Desportivo Prof. Doutor Aristides Hall, com uma área total de 3.284 m2, que inclui:
+1 - Pavilhão Desportivo Prof. [nome], com uma área total de 3.284 m2, que inclui:
 
 1.1 - Nave Central: integra um recinto de jogo de 26 x 45,3 m2 (área de 1.177,8 m2) para a prática de diferentes desportos coletivos e individuais, com uma bancada com capacidade para 415 assistentes, organizando-se no nível inferior da bancada, os sanitários, bar e arrumos, sala de treino teórico e sala de arquivo;
 

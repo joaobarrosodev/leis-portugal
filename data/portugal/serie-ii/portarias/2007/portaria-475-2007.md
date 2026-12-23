@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3287656:por
 title: Portaria n.º 475/2007
 short_title: null
-summary: Promoção de Paulo José de Almeida Borges Gaspar ao posto de capitão-de-mar-e-guerra
+summary: Promoção de [nome] ao posto de capitão-de-mar-e-guerra
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 475/2007
 
-Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea a) do artigo 216.º do EMFAR, o 21379, capitão-de-fragata da classe de marinha Paulo José de Almeida Borges Gaspar (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 55.º e 227.º do mencionado Estatuto, a contar de 13 de Abril de 2007, data a partir da qual lhe é contada a respectiva antiguidade e lhe são devidos os vencimentos no novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura, ocorrida nessa data, resultante da passagem à situação de adido ao quadro do 274769, capitão-de-mar-e-guerra da classe de marinha Jorge Manuel Lopes da Fonseca, ficando colocado no 1.º escalão do novo posto.
+Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea a) do artigo 216.º do EMFAR, o [número], capitão-de-fragata da classe de marinha [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 55.º e 227.º do mencionado Estatuto, a contar de 13 de Abril de 2007, data a partir da qual lhe é contada a respectiva antiguidade e lhe são devidos os vencimentos no novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura, ocorrida nessa data, resultante da passagem à situação de adido ao quadro do [número], capitão-de-mar-e-guerra da classe de marinha [nome], ficando colocado no 1.º escalão do novo posto.
 
-Este oficial, uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe à esquerda do 24580, capitão-de-mar-e-guerra da classe de marinha José António Peixoto de Queiroz.
+Este oficial, uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe à esquerda do [número], capitão-de-mar-e-guerra da classe de marinha [nome].
 
 22 de Maio de 2007. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

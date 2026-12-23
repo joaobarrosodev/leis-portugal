@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,12 +98,12 @@ validation:
 
 O Conselho Distrital de Lisboa da Ordem dos Advogados, reunido em sessão plenária de 4 de Fevereiro de 2008, delibera, ao abrigo das disposições conjugadas do n.º1, do artigo 35.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do artigo 50.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de Janeiro, delegar, com efeitos imediatos:
 
-a) A competência atribuída ao Conselho Distrital, na alínea h), do n.º1 do artigo 50.º do EOA (Promover a formação inicial e contínua dos advogados e advogados estagiários, designadamente organizando ou patrocinando conferências e sessões de estudo), na Vice-Presidente Dra. Helena C. Tomás e nos Vogais Dr. José António Covas e Dra. Rita Cruz;
+a) A competência atribuída ao Conselho Distrital, na alínea h), do n.º1 do artigo 50.º do EOA (Promover a formação inicial e contínua dos advogados e advogados estagiários, designadamente organizando ou patrocinando conferências e sessões de estudo), na Vice-Presidente Dra. [nome] e nos Vogais Dr. [nome]. [nome];
 
-b) A competência atribuída ao Conselho Distrital, na alínea m), do n.º1 do artigo 50.º do EOA (Proceder à inscrição dos advogados estagiários e à inscrição preparatória dos advogados, bem como à inscrição definitiva destes últimos, se tal for determinado pelo Conselho Geral) nos Vogais Dra. Ângela Cruz, Dr. António Neves Laranjeira e Dr. Miguel Matias;
+b) A competência atribuída ao Conselho Distrital, na alínea m), do n.º1 do artigo 50.º do EOA (Proceder à inscrição dos advogados estagiários e à inscrição preparatória dos advogados, bem como à inscrição definitiva destes últimos, se tal for determinado pelo Conselho Geral) nos Vogais Dra. [nome], Dr. [nome]. [nome];
 
-c) As competências atribuídas ao Conselho Distrital, nas alíneas p) e q), do n.º1 do artigo 50.º do EOA (Nomear advogado ao interessado que lho solicite por não encontrar quem aceite voluntariamente o seu patrocínio e notificar essa nomeação, logo que realizada, ao requerente e ao advogado nomeado e julgar a escusa que o advogado nomeado nos termos referidos na alínea anterior eventualmente alegue, e que deve requerer dentro das 48 horas contadas da notificação da sua nomeação ou do facto superveniente que a fundamente) no Vice-Presidente Dr. Jaime Medeiros;
+c) As competências atribuídas ao Conselho Distrital, nas alíneas p) e q), do n.º1 do artigo 50.º do EOA (Nomear advogado ao interessado que lho solicite por não encontrar quem aceite voluntariamente o seu patrocínio e notificar essa nomeação, logo que realizada, ao requerente e ao advogado nomeado e julgar a escusa que o advogado nomeado nos termos referidos na alínea anterior eventualmente alegue, e que deve requerer dentro das 48 horas contadas da notificação da sua nomeação ou do facto superveniente que a fundamente) no Vice-Presidente Dr. [nome];
 
-d) A competência atribuída ao Conselho Distrital, na alínea v), do n.º1 do artigo 50.º do EOA (Exercer as competências que lhe são conferidas por lei relativas aos processos de procuradoria ilícita na área do seu distrito) nos Vogais Dra. Maria Ascensão Rocha, Dra. Conceição Botas, Dr. Francisco Ferreira da Silva, Dr. Mendonça Rodrigues e Dr. Miguel Matias.
+d) A competência atribuída ao Conselho Distrital, na alínea v), do n.º1 do artigo 50.º do EOA (Exercer as competências que lhe são conferidas por lei relativas aos processos de procuradoria ilícita na área do seu distrito) nos Vogais Dra. [nome], Dra. [nome], Dr. [nome], Dr. [nome]. [nome].
 
 4 de Fevereiro de 2008. - O Presidente do Conselho Distrital de Lisboa, Carlos Pinto de Abreu.

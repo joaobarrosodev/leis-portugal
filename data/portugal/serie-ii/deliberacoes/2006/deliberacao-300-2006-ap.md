@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 300/2006 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 11 de Janeiro de 2006:
 
-Luísa Maria dos Santos Esteves Calado Ribeiro, técnica especialista de radiologia, do quadro do Hospital de D. Estefânia - autorizado o pedido de regime de acumulação de funções de dezanove horas semanais, com o Centro Hospitalar de São Francisco, S. A., nos termos do artigo 32.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com as alterações introduzidas pelos Decretos-Leis n.os [218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, e [413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, com efeitos a 1 de Janeiro de 2006.
+[nome], técnica especialista de radiologia, do quadro do Hospital de D. Estefânia - autorizado o pedido de regime de acumulação de funções de dezanove horas semanais, com o Centro Hospitalar de São Francisco, S. A., nos termos do artigo 32.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com as alterações introduzidas pelos Decretos-Leis n.os [218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, e [413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, com efeitos a 1 de Janeiro de 2006.
 
 24 de Janeiro de 2006. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

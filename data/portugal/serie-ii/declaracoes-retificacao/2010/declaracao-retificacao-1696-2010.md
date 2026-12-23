@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Declaração de rectificação n.º 1696/2010
 
 Por ter saído com inexactidão a data do despacho n.º 12 500/2010, publicado no Diário da República, 2.ª série, n.º 149, de 3 de Agosto de 2010, a p. 41 377, rectifica-se que onde se lê «Lisboa, 23 de Julho de 2010» deve ler-se «Lisboa, 19 de Julho de 2010».
 
-13 de Agosto de 2010. - O Adjunto para o Planeamento, António Carlos de Sá Campos Gil, tenente-general.
+13 de Agosto de 2010. - O Adjunto para o Planeamento, [nome], tenente-general.
 
 203612895

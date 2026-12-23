@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -176,17 +178,17 @@ Presidente - Helena Matos Silva, presidente do conselho directivo da Escola Supe
 
 Vogais efectivos:
 
-Maria Arminda da Silva Mendes Carneiro da Costa, professora-coordenadora da Escola Superior de Enfermagem Cidade do Porto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem Cidade do Porto.
 
-Maria Filomena Mendes Gaspar, professora-coordenadora da Escola Superior de Enfermagem de Maria Fernanda Resende.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de [nome].
 
-Teresa Maria Santos Potra, professora-coordenadora da Escola Superior de Enfermagem de Francisco Gentil.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Francisco Gentil.
 
 Vogais suplentes:
 
-Viriato Mascarenhas Moreira, professor-coordenador da Escola Superior de Enfermagem Calouste Gulbenkian de Lisboa.
+[nome], professor-coordenador da Escola Superior de Enfermagem Calouste Gulbenkian de Lisboa.
 
-Maria Fernanda Gaspar Brites, professora-coordenadora da Escola Superior de Enfermagem de Maria Fernanda Resende.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de [nome].
 
 O 1.º vogal efectivo substitui o presidente nas suas faltas e impedimentos.
 

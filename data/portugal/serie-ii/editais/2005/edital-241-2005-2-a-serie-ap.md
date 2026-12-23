@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -186,7 +188,7 @@ Obras situadas fora dos perímetros urbanos delimitados em PMOT's e em áreas n�
 
 Construções ligeiras, que não careçam de estudo de estabilidade, tais como casas de arrumos, telheiros, alpendres, estufas de jardins, abrigos para animais de estimação, de caça ou de guarda desde que não excedam 6 m2;
 
-As obras de construção de piscinas de uso privativo e tanques de rega com área máxima de implantação inferior a 50 m2 e de altura máxima de 1,75 m, eiras e espigueiros, fora dos espaços urbanos e em áreas não pertencentes à RAN e REN;
+As obras de construção de piscinas de uso privativo e tanques de rega com área máxima de implantação inferior a 50 m2 e de altura máxima de 1,75 m, eiras e espigueiros, fora dos espaços urbanos e em áreas não pertencentes à [nome];
 
 Arranjos de logradouros, tais como ajardinamentos e pavimentações;
 
@@ -1018,7 +1020,7 @@ Referenciação UT, em função do PDM ... Valor de K(índice 3)
 
 Referenciação UT, em função do PDM ... Valor de K3
 
-Área urbana dos lugares - Casalinho, Frade de Cima, Frade de Baixo e Gouxaria - centros concelhios de 2.ª ordem ... 0,015
+Área urbana dos lugares - Casalinho, Frade de Cima, [nome] - centros concelhios de 2.ª ordem ... 0,015
 
 Zonas industriais ... 0,005
 
@@ -1082,7 +1084,7 @@ Referenciação UT, em função do PDM ... Valor de K
 
 Área urbana de Alpiarça - zonas de expansão - ZHR ... 0,50
 
-Área urbana dos lugares - Casalinho, Frade de Cima, Frade de Baixo e Gouxaria ... 0,30
+Área urbana dos lugares - Casalinho, Frade de Cima, [nome] ... 0,30
 
 Áreas diferenciadas de aglomerados urbanos ... 0,20
 

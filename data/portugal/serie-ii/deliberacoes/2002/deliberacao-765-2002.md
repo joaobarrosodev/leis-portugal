@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 765/2002. - Por deliberação de 22 de Março de 2002 do conselho directivo:
 
-Maria Rosa Fernandes Afonso Carvalhido e Manuel Nina Martins, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Viana do Castelo - nomeados assistentes administrativos especialistas do mesmo quadro (remunerados pelo escalão 2, índice 225), ficando com a presente nomeação posicionados no escalão 1, índice 260, considerando-se exonerados dos lugares anteriores a partir da data da aceitação dos novos lugares.
+[nome], do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Viana do Castelo - nomeados assistentes administrativos especialistas do mesmo quadro (remunerados pelo escalão 2, índice 225), ficando com a presente nomeação posicionados no escalão 1, índice 260, considerando-se exonerados dos lugares anteriores a partir da data da aceitação dos novos lugares.
 
-Aldina Maria Sousa Figueiredo Moreira, do quadro de pessoal do Centro Distrital de Solidariedade e Segurança Social de Viana do Castelo - nomeada assistente administrativa especialista do quadro de pessoal deste Instituto, Delegação de Viana do Castelo (remunerada pelo escalão 5, índice 260), ficando com a presente nomeação posicionada no escalão 3, índice 285, considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar.
+[nome], do quadro de pessoal do Centro Distrital de Solidariedade e Segurança Social de Viana do Castelo - nomeada assistente administrativa especialista do quadro de pessoal deste Instituto, Delegação de Viana do Castelo (remunerada pelo escalão 5, índice 260), ficando com a presente nomeação posicionada no escalão 3, índice 285, considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

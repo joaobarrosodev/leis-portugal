@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,13 +168,13 @@ A residência na região ou disponibilidade para nela se fixar.
 
 13 - O júri nomeado para o presente concurso tem a seguinte constituição:
 
-Presidente - Carlos Jorge da Silva Luz, professor-coordenador de nomeação definitiva da Escola Superior de Tecnologia do Instituto Politécnico de Setúbal.
+Presidente - [nome], professor-coordenador de nomeação definitiva da Escola Superior de Tecnologia do Instituto Politécnico de Setúbal.
 
 Vogais:
 
-Ana Maria Caeiro Lebre Varela Crujo, professora-adjunta de nomeação definitiva da Escola Superior Agrária do Instituto Politécnico de Beja.
+[nome], professora-adjunta de nomeação definitiva da Escola Superior Agrária do Instituto Politécnico de Beja.
 
-Maria Manuela Duarte Oliveira e Azevedo, professora-adjunta de nomeação definitiva da Escola Superior de Educação do Instituto Politécnico de Beja.
+[nome], professora-adjunta de nomeação definitiva da Escola Superior de Educação do Instituto Politécnico de Beja.
 
 14 - Nos termos do disposto no despacho conjunto n.º 373/2000, de 1 de Março, publicado no Diário da República, 2.ª série, n.º 77, de 31 de Março de 2000, faz-se constar a seguinte menção: "Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação."
 

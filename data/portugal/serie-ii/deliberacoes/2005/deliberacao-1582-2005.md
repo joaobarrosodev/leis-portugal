@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1582/2005. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 20 de Outubro de 2005:
 
-Maria Graziela dos Santos Rodrigues, enfermeira graduada do quadro de pessoal do Hospital de São Teotónio, S. A., Viseu - autorizada a prática de regime de trabalho a tempo parcial, com duração de vinte e quatro horas semanais, no período compreendido entre Novembro de 2005 e Junho de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada do quadro de pessoal do Hospital de São Teotónio, S. A., Viseu - autorizada a prática de regime de trabalho a tempo parcial, com duração de vinte e quatro horas semanais, no período compreendido entre Novembro de 2005 e Junho de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 15 de Novembro de 2005. - O Director de Recursos Humanos, Fernando Almeida.

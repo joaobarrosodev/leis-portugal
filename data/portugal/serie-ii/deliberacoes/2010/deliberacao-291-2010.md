@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ Em reunião realizada a 20 de Janeiro de 2010, o Conselho de Curadores, no exerc
 
 O Reitor do ISCTE - Instituto Universitário de Lisboa, Professor Doutor Luís Antero Reto, que preside;
 
-O Vice-Reitor; Prof. Doutor António Caetano;
+O Vice-Reitor; Prof. [nome];
 
 O administrador (a designar).
 
 De acordo com o ponto 2 do artigo 33.º dos Estatutos do ISCTE-IUL foram também designados membros do Conselho de Gestão, sem funções executivas:
 
-Dr.ª Teresa Laureano (funcionário não docente);
+Dr.ª [nome] (funcionário não docente);
 
-Artur Morna (estudante).
+[nome] (estudante).
 
 20 de Janeiro de 2010. - O Presidente do Conselho de Curadores, General António Ramalho Eanes.
 

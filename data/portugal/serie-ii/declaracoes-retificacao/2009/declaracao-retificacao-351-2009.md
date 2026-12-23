@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 351/2009
 
 Para os devidos efeitos se rectifica o aviso (extracto) n.º 30767/2008, publicado na 2.ª Série do Diário da República n.º 252 de 31 de Dezembro, assim:
 
-Onde se lê "José Manuel da Silva Gomes - para a categoria de Assistente Administrativo Principal, ficando posicionado no índice 222, escalão 1", deverá ler-se "José Manuel da Silva Gomes - para a categoria de Assistente Administrativo Principal, ficando posicionado no índice 254, escalão 4".
+Onde se lê "[nome] - para a categoria de Assistente Administrativo Principal, ficando posicionado no índice 222, escalão 1", deverá ler-se "[nome] - para a categoria de Assistente Administrativo Principal, ficando posicionado no índice 254, escalão 4".
 
 31 de Dezembro de 2008. - O Presidente da Câmara, José Lopes Gonçalves Barbosa.
 

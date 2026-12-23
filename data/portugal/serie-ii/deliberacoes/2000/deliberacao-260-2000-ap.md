@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,16 +90,16 @@ validation:
 
 Deliberação n.º 260/2000 - AP. - Precedendo parecer da comissão coordenadora do conselho científico do Centro Regional de Lisboa do Instituo Português de Oncologia de Francisco Gentil, e nos termos do artigo 20.º do [Decreto-Lei n.º 124/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-1999-534996), de 20 de Abril, o conselho de administração nomeia o seguinte júri do concurso para recrutamento de um investigador auxiliar do quadro de pessoal deste Centro para a área científica de oncobiologia:
 
-Presidente: Professor Doutor Jorge Manuel de Oliveira Soares.
+Presidente: Professor Doutor [nome].
 
 Vogais:
 
-Professor Doutor António Brás da Silva Parreira.
+Professor Doutor [nome].
 
-Professor Doutor José Eduardo Torres de Enkenroth Guimarães.
+Professor Doutor [nome].
 
-Professora Doutora Maria Leonor Sá Barreiros da Silva Parreira.
+Professora [nome].
 
-Professora Doutora Maria Margarida Belasques Telhada.
+Professora [nome].
 
 30 de Dezembro de 1999. - O Conselho de Administração, (Assinaturas ilegíveis.)

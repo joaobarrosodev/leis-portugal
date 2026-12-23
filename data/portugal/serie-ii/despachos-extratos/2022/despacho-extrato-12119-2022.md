@@ -3,9 +3,7 @@ schema_version: '1.0'
 id: pt:dre:202281083:por
 title: Despacho (extrato) n.º 12119/2022
 short_title: null
-summary: Renovação da comissão de serviço dos inspetores da Polícia Judiciária Mara Patrícia Faria Pereira, Mário João Neves
-  Esteves, Micaela Maria de Melo e Branco, Nuno Filipe Nunes Correia Domingos, Pedro Manuel Batista Marques e Sérgio José
-  Vieira Pedro Pimenta
+summary: Renovação da comissão de serviço dos inspetores da Polícia Judiciária [nome], [nome], [nome], [nome], [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -27,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +84,7 @@ validation:
 
 # Despacho (extrato) n.º 12119/2022
 
-Por despacho da Senhora Procuradora-Geral da República, de 06.10.2022, foram designados, nos termos do n.º 5, do artigo 60.º do Estatuto do Ministério Público, para exercerem funções em comissão de serviço, pelo período de 4 meses, no Departamento Central de Investigação e Ação Penal da PGR, com efeitos a 1 de setembro de 2022, os Inspetores da Polícia Judiciária Mara Patrícia Faria Pereira, Mário João Neves Esteves, Micaela Maria de Melo e Branco, Nuno Filipe Nunes Correia Domingos, Pedro Manuel Batista Marques e Sérgio José Vieira Pedro Pimenta.
+Por despacho da Senhora Procuradora-Geral da República, de 06.10.2022, foram designados, nos termos do n.º 5, do artigo 60.º do Estatuto do Ministério Público, para exercerem funções em comissão de serviço, pelo período de 4 meses, no Departamento Central de Investigação e Ação Penal da PGR, com efeitos a 1 de setembro de 2022, os Inspetores da Polícia Judiciária [nome], [nome], [nome], [nome], [nome].
 
 6 de outubro de 2022. - A Secretária-Geral da Procuradoria-Geral da República, Cristina Vicente, procuradora-geral adjunta.
 

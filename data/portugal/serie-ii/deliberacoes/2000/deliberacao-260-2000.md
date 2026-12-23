@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,6 +114,6 @@ validation:
 
 Deliberação n.º 260/2000. - Por deliberação de 22 de Fevereiro de 2000 do conselho directivo:
 
-Anália Maria - nomeada, após concurso, definitivamente e por urgente conveniência de serviço, nos termos do [Decreto-Lei n.º 81-A/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-a-1996-485381), conjugado com os n.os 1 e 4 do artigo 3.º e o n.º 1 do artigo 6.º do [Decreto-Lei n.º 195/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-1997-142112), de 31 de Julho, e o artigo 128.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, revisto pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, para ocupar uma vaga na categoria de auxiliar de alimentação no quadro de pessoal deste Centro Regional, aprovado pela [Portaria n.º 1056/93](https://diariodarepublica.pt/dr/detalhe/portaria/1056-1993-668945), de 21 de Outubro, com as alterações constantes das Portarias n.os [909/95](https://diariodarepublica.pt/dr/detalhe/portaria/909-1995-461998), de 18 de Julho, e [73/98](https://diariodarepublica.pt/dr/detalhe/portaria/73-1998-209835), de 19 de Fevereiro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, após concurso, definitivamente e por urgente conveniência de serviço, nos termos do [Decreto-Lei n.º 81-A/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-a-1996-485381), conjugado com os n.os 1 e 4 do artigo 3.º e o n.º 1 do artigo 6.º do [Decreto-Lei n.º 195/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-1997-142112), de 31 de Julho, e o artigo 128.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, revisto pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, para ocupar uma vaga na categoria de auxiliar de alimentação no quadro de pessoal deste Centro Regional, aprovado pela [Portaria n.º 1056/93](https://diariodarepublica.pt/dr/detalhe/portaria/1056-1993-668945), de 21 de Outubro, com as alterações constantes das Portarias n.os [909/95](https://diariodarepublica.pt/dr/detalhe/portaria/909-1995-461998), de 18 de Julho, e [73/98](https://diariodarepublica.pt/dr/detalhe/portaria/73-1998-209835), de 19 de Fevereiro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 1 de Março de 2000. - Pelo Conselho Directivo, a Directora de Serviços de Gestão de Pessoal, Zélia Brito.

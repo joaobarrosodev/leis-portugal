@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -243,7 +245,7 @@ b) Edificações, independentemente da sua utilização, com água de origem em 
 
 2) Sempre que se verifiquem descargas acidentais, os utilizadores deverão informar a Entidade Gestora num prazo de 1h, a fim de possibilitar a adoção das medidas necessárias à minimização do risco.
 
-3) A comunicação referida no ponto anterior deve ser feita através do email agere@agere.pt e, simultaneamente, através do número de telefone 253 205 000.
+3) A comunicação referida no ponto anterior deve ser feita através do email [número] e, simultaneamente, através do número de telefone [número].
 
 4) Os prejuízos resultantes de descargas acidentais serão objeto de indemnizações nos termos da lei e, nos casos aplicáveis, de procedimento criminal.
 

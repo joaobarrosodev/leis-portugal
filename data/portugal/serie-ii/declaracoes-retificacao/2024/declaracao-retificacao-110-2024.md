@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 No número do Diário da República, a seguir indicado, deve ser considerada a seguinte retificação:
 
-Por ter saído com inexatidão o [Aviso n.º 23707/2023](https://diariodarepublica.pt/dr/detalhe/aviso/23707-2023-225392126), publicado no Diário da República, 2.ª série, n.º 236, de 7 de dezembro de 2023, retifica-se que, a p. 169, onde se lê «Ministério Adjunto e dos Assuntos Parlamentares, Armando Jesus Nabais, inspetor nível 1, AIMA, I. P.,» deve ler-se «Ministério da Justiça, Armando Jesus Nabais, inspetor nível 1, Polícia Judiciária,».
+Por ter saído com inexatidão o [Aviso n.º 23707/2023](https://diariodarepublica.pt/dr/detalhe/aviso/23707-2023-225392126), publicado no Diário da República, 2.ª série, n.º 236, de 7 de dezembro de 2023, retifica-se que, a p. 169, onde se lê «Ministério Adjunto e dos Assuntos Parlamentares, [nome], inspetor nível 1, AIMA, I. P.,» deve ler-se «Ministério da Justiça, [nome], inspetor nível 1, Polícia Judiciária,».
 
 2024-01-31. - O Diretor Central, Vasco Sérgio Costa.
 

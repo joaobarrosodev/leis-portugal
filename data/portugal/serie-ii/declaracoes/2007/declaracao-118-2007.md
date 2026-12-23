@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ Associação Académica da Guarda ... 6 250
 
 Associação de Estudantes da Escola Superior de Saúde da Guarda ... 1 250
 
-Associação Cultural Copituna d'Oppidana ... 1 717,40
+Associação Cultural [nome] ... 1 717,40
 
 19 de Abril de 2007. - O Presidente, Jorge Manuel Monteiro Mendes.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3100845:por
 title: Portaria n.º 234/2008
 short_title: null
-summary: Promoção ao posto de segundo-tenente da classe de técnicos navais em regime de contrato do subtenente António Guerreiro
-  Pacheco
+summary: Promoção ao posto de segundo-tenente da classe de técnicos navais em regime de contrato do subtenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,8 +84,8 @@ validation:
 
 # Portaria n.º 234/2008
 
-Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente, o subtenente da classe de Técnicos Navais em Regime de Contrato 9102203 António Guerreiro Pacheco, que satisfaz as condições gerais e especiais de promoção fixadas e previstas no artigo 299.º, conjugado com o artigo 56.º e as condições especiais de promoção fixadas no artigo 305.º do mencionado Estatuto, a contar de 16 de Janeiro de 2008, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o disposto no número 2 do artigo 68.º do referido Estatuto.
+Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente, o subtenente da classe de Técnicos Navais em Regime de Contrato [número] [nome], que satisfaz as condições gerais e especiais de promoção fixadas e previstas no artigo 299.º, conjugado com o artigo 56.º e as condições especiais de promoção fixadas no artigo 305.º do mencionado Estatuto, a contar de 16 de Janeiro de 2008, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o disposto no número 2 do artigo 68.º do referido Estatuto.
 
-Este militar, uma vez promovido e tal como vai ordenado, deverá ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9101703 segundo-tenente da classe de Técnicos Navais em Regime de Contrato 9101703 Miguel Neno de Almeida.
+Este militar, uma vez promovido e tal como vai ordenado, deverá ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] segundo-tenente da classe de Técnicos Navais em Regime de Contrato [número] [nome].
 
 22 de Fevereiro de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

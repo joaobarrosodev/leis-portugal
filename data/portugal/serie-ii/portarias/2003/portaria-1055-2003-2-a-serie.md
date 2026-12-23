@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Quadro de oficiais TINF:
 
 Coronel:
 
-TCOR TINF Q 018023-J, Eduardo Manuel Saraiva Monteiro, DINFA.
+TCOR TINF Q [número], [nome], DINFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR TINF 016560-D, José Francisco Pereira de Sousa, verificada em 16 de Junho de 2003.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR TINF [número], [nome], verificada em 16 de Junho de 2003.
 
 Conta a antiguidade e os efeitos administrativos desde 16 de Junho de 2003.
 

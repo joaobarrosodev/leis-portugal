@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,19 +90,19 @@ validation:
 
 Deliberação n.º 2100/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 10 de Setembro de 2004, proferido no âmbito das competências subdelegadas pelo Secretário de Estado Adjunto do Ministro da Saúde (despacho n.º 18 925/2002, de 26 de Agosto), foram ratificadas as deliberações do vogal executivo do Conselho de Administração da Maternidade do Dr. Alfredo da Costa de 23 de Junho de 2004, que autorizou a celebração de contrato de trabalho a termo certo ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, na redacção que lhe foi dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para o exercício das funções e datas a seguir indicadas:
 
-Maria Dulce Fernandes Matos, exercício de funções de auxiliar de acção médica - a partir de 14 de Julho de 2004.
+[nome], exercício de funções de auxiliar de acção médica - a partir de 14 de Julho de 2004.
 
-Maria de Fátima Matias Sousa Valente, exercício de funções de auxiliar de acção médica - a partir de 7 de Julho de 2004.
+[nome], exercício de funções de auxiliar de acção médica - a partir de 7 de Julho de 2004.
 
-Helena Paula Ramos Silva, exercício de funções de auxiliar de acção médica - a partir de 7 de Julho de 2004.
+[nome], exercício de funções de auxiliar de acção médica - a partir de 7 de Julho de 2004.
 
-Célia Alexandra Ferreira Pissara, exercício de funções de auxiliar de acção médica - a partir de 7 de Julho de 2004.
+[nome], exercício de funções de auxiliar de acção médica - a partir de 7 de Julho de 2004.
 
-Carolina Maria Oliveira Fernandes Montez, exercício de funções de auxiliar de acção médica - a partir de 7 de Julho de 2004.
+[nome], exercício de funções de auxiliar de acção médica - a partir de 7 de Julho de 2004.
 
-Ana Margarida Cardoso Mendes, exercício de funções de auxiliar de acção médica - a partir de 7 de Julho de 2004.
+[nome], exercício de funções de auxiliar de acção médica - a partir de 7 de Julho de 2004.
 
-Cristina Marinho Cruz Tércio da Silva, exercício de funções de auxiliar de acção médica - a partir de 6 de Julho de 2004.
+[nome], exercício de funções de auxiliar de acção médica - a partir de 6 de Julho de 2004.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

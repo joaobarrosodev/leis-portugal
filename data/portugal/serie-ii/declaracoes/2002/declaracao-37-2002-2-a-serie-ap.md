@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ Declaração n.º 37/2002 (2.ª série) - AP. - Por despacho do conselho de admi
 
 Autorizada a prorrogação do regime de trabalho de horário acrescido de quarenta e duas horas semanais por mais um ano, com as seguintes profissionais de enfermagem desta instituição:
 
-Filomena Maria Duarte Silveiro, enfermeira chefe - com efeitos a 1 de Agosto de 2002.
+[nome], enfermeira chefe - com efeitos a 1 de Agosto de 2002.
 
-Maria Amélia Lopes Simões Ferreira, enfermeira especialista - com efeitos a 1 de Agosto de 2002.
+[nome], enfermeira especialista - com efeitos a 1 de Agosto de 2002.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

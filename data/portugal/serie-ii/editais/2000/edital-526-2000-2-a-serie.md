@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,4 +110,4 @@ a) Certidão comprovativa da titularidade do grau académico que possuem;
 
 b) Curriculum vitae que indique as condições susceptíveis de permitir um juízo de mérito ou preferência.
 
-10 de Julho de 2000. - Pelo Reitor, o Vice-Reitor, José Guilherme Fernandes.
+10 de Julho de 2000. - Pelo Reitor, o Vice-Reitor, [nome].

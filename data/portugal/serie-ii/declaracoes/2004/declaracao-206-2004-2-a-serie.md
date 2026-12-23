@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Declaração n.º 206/2004 (2.ª série):
 
-Ana Paula Gonçalves Jesus Loureiro Esquito - convertida em definitiva em 19 de Maio de 2004, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a sua nomeação em comissão de serviço como oficial porteira do quadro do pessoal das Varas de Competência Mista Cível e Criminal de Sintra. (Não carece de fiscalização prévia do Tribunal de Contas. Os encargos são suportados pelo Orçamento do Estado.)
+[nome] - convertida em definitiva em 19 de Maio de 2004, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a sua nomeação em comissão de serviço como oficial porteira do quadro do pessoal das Varas de Competência Mista Cível e Criminal de Sintra. (Não carece de fiscalização prévia do Tribunal de Contas. Os encargos são suportados pelo Orçamento do Estado.)
 
 22 de Julho de 2004. - Pela Directora de Serviços, o Chefe de Divisão, Lourenço Lopes Torres.

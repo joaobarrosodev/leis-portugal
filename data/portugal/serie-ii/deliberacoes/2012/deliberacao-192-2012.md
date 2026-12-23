@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1701495:por
 title: Deliberação n.º 192/2012
 short_title: null
-summary: Autoriza a prorrogação do regime de trabalho de horário acrescido à enfermeira Alexandrina Maria Monteiro Barbosa
+summary: Autoriza a prorrogação do regime de trabalho de horário acrescido à enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 192/2012
 
-Por deliberação do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., datada de 20 de janeiro de 2011, foi autorizada a prorrogação do regime de trabalho de horário acrescido, pelo período de um ano, à enfermeira, Alexandrina Maria Monteiro Barbosa, para a Administração Regional de Saúde do Norte, I. P./Projeto Auto-Estima, a partir de 1 de março de 2011.
+Por deliberação do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., datada de 20 de janeiro de 2011, foi autorizada a prorrogação do regime de trabalho de horário acrescido, pelo período de um ano, à enfermeira, [nome], para a Administração Regional de Saúde do Norte, I. P./Projeto Auto-Estima, a partir de 1 de março de 2011.
 
 25 de janeiro de 2012. - O Vogal do Conselho Diretivo, Rui Afonso Móia Pereira Cernadas.
 

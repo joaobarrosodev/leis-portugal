@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ No Diário da República, 2.ª série, n.º 13, de 20 de janeiro de 2025, foi pu
 
 Assim, onde se lê:
 
-«[...] foi nomeado, em comissão de serviço, à data do despacho, pelo período de três anos, renovável por iguais períodos de tempo, o licenciado, Paulo Sérgio Leocádio Bernardo [...]»
+«[...] foi nomeado, em comissão de serviço, à data do despacho, pelo período de três anos, renovável por iguais períodos de tempo, o licenciado, [nome] [...]»
 
 deve ler-se:
 
-«[...] foi nomeado, em comissão de serviço, com efeitos a 2 de dezembro de 2024, pelo período de três anos, renovável por iguais períodos de tempo, o licenciado, Paulo Sérgio Leocádio Bernardo [...]»
+«[...] foi nomeado, em comissão de serviço, com efeitos a 2 de dezembro de 2024, pelo período de três anos, renovável por iguais períodos de tempo, o licenciado, [nome] [...]»
 
 11 de fevereiro de 2025. - O Presidente da Câmara, Nuno Moita da Costa.
 

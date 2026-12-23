@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1007/2000 - AP. - Por deliberação do conselho de administração de 16 de Março de 2000:
 
-Dr. Paulo Alexandre Arroja de Almeida e Dr.ª Sílvia Alexandra Albuquerque e Castro Almeida - autorizada a celebração de contrato de trabalho a termo certo, ao abrigo do n.o 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, com a categoria de assistentes de psiquiatria, por urgente conveniência de serviço, por um período de três meses, com efeitos a 1 de Abril de 2000. Este contrato foi ratificado por despacho de 9 de Maio de 2000 do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde.
+Dr. [nome].ª [nome] - autorizada a celebração de contrato de trabalho a termo certo, ao abrigo do n.o 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, com a categoria de assistentes de psiquiatria, por urgente conveniência de serviço, por um período de três meses, com efeitos a 1 de Abril de 2000. Este contrato foi ratificado por despacho de 9 de Maio de 2000 do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde.
 
 22 de Maio de 2000. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

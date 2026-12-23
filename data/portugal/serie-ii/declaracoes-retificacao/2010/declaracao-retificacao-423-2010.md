@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,31 +90,31 @@ validation:
 
 Nos termos do artigo 46.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, e com base na deliberação da Câmara de 25 de Janeiro de 2010, relativa à alteração de posicionamento remuneratório - exercício de opção gestionária, tornam-se públicos os trabalhadores que alteraram o seu posicionamento remuneratório, com efeitos a partir de 1 de Janeiro de 2010, efectuando as seguintes rectificações:
 
-António Maria Martins - onde se lê «2.ª posição e 14.º nível remuneratório» deve ler-se «9.ª posição e 14.º nível remuneratório»;
+[nome] - onde se lê «2.ª posição e 14.º nível remuneratório» deve ler-se «9.ª posição e 14.º nível remuneratório»;
 
-Maria Conceição Martins P. Matos - onde se lê «6.ª posição e 11.º nível remuneratório» deve ler-se «2.ª posição e 2.º nível remuneratório»;
+[nome] - onde se lê «6.ª posição e 11.º nível remuneratório» deve ler-se «2.ª posição e 2.º nível remuneratório»;
 
-Maria da Graça Fernandes Pereira Monteiro - onde se lê «6.ª posição e 11.º nível remuneratório» deve ler-se 2.ª posição e 2.º nível remuneratório»;
+[nome] - onde se lê «6.ª posição e 11.º nível remuneratório» deve ler-se 2.ª posição e 2.º nível remuneratório»;
 
-Maria Lurdes Fernandes Mendes de Sá - 6.ª posição e 11.º nível remuneratório, Maria de Lurdes da Costa - onde se lê «6.ª posição e 11.º nível remuneratório» deve ler-se «2.ª posição e 2.º nível remuneratório»;
+[nome] - 6.ª posição e 11.º nível remuneratório, [nome] - onde se lê «6.ª posição e 11.º nível remuneratório» deve ler-se «2.ª posição e 2.º nível remuneratório»;
 
-Custódia de Sá da Silva Correia - onde se lê «6.ª posição e 11.º nível remuneratório» deve ler-se «2.ª posição e 2.º nível remuneratório»;
+[nome] - onde se lê «6.ª posição e 11.º nível remuneratório» deve ler-se «2.ª posição e 2.º nível remuneratório»;
 
-Almerinda Sagres de Lima Pereira - onde se lê «6.ª posição e 11.º nível remuneratório» deve ler-se «2.ª posição e 2.º nível remuneratório»;
+[nome] - onde se lê «6.ª posição e 11.º nível remuneratório» deve ler-se «2.ª posição e 2.º nível remuneratório»;
 
-Delfina Morais de Sousa Freitas Pimenta - onde se lê «6.ª posição e 11.º nível remuneratório» deve ler-se «2.ª posição e 2.º nível remuneratório»;
+[nome] - onde se lê «6.ª posição e 11.º nível remuneratório» deve ler-se «2.ª posição e 2.º nível remuneratório»;
 
-João Oliveira Martins - onde se lê «6.ª posição e 11.º nível remuneratório» deve ler-se «2.ª posição e 2.º nível remuneratório»;
+[nome] - onde se lê «6.ª posição e 11.º nível remuneratório» deve ler-se «2.ª posição e 2.º nível remuneratório»;
 
-Maria da Conceição Lopes Cunha - onde se lê «6.ª posição e 11.º nível remuneratório» deve ler-se «2.ª posição e 2.º nível remuneratório»;
+[nome] - onde se lê «6.ª posição e 11.º nível remuneratório» deve ler-se «2.ª posição e 2.º nível remuneratório»;
 
-Maria da Conceição Matos Fernandes - onde se lê «6.ª posição e 11.º nível remuneratório» deve ler-se «2.ª posição e 2.º nível remuneratório»;
+[nome] - onde se lê «6.ª posição e 11.º nível remuneratório» deve ler-se «2.ª posição e 2.º nível remuneratório»;
 
-Maria Adelaide Pereira Martins Rio - onde se lê «6.ª posição e 11.º nível remuneratório» deve ler-se «2.ª posição e 2.º nível remuneratório»;
+[nome] - onde se lê «6.ª posição e 11.º nível remuneratório» deve ler-se «2.ª posição e 2.º nível remuneratório»;
 
-Eduarda Gonçalves Cunha Esteves - onde se lê «6.ª posição e 11.º nível remuneratório» deve ler-se «2.ª posição e 2.º nível remuneratório»;
+[nome] - onde se lê «6.ª posição e 11.º nível remuneratório» deve ler-se «2.ª posição e 2.º nível remuneratório»;
 
-Adriano Gonçalves de Matos - onde se lê «6.ª posição e 11.º nível remuneratório» deve ler-se «2.ª posição e 2.º nível remuneratório».
+[nome] - onde se lê «6.ª posição e 11.º nível remuneratório» deve ler-se «2.ª posição e 2.º nível remuneratório».
 
 18 de Fevereiro de 2010. - O Presidente da Câmara, Victor Mendes.
 

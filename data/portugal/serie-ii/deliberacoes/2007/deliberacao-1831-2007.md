@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2574462:por
 title: Deliberação n.º 1831/2007
 short_title: null
-summary: Nomeação da comissão de avaliação curricular do Dr. António José Maia de Oliveira, assistente de ortopedia
+summary: Nomeação da comissão de avaliação curricular do Dr. [nome], assistente de ortopedia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ validation:
 
 # Deliberação n.º 1831/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 11 de Julho de 2007, foram nomeados elementos da comissão de avaliação curricular com vista à progressão à categoria de assistente graduado do Dr. António José Maia de Oliveira, assistente de ortopedia do quadro de pessoal do Hospital José Joaquim Fernandes, Beja, nos termos da alínea b), do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, os seguintes médicos:
+Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 11 de Julho de 2007, foram nomeados elementos da comissão de avaliação curricular com vista à progressão à categoria de assistente graduado do Dr. [nome], assistente de ortopedia do quadro de pessoal do Hospital José [nome], Beja, nos termos da alínea b), do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, os seguintes médicos:
 
-Presidente do júri - Dr. Luís Manuel Palma, chefe de serviço de ortopedia.
+Presidente do júri - Dr. [nome], chefe de serviço de ortopedia.
 
 Vogais:
 
-1.º Dr. Rui Eduardo Nobre Sousa, chefe de serviço de ortopedia.
+1.º Dr. [nome], chefe de serviço de ortopedia.
 
-2.º Dr. José Vítor Gomes Costa, assistente graduado de ortopedia.
+2.º Dr. [nome], assistente graduado de ortopedia.
 
 3 de Setembro de 2007. - O Presidente do Conselho de Administração, Rui Sousa Santos.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 # Portaria n.º 512/2004 (2.ª série)
 
-Portaria n.º 512/2004 (2.ª série). - Pela [Portaria n.º 740/75](https://diariodarepublica.pt/dr/detalhe/portaria/740-1975-311215), de 13 de Dezembro, foi expropriado o prédio rústico denominado "Herdade dos Machados", inscrito na matriz cadastral sob o artigo 1 da secção I a I-8, da freguesia de Santo Agostinho, do concelho de Moura, com a área de 6101,0825 ha, em nome de Ermelinda Neves Bernardino Santos Jorge.
+Portaria n.º 512/2004 (2.ª série). - Pela [Portaria n.º 740/75](https://diariodarepublica.pt/dr/detalhe/portaria/740-1975-311215), de 13 de Dezembro, foi expropriado o prédio rústico denominado "Herdade dos Machados", inscrito na matriz cadastral sob o artigo [número] da secção I a I-[número], da freguesia de Santo Agostinho, do concelho de Moura, com a área de 6101,0825 ha, em nome de [nome].
 
-Na sequência do pedido de reversão dos lotes n.os 23-O, com a área de 10,2460 ha, e 53-F, com a área de 2,85 ha, do citado prédio, apresentado por Arnalda Neves Tavares da Costa e Nuno Tristão Neves, na qualidade de legítimos herdeiros do sujeito passivo da expropriação, foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado que os ex-titulares, ora requerentes, detêm a posse dos referidos lotes.
+Na sequência do pedido de reversão dos lotes n.os 23-O, com a área de 10,2460 ha, e 53-F, com a área de 2,85 ha, do citado prédio, apresentado por [nome], na qualidade de legítimos herdeiros do sujeito passivo da expropriação, foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado que os ex-titulares, ora requerentes, detêm a posse dos referidos lotes.
 
 Nestes termos:
 

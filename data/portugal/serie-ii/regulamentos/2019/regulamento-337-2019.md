@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ validation:
 
 # Regulamento n.º 337/2019
 
-Ao abrigo do n.º 3 do artigo 14.º do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, na redação dada pelo [Decreto-Lei n.º 62/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2018-115924012), de 6 de agosto, a Escola Superior de Saúde Egas Moniz torna público a alteração ao seu [Regulamento n.º 64/2018](https://diariodarepublica.pt/dr/detalhe/regulamento/64-2018-114569147), do Concurso Especial de Acesso e Ingresso para Estudantes Internacionais, de 24 de janeiro publicado na 2.ª série, n.º 17, do Diário da República. Após aprovação pelos órgãos competentes deste estabelecimento de ensino a Egas Moniz - Cooperativa de Ensino Superior, CRL., sua entidade instituidora, manda publicar o referido Regulamento.
+Ao abrigo do n.º 3 do artigo 14.º do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, na redação dada pelo [Decreto-Lei n.º 62/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2018-115924012), de 6 de agosto, a Escola Superior de Saúde [nome] torna público a alteração ao seu [Regulamento n.º 64/2018](https://diariodarepublica.pt/dr/detalhe/regulamento/64-2018-114569147), do Concurso Especial de Acesso e Ingresso para Estudantes Internacionais, de 24 de janeiro publicado na 2.ª série, n.º 17, do Diário da República. Após aprovação pelos órgãos competentes deste estabelecimento de ensino a Egas Moniz - Cooperativa de Ensino Superior, CRL., sua entidade instituidora, manda publicar o referido Regulamento.
 
 26 de março de 2019. - O Presidente da Direção, José João Baltazar Mendes.
 
@@ -135,7 +137,7 @@ Concurso Especial de Acesso e Ingresso para Estudantes Internacionais
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento disciplina o concurso especial de acesso e ingresso do estudante internacional à Escola Superior de Saúde Egas Moniz, adiante designada por ESSEM, ao abrigo do disposto no artigo 14.º do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, na sua redação atual.
+O presente Regulamento disciplina o concurso especial de acesso e ingresso do estudante internacional à Escola Superior de Saúde [nome], adiante designada por ESSEM, ao abrigo do disposto no artigo 14.º do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, na sua redação atual.
 
 ###### Artigo 2.º — Âmbito
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -208,7 +210,7 @@ d) Comprovativo do pagamento da taxa.
 
 3 - Nas situações previstas no n.º 3 do artigo 3.º do presente Regulamento, o pedido carece de parecer prévio obrigatório e vinculativo entre as autoridades de transportes competentes, para além das autorizações aplicáveis.
 
-4 - Os Operadores de transportes devem remeter o pedido de exploração conjunta da totalidade ou de parte dos serviços que explorem conforme modelo constante do anexo ao presente regulamento, e enviar o acordo e o comprovativo do pagamento da taxa para a AML, via correio eletrónico, para o endereço amlcorreio@aml.pt.
+4 - Os Operadores de transportes devem remeter o pedido de exploração conjunta da totalidade ou de parte dos serviços que explorem conforme modelo constante do anexo ao presente regulamento, e enviar o acordo e o comprovativo do pagamento da taxa para a AML, via correio eletrónico, para o endereço [número].
 
 5 - Simultaneamente, os Operadores de transportes devem registar o acordo de exploração conjunta pretendido no módulo SICO do SIGGESC, conforme definido no n.º 5 do artigo 3.º do presente Regulamento, notificando e enviando os respetivos elementos para a AML para o endereço eletrónico referido no número anterior, após a sua conclusão.
 
@@ -236,7 +238,7 @@ Toda a documentação deve ser entregue em formato digital ou, excecionalmente, 
 
 ###### Artigo 8.º — Disposição transitória
 
-Quando o SIGGESC ou uma outra plataforma eletrónica não tiver disponível as funcionalidades adequadas ao processo e registo de pedidos de exploração conjunta de serviços públicos de transporte rodoviário de passageiros, os Operadores de transportes devem remeter à AML, via correio eletrónico, para o endereço amlcorreio@aml.pt, o requerimento, o acordo e o comprovativo do pagamento da taxa, bem como os projetos de «croqui» (mapa com itinerário e paragens), e/ou horários ou frequências, e/ou tarifas, e/ou sistema de cobrança, consoante o acordo venha a introduzir alteração a qualquer um destes elementos.
+Quando o SIGGESC ou uma outra plataforma eletrónica não tiver disponível as funcionalidades adequadas ao processo e registo de pedidos de exploração conjunta de serviços públicos de transporte rodoviário de passageiros, os Operadores de transportes devem remeter à AML, via correio eletrónico, para o endereço [número], o requerimento, o acordo e o comprovativo do pagamento da taxa, bem como os projetos de «croqui» (mapa com itinerário e paragens), e/ou horários ou frequências, e/ou tarifas, e/ou sistema de cobrança, consoante o acordo venha a introduzir alteração a qualquer um destes elementos.
 
 ###### Artigo 9.º — Publicidade
 

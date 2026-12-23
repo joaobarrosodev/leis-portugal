@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 559/2002 - AP. - Por deliberação do conselho de administração da Administração Regional da Saúde de Lisboa e Vale do Tejo de 16 de Janeiro de 2002:
 
-Ana Teresa Carvalho Pereira Guerreiro - contratada como técnica-adjunta de informática, em regime de contrato de trabalho a termo certo, por urgente conveniência de serviço, ao abrigo do disposto no [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, alterado pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, pelo período de seis meses, com início em 11 de Fevereiro de 2002. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome] - contratada como técnica-adjunta de informática, em regime de contrato de trabalho a termo certo, por urgente conveniência de serviço, ao abrigo do disposto no [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, alterado pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, pelo período de seis meses, com início em 11 de Fevereiro de 2002. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 1 de Fevereiro de 2002. - O Director, Alfredo Lacerda Cabral.

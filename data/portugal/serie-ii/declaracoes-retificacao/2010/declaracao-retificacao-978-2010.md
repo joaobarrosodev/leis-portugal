@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,27 +99,27 @@ Assim:
 
 i) Relativamente ao procedimento concursal com a referência F) (carreira de assistente operacional, categoria de assistente operacional - jardineiro) o júri a considerar é o seguinte:
 
-Presidente do júri - Sónia Sofia Cardoso Almeida, técnica superior (ambiente) da Câmara Municipal de Reguengos de Monsaraz.
+Presidente do júri - [nome], técnica superior (ambiente) da Câmara Municipal de Reguengos de Monsaraz.
 
-1.º vogal efectivo - Ana Margarida Paixão Ferreira, técnica superior (arquitectura paisagista) da Câmara Municipal de Reguengos de Monsaraz.
+1.º vogal efectivo - [nome], técnica superior (arquitectura paisagista) da Câmara Municipal de Reguengos de Monsaraz.
 
-2.º vogal efectivo - José Luís Janeiro de Oliveira Merca, técnico superior (serviço social) da Câmara Municipal de Reguengos de Monsaraz.
+2.º vogal efectivo - [nome], técnico superior (serviço social) da Câmara Municipal de Reguengos de Monsaraz.
 
-1.º vogal suplente - Laurentino Jesus Godinho, coordenador técnico (recursos humanos) da Câmara Municipal de Reguengos de Monsaraz.
+1.º vogal suplente - [nome], coordenador técnico (recursos humanos) da Câmara Municipal de Reguengos de Monsaraz.
 
-2.º vogal suplente - Rui David Horta Almeida Marques Viegas Paixão, técnico superior (psicologia) da Câmara Municipal de Reguengos de Monsaraz.
+2.º vogal suplente - [nome], técnico superior (psicologia) da Câmara Municipal de Reguengos de Monsaraz.
 
 ii) Relativamente ao procedimento concursal com a referência G) (carreira de assistente operacional, categoria de assistente operacional - auxiliar de acção educativa) o júri a considerar é o seguinte:
 
-Presidente do júri - João Paulo Passinhas Batista, técnico superior (gestão autárquica) da Câmara Municipal de Reguengos de Monsaraz.
+Presidente do júri - [nome], técnico superior (gestão autárquica) da Câmara Municipal de Reguengos de Monsaraz.
 
-1.º vogal efectivo - José Luís Janeiro de Oliveira Merca, técnico superior (serviço social) da Câmara Municipal de Reguengos de Monsaraz.
+1.º vogal efectivo - [nome], técnico superior (serviço social) da Câmara Municipal de Reguengos de Monsaraz.
 
-2.º vogal efectivo - Laurentino Jesus Godinho, coordenador técnico (recursos humanos) da Câmara Municipal de Reguengos de Monsaraz.
+2.º vogal efectivo - [nome], coordenador técnico (recursos humanos) da Câmara Municipal de Reguengos de Monsaraz.
 
-1.º vogal suplente - Cátia Isabel Carvalho Lopes, técnica superior (gestão de recursos humanos) da Câmara Municipal de Reguengos de Monsaraz.
+1.º vogal suplente - [nome], técnica superior (gestão de recursos humanos) da Câmara Municipal de Reguengos de Monsaraz.
 
-2.º vogal suplente - Neusa Isabel da Luz Medinas, técnica superior (animação cultural) da Câmara Municipal de Reguengos de Monsaraz.
+2.º vogal suplente - [nome], técnica superior (animação cultural) da Câmara Municipal de Reguengos de Monsaraz.
 
 Mais se informa que é concedido novo prazo de 10 dias úteis para apresentação de candidaturas, contados da data da publicação do presente aviso no Diário da República. As candidaturas apresentadas dentro do prazo previsto no aviso n.º 8224/2010, publicado no Diário da República, 2.ª série, n.º 79, de 23 de Abril de 2010, consideram-se válidas para efeitos do procedimento.
 

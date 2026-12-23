@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 730/2004 - AP. - Por deliberações do conselho de administração da Administração Regional de Saúde do Centro de 8 de Janeiro de 2004 e do conselho de administração da Administração Regional de Saúde do Norte de 25 de Fevereiro de 2004:
 
-Maria Belém Almeida Machado Monteiro, assistente administrativa especialista do Hospital José Luciano de Castro - Anadia - autorizada a transferência para este Centro Hospitalar. (Não carecem de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa especialista do Hospital José [nome] - Anadia - autorizada a transferência para este Centro Hospitalar. (Não carecem de fiscalização prévia do Tribunal de Contas.)
 
 15 de Março de 2004. - O Vogal Executivo do Conselho de Administração, Luís António Castanheira Nunes.

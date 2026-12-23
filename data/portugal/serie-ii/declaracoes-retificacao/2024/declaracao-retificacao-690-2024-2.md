@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 690/2024/2
 
-Retifica o [Aviso (extrato) n.º 24187/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/24187-2023-230093628), publicado no Diário da República, 2.ª série, n.º 240, de 14 de dezembro de 2023, referente à consolidação definitiva de mobilidade na carreira e categoria de assistente técnico do trabalhador Nuno Miguel Pereira Vieira, pelo que onde se lê:
+Retifica o [Aviso (extrato) n.º 24187/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/24187-2023-230093628), publicado no Diário da República, 2.ª série, n.º 240, de 14 de dezembro de 2023, referente à consolidação definitiva de mobilidade na carreira e categoria de assistente técnico do trabalhador [nome], pelo que onde se lê:
 
 "[…] continuando a auferir a remuneração, correspondente à 2.ª posição remuneratória e ao 8.º nível remuneratório da carreira de assistente operacional, da Tabela Remuneratória Única."
 

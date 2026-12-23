@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ Considerando que o n.º 5 do artigo 21.º da [Lei n.º 2/2004](https://diariodar
 
 Considerando ainda que o n.º 8 do mesmo artigo consagra que «Os titulares de cargos de direcção intermédia são providos por despacho do dirigente máximo do serviço ou organismo, em comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo.».
 
-E atendendo, por fim, a que o júri de selecção do referido procedimento concursal, através da sua acta n.º 3, datada de 12 de Maio de 2011, propôs ao Conselho Directivo a nomeação no cargo a prover do candidato Pedro Manuel Gomes da Costa Gomes Andrade, por ter sido aquele que alcançou a mais alta pontuação e por ter demonstrado possuir competência técnica e aptidão para o exercício das funções de direcção postas a concurso.
+E atendendo, por fim, a que o júri de selecção do referido procedimento concursal, através da sua acta n.º 3, datada de 12 de Maio de 2011, propôs ao Conselho Directivo a nomeação no cargo a prover do candidato [nome], por ter sido aquele que alcançou a mais alta pontuação e por ter demonstrado possuir competência técnica e aptidão para o exercício das funções de direcção postas a concurso.
 
 Existe cabimento orçamental nas rubricas 01.01.03.01; 01.01.11; 01.01.13; 01.01.14 e 01.03.05.02.
 
@@ -109,7 +111,7 @@ Nestes termos, com fundamento na acta n.º 3 do júri do supra referido procedim
 
 1 - Homologar a acta n.º 3 do júri cuja cópia se anexa à presente deliberação dela fazendo parte integrante;
 
-2 - Nomear o Licenciado Pedro Manuel Gomes da Costa Gomes Andrade para exercer o cargo de Director do Departamento de Apoio à Gestão - cargo de direcção intermédia de 2.º grau, por se considerar que este candidato reúne os requisitos legais exigidos para o provimento do cargo, por ter obtido a mais alta pontuação e por ter demonstrado possuir a competência técnica e a aptidão para o exercício das funções de direcção postas a concurso, conforme se constata do procedimento concursal;
+2 - Nomear o Licenciado [nome] para exercer o cargo de Director do Departamento de Apoio à Gestão - cargo de direcção intermédia de 2.º grau, por se considerar que este candidato reúne os requisitos legais exigidos para o provimento do cargo, por ter obtido a mais alta pontuação e por ter demonstrado possuir a competência técnica e a aptidão para o exercício das funções de direcção postas a concurso, conforme se constata do procedimento concursal;
 
 3 - A presente nomeação é efectuada em regime de comissão de serviço, pelo período de 3 anos, renovável por iguais períodos de tempo e produz efeitos à data da presente deliberação;
 
@@ -119,6 +121,6 @@ Nestes termos, com fundamento na acta n.º 3 do júri do supra referido procedim
 
 Nota curricular
 
-Pedro Manuel Gomes da Costa Gomes Andrade, Licenciado em Economia pela Faculdade de Economia da Universidade do Porto, bacharel em Contabilidade e Administração pelo Instituto Superior de Contabilidade e Administração do Porto e Master in Business Information pela Universidade Católica Portuguesa. Concluiu em 2010 o programa de Formação em Gestão pública (Forgep). Desempenha funções de Director de Apoio à Gestão no Instituto de Gestão de Fundos de Capitalização da Segurança Social, I. P., desde Maio de 2007, tendo desempenhado anteriormente, na mesma organização, funções como Director de Sistemas de Informação (de Janeiro de 2004 a Maio de 2007) e de Coordenador da Direcção de Informática (de Março 2000 a Janeiro de 2004). Desempenhou ainda cargos no Banco Nacional Ultramarino, S. A., no Banco Totta & Açores, S. A., na Precimpor SGPS, S. A., e na Cimpor, S. A., nos anos que precederam o seu ingresso na Segurança Social.
+[…]
 
 204989183

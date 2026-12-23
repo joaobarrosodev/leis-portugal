@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -195,7 +197,7 @@ Valor anual da Bolsa de Mérito Desportivo
 
 | Prova | Classificação | Escalão | Valor |
 | --- | --- | --- | --- |
-| Atleta integrado em Projeto Olímpico/ Paralímpico/ Esperança Olímpica | Até 2.000,00€ |  |  |
+| Atleta integrado em Projeto Olímpico/ Paralímpico/ [nome] | Até 2.000,00€ |  |  |
 | Campeonato do Mundo e Campeonato da Europa | Primeiros 3 classificados | Todos os escalões | Até 1.500,00€ |
 | Participação | Até 23 anos | Até 1.100,00€ |  |
 | Mais 23 anos | Até 1.000,00€ |  |  |

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:372641:por
 title: Decreto-Lei n.º 37049
 short_title: null
-summary: Insere disposições relativas à administração dos bens doados ao Estado pelo Dr. Júlio de Campos Melo e Matos, ao
+summary: Insere disposições relativas à administração dos bens doados ao Estado pelo Dr. [nome], ao
   reconhecimento do direito à percepção das pensões acordadas e à exploração agrícola e pecuária da Quinta da Lajeosa
 jurisdiction: portugal
 territory: null
@@ -108,9 +108,9 @@ validation:
 
 > Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/09/21000/09550956.pdf)
 
-Por escritura de 15 de Outubro de 1943, observadas as disposições do Decreto-Lei n.º 31:156, de 3 de Março de 1941, o Dr. Júlio de Campos Melo e Matos doou ao Estado um conjunto de propriedades sitas na Aldeia do Souto, do concelho da Covilhã, entre as quais a mais importante, chamada Quinta da Lajeosa, com a condição de serem aproveitadas para um estabelecimento de ensino prático de agricultura, que se denominará Escola-Quinta da Lajeosa.
+Por escritura de 15 de Outubro de 1943, observadas as disposições do Decreto-Lei n.º 31:156, de 3 de Março de 1941, o Dr. [nome] doou ao Estado um conjunto de propriedades sitas na Aldeia do Souto, do concelho da Covilhã, entre as quais a mais importante, chamada Quinta da Lajeosa, com a condição de serem aproveitadas para um estabelecimento de ensino prático de agricultura, que se denominará Escola-Quinta da Lajeosa.
 
-Além disso, o Estado obrigou-se ao pagamento de uma pensão vitalícia mensal de 2.000$, em comum, a Gastão de Melo e Matos e Ilda de Melo e Matos, sobrinhos daquele benemérito doador, com sobrevivência total para o último falecido, e de outra igual, e nas mesmas condições, aos sobrinhos Carlos de Melo e Castro de Matos e Mário de Melo e Castro de Matos, a partir de 1 de Janeiro último, data em que o Estado tomou posse de todas as propriedades, por falecimento daquele Dr. Júlio de Campos de Melo e Matos, ocorrido em Dezembro do ano passado.
+Além disso, o Estado obrigou-se ao pagamento de uma pensão vitalícia mensal de 2.000$, em comum, a [nome] e [nome], sobrinhos daquele benemérito doador, com sobrevivência total para o último falecido, e de outra igual, e nas mesmas condições, aos sobrinhos [nome] e [nome], a partir de 1 de Janeiro último, data em que o Estado tomou posse de todas as propriedades, por falecimento daquele Dr. [nome], ocorrido em Dezembro do ano passado.
 
 Assim:
 
@@ -122,13 +122,13 @@ Considerando que por isso se torna necessário harmonizar as normas a que deve e
 
 Usando da faculdade conferida pela 1.ª parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
 
-Artigo 1.º É concedida a Gastão de Melo e Matos e a Ilda de Melo e Matos, sobrinhos do Dr. Júlio de Campos de Melo e Matos, com vencimento a partir de 1 de Janeiro de 1948, a pensão vitalícia mensal de 2.000$ (1.000$ para cada um), com sobrevivência total.
+Artigo 1.º É concedida a [nome] e a [nome], sobrinhos do Dr. [nome], com vencimento a partir de 1 de Janeiro de 1948, a pensão vitalícia mensal de 2.000$ (1.000$ para cada um), com sobrevivência total.
 
 § único. Esta pensão é isenta de quaisquer encargos fiscais, à excepção do imposto do selo relativo ao seu recebimento.
 
-Art. 2.º É igualmente concedida a Carlos de Melo e Castro de Matos e a Mário de Melo e Castro de Matos uma pensão vitalícia mensal de 2.000$ (1.000$ para cada um), nas mesmas condições da referida no artigo anterior e seu § único.
+Art. 2.º É igualmente concedida a [nome] e a [nome] uma pensão vitalícia mensal de 2.000$ (1.000$ para cada um), nas mesmas condições da referida no artigo anterior e seu § único.
 
-Art. 3.º Enquanto não for definitivamente organizada e dotada de adequado estatuto a escola prática para trabalhadores agrícolas denominada Escola-Quinta da Lajeosa, a instalar, nos termos da respectiva escritura, no conjunto de propriedades para tal fim doadas ao Estado pelo Dr. Júlio de Campos de Melo e Matos, caberá a administração destes bens à Direcção-Geral da Fazenda Pública, que poderá propor ao Ministro das Finanças a nomeação de administrador competente.
+Art. 3.º Enquanto não for definitivamente organizada e dotada de adequado estatuto a escola prática para trabalhadores agrícolas denominada Escola-Quinta da Lajeosa, a instalar, nos termos da respectiva escritura, no conjunto de propriedades para tal fim doadas ao Estado pelo Dr. [nome], caberá a administração destes bens à Direcção-Geral da Fazenda Pública, que poderá propor ao Ministro das Finanças a nomeação de administrador competente.
 
 Art. 4.º Fica a Direcção-Geral da Fazenda Pública autorizada a requisitar à 2.ª Repartição da Direcção-Geral da Contabilidade Pública as importâncias destinadas à realização das despesas indispensáveis à administração do conjunto de propriedades mencionadas no artigo anterior.
 

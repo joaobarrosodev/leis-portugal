@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ Associação Desportiva Recreativa Cultural Penaverdense (subsídio para desenvo
 
 Associação Académica de Coimbra (subsídio para desfile na queima das fitas/quintanistas do curso de medicina) - 125 euros.
 
-Associação de Melhoramentos, Cultural e Recreativa de Moreira (subsídio para realização da feira/festa do queijo) - 624,35 euros.
+Associação de Melhoramentos, Cultural e Recreativa [nome] (subsídio para realização da feira/festa do queijo) - 624,35 euros.
 
 Associação Humanitária dos Bombeiros Voluntários de Aguiar da Beira (subsídio para realização da Ceia de Natal) - 250 euros.
 
 Associação dos Jogos Tradicionais da Guarda (subsídio para realização dos jogos tradicionais do concelho) - 1500 euros.
 
-Associação de Melhoramentos, Cultura Desporto e Recreio de Sequeiros (transferência de verba para construção polivalente em Ponte do Abade) - 50 000 euros.
+Associação de Melhoramentos, Cultura Desporto e Recreio de Sequeiros (transferência de verba para construção polivalente em Ponte do Abade) - [número] euros.
 
-Associação Cultural e Recreativa da Cavaca (subsídio para construção da sede) - 12 750 euros.
+Associação Cultural e Recreativa [nome] (subsídio para construção da sede) - 12 750 euros.
 
 Casa do Concelho de Aguiar da Beira (subsídio para realização da festa convívio anual) - 1000 euros.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Preâmbulo
 
 O Regime de Contrato de Trabalho em Funções Públicas, doravante abreviadamente designado por RCTFP, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, prevê que determinadas matérias possam ser objeto de regulamentação coletiva de trabalho.
 
-Atendendo às especificidades dos serviços que as autarquias prestam aos seus munícipes e a todos os utentes, aos meios disponíveis para a prossecução dos objetivos, e aos interesses legítimos dos trabalhadores, ao abrigo do disposto nas alíneas a) e b) do n.º 3 e dos n.os 6 e 9 do art.º 347.º da citada lei, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública, também designado por ACEEP, entre o Município de Albufeira, representado pelo seu Presidente, José Carlos Martins Rolo, e o Sindicato Nacional dos Trabalhadores da Administração Local e Regional, representado pelos dirigentes sindicais Hélio José Vieira Encarnação, Henrique Jesus Robalo Vilallonga e Rosária Maria Dias Pereira Leão.
+Atendendo às especificidades dos serviços que as autarquias prestam aos seus munícipes e a todos os utentes, aos meios disponíveis para a prossecução dos objetivos, e aos interesses legítimos dos trabalhadores, ao abrigo do disposto nas alíneas a) e b) do n.º 3 e dos n.os 6 e 9 do art.º 347.º da citada lei, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública, também designado por ACEEP, entre o Município de Albufeira, representado pelo seu Presidente, José Carlos Martins Rolo, e o Sindicato Nacional dos Trabalhadores da Administração Local e Regional, representado pelos dirigentes sindicais [nome], [nome].
 
 Face ao disposto na alínea b), do n.º 3, do artigo 347.º, do RCTFP, o presente ACEEP é ainda outorgado pelo Secretário de Estado da Administração Pública, Dr. Hélder Rosalino.
 
@@ -517,7 +519,7 @@ Pela Associação Sindical:
 
 Pelo Sindicato Nacional dos Trabalhadores da Administração Local e Regional:
 
-Hélio José Vieira Encarnação - Henrique Jesus Robalo Vilallonga - Rosária Maria Dias Pereira Leão.
+[nome] - [nome] - [nome].
 
 Depositado em 25 de junho de 2013, ao abrigo do artigo 356.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, sob o n.º 7/2013, a fl. 6 do livro n.º 1.
 

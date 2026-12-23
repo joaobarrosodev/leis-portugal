@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 798/2001 - AP. - Por deliberação do conselho de administração de 22 de Março de 2001:
 
-Célia Maria Loureiro Capote, Paula Cristina Oliveira Freitas, Emília Maria Jordão dos Santos, Ana Maria Sá Gonçalves e Maria Luísa Tavares Lopes, técnicos profissionais de 2.ª classe - nomeados técnicos profissionais de 1.ª classe, precedendo concurso. (Não carecem de visto do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], técnicos profissionais de 2.ª classe - nomeados técnicos profissionais de 1.ª classe, precedendo concurso. (Não carecem de visto do Tribunal de Contas.)
 
 23 de Março de 2001. - O Presidente do Conselho de Administração, Fernando Alberto Gonçalves Pereira.

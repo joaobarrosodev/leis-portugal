@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 # Portaria n.º 1634/2001 (2.ª série)
 
-Portaria n.º 1634/2001 (2.ª série). - Considerando que a licenciada Maria Fernanda Melim dos Santos Carvalho, com a categoria de técnica superior principal da carreira técnica superior, exerceu, em comissão de serviço, o cargo de chefe de divisão do quadro de pessoal dirigente do Instituto de Artes Cénicas desde 11 de Fevereiro de 1994 até 24 de Junho de 1998, data em que cessou a referida comissão de serviço, reúne os requisitos necessários para o acesso à categoria de assessor da mesma carreira;
+Portaria n.º 1634/2001 (2.ª série). - Considerando que a licenciada [nome], com a categoria de técnica superior principal da carreira técnica superior, exerceu, em comissão de serviço, o cargo de chefe de divisão do quadro de pessoal dirigente do Instituto de Artes Cénicas desde 11 de Fevereiro de 1994 até 24 de Junho de 1998, data em que cessou a referida comissão de serviço, reúne os requisitos necessários para o acesso à categoria de assessor da mesma carreira;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

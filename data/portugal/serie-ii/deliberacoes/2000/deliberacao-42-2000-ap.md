@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 42/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 25 de Novembro de 1999:
 
-António Francisco Pires Esteves Caldas, chefe de serviço de gastrenterologia - nomeado para o cargo de director do serviço de gastrenterologia, em comissão de serviço, por três anos, com efeitos a partir de 1 de Novembro de 1999.
+[nome], chefe de serviço de gastrenterologia - nomeado para o cargo de director do serviço de gastrenterologia, em comissão de serviço, por três anos, com efeitos a partir de 1 de Novembro de 1999.
 
 29 de Novembro de 1999. - O Chefe de Repartição de Pessoal, António Martins da Silva.

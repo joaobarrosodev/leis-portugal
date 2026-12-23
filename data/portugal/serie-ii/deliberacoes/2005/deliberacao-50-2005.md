@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 50/2005. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 16 de Dezembro de 2004:
 
-Maria Helena Rosário Rodrigues Lopes, enfermeira do quadro de pessoal do extinto Hospital de São Teotónio - Viseu - autorizada a praticar regime de trabalho a tempo parcial, com duração de vinte horas, durante o mês de Janeiro de 2005. (Isento de visto do Tribunal de Contas.)
+[nome], enfermeira do quadro de pessoal do extinto Hospital de São Teotónio - Viseu - autorizada a praticar regime de trabalho a tempo parcial, com duração de vinte horas, durante o mês de Janeiro de 2005. (Isento de visto do Tribunal de Contas.)
 
 29 de Dezembro de 2004. - O Administrador Hospitalar, (Assinatura ilegível.)

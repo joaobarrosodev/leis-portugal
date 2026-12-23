@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,11 +99,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 31591/2025/2](https://diari
 
 Assim, onde se lê:
 
-«Nos termos do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, publicita-se que, reunidas as condições previstas no artigo 99.º-A da Lei Geral de Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, na sua versão atual, foi autorizada a consolidação, da mobilidade intercarreiras, para a carreira e categoria de assistente técnica, das trabalhadoras Ana Rita dos Santos Contente, Flávia Alexandra Roque da Cruz, Liliana Filipa Bilhastre Nunes e Maria Eduarda Neto Caldeira, da carreira e categoria assistente operacional, para a carreira e categoria de assistente técnica, auferindo pela 1.ª posição remuneratória, nível 7 da Tabela Remuneratória Única, sendo com efeitos a 01/06/2025, para as três primeiras e 01/12/2025 para a trabalhadora Maria Eduarda Neto Caldeira.»
+«Nos termos do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, publicita-se que, reunidas as condições previstas no artigo 99.º-A da Lei Geral de Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, na sua versão atual, foi autorizada a consolidação, da mobilidade intercarreiras, para a carreira e categoria de assistente técnica, das trabalhadoras [nome], [nome], [nome], da carreira e categoria assistente operacional, para a carreira e categoria de assistente técnica, auferindo pela 1.ª posição remuneratória, nível 7 da Tabela Remuneratória Única, sendo com efeitos a 01/06/2025, para as três primeiras e 01/12/2025 para a trabalhadora [nome].»
 
 deve ler-se:
 
-«Nos termos do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, publicita-se que, reunidas as condições previstas no artigo 99.º-A da Lei Geral de Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua versão atual, foi autorizada a consolidação, da mobilidade intercarreiras, para a carreira e categoria de assistente técnica, das trabalhadoras Ana Rita dos Santos Contente, Flávia Alexandra Roque da Cruz, Liliana Filipa Bilhastre Nunes e Maria Eduarda Neto Caldeira, da carreira e categoria de assistente operacional, para a carreira e categoria de assistente técnica, auferindo pela 1.ª posição remuneratória, nível 7 da tabela remuneratória única, sendo com efeitos a 01/01/2025, para as três primeiras e 01/12/2025 para a trabalhadora Maria Eduarda Neto Caldeira.»
+«Nos termos do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, publicita-se que, reunidas as condições previstas no artigo 99.º-A da Lei Geral de Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua versão atual, foi autorizada a consolidação, da mobilidade intercarreiras, para a carreira e categoria de assistente técnica, das trabalhadoras [nome], [nome], [nome], da carreira e categoria de assistente operacional, para a carreira e categoria de assistente técnica, auferindo pela 1.ª posição remuneratória, nível 7 da tabela remuneratória única, sendo com efeitos a 01/01/2025, para as três primeiras e 01/12/2025 para a trabalhadora [nome].»
 
 6 de janeiro de 2026. - A Vereadora, Maria da Conceição do Couto Henriques Velez de Lima.
 

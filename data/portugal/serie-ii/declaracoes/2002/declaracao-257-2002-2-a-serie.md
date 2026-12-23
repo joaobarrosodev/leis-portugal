@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 257/2002 (2.ª série):
 
-Maria Otília da Conceição Simões - declara-se cessada, a seu pedido, a comissão de serviço que vem desempenhando como telefonista no quadro de pessoal do Tribunal Central Administrativo, com efeitos a 31 de Julho de 2002.
+[nome] - declara-se cessada, a seu pedido, a comissão de serviço que vem desempenhando como telefonista no quadro de pessoal do Tribunal Central Administrativo, com efeitos a 31 de Julho de 2002.
 
 25 de Julho de 2002. - O Subdirector-Geral, Jorge Brandão Pires.

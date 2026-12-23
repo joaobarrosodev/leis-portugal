@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -906,6 +908,6 @@ Licenciamento do exercício da actividade de realização de leilões em lugares
 
 Para constar e devidos efeitos se publica o presente edital que vai ser afixado em local próprio, no edifício dos Paços do Município.
 
-E eu, Manuela Ferreira Bessa, chefe de Repartição da Divisão dos Serviços Administrativos, o subscrevo.
+E eu, [nome], chefe de Repartição da Divisão dos Serviços Administrativos, o subscrevo.
 
 4 de Julho de 2003. - O Presidente da Câmara, Valentim dos Santos de Loureiro.

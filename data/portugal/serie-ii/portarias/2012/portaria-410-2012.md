@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2797744:por
 title: Portaria n.º 410/2012
 short_title: null
-summary: Nomeia o capitão-de-fragata da classe de Marinha Rui Gabriel Martins Santos Pereira para o cargo de capitão do Porto
-  de Portimão e de Lagos
+summary: Nomeia o capitão-de-fragata da classe de Marinha [nome] para o cargo de capitão do Porto de Portimão e de Lagos
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Portaria n.º 410/2012
 
-Manda o chefe do Estado-Maior da Armada e Autoridade Marítima Nacional, nomear o 26586 Capitão-de-fragata da classe de Marinha Rui Gabriel Martins Santos Pereira, para o cargo de capitão do Porto de Portimão e de Lagos, em substituição do 29584 Capitão-de-fragata da classe de Marinha José Zacarias da Cruz Martins, que fica exonerado dos referidos cargos pela presente portaria na data em que o oficial agora nomeado assuma funções.
+Manda o chefe do Estado-Maior da Armada e Autoridade Marítima Nacional, nomear o [número] Capitão-de-fragata da classe de Marinha [nome], para o cargo de capitão do Porto de Portimão e de Lagos, em substituição do [número] Capitão-de-fragata da classe de Marinha [nome], que fica exonerado dos referidos cargos pela presente portaria na data em que o oficial agora nomeado assuma funções.
 
 21 de agosto de 2012. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

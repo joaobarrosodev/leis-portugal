@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Sendo necessária a correção na instituição a que pertence um dos membros do júri publicado pelo [Aviso n.º 10462/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/10462-2025-915280640) no Diário da República, 2.ª série, n.º 76, de 17 de abril de 2025, retifica-se que, onde se lê:
 
-«Doutora Maria José Costa, Professora Catedrática Aposentada do Instituto Superior Técnico da Universidade de Lisboa;»
+«Doutora [nome], Professora Catedrática Aposentada do Instituto Superior Técnico da Universidade de Lisboa;»
 
 deve-se ler:
 
-«Doutora Maria José Costa, professora catedrática aposentada da Faculdade de Ciências da Universidade de Lisboa;»
+«Doutora [nome], professora catedrática aposentada da Faculdade de Ciências da Universidade de Lisboa;»
 
 30 de abril de 2025. - A Diretora dos Serviços Académicos, Maria Alexandra Belo Ramos Courinha Martins Lopes Fernandes.
 

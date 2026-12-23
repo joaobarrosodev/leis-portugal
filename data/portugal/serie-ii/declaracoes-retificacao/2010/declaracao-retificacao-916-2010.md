@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -211,7 +213,7 @@ CF = 70 % AC + 30 % EPS = 100 %
 
 21 - Composição do júri:
 
-21.1 - O júri do concurso é presidido pela licenciada Elisa Maria Gonzalez Parada, directora de serviços de Informação Estatística em Ensino Superior, tendo como vogais efectivos a técnica superior Aldina Martins Carvalho e o técnico superior Nelson Lourenço e como suplentes as técnicas superiores Teresa Maria Pestana Fragoso Almeida e Ana Cláudia Moreira da Costa Rebelo Castro Roriz.
+21.1 - O júri do concurso é presidido pela licenciada [nome], directora de serviços de Informação Estatística em Ensino Superior, tendo como vogais efectivos a técnica superior [nome] e o técnico superior [nome] e como suplentes as técnicas superiores [nome].
 
 21.2 - O presidente do júri será substituído, nas suas faltas e impedimentos, pelo vogal efectivo identificado em primeiro lugar.
 

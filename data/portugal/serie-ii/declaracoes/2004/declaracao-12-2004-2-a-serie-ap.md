@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 12/2004 (2.ª série) - AP
 
-Declaração n.º 12/2004 (2.ª série) - AP. - Para os devidos efeitos declara-se que, por despacho do director do Instituto de 11 de Maio de 2004, foram convertidas em definitivas as nomeações provisórias dos assistentes da carreira dos técnicos superiores de saúde, ramo de laboratório, do quadro de pessoal deste Instituto Maria Luís Guimarães Amorim, Pedro Miguel Santos Pechirra, Rita Isabel Oliveira Graça Ferreira Matos da Fonseca, Elsa Maria da Cruz Reis Vasco, Maria Inês Oliva Costa, Helena Luísa Fernandes Reis Simões Parada, Cristiana Maria Matos da Costa Pereira, Raquel Virgínia da Silva Castro Neves e Natália Cristina Gonçalves Faria publicadas no Diário da República, 2.ª série, n.º 104, de 4 de Maio de 2004, apêndice n.º 55.
+Declaração n.º 12/2004 (2.ª série) - AP. - Para os devidos efeitos declara-se que, por despacho do director do Instituto de 11 de Maio de 2004, foram convertidas em definitivas as nomeações provisórias dos assistentes da carreira dos técnicos superiores de saúde, ramo de laboratório, do quadro de pessoal deste Instituto Maria [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] publicadas no Diário da República, 2.ª série, n.º 104, de 4 de Maio de 2004, apêndice n.º 55.
 
 13 de Maio de 2004. - A Directora dos Serviços Administrativos, Isabel Adrião.

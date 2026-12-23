@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 778/2000 - AP. - Por deliberação do conselho de administração de 19 de Abril de 2000:
 
-Maria Aurélia Machado Pereira, auxiliar de acção educativa - nomeada, precedendo concurso interno geral de ingresso, assistente administrativa, em comissão de serviço, escalão 1, índice 190, do quadro de pessoal deste Hospital, ficando exonerada da situação anterior, com efeitos à data da publicação em Diário da Repú-blica. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de acção educativa - nomeada, precedendo concurso interno geral de ingresso, assistente administrativa, em comissão de serviço, escalão 1, índice 190, do quadro de pessoal deste Hospital, ficando exonerada da situação anterior, com efeitos à data da publicação em Diário da Repú-blica. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 20 de Abril de 2000. - O Director, José Manuel Pavão.

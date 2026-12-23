@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,6 +93,6 @@ validation:
 
 # Deliberação n.º 1181/2000
 
-Deliberação n.º 1181/2000. - Na minha ausência, no período de 18 a 30 de Setembro de 2000, delego, nos termos do n.º 2 do artigo 27.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, as competências próprias e as que me são delegadas, na vogal do conselho de direcção do Instituto de Informática Dinora Maria Teles Menezes Galrão e Azevedo Santos.
+Deliberação n.º 1181/2000. - Na minha ausência, no período de 18 a 30 de Setembro de 2000, delego, nos termos do n.º 2 do artigo 27.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, as competências próprias e as que me são delegadas, na vogal do conselho de direcção do Instituto de Informática [nome].
 
 15 de Setembro de 2000. - O Presidente do Conselho de Direcção, José Augusto Castro Correia.

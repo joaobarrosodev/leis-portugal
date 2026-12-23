@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1974407:por
 title: Deliberação n.º 646/2008
 short_title: null
-summary: Autoriza a licença sem vencimento de longa duração a Maria José Pereira da Costa, enfermeira graduada
+summary: Autoriza a licença sem vencimento de longa duração a [nome], enfermeira graduada
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por deliberação do Conselho de Administração de 8 de Novembro de 2007:
 
-Maria José Pereira da Costa, Enfermeira Graduada do quadro residual de pessoal do ex-Hospital de Crianças Maria Pia, autorizada a licença sem vencimento de longa duração, com efeitos a 8 de Fevereiro de 2008, ao abrigo do n.º 1 do artigo 78º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pelo Decreto-Lei 169/2006, de 17 de Agosto.
+[nome], Enfermeira Graduada do quadro residual de pessoal do ex-Hospital de Crianças [nome], autorizada a licença sem vencimento de longa duração, com efeitos a 8 de Fevereiro de 2008, ao abrigo do n.º 1 do artigo 78º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pelo Decreto-Lei 169/2006, de 17 de Agosto.
 
 20 de Fevereiro de 2008. - A Directora do Serviço de Gestão de Recursos Humanos, Maria Fernanda Ferreira de Oliveira Manarte.

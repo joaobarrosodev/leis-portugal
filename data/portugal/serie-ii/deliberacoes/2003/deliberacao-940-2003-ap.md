@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 940/2003 - AP. - Por despacho de 4 de Julho de 2003 do coordenador da Sub-Região de Saúde do Porto:
 
-Maria Adelaide Mota Ramos Sá Marques - nomeada na categoria de assistente principal da carreira técnica superior de saúde do ramo de psicologia clínica, com efeitos a 4 de Julho de 2003, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Oliveira do Douro.
+[nome] - nomeada na categoria de assistente principal da carreira técnica superior de saúde do ramo de psicologia clínica, com efeitos a 4 de Julho de 2003, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Oliveira do Douro.
 
 15 de Julho de 2003. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,22 +132,22 @@ f) Certidão do registo criminal.
 
 Referência n.º 1:
 
-Presidente - Professor-adjunto Carlos Alberto Lourenço dos Santos.
+Presidente - Professor-adjunto [nome].
 
 Vogais:
 
-Professor-adjunto João Carlos Lopes Baptista.
+Professor-adjunto [nome].
 
-Professor-adjunto Sérgio dos Santos Barreto.
+Professor-adjunto [nome].
 
 Referência n.º 2:
 
-Presidente - Professor-adjunto Francisco Manuel Lopes.
+Presidente - Professor-adjunto [nome].
 
 Vogais:
 
-Professora-adjunta Elisabete Fátima Simões Vieira.
+Professora-adjunta [nome].
 
-Professor-adjunto Rui Mário Magalhães Gomes Mota.
+Professor-adjunto [nome].
 
 25 de Agosto de 2000. - O Vice-Presidente do Conselho Directivo, Eleutério Ferreira Machado.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter saído com inexactidão o despacho n.º 5136/2011, publicado no Diário da República, 2.ª série, n.º 59, de 24 de Março de 2011, republica-se o referido despacho, na parte que interessa:
 
-«Nos termos do disposto no artigo 41.º da [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de Dezembro (Orçamento de Estado para 2011), por despacho de 31 de Janeiro de 2011, com efeitos a 1 de Janeiro de 2011, do presidente da comissão administrativa provisória do Agrupamento de Escolas da Senhora da Hora n.º 2, foi prorrogada a situação de mobilidade interna intercategorias da assistente operacional Maria Fernanda Gomes da Rocha de Sousa, para o exercício de funções de encarregada operacional, até 31 de Agosto de 2011.»
+«Nos termos do disposto no artigo 41.º da [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de Dezembro (Orçamento de Estado para 2011), por despacho de 31 de Janeiro de 2011, com efeitos a 1 de Janeiro de 2011, do presidente da comissão administrativa provisória do Agrupamento de Escolas da Senhora da Hora n.º 2, foi prorrogada a situação de mobilidade interna intercategorias da assistente operacional [nome], para o exercício de funções de encarregada operacional, até 31 de Agosto de 2011.»
 
 25 de Março de 2011. - O Presidente da Comissão Administrativa Provisória, José Guilherme Lopes Azevedo.
 

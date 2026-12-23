@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Regulamento do Cartão Jovem Municipal
 
 Preâmbulo
 
-O Cartão Jovem Municipal é uma iniciativa que concede aos jovens munícipes um conjunto alargado de vantagens que promovem a mobilidade e a aquisição de serviços em áreas como o turismo, o desporto, a ocupação de tempos livres, as tecnologias de informação, entre outras, contendo condições específicas para os residentes em Tábua.
+O Cartão Jovem Municipal é uma iniciativa que concede aos jovens munícipes um conjunto alargado de vantagens que promovem a mobilidade e a aquisição de serviços em áreas como o turismo, o desporto, a ocupação de tempos livres, as tecnologias de informação, entre outras, contendo condições específicas para os residentes em [morada].
 
 As vantagens do Cartão Jovem Municipal têm a particularidade de poderem ser utilizadas no Município, em Portugal e nos Países da União Europeia.
 
@@ -295,7 +297,7 @@ B - Prestação de Serviços e Taxas da Câmara Municipal:
 
 1 - Taxas pela concessão de licenças e prestação de serviços pela Câmara Municipal de Tábua, constantes do seu Regulamento Municipal de Taxas e Outras Receitas - redução de 20 %.
 
-2 - Serviços da Biblioteca Municipal Publica João Brandão - redução de 20 % da taxa e/ou preço.
+2 - Serviços da Biblioteca Municipal Publica [nome] - redução de 20 % da taxa e/ou preço.
 
 3 - Licença de Obras Particulares (Habitação Própria) - redução de 30 % da taxa.
 

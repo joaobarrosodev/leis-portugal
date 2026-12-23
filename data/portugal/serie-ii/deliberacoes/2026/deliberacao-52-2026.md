@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,41 +104,41 @@ Assim, de harmonia com o disposto no n.º 3 do artigo 95.º do RJIES, no n.º 2 
 
 1 - Delegar, nos seguintes titulares de cargos de direção intermédia:
 
-Ana Catarina Ramos Lopes Silva, Chefe de Gabinete do Reitor;
+[nome], Chefe de Gabinete do Reitor;
 
-Aleida Lopes Vaz Carvalho, Diretora da Unidade de Serviços de Recursos Humanos;
+[nome], Diretora da Unidade de Serviços de Recursos Humanos;
 
-Carla Isabel Pereira Lavrador, Diretora da Unidade de Serviços de Gestão Académica;
+[nome], Diretora da Unidade de Serviços de Gestão Académica;
 
-Carla Maria Canotilho Alberto Santos, Diretora da Unidade de Serviços de Apoio a Projetos de Investigação;
+[nome], Diretora da Unidade de Serviços de Apoio a Projetos de Investigação;
 
-Cátia Cristina Afonso Cerqueira, Diretora da Unidade de Serviços Financeiro e Patrimonial;
+[nome], Diretora da Unidade de Serviços Financeiro e Patrimonial;
 
-Elói António Santos Cordeiro Rodrigues, Diretor da Unidade de Serviços de Documentação e Bibliotecas;
+[nome], Diretor da Unidade de Serviços de Documentação e Bibliotecas;
 
-Filipe José Martins Rocha, Diretor da Unidade de Serviços de Apoio às Atividades de Educação;
+[nome], Diretor da Unidade de Serviços de Apoio às Atividades de Educação;
 
-Filipe José Silva Clemente, Diretor da Unidade de Serviços de Sistemas de Informação e Comunicações;
+[nome], Diretor da Unidade de Serviços de Sistemas de Informação e Comunicações;
 
-Maria Luísa Novaes Villaverde Esteves Brás, Diretora da Unidade de Serviços da Contratação Pública, em regime de substituição;
+[nome], Diretora da Unidade de Serviços da Contratação Pública, em regime de substituição;
 
-Natália José Gomes Antunes, Diretora da Unidade de Serviços de Apoio à Internacionalização;
+[nome], Diretora da Unidade de Serviços de Apoio à Internacionalização;
 
-Ricardo Jorge Alves Silvestre Lobão, Diretor da Unidade de Serviços de Gestão dos Campi e Infraestruturas;
+[nome], Diretor da Unidade de Serviços de Gestão dos Campi e Infraestruturas;
 
-Susana Luísa Vaz Silva Lameiras, Diretora da Unidade de Serviços de Gestão e Acreditação de Qualidade;
+[nome], Diretora da Unidade de Serviços de Gestão e Acreditação de Qualidade;
 
-David Renato Macedo Alves Silva, Chefe de Divisão do Gabinete de Projetos Especiais;
+[nome], Chefe de Divisão do Gabinete de Projetos Especiais;
 
-Denisa Mónica Pereira Bastos Silva, Chefe de Divisão do Gabinete de Processos Académicos;
+[nome], Chefe de Divisão do Gabinete de Processos Académicos;
 
-Filipa Filomena Passos Palmeira, Chefe de Divisão do Gabinete de Avaliação e Auditoria Interna;
+[nome], Chefe de Divisão do Gabinete de Avaliação e Auditoria Interna;
 
-Hélia Susana Fernandes Oliveira Pereira Carvalho Almeida, Chefe de Divisão do Gabinete de Assessoria Jurídica;
+[nome], Chefe de Divisão do Gabinete de Assessoria Jurídica;
 
-Júlia Manuela Silva Costa, Chefe de Divisão do Gabinete de Comunicação e Imagem;
+[nome], Chefe de Divisão do Gabinete de Comunicação e Imagem;
 
-Magda Alexandra de Oliveira Pinheiro, Coordenadora do Núcleo de Acreditação e Catalogação de Cursos;
+[nome], Coordenadora do Núcleo de Acreditação e Catalogação de Cursos;
 
 a competência para, no âmbito da respetiva missão, praticarem os atos a seguir indicados:
 
@@ -150,7 +152,7 @@ d) Decidir sobre a contratação e autorizar a realização de despesas com aqui
 
 e) Decidir sobre a contratação e autorizar a realização de despesas com a aquisição de bens e serviços alimentares aos Serviços de Ação Social da Universidade do Minho, sempre que cumpridos os pressupostos e disposições legais a que se referem os números 1 a 4 do artigo 5.º-A e o artigo 5.º-B do Código dos Contratos Públicos, desde que cabimentadas por dimensões próprias e dentro dos limites dos orçamentos atribuídos, e praticar todos os atos a eles inerentes, com respeito pela legislação aplicável, incluindo a sua outorga.
 
-2 - Delegar ainda no Diretor da Unidade de Serviços de Gestão dos Campi e Infraestruturas, Ricardo Jorge Alves Silvestre Lobão, a competência para autorizar a contratação, o procedimento, a adjudicação e a realização de despesas com empreitadas de obras públicas, até ao limite de € 10.000,00, sempre que cumpridas as disposições legais a que se refere a alínea a) do n.º 1 do artigo 16.º e a alínea d) do n.º 1 do artigo 19.º do Código dos Contratos Públicos, desde que cabimentadas por dimensões próprias e dentro dos limites dos orçamentos atribuídos, e praticar todos os atos a eles inerentes, com respeito pela legislação aplicável, incluindo a sua outorga.
+2 - Delegar ainda no Diretor da Unidade de Serviços de Gestão dos Campi e Infraestruturas, [nome], a competência para autorizar a contratação, o procedimento, a adjudicação e a realização de despesas com empreitadas de obras públicas, até ao limite de € 10.000,00, sempre que cumpridas as disposições legais a que se refere a alínea a) do n.º 1 do artigo 16.º e a alínea d) do n.º 1 do artigo 19.º do Código dos Contratos Públicos, desde que cabimentadas por dimensões próprias e dentro dos limites dos orçamentos atribuídos, e praticar todos os atos a eles inerentes, com respeito pela legislação aplicável, incluindo a sua outorga.
 
 3 - A presente deliberação produz efeitos a partir da data da sua publicação no Diário da República, considerando-se ratificados os atos entretanto praticados no âmbito dos poderes ora delegados.
 

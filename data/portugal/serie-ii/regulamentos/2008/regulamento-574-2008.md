@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -331,7 +333,7 @@ Bom e Muito Bom - 0.
 
 Centro Histórico - 20.
 
-Núcleo Antigo de Sameiro - 18.
+Núcleo Antigo [nome] - 18.
 
 Núcleo Antigo de Vale de Amoreira - 16.
 

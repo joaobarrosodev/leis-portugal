@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 295/2001 (2.ª série)
 
-Declaração n.º 295/2001 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 01.13.14.00/OD.01 PD/S, em 5 de Setembro de 2001, a suspensão parcial do Plano Director Municipal de Santo Tirso em parte do concelho da Trofa, pelo prazo de dois anos, e com o n.º 01.13.18.00/01-01-MP/PD, em 5 de Setembro de 2001, o estabelecimento de medidas preventivas para a mesma área, por igual prazo, ratificados pela [Resolução do Conselho de Ministros n.º 112/2001](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/112-2001-522197), publicada no Diário da República, 1.ª série-B, n.º 185, de 10 de Agosto de 2001.
+Declaração n.º 295/2001 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 01.13.14.00/OD.01 PD/S, em 5 de Setembro de 2001, a suspensão parcial do Plano Director Municipal de Santo Tirso em parte do concelho da Trofa, pelo prazo de dois anos, e com o n.º 01.13.18.00/[número]/PD, em 5 de Setembro de 2001, o estabelecimento de medidas preventivas para a mesma área, por igual prazo, ratificados pela [Resolução do Conselho de Ministros n.º 112/2001](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/112-2001-522197), publicada no Diário da República, 1.ª série-B, n.º 185, de 10 de Agosto de 2001.
 
 21 de Setembro de 2001. - Pelo Director-Geral, o Subdirector-Geral, Jorge Reis Martins.

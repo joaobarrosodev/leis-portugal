@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2516387:por
 title: Deliberação n.º 973/2007
 short_title: null
-summary: Ratificação de actos praticados pelo vogal do conselho directivo, licenciado António Nogueira de Lemos, em matéria
-  de gestão de recursos humanos
+summary: Ratificação de actos praticados pelo vogal do conselho directivo, licenciado [nome], em matéria de gestão de recursos
+  humanos
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Deliberação n.º 973/2007
 
-Tendo-se verificado que o vogal do conselho directivo responsável pelo pelouro dos recursos humanos do ISS, I. P., licenciado António Manuel Soares Nogueira de Lemos, detentor de competência delegada na matéria, praticou actos que não se enquadram no âmbito dos poderes que lhe foram conferidos pela deliberação n.º 560/2006, publicitada no Diário da República, 2.ª série, n.º 88, de 8 de Maio de 2006, o conselho directivo, ao abrigo do disposto no artigo 137.º do CPA, delibera ratificar todos os actos por ele praticados em matéria de autorização de acumulação de funções pelo pessoal afecto aos centros distritais de segurança social e de gestão e administração dos funcionários do Centro Nacional de Pensões (CNP), assim conferindo coerência e uniformidade de disciplina às decisões proferidas no âmbito da gestão de recursos humanos ao nível global do ISS, I. P.
+Tendo-se verificado que o vogal do conselho directivo responsável pelo pelouro dos recursos humanos do ISS, I. P., licenciado [nome], detentor de competência delegada na matéria, praticou actos que não se enquadram no âmbito dos poderes que lhe foram conferidos pela deliberação n.º 560/2006, publicitada no Diário da República, 2.ª série, n.º 88, de 8 de Maio de 2006, o conselho directivo, ao abrigo do disposto no artigo 137.º do CPA, delibera ratificar todos os actos por ele praticados em matéria de autorização de acumulação de funções pelo pessoal afecto aos centros distritais de segurança social e de gestão e administração dos funcionários do Centro Nacional de Pensões (CNP), assim conferindo coerência e uniformidade de disciplina às decisões proferidas no âmbito da gestão de recursos humanos ao nível global do ISS, I. P.
 
 2 de Maio de 2007. - Pelo Conselho Directivo, o Presidente, Edmundo Martinho.

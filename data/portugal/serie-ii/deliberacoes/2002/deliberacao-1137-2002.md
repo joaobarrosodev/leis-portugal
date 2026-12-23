@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1137/2002. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 12 de Junho de 2002:
 
-Maria Luísa dos Santos Dias, Maria de Fátima Sá Freire Monteiro Bagagem, Gracinda Bernardes Franco, Maria Fernanda Miranda Antunes Marques, Elisabete Ferreira Antunes Carmo Ervilha, Maria de Lourdes Ferreira Monteiro Marques, Fernanda Maria Rosa Clemente Antunes, Maria José Miranda Ortigoso Rosário Lopes, Maria Celeste Pereira Alves Coutinho e Maria Alves Crespo, assistentes administrativas principais, escalão 6, índice 280, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Leiria - nomeadas, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de assistente administrativo especialista, escalão 4, índice 305, considerando-se exoneradas dos anteriores lugares a partir da data da aceitação do novo lugar.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], assistentes administrativas principais, escalão 6, índice 280, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Leiria - nomeadas, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de assistente administrativo especialista, escalão 4, índice 305, considerando-se exoneradas dos anteriores lugares a partir da data da aceitação do novo lugar.
 
-Maria Lucinda Anjos Sousa Pereira Santos, assistente administrativa principal, escalão 6, índice 280, do quadro de pessoal do Centro Distrital de Solidariedade e Segurança Social de Leiria - nomeada, na sequência de concurso de provimento no quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Leiria, na categoria de assistente administrativa especialista, escalão 4, índice 305, considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa principal, escalão 6, índice 280, do quadro de pessoal do Centro Distrital de Solidariedade e Segurança Social de Leiria - nomeada, na sequência de concurso de provimento no quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Leiria, na categoria de assistente administrativa especialista, escalão 4, índice 305, considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

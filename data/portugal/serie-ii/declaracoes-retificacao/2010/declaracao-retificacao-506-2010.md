@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 506/2010
 
-Após publicação no Diário da República, 2.ª série, n.º 42, de 2 de Março de 2010, a pp. 9131 a 9133, do aviso n.º 4377/2010, rectifica-se que onde se lê «Vogais efectivos: Vítor Manuel Pereira Branco, Major, docente na área de ensino da Administração e em Vogais suplentes: Rui José da Silva Grilo, Major, Gabinete de Programação e Planeamento» deve ler-se «Vogais efectivos: Rui José da Silva Grilo, major, Gabinete de Programação e Planeamento, e em vogais suplentes: Vítor Manuel Pereira Branco, major, docente na área de ensino da Administração».
+Após publicação no Diário da República, 2.ª série, n.º 42, de 2 de Março de 2010, a pp. 9131 a 9133, do aviso n.º 4377/2010, rectifica-se que onde se lê «Vogais efectivos: [nome], Major, docente na área de ensino da Administração e em Vogais suplentes: [nome], Major, Gabinete de Programação e Planeamento» deve ler-se «Vogais efectivos: [nome], major, Gabinete de Programação e Planeamento, e em vogais suplentes: [nome], major, docente na área de ensino da Administração».
 
 8 de Março de 2010. - O Director, Álvaro Sabino Guerreiro, VALM.
 

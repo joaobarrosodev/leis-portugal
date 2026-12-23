@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,15 +114,15 @@ Proponho que a Câmara Municipal delibere:
 
 3 - Para a condução do procedimento, nos termos do artigo 67.º do CCP, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, a designação do seguinte Júri:
 
-Eng.º José Leonel das Neves Teixeira Ramos (Presidente)
+Eng.º [nome] (Presidente)
 
-Eng.º Mário Joaquim Ferreira da Silva (1.º Vogal efectivo)
+Eng.º [nome] (1.º Vogal efectivo)
 
-Arq. José Eurico Mendes Dias (2.º Vogal efectivo)
+Arq. [nome] (2.º Vogal efectivo)
 
-Eng.º Paulo Fernando Lopes Lima (Vogal suplente)
+Eng.º [nome] (Vogal suplente)
 
-Arq. António José Espinheira Rio (Vogal suplente)
+Arq. [nome] (Vogal suplente)
 
 Nas suas faltas ou impedimentos o Presidente do Júri é substituído pelo 1.º vogal efectivo.
 
@@ -128,11 +130,11 @@ A delegação no Júri da competência, nos termos do n.º 2 do artigo 69.º do 
 
 5 - Nos termos do n.º 1 do artigo 6.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, que sejam convidadas a apresentar proposta as seguintes entidades:
 
-Ferreira Construções, S. A.;
+[nome], S. A.;
 
 EDINORTE - Edificações Nortenhas, S. A.;
 
-MCA - Manuel Couto Alves, S. A.
+MCA - [nome], S. A.
 
 6 - Aprovar as peças do procedimento em anexo (Projecto de Execução, Programa de Procedimento, Caderno de Encargos e Convite).
 
@@ -144,7 +146,7 @@ Assim, e como aditamento à deliberação de Câmara de 30.12.2009, foi delibera
 
 Patrícios, S. A.;
 
-AFA. - Avelino Faria & Agrela, S. A.
+AFA. - [nome] & Agrela, S. A.
 
 Gondomar, 26 de Fevereiro de 2009. - O Vice-Presidente da Câmara, José Luís da Silva Oliveira.
 

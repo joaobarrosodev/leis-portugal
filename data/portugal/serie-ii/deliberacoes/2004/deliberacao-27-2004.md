@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 27/2004. - Por deliberação do conselho de administração deste Centro Hospitalar de 23 de Outubro de 2003:
 
-João Rafael Antunes da Silva, enfermeiro - autorizada a redução do horário de trabalho para vinte horas semanais, nos termos da alínea b) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a partir de 3 de Novembro de 2003.
+[nome], enfermeiro - autorizada a redução do horário de trabalho para vinte horas semanais, nos termos da alínea b) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a partir de 3 de Novembro de 2003.
 
 3 de Dezembro de 2003. - O Vogal do Conselho de Administração, José Torcato M. Marques.

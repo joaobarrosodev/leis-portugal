@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2176561:por
 title: Deliberação n.º 2863/2009
 short_title: null
-summary: Autorizada a acumulação de funções ao chefe de serviço de ortopedia Luís Manuel Palma
+summary: Autorizada a acumulação de funções ao chefe de serviço de ortopedia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 29 de Setembro de 2009.
 
-Luís Manuel Palma, chefe de Serviço de Ortopedia do mapa de pessoal residual do Hospital José Joaquim Fernandes - Beja, da Unidade Local de Saúde do Baixo Alentejo, E. P. E., foi autorizada a acumulação de funções públicas na Escola Superior de Saúde de Beja. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], chefe de Serviço de Ortopedia do mapa de pessoal residual do Hospital José [nome] - Beja, da Unidade Local de Saúde do Baixo Alentejo, E. P. E., foi autorizada a acumulação de funções públicas na Escola Superior de Saúde de Beja. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 6 de Outubro de 2009. - O Presidente do Conselho de Administração, Rui Sousa Santos.
 

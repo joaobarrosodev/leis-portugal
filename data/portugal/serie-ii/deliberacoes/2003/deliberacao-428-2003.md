@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 428/2003. - Por deliberação do Conselho Superior do Ministério Público de 19 de Fevereiro de 2003:
 
-Licenciada Joana Antónia Ribeiro Gomes Ferreira, procuradora-adjunta - nomeada, em de comissão de serviço, directora do Gabinete de Documentação e de Direito Comparado, sendo o prazo para a aceitação da nomeação de cinco dias. (Isento de fiscalização prévia do Tribunal de Contas.)
+Licenciada [nome], procuradora-adjunta - nomeada, em de comissão de serviço, directora do Gabinete de Documentação e de Direito Comparado, sendo o prazo para a aceitação da nomeação de cinco dias. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 3 de Março de 2003. - O Secretário, Jorge Albino Alves Costa.

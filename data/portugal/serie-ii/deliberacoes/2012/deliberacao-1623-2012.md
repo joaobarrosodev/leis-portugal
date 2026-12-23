@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1669290:por
 title: Deliberação n.º 1623/2012
 short_title: null
-summary: Dr.ª Rosa Maria Rodriguez Moinhos Espinheira - designada, em regime de substituição, em cargo de direção intermédia
-  de 1.º grau
+summary: Dr.ª [nome] - designada, em regime de substituição, em cargo de direção intermédia de 1.º grau
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +98,7 @@ validation:
 
 Por deliberação do Conselho Diretivo do Instituto Nacional de Medicina Legal, I. P. (INML, I. P.), em sessão de 30 de setembro de 2011:
 
-Dr.ª Rosa Maria Rodriguez Moinhos Espinheira, assessora de medicina legal - designada para o cargo de diretora do Serviço de Genética e Biologia Forense da Delegação do Sul do INML, I. P., em regime de substituição, com efeitos a partir de 8 de outubro de 2011, nos termos das disposições conjugadas do artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, e do n.º 1 do artigo 11.º do [Decreto-Lei n.º 131/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2007-521004), de 27 de abril.
+Dr.ª [nome], assessora de medicina legal - designada para o cargo de diretora do Serviço de Genética e Biologia Forense da Delegação do Sul do INML, I. P., em regime de substituição, com efeitos a partir de 8 de outubro de 2011, nos termos das disposições conjugadas do artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, e do n.º 1 do artigo 11.º do [Decreto-Lei n.º 131/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2007-521004), de 27 de abril.
 
 (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
 

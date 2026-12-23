@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ validation:
 
 Nos termos do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, e no âmbito das competências próprias constantes do artigo 20.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, bem como as constantes do [Decreto-Lei n.º 215/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-2007-638538), de 29 de Maio, e da Portaria n.º 639/2007, de 30 de Maio, que aprovaram respectivamente a orgânica e os estatutos do Instituto de Gestão Financeira da Segurança Social, I. P. (IGFSS, I. P.), e dos Decretos-Leis n.os [197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e [59/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1999-152526), de 2 de Março, e das competências que lhe foram subdelegadas pelo despacho n.º 18 266/2007, de 20 de Julho, do Secretário de Estado da Segurança Social, publicado no Diário da República, 2.ª série, de 16 de Agosto de 2007, o conselho directivo do mesmo Instituto delibera proceder, sem prejuízo de avocação, à delegação da competência para a prática dos seguintes actos:
 
-1 - Em cada um dos membros do conselho directivo, no presidente do conselho directivo, licenciado José Augusto Antunes Gaspar, e nos vogais do conselho directivo, licenciado Nelson da Silva Ferreira e licenciada Joaquina Maria Franco:
+1 - Em cada um dos membros do conselho directivo, no presidente do conselho directivo, licenciado [nome], e nos vogais do conselho directivo, licenciado [nome] e licenciada [nome]:
 
 1.1 - Despachar os assuntos de gestão corrente relativamente aos serviços e áreas de actuação do IGFSS, I. P., que lhe hajam sido cometidas pelo conselho directivo;
 
@@ -268,7 +270,7 @@ d) Autorizar o gozo de férias, o seu início e gozo interpolado, bem como a sua
 
 8.2 - Proceder à instauração de processos de inquérito relativos a acidentes ocorridos com viaturas do Instituto, submetendo os respectivos resultados ao conselho directivo.
 
-9 - No director do Departamento de Gestão Financeira, licenciado Francisco Fernando Silva Sequeira Alves, na directora do Departamento de Orçamento e Conta, licenciada Maria Isabel Ponte Duarte Mestre Barreiros, no director do Departamento de Património Imobiliário, licenciado Filipe Miguel Almeida e Silva, na directora do Gabinete Jurídico-Contencioso, licenciada Inês Selinda Pimentel Pires, na directora do Gabinete de Apoio à Gestão, licenciada Paula Cristina Martins Pedro, na directora do Gabinete de Recursos Humanos, licenciada Maria Isabel Galvão Grilo, no director do Departamento de Apoio Técnico, licenciado João André Esteves Martins Margalho, na directora de Auditoria, licenciada Albertina Conceição Fernandes Correia Barreirão Duarte, na directora de Recuperação Executiva, licenciada Sandra Marisa Beja Pereira Martinho, e no director de Recuperação Extraordinária, licenciado José António Mota Gomes, no âmbito das respectivas unidades orgânicas:
+9 - No director do Departamento de Gestão Financeira, licenciado [nome], na directora do Departamento de Orçamento e Conta, licenciada [nome], no director do Departamento de Património Imobiliário, licenciado [nome], na directora do Gabinete Jurídico-Contencioso, licenciada [nome], na directora do Gabinete de Apoio à Gestão, licenciada [nome], na directora do Gabinete de Recursos Humanos, licenciada [nome], no director do Departamento de Apoio Técnico, licenciado [nome], na directora de Auditoria, licenciada [nome], na directora de Recuperação Executiva, licenciada [nome], e no director de Recuperação Extraordinária, licenciado [nome], no âmbito das respectivas unidades orgânicas:
 
 9.1 - Autorizar despesas com aquisições de bens e serviços decorrentes da actividade da respectiva unidade orgânica até ao montante de Euro 500, desde que não se trate de aquisições da competência do Departamento de Apoio Técnico, ou a sua urgência o justifique;
 
@@ -288,7 +290,7 @@ d) Autorizar o gozo de férias, o seu início e gozo interpolado, bem como a sua
 
 9.9 - Assinar com aposição do selo branco em uso no Instituto.
 
-10 - No director do Departamento de Gestão Financeira, licenciado Francisco Fernando Silva Sequeira Alves:
+10 - No director do Departamento de Gestão Financeira, licenciado [nome]:
 
 10.1 - Autorizar despesas com o normal funcionamento da tesouraria, até ao montante de Euro 250 por despesa, nomeadamente prémios de emissão de vales de correio, taxas de revalidação de vales de correio e transportes;
 
@@ -300,7 +302,7 @@ d) Autorizar o gozo de férias, o seu início e gozo interpolado, bem como a sua
 
 10.5 - Regularizar movimentos contabilísticos, de despesa e ou receita, até ao montante de Euro 250.
 
-11 - Na directora do Departamento de Orçamento e Conta, licenciada Maria Isabel Ponte Duarte Mestre Barreiros:
+11 - Na directora do Departamento de Orçamento e Conta, licenciada [nome]:
 
 11.1 - Autorizar transferências de verbas nos orçamentos das instituições que integram o perímetro de consolidação da conta da segurança social, que não sejam da competência do Governo, desde que não alterem os mapas legais;
 
@@ -308,7 +310,7 @@ d) Autorizar o gozo de férias, o seu início e gozo interpolado, bem como a sua
 
 11.3 - Autorizar, no âmbito das atribuições do respectivo departamento, as ordens de pagamento e recebimento.
 
-12 - No director do Departamento do Património Imobiliário, licenciado Filipe Miguel Almeida e Silva:
+12 - No director do Departamento do Património Imobiliário, licenciado [nome]:
 
 12.1 - Autorizar a realização de despesas relativas a água, electricidade, taxas de esgoto, condomínio, zeladores ou prestadores de serviços afectos aos imóveis propriedade do IGFSS, I. P., bem como as despesas relativas a materiais de limpeza, ao pagamento de anúncios relacionados com arrendamentos, dações em pagamento, celebração de escrituras e realização de hastas públicas;
 
@@ -346,11 +348,11 @@ d) Autorizar o gozo de férias, o seu início e gozo interpolado, bem como a sua
 
 12.18 - Assinar os planos de pagamentos de rendas em atraso, desde que precedidos de despacho favorável do conselho directivo.
 
-13 - Na directora do Gabinete Jurídico-Contencioso, licenciada Inês Selinda Pimentel Pires:
+13 - Na directora do Gabinete Jurídico-Contencioso, licenciada [nome]:
 
 13.1 - Assinar os acordos de reconhecimento de dívida e assunção de pagamento superiormente aprovadas, referentes aos planos de pagamento de rendas vencidas e não pagas, ou a título de indemnizações por ocupações não tituladas.
 
-14 - Na directora do Gabinete de Recursos Humanos, licenciada Maria Isabel Galvão Grilo:
+14 - Na directora do Gabinete de Recursos Humanos, licenciada [nome]:
 
 14.1 - Praticar os actos necessários ao recrutamento, selecção e admissão de pessoal, quando o conselho directivo delibere sobre a necessidade de admissão de pessoal e de acordo com os requisitos determinados na referida deliberação;
 
@@ -380,7 +382,7 @@ d) Autorizar o gozo de férias, o seu início e gozo interpolado, bem como a sua
 
 14.14 - Emitir certidões e declarações respeitantes à situação jurídico-funcional dos trabalhadores.
 
-15 - No director do Departamento de Apoio Técnico, licenciado João André Esteves Martins Margalho:
+15 - No director do Departamento de Apoio Técnico, licenciado [nome]:
 
 15.1 - Autorizar, no âmbito das suas competências, despesas com obras e aquisição de bens e serviços para o IGFSS, I. P., até ao limite de Euro 24 939,89;
 
@@ -392,13 +394,13 @@ d) Autorizar o gozo de férias, o seu início e gozo interpolado, bem como a sua
 
 15.5 - Praticar actos relativos à gestão, conservação, segurança e higiene das instalações afectas ao Instituto.
 
-16 - Na directora de Recuperação Executiva, do Departamento de Gestão de Dívida, licenciada Sandra Marisa Beja Pereira Marinho:
+16 - Na directora de Recuperação Executiva, do Departamento de Gestão de Dívida, licenciada [nome]:
 
 16.1 - Autorizar, no âmbito do processo executivo, a regularização de dívidas nos termos legais, até ao limite de Euro 250 000, sem prejuízo das competências a subdelegar nos coordenadores das Secções de Processo;
 
 16.2 - Requerer, em representação do IGFSS, I. P., a constituição de hipotecas legais, bem como quaisquer outros actos de registo.
 
-17 - No director de Recuperação Extraordinária, do Departamento de Gestão de Dívida, licenciado José António Mota Gomes:
+17 - No director de Recuperação Extraordinária, do Departamento de Gestão de Dívida, licenciado [nome]:
 
 17.1 - Autorizar, no âmbito de processos de regularização de dívidas, a realização de avaliações ao património dos contribuintes por técnicos avaliadores especializados, após prévia assunção pelos mesmos do pagamento das despesas inerentes à avaliação.
 

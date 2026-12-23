@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,14 +162,14 @@ j) Quatro exemplares dos diplomas dos cursos referidos no curriculum vitae.
 
 9 - O júri tem a seguinte constituição:
 
-Presidente - Licenciado Jorge Humberto Oliveira Santos Rocha, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Presidente - Licenciado [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
 Vogais efectivos:
 
-Mestre António Samuel Mirrado Farraia, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Mestre [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Licenciado António Manuel Matos Guerra, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Licenciado [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Vogal suplente - Licenciado Octávio Luís Carolo, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Vogal suplente - Licenciado [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
 26 de Maio de 2003. - O Presidente do Conselho Directivo, Luís Manuel Vicente Ferreira Simões.

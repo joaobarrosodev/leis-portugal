@@ -4,7 +4,7 @@ id: pt:dre:928479769:por
 title: Deliberação n.º 1030/2025
 short_title: null
 summary: Designação, em regime de substituição, no cargo de chefe da Divisão de Ordenamento e Valorização do Departamento
-  do Litoral e Proteção Costeira da Agência Portuguesa do Ambiente, IP (APA, IP), da mestre Joana Bustorff Neves.
+  do Litoral e Proteção Costeira da Agência Portuguesa do Ambiente, IP (APA, IP), da mestre [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 # Deliberação n.º 1030/2025
 
-Designação, em regime de substituição, no cargo de Chefe da Divisão de Ordenamento e Valorização do Departamento do Litoral e Proteção Costeira da Agência Portuguesa do Ambiente, IP (APA, IP) da Mestre Joana Bustorff Neves
+Designação, em regime de substituição, no cargo de Chefe da Divisão de Ordenamento e Valorização do Departamento do Litoral e Proteção Costeira da Agência Portuguesa do Ambiente, IP (APA, IP) da Mestre [nome]
 
 Considerando que o [Decreto-Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2012-553603), de 12 de março, alterado pelos [Decreto-Lei n.º 55/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2016-75207498), de 26 de agosto, [Decreto-Lei n.º 108/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), de 31 de dezembro, [Decreto-Lei n.º 101-D/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), de 7 de dezembro e [Decreto-Lei n.º 122/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2024-901661921), de 31 de dezembro e a Portaria n.º 108/2013, de 15 de março, alterada pela Portaria n.º 170/2019, de 31 de maio, aprovaram, respetivamente a Orgânica e os Estatutos da Agência Portuguesa do Ambiente, IP (APA, IP);
 
@@ -115,7 +117,7 @@ Considerando a vacatura do lugar de Chefe da Divisão de Ordenamento e Valoriza�
 
 O Conselho Diretivo da APA, IP delibera, nos termos dos n.os1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual:
 
-Proceder à designação, em regime de substituição, da Mestre Joana Bustorff Neves, no cargo de Chefe da Divisão de Ordenamento e Valorização do Departamento do Litoral e Proteção Costeira;
+Proceder à designação, em regime de substituição, da Mestre [nome], no cargo de Chefe da Divisão de Ordenamento e Valorização do Departamento do Litoral e Proteção Costeira;
 
 A designada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotada da necessária competência e aptidão para o exercício do cargo, conforme resulta da respetiva síntese curricular, anexa à presente deliberação.
 
@@ -125,44 +127,6 @@ A presente deliberação foi aprovada na reunião do Conselho Diretivo da APA, I
 
 Síntese curricular
 
-Dados pessoais:
-
-Nome: Joana Bustorff Neves.
-
-Data e local de nascimento: 26 de julho de 1980, Porto.
-
-Habilitações académicas:
-
-Mestrado em Ordenamento do Território e Planeamento Ambiental;
-
-Licenciatura em Biologia, ramo de Biologia Ambiental e Evolução.
-
-Outra formação relevante:
-
-Curso de Estudos Avançados em Gestão Pública - Curso «Mariano Gago» - pela Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas (2017).
-
-Percurso profissional:
-
-Técnica Superior, da Divisão de Apoio à Gestão de Áreas Classificadas (DAGAC) do Departamento de Conservação da Natureza e Biodiversidade (DCNB), ICNF, IP.(2025);
-
-Técnica Superior, da Divisão de Ordenamento e Valorização (DOV) do Departamento do Litoral e Proteção Costeira (DLPC), APA, IP (2023-2025);
-
-Técnica especialista no Gabinete do Secretário de Estado do Ambiente no XXIII Governo Constitucional, para as políticas públicas em matéria de ambiente, na área do litoral e proteção costeira (2023);
-
-Chefe de Divisão, em regime de substituição, na Divisão de Ordenamento e Valorização/Departamento do Litoral e Proteção Costeira/Agência Portuguesa do Ambiente, APA, IP (2020-2022);
-
-Técnica Superior, da Divisão de Planeamento e Informação (DPI) da Administração da Região Hidrográfica do Tejo e Oeste (ARHTO), Agência Portuguesa do Ambiente, APA, IP (2019);
-
-Técnica Superior, da Divisão de Ordenamento e Valorização (DOV) do Departamento do Litoral e Proteção Costeira (DLPC), APA, IP (2017-2018);
-
-Colaboração com a DOV/DLPC, APA, IP (2014-2017);
-
-Colaboração com o DLPC, APA, IP (2012-2013);
-
-Colaboração com o Gabinete de Ordenamento do Território e o Departamento de Recursos Hídricos do Litoral da ARH do Tejo, IP (2009-2012);
-
-Bolseira, no âmbito de um protocolo entre o Instituto Superior Técnico e a Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo (2006-2009);
-
-Prestadora de serviços na Secção de Geografia da Universidade dos Açores (2001-2003).
+[…]
 
 319391209

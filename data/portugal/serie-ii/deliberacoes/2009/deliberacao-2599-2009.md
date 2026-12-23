@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Considerando o disposto no n.º 2 do artigo 24.º dos Estatutos do Instituto Superior de Contabilidade e Administração do Porto (ISCAP) do Instituto Politécnico do Porto (IPP), homologados pelo despacho n.º 15 834/2009, de 10 de Julho, publicado na 2.ª série do Diário da República, n.º 132, da mesma data, nos artigos 106.º, n.º 5, e 109.º, n.º 1, do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, e no artigo 35.º do Código do Procedimento Administrativo, o conselho de administração do ISCAP, em reunião de 26 Agosto de 2009, deliberou:
 
-1 - Delegar no presidente do ISCAP, Fernando José Malheiro de Magalhães, as competências que lhe estão atribuídas para:
+1 - Delegar no presidente do ISCAP, [nome], as competências que lhe estão atribuídas para:
 
 a) Promover a arrecadação de receitas;
 
@@ -106,7 +108,7 @@ e) Autorizar o pagamento de despesas, verificando a legalidade dos respectivos p
 
 f) Proceder à verificação regular dos fundos em cofre e em depósito.
 
-2 - Delegar em cada um dos vice-presidentes do ISCAP, Olímpio de Jesus Pereira Sousa Castilho ou Anabela Mesquita Teixeira Sarmento, as competências que lhe estão atribuídas para:
+2 - Delegar em cada um dos vice-presidentes do ISCAP, [nome] ou [nome], as competências que lhe estão atribuídas para:
 
 a) Promover a arrecadação de receitas;
 
@@ -118,7 +120,7 @@ d) Autorizar o pagamento de despesas, verificando a legalidade dos respectivos p
 
 e) Proceder à verificação regular dos fundos em cofre e em depósito.
 
-3 - Delegar no vogal do conselho de administração do ISCAP, José Manuel Vaz Marta de Sampaio e Melo, as competências que lhe estão atribuídas para:
+3 - Delegar no vogal do conselho de administração do ISCAP, [nome], as competências que lhe estão atribuídas para:
 
 a) Promover a arrecadação de receitas;
 

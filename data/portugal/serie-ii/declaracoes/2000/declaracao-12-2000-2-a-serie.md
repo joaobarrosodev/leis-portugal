@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 12/2000 (2.ª série)
 
-Declaração n.º 12/2000 (2.ª série). - Para os devidos efeitos se declara que Celestina Rosa Coelho Roberto Nunes, Graciosa Pereira Quintas Guedes Carvalho, Hermínia da Glória Pinheiro e Emília Graça Anselmo Leandro, candidatas classificadas em 2.º, 3.º, 6.º e 7.º lugares, respectivamente, no concurso interno de ingresso para o preenchimento de seis lugares vagos na categoria de auxiliar administrativo do grupo de pessoal auxiliar do quadro de pessoal da Biblioteca Nacional, a que se refere o aviso publicado no Diário da República, 2.ª série, n.º 124, de 28 de Maio de 1999, foram retiradas da lista de classificação final, por terem recusado ser providas nos lugares a que têm direito de acordo com a sua ordenação.
+Declaração n.º 12/2000 (2.ª série). - Para os devidos efeitos se declara que [nome], Graciosa [nome], [nome], candidatas classificadas em 2.º, 3.º, 6.º e 7.º lugares, respectivamente, no concurso interno de ingresso para o preenchimento de seis lugares vagos na categoria de auxiliar administrativo do grupo de pessoal auxiliar do quadro de pessoal da Biblioteca Nacional, a que se refere o aviso publicado no Diário da República, 2.ª série, n.º 124, de 28 de Maio de 1999, foram retiradas da lista de classificação final, por terem recusado ser providas nos lugares a que têm direito de acordo com a sua ordenação.
 
 30 de Dezembro de 1999. - O Chefe de Repartição, Luis R. Aragão.

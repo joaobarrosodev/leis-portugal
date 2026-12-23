@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,22 +88,22 @@ Deliberação n.º 348/2000 - AP. - Por deliberação do conselho de administra�
 
 Autorizado o regime de horário acrescido, a partir de 1 de Novembro de 1999, aos seguintes enfermeiros:
 
-Armando Moura Maia.
+[nome].
 
-Emília Silva Basto Pereira.
+[nome].
 
-João Alberto Tavares Ferreira.
+[nome].
 
-José Fernando Mendes Ribeiro da Silva.
+[nome].
 
-Maria Assunção Ribeiro Varejão.
+[nome].
 
-Maria Belém Cerqueira Teixeira Mesquita.
+[nome].
 
-Maria Carminda Brás Sousa.
+[nome].
 
-Maria José Rodrigues Nogueira Lourenço.
+[nome].
 
-Miguel Cerqueira Teixeira.
+[nome].
 
 14 de Janeiro de 2000. - O Administrador-Delegado, Vítor Manuel da Silva Macedo.

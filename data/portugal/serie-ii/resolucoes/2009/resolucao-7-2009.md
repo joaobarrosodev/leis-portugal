@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,9 +130,9 @@ Assim:
 
 Nos termos do artigo 15.º dos Estatutos do Instituto de Gestão da Tesouraria e do Crédito Público, I. P., aprovados pelo [Decreto-Lei n.º 160/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-1996-241644), de 4 de Setembro, alterado pelos Decretos-Leis n.os [28/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-1998-229486), de 11 de Fevereiro, [2/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1999-492268), de 4 de Janeiro, [455/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/455-1999-693818), de 5 de Novembro, [86/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2007-520442), de 29 de Março, e [273/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2007-636406), de 30 de Julho, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro de Estado e das Finanças, para o conselho consultivo do Instituto de Gestão da Tesouraria e do Crédito Público, I. P., para o triénio de 2009-2011, os licenciados José Silva Lopes, Vasco Manuel da Silva Pereira e Maria dos Anjos de Melo Machado Nunes Capote.
+1 - Nomear, sob proposta do Ministro de Estado e das Finanças, para o conselho consultivo do Instituto de Gestão da Tesouraria e do Crédito Público, I. P., para o triénio de 2009-2011, os licenciados [nome], [nome].
 
-2 - Renovar, sob proposta do Ministro de Estado e das Finanças, o mandato do Prof. Doutor António do Pranto Nogueira Leite para o mesmo conselho consultivo, para o triénio de 2009-2011.
+2 - Renovar, sob proposta do Ministro de Estado e das Finanças, o mandato do Prof. [nome] para o mesmo conselho consultivo, para o triénio de 2009-2011.
 
 3 - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
 

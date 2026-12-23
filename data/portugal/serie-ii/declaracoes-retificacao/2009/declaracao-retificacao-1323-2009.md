@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1176722:por
 title: Declaração de Rectificação n.º 1323/2009
 short_title: null
-summary: Rectifica o despacho que nomeia assessora principal da Direcção-Geral da Administração da Justiça a licenciada Luísa
-  Margarida de Jesus Rodrigues Martins
+summary: Rectifica o despacho que nomeia assessora principal da Direcção-Geral da Administração da Justiça a licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1323/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª Série, n.º 09 de 14.01.09 o Despacho (extracto) n.º 1607/2009, Pág. 1604, rectifica-se que: Onde se lê: "(...) foi a Licenciada Luísa Margarida de Jesus Rodrigues Martins (...) nomeada assessora do quadro (...)." deve ler-se "(...) foi a Licenciada Luísa Margarida de Jesus Rodrigues Martins (...) nomeada assessora principal do quadro (...)."
+Por ter sido publicado com inexactidão no Diário da República, 2.ª Série, n.º 09 de 14.01.09 o Despacho (extracto) n.º 1607/2009, Pág. 1604, rectifica-se que: Onde se lê: "(...) foi a Licenciada [nome] (...) nomeada assessora do quadro (...)." deve ler-se "(...) foi a Licenciada [nome] (...) nomeada assessora principal do quadro (...)."
 
 19 de Março de 2009. - O Subdirector-Geral, João Calado Cabrita.
 

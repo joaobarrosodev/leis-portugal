@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,11 +127,11 @@ I-2020: Infraestruturas de voz e comunicações no horizonte 2020.
 
 Para além de reformular, modernizar e criar novas funcionalidades, pretende-se que as quatro áreas de atividade referidas passem a estar plenamente integradas, constituindo-se como elementos cooperantes de um sistema integrado de informação e capacitação do MNE, ao qual se convencionou chamar Plataforma de Interoperabilidade e Comunicação do MNE - PICMNE.
 
-Relativamente ao eixo "MNE Digital: gestão integrada da presença do MNE na Web", o MNE pretende concretizar a atividade n.º 6 da sua candidatura aprovada, designada de "Portal CIEJD", visando o desenvolvimento de um novo Portal para o CIEJD - Centro de Informação Europeia Jacques Delors.
+Relativamente ao eixo "MNE Digital: gestão integrada da presença do MNE na Web", o MNE pretende concretizar a atividade n.º 6 da sua candidatura aprovada, designada de "Portal CIEJD", visando o desenvolvimento de um novo Portal para o CIEJD - Centro de Informação Europeia [nome].
 
 O projeto em apreço insere-se numa série de iniciativas que permitem reformular a presença do MNE na Internet, com a criação de portais que, cumprindo as normas estabelecidas no RNID, seja o integrador dos portais existentes e constitua o interface de comunicação entre o MNE, o cidadão, as organizações públicas/privadas, nacionais e internacionais, através da disponibilização integrada de serviços, contribuindo para os objetivos de desmaterialização, consolidação da imagem corporativa na Internet, e de garantir a sua interoperabilidade com os vários sistemas internos e externos.
 
-Pretende-se assim dar um particular destaque, também na Web, às atividades de elevada relevância desenvolvidas pelo Centro de Informação Europeia Jacques Delors (CIEJD), serviço público do MNE criado para informar os cidadãos sobre a União Europeia, em língua portuguesa, proporcionando um conhecimento fundamentado sobre valores, políticas, instituições, programas e oportunidades de emprego e financiamentos comunitários com vista ao exercício de uma cidadania europeia mais ativa e participativa.
+Pretende-se assim dar um particular destaque, também na Web, às atividades de elevada relevância desenvolvidas pelo Centro de Informação Europeia [nome] (CIEJD), serviço público do MNE criado para informar os cidadãos sobre a União Europeia, em língua portuguesa, proporcionando um conhecimento fundamentado sobre valores, políticas, instituições, programas e oportunidades de emprego e financiamentos comunitários com vista ao exercício de uma cidadania europeia mais ativa e participativa.
 
 Em sequência, torna-se necessário promover a tramitação prévia necessária ao lançamento de um novo procedimento pré-contratual, visando a celebração de um contrato tendo por objeto a contratação de serviços de desenvolvimento do novo Portal CIEJD. As particularidades do objeto contratual em causa exigem que a entidade a contratar apresente elevados padrões de exigência técnica, profissional e ética, tornando o processo de seleção necessariamente cuidadoso e moroso. Por outro lado, considera-se importante que o contrato tenha uma duração que permita a formação de uma relação de confiança e estabilidade entre os contratantes, necessária para que a execução do contrato decorra de forma satisfatória para ambas as partes.
 

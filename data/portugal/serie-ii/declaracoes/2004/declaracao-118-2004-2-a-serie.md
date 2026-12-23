@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 118/2004 (2.ª série)
 
-Declaração n.º 118/2004 (2.ª série). - Por despacho do Ministro da Administração Interna de 15 de Junho de 2002, foi punido com a pena de 50 dias de suspensão, cf. por violação dos artigos 11.º, n.os 1 e 2, alínea c), e 12.º, n.os 1 e 2, alínea b), todos do RDGNR ([Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro), imputável ao arguido soldado de cavalaria n.º 1970992, Jorge Manuel do Porto Pinto, da Brigada Territorial n.º 3 da Guarda Nacional Republicana.
+Declaração n.º 118/2004 (2.ª série). - Por despacho do Ministro da Administração Interna de 15 de Junho de 2002, foi punido com a pena de 50 dias de suspensão, cf. por violação dos artigos 11.º, n.os 1 e 2, alínea c), e 12.º, n.os 1 e 2, alínea b), todos do RDGNR ([Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro), imputável ao arguido soldado de cavalaria n.º [número], [nome], da Brigada Territorial n.º 3 da Guarda Nacional Republicana.
 
 Nos termos do mesmo despacho determinou a suspensão da pena pelo período de um ano.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 1505/2000
 
-Deliberação n.º 1505/2000. - Ao abrigo dos artigos 35.º e 36.º do Código do Procedimento Administrativo, o conselho de administração do Hospital de Santa Maria delega na Dr.ª Maria de Fátima Rodrigues de Jesus, directora do Serviço de Gestão Financeira, respectivamente as competências para autorização de pagamentos, incluindo assinatura de cheques e ordens de transferência bancária, bem como dar balanço mensal à tesouraria.
+Deliberação n.º 1505/2000. - Ao abrigo dos artigos 35.º e 36.º do Código do Procedimento Administrativo, o conselho de administração do Hospital de Santa Maria delega na Dr.ª [nome], directora do Serviço de Gestão Financeira, respectivamente as competências para autorização de pagamentos, incluindo assinatura de cheques e ordens de transferência bancária, bem como dar balanço mensal à tesouraria.
 
 Consideram-se ratificados todos os actos praticados desde 6 de Novembro de 2000 até à publicação desta delegação de competências.
 
-22 de Novembro de 2000. - O Conselho de Administração: F. Coelho Rosa, presidente - L. Caldeira Pinto, administrador-delegado - J. A. Correia da Cunha, director clínico - M. P. Silvestre Coelho, enfermeira-directora.
+22 de Novembro de 2000. - O Conselho de Administração: F. Coelho Rosa, presidente - L. Caldeira Pinto, administrador-delegado - [nome], director clínico - [nome], enfermeira-directora.

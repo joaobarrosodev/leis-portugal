@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Nota justificativa
 
 A Câmara Municipal de Montemor-o-Velho pretende, com a criação do Polo Logístico e Industrial de Arazede (PLIA), imprimir um maior dinamismo à atividade económica do concelho, proporcionando o favorecimento de condições essenciais para o investimento e, consequentemente, o aumento do nível de emprego neste município. O Parque Logístico e Industrial de Arazede é fundamental, ainda, para o desenvolvimento em rede do tecido económico, agindo em interligação e interdependência com o já implementado Parque de Negócios de Montemor-o-Velho e, pela sua localização a norte do concelho, estabelecendo importantes ligações com os municípios vizinhos, como Cantanhede, Mealhada ou Aveiro, marcantes pólos de desenvolvimento industrial e comercial. Por outro lado, a localidade de Arazede é conhecida pelo seu desenvolvimento agrícola e pecuário, capaz de impulsionar projetos variados nestas áreas fomentando a troca de bens e serviços.
 
-O Parque Logístico e Industrial de Arazede é dotado, ainda, de uma excelente localização geográfica e estratégica, proporcionada não só pela ligação à Estrada Nacional 335, mas também pela proximidade à autoestrada A17, eixo de ligação entre os distritos de Coimbra e Aveiro, facilitando a deslocação a áreas estratégicas como o Porto da Figueira da Foz ou de Aveiro.
+O Parque Logístico e Industrial de Arazede é dotado, ainda, de uma excelente localização geográfica e estratégica, proporcionada não só pela ligação à Estrada [morada], mas também pela proximidade à autoestrada A17, eixo de ligação entre os distritos de Coimbra e Aveiro, facilitando a deslocação a áreas estratégicas como o Porto da Figueira da Foz ou de Aveiro.
 
 O projeto do Parque Logístico foi programado e executado a partir do instrumento de gestão do território adequado, o Plano de Pormenor para o PLIA, publicado em Diário da República, 2.ª série,, n.º 242, de 17 de dezembro de 2007 e a partir do projeto de loteamento para os lotes identificados no presente Regulamento, sendo de todo fundamental que sejam concretizadas as normas procedimentais por que hão-de reger-se as alienações dos lotes que constituem o PLIA e os critérios para atribuição de incentivos apoiando, desta forma, a localização de empresas com perspetivas de desenvolvimento e que se adequem aos usos previstos no respetivo instrumento de gestão. Refira-se, ainda, nos termos do artigo 99.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro (CPA), que as medidas projetadas não implicam quaisquer encargos acrescidos para o município, antes permite transacionar áreas de terreno que foram adquiridas exclusivamente para cumprimento dos objetivos do Plano.
 

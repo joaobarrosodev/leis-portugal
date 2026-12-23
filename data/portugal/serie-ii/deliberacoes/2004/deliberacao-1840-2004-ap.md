@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,18 +90,18 @@ validation:
 
 Deliberação n.º 1840/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 15 de Julho de 2004, proferido no âmbito das competências subdelegadas pelo Secretário de Estado Adjunto do Ministro da Saúde (despacho n.º 18 925/2002, de 26 de Agosto), foi ratificada a renovação dos contratos de trabalho a termo certo celebrados ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, na redacção que lhe foi dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com os seguintes auxiliares de acção médica e nas datas indicadas:
 
-Sandra Palma Pires Gomes - 1 de Junho de 2004.
+[nome] - 1 de Junho de 2004.
 
-Elsa Maria Oliveira Silva - 1 de Junho de 2004.
+[nome] - 1 de Junho de 2004.
 
-Luzia Darlene Sebastião e Melo - 1 de Junho de 2004.
+[nome] - 1 de Junho de 2004.
 
-Ana Soraia Casinha da Nóbrega - 3 de Junho de 2004.
+[nome] - 3 de Junho de 2004.
 
-Bruno Miguel Correia Lopes - 8 de Junho de 2004.
+[nome] - 8 de Junho de 2004.
 
-Carla Susana Fernandes Dias - 22 de Junho de 2004.
+[nome] - 22 de Junho de 2004.
 
-Mariana Teresa Teles Geadas - 22 de Junho de 2004.
+[nome] - 22 de Junho de 2004.
 
 20 de Agosto de 2004. - O Presidente do Conselho de Administração, Jorge Branco.

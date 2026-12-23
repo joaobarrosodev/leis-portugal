@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 1548/2002 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 22 de Maio de 2002, no uso das competências delegadas:
 
-José Maria Cardoso Moutinho - promovido, precedido de concurso, no lugar de chefe de serviço de ginecologia, da carreira médica hospitalar, em regime de tempo completo com trinta e cinco horas semanais, do quadro de pessoal deste Centro, o qual deverá aceitar no prazo de 20 dias a contar da data da publicação do presente aviso no Diário da República, ficando exonerado do lugar anterior à data de aceitação no novo lugar.
+[nome] - promovido, precedido de concurso, no lugar de chefe de serviço de ginecologia, da carreira médica hospitalar, em regime de tempo completo com trinta e cinco horas semanais, do quadro de pessoal deste Centro, o qual deverá aceitar no prazo de 20 dias a contar da data da publicação do presente aviso no Diário da República, ficando exonerado do lugar anterior à data de aceitação no novo lugar.
 
-Paula Cristina Magalhães de Sousa Monteiro e Rui Manuel Ferreira Henrique - nomeados definitivamente, precedidos de concurso, no lugar de assistente de anatomia patológica, da carreira médica hospitalar, em regime de dedicação exclusiva com quarenta e duas horas semanais, do quadro de pessoal deste Centro, os quais deverão aceitar no prazo de 20 dias a contar da data da publicação do presente aviso no Diário da República.
+[nome] - nomeados definitivamente, precedidos de concurso, no lugar de assistente de anatomia patológica, da carreira médica hospitalar, em regime de dedicação exclusiva com quarenta e duas horas semanais, do quadro de pessoal deste Centro, os quais deverão aceitar no prazo de 20 dias a contar da data da publicação do presente aviso no Diário da República.
 
-Maria da Conceição Fernandes Pires - nomeada definitivamente, precedida de concurso, no lugar de assistente de medicina interna, cuidados paliativos da carreira médica hospitalar, em regime de dedicação exclusiva com quarenta e duas horas semanais, do quadro de pessoal deste Centro, a qual deverá aceitar no prazo de 20 dias a contar da data da publicação do presente aviso no Diário da República.
+[nome] - nomeada definitivamente, precedida de concurso, no lugar de assistente de medicina interna, cuidados paliativos da carreira médica hospitalar, em regime de dedicação exclusiva com quarenta e duas horas semanais, do quadro de pessoal deste Centro, a qual deverá aceitar no prazo de 20 dias a contar da data da publicação do presente aviso no Diário da República.
 
 (Isentos de declaração de conformidade do Tribunal de Contas.)
 
-29 de Maio de 2002. - O Administrador Hospitalar, J. M. Aguiar Coelho.
+29 de Maio de 2002. - O Administrador Hospitalar, [nome].

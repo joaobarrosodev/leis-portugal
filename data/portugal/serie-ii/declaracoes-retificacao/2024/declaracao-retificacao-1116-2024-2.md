@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ Para os devidos efeitos, observado o disposto nos n.os2, 3, 4, 6 e 7 do artigo 1
 
 Na lista, onde se lê:
 
-«Graça Maria Póvoa DxA Silva Pacheco Matos»
+«[nome] DxA [nome]»
 
 deve ler-se:
 
-«Graça Maria Póvoa da Silva Pacheco Matos».
+«[nome]».
 
 13 de dezembro de 2024. - O Diretor da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, S. A., Bruno Pereira.
 

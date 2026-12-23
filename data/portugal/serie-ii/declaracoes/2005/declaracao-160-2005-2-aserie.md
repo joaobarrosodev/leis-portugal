@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,11 +108,11 @@ Esta alteração foi registada em 30 de Junho de 2005, com o n.º 05.08.16.00/OD
 
 Minuta da acta n.º 7/2003
 
-Aos 20 dias do mês de Novembro do ano de 2003, pelas 21 horas, em Vila Real de Santo António, no Auditório do Centro Cultural António Aleixo, encontrando-se presente José Estêvão Correia da Cruz, presidente da Assembleia Municipal, comigo Luís Manuel Negrão Vargas, primeiro-secretário, David Miguel Vasques da Silva, segundo-secretário, e os membros José Carlos Páscoa dos Santos Luís, Benjamim Graça Viegas, Maria Luísa Santos Currito de Oliveira e Castro, Ricardo José Madeira Cipriano, Vítor José da Cruz Pereira, Célia Maria Marques da Rosa Paz, Manuel da Conceição Currito e José Pedro Solá Ruivinho, pelo PS, António José Filipe Martins, Humberto da Palma Guerreiro, Sónia Alexandra Nobre Ferreira Barão, Álvaro Filipe Madeira Leal, Luís Manuel Barbosa Segura e Luís Manuel Viegas Feliciano, pela CDU, José Manuel Madeira Neto, Maria Valdívia de Sousa Canuto, António Custódio Ribeiro Machado, Francisco Manuel Gonzalez Feliciano, José Maria Monchique Bartolomeu e José Roberto Leitão Guerreiro, pelo PSD, conforme edital convocatório de 13 de Novembro de 2003, reuniu em sessão - extraordinária a Assembleia Municipal de Vila Real de Santo António.
+Aos 20 dias do mês de Novembro do ano de 2003, pelas 21 horas, em Vila Real de Santo António, no Auditório do Centro Cultural António Aleixo, encontrando-se presente José Estêvão Correia da Cruz, presidente da Assembleia Municipal, comigo [nome], primeiro-secretário, [nome], segundo-secretário, e os membros [nome], [nome], [nome], [nome], [nome], [nome], [nome], pelo PS, [nome], [nome], [nome], [nome], [nome], pela CDU, [nome], [nome], [nome], [nome], [nome], pelo PSD, conforme edital convocatório de 13 de Novembro de 2003, reuniu em sessão - extraordinária a Assembleia Municipal de Vila Real de Santo António.
 
 Abertura da sessão - verificando-se a presença da maioria dos membros da Assembleia Municipal, o presidente declarou aberta a sessão.
 
-Faltas - verificou-se a falta da Marisa Soares Parra.
+Faltas - verificou-se a falta da [nome].
 
 Foram tomadas as seguintes deliberações:
 

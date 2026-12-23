@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 649/2001 - AP. - Por deliberação de 6 de Fevereiro de 2001 do conselho de administração da Administração Regional de Saúde do Centro, atribuído o regime de trabalho de horário acrescido aos enfermeiros do Centro de Saúde de Armamar abaixo indicados, para o período compreendido entre 1 de Janeiro e 30 de Junho de 2001:
 
-Maria Augusta de Jesus Andrade.
+[nome].
 
-Maria Celina Lages de Morais Silva.
+[nome].
 
-Rosa Maria Faia Branquinho Marta.
+[nome].
 
 8 de Março de 2001. - O Coordenador Sub-Regional, Fernando Alberto Tomás Nascimento Girão.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,23 +93,23 @@ Por ter sido publicado com inexactidão o edital n.º 995/2010, publicado no Di�
 
 O júri será constituído Reitor da Universidade Técnica de Lisboa, que preside, e pelos seguintes vogais:
 
-Doutor Jorge Novais Telles Faria Corrêa Bastos, Professor Catedrático da Faculdade de Arquitectura da Universidade Técnica de Lisboa;
+Doutor [nome], Professor Catedrático da Faculdade de Arquitectura da Universidade Técnica de Lisboa;
 
-Doutor Fernando Branco, Professor Catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa;
+Doutor [nome], Professor Catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa;
 
-Doutor Jorge de Brito, Professor Catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa;
+Doutor [nome], Professor Catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa;
 
-Doutor Vítor Abrantes de Almeida, Professor Catedrático da Faculdade de Arquitectura da Universidade do Porto;
+Doutor [nome], Professor Catedrático da Faculdade de Arquitectura da Universidade do Porto;
 
-Doutor Vasco Peixoto de Freitas, Professor Catedrático da Faculdade de Arquitectura da Universidade do Porto;
+Doutor [nome], Professor Catedrático da Faculdade de Arquitectura da Universidade do Porto;
 
-Doutor Fernando Henriques, Professor Catedrático do Departamento de Engenharia Civil da Universidade Nova de Lisboa;
+Doutor [nome], Professor Catedrático do Departamento de Engenharia Civil da Universidade Nova de Lisboa;
 
-Doutor Paulo Cruz, Professor Catedrático do Departamento de Comunicação e Artes da Universidade do Minho;
+Doutor [nome], Professor Catedrático do Departamento de Comunicação e Artes da Universidade do Minho;
 
-Doutor José Mendes, Professor Catedrático do Departamento de Engenharia Civil da Escola de Engenharia da Universidade do Minho;
+Doutor [nome], Professor Catedrático do Departamento de Engenharia Civil da Escola de Engenharia da Universidade do Minho;
 
-Doutor António José Barreto Tadeu, Professor Catedrático do Departamento de Engenharia Civil da Faculdade de Ciências e Tecnologias da Universidade de Coimbra»
+Doutor [nome], Professor Catedrático do Departamento de Engenharia Civil da Faculdade de Ciências e Tecnologias da Universidade de Coimbra»
 
 deve ler-se:
 
@@ -115,23 +117,23 @@ deve ler-se:
 
 O júri será constituído reitor da Universidade Técnica de Lisboa, que preside, e pelos seguintes vogais:
 
-Doutor Jorge Novais Telles Faria Corrêa Bastos, professor catedrático da Faculdade de Arquitectura da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Arquitectura da Universidade Técnica de Lisboa.
 
-Doutor Fernando Branco, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Jorge de Brito, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Vítor Abrantes de Almeida, professor catedrático da Faculdade de Arquitectura da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Arquitectura da Universidade do Porto.
 
-Doutor Vasco Peixoto de Freitas, professor catedrático da Faculdade de Arquitectura da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Arquitectura da Universidade do Porto.
 
-Doutor Fernando Henriques, professor catedrático do Departamento de Engenharia Civil da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático do Departamento de Engenharia Civil da Universidade Nova de Lisboa.
 
-Doutor Paulo Jorge de Sousa Cruz, professor catedrático da Escola de Arquitectura da Universidade do Minho.
+Doutor [nome], professor catedrático da Escola de Arquitectura da Universidade do Minho.
 
-Doutor José Mendes, professor catedrático do Departamento de Engenharia Civil da Escola de Engenharia da Universidade do Minho.
+Doutor [nome], professor catedrático do Departamento de Engenharia Civil da Escola de Engenharia da Universidade do Minho.
 
-Doutor António José Barreto Tadeu, professor catedrático do Departamento de Engenharia Civil da Faculdade de Ciências e Tecnologias da Universidade de Coimbra.»
+Doutor [nome], professor catedrático do Departamento de Engenharia Civil da Faculdade de Ciências e Tecnologias da Universidade de Coimbra.»
 
 4 de Novembro de 2010. - O Presidente, em substituição, Manuel Jorge Couceiro da Costa.
 

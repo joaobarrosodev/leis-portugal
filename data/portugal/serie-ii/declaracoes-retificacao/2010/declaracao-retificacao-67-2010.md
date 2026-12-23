@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 67/2010
 
 Por ter sido publicado com inexactidão, procede-se à seguinte rectificação do despacho n.º 23390/2009 (2.ª série), publicado no Diário da República, 2.ª série, n.º 207, de 26 de Outubro de 2009:
 
-Onde se lê «o Tenente INF 12818099» deve ler-se «o Tenente INF 09337199».
+Onde se lê «o Tenente INF [número]» deve ler-se «o Tenente INF [número]».
 
 26 de Outubro de 2009. - O Director-Geral, Paulo Vizeu Pinheiro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -330,7 +332,7 @@ e) Em local a determinar pelo conselho diretivo na Região Centro, a deliberar a
 
 1 - A candidatura é apresentada até às 24 horas do dia 1 de maio.
 
-2 - A entrega de candidatura é admitida, presencialmente, por via postal registada com aviso de receção, ou por meios eletrónicos, respetivamente para a sede da OMD ou para omdsede@omd.pt cumprindo os requisitos previstos no artigo 17.º do presente regulamento quanto à natureza eletrónica de documentos.
+2 - A entrega de candidatura é admitida, presencialmente, por via postal registada com aviso de receção, ou por meios eletrónicos, respetivamente para a sede da OMD ou para [número] cumprindo os requisitos previstos no artigo 17.º do presente regulamento quanto à natureza eletrónica de documentos.
 
 3 - A remessa por via postal será realizada em envelope ou invólucro contendo menção exterior legível relativa a "candidatura a Bastonário da OMD "ou "candidatura a Presidente do Conselho Deontológico e de Disciplina da OMD", respetivamente, destinando-se a abertura e registo pelos serviços administrativos mantendo intactos os conteúdos envelopados organizados autonomamente no interior da correspondência geral.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Os procedimentos concursais obedecem aos princípios da liberdade de candidatura
 
 ###### Artigo 4.º — Decisão de abertura
 
-1 - Compete ao Secretariado Executivo Intermunicipal da CIM do Ave decidir a abertura dos procedimentos concursais de recrutamento, nos termos das competências legal e regulamentarmente atribuídas.
+1 - Compete ao Secretariado Executivo Intermunicipal da [nome] decidir a abertura dos procedimentos concursais de recrutamento, nos termos das competências legal e regulamentarmente atribuídas.
 
 2 - A decisão de abertura é devidamente fundamentada e identifica, designadamente, os postos de trabalho a ocupar, a respetiva caracterização, a carreira e categoria, a modalidade do vínculo de emprego público, os métodos de seleção, o prazo de apresentação das candidaturas e a composição do júri, nos termos do artigo seguinte, sem prejuízo dos demais elementos legalmente exigidos.
 
@@ -172,7 +174,7 @@ f) Vogal suplente: uma pessoa indicada pelo município que indicar o segundo vog
 
 ###### Artigo 7.º — Imparcialidade e conflitos de interesses
 
-1 - Os membros do júri e os demais intervenientes respeitam os regimes legais de impedimentos, escusa e suspeição, bem como o Código de Ética e de Conduta da CIM do Ave e as regras internas de prevenção de riscos de corrupção e infrações conexas.
+1 - Os membros do júri e os demais intervenientes respeitam os regimes legais de impedimentos, escusa e suspeição, bem como o Código de Ética e de Conduta da [nome] e as regras internas de prevenção de riscos de corrupção e infrações conexas.
 
 2 - Qualquer situação suscetível de comprometer a imparcialidade deve ser comunicada de imediato e apreciada antes da prática dos atos em causa.
 
@@ -280,7 +282,7 @@ Em tudo o que não se encontre especialmente previsto no presente Regulamento ap
 
 ###### Artigo 24.º — Aprovação e entrada em vigor
 
-1 - O presente Regulamento é aprovado pelo Conselho Intermunicipal da CIM do Ave, sob proposta do Secretariado Executivo Intermunicipal.
+1 - O presente Regulamento é aprovado pelo Conselho Intermunicipal da [nome], sob proposta do Secretariado Executivo Intermunicipal.
 
 2 - O presente Regulamento é objeto de publicação no Diário da República, nos termos legalmente previstos, entrando em vigor no dia seguinte ao da sua publicação.
 

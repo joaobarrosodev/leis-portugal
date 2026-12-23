@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,12 +87,12 @@ validation:
 
 Portaria n.º 922/2003 (2.ª série). - Por portaria de 1 de Julho de 2003 do GEN CEME, foi promovido ao posto de coronel, nos termos do n.º 1 do artigo 184.º e da alínea a) do artigo 217.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 218.º, alínea e), e 243.º do referido Estatuto, o seguinte militar:
 
-TCOR ADMIL 10235373, Carlos Alberto Pereira Donas-Botto Bordalo.
+TCOR ADMIL [número], [nome].
 
 Este oficial conta a antiguidade do novo posto desde 23 de Junho de 2003, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do Decreto-Lei 328/99, de 18 de Agosto.
 
 Mantém a situação de adido ao quadro pelo que nos termos do artigo 192.º do EMFAR, não encerra a vaga.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do COR ADMIL 16867474, Luís Augusto Vieira.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do COR ADMIL [número], [nome].
 
 2 de Julho de 2003. - O Chefe da Repartição, José Caetano de Almeida e Sousa, COR ART.

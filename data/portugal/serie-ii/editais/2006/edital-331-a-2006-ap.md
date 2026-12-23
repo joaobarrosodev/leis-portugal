@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Neste sentido, haverá um período complementar de discussão pública de 15 dias úteis a contar do 10.º dia da publicação do presente edital.
 
-Durante este período, a proposta, acompanhada do parecer da Comissão de Coordenação e Desenvolvimento Regional e dos demais pareceres emitidos, encontra-se disponível, para consulta, no Departamento de Desenvolvimento e Planeamento Territorial - DDPT, no edifício do Centro Cultural e de Congressos, sito no cais da Fonte Nova, e nos edifícios das Juntas de Freguesia do município de Aveiro a seguir indicadas: Aradas, Eixo, Esgueira, Glória, Oliveirinha, Santa Joana, São Bernardo e Vera Cruz e ainda no site da Câmara Municipal de Aveiro (CMA) (www.cm-aveiro.pt).
+Durante este período, a proposta, acompanhada do parecer da Comissão de Coordenação e Desenvolvimento Regional e dos demais pareceres emitidos, encontra-se disponível, para consulta, no Departamento de Desenvolvimento e Planeamento Territorial - DDPT, no edifício do Centro Cultural e de Congressos, sito no cais da Fonte Nova, e nos edifícios das Juntas de Freguesia do município de Aveiro a seguir indicadas: Aradas, Eixo, Esgueira, Glória, Oliveirinha, Santa Joana, São Bernardo e [nome] e ainda no site da Câmara Municipal de Aveiro (CMA) (www.cm-aveiro.pt).
 
 Os interessados, devidamente identificados, devem apresentar as suas reclamações, observações, sugestões e pedidos de esclarecimentos, mediante requerimento dirigido ao presidente da Câmara, com entrada no atendimento geral da CMA, ou através de formulário disponível no DDPT e no site da CMA.
 

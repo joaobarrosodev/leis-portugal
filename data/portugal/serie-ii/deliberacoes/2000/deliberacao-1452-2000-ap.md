@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1452/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 25 de Julho de 2000:
 
-António Figueiredo Leão Pimentel - reconduzido no cargo de director do serviço da unidade de cuidados intesivos polivalente, para o próximo triénio, nos termos do artigo 42.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com efeitos a partir de 3 de Junho de 2000.
+[nome] - reconduzido no cargo de director do serviço da unidade de cuidados intesivos polivalente, para o próximo triénio, nos termos do artigo 42.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com efeitos a partir de 3 de Junho de 2000.
 
 27 de Julho de 2000. - O Chefe da Repartição de Pessoal, António Martins da Silva.

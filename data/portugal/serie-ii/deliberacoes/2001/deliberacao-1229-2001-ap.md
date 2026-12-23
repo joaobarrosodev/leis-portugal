@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ Deliberação n.º 1229/2001 - AP. - Por deliberação de 19 de Abril de 2001 do
 
 Autorizada a prorrogação do regime de horário acrescido no Centro de Saúde de Pampilhosa da Serra, pelo período de quatro meses, com início em 1 de Março de 2001, aos profissionais a seguir designados:
 
-Ana Luísa dos Santos Brito.
+[nome].
 
-Cristina Isabel Murta Miguens.
+[nome].
 
-António Jorge Henriques Seco.
+[nome].
 
-Miguel Ângelo Olivença dos Santos.
+[nome].
 
-José Dias Fernandes.
+[nome].
 
-João Carlos Ferreira Gouveia.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

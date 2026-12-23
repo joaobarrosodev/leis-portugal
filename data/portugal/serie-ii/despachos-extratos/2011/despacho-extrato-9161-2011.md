@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,111 +95,111 @@ validation:
 
 Por despacho de 29 de Junho de 2011 do presidente do Grupo Parlamentar do Partido Social Democrata, são nomeados, nos termos dos n.os 2 e 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de Julho, os seguintes funcionários, com efeitos a partir do dia 20 de Junho de 2011:
 
-Chefe de gabinete - licenciado António Luís Pereira Romano de Castro (obtida autorização da Presidente da Assembleia da República), que fica autorizado a exercer actividades compreendidas na respectiva especialidade profissional, nos termos da alínea b) do n.º 2 do [Decreto-Lei n.º 196/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-1993-283772), de 27 de Maio.
+Chefe de gabinete - licenciado [nome] (obtida autorização da Presidente da Assembleia da República), que fica autorizado a exercer actividades compreendidas na respectiva especialidade profissional, nos termos da alínea b) do n.º 2 do [Decreto-Lei n.º 196/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-1993-283772), de 27 de Maio.
 
 Assessores:
 
-Licenciada Marina Samúdio Resende.
+Licenciada [nome].
 
-Licenciada Sílvia Damila Macedo Lino Gonçalves.
+Licenciada [nome].
 
-Licenciado Paulo Jorge Pereira Martins.
+Licenciado [nome].
 
-Licenciada Maria João Martins Pereira Coelho.
+Licenciada [nome].
 
-Licenciada Rosa Maria Alvarez Reis Ferreira Mendonça Nunes.
+Licenciada [nome].
 
-Licenciada Maria da Conceição Ventura de Castro.
+Licenciada [nome].
 
-Licenciado Fernando Jorge Oliveira Corvelo.
+Licenciado [nome].
 
-Ilda Sofia Moreira Moreno.
+[nome].
 
-Documentalista - licenciada Maria de São Luiz da Silva Carreira.
+Documentalista - licenciada [nome].
 
 Técnicos de informática:
 
-Henrique Manuel Pereira Lopes.
+[nome].
 
-Carlos Manuel Maurício Cristina Pinho.
+[nome].
 
 Técnicos parlamentares:
 
-Egídio Manuel da Fonseca Robalo.
+[nome].
 
-Ângelo Manuel Hipólito Samouqueiro.
+[nome].
 
-Licenciado Luís Filipe Areias Coelho.
+Licenciado [nome].
 
-Fotógrafo - Luís Manuel Rodrigues Saraiva.
+Fotógrafo - [nome].
 
 Secretárias:
 
-Ana Cristina Marques Barros Lourenço Anglin de Castro.
+[nome].
 
-Ana Cristina Serra Bargão Robalo.
+[nome].
 
-Ana Mafalda Almeida Araújo Pires Monteiro.
+[nome].
 
-Isabel Maria Alves Aguiar Álvaro Leitão.
+[nome].
 
-Isabel Maria Mendonça Nunes Paiva Carvalho.
+[nome].
 
-Joana Santa Marta de Faria Leal.
+[nome].
 
-Maria Lurdes Silveira Leitão Ribeiro.
+[nome].
 
-Paula Maria Salgado Rosa.
+[nome].
 
-Licenciada Sofia Simões do Vale Rosa Santos.
+Licenciada [nome].
 
-Licenciado Bernardo Cappelle Homem Caldeira Pessanha.
+Licenciado [nome].
 
-Licenciado Pedro Gonçalo Furtado Boavida Pinto Martins.
+Licenciado [nome].
 
-Licenciado Pedro Alexandre Magalhães Croft de Moura.
+Licenciado [nome].
 
-Licenciado Carlos Nunes Lopes.
+Licenciado [nome].
 
-Bacharel Américo Fernando Alves Ferreira de Carvalho.
+Bacharel [nome].
 
-Edgar Alexandre Sampaio Nunes Braz.
+[nome].
 
-Hugo José Fonseca Oliveira Vieira Costeira.
+[nome].
 
-Licenciado Carlos Manuel Garcez Osório e Silva.
+Licenciado [nome].
 
 Assessores de imprensa:
 
-Licenciada Ana Cristina Gaspar Pedroso.
+Licenciada [nome].
 
-José Luís Mendonça Nunes.
+[nome].
 
-Secretária do presidente - Célia Maria Pereira Fernandes.
+Secretária do presidente - [nome].
 
 Secretárias da direcção:
 
-Maria Eduarda Almeida Pedro.
+[nome].
 
-Licenciada Maria João Ferreira dos Reis.
+Licenciada [nome].
 
-Madalena Maria Nunes Guerreiro.
+[nome].
 
-Licenciada Mafalda da Lage Raposo Braz Teixeira de Brito Figueirôa.
+Licenciada [nome].
 
-Maria de Fátima Martins Lopes Hipólito Samouqueiro.
+[nome].
 
-Maria Manuela Apolinário Craveiro Moreira.
+[nome].
 
 Motoristas:
 
-Bruno Gonçalo Marques Velez.
+[nome].
 
-Francisco José da Silva Chapelas.
+[nome].
 
-Joaquim Carlos dos Santos Malveiro.
+[nome].
 
-José Luís Abrantes Santos Malveiro.
+[nome].
 
 8 de Julho de 2011. - A Secretária-Geral, Adelina Sá Carvalho.
 

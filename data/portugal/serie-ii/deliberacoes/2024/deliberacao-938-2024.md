@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:872822695:por
 title: Deliberação n.º 938/2024
 short_title: null
-summary: Delegação de competências no médico Dr. Rui Manuel Malheiro.
+summary: Delegação de competências no médico Dr. [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ validation:
 
 # Deliberação n.º 938/2024
 
-Delegação de competências no Médico, Dr. Rui Manuel Malheiro
+Delegação de competências no Médico, Dr. [nome]
 
-Ana Rita Costa Gomes, Delegada de Saúde Coordenadora da Unidade de Saúde Pública Vale do Sousa Norte, Unidade Local de Saúde do Tâmega e Sousa, E. P. E., nos termos do disposto no n.º 3 do artigo 9.º do [Decreto-Lei n.º 82/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2009-603229), de 02 de abril, alterado pelo [Decreto-Lei n.º 135/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2013-500190), de 04 de outubro, delega no Médico, Dr.º Rui Manuel Malheiro, com a cédula profissional n.º 56504, a competência para a prática dos atos de emissão de atestados médicos a cidadãos portadores de deficiência, que impliquem acompanhamento por terceira pessoa, para poderem exercer o seu direito de voto nas Eleições Europeias 2024, que se realizará no dia 9 de junho de 2024.
+[nome], Delegada de Saúde Coordenadora da Unidade de Saúde Pública Vale do Sousa Norte, Unidade Local de Saúde do Tâmega e Sousa, E. P. E., nos termos do disposto no n.º 3 do artigo 9.º do [Decreto-Lei n.º 82/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2009-603229), de 02 de abril, alterado pelo [Decreto-Lei n.º 135/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2013-500190), de 04 de outubro, delega no Médico, Dr.º [nome], com a cédula profissional n.º [número], a competência para a prática dos atos de emissão de atestados médicos a cidadãos portadores de deficiência, que impliquem acompanhamento por terceira pessoa, para poderem exercer o seu direito de voto nas Eleições Europeias 2024, que se realizará no dia 9 de junho de 2024.
 
 Esta delegação tem efeitos retroativos a 9 de junho de 2024, considerando-se assim, ratificados todos os atos praticados.
 

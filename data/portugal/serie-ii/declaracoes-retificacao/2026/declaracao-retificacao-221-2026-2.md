@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter saído com inexatidão, retifica-se o Despacho n.º 2115/2026, publicado no Diário da República, 2.ª série, n.º 35, de 19 de fevereiro de 2026, que deve ser republicado nos seguintes termos:
 
-«1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os1 e 2 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo, para exercer as funções de técnico especialista no meu Gabinete, o Doutor Ricardo Colaço Abrantes da Silva.
+«1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os1 e 2 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo, para exercer as funções de técnico especialista no meu Gabinete, o Doutor [nome].
 
 2 - Para efeitos do disposto na alínea d) do artigo 12.º e no n.º 6 do artigo 13.º do referido diploma, o designado irá desempenhar funções no âmbito da análise de recursos humanos e auferirá o estatuto remuneratório equiparado ao de adjunto.
 
@@ -102,29 +104,7 @@ Por ter saído com inexatidão, retifica-se o Despacho n.º 2115/2026, publicado
 
 Nota curricular
 
-Nome: Ricardo Colaço Abrantes da Silva.
-
-Formação académica e profissional:
-
-2025 - doutoramento em Economia pela Nova School of Business and Economics da Universidade Nova de Lisboa;
-
-2016 - curso de pós-graduação em Sistemas Estatísticos pela Nova Information Management School da Universidade Nova de Lisboa;
-
-2014 - mestrado em Economia pela Maastricht University;
-
-2013 - licenciatura em Economia pela Nova School of Business and Economics da Universidade Nova de Lisboa.
-
-Experiência profissional:
-
-Desde 2019, docente (assistente convidado) na Nova School of Business and Economics (SBE) e investigador no Centro de Economia da Educação da Nova SBE, com participação em vários projetos em economia da educação e do trabalho;
-
-Em 2022, docente na Forward College;
-
-De 2014 a 2019, técnico superior no Banco de Portugal, responsável pelo desenvolvimento e análise de bases de microdados sobre crédito e risco de crédito, incluindo controlo de qualidade estatística, produção de indicadores e relatórios.
-
-Outras atividades:
-
-Formador em programas de formação acreditada para professores e inspetores escolares na Nova Executive Education; coorientador de dissertações de mestrado em Economia da Educação; apresentação regular em conferências científicas nacionais e internacionais.»
+[…]
 
 26 de fevereiro de 2026. - A Secretária-Geral Adjunta da Educação e Ciência, Ana Almeida.
 

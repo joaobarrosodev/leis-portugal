@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Por despachos do director desta Faculdade de 26 de Outubro de 2006, proferidos por delegação:
 
-Foi concedida a equiparação a bolseiro fora do País ao Doutor José Manuel Pedrosa Baptista Lopes, professor associado, no período de 1 a 4 de Novembro de 2006.
+Foi concedida a equiparação a bolseiro fora do País ao Doutor [nome], professor associado, no período de 1 a 4 de Novembro de 2006.
 
-Foi concedida a equiparação a bolseiro fora do País ao Doutor Fernando Gilberto de Melo Costa, professor auxiliar, no período de 6 a 10 de Novembro de 2006.
+Foi concedida a equiparação a bolseiro fora do País ao Doutor [nome], professor auxiliar, no período de 6 a 10 de Novembro de 2006.
 
-Foi concedida equiparação a bolseiro (sem vencimento) fora do País ao mestre João Manuel Marques Miranda de Magalhães, assistente convidado a 40%, no período de 2 de Janeiro de 2007 a 1 de Janeiro de 2008.
+Foi concedida equiparação a bolseiro (sem vencimento) fora do País ao mestre [nome], assistente convidado a 40%, no período de 2 de Janeiro de 2007 a 1 de Janeiro de 2008.
 
 27 de Outubro de 2006. - O Secretário, Manuel Sobral Torres.

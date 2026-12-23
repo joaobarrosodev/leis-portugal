@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,137 +94,137 @@ Por portaria de 9 de Novembro de 2006 do tenente-general ajudante-general do Ex�
 
 Infantaria
 
-Tenente (06977896) Henrique Rogério Gonçalves Martins.
+Tenente ([número]) [nome].
 
-Tenente (03462195) Nuno Alexandre Larangeiro Neto.
+Tenente ([número]) [nome].
 
-Tenente (15360694) Jorge Miguel Simões Pereira.
+Tenente ([número]) [nome].
 
-Tenente (01102495) João Nuno Saraiva Mota de Albuquerque.
+Tenente ([número]) [nome].
 
-Tenente (13890595) Pedro Miguel Ferreira Cavaleiro.
+Tenente ([número]) [nome].
 
-Tenente (14886795) Vítor Miguel Madeira da Costa.
+Tenente ([número]) [nome].
 
-Tenente (06405694) Ricardo Manuel. Santos Camilo.
+Tenente ([número]) [nome]. [nome].
 
-Tenente (12793694) Bruno Alexandre Gradíssimo Oliveira.
+Tenente ([número]) [nome].
 
-Tenente (09868194) Pedro Miguel Vaz Pires Ferreira.
+Tenente ([número]) [nome].
 
-Tenente (34184793) Hugo José Duarte Ferreira.
+Tenente ([número]) [nome].
 
-Tenente (18073396) Hugo Miguel de Miranda Correia Barbedo.
+Tenente ([número]) [nome].
 
-Tenente (05762697) Nuno Alexandre de Sá e Figueiredo.
+Tenente ([número]) [nome].
 
-Tenente (07229995) Hugo Renato Dias Farinha.
+Tenente ([número]) [nome].
 
-Tenente (08545193) Jorge Leonardo Borges Gonçalves Soares.
+Tenente ([número]) [nome].
 
-Tenente (05092794) Rogério Paulo de Sousa e Falcão de Carvalho.
+Tenente ([número]) [nome].
 
-Tenente (10332495) Ricardo Jorge Capelo Marques.
+Tenente ([número]) [nome].
 
-Tenente (00641895) José Manuel Ferreira Ribeiro.
+Tenente ([número]) [nome].
 
 Artilharia
 
-Tenente (02337795) Paulo Sérgio de Almeida Rodrigues.
+Tenente ([número]) [nome].
 
-Tenente (08096595) Henrique Manuel Mota de Azevedo.
+Tenente ([número]) [nome].
 
-Tenente (15683195) António Costa Macedo Sousa Franco.
+Tenente ([número]) [nome].
 
-Tenente (13124096) Rodolfo Luís Carvalho Martins Gomes.
+Tenente ([número]) [nome].
 
-Tenente (08197896) Paulo Jorge Silva Póvoa.
+Tenente ([número]) [nome].
 
-Tenente (13782296) Artur Jorge Mendes Ribeiro de Sousa Alves.
+Tenente ([número]) [nome].
 
-Tenente (04908095) João Paulo Pata Serpa.
+Tenente ([número]) [nome].
 
-Tenente (14237795) Cláudia Isabel Carvalho Vinhas.
+Tenente ([número]) [nome].
 
-Tenente (17158895) José Manuel Sequeira Maldonado.
+Tenente ([número]) [nome].
 
-Tenente (14574194) António Rogério Afonso Lopes.
+Tenente ([número]) [nome].
 
-Tenente (12688495) Ricardo Jorge Cardoso Martins da Assunção.
+Tenente ([número]) [nome].
 
 Cavalaria
 
-Tenente (02647195) Duarte Miguel de Carvalho Cigre.
+Tenente ([número]) [nome].
 
-Tenente (27431793) Venâncio José Couto Leitão.
+Tenente ([número]) [nome].
 
-Tenente (03918794) Pedro Nuno Antunes Ferreira.
+Tenente ([número]) [nome].
 
-Tenente (15191496) José Manuel dos Santos Guilherme.
+Tenente ([número]) [nome].
 
-Tenente (04290295) Luís Pedro Ferreira Leite dos S. Aleixo.
+Tenente ([número]) [nome] dos S. Aleixo.
 
-Tenente (09235394) Pedro Miguel Tavares Cabral.
+Tenente ([número]) [nome].
 
-Tenente (02588495) Hugo Duarte Benevides Pamplona de Sousa.
+Tenente ([número]) [nome].
 
 Engenharia
 
-Tenente (07743793) João Francisco Alves Esteves.
+Tenente ([número]) [nome].
 
-Tenente (19417096) Diana Martins Branco Morais.
+Tenente ([número]) [nome].
 
-Tenente (12774596) Miguel Henrique Dias Sereno.
+Tenente ([número]) [nome].
 
-Tenente (11971396) Manuel António Domingues Carvalho Mateus.
+Tenente ([número]) [nome].
 
-Tenente (09295395) Paulo Jorge Vieira Varanda.
+Tenente ([número]) [nome].
 
 Transmissões
 
-Tenente (07807095) Luís Alves Batista.
+Tenente ([número]) [nome].
 
-Tenente (06262395) Raul Carvalho Morgado.
+Tenente ([número]) [nome].
 
-Tenente (26353093) Andreia Margarida Viseu Pinto de Figueiredo António.
+Tenente ([número]) [nome].
 
-Tenente (11866594) Paulo Jorge da Silva Carvalho.
+Tenente ([número]) [nome].
 
-Tenente (17491694) Pedro Miguel Ramires Gil dos Santos.
+Tenente ([número]) [nome].
 
-Tenente (20658893) Paulo da Silva Santos.
+Tenente ([número]) [nome].
 
 Administração militar
 
-Tenente (36931292) Artur Manuel Vieira Saraiva.
+Tenente ([número]) [nome].
 
-Tenente (14093195) Nuno Miguel Cardoso Dias.
+Tenente ([número]) [nome].
 
-Tenente (18089896) António Marco Sá Machado.
+Tenente ([número]) [nome].
 
-Tenente (15307996) Eurico Manuel Vinhais Ribeiro.
+Tenente ([número]) [nome].
 
-Tenente (11279196) Nuno Ricardo Henriques.
+Tenente ([número]) [nome].
 
-Tenente (17760595) Elisa Maria Fernandes Coimbra.
+Tenente ([número]) [nome].
 
-Tenente (06820195) João Miguel Correia da Silva Tavares.
+Tenente ([número]) [nome].
 
-Tenente (03604396) Rui Filipe Ponteiro Henriques.
+Tenente ([número]) [nome].
 
-Tenente (05630394) José António Lourenço Campos Ramos.
+Tenente ([número]) [nome].
 
-Tenente (30916993) Jorge Manuel Sousa Santos.
+Tenente ([número]) [nome].
 
-Tenente (08724495) Merceana Maria Rebelo Pereira.
+Tenente ([número]) [nome].
 
-Tenente (04059395) Ana Margarida Henriques Arsénio.
+Tenente ([número]) [nome].
 
-Tenente (16333096) Luís Vítor Gomes Pinto.
+Tenente ([número]) [nome].
 
 Material
 
-Tenente (00970396) Tiago José Moura da Costa.
+Tenente ([número]) [nome].
 
 A estes oficiais é contada a antiguidade do novo posto desde 1 de Outubro de 2006, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto. Ficam inscritos na lista geral de antiguidade do seu quadro especial, nos termos do n.º 2 do artigo 177.º do EMFAR.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:826576:por
 title: Declaração de Rectificação n.º 1385/2009
 short_title: null
-summary: Rectifica o despacho (extracto) n.º 10 924/2009 - Dr.ª Sandra Eunice Serra de Carvalho
+summary: Rectifica o despacho (extracto) n.º 10 924/2009 - Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Declaração de rectificação n.º 1385/2009
 
-Por ter saído com inexactidão o despacho (extracto) n.º 10924/2009 (2.ª série), Diário da República n.º 83, de 29 de Abril de 2009, onde se lê "Sandra Eunice Pereira de Pinho Teixeira de Carvalho ", deve ler-se "Sandra Eunice Pereira Martins Serra de Carvalho ".
+Por ter saído com inexactidão o despacho (extracto) n.º 10924/2009 (2.ª série), Diário da República n.º 83, de 29 de Abril de 2009, onde se lê "[nome] ", deve ler-se "[nome] ".
 
-25 de Maio de 2009. - A Juíza-Secretária, Maria João Sousa e Faro.
+25 de Maio de 2009. - A Juíza-Secretária, [nome].
 
 201835139

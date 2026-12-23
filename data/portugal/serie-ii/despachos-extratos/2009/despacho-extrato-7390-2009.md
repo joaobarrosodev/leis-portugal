@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Despacho (extracto) n.º 7390/2009
 
-Considerando as equiparações legais determinadas nos n.º 2 e 3 do artigo 12.º do Estatuto do Instituto de Acção Social das Forças Armadas, aprovado pelo [Decreto-Lei n.º 284/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/284-1995-678447) de 30 de Outubro, nos termos conjugados dos artigos 7.º n.º 3, alínea e) e 9.º n.º 2, do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476) de 15 de Janeiro, e nos termos dos artigos 35.º a 39.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, delego no Coronel ART Artur Parente da Fraga, as competências para autorizar a realização de despesas com a locação, aquisição de bens e serviços e com empreitadas de obras públicas, necessárias para o funcionamento dos serviços, na qualidade de Director do Centro de Apoio Social de Coimbra, bem como proceder à sua contratação até ao limite de 2500 euros.
+Considerando as equiparações legais determinadas nos n.º 2 e 3 do artigo 12.º do Estatuto do Instituto de Acção Social das Forças Armadas, aprovado pelo [Decreto-Lei n.º 284/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/284-1995-678447) de 30 de Outubro, nos termos conjugados dos artigos 7.º n.º 3, alínea e) e 9.º n.º 2, do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476) de 15 de Janeiro, e nos termos dos artigos 35.º a 39.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, delego no Coronel ART [nome], as competências para autorizar a realização de despesas com a locação, aquisição de bens e serviços e com empreitadas de obras públicas, necessárias para o funcionamento dos serviços, na qualidade de Director do Centro de Apoio Social de Coimbra, bem como proceder à sua contratação até ao limite de 2500 euros.
 
 O presente despacho revoga o despacho n.º 11051/2008, de 8 de Abril, inserto no Diário da República 2.ª Série n.º 75, de 16 de Abril de 2008 e produz efeitos desde 01 de Janeiro de 2009.
 

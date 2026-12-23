@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1733014:por
 title: Portaria n.º 257/2012
 short_title: null
-summary: Anulação da transição para a reforma do general Pinto Ramalho
+summary: Anulação da transição para a reforma do general [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,8 +89,8 @@ validation:
 
 # Portaria n.º 257/2012
 
-Declara-se que fica sem efeito a transição para a reforma nos termos da alínea c) do n.º 1 do Art.159.º do EMFAR, conjugado com o n.º 6 do Art.3.º do Decreto-Lei n.º 166/05 de 23 de setembro e com n.º 10 do Art.19.º da [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942) de 31 de dezembro do GEN NIM 04997464 José Luís Pinto Ramalho, constante da Portaria n.º 66/2012 publicado no Diário da República, 2.ª série, n.º 43 de 29 de fevereiro de 2012, em virtude de ter sido revogado o ato que lhe concedeu a reforma.
+Declara-se que fica sem efeito a transição para a reforma nos termos da alínea c) do n.º 1 do Art.159.º do EMFAR, conjugado com o n.º 6 do Art.3.º do Decreto-Lei n.º 166/05 de 23 de setembro e com n.º 10 do Art.19.º da [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942) de 31 de dezembro do GEN NIM [número] [nome], constante da Portaria n.º 66/2012 publicado no Diário da República, 2.ª série, n.º 43 de 29 de fevereiro de 2012, em virtude de ter sido revogado o ato que lhe concedeu a reforma.
 
-12 junho 2012. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva Reforma e Disponibilidade, Jorge Ferreira de Brito, coronel de infantaria.
+12 junho 2012. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva Reforma e Disponibilidade, [nome], coronel de infantaria.
 
 206181348

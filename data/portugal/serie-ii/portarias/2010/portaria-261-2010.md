@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 Manda o Governo, pelo Ministro de Estado e dos Negócios Estrangeiros e pelo Ministro da Defesa Nacional, por proposta do general Chefe do Estado-Maior da Força Aérea, nos termos do artigo 8.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, e do despacho conjunto n.º A-244/86-X, de 17 de Novembro, dos Ministros da Defesa Nacional e das Finanças, conjugado com o Military Personnel Agreement, assinado em 25 de Janeiro de 2002 entre os Chefes de Estado-Maior da Força Aérea Portuguesa e da USAF:
 
-1 - Exonerar o MAJ PILAV 09978 1-B, João Paulo Henriques Raimundo, do cargo de «Instructor Pilot F-16», em Luke Air Force Base, nos EUA, para o qual foi nomeado pela portaria n.º 877/2007, 26 de Julho, publicada no do Diário da República, 2.ª série, n.º 191, de 3 de Outubro de 2007.
+1 - Exonerar o MAJ PILAV [número], [nome], do cargo de «Instructor Pilot F-16», em [nome], nos EUA, para o qual foi nomeado pela portaria n.º 877/2007, 26 de Julho, publicada no do Diário da República, 2.ª série, n.º 191, de 3 de Outubro de 2007.
 
-2 - Nomear o MAJ PILAV 106683-5, João Filipe Vitorino Rosa, para o cargo de «Instructor Pilot F-16», em Luke Air Force Base, nos EUA.
+2 - Nomear o MAJ PILAV 106683-5, [nome], para o cargo de «Instructor Pilot F-16», em [nome], nos EUA.
 
 A presente portaria produz efeitos a partir de 1 de Fevereiro de 2010.
 

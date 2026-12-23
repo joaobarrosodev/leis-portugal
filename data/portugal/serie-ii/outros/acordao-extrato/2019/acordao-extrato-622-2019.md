@@ -30,7 +30,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ b) julgar improcedente o recurso e confirmar a decisão recorrida, quanto à inc
 
 Sem custas (cf. artigos 6.º, n.º 1, do [Decreto-Lei n.º 303/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/303-1998-235931), de 7 de outubro, e 84.º, n.º 1, e n.º 2, da LTC, este a contrario).
 
-Lisboa, 23 de outubro de 2019. - José Teles Pereira - Maria de Fátima Mata-Mouros - João Pedro Caupers - Claudio Monteiro.
+Lisboa, 23 de outubro de 2019. - [nome] - [nome] - [nome] - [nome].
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional:
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:115777193:por
 title: Regulamento n.º 457/2018
 short_title: null
-summary: Regulamento Bolsas Jerónimo Martins
+summary: Regulamento Bolsas [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Regulamento n.º 457/2018
 
-Regulamento Bolsas Jerónimo Martins
+Regulamento Bolsas [nome]
 
 Considerando que a Universidade de Aveiro assume na sua missão um projeto de formação global do indivíduo que se consubstancia, nomeadamente, na criação das melhores condições para garantir o mérito académico dos estudantes e promover a obtenção pelos mesmos das valências requeridas pelo mercado de trabalho.
 
@@ -108,19 +110,19 @@ Considerando a importância de, neste contexto, apoiar o esforço desenvolvido i
 
 Considerando a importância de, para estes fins, promover a estreita ligação da Universidade de Aveiro ao tecido económico e empresarial em que se insere.
 
-Considerando que o Grupo Jerónimo Martins possui projeção e implantação a nível nacional e internacional, operando nos sectores da distribuição, retalhista e grossista, indústria e serviços, contribuindo para o desenvolvimento das regiões onde desenvolve a sua atividade, sendo parte ativa no desenvolvimento económico e social e na promoção da formação e da cultura.
+Considerando que o Grupo [nome] possui projeção e implantação a nível nacional e internacional, operando nos sectores da distribuição, retalhista e grossista, indústria e serviços, contribuindo para o desenvolvimento das regiões onde desenvolve a sua atividade, sendo parte ativa no desenvolvimento económico e social e na promoção da formação e da cultura.
 
-Considerando que o Mestrado em Gestão Comercial da Universidade de Aveiro representa uma oferta formativa de exigente componente prática e rigor académico e científico, conseguido com destaque, pela parceria estabelecida com a Jerónimo Martins.
+Considerando que o Mestrado em Gestão Comercial da Universidade de Aveiro representa uma oferta formativa de exigente componente prática e rigor académico e científico, conseguido com destaque, pela parceria estabelecida com a [nome].
 
-Considerando, por fim, que no âmbito daquela parceria a Universidade de Aveiro e a Jerónimo Martins associaram-se, através celebração de um Protocolo de Cooperação em 20 de dezembro de 2017 com vista, nomeadamente, à atribuição de bolsas aos estudantes que ingressem no Mestrado em Gestão Comercial com classificação e competências adequadas.
+Considerando, por fim, que no âmbito daquela parceria a Universidade de Aveiro e a [nome] associaram-se, através celebração de um Protocolo de Cooperação em 20 de dezembro de 2017 com vista, nomeadamente, à atribuição de bolsas aos estudantes que ingressem no Mestrado em Gestão Comercial com classificação e competências adequadas.
 
-É nesta conformidade que nos termos do disposto na alínea m) do n.º 3 do artigo 23.º dos Estatutos da Universidade de Aveiro, na versão homologada pelo Despacho normativo n.º 1-C/2017, de 19 de abril, publicado no Diário da República, 2.ª série, n.º 80, de 24 de abril, e uma vez promovida a consulta pública do respetivo projeto nos termos do artigo 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) de 07 de janeiro, e no artigo 110.º do Regime Jurídico das Instituições do Ensino Superior, aprovado pela [Lei n.º 65/2007](https://diariodarepublica.pt/dr/detalhe/lei/65-2007-629393), de 10 de setembro, é aprovado o Regulamento Bolsas Jerónimo Martins da Universidade de Aveiro, nos termos que se seguem:
+É nesta conformidade que nos termos do disposto na alínea m) do n.º 3 do artigo 23.º dos Estatutos da Universidade de Aveiro, na versão homologada pelo Despacho normativo n.º 1-C/2017, de 19 de abril, publicado no Diário da República, 2.ª série, n.º 80, de 24 de abril, e uma vez promovida a consulta pública do respetivo projeto nos termos do artigo 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) de 07 de janeiro, e no artigo 110.º do Regime Jurídico das Instituições do Ensino Superior, aprovado pela [Lei n.º 65/2007](https://diariodarepublica.pt/dr/detalhe/lei/65-2007-629393), de 10 de setembro, é aprovado o Regulamento Bolsas [nome], nos termos que se seguem:
 
 ###### Artigo 1.º — Objeto
 
 1 - O presente Regulamento regula a atribuição de bolsas, pela Universidade de Aveiro, a estudantes matriculados no curso de Mestrado em Gestão Comercial.
 
-2 - As bolsas, denominadas por "Bolsas Jerónimo Martins", são atribuídas ao abrigo do protocolo de cooperação celebrado entre a Universidade de Aveiro e a Jerónimo Martins com vista a promover a formação de gestores que melhor se adequam ao setor do Retalho e Distribuição.
+2 - As bolsas, denominadas por "Bolsas [nome]", são atribuídas ao abrigo do protocolo de cooperação celebrado entre a Universidade de Aveiro e a [nome] com vista a promover a formação de gestores que melhor se adequam ao setor do Retalho e Distribuição.
 
 ###### Artigo 2.º — Elegibilidade
 
@@ -140,19 +142,19 @@ a) Ter obtido aprovação a unidades curriculares do 1.º ano curricular do Mest
 
 b) Não lhe ter sido aplicada sanção disciplinar.
 
-###### Artigo 3.º — Bolsa Jerónimo Martins
+###### Artigo 3.º — Bolsa Jerónimo [nome]
 
-1 - A Bolsa Jerónimo Martins consubstancia-se na atribuição de um benefício financeiro consignado ao pagamento da propina devida pelo estudante.
+1 - A Bolsa Jerónimo [nome] consubstancia-se na atribuição de um benefício financeiro consignado ao pagamento da propina devida pelo estudante.
 
-2 - A Bolsa Jerónimo Martins corresponde ao valor total da propina fixada para o Mestrado em Gestão Comercial no ano letivo em que o estudante se encontra inscrito.
+2 - A Bolsa Jerónimo [nome] corresponde ao valor total da propina fixada para o Mestrado em Gestão Comercial no ano letivo em que o estudante se encontra inscrito.
 
 ###### Artigo 4.º — Financiamento
 
-A Jerónimo Martins define para cada ano letivo o montante a financiar para a atribuição pela Universidade de Aveiro das Bolsas Jerónimos Martins.
+A [nome] define para cada ano letivo o montante a financiar para a atribuição pela Universidade de Aveiro das Bolsas [nome].
 
 ###### Artigo 5.º — Candidatura
 
-1 - A atribuição das Bolsas Jerónimo Martins é precedida do respetivo procedimento de concurso.
+1 - A atribuição das Bolsas [nome] é precedida do respetivo procedimento de concurso.
 
 2 - Em caso de financiamento de acordo com o artigo anterior a Universidade de Aveiro promove o adequado concurso e publicita os termos do procedimento através dos meios de comunicação habitualmente utilizados pela instituição para o efeito.
 
@@ -166,7 +168,7 @@ b) Curriculum vitae atualizado.
 
 1 - A seriação das candidaturas é efetuada por um júri nomeado pelo Reitor da Universidade de Aveiro.
 
-2 - O júri é constituído pelo Diretor de Curso do Mestrado, que preside, um docente da Universidade de Aveiro e dois membros propostos pela Jerónimo Martins.
+2 - O júri é constituído pelo Diretor de Curso do Mestrado, que preside, um docente da Universidade de Aveiro e dois membros propostos pela [nome].
 
 3 - As candidaturas são seriadas de acordo com os seguintes critérios:
 

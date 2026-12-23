@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,16 +92,16 @@ Deliberação n.º 2775/2005 - AP. - Por deliberação do conselho de administra
 
 Efeitos a 5 de Junho de 2005:
 
-Maria Luísa Nunes Monteiro Maciel, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Olga da Purificação Malaquias Torcato Vilarinho, enfermeira graduada.
+[nome], enfermeira graduada.
 
 Efeitos a 7 de Junho de 2005:
 
-Adélia da Conceição Laceiras Gafaniz, enfermeira especialista.
+[nome], enfermeira especialista.
 
 Efeitos a 1 de Setembro de 2005:
 
-Maria Eunice Ramos, enfermeira especialista.
+[nome], enfermeira especialista.
 
 1 de Julho de 2005. - Pelo Conselho de Administração, o Vogal Executivo, Sentieiro de Almeida.

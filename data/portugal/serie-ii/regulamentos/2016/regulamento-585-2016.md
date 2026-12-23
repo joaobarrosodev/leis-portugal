@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1004,9 +1006,9 @@ Resolução de litígios e arbitragem necessária
 
 1 - Os litígios de consumo no âmbito dos presentes serviços estão sujeitos a arbitragem necessária quando, por opção expressa dos utentes que sejam pessoas singulares, sejam submetidas à apreciação do tribunal arbitral dos centros de arbitragem de conflitos de consumo legalmente autorizados.
 
-2 - Para efeitos do disposto do número anterior, os utilizadores podem submeter a questão objeto de litígio ao Centro de Arbitragem de Conflitos de Consumo do distrito de Coimbra, sito na Av. Fernão de Magalhães, 240-1.º, 3000-172 Coimbra, com os seguintes contactos: 239 821 289/239 821 690.
+2 - Para efeitos do disposto do número anterior, os utilizadores podem submeter a questão objeto de litígio ao Centro de Arbitragem de Conflitos de Consumo do distrito de Coimbra, sito na Av. Fernão de Magalhães, 240-1.º, 3000-172 Coimbra, com os seguintes contactos: [número]/[número].
 
-3 - Os utilizadores podem ainda recorrer aos serviços de conciliação e mediação das entidades de resolução alternativa de litígios. Para o efeito, encontra-se disponível o Julgado de Paz de Coimbra, sito no Campus Universitário - Quinta do Plátanos - Bencanta; 3040-039 Coimbra, com os seguintes contactos: 239 801 340/ correio.coimbra@julgadosdepaz.mj.pt
+3 - Os utilizadores podem ainda recorrer aos serviços de conciliação e mediação das entidades de resolução alternativa de litígios. Para o efeito, encontra-se disponível o Julgado de Paz de Coimbra, sito no Campus Universitário - Quinta do Plátanos - Bencanta; 3040-039 Coimbra, com os seguintes contactos: [número]/ correio.coimbra@julgadosdepaz.mj.pt
 
 4 - Quando as partes, em caso de litígio resultante dos presentes serviços, optem por recorrer a mecanismos de resolução extrajudicial de conflitos, suspendem-se, no seu decurso, os prazos previstos nos n.os 1 e 4 do artigo 10.º da [Lei n.º 23/96](https://diariodarepublica.pt/dr/detalhe/lei/23-1996-408366), de 26 de julho, na redação em vigor.
 

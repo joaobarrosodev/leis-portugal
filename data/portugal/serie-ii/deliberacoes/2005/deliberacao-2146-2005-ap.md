@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,17 +86,17 @@ validation:
 
 Deliberação n.º 2146/2005 - AP. - Por deliberação de 29 de Abril de 2005 do conselho de administração da Administração Regional de Saúde do Centro, foram autorizadas as renovações dos C. T. T. C., celebrados ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, respeitantes às profissionais abaixo indicadas:
 
-Graça Maria Pinto Saraiva Nascimento - com efeitos a 6 de Abril de 2005, para o Centro de Saúde da Figueira da Foz.
+[nome] - com efeitos a 6 de Abril de 2005, para o Centro de Saúde da Figueira da Foz.
 
-Joana Rita Fernandes Lucas - com efeitos a 17 de Abril de 2005, para o Centro de Saúde de Santa Clara.
+[nome] - com efeitos a 17 de Abril de 2005, para o Centro de Saúde de Santa Clara.
 
-Margarida Isabel Pereira Alves Martins Cardoso - com efeitos a 6 de Abril de 2005, para o Centro de Saúde de Santa Clara.
+[nome] - com efeitos a 6 de Abril de 2005, para o Centro de Saúde de Santa Clara.
 
-Maria Celeste Dinis Estevão - com efeitos a 6 de Abril de 2005, para o Centro de Saúde da Figueira da Foz.
+[nome] - com efeitos a 6 de Abril de 2005, para o Centro de Saúde da Figueira da Foz.
 
-Nicoleta Raquel Ferreira Martins - com efeitos a 3 de Abril de 2005, para o Centro de Saúde de Santa Clara.
+[nome] - com efeitos a 3 de Abril de 2005, para o Centro de Saúde de Santa Clara.
 
-Sandra Sofia Ferreira Francisco - com efeitos a 10 de Abril de 2005, para o Centro de Saúde de Santa Clara.
+[nome] - com efeitos a 10 de Abril de 2005, para o Centro de Saúde de Santa Clara.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 269/2011
 
-Para os devidos efeitos se rectifica que, no despacho (extracto) n.º 1799/2011, publicado no Diário da República, 2.ª série, n.º 16, de 24 de Janeiro de 2011, a p. 4824, na parte que respeita ao contrato de trabalho em funções públicas por tempo indeterminado como professora auxiliar da Doutora Maria Paula Monteiro Pinheiro da Silva, onde se lê «com efeitos a partir de 21.12.2010» deve ler-se «com efeitos a partir de 20 de Dezembro de 2010».
+Para os devidos efeitos se rectifica que, no despacho (extracto) n.º 1799/2011, publicado no Diário da República, 2.ª série, n.º 16, de 24 de Janeiro de 2011, a p. 4824, na parte que respeita ao contrato de trabalho em funções públicas por tempo indeterminado como professora auxiliar da Doutora [nome], onde se lê «com efeitos a partir de 21.12.2010» deve ler-se «com efeitos a partir de 20 de Dezembro de 2010».
 
 27/01/2011. - O Director, Jorge Olímpio Bento.
 

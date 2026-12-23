@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -137,7 +139,7 @@ Assim, convidam-se quaisquer interessados, devidamente identificados, a dirigir 
 
 Por correio, para Praça da República, 6324 - 007 Sabugal;
 
-Por fax para o n.º 271 753 408.
+Por fax para o n.º [número].
 
 O referido Projecto de Regulamento encontra-se patente, durante o prazo indicado, para consulta, na Secretaria da Câmara Municipal, no horário de expediente, e no site do Município, http://www.cm-sabugal.pt.
 

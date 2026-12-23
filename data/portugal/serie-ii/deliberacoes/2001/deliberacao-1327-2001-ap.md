@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1327/2001 - AP. - Por deliberação do conselho de administração de 13 de Junho de 2001:
 
-Odete Luísa Vicente de Sousa, técnica de 1.ª classe de diagnóstico e terapêutica, área de dietética - nomeada definitivamente, precedendo concurso, técnica principal de dietética, do quadro de pessoal deste Hospital, ficando exonerada do anterior lugar à data de aceitação da nomeação. Esta nomeação produz efeitos a 1 de Julho de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica de 1.ª classe de diagnóstico e terapêutica, área de dietética - nomeada definitivamente, precedendo concurso, técnica principal de dietética, do quadro de pessoal deste Hospital, ficando exonerada do anterior lugar à data de aceitação da nomeação. Esta nomeação produz efeitos a 1 de Julho de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 18 de Junho de 2001. - O Director, António Leuschner.

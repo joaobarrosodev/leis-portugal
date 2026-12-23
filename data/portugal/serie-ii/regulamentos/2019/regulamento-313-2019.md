@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -432,11 +434,11 @@ O presente Regulamento entra em vigor 30 dias após publicação no Diário da R
 
 Aprovado pela Junta de Freguesia da União de Freguesias de Santa Cruz da Trapa e São Cristóvão de Lafões em reunião realizada a 21/10/2018.
 
-O Executivo: José Celso Rodrigues Martins de Almeida, presidente - Carla Sofia Mendes de Almeida, secretário - António Rodrigues dos Reis, tesoureiro.
+O Executivo: [nome], presidente - [nome], secretário - [nome], tesoureiro.
 
 Aprovado pela Assembleia de Freguesia da União de Freguesias de Santa Cruz da Trapa e São Cristóvão de Lafões na sessão de 15/02/2019.
 
-A Mesa da Assembleia de Freguesia: Sandra Cristina de Paiva Coelho, presidente - Maria Alice Rodrigues dos Reis Abreu, 1.º secretário - António Gomes Fernandes, 2.º secretário.
+A Mesa da Assembleia de Freguesia: [nome], presidente - [nome], 1.º secretário - [nome], 2.º secretário.
 
 15 de fevereiro de 2019. - O Presidente da Junta de Freguesia, José Celso Rodrigues Martins de Almeida.
 

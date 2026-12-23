@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 983/2003 - AP. - Por deliberação do conselho de administração de 12 de Junho de 2003:
 
-Sandra Maria Hari Domingos Di-Tiane - nomeada, precedendo concurso, auxiliar de acção médica, escalão 1, índice 139, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, com efeitos desde 9 de Junho de 2003.
+[nome] - nomeada, precedendo concurso, auxiliar de acção médica, escalão 1, índice 139, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, com efeitos desde 9 de Junho de 2003.
 
 17 de Julho de 2003. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

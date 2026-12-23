@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -328,7 +330,7 @@ j) Contactos e horários de atendimento de cada uma das instalações.
 
 ###### Artigo 8.º — Atendimento ao público
 
-1 - A Entidade Gestora dispõe de canais de comunicação institucionais para os utilizadores municipais, de um local de atendimento ao público e de serviço de atendimento telefónico - pelos números 261 86 52 34 ou 913 005 753 ou pela Linha Verde n.º 808 206 759 - através do qual os utilizadores municipais e particulares a podem contactar diretamente. Dispõe ainda, para contacto indireto, do seguinte endereço eletrónico residuos@tratolixo.pt.
+1 - A Entidade Gestora dispõe de canais de comunicação institucionais para os utilizadores municipais, de um local de atendimento ao público e de serviço de atendimento telefónico - pelos números 261 86 52 34 ou [número] ou pela Linha Verde n.º 808 206 759 - através do qual os utilizadores municipais e particulares a podem contactar diretamente. Dispõe ainda, para contacto indireto, do seguinte endereço eletrónico [número].
 
 2 - O atendimento aos utilizadores municipais e particulares é efetuado todos os dias das 8h00 às 12h00, das 13h00 às 20h30 e das 21h30 às 01h00.
 

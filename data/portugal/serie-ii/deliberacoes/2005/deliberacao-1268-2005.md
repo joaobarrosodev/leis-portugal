@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1268/2005
 
-Deliberação n.º 1268/2005. - Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo e no artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, o conselho de administração do Centro Hospitalar de Lisboa (Zona Central) delega e subdelega no director de serviços de Gestão de Recursos Humanos, Dr. Inácio Francisco Simões de Oliveira, os seguintes poderes, competências e autorizações:
+Deliberação n.º 1268/2005. - Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo e no artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, o conselho de administração do Centro Hospitalar de Lisboa (Zona Central) delega e subdelega no director de serviços de Gestão de Recursos Humanos, Dr. [nome], os seguintes poderes, competências e autorizações:
 
 1) Justificar e injustificar faltas;
 
@@ -124,7 +126,7 @@ Deliberação n.º 1268/2005. - Ao abrigo do disposto no artigo 35.º do Código
 
 18) Solicitar aos serviços centrais informações e pareceres em matérias de recursos humanos.
 
-O Dr. Inácio Simões de Oliveira fica ainda autorizado a:
+O Dr. [nome] fica ainda autorizado a:
 
 a) Subscrever-se com quaisquer entidades públicas ou privadas, no âmbito e uso dos poderes e competências supradescritos;
 

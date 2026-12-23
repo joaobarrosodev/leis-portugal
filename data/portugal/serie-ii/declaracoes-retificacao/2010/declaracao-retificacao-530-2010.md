@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 530/2010
 
-Para os devidos efeitos, rectifica-se o aviso n.º 3791/2010, publicado no Diário da República, 2.ª série, n.º 36, de 22 de Fevereiro de 2010, desta autarquia. Assim onde se lê «José Manuel Oliveira Verdade e Silva - 5.ª posição remuneratória, nível 5, da tabela única, da carreira de Assistente Operacional, correspondente a 532,08 (euro);» deve ler-se «José Manuel Oliveira Verdade e Silva - 5.ª posição remuneratória, nível 5, da tabela única, da carreira de assistente operacional, correspondente a (euro) 683,13;».
+Para os devidos efeitos, rectifica-se o aviso n.º 3791/2010, publicado no Diário da República, 2.ª série, n.º 36, de 22 de Fevereiro de 2010, desta autarquia. Assim onde se lê «[nome] - 5.ª posição remuneratória, nível 5, da tabela única, da carreira de Assistente Operacional, correspondente a 532,08 (euro);» deve ler-se «[nome] - 5.ª posição remuneratória, nível 5, da tabela única, da carreira de assistente operacional, correspondente a (euro) 683,13;».
 
 26 de Fevereiro de 2010. - O Presidente da Câmara, Manuel Luís da Rosa Narra.
 

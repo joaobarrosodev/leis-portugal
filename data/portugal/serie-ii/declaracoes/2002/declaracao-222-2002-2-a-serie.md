@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Declaração n.º 222/2002 (2.ª série). - Torna-se público que, por despacho do subdirector-geral de 22 de Abril de 2002, foi registada uma alteração ao Plano Director Municipal de Ferreira do Alentejo, ratificado pela [Resolução do Conselho de Ministros n.º 62/98](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/62-1998-521836), de 18 de Maio.
 
-Trata-se de uma alteração sujeita a regime simplificado que incide apenas sobre a carta de zonamento de Olhas e Aldeia de Ruins (desenho n.º 73), consistindo numa pequena ampliação do perímetro da aldeia de Olhas, de modo a incorporar um loteamento urbano aprovado antes da entrada em vigor do PDM.
+Trata-se de uma alteração sujeita a regime simplificado que incide apenas sobre a carta de zonamento de [nome] (desenho n.º 73), consistindo numa pequena ampliação do perímetro da aldeia de Olhas, de modo a incorporar um loteamento urbano aprovado antes da entrada em vigor do PDM.
 
 Nos termos do preceituado na alínea c) do n.º 3 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, publica-se em anexo a esta declaração a referida carta de zonamento alterada e a certidão da deliberação da Assembleia Municipal de Ferreira do Alentejo de 28 de Fevereiro de 2001 que aprovou a mencionada alteração.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1720435:por
 title: Declaração de Rectificação n.º 2236/2009
 short_title: null
-summary: Rectificação do Despacho (extracto) n.º 18 355/2009 - Equiparação a bolseiro sem vencimento de Luiza Margarida Gehl
-  da Fonseca Bastos Baptista Melo
+summary: Rectificação do Despacho (extracto) n.º 18 355/2009 - Equiparação a bolseiro sem vencimento de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 2236/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 152, de 7 de Agosto de 2009, o [Despacho (extracto) n.º 18355/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/18355-2009-1491982), rectifica-se que onde se lê «Luiza Margarida Gehl da Fonseca Bastos Mesquita Melo». Deve ler-se «Luiza Margarida Gehl da Fonseca Bastos Baptista Melo».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 152, de 7 de Agosto de 2009, o [Despacho (extracto) n.º 18355/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/18355-2009-1491982), rectifica-se que onde se lê «[nome]». Deve ler-se «[nome]».
 
 1 de Setembro de 2009. - A Chefe de Divisão, Prazeres Freitas.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -423,7 +425,7 @@ a) O Presidente, que é o Director da Faculdade;
 
 b) Dezoito representantes dos professores e investigadores de carreira e dos doutores a que se refere a alínea a) do n.º 2 do artigo 37.º dos Estatutos da Universidade de Coimbra;
 
-c) Seis representantes das Unidades de Investigação e Desenvolvimento nos termos do artigo 23.º dos Estatutos da Universidade de Coimbra e reconhecidas e avaliadas com classificação igual ou superior a Bom, eleitos por estas e distribuídos em função da representação proporcional do número de Doutores ETI de cada uma e da sua majoração em função da avaliação atribuída (3 - Excelente; 2 - Muito Bom; 1 - Bom).
+c) Seis representantes das Unidades de Investigação e Desenvolvimento nos termos do artigo 23.º dos Estatutos da Universidade de Coimbra e reconhecidas e avaliadas com classificação igual ou superior a Bom, eleitos por estas e distribuídos em função da representação proporcional do número de [nome] de cada uma e da sua majoração em função da avaliação atribuída (3 - Excelente; 2 - Muito Bom; 1 - Bom).
 
 2 - A maioria dos membros referidos na alínea b) do n.º 1 é escolhida de entre professores e investigadores de carreira.
 

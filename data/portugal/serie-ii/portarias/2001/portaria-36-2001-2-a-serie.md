@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Portaria n.º 36/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente da mesma classe, de acordo com a alínea a) do n.º 1 do artigo 176.º do EMFAR e a alínea e) do artigo 217.º do mesmo Estatuto, os seguintes subtenentes da classe de técnicos de saúde:
 
-259075, STEN TS Eduardo Jorge Santos Baptista;
+[número], [nome];
 
-13173, STEN TS Paulo Jorge Fernandes da Silva Martins;
+[número], [nome];
 
-182780, STEN TS Vítor Gregório Rodrigues Mendonça;
+[número], [nome];
 
-171173, STEN TS Carlos Manuel Fonseca Maia;
+[número], [nome];
 
-166776, STEN TS João Manuel Silva da Graça;
+[número], [nome];
 
 que satisfazem as condições gerais e especiais de promoção fixadas no artigo 56.º e na alínea a) do n.º 1 do artigo 228.º do mencionado Estatuto, a contar de 17 de Dezembro de 2000, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, nos termos do n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do novo posto.
 

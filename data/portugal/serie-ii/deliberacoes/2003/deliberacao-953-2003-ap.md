@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 953/2003 - AP. - Por deliberação do conselho de administração de 16 de Julho de 2003:
 
-Renato Jorge Boucinha Torres Eusébio - nomeado, precedendo concurso interno de acesso limitado, na categoria de técnico principal de radiologia do quadro do pessoal deste Centro Hospitalar, ficando exonerado da categoria de que era detentor a partir da data de aceitação.
+[nome] - nomeado, precedendo concurso interno de acesso limitado, na categoria de técnico principal de radiologia do quadro do pessoal deste Centro Hospitalar, ficando exonerado da categoria de que era detentor a partir da data de aceitação.
 
 16 de Julho de 2003. - O Director, Pedro dos Reis Pedroso Lima.

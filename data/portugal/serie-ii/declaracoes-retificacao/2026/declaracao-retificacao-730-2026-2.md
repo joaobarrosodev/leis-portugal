@@ -4,8 +4,7 @@ id: pt:dre:1162133532:por
 title: Declaração de Retificação n.º 730/2026/2
 short_title: null
 summary: Retifica o Despacho n.º 8675/2026, publicado no Diário da República, 2.ª série, n.º 131, de 9 de julho de 2026, delegação
-  e subdelegação de competências no comandante da Zona Aérea dos Açores, Brigadeiro-General PILAV 092070-D, Francisco Manuel
-  Ferreira Nobre Dionísio.
+  e subdelegação de competências no comandante da Zona Aérea dos Açores, Brigadeiro-General PILAV [número], [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

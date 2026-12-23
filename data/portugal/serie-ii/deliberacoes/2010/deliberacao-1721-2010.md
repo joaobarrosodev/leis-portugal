@@ -4,7 +4,7 @@ id: pt:dre:1582191:por
 title: Deliberação n.º 1721/2010
 short_title: null
 summary: O conselho directivo do Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP) deliberou delegar no vogal
-  João Carlos Mourão Pastorinho da Rosa, com a faculdade de subdelegar
+  [nome], com a faculdade de subdelegar
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ validation:
 
 # Deliberação n.º 1721/2010
 
-O conselho directivo do Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP), no âmbito das competências próprias constantes do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, republicada pelo [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 03 de Abril alterado pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e da sua Lei Orgânica, aprovada pelo [Decreto-Lei n.º 87/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2007-520468), de 29 de Março e em conformidade com o disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e ainda, pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro alterado pelo [Decreto-Lei n.º 278/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), de 02 de Outubro, na sua reunião de 13 de Julho de 2010, deliberou delegar no vogal João Carlos Mourão Pastorinho da Rosa, com a faculdade de subdelegar:
+O conselho directivo do Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP), no âmbito das competências próprias constantes do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, republicada pelo [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 03 de Abril alterado pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e da sua Lei Orgânica, aprovada pelo [Decreto-Lei n.º 87/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2007-520468), de 29 de Março e em conformidade com o disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e ainda, pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro alterado pelo [Decreto-Lei n.º 278/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), de 02 de Outubro, na sua reunião de 13 de Julho de 2010, deliberou delegar no vogal [nome], com a faculdade de subdelegar:
 
 1 - As competências para, individualmente:
 

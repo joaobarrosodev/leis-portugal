@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,12 +160,12 @@ Os candidatos que sejam docentes do Instituto Politécnico de Viseu estão dispe
 
 10 - O júri será constituído pelos seguintes elementos:
 
-Presidente - Prof.ª Doutora Maria da Conceição Coutinho Martins Colaço do Rosário, professora catedrática do Departamento das Indústrias Alimentares.
+Presidente - Prof.ª [nome], professora catedrática do Departamento das Indústrias Alimentares.
 
 Vogais efectivos:
 
-Prof. Doutor José Alberto Caeiro Potes, professor associado do Departamento de Sanidade Animal e Vegetal da Universidade de Évora.
+Prof. [nome], professor associado do Departamento de Sanidade Animal e Vegetal da Universidade de Évora.
 
-Mestre António de Fátima de Melo Antunes Pinto, professor-adjunto do Departamento de Produção Vegetal da Escola Superior Agrária do Instituto Superior Politécnico de Viseu.
+Mestre [nome], professor-adjunto do Departamento de Produção Vegetal da Escola Superior Agrária do Instituto Superior Politécnico de Viseu.
 
 25 de Fevereiro de 2003. - O Presidente, João Pedro de Barros.

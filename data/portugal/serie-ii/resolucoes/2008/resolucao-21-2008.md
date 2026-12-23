@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1928888:por
 title: Resolução n.º 21/2008
 short_title: null
-summary: Exonera, a seu pedido, Silvino Manuel Gomes Sequeira do cargo de vogal executivo da comissão directiva do PO Regional
-  do Alentejo e nomeia para o mesmo cargo Fernando Sousa Caeiros
+summary: Exonera, a seu pedido, [nome] do cargo de vogal executivo da comissão directiva do PO Regional do Alentejo e nomeia
+  para o mesmo cargo [nome]
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,14 +115,14 @@ O [Decreto-Lei n.º 312/2007](https://diariodarepublica.pt/dr/detalhe/decreto-le
 
 Sequentemente, a [Resolução do Conselho de Ministros n.º 169/2007](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/169-2007-629128), de 19 de Outubro, criou as Estruturas de Missão responsáveis pelo exercício das funções de Autoridade de Gestão dos PO Regionais do Continente, designando os seus responsáveis e definindo o respectivo estatuto.
 
-Através da [Resolução do Conselho de Ministros n.º 169/2007](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/169-2007-629128), de 19 de Outubro, Silvino Manuel Gomes Sequeira, indicado pelos municípios da região, foi nomeado vogal executivo da comissão directiva do PO Regional do Alentejo.
+Através da [Resolução do Conselho de Ministros n.º 169/2007](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/169-2007-629128), de 19 de Outubro, [nome], indicado pelos municípios da região, foi nomeado vogal executivo da comissão directiva do PO Regional do Alentejo.
 
 Assim:
 
 Ao abrigo do disposto no artigo 44.º do [Decreto-Lei n.º 312/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-2007-640354), de 17 de Setembro, alterado e republicado pelo [Decreto-Lei n.º 74/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2008-249865), de 22 de Abril, e no artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, e nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, Silvino Manuel Gomes Sequeira do cargo de vogal executivo da comissão directiva do PO Regional do Alentejo, para o qual havia sido nomeado pelo n.º 8 da [Resolução do Conselho de Ministros n.º 169/2007](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/169-2007-629128), de 19 de Outubro, com efeitos a partir da data da aprovação da presente resolução.
+1 - Exonerar, a seu pedido, [nome] do cargo de vogal executivo da comissão directiva do PO Regional do Alentejo, para o qual havia sido nomeado pelo n.º 8 da [Resolução do Conselho de Ministros n.º 169/2007](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/169-2007-629128), de 19 de Outubro, com efeitos a partir da data da aprovação da presente resolução.
 
-2 - Nomear como vogal executivo da comissão directiva do PO Regional do Alentejo Fernando Sousa Caeiros, indicado pelos municípios da região, com efeitos a partir da data da publicação da presente resolução.
+2 - Nomear como vogal executivo da comissão directiva do PO Regional do Alentejo [nome], indicado pelos municípios da região, com efeitos a partir da data da publicação da presente resolução.
 
 19 de Junho de 2008. - O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.

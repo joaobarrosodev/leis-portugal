@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,12 +144,12 @@ b) Formação e experiência de docência em Artes Visuais e Teorias da Arte.
 
 11 - O júri do concurso tem a seguinte composição:
 
-Presidente - Carlos Manuel Pires Correia, professor auxiliar da Universidade Nova de Lisboa.
+Presidente - [nome], professor auxiliar da Universidade Nova de Lisboa.
 
 Vogais:
 
-Hugo Martins Gonçalves Ferrão, professor auxiliar da Universidade Nova de Lisboa.
+[nome], professor auxiliar da Universidade Nova de Lisboa.
 
-Paulo José Martins Afonso, professor-adjunto da ESE IPCB.
+[nome], professor-adjunto da ESE IPCB.
 
 9 de Outubro de 2002. - O Presidente, Válter Victorino Lemos.

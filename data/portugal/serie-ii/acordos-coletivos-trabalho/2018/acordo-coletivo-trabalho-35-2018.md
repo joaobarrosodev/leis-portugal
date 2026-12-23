@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -395,19 +397,19 @@ Pelo empregador público:
 
 Pela Junta de Freguesia de Arraiolos:
 
-O Presidente da Junta de Freguesia, Carlos Octávio Varelas.
+O Presidente da Junta de Freguesia, [nome].
 
-A Secretaria da Junta de Freguesia, Pamela Cara Linda Franco.
+A Secretaria da Junta de Freguesia, [nome].
 
-O Tesoureiro da Junta de Freguesia, Armando António Isidro Oliveira.
+O Tesoureiro da Junta de Freguesia, [nome].
 
 Pela associação sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins.
 
-Vítor Manuel Carrasco, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
-Válter Ricardo Borralho Loios, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Depositado em 11 de dezembro de 2017, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 180/2017, a fls. 71 do Livro n.º 2.
 

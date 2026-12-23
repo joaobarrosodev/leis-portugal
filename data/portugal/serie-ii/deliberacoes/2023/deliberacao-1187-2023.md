@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,13 +150,13 @@ c) Negociar e celebrar acordos tendentes à regularização de dívidas até ao 
 
 d) Autorizar, dentro dos limites estabelecidos pelo orçamento anual, as alterações orçamentais cuja competência esteja cometida ao Instituto, nos termos estabelecidos nas Leis do Orçamento de Estado e nos respetivos Decretos-Lei de Execução Orçamental.
 
-3 - Delegar na Vice-Presidente, Sara Carrasqueiro, com a faculdade de subdelegar, os poderes para a prática dos atos necessários à direção, orientação e acompanhamento das atividades das seguintes unidades orgânicas: Direção de Investimento para a Inovação e Competitividade Empresarial (DIN), Departamento de Contratação Pública e Património (DpCP) e Departamento de Sistemas de Informação (DpSI).
+3 - Delegar na Vice-Presidente, [nome], com a faculdade de subdelegar, os poderes para a prática dos atos necessários à direção, orientação e acompanhamento das atividades das seguintes unidades orgânicas: Direção de Investimento para a Inovação e Competitividade Empresarial (DIN), Departamento de Contratação Pública e Património (DpCP) e Departamento de Sistemas de Informação (DpSI).
 
-4 - Delegar ainda na Vice-Presidente, Sara Carrasqueiro, com a faculdade de subdelegar, os poderes para exercer as competências que estão atribuídas ou delegadas no IAPMEI, I. P., que respeitam ao acompanhamento e execução, no âmbito dos Quadros Comunitários, Programas de Apoio e dos sistemas de incentivos comunitários e nacionais.
+4 - Delegar ainda na Vice-Presidente, [nome], com a faculdade de subdelegar, os poderes para exercer as competências que estão atribuídas ou delegadas no IAPMEI, I. P., que respeitam ao acompanhamento e execução, no âmbito dos Quadros Comunitários, Programas de Apoio e dos sistemas de incentivos comunitários e nacionais.
 
-5 - Delegar na Vogal do Conselho Diretivo, Marisa Garrido, com a faculdade de subdelegar, os poderes para a prática dos atos necessários à direção, orientação e acompanhamento das atividades das seguintes unidades orgânicas: Direção de Planeamento e de Políticas de Empresa (DPE); Direção de Proximidade Regional e Licenciamento (DPR), Direção Jurídica e de Contencioso (DJC); Departamento de Fiscalização e Controlo (DpFC) e Departamento de Recursos Humanos (DpRH).
+5 - Delegar na Vogal do Conselho Diretivo, [nome], com a faculdade de subdelegar, os poderes para a prática dos atos necessários à direção, orientação e acompanhamento das atividades das seguintes unidades orgânicas: Direção de Planeamento e de Políticas de Empresa (DPE); Direção de Proximidade Regional e Licenciamento (DPR), Direção Jurídica e de Contencioso (DJC); Departamento de Fiscalização e Controlo (DpFC) e Departamento de Recursos Humanos (DpRH).
 
-6 - Delegar, ainda, na Vogal do Conselho Diretivo, Marisa Garrido, com a faculdade de subdelegar, os poderes para a prática dos seguintes atos:
+6 - Delegar, ainda, na Vogal do Conselho Diretivo, [nome], com a faculdade de subdelegar, os poderes para a prática dos seguintes atos:
 
 a) Aprovar os pedidos de autorização de instalação e alteração no âmbito do Sistema da Indústria Responsável (SIR), na redação que lhe foi dada pelo [Decreto-Lei n.º 73/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), de 11 de maio;
 
@@ -166,9 +168,9 @@ d) Exercer as competências que estão atribuídas ou delegadas no IAPMEI, I. P.
 
 e) Autorizar a prática de horário de trabalho em regime de jornada contínua.
 
-7 - Delegar no Vogal do Conselho Diretivo, Nuno Gonçalves, com a faculdade de subdelegar, os poderes para a prática dos atos necessários à direção, orientação e acompanhamento das atividades das seguintes unidades orgânicas: Direção de Empreendedorismo e Inovação (DEM); Departamento de Valorização e Capacitação Empresarial (DpCE); Departamento de Revitalização Empresarial (DpRE); Departamento de Instrumentos Financeiros e Transmissão Empresarial (DpIF).
+7 - Delegar no Vogal do Conselho Diretivo, [nome], com a faculdade de subdelegar, os poderes para a prática dos atos necessários à direção, orientação e acompanhamento das atividades das seguintes unidades orgânicas: Direção de Empreendedorismo e Inovação (DEM); Departamento de Valorização e Capacitação Empresarial (DpCE); Departamento de Revitalização Empresarial (DpRE); Departamento de Instrumentos Financeiros e Transmissão Empresarial (DpIF).
 
-8 - Delegar, ainda, no Vogal do Conselho Diretivo, Nuno Gonçalves, com a faculdade de subdelegar, os poderes para a prática dos seguintes atos:
+8 - Delegar, ainda, no Vogal do Conselho Diretivo, [nome], com a faculdade de subdelegar, os poderes para a prática dos seguintes atos:
 
 a) Exercer as competências que estão atribuídas ou delegadas no IAPMEI, I. P., no âmbito dos Programas Start UP Voucher, Start UP Visa e TechVisa;
 
@@ -196,23 +198,23 @@ g) Autorizar a realização de despesas, ainda que plurianuais, decidir contrata
 
 10 - Delegar em qualquer um dos membros do Conselho Diretivo, conjuntamente com outro membro, as autorizações de pagamento, a movimentação das contas tituladas pelo IAPMEI, I. P., e, em geral, assinar e praticar os atos necessários à movimentação dessas contas.
 
-11 - Delegar no Diretor de Gestão e Organização de Recursos (DGR), António Almeida, os poderes para a prática dos seguintes atos:
+11 - Delegar no Diretor de Gestão e Organização de Recursos (DGR), [nome], os poderes para a prática dos seguintes atos:
 
 a) Autorizar a realização de despesas, decidir contratar, escolher o procedimento, escolher as entidades convidadas a apresentar proposta nos procedimentos de ajuste direto, aprovar as peças do procedimento, designar o júri do procedimento, aprovar a minuta de contrato e adjudicar, para aquisição de bens e serviços e empreitadas de obras públicas até ao limite de (euro) 10 000,00, devendo até ao 10.º dia do mês seguinte apresentar uma relação dos atos praticados ao abrigo desta delegação;
 
 b) Autorizar, com a faculdade de subdelegar, a utilização e condução dos veículos da frota IAPMEI pelos trabalhadores.
 
-12 - Delegar no Diretor da Direção de Gestão e Organização de Recursos (DGR), António Almeida, conjuntamente com a Chefe do Departamento Financeiro (DpFI), Sónia Pinheiro, as autorizações de pagamento, assinando cheques ou ordens de transferência, até ao valor de (euro) 50 000,00, devendo até ao 10.º dia do mês seguinte ser apresentada uma relação dos atos praticados ao abrigo desta delegação.
+12 - Delegar no Diretor da Direção de Gestão e Organização de Recursos (DGR), [nome], conjuntamente com a Chefe do Departamento Financeiro (DpFI), [nome], as autorizações de pagamento, assinando cheques ou ordens de transferência, até ao valor de (euro) 50 000,00, devendo até ao 10.º dia do mês seguinte ser apresentada uma relação dos atos praticados ao abrigo desta delegação.
 
-13 - Delegar no Diretor da Direção de Gestão e Organização de Recursos (DGR), António Almeida, na Chefe do Departamento Financeiro (DpFI), Sónia Pinheiro, e na Tesoureira, Paula Lemos, as autorizações de pagamento, assinando cheques ou ordens de transferência, até ao valor de (euro) 15 000,00, com a assinatura conjunta de dois dos referidos delegados, devendo até ao 10.º dia do mês seguinte ser apresentada uma relação dos atos praticados ao abrigo desta delegação.
+13 - Delegar no Diretor da Direção de Gestão e Organização de Recursos (DGR), [nome], na Chefe do Departamento Financeiro (DpFI), [nome], e na Tesoureira, [nome], as autorizações de pagamento, assinando cheques ou ordens de transferência, até ao valor de (euro) 15 000,00, com a assinatura conjunta de dois dos referidos delegados, devendo até ao 10.º dia do mês seguinte ser apresentada uma relação dos atos praticados ao abrigo desta delegação.
 
-14 - Delegar na Diretora da Direção de Planeamento e de Políticas de Empresa (DPE), Cristina Branquinho; na Diretora da Direção de Capacitação Empresarial (DCE), Helena Almeida; no Diretor da Direção de Empreendedorismo e Inovação (DEM), José Vale; na Diretora da Direção de Investimento para a Inovação e Competitividade Empresarial (DIN), Maria José Figueira; na Diretora da Direção de Proximidade Regional e Licenciamento (DPR), Maria de Fátima Tavares; no Diretor da Direção de Gestão e Organização de Recursos (DGR), António Almeida; na Diretora da Direção Jurídica e de Contencioso (DJC), Ana Abrantes; na Chefe do Departamento de Comunicação e Imagem (DpCI), Elisabete Malva; no Chefe de Departamento de Fiscalização e Controlo (DpFC), Carlos Ramos; no Chefe de Departamento de Revitalização Empresarial (DpRE), Henrique Parente, no Chefe de Departamento de Instrumentos Financeiros e Transmissão Empresarial (DpIF), João Rodrigues, no Chefe do Departamento de Sistemas de Informação (DpSI), Carlos Castro e na Chefe do Departamento de Recursos Humanos (DpRH), Carolina Travassos, os poderes para a prática, no âmbito da respetiva unidade orgânica, dos seguintes atos:
+14 - Delegar na Diretora da Direção de Planeamento e de Políticas de Empresa (DPE), [nome]; na Diretora da Direção de Capacitação Empresarial (DCE), [nome]; no Diretor da Direção de Empreendedorismo e Inovação (DEM), [nome]; na Diretora da Direção de Investimento para a Inovação e Competitividade Empresarial (DIN), [nome]; na Diretora da Direção de Proximidade Regional e Licenciamento (DPR), [nome]; no Diretor da Direção de Gestão e Organização de Recursos (DGR), [nome]; na Diretora da Direção Jurídica e de Contencioso (DJC), [nome]; na Chefe do Departamento de Comunicação e Imagem (DpCI), [nome]; no Chefe de Departamento de Fiscalização e Controlo (DpFC), [nome]; no Chefe de Departamento de Revitalização Empresarial (DpRE), [nome], no Chefe de Departamento de Instrumentos Financeiros e Transmissão Empresarial (DpIF), [nome], no Chefe do Departamento de Sistemas de Informação (DpSI), [nome] e na Chefe do Departamento de Recursos Humanos (DpRH), [nome], os poderes para a prática, no âmbito da respetiva unidade orgânica, dos seguintes atos:
 
 a) Autorizar a realização de despesas, decidir contratar, escolher o procedimento, escolher as entidades convidadas a apresentar proposta nos procedimentos de ajuste direto, aprovar as peças do procedimento, designar o júri do procedimento, aprovar a minuta de contrato e adjudicar, na aquisição de bens e serviços até (euro) 2 500,00, devendo até ao 10.º dia do mês seguinte ser apresentada uma relação dos atos praticados ao abrigo das delegações aqui previstas;
 
 b) Autorizar as deslocações e estadias em serviço, dos trabalhadores bem como os correspondentes abonos e as despesas com aquisição de títulos de transporte e de ajudas de custo a que os trabalhadores tenham direito, no quadro da lei e dos regulamentos em vigor no IAPMEI.
 
-15 - Delegar no Diretor de Gestão e Organização de Recursos (DGR), António Almeida e na Diretora Jurídica e de Contencioso (DJC), Ana Abrantes, consoante os processos se encontrem na DGR ou na DJC, os poderes para:
+15 - Delegar no Diretor de Gestão e Organização de Recursos (DGR), [nome] e na Diretora Jurídica e de Contencioso (DJC), [nome], consoante os processos se encontrem na DGR ou na DJC, os poderes para:
 
 a) Negociar e celebrar acordos tendentes à regularização de dívidas, com exceção dos acordos no âmbito do Regime Extrajudicial de Recuperação de Empresas (RERE);
 
@@ -220,13 +222,13 @@ b) Decidir sobre a redução ou extinção das dívidas em caso de anulação de
 
 c) decidir sobre o acionamento de garantias, redução ou a sua libertação em caso de pagamento.
 
-16 - Delegar na Diretora da Direção de Planeamento e de Políticas de Empresa (DPE), Cristina Branquinho os poderes para a prática dos seguintes atos:
+16 - Delegar na Diretora da Direção de Planeamento e de Políticas de Empresa (DPE), [nome] os poderes para a prática dos seguintes atos:
 
 a) Decidir no âmbito da certificação PME sobre o pedido de atribuição de estatuto distinto do indevidamente atribuído, nos termos do n.º 4 e do n.º 5 do artigo 8.º-A do [Decreto-Lei n.º 372/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/372-2007-629439), de 6 de novembro, com as alterações introduzidas pelos Decretos-Leis n.os 143/2009, de 16 de junho, n.º 81/2017, de 30 de junho e n.º 13/2020, de 7 de abril;
 
 b) Determinar a suspensão da certificação, nos termos do n.º 7 do artigo 8.º-A do [Decreto-Lei n.º 372/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/372-2007-629439), de 6 de novembro, com as alterações introduzidas pelos Decretos-Leis n.os 143/2009, de 16 de junho, n.º 81/2017, de 30 de junho e n.º 13/2020, de 7 de abril.
 
-17 - Delegar na Diretora da Direção de Capacitação Empresarial (DCE), Helena Almeida, os poderes para a prática dos seguintes atos, cumprindo com as normas e procedimentos aplicáveis:
+17 - Delegar na Diretora da Direção de Capacitação Empresarial (DCE), [nome], os poderes para a prática dos seguintes atos, cumprindo com as normas e procedimentos aplicáveis:
 
 a) Representar o IAPMEI, no âmbito das obrigações enquanto beneficiário intermédio decorrentes dos contratos, relativos às componentes de investimento do PRR, formalizados com a Estrutura de Missão Recuperar Portugal;
 
@@ -242,7 +244,7 @@ f) Representar o IAPMEI nas redes de articulação, grupos de trabalho, júris d
 
 g) Decidir sobre formalizações e descativação de incentivo, nas candidaturas enquadradas em medidas APOIAR, ADAPTAR microempresas, Apoiar as Indústrias Intensivas em Gás e Transformar Comércio e em outras medidas de apoio.
 
-18 - Delegar no Chefe do Departamento de Análise de Investimento para a Transição (DpIT), João Miranda e na Chefe do Departamento de Análise de Investimento em Resiliência (DpIR), Maria Almerinda Paixão, os poderes para a prática dos seguintes atos:
+18 - Delegar no Chefe do Departamento de Análise de Investimento para a Transição (DpIT), [nome] e na Chefe do Departamento de Análise de Investimento em Resiliência (DpIR), [nome], os poderes para a prática dos seguintes atos:
 
 a) Decidir sobre as alterações aos dados dos beneficiários, desde que se mantenham os pressupostos de aprovação da candidatura;
 
@@ -250,9 +252,9 @@ b) Decidir sobre os pedidos de ajustamentos aos projetos em sede de reanálise, 
 
 c) Decidir sobre descativações de incentivos prévia à contratualização, por efeito de caducidade da decisão ou pedido de desistência do promotor.
 
-19 - Delegar na Chefe do Departamento de Suporte Operacional de Programas (DpOP), Cláudia Romão, os poderes para decidir sobre formalizações e descativação de incentivo, nas candidaturas enquadradas nas medidas APOIAR, ADAPTAR microempresas, Apoiar as Indústrias Intensivas em Gás e Transformar Comércio.
+19 - Delegar na Chefe do Departamento de Suporte Operacional de Programas (DpOP), [nome], os poderes para decidir sobre formalizações e descativação de incentivo, nas candidaturas enquadradas nas medidas APOIAR, ADAPTAR microempresas, Apoiar as Indústrias Intensivas em Gás e Transformar Comércio.
 
-20 - Delegar no Diretor da Direção de Empreendedorismo e Inovação (DEM), José Vale, os poderes para a prática dos seguintes atos, cumprindo com as normas e procedimentos aplicáveis:
+20 - Delegar no Diretor da Direção de Empreendedorismo e Inovação (DEM), [nome], os poderes para a prática dos seguintes atos, cumprindo com as normas e procedimentos aplicáveis:
 
 a) Decidir sobre processos de certificação no âmbito do Tech Visa, incluindo a assinatura e emissão dos termos de responsabilidade;
 
@@ -290,7 +292,7 @@ viii) Decidir sobre a redução ou libertação de garantias bancárias, após c
 
 ix) Representar o IAPMEI nas redes de articulação, grupos de trabalho, júris de avaliação, comités, comissões e equiparados, relacionados com o acompanhamento e execução dos instrumentos de apoio e financiamento geridos pelo IAPMEI.
 
-21 - Delegar na Chefe do Departamento de Valorização e Capacitação Empresarial (DPCE), Patricia Oliveira, no âmbito dos projetos de Formação-Ação e FormaçãoConjuntos do Fundo Social Europeu, os poderes para a prática dos seguintes atos:
+21 - Delegar na Chefe do Departamento de Valorização e Capacitação Empresarial (DPCE), [nome], no âmbito dos projetos de Formação-Ação e FormaçãoConjuntos do Fundo Social Europeu, os poderes para a prática dos seguintes atos:
 
 a) Decidir sobre as alterações aos dados dos beneficiários, desde que se mantenham os pressupostos de aprovação da candidatura;
 
@@ -300,7 +302,7 @@ c) Decidir sobre os pedidos de alteração da calendarização dos projetos até
 
 d) Decidir sobre os pedidos de reembolso e de reembolso intermédio.
 
-22 - Delegar na Diretora da Direção de Investimento para a Inovação e Competitividade Empresarial (DIN), Maria José Figueira, os poderes para a prática dos seguintes atos, cumprindo com as normas e procedimentos aplicáveis:
+22 - Delegar na Diretora da Direção de Investimento para a Inovação e Competitividade Empresarial (DIN), [nome], os poderes para a prática dos seguintes atos, cumprindo com as normas e procedimentos aplicáveis:
 
 a) Celebrar contratos com incentivo aprovado até (euro) 2 500 000,00;
 
@@ -322,7 +324,7 @@ i) Decidir sobre a redução ou libertação de garantias bancárias, após cump
 
 j) Representar o IAPMEI nas redes de articulação, grupos de trabalho, júris de avaliação, comités, comissões e equiparados, relacionados com o acompanhamento e execução dos instrumentos de apoio e financiamento geridos pelo IAPMEI.
 
-23 - Delegar no Chefe do Departamento de Indústrias das Tecnologias Transversais e suas Aplicações (DpTT), Agostinho Forte, no Chefe do Departamento de Indústrias das Tecnologias de Produção (DpTP), António Casaca, na Chefe do Departamento de Indústrias de Mobilidade, Logística e Espaço (DPML), Cristina Cruz, na Chefe do Departamento de Indústrias de Recursos Naturais, Ambiente e Materiais (DpRA), Maria de Fátima Santos, na Chefe do Departamento de Indústrias de Saúde e Indústrias Criativas (DpSC), Maria Luísa Mota, na Chefe do Departamento de Acompanhamento das Agendas (DpAA), Júlia Maria Caldeira Tomaz, os poderes para a prática dos seguintes atos, cumprindo com as normas e procedimentos aplicáveis:
+23 - Delegar no Chefe do Departamento de Indústrias das Tecnologias Transversais e suas Aplicações (DpTT), [nome], no Chefe do Departamento de Indústrias das Tecnologias de Produção (DpTP), [nome], na Chefe do Departamento de Indústrias de Mobilidade, Logística e Espaço (DPML), [nome], na Chefe do Departamento de Indústrias de Recursos Naturais, Ambiente e Materiais (DpRA), [nome], na Chefe do Departamento de Indústrias de Saúde e Indústrias Criativas (DpSC), [nome], na Chefe do Departamento de Acompanhamento das Agendas (DpAA), [nome], os poderes para a prática dos seguintes atos, cumprindo com as normas e procedimentos aplicáveis:
 
 a) Celebrar contratos com incentivo aprovado até (euro) 1 000 000,00;
 
@@ -344,13 +346,13 @@ i) Decidir sobre a redução ou libertação de garantias, após cumprimento de 
 
 j) Representar o IAPMEI nas redes de articulação, grupos de trabalho, júris de avaliação, comités, comissões e equiparados, relacionados com o acompanhamento e execução dos instrumentos de apoio e financiamento geridos pelo IAPMEI.
 
-24 - Delegar no Chefe do Departamento de Revitalização Empresarial (DpRE), Henrique Parente, os poderes para a prática dos seguintes atos:
+24 - Delegar no Chefe do Departamento de Revitalização Empresarial (DpRE), [nome], os poderes para a prática dos seguintes atos:
 
 a) Exercer os poderes atribuídos ao IAPMEI pela [Lei n.º 6/2018](https://diariodarepublica.pt/dr/detalhe/lei/6-2018-114749189), de 22 de fevereiro, que criou o estatuto do mediador de recuperação de empresas, bem como a gestão da plataforma eletrónica criada para o efeito;
 
 b) Emitir orientação de voto no âmbito dos processos de insolvência e de recuperação de empresas, judiciais ou extrajudiciais.
 
-25 - Delegar na Diretora da Direção de Proximidade Regional e Licenciamento (DPR), Maria de Fátima Tavares, os poderes para a prática dos seguintes atos:
+25 - Delegar na Diretora da Direção de Proximidade Regional e Licenciamento (DPR), [nome], os poderes para a prática dos seguintes atos:
 
 a) Designar os representantes do IAPMEI, I. P., nas comissões consultivas de elaboração e de revisão dos planos diretores intermunicipais e municipais, nos termos e para os efeitos do regime jurídico dos instrumentos de gestão territorial aprovado pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, e da Portaria n.º 277/2015, de 10 de setembro;
 
@@ -358,13 +360,13 @@ b) Designar os representantes do IAPMEI, I. P., nas conferências decisórias pr
 
 c) Emitir o parecer do IAPMEI, I. P., previsto na alínea b) do n.º 1 do artigo 8.º da Portaria n.º 83/2021, de 15 de abril.
 
-26 - Delegar na Chefe do Departamento de Recursos Humano, Maria Carolina Travassos, os poderes para qualificar como acidente em serviço os sofridos pelo pessoal e autorizar a concessão do estatuto de trabalhador-estudante.
+26 - Delegar na Chefe do Departamento de Recursos Humano, [nome], os poderes para qualificar como acidente em serviço os sofridos pelo pessoal e autorizar a concessão do estatuto de trabalhador-estudante.
 
 27 - As delegações de poderes previstas nos números anteriores são efetuadas sem prejuízo dos poderes de avocação e superintendência, devendo, nos atos praticados ao abrigo desta deliberação, fazer-se menção do uso de poderes delegados ou subdelegados, nos termos do artigo 48.º do Código do Procedimento Administrativo.
 
 28 - Os limites fixados na presente deliberação para efeitos de autorização de despesas não incluem IVA.
 
-29 - Os poderes ora delegados no presidente do Conselho Diretivo são exercidos, nas suas ausências e impedimentos, pela vice-presidente e, na ausência ou impedimento desta, pela vogal do Conselho Diretivo, Marisa Garrido.
+29 - Os poderes ora delegados no presidente do Conselho Diretivo são exercidos, nas suas ausências e impedimentos, pela vice-presidente e, na ausência ou impedimento desta, pela vogal do Conselho Diretivo, [nome].
 
 30 - Os poderes ora delegados nos vogais do Conselho Diretivo são exercidos, nas respetivas ausências e impedimentos, pelo presidente do Conselho Diretivo e, na ausência ou impedimento deste, pelo vogal que não se encontre ausente ou impedido.
 

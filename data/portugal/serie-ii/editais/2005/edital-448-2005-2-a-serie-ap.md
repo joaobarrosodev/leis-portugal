@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +110,11 @@ Utilização do centro de animação termal do Gerês:
 
 3.3 - Até 2 horas ... 100,00
 
-###### Artigo 50.º — Do clube de saúde do CAT do Gerês e marina de Rio Caldo
+###### Artigo 50.º — Do clube de saúde do [nome] e marina de Rio Caldo
 
-Utilização do clube de saúde do CAT do Gerês e marina de Rio Caldo:
+Utilização do clube de saúde do [nome] e marina de Rio Caldo:
 
-1 - Clube de Saúde - CAT Gerês:
+1 - Clube de Saúde - [nome]:
 
 1.1 - Por cada entrada isolada - sénior (+ de 65 anos de idade):
 
@@ -170,7 +172,7 @@ Utilização do clube de saúde do CAT do Gerês e marina de Rio Caldo:
 
 1.4.6.1 - Cartão mensal - Casal (livre utilização - todas as valências) ... 42,00
 
-2 - Marina de Rio Caldo:
+2 - [nome]:
 
 2.1 - Plataforma de ancoragem com finger:
 

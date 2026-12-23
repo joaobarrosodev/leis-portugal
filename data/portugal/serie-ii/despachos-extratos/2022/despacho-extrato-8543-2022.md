@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Despacho (extrato) n.º 8543/2022
 
-Zita Margarida Barreira Esteves, Diretora do Agrupamento de Escolas de Real, nos termos do disposto no ponto 6, do artigo 21.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, na sua republicação no [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, nomeia para o cargo de Diretora Adjunta do Agrupamento de Escolas de Real, Cláudia Maria Pires Corais Dias, docente de carreira em exercício de funções no agrupamento de escolas de Real, do grupo de recrutamento 620 - Educação Física, 3.º ciclo.
+[nome], Diretora do Agrupamento de Escolas de Real, nos termos do disposto no ponto 6, do artigo 21.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, na sua republicação no [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, nomeia para o cargo de Diretora Adjunta do Agrupamento de Escolas de Real, [nome], docente de carreira em exercício de funções no agrupamento de escolas de Real, do grupo de recrutamento 620 - Educação Física, 3.º ciclo.
 
 A referida nomeação produz efeitos a partir de 1 de agosto de 2021.
 

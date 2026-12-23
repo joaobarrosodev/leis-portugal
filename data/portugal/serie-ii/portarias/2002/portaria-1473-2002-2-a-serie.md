@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 1473/2002 (2.ª série)
 
-Portaria n.º 1473/2002 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, nomear o tenente-coronel de engenharia (17837086) Jorge Manuel Noronha da Silveira Alves Caetano, para o cargo "AAA LLR 0050 - Staff Officer Fuels Logistic Division" no Quartel-General do Comando Supremo das Forças Aliadas na Europa (SHAPE), em Casteau, Reino da Bélgica, em substituição do tenente-coronel de engenharia (16599781) Gil Abel de Andrade Ramos, que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Setembro de 2002. (Isenta de visto do Tribunal de Contas.)
+Portaria n.º 1473/2002 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, nomear o tenente-coronel de engenharia ([número]) [nome], para o cargo "AAA LLR 0050 - Staff [nome]" no Quartel-General do Comando Supremo das Forças Aliadas na Europa (SHAPE), em Casteau, Reino da Bélgica, em substituição do tenente-coronel de engenharia ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Setembro de 2002. (Isenta de visto do Tribunal de Contas.)
 
 20 de Setembro de 2002. - Pelo Ministro de Estado e da Defesa Nacional, Henrique José Praia da Rocha de Freitas, Secretário de Estado da Defesa e Antigos Combatentes. - O Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas, António Manuel de Mendonça Martins da Cruz.

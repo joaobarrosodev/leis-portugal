@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -257,7 +259,7 @@ Programa ATL
 
 Ano letivo …/…
 
-| Escalões de Abono de Família | Comparticipação sobre o valor pago | Valor Máximo da Comparticipação Mensal | Comparticipação Máxima em 2024 (IAS 509,26€) |
+| Escalões de Abono de Família | Comparticipação sobre o valor pago | Valor [nome] | Comparticipação Máxima em 2024 (IAS 509,26€) |
 | --- | --- | --- | --- |
 | 1.º Escalão | 50 % | 10 % do IAS | 50.92€ |
 | 2.ª Escalão | 40 % | 8.35 % do IAS | 42.52€ |

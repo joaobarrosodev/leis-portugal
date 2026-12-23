@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2166/2002 - AP. - Por deliberação de 10 de Julho de 2002 do conselho de administração da Unidade Local de Saúde de Matosinhos:
 
-Maria Fátima Oliveira Rocha Dourado, assistente graduada de clínica geral - concedido, a partir de 1 de Outubro de 2002, o regime de exclusividade, com o horário de quarenta e duas horas semanais. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduada de clínica geral - concedido, a partir de 1 de Outubro de 2002, o regime de exclusividade, com o horário de quarenta e duas horas semanais. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 2 de Outubro de 2002. - O Presidente, Nuno Morujão.

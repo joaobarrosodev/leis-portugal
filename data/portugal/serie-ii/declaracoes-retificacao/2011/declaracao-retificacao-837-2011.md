@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Declaração de rectificação n.º 837/2011
 
-Por ter saído com inexactidão a portaria n.º 318/2011, publicada no Diário da República, 2.ª série, n.º 25, de 4 de Fevereiro de 2011, rectifica-se que onde se lê «Quadro de Oficiais TINF» deve ler-se «Quadro de oficiais TODCI», relativamente ao COR TODCI SUPRA 039575-H, João Manuel Gomes Pinto Maldonado, DP.
+Por ter saído com inexactidão a portaria n.º 318/2011, publicada no Diário da República, 2.ª série, n.º 25, de 4 de Fevereiro de 2011, rectifica-se que onde se lê «Quadro de Oficiais TINF» deve ler-se «Quadro de oficiais TODCI», relativamente ao COR TODCI SUPRA [número], [nome], DP.
 
-7 de Fevereiro de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+7 de Fevereiro de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204659456

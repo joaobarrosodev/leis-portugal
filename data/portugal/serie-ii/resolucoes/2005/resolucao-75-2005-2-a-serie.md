@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -77,7 +79,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:2115505:por
-  label: "Exonerado o vogal Fernando da Costa Lima, pela RES.37/2006(2ªSérie).13.04.2006.PCM, DR.IIS [87] de 05.05.2006\0\0"
+  label: "Exonerado o vogal [nome], pela RES.37/2006(2ªSérie).13.04.2006.PCM, DR.IIS [87] de 05.05.2006\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/37-2006-2115505
   date: '2006-04-13'
 - type: cites
@@ -110,17 +112,17 @@ Nos termos do n.º 3 do artigo 15.º do [Decreto-Lei n.º 225/2002](https://diar
 
 1 - Nomear, sob proposta do Ministro de Estado e das Finanças e do Ministro da Economia e da Inovação, para integrarem o conselho de administração da Agência Portuguesa para o Investimento, E. P. E., as seguintes personalidades:
 
-Presidente - Dr. Basílio Adolfo de Mendonça Horta da Franca.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr. Fernando da Costa Lima.
+Dr. [nome].
 
-Dr. Renato Pedro Menino Duarte Homem.
+Dr. [nome].
 
-Engenheiro José Avelino Abreu Aguiar.
+Engenheiro [nome].
 
-2 - Nomear ainda, sob proposta do Ministro de Estado e dos Negócios Estrangeiros, como vogal do conselho de administração da Agência Portuguesa para o Investimento, E. P. E., a embaixadora Maria Margarida de Araújo Figueiredo.
+2 - Nomear ainda, sob proposta do Ministro de Estado e dos Negócios Estrangeiros, como vogal do conselho de administração da Agência Portuguesa para o Investimento, E. P. E., a embaixadora [nome].
 
 3 - A presente resolução produz efeitos a partir da data da sua aprovação.
 

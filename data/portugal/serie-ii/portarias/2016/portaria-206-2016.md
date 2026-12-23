@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:74903216:por
 title: Portaria n.º 206/2016
 short_title: null
-summary: Fixa a zona especial de proteção da Anta da Arquinha da Moura, em Pedra da Merenda, freguesia de Lajeosa do Dão,
-  concelho de Tondela, distrito de Viseu
+summary: Fixa a zona especial de proteção da [nome], em Pedra da Merenda, freguesia de Lajeosa do Dão, concelho de Tondela,
+  distrito de Viseu
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,9 +97,9 @@ validation:
 
 # Portaria n.º 206/2016
 
-A Anta da Arquinha da Moura encontra-se classificada como imóvel de interesse público (IIP), conforme o [Decreto n.º 5/2002](https://diariodarepublica.pt/dr/detalhe/decreto/5-2002-278071), publicado no Diário da República, 1.ª série-B, n.º 42, de 19 de fevereiro.
+A [nome] encontra-se classificada como imóvel de interesse público (IIP), conforme o [Decreto n.º 5/2002](https://diariodarepublica.pt/dr/detalhe/decreto/5-2002-278071), publicado no Diário da República, 1.ª série-B, n.º 42, de 19 de fevereiro.
 
-A Anta da Arquinha da Moura, composta por corredor e câmara, integra alguns esteios decorados com um significativo conjunto de pinturas representativas do grupo dolménico da Beira Alta, caracterizado pela associação de motivos abstratos e naturalistas, e onde dominam as figuras antropomórficas.
+A [nome], composta por corredor e câmara, integra alguns esteios decorados com um significativo conjunto de pinturas representativas do grupo dolménico da Beira Alta, caracterizado pela associação de motivos abstratos e naturalistas, e onde dominam as figuras antropomórficas.
 
 O tumulus demarca um território simbólico que domina o planalto onde se implanta, rodeado por uma paisagem rural humanizada, e onde predomina a produção agrícola, vinícola e florestal.
 
@@ -113,7 +115,7 @@ Ao abrigo do disposto no n.º 2 do artigo 43.º da [Lei n.º 107/2001](https://d
 
 ###### Artigo único — Zona especial de proteção
 
-É fixada a zona especial de proteção da Anta da Arquinha da Moura, em Pedra da Merenda, freguesia de Lajeosa do Dão, concelho de Tondela, distrito de Viseu, classificada como imóvel de interesse público (IIP) pelo [Decreto n.º 5/2002](https://diariodarepublica.pt/dr/detalhe/decreto/5-2002-278071), publicado no Diário da República, 1.ª série-B, n.º 42, de 19 de fevereiro, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+É fixada a zona especial de proteção da [nome], em Pedra da Merenda, freguesia de Lajeosa do Dão, concelho de Tondela, distrito de Viseu, classificada como imóvel de interesse público (IIP) pelo [Decreto n.º 5/2002](https://diariodarepublica.pt/dr/detalhe/decreto/5-2002-278071), publicado no Diário da República, 1.ª série-B, n.º 42, de 19 de fevereiro, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 30 de junho de 2016. - O Ministro da Cultura, Luís Filipe Carrilho de Castro Mendes.
 

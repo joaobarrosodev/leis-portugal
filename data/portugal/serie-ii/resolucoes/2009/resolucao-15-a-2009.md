@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Assim:
 
 Nos termos do n.º 2 do artigo 1.º do [Decreto-Lei n.º 144/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2009-494564), de 17 de Junho, que cria o mediador do crédito, e da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear o licenciado João José Amaral Tomaz como mediador do crédito.
+1 - Nomear o licenciado [nome] como mediador do crédito.
 
 2 - Determinar que a presente resolução produz efeitos a partir da sua aprovação.
 

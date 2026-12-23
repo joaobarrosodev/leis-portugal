@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:857348375:por
 title: Deliberação n.º 383/2024
 short_title: null
-summary: Nomeação da licenciada Vera Fonseca, em regime de substituição, como diretora de serviços para a Promoção da Igualdade
+summary: Nomeação da licenciada [nome], em regime de substituição, como diretora de serviços para a Promoção da Igualdade
   e de Combate ao Racismo, à Xenofobia e à Discriminação.
 jurisdiction: portugal
 territory: null
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 2023, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da licenciada Vera Susana Eloi da Fonseca, em regime de substituição, como Diretora de Serviços para a Promoção da Igualdade e de Combate ao Racismo, à Xenofobia e à Discriminação (IGUAL), na dependência hierárquica do Departamento para a Igualdade e o Combate ao Racismo, à Xenofobia e à Discriminação da AIMA, I. P.
+1 - Proceder à nomeação da licenciada [nome], em regime de substituição, como Diretora de Serviços para a Promoção da Igualdade e de Combate ao Racismo, à Xenofobia e à Discriminação (IGUAL), na dependência hierárquica do Departamento para a Igualdade e o Combate ao Racismo, à Xenofobia e à Discriminação da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Diretora de Serviços para a Promoção da Igualdade e de Combate ao Racismo, à Xenofobia e à Discriminação (IGUAL), o cargo de dirigente intermédio de 2.º grau.
 
@@ -111,34 +113,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 ## ANEXO — Nota curricular
 
-Vera Susana Eloi da Fonseca, natural de Valada do Ribatejo, em 12 de novembro de 1975.
-
-Habilitações Académicas e específicas:
-
-Licenciatura em Estudos da Mulher e Género com especialização em Ciências Políticas, pela Rutgers University - The State University of New Jersey (EUA) em 2001, reconhecida pela Universidade de Coimbra.
-
-Pós-graduação em Direitos Humanos e Democratização pela Faculdade de Direito da Universidade de Coimbra.
-
-Pós-graduação, parte curricular, do Mestrado em Educação com especialidade em Tecnologias e Metodologias de eLearning pela Universidade de Lisboa - Instituto de Educação e Faculdade de Ciências, Lisboa.
-
-Curso FORGEP - Curso de Formação em Gestão Pública, Ministrado pelo IPPS-ISCTE.
-
-Curso de formação Gender and Organizational Change promovido pelo International Training Center da Organização Internacional do Trabalho.
-
-Experiência Profissional:
-
-Desde 2019 - coordenadora da Equipa de Projeto sobre Desigualdades Intersecionais no Alto Comissariado para as Migrações (ACM).
-
-Presidente (perita nacional nomeada) do Comité para a redação da Recomendação do Conselho da Europa para a proteção das mulheres e meninas refugiadas e requerentes de asilo (2020-2021), adotada em 2022.
-
-Entre 2016 e 2019 - técnica superior no ACM a desenvolver funções no Núcleo das Relações Internacionais. Responsável pela área do mainstreaming de género na área das migrações e comunidades ciganas no ACM.
-
-Entre 2013 e 2015 - stakeholder and networking officer no Instituto Europeu para a Igualdade de Género em Vilnius, Lituânia. Teamleader na Agência da União Europeia, EIGE, a entidade responsável pela área da Igualdade de Género nos então 28 Estados Membros da UE.
-
-Entre 2008 e 2012 - mediadora Intercultural no Alto Comissariado para a Imigração e Diálogo Intercultural (ACIDI), no Departamento de Estudos e Relações Internacionais e no Departamento de Apoio ao Associativismo e ao Diálogo Intercultural.
-
-Entre 2004 e 2008 - técnica superior na Direção Geral dos Assuntos Consulares e Comunidades Portuguesas, do Ministério dos Negócios Estrangeiros, dedicada ao projeto “Migrações e Desenvolvimento.”
-
-Ao longo dos anos foi consultora e formadora certificada, na qualidade de perita em Igualdade de Género, em vários projetos ao nível europeu e nacional, tendo também dedicado algum tempo ao trabalho junto da sociedade civil.
+[…]
 
 317476548

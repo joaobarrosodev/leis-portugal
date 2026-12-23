@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -484,7 +486,7 @@ N.º de registo na bolsa de operadores do Município de Penacova:
 
 Nome:
 
-Tipo de operação: (Exploração florestal; manutenção de povoamentos; instalação de povoamentos; intervenção em infra-estrutura florestal; outra(s) ___)
+[nome]: (Exploração florestal; manutenção de povoamentos; instalação de povoamentos; intervenção em infra-estrutura florestal; outra(s) ___)
 
 Equipamento que vai ser usado durante as operações: Trator industrial de lagartas; Trator industrial de rodados; giratória de lagartas; Processador florestal; Forwarder; Equipamento moto-manual; Outro(s)___
 

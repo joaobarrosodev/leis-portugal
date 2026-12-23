@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,27 +92,27 @@ Nos termos do disposto no n.º 5 do artigo 2.º do [Decreto-Lei n.º 15/2024](ht
 
 A junta médica de avaliação das incapacidades das pessoas com deficiência n.º 1 é constituída pelos seguintes elementos:
 
-Presidente: Dr. José Manuel Martins Valbom, Assistente Graduado Sénior de Saúde Pública;
+Presidente: Dr. [nome], Assistente Graduado Sénior de Saúde Pública;
 
-1.º Vogal Efetivo: Dr.ª Maria Eugénia Serra Pereira Cavaleiro, Assistente Graduada Sénior de Medicina Geral e Familiar;
+1.º Vogal Efetivo: Dr.ª [nome], Assistente Graduada Sénior de Medicina Geral e Familiar;
 
-2.º Vogal Efetivo: Dr.ª Adriana Manuela Sousa Silva Gonçalves, Assistente Graduada de Medicina Geral e Familiar;
+2.º Vogal Efetivo: Dr.ª [nome], Assistente Graduada de Medicina Geral e Familiar;
 
-1.º Vogal Suplente: Dr. João Pedro Silva Lima Patrocínio, Assistente de Medicina Geral e Familiar;
+1.º Vogal Suplente: Dr. [nome], Assistente de Medicina Geral e Familiar;
 
-2.º Vogal Suplente: Dr. Miguel Nuno Santos Silva Gomes Martins, Assistente de Medicina Geral e Familiar.
+2.º Vogal Suplente: Dr. [nome], Assistente de Medicina Geral e Familiar.
 
 A junta médica de avaliação das incapacidades das pessoas com deficiência n.º 2 é constituída pelos seguintes elementos:
 
-Presidente: Dr.ª Maria Eugénia Serra Pereira Cavaleiro, Assistente Graduada Sénior de Medicina Geral e Familiar;
+Presidente: Dr.ª [nome], Assistente Graduada Sénior de Medicina Geral e Familiar;
 
-1.º Vogal Efetivo: Dr.ª Adriana Manuela Sousa Silva Gonçalves, Assistente Graduada de Medicina Geral e Familiar;
+1.º Vogal Efetivo: Dr.ª [nome], Assistente Graduada de Medicina Geral e Familiar;
 
-2.º Vogal Efetivo: Dr.ª Filipa Alexandra Lopes Matias, Assistente de Medicina Geral e Familiar;
+2.º Vogal Efetivo: Dr.ª [nome], Assistente de Medicina Geral e Familiar;
 
-1.º Vogal Suplente: Dr.ª Rita Daniela Morgado Lourenço, Assistente de Medicina Geral e Familiar;
+1.º Vogal Suplente: Dr.ª [nome], Assistente de Medicina Geral e Familiar;
 
-2.º Vogal Suplente: Dr.ª Andreia Filipa Abreu Fernandes, Assistente de Medicina Geral e Familiar.
+2.º Vogal Suplente: Dr.ª [nome], Assistente de Medicina Geral e Familiar.
 
 22 de março de 2024. - A Diretora do Serviço de Recursos Humanos, Dr.ª Isabel Lobão.
 

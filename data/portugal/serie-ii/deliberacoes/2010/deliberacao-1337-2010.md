@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1434903:por
 title: Deliberação n.º 1337/2010
 short_title: null
-summary: Nomeação do licenciado José Manuel Ribeiro Leal para exercer o cargo de director dos Serviços de Infra-Estruturas
-  e Ambiente, do IPTM, I. P., em comissão de serviço, com início a 16 de Setembro de 2010 e pelo período de três anos, após
-  procedimento concursal
+summary: Nomeação do licenciado [nome] para exercer o cargo de director dos Serviços de Infra-Estruturas e Ambiente, do IPTM,
+  I. P., em comissão de serviço, com início a 16 de Setembro de 2010 e pelo período de três anos, após procedimento concursal
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,38 +93,12 @@ validation:
 
 # Deliberação n.º 1337/2010
 
-Nos termos do n.º 8 do artigo 21.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e com as alterações introduzidas pelas Leis n.º 64-A/2008, de 31 de Dezembro, e 3-A/2010, de 28 de Abril, o Conselho Directivo nomeia o Licenciado José Manuel Ribeiro Leal para exercer o cargo de Director de Serviços de Infra-Estruturas e Ambiente, do IPTM, I. P., em comissão de serviço, com início a 16-09-2010 e pelo período de três anos, após procedimento concursal, em concordância com a proposta apresentada pelo júri do respectivo procedimento, por reunir os requisitos legais necessários e se considerar ser possuidor do perfil pretendido para o exercício do cargo posto a concurso, conforme decorre do respectivo currículo académico e profissional.
+Nos termos do n.º 8 do artigo 21.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e com as alterações introduzidas pelas Leis n.º 64-A/2008, de 31 de Dezembro, e 3-A/2010, de 28 de Abril, o Conselho Directivo nomeia o Licenciado [nome] para exercer o cargo de Director de Serviços de Infra-Estruturas e Ambiente, do IPTM, I. P., em comissão de serviço, com início a 16-09-2010 e pelo período de três anos, após procedimento concursal, em concordância com a proposta apresentada pelo júri do respectivo procedimento, por reunir os requisitos legais necessários e se considerar ser possuidor do perfil pretendido para o exercício do cargo posto a concurso, conforme decorre do respectivo currículo académico e profissional.
 
 20 de Julho de 2010. - O Presidente do Conselho Directivo, Miguel Sequeira.
 
 Nota curricular
 
-1 - Dados Pessoais:
-
-Nome: José Manuel Ribeiro Leal
-
-Nacionalidade: Portuguesa
-
-Data de Nascimento: [data]
-
-2 - Habilitações académicas
-
-Licenciado em Engenharia Civil, pelo Instituto Superior de Engenharia de Lisboa.
-
-Curso de Especialização em Segurança no Trabalho da Construção - Gestão e Coordenação, no Instituto Superior Técnico.
-
-3 - Actividade Profissional
-
-2007/2010
-
-Nomeado Coordenador do Porto da Nazaré na Delegação do Centro do IPTM - Instituto Portuário e dos Transportes Marítimos, IP.
-
-2004/2007
-
-Nomeado Chefe de Divisão e Exploração do Porto da Nazaré, na Delegação Centro do IPTM - Instituto Portuário e dos Transportes Marítimos.
-
-2003/2004
-
-Nomeado Coordenador na Área de Segurança e Saúde nos Trabalhos da Industria da Construção, na Direcção de Projecto e Gestão de Obras Portuárias do IPTM - Instituto Portuário e dos Transportes Marítimos.
+[…]
 
 203529992

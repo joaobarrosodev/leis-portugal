@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 1653/2005
 
-Deliberação n.º 1653/2005. - O conselho administrativo da Faculdade de Medicina Dentária da Universidade de Lisboa, em reunião de 8 de Novembro de 2005, para melhor organização, facilidade de procedimentos e gestão mais eficiente, deliberou delegar a autorização de despesas até ao valor de Euro 1000 no director da Faculdade, Prof. Doutor António Vasconcelos Tavares, e no vice-director, Prof.
+Deliberação n.º 1653/2005. - O conselho administrativo da Faculdade de Medicina Dentária da Universidade de Lisboa, em reunião de 8 de Novembro de 2005, para melhor organização, facilidade de procedimentos e gestão mais eficiente, deliberou delegar a autorização de despesas até ao valor de Euro 1000 no director da Faculdade, Prof. [nome], e no vice-director, Prof.
 
-Doutor Mário Filipe Bernardo, e até Euro 750 no secretário, Dr. Dário Teixeira Vilela.
+[nome], e até Euro 750 no secretário, Dr. [nome].
 
 2 de Dezembro de 2005. - O Director, António Vasconcelos Tavares.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 108/2023
 
-Por ter saído inexata a publicação no Diário da República, 2.ª série, n.º 9, de 12 de janeiro de 2023, do [Despacho (extrato) n.º 604/2023](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/604-2023-206037660), relativamente à consolidação da mobilidade na categoria da técnica superior Ema Paula da Silva Tristão, retifica-se que onde se lê «com efeitos a 1 de dezembro de 2019.» deve ler-se «com efeitos a 1 de dezembro de 2022.».
+Por ter saído inexata a publicação no Diário da República, 2.ª série, n.º 9, de 12 de janeiro de 2023, do [Despacho (extrato) n.º 604/2023](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/604-2023-206037660), relativamente à consolidação da mobilidade na categoria da técnica superior [nome], retifica-se que onde se lê «com efeitos a 1 de dezembro de 2019.» deve ler-se «com efeitos a 1 de dezembro de 2022.».
 
 24 de janeiro de 2023. - O Diretor Nacional, Fernando António Parreiral Pinheiro da Silva.
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 2137/2010
 
-Tendo sido detectadas incorrecções no aviso n.º 20450/2010, publicado no Diário da República, 2.ª série, n.º 201, de 15 de Outubro de 2010, rectifica-se que onde se lê «procedimento concursal comum para o preenchimento de um posto de trabalho na carreira/categoria de assistente técnico, do Mapa de Pessoal da Direcção-Geral de Agricultura e Desenvolvimento Rural, previsto e não ocupado, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado» deve ler-se «procedimento concursal comum para o preenchimento de um posto de trabalho na carreira/categoria de assistente operacional, do mapa de pessoal da Direcção-Geral de Agricultura e Desenvolvimento Rural, previsto e não ocupado, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado» e onde se lê «Engª Maria Manuela Araújo de Matos, Chefe de Engenharia Agro-Rural» dever ler-se «Engenheira Maria Manuela Araújo de Matos, chefe da Divisão de Engenharia Agro-Rural».
+Tendo sido detectadas incorrecções no aviso n.º 20450/2010, publicado no Diário da República, 2.ª série, n.º 201, de 15 de Outubro de 2010, rectifica-se que onde se lê «procedimento concursal comum para o preenchimento de um posto de trabalho na carreira/categoria de assistente técnico, do Mapa de Pessoal da Direcção-Geral de Agricultura e Desenvolvimento Rural, previsto e não ocupado, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado» deve ler-se «procedimento concursal comum para o preenchimento de um posto de trabalho na carreira/categoria de assistente operacional, do mapa de pessoal da Direcção-Geral de Agricultura e Desenvolvimento Rural, previsto e não ocupado, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado» e onde se lê «Engª [nome], Chefe de Engenharia Agro-Rural» dever ler-se «Engenheira [nome], chefe da Divisão de Engenharia Agro-Rural».
 
 15 de Outubro de 2010. - O Director-Geral, José R. Estêvão.
 

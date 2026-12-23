@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 2054/2000 - AP. - Por deliberação do conselho de administração deste Centro de 17 de Outubro de 2000:
 
-Maria do Céu Lopes dos Santos Ferreira, assistente administrativa especialista, escalão 3, índice 285, de nomeação definitiva - promovida, mediante prévia aprovação em concurso, a chefe de secção, escalão 1, índice 330, do mesmo quadro, considerando-se exonerada do anterior lugar a partir da data de aceitação da nomeação na nova categoria.
+[nome], assistente administrativa especialista, escalão 3, índice 285, de nomeação definitiva - promovida, mediante prévia aprovação em concurso, a chefe de secção, escalão 1, índice 330, do mesmo quadro, considerando-se exonerada do anterior lugar a partir da data de aceitação da nomeação na nova categoria.
 
-Adélia Maria Póvoa de Araújo de Carvalho, assistente administrativa especialista, escalão 2, índice 270, de nomeação definitiva - promovida, mediante prévia aprovação em concurso, a chefe de secção, escalão 1, índice 330, do mesmo quadro, considerando-se exonerada do anterior lugar a partir da data de aceitação da nomeação na nova categoria.
+[nome], assistente administrativa especialista, escalão 2, índice 270, de nomeação definitiva - promovida, mediante prévia aprovação em concurso, a chefe de secção, escalão 1, índice 330, do mesmo quadro, considerando-se exonerada do anterior lugar a partir da data de aceitação da nomeação na nova categoria.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

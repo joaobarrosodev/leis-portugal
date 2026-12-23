@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -139,7 +141,7 @@ Decorrido o prazo dos 30 dias não se verificou a constituição de interessados
 
 ###### Artigo 1.º — Objeto e âmbito de aplicação
 
-1 - O presente regulamento é aplicável à creche municipal de Santa Marta, sita na Travessa da Fonte n.º 65, 4560-765 Penafiel, adiante designada por creche, e visa definir as normas de funcionamento desta valência e assegurar o cumprimento das mesmas.
+1 - O presente regulamento é aplicável à creche municipal de Santa Marta, sita na Travessa [morada], [morada] Penafiel, adiante designada por creche, e visa definir as normas de funcionamento desta valência e assegurar o cumprimento das mesmas.
 
 2 - A creche é um equipamento de natureza socioeducativa, destinada a crianças a partir dos quatro meses até aos três anos de idade, tendo como função assegurar a continuidade dos cuidados prestados pela família e disponibilizar os meios adequados ao seu integral e saudável desenvolvimento, durante o período correspondente ao impedimento dos pais/representante legal ou encarregados de educação.
 
@@ -848,7 +850,7 @@ Assinatura dos Pais ou Representante Legal
 |  |  |  |  |
 |  |  |  |  |
 | Acompanhamento Social |  |  |  |
-| O agregado é acompanhado no âmbito social?Sim: Não: Se sim:Qual Medida?______________________________Técnico/a de acompanhamento/Instituição?____________________________________ |  |  |  |
+| [nome]____________________________________ |  |  |  |
 
 | 9. Observações |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -873,7 +875,7 @@ Nos termos e para os efeitos do previsto no artigo 14.º do Regulamento Interno 
 
 1 - Nome:___
 
-Grau de Parentesco: ___
+[nome]: ___
 
 Outra qualidade:___
 
@@ -885,7 +887,7 @@ Residência:___
 
 2 - Nome:___
 
-Grau de Parentesco: ___
+[nome]: ___
 
 Outra qualidade:___
 

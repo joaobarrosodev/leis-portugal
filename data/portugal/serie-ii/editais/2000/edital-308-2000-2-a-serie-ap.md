@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Edital n.º 308/2000 (2.ª série) - AP
 
-Edital n.º 308/2000 (2.ª série) - AP. - Quadro de pessoal. - Joaquim de Jesus Lopes, presidente da Junta de Freguesia de Sátão, do concelho de Sátão, torna público o quadro de pessoal desta Junta, aprovado em reunião de 1 de Junho de 1999 e rectificado em reunião ordinária na Assembleia de Freguesia de Sátão em 28 de Junho de 1999:
+Edital n.º 308/2000 (2.ª série) - AP. - Quadro de pessoal. - [nome], presidente da Junta de Freguesia de Sátão, do concelho de Sátão, torna público o quadro de pessoal desta Junta, aprovado em reunião de 1 de Junho de 1999 e rectificado em reunião ordinária na Assembleia de Freguesia de Sátão em 28 de Junho de 1999:
 
 Quadro de pessoal
 

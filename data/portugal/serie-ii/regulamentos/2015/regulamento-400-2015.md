@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -374,7 +376,7 @@ As propostas
 
 4 - Findo o prazo de análise das propostas, será afixada uma Lista Provisória dos Projetos OP Chaves a submeter a votação.
 
-5 - Os cidadãos que não concordarem com a forma de adaptação das propostas a Projeto ou com a não adaptação de Proposta a Projeto, poderão reclamar através do correio eletrónico município@chaves.pt ou op@chaves.pt, até 5 dias consecutivos após a apresentação pública dos mesmos.
+5 - Os cidadãos que não concordarem com a forma de adaptação das propostas a Projeto ou com a não adaptação de Proposta a Projeto, poderão reclamar através do correio eletrónico [número] ou [número], até 5 dias consecutivos após a apresentação pública dos mesmos.
 
 Cláusula 12.ª
 

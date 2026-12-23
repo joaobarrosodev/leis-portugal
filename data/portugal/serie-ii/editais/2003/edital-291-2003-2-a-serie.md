@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,20 +160,20 @@ a) A posse de, pelo menos, cinco anos de docência no ensino superior, sendo tr�
 
 9 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Mestre Luís Manuel Vicente Ferreira Simões, professor-coordenador do Instituto Superior de Engenharia de Lisboa, Instituto Politécnico de Lisboa.
+Presidente - Mestre [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa, Instituto Politécnico de Lisboa.
 
 Vogais efectivos:
 
-Doutora Maria Luísa Coutinho Gomes de Almeida Quintinho, professora associada do Instituto Superior Técnico.
+Doutora [nome], professora associada do Instituto Superior Técnico.
 
-Mestre António Samuel Mirrado Farraia, professor-coordenador do Instituto Superior de Engenharia de Lisboa, Instituto Politécnico de Lisboa.
+Mestre [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa, Instituto Politécnico de Lisboa.
 
-Licenciado Octávio Luís Carolo, professor-coordenador do Instituto Superior de Engenharia de Lisboa, Instituto Politécnico de Lisboa.
+Licenciado [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa, Instituto Politécnico de Lisboa.
 
-Licenciado António Manuel Matos Guerra, professor-coordenador do Instituto Superior de Engenharia de Lisboa, Instituto Politécnico de Lisboa.
+Licenciado [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa, Instituto Politécnico de Lisboa.
 
 Vogal suplente:
 
-Licenciado Jorge Humberto de Oliveira Santos Rocha, professor-coordenador do Instituto Superior de Engenharia de Lisboa, Instituto Politécnico de Lisboa.
+Licenciado [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa, Instituto Politécnico de Lisboa.
 
 7 de Março de 2003. - Pelo Presidente do Concelho Directivo, Luís Manuel Vicente Ferreira Simões.

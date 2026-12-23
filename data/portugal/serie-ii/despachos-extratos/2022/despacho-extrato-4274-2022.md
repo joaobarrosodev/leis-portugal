@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181975368:por
 title: Despacho (extrato) n.º 4274/2022
 short_title: null
-summary: Avaliação do período experimental do trabalhador Cristóvão Daniel Carvalho Correia na categoria de assistente técnico
+summary: Avaliação do período experimental do trabalhador [nome] na categoria de assistente técnico
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extrato) n.º 4274/2022
 
-Por despacho do Reitor da Universidade dos Açores de 24/03/2022, foi homologada a ata de avaliação do período experimental, que decorreu entre 1/09/2021 e 01/03/2022, relativo ao trabalhador Cristóvão Daniel Carvalho Correia, na carreira e categoria de Assistente Técnico, em regime de contrato de trabalho em funções públicas por tempo indeterminado, por ter sido concluído com sucesso com a classificação de 18 valores.
+Por despacho do Reitor da Universidade dos Açores de 24/03/2022, foi homologada a ata de avaliação do período experimental, que decorreu entre 1/09/2021 e 01/03/2022, relativo ao trabalhador [nome], na carreira e categoria de Assistente Técnico, em regime de contrato de trabalho em funções públicas por tempo indeterminado, por ter sido concluído com sucesso com a classificação de 18 valores.
 
 25 de março de 2022. - A Administradora, Cíntia Ricardo Reis Machado.
 

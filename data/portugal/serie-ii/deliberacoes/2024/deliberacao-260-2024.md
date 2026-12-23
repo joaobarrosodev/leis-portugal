@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ e) Gabinete de Apoio às Políticas da Água e Litoral (GAPAL);
 
 f) Gabinete de Segurança de Barragens (GSB);
 
-g) As competências próprias da APA, relativas ao Programa Polis Litoral, incluindo o Grupo de Trabalho Polis Litoral, criado pela Deliberação n.º 22/CD/2013 de 4 de julho.
+g) As competências próprias da APA, relativas ao Programa [nome], incluindo o Grupo de Trabalho [nome], criado pela Deliberação n.º 22/CD/2013 de 4 de julho.
 
 1.1 - As competências para:
 
@@ -214,7 +216,7 @@ VII. Garantir o cumprimento integral da Deliberação n.º 02/CD/2016, de 10 de 
 
 VIII. Autorizar a utilização de viaturas da frota da APA em deslocações para fora do território nacional.
 
-2 - Delegar na Vogal do Conselho Diretivo, Ana Teresa Perez, as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
+2 - Delegar na Vogal do Conselho Diretivo, [nome], as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
 
 a) Departamento de Alterações Climáticas (DCLIMA);
 
@@ -234,7 +236,7 @@ g) Departamento de Tecnologias e Sistemas de Informação (DTSI).
 
 2.3 - Decisão dos processos de contraordenação cuja instrução, por força de lei, seja da competência da APA.
 
-3 - Delegar na Vogal do Conselho Diretivo, Ana Cristina Carrola, as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
+3 - Delegar na Vogal do Conselho Diretivo, [nome], as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
 
 a) Departamento de Assuntos Internacionais (DAI);
 
@@ -299,9 +301,9 @@ X. Autorizar a realização de estágios na APA, de âmbito curricular, ou de ou
 |  | 1.º Substituto | 2.º Substituto |
 | --- | --- | --- |
 |  |  |  |
-| José Pimenta Machado ... | Ana Teresa Perez ... | Ana Cristina Carrola |
-| Ana Teresa Perez ... | José Pimenta Machado ... | Ana Cristina Carrola |
-| Ana Cristina Carrola ... | José Pimenta Machado ... | Ana Teresa Perez |
+| José Pimenta Machado ... | [nome] ... | [nome] |
+| [nome] ... | José Pimenta Machado ... | [nome] |
+| [nome] ... | José Pimenta Machado ... | [nome] |
 
 6 - As competências delegadas pela presente Deliberação podem ser subdelegadas nos Diretores de Departamento, Administradores Regionais, Chefes de Divisão e Chefes de Equipa Multidisciplinares.
 

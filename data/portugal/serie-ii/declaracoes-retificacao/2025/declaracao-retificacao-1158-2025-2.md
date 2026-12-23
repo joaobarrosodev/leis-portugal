@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter saído com inexatidão a publicação do [Aviso (extrato) n.º 26853/202
 
 Onde se lê:
 
-«Margarida Maria Veríssimo Florência»
+«[nome]»
 
 deve ler-se:
 
-«Margarida Maria Felipe Veríssimo da Florência»
+«[nome]»
 
 15 de dezembro de 2025. - A Diretora de Serviços de Gestão e Administração de Pessoal, Eugénia Simões Silva.
 

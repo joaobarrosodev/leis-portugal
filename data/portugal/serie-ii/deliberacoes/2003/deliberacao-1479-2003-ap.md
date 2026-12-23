@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1479/2003 - AP. - Por deliberação de 3 de Setembro de 2003 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, no âmbito da competência delegada:
 
-Marta Pereira Cruz - autorizada a renovação do contrato de trabalho a termo certo, por três meses, celebrado ao abrigo do n.º 3 do artigo 18.º-A aditado ao Estatuto do Serviço Nacional de Saúde, pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril. O contrato tem por objecto o desempenho de funções inerentes à categoria de enfermeiro no Centro de Saúde de Almada, com a remuneração mensal de Euro 905,96, e efeitos a 1 de Outubro de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada a renovação do contrato de trabalho a termo certo, por três meses, celebrado ao abrigo do n.º 3 do artigo 18.º-A aditado ao Estatuto do Serviço Nacional de Saúde, pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril. O contrato tem por objecto o desempenho de funções inerentes à categoria de enfermeiro no Centro de Saúde de Almada, com a remuneração mensal de Euro 905,96, e efeitos a 1 de Outubro de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 29 de Setembro de 2003. - A Directora de Serviços de Administração Geral, Eduarda Paula Régio.

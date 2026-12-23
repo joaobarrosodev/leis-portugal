@@ -4,7 +4,7 @@ id: pt:dre:1942395:por
 title: Declaração de Rectificação n.º 1083/2009
 short_title: null
 summary: Rectificação do despacho (extracto) n.º 7853/2009, delegação da presidência do júri dos concursos no Director da
-  Escola Superior de Saúde Dr. Lopes Dias
+  Escola Superior de Saúde Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

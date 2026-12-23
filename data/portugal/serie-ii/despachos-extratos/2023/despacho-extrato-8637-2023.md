@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:220340934:por
 title: Despacho (extrato) n.º 8637/2023
 short_title: null
-summary: Autorizada a consolidação da mobilidade interna da técnica superior Sandra Cristina Silva Pinto Gouveia Simões no
-  mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.
+summary: Autorizada a consolidação da mobilidade interna da técnica superior [nome] no mapa de pessoal da Administração Regional
+  de Saúde de Lisboa e Vale do Tejo, I. P.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Despacho (extrato) n.º 8637/2023
 
-Por despacho do Vogal do Conselho Diretivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., de 11/07/2023 e do Vogal do Conselho Diretivo da Casa Pia de Lisboa, de 01/06/2023, foi autorizada a consolidação da mobilidade interna, nos termos do artigo 99.º da Lei Geral de Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, da Técnica Superior, Sandra Cristina Silva Pinto Gouveia Simões, do mapa de pessoal do Serviço de Intervenção nos Comportamentos Aditivos e nas Dependências (SICAD), para a Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.
+Por despacho do Vogal do Conselho Diretivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., de 11/07/2023 e do Vogal do Conselho Diretivo da Casa Pia de Lisboa, de 01/06/2023, foi autorizada a consolidação da mobilidade interna, nos termos do artigo 99.º da Lei Geral de Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, da Técnica Superior, [nome], do mapa de pessoal do Serviço de Intervenção nos Comportamentos Aditivos e nas Dependências (SICAD), para a Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.
 
 21 de julho de 2023. - O Vogal do Conselho Diretivo, Nuno Venade.
 

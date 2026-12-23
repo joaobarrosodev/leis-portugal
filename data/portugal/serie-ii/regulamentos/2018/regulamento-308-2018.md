@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -224,7 +226,7 @@ h) Exercer as funções que lhe sejam delegadas pelo reitor;
 
 i) Propor a aprovação de protocolos com instituições similares e/ou entidades prestadoras de serviços, no âmbito das atribuições do CEL.
 
-3 - Ao Diretor do CEL, ouvido o respetivo Conselho Científico, cabe nomear, de entre o respetivo corpo, um Secretário.
+3 - [nome], ouvido o respetivo Conselho Científico, cabe nomear, de entre o respetivo corpo, um Secretário.
 
 4 - Aos docentes/investigadores integrados pertencentes à unidade de gestão secundária cabe eleger o Vice-Diretor.
 

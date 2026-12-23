@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,15 +95,15 @@ Assim, em cumprimento das disposições legais acima referidas, torna-se públic
 
 | Nome | Carreira | Posição remuneratória anterior | Nível remuneratório anterior | Posição remuneratória a 01/01/2025 | Nível remuneratório a 01/01/2025 |
 | --- | --- | --- | --- | --- | --- |
-| Carla Cláudio da Cruz Farto | Técnico Superior | Entre 6 e 7 | 40 | 8 | 46 |
-| Carla Cristina Martins Esteves Barata a) | Técnico Superior | Entre 8 e 9 | 49 | 10 | 54 |
-| Inês Ferreira Pereira da Silva Guerra Madaleno | Técnico Superior | Entre 3 e 4 | 28 | 5 | 34 |
-| Paula Cristina Duarte Pereira Delgado | Técnico Superior | Entre 5 e 6 | 36 | 7 | 42 |
-| Rui Manuel Prata dos Santos da Silva Neves b) | Técnico Superior | Entre 1 e 2 | 20 | 3 | 26 |
-| Silvia Janet de Carvalho da Costa Mouzinho Catoja | Assistente Técnico | 8 | 14 | 9 | 15 |
-| Paula Alexandra Caetano de Oliveira Vaz | Técnico Superior | Entre 1 e 2 | 20 | 3 | 26 |
-| Susana Alexandre Ferreira de Campos Esmeriz | Técnico Superior | Entre 2 e 3 | 24 | 4 | 30 |
-| Rosa Cristina Libânio Monteiro Carvalho Oliveira | Técnico Superior | Entre 1 e 2 | 20 | 3 | 26 |
+| [nome] | Técnico Superior | Entre 6 e 7 | 40 | 8 | 46 |
+| [nome] | Técnico Superior | Entre 8 e 9 | 49 | 10 | 54 |
+| [nome] | Técnico Superior | Entre 3 e 4 | 28 | 5 | 34 |
+| [nome] | Técnico Superior | Entre 5 e 6 | 36 | 7 | 42 |
+| [nome] | Técnico Superior | Entre 1 e 2 | 20 | 3 | 26 |
+| [nome] | Assistente Técnico | 8 | 14 | 9 | 15 |
+| [nome] | Técnico Superior | Entre 1 e 2 | 20 | 3 | 26 |
+| [nome] | Técnico Superior | Entre 2 e 3 | 24 | 4 | 30 |
+| [nome] | Técnico Superior | Entre 1 e 2 | 20 | 3 | 26 |
 
 a) Comissão de Serviço;
 

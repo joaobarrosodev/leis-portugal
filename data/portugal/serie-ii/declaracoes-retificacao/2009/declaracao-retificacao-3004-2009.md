@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por ter saído com inexactidão no Diário da República, 2.ª série n.º 237, de 09.12.2009, página 49660, [Aviso (extracto) n.º 22049/2009](https://diariodarepublica.pt/dr/detalhe/aviso-extracto/22049-2009-1884556), rectifica-se: onde se lê "2 - Requisitos de admissão ao concurso: podem candidatar-se a estes concursos todos os médicos que mantenham relação jurídica de emprego público, com as especialidades anunciadas no ponto 1 e que concluíram o respectivo internato médico na 1.ª época de 2009." deve ler-se: "2 - Requisitos de admissão ao concurso: podem candidatar-se a estes concursos todos os médicos, com as especialidades enunciadas no ponto 1 e que concluíram o respectivo internato médico na 1.ª época de 2009."
 
-Data: 09 de Dezembro de 2009. - Nome: Ana Maria Correia Lopes, Cargo: Chefe de Divisão da Gestão de Recursos Humanos.
+Data: 09 de Dezembro de 2009. - Nome: [nome]: Chefe de Divisão da Gestão de Recursos Humanos.
 
 202668451

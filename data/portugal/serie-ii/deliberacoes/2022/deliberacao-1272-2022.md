@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,67 +91,67 @@ validation:
 
 Para conhecimento dos interessados torna-se pública a lista unitária de ordenação final devidamente homologada por Deliberação do Conselho de Administração do Centro Hospitalar do Tâmega e Sousa, E. P. E. (CHTS), de 26 de outubro de 2022, do procedimento concursal de recrutamento conducente ao preenchimento de 12 postos de trabalho na categoria de enfermeiro especialista em Enfermagem Médico-Cirúrgica, da carreira especial de enfermagem e de enfermagem do mapa de pessoal do CHTS, aberto pelo [Aviso n.º 12753/2022](https://diariodarepublica.pt/dr/detalhe/aviso/12753-2022-185229308), publicado no Diário da República, 2.ª série, n.º 122, de 27 de junho de 2022, e Declaração de retificação n.º 623-A/2022, publicada no Diário da República, 2.ª série, n.º 133, de 12 de julho de 2022:
 
-1.º Susana Irene Carvalho de Macedo - 18,60 valores;
+1.º [nome] - 18,60 valores;
 
-2.º Ana La-Salete Matos Alves - 18,20 valores;
+2.º [nome] - 18,20 valores;
 
-3.º Marlene Patrícia Ribeiro - 17,60 valores;
+3.º [nome] - 17,60 valores;
 
-4.º Filipe Ribeiro Varejão - 17,00 valores;
+4.º [nome] - 17,00 valores;
 
-5.º Liliana Marlene Carvalho de Macedo - 16,10 valores;
+5.º [nome] - 16,10 valores;
 
-6.º Elisabete Patrícia Pinto Pereira - 15,80 valores;
+6.º [nome] - 15,80 valores;
 
-7.º Maria Emília da Cruz Gomes - 15,70 valores;
+7.º [nome] - 15,70 valores;
 
-8.º Luísa Manuela Macedo Sanhudo - 15,60 valores;
+8.º [nome] - 15,60 valores;
 
-9.º Maria Graziela de Sousa Correia Fagundes - 14,90 valores;
+9.º [nome] - 14,90 valores;
 
-10.º Pedro Luís Moreiras Nunes Ferreira - 14,90 valores;
+10.º [nome] - 14,90 valores;
 
-11.º Bruno Filipe Ferreira Parra - 14,90 valores;
+11.º [nome] - 14,90 valores;
 
-12.º Ana Júlia Colaço Gabriel - 14,50 valores;
+12.º [nome] - 14,50 valores;
 
-13.º Sónia Maria da Cruz Teixeira - 13,60 valores;
+13.º [nome] - 13,60 valores;
 
-14.º Fátima Catarina Tavares Rodrigues Rocha Carvalho - 13,40 valores;
+14.º [nome] - 13,40 valores;
 
-15.º Miguel Ângelo Bento Machado - 13,30 valores;
+15.º [nome] - 13,30 valores;
 
-16.º Rúben André Moreira Lopes - 12,80 valores;
+16.º [nome] - 12,80 valores;
 
-17.º Sandra Manuela Rebelo Oliveira - 12,70 valores;
+17.º [nome] - 12,70 valores;
 
-18.º Luciana Fernanda Teixeira Ferreira - 12,40 valores;
+18.º [nome] - 12,40 valores;
 
-19.º Filipa Daniela Vieira da Silva - 12,40 valores;
+19.º [nome] - 12,40 valores;
 
-20.º Luís Miguel Coelho de Sousa - 12,10 valores;
+20.º [nome] - 12,10 valores;
 
-21.º Ana Gertrudes Felgueiras Machado - 11,80 valores;
+21.º [nome] - 11,80 valores;
 
-22.º Telma Juliana Pinto Coelho - 11,50 valores;
+22.º [nome] - 11,50 valores;
 
-23.º Marisa Elisabete Cardoso Carneiro - 10,90 valores;
+23.º [nome] - 10,90 valores;
 
-24.º Mariana João Borges dos Santos - 10,90 valores;
+24.º [nome] - 10,90 valores;
 
-25.º Daniela Filipa Correia de Sousa - 10,80 valores;
+25.º [nome] - 10,80 valores;
 
-26.º Fátima Isabel Magalhães Santana - 10,50 valores;
+26.º [nome] - 10,50 valores;
 
-27.º Ana Margarida Ferreira de Lemos - 10,40 valores;
+27.º [nome] - 10,40 valores;
 
-28.º Marlene Sofia Fernandes Gomes Parra - 9,90 valores;
+28.º [nome] - 9,90 valores;
 
-29.º Susana Cristina Queirós Magalhães - 9,90 valores;
+29.º [nome] - 9,90 valores;
 
-30.º Luís Miguel Lucas Fernandes - 9,75 valores;
+30.º [nome] - 9,75 valores;
 
-31.º Carla Marisa Pereira de Sousa - 9,55 valores.
+31.º [nome] - 9,55 valores.
 
 Da presente lista, cabe recurso nos termos da legislação em vigor. (Isento de fiscalização prévia do Tribunal de Contas.)
 

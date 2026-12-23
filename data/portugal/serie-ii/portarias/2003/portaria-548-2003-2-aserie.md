@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ validation:
 
 # Portaria n.º 548/2003 (2.ª série)
 
-Portaria n.º 548/2003 (2.ª série). - Pela [Portaria n.º 740/75](https://diariodarepublica.pt/dr/detalhe/portaria/740-1975-311215), de 13 de Dezembro, foi expropriado a Mariana Guedes de Vilhena Freire de Andrade Costa Mira o prédio rústico denominado "Louriçal do Meio e Vale Fanado", inscrito na respectiva matriz cadastral n.º 1, secção P, com a área de 1 105,4330 ha, da freguesia de Albernoa, concelho de Beja.
+Portaria n.º 548/2003 (2.ª série). - Pela [Portaria n.º 740/75](https://diariodarepublica.pt/dr/detalhe/portaria/740-1975-311215), de 13 de Dezembro, foi expropriado a [nome] o prédio rústico denominado "Louriçal do Meio e Vale Fanado", inscrito na respectiva matriz cadastral n.º 1, secção P, com a área de 1 105,4330 ha, da freguesia de Albernoa, concelho de Beja.
 
-Na sequência do pedido de reversão das courelas A e B do atrás citado prédio, apresentado por Maria de Fátima Vilhena Freire de Andrade Mira, na qualidade de legítima herdeira do sujeito passivo da expropriação, ao abrigo do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado que os rendeiros do Estado, José Maria Pereira, colocado na courela A, com a área de 120 ha, e António Manuel Camacho Aguiã e Francisco João Raminhos dos Santos, colocados na courela B, com a área de 120 ha, celebraram contratos de arrendamento rural com a requerente, considerando estarem salvaguardados os seus direitos como rendeiros, declarando ainda que abdicaram dos direitos que o [Decreto-Lei n.º 349/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1991-301654), de 19 de Setembro, lhes confere.
+Na sequência do pedido de reversão das courelas A e B do atrás citado prédio, apresentado por [nome], na qualidade de legítima herdeira do sujeito passivo da expropriação, ao abrigo do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado que os rendeiros do Estado, [nome], colocado na courela A, com a área de 120 ha, e [nome], colocados na courela B, com a área de 120 ha, celebraram contratos de arrendamento rural com a requerente, considerando estarem salvaguardados os seus direitos como rendeiros, declarando ainda que abdicaram dos direitos que o [Decreto-Lei n.º 349/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1991-301654), de 19 de Setembro, lhes confere.
 
 Nestes termos, manda o governo, pelo Primeiro-Ministro e pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, nos termos do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, reverter os lotes A e B do prédio rústico denominado "Louriçal do Meio e Vale Fanado", com a área de 120 ha cada, num total de 240 ha, determinando para o efeito a derrogação da [Portaria n.º 740/75](https://diariodarepublica.pt/dr/detalhe/portaria/740-1975-311215), de 13 de Dezembro.
 

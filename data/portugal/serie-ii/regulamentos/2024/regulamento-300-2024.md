@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,7 +154,7 @@ Têm capacidade de condução os trabalhadores do município com categoria profi
 
 ###### Artigo 6.º — Condições de utilização dos veículos por entidades externas
 
-1 - Os veículos municipais podem ser requisitados para qualquer dia da semana, incluindo feriados, com exceção dos dias 1 de janeiro, Páscoa (Sexta-feira Santa, Sábado e Domingo de Páscoa), 1 de maio, 24 e 25 de dezembro.
+1 - Os veículos municipais podem ser requisitados para qualquer dia da semana, incluindo feriados, com exceção dos dias 1 de janeiro, Páscoa (Sexta-feira Santa, Sábado e Domingo [nome]), 1 de maio, 24 e 25 de dezembro.
 
 2 - As cedências referidas no ponto anterior têm como limite a deslocação num raio de 200 km contados da sede do Município do Bombarral.
 

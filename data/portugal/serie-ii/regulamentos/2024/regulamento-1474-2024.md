@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -484,15 +486,15 @@ Categoria 2 - Prémio COMPROMISSUM CORAÇÃO DE OURO;
 
 Categoria 3 - prémio COMPROMISSUM DINÂMICO;
 
-Categoria 4 - Prémio COMPROMISSUM VERSÁTIL;
+Categoria 4 - Prémio [nome];
 
 Categoria 5 - Prémio COMPROMISSUM FAMILIAR;
 
 Categoria 6 - Prémio COMPROMISSUM MASTER;
 
-Categoria 7 - Prémio COMPROMISSUM JÚNIOR;
+Categoria 7 - Prémio [nome];
 
-Categoria 8 - Prémio COMPROMISSUM PETIZ.
+Categoria 8 - Prémio [nome].
 
 ###### Artigo 4.º — Critérios de Apuramento
 
@@ -881,6 +883,6 @@ Qualquer pedido de esclarecimento adicional sobre o Galardão deverá ser endere
 
 Correio eletrónico: compromissum@cm-maia.pt
 
-Telefone: 938707602/229478120
+Telefone: [número]/[número]
 
 318462593

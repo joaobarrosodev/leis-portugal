@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Deliberação n.º 1064/2001 - AP. - Por deliberações do conselho de administr
 
 Autorizado o regime de horário acrescido aos seguintes enfermeiros:
 
-Maria José Carneiro Ribeiro Maia - pelo período de um mês com efeitos a 1 de Abril de 2001.
+[nome] - pelo período de um mês com efeitos a 1 de Abril de 2001.
 
-Ângelo Alves Vinhas, Manuela da Conceição Ribeiro Fernandes, Maria Celina Tavares Pinto e Rosalina Maria Pinto Lopes Garcia - pelo período de seis meses com efeitos a 1 de Abril de 2001.
+[nome], [nome], [nome] - pelo período de seis meses com efeitos a 1 de Abril de 2001.
 
 8 de Maio de 2001. - O Administrador-Delegado, Carlo Alberto.

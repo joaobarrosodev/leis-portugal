@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ José Maria da Cunha Costa, Presidente da Câmara Municipal de Viana do Castelo,
 
 Mais se informa que o presente Projeto de Regulamento está disponível para consulta no Serviço de Atendimento ao Município (SAM) desta Câmara Municipal, sito no Passeio das Mordomas da Romaria, durante o horário de expediente, bem como na página eletrónica do município, www.cm-viana-castelo.pt.
 
-As sugestões deverão ser formuladas por escrito, dirigidas ao Presidente da Câmara Municipal de Viana do Castelo, podendo ser apresentadas no SAM da Câmara Municipal, enviadas por correio para a Câmara Municipal de Viana do Castelo, Passeio das Mordomas da Romaria, 4904-877 Viana do Castelo, ou por correio eletrónico, para cmviana@cm-viana-castelo.pt, dentro do prazo suprarreferido:
+As sugestões deverão ser formuladas por escrito, dirigidas ao Presidente da Câmara Municipal de Viana do Castelo, podendo ser apresentadas no [nome], enviadas por correio para a Câmara Municipal de Viana do Castelo, Passeio das Mordomas da Romaria, 4904-877 Viana do Castelo, ou por correio eletrónico, para cmviana@cm-viana-castelo.pt, dentro do prazo suprarreferido:
 
 Agenda de Inovação e Agenda de Ciência e Conhecimento (2017-2021) - Rede Municipal de Ciência - Observatório do Litoral Norte | Laboratório Colaborativo para o Conhecimento do Mar de Viana do Castelo - Projeto de Regulamento do Observatório do Litoral Norte - Laboratório Colaborativo para o Conhecimento do Mar de Viana do Castelo - A Rede Municipal de Ciência corresponde a uma das linhas estratégicas em desenvolvimento pela Câmara Municipal de Viana do Castelo (CMVC), inscrita na Agenda de Inovação e na Agenda de Ciência e Conhecimento para o Quadriénio 2017-2021. O desenvolvimento desta rede é focado na criação de condições físicas, tecnológicas, logísticas e humanas para a investigação dedicada às três unidades de paisagem - mar, rio e montanha, para a atração de esforço de investigação para o concelho, desenvolvimento de novos produtos e serviços, e para a promoção do conhecimento e da literacia científica nas diversas camadas da população. A Rede Municipal de Ciência constituir-se-á de três observatórios instalados no concelho e dedicados às três unidades de paisagem principais e tendo por princípio que esses territórios têm especificidades próprias e requerem por isso abordagens científicas dedicadas. Pretende-se promover a literacia científica da população, pela sua aproximação à Ciência, aos cientistas e ao seu método, a divulgação dos trabalhos de investigação em desenvolvimento na região e dos seus resultados, e a promoção de atividades de Ciência Cidadã. Tendo em conta a necessária presença de Cientistas e dos seus espaços, e equipamentos de investigação, os Observatórios são também Laboratórios Colaborativos, com áreas científicas temáticas e dedicadas. Os espaços laboratoriais serão explorados por unidades I&D parceiras da CMVC e integrar-se-ão em Consórcio Científico geridos mediante o Modelo de Governança a estabelecer com o município (protocolo de colaboração). O principal objetivo concentra-se na definição e implementação de agendas de investigação e de inovação temáticas, sustentadas nos valores endógenos de Viana do Castelo e por isso orientadas para a criação de valor económico e social. O estímulo ao emprego científico, mediante captação de programas de formação especializada, profissional ou avançada assentes em atividades de I&D a desenvolver no território de Viana do Castelo, são também objeto de colaboração entre a autarquia e os centros I&D consorciados. O Observatório do Litoral Norte - Laboratório Colaborativo para o Conhecimento do Mar de Viana do Castelo (OLN) pretende constituir-se como um espaço de valorização turístico e educativo dos valores naturais e culturais patrimoniais do Mar de Viana do Castelo (sobretudo no ambiente marinho - infralitoral ao intertidal; e de transição - praia e duna), mas também de promoção e aprofundamento do conhecimento no domínio científico e/ou temático do Mar. Para além da promoção da literacia do Mar, pretende reforçar o esforço de investigação sobre o Mar de Viana do Castelo e contribuir para a aproximação entre os cientistas e as comunidades escolares, e a população, aspetos essenciais para a promoção da proteção e conservação dos elementos naturais, e culturais classificados. A produção científica que se espera reforçar por via do OLN permitirá a contínua atualização dos conteúdos disponibilizados, dotando esta infraestrutura de um caráter dinâmico. O OLN está dotado da Área de Acolhimento aos Visitantes, a Área de Consulta de Publicações sobre os Domínios do Mar, a Galeria de Exposição Temporária (montra dos trabalhos de investigação em curso pelos parceiros científicos do consórcio e outras unidades I&D com atividade no Mar de Viana) e a Sala da Literacia do Mar. Este espaço estará equipado com um aquário central de 13 m3 que pretende representar o ambiente intertidal ao infralitoral de Viana do Castelo e áreas interativas promotoras do conhecimento sobre a evolução paleoambiental e paleoclimática, e da paleogeografia e da paleobiodiversidade deste território desde a base do Paleozoico, há mais de 500 milhões de anos; também estará disponível um sistema interativo de manipulação de variáveis ambientais para simulação do efeito da evolução climática sobre os ecossistemas locais. O OLN também disporá da Área Científica, espaço que está apetrechado com equipamentos científicos de ponta, nomeadamente microscópios e câmaras de microscopia, e veículos e equipamentos submarinos que são fundamentais para a aquisição de novos dados com potencial para o desenvolvimento de novos conhecimentos, e aplicações. Estes equipamentos serão operados pelos cientistas no desenvolvimento das suas atividades de investigação, mas também em atividades de contacto e interação direta com a população e as comunidades educativas. O consórcio científico que estará envolvido no arranque do OLN - Laboratório Colaborativo para o Conhecimento do Mar de Viana do Castelo, previsto para o primeiro trimestre de 2020, constitui-se dos parceiros científicos Instituto Politécnico de Viana do Castelo (IPVC), Instituto para a Biosustentabilidade da Universidade do Minho (IB-S UM) e o Centro interdisciplinar de Investigação Marinha e Ambiental da Universidade do Porto (CIIMAR UP). O investimento para o desenvolvimento e apetrechamento do OLN foi obtido através de financiamento do PO NORTE2020 (NORTE04-2114-FEDER-000371) no valor de 383.760,71(euro), tendo sido afetado 1/4 da verba para aquisição de equipamento a afetar à atividade científica do consórcio e por este indicado, de forma a centrar o desenvolvimento da investigação do Mar de Viana do Castelo, no domínio da Engenharia Civil, Engenharia de Materiais, Biologia, Geologia, Engenharia Eletrotécnica, entre outras, e garantindo a presença permanente de investigadores, docentes universitários e do ensino politécnico, e alunos do 1.º, 2.º e 3.º ciclo de estudos superiores. Por fim e tendo em conta a localização do OLN - costa atlântica de Viana do Castelo - esta infraestrutura disporá da valência da Porta do Atlântico do Geoparque Litoral de Viana do Castelo, integrando-se com as restantes portas, nomeadamente a Porta das Argas e a Porta do Neiva. Tendo em conta que o presente projeto de regulamento constitui um instrumento de gestão do OLN, o mesmo deverá ser submetido, se e depois de aprovado, a Consulta Pública, nos termos da lei e demais disposições em vigor.
 
@@ -123,7 +125,7 @@ I - Enquadramento
 
 2 - A Rede Municipal de Ciência constituir-se-á de três observatórios instalados no concelho e dedicados às três unidades de paisagem principais. Pretende-se promover a literacia científica da população em geral, pela sua aproximação à Ciência e aos cientistas, a divulgação dos trabalhos de pesquisa científica em desenvolvimento na região e dos seus resultados e da promoção de atividades de Ciência Cidadã. Pretende-se ainda cativar projetos de investigação nestas temáticas para o concelho, através da colaboração com unidades I&D e a sua integração em Consórcio Científico, assente em Protocolos a estabelecer com a CMVC.
 
-3 - O Observatório do Litoral Norte - Laboratório Colaborativo para o Conhecimento do Mar de Viana do Castelo, adiante designado por OLN, está localizado na Praia Norte e constitui um equipamento integrado na Divisão de Ambiente e Sustentabilidade do Departamento de Gestão Territorial, Coesão e Sustentabilidade da Câmara Municipal de Viana do Castelo, adiante designada por CMVC, que é responsável pelo seu planeamento, gestão e preservação.
+3 - O Observatório do Litoral Norte - Laboratório Colaborativo para o Conhecimento do Mar de Viana do Castelo, adiante designado por OLN, está localizado na [nome] e constitui um equipamento integrado na Divisão de Ambiente e Sustentabilidade do Departamento de Gestão Territorial, Coesão e Sustentabilidade da Câmara Municipal de Viana do Castelo, adiante designada por CMVC, que é responsável pelo seu planeamento, gestão e preservação.
 
 4 - O OLN pretende constituir-se um espaço de valorização turístico e educativo dos valores naturais e culturais patrimoniais do Mar de Viana do Castelo (ambiente marinho - infralitoral ao intertidal; e de transição - praia e duna), mas também de promoção e aprofundamento do conhecimento científico no domínio científico e/ou temático do Mar. Para além da promoção da literacia do Mar, pretende reforçar o esforço de investigação no concelho de Viana do Castelo e contribuir para a aproximação dos cientistas às comunidades escolares e à população, aspetos essenciais para a promoção da proteção e conservação dos elementos naturais, e culturais classificados. A produção científica que se espera reforçar por via do OLN permitirá a contínua atualização dos conteúdos disponibilizados, dotando esta infraestrutura de um caráter dinâmico.
 
@@ -171,7 +173,7 @@ f) Promover o desenvolvimento de projetos de Ciência Cidadã sobre a temática 
 
 g) Conceber materiais de divulgação, permanente atualizados, no âmbito das suas áreas de ação e disseminar o conhecimento à população;
 
-h) Promover a valorização turística e educativa das áreas classificadas da biodiversidade e da geodiversidade, e arqueossítios da costa atlântica de Viana do Castelo (Porta do Atlântico), bem como sinalizar a existência das duas restantes áreas de valorização do concelho (Porta das Argas e Porta do Neiva).
+h) Promover a valorização turística e educativa das áreas classificadas da biodiversidade e da geodiversidade, e arqueossítios da costa atlântica de Viana do Castelo (Porta do Atlântico), bem como sinalizar a existência das duas restantes áreas de valorização do concelho (Porta das [nome]).
 
 Cláusula Quinta
 
@@ -433,17 +435,17 @@ Objeto do contrato
 
 1 - O Município é proprietário e legítimo possuidor dos seguintes bens móveis, instalados no OLN:
 
-a) Microscópio Motorizado Trinocular - AxioIMager M2
+a) [nome] - AxioIMager M2
 
-b) Microscópio Invertido Trinocular - Primovert
+b) [nome] - Primovert
 
-c) Microscópio Estereoscópio - Discovery V8
+c) [nome] - Discovery V8
 
-d) Câmara de Microscopia para Microscópio Invertido - Axiocam 105 color
+d) Câmara de Microscopia para [nome] - Axiocam 105 color
 
 e) Sistema de Aquisição para Microscópio Motorizado - Câmara Digital de Microscopia Axiocam 503 monocromática e Software ZEN
 
-f) Sistema de Aquisição para Microscópio Estereoscópico - Câmara Digital de Microscopia Axiocam 305 color
+f) Sistema de Aquisição para [nome] - Câmara Digital de Microscopia Axiocam 305 color
 
 g) 2 monitores TFT LG LED 24'' FullHD
 

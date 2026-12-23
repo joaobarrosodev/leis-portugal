@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Abertura de procedimento concursal comum para preenchimento de 1 (um) posto de trabalho na carreira unicategorial de técnico superior de gestão de carreiras gerais e especiais, com reserva de recrutamento interna
 
-Por despacho do Sr. Vogal do Conselho Diretivo, Dr. José Manuel Lucas, de 27/03/2024, torna-se público que se procede à abertura do procedimento concursal em epígrafe, ao abrigo do disposto, conjugadamente, no artigo 30.º, n. (os) 1 e 3 da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, e no art. 11.º da Portaria n.º 233/2022, de 09 de setembro, todos na sua redação vigente, nos seguintes termos:
+Por despacho do Sr. Vogal do Conselho Diretivo, Dr. [nome], de 27/03/2024, torna-se público que se procede à abertura do procedimento concursal em epígrafe, ao abrigo do disposto, conjugadamente, no artigo 30.º, n. (os) 1 e 3 da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, e no art. 11.º da Portaria n.º 233/2022, de 09 de setembro, todos na sua redação vigente, nos seguintes termos:
 
 1) Entidade que realiza o procedimento - Casa Pia de Lisboa, I. P. (CPL, IP).
 

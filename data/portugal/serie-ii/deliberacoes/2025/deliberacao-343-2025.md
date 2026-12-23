@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ I - Ao abrigo do disposto nos artigos 44.º e seguintes do Código do Procedimen
 
 1 - Na Presidente do Conselho de Administração, Rosa Augusta Valente de Matos Zorrinho, adicionalmente à delegação já em vigor, as competências necessárias para a gestão e acompanhamento das matérias relativas à Área de Apoio Social - em coordenação com a Vogal Executiva com funções de Enfermeira Diretora.
 
-2 - No Diretor clínico para a área dos cuidados de saúde hospitalares - Rui Manuel de Carvalho Alves as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
+2 - No Diretor clínico para a área dos cuidados de saúde hospitalares - [nome] as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
 
 Áreas Clínicas, sem prejuízo das competências expressamente delegadas noutro membro do Conselho de Administração;
 
@@ -110,9 +112,9 @@ Comissão Transfusional;
 
 Gabinete Coordenador de Colheita e Transplantação.
 
-3 - No Diretor clínico para a área dos cuidados de saúde primários - Hugo Fernando Lucas Gaspar, as competências necessárias para a gestão e acompanhamento das matérias relativas às Estruturas e Unidades integradas na área dos cuidados de saúde primários, sem prejuízo das competências expressamente delegadas noutro membro do Conselho de Administração.
+3 - No Diretor clínico para a área dos cuidados de saúde primários - [nome], as competências necessárias para a gestão e acompanhamento das matérias relativas às Estruturas e Unidades integradas na área dos cuidados de saúde primários, sem prejuízo das competências expressamente delegadas noutro membro do Conselho de Administração.
 
-4 - No Diretor clínico para a área dos cuidados de saúde hospitalares - Rui Manuel de Carvalho Alves e no Diretor clínico para a área dos cuidados de saúde primários - Hugo Fernando Lucas Gaspar, para serem exercidas em coordenação, as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
+4 - No Diretor clínico para a área dos cuidados de saúde hospitalares - [nome] e no Diretor clínico para a área dos cuidados de saúde primários - [nome], para serem exercidas em coordenação, as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
 
 Coordenar a vertente técnica da Área da Farmácia;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 652/2004 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 18 de Fevereiro de 2004:
 
-Rui Manuel Pires Antunes Rodrigues, técnico superior de 2.ª classe do regime geral do quadro de pessoal do Hospital de D. Estefânia - autorizado o reinício de funções no dia 2 de Fevereiro, com efeitos a 1 de Fevereiro de 2004, após a cessação da licença sem vencimento até 90 dias, ao abrigo do disposto no n.º 3 do artigo 75.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com a nova redacção introduzida pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 de Agosto.
+[nome], técnico superior de 2.ª classe do regime geral do quadro de pessoal do Hospital de D. Estefânia - autorizado o reinício de funções no dia 2 de Fevereiro, com efeitos a 1 de Fevereiro de 2004, após a cessação da licença sem vencimento até 90 dias, ao abrigo do disposto no n.º 3 do artigo 75.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com a nova redacção introduzida pela [Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/lei/117-1999-423055), de 11 de Agosto.
 
 5 de Março de 2004. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

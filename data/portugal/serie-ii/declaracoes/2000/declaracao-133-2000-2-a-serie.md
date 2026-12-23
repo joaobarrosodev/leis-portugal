@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Declaração n.º 133/2000 (2.ª série):
 
-Edite dos Santos Barão Costa, telefonista, em comissão de serviço, da Secretaria-Geral dos Juízos de Competência Especializada Cível e Criminal de Faro - convertida em definitiva, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a sua nomeação, com efeitos a partir de 24 de Agosto de 1999. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], telefonista, em comissão de serviço, da Secretaria-Geral dos Juízos de Competência Especializada Cível e Criminal de Faro - convertida em definitiva, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a sua nomeação, com efeitos a partir de 24 de Agosto de 1999. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 3 de Abril de 2000. - Pela Directora de Serviços, a Chefe de Divisão, Luísa Leitão.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1713/2001. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 16 de Agosto de 2001:
 
-Dora Cristina Amaro Cardoso e Ana Maria da Conceição Tomé - nomeadas, precedendo concurso público, fisioterapeutas de 2.ª classe da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Agosto de 2001, por conveniência de serviço. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeadas, precedendo concurso público, fisioterapeutas de 2.ª classe da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Agosto de 2001, por conveniência de serviço. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 3 de Setembro de 2001. - O Chefe da Repartição de Pessoal, António Martins da Silva.

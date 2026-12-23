@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ A sede da Sociedade Nacional de Belas-Artes foi inaugurada em 1913, para acolher
 
 A SNBA acolheu, ao longo dos anos, muitas exposições emblemáticas, dando a conhecer inúmeras obras hoje consideradas de referência da arte portuguesa. No imóvel, que conta com biblioteca especializada e arquivo histórico, foram igualmente instituídas aulas e ciclos de palestras, inaugurando-se aí o ensino do design em Portugal.
 
-O edifício da Sociedade Nacional de Belas-Artes, uma das obras maiores do arquiteto Augusto Machado, apresenta-se como um valioso exemplar do ecletismo nacional, de expressão neorromântica simplificada, e grande sobriedade decorativa, revelando uma exemplar relação entre forma e função, bem como algumas soluções construtivas relativamente originais e avançadas para o seu tempo.
+O edifício da Sociedade Nacional de Belas-Artes, uma das obras maiores do arquiteto [nome], apresenta-se como um valioso exemplar do ecletismo nacional, de expressão neorromântica simplificada, e grande sobriedade decorativa, revelando uma exemplar relação entre forma e função, bem como algumas soluções construtivas relativamente originais e avançadas para o seu tempo.
 
 A classificação do Edifício da Sociedade Nacional de Belas-Artes, incluindo o património móvel integrado, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao génio do respetivo criador, ao seu interesse como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva, e à sua importância do ponto de vista da investigação histórica ou científica.
 

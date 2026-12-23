@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:920673517:por
 title: Deliberação n.º 732/2025
 short_title: null
-summary: Nomeia a licenciada Flávia Tourinho da Silva, em regime de substituição, como diretora de serviços de Promoção do
-  Emprego Digno e de Desenvolvimento Social, cargo de ­direção intermédia de 2.º grau, na dependência hierárquica do Departamento
-  de Integração de Migrantes, da AIMA, I. P.
+summary: Nomeia a licenciada [nome], em regime de substituição, como diretora de serviços de Promoção do Emprego Digno e de
+  Desenvolvimento Social, cargo de direção intermédia de 2.º grau, na dependência hierárquica do Departamento de Integração
+  de Migrantes, da AIMA, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Nos termos do disposto na Orgânica da Agência para a Integração, Migrações
 
 Assim, o conselho diretivo da AIMA, IP, na sua sessão de 22 de maio de 2025, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo, ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, delibera:
 
-1 - Proceder à nomeação da licenciada Flávia Tourinho da Silva, em regime de substituição, como Diretora de Serviços de Promoção do Emprego Digno e de Desenvolvimento Social (DSPEDDS), cargo de direção intermédia de 2.º grau, na dependência hierárquica do Departamento de Integração de Migrantes (DIM), da AIMA, IP.
+1 - Proceder à nomeação da licenciada [nome], em regime de substituição, como Diretora de Serviços de Promoção do Emprego Digno e de Desenvolvimento Social (DSPEDDS), cargo de direção intermédia de 2.º grau, na dependência hierárquica do Departamento de Integração de Migrantes (DIM), da AIMA, IP.
 
 2 - A nomeada possui os requisitos legais exigidos, bem como capacidades adequadas e experiência profissional, evidenciados na síntese curricular em anexo à presente deliberação, da qual faz parte integrante.
 
@@ -112,10 +114,6 @@ Assim, o conselho diretivo da AIMA, IP, na sua sessão de 22 de maio de 2025, ao
 
 Nota curricular
 
-Flávia Tourinho da Silva, nascida a [data], em Pedro Leopoldo, Brasil, é licenciada em Serviço Social, pela Universidade de Brasília (2002), e possui Pós-graduações em Sociologia: Território, Cidades e Ambiente, pela Universidade Nova de Lisboa (2008).
-
-No que respeita ao seu percurso profissional, no Brasil, no período de 2002 a 2007, exerceu a profissão de Assistente Social nas áreas de crianças e jovens, assistência estudantil, habitação e desenvolvimento urbano. Em Portugal, entre 2008 e 2010 trabalhou na área da habitação e desenvolvimento comunitário. Ingressou na administração pública em março de 2010 como técnica superior de Serviço Social no Departamento de Gestão do Património do Instituto da Habitação e Reabilitação Urbana - IHRU. Em 2018 assumiu funções na equipa do Núcleo de Apoio à Integração de Refugiados do Alto Comissariado para as Migrações, ACM, tendo, no período ente 2020 a 2023, sido responsável pela gestão do Gabinete de Assuntos Sociais e Inclusão dos Centros Nacionais de Apoio à Integração de Migrantes de Lisboa, Beja- Odemira, Norte e Algarve, do ACM.
-
-Desde 1 de dezembro de 2023 passou a integrar o quadro da Agência para a Integração, Migrações e Asilo, AIMA, I. P., como coordenadora em regime de substituição da Unidade de Intervenção Social.
+[…]
 
 319121827

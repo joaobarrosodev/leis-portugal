@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Celebrar contratos de seguro;
 
 Autorizar a venda de produtos próprios, fixando os respectivos preços.
 
-2 - O conselho de gestão delibera delegar nos vice-presidentes licenciados Luís Manuel Flores de Carvalho, Paula Alexandra Gonçalves Oliveira Guimarães e José Ricardo Marques da Silva Nunes as seguintes competências:
+2 - O conselho de gestão delibera delegar nos vice-presidentes licenciados [nome], [nome] as seguintes competências:
 
 Autorizar despesas com empreitadas de obras públicas, locação e aquisição de bens e serviços até ao limite de Euro 49 000 e o respectivo pagamento;
 
 Autorizar a concessão de apoios financeiros a destinatários da acção do Instituto e suas famílias e a outras entidades que cooperam na prossecução das suas atribuições até ao limite de Euro 5 000.
 
-3 - O conselho de gestão delibera delegar nos directores regionais do Norte, Centro, Lisboa e Vale do Tejo e Sul, respectivamente licenciados José Fernando Rodrigues Alves Pinto, José Joaquim Antunes Fernandes, Manuel Branco Mendes e João Filipe Castelo Branco Cunha, as seguintes competências;
+3 - O conselho de gestão delibera delegar nos directores regionais do Norte, Centro, Lisboa e Vale do Tejo e Sul, respectivamente licenciados [nome], [nome], [nome], as seguintes competências;
 
 Autorizar os pedidos de libertação de créditos (PLC) e pedidos de autorização de pagamentos (PAP) no âmbito do SIC até aos montantes dos orçamentos atribuídos às respectivas direcções regionais;
 

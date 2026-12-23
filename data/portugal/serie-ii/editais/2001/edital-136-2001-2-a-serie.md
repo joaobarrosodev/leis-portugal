@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,18 +158,18 @@ b) Currículo profissional detalhado, assinado, datado e com documentos comprova
 
 12 - O júri do concurso tem a seguinte constituição:
 
-Presidente - José Manuel Barros, secretário da Escola Superior de Tecnologia e Gestão deste Instituto.
+Presidente - [nome], secretário da Escola Superior de Tecnologia e Gestão deste Instituto.
 
 Vogais efectivos:
 
-Fátima de Jesus Henriques Silva, técnica superior de 2.ª classe estagiária da Escola Superior de Tecnologia e Gestão deste Instituto.
+[nome], técnica superior de 2.ª classe estagiária da Escola Superior de Tecnologia e Gestão deste Instituto.
 
-Maria Elisabeth Alves Silva Lima Pereira, assistente administrativa principal da Escola Superior de Tecnologia e Gestão deste Instituto.
+[nome], assistente administrativa principal da Escola Superior de Tecnologia e Gestão deste Instituto.
 
 Vogais suplentes:
 
-Fernanda Maria Topete Maçorano, técnica de 2.ª classe estagiária da Escola Superior de Tecnologia e Gestão deste Instituto.
+[nome], técnica de 2.ª classe estagiária da Escola Superior de Tecnologia e Gestão deste Instituto.
 
-Maria Luísa Alves Martins Novo, assistente administrativa principal da Escola Superior de Tecnologia e Gestão deste Instituto.
+[nome], assistente administrativa principal da Escola Superior de Tecnologia e Gestão deste Instituto.
 
 1 de Fevereiro de 2001. - O Presidente, Dionísio Afonso Gonçalves.

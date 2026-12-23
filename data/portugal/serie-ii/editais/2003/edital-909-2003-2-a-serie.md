@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Edital n.º 909/2003 (2.ª série)
 
-Edital n.º 909/2003 (2.ª série). - 1 - Nos termos do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, conjugado com as demais disposições legais em vigor, faz-se público que, por despacho de 30 de Julho de 2003 da presidente do conselho directivo da Escola Superior de Enfermagem de Maria Fernanda Resende, está aberto concurso de provas públicas, pelo prazo de 30 dias a contar da publicação deste edital no Diário da República, para o preenchimento de uma vaga de professor-coordenador da carreira do pessoal docente do ensino superior politécnico existente no quadro de pessoal da Escola, aprovado pela [Portaria n.º 472/99](https://diariodarepublica.pt/dr/detalhe/portaria/472-1999-392586), de 29 de Junho. No preenchimento desta vaga observar-se-á o disposto no artigo 10.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
+Edital n.º 909/2003 (2.ª série). - 1 - Nos termos do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, conjugado com as demais disposições legais em vigor, faz-se público que, por despacho de 30 de Julho de 2003 da presidente do conselho directivo da Escola Superior de Enfermagem de [nome], está aberto concurso de provas públicas, pelo prazo de 30 dias a contar da publicação deste edital no Diário da República, para o preenchimento de uma vaga de professor-coordenador da carreira do pessoal docente do ensino superior politécnico existente no quadro de pessoal da Escola, aprovado pela [Portaria n.º 472/99](https://diariodarepublica.pt/dr/detalhe/portaria/472-1999-392586), de 29 de Junho. No preenchimento desta vaga observar-se-á o disposto no artigo 10.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
 2 - O concurso é aberto para a área científica de Enfermagem Médico-Cirúrgica.
 
@@ -112,7 +114,7 @@ Edital n.º 909/2003 (2.ª série). - 1 - Nos termos do [Decreto-Lei n.º 185/81
 
 7 - Formalização das candidaturas:
 
-7.1 - As candidaturas deverão ser formalizadas mediante requerimento, solicitando a admissão a concurso, dirigido à presidente do conselho directivo da Escola Superior de Enfermagem de Maria Fernanda Resende, Avenida do Brasil, 53-B, 1700-063 Lisboa, e entregue pessoalmente na Secção de Pessoal ou remetido pelo correio, em carta registada com aviso de recepção, expedida de forma a dar entrada na Escola até ao último dia do prazo de abertura do concurso, dele constando os seguintes elementos:
+7.1 - As candidaturas deverão ser formalizadas mediante requerimento, solicitando a admissão a concurso, dirigido à presidente do conselho directivo da Escola Superior de Enfermagem de [nome], Avenida do Brasil, 53-B, 1700-063 Lisboa, e entregue pessoalmente na Secção de Pessoal ou remetido pelo correio, em carta registada com aviso de recepção, expedida de forma a dar entrada na Escola até ao último dia do prazo de abertura do concurso, dele constando os seguintes elementos:
 
 a) Identificação completa (nome completo, filiação, naturalidade, estado civil, data de nascimento, número e data do bilhete de identidade, validade e serviço de identificação que o emitiu, número fiscal de contribuinte, residência e telefone);
 
@@ -142,7 +144,7 @@ g) Cinco exemplares da dissertação a que se refere a alínea b) do n.º 1 do a
 
 h) Cinco exemplares do currículo científico e pedagógico do candidato, a que se refere a alínea c) do n.º 1 do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
-7.3 - Aos candidatos que exercem funções na Escola Superior de Enfermagem de Maria Fernanda Resende é dispensada a apresentação dos documentos referidos nas alíneas a), c) e d) do n.º 7.2, desde que constem do seu processo individual.
+7.3 - Aos candidatos que exercem funções na Escola Superior de Enfermagem de [nome] é dispensada a apresentação dos documentos referidos nas alíneas a), c) e d) do n.º 7.2, desde que constem do seu processo individual.
 
 8 - As provas de concurso são as constantes do artigo 26.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
@@ -160,21 +162,21 @@ h) Cinco exemplares do currículo científico e pedagógico do candidato, a que 
 
 15 - Constituição do júri:
 
-Presidente - Maria Manuela Geraldes Gândara Janeiro Salvado, presidente do conselho directivo da Escola Superior de Enfermagem de Maria Fernanda Resende.
+Presidente - Maria Manuela Geraldes Gândara Janeiro Salvado, presidente do conselho directivo da Escola Superior de Enfermagem de [nome].
 
 Vogais efectivos:
 
-Lisete de Sousa Lourenço Fradique Ribeiro, professora-coordenadora da Escola Superior de Enfermagem de Maria Fernanda Resende.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de [nome].
 
-José Reis dos Santos Rôxo, professor-coordenador da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+[nome], professor-coordenador da Escola Superior de Enfermagem do Dr. [nome].
 
-Maria Adriana Pereira Henriques, professora-coordenadora da Escola Superior de Enfermagem de Artur Ravara.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de [nome].
 
 Vogais suplentes:
 
-Maria da Conceição Pina Teixeira, professora-coordenadora da Escola Superior de Enfermagem de Maria Fernanda Resende.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de [nome].
 
-Maria Teresa dos Santos Rebelo, professora-coordenadora da Escola Superior de Enfermagem de Maria Fernanda Resende.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de [nome].
 
 16 - No caso de impedimento, o presidente do júri é substituído pelo 1.º vogal efectivo.
 

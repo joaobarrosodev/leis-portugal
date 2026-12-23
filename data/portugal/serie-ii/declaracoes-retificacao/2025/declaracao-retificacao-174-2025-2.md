@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ Por ter sido publicado com inexatidão o Despacho n.º 1258/2025, no Diário da 
 
 Onde se lê:
 
-«Luís Manuel Jacob Jacinto, em regime de tempo parcial 25 % no período de 21/02/2020 a 02/05/2020;
+«[nome], em regime de tempo parcial 25 % no período de 21/02/2020 a 02/05/2020;
 
-Márcio João Carapinha Rosado Martins, em regime de tempo parcial 25 % no período de 17/02/2020 a 31/07/2020.»
+[nome], em regime de tempo parcial 25 % no período de 17/02/2020 a 31/07/2020.»
 
 deve ler-se:
 
-«Luís Manuel Jacob Jacinto, em regime de tempo parcial 25 % no período de 21/02/2020 a 02/05/2020;»
+«[nome], em regime de tempo parcial 25 % no período de 21/02/2020 a 02/05/2020;»
 
 10 de fevereiro de 2025. - O Presidente, João Miguel Raimundo Peres Moutão.
 

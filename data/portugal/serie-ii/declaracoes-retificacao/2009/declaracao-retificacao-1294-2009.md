@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -114,6 +116,6 @@ Por ter sido publicado com inexactidão no Diário da República, 2.ª Série, n
 
 > Alterado pelo/a [Declaração de Rectificação n.º 1450/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1450-2009-2943228), publicado em 2009-06-08.
 
-12 de Maio de 2009. - O Conselho de Administração: Vítor Santos - Maria Margarida de Lucena Corrêa de Aguiar - José Braz.
+12 de Maio de 2009. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 201790062

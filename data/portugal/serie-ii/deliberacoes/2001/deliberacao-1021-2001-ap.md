@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1021/2001 - AP. - Por deliberação de 30 de Abril de 2001 do conselho de administração do Hospital Distrital de Lagos:
 
-Ana Maria Alves de Sousa, enfermeira - autorizada, por 10 meses, a passar ao regime de horário acrescido, a partir de 15 de Maio de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira - autorizada, por 10 meses, a passar ao regime de horário acrescido, a partir de 15 de Maio de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 4 de Maio de 2001. - O Administrador-Delegado, Vítor de Carvalho Mota.

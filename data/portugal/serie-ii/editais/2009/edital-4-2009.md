@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1626401:por
 title: Edital n.º 4/2009
 short_title: null
-summary: Licenciamento de operação de loteamento da AUGI Casalinho, freguesia de Vialonga - Discussão pública
+summary: Licenciamento de operação de loteamento da [nome], freguesia de Vialonga - Discussão pública
 jurisdiction: portugal
 territory: null
 document_type: edital
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,15 +100,15 @@ Licenciamento de operação de loteamento - Discussão pública
 
 Maria da Luz Gameiro Beja Ferreira Rosinha, Presidente da Câmara Municipal de Vila Franca de Xira:
 
-Faz saber, em cumprimento do disposto no artigo 91.º, da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e nos termos dos números 1 e 2 do artigo 22.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16/12, com as alterações introduzidas pelo Decreto-Lei n.º 177/01, de 4/7, e pela Lei n.º 60/07, de 4/9, que se submete a discussão pública o estudo de loteamento da AUGI Casalinho, na freguesia de Vialonga, pelo prazo de 15 dias a contar da publicação do presente edital no Diário da República.
+Faz saber, em cumprimento do disposto no artigo 91.º, da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e nos termos dos números 1 e 2 do artigo 22.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16/12, com as alterações introduzidas pelo Decreto-Lei n.º 177/01, de 4/7, e pela Lei n.º 60/07, de 4/9, que se submete a discussão pública o estudo de loteamento da [nome], na freguesia de Vialonga, pelo prazo de 15 dias a contar da publicação do presente edital no Diário da República.
 
-A discussão pública tem por objecto o estudo de loteamento, o qual se encontra acompanhado de informação técnica, bem como dos pareceres, autorizações ou aprovações emitidas pelas entidades exteriores ao Município, documentos que fazem parte integrante do processo de licenciamento da AUGI do Casalinho, classificação FUC/78-034 e que os interessados podem consultar na Direcção de Projecto Municipal Projectos Especiais, sita na Rua Manuel Afonso de Carvalho n.º 27, 2600-165 Vila Franca de Xira.
+A discussão pública tem por objecto o estudo de loteamento, o qual se encontra acompanhado de informação técnica, bem como dos pareceres, autorizações ou aprovações emitidas pelas entidades exteriores ao Município, documentos que fazem parte integrante do processo de licenciamento da AUGI do Casalinho, classificação FUC/78-034 e que os interessados podem consultar na Direcção de Projecto Municipal Projectos Especiais, sita na Rua [morada], [morada] Vila Franca de Xira.
 
 No âmbito da discussão pública serão consideradas e apreciadas todas as reclamações, observações ou sugestões que, apresentadas por escrito, especificamente se relacionem com o projecto em apreço, devendo ser dirigidas à Presidente de Câmara Municipal e remetidas pelo correio ou entregues no local acima indicado durante o período de discussão pública.
 
 Para constar se publica o presente Edital e outros de igual teor vão ser afixados nos locais do costume e publicado na 2.ª Série do Diário da República, bem como noutros órgãos de comunicação social.
 
-E eu, Maria Paula Cordeiro Ascensão, Directora do Departamento de Administração Geral, o subscrevi.
+E eu, [nome], Directora do Departamento de Administração Geral, o subscrevi.
 
 11 de Dezembro de 2008. - A Presidente da Câmara, Maria da Luz Rosinha.
 

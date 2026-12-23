@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1698531:por
 title: Deliberação n.º 378/2008
 short_title: null
-summary: Progressão para a categoria de assistente graduado de cirurgia geral do Dr. Carlos Alberto Correia Voabil
+summary: Progressão para a categoria de assistente graduado de cirurgia geral do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 22 de Janeiro de 2008:
 
-Carlos Alberto Correia Voabil, Assistente Hospitalar de Cirurgia Geral do quadro de pessoal do Hospital José Joaquim Fernandes, Beja, autorizada a progressão para a categoria de Assistente Graduado, após homologação da acta da comissão de avaliação curricular com a decisão de aprovado, nos termos da alínea b) do nº.1, do artigo 23º. do Decreto-Lei nº.73/90, de 6 de Março, com a nova redacção dada pelo Decreto-Lei nº.210/91, de 12 de Junho. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], Assistente Hospitalar de Cirurgia Geral do quadro de pessoal do Hospital José [nome], Beja, autorizada a progressão para a categoria de Assistente Graduado, após homologação da acta da comissão de avaliação curricular com a decisão de aprovado, nos termos da alínea b) do nº.1, do artigo 23º. do Decreto-Lei nº.73/90, de 6 de Março, com a nova redacção dada pelo Decreto-Lei nº.210/91, de 12 de Junho. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 24 de Janeiro de 2008. - O Presidente do Conselho de Administração, Rui Sousa Santos.

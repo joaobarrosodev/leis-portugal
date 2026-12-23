@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,11 +135,11 @@ Bernardo Mendes Loff Barreto, Presidente da Assembleia Municipal de Beja
 
 Certifica
 
-Para os devidos e legais efeitos que pelas dezoito horas do dia vinte e cinco de fevereiro do ano dois mil e catorze, reuniu no Auditório da Biblioteca Municipal José Saramago, depois de previamente convocada a Assembleia Municipal de Beja, em sessão ordinária, presidida por Bernardo Mendes Loff Barreto, assessorado por Maria Isabel Cachopo Rodrigues Amaro da Silva Pina, 1.ª Secretária, e Ana Paula Madeira da Silva Delgado, 2.º Secretária.
+Para os devidos e legais efeitos que pelas dezoito horas do dia vinte e cinco de fevereiro do ano dois mil e catorze, reuniu no Auditório da Biblioteca Municipal José Saramago, depois de previamente convocada a Assembleia Municipal de Beja, em sessão ordinária, presidida por Bernardo Mendes Loff Barreto, assessorado por [nome], 1.ª Secretária, e [nome], 2.º Secretária.
 
-Verificou-se a existência de quórum e a presença dos Eleitos, Senhores, Bernardo Mendes Loff Barreto, Maria Isabel Cachopo Rodrigues Amaro da Silva Pina, Ana Paula Madeira da Silva Delgado, Paulo Jorge Lúcio Arsénio, António João Rodeia Machado, António Manuel Simões Mourão, Maria da Conceição Guerreiro Casa Nova, Afonso Henriques Rabaçal, Luís Manuel Palma, José António Nunes Mexia Costa Falcão, José Filipe Murteira dos Santos, António Carlos Ferreira do Nascimento, Susana Helena Bastos Correia da Fonseca, Margarida de Carvalho dos Santos Duarte Loução, Manuel Fernando Vicente da Silva, Cristina Alexandra Taquelim Vicente, Jorge Manuel Marques Parente, Maria Manuel Candeias Coelho, Francisco Filipe dos Santos Serrano, Luís Pedro Gomes Cano Dargent, António Manuel Gonzalez Pires Patola, Silvestre do Calvário Troncão, Arlindo José Clemente Morais, Álvaro Manuel da Silva Nobre, António Francisco Cascalheira Pardal, Luís Miguel da Silva Gaspar, Leonel de Jesus Rato Sousa, Sandra Cristina Machado Margarida, Sérgio Manuel Nunes Engana, Maria de Jesus Valente Rosa Ramires, Paula Cristina Monteiro Lança, Julieta de Fátima Camões dos Santos Romão e Manuel Luís de Brito Pirrólas.
+Verificou-se a existência de quórum e a presença dos Eleitos, Senhores, Bernardo Mendes Loff Barreto, [nome], [nome], [nome], [nome], [nome], [nome], Afonso Henriques Rabaçal, [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome].
 
-Estiveram também presentes, os senhores vereadores, Vítor Manuel Gomes Baia Santos Picado, Sónia Maria Horta do Calvário, Manuel Fernando Neves de Oliveira, Jorge Pulido Valente, José Domingos Negreiros Velez e Ana Cristina Ribeiro Horta.
+Estiveram também presentes, os senhores vereadores, Vítor Manuel Gomes Baia Santos Picado, [nome], [nome], [nome], [nome].
 
 Mais se certifica que da Ordem de Trabalhos da presente reunião constou o seguinte ponto:
 
@@ -299,7 +301,7 @@ v) Mombeja
 
 vi) Nossa Senhora das Neves;
 
-vii) Penedo Gordo;
+vii) [nome];
 
 viii) Porto Peles;
 
@@ -585,9 +587,9 @@ b) A requalificação e dinamização dos aglomerados.
 
 a) Aglomerado urbano central: Beja
 
-b) Aglomerados urbanos com características residenciais: Nossa Senhora das Neves, Santa Clara do Louredo e Penedo Gordo
+b) Aglomerados urbanos com características residenciais: Nossa Senhora das Neves, Santa Clara do Louredo e Penedo [nome]
 
-c) Aglomerados urbano-rurais: Albernôa, Baleizão, Beringel, Cabeça Gorda, Mina da Juliana, Mombeja, Quintos, Salvada, Santa Vitória, S. Matias, S. Brissos, Trindade, Trigaches, Porto Peles e Vila Azedo
+c) Aglomerados urbano-rurais: Albernôa, Baleizão, Beringel, Cabeça Gorda, Mina da Juliana, Mombeja, Quintos, Salvada, Santa Vitória, [nome], [nome], Trindade, Trigaches, Porto Peles e Vila Azedo
 
 d) Aglomerados rurais: Monte Padrão, Monte da Juliana, Vale de Russins e Coitos.
 
@@ -1037,7 +1039,7 @@ c) A construção e utilização de estaleiros, depósitos de materiais ou quais
 
 ###### Artigo 36.º — Regime
 
-Sem prejuízo da legislação em vigor respeitante à RAN e REN, às áreas sujeitas ao regime jurídico das obras de aproveitamentos hidroagrícolas e à proteção do sobreiro e da azinheira, a edificabilidade nesta categoria de espaço deverá respeitar o referido nos pontos seguintes deste artigo.
+Sem prejuízo da legislação em vigor respeitante à [nome], às áreas sujeitas ao regime jurídico das obras de aproveitamentos hidroagrícolas e à proteção do sobreiro e da azinheira, a edificabilidade nesta categoria de espaço deverá respeitar o referido nos pontos seguintes deste artigo.
 
 1 - A área máxima de construção nova deverá corresponder a 25 % da área existente à data da entrada em vigor do presente Plano, desde que a área máxima de construção destinada a habitação não ultrapasse os 500 m2.
 
@@ -1597,7 +1599,7 @@ f) Captação de Água;
 
 g) Estrada de acesso à captação de água;
 
-h) Middle Marker;
+h) [nome];
 
 i) Feixes hertzianos da BA 11.
 
@@ -1623,7 +1625,7 @@ a) Área Arqueológica da Quinta da Suratesta - [Decreto n.º 129/77](https://di
 
 b) Arco Romano de Beja/Porta de Évora - Decreto de 16/06/1910 DG 136, 23/06/1910);
 
-c) Castelo de Beja/Torre de Menagem do Castelo de Beja - Decreto de 16/06/1910, DG 136, 23/06/1910, ZEP (DG 2.ª série 71, 25/03/1955);
+c) Castelo de Beja/[nome] - Decreto de 16/06/1910, DG 136, 23/06/1910, ZEP (DG 2.ª série 71, 25/03/1955);
 
 d) Ermida de Santo André - Decreto de 16/06/1910, DG 136, 13/06/1910 /ZEP (DG 2.ª série 82, 06/04/1961);
 
@@ -1649,11 +1651,11 @@ e) Capela de Nossa Senhora dos Prazeres - Dec. 129/77, DR 226, 29/09/1977;
 
 f) Pelourinho de Beja - Dec. 23122, DG 231, 11/10/1933;
 
-g) Antigo Convento de S. Francisco/Pousada de S. Francisco/Antigo Quartel do Regimento de Infantaria n.º.3 (Sala dos Túmulos da Capela) - Dec. 29604, DG 114, 16/05/1939/ZEP (DG 2.ª série 80, 04/04/1961).
+g) Antigo Convento de S. Francisco/Pousada de S. Francisco/Antigo Quartel do Regimento de Infantaria n.º.3 (Sala dos [nome]) - Dec. [número], DG 114, 16/05/1939/ZEP (DG 2.ª série 80, 04/04/1961).
 
 1.3 - Classificado como Monumento de Interesse Público:
 
-a) Liceu Diogo de Gouveia e respetiva ZEP - Portaria n.º 269/2013, publicada em DR 2.ª série, n.º 90, de 10/05/2013.
+a) [nome] e respetiva ZEP - Portaria n.º 269/2013, publicada em DR 2.ª série, n.º 90, de 10/05/2013.
 
 1.4 - Classificado como Interesse Municipal:
 
@@ -1845,7 +1847,7 @@ d) As captações de água no rio Guadiana.
 
 A Zona de Proteção Especial do Vale do Guadiana encontra-se identificada na planta de condicionantes e qualquer intervenção nos espaços abrangidos deverá ter em conta a conservação prioritariamente das aves rupícolas e dos passeriformes migradores, pelo que deverá ter em consideração os seguintes objetivos:
 
-a) A manutenção das manchas de montado e de bosquetes nos vales da ribeira de Terges e Cobres e do Guadiana;
+a) A manutenção das manchas de montado e de bosquetes nos vales da ribeira de [nome];
 
 b) A conservação e correta gestão dos habitats ribeirinhos;
 

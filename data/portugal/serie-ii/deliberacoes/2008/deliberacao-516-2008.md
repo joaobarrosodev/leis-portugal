@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1805370:por
 title: Deliberação n.º 516/2008
 short_title: null
-summary: Delegação de competências na licenciada Maria Isabel Minas Ferreira
+summary: Delegação de competências na licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 516/2008
 
-O Conselho Directivo do Instituto Nacional de Emergência Médica, I.P. (INEM, I.P.) delibera, ao abrigo do disposto ao nº.3 do artigo 5º da Lei Orgânica do INEM, aprovada pelo Decreto-Lei nº220/2007, de 29 de Maio, delegar, sem faculdade de subdelegação, na licenciada Maria Isabel Minas Ferreira nas faltas ou impedimentos da Directora do Departamento Administrativo e Financeiro, Margarida Maria Soares Bentes de Oliveira Costa, os seguintes poderes:
+O Conselho Directivo do Instituto Nacional de Emergência Médica, I.P. (INEM, I.P.) delibera, ao abrigo do disposto ao nº.3 do artigo 5º da Lei Orgânica do INEM, aprovada pelo Decreto-Lei nº220/2007, de 29 de Maio, delegar, sem faculdade de subdelegação, na licenciada [nome] nas faltas ou impedimentos da Directora do Departamento Administrativo e Financeiro, [nome], os seguintes poderes:
 
 1 - Autorizar as ordens de pagamento das despesas já autorizadas pela entidade competente nos termos do artigo 29 do Dec. lei 155/92 de 8 de Julho.
 

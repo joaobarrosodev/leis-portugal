@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ Declaração de rectificação n.º 1779/2010
 
 Para os devidos efeitos, torna-se público que, por deliberação de reunião ordinária da Câmara Municipal de Serpa de 11 de Agosto de 2010, foi deliberado alterar os membros do júri (presidente e vogais efectivos) do concurso para provimento de um lugar de assistente técnico na área funcional de fiscal municipal, por tempo indeterminado. Assim, rectifica-se o aviso n.º 11062/2010, publicado no Diário da República, 2.ª série, n.º 107, parte H, de 2 de Junho de 2010, pelo que na sua nova redacção deve ler-se:
 
-«Presidente - arquitecta Maria José Rosa Moreira, chefe da Divisão de Administração Urbanística.
+«Presidente - arquitecta [nome], chefe da Divisão de Administração Urbanística.
 
 Vogais efectivos:
 
-Mestre arquitecta Maria Manuel dos Anjos Oliveira, chefe do Gabinete Arquitectónico e Arqueológico.
+Mestre arquitecta [nome], chefe do Gabinete Arquitectónico e Arqueológico.
 
-Dr.ª Norine da Cruz Brito, chefe da Divisão de Gestão de Recursos Humanos.»
+Dr.ª [nome], chefe da Divisão de Gestão de Recursos Humanos.»
 
 19 de Agosto de 2010. - O Presidente da Câmara, João Manuel Rocha Silva.
 

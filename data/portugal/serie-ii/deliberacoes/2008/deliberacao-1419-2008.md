@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2391359:por
 title: Deliberação n.º 1419/2008
 short_title: null
-summary: Autorizada licença sem vencimento de longa duração a Maria Filomena Almeida Nogueira Carvalho, enfermeira graduada
+summary: Autorizada licença sem vencimento de longa duração a [nome], enfermeira graduada
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar do Baixo Alentejo, EPE de 21 de Abril de 2008.
 
-Maria Filomena Almeida Nogueira Carvalho, enfermeira graduada do quadro de pessoal do Hospital José Joaquim Fernandes, Beja, autorizada a licença sem vencimento de longa duração, ao abrigo do artigo 78.º do Decreto-Lei n.º100/1999, de 31 de Março, a partir de 15 de Maio de 2008.
+[nome], enfermeira graduada do quadro de pessoal do Hospital José [nome], Beja, autorizada a licença sem vencimento de longa duração, ao abrigo do artigo 78.º do Decreto-Lei n.º100/1999, de 31 de Março, a partir de 15 de Maio de 2008.
 
 (Não carece de fiscalização prévia do Tribunal de Contas).
 

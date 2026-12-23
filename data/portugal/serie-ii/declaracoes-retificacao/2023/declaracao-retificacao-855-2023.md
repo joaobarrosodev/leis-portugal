@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 10940/2023](ht
 
 No texto, onde se lê:
 
-«[...] são renovadas as comissões de serviço da escrivã auxiliar Ana Paula de Bastos Silva Varela, da escrivã adjunta Lúcia Maria Sarmento de Oliveira e da técnica de justiça adjunta Maria João Antero Novo Maia de Loureiro,»
+«[...] são renovadas as comissões de serviço da escrivã auxiliar [nome], da escrivã adjunta [nome] e da técnica de justiça adjunta [nome],»
 
 deve ler-se:
 
-«[...] são renovadas as comissões de serviço da escrivã adjunta Ana Paula de Bastos Silva Varela, da técnica de justiça adjunta Lúcia Maria Sarmento de Oliveira e da escrivã de direito Maria João Antero Novo Maia de Loureiro,»
+«[...] são renovadas as comissões de serviço da escrivã adjunta [nome], da técnica de justiça adjunta [nome] e da escrivã de direito [nome],»
 
 26 de outubro de 2023. - A Secretária-Geral da Procuradoria-Geral da República, Cristina Vicente, procuradora-geral adjunta.
 

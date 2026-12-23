@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Faz-se público que, no âmbito do procedimento concursal nacional de habilitaç
 
 Onde se lê:
 
-«2.º Vogal - Dr.ª Maria Sofia Dantas Pinto Lobo Xavier - Assistente Graduada - Hospital da Senhora da Oliveira Guimarães, E. P. E.;»
+«2.º Vogal - Dr.ª [nome] - Assistente Graduada - Hospital da Senhora da [nome], E. P. E.;»
 
 deve ler-se:
 
-«2.º Vogal - Dr.ª Maria Sofia Dantas Pinto Lobo Xavier - Assistente Graduada Sénior - Hospital da Senhora da Oliveira Guimarães, E. P. E.;»
+«2.º Vogal - Dr.ª [nome] - Assistente Graduada Sénior - Hospital da Senhora da [nome], E. P. E.;»
 
 10 de outubro de 2023. - O Vogal do Conselho Diretivo, Tiago Jorge Gonçalves.
 

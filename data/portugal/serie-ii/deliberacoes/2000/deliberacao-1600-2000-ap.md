@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Deliberação n.º 1600/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 23 de Agosto de 2000:
 
-Anabela Dias Ferreira da Silva - nomeada, precedendo concurso, enfermeira de nível 1, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse. Nos termos do [Decreto-Lei n.º 412/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1998-286105), de 30 de Dezembro, considerado o tempo de serviço já detido, a enunciada profissional, na data da posse, passa à categoria de enfermeira graduada, escalão 1, índice 125.
+[nome] - nomeada, precedendo concurso, enfermeira de nível 1, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse. Nos termos do [Decreto-Lei n.º 412/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1998-286105), de 30 de Dezembro, considerado o tempo de serviço já detido, a enunciada profissional, na data da posse, passa à categoria de enfermeira graduada, escalão 1, índice 125.
 
-Anabela Passeira Caetano - nomeada, precedendo concurso, enfermeira de nível 1, escalão 1, índice 107, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse.
+[nome] - nomeada, precedendo concurso, enfermeira de nível 1, escalão 1, índice 107, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse.
 
 30 de Agosto de 2000. - Pelo Conselho de Administração, a Enfeirmeira-Directora, Amélia Cepa Matias.

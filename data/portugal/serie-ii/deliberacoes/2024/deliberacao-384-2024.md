@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:857348376:por
 title: Deliberação n.º 384/2024
 short_title: null
-summary: Nomeação da licenciada Sílvia Alexandra Fragoso Fernandes Mota Costa Lopes, em regime de substituição, como diretora
-  de Planeamento, Estudos e Estatística.
+summary: Nomeação da licenciada [nome], em regime de substituição, como diretora de Planeamento, Estudos e Estatística.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +96,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 2023, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da licenciada Sílvia Alexandra Fragoso Fernandes Mota Costa Lopes, em regime de substituição, como Diretora de Planeamento, Estudos e Estatística (DPEE), na dependência hierárquica do conselho diretivo da AIMA, I. P.
+1 - Proceder à nomeação da licenciada [nome], em regime de substituição, como Diretora de Planeamento, Estudos e Estatística (DPEE), na dependência hierárquica do conselho diretivo da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Diretora de Planeamento, Estudos e Estatística (DPEE), o cargo de dirigente intermédio de 2.º grau.
 
@@ -107,18 +108,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 ## ANEXO — Nota curricular
 
-Sílvia Alexandra Fragoso Fernandes Mota Costa Lopes, nascida em 1977, em Leiria.
-
-Licenciada em Gestão pela Universidade Internacional de Lisboa (2001).
-
-Exerceu funções como Chefe de Núcleo de Documentação, Estudos e Planeamento, no Gabinete de Estudos, Planeamento e Formação do Serviço de Estrangeiros e Fronteiras, desde fevereiro 2022 com as funções de elaboração do plano e relatório anual de atividade; apoio aos diversos serviços no desenvolvimento das ações de planeamento e controlo; recolha, tratamento e difusão dos dados estatísticos relativos à atividade; assegurar o tratamento bibliográfico, arquivístico e documental por forma a manter atualizadas as bases de dados de interesse; colaborar na definição da política documental e de sistemas de informação; promover a edição e difusão de estudos e publicações produzidos no âmbito das matérias relacionadas com a atividade; participar na conceção, programação e coordenação, da execução de projetos cofinanciados pela União Europeia nos quais o SEF era interveniente, nomeadamente no âmbito do Fundo de Segurança Interna, do Fundo de Asilo, Migrações e Integração e do Plano de Recuperação e Resiliência (2023); Membro do Comité de Acompanhamento do Programa do Fundo para o Asilo, a Migração e a Integração - FAMI 2030. Técnica Superior no Gabinete de Sistemas de Informação do Serviço de Estrangeiros e Fronteiras com as funções de apoio no planeamento e monitorização de projetos (junho 2021 e fevereiro 2022).
-
-Técnica Superior na Divisão de Auditoria e Apoio Jurídico dos SIMAS - Oeiras e Amadora com as funções principais de planeamento, instrução e monitorização de processos de candidaturas a Fundos Nacionais e Europeus; acompanhamento de auditorias internas e externas; análise dos sistemas de informação e de controlo interno associados à gestão de despesa e de receita e identificação das áreas de risco (2021-2017);
-
-Técnica Superior na Divisão de Estudos, Planeamento e Controlo de Gestão dos SMAS - Oeiras e Amadora com as funções principais de colaboração na elaboração e tratamento de indicadores de gestão e dados estatísticos; elaboração do orçamento e GOP; planeamento, instrução e monitorização de processos de candidaturas ao Programa Operacional Temático de Valorização do Território 2007-2013 - Eixo II - Água e Saneamento; implementação, desenvolvimento e monitorização do QUAR - Siadap 1 (2017-2009);
-
-Assessoria na Câmara Municipal de Lisboa nas áreas do Património, Habitação Social e Educação (2007-2001);
-
-Formação em Gestão de Projetos, Responsabilidade Financeira na Contratação Pública, Auditoria Financeira, Curso Prático Intensivo de Auditoria Interna, Auditorias da Qualidade, Sistema de Normalização Contabilística para as Administrações Públicas (SNC-AP), Acompanhamento e Controlo de Operações Contabilísticas e Financeiras, entre outras.
+[…]
 
 317476678

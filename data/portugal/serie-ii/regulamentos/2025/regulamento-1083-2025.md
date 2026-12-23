@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -220,7 +222,7 @@ b) Diretamente com a Central de Reservas através de chamada telefónica gratuit
 
 1 - O utilizador deve comunicar obrigatoriamente à Central de Reservas, através de chamada telefónica, qualquer facto suscetível de determinar uma alteração ou o cancelamento da reserva, designadamente atrasos, não comparecimento, alteração do número de passageiros a incluir na mesma reserva, entre outros.
 
-2 - As comunicações indicadas no ponto anterior podem ser, excecionalmente, efetuadas para o email transporteapedido@cimt.pt e só serão aceites caso obtenham resposta por parte da CIM Médio Tejo de confirmação de receção do pedido. As restantes comunicações não serão aceites.
+2 - As comunicações indicadas no ponto anterior podem ser, excecionalmente, efetuadas para o email [número] e só serão aceites caso obtenham resposta por parte da CIM Médio Tejo de confirmação de receção do pedido. As restantes comunicações não serão aceites.
 
 3 - O cancelamento da viagem é responsabilidade do utilizador e deve ser efetuado pela Central de Reservas, através do número verde 800 209 226 entre as 9h às 15h, ou através da plataforma online, disponível até às 15h do dia anterior ao da viagem.
 
@@ -236,7 +238,7 @@ b) Diretamente com a Central de Reservas através de chamada telefónica gratuit
 
 1 - É admitido o agendamento de viagens que tenham como ponto de origem ou destino em paragens não previstas no artigo n.º 11, bem como os horários não indicados no artigo n.º 13 do presente documento, desde que devidamente fundamentado pelo utilizador e sujeito a deliberação do Conselho Intermunicipal da CIM Médio Tejo.
 
-2 - Os pedidos de transporte excecionais devem ser remetidos para o email transporteapedido@cimt.pt e deve ser acompanhado da seguinte informação mínima obrigatória: nome, contacto telefónico, número de contribuinte, justificação da necessidade de realização de transporte excecional e apresentação dos comprovativos que julgar necessários, bem como indicação da data, hora e local especifica para deslocação pelos motivos indicados. A CIM Médio Tejo reserva-se o direito de não responder a estes pedidos caso os mesmos não disponham da informação mínima obrigatória.
+2 - Os pedidos de transporte excecionais devem ser remetidos para o email [número] e deve ser acompanhado da seguinte informação mínima obrigatória: nome, contacto telefónico, número de contribuinte, justificação da necessidade de realização de transporte excecional e apresentação dos comprovativos que julgar necessários, bem como indicação da data, hora e local especifica para deslocação pelos motivos indicados. A CIM Médio Tejo reserva-se o direito de não responder a estes pedidos caso os mesmos não disponham da informação mínima obrigatória.
 
 ###### Artigo 10.º — Período de Funcionamento
 
@@ -290,9 +292,9 @@ b) Diretamente com a Central de Reservas através de chamada telefónica gratuit
 
 2 - O multiviagens consiste em 10 bilhetes com desconto de 30 % em relação ao preço do bilhete simples, sendo vendido pelo motorista aquando da viagem e tem validade de 6 meses a partir da data da compra.
 
-3 - O multiviagens é carregado no cartão de suporte cuja aquisição pode ser feita diretamente ao motorista ou através de pedido para o email transporteapedido@cimt.pt ou Central de Reservas, com indicação do nome, contacto telefónico e morada postal do utilizador.
+3 - O multiviagens é carregado no cartão de suporte cuja aquisição pode ser feita diretamente ao motorista ou através de pedido para o email [número] ou Central de Reservas, com indicação do nome, contacto telefónico e morada postal do utilizador.
 
-4 - Outros títulos de transporte a criar por deliberação do Conselho Intermunicipal, poderão requerer a aquisição de cartão de suporte personalizado. Nestes casos, o cartão pode ser solicitado presencialmente na sede da CIM Médio Tejo em Tomar ou através de pedido para o email transporteapedido@cimt.pt com indicação do nome completo, cópia do documento de identificação, contacto telefónico, morada postal do utilizador e fotografia recente.
+4 - Outros títulos de transporte a criar por deliberação do Conselho Intermunicipal, poderão requerer a aquisição de cartão de suporte personalizado. Nestes casos, o cartão pode ser solicitado presencialmente na sede da CIM Médio Tejo em Tomar ou através de pedido para o email [número] com indicação do nome completo, cópia do documento de identificação, contacto telefónico, morada postal do utilizador e fotografia recente.
 
 5 - O título de transporte é intransmissível, devendo ser mantido pelo passageiro até ao término da viagem.
 
@@ -320,9 +322,9 @@ b) Diretamente com a Central de Reservas através de chamada telefónica gratuit
 
 5 - Não é possível a emissão de segunda via da fatura simplificada por parte da CIM Médio Tejo.
 
-6 - Os pedidos de comprovativo de utilização do multiviagens devem ser remetidos para o email transporteapedido@cimt.pt e deve ser acompanhado da seguinte informação mínima obrigatória: nome, contacto telefónico, email de registo na plataforma, número de contribuinte, n.º do cartão de suporte, período de utilização a que reporta. A CIM Médio Tejo reserva-se o direito de não responder a estes pedidos caso os mesmos não disponham da informação mínima obrigatória.
+6 - Os pedidos de comprovativo de utilização do multiviagens devem ser remetidos para o email [número] e deve ser acompanhado da seguinte informação mínima obrigatória: nome, contacto telefónico, email de registo na plataforma, número de contribuinte, n.º do cartão de suporte, período de utilização a que reporta. A CIM Médio Tejo reserva-se o direito de não responder a estes pedidos caso os mesmos não disponham da informação mínima obrigatória.
 
-7 - Os pedidos de restituição de viagens caducadas do multiviagens devem ser remetidos para o email transporteapedido@cimt.pt e deve ser acompanhado da seguinte informação mínima obrigatória: nome, contacto telefónico, número de contribuinte, n.º do cartão de suporte, n.º de viagens caducadas, justificação de não utilização das viagens dentro do prazo de validade do título. A CIM Médio Tejo reserva-se o direito de não responder a estes pedidos caso os mesmos não disponham da informação mínima obrigatória.
+7 - Os pedidos de restituição de viagens caducadas do multiviagens devem ser remetidos para o email [número] e deve ser acompanhado da seguinte informação mínima obrigatória: nome, contacto telefónico, número de contribuinte, n.º do cartão de suporte, n.º de viagens caducadas, justificação de não utilização das viagens dentro do prazo de validade do título. A CIM Médio Tejo reserva-se o direito de não responder a estes pedidos caso os mesmos não disponham da informação mínima obrigatória.
 
 ###### Artigo 17.º — Direitos do Passageiro
 
@@ -374,7 +376,7 @@ g) Comunicar a Central de Reservas acerca de eventuais alterações na reserva o
 
 ###### Artigo 22.º — Perdidos e Achados
 
-1 - O passageiro deve comunicar à Central de Reservas ou através do email transporteapedido@cimt.pt acerca do esquecimento de algum objeto no veículo que o transportou, devendo indicar o percurso efetuado, hora do transporte e características do objeto.
+1 - O passageiro deve comunicar à Central de Reservas ou através do email [número] acerca do esquecimento de algum objeto no veículo que o transportou, devendo indicar o percurso efetuado, hora do transporte e características do objeto.
 
 2 - A CIM Médio Tejo comunicará com o motorista de forma a ser localizado o objeto em questão, pondo o passageiro em contacto direto com o Transportador para acordarem uma forma do referido objeto após encontrado ser devolvido.
 
@@ -412,7 +414,7 @@ f) Para realização de inquéritos do serviço.
 
 ###### Artigo 24.º — Sugestões e Reclamações
 
-1 - As reclamações sobre o funcionamento do serviço, sugestões e comentários para melhoria do serviço prestado devem ser efetuadas através de ligação telefónica para a Central de Reservas ou para o email transporteapedido@cimt.pt.
+1 - As reclamações sobre o funcionamento do serviço, sugestões e comentários para melhoria do serviço prestado devem ser efetuadas através de ligação telefónica para a Central de Reservas ou para o email [número].
 
 2 - Nos termos do [Decreto-Lei n.º 156/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/156-2005-143320), de 15 de setembro, a CIM Médio Tejo dispõe de livro de reclamações, no formato físico e eletrónico.
 
@@ -432,7 +434,7 @@ b) Website para reserva on-line: https://transporteapedido.mediotejo.pt/Reservas
 
 c) Website para consulta da oferta de transporte: https://mediotejo.pt/index.php/horarios
 
-d) Email: transporteapedido@cimt.pt
+d) Email: [número]
 
 e) Contacto telefónico alternativo para esclarecimento de dúvidas acerca do projeto: +351 249 760 060
 

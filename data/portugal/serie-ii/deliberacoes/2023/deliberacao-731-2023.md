@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:215872953:por
 title: Deliberação n.º 731/2023
 short_title: null
-summary: Delegação de competências do conselho administrativo no diretor do Agrupamento de Escolas Dr. Mário Sacramento, Aveiro
+summary: Delegação de competências do conselho administrativo no diretor do Agrupamento de Escolas Dr. [nome], Aveiro
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Deliberação n.º 731/2023
 
-Delegação de Competências do Conselho Administrativo no Diretor do Agrupamento de Escolas Dr. Mário Sacramento, Aveiro
+Delegação de Competências do Conselho Administrativo no Diretor do Agrupamento de Escolas Dr. [nome], Aveiro
 
-Nos termos das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo decreto-lei n.º 4/2015, de 7 de janeiro, e de acordo com o disposto nos artigos 36.º a 39.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de abril, na sua redacção actual, o conselho administrativo do Agrupamento de Escolas Dr. Mário Sacramento, Aveiro, constituído por José Manuel da Silva Nunes, na qualidade de presidente, Heitor Francisco Loureiro Girão Surrador, na qualidade de vice-presidente, e Glória Maria Silva Araújo, membro por inerência por exercer o cargo de chefe de Serviços, delega no Diretor a competência para:
+Nos termos das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo decreto-lei n.º 4/2015, de 7 de janeiro, e de acordo com o disposto nos artigos 36.º a 39.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de abril, na sua redacção actual, o conselho administrativo do Agrupamento de Escolas Dr. [nome], Aveiro, constituído por José Manuel da Silva Nunes, na qualidade de presidente, [nome], na qualidade de vice-presidente, e [nome], membro por inerência por exercer o cargo de chefe de Serviços, delega no Diretor a competência para:
 
 1 - Autorizar o pagamento de despesas.
 

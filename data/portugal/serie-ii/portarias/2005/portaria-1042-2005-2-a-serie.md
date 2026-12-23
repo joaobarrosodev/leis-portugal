@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Portaria n.º 1042/2005 (2.ª série)
 
-Portaria n.º 1042/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Armada que os candidatos licenciados em Medicina 7100305, Ricardo Moutinho Coentre, 7100405, Diogo Josué Costa Cabeleira Silva Cavalheiro, 7100505, Ana Filipa de Sousa Marques Novais Lopes, e 7100605 Luís Filipe Vasconcelos Farinha, sejam aumentados ao efectivo da Marinha e graduados no posto de subtenente a contar de 30 de Setembro de 2005, em harmonia com o disposto no n.º 4 do artigo 242.º do EMFAR, posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, e no n.º 23 da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, data a partir da qual lhes são devidos os respectivos vencimentos correspondentes ao 1.º escalão do posto de graduação, nos termos do n.º 2 do artigo 68.º e do n.º 2 do artigo 69.º do EMFAR.
+Portaria n.º 1042/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Armada que os candidatos licenciados em Medicina [número], [nome], [número], [nome], [número], [nome], e [número] [nome], sejam aumentados ao efectivo da Marinha e graduados no posto de subtenente a contar de 30 de Setembro de 2005, em harmonia com o disposto no n.º 4 do artigo 242.º do EMFAR, posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, e no n.º 23 da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, data a partir da qual lhes são devidos os respectivos vencimentos correspondentes ao 1.º escalão do posto de graduação, nos termos do n.º 2 do artigo 68.º e do n.º 2 do artigo 69.º do EMFAR.
 
 18 de Outubro de 2005. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

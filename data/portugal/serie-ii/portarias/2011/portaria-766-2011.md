@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2333080:por
 title: Portaria n.º 766/2011
 short_title: null
-summary: Ingresso no QP no quadro de infantaria do TEN RC NIM 00766002, Luís Branquinho
+summary: Ingresso no QP no quadro de infantaria do TEN RC NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por portaria de 03 de Outubro de 2011 de S. Ex.ª o Chefe do Estado-Maior do Exército, após Despacho de 03 de Outubro de 2011 de S. Ex.ª o Secretário de Estado Adjunto e da Defesa Nacional, exarado sobre Oficio da DGPRM ingressou no Quadro Permanente da Arma de infantaria no posto de alferes, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, o seguinte militar:
 
-Tenente RC aluno 00766002, Luís Filipe Ricardo Branquinho - 14,98
+Tenente RC aluno [número], [nome] - 14,98
 
 Este oficial conta a antiguidade no novo posto desde 01 de Outubro de 2011, data a partir da qual lhe é devido o respectivo vencimento, ficando integrado na primeira posição da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de Outubro.
 

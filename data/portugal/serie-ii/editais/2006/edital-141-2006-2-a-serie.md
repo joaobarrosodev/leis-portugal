@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 141/2006 (2.ª série)
 
-Edital n.º 141/2006 (2.ª série). - O Prof. Doutor António José Marques Guimarães Rodrigues, professor catedrático e reitor da Universidade do Minho, faz saber que, pelo prazo de 30 dias úteis contados desde o dia imediato àquele em que o presente edital for publicado no Diário da República, se abre concurso documental para o provimento de um lugar de professor catedrático, no grupo disciplinar de Matemática, da Escola de Ciências da Universidade do Minho.
+Edital n.º 141/2006 (2.ª série). - O Prof. [nome], professor catedrático e reitor da Universidade do Minho, faz saber que, pelo prazo de 30 dias úteis contados desde o dia imediato àquele em que o presente edital for publicado no Diário da República, se abre concurso documental para o provimento de um lugar de professor catedrático, no grupo disciplinar de Matemática, da Escola de Ciências da Universidade do Minho.
 
 Em conformidade com o disposto nos artigos 37.º, 39.º, 40.º, 42.º e 43.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, deverão observar-se as seguintes disposições:
 

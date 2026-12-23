@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Resolução n.º 1/2001 (2.ª série)
 
-Resolução n.º 1/2001 (2.ª série). - Processo n.º 156/2000. - Foi presente, para fiscalização prévia da Secção Regional do Tribunal de Contas dos Açores, o contrato adicional respeitante a trabalhos a mais, no âmbito da empreitada de construção da Residência de Estudantes em Angra do Heroísmo, celebrado a 26 de Junho de 2000, entre os Serviços de Acção Social da Universidade dos Açores e a empresa Jaime Ribeiro & Filhos, S. A., pelo preço de 24 868 787$00, acrescido de IVA.
+Resolução n.º 1/2001 (2.ª série). - Processo n.º 156/2000. - Foi presente, para fiscalização prévia da Secção Regional do Tribunal de Contas dos Açores, o contrato adicional respeitante a trabalhos a mais, no âmbito da empreitada de construção da Residência de Estudantes em Angra do Heroísmo, celebrado a 26 de Junho de 2000, entre os Serviços de Acção Social da Universidade dos Açores e a empresa [nome] & Filhos, S. A., pelo preço de 24 868 787$00, acrescido de IVA.
 
 1 - Os factos.
 
@@ -100,7 +102,7 @@ a) Em 29 de Maio de 2000, o fiscal da obra - ArquiAngra, Arquitectura e Engenhar
 
 "a) Trata-se, na generalidade, de trabalhos não detectáveis na fase do projecto face à existência de uma série de anexos, muitos deles em estado de ruína, que preenchiam praticamente a totalidade do terreno. Situação esta agravada quer pelo equipamento pesado, ainda existente, da antiga fábrica de tabaco, quer pela considerável quantidade de entulhos.
 
-b) imperioso o avanço imediato dos trabalhos contemplados nos pontos 1 a 8, inclusive, já que o seu retardamento poderá pôr em risco a estabilidade dos prédios contíguos pelas Ruas do Morrão e de Pêro Anes do Canto, bem como as alvenarias em pedra do corpo a manter;
+b) imperioso o avanço imediato dos trabalhos contemplados nos pontos 1 a 8, inclusive, já que o seu retardamento poderá pôr em risco a estabilidade dos prédios contíguos pelas Ruas do [nome], bem como as alvenarias em pedra do corpo a manter;
 
 c) Há a necessidade de, a muito curto prazo, iniciar os trabalhos designados nos pontos 9 a 11, pois, caso contrário, ter-se-á de proceder à suspensão da empreitada.
 
@@ -164,11 +166,11 @@ Emolumentos - 24 900$00.
 
 Notifique-se e publique-se no Diário da República, 2.ª série, e no Jornal Oficial.
 
-7 de Dezembro de 2000. - O Juiz Conselheiro, José Faustino de Sousa (relator). - O Assessor, Fernando Flor de Lima. - O Assessor, Carlos Bedo.
+7 de Dezembro de 2000. - O Juiz Conselheiro, [nome] (relator). - O Assessor, [nome]. - O Assessor, [nome].
 
 Fui presente.
 
-O Procurador-Geral-Adjunto, Manuel Mota Botelho.
+O Procurador-Geral-Adjunto, [nome].
 
 (nota 1) N.º 1 do artigo 45.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto, com a redacção dada pela [Lei n.º 87-B/98](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), de 31 de Dezembro.
 

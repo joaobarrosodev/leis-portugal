@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 21/2004 - AP. - Por deliberação dos conselhos de administração da Administração Regional de Saúde do Norte e da Administração Regional de Saúde de Lisboa e Vale do Tejo, respectivamente de 9 e de 29 de Outubro de 2003:
 
-Maria Rosa Conceição Moreira, enfermeira graduada do quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Setúbal, Centro de Saúde de São Sebastião - autorizada a transferência para idêntico lugar do quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde de Vila Real, Centro de Saúde de Valpaços.
+[nome], enfermeira graduada do quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Setúbal, Centro de Saúde de São Sebastião - autorizada a transferência para idêntico lugar do quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde de Vila Real, Centro de Saúde de Valpaços.
 
 26 de Novembro de 2003. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Teresa Sanches Pinto.

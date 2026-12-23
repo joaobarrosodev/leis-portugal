@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,24 +88,24 @@ validation:
 
 # Edital n.º 688/2002 (2.ª série)
 
-Edital n.º 688/2002 (2.ª série). - Luís de Jesus Santos Soares, professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de uma vaga de professor-coordenador do Instituto Superior de Engenharia na área científica de Física, grupo de disciplinas de Física Básica, aberto pelo edital n.º 391/2001 (2.ª série), publicado no Diário da República, 2.ª série, n.º 123, de 28 de Maio de 2001, é constituído por:
+Edital n.º 688/2002 (2.ª série). - [nome], professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de uma vaga de professor-coordenador do Instituto Superior de Engenharia na área científica de Física, grupo de disciplinas de Física Básica, aberto pelo edital n.º 391/2001 (2.ª série), publicado no Diário da República, 2.ª série, n.º 123, de 28 de Maio de 2001, é constituído por:
 
 Vogais:
 
-Manuel António Ribeiro Pereira de Barros, professor catedrático da Faculdade de Ciências da Universidade do Porto.
+[nome], professor catedrático da Faculdade de Ciências da Universidade do Porto.
 
-Luís Miguel Bernardo, professor associado da Faculdade de Ciências da Universidade do Porto.
+[nome], professor associado da Faculdade de Ciências da Universidade do Porto.
 
-Manuel Joaquim Baptista Fiolhais, professor associado com agregação da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+[nome], professor associado com agregação da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Lucília Maria Pessoa Tavares dos Santos, professora associada da Universidade de Aveiro.
+[nome], professora associada da Universidade de Aveiro.
 
-Etelvina de Matos Gomes, professora associada da Escola de Ciências da Universidade do Minho.
+[nome], professora associada da Escola de Ciências da Universidade do Minho.
 
-Paulo Jorge Ribeiro da Fonte, professor-coordenador do Instituto Superior de Engenharia, do Instituto Politécnico de Coimbra.
+[nome], professor-coordenador do Instituto Superior de Engenharia, do Instituto Politécnico de Coimbra.
 
-Armando da Silva Vieira, professor-coordenador do Instituto Superior de Engenharia, do Instituto Politécnico do Porto.
+[nome], professor-coordenador do Instituto Superior de Engenharia, do Instituto Politécnico do Porto.
 
-Rui Alberto Gonçalves da Silva, professor-coordenador do Instituto Superior de Engenharia, do Instituto Politécnico do Porto.
+[nome], professor-coordenador do Instituto Superior de Engenharia, do Instituto Politécnico do Porto.
 
 22 de Março de 2002. - O Presidente, Luís J. S. Soares.

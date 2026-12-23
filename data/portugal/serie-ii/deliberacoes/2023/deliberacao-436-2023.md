@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:212180903:por
 title: Deliberação n.º 436/2023
 short_title: null
-summary: Autoriza a consolidação da mobilidade na categoria e posição remuneratória à técnica superior Maria Inês Morais Carapinha,
-  no mapa de pessoal do Alto Comissariado para as Migrações, I. P.
+summary: Autoriza a consolidação da mobilidade na categoria e posição remuneratória à técnica superior [nome], no mapa de
+  pessoal do Alto Comissariado para as Migrações, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Consolidação da mobilidade
 
-Por despacho e nos termos do no artigo 99.º, [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, foi autorizada a consolidação da mobilidade na categoria e posição remuneratória, à Técnica Superior Maria Inês Morais Carapinha, no mapa de pessoal do Alto Comissariado para as Migrações, I. P., com efeitos a 01 de abril de 2023, tendo sido celebrado contrato de trabalho em funções públicas por tempo indeterminado.
+Por despacho e nos termos do no artigo 99.º, [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, foi autorizada a consolidação da mobilidade na categoria e posição remuneratória, à Técnica Superior [nome], no mapa de pessoal do Alto Comissariado para as Migrações, I. P., com efeitos a 01 de abril de 2023, tendo sido celebrado contrato de trabalho em funções públicas por tempo indeterminado.
 
 22-03-2023. - O Vogal do Conselho Diretivo, José Reis.
 

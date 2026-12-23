@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,22 +86,8 @@ validation:
 
 Declaração n.º 230/2000 (2.ª série). - Para os devidos efeitos se declara que o despacho n.º 13 114/2000, publicado no Diário da República, 2.ª série, n.º 147, de 28 de Junho de 2000, cujo original se encontra arquivado nesta Secretaria-Geral, saiu, por lapso, sem a publicação do currículo, pelo que a seguir se publica:
 
-"Nota curricular de Paulo Manuel Clemente Gonçalves
+"Nota curricular de [nome]
 
-1 - Licenciatura em Educação Física, ramo de Formação Educional, pela Universidade Técnica de Lisboa - Instituto Superior de Educação Física.
-
-2 - Nomeado, precedendo concurso, em comissão de serviço, através do despacho n.º 67/SEJ/2000, de 31 de Março, para o cargo de delegado regional de Leiria do Instituto Português da Juventude.
-
-3 - Nomeado, em comissão de serviço, através do despacho n.º 27/SEJ/96, de 9 de Julho, delegado regional de Leiria do Instituto Português da Juventude, cargo que desempenhou entre Julho de 1996 e Março de 2000.
-
-4 - Professor do quadro de nomeação definitiva da Escola Secundária Afonso Lopes Vieira, em Leiria, a partir de Agosto de 1993.
-
-5 - Professor equiparado a assistente do 1.º triénio na Escola Superior de Educação de Leiria no ano de 1991-1992.
-
-6 - Possuidor do estatuto de formador acreditado junto do conselho científico-pedagógico da formação contínua, ao abrigo do n.º 3 do artigo 31.º do regime jurídico da formação contínua de professores, para a área de prática e investigação pedagógica e didáctica, no domínio das didácticas específicas.
-
-7 - Frequência de diversas acções de formação, designadamente nas áreas da gestão administrativa e financeira, contabilidade pública, sistemas de informação, informática e Internet.
-
-8 - Frequência de seminários diversos, nomeadamente nas áreas de juventude e comportamentos de risco, saúde e sexualidade juvenil, associativismo e cidadania, tempos livres, emprego e formação profissional dos jovens."
+[…]
 
 11 de Julho de 2000. - O Secretário-Geral, Alexandre Figueiredo.

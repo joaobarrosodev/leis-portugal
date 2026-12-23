@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2610822:por
 title: Deliberação n.º 1269/2008
 short_title: null
-summary: Autorização da passagem ao regime de prestação de trabalho designado por semana de quatro dias de Dr.ª Margarida
-  Queirós Mota de Sousa Cruz, assistente graduada
+summary: Autorização da passagem ao regime de prestação de trabalho designado por semana de quatro dias de Dr.ª [nome], assistente
+  graduada
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Por deliberação do conselho de administração do CHMA, E. P. E., de 14 de Abril de 2008:
 
-Dr.ª Margarida Queirós Mota de Sousa Cruz, assistente graduada, foi autorizada, a seu pedido, a passagem ao regime de prestação de trabalho designado por semana de quatro dias, nos termos e ao abrigo do [Decreto-Lei n.º 325/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1999-434414), de 18 de Agosto, com efeitos a partir da data da deliberação.
+Dr.ª [nome], assistente graduada, foi autorizada, a seu pedido, a passagem ao regime de prestação de trabalho designado por semana de quatro dias, nos termos e ao abrigo do [Decreto-Lei n.º 325/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1999-434414), de 18 de Agosto, com efeitos a partir da data da deliberação.
 
 18 de Abril de 2008. - O Presidente do Conselho de Administração, José Maria Dias.

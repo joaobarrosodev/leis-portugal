@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Portaria n.º 573/2003 (2.ª série). - Por portaria de 16 de Abril de 2003 do general chefe do Estado-Maior do Exército, foi reconstituída a carreira, nos diferentes postos, por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto, conjugado com a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305), de 7 de Novembro, do seguinte militar:
 
-COR ADMIL (RES) 07337667, Manuel Carlos de Almeida Guerra Cerdeira.
+COR ADMIL (RES) [número], [nome].
 
 Com a aplicação da citada lei, compete-lhe a correcção da antiguidade conforme se indica:
 
@@ -113,7 +115,7 @@ Tenente-coronel, com a antiguidade de 1 de Janeiro de 1990;
 
 Coronel, com a antiguidade de 4 de Setembro de 1996.
 
-Fica intercalado na escala de antiguidade da sua arma à esquerda do então coronel de administração militar (50725711) Sérgio Parreira de Campos e à direita do coronel de administração militar (02234264) Luís Augusto Sequeira.
+Fica intercalado na escala de antiguidade da sua arma à esquerda do então coronel de administração militar ([número]) [nome] e à direita do coronel de administração militar ([número]) [nome].
 
 Transitou para a situação de reserva, por limite de idade, em 4 de Abril de 2003.
 

@@ -4,7 +4,7 @@ id: pt:dre:1276528:por
 title: Deliberação n.º 2108/2012
 short_title: null
 summary: Autorizada a nomeação como diretora do serviço de anestesiologia, em regime de substituição, da chefe de serviço
-  Luísa Maria Costa Elisiário
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 7 de novembro de 2012:
 
-Luísa Maria Costa Elisiário, Chefe de Serviço de Anestesiologia, nomeada em Comissão de Serviço como Diretora do Serviço de Anestesiologia, em regime de substituição, enquanto durar o impedimento legal do Diretor do Serviço de Anestesiologia, Emanuel Filipe Pires Ribeiro Cavaleiro Almeida. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], Chefe de Serviço de Anestesiologia, nomeada em Comissão de Serviço como Diretora do Serviço de Anestesiologia, em regime de substituição, enquanto durar o impedimento legal do Diretor do Serviço de Anestesiologia, [nome]. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de dezembro de 2012. - A Presidente do Conselho de Administração, Margarida Rebelo da Silveira.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Declaração n.º 39/2002 (2.ª série) - AP. - Entidade expropriante: Câmara Municipal de Torres Novas. - Processo: expropriação para execução da obra "passagem superior na linha do Norte - quilómetro 101,715 - Estação de Riachos". - Torna-se público que a Assembleia Municipal de Torres Novas, por deliberação tomada por unanimidade, na 2.ª reunião da sessão ordinária de 30 de Setembro de 2002, realizada em 7 de Outubro de 2002, a pedido da Câmara Municipal de Torres Novas, renovou a declaração de utilidade pública da expropriação, com carácter de urgência, proferida pelo Secretário de Estado do Estado do Ordenamento do Território e da Conservação da Natureza em despacho datado de 17 de Novembro de 1999, referente à parcela de terreno a seguir referenciada e identificada na planta em anexo.
 
-Parcela com a área de 7504 m2 a destacar do prédio inscrito na matriz predial rústica da freguesia de Riachos sob o artigo 14, da secção D, a favor de António Duarte Lopes e mulher.
+Parcela com a área de 7504 m2 a destacar do prédio inscrito na matriz predial rústica da freguesia de Riachos sob o artigo [número], da secção D, a favor de [nome] e mulher.
 
 A expropriação tem por fim a execução da obra "passagem superior da linha do Norte - quilómetro 101,715 - Estação de Riachos".
 

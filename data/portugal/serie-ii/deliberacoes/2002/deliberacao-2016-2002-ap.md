@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,30 +88,30 @@ Deliberação n.º 2016/2002 - AP. - Por deliberação de 4 de Setembro de 2002 
 
 Centro de Saúde de Barão do Corvo:
 
-Maria Amélia Mesquita Paulo - 23 de Setembro de 2002.
+[nome] - 23 de Setembro de 2002.
 
 Centro de Saúde de Gondomar:
 
-Madalena Conceição Ramos de Oliveira Santos - 18 de Setembro de 2002.
+[nome] - 18 de Setembro de 2002.
 
 Centro de Saúde de Modivas:
 
-Maria Celina Faria - 23 de Setembro de 2002.
+[nome] - 23 de Setembro de 2002.
 
-Maria Gabriela Moreira da Silva Pinto - 23 de Setembro de 2003.
+[nome] - 23 de Setembro de 2003.
 
 Centro de Saúde de Paredes:
 
-Gracinda Maria Azevedo Moreira - 23 de Setembro de 2002.
+[nome] - 23 de Setembro de 2002.
 
-Maria Laurinda de Sousa Carvalho - 23 de Setembro de 2003.
+[nome] - 23 de Setembro de 2003.
 
 Centro de Saúde de São Pedro da Cova:
 
-Maria Fernanda Almeida Moreira Marques - 23 de Setembro de 2002.
+[nome] - 23 de Setembro de 2002.
 
 Centro de Saúde de Valongo:
 
-Adelaide Conceição de Sousa Loureiro - 23 de Setembro de 2002.
+[nome] - 23 de Setembro de 2002.
 
 23 de Setembro de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

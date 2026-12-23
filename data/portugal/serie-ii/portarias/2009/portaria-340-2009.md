@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2040757:por
 title: Portaria n.º 340/2009
 short_title: null
-summary: Portaria de condecoração ao técnico profissional especialista principal Isildo Guedes dos Santos
+summary: Portaria de condecoração ao técnico profissional especialista principal [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ validation:
 
 # Portaria n.º 340/2009
 
-Atento o louvor concedido pelo director da Polícia Judiciária Militar ao técnico profissional especialista principal Isildo Guedes dos Santos, em 2 de Fevereiro de 2007;
+Atento o louvor concedido pelo director da Polícia Judiciária Militar ao técnico profissional especialista principal [nome], em 2 de Fevereiro de 2007;
 
-Considerando que os serviços prestados pelo técnico profissional especialista principal Isildo Guedes dos Santos satisfazem os requisitos expressos nos artigos 25.º, 26.º e n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro:
+Considerando que os serviços prestados pelo técnico profissional especialista principal [nome] satisfazem os requisitos expressos nos artigos 25.º, 26.º e n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro:
 
-Concedo, sob proposta do director da Polícia Judiciária Militar, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, atento o disposto nos artigos 25.º, 26.º e n.º 2 do artigo 27.º do mesmo diploma, a medalha da defesa nacional de 4.ª classe ao técnico profissional especialista principal Isildo Guedes dos Santos.
+Concedo, sob proposta do director da Polícia Judiciária Militar, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, atento o disposto nos artigos 25.º, 26.º e n.º 2 do artigo 27.º do mesmo diploma, a medalha da defesa nacional de 4.ª classe ao técnico profissional especialista principal [nome].
 
 4 de Novembro de 2008. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 740/2002 (2.ª série)
 
-Portaria n.º 740/2002 (2.ª série). - Manda o vice-almirante Chefe do Estado-Maior da Armada interino, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente os subtenentes da classe de fuzileiros em regime de contrato 9600497, Paulo Jorge dos Anjos Fragoso, 707596, Marlon Lima de Auxiliador, 9600297, Cláudio Miguel Nogueira Paredes, 9600597, Mauro Alexandre Patrício Dias, 9305697, Carlos César Soromenho da Silva, 9600197, Pedro Miguel Guerreiro Truiteiro Bouzon, e 804396, Gil Salvador Peso, que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, no artigo 56.º e na alínea a) do n.º 1 do artigo 60.º do mencionado Estatuto, a contar de 10 de Janeiro de 2002, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto.
+Portaria n.º 740/2002 (2.ª série). - Manda o vice-almirante Chefe do Estado-Maior da Armada interino, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente os subtenentes da classe de fuzileiros em regime de contrato [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], e [número], [nome], que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, no artigo 56.º e na alínea a) do n.º 1 do artigo 60.º do mencionado Estatuto, a contar de 10 de Janeiro de 2002, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto.
 
-Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9601395, segundo-tenente da classe de fuzileiros em regime de contrato Renato João Filipe Mendonça.
+Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], segundo-tenente da classe de fuzileiros em regime de contrato [nome].
 
 29 de Abril de 2002. - O Chefe do Estado-Maior da Armada, interino, Luís M. L. Mota e Silva, vice-almirante.

@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,7 +184,7 @@ b) Deve confiar em qualquer documento ou informação assinado por [...], com re
 
 a) Realização integral do pagamento do preço de aquisição das ações representativas do capital social da TAP, nos termos do n.º 3 do artigo 22.º do Caderno de Encargos e nos termos das Cláusulas [...] do Acordo de Venda Direta, provado através de quitação emitida pelo Beneficiário;
 
-b) A Long Stop Date, definida como [...] meses contados da data de assinatura do Acordo de Venda Direta, conforme a mesma possa ser objeto de extensão ao abrigo do Acordo de Venda Direta.
+b) A Long Stop [nome], definida como [...] meses contados da data de assinatura do Acordo de Venda Direta, conforme a mesma possa ser objeto de extensão ao abrigo do Acordo de Venda Direta.
 
 13 - A verificação da Data da Extinção não afetará as obrigações de pagamento do Garante emergentes de pedidos feitos pelo Beneficiário nos termos estabelecidos no n.º 4 supra.
 
@@ -232,7 +234,7 @@ Imposto do Selo no montante de [...] euros, previsto na Verba [...] da Tabela Ge
 
 (versão em língua inglesa)
 
-At the request of [...], [incorporated as a [...]], with registered office at [...], with a share capital of [...], registered with the Commercial Registry of [...] under the single commercial registration and legal entity number [...] (hereinafter referred to as “Company”), the Bank [...], with registered office at [...], with a share capital of [...], registered with the Commercial Registry of [...] under the single commercial registration and legal entity number [...] (hereinafter referred to as “Guarantor”), hereby grants an autonomous, unconditional, on first demand bank guarantee (hereinafter referred to as the “Guarantee”), in the context of the privatization process of the share capital of TAP - Transportes Aéreos Portugueses, S. A. (hereinafter referred to as “TAP”), pursuant to Decree-Law No. 92/2025, of 14 August, and the terms of reference (caderno de encargos) for the direct reference sale approved by Resolution of the Council of Ministers No. 141-B/2025, of 22 September (hereinafter referred to as the “Caderno de Encargos”), for the benefit of the Portuguese State, through the Entidade do Tesouro e Finanças, with registered office at Rua da Alfândega, n.º 5, 1st floor, parish of Santa Maria Maior, municipality and district of Lisbon (hereinafter referred to as the “Beneficiary”), under the following terms and conditions:
+At the request of [...], [incorporated as a [...]], with registered office at [...], with a share capital of [...], registered with the Commercial Registry of [...] under the single commercial registration and legal entity number [...] (hereinafter referred to as “Company”), the Bank [...], with registered office at [...], with a share capital of [...], registered with the Commercial Registry of [...] under the single commercial registration and legal entity number [...] (hereinafter referred to as “Guarantor”), hereby grants an autonomous, unconditional, on first demand bank guarantee (hereinafter referred to as the “Guarantee”), in the context of the privatization process of the share capital of TAP - Transportes Aéreos Portugueses, S. A. (hereinafter referred to as “TAP”), pursuant to Decree-Law No. 92/2025, of 14 August, and the terms of reference (caderno de encargos) for the direct reference sale approved by Resolution of the Council of Ministers No. 141-B/2025, of 22 September (hereinafter referred to as the “Caderno de Encargos”), for the benefit of the Portuguese State, through the Entidade do Tesouro e Finanças, with registered office at Rua [morada], 1st floor, parish of Santa Maria Maior, municipality and district of Lisbon (hereinafter referred to as the “Beneficiary”), under the following terms and conditions:
 
 1 - This Guarantee is granted pursuant to the agreement designated Agreement for the Direct Sale of the shares representing 44.9 % of the share capital of TAP, entered into on this date between the Company and the Beneficiary (hereinafter referred to as the “Agreement for the Direct Sale”), to secure the fulfilment of the obligation to pay the acquisition price for the shares representing the share capital of TAP, in accordance with Article 22(2) of the Caderno de Encargos, and the Guarantor undertakes, as its own obligation, to assure the due and punctual payment of the amount due by the Company to the Beneficiary resulting from the Company’s payment obligation under Clauses [...] of the Agreement for the Direct Sale.
 
@@ -240,7 +242,7 @@ At the request of [...], [incorporated as a [...]], with registered office at [.
 
 3 - The Guarantor definitively and unconditionally accepts that it shall not be entitled to assess or allege, under any circumstance, the legality, merit or any other underlying circumstance of the demands of payment made or their compliance with the Agreement for the Direct Sale, or the reasons or claimed basis, expressly waiving with no reserves the benefit of prior excusio of the Company, the right to challenge the validity, legality or merit of the demands made and the payments the Guarantor performs hereunder, as well as any defenses or exceptions which might be available to it under articles 637 et seq. of the Portuguese Civil Code. The Guarantor must, consequently, perform the payments demanded by the Beneficiary, regardless of consent or agreement of the Company, (the consultation of whom as regards such consent or agreement is, in any event, prohibited), within the time periods and conditions provided for herein, and the Guarantor further undertakes to refrain from claiming any reasons or causes which prevent, hinder or, by any means, alter the obligations of the Guarantor hereunder.
 
-4 - The demands which the Beneficiary may address to the Guarantor hereunder shall be sent by registered mail with proof of receipt, by protocol mail or by email with acknowledgment receipt to the Guarantor’s contact details specified below in number 15, together with a statement by the Beneficiary expressly referring that the Company has not paid the acquisition price for the shares representing the share capital of TAP. The demands made pursuant to this Guarantee shall be received by the Guarantor until the end of the fifteenth day after the Termination Date (as defined in number 12 below).
+4 - The demands which the Beneficiary may address to the Guarantor hereunder shall be sent by registered mail with proof of receipt, by protocol mail or by email with acknowledgment receipt to the Guarantor’s contact details specified below in number 15, together with a statement by the Beneficiary expressly referring that the Company has not paid the acquisition price for the shares representing the share capital of TAP. The demands made pursuant to this Guarantee shall be received by the Guarantor until the end of the fifteenth day after the [nome] (as defined in number 12 below).
 
 5 - Payments hereunder by the Guarantor shall be made through wire transfer to the bank account indicated in the Beneficiary’s demand, with a value date of no later than 5 (five) business days after reception of each payment demand by the Beneficiary under the terms of the previous number, in Euros, no set-off or claim by the Company or the Guarantor being allowed towards or against the Beneficiary and the Guarantor will not be entitled to claim any defense or exception which the Company may have against the Beneficiary. In the event of failure to comply with the payment deadline set out in this number, default interest is due and shall accrue at the statutory rate, from the day following the expiry of the said deadline until the date of effective and full payment.
 
@@ -258,17 +260,17 @@ At the request of [...], [incorporated as a [...]], with registered office at [.
 
 10 - If any provision herein is ruled invalid or ineffective, the remaining provisions shall remain valid with any necessary amendments.
 
-11 - This Guarantee is an on first demand guarantee and shall remain in force until the Termination Date (as defined in number 12 below), regardless of the non-payment of any amounts, discharge of any premiums or expenses due to the Guarantor, winding up or dissolution of the Company, appointment of an insolvency administrator or judicial agent for the sale of any or part of the Company’s assets, any judgment declaring the Company’s insolvency.
+11 - This Guarantee is an on first demand guarantee and shall remain in force until the [nome] (as defined in number 12 below), regardless of the non-payment of any amounts, discharge of any premiums or expenses due to the Guarantor, winding up or dissolution of the Company, appointment of an insolvency administrator or judicial agent for the sale of any or part of the Company’s assets, any judgment declaring the Company’s insolvency.
 
-12 - This Guarantee remains in force, in accordance with Article 22 of the Caderno de Encargos, until the occurrence of the earlier of the following events (the “Termination Date”):
+12 - This Guarantee remains in force, in accordance with Article 22 of the Caderno de Encargos, until the occurrence of the earlier of the following events (the “[nome]”):
 
 (a) Payment in full of the acquisition price for the shares representing the share capital of TAP, pursuant to Article 22(3) of the Caderno de Encargos and Clauses [...] of the Agreement for the Direct Sale, which shall be evidenced through discharge receipt (recibo de quitação) issued by the Beneficiary;
 
-(b) The Long Stop Date, defined as [...] months from the date of execution of the Agreement for the Direct Sale, as the same may be extended under the Agreement for the Direct Sale.
+(b) The Long Stop [nome], defined as [...] months from the date of execution of the Agreement for the Direct Sale, as the same may be extended under the Agreement for the Direct Sale.
 
-13 - The occurrence of the Termination Date shall not affect the payment obligations of the Guarantor arising from demands made by the Beneficiary in accordance with the terms set out in number 4 above.
+13 - The occurrence of the [nome] shall not affect the payment obligations of the Guarantor arising from demands made by the Beneficiary in accordance with the terms set out in number 4 above.
 
-14 - After elapsing 15 (fifteen) days following the Termination Date or once the total secured amount is paid in accordance herewith, the Beneficiary shall immediately return the relevant original to the Guarantor with simultaneous notice to the Company.
+14 - After elapsing 15 (fifteen) days following the [nome] or once the total secured amount is paid in accordance herewith, the Beneficiary shall immediately return the relevant original to the Guarantor with simultaneous notice to the Company.
 
 15 - Notices and communications under this Guarantee, such as any demands for payment under the same shall be presented or sent to the following addresses:
 
@@ -304,12 +306,12 @@ Att: [...]
 
 24 - This Guarantee shall enter into force on the date of its issuance.
 
-(Place and Date)
+(Place and [nome])
 
 The Bank
 
 [certified signatures with the necessary capacity and powers]
 
-Stamp duty in the amount of [...] €, provided for in Verba [...] of the General Stamp Duty Table paid within the legal terms.
+Stamp duty in the amount of [...] €, provided for in Verba [...] of the General [nome] paid within the legal terms.
 
 320026651

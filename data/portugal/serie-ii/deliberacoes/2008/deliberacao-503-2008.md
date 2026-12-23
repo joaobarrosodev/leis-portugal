@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1038739:por
 title: Deliberação n.º 503/2008
 short_title: null
-summary: Nomeação de Zélia Tavares de Pinho como técnica de 1.ª classe de análises clínicas e saúde pública
+summary: Nomeação de [nome] como técnica de 1.ª classe de análises clínicas e saúde pública
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberações do Conselho de Administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E.P.E., de 07/02/2008:
 
-Zélia Tavares de Pinho - nomeada Técnica de 1ª Classe de Análises Clínicas e Saúde Pública com efeitos a 07/02/2008.
+[nome] - nomeada Técnica de 1ª Classe de Análises Clínicas e Saúde Pública com efeitos a 07/02/2008.
 
 11 de Fevereiro de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

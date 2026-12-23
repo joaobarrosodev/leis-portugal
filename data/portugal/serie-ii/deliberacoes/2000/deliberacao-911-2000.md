@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 911/2000. - Por deliberação de 12 de Junho de 2000 do conselho directivo desta instituição e por despacho de 23 de Junho de 2000 da directora regional do Ambiente - Algarve:
 
-Petra Isadora da Silva Ricardo, operadora de reprografia do quadro de pessoal da Direcção Regional do Ambiente, autorizada a sua transferência para o quadro de pessoal deste Centro Regional, nos termos do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com a mesma categoria, considerando-se exonerada do lugar anterior à data da aceitação.
+[nome], operadora de reprografia do quadro de pessoal da Direcção Regional do Ambiente, autorizada a sua transferência para o quadro de pessoal deste Centro Regional, nos termos do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com a mesma categoria, considerando-se exonerada do lugar anterior à data da aceitação.
 
 5 de Julho de 2000. - Pelo Conselho Directivo, o Vogal, Jorge Manuel do Nascimento Botelho.

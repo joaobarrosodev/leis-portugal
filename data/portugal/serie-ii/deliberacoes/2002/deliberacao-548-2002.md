@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,14 +92,14 @@ validation:
 
 # Deliberação n.º 548/2002
 
-Deliberação n.º 548/2002. - Por deliberação do conselho de administração deste Centro Hospitalar de 14 de Março de 2002, foi devidamente homologada a comissão de avaliação que irá efectuar a avaliação curricular da assistente de pediatria médica Dr.ª Anabela Bicho Nunes, nos termos e para os efeitos previstos na alínea b) do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção que lhe foi dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho:
+Deliberação n.º 548/2002. - Por deliberação do conselho de administração deste Centro Hospitalar de 14 de Março de 2002, foi devidamente homologada a comissão de avaliação que irá efectuar a avaliação curricular da assistente de pediatria médica Dr.ª [nome], nos termos e para os efeitos previstos na alínea b) do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção que lhe foi dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho:
 
-Presidente - Dr.ª Maria Bernardete Abreu Freire Diogo Mendes Santos - chefe do Serviço de Pediatria Médica do Centro Hospitalar das Caldas da Rainha.
+Presidente - Dr.ª [nome] - chefe do Serviço de Pediatria Médica do Centro Hospitalar das Caldas da Rainha.
 
 Vogais efectivos:
 
-Dr.ª Maria de Lurdes Venceslau Costa - assistente graduada de pediatria médica do Centro Hospitalar das Caldas da Rainha;
+Dr.ª [nome] - assistente graduada de pediatria médica do Centro Hospitalar das Caldas da Rainha;
 
-Dr.ª Helena Maria Amaral Almeida - assistente graduada de pediatria médica do Centro Hospitalar das Caldas da Rainha.
+Dr.ª [nome] - assistente graduada de pediatria médica do Centro Hospitalar das Caldas da Rainha.
 
 19 de Março de 2002. - A Administradora-Delegada, Maria do Rosário S. Sabino.

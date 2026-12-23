@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2829/2009
 
-Por ter saído com inexactidão o anexo ao aviso n.º 13 000-C/2009, publicado no Diário da República, 2.ª série, n.º 140, de 22 de Julho de 2009, referente a procedimento concursal comum de recrutamento para ocupação de postos de trabalho em regime de contrato de trabalho em funções públicas por tempo indeterminado para carreira e categoria de assistente operacional, rectifica-se que onde se lê «Anexo - Postos de trabalho a preencher - Código 161238 - Agrupamento de Escolas de Arganil - Bairro do Sobreiral, 3300-122 Arganil - Carreira e categoria de assistente operacional - Funções inerentes à antiga categoria de auxiliares de acção educativa - 1» deve ler-se «Anexo - Postos de trabalho a preencher - Código 161238 - Agrupamento de Escolas de Arganil - Bairro do Sobreiral, 3300-426 Arganil - Carreira e categoria de assistente operacional - Funções inerentes à antiga categoria de auxiliares de acção educativa - 2» e onde se lê «Anexo - Postos de trabalho a preencher - Código 161780 - Agrupamento de Escolas de S. Pedro do Sul - Avenida Dr. Sá Carneiro, 3660-426 São Pedro do Sul - Carreira e categoria de assistente operacional - Funções inerentes à antiga categoria de auxiliares de acção educativa - 4» deve ler-se «Anexo - Postos de trabalho a preencher - Código 161780 - Agrupamento de Escolas de S. Pedro do Sul - Avenida do Dr. Sá Carneiro, 3660-426 São Pedro do Sul - Carreira e categoria de assistente operacional - Funções inerentes à antiga categoria de auxiliares de acção educativa - 5». Procede-se à republicação integral do anexo do aviso n.º 13 000-C/2009, publicado no Diário da República, 2.ª série, n.º 140, de 22 de Julho de 2009.
+Por ter saído com inexactidão o anexo ao aviso n.º 13 000-C/2009, publicado no Diário da República, 2.ª série, n.º 140, de 22 de Julho de 2009, referente a procedimento concursal comum de recrutamento para ocupação de postos de trabalho em regime de contrato de trabalho em funções públicas por tempo indeterminado para carreira e categoria de assistente operacional, rectifica-se que onde se lê «Anexo - Postos de trabalho a preencher - Código 161238 - Agrupamento de Escolas de Arganil - Bairro [morada]-122 Arganil - Carreira e categoria de assistente operacional - Funções inerentes à antiga categoria de auxiliares de acção educativa - 1» deve ler-se «Anexo - Postos de trabalho a preencher - Código 161238 - Agrupamento de Escolas de Arganil - Bairro [morada]-426 Arganil - Carreira e categoria de assistente operacional - Funções inerentes à antiga categoria de auxiliares de acção educativa - 2» e onde se lê «Anexo - Postos de trabalho a preencher - Código 161780 - Agrupamento de Escolas de S. Pedro do Sul - Avenida Dr. Sá Carneiro, 3660-426 São Pedro do Sul - Carreira e categoria de assistente operacional - Funções inerentes à antiga categoria de auxiliares de acção educativa - 4» deve ler-se «Anexo - Postos de trabalho a preencher - Código 161780 - Agrupamento de Escolas de S. Pedro do Sul - Avenida do Dr. Sá Carneiro, 3660-426 São Pedro do Sul - Carreira e categoria de assistente operacional - Funções inerentes à antiga categoria de auxiliares de acção educativa - 5». Procede-se à republicação integral do anexo do aviso n.º 13 000-C/2009, publicado no Diário da República, 2.ª série, n.º 140, de 22 de Julho de 2009.
 
 31 de Julho de 2009. - A Directora Regional, Engrácia da Luz Rebelo da Fonseca e Castro.
 

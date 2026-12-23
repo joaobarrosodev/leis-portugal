@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 955/2000 - AP. - Por deliberação do conselho de administração de 20 de Março de 2000:
 
-Licenciado Luís Lallemant Pinto Figueiredo, chefe de serviço de oftalmologia do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - autorizada a passagem ao regime de dedicação exclusiva com horário acrescido de 42 horas semanais, com efeitos a 1 de Maio de 2000.
+Licenciado [nome], chefe de serviço de oftalmologia do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - autorizada a passagem ao regime de dedicação exclusiva com horário acrescido de 42 horas semanais, com efeitos a 1 de Maio de 2000.
 
 22 de Maio de 2000. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

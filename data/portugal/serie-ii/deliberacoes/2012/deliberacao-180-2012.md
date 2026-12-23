@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -139,11 +141,11 @@ validation:
 
 # Deliberação n.º 180/2012
 
-Nos termos dos n.os 1 e 2 do artigo 35.º e dos artigos 36.º e 37.º do Código do Procedimento Administrativo e no âmbito das competências referidas na alínea a) do n.º 2 do artigo 3.º do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de maio, do n.º 4 do artigo 5.º do mesmo diploma legal, bem como o uso das competências conferidas pelo artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com a nova redação do [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de abril, artigo 3.º do [Decreto-Lei n.º 40/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2011-278762), de 22 de março, artigos 109.º e 110.º do Código dos Contratos Públicos aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, o Conselho Diretivo delibera delegar nos diretores executivos dos agrupamentos de centros de saúde do SNS da área da Administração Regional de Saúde do Alentejo, ACES Alentejo Central I - Dr. José Manuel Pimentão Evaristo, ACES Alentejo Central II -
+Nos termos dos n.os 1 e 2 do artigo 35.º e dos artigos 36.º e 37.º do Código do Procedimento Administrativo e no âmbito das competências referidas na alínea a) do n.º 2 do artigo 3.º do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de maio, do n.º 4 do artigo 5.º do mesmo diploma legal, bem como o uso das competências conferidas pelo artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com a nova redação do [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de abril, artigo 3.º do [Decreto-Lei n.º 40/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2011-278762), de 22 de março, artigos 109.º e 110.º do Código dos Contratos Públicos aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, o Conselho Diretivo delibera delegar nos diretores executivos dos agrupamentos de centros de saúde do SNS da área da Administração Regional de Saúde do Alentejo, ACES Alentejo Central I - Dr. [nome], ACES Alentejo Central II -
 
-Dr. Martinho Manuel de Jesus Vieira, ACES Alentejo Litoral -
+Dr. [nome], ACES Alentejo Litoral -
 
-Dr. Paulo Jorge Espiga Alexandre, as competências para a prática dos seguintes atos no âmbito das respetivas unidades de saúde:
+Dr. [nome], as competências para a prática dos seguintes atos no âmbito das respetivas unidades de saúde:
 
 No âmbito da gestão dos recursos humanos do respetivo agrupamento de centros de saúde (ACES):
 

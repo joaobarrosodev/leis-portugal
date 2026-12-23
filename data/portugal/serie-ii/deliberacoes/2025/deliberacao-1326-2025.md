@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:940847890:por
 title: Deliberação n.º 1326/2025
 short_title: null
-summary: Designa Mónica Alexandra Antunes Martins para exercer funções de consultora na estrutura de missão Programa Temático
-  Inovação e Transição Digital ― COMPETE 2030.
+summary: Designa [nome] para exercer funções de consultora na estrutura de missão Programa Temático Inovação e Transição Digital
+  ― COMPETE 2030.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Considerando ainda que o Mapa II da [Resolução do Conselho de Ministros n.º 1
 
 Nestes termos e em conformidade com o disposto no artigo 14.º e no n.º 4 do artigo 13.º, ambos do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro na redação atual, na alínea d) do n.º 17 da [Resolução do Conselho de Ministros n.º 14/2023](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/14-2023-207272802), de 10 de fevereiro, na sua redação atual e na alínea a) do n.º 1 do artigo 9.º da Lei Geral do Trabalho em Funções Públicas (LTFP), em cumprimento dos limites definidos nos n.os16 e 19 da [Resolução do Conselho de Ministros n.º 14/2023](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/14-2023-207272802), de 10 de fevereiro, alterada pela [Resolução do Conselho de Ministros n.º 83/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/83-2024-870515826), de 2 de julho, é designada em regime de comissão de serviço, como consultora do COMPETE 2030, por evidenciar a experiência profissional, competência técnica, aptidão e formação adequada para o perfil pretendido, pelo período de 2 anos eventualmente renováveis por períodos de igual duração e até ao encerramento do programa, conforme nota curricular em anexo:
 
-Mónica Alexandra Antunes Martins, com o nível remuneratório 44 da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada, com efeitos a partir de 15 de setembro de 2025.
+[nome], com o nível remuneratório 44 da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada, com efeitos a partir de 15 de setembro de 2025.
 
 A presente deliberação deve ser objeto de divulgação no Diário da República.
 
@@ -115,28 +117,8 @@ Deliberada pela Comissão Diretiva, em reunião datada de 12 de julho de 2025.
 
 04-10-2025. - A Presidente da Comissão Diretiva, Maria Alexandra dos Santos Vilela.
 
-## ANEXO — Nota curricular de Mónica Alexandra Antunes Martins
+## ANEXO — Nota curricular de [nome]
 
-1 - Dados pessoais:
-
-Nome: Mónica Alexandra Antunes Martins;
-
-Data de Nascimento: [data].
-
-2 - Habilitações académicas:
-
-2008 - Licenciatura em Engenharia do Ambiente pelo Instituto Politécnico de Leiria.
-
-3 - Atividade Profissional:
-
-Desde janeiro de 2024 - ADENE, Agência para a Energia - Técnica especialista, apoio e desenvolvimento de metodologia de gestão de projetos e processos; apoio na definição e implementação de metodologia de gestão de risco e compliance, com foco na gestão de corrupção; acompanhamento e monitorização dos controlos internos no âmbito da cibersegurança.
-
-De janeiro de 2023 a dezembro de 2024: ADENE, Agência para a Energia - Técnica especialista, acompanhamento das necessidades a nível estratégico e regulamentar, nomeadamente eficiência energética, eficiência hídrica e mobilidade; apoio a elaboração de instrumentos de gestão; apoio ao desenvolvimento de ferramentas de monitorização de atividades e resultados; apoio ao desenho e a operacionalização de instrumentos de política pública.
-
-De julho de 2018 a dezembro de 2022: Lipronerg, Projeto e Consultoria Energética - Gestora de projeto e consultora técnica nas áreas de energia, sustentabilidade e ambiente; instrução de processos de candidatura a financiamentos; elaboração de dossiers técnicos no âmbito de procedimentos de contratação pública; coordenação de projeto de especialidades de engenharia para edifícios; planeamento e análise de indicadores de produção; elaboração de propostas comerciais.
-
-De fevereiro de 2011 a julho de 2018: MédioTejo21 - Agência Regional de Energia e Ambiente do Médio Tejo e Pinhal Interior Sul - Gestora de projeto nas áreas energia, sustentabilidade e ambiente; elaboração de propostas; apoio na elaboração de candidaturas no âmbito do PT2020 na área de energia e sustentabilidade; articulação com associados públicos e privados.
-
-2008-2011 - Formadora de cursos técnicos nas áreas de ambiente e gestão de projetos.
+[…]
 
 319653285

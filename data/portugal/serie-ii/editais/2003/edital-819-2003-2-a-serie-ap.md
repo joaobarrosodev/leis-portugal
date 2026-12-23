@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Edital n.º 819/2003 (2.ª série) - AP. - Armindo Telmo Antunes Ferreira, presidente da Câmara Municipal de Vouzela:
 
-Torna público, nos termos e para efeitos do disposto nos artigos 74.º e 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que, por deliberação da Câmara Municipal de Vouzela de 21 de Fevereiro de 2002, foi decidido dar início ao processo de elaboração do Plano de Pormenor de Campia - Zona Envolvente do Cabeço da Pereira, sito na freguesia de Campia, estipulando para o efeito o prazo de dois anos para a sua elaboração.
+Torna público, nos termos e para efeitos do disposto nos artigos 74.º e 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que, por deliberação da Câmara Municipal de Vouzela de 21 de Fevereiro de 2002, foi decidido dar início ao processo de elaboração do Plano de Pormenor de Campia - Zona Envolvente do [nome], sito na freguesia de Campia, estipulando para o efeito o prazo de dois anos para a sua elaboração.
 
 Os cidadãos interessados dispõem de um prazo de 30 dias, a partir do 15.º dia após a publicação do presente aviso, para a formulação de sugestões, bem como a apresentação de informações sobre quaisquer questões que entendam dever ser consideradas no âmbito da elaboração do Plano.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Ana Marisa de Sousa Martins Saturnino, Vereadora do Pelouro dos Recursos Humanos
 
 Pela Associação Sindical:
 
-Alcides Manuel Pacheco Rocha Teles, Carlos Alberto Santos e José Luís Palma Contente, em Representação do STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas, na qualidade de mandatários e membros da direção;
+[nome], [nome], em Representação do STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas, na qualidade de mandatários e membros da direção;
 
 doravante designadas partes, quando referidas conjuntamente.
 
@@ -634,11 +636,11 @@ Ana Marisa de Sousa Martins Saturnino, Vereadora do Pelouro dos Recursos Humanos
 
 Pela Associação Sindical:
 
-Alcides Manuel Pacheco Rocha Teles, na qualidade de Mandatário e Membro da Direção, em representação do STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas.
+[nome], na qualidade de Mandatário e Membro da Direção, em representação do STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas.
 
-Carlos Alberto Santos, na qualidade de Mandatário e Membro da Direção, em representação do STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas.
+[nome], na qualidade de Mandatário e Membro da Direção, em representação do STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas.
 
-José Luís Palma Contente, na qualidade de Mandatário e Membro da Direção, em representação do STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas.
+[nome], na qualidade de Mandatário e Membro da Direção, em representação do STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas.
 
 Depositado em 9 de novembro de 2022, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 47/2022, a fl. 40 do Livro n.º 3.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 431/2025/2
 
-Por ter saído com inexatidão o [Despacho (extrato) n.º 4351/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/4351-2025-914156759), publicado no Diário da República, 2.ª série, n.º 69, de 8 de abril de 2025, onde se lê «dou posse do cargo de diretor adjunto do Agrupamento, ao professor do quadro de agrupamento de nomeação definitiva, João Pedro Costa Arraiolos.» deve ler-se «dou posse no cargo de adjunto da diretora, ao professor do quadro, nomeação definitiva, João Pedro Costa Arraiolos.».
+Por ter saído com inexatidão o [Despacho (extrato) n.º 4351/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/4351-2025-914156759), publicado no Diário da República, 2.ª série, n.º 69, de 8 de abril de 2025, onde se lê «dou posse do cargo de diretor adjunto do Agrupamento, ao professor do quadro de agrupamento de nomeação definitiva, [nome].» deve ler-se «dou posse no cargo de adjunto da diretora, ao professor do quadro, nomeação definitiva, [nome].».
 
 22 de abril de 2025. - A Diretora do Agrupamento, Isabel Maria Fernandes da Silva.
 

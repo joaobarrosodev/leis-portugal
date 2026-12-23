@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1339,7 +1341,7 @@ Sede: Rua Dr. Francisco Pissarra de Matos, n.º 21, r/c.
 
 Telecópia: +351 271 221 955
 
-Telefone: +351 271 225 317
+Telefone: +[número]
 
 Endereço eletrónico: geral.advt@adp.pt
 
@@ -1452,7 +1454,7 @@ Tabela 1 - Valores dos parâmetros característicos das águas residuais urbanas
 | Condutividade | µS/cm | 1000 |
 | Coliformes fecais | NMP /100 ml | 10 8 |
 
-(1) Valores de referência adaptados de Metcalf and Eddy, Wastewater Treatment and Reuse 5th Edition, e Marcus von Sperling, Wastewater characteristics, treatment and disposal, IWA Publishing.
+(1) Valores de referência adaptados de Metcalf and Eddy, Wastewater Treatment and Reuse 5th Edition, e [nome], Wastewater characteristics, treatment and disposal, IWA Publishing.
 
 (2) Por motivos relacionados com a infiltração de cloretos na rede de drenagem municipal, admite-se, para efeitos de caracterização de uma água residual urbana, que esta concentração possa ser superior ao valor indicado, desde que não seja ultrapassado o VLE constante da tabela 1 do apêndice 3 ao presente regulamento.
 

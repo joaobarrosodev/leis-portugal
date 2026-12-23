@@ -4,7 +4,7 @@ id: pt:dre:910149533:por
 title: Deliberação n.º 344/2025
 short_title: null
 summary: Contratação, na carreira de enfermagem, para um posto de trabalho na categoria de enfermeira-gestora, da enfermeira
-  Cláudia Fernanda Vieira da Costa Fagundes.
+  [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 344/2025
 
-Por Deliberação do Conselho de Administração da Unidade Local de Saúde do Tâmega e Sousa, E. P. E., de 12 de setembro de 2024, foi celebrado Contrato Individual de trabalho para a categoria de enfermeira Gestora, da carreira de enfermagem, do mapa de pessoal do Centro Hospitalar Tâmega e Sousa, E. P. E., a enfermeira especialista Cláudia Fernanda Vieira da Costa Fagundes, ficando exonerada da categoria anterior.
+Por Deliberação do Conselho de Administração da Unidade Local de Saúde do Tâmega e Sousa, E. P. E., de 12 de setembro de 2024, foi celebrado Contrato Individual de trabalho para a categoria de enfermeira Gestora, da carreira de enfermagem, do mapa de pessoal do Centro Hospitalar Tâmega e Sousa, E. P. E., a enfermeira especialista [nome], ficando exonerada da categoria anterior.
 
 20 de fevereiro de 2025. - O Presidente do Conselho de Administração, Dr. Henrique Capelas.
 

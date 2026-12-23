@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 248/2002
 
-Deliberação n.º 248/2002. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento deliberou, ao abrigo do disposto no artigo 110.º, n.º 1, do Código do Procedimento Administrativo, conjugado com o artigo 13.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual, deferir o pedido formulado pela empresa Laboratórios Galderma, S. A., de harmonização das datas de autorização de introdução no mercado dos medicamentos Efficort Creme Hidrofílico(marca registada), creme, 1,27 mg/g, e Efficort Creme Lipofílico(marca registada), creme, 1,27 mg/g, AIM de 4 de Agosto de 1999, que consiste na renúncia a parte do prazo de validade de cada uma daquelas autorizações. Em conformidade, a autorização de introdução no mercado dos medicamentos indicados será válida até 16 de Janeiro de 2004, devendo a empresa Laboratórios Galderma, S. A., requerer a sua renovação, nos termos do artigo 13.º citado, até 16 de Outubro de 2003, sob pena de caducidade.
+Deliberação n.º 248/2002. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento deliberou, ao abrigo do disposto no artigo 110.º, n.º 1, do Código do Procedimento Administrativo, conjugado com o artigo 13.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual, deferir o pedido formulado pela empresa Laboratórios Galderma, S. A., de harmonização das datas de autorização de introdução no mercado dos medicamentos [nome](marca registada), creme, 1,27 mg/g, e [nome](marca registada), creme, 1,27 mg/g, AIM de 4 de Agosto de 1999, que consiste na renúncia a parte do prazo de validade de cada uma daquelas autorizações. Em conformidade, a autorização de introdução no mercado dos medicamentos indicados será válida até 16 de Janeiro de 2004, devendo a empresa Laboratórios Galderma, S. A., requerer a sua renovação, nos termos do artigo 13.º citado, até 16 de Outubro de 2003, sob pena de caducidade.
 
-25 de Fevereiro de 2002. - Pelo Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, Vogal.
+25 de Fevereiro de 2002. - Pelo Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - [nome], Vogal.

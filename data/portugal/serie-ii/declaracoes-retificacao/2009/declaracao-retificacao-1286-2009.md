@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1286/2009
 
-Para os devidos efeitos se rectifica que no [Edital n.º 136/2009](https://diariodarepublica.pt/dr/detalhe/edital/136-2009-3184684), publicado no Diário da República, 2.ª série, n.º 23, de 3 de Fevereiro de 2009, relativo à abertura de concurso de Professor Catedrático para o Departamento de Geologia da Faculdade de Ciências da Universidade do Porto, na página 4956, no que diz respeito à constituição do júri, onde se lê "Professor Doutor José Eduardo Ferreira da Silva - Professor Catedrático da Universidade de Aveiro" deve ler-se "Professor Doutor Eduardo Anselmo Ferreira da Silva - Professor Catedrático do Departamento de Geociências da Universidade de Aveiro".
+Para os devidos efeitos se rectifica que no [Edital n.º 136/2009](https://diariodarepublica.pt/dr/detalhe/edital/136-2009-3184684), publicado no Diário da República, 2.ª série, n.º 23, de 3 de Fevereiro de 2009, relativo à abertura de concurso de Professor Catedrático para o Departamento de Geologia da Faculdade de Ciências da Universidade do Porto, na página 4956, no que diz respeito à constituição do júri, onde se lê "Professor Doutor [nome] - Professor Catedrático da Universidade de Aveiro" deve ler-se "Professor Doutor [nome] - Professor Catedrático do Departamento de Geociências da Universidade de Aveiro".
 
 12 de Maio de 2009. - O Reitor, José Carlos Diogo Marques dos Santos.
 

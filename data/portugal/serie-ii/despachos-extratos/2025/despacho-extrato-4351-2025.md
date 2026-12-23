@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:914156759:por
 title: Despacho (extrato) n.º 4351/2025
 short_title: null
-summary: Nomeação no cargo de diretor adjunto da diretora do Agrupamento de Escolas de José Relvas, Alpiarça.
+summary: Nomeação no cargo de diretor adjunto da diretora do Agrupamento de Escolas de [nome], Alpiarça.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Tomada de posse
 
-Ao primeiro dia de setembro de dois mil e vinte e três, eu, Isabel Maria Fernandes da Silva, Diretora do Agrupamento de Escolas de José Relvas - Alpiarça, nos termos do n.º 3 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, alterado pelo [Decreto-Lei n.º 224/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-2009-489733), de 11 de setembro e pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, dou posse do cargo de Diretor Adjunto do Agrupamento, ao Professor do Quadro de Agrupamento de Nomeação Definitiva, João Pedro Costa Arraiolos.
+Ao primeiro dia de setembro de dois mil e vinte e três, eu, [nome], Diretora do Agrupamento de Escolas de [nome] - Alpiarça, nos termos do n.º 3 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, alterado pelo [Decreto-Lei n.º 224/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-2009-489733), de 11 de setembro e pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, dou posse do cargo de Diretor Adjunto do Agrupamento, ao Professor do Quadro de Agrupamento de Nomeação Definitiva, [nome].
 
 Nada mais havendo a tratar, foi lavrada a presente ata que, depois de lida e aprovada, vai ser assinada por mim e pelo Professor Adjunto.
 

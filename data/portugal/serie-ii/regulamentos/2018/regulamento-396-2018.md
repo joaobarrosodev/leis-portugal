@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -407,13 +409,13 @@ Os Serviços de Documentação e Biblioteca Digital do IPB procedem ao depósito
 
 Os Serviços de Documentação e Biblioteca do IPB procedem ao registo da dissertação, trabalho de projeto ou relatório de estágio na plataforma RENATES e associam o TID (identificador único e permanente atribuído pelo RENATES) à Biblioteca Digital do IPB, em conformidade com o estipulado no Artigo 9.º da Portaria 285/2015 de 15 de setembro.
 
-###### Artigo 17.º — Programa de mobilidade de estudantes Erasmus+
+###### Artigo 17.º — Programa de mobilidade de estudantes [nome]+
 
-Os estudantes inscritos nos ciclos de estudos de Mestrado do IPB podem usufruir do programa de mobilidade de estudantes Erasmus+, para realização de estudos e estágios.
+Os estudantes inscritos nos ciclos de estudos de Mestrado do IPB podem usufruir do programa de mobilidade de estudantes [nome]+, para realização de estudos e estágios.
 
-O estabelecimento do programa de estudos de mobilidade segue o estipulado no Regulamento do Programa de Mobilidade de Estudantes Erasmus+ do IPB, com exceção do disposto no número seguinte.
+O estabelecimento do programa de estudos de mobilidade segue o estipulado no Regulamento do Programa de Mobilidade de [nome]+ do IPB, com exceção do disposto no número seguinte.
 
-A dissertação ou trabalho de projeto ou estágio profissional objeto de relatório final do ciclo de estudos conducente ao grau de Mestre pode ser efetuada no âmbito do programa de mobilidade de estudantes Erasmus+ (estudos e estágios profissionais), de acordo com as seguintes regras:
+A dissertação ou trabalho de projeto ou estágio profissional objeto de relatório final do ciclo de estudos conducente ao grau de Mestre pode ser efetuada no âmbito do programa de mobilidade de estudantes [nome]+ (estudos e estágios profissionais), de acordo com as seguintes regras:
 
 A aprovação da proposta de trabalho conducente à dissertação ou trabalho de projeto ou estágio profissional objeto de relatório final, bem como a respetiva orientação e coorientação, é da responsabilidade da Comissão Científica do curso do IPB.
 

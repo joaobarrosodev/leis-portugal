@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,29 +94,29 @@ Assim, onde se lê:
 
 «Para a área de Desporto:
 
-Presidente: José Maciel Rua Duque;
+Presidente: [nome];
 
-1.º Vogal efetivo: Carla Sofia Magalhães Sousa Negreiro;
+1.º Vogal efetivo: [nome];
 
-1.º Vogal efetivo: Maria Delfina Mendes Santos;
+1.º Vogal efetivo: [nome];
 
-1.º Vogal suplente: Carlos Manuel França Santos;
+1.º Vogal suplente: [nome];
 
-1.º Vogal suplente: Mário Alberto Silva Martinho Lopes Gonçalves.»
+1.º Vogal suplente: [nome].»
 
 deve ler-se:
 
 «Para a área de Desporto:
 
-Presidente: José Maciel Rua Duque;
+Presidente: [nome];
 
-1.º Vogal efetivo: Carla Sofia Magalhães Sousa Negreiro;
+1.º Vogal efetivo: [nome];
 
-2.º Vogal efetivo: Maria Delfina Mendes Santos;
+2.º Vogal efetivo: [nome];
 
-1.º Vogal suplente: Carlos Manuel França Santos;
+1.º Vogal suplente: [nome];
 
-2.º Vogal suplente: Mário Alberto Silva Martinho Lopes Gonçalves.»
+2.º Vogal suplente: [nome].»
 
 7 de setembro de 2023. - O Presidente da Câmara, Nuno Vaz.
 

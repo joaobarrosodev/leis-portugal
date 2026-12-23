@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Declaração de rectificação n.º 1050/2009
 
-Por ter sido publicado com inexactidão no Diário da República n.º 42, II Série, de 02.03.2009, página n.º 8030, o [Aviso n.º 4662/2009](https://diariodarepublica.pt/dr/detalhe/aviso/4662-2009-3380395), referente à criação da Equipa Multidisciplinar de Desenvolvimento de Projectos de Inovação Tecnológica e designação do seu Chefe de Equipa, rectifica-se: Onde se lê "João Pedro Dionísio da Engrácia", deve ler-se "Pedro João Dionísio da Engrácia.
+Por ter sido publicado com inexactidão no Diário da República n.º 42, II Série, de 02.03.2009, página n.º 8030, o [Aviso n.º 4662/2009](https://diariodarepublica.pt/dr/detalhe/aviso/4662-2009-3380395), referente à criação da Equipa Multidisciplinar de Desenvolvimento de Projectos de Inovação Tecnológica e designação do seu Chefe de Equipa, rectifica-se: Onde se lê "[nome]", deve ler-se "[nome].
 
 5 de Março de 2009. - A Subdirectora-Geral, Maria Júlia Fonseca Cardoso Neves Murta Ladeira.
 

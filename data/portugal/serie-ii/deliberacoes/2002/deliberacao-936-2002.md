@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 936/2002
 
-Deliberação n.º 936/2002. - Por deliberação de 8 de Outubro de 2001, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento (INFARMED) deferiu o pedido de harmonização das datas de submissão de relatórios periódicos de segurança e de processos de renovação de autorização de introdução no mercado (AIM) formulado pela empresa Pharmacia Corporation Laboratórios, Lda., para os medicamentos Nicorette Mintd, comprimido para mastigar, 2 mg e 4 mg, AIM de 9 de Setembro de 1999, Nicoretted, sistema transdérmico, 5 mg/10 cm2, 10 mg/20 cm2 e 15 mg/30 cm2, AIM de 9 de Setembro de 1999, e Nicorette Inaladord, líquido para inalação por vaporização, 10 mg, AIM de 13 de Dezembro de 2000.
+Deliberação n.º 936/2002. - Por deliberação de 8 de Outubro de 2001, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento (INFARMED) deferiu o pedido de harmonização das datas de submissão de relatórios periódicos de segurança e de processos de renovação de autorização de introdução no mercado (AIM) formulado pela empresa [nome], Lda., para os medicamentos [nome], comprimido para mastigar, 2 mg e 4 mg, AIM de 9 de Setembro de 1999, Nicoretted, sistema transdérmico, 5 mg/10 cm2, 10 mg/20 cm2 e 15 mg/30 cm2, AIM de 9 de Setembro de 1999, e [nome], líquido para inalação por vaporização, 10 mg, AIM de 13 de Dezembro de 2000.
 
 A referida deliberação contém uma incorrecção. Assim, não foi incluído na deliberação o medicamento Nicoretted, solução para pulverização nasal, 10 mg/ml, AIM de 3 de Agosto de 1996. Assim, nos termos do artigo 148.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera rectificar a deliberação de 8 de Outubro de 2001, passando a incluir no pedido de harmonização, com a devida correcção, o medicamento Nicoretted, solução para pulverização nasal, 10 mg/ml.
 

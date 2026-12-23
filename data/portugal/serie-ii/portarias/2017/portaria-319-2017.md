@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ Nestes termos e em conformidade com o disposto no artigo 22.º do [Decreto-Lei n
 
 ###### Artigo 1.º
 
-É autorizada a Secretaria-Geral da Administração Interna a assumir os encargos relativos à reabilitação do Posto Territorial da GNR em Vila Verde, sito no prédio urbano inscrito na matriz predial sob o artigo 550 e descrito na conservatória do registo predial de Vila Verde sob o n.º 1357, até ao montante global de (euro) 723.856, ao qual acresce IVA à taxa legal em vigor.
+É autorizada a Secretaria-Geral da Administração Interna a assumir os encargos relativos à reabilitação do Posto Territorial da GNR em Vila Verde, sito no prédio urbano inscrito na matriz predial sob o artigo [número] e descrito na conservatória do registo predial de Vila Verde sob o n.º [número], até ao montante global de (euro) 723.856, ao qual acresce IVA à taxa legal em vigor.
 
 ###### Artigo 2.º
 

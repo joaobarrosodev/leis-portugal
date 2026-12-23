@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ validation:
 
 # Declaração de Retificação n.º 1042/2025/2
 
-O sumário do [Aviso n.º 27468/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/27468-2025-943915101), publicado no Diário da República, 2.ª série, n.º 212, de 3 de novembro de 2025, referente à designação de José Ricardo Miranda Dias para titular do cargo de direção intermédia de 1.º grau, como diretor de serviços de Apoios Sociais dos Serviços de Ação Social da Universidade de Coimbra, foi publicado com inexatidão.
+O sumário do [Aviso n.º 27468/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/27468-2025-943915101), publicado no Diário da República, 2.ª série, n.º 212, de 3 de novembro de 2025, referente à designação de [nome] para titular do cargo de direção intermédia de 1.º grau, como diretor de serviços de Apoios Sociais dos Serviços de Ação Social da Universidade de Coimbra, foi publicado com inexatidão.
 
 Assim, no sumário, onde se lê:
 
-«Designação, em regime de substituição, para titular do cargo de direção intermédia de 1.º grau, como diretor de Serviços de Apoios Sociais dos Serviços de Ação Social da Universidade de Coimbra de José Ricardo Miranda Dias.»
+«Designação, em regime de substituição, para titular do cargo de direção intermédia de 1.º grau, como diretor de Serviços de Apoios Sociais dos Serviços de Ação Social da Universidade de Coimbra de [nome].»
 
 deve ler-se:
 
-«Designação, em regime de comissão de serviço, para titular do cargo de direção intermédia de 1.º grau, como diretor de serviços de Apoios Sociais dos Serviços de Ação Social da Universidade de Coimbra de José Ricardo Miranda Dias».
+«Designação, em regime de comissão de serviço, para titular do cargo de direção intermédia de 1.º grau, como diretor de serviços de Apoios Sociais dos Serviços de Ação Social da Universidade de Coimbra de [nome]».
 
 10 de novembro de 2025. - O Diretor de Serviços de Suporte, Alcino Carvalho Pastilha.
 

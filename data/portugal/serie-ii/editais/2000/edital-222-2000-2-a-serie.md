@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,18 +88,18 @@ validation:
 
 # Edital n.º 222/2000 (2.ª série)
 
-Edital n.º 222/2000 (2.ª série). - Luís de Jesus Santos Soares, professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de um lugar de professor-coordenador do Instituto Superior de Contabilidade e Administração na área de Gestão - grupo de disciplinas de Gestão Financeira, aberto pelo edital n.º 989/99, publicado no Diário da República, 2.ª série, n.º 280, de 2 de Dezembro de 1999, é constituído por:
+Edital n.º 222/2000 (2.ª série). - [nome], professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de um lugar de professor-coordenador do Instituto Superior de Contabilidade e Administração na área de Gestão - grupo de disciplinas de Gestão Financeira, aberto pelo edital n.º 989/99, publicado no Diário da República, 2.ª série, n.º 280, de 2 de Dezembro de 1999, é constituído por:
 
-Presidente - Doutor Luís de Jesus Santos Soares, professor catedrático, presidente do Instituto Politécnico do Porto.
+Presidente - Doutor [nome], professor catedrático, presidente do Instituto Politécnico do Porto.
 
 Vogais:
 
-Doutor Joaquim Ferreira Ribeiro, professor-coordenador da Escola Superior de Estudos Industriais e de Gestão do Instituto Politécnico do Porto.
+Doutor [nome], professor-coordenador da Escola Superior de Estudos Industriais e de Gestão do Instituto Politécnico do Porto.
 
-Doutor Rui Luís Fernandes de Carvalho, professor-coordenador do Instituto Superior de Contabilidade e Administração do Instituto Politécnico de Lisboa.
+Doutor [nome], professor-coordenador do Instituto Superior de Contabilidade e Administração do Instituto Politécnico de Lisboa.
 
-Doutor José Manuel de Matos Carvalho, professor-coordenador do Instituto Superior de Contabilidade e Administração do Instituto Politécnico de Coimbra.
+Doutor [nome], professor-coordenador do Instituto Superior de Contabilidade e Administração do Instituto Politécnico de Coimbra.
 
-Doutor Ludgero dos Santos Sequeira, professor-coordenador da Escola Superior de Gestão, Hotelaria e Turismo da Universidade do Algarve.
+Doutor [nome], professor-coordenador da Escola Superior de Gestão, Hotelaria e Turismo da Universidade do Algarve.
 
 9 de Março de 2000. - O Presidente, Luís J. S. Soares.

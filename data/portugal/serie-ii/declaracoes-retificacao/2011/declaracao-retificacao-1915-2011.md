@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ Cessação da relação jurídica de emprego
 
 Para os devidos efeitos se declara que o aviso n.º 23458/2011, publicado no Diário da República, 2.ª série, n.º 231, de 2 de Novembro de 2011, saiu com a seguinte inexactidão:
 
-Assim, onde se lê «Manuel Filipe dos Santos Passos, carreira geral de assistente técnico, posição remuneratória entre a 4.ª e 5.ª, nível remuneratório entre 9 e 10 - desligado do serviço em 02 de Novembro de 2011» deve ler-se «Manuel Filipe dos Santos Passos, carreira geral de assistente técnico, posição remuneratória entre a 4.ª e 5.ª, nível remuneratório entre 9 e 10 - desligado do serviço em 30 de Novembro de 2011».
+Assim, onde se lê «[nome], carreira geral de assistente técnico, posição remuneratória entre a 4.ª e 5.ª, nível remuneratório entre 9 e 10 - desligado do serviço em 02 de Novembro de 2011» deve ler-se «[nome], carreira geral de assistente técnico, posição remuneratória entre a 4.ª e 5.ª, nível remuneratório entre 9 e 10 - desligado do serviço em 30 de Novembro de 2011».
 
 2 de Dezembro de 2011. - A Presidente, Celestina Maria Agostinho de Brito Neves.
 

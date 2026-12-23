@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,23 +92,23 @@ validation:
 
 # Deliberação n.º 969/2008
 
-Por deliberação do Conselho de Administração do Hospital Arcebispo João Crisóstomo de Cantanhede de 06-03-2008
+Por deliberação do Conselho de Administração do Hospital Arcebispo [nome] de 06-03-2008
 
-Nomeadas definitivamente precedendo concurso para a Categoria de assistente administrativo especialista para o quadro de pessoal do Hospital Arcebispo João Crisóstomo de Cantanhede as candidatas abaixo mencionadas, ao abrigo do artigo 8º de [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7.12 e [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18.12
+Nomeadas definitivamente precedendo concurso para a Categoria de assistente administrativo especialista para o quadro de pessoal do Hospital Arcebispo [nome] as candidatas abaixo mencionadas, ao abrigo do artigo 8º de [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7.12 e [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18.12
 
 Pessoal pertencente ao quadro de pessoal do Hospital
 
-Maria da Graça Pereira Zagalo - escalão 1 - índice 269
+[nome] - escalão 1 - índice 269
 
-Cristina Maria de Jesus Anjo - escalão 1 - índice 269
+[nome] - escalão 1 - índice 269
 
-Maria Ausenda dos Santos Faria - escalão 1 - índice 269
+[nome] - escalão 1 - índice 269
 
-Maria Regina da Silva Estarreja - escalão 1 - índice 269
+[nome] - escalão 1 - índice 269
 
-Paula Sofia Ribeiro Costa Oliveira - escalão 1 - índice 269
+[nome] - escalão 1 - índice 269
 
-Graça Maria dos Santos Almeida Clemente Marques Baptista - escalão 1 - índice 269
+[nome] - escalão 1 - índice 269
 
 As mesmas considerar-se-ão exoneradas da anterior categoria à data da aceitação do novo lugar.
 

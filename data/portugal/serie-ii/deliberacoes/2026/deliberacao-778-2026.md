@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,11 +117,11 @@ Considerando que nos termos do artigo 42.º da [Lei n.º 66-B/2007](https://diar
 
 O Conselho Diretivo do Instituto de Gestão de Fundos de Capitalização da Segurança Social, I. P., no exercício das competências que lhe foram delegadas pela [Deliberação n.º 444/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/444-2026-1082860213), publicada no Diário da República, 2.ª série, n.º 68, de 8 de abril, e ao abrigo do disposto nos artigos 44.º, 46.º, 47.º e 55.º do Código do Procedimento Administrativo, bem como no n.º 5 do artigo 5.º do [Decreto-Lei n.º 203/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2012-174784), de 28 de agosto, na redação dada pelo [Decreto-Lei n.º 38/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2026-1049254410), de 13 de fevereiro, que aprovou a orgânica do IGFCSS, I. P., delibera subdelegar, sem prejuízo do poder de avocação, nos coordenadores infra identificados, a competência para a avaliação dos trabalhadores integrados nas seguintes equipas multidisciplinares, no âmbito do SIADAP:
 
-a) Equipa de Apoio ao Conselho Diretivo, Planeamento e Relação com Subscritores - Sónia Lopes;
+a) Equipa de Apoio ao Conselho Diretivo, Planeamento e Relação com Subscritores - [nome];
 
-b) Equipa Jurídica, de Recursos Humanos e Contratação Pública - Miguel Moreira;
+b) Equipa Jurídica, de Recursos Humanos e Contratação Pública - [nome];
 
-c) Equipa de Controlo, Financeira e Sistemas de Informação - Pedro Andrade.
+c) Equipa de Controlo, Financeira e Sistemas de Informação - [nome].
 
 Considerando ainda que os coordenadores supra indicados exercem funções desde 14 de maio de 2026, data da entrada em vigor da [Deliberação n.º 608/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/608-2026-1125716812), de 25 de maio (publicada no Diário da República n.º 100/2026, Série II de 2026-05-25), determina-se que a presente deliberação produz efeitos a partir daquela data de entrada em vigor, sendo que nos termos do artigo 164.º do Código do Procedimento Administrativo, ficam ratificados todos os atos praticados pelos referidos coordenadores, no âmbito da competência ora subdelegada, desde aquela data até à data da publicação da presente deliberação.
 

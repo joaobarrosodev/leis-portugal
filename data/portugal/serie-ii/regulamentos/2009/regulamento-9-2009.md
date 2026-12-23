@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -442,6 +444,6 @@ O presente Regulamento entra em vigor 15 dias após a sua publicação no Diári
 
 ## ANEXO I — Limites da Reserva Natural do Paul da Tornada
 
-Partindo da extremidade Sul da Vala do Guarda-Mato até à Estrada Municipal 565, segue nesta cerca de 300 m para Noroeste até ao caminho rural, seguindo neste até cerca de 165 m para Sul-sudoeste, seguindo depois pela Vala da Palhagueira no sentido Sudoeste até ao caminho vicinal que liga Vale do Coto ao Casal dos Bernardinos, seguindo neste para Sudeste cerca de 90 m até à extremidade Sul da Vala do Guarda-Mato.
+Partindo da extremidade Sul da Vala do Guarda-Mato até à Estrada [morada], segue nesta cerca de 300 m para Noroeste até ao caminho rural, seguindo neste até cerca de 165 m para Sul-sudoeste, seguindo depois pela Vala da Palhagueira no sentido Sudoeste até ao caminho vicinal que liga Vale do Coto ao Casal dos Bernardinos, seguindo neste para Sudeste cerca de 90 m até à extremidade Sul da Vala do Guarda-Mato.
 
 ## ANEXO II — [(ver documento original)](https://files.diariodarepublica.pt/2s/2009/01/006000000/0091100915.pdf)

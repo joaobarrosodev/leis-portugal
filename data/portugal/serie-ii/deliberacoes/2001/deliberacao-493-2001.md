@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Deliberação n.º 493/2001
 
-Deliberação n.º 493/2001. - Nos termos do disposto no artigo 7.º, n.º 1, alínea b), do [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, o conselho directivo do Instituto de Solidariedade e Segurança Social (ISSS) delibera delegar nos administradores-delegados da solidariedade e segurança social das regiões do Norte, Centro, Lisboa e Vale do Tejo, Alentejo e Algarve e administrador-delegado do Centro Nacional de Pensões (CNP), respectivamente licenciados Manuel António Martins Alves, Nuno Augusto Dias Filipe, Manuel da Cruz Pires, José Manuel Eliseu Pinto, Luís Manuel de Carvalho Carito e José Nuno Rangel Cid Proença, no âmbito de actuação previsto nos artigos 10.º e 11.º, para os administradores delegados regionais, e 10.º e 12.º, para o administrador-delegado do CNP, dos Estatutos do ISSS, a competência para:
+Deliberação n.º 493/2001. - Nos termos do disposto no artigo 7.º, n.º 1, alínea b), do [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, o conselho directivo do Instituto de Solidariedade e Segurança Social (ISSS) delibera delegar nos administradores-delegados da solidariedade e segurança social das regiões do Norte, Centro, Lisboa e Vale do Tejo, Alentejo e Algarve e administrador-delegado do Centro Nacional de Pensões (CNP), respectivamente licenciados [nome], [nome], [nome], [nome], [nome], no âmbito de actuação previsto nos artigos 10.º e 11.º, para os administradores delegados regionais, e 10.º e 12.º, para o administrador-delegado do CNP, dos Estatutos do ISSS, a competência para:
 
 1 - Coordenar a actividade dos centros distritais de solidariedade e segurança social da região e do CNP, respectivamente.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Edital n.º 793/2001 (2.ª série)
 
-Edital n.º 793/2001 (2.ª série). - Abílio Lima de Carvalho, professor catedrático e presidente do Instituto Politécnico de Viana do Castelo, faz saber que:
+Edital n.º 793/2001 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico de Viana do Castelo, faz saber que:
 
 1 - Nos termos do disposto nos artigos 15.º e 16.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, se encontra aberto concurso documental, pelo prazo de 30 dias a partir da data da publicação do presente edital no Diário da República, para preenchimento de uma vaga de professor-adjunto do quadro de pessoal docente da Escola Superior de Enfermagem de Viana do Castelo, aprovado pela [Portaria n.º 34/99](https://diariodarepublica.pt/dr/detalhe/portaria/34-1999-197321), de 21 de Janeiro, para a área científica das Ciências Psicossociais, disciplinas de Sociologia, Antropologia e Sócio-Antropologia das Organizações.
 
@@ -140,7 +142,7 @@ b) Experiência na área a que respeita a candidatura, designadamente no âmbito
 
 9 - Das decisões finais proferidas pelo júri não cabe recurso, excepto quando arguidas de vício de forma.
 
-10 - As candidaturas deverão ser entregues ou remetidas pelo correio, sob registo e com aviso de recepção, para o Instituto Politécnico de Viana do Castelo, Rua da Escola Industrial e Comercial de Nun'Álvares, ao Jardim de D. Fernando, apartado 51, 4901-909 Viana do Castelo.
+10 - As candidaturas deverão ser entregues ou remetidas pelo correio, sob registo e com aviso de recepção, para o Instituto Politécnico de Viana do Castelo, Rua da Escola Industrial e Comercial de Nun'Álvares, ao Jardim de [nome], apartado 51, 4901-909 Viana do Castelo.
 
 11 - Garantia de igualdade de tratamento - nos termos do despacho conjunto n.º 373/2000, declara-se que, em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando, escrupulosamente, no sentido de evitar toda e qualquer forma de discriminação.
 
@@ -150,8 +152,8 @@ Presidente - Prof. Doutor Abílio Lima de Carvalho, presidente do Instituto Poli
 
 Vogais:
 
-Dr. Moisés Adão Martins, professor catedrático do Instituto de Ciências Sociais da Universidade do Minho.
+Dr. [nome], professor catedrático do Instituto de Ciências Sociais da Universidade do Minho.
 
-Dr. Ricardo Manuel das Neves Vieira, professor-coordenador da Escola Superior de Educação de Leiria.
+Dr. [nome], professor-coordenador da Escola Superior de Educação de Leiria.
 
 31 de Outubro de 2001. - O Presidente, A. Lima de Carvalho.

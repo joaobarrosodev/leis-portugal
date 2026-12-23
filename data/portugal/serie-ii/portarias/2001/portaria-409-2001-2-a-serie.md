@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 409/2001 (2.ª série)
 
-Portaria n.º 409/2001 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Força Aérea, nos termos do artigo 275.º do Código de Justiça Militar, exonerar, a seu pedido, o tenente-general piloto aviador João Carlos Pires de Aguiar e Silva do cargo de vogal militar do Supremo Tribunal Militar, para o qual fora nomeado por portaria de 22 de Dezembro de 1995, publicado no Diário da República, 2.ª série, n.º 38, de 14 de Fevereiro de 1996, e nele reconduzido pela portaria n.º 347/2000 (2.ª série), de 16 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 55, de 6 de Março de 2001.
+Portaria n.º 409/2001 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Força Aérea, nos termos do artigo 275.º do Código de Justiça Militar, exonerar, a seu pedido, o tenente-general piloto aviador [nome] do cargo de vogal militar do Supremo Tribunal Militar, para o qual fora nomeado por portaria de 22 de Dezembro de 1995, publicado no Diário da República, 2.ª série, n.º 38, de 14 de Fevereiro de 1996, e nele reconduzido pela portaria n.º 347/2000 (2.ª série), de 16 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 55, de 6 de Março de 2001.
 
 A presente portaria produz efeitos em 13 de Março de 2001.
 

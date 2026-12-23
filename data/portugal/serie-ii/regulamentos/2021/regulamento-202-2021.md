@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -256,7 +258,7 @@ O Cartão Municipal Mais Família atribui às Famílias Numerosas os seguintes b
 
 10) Subsídio para apoio às despesas com serviços de creches, devidamente licenciadas, até ao valor de 50 % da prestação não comparticipada pelo Instituto da Segurança Social (ISS);
 
-11) Atribuição de uma majoração de 25 % sobre o donativo de incentivo ao sucesso escolar em vigor, objeto de deliberação da Câmara e Assembleia Municipal, à(ao) melhor aluna(o) do 5.º, 6.º, 7.º, 8.º, 9.º, 10.º, 11.º e 12.º anos, caso seja elemento de um agregado de família numerosa a estudar numa escola do Concelho, após apresentação obrigatória de documento comprovativo dessa classificação, emitido pelo Agrupamento de Escolas de Almeida e desde que os rendimentos mensais líquidos do agregado familiar não ultrapassem o "Salário Mínimo Nacional" (SMN) Per Capita;
+11) Atribuição de uma majoração de 25 % sobre o donativo de incentivo ao sucesso escolar em vigor, objeto de deliberação da Câmara e Assembleia Municipal, à(ao) melhor aluna(o) do 5.º, 6.º, 7.º, 8.º, 9.º, 10.º, 11.º e 12.º anos, caso seja elemento de um agregado de família numerosa a estudar numa escola do Concelho, após apresentação obrigatória de documento comprovativo dessa classificação, emitido pelo Agrupamento de Escolas [nome] e desde que os rendimentos mensais líquidos do agregado familiar não ultrapassem o "Salário Mínimo Nacional" (SMN) Per Capita;
 
 12) Outros apoios que venham a ser objeto de deliberação da Câmara Municipal.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:171441562:por
 title: Portaria n.º 399/2021
 short_title: null
-summary: Participação nacional na operação SOLACE - Afghan Staff Relocation - célula de coordenação local
+summary: Participação nacional na operação SOLACE - [nome] - célula de coordenação local
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ validation:
 
 A retração das Forças da Organização do Tratado do Atlântico Norte (OTAN) do Afeganistão originou profundas alterações no seu contexto político-social.
 
-As determinações impostas pelos talibãs originaram uma movimentação e agitação intensa na população com o intuito de abandonar as zonas controladas pelos talibãs, sendo atualmente o aeroporto Hamid Karzai International Airport (HKIA-OAKB) um dos principais pontos de evacuação de cidadãos, civis e militares pertencentes à OTAN e outras entidades presentes.
+As determinações impostas pelos talibãs originaram uma movimentação e agitação intensa na população com o intuito de abandonar as zonas controladas pelos talibãs, sendo atualmente o aeroporto [nome] (HKIA-OAKB) um dos principais pontos de evacuação de cidadãos, civis e militares pertencentes à OTAN e outras entidades presentes.
 
 O North Atlantic Council ordenou, em 19 de agosto de 2021, a Operação de Extração de Pessoal Elegível para Evacuação (PEEv), uma operação da OTAN para a evacuação de afegãos através de meios aéreos.
 
-Em apoio, foi estabelecida pela OTAN a Operação SOLACE - Afghan Staff Relocation, com intuito de estabelecer uma ponte aérea entre Doah e Ramstein no sentido relocalizar os afegãos elegíveis para evacuação.
+Em apoio, foi estabelecida pela OTAN a Operação SOLACE - [nome], com intuito de estabelecer uma ponte aérea entre Doah e Ramstein no sentido relocalizar os afegãos elegíveis para evacuação.
 
-Portugal, como membro da OTAN, reafirma o seu forte compromisso com esta organização, integrando a Operação de Extração de PEEv, e apoiando a Operação SOLACE - Afghan Staff Relocation nas ações de triagem de civis afegãos, através do Multinational Civil Military Cooperation Group. Assim e no sentido de integrar a operação de extração de PEEv, que tenham tido vínculos com as Forças portuguesas, foi decidido pelo Governo português, através do Ministro da Defesa Nacional, a extração dessas pessoas com recurso às Forças Armadas e sob orientação do EMGFA.
+Portugal, como membro da OTAN, reafirma o seu forte compromisso com esta organização, integrando a Operação de Extração de PEEv, e apoiando a Operação SOLACE - [nome] nas ações de triagem de civis afegãos, através do Multinational Civil Military Cooperation Group. Assim e no sentido de integrar a operação de extração de PEEv, que tenham tido vínculos com as Forças portuguesas, foi decidido pelo Governo português, através do Ministro da Defesa Nacional, a extração dessas pessoas com recurso às Forças Armadas e sob orientação do EMGFA.
 
 O contributo nacional para a operação NATO de evacuação de afegãos de HKIA decorrerá entre 24 e 27 de agosto de 2021, envolvendo uma célula de coordenação local (CCL), destinada à coordenação de embarque dos PEEv nos meios aéreos disponíveis. Envolverá ainda uma célula permanente de crise estabelecida no CCOM com vista ao acompanhamento da operação, bem como o controlo e coordenação, por parte da FAP, da aeronave civil fretada pelo Estado Português. A extração do pessoal elegível para evacuação (PEEv) ocorrerá com recurso à capacidade sobrante das aeronaves militares pertencentes a um conjunto de Estados-Membros da NATO, sem prejuízo de outros que se manifestem disponíveis.
 

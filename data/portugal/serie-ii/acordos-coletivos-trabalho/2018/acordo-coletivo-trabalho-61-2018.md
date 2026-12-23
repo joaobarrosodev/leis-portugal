@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Considerando que o Município de Aljezur, empenhado na maior eficácia e eficiê
 
 Pelo Município de Aljezur: Maria de Fátima Gomes Abreu Neto da Silva, na qualidade de Vereadora, no uso da competência delegada pelo Senhor Presidente da Câmara.
 
-Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos: João Paulo dos Santos Barnabé, na qualidade de Secretário Nacional e mandatário e Victor Manuel dos Santos Correia, na qualidade de Secretário Regional e mandatário.
+Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos: [nome], na qualidade de Secretário Nacional e mandatário e Victor Manuel dos Santos Correia, na qualidade de Secretário Regional e mandatário.
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -637,7 +639,7 @@ Pela associação sindical:
 
 Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-João Paulo dos Santos Barnabé, mandatado.
+[nome], mandatado.
 
 Victor Manuel dos Santos Correia, mandatado.
 

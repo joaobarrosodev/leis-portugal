@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -406,7 +408,7 @@ d) Modelo referente aos Juízes Desembargadores ou Juízes auxiliares na Relaç�
 
 ###### Artigo 12.º — Serviço urgente
 
-1 - Nos tribunais de primeira instância são ainda organizados turnos para assegurar o serviço urgente previsto no Código de Processo Penal, na Lei de Cooperação Judiciária em Matéria Penal, na Lei de Saúde Mental, na Lei de Promoção e Proteção de Crianças e Jovens em Perigo, no Regime Jurídico de Entrada, Permanência, Saída e Afastamento de Estrangeiros do Território Nacional e na Lei Tutelar Educativa, que deva ser executado aos sábados, nos feriados que recaiam em segunda-feira e no segundo dia feriado, em caso de feriados consecutivos.
+1 - Nos tribunais de primeira instância são ainda organizados turnos para assegurar o serviço urgente previsto no Código de Processo Penal, na Lei de Cooperação Judiciária em Matéria Penal, na Lei de Saúde Mental, na Lei de Promoção e Proteção de Crianças e Jovens em Perigo, no Regime Jurídico de Entrada, Permanência, [nome] do Território Nacional e na Lei Tutelar Educativa, que deva ser executado aos sábados, nos feriados que recaiam em segunda-feira e no segundo dia feriado, em caso de feriados consecutivos.
 
 2 - O juiz presidente do tribunal judicial de comarca, nos termos do artigo 57.º do [Decreto-Lei n.º 49/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2014-571615), de 27 de março, e atendendo às especificidades da comarca, propõe ao Conselho Superior da Magistratura a determinação dos juízes que prestam o serviço de turno a que alude o número anterior.
 
@@ -484,6 +486,6 @@ Em cada circunscrição territorial ou agrupamento de secções para organizaç�
 
 São aplicáveis subsidiariamente em matéria relativa à aquisição do direito a férias e demais matérias com estas correlacionadas as normas do Estatuto dos Magistrados Judiciais, das Leis de Organização e Funcionamento dos Tribunais Judiciais e respetivos Regulamentos, as constantes do regime de férias, faltas e licenças dos trabalhadores que exercem funções públicas, bem como os diplomas complementares.
 
-27 de maio de 2015. - O Juiz-Secretário, Joel Timóteo Ramos Pereira.
+27 de maio de 2015. - O Juiz-Secretário, [nome].
 
 208684151

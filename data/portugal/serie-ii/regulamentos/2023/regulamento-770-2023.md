@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:215583185:por
 title: Regulamento n.º 770/2023
 short_title: null
-summary: Programa «Bolsas Mário Soares»
+summary: Programa «Bolsas [nome]»
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,11 +120,11 @@ validation:
 
 # Regulamento n.º 770/2023
 
-A Estratégia Nacional para as Carreiras Europeias, aprovada ao abrigo da [Resolução do Conselho de Ministros n.º 132/2022](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/132-2022-205199888), publicada no Diário da República, 1.ª série, n.º 246, de 23 de dezembro de 2022, contempla a criação do programa «Bolsas Mário Soares», destinado a financiar a frequência de alunos no Colégio da Europa ou outras instituições de referência na formação em assuntos europeus ou relações internacionais, com vista a reforçar a aposta na formação académica nestas áreas e a contribuir para colmatar a reconhecida sub-representação de portugueses nas instituições e organismos da União Europeia.
+A Estratégia Nacional para as Carreiras Europeias, aprovada ao abrigo da [Resolução do Conselho de Ministros n.º 132/2022](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/132-2022-205199888), publicada no Diário da República, 1.ª série, n.º 246, de 23 de dezembro de 2022, contempla a criação do programa «Bolsas [nome]», destinado a financiar a frequência de alunos no Colégio da Europa ou outras instituições de referência na formação em assuntos europeus ou relações internacionais, com vista a reforçar a aposta na formação académica nestas áreas e a contribuir para colmatar a reconhecida sub-representação de portugueses nas instituições e organismos da União Europeia.
 
 Assim:
 
-Ao abrigo do disposto na alínea a) do artigo 1.º do [Despacho n.º 6647/2022](https://diariodarepublica.pt/dr/detalhe/despacho/6647-2022-184003403), de 26 de maio, homologo o Regulamento do programa «Bolsas Mário Soares», da Direção-Geral dos Assuntos Europeus, publicado em anexo ao presente regulamento.
+Ao abrigo do disposto na alínea a) do artigo 1.º do [Despacho n.º 6647/2022](https://diariodarepublica.pt/dr/detalhe/despacho/6647-2022-184003403), de 26 de maio, homologo o Regulamento do programa «Bolsas [nome]», da Direção-Geral dos Assuntos Europeus, publicado em anexo ao presente regulamento.
 
 O presente regulamento entra em vigor no dia seguinte ao da sua publicação no Diário da República.
 
@@ -130,17 +132,17 @@ O presente regulamento entra em vigor no dia seguinte ao da sua publicação no 
 
 ## ANEXO
 
-Regulamento do programa «Bolsas Mário Soares»
+Regulamento do programa «Bolsas [nome]»
 
-A Estratégia Nacional para as Carreiras Europeias, aprovada ao abrigo da [Resolução do Conselho de Ministros n.º 132/2022](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/132-2022-205199888), publicada no Diário da República, 1.ª série, n.º 246, de 23 de dezembro de 2022, contempla a criação do programa «Bolsas Mário Soares», destinado a financiar a frequência de alunos no Colégio da Europa ou outras instituições de referência na formação em assuntos europeus ou relações internacionais, com vista a reforçar a aposta na formação académica nestas áreas e a contribuir para colmatar a reconhecida sub-representação de portugueses nas instituições e organismos da União Europeia.
+A Estratégia Nacional para as Carreiras Europeias, aprovada ao abrigo da [Resolução do Conselho de Ministros n.º 132/2022](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/132-2022-205199888), publicada no Diário da República, 1.ª série, n.º 246, de 23 de dezembro de 2022, contempla a criação do programa «Bolsas [nome]», destinado a financiar a frequência de alunos no Colégio da Europa ou outras instituições de referência na formação em assuntos europeus ou relações internacionais, com vista a reforçar a aposta na formação académica nestas áreas e a contribuir para colmatar a reconhecida sub-representação de portugueses nas instituições e organismos da União Europeia.
 
-O regulamento que agora é aprovado visa estabelecer as regras de atribuição das «Bolsas Mário Soares».
+O regulamento que agora é aprovado visa estabelecer as regras de atribuição das «Bolsas [nome]».
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Objeto e âmbito
 
-1 - O presente regulamento define as regras de atribuição das «Bolsas Mário Soares», adiante designadas por «bolsas».
+1 - O presente regulamento define as regras de atribuição das «Bolsas [nome]», adiante designadas por «bolsas».
 
 2 - As bolsas são prioritariamente concedidas para a frequência dos cursos do Colégio da Europa e do último ano dos programas de doutoramento do Instituto Universitário Europeu, podendo ser alargadas a outras instituições de referência na formação, estudo ou investigação em assuntos europeus ou relações internacionais, mediante a celebração de protocolos.
 
@@ -160,7 +162,7 @@ O regulamento que agora é aprovado visa estabelecer as regras de atribuição d
 
 1 - No último trimestre de cada ano, é divulgada na página da Internet do Colégio da Europa (http://www.coleurope.eu) a abertura de candidaturas aos cursos de pós-graduação referidos no artigo anterior, sendo publicitados os prazos, as condições de admissibilidade e os documentos a apresentar.
 
-2 - Em Portugal, o Centro de Informação Europeia Jacques Delors (CIEJD), da Direção-Geral dos Assuntos Europeus, publica o «Aviso de abertura para candidaturas ao Colégio da Europa» na sua página da Internet (http://eurocid.mne.gov.pt).
+2 - Em Portugal, o Centro de Informação Europeia [nome] (CIEJD), da Direção-Geral dos Assuntos Europeus, publica o «Aviso de abertura para candidaturas ao Colégio da Europa» na sua página da Internet (http://eurocid.mne.gov.pt).
 
 ###### Artigo 4.º — Candidaturas
 
@@ -178,7 +180,7 @@ Para a avaliação das candidaturas às bolsas é estabelecido um comité de sel
 
 2 - Os candidatos pré-selecionados são convidados a realizar uma entrevista individual.
 
-3 - As entrevistas são conduzidas pelos membros do comité de seleção nacional e por representantes do Colégio da Europa. Quando se justificar, poderá participar na entrevista, na qualidade de observador, um(a) representante do Governo da Região Autónoma dos Açores, atenta a atribuição de bolsas de estudo ao abrigo do programa de bolsas «José Medeiros Ferreira».
+3 - As entrevistas são conduzidas pelos membros do comité de seleção nacional e por representantes do Colégio da Europa. Quando se justificar, poderá participar na entrevista, na qualidade de observador, um(a) representante do Governo da Região Autónoma dos Açores, atenta a atribuição de bolsas de estudo ao abrigo do programa de bolsas «[nome]».
 
 4 - A entrevista individual é realizada presencialmente, na Direção-Geral dos Assuntos Europeus do Ministério dos Negócios Estrangeiros, ou por sistemas de comunicação digital, sendo os candidatos notificados individualmente, através de correio eletrónico, da data e hora da sua realização.
 
@@ -220,7 +222,7 @@ Para a avaliação das candidaturas às bolsas é estabelecido um comité de sel
 
 1 - Na página da Internet do IUE (https://www.eui.eu/) constará informação sobre as bolsas do último ano dos programas de doutoramento do Instituto Universitário Europeu.
 
-2 - Em Portugal, o Centro de Informação Jacques Delors (CIEJD), da Direção-Geral dos Assuntos Europeus, divulga informação sobre as bolsas do último ano dos programas de doutoramento do IUE na sua página da Internet (http://eurocid.mne.gov.pt).
+2 - Em Portugal, o Centro de Informação [nome] (CIEJD), da Direção-Geral dos Assuntos Europeus, divulga informação sobre as bolsas do último ano dos programas de doutoramento do IUE na sua página da Internet (http://eurocid.mne.gov.pt).
 
 ###### Artigo 10.º — Candidaturas
 

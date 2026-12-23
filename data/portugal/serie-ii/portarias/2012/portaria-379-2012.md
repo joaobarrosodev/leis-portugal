@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +110,11 @@ Quadro de Oficiais ENGEL:
 
 Coronel:
 
-TCOR ENGEL ADCN 076436-B Glicínio Pereira Gonçalves Fernandes EMGFA
+TCOR ENGEL ADCN [número] [nome]
 
-TCOR ENGELQ 054768-K Jorge Manuel da Silva Braz DEP
+TCOR ENGELQ [número] [nome]
 
-O primeiro-oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo oficial preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de adido nos termos da alínea l) do n.º 2 do artigo 173.º, do EMFAR do COR ENGEL 036605-G Joaquim Gonçalves Coelho Lopes, verificada em 25 de junho de 2011.
+O primeiro-oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo oficial preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de adido nos termos da alínea l) do n.º 2 do artigo 173.º, do EMFAR do COR ENGEL [número] [nome], verificada em 25 de junho de 2011.
 
 Contam a antiguidade desde 25 de junho de 2011.
 
@@ -120,6 +122,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-7 de agosto de 2012. - O Chefe do Estado-Maior em exercício de funções, Victor Manuel Lourenço Morato, TGEN/PILAV.
+7 de agosto de 2012. - O Chefe do Estado-Maior em exercício de funções, [nome], TGEN/PILAV.
 
 206319453

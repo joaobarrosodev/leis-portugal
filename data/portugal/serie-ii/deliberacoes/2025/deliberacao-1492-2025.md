@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,19 +104,19 @@ A CNFT é uma comissão técnica especializada e atua como órgão consultivo do
 
 Nos termos do artigo 5.º do Despacho n.º 13266/2023, do Ministro da Saúde, de 29 de dezembro, retificado pela [Declaração de Retificação n.º 30/2024](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/30-2024-837096653), de 18 de janeiro o Conselho Diretivo do INFARMED, I. P. determina:
 
-1 - Nos termos do n.º 2 do artigo 5.º do Despacho n.º 13266/2023, o conselho diretivo do INFARMED, I. P., designa, como presidente, vice-presidente e vogal da Comissão Nacional de Farmácia e Terapêutica, respetivamente o Dr. Paulo Ilídio dos Santos Paiva, a Dr.ª Sofia Alexandra Pereira Pinheiro e o Prof. Doutor Rui Pedro Marques.
+1 - Nos termos do n.º 2 do artigo 5.º do Despacho n.º 13266/2023, o conselho diretivo do INFARMED, I. P., designa, como presidente, vice-presidente e vogal da Comissão Nacional de Farmácia e Terapêutica, respetivamente o Dr. [nome], a Dr.ª [nome] e o Prof. [nome].
 
-2 - Atendendo ao disposto no número anterior e à designação da DE-SNS, I. P., nos termos do disposto no n.º 3 do artigo 5.º do Despacho n.º 13266/2023, da Dr.ª Nadine Ribeiro como Vice-Presidente e da Dr.ª Clara Paz Dias, como vogal, a Direção da CNFT é assim constituída:
+2 - Atendendo ao disposto no número anterior e à designação da DE-SNS, I. P., nos termos do disposto no n.º 3 do artigo 5.º do Despacho n.º 13266/2023, da Dr.ª [nome] como Vice-Presidente e da Dr.ª [nome], como vogal, a Direção da CNFT é assim constituída:
 
-Presidente: Dr. Paulo Ilídio dos Santos Paiva, médico especialista em Medicina Interna;
+Presidente: Dr. [nome], médico especialista em Medicina Interna;
 
-Vice-presidente: Dr.ª Sofia Alexandra Pereira Pinheiro, médica especialista em Medicina Interna;
+Vice-presidente: Dr.ª [nome], médica especialista em Medicina Interna;
 
-Vice-presidente: Dr.ª Nadine de Jesus Pinto Ribeiro, farmacêutica especialista em Farmácia Hospitalar;
+Vice-presidente: Dr.ª [nome], farmacêutica especialista em Farmácia Hospitalar;
 
-Vogal: Prof. Doutor Rui Pedro Marques, farmacêutico especialista em Farmácia Hospitalar;
+Vogal: Prof. [nome], farmacêutico especialista em Farmácia Hospitalar;
 
-Vogal: Dr.ª Clara Paz Dias, médica especialista em Pediatria.
+Vogal: Dr.ª [nome], médica especialista em Pediatria.
 
 21 de novembro de 2025. - O Conselho Diretivo: Rui Santos Ivo, presidente - Carlos Lima Alves, vice-presidente - Érica Rodrigues Viegas, vogal.
 

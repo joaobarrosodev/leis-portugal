@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ Por ter sido publicado com inexatidão o sumário do Despacho n.º 1411/2025 no 
 
 Onde se lê:
 
-«Exoneração do Prof. Doutor Jorge Manuel da Silva Sampaio, a seu pedido, das funções de adjunto do gabinete.»
+«Exoneração do Prof. [nome], a seu pedido, das funções de adjunto do gabinete.»
 
 deve ler-se:
 
-«Exoneração do Prof. Doutor Jorge Manuel da Silva Sampaio das funções de adjunto do gabinete.»
+«Exoneração do Prof. [nome] das funções de adjunto do gabinete.»
 
 7 de fevereiro de 2025. - A Secretária-Geral, Helena Afonso.
 

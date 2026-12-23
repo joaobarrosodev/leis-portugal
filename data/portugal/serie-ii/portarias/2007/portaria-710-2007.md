@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2645763:por
 title: Portaria n.º 710/2007
 short_title: null
-summary: Promove ao posto de capitão-de-mar-e-guerra da classe de engenheiros construtores navais o 20280, capitão-de-fragata
-  Bento Manuel Domingues
+summary: Promove ao posto de capitão-de-mar-e-guerra da classe de engenheiros construtores navais o [número], capitão-de-fragata
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,8 +85,8 @@ validation:
 
 # Portaria n.º 710/2007
 
-Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por escolha, ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea a) do artigo 216.º do EMFAR, o 20280, capitão-de-fragata da classe de engenheiros construtores navais Bento Manuel Domingues (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de Janeiro de 2007, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida nessa data por alteração do quadro especial aprovado pelo despacho do ALM CEMA n.º 08/07, de 15 de Fevereiro de 2007, que viabilizou uma promoção ao posto de capitão-de-mar-e-guerra ao abrigo dos n.os 4 e 5 do artigo 165.º do EMFAR, ficando colocado no 1.º escalão do novo posto.
+Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por escolha, ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea a) do artigo 216.º do EMFAR, o [número], capitão-de-fragata da classe de engenheiros construtores navais [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de Janeiro de 2007, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida nessa data por alteração do quadro especial aprovado pelo despacho do ALM CEMA n.º 08/07, de 15 de Fevereiro de 2007, que viabilizou uma promoção ao posto de capitão-de-mar-e-guerra ao abrigo dos n.os 4 e 5 do artigo 165.º do EMFAR, ficando colocado no 1.º escalão do novo posto.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 20079, capitão-de-mar-e-guerra da classe de engenheiros construtores navais Jorge Manuel Pereira da Silva Paulo.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número], capitão-de-mar-e-guerra da classe de engenheiros construtores navais [nome].
 
 18 de Julho de 2007. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

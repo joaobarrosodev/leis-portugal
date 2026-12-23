@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 # Portaria n.º 465/2018
 
-Em novembro de 2016, a Organização do Tratado do Atlântico Norte (OTAN) estabeleceu uma operação, denominada Sea Guardian, com o objetivo de contribuir para a manutenção de um ambiente marítimo seguro e protegido, colaborando com outras instituições e organismos da União Europeia e fornecendo ainda apoio à operação EUNAVFOR MED SOPHIA.
+Em novembro de 2016, a Organização do Tratado do Atlântico Norte (OTAN) estabeleceu uma operação, denominada Sea Guardian, com o objetivo de contribuir para a manutenção de um ambiente marítimo seguro e protegido, colaborando com outras instituições e organismos da União Europeia e fornecendo ainda apoio à operação [nome].
 
 Presentemente, a operação Sea Guardian desenvolve-se na região do Mediterrâneo, no sentido de reforçar a consciência situacional marítima, o esforço na luta contra o terrorismo e a capacitação de segurança no mar Mediterrâneo.
 

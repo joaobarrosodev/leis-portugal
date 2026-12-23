@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -252,7 +254,7 @@ Análise Complexa ... Elementos de Análise Infinitesimal II.
 
 Elementos de Análise Infinitesimal IV ... Elementos de Análise Infinitesimal III.
 
-Elementos de Probabilidades e Estatística ... Elementos de Análise Infinitesimal I. Minor em Complementos de Matemática e Aplicações
+Elementos de Probabilidades e Estatística ... Elementos de Análise [nome] em Complementos de Matemática e Aplicações
 
 Unidades curriculares ... Precedências
 

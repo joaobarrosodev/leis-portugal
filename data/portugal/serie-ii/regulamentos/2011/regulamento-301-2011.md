@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1294909:por
 title: Regulamento n.º 301/2011
 short_title: null
-summary: Regulamento do Parque de Estacionamento Municipal da Praia da Quinta do Lago
+summary: Regulamento do Parque de Estacionamento Municipal da [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,13 +114,13 @@ validation:
 
 # Regulamento n.º 301/2011
 
-O Presidente da Câmara Municipal de Loulé, Dr. Sebastião Francisco Seruca Emídio, torna público que a Assembleia Municipal de Loulé, aprovou em sua sessão ordinária realizada em 29 de Abril de 2011, sob proposta da Câmara Municipal aprovada em reunião ordinária realizada em 13 de Abril de 2011 o Regulamento do Parque de Estacionamento Municipal Praia da Quinta do Lago, e submetido a apreciação pública nos termos do disposto no artigo 118.º do Código de Procedimento Administrativo.
+O Presidente da Câmara Municipal de Loulé, Dr. Sebastião Francisco Seruca Emídio, torna público que a Assembleia Municipal de Loulé, aprovou em sua sessão ordinária realizada em 29 de Abril de 2011, sob proposta da Câmara Municipal aprovada em reunião ordinária realizada em 13 de Abril de 2011 o Regulamento do Parque de Estacionamento Municipal [nome], e submetido a apreciação pública nos termos do disposto no artigo 118.º do Código de Procedimento Administrativo.
 
 Estando assim cumpridos todos os requisitos necessários, a seguir se publica o mencionado regulamento.
 
 3 de Maio de 2011. - O Presidente da Câmara Municipal, Sebastião Francisco Seruca Emídio.
 
-Regulamento do Parque de Estacionamento Municipal da Praia da Quinta do Lago
+Regulamento do Parque de Estacionamento Municipal da [nome]
 
 ### CAPÍTULO I — Disposições gerais
 
@@ -128,11 +130,11 @@ Nos termos do n.º 7 do artigo 112.º e ao abrigo do artigo 241.º da Constitui�
 
 ###### Artigo 2.º — Âmbito de aplicação
 
-O presente Regulamento aplica-se ao Parque de Estacionamento Municipal da Praia da Quinta do Lago, sito na Avenida André Jordan na Quinta do Lago, freguesia de Almancil, concelho de Loulé, nos termos do artigo 70.º do Código da Estrada, com a redacção dada pelo [Decreto-Lei n.º 44/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2005-608743), de 23 de Fevereiro e artigo 2.º do [Decreto-Lei n.º 81/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2006-649721), de 20 de Abril.
+O presente Regulamento aplica-se ao Parque de Estacionamento Municipal da [nome], sito na Avenida André Jordan na Quinta do Lago, freguesia de Almancil, concelho de Loulé, nos termos do artigo 70.º do Código da Estrada, com a redacção dada pelo [Decreto-Lei n.º 44/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2005-608743), de 23 de Fevereiro e artigo 2.º do [Decreto-Lei n.º 81/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2006-649721), de 20 de Abril.
 
 ###### Artigo 3.º — Objectivos
 
-As disposições previstas neste Regulamento destinam-se a regular a utilização e funcionamento do Parque de Estacionamento Municipal da Praia da Quinta do Lago por parte dos respectivos utilizadores.
+As disposições previstas neste Regulamento destinam-se a regular a utilização e funcionamento do Parque de Estacionamento Municipal da [nome] por parte dos respectivos utilizadores.
 
 ###### Artigo 4.º — Carácter obrigatório do Regulamento
 
@@ -142,7 +144,7 @@ As disposições previstas neste Regulamento destinam-se a regular a utilizaçã
 
 ###### Artigo 5.º — Caracterização do Parque
 
-O Parque de Estacionamento Municipal da Praia da Quinta do Lago é composto por um piso à superfície.
+O Parque de Estacionamento Municipal da [nome] é composto por um piso à superfície.
 
 #### SECÇÃO I — Princípios do funcionamento do Parque
 
@@ -152,7 +154,7 @@ O Parque de Estacionamento Municipal da Praia da Quinta do Lago é composto por 
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/05/091000000/2046020463.pdf)
 
-2 - Mediante deliberação da Loulé Concelho Global, EM o horário do parque de estacionamento bem como os seus dias de funcionamento poderão sofrer alterações.
+2 - Mediante deliberação da [nome], EM o horário do parque de estacionamento bem como os seus dias de funcionamento poderão sofrer alterações.
 
 3 - O horário de funcionamento estará afixado nas entradas do parque, em local visível, para consulta dos interessados.
 
@@ -236,15 +238,15 @@ i) O condutor deve limitar o funcionamento do motor do veículo em ponto morto a
 
 ###### Artigo 14.º — Remoção de veículos
 
-1 - No caso do estacionamento abusivo, se o utilizador no prazo de quarenta e oito horas após notificação dirigida à residência ou domicílio do proprietário do veículo enviada pela entidade gestora do parque, voluntariamente, não retirar o veiculo e proceder ao pagamento dos montantes em dívida, a Loulé Concelho Global EM providenciará junto das entidades competentes, a remoção do veículo em causa para o local definido conforme o disposto no número seguinte.
+1 - No caso do estacionamento abusivo, se o utilizador no prazo de quarenta e oito horas após notificação dirigida à residência ou domicílio do proprietário do veículo enviada pela entidade gestora do parque, voluntariamente, não retirar o veiculo e proceder ao pagamento dos montantes em dívida, a [nome] EM providenciará junto das entidades competentes, a remoção do veículo em causa para o local definido conforme o disposto no número seguinte.
 
-2 - A Loulé Concelho Global EM ou outra Autoridade competente procederá à remoção do veículo para local do parque de estacionamento que entenda conveniente ou para depósito exterior ao existente para esse efeito, sendo certo que os custos que essa remoção acarrete serão exclusivamente a cargo do utilizador.
+2 - A [nome] EM ou outra Autoridade competente procederá à remoção do veículo para local do parque de estacionamento que entenda conveniente ou para depósito exterior ao existente para esse efeito, sendo certo que os custos que essa remoção acarrete serão exclusivamente a cargo do utilizador.
 
 #### SECÇÃO II — Taxas e Assinaturas
 
 ###### Artigo 15.º — Taxas
 
-As taxas a aplicar a título de contrapartida pelo estacionamento de curta duração no Parque de Estacionamento Municipal da Praia da Quinta do Lago, são as constantes no Regulamento Municipal de Taxas e Licenças da Câmara Municipal de Loulé, com as seguintes especificidades:
+As taxas a aplicar a título de contrapartida pelo estacionamento de curta duração no Parque de Estacionamento Municipal da [nome], são as constantes no Regulamento Municipal de Taxas e Licenças da Câmara Municipal de Loulé, com as seguintes especificidades:
 
 a) Está sujeito ao pagamento de taxa por fracção de 15 minutos de estacionamento:
 
@@ -308,7 +310,7 @@ d) Fazer uso das saídas de água do parque de estacionamento, excepto os servi�
 
 #### SECÇÃO II
 
-Responsabilidade dos utilizadores e da Loulé Concelho Global, EM.
+Responsabilidade dos utilizadores e da [nome], EM.
 
 ###### Artigo 19.º — Estacionamento e circulação
 
@@ -324,7 +326,7 @@ Os utilizadores que provoquem danos materiais noutras viaturas ou nas instalaç�
 
 Em caso de imobilização acidental de um veículo numa das vias de circulação do parque, o utilizador deve levar a cabo todas as diligências necessárias para evitar qualquer risco de acidente com os outros veículos estacionados ou que circulem no parque.
 
-###### Artigo 22.º — Exclusões de responsabilidade da Loulé Concelho Global, EM
+###### Artigo 22.º — Exclusões de responsabilidade da [nome], EM
 
 1 - O parque de estacionamento funciona, para efeitos de responsabilidade civil, como extensão da via pública, destinando-se o sistema de controlo de acessos apenas à medição, cobrança e facturação do tempo de permanência de cada veículo, pelo que o direito concedido aos utentes é apenas o de estacionamento e não os de guarda ou depósito.
 
@@ -348,11 +350,11 @@ Em caso de imobilização acidental de um veículo numa das vias de circulação
 
 ###### Artigo 24.º — Competências e omissões
 
-1 - São exercidas pela Loulé Concelho Global, EM enquanto entidade gestora do parque de estacionamento as competências relativas à execução do presente Regulamento.
+1 - São exercidas pela [nome], EM enquanto entidade gestora do parque de estacionamento as competências relativas à execução do presente Regulamento.
 
 2 - Compete à Câmara Municipal de Loulé fiscalizar o cumprimento do presente Regulamento.
 
-3 - Sempre que necessário a Câmara Municipal de Loulé poderá delegar, na Loulé Concelho Global, EM, competências de fiscalização nos arruamentos contíguos aos limites do parque de estacionamento.
+3 - Sempre que necessário a Câmara Municipal de Loulé poderá delegar, na [nome], EM, competências de fiscalização nos arruamentos contíguos aos limites do parque de estacionamento.
 
 4 - As dúvidas de interpretação, bem como as lacunas do presente Regulamento, são resolvidas mediante deliberação da Câmara Municipal de Loulé, que pode delegar esta competência no seu Presidente, autorizando-o a subdelegar num Vereador.
 

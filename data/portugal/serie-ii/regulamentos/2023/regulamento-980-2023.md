@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -301,7 +303,7 @@ Anexo 3: Minuta da Declaração de Compromisso de Honra.
 
 Entre:
 
-1.º Outorgante (proprietário): ..., residente em ..., NIF ..., estado civil, regime de casamento, identificação do cônjuge, doravante designado por proprietário, e
+1.º Outorgante (proprietário): ..., residente em [morada] ..., estado civil, regime de casamento, identificação do cônjuge, doravante designado por proprietário, e
 
 2.º Outorgante (arrendatário): Câmara Municipal de Mortágua, 506 855 368, representada pelo Presidente da Câmara Municipal, Ricardo Pardal Marques, NIF, doravante designado por arrendatário.
 
@@ -309,7 +311,7 @@ Entre:
 
 Considerando que:
 
-i) O Primeiro Outorgante é dono e legítimo proprietário do prédio rústico para a exploração agrícola sito no lugar de ..., freguesia de ..., concelho de ..., registado na Conservatória do Registo Predial de Mortágua sob o n.º ... da freguesia de ... e inscrito na matriz predial sob o artigo ..., conforme parcelário agrícola/florestal n.º (Anexo 1);
+i) O Primeiro Outorgante é dono e legítimo proprietário do prédio rústico para a exploração agrícola sito no lugar de ..., freguesia de ..., concelho de ..., registado na Conservatória do Registo Predial [nome] sob o n.º ... da freguesia de ... e inscrito na matriz predial sob o artigo ..., conforme parcelário agrícola/florestal n.º (Anexo 1);
 
 ii) O presente contrato de arrendamento agrícola/ florestal é celebrado nos termos do Regulamento Municipal do Banco de Terras de Mortágua, com as especificações do Aviso para inscrição das parcelas agrícolas e/ ou florestais do Banco de Terras de Mortágua;
 
@@ -387,13 +389,13 @@ Entre:
 
 1.º Outorgante (arrendatário): Câmara Municipal de Mortágua, NIF 506 855 368, representada pelo Presidente da Câmara Municipal de Mortágua, Ricardo Pardal Marques, NIF, doravante designado por arrendatário.
 
-2.º Outorgante (subarrendatário): ..., residente em ..., NIF ..., estado civil, regime de casamento, identificação do cônjuge, doravante designado por subarrendatário.
+2.º Outorgante (subarrendatário): ..., residente em [morada] ..., estado civil, regime de casamento, identificação do cônjuge, doravante designado por subarrendatário.
 
 É celebrado o presente contrato de subarrendamento de exploração agrícola e/ou florestal, sujeita aos seguintes considerandos e às cláusulas infra:
 
 Considerandos:
 
-i) O Primeiro Outorgante possui toda a legitimidade para subarrendar o prédio rústico para a exploração agrícola sito no lugar de ..., freguesia de ..., concelho de ..., registado na Conservatória do Registo Predial de Mortágua sob o n.º ... da freguesia de ... e inscrito na matriz predial sob o artigo ..., conforme parcelário agrícola/florestal n.º (Anexo 1);
+i) O Primeiro Outorgante possui toda a legitimidade para subarrendar o prédio rústico para a exploração agrícola sito no lugar de ..., freguesia de ..., concelho de ..., registado na Conservatória do Registo Predial [nome] sob o n.º ... da freguesia de ... e inscrito na matriz predial sob o artigo ..., conforme parcelário agrícola/florestal n.º (Anexo 1);
 
 ii) O presente contrato de subarrendamento fica sujeito às regras gerais previstas no Regulamento Municipal do Banco de Terras de Mortágua, com as especificações do Aviso para abertura do Banco de Terras de Mortágua;
 

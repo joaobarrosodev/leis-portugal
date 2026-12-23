@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ A última versão do presente Regulamento foi aprovada na Assembleia de Represen
 
 A competência para a elaboração e concomitante verificação da conformidade legal e estatutária do Regulamento de Funcionamento do Conselho Fiscal Nacional, de acordo com o n.º 1 do artigo 130.º do EOE, pertence ao próprio órgão, sendo posteriormente aprovado pela Assembleia de Representantes, após verificação da conformidade legal e estatutária pelo Conselho de Supervisão.
 
-A presente versão está acessível no portal da Ordem para efeito de recolha de sugestões no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: consultapublica@oep.pt.
+A presente versão está acessível no portal da Ordem para efeito de recolha de sugestões no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: [número].
 
 ###### Artigo 1.º — Objeto e âmbito
 

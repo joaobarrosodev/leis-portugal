@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Participar é um ato de cidadania e a Freguesia aguarda a sua contribuição.
 
 Assim, convido-o a apresentar projeto/s para o próximo Orçamento Participativo, de acordo com a respetiva calendarização.
 
-Poderá solicitar esclarecimentos através do telefone 219100390 ou e-mail: geral@uniaodasfreguesias-sintra.pt.
+Poderá solicitar esclarecimentos através do telefone [número] ou e-mail: geral@uniaodasfreguesias-sintra.pt.
 
 Colabore!
 
@@ -211,7 +213,7 @@ f) Agendamento das Assembleias Participativas2
 
 a) Pessoalmente na sede ou nas delegações da Junta de Freguesia, em horário de expediente;
 
-b) Por telefone: 219100390;
+b) Por telefone: [número];
 
 c) Por correio eletrónico: geral@uniaodasfreguesias-sintra.pt
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 1581/2000 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 3 de Agosto de 2000, proferida por competência própria:
 
-Ana Paula Gomes Pereira e Ana Isabel Rodrigues Peixeiro Fortunato, técnicas de diagnóstico e terapêutica de 2.ª classe, área de análises clínicas e saúde pública, escalão 5, índice 135, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeadas definitivamente técnicas de diagnóstico e terapêutica de 1.ª classe, área de análises clínicas e saúde pública, escalão 4, índice 145, do mesmo quadro de pessoal, precedendo concurso, com produção de efeitos à data da publicação da presente nomeação.
+[nome], técnicas de diagnóstico e terapêutica de 2.ª classe, área de análises clínicas e saúde pública, escalão 5, índice 135, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeadas definitivamente técnicas de diagnóstico e terapêutica de 1.ª classe, área de análises clínicas e saúde pública, escalão 4, índice 145, do mesmo quadro de pessoal, precedendo concurso, com produção de efeitos à data da publicação da presente nomeação.
 
-Guida Maria Guerreiro da Silva, técnica de diagnóstico e terapêutica de 2.ª classe, área de análises clínicas e saúde pública, escalão 1, índice 110, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada definitivamente técnica de diagnóstico e terapêutica de 1.ª classe, área de análises clínicas e saúde pública, escalão 1, índice 125, do mesmo quadro de pessoal, precedendo concurso, com produção de efeitos à data da publicação da presente nomeação.
+[nome], técnica de diagnóstico e terapêutica de 2.ª classe, área de análises clínicas e saúde pública, escalão 1, índice 110, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada definitivamente técnica de diagnóstico e terapêutica de 1.ª classe, área de análises clínicas e saúde pública, escalão 1, índice 125, do mesmo quadro de pessoal, precedendo concurso, com produção de efeitos à data da publicação da presente nomeação.
 
-Fátima do Céu Soares Covas, técnica de diagnóstico e terapêutica de 2.ª classe, área de análises clínicas e saúde pública, escalão 2, índice 115, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada definitivamente técnica de diagnóstico e terapêutica de 1.ª classe, área de análises clínicas e saúde pública, escalão 1, índice 125, do mesmo quadro de pessoal, precedendo concurso, com produção de efeitos à data da publicação da presente nomeação.
+[nome], técnica de diagnóstico e terapêutica de 2.ª classe, área de análises clínicas e saúde pública, escalão 2, índice 115, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada definitivamente técnica de diagnóstico e terapêutica de 1.ª classe, área de análises clínicas e saúde pública, escalão 1, índice 125, do mesmo quadro de pessoal, precedendo concurso, com produção de efeitos à data da publicação da presente nomeação.
 
 (Processos isentos de visto do Tribunal de Contas.)
 

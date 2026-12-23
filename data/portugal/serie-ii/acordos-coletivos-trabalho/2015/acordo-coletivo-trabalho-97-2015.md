@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,13 +111,13 @@ Pelo Empregador Público:
 
 Dr. José Maria Leite Martins, Secretário de Estado da Administração Pública;
 
-Dr. Pedro Delgado Alves, Presidente da Junta de Freguesia do Lumiar;
+Dr. [nome], Presidente da Junta de Freguesia do Lumiar;
 
 Pelo Sindicato dos Trabalhadores da Administração Pública e Entidades com fins Públicos - SINTAP:
 
-Sr. José Joaquim Abraão, na qualidade de Secretário-Geral do SINTAP;
+Sr. [nome], na qualidade de Secretário-Geral do SINTAP;
 
-Sr. Mário Henriques dos Santos, na qualidade de Secretário Nacional do SINTAP.
+Sr. [nome], na qualidade de Secretário Nacional do SINTAP.
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -505,13 +507,13 @@ Pelo Empregador Público:
 
 José Maria Leite Martins, Secretário de Estado da Administração Pública.
 
-Pedro Delgado Alves, Presidente da Junta de Freguesia do Lumiar.
+[nome], Presidente da Junta de Freguesia do Lumiar.
 
 Pelo Sindicato dos Trabalhadores da Administração Pública e Entidades com Fins Públicos - SINTAP:
 
-José Joaquim Abraão, na qualidade de Secretário-Geral do SINTAP.
+[nome], na qualidade de Secretário-Geral do SINTAP.
 
-Mário Henriques dos Santos, na qualidade de Secretário Nacional do SINTAP.
+[nome], na qualidade de Secretário Nacional do SINTAP.
 
 Depositado em 22 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 103/2015, a fls. 48 do livro n.º 1.
 

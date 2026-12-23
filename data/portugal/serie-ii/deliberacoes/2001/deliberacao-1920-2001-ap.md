@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1920/2001 - AP. - Por deliberação do conselho de administração de 12 de Setembro de 2001:
 
-João Pedro Costa Pinto, enfermeiro nível 1, em regime de contrato de trabalho a termo certo no Subgrupo Hospitalar dos Capuchos e Desterro - nomeado provisoriamente, precedendo concurso, enfermeiro nível 1, escalão 1, índice 110, do quadro do mesmo Subgrupo Hospitalar, com efeitos desde 12 de Setembro de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiro nível 1, em regime de contrato de trabalho a termo certo no Subgrupo Hospitalar dos Capuchos e Desterro - nomeado provisoriamente, precedendo concurso, enfermeiro nível 1, escalão 1, índice 110, do quadro do mesmo Subgrupo Hospitalar, com efeitos desde 12 de Setembro de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 16 de Outubro de 2001. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

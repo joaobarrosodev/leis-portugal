@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,27 +97,27 @@ Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 7037/2024](htt
 
 Onde se lê:
 
-"Nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de julho, na sua atual redação, por despacho, datado de 31 de maio de 2024, da presidente do Grupo Parlamentar do Partido Socialista, deputada Alexandra Leitão, são nomeados, com efeitos a partir de 1 de junho 2024:
+"Nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de julho, na sua atual redação, por despacho, datado de 31 de maio de 2024, da presidente do Grupo Parlamentar do Partido Socialista, deputada [nome], são nomeados, com efeitos a partir de 1 de junho 2024:
 
-Ana Patrícia Soares Resende, para o cargo de chefe de gabinete;
+[nome], para o cargo de chefe de gabinete;
 
-Hugo Carvalho Gonçalves, para o cargo de assessor nível 1;
+[nome], para o cargo de assessor nível 1;
 
-José Manuel Torrejais Miranda, para o cargo de assessor nível 1."
+[nome], para o cargo de assessor nível 1."
 
 deve ler-se:
 
-"Nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de julho, na sua atual redação, por despacho, datado de 31 de maio de 2024, da presidente do Grupo Parlamentar do Partido Socialista, deputada Alexandra Leitão, são nomeados:
+"Nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de julho, na sua atual redação, por despacho, datado de 31 de maio de 2024, da presidente do Grupo Parlamentar do Partido Socialista, deputada [nome], são nomeados:
 
 a) Com efeitos a partir de 1 de junho de 2024:
 
-Ana Patrícia Soares Resende, para o cargo de chefe de gabinete;
+[nome], para o cargo de chefe de gabinete;
 
-Hugo Carvalho Gonçalves, para o cargo de assessor nível 1;
+[nome], para o cargo de assessor nível 1;
 
 b) Com efeitos a partir de 1 de maio de 2024:
 
-José Manuel Torrejais Miranda, para o cargo de assessor nível 1."
+[nome], para o cargo de assessor nível 1."
 
 2 de julho de 2024. - O Secretário-Geral, Albino de Azevedo Soares.
 

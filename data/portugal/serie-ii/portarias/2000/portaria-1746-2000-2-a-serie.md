@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,114 +88,114 @@ Portaria n.º 1746/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada
 
 Classe de marinha:
 
-20689, 2TEN M António Jacinto Coelho Gomes;
+[número], 2TEN M [nome];
 
-21590, 2TEN M Pedro Jorge Gomes Brás;
+[número], 2TEN M [nome];
 
-21389, 2TEN M Henrique Jorge Jones Alves;
+[número], 2TEN M [nome];
 
-24390, 2TEN M João Paulo Delgado Vicente;
+[número], 2TEN M [nome];
 
-21689, 2TEN M Dario de Oliveira Pinto Moreira;
+[número], 2TEN M [nome];
 
-22089, 2TEN M Pedro Miguel Abrantes Viegas;
+[número], 2TEN M [nome];
 
-24990, 2TEN M Luís Alberto do Carmo Falcato;
+[número], 2TEN M [nome];
 
-25489, 2TEN M Alexandre Dioniso Martins dos Santos Fernandes;
+[número], 2TEN M [nome];
 
-22690, 2TEN M André Correia Pereira da Silva;
+[número], 2TEN M [nome];
 
-22590, 2TEN M Fernando Sérgio Bryton Dias Marques;
+[número], 2TEN M [nome];
 
-22189, 2TEN M Carlos Alberto dos Santos Fernandes;
+[número], 2TEN M [nome];
 
-23189, 2TEN M Fernando José Pereira da Fonseca;
+[número], 2TEN M [nome];
 
-23989, 2TEN M Francisco José de Brito Pereira Cavaco;
+[número], 2TEN M [nome];
 
-20890, 2TEN M Rui Pedro Nabais Nunes Ferreira;
+[número], 2TEN M [nome];
 
-23990, 2TEN M Ricardo Cordeiro de Almeida;
+[número], 2TEN M [nome];
 
-26689, 2TEN M António Carlos Marques Peiriço;
+[número], 2TEN M [nome];
 
-20690, 2TEN M Hugo Miguel Baptista Cabral;
+[número], 2TEN M [nome];
 
-27489, 2TEN M Pedro Gabriel de Seixas Dias da Silva Barata;
+[número], 2TEN M [nome];
 
-23790, 2TEN M António Fernando de Almeida Marques;
+[número], 2TEN M [nome];
 
-22190, 2TEN M António Mateus Anjinho Mourinha;
+[número], 2TEN M [nome];
 
-24289, 2TEN M João José Laranjeira de Brito Afonso;
+[número], 2TEN M [nome];
 
-22890, 2TEN M Vítor Jaime Matos Silva;
+[número], 2TEN M [nome];
 
-24489, 2TEN M Pedro Manuel Mendonça das Neves;
+[número], 2TEN M [nome];
 
-25690, 2TEN M Vítor Jorge da Conceição Dias;
+[número], 2TEN M [nome];
 
-24790, 2TEN M Luís Filipe da Conceição Duarte;
+[número], 2TEN M [nome];
 
-26389, 2TEN M Paulo Jorge de Carvalho Alonso Lindo;
+[número], 2TEN M [nome];
 
-27189, 2TEN M José Manuel Varela Mendes;
+[número], 2TEN M [nome];
 
 Classe de administração naval:
 
-25089, 2TEN AN Octávio Manuel da Costa;
+[número], 2TEN AN [nome];
 
-21690, 2TEN AN António Francisco Carujo Dimas;
+[número], 2TEN AN [nome];
 
-22490, 2TEN AN Carlos Pedro Teodoro Semide;
+[número], 2TEN AN [nome];
 
-21189, 2TEN AN Rui Manuel Baltazar Seixas Teixeira;
+[número], 2TEN AN [nome];
 
-909289, 2TEN AN Rui Jorge Sotero Pereira Lourenço;
+[número], 2TEN AN [nome];
 
-21889, 2TEN AN Paulo Duarte Gomes Silvano;
+[número], 2TEN AN [nome];
 
-27589, 2TEN AN Nuno Pedro Nogueira Machita Santos;
+[número], 2TEN AN [nome];
 
-23390, 2TEN AN Pedro Alexandre da Silva Melo;
+[número], 2TEN AN [nome];
 
 Classe de fuzileiros:
 
-26489, 2TEN FZ Nuno José dos Santos Gervásio;
+[número], 2TEN FZ [nome];
 
-21090, 2TEN FZ Clemente Manuel Fernandes Gil;
+[número], 2TEN [nome];
 
 Classe de engenheiros navais:
 
-500187, 2TEN EN-AEL Vítor Manuel da Costa Cavaco;
+[número], 2TEN EN-AEL [nome];
 
-20290, 2TEN EN-MEC Luís Manuel da Silva Leal das Neves;
+[número], 2TEN EN-MEC [nome];
 
-501186, 2TEN EN-AEL João Paulo Simões Madeira;
+[número], 2TEN EN-AEL [nome];
 
-23889, 2TEN EN-AEL Hugo António da Rocha Coelho;
+[número], 2TEN EN-AEL [nome];
 
-22789, 2TEN EN-MEC Luís Manuel dos Santos Reis;
+[número], 2TEN EN-MEC [nome];
 
-20390, 2TEN EN-AEL Paulo José de Almeida;
+[número], 2TEN EN-AEL [nome];
 
-60689, 2TEN EN-MEC Eugénio Carlos Gameiro Mateus;
+[número], 2TEN EN-MEC [nome];
 
-25789, 2TEN EN-MEC José António Pereira Lopes;
+[número], 2TEN EN-MEC [nome];
 
-21489, 2TEN EN-MEC Luís Miguel do Carmo Salvador;
+[número], 2TEN EN-MEC [nome];
 
-23290, 2TEN EN-MEC Luís Miguel Marques Ferreira Cardoso;
+[número], 2TEN EN-MEC [nome];
 
-26089, 2TEN EN-MEC João António Osório Beja;
+[número], 2TEN EN-MEC [nome];
 
-21790, 2TEN EN-MEC Mário Jorge Caldeira da Silva Aveiro;
+[número], 2TEN EN-MEC [nome];
 
-23190, 2TEN EN-MEC David Joaquim Monteiro Pires;
+[número], 2TEN EN-MEC [nome];
 
 que satisfazem as condições gerais e especiais de promoção a que se referem respectivamente os artigos 56.º e 228.º do mencionado Estatuto a contar de 1 de Outubro de 2000, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocados no 1.º escalão.
 
-Estes oficiais, após a sua promoção e tal como vão ordenados, deverão ser colocados na escala de antiguidade do seu posto e classe pela seguinte ordem: na classe de marinha à esquerda de 23289, primeiro-tenente Diogo Inácio da Rocha Guerreiro de Oliveira; na classe de administração naval à esquerda do 23689, primeiro-tenente Eduardo Manuel Vicente de Araújo Lomba; na classe de fuzileiros à esquerda do 62487, primeiro-tenente Paulo Jorge Serrão Rodrigues, e na classe de engenheiros navais à esquerda do 21388, primeiro-tenente Rogério Pedro Pereira Santana.
+Estes oficiais, após a sua promoção e tal como vão ordenados, deverão ser colocados na escala de antiguidade do seu posto e classe pela seguinte ordem: na classe de marinha à esquerda de [número], primeiro-tenente [nome]; na classe de administração naval à esquerda do [número], primeiro-tenente [nome]; na classe de fuzileiros à esquerda do [número], primeiro-tenente [nome], e na classe de engenheiros navais à esquerda do [número], primeiro-tenente [nome].
 
 7 de Novembro de 2000. - Pelo Chefe do Estado-Maior da Armada, o Vice-CEMA, no exercício das funções de CEMA, Alexandre Reis Rodrigues, vice-almirante.

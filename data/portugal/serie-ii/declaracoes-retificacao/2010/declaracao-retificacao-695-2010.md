@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Declaração de rectificação n.º 695/2010
 
 Por ter sido publicado com inexactidão o despacho n.º 4807/2010, de 5 de Março, publicado no Diário da República, 2.ª série, n.º 54, de 18 de Março de 2010, rectifica-se que onde se lê «O presente despacho produz efeitos a partir de 11 de Fevereiro de 2010, ficando ratificados, por este meio, todos os actos entretanto praticados» deve ler-se «O presente despacho produz efeitos a partir de 21 de Fevereiro de 2010, ficando ratificados, por este meio, todos os actos entretanto praticados».
 
-23 de Março de 2010. - O Quartel-Mestre General, Joaquim Formeiro Monteiro, tenente-general.
+23 de Março de 2010. - O Quartel-Mestre General, [nome], tenente-general.
 
 203107819

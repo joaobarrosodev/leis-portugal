@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1733-A/2002:
 
-Dr.ª Maria da Ascensão Ribeiro Pires Arriaga - nomeada juíza de paz do Julgado de Paz de Lisboa, nos termos do artigo 25.º, n.º 2, da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho, por deliberação do Conselho de Acompanhamento dos Julgados de Paz de 10 de Dezembro de 2002. Posse dentro de cinco dias após o conhecimento pela nomeada, nos termos do Regulamento de Nomeações de Juízes de Paz.
+Dr.ª [nome] - nomeada juíza de paz do Julgado de Paz de Lisboa, nos termos do artigo 25.º, n.º 2, da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho, por deliberação do Conselho de Acompanhamento dos Julgados de Paz de 10 de Dezembro de 2002. Posse dentro de cinco dias após o conhecimento pela nomeada, nos termos do Regulamento de Nomeações de Juízes de Paz.
 
 11 de Dezembro de 2002. - O Presidente, Jaime Octávio Cardona Ferreira.

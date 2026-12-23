@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Delegação de competências no Director do Adetti-IUL
 
-I - Nos termos do disposto no n.º 5 do artigo 34.º dos Estatutos do ISCTE-IUL, aprovados pelo [Despacho Normativo n.º 18/2009](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/18-2009-2639684), de 30 de Abril, e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção conferida pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e para efeitos do disposto no n.º 2 do artigo 60.º dos Estatutos do ISCTE-IUL e nos artigos 4.º e 5.º do Regulamento do Adetti-IUL, o Conselho de Gestão delega, sem prejuízo do poder de avocação e revogação e sem possibilidade de subdelegação, no Director do Centro de Investigação em Sistemas e Tecnologias de Informação Avançados (Adetti-IUL), Prof. Doutor Henrique O'Neil, competências para, sem prejuízo de outras que venham a ser-lhe atribuídas:
+I - Nos termos do disposto no n.º 5 do artigo 34.º dos Estatutos do ISCTE-IUL, aprovados pelo [Despacho Normativo n.º 18/2009](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/18-2009-2639684), de 30 de Abril, e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção conferida pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e para efeitos do disposto no n.º 2 do artigo 60.º dos Estatutos do ISCTE-IUL e nos artigos 4.º e 5.º do Regulamento do Adetti-IUL, o Conselho de Gestão delega, sem prejuízo do poder de avocação e revogação e sem possibilidade de subdelegação, no Director do Centro de Investigação em Sistemas e Tecnologias de Informação Avançados (Adetti-IUL), Prof. [nome], competências para, sem prejuízo de outras que venham a ser-lhe atribuídas:
 
 1) Autorizar despesas, no âmbito do seu orçamento próprio, nos termos da lei, dos Estatutos e dos regulamentos e procedimentos em vigor, para a execução de programas ou projectos de investigação, desenvolvimento e inovação, de programas de doutoramento ou de contratos de prestação de serviços celebrados com o ISCTE-IUL cuja execução esteja a seu cargo, até ao montante fixado para o escalão III indicado na tabela em anexo, nas seguintes rubricas:
 

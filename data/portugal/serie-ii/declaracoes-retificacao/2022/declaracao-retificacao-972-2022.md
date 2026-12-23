@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Retificação do [Aviso n.º 21103/2022](https://diariodarepublica.pt/dr/detalhe/aviso/21103-2022-203083446), publicado no Diário da República, 2.ª série, n.º 214, de 7 de novembro de 2022.
 
-Onde se lê «Clara Raquel Simões da Silva» deve ler-se «Sara Raquel Simões da Silva».
+Onde se lê «[nome]» deve ler-se «[nome]».
 
 7 de novembro de 2022. - A Chefe de Divisão de Gestão de Pessoas, Maria Margarida Ribes.
 

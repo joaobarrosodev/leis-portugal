@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -224,7 +226,7 @@ g) Declaração sob compromisso de honra em como não beneficia de outros apoios
 
 ###### Artigo 11.º — Proteção de dados
 
-1 - O responsável pelo tratamento é o Município de Estarreja, com sede na Praça Francisco Barbosa, 3864-001, Estarreja, telefone (+351) 234 840 600 e endereço de correio eletrónico geral@cm-estarreja.pt.
+1 - O responsável pelo tratamento é o Município de Estarreja, com sede na Praça Francisco Barbosa, 3864-001, Estarreja, telefone (+351) [número] e endereço de correio eletrónico geral@cm-estarreja.pt.
 
 2 - O Município designou um Encarregado de Proteção de Dados (EPD), que pode ser contactado através do seguinte endereço de correio eletrónico: epd@cm-estarreja.pt.
 

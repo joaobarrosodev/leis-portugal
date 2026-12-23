@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 24255-D/2024/2](h
 
 Onde se lê:
 
-"Ana Cristina Moreira Freire, Professora Catedrática e Diretora da Faculdade de Ciências da Universidade do Porto, faço saber que, por meu despacho de 08 de julho de 2024 [...]"
+"[nome], Professora Catedrática e Diretora da Faculdade de Ciências da Universidade do Porto, faço saber que, por meu despacho de 08 de julho de 2024 [...]"
 
 deve ler-se:
 
-"Ana Cristina Moreira Freire, Professora Catedrática e Diretora da Faculdade de Ciências da Universidade do Porto, faço saber que, por meu despacho de 25 de outubro de 2024 [...]"
+"[nome], Professora Catedrática e Diretora da Faculdade de Ciências da Universidade do Porto, faço saber que, por meu despacho de 25 de outubro de 2024 [...]"
 
 31 de outubro de 2024. - A Diretora, Prof.ª Doutora Ana Cristina Moreira Freire.
 

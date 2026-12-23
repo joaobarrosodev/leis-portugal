@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ Assim, foi aprovada pela Assembleia Municipal de Cascais na sua sessão de 30 de
 
 a) Norte: Av. Emídio Navarro, Largo Doutor Passos Vela, Travessa dos Navegantes e Rua Alexandre Herculano;
 
-b) Sul: Largo da Assunção, Rua Luís Xavier Palmeirim, Av. D. Carlos I e Passeio de D. Luís I;
+b) Sul: Largo da Assunção, Rua Luís Xavier Palmeirim, Av. D. Carlos I e Passeio de [nome] I;
 
 c) Nascente: Alameda dos Combatentes da Grande Guerra;
 

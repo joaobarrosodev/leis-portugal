@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ validation:
 
 # Edital n.º 776/2003 (2.ª série) - AP
 
-Edital n.º 776/2003 (2.ª série) - AP. - A Câmara Municipal de Almeirim torna público que, em reunião de 1 de Setembro de 2003, deliberou aprovar o projecto de Regulamento do Prémio para os Melhores Alunos "Dr. António Nunes do Carmo Cláudio" e que, para cumprimento do artigo 118.º do Código do Procedimento Administrativo, submete a apreciação pública, pelo prazo de 30 dias contados da data de publicação do presente edital no Diário da República.
+Edital n.º 776/2003 (2.ª série) - AP. - A Câmara Municipal de Almeirim torna público que, em reunião de 1 de Setembro de 2003, deliberou aprovar o projecto de Regulamento do Prémio para os Melhores Alunos "Dr. [nome]" e que, para cumprimento do artigo 118.º do Código do Procedimento Administrativo, submete a apreciação pública, pelo prazo de 30 dias contados da data de publicação do presente edital no Diário da República.
 
 Quaisquer sugestões ou reclamações devem ser apresentadas durante esse prazo e por escrito ao presidente da Câmara Municipal de Almeirim.
 
 5 de Setembro de 2003. - O Presidente da Câmara, (Assinatura ilegível.)
 
-Projecto de Regulamento Prémio para os Melhores Alunos "Dr. António do Carmo Cláudio"
+Projecto de Regulamento Prémio para os Melhores Alunos "Dr. [nome]"
 
 Preâmbulo
 
@@ -106,15 +108,15 @@ Dos jovens espera-se empenhamento nos caminhos que foram convidados a traçar, m
 
 Para os que se esforçam por chegar mais longe fica a palavra de apoio do seu município e o gesto simbólico de um prémio que visa essencialmente reconhecer o seu esforço.
 
-Ao atribuir o nome Dr. António do Carmo Cláudio ao prémio para os melhores alunos, a Câmara Municipal de Almeirim quer homenagear em vida um homem simples que é hoje uma referência de cidadania e determinação para os jovens.
+Ao atribuir o nome Dr. [nome] ao prémio para os melhores alunos, a Câmara Municipal de Almeirim quer homenagear em vida um homem simples que é hoje uma referência de cidadania e determinação para os jovens.
 
-O Dr. António Cláudio é o exemplo de que não é preciso nascer-se em berço de ouro para se fazer muito pela sociedade.
+O Dr. [nome] é o exemplo de que não é preciso nascer-se em berço de ouro para se fazer muito pela sociedade.
 
 Assim, usando da competência conferida pela alínea a) do n.º 6 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, a Câmara Municipal de Almeirim propõe à Assembleia Municipal o Regulamento que segue e a aprovação do respectivo prémio.
 
 1.º
 
-O presente Regulamento estabelece as normas de atribuição do prémio Dr. António do Carmo Cláudio a estudantes matriculados nos estabelecimentos escolares do concelho (EB 2,3 Febo Moniz, EB 2,3 de Fazendas de Almeirim e Escola Secundária Marquesa de Alorna), no ensino não recorrente, em todas as áreas leccionadas.
+O presente Regulamento estabelece as normas de atribuição do prémio Dr. [nome] a estudantes matriculados nos estabelecimentos escolares do concelho (EB 2,3 Febo Moniz, EB 2,3 de Fazendas de Almeirim e Escola Secundária Marquesa de Alorna), no ensino não recorrente, em todas as áreas leccionadas.
 
 2.º
 
@@ -184,7 +186,7 @@ Da deliberação do júri cabe reclamação para a Câmara Municipal de Almeirim
 
 11.º
 
-A Câmara Municipal de Almeirim reserva-se o direito de não atribuir o Prémio Dr. António do Carmo Cláudio correspondente a qualquer ano, por motivo justificado.
+A Câmara Municipal de Almeirim reserva-se o direito de não atribuir o Prémio Dr. António do Carmo [nome] correspondente a qualquer ano, por motivo justificado.
 
 12.º
 

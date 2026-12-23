@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 669/2026/2
 
-Por ter sido publicado com inexatidão, retifica-se o [Aviso n.º 17257/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/17257-2026-1146131154), publicado no Diário da República, 2.ª série, n.º 132, de 10 de julho de 2026, pelo que onde se lê «Maríade Luna Martins» deve ler-se «Miríade Luna Martins».
+Por ter sido publicado com inexatidão, retifica-se o [Aviso n.º 17257/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/17257-2026-1146131154), publicado no Diário da República, 2.ª série, n.º 132, de 10 de julho de 2026, pelo que onde se lê «[nome]» deve ler-se «[nome]».
 
 10 de julho de 2026. - A Diretora do Departamento de Gestão de Pessoas e Talento, Isabel Bouças.
 

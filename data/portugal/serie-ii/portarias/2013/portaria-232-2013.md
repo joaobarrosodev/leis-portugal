@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1411889:por
 title: Portaria n.º 232/2013
 short_title: null
-summary: Classifica como sítio de interesse público a Ermida e Sítio do Senhor Jesus do Calvário, no Monte do Senhor do Calvário,
-  freguesia de Matacães, concelho de Torres Vedras, distrito de Lisboa, e fixa a zona especial de proteção, zona non aedificandi,
-  do referido sítio
+summary: Classifica como sítio de interesse público a Ermida e Sítio do Senhor [nome], no Monte do Senhor do Calvário, freguesia
+  de Matacães, concelho de Torres Vedras, distrito de Lisboa, e fixa a zona especial de proteção, zona non aedificandi, do
+  referido sítio
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,13 +109,13 @@ validation:
 
 # Portaria n.º 232/2013
 
-A Ermida do Senhor Jesus do Calvário possui notável localização no cimo do Monte do Senhor do Calvário, sítio relevante na paisagem física e cultural do concelho de Torres Vedras, em posição dominante sobre o rio Sizandro e o vale de Matacães. A sua atual configuração resulta de uma reforma quase integral levada a cabo em 1771 sobre um templo já existente, com culto e romaria associada de presumível tradição tardo-medieval.
+A Ermida do Senhor [nome] possui notável localização no cimo do Monte do Senhor do Calvário, sítio relevante na paisagem física e cultural do concelho de Torres Vedras, em posição dominante sobre o rio Sizandro e o vale de Matacães. A sua atual configuração resulta de uma reforma quase integral levada a cabo em 1771 sobre um templo já existente, com culto e romaria associada de presumível tradição tardo-medieval.
 
-O imóvel, muito singelo e de modestas proporções, tem a particularidade de voltar a cabeceira a poente, possivelmente para se adaptar aos acessos e ao terreno acidentado. No interior conservam-se importantes elementos de património integrado, incluindo os mármores do altar-mor, pia batismal e lavabo da sacristia, uma imagem tutelar de Cristo Crucificado datada de 1712, o brasão de armas do bispo sobre o arco triunfal, diverso mobiliário litúrgico e azulejaria figurativa dedicada à Paixão de Cristo e a Santo António, primitivo orago do templo, esta última disposta na sacristia.
+O imóvel, muito singelo e de modestas proporções, tem a particularidade de voltar a cabeceira a poente, possivelmente para se adaptar aos acessos e ao terreno acidentado. No interior conservam-se importantes elementos de património integrado, incluindo os mármores do altar-mor, pia batismal e lavabo da sacristia, uma imagem tutelar de [nome] datada de 1712, o brasão de armas do bispo sobre o arco triunfal, diverso mobiliário litúrgico e azulejaria figurativa dedicada à [nome] e a Santo António, primitivo orago do templo, esta última disposta na sacristia.
 
 O conjunto da ermida inclui o adro, com cruzeiro de execução mais recente, e uma representação do calvário erguida diante da fachada principal. Na sua envolvência encontram-se diversos vestígios pré-romanos, testemunhos da antiguidade da ocupação e das vivências devocionais do local, que poderá ter constituído um santuário rupestre de utilização muito prolongada no tempo. Desta suposta utilização restam alguns elementos escavados na rocha, incluindo nichos e um banco em forma de trono, que justificam a classificação como sítio e lhe conferem grande valor patrimonial.
 
-A classificação da Ermida e Sítio do Senhor Jesus do Calvário reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao interesse do bem como testemunho simbólico ou religioso, ao seu interesse como testemunho notável de vivências ou factos históricos, ao seu valor material intrínseco, à sua conceção arquitetónica e paisagística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva e à sua importância do ponto de vista da investigação histórica e científica.
+A classificação da Ermida e Sítio do Senhor [nome] reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao interesse do bem como testemunho simbólico ou religioso, ao seu interesse como testemunho notável de vivências ou factos históricos, ao seu valor material intrínseco, à sua conceção arquitetónica e paisagística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva e à sua importância do ponto de vista da investigação histórica e científica.
 
 Tendo em vista a necessidade de manter o sítio como testemunho de vivências e do que representa para a memória coletiva, e nos termos da alínea b) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, toda a área agora classificada é considerada zona non aedificandi.
 
@@ -127,9 +129,9 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-1 - São classificados como sítio de interesse público a Ermida e Sítio do Senhor Jesus do Calvário, no Monte do Senhor do Calvário, freguesia de Matacães, concelho de Torres Vedras, distrito de Lisboa, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+1 - São classificados como sítio de interesse público a Ermida e Sítio do Senhor [nome], no Monte do Senhor do Calvário, freguesia de Matacães, concelho de Torres Vedras, distrito de Lisboa, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
-2 - Nos termos da alínea b) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, toda a área agora classificada, que inclui a Ermida, o Calvário, o banco em forma de trono e outros elementos escavados na rocha, é considerada zona non aedificandi.
+2 - Nos termos da alínea b) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, toda a área agora classificada, que inclui a Ermida, o [nome], o banco em forma de trono e outros elementos escavados na rocha, é considerada zona non aedificandi.
 
 ###### Artigo 2.º — Zona especial de proteção
 

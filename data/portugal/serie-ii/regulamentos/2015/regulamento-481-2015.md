@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Para dar resposta às necessidades sentidas pelo Município e Coordenação da U
 
 Face à realidade do lugar de Fanhais, em 27 de abril de 2015 inaugurou-se também um Pólo, a funcionar na antiga Escola Primária de Fanhais.
 
-Atualmente, a USN é um projeto da Câmara Municipal da Nazaré e da RUTIS, que conta com 500 alunos, 41 professores, 28 disciplinas e com 74 turmas. Recebe novas inscrições quase todos os dias, contando com o apoio das Juntas de Freguesia.
+Atualmente, a USN é um projeto da Câmara Municipal da [nome], que conta com 500 alunos, 41 professores, 28 disciplinas e com 74 turmas. Recebe novas inscrições quase todos os dias, contando com o apoio das Juntas de Freguesia.
 
 A USN assume-se como um instrumento social que contribui para a formação ao longo da vida da população sénior, e veio dar um novo ânimo ao contexto cultural e social do concelho da Nazaré.
 
@@ -132,7 +134,7 @@ Assim, nos termos supra expostos e com base no disposto no artigo 241.º da Cons
 
 Criação e situação jurídica
 
-1 - A Universidade Sénior da Nazaré (USN) pertence ao Município da Nazaré, com sede na antiga Escola Primária do Bairro dos Pescadores, 2450 Nazaré, com o n.º de contribuinte n.º 507 012 100.
+1 - A Universidade Sénior da Nazaré (USN) pertence ao Município da Nazaré, com sede na antiga Escola Primária do Bairro dos Pescadores, 2450 [nome], com o n.º de contribuinte n.º 507 012 100.
 
 2 - A Universidade Sénior da Nazaré tem três pólos em funcionamento, em Valado dos Frades, Famalicão e Fanhais.
 
@@ -178,13 +180,13 @@ g) Desenvolver ações de formação social, pessoal e profissional para toda a 
 
 ###### Artigo 5.º — Instalações
 
-1 - A USN tem a sua sede na Antiga Escola Primária do Bairro dos Pescadores, 2450 Nazaré.
+1 - A USN tem a sua sede na Antiga Escola Primária do Bairro dos Pescadores, 2450 [nome].
 
 2 - A USN utiliza nas suas atividades, entre outras, as seguintes instalações:
 
-a) Uma sala no Pavilhão Gimnodesportivo da Nazaré;
+a) Uma sala no Pavilhão Gimnodesportivo [nome];
 
-b) As Piscinas Municipais da Nazaré;
+b) [nome];
 
 c) O salão de baile do Casino Salão de Festas;
 

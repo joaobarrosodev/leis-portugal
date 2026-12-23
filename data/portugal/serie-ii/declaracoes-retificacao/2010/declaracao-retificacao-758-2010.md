@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ Declaração de rectificação n.º 758/2010
 
 Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 53, de 17 de Março de 2010, o despacho (extracto) n.º 4781/2010 rectifica-se que onde se lê «para exercer as funções de Professor Auxiliar no Instituto Superior Técnico, com efeitos a partir de 06 de Abril de 2009, auferindo o vencimento correspondente ao escalão 1 índice 195 da tabela do pessoal docente do ensino superior.» deve ler-se «para exercer as funções de professor associado no Instituto Superior Técnico, com efeitos a partir de 6 de Abril de 2009, auferindo o vencimento correspondente ao escalão 1, índice 245, da tabela do pessoal docente do ensino superior.».
 
-13 de Abril de 2010. - O Membro do Conselho de Gestão, Miguel Ayala Boto.
+13 de Abril de 2010. - O Membro do Conselho de Gestão, [nome].
 
 203138015

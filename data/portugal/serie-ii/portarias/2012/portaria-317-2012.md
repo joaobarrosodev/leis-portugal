@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,11 +114,11 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército graduar no posto de capitão, nos termos da alínea b) do n.º 3 do artigo 15.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415), de 26 de fevereiro, na redação conferida pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444), de 6 de março, conjugado com o n.º 2 do artigo 15.º do [Decreto-Lei n.º 251/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2009-490421), de 23 de setembro, os Tenentes Titulares SAR a seguir mencionados:
 
-TEN 10256292, Paulo Jorge Ribeiro da Silva, desde 01-01-2012.
+TEN [número], [nome], desde 01-01-2012.
 
-TEN 17090793, Diamantino Júlio Custódio Teixeira, desde 12-05-2012.
+TEN [número], [nome], desde 12-05-2012.
 
-TEN 09802693, Fernando Manuel Afonso Monteiro, desde 19-06-2012.
+TEN [número], [nome], desde 19-06-2012.
 
 Contam a graduação no posto de Capitão desde as datas indicadas, ficando integrados na primeira posição da estrutura remuneratória do novo posto conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

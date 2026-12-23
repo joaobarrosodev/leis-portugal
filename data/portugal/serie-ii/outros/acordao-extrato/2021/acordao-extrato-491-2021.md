@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ b) Conceder provimento ao recurso.
 
 Sem custas.
 
-Lisboa, 8 de julho de 2021. - Maria de Fátima Mata-Mouros - Pedro Machete - José João Abrantes - José Teles Pereira - João Pedro Caupers.
+Lisboa, 8 de julho de 2021. - [nome] - [nome] - [nome] - [nome] - [nome].
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional:
 

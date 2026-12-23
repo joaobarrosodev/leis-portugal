@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Considerando que o PM 65/Lisboa - Colégio de Campolide foi desafectado do domí
 
 Assim, nos termos do artigo 8.º do [Decreto-Lei n.º 32/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-1999-169005), de 5 de Fevereiro, alterado pela [Lei n.º 131/99](https://diariodarepublica.pt/dr/detalhe/lei/131-1999-532440), de 28 de Agosto, e regulamentado pelo [Decreto-Lei n.º 196/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2001-350105), de 29 de Junho, determina-se o seguinte:
 
-1 - É autorizada a reafectação ao Ministério da Ciência e do Ensino Superior de parte do PM 65/Lisboa - Colégio de Campolide, assinalada na planta anexa, parte integrante do presente despacho conjunto, situado na Rua do Marquês da Fronteira, freguesia de São Sebastião da Pedreira, município de Lisboa, inscrito na matriz predial urbana da referida freguesia sob o artigo 3134, descrito na 8.ª Conservatória do Registo Predial de Lisboa sob o n.º 2683/990401/S, inscrito a favor do Estado sob o n.º G19990401017-AP.17, mediante a compensação financeira de Euro 15 280 109, a que será deduzida a importância de Euro 997 596, correspondente ao adiantamento já processado.
+1 - É autorizada a reafectação ao Ministério da Ciência e do Ensino Superior de parte do PM 65/Lisboa - Colégio de Campolide, assinalada na planta anexa, parte integrante do presente despacho conjunto, situado na Rua do Marquês da Fronteira, freguesia de São Sebastião da Pedreira, município de Lisboa, inscrito na matriz predial urbana da referida freguesia sob o artigo [número], descrito na 8.ª Conservatória do Registo Predial de Lisboa sob o n.º 2683/990401/S, inscrito a favor do Estado sob o n.º G19990401017-AP.17, mediante a compensação financeira de Euro 15 280 109, a que será deduzida a importância de Euro 997 596, correspondente ao adiantamento já processado.
 
 2 - A liquidação do montante de Euro 14 282 513 (Euro 15 280 109 - Euro 997 596), o qual integra juros devidos pelo pagamento diferido, de acordo com a portaria n.º 602/98, de 16 de Junho, publicada no Diário da República, 2.ª série, de 30 de Junho de 1998, far-se-á em prestações anuais e de acordo com o seguinte calendário:
 

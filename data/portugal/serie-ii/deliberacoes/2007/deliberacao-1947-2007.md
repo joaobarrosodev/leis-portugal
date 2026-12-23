@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1586674:por
 title: Deliberação n.º 1947/2007
 short_title: null
-summary: Promoção a encarregado de sector de Fernanda Brito
+summary: Promoção a encarregado de sector de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1947/2007
 
-Por deliberação do conselho de administração do Hospital de Santa Marta de 30 de Agosto de 2007, Fernanda Maria Termentina Baldeira Brito, auxiliar de acção médica principal do quadro residual do ex-Hospital de Santa Marta, foi promovida a encarregada de sector, do quadro do mesmo ex-Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
+Por deliberação do conselho de administração do Hospital de Santa Marta de 30 de Agosto de 2007, [nome], auxiliar de acção médica principal do quadro residual do ex-Hospital de Santa Marta, foi promovida a encarregada de sector, do quadro do mesmo ex-Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
 
 17 de Setembro de 2007. - O Vogal Executivo, Daniel Ferro.

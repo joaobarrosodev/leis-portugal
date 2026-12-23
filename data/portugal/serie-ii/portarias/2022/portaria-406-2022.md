@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181363028:por
 title: Portaria n.º 406/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, de 1.ª classe, à licenciada Margarida Maria Nunes Pereira Gil
+summary: Louvor e concessão da Medalha da Defesa Nacional, de 1.ª classe, à licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 406/2022
 
-Louvo, por proposta da Secretária de Estado de Recursos Humanos e Antigos Combatentes, a licenciada Margarida Maria Nunes Pereira Gil pela forma muito competente, dedicada e eficiente como desempenhou as funções de técnica especialista na área financeira do Gabinete da Secretária de Estado de Recursos Humanos e Antigos Combatentes.
+Louvo, por proposta da Secretária de Estado de Recursos Humanos e Antigos Combatentes, a licenciada [nome] pela forma muito competente, dedicada e eficiente como desempenhou as funções de técnica especialista na área financeira do Gabinete da Secretária de Estado de Recursos Humanos e Antigos Combatentes.
 
 Possuidora de vastos conhecimentos e experiência na área financeira, demonstrou em todas as circunstâncias uma grande serenidade, persistência e enorme capacidade de trabalho, de organização e rigor técnico, tornando-se um elemento fundamental para o acompanhamento e concretização de alguns processos relevantes na atividade da Secretaria de Estado de Recursos Humanos e Antigos Combatentes.
 
@@ -100,9 +102,9 @@ De igual modo, destaca-se o seu inestimável contributo para a concretização d
 
 A excelente preparação técnica evidenciada, conjugada com uma permanente disponibilidade que aliou ao profissionalismo demonstrado e às suas qualidades humanas, de que destaco a eficiência, proatividade, humanidade e espírito de colaboração, em muito contribuíram para a coesão e eficácia do Gabinete da Secretária de Estado de Recursos Humanos e Antigos Combatentes.
 
-Pelas razões enunciadas, expresso o meu público reconhecimento à licenciada Margarida Gil, pela elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais manifestadas, que contribuiu significativamente para a eficiência, prestígio e cumprimento da missão da Secretaria de Estado de Recursos Humanos e Antigos Combatentes.
+Pelas razões enunciadas, expresso o meu público reconhecimento à licenciada [nome], pela elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais manifestadas, que contribuiu significativamente para a eficiência, prestígio e cumprimento da missão da Secretaria de Estado de Recursos Humanos e Antigos Combatentes.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 1.ª classe, à licenciada Margarida Maria Nunes Pereira Gil.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 1.ª classe, à licenciada [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

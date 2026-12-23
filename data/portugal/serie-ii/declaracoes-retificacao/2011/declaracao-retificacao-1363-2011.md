@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Para os devidos efeitos se torna público que por ter saído com incorrecção o
 
 Onde se lê:
 
-«10.º Telma Maria dos Reis Marcelino Mendes - 15,47 valores.»
+«10.º [nome] - 15,47 valores.»
 
 deve ler-se:
 
-«10.º Telma Maria dos Reis Marcelo Mendes - 15,47 valores.»
+«10.º [nome] - 15,47 valores.»
 
 11 de Agosto de 2011. - A Presidente da Câmara, Maria Isabel Fernandes da Silva Soares.
 

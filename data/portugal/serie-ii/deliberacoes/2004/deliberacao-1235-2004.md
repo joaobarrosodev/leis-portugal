@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 1235/2004. - Por deliberação de 29 de Julho de 2004 do conselho de administração deste Centro:
 
-Maria Conceição Ferreira Cruz, enfermeira graduada, nível 1, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Setembro de 2004, pelo período de um ano.
+[nome], enfermeira graduada, nível 1, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Setembro de 2004, pelo período de um ano.
 
 Por deliberação de 9 de Setembro de 2004 do conselho de administração deste Centro:
 
-Maria Isabel Martins Vidal Correia Pereira dos Santos, enfermeira graduada, nível 1, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 19 de Setembro de 2004, pelo período de um ano.
+[nome], enfermeira graduada, nível 1, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 19 de Setembro de 2004, pelo período de um ano.
 
 24 de Setembro de 2004. - O Administrador Hospitalar, Carlos Gante.

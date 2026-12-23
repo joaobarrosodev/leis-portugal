@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 812/2004. - Por deliberação do conselho de administração do Instituto Português de Oncologia Francisco Gentil - Centro Regional do Porto, S. A., de 27 de Abril de 2004:
 
-Maria Adelaide Osório de Castro Pedrosa Dias, assistente hospitalar graduada de medicina interna do quadro de pessoal deste Centro, em regime de dedicação exclusiva, com trinta e cinco horas semanais - autorizada a sua passagem ao regime de dedicação exclusiva, com quarenta e duas horas semanais. (Isento de declaração de conformidade do Tribunal de Contas.)
+[nome], assistente hospitalar graduada de medicina interna do quadro de pessoal deste Centro, em regime de dedicação exclusiva, com trinta e cinco horas semanais - autorizada a sua passagem ao regime de dedicação exclusiva, com quarenta e duas horas semanais. (Isento de declaração de conformidade do Tribunal de Contas.)
 
 14 de Maio de 2004. - A Administradora, Marta Araújo.

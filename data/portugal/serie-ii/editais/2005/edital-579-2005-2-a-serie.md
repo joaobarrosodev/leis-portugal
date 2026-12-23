@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,17 +180,17 @@ Presidente - Dr. Nuno Manuel Grilo de Oliveira, professor-adjunto de nomeação 
 
 Vogais efectivos:
 
-Prof. Doutor João José Rio Tinto Azevedo, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Prof. [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Prof. Doutor José Inácio Ferrão de Paiva Martins, professor associado com agregação da Faculdade de Engenharia da Universidade do Porto.
+Prof. [nome], professor associado com agregação da Faculdade de Engenharia da Universidade do Porto.
 
-Prof. Doutor Luís Manuel Calado de Oliveira Martins, professor associado do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Prof. [nome], professor associado do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Prof. Doutor Rui Manuel Menezes Carneiro de Barros, professor associado com agregação do Departamento da Engenharia Civil da Faculdade de Engenharia da Universidade do Porto.
+Prof. [nome], professor associado com agregação do Departamento da Engenharia Civil da Faculdade de Engenharia da Universidade do Porto.
 
-Mestre José Lopes de Carvalho, professor-coordenador de nomeação definitiva da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Portalegre.
+Mestre [nome], professor-coordenador de nomeação definitiva da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Portalegre.
 
-Vogal suplente - Prof. Doutor Pedro Guilherme Sampaio Viola Parreira, professor associado do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Vogal suplente - Prof. [nome], professor associado do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
 Da decisão do júri não cabe recurso, salvo em caso de vício de forma.
 

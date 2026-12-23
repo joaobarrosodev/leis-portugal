@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:927624556:por
 title: Deliberação n.º 996/2025
 short_title: null
-summary: Nomeia Elisabete Maria Viegas Frutuoso para o cargo de diretora da Unidade de Serviços Jurídicos e de Apoio à Administração
-  Local.
+summary: Nomeia [nome] para o cargo de diretora da Unidade de Serviços Jurídicos e de Apoio à Administração Local.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +96,7 @@ validation:
 
 # Deliberação n.º 996/2025
 
-De acordo com o disposto nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi aberto procedimento concursal, através do [Aviso (extrato) n.º 20836/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/20836-2024-888344754), publicado na 2.ª série do Diário da República n.º 183, de 20 de setembro de 2025, e na Bolsa de Emprego Público (BEP) com o código OE202409/0717, com vista ao preenchimento do cargo de direção intermédia de 1.º grau, para a Unidade de Serviços Jurídicos e de Apoio à Administração Local, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P. Cumpridos todos os formalismos legais e concluído o processo de seleção, o júri propôs, fundamentadamente, que a designação para o cargo recaísse sobre a candidata Dra. Elisabete Maria Viegas Frutuoso, por preencher os requisitos legais exigidos e possuir o perfil e as características necessárias ao exercício das atribuições e à prossecução dos objetivos da Unidade de Serviços Jurídicos e de Apoio à Administração Local, conforme evidencia a nota curricular que se anexa. O Conselho Diretivo, deliberou, assim, nos termos dos n.os9 a 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar para o cargo de Diretora da Unidade de Serviços Jurídicos e de Apoio à Administração Local, a Dra. Elisabete Maria Viegas Frutuoso, com efeitos a 01 de maio de 2025, pelo período de três anos, renovável por iguais períodos de tempo.
+De acordo com o disposto nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi aberto procedimento concursal, através do [Aviso (extrato) n.º 20836/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/20836-2024-888344754), publicado na 2.ª série do Diário da República n.º 183, de 20 de setembro de 2025, e na Bolsa de Emprego Público (BEP) com o código OE202409/0717, com vista ao preenchimento do cargo de direção intermédia de 1.º grau, para a Unidade de Serviços Jurídicos e de Apoio à Administração Local, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P. Cumpridos todos os formalismos legais e concluído o processo de seleção, o júri propôs, fundamentadamente, que a designação para o cargo recaísse sobre a candidata Dra. [nome], por preencher os requisitos legais exigidos e possuir o perfil e as características necessárias ao exercício das atribuições e à prossecução dos objetivos da Unidade de Serviços Jurídicos e de Apoio à Administração Local, conforme evidencia a nota curricular que se anexa. O Conselho Diretivo, deliberou, assim, nos termos dos n.os9 a 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar para o cargo de Diretora da Unidade de Serviços Jurídicos e de Apoio à Administração Local, a Dra. [nome], com efeitos a 01 de maio de 2025, pelo período de três anos, renovável por iguais períodos de tempo.
 
 Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/445-2024-859718352), de 9 de abril, publicada no Diário da República n.º 70, 2.ª série.
 
@@ -103,36 +104,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 ## ANEXO — Nota Curricular
 
-1 - Dados biográficos:
-
-Nome: Elisabete Maria Viegas Frutuoso;
-
-Naturalidade: Figueira da Foz;
-
-Data de Nascimento: [data].
-
-2 - Habilitações literárias:
-
-1994 - Licenciatura em Direito pela Faculdade de Direito da Universidade de Coimbra;
-
-1995/1996 - Pós-graduação de Direito do Ordenamento, do Urbanismo e do Ambiente, CEDOUA - Faculdade de Direito da Universidade de Coimbra;
-
-2009/2010 - Frequência da Pós-graduação em Contratação Pública, III Curso, CEDIPRE - Faculdade de Direito da Universidade de Coimbra;
-
-2019 - IV Curso de Especialização Direito do Emprego Público, CEDIPRE - Faculdade de Direito da Universidade de Coimbra.
-
-3 - Experiência profissional:
-
-Junho 2023 a abril 2025 - em acumulação com o cargo de Chefe de Divisão de Apoio Jurídico, assegurou, na área jurídica, a continuidade das funções inerentes ao cargo de Direção da Unidade de Serviços Jurídicos e de Apoio à Administração Local da Comissão de Coordenação e Desenvolvimento Regional do Centro, dada a vacatura deste cargo desde a referida data;
-
-Março 2019 a abril 2025 - Chefe de Divisão de Apoio Jurídico na Unidade de Serviços Jurídicos e de Apoio à Administração Local da Comissão de Coordenação e Desenvolvimento Regional do Centro;
-
-2002 a 2019 - Exerceu funções, como Técnica Superior, na Divisão de Apoio Jurídico da Direção de Serviços de Apoio Jurídico e à Administração Local da Comissão de Coordenação e Desenvolvimento Regional do Centro de assessoria jurídica à Autoridade de Gestão do Programa Operacional Regional do Centro e respetiva Estrutura de Apoio Técnico, à Presidência, bem como a entidades externas e beneficiárias, incluindo autarquias locais e CIM, na área do Direito Administrativo e Comunitário;
-
-2000 a 2002 - Exerceu funções, como Técnica Superior, na Divisão de Apoio Jurídico da Direção Regional de Administração Autárquica da Comissão de Coordenação e Desenvolvimento Regional do Centro de assessoria jurídica na área do Direito Administrativo e Comunitário;
-
-1999 a 2000 - Estágio Profissional na Divisão de Apoio Jurídico da Direção Regional de Administração Autárquica da Comissão de Coordenação e Desenvolvimento Regional do Centro, com funções na área de Direito Administrativo e Comunitário;
-
-1996 a 1998 - Estágio de Advocacia promovido pelo Conselho Distrital de Coimbra da Ordem dos Advogados Portugueses e inscrição na Ordem dos Advogados.
+[…]
 
 319129522

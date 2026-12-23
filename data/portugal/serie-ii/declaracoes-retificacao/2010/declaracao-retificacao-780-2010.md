@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ O despacho n.º 26692/2009, que subdelega competências do director de Sistemas 
 
 Assim, no n.º 2, onde se lê:
 
-«2 - Subdelegar no Engenheiro João Paulo da Silva dos Santos, chefe da Divisão de Tecnologias de Informação (DSI2), os poderes necessários para, sem possibilidade de nova subdelegação.»
+«2 - Subdelegar no Engenheiro [nome], chefe da Divisão de Tecnologias de Informação (DSI2), os poderes necessários para, sem possibilidade de nova subdelegação.»
 
 deve ler-se:
 
-«2 - Subdelegar no engenheiro José Paulo da Silva dos Santos, chefe da Divisão de Tecnologias de Informação (DSI2), os poderes necessários para, sem possibilidade de nova subdelegação.»
+«2 - Subdelegar no engenheiro [nome], chefe da Divisão de Tecnologias de Informação (DSI2), os poderes necessários para, sem possibilidade de nova subdelegação.»
 
 13 de Abril de 2010. - O Director de Sistemas e Tecnologias de Informação, Augusto Manuel Matos Parreira Fragoso.
 

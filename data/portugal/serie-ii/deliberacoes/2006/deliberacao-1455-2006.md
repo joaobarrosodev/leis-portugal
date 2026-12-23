@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,14 +92,14 @@ validation:
 
 # Deliberação n.º 1455/2006
 
-Por deliberação do conselho de administração do Hospital Amato Lusitano - Castelo Branco de 22 de Setembro de 2006, é nomeada a comissão de avaliação curricular para acesso à categoria de assistente graduado de medicina interna, nos termos do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, da assistente de medicina interna Dr.ª Rita Maria Franco Belico Velasco Resende:
+Por deliberação do conselho de administração do Hospital Amato Lusitano - Castelo Branco de 22 de Setembro de 2006, é nomeada a comissão de avaliação curricular para acesso à categoria de assistente graduado de medicina interna, nos termos do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, da assistente de medicina interna Dr.ª [nome]:
 
-Presidente - Dr. João António Dâmaso Frederico, director clínico e chefe de serviço de medicina interna do Hospital Amato Lusitano - Castelo Branco.
+Presidente - Dr. [nome], director clínico e chefe de serviço de medicina interna do Hospital Amato Lusitano - Castelo Branco.
 
 Vogais:
 
-Dr. João Manuel Ferreira Gabriel, chefe de serviço de medicina interna do Hospital Amato Lusitano - Castelo Branco.
+Dr. [nome], chefe de serviço de medicina interna do Hospital Amato Lusitano - Castelo Branco.
 
-Dr. João José Reis Pereira, chefe de serviço de medicina interna do Hospital de Sousa Martins, Guarda.
+Dr. [nome], chefe de serviço de medicina interna do Hospital de Sousa Martins, Guarda.
 
 4 de Outubro de 2006. - O Presidente do Conselho de Administração, José Manuel Sanches Pires.

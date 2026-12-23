@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -339,7 +341,7 @@ Estadia Média - Relação entre o número de dormidas e o número de hóspedes 
 
 Nos últimos cinco anos registou-se um aumento anual do número de residentes na Região Autónoma dos Açores (+1,34 % entre 2021 e 2025) e na ilha do Pico (+3,88 %).
 
-Relativamente à população residente no concelho do Lajes do Pico, verifica-se uma ligeira diminuição do número de residentes entre os anos 2021 e 2025, passando de 4.403 residentes em 2021 para 4.410 residentes em 2025.
+Relativamente à população residente no concelho do Lajes do Pico, verifica-se uma ligeira diminuição do número de residentes entre os anos 2021 e 2025, passando de 4.403 residentes em [morada] para 4.410 residentes em [morada].
 
 Tabela 1
 

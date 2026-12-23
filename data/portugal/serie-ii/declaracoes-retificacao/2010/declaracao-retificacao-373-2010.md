@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por ter saído com inexactidão o despacho n.º 2712/2010 (2.ª série), publicado no Diário da República, 2.ª série, n.º 28, de 10 de Fevereiro de 2010, rectifica-se que onde se lê «Nos termos do artigo 15.º do [Decreto-Lei n.º 50/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-1978-447101), de 28 de Março» deve ler-se «Nos termos do artigo 15.º do Decreto-Lei n.º 170/08, de 26 de Agosto».
 
-18 de Fevereiro de 2010. - A Juíza-Secretária, Maria João de Sousa e Faro.
+18 de Fevereiro de 2010. - A Juíza-Secretária, [nome].
 
 202932551

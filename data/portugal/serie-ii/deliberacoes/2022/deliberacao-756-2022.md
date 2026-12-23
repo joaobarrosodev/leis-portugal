@@ -4,7 +4,7 @@ id: pt:dre:185335278:por
 title: Deliberação n.º 756/2022
 short_title: null
 summary: Delegação de competências no presidente do Instituto de Investigação em Biomateriais, Biodegradáveis e Biomiméticos,
-  Prof. Doutor Rui Luís Gonçalves Reis
+  Prof. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -209,7 +211,7 @@ CF = 70 % AC + 30 % EPS = 100 %
 
 21 - Composição do júri:
 
-21.1 - O júri do concurso é presidido por João Miguel Cortês Trigo Pereira, chefe de divisão, tendo como vogais efectivos os técnicos superiores Nélson Lourenço e Nuno Fernando de Vasconcelos Figueiredo Tavares e como suplentes os técnicos superiores Aldina Martins Carvalho e Ana Cláudia Moreira da Costa Rebelo Castro Roriz.
+21.1 - O júri do concurso é presidido por [nome], chefe de divisão, tendo como vogais efectivos os técnicos superiores [nome] e como suplentes os técnicos superiores [nome].
 
 21.2 - O presidente do júri será substituído, nas suas faltas e impedimentos, pelo vogal efectivo identificado em primeiro lugar.
 

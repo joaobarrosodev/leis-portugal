@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 790/2003. - Por deliberações do conselho de administração do Hospital de Santa Marta, S. A., de 14 de Maio de 2003:
 
-Maria da Graça Silva Quaresma Pessoa, Maria Clara da Silva de Oliveira Vital, Mário Alberto Matos Duque e Susana Maria Sardinha Vieira Ramos, enfermeiros especialistas do quadro do Hospital de Santa Marta, S. A. - promovidos a enfermeiros-chefes do quadro do mesmo Hospital, considerando-se exonerados da anterior categoria a partir da data de aceitação da nomeação.
+[nome], [nome], [nome], enfermeiros especialistas do quadro do Hospital de Santa Marta, S. A. - promovidos a enfermeiros-chefes do quadro do mesmo Hospital, considerando-se exonerados da anterior categoria a partir da data de aceitação da nomeação.
 
-Mónica Alexandra Miranda Pereira, enfermeira graduada do quadro do Hospital de Santa Marta, S. A. - promovida a enfermeira-chefe do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
+[nome], enfermeira graduada do quadro do Hospital de Santa Marta, S. A. - promovida a enfermeira-chefe do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

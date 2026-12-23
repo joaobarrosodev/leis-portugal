@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -261,7 +263,7 @@ Coeficiente de Desincentivo: 1,77
 
 Cálculo Final: 0,274 € × 1,77 × 1,00 = 0,49 €/hora (s/IVA)
 
-4.4 - Cálculo do Bilhete Máximo Diário - 3€ (c/IVA)
+4.4 - Cálculo do Bilhete [nome] - 3€ (c/IVA)
 
 A) Zona Verde e Zona Azul - Bilhete 3€/dia
 

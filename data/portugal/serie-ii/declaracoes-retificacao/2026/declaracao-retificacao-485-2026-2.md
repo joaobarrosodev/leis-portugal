@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,7 +131,7 @@ Torna-se público que, por ter saído com inexatidões o texto dos avisos de hom
 
 Assim:
 
-1 - No [Aviso (extrato) n.º 68/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/68-2026-993605835), publicado no Diário da República, 2.ª série, n.º 1, de 2 de janeiro de 2026, da trabalhadora Margarida Filipa Águas Reis Conde:
+1 - No [Aviso (extrato) n.º 68/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/68-2026-993605835), publicado no Diário da República, 2.ª série, n.º 1, de 2 de janeiro de 2026, da trabalhadora [nome]:
 
 Onde se lê:
 
@@ -139,7 +141,7 @@ deve ler-se:
 
 «[...] por deliberação do Conselho de Administração, no dia 23 de dezembro de 2025 [...]».
 
-2 - No [Aviso (extrato) n.º 30682/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/30682-2025-989282013), publicado no Diário da República, 2.ª série, n.º 242, de 17 de dezembro de 2025, do trabalhador André Guilherme Coelho Gonçalves:
+2 - No [Aviso (extrato) n.º 30682/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/30682-2025-989282013), publicado no Diário da República, 2.ª série, n.º 242, de 17 de dezembro de 2025, do trabalhador [nome]:
 
 Onde se lê:
 
@@ -149,7 +151,7 @@ deve ler-se:
 
 «[...] por deliberação do Conselho de Administração, no dia 25 de novembro de 2025 [...]».
 
-3 - No [Aviso (extrato) n.º 30681/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/30681-2025-989282012), publicado no Diário da República, 2.ª série, n.º 242, de 17 de dezembro de 2025, do trabalhador Marco Paulo Barata da Cunha:
+3 - No [Aviso (extrato) n.º 30681/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/30681-2025-989282012), publicado no Diário da República, 2.ª série, n.º 242, de 17 de dezembro de 2025, do trabalhador [nome]:
 
 Onde se lê:
 
@@ -159,7 +161,7 @@ deve ler-se:
 
 «[...] por deliberação do Conselho de Administração, no dia 25 de novembro de 2025 [...]».
 
-4 - No [Aviso (extrato) n.º 30679/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/30679-2025-989282010), publicado no Diário da República, 2.ª série, n.º 242, de 17 de dezembro de 2025, do trabalhador António Santos Silva Brito:
+4 - No [Aviso (extrato) n.º 30679/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/30679-2025-989282010), publicado no Diário da República, 2.ª série, n.º 242, de 17 de dezembro de 2025, do trabalhador [nome]:
 
 Onde se lê:
 
@@ -169,7 +171,7 @@ deve ler-se:
 
 «[...] por deliberação do Conselho de Administração, no dia 25 de novembro de 2025 [...]».
 
-5 - No [Aviso (extrato) n.º 30680/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/30680-2025-989282011), publicado no Diário da República, 2.ª série, n.º 242, de 17 de dezembro de 2025, da trabalhadora Cátia Filipa dos Reis Marques:
+5 - No [Aviso (extrato) n.º 30680/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/30680-2025-989282011), publicado no Diário da República, 2.ª série, n.º 242, de 17 de dezembro de 2025, da trabalhadora [nome]:
 
 Onde se lê:
 
@@ -179,7 +181,7 @@ deve ler-se:
 
 «[...] por deliberação do Conselho de Administração, no dia 25 de novembro de 2025 [...]».
 
-6 - No [Aviso (extrato) n.º 5446/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/5446-2026-1070762070), publicado no Diário da República, 2.ª série, n.º 49, de 11 de março de 2026, da trabalhadora Mariana Fonseca Nunes:
+6 - No [Aviso (extrato) n.º 5446/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/5446-2026-1070762070), publicado no Diário da República, 2.ª série, n.º 49, de 11 de março de 2026, da trabalhadora [nome]:
 
 Onde se lê:
 
@@ -189,7 +191,7 @@ deve ler-se:
 
 «[...] por deliberação do Conselho de Administração, no dia 27 de janeiro de 2026 [...]».
 
-7 - No [Aviso (extrato) n.º 5444/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/5444-2026-1070762068), publicado no Diário da República, 2.ª série, n.º 49, de 11 de março de 2026, da trabalhadora Andreia Sofia Farias Pires:
+7 - No [Aviso (extrato) n.º 5444/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/5444-2026-1070762068), publicado no Diário da República, 2.ª série, n.º 49, de 11 de março de 2026, da trabalhadora [nome]:
 
 Onde se lê:
 
@@ -199,7 +201,7 @@ deve ler-se:
 
 «[...] por deliberação do Conselho de Administração, no dia 11 de fevereiro de 2026 [...]».
 
-8 - No [Aviso (extrato) n.º 31680/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/31680-2025-993056205), publicado no Diário da República, 2.ª série, n.º 250, de 30 de dezembro de 2025, do trabalhador Nuno Fernando Abrantes Martins:
+8 - No [Aviso (extrato) n.º 31680/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/31680-2025-993056205), publicado no Diário da República, 2.ª série, n.º 250, de 30 de dezembro de 2025, do trabalhador [nome]:
 
 Onde se lê:
 
@@ -209,7 +211,7 @@ deve ler-se:
 
 «[...] por deliberação do Conselho de Administração, no dia 23 de dezembro de 2025 [...]».
 
-9 - No [Aviso (extrato) n.º 622/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/622-2026-1003372792), publicado no Diário da República, 2.ª série, n.º 7, de 12 de janeiro de 2026, da trabalhadora Maria Odete Pereira Fernandes Antunes:
+9 - No [Aviso (extrato) n.º 622/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/622-2026-1003372792), publicado no Diário da República, 2.ª série, n.º 7, de 12 de janeiro de 2026, da trabalhadora [nome]:
 
 Onde se lê:
 
@@ -219,7 +221,7 @@ deve ler-se:
 
 «[...] por deliberação do Conselho de Administração, no dia 23 de dezembro de 2025 [...]».
 
-10 - No [Aviso (extrato) n.º 5445/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/5445-2026-1070762069), publicado no Diário da República, 2.ª série, n.º 49, de 11 de março de 2026, da trabalhadora Catarina Filipa da Costa Silveira:
+10 - No [Aviso (extrato) n.º 5445/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/5445-2026-1070762069), publicado no Diário da República, 2.ª série, n.º 49, de 11 de março de 2026, da trabalhadora [nome]:
 
 Onde se lê:
 

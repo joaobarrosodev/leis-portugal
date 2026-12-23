@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:163442078:por
 title: Regulamento n.º 437/2021
 short_title: null
-summary: Regulamento de Cedência de Lotes no Loteamento Industrial de Vilar Formoso
+summary: Regulamento de Cedência de Lotes no Loteamento Industrial de [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 # Regulamento n.º 437/2021
 
-António José Monteiro Machado, Presidente da Câmara Municipal de Almeida, torna público, nos termos da alínea t) do n.º 1 do artigo 35.º, e para efeitos do disposto no artigo 56.º, ambos do anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e no artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, que a Assembleia Municipal de Almeida, em sessão ordinária realizada a 30 de abril de 2021, sob proposta da Câmara Municipal, aprovou a segunda alteração ao Regulamento de Cedência de Lotes no Loteamento Industrial de Vilar Formoso, face ao preceituado na alínea g) do n.º 1 do artigo 25.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
+António José Monteiro Machado, Presidente da Câmara Municipal de Almeida, torna público, nos termos da alínea t) do n.º 1 do artigo 35.º, e para efeitos do disposto no artigo 56.º, ambos do anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e no artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, que a Assembleia Municipal de Almeida, em sessão ordinária realizada a 30 de abril de 2021, sob proposta da Câmara Municipal, aprovou a segunda alteração ao Regulamento de Cedência de Lotes no Loteamento Industrial de [nome], face ao preceituado na alínea g) do n.º 1 do artigo 25.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
 Mais torna público, que a referida alteração foi submetida a um período de consulta pública, por 30 dias, nos termos do n.º 2 do artigo 101.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro.
 
@@ -116,7 +118,7 @@ Para constar publica-se a presente alteração ao Regulamento, que vai ser dispo
 
 6 de maio de 2021. - O Presidente da Câmara Municipal, António José Monteiro Machado.
 
-Segunda Alteração ao Regulamento de Cedência de Lotes no Loteamento Industrial de Vilar Formoso
+Segunda Alteração ao Regulamento de Cedência de Lotes no Loteamento Industrial de [nome]
 
 ###### Artigo 1.º — Lei habilitante
 
@@ -124,13 +126,13 @@ O presente Regulamento tem o seu suporte legal no artigo 39.º, n.º 2, alínea 
 
 ###### Artigo 2.º — Objeto e Âmbito
 
-Este Regulamento tem por objetivo estabelecer as regras e condições de alienação dos lotes de terreno que constituem o loteamento industrial de Vilar Formoso e de apoio à criação de postos de trabalho.
+Este Regulamento tem por objetivo estabelecer as regras e condições de alienação dos lotes de terreno que constituem o loteamento industrial de [nome] e de apoio à criação de postos de trabalho.
 
 ###### Artigo 3.º — Venda
 
 A venda pode efetuar-se em negociação direta com os interessados sem a utilização de hasta pública, dado que o preço da transação é genericamente por metro quadrado para o conjunto de lotes.
 
-1 - Será vendido o direito de propriedade dos lotes de terreno, incluídos no loteamento industrial de Vilar Formoso aos indivíduos ou empresas que estejam interessados em aí construir unidades industriais, comerciais ou de serviços.
+1 - Será vendido o direito de propriedade dos lotes de terreno, incluídos no loteamento industrial de [nome] aos indivíduos ou empresas que estejam interessados em aí construir unidades industriais, comerciais ou de serviços.
 
 2 - A venda será efetuada aos interessados que a solicitem, os quais deverão apresentar na Câmara Municipal de Almeida o seu pedido, que deve ser instruído com os seguintes elementos:
 
@@ -202,7 +204,7 @@ d) No caso de incumprimento, por parte dos adquirentes, do estipulado na alínea
 
 ###### Artigo 11.º — Subsídio
 
-1 - A Câmara Municipal de Almeida poderá conceder aos investidores que venham a instalar indústrias, comércios ou serviços no loteamento industrial de Vilar Formoso um subsídio de importância equivalente ao encargo patronal junto da Segurança Social, durante o primeiro ano de trabalho líquido, tendo por base o salário mínimo nacional, por cada posto de trabalho criado para além de cinco, desde que os mesmos postos de trabalho se mantenham por um período mínimo de cinco anos. Caso contrário o município deverá ser ressarcido do montante despendido.
+1 - A Câmara Municipal de Almeida poderá conceder aos investidores que venham a instalar indústrias, comércios ou serviços no loteamento industrial de [nome] um subsídio de importância equivalente ao encargo patronal junto da Segurança Social, durante o primeiro ano de trabalho líquido, tendo por base o salário mínimo nacional, por cada posto de trabalho criado para além de cinco, desde que os mesmos postos de trabalho se mantenham por um período mínimo de cinco anos. Caso contrário o município deverá ser ressarcido do montante despendido.
 
 2 - O apoio referido no número anterior apenas será concedido passado um ano do facto que deu origem à sua atribuição, devendo ser feita a prova de descontos para a segurança social nos 12 meses anteriores.
 

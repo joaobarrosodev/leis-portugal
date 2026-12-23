@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -558,7 +560,7 @@ Podem beneficiar de isenção de taxas as prestações de serviços e as licenç
 
 4 - Os valores das taxas resultam do Estudo que constitui o Anexo I ao presente Regulamento.
 
-###### Artigo 16.º — Aplicação do IVA e do Imposto de Selo
+###### Artigo 16.º — Aplicação do [nome]
 
 1 - Os preços sujeitos a Imposto de Valor Acrescentado têm o valor deste imposto devido ao Estado, à taxa legal concretamente aplicável, incluído no respectivo montante, salvo se o presente regulamento dispuser em contrário.
 
@@ -956,7 +958,7 @@ b) Sem fins lucrativos - 19,57 (euro)
 
 ###### Artigo 48.º — Inspecção de ascensores, montacargas, escadas mecânicas e tapetes rolantes
 
-1 - Além dos fundamentos anteriormente referidos no presente Regulamento, as taxas do presente artigo são também estabelecidas nos termos da alínea d) do n.º 7 do artigo 64.º da LAL e do [Decreto-Lei n.º 320/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2002-391196), de 28 de Dezembro.
+1 - Além dos fundamentos anteriormente referidos no presente Regulamento, as taxas do presente artigo são também estabelecidas nos termos da alínea d) do n.º 7 do artigo 64.º da [nome] n.º 320/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2002-391196), de 28 de Dezembro.
 
 2 - Pela realização de inspecção periódica ou extraordinária de ascensor, montacargas, escada mecânica ou tapete rolante - 103,00 (euro).
 
@@ -1560,7 +1562,7 @@ Além dos fundamentos anteriormente referidos no presente Regulamento, as taxas 
 
 ###### Artigo 112.º — Fundamento Legal
 
-Além dos fundamentos anteriormente referidos no presente Regulamento, as taxas da presente Secção são também estabelecidas nos termos das alíneas b) do n.º 7 do artigo 64.º da LAL e do [Decreto-Lei n.º 280/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-2007-637402), de 7 de Agosto.
+Além dos fundamentos anteriormente referidos no presente Regulamento, as taxas da presente Secção são também estabelecidas nos termos das alíneas b) do n.º 7 do artigo 64.º da [nome] n.º 280/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-2007-637402), de 7 de Agosto.
 
 ###### Artigo 113.º — Ocupação utilização ou aproveitamento do subsolo
 
@@ -1626,7 +1628,7 @@ Os preços previstos na presente Secção são estabelecidos nos termos da alín
 
 ###### Artigo 121.º — Cedência de Auditórios Municipais
 
-1 - Pela utilização do espaço do Auditório da Câmara Municipal, do Auditório do Paço da Cultura, do Auditório Tempo e Poesia da Biblioteca Municipal Eduardo Lourenço ou do Auditório do Pavilhão de São Miguel, é devido o preço de 21,98 (euro) por hora.
+1 - Pela utilização do espaço do Auditório da Câmara Municipal, do Auditório do [nome], do Auditório Tempo e Poesia da Biblioteca Municipal Eduardo Lourenço ou do Auditório do Pavilhão de São Miguel, é devido o preço de 21,98 (euro) por hora.
 
 2 - Os preços do presente artigo incluem IVA à taxa legal.
 
@@ -2036,7 +2038,7 @@ Além dos fundamentos anteriormente referidos no presente Regulamento, as taxas 
 
 ###### Artigo 162.º — Destruição de revestimento vegetal
 
-1 - Além dos fundamentos anteriormente referidos no presente Regulamento, as taxas do presente artigo são também estabelecidas nos termos da alínea a) do n.º 5 do artigo 64.º da LAL e do [Decreto-Lei n.º 139/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-1989-625604), de 28 de Abril.
+1 - Além dos fundamentos anteriormente referidos no presente Regulamento, as taxas do presente artigo são também estabelecidas nos termos da alínea a) do n.º 5 do artigo 64.º da [nome] n.º 139/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-1989-625604), de 28 de Abril.
 
 2 - Pela tramitação e emissão de licença para acções de destruição do revestimento vegetal até 50 hectares que não tenham fins agrícolas, bem como para as acções de aterro ou escavação que conduzam à alteração do relevo natural e das camadas do solo arável até 50 hectares é devida a taxa de 10,39 (euro).
 

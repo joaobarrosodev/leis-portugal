@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,13 +84,13 @@ validation:
 
 # Despacho (extrato) n.º 13120/2025
 
-Por despacho de 11/02/2025, do Reitor da Universidade do Minho, foi autorizada a celebração do contrato de trabalho em funções públicas por tempo indeterminado em regime de tenure, com o Doutor José Manuel Machado Ferreira, na categoria de Professor Catedrático, do mapa de pessoal da Universidade do Minho, na sequência de concurso de internacional, na área disciplinar de Informática, com efeitos a partir de 11/02/2025, com direito à remuneração base de 5.386,59 €, correspondente ao escalão 2, índice 300, do Estatuto Remuneratório do pessoal docente universitário.
+Por despacho de 11/02/2025, do Reitor da Universidade do Minho, foi autorizada a celebração do contrato de trabalho em funções públicas por tempo indeterminado em regime de tenure, com o Doutor [nome], na categoria de Professor Catedrático, do mapa de pessoal da Universidade do Minho, na sequência de concurso de internacional, na área disciplinar de Informática, com efeitos a partir de 11/02/2025, com direito à remuneração base de 5.386,59 €, correspondente ao escalão 2, índice 300, do Estatuto Remuneratório do pessoal docente universitário.
 
-Por despacho de 28/05/2025, do Reitor da Universidade do Minho, foi autorizada a celebração do contrato de trabalho em funções públicas por tempo indeterminado em regime de tenure, com a Doutora Maria Cláudia Gonçalves Cunha Pascoal, na categoria de Professor Catedrático, do mapa de pessoal da Universidade do Minho, na sequência de concurso de internacional, na área disciplinar de Biologia, com efeitos a partir de 28/05.2025, com direito à remuneração base de 5.117,26 €, correspondente ao escalão 1, índice 285, do Estatuto Remuneratório do pessoal docente universitário.
+Por despacho de 28/05/2025, do Reitor da Universidade do Minho, foi autorizada a celebração do contrato de trabalho em funções públicas por tempo indeterminado em regime de tenure, com a Doutora [nome], na categoria de Professor Catedrático, do mapa de pessoal da Universidade do Minho, na sequência de concurso de internacional, na área disciplinar de Biologia, com efeitos a partir de 28/05.2025, com direito à remuneração base de 5.117,26 €, correspondente ao escalão 1, índice 285, do Estatuto Remuneratório do pessoal docente universitário.
 
-Por despacho de 18/09/2025, do Reitor da Universidade do Minho, foi autorizada a celebração do contrato de trabalho em funções públicas por tempo indeterminado em regime de tenure, com a Doutora Ana Vera Alves Machado Nóbrega, na categoria de Professor Catedrático, do mapa de pessoal da Universidade do Minho, na sequência de concurso de internacional, na área disciplinar de Ciência e Engenharia de Polímeros e Compósitos, com efeitos a partir de 18/09/2025, com direito à remuneração base de 5.117,26€, correspondente ao escalão 1, índice 285, do Estatuto Remuneratório do pessoal docente universitário.
+Por despacho de 18/09/2025, do Reitor da Universidade do Minho, foi autorizada a celebração do contrato de trabalho em funções públicas por tempo indeterminado em regime de tenure, com a Doutora [nome], na categoria de Professor Catedrático, do mapa de pessoal da Universidade do Minho, na sequência de concurso de internacional, na área disciplinar de Ciência e Engenharia de Polímeros e Compósitos, com efeitos a partir de 18/09/2025, com direito à remuneração base de 5.117,26€, correspondente ao escalão 1, índice 285, do Estatuto Remuneratório do pessoal docente universitário.
 
-Por despacho de 14/11/2025, do Reitor da Universidade do Minho, foi autorizada a celebração do contrato de trabalho em funções públicas por tempo indeterminado em regime de tenure, com o Doutor João José Fernandes Cardoso Araújo Cerqueira, na categoria de Professor Catedrático, do mapa de pessoal da Universidade do Minho, na sequência de concurso de internacional, na área disciplinar de Medicina, com efeitos a partir de 21/11/2025, com direito à remuneração base de 3.411,51€, correspondente ao escalão 1, índice 285, do Estatuto Remuneratório do pessoal docente universitário.
+Por despacho de 14/11/2025, do Reitor da Universidade do Minho, foi autorizada a celebração do contrato de trabalho em funções públicas por tempo indeterminado em regime de tenure, com o Doutor [nome], na categoria de Professor Catedrático, do mapa de pessoal da Universidade do Minho, na sequência de concurso de internacional, na área disciplinar de Medicina, com efeitos a partir de 21/11/2025, com direito à remuneração base de 3.411,51€, correspondente ao escalão 1, índice 285, do Estatuto Remuneratório do pessoal docente universitário.
 
 10 de outubro de 2025. - A Diretora de Serviços, Aleida Lopes Vaz Carvalho.
 

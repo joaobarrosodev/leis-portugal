@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,23 +97,23 @@ Assim, onde se lê:
 
 b) Execução de uma peça obrigatória, sem acompanhamento, como se indica:
 
-Saxofone alto/tenor - Allegro de Concerto para Saxofone alto op. 106 de A. Vitorino d'Almeida;
+Saxofone alto/tenor - Allegro de Concerto para Saxofone alto op. 106 de [nome];
 
-Bombardino/Barítono - Fantasia para Bombardino de Gordon Jacob;
+Bombardino/Barítono - Fantasia para [nome];
 
 Cordas/violino - Sonata n.º 1 em Sol menor para violino de J. S. Bach;
 
 Cordas/viola de arco - Suite V em Dó menor para viola solo de J. S. Bach;
 
-Harpa - Concerto em Lá Maior para Harpa de Karl Dittersdorf;
+Harpa - Concerto em Lá Maior para [nome];
 
 Teclados/piano - Impromptus em Dó sustenido menor para piano op. 66 de F. Chopin;
 
-Percussão - Blues for Gilbert para Vibrafone de Mark Glentworth;
+Percussão - Blues for Gilbert para [nome];
 
-Test-claire para caixa de Jacques Delécluse;
+Test-claire para caixa de [nome];
 
-Estudo para Timbales n.º 45 (Pauken-und kleine trommelschule) de Franz Krüger.»
+Estudo para Timbales n.º 45 (Pauken-und kleine trommelschule) de [nome].»
 
 deve ler-se:
 
@@ -119,25 +121,25 @@ deve ler-se:
 
 b) Execução de uma peça obrigatória, sem acompanhamento, como se indica:
 
-Saxofone alto/tenor - Allegro de Concerto para Saxofone alto op. 106 de A. Vitorino d'Almeida.
+Saxofone alto/tenor - Allegro de Concerto para Saxofone alto op. 106 de [nome].
 
-Diversions para Saxofone Tenor de Morton Gould;
+Diversions para [nome];
 
-Bombardino/barítono - Fantasia para Bombardino de Gordon Jacob;
+Bombardino/barítono - Fantasia para [nome];
 
 Cordas/violino - Sonata n.º 1 em sol menor para violino de J. S. Bach;
 
 Cordas/viola de arco - Suite V em dó menor para viola solo de J. S. Bach;
 
-Harpa - concerto em Lá Maior para Harpa de Karl Dittersdorf;
+Harpa - concerto em Lá Maior para [nome];
 
 Teclados/piano - Impromptus em dó sustenido menor para piano op. 66 de F. Chopin;
 
-Percussão - Blues for Gilbert para Vibrafone de Mark Glentworth;
+Percussão - Blues for Gilbert para [nome];
 
-Test-claire para caixa de Jacques Delécluse;
+Test-claire para caixa de [nome];
 
-Estudo para Timbales n.º 45 (Pauken-und kleine trommelschule) de Franz Krüger.»
+Estudo para Timbales n.º 45 (Pauken-und kleine trommelschule) de [nome].»
 
 e onde se lê:
 
@@ -145,15 +147,15 @@ e onde se lê:
 
 b) Execução de uma peça obrigatória, sem acompanhamento, como se indica:
 
-Trompete/Cornetim/Fliscorne - Sonata de Thorval Hansen;
+Trompete/Cornetim/Fliscorne - [nome];
 
-Trompa de Harmonia - Nocturno Op. 7 de Franz Strauss;
+Trompa de Harmonia - Nocturno Op. 7 de [nome];
 
-Bombardino/Tuba - Rhapsody for Eufhonium de James Curnow;
+Bombardino/Tuba - Rhapsody for [nome];
 
-Trombone Sib (pistons) - Rhapsody for Eufhonium de James Curnow;
+Trombone Sib (pistons) - Rhapsody for [nome];
 
-Percussão - Sonatina Clássica de Miller Troje.»
+Percussão - [nome].»
 
 deve ler-se:
 
@@ -161,23 +163,23 @@ deve ler-se:
 
 b) Execução de uma peça obrigatória, sem acompanhamento, como se indica:
 
-Trompete/cornetim/fliscorne - Sonata de Thorval Hansen;
+Trompete/cornetim/fliscorne - [nome];
 
-Trompa de harmonia - Nocturno Op. 7 de Franz Strauss;
+Trompa de harmonia - Nocturno Op. 7 de [nome];
 
-Bombardino/tuba - Rhapsody for Eufhonium de James Curnow.
+Bombardino/tuba - Rhapsody for [nome].
 
-Sonatina clássica de Miller Troje;
+Sonatina clássica de [nome];
 
-Trombone Sib (pistons) - Rhapsody for Eufhonium de James Curnow;
+Trombone Sib (pistons) - Rhapsody for [nome];
 
 Percussão:
 
 Timpanos - Peters, Mitchel - Estudo n.º 28 (p. 68) - Fundamental Method for Timpani;
 
-Caixa - Peters, Mitchel - Estudo n.º 73 (p. 68) - Elementary Snare Drum Studies;
+Caixa - Peters, Mitchel - Estudo n.º 73 (p. 68) - [nome];
 
-Xilofone - Mc Millan, Thomas - Sonatina Movement (p. 50) - Percussion Keyboard Technic.»
+Xilofone - Mc Millan, Thomas - Sonatina Movement (p. 50) - [nome].»
 
 20 de Agosto de 2010. - O Comandante-Geral, em substituição, Mário Augusto Mourato Cabrita, tenente-general.
 

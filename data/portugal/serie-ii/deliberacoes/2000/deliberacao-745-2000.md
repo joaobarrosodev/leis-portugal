@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,4 +98,4 @@ A titular da AIM vem solicitar o seu cancelamento, uma vez que deixou de comerci
 
 Assim, a pedido da sociedade Pentafarma, Sociedade Técnico-Medicinal, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar as AIM do medicamento Autritis, cápsulas, na apresentação em embalagens de 20 e 60 unidades, respectivamente, com as dosagens de 25 mg, cápsulas retard, na apresentação em embalagens de 60 unidades, com a dosagem de 75 mg, e gel a 1%, na apresentação em embalagens de 100 g, consubstanciadas nos registos n.os 9724609, 9724617, 9724625 e 9724716, e anular os respectivos registos no INFARMED.
 
-25 de Maio de 2000. - O Conselho de Administração: Presidente, Miguel Andrade. - Vice-Presidentes: Rogério Gaspar - Vasco Maria. - Vogais: C. Laranjeira Henriques - Rosário Sobral.
+25 de Maio de 2000. - O Conselho de Administração: Presidente, [nome]. - Vice-Presidentes: [nome] - [nome]. - Vogais: [nome] - [nome].

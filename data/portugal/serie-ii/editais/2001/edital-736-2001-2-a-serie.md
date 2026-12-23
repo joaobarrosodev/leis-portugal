@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Francesco Indovina, professor catedrático do Instituto Universitário de Arquitectura de Veneza.
+Doutor [nome], professor catedrático do Instituto Universitário de Arquitectura de Veneza.
 
-Doutor José Dinis Reis, professor catedrático da Faculdade de Economia, da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Economia, da Universidade de Coimbra.
 
-Doutor Manuel Brandão de Vasconcelos Alves, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutora Maria Clara Teles Mendes, professora catedrática da Faculdade de Arquitectura, da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Arquitectura, da Universidade Técnica de Lisboa.
 
-Doutor José Pedro Veloso Sousa Pontes, professor associado do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

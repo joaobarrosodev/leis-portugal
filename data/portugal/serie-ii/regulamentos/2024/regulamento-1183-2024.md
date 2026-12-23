@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -462,7 +464,7 @@ Tabelas de Taxas para o Ano de 2024 da Freguesia de Vila Nova da Telha
 | H1 | Exumação de ossadas - 1 fundura | € 85,00 |
 | H2 | Exumação de ossadas - 2 funduras | € 95,00 |
 | H3 | Exumação de ossadas - 3 funduras | € 105,00 |
-| H4 | Trasladações de ossadas e/ou cinzas - Entrada/Saída do Cemitério | € 60,00 |
+| H4 | Trasladações de ossadas e/ou cinzas - Entrada/[nome] | € 60,00 |
 | H5 | Trasladações dentro do Cemitério | € 50,00 |
 | H6 | Abertura de sepultura na impossibilidade de exumação | € 70,00 |
 

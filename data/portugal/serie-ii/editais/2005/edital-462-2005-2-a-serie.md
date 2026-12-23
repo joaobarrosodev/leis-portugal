@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Edital n.º 462/2005 (2.ª série). - Curso de complemento de formação em Enfe
 
 2 - Vagas - sob proposta do conselho científico, são fixadas 80 vagas (sendo 40 vagas para a turma de Outubro e 40 para a turma de Março) e a serem publicadas no Diário da República.
 
-Ao abrigo da alínea a) do n.º 1 do artigo 13.º da [Portaria n.º 799-E/99](https://diariodarepublica.pt/dr/detalhe/portaria/799-e-1999-581592), de 18 de Setembro, e nos termos do n.º 2 do artigo 22.º do [Decreto-Lei n.º 353/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-1999-582195), de 3 de Setembro, serão afectadas até 25% das vagas aos candidatos provenientes de instituições com as quais a Escola estabeleceu protocolos (Hospital de Santo André, S. A., Leiria, Hospital de Alcobaça, Bernardino Lopes de Oliveira, Centro Hospitalar das Caldas da Rainha e Centro Hospitalar do Médio Tejo).
+Ao abrigo da alínea a) do n.º 1 do artigo 13.º da [Portaria n.º 799-E/99](https://diariodarepublica.pt/dr/detalhe/portaria/799-e-1999-581592), de 18 de Setembro, e nos termos do n.º 2 do artigo 22.º do [Decreto-Lei n.º 353/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-1999-582195), de 3 de Setembro, serão afectadas até 25% das vagas aos candidatos provenientes de instituições com as quais a Escola estabeleceu protocolos (Hospital de Santo André, S. A., Leiria, Hospital de Alcobaça, [nome], Centro Hospitalar das Caldas da Rainha e Centro Hospitalar do Médio Tejo).
 
 3 - Candidatura - a formalização da candidatura à matrícula e inscrição é constituída pelos seguintes documentos:
 

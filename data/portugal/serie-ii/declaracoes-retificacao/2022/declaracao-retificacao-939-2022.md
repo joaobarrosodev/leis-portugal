@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,51 +98,51 @@ Por se ter verificado um lapso na redação do [Aviso n.º 8477/2021](https://di
 
 Comissão Executiva Permanente:
 
-Presidente da Direção de Enfermagem Enfermeira Gestora Marina Maria Costa Brás Oliveira
+Presidente da Direção de Enfermagem Enfermeira [nome]
 
 Enfermeiros Adjuntos do Enfermeiro Vogal do Conselho Clínico e de Saúde:
 
-Enfermeira Gestora Maria Fernandes Matos Albernaz
+Enfermeira [nome]
 
 Enfermeiros eleitos pela Direção de Enfermagem:
 
-Enfermeira Gestora Licínia Maria Bogalho Simões Pinto Ferreira
+Enfermeira [nome]
 
-Enfermeira Gestora Maria Augusta Marques Almeida Costa
+Enfermeira [nome]
 
 Demais membros da Direção:
 
-Fernando Júlio Bernardino Pinto - Enfermeiro Gestor
+[nome] - Enfermeiro Gestor
 
-Isabel Maria Jesus Pires da Ribeira Silva - Enfermeira Gestora
+[nome] - Enfermeira Gestora
 
-Joaquim Borges Castanheira - Enfermeiro Gestor
+[nome] - Enfermeiro Gestor
 
-Maria Helena Figueiredo de Sousa Rebelo - Enfermeira Gestora
+[nome] - Enfermeira Gestora
 
-Pureza de Fátima Ferreira Rocha Carmo Oliveira - Enfermeira Gestora
+[nome] - Enfermeira Gestora
 
-Carla Sofia Reis Duarte - Enfermeiro nomeado em funções de chefia
+[nome] - Enfermeiro nomeado em funções de chefia
 
-Maria José Almeida Duarte - Enfermeiro nomeado em funções de chefia
+[nome] - Enfermeiro nomeado em funções de chefia
 
-Sandra Almeida Cravo Fonseca - Enfermeiro nomeado em funções de chefia
+[nome] - Enfermeiro nomeado em funções de chefia
 
-Luís Manuel Pacheco Botelho - Enfermeiro nomeado em funções de chefia
+[nome] - Enfermeiro nomeado em funções de chefia
 
-Ana Cristina Rodrigues Jesus Oliveira - Enfermeiro nomeado em funções de chefia
+[nome] - Enfermeiro nomeado em funções de chefia
 
-Anabela Sampaio Fonseca - Enfermeiro nomeado em funções de chefia
+[nome] - Enfermeiro nomeado em funções de chefia
 
-Ângela Marisa Quinteiro Amaral - Enfermeiro nomeado em funções de chefia
+[nome] - Enfermeiro nomeado em funções de chefia
 
-Gil Rafael S. R. A. Albuquerque - Enfermeiro nomeado em funções de chefia
+[nome] - Enfermeiro nomeado em funções de chefia
 
-Bruno Batista Costa - Enfermeiro nomeado em funções de chefia
+[nome] - Enfermeiro nomeado em funções de chefia
 
-Paula Maria Alegria Pinho - Enfermeiro nomeado em funções de chefia
+[nome] - Enfermeiro nomeado em funções de chefia
 
-Teresa Maria Correia Gomes - Enfermeiro nomeado em funções de chefia»
+[nome] - Enfermeiro nomeado em funções de chefia»
 
 26 de abril de 2022. - A Presidente do Conselho Diretivo da ARSC, I. P., Rosa Maria dos Reis Marques Furtado de Oliveira.
 

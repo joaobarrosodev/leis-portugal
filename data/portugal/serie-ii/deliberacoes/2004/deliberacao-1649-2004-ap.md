@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1649/2004 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 20 de Julho de 2004:
 
-Maria Manuela Filipe dos Santos Estevens Lança, assistente graduada de anestesiologia do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - autorizada a licença sem vencimento de longa duração, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1988-285742), de 31 de Março, com efeitos a 25 de Junho de 2004.
+[nome], assistente graduada de anestesiologia do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - autorizada a licença sem vencimento de longa duração, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1988-285742), de 31 de Março, com efeitos a 25 de Junho de 2004.
 
 26 de Julho de 2004. - O Presidente do Conselho de Administração, Jorge Branco.

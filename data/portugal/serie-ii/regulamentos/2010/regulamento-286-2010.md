@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ Normas regulamentares
 
 ###### Artigo 1.º — Criação
 
-1 - O Instituto Superior de Estatística e Gestão de Informação da Universidade Nova de Lisboa sob proposta do conselho científico do Instituto Superior de Estatística e Gestão de Informação, desta Universidade (ISEGIUNL), criou em consórcio com a Universidad Jaume I (UJI), Castellón, Espanha e a Westfaelische Wilhelms - Universität Münster (WWU), Alemanha, o 2.º Ciclo em Tecnologias Geoespaciais, conducente ao grau de mestre, registado na Direcção-Geral do Ensino Superior com o número R/B-CR 182/2007.
+1 - O Instituto Superior de Estatística e Gestão de Informação da Universidade Nova de Lisboa sob proposta do conselho científico do Instituto Superior de Estatística e Gestão de Informação, desta Universidade (ISEGIUNL), criou em consórcio com a [nome] I (UJI), Castellón, Espanha e a [nome] - Universität Münster (WWU), Alemanha, o 2.º Ciclo em Tecnologias Geoespaciais, conducente ao grau de mestre, registado na Direcção-Geral do Ensino Superior com o número R/B-CR 182/2007.
 
 2 - O grau de mestre é titulado por uma carta de curso de acordo com o determinado no Artigo 49.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de Março, alterado pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de Junho.
 

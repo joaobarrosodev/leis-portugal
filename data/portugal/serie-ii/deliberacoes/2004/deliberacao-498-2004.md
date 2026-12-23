@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 498/2004. - Por deliberação do conselho de administração deste Centro de 2 de Março de 2004:
 
-César Luís Silva Castanheira, técnico principal de radioterapia do quadro de pessoal deste Centro, de nomeação definitiva - autorizado a praticar o regime de horário acrescido (quarenta e duas horas semanais) pelo período de um ano, a partir de 21 de Março de 2004. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico principal de radioterapia do quadro de pessoal deste Centro, de nomeação definitiva - autorizado a praticar o regime de horário acrescido (quarenta e duas horas semanais) pelo período de um ano, a partir de 21 de Março de 2004. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 12 de Março de 2004. - O Administrador Hospitalar, Carlos Gante.

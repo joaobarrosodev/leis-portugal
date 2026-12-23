@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1695/2003 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 27 de Outubro de 2003, proferida por competência delegada, nos termos do disposto no n.º 1.4 do despacho de delegação de competências n.º 21 428/2002, do Secretário de Estado da Saúde, publicado no Diário da República, 2.ª série, n.º 229, de 3 de Outubro de 2002:
 
-Luís Gonçalo Frágoas Ferreira Vicente, interno do internato complementar de ginecologia/obstetrícia - autorizada uma licença sem vencimento por 30 dias, nos termos da alínea a) do n.º 1 do artigo 73.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as posteriores alterações, com efeitos a partir de 1 de Janeiro de 2004.
+[nome], interno do internato complementar de ginecologia/obstetrícia - autorizada uma licença sem vencimento por 30 dias, nos termos da alínea a) do n.º 1 do artigo 73.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as posteriores alterações, com efeitos a partir de 1 de Janeiro de 2004.
 
 5 de Novembro de 2003. - O Vogal do Conselho de Administração, Amândio Antunes.

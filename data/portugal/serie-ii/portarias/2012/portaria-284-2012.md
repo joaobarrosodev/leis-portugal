@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,24 +94,24 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que os oficiais em seguida mencionados sejam promovidos ao posto que lhes vai indicado, nos termos do n.º 1 do artigo 183.º e da alínea c) do artigo 216.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, por satisfazerem as condições gerais e especiais de promoção estabelecidas no artigo 56.º, na alínea c) do n.º 1 do artigo 217.º e no n.º 4 do artigo 254.º do mesmo Estatuto:
 
-Quadro de Oficiais MED
+Quadro de [nome]
 
 MAJOR:
 
-CAP MEDQ 130180-C, Bruno Miguel Baião Fidalgo Ferreira - HFA.
+CAP MEDQ [número], [nome] - HFA.
 
-CAP MED Q 130164-A, Edite Maria Ferreira Mendes Cardoso e Serra - BA5.
+CAP MED Q [número], [nome] - BA5.
 
-CAP MED Q 130172-B, Ana Maria Almeida - HFA.
+CAP MED Q [número], [nome] - HFA.
 
 Preenchem vagas em aberto previstas pelo despacho do CEMFA n.º 68/2010, de 27 de setembro.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de janeiro de 2010.
 
-Ficam colocados na respetiva lista de antiguidades à esquerda do MAJ MED 129058-E, Marina de Jesus Coelho Lopes.
+Ficam colocados na respetiva lista de antiguidades à esquerda do MAJ MED [número], [nome].
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 de outubro.
 
-28 de junho de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, interino, José Manuel Pinheiro Serôdio Fernandes, MGEN/PILAV.
+28 de junho de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, interino, [nome], MGEN/PILAV.
 
 206229705

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,28 +96,28 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 TOMET:
 
-ASPOFG TOMET 133501 E, Maria de La Salete Ferreira de C. Duarte, COFA
+ASPOFG TOMET [número] E, [nome], COFA
 
-ASPOFG TOMET 134418 J, Rui Pedro Marcolino Carvalho, BA4
+ASPOFG TOMET [número] J, [nome], BA4
 
-ASPOFG TOMET 134415 D, Inês de Matos Alpalhão, BA4
+ASPOFG TOMET [número] D, [nome], BA4
 
-ASPOFG TOMET 134416 B, Rui Pedro Lopes de Oliveira, COFA
+ASPOFG TOMET [número] B, [nome], COFA
 
 TODCI:
 
-ASPOFG TODCI 134486 C, Rui Gomes Lopes, COFA
+ASPOFG TODCI [número] C, [nome], COFA
 
-ASPOFG TODCI 134421 J, Gustavo Fernando do Espírito Santo Duque, COFA
+ASPOFG TODCI [número] J, [nome], COFA
 
-ASPOFG TODCI 133500 G, Tiago Messias de Cavaco Henriques Lobo, COFA
+ASPOFG TODCI [número] G, [nome], COFA
 
-ASPOFG TODCI 133505 H, Tiago Jorge dos Santos Prudêncio, COFA
+ASPOFG TODCI [número] H, [nome], COFA
 
-ASPOFG TODCI 134427 H, Sandra Patrícia Rego Monteiro, COFA
+ASPOFG TODCI [número] H, [nome], COFA
 
-ASPOFG TODCI 134487 A, Liliana Raquel Parracho Estanislau, COFA
+ASPOFG TODCI [número] A, [nome], COFA
 
 Contam a antiguidade e os efeitos administrativos desde 08JUL06.
 
-10 de Setembro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante em exercício de funções, João Pedro Azevedo de Oliveira, MGEN/MED.
+10 de Setembro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante em exercício de funções, [nome], MGEN/MED.

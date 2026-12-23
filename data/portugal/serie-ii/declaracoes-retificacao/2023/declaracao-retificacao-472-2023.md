@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,19 +97,19 @@ No ponto 2 - júri do concurso, onde se lê:
 
 Vogais:
 
-Doutora Maria Margarida Sobral da Silva Neto, Professora Catedrática do Departamento de História, Estudos Europeus, Arqueologia e Artes da Faculdade de Letras da Universidade de Coimbra;
+Doutora [nome], Professora Catedrática do Departamento de História, Estudos Europeus, Arqueologia e Artes da Faculdade de Letras da Universidade de Coimbra;
 
-Doutora Maria José de Azevedo Santos, Professora Catedrática do Departamento de História, Estudos Europeus, Arqueologia e Artes da Faculdade de Letras da Universidade de Coimbra;
+Doutora [nome], Professora Catedrática do Departamento de História, Estudos Europeus, Arqueologia e Artes da Faculdade de Letras da Universidade de Coimbra;
 
-Doutor António Adriano de Ascensão Pires Ventura, Professor Catedrático do Departamento de História da Faculdade de Letras da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático do Departamento de História da Faculdade de Letras da Universidade de Lisboa;
 
-Doutora Amélia Maria Polónia da Silva, Professora Catedrática do Departamento de História e de Estudos Políticos e Internacionais da Faculdade de Letras da Universidade do Porto;
+Doutora [nome], Professora Catedrática do Departamento de História e de Estudos Políticos e Internacionais da Faculdade de Letras da Universidade do Porto;
 
-Doutor Luís Miguel Ribeiro de Oliveira Duarte, Professor Catedrático do Departamento de História da Faculdade de Letras da Universidade do Porto;
+Doutor [nome], Professor Catedrático do Departamento de História da Faculdade de Letras da Universidade do Porto;
 
-Doutora Maria Fátima Nunes, Professora Catedrática do Departamento de História da Universidade de Évora;
+Doutora [nome], Professora Catedrática do Departamento de História da Universidade de Évora;
 
-Doutor Tomás Antonio Mantecón Movellan, Professor Catedrático do Departamento de História Moderna e Contemporânea da Universidade da Cantábria.»
+Doutor [nome], Professor Catedrático do Departamento de História Moderna e Contemporânea da Universidade da Cantábria.»
 
 deve ler-se:
 
@@ -115,19 +117,19 @@ deve ler-se:
 
 Vogais:
 
-Doutora Maria Margarida Sobral da Silva Neto, Professora Catedrática do Departamento de História, Estudos Europeus, Arqueologia e Artes da Faculdade de Letras da Universidade de Coimbra;
+Doutora [nome], Professora Catedrática do Departamento de História, Estudos Europeus, Arqueologia e Artes da Faculdade de Letras da Universidade de Coimbra;
 
-Doutora Maria José de Azevedo Santos, Professora Catedrática Jubilada do Departamento de História, Estudos Europeus, Arqueologia e Artes da Faculdade de Letras da Universidade de Coimbra;
+Doutora [nome], Professora Catedrática Jubilada do Departamento de História, Estudos Europeus, Arqueologia e Artes da Faculdade de Letras da Universidade de Coimbra;
 
-Doutor António Adriano de Ascensão Pires Ventura, Professor Catedrático do Departamento de História da Faculdade de Letras da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático do Departamento de História da Faculdade de Letras da Universidade de Lisboa;
 
-Doutora Amélia Maria Polónia da Silva, Professora Catedrática do Departamento de História e de Estudos Políticos e Internacionais da Faculdade de Letras da Universidade do Porto;
+Doutora [nome], Professora Catedrática do Departamento de História e de Estudos Políticos e Internacionais da Faculdade de Letras da Universidade do Porto;
 
-Doutor Luís Miguel Ribeiro de Oliveira Duarte, Professor Catedrático do Departamento de História da Faculdade de Letras da Universidade do Porto;
+Doutor [nome], Professor Catedrático do Departamento de História da Faculdade de Letras da Universidade do Porto;
 
-Doutora Maria Fátima Nunes, Professora Catedrática do Departamento de História da Universidade de Évora;
+Doutora [nome], Professora Catedrática do Departamento de História da Universidade de Évora;
 
-Doutor Tomás Antonio Mantecón Movellan, Professor Catedrático do Departamento de História Moderna e Contemporânea da Universidade da Cantábria.»
+Doutor [nome], Professor Catedrático do Departamento de História Moderna e Contemporânea da Universidade da Cantábria.»
 
 5 de junho de 2023. - O Reitor, Rui Manuel Costa Vieira de Castro.
 

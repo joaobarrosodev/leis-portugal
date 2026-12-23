@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,13 +85,13 @@ validation:
 
 # Declaração de Retificação n.º 780/2025/2
 
-Por ter sido publicado por lapso de escrita o Aviso (extrato) n.º 17471/2025/2, no Diário da República, 2.ª série, n.º 134, de 15 de julho de 2025, referente à consolidação definitiva da mobilidade na categoria da assistente operacional Maria Matilde Fernandes Ascenso, retifica-se que onde se lê:
+Por ter sido publicado por lapso de escrita o Aviso (extrato) n.º 17471/2025/2, no Diário da República, 2.ª série, n.º 134, de 15 de julho de 2025, referente à consolidação definitiva da mobilidade na categoria da assistente operacional [nome], retifica-se que onde se lê:
 
-«Maria Matilde Fernandes Ascenso, Assistente Operacional, do mapa de pessoal da Câmara Municipal de Setúbal para o mapa de pessoal da Câmara Municipal de Mora, com efeitos a partir de 02 de novembro de 2024.»
+«[nome], Assistente Operacional, do mapa de pessoal da Câmara Municipal de Setúbal para o mapa de pessoal da Câmara Municipal de Mora, com efeitos a partir de 02 de novembro de 2024.»
 
 deve ler-se:
 
-«Maria Matilde Fernandes Ascenso, assistente operacional, do mapa de pessoal da Câmara Municipal de Setúbal para o mapa de pessoal da Câmara Municipal de Mora, com efeitos a partir de 16 de outubro de 2024.»
+«[nome], assistente operacional, do mapa de pessoal da Câmara Municipal de Setúbal para o mapa de pessoal da Câmara Municipal de Mora, com efeitos a partir de 16 de outubro de 2024.»
 
 18 de julho de 2025. - A Presidente da Câmara Municipal, Paula Cristina Calado Chuço.
 

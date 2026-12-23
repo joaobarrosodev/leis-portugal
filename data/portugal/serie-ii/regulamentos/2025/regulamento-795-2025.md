@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,7 +154,7 @@ O presente regulamento é elaborado ao abrigo da competência regulamentar confe
 
 2 - O funcionamento e organização das Termas obedecem ainda às orientações e instruções emanadas pelos órgãos competentes do Município das Caldas da Rainha (MCR).
 
-3 - As Termas são compostas pelo Hospital Termal Rainha D. Leonor, pelo Balneário Novo e pelas captações de água termal identificadas por JK1 e AC2.
+3 - As Termas são compostas pelo Hospital Termal Rainha [nome], pelo Balneário Novo e pelas captações de água termal identificadas por JK1 e AC2.
 
 ###### Artigo 3.º — Definições
 
@@ -702,7 +704,7 @@ A identificação do diretor clínico e dos membros do corpo clínico constam do
 
 ###### Artigo 36.º — Norma Revogatória
 
-É revogado o Regulamento Interno das Termas das Caldas da Rainha - Hospital Termal, Balneário Novo, Parque D. Carlos I e Mata Rainha Dona Leonor.
+É revogado o Regulamento Interno das Termas das Caldas da Rainha - Hospital Termal, Balneário Novo, Parque D. Carlos I e [nome].
 
 ###### Artigo 37.º — Revisões
 
@@ -720,8 +722,8 @@ O presente Regulamento entra em vigor no dia útil seguinte ao da publicação n
 
 | Diretor Clínico |
 | --- |
-| António Jorge dos Santos Silva |
+| [nome] |
 | Membros do Corpo Clínico |
-| Luís Silva Val Flores |
+| [nome] |
 
 319233137

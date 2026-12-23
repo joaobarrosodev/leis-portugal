@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1434,7 +1436,7 @@ h) Assegurar o planeamento e a execução das ações nos domínios da inventari
 
 i) Estabelecer ligações com os serviços da administração central com competências na área de defesa e conservação do património cultural;
 
-j) Dirigir o Museu da Região Flaviense, Museu de Arte Contemporânea Nadir Afonso e núcleos museológicos, assegurando a implementação das estruturas adequadas ao seu funcionamento, nomeadamente o estudo das suas coleções, organização e informatização do inventário, conservação e acondicionamento do seu acervo, levando a cabo o melhoramento das suas coleções mediante o restauro e a aquisição de peças de forma seletiva e gradual;
+j) Dirigir o Museu da Região Flaviense, Museu de Arte Contemporânea [nome] e núcleos museológicos, assegurando a implementação das estruturas adequadas ao seu funcionamento, nomeadamente o estudo das suas coleções, organização e informatização do inventário, conservação e acondicionamento do seu acervo, levando a cabo o melhoramento das suas coleções mediante o restauro e a aquisição de peças de forma seletiva e gradual;
 
 k) Organizar e promover, no âmbito da museologia, ações culturais que contribuam para a sensibilização, divulgação e preservação do património cultural Concelhio, nomeadamente atividades pedagógicas junto da comunidade e, de forma especial, do público escolar;
 

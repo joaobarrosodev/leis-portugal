@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 748/2004. - Por deliberação do conselho de administração de 30 de Abril de 2004:
 
-Fernanda Cremilde Sousa Pinto, enfermeira especialista em enfermagem de saúde infantil e pediátrica - nomeada, precedendo concurso, enfermeira-chefe.
+[nome], enfermeira especialista em enfermagem de saúde infantil e pediátrica - nomeada, precedendo concurso, enfermeira-chefe.
 
-Maria Fátima Sousa Campos, enfermeira graduada - nomeada, precedendo concurso, enfermeira-chefe.
+[nome], enfermeira graduada - nomeada, precedendo concurso, enfermeira-chefe.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -72,8 +74,8 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:3472796:por
-  label: Confirmado o estatuto de utilidade pública da Fundação Francisco Salgado Zenha, declarado pela presente Declaração,
-    pelo DESP.2654/2013.19.02.2013.SEPCM-PCM, DR.IIS [35] de 19.02.2013
+  label: Confirmado o estatuto de utilidade pública da Fundação [nome], declarado pela presente Declaração, pelo DESP.2654/2013.19.02.2013.SEPCM-PCM,
+    DR.IIS [35] de 19.02.2013
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/2654-2013-3472796
   date: '2013-02-19'
 - type: cites
@@ -100,6 +102,6 @@ Declaração n.º 128/2000 (2.ª série). - Nos termos do artigo 3.º do [Decret
 
 Associação de Moradores de Casal de São João, com sede em Casal de São João - Arganil.
 
-Fundação Francisco Salgado Zenha, com sede em Coimbra.
+Fundação [nome], com sede em Coimbra.
 
 7 de Abril de 2000. - O Secretário-Geral, Alexandre Figueiredo.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1744/2002 - AP. - Por despacho do Secretário de Estado Adjunto do Ministro da Saúde de 27 de Junho de 2002:
 
-Maria Teresa Sanchez Suarez - ratificado o contrato de trabalho a termo certo para exercer funções de clínico geral, no âmbito do SNS, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para produzir efeitos a 1 de Abril de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - ratificado o contrato de trabalho a termo certo para exercer funções de clínico geral, no âmbito do SNS, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para produzir efeitos a 1 de Abril de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 26 de Julho de 2002. - O Administrador-Delegado, Jorge Nobre Mourão.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1385746:por
 title: Declaração n.º 325/2009
 short_title: null
-summary: Desclassificação da Ermida de Nossa Senhora do Livramento ou Capela da Antiga Confraria de Marinheiros e Pescadores
+summary: Desclassificação da [nome] Senhora do Livramento ou Capela da Antiga Confraria de Marinheiros e Pescadores
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

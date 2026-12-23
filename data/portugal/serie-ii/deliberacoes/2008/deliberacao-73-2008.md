@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2266525:por
 title: Deliberação n.º 73/2008
 short_title: null
-summary: Transição do Doutor Carlos Manuel Azevedo de Sousa Oliveira, de investigador principal para a situação de investigador
-  principal com habilitação para o exercício de funções de coordenação científica
+summary: Transição do Doutor [nome], de investigador principal para a situação de investigador principal com habilitação para
+  o exercício de funções de coordenação científica
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 73/2008
 
-Para os devidos efeitos se torna público que, por deliberação do júri foi atribuída a classificação final de Aprovado ao Doutor Carlos Manuel Azevedo de Sousa Oliveira, nas provas de habilitação para o exercício de funções de coordenação científica, realizadas nos dias 15 e 16 de Novembro do corrente ano.
+Para os devidos efeitos se torna público que, por deliberação do júri foi atribuída a classificação final de Aprovado ao Doutor [nome], nas provas de habilitação para o exercício de funções de coordenação científica, realizadas nos dias 15 e 16 de Novembro do corrente ano.
 
 A referida deliberação do júri foi homologada em 21 de Novembro de 2007 pelo presidente do conselho directivo do Instituto Tecnológico e Nuclear.
 

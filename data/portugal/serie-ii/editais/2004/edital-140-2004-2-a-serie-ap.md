@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -489,7 +491,7 @@ e) Desobedecer às advertências feitas pelos funcionários, sendo convidados a 
 
 5 - De molde a evitar custos exagerados relacionados com a aquisição de suportes, a biblioteca poderá mantê-los à sua guarda, durante um período máximo de dois meses, findo o qual procederá à sua eliminação, respeitando a confidencialidade dos conteúdos, mas não se responsabilizando pela integridade da mesma.
 
-6 - Por forma a garantir a disponibilidade dos equipamentos, os utilizadores poderão fazer marcação prévia, com uma antecedência mínima de 48 horas, pessoalmente ou pelos seguintes meios: telefone: 254529118; correio electrónico: info@bibmoimenta-beira.rcts.pt.
+6 - Por forma a garantir a disponibilidade dos equipamentos, os utilizadores poderão fazer marcação prévia, com uma antecedência mínima de 48 horas, pessoalmente ou pelos seguintes meios: telefone: [número]; correio electrónico: info@bibmoimenta-beira.rcts.pt.
 
 7 - Não poderão ser feitas reservas e utilizações por períodos superiores a duas horas por dia. No final do período de utilização e após um aviso prévio, cinco minutos antes, de forma a permitir ao utilizador guardar os seus trabalhos, o mesmo, deverá abandonar o respectivo posto de trabalho.
 

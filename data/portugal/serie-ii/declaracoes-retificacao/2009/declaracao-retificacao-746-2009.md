@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 746/2009
 
-Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 1659/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/1659-2009-2373554), no Diário da República, 2.ª série, n.º 9, página 1619, de 14 de Janeiro de 2009, relativo à revogação anulatória do técnico superior Manuel Carlos Martins, rectifica-se que onde se lê "...aprovada por meu despacho de 7 de Dezembro de 2007, publicado no Diário da República, 2.ª série, n.º 246 de 21 de Dezembro de 2008...", deve ler-se "...aprovada por meu despacho de 27 de Novembro de 2007, publicado no Diário da República, 2.ª série, n.º 246 de 21 de Dezembro de 2007...".
+Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 1659/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/1659-2009-2373554), no Diário da República, 2.ª série, n.º 9, página 1619, de 14 de Janeiro de 2009, relativo à revogação anulatória do técnico superior [nome], rectifica-se que onde se lê "...aprovada por meu despacho de 7 de Dezembro de 2007, publicado no Diário da República, 2.ª série, n.º 246 de 21 de Dezembro de 2008...", deve ler-se "...aprovada por meu despacho de 27 de Novembro de 2007, publicado no Diário da República, 2.ª série, n.º 246 de 21 de Dezembro de 2007...".
 
 (Não carece de visto do Tribunal de Contas).
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,17 +162,17 @@ Presidente - Maria da Conceição Saraiva da Silva Costa Bento, presidente do co
 
 Vogais efectivos:
 
-Abel Avelino Paiva e Silva, professor-coordenador da Escola Superior de Enfermagem de São João.
+[nome], professor-coordenador da Escola Superior de Enfermagem de São João.
 
-Dulce Maria Pereira Garcia Galvão, professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
 
-Maria do Céu Aguiar Barbieri de Figueiredo, professora-coordenadora da Escola Superior de Enfermagem Cidade do Porto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem Cidade do Porto.
 
 Vogais suplentes:
 
-Maria de Fátima Pereira Batista Dias, professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
 
-Marília da Conceição da Silva Loureiro Simões, professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
 
 15 - No caso de impedimento, o presidente do júri é substituído pelo 1.º vogal efectivo.
 

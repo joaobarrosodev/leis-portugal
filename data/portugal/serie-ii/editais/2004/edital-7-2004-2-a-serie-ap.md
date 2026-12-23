@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -882,7 +884,7 @@ b) De 28 a 32 lugares ... 1,40
 
 c) De 32 a 55 lugares ... 1,85
 
-2.4 - Cisterna Bauer com tractor - por hora:
+2.4 - [nome] com tractor - por hora:
 
 a) Trabalhos domiciliários em habitações ... 9,30
 

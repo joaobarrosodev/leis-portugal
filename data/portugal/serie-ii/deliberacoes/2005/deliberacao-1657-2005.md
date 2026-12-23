@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 1657/2005. - Por deliberação do conselho de administração de 10 de Novembro de 2005:
 
-José Manuel Rodrigues da Costa Martins - nomeado com a categoria de chefe de serviço de ortopedia, da carreira médica hospitalar, do quadro de pessoal deste Hospital, mediante prévia aprovação em concurso, ficando exonerado do lugar que ocupava anteriormente.
+[nome] - nomeado com a categoria de chefe de serviço de ortopedia, da carreira médica hospitalar, do quadro de pessoal deste Hospital, mediante prévia aprovação em concurso, ficando exonerado do lugar que ocupava anteriormente.
 
 A nomeação é definitiva e feita de acordo com a alínea c) do n.º 1 do artigo 23.º e os artigos 30.º e 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março.
 

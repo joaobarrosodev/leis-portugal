@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -179,7 +181,7 @@ As crianças que frequentam a educação pré-escolar e que estão inscritas na 
 
 1 - As actividades de enriquecimento curricular (AEC) são de frequência gratuita e não se podem sobrepor à actividade curricular diária.
 
-2 - Anualmente o Município de Óbidos, como entidade promotora, estabelece um protocolo de colaboração com o Agrupamento de Escolas Josefa de Óbidos.
+2 - Anualmente o Município de Óbidos, como entidade promotora, estabelece um protocolo de colaboração com o Agrupamento de Escolas [nome].
 
 3 - O protocolo a que se refere o número anterior define as normas de funcionamento das AEC e carece de aprovação da Direcção Regional de Educação de Lisboa e Vale do Tejo.
 

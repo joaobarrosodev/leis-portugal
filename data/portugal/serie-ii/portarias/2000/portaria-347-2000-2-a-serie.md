@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 347/2000 (2.ª série)
 
-Portaria n.º 347/2000 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Força Aérea, nos termos do artigo 275.º, n.º 2, do Código de Justiça Militar, reconduzir o general piloto aviador João Carlos Pires de Aguiar e Silva no cargo de vogal militar do Supremo Tribunal Militar, para o qual foi nomeado por portaria de 22 de Dezembro de 1995, publicada no Diário da República, 2.ª série, n.º 38, de 14 de Fevereiro de 1996.
+Portaria n.º 347/2000 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Força Aérea, nos termos do artigo 275.º, n.º 2, do Código de Justiça Militar, reconduzir o general piloto aviador [nome] no cargo de vogal militar do Supremo Tribunal Militar, para o qual foi nomeado por portaria de 22 de Dezembro de 1995, publicada no Diário da República, 2.ª série, n.º 38, de 14 de Fevereiro de 1996.
 
 A presente portaria produz efeitos a partir de 8 de Março de 2000. (Não carece de visto do Tribunal de Contas.)
 

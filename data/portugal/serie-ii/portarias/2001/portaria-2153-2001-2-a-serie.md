@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Portaria n.º 2153/2001 (2.ª série). - Por portaria de 20 de Novembro de 2001 do general Chefe do Estado-Maior do Exército, foi reconstituída a carreira do militar abaixo indicado nos diferentes postos, por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º, ambos da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto, conjugado com a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305), de 7 de Novembro:
 
-COR INF (REF) 36483959, José Humberto Batista da Silva.
+COR INF (REF) [número], [nome].
 
 Com a aplicação da citada lei compete-lhe a correcção da antiguidade conforme se indica:
 
@@ -113,7 +115,7 @@ Tenente-coronel, com a antiguidade de 31 de Setembro de 1980;
 
 Coronel, com a antiguidade de 31 de Março de 1986.
 
-Fica intercalado na escala de antiguidade da sua arma à esquerda do então coronel de infantaria 51400011, António Jacques Favre Castelo-Branco Ferreira, e à direita do coronel de infantaria 51403311, Carlos Alberto da Fonseca Cabrinha.
+Fica intercalado na escala de antiguidade da sua arma à esquerda do então coronel de infantaria [número], [nome], e à direita do coronel de infantaria [número], [nome].
 
 Considerando a antiguidade no posto de coronel (31 de Março de 1986), a data desde quando foi desligado da efectividade do serviço de transição para a situação de reserva a seu pedido (3 de Setembro de 1992) e a data desde quando transitou para a situação de reforma (3 de Setembro de 1997), tem direito à remuneração pelo seu posto no 3.º escalão, índice 480, nos termos do n.º 2 do artigo 15.º do [Decreto-Lei n.º 57/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1990-334625), de 14 de Fevereiro. Os efeitos financeiros da presente correcção produzem-se em conformidade com o estabelecido no artigo 4.º da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto.
 

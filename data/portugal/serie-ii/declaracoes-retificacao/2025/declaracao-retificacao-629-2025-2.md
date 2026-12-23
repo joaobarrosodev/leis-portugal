@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Por ter sido publicado com inexatidão o Despacho n.º 209/2025, no Diário da R
 
 Onde se lê:
 
-«João André Nunes Tomás, em regime de tempo parcial 60 % no período de 01/02/2024 a 30/06/2025;»
+«[nome], em regime de tempo parcial 60 % no período de 01/02/2024 a 30/06/2025;»
 
 deve ler-se:
 
-«João André Nunes Tomás, em regime de tempo parcial 60 % no período de 01/02/2024 a 30/06/2024;»
+«[nome], em regime de tempo parcial 60 % no período de 01/02/2024 a 30/06/2024;»
 
 10 de janeiro de 2025. - O Presidente, João Miguel Raimundo Peres Moutão.
 

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ Considerando que para uma melhor prossecução da prestação pública dos servi
 
 Considerando a necessidade de uniformizar critérios de actuação por parte da autarquia;
 
-Considerando que foram ouvidas, sobre o projecto do presente Regulamento, a Juventude Desportiva do Lis, a União Desportiva de Leiria, o Clube Académico de Leiria, o Núcleo Sportinguista de Leiria, o Hóquei Clube de Leiria, a Associação de Andebol de Leiria, a Associação de Basquetebol de Leiria, a Associação de Patinagem de Leiria, a Cercilei e a Escola EB 2/3 Dr. Correia Mateus;
+Considerando que foram ouvidas, sobre o projecto do presente Regulamento, a Juventude Desportiva [nome], a União Desportiva de Leiria, o Clube Académico de Leiria, o Núcleo Sportinguista de Leiria, o Hóquei Clube de Leiria, a Associação de Andebol de Leiria, a Associação de Basquetebol de Leiria, a Associação de Patinagem de Leiria, a Cercilei e a Escola EB 2/3 Dr. Correia Mateus;
 
 Considerando que o projecto do presente regulamento foi objecto de apreciação pública;
 

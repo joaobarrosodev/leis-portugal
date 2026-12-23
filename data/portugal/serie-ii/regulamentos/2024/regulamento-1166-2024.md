@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:891142966:por
 title: Regulamento n.º 1166/2024
 short_title: null
-summary: Aprovação do Regulamento do Conselho Municipal da Pessoa Imigrante, Integração e ­Interculturalidade.
+summary: Aprovação do Regulamento do Conselho Municipal da Pessoa Imigrante, Integração e Interculturalidade.
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -205,7 +207,7 @@ j) Um/a representante da Escola do Mar dos Açores (EMA);
 
 k) Um/a representante da Associação de Pais da ESMA;
 
-l) Um/a representante da Associação de Pais da EBI Horta;
+l) Um/a representante da Associação de Pais da [nome];
 
 m) Um/a representante da Polícia de Segurança Pública;
 
@@ -349,7 +351,7 @@ Os membros do CMPIIIT tomam posse perante o/a Presidente, na primeira reunião p
 
 1 - O Município da Horta, com sede no Largo Duque D`Ávila e Bolama, é a entidade responsável pelo tratamento dos dados pessoais, recolhidos pelos serviços municipais, no estrito âmbito das atribuições e competências dos municípios, e em respeito do regime vertido no Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho de 27 de abril de 2016 relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e na [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de agosto, que o executa na ordem jurídica nacional.
 
-2 - As pessoas singulares (titular de dados) poderão contactar, por escrito, a/o Encarregada/o de Proteção de Dados (EPD) do Município da Horta, sobre todas as questões relacionadas com o tratamento dos seus dados e o exercício dos seus direitos, via correio eletrónico, através do endereço protecao.dados@cmhorta.pt, ou via correio postal, para a morada Largo Duque D’Ávila e Bolama.
+2 - As pessoas singulares (titular de dados) poderão contactar, por escrito, a/o Encarregada/o de Proteção de Dados (EPD) do Município da Horta, sobre todas as questões relacionadas com o tratamento dos seus dados e o exercício dos seus direitos, via correio eletrónico, através do endereço [número], ou via correio postal, para a morada Largo Duque D’Ávila e Bolama.
 
 3 - O Município da Horta não toma decisões automatizadas, ou seja, não utiliza qualquer forma de tratamento automatizado de dados pessoais.
 

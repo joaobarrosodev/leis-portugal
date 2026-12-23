@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 702/2001 - AP
 
-Deliberação n.º 702/2001 - AP. - Por deliberação dos conselhos de administração da Administração Regional de Saúde do Centro e da Administração Regional de Saúde de Lisboa e Vale do Tejo de 2 de Março e de 1 de Fevereiro de 2001, respectivamente, foi autorizada a transferência da enfermeira Emília Maria Cruz Costa do quadro de pessoal do Hospital de Pulido Valente, para idêntico lugar do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das anteriores funções a partir da data de início de funções neste Hospital. (Isento de visto do Tribunal de Contas.)
+Deliberação n.º 702/2001 - AP. - Por deliberação dos conselhos de administração da Administração Regional de Saúde do Centro e da Administração Regional de Saúde de Lisboa e Vale do Tejo de 2 de Março e de 1 de Fevereiro de 2001, respectivamente, foi autorizada a transferência da enfermeira [nome] do quadro de pessoal do Hospital de Pulido Valente, para idêntico lugar do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das anteriores funções a partir da data de início de funções neste Hospital. (Isento de visto do Tribunal de Contas.)
 
 15 de Março de 2001. - O Chefe da Repartição de Pessoal, António Martins da Silva.

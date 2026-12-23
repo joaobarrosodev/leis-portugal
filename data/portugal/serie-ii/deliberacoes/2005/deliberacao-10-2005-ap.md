@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 10/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 29 de Setembro de 2004:
 
-Dr.ª Maria Carminda Lopes de Freitas, licenciada - nomeada coordenadora da unidade de cuidados médicos do Centro de Saúde de Felgueiras.
+Dr.ª [nome], licenciada - nomeada coordenadora da unidade de cuidados médicos do Centro de Saúde de Felgueiras.
 
 Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 24 de Novembro de 2004:
 
-Dr. Renato Alcides Sá Faria, licenciado - nomeado coordenador da unidade de cuidados médicos do Centro de Saúde de Paços de Ferreira.
+Dr. [nome], licenciado - nomeado coordenador da unidade de cuidados médicos do Centro de Saúde de Paços de Ferreira.
 
 29 de Novembro de 2004. - A Coordenadora, Maria Georgina Cruz.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ Onde se lê:
 | Nome | Categoria | Posição remun. | Nível |
 | --- | --- | --- | --- |
 | […] | […] | […] | […] |
-| José Manuel Teresa | Coordenador Técnico | 4 | 22 |
+| [nome] | Coordenador Técnico | 4 | 22 |
 | […] | […] | […] | […] |
 
 deve ler-se:
@@ -101,7 +103,7 @@ deve ler-se:
 | Nome | Categoria | Posição remun. | Nível |
 | --- | --- | --- | --- |
 | […] | […] | […] | […] |
-| José Manuel Neto Silva | Coordenador Técnico | 4 | 22 |
+| [nome] | Coordenador Técnico | 4 | 22 |
 | […] | […] | […] | […] |
 
 E onde se lê:
@@ -109,7 +111,7 @@ E onde se lê:
 | Nome | Categoria | Posição remun. | Nível |
 | --- | --- | --- | --- |
 | […] | […] | […] | […] |
-| Nino André Gonçalves Pessanha | Assistente Técnico | 8 | 14 |
+| [nome] | Assistente Técnico | 8 | 14 |
 | […] | […] | […] | […] |
 
 deve ler-se:
@@ -117,7 +119,7 @@ deve ler-se:
 | Nome | Categoria | Posição remun. | Nível |
 | --- | --- | --- | --- |
 | […] | […] | […] | […] |
-| Nuno André Gonçalves Pessanha | Assistente Técnico | 8 | 14 |
+| [nome] | Assistente Técnico | 8 | 14 |
 | […] | […] | […] | […] |
 
 26 de setembro de 2025. - A Presidente da Câmara, Rosa Cristina Gonçalves da Palma.

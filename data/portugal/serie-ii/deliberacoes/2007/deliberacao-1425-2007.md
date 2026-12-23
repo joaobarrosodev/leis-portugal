@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2427841:por
 title: Deliberação n.º 1425/2007
 short_title: null
-summary: Autoriza a licença sem vencimento por 90 dias da enfermeira graduada Patrícia Almazán Aguilera
+summary: Autoriza a licença sem vencimento por 90 dias da enfermeira graduada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 1425/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar de Lisboa Central, E. P. E., de 30 de Maio de 2007, foi a Patrícia Almazán Aguilera, enfermeira graduada do quadro de pessoal do Centro Hospitalar de Lisboa Central, E. P. E., Hospital de D. Estefânia, autorizada a licença sem vencimento por 90 dias, ao abrigo do disposto no n.º 1 do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pelo [Decreto-Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-1999-544615), de 11 de Agosto, com início a 2 de Julho de 2007.
+Por deliberação do conselho de administração do Centro Hospitalar de Lisboa Central, E. P. E., de 30 de Maio de 2007, foi a [nome], enfermeira graduada do quadro de pessoal do Centro Hospitalar de Lisboa Central, E. P. E., Hospital de D. Estefânia, autorizada a licença sem vencimento por 90 dias, ao abrigo do disposto no n.º 1 do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pelo [Decreto-Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-1999-544615), de 11 de Agosto, com início a 2 de Julho de 2007.
 
 28 de Junho de 2007. - O Vogal Executivo, Daniel Ferro.

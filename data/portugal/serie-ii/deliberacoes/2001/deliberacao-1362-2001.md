@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,34 +93,34 @@ validation:
 
 Deliberação n.º 1362/2001. - 1 - Por deliberação de 12 de Julho do conselho directivo:
 
-Licenciada Maria Natália Veloso Veiga Gomes Lopes Nogal - nomeada directora do Gabinete de Coordenação do Departamento de Contribuinte.
+Licenciada [nome] - nomeada directora do Gabinete de Coordenação do Departamento de Contribuinte.
 
-Licenciada Anabela da Silva Ferreira Hipólito Silva - nomeada directora da Direcção e Contribuintes Devedores do Departamento de Contribuintes.
+Licenciada [nome] - nomeada directora da Direcção e Contribuintes Devedores do Departamento de Contribuintes.
 
-Licenciado José António Mota Gomes - nomeado director da Direcção Jurídica do Departamento de Contribuintes.
+Licenciado [nome] - nomeado director da Direcção Jurídica do Departamento de Contribuintes.
 
-Licenciada Maria da Piedade Lopes Carreira - nomeada directora da Direcção de Recursos Financeiros do Departamento Financeiro.
+Licenciada [nome] - nomeada directora da Direcção de Recursos Financeiros do Departamento Financeiro.
 
-Licenciada Maria Leonilda Bettencourt Silva - nomeada directora da Direcção de Meios de Pagamento do Departamento Financeiro.
+Licenciada [nome] - nomeada directora da Direcção de Meios de Pagamento do Departamento Financeiro.
 
-Licenciada Irene Maria Jorge da Cosa Cego Louro Branco - nomeada directora da Direcção de Análise e Controlo do Departamento Financeiro.
+Licenciada [nome] - nomeada directora da Direcção de Análise e Controlo do Departamento Financeiro.
 
-Licenciada Vitalina Fernandes - nomeada directora da Direcção de Contabilidade do Departamento Financeiro.
+Licenciada [nome] - nomeada directora da Direcção de Contabilidade do Departamento Financeiro.
 
-Licenciado Albino Gameiro Dias - nomeado director da Direcção de Orçamento do Departamento de Orçamento e Conta.
+Licenciado [nome] - nomeado director da Direcção de Orçamento do Departamento de Orçamento e Conta.
 
-Licenciado José Augusto Coutinho - nomeado director da Direcção da Conta do Departamento de Orçamento e Conta.
+Licenciado [nome] - nomeado director da Direcção da Conta do Departamento de Orçamento e Conta.
 
-Licenciada Maria Helena Fernandes Remelhe Azinhal - nomeada directora do Serviço de Vendas do Departamento de Património Imobiliário.
+Licenciada [nome] - nomeada directora do Serviço de Vendas do Departamento de Património Imobiliário.
 
-Licenciado João Pedro Bento - nomeado director da Direcção de Sistemas Informáticos do Departamento de Organização e Informática.
+Licenciado [nome] - nomeado director da Direcção de Sistemas Informáticos do Departamento de Organização e Informática.
 
-Licenciado José Rafael Fraga - nomeado director do Serviço de Administração e Sistemas de Gestão de Infra-Estruturas do Departamento de Organização e Informática.
+Licenciado [nome] - nomeado director do Serviço de Administração e Sistemas de Gestão de Infra-Estruturas do Departamento de Organização e Informática.
 
-Licenciada Maria Isabel Galvão Grilo Rodrigues - nomeada directora da Direcção de Gestão Técnica do Departamento de Recursos Humanos.
+Licenciada [nome] - nomeada directora da Direcção de Gestão Técnica do Departamento de Recursos Humanos.
 
 2 - As presentes nomeações são efectuadas em comissão de serviço nos termos e ao abrigo do [Decreto-Lei n.º 404/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-1991-289071), de 16 de Outubro.
 
-3 - As nomeações ora efectuadas retroagem os seus efeitos a 1 de Junho de 2001, à excepção da licenciada Maria Natália Veloso Veiga Gomes Lopes Nogal, nomeada directora do Gabinete de Coordenação do Departamento de Contribuintes, que produz efeitos a contar da data da presente deliberação.
+3 - As nomeações ora efectuadas retroagem os seus efeitos a 1 de Junho de 2001, à excepção da licenciada [nome], nomeada directora do Gabinete de Coordenação do Departamento de Contribuintes, que produz efeitos a contar da data da presente deliberação.
 
 31 de Julho de 2001. - O Director de Recursos Humanos, Rui Corrêa de Mello.

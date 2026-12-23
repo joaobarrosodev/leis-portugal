@@ -4,8 +4,8 @@ id: pt:dre:143426688:por
 title: Despacho (extrato) n.º 9039/2020
 short_title: null
 summary: Alteração das áreas de jurisdição - Qatar, Arábia Saudita, Argentina, Panamá, Índia e Consulado-Geral de Portugal
-  em Paris; atualização das designações de Astana, Antiga República Jugoslava da Macedónia e Suazilândia; inclusão da Secção
-  Consular da Embaixada de Portugal em Nairobi
+  em Paris; atualização das designações de Astana, Antiga República [nome]; inclusão da Secção Consular da Embaixada de Portugal
+  em Nairobi
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -161,21 +163,21 @@ No ponto 29 - Índia, passa a designar-se República da Índia.
 
 A Secção Consular da Embaixada de Portugal em Nova Deli passa a ter a seguinte jurisdição:
 
-Estados: de Andhra Pradesh, Arunachal Pradesh, Assam, Bengala Ocidental, Bihar, Chhattisgarh, Gujarat, Haryana, Himachal Pradesh, Jharkhand, Karnataka, Kerala, Madhya Pradesh, Manipur, Meghalaya, Mizoram, Nagaland, Orissa, Punjab, Rajasthan, Sikkim, Tamil Nadu, Telangana, Tripura, Uttar Pradesh, Uttarakhand;
+Estados: de [nome], [nome], Assam, Bengala Ocidental, Bihar, Chhattisgarh, Gujarat, Haryana, [nome], Jharkhand, Karnataka, Kerala, [nome], Manipur, Meghalaya, Mizoram, Nagaland, Orissa, Punjab, Rajasthan, Sikkim, [nome], Telangana, Tripura, [nome], Uttarakhand;
 
 Territórios da União: de Andaman e Nicobar, de Chandigarh, de Ladakh, de Jammu e Kashmir, de Lakshadweep (Ilhas Laquedivas), de Puducherry; da Capital Nacional de Deli;
 
-Território do Reino do Butão, Território da República Popular do Bangladesh, Território da República das Maldivas, Território da República Democrática Federal do Nepal e Território da República Democrática Socialista do Sri Lanka.
+Território do Reino do Butão, Território da República Popular do Bangladesh, Território da República das Maldivas, Território da República Democrática Federal do Nepal e Território da República Democrática [nome].
 
 Postos dependentes:
 
-Consulado Honorário em Chennai - Estado indiano de Tamil Nadu.
+Consulado Honorário em Chennai - Estado indiano de [nome].
 
 Consulado Honorário em Calcutá - Estado indiano de Bengala Ocidental.
 
 Consulado Honorário em Katmandu - Território da República Democrática Federal do Nepal.
 
-Consulado Honorário em Colombo - Território da República Democrática Socialista do Sri Lanka.
+Consulado Honorário em Colombo - Território da República Democrática [nome].
 
 Consulado Honorário em Daca - Território da República Popular do Bangladesh.
 
@@ -187,7 +189,7 @@ No ponto 45 - França
 
 O Consulado Geral de Portugal em Paris passa a ter a seguinte jurisdição:
 
-França: Cidade de Paris, Departamentos de Aisne, Ardenas, Aube, Calvados, Cher, Côtes d'Armor, Loire-Atlantique, Eure, Eure-et-Loir, Essonne, Finistère, Hauts-de-Seine, Haute-Vienne, Indre, Indre-et-Loire, Ille-et-Villaine, Loir-et-Cher, Loiret, Maine-et-Loire, Manche, Mayenne, Morbihan, Nord, Oise, Orne, Pas-de-Calais, Sarthe, Seine Maritime, Seine-et-Marne, Seine-Saint-Denis, Deux-Sèvres, Somme, Val-de-Marne, Val d'Oise, Yvelines, Yonne, Vendée e Vienne.
+França: Cidade de Paris, Departamentos de Aisne, Ardenas, Aube, Calvados, Cher, [nome], Loire-Atlantique, Eure, Eure-et-Loir, Essonne, Finistère, Hauts-de-Seine, Haute-Vienne, Indre, Indre-et-Loire, Ille-et-Villaine, Loir-et-Cher, Loiret, Maine-et-Loire, Manche, Mayenne, Morbihan, Nord, Oise, Orne, Pas-de-Calais, Sarthe, Seine Maritime, Seine-et-Marne, Seine-Saint-Denis, Deux-Sèvres, Somme, Val-de-Marne, Val d'Oise, Yvelines, Yonne, Vendée e Vienne.
 
 Territórios Ultramarinos: América: Guiana Francesa, Ilhas de Saint-Pierre-et-Miquelon, São Martinho, São Bartolomeu, Guadalupe, Martinica.
 

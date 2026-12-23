@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -224,6 +226,6 @@ O presente regulamento, entra em vigor no dia imediatamente a seguir à sua publ
 
 Aprovado.
 
-Pela Junta de Freguesia, o Presidente, Mário João Rosa dos Santos Escada. - Pela Assembleia de Freguesia, o Presidente, António José Oliveira Tomé.
+Pela Junta de Freguesia, o Presidente, Mário João Rosa dos Santos Escada. - Pela Assembleia de Freguesia, o Presidente, [nome].
 
 320048620

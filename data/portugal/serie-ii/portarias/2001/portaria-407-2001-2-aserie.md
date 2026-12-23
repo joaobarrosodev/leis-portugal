@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Portaria n.º 407/2001 (2.ª série)
 
-Portaria n.º 407/2001 (2.ª série). - Na portaria n.º 425/99 (2.ª série), de 27 de Abril, publicada no Diário da República, 2.ª série, n.º 98, de 27 de Abril de 1999, a área afecta a Luís Caetano Raposo é indicada como sendo de 19,7775 ha, quando na verdade tem 10,7775 ha.
+Portaria n.º 407/2001 (2.ª série). - Na portaria n.º 425/99 (2.ª série), de 27 de Abril, publicada no Diário da República, 2.ª série, n.º 98, de 27 de Abril de 1999, a área afecta a [nome] é indicada como sendo de 19,7775 ha, quando na verdade tem 10,7775 ha.
 
-Nestes termos, manda o Governo, pelo Primeiro-Ministro e pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, corrigir a área afecta a Luís Caetano Raposo para 10,7775 ha.
+Nestes termos, manda o Governo, pelo Primeiro-Ministro e pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, corrigir a área afecta a [nome] para 10,7775 ha.
 
 13 de Fevereiro de 2001. - O Primeiro-Ministro, António Manuel de Oliveira Guterres. - O Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Luís Manuel Capoulas Santos.

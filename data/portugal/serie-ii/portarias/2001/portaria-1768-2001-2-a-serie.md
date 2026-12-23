@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,54 +92,54 @@ Portaria n.º 1768/2001 (2.ª série). - Por portaria de 4 de Outubro de 2001 e 
 
 Infantaria:
 
-Alferes 950909, Luís Manuel Martins Candeias.
+Alferes [número], [nome].
 
-Alferes 940746, José Luís dos Santos Alves.
+Alferes [número], [nome].
 
-Alferes grad. ten. 940732, Jorge Manuel Lobato Barradas.
+Alferes grad. ten. [número], [nome].
 
-Alferes 950879, Nuno Miguel Casado Alberto.
+Alferes [número], [nome].
 
-Alferes 950877, Pedro Emanuel de Jesus Gonçalves.
+Alferes [número], [nome].
 
-Alferes 940744, Rui Miguel Russa Ferreira da Silva.
+Alferes [número], [nome].
 
-Alferes grad. ten. 950888, Armando Manuel das Neves Videira.
+Alferes grad. ten. [número], [nome].
 
-Alferes 940741, Luís Filipe Cardoso Lourenço.
+Alferes [número], [nome].
 
-Alferes 950892, António José Dornelas Quadrado.
+Alferes [número], [nome].
 
-Alferes 940738, António Duarte Rodrigues Lobo de Carvalho.
+Alferes [número], [nome].
 
-Alferes 950894, Paulo Miguel Lopes de Barros Poiares.
+Alferes [número], [nome].
 
-Alferes grad. ten. 940733, Marco Reinaldo Henriques.
+Alferes grad. ten. [número], [nome].
 
-Alferes 950884, Ricardo Jorge Amaral Bessa.
+Alferes [número], [nome].
 
-Alferes 950878, Paulo Sérgio de Oliveira Gomes.
+Alferes [número], [nome].
 
 Cavalaria:
 
-Alferes 940730, Diogo Almeida e Brito Moreira Dores.
+Alferes [número], [nome].
 
-Alferes 950883, Mauro Justiniano Martins Ferreira.
+Alferes [número], [nome].
 
-Alferes 940739, André Martins Santos.
+Alferes [número], [nome].
 
-Alferes 950898, Marco Paulo Pereira Nunes.
+Alferes [número], [nome].
 
 Serviço de administração militar:
 
-Alferes 950906, Maria Cristina Afonso Pereira.
+Alferes [número], [nome].
 
-Alferes 940742, Idalina da Graça Duarte Bispo.
+Alferes [número], [nome].
 
 Quadro de pessoal e secretariado:
 
-Alferes 860068, António Miguel Pereira Martinho.
+Alferes [número], [nome].
 
-Alferes 850037, Carlos Alberto Lopes Lameiras.
+Alferes [número], [nome].
 
 10 de Outubro de 2001. - O Chefe do Estado-Maior, Abílio José Barbosa Monteiro de Macedo, major-general.

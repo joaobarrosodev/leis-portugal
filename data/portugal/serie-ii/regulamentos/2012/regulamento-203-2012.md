@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -564,7 +566,7 @@ Os lotes que constituem a Zona Industrial de Alpiarça, poderão ser agrupados, 
 
 a) Nas zonas de verdes de enquadramento e proteção das vias, a plantação de árvores e espécies arbustivas de tipo adequado à função proposta de proteção ao ruído e encandeamento do tráfego automóvel.
 
-b) Na zona de servidão e enquadramento da Estrada Nacional EN 118 a plantação de árvores e espécies arbustivas de tipo adequado à função de proteção natural que se pretende para além da qualificação do referido espaço canal.
+b) Na zona de servidão e enquadramento da Estrada [morada] a plantação de árvores e espécies arbustivas de tipo adequado à função de proteção natural que se pretende para além da qualificação do referido espaço canal.
 
 2 - Dispõe a Zona Industrial de um núcleo, assinalado em planta de síntese, destinado a equipamento de apoio à Área onde se implantará um edifício de um só piso que comporte:
 

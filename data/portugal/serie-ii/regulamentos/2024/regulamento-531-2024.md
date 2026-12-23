@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Nos termos da alínea r) do n.º 3 do artigo 40.º do EOE, não obstante as alte
 
 O Regulamento das Especializações estabelece, portanto, o regime de criação, organização, respetiva composição, funcionamento, atribuições e extinção das Especializações da Ordem dos Engenheiros, assim como a designação dos cargos dos membros que compõem os seus órgãos, e finalmente, versa sobre os procedimentos para efeito de atribuição do título de Especialista.
 
-A presente versão encontra-se patente no portal da Ordem dos Engenheiros para efeito de recolha de sugestões no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: consultapublica@oep.pt.
+A presente versão encontra-se patente no portal da Ordem dos Engenheiros para efeito de recolha de sugestões no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: [número].
 
 ### CAPÍTULO I — DISPOSIÇÕES GERAIS
 

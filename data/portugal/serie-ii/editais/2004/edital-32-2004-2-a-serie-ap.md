@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Edital n.º 32/2004 (2.ª série) - AP. - Dr. António Carlos Figueiredo, presidente da Câmara Municipal do concelho de São Pedro do Sul:
 
-Torna público que a Câmara Municipal de São Pedro do Sul, na sua reunião de 25 de Novembro do ano de 2003, deliberou proceder à desafectação do domínio público de uma parcela de terreno, com a área de 67,68 m2, sita em Anciães, freguesia de Várzea, concelho de São Pedro do Sul, a confrontar do norte e poente com a via pública, nascente com ribeiro e sul com Olímpio Fernandes Figueiredo, que se encontra devidamente assinalada em planta existente no processo, a azul, para o domínio privado a favor de Olímpio Fernandes Figueiredo.
+Torna público que a Câmara Municipal de São Pedro do Sul, na sua reunião de 25 de Novembro do ano de 2003, deliberou proceder à desafectação do domínio público de uma parcela de terreno, com a área de 67,68 m2, sita em Anciães, freguesia de Várzea, concelho de São Pedro do Sul, a confrontar do norte e poente com a via pública, nascente com ribeiro e sul com [nome], que se encontra devidamente assinalada em planta existente no processo, a azul, para o domínio privado a favor de [nome].
 
 As reclamações poderão ser apresentadas, por escrito, na Secção de Contencioso, Taxas e Licenças desta edilidade, num prazo de 20 dias a contar da publicação deste edital no Diário da República.
 

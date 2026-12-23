@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,9 +91,9 @@ validation:
 
 Portaria n.º 1108/2004 (2.ª série). - Por portaria de 10 de Agosto de 2004 do GEN CEME, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, ingressaram nos quadros de pessoal e foram promovidos ao posto de alferes os seguintes militares:
 
-ALF RC VET (15353494) António Pedro Borges Oliveira Coimbra.
+ALF RC VET ([número]) [nome].
 
-ALF RC FARM (03521194) José Henrique da Silva Diógenes Nogueira.
+ALF RC FARM ([número]) [nome].
 
 Contam a antiguidade no posto de alferes desde 1 de Outubro de 2004.
 

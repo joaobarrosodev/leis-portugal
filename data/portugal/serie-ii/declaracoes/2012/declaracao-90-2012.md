@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 90/2012
 
-Declara-se que fica sem efeito a inclusão de Maria Armandina Loureiro Rodrigues, assistente operacional do Município de Vila do Conde, no Diário da República, n.º 151, 2.ª série, de 6 de agosto de 2009, (aviso n.º 13909/2009), em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], assistente operacional do Município de Vila do Conde, no Diário da República, n.º 151, 2.ª série, de 6 de agosto de 2009, (aviso n.º 13909/2009), em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 2012-04-30. - O Presidente do Conselho Diretivo, Norberto Sequeira da Rosa.
 

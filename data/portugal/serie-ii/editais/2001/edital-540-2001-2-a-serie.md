@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 540/2001 (2.ª série)
 
-Edital n.º 540/2001 (2.ª série). - 1 - Maria de Fátima Carvalho Rosado, directora da Escola Superior de Tecnologia da Saúde de Coimbra, faz saber que está aberto, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, 4.º, 15.º, 16.º, n.º 1, 20.º, 21.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho, pelo prazo de 30 dias consecutivos a partir da data da publicação do presente edital no Diário da República, concurso documental para admissão de um professor-adjunto para cadeiras da área da Física (Física Aplicada, Biofísica, Instrumentação e Electrónica, Protecção e Segurança contra Radiações Ionizantes e Processamento de Sinais e Imagens), da Escola Superior de Tecnologia da Saúde de Coimbra.
+Edital n.º 540/2001 (2.ª série). - 1 - [nome], directora da Escola Superior de Tecnologia da Saúde de Coimbra, faz saber que está aberto, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, 4.º, 15.º, 16.º, n.º 1, 20.º, 21.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho, pelo prazo de 30 dias consecutivos a partir da data da publicação do presente edital no Diário da República, concurso documental para admissão de um professor-adjunto para cadeiras da área da Física (Física Aplicada, Biofísica, Instrumentação e Electrónica, Protecção e Segurança contra Radiações Ionizantes e Processamento de Sinais e Imagens), da Escola Superior de Tecnologia da Saúde de Coimbra.
 
 2 - Ao presente concurso podem candidatar-se indivíduos, vinculados ou não à Administração Pública, detentores da licenciatura em Física ou Engenharia Física cumulativamente com o mestrado em Ciências Biomédicas, Engenharia Biomédica ou Biofísica.
 
@@ -166,12 +168,12 @@ e) Adequação do currículo profissional para se integrar nos projectos de inte
 
 11 - Precedendo solicitação ao conselho científico, foram designados para integrar o júri do concurso os seguintes elementos:
 
-Presidente - Prof. Doutor João José Pedroso de Lima, professor catedrático da Faculdade de Medicina da Universidade de Coimbra.
+Presidente - Prof. [nome], professor catedrático da Faculdade de Medicina da Universidade de Coimbra.
 
 Vogais:
 
-Prof.ª Doutora Maria Filomena Rabaça Roque Botelho, professora associada da Faculdade de Medicina da Universidade de Coimbra.
+Prof.ª [nome], professora associada da Faculdade de Medicina da Universidade de Coimbra.
 
-Mestre António Carlos Peres Saraiva, professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra.
+Mestre [nome], professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra.
 
 18 de Julho de 2001. - A Directora, Maria de Fátima Carvalho Rosado.

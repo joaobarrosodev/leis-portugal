@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:66818443:por
 title: Declaração n.º 65/2015
 short_title: null
-summary: Reconhece os donativos concedidos no ano de 2015 ao Rio Ave Futebol Clube (Estatuto dos Benefícios Fiscais)
+summary: Reconhece os donativos concedidos no ano de 2015 ao Rio [nome] Clube (Estatuto dos Benefícios Fiscais)
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 # Declaração n.º 65/2015
 
-Nos termos do n.º 10 do artigo 62.º, do Capítulo X, do Estatuto dos Benefícios Fiscais, aprovado pelo [Decreto-Lei n.º 215/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928), de 1 de julho, com as alterações posteriores, reconhece-se que os donativos concedidos no ano de 2015 ao Rio Ave Futebol Clube, NIPC 501 144 250, para a realização de atividades ou programas de caráter não profissional consideradas de interesse desportivo, podem usufruir dos benefícios fiscais ali previstos, desde que os respetivos mecenas não tenham, no final do ano ou do período de tributação em que o donativo é atribuído, qualquer dívida de imposto sobre o rendimento, a despesa ou o património e de contribuições relativas à Segurança Social, ou, tendo-a, sendo exigível, a mesma tenha sido objeto de reclamação, impugnação ou oposição e prestada garantia idónea, quando devida, e sem prejuízo do disposto no artigo 86.º do Código do Imposto sobre o Rendimento das Pessoas Coletivas, se ao caso aplicável.
+Nos termos do n.º 10 do artigo 62.º, do Capítulo X, do Estatuto dos Benefícios Fiscais, aprovado pelo [Decreto-Lei n.º 215/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928), de 1 de julho, com as alterações posteriores, reconhece-se que os donativos concedidos no ano de 2015 ao Rio [nome], NIPC 501 144 250, para a realização de atividades ou programas de caráter não profissional consideradas de interesse desportivo, podem usufruir dos benefícios fiscais ali previstos, desde que os respetivos mecenas não tenham, no final do ano ou do período de tributação em que o donativo é atribuído, qualquer dívida de imposto sobre o rendimento, a despesa ou o património e de contribuições relativas à Segurança Social, ou, tendo-a, sendo exigível, a mesma tenha sido objeto de reclamação, impugnação ou oposição e prestada garantia idónea, quando devida, e sem prejuízo do disposto no artigo 86.º do Código do Imposto sobre o Rendimento das Pessoas Coletivas, se ao caso aplicável.
 
 25 de fevereiro de 2015. - O Secretário de Estado do Desporto e Juventude, Emídio Guerreiro.
 

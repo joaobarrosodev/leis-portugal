@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1189/2002 - AP. - Por deliberação do conselho de administração de 4 de Abril de 2002:
 
-Dr. Luís Alberto Eiras dos Santos Vieira, assistente eventual de radiologia, ao abrigo do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, no Hospital Distrital de Portalegre - nomeado, precedendo concurso, assistente de radiologia, escalão 1, índice 120, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de tempo completo, com efeitos desde 4 de Abril de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Dr. [nome], assistente eventual de radiologia, ao abrigo do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, no Hospital Distrital de Portalegre - nomeado, precedendo concurso, assistente de radiologia, escalão 1, índice 120, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de tempo completo, com efeitos desde 4 de Abril de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 23 de Abril de 2002. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

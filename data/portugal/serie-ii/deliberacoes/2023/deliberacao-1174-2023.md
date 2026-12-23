@@ -4,7 +4,7 @@ id: pt:dre:224872752:por
 title: Deliberação n.º 1174/2023
 short_title: null
 summary: Criação da equipa de projeto para o atendimento omnicanal e centrado nas pessoas e designação do chefe da equipa
-  de projeto, Alexandre Henriques
+  de projeto, [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ validation:
 
 O Conselho Diretivo, após audição do Conselho de Administração e em cumprimento do disposto no n.º 5 do artigo 2.º dos Estatutos do IEFP, I. P., na atual redação, deliberou na sua reunião de 8 de novembro de 2023 criar a Equipa de Projeto com o objeto, duração e recursos humanos, constante do anexo que faz parte integrante da presente deliberação.
 
-Tendo em conta o disposto na alínea b), do n.º 5, do artigo 2.º, conjugada com o n.º 2 do artigo 3.º, dos Estatutos do IEFP, I. P., e ao abrigo do n.º 10 do artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de janeiro, por remissão do artigo 33.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, ambos na sua última redação, o Conselho Diretivo deliberou ainda designar o mestre Alexandre Henriques, que detém a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo, como Chefe de Projeto da Equipa de Projeto para o atendimento omnicanal e centrado nas pessoas, equiparado, para efeitos remuneratórios, a diretor de serviços.
+Tendo em conta o disposto na alínea b), do n.º 5, do artigo 2.º, conjugada com o n.º 2 do artigo 3.º, dos Estatutos do IEFP, I. P., e ao abrigo do n.º 10 do artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de janeiro, por remissão do artigo 33.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, ambos na sua última redação, o Conselho Diretivo deliberou ainda designar o mestre [nome], que detém a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo, como Chefe de Projeto da Equipa de Projeto para o atendimento omnicanal e centrado nas pessoas, equiparado, para efeitos remuneratórios, a diretor de serviços.
 
 Mais deliberou que a Equipa de Projeto para o atendimento omnicanal e centrado nas pessoas fica na dependência do Conselho Diretivo.
 
@@ -155,15 +157,15 @@ j) Propor um modelo de acompanhamento e avaliação permanente, com identificaç
 
 a) Dotação de referência: 1 Chefe de Projeto e 4 Técnicos Superiores;
 
-b) Chefe de projeto: Mestre Alexandre Henriques, equiparado a Diretor de Serviços para efeitos remuneratórios, de acordo com a alínea b) do n.º 5 do artigo 2.º da Portaria n.º 319/2012, de 12 de outubro, que aprovou os Estatutos do IEFP, I. P.
+b) Chefe de projeto: Mestre [nome], equiparado a Diretor de Serviços para efeitos remuneratórios, de acordo com a alínea b) do n.º 5 do artigo 2.º da Portaria n.º 319/2012, de 12 de outubro, que aprovou os Estatutos do IEFP, I. P.
 
 5 - Nota Curricular do Chefe de Projeto:
 
-Alexandre Henriques
+[nome]
 
 Nova School of Business & Economics | xBA. Exponential Business Administration 05/2023.
 
-Católica Lisbon Business School | Design Thinking for Business Innovation - 11/2020-02/2021.
+[nome] Business School | Design Thinking for Business Innovation - 11/2020-02/2021.
 
 Faculdade de Direito da Universidade de Coimbra | Mestrado em Administração Pública - 04/2014-07/2016.
 

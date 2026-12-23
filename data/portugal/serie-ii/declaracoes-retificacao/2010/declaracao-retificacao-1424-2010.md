@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:3096164:por
 title: Declaração de Rectificação n.º 1424/2010
 short_title: null
-summary: Declaração de rectificação de dados da classificação profissional do docente José Manuel Silva Vaz, nos termos do
-  despacho n.º 7718/2007, de 15 de Março, no aviso n.º 6410/2010, de 30 de Março, publicado no Diário da República, 2.ª série,
-  n.º 70, de 12 de Abril de 2010
+summary: Declaração de rectificação de dados da classificação profissional do docente [nome], nos termos do despacho n.º 7718/2007,
+  de 15 de Março, no aviso n.º 6410/2010, de 30 de Março, publicado no Diário da República, 2.ª série, n.º 70, de 12 de Abril
+  de 2010
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 1424/2010
 
-Por terem sido publicados com inexactidão dados relativos à classificação profissional do docente José Manuel Silva Vaz, nos termos do despacho n.º 7718/2007, de 15 de Março, no aviso n.º 6410/2010, de 30 de Março, publicado no Diário da República, 2.ª série, n.º 70, de 12 de Abril de 2010, rectifica-se que onde se lê:
+Por terem sido publicados com inexactidão dados relativos à classificação profissional do docente [nome], nos termos do despacho n.º 7718/2007, de 15 de Março, no aviso n.º 6410/2010, de 30 de Março, publicado no Diário da República, 2.ª série, n.º 70, de 12 de Abril de 2010, rectifica-se que onde se lê:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/07/138000000/3869338693.pdf)
 

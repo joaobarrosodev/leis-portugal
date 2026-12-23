@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 # Deliberação n.º 1053/2012
 
-Por deliberação do Conselho Diretivo do Instituto Nacional de Medicina Legal, I. P. (INML, I. P.) em sessão de 11 de junho de 2012, considerando a cessação de funções, por aposentação, dos Profs. Doutores Armando Lopes Porto e Adriano Supardo Vaz Serra, são nomeados membros do Conselho Médico-Legal, ao abrigo da alínea e) do n.º 3 do artigo 5.º do [Decreto-Lei n.º 131/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2007-521004), de 27 de abril, ouvido o Conselho Científico da Faculdade de Medicina da Universidade de Coimbra, as seguintes individualidades:
+Por deliberação do Conselho Diretivo do Instituto Nacional de Medicina Legal, I. P. (INML, I. P.) em sessão de 11 de junho de 2012, considerando a cessação de funções, por aposentação, dos Profs. Doutores [nome], são nomeados membros do Conselho Médico-Legal, ao abrigo da alínea e) do n.º 3 do artigo 5.º do [Decreto-Lei n.º 131/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2007-521004), de 27 de abril, ouvido o Conselho Científico da Faculdade de Medicina da Universidade de Coimbra, as seguintes individualidades:
 
-Área de Medicina Interna: Prof. Doutor José Manuel Borges Nascimento Costa, tendo como suplente o Prof. Doutor Armando Simões Pereira de Carvalho.
+Área de Medicina Interna: Prof. [nome], tendo como suplente o Prof. [nome].
 
-Área de Psiquiatria: Prof. Doutor Carlos Manuel Braz Saraiva, tendo como suplente o Prof. Doutor João dos Santos Relvas.
+Área de Psiquiatria: Prof. [nome], tendo como suplente o Prof. [nome].
 
 24 de julho de 2012. - O Diretor do Departamento de Administração Geral, Carlos Dias.
 

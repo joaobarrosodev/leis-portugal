@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,12 +90,12 @@ Ratificadas as celebrações dos contratos de trabalho a termo resolutivo certo,
 
 Centro de Diagnóstico Pneumológico do Porto:
 
-Fátima Jesus Seixas Cordeiro Amaro - início em 18 de Julho de 2005.
+[nome] - início em 18 de Julho de 2005.
 
-Sónia Andreia Fernandes Lamego - início em 18 de Julho de 2005.
+[nome] - início em 18 de Julho de 2005.
 
-Tânia Alexandra Carneiro Pires - início em 12 de Julho de 2005.
+[nome] - início em 12 de Julho de 2005.
 
-Teresa Joana Sá Pinto Sá Pereira - início em 18 de Julho de 2005.
+[nome] - início em 18 de Julho de 2005.
 
 6 de Dezembro de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão e de Recursos Humanos, Maria Leonor Eirado.

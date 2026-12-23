@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TPAA:
 
 Coronel:
 
-TCOR TPAA Q 020576-B, José António de Jesus Gonçalves do Canto - IGFA.
+TCOR TPAA Q [número], [nome] - IGFA.
 
-Preenche a vaga de COR TPAA que, nos termos do n.º 5 do artigo 166.º do EMFAR, estava sendo transitoriamente ocupada pelo TCOR TPAA 004054-B, Filipe Gomes, que passa a ocupar a vaga de TCOR deixada em aberto pela promoção ao posto imediato do TCOR TPAA 020576-B, José António de Jesus Gonçalves do Canto.
+Preenche a vaga de COR TPAA que, nos termos do n.º 5 do artigo 166.º do EMFAR, estava sendo transitoriamente ocupada pelo TCOR TPAA [número], [nome], que passa a ocupar a vaga de TCOR deixada em aberto pela promoção ao posto imediato do TCOR TPAA [número], [nome].
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Janeiro de 2000.
 

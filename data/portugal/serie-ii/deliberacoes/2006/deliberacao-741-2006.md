@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 741/2006. - Por despachos do director desta Faculdade, profer
 
 De 17 de Maio de 2006:
 
-Doutor Roberto César Augusto Correia Silva Roncon Albuquerque, professor associado - concedida equiparação a bolseiro fora do País no período de 9 a 12 de Junho de 2006.
+Doutor [nome], professor associado - concedida equiparação a bolseiro fora do País no período de 9 a 12 de Junho de 2006.
 
-Doutor Joaquim Adelino Correia Ferreira Leite Moreira, professor associado - concedida equiparação a bolseiro fora do País nos períodos de 17 a 20 de Junho e de 29 de Junho a 1 de Julho de 2006.
+Doutor [nome], professor associado - concedida equiparação a bolseiro fora do País nos períodos de 17 a 20 de Junho e de 29 de Junho a 1 de Julho de 2006.
 
 De 18 de Março de 2006:
 
-Doutor Álvaro Jerónimo Leal Machado de Aguiar, professor catedrático - concedida equiparação a bolseiro fora do País no período de 7 a 10 de Junho de 2006.
+Doutor [nome], professor catedrático - concedida equiparação a bolseiro fora do País no período de 7 a 10 de Junho de 2006.
 
-Doutor António José Mónica Silva Guerra, professor associado - concedida equiparação a bolseiro fora do País no período de 7 a 10 de Junho de 2006.
+Doutor [nome], professor associado - concedida equiparação a bolseiro fora do País no período de 7 a 10 de Junho de 2006.
 
 19 de Junho de 2006. - O Secretário, Manuel Sobral Torres.

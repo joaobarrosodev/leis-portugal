@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1724/2003. - Por deliberação do conselho superior do Ministério Público de 17 de Setembro de 2003:
 
-Licenciado Alípio Fernando Tibúrcio Ribeiro, procurador-geral-adjunto como inspector do Ministério Público - nomeado, em comissão de serviço, para exercer funções de coordenador no Tribunal da Relação de Guimarães, com efeitos a partir de 1 de Novembro de 2003.(Prazo para aceitação da nomeação: cinco dias.) (Isento de fiscalização prévia do Tribunal de Contas.)
+Licenciado [nome], procurador-geral-adjunto como inspector do Ministério Público - nomeado, em comissão de serviço, para exercer funções de coordenador no Tribunal da Relação de Guimarães, com efeitos a partir de 1 de Novembro de 2003.(Prazo para aceitação da nomeação: cinco dias.) (Isento de fiscalização prévia do Tribunal de Contas.)
 
 29 de Outubro de 2003. - O Secretário, Jorge Albino Alves Costa.

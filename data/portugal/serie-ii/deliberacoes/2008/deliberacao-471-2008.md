@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1920306:por
 title: Deliberação n.º 471/2008
 short_title: null
-summary: Condecora o major de infantaria Hélder Manuel Homem Félix
+summary: Condecora o major de infantaria [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Deliberação n.º 471/2008
 
-O Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 26.º, 27.º, e 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecora com a Medalha Cruz de São Jorge, Segunda Classe, o Major de Infantaria Hélder Manuel Homem Félix.
+O Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 26.º, 27.º, e 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecora com a Medalha Cruz de São Jorge, Segunda Classe, o Major de [nome].
 
 22 de Setembro de 2007. - O Chefe do Estado-Maior-General das Forças Armadas, Luís Vasco Valença Pinto, general.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,9 +137,9 @@ O Manual de Procedimentos da Gestão Global do Sistema do setor elétrico (MPGGS
 
 A concretização do estabelecido no 3.º Pacote Legislativo Europeu de Energia de 2009, tendo em vista a criação e reforço do Mercado Interno da Energia da UE, levou à publicação do Regulamento (UE) 2017/2195 da Comissão, de 23 de novembro, que estabelece orientações relativas ao equilíbrio do sistema elétrico. Este Regulamento prevê a concretização de várias plataformas eletrónicas europeias que permitirão aos operadores das redes de transporte de eletricidade (ORT) trocarem entre si energia de regulação, minimizando os custos globais da mobilização desses serviços de sistema.
 
-Uma dessas plataformas europeias corresponde ao projeto "Trans-European Replacement Reserves Exchange" (TERRE), a qual trata da troca de energia de regulação a partir de Reservas de Reposição ("Replacement Reserve") e iniciou já o seu funcionamento no passado dia 6 de janeiro. Outra dessas plataformas diz respeito ao Processo de Coordenação de Desvios ("Imbalance Netting"), a cargo do projeto "International Grid Control Cooperation" (IGCC) e também já entrou em funcionamento.
+Uma dessas plataformas europeias corresponde ao projeto "[nome]" (TERRE), a qual trata da troca de energia de regulação a partir de Reservas de Reposição ("Replacement Reserve") e iniciou já o seu funcionamento no passado dia 6 de janeiro. Outra dessas plataformas diz respeito ao Processo de Coordenação de Desvios ("Imbalance Netting"), a cargo do projeto "International Grid Control Cooperation" (IGCC) e também já entrou em funcionamento.
 
-A utilização destas plataformas eletrónicas está estabelecida no Regulamento (UE) 2017/2195, aplicando-se em ambas um modelo de relacionamento ORT-ORT, definido no n.º 2 do artigo 19.º e no n.º 2 do artigo 22.º, respetivamente para o TERRE e para o IGCC. O referido Regulamento europeu prevê também nos n.os 4, 5 e 6 do artigo 18.º, a aprovação dos "Termos e Condições Nacionais" (NTC) aplicáveis aos agentes de mercado habilitados a participarem nos serviços de regulação (Balancing Service Provider - BSP) e aos agentes de mercado responsáveis pela liquidação dos desvios (Balance Responsible Party - BRP). Estes NTC irão definir a relação ORT-BSP, nomeadamente no que diz respeito às regras de participação dos agentes de mercado e às compensações financeiras, e as aplicáveis às plataformas associadas aos projetos TERRE e IGCC e obrigam a alterações do MPGGS. Mais concretamente, estas alterações correspondem à alteração dos Procedimentos n.os 12, 13, 19 e 21 e à introdução de um novo Procedimento (o n.º 13-A) do MPGGS, relativo a Reservas de Reposição, que correspondem a um novo conceito.
+A utilização destas plataformas eletrónicas está estabelecida no Regulamento (UE) 2017/2195, aplicando-se em ambas um modelo de relacionamento ORT-ORT, definido no n.º 2 do artigo 19.º e no n.º 2 do artigo 22.º, respetivamente para o TERRE e para o IGCC. O referido Regulamento europeu prevê também nos n.os 4, 5 e 6 do artigo 18.º, a aprovação dos "Termos e Condições Nacionais" (NTC) aplicáveis aos agentes de mercado habilitados a participarem nos serviços de regulação (Balancing Service Provider - BSP) e aos agentes de mercado responsáveis pela liquidação dos desvios ([nome] - BRP). Estes NTC irão definir a relação ORT-BSP, nomeadamente no que diz respeito às regras de participação dos agentes de mercado e às compensações financeiras, e as aplicáveis às plataformas associadas aos projetos TERRE e IGCC e obrigam a alterações do MPGGS. Mais concretamente, estas alterações correspondem à alteração dos Procedimentos n.os 12, 13, 19 e 21 e à introdução de um novo Procedimento (o n.º 13-A) do MPGGS, relativo a Reservas de Reposição, que correspondem a um novo conceito.
 
 De acordo com o estabelecido no n.º 5 do artigo 6.º do Regulamento da Operação das Redes (ROR), aprovado pelo [Regulamento n.º 557/2014](https://diariodarepublica.pt/dr/detalhe/regulamento/557-2014-65953778), de 19 de dezembro e alterado pelo [Regulamento n.º 621/2017](https://diariodarepublica.pt/dr/detalhe/regulamento/621-2017-114365277), de 18 de dezembro, a ERSE, por sua iniciativa, ou mediante proposta do operador da rede de transporte, pode proceder à alteração do MPGGS, ouvindo previamente as entidades a quem o manual se aplica.
 
@@ -161,7 +163,7 @@ Ao abrigo do disposto no artigo 31.º, n.º 2, alínea e) dos Estatutos da ERSE,
 
 5 - A presente Diretiva entra em vigor no dia seguinte à sua publicação no Diário da República, sem prejuízo da sua divulgação prévia na página da ERSE na internet.
 
-12 de maio de 2020. - O Conselho de Administração: Maria Cristina Portugal - Mariana Oliveira - Pedro Verdelho.
+12 de maio de 2020. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2020/05/105000000/0010600144.pdf)
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,7 +166,7 @@ validation:
 
 # Regulamento n.º 135/2017
 
-Paulo César Sanches Casinhas da Silva Vistas, Licenciado em Gestão, Presidente da Câmara Municipal de Oeiras
+[nome], Licenciado em Gestão, Presidente da Câmara Municipal de Oeiras
 
 Faz público que a Assembleia Municipal de Oeiras aprovou na sessão extraordinária n.º 26, realizada em 12 de dezembro de 2016, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º da Lei 75/13, de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 09 de novembro de 2016, o Regulamento de Serviço de Gestão de Resíduos Urbanos e de Limpeza e Higiene Urbana do Município de Oeiras e que seguidamente se transcreve:
 
@@ -940,7 +942,7 @@ ii) Formalizar junto dos SIMAS o pedido de não aplicação das tarifas de resí
 
 iii) Entregar cópia da certidão emitida pelo Município nos SIMAS, sempre que for alterada a categorização para não doméstico, no âmbito da atualização ou alteração do recenseamento, para que estes possam diligenciar a respetiva alteração na faturação seguinte.
 
-c) Aos SIMAS:
+c) [nome]:
 
 i) Rececionar e validar o pedido do grande produtor, diligenciando a respetiva formalização na faturação imediatamente seguinte ao da data da receção, pelo período de 12 meses;
 

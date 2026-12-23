@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 164/2000 - AP. - Por deliberação do conselho de administração do Hospital de Garcia de Orta de 13 de Abril de 1999:
 
-Autorizada a integração da assistente eventual de pneumologia, Dolores Maria Contreiras Canário, na categoria de assistente da carreira médica hospitalar, no quadro de pessoal do Hospital de Garcia de Orta, em lugar a extinguir quando vagar, à data de 1 de Março de 1999, e com integração no escalão correspondente, ao abrigo do disposto no n.º 3, do artigo 2.º do n.º 5 do artigo 6.º e artigo 7.º do [Decreto-Lei n.º 36/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-1999-168999), de 5 de Fevereiro.
+Autorizada a integração da assistente eventual de pneumologia, [nome], na categoria de assistente da carreira médica hospitalar, no quadro de pessoal do Hospital de Garcia de Orta, em lugar a extinguir quando vagar, à data de 1 de Março de 1999, e com integração no escalão correspondente, ao abrigo do disposto no n.º 3, do artigo 2.º do n.º 5 do artigo 6.º e artigo 7.º do [Decreto-Lei n.º 36/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-1999-168999), de 5 de Fevereiro.
 
 21 de Dezembro de 1999. - O Chefe de Repartição de Administração de Pessoal, Marcelino Gonçalves.

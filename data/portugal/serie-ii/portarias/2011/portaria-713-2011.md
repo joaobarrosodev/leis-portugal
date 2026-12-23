@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1785245:por
 title: Portaria n.º 713/2011
 short_title: null
-summary: Passagem à situação de reforma do TGEN PILAV RES-QPfe 000303-E, Carlos Alberto Pires Castanheira
+summary: Passagem à situação de reforma do TGEN PILAV RES-QPfe [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida menciona
 
 Quadro de Oficiais PILAV
 
-TGEN PILAV RES-QPfe 000303-E, Carlos Alberto Pires Castanheira - MOB
+TGEN PILAV RES-QPfe [número], [nome] - MOB
 
 Conta esta situação desde 03 de Julho de 2011
 

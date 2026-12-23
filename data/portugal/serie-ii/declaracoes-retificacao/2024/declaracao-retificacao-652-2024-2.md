@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Onde se lê:
 
-"Inspetor Jorge Alberto Flôr Soares, Inspetor Carlos Jorge Linhares dos Reis, Inspetor Carlos Manuel Cosme Rodrigues, Inspetor José Vasco Nuno Guimarães Tiroa, Inspetor Albino Correia Concha, pelo elevado caráter, profissionalismo, disciplina e lealdade demonstrada no desempenho das funções que lhes foram confiadas e pela evidenciada dedicação à causa pública e à segurança interna."
+"Inspetor [nome], Inspetor [nome], Inspetor [nome], Inspetor [nome], Inspetor [nome], pelo elevado caráter, profissionalismo, disciplina e lealdade demonstrada no desempenho das funções que lhes foram confiadas e pela evidenciada dedicação à causa pública e à segurança interna."
 
 deve ler-se:
 
-"Inspetor Jorge Alberto Flôr Soares, Inspetor Carlos Jorge Linhares dos Reis, Inspetor Carlos Manuel Cosme Rodrigues, Inspetor Vasco Nuno de Oliveira Guimarães Tiroa, Inspetor José Albino Correia Concha, Inspetor Pedro Manuel Mourato Pizarro Bravo Rodrigues, pelo elevado carácter, profissionalismo, disciplina e lealdade demonstrada no desempenho das funções que lhes foram confiadas e pela evidenciada dedicação à causa pública e à segurança interna."
+"Inspetor [nome], Inspetor [nome], Inspetor [nome], Inspetor [nome], Inspetor [nome], Inspetor [nome], pelo elevado carácter, profissionalismo, disciplina e lealdade demonstrada no desempenho das funções que lhes foram confiadas e pela evidenciada dedicação à causa pública e à segurança interna."
 
 7 de agosto de 2024. - O Secretário-Geral do Sistema de Segurança Interna, Paulo João Lopes do Rêgo Vizeu Pinheiro.
 

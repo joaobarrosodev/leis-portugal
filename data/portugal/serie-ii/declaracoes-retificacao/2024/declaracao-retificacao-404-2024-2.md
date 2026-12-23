@@ -4,7 +4,7 @@ id: pt:dre:868418005:por
 title: Declaração de Retificação n.º 404/2024/2
 short_title: null
 summary: Retifica o Aviso n.º 9863/2024/2, de 9 de maio, referente à conclusão com sucesso do período experimental na carreira/categoria
-  de assistente técnico de Rita Valéria Tomás Gomes.
+  de assistente técnico de [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ Para os devidos efeitos, observado o disposto nos n.os2, 4, 6 e 7 do artigo 11.�
 
 No texto, onde se lê:
 
-"foi homologada a avaliação final do período experimental da trabalhadora Josenite Cordeiro da Silva"
+"foi homologada a avaliação final do período experimental da trabalhadora [nome]"
 
 deve ler-se:
 
-"foi homologada a avaliação final do período experimental da trabalhadora Rita Valéria Tomás Gomes"
+"foi homologada a avaliação final do período experimental da trabalhadora [nome]"
 
 5 de junho de 2024. - O Diretor da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, S. A., Bruno Pereira.
 

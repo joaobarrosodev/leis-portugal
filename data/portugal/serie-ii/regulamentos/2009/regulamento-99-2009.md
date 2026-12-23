@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -171,7 +173,7 @@ e) Serviço de Emergência - um serviço, reconhecido como tal pelo Estado-Membr
 
 a) CLI - Calling Line Identification (Identificação de Linha Chamadora)
 
-b) ORLA - Oferta de Referência de Realuguer da Linha de Assinante (oferta grossista do Grupo Portugal Telecom)
+b) ORLA - Oferta de Referência de [nome] (oferta grossista do Grupo Portugal Telecom)
 
 ### CAPÍTULO II — Princípios e regras a observar
 

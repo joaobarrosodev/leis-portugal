@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,41 +97,41 @@ Declaração de Conclusão do Período Experimental
 
 Para efeitos do disposto no n.º 6 do artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, por força do disposto no artigo 73.º do Regime, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, torna-se público que os trabalhadores a seguir indicados concluíram, com sucesso, o período experimental na carreira e categoria de técnico superior, com a avaliação final de 16 valores, na sequência da celebração, com este Instituto, de contratos de trabalho em funções publicas por tempo indeterminado:
 
-Nuno Filipe Vidigal Jarego Leal
+[nome]
 
-Maria Francisca Mendes Godinho Milheiriço Fontes
+[nome]
 
-Vanessa Maria Porto Castanho Dias Luz
+[nome]
 
-Clara Maria da Conceição Coelho Rodrigues
+[nome]
 
-Gabriela Inácia Pereira dos Santos
+[nome]
 
-Eduardo Manuel Belo de Gouveia
+[nome]
 
-Patrícia Seguro de Almeida Guedes Rodrigues
+[nome]
 
-Ana Rita Pinto Mateus Pereira
+[nome]
 
-Daniela Costa Passinhas
+[nome]
 
-Marta Maria Rhodes Sérgio Amado Piano Gonçalves
+[nome]
 
-Diana Clarinda Machado Cerveira
+[nome]
 
-Emanuel Jorge Sénica da Rocha Maciel Angeiras
+[nome]
 
-Sara Raquel Chow Mota de Azevedo Gomes
+[nome]
 
-Vasco de Morais Gomes de Castro
+[nome]
 
-Fernanda Maria Bonito Viola de Almeida Ribeiro
+[nome]
 
-João da Gama Minas
+[nome]
 
-Mónia Natacha Fernandes Ferreira
+[nome]
 
-Inês Poejo de Carvalho Coelho
+[nome]
 
 A presente declaração de conclusão do período experimental foi homologada por despacho de 01/06/2011 da Senhora Presidente deste Instituto.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,8 +168,8 @@ Presidente - Paulo José Parente Gonçalves, presidente do conselho directivo da
 
 Vogais:
 
-Ana Maria Guedes Lameiras Mendes Alves, professora-coordenadora da Escola Superior de Enfermagem de São João.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de São João.
 
-Maria Cândida Morato Pires Koch, professora-adjunta da Escola Superior de Enfermagem de São João.
+[nome], professora-adjunta da Escola Superior de Enfermagem de São João.
 
 23 de Dezembro de 2004. - O Presidente do Conselho Directivo, Paulo José Parente Gonçalves.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,7 +162,7 @@ O Conselho de Administração da Unidade Local de Saúde Arco Ribeirinho, EPE, r
 
 1.2.18 - Assinar a correspondência ou expediente respeitante a matérias de gestão de recursos humanos e autorizar publicações na imprensa diária e no Diário da República, respeitantes às áreas de coordenação direta.
 
-2 - Na Diretora Clínica para a área dos cuidados de saúde hospitalares e Vogal Executiva do Conselho de Administração, Dra. Elisabete Maria Farias Gonçalves, para além das competências próprias inerentes à direção médica e à governação clínica nos serviços, departamentos, unidades de ação médica e de diagnóstico e terapêutica, Comissão de Ética, Comissão de Qualidade e Segurança do Doente, Comissão de Controlo da Infeção Hospitalar (GCL-PPCIRA), Comissão de Higiene e Segurança no Trabalho, Comissão de Farmácia e Terapêutica, Comissão de Coordenação Oncológica, Comissão Técnica de Certificação de Interrupção da Gravidez, Comissão Médica, Comissão Local de Informatização Clínica, Direção Internato Médico, Núcleo de Apoio a Crianças e Jovens em Risco, Equipa de Gestão de Altas, Equipa de Gestão de Camas, Equipa de Emergência Médica Intra-Hospitalar, Equipa de Trauma, Equipa da Unidade Coordenadora Funcional da Saúde Materna e Neonatal, Equipa de Suporte Intra-Hospitalar em Cuidados Paliativos, Grupo Coordenador Institucional da Violência Contra os Profissionais de Saúde no Local de Trabalho, Comissão de Hemoderivados, Comissão de Antimicrobianos, Conselho Técnico dos Técnicos de Diagnóstico e Terapêutica, a coordenação do Serviço de Saúde Ocupacional, do Serviço de Farmácia, Unidade de Psicologia, Gabinete de Codificação e Auditoria Clínica, Unidade de Investigação Clínica, Serviço de Gestão de Doentes e Serviço Espiritual e Religioso, atribuindo-lhe competência para:
+2 - Na Diretora Clínica para a área dos cuidados de saúde hospitalares e Vogal Executiva do Conselho de Administração, Dra. [nome], para além das competências próprias inerentes à direção médica e à governação clínica nos serviços, departamentos, unidades de ação médica e de diagnóstico e terapêutica, Comissão de Ética, Comissão de Qualidade e Segurança do Doente, Comissão de Controlo da Infeção Hospitalar (GCL-PPCIRA), Comissão de Higiene e Segurança no Trabalho, Comissão de Farmácia e Terapêutica, Comissão de Coordenação Oncológica, Comissão Técnica de Certificação de Interrupção da Gravidez, Comissão Médica, Comissão Local de Informatização Clínica, Direção Internato Médico, Núcleo de Apoio a Crianças e Jovens em Risco, Equipa de Gestão de Altas, Equipa de Gestão de Camas, Equipa de Emergência Médica Intra-Hospitalar, Equipa de Trauma, Equipa da Unidade Coordenadora Funcional da Saúde Materna e Neonatal, Equipa de Suporte Intra-Hospitalar em Cuidados Paliativos, Grupo Coordenador Institucional da Violência Contra os Profissionais de Saúde no Local de Trabalho, Comissão de Hemoderivados, Comissão de Antimicrobianos, Conselho Técnico dos Técnicos de Diagnóstico e Terapêutica, a coordenação do Serviço de Saúde Ocupacional, do Serviço de Farmácia, Unidade de Psicologia, Gabinete de Codificação e Auditoria Clínica, Unidade de Investigação Clínica, Serviço de Gestão de Doentes e Serviço Espiritual e Religioso, atribuindo-lhe competência para:
 
 2.1 - Atos de gestão corrente no âmbito das áreas de coordenação direta:
 
@@ -186,7 +188,7 @@ O Conselho de Administração da Unidade Local de Saúde Arco Ribeirinho, EPE, r
 
 2.2 - Até à nomeação de Diretor Clínico para a área dos cuidados de saúde primários, as respetivas matérias serão da competência da Diretora Clínica para a área dos cuidados de saúde hospitalares.
 
-3 - No Enfermeiro Diretor e Vogal Executivo do Conselho de Administração, Enf. José Filipe Fernandes Nunes, para além das competências próprias que compreendem a direção técnica da atividade de enfermagem, a gestão dos enfermeiros e assistentes operacionais em funções nos serviços assistenciais, a coordenação da Direção de Enfermagem, do Serviço Hoteleiro, do Serviço de Esterilização, da Academia de Formação, do Gabinete de Gestão da Qualidade, Equipa de Prevenção da Violência em Adultos, Serviço de Nutrição e Dietética, Serviço Social e Comissão de Normalização de Produtos e Equipamentos, atribuindo-lhe competência para:
+3 - No Enfermeiro Diretor e Vogal Executivo do Conselho de Administração, Enf. [nome], para além das competências próprias que compreendem a direção técnica da atividade de enfermagem, a gestão dos enfermeiros e assistentes operacionais em funções nos serviços assistenciais, a coordenação da Direção de Enfermagem, do Serviço Hoteleiro, do Serviço de Esterilização, da Academia de Formação, do Gabinete de Gestão da Qualidade, Equipa de Prevenção da Violência em Adultos, Serviço de Nutrição e Dietética, Serviço Social e Comissão de Normalização de Produtos e Equipamentos, atribuindo-lhe competência para:
 
 3.1 - Atos de gestão corrente no âmbito das áreas de coordenação direta:
 
@@ -208,7 +210,7 @@ O Conselho de Administração da Unidade Local de Saúde Arco Ribeirinho, EPE, r
 
 3.1.9 - Assinar correspondência e expediente.
 
-4 - No Vogal Executivo do Conselho de Administração, Dr. Fernando Joaquim Domingos Cerqueira Galvão, a coordenação dos Serviços Financeiros, do Serviço de Instalações e Equipamentos, do Serviço de Sistemas de Informação, do Serviço de Aprovisionamento e do Gabinete de Planeamento e Controlo, atribuindo-lhe competência para:
+4 - No Vogal Executivo do Conselho de Administração, Dr. [nome], a coordenação dos Serviços Financeiros, do Serviço de Instalações e Equipamentos, do Serviço de Sistemas de Informação, do Serviço de Aprovisionamento e do Gabinete de Planeamento e Controlo, atribuindo-lhe competência para:
 
 4.1 - Atos de gestão corrente no âmbito das áreas de coordenação direta:
 
@@ -274,7 +276,7 @@ O Conselho de Administração da Unidade Local de Saúde Arco Ribeirinho, EPE, r
 
 4.4.6 - Assinar a correspondência ou expediente respeitante a matérias de aprovisionamento e logística e autorizar publicações na imprensa diária e no Diário da República.
 
-A Presidente do Conselho de Administração, nas suas faltas e impedimentos, será substituída pelo Vogal Executivo, Dr. Fernando Joaquim Domingos Cerqueira Galvão.
+A Presidente do Conselho de Administração, nas suas faltas e impedimentos, será substituída pelo Vogal Executivo, Dr. [nome].
 
 Nos termos do disposto no artigo 46.º do Código do Procedimento Administrativo, os membros do Conselho de Administração estão autorizados a subdelegar as competências acima delegadas no pessoal dirigente ou de chefia que deles diretamente dependa.
 

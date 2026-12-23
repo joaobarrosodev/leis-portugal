@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Para os devidos efeitos se declara que, tendo em conta que houve duplicação na publicação dos Estatutos do ISAG - Instituto Superior de Administração e Gestão, se procede à anulação do [Aviso n.º 20850/2009](https://diariodarepublica.pt/dr/detalhe/aviso/20850-2009-3160881), publicado no Diário da República, 2.ª série, n.º 223, de 17 de Novembro.
 
-18 de Novembro de 2009. - Vítor Fernando Costa, Gerente.
+18 de Novembro de 2009. - [nome], Gerente.
 
 202603618

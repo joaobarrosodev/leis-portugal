@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,9 +112,9 @@ Assim:
 
 Ao abrigo do disposto no n.º 10 do artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, na redacção da [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e na alínea a) do n.º 3 do artigo 16.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção da [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar o licenciado Jorge Eduardo de Abreu Ferreira Simões do cargo de encarregado da estrutura de missão "Parcerias.Saúde".
+1 - Exonerar o licenciado [nome] do cargo de encarregado da estrutura de missão "Parcerias.Saúde".
 
-2 - Manter, transitoriamente, a actual estrutura de missão "Parcerias.Saúde" em actividade, com manutenção do pessoal actualmente afecto, incluindo os adjuntos do encarregado de missão, a qual passa a ser dirigida pelo licenciado João Gerardo Maurício Wemans, que acumula, por inerência, estas funções, de forma não remunerada, com as de vice-presidente da Administração Central do Sistema de Saúde, I. P. (ACSS).
+2 - Manter, transitoriamente, a actual estrutura de missão "Parcerias.Saúde" em actividade, com manutenção do pessoal actualmente afecto, incluindo os adjuntos do encarregado de missão, a qual passa a ser dirigida pelo licenciado [nome], que acumula, por inerência, estas funções, de forma não remunerada, com as de vice-presidente da Administração Central do Sistema de Saúde, I. P. (ACSS).
 
 3 - A presente resolução produz efeitos à data da sua aprovação.
 

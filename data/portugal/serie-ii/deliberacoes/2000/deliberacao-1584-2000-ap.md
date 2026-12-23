@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 1584/2000 - AP. - Por deliberação de 25 de Julho de 2000 do conselho de administração do Centro:
 
-Ludovina Lisboa Branco Ferreira Pessoa, enfermeira-chefe, nível II, do quadro deste Centro, de nomeação definitiva - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Agosto de 2000, pelo período de um ano.
+[nome], enfermeira-chefe, nível II, do quadro deste Centro, de nomeação definitiva - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Agosto de 2000, pelo período de um ano.
 
-Maria Cândida Monteiro Vaz, enfermeira-chefe, nível II, do quadro deste Centro, de nomeação definitiva - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Agosto de 2000, pelo período de um ano.
+[nome], enfermeira-chefe, nível II, do quadro deste Centro, de nomeação definitiva - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Agosto de 2000, pelo período de um ano.
 
 Por deliberação de 19 de Junho de 2000 do conselho de administração do Centro:
 
-Maria Adélia Reis Gonçalves e Maria da Conceição Marques Mineiro, enfermeiras especialistas, nível II, do quadro deste Centro, de nomeação definitiva - autorizadas a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2000, pelo período de um ano.
+[nome], enfermeiras especialistas, nível II, do quadro deste Centro, de nomeação definitiva - autorizadas a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2000, pelo período de um ano.
 
 9 de Agosto de 2000. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

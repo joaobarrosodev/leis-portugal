@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -702,9 +704,9 @@ I. O mobiliário da esplanada não pode ficar amontoado ou empilhado no espaço 
 
 II. Na impossibilidade de garantir o estabelecido na subalínea anterior, deverá ser assegurada a disposição habitual do mobiliário, podendo ser utilizado, para a sua guarda e segurança, um sistema de cabo de aço, revestido a plástico, que permita a interligação de todos os elementos.
 
-g) No Terreiro D. João V, na Rua 1.º de Dezembro, na Praça da República e na Av. Movimento das Forças Armadas, deve ser respeitada a localização específica dos Núcleos de Esplanadas (NE) prevista no Anexo III [Localização específica das esplanadas no passeio frente ao Terreiro D. João V, Rua 1.º de Dezembro, Praça da República e Av. Movimento das Forças Armadas - Identificação Núcleo de Esplanadas (NE)] e os seguintes requisitos:
+g) No Terreiro [nome] V, na Rua 1.º de Dezembro, na Praça da República e na Av. Movimento das Forças Armadas, deve ser respeitada a localização específica dos Núcleos de Esplanadas (NE) prevista no Anexo III [Localização específica das esplanadas no passeio frente ao Terreiro [nome] V, Rua 1.º de Dezembro, Praça da República e Av. Movimento das Forças Armadas - Identificação Núcleo de Esplanadas (NE)] e os seguintes requisitos:
 
-I. O afastamento das esplanadas aos edifícios confinantes deve ser de 2,60 m, tendo no Terreiro D. João V, como linha limite a junta de drenagem de águas pluviais existente ao longo do passeio público;
+I. O afastamento das esplanadas aos edifícios confinantes deve ser de 2,60 m, tendo no Terreiro [nome] V, como linha limite a junta de drenagem de águas pluviais existente ao longo do passeio público;
 
 II. As bases de suporte dos guarda-sóis, não devem interferir com os pavimentos existentes, devendo obedecer ao desenho e às características técnicas constantes do Anexo IV (Guarda-Sol);
 
@@ -714,7 +716,7 @@ i) Rua 1.º de Dezembro:
 
 NE 1 - L 3.00 m x F 16.00 m = 48.00 m2 (5 guarda-sóis)
 
-ii) Passeio Frente ao Terreiro D. João V:
+ii) Passeio Frente ao Terreiro [nome] V:
 
 NE 2 - L 6.25 m x F 9.50 m = 59.37m2 (6 guarda-sóis)
 
@@ -846,7 +848,7 @@ d) Elementos de decoração ou apoio à atividade do estabelecimento, como bande
 
 1 - Não é permitido a colocação de estrados, exceto se a inclinação do espaço público impossibilitar a colocação da esplanada diretamente no pavimento existente, dependendo sempre de prévia autorização da Câmara Municipal.
 
-2 - No Terreiro D. João V, na Praça da República, no Largo Conde Ferreira e Largo Ilha da Madeira, é interdita a colocação de estrados e plataformas."
+2 - No Terreiro [nome] V, na Praça da República, no Largo Conde Ferreira e Largo Ilha da Madeira, é interdita a colocação de estrados e plataformas."
 
 #### SECÇÃO III — Prestação de serviços com carácter não sedentário
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,34 +86,34 @@ validation:
 
 Deliberação n.º 2801/2005 - AP. - Por deliberação do conselho de administração da Maternidade Dr. Alfredo da Costa de 2 de Junho de 2005, o regime de horário acrescido, quarenta e duas horas semanais, iniciado em 1 de Março de 2005 e praticado pelos funcionários desta Maternidade a seguir referenciados, foi prorrogado até ao final do ano, com efeitos a partir de 1 de Junho de 2005:
 
-Alice das Graças Rodrigues Vaz Amaro - técnica especialista ACSP.
+[nome] - técnica especialista ACSP.
 
-Ana Isabel Rodrigues Peixeiro Fortunato - técnica de diagnóstico terapeuta de 1.ª classe ACSP.
+[nome] - técnica de diagnóstico terapeuta de 1.ª classe ACSP.
 
-Ana Paula Gomes Pereira - técnica de diagnóstico terapeuta de 1.ª classe.
+[nome] - técnica de diagnóstico terapeuta de 1.ª classe.
 
-Anita Cristóvão Roque - técnica de diagnóstico terapeuta de 2.ª classe ACSP.
+[nome] - técnica de diagnóstico terapeuta de 2.ª classe ACSP.
 
-Armanda Maria Rego Belém Rodrigues - técnica principal ACSP.
+[nome] - técnica principal ACSP.
 
-Carla Sofia Fernandes Belchior de Matos - técnica de diagnóstico terapeuta terapeuta de 2.ª classe ACSP.
+[nome] - técnica de diagnóstico terapeuta terapeuta de 2.ª classe ACSP.
 
-Cristina Alexandra Caladinho Varela Flores - técnica de diagnóstico terapeuta de 2.ª classe ACSP.
+[nome] - técnica de diagnóstico terapeuta de 2.ª classe ACSP.
 
-Guida Maria Guerreiro da Silva - técnica de diagnóstico terapeuta de 1.ª classe ACSP.
+[nome] - técnica de diagnóstico terapeuta de 1.ª classe ACSP.
 
-Herlander Juvenal da Silva Martins - técnico principal ACSP.
+[nome] - técnico principal ACSP.
 
-Isabel Maria Anselmo Carias - técnica de diagnóstico terapeuta de 2.ª classe ACSP.
+[nome] - técnica de diagnóstico terapeuta de 2.ª classe ACSP.
 
-Manuela Alda Padilha Santos Viegas - técnica principal ACSP.
+[nome] - técnica principal ACSP.
 
-Maria Adélia Pinto Cintrão - técnica principal ACSP.
+[nome] - técnica principal ACSP.
 
-Maria de Lurdes Almeida Rodrigues de Melo - técnica principal ACSP.
+[nome] - técnica principal ACSP.
 
-Maria Fernanda Conceição Braga Ferreira - técnica especialista ACSP.
+[nome] - técnica especialista ACSP.
 
-Maria José Serranho Martins Ferreira Santos - técnica principal ACSP.
+[nome] - técnica principal ACSP.
 
 30 de Junho de 2005. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

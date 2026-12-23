@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 217/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 11, de 17 de Janeiro de 2011, o contrato n.º 22/2011, respeitante à adenda ao contrato-programa de Aveiro, rectifica-se que onde se lê «O Primeiro Outorgante, Fabíola de Oliveira Figueiredo Pinheiro. - O Segundo Outorgante, Élio Manuel Delgado da Maia de Abreu Afonso» deve ler-se «O Primeiro Outorgante, Fabíola de Oliveira Figueiredo Pinheiro de Abreu Afonso. - O Segundo Outorgante, Élio Manuel Delgado da Maia».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 11, de 17 de Janeiro de 2011, o contrato n.º 22/2011, respeitante à adenda ao contrato-programa de Aveiro, rectifica-se que onde se lê «O Primeiro Outorgante, [nome]. - O Segundo Outorgante, [nome]» deve ler-se «O Primeiro Outorgante, [nome]. - O Segundo Outorgante, [nome]».
 
 17 de Janeiro de 2011. - O Subdirector-Geral, Luís Canha Campos.
 

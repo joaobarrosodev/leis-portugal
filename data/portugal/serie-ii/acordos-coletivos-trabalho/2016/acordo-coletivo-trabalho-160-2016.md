@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -522,38 +524,38 @@ Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Francisco de Freitas Matos, na qualidade de Membro da Direção Nacional e Mandatário;
+[nome], na qualidade de Membro da Direção Nacional e Mandatário;
 
-Manuel da Conceição Mendes, na qualidade de Membro da Direção Nacional e Mandatário;
+[nome], na qualidade de Membro da Direção Nacional e Mandatário;
 
 Pelo STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte:
 
-Helena Sofia Pinheiro Peixoto, na qualidade de mandatária;
+[nome], na qualidade de mandatária;
 
-Regina Maria Carneiro Freitas, na qualidade de mandatária;
+[nome], na qualidade de mandatária;
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Fernando Gonçalves Fraga, na qualidade de mandatário;
+[nome], na qualidade de mandatário;
 
 Pelo SNPM - Sindicato Nacional das Polícias Municipais:
 
-Pedro Rogério Rodrigues Maldonado, na qualidade de membro da direção do SNPM;
+[nome], na qualidade de membro da direção do SNPM;
 
-Paulino José Teixeira de Freitas, na qualidade de membro da direção do SNPM;
+[nome], na qualidade de membro da direção do SNPM;
 
 Pelo STE - Sindicato dos Quadro Técnicos do Estado e Entidades com Fins Públicos:
 
-Maria Helena Correia da Silva Rodrigues, na qualidade de Presidente do STE;
+[nome], na qualidade de Presidente do STE;
 
-António Carlos Guedes Morais, na qualidade de mandatário do STE;
+[nome], na qualidade de mandatário do STE;
 
 Pelo STAAE-ZN - Sindicato dos Técnicos Superiores, Assistentes e Auxiliares de Educação da Zona Norte:
 
-Humberto Jorge Anjos Salgado Melo, na qualidade de mandatário.
+[nome], na qualidade de mandatário.
 
 Depositado em 7 de janeiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 18/2016, a fls. 4 do Livro n.º 2.
 
-7 de janeiro de 2016. - A Subdiretora-Geral (no âmbito da competência delegada - [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado em DR 2.ª série, de 30 de outubro), Sílvia Gonçalves.
+7 de janeiro de 2016. - A Subdiretora-Geral (no âmbito da competência delegada - [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado em DR 2.ª série, de 30 de outubro), [nome].
 
 209307195

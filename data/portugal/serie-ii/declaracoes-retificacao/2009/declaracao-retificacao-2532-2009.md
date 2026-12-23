@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Por ter saído com inexactidão o despacho (extracto) n.º 16007/2009, publicado
 
 deve ler-se:
 
-«Despacho n.º ... - No uso dos poderes que me foram conferidos delego e subdelego no 2.º comandante metropolitano de Lisboa, intendente Constantino José Mendes de Azevedo Ramos, as seguintes competências:
+«Despacho n.º ... - No uso dos poderes que me foram conferidos delego e subdelego no 2.º comandante metropolitano de Lisboa, intendente [nome], as seguintes competências:
 
 I - Competências subdelegadas - no uso dos poderes que me foram conferidos pelo despacho n.º 29779/2008, de 19 de Novembro, publicado no Diário da República, 2.ª série, n.º 225, de 19 de Novembro de 2008, subdelego as competências para a prática dos actos constantes nos n.os 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.11, 1.13 e 1.14.
 

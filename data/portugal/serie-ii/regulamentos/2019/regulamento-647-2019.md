@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -274,7 +276,7 @@ Durante a navegação na barra do Douro ou na VND, deverão ser observadas as se
 
 3 - Excetuam-se à proibição do número anterior as embarcações:
 
-a) De propulsão mecânica, que naveguem auxiliadas pelas informações de equipamentos de radar e equipadas com Eletronic Chart Display Information System (ECDIS) e carta eletrónica de navegação para os troços a utilizar;
+a) De propulsão mecânica, que naveguem auxiliadas pelas informações de equipamentos de radar e equipadas com [nome] System (ECDIS) e carta eletrónica de navegação para os troços a utilizar;
 
 b) Embarcações de pequeno porte que não estejam a ser utilizadas no transporte de passageiros ou de cargas perigosas.
 
@@ -318,7 +320,7 @@ a) Embarcações marítimo-turísticas, comerciais e auxiliares locais: 3 horas,
 
 b) Embarcações de recreio e pesca: 2 horas;
 
-6 - No troço entre a barra do Douro e a Marina do Freixo, sem prejuízo do estabelecido nos n.º 1 a 3 do presente artigo, a velocidade praticada no canal de navegação não pode exceder os 10 nós, exceto no caso das embarcações em serviço de fiscalização ou de emergência.
+6 - No troço entre a barra do Douro e a [nome], sem prejuízo do estabelecido nos n.º 1 a 3 do presente artigo, a velocidade praticada no canal de navegação não pode exceder os 10 nós, exceto no caso das embarcações em serviço de fiscalização ou de emergência.
 
 7 - Às embarcações de recreio é proibido navegar a velocidade superior a 5 nós a menos de 50 metros das margens, de zonas delimitadas para a prática balnear ou de embarcações fundeadas e a uma distância mínima de 100 metros dos portos, cais e embarcadouros.
 
@@ -336,7 +338,7 @@ b) Embarcações de recreio e pesca: 2 horas;
 
 a) Navegar auxiliada pelas informações de equipamentos de radar;
 
-b) Navegar equipada com Eletronic Chart Display Information System (ECDIS) e com as respetivas cartas eletrónicas dos troços onde é solicitada a autorização para a prática da navegação noturna;
+b) Navegar equipada com [nome] System (ECDIS) e com as respetivas cartas eletrónicas dos troços onde é solicitada a autorização para a prática da navegação noturna;
 
 c) Navegar equipada com equipamentos de transmissão/receção de informação AIS;
 

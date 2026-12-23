@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), após despacho conjunto n.º 7178/2013, de 24 de maio, do Ministro de Estado e das Finanças e do Ministro da Defesa Nacional, promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do mesmo estatuto, os primeiros-tenentes da classe de Médicos Navais:
 
-7100300 Luís Miguel Vieira de Oliveira Rocha
+[número] [nome]
 
-7100301 Terezinha Francisca Sheryl Anne das Mercês da Costa Gabriel
+[número] [nome]
 
-(adidos ao quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 56.º e 227.º do mencionado estatuto, a contar de 28 de janeiro de 2013, data a partir da qual lhes conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos daquele estatuto, em consequência das promoções ao posto imediato do 7100191 capitão-tenente da classe de Médicos Navais Luís Manuel Ribeiro e da 7100193 capitão-tenente da classe de Médicos Navais Maria Manuela Pereira Pinheiro. As promoções produzem efeitos remuneratórios no dia seguinte ao da publicação da presente portaria, nos termos da alínea a) do n.º 7 do artigo 35.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro, ficando colocados na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
+(adidos ao quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 56.º e 227.º do mencionado estatuto, a contar de 28 de janeiro de 2013, data a partir da qual lhes conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos daquele estatuto, em consequência das promoções ao posto imediato do [número] capitão-tenente da classe de Médicos Navais [nome] e da [número] capitão-tenente da classe de Médicos Navais [nome]. As promoções produzem efeitos remuneratórios no dia seguinte ao da publicação da presente portaria, nos termos da alínea a) do n.º 7 do artigo 35.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro, ficando colocados na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 7100400 capitão-tenente da classe de Médicos Navais Paulo Alexandre Henriques Cardoso da Costa.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] capitão-tenente da classe de Médicos Navais [nome].
 
 05-06-2013. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

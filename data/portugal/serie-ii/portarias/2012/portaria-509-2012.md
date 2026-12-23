@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,17 +99,17 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército, por portaria de 26 de setembro de 2012, ingressar no Quadro Permanente do Serviço de Medicina no posto de Tenente, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Alferes aluno, 01688205, Pedro António Santana Ferreira Simões, 15,30
+Alferes aluno, [número], [nome], 15,30
 
-Alferes aluno, 07372505, José Lito dos Santos Mónico, 14,98
+Alferes aluno, [número], [nome], 14,98
 
-Alferes aluno, 04374305, Teófilo Situ Antunes Yan, 14,82
+Alferes aluno, [número], [nome], 14,82
 
-Alferes aluno, 18769905, Gonçalo Fernando Simões Cardoso, 14,77
+Alferes aluno, [número], [nome], 14,77
 
-Alferes aluno, 09330405, Sofia Alexandra Marques Frade, 14,69
+Alferes aluno, [número], [nome], 14,69
 
-Alferes aluno, 15759505, Bruno Jorge Félix Domingues, 14,28
+Alferes aluno, [número], [nome], 14,28
 
 Contam a antiguidade no posto de Alferes desde 01 de outubro de 2010.
 

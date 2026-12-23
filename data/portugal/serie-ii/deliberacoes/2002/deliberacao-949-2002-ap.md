@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 949/2002 - AP. - Por deliberação de 3 de Abril de 2002 do conselho de administração:
 
-Clarinda Maria Ferreira dos Santos Lucas, assistente administrativa, escalão 1, índice 192, do quadro do Instituto de Oftalmologia Dr. Gama Pinto - nomeada, precedendo concurso, encarregada de sector (área de acção médica), escalão 1, índice 235, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, ficando exonerada do anterior lugar desde a data de aceitação da nomeação.
+[nome], assistente administrativa, escalão 1, índice 192, do quadro do Instituto de Oftalmologia Dr. [nome] - nomeada, precedendo concurso, encarregada de sector (área de acção médica), escalão 1, índice 235, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, ficando exonerada do anterior lugar desde a data de aceitação da nomeação.
 
 2 de Abril de 2002. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

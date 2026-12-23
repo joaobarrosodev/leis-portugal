@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1457/2004. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 14 de Outubro de 2004:
 
-Ilda Soares Pereira Guimarães Cardoso, enfermeira especialista do quadro de pessoal do extinto Hospital de São Teotónio, Viseu - autorizada a acumulação de funções como docente na Escola Superior de Enfermagem de Viseu, nos meses de Novembro e Dezembro de 2004, Janeiro, Maio, Junho e Julho de 2005. (Isento de visto do Tribunal de Contas.)
+[nome], enfermeira especialista do quadro de pessoal do extinto Hospital de São Teotónio, Viseu - autorizada a acumulação de funções como docente na Escola Superior de Enfermagem de Viseu, nos meses de Novembro e Dezembro de 2004, Janeiro, Maio, Junho e Julho de 2005. (Isento de visto do Tribunal de Contas.)
 
 29 de Novembro de 2004. - O Administrador da Área de Recursos Humanos, Luís Botelho.

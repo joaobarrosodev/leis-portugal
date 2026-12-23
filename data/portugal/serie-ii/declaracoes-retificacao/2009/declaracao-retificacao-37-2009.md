@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 37/2009
 
-Por ter saído com inexactidão o aviso publicado no Diário da República, 2.ª Série, n.º 218, de 10 de Novembro de 2008, referente à reclassificação profissional do funcionário, José Augusto Matos Pimenta, rectifica-se o mesmo. Assim, onde se lê «para Técnico Superior Estagiário - Engenharia Civil, do Grupo de Pessoal Técnico Superior, Escalão 1, Índice 321, a que corresponde o vencimento de 1.070,89 (euro) (mil e setenta euros e oitenta e nove cêntimos)», deve ler-se «para Técnico Superior de 2.ª Classe - Engenharia Civil, do Grupo de Pessoal Técnico Superior, Escalão 1, Índice 400, a que corresponde o vencimento de 1.334,44 (euro) (mil trezentos e trinta e quatro euros e quarenta e quatro cêntimos)».
+Por ter saído com inexactidão o aviso publicado no Diário da República, 2.ª Série, n.º 218, de 10 de Novembro de 2008, referente à reclassificação profissional do funcionário, [nome], rectifica-se o mesmo. Assim, onde se lê «para Técnico Superior Estagiário - Engenharia Civil, do Grupo de Pessoal Técnico Superior, Escalão 1, Índice 321, a que corresponde o vencimento de 1.070,89 (euro) (mil e setenta euros e oitenta e nove cêntimos)», deve ler-se «para Técnico Superior de 2.ª Classe - Engenharia Civil, do Grupo de Pessoal Técnico Superior, Escalão 1, Índice 400, a que corresponde o vencimento de 1.334,44 (euro) (mil trezentos e trinta e quatro euros e quarenta e quatro cêntimos)».
 
 15 de Dezembro de 2008. - O Presidente da Câmara, Daniel Campelo.
 

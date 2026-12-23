@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 191-A/2002 (2.ª série)
 
-Declaração n.º 191-A/2002 (2.ª série). - Para os efeitos previstos no artigo 12.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, declara-se que, face à renúncia do membro eleito da Alta Autoridade para a Comunicação Social Maria de Fátima Gravata Resende Lima, publicitada no Diário da República através da declaração n.º 158/2002 (2.ª série), de 29 de Maio, é designada, nos termos da alínea b) do n.º 1 do artigo 10.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, membro da Alta Autoridade para a Comunicação Social a primeira candidata não eleita apresentada pela lista B, Maria Manuela Chaves Matos.
+Declaração n.º 191-A/2002 (2.ª série). - Para os efeitos previstos no artigo 12.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, declara-se que, face à renúncia do membro eleito da Alta Autoridade para a Comunicação Social [nome], publicitada no Diário da República através da declaração n.º 158/2002 (2.ª série), de 29 de Maio, é designada, nos termos da alínea b) do n.º 1 do artigo 10.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, membro da Alta Autoridade para a Comunicação Social a primeira candidata não eleita apresentada pela lista B, [nome].
 
 19 de Junho de 2002. - A Secretária-Geral, Isabel Corte-Real.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 540/2002 - AP. - Por deliberação do conselho de administração de 25 de Janeiro de 2002:
 
-Maria Raquel Figueiredo de Carvalho Neto Félix Alves, assistente graduada de hematologia - nomeada, precedendo concurso, chefe de serviço de estomatologia, escalão 1, índice 175, do quadro do pessoal médico deste Hospital, com efeitos reportados à data da publicação no Diário da República, ficando exonerada da situação anterior.
+[nome], assistente graduada de hematologia - nomeada, precedendo concurso, chefe de serviço de estomatologia, escalão 1, índice 175, do quadro do pessoal médico deste Hospital, com efeitos reportados à data da publicação no Diário da República, ficando exonerada da situação anterior.
 
 28 de Janeiro de 2002. - A Administradora-Delegada, Maria Regina Vieira.

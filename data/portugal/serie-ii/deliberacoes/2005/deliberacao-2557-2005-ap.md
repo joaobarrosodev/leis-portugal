@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ Deliberação n.º 2557/2005 - AP. - Por deliberação do conselho de administra
 
 Nome ... Categoria ... Data de início
 
-Dr. José Alberto D. Santos ... Chefe de Serviço de Med. Interna. ... 1-8-2005
+Dr. [nome] ... Chefe de Serviço de Med. Interna. ... 1-8-2005
 
-Dr. Gentil Dias Coelho ... Ass. Graduado de Med. Interna. ... 1-12-2005
+Dr. [nome] ... Ass. Graduado de Med. Interna. ... 1-12-2005
 
-Dr. António Luís O. Cunha ... Ass. Graduado Med. Interna. ... 1-5-2005
+Dr. [nome] ... Ass. Graduado Med. Interna. ... 1-5-2005
 
-Dr.ª Vigínia da Conceição Cunha. ... Ass. Graduada de Med. Interna. ... 1-2-2005
+Dr.ª [nome]. ... Ass. Graduada de Med. Interna. ... 1-2-2005
 
-Dr.ª Maria João T. C. Andrade. ... Assistente de Med. Interna. ... 1-5-2005
+Dr.ª [nome]. ... Assistente de Med. Interna. ... 1-5-2005
 
-Dr.ª Maria João M. Peixoto ... Assistente de Med. Interna. ... 1-6-2005
+Dr.ª [nome] ... Assistente de Med. Interna. ... 1-6-2005
 
 9 de Junho de 2005. - O Presidente do Conselho de Administração, José Alberto Dias dos Santos.

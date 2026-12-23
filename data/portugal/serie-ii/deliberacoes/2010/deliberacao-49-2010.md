@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,22 +101,12 @@ validation:
 
 # Deliberação n.º 49/2010
 
-Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 9 de Dezembro de 2009, nos termos e ao abrigo do artigo 27.º-A, dos Estatutos do IEFP, IP, aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e do artigo 27.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeada, em regime de substituição, a técnica superior de Emprego, Maria Alcina Monteiro Patrício de Carvalho, como Coordenadora de Núcleo de Unidade Orgânica Local, do Núcleo de Desenvolvimento do Emprego do Centro de Emprego e Formação Profissional da Guarda, cargo de direcção intermédia de 4.º grau.
+Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 9 de Dezembro de 2009, nos termos e ao abrigo do artigo 27.º-A, dos Estatutos do IEFP, IP, aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e do artigo 27.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeada, em regime de substituição, a técnica superior de Emprego, [nome], como Coordenadora de Núcleo de Unidade Orgânica Local, do Núcleo de Desenvolvimento do Emprego do Centro de Emprego e Formação Profissional da Guarda, cargo de direcção intermédia de 4.º grau.
 
-Data: 2010-01-04. - Nome: Sara Maria Murta Ribeiro, Cargo: Directora do Departamento de Desenvolvimento Organizacional e Estratégico.
+Data: 2010-01-04. - Nome: [nome]: Directora do Departamento de Desenvolvimento Organizacional e Estratégico.
 
 ## ANEXO — Nota Curricular
 
-Maria Alcina Monteiro Patrício de Carvalho, nascida em [data].
-
-Licenciada em Ciências Sociais, Universidade Aberta.
-
-Exerceu funções de professora provisória do ensino secundário nos anos lectivos de 1983/1984 a 1987/1988.
-
-No período compreendido entre 27 de Junho de 1988 a 16 de Março de 1997, exerceu funções de Secretária Recepcionista no Centro de Emprego e Formação Profissional da Guarda.
-
-No período compreendido entre 17 de Março de 1997 a 23 de Dezembro de 2004, exerceu funções de Técnica de Emprego no Centro de Emprego e Formação Profissional da Guarda.
-
-Actualmente exerce funções enquanto técnica superior de Emprego no Centro de Emprego e Formação profissional da Guarda, designadamente, na Unidade de Desenvolvimento do Emprego.
+[…]
 
 202752001

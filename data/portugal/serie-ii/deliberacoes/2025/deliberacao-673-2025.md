@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:918884609:por
 title: Deliberação n.º 673/2025
 short_title: null
-summary: Designa José Carlos Tavares Fonseca, em regime de comissão de serviço, pelo período de dois anos, para o cargo de
-  consultor sénior de sistemas e tecnologias de informação.
+summary: Designa [nome], em regime de comissão de serviço, pelo período de dois anos, para o cargo de consultor sénior de
+  sistemas e tecnologias de informação.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +95,11 @@ Considerando a necessidade de assegurar o desenvolvimento do Plano Estratégico 
 
 Considerando a existência de lugar vago no cargo de consultor de sistemas e tecnologias de informação no mapa de pessoal da AIMA, I. P., aprovado para o corrente ano, nos termos do disposto na Portaria n.º 431/2023, de 13 de dezembro;
 
-Considerando que José Carlos Tavares Fonseca, possui mais de dez anos de experiência profissional na área dos sistemas e tecnologias de informação, evidenciando a competência técnica especializada, a aptidão e a formação adequada ao perfil pretendido para o exercício do cargo.
+Considerando que [nome], possui mais de dez anos de experiência profissional na área dos sistemas e tecnologias de informação, evidenciando a competência técnica especializada, a aptidão e a formação adequada ao perfil pretendido para o exercício do cargo.
 
 O conselho diretivo da AIMA, I. P., na sua sessão de 30 de abril de 2025, deliberou por unanimidade:
 
-Designar, ao abrigo do disposto no artigo 14.º [Decreto-Lei n.º 88/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2023-222583134), de 10 de outubro, José Carlos Tavares Fonseca, para exercer, em regime de comissão de serviço, pelo período de dois anos, o cargo de consultor sénior de sistemas e tecnologias de informação, com a remuneração correspondente ao nível 68 da Tabela Remuneratória Única dos trabalhadores que exercem funções públicas.
+Designar, ao abrigo do disposto no artigo 14.º [Decreto-Lei n.º 88/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2023-222583134), de 10 de outubro, [nome], para exercer, em regime de comissão de serviço, pelo período de dois anos, o cargo de consultor sénior de sistemas e tecnologias de informação, com a remuneração correspondente ao nível 68 da Tabela Remuneratória Única dos trabalhadores que exercem funções públicas.
 
 A presente deliberação produz efeitos a partir de 15 de maio de 2025.
 

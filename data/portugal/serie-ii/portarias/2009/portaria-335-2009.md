@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,15 +94,15 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que os militares em seguida mencionados, que concluíram o curso de Bacharelato em Tecnologias Militares Aeronáuticas da especialidade de Navegadores, em 05DEZ08, tenham o posto e ingressem no quadro que lhes vai indicado, desde 06DEZ08, nos termos do n.º 1 e 2 do artigo 213.º e do n.º 1 do artigo 250.º, ambos do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25JUN, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30AGO.
 
-Quadro de Oficiais NAV ALF:
+Quadro de Oficiais [nome]:
 
-ALFG NAV 130720-H, Nuno Pestana Jardim - BA1.
+ALFG NAV [número], [nome] - BA1.
 
-ALFG NAV 129813-F, Tiago Corte-Real Rêgo Andrade - BA6.
+ALFG NAV [número], [nome] - BA6.
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT07.
 
-São colocados na respectiva lista de antiguidade pela ordem indicada, imediatamente à esquerda do TEN/NAV 130567-A Lorindo Adélio Freitas dos Santos Garcia.
+São colocados na respectiva lista de antiguidade pela ordem indicada, imediatamente à esquerda do TEN/NAV [número] [nome].
 
 Preenchem vaga em aberto no respectivo quadro.
 

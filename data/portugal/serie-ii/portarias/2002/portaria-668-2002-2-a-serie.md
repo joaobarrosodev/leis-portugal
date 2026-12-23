@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 668/2002 (2.ª série)
 
-Portaria n.º 668/2002 (2.ª série). - Considerando que o licenciado Luís Pereira Martins cessou, em 11 de Janeiro de 1996, a comissão de serviço em que exerceu o cargo de director do Centro de Emprego de Braga, para que fora nomeado em 11 de Janeiro de 1993;
+Portaria n.º 668/2002 (2.ª série). - Considerando que o licenciado [nome] cessou, em 11 de Janeiro de 1996, a comissão de serviço em que exerceu o cargo de director do Centro de Emprego de Braga, para que fora nomeado em 11 de Janeiro de 1993;
 
 Considerando que o Tribunal Central Administrativo, em Acórdão de 8 de Abril de 2000, decidiu pela aplicabilidade, àquele funcionário, do direito à carreira estabelecido na primitiva redacção do n.º 2 do artigo 18.º do [Decreto-Lei n.º 323/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-1989-548210), de 26 de Setembro;
 

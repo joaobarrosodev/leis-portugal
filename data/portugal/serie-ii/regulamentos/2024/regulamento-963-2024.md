@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -153,7 +155,7 @@ b) Autoridade de Saúde: o Delegado Regional de Saúde, o Delegado Concelhio de 
 
 c) Autoridade judiciária: o Juiz de Instrução e o Ministério Público, cada um relativamente aos atos processuais que cabem na sua competência;
 
-d) Cemitérios da Freguesia: Cemitério Paroquial e Cemitério da Póvoa Rodrigo Alves;
+d) Cemitérios da Freguesia: Cemitério Paroquial e Cemitério da [nome];
 
 e) Entidade responsável pela administração dos cemitérios: Junta de freguesia de Tonda;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 1306/2001 - AP
 
-Deliberação n.º 1306/2001 - AP. - Por deliberação da comissão instaladora do CMRRC - Centro de Medicina de Reabilitação da Região Centro - Rovisco Pais, de 6 de Junho de 2001:
+Deliberação n.º 1306/2001 - AP. - Por deliberação da comissão instaladora do CMRRC - Centro de Medicina de Reabilitação da Região Centro - [nome], de 6 de Junho de 2001:
 
-Jorge Rainho da Costa - nomeado na categoria de técnico principal, área de farmácia, da carreira de técnico de diagnóstico e terapêutica, em regime de comissão de serviço extraordinária e por urgente conveniência de serviço, precedendo concurso, ficando posicionado no escalão 3, índice 170. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado na categoria de técnico principal, área de farmácia, da carreira de técnico de diagnóstico e terapêutica, em regime de comissão de serviço extraordinária e por urgente conveniência de serviço, precedendo concurso, ficando posicionado no escalão 3, índice 170. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 21 de Junho de 2001. - O Presidente da Comissão Instaladora, Carlos Alberto Raposo de Santana Maia.

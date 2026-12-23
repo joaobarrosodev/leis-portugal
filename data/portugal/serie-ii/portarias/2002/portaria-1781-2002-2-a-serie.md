@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Quadro de oficiais ADMAER:
 
 Tenente:
 
-ALF ADMAER Q (119783-F) Ricardo Rogado Salvador Pinheiro Veloso - DGMFA.
+ALF ADMAER Q ([número]) [nome] - DGMFA.
 
-ALF ADMAER Q (125647-F) Mário Alberto Courinha de Almeida Vaz - BA 4.
+ALF ADMAER Q ([número]) [nome] - BA 4.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2002.
 

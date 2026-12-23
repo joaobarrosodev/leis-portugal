@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,12 +90,12 @@ Ratificada a celebração dos contratos de trabalho a termo certo, celebrados pe
 
 Centro de Saúde de Rio Tinto e São Pedro da Cova:
 
-Carla Marília Leitão Morais Rosa - início em 1 de Março de 2004.
+[nome] - início em 1 de Março de 2004.
 
-Raquel Emiliana Lobo Almeida - início em 16 de Fevereiro de 2004.
+[nome] - início em 16 de Fevereiro de 2004.
 
 Centro de Saúde de Soares dos Reis e Oliveira do Douro:
 
-Márcia Isabel Oliveira Santos - início em 1 de Março de 2004.
+[nome] - início em 1 de Março de 2004.
 
 9 de Junho de 2004. - Pela Coordenadora, a Chefe da Divisão da Gestão de Recursos Humanos, Maria Leonor Eirado.

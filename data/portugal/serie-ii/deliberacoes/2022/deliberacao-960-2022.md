@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,69 +95,69 @@ Lista de ordenação final:
 
 Referência A (8 postos de trabalho):
 
-1.º Carlos Filipe Martins dos Santos - classificação de 16,73* valores;
+1.º [nome] - classificação de 16,73* valores;
 
-2.º Diogo Manuel Rego Queiroz Magalhães - classificação de 16,73* valores;
+2.º [nome] - classificação de 16,73* valores;
 
-3.º Coralie Sandrine Alves - classificação de 16,71 valores;
+3.º [nome] - classificação de 16,71 valores;
 
-4.º Luciana Raquel Moreira Costa - classificação de 16,68 valores;
+4.º [nome] - classificação de 16,68 valores;
 
-5.º Rogério Paulo Pastor Fernandes - classificação de 16,65 valores;
+5.º [nome] - classificação de 16,65 valores;
 
-6.º Joana da Silva Couceiro - classificação de 16,46 valores;
+6.º [nome] - classificação de 16,46 valores;
 
-7.º Clara Cabral Vilares - classificação de 16,38 valores;
+7.º [nome] - classificação de 16,38 valores;
 
-8.º Andreia Marta Rodrigues Cardoso da Silva - classificação de 16,24 valores;
+8.º [nome] - classificação de 16,24 valores;
 
-9.º Ana Mafalda Parente Morais - classificação de 16,20 valores;
+9.º [nome] - classificação de 16,20 valores;
 
-10.º André Joaquim Nogueira Carvalho - classificação de 16,15 valores;
+10.º [nome] - classificação de 16,15 valores;
 
-11.º Joana Filipa de Além Fernandes - classificação de 15,64 valores;
+11.º [nome] - classificação de 15,64 valores;
 
-12.º Ana Sofia Vieira Barbosa Ferreira - classificação de 15,55 valores;
+12.º [nome] - classificação de 15,55 valores;
 
-13.º Carlota Fernandes de Lima Saraiva - classificação de 15,46 valores;
+13.º [nome] - classificação de 15,46 valores;
 
-14.º David André Sousa Norinho - classificação de 15,08 valores;
+14.º [nome] - classificação de 15,08 valores;
 
-15.º Andreia Encarnação Correia Ramos Bompastor - classificação de 14,89 valores;
+15.º [nome] - classificação de 14,89 valores;
 
-16.º Anita Alves Gomes da Costa - classificação de 14,45 valores;
+16.º [nome] - classificação de 14,45 valores;
 
-17.º Rita Isabel Teixeira Ferrão - classificação de 14,34 valores;
+17.º [nome] - classificação de 14,34 valores;
 
-18.º Ana Rita Machado de Almeida Rebelo - classificação de 13,98 valores;
+18.º [nome] - classificação de 13,98 valores;
 
-19.º Raquel Gonçalves Ramos - classificação de 13,60 valores;
+19.º [nome] - classificação de 13,60 valores;
 
-20.º Mariana Vieira Martins - classificação de 13,54 valores;
+20.º [nome] - classificação de 13,54 valores;
 
-21.º Susana Isabel Costa Ferraz Fernandes - classificação de 13,48 valores;
+21.º [nome] - classificação de 13,48 valores;
 
-22.º Joana Sofia Cerqueira Pereira Fiúza - classificação de 12,88 valores;
+22.º [nome] - classificação de 12,88 valores;
 
-23.º Filipa Catarina Franco Araújo - classificação de 10,92 valores;
+23.º [nome] - classificação de 10,92 valores;
 
-24.º David Gabriel Fialho Penas - classificação de 10,58 valores;
+24.º [nome] - classificação de 10,58 valores;
 
-25.º João Carlos Braga Simões - classificação de 10,08 valores;
+25.º [nome] - classificação de 10,08 valores;
 
 Referência B (1 posto de trabalho):
 
-1.º Andreia Marta Rodrigues Cardoso da Silva - classificação de 17,50 valores.
+1.º [nome] - classificação de 17,50 valores.
 
 Referência C (1 posto de trabalho):
 
-1.º Ana Sofia Vieira Barbosa - classificação de 14,00 valores;
+1.º [nome] - classificação de 14,00 valores;
 
-2.º Sara Rafaela Mota Leite - 10,25 valores;
+2.º [nome] - 10,25 valores;
 
-3.º Vânia Manuela Pinto - 10,00* valores;
+3.º [nome] - 10,00* valores;
 
-4.º Coralie Sandrine Alves - 10,00* valores.
+4.º [nome] - 10,00* valores.
 
 * De acordo com o n.º 2. a) da cláusula 25.º, do ACT.
 

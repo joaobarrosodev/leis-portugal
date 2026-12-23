@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,17 +102,17 @@ Quadro de Oficiais TPAA:
 
 ALF GRAD TEN, os:
 
-TEN TPAA 130499 C, Pedro José de Sousa Henriques, COFA.
+TEN TPAA [número] C, [nome], COFA.
 
-TEN TPAA 130487 K, Sandra Maria Dias Gonçalves, AFA.
+TEN TPAA [número] K, [nome], AFA.
 
 ALF, o:
 
-CADJ SAS 127907 G, Carla Isabel Leitão Gonçalves Martins, BA4 (*).
+CADJ SAS [número] G, [nome], BA4 (*).
 
 ALF GRAD TEN, o:
 
-TEN TPAA 128158 F, Valter Joaquim Silvestre da Cruz, BA4.
+TEN TPAA [número] F, [nome], BA4.
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT08.
 

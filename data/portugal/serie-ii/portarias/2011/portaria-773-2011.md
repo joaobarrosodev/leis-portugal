@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por portaria de 03 de Outubro de 2011 de S. Exa o Chefe do Estado-Maior do Exército, após Despacho de 03 de Outubro de 2011 de S. Exa. o Secretário de Estado Adjunto e da Defesa Nacional exarado sobre Oficio da DGPRM, ingressou no Quadro Permanente do Serviço de Saúde - Medicina Dentária e foi promovido ao posto de alferes e tenente, nos termos do artigo 213.º, n.º 1 do artigo 236.º e da alínea c) do n.º 1 do artigo 68.º todos do EMFAR, o seguinte militar:
 
-Tenente aluno 09745804 Ana Lúcia Neves Ferreira - 14,13
+Tenente aluno [número] [nome] - 14,13
 
 Conta a antiguidade no posto de Alferes desde 01 de Outubro de 2009.
 

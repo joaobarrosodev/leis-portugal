@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -384,9 +386,9 @@ Toma conhecimento - Informação e acesso ao tratamento de dados pessoais | Regu
 
 A Câmara Municipal de Alijó, na qualidade de responsável pelo tratamento dos dados pessoais recolhidos, informa o seguinte:
 
-Identificação e contactos Responsável pelo Tratamento dos Dados: Câmara de Municipal de Alijó - Rua General Alves Pedrosa, n.º 13, 5070-051 Alijó - Telefone: 259957100 - E-mail: geral@cm-alijo.pt
+Identificação e contactos Responsável pelo Tratamento dos Dados: Câmara de Municipal de Alijó - Rua General Alves Pedrosa, n.º 13, 5070-051 Alijó - Telefone: [número] - E-mail: geral@cm-alijo.pt
 
-Encarregado de Proteção de Dados: Rua General Alves Pedrosa, n.º 13, 5070-051 Alijó - Telefone: 259957100 - E-mail: epd@cm-alijo.pt
+Encarregado de Proteção de Dados: Rua [morada], [morada] Alijó - Telefone: [número] - E-mail: epd@cm-alijo.pt
 
 O tratamento dos seus dados pessoais é efetuado no âmbito da(s) finalidade(s) para os quais os mesmos são recolhidos e expressamente concedidos no presente requerimento. Os dados pessoais são identificados claramente no presente requerimento. Pode exercer o direito de acesso aos dados pessoais, designadamente: direito de informação, de acesso, de retificação, de apagamento dos dados, à limitação do tratamento, de portabilidade, de oposição e decisões individuais automatizadas, apresentar reclamação junto da Comissão Nacional de Proteção de Dados e de ser informado em caso de violação dos dados. Só com o seu consentimento partilhamos com terceiros os seus dados pessoais ou no estrito cumprimento das obrigações legais ou no exercício de funções de interesse público/autoridade pública. Salvo indicação em contrário ou por motivos legais, os dados recolhidos apenas são conservados pelo período estritamente necessário à prossecução das finalidades do tratamento. O titular dos dados tem o direito de retirar o seu consentimento a qualquer momento. A retirada do consentimento não compromete a licitude do tratamento efetuado com base no consentimento previamente dado.
 

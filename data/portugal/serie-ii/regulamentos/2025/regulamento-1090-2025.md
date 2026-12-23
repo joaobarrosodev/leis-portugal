@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -464,7 +466,7 @@ j) O Bilhete Meio entra em vigor a 1 de setembro de 2024, passando a ser pratica
 
 a) É gratuito para os utilizadores;
 
-b) Incide nos serviços de transporte público rodoviários urbanos da Concessão do Serviço Público de Transporte de Passageiros do Médio Tejo, designadamente nos serviços TUA - Transportes Urbanos de Abrantes; aBUSa, TUTomar - Transportes Urbanos de Tomar; TUFO - Transportes Urbanos das cidades de Fátima e de Ourém;
+b) Incide nos serviços de transporte público rodoviários urbanos da Concessão do Serviço Público de Transporte de Passageiros do Médio Tejo, designadamente nos serviços TUA - Transportes Urbanos de Abrantes; aBUSa, TUTomar - Transportes Urbanos de Tomar; TUFO - Transportes Urbanos das cidades de [nome];
 
 c) Para o efeito, o passe urbano mensal passa a abranger o serviço aBUSa;
 

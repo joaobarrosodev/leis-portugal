@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 276/2006. - A firma Stafford-Miller, Ltd., titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
-Alphosyl, Emulsão Cutânea a 50 mg/g+20 mg/g, concedida em 25 de Maio de 1961, consubstanciada na autorização com os registos n.os 8041616, 8041608 e 8041624;
+Alphosyl, [nome] a 50 mg/g+20 mg/g, concedida em 25 de Maio de 1961, consubstanciada na autorização com os registos n.os [número], [número]8 e 8041624;
 
 Alphosyl, Creme a 50 mg/g+20 mg/g, concedida em 30 de Julho de 1965, consubstanciada na autorização com os registos n.os 8126300, 8126326 e 8126318;
 

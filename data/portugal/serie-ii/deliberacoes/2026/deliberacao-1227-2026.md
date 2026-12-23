@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,21 +99,21 @@ Nos termos do artigo 10.º do [Decreto-Lei n.º 42/2026](https://diariodarepubli
 
 Decorrente, do mesmo artigo, mantiveram-se em exercício de funções nos cargos de direção intermédia de 1.º e 2.º grau, os trabalhadores infra elencados, que cessam funções, com efeitos a 14 de outubro de 2026:
 
-Maria Alice da Cunha Brandão, no cargo de Diretora de Serviços da Direção de Serviços de Emprego e Formação Profissional;
+[nome], no cargo de Diretora de Serviços da Direção de Serviços de Emprego e Formação Profissional;
 
-Simone de Jesus Pereira, no cargo de Diretora de Serviços da Direção de Serviços de Planeamento, Gestão e Controlo;
+[nome], no cargo de Diretora de Serviços da Direção de Serviços de Planeamento, Gestão e Controlo;
 
-Ana Rita Freire Rodrigues Lopes, no cargo de Coordenadora de Núcleo do Núcleo de Formação Profissional;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Formação Profissional;
 
-Olga Filipe Ferreira, no cargo de Coordenadora de Núcleo do Núcleo de Emprego;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Emprego;
 
-Célia Antunes Silva Boto, no cargo de Coordenadora de Núcleo do Núcleo de Acompanhamento e Candidaturas;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Acompanhamento e Candidaturas;
 
-Valdemar Filipe Cara-Nova Martins, no cargo de Coordenador de Núcleo do Núcleo de Gestão Administrativa e Financeira;
+[nome], no cargo de Coordenador de Núcleo do Núcleo de Gestão Administrativa e Financeira;
 
-Cláudia Gardete Correia, no cargo de Coordenadora de Núcleo do Núcleo de Apoio Técnico e Relações Externas;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Apoio Técnico e Relações Externas;
 
-Diana Almeida Silva, no cargo de Coordenadora de Núcleo do Núcleo de Gestão de Projetos Comunitários.
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Gestão de Projetos Comunitários.
 
 2026-10-21. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

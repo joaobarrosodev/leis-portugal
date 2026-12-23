@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 277/2010
 
-Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 106, de 8 de Maio de 2003, a p. 7039, col. 1.ª, rectificação n.º 947/2003, rectifica-se que onde se lê «Doutora Maria Paula de Sousa Oliveira [...] a partir de 3 de Outubro de 2002, inclusive.» deve ler-se «Doutora Maria Paula de Sousa Oliveira [...] a partir de 3 de Setembro de 2002, inclusive.».
+Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 106, de 8 de Maio de 2003, a p. 7039, col. 1.ª, rectificação n.º 947/2003, rectifica-se que onde se lê «Doutora [nome] [...] a partir de 3 de Outubro de 2002, inclusive.» deve ler-se «Doutora [nome] [...] a partir de 3 de Setembro de 2002, inclusive.».
 
 2 de Fevereiro de 2010. - A Administradora, Maria de Fátima Moreira Duarte.
 

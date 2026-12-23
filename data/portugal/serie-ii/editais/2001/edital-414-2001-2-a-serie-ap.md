@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 # Edital n.º 414/2001 (2.ª série) - AP
 
-Edital n.º 414/2001 (2.ª série) - AP. - Dr. José Vieira de Carvalho, professor universitário e presidente da Câmara Municipal da Maia:
+Edital n.º 414/2001 (2.ª série) - AP. - Dr. [nome], professor universitário e presidente da Câmara Municipal da Maia:
 
 Faz público, no uso da competência que lhe é conferida pela alínea a) do n.º 7 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, e em cumprimento do disposto no artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, que a Câmara Municipal, em sua reunião realizada no dia 26 de Julho de 2001, deliberou submeter à apreciação pública, para recolha de sugestões, o Regulamento Específico para o Complexo Municipal de Ginástica, Integrado nas Instalações Desportivas Municipais através de edital a publicar no Diário da República, 2.ª série.
 
@@ -185,11 +187,11 @@ Sábados: das 10 às 17 horas.
 
 2.1 - Poderá ainda realizar-se a pré-inscrição pelos seguintes meios:
 
-Telefone: 229436680
+Telefone: [número]
 
-Fax: 229417870
+Fax: [número]
 
-Email:ginastica@teleweb.pt
+Email:[número]
 
 3 - Não é permitida a frequência das aulas, sem a regularização da respectiva inscrição.
 

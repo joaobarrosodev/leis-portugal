@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Declaração de rectificação n.º 1195/2010
 
-Mediante declaração da entidade emitente e em virtude de ter sido publicado com inexactidão o despacho n.º 8428/2010 no Diário da República, 2.ª série, n.º 97, de 29 de Abril de 2010, rectifica-se que onde se lê «Aldemira Maria Cabanita do Nascimento Bispo» deve ler-se «Aldemira Maria Cabanita do Nascimento Bispo Pinho».
+Mediante declaração da entidade emitente e em virtude de ter sido publicado com inexactidão o despacho n.º 8428/2010 no Diário da República, 2.ª série, n.º 97, de 29 de Abril de 2010, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 8 de Junho de 2010. - O Secretário-Geral, João Nabais.
 

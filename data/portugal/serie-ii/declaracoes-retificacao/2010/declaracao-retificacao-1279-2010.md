@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Comparticipação financeira
 
 1 - ...
 
-2 - O montante da comparticipação financeira referido no n.º 1., alínea c), supra inclui uma verba de 5.000,00 (euro) a comparticipar a participação das Selecções Nacionais de Bridge no Campeonato da Europa a realizar em Ostende (Bélgica), de 22 de Junho a 3 de Julho de 2010.»
+2 - O montante da comparticipação financeira referido no n.º 1., alínea c), supra inclui uma verba de 5.000,00 (euro) a comparticipar a participação das [nome] no Campeonato da Europa a realizar em Ostende (Bélgica), de 22 de Junho a 3 de Julho de 2010.»
 
 deve ler-se:
 
@@ -102,7 +104,7 @@ Comparticipação financeira
 
 1 - ...
 
-2 - O montante da comparticipação financeira referido no n.º 1, alínea d), supra inclui uma verba de (euro) 5000 a comparticipar a participação das Selecções Nacionais de Bridge no Campeonato da Europa a realizar em Ostende (Bélgica), de 22 de Junho a 3 de Julho de 2010.»
+2 - O montante da comparticipação financeira referido no n.º 1, alínea d), supra inclui uma verba de (euro) 5000 a comparticipar a participação das [nome] no Campeonato da Europa a realizar em Ostende (Bélgica), de 22 de Junho a 3 de Julho de 2010.»
 
 9 de Junho de 2010. - O Presidente do Instituto do Desporto de Portugal, I. P., Luís Bettencourt Sardinha.
 

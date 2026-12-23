@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1408/2005
 
-Deliberação n.º 1408/2005. - A firma Euro-Labor, Laboratórios de Síntese Química e Especialidades Farmacêuticas, S. A., titular da autorização de introdução no mercado (AIM) dos medicamentos Clenil Compositum Spray, Solução para Pulverização Bucal a 50 mg/Dose+100 mg/Dose, concedida em 20 de Março de 1989, consubstanciada na autorização com o registo n.º 8630509, Brexidol, Comprimido a 20 mg, concedida em 26 de Maio de 1999, consubstanciada na autorização com os registos n.os 4613394 e 4613493, Brexidol, Granulado para Solução Oral a 20 mg, concedida em 26 de Maio de 1999, consubstanciada na autorização com os registos n.os 4613592 e 4613691, e Brexidol, Comprimido Efervescente a 20 mg, concedida em 11 de Abril de 2002, consubstanciada na autorização com os registos n.os 3950094 e 3950193, requereu ao INFARMED a revogação dos mesmos, conforme ofícios de 7 de Setembro de 2005.
+Deliberação n.º 1408/2005. - A firma Euro-Labor, Laboratórios de Síntese Química e Especialidades Farmacêuticas, S. A., titular da autorização de introdução no mercado (AIM) dos medicamentos [nome], Solução para Pulverização Bucal a 50 mg/Dose+100 mg/Dose, concedida em 20 de Março de 1989, consubstanciada na autorização com o registo n.º 8630509, Brexidol, Comprimido a 20 mg, concedida em 26 de Maio de 1999, consubstanciada na autorização com os registos n.os 4613394 e 4613493, Brexidol, Granulado para Solução Oral a 20 mg, concedida em 26 de Maio de 1999, consubstanciada na autorização com os registos n.os 4613592 e 4613691, e Brexidol, Comprimido Efervescente a 20 mg, concedida em 11 de Abril de 2002, consubstanciada na autorização com os registos n.os 3950094 e 3950193, requereu ao INFARMED a revogação dos mesmos, conforme ofícios de 7 de Setembro de 2005.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar as AIM dos medicamentos supramencionados e anular os respectivos registos no INFARMED.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ Constatada a inadaptação do disposto no artigo 7.º, n.º 1, e respectivo anex
 
 Foram introduzidas alterações pontuais no sentido de clarificação normativa e adaptação de regimes em matéria concursos para atribuição de licenças, contra-ordenações e prazos para instalação de taxímetros.
 
-Foram ouvidas, nos termos do disposto no artigo 117.º do Código do Procedimento Administrativo, a Federação Portuguesa do Táxi (FPT), a Associação dos Industriais de Táxi da Região Autónoma da Madeira e as Juntas de Freguesia de São Vicente, Ponta Delgada e Boaventura.
+Foram ouvidas, nos termos do disposto no artigo 117.º do Código do Procedimento Administrativo, a Federação Portuguesa do Táxi (FPT), a Associação dos Industriais de Táxi da Região Autónoma da Madeira e as Juntas de Freguesia de São Vicente, Ponta [nome].
 
 Assim, a Assembleia Municipal de São Vicente, sob proposta da Câmara e após apreciação pública do respectivo projecto, no uso das atribuições e competências definidas pelo disposto no artigo 241.º da Constituição da República Portuguesa, no artigo 64.º, n.º 6, alínea a), e no artigo 53.º, n.º 2, alínea a), da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, aprova as seguintes alterações ao Regulamento do Transporte Público de Aluguer em Veículos Automóveis Ligeiros de Passageiros (Táxis), publicado no apêndice n.º 147 ao Diário da República, 2.ª série, n.º 225, de 18 de Setembro de 2003:
 

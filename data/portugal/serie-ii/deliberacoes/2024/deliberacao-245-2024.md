@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,48 +94,16 @@ Considerando que através da deliberação n.º 1/2024, de 5 de janeiro, foi apr
 
 Deliberou o Conselho Diretivo da CCDR Alentejo, I. P. na sua reunião de 17 de janeiro de 2024:
 
-1 - Designar o Licenciado Artur Ricardo Moniz Loureiro Alves para o exercício do cargo de direção intermédia de 2º grau, de Chefe de Divisão de Salvaguarda, Projetos e Obras, da Unidade de Cultura, em regime de substituição, nos termos previstos nos n.(elevado a ºs) 1 e 2 do artigo 27º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual.
+1 - Designar o Licenciado [nome] para o exercício do cargo de direção intermédia de 2º grau, de Chefe de Divisão de Salvaguarda, Projetos e Obras, da Unidade de Cultura, em regime de substituição, nos termos previstos nos n.(elevado a ºs) 1 e 2 do artigo 27º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual.
 
 2 - A presente designação fundamenta-se na reconhecida aptidão, competência técnica, experiência e formação profissional do designado conforme se evidencia na respetiva nota curricular anexa a esta Deliberação e que dele faz parte integrante.
 
 3 - A presente deliberação produz efeitos em 1 de fevereiro de 2024.
 
-5 de fevereiro de 2024. - O Substituto Legal do Presidente do Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., Aníbal Reis Costa.
+5 de fevereiro de 2024. - O Substituto Legal do Presidente do Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., [nome].
 
 Nota Curricular
 
-Artur Ricardo Moniz Loureiro Alves
-
-Informação Pessoal:
-
-Nasceu a 16 de outubro de 1970
-
-É natural de Moçambique - Maputo
-
-Habilitações Académicas / Profissionais:
-
-1991-1996 - Licenciado pela Faculdade de Arquitetura da Universidade do Porto
-
-2020 - Formação - Melhoria do Desempenho Energético de Edifícios Patrimoniais
-
-Atividade Profissional:
-
-1991-1996 - Colaborou na firma João Rapagão e César Fernandes Arquitetos.
-
-1996-2000 - Arquiteto como Profissional Liberal.
-
-2000-2019 - Câmara Municipal de Vila do Conde, com funções públicas de Técnico Superior - Arquitetura.
-
-Desempenhou funções no Departamento de Projetos e Obras Municipais na elaboração de Projetos de Arquitetura, Assistências a Obras, Fiscalização, Concursos Públicos, Organização de Exposições e Eventos, nomeadamente, a Feira Nacional de Artesanato de Vila do Conde e Feira Nacional de Gastronomia.
-
-2019-2024 - Direção Regional de Cultura do Norte, com funções públicas de Técnico Superior - Arquitetura.
-
-Desempenha funções na DRCN/DSBC - Emissão de Pareceres no âmbito da Salvaguarda, elaboração de Projetos de Arquitetura, Assistência a Obras, Fiscalização e Elaboração de processos para Concursos Públicos.
-
-Outras Competências:
-
-Membro do Júri do Prémio João de Almada 2014 em representação da OASRN.
-
-Membro do Júri do Prémio João de Almada 2023 em representação da DRCN.
+[…]
 
 317332731

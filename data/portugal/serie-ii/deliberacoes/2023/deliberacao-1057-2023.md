@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,7 +164,7 @@ Considerando que o [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/de
 
 Considerando que, entretanto, é indispensável garantir o regular funcionamento do ACM, I. P., até à entrada em vigor do referido decreto-lei, e tendo presente a orgânica, a missão e as atribuições do ACM, I. P., aprovada pelo [Decreto-Lei n.º 31/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2014-572382), de 27 de fevereiro, bem como a organização interna dos seus serviços, constante dos Estatutos aprovados em anexo à Portaria n.º 227/2015, de 03 de agosto;
 
-Considerando o [Despacho n.º 9551/2023](https://diariodarepublica.pt/dr/detalhe/despacho/9551-2023-221739820), de 30 de agosto de 2023, publicado no Diário da República, 2.ª série, n.º 181, de 18 de setembro de 2023, que designa, em regime de substituição, o Dr. José Manuel Tavares dos Reis para exercer o cargo de presidente do conselho diretivo do ACM, I. P. e o [Despacho n.º 9636/2023](https://diariodarepublica.pt/dr/detalhe/despacho/9636-2023-221827839), de 30 de agosto de 2023, publicado no Diário da República, 2.ª série, n.º 183, de 20 de setembro de 2023, que designa, em regime de substituição, o Dr. Mário José Fernandes Ribeiro, para exercer o cargo de vogal do conselho diretivo do ACM, I. P. e com o objetivo de reorganizar internamente os serviços, imprimindo uma maior eficiência e eficácia ao seu funcionamento, decidiu o Conselho Diretivo proceder a novas delegações de competências.
+Considerando o [Despacho n.º 9551/2023](https://diariodarepublica.pt/dr/detalhe/despacho/9551-2023-221739820), de 30 de agosto de 2023, publicado no Diário da República, 2.ª série, n.º 181, de 18 de setembro de 2023, que designa, em regime de substituição, o Dr. José Manuel Tavares dos Reis para exercer o cargo de presidente do conselho diretivo do ACM, I. P. e o [Despacho n.º 9636/2023](https://diariodarepublica.pt/dr/detalhe/despacho/9636-2023-221827839), de 30 de agosto de 2023, publicado no Diário da República, 2.ª série, n.º 183, de 20 de setembro de 2023, que designa, em regime de substituição, o Dr. [nome], para exercer o cargo de vogal do conselho diretivo do ACM, I. P. e com o objetivo de reorganizar internamente os serviços, imprimindo uma maior eficiência e eficácia ao seu funcionamento, decidiu o Conselho Diretivo proceder a novas delegações de competências.
 
 Nos termos e ao abrigo do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, do n.º 6 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, do artigo 5.º da Lei Orgânica do ACM, I. P., aprovada pelo [Decreto-Lei n.º 31/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2014-572382), de 27 de fevereiro, e dos n.os 1 e 3 do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua atual redação, o Conselho Diretivo do ACM, I. P., na sua reunião extraordinária de 26 de setembro de 2023, delibera:
 
@@ -220,9 +222,9 @@ y) Assinar a correspondência e o expediente necessário ao bom funcionamento do
 
 z) Assinar, no âmbito das áreas que superintende, todos os pedidos de pareceres e/ou autorizações prévias a submeter, aos membros do Governo responsáveis pelas áreas Setorial, das Finanças e da Administração Pública, nos termos da legislação em vigor, aplicáveis à assunção de compromissos plurianuais e aos encargos com contratos de aquisição de serviços em geral, nomeadamente aqueles cujo objeto sejam estudos, pareceres, projetos e serviços de consultoria, trabalhos especializados, representação judiciária e mandato forense, a celebrar na modalidade de tarefa, avença ou outra.
 
-2 - Nos casos de ausência, falta ou impedimento, o Presidente do Conselho Diretivo é substituído, no exercício das competências ora delegadas, previstas no número anterior, pelo Vogal do Conselho Diretivo, Mário José Fernandes Ribeiro.
+2 - Nos casos de ausência, falta ou impedimento, o Presidente do Conselho Diretivo é substituído, no exercício das competências ora delegadas, previstas no número anterior, pelo Vogal do Conselho Diretivo, [nome].
 
-3 - Delegar no Vogal, Mário José Fernandes Ribeiro, os poderes necessários para a prática dos seguintes atos:
+3 - Delegar no Vogal, [nome], os poderes necessários para a prática dos seguintes atos:
 
 a) Despachar e decidir os assuntos relativos ao Departamento de Apoio e Assistência Migratória (DAAM) Unidade Orgânica de primeiro nível e respetivo Núcleo;
 

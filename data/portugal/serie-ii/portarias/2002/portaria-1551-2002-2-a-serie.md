@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,12 +114,12 @@ Quadro de oficiais TOCART:
 
 Tenente-coronel:
 
-MAJ TOCART Q 029636-J, António Manuel da Conceição da Ponte - COFA.
+MAJ TOCART Q [número], [nome] - COFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TOCART 017996-F, João Luís Rosa de Oliveira, verificada em 19 de Agosto de 2002.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TOCART [número], [nome], verificada em 19 de Agosto de 2002.
 
 Conta a antiguidade e os efeitos administrativos desde 19 de Agosto de 2002.
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-19 de Agosto de 2002. - O Chefe do Estado-Maior da Força Aérea, em exercício, António José Frias Vasques Osório, TGEN/PILAV.
+19 de Agosto de 2002. - O Chefe do Estado-Maior da Força Aérea, em exercício, [nome], TGEN/PILAV.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,20 +160,20 @@ l) Lista completa da documentação apresentada.
 
 9 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Doutora Maria Ana Carvalho Viana Baptista, professora-coordenadora do quadro do ISEL.
+Presidente - Doutora [nome], professora-coordenadora do quadro do ISEL.
 
 Vogais efectivos:
 
-Doutor Alberto Adrego Pinto, professor associado com agregação da Faculdade de Ciências da Universidade do Porto.
+Doutor [nome], professor associado com agregação da Faculdade de Ciências da Universidade do Porto.
 
-Doutor José Rodrigues de Sousa Ramos, professor associado do IST.
+Doutor [nome], professor associado do IST.
 
-Doutor Ilídio Adérito Barreira Fonseca, professor-coordenador do quadro do ISEP.
+Doutor [nome], professor-coordenador do quadro do ISEP.
 
-Licenciada Olívia de Vasconcelos e Sá de Oliveira, professora-coordenadora do quadro do ISEL.
+Licenciada [nome], professora-coordenadora do quadro do ISEL.
 
 Vogal suplente:
 
-Licenciada Júlia Alberta de Almeida Martins Mendes Valério, professora-coordenadora do quadro do ISEP.
+Licenciada [nome], professora-coordenadora do quadro do ISEP.
 
 3 de Janeiro de 2005. - A Presidente do Conselho Directivo, Maria Ana de Carvalho Viana Baptista.

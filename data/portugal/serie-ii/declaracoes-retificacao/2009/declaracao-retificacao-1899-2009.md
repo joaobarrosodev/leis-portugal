@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1899/2009
 
-Engenheiro Afonso da Rocha Barbosa, Presidente do júri, no procedimento concursal para o preenchimento em regime de contrato por tempo indeterminado de 65 Assistentes Operacionais, publicado no Diário da República 2.ª série, n.º 92, de 13 de Maio de 2009, nos termos do artigo 148.º, do Código do Procedimento Administrativo, procede à rectificação da lista de ordenação de classificação, listagem n.º 241/2009, publicada a 13 de Julho de 2009, onde por lapso não se incluíram as candidatas - Manuela Alexandra e Silva Vaz e Deolinda Rosa da Silva Pereira de Sousa. Assim, altera-se a lista de ordenação de classificação incluindo a candidata Manuela Alexandra e Silva Vaz, na posição n.º 95, com a classificação de 11 valores e a candidata Deolinda Rosa da Silva Pereira de Sousa, na posição n.º 139, com a classificação de 10 valores, conforme consta na lista afixada no placard da Secção de Pessoal.
+Engenheiro [nome], Presidente do júri, no procedimento concursal para o preenchimento em regime de contrato por tempo indeterminado de 65 Assistentes Operacionais, publicado no Diário da República 2.ª série, n.º 92, de 13 de Maio de 2009, nos termos do artigo 148.º, do Código do Procedimento Administrativo, procede à rectificação da lista de ordenação de classificação, listagem n.º 241/2009, publicada a 13 de Julho de 2009, onde por lapso não se incluíram as candidatas - [nome]. Assim, altera-se a lista de ordenação de classificação incluindo a candidata [nome], na posição n.º 95, com a classificação de 11 valores e a candidata [nome], na posição n.º 139, com a classificação de 10 valores, conforme consta na lista afixada no placard da Secção de Pessoal.
 
 29 de Julho de 2009. - O Presidente do Júri, Afonso da Rocha Barbosa.
 

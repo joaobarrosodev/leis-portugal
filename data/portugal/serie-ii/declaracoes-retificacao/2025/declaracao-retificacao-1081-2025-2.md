@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ Onde se lê:
 
 «Por despacho de 02/10/2025 da vice-presidente do Instituto Politécnico de Setúbal, em regime de suplência da presidente, ao abrigo do Despacho n.º 8530/2025, publicado no Diário da República n.º 140, 2.ª série, de 23/07/2025:
 
-José Rafael Moita Coelho - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 50 %, para exercer funções na Escola Superior de Ciências Empresariais, com a remuneração mensal de 611,64 €, correspondente ao escalão 1, índice 100, pelo período de 16/09/2025 a 15/03/2026.»
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 50 %, para exercer funções na Escola Superior de Ciências Empresariais, com a remuneração mensal de 611,64 €, correspondente ao escalão 1, índice 100, pelo período de 16/09/2025 a 15/03/2026.»
 
 deve ler-se:
 
 «Por despacho de 2 de outubro de 2025 da vice-presidente do Instituto Politécnico de Setúbal, em regime de suplência da presidente, ao abrigo do Despacho n.º 8530/2025, publicado no Diário da República, 2.ª série, n.º 140, de 23 de julho de 2025:
 
-José Rafael Moita Coelho - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 50 %, para exercer funções na Escola Superior de Ciências Empresariais, com a remuneração mensal de 611,64 €, correspondente ao escalão 1, índice 100, no período de 3 de outubro de 2025 a 14 de março de 2026.»
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 50 %, para exercer funções na Escola Superior de Ciências Empresariais, com a remuneração mensal de 611,64 €, correspondente ao escalão 1, índice 100, no período de 3 de outubro de 2025 a 14 de março de 2026.»
 
 20 de novembro de 2025. - A Administradora, Dr.ª Célia Costa.
 

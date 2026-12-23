@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 29/2004 - AP. - Por deliberação de 13 de Novembro de 2003 do conselho de administração do Hospital do Conde do Bracial:
 
-Nuno Miguel Gameiro da Silva Gonçalves Assunção, técnico de 2.ª classe de análises clínicas, do quadro do Hospital José Joaquim Fernandes, Beja - autorizada a renovação de acumulação de funções nesta instituição (dezasseis horas semanais), por seis meses, com início a 31 de Outubro de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de 2.ª classe de análises clínicas, do quadro do Hospital José [nome], Beja - autorizada a renovação de acumulação de funções nesta instituição (dezasseis horas semanais), por seis meses, com início a 31 de Outubro de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 19 de Novembro de 2003. - O Vogal do Conselho de Administração, Varandas de Sousa.

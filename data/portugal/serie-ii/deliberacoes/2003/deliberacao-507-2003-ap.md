@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Deliberação n.º 507/2003 - AP. - Por deliberação de 6 de Março de 2003 do 
 
 Autorizadas e ratificadas as celebrações dos contratos de trabalho a termo certo por três meses com os seguintes funcionários ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, para desempenharem funções inerentes à categoria de assistente de clínica geral, com a remuneração mensal de Euro 1676, com efeitos a 1 de Março de 2003:
 
-Dr.ª Ana Paula Gonçalves Nascimento - Centro de Saúde da Amora.
+Dr.ª [nome] - Centro de Saúde da Amora.
 
-Dr.ª Sandra Maria Monteiro Santos Gomes - Centro de Saúde da Amora.
+Dr.ª [nome] - Centro de Saúde da Amora.
 
-Dr. Ivan Filipe Munoz Pacheco - Centro de Saúde do Bonfim.
+Dr. [nome] - Centro de Saúde do Bonfim.
 
 (Não carece de fiscalização prévia.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Deliberação n.º 1945/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 14 de Julho de 2000:
 
-António Carlos Lopes Vilela, Maria José Leal Nunes e Mónica Daniela Pereira Oliveira - nomeados, provisoriamente, precedendo concurso externo, enfermeiros para lugares do quadro de pessoal deste Hospital, em regime de tempo completo, com efeitos a 1 de Agosto e 15 de Julho de 2000, respectivamente.
+[nome], [nome] - nomeados, provisoriamente, precedendo concurso externo, enfermeiros para lugares do quadro de pessoal deste Hospital, em regime de tempo completo, com efeitos a 1 de Agosto e 15 de Julho de 2000, respectivamente.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,7 +152,7 @@ Considerando:
 
 5 - Assim, em cumprimento do referido artigo 99.º da nova redação do Código do Procedimento Administrativo, aprovada pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, indicam-se como benefícios, os suprarreferidos. Não há custos diretos a apontar.
 
-3 de agosto de 2023. - O Presidente, em exercício, do ISEP, António Vega de la Fuente.
+3 de agosto de 2023. - O Presidente, em exercício, do ISEP, [nome].
 
 Regulamento Geral de Mestrados do Instituto Superior de Engenharia do Porto
 

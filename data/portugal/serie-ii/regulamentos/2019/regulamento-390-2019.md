@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,7 +172,7 @@ b) Nas Sessões de Esclarecimento do OP;
 
 c) Via correio eletrónico para: geral@jf-moscavideportela.pt;
 
-d) Através de correio postal, dirigido à JFMP, para Rua António Maria Pais n.º 6, 1885-001 Moscavide (contando para o cumprimento do prazo de entrega a data do carimbo de correio).
+d) Através de correio postal, dirigido à JFMP, para Rua [morada], [morada] Moscavide (contando para o cumprimento do prazo de entrega a data do carimbo de correio).
 
 4) A data limite de entrega de Propostas é a referida no "Artigo 3.º Calendarização do Orçamento Participativo" deste Regulamento.
 
@@ -210,7 +212,7 @@ a) Nos atendimentos da Junta de Freguesia, nos normais períodos de atendimento;
 
 b) Via correio eletrónico para: geral@jf-moscavideportela.pt;
 
-c) Através de correio postal, dirigido à JFMP, para Rua António Maria Pais N.º 6, 1885 - 001 Moscavide (contando para o cumprimento do prazo de entrega a data do carimbo de correio).
+c) Através de correio postal, dirigido à JFMP, para Rua [morada], 1885 - 001 Moscavide (contando para o cumprimento do prazo de entrega a data do carimbo de correio).
 
 3) A data limite para Reclamação da Lista é a referida no "Artigo 3.º Calendarização do Orçamento Participativo" deste Regulamento.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ validation:
 
 Deliberação n.º 55/2006. - Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, prevê no seu artigo 2.º, n.º 4, conjugado com os artigos 20.º e 21.º, que o recrutamento dos titulares dos cargos de direcção intermédia é efectuado por escolha de entre funcionários dotados de competência técnica e aptidão para o exercício de funções de direcção, coordenação e controlo, adequadas ao exercício das respectivas funções;
 
-Considerando que José Eduardo Areias Meira da Cunha corresponde ao perfil pretendido para prosseguir as atribuições e objectivos e que a mesma detém as características especificamente adequadas ao exercício do cargo de director da Unidade de Revista:
+Considerando que [nome] corresponde ao perfil pretendido para prosseguir as atribuições e objectivos e que a mesma detém as características especificamente adequadas ao exercício do cargo de director da Unidade de Revista:
 
 Determina-se o seguinte, ao abrigo das disposições conjugadas nos artigos 20.º e 21.º, n.º 8, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção que lhe foi imprimida pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto:
 
-1 - É nomeado director da Unidade de Revista José Eduardo Areias Meira da Cunha.
+1 - É nomeado director da Unidade de Revista [nome].
 
 2 - O presente despacho produz efeitos à data do despacho de nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
@@ -104,46 +106,6 @@ Determina-se o seguinte, ao abrigo das disposições conjugadas nos artigos 20.�
 
 ## ANEXO — Sinopse curricular
 
-Nome completo: José Eduardo Areias Meira da Cunha.
-
-Data de nascimento: [data].
-
-Morada: [morada].
-
-Formação académica: Escola Superior de Meios de Comunicação Social (1972).
-
-Actividade profissional:
-
-Técnico superior do ICEP Portugal, I. P.;
-
-Editor da revista Informar Portugal;
-
-Anteriormente, no ICEP, foi adido de imprensa e director-adjunto da Revista Exportar;
-
-Jornalista - carteira profissional 353;
-
-Estágio no Diário Popular;
-
-Ingressa nos quadros do jornal A Capital (1973-1984);
-
-Fundador do semanário O Heraldo;
-
-Coordenador nas revistas Telestar e Bazar;
-
-Chefe de redacção da revista Nova Gente;
-
-Colabora em vários jornais e revistas nacionais e estrangeiros: Expresso, O Século, Interview, Panorama (Itália), A Tarde (Brasil);
-
-Vencedor de vários prémios de jornalismo: Júlio César Machado (CML de Lisboa); À Descoberta de Portugal (Reader's Digest); Feira do Livro (APEL);
-
-Pertenceu aos corpos gerentes do Sindicato dos Jornalistas;
-
-Foi membro da Comissão Administrativa da Caixa de Previdência dos Jornalistas;
-
-Foi assessor do presidente da Câmara Municipal de Lisboa, Dr. Jorge Sampaio;
-
-Foi adjunto do Secretário de Estado dos Assuntos Parlamentares, Dr. José Magalhães;
-
-Membro da Comissão de Trabalhadores do ICEP.
+[…]
 
 13 de Dezembro de 2005. - O Presidente do Conselho Directivo, João Marques da Cruz.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,11 +113,11 @@ validation:
 
 O Sítio Arqueológico de Colaride ocupa uma área consideravelmente extensa ao longo de uma plataforma localizada num esporão sobranceiro à Ribeira dos Ossos, local de excelente visibilidade sobre a paisagem envolvente.
 
-A primeira notícia acerca deste sítio arqueológico surge, ainda, nos finais do século XIX, quando o geólogo Carlos Ribeiro, em 1880, regista o aparecimento de instrumentos de sílex, pertencentes a um conjunto de oficinas de talhe. A sua formação académica permitiu-lhe, então, observar que a matéria-prima utilizada na execução dos referidos instrumentos líticos provinha do mesmo local onde estes tinham sido recolhidos. No decorrer de trabalhos agrícolas levados a cabo, em 1898, no Casal de Colaride, foram postos a descoberto quer os vestígios de uma necrópole visigótica, quer a entrada da gruta natural epónima.
+A primeira notícia acerca deste sítio arqueológico surge, ainda, nos finais do século XIX, quando o geólogo [nome], em 1880, regista o aparecimento de instrumentos de sílex, pertencentes a um conjunto de oficinas de talhe. A sua formação académica permitiu-lhe, então, observar que a matéria-prima utilizada na execução dos referidos instrumentos líticos provinha do mesmo local onde estes tinham sido recolhidos. No decorrer de trabalhos agrícolas levados a cabo, em 1898, no Casal de Colaride, foram postos a descoberto quer os vestígios de uma necrópole visigótica, quer a entrada da gruta natural epónima.
 
 A importância da estação arqueológica de Colaride/Rocanes cedo se tornou óbvia, constituindo-se como local de passagem obrigatória de vários especialistas. Em 1915, o geólogo Paul Choffat visita o sítio, recolhendo o conhecido molde de foice da Idade do Bronze, que desde então ficou depositado e conservado no Museu Nacional de Arqueologia, muito embora associado ao denominado Casal de Rocanes". O achado deste artefacto foi considerado de extrema importância por toda a comunidade científica, uma vez que se tratava do primeiro molde do tipo, até então, encontrado no atual território português. A identificação das distintas ocupações humanas do sítio de Colaride estava, assim, já concluída na viragem do século XIX para a centúria seguinte.
 
-O aparecimento à superfície, já na década de 1970, de materiais romanos, essencialmente cerâmicos e de construção, atestou a presença de um núcleo de habitat no mesmo local, Colaride, enriquecendo, desta forma, o conhecimento até então obtido acerca do sítio arqueológico, confirmando os primeiros achados anteriormente observados por José Leite de Vasconcellos. Efetivamente, os vestígios arqueológicos identificados em Colaride confirmam a larga diacronia de ocupação do sítio atestados vestígios desde o Paleolítico à Alta Idade Média.
+O aparecimento à superfície, já na década de 1970, de materiais romanos, essencialmente cerâmicos e de construção, atestou a presença de um núcleo de habitat no mesmo local, Colaride, enriquecendo, desta forma, o conhecimento até então obtido acerca do sítio arqueológico, confirmando os primeiros achados anteriormente observados por [nome]. Efetivamente, os vestígios arqueológicos identificados em Colaride confirmam a larga diacronia de ocupação do sítio atestados vestígios desde o Paleolítico à Alta Idade Média.
 
 Todavia, em 1998, no decurso de uma intervenção arqueológica de emergência foi identificada a pedreira romana, verdadeiro ex libris do sítio arqueológico. Trata-se de uma pedreira de ar livre, a única atualmente preservada no território português, cuja extração e transformação de blocos de calcário e calcita, ocorreu entre os séculos I-II d.c., durante os quais os edifícios na envolvente deverão ter sido erguidos. Simultaneamente, identificaram-se os restos de um abrigo usado para a transformação do material extraído em bruto. A exploração de depósitos de calcário fossilífero da região de Sintra, tais como o identificado em Colaride, terá possibilitado a extração preferencial deste tipo de matéria-prima, em vez da importação de mármore do exterior da região. Assim, o uso do calcário permitia o mesmo tipo de efeitos visuais a ser obtido por meio da nobreza e monumentalidade do mármore.
 

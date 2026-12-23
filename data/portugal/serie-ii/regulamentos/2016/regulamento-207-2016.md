@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -169,7 +171,7 @@ c) Estacionamento de média duração.
 
 3 - O utente poderá usufruir de espaços de estacionamento gratuito durante 15 minutos, nas seguintes ruas:
 
-a) 3 lugares em frente à Farmácia Silva;
+a) 3 lugares em frente à [nome];
 
 b) 2 lugares no inicio da Rua Gervásio Lima;
 
@@ -275,7 +277,7 @@ Rua do Monturo,
 
 Rua do Hospital,
 
-Rua 1.º Conde Sieuve de Meneses,
+Rua 1.º [nome],
 
 Rua Padre Cruz,
 

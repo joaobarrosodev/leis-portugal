@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,6 +114,6 @@ Assim:
 
 Nos termos da alínea e) do artigo 199.º da Constituição o Conselho de Ministros resolve:
 
-Nomear, sob proposta da Ministra de Estado e das Finanças, o licenciado José António da Silveira Godinho para o cargo de administrador do Banco de Portugal.
+Nomear, sob proposta da Ministra de Estado e das Finanças, o licenciado [nome] para o cargo de administrador do Banco de Portugal.
 
 6 de Maio de 2004. - O Primeiro-Ministro, José Manuel Durão Barroso.

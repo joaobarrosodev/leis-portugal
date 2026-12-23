@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,11 +85,11 @@ validation:
 
 # Declaração de Retificação n.º 571/2024/2
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 137, de 17 de julho de 2024, o Despacho n.º 7896/2024, de 25 de junho, referente à designação de Jaime Florêncio Vicente da Silva para o cargo de chefe da Equipa Multidisciplinar (CEM), procede-se à seguinte retificação:
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 137, de 17 de julho de 2024, o Despacho n.º 7896/2024, de 25 de junho, referente à designação de [nome] para o cargo de chefe da Equipa Multidisciplinar (CEM), procede-se à seguinte retificação:
 
 Onde se lê "[...] no ponto 9.1 do anexo ao Despacho 2032/2013, de 30 de janeiro, publicado na 2.ª série do Diário da República n.º 24, de 04.02.2013, na sua redação atual [...]" deve ler-se "[...] no ponto 11.1 do anexo ao Despacho 11057/2015, de 25 de setembro, publicado na 2.ª série do Diário da República, n.º 194, de 05.10.2015 [...]".
 
-No n.º 1, onde se lê "[...] Jaime Florêncio Vicente da Silva para desempenhar o cargo de Chefe de Equipa Multidisciplinar (CEM) do Núcleo de Brigadas Especializadas da UO VII - Lisboa." deve ler-se "[...] Jaime Florêncio Vicente da Silva para desempenhar o cargo de chefe de equipa Multidisciplinar (CEM) do Núcleo de Inspeção e Fiscalização da UO VII - Lisboa.".
+No n.º 1, onde se lê "[...] [nome] para desempenhar o cargo de Chefe de Equipa Multidisciplinar (CEM) do Núcleo de Brigadas Especializadas da UO VII - Lisboa." deve ler-se "[...] [nome] para desempenhar o cargo de chefe de equipa Multidisciplinar (CEM) do Núcleo de Inspeção e Fiscalização da UO VII - Lisboa.".
 
 19 de julho de 2024. - A Subinspetora-Geral, Ana Cristina Caldeira.
 

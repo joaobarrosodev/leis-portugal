@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,15 +87,15 @@ validation:
 
 Portaria n.º 1621/2000 (2.ª série). - Por portaria de 1 de Outubro de 2000 do GEN CEME, ingressaram nos QP da arma de transmissões e foram promovidos ao posto de alferes e tenente, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-ALF AL 01510193, Paulo Jorge Ribeiro Lopes ... 13,65
+ALF AL [número], [nome] ... 13,65
 
-ALF AL 24793391, Jorge Miguel da Encarnação Vinagreiro ... 13,50
+ALF AL [número], [nome] ... 13,50
 
-ALF AL 06134093, Pedro Miguel Simões Roque Pena Madeira ... 13,19
+ALF AL [número], [nome] ... 13,19
 
-ALF AL 21119892, Carlos Alberto Boggio Sequeira ... 12,93
+ALF AL [número], [nome] ... 12,93
 
-ALF AL 08233988, Alexandre Miguel Gil Fernandes ... 12,77
+ALF AL [número], [nome] ... 12,77
 
 Contam a antiguidade no posto de alferes desde 1 de Outubro de 1998.
 

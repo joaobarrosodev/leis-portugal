@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,6 +95,6 @@ validation:
 
 Deliberação n.º 722/2003. - Por deliberação do Conselho Superior do Ministério Público de 12 de Março de 2003:
 
-Licenciado Manuel Pereira Augusto de Matos, procurador da República - nomeado, em comissão de serviço, vogal no conselho consultivo da Procuradoria-Geral da República. (Isento de fiscalização prévia do Tribunal de Contas.) (Prazo para aceitação da nomeação: 5 dias.)
+Licenciado [nome], procurador da República - nomeado, em comissão de serviço, vogal no conselho consultivo da Procuradoria-Geral da República. (Isento de fiscalização prévia do Tribunal de Contas.) (Prazo para aceitação da nomeação: 5 dias.)
 
 8 de Maio de 2003. - O Secretário, Jorge Albino Alves Costa.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -196,7 +198,7 @@ d) Colar alcatifas nas zonas de pavimento em pedra ou madeira;
 
 e) Utilizar o elevador como monta-cargas.
 
-2 - No Auditório Almada Negreiros na Gare da Rocha do Conde de Óbidos é expressamente proibido comer ou beber.
+2 - No Auditório Almada Negreiros na [nome] é expressamente proibido comer ou beber.
 
 3 - A colocação de publicidade aos eventos no exterior dos espaços cedidos, deve ser previamente submetida à aprovação da APL.
 
@@ -204,7 +206,7 @@ e) Utilizar o elevador como monta-cargas.
 
 5 - Sempre que o cliente recorra à utilização de geradores, deverá o mesmo fazer-se acompanhar da respetiva declaração de conformidade da execução de instalações elétricas de serviço particular, sendo o mesmo responsável por todos os danos causados pelo funcionamento desse equipamento.
 
-6 - É expressamente proibido, por força da aplicação do disposto no Código ISPS (International Ship and Port Facility Security), o acesso às varandas e varandins das Gares Marítimas de Alcântara e da Rocha do Conde de Óbidos durante a permanência de navios em cais.
+6 - É expressamente proibido, por força da aplicação do disposto no Código ISPS (International Ship and Port Facility Security), o acesso às varandas e varandins das Gares Marítimas de [nome] durante a permanência de navios em cais.
 
 ###### Artigo 7.º — Segurança e Conservação
 
@@ -266,7 +268,7 @@ d) Com área superior a 1.000 m2 - € 3 064,00.
 
 ###### Artigo 13.º — Taxas aplicáveis
 
-1 - Pela utilização do Auditório da Gare da Rocha do Conde de Óbidos, é devida a taxa diária € 1 449,00.
+1 - Pela utilização do Auditório da [nome], é devida a taxa diária € 1 449,00.
 
 2 - A taxa referida no número anterior é bonificada em 50 % quando referente aos dias de montagem e desmontagem.
 

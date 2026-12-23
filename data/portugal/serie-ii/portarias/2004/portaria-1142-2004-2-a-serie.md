@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 1142/2004 (2.ª série)
 
-Portaria n.º 1142/2004 (2.ª série). - Louvo Luís Fernando Cotovio Alves pela forma extraordinariamente dedicada, competente, voluntária, honesta e amiga como se relacionou com os vários contingentes portugueses que, durante quase cinco anos, integraram a missão de paz das Nações Unidas em .
+Portaria n.º 1142/2004 (2.ª série). - [nome] pela forma extraordinariamente dedicada, competente, voluntária, honesta e amiga como se relacionou com os vários contingentes portugueses que, durante quase cinco anos, integraram a missão de paz das Nações Unidas em .
 
 Há vários anos radicado na Austrália e, por consequência, profundo conhecedor da realidade local, iniciou a sua colaboração aquando da criação do Ponto de Apoio Administrativo-Logístico (PAAL) em Darwin, cuja missão consistia em garantir o apoio logístico ao contingente português em . Desde logo, ficaram bem evidentes as suas excelentes qualidades pessoais, pela forma desinteressada, cordial e hospitaleira como recebeu e apoiou os militares portugueses, contribuindo, assim, de uma forma muito significativa, para a sua fácil e rápida adaptação, quer ao idioma, quer à cidade, designadamente no tocante à localização dos fornecedores e às potencialidades do mercado local.
 
@@ -94,10 +96,10 @@ Após a extinção do PAAL, a sua colaboração ganhou uma importância acrescid
 
 Particularmente significativos, dignos dos maiores elogios e reveladores da grande estima e consideração que sempre nutriu pelos militares portugueses, foi o precioso apoio que dedicou no acompanhamento aos vários militares que foram evacuados para o hospital de retaguarda da ONU, em Darwin, bem como a permanente disponibilidade em receber e apoiar as várias comitivas de entidades militares e civis que, via Darwin, visitavam .
 
-Cidadão simples e afável, de excelente formação moral e cívica e que vive apaixonadamente, ainda que à distância, as questões do seu país natal, Luís Alves, pelo conjunto das suas qualidades pessoais e profissionais e pelo extraordinário apoio aos contingentes portugueses em , é merecedor de ver reconhecido que os inestimáveis serviços que prestou foram de grande relevância para o êxito dos nove agrupamentos destacados para este teatro de operações, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Exército e das Forças Armadas.
+Cidadão simples e afável, de excelente formação moral e cívica e que vive apaixonadamente, ainda que à distância, as questões do seu país natal, [nome], pelo conjunto das suas qualidades pessoais e profissionais e pelo extraordinário apoio aos contingentes portugueses em , é merecedor de ver reconhecido que os inestimáveis serviços que prestou foram de grande relevância para o êxito dos nove agrupamentos destacados para este teatro de operações, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Exército e das Forças Armadas.
 
 Assim:
 
-Atento o presente louvor, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos dos artigos 25.º e 26.º, da alínea c) do n.º 1 e do n.º 2 do artigo 27.º e do n.º 3 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da defesa nacional de 3.ª classe Luís Fernando Cotovio Alves.
+Atento o presente louvor, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos dos artigos 25.º e 26.º, da alínea c) do n.º 1 e do n.º 2 do artigo 27.º e do n.º 3 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da defesa nacional de 3.ª classe [nome].
 
 28 de Setembro de 2004. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

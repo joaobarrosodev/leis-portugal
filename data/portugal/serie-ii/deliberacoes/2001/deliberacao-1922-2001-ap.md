@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1922/2001 - AP. - Por deliberação do conselho de administração de 3 de Outubro de 2001:
 
-Eva Maria da Silva Rebelo Gomes, assistente eventual de imunoalergologia - autorizada a licença sem vencimento no período de 5 a 30 de Novembro.
+[nome], assistente eventual de imunoalergologia - autorizada a licença sem vencimento no período de 5 a 30 de Novembro.
 
 4 de Outubro de 2001. - A Administradora-Delegada, Maria Regina Vieira.

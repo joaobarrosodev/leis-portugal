@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,12 +94,12 @@ validation:
 
 Por deliberação do conselho de administração de 16 de Outubro de 2007, foi nomeada a comissão de avaliação curricular, área de oftalmologia, ao abrigo da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, constituída pelos seguintes elementos:
 
-Presidente - Dr.ª Maria Teresa da Cruz Dinis Monteiro, directora do Serviço de Especialidades Cirúrgicas.
+Presidente - Dr.ª [nome], directora do Serviço de Especialidades Cirúrgicas.
 
 Vogais:
 
-Dr. Vasco Manuel Martins Pereira, assistente graduado de oftalmologia.
+Dr. [nome], assistente graduado de oftalmologia.
 
-Dr.ª Maria Eugénia Marques Correia Moreira, assistente graduada de oftalmologia.
+Dr.ª [nome], assistente graduada de oftalmologia.
 
 25 de Outubro de 2007. - A Vogal do Conselho de Administração, Isabel Bento.

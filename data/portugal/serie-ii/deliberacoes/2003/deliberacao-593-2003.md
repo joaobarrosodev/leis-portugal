@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 593/2003. - Por deliberação de 2 de Abril de 2003 do conselho directivo:
 
-Mariana Filomena Casinhas Duarte Pesquita, assistente administrativa especialista do quadro de pessoal deste Centro Nacional - nomeada, precedendo concurso, definitivamente na categoria de chefe de secção, do mesmo quadro de pessoal, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro, considerando-se automaticamente exonerada da categoria de origem, a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa especialista do quadro de pessoal deste Centro Nacional - nomeada, precedendo concurso, definitivamente na categoria de chefe de secção, do mesmo quadro de pessoal, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro, considerando-se automaticamente exonerada da categoria de origem, a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 8 de Abril de 2003. - O Presidente do Conselho Directivo, José Clemente Geraldes.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -654,7 +656,7 @@ b) Tenham a situação fiscal, de segurança social e com a Câmara Municipal re
 
 ###### Artigo 50.º — Instalações
 
-1 - Por cedência de instalações entende-se a disponibilização de espaços e equipamentos colectivos como: auditório, Cine-Teatro Curvo Semedo, pavilhão gimnodesportivo, campos de jogos, pavilhão de exposições, entre outros.
+1 - Por cedência de instalações entende-se a disponibilização de espaços e equipamentos colectivos como: auditório, [nome], pavilhão gimnodesportivo, campos de jogos, pavilhão de exposições, entre outros.
 
 2 - A cedência destas instalações está condicionada à disponibilidade e programação da Câmara. A sua utilização está sujeita ás regras específicas de funcionamento, e caso estejam sujeitas a taxa, as Instituições podem ser isentas do pagamento destas, mediante deliberação de Câmara.
 

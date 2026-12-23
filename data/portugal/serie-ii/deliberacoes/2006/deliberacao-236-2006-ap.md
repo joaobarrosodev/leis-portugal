@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 236/2006 - AP. - Por deliberação do conselho de administração de 3 de Janeiro de 2006:
 
-Edite Santinha de Freitas Rocha, técnica superior de 1.ª classe (área de aprovisionamento) da carreira técnica superior do quadro de pessoal do Hospital Distrital de Chaves - nomeada, mediante concurso, por urgente conveniência de serviço, a partir de 28 de Dezembro de 2005, no lugar de técnica superior principal (área de aprovisionamento) da carreira técnica superior do mesmo quadro, sendo exonerada da categoria anterior a partir da data da aceitação do referido lugar. (Isenta de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
+[nome], técnica superior de 1.ª classe (área de aprovisionamento) da carreira técnica superior do quadro de pessoal do Hospital Distrital de Chaves - nomeada, mediante concurso, por urgente conveniência de serviço, a partir de 28 de Dezembro de 2005, no lugar de técnica superior principal (área de aprovisionamento) da carreira técnica superior do mesmo quadro, sendo exonerada da categoria anterior a partir da data da aceitação do referido lugar. (Isenta de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
 
 9 de Janeiro de 2006. - O Presidente do Conselho de Administração, Amílcar Salomão Pires Salgado.

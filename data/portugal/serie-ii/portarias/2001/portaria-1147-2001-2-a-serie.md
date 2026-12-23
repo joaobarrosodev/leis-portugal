@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Agente principal/agente - 56.
 
 5.º À 10.ª Esquadra fica cometida a área de responsabilidade correspondente ao território da freguesia de São Jorge de Arroios.
 
-6.º À 11.ª Esquadra fica cometida a área de responsabilidade correspondente ao território das freguesias de São João, Graça e Penha de França.
+6.º À 11.ª Esquadra fica cometida a área de responsabilidade correspondente ao território das freguesias de São João, [nome].
 
 7.º À 12.ª Esquadra fica cometida a área de responsabilidade correspondente ao território das freguesias do Alto do Pina e do Beato.
 

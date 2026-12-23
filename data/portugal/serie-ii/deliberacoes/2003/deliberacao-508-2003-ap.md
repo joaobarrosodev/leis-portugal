@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 508/2003 - AP. - Por deliberação de 26 de Março de 2003 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Alda de Fátima dos Santos Ribeiro - ratificada a renovação do contrato de trabalho a termo certo como assistente administrativa, a título excepcional, pelo período de três meses, em trinta e cinco horas semanais, sendo remunerada pelo escalão 1, com efeitos a partir de 28 de Novembro de 2002.
+[nome] - ratificada a renovação do contrato de trabalho a termo certo como assistente administrativa, a título excepcional, pelo período de três meses, em trinta e cinco horas semanais, sendo remunerada pelo escalão 1, com efeitos a partir de 28 de Novembro de 2002.
 
 1 de Abril de 2003. - Pelo Conselho de Administração, o Vogal, José R. Rodrigues.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1088046:por
 title: Portaria n.º 794/2009
 short_title: null
-summary: Promoção ao posto de MAJ do CAP MED 129038-L, Maria Manuela Lopes Craveiro Tata
+summary: Promoção ao posto de MAJ do CAP MED [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que a oficial em seguida mencionada seja promovida ao posto que lhe vai indicado, nos termos do n.º 1 do artigo 183.º e da alínea c) do artigo 216.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000) de 25 de Junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, por satisfazer as condições gerais e especiais de promoção estabelecidas no artigo 56.º, na alínea c) do n.º 1 do artigo 217.º e no n.º 4 do artigo 254.º do mesmo Estatuto:
 
-Quadro de Oficiais MED
+Quadro de [nome]
 
 Major:
 
-CAP MED Q 129038-L, Maria Manuela Lopes Craveiro Tata, DS.
+CAP MED Q [número], [nome], DS.
 
 Preenche vaga em aberto no respectivo quadro especial.
 

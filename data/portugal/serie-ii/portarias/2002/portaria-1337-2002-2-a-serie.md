@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1337/2002 (2.ª série)
 
-Portaria n.º 1337/2002 (2.ª série). - Manda o Ministro de Estado e da Defesa Nacional, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de prata de coragem, abnegação e humanidade ao 21685, primeiro-tenente Pedro Gil Miranda de Castro, que consta da relação anexa a esta portaria, da qual faz parte integrante.
+Portaria n.º 1337/2002 (2.ª série). - Manda o Ministro de Estado e da Defesa Nacional, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de prata de coragem, abnegação e humanidade ao [número], primeiro-tenente [nome], que consta da relação anexa a esta portaria, da qual faz parte integrante.
 
 24 de Julho de 2002. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.
 
@@ -90,4 +92,4 @@ Medalha de prata de coragem, abnegação e humanidade
 
 Nome ... Serviços prestados
 
-21685, primeiro-tenente Pedro Gil Miranda de Castro. ... Pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada no porto de Leixões, em condições de visibilidade adversas e com risco da própria vida, que resultou no resgate, com vida, do condutor de uma viatura caído ao mar.
+[número], primeiro-tenente [nome]. ... Pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada no porto de Leixões, em condições de visibilidade adversas e com risco da própria vida, que resultou no resgate, com vida, do condutor de uma viatura caído ao mar.

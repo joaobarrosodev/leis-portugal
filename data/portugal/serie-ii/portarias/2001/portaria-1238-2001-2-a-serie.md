@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Portaria n.º 1238/2001 (2.ª série)
 
-Portaria n.º 1238/2001 (2.ª série). - Considerando que o Dr. José Júlio Campos vem desempenhando as funções de vogal da Comissão do Domínio Público Marítimo (CDPM), em representação do Departamento de Tutela das Administrações Portuárias Autónomas, desde 2 de Junho de 1976;
+Portaria n.º 1238/2001 (2.ª série). - Considerando que o Dr. [nome] vem desempenhando as funções de vogal da Comissão do Domínio Público Marítimo (CDPM), em representação do Departamento de Tutela das Administrações Portuárias Autónomas, desde 2 de Junho de 1976;
 
-Tendo em conta que durante este dilatado período, e mercê de uma sólida formação jurídica e grande experiência no tratamento de questões ligadas ao domínio público marítimo, o Dr. Júlio Campos prestou valorosíssima contribuição à CDPM, tanto pelas suas sempre oportunas e judiciosas intervenções, como pelo elevado número e excepcional qualidade dos pareceres de que foi relator;
+Tendo em conta que durante este dilatado período, e mercê de uma sólida formação jurídica e grande experiência no tratamento de questões ligadas ao domínio público marítimo, o Dr. [nome] prestou valorosíssima contribuição à CDPM, tanto pelas suas sempre oportunas e judiciosas intervenções, como pelo elevado número e excepcional qualidade dos pareceres de que foi relator;
 
-Considerando, por fim, que estes brilhantes serviços contribuíram significativamente para a eficiência e prestígio da Marinha, nos termos do artigo 3.º do Decreto-Lei n.º 49 052, de 11 de Junho de 1969, concedo a medalha naval de Vasco da Gama ao Dr. José Júlio Campos.
+Considerando, por fim, que estes brilhantes serviços contribuíram significativamente para a eficiência e prestígio da Marinha, nos termos do artigo 3.º do Decreto-Lei n.º 49 052, de 11 de Junho de 1969, concedo a medalha naval de Vasco da Gama ao Dr. [nome].
 
 29 de Junho de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

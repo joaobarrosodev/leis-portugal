@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,9 +170,9 @@ d) Propor, de forma criativa, linhas promissoras de investigação futura.
 
 4 - A presente Deliberação entra em vigor no dia seguinte ao da sua publicação no Diário da República, aplicando-se apenas aos alunos que, à data da sua entrada em vigor, ainda não tenham entregue o Imprimatur.
 
-(1) Para uma história detalhada do doutoramento em Portugal ver Quid Petis? Um estudo sobre o processo de Doutoramento, Maria Madalena Vaz Pereira de Melo, Universidade de Évora, 2000.
+(1) Para uma história detalhada do doutoramento em Portugal ver Quid Petis? Um estudo sobre o processo de Doutoramento, [nome], Universidade de Évora, 2000.
 
-(2) Na antiga Universidade de Coimbra o candidato era simplesmente aprovado ou reprovado, por votação secreta entre os membros do júri, lançando num barrete as letras A e R conforme o caso (Maria Teresa Nobre Veloso, Capítulo IV, O Quotidiano da Academia, História da Universidade em Portugal, I volume, tomo I (1290-1536), Universidade de Coimbra e Fundação Calouste Gulbenkian, 1997, pp. 150); já nas provas de Doutoramento em Medicina na Universidade Paris os examinadores incluíam uma gradação, aprovando de justitia, de equitate ou de gratia (Léo Moulin, A Vida Quotidiana dos Estudantes na Idade Média, Livros do Brasil, Lisboa, 1994, pp. 112).
+(2) Na antiga Universidade de Coimbra o candidato era simplesmente aprovado ou reprovado, por votação secreta entre os membros do júri, lançando num barrete as letras A e R conforme o caso ([nome], Capítulo IV, O Quotidiano da Academia, História da Universidade em Portugal, I volume, tomo I (1290-1536), Universidade de Coimbra e Fundação Calouste Gulbenkian, 1997, pp. 150); já nas provas de Doutoramento em Medicina na Universidade Paris os examinadores incluíam uma gradação, aprovando de justitia, de equitate ou de gratia ([nome], A Vida Quotidiana dos Estudantes na Idade Média, Livros do Brasil, Lisboa, 1994, pp. 112).
 
 (3) Note-se que esta classificação não admitia a aprovação sem distinção.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -181,7 +183,7 @@ ii) Introduziu-se o dever de o PR validar se o utilizador final é o titular do 
 
 iii) Explicitou-se que a verificação da assinatura do titular de contrato está dispensada caso seja uma assinatura eletrónica ou autógrafa reconhecida nos termos legais.
 
-iv) Na portabilidade de Multiple Subscriber Number (doravante «MSN») e Direct Dial In (doravante «DDI»), ajustou-se a informação que o PD deve enviar sobre a configuração ativa dos números, incluindo os NRN associados. Corrigiu-se a nomenclatura para PD em portabilidades parciais de DDI, visto que o PD pode ser tanto o Prestador doador (doravante «Pdo») quanto o Prestador detentor (doravante «Pde»).
+iv) Na portabilidade de [nome] (doravante «MSN») e Direct Dial In (doravante «DDI»), ajustou-se a informação que o PD deve enviar sobre a configuração ativa dos números, incluindo os NRN associados. Corrigiu-se a nomenclatura para PD em portabilidades parciais de DDI, visto que o PD pode ser tanto o Prestador doador (doravante «Pdo») quanto o Prestador detentor (doravante «Pde»).
 
 v) No processo de recusa do pedido eletrónico, acrescentaram-se os casos referentes às portabilidades de números associados à funcionalidade MSN e/ou DDI, quando as condições previstas para este tipo de portabilidade, estabelecidas no presente regulamento, não forem cumpridas.
 
@@ -259,9 +261,9 @@ g) «ETSI» - European Telecommunications Standards Institute;
 
 h) «LCE» - Lei das Comunicações Eletrónicas, aprovada pela [Lei n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), de 16 de agosto;
 
-i) «MSISDN» - Mobile Subscriber ISDN number;
+i) «MSISDN» - [nome] number;
 
-j) «MSN» - Multiple Subscriber Number;
+j) «MSN» - [nome];
 
 k) «NIF» - Número de Identificação Fiscal;
 
@@ -321,11 +323,11 @@ l) «Especificação de Portabilidade», conjunto de regras relativas à portabi
 
 m) «Extranet de Portabilidade», sítio seguro na Internet gerido pela ANACOM, onde é disponibilizada informação pertinente para a portabilidade, e cujo acesso exterior à ANACOM é restrito à ER e às empresas que estão obrigadas a assegurar a portabilidade de números;
 
-n) «Gama DDI», gama de 10, 100 ou 1000 números contíguos, iniciadas num número que termina respetivamente em 0, 00 e 000, identificando extensões de PPCA. As gamas DDI de um PPCA podem ser contíguas ou não contíguas;
+n) «[nome]», gama de 10, 100 ou 1000 números contíguos, iniciadas num número que termina respetivamente em 0, 00 e 000, identificando extensões de PPCA. As gamas DDI de um PPCA podem ser contíguas ou não contíguas;
 
 o) «Janela de portabilidade», período de três horas consecutivas, durante o qual ocorre a portabilidade ou alteração de NRN, estabelecido entre as 8 e as 23 horas. Existem quatro janelas de portabilidade: das 8 às 11, das 12 às 15, das 16 às 19 e das 20 às 23 horas;
 
-p) «Multiple Subscriber Number», conjunto de números atribuídos ao mesmo ponto de terminação de rede, podendo incluir números contíguos ou não contíguos;
+p) «[nome]», conjunto de números atribuídos ao mesmo ponto de terminação de rede, podendo incluir números contíguos ou não contíguos;
 
 q) «Número não geográfico de tradução», um número do PNN que não é um número geográfico, excluindo os números móveis e nómadas, de âmbito nacional e que pode ser traduzido para um número geográfico, móvel ou nómada;
 
@@ -1015,7 +1017,7 @@ A informação deve ser remetida à ANACOM pelas empresas até ao 30.º dia de c
 
 3 - Procedimento de envio de informação à ANACOM
 
-A ANACOM fornece às empresas uma versão eletrónica do questionário para que estas remetam a informação solicitada devidamente preenchida. O reporte de informação à ANACOM deverá ser efetuado utilizando o endereço eletrónico dee.stats@anacom.pt, enquanto a ANACOM não disponibilizar uma plataforma desenvolvida para esse efeito.
+A ANACOM fornece às empresas uma versão eletrónica do questionário para que estas remetam a informação solicitada devidamente preenchida. O reporte de informação à ANACOM deverá ser efetuado utilizando o endereço eletrónico [número], enquanto a ANACOM não disponibilizar uma plataforma desenvolvida para esse efeito.
 
 ## PARTE 1
 

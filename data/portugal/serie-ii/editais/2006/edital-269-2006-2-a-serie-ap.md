@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ validation:
 
 # Edital n.º 269/2006 (2.ª série) - AP
 
-Edital n.º 269/2006 (2.ª série) - AP. - Alteração ao Regulamento do Cemitério da Freguesia da Maia. - Carlos Santos Teixeira, presidente da Junta de Freguesia da Maia, faz público que a alteração ao Regulamento do Cemitério da Freguesia da Maia, de harmonia com a deliberação da Junta de Freguesia tomada em sua reunião de 29 de Dezembro de 2005, foi submetida a apreciação pública, nos termos do disposto no artigo 118.º do Código do Procedimento Administrativo e publicada no apêndice n.º 22 ao Diário da República, 2.ª série, n.º 47, de 7 de Março de 2006.
+Edital n.º 269/2006 (2.ª série) - AP. - Alteração ao Regulamento do Cemitério da Freguesia da Maia. - [nome], presidente da Junta de Freguesia da Maia, faz público que a alteração ao Regulamento do Cemitério da Freguesia da Maia, de harmonia com a deliberação da Junta de Freguesia tomada em sua reunião de 29 de Dezembro de 2005, foi submetida a apreciação pública, nos termos do disposto no artigo 118.º do Código do Procedimento Administrativo e publicada no apêndice n.º 22 ao Diário da República, 2.ª série, n.º 47, de 7 de Março de 2006.
 
 Decorrido que foi o período de apreciação pública e contempladas as sugestões, foi o mesmo aprovado em definitivo pela Junta de Freguesia em sua reunião de 13 de Abril de 2006 e pela Assembleia de Freguesia em sua sessão ordinária de 28 de Abril de 2006.
 

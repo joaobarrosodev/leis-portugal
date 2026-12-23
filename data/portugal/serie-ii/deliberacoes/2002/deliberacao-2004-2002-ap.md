@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ Deliberação n.º 2004/2002 - AP. - Por deliberação de 22 de Agosto de 2002 d
 
 Nome ... Categoria ... C. Saúde ... Celebrado a: ... Efeitos a:
 
-Fernanda Maria Coelho Tomás ... Auxiliar de apoio e vigilância Santa Clara ... 1-6-2002 1-6-2002
+[nome] ... Auxiliar de apoio e vigilância Santa Clara ... 1-6-2002 1-6-2002
 
-Maria Lurdes Costa N. Carvalho ... Auxiliar de apoio e vigilância Santa Clara ... 1-6-2002 1-6-2002
+[nome] ... Auxiliar de apoio e vigilância Santa Clara ... 1-6-2002 1-6-2002
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

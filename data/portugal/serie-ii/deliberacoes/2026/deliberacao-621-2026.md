@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,9 +107,9 @@ A organização interna da CCDR Lisboa e Vale do Tejo, I. P, consta dos estatuto
 
 Pelo [Aviso (extrato) n.º 27443/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/27443-2025-943799431), publicado na 2.ª série do Diário da República de 3 de novembro de 2025, este Instituto abriu procedimento concursal para o cargo de direção intermédia de 2.º grau da Divisão de Administração e Recursos Humanos da Unidade de Gestão Administrativa, Financeira e de Recursos Humanos, procedimento que se encontra concluído, conforme resulta da ata de reunião do júri desse procedimento, datada de 13 de março de 2026.
 
-Nos termos e com os fundamentos constantes da ata dessa reunião, o júri do procedimento deliberou propor a este Conselho Diretivo, em observância do disposto no artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro na sua atual redação (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos), a designação da Mestre Ana Cristina Matos Azinheiro Inácio, para o cargo de direção intermédia de 2.º grau - Chefe de Divisão de Administração e Recursos Humanos da Unidade de Gestão Administrativa, Financeira e de Recursos Humanos da Unidade de Gestão Administrativa, Financeira e de Recursos Humanos, da CCDR Lisboa e Vale do Tejo, I. P.
+Nos termos e com os fundamentos constantes da ata dessa reunião, o júri do procedimento deliberou propor a este Conselho Diretivo, em observância do disposto no artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro na sua atual redação (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos), a designação da Mestre [nome], para o cargo de direção intermédia de 2.º grau - Chefe de Divisão de Administração e Recursos Humanos da Unidade de Gestão Administrativa, Financeira e de Recursos Humanos da Unidade de Gestão Administrativa, Financeira e de Recursos Humanos, da CCDR Lisboa e Vale do Tejo, I. P.
 
-O Conselho Diretivo, na posse da informação e fundamentação invocada pelo Júri do procedimento, conforme resulta da ata já mencionada, em reunião datada de 19 de maio de 2026, deliberou por unanimidade, pela designação da Mestre Ana Cristina Matos Azinheiro Inácio, para o cargo de direção intermédia de 2.º grau - Chefe de Divisão de Administração e Recursos Humanos da Unidade de Gestão Administrativa, Financeira e de Recursos Humanos da Unidade de Gestão Administrativa, Financeira e de Recursos Humanos, da CCDR Lisboa e Vale do Tejo, I. P., em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos.
+O Conselho Diretivo, na posse da informação e fundamentação invocada pelo Júri do procedimento, conforme resulta da ata já mencionada, em reunião datada de 19 de maio de 2026, deliberou por unanimidade, pela designação da Mestre [nome], para o cargo de direção intermédia de 2.º grau - Chefe de Divisão de Administração e Recursos Humanos da Unidade de Gestão Administrativa, Financeira e de Recursos Humanos da Unidade de Gestão Administrativa, Financeira e de Recursos Humanos, da CCDR Lisboa e Vale do Tejo, I. P., em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos.
 
 A presente designação é efetuada em observância do disposto no artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos).
 
@@ -117,11 +119,11 @@ A nota curricular consta em anexo.
 
 21 de maio de 2026. - O Vice-Presidente do Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, I. P., Jorge Bruno da Silva Barbosa Gaspar.
 
-Ana Cristina de Matos Azinheiro Inácio
+[nome]
 
 I - Identificação:
 
-Nome: Ana Cristina de Matos Azinheiro Inácio
+Nome: [nome]
 
 Nacionalidade: Portuguesa
 

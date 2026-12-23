@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ validation:
 
 # Portaria n.º 978/2000 (2.ª série)
 
-Portaria n.º 978/2000 (2.ª série). - Os Serviços Sociais da Guarda Nacional Republicana pretendem a cessão do imóvel denominado "antigo Posto Fiscal da Atalaia", sito na freguesia e concelho da Lourinhã, tendo em vista utilizar o mesmo para a instalação de uma estrutura de apoio social e alojamento para os beneficiários dos Serviços Sociais da Guarda Nacional Republicana.
+Portaria n.º 978/2000 (2.ª série). - Os Serviços Sociais da Guarda Nacional Republicana pretendem a cessão do imóvel denominado "antigo Posto Fiscal [nome]", sito na freguesia e concelho da Lourinhã, tendo em vista utilizar o mesmo para a instalação de uma estrutura de apoio social e alojamento para os beneficiários dos Serviços Sociais da Guarda Nacional Republicana.
 
 Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e das Finanças, o seguinte:
 
-1.º Autorizar, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, do prédio denominado "antigo Posto Fiscal da Atalaia", com a área coberta de 80 m2 e logradouro com 295 m2, inscrito na matriz predial da freguesia da Lourinhã sob o artigo 3964 e descrito na Conservatória do Registo Predial da Lourinhã sob o n.º 01079/27042000, a favor do Estado pela inscrição G1.
+1.º Autorizar, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, do prédio denominado "antigo Posto Fiscal [nome]", com a área coberta de 80 m2 e logradouro com 295 m2, inscrito na matriz predial da freguesia da Lourinhã sob o artigo [número] e descrito na Conservatória do Registo Predial da Lourinhã sob o n.º [número], a favor do Estado pela inscrição G1.
 
 2.º Reconhecer o interesse público da cessão uma vez que o imóvel se destina à instalação de uma estrutura de apoio social e alojamento para os beneficiários dos Serviços Sociais da Guarda Nacional Republicana.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -427,7 +429,7 @@ iv) Balanços e demonstrações de resultados.
 
 3 - Os beneficiários dos apoios comprometem-se a colaborar com o Município de Gouveia na participação dos eventos organizados por esta, sempre que solicitados, exceto se devidamente fundamentado.
 
-4 - Os beneficiários de apoios financeiros para a impressão de rótulos comprometem-se a incluir o símbolo Municipal "A Nossa Estrela".
+4 - Os beneficiários de apoios financeiros para a impressão de rótulos comprometem-se a incluir o símbolo Municipal "A [nome]".
 
 ###### Artigo 10.º — Pagamento dos apoios
 

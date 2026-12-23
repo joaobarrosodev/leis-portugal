@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,18 +152,18 @@ l) Lista completa da documentação apresentada.
 
 8 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Doutora Maria Ana de Carvalho Viana Baptista, presidente do conselho directivo do Instituto Superior de Engenharia de Lisboa.
+Presidente - Doutora [nome], presidente do conselho directivo do Instituto Superior de Engenharia de Lisboa.
 
 Vogais efectivos:
 
-Doutor Luís Trabucho de Campos, professor associado com agregação na Faculdade de Ciências da Universidade de Lisboa.
+Doutor [nome], professor associado com agregação na Faculdade de Ciências da Universidade de Lisboa.
 
-Doutora Adélia da Costa Sequeira dos Ramos Silva, professora associada com agregação do Instituto Superior Técnico.
+Doutora [nome], professora associada com agregação do Instituto Superior Técnico.
 
-Doutor José Rodrigues Santos de Sousa Ramos, professor associado do Instituto Superior Técnico.
+Doutor [nome], professor associado do Instituto Superior Técnico.
 
-Doutor Bento José Carrilho Miguens Louro, professor associado da Universidade Nova de Lisboa.
+Doutor [nome], professor associado da Universidade Nova de Lisboa.
 
-Doutor Ilídio Adérito Barreiros Fonseca, professor-coordenador do Instituto Superior de Engenharia do Porto.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia do Porto.
 
 25 de Julho de 2005. - A Presidente do Conselho Directivo, Maria Ana Carvalho Viana Baptista.

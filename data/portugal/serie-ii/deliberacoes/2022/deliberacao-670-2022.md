@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,9 +89,9 @@ validation:
 
 # Deliberação n.º 670/2022
 
-Nos termos do disposto no artigo 44.º, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, delego, durante as minhas faltas e impedimentos, no Chefe de Divisão de Gestão de Pessoal Pedro Filipe Puga da Fonseca Velo, as minhas competências inerentes ao cargo de diretora de serviços.
+Nos termos do disposto no artigo 44.º, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, delego, durante as minhas faltas e impedimentos, no Chefe de Divisão de Gestão de Pessoal [nome], as minhas competências inerentes ao cargo de diretora de serviços.
 
-A presente deliberação produz efeitos desde 1 de abril de 2022, ficando por este meio ratificados, nos termos do disposto no artigo 164.º do Código do Procedimento Administrativo, todos os atos praticados pelo chefe de divisão Pedro Filipe Puga da Fonseca Velo no âmbito das competências delegadas.
+A presente deliberação produz efeitos desde 1 de abril de 2022, ficando por este meio ratificados, nos termos do disposto no artigo 164.º do Código do Procedimento Administrativo, todos os atos praticados pelo chefe de divisão [nome] no âmbito das competências delegadas.
 
 13 de maio de 2022. - A Diretora de Serviços de Recursos Humanos e Logística, Ana Paula Seixas Morais.
 

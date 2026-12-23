@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +93,15 @@ Portaria n.º 536/2003 (2.ª série). - 1 - Considerando o disposto no n.º 5 do
 
 a) Imagem em marfim, cíngalo-portuguesa, datável do século XVII, representando Nossa Senhora da Conceição - a imagem apresenta-se de mãos postas e assenta sobre crescente lunar. Enverga túnica pregueada, de decote redondo e punhos decorados a azul, sob longo manto da mesma cor. Este é decorado com motivos florais esparsos, a branco e dourado, desenvolvendo-se em pregas simétricas de sentido ascensional, cingidas pelos braços. O rosto delicado da imagem é destacado por cabeleira longa, apartada a meio, apresentando vestígios de policromia. A imagem possui ainda uma base em forma de flor de lótus estilizada. Altura: 17,8 cm.
 
-Proveniente da colecção Francisco Hipólito Raposo, a imagem integra o acervo do Museu Nacional de Arte Antiga, em Lisboa;
+Proveniente da colecção [nome], a imagem integra o acervo do Museu Nacional de Arte Antiga, em Lisboa;
 
 b) Aquamanil em faiança portuguesa policroma do século XVII, representando uma sereia. De expressão facial jovem, a figura apresenta orifício bucal para verter água e longos cabelos levemente relevados e pintados. Ao pescoço, apresenta gargantilha em tons de azul e amarelo. Os braços, arqueados e apoiados sobre as ancas, seguram pela cauda dois golfinhos afrontados, destacados sobre fundo azul simulando o mar. Algas estilizadas e dispostas em círculo estabelecem a ligação entre o corpo e a cauda escamada, de barbatanas amarelas, terminando em gargalo de enchimento. A figura assenta sobre base em forma de losango e apresenta zonas intervencionadas. Altura: 27 cm.
 
-Proveniente da colecção Túlio Espanca e posteriormente integrado na colecção Francisco Hipólito Raposo, o aquamanil é propriedade da Fundação Carmona e Costa, em Lisboa;
+Proveniente da colecção [nome] e posteriormente integrado na colecção [nome], o aquamanil é propriedade da Fundação Carmona e Costa, em Lisboa;
 
-c) Cunho duplo em bronze para a placa, em biscuit, comemorativa da erecção da estátua de D. José I na Praça do Comércio, em Lisboa, em 1775. Trabalho português do século XVIII, executado no Arsenal Real do Exército. A placa original foi provavelmente modelada por Machado de Castro, o cunho foi aberto pelo notável medalhista aveirense João de Figueiredo (1725-1809), gravador de armas no Arsenal Real, e a placa de porcelana correspondente foi executada por Bartolomeu da Costa. Dimensões: 16 cmx11 cm.
+c) Cunho duplo em bronze para a placa, em biscuit, comemorativa da erecção da estátua de [nome] I na Praça do Comércio, em Lisboa, em 1775. Trabalho português do século XVIII, executado no Arsenal Real do Exército. A placa original foi provavelmente modelada por Machado de Castro, o cunho foi aberto pelo notável medalhista aveirense [nome] (1725-1809), gravador de armas no Arsenal Real, e a placa de porcelana correspondente foi executada por [nome]. Dimensões: 16 cmx11 cm.
 
-Proveniente da colecção Francisco Hipólito Raposo, o cunho duplo é actualmente propriedade do Dr. Luís Manuel Aguiar da Fonseca Alegria, residente no Porto.
+Proveniente da colecção [nome], o cunho duplo é actualmente propriedade do Dr. [nome], residente no Porto.
 
 2 - Nos termos da legislação em vigor, os bens descritos no número anterior não poderão ser alienados ou enviados para fora do País nem ser objecto de quaisquer trabalhos de conservação, reparação ou modificação sem a prévia autorização do Ministro da Cultura.
 

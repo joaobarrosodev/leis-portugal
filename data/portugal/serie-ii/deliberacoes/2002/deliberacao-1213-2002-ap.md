@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1213/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 27 de Março de 2002 e com anuência das instituições envolvidas:
 
-Maria Filomena Figueiredo Narciso, assistente hospitalar de ginecologia/obstetrícia da carreira médica hospitalar do quadro de pessoal do Hospital Nossa Senhora do Rosário - Barreiro - autorizada a requisição, pelo período de um ano, para a Maternidade do Dr. Alfredo da Costa, nos termos do artigo 27.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com efeitos a partir de 22 de Abril de 2002.
+[nome], assistente hospitalar de ginecologia/obstetrícia da carreira médica hospitalar do quadro de pessoal do Hospital Nossa Senhora do Rosário - Barreiro - autorizada a requisição, pelo período de um ano, para a Maternidade do Dr. Alfredo da Costa, nos termos do artigo 27.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com efeitos a partir de 22 de Abril de 2002.
 
 22 de Abril de 2002. - O Administrador-Delegado, Leonel Rodrigues.

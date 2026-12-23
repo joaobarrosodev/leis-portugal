@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ validation:
 
 # Regulamento n.º 696/2019
 
-Ana Lisa Rocha Moutinho, Vice-Presidente da Escola Superior de Negócios Atlântico, vem, no âmbito das suas competências, dar a conhecer o novo Regulamento dos Concursos Especiais para os cursos ministrados na Instituição, em cumprimento das alterações ao sistema de ensino superior, nomeadamente considerando a publicação do [Decreto-Lei n.º 113/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010), de 16 de julho, que veio proceder à revisão do regime jurídico dos concursos especiais de acesso e ingresso no ensino superior, nomeadamente em virtude da criação dos cursos técnicos superiores profissionais (CTeSP) regulados pelo [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937) de 18 de março, alterado pelo [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro. Considerando ainda a revogação do disposto no [Decreto-Lei n.º 393-B/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-b-1999-159115) de 2 de outubro e da [Portaria n.º 854-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/854-a-1999-281835) de 4 de outubro.
+[nome], Vice-Presidente da Escola Superior de Negócios Atlântico, vem, no âmbito das suas competências, dar a conhecer o novo Regulamento dos Concursos Especiais para os cursos ministrados na Instituição, em cumprimento das alterações ao sistema de ensino superior, nomeadamente considerando a publicação do [Decreto-Lei n.º 113/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010), de 16 de julho, que veio proceder à revisão do regime jurídico dos concursos especiais de acesso e ingresso no ensino superior, nomeadamente em virtude da criação dos cursos técnicos superiores profissionais (CTeSP) regulados pelo [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937) de 18 de março, alterado pelo [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro. Considerando ainda a revogação do disposto no [Decreto-Lei n.º 393-B/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-b-1999-159115) de 2 de outubro e da [Portaria n.º 854-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/854-a-1999-281835) de 4 de outubro.
 
 21 de novembro de 2018. - A Vice-Presidente da Escola Superior de Negócios Atlântico, Ana Lisa Rocha Moutinho.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2452768:por
 title: Declaração n.º 53/2008
 short_title: null
-summary: Punição aplicada a militar, soldado n.º 2031037 - Ruben Filipe Correia Miranda, da Brigada Fiscal da Guarda Nacional
-  Republicana
+summary: Punição aplicada a militar, soldado n.º [número] - [nome], da Brigada Fiscal da Guarda Nacional Republicana
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Declaração n.º 53/2008
 
-Por despacho de SS. Ex.ª o Ministro da Administração Interna, de 19 de Dezembro de 2007, foi punido com a pena disciplinar de seis (06) dias de suspensão, por violação do artigo 17º, n.os 2 alínea c) do RDGNR, aprovado pela lei n.º 145/99, de 1 de Setembro, o Soldado n.º 2031037, Ruben Filipe Correia Miranda, da Brigada Fiscal da Guarda Nacional Republicana.(Esta Declaração é feita nos termos do n.º 2 do artigo 36 do referido Regulamento).
+Por despacho de SS. Ex.ª o Ministro da Administração Interna, de 19 de Dezembro de 2007, foi punido com a pena disciplinar de seis (06) dias de suspensão, por violação do artigo 17º, n.os 2 alínea c) do RDGNR, aprovado pela lei n.º 145/99, de 1 de Setembro, o Soldado n.º [número], [nome], da Brigada Fiscal da Guarda Nacional Republicana.(Esta Declaração é feita nos termos do n.º 2 do artigo 36 do referido Regulamento).
 
 7 de Janeiro de 2008. - O Chefe do Estado-Maior, José Gabriel Brás Marcos, major-general.

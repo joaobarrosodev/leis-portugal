@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1030/2001 - AP. - Por deliberação do conselho de administração de 24 de Abril de 2001:
 
-Helena Fernanda Pacheco Ribeiro, enfermeira graduada do Hospital de São Bernardo, Setúbal - autorizada a cessação do regime de acumulação de funções, dezanove horas semanais, com efeitos a partir de 1 de Julho de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada do Hospital de São Bernardo, Setúbal - autorizada a cessação do regime de acumulação de funções, dezanove horas semanais, com efeitos a partir de 1 de Julho de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 4 de Maio de 2001. - O Director, Alfredo Lacerda Cabral.

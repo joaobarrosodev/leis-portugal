@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Deliberação n.º 223/2002 - AP. - Por deliberação de 30 de Outubro de 2001 d
 
 Nome ... Categoria ... Celebrado ... Período ... Data
 
-Maria Célia Santos Caetano ... de apoio e vigilância ... 17-11-2000 Seis meses ... 17-11-2001
+[nome] ... de apoio e vigilância ... 17-11-2000 Seis meses ... 17-11-2001
 
-Maria Céu Marques Janeiro ... Auxiliar de apoio e vigilância ... 17-11-2000 Seis meses ... 17-11-2001
+[nome] ... Auxiliar de apoio e vigilância ... 17-11-2000 Seis meses ... 17-11-2001
 
-Maria Leonor Toscano Milheiro Sousa ... Assistente administrativo ... -5-2000 Seis meses ... 8-5-2001
+[nome] ... Assistente administrativo ... -5-2000 Seis meses ... 8-5-2001
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

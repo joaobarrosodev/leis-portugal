@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Portaria n.º 137/2002 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que a licenciada Armanda Mendes Vieira, a exercer o cargo de chefe da Divisão de Divulgação e Controlo da Direcção de Serviços do Aprovisionamento Público da Direcção-Geral do Património, reúne as condições legais para provimento na categoria de assessor principal e requereu a criação do respectivo lugar:
+Considerando que a licenciada [nome], a exercer o cargo de chefe da Divisão de Divulgação e Controlo da Direcção de Serviços do Aprovisionamento Público da Direcção-Geral do Património, reúne as condições legais para provimento na categoria de assessor principal e requereu a criação do respectivo lugar:
 
 Manda o Governo, pelos Ministros das Finanças e da Reforma do Estado e da Administração Pública, que seja criado no quadro de pessoal da Direcção-Geral do Património, constante dos mapas anexos às Portarias n.os [8/92](https://diariodarepublica.pt/dr/detalhe/portaria/8-1992-567705), de 9 de Janeiro, e [378/99](https://diariodarepublica.pt/dr/detalhe/portaria/378-1999-321564), de 10 de Abril, um lugar de assessor principal da carreira técnica superior, a extinguir quando vagar.
 

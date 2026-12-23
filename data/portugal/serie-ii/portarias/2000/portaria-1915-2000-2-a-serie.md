@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,8 +106,8 @@ Quadro de oficiais PILAV:
 
 Tenente-coronel:
 
-MAJ PILAV Q (048213-H) Vítor César Soares Vieira - EMFA.
+MAJ PILAV Q ([número]) [nome] - EMFA.
 
-Nos termos do n.º 5 do artigo 166.º do EMFAR aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, ocupa transitoriamente a vaga de MGEN PILAV, em aberto no respectivo quadro especial pela passagem à situação de reserva do MGEN PILAV (000239-K) João Carlos da Silva Calhau, verificada em 1 de Julho de 2000. Conta a antiguidade e os efeitos administrativos desde 1 de Julho de 2000. É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
+Nos termos do n.º 5 do artigo 166.º do EMFAR aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, ocupa transitoriamente a vaga de MGEN PILAV, em aberto no respectivo quadro especial pela passagem à situação de reserva do MGEN PILAV ([número]) [nome], verificada em 1 de Julho de 2000. Conta a antiguidade e os efeitos administrativos desde 1 de Julho de 2000. É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 10 de Outubro de 2000. - O Chefe do Estado-Maior da Força Aérea, Manuel José Alvarenga de Sousa Santos, general.

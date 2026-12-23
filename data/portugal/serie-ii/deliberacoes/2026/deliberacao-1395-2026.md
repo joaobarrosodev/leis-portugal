@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1202477682:por
 title: Deliberação n.º 1395/2026
 short_title: null
-summary: Nomeação da licenciada Dália da Conceição Gralha Ribeiro em regime de substituição para o cargo de diretora da Unidade
-  de Gestão Administrativa, Financeira e de Recursos Humanos e manutenção transitória da comissão de serviço no cargo de diretora
-  da Unidade de Coordenação Territorial.
+summary: Nomeação da licenciada [nome] em regime de substituição para o cargo de diretora da Unidade de Gestão Administrativa,
+  Financeira e de Recursos Humanos e manutenção transitória da comissão de serviço no cargo de diretora da Unidade de Coordenação
+  Territorial.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 # Deliberação n.º 1395/2026
 
-Nomeação da licenciada Dália da Conceição Gralha Ribeiro em regime de substituição para o cargo de Diretora da Unidade de Gestão Administrativa, Financeira e de Recursos Humanos e manutenção transitória da comissão de serviço no cargo de Diretora da Unidade de Coordenação Territorial.
+Nomeação da licenciada [nome] em regime de substituição para o cargo de Diretora da Unidade de Gestão Administrativa, Financeira e de Recursos Humanos e manutenção transitória da comissão de serviço no cargo de Diretora da Unidade de Coordenação Territorial.
 
 Considerando que a atual titular do cargo de direção intermédia de 1.º grau da Unidade de Gestão Administrativa, Financeira e de Recursos Humanos (UGAFRH) cessou funções, por motivo de aposentação, determinando a vacatura daquele cargo;
 
@@ -96,7 +98,7 @@ Considerando que a UGAFRH constitui uma unidade orgânica nuclear de suporte à 
 
 Considerando a necessidade de garantir a prossecução regular e eficiente das atribuições legalmente cometidas à UGAFRH, assegurando a continuidade da gestão dos recursos financeiros, patrimoniais e humanos do Instituto;
 
-Considerando que a licenciada Dália da Conceição Gralha Ribeiro, atual Diretora da Unidade de Coordenação Territorial, detém reconhecida experiência profissional e competências técnicas e de gestão que evidenciam elevada aptidão para o exercício das funções inerentes ao cargo de direção intermédia de 1.º grau da UGAFRH;
+Considerando que a licenciada [nome], atual Diretora da Unidade de Coordenação Territorial, detém reconhecida experiência profissional e competências técnicas e de gestão que evidenciam elevada aptidão para o exercício das funções inerentes ao cargo de direção intermédia de 1.º grau da UGAFRH;
 
 Considerando, em particular, o seu percurso profissional em áreas de administração, gestão financeira, recursos humanos e coordenação organizacional, bem como a experiência adquirida no âmbito dos processos de integração institucional decorrentes da criação das comissões de coordenação e desenvolvimento regional enquanto institutos públicos;
 
@@ -108,7 +110,7 @@ Considerando, ainda, que a manutenção da comissão de serviço da dirigente no
 
 O Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, I. P., em reunião de 3 de novembro, ao abrigo do disposto nos artigos 27.º e 27.º-A da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, deliberou:
 
-1 - Nomear a licenciada Dália da Conceição Gralha Ribeiro, em regime de substituição, para o cargo de direção intermédia de 1.º grau da Unidade de Gestão Administrativa, Financeira e de Recursos Humanos (UGAFRH).
+1 - Nomear a licenciada [nome], em regime de substituição, para o cargo de direção intermédia de 1.º grau da Unidade de Gestão Administrativa, Financeira e de Recursos Humanos (UGAFRH).
 
 2 - Determinar que a presente nomeação produz efeitos a partir de 1 de novembro de 2026, data em que se verificou a vacatura do cargo.
 
@@ -122,12 +124,6 @@ O Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional de 
 
 Nota curricular
 
-Dália da Conceição Gralha Ribeiro.
-
-Formação Académica: Pós-Graduação em Gestão Pública, Escola Superior de Gestão e Tecnologia, Instituto Politécnico de Santarém; Licenciatura em Marketing, Escola Superior de Gestão, Hotelaria e Turismo, Universidade do Algarve; Bacharelato em Gestão, Escola Superior de Gestão, Hotelaria e Turismo, Universidade do Algarve.
-
-Percurso Profissional: Desde julho de 2025, a desempenhar funções de Diretora da Unidade de Coordenação Territorial, na Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, IP, com responsabilidade na direção e coordenação dos Serviços Sub-Regionais do Oeste, do Vale do Tejo e da Península de Setúbal, incluindo os Balcões de Proximidade, e a articulação com as Unidades Orgânicas técnicas em razão das matérias das correspondentes responsabilidades, coordenação de equipa de análise de candidaturas à reconstrução das habitações no âmbito dos prejuízos provocados pela Tempestade Kristin, coordenação de equipa de análise de candidaturas aos apoios simplificados para a recuperação das explorações agrícolas no âmbito dos prejuízos decorrentes da Tempestade Kristin; Entre março de 2024 e julho de 2025, desempenhou funções de Chefe de Divisão de Coordenação da Integração da Direção Regional de Agricultura e Pescas de Lisboa e Vale do Tejo, na Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, IP, com acompanhamento do processo de integração dos serviços quanto aos recursos humanos, administrativos, financeiros e patrimoniais, documentação, acervo arquivístico, sistemas de informação e recursos informáticos, apoio e esclarecimento aos quadros técnicos transitados, organização, gestão e operacionalidade das equipas integradas nas unidades orgânicas das áreas da agricultura e das pescas; Entre janeiro de 2016 e fevereiro de 2024 desempenhou funções de Diretora de Serviços de Administração na Direção Regional de Agricultura e Pescas de Lisboa e Vale do Tejo (DRAPLVT), com responsabilidade na direção e coordenação das atividades no âmbito do planeamento e instrumentos de gestão, recursos humanos, avaliação de desempenho, processamento de vencimentos, segurança e saúde no trabalho, assuntos jurídicos e contraordenações, recursos orçamentais e financeiros e documentos de prestação de contas, aprovisionamento e contratação pública, património móvel e imóvel, recursos informáticos, sistemas de informação e gestão documental, comunicação e imagem institucional, modernização administrativa e capacitação dos serviços; Entre outubro de 2012 e dezembro de 2015 desempenhou funções de Chefe da Divisão de Gestão Financeira e Patrimonial na Direção Regional de Agricultura e Pescas de Lisboa e Vale do Tejo (DRAPLVT), com responsabilidade no âmbito das atividades de preparação de propostas de orçamento e documentos de prestação de contas, de gestão e controlo orçamental e afetação de recursos financeiros, de aprovisionamento, controlo de existências e armazéns, de gestão, conservação e inventário do património móvel e imóvel, de cobrança e arrecadação de receitas, e de instrução de procedimentos de contratação pública; Entre agosto de 2009 e setembro de 2012 desempenhou funções de Técnica Superior na Divisão de Gestão Financeira e Patrimonial na Direção Regional de Agricultura e Pescas de Lisboa e Vale do Tejo (DRAPLVT), colaborando na preparação dos orçamentos, contas de gerência, procedimentos de contratação pública e gestão do património, sendo a interlocutora no projeto de migração para a implementação do GerFIP (POCP); Entre outubro de 2000 e julho de 2009 desempenhou funções de Técnica Superior na Divisão Financeira do Município de Olhão, assegurando apoio técnico às Repartições de Contabilidade e Orçamento e de Património e Aprovisionamento, no âmbito da preparação dos orçamentos anuais e pelas grandes opções do plano, preparação dos documentos de prestação de contas nos termos das instruções emitidas pelo Tribunal de Contas, preparação e envio da informação anual e trimestral à Direção-Geral do Orçamento e à Direção-Geral das Autarquias Locais, acompanhamento do processo de certificação legal de contas, nos termos estabelecidos na Lei das Finanças Locais, preparação e acompanhamento dos procedimentos de contratação ao abrigo do Código dos Contratos Públicos e acompanhamento do projeto de implementação do Sistema de Compras Eletrónicas para os Municípios do Algarve para os anos de 2008 e de 2009. Participou no projeto de certificação de qualidade como membro não afeto a círculos setoriais da Equipa de Qualidade e foi responsável pela implementação do Plano Oficial de Contabilidade das autarquias Locais (POCAL) e pelo acompanhamento e operacionalização do levantamento e valorização do património móvel e imóvel; Entre 1997 e 2000 ministrou formação nas áreas de Marketing, Comunicação Empresarial e Serviços, em ações promovidas pela Confederação dos Empresários do Algarve, pela INIS - Instituto de Formação e Serviços, S. A. e pela Inis Algarve, Lda. e exerceu funções como técnica de contas e consultora financeira, de que se destaca o acompanhamento de instituições sem fins lucrativos nas áreas da saúde e ação social, educação e agricultura.; Membro da Ordem dos Contabilistas Certificados.
-
-Formação Profissional: FORGEP - Programa de Formação em Gestão Pública; Diversas participações em ações, de que se destacam os temas relacionados com Código do Trabalho, Lei Geral do Trabalho em Funções Públicas e legislação complementar; Segurança e Saúde no Trabalho; SIADAP; Código do Procedimento Administrativo e Responsabilidade Civil Extracontratual do Estado; Liderança, comunicação e gestão de conflitos; Protocolo, Cibersegurança e Regime Geral de Proteção de Dados; Marketing, imagem, comunicação; POCAL, POCP, SNC e SNCAP; Orçamentos e prestação de contas; Auditoria e controlo interno; Contratação Pública e legislação complementar; Sustentabilidade Ambiental; Territórios Inteligentes, Inteligência Artificial.
+[…]
 
 320067742

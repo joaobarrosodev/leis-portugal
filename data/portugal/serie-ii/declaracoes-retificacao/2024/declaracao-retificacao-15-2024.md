@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Declaração de Retificação n.º 15/2024
 
-Por ter sido detetado um lapso na publicação do [Aviso n.º 24669/2023](https://diariodarepublica.pt/dr/detalhe/aviso/24669-2023-797150548), publicado no Diário da República, 2.ª série, n.º 243, de 19 de dezembro de 2023, referente à identificação da carreira e categoria do especialista de informática Pedro Miguel Machado Martins Daniel Gomes, informamos que onde se lê:
+Por ter sido detetado um lapso na publicação do [Aviso n.º 24669/2023](https://diariodarepublica.pt/dr/detalhe/aviso/24669-2023-797150548), publicado no Diário da República, 2.ª série, n.º 243, de 19 de dezembro de 2023, referente à identificação da carreira e categoria do especialista de informática [nome], informamos que onde se lê:
 
 | Nome | Situação anterior | Nova situação | Observações |
 | --- | --- | --- | --- |
 |  |  |  |  |
-| Pedro Miguel Machado Martins Daniel Gomes. | CTTI - Tempo indeterminado<br>Carreira e categoria - Especialista de Informática, Grau 2, Nível 1<br>Posição e nível - Nível 31-1(2 157,93 (euro)) | CTTI - Tempo indeterminado<br>Carreira e categoria - Especialista de sistemas e tecnologias de informação<br>Posição e nível - entre nível 28 e 32 (2 157,93 (euro)) | Carreira especial. |
+| [nome] | CTTI - Tempo indeterminado<br>Carreira e categoria - Especialista de Informática, Grau 2, Nível 1<br>Posição e nível - Nível 31-1(2 157,93 (euro)) | CTTI - Tempo indeterminado<br>Carreira e categoria - Especialista de sistemas e tecnologias de informação<br>Posição e nível - entre nível 28 e 32 (2 157,93 (euro)) | Carreira especial. |
 
 deve ler-se:
 
 | Nome | Situação anterior | Nova situação | Observações |
 | --- | --- | --- | --- |
 |  |  |  |  |
-| Pedro Miguel Machado Martins Daniel Gomes. | CTTI - Tempo indeterminado<br>Carreira e categoria - Especialista de informática, grau 3, nível 1<br>Posição e nível - Nível 39-1 (2 578,98 (euro)) | CTTI - Tempo indeterminado<br>Carreira e categoria - Especialista de sistemas e tecnologias de informação<br>Posição e nível - entre nível 36 e 40 (2 578,98 (euro)) | Carreira especial. |
+| [nome] | CTTI - Tempo indeterminado<br>Carreira e categoria - Especialista de informática, grau 3, nível 1<br>Posição e nível - Nível 39-1 (2 578,98 (euro)) | CTTI - Tempo indeterminado<br>Carreira e categoria - Especialista de sistemas e tecnologias de informação<br>Posição e nível - entre nível 36 e 40 (2 578,98 (euro)) | Carreira especial. |
 
 19 de dezembro de 2023. - A Chefe da Divisão de Gestão de Pessoas, Maria Margarida Ribes.
 

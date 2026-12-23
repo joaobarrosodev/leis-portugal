@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:201444732:por
 title: Declaração n.º 112/2022
 short_title: null
-summary: Cessação de comissão de serviço de Rui Álvaro Filomeno de Figueiredo Ribeiro
+summary: Cessação de comissão de serviço de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 112/2022
 
-Cessa, pelo seu termo, em 3 de outubro de 2022, a comissão de serviço de Rui Álvaro Filomeno de Figueiredo Ribeiro como secretário da CADA.
+Cessa, pelo seu termo, em 3 de outubro de 2022, a comissão de serviço de [nome] como secretário da CADA.
 
 29 de agosto de 2022. - O Presidente da CADA, Alberto Oliveira.
 

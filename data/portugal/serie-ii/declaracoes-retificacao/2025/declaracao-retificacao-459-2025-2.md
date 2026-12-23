@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 459/2025/2
 
-Consolidação definitiva da mobilidade interna na carreira e categoria da assistente operacional Maria Adelaide Araújo Santos
+Consolidação definitiva da mobilidade interna na carreira e categoria da assistente operacional [nome]
 
 Por ter sido publicado com inexatidão o [Aviso n.º 11338/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/11338-2025-916745440), no Diário da República, 2.ª série, n.º 85, de 5 de maio de 2025, retifica-se o referido aviso. Assim, onde se lê «posicionamento remuneratório detido, 1.ª posição remuneratória» deve ler-se «posicionamento remuneratório detido, 3.ª posição remuneratória».
 

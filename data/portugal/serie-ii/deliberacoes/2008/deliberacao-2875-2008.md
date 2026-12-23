@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2602501:por
 title: Deliberação n.º 2875/2008
 short_title: null
-summary: Nomeação definitiva de Armando José Dias Peixoto na categoria de operário principal da carreira de carpinteiro, do
-  grupo de pessoal operário qualificado
+summary: Nomeação definitiva de [nome] na categoria de operário principal da carreira de carpinteiro, do grupo de pessoal
+  operário qualificado
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho de Administração de 14 de Outubro de 2008:
 
-Armando José Dias Peixoto, operário da carreira de carpinteiro deste Hospital - nomeado definitivamente, precedendo concurso, na categoria de operário principal, escalão 1, índice 204, da carreira de carpinteiro, do grupo de pessoal operário qualificado, ficando exonerado do lugar que ocupa, com efeitos à data da aceitação de nomeação do novo lugar.
+[nome], operário da carreira de carpinteiro deste Hospital - nomeado definitivamente, precedendo concurso, na categoria de operário principal, escalão 1, índice 204, da carreira de carpinteiro, do grupo de pessoal operário qualificado, ficando exonerado do lugar que ocupa, com efeitos à data da aceitação de nomeação do novo lugar.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

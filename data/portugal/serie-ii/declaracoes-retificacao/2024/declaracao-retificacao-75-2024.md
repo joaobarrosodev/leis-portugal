@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Para os devidos efeitos se torna público que o [Aviso n.º 422/2024](https://di
 
 Assim, onde se lê:
 
-«Foi também autorizada a colocação em regime de mobilidade interna, na modalidade de mobilidade intercarreiras para o desempenho de funções na categoria de assistente técnico da carreira de assistente técnico, dos trabalhadores Ana Isabel Delgado de Albuquerque Pimentel, Ana Paula Santos Silva Almeida Letras, Anabela Duarte Gomes Nunes dos Santos Rangel, Carla Maria Vilarinho Moreno, Filipe José Mendes Robalo e Vanda Maria dos Santos Morgado, com efeitos a 01 de fevereiro de 2023, colocados na 2.ª posição remuneratória, nível remuneratório 8, da categoria de assistente técnico, a que corresponde o valor mensal de 908.77 euros».
+«Foi também autorizada a colocação em regime de mobilidade interna, na modalidade de mobilidade intercarreiras para o desempenho de funções na categoria de assistente técnico da carreira de assistente técnico, dos trabalhadores [nome], [nome], [nome], [nome], [nome], com efeitos a 01 de fevereiro de 2023, colocados na 2.ª posição remuneratória, nível remuneratório 8, da categoria de assistente técnico, a que corresponde o valor mensal de 908.77 euros».
 
 deve ler-se:
 
-«Foi também autorizada a colocação em regime de mobilidade interna, na modalidade de mobilidade intercarreiras para o desempenho de funções na categoria de assistente técnico da carreira de assistente técnico, dos trabalhadores Ana Isabel Delgado de Albuquerque Pimentel, Ana Paula Santos Silva Almeida Letras, Carla Maria Vilarinho Moreno, Filipe José Mendes Robalo e Vanda Maria dos Santos Morgado, com efeitos a 1 de fevereiro de 2023, colocados na 2.ª posição remuneratória, nível remuneratório 8, da categoria de assistente técnico, a que corresponde o valor mensal de 908.77 euros.
+«Foi também autorizada a colocação em regime de mobilidade interna, na modalidade de mobilidade intercarreiras para o desempenho de funções na categoria de assistente técnico da carreira de assistente técnico, dos trabalhadores [nome], [nome], [nome], [nome], com efeitos a 1 de fevereiro de 2023, colocados na 2.ª posição remuneratória, nível remuneratório 8, da categoria de assistente técnico, a que corresponde o valor mensal de 908.77 euros.
 
-Em reunião de Executivo de 27 de julho de 2023, a Junta de Freguesia de Benfica, autorizou sob proposta n.º 654/2023, a colocação em regime de mobilidade interna, na modalidade de mobilidade intercarreiras para o desempenho de funções na categoria de assistente técnico da carreira de assistente técnico, da trabalhadora Anabela Duarte Gomes Nunes dos Santos Rangel com efeitos a 1 de agosto de 2023, colocada na 2.ª posição remuneratória, nível remuneratório 8, da categoria de assistente técnico, a que corresponde o valor mensal de 908.77 euros.»
+Em reunião de Executivo de 27 de julho de 2023, a Junta de Freguesia de Benfica, autorizou sob proposta n.º 654/2023, a colocação em regime de mobilidade interna, na modalidade de mobilidade intercarreiras para o desempenho de funções na categoria de assistente técnico da carreira de assistente técnico, da trabalhadora [nome] com efeitos a 1 de agosto de 2023, colocada na 2.ª posição remuneratória, nível remuneratório 8, da categoria de assistente técnico, a que corresponde o valor mensal de 908.77 euros.»
 
 10 de janeiro de 2024. - O Presidente da Junta de Freguesia, Ricardo Marques.
 

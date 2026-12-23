@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1125207046:por
 title: Declaração de Retificação n.º 429-A/2026/2
 short_title: null
-summary: Retifica os Avisos n.os 11599-G/2026/2, 11599-J/2026/2, 11599-L/2026/2, 11599-M/2026/2, 11599-T/2026/2 e 11599-U/2026/2,
+summary: Retifica os Avisos n.os 11599-G/2026/2, 11599-J/2026/2, 11599-L/2026/2, 11599-M/[número]/2, 11599-T/2026/2 e 11599-U/2026/2,
   de 18 de maio, referentes à abertura de procedimentos concursais, com caráter urgente, para preenchimento de vários postos
   de trabalho na categoria de assistente da carreira médica, para a área hospitalar, de diversas especialidades.
 jurisdiction: portugal
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 # Declaração de Retificação n.º 429-A/2026/2
 
-Para os devidos efeitos, observado o disposto nos n.os2, 3, 4, 6 e 7 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, no uso de competência delegada pelo conselho de administração da Imprensa Nacional-Casa da Moeda, SA, em 30 de abril de 2026, e obtido parecer favorável da entidade emitente, declara-se que os Avisos n.os 11599-G/2026/2, 11599-J/2026/2, 11599-L/2026/2, 11599-M/2026/2, 11599-T/2026/2 e 11599-U/2026/2, publicados, em suplemento, no Diário da República, 2.ª série, n.º 95, de 18 de maio de 2026, referentes à abertura de procedimentos concursais, com caráter urgente, para preenchimento de vários postos de trabalho na categoria de assistente da carreira médica, para a área hospitalar, de diversas especialidades, foram publicados com uma inexatidão no texto, pelo que se procede à sua retificação, nos seguintes termos:
+Para os devidos efeitos, observado o disposto nos n.os2, 3, 4, 6 e 7 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, no uso de competência delegada pelo conselho de administração da Imprensa Nacional-Casa da Moeda, SA, em 30 de abril de 2026, e obtido parecer favorável da entidade emitente, declara-se que os Avisos n.os 11599-G/2026/2, 11599-J/2026/2, 11599-L/2026/2, 11599-M/[número]/2, 11599-T/2026/2 e 11599-U/2026/2, publicados, em suplemento, no Diário da República, 2.ª série, n.º 95, de 18 de maio de 2026, referentes à abertura de procedimentos concursais, com caráter urgente, para preenchimento de vários postos de trabalho na categoria de assistente da carreira médica, para a área hospitalar, de diversas especialidades, foram publicados com uma inexatidão no texto, pelo que se procede à sua retificação, nos seguintes termos:
 
 Onde se lê:
 

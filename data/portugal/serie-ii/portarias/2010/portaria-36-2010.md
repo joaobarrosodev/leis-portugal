@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3404605:por
 title: Portaria n.º 36/2010
 short_title: null
-summary: Promoção ao posto de ASPOF do ASPOFG TOPS 134937-G, Nélson Miguel Teixeira Lopes
+summary: Promoção ao posto de [nome] [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,12 +96,12 @@ Manda o Chefe do Estado-Maior da Força Aérea, que o militar destinado ao regim
 
 TOPS:
 
-ASPOFG TOPS 134937 G Nélson Miguel Teixeira Lopes - BA5.
+[nome] [número] G [nome] - BA5.
 
-Fica colocado na lista de antiguidade imediatamente à esquerda do ASPOF TOPS 133014-E Ana Catarina Santos Silva do CFMTFA.
+Fica colocado na lista de antiguidade imediatamente à esquerda do [nome] [número] [nome].
 
 Conta a antiguidade e os efeitos administrativos desde 31JUL09.
 
-Ministério da Defesa Nacional, 24 de Novembro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV
+Ministério da Defesa Nacional, 24 de Novembro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV
 
 202765619

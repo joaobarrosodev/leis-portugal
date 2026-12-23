@@ -4,7 +4,7 @@ id: pt:dre:3174288:por
 title: Portaria n.º 77/2014
 short_title: null
 summary: Autoriza o Organismo de Produção Artística, E.P.E. (OPART) a proceder à repartição de encargos, relativos à autoria
-  e colaboração na montagem do espetáculo "Mozart Concert Arias"
+  e colaboração na montagem do espetáculo "[nome]"
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,9 +123,9 @@ Considerando que, nos termos dos respetivos estatutos, o Organismo de Produção
 
 Considerando que, ao abrigo do referido diploma, a programação da Companhia Nacional de Bailado para o ano de 2014 foi elaborada pela sua Diretora Artística, aprovada pelo Conselho de Administração do Organismo de Produção Artística, E.P.E. e, subsequentemente, pela respetiva tutela setorial;
 
-Considerando que a Temporada da Companhia Nacional de Bailado para 2014, apresentada publicamente em 28 de outubro de 2013, prevê a realização do espetáculo "Mozart Concert Arias", entre os dias 24 de abril e 4 de maio, num total de nove apresentações no Teatro Camões;
+Considerando que a Temporada da Companhia Nacional de Bailado para 2014, apresentada publicamente em 28 de outubro de 2013, prevê a realização do espetáculo "[nome]", entre os dias 24 de abril e 4 de maio, num total de nove apresentações no [nome];
 
-Considerando que o espetáculo "Mozart Concert Arias" é uma criação da coreógrafa belga Anne Teresa De Keersmaeker, responsável pela estrutura de produção e de dança denominada "Rosas";
+Considerando que o espetáculo "[nome]" é uma criação da coreógrafa belga [nome], responsável pela estrutura de produção e de dança denominada "Rosas";
 
 Considerando que, de acordo com a calendarização estabelecida, a pré-produção do espetáculo se inicia em dezembro de 2013 e tem uma previsão de execução de sete meses, o que corresponde a uma execução financeira plurianual;
 
@@ -133,7 +135,7 @@ Nestes termos, em conformidade com o disposto no artigo 22.º do [Decreto-Lei n.
 
 ###### Artigo 1.º
 
-Fica o Organismo de Produção Artística, E.P.E. (OPART) autorizado a proceder à seguinte repartição de encargos, relativos à autoria e colaboração na montagem do espetáculo "Mozart Concert Arias", no montante de 205.000,00(euro), com IVA incluído:
+Fica o Organismo de Produção Artística, E.P.E. (OPART) autorizado a proceder à seguinte repartição de encargos, relativos à autoria e colaboração na montagem do espetáculo "[nome]", no montante de 205.000,00(euro), com IVA incluído:
 
 Em 2013 - 61.500,00(euro);
 

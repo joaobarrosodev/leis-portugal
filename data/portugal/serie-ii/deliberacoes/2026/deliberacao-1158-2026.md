@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1179330861:por
 title: Deliberação n.º 1158/2026
 short_title: null
-summary: Designa no cargo de diretor da Unidade do Emprego e Formação Profissional o licenciado Damião Elói Garrido de Castro.
+summary: Designa no cargo de diretor da Unidade do Emprego e Formação Profissional o licenciado [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,25 +104,11 @@ Considerando:
 
 Assim, ao abrigo dos artigos 4.º e 5.º dos Estatutos do Instituto do Emprego e Formação Profissional, I. P., aprovados pela [Portaria n.º 230/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), de 26 de maio, o Conselho Diretivo delibera designar, para a Delegação Regional do Norte, em regime de substituição e até à conclusão do respetivo procedimento concursal para recrutamento e provimento, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, conforme previsto no artigo 31.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, o seguinte trabalhador, que detém a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo:
 
-O licenciado, Damião Elói Garrido de Castro, no cargo de Diretor de Unidade da Unidade do Emprego e Formação Profissional, dos Serviços de Coordenação Regional, da Delegação Regional do Norte, com efeitos a 14 de setembro de 2026.
+O licenciado, [nome], no cargo de Diretor de Unidade da Unidade do Emprego e Formação Profissional, dos Serviços de Coordenação Regional, da Delegação Regional do Norte, com efeitos a 14 de setembro de 2026.
 
 Nota Curricular
 
-Damião Elói Garrido de Castro
-
-Nascido a [data].
-
-Licenciado em Gestão de Empresas pelo ISLA - Instituto Superior de Línguas e Administração e bacharel em Contabilidade e Administração pelo ISCAP - Instituto Superior de Contabilidade e Administração do Porto.
-
-Ingressou no IEFP, I. P. em 1987.
-
-No período compreendido entre 1992 até 31 de maio de 2007, exerceu as funções de Chefe de Divisão Financeira da Delegação Regional do Norte do IEFP, I. P.
-
-No período compreendido entre 1 de junho de 2007 a 28 de dezembro de 2009, exerceu as funções de Diretor de Serviços Financeiros da Delegação Regional do Norte do IEFP, I. P.
-
-De 22 de novembro de 2012 a 13 de abril de 2024 exerceu as funções de Chefe da Divisão Financeira da Direção de Serviços de Gestão da Delegação Regional do Norte do IEFP, I. P.
-
-Desde 14 de abril de 2024, até ao presente exerce as funções de Diretor de Serviços de Planeamento, Gestão e Controlo da Delegação Norte do IEFP, I. P.
+[…]
 
 2026-10-02. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

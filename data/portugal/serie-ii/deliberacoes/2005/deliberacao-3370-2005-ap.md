@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,20 +88,20 @@ Deliberação n.º 3370/2005 - AP. - Por despacho de 5 de Agosto de 2005 da voga
 
 Centro de Saúde de Amarante:
 
-Ana Maria Gonçalves Marinho - início em 7 de Junho de 2005.
+[nome] - início em 7 de Junho de 2005.
 
-António Casimiro Morais Oliveira - início em 7 de Junho de 2005.
+[nome] - início em 7 de Junho de 2005.
 
-Daniela Mafalda Carvalho Marinho Lopes - início em 14 de Junho de 2005.
+[nome] - início em 14 de Junho de 2005.
 
-Joaquim José Sanfins Heleno Santos - início em 9 de Junho de 2005.
+[nome] - início em 9 de Junho de 2005.
 
-Marta Carvalho Abreu - início em 14 de Junho de 2005.
+[nome] - início em 14 de Junho de 2005.
 
 Centro de Saúde de Campanhã:
 
-Tânia Sofia Ramos Gomes - início em 14 de Junho de 2005.
+[nome] - início em 14 de Junho de 2005.
 
-Vera Mónica Silva Assunção Ramos - início em 16 de Junho de 2005.
+[nome] - início em 16 de Junho de 2005.
 
 15 de Setembro de 2005. - Pela Coordenadora, a Directora de Serviços, M. Elisa F. S. Nata.

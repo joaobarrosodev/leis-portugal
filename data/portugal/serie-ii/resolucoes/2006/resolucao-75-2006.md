@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,9 +116,9 @@ Assim:
 
 Ao abrigo do n.º 1 do artigo 10.º dos Estatutos da CP - Caminhos de Ferro Portugueses, E. P., aprovados pelo [Decreto-Lei n.º 109/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-1977-139464), de 25 de Março, alterado pelo [Decreto-Lei n.º 116/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-1992-303221), de 20 de Junho, e nos termos das alíneas d) e g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o licenciado António Manuel Palma Ramalho do cargo de presidente do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P.
+1 - Exonerar, a seu pedido, o licenciado [nome] do cargo de presidente do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P.
 
-2 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, e para o período disponível do mandato em curso dos restantes membros do conselho de gerência, os licenciados Francisco José Cardoso dos Reis e Paulo José da Silva Magina, respectivamente, para os cargos de presidente e vogal do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P.
+2 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, e para o período disponível do mandato em curso dos restantes membros do conselho de gerência, os licenciados [nome], respectivamente, para os cargos de presidente e vogal do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P.
 
 3 - Estabelecer que a presente resolução produz efeitos a partir da data da sua aprovação.
 

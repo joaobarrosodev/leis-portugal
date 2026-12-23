@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1860480:por
 title: Declaração de Rectificação n.º 151/2010
 short_title: null
-summary: Rectifica o despacho (extracto) n.º 485/2010 - redução de uma hora semanal do Dr. Manuel João Gaspar Moradas Ferreira
+summary: Rectifica o despacho (extracto) n.º 485/2010 - redução de uma hora semanal do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 151/2010
 
-Por ter sido publicada com inexactidão a deliberação (extracto) n.º 485/2010, no Diário da República, 2.ª série, n.º 4, de 7 de Janeiro de 2010, rectifica-se que onde se lê «Por despacho da Directora Clínica do Centro Hospitalar de Lisboa Ocidental, E. P. E., 25.11.2009 - Manuel João Gaspar Moradas Ferreira, Assistente Graduado de Cirurgia Geral, autorizada a redução de uma hora do seu horário semanal (de 37 horas para 36 horas semanais), ao abrigo do n.º 10 do artigo 31.º do Decreto Lei n.º 73/90 de 6 de Março e artigo 36.º do Decreto Lei n.º 177/2009, de 04 de Agosto, com efeitos a 01 de Janeiro de 2010.» deve ler-se «Por despacho da directora clínica do Centro Hospitalar de Lisboa Ocidental, E. P. E., de 25.11.2009 - Manuel João Gaspar Moradas Ferreira, assistente graduado de cirurgia cardiotorácica, autorizada a redução de uma hora do seu horário semanal (de 37 horas para 36 horas semanais), ao abrigo do n.º 10 do artigo 31.º do Decreto Lei n.º 73/90, de 6 de Março, e do artigo 36.º do Decreto Lei n.º 177/2009, de 4 de Agosto, com efeitos a 1 de Janeiro de 2010.» (Isento de fiscalização do Tribunal de Contas.)
+Por ter sido publicada com inexactidão a deliberação (extracto) n.º 485/2010, no Diário da República, 2.ª série, n.º 4, de 7 de Janeiro de 2010, rectifica-se que onde se lê «Por despacho da Directora Clínica do Centro Hospitalar de Lisboa Ocidental, E. P. E., 25.11.2009 - [nome], Assistente Graduado de Cirurgia Geral, autorizada a redução de uma hora do seu horário semanal (de 37 horas para 36 horas semanais), ao abrigo do n.º 10 do artigo 31.º do Decreto Lei n.º 73/90 de 6 de Março e artigo 36.º do Decreto Lei n.º 177/2009, de 04 de Agosto, com efeitos a 01 de Janeiro de 2010.» deve ler-se «Por despacho da directora clínica do Centro Hospitalar de Lisboa Ocidental, E. P. E., de 25.11.2009 - [nome], assistente graduado de cirurgia cardiotorácica, autorizada a redução de uma hora do seu horário semanal (de 37 horas para 36 horas semanais), ao abrigo do n.º 10 do artigo 31.º do Decreto Lei n.º 73/90, de 6 de Março, e do artigo 36.º do Decreto Lei n.º 177/2009, de 4 de Agosto, com efeitos a 1 de Janeiro de 2010.» (Isento de fiscalização do Tribunal de Contas.)
 
 21 de Janeiro de 2010. - A Vogal Executiva do Conselho de Administração, Dr.ª Maria Celeste Silva.
 

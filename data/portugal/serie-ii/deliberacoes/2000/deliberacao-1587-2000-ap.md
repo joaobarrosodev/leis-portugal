@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1587/2000 - AP. - Por deliberação do conselho de administração deste Centro de 10 de Agosto de 2000, proferida nos termos do n.º 1 do despacho n.º 5562/2000, de 10 de Março, da Ministra da Saúde:
 
-José Manuel Vilhena Pereira da Silva, chefe de serviço de medicina interna, do quadro de pessoal, de nomeação definitiva - autorizado o gozo de licença sem vencimento de longa duração, com efeitos a partir de 10 de Agosto de 2000.
+[nome], chefe de serviço de medicina interna, do quadro de pessoal, de nomeação definitiva - autorizado o gozo de licença sem vencimento de longa duração, com efeitos a partir de 10 de Agosto de 2000.
 
 22 de Agosto de 2000. - O Presidente do Conselho de Administração, Manuel António L. da Silva.

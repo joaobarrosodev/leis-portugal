@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 2203/2009
 
-Por ter sido publicado com inexactidão no Diário da República 2.ª série n.º 114 de 16 de Junho de 2009, página 23698, o [Despacho (extracto) n.º 13854/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/13854-2009-3335830) (2.ª série) relativo ao Doutor António Carlos da Luz Correia, rectifica-se que onde se lê:
+Por ter sido publicado com inexactidão no Diário da República 2.ª série n.º 114 de 16 de Junho de 2009, página 23698, o [Despacho (extracto) n.º 13854/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/13854-2009-3335830) (2.ª série) relativo ao Doutor [nome], rectifica-se que onde se lê:
 
 "autorizado o contrato administrativo de provimento por um quinquénio"
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1934/2001 - AP. - Por deliberação de 11 de Setembro de 2001 do conselho de administração do Hospital de Garcia de Orta:
 
-Lúcia Maria Almeida Alves Gaspar, técnica profissional principal, requisitada neste Hospital - designada para exercer funções de secretariado, ao abrigo e nos termos do artigo 35.º do [Decreto-Lei n.º 248/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1985-183426), de 15 de Julho, em leitura conjugada com o n.º 4 do artigo 11.º do [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro.
+[nome], técnica profissional principal, requisitada neste Hospital - designada para exercer funções de secretariado, ao abrigo e nos termos do artigo 35.º do [Decreto-Lei n.º 248/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1985-183426), de 15 de Julho, em leitura conjugada com o n.º 4 do artigo 11.º do [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro.
 
 23 de Outubro de 2001. - A Chefe de Secção de Administração de Pessoal, Maria Carmo Martins.

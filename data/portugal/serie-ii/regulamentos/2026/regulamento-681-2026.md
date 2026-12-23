@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,7 +170,7 @@ e) No âmbito do Regime de Incentivos à Produção Audiovisual e Cinematográfi
 
 a) Os apoios concedidos por entidades privadas;
 
-b) Os apoios concedidos por fundos supranacionais com órgãos de decisão próprios e, caso sejam financiados por contribuições específicas dos Estados, sem garantia de retorno financeiro direto para os respetivos projetos nacionais, nomeadamente os apoios no âmbito de programas e fundos tais como Europa Criativa, Eurimages, Programa-piloto “Eurimages-Séries”, Ibermedia e New Dawn;
+b) Os apoios concedidos por fundos supranacionais com órgãos de decisão próprios e, caso sejam financiados por contribuições específicas dos Estados, sem garantia de retorno financeiro direto para os respetivos projetos nacionais, nomeadamente os apoios no âmbito de programas e fundos tais como Europa Criativa, Eurimages, Programa-piloto “Eurimages-Séries”, [nome];
 
 c) Os apoios concedidos por entidades estrangeiras, de qualquer tipo, a beneficiários portugueses.
 

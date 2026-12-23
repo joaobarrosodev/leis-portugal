@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,19 +91,19 @@ validation:
 
 Para conhecimento dos interessados torna-se pública a lista unitária de ordenação final devidamente homologada por Deliberação do Conselho de Administração do Centro Hospitalar do Tâmega e Sousa, E. P. E. (CHTS), de 26 de outubro 2022, do procedimento concursal de recrutamento conducente ao preenchimento de 5 postos de trabalho na categoria de enfermeiro especialista em Saúde Materna e Obstétrica, da carreira especial de enfermagem e de enfermagem do mapa de pessoal do CHTS, aberto por [Aviso n.º 12753/2022](https://diariodarepublica.pt/dr/detalhe/aviso/12753-2022-185229308), publicado no Diário da República, 2.ª série, n.º 122 de 27 de junho de 2022 e Declaração de retificação n.º 623-A/2022, publicada no Diário da República, 2.ª série, n.º 133 de 12 de julho de 2022:
 
-1.º Filipa Mota Ramos - 17,05 valores;
+1.º [nome] - 17,05 valores;
 
-2.º Magda Rocha - 14,55 valores;
+2.º [nome] - 14,55 valores;
 
-3.º Ana Rita Moura Pedrosa - 14,25 valores;
+3.º [nome] - 14,25 valores;
 
-4.º Ana Catarina Ferreira Tavares Costa Pereira - 12,60 valores;
+4.º [nome] - 12,60 valores;
 
-5.º Ana Catarina Faria Silveira Ribeiro - 11,95 valores;
+5.º [nome] - 11,95 valores;
 
-6.º Flávia Marisa da Silva Coelho - 10,50 valores;
+6.º [nome] - 10,50 valores;
 
-7.º Liliana Sofia Silva Saraiva - 9,60 valores.
+7.º [nome] - 9,60 valores.
 
 Da presente lista, cabe recurso nos termos da legislação em vigor. (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -4,8 +4,8 @@ id: pt:dre:2909522:por
 title: Resolução n.º 7/2007
 short_title: null
 summary: Nomeia a sociedade Grant Thornton & Associados, Sociedade de Revisores Oficiais de Contas, para o cargo de fiscal
-  único da PARPÚBLICA - Participações Públicas (SGPS), S. A., e a sociedade Leopoldo Alves & Associado, Sociedade de Revisores
-  Oficiais de Contas, para o cargo de fiscal único suplente
+  único da PARPÚBLICA - Participações Públicas (SGPS), S. A., e a sociedade [nome] & Associado, Sociedade de Revisores Oficiais
+  de Contas, para o cargo de fiscal único suplente
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ Assim:
 
 Ao abrigo do disposto no n.º 1 do artigo 18.º dos Estatutos da PARPÚPLICA - Participações Públicas (SGPS), S. A., aprovados pelo [Decreto-Lei n.º 209/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2000-580779), de 2 de Setembro, e no n.º 4 do artigo 15.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, e nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, dos cargos de fiscal único e de fiscal único suplente da PARPÚBLICA - Participações Públicas (SGPS), S. A., respectivamente, o licenciado José Manuel da Silva, revisor oficial de contas n.º 445, e o licenciado Manuel José Farinha Valente, revisor oficial de contas n.º 968.
+1 - Exonerar, a seu pedido, dos cargos de fiscal único e de fiscal único suplente da PARPÚBLICA - Participações Públicas (SGPS), S. A., respectivamente, o licenciado [nome], revisor oficial de contas n.º [número], e o licenciado [nome], revisor oficial de contas n.º [número].
 
-2 - Nomear para os cargos de fiscal único e de fiscal único suplente da PARPÚBLICA - Participações Públicas (SGPS), S. A., respectivamente, a sociedade Grant Thornton & Associados, Sociedade de Revisores Oficiais de Contas, representada pelo Prof. Doutor Victor Franco, revisor oficial de contas n.º 432, e a sociedade Leopoldo Alves e Associado, Sociedade de Revisores Oficiais de Contas, representada pelo licenciado Leopoldo de Assunção Dias, revisor oficial de contas n.º 319.
+2 - Nomear para os cargos de fiscal único e de fiscal único suplente da PARPÚBLICA - Participações Públicas (SGPS), S. A., respectivamente, a sociedade Grant Thornton & Associados, Sociedade de Revisores Oficiais de Contas, representada pelo Prof. [nome], revisor oficial de contas n.º [número], e a sociedade [nome], Sociedade de Revisores Oficiais de Contas, representada pelo licenciado [nome], revisor oficial de contas n.º [número].
 
 3 - Determinar que o disposto na presente resolução produz efeitos desde a data da sua aprovação.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2836384:por
 title: Resolução n.º 53/2000 (2.ª série)
 short_title: null
-summary: Reconduz no conselho de administração da Entidade Reguladora do Sector Eléctrico o Dr. Carlos Martins Robalo
+summary: Reconduz no conselho de administração da Entidade Reguladora do Sector Eléctrico o Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolveu:
 
-1 - Reconduzir no conselho de administração da Entidade Reguladora do Sector Eléctrico, como vogal, o Dr. Carlos Martins Robalo, nos termos do disposto no artigo 23.º do [Decreto-Lei n.º 187/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-1995-484669), de 27 de Julho.
+1 - Reconduzir no conselho de administração da Entidade Reguladora do Sector Eléctrico, como vogal, o Dr. [nome], nos termos do disposto no artigo 23.º do [Decreto-Lei n.º 187/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-1995-484669), de 27 de Julho.
 
 2 - A presente recondução produz efeitos a partir de 1 de Fevereiro de 2000.
 

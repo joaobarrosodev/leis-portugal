@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,7 +150,7 @@ validation:
 
 # Regulamento n.º 224/2020
 
-Dr. Carlos Alexandre Henriques Saldanha, Diretor do Departamento de Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 8 de abril de 2019.
+Dr. [nome], Diretor do Departamento de Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 8 de abril de 2019.
 
 Torna público que, a Assembleia Municipal de Elvas, em sua sessão ordinária de 28 de fevereiro de 2020, aprovou o Regulamento Municipal de Proteção de Dados do Município de Elvas oportunamente aprovado em reunião de Câmara Municipal realizada no dia 12 de fevereiro de 2020 e para os efeitos legais é feita a presente publicação do referido regulamento.
 
@@ -212,11 +214,11 @@ d) Todas as pessoas singulares que, a qualquer título, se relacionem com a Câm
 
 ###### Artigo 3.º — Responsável pelo tratamento
 
-É o Município de Elvas sito na Rua Isabel Maria Picão S/N, 7350-476 Elvas, contactável através do website http://www.cm-elvas.pt/municipio/informacoes/ ou e-mail geral@cm-elvas.pt ou telefone +351 268 639 740 ou presencialmente no horário de atendimento do Balcão Único do Município de Elvas.
+É o Município de Elvas sito na Rua Isabel Maria Picão S/N, 7350-476 Elvas, contactável através do website http://www.cm-elvas.pt/municipio/informacoes/ ou e-mail geral@cm-elvas.pt ou telefone +[número] ou presencialmente no horário de atendimento do Balcão Único do Município de Elvas.
 
 ###### Artigo 4.º — Encarregado de proteção de dados
 
-1 - Nos termos do artigo 37.º do RGPD e dos artigos 9.º e 12.º da [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de agosto, o Município de Elvas designa um encarregado de proteção de dados que pode ser contactado através do e-mail: rgpd.dpo@cm-elvas.ptrgpd.dpo@cm-elvas.ptrgpd.dpo@cm-elvas.ptrgpd.dpo@cm-elvas.ptrgpd.dpo@cm-elvas.pt.
+1 - Nos termos do artigo 37.º do RGPD e dos artigos 9.º e 12.º da [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de agosto, o Município de Elvas designa um encarregado de proteção de dados que pode ser contactado através do e-mail: rgpd.dpo@cm-elvas.ptrgpd.dpo@[número]@cm-elvas.ptrgpd.dpo@cm-elvas.pt.
 
 2 - O encarregado de proteção de dados deve ser designado com base nas suas qualificações profissionais e, em especial, nos seus conhecimentos especializados no domínio do direito nacional e europeu de proteção de dados, no conhecimento das operações de processamento realizadas, das tecnologias de informação, das práticas de segurança de dados, bem como da estrutura organizacional do Município de Elvas.
 

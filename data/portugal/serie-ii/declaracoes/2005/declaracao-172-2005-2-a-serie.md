@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +93,9 @@ Escola ... Localidade ... Valor (em euros)
 
 Direcção Regional de Educação do Norte
 
-EB 2,3 de São Roque ... Oliveira de Azeméis ... 19 910
+EB 2,3 de São Roque ... Oliveira de Azeméis ... [número]
 
-ES Soares Basto ... Oliveira de Azeméis ... 24 400
+ES [nome] ... Oliveira de Azeméis ... 24 400
 
 Direcção Regional de Educação do Centro
 
@@ -107,9 +109,9 @@ ES de Vouzela ... Vouzela ... 24 877,65
 
 Direcção Regional de Educação de Lisboa
 
-EB 2,3 Comandante Conceição Silva ... Cova da Piedade - Almada ... 20 632
+EB 2,3 Comandante [nome] ... Cova da Piedade - Almada ... [número]
 
-ES D. Luísa de Gusmão ... Lisboa ... 25 000
+ES D. [nome] ... Lisboa ... 25 000
 
 Direcção Regional de Educação do Alentejo
 

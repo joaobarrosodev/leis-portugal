@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1206964:por
 title: Portaria n.º 448/2009
 short_title: null
-summary: Promoção a major do capitão NIM 06882481, José Dinis
+summary: Promoção a major do capitão NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,12 +87,12 @@ validation:
 
 Por portaria de 27 de Novembro de 2008 de S.Exa. o general Chefe do Estado-Maior do Exército foi promovido ao posto de MAJOR, nos termos do n.º 1 do artigo 183.º e da alínea c) do artigo 216.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea c) do n.º 1 do 217.º e 240.º do referido Estatuto, o:
 
-CAP SGE 06882481 - José Armando Ramos Pessoa Dinis
+CAP SGE [número] - [nome]
 
 Este oficial conta a antiguidade do novo posto, desde 28 de Julho de 2008, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do Decreto-Lei 328/99, de 18 de Agosto.
 
 Mantém a situação de adido ao quadro pelo que nos termos do artigo 191.º do EMFAR não encerra vaga.
 
-Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do MAJ SGE 12233081 - Francisco José Gordo Gasalho Bicho.
+Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do MAJ SGE [número] - [nome].
 
 4 de Março de 2009. - O Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.

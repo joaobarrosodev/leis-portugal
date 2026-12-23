@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,9 +116,9 @@ António José Ganhão, Presidente da Câmara Municipal de Benavente, torna púb
 
 Preâmbulo
 
-O Museu Municipal de Benavente denominado Museu Municipal Dr. António Gabriel Ferreira Lourenço foi inaugurado em Julho de 1980, albergando uma vasta colecção de carácter etnográfico reunida ao longo de cerca de 40 anos por Joaquim Parracho. O desenvolvimento deste trabalho de recolha permitiu a criação de uma relação importante e duradoura entre a comunidade e o seu museu, resultando frequentes as doações particulares. Por outro lado, a recolha exaustiva de todos os objectos da vida quotidiana, familiar e de trabalho evitou o seu desaparecimento físico e, consequentemente, o esquecimento da memória colectiva.
+O Museu Municipal de Benavente denominado Museu Municipal Dr. António Gabriel Ferreira [nome] foi inaugurado em Julho de 1980, albergando uma vasta colecção de carácter etnográfico reunida ao longo de cerca de 40 anos por [nome]. O desenvolvimento deste trabalho de recolha permitiu a criação de uma relação importante e duradoura entre a comunidade e o seu museu, resultando frequentes as doações particulares. Por outro lado, a recolha exaustiva de todos os objectos da vida quotidiana, familiar e de trabalho evitou o seu desaparecimento físico e, consequentemente, o esquecimento da memória colectiva.
 
-Instalado numa antiga casa de habitação, construída no final do século XVIII pelo Capitão Colaço Lobo veio a ser adquirido pelo Dr. António Gabriel Ferreira Lourenço, em meados do século XX. Durante este período foi aqui instalado o Pensionato do Colégio de Benavente, pelo que foram realizadas algumas intervenções com o objectivo de adequar o edifício às suas novas funções. Mais tarde, o Dr. António Gabriel Ferreira Lourenço legou em testamento o edifício, condicionando a sua utilização a museu, vindo a celebrar-se a escritura em 20 de Dezembro de 1976.
+Instalado numa antiga casa de habitação, construída no final do século XVIII pelo Capitão [nome] veio a ser adquirido pelo Dr. [nome], em meados do século XX. Durante este período foi aqui instalado o Pensionato do Colégio de Benavente, pelo que foram realizadas algumas intervenções com o objectivo de adequar o edifício às suas novas funções. Mais tarde, o Dr. [nome] legou em testamento o edifício, condicionando a sua utilização a museu, vindo a celebrar-se a escritura em 20 de Dezembro de 1976.
 
 Apresentando uma tipologia habitacional típica, o edifício desenvolve-se em dois pisos e, originalmente, as dependências anexas como cavalariças e armazéns ocupariam a quase totalidade do quarteirão, agora urbano, onde se insere. De cunhais e bandas em pedra, a fachada é marcada pelo ritmo das sóbrias cantarias, o edifício orienta-se integralmente para a Rua Luís de Camões.
 
@@ -144,7 +146,7 @@ O presente regulamento é elaborado ao abrigo dos artigos 112.º e 241.º da Con
 
 ###### Artigo 2.º — Objecto e âmbito de aplicação
 
-O presente regulamento estabelece as normas e procedimentos de organização interna e funcionamento do Museu Municipal de Benavente Dr. António Gabriel Ferreira Lourenço, adiante designado abreviadamente por MMB, de acordo com a [Lei n.º 47/2004](https://diariodarepublica.pt/dr/detalhe/lei/47-2004-480516), de 19 de Agosto e em conformidade com os princípios basilares da política e do regime de protecção valorização do património cultural previstos na [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro.
+O presente regulamento estabelece as normas e procedimentos de organização interna e funcionamento do Museu Municipal de Benavente Dr. [nome], adiante designado abreviadamente por MMB, de acordo com a [Lei n.º 47/2004](https://diariodarepublica.pt/dr/detalhe/lei/47-2004-480516), de 19 de Agosto e em conformidade com os princípios basilares da política e do regime de protecção valorização do património cultural previstos na [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro.
 
 ###### Artigo 3.º — Natureza e localização
 
@@ -696,7 +698,7 @@ O presente Regulamento entra em vigor no 15.º dia após a sua publicação no D
 
 ## ANEXO II — Política de Incorporações
 
-Entidade: Museu Municipal de Benavente, Dr. António Gabriel Ferreira Lourenço (MMB)
+Entidade: Museu Municipal de Benavente, Dr. [nome] (MMB)
 
 Tutela: Município de Benavente
 
@@ -704,7 +706,7 @@ Introdução
 
 1 - O Museu Municipal de Benavente, breve historial
 
-O Museu Municipal de Benavente, denominado Museu Municipal Dr. António Gabriel Ferreira Lourenço (MMB), foi inaugurado em Julho de 1980, albergando uma vasta colecção de carácter etnográfico reunida ao longo de cerca de 40 anos pelo Sr. Joaquim Parracho. O desenvolvimento deste trabalho de recolha permitiu a criação de uma relação importante e duradoura entre a comunidade e o seu museu, resultando frequentes as doações particulares. Por outro lado, a recolha exaustiva de todos os objectos da vida quotidiana, familiar e de trabalho, evitou o seu desaparecimento físico e, consequentemente, o esquecimento da memória colectiva.
+O Museu Municipal de Benavente, denominado Museu Municipal Dr. António Gabriel Ferreira [nome] (MMB), foi inaugurado em Julho de 1980, albergando uma vasta colecção de carácter etnográfico reunida ao longo de cerca de 40 anos pelo Sr. [nome]. O desenvolvimento deste trabalho de recolha permitiu a criação de uma relação importante e duradoura entre a comunidade e o seu museu, resultando frequentes as doações particulares. Por outro lado, a recolha exaustiva de todos os objectos da vida quotidiana, familiar e de trabalho, evitou o seu desaparecimento físico e, consequentemente, o esquecimento da memória colectiva.
 
 O projecto para a criação deste Museu resultou, assim, de um conjunto de factores que em articulação permitiram reunir uma equipa técnica para a sua coordenação efectiva, um edifício para a instalação da estrutura e uma doação notável, quer na quantidade de materiais, quer no próprio valor patrimonial.
 
@@ -742,7 +744,7 @@ Todos estes quadros se completam com a introdução do traje que constitui uma v
 
 Em paralelo, possuímos uma importante colecção de fotografia composta pelas mais variadas temáticas que vão de ambientes familiares de festa ou trabalho, a retratos de crianças, flagrantes da velhice, instantes do dia-a-dia ou de locais entretanto desaparecidos. A fotografia tem-se revelado uma ajuda importante, podendo constituir o objecto central de exposições ou o elemento que melhor concorre para a reconstituição de ambientes e visualização de situações.
 
-A parte mais representativa deste acervo foi reunida durante cerca de 40 anos por Joaquim Parracho e doada à Câmara Municipal de Benavente com o objectivo de criação de um Museu, em 1979.
+A parte mais representativa deste acervo foi reunida durante cerca de 40 anos por [nome] e doada à Câmara Municipal de Benavente com o objectivo de criação de um Museu, em 1979.
 
 4 - Domínio público das colecções
 
@@ -870,7 +872,7 @@ O acervo do MMB encontra-se exposto e depositado no edifício sede, situado na R
 
 Normas e Procedimentos de Conservação Preventiva
 
-Entidade: Museu Municipal de Benavente, Dr. António Gabriel Ferreira Lourenço (MMB)
+Entidade: Museu Municipal de Benavente, Dr. [nome] (MMB)
 
 Tutela: Município de Benavente
 
@@ -880,7 +882,7 @@ I - O Edifício
 
 O Museu Municipal encontra-se instalado numa antiga casa nobre, construída nos finais do século XVIII, no local então conhecido como os arrabaldes da vila.
 
-O edifício manteve-se como casa de habitação até meados do século XX, quando foi adquirido pelo Dr. António Gabriel Ferreira Lourenço e transformado em Pensionato do Colégio de Benavente.
+O edifício manteve-se como casa de habitação até meados do século XX, quando foi adquirido pelo Dr. [nome] e transformado em Pensionato do Colégio de Benavente.
 
 Apresentando uma tipologia habitacional típica, o edifício desenvolve-se em dois pisos e, originalmente as dependências anexas como cavalariças e armazéns ocupariam a quase totalidade do quarteirão, agora urbano, onde se insere. De cunhais e bandas em pedra, a fachada é marcada pelo ritmo das sóbrias cantarias, o edifício orienta-se integralmente para a Rua Luís de Camões.
 
@@ -912,7 +914,7 @@ Até ao momento, foram realizadas diversas intervenções que visaram, fundament
 
 2 - Das colecções
 
-O acervo do MMB é constituído na sua grande parte pelas colecções doadas por Joaquim Parracho e por um vasto conjunto de bens culturais incorporados pelo próprio Museu, doados por particulares.
+O acervo do MMB é constituído na sua grande parte pelas colecções doadas por [nome] e por um vasto conjunto de bens culturais incorporados pelo próprio Museu, doados por particulares.
 
 A inventariação das colecções é feita de acordo com as normas de inventário definidas pelo Instituto Português de Museus, tendo como suporte informático o programa Inarte.
 

@@ -4,8 +4,7 @@ id: pt:dre:3083732:por
 title: Declaração de Rectificação n.º 1729/2009
 short_title: null
 summary: Rectifica a deliberação (extracto) n.º 1706/2009, publicada no Diário da República, 2.ª série, n.º 116, de 18 de
-  Junho de 2009, referente à categoria da técnica Leonor Silva Campos, do mapa de pessoal do Centro Hospitalar de Setúbal,
-  E. P. E.
+  Junho de 2009, referente à categoria da técnica [nome], do mapa de pessoal do Centro Hospitalar de Setúbal, E. P. E.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1729/2009
 
-Por ter sido publicada com inexactidão a deliberação (extracto) n.º 1706/2009, no Diário da República, 2.ª série, n.º 116, de 18 de Junho de 2009, a p. 24161, referente ao concurso interno condicionado da Técnica de Diagnostico e Terapêutica, Leonor Silva Campos, do mapa de pessoal do Centro Hospitalar de Setúbal, E. P. E., rectifica-se onde se lê «de técnico especialista de Cardiopneumologia da Carreira Técnica de Diagnostico e Terapêutica», deve ler-se «de técnico principal de Cardiopneumologia da Carreira Técnica de Diagnostico e Terapêutica».
+Por ter sido publicada com inexactidão a deliberação (extracto) n.º 1706/2009, no Diário da República, 2.ª série, n.º 116, de 18 de Junho de 2009, a p. [número], referente ao concurso interno condicionado da Técnica de Diagnostico e Terapêutica, [nome], do mapa de pessoal do Centro Hospitalar de Setúbal, E. P. E., rectifica-se onde se lê «de técnico especialista de Cardiopneumologia da Carreira Técnica de Diagnostico e Terapêutica», deve ler-se «de técnico principal de Cardiopneumologia da Carreira Técnica de Diagnostico e Terapêutica».
 
 15 de Julho de 2009. - O Presidente do Conselho de Administração, Alfredo Lacerda Cabral.
 

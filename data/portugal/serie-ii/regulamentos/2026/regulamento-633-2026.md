@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ Neste enquadramento, e em consonância com as medidas excecionais previstas na l
 
 Partindo desta premissa e ao abrigo de competência própria prevista no artigo 241.º da Constituição da República Portuguesa, e no artigo 16.º, alínea h) da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro (Regime Jurídico das Autarquias Locais), bem como do disposto no [Decreto-Lei n.º 98-A/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-a-2025-933044064), de 24 de agosto, é elaborado o presente regulamento.
 
-O presente regulamento visa, assim, estabelecer um regime claro, transparente e equitativo de comparticipação financeira para a aquisição de castanheiros. Esta medida procura promover a recuperação produtiva dos terrenos sinistrados, restabelecer o potencial agrícola local e assegurar a continuidade da atividade dos pequenos e médios agricultores da freguesia. Para garantir a qualidade das árvores de fruto e, simultaneamente, apoiar uma entidade local credenciada, o apoio será majorado no caso dos agricultores que comprarem as árvores na Cooperativa Agrícola de Penela da Beira, contribuindo para o seu fortalecimento e para o desenvolvimento sustentável da economia agrícola da região.
+O presente regulamento visa, assim, estabelecer um regime claro, transparente e equitativo de comparticipação financeira para a aquisição de castanheiros. Esta medida procura promover a recuperação produtiva dos terrenos sinistrados, restabelecer o potencial agrícola local e assegurar a continuidade da atividade dos pequenos e médios agricultores da freguesia. Para garantir a qualidade das árvores de fruto e, simultaneamente, apoiar uma entidade local credenciada, o apoio será majorado no caso dos agricultores que comprarem as árvores na Cooperativa Agrícola de [nome], contribuindo para o seu fortalecimento e para o desenvolvimento sustentável da economia agrícola da região.
 
 ### CAPÍTULO I — DISPOSIÇÕES GERAIS
 
@@ -168,7 +170,7 @@ g) A fatura da compra dos castanheiros ter data de emissão posterior a 01 de no
 
 1 - É fixado um apoio de natureza pecuniária a fundo perdido, destinado a agricultores com coleta aberta e explorações agrícolas afetadas pelos incêndios rurais;
 
-2 - O valor do apoio é de 100 % das despesas elegíveis, até ao máximo de 200€ por agricultor. No caso de os agricultores terem adquirido os castanheiros na Cooperativa Agrícola de Penela da Beira, terão direito um valor total máximo de 250€ por agricultor.
+2 - O valor do apoio é de 100 % das despesas elegíveis, até ao máximo de 200€ por agricultor. No caso de os agricultores terem adquirido os castanheiros na Cooperativa Agrícola de [nome], terão direito um valor total máximo de 250€ por agricultor.
 
 3 - O pagamento do apoio está condicionado à apresentação de:
 

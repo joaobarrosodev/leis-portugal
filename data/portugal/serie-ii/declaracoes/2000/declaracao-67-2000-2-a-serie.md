@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ validation:
 
 Declaração n.º 67/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 17 de Novembro de 1999, a pedido da Câmara Municipal de Cinfães, declarou a utilidade pública e atribuiu carácter urgente à expropriação de cinco parcelas de terreno com a área de total de 1355 m2, identificadas nas plantas anexas e que a seguir se descrevem:
 
-Parcela n.º 43A - com a área de 44 m2, pertencente a Manuel Ferreira Correia, a destacar do prédio rústico denominado "Carreiras" ou "Macieira", a confrontar a norte com caminho, a nascente com herdeiros de Afonso Cardoso e a sul e poente com Augusto Silva, inscrito na matriz predial rústica sob o artigo 353 da freguesia de Cinfães e não descrito na Conservatória do Registo Predial de Cinfães;
+Parcela n.º 43A - com a área de 44 m2, pertencente a [nome], a destacar do prédio rústico denominado "Carreiras" ou "Macieira", a confrontar a norte com caminho, a nascente com herdeiros de [nome] e a sul e poente com [nome], inscrito na matriz predial rústica sob o artigo [número] da freguesia de Cinfães e não descrito na Conservatória do Registo Predial de Cinfães;
 
-Parcela n.º 43B - com a área de 707 m2, pertencente a Manuel Ferreira Correia, a destacar do prédio rústico denominado "Várzea", a confrontar a norte com Manuel Cardoso, a nascente com P.. Manuel Resende, a sul com Domingos Ferreira e a poente com estrada municipal, inscrito na matriz predial rústica sob o artigo 403 da freguesia de Cinfães e não descrito na Conservatória do Registo Predial de Cinfães;
+Parcela n.º 43B - com a área de 707 m2, pertencente a [nome], a destacar do prédio rústico denominado "Várzea", a confrontar a norte com [nome], a nascente com P.. [nome], a sul com [nome] e a poente com estrada municipal, inscrito na matriz predial rústica sob o artigo [número] da freguesia de Cinfães e não descrito na Conservatória do Registo Predial de Cinfães;
 
-Parcela n.º 50A - com a área de 303 m2, pertencente a Maria Ferreira Correia, a destacar do prédio rústico denominado "Campo Dianteiro", a confrontar a norte com estrada municipal, a nascente com José Manuel Cardoso e a sul e poente com Serafim Pereira Correia, inscrito na matriz predial rústica sob o artigo 3083 da freguesia de São Cristóvão e não descrito na Conservatória do Registo Predial de Cinfães;
+Parcela n.º 50A - com a área de 303 m2, pertencente a [nome], a destacar do prédio rústico denominado "Campo Dianteiro", a confrontar a norte com estrada municipal, a nascente com [nome] e a sul e poente com [nome], inscrito na matriz predial rústica sob o artigo [número] da freguesia de São Cristóvão e não descrito na Conservatória do Registo Predial de Cinfães;
 
-Parcela n.º 50B - com a área de 56 m2, pertencente a Maria Ferreira Correia, a destacar do prédio rústico denominado "Campo Dianteiro", a confrontar a norte e poente com caminho, a nascente com Manuel Rodrigues e a sul com Florentino Caldeira e estrada municipal, inscrito na matriz predial rústica sob o artigo 3094 da freguesia de São Cristóvão e não descrito na Conservatória do Registo Predial de Cinfães;
+Parcela n.º 50B - com a área de 56 m2, pertencente a [nome], a destacar do prédio rústico denominado "Campo Dianteiro", a confrontar a norte e poente com caminho, a nascente com [nome] e a sul com [nome] e estrada municipal, inscrito na matriz predial rústica sob o artigo [número] da freguesia de São Cristóvão e não descrito na Conservatória do Registo Predial de Cinfães;
 
-Parcela n.º 50C - com a área de 245 m2, pertencente a Maria Ferreira Correia, a destacar do prédio rústico denominado "Campo Dianteiro", a confrontar a norte e poente com caminho, a nascente com Manuel Rodrigues e a sul com Florentino Caldeira e estrada municipal, inscrito na matriz predial rústica sob o artigo 3094 da freguesia de São Cristóvão e não descrito na Conservatória do Registo Predial de Cinfães.
+Parcela n.º 50C - com a área de 245 m2, pertencente a [nome], a destacar do prédio rústico denominado "Campo Dianteiro", a confrontar a norte e poente com caminho, a nascente com [nome] e a sul com [nome] e estrada municipal, inscrito na matriz predial rústica sob o artigo [número] da freguesia de São Cristóvão e não descrito na Conservatória do Registo Predial de Cinfães.
 
 A expropriação destina-se à execução da obra de rectificação e pavimentação da estrada municipal entre Cinfães e Ervilhais.
 

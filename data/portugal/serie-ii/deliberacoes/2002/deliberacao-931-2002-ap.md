@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 931/2002 - AP. - Por deliberação de 6 de Março de 2002, do conselho de administração da Administração Regional de Saúde do Centro:
 
-João Augusto Jorge Mendes, assistente graduado da carreira médica de clínica geral, pertencente ao quadro de pessoal do Centro de Saúde de Cantanhede, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, publicada no Diário da República, 1.ª série-B, n.º 302, de 31 de Dezembro de 1996 - autorizada a licença sem vencimento de longa duração, com efeitos a 1 de Abril de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduado da carreira médica de clínica geral, pertencente ao quadro de pessoal do Centro de Saúde de Cantanhede, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, publicada no Diário da República, 1.ª série-B, n.º 302, de 31 de Dezembro de 1996 - autorizada a licença sem vencimento de longa duração, com efeitos a 1 de Abril de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 20 de Março de 2002. - A Directora de Serviços, Adelaide Maria Carvalho China.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1758,7 +1760,7 @@ b) A avaliação deve constar de uma verificação visual, seguindo o método de
 
 c) Deve ser apresentada sob a forma de relatório escrito, acompanhado de ficheiro informático a introduzir na plataforma informática.
 
-8.1.1 - Avaliação visual da árvore (Visual Treme Acesamente - VTA)
+8.1.1 - Avaliação visual da árvore (Visual [nome] - VTA)
 
 Trata-se do método mais antigo e simples para proceder à avaliação dos exemplares. Com conhecimentos adequados, esta avaliação permite analisar danos ou defeitos estruturais, a presença de pragas e ou doenças (tanto nas folhas como no tronco) e, em alguns casos, a análise do sistema radicular.
 

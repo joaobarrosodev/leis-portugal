@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Considerando que o Município de Arcos de Valdevez, empenhado na maior eficácia
 
 Procede-se no presente ACEP à adoção do regime semanal do período normal de trabalho de 35 horas, o qual será a modalidade típica, em substituição do período normal de trabalho de 40 horas, sem prejuízo da possibilidade de recurso a tempos médios de trabalho, em situações ocasionais, devidamente fundamentados e limitados no tempo.
 
-Neste sentido, é estabelecido o presente Acordo Coletivo de Empregador Público, entre o Município de Arcos de Valdevez, representado pelo Presidente da Câmara Municipal, Dr. João Manuel do Amaral Esteves, e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, neste ato representado por Ludovina Maria Gomes de Sousa, e José Manuel da Costa Pereira, membros da Direção Nacional, na qualidade de Mandatários.
+Neste sentido, é estabelecido o presente Acordo Coletivo de Empregador Público, entre o Município de Arcos de Valdevez, representado pelo Presidente da Câmara Municipal, Dr. João Manuel do Amaral Esteves, e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, neste ato representado por [nome], e [nome], membros da Direção Nacional, na qualidade de Mandatários.
 
 O presente ACEP substitui o [Acordo Coletivo de Trabalho n.º 218/2016](https://diariodarepublica.pt/dr/detalhe/acordo-coletivo-trabalho/218-2016-73752554), publicado no Diário da República, 2.ª série, n.º 42, de 1 de março de 2016, para o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins.
 
@@ -910,9 +912,9 @@ Pela associação sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Ludovina Maria Gomes de Sousa, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de janeiro de 2014.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de janeiro de 2014.
 
-José Manuel da Costa Pereira, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de janeiro de 2014;
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de janeiro de 2014;
 
 Depositado em 9 de novembro de 2018, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 158/2018, a fls. 95 do Livro n.º 2.
 

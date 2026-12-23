@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de oficiais MED:
 
 Coronel:
 
-TCOR MED ADCN 018585-L, Jorge António Carias de Matos Calhas - DS.
+TCOR MED ADCN [número], [nome] - DS.
 
-TCOR MED Q 018584-B, Fernando Alberto Mendonça Costa da Cruz - DS.
+TCOR MED Q [número], [nome] - DS.
 
-TCOR MED Q 018588-E, João Pedro Azevedo de Oliveira - HFA.
+TCOR MED Q [número], [nome] - HFA.
 
-O primeiro destes oficiais continua na situação de adido, nos termos do artigo 192.º do EMFAR, o segundo preenche a vaga em aberto no respectivo quadro especial, pela passagem à situação de adido do COR MED 020868-L, Gabriel Arcanjo Branco de Olim, verificada em 18 de Outubro de 1999, e o terceiro preenche a vaga do mesmo quadro verificada em 31 de Janeiro de 2000, pela passagem à situação de reserva do COR MED 017010-A, João Carlos dos Santos Banazol.
+O primeiro destes oficiais continua na situação de adido, nos termos do artigo 192.º do EMFAR, o segundo preenche a vaga em aberto no respectivo quadro especial, pela passagem à situação de adido do COR MED [número], [nome], verificada em 18 de Outubro de 1999, e o terceiro preenche a vaga do mesmo quadro verificada em 31 de Janeiro de 2000, pela passagem à situação de reserva do COR MED [número], [nome].
 
 Os dois primeiros contam a antiguidade e os efeitos administrativos desde 18 de Outubro de 1999 e o terceiro desde 31 de Janeiro de 2000.
 

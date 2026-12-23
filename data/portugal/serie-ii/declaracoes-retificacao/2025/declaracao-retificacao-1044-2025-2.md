@@ -4,7 +4,7 @@ id: pt:dre:946150732:por
 title: Declaração de Retificação n.º 1044/2025/2
 short_title: null
 summary: Declara sem efeito o Despacho (extrato) n.º 10533/2025, de 5 de setembro, referente à celebração de contrato de trabalho
-  em funções públicas a termo resolutivo certo, na carreira/categoria de técnico superior, com Rafaela Pinto Marimon.
+  em funções públicas a termo resolutivo certo, na carreira/categoria de técnico superior, com [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração de Retificação n.º 1044/2025/2
 
-Para os devidos efeitos, observado o disposto nos n.os2, 5, 6 e 7 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, no uso de competência delegada pelo conselho de administração da Imprensa Nacional-Casa da Moeda, SA, em 1 de março de 2025, e obtido parecer favorável da entidade emitente, declara-se sem efeito o [Despacho (extrato) n.º 10533/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/10533-2025-934179821), publicado no Diário da República, 2.ª série, n.º 171, de 5 de setembro de 2025, referente à celebração de contrato de trabalho em funções públicas a termo resolutivo certo, na carreira/categoria de técnico superior, com Rafaela Pinto Marimon, decorrente de ter sido publicado em duplicado o teor deste ato.
+Para os devidos efeitos, observado o disposto nos n.os2, 5, 6 e 7 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, no uso de competência delegada pelo conselho de administração da Imprensa Nacional-Casa da Moeda, SA, em 1 de março de 2025, e obtido parecer favorável da entidade emitente, declara-se sem efeito o [Despacho (extrato) n.º 10533/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/10533-2025-934179821), publicado no Diário da República, 2.ª série, n.º 171, de 5 de setembro de 2025, referente à celebração de contrato de trabalho em funções públicas a termo resolutivo certo, na carreira/categoria de técnico superior, com [nome], decorrente de ter sido publicado em duplicado o teor deste ato.
 
 10 de novembro de 2025. - O Diretor da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, SA, Bruno Pereira.
 

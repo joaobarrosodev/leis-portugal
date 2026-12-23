@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ Onde se lê:
 
 «[...]
 
-2.º Vogal Suplente: Fátima Akbarali Ismail - Assistente Graduada, da Unidade Local de Saúde de Santa Maria, E. P. E.»
+2.º Vogal Suplente: [nome] - Assistente Graduada, da Unidade Local de Saúde de Santa Maria, E. P. E.»
 
 deve ler-se:
 
 «[...]
 
-2.º Vogal Suplente: Helena Sara Akbarali Ismail - Assistente Graduada, da Unidade Local de Saúde de Santa Maria, E. P. E.»
+2.º Vogal Suplente: [nome] - Assistente Graduada, da Unidade Local de Saúde de Santa Maria, E. P. E.»
 
 1 de junho de 2026. - A Diretora Interina do Serviço de Recursos Humanos, Sónia Cláudia Pinheiro da Silva Alho Matias.
 

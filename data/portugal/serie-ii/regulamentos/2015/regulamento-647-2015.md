@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -159,7 +161,7 @@ Anos letivos seguintes, atribuição de apoio a cinco estudantes finalistas, cin
 
 ###### Artigo 3.º — Financiamento
 
-A BBE terá financiamento assegurado pela sociedade comercial Blandy, SGPS Lda.
+A BBE terá financiamento assegurado pela sociedade comercial Blandy, [nome].
 
 ###### Artigo 4.º — Bolsa de estudo
 
@@ -219,7 +221,7 @@ g) Declaração emitida pelas Finanças e Segurança Social em como o estudante 
 
 1 - A competência de atribuição dos apoios é de Comissão para tanto designada pelo Reitor da UMa.
 
-2 - A comissão é composta por três membros, dois dos quais designados pelo Reitor e um pela sociedade comercial "Blandy, SGPS Lda.".
+2 - A comissão é composta por três membros, dois dos quais designados pelo Reitor e um pela sociedade comercial "Blandy, [nome].".
 
 ###### Artigo 8.º — Indeferimento das candidaturas
 
@@ -247,7 +249,7 @@ c) A entrega de candidatura fora do prazo, nos termos do n.º 1 do Artigo 6.º
 
 ###### Artigo 11.º — Pagamento do apoio
 
-O pagamento dos apoios concedidos ocorrerá de forma direta ao estudante, pelos SASUMa, após receção do apoio pela Blandy, SGPS Lda., e da assinatura do termo de aceitação do apoio pelo estudante abrangido.
+O pagamento dos apoios concedidos ocorrerá de forma direta ao estudante, pelos SASUMa, após receção do apoio pela Blandy, [nome]., e da assinatura do termo de aceitação do apoio pelo estudante abrangido.
 
 ###### Artigo 12.º — Publicitação
 
@@ -265,7 +267,7 @@ Todos os casos omissos são decididos por despacho do Reitor da UMa, ouvidos os 
 
 ###### Artigo 15.º — Vigência
 
-O presente regulamento é aplicável desde o ano letivo de 2014/2015 até ao ano letivo 2016/2017, sendo aplicável a anos letivos seguintes, na medida em que seja anualmente renovado o protocolo entre a UMa, SASUMa e a Blandy, SGPS Lda.
+O presente regulamento é aplicável desde o ano letivo de 2014/2015 até ao ano letivo 2016/2017, sendo aplicável a anos letivos seguintes, na medida em que seja anualmente renovado o protocolo entre a UMa, SASUMa e a Blandy, [nome].
 
 ###### Artigo 15.º — Entrada em vigor
 

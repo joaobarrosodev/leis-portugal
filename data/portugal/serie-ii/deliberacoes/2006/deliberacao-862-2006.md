@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 862/2006
 
-Deliberação n.º 862/2006. - A firma Merck Sharp & Dohme, Lda., titular da autorização de introdução no mercado (AIM) do medicamento Mefoxin IV, Pó e Solvente para Solução Injectável, 1000 mg/10 ml, concedida em 16 de Março de 1977, consubstanciada na autorização com os registos n.os 4586889 e 8456707, requereu ao INFARMED a revogação da mesma, conforme ofício de 29 de Abril de 2006.
+Deliberação n.º 862/2006. - A firma [nome] & Dohme, Lda., titular da autorização de introdução no mercado (AIM) do medicamento Mefoxin IV, Pó e Solvente para Solução Injectável, 1000 mg/10 ml, concedida em 16 de Março de 1977, consubstanciada na autorização com os registos n.os 4586889 e 8456707, requereu ao INFARMED a revogação da mesma, conforme ofício de 29 de Abril de 2006.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento supramencionado e anular os respectivos registos no INFARMED.
 

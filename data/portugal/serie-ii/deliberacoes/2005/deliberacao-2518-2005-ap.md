@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2518/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 19 de Maio de 2005:
 
-Olívia Fernanda Estácio Araújo Rodrigues, auxiliar de apoio e vigilância - autorizada a ratificação do contrato de trabalho a termo certo, celebrado por um período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde de Bragança, no Centro de Saúde de Freixo de Espada à Cinta, com início a 2 de Março de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de apoio e vigilância - autorizada a ratificação do contrato de trabalho a termo certo, celebrado por um período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde de Bragança, no Centro de Saúde de Freixo de Espada à Cinta, com início a 2 de Março de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 13 de Junho de 2005. - O Coordenador, A. Manuel Subtil.

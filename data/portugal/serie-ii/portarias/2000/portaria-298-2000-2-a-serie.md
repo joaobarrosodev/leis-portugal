@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 298/2000 (2.ª série)
 
-Portaria n.º 298/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas dos artigos 236.º e 237.º e do n.º 2 do 233.º, todos do CJM, nomear o COR INF NIM 04975065, Adelino Nunes de Matos, juiz do TMT de Coimbra. Inicia o biénio em 1 de Fevereiro de 2000 e termina a 31 de Janeiro de 2002.
+Portaria n.º 298/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas dos artigos 236.º e 237.º e do n.º 2 do 233.º, todos do CJM, nomear o COR INF NIM [número], [nome], juiz do TMT de Coimbra. Inicia o biénio em 1 de Fevereiro de 2000 e termina a 31 de Janeiro de 2002.
 
 31 de Janeiro de 2000. - O Chefe do Estado-Maior do Exército, António Eduardo Queiroz Martins Barrento, general.

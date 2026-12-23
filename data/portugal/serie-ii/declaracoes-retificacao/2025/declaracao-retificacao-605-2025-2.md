@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,35 +92,35 @@ Considerando que o [Aviso n.º 2811/2025/2](https://diariodarepublica.pt/dr/deta
 
 Assim, no n.º 12 do [Aviso n.º 2811/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/2811-2025-905459926), de 30 de janeiro, na composição do júri, onde se lê:
 
-«Doutora Margarita Dìaz-Andreu Garcia, Investigadora-coordenadora ICREA-Catalan Institute for Research and Advanced Studies, Espanha;
+«Doutora [nome], Investigadora-coordenadora ICREA-Catalan Institute for Research and Advanced Studies, Espanha;
 
-Doutora Eugénia Cunha, Professora Catedrática da Universidade de Coimbra;
+Doutora [nome], Professora Catedrática da Universidade de Coimbra;
 
-Doutora Maria Manuela de Medeiros Lima, Professora Catedrática da Universidade dos Açores;
+Doutora [nome], Professora Catedrática da Universidade dos Açores;
 
-Doutora Ana Maria Silva, Professora Associada da Universidade de Coimbra;
+Doutora [nome], Professora Associada da Universidade de Coimbra;
 
-Doutora Alexandra Patrícia Lopes Esteves, Professora Associada da Universidade do Minho;
+Doutora [nome], Professora Associada da Universidade do Minho;
 
-Doutora Susana Trovão, Professora Catedrática da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa;
+Doutora [nome], Professora Catedrática da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa;
 
-Doutor Francisco José Santiago Fernandes Amado Caramelo, Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa.»
+Doutor [nome], Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa.»
 
 deve ler-se:
 
-«Doutora Margarita Dìaz-Andreu Garcia, Professora Investigadora do ICREA-Catalan Institute for Research and Advanced Studies da Universidade de Barcelona;
+«Doutora [nome], Professora Investigadora do ICREA-Catalan Institute for Research and Advanced Studies da Universidade de Barcelona;
 
-Doutora Eugénia Cunha, Professora Catedrática da Universidade de Coimbra;
+Doutora [nome], Professora Catedrática da Universidade de Coimbra;
 
-Doutora Maria Manuela de Medeiros Lima, Professora Catedrática da Universidade dos Açores;
+Doutora [nome], Professora Catedrática da Universidade dos Açores;
 
-Doutora Ana Maria Gama da Silva, Professora Associada com Agregação da Universidade de Coimbra;
+Doutora [nome], Professora Associada com Agregação da Universidade de Coimbra;
 
-Doutora Alexandra Patrícia Lopes Esteves, Professora Associada com Agregação da Universidade do Minho;
+Doutora [nome], Professora Associada com Agregação da Universidade do Minho;
 
-Doutora Susana Trovão, Professora Catedrática da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa;
+Doutora [nome], Professora Catedrática da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa;
 
-Doutor Francisco José Gomes Caramelo, Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa.»
+Doutor [nome], Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa.»
 
 20 de junho de 2025. - O Diretor, Prof. Doutor Luís Baptista.
 

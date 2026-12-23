@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 Preâmbulo
 
-O Regime de Contrato de Trabalho em Funções Públicas (doravante abreviadamente denominado "RCTFP ") aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, prevê que determinadas matérias possam ser objeto de regulamentação coletiva de trabalho. Atendendo às especificidades dos serviços que as Universidades prestam aos seus utentes, aos meios disponíveis para a prossecução dos objetivos, e aos interesses legítimos dos trabalhadores é estabelecido o presente Acordo Coletivo de Entidade Empregadora, entre a Faculdade de Farmácia da Universidade de Lisboa, representada pelo seu Diretor, Doutor José Augusto Guimarães Morais, Professor Catedrático e o Ministério das Finanças, representado pelo Senhor Secretário de Estado da Administração Pública, Dr. Hélder Manuel Sebastião Rosalino e o Sindicato dos Quadros Técnicos do Estado e de Entidades com Fins Públicos, representado pela sua Vice-Presidente Dra. Maria Helena Rodrigues.
+O Regime de Contrato de Trabalho em Funções Públicas (doravante abreviadamente denominado "RCTFP ") aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, prevê que determinadas matérias possam ser objeto de regulamentação coletiva de trabalho. Atendendo às especificidades dos serviços que as Universidades prestam aos seus utentes, aos meios disponíveis para a prossecução dos objetivos, e aos interesses legítimos dos trabalhadores é estabelecido o presente Acordo Coletivo de Entidade Empregadora, entre a Faculdade de Farmácia da Universidade de Lisboa, representada pelo seu Diretor, Doutor [nome], Professor Catedrático e o Ministério das Finanças, representado pelo Senhor Secretário de Estado da Administração Pública, Dr. Hélder Manuel Sebastião Rosalino e o Sindicato dos Quadros Técnicos do Estado e de Entidades com Fins Públicos, representado pela sua Vice-Presidente Dra. [nome].
 
 Acordo coletivo de entidade empregadora pública entre a Faculdade de Farmácia da Universidade de Lisboa e o Sindicato dos Quadros Técnicos do Estado e de Entidades com Fins Públicos.
 
@@ -560,13 +562,13 @@ Resolução de conflitos coletivos
 
 Pela Entidade Empregadora Pública:
 
-O Diretor da Faculdade de Farmácia da Universidade de Lisboa, Dr. José Augusto Guimarães Morais, Professor Catedrático.
+O Diretor da Faculdade de Farmácia da Universidade de Lisboa, Dr. [nome], Professor Catedrático.
 
 O Secretário de Estado da Administração Pública, Dr. Hélder Manuel Sebastião Rosalino.
 
 Pela Associação Sindical:
 
-A Vice-Presidente do Sindicato dos Quadros Técnicos do Estado e de Entidades com Fins Públicos, Dr.ª Maria Helena Rodrigues.
+A Vice-Presidente do Sindicato dos Quadros Técnicos do Estado e de Entidades com Fins Públicos, Dr.ª [nome].
 
 Depositado em 6 de agosto de 2012, ao abrigo do artigo 356.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, sob o n.º 3/2012, a fls. 4 do livro n.º 1.
 

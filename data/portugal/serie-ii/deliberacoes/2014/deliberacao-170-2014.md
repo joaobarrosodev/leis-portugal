@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2648553:por
 title: Deliberação n.º 170/2014
 short_title: null
-summary: Nomeação, em regime de substituição, para exercer o cargo de diretora de serviços da DSFC da licenciada Maria de
-  Fátima Almeida Costa Justino de Abreu
+summary: Nomeação, em regime de substituição, para exercer o cargo de diretora de serviços da DSFC da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +108,7 @@ Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei
 
 Considerando que o lugar de Diretor de Serviços da Direção de Serviços de Formação e Certificação do ex-IMTT, I. P., se encontra vago e que se torna urgente garantir o normal funcionamento desta unidade orgânica;
 
-Ao abrigo do disposto no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, ambas na sua redação atual, verificando-se todos os requisitos legais exigidos, o Conselho Diretivo do IMT, I. P., delibera nomear, em regime de substituição, para exercer o cargo de Diretora de Serviços da Direção de Serviços de Formação e Certificação, a licenciada Maria de Fátima Almeida Costa Justino de Abreu, com efeitos a partir de 01 de janeiro de 2014.
+Ao abrigo do disposto no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, ambas na sua redação atual, verificando-se todos os requisitos legais exigidos, o Conselho Diretivo do IMT, I. P., delibera nomear, em regime de substituição, para exercer o cargo de Diretora de Serviços da Direção de Serviços de Formação e Certificação, a licenciada [nome], com efeitos a partir de 01 de janeiro de 2014.
 
 A nomeada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotada da necessária competência e aptidão para o exercício do cargo, conforme resulta do respetivo currículo académico e profissional, anexo ao presente despacho.
 
@@ -115,42 +116,6 @@ A nomeada possui o perfil, experiência e conhecimentos adequados à prossecuç�
 
 ## ANEXO — Nota Curricular
 
-I - Dados pessoais
-
-Nome: Maria de Fátima Almeida Costa Justino de Abreu
-
-Data de nascimento: [data]
-
-II - Habilitações Literárias:
-
-Licenciatura em Filologia Germânica
-
-Bacharelato em Estudos Anglo Americanos
-
-III - Experiência profissional
-
-Desde 1 de novembro de 2007, Chefe de Departamento de Habilitação e Registo de Condutores da Direção de Serviços de Formação e Certificação do Instituto da Mobilidade e dos Transportes Terrestres, I. P., atual Instituto da Mobilidade e dos Transportes, I. P.
-
-Entre maio de 2001 e 1 de novembro de 2007, chefe de Divisão de Habilitação de Condutores da Direção-Geral de Viação.
-
-Áreas de intervenção - Coordenação do projetos de alteração legislativa do Regulamento de Habilitação Legal para Conduzir; normalização de procedimentos aplicados em todos os serviços desconcentrados do IMT, na área da habilitação legal para conduzir (emissão de carta de condução, revalidação, duplicados, etc.); coordenação da alteração do sistema de exames de candidatos a condutor, incluindo a criação e atualização de bases de dados de raiz para a avaliação das várias categorias de carta de condução; articulação com associações do setor e outros organismos, quer públicos quer privados, na área de atuação do departamento, gestão dos projetos e parcerias na área da habilitação legal para conduzir.
-
-Participação na Estratégia Nacional de Segurança Rodoviária (ENSR), como representante do IMTT, IP para a área da habilitação legal para conduzir e na revisão da ENSR no Grupo de Trabalho 2, Formação de Condutores.
-
-Participante em grupos de trabalho sobre Reengenharia da carta de condução, Atestado médico eletrónico.
-
-Representante do IMT, IP na Cieca - The international commission for driver testing. Neste âmbito, participante no Projeto Minimum Requirements for Road User Education, membro do grupo de trabalho WG 1 - Minimum driver competence standards.
-
-IV - Principais seminários e comunicações
-
-RUE Kick-off meeting, 15 - 16 october 2013, Klettwitz, Alemanha;
-
-Workshop How to measure Hazard Perception?, 31 de janeiro a 1 de fevereiro 2013, Helsínquia;
-
-Apresentação das principais alterações Introduzidas pelo [Decreto-Lei n.º 138/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2012-178550), (Regulamento da Habilitação Legal para Conduzir, apresentação do regime, seguido de debate, com escolas de condução com realização de 4 sessões, Penafiel, Coimbra, Lisboa e Faro, 2012;
-
-Apresentação da temática da habilitação legal para conduzir no Workshop sobre Novas Regras para Examinadores de Condução, promovido pelo IMT, em Lisboa, 21 e 22 de janeiro de 2013;
-
-Workshop da categoria AM, 9 de fevereiro de 2012, Bruxelas.
+[…]
 
 207569276

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:853818239:por
 title: Aviso (extrato) n.º 4464/2024
 short_title: null
-summary: Consolidação definitiva da mobilidade interna na carreira e categoria do assistente operacional Gabriel Arcanjo Candeias
-  Assis
+summary: Consolidação definitiva da mobilidade interna na carreira e categoria do assistente operacional [nome]
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Aviso (extrato) n.º 4464/2024
 
-Nos termos do disposto nos artigos 4.º e 99.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na redação em vigor, torna-se público que, obtida a anuência do Município de Faro, foi autorizada, com efeitos a 1 de janeiro de 2024, a consolidação definitiva da mobilidade interna na carreira e categoria do Assistente Operacional Gabriel Arcanjo Candeias Assis no mapa de pessoal da Direção-Geral dos Estabelecimentos Escolares, para o exercício de funções na Direção de Serviços da Região Algarve, mantendo-se o mesmo posicionado na 1.ª posição remuneratória, nível 5 da Tabela Remuneratória Única.
+Nos termos do disposto nos artigos 4.º e 99.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na redação em vigor, torna-se público que, obtida a anuência do Município de Faro, foi autorizada, com efeitos a 1 de janeiro de 2024, a consolidação definitiva da mobilidade interna na carreira e categoria do Assistente Operacional [nome] no mapa de pessoal da Direção-Geral dos Estabelecimentos Escolares, para o exercício de funções na Direção de Serviços da Região Algarve, mantendo-se o mesmo posicionado na 1.ª posição remuneratória, nível 5 da Tabela Remuneratória Única.
 
 9 de fevereiro de 2024. - O Diretor-Geral dos Estabelecimentos Escolares, João Miguel dos Santos Gonçalves.
 

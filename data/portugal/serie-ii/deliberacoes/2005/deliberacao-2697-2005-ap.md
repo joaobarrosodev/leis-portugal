@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2697/2005 - AP. - Por deliberação de 9 de Junho de 2005 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Carlos Miguel Alves Pereira Pina, motorista de pesados - autorizada a renovação de contrato de trabalho a termo certo, por um período de três meses, com início em 23 de Junho de 2005, para o Centro de Diagnóstico Pneumológico. (Isento de fiscalização do Tribunal de Contas.)
+[nome], motorista de pesados - autorizada a renovação de contrato de trabalho a termo certo, por um período de três meses, com início em 23 de Junho de 2005, para o Centro de Diagnóstico Pneumológico. (Isento de fiscalização do Tribunal de Contas.)
 
 28 de Junho de 2005. - O Coordenador, Luiz Miguel Santiago.

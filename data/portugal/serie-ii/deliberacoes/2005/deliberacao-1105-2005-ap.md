@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 1105/2005 - AP. - Por deliberação do conselho de administra
 
 Centro Diagnóstico Pneumológico:
 
-Ana Paula Alves Fernandes - início em 1 de Outubro de 2004.
+[nome] - início em 1 de Outubro de 2004.
 
-Helena Maria Rocha Pegas - início em 1 de Outubro de 2004.
+[nome] - início em 1 de Outubro de 2004.
 
 Centro de Saúde de Valongo e Ermesinde - Unidade de Ermesinde:
 
-Porfíria Paula Reis Ferreira Silva - início em 1 de Setembro de 2004.
+[nome] - início em 1 de Setembro de 2004.
 
 28 de Fevereiro de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão e Recursos Humanos, Maria Leonor Eirado.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,14 +93,14 @@ Em virtude de a [Deliberação (extrato) n.º 1314/2022](https://diariodarepubli
 
 Onde se lê:
 
-«[...] é nomeada a Técnica Superior de Saúde - Assistente, Patrícia Carla Lucas Gaspar Bernardo, na categoria de Assessora da Carreira Técnica Superior de Saúde - ramo Psicologia Clínica [...]»
+«[...] é nomeada a Técnica Superior de Saúde - Assistente, [nome], na categoria de Assessora da Carreira Técnica Superior de Saúde - ramo Psicologia Clínica [...]»
 
 deve ler-se:
 
-«[...] é nomeada a Técnica Superior de Saúde - Assistente Principal, Patrícia Carla Lucas Gaspar Bernardo, na categoria de Assessora da Carreira Técnica Superior de Saúde - ramo Psicologia Clínica [...]»
+«[...] é nomeada a Técnica Superior de Saúde - Assistente Principal, [nome], na categoria de Assessora da Carreira Técnica Superior de Saúde - ramo Psicologia Clínica [...]»
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 
-19 de dezembro de 2022. - O Responsável do Serviço de Recursos Humanos da ULSCB, E. P. E., Dr. José António Basílio.
+19 de dezembro de 2022. - O Responsável do Serviço de Recursos Humanos da ULSCB, E. P. E., Dr. [nome].
 
 315985784

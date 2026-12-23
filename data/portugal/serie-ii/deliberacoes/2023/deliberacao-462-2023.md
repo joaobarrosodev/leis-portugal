@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,11 +117,11 @@ b) A avaliação e emissão de propostas de decisão sujeitas a audiência prév
 
 c) O envio de comunicação ao Operador da Rede de Transporte para que proceda aos pagamentos devidos, nos termos do Regulamento do PPEC.
 
-2 - Delegar no vogal do Conselho de Administração, Ricardo Jorge Sobral Marques Loureiro, no âmbito da responsabilidade de acompanhamento da Direção de Infraestruturas e Redes (DIR), quanto aos Eventos Excecionais do Setor Elétrico, previstos no Regulamento da Qualidade de Serviço (RQS) e no Manual de Procedimentos da Qualidade de Serviço (MPQS), previstos respetivamente no [Decreto-Lei n.º 15/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016) de 14 de janeiro e naquele regulamento, os poderes para a avaliação e emissão de propostas de decisão sujeitas a audiência prévia dos interessados e decisões finais, para efeitos do procedimento de classificação de um evento como excecional que não atinja o nível de incidente de grande impacto.
+2 - Delegar no vogal do Conselho de Administração, [nome], no âmbito da responsabilidade de acompanhamento da Direção de Infraestruturas e Redes (DIR), quanto aos Eventos Excecionais do Setor Elétrico, previstos no Regulamento da Qualidade de Serviço (RQS) e no Manual de Procedimentos da Qualidade de Serviço (MPQS), previstos respetivamente no [Decreto-Lei n.º 15/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016) de 14 de janeiro e naquele regulamento, os poderes para a avaliação e emissão de propostas de decisão sujeitas a audiência prévia dos interessados e decisões finais, para efeitos do procedimento de classificação de um evento como excecional que não atinja o nível de incidente de grande impacto.
 
-3 - Delegar no vogal do Conselho de Administração, Ricardo Jorge Sobral Marques Loureiro, no âmbito da responsabilidade de acompanhamento da Direção Financeira e Económica (DFE), a assinatura de correspondência mensal, prevista no n.º 3 do artigo 6.º do [Decreto-Lei n.º 240/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2004-353945), de 27 de dezembro, na redação vigente, relativa aos custos de manutenção do equilíbrio contratual, em face do disposto nos documentos tarifários aprovados pela ERSE e da informação sobre as quantidades reais faturadas mensalmente.
+3 - Delegar no vogal do Conselho de Administração, [nome], no âmbito da responsabilidade de acompanhamento da Direção Financeira e Económica (DFE), a assinatura de correspondência mensal, prevista no n.º 3 do artigo 6.º do [Decreto-Lei n.º 240/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2004-353945), de 27 de dezembro, na redação vigente, relativa aos custos de manutenção do equilíbrio contratual, em face do disposto nos documentos tarifários aprovados pela ERSE e da informação sobre as quantidades reais faturadas mensalmente.
 
-4 - Delegar no vogal do Conselho de Administração, Ricardo Jorge Sobral Marques Loureiro, no âmbito da responsabilidade de acompanhamento da Comissão Interna do Sistema Petrolífero Nacional (CISPN) a emissão de pareceres relativos aos procedimentos de licenciamento de grandes instalações petrolíferas que a ERSE seja competente, ao abrigo do artigo 9.º do [Decreto-Lei n.º 267/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/267-2002-447916), de 26 de novembro na redação vigente, e do artigo 3.º, n.º 3, alínea h) dos Estatutos da ERSE.
+4 - Delegar no vogal do Conselho de Administração, [nome], no âmbito da responsabilidade de acompanhamento da Comissão Interna do Sistema Petrolífero Nacional (CISPN) a emissão de pareceres relativos aos procedimentos de licenciamento de grandes instalações petrolíferas que a ERSE seja competente, ao abrigo do artigo 9.º do [Decreto-Lei n.º 267/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/267-2002-447916), de 26 de novembro na redação vigente, e do artigo 3.º, n.º 3, alínea h) dos Estatutos da ERSE.
 
 11 de abril de 2023. - O Conselho de Administração: Pedro Verdelho, presidente - Ricardo Loureiro, vogal.
 

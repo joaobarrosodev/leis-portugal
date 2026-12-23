@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2748,29 +2750,29 @@ Utilização de viaturas e máquinas - por hora ou fracção:
 
 3.1 - Cultura Castreja no Noroeste de Portugal ... Esgotado
 
-3.2 - Estudos Monográficos de Paços de Ferreira - volumes I e II ... Esgotado
+3.2 - Estudos [nome] de Paços de Ferreira - volumes I e II ... Esgotado
 
-3.3 - Separatas dos Estudos Monográficos de Paços de Ferreira:
+3.3 - [nome] de Paços de Ferreira:
 
-3.3.1 - Paços de Ferreira na Idade Média - Uma sociedade e uma economia agrária, de José Matoso ... 4,85
+3.3.1 - Paços de Ferreira na Idade Média - Uma sociedade e uma economia agrária, de [nome] ... 4,85
 
-3.3.2 - Paços de Ferreira - Indústria transformadora, de Maria Madalena A. Magalhães ... 2,45
+3.3.2 - Paços de Ferreira - Indústria transformadora, de [nome] ... 2,45
 
-3.3.3 - Paços de Ferreira - As origens do povoamento do megalitismo à romanização, de Armando Coelho Ferreira da Silva ... Esgotado
+3.3.3 - Paços de Ferreira - As origens do povoamento do megalitismo à romanização, de [nome] ... Esgotado
 
-3.3.4 - Um invulgar exemplo de convergência estilística, de Manuel Luís Real ... 4,85
+3.3.4 - Um invulgar exemplo de convergência estilística, de [nome] ... 4,85
 
-3.3.5 - Caracterização geográfica do concelho de Paços de Ferreira, de Rosa Fernanda da M. da Silva ... 4,85
+3.3.5 - Caracterização geográfica do concelho de Paços de Ferreira, de [nome] ... 4,85
 
-3.3.6 - Costumes e tradições pacenses, de Manuel Vieira Dinis ... Esgotado
+3.3.6 - Costumes e tradições pacenses, de [nome] ... Esgotado
 
-3.3.7 - O concelho de Paços de Ferreira na Idade Moderna, de D. Domingos Pinho Brandão ... 2,45
+3.3.7 - O concelho de Paços de Ferreira na Idade Moderna, de [nome] ... 2,45
 
-3.3.8 - Paços de Ferreira na Idade Moderna, de Francisco Ribeiro da Silva ... 2,45
+3.3.8 - Paços de Ferreira na Idade Moderna, de [nome] ... 2,45
 
-3.3.9 - Paços de Ferreira - publicações periódicas, de Silvestre Almeida Lacerda ... 6,35
+3.3.9 - Paços de Ferreira - publicações periódicas, de [nome] ... 6,35
 
-3.3.10 - Paços de Ferreira - Traços da História Contemporânea, de Silvestre Alm. Lacerda ... 6,35
+3.3.10 - Paços de Ferreira - Traços da História Contemporânea, de [nome]. [nome] ... 6,35
 
 3.4 - Medalhas comemorativas de efemérides ... 22,80
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,6 +107,6 @@ Assim sendo, considerando que a resolução destes casos é, nos termos do artig
 
 Assim:
 
-Nos termos da alínea g) do n.º 1 do artigo 200.º da Constituição, o Conselho de Ministros resolve delegar nos Ministros da Administração Interna, António Jorge de Figueiredo Lopes, e da Justiça, Maria Celeste Ferreira Lopes Cardona, com a faculdade de subdelegação, a competência que lhe é conferida pelo artigo 5.º do [Decreto-Lei n.º 308-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/308-a-1975-530841), de 24 de Junho.
+Nos termos da alínea g) do n.º 1 do artigo 200.º da Constituição, o Conselho de Ministros resolve delegar nos Ministros da Administração Interna, [nome], e da Justiça, [nome], com a faculdade de subdelegação, a competência que lhe é conferida pelo artigo 5.º do [Decreto-Lei n.º 308-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/308-a-1975-530841), de 24 de Junho.
 
 31 de Outubro de 2003. - O Primeiro-Ministro, José Manuel Durão Barroso.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 538/2005
 
-Deliberação n.º 538/2005. - Por despacho de 22 de Março de 2005, o conselho de administração deste Hospital delibera ratificar todos os actos praticados pelo presidente do conselho de administração, Dr. Joaquim Pedro Ferreira Canas Mendes, e pelos vogais executivos Drs. José Alberto Ferraria Neves Neto e Paulo Jorge Guedes da Silva desde a nomeação do Primeiro-Ministro, Dr. Pedro Santana Lopes até 11 de Março de 2005, no âmbito das delegações do Secretário Adjunto do Ministro da Saúde nos conselhos de administração dos hospitais SPA, despacho n.º 27 271/2004, publicado no Diário da República, 2.ª série, n.º 304, de 30 de Dezembro de 2004, em conformidade com a anterior deliberação n.º 807/2004, publicada no Diário da República, 2.ª série, de 5 de Junho de 2004, e despacho n.º 14 771/2004 (2.ª série), de 23 de Junho.
+Deliberação n.º 538/2005. - Por despacho de 22 de Março de 2005, o conselho de administração deste Hospital delibera ratificar todos os actos praticados pelo presidente do conselho de administração, Dr. [nome], e pelos vogais executivos Drs. [nome] desde a nomeação do Primeiro-Ministro, Dr. Pedro Santana Lopes até 11 de Março de 2005, no âmbito das delegações do Secretário Adjunto do Ministro da Saúde nos conselhos de administração dos hospitais SPA, despacho n.º 27 271/2004, publicado no Diário da República, 2.ª série, n.º 304, de 30 de Dezembro de 2004, em conformidade com a anterior deliberação n.º 807/2004, publicada no Diário da República, 2.ª série, de 5 de Junho de 2004, e despacho n.º 14 771/2004 (2.ª série), de 23 de Junho.
 
 29 de Março de 2005. - O Administrador Hospitalar, Sá de Almeida.

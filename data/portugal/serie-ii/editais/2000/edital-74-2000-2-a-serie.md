@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,18 +146,18 @@ c) Documentos comprovativos de formação profissional.
 
 9 - Composição do júri do concurso:
 
-Presidente - Prof. Doutor João Alberto Sobrinho Teixeira, vice-presidente do Instituto Politécnico de Bragança.
+Presidente - Prof. [nome], vice-presidente do Instituto Politécnico de Bragança.
 
 Vogais efectivos:
 
-Maria Elvira Fernandes Moreira Neto, chefe de secção.
+[nome], chefe de secção.
 
-Anabela Lígia Matos Fernandes Franco, assistente administrativa especialista.
+[nome], assistente administrativa especialista.
 
 Vogais suplentes:
 
-João Paulo da Silva Menezes, assistente administrativo principal.
+[nome], assistente administrativo principal.
 
-Esmeralda Adélia Afonso Pilão Pires, assistente administrativa principal.
+[nome], assistente administrativa principal.
 
 19 de Janeiro de 2000. - Pelo Presidente, (Assinatura ilegível.)

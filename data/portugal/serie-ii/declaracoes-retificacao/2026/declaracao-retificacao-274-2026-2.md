@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 No número do Diário da República a seguir indicado deve ser considerada a seguinte retificação:
 
-Por ter saído com inexatidão o [Aviso n.º 549/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/549-2026-1001066498) (Diário da República, 2.ª série, n.º 5, de 8 de janeiro de 2026), retifica-se que, na publicação constante na p. 5, onde se lê «Fernando César Gonçalves Esperança, Agente Principal» deve ler-se «Fernando César Gonçalves Esperança, Agente Coordenador».
+Por ter saído com inexatidão o [Aviso n.º 549/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/549-2026-1001066498) (Diário da República, 2.ª série, n.º 5, de 8 de janeiro de 2026), retifica-se que, na publicação constante na p. 5, onde se lê «[nome], Agente Principal» deve ler-se «[nome], Agente Coordenador».
 
 31 de março de 2026. - O Diretor Central, Vasco Sérgio Costa.
 

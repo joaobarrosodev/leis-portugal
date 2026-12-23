@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:223077566:por
 title: Deliberação n.º 1051/2023
 short_title: null
-summary: Delegação de competências no diretor do Serviço de Gestão Financeira, Dr. Francisco Maria Bivar Weinholtz Abecasis
+summary: Delegação de competências no diretor do Serviço de Gestão Financeira, Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1051/2023
 
-1 - Nos termos conjugados do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, e no n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, delega-se no Diretor do Serviço de Gestão Financeira, Dr. Francisco Maria Bivar Weinholtz Abecasis, as competências para a prática dos seguintes atos:
+1 - Nos termos conjugados do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, e no n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, delega-se no Diretor do Serviço de Gestão Financeira, Dr. [nome], as competências para a prática dos seguintes atos:
 
 a) Autorizar o pagamento a fornecedores, até ao limite de 5.000,00 euros, desde que a despesa esteja legalmente autorizada;
 

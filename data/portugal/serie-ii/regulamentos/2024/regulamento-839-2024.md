@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -200,7 +202,7 @@ c) Por qualquer outra forma definida pela Câmara Municipal.
 
 7 - As candidaturas têm o prazo de validade de um ano, devendo ser renovadas, se essa for a vontade do candidato, todos os anos.
 
-8 - Os interessados poderão solicitar qualquer esclarecimento referente à candidatura no Edifício dos Paços do Concelho, de segunda-feira a sexta-feira, das 09h00 às 12h30 e das 14h00 às 17h30, presencialmente, através de telefone para o 266439070 ou por correio eletrónico para o endereço geral@cm-mora.pt.
+8 - Os interessados poderão solicitar qualquer esclarecimento referente à candidatura no Edifício dos Paços do Concelho, de segunda-feira a sexta-feira, das 09h00 às 12h30 e das 14h00 às 17h30, presencialmente, através de telefone para o [número] ou por correio eletrónico para o endereço geral@cm-mora.pt.
 
 ###### Artigo 6.º — Métodos de seleção, recrutamento e júri
 

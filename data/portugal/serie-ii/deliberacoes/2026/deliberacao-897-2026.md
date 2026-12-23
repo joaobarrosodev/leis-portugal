@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1153917406:por
 title: Deliberação n.º 897/2026
 short_title: null
-summary: Designação em comissão de serviço da licenciada Susana Isabel da Silva Gonçalves Tomé para o cargo de diretor do
-  Departamento de Gestão Financeira.
+summary: Designação em comissão de serviço da licenciada [nome] para o cargo de diretor do Departamento de Gestão Financeira.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,46 +90,14 @@ validation:
 
 De acordo com o disposto nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi aberto procedimento concursal com vista ao preenchimento do cargo de direção intermédia de 1.º grau, Diretor do Departamento de Gestão Financeira.
 
-Cumpridos todos os formalismos legais e concluído o processo de seleção, o júri propôs, fundamentadamente, que a designação para o cargo recaísse sobre a candidata licenciada Susana Isabel da Silva Gonçalves Tomé a qual preenche os requisitos legais exigidos e o perfil e as características necessárias ao exercício das atribuições e à prossecução dos objetivos do Departamento de Gestão Financeira da ACSS, I. P., conforme evidencia a nota curricular que se anexa.
+Cumpridos todos os formalismos legais e concluído o processo de seleção, o júri propôs, fundamentadamente, que a designação para o cargo recaísse sobre a candidata licenciada [nome] a qual preenche os requisitos legais exigidos e o perfil e as características necessárias ao exercício das atribuições e à prossecução dos objetivos do Departamento de Gestão Financeira da ACSS, I. P., conforme evidencia a nota curricular que se anexa.
 
-Neste sentido, em 23/07/2026 o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.) deliberou, nos termos dos n.os9 a 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar para o cargo de Diretor do Departamento de Gestão Financeira a licenciada Susana Isabel da Silva Gonçalves Tomé, em comissão de serviço, com efeitos a 23/07/2026, pelo período de três anos, renovável por iguais períodos.
+Neste sentido, em 23/07/2026 o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.) deliberou, nos termos dos n.os9 a 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar para o cargo de Diretor do Departamento de Gestão Financeira a licenciada [nome], em comissão de serviço, com efeitos a 23/07/2026, pelo período de três anos, renovável por iguais períodos.
 
 29 de julho de 2026. - O Presidente do Conselho Diretivo, André Trindade.
 
 ## ANEXO — Síntese Curricular
 
-Dados Pessoais
-
-Nome: Susana Isabel da Silva Gonçalves Tomé
-
-Data de nascimento: [data]
-
-Naturalidade: Moita
-
-Habilitações Académicas
-
-Licenciatura em Gestão de Empresas, (Pré-Bolonha - 5 anos) Instituto Superior de Línguas e Administração - Universidade Europeia, concluída em 2000.
-
-PADIS - Programa de Alta Direção de Instituições de Saúde, AESE Business School, 2023.
-
-Experiência Profissional Relevante
-
-Diretora do Departamento de Gestão Financeira da Administração Central do Sistema de Saúde, I. P. (ACSS), desde 24 de agosto de 2022 até 22 julho de 2026.
-
-Coordenadora da Unidade de Contabilidade e Tesouraria da Administração Central do Sistema de Saúde, I. P. (ACSS), de 15 de maio de 2020 a 23 de agosto de 2022.
-
-Coordenadora do Gabinete de Gestão Orçamental e Investimentos do Instituto Nacional de Emergência Médica, I. P. (INEM), de 5 de janeiro de 2020 a 14 de maio de 2020.
-
-Técnica Superior da Administração Central do Sistema de Saúde, I. P. (ACSS), afeta à Unidade de Controlo e Orçamento do Departamento Financeiro, de 1 de fevereiro de 2017 a 4 de janeiro de 2020.
-
-Técnica Superior do Alto Comissariado para as Migrações, I. P. (ACM), exercendo funções na área financeira e de gestão patrimonial, de 1 de dezembro de 2015 a 30 de janeiro de 2017.
-
-Técnica Superior na Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., integrada na Unidade de Gestão Financeira do Departamento de Gestão e Administração Geral, entre junho de 2010 e novembro de 2015.
-
-Ao longo do seu percurso profissional, desenvolveu competências especializadas nas áreas da gestão financeira pública, contabilidade pública, planeamento e execução orçamental, tesouraria, consolidação de contas, reporte financeiro, análise económico-financeira e apoio à tomada de decisão, com particular incidência no setor da saúde.
-
-Formação complementar nas áreas da gestão pública, contabilidade pública e gestão orçamental, incluindo o FORGEP (ISCTE/INA), Sistema de Normalização Contabilística para as Administrações Públicas (SNC-AP), preparação e elaboração do orçamento nos serviços públicos, contabilidade POCMS e gestão orçamental, bem como formação pedagógica inicial de formadores.
-
-Detém sólidos conhecimentos técnicos e vasta experiência profissional nos domínios da contabilidade pública, contabilidade de gestão, análise financeira, planeamento e gestão orçamental, apoio à tomada de decisão estratégica, bem como na utilização de sistemas de informação financeira e ferramentas de apoio à gestão.
+[…]
 
 320028084

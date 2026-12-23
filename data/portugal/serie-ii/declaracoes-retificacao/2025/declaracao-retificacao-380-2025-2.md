@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Presidente: Reitora da Universidade de Évora.
 
 Vogais:
 
-Doutora Amélia Maria Polónia da Silva, Professora Catedrática da Faculdade de Letras da Universidade do Porto;
+Doutora [nome], Professora Catedrática da Faculdade de Letras da Universidade do Porto;
 
-Doutora Ângela Maria Barreto Xavier, Investigadora Coordenadora do Instituto de Ciências Sociais da Universidade de Lisboa;
+Doutora [nome], Investigadora Coordenadora do Instituto de Ciências Sociais da Universidade de Lisboa;
 
-Doutor Pedro António de Almeida Cardim, Prof. Associado com agregação da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
+Doutor [nome], Prof. Associado com agregação da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
 
-Doutora Mafalda Sousa Machado Soares da Cunha, Prof.ª Associada com Agregação da Universidade de Évora.»
+Doutora [nome], Prof.ª Associada com Agregação da Universidade de Évora.»
 
 deve ler-se:
 
@@ -106,15 +108,15 @@ Presidente: Reitora da Universidade de Évora.
 
 Vogais:
 
-Doutora Amélia Maria Polónia da Silva, professora catedrática da Faculdade de Letras da Universidade do Porto;
+Doutora [nome], professora catedrática da Faculdade de Letras da Universidade do Porto;
 
-Doutora Ângela Maria Barreto Xavier, investigadora coordenadora do Instituto de Ciências Sociais da Universidade de Lisboa;
+Doutora [nome], investigadora coordenadora do Instituto de Ciências Sociais da Universidade de Lisboa;
 
-Doutor Pedro António de Almeida Cardim, professor associado com agregação da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa;
+Doutor [nome], professor associado com agregação da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa;
 
-Doutora Mafalda Sousa Machado Soares da Cunha, professora associada com agregação da Universidade de Évora;
+Doutora [nome], professora associada com agregação da Universidade de Évora;
 
-Doutora Maria Antónia da Silva Figueiredo Lopes, professora associada com agregação da Universidade de Coimbra.»
+Doutora [nome], professora associada com agregação da Universidade de Coimbra.»
 
 3 de abril de 2025. - A Administradora da Universidade de Évora, Ana Cristina Centeno.
 

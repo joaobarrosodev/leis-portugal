@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -978,7 +980,7 @@ Todos os casos omissos são resolvidos pontualmente pela Câmara Municipal de Vi
 
 1 - Os litígios de consumo no âmbito dos presentes serviços estão sujeitos a arbitragem necessária quando, por opção expressa dos utentes que sejam pessoas singulares, sejam submetidos à apreciação do tribunal arbitral dos centros de arbitragem de conflitos de consumo legalmente autorizados.
 
-2 - Para efeitos do disposto no número anterior, os utilizadores podem submeter a questão objeto de litígio ao CNIACC - Centro Nacional de Informação e Arbitragem de Conflitos de Consumo, sito na Faculdade de Direito da Universidade Nova de Lisboa, Campus de Campolide, 1099-032 Lisboa, telefone: 213847484.
+2 - Para efeitos do disposto no número anterior, os utilizadores podem submeter a questão objeto de litígio ao CNIACC - Centro Nacional de Informação e Arbitragem de Conflitos de Consumo, sito na Faculdade de Direito da Universidade Nova de Lisboa, Campus de Campolide, 1099-032 Lisboa, telefone: [número].
 
 3 - Os utilizadores podem ainda recorrer aos serviços de conciliação e mediação das entidades de resolução alternativa de litígios.
 

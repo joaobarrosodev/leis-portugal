@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,108 +86,108 @@ validation:
 
 Portaria n.º 2014/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 217.º do EMFAR, os seguintes primeiros-tenentes da classe de marinha:
 
-20685, 1TEN Fernando Manuel Freitas Artilheiro (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-21085, 1TEN Armando Pereira da Costa Valente Tinoco (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-20185, 1TEN Pedro Alexandre Rodeia Ribeiro (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-23885, 1TEN José Diogo Pessoa Arroteia (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-26585, 1TEN António José Duarte Costa Canas (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-22285, 1TEN António José de Jesus Neves Correia (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-21185, 1TEN António Jorge Ferreira Silva Monteiro (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-20485, 1TEN António Pedro Ferreira Moreira (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-21485, 1TEN José Manuel Costa Miranda (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-22485, 1TEN Luís Humberto Ávila da Silva (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-26085, 1TEN José Rafael Ferreira de Oliveira Rodrigues Pinto (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-21984, 1TEN Armando Paulo Vieitas Ruivo (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-24685, 1TEN Armando José Dias Correia (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-21385, 1TEN Manuel Vicente Silvestre Correia (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-25785, 1TEN José Paulo Prazeres Coutinho de Lucena (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-24485, 1TEN Carlos António Alves de Brito Monteiro da Silva (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-23185, 1TEN Tomé Manuel Palhas Ezequiel (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-20085, 1TEN Paulo Jorge de Oliveira Cavaleiro Ângelo (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-31184, 1TEN Rui Filipe Cebolas Amado (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-25884, 1TEN Fernando Manuel Carrondo Dias (adido ao quadro).
+[número], 1TEN [nome] (adido ao quadro).
 
-24585, 1TEN Nuno Filipe Cortes Lopes (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-28084, 1TEN José Agostinho Dos Santos da Silva Matos (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-25985, 1TEN Rui Fernando Amoroso Marrafa Santos Amaral (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-24085, 1TEN Paulo Alexandre da Silva Alves Martins (no quadro).
+[número], 1TEN [nome] (no quadro).
 
-25485, 1TEN Rui de Oliveira da Encarnação (no quadro).
+[número], 1TEN [nome] (no quadro).
 
 que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 1 de Outubro de 2001, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência das vacaturas ocorridas nas seguintes datas resultantes de:
 
-Passagem à situação de adido ao quadro do 20480, CTEN José Carlos Miguel Picoito - 11 de Setembro de 2000;
+Passagem à situação de adido ao quadro do [número], CTEN [nome] - 11 de Setembro de 2000;
 
-Passagem à situação de adido ao quadro do 21980, CTEN Joaquim Manuel da Rocha Afonso - 11 de Setembro de 2000;
+Passagem à situação de adido ao quadro do [número], CTEN [nome] - 11 de Setembro de 2000;
 
-Promoção ao posto imediato do 5177, CTEN Alberto Manuel Silvestre Correia - 30 de Setembro de 2000;
+Promoção ao posto imediato do [número], CTEN [nome] - 30 de Setembro de 2000;
 
-Promoção ao posto imediato do 388777, CTEN Rui César Belchior Ricardo do Nascimento - 1 de Outubro de 2000;
+Promoção ao posto imediato do [número], CTEN [nome] - 1 de Outubro de 2000;
 
-Promoção ao posto imediato do 388077, CTEN António Joaquim Ribeiro Ezequiel - 6 de Outubro de 2000;
+Promoção ao posto imediato do [número], CTEN [nome] - 6 de Outubro de 2000;
 
-Promoção ao posto imediato do 32074, CTEN José Pedro Rodrigues de Almeida Pico - 6 de Outubro de 2000;
+Promoção ao posto imediato do [número], CTEN [nome] - 6 de Outubro de 2000;
 
-Passagem à situação de adido ao quadro do 21584, CTEN Nuno Miguel Lopes de Sousa Pereira - 10 de Outubro de 2000;
+Passagem à situação de adido ao quadro do [número], CTEN [nome] - 10 de Outubro de 2000;
 
-Promoção ao posto imediato do 20178, CTEN Manuel Alexandre Ferreira Pinto de Abreu - 14 de Novembro de 2000;
+Promoção ao posto imediato do [número], CTEN [nome] - 14 de Novembro de 2000;
 
-Promoção ao posto imediato do 22278, CTEN Jorge Manuel Novo Palma - 17 de Novembro de 2000;
+Promoção ao posto imediato do [número], CTEN [nome] - 17 de Novembro de 2000;
 
-Promoção ao posto imediato do 21278, CTEN Emanuel Maria de Montenegro Ferreira Coelho - 28 de Dezembro de 2000;
+Promoção ao posto imediato do [número], CTEN [nome] - 28 de Dezembro de 2000;
 
-Promoção ao posto imediato do 20678, CTEN Caetano Fernandes Augusta Silveira - 1 de Janeiro de 2001;
+Promoção ao posto imediato do [número], CTEN [nome] - 1 de Janeiro de 2001;
 
-Promoção ao posto imediato do 20578, CTEN Luís Carlos de Sousa Pereira - 3 de Março de 2001;
+Promoção ao posto imediato do [número], CTEN [nome] - 3 de Março de 2001;
 
-Passagem à situação de adido ao quadro do 21983, CTEN Nuno António de Noronha Bragança - 7 de Março de 2001;
+Passagem à situação de adido ao quadro do [número], CTEN [nome] - 7 de Março de 2001;
 
-Passagem à situação de adido ao quadro do 22880, CTEN Fernando Contreiras Braz de Oliveira - 20 de Março de 2001;
+Passagem à situação de adido ao quadro do [número], CTEN [nome] - 20 de Março de 2001;
 
-Falecimento do 20482, CTEN Fernando Silva Barroso - 1 de Abril de 2001;
+Falecimento do [número], CTEN [nome] - 1 de Abril de 2001;
 
-Promoção ao posto imediato do 20878, CTEN António Rui Martinho Prata de Almeida - 7 de Maio de 2001;
+Promoção ao posto imediato do [número], CTEN [nome] - 7 de Maio de 2001;
 
-Promoção ao posto imediato do 21578, CTEN Luís António de Almeida Belo Fabião - 4 de Junho de 2001;
+Promoção ao posto imediato do [número], CTEN [nome] - 4 de Junho de 2001;
 
-Passagem à situação de adido ao quadro do 22881, CTEN José Manuel Ministro Ribeiro da Costa - 4 de Junho de 2001;
+Passagem à situação de adido ao quadro do [número], CTEN [nome] - 4 de Junho de 2001;
 
-Promoção ao posto imediato do 20778, CTEN Custódio Fernando Lopes - 7 de Julho de 2001;
+Promoção ao posto imediato do [número], CTEN [nome] - 7 de Julho de 2001;
 
-Promoção ao posto imediato do 388277, CTEN Mário João Maria Rodrigues Mendes Almeida Russo - 20 de Julho de 2001;
+Promoção ao posto imediato do [número], CTEN [nome] - 20 de Julho de 2001;
 
-Promoção ao posto imediato do 21778, CTEN Rui Manuel Martins de Carvalho - 12 de Agosto de 2001;
+Promoção ao posto imediato do [número], CTEN [nome] - 12 de Agosto de 2001;
 
-Promoção ao posto imediato do 20279, CTEN José Luís Pimentel Antunes do Vale Matos - 1 de Setembro de 2001;
+Promoção ao posto imediato do [número], CTEN [nome] - 1 de Setembro de 2001;
 
-Promoção ao posto imediato do 20378, CTEN Fernando Manuel Maia Pimentel - 2 de Setembro de 2001;
+Promoção ao posto imediato do [número], CTEN [nome] - 2 de Setembro de 2001;
 
-Promoção ao posto imediato do 20979, CTEN Henrique Fernando Passaláqua de Gouveia e Melo - 10 de Setembro de 2001;
+Promoção ao posto imediato do [número], CTEN [nome] - 10 de Setembro de 2001;
 
-ficando colocados no 1.º escalão do novo posto, continuando o 25884, primeiro-tenente Carrondo Dias, na situação de adido ao quadro em comissão normal no novo posto, de harmonia com o artigo 192.º do EMFAR.
+ficando colocados no 1.º escalão do novo posto, continuando o [número], primeiro-tenente [nome], na situação de adido ao quadro em comissão normal no novo posto, de harmonia com o artigo 192.º do EMFAR.
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe, à esquerda do 29584, capitão-tenente da classe de marinha José Zacarias da Cruz Martins.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe, à esquerda do [número], capitão-tenente da classe de marinha [nome].
 
 19 de Novembro de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

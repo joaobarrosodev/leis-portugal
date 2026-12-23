@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,17 +96,17 @@ Deliberação n.º 666/2001. - 1 - Ao abrigo do disposto nos artigos 35.º e 36.
 
 2 - O poder conferido pela presente deliberação é delegado nas seguintes entidades:
 
-Dr. Diamantino Moreira de Matos, coordenador da Sub-Região de Saúde de Aveiro;
+Dr. [nome], coordenador da Sub-Região de Saúde de Aveiro;
 
-Dr.ª Maria Alzira de Lima Rodrigues Serrasqueiro, coordenadora da Sub-Região de Saúde de Castelo Branco;
+Dr.ª [nome], coordenadora da Sub-Região de Saúde de Castelo Branco;
 
-Dr.ª Maria Hermínia Vicente Trindade Simões, coordenadora da Sub-Região de Saúde de Coimbra;
+Dr.ª [nome], coordenadora da Sub-Região de Saúde de Coimbra;
 
-Dr. Fernando Monteiro Girão, coordenador da Sub-Região de Saúde da Guarda;
+Dr. [nome], coordenador da Sub-Região de Saúde da Guarda;
 
-Dr. Hélder José Ferreira, coordenador da Sub-Região de Saúde de Leiria;
+Dr. [nome], coordenador da Sub-Região de Saúde de Leiria;
 
-Dr. Fernando Alberto Tomás Nascimento Girão, coordenador da Sub-Região de Saúde de Leiria.
+Dr. [nome], coordenador da Sub-Região de Saúde de Leiria.
 
 3 - Autorizam-se os coordenadores sub-regionais a subdelegarem a competência ora delegada.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 1970-B/2009
 
 Por ter saído com inexactidão na Bolsa de Emprego Público [BEP], na oferta de emprego com o código OE200801/0605, relativo ao procedimento concursal de selecção para provimento do titular do cargo de direcção intermédia de 2.º grau, chefe de Divisão de Apoio Técnico e Administrativo, publicado no Diário da República, 2.ª série, n.º 64, de 1 de Abril de 2008, rectifica-se o seguinte ponto:
 
-Em relação à composição do júri, onde se lê «Vogal - Eng.º Acácio Costa Baptista, director de Serviços de Acesso ao Ensino Superior», deve ler-se «Vogal - Professor João Gabriel Monteiro Carvalho Silva, presidente do Conselho Directivo da Faculdade de Ciências e Tecnologia da Universidade de Coimbra», ficando salvaguardadas todas as candidaturas que entretanto deram entrada.
+Em relação à composição do júri, onde se lê «Vogal - Eng.º [nome], director de Serviços de Acesso ao Ensino Superior», deve ler-se «Vogal - Professor João Gabriel Monteiro Carvalho Silva, presidente do Conselho Directivo da Faculdade de Ciências e Tecnologia da Universidade de Coimbra», ficando salvaguardadas todas as candidaturas que entretanto deram entrada.
 
 11 de Agosto de 2009. - O Director-Geral, António Ângelo Morão Dias.
 

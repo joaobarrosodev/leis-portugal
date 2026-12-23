@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ Portaria n.º 1580/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Força
 
 Tenente:
 
-ALF PILAV 123684-K, Pedro Miguel dos Santos Franco Leandro, BA 11.
+ALF PILAV [número], [nome], BA 11.
 
-ALF PILAV 123686-F, Ricardo Batista Pereira Ribeiro, BA 11.
+ALF PILAV [número], [nome], BA 11.
 
-ALF PILAV 123682-C, Hugo Gonçalves Martins Baptista, BA 11.
+ALF PILAV [número], [nome], BA 11.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2003.
 

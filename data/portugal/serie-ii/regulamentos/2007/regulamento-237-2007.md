@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -266,7 +268,7 @@ Boletim pré-requisito do grupo A;
 
 Procuração, quando for caso disso;
 
-Ficha Enes (do ano em que se candidatou ao ensino superior), comprovativa da realização das provas de ingresso;
+[nome] (do ano em que se candidatou ao ensino superior), comprovativa da realização das provas de ingresso;
 
 Documento emitido pelas autoridades competentes do país que o curso é definido como superior pela legislação do país, se aplicável;
 

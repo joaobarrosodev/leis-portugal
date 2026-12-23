@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 829/2001 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 26 de Março de 2001, proferida por competência própria:
 
-Renovados os contratos de trabalho a termo certo, pelo período de mais seis meses, nos termos do artigo único do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, que deu nova redacção ao artigo 20.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, celebrados com as enfermeiras Ana Maria Gallis Campos C. Duran, Maimuna Bangurá e Maria Eugénia Gomes, com produção de efeitos reportados a 20 de Março de 2001.
+Renovados os contratos de trabalho a termo certo, pelo período de mais seis meses, nos termos do artigo único do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, que deu nova redacção ao artigo 20.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, celebrados com as enfermeiras [nome], [nome], com produção de efeitos reportados a 20 de Março de 2001.
 
 29 de Março de 2001. - O Administrador-Delegado, Leonel Rodrigues.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,18 +142,18 @@ h) Lista da documentação apresentada.
 
 11 - O júri do concurso terá a seguinte composição:
 
-Presidente - Professora-coordenadora Graça Maria Feio da Gama Pereira Antunes de Carvalho.
+Presidente - Professora-coordenadora [nome].
 
 Vogais efectivos:
 
-Professor-coordenador Carlos Manuel Leitão Maia.
+Professor-coordenador [nome].
 
-Professor-adjunto José Manuel Preto Ribeiro.
+Professor-adjunto [nome].
 
 Vogais suplentes:
 
-Professor-adjunto José Rui Casaca Duro Costa.
+Professor-adjunto [nome].
 
-Professora-adjunta Maria Filomena Carrajola Marques Arbona Palmeiro.
+Professora-adjunta [nome].
 
 16 de Maio de 2003. - O Presidente, Nuno Manuel Grilo de Oliveira.

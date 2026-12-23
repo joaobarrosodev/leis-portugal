@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1418904:por
 title: Deliberação n.º 2742/2008
 short_title: null
-summary: Autorizada a licença sem vencimento ao assistente graduado de Medicina Interna Dr. Samuel da Silva Relvas
+summary: Autorizada a licença sem vencimento ao assistente graduado de Medicina Interna Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar de Vila Nova de Gaia de Gaia/Espinho, E. P. E. de 1 de Outubro de 2008:
 
-Samuel da Silva Relvas, assistente graduado de Medicina Interna - autorizada a licença sem vencimento de longa duração nos termos do artigo 17.º do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de Dezembro e artigos 21.º e 22.º do Estatuto Nacional de Saúde, com efeitos a 1 de Outubro de 2008.
+[nome], assistente graduado de Medicina Interna - autorizada a licença sem vencimento de longa duração nos termos do artigo 17.º do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de Dezembro e artigos 21.º e 22.º do Estatuto Nacional de Saúde, com efeitos a 1 de Outubro de 2008.
 
 13 de Outubro de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

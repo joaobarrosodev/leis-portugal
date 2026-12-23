@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2644129:por
 title: Declaração de Rectificação n.º 807/2011
 short_title: null
-summary: Rectificação da classificação profissional de Ana Cristina António de Sousa Viegas, publicada pelo aviso n.º 3106/99,
-  no Diário da República, 2.ª série, n.º 36, de 12 de Fevereiro de 1999
+summary: Rectificação da classificação profissional de [nome], publicada pelo aviso n.º 3106/99, no Diário da República, 2.ª
+  série, n.º 36, de 12 de Fevereiro de 1999
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 807/2011
 
-Por ter sido publicado com inexactidão o aviso n.º 3106/99 no Diário da República, 2.ª série, n.º 36, de 12 de Fevereiro de 1999, no que respeita à classificação profissional atribuída à docente Ana Cristina António de Sousa Viegas, rectifica-se que onde se lê «classificação profissional - 13,5» deve ler-se «classificação profissional - 14,5».
+Por ter sido publicado com inexactidão o aviso n.º 3106/99 no Diário da República, 2.ª série, n.º 36, de 12 de Fevereiro de 1999, no que respeita à classificação profissional atribuída à docente [nome], rectifica-se que onde se lê «classificação profissional - 13,5» deve ler-se «classificação profissional - 14,5».
 
 18 de Abril de 2011. - O Director-Geral dos Recursos Humanos da Educação, Mário Agostinho Alves Pereira.
 

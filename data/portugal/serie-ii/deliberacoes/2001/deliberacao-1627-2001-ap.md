@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1627/2001 - AP. - Por deliberação dos conselhos de administração do Hospital Rainha Santa Isabel - Torres Novas e do Hospital Distrital da Figueira da Foz de 31 de Maio e de 18 de Junho de 2001, respectivamente, e com despachos de ratificação dos conselhos de administração das Administrações Regionais de Saúde de Lisboa e Vale do Tejo e do Centro de 18 de Julho e de 2 de Julho de 2001, respectivamente:
 
-Ângela Reis Félix Moita, assistente de ginecologia/obstetrícia - autorizada a transferência do quadro de pessoal do Hospital Rainha Santa Isabel - Torres Novas, para idêntico lugar no quadro de pessoal deste Hospital, com efeitos a 6 de Agosto de 2001.
+[nome], assistente de ginecologia/obstetrícia - autorizada a transferência do quadro de pessoal do Hospital Rainha Santa Isabel - Torres Novas, para idêntico lugar no quadro de pessoal deste Hospital, com efeitos a 6 de Agosto de 2001.
 
 16 de Agosto de 2001. - A Administradora-Delegada, Isabel Neves.

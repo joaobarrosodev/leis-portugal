@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3054575:por
 title: Portaria n.º 186/2010
 short_title: null
-summary: Promoção a alferes RC do ASP RC NIM 16285102, Gustavo Pinto
+summary: Promoção a alferes RC do ASP RC NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Manda S. Ex.ª o Chefe de Estado Maior do Exército promover ao Posto de Alferes desde 01Out09, nos termos da alínea a) do N.º 1 do Artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, o Aspirante a Oficial a seguir mencionado:
 
-ASP RC NIM 16285102 - Gustavo Rodolfo da Costa Pereira Pinto - DHCM.
+ASP RC NIM [número] - [nome] - DHCM.
 
 Por subdelegação do Exmo Major General DARH, após subdelegação do Exmo Tenente General AGE, por delegação de S. Ex.ªo General CEME.
 

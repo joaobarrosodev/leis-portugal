@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 900/2002 (2.ª série)
 
-Portaria n.º 900/2002 (2.ª série). - Considerando que em 28 de Maio de 2001 o licenciado Manuel Pereira Mesquita Magro cessou funções dirigentes como chefe da Divisão de Intervenção Veterinária do Oeste da Direcção de Serviços de Veterinária da Direcção Regional de Agricultura do Ribatejo e Oeste;
+Portaria n.º 900/2002 (2.ª série). - Considerando que em 28 de Maio de 2001 o licenciado [nome] cessou funções dirigentes como chefe da Divisão de Intervenção Veterinária do Oeste da Direcção de Serviços de Veterinária da Direcção Regional de Agricultura do Ribatejo e Oeste;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

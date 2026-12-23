@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Harpagin, comprimidos a 20 mg de benzobromarona e 100 mg de alopurinol;
 
 Acigugan, comprimidos a 20 mg de benzobromarona e 100 mg de alopurinol.
 
-Em 18 de Julho de 2003, o conselho de administração do INFARMED deliberou revogar a autorização de introdução no mercado dos medicamentos contendo benzobromarona, cujo titular é a empresa Jaba Farmacêutica, S. A., pelo facto de este ter solicitado o seu cancelamento:
+Em 18 de Julho de 2003, o conselho de administração do INFARMED deliberou revogar a autorização de introdução no mercado dos medicamentos contendo benzobromarona, cujo titular é a empresa [nome], S. A., pelo facto de este ter solicitado o seu cancelamento:
 
 Acifugan, comprimidos revestidos a 20 mg de benzobromarona e 100 mg de alopurinol, embalagem de 14 unidades, com o registo n.º 9492025;
 

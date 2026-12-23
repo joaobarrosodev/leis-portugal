@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,8 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-10-23T15:15:35Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -148,34 +151,6 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Nota curricular
 
-Luis Filipe Ferreira da Cruz Matos, nascido a [data].
-
-Habilitações Académicas
-
-Mestre em Sistemas de Informação pela Universidade do Minho em dezembro de 2006, Pós-Graduado em Administração Hospitalar pela Escola Nacional de Saúde Pública em julho de 2001 e Licenciado em Administração e Gestão de Empresas pela Universidade Católica no Porto em setembro de 1996.
-
-Conclusão com aproveitamento do PADIS em 2014 e do curso «Mastering in Health Care Finance» em 2007.
-
-Experiência Profissional
-
-Desde setembro de 2014, vogal do Conselho Diretivo da Administração Central do Sistema de Saúde, I.P.
-
-De março de 2014 a setembro de 2014, vogal executivo do Conselho de Administração do Centro Hospitalar de Vila Nova de Gaia/Espinho.
-
-De novembro de 2011 a março de 2014, gestor da Parceria Público-Privada do Hospital de Braga na Administração Regional do Norte, I.P.
-
-De fevereiro de 2007 a outubro de 2011, administrador hospitalar no Centro Hospitalar do Porto.
-
-De novembro de 2005 a janeiro de 2007, vogal executivo do Conselho de Administração do Hospital Infante D. Pedro, Aveiro.
-
-De novembro de 2000 a outubro de 2005, administrador hospitalar na Unidade Local de Saúde de Matosinhos.
-
-De junho 1999 a setembro de 1999, adjunto de gerente de galeria comercial na Sonae Imobiliária, S.A.
-
-De junho de 1997 a maio de 1999, operador de atendimento direto no Montepio Geral, Ermesinde.
-
-Experiência Académica
-
-Docente da cadeira de Sistemas de Informação e Gestão Financeira no Curso de Pós-graduação em Administração e Gestão da Saúde da Universidade Lusíada do Porto e da cadeira de Instalações Hospitalares na Escola Superior de Biotecnologia da Universidade Católica no Porto.
+[…]
 
 208594614

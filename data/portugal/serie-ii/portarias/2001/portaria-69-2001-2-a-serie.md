@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 69/2001 (2.ª série)
 
-Portaria n.º 69/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército abater ao quadro permanente, nos termos do n.º 6 do artigo 207.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, o primeiro-sargento de infantaria NIM 15201378, Vitorino Ferreira da Rocha, apresentado no Quartel-General da Região Militar do Norte e na situação de licença ilimitada desde 5 de Junho de 1989. Deve ser considerado nesta situação desde 6 de Junho de 1999.
+Portaria n.º 69/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército abater ao quadro permanente, nos termos do n.º 6 do artigo 207.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, o primeiro-sargento de infantaria NIM [número], [nome], apresentado no Quartel-General da Região Militar do Norte e na situação de licença ilimitada desde 5 de Junho de 1989. Deve ser considerado nesta situação desde 6 de Junho de 1999.
 
 22 de Novembro de 2000. - O Chefe do Estado-Maior do Exército, António Eduardo Queiroz Martins Barrento, general.

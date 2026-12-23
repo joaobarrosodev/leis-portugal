@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1512,7 +1514,7 @@ O produto das coimas aplicadas reverte integralmente para a Entidade Gestora.
 
 1 - Os litígios de consumo entre as entidades gestoras e os utilizadores finais no âmbito do presente serviço estão sujeitos a arbitragem necessária quando, por opção expressa dos utilizadores que sejam pessoas singulares, sejam submetidos à apreciação do tribunal arbitral dos centros de arbitragem de conflitos de consumo legalmente autorizados.
 
-Para efeitos do disposto no número anterior, os utilizadores podem submeter a questão objeto de litígio ao CNIACC - Centro Nacional de Informação e Arbitragem de Conflitos de Consumo - Faculdade de Direito da Universidade Nova de Lisboa, Campus de Campolide, 1099-032 Lisboa; Telef. 213847484; E-mail: cniacc@fd.unl.pt.
+Para efeitos do disposto no número anterior, os utilizadores podem submeter a questão objeto de litígio ao CNIACC - Centro Nacional de Informação e Arbitragem de Conflitos de Consumo - Faculdade de Direito da Universidade Nova de Lisboa, Campus de Campolide, 1099-032 Lisboa; Telef. [número]; E-mail: [número].
 
 2 - Os utilizadores podem, ainda, recorrer aos serviços de conciliação e mediação das entidades de resolução alternativa de litígios.
 

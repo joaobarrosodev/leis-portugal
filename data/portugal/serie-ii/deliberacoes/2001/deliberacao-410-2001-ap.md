@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,19 +86,19 @@ validation:
 
 Deliberação n.º 410/2001 - AP. - Por deliberação do conselho de administração de 1 de Novembro de 2000, os enfermeiros, em regime de contrato de trabalho a termo certo no Subgrupo Hospitalar dos Capuchos e Desterro, a seguir indicados foram nomeados, precedendo concurso, por urgente conveniência de serviço, desde 1 de Novembro de 2000, enfermeiros do nível 1, escalão 1, índice 107, do quadro do mesmo Subgrupo Hospitalar:
 
-Alvaro Toro Martin.
+[nome].
 
-Andreia Sofia Candeias Inácio.
+[nome].
 
-Cláudia Sofia Fialho Nisa Fernandes.
+[nome].
 
-Fernando Martin Muñoz.
+[nome].
 
-Oscar Rina Anton.
+[nome].
 
-Patrícia Passos Pereira Lourenço.
+[nome].
 
-Rui Pedro Trindade Pina.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

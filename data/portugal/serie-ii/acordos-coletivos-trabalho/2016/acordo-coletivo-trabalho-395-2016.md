@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -318,15 +320,15 @@ Pelo Empregador Público:
 
 Manuel Luís de Brito Pirrolas, Presidente da União de Freguesias de Trigaches e São Brissos.
 
-José Fernando Parrinha Rosário, Secretário da União de Freguesias de Trigaches e São Brissos.
+[nome], Secretário da União de Freguesias de Trigaches e São Brissos.
 
-Nelson José Chinita Costa Pelado, Tesoureiro da União de Freguesias de Trigaches e São Brissos.
+[nome], Tesoureiro da União de Freguesias de Trigaches e São Brissos.
 
 Pela Associação Sindical:
 
-Vasco de Brito Soares Santana, Membro da Direção Nacional e mandatário do STAL.
+[nome], Membro da Direção Nacional e mandatário do STAL.
 
-Henrique Jesus Robalo Vilallonga, Membro da Direção Nacional e mandatário.
+[nome], Membro da Direção Nacional e mandatário.
 
 Depositado em 12 de agosto de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 252/2016, a fls. 39 do Livro n.º 2.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais ENGAER:
 
 Coronel:
 
-TCOR ENGAER Q 049905-G, José David Mamede de Carvalheira Almeida, DMA.
+TCOR ENGAER Q [número], [nome], DMA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR ENGAER 039616-J, João Guilherme Machado Vieira, verificada em 19 de Dezembro de 2005.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR ENGAER [número], [nome], verificada em 19 de Dezembro de 2005.
 
 Conta a antiguidade e os efeitos administrativos desde 19 de Dezembro de 2005.
 

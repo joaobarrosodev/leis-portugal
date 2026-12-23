@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais NAV:
 
 Tenente-coronel:
 
-MAJ NAV Q 032467-B, Cristóvão dos Santos Pinto Mendes, CMA.
+MAJ NAV Q [número], [nome], CMA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR NAV 032463-K, Miguel Paulo de Sousa Gonçalves, verificada em 9 de Fevereiro de 2004.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR NAV [número], [nome], verificada em 9 de Fevereiro de 2004.
 
 Conta a antiguidade e os efeitos administrativos desde 9 de Fevereiro de 2004.
 

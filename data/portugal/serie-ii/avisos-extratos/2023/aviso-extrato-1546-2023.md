@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:206399146:por
 title: Aviso (extrato) n.º 1546/2023
 short_title: null
-summary: Cessação da comissão de serviço do licenciado António João Nunes Patinhas Gião no cargo de diretor da Alfândega de
-  Faro
+summary: Cessação da comissão de serviço do licenciado [nome] no cargo de diretor da Alfândega de Faro
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Aviso (extrato) n.º 1546/2023
 
-Torna-se público, nos termos e ao abrigo do artigo 25.º, n.º 1, alínea i) da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, que por despacho de 20 de dezembro de 2022 da Senhora Diretora-geral da Autoridade Tributária e Aduaneira, foi autorizada, a pedido do licenciado António João Nunes Patinhas Gião, a cessação da comissão de serviço no cargo de Diretor da Alfândega de Faro, com efeitos a 21 de dezembro de 2022.
+Torna-se público, nos termos e ao abrigo do artigo 25.º, n.º 1, alínea i) da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, que por despacho de 20 de dezembro de 2022 da Senhora Diretora-geral da Autoridade Tributária e Aduaneira, foi autorizada, a pedido do licenciado [nome], a cessação da comissão de serviço no cargo de Diretor da Alfândega de Faro, com efeitos a 21 de dezembro de 2022.
 
 12 de janeiro de 2023. - O Chefe de Divisão, Manuel Silvares Pinheiro.
 

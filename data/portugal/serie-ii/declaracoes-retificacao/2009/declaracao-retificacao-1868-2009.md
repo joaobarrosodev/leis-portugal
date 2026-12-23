@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Contratação por tempo indeterminado de 40 assistentes operacionais
 
-Para os devidos efeitos se torna público que no n.º 1 do [Aviso n.º 13324/2009](https://diariodarepublica.pt/dr/detalhe/aviso/13324-2009-922902) publicado no DR 2.ª série, n.º 144 de 28 de Julho de 2009, no ponto 1.1, onde se lê «Vogais suplentes - Clara Susete Dias Silva e Ana Maria Oliveira Moreira Ramos, ambas técnicas superiores» leia-se «Vogais suplentes - Clara Susete Dias Silva e Rui Manuel Conceição Melo, ambos Técnicos Superiores».
+Para os devidos efeitos se torna público que no n.º 1 do [Aviso n.º 13324/2009](https://diariodarepublica.pt/dr/detalhe/aviso/13324-2009-922902) publicado no DR 2.ª série, n.º 144 de 28 de Julho de 2009, no ponto 1.1, onde se lê «Vogais suplentes - [nome], ambas técnicas superiores» leia-se «Vogais suplentes - [nome], ambos Técnicos Superiores».
 
 30 de Julho de 2009. - O Vereador do Pelouro de Administração e Finanças, com competências delegadas, Celestino Portela.
 

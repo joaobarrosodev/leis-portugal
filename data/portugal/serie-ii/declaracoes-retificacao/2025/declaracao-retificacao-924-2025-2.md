@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Retifica o [Aviso (extrato) n.º 20386/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/20386-2025-928660103), de 12 de agosto, publicado no Diário da República, 2.ª série, n.º 154, de 12 de agosto de 2025
 
-Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 20386/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/20386-2025-928660103), no Diário da República, 2.ª série, n.º 154, de 12 de agosto de 2025, retifica-se o aviso de celebração de contrato de trabalho em funções públicas por tempo indeterminado de um trabalhador na carreira/categoria de assistente técnico ― Jorge Tiago Oliveira Vieira. Assim, no aviso, onde se lê «celebrado contrato de trabalho em funções públicas por tempo indeterminado, com efeitos ao dia 01.08.2025, com o trabalhador, Jorge Tiago Oliveira Vieira na carreira/categoria de Assistente Técnico, para desempenhar funções na Biblioteca Municipal de Vila Verde da Divisão de Educação, vencimento mensal ilíquido de 979,05€, correspondendo à 1.ª posição remuneratória, nível remuneratório 7.» deve ler-se «celebrado contrato de trabalho em regime de emprego apoiado, com efeitos ao dia 1 de agosto de 2025, com o trabalhador Jorge Tiago Oliveira Vieira, na carreira/categoria de assistente técnico, para desempenhar funções na Biblioteca Municipal de Vila Verde da Divisão de Educação, vencimento mensal ilíquido de 979,05 €, correspondendo à 1.ª posição remuneratória, nível remuneratório 7.».
+Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 20386/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/20386-2025-928660103), no Diário da República, 2.ª série, n.º 154, de 12 de agosto de 2025, retifica-se o aviso de celebração de contrato de trabalho em funções públicas por tempo indeterminado de um trabalhador na carreira/categoria de assistente técnico ― [nome]. Assim, no aviso, onde se lê «celebrado contrato de trabalho em funções públicas por tempo indeterminado, com efeitos ao dia 01.08.2025, com o trabalhador, [nome] na carreira/categoria de Assistente Técnico, para desempenhar funções na Biblioteca Municipal de Vila Verde da Divisão de Educação, vencimento mensal ilíquido de 979,05€, correspondendo à 1.ª posição remuneratória, nível remuneratório 7.» deve ler-se «celebrado contrato de trabalho em regime de emprego apoiado, com efeitos ao dia 1 de agosto de 2025, com o trabalhador [nome], na carreira/categoria de assistente técnico, para desempenhar funções na Biblioteca Municipal de Vila Verde da Divisão de Educação, vencimento mensal ilíquido de 979,05 €, correspondendo à 1.ª posição remuneratória, nível remuneratório 7.».
 
 18 de setembro de 2025. - A Vereadora do Ordenamento do Território, Urbanismo e Modernização Administrativa, Eng.ª Michele Alves.
 

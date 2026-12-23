@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1005837:por
 title: Despacho (extracto) n.º 32420/2008
 short_title: null
-summary: Reinício de funções por tempo indeterminado de Maria de Fátima Patrocínio Aguiar
+summary: Reinício de funções por tempo indeterminado de [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Despacho (extracto) n.º 32420/2008
 
-Maria Fátima Patrocínio Aguiar, assistente administrativa especialista, na situação de mobilidade especial, afecta à Secretaria-Geral do Ministério da Educação - reiniciou funções, por tempo indeterminado, na sequência de procedimento adequado publicitado no sigaME, com o código de oferta P20084880, na Secretaria-Geral do Ministério da Agricultura, do Desenvolvimento Rural e das Pescas, em 01 de Dezembro de 2008.
+[nome], assistente administrativa especialista, na situação de mobilidade especial, afecta à Secretaria-Geral do Ministério da Educação - reiniciou funções, por tempo indeterminado, na sequência de procedimento adequado publicitado no sigaME, com o código de oferta P20084880, na Secretaria-Geral do Ministério da Agricultura, do Desenvolvimento Rural e das Pescas, em 01 de Dezembro de 2008.
 
 11 de Dezembro de 2008. - A Secretária-Geral, Luísa Maria Neves Monteiro Dangues Tomás.

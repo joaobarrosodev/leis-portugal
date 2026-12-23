@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Regulamento da Taxa Municipal Turística de Terras de Bouro
 
 Preâmbulo
 
-A atividade turística no Município de Terras de Bouro tem vindo a denotar um desenvolvimento muito significativo ao longo dos anos, afirmando o Município como um dos principais destinos turísticos dos Municípios que fazem parte do Parque Nacional da Peneda Gerês.
+A atividade turística no Município de Terras de Bouro tem vindo a denotar um desenvolvimento muito significativo ao longo dos anos, afirmando o Município como um dos principais destinos turísticos dos Municípios que fazem parte do Parque Nacional da [nome].
 
 Terras de Bouro, e em particular o Gerês, enquanto destino de referência turística e em desenvolvimento constante, associado à população residente e à população migrante que, durante o período de Verão, acorre ao concelho, implica um investimento por parte do Município, nomeadamente através da realização de obras de manutenção, construção, reabilitação e requalificação dos bens do domínio público e privado municipal, assim como dos jardins e espaços públicos.
 
@@ -164,7 +166,7 @@ a) Da promoção da atividade económica e turística, incluindo equipamentos e 
 
 b) Do melhoramento e conservação de bens e equipamentos municipais de utilização coletiva, mais concretamente no que respeita a vias de circulação automóvel e pedonal e ciclovias, aos espaços verdes e de lazer;
 
-c) Da promoção e criação de infraestruturas de oferta cultural, artística e de lazer dirigidos aos visitantes, em particular nas zonas turísticas de excelência, como são o Parque Nacional da Peneda Gerês, Irmandade de São Bento da Porta Aberta, Marina de Rio Caldo, Praia de Alqueirão e outras praias fluviais do concelho, aldeias históricas, Geira Romana, entre outros;
+c) Da promoção e criação de infraestruturas de oferta cultural, artística e de lazer dirigidos aos visitantes, em particular nas zonas turísticas de excelência, como são o Parque Nacional da [nome], Irmandade de São Bento da Porta Aberta, [nome], Praia de Alqueirão e outras praias fluviais do concelho, aldeias históricas, [nome], entre outros;
 
 d) Realização de eventos de promoção turística potenciadores de maior atração de visitantes, como a abertura da época termal e realização de eventos desportivos;
 

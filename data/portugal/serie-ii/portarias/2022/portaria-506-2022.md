@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:183074177:por
 title: Portaria n.º 506/2022
 short_title: null
-summary: Nomeação do Sargento-Chefe José Manuel de Jesus Pinto da Silva
+summary: Nomeação do Sargento-Chefe [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, 2.º, 3.º, 8.º, 9.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, e pela [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de dezembro, e nos termos da [Portaria n.º 780/2015](https://diariodarepublica.pt/dr/detalhe/portaria/780-2015-70510001), de 28 de setembro, o seguinte:
 
-1 - Nomear o 084894-J Sargento-Chefe Operador de Meteorologia José Manuel de Jesus Pinto da Silva para o cargo «121.100.002 - Arquivista/Amanuense», no Gabinete do Adido de Defesa, junto da Embaixada de Portugal em Argel, Argélia, em substituição do 12391788 Sargento-Chefe de Transmissões Adelino dos Santos Pinto, que fica exonerado do cargo a partir da data em que o militar ora nomeado assume funções.
+1 - Nomear o [número] Sargento-Chefe Operador de Meteorologia [nome] para o cargo «121.100.002 - Arquivista/Amanuense», no Gabinete do Adido de Defesa, junto da Embaixada de Portugal em Argel, Argélia, em substituição do [número] Sargento-Chefe de Transmissões [nome], que fica exonerado do cargo a partir da data em que o militar ora nomeado assume funções.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual prorrogação ou antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

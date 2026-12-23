@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Retificação do [Aviso n.º 24034/2023](https://diariodarepublica.pt/dr/detalhe/aviso/24034-2023-229915645), publicado no Diário da República, 2.ª série, n.º 238, de 12 de dezembro de 2023
 
-Onde se lê «Aviso (extrato) n.º 5569/2020, de 01 de abril, publicado no Diário da República, 2.ª série, n.º 65» e «Maria Leonor Guerreiro Vicente Pereira» deve ler-se «Aviso (extrato) n.º 3462/2023, de 16 de fevereiro, publicado no Diário da República, 2.ª série, n.º 34» e «Maria Leonor Guerreiro Vicente Pereira Alves»
+Onde se lê «Aviso (extrato) n.º 5569/2020, de 01 de abril, publicado no Diário da República, 2.ª série, n.º 65» e «[nome]» deve ler-se «Aviso (extrato) n.º 3462/2023, de 16 de fevereiro, publicado no Diário da República, 2.ª série, n.º 34» e «[nome]»
 
 21 de dezembro de 2023. - A Chefe de Divisão de Gestão de Pessoas, Maria Margarida Ribes.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,12 +94,12 @@ validation:
 
 Por deliberação do Conselho Directivo, de 25 de Julho de 2008, cumpridas as disposições legais dos Artigos 34.º e 41.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, através de procedimento de selecção para reinício de funções por tempo indeterminado, P20083475, para o qual não resultaram opositores obrigatórios, nomeiam-se as Educadoras de Juventude abaixo identificadas, em comissão de serviço extraordinária, nos termos conjugados da alínea e) do Artigo 4.º, e do n.º 2 do Artigo 6.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, com vista ao exercício de funções correspondentes à carreira de técnico de educação, na categoria de técnica de 2.ª classe, lugares constantes do mapa de pessoal aprovado pela Portaria 319/2003, de 21 de Abril, com as alterações posteriormente introduzidas.
 
-Conceição de Jesus Pires Pinto Silva;
+[nome];
 
-Fernanda Maria Gil Barroca Proença;
+[nome];
 
-Mónica Cristina Pereira Fontão Gonçalves Brito;
+[nome];
 
-Raquel Alexandra Brito Costa Oliveira.
+[nome].
 
 8 de Setembro de 2008. - A Presidente do Conselho Directivo, Maria Joaquina Madeira.

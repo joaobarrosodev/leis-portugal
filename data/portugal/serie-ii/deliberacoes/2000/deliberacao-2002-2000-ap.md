@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2002/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 2 de Novembro de 2000:
 
-Maria Elisabete Dias Reis, Maria Luísa da Costa Carvalho e Rosa do Carmo Monteiro Borges Barbosa, assistentes administrativas com nomeação definitiva, precedendo concurso interno condicionado - promovidas a assistentes administrativas principais para lugares do quadro de pessoal deste Hospital, em regime de tempo completo, ficando exoneradas da anterior categoria à data da aceitação de nomeação da nova categoria. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], assistentes administrativas com nomeação definitiva, precedendo concurso interno condicionado - promovidas a assistentes administrativas principais para lugares do quadro de pessoal deste Hospital, em regime de tempo completo, ficando exoneradas da anterior categoria à data da aceitação de nomeação da nova categoria. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 7 de Novembro de 2000. - O Director, Carlos Manuel Pinto Ribeiro.

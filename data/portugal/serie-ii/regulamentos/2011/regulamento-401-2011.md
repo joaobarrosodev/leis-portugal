@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -259,7 +261,7 @@ Fotocópia do cartão de contribuinte fiscal.
 
 Procuração, quando for caso disso.
 
-Ficha Enes (do ano em que se candidatou ao Ensino Superior), comprovativo da realização das provas de ingresso ou, para os candidatos que tenham sido admitidos por regimes que não obrigaram ao exame nacional de acesso e ou classificação no ensino secundário, documento comprovativo da sua forma de acesso e ingresso no par estabelecimento/curso anterior, com indicação da respectiva classificação final.
+[nome] (do ano em que se candidatou ao Ensino Superior), comprovativo da realização das provas de ingresso ou, para os candidatos que tenham sido admitidos por regimes que não obrigaram ao exame nacional de acesso e ou classificação no ensino secundário, documento comprovativo da sua forma de acesso e ingresso no par estabelecimento/curso anterior, com indicação da respectiva classificação final.
 
 Documento emitido pelas autoridades competentes do país que o curso é definido como superior pela legislação do país, se aplicável.
 

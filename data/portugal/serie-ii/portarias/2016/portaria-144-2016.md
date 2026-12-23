@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Nestes termos, e em conformidade com o disposto no n.º 1 do artigo 22.º do [De
 
 4.º Determinar que a presente portaria produz efeitos no dia 1 de setembro de 2015.
 
-22 de abril de 2016. - Pelo Ministro das Finanças, o Secretário de Estado do Orçamento, João Rodrigo Reis Carvalho Leão. - 22 de janeiro de 2016. - Pelo Ministro da Educação, a Secretária de Estado Adjunta e da Educação, Alexandra Ludomila Ribeiro Fernandes Leitão.
+22 de abril de 2016. - Pelo Ministro das Finanças, o Secretário de Estado do Orçamento, [nome]. - 22 de janeiro de 2016. - Pelo Ministro da Educação, a Secretária de Estado Adjunta e da Educação, [nome].
 
 ## ANEXO — Contratos - 2015/2016
 

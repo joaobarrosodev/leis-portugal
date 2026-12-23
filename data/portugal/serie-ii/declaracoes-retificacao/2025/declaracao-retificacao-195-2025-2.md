@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter sido alterada a constituição do júri, procede-se à retificação do [Despacho (extrato) n.º 1614/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/1614-2025-905997333), publicado no Diário da República, 2.ª série, n.º 24, de 4 de fevereiro de 2025. Assim, onde se lê:
 
-«Marta Maria Lopes Cordeiro, Professora Coordenadora e Presidente do Conselho Técnico Científico, da Escola Superior de Teatro e Cinema por delegação de competências do Presidente do Instituto Politécnico de Lisboa.»
+«[nome], Professora Coordenadora e Presidente do Conselho Técnico Científico, da Escola Superior de Teatro e Cinema por delegação de competências do Presidente do Instituto Politécnico de Lisboa.»
 
 deve ler-se:
 
-«Marta Filipe de Matos Ribeiro Mendes, Professora Coordenadora da Escola Superior de Teatro e Cinema, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.»
+«[nome], Professora Coordenadora da Escola Superior de Teatro e Cinema, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.»
 
 14 de fevereiro de 2025. - O Presidente do IPL, Prof. Doutor Elmano da Fonseca Margato.
 

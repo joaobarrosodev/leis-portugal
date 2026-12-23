@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ III. Decisão
 
 Pelo exposto, o Tribunal Constitucional decide não declarar a inconstitucionalidade, com força obrigatória geral, das normas constantes da alínea b) do n.º 1 e dos n.os 3 e 4 - quanto a este último, no segmento em que remete para aquelas normas - do artigo 41.º do [Decreto-Lei n.º 503/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-1999-643282), de 20 de novembro, na redação dada pelo artigo 6.º da [Lei n.º 11/2014](https://diariodarepublica.pt/dr/detalhe/lei/11-2014-572144), de 6 de março.
 
-Lisboa, 21 de novembro de 2017 - Gonçalo Almeida Ribeiro - Maria José Rangel de Mesquita - Maria de Fátima Mata-Mouros (com declaração) - Pedro Machete (com declaração) - João Pedro Caupers - Lino Rodrigues Ribeiro (com declaração) - Fernando Vaz Ventura - José Teles Pereira (vencido nos termos da declaração junta) - Joana Fernandes Costa (vencida nos termos da declaração junta) - Catarina Sarmento e Castro (vencida, nos termos da declaração de voto junta) - Maria Clara Sottomayor (vencida, nos termos da declaração anexa) - Claudio Monteiro (vencido, nos termos da declaração anexa) - Manuel da Costa Andrade.
+Lisboa, 21 de novembro de 2017 - [nome] - [nome] - [nome] (com declaração) - [nome] (com declaração) - [nome] - [nome] (com declaração) - [nome] - [nome] (vencido nos termos da declaração junta) - [nome] (vencida nos termos da declaração junta) - [nome] (vencida, nos termos da declaração de voto junta) - [nome] (vencida, nos termos da declaração anexa) - [nome] (vencido, nos termos da declaração anexa) - [nome].
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional:
 

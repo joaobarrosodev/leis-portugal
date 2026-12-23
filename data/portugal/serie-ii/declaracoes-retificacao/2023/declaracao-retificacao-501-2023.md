@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Onde se lê:
 
-«Nélia Cristina Lopes Filipe, em regime de tempo integral 100 % e exclusividade no período de 01/10/2022 a 31/07/2023»
+«[nome], em regime de tempo integral 100 % e exclusividade no período de 01/10/2022 a 31/07/2023»
 
 deve ler-se:
 
-«Nélia Cristina Lopes Filipe, em regime de tempo integral 100 % e exclusividade no período de 03/10/2022 a 30/09/2023»
+«[nome], em regime de tempo integral 100 % e exclusividade no período de 03/10/2022 a 30/09/2023»
 
 27 de junho de 2023. - O Presidente, João Miguel Raimundo Peres Moutão.
 

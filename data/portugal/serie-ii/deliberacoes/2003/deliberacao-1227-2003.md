@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1227/2003. - Por deliberação do conselho de administração do Hospital de Santa Marta, S. A., de 16 de Julho de 2003:
 
-Maria Rosário Rosado Fachadas, técnica de radiologia de 2.ª classe - anulada a nomeação para o quadro deste Hospital, publicada no Diário da República, 2.ª série, n.º 128, de 3 de Junho de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica de radiologia de 2.ª classe - anulada a nomeação para o quadro deste Hospital, publicada no Diário da República, 2.ª série, n.º 128, de 3 de Junho de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 28 de Julho de 2003. - Pelo Conselho de Administração, o Administrador, A. Santos Silva.

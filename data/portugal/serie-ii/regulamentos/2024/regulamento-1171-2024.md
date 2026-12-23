@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -203,11 +205,11 @@ g) "Titular de dados": Pessoa singular identificada ou identificável a quem os 
 
 ###### Artigo 4.º — Responsável pelo Tratamento
 
-O responsável pelo tratamento dos dados é a Freguesia de Ourique, contactável através da via correio eletrónico Junta Freguesia Ourique juntafreguesiaourique@gmail.com, pelo telefone: +351 286 512 451 e ainda presencialmente.
+O responsável pelo tratamento dos dados é a Freguesia de Ourique, contactável através da via correio eletrónico Junta Freguesia Ourique [número], pelo telefone: +[número] e ainda presencialmente.
 
 ###### Artigo 5.º — Encarregado de Proteção de Dados
 
-1 - Nos termos do artigo 37.º do RGPD e dos artigos 9.º e 12.º da [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 08 agosto, a Freguesia de Ourique designou um encarregado de proteção de dados, o qual pode ser contactado através do correio eletrónico: juntafreguesiaourique@gmail.com
+1 - Nos termos do artigo 37.º do RGPD e dos artigos 9.º e 12.º da [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 08 agosto, a Freguesia de Ourique designou um encarregado de proteção de dados, o qual pode ser contactado através do correio eletrónico: [número]
 
 2 - Nos termos dos artigos 37.º a 39.º do RGPD e do artigo 11.º da Lei n.º 58/2109 de 08 de agosto, são funções do Encarregado de Proteção de Dados:
 
@@ -883,9 +885,9 @@ O (A) Funcionário (a)
 
 ## ANEXO I - C — Informação sobre o tratamento de dados e direitos dos titulares
 
-Responsável pelo tratamento de dados pessoais: Junta de Freguesia de Ourique, com sede na Rua da Umbria, n.º 19, 7670-267 Ourique, contactável através do correio eletrónico: juntafreguesiaourique@gmail.com ou pelo telefone n.º 286 512 451, ou ainda presencialmente no horário de funcionamento da Junta de Freguesia de Ourique
+Responsável pelo tratamento de dados pessoais: Junta de Freguesia de Ourique, com sede na Rua da Umbria, n.º 19, 7670-267 Ourique, contactável através do correio eletrónico: [número] ou pelo telefone n.º [número], ou ainda presencialmente no horário de funcionamento da Junta de Freguesia de Ourique
 
-Encarregado de proteção de dados: O encarregado de proteção de dados da Junta de Freguesia de Ourique, contactável através do correio eletrónico: juntafreguesiaourique@gmail.com ou pelo telefone n.º 286 512 451, ou ainda presencialmente no horário de funcionamento da Junta de Freguesia de Ourique.
+Encarregado de proteção de dados: O encarregado de proteção de dados da Junta de Freguesia de Ourique, contactável através do correio eletrónico: [número] ou pelo telefone n.º [número], ou ainda presencialmente no horário de funcionamento da Junta de Freguesia de Ourique.
 
 Finalidade do tratamento: A tramitação nos serviços municipais, por exigência legal, de procedimentos administrativos ou contratuais seja oficiosamente ou a requerimento dos titulares dos dados. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 
@@ -999,7 +1001,7 @@ As medidas adotadas ou propostas pelo responsável pelo tratamento para reparar 
 
 (descrever)
 
-Poderá contactar o Encarregado de Proteção de Dados da Freguesia de Ourique através do correio eletrónico: juntafreguesiaourique@gmail.com ou pelo telefone n.º 286 512 451, para obter mais informações.
+Poderá contactar o Encarregado de Proteção de Dados da Freguesia de Ourique através do correio eletrónico: [número] ou pelo telefone n.º [número], para obter mais informações.
 
 Ourique, de ... de ... 20...
 
@@ -1043,7 +1045,7 @@ Contactos eletrónicos com a Junta de Freguesia: Os contactos eletrónicos devem
 
 Titulares dos dados: São as pessoas singulares cujos dados pessoais são tratados pelo Município, na prossecução das suas obrigações legais.
 
-Responsável pelo tratamento: Junta de Freguesia de Ourique, contactável através de: juntafreguesiaourique@gmail.com ou pelo telefone n.º 286 512 451, ou ainda, presencialmente, na morada indicada.
+Responsável pelo tratamento: Junta de Freguesia de Ourique, contactável através de: [número] ou pelo telefone n.º [número], ou ainda, presencialmente, na morada indicada.
 
 Finalidades do tratamento: A tramitação nos serviços municipais, por exigência legal, de procedimentos administrativos ou a celebração de contratos, seja oficiosamente ou a requerimento dos titulares dos dados. O cumprimento pela Junta das suas atribuições ou obrigações legais e das suas funções de interesse público ou autoridade pública enquanto órgão de administração pública. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 
@@ -1075,7 +1077,7 @@ O (A) Titular
 
 Responsável pelo tratamento: Junta de Freguesia de Ourique
 
-Encarregado de proteção de dados: O encarregado de proteção de dados da Junta de Freguesia, contactável através do correio eletrónico: juntafreguesiaourique@gmail.com ou pelo telefone n.º 286 512 451, ou ainda presencialmente no horário de funcionamento da Junta de Freguesia.
+Encarregado de proteção de dados: O encarregado de proteção de dados da Junta de Freguesia, contactável através do correio eletrónico: [número] ou pelo telefone n.º [número], ou ainda presencialmente no horário de funcionamento da Junta de Freguesia.
 
 Finalidade do tratamento de dados: A tramitação nos serviços municipais, por exigência legal, de procedimentos administrativos ou a celebração de contratos, seja oficiosamente ou a requerimento dos titulares dos dados. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 

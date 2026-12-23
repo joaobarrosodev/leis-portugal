@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1846/2009
 
-Por ter saído com inexactidão no Diário da República n.º 144, 2.ª Série, de 28 de Julho de 2009, o [Despacho n.º 17353/2009](https://diariodarepublica.pt/dr/detalhe/despacho/17353-2009-922358), relativo à nomeação para o cargo de Subdirectora, rectifica-se onde se lê "Dora Isabel Lúcio Morgado Pereira" deve ler-se "Dora Isabel Lúcio Morgado".
+Por ter saído com inexactidão no Diário da República n.º 144, 2.ª Série, de 28 de Julho de 2009, o [Despacho n.º 17353/2009](https://diariodarepublica.pt/dr/detalhe/despacho/17353-2009-922358), relativo à nomeação para o cargo de Subdirectora, rectifica-se onde se lê "[nome]" deve ler-se "[nome]".
 
 28 de Julho de 2009. - O Director, César Gabriel Barreira.
 

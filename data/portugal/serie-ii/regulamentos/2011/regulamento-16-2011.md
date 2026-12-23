@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,21 +88,21 @@ validation:
 
 # Regulamento n.º 16/2011
 
-Ao abrigo da alínea o) do n.º 1 do artigo 92.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, e alínea n) do n.º 2 do artigo 27.º dos Estatutos do IPS, aprovo o Regulamento do Programa Sócrates/Erasmus - Mobilidade de Outgoing de Estudantes do Instituto Politécnico de Santarém, constante do anexo a este despacho e que dele faz parte integrante.
+Ao abrigo da alínea o) do n.º 1 do artigo 92.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, e alínea n) do n.º 2 do artigo 27.º dos Estatutos do IPS, aprovo o Regulamento do Programa Sócrates/[nome] - Mobilidade de Outgoing de Estudantes do Instituto Politécnico de Santarém, constante do anexo a este despacho e que dele faz parte integrante.
 
 Instituto Politécnico de Santarém, 28 de Dezembro de 2010. - O Presidente do Instituto, Jorge Alberto Guerra Justino, (Professor-Coordenador com Agregação).
 
-## ANEXO — Regulamento do Programa de Sócrates/Erasmus Mobilidade de Outgoing de Estudantes
+## ANEXO — Regulamento do Programa de Sócrates/[nome]
 
 Preambulo
 
-A presidência do Instituto Politécnico de Santarém decidiu implementar um conjunto de medidas incentivadoras da internacionalização e da mobilidade, quer de alunos em todos os ciclos da sua formação, quer de docentes. No que se refere em particular ao Programa de Aprendizagem ao Longo da Vida/Subprograma Erasmus, procurar-se-á incrementar a mobilidade de estudantes, de modo a possibilitar-lhes realizarem períodos de formação em instituições estrangeiras, com as quais as Escolas do IPS têm acordos bilaterais de envio e recepção de alunos. Assim, com o objectivo de se efectuar a necessária harmonização de processos em todas as Escolas do Instituto, bem como promover com transparência e equidade do próprio processo, este documento pretende regular as condições de candidatura e selecção dos estudantes candidatos a bolsas de mobilidade Erasmus. Procura-se, deste modo, reconhecer a mobilidade como factor essencial do processo de aquisição de competências e de preparação para a vida activa por parte do estudante e contribuir para a melhoria da qualidade do ensino ministrado nas Escolas do Instituto, uma vez que se promove uma melhor inserção da instituição, no espaço europeu de ensino superior e no espírito e modelo reflectidos nos documentos decorrentes da Declaração de Bolonha.
+A presidência do Instituto Politécnico de Santarém decidiu implementar um conjunto de medidas incentivadoras da internacionalização e da mobilidade, quer de alunos em todos os ciclos da sua formação, quer de docentes. No que se refere em particular ao Programa de Aprendizagem ao Longo da Vida/[nome], procurar-se-á incrementar a mobilidade de estudantes, de modo a possibilitar-lhes realizarem períodos de formação em instituições estrangeiras, com as quais as Escolas do IPS têm acordos bilaterais de envio e recepção de alunos. Assim, com o objectivo de se efectuar a necessária harmonização de processos em todas as Escolas do Instituto, bem como promover com transparência e equidade do próprio processo, este documento pretende regular as condições de candidatura e selecção dos estudantes candidatos a bolsas de mobilidade [nome]. Procura-se, deste modo, reconhecer a mobilidade como factor essencial do processo de aquisição de competências e de preparação para a vida activa por parte do estudante e contribuir para a melhoria da qualidade do ensino ministrado nas Escolas do Instituto, uma vez que se promove uma melhor inserção da instituição, no espaço europeu de ensino superior e no espírito e modelo reflectidos nos documentos decorrentes da Declaração de Bolonha.
 
 ### Capítulo I — Disposições Gerais
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente regulamento define as regras gerais de funcionamento da Acção Erasmus do Programa de Aprendizagem ao Longo da Vida - adiante designado Programa - no que respeita exclusivamente à mobilidade dos estudantes pertencentes ao Instituto Politécnico de Santarém.
+1 - O presente regulamento define as regras gerais de funcionamento da Acção [nome] ao Longo da Vida - adiante designado Programa - no que respeita exclusivamente à mobilidade dos estudantes pertencentes ao Instituto Politécnico de Santarém.
 
 2 - Os princípios nele contidos, bem como as regras enunciadas são aplicáveis a todas as Escolas do Instituto.
 
@@ -112,9 +114,9 @@ A presidência do Instituto Politécnico de Santarém decidiu implementar um con
 
 2 - O Gabinete de Mobilidade e Cooperação Internacional, adiante designado GMCI assegura a execução dos actos que no âmbito daquela gestão vierem a ser praticados.
 
-3 - Em cada Escola, a gestão do Programa é assegurada por um docente, designado "Coordenador Erasmus", cabendo a sua nomeação ao órgão que nos respectivos Estatutos para tal for competente.
+3 - Em cada Escola, a gestão do Programa é assegurada por um docente, designado "[nome]", cabendo a sua nomeação ao órgão que nos respectivos Estatutos para tal for competente.
 
-4 - A nomeação do "Coordenador Erasmus" bem como a sua eventual substituição, devem ser comunicadas ao GMCI.
+4 - A nomeação do "[nome]" bem como a sua eventual substituição, devem ser comunicadas ao GMCI.
 
 ###### Artigo 3.º — Atribuições das Escolas na Gestão do Programa
 
@@ -130,7 +132,7 @@ d) Enviar ao GMCI a lista dos candidatos a quem foi concedida mobilidade e a que
 
 e) Informar os estudantes que foram seleccionados e definir com eles os procedimentos necessários para executarem a mobilidade, bem como os planos de estudos que serão realizados na instituição de acolhimento.
 
-f) A elaboração e assinatura do Learning Agreement por parte do Coordenador Erasmus.
+f) A elaboração e assinatura do Learning Agreement por parte do [nome].
 
 g) A remessa do Learning Agreement à instituição de acolhimento, após ter recolhido a assinatura do coordenador institucional.
 
@@ -142,7 +144,7 @@ j) O envio ao GMCI da seguinte documentação respeitante ao aluno enviado para 
 
 Após a selecção do candidato
 
-Ficha de estudante Erasmus (fornecida pelo GMCI)
+Ficha de estudante [nome] (fornecida pelo GMCI)
 
 Fotocópia do BI
 
@@ -152,7 +154,7 @@ Comprovativo do NIB
 
 Learning Agreement
 
-Carta do Estudante Erasmus Após o regresso do período de mobilidade
+Carta do Estudante [nome] o regresso do período de mobilidade
 
 Declaração da estadia assinada e carimbada que confirme o período de estudos realizado no estrangeiro.
 
@@ -186,7 +188,7 @@ n = % de estudantes da respectiva escola no total de estudantes do IPS v = % vag
 
 ###### Artigo 5.º — Candidaturas
 
-1 - Em cada ano, podem candidatar-se ao programa Erasmus todos os estudantes dos cursos conferentes de grau que tenham já obtido um mínimo de 60 ECTS.
+1 - Em cada ano, podem candidatar-se ao programa [nome] todos os estudantes dos cursos conferentes de grau que tenham já obtido um mínimo de 60 ECTS.
 
 2 - Para efeitos de realização de mobilidade, os estudantes matriculados no 1ºciclo terão de ter realizado - no mínimo - 60 ECTS.
 
@@ -220,21 +222,21 @@ Média de curso correspondente aos ECTS realizados Idade
 
 ###### Artigo 8.º — Tramitação
 
-1 - Após a ordenação e selecção dos candidatos, a respectiva lista será divulgada aos interessados, os quais - caso entendam - poderão reclamar no prazo de 48 Horas em requerimento dirigido ao coordenador Erasmus da respectiva Escola.
+1 - Após a ordenação e selecção dos candidatos, a respectiva lista será divulgada aos interessados, os quais - caso entendam - poderão reclamar no prazo de 48 Horas em requerimento dirigido ao coordenador [nome] da respectiva Escola.
 
-2 - Após a divulgação definitiva das listas, os estudantes seleccionados serão convocados pelo coordenador Erasmus, com o propósito de - em articulação com o coordenador do respectivo curso - se iniciar o processo de definição das unidades curriculares a realizar na instituição de acolhimento.
+2 - Após a divulgação definitiva das listas, os estudantes seleccionados serão convocados pelo coordenador [nome], com o propósito de - em articulação com o coordenador do respectivo curso - se iniciar o processo de definição das unidades curriculares a realizar na instituição de acolhimento.
 
-3 - Uma vez finalizado o processo referido no ponto anterior e obtida confirmação da aceitação por parte da instituição de acolhimento, os estudantes assinarão um contrato que lhes confere o estatuto de estudante Erasmus.
+3 - Uma vez finalizado o processo referido no ponto anterior e obtida confirmação da aceitação por parte da instituição de acolhimento, os estudantes assinarão um contrato que lhes confere o estatuto de estudante [nome].
 
 ###### Artigo 9.º — Bolsas
 
-1 - Em cada escola serão divulgadas previamente ao inicio do concurso e a titulo condicional, o número de bolsas de mobilidade Erasmus a atribuir.
+1 - Em cada escola serão divulgadas previamente ao inicio do concurso e a titulo condicional, o número de bolsas de mobilidade [nome] a atribuir.
 
-2 - O descrito no ponto anterior é feito sem prejuízo de poderem ser enviados para mobilidade outros estudantes com estatuto de "Estudante Erasmus"que eventualmente estejam interessados e cuja bolsa não lhes foi atribuída por falta de "plafond "para o efeito.
+2 - O descrito no ponto anterior é feito sem prejuízo de poderem ser enviados para mobilidade outros estudantes com estatuto de "[nome]"que eventualmente estejam interessados e cuja bolsa não lhes foi atribuída por falta de "plafond "para o efeito.
 
 3 - O montante das bolsas de mobilidade é fixado anualmente e é variável consoante o país de acolhimento.
 
-4 - Independentemente da duração da mobilidade, em cada ciclo de estudos, cada candidato só pode usufruir uma única vez do estatuto e da bolsa Erasmus.
+4 - Independentemente da duração da mobilidade, em cada ciclo de estudos, cada candidato só pode usufruir uma única vez do estatuto e da bolsa [nome].
 
 ### Capítulo III — Reconhecimento Académico e Deveres do Estudante
 
@@ -246,15 +248,15 @@ Média de curso correspondente aos ECTS realizados Idade
 
 3 - Nas mobilidades com duração inferior a 6 meses, só deverão ser creditados até 36 ECTS. Os restantes ECTS obtidos constarão do suplemento ao diploma.
 
-4 - As unidades curriculares são creditadas no diploma do estudante, desde que correspondam ao programa previamente definido em conjunto pelo estudante e o respectivo coordenador Erasmus.
+4 - As unidades curriculares são creditadas no diploma do estudante, desde que correspondam ao programa previamente definido em conjunto pelo estudante e o respectivo coordenador [nome].
 
-5 - Para o efeito do previsto no número anterior, o estudante deve comunicar ao coordenador Erasmus qualquer eventual alteração ao plano de estudos que ocorra durante a sua estadia em mobilidade e aguardar o respectivo assentimento para proceder à alteração pretendida.
+5 - Para o efeito do previsto no número anterior, o estudante deve comunicar ao coordenador [nome] qualquer eventual alteração ao plano de estudos que ocorra durante a sua estadia em mobilidade e aguardar o respectivo assentimento para proceder à alteração pretendida.
 
 6 - A creditação da formação obtida ocorre após o envio por parte da instituição de acolhimento do certificado de transcrição de notas.
 
 7 - O estudante poderá realizar unidades curriculares na instituição de acolhimento, para além daquelas que fazem parte do respectivo plano, sendo essas unidades serão integradas no suplemento ao diploma.
 
-8 - Para efeitos do ponto anterior, o estudante no final da mobilidade deve veicular essa informação ao coordenador Erasmus, acompanhada do comprovativo das unidades curriculares realizadas.
+8 - Para efeitos do ponto anterior, o estudante no final da mobilidade deve veicular essa informação ao coordenador [nome], acompanhada do comprovativo das unidades curriculares realizadas.
 
 9 - No final da mobilidade será realizada a conversão das notas, de acordo com as indicações emitidas pela Agencia Nacional.
 
@@ -264,7 +266,7 @@ Média de curso correspondente aos ECTS realizados Idade
 
 2 - A violação do disposto no número anterior, pode ter como consequência imediata a notificação do estudante para o imediato regresso a Portugal, para a restituição integral dos valores recebidos a título de bolsa de mobilidade, ou para a suspensão do seu pagamento.
 
-3 - As sanções previstas no número anterior são aplicadas pelo respectivo coordenador Erasmus após, quer da recepção da informação proveniente da instituição de acolhimento, quer da audição do estudante.
+3 - As sanções previstas no número anterior são aplicadas pelo respectivo coordenador [nome] após, quer da recepção da informação proveniente da instituição de acolhimento, quer da audição do estudante.
 
 4 - È dever do estudante - uma vez chegado à instituição de acolhimento -comunicar com o responsável da instituição de origem, com a maior brevidade possível e facultar a respectiva morada e meios de contacto, bem como outras informações consideradas pertinentes pela instituição de origem.
 
@@ -274,15 +276,15 @@ Média de curso correspondente aos ECTS realizados Idade
 
 2 - Na eventualidade referida no ponto anterior tem obrigatoriamente de informar a instituição de acolhimento e contactar de imediato o coordenador da sua escola de origem.
 
-3 - Caberá ao coordenador Erasmus apreciar os motivos evocados e determinar -em cada caso - se há ou não lugar à reposição total ou parcial dos financiamentos já recebidos pelo estudante.
+3 - Caberá ao coordenador [nome] apreciar os motivos evocados e determinar -em cada caso - se há ou não lugar à reposição total ou parcial dos financiamentos já recebidos pelo estudante.
 
-4 - Nestes casos, o coordenador Erasmus também poderá determinar a não creditação da formação obtida pelo estudante no período de mobilidade entretanto efectuado.
+4 - Nestes casos, o coordenador [nome] também poderá determinar a não creditação da formação obtida pelo estudante no período de mobilidade entretanto efectuado.
 
 ###### Artigo 13.º — Relatórios de mobilidade
 
 1 - O estudante - após o seu regresso do período de mobilidade - terá de realizar obrigatoriamente um relatório que será preenchido segundo as normas fixadas pela Agencia Nacional e enviado a este organismo.
 
-2 - Por iniciativa própria ou por determinação do respectivo coordenador, o estudante poderá ainda realizar um outro relatório - a ser entregue ao coordenador Erasmus - no qual deve focar a experiencia que viveu e todos os outros aspectos que entenda como relevantes.
+2 - Por iniciativa própria ou por determinação do respectivo coordenador, o estudante poderá ainda realizar um outro relatório - a ser entregue ao coordenador [nome] - no qual deve focar a experiencia que viveu e todos os outros aspectos que entenda como relevantes.
 
 3 - A divulgação pública desses documentos está sujeita autorização pévia por parte do estudante
 

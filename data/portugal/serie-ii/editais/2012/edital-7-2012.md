@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -184,15 +186,15 @@ Presidente - Carlos Alberto Sequeira, Reitor da Universidade de Trás-os-Montes 
 
 Vogais:
 
-Manuel Alves Rodrigues, Professor Coordenador Principal da Escola Superior de Enfermagem de Coimbra.
+[nome], Professor Coordenador Principal da Escola Superior de Enfermagem de Coimbra.
 
-Wilson Jorge Correia Pinto Abreu, Professor Coordenador Principal da Escola Superior de Enfermagem do Porto.
+[nome], Professor Coordenador Principal da Escola Superior de Enfermagem do Porto.
 
-Alacoque Lorenzini Erdmann, Professora Titular da Universidade Federal de Santa Catarina.
+[nome], Professora Titular da Universidade Federal de Santa Catarina.
 
-Isabel Amélia Costa Mendes, Professora Titular da Escola de Enfermagem de Ribeirão Preto da Universidade de São Paulo.
+[nome], Professora Titular da Escola de Enfermagem de Ribeirão Preto da Universidade de São Paulo.
 
-Maria Antonieta Rubio Tyrrell, Professora Titular da Universidade Federal do Rio de Janeiro.
+[nome], Professora Titular da Universidade Federal do Rio de Janeiro.
 
 13 - O presidente do júri, nas suas faltas e impedimentos, será substituído por um vogal por ele designado.
 

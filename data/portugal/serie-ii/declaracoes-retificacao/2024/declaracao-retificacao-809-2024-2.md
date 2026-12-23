@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,37 +100,37 @@ Onde se lê:
 
 "Lista de ordenação final:
 
-1.º Prof. Doutor Pedro Manuel Sarmento Rodrigues Póvoa - 15,72 Valores;
+1.º Prof. [nome] - 15,72 Valores;
 
-2.º Dr. António José Vieira de Carvalho - 13,33 Valores;
+2.º Dr. [nome] - 13,33 Valores;
 
-3.º Prof. Doutor João Fernando Araújo Sequeira - 12,86 Valores;
+3.º Prof. [nome] - 12,86 Valores;
 
-4.º Dr. José Navarro Y Rosa Ferreira Guia - 10,87 Valores;
+4.º Dr. [nome] - 10,87 Valores;
 
-5.º Maria Camila Canteiro Tapadinhas - 10,65 Valores;
+5.º [nome] - 10,65 Valores;
 
-6.º Heidi Katharine Duarte da Mota Leite Gruner - 10,04 Valores."
+6.º [nome] - 10,04 Valores."
 
 deve ler-se:
 
 "Lista de classificação final:
 
-Prof. Doutor Pedro Manuel Sarmento Rodrigues Póvoa - 15,72 valores;
+Prof. [nome] - 15,72 valores;
 
-Dr. António José Vieira de Carvalho - 13,33 valores;
+Dr. [nome] - 13,33 valores;
 
-Prof. Doutor João Fernando Araújo Sequeira - 12,86 valores;
+Prof. [nome] - 12,86 valores;
 
-Dr. José Navarro Y Rosa Ferreira Guia - 10,87 valores;
+Dr. [nome] - 10,87 valores;
 
-Dr.ª Maria Camila Canteiro Tapadinhas - 10,65 valores;
+Dr.ª [nome] - 10,65 valores;
 
-Dr.ª Heidi Katharine Duarte da Mota Leite Gruner - 10,04 valores.
+Dr.ª [nome] - 10,04 valores.
 
 Candidata excluída:
 
-Dr.ª Ana Maria Silva Gomes Ribeiro da Cunha Ferreira. (a)
+Dr.ª [nome]. (a)
 
 (a) Não realização dos métodos de seleção.
 

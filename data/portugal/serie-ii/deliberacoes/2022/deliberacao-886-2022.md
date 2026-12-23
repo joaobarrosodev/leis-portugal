@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 886/2022
 
-De acordo com o artigo 44.º do Código do Procedimento Administrativo, o Conselho Administrativo dos Serviços Centrais do Instituto Politécnico de Coimbra, delibera delegar na Senhora Administradora do IPC, Sandra Sofia Morais dos Santos Matos, membro do referido Conselho, a competência para a autorização de despesas, no âmbito do orçamento atribuído aos Serviços Centrais, até ao montante máximo de (euro)5.000.00.
+De acordo com o artigo 44.º do Código do Procedimento Administrativo, o Conselho Administrativo dos Serviços Centrais do Instituto Politécnico de Coimbra, delibera delegar na Senhora Administradora do IPC, [nome], membro do referido Conselho, a competência para a autorização de despesas, no âmbito do orçamento atribuído aos Serviços Centrais, até ao montante máximo de (euro)5.000.00.
 
 18.07.2022. - O Presidente do Instituto Politécnico de Coimbra, Doutor Jorge Manuel dos Santos Conde.
 

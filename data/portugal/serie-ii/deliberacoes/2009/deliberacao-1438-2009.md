@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,21 +94,21 @@ validation:
 
 Nos termos e para os efeitos do disposto no artigo 13.º B, do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, com a redacção que lhe foi aditada pelo [Decreto-Lei n.º 300/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/300-2007-640899), de 23 de Agosto, avisa-se que por deliberação da Assembleia-Geral da POSTCONTACTO - Correio Publicitário, Lda., de 29 de Abril de 2008, foram eleitos para o Conselho de Gerência os seguintes membros:
 
-Presidente - Carlos de Jesus Dias Alves
+Presidente - [nome]
 
-Vogal - Marcos Afonso Vaz Batista
+Vogal - [nome]
 
-Vogal - Isabel Maria Lemos Lourenço
+Vogal - [nome]
 
 Elementos curriculares
 
-Carlos de Jesus Dias Alves
+[nome]
 
 Licenciado em Engenharia Mecânica pelo Instituto Superior Técnico, tem uma ligação aos Correios e ao negócio Postal desde 1972.
 
 Foi Administrador Delegado MailTec e Presidente Campos Envelopagem de 2005 a 2007, Vogal do Conselho de Administração dos CTT de 1995 a 2002, Presidente do Conselho de Gerência do Post-Expresso, Correio de Cidade, Lda em 1996, Presidente da Comissão Organizadora da Exposição Filatélica Internacional Portugal 98, Vogal do Conselho de Administração das empresas do Grupo BPI: Douro, SGPS, Douro Fundiários, SA e Sucessa, SA., Vogal do Conselho de Administração da INIX, Desenvolvimento e Comercialização de Tecnologias de Informação SA e Presidente do Conselho de Administração da REGISTRADE, Informação, Comunicação e Serviços, SA.
 
-Marcos Afonso Vaz Batista
+[nome]
 
 Licenciado em Economia pelo Instituto Superior de Economia, da Universidade Técnica de Lisboa, ao grau soma uma especialização em Marketing e Merchandising para produtos de Grande Consumo, pela Avon Cosméticos Internacional e diversas acções de formação em Comunicação e Marketing.
 
@@ -114,7 +116,7 @@ Foi Marketing Manager da Avon Cosméticos S.A., Director Financeiro e de Marketi
 
 Paralelamente, é ainda membro da Comissão Executiva do Encontro Nacional de Entidades Gestoras de Sistemas de Abastecimento de Água e de Saneamento de Águas Residuais (ENEG) da APDA, para os anos de 2003 e 2005. Foi, igualmente, membro do Conselho Editorial de várias revistas do sector da Água e do Ambiente.
 
-Isabel Maria Lemos Lourenço
+[nome]
 
 Licenciatura em Economia - Instituto Superior de Economia - Curso 1979/80
 
@@ -124,11 +126,11 @@ Frequência de variados Cursos de Formação ao nível da Gestão. Destaque para
 
 Cargos ocupados noutras empresas
 
-Carlos de Jesus Dias Alves - Vogal do Conselho de Administração dos CTT - Correios de Portugal, S.A.; da CTT - Expresso - Serviços Postais e Logística, S.A.; da CTT GEST - Gestão de Serviços e Equipamentos Postais, S.A., e da TOURLINE EXPRESS MENSAJERIA, S.L.U..
+Carlos de Jesus Dias Alves - Vogal do Conselho de Administração dos CTT - Correios de Portugal, S.A.; da CTT - Expresso - Serviços Postais e Logística, S.A.; da CTT GEST - Gestão de Serviços e Equipamentos Postais, S.A., e da [nome], S.L.U..
 
-Marcos Afonso Vaz Batista - Presidente do Conselho de Administração da EAD - Empresa de Arquivo de Documentação, S.A.; Vogal do Conselho de Administração da MAILTEC HOLDING, S.G.P.S., S.A., da PAYSHOP (PORTUGAL), S.A., da PAYSHOP (MOÇAMBIQUE) S.A.R.L.
+[nome] - Presidente do Conselho de Administração da EAD - Empresa de Arquivo de Documentação, S.A.; Vogal do Conselho de Administração da [nome], S.G.P.S., S.A., da PAYSHOP (PORTUGAL), S.A., da PAYSHOP (MOÇAMBIQUE) S.A.R.L.
 
-Isabel Maria Lemos Lourenço - Não ocupa cargos em outras empresas.
+[nome] - Não ocupa cargos em outras empresas.
 
 Remunerações totais, fixas e variáveis, auferidas pelos membros do Conselho de Administração, desde o início do mandato em curso, 29 de Abril de 2008, até 31 de Dezembro de 2008:
 
@@ -136,9 +138,9 @@ Conselho de Gerência
 
 Carlos de Jesus Dias Alves - Exerce o cargo por inerência.
 
-Marcos Afonso Vaz Batista - Exerce o cargo por inerência.
+[nome] - Exerce o cargo por inerência.
 
-Isabel Maria Lemos Lourenço - (euro) 96.858,86 (noventa e seis mil oitocentos e cinquenta e oito euros e oitenta e seis cêntimos).
+[nome] - (euro) 96.858,86 (noventa e seis mil oitocentos e cinquenta e oito euros e oitenta e seis cêntimos).
 
 31 de Dezembro de 2008. - O Presidente do Conselho de Gerência, Carlos de Jesus Dias Alves.
 

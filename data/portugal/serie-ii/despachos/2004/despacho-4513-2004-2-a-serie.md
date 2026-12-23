@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,15 +148,15 @@ Para obtenção da licença deve ser entregue na DGV um processo de candidatura 
 
 As candidaturas para obtenção de licença de inspector técnico de veículos devem ser dirigidas ao director regional de Viação e devem ser entregues ou remetidas pelo correio para a Direcção Regional de Viação com jurisdição na área de residência do candidato:
 
-Direcção Regional de Viação de Lisboa e Vale do Tejo, Rua de Domingos Monteiro, 1050-074 Lisboa;
+Direcção Regional de Viação de Lisboa e Vale do Tejo, Rua [morada]-074 Lisboa;
 
-Direcção Regional de Viação do Norte, Avenida de Fontes Pereira de Melo, n.º 485-527, 4149-015 Porto;
+Direcção Regional de Viação do Norte, Avenida [morada]-527, [morada] Porto;
 
 Direcção Regional de Viação do Centro, Avenida de Emídio Navarro, 59, 3004-510 Coimbra;
 
 Direcção Regional de Viação do Alentejo, Parque Industrial e Tecnológico, 7000-171 Évora;
 
-Direcção Regional de Viação do Algarve, Rua de Aboim Ascensão, 10-14, 8000-198 Faro.
+Direcção Regional de Viação do Algarve, Rua [morada]-14, [morada] Faro.
 
 3 - Prazo de entrega das candidaturas
 
@@ -744,7 +746,7 @@ Local, data de emissão e assinatura do responsável pela entidade sobre selo br
 
 1 - Comunicação de horários
 
-Com vista ao acompanhamento da formação, as entidades formadoras devem entregar na DGV, Avenida da República, 16, 1069-055 Lisboa, com uma antecedência mínima de 10 dias úteis relativamente à data prevista para início dos cursos de formação profissional ou, em alternativa, um documento, caso se trate de acção de formação, contendo os elementos seguintes:
+Com vista ao acompanhamento da formação, as entidades formadoras devem entregar na DGV, Avenida [morada], [morada] Lisboa, com uma antecedência mínima de 10 dias úteis relativamente à data prevista para início dos cursos de formação profissional ou, em alternativa, um documento, caso se trate de acção de formação, contendo os elementos seguintes:
 
 a) Identificação dos formandos;
 

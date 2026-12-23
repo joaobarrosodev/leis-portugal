@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:868137511:por
 title: Deliberação n.º 768/2024
 short_title: null
-summary: Designação, como coordenadora de equipa de projeto do Programa Regional de Lisboa 2030, da licenciada Ana Filipa
-  Lopes Nunes Ferreira, reportando à Unidade de Gestão Competitividade e Inovação.
+summary: Designação, como coordenadora de equipa de projeto do Programa Regional de Lisboa 2030, da licenciada [nome], reportando
+  à Unidade de Gestão Competitividade e Inovação.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ Nos termos do disposto no n.º 22 da RCM n.º 14/2023, de 10 de fevereiro, aos c
 
 Assim, nos termos do n.º 10 do citado artigo 14.º do DL n.º 5/2023, de 25 de janeiro, a Comissão Diretiva da Autoridade de Gestão do Programa Operacional Regional de Lisboa 2030, reunida em 27/05/2024, deliberou o seguinte:
 
-1 - Designar como coordenadora de equipa de projeto do Programa Regional de Lisboa 2030, a licenciada Ana Filipa Lopes Nunes Ferreira, reportando à Unidade de Gestão Competitividade e Inovação (UG CI), com funções, nomeadamente, na área da análise, acompanhamento e encerramento de projetos afetos à UG CI, preparação de documentação de suporte às deliberações da Comissão Diretiva e registo no respetivo sistema de informação, representação do órgão ou serviço em assuntos da sua especialidade, remunerada pelo montante equivalente ao nível 53 da Tabela Remuneratória Única dos trabalhadores que exercem funções públicas, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua atual redação;
+1 - Designar como coordenadora de equipa de projeto do Programa Regional de Lisboa 2030, a licenciada [nome], reportando à Unidade de Gestão Competitividade e Inovação (UG CI), com funções, nomeadamente, na área da análise, acompanhamento e encerramento de projetos afetos à UG CI, preparação de documentação de suporte às deliberações da Comissão Diretiva e registo no respetivo sistema de informação, representação do órgão ou serviço em assuntos da sua especialidade, remunerada pelo montante equivalente ao nível 53 da Tabela Remuneratória Única dos trabalhadores que exercem funções públicas, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua atual redação;
 
 2 - A nota curricular da designada fundamenta a aptidão, competência técnica, experiência profissional para o exercício do cargo e é publicada em anexo à presente deliberação;
 
@@ -125,11 +127,11 @@ Assim, nos termos do n.º 10 do citado artigo 14.º do DL n.º 5/2023, de 25 de 
 
 28 de maio de 2024. - A Presidente do Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, I. P., Maria Teresa Mourão de Almeida.
 
-Nota curricular síntese de Ana Filipa Lopes Nunes Ferreira
+Nota curricular síntese de [nome]
 
 Dados pessoais:
 
-Ana Filipa Lopes Nunes Ferreira.
+[nome].
 
 Habilitações Académicas:
 
@@ -141,7 +143,7 @@ Percurso Profissional:
 
 Adjunta da Senhora Ministra Adjunta e dos Assuntos Parlamentares (2022-2024) - Adjunta para os Assuntos Parlamentares, Orçamento do Estado e para as áreas governativas de Finanças, Economia, Infraestruturas e Habitação.
 
-Assessora do Grupo Parlamentar do Partido Socialista (2016-2022) - Assessora nas seguintes Comissões: Comissão de Orçamento e Finanças (2016-2022), Comissão Eventual de Inquérito Parlamentar às perdas registadas pelo Novo Banco e imputadas ao Fundo de Resolução (2021), Comissão Eventual de Acompanhamento do Processo de Definição da "Estratégia Portugal 2030" (2018-2019), Comissão Eventual de Inquérito Parlamentar à atuação do XXI Governo Constitucional no que se relaciona com a nomeação e a demissão da Administração do Dr. António Domingues (2017), Comissão Parlamentar de Inquérito à Recapitalização da Caixa Geral de Depósitos e à Gestão do Banco (2016-2017).
+Assessora do Grupo Parlamentar do Partido Socialista (2016-2022) - Assessora nas seguintes Comissões: Comissão de Orçamento e Finanças (2016-2022), Comissão Eventual de Inquérito Parlamentar às perdas registadas pelo Novo Banco e imputadas ao Fundo de Resolução (2021), Comissão Eventual de Acompanhamento do Processo de Definição da "Estratégia Portugal 2030" (2018-2019), Comissão Eventual de Inquérito Parlamentar à atuação do XXI Governo Constitucional no que se relaciona com a nomeação e a demissão da Administração do Dr. [nome] (2017), Comissão Parlamentar de Inquérito à Recapitalização da Caixa Geral de Depósitos e à Gestão do Banco (2016-2017).
 
 Gerente Bancária Banco Espírito Santo/Novo Banco (2005-2016). Funções principais: Gestão da agência e da equipa. Aconselhamento financeiro, apresentação e subscrição de diversos tipos de produtos financeiros, nomeadamente: Obrigações e Obrigações do Tesouro; Fundos de Investimento, de dívida pública, de ações e de obrigações; Produtos Estruturados e Seguros de Capitalização, garantidos e unit linked. Análise e aprovação de empréstimos a particulares e empresas. Construção de linhas de crédito de apoio à tesouraria e de investimento das empresas. Compreender e pensar o modelo de negócio dos clientes com espírito crítico e identificar oportunidades de melhoria. Prestar informação aos clientes do segmento de empresas sobre os Fundos Europeus Estruturais e de Investimento, consultoria técnica relativa à preparação de candidaturas aos empréstimos PME Investe, no âmbito do QREN, formalização destes empréstimos junto do Banco, clientes e Sociedades de Garantia Mútua.
 

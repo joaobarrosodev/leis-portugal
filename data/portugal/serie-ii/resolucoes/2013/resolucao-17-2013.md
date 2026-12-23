@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,7 +158,7 @@ Nos termos dos n.os 2, 3 e 5 do artigo 7.º e do n.º 1 do artigo 10.º dos esta
 
 A remuneração dos membros do conselho de administração desta entidade pública empresarial obedece ao disposto na [Resolução do Conselho de Ministros n.º 16/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/16-2012-543034), de 21 de fevereiro, e à classificação atribuída pela [Resolução do Conselho de Ministros n.º 36/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/36-2012-553924), de 26 de março, alterada pela [Resolução do Conselho de Ministros n.º 97/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/97-2012-191077), de 21 de novembro.
 
-Considerando que o presidente do conselho de administração da EGREP, E.P.E., João Pedro Costa do Vale Teixeira, nomeado para o exercício do cargo nos termos da [Resolução do Conselho de Ministros n.º 7/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/7-2012-544584), de 26 de janeiro, publicada no Diário da República, 2.ª série, n.º 29, de 9 de fevereiro, cessou o seu mandato por força da [Resolução do Conselho de Ministros n.º 40/2013](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/40-2013-496748), de 6 de junho, publicada no Diário da República, 1.ª série, n.º 115, de 18 de junho, importa proceder à nomeação de um novo presidente do conselho de administração.
+Considerando que o presidente do conselho de administração da EGREP, E.P.E., [nome], nomeado para o exercício do cargo nos termos da [Resolução do Conselho de Ministros n.º 7/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/7-2012-544584), de 26 de janeiro, publicada no Diário da República, 2.ª série, n.º 29, de 9 de fevereiro, cessou o seu mandato por força da [Resolução do Conselho de Ministros n.º 40/2013](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/40-2013-496748), de 6 de junho, publicada no Diário da República, 1.ª série, n.º 115, de 18 de junho, importa proceder à nomeação de um novo presidente do conselho de administração.
 
 Foi ouvida, nos termos do n.º 3 do artigo 13.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, a Comissão de Recrutamento e Seleção para a Administração Pública, que se pronunciou favoravelmente sobre a nomeação constante da presente resolução.
 
@@ -164,7 +166,7 @@ Assim:
 
 Nos termos dos n.os 2, 3 e 5 do artigo 7.º e do n.º 1 do artigo 10.º dos estatutos da EGREP, E.P.E., aprovados pelo [Decreto-Lei n.º 339-D/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/339-d-2001-421437), de 28 de dezembro, alterado e republicado pelo [Decreto-Lei n.º 242/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2008-443897), de 18 de dezembro, dos n.os 2 e 3 do artigo 13.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta dos Ministros de Estado e das Finanças e da Economia e do Emprego, Paulo Jorge Leal da Silva Carmona, para o cargo de presidente do conselho de administração da Entidade Gestora de Reservas Estratégicas de Produtos Petrolíferos, E.P.E., cuja idoneidade, experiência e competências profissionais para o desempenho do cargo são evidenciadas na respetiva nota curricular, que consta do anexo à presente resolução e da qual faz parte integrante.
+1 - Nomear, sob proposta dos Ministros de Estado e das Finanças e da Economia e do Emprego, [nome], para o cargo de presidente do conselho de administração da Entidade Gestora de Reservas Estratégicas de Produtos Petrolíferos, E.P.E., cuja idoneidade, experiência e competências profissionais para o desempenho do cargo são evidenciadas na respetiva nota curricular, que consta do anexo à presente resolução e da qual faz parte integrante.
 
 2 - Determinar que a presente resolução produz efeitos no dia seguinte ao da sua publicação.
 
@@ -172,48 +174,4 @@ Nos termos dos n.os 2, 3 e 5 do artigo 7.º e do n.º 1 do artigo 10.º dos esta
 
 ## ANEXO — Nota curricular
 
-Nome - Paulo Jorge da Silva Carmona
-
-1 - Currículo académico:
-
-2010 - 2011 - Frequência do Mestrado em Filosofia do Conhecimento, Universidade Católica Portuguesa, Lisboa (Portugal)
-
-1987 - Curso de verão do SOFFEX, American College of Switzerland, Leysin (Suíça)
-
-1983 - 1989 - Licenciatura em Administração e Gestão de Empresas, Universidade Católica Portuguesa, Lisboa (Portugal)
-
-2 - Currículo profissional:
-
-2013 - ...- Presidente da Direção da Associação Missão Crescimento, Lisboa (Portugal)
-
-2009 - ... - Secretário-geral da APPB - Associação Portuguesa de Produtores de Biocombustíveis, Lisboa
-
-2008 - ... - Membro da Direção do Fórum dos Administradores de Empresas, Lisboa
-
-2006 - 2009 - CEO da Prio Biocombustíveis - Grupo Martifer, Lisboa
-
-2006 - 2009 - CEO da Prio Biocombustibili - Grupo Martifer, Bucareste (Roménia)
-
-2005 - ... - Diretor Editorial da Multipublicações, Lisboa; diretor da revista Executive Digest
-
-2001 - 2012 - Sócio-gerente da Multipublicações, Lisboa
-
-1999 - ... - Professor convidado (pós-graduação em Investimento e Mercados Financeiros) no Instituto Superior de Gestão Bancária, Lisboa
-
-1996 - 1999 - Consultor de fundos de investimento, PAM, Genebra (Suíça)
-
-1995 - 1996 - Vice-President da Latam Commodity Tarde Finance, Merril Lynch, Chicago e Nova Iorque (Estados Unidos da América)
-
-1991 -1995 - Administrador da NUTASA - CUF Rações, Barreiro (Portugal)
-
-1988 - 1995 - CFO da Unifac, Lisboa
-
-1988 - Estagiário na UBS - Union Bank of Switzerland, Genebra -Lausana (Suíça)
-
-1986 - Estagiário na OTE (Greek Phone Company), Atenas (Grécia)
-
-1987 -1988 - Presidente Nacional da AIESEC, Lisboa
-
-1984 - 1987 - Fundador e Vice-presidente da AIESEC Universidade Católica, AIESEC.
-
-15602013
+[…]

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ A Casa Pia de Lisboa, I. P., é um instituto público integrado na administraç�
 
 No âmbito da sua missão, compete-lhe integrar crianças e adolescentes, nomeadamente as desprovidas de meio familiar, garantindo-lhes recursos educativos inclusivos, através de uma escolaridade prolongada, com um ensino profissional de qualidade e numa integração profissional, sempre que tal se revele necessário.
 
-Para cumprir estas atividades torna-se necessário adquirir um serviço durante o período previsível de catorze meses, cujo objetivo é o acompanhamento de crianças e jovens de acolhimento residencial como medida de promoção e proteção ou necessidades especiais, serviço esse, preponderante para a manutenção em funcionamento das residências de acolhimento de crianças e jovens, distribuídas pelos Centros de Educação e desenvolvimento (CED) de Santa Clara, de Santa Catarina, de António Aurélio da Costa Ferreira e Jacob Rodrigues Pereira, fixando-se o limite máximo do encargo em (euro) 401.841.00 (quatrocentos e um mil e oitocentos e quarenta e um euros), com IVA incluído à taxa em vigor.
+Para cumprir estas atividades torna-se necessário adquirir um serviço durante o período previsível de catorze meses, cujo objetivo é o acompanhamento de crianças e jovens de acolhimento residencial como medida de promoção e proteção ou necessidades especiais, serviço esse, preponderante para a manutenção em funcionamento das residências de acolhimento de crianças e jovens, distribuídas pelos Centros de Educação e desenvolvimento (CED) de Santa Clara, de Santa Catarina, de [nome], fixando-se o limite máximo do encargo em (euro) 401.841.00 (quatrocentos e um mil e oitocentos e quarenta e um euros), com IVA incluído à taxa em vigor.
 
 Considerando que se trata de um procedimento gerador de uma despesa que implica a assunção de encargo orçamental em mais de um ano económico, torna-se necessário obter autorização prévia para esta despesa mediante portaria conjunta de extensão de encargos.
 

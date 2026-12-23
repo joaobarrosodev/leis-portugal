@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -186,13 +188,13 @@ b) Programa Nacional de Rastreio Auditivo Neonatal Universal (PNRANU);
 
 c) Programa Nacional de Rastreio de Saúde Visual Infantil (PNRSVI);
 
-d) Programa Nacional de Rastreio da Retinopatia Diabética (PNRRD);
+d) Programa Nacional de Rastreio da [nome] (PNRRD);
 
 e) Programa Nacional de Rastreio do Cancro da Mama (PNRCM);
 
 f) Programa Nacional de Rastreio do Cancro do Colo do Útero (PNRCCU);
 
-g) Programa Nacional de Rastreio do Cancro do Cólon e Reto (PNRCCR).
+g) Programa Nacional de Rastreio do Cancro do [nome] (PNRCCR).
 
 2 - São ainda abrangidos pela presente portaria:
 

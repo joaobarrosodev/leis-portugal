@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,14 +93,14 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 | Nome | Carreira/Categoria | Posição/nível remuneratório | Local | Início<br>de funções |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
-| Mário Vinagre... | Assistente Técnico /Assistente Técnico. | 1.ª posição/nível 7 | UAG/Arraiolos | 16/08/2023 |
+| [nome] | Assistente Técnico /Assistente Técnico. | 1.ª posição/nível 7 | UAG/Arraiolos | 16/08/2023 |
 
 deve ler-se:
 
 | Nome | Carreira/Categoria | Posição/nível remuneratório | Local | Início<br>de funções |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
-| Mário Vinagre... | Assistente Técnico /Assistente Técnico. | 1.ª posição/nível 7 | UCSP de Mora | 16/08/2023 |
+| [nome] | Assistente Técnico /Assistente Técnico. | 1.ª posição/nível 7 | UCSP de Mora | 16/08/2023 |
 
 23 de novembro de 2023. - A Vogal do Conselho Diretivo, Margarida Fernanda Coelho Murta Rebelo da Silveira.
 

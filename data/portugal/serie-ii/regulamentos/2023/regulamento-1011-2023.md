@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,7 +162,7 @@ Projeto de Regulamento de Resíduos Urbanos do Município da Trofa
 
 Para cumprimento da deliberação tomada pela Câmara Municipal da Trofa, na sua reunião Ordinária, realizada a 04 de maio de 2023, e para cumprimento do disposto na alínea t) do n.º 1 do artigo 35.º, conjugado com o artigo 56.º do Regime Jurídico das Autarquias Locais, aprovado em anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, torna-se público que o referido projeto de regulamento é submetido a consulta pública, pelo período de 30 (trinta) dias úteis a contar da data da publicação na 2.ª série do Diário da República. Mais se torna público que poderá ser consultado, no Edifício dos Paços do Concelho, junto da TrofAmbiente EM - Sociedade Unipessoal, Lda., e em www.trofambiente.pt, bem como no site institucional do Município, www.mun-trofa.pt.
 
-No âmbito da participação, e nos termos e para os efeitos do disposto no artigo 101.º do Código do Procedimento Administrativo, os interessados devem apresentar as suas sugestões, por escrito, de forma fundamentada, e dirigidas ao Senhor Diretor do Departamento de Desenvolvimento do Território, Arq. António Charro, AntonioL.Charro@mun-trofa.pt para o seguinte endereço: Rua Professor Mário Padrão, n.º 138, 4785-394 Trofa.
+No âmbito da participação, e nos termos e para os efeitos do disposto no artigo 101.º do Código do Procedimento Administrativo, os interessados devem apresentar as suas sugestões, por escrito, de forma fundamentada, e dirigidas ao Senhor Diretor do Departamento de Desenvolvimento do Território, Arq. [nome], [número] para o seguinte endereço: [morada].
 
 17 de agosto de 2023. - O Presidente da Câmara Municipal, Sérgio Humberto Pereira da Silva.
 

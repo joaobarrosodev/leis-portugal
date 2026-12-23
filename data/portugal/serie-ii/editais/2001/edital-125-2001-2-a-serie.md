@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,33 +98,33 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Sebastião Formosinho Sanches Simões, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor José Alberto Nunes Ferreira Gomes, professor catedrático da Faculdade de Ciências da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade do Porto.
 
-Doutor José João Galhardas de Moura, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Doutora Maria Irene Magalhães Assunção Montenegro, professora catedrática da Universidade do Minho.
+Doutora [nome], professora catedrática da Universidade do Minho.
 
-Doutor José Abrunheira da Silva Cavaleiro, professor catedrático da Universidade de Aveiro.
+Doutor [nome], professor catedrático da Universidade de Aveiro.
 
-Doutor Jorge Venceslau Comprido Dias de Deus, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Bernardo Jerosch Herold, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor José Dias Lopes da Silva, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutora Sílvia Marília de Brito Costa, professora catedrática do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Alberto Romão Dias, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Júlio Maggiolly Novais, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Fernando Manuel Ramôa Cardoso Ribeiro, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Armando José Latourette Pombeiro, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutora Maria de Lurdes Sadler Simões Gonçalves, professora catedrática do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

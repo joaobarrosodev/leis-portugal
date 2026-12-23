@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ O Regime do Contrato de Trabalho em Funções Públicas, doravante abreviadament
 
 Atendendo às especificidades dos serviços que a Junta de Freguesia de Azambuja presta aos seus munícipes e utentes, aos meios disponíveis para a prossecução dos objetivos, e ainda aos interesses legítimos dos trabalhadores, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública entre:
 
-A Junta de Freguesia de Azambuja, adiante designada por Freguesia de Azambuja, aqui representada pela sua presidente Maria Inês da Graça louro, com poderes para o ato, e o Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, adiante designado por STAL, aqui representado por João Carlos Quintino Samina Coelho e Alexandra Margarida Cardoso Rebeca Vital, na qualidade de dirigentes Nacionais do STAL mandatários em substituição dos representantes legais estatutariamente definidos, com poderes para o ato.
+A Junta de Freguesia de Azambuja, adiante designada por Freguesia de Azambuja, aqui representada pela sua presidente [nome] louro, com poderes para o ato, e o Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, adiante designado por STAL, aqui representado por [nome], na qualidade de dirigentes Nacionais do STAL mandatários em substituição dos representantes legais estatutariamente definidos, com poderes para o ato.
 
 ### CAPÍTULO I — Âmbito e Vigência
 
@@ -505,13 +507,13 @@ Azambuja, 7 de março de 2014.
 
 Pelo Empregador Público:
 
-Maria Inês da Graça Louro, Presidente da Junta de Freguesia da Azambuja.
+[nome], Presidente da Junta de Freguesia da Azambuja.
 
 Pela Associação Sindical:
 
-Alexandra Margarida Cardoso Rebeca Vital, Dirigente Nacional e mandatária do STAL.
+[nome], Dirigente Nacional e mandatária do STAL.
 
-João Carlos Quintino Samina Coelho, Dirigente Nacional e mandatário do STAL.
+[nome], Dirigente Nacional e mandatário do STAL.
 
 Depositado em 18 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 295/2015, a fl. 73 do livro n.º 1.
 

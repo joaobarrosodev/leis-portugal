@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 311/2000 (2.ª série)
 
-Declaração n.º 311/2000 (2.ª série). - Declara-se que fica sem efeito a inclusão de Fernando Salvador Vigário, furriel miliciano n.º 16788668, do Estado-Maior do Exército, no Diário da República, 2.ª série, n.º 253, de 28 de Outubro de 1993, em virtude de ter sido revogado o acto que lhe concedeu a reforma. Declara-se que fica sem efeito a inclusão de Aurélio Costa Ramalho, guarda-nocturno do Centro da Área Educativa de Coimbra, no Diário da República, 2.ª série, n.º 146, de 27 de Junho de 2000, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declaração n.º 311/2000 (2.ª série). - Declara-se que fica sem efeito a inclusão de [nome], furriel miliciano n.º 16788668, do Estado-Maior do Exército, no Diário da República, 2.ª série, n.º 253, de 28 de Outubro de 1993, em virtude de ter sido revogado o acto que lhe concedeu a reforma. Declara-se que fica sem efeito a inclusão de [nome], guarda-nocturno do Centro da Área Educativa de Coimbra, no Diário da República, 2.ª série, n.º 146, de 27 de Junho de 2000, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 14 de Setembro de 2000. - O Presidente do Conselho de Administração, Alexandre Manuel de Pinho Sobral Torres.

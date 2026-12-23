@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:222644772:por
 title: Deliberação n.º 1003/2023
 short_title: null
-summary: Cessa contrato por opção definitiva, com efeitos a 3 de junho de 2023 - Maria Paula Rios Martins de Sousa Figueiredo
+summary: Cessa contrato por opção definitiva, com efeitos a 3 de junho de 2023 - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1003/2023
 
-Por deliberação de 25 de maio de 2023 do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., e em cumprimento do disposto no artigo 4.º, n.º 1, alínea d), da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que a Maria Paula Rios Martins de Sousa Figueiredo, cessa o contrato de trabalho em funções públicas por tempo indeterminado, com efeitos a 03/06/2023, por opção definitiva na manutenção do contrato. (Isento de fiscalização prévia do Tribunal de Contas)
+Por deliberação de 25 de maio de 2023 do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., e em cumprimento do disposto no artigo 4.º, n.º 1, alínea d), da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que a [nome], cessa o contrato de trabalho em funções públicas por tempo indeterminado, com efeitos a 03/06/2023, por opção definitiva na manutenção do contrato. (Isento de fiscalização prévia do Tribunal de Contas)
 
 2023-09-25. - A Presidente do Conselho de Administração, Catarina Arizmendi Filipe.
 

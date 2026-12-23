@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 220, de 15 de novembro de 2022, o [Despacho (extrato) n.º 13275/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/13275-2022-203474537), procede-se à retificação do mesmo, nos seguintes termos:
 
-Onde se lê «autorizo a consolidação da mobilidade interna na categoria da Técnica Superior Berta da Conceição Ramos Ribeiro Silvério, dos serviços centrais do Instituto Politécnico de Santarém» deve ler-se «autorizo a consolidação da mobilidade interna na categoria da técnica superior Berta da Conceição Ramos Ribeiro Silveiro, dos serviços centrais do Instituto Politécnico de Santarém».
+Onde se lê «autorizo a consolidação da mobilidade interna na categoria da Técnica Superior [nome], dos serviços centrais do Instituto Politécnico de Santarém» deve ler-se «autorizo a consolidação da mobilidade interna na categoria da técnica superior [nome], dos serviços centrais do Instituto Politécnico de Santarém».
 
 16 de novembro de 2022. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João Miguel Raimundo Peres Moutão.
 

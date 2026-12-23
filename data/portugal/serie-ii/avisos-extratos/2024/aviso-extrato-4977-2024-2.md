@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -116,13 +118,13 @@ Classificação final:
 | --- | --- | --- |
 |  |  |  |
 |  | Admitidos |  |
-| 1.º | Célia Maria Pires Miranda | 13,00 valores |
-| 2.º | Ana Lúcia Antunes dos Santos | 12,20 valores |
-| 3.º | Ana Luísa da Paixão Pinheiro | 11,70 valores |
-| 4.º | Iolanda Sofia da Costa Ferreira | 10,56 valores |
-| 5.º | Rafaela da Silva Martins | 10,50 valores |
+| 1.º | [nome] | 13,00 valores |
+| 2.º | [nome] | 12,20 valores |
+| 3.º | [nome] | 11,70 valores |
+| 4.º | [nome] | 10,56 valores |
+| 5.º | [nome] | 10,50 valores |
 |  | Excluídos* |  |
-| 6.º | Adriana Sofia Duarte Nunes | 08,17 valores |
-| 7.º | Paula Maria dos Santos Correia | 07,80 valores |
+| 6.º | [nome] | 08,17 valores |
+| 7.º | [nome] | 07,80 valores |
 
 * Candidatos Excluídos por nota de Avaliação Curricular inferior a 9,50 valores.

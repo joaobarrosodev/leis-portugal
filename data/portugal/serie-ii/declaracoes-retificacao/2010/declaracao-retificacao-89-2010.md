@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1397484:por
 title: Declaração de Rectificação n.º 89/2010
 short_title: null
-summary: Rectificação do despacho que autoriza a celebração do contrato de trabalho em funções públicas da Doutora Maria Manuela
-  Sousa Pereira Veloso Fleming
+summary: Rectificação do despacho que autoriza a celebração do contrato de trabalho em funções públicas da Doutora [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 89/2010
 
-Para os devidos efeitos se rectifica que no despacho (extracto) n.º 695/2010, publicado no Diário da República, 2.ª série, n.º 6, de 11 de Janeiro de 2010, a p. 1254, relativo à Doutora Maria Manuela Sousa Pereira Veloso Fleming, onde se lê «sendo remunerada pelo escalão 1, índice 255» deve ler-se «sendo remunerada pelo escalão 1, índice 285».
+Para os devidos efeitos se rectifica que no despacho (extracto) n.º 695/2010, publicado no Diário da República, 2.ª série, n.º 6, de 11 de Janeiro de 2010, a p. 1254, relativo à Doutora [nome], onde se lê «sendo remunerada pelo escalão 1, índice 255» deve ler-se «sendo remunerada pelo escalão 1, índice 285».
 
 12 de Janeiro de 2010. - O Reitor, José Carlos Diogo Marques dos Santos.
 

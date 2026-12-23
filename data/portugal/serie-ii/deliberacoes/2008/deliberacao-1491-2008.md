@@ -4,7 +4,7 @@ id: pt:dre:1709067:por
 title: Deliberação n.º 1491/2008
 short_title: null
 summary: Passagem ao regime de prestação de trabalho designado por semana de quatro dias da assistente de neurorradiologia
-  Zita Alexandra Magalhães Ferreira da Cunha Duarte
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho de Administração de 24 de Abril de 2008:
 
-Zita Alexandra Magalhães Ferreira da Cunha Duarte, assistente de neurorradiologia da carreira médica hospitalar deste Hospital - autorizada a passagem ao regime de prestação de trabalho designado por semana de quatro dias, com efeitos a partir de 1 de Maio de 2008.
+[nome], assistente de neurorradiologia da carreira médica hospitalar deste Hospital - autorizada a passagem ao regime de prestação de trabalho designado por semana de quatro dias, com efeitos a partir de 1 de Maio de 2008.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

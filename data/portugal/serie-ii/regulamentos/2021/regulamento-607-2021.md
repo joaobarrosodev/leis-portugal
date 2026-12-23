@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -264,365 +266,365 @@ Mapa Z2
 
 Zona 1:
 
-Av. Eduardo Jorge, n.º 33, 33 A
+Av. [morada], 33 A
 
-Av. Eduardo Jorge, n.º 31
+Av. [morada]
 
-Av. Eduardo Jorge, n.º 29
+Av. [morada]
 
-Av. Eduardo Jorge, n.º 27
+Av. [morada]
 
-Av. Eduardo Jorge, n.º 25, 25 A, 25 B, 25 C/Travessa da Cruz, n.º 7
+Av. [morada], 25 A, 25 B, 25 C/Travessa [morada]
 
-Rua Teodoro da Costa, n.º 6
+Rua [morada]
 
-Rua Elias Garcia, n.º 32, 32 A, 32 B, 32 C, 32 D/Rua António Teixeira Lopes, n.º 1 A, 1 B, 1 C, 1 D, 1 E, 1 F
+Rua [morada], 32 A, 32 B, 32 C, 32 D/Rua [morada] A, 1 B, 1 C, 1 D, 1 E, 1 F
 
-Rua Elias Garcia, n.º 34, 34 A, 34 B/Rua António Teixeira Lopes, n.º 5, 5 A
+Rua [morada], 34 A, 34 B/Rua [morada], 5 A
 
-Rua Elias Garcia, n.º 36, 36 A, 36 B/Rua António Teixeira Lopes, n.º 5, 5 A
+Rua [morada], 36 A, 36 B/Rua [morada], 5 A
 
-Rua Elias Garcia, n.º 38, 38 A/Rua António Teixeira Lopes, n.º 7, 7 A
+Rua [morada], 38 A/Rua [morada], 7 A
 
-Rua Elias Garcia, n.º 42
+Rua [morada]
 
-Rua Elias Garcia, n.º 50, 52/Rua Teodoro da Costa, n.º 3
+Rua [morada], 52/Rua [morada]
 
-Rua Elias Garcia, n.º 54
+Rua [morada]
 
-Rua Elias Garcia, n.º 58
+Rua [morada]
 
-Rua Elias Garcia, n.º 60
+Rua [morada]
 
-Rua Elias Garcia, n.º 62
+Rua [morada]
 
-Rua Elias Garcia, n.º 64
+Rua [morada]
 
-Rua Elias Garcia, n.º 66
+Rua [morada]
 
-Rua Elias Garcia, n.º 68
+Rua [morada]
 
-Rua Elias Garcia, n.º 70
+Rua [morada]
 
-Rua Elias Garcia, n.º 72
+Rua [morada]
 
-Rua Elias Garcia, n.º 74
+Rua [morada]
 
-Rua Elias Garcia, n.º 76
+Rua [morada]
 
-Rua Elias Garcia, n.º 78, 78 A, 78 B, 78 C, 78 D
+Rua [morada], 78 A, 78 B, 78 C, 78 D
 
-Rua Elias Garcia, n.º 23 D
+Rua [morada] D
 
-Rua Elias Garcia, n.º 23 E, 23 F, 23 G, 23 H
+Rua [morada] E, 23 F, 23 G, 23 H
 
-Rua Elias Garcia, n.º 23 I
+Rua [morada] I
 
-Rua Elias Garcia, n.º 25 M, 25 N
+Rua [morada] M, 25 N
 
-Rua Elias Garcia, n.º 25 H, 25 I, 25 L
+Rua [morada] H, 25 I, 25 L
 
-Rua Elias Garcia, n.º 25 F, 25 G
+Rua [morada] F, 25 G
 
-Rua Elias Garcia, n.º 25 C, 25 D, 25 E
+Rua [morada] C, 25 D, 25 E
 
-Rua Elias Garcia, n.º 25, 25 A, 25 B
+Rua [morada], 25 A, 25 B
 
-Rua Elias Garcia, n.º 27, 27 A
+Rua [morada], 27 A
 
-Rua Elias Garcia, n.º 29
+Rua [morada]
 
-Rua Elias Garcia, n.º 31, 31 A
+Rua [morada], 31 A
 
-Rua Elias Garcia, n.º 33
+Rua [morada]
 
-Rua Elias Garcia, n.º 35, 35 A
+Rua [morada], 35 A
 
-Rua Elias Garcia, n.º 37, 37 A/Rua Doutor António José de Almeida, n.º 39
+Rua [morada], 37 A/Rua [morada]
 
-Rua Elias Garcia, n.º 39, 39 A
+Rua [morada], 39 A
 
-Rua Elias Garcia, n.º 41, 41 A, 41 B
+Rua [morada], 41 A, 41 B
 
-Rua Elias Garcia, n.º 43, 43 A, 43 B
+Rua [morada], 43 A, 43 B
 
-Rua Elias Garcia, n.º 45, 45 A/Rua Aniceto do Rosário, n.º 12, 12 A, 12 B
+Rua [morada], 45 A/Rua [morada], 12 A, 12 B
 
-Rua Elias Garcia, n.º 47/Rua Aniceto do Rosário, n.º 17, 17 A
+Rua [morada]/Rua [morada], 17 A
 
-Rua Elias Garcia, n.º 49, 49 A, 49 B
+Rua [morada], 49 A, 49 B
 
-Rua Elias Garcia, n.º 51, 51 A/Rua Vice Almirante Azevedo Coutinho, n.º 30, 30 A, 30 B
+Rua [morada], 51 A/Rua [morada], 30 A, 30 B
 
-Rua Engenheiro Ângelo Fortes, n.º 2, 2 A, 2 B
+Rua [morada], 2 A, 2 B
 
-Rua Engenheiro Ângelo Fortes, n.º 4, 4 A
+Rua [morada], 4 A
 
-Rua Engenheiro Ângelo Fortes, n.º 6
+Rua [morada]
 
-Rua Manuel Ribeiro Pavia, n.º 1, 1 A, 1 B, 1 C/Rua António Teixeira Lopes, n.º 2, 2 A, 2 B, 2 C
+Rua [morada], 1 A, 1 B, 1 C/Rua [morada], 2 A, 2 B, 2 C
 
-Rua Manuel Ribeiro Pavia, n.º 3, 3 A/Rua António Teixeira Lopes, n.º 4, 4 A, 4 B
+Rua [morada], 3 A/Rua [morada], 4 A, 4 B
 
-Rua Manuel Ribeiro Pavia, n.º 5, 5 A, 5 B/Rua António Teixeira Lopes, n.º 6, 6 A, 6 B
+Rua [morada], 5 A, 5 B/Rua [morada], 6 A, 6 B
 
-Rua Manuel Ribeiro Pavia, n.º 7, 7 A, 7 B, 7 C/Rua António Teixeira Lopes, n.º 8, 8 A
+Rua [morada], 7 A, 7 B, 7 C/Rua [morada], 8 A
 
-Rua Manuel Ribeiro Pavia, n.º 9/Rua António Teixeira Lopes, n.º 10, 10 A, 10 B, 10 C
+Rua [morada]/Rua [morada], 10 A, 10 B, 10 C
 
-Rua Manuel Ribeiro Pavia, n.º 11/Rua António Teixeira Lopes, n.º 12, 12 A, 12 B, 12 C, 12 D
+Rua [morada]/Rua [morada], 12 A, 12 B, 12 C, 12 D
 
-Rua Manuel Ribeiro Pavia, n.º 13/Rua António Teixeira Lopes, n.º 14 A, 14 B, 14 C, 14 D, 14 E, 14 F, 14 G
+Rua [morada]/Rua [morada] A, 14 B, 14 C, 14 D, 14 E, 14 F, 14 G
 
-Rua João Hogan, n.º 2/Rua Elias Garcia, n.º 40, 40 A, 40 B/Rua António Teixeira Lopes, n.º 9
+Rua [morada]/Rua [morada], 40 A, 40 B/Rua [morada]
 
-Rua João Hogan, n.º 4, 4 A, 4 B, 4 C/Rua António Teixeira Lopes, n.º 11, 11 A, 11 B, 11 C
+Rua [morada], 4 A, 4 B, 4 C/Rua [morada], 11 A, 11 B, 11 C
 
-Rua João Hogan, n.º 6, 6 A, 6 B, 6 C/Rua Manuel Ribeiro Pavia, n.º 15, 15 A, 15 B/Rua António Teixeira Lopes, n.º 13, 13 A
+Rua [morada], 6 A, 6 B, 6 C/Rua [morada], 15 A, 15 B/Rua [morada], 13 A
 
-Rua João Hogan, n.º 8, 8 A, 8 B/Rua Manuel Ribeiro Pavia, n.º 15, 15 B
+Rua [morada], 8 A, 8 B/Rua [morada], 15 B
 
-Rua Aniceto do Rosário, n.º 3
+Rua [morada]
 
-Rua Aniceto do Rosário, n.º 5
+Rua [morada]
 
-Rua Aniceto do Rosário, n.º 7
+Rua [morada]
 
-Rua Aniceto do Rosário, n.º 9
+Rua [morada]
 
-Rua Aniceto do Rosário, n.º 11
+Rua [morada]
 
-Rua Aniceto do Rosário, n.º 13
+Rua [morada]
 
-Rua Aniceto do Rosário, n.º 15
+Rua [morada]
 
-Rua Aniceto do Rosário, n.º 2
+Rua [morada]
 
-Rua Aniceto do Rosário, n.º 4, 4 A, 4 B
+Rua [morada], 4 A, 4 B
 
-Rua Aniceto do Rosário, n.º 6, 6 A
+Rua [morada], 6 A
 
-Rua Aniceto do Rosário, n.º 8, 8 A, 8 B
+Rua [morada], 8 A, 8 B
 
-Rua Aniceto do Rosário, n.º 10, 10 A
+Rua [morada], 10 A
 
-Rua João de Deus, n.º 2
+Rua [morada]
 
-Rua João de Deus, n.º 2 A
+Rua [morada] A
 
-Rua João de Deus, n.º 4/Rua Latino Coelho, n.º 14
+Rua [morada]/Rua [morada]
 
-Rua João de Deus, n.º 6, 6 A/Rua Latino Coelho, n.º 13, 13 A
+Rua [morada], 6 A/Rua [morada], 13 A
 
-Rua João de Deus, n.º 8, 8 B
+Rua [morada], 8 B
 
-Rua João de Deus, n.º 12, 12 A, 12 B, 12 C
+Rua [morada], 12 A, 12 B, 12 C
 
-Rua João de Deus, n.º 14, 14 A
+Rua [morada], 14 A
 
-Rua João de Deus, n.º 16
+Rua [morada]
 
-Rua João de Deus, n.º 18, 18 A
+Rua [morada], 18 A
 
-Rua João de Deus, n.º 20
+Rua [morada]
 
-Rua João de Deus, n.º 22 A
+Rua [morada] A
 
-Rua João de Deus, n.º 26
+Rua [morada]
 
-Rua João de Deus, n.º 28 A
+Rua [morada] A
 
-Rua João de Deus, n.º 30, 30 A, 30 B/Rua Doutor António José de Almeida, n.º 19, 19 A, 19 B
+Rua [morada], 30 A, 30 B/Rua [morada], 19 A, 19 B
 
-Rua João de Deus, n.º 32
+Rua [morada]
 
-Rua João de Deus, n.º 34, 34 A, 34 B
+Rua [morada], 34 A, 34 B
 
-Rua João de Deus, n.º 36
+Rua [morada]
 
-Rua João de Deus, n.º 38, 38 A
+Rua [morada], 38 A
 
-Rua João de Deus, n.º 3, 3 A, 3 B/Rua Latino Coelho, n.º 9 A, 11 A
+Rua [morada], 3 A, 3 B/Rua [morada] A, 11 A
 
-Rua João de Deus, n.º 17
+Rua [morada]
 
-Rua João de Deus, n.º 19 19 B
+Rua [morada] 19 B
 
-Rua João de Deus, n.º 23, 23 A
+Rua [morada], 23 A
 
-Rua João de Deus, n.º 25
+Rua [morada]
 
-Rua João de Deus, n.º 27, 27 A
+Rua [morada], 27 A
 
-Rua João de Deus, n.º 29, 29 A
+Rua [morada], 29 A
 
-Rua Vice-Almirante Azevedo Coutinho, n.º 14
+Rua [morada]
 
 Rua Vice-Almirante Azevedo Coutinho, n.º BS
 
-Rua Vice-Almirante Azevedo Coutinho, n.º 14, 16/Rua João de Deus, n.º 31, 33
+Rua [morada], 16/Rua [morada], 33
 
-Rua Vice-Almirante Azevedo Coutinho, n.º 18, 20
+Rua [morada], 20
 
-Rua Vice-Almirante Azevedo Coutinho, n.º 22/Rua João de Deus, n.º 40, 40 A
+Rua [morada]/Rua [morada], 40 A
 
-Rua Vice-Almirante Azevedo Coutinho, n.º 24
+Rua [morada]
 
-Rua Doutor Mascarenhas de Melo, n.º 1, 1 A, 1 B
+Rua [morada], 1 A, 1 B
 
-Rua Doutor Mascarenhas de Melo, n.º 3, 3 A, 3 B
+Rua [morada], 3 A, 3 B
 
-Rua Doutor Mascarenhas de Melo, n.º 5, 5 A, 5 B
+Rua [morada], 5 A, 5 B
 
-Rua Doutor Mascarenhas de Melo, n.º 7, 7 A
+Rua [morada], 7 A
 
-Rua Doutor Mascarenhas de Melo, n.º 9
+Rua [morada]
 
-Rua Doutor António José de Almeida, n.º 9, 9 A, 9 B
+Rua [morada], 9 A, 9 B
 
-Rua Doutor António José de Almeida, n.º 11, 13, 15
+Rua [morada], 13, 15
 
-Rua Doutor António José de Almeida, n.º 21
+Rua [morada]
 
-Rua Doutor António José de Almeida, n.º 23
+Rua [morada]
 
-Rua Doutor António José de Almeida, n.º 31
+Rua [morada]
 
-Rua Doutor António José de Almeida, n.º 33
+Rua [morada]
 
-Rua Doutor António José de Almeida, n.º 35
+Rua [morada]
 
-Rua Doutor António José de Almeida, n.º 37, 37 A
+Rua [morada], 37 A
 
-Rua Doutor António José de Almeida, n.º 4, 4 A, 4 B
+Rua [morada], 4 A, 4 B
 
-Rua Doutor António José de Almeida, n.º 6
+Rua [morada]
 
-Rua Doutor António José de Almeida, n.º 8
+Rua [morada]
 
-Rua Doutor António José de Almeida, n.º 10, 10 A/Rua João de Deus, n.º 15
+Rua [morada], 10 A/Rua [morada]
 
-Rua Doutor António José de Almeida, n.º 12
+Rua [morada]
 
-Rua Doutor António José de Almeida, n.º 14
+Rua [morada]
 
-Rua Doutor António José de Almeida, n.º 16
+Rua [morada]
 
-Rua Doutor António José de Almeida, n.º 18, 18 A, 18 B
+Rua [morada], 18 A, 18 B
 
-Rua Doutor António José de Almeida, n.º 20
+Rua [morada]
 
-Rua Doutor António José de Almeida, n.º 22
+Rua [morada]
 
-Rua Latino Coelho, n.º 3 B
+Rua [morada] B
 
-Rua Latino Coelho, n.º 5, 5 A, 5 B
+Rua [morada], 5 A, 5 B
 
-Rua Latino Coelho, n.º 7, 7 A
+Rua [morada], 7 A
 
-Rua Latino Coelho, n.º 9
+Rua [morada]
 
-Rua Latino Coelho, n.º 15
+Rua [morada]
 
-Rua Latino Coelho, n.º 17
+Rua [morada]
 
-Rua Latino Coelho, n.º 19, 19 A
+Rua [morada], 19 A
 
-Rua Latino Coelho, n.º 21, 21 A
+Rua [morada], 21 A
 
-Rua Latino Coelho, n.º 23, 23 A
+Rua [morada], 23 A
 
-Rua Latino Coelho, n.º 25, 25 A
+Rua [morada], 25 A
 
-Rua Latino Coelho, n.º 27
+Rua [morada]
 
-Rua Latino Coelho, n.º 29 A/Rua Elias Garcia, n.º 23 B, 23 C
+Rua [morada] A/Rua [morada] B, 23 C
 
-Rua Latino Coelho, n.º 16, 16 A
+Rua [morada], 16 A
 
-Rua Latino Coelho, n.º 18, 18 A
+Rua [morada], 18 A
 
-Rua Latino Coelho, n.º 20, 20 A, 20 B
+Rua [morada], 20 A, 20 B
 
-Rua Latino Coelho, n.º 22, 22 A, 22 B, 22 C
+Rua [morada], 22 A, 22 B, 22 C
 
-Rua Latino Coelho, n.º 24
+Rua [morada]
 
-Rua Latino Coelho, n.º 26, 26 A
+Rua [morada], 26 A
 
 Rua Latino Coelho, n.º IFT
 
-Rua Latino Coelho, n.º 30/Rua Elias Garcia, n.º 23 A
+Rua [morada]/Rua [morada] A
 
 Zona 2:
 
-Estrada Militar da Damaia, n.º 1 B
+Estrada [morada] B
 
-Estrada Militar da Damaia, n.º 3
+Estrada [morada]
 
-Estrada Militar da Damaia, n.º 5
+Estrada [morada]
 
-Estrada Militar da Damaia, n.º 7
+Estrada [morada]
 
-Estrada Militar da Damaia, n.º 9
+Estrada [morada]
 
-Estrada Militar da Damaia, n.º 9 A
+Estrada [morada] A
 
-Estrada Militar da Damaia, n.º 9 C
+Estrada [morada] C
 
-Estrada Militar da Damaia, n.º 11 C
+Estrada [morada] C
 
-Estrada Militar da Damaia, n.º 13
+Estrada [morada]
 
-Estrada Militar da Damaia, n.º 15
+Estrada [morada]
 
-Estrada Militar da Damaia, n.º 23
+Estrada [morada]
 
-Estrada Militar da Damaia, n.º 25
+Estrada [morada]
 
-Estrada Militar da Damaia, n.º 33, 35, 37, 39, 39 A
+Estrada [morada], 35, 37, 39, 39 A
 
-Estrada Militar da Damaia, n.º 41, 41 A
+Estrada [morada], 41 A
 
-Estrada Militar da Damaia, n.º 47, 47 A
+Estrada [morada], 47 A
 
-Estrada Militar da Damaia, n.º 49
+Estrada [morada]
 
-Estrada Militar da Damaia, n.º 51, 51 A, 51 B
+Estrada [morada], 51 A, 51 B
 
-Rua Conde de Tomar, n.º 2
+Rua [morada]
 
-Rua Conde de Tomar, n.º 4
+Rua [morada]
 
-Rua Conde de Tomar, n.º 6, 6 A, 6 B
+Rua [morada], 6 A, 6 B
 
-Rua Conde de Tomar, n.º 8/Estrada Militar da Damaia, n.º 53
+Rua [morada]/Estrada [morada]
 
-Rua Conde de Tomar, n.º 11
+Rua [morada]
 
-Av. Dom Pedro V, n.º 1/Rua Conde de Tomar, n.º 9
+Av. [morada]/Rua [morada]
 
-Av. Dom Pedro V, n.º 3/Rua Conde de Tomar, n.º 7
+Av. [morada]/Rua [morada]
 
-Av. Dom Pedro V, n.º 5/Rua Conde de Tomar, n.º 5
+Av. [morada]/Rua [morada]
 
-Av. Dom Pedro V, n.º 7/Rua Conde de Tomar, n.º 3
+Av. [morada]/Rua [morada]
 
-Av. Dom Pedro V, n.º 9/Rua Conde de Tomar, n.º 1
+Av. [morada]/Rua [morada]
 
-Av. Dom Pedro V, n.º 11, 11 A
+Av. [morada], 11 A
 
-Av. Dom Pedro V, n.º 13, 13 A, 13 B, 13 C
+Av. [morada], 13 A, 13 B, 13 C
 
-Av. Dom Pedro V, n.º 15
+Av. [morada]
 
-Av. Dom Pedro V, n.º 17, 21
+Av. [morada], 21
 
-Av. Dom Pedro V, n.º 8, 8 A, 8 B/Rua Fontes Pereira de Melo, n.º 20
+Av. [morada], 8 A, 8 B/Rua [morada]
 
-Av. Dom Pedro V, n.º 10, 10 A, 10 B
+Av. [morada], 10 A, 10 B
 
-Av. Dom Pedro V, n.º 12
+Av. [morada]
 
 Calçadinha da Damaia, n.º 3
 
@@ -644,394 +646,394 @@ Calçadinha da Damaia, n.º 14
 
 Calçadinha da Damaia, n.º 16
 
-Rua Fontes Pereira de Melo, n.º 2
+Rua [morada]
 
-Rua Fontes Pereira de Melo, n.º 4
+Rua [morada]
 
-Rua Fontes Pereira de Melo, n.º 6
+Rua [morada]
 
-Rua Fontes Pereira de Melo, n.º 8
+Rua [morada]
 
-Rua Fontes Pereira de Melo, n.º 10
+Rua [morada]
 
-Rua Fontes Pereira de Melo, n.º 12
+Rua [morada]
 
-Rua Fontes Pereira de Melo, n.º 14, 14 A
+Rua [morada], 14 A
 
-Rua Fontes Pereira de Melo, n.º 22, 22 B, 22 C
+Rua [morada], 22 B, 22 C
 
-Rua Fontes Pereira de Melo, n.º 24, 24 A, 24 B, 24 C
+Rua [morada], 24 A, 24 B, 24 C
 
-Rua Fontes Pereira de Melo, n.º 1
+Rua [morada]
 
-Rua Fontes Pereira de Melo, n.º 3
+Rua [morada]
 
-Rua Fontes Pereira de Melo, n.º 5
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 1
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 9, 9 B
+Rua [morada], 9 B
 
-Rua Duarte Pacheco Pereira, n.º 11
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 13
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 15
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 17
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 19, 19 A
+Rua [morada], 19 A
 
-Rua Duarte Pacheco Pereira, n.º 21
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 23
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 25
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 27, 27 A, 27 B
+Rua [morada], 27 A, 27 B
 
-Rua Duarte Pacheco Pereira, n.º 29
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 31
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 33
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 35, 35 A, 35 B
+Rua [morada], 35 A, 35 B
 
-Rua Duarte Pacheco Pereira, n.º 37
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 39
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 41
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 43, 43 A, 43 B
+Rua [morada], 43 A, 43 B
 
-Rua Duarte Pacheco Pereira, n.º 45
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 47
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 49
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 51
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 53
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 55, 55 A, 55 B
+Rua [morada], 55 A, 55 B
 
-Rua Duarte Pacheco Pereira, n.º 57
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 59
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 61
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 63
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 65, 65 A
+Rua [morada], 65 A
 
-Rua Duarte Pacheco Pereira, n.º 67
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 69, 69 A
+Rua [morada], 69 A
 
-Rua Duarte Pacheco Pereira, n.º 71
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 73
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 75
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 77
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 79
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 2, 2 A, 2 B
+Rua [morada], 2 A, 2 B
 
-Rua Duarte Pacheco Pereira, n.º 2 C, 2 D
+Rua [morada] C, 2 D
 
-Rua Duarte Pacheco Pereira, n.º 6
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 8
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 12
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 14
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 16
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 18
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 20
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 24
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 26
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 28
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 30
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 32
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 34
+Rua [morada]
 
-Rua Duarte Pacheco Pereira, n.º 36
+Rua [morada]
 
-Rua dos Lusíadas, n.º 2
+Rua [morada]
 
-Rua dos Lusíadas, n.º 4
+Rua [morada]
 
-Rua dos Lusíadas, n.º 6
+Rua [morada]
 
-Rua dos Lusíadas, n.º 8
+Rua [morada]
 
-Rua dos Lusíadas, n.º 10
+Rua [morada]
 
-Rua dos Lusíadas, n.º 12, 12 B/Rua Duarte Pacheco Pereira, n.º 2 E
+Rua [morada], 12 B/Rua [morada] E
 
-Rua Dom Francisco de Almeida, n.º 3
+Rua [morada]
 
-Rua Dom Francisco de Almeida, n.º 5
+Rua [morada]
 
-Rua Dom Francisco de Almeida, n.º 7
+Rua [morada]
 
-Rua Dom Francisco de Almeida, n.º 9
+Rua [morada]
 
-Rua Dom Francisco de Almeida, n.º 2/Rua de Goa, n.º 14
+Rua [morada]/Rua [morada]
 
-Rua Dom Francisco de Almeida, n.º 4, 6
+Rua [morada], 6
 
-Rua Dom Francisco de Almeida, n.º 8
+Rua [morada]
 
-Rua Dom Francisco de Almeida, n.º 10
+Rua [morada]
 
-Rua Dom Francisco de Almeida, n.º 12
+Rua [morada]
 
-Praceta de Goa, n.º 1/Rua de Goa, n.º 10, 10 A
+Praceta [morada]/Rua [morada], 10 A
 
-Praceta de Goa, n.º 2
+Praceta [morada]
 
-Praceta de Goa, n.º 3
+Praceta [morada]
 
-Praceta de Goa, n.º 4
+Praceta [morada]
 
-Praceta de Goa, n.º 5
+Praceta [morada]
 
-Praceta de Goa, n.º 6
+Praceta [morada]
 
-Praceta de Goa, n.º 7
+Praceta [morada]
 
-Praceta de Goa, n.º 8
+Praceta [morada]
 
-Praceta de Goa, n.º 9
+Praceta [morada]
 
-Praceta de Goa, n.º 10/Rua de Goa, n.º 8, 8 A
+Praceta [morada]/Rua [morada], 8 A
 
-Rua de Goa, n.º 1, 3
+Rua [morada], 3
 
-Rua de Goa, n.º 5
+Rua [morada]
 
-Rua de Goa, n.º 7
+Rua [morada]
 
-Rua de Goa, n.º 9
+Rua [morada]
 
-Rua de Goa, n.º 11
+Rua [morada]
 
-Rua de Goa, n.º 13
+Rua [morada]
 
-Rua de Goa, n.º 15
+Rua [morada]
 
-Rua de Goa, n.º 17
+Rua [morada]
 
-Rua de Goa, n.º 19, 19 A, 19 B
+Rua [morada], 19 A, 19 B
 
-Rua de Goa, n.º 21, 21 A, 21 B
+Rua [morada], 21 A, 21 B
 
-Rua de Goa, n.º 23, 23 A
+Rua [morada], 23 A
 
-Rua de Goa, n.º 25
+Rua [morada]
 
-Rua de Goa, n.º 27
+Rua [morada]
 
-Rua de Goa, n.º 2, 2 A
+Rua [morada], 2 A
 
-Rua de Goa, n.º 4
+Rua [morada]
 
-Rua de Goa, n.º 6
+Rua [morada]
 
-Rua de Goa, n.º 12
+Rua [morada]
 
-Rua de Goa, n.º 14
+Rua [morada]
 
-Rua Garcia da Orta, n.º 1
+Rua [morada]
 
-Rua Garcia da Orta, n.º 3, 3 A, 3 B
+Rua [morada], 3 A, 3 B
 
-Rua Garcia da Orta, n.º 5, 5 A, 5 B
+Rua [morada], 5 A, 5 B
 
-Rua Garcia da Orta, n.º 7, 7 A, 7 B
+Rua [morada], 7 A, 7 B
 
-Rua Garcia da Orta, n.º 9
+Rua [morada]
 
-Rua Garcia da Orta, n.º 11
+Rua [morada]
 
-Rua Garcia da Orta, n.º 15/Praceta José Régio, n.º 7
+Rua [morada]/Praceta [morada]
 
-Rua Garcia da Orta, n.º 17/Praceta José Régio, n.º 6
+Rua [morada]/Praceta [morada]
 
-Rua Garcia da Orta, n.º 19/Praceta Bernardo Santareno, n.º 9
+Rua [morada]/Praceta [morada]
 
-Rua Garcia da Orta, n.º 21, 21 A, 21 B/Praceta Bernardo Santareno, n.º 8
+Rua [morada], 21 A, 21 B/Praceta [morada]
 
-Rua Garcia da Orta, n.º 23, 23 A, 23 B
+Rua [morada], 23 A, 23 B
 
-Rua Garcia da Orta, n.º 2, 2 A/Estrada Militar da Damaia, n.º 1, 1 A
+Rua [morada], 2 A/Estrada [morada], 1 A
 
-Rua Garcia da Orta, n.º 4
+Rua [morada]
 
-Rua Garcia da Orta, n.º 6
+Rua [morada]
 
-Rua Garcia da Orta, n.º 8
+Rua [morada]
 
-Rua Garcia da Orta, n.º 10
+Rua [morada]
 
-Rua Garcia da Orta, n.º 12
+Rua [morada]
 
-Rua Garcia da Orta, n.º 16, 18, 20
+Rua [morada], 18, 20
 
-Rua Garcia da Orta, n.º 22, 22 A, 22 B
+Rua [morada], 22 A, 22 B
 
-Rua Garcia da Orta, n.º 24
+Rua [morada]
 
-Rua Garcia da Orta, n.º 26
+Rua [morada]
 
-Rua Garcia da Orta, n.º 28
+Rua [morada]
 
-Rua Garcia da Orta, n.º 30
+Rua [morada]
 
-Rua Garcia da Orta, n.º 32, 32 A
+Rua [morada], 32 A
 
-Rua Garcia da Orta, n.º 34
+Rua [morada]
 
-Rua Garcia da Orta, n.º 36, 36 A
+Rua [morada], 36 A
 
-Rua Garcia da Orta, n.º 38, 38 A
+Rua [morada], 38 A
 
-Rua Garcia da Orta, n.º 44
+Rua [morada]
 
-Rua Garcia da Orta, n.º 46
+Rua [morada]
 
-Rua Garcia da Orta, n.º 48, 48 A, 48 B
+Rua [morada], 48 A, 48 B
 
-Rua Dom João de Mascarenhas, n.º 1
+Rua [morada]
 
-Rua Dom João de Mascarenhas, n.º 3, 3 A, 3 B
+Rua [morada], 3 A, 3 B
 
-Rua Dom João de Mascarenhas, n.º 5
+Rua [morada]
 
-Rua Dom João de Mascarenhas, n.º 7
+Rua [morada]
 
-Rua Dom João de Mascarenhas, n.º 9
+Rua [morada]
 
-Rua Dom João de Mascarenhas, n.º 11
+Rua [morada]
 
-Rua Dom João de Mascarenhas, n.º 13, 13 A, 13 B, 13 C
+Rua [morada], 13 A, 13 B, 13 C
 
-Rua Dom João de Mascarenhas, n.º 15
+Rua [morada]
 
-Rua Dom João de Mascarenhas, n.º 2/Rua Garcia da Orta, n.º 40
+Rua [morada]/Rua [morada]
 
-Rua Dom João de Mascarenhas, n.º 4, 4 A, 4 B
+Rua [morada], 4 A, 4 B
 
-Rua Dom João de Mascarenhas, n.º 10
+Rua [morada]
 
-Rua Dom João de Mascarenhas, n.º 12, 12 A, 10 A
+Rua [morada], 12 A, 10 A
 
-Largo Cristóvão da Gama, n.º 1, 1 A, 1 B
+Largo [morada], 1 A, 1 B
 
-Largo Cristóvão da Gama, n.º 2, 2 A
+Largo [morada], 2 A
 
-Largo Cristóvão da Gama, n.º 3, 3 A
+Largo [morada], 3 A
 
-Largo Cristóvão da Gama, n.º 4, 4 A, 4 B
+Largo [morada], 4 A, 4 B
 
-Largo Cristóvão da Gama, n.º 5, 5 A, 5 B
+Largo [morada], 5 A, 5 B
 
-Largo Cristóvão da Gama, n.º 6, 6 A, 6 B
+Largo [morada], 6 A, 6 B
 
-Largo Cristóvão da Gama, n.º 7, 7 A, 7 B
+Largo [morada], 7 A, 7 B
 
-Largo Cristóvão da Gama, n.º 8, 8 A, 8 B
+Largo [morada], 8 A, 8 B
 
-Largo Cristóvão da Gama, n.º 9, 9 A, 9 B
+Largo [morada], 9 A, 9 B
 
-Largo Cristóvão da Gama, n.º 10, 10 A, 10 B
+Largo [morada], 10 A, 10 B
 
-Largo Cristóvão da Gama, n.º 11
+Largo [morada]
 
-Largo Cristóvão da Gama, n.º 12
+Largo [morada]
 
-Largo Cristóvão da Gama, n.º 13
+Largo [morada]
 
-Largo Cristóvão da Gama, n.º 14, 14 A, 14 B
+Largo [morada], 14 A, 14 B
 
-Rua da Palmeira, n.º 10, 10 A, 14
+Rua [morada], 10 A, 14
 
-Rua da Palmeira, n.º 12, 12 A
+Rua [morada], 12 A
 
-Rua da Palmeira, n.º 16
+Rua [morada]
 
-Rua da Palmeira, n.º 18
+Rua [morada]
 
-Rua da Palmeira, n.º 20
+Rua [morada]
 
-Praceta Antero de Quental, n.º 1/Av. Alves Redol, n.º 29
+Praceta Antero de Quental, n.º 1/Av. [morada]
 
-Praceta Antero de Quental, n.º 2/Av. Alves Redol, n.º 27, 27 A
+Praceta Antero de Quental, n.º 2/Av. [morada], 27 A
 
-Praceta Antero de Quental, n.º 3/Av. Alves Redol, n.º 21, 21 A, 25
+Praceta Antero de Quental, n.º 3/Av. [morada], 21 A, 25
 
-Praceta Antero de Quental, n.º 4/Av. Alves Redol, n.º 19 B, 19 C, 19 D, 19 E, 19 F, 19 G
+Praceta Antero de Quental, n.º 4/Av. [morada] B, 19 C, 19 D, 19 E, 19 F, 19 G
 
-Praceta Antero de Quental, n.º 5/Av. Alves Redol, n.º 19, 19 A
+Praceta Antero de Quental, n.º 5/Av. [morada], 19 A
 
-Praceta da Liberdade, n.º 1, 1 A
+Praceta [morada], 1 A
 
-Praceta da Liberdade, n.º 2, 2 B
+Praceta [morada], 2 B
 
-Praceta da Liberdade, n.º 4
+Praceta [morada]
 
-Praceta da Liberdade, n.º 6
+Praceta [morada]
 
-Praceta José Régio, n.º 1/Praceta da Liberdade, n.º 3, 3 A, 3 B
+Praceta [morada]/Praceta [morada], 3 A, 3 B
 
-Praceta José Régio, n.º 2, 2 A/Av. Alves Redol, n.º 17
+Praceta [morada], 2 A/Av. [morada]
 
-Praceta José Régio, n.º 3/Av. Alves Redol, n.º 15
+Praceta [morada]/Av. [morada]
 
-Praceta José Régio, n.º 4/Praceta Carlos de Oliveira, n.º 4 /Av. Alves Redol, n.º 13, 13 A, 13 B
+Praceta [morada]/Praceta [morada] /Av. [morada], 13 A, 13 B
 
-Praceta José Régio, n.º 5
+Praceta [morada]
 
-Praceta Bernardo Santareno, n.º 1/Praceta Carlos de Oliveira, n.º 3, 3 A, 3 B
+Praceta [morada]/Praceta [morada], 3 A, 3 B
 
-Praceta Bernardo Santareno, n.º 2/Praceta Carlos de Oliveira, n.º 2, 2 A, 2 B
+Praceta [morada]/Praceta [morada], 2 A, 2 B
 
-Praceta Bernardo Santareno, n.º 3/Praceta Carlos de Oliveira, n.º 1, 1 A, 1 B, 1 C
+Praceta [morada]/Praceta [morada], 1 A, 1 B, 1 C
 
-Praceta Bernardo Santareno, n.º 4/Av. Alves Redol, n.º 11, 11 A
+Praceta [morada]/Av. [morada], 11 A
 
-Praceta Bernardo Santareno, n.º 5/Av. Alves Redol, n.º 9, 9 A, 9 B, 9 C
+Praceta [morada]/Av. [morada], 9 A, 9 B, 9 C
 
-Praceta Bernardo Santareno, n.º 6, 6 A/Av. Alves Redol, n.º 7, 7 A, 7 B, 7 C
+Praceta [morada], 6 A/Av. [morada], 7 A, 7 B, 7 C
 
-Praceta Bernardo Santareno, n.º 7, 7 A/Largo António Sérgio, n.º 1 A, 1 B
+Praceta [morada], 7 A/Largo [morada] A, 1 B
 
-Largo António Sérgio, n.º 1/Rua Garcia de Orta, n.º 23 C
+Largo [morada]/Rua [morada] C
 
-Largo António Sérgio, n.º 2/Av. Alves Redol, n.º 5, 5 A
+Largo [morada]/Av. [morada], 5 A
 
-Largo António Sérgio, n.º 3/Av. Alves Redol, n.º 3, 3 A
+Largo [morada]/Av. [morada], 3 A
 
-Largo António Sérgio, n.º 4/Av. Alves Redol, n.º 1, 1 A
+Largo [morada]/Av. [morada], 1 A
 
-Av. Alves Redol, n.º 2
+Av. [morada]
 
 314335204

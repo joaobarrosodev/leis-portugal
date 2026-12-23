@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -219,11 +221,11 @@ Referências n.os 1, 2 e 3:
 
 Membros efectivos:
 
-Presidente - Fernando José Malheiro de Magalhães, vice-presidente do Instituto Politécnico do Porto.
+Presidente - [nome], vice-presidente do Instituto Politécnico do Porto.
 
-1.º vogal - José Manuel Vaz Marta de Sampaio e Melo, secretário do Instituto Superior de Contabilidade e Administração do Instituto Politécnico do Porto.
+1.º vogal - [nome], secretário do Instituto Superior de Contabilidade e Administração do Instituto Politécnico do Porto.
 
-2.º vogal - Teresa Paula Ferreira Teixeira, chefe de divisão dos serviços da presidência do Instituto Politécnico do Porto, que substitui o presidente nas sua ausências e impedimentos.»
+2.º vogal - [nome], chefe de divisão dos serviços da presidência do Instituto Politécnico do Porto, que substitui o presidente nas sua ausências e impedimentos.»
 
 deve ler-se:
 
@@ -323,11 +325,11 @@ Referências n.os 1 e 2:
 
 Membros efectivos:
 
-Presidente - Fernando José Malheiro de Magalhães, vice-presidente do Instituto Politécnico do Porto.
+Presidente - [nome], vice-presidente do Instituto Politécnico do Porto.
 
-1.º vogal - José Manuel Vaz Marta de Sampaio e Melo, secretário do Instituto Superior de Contabilidade e Administração do Instituto Politécnico do Porto, que substitui o presidente nas sua ausências e impedimentos.
+1.º vogal - [nome], secretário do Instituto Superior de Contabilidade e Administração do Instituto Politécnico do Porto, que substitui o presidente nas sua ausências e impedimentos.
 
-2.º vogal - Teresa Paula Ferreira Teixeira, chefe de divisão dos Serviços da Presidência do Instituto Politécnico do Porto.»
+2.º vogal - [nome], chefe de divisão dos Serviços da Presidência do Instituto Politécnico do Porto.»
 
 As candidaturas entretanto entregues são consideradas no presente procedimento concursal, reiniciando-se um novo prazo de 10 dias úteis a partir da data de publicação desta declaração de rectificação, para apresentação de candidaturas ou junção de qualquer documentos à candidatura que se encontra nos serviços da presidência do IPP.
 

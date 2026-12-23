@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:898377864:por
 title: Declaração de Retificação n.º 1035/2024/2
 short_title: null
-summary: Retifica o Despacho (extrato) n.º 13909/2024, que nomeia o escrivão de direito Carlos Manuel Gonçalves Marques como
-  secretário de inspeção no Conselho Superior da Magistratura.
+summary: Retifica o Despacho (extrato) n.º 13909/2024, que nomeia o escrivão de direito [nome] como secretário de inspeção
+  no Conselho Superior da Magistratura.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Por ter saído com inexatidão o [Despacho (extrato) n.º 13909/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/13909-2024-897660867), no Diário da República, 2.ª série, n.º 228, de 25 de novembro de 2024, onde se lê «com efeitos a 1 de fevereiro de 2024» deve ler-se «com efeitos a 1 de fevereiro de 2025».
 
-25 de novembro de 2024. - A Juíza-Secretária do Conselho Superior da Magistratura, Ana Cristina Dias Chambel Matias.
+25 de novembro de 2024. - A Juíza-Secretária do Conselho Superior da Magistratura, [nome].
 
 318394204

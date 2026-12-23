@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1151/2003 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 8 de Agosto de 2003:
 
-Ana Margarida de Andrade Fernandes - autorizada a celebração de um contrato de trabalho a termo certo como enfermeira para o Centro de Saúde de Viseu 3, pelo período de três meses, renovável por um único e igual período, com início em 5 de Agosto de 2003.
+[nome] - autorizada a celebração de um contrato de trabalho a termo certo como enfermeira para o Centro de Saúde de Viseu 3, pelo período de três meses, renovável por um único e igual período, com início em 5 de Agosto de 2003.
 
 18 de Agosto de 2003. - Pelo Coordenador, o Director de Serviços de Saúde, José Carlos C. E. Almeida.

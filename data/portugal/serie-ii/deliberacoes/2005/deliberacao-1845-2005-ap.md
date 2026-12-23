@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,32 +86,32 @@ validation:
 
 Deliberação n.º 1845/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 30 de Março de 2005, foi autorizada a atribuição do regime de trabalho em dedicação exclusiva aos internos complementares de clínica geral e saúde pública, a seguir mencionados, a partir de 1 de Janeiro de 2005:
 
-Ana Cristina Cavadas das Neves - Unidade de Barão do Corvo.
+[nome] - Unidade de Barão do Corvo.
 
-Ana Romani Sanchez Puga - Unidade de Aldoar.
+[nome] - Unidade de Aldoar.
 
-Benedetta Disaró - Unidade de Águas Santas.
+[nome] - Unidade de Águas Santas.
 
-Carla Andreia dos Santos Lameirão Mendes - Unidade de Soares dos Reis.
+[nome] - Unidade de Soares dos Reis.
 
-Catarina Isabel Fonte Cima - Unidade de Barão do Corvo.
+[nome] - Unidade de Barão do Corvo.
 
-Fernanda Isabel Ferreira Coelho - Unidade de Águas Santas.
+[nome] - Unidade de Águas Santas.
 
-Isabel Sofia Perestrelo Barreiro Pinto - Unidade de Aldoar.
+[nome] - Unidade de Aldoar.
 
-Jana Martinéz Martinéz - Unidade de Rio Tinto.
+[nome] - Unidade de Rio Tinto.
 
-Luísa Alexandra Lopes Tavares - Unidade de Aldoar.
+[nome] - Unidade de Aldoar.
 
-Marta da Conceição Moreira Lamas - Unidade da Boa Nova.
+[nome] - Unidade da Boa Nova.
 
-Marta Patrícia Gomes Ferreira - Unidade da Boa Nova.
+[nome] - Unidade da Boa Nova.
 
-Paula Maria Esteves Pamplona Moreira - Unidade de Saúde da Maia.
+[nome] - Unidade de Saúde da Maia.
 
-Paula Sabela Rodriguéz Gonzaléz del Blanco - Centro de Saúde de Campanhã.
+[nome] - Centro de Saúde de Campanhã.
 
-Tiago José Rodrigues Nuno de Azevedo - Unidade de Aldoar.
+[nome] - Unidade de Aldoar.
 
 29 de Abril de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

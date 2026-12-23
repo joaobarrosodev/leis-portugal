@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,66 +90,66 @@ Ratificados os contratos de trabalho a termo certo celebrados pelo período de t
 
 Centro de Saúde de Paranhos:
 
-Dulce Manuela Pires Nogueira - com início em 16 de Agosto de 2001.
+[nome] - com início em 16 de Agosto de 2001.
 
-Joana Maria Santos Oliveira - com início em 6 de Agosto de 2001.
+[nome] - com início em 6 de Agosto de 2001.
 
-Maria Fátima Barros Gonçalves - com início em 6 de Agosto de 2001.
+[nome] - com início em 6 de Agosto de 2001.
 
-Mariquinhas António Domingos - com início em 8 de Agosto de 2001.
+[nome] - com início em 8 de Agosto de 2001.
 
 Centro de Saúde de Paredes:
 
-Carmen Verónica Botelho Costa - com início em 14 de Agosto de 2001.
+[nome] - com início em 14 de Agosto de 2001.
 
-Vera Lúcia Magalhães Barbosa - com início em 16 de Agosto de 2001.
+[nome] - com início em 16 de Agosto de 2001.
 
 Centro de Saúde de Penafiel:
 
-Ana Paula Carneiro Pinto - com início em 6 de Agosto de 2001.
+[nome] - com início em 6 de Agosto de 2001.
 
-Bárbara Isabel Reis Silva - com início em 20 de Agosto de 2001.
+[nome] - com início em 20 de Agosto de 2001.
 
-Sandra Manuela Moreira Couto - com início em 6 de Agosto de 2001.
+[nome] - com início em 6 de Agosto de 2001.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Marco Manuel Lemos Ferreira - com início em 7 de Agosto de 2001.
+[nome] - com início em 7 de Agosto de 2001.
 
-Marlene Sofia Azevedo Loureiro - com início em 1 de Agosto de 2001.
+[nome] - com início em 1 de Agosto de 2001.
 
-Marta Maria Dias Costa - com início em 16 de Agosto de 2001.
+[nome] - com início em 16 de Agosto de 2001.
 
-Rita Susana Novais Torres - com início em 7 de Agosto de 2001.
+[nome] - com início em 7 de Agosto de 2001.
 
 Centro de Saúde de Rebordosa:
 
-Ondina Maria Ferreira Pinto - com início em 6 de Agosto de 2001.
+[nome] - com início em 6 de Agosto de 2001.
 
 Centro de Soares dos Reis:
 
-Carla Cristina Faria Nunes - com início em 13 de Agosto de 2001.
+[nome] - com início em 13 de Agosto de 2001.
 
-João Rolando Brás Azevedo - com início em 13 de Agosto de 2001.
+[nome] - com início em 13 de Agosto de 2001.
 
-Vera Mónica Pinheiro Almeida Rodrigues - com início em 16 de Agosto de 2001.
+[nome] - com início em 16 de Agosto de 2001.
 
 Centro de Saúde da Trofa:
 
-José Alberto Ribeiro Santos - com início em 6 de Agosto de 2001.
+[nome] - com início em 6 de Agosto de 2001.
 
-Sara Mónica Costa Vasconcelos - com início em 6 de Agosto de 2001.
+[nome] - com início em 6 de Agosto de 2001.
 
 Centro de Saúde de Valongo:
 
-Pedro Miguel Ferreira Vale - com início em 14 de Agosto de 2001.
+[nome] - com início em 14 de Agosto de 2001.
 
-Sandra Isabel Costa Ribeiro - com início em 1 de Agosto de 2001.
+[nome] - com início em 1 de Agosto de 2001.
 
 Centro de Saúde de Vila do Conde:
 
-Joana Alexandra Fernandes dos Santos Lameira - com início em 13 de Agosto de 2001.
+[nome] - com início em 13 de Agosto de 2001.
 
-Catarina Isabel Faustino Figueiredo - com início em 13 de Agosto de 2001.
+[nome] - com início em 13 de Agosto de 2001.
 
 27 de Agosto de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

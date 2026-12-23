@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1132631:por
 title: Portaria n.º 913/2010
 short_title: null
-summary: Graduação em coronel do tenente-coronel SAR NIM 07129770, António Teixeira
+summary: Graduação em coronel do tenente-coronel SAR NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Por portaria de 19 de Março de 2010 do Chefe do Estado-Maior do Exército, foi graduado no posto de coronel titular, nos termos do n.º 4 do artigo 15.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415) de 26 de Fevereiro, na redacção conferida pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444) de 06 de Março, conjugado com o n.º 2 do artigo 15.º do [Decreto-Lei n.º 251/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2009-490421) de 23 de Setembro, o:
 
-Tenente-coronel SAR 07129770 - António Fernandes Teixeira
+Tenente-coronel SAR [número] - [nome]
 
 Conta a graduação no posto de coronel titular desde 22 de Janeiro de 2010, data a partir da qual lhe são devidos os respectivos vencimentos.
 

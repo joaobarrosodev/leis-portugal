@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:924051917:por
 title: Deliberação n.º 870/2025
 short_title: null
-summary: Designação de Sílvia Saraiva Carvalho Martins no cargo de diretora do Núcleo de Administração Geral, Planeamento
-  e Gestão de Informação do Centro Distrital de Aveiro.
+summary: Designação de [nome] no cargo de diretora do Núcleo de Administração Geral, Planeamento e Gestão de Informação do
+  Centro Distrital de Aveiro.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Concluído o procedimento concursal divulgado pelo [Aviso n.º 13441/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/13441-2024-870572576), de 2 de julho, tendo o respetivo júri apresentado proposta fundamentada de designação, conforme n.º 6 do artigo 21.º do mesmo Estatuto;
 
-O Conselho Diretivo deliberou, em 27 de fevereiro de 2025, nos termos e ao abrigo do disposto na alínea g) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, n.º 9 do artigo 21.º e n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, designar, pelo período de três anos, Sílvia Saraiva Carvalho Martins, no cargo de Diretora do Núcleo de Administração Geral, Planeamento e Gestão de Informação, da Unidade de Apoio à Direção, do Centro Distrital de Aveiro, constando em anexo à presente Deliberação a nota curricular.
+O Conselho Diretivo deliberou, em 27 de fevereiro de 2025, nos termos e ao abrigo do disposto na alínea g) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, n.º 9 do artigo 21.º e n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, designar, pelo período de três anos, [nome], no cargo de Diretora do Núcleo de Administração Geral, Planeamento e Gestão de Informação, da Unidade de Apoio à Direção, do Centro Distrital de Aveiro, constando em anexo à presente Deliberação a nota curricular.
 
 A presente Deliberação produz efeitos a 3 de março de 2025.
 
@@ -105,20 +107,6 @@ A presente Deliberação produz efeitos a 3 de março de 2025.
 
 Nota Curricular
 
-Sílvia Saraiva Carvalho Martins, Mestre em Administração e Gestão Pública, pela Universidade de Aveiro, Mestre em Engenharia Eletrónica e Telecomunicações, pela Universidade de Aveiro e Licenciada em Engenharia Eletrónica e Telecomunicações, pela Universidade de Aveiro, é especialista de sistemas e tecnologias de informação no Instituto da Segurança Social, IP desde janeiro de 1999.
-
-É Diretora do Núcleo de Administração Geral, Planeamento e Gestão da Informação, da Unidade de Apoio à Direção, do Centro Distrital de Aveiro, desde 16 de janeiro de 2017.
-
-De novembro de 2012 a 15 de janeiro de 2017, Chefe do Setor de Gestor de Contribuinte do Centro Distrital de Aveiro.
-
-De janeiro de 2010 até setembro 2012, Diretora do Núcleo de Planeamento e Gestão de Informação, do Centro Distrital de Aveiro.
-
-Entre fevereiro de 2008 e janeiro de 2010, Chefe de Setor de Gestão de Informação do Centro Distrital de Aveiro.
-
-De dezembro de 2005 a dezembro 2008, Chefe de Equipa de Organização e Sistemas de Informação, do Centro Distrital de Aveiro.
-
-De fevereiro de 1998 a janeiro de 1999, Bolseira de Investigação no Instituto de Telecomunicações de Aveiro (Sistemas de Informação Geográfica).
-
-De relevar a Formação em Gestão Pública (FORGEP), o Curso de Alta Direção em Administração Pública (CADAP) e o Curso de Defesa Nacional, do Instituto de Defesa Nacional.
+[…]
 
 319216216

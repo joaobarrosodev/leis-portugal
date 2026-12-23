@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1066940132:por
 title: Deliberação n.º 229/2026
 short_title: null
-summary: Renovação da comissão de serviço no cargo de direção intermédia de 2.º grau de Maria Inês Cristóvão Lourenço da Silva.
+summary: Renovação da comissão de serviço no cargo de direção intermédia de 2.º grau de [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 229/2026
 
-Torna-se público que, por deliberação do Conselho Diretivo de 18 de fevereiro de 2026, foi renovada à licenciada Maria Inês Cristóvão Lourenço da Silva a comissão de serviço no cargo de direção intermédia de 2.º grau de Chefe do Departamento de Patentes e Modelos de Utilidade, da Direção de Marcas e Patentes, do Instituto Nacional da Propriedade Industrial, I. P., pelo período de 3 anos, nos termos do disposto nos artigos 23.º e 24.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, com efeitos a 1 de maio de 2026
+Torna-se público que, por deliberação do Conselho Diretivo de 18 de fevereiro de 2026, foi renovada à licenciada [nome] a comissão de serviço no cargo de direção intermédia de 2.º grau de Chefe do Departamento de Patentes e Modelos de Utilidade, da Direção de Marcas e Patentes, do Instituto Nacional da Propriedade Industrial, I. P., pelo período de 3 anos, nos termos do disposto nos artigos 23.º e 24.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, com efeitos a 1 de maio de 2026
 
 27 de fevereiro de 2026. - A Presidente do Conselho Diretivo, Ana Margarida Rebelo de Andrade Moura Soares Bandeira.
 

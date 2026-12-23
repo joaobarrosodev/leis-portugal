@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1586/2002 - AP. - Por deliberação do conselho de administração de 3 de Julho de 2002:
 
-António José Garcia Pico e Sandra Isabel Conceição Correia, enfermeiros do nível 1 do Hospital de São Bernardo - Setúbal - nomeados enfermeiros do nível 1 do quadro deste Hospital, após concurso interno geral de ingresso, ficando exonerados do lugar anterior a partir da data da aceitação do novo lugar.
+[nome], enfermeiros do nível 1 do Hospital de São Bernardo - Setúbal - nomeados enfermeiros do nível 1 do quadro deste Hospital, após concurso interno geral de ingresso, ficando exonerados do lugar anterior a partir da data da aceitação do novo lugar.
 
 4 de Julho de 2002. - O Director, Alfredo Lacerda Cabral.

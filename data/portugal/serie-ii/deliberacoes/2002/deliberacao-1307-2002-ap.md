@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1307/2002 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 8 de Maio de 2002:
 
-Vanda Maria dos Santos Nunes Pereira Cabanas, assistente de saúde, ramo de farmácia, do quadro do Hospital de D. Estefânia - nomeada, precedendo concurso, assistente principal de saúde, ramo de farmácia, escalão 1, índice 135, do quadro do mesmo Hospital. A presente nomeação produz efeitos à data da posse.
+[nome], assistente de saúde, ramo de farmácia, do quadro do Hospital de D. Estefânia - nomeada, precedendo concurso, assistente principal de saúde, ramo de farmácia, escalão 1, índice 135, do quadro do mesmo Hospital. A presente nomeação produz efeitos à data da posse.
 
 15 de Maio de 2002. - Pelo Conselho de Administração, o Presidente, Luís Nunes.

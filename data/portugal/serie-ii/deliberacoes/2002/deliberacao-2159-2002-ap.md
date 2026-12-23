@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,16 +86,16 @@ validation:
 
 Deliberação n.º 2159/2002 - AP. - Por deliberação de 27 de Setembro de 2002 do conselho de administração deste Hospital, foi autorizada a prorrogação do horário acrescido de quarenta e duas horas semanais, por um período de três meses, com início em 1 de Outubro de 2002, aos seguintes enfermeiros do serviço da unidade de cuidados intensivos polivalentes (UCIP):
 
-Ana Cláudia Oliveira Martins.
+[nome].
 
-Armindo José Morais Dinis.
+[nome].
 
-Carlos Manuel Silva Ramos.
+[nome].
 
-Justina Matilde Carvalho Nazário.
+[nome].
 
-Paula do Carmo Afonso Fernandes Miguel.
+[nome].
 
-Pedro Miguel Salgueiro Lopes.
+[nome].
 
 9 de Outubro de 2002. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

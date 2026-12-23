@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Para os devidos efeitos se declara que o [Despacho n.º 13684/2022](https://diar
 
 Assim, no [Despacho n.º 13684/2022](https://diariodarepublica.pt/dr/detalhe/despacho/13684-2022-203803305), onde se lê:
 
-«Maria Isabel Igreja de Sousa Magalhães»
+«[nome]»
 
 deve ler-se:
 
-«Maria Isabel Igreja Magalhães Sousa»
+«[nome]»
 
 23 de novembro de 2022. - O Diretor Regional de Mobilidade e Transportes do Norte, Jorge Manuel de Resende Cardoso.
 

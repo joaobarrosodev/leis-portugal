@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:893957:por
 title: Declaração de Rectificação n.º 2390/2010
 short_title: null
-summary: Rectificação do louvor referente a CMG Joaquim Francisco de Almada Paes de Villas-Boas
+summary: Rectificação do louvor referente a CMG [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Considerando a desconformidade detectada no último parágrafo do louvor n.º 49
 
 Assim, onde se lê:
 
-«Assim, considerando as qualidades profissionais e pessoais evidenciadas, muito me apraz reconhecer a excelência do desempenho do capitão-de-mar-e-guerra Joaquim Francisco de Almada Paes de Villas-Boas na altura em que deixa o Instituto da Defesa Nacional, porquanto considero que os serviços por si prestados ao Ministério da Defesa Nacional merecem público louvor.»
+«Assim, considerando as qualidades profissionais e pessoais evidenciadas, muito me apraz reconhecer a excelência do desempenho do capitão-de-mar-e-guerra [nome] na altura em que deixa o Instituto da Defesa Nacional, porquanto considero que os serviços por si prestados ao Ministério da Defesa Nacional merecem público louvor.»
 
 deve ler-se:
 
-«Pelo que antecede, pelo seu elevado nível de desempenho e pelo conjunto de qualidades que concorrem na sua personalidade, na altura em que deixa o IDN, é o CMG Paes de Villas-Boas merecedor deste público louvor e que lhe sejam reconhecidos os serviços prestados como tendo contribuído para o prestígio, lustre e honra do Instituto da Defesa Nacional, do Ministério da Defesa Nacional e de Portugal.»
+«Pelo que antecede, pelo seu elevado nível de desempenho e pelo conjunto de qualidades que concorrem na sua personalidade, na altura em que deixa o IDN, é o CMG [nome] merecedor deste público louvor e que lhe sejam reconhecidos os serviços prestados como tendo contribuído para o prestígio, lustre e honra do Instituto da Defesa Nacional, do Ministério da Defesa Nacional e de Portugal.»
 
 11 de Novembro de 2010. - O Secretário-Geral, José de Barros.
 

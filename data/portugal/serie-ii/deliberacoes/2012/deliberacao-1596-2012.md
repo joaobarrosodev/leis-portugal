@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -137,7 +139,7 @@ validation:
 
 Na sequência do início de funções do conselho diretivo do Instituto de Gestão Financeira da Segurança Social, I. P. (IGFSS, I. P.), considerando a necessidade de garantir o funcionamento dos serviços, e sem prejuízo de alterações decorrentes da implementação da nova estrutura orgânica, ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, no n.º 2 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, e no âmbito das competências próprias constantes da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na redação conferida pelo [Decreto-Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), de 17 de janeiro, do [Decreto-Lei n.º 84/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2012-553884), de 30 de março, da Portaria n.º 639/2007, de 30 de maio, com as alterações introduzidas pela [Portaria n.º 1329-C/2010](https://diariodarepublica.pt/dr/detalhe/portaria/1329-c-2010-617133), de 30 de dezembro, do [Decreto-Lei n.º 42/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2001-319948), de 9 de fevereiro, do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho e do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro que aprovaram, respetivamente, o Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado, a Lei-Quadro dos Institutos Públicos, o diploma orgânico e os estatutos do IGFSS, I. P., e a respetiva alteração, a criação das secções de processo executivo da segurança social, o regime das despesas públicas e o Código dos Contratos Públicos, o conselho diretivo do mesmo instituto delibera delegar a competência para a prática dos seguintes atos:
 
-1 - Nos diretores dos departamentos do IGFSS, I. P., respetivamente, licenciados Francisco Fernando Silva Sequeira Alves, Maria Isabel Ponte Duarte Mestre Barreiros, Ana Margarida Magalhães Vasques, Filipe Miguel Almeida e Silva e João André Esteves Martins Margalho e nos diretores dos gabinetes do IGFSS, I. P., respetivamente, licenciadas Paula Cristina Martins Pedro e Teresa Paula Mota Raimundo, no âmbito das respetivas unidades orgânicas:
+1 - Nos diretores dos departamentos do IGFSS, I. P., respetivamente, licenciados [nome], [nome], [nome], [nome] e nos diretores dos gabinetes do IGFSS, I. P., respetivamente, licenciadas [nome], no âmbito das respetivas unidades orgânicas:
 
 1.1 - Autorizar despesas com a aquisição de bens e serviços decorrentes da atividade da respetiva unidade orgânica até ao limite de (euro)500,00 (quinhentos euros), desde que não se trate de aquisições da competência do departamento de apoio técnico, ou a sua urgência o justifique;
 
@@ -149,7 +151,7 @@ Na sequência do início de funções do conselho diretivo do Instituto de Gest�
 
 1.5 - Assinar com aposição do selo branco em uso no instituto.
 
-2 - No diretor do departamento de gestão financeira, licenciado Francisco Fernando Silva Sequeira Alves:
+2 - No diretor do departamento de gestão financeira, licenciado [nome]:
 
 2.1 - Autorizar despesas com o normal funcionamento da tesouraria, até ao montante de (euro)500,00 (quinhentos euros) por despesa, nomeadamente prémios de emissão de vales de correio, taxas de revalidação de vales de correio e transportes;
 
@@ -161,7 +163,7 @@ Na sequência do início de funções do conselho diretivo do Instituto de Gest�
 
 2.5 - Regularizar movimentos contabilísticos, de despesa e ou receita, até ao montante de (euro)500,00 (quinhentos euros).
 
-3 - Na diretora do departamento de orçamento e conta, licenciada Maria Isabel Ponte Duarte Mestre Barreiros:
+3 - Na diretora do departamento de orçamento e conta, licenciada [nome]:
 
 3.1 - Autorizar transferências de verbas nos orçamentos das instituições que integram o perímetro de consolidação da conta da segurança social, que não sejam da competência do Governo, desde que não alterem os mapas legais;
 
@@ -173,7 +175,7 @@ Na sequência do início de funções do conselho diretivo do Instituto de Gest�
 
 3.5 - Aprovar a contabilização dos factos patrimoniais e financeiros.
 
-4. Na diretora do departamento de gestão da dívida, licenciada Ana Margarida Magalhães Vasques:
+4. Na diretora do departamento de gestão da dívida, licenciada [nome]:
 
 4.1 - Autorizar, no âmbito do processo executivo, a regularização de dívidas nos termos legais, até ao limite de (euro)500.000,00 (quinhentos mil euros), sem prejuízo das competências delegadas na diretora da direção de recuperação executiva e nos coordenadores das secções de processo executivo;
 
@@ -197,7 +199,7 @@ Na sequência do início de funções do conselho diretivo do Instituto de Gest�
 
 4.11 - Praticar todos os atos que se integrem nas delegações e autorizações ora conferidas.
 
-5 - No diretor do departamento de património imobiliário, licenciado Filipe Miguel Almeida e Silva:
+5 - No diretor do departamento de património imobiliário, licenciado [nome]:
 
 5.1 - Autorizar a realização de despesas relativas a água, eletricidade, taxas de esgoto, condomínio, zeladores ou prestadores de serviços afetos aos imóveis propriedade do IGFSS, I. P., bem como as despesas relativas a materiais de limpeza, ao pagamento de anúncios relacionados com arrendamentos, dações em pagamento, celebração de escrituras e realização de hastas públicas;
 
@@ -237,7 +239,7 @@ Na sequência do início de funções do conselho diretivo do Instituto de Gest�
 
 5.19 - Constituir mandatários, entre os trabalhadores do departamento de património imobiliário, concedendo-lhes poderes para intervir em representação do instituto nas assembleias de condóminos dos imóveis em que este é proprietário de frações.
 
-6 - Na diretora do gabinete de recursos humanos, Teresa Paula Mota Raimundo:
+6 - Na diretora do gabinete de recursos humanos, [nome]:
 
 6.1 - Praticar os atos necessários ao recrutamento, seleção e admissão de pessoal, quando o conselho diretivo delibere sobre a necessidade de admissão de pessoal e de acordo com os requisitos determinados na referida deliberação;
 
@@ -265,7 +267,7 @@ Na sequência do início de funções do conselho diretivo do Instituto de Gest�
 
 6.13 - Emitir certidões e declarações respeitantes à situação jurídico-funcional dos trabalhadores.
 
-7 - No diretor do departamento de apoio técnico, licenciado João André Esteves Martins Margalho:
+7 - No diretor do departamento de apoio técnico, licenciado [nome]:
 
 7.1 - Autorizar a realização de despesas e a escolha do procedimento de formação de contratos de empreitadas de obras públicas e de locação ou de aquisição de bens móveis e de aquisição de serviços para o IGFSS, I. P. até ao montante de (euro)25.000,00 (vinte e cinco mil euros), observados que sejam os procedimentos legalmente estabelecidos para a contratação pública, bem como a prévia cabimentação orçamental;
 
@@ -281,7 +283,7 @@ Na sequência do início de funções do conselho diretivo do Instituto de Gest�
 
 7.7 - Exercer as funções de diretor de fiscalização da obra no âmbito das empreitadas de obras públicas da responsabilidade do departamento de apoio técnico.
 
-8 - No diretor da direção de gestão de imóveis (norte), do IGFSS, I. P., licenciado Paulo Augusto Amaral Gomes, a competência para a prática dos seguintes atos:
+8 - No diretor da direção de gestão de imóveis (norte), do IGFSS, I. P., licenciado [nome], a competência para a prática dos seguintes atos:
 
 8.1 - Autorizar despesas com aquisições de bens e serviços decorrentes da atividade da respetiva unidade orgânica até ao montante de (euro)500,00 (quinhentos euros), desde que não se trate de aquisições da competência do departamento de apoio técnico, ou a sua urgência o justifique;
 
@@ -289,7 +291,7 @@ Na sequência do início de funções do conselho diretivo do Instituto de Gest�
 
 8.3 - Movimentar a conta bancária do IGFSS, I. P. referente à direção de gestão de imóveis (norte), assinando e endossando os respetivos cheques, sempre em conjunto com outro trabalhador da direção com poderes delegados para o efeito.
 
-9 - Nos trabalhadores licenciada Sílvia de Fátima Ribeiro Teixeira Cepeda e António Eusébio Sequeira Saraiva a competência para, em conjunto com o licenciado Paulo Augusto Amaral Gomes, assinar e endossar cheques para movimento da conta bancária do IGFSS, I. P., desta unidade orgânica.
+9 - Nos trabalhadores licenciada [nome] a competência para, em conjunto com o licenciado [nome], assinar e endossar cheques para movimento da conta bancária do IGFSS, I. P., desta unidade orgânica.
 
 10 - Nos termos do disposto no n.º 2 do artigo 36.º do Código do Procedimento Administrativo, as competências ora delegadas poderão ser objeto de subdelegação, com exceção das referentes a autorizações para a realização de despesas que não sejam da competência do departamento de património imobiliário.
 

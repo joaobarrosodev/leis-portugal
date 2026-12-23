@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Regulamento Geral Interno da Zona de Caça Municipal de Sabrosa (RGIZCMS)
 
 Preâmbulo
 
-A Zona de Caça Municipal de Sabrosa, processo n.º 5672-ICNF, foi criada por Despacho n.º 22/2011/ZC, do Presidente da Autoridade Florestal Nacional (AFN), de 20/01/2011, pelo período de 6 anos, integrando terrenos cinegéticos pertencentes às freguesias de Celeirós do Douro, Covas do Douro, Gouvães do Douro, Paços, Parada do Pinhão, Provesende, Sabrosa, São Cristóvão do Douro, São Lourenço de Ribapinhão, São Martinho de Anta, Souto Maior e Vilarinho de São Romão, com uma área de 7789 hectares (ha).
+A Zona de Caça Municipal de Sabrosa, processo n.º 5672-ICNF, foi criada por Despacho n.º 22/2011/ZC, do Presidente da Autoridade Florestal Nacional (AFN), de 20/01/2011, pelo período de 6 anos, integrando terrenos cinegéticos pertencentes às freguesias de Celeirós do Douro, Covas do Douro, Gouvães do Douro, Paços, Parada do Pinhão, Provesende, Sabrosa, São Cristóvão do Douro, São Lourenço de Ribapinhão, São Martinho de Anta, [nome], com uma área de 7789 hectares (ha).
 
 ### CAPÍTULO I — Gestão administrativa e técnica da zona de caça
 

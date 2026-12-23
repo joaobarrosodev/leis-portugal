@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ validation:
 
 # Edital n.º 329/2006 (2.ª série) - AP
 
-Edital n.º 329/2006 (2.ª série) - AP. - Joaquim António Marques Bonifácio, presidente da Junta de Freguesia de Aguiar da Beira, faz saber que, para cumprimento do disposto no artigo 91.º do [Decreto-Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1999-323948), de 18 de Setembro, alterado pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, a Assembleia de Freguesia de Aguiar da Beira, em sessão ordinária realizada no dia 28 de Abril de 2006, mediante proposta da Junta de Freguesia aprovada em 23 de Fevereiro de 2006, aprovou o regulamento de liquidação e cobrança de taxas e licenças e respectiva tabela para 2006.
+Edital n.º 329/2006 (2.ª série) - AP. - [nome], presidente da Junta de Freguesia de Aguiar da Beira, faz saber que, para cumprimento do disposto no artigo 91.º do [Decreto-Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1999-323948), de 18 de Setembro, alterado pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, a Assembleia de Freguesia de Aguiar da Beira, em sessão ordinária realizada no dia 28 de Abril de 2006, mediante proposta da Junta de Freguesia aprovada em 23 de Fevereiro de 2006, aprovou o regulamento de liquidação e cobrança de taxas e licenças e respectiva tabela para 2006.
 
 Para constar se publica o presente edital e outros de igual teor que vão ser afixados nos locais de costume e publicados na 2.ª série do Diário da República.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1457/2002
 
-Deliberação n.º 1457/2002. - Delegação de competências. - Sem prejuízo de posterior formalização decorrente da delegação de competências que vier a ser proferida pelo actual Ministro da Saúde, delego, ao abrigo da legislação em vigor, no administrador hospitalar Dr. António Júlio da Silva Paulino as seguintes competências, com a faculdade de subdelegar:
+Deliberação n.º 1457/2002. - Delegação de competências. - Sem prejuízo de posterior formalização decorrente da delegação de competências que vier a ser proferida pelo actual Ministro da Saúde, delego, ao abrigo da legislação em vigor, no administrador hospitalar Dr. [nome] as seguintes competências, com a faculdade de subdelegar:
 
 1 - Autorizar despesas de simples conservação, reparação e benefício de instalações até Euro 8000 e de equipamento até Euro 4000.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,38 +94,38 @@ Autorizado o regime de horário acrescido, ao abrigo do artigo 55.º do [Decreto
 
 Enfermeiros, nível 1:
 
-Sandra Isabel Mendes Brandão.
+[nome].
 
-Patrícia Maria Fernandes Couteiro.
+[nome].
 
-Sandra Cristina Francisco Ferreira.
+[nome].
 
-Tânia Isabel Marujo Pereira.
+[nome].
 
-Dora Isabel Paiva Faustino.
+[nome].
 
-Anabela Lopes Moura.
+[nome].
 
-Maria do Carmo Costa Almeida.
+[nome].
 
-Maria Filomena de Carvalho Postiço Silva.
+[nome].
 
-Sílvia da Encarnação de Barros Ramos.
+[nome].
 
-Elsa Maria Gomes Neves.
+[nome].
 
-Ana Cristina Medeiros Oliveira.
+[nome].
 
-António João Amaral Penedo.
+[nome].
 
 Enfermeira graduada:
 
-Ana Paula Alves da Silva.
+[nome].
 
 Enfermeira especialista:
 
-Maria José Viana de Almeida.
+[nome].
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 
-15 de Junho de 2000. - A Enfermeira-Directora, Amélia Cepa Matias.
+15 de Junho de 2000. - A Enfermeira-Directora, [nome].

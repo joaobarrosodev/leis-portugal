@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1370/2001 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 22 de Junho de 2001, no uso das competências delegadas:
 
-Florbela Maria da Silva Dias Braga - promovida, precedida de concurso, ao lugar de assessor, ramo de farmácia, da carreira técnica superior de saúde do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data de aceitação no novo lugar.
+[nome] - promovida, precedida de concurso, ao lugar de assessor, ramo de farmácia, da carreira técnica superior de saúde do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data de aceitação no novo lugar.
 
-Maria de Fátima Martins de Sousa - nomeada provisoriamente, precedida de concurso, no lugar de assistente administrativo da carreira de pessoal administrativo do quadro de pessoal deste Centro.
+[nome] - nomeada provisoriamente, precedida de concurso, no lugar de assistente administrativo da carreira de pessoal administrativo do quadro de pessoal deste Centro.
 
 (Isentas de declaração de conformidade do Tribunal de Contas).
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1103/2006
 
-Por deliberação do conselho de administração de 17 de Maio de 2006, foi autorizado o pedido de equiparação a bolseiro fora do País, nos termos do artigo 1.º do [Decreto-Lei n.º 282/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-1989-618509), de 23 de Agosto, à assistente de psiquiatria da infância e adolescência Dr.ª Otília Maria Pereira Queirós no período de 23 de Julho a 5 de Agosto. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração de 17 de Maio de 2006, foi autorizado o pedido de equiparação a bolseiro fora do País, nos termos do artigo 1.º do [Decreto-Lei n.º 282/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-1989-618509), de 23 de Agosto, à assistente de psiquiatria da infância e adolescência Dr.ª [nome] no período de 23 de Julho a 5 de Agosto. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 21 de Julho de 2006. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

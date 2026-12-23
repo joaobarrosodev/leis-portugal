@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 219/2010
 
-O despacho n.º 1780/2010, referente à delegação de poderes do vogal do conselho de administração do ICP-ANACOM Dr. Filipe Alberto da Boa Baptista no director Financeiro e Administrativo Dr. Fernando Manuel Carreiras, foi publicado no Diário da República, 2.ª série, n.º 17, de 26 de Janeiro de 2010.
+O despacho n.º 1780/2010, referente à delegação de poderes do vogal do conselho de administração do ICP-ANACOM Dr. [nome] no director Financeiro e Administrativo Dr. [nome], foi publicado no Diário da República, 2.ª série, n.º 17, de 26 de Janeiro de 2010.
 
 O texto do referido despacho saiu com a seguinte inexactidão, que assim se rectifica:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 574/2001 - AP
 
-Deliberação n.º 574/2001 - AP. - Por deliberação de 14 de Fevereiro de 2001 do conselho de administração da Unidade Local de Saúde de Matosinhos. foi concedido, a partir de 14 de Fevereiro de 2001, o regime de exclusividade, com o horário de quarenta e duas horas semanais, à assistente graduada de cirurgia geral Maria Manuela Silva Dias. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 574/2001 - AP. - Por deliberação de 14 de Fevereiro de 2001 do conselho de administração da Unidade Local de Saúde de Matosinhos. foi concedido, a partir de 14 de Fevereiro de 2001, o regime de exclusividade, com o horário de quarenta e duas horas semanais, à assistente graduada de cirurgia geral [nome]. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 14 de Fevereiro de 2001. - O Vogal Executivo, Pedro Esteves.

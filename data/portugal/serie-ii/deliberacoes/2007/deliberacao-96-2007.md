@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1915485:por
 title: Deliberação n.º 96/2007
 short_title: null
-summary: Renovação do contrato de trabalho a termo certo de Susete Maria Fé Rodrigues
+summary: Renovação do contrato de trabalho a termo certo de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 96/2007
 
-Por despacho da vogal executiva do conselho de administração deste Hospital, ratificado pelo conselho de administração da Administração Regional de Saúde do Alentejo, por sua deliberação de 7 de Novembro de 2006, foi ratificada a renovação do contrato de trabalho a termo certo de Susete Maria Fé Rodrigues por um período de três meses, com início em 24 de Outubro de 2006, nos termos do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, visando o exercício das funções inerentes à categoria de técnico de 2.ª classe de farmácia. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por despacho da vogal executiva do conselho de administração deste Hospital, ratificado pelo conselho de administração da Administração Regional de Saúde do Alentejo, por sua deliberação de 7 de Novembro de 2006, foi ratificada a renovação do contrato de trabalho a termo certo de [nome] por um período de três meses, com início em 24 de Outubro de 2006, nos termos do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, visando o exercício das funções inerentes à categoria de técnico de 2.ª classe de farmácia. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 15 de Dezembro de 2006. - A Vogal Executiva do Conselho de Administração, Rosa Maria M. S. do Paço Salgueira.
 

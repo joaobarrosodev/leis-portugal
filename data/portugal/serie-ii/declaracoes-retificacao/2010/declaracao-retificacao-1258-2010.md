@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1258/2010
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 165, de 26 de Agosto de 2009, a p. 34692, o despacho n.º 19619/2009, rectifica-se que onde se lê «José Ribeiro Barbosa, professor do grupo 420» deve ler-se «José Ribeiro Cardoso, professor do grupo 420».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 165, de 26 de Agosto de 2009, a p. [número], o despacho n.º 19619/2009, rectifica-se que onde se lê «[nome], professor do grupo 420» deve ler-se «[nome], professor do grupo 420».
 
 22 de Junho de 2010. - A Directora, Ana Maria Lopes Farinha Alves.
 

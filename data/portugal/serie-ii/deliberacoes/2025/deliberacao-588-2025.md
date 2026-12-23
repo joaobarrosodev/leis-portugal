@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:915864472:por
 title: Deliberação n.º 588/2025
 short_title: null
-summary: Designação de Diana Maria Pereira Bessa Lage no cargo de diretora do Núcleo de Conta Corrente de Prestações, do Centro
-  Distrital do Porto.
+summary: Designação de [nome] no cargo de diretora do Núcleo de Conta Corrente de Prestações, do Centro Distrital do Porto.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +98,7 @@ validation:
 
 Concluído o procedimento concursal relativo ao cargo de Diretor do Núcleo de Conta Corrente de Prestações, da Unidade de Prestações, do Centro Distrital do Porto, divulgado pelo [Aviso n.º 3350/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/3350-2025-906179363), de 5 de fevereiro, tendo o júri apresentado proposta de designação, conforme n.º 6 do artigo 21.º do mesmo Estatuto;
 
-O Conselho Diretivo deliberou em 20 de março de 2025, nos termos e ao abrigo do disposto na alínea g), do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, n.º 9 do artigo 21.º e n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, designar, pelo período de três anos, Diana Maria Pereira Bessa Lage, no cargo de Diretora do Núcleo de Conta Corrente de Prestações, da Unidade de Prestações, do Centro Distrital do Porto, constando em anexo à presente Deliberação a nota curricular da mesma.
+O Conselho Diretivo deliberou em 20 de março de 2025, nos termos e ao abrigo do disposto na alínea g), do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, n.º 9 do artigo 21.º e n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, designar, pelo período de três anos, [nome], no cargo de Diretora do Núcleo de Conta Corrente de Prestações, da Unidade de Prestações, do Centro Distrital do Porto, constando em anexo à presente Deliberação a nota curricular da mesma.
 
 A presente Deliberação produz efeitos a 24 de março de 2025.
 
@@ -105,10 +106,6 @@ A presente Deliberação produz efeitos a 24 de março de 2025.
 
 Nota Curricular
 
-Diana Maria Pereira Bessa Lage é licenciada em Direito pela Universidade Portucalense, detentora de pós-graduação em Ciências Jurídico - Comunitárias, pela Faculdade de Direito da Universidade de Coimbra, tendo terminado a parte curricular do Doutoramento em Sociologia na Faculdade de Letras da Universidade do Porto.
-
-Ingressou no Centro Regional de Segurança Social do Norte, em abril de 2001, como técnica superior-jurista, na Direção de Serviços Jurídicos e de Contraordenações, onde exerceu funções até 2005/9; De 10/2005 a 12/2007, Diretora do Núcleo de Identificação da Unidade de Enquadramento, Vinculação e Registo de Remunerações do Centro Distrital do Porto; De 01/2008 a 07/2008, Diretora do Núcleo de Trabalhadores Independentes e Relações Internacionais, do Centro Distrital do Porto; De 8/2008 a 1/2010, Diretora do Núcleo de Gestão de Remunerações da Unidade de identificação e Qualificação do Centro Distrital do Porto; de 01/2010 a 09/2012, Diretora da Unidade de Identificação e Qualificação do Centro Distrital do Porto; De 09/2012 a 02/2017, Diretora da Unidade de Identificação, Qualificação e Contribuições do Centro Distrital do Porto; No período de 8/2016 a 7/2017 esteve em licença, no Qatar; de 8/2017 a 9/2019 exerceu funções no Departamento de Prestações e Contribuições; de 10/2019 a 02/2020 exerceu funções de Chefe de Setor de Apoio Judiciário, do Centro Distrital do Porto; Em março de 2020 foi nomeada Adida de Segurança Social de Portugal em França, exercendo funções no Consulado Geral de Portugal em Paris de 03/2020 a 03/2022; Atualmente exerce funções de Diretora do Núcleo de Conta Corrente de Prestações, do Centro Distrital do Porto;
-
-Possuidora da certificação do INA. no Programa de Formação em Gestão Pública - FORGEP e certificação do INA no Seminário de Alta Direção, integrou equipas de projeto: SCORE; START; P.C.I.R.P.C.; designada interlocutora distrital no projeto PERFISS e designada perita no “Ad-hoc Group on Posting issues” pela Delegação Portuguesa junto da Comissão Administrativa para a Coordenação dos Sistemas de Segurança Social. Em 2011, publicou em coautoria o “Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social”, Editora Quid Juris, 2011. Foi coautora do artigo “A emigração portuguesa para França: continuidade e mudanças no século XXI”, publicado na Revista CEPIHS, n.º 10, 2020.
+[…]
 
 318944065

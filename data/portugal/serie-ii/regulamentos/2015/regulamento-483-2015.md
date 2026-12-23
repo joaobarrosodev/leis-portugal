@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Assim, torna-se público que, após a publicação do Regulamento supra referido
 
 Para constar se publica o presente edital e outros de igual teor que vão ser afixados nos lugares públicos de estilo e publicitados na página eletrónica do Município.
 
-E eu, Maria Manuela Paula de Castro, Chefe de Divisão Administrativa e Financeira, o subscrevi.
+E eu, [nome], Chefe de Divisão Administrativa e Financeira, o subscrevi.
 
 15 de julho de 2015. - O Vice-Presidente da Câmara Municipal, assinado, Dr. Sérgio Paulo de Campos Bogalho.
 
@@ -388,7 +390,7 @@ A exposição segue uma sequência temporal, onde se destacam episódios, person
 
 a) Sala 1 - O discurso expositivo foca-se no seu tema geral: as Linhas de Torres - estratégia militar e postos de comando.
 
-b) Sala 2 - dispõe de informação relativa à equipagem dos soldados, à estadia dos Generais Arthur Wellesley e William Bresford em Sobral e aos combates nas Linhas de Torres.
+b) Sala 2 - dispõe de informação relativa à equipagem dos soldados, à estadia dos Generais [nome] em Sobral e aos combates nas Linhas de Torres.
 
 ###### Artigo 23.º — Coleção
 

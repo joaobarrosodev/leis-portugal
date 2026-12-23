@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,110 +94,110 @@ validation:
 
 Edital n.º 1929/2004 (2.ª série). - Discussão pública - Plano de Ordenamento do Parque Natural do Douro Internacional. - Engenheiro João Silva Costa, presidente do Instituto da Conservação da Natureza, em cumprimento do preceituado no n.º 3 do artigo 48.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, com a alteração introduzida pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 10 de Dezembro, faz saber que, a partir do dia 2 de Dezembro de 2004, fica patente para discussão pública, nos seguintes locais, o Plano de Ordenamento do Parque Natural do Douro Internacional:
 
-Instituto da Conservação da Natureza, Rua de Santa Marta, 55, 1150-294 Lisboa, telefone: 213507900;
+Instituto da Conservação da Natureza, Rua de Santa Marta, 55, 1150-294 Lisboa, telefone: [número];
 
-Comissão de Coordenação e Desenvolvimento Regional do Norte, Rua da Rainha D. Estefânia, 251, 4150-304 Porto, telefone: 226086300;
+Comissão de Coordenação e Desenvolvimento Regional do Norte, Rua [morada], [morada] Porto, telefone: [número];
 
-Comissão de Coordenação e Desenvolvimento Regional do Centro, Rua de Bernardim Ribeiro, 80, 3000-069 Coimbra, telefone: 239400198;
+Comissão de Coordenação e Desenvolvimento Regional do Centro, Rua de Bernardim Ribeiro, 80, 3000-069 Coimbra, telefone: [número];
 
 Parque Natural do Douro Internacional:
 
-Rua de Santa Marinha, 4, 5200-241 Mogadouro, telefone: 279340030;
+Rua de Santa Marinha, 4, 5200-241 Mogadouro, telefone: [número];
 
-Rua do Convento, Palácio da Justiça, 5210 Miranda do Douro, telefone: 273431457;
+Rua do Convento, Palácio da Justiça, 5210 Miranda do Douro, telefone: [número];
 
-Largo do Outeiro, 5180-118 Freixo de Espada à Cinta, telefone: 279658130;
+Largo do Outeiro, 5180-118 Freixo de Espada à Cinta, telefone: [número];
 
-Rua de Artur Costa, 1, 6440 Figueira de Castelo Rodrigo, telefone: 271313382;
+Rua de Artur Costa, 1, 6440 Figueira de Castelo Rodrigo, telefone: [número];
 
-Câmara Municipal de Miranda do Douro, Largo de D. João III, 5210-190 Miranda do Douro, telefone: 273431216;
+Câmara Municipal de Miranda do Douro, Largo de D. João III, 5210-190 Miranda do Douro, telefone: [número];
 
-Câmara Municipal de Mogadouro, 5200 Mogadouro, telefone: 279340100;
+Câmara Municipal de Mogadouro, 5200 Mogadouro, telefone: [número];
 
-Câmara Municipal de Freixo de Espada à Cinta, Avenida de Guerra Junqueiro, 5180 Freixo de Espada à Cinta, telefone: 279658160;
+Câmara Municipal de Freixo de Espada à Cinta, Avenida de Guerra Junqueiro, 5180 Freixo de Espada à Cinta, telefone: [número];
 
-Câmara Municipal de Figueira de Castelo Rodrigo, Largo do Dr. Vilhena, 6440-125 Figueira de Castelo Rodrigo, telefone: 271311826;
+Câmara Municipal de Figueira de Castelo Rodrigo, Largo do Dr. Vilhena, 6440-125 Figueira de Castelo Rodrigo, telefone: [número];
 
-Junta de Freguesia de Constantim, 5210-030 Constantim, telefone: 273499226;
+Junta de Freguesia de Constantim, 5210-030 Constantim, telefone: [número];
 
-Junta de Freguesia de Duas Igrejas, Rua da Macieira, 1, 5210 Duas Igrejas, telefone: 273449336;
+Junta de Freguesia de Duas Igrejas, Rua [morada], 5210 Duas Igrejas, telefone: [número];
 
-Junta de Freguesia de Ifanes, Rua de João Silva, 4, 5210-132 Ifanes, telefone: 273499263;
+Junta de Freguesia de Ifanes, Rua [morada], [morada] Ifanes, telefone: [número];
 
-Junta de Freguesia de Malhadas, Rua da Veiga, 5210-150 Malhadas, telefone: 273417042;
+Junta de Freguesia de Malhadas, Rua [morada]-150 Malhadas, telefone: [número];
 
-Junta de Freguesia de Miranda do Douro, Largo do Toural, 5210-170 Miranda do Douro, telefone: 273431288;
+Junta de Freguesia de Miranda do Douro, Largo [morada]-170 Miranda do Douro, telefone: [número];
 
-Junta de Freguesia de Palaçoulo, Largo da Praça, 5225-032 Palaçoulo, telefone: 273459186;
+Junta de Freguesia de Palaçoulo, Largo [morada]-032 Palaçoulo, telefone: [número];
 
-Junta de Freguesia de Paradela, 5210 Paradela, telefone: 273499234;
+Junta de Freguesia de Paradela, 5210 Paradela, telefone: [número];
 
-Junta de Freguesia de Picote, Avenida de Luís de Camões, 15, 5210-072 Picote, telefone: 273739366;
+Junta de Freguesia de Picote, Avenida de Luís de Camões, 15, 5210-072 Picote, telefone: [número];
 
-Junta de Freguesia da Póvoa, Largo do Meio, 5210-281 Póvoa, telefone: 273417039;
+Junta de Freguesia da Póvoa, Largo do Meio, 5210-281 Póvoa, telefone: [número];
 
-Junta de Freguesia de Sendim, Avenida do Ciclo Preparatório, 5225-101 Sendim, telefone: 273739670;
+Junta de Freguesia de Sendim, Avenida do Ciclo Preparatório, 5225-101 Sendim, telefone: [número];
 
-Junta de Freguesia de Vila Chã da Braciosa, Largo do Abade Morais, 2, 5210-336 Vila Chã da Braciosa, telefone: 273449365;
+Junta de Freguesia de Vila Chã da Braciosa, Largo do Abade Morais, 2, 5210-336 Vila Chã da Braciosa, telefone: [número];
 
-Junta de Freguesia de Bemposta, Largo das Eiras de Baixo, 5200-028 Bemposta, telefone: 279579515;
+Junta de Freguesia de Bemposta, Largo [morada]-028 Bemposta, telefone: [número];
 
-Junta de Freguesia de Bruçó, Rua das Flores, 5200-090 Bruçó, telefone: 279589443;
+Junta de Freguesia de Bruçó, Rua [morada]-090 Bruçó, telefone: [número];
 
-Junta de Freguesia de Brunhosinho, Largo da Escola, 5200-110 Brunhosinho, telefone: 279559344;
+Junta de Freguesia de Brunhosinho, Largo [morada]-110 Brunhosinho, telefone: [número];
 
-Junta de Freguesia de Castelo Branco, Rua das Eiras, 5200-130 Castelo Branco, telefone: 279599443;
+Junta de Freguesia de Castelo Branco, Rua [morada]-130 Castelo Branco, telefone: [número];
 
-Junta de Freguesia de Peredo de Bemposta, Avenida de Nossa Senhora de Fátima, 5200-352 Peredo de Bemposta, telefone: 279589471;
+Junta de Freguesia de Peredo de Bemposta, Avenida de Nossa Senhora de Fátima, 5200-352 Peredo de Bemposta, telefone: [número];
 
-Junta de Freguesia de Tó, Rua da Praça, 5200-422 Tó, telefone: 279579512;
+Junta de Freguesia de Tó, Rua [morada]-422 Tó, telefone: [número];
 
-Junta de Freguesia de Urrós, Largo do Coreto, 5200 Urrós, telefone: 279579217;
+Junta de Freguesia de Urrós, Largo [morada] Urrós, telefone: [número];
 
-Junta de Freguesia de Vale de Porco, 5200-510 Vale de Porco, telefone: 279345231;
+Junta de Freguesia de Vale de Porco, [morada] Vale de Porco, telefone: [número];
 
-Junta de Freguesia de Ventozelo, 5200-530 Ventozelo, telefone: 933934843;
+Junta de Freguesia de Ventozelo, 5200-530 Ventozelo, telefone: [número];
 
-Junta de Freguesia de Vila de Ala, 5200-544 Vila de Ala, telefone: 279569170;
+Junta de Freguesia de Vila de Ala, 5200-544 Vila de Ala, telefone: [número];
 
-Junta de Freguesia de Vilar do Rei, 5200-560 Vilar do Rei, telefone: 279343639;
+Junta de Freguesia de Vilar do Rei, 5200-560 Vilar do Rei, telefone: [número];
 
-Junta de Freguesia de Vilarinho dos Galegos, 5200-572 Vilarinho dos Galegos, telefone: 279589271;
+Junta de Freguesia de Vilarinho dos Galegos, 5200-572 Vilarinho dos Galegos, telefone: [número];
 
-Junta de Freguesia de Fornos, Rua do Calvário, 5180 Fornos, telefone: 279649126;
+Junta de Freguesia de Fornos, Rua do Calvário, 5180 Fornos, telefone: [número];
 
-Junta de Freguesia de Freixo de Espada à Cinta, Largo de Sarmento Rodrigues, 5180 Freixo de Espada à Cinta, telefone: 279653485;
+Junta de Freguesia de Freixo de Espada à Cinta, Largo de Sarmento Rodrigues, 5180 Freixo de Espada à Cinta, telefone: [número];
 
-Junta de Freguesia de Lagoaça, Rua Nova, 5180 Lagoaça, telefone: 279649396;
+Junta de Freguesia de Lagoaça, Rua [morada] Lagoaça, telefone: [número];
 
-Junta de Freguesia de Ligares, Largo de Santa Cruz, 5180-301 Ligares, telefone: 279669268;
+Junta de Freguesia de Ligares, Largo de Santa Cruz, 5180-301 Ligares, telefone: [número];
 
-Junta de Freguesia de Mazouco, Largo das Eiras, 5180-320 Mazouco, telefone: 279653429;
+Junta de Freguesia de Mazouco, Largo [morada]-320 Mazouco, telefone: [número];
 
-Junta de Freguesia de Poiares, Largo do Olmo, 5180 Poiares, telefone: 279653491;
+Junta de Freguesia de Poiares, Largo [morada] Poiares, telefone: [número];
 
-Junta de Freguesia de Almofala, Rua da Igreja, 2, 6440-021 Almofala, telefone: 271366911;
+Junta de Freguesia de Almofala, Rua [morada], [morada] Almofala, telefone: [número];
 
-Junta de Freguesia de Castelo Rodrigo, Rua do Relógio, 6440-031 Castelo Rodrigo, telefone: 271311077;
+Junta de Freguesia de [nome], Rua [morada]-031 [nome], telefone: [número];
 
-Junta de Freguesia de Escalhão, Bairro das Eiras, 6440-072 Escalhão, telefone: 271346089;
+Junta de Freguesia de Escalhão, Bairro [morada]-072 Escalhão, telefone: [número];
 
-Junta de Freguesia de Escarigo, Rua Direita, 6440-091 Escarigo, telefone: 271366090;
+Junta de Freguesia de Escarigo, Rua [morada]-091 Escarigo, telefone: [número];
 
-Junta de Freguesia de Mata de Lobos, Rua dos Combatentes do Ultramar, 6440-211 Mata de Lobos, telefone: 271311237;
+Junta de Freguesia de Mata de Lobos, Rua dos Combatentes do Ultramar, 6440-211 Mata de Lobos, telefone: [número];
 
-Junta de Freguesia de Vermiosa, Rua das Eiras, 6440-261 Vermiosa, telefone: 271366003.
+Junta de Freguesia de Vermiosa, Rua das Eiras, 6440-261 Vermiosa, telefone: [número].
 
 O período de discussão pública decorrerá entre 2 de Dezembro e 21 de Janeiro, devendo os interessados participar por escrito nos locais acima referidos.
 
 Durante o período da discussão pública realizar-se-ão quatro sessões públicas de esclarecimento com o seguinte calendário:
 
-3 de Dezembro de 2004, pelas 17 horas e 30 minutos, no Salão Nobre da Câmara Municipal de Mogadouro;
+3 de Dezembro de 2004, pelas 17 horas e 30 minutos, no Salão [nome] Municipal de Mogadouro;
 
 4 de Dezembro de 2004, pelas 10 horas, na Casa da Cultura de Figueira de Castelo Rodrigo;
 
 10 de Dezembro de 2004, pelas 17 horas e 30 minutos, no Auditório Municipal de Miranda do Douro;
 
-11 de Dezembro de 2004, pelas 10 horas, no Salão Nobre da Câmara Municipal de Freixo de Espada à Cinta.
+11 de Dezembro de 2004, pelas 10 horas, no Salão [nome] Municipal de Freixo de Espada à Cinta.
 
 9 de Novembro de 2004. - O Presidente, João Silva Costa.

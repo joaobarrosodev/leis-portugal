@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ b) Quatro membros docentes ou investigadores/as integrados/as ou não integrados
 
 2 - As eleições de todo/as o/as representantes do/as docentes e investigadore/as têm Iugar em simultâneo, sempre que possível, por ocasião do final do mandato do/as representantes anteriores, sendo permitida a realização de eleições extemporâneas apenas em caso de necessidade súbita e imprevista de preenchimento de lugares vagos.
 
-3 - Ressalva-se do disposto no número anterior a eleição dos/as representantes dos/as docentes e investigadore/as no Conselho Científico a ter Iugar Iogo após a caducidade da integração no órgão, por inerência, de todo/as os seus membros, no momento em que o número total de docentes e investigadores/as ultrapasse os 25, conforme resulta do disposto nos n.º 6 e 7 do artigo 102.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro (Regime Jurídico das Instituições de Ensino Superior).
+3 - Ressalva-se do disposto no número anterior a eleição dos/as representantes dos/as docentes e investigadore/as no Conselho Científico a ter [nome] após a caducidade da integração no órgão, por inerência, de todo/as os seus membros, no momento em que o número total de docentes e investigadores/as ultrapasse os 25, conforme resulta do disposto nos n.º 6 e 7 do artigo 102.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro (Regime Jurídico das Instituições de Ensino Superior).
 
 4 - A Comissão Eleitoral é designada para cada ato eleitoral, podendo o despacho de designação abranger mais de um ato, no caso de, excecionalmente, se perspetivar a realização de dois ou mais atos no decurso de um mesmo ano letivo.
 

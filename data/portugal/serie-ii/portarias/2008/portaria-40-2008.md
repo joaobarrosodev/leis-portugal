@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,22 +86,22 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do número 1 do artigo 68º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de primeiro-tenente em conformidade com o previsto na alínea d) do artigo 216º do mesmo Estatuto, os seguintes segundos-tenentes da classe de Administração Naval:
 
-21196, José Pedro Rasteiro da Piedade.
+[número], [nome].
 
-20896, Nelson da Silva Serralha Teles Gonçalves.
+[número], [nome].
 
-23296, Bruno Alexandre Soares Mercier.
+[número], [nome].
 
-20397, Jorge Augusto de Sousa Machado.
+[número], [nome].
 
-22296, Hugo Alexandre Pinto Ferreira.
+[número], [nome].
 
-24497, Rui Sérgio Cardoso Fonseca.
+[número], [nome].
 
-21896, Ricardo Miguel Abreu Ribeiro de Melo.
+[número], [nome].
 
 (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56º e 227º do mencionado Estatuto, a contar de 01 de Outubro de 2007, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do número 1 do artigo 175º e para efeitos do número 2 do artigo 68º, ambos do mesmo Estatuto, ficando colocados no 1º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela ordem como vão indicados, à esquerda do 22496 primeiro-tenente da classe de Administração Naval Luís Filipe Teixeira Alves Teixeira.
+Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela ordem como vão indicados, à esquerda do [número] primeiro-tenente da classe de Administração Naval [nome].
 
 17 de Dezembro de 2007. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

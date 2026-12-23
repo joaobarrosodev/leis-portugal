@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:183641037:por
 title: Deliberação n.º 592/2022
 short_title: null
-summary: Designação, em regime de substituição, do licenciado João Carlos Costa dos Santos para o cargo de chefe do Departamento
-  de Infraestruturas, Aplicações e Arquiteturas, cargo de direção intermédia de 2.º grau
+summary: Designação, em regime de substituição, do licenciado [nome] para o cargo de chefe do Departamento de Infraestruturas,
+  Aplicações e Arquiteturas, cargo de direção intermédia de 2.º grau
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 592/2022
 
-Na sequência da cessação das funções de Chefe do Departamento de Infraestruturas, Aplicações e Arquiteturas deste Instituto, do licenciado André Filipe Barata Pereira Gonçalves, em 06 de abril de 2022, o Conselho Diretivo, por deliberação aprovada em reunião de 06 de abril de 2022, designou em regime de substituição para o cargo de Chefe do Departamento de Infraestruturas, Aplicações e Arquiteturas, cargo de direção intermédia de 2.º grau, o licenciado João Carlos Costa dos Santos, com efeitos a 1 de maio de 2022, de acordo com o estabelecido no artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual.
+Na sequência da cessação das funções de Chefe do Departamento de Infraestruturas, Aplicações e Arquiteturas deste Instituto, do licenciado [nome], em 06 de abril de 2022, o Conselho Diretivo, por deliberação aprovada em reunião de 06 de abril de 2022, designou em regime de substituição para o cargo de Chefe do Departamento de Infraestruturas, Aplicações e Arquiteturas, cargo de direção intermédia de 2.º grau, o licenciado [nome], com efeitos a 1 de maio de 2022, de acordo com o estabelecido no artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual.
 
 O nomeado possui o perfil, a experiência e conhecimentos adequados à prossecução das atribuições e objetivos da unidade em causa e é dotado da necessária competência e aptidão para o exercício do cargo, conforme evidenciado na nota curricular anexa à presente deliberação.
 
@@ -95,8 +97,6 @@ O nomeado possui o perfil, a experiência e conhecimentos adequados à prossecu�
 
 Nota Curricular
 
-João Carlos Costa dos Santos nasceu a 11 de junho de 1976. É licenciado em Informática de Gestão pela Universidade Autónoma de Lisboa (2008), com frequência no Mestrado em Engenharia Informática, especialização em Sistemas de Informação e Gestão do Conhecimento, pelo ISCTE - Instituto Universitário de Lisboa.
-
-Quanto à experiência profissional, enquanto especialista informático da Inspeção-geral da Educação e Ciência, está desde janeiro de 2012, na Divisão de Comunicação e Sistemas de Informação (DCSI) e na coordenação da infraestrutura tecnológica. Nesse período, exerceu, de maio de 2014 a outubro de 2015, funções no Serviço de Intervenção nos Comportamentos Aditivos e nas Dependências (SICAD). De julho de 2008 a dezembro de 2011 exerceu funções de coordenação técnica, na área informática, da Inspeção-Geral do Ministério da Ciência, Tecnologia e Ensino superior (IGMCTES). De dezembro de 1998 a junho de 2008, exerceu funções na Direção-Geral do Orçamento (DGO).
+[…]
 
 315293962

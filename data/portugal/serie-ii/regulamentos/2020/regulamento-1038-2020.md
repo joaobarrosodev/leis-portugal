@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ Preâmbulo
 
 O Complexo dos Patudos surgiu na década de 80 do Séc. XX, com a criação da Albufeira dos Patudos, tendo posteriormente sido construídas no local outras infraestruturas desportivas e de lazer, com o principal objetivo de melhorar a qualidade de vida dos munícipes de Alpiarça e da região, proporcionando acesso ao lazer, ao desporto e à contemplação da natureza, e contribuindo para o descanso, sossego e tranquilidade dos seus utilizadores.
 
-Instalado na Quinta dos Patudos, o Complexo é composto pela Albufeira dos Patudos e zona envolvente, pelo Complexo Desportivo, pelas Piscinas Municipais, pelo Parque de Campismo Municipal e a Reserva Natural do Cavalo Sorraia e ainda, por um conjunto de estações arqueológicas e a área natural do Paúl da Goucha, formando todo este conjunto um local de relevante interesse para o Município e para a região do Ribatejo.
+Instalado na Quinta dos Patudos, o Complexo é composto pela Albufeira dos Patudos e zona envolvente, pelo Complexo Desportivo, pelas Piscinas Municipais, pelo Parque de Campismo Municipal e a Reserva Natural do Cavalo Sorraia e ainda, por um conjunto de estações arqueológicas e a área natural do [nome], formando todo este conjunto um local de relevante interesse para o Município e para a região do Ribatejo.
 
 Face à importância do Complexo dos Patudos como destino de lazer, desportivo e turístico, torna-se necessário criar nova regulamentação e atualizar a existente no que toca ao acesso e utilização dos espaços, infraestruturas e equipamentos que o compõem, para que a fruição dos mesmos possa decorrer de forma ordenada, equilibrada e sustentável, face às inúmeras valências disponibilizadas aos seus utilizadores.
 
@@ -776,7 +778,7 @@ c) Contratualização de seguros específicos para a natureza das atividades rea
 
 1 - Na Reserva Natural do Cavalo Sorraia, podem ser efetuadas visitas guiadas por técnicos da Câmara Municipal, dentro dos horários a definir pela Câmara Municipal, com grupos constituídos, no mínimo, por dez pessoas.
 
-2 - A visitação à Reserva Natural do Cavalo Sorraia pode ser geral ou temática, com pacotes variados que podem incluir as diversas valências da mesma, bem como integrar visitas ao Paúl da Goucha.
+2 - A visitação à Reserva Natural do Cavalo Sorraia pode ser geral ou temática, com pacotes variados que podem incluir as diversas valências da mesma, bem como integrar visitas ao [nome].
 
 3 - Todas as visitas referidas no número anterior podem incluir atividades extra.
 
@@ -846,29 +848,29 @@ g) Guardar um período de silêncio absoluto durante a noite de, pelo menos, oit
 
 h) Pagar as tarifas em vigor.
 
-### CAPÍTULO III — Paúl da Goucha e Estações Arqueológicas
+### CAPÍTULO III — [nome]
 
-#### SECÇÃO I — Paúl da Goucha
+#### SECÇÃO I — [nome]
 
 ###### Artigo 53.º — Caracterização do espaço
 
-1 - O Paúl da Goucha é uma área natural húmida comportando um ecossistema de valores faunísticos e florísticos de relevante interesse ecológico designadamente para a nidificação, alimentação e conservação de aves aquáticas, localizado no vale da Ribeira da Atela junto à Reserva Natural do Cavalo Sorraia.
+1 - O [nome] é uma área natural húmida comportando um ecossistema de valores faunísticos e florísticos de relevante interesse ecológico designadamente para a nidificação, alimentação e conservação de aves aquáticas, localizado no vale da Ribeira da Atela junto à Reserva Natural do Cavalo Sorraia.
 
-2 - A área do Paúl da Goucha é composta por manchas de salgueiral arbustivo, amieiros, freixos, choupo negros, pinheiros, rosmaninho, lavanda e medronheiros, entre outros, circundada por áreas de montado de sobro, abrigando várias espécies de peixe e aves.
+2 - A área do [nome] é composta por manchas de salgueiral arbustivo, amieiros, freixos, choupo negros, pinheiros, rosmaninho, lavanda e medronheiros, entre outros, circundada por áreas de montado de sobro, abrigando várias espécies de peixe e aves.
 
-3 - A área natural do Paúl da Goucha dispõe de três observatórios de aves, um centro de interpretação, zona de merendas, placas informativas e uma rede de caminhos e trilhos cuja utilização é gratuita, conforme planta (Anexo X).
+3 - A área natural do [nome] dispõe de três observatórios de aves, um centro de interpretação, zona de merendas, placas informativas e uma rede de caminhos e trilhos cuja utilização é gratuita, conforme planta (Anexo X).
 
 ###### Artigo 54.º — Acessibilidade
 
-1 - O Paúl da Goucha pode ser visitado nos horários definidos pela Câmara Municipal para o funcionamento da Reserva Natural do Cavalo do Sorraia, sendo o acesso feito através da mesma.
+1 - O [nome] pode ser visitado nos horários definidos pela Câmara Municipal para o funcionamento da Reserva Natural do Cavalo do Sorraia, sendo o acesso feito através da mesma.
 
-2 - As visitas ao Paúl da Goucha podem ser temporariamente suspensas ou o acesso ao espaço ser temporariamente interditado por razões de interesse público ou de proteção da fauna e flora existente.
+2 - As visitas ao [nome] podem ser temporariamente suspensas ou o acesso ao espaço ser temporariamente interditado por razões de interesse público ou de proteção da fauna e flora existente.
 
 3 - As visitas guiadas estão sujeitas ao pagamento de taxa a efetuar na Reserva Natural do Cavalo Sorraia.
 
 ###### Artigo 55.º — Proibições
 
-No Paúl da Goucha é proibido:
+No [nome] é proibido:
 
 a) Circular com veículos motorizados fora dos locais destinados à circulação e estacionamento, à exceção de viaturas municipais, veículos de emergência e viaturas de apoio à manutenção do local;
 
@@ -912,7 +914,7 @@ t) Retirar, alterar ou mudar placas ou tabuletas com indicações para o públic
 
 ###### Artigo 56.º — Obrigações e responsabilidades
 
-1 - Na visitação do espaço do Paúl da Goucha os visitantes devem:
+1 - Na visitação do espaço do [nome] os visitantes devem:
 
 a) Respeitar os horários de visita;
 
@@ -926,7 +928,7 @@ e) Recolher os dejetos produzidos pelos animais de que são detentores, exceto n
 
 f) Usar os sanitários públicos existentes no complexo desportivo ou na Reserva Natural do Cavalo Sorraia, abstendo-se de defecar ou urinar fora desses locais.
 
-2 - Os visitantes, individuais ou em grupo, são responsáveis pelos danos causados nos espaços, infraestruturas e equipamentos existentes no Paúl da Goucha.
+2 - Os visitantes, individuais ou em grupo, são responsáveis pelos danos causados nos espaços, infraestruturas e equipamentos existentes no [nome].
 
 3 - Os danos causados no decurso das visitas devem ser suportados pelos visitantes, consistindo na reposição dos bens danificados no seu estado inicial ou no pagamento do valor dos prejuízos causados, no prazo de oito dias.
 

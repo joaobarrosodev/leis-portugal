@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 483/2007
 
-Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de subtenente os aspirantes da classe de técnicos superiores navais em regime de contrato 9101406, Ricardo Lourenço Viegas, 9101106, Joana Cristina Mano Lucas dos Reis, 9102106, Afonso Emanuel da Cruz Jordão, 9100606, Filipe Miguel Pereira Mano, 9100906, Patrícia Domingues Pereira, 9100506, Mário Filipe Duarte Dias, 9101506, Tânia Alexandra da Fonseca Moedas, 9100806, Hugo António Ribeiro Mendes, e 9101206, Cláudio Luís Neves Domingos, que satisfazem as condições gerais de promoção fixadas e previstas no artigo 299.º, conjugado com o artigo 56.º, e as condições especiais de promoção fixadas no artigo 305.º do mencionado Estatuto, a contar de 10 de Fevereiro de 2007, data a partir da qual lhes são contadas as respectivas antiguidades e lhes são devidos os vencimentos no novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto.
+Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de subtenente os aspirantes da classe de técnicos superiores navais em regime de contrato [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], e [número], [nome], que satisfazem as condições gerais de promoção fixadas e previstas no artigo 299.º, conjugado com o artigo 56.º, e as condições especiais de promoção fixadas no artigo 305.º do mencionado Estatuto, a contar de 10 de Fevereiro de 2007, data a partir da qual lhes são contadas as respectivas antiguidades e lhes são devidos os vencimentos no novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto.
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidades do seu posto e classe à esquerda da 9103505, subtenente da classe de técnicos superiores navais em regime de contrato Marta Isabel Costa Ferreira Mateus.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidades do seu posto e classe à esquerda da [número], subtenente da classe de técnicos superiores navais em regime de contrato [nome].
 
 22 de Maio de 2007. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

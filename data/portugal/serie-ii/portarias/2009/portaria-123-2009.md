@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,27 +98,27 @@ Quadro de Oficiais ADMAER
 
 ALF, os:
 
-ASPOFG ADMAER 132280-L,Nelson Miguel Leite de Almeida, BA5.
+ASPOFG ADMAER [número],[nome], BA5.
 
-ASPOFG ADMAER 132327-L, Luís Filipe Nunes Pardal Esteves Torres, EMFA.
+ASPOFG ADMAER [número], [nome], EMFA.
 
 ALF GRAD TEN, os:
 
-TEN TINF 128220-E, Bruno Miguel Valente Ribeiro Coimbra, COFA (*).
+TEN TINF [número], [nome], COFA (*).
 
-TEN TPAA 112232-A, Artur Mimoso da Luz Guerreiro, DFFA (*).
+TEN TPAA [número], [nome], DFFA (*).
 
 ALF, os:
 
-ASPOFG ADMAER 132302-E, Maria Armanda Pires da Costa Pinto, DFFA.
+ASPOFG ADMAER [número], [nome], DFFA.
 
-ASPOFG ADMAER 131610-K, João Miguel Gonçalves Pina, BA6.
+ASPOFG ADMAER [número], [nome], BA6.
 
-ASPOFG ADMAER 131580-D, Válter Ferreira Jordão, CFMTFA.
+ASPOFG ADMAER [número], [nome], CFMTFA.
 
 Contam a antiguidade desde 1 de Outubro de 2008 e os efeitos administrativos desde 12 de Julho de 2008.
 
-São colocados na respectiva lista de antiguidade pela ordem indicada imediatamente à esquerda do TENG/ADMAER 125835-E, Ana Margarida Silva Ramos.
+São colocados na respectiva lista de antiguidade pela ordem indicada imediatamente à esquerda do TENG/ADMAER [número], [nome].
 
 Ficam na situação de supranumerários, nos termos do n.º 1 do artigo 174.º do EMFAR.
 

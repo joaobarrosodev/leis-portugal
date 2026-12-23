@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 858/2001 - AP
 
-Deliberação n.º 858/2001 - AP. - Por deliberação dos conselhos de administração do Hospital de São Bernardo - Setúbal e do Hospital Ortopédico Sant'Iago do Outão de 14 de Fevereiro e 16 de Março de 2001:
+Deliberação n.º 858/2001 - AP. - Por deliberação dos conselhos de administração do Hospital de São Bernardo - Setúbal e do Hospital Ortopédico Sant'[nome] de 14 de Fevereiro e 16 de Março de 2001:
 
-Fernando Lino Ferreira Martins, técnico de 1.ª classe de radiologia do Hospital de São Bernardo - Setúbal - autorizado a praticar o regime de acumulação de funções neste Hospital, vinte e cinco horas semanais, com efeitos a partir de 1 de Abril de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de 1.ª classe de radiologia do Hospital de São Bernardo - Setúbal - autorizado a praticar o regime de acumulação de funções neste Hospital, vinte e cinco horas semanais, com efeitos a partir de 1 de Abril de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Março de 2001. - O Director, Alfredo Lacerda Cabral.

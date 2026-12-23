@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:108269374:por
 title: Regulamento n.º 534/2017
 short_title: null
-summary: Regulamento de Cedência de Lotes na Zona Industrial de Açude Pinto
+summary: Regulamento de Cedência de Lotes na Zona Industrial de [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,19 +102,19 @@ validation:
 
 # Regulamento n.º 534/2017
 
-Fernando Marques Jorge, Presidente da Câmara Municipal de Oleiros, torna público que, por deliberação tomada na reunião da Câmara Municipal realizada em 8 de setembro de 2017, e aprovação da Assembleia Municipal, na sua sessão 25 de setembro de 2017, depois de ter sido submetido a apreciação pública, através de publicação efetuada na 2.ª série do Diário da República, de 9 de junho de 2017, foi aprovado o Regulamento para a Venda de Lotes na Zona Industrial de Açude Pinto em Oleiros, que a seguir se reproduz na íntegra.
+Fernando Marques Jorge, Presidente da Câmara Municipal de Oleiros, torna público que, por deliberação tomada na reunião da Câmara Municipal realizada em 8 de setembro de 2017, e aprovação da Assembleia Municipal, na sua sessão 25 de setembro de 2017, depois de ter sido submetido a apreciação pública, através de publicação efetuada na 2.ª série do Diário da República, de 9 de junho de 2017, foi aprovado o Regulamento para a Venda de Lotes na Zona Industrial de [nome] em Oleiros, que a seguir se reproduz na íntegra.
 
 27 de setembro de 2017. - O Presidente da Câmara Municipal, Dr. Fernando Marques Jorge.
 
-Regulamento para a Venda de Lotes na Zona Industrial de Açude Pinto em Oleiros
+Regulamento para a Venda de Lotes na Zona Industrial de [nome] em Oleiros
 
 Nota Justificativa
 
-O presente regulamento define o regime, as condições e a forma de acesso aos lotes, propriedade da Câmara Municipal de Oleiros, sito na Zona Industrial de Açude Pinto, em Oleiros.
+O presente regulamento define o regime, as condições e a forma de acesso aos lotes, propriedade da Câmara Municipal de Oleiros, sito na Zona Industrial de [nome], em Oleiros.
 
 Os lotes destinam-se fundamentalmente a Indústria, armazém, comércio, serviços e atividades relativas a tratamento de gestão de resíduos.
 
-O loteamento industrial na Zona Industrial de Açude Pinto constitui um importante instrumento da promoção do desenvolvimento económico do concelho, contribuindo para a diversificação da base económica e para a dinamização do tecido empresarial, estimulando a criação de emprego aliado a caraterísticas que permitam gerar maior valor, permitindo novos usos complementares e uma maior área de implantação das construções, reforçando assim a capacidade de fixação da população.
+O loteamento industrial na Zona Industrial de [nome] constitui um importante instrumento da promoção do desenvolvimento económico do concelho, contribuindo para a diversificação da base económica e para a dinamização do tecido empresarial, estimulando a criação de emprego aliado a caraterísticas que permitam gerar maior valor, permitindo novos usos complementares e uma maior área de implantação das construções, reforçando assim a capacidade de fixação da população.
 
 Atendendo à necessidade de flexibilizar e adequar a cedência dos lotes às condições de financiamento, que constitui um aspeto fundamental para a concretização dos investimentos a realizar, nomeadamente tudo o que seja relevante para um bom desenvolvimento sustentado.
 
@@ -128,13 +130,13 @@ Constitui legislação habilitante do presente regulamento, os artigos 112.º e 
 
 ###### Artigo 2.º — Objeto e âmbito territorial
 
-1 - O presente Regulamento estabelece as regras e os critérios que regem a construção, a transmissão e a utilização dos lotes, propriedade do município, localizados na Zona Industrial de Açude Pinto de Oleiros, também designados por lotes industriais.
+1 - O presente Regulamento estabelece as regras e os critérios que regem a construção, a transmissão e a utilização dos lotes, propriedade do município, localizados na Zona Industrial de [nome], também designados por lotes industriais.
 
 2 - Os lotes destinam-se a Indústria, armazém, comércio, serviços e atividades relativas a tratamento de gestão de resíduos.
 
 3 - As condições de utilização dos lotes, dos prazos de instalação de indústrias e atividades permitidas aplicam-se a todos os adquirentes, a qualquer título, na vigência do presente regulamento.
 
-4 - As áreas objeto da disciplina do presente regulamento, correspondem ao espaço designado por Zona Industrial de Açude Pinto.
+4 - As áreas objeto da disciplina do presente regulamento, correspondem ao espaço designado por Zona Industrial de [nome].
 
 ###### Artigo 3.º — Objetivos
 
@@ -152,19 +154,19 @@ d) Permitir a reestruturação, ampliação e diversificação das unidades empr
 
 ###### Artigo 4.º — Ocupação dos lotes
 
-1 - As áreas dos lotes a alienar, bem como as taxas de ocupação, deverão respeitar o disposto no regulamento da Zona Industrial de Açude Pinto.
+1 - As áreas dos lotes a alienar, bem como as taxas de ocupação, deverão respeitar o disposto no regulamento da Zona Industrial de [nome].
 
 2 - As unidades a instalar deverão obedecer ao disposto no presente regulamento e à legislação em vigor sobre a poluição e proteção ambiental.
 
 ###### Artigo 5.º — Caraterização dos lotes
 
-1 - Os lotes a alienar destinam-se aos fins especificados no regulamento da Zona Industrial de Açude Pinto.
+1 - Os lotes a alienar destinam-se aos fins especificados no regulamento da Zona Industrial de [nome].
 
-2 - Para efeitos do presente regulamento, considera-se como caraterização dos lotes, o resultante do Plano de Pormenor da Zona Industrial de Açude Pinto, com as eventuais alterações que o mesmo possa vir a sofrer.
+2 - Para efeitos do presente regulamento, considera-se como caraterização dos lotes, o resultante do Plano de Pormenor da Zona Industrial de [nome], com as eventuais alterações que o mesmo possa vir a sofrer.
 
 ###### Artigo 6.º — Indústrias e serviços a instalar
 
-O Município de Oleiros procederá à venda dos lotes aos empresários que se candidatarem à respetiva aquisição e que estejam ou pretendam instalar-se na Zona Industrial de Açude Pinto para Indústria, armazém, comércio, serviços e atividades relativas a tratamento de gestão de resíduos.
+O Município de Oleiros procederá à venda dos lotes aos empresários que se candidatarem à respetiva aquisição e que estejam ou pretendam instalar-se na Zona Industrial de [nome] para Indústria, armazém, comércio, serviços e atividades relativas a tratamento de gestão de resíduos.
 
 ### CAPÍTULO II — Condições de cedência e de utilização dos lotes
 
@@ -198,7 +200,7 @@ O Município de Oleiros procederá à venda dos lotes aos empresários que se ca
 
 2 - Os adquirentes obrigam-se a edificar no lote alienado, o projeto aprovado pela Câmara Municipal.
 
-3 - A identificação do lote, implantação do imóvel e cumprimento das demais determinações constantes do regulamento da Zona Industrial de Açude Pinto, serão necessariamente confirmadas no local pelos respetivos serviços.
+3 - A identificação do lote, implantação do imóvel e cumprimento das demais determinações constantes do regulamento da Zona Industrial de [nome], serão necessariamente confirmadas no local pelos respetivos serviços.
 
 4 - Os adquirentes ficam sujeitos às regras disciplinadoras do exercício da sua atividade de acordo com o requerimento de candidatura e da legislação em vigor para essa atividade.
 
@@ -278,7 +280,7 @@ d) A obra deve estar integralmente concluída e a unidade empresarial em funcion
 
 ###### Artigo 17.º — Competência
 
-1 - As construções devem obedecer às normas constantes do regulamento da Zona Industrial de Açude Pinto, sem prejuízo das disposições gerais de edificação e construção legalmente aplicáveis à data.
+1 - As construções devem obedecer às normas constantes do regulamento da Zona Industrial de [nome], sem prejuízo das disposições gerais de edificação e construção legalmente aplicáveis à data.
 
 2 - A competência para determinar a instrução do processo de contraordenação, para aplicar a respetiva coima e eventuais sanções acessórias, pertence ao Presidente da Câmara, podendo a mesma ser delegada em qualquer Vereador.
 
@@ -292,7 +294,7 @@ d) A obra deve estar integralmente concluída e a unidade empresarial em funcion
 
 ###### Artigo 19.º — Regras de instalação
 
-1 - A instalação de qualquer atividade está sujeita às normas urbanísticas resultantes do regulamento da Zona Industrial de Açude Pinto, sem prejuízo das normas legais gerais aplicáveis à data.
+1 - A instalação de qualquer atividade está sujeita às normas urbanísticas resultantes do regulamento da Zona Industrial de [nome], sem prejuízo das normas legais gerais aplicáveis à data.
 
 2 - No prazo máximo de 180 dias a contar da data da outorga da escritura de compra e venda, o adquirente deve apresentar à Câmara Municipal o pedido da edificação.
 

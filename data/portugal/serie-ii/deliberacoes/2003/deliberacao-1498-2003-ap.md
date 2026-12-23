@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,14 +90,14 @@ Ratificadas as celebrações dos contratos de trabalho a termo certo, com a cate
 
 Centro de Saúde da Maia:
 
-Paula Maria Mendes Silva - início em 4 de Agosto de 2003.
+[nome] - início em 4 de Agosto de 2003.
 
 Centro de Saúde de Penafiel:
 
-Luciano Augusto Sousa Vieira - início em 4 de Agosto de 2003.
+[nome] - início em 4 de Agosto de 2003.
 
 Centro de Saúde de Valongo:
 
-Ana Margarida Grangeia Pereira Gomes Teixeira - início em 28 de Julho de 2003.
+[nome] - início em 28 de Julho de 2003.
 
 14 de Outubro de 2003. - A Coordenadora, (Assinatura ilegível.)

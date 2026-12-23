@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1033398791:por
 title: Aviso (extrato) n.º 2071/2026/2
 short_title: null
-summary: Consolidação da mobilidade na categoria da técnica superior Liliana Sofia Almeida Carvalho no mapa de pessoal da
-  Direção-Geral da Administração da Justiça.
+summary: Consolidação da mobilidade na categoria da técnica superior [nome] no mapa de pessoal da Direção-Geral da Administração
+  da Justiça.
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Aviso (extrato) n.º 2071/2026/2
 
-Em cumprimento do disposto na alínea b) do n.º 1 e no n.º 2 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que por despacho da Diretora-Geral da Administração da Justiça, datado de 21/01/2026, foi autorizada a consolidação da mobilidade na categoria de técnico superior de Liliana Sofia Almeida Ramalho, pertencente ao mapa de pessoal da Junta de Freguesia de Campo de Ourique, para o mapa de pessoal da Divisão de Administração de Recursos Humanos, da Direção-Geral da Administração da Justiça, com efeitos a 1 de novembro de 2025, nos termos do disposto no n.º 3 do artigo 99.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, auferindo a remuneração correspondente à 1.ª posição remuneratória e ao 16.º nível remuneratório da carreira e categoria de técnico superior, da Tabela Remuneratória Única.
+Em cumprimento do disposto na alínea b) do n.º 1 e no n.º 2 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que por despacho da Diretora-Geral da Administração da Justiça, datado de 21/01/2026, foi autorizada a consolidação da mobilidade na categoria de técnico superior de [nome], pertencente ao mapa de pessoal da Junta de Freguesia de Campo de Ourique, para o mapa de pessoal da Divisão de Administração de Recursos Humanos, da Direção-Geral da Administração da Justiça, com efeitos a 1 de novembro de 2025, nos termos do disposto no n.º 3 do artigo 99.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, auferindo a remuneração correspondente à 1.ª posição remuneratória e ao 16.º nível remuneratório da carreira e categoria de técnico superior, da Tabela Remuneratória Única.
 
 26 de janeiro de 2026. - A Diretora de Serviços, Susana Ribeiro.
 

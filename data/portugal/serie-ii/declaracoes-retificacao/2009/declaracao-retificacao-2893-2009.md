@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2893/2009
 
-Nos termos da lei, rectifica-se o aviso n.º 18 311/2009, publicado no Diário da República, 2:ª série, n.º 201, de 16 de Outubro de 2009, no que concerne à composição do júri para o procedimento concursal de assistente operacional, em virtude de, nos termos legais, se ter procedido à sua alteração e passando a ser constituído da seguinte forma, assim, onde se lê «Presidente: Adelaide Maria Sampaio Mariz, Vogal do Executivo; Vogais efectivos: Maria Cândida Pinto Paiva Alves Sousa, Vogal do Executivo, a qual substituirá o presidente do júri nas suas faltas e impedimentos e Irma Isabel Andrade de Sousa, técnica superior de Psicologia; Vogais suplentes: Maria Margarida Moreira Dias Loureiro, técnica superior de Serviço Social e Maria Augusta Mesquita Mendes, Coordenadora Técnica» deve ler-se «Presidente: Maria Augusta Mesquita Mendes, coordenadora técnica; Vogais efectivos: Susana Cláudia Cruz Alfredo, vogal do executivo a qual substituirá o presidente do júri nas suas faltas e impedimentos e Irma Isabel Andrade de Sousa, técnica superior de psicologia; Vogais suplentes: Maria Margarida Moreira Dias Loureiro, técnica superior de serviço social e André Manuel de Sá e Rocha Pinho, vogal do executivo».
+Nos termos da lei, rectifica-se o aviso n.º 18 311/2009, publicado no Diário da República, 2:ª série, n.º 201, de 16 de Outubro de 2009, no que concerne à composição do júri para o procedimento concursal de assistente operacional, em virtude de, nos termos legais, se ter procedido à sua alteração e passando a ser constituído da seguinte forma, assim, onde se lê «Presidente: [nome], Vogal do Executivo; Vogais efectivos: [nome], Vogal do Executivo, a qual substituirá o presidente do júri nas suas faltas e impedimentos e [nome], técnica superior de Psicologia; Vogais suplentes: [nome], técnica superior de Serviço Social e [nome], Coordenadora Técnica» deve ler-se «Presidente: [nome], coordenadora técnica; Vogais efectivos: [nome], vogal do executivo a qual substituirá o presidente do júri nas suas faltas e impedimentos e [nome], técnica superior de psicologia; Vogais suplentes: [nome], técnica superior de serviço social e [nome], vogal do executivo».
 
 13 de Novembro de 2009. - O Presidente, Sérgio do Nascimento Alves Martins.
 

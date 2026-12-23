@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 890/2006
 
-Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 11 de Maio de 2006, foi autorizada a transferência da assistente administrativa especialista Maria Cilene Pais Porto do quadro de pessoal do Hospital de Magalhães Lemos para o quadro de pessoal do Hospital Central e Especializado de Crianças Maria Pia, com efeitos à data da assinatura do termo de aceitação de nomeação. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 11 de Maio de 2006, foi autorizada a transferência da assistente administrativa especialista [nome] do quadro de pessoal do Hospital de Magalhães Lemos para o quadro de pessoal do Hospital Central e Especializado de Crianças [nome], com efeitos à data da assinatura do termo de aceitação de nomeação. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 25 de Maio de 2006. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

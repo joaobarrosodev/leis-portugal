@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -674,7 +676,7 @@ b) A atividade caracterizada pela necessidade de assegurar a continuidade do ser
 
 ###### Artigo 44.º — Registo de assiduidade
 
-O controlo da assiduidade é apresentado semanalmente pelo Chefe de Equipa/Coordenador, através de ficha referente ao trabalho realizado (Folha de Trabalho Semanal) na qual constem as faltas ao serviço por parte dos elementos da sua Equipa, que a remeterá ao Técnico de acompanhamento/Líder de Brigada, que por sua vez transmitirá ao serviço de Recursos Humanos.
+O controlo da assiduidade é apresentado semanalmente pelo Chefe de Equipa/Coordenador, através de ficha referente ao trabalho realizado (Folha de Trabalho Semanal) na qual constem as faltas ao serviço por parte dos elementos da sua Equipa, que a remeterá ao Técnico de acompanhamento/[nome], que por sua vez transmitirá ao serviço de Recursos Humanos.
 
 ###### Artigo 45.º — Trabalho suplementar
 

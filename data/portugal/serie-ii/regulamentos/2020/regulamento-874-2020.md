@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ validation:
 
 # Regulamento n.º 874/2020
 
-Fernando Fidalgo Caçoilo, licenciado em engenharia mecânica, presidente da Câmara Municipal de Ílhavo, faz público que a Assembleia Municipal de Ílhavo, em sessão ordinária, realizada a 03 de julho de 2020, nos termos da alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 19 de março de 2020, aprovou o Regulamento do Conselho Municipal de Segurança de Ílhavo.
+[nome], licenciado em engenharia mecânica, presidente da Câmara Municipal de Ílhavo, faz público que a Assembleia Municipal de Ílhavo, em sessão ordinária, realizada a 03 de julho de 2020, nos termos da alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 19 de março de 2020, aprovou o Regulamento do Conselho Municipal de Segurança de Ílhavo.
 
 Preâmbulo
 
@@ -246,7 +248,7 @@ r) Um representante da AIDA - Câmara de Comércio e Indústria do Distrito de A
 
 s) Um representante da Administração do Porto de Aveiro;
 
-t) Um representante da Cáritas Diocesana de Aveiro, nomeadamente do núcleo de atendimento a vítimas de violência doméstica;
+t) Um representante da [nome], nomeadamente do núcleo de atendimento a vítimas de violência doméstica;
 
 u) Três representantes das entidades com atividade nos setores de apoio social, cultural e desportivo, um de cada tipologia de apoio, a designar anualmente pelo conselho alargado;
 

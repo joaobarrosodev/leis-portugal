@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -680,7 +682,7 @@ Detenção, porte e transacção de armas de fogo e montagem de ratoeiras de fog
 
 2) Pela concessão ou renovação de licença de uso e porte de arma de caça, por três anos - 10 euros;
 
-3) Pela concessão ou renovação de licença de uso e porte de arma de recreio - 10 euros;
+3) Pela concessão ou renovação de licença de uso e porte de arma de recreio - [número] euros;
 
 4) Pela remessa ao Comando Geral da PSP de livretes de manifesto para averbamento de quaisquer alterações resultantes de transacções entre particulares - 3 euros;
 

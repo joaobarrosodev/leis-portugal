@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -188,14 +190,14 @@ Presidente - Professor-adjunto licenciado Júlio César Duarte Ferrolho, preside
 
 Vogais:
 
-Professora-adjunta mestre Matilde da Conceição Estevens, do Instituto Superior de Contabilidade e Administração de Lisboa.
+Professora-adjunta mestre [nome], do Instituto Superior de Contabilidade e Administração de Lisboa.
 
-Professor-adjunto mestre Augusto da Conceição Ferreira, do Instituto Superior de Contabilidade e Administração de Aveiro.
+Professor-adjunto mestre [nome], do Instituto Superior de Contabilidade e Administração de Aveiro.
 
-Professor-adjunto licenciado Jaime Abrantes da Silva Matos, do Instituto Superior de Contabilidade e Administração de Lisboa.
+Professor-adjunto licenciado [nome], do Instituto Superior de Contabilidade e Administração de Lisboa.
 
-Professor-adjunto licenciado José Manuel da Veiga Pereira, do Instituto Superior de Contabilidade e Administração do Porto.
+Professor-adjunto licenciado [nome], do Instituto Superior de Contabilidade e Administração do Porto.
 
-Vogal suplente - Professor-adjunto mestre Amílcar Teixeira da Silva, do Instituto Superior de Contabilidade e Administração de Porto.
+Vogal suplente - Professor-adjunto mestre [nome], do Instituto Superior de Contabilidade e Administração de Porto.
 
 19 de Julho de 2005. - O Presidente do Conselho Directivo, Júlio César Duarte Ferrolho.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 348/2001 (2.ª série)
 
-Declaração n.º 348/2001 (2.ª série). - Torna-se público que o Plano de Pormenor do Moinho das Antas, publicado no Diário da República, 2.ª série, n.º 25, de 30 de Janeiro de 1996, foi objecto de uma alteração de regime simplificado aprovada em reunião de 13 de Março de 2001 da Assembleia Municipal de Oeiras.
+Declaração n.º 348/2001 (2.ª série). - Torna-se público que o Plano de Pormenor do Moinho [nome], publicado no Diário da República, 2.ª série, n.º 25, de 30 de Janeiro de 1996, foi objecto de uma alteração de regime simplificado aprovada em reunião de 13 de Março de 2001 da Assembleia Municipal de Oeiras.
 
 A alteração incidiu sobre o quadro síntese da planta de implantação, devido a medição mais rigorosa da área da unidade B.
 
@@ -104,7 +106,7 @@ Minuta de parte da acta
 
 Proposta CMO/6695-2001.02.07 - P.º 4695-PB/95-S.P. 17/92 - Alteração sujeita a regime simplificado do plano de pormenor do Moinho das Antas - Oeiras.
 
-A Assembleia Municipal de Oeiras tomou conhecimento da proposta a que se refere a deliberação n.º 33 da reunião da Câmara Municipal realizada em 27 de Dezembro do ano findo e deliberou por maioria, com 20 votos a favor, sendo 19 do Partido Social-Democrata e 1 do Partido Popular e 18 abstenções, sendo 13 do Partido Socialista e 5 da Coligação Democrática Unitária, aprovar as alterações de pormenor introduzidas ao Plano de Pormenor do Moinho das Antas - Oeiras, nos termos e condições propostos pelo órgão executivo do município, traduzidos naquela deliberação.
+A Assembleia Municipal de Oeiras tomou conhecimento da proposta a que se refere a deliberação n.º 33 da reunião da Câmara Municipal realizada em 27 de Dezembro do ano findo e deliberou por maioria, com 20 votos a favor, sendo 19 do Partido Social-Democrata e 1 do Partido Popular e 18 abstenções, sendo 13 do Partido Socialista e 5 da Coligação Democrática Unitária, aprovar as alterações de pormenor introduzidas ao Plano de Pormenor do Moinho [nome] - Oeiras, nos termos e condições propostos pelo órgão executivo do município, traduzidos naquela deliberação.
 
 Mais foi deliberado, por unanimidade de votos, aprovar em minuta esta parte da acta.
 

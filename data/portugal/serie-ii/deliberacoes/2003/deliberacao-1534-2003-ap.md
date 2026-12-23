@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1534/2003 - AP. - Por deliberações dos conselhos de administração dos Hospitais da Universidade de Coimbra e do Hospital de Cândido de Figueiredo de 17 de Julho e de 26 de Agosto de 2003, respectivamente, e por despacho autorizador do presidente do conselho de administração da Administração Regional de Saúde do Centro de 2 de Setembro de 2003:
 
-Graça Maria Ferreira Gonçalves, enfermeira graduada do quadro de pessoal dos Hospitais da Universidade de Coimbra - autorizada a transferência para idêntico lugar do quadro de pessoal do Hospital de Cândido de Figueiredo, com efeitos reportados a 13 de Outubro de 2003, ficando exonerada do lugar anterior à data do início de funções. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada do quadro de pessoal dos Hospitais da Universidade de Coimbra - autorizada a transferência para idêntico lugar do quadro de pessoal do Hospital de Cândido de Figueiredo, com efeitos reportados a 13 de Outubro de 2003, ficando exonerada do lugar anterior à data do início de funções. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 24 de Setembro de 2003. - O Vogal do Conselho de Administração, José Manuel Lopes Martins.

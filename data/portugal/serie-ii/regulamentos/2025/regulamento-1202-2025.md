@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -430,7 +432,7 @@ Processo de Candidatura
 
 1 - A efetivação do apoio para material escolar de desgaste deve ser apresentada através de listagem com a identificação dos alunos, por estabelecimento de ensino, em prazo a definir com os mesmos.
 
-2 - As listagens identificadas no número anterior devem ser remetidas por correio eletrónico, para o e-mail gap@cm-santana.com.
+2 - As listagens identificadas no número anterior devem ser remetidas por correio eletrónico, para o e-mail [número].
 
 CAPÍTULO X
 
@@ -490,7 +492,7 @@ Procedimento para Atribuição de Transporte Escolar
 
 2 - A efetivação do apoio para transporte escolar regular deve ser apresentada através de listagem com a identificação dos alunos, por estabelecimento de ensino, em prazo a definir com os mesmos.
 
-3 - As listagens identificadas no número anterior devem ser remetidas por correio eletrónico, para o e-mail gap@cm-santana.com.
+3 - As listagens identificadas no número anterior devem ser remetidas por correio eletrónico, para o e-mail [número].
 
 4 - As listagens para beneficiar do transporte escolar regular devem apresentar as seguintes informações:
 
@@ -1288,7 +1290,7 @@ e) Comprovativo de matrícula no estabelecimento de ensino.
 
 1 - A efetivação do apoio para material escolar de desgaste deve ser apresentada através de listagem com a identificação dos alunos, por estabelecimento de ensino, em prazo a definir com os mesmos.
 
-2 - As listagens identificadas no número anterior devem ser remetidas por correio eletrónico, para o e-mail gap@cm-santana.com.
+2 - As listagens identificadas no número anterior devem ser remetidas por correio eletrónico, para o e-mail [número].
 
 ### CAPÍTULO X — APOIO EM TRANSPORTES ESCOLARES REGULARES E PARA AS ATIVIDADES E VISITAS DE ESTUDO NO ÂMBITO EDUCACIONAL
 
@@ -1336,7 +1338,7 @@ c) Frequentar o 1.º Ciclo do Ensino Básico.
 
 2 - A efetivação do apoio para transporte escolar regular deve ser apresentada através de listagem com a identificação dos alunos, por estabelecimento de ensino, em prazo a definir com os mesmos.
 
-3 - As listagens identificadas no número anterior devem ser remetidas por correio eletrónico, para o e-mail gap@cm-santana.com.
+3 - As listagens identificadas no número anterior devem ser remetidas por correio eletrónico, para o e-mail [número].
 
 4 - As listagens para beneficiar do transporte escolar regular devem apresentar as seguintes informações:
 

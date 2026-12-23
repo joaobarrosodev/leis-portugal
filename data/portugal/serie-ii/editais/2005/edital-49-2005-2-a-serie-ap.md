@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,7 +158,7 @@ Clube Flaviense de Caça e Pesca Desportiva ... 1 750,00
 
 Clube Motard de Chaves ... 2 500,00
 
-Clube Portugues de Automóveis Antigos ... 1 250,00
+Clube [nome] ... 1 250,00
 
 Clube Ténis de Mesa ... 2 000,00
 
@@ -168,7 +170,7 @@ Escola EB 2 e 3 de Vidago ... 9 443,92
 
 Escola EB 2 e 3 Nadir Afonso ... 18 682,50
 
-Escola Preparatória C + S Dr. Francisco Gonç. Carneiro ... 13 672,00
+Escola Preparatória C + S Dr. [nome]. Carneiro ... 13 672,00
 
 Escola Profissional de Chaves ... 100,00
 
@@ -190,7 +192,7 @@ Grupo Desportivo da Ribeira d'Oura (Veteranos) ... 1 500,00
 
 Grupo Desportivo de Chaves ... 224 819,68
 
-Grupo Desportivo e Recreativo da Madalena ... 4 500,00
+Grupo Desportivo e Recreativo [nome] ... 4 500,00
 
 Grupo Etnográfico de Bustelo ... 700,00
 
@@ -242,6 +244,6 @@ Corpo Nacional de Escutas ... 901,00
 
 Para constar se publica o presente edital e outros de igual teor, que vão ser afixados nos lugares de costume.
 
-E eu, Cristina Maria Fernandes Rodrigues, técnico superior de 2.ª classe com competências delegadas pelo director do Departamento Municipal de Administração Geral, Dr. Marcelo Delgado, o subscrevi.
+E eu, [nome], técnico superior de 2.ª classe com competências delegadas pelo director do Departamento Municipal de Administração Geral, Dr. [nome], o subscrevi.
 
 15 de Dezembro de 2004. - O Presidente da Câmara, João Gonçalo Martins Batista.

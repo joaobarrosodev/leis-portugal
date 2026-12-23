@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,4 +146,4 @@ Costa da Caparica (Almada), Alcabideche (Cascais), Moita (Moita), Sanfins (Santa
 
 2 - Freguesias das áreas metropolitanas de Lisboa e do Porto a integrar na área de responsabilidade da PSP:
 
-Cascais (Cascais), Estoril (Cascais), São Domingos de Rana (Cascais), Fânzeres (Gondomar), Bobadela (Loures), Frielas (Loures), Loures (Loures), Santa Iria da Azóia (Loures), São João da Talha (Loures), Unhos (Loures), Custóias (Matosinhos), Guifões (Matosinhos), Leça do Balio (Matosinhos), Baixa da Banheira (Moita), Vale da Amoreira (Moita), Montijo (Montijo), Caneças (Odivelas), Ramada (Odivelas), Barcarena (Oeiras), Porto Salvo (Oeiras), Queijas (Oeiras), Póvoa de Varzim (Póvoa de Varzim), Argivia (Póvoa de Varzim), Amora (Seixal), Arrentela (Seixal), Corroios (Seixal), São Sebastião (Setúbal), Agualva (Sintra), Cacém (Sintra), Algueirão-Mem Martins (Sintra), Belas (Sintra), Casal de Cambra (Sintra), Rio de Mouro (Sintra), Mira-Sintra (Sintra), São Marcos (Sintra), Alhandra (Vila Franca de Xira), Alverca do Ribatejo (Vila Franca de Xira), Forte da Casa (Vila Franca de Xira), Póvoa de Santa Iria (Vila Franca de Xira), Sobralinho (Vila Franca de Xira), Vila Franca de Xira (Vila Franca de Xira), Canidelo (Vila Nova de Gaia), Gulpilhares (Vila Nova de Gaia) Madalena (Vila Nova de Gaia), Valadares (Vila Nova de Gaia), Vilar de Andorinho (Vila Nova de Gaia), Vilar Paraíso (Vila Nova de Gaia).
+Cascais (Cascais), Estoril (Cascais), São Domingos de Rana (Cascais), Fânzeres (Gondomar), Bobadela (Loures), Frielas (Loures), Loures (Loures), Santa Iria da Azóia (Loures), São João da Talha (Loures), Unhos (Loures), Custóias (Matosinhos), Guifões (Matosinhos), Leça do Balio (Matosinhos), Baixa da Banheira (Moita), Vale da Amoreira (Moita), Montijo (Montijo), Caneças (Odivelas), Ramada (Odivelas), Barcarena (Oeiras), Porto Salvo (Oeiras), Queijas (Oeiras), Póvoa de Varzim (Póvoa de Varzim), Argivia (Póvoa de Varzim), Amora (Seixal), Arrentela (Seixal), Corroios (Seixal), São Sebastião (Setúbal), Agualva (Sintra), Cacém (Sintra), Algueirão-Mem Martins (Sintra), Belas (Sintra), Casal de Cambra (Sintra), Rio de Mouro (Sintra), Mira-Sintra (Sintra), São Marcos (Sintra), Alhandra (Vila Franca de Xira), Alverca do Ribatejo (Vila Franca de Xira), Forte da Casa (Vila Franca de Xira), Póvoa de Santa Iria (Vila Franca de Xira), Sobralinho (Vila Franca de Xira), Vila Franca de Xira (Vila Franca de Xira), Canidelo (Vila Nova de Gaia), Gulpilhares (Vila Nova de Gaia) Madalena (Vila Nova de Gaia), Valadares (Vila Nova de Gaia), Vilar de Andorinho (Vila Nova de Gaia), [nome] (Vila Nova de Gaia).

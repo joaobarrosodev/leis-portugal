@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,7 +146,7 @@ c) As competências cometidas à Direção de Gestão de Produto;
 
 d) As competências cometidas à Direção deMarketing e Comunicação;
 
-2 - Delegar no Vogal do Conselho Diretivo João Carlos Roque Fernandes, as competências para decidir os assuntos relativos às áreas de missão e de atividade da ARTE, I. P.:
+2 - Delegar no Vogal do Conselho Diretivo [nome], as competências para decidir os assuntos relativos às áreas de missão e de atividade da ARTE, I. P.:
 
 a) As competências cometidas à Direção de Desenvolvimento de Serviços Digitais;
 
@@ -166,7 +168,7 @@ e) As competências cometidas à Direção de Planeamento e Gestão;
 
 f) As competências cometidas à Direção de Compras Públicas.
 
-4 - Delegar no Presidente Manuel Inácio Veladas Dias, na Vogal Mónica Letra e no Vogal do Conselho Diretivo, João Carlos Roque Fernandes, as competências cometidas à Equipa de Apoio ao Conselho Diretivo, e decidir de forma articulada sobre as mesmas.
+4 - Delegar no Presidente Manuel Inácio Veladas Dias, na Vogal [nome] e no Vogal do Conselho Diretivo, [nome], as competências cometidas à Equipa de Apoio ao Conselho Diretivo, e decidir de forma articulada sobre as mesmas.
 
 5 - Em cada um dos membros do Conselho Diretivo, no âmbito da sua área de atuação, as competências para:
 
@@ -208,7 +210,7 @@ r) Autenticação do livro de reclamações, nos termos do n.º 2 do artigo 38.�
 
 s) Assinar e visar a correspondência relacionada com assuntos inerentes aos atos ora delegados, com exceção da correspondência direta com o Presidente da República, Presidente da Assembleia da República, Presidentes dos Tribunais Superiores, do Tribunal Constitucional e do Tribunal de Contas, Primeiro-Ministro e membros do Governo, Procurador-Geral da República e com os Presidentes de outros Institutos Públicos.
 
-6 - No âmbito dos artigos 4.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 107/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2012-551977), de 18 de maio, e n.º 6 do [Decreto-Lei n.º 49/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2024-875899341), de 8 de agosto, mais delibera o Conselho Diretivo, delegar no Vogal João Carlos Roque Fernandes as competências para:
+6 - No âmbito dos artigos 4.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 107/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2012-551977), de 18 de maio, e n.º 6 do [Decreto-Lei n.º 49/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2024-875899341), de 8 de agosto, mais delibera o Conselho Diretivo, delegar no Vogal [nome] as competências para:
 
 a) Decidir a comunicação de sujeição, ou, a parecer prévio da ARTE, I. P., às entidades sujeitas no âmbito de aplicação instrução referido diploma;
 
@@ -224,7 +226,7 @@ f) A fiscalização do cumprimento das regras do [Decreto-Lei n.º 49/2024](http
 
 7 - No âmbito do artigo 42.º do Código do Procedimento Administrativo, nas ausências, faltas e impedimentos do Presidente do Conselho Diretivo ou da Vogal sua substituta legal, Mónica Catarina Pinheiro Letra, o Conselho Diretivo mais delibera que a respetiva suplência, quando solicitada é assegurada pelo Diretor mais antigo na ARTE.IP.
 
-8 - No âmbito da alínea o) do n.º 1 do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, o Conselho Diretivo designa como secretário Francisco Jorge Gonçalves, Diretor da Direção Jurídica, a quem caberá certificar atos e deliberações, e autorizar a restituição de documentos aos interessados.
+8 - No âmbito da alínea o) do n.º 1 do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, o Conselho Diretivo designa como secretário [nome], Diretor da Direção Jurídica, a quem caberá certificar atos e deliberações, e autorizar a restituição de documentos aos interessados.
 
 9 - Todas as delegações de competência do Conselho Diretivo nos seus membros são subdelegáveis.
 

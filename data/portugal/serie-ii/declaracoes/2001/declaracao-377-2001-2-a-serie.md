@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 377/2001 (2.ª série)
 
-Declaração n.º 377/2001 (2.ª série). - Por ter sido publicada indevidamente no Diário da República, 2.ª série, n.º 199, de 28 de Agosto de 2001, a p. 14 679, a equiparação a bolseiro pelo período de um ano, com início em 1 de Outubro de 2001, da licenciada Virgínia Maria Barata Teles, assistente, declara-se que a mesma deve ser considerada sem efeito.
+Declaração n.º 377/2001 (2.ª série). - Por ter sido publicada indevidamente no Diário da República, 2.ª série, n.º 199, de 28 de Agosto de 2001, a p. 14 679, a equiparação a bolseiro pelo período de um ano, com início em 1 de Outubro de 2001, da licenciada [nome], assistente, declara-se que a mesma deve ser considerada sem efeito.
 
-3 de Dezembro de 2001. - O Administrador, J. F. Aguilar Monteiro.
+3 de Dezembro de 2001. - O Administrador, [nome].

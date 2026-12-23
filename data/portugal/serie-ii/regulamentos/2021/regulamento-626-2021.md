@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -266,7 +268,7 @@ Tanto a atribuição do Prémio como a das Menções Honrosas, será anunciada n
 
 ###### Artigo 13.º — Entrega do Prémio
 
-1 - O Prémio será entregue acompanhado de um diploma, em sessão solene, no Salão Nobre dos Passos do Concelho, ou noutro local previamente anunciado.
+1 - O Prémio será entregue acompanhado de um diploma, em sessão solene, no Salão [nome] do Concelho, ou noutro local previamente anunciado.
 
 2 - Na mesma sessão solene serão entregues os restantes diplomas comprovativos das Menções Honrosas, caso sejam atribuídas, e das restantes participações.
 

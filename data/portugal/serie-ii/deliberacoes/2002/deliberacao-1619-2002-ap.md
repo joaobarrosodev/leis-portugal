@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,22 +88,22 @@ Deliberação n.º 1619/2002 - AP. - Por deliberação do conselho de administra
 
 Autorizada a prorrogação do horário acrescido de quarenta e duas horas semanais, por um período de seis meses, com início em 1 de Julho de 2002, aos seguintes enfermeiros da sala de partos:
 
-Anabela Capela Macedo Ribeiro da Costa.
+[nome].
 
-Claudina Eduarda Pereira Silva Dias Pimenta.
+[nome].
 
-Maria Alice Magalhães Teixeira Pinto.
+[nome].
 
-Maria Isabel Oliveira Carvalho.
+[nome].
 
-Maria Joaquina Pedrosa Lourenço Godinho.
+[nome].
 
-Maria Manuela Silva Carvalho.
+[nome].
 
-Maria Rosário Pinto Coelho Silva Coto.
+[nome].
 
-Maria Sameiro Gonçalves Pinheiro.
+[nome].
 
-Carla Maria Alves Costa.
+[nome].
 
 2 de Julho de 2002. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

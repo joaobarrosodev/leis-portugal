@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,7 +194,7 @@ d) "Indexante dos apoios sociais" - o valor fixado nos termos da Lei.
 
 1 - A atribuição de auxílio económico para aquisição de fichas de apoio aos manuais escolares diz respeito aos alunos dos escalões A e B do 1.º Ciclo do Ensino Básico.
 
-2 - Os custos das fichas de apoio aos manuais escolares dos alunos idos 2.º, 3.º e 4.º anos e do 1.º CEB, inseridos no escalão A, serão integralmente suportados pelo Município e os dos alunos, inseridos no escalão B, serão comparticipados em 50 %, de acordo com a relação de auxílios económicos, remetida pelo Agrupamento de Escolas de Manteigas, no início de cada ano letivo.
+2 - Os custos das fichas de apoio aos manuais escolares dos alunos idos 2.º, 3.º e 4.º anos e do 1.º CEB, inseridos no escalão A, serão integralmente suportados pelo Município e os dos alunos, inseridos no escalão B, serão comparticipados em 50 %, de acordo com a relação de auxílios económicos, remetida pelo Agrupamento de Escolas [nome], no início de cada ano letivo.
 
 3 - Os encarregados de educação, cujos educandos se encontrem inseridos nos escalões A e B, deverão requerer o apoio, conforme previsto no artigo 5.º do presente Regulamento, até ao dia 30 de setembro de cada ano civil, apresentando os comprovativos das despesas com as fichas de apoio os manuais escolares, documento comprovativo do número internacional de conta bancária (IBAN) e uma certidão de não dívida à Autoridade Tributária e Aduaneira.
 
@@ -218,7 +220,7 @@ a) Diploma e prémio surpresa;
 
 b) Entrada gratuita, durante um ano, em todas as infraestruturas geridas pelo Município e eventos da sua iniciativa.
 
-c) Aquisição de livros na Feira do Livro de Manteigas até 100,00 euros por aluno.
+c) Aquisição de livros na Feira do Livro [nome] até 100,00 euros por aluno.
 
 3 - Para efeitos de atribuição dos prémios escolares, a Câmara Municipal solicitará, em tempo útil, a informação necessária aos estabelecimentos de ensino do Concelho.
 

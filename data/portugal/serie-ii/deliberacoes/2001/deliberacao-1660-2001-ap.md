@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1660/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 9 de Agosto de 2001:
 
-Cristina Maria Coelho do Sacramento Barros e Hélder Abel Chaves Ferreira Lourenço, enfermeiros graduados, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeados, precedendo concurso público, enfermeiros especialistas, área de enfermagem de saúde mental e psiquiátrica, do quadro do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Setembro de 2001, por conveniência de serviço, com exoneração das anteriores funções nesta data.
+[nome], enfermeiros graduados, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeados, precedendo concurso público, enfermeiros especialistas, área de enfermagem de saúde mental e psiquiátrica, do quadro do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Setembro de 2001, por conveniência de serviço, com exoneração das anteriores funções nesta data.
 
-Amélia Maria de Matos Narciso, enfermeira especialista, área de enfermagem de saúde mental e psiquiátrica, do quadro de pessoal do Hospital Doutor José Maria Grande - Portalegre, a exercer funções neste Hospital em regime de requisição - nomeada, precedendo concurso público, enfermeira especialista, área de enfermagem de saúde mental e psiquiátrica, do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Setembro de 2001, por conveniência de serviço.
+[nome], enfermeira especialista, área de enfermagem de saúde mental e psiquiátrica, do quadro de pessoal do Hospital Doutor José Maria Grande - Portalegre, a exercer funções neste Hospital em regime de requisição - nomeada, precedendo concurso público, enfermeira especialista, área de enfermagem de saúde mental e psiquiátrica, do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Setembro de 2001, por conveniência de serviço.
 
 (Isento de visto do Tribunal de Contas.)
 

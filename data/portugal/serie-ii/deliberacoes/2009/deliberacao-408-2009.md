@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 Deliberação do Conselho de Gestão da Universidade de Coimbra, tomada na reunião de 30 de Dezembro de 2008:
 
-Nos termos do n.º 3 do artigo 95.º do Regime Jurídico das Instituições do Ensino Superior, constante da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, do artigo 9.º e do n.º 2 do artigo 51.º dos Estatutos da Universidade de Coimbra, constantes do [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382) (2.ª série), do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, dos artigos 38.º e 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, o Conselho de Gestão delibera delegar nos Presidentes dos Conselhos Directivos das Faculdades de Letras, Direito, Farmácia, Economia, Psicologia e de Ciências da Educação e Ciências do Desporto e Educação Física, respectivamente Doutor Carlos Manuel Bernardo Ascenso André, Doutor José Francisco de Faria Costa, Doutor Adriano Teixeira Barbosa de Sousa, Doutor José Alberto Soares da Fonseca, Doutor José Manuel Tomás da Silva e Doutor José Pedro Leitão Ferreira, no Director do Instituto de Investigação Interdisciplinar, Doutor António Manuel de Oliveira Gomes Martins, e no Director do Instituto de Ciência Nucleares Aplicadas à Saúde, Doutor Adriano José Carvalho Rodrigues, as competências para:
+Nos termos do n.º 3 do artigo 95.º do Regime Jurídico das Instituições do Ensino Superior, constante da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, do artigo 9.º e do n.º 2 do artigo 51.º dos Estatutos da Universidade de Coimbra, constantes do [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382) (2.ª série), do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, dos artigos 38.º e 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, o Conselho de Gestão delibera delegar nos Presidentes dos Conselhos Directivos das Faculdades de Letras, Direito, Farmácia, Economia, Psicologia e de Ciências da Educação e Ciências do Desporto e Educação Física, respectivamente Doutor [nome], Doutor [nome], Doutor [nome], Doutor [nome], Doutor [nome], no Director do Instituto de Investigação Interdisciplinar, Doutor [nome], e no Director do Instituto de Ciência Nucleares Aplicadas à Saúde, Doutor [nome], as competências para:
 
 1 - Autorizar as deslocações em serviço dos trabalhadores em funções públicas, docentes incluídos, da respectiva unidade orgânica em território nacional, com utilização de viatura própria ou de aluguer, bem como autorizar as deslocações ao estrangeiro;
 

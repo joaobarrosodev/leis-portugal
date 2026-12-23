@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Portaria n.º 852/2000 (2.ª série). - Por portaria de 3 de Maio de 2000 do GEN CEME, foi promovido ao posto de major, nos termos da alínea a) do n.º 2 do artigo 128.º do CPA e da alínea c) do artigo 217.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea c), 218.º e 241.º do referido Estatuto, o seguinte militar:
 
-CAP MED 01676082, Paulo Jorge Monteiro da Silva Lúcio - conta a antiguidade do novo posto desde 5 de Setembro de 1998, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 329/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/329-1999-434002), de 18 de Agosto, sendo promovido para o quadro, ocupando a vaga deixada pelo MAJ MED 03924374, José Joaquim Reis de Jesus, que foi promovido ao posto imediato, e ficando posicionado na lista geral de antiguidade do seu quadro especial à esquerda do MAJ MED 01531481, Joaquim António Mendes da Luz Machado Caetano.
+CAP MED [número], [nome] - conta a antiguidade do novo posto desde 5 de Setembro de 1998, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 329/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/329-1999-434002), de 18 de Agosto, sendo promovido para o quadro, ocupando a vaga deixada pelo MAJ MED [número], [nome], que foi promovido ao posto imediato, e ficando posicionado na lista geral de antiguidade do seu quadro especial à esquerda do MAJ MED [número], [nome].
 
 16 de Maio de 2000. - O Chefe da Repartição, Mário Augusto Mourato Cabrita, coronel de artilharia.

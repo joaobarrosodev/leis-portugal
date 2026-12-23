@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,15 +91,15 @@ Procedimento concursal comum para contratação a termo resolutivo certo para ac
 
 Para os devidos efeitos se rectifica o aviso n.º 17 746/2009, de 28 de Setembro, publicado na 2.ª série do Diário da República, n.º 196, de 9 de Outubro de 2009.
 
-Verificando-se que na lista unitária de ordenação final do procedimento referido em epígrafe, não constavam os candidatos adiante indicados, em virtude deste município aguardar o parecer emitido pela Comissão de Acompanhamento do Programa (CAP), nos termos do n.º 6 do artigo 9.º do Regulamento anexo ao Regulamento n.º 14 460/2008 (2.ª série), de 26 de Maio. De acordo com aquele parecer, os candidatos Artur Manuel Alves Januário Fernandes, Célia Machado Marinho e Marta Alexandra Santana Garcia possuem currículo relevante para o ensino do Inglês no âmbito das actividades de enriquecimento curricular, passando a deter a seguinte ordenação final:
+Verificando-se que na lista unitária de ordenação final do procedimento referido em epígrafe, não constavam os candidatos adiante indicados, em virtude deste município aguardar o parecer emitido pela Comissão de Acompanhamento do Programa (CAP), nos termos do n.º 6 do artigo 9.º do Regulamento anexo ao Regulamento n.º 14 460/2008 (2.ª série), de 26 de Maio. De acordo com aquele parecer, os candidatos [nome], [nome] possuem currículo relevante para o ensino do Inglês no âmbito das actividades de enriquecimento curricular, passando a deter a seguinte ordenação final:
 
-18.º Artur Manuel Alves Januário Fernandes - 10,00 valores.
+18.º [nome] - 10,00 valores.
 
-19.º Célia Machado Marinho - 10,00 valores.
+19.º [nome] - 10,00 valores.
 
-20.º Marta Alexandra Santana Garcia - 10,00 valores.
+20.º [nome] - 10,00 valores.
 
-Aguarda-se ainda parecer da Direcção-Geral da Inovação e Desenvolvimento Curricular (DGIDC), relativamente ao currículo de Tércio Santos Madeira, sobre os quais será publicado oportunamente o respectivo resultado.
+Aguarda-se ainda parecer da Direcção-Geral da Inovação e Desenvolvimento Curricular (DGIDC), relativamente ao currículo de [nome], sobre os quais será publicado oportunamente o respectivo resultado.
 
 Paços do Município de Peniche, 21 de Outubro de 2009. - O Presidente da Câmara, António José Sousa Correia Santos.
 

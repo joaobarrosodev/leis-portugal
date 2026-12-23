@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2329079:por
 title: Deliberação n.º 749/2007
 short_title: null
-summary: Progressão a assistente graduado de dermatologia do Dr. João Maria Larguito Claro
+summary: Progressão a assistente graduado de dermatologia do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 749/2007
 
-Por deliberação de 3 de Abril de 2007 do conselho de administração deste Hospital, foi homologada a acta da comissão de avaliação curricular que concede a progressão à categoria de assistente graduado da carreira médica hospitalar ao Dr. João Maria Larguito Claro, assistente de dermatologia do quadro de pessoal deste Hospital, nos termos do n.º 4 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, na redacção dada pelo artigo 1.º do [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, aplicado por força do artigo 30.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com efeitos a partir de 6 de Abril de 2001, data a partir da qual completou oito anos de antiguidade na categoria de assistente. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 3 de Abril de 2007 do conselho de administração deste Hospital, foi homologada a acta da comissão de avaliação curricular que concede a progressão à categoria de assistente graduado da carreira médica hospitalar ao Dr. [nome], assistente de dermatologia do quadro de pessoal deste Hospital, nos termos do n.º 4 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, na redacção dada pelo artigo 1.º do [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, aplicado por força do artigo 30.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com efeitos a partir de 6 de Abril de 2001, data a partir da qual completou oito anos de antiguidade na categoria de assistente. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 9 de Abril de 2007. - O Administrador Hospitalar, Victor M. G. Ribeiro Paulo.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Quadro de Oficiais ENGAER:
 
 Tenente, os:
 
-TENG ENGAER 129905 A, Luís Filipe da Silva Félix, AFA.
+TENG ENGAER [número] A, [nome], AFA.
 
-TENG ENGAER 129877 B, Célio Manuel Pereira Moreira, DMA.
+TENG ENGAER [número] B, [nome], DMA.
 
-TENG ENGAER 129887 K, César Emanuel Teixeira de Sousa, DMA.
+TENG ENGAER [número] K, [nome], DMA.
 
-TENG ENGAER 128665 L, Ana Mafalda Madail Fonseca, DMA.
+TENG ENGAER [número] L, [nome], DMA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2006.
 

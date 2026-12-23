@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1332310:por
 title: Portaria n.º 351/2011
 short_title: null
-summary: Ingresso no quadro e promoção ao posto de ALF do ALFG ENGAED 132994-E, André Manuel Soares dos Reis
+summary: Ingresso no quadro e promoção ao posto de ALF do ALFG ENGAED [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Quadro de Oficiais ENGAED
 
 Alferes, o:
 
-ALFG ENGAED 132994-E, André Manuel Soares dos Reis, DI
+ALFG ENGAED [número], [nome], DI
 
 Conta a antiguidade e os efeitos administrativos desde 01 de Outubro de 2009.
 

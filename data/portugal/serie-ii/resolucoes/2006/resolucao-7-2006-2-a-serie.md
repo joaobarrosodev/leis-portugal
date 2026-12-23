@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,8 +94,8 @@ Nos termos da alínea a) do n.º 2 do artigo 1.º da resolução SU-14/94, de 31
 
 ###### Artigo único — Centro de Investigação
 
-1 - É criado o Centro de Investigação em Officina Mathematica.
+1 - É criado o Centro de Investigação em [nome].
 
-2 - É concomitantemente extinta a unidade de investigação Officina Mathematica, homologada por despacho reitoral de 17 de Abril de 2002.
+2 - É concomitantemente extinta a unidade de investigação [nome], homologada por despacho reitoral de 17 de Abril de 2002.
 
 30 de Janeiro de 2006. - O Presidente, A. Guimarães Rodrigues.

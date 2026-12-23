@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 250/2001
 
-Deliberação n.º 250/2001. - A firma FINADIL - Produtos Químicos e Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Brometo de Ipratrópio Composto Finadil, suspensão pressurizada para inalação, concedida em 20 de Julho de 1998, consubstanciada na autorização com os registos n.os 2722981, 2723088 e 2723187.
+Deliberação n.º 250/2001. - A firma FINADIL - Produtos Químicos e Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento [nome], suspensão pressurizada para inalação, concedida em 20 de Julho de 1998, consubstanciada na autorização com os registos n.os 2722981, 2723088 e 2723187.
 
-A titular da AIM vem solicitar a sua revogação, uma vez que deixou de comercializar o medicamento Brometo de Ipratrópio Composto Finadil, suspensão pressurizada para inalação, nas apresentações de frascos nebulizadores de 5 ml, de 10 ml e de 15 ml.
+A titular da AIM vem solicitar a sua revogação, uma vez que deixou de comercializar o medicamento [nome], suspensão pressurizada para inalação, nas apresentações de frascos nebulizadores de 5 ml, de 10 ml e de 15 ml.
 
-Assim, a pedido da sociedade FINADIL - Produtos Químicos e Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Brometo de Ipratrópio Composto Finadil, suspensão pressurizada para inalação, consubstanciada nos registos n.os 2722981, 2723088 e 2723187, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade FINADIL - Produtos Químicos e Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome], suspensão pressurizada para inalação, consubstanciada nos registos n.os [número], [número] e [número], e anular os respectivos registos no INFARMED.
 
 15 de Dezembro de 2000. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - C. Laranjeira Henriques, vogal.

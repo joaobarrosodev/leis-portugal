@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:991996:por
 title: Portaria n.º 139/2013
 short_title: null
-summary: Nomeação do Sargento-Ajudante Ernesto João Martinho
+summary: Nomeação do Sargento-Ajudante [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 139/2013
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea a), do n.º 3 do artigo 1.º, artigos 2.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, nomear o Sargento-ajudante (17622286) Ernesto João Martinho para o cargo "ZSC GSS 0060 - Staff Assistant (Administration)", no Supreme Headquarters Allied Powers Europe (SHAPE), em Bruxelas, na Bélgica.
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea a), do n.º 3 do artigo 1.º, artigos 2.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, nomear o Sargento-ajudante ([número]) [nome] para o cargo "ZSC GSS 0060 - Staff Assistant (Administration)", no Supreme Headquarters Allied Powers Europe (SHAPE), em Bruxelas, na Bélgica.
 
 Nos termos do n.º 1 do artigo 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

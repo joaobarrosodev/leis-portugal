@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3477/2005 - AP. - Por deliberações do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 11 de Agosto de 2005 e do conselho de administração da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, de 9 de Setembro de 2005:
 
-Clotilde Cristina Pinto da Silva, auxiliar de acção médica - autorizada a transferência do quadro de pessoal do Hospital de Curry Cabral para o quadro de pessoal do Hospital Central e Especializado de Crianças Maria Pia, com efeitos à data da assinatura do termo de aceitação de nomeação. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de acção médica - autorizada a transferência do quadro de pessoal do Hospital de Curry Cabral para o quadro de pessoal do Hospital Central e Especializado de Crianças [nome], com efeitos à data da assinatura do termo de aceitação de nomeação. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 26 de Setembro de 2005. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

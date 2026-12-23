@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:906141:por
 title: Deliberação n.º 3288/2008
 short_title: null
-summary: Nomeação para enfermeiro supervisor - Arsénio Cristina Gregório
+summary: Nomeação para enfermeiro supervisor - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 3288/2008
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E.P.E., datada de 26 de Novembro de 2008, Arsénio Cristina Gregório, foi nomeado na categoria de Enfermeiro Supervisor, da carreira de Enfermagem, escalão 6, índice 318, precedente concurso n.º 01/08, Interno de Acesso Limitado para provimento de um lugar na categoria de Enfermeiro Supervisor, da carreira de Enfermagem, do quadro de pessoal do Ex-Hospital do Barlavento Algarvio, aprovado por Portaria n.º 375/03, publicada no Diário da República n.º 77, 2.ª série de 1 de Abril, com efeitos à data da publicação do Diário da República.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento [nome], E.P.E., datada de 26 de Novembro de 2008, [nome], foi nomeado na categoria de Enfermeiro Supervisor, da carreira de Enfermagem, escalão 6, índice 318, precedente concurso n.º 01/08, Interno de Acesso Limitado para provimento de um lugar na categoria de Enfermeiro Supervisor, da carreira de Enfermagem, do quadro de pessoal do Ex-Hospital do [nome], aprovado por Portaria n.º 375/03, publicada no Diário da República n.º 77, 2.ª série de 1 de Abril, com efeitos à data da publicação do Diário da República.
 
 (Isento de Fiscalização Prévia do Tribunal de Contas)
 

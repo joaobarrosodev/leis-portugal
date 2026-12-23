@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 419/2004. - Por deliberação do conselho de administração deste Centro de 2 de Março de 2004:
 
-Anabela Costa Fernandes Pereira, técnica profissional de 2.ª classe - atribuído o suplemento previsto no n.º 4 do artigo 11.º do [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, desde 1 de Março de 2004, pelo exercício de funções de secretária do conselho de administração. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica profissional de 2.ª classe - atribuído o suplemento previsto no n.º 4 do artigo 11.º do [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, desde 1 de Março de 2004, pelo exercício de funções de secretária do conselho de administração. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 12 de Março de 2004. - O Administrador Hospitalar, Carlos Gante.

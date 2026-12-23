@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 A Ponte de Cabreiro, lançada sobre o rio do mesmo nome, liga as povoações rurais de Igreja e Sobreira, em Arcos de Valdevez. Possivelmente inserida numa via secundária que, saindo de Vilela, seguiria em direção a Castro Laboreiro e Porto dos Cavaleiros, constituiria, ainda, o caminho seguido pelos romeiros que demandavam a Senhora da Peneda.
 
-De cronologia tardomedieval e moderna, a Ponte de Cabreiro constitui um dos testemunhos mais característicos desta tipologia existentes no concelho, e um exemplar singular no Entre-Douro-e-Minho, nela se destacando alguns elementos de particular interesse. Um destes será a monumental inscrição, em caracteres góticos, patente no intradorso de um dos arcos, que remete a construção para Afonso Anes, abade de Cabreiro e cryado de D. Leonel de Lima, fidalgo minhoto de ascendência galega, primeiro visconde do reino de Portugal, primeiro alcaide-mor do castelo de Ponte de Lima, e senhor de Arcos de Valdevez.
+De cronologia tardomedieval e moderna, a Ponte de Cabreiro constitui um dos testemunhos mais característicos desta tipologia existentes no concelho, e um exemplar singular no Entre-Douro-e-Minho, nela se destacando alguns elementos de particular interesse. Um destes será a monumental inscrição, em caracteres góticos, patente no intradorso de um dos arcos, que remete a construção para [nome], abade de Cabreiro e cryado de [nome], fidalgo minhoto de ascendência galega, primeiro visconde do reino de Portugal, primeiro alcaide-mor do castelo de Ponte de Lima, e senhor de Arcos de Valdevez.
 
 Acessível por empedrado, a ponte, em granito da região, apresenta dois arcos desiguais, sendo um, maior, de volta perfeita, e o outro, menor, de forma ogival, encaixado na metade do tabuleiro que desce até à margem direita, de forma a vencer o acentuado desnível dos terrenos. Tem pegão central de secção quadrangular, com talhamar de secção triangular a montante e talhante de planimetria retangular a jusante. À inscrição gótica, situada no arranque do arco menor, junta-se uma segunda, numa aduela, com texto quase idêntico, que permite datar a construção original de 1462. Existem, igualmente, indícios de uma segunda campanha de obras, da Época Moderna, da qual poderá ter resultado a feição distinta do arco redondo.
 

@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -73,8 +75,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:781278:por
-  label: "Prorrogada a nomeação do Dr. Alfredo Manuel Silva Duarte Costa, pela RES.16/99(2ªSÉRIE).1999.01.08.PCM, DR.IIS [22]\
-    \ de 27/Jan/19991\0\0"
+  label: "Prorrogada a nomeação do Dr. [nome], pela RES.16/99(2ªSÉRIE).1999.01.08.PCM, DR.IIS [22] de 27/Jan/19991\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/16-1999-781278
   date: '1999-01-08'
 article_structure:

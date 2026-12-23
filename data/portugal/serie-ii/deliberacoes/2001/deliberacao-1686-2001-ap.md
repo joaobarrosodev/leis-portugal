@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Deliberação n.º 1686/2001 - AP. - Nos termos do n.º 2 do artigo 35.º do [Decreto-Lei n.º 248/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1985-183426), de 15 de Julho, o conselho de administração do Centro Hospitalar da Póvoa de Varzim/Vila do Conde deliberou, em 25 de Julho de 2001, nomear os funcionários abaixo indicados para exercerem funções de secretariado, a partir de 1 de Agosto de 2001:
 
-Maria Adelaide Martins da Costa Abreu, chefe de secção, e António José Valeixo Anjo, assistente administrativo, destacados na Unidade da Póvoa de Varzim.
+[nome], chefe de secção, e [nome], assistente administrativo, destacados na Unidade da Póvoa de Varzim.
 
-Esperança Maria da Silva Martins Oliveira, assistente administrativa principal, e Maria Audemara Maia Lima de Sousa, assistente administrativa, destacadas na Unidade de Vila do Conde.
+[nome], assistente administrativa principal, e [nome], assistente administrativa, destacadas na Unidade de Vila do Conde.
 
 É devida a gratificação mensal prevista no n.º 3 do mesmo articulado.
 

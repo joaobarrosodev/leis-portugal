@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ deve ler-se:
 
 Para constar, se publica a presente declaração de retificação, que vai ser afixada nos lugares públicos de estilo, publicado no Diário da República e será objeto de divulgação na página eletrónica do município.
 
-E eu, Edgar Manuel Lopes Pereira, Chefe da Divisão Administrativa Jurídica em regime de substituição, o subscrevo.
+E eu, [nome], Chefe da Divisão Administrativa Jurídica em regime de substituição, o subscrevo.
 
 10 de março de 2022. - O Presidente da Câmara, Pedro Miguel Ferreira Folgado, Dr.
 

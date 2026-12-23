@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -889,7 +891,7 @@ F.1.5 - Planta de ordenamento - AU Muge, Granho (E), à escala de 1:10 000;
 
 F.1.6 - Planta de ordenamento - AU Marinhais (NW); Escaroupim, à escala de 1:10 000;
 
-F.1.7 - Planta de ordenamento - AU Marinhais (NE); AAE Marinhais; AU Glória; AU RARET, à escala de 1:10 000;
+F.1.7 - Planta de ordenamento - AU Marinhais (NE); AAE Marinhais; AU [nome]; AU RARET, à escala de 1:10 000;
 
 F.1.8 - Planta de ordenamento - AU Granho (SE); Glória (N); AU Sesmarias; Glória, AU Cocharro, à escala de 1:10 000;
 
@@ -897,9 +899,9 @@ F.1.9 - Planta de ordenamento - AU Salvaterra de Magos; AAE Salvaterra de Magos,
 
 F.1.10 - Planta de ordenamento - AU Foros de Salvaterra Oeste; Foros de Salvaterra Este (N), AU Califórnia; AU Vale Queimado; AU Marinhais (SW), à escala de 1:10 000;
 
-F.1.11 - Planta de ordenamento - AU Marinhais (SE); AU Glória (SW); AU Califórnia (N); AU Granho Novo, à escala de 1:10 000;
+F.1.11 - Planta de ordenamento - AU Marinhais (SE); AU [nome] (SW); AU Califórnia (N); AU Granho Novo, à escala de 1:10 000;
 
-F.1.12 - Planta de ordenamento - AU Glória (SE); AAE Glória, à escala de 1:10 000;
+F.1.12 - Planta de ordenamento - AU [nome] (SE); AAE [nome], à escala de 1:10 000;
 
 F.1.13 - Planta de ordenamento - AU Lagoa (S), à escala de 1:10 000;
 
@@ -1822,7 +1824,7 @@ F.1.5 - Planta de ordenamento - AU Muge, Granho (E), à escala de 1:10 000;
 
 F.1.6 - Planta de ordenamento - AU Marinhais (NW); Escaroupim, à escala de 1:10 000;
 
-F.1.7 - Planta de ordenamento - AU Marinhais (NE); AAE Marinhais; AU Glória; AU RARET, à escala de 1:10 000;
+F.1.7 - Planta de ordenamento - AU Marinhais (NE); AAE Marinhais; AU [nome]; AU RARET, à escala de 1:10 000;
 
 F.1.8 - Planta de ordenamento - AU Granho (SE); Glória (N); AU Sesmarias; Glória, AU Cocharro, à escala de 1:10 000;
 
@@ -1830,9 +1832,9 @@ F.1.9 - Planta de ordenamento - AU Salvaterra de Magos; AAE Salvaterra de Magos,
 
 F.1.10 - Planta de ordenamento - AU Foros de Salvaterra Oeste; Foros de Salvaterra Este (N), AU Califórnia; AU Vale Queimado; AU Marinhais (SW), à escala de 1:10 000;
 
-F.1.11 - Planta de ordenamento - AU Marinhais (SE); AU Glória (SW); AU Califórnia (N); AU Granho Novo, à escala de 1:10 000;
+F.1.11 - Planta de ordenamento - AU Marinhais (SE); AU [nome] (SW); AU Califórnia (N); AU Granho Novo, à escala de 1:10 000;
 
-F.1.12 - Planta de ordenamento - AU Glória (SE); AAE Glória, à escala de 1:10 000;
+F.1.12 - Planta de ordenamento - AU [nome] (SE); AAE [nome], à escala de 1:10 000;
 
 F.1.13 - Planta de ordenamento - AU Lagoa (S), à escala de 1:10 000;
 
@@ -1842,7 +1844,7 @@ F.1.15 - Planta de ordenamento - AU Várzea Fresca; AU Califórnia (E), à escal
 
 F.1.16 - Planta de Ordenamento - Planta de Riscos (Cheias e Inundações);
 
-F.2.1 - Planta de condicionantes - Servidões, restrições de utilidade pública, RAN e REN, à escala de 1:25 000;
+F.2.1 - Planta de condicionantes - Servidões, restrições de utilidade pública, [nome], à escala de 1:25 000;
 
 F.2.2 - Planta de condicionantes - Montados de sobro e áreas percorridas por incêndios florestais, à escala de 1:25 000;
 
@@ -1886,7 +1888,7 @@ A.14 - Planta da rede de distribuição elétrica, à escala de 1:25 000;
 
 A.15 - Planta dos fatores de degradação do ambiente, à escala de 1:25 000.
 
-(nota*) Peças desenhadas incluídas nas propostas de delimitação da RAN e da REN.
+(nota*) Peças desenhadas incluídas nas propostas de delimitação da [nome].
 
 ###### Artigo 4.º — Definições
 
@@ -2108,7 +2110,7 @@ Nível II:
 
 Foros de Salvaterra W., incluindo: Foros de Salvaterra Cancelas, Lantrisqueira, Mexeeiro, Sesmarias de Paredes e Santa Maria;
 
-Foros de Salvaterra E., incluindo: Foros de Salvaterra, Estanqueiro, Malhadinhas e Quinta do Olival;
+Foros de Salvaterra E., incluindo: Foros de Salvaterra, Estanqueiro, [nome];
 
 Glória do Ribatejo;
 
@@ -2857,7 +2859,7 @@ b) Área de atividade económica - nível 2 - correspondente às áreas de ativi
 
 5 - Na área de atividade económica - nível 1 e nível 2, nas parcelas existentes à data de publicação do PDM, servidas por energia elétrica e abastecimento de água, admite-se o índice de ocupação máximo de 0,70.
 
-### CAPÍTULO XI — ESPAÇO MINEIRO
+### CAPÍTULO XI — [nome]
 
 #### SECÇÃO I — DEFINIÇÃO E CARACTERIZAÇÃO
 
@@ -2905,7 +2907,7 @@ b) Área agrícola não incluída na RAN - área preferencialmente destinada à 
 
 2 - No espaço agrícola abrangido pela REN observam-se as disposições do seu regime jurídico.
 
-a) Quando se verifique a sobreposição dos regimes da RAN e da REN, dever-se-ão assegurar as condições que permitam a manutenção das atividades agrícolas como uso preferencial dominante.
+a) Quando se verifique a sobreposição dos regimes da [nome], dever-se-ão assegurar as condições que permitam a manutenção das atividades agrícolas como uso preferencial dominante.
 
 #### SECÇÃO III — DISPOSIÇÕES ESPECÍFICAS
 
@@ -2937,7 +2939,7 @@ f) A alínea a) deste número pode não ser cumprida no caso de legalização de
 
 a) A parcela de terreno deve ter área igual ou superior a 1 ha e não deve estar condicionada por regime, servidão ou restrição que o contrarie, designadamente REN, regime hídrico, regime jurídico das obras de aproveitamento hidroagrícola. Na zona das Gatinheiras/Coitadinha, permutada com Benavente, admite-se a área mínima da parcela de 0,50 ha, se já constituída e registada como prédio autónomo à data da publicação do PDM de Benavente no Diário da República, 1.ª série-B, n.º 282, de 7 de dezembro de 1995;
 
-b) Quando localizada em áreas agrícolas da RAN e de Aproveitamento Hidroagrícola, devem ainda observar-se os correspondentes regimes jurídicos;
+b) Quando localizada em áreas agrícolas da [nome], devem ainda observar-se os correspondentes regimes jurídicos;
 
 c) Área bruta dos pavimentos não deve exceder o índice de construção de 0,10;
 
@@ -2959,7 +2961,7 @@ l) Área global afeta à implantação da construção, arruamentos, estacioname
 
 m) As alíneas a), c), d) e l) deste número podem não ser cumpridas no caso de legalização de edificações anteriores à entrada em vigor do PDMSM. Na zona das Gatinheiras/Coitadinha admite-se o não cumprimento destas alíneas, no caso de legalização de edificações anteriores à entrada em vigor do PDM de Benavente. Nas outras edificações de interesse público municipal, reconhecidas como tal pela Câmara Municipal, desde que fundamentado e que não coloque em causa o âmbito das diretrizes do PROT-OVT, também se poderá admitir o não cumprimento destas alíneas.
 
-5 - Relativamente ao edificado existente, é permitida a sua ampliação, no quadro da demais legislação existente, nomeadamente REN e RAN, exceto em áreas de AH onde não é permitida, nos seguintes termos:
+5 - Relativamente ao edificado existente, é permitida a sua ampliação, no quadro da demais legislação existente, nomeadamente [nome], exceto em áreas de AH onde não é permitida, nos seguintes termos:
 
 a) Edificação para habitação, desde que não haja aumento do número de fogos;
 
@@ -3057,7 +3059,7 @@ i) Área global afeta à implantação da construção, arruamentos, estacioname
 
 j) As alíneas a), b), d) e i) deste número podem não ser cumpridas no caso de legalização de edificações anteriores à entrada em vigor do PDMSM.
 
-4 - Relativamente ao edificado existente, é permitida a sua ampliação, no quadro da demais legislação existente, nomeadamente REN e RAN, nos seguintes termos:
+4 - Relativamente ao edificado existente, é permitida a sua ampliação, no quadro da demais legislação existente, nomeadamente [nome], nos seguintes termos:
 
 a) Edificação para habitação, desde que não haja aumento do número de fogos;
 
@@ -3133,7 +3135,7 @@ c) Rede desclassificada:
 
 EN 118, Porto Alto-Chamusca;
 
-EN 367, EN 118, Marinhais-Glória do Ribatejo;
+EN 367, EN 118, Marinhais-[nome];
 
 EN 118-2, Salvaterra de Magos-Escaroupim;
 
@@ -3141,7 +3143,7 @@ EN 118-2, Salvaterra de Magos-Escaroupim;
 
 EM 579, EN 118, Muge-EN 114, Raposa;
 
-EM 581, Muge-Glória do Ribatejo;
+EM 581, Muge-[nome];
 
 EM 589, EN 118, Muge-EN 114, Raposa;
 
@@ -3159,7 +3161,7 @@ CM 1411, EN 114-3, Várzea Fresca-Coelhos;
 
 CM 1412, EN 114-3, CM 1412-1, Malhadinhas;
 
-CM 1412-1, CM 1412, João da Horta-EN 114-3, Estanqueiro;
+CM 1412-1, CM 1412, [nome] 114-3, Estanqueiro;
 
 CM 1413, EN 118, Foros de Salvaterra-EN 114-3, Estanqueiro;
 
@@ -3529,11 +3531,11 @@ Ribeira de Cortes;
 
 Ribeira do Vale do Tijolo;
 
-Ribeira do Sobral de Pedro Galego;
+Ribeira do [nome];
 
 Ribeira da Lagoa das Eiras;
 
-Vala do Paúl de Magos;
+[nome];
 
 Ribeira de Muge;
 
@@ -3611,11 +3613,11 @@ Extração de areia e seixo, Quinta da Sardinha, freguesia de Marinhais.
 
 2.6 - (Não ratificado.)
 
-2.7 - A cartografia a utilizar para efeitos de operações de uso, ocupação e transformação do solo, corresponde à cartografia publicada no Diário da República designada Planta da REN Alterada - A. 8 e à Carta 2 (Rev. 04) - Proposta Final da Reserva Ecológica Nacional, por ecossistema, na área do POA de Magos (janeiro 2007). Os limites constantes da Planta da REN (A.8) alterada, prevalecem sobre a planta da REN A.8.2, que serve para identificar a tipologia de REN.
+2.7 - A cartografia a utilizar para efeitos de operações de uso, ocupação e transformação do solo, corresponde à cartografia publicada no Diário da República designada Planta da [nome] - A. 8 e à Carta 2 (Rev. 04) - Proposta Final da Reserva Ecológica Nacional, por ecossistema, na área do POA de Magos (janeiro 2007). Os limites constantes da Planta da REN (A.8) alterada, prevalecem sobre a planta da REN A.8.2, que serve para identificar a tipologia de REN.
 
 ###### Artigo 103.º — Restrição de Reserva Agrícola Nacional e de Aproveitamento Hidroagrícola
 
-1 - Reserva Agrícola Nacional, do concelho de Salvaterra de Magos, nela se incluindo os Aproveitamentos Hidroagrícolas do Vale do Sorraia e Paúl de Magos, aprovada pela [Portaria n.º 535/94](https://diariodarepublica.pt/dr/detalhe/portaria/535-1994-290663), de 8 de julho.
+1 - Reserva Agrícola Nacional, do concelho de Salvaterra de Magos, nela se incluindo os Aproveitamentos Hidroagrícolas do Vale do [nome], aprovada pela [Portaria n.º 535/94](https://diariodarepublica.pt/dr/detalhe/portaria/535-1994-290663), de 8 de julho.
 
 2 - Aplicam-se as disposições do Regime Jurídico da Reserva Agrícola Nacional, do Regime Jurídico das Obras de Aproveitamento Hidroagrícola e, no âmbito do PDM, as estabelecidas para a categoria de espaço área agrícola da RAN, artigos 62.º a 64.º, e para a categoria de espaço-canal de infraestrutura, n.º 5 do artigo 73.º e artigo 78.º
 
@@ -3643,13 +3645,13 @@ a) Imóveis de interesse público:
 
 a.1) Capela Real e seus anexos - Praça da República, Salvaterra de Magos - classificado pelo Decreto-Lei n.º 39175, de 17 de abril de 1953;
 
-a.2) Falcoaria do antigo Paço Real e edificação anexa - Avenida de José Luís de Brito Seabra, Salvaterra de Magos - classificado pelo Decreto-Lei n.º 39175, de 17 de abril de 1953.
+a.2) Falcoaria do antigo [nome] e edificação anexa - Avenida de José Luís de Brito Seabra, Salvaterra de Magos - classificado pelo Decreto-Lei n.º 39175, de 17 de abril de 1953.
 
 1.2 - Áreas e imóveis não classificados do inventário municipal do património - as áreas e imóveis não classificados do inventário municipal do património, arqueológico e arquitetónico não sujeitos a servidão, mas abrangidos por disposições cautelares de proteção no âmbito do PDM, são as seguintes:
 
 a) Áreas:
 
-a.1) Área urbana a preservar da vila de Salvaterra de Magos - delimitada a norte e nascente pelo leito de cheia do rio Tejo, a sul pela EN 118 e a poente pela Estrada da Peteja, corresponde ao núcleo histórico e tradicional da vila de Salvaterra de Magos, onde a estrutura urbana, edifícios civis, religiosos, acomodações agrícolas e restos das acomodações reais (Falcoaria, Capela Real, Celeiro Real e Paço Real) constituem um património urbano com valor histórico, arquitetónico e cultural a preservar.
+a.1) Área urbana a preservar da vila de Salvaterra de Magos - delimitada a norte e nascente pelo leito de cheia do rio Tejo, a sul pela EN 118 e a poente pela Estrada da Peteja, corresponde ao núcleo histórico e tradicional da vila de Salvaterra de Magos, onde a estrutura urbana, edifícios civis, religiosos, acomodações agrícolas e restos das acomodações reais (Falcoaria, Capela Real, [nome]) constituem um património urbano com valor histórico, arquitetónico e cultural a preservar.
 
 Coincide na sua delimitação com a zona a preservar, da área urbanizada mista, do espaço urbano da vila de Salvaterra de Magos;
 
@@ -3663,13 +3665,13 @@ b.1) Estação paleolítica de interesse estratigráfico - vale da ribeira da La
 
 b.2) Dois concheiros paleolíticos - terraços entres as ribeiras de Muge e a de Magos;
 
-b.3) Três concheiros mesolíticos (margem norte da ribeira de Muge): concheiro da Fonte do Padre Pedro; concheiro da Flor da Beira; concheiro do Cabeço da Arruda;
+b.3) Três concheiros mesolíticos (margem norte da ribeira de Muge): concheiro da Fonte do [nome]; concheiro da Flor da Beira; concheiro do Cabeço da Arruda;
 
 b.4) Dois concheiros mesolíticos (margem sul da ribeira de Muge): concheiro da Moita do Sebastião; concheiro do Cabeço da Amoreira;
 
 b.5) Restos do concheiro do Ameiro do Roquete (jazida de materiais fósseis) - paul de Magos;
 
-b.6) Concheiros de Cova da Onça e do Cabeço dos Ossos - paul de Magos;
+b.6) [nome] - paul de Magos;
 
 c) Imóveis - património arquitetónico: edifícios religiosos:
 
@@ -3693,21 +3695,21 @@ d.3) Edifício da Junta de Freguesia de Muge - anexo ao Edifício dos Bombeiros,
 
 d.4) Edifício da Escola Primária, atual Biblioteca Municipal - Largo dos Combatentes, Salvaterra de Magos;
 
-d.5) Conjunto de prédios de habitação e instalações agrícolas do Conde de Monte Real, incluindo pátio - Avenida de José Luís de Brito Seabra, 115 a 131, Salvaterra de Magos;
+d.5) Conjunto de prédios de habitação e instalações agrícolas do Conde de Monte Real, incluindo pátio - Avenida [morada] a 131, Salvaterra de Magos;
 
 d.6) Conjunto de prédios de habitação, jardins, instalações agrícolas e cavalariça da família Oliveira e Sousa - Avenida de José Luís de Brito Seabra, Rua de Luís de Camões, 71 a 75 e 86, e Rua de Machado dos Santos, 74 e 76, Salvaterra de Magos;
 
-d.7) Conjunto de prédios de habitação, pátio, jardim e instalações agrícolas da família Rocha e Melo - Rua do Almirante Cândido dos Reis, 52 a 54, e Rua do Rossio, 49, Salvaterra de Magos;
+d.7) Conjunto de prédios de habitação, pátio, jardim e instalações agrícolas da família [nome] - Rua [morada] a 54, e Rua [morada], Salvaterra de Magos;
 
-d.8) Conjunto de prédios de habitação, pátio, jardim e instalações agrícolas da família Ramalho - Rua do Almirante Cândido dos Reis, 2 a 6, e Praça da República, 4 a 6, Salvaterra de Magos;
+d.8) Conjunto de prédios de habitação, pátio, jardim e instalações agrícolas da família Ramalho - Rua [morada] a 6, e Praça [morada] a 6, Salvaterra de Magos;
 
-d.9) Prédio de habitação da família Lapa - Rua do Almirante Cândido dos Reis, 36 a 38, Salvaterra de Magos;
+d.9) Prédio de habitação da família Lapa - Rua [morada] a 38, Salvaterra de Magos;
 
-d.10) Prédio de habitação da família Roquete, século XVIII - Avenida de António Ferreira Roquete, 12, e portão na Rua de Humberto Delegado, 97, Salvaterra de Magos;
+d.10) Prédio de habitação da família Roquete, século XVIII - Avenida [morada], e portão na Rua [morada], Salvaterra de Magos;
 
-d.11) Prédio de habitação da família Freire - Travessa de João Gomes, 204, Salvaterra de Magos;
+d.11) Prédio de habitação da família Freire - Travessa [morada], Salvaterra de Magos;
 
-d.12) Correnteza de prédios, constituindo a frente nascente da Praça da República, 10 a 22, e a frente sul da mesma Praça, anexa à Capela Real, 24, Salvaterra de Magos;
+d.12) Correnteza de prédios, constituindo a frente nascente da Praça [morada] a 22, e a frente sul da mesma Praça, anexa à Capela Real, 24, Salvaterra de Magos;
 
 d.13) Correnteza de prédios, armazéns e adega, constituindo parte das frentes nascente e poente da EN 118-2 - entre a Rua do Hospital e o Largo dos Combatentes, Salvaterra de Magos;
 
@@ -3743,7 +3745,7 @@ d.28) Prédio de habitação com azulejos, século XX - frente à Rua de 5 de Ou
 
 d.29) Prédio de habitação com azulejos, séculos XIX-XX - Rua do Infante D. Henrique, Muge;
 
-d.30) Ponte de ferro Rainha D. Amélia da via férrea sobre o rio Tejo, Muge - sem prejuízo da sua utilização como espaço-canal de infraestrutura de transporte;
+d.30) Ponte de ferro Rainha [nome] da via férrea sobre o rio Tejo, Muge - sem prejuízo da sua utilização como espaço-canal de infraestrutura de transporte;
 
 d.31) Ponte de ferro da EN 118 sobre a ribeira de Muge - Muge;
 
@@ -3869,13 +3871,13 @@ Quinta do Mouchão do Escaroupim (silo);
 
 Belo (depósito de água elevado);
 
-Silva Moço (depósito de água elevado);
+[nome] (depósito de água elevado);
 
 Quinta de São Pedro (depósito de água elevado);
 
 Marinhais (chaminé);
 
-António Carreira (depósito de água elevado);
+[nome] (depósito de água elevado);
 
 Ramalhais;
 
@@ -3887,7 +3889,7 @@ Glória;
 
 Guizo;
 
-Maria Esteveira;
+[nome];
 
 Pinheirocas;
 
@@ -3915,7 +3917,7 @@ Sardinha;
 
 Mirante (casa);
 
-Moita Linda;
+[nome];
 
 Estanqueiro (igreja);
 

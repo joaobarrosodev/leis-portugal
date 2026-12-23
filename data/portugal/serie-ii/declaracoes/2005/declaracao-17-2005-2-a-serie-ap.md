@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 17/2005 (2.ª série) - AP
 
-Declaração n.º 17/2005 (2.ª série) - AP. - Por ter sido publicado no Diário da República, 2.ª série, n.º 120, apêndice n.º 87/2005, de 24 de Junho, p. 31, a nomeação para o quadro de zona pedagógica de Vila Real do professor do 8.º A Grupo (código 20), António João Guimarães Matos, afecto à Escola Secundária de Valpaços (403131), para o ano escolar 2002/2003, anula-se a referida nomeação publicada no Diário da República, 2.ª série, n.º 120, apêndice n.º 87/2005, de 24 de Junho de 2005.
+Declaração n.º 17/2005 (2.ª série) - AP. - Por ter sido publicado no Diário da República, 2.ª série, n.º 120, apêndice n.º 87/2005, de 24 de Junho, p. 31, a nomeação para o quadro de zona pedagógica de Vila Real do professor do 8.º A Grupo (código 20), [nome], afecto à Escola Secundária de Valpaços ([número]), para o ano escolar 2002/2003, anula-se a referida nomeação publicada no Diário da República, 2.ª série, n.º 120, apêndice n.º 87/2005, de 24 de Junho de 2005.
 
 5 de Agosto de 2005. - A Coordenadora, Ema Paula Morais Gonçalo.

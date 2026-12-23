@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2143/2001
 
-Deliberação n.º 2143/2001. - Delegações e subdelegações de competências. - Ao abrigo do n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, e do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo e no uso da faculdade conferida pelo despacho n.º 20 711/2001, de 11 de Setembro do Secretário de Estado da Saúde, publicado no Diário da República, 2.ª série, n.º 230, de 3 de Outubro de 2001, o conselho de administração delega e subdelega na administradora-delegada Dr.ª Maria de Aires Mendes de Aleluia, com possibilidade de subdelegação, a competência para a prática dos seguintes actos:
+Deliberação n.º 2143/2001. - Delegações e subdelegações de competências. - Ao abrigo do n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, e do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo e no uso da faculdade conferida pelo despacho n.º 20 711/2001, de 11 de Setembro do Secretário de Estado da Saúde, publicado no Diário da República, 2.ª série, n.º 230, de 3 de Outubro de 2001, o conselho de administração delega e subdelega na administradora-delegada Dr.ª [nome], com possibilidade de subdelegação, a competência para a prática dos seguintes actos:
 
 1 - Por delegação:
 

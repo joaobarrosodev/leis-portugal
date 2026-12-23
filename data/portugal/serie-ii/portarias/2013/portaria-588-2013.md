@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1965978:por
 title: Portaria n.º 588/2013
 short_title: null
-summary: Nomeia o 22086, capitão-de-fragata da classe de Marinha Diogo Falcão Trigoso Vieira Branco, para o cargo de capitão
-  do Porto da Horta e de Santa Cruz das Flores
+summary: Nomeia o [número], capitão-de-fragata da classe de Marinha [nome], para o cargo de capitão do Porto da Horta e de
+  Santa Cruz das Flores
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 588/2013
 
-Manda o Almirante Autoridade Marítima Nacional, nomear o 22086 Capitão-de-fragata da classe de Marinha Diogo Falcão Trigoso Vieira Branco para o cargo de capitão do Porto da Horta e de Santa Cruz das Flores, em substituição do 22684 Capitão-de-fragata da classe de Marinha Jorge Miguel Zambujal Chícharo, que fica exonerado dos referidos cargos pela presente portaria na data em que o oficial agora nomeado assuma funções.
+Manda o Almirante Autoridade Marítima Nacional, nomear o [número] Capitão-de-fragata da classe de Marinha [nome] para o cargo de capitão do Porto da Horta e de Santa Cruz das Flores, em substituição do [número] Capitão-de-fragata da classe de Marinha [nome], que fica exonerado dos referidos cargos pela presente portaria na data em que o oficial agora nomeado assuma funções.
 
 21-08-2013. - O Almirante Autoridade Marítima Nacional, José Carlos Torrado Saldanha Lopes, almirante.
 

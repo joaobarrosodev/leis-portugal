@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:205103238:por
 title: Regulamento n.º 1187/2022
 short_title: null
-summary: Aprova o Regulamento Interno do Centro de Arte Alberto Carneiro
+summary: Aprova o Regulamento Interno do Centro de Arte [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,39 +114,39 @@ validation:
 
 # Regulamento n.º 1187/2022
 
-Regulamento Interno do Centro de Arte Alberto Carneiro
+Regulamento Interno do Centro de Arte [nome]
 
-Alberto Manuel Martins da Costa, presidente da câmara municipal de Santo Tirso, torna público que a câmara municipal, em reunião de 7 de dezembro de 2022 (item 6), aprovou o Regulamento Interno do Centro de Arte Alberto Carneiro, que a seguir se publica.
+Alberto Manuel Martins da Costa, presidente da câmara municipal de Santo Tirso, torna público que a câmara municipal, em reunião de 7 de dezembro de 2022 (item 6), aprovou o Regulamento Interno do Centro de Arte [nome], que a seguir se publica.
 
 13 de dezembro de 2022. - O Presidente, Alberto Costa.
 
-Regulamento Interno do Centro de Arte Alberto Carneiro
+Regulamento Interno do Centro de Arte [nome]
 
 Preâmbulo
 
-O Centro de Arte Alberto Carneiro (CAAC), inaugurado a 27 de novembro de 2021, surge na sequência de uma longa e estreita relação entre o escultor e a cidade de Santo Tirso, que teve início com na instalação de duas esculturas no espaço público, em 1990, e da sua posterior ideia de criação de um museu ao ar livre, o que o tornou um dos grandes impulsionadores do projeto do Museu Internacional de Escultura Contemporânea.
+O Centro de Arte [nome] (CAAC), inaugurado a 27 de novembro de 2021, surge na sequência de uma longa e estreita relação entre o escultor e a cidade de Santo Tirso, que teve início com na instalação de duas esculturas no espaço público, em 1990, e da sua posterior ideia de criação de um museu ao ar livre, o que o tornou um dos grandes impulsionadores do projeto do Museu Internacional de Escultura Contemporânea.
 
-No seguimento da exposição antológica "Alberto Carneiro. Esculturas e Desenhos - 1963-2015" realizada na Fábrica Santo Thyrso, no ano de 2015, Alberto Carneiro anunciou a sua intenção de doar à Câmara Municipal de Santo Tirso sessenta obras de sua autoria, entre as quais cinquenta desenhos e dez esculturas. Foi, a partir desse momento, que se começaram a desenhar as primeiras linhas do que atualmente se concretiza como Centro de Arte Alberto Carneiro, edifício especificamente criado para albergar o espólio doado, assumindo-se como espaço de divulgação do seu legado artístico. A este acervo acresce, ainda, a biblioteca do autor, também doada à Câmara Municipal, e que se encontra disponível para consulta e investigação, bem como a sua restante obra, que através de um acordo com os seus herdeiros, se deposita no CAAC, em regime de comodato.
+No seguimento da exposição antológica "[nome]. Esculturas e Desenhos - 1963-2015" realizada na Fábrica Santo Thyrso, no ano de 2015, [nome] anunciou a sua intenção de doar à Câmara Municipal de Santo Tirso sessenta obras de sua autoria, entre as quais cinquenta desenhos e dez esculturas. Foi, a partir desse momento, que se começaram a desenhar as primeiras linhas do que atualmente se concretiza como Centro de Arte [nome], edifício especificamente criado para albergar o espólio doado, assumindo-se como espaço de divulgação do seu legado artístico. A este acervo acresce, ainda, a biblioteca do autor, também doada à Câmara Municipal, e que se encontra disponível para consulta e investigação, bem como a sua restante obra, que através de um acordo com os seus herdeiros, se deposita no CAAC, em regime de comodato.
 
-O local escolhido para a implantação do Centro de Arte Alberto Carneiro foi um edifício industrial pertencente à antiga Fábrica de Fiação e Tecidos de Santo Tirso. Trata-se de um edifício de planta retangular, com aproximadamente 1100m2, composto por um piso térreo e uma área de cave. São áreas nucleares do projeto a área expositiva, na sua vertente permanente e temporária, bem como a instalação de um centro de documentação (acervo documental, bibliográfico, digital, etc.), e de áreas destinadas a receção e loja, atividade administrativa e de apoio logístico à montagem de exposições, bem como espaços destinados às reservas gerais, especialmente dotados de ambiente controlado (humidade, luz, temperatura), sanitários, e áreas técnicas, inerentes aos diversos sistemas de apoio ao seu funcionamento. Embora a volumetria do edifício não tenha sido alterada, este foi, todavia, integralmente provido de novas infraestruturas, cumprindo elevados padrões acústicos e térmicos.
+O local escolhido para a implantação do Centro de Arte [nome] foi um edifício industrial pertencente à antiga Fábrica de Fiação e Tecidos de Santo Tirso. Trata-se de um edifício de planta retangular, com aproximadamente 1100m2, composto por um piso térreo e uma área de cave. São áreas nucleares do projeto a área expositiva, na sua vertente permanente e temporária, bem como a instalação de um centro de documentação (acervo documental, bibliográfico, digital, etc.), e de áreas destinadas a receção e loja, atividade administrativa e de apoio logístico à montagem de exposições, bem como espaços destinados às reservas gerais, especialmente dotados de ambiente controlado (humidade, luz, temperatura), sanitários, e áreas técnicas, inerentes aos diversos sistemas de apoio ao seu funcionamento. Embora a volumetria do edifício não tenha sido alterada, este foi, todavia, integralmente provido de novas infraestruturas, cumprindo elevados padrões acústicos e térmicos.
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Coleções
 
-1 - O acervo do Centro de Arte Alberto Carneiro é composto pelas obras do escultor, nos seguintes termos:
+1 - O acervo do Centro de Arte [nome] é composto pelas obras do escultor, nos seguintes termos:
 
 a) Coleção permanente - dez esculturas e cinquenta desenhos doados pelo escultor à Câmara Municipal de Santo Tirso, que compõem o acervo permanente do CAAC;
 
-b) Coleção em depósito - obras da autoria do escultor, da propriedade dos seus herdeiros, Cláudio Carneiro e Catarina Rosendo, em depósito no CAAC, em regime de comodato, que podem ser utilizadas pela instituição para realizar exposições/itinerâncias e outras iniciativas.
+b) Coleção em depósito - obras da autoria do escultor, da propriedade dos seus herdeiros, [nome], em depósito no CAAC, em regime de comodato, que podem ser utilizadas pela instituição para realizar exposições/itinerâncias e outras iniciativas.
 
 2 - Faz ainda parte do acervo do CAAC, a Biblioteca Particular do artista, com mais de sete mil livros e revistas da especialidade.
 
 ###### Artigo 2.º — Localização
 
-1 - O Centro de Arte Alberto Carneiro localiza-se na Fábrica Santo Thyrso, situada na Avenida da Fábrica de Santo Tirso 88, 4780-257 Santo Tirso;
+1 - O Centro de Arte [nome] localiza-se na Fábrica Santo Thyrso, situada na Avenida da Fábrica de Santo Tirso 88, 4780-257 Santo Tirso;
 
-2 - Tel. 252 830 410;
+2 - Tel. [número];
 
 3 - E-mail - museus@cm-stirso.pt;
 
@@ -152,11 +154,11 @@ b) Coleção em depósito - obras da autoria do escultor, da propriedade dos seu
 
 ###### Artigo 3.º — Enquadramento orgânico
 
-O Centro de Arte Alberto Carneiro integra a Divisão de Património Cultural e Museus do Departamento de Desenvolvimento Económico, Emprego e Cultura da Câmara Municipal de Santo Tirso.
+O Centro de Arte [nome] integra a Divisão de Património Cultural e Museus do Departamento de Desenvolvimento Económico, Emprego e Cultura da Câmara Municipal de Santo Tirso.
 
 ###### Artigo 4.º — Vocação
 
-1 - O Centro de Arte Alberto Carneiro tem como principais vocações:
+1 - O Centro de Arte [nome] tem como principais vocações:
 
 a) Salvaguarda, preservação, investigação e divulgação da arte contemporânea, enquadrado numa estratégia que tem por princípio fundamental o desenvolvimento sustentável, a criatividade e a produção de conhecimento, cuja missão consiste em sensibilizar o público para a expressão artística;
 
@@ -168,11 +170,11 @@ d) Criar uma relação de proximidade com a comunidade através da implementaç�
 
 ###### Artigo 5.º — Objetivos
 
-1 - São objetivos do Centro de Arte Alberto Carneiro:
+1 - São objetivos do Centro de Arte [nome]:
 
-a) Gerir e divulgar o acervo do escultor Alberto Carneiro;
+a) Gerir e divulgar o acervo do escultor [nome];
 
-b) Disponibilizar os testemunhos da atividade artística de Alberto Carneiro à população em geral e, em particular, às comunidades científica e educativa;
+b) Disponibilizar os testemunhos da atividade artística de [nome] à população em geral e, em particular, às comunidades científica e educativa;
 
 c) Assumir-se como uma referência nacional no panorama das artes contemporâneas e na reinterpretação da memória dos acervos artísticos, preservando o seu valor simbólico e documental, interpretando a necessidade de se apresentar de forma reforçada, regenerada e prospetiva, através de uma ação de articulação e convergência de princípios entre a cidade, os cidadãos e a arte;
 
@@ -222,7 +224,7 @@ A política de incorporação do CAAC consta no documento anexo ao presente regu
 
 No âmbito da investigação e estudo das coleções considera-se a investigação interna e a externa.
 
-1 - Investigação interna - Tendo em consideração que o acervo do CAAC é constituído essencialmente por bens artísticos da autoria do escultor Alberto Carneiro e que tem como vocação promover e divulgar o património artístico do escultor e da cidade, entende-se que as principais linhas de investigação a desenvolver pelos técnicos do CAAC devam ser as que diretamente se relacionam com as suas coleções e as ações necessárias para apoiar a sua salvaguarda, conservação e divulgação.
+1 - Investigação interna - Tendo em consideração que o acervo do CAAC é constituído essencialmente por bens artísticos da autoria do escultor [nome] e que tem como vocação promover e divulgar o património artístico do escultor e da cidade, entende-se que as principais linhas de investigação a desenvolver pelos técnicos do CAAC devam ser as que diretamente se relacionam com as suas coleções e as ações necessárias para apoiar a sua salvaguarda, conservação e divulgação.
 
 2 - Investigação externa - O CAAC encontra-se disponível a colaborar com investigadores externos à instituição, dentro das limitações de pessoal e espaços a que está sujeito. Aos investigadores, - quer a nível particular ou enquadrados em instituições de caráter público ou privado - ser-lhes-á facultado o acesso às coleções e à documentação inerente a estas, sempre na estrita observância e cumprimento dos direitos de autor e princípios éticos relativos ao tratamento e estudo de obras de arte.
 
@@ -250,7 +252,7 @@ No âmbito da investigação e estudo das coleções considera-se a investigaç�
 
 ###### Artigo 13.º — Horário
 
-1 - O Centro de Arte Alberto Carneiro está aberto ao público no seguinte horário:
+1 - O Centro de Arte [nome] está aberto ao público no seguinte horário:
 
 Segunda a sexta: 09:00h - 17:30h
 
@@ -314,7 +316,7 @@ b) No caso das fotografias ou gravações de som e de imagens de espetáculos, g
 
 ###### Artigo 19.º — Acesso às reservas
 
-1 - O Centro de Arte Alberto Carneiro é um espaço público, pelo que as peças à sua guarda em reserva encontram-se disponíveis aos investigadores, mediantes os seguintes critérios:
+1 - O Centro de Arte [nome] é um espaço público, pelo que as peças à sua guarda em reserva encontram-se disponíveis aos investigadores, mediantes os seguintes critérios:
 
 a) O acesso dos investigadores às peças em contexto de reserva pode ser autorizado mediante solicitação fundamentada, apresentada ao responsável em funções e devidamente autorizada, na qual deverá constar a identificação do investigador e a instituição no qual se enquadra, quais as peças e documentos a consultar e qual a finalidade a que se destina a investigação;
 
@@ -326,7 +328,7 @@ a) O mau estado de conservação das peças;
 
 b) Necessidades especiais de conservação das peças que impeçam o seu manuseamento;
 
-###### Artigo 20.º — Acesso à documentação e Biblioteca Particular de Alberto Carneiro
+###### Artigo 20.º — Acesso à documentação e Biblioteca Particular de [nome]
 
 1 - O CAAC é um espaço público, pelo que a informação relativa às peças à sua guarda é considerada de uso público.
 
@@ -364,7 +366,7 @@ f) Período de tempo e horários de utilização.
 
 1 - O CAAC encontra-se instalado num edifício construído para o efeito, dividido de acordo com os seguintes espaços: três espaços expositivos onde se encontra atualmente instalada a exposição permanente das obras doadas; receção/loja; sala de reuniões; serviços administrativos; auditório; reservas; instalações sanitárias; e área técnica.
 
-2 - A atividade expositiva do CAAC incide sobretudo sobre a temática da arte contemporânea, com principal enfoque na obra do escultor Alberto Carneiro.
+2 - A atividade expositiva do CAAC incide sobretudo sobre a temática da arte contemporânea, com principal enfoque na obra do escultor [nome].
 
 ###### Artigo 23.º — Difusão de acervos
 
@@ -392,7 +394,7 @@ e) A realização de filmagens ou de gravações em vídeo, do CAAC ou das expos
 
 1 - O CAAC dispõe de um Serviço Educativo cujo objetivo consiste em dinamizar as atividades desenvolvidas pela instituição, promovendo assim a sua interação com os diferentes públicos.
 
-2 - São disponibilizadas regularmente visitas orientadas, direcionadas para o acervo artístico de Alberto Carneiro ou para as exposições temporárias a decorrer no momento.
+2 - São disponibilizadas regularmente visitas orientadas, direcionadas para o acervo artístico de [nome] ou para as exposições temporárias a decorrer no momento.
 
 3 - São realizadas atividades lúdico-pedagógicas em consonância com a programação e temáticas específicas, a calendarizar anualmente, que poderão ser adaptadas às necessidades específicas de um grupo escolar ou outro, mediante solicitação prévia.
 
@@ -442,33 +444,33 @@ O presente Regulamento entra em vigor no dia seguinte ao da sua publicação no 
 
 Preâmbulo
 
-A política de incorporação do Centro de Arte Alberto Carneiro justifica-se e enquadra-se no espírito das disposições definidas no capítulo I do seu Regulamento Interno.
+A política de incorporação do Centro de Arte [nome] justifica-se e enquadra-se no espírito das disposições definidas no capítulo I do seu Regulamento Interno.
 
 ### CAPÍTULO I — As coleções e a política de incorporação
 
 ###### Artigo 1.º — Coleções
 
-1 - O acervo do Centro de Arte Alberto Carneiro é composto pelas obras do escultor, nos seguintes termos:
+1 - O acervo do Centro de Arte [nome] é composto pelas obras do escultor, nos seguintes termos:
 
 a) Coleção permanente - dez esculturas e cinquenta desenhos doados pelo escultor à Câmara Municipal de Santo Tirso, que compõem o acervo permanente do CAAC;
 
-b) Coleção em depósito - obras da autoria do escultor, da propriedade dos seus herdeiros, Cláudio Carneiro e Catarina Rosendo, em depósito no CAAC, em regime de comodato, que podem ser utilizadas pela instituição para realização de exposições/itinerâncias e outras iniciativas, com conhecimento e autorização dos proprietários.
+b) Coleção em depósito - obras da autoria do escultor, da propriedade dos seus herdeiros, [nome], em depósito no CAAC, em regime de comodato, que podem ser utilizadas pela instituição para realização de exposições/itinerâncias e outras iniciativas, com conhecimento e autorização dos proprietários.
 
 2 - Faz também parte do acervo do CAAC, a Biblioteca Particular do artista, com cerca de sete mil livros e revistas da especialidade.
 
 ###### Artigo 2.º — Historial da incorporação de coleções
 
-1 - O Centro de Arte Alberto Carneiro surgiu no seguimento da doação de sessenta obras do artista (dez esculturas e cinquenta desenhos) ao Município de Santo Tirso, em 2015.
+1 - O Centro de Arte [nome] surgiu no seguimento da doação de sessenta obras do artista (dez esculturas e cinquenta desenhos) ao Município de Santo Tirso, em 2015.
 
 2 - Foram incluídas, em 2021, as obras do artista da propriedade dos seus herdeiros, através de um contrato de depósito.
 
-3 - Em 2021 foi, igualmente, doada ao Centro de Arte Alberto Carneiro a Biblioteca Particular do artista.
+3 - Em 2021 foi, igualmente, doada ao Centro de Arte [nome] a Biblioteca Particular do artista.
 
 ###### Artigo 3.º — Justificação da atual política de incorporação
 
 1 - A atual política de incorporação do CAAC rege-se pelos princípios estipulados na Lei-Quadro dos Museus Portugueses, aprovada pela [Lei n.º 47/2004](https://diariodarepublica.pt/dr/detalhe/lei/47-2004-480516), de 19 de agosto.
 
-2 - O Centro de Arte Alberto Carneiro tem por objetivo a salvaguarda, conservação e divulgação das coleções que constituem o seu acervo, de acordo com a sua vocação e objetivos, descritos no art. 4.º e 5.º do seu Regulamento Interno.
+2 - O Centro de Arte [nome] tem por objetivo a salvaguarda, conservação e divulgação das coleções que constituem o seu acervo, de acordo com a sua vocação e objetivos, descritos no art. 4.º e 5.º do seu Regulamento Interno.
 
 ### CAPÍTULO II — Incorporação de peças
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1572063:por
 title: Deliberação n.º 1466/2013
 short_title: null
-summary: Cessação da nomeação como diretor-adjunto do Centro de Emprego do Alto Tâmega, do licenciado Jorge César Fernandes
-  da Silva
+summary: Cessação da nomeação como diretor-adjunto do Centro de Emprego do Alto Tâmega, do licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,13 +98,13 @@ validation:
 
 Considerando que:
 
-1 - O Técnico Superior do mapa de pessoal do Município de Barcelos, Jorge César Fernandes da Silva, foi nomeado, em regime de substituição, até à conclusão do respetivo procedimento concursal para recrutamento e provimento, para o exercício do cargo de Diretor Adjunto do Centro de Emprego do Alto Tâmega, da Delegação Regional do Norte, cargo de direção intermédia de 1.º grau, com efeitos a 15 de junho de 2013, nos termos do disposto no artigo 14.º, n.º 1 da Lei Orgânica do IEFP, IP, e no artigo 5.º, n.º 5 dos Estatutos do IEFP, IP, e do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), com a redação da [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD);
+1 - O Técnico Superior do mapa de pessoal do Município de Barcelos, [nome], foi nomeado, em regime de substituição, até à conclusão do respetivo procedimento concursal para recrutamento e provimento, para o exercício do cargo de Diretor Adjunto do Centro de Emprego do Alto Tâmega, da Delegação Regional do Norte, cargo de direção intermédia de 1.º grau, com efeitos a 15 de junho de 2013, nos termos do disposto no artigo 14.º, n.º 1 da Lei Orgânica do IEFP, IP, e no artigo 5.º, n.º 5 dos Estatutos do IEFP, IP, e do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), com a redação da [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD);
 
 2 - Dispõem os n.os 3 e 4 do artigo 27.º do EPD que a substituição cessa na data em que o titular retome funções ou passados 90 dias sobre a data da vacatura do lugar, salvo se estiver em curso procedimento tendente à nomeação de novo titular, ou a qualquer momento, por decisão da entidade competente ou a pedido do substituto, logo que deferido;
 
 3 - O trabalhador supramencionado requereu, a 19 de junho de 2013, a cessação da [Deliberação n.º 66/2013](https://diariodarepublica.pt/dr/detalhe/deliberacao/66-2013-3406161), por motivos supervenientes de força maior;
 
-Assim, nos termos previstos no n.º 4 do artigo 27.º do EPD, na sua reunião de 27 de junho de 2013, o Conselho Diretivo deliberou cessar a nomeação, como Diretor Adjunto do Centro de Emprego do Alto Tâmega, do trabalhador Jorge César Fernandes da Silva, com efeitos ao dia 19 de junho de 2013.
+Assim, nos termos previstos no n.º 4 do artigo 27.º do EPD, na sua reunião de 27 de junho de 2013, o Conselho Diretivo deliberou cessar a nomeação, como Diretor Adjunto do Centro de Emprego do Alto Tâmega, do trabalhador [nome], com efeitos ao dia 19 de junho de 2013.
 
 2013-07-03. - O Vogal do Conselho Diretivo, Francisco d'Aguiar.
 

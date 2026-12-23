@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Aviso (extrato) n.º 20230/2022
 
-Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual (LTFP), torna-se público que ao abrigo do artigo 99.º-A, da LTFP, por deliberação de Câmara, em reunião de 6 de setembro de 2021, foi autorizada a consolidação definitiva da mobilidade intercategorias, com efeitos imediatos, da trabalhadora Teresa Maria Jesus Albuquerque Quintino, da categoria de Assistente Técnica para a categoria de Coordenadora Técnica, com a remuneração mensal 1.163,82 (euro) (Mil cento e sessenta e três euros e oitenta e dois cêntimos), correspondente à posição remuneratória 1 e nível 14, da Tabela Remuneratória Única.
+Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual (LTFP), torna-se público que ao abrigo do artigo 99.º-A, da LTFP, por deliberação de Câmara, em reunião de 6 de setembro de 2021, foi autorizada a consolidação definitiva da mobilidade intercategorias, com efeitos imediatos, da trabalhadora [nome], da categoria de Assistente Técnica para a categoria de Coordenadora Técnica, com a remuneração mensal 1.163,82 (euro) (Mil cento e sessenta e três euros e oitenta e dois cêntimos), correspondente à posição remuneratória 1 e nível 14, da Tabela Remuneratória Única.
 
 6 de outubro de 2022. - O Presidente da Câmara, Jorge Manuel Alves de Faria.
 

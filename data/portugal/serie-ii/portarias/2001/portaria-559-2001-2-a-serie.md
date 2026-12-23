@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 559/2001 (2.ª série)
 
-Portaria n.º 559/2001 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, exonerar o primeiro-sargento QA (00946585) José Alberto Ferreira da Silva do cargo de guarda do Cemitério Português, em Richebourg l'Avoué, França, cargo para o qual fora nomeado pela portaria n.º 310/99, (2.ª série), de 3 de Março, dos Ministros dos Negócios Estrangeiros e da Defesa Nacional, publicada no Diário da República, 2.ª série, n.º 65, de 18 de Março de 1999, por não ter havido lugar à sua substituição.
+Portaria n.º 559/2001 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, exonerar o primeiro-sargento QA ([número]) [nome] do cargo de guarda do Cemitério Português, em Richebourg l'Avoué, França, cargo para o qual fora nomeado pela portaria n.º 310/99, (2.ª série), de 3 de Março, dos Ministros dos Negócios Estrangeiros e da Defesa Nacional, publicada no Diário da República, 2.ª série, n.º 65, de 18 de Março de 1999, por não ter havido lugar à sua substituição.
 
 A presente portaria produz efeitos a partir de 1 de Janeiro de 2001. (Isenta de visto do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,9 +116,9 @@ Neste sentido, é estabelecido o presente Acordo Coletivo de Entidade Empregador
 
 Município de Sabrosa, representado por José Manuel de Carvalho Marques, Presidente da Câmara Municipal de Sabrosa.
 
-Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins (STAL), com o Número de Identificação de Pessoa Coletiva (NIPC) 500912742, com sede na Rua D. Luís 1,20F, Lisboa, representado por Carlos Fernando Costa Martins e José Manuel Salgado Félix, na qualidade de membros da direção nacional do STAL e mandatários no uso das credenciais em anexo ao presente acordo do qual fazem parte integrante, emitidas em 4 de abril de 2014, por Francisco José dos Santos Braz, na qualidade de Presidente do STAL e António Augusto Pires da Conceição, na qualidade de Tesoureiro do STAL;
+Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins (STAL), com o Número de Identificação de Pessoa Coletiva (NIPC) [número], com sede na [morada] por [nome], na qualidade de membros da direção nacional do STAL e mandatários no uso das credenciais em anexo ao presente acordo do qual fazem parte integrante, emitidas em 4 de abril de 2014, por [nome], na qualidade de Presidente do [nome], na qualidade de Tesoureiro do STAL;
 
-Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos (SINTAP) com o Número de Identificação de Pessoa Coletiva (NIPC) 501094644, com sede na Rua Damasceno Monteiro, 114, 1170-113 Lisboa, representado por Fernando Gonçalves Fraga, na qualidade de membro do secretariado nacional do SINTAP e mandatário, no uso da credencial em anexo ao presente acordo do qual faz parte integrante, emitida em 14 de abril de 2014, por José Joaquim Abraão, na qualidade de Secretário-geral do SINTAP, e por Mário Henriques do Santos, na qualidade de Secretário Nacional do SINTAP.
+Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos (SINTAP) com o Número de Identificação de Pessoa Coletiva (NIPC) [número], com sede na [morada] por [nome], na qualidade de membro do secretariado nacional do SINTAP e mandatário, no uso da credencial em anexo ao presente acordo do qual faz parte integrante, emitida em 14 de abril de 2014, por [nome], na qualidade de Secretário-geral do SINTAP, e por [nome], na qualidade de Secretário Nacional do SINTAP.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -456,13 +458,13 @@ Pelas Associações Sindicais:
 
 Pelo Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins (STAL):
 
-Carlos Fernandes Costa Martins, na qualidade de membro da direção nacional do STAL e mandatário.
+[nome], na qualidade de membro da direção nacional do STAL e mandatário.
 
-José Manuel Salgado Félix, na qualidade de membro da direção nacional do STAL e mandatário.
+[nome], na qualidade de membro da direção nacional do STAL e mandatário.
 
 Pelo Sindicato dos Trabalhadores da Administração Pública e de Entidades com fins Públicos (SINTAP):
 
-Fernando Gonçalves Fraga, na qualidade de membro do secretariado nacional do SINTAP e mandatário.
+[nome], na qualidade de membro do secretariado nacional do SINTAP e mandatário.
 
 Depositado em 04 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 202/2015, a fl. 61 do livro n.º 1.
 

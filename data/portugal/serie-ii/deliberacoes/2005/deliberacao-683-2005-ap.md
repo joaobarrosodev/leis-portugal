@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 683/2005 - AP. - Por deliberação do conselho de administração de 4 de Fevereiro de 2005:
 
-Dr.ª Maria da Graça Cameira Moura Batista, chefe de serviço de medicina física e reabilitação do quadro deste Hospital - autorizada a comissão de serviço, a partir da data do despacho, como adjunta do director clínico.
+Dr.ª [nome], chefe de serviço de medicina física e reabilitação do quadro deste Hospital - autorizada a comissão de serviço, a partir da data do despacho, como adjunta do director clínico.
 
-Dr. Jorge Manuel Alves Nunes Costa, assistente graduado de cirurgia geral do quadro deste Hospital - autorizada a comissão de serviço, a partir da data do despacho, como adjunto do director clínico.
+Dr. [nome], assistente graduado de cirurgia geral do quadro deste Hospital - autorizada a comissão de serviço, a partir da data do despacho, como adjunto do director clínico.
 
-Dr. Francisco António Taveira Ferreira, chefe de serviço de cirurgia geral do quadro deste Hospital - autorizada a comissão de serviço, a partir da data do despacho, como adjunto do director clínico.
+Dr. [nome], chefe de serviço de cirurgia geral do quadro deste Hospital - autorizada a comissão de serviço, a partir da data do despacho, como adjunto do director clínico.
 
 9 de Fevereiro de 2005. - O Presidente do Conselho de Administração, (Assinatura ilegível.)

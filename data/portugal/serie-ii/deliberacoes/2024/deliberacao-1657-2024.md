@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Maria José Raposo Espanhol de Brito, Enfermeira Especialista Saúde Materna e Obstetrícia exercendo funções no serviço de formação, acumulando funções no Instituto Politécnico Beja - Escola Superior de Saúde.
+[nome], Enfermeira Especialista Saúde Materna e Obstetrícia exercendo funções no serviço de formação, acumulando funções no Instituto Politécnico Beja - Escola Superior de Saúde.
 
-Paula Cristina Rodrigues Jesus, Enfermeira Especialista exercendo funções no serviço de ortopedia, funções no Instituto Politécnico Beja - Escola Superior de Saúde.
+[nome], Enfermeira Especialista exercendo funções no serviço de ortopedia, funções no Instituto Politécnico Beja - Escola Superior de Saúde.
 
-Nádia Sofia Romana Brito, Médica Interna de Medicina Geral e Familiar exercendo funções no serviço USF Alfa Beja, acumulando funções no Centro de Apoio a idosos de Moreanes.
+[nome], Médica Interna de Medicina Geral e Familiar exercendo funções no serviço USF Alfa Beja, acumulando funções no Centro de Apoio a idosos de Moreanes.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:940448989:por
 title: Deliberação n.º 1308/2025
 short_title: null
-summary: Designação da licenciada Rosa Antónia Canelas Mendes Banha para o cargo de direção intermédia de 2.º grau ― chefe
-  da Divisão de Recursos Humanos e Formação, da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., em
-  regime de comissão de serviço.
+summary: Designação da licenciada [nome] para o cargo de direção intermédia de 2.º grau ― chefe da Divisão de Recursos Humanos
+  e Formação, da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., em regime de comissão de serviço.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +107,7 @@ validation:
 
 De acordo com as disposições vertidas nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual, foi tornado público, através do [Aviso n.º 8137/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/8137-2025-912534762), no Diário da República, 2.ª série, n.º 61, de 27 de março, da oferta de emprego OE202503/1000, na Bolsa de Emprego Público, e de aviso no jornal Público, de 28/03/2025, o procedimento concursal destinado à seleção e provimento, em regime de comissão de serviço, do cargo de direção intermédia de 2.º grau - Chefe de Divisão de Recursos Humanos e Formação, unidade orgânica flexível a que se refere o ponto 9.2 da [Deliberação n.º 155/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/155-2024-839655132), publicada no Diário da República, 2.ª série, n.º 21, de 30 de janeiro.
 
-Concluído o referido procedimento concursal, e atenta a proposta fundamentada de designação, elaborada pelo respetivo Júri, o Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., considerando integralmente cumpridos os requisitos legalmente exigidos, deliberou, por unanimidade, em reunião ordinária de 17/09/2025, no exercício dos poderes que lhe são conferidos pela alínea f) do n.º 1 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e ao abrigo do disposto no n.º 9 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, nas suas atuais redações, designar a licenciada Rosa Antónia Canelas Mendes Banha, para exercer, em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo, o cargo de direção intermédia de 2.º grau - Chefe de Divisão de Recursos Humanos e Formação, da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., com efeitos a 1 de outubro de 2025.
+Concluído o referido procedimento concursal, e atenta a proposta fundamentada de designação, elaborada pelo respetivo Júri, o Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., considerando integralmente cumpridos os requisitos legalmente exigidos, deliberou, por unanimidade, em reunião ordinária de 17/09/2025, no exercício dos poderes que lhe são conferidos pela alínea f) do n.º 1 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e ao abrigo do disposto no n.º 9 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, nas suas atuais redações, designar a licenciada [nome], para exercer, em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo, o cargo de direção intermédia de 2.º grau - Chefe de Divisão de Recursos Humanos e Formação, da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., com efeitos a 1 de outubro de 2025.
 
 A designada possui perfil, experiência e conhecimentos adequados à prossecução das competências e objetivos da unidade orgânica, conforme resulta da respetiva nota curricular, anexa à presente deliberação, e é dotada de competência técnica e aptidão para o exercício de funções de direção, coordenação e controlo.
 
@@ -116,32 +117,6 @@ Pode ser exercida a opção prevista no n.º 3 do artigo 31.º da [Lei n.º 2/20
 
 Nota curricular
 
-Nome: Rosa Antónia Canelas Mendes Banha.
-
-Habilitações Académicas: Licenciatura em Economia, pela Universidade de Évora (1992).
-
-Experiência Profissional:
-
-Iniciou o exercício de funções públicas na ex-Direção Regional do Ambiente e dos Recursos Naturais do Alentejo, em maio de 1995, integrada na carreira de técnico superior, exercendo, entre outras, as funções de controle financeiro dos orçamentos de funcionamento e PIDDAC deste organismo, bem como de organização e sistematização de procedimentos internos no âmbito da contratação pública, sendo ainda responsável pela elaboração de documentos estratégicos, como o Plano e o Relatório de Atividades e o Balanço Social. Neste período foi ainda coordenadora do «Projeto para a Melhoria da Qualidade dos Serviços», orientou diversos estágios profissionais e representou a organização junto de comissões de caráter regional (Unidade de Gestão do Programa AVNA e Redes Regionais de Emprego). A atividade desenvolvida neste período foi objeto de Louvor, publicado no Diário da República, 2.ª série, n.º 123, de 28/05/1998;
-
-Nomeada em maio de 1999, na sequência de concurso, por urgente conveniência de serviço para o lugar de Chefe de Repartição Administrativa e Financeira da então Direção Regional do Ambiente - Alentejo, integrando, por inerência do cargo, o Conselho Administrativo desta organização entre junho de 1999 e fevereiro de 2001. Cessou estas funções em 17/04/2001, por força da reorganização do serviço operada pela publicação da Lei Orgânica das Direções Regionais do Ambiente e do Ordenamento do Território;
-
-Entre abril de 2001 e abril de 2007, desempenhou o cargo de Chefe de Divisão de Gestão Financeira e Patrimonial da ex-Direção Regional do Ambiente e do Ordenamento do Território do Alentejo, passando a partir de 11 de dezembro de 2003, no âmbito do processo de fusão da ex-CCRA com a ex-DRAOT, apenas a ser responsável pela coordenação da área de Gestão de Património, Aprovisionamento e Apoio Geral, mantendo a sua nomeação de origem, funções que desempenhou até 30/04/2007;
-
-Entre 07/05/2007 e 27/03/2008, exerceu, em regime de substituição, o cargo de Chefe de Divisão de Gestão de Recursos Humanos e Apoio Geral, da CCDR Alentejo;
-
-Entre 28/03/2008 e 11/07/2012 desempenhou o cargo de Diretora de Serviços de Comunicação e Gestão Administrativa e Financeira, em regime de comissão de serviço, tendo cessado funções dirigentes e regressado à situação de origem na carreira técnica superior a partir de 12 de julho de 2012. Durante o exercício deste cargo foi responsável pela gestão dos recursos humanos, financeiros, patrimoniais e pelas funções relacionadas com os serviços de aprovisionamento e de suporte;
-
-Entre 12/07/2012 e 07/01/2018, exerceu funções inerentes à carreira de técnico superior, na CCDR Alentejo, com especial relevo para as desenvolvidas no âmbito da Direção de Serviços de Desenvolvimento Regional, onde colaborou no processo de preparação e implementação do Portugal 2020, evidenciando-se o seu contributo para a elaboração do Programa Operacional Regional do Alentejo «ALENTEJO 2020», bem como o acompanhamento e a monitorização da estratégia de desenvolvimento regional e da Estratégia Regional de Especialização Inteligente do Alentejo neste período de programação;
-
-Entre 08/01/2018 e 31/12/2023, exerceu, em regime de substituição, o cargo de Chefe de Divisão de Recursos Humanos e Administração Geral, da CCDR Alentejo;
-
-Desde 01/01/2024, exerce, em regime de substituição, o cargo de Chefe de Divisão de Recursos Humanos e Formação, da CCDR Alentejo, I. P.
-
-Formação Profissional mais relevante:
-
-Frequência, com aproveitamento, em outubro de 2005, do Seminário de Alta Direção, previsto no Estatuto do Pessoal Dirigente como formação específica requerida para o exercício de cargos Dirigentes;
-
-Frequência de inúmeras ações de formação/sensibilização, encontros e seminários nas áreas de gestão administrativa, financeira, de recursos humanos, arquivo e gestão e classificação documental, salientando-se: «Ação de formação PRH Recursos Humanos» (Quidgest, 2021); «Ação de formação PVE Processamento Salarial» (Quidgest, 2021); «Ação de formação PAR Parametrizações e Administração de Sistema» (Quidgest, 2021); «1.º Encontro Nacional da Comunidade de Utilizadores da Plataforma CLAV» (DGLAB, 2022); «Ação Regulamento Geral de Proteção de Dados», (CCDR Alentejo, I. P., 2023); «Ação Cibersegurança/awareness» (PWC, 2023); «Ação MICROSOFT 365», (INETUM, 2023); «Práticas de gestão de pessoas na AP: PF3 M2 | Formas de recru. de trab. na AP - Mobilidade, proce. concursal, cedência inter. público, concursos dirig.», (INA, I. P., 2024); «O novo SIADAP - com as alterações introduzidas pelo [Decreto-Lei n.º 12/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2024-836437684)» (IGAP, 2025).
+[…]
 
 319659182

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -369,7 +371,7 @@ Por último, torna público que o presente Regulamento de Apoio à Esterilizaç�
 
 Para constar, publica-se o presente documento e outros de igual teor, que vão ser afixados nos lugares públicos do estilo.
 
-E eu, Paula Cristina Pinheiro Vasconcelos Mateus, Chefe na Divisão Administrativa Geral da Câmara Municipal de Valença o subscrevi.
+E eu, [nome], Chefe na Divisão Administrativa Geral da Câmara Municipal de Valença o subscrevi.
 
 6 de outubro de 2023. - O Presidente da Câmara, José Manuel Vaz Carpinteira.
 

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -395,6 +397,6 @@ Aprovado pelo Conselho Pedagógico em 8 de julho de 2016.
 
 Homologado pelo Presidente do ISCSP em 28 de julho de 2016.
 
-28 de julho de 2016. - O Presidente, Prof. Cat. Manuel Meirinho.
+28 de julho de 2016. - O Presidente, Prof. Cat. [nome].
 
 209790133

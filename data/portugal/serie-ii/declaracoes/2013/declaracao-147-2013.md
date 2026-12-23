@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 147/2013
 
-Por despacho de S. Ex.ª o Ministro da Administração Interna, de 14 de maio de 2013, foi aplicada a pena disciplinar de 40 dias de suspensão, nos termos das disposições conjugadas dos arts. 27.º al. c), 30.º, 39.º e 41.º, n.os 1 e 2, al. b), ao Guarda n.º 2040234 - Flávio Manuel Mostardinho Barros, do Comando Territorial de Setúbal da Guarda Nacional Republicana. (Declaração é feita nos termos dos artigos 36.º, n.º 2, e 106.º, n.º 4, ambos do RDGNR - [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620) de 1 de setembro.)
+Por despacho de S. Ex.ª o Ministro da Administração Interna, de 14 de maio de 2013, foi aplicada a pena disciplinar de 40 dias de suspensão, nos termos das disposições conjugadas dos arts. 27.º al. c), 30.º, 39.º e 41.º, n.os 1 e 2, al. b), ao Guarda n.º [número] - [nome], do Comando Territorial de Setúbal da Guarda Nacional Republicana. (Declaração é feita nos termos dos artigos 36.º, n.º 2, e 106.º, n.º 4, ambos do RDGNR - [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620) de 1 de setembro.)
 
 4 de junho de 2013. - O Diretor de Justiça e Disciplina, José Fernando Magalhães Gaspar, coronel.
 

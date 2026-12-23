@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ O [Decreto-Lei n.º 16/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei
 
 Neste âmbito, foram desenvolvidos procedimentos pré-contratuais de concurso público para a contratação das empreitadas de dragagens de «Manutenção na barra, canal de acesso e porto da Póvoa do Varzim», «Manutenção no portinho de Vila Praia de Âncora» e «Manutenção no núcleo de recreio de Vila do Conde e canal de acesso».
 
-A execução financeira dos contratos, tendo em conta os prazos previstos para a sua formação e execução, deveria ocorrer integralmente no ano económico de 2015. Porém, de outubro a dezembro do corrente ano, verificaram-se, nas respetivas áreas de intervenção, condições de agitação marítima anormalmente adversas que determinaram períodos de paragem nos trabalhos de dragagem por falta de condições de navegabilidade em segurança para a zona de imersão de dragados. Neste período, verificaram-se também constrangimentos nos portos de Vila do Conde e Póvoa do Varzim, devido à existência de embarcações acostadas e, ou, fundeadas, em determinadas áreas das bacias portuárias a dragar, o que originou a necessidade de solicitar a sua remoção para a prossecução dos trabalhos, através da publicitação de Edital pela Docapesca - Portos e Lotas, S. A.
+A execução financeira dos contratos, tendo em conta os prazos previstos para a sua formação e execução, deveria ocorrer integralmente no ano económico de 2015. Porém, de outubro a dezembro do corrente ano, verificaram-se, nas respetivas áreas de intervenção, condições de agitação marítima anormalmente adversas que determinaram períodos de paragem nos trabalhos de dragagem por falta de condições de navegabilidade em segurança para a zona de imersão de dragados. Neste período, verificaram-se também constrangimentos nos portos de Vila do [nome], devido à existência de embarcações acostadas e, ou, fundeadas, em determinadas áreas das bacias portuárias a dragar, o que originou a necessidade de solicitar a sua remoção para a prossecução dos trabalhos, através da publicitação de Edital pela Docapesca - Portos e Lotas, S. A.
 
 Acresce que no caso do primeiro contrato de empreitada referido, entre a elaboração do projeto e o início da empreitada ocorreu um fenómeno de assoreamento assinalável e imprevisível numa zona circunscrita da área a intervir, tendo como consequência o aumento do volume de areia a dragar, dando assim origem à necessidade da contratualização de trabalhos a mais, em cumprimento do Código dos Contratos Públicos.
 

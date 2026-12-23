@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -72,8 +74,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:1194863:por
-  label: Exonerada a Sr.ª Juíza de Paz, Dr.ª Paula Isabel Soares de Jorge Oliveira Veiga da Silva, pela DECL.113/2012.12.06.2012.CAJP-AR,
-    DR.IIS [113] de 12.06.2012
+  label: Exonerada a Sr.ª [nome], Dr.ª [nome], pela DECL.113/2012.12.06.2012.CAJP-AR, DR.IIS [113] de 12.06.2012
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao/113-2012-1194863
   date: '2012-06-12'
 - type: cites
@@ -100,25 +101,25 @@ O Conselho de Acompanhamento dos Julgados de Paz aprovou, em 16 de Dezembro de 2
 
 Transferindo, nomeando e colocando os seguintes Juízes de Paz conforme requereram, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07 e do Regulamento de Nomeações de Juízes de Paz (Diário da República, 2.ª série, de 14.07.2006:
 
-1 - Dr.ª Maria Judite Costa Dias Matias, Juíza de Paz do Agrupamento de Concelhos de Palmela/Setúbal, transferida para o Julgado de Paz de Lisboa.
+1 - Dr.ª [nome], Juíza de Paz do Agrupamento de Concelhos de Palmela/Setúbal, transferida para o Julgado de Paz de Lisboa.
 
-2 - Dr. António dos Santos Carreiro, Juiz de Paz do Seixal, transferido para o Julgado de Paz do Agrupamento de Concelhos de Palmela/Setúbal.
+2 - Dr. [nome], Juiz de Paz do Seixal, transferido para o Julgado de Paz do Agrupamento de Concelhos de Palmela/Setúbal.
 
-3 - Dr.ª Maria de Ascensão Ribeiro Pires Arriaga, Juíza de Paz de Lisboa, transferida para o Julgado de Paz de Cascais.
+3 - Dr.ª [nome], Juíza de Paz de Lisboa, transferida para o Julgado de Paz de Cascais.
 
-4 - Dr.ª Marta Duarte Nogueira, Juíza de Paz de Vila Nova de Poiares, transferida para o Julgado de Paz de Agrupamento de Concelhos de Oleiros/Mação/Proença-a-Nova/Sertã e Vila de Rei.
+4 - Dr.ª [nome], Juíza de Paz de Vila Nova de Poiares, transferida para o Julgado de Paz de Agrupamento de Concelhos de Oleiros/Mação/Proença-a-Nova/Sertã e Vila de Rei.
 
-5 - Dr.ª Sandra Cristina Nunes Marques, Juíza de Paz do Agrupamento de Concelhos de Aljustrel/Almodôvar/Castro Verde/Mértola e Ourique, transferida para o Julgado de Paz do Seixal.
+5 - Dr.ª [nome], Juíza de Paz do Agrupamento de Concelhos de Aljustrel/Almodôvar/Castro Verde/Mértola e Ourique, transferida para o Julgado de Paz do Seixal.
 
-6 - Dr.ª Elisa da Silva Flores, Juíza de Paz do Agrupamento de Concelhos de Aguiar da Beira/Penalva do Castelo/Sátão/Trancoso e Vila Nova de Paiva, transferida para o Julgado de Paz de Agrupamento de Concelhos de Carregal do Sal/ Mangualde e Nelas.
+6 - Dr.ª [nome], Juíza de Paz do Agrupamento de Concelhos de Aguiar da Beira/Penalva do Castelo/Sátão/Trancoso e Vila Nova de Paiva, transferida para o Julgado de Paz de Agrupamento de Concelhos de Carregal do Sal/ Mangualde e Nelas.
 
-7 - Dr.ª José João de Ávila Bernaús da Silva Brum, nomeado Juiz de Paz e colocado no Julgado de Paz de Belmonte/Covilhã e Fundão.
+7 - Dr.ª [nome], nomeado Juiz de Paz e colocado no Julgado de Paz de Belmonte/Covilhã e Fundão.
 
-8 - Dr.ª Margarida da Luz Gomes Leitão Simplício, nomeada Juíza de Paz e colocada no Julgado de Paz de Agrupamento de Concelhos de Câmara de Lobos e Funchal.
+8 - Dr.ª [nome], nomeada Juíza de Paz e colocada no Julgado de Paz de Agrupamento de Concelhos de Câmara de Lobos e Funchal.
 
-9 - Dr.ª Paula Isabel Soares de Jorge Oliveira Veiga da Silva, nomeada Juíza de Paz e colocada no Julgado de Paz de Agrupamento de Concelhos Aguiar da Beira/Penalva do Castelo/Sátão/Trancoso e Vila Nova de Paiva.
+9 - Dr.ª [nome], nomeada Juíza de Paz e colocada no Julgado de Paz de Agrupamento de Concelhos Aguiar da Beira/Penalva do Castelo/Sátão/Trancoso e Vila Nova de Paiva.
 
-10 - Dr. José Henrique Moura Metelo Ribeiro de Almeida, nomeado Juiz de Paz e colocado no Julgado de Paz de Agrupamento de Conselhos de Aljustrel/Almodôvar/Castro Verde/Mértola e Ourique.
+10 - Dr. [nome], nomeado Juiz de Paz e colocado no Julgado de Paz de Agrupamento de Conselhos de Aljustrel/Almodôvar/Castro Verde/Mértola e Ourique.
 
 Obviamente, as transferências são consideradas no âmbito dos actuais triénios dos Srs. Juízes de Paz transferidos.
 
@@ -132,6 +133,6 @@ A publicar no Diário da República (2.ª série)
 
 Aprovada em 16 de Dezembro de 2009
 
-Lisboa, 28 de Dezembro de 2009. - O Presidente, J. O. Cardona Ferreira, Juiz Conselheiro.
+Lisboa, 28 de Dezembro de 2009. - O Presidente, [nome], Juiz Conselheiro.
 
 202823574

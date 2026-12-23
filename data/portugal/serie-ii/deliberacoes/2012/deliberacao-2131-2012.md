@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -300,7 +302,7 @@ Pagamento
 
 2 - O pagamento nas tipologias I e II será efetuado em três tranches em percentagens diferenciadas correspondendo a 1.ª tranche a 30 % do montante aprovado, a 2.ª tranche a 40 % e a 3.ª tranche a 30 %.
 
-3 - O pagamento da 1.ª tranche na Tipologia I e na Tipologia II só será efetuado após o envio por email do anexo 3 para o endereço inr@inr.msst.pt.
+3 - O pagamento da 1.ª tranche na Tipologia I e na Tipologia II só será efetuado após o envio por email do anexo 3 para o endereço [número].
 
 4 - Na Tipologia I, a transferência da 2.ª tranche só será efetuada após entrega da declaração, sob compromisso de honra, da boa utilização do montante transferido na 1.ª tranche (anexo 4).
 
@@ -384,7 +386,7 @@ Não serão permitidas alterações aos projetos apoiados, salvo em situações 
 
 ###### Artigo 17.º — Esclarecimentos
 
-Todos os pedidos de esclarecimentos deverão ser solicitados, por escrito, para o e-mail inr@inr.msss.pt.
+Todos os pedidos de esclarecimentos deverão ser solicitados, por escrito, para o e-mail [número].
 
 ###### Artigo 18.º — Falsas declarações
 

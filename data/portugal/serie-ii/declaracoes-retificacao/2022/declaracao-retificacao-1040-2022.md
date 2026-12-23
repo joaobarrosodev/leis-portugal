@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,37 +92,37 @@ Por necessidade superveniente de alteração dos membros do júri do concurso in
 
 «13 - Composição do júri - por Despacho do Presidente do Instituto Politécnico do Porto, de 6 de outubro de 2022, o júri terá a seguinte composição:
 
-Presidente - Professora Doutora Cláudia Marisa da Silva Oliveira, Professora Coordenadora da Escola Superior de Música e Artes do Espetáculo do Instituto Politécnico do Porto, que será substituída nas suas ausências ou impedimentos pelo Professor Doutor António Augusto Martins da Rocha Oliveira Aguiar, Professor Coordenador da Escola Superior de Música e Artes do Espetáculo do Instituto Politécnico do Porto.
+Presidente - Professora [nome], Professora Coordenadora da Escola Superior de Música e Artes do Espetáculo do Instituto Politécnico do Porto, que será substituída nas suas ausências ou impedimentos pelo Professor Doutor [nome], Professor Coordenador da Escola Superior de Música e Artes do Espetáculo do Instituto Politécnico do Porto.
 
 Vogais:
 
-Professora Doutora Madalena Abranches de Soveral Torres, Professora Coordenadora jubilada da Escola Superior de Música e Artes do Espetáculo do Instituto Politécnico do Porto;
+Professora [nome], Professora Coordenadora jubilada da Escola Superior de Música e Artes do Espetáculo do Instituto Politécnico do Porto;
 
-Professor Doutor Christopher Consitt Bochmann, Professor Catedrático jubilado da Universidade de Évora;
+Professor Doutor [nome], Professor Catedrático jubilado da Universidade de Évora;
 
-Professora Doutora Maria Luísa Faria de Sousa Cerqueira Correia Castilho, Professora Coordenadora da Escola Superior de Artes Aplicadas do Instituto Politécnico de Castelo Branco;
+Professora [nome], Professora Coordenadora da Escola Superior de Artes Aplicadas do Instituto Politécnico de Castelo Branco;
 
-Professor Doutor Manuel Pedro Ferreira, Professor Catedrático do Departamento de Ciências Musicais da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
+Professor Doutor [nome], Professor Catedrático do Departamento de Ciências Musicais da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
 
-Professor Doutor Miguel Jorge Ferreirinha Cardoso da Rocha, Professor Coordenador da Escola Superior de Artes Aplicadas do Instituto Politécnico de Castelo Branco.»
+Professor Doutor [nome], Professor Coordenador da Escola Superior de Artes Aplicadas do Instituto Politécnico de Castelo Branco.»
 
 deve ler-se:
 
 «13 - Composição do júri - por Despacho do Presidente do Instituto Politécnico do Porto, de 6 de outubro de 2022 e de 7 de dezembro de 2022, o júri terá a seguinte composição:
 
-Presidente - Professora Doutora Cláudia Marisa da Silva Oliveira, Professora Coordenadora da Escola Superior de Música e Artes do Espetáculo do Instituto Politécnico do Porto, que será substituída nas suas ausências ou impedimentos pelo Professor Doutor António Augusto Martins da Rocha Oliveira Aguiar, Professor Coordenador da Escola Superior de Música e Artes do Espetáculo do Instituto Politécnico do Porto.
+Presidente - Professora [nome], Professora Coordenadora da Escola Superior de Música e Artes do Espetáculo do Instituto Politécnico do Porto, que será substituída nas suas ausências ou impedimentos pelo Professor Doutor [nome], Professor Coordenador da Escola Superior de Música e Artes do Espetáculo do Instituto Politécnico do Porto.
 
 Vogais:
 
-Professora Doutora Maria da Graça Parente Figueiredo da Mota, Professora Coordenadora aposentada da Escola Superior de Educação do Instituto Politécnico do Porto;
+Professora [nome], Professora Coordenadora aposentada da Escola Superior de Educação do Instituto Politécnico do Porto;
 
-Professor Doutor Christopher Consitt Bochmann, Professor Catedrático jubilado da Universidade de Évora;
+Professor Doutor [nome], Professor Catedrático jubilado da Universidade de Évora;
 
-Professora Doutora Maria Luísa Faria de Sousa Cerqueira Correia Castilho, Professora Coordenadora da Escola Superior de Artes Aplicadas do Instituto Politécnico de Castelo Branco;
+Professora [nome], Professora Coordenadora da Escola Superior de Artes Aplicadas do Instituto Politécnico de Castelo Branco;
 
-Professor Doutor Manuel Pedro Ferreira, Professor Catedrático do Departamento de Ciências Musicais da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
+Professor Doutor [nome], Professor Catedrático do Departamento de Ciências Musicais da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
 
-Professor Doutor Miguel Jorge Ferreirinha Cardoso da Rocha, Professor Coordenador da Escola Superior de Artes Aplicadas do Instituto Politécnico de Castelo Branco.»
+Professor Doutor [nome], Professor Coordenador da Escola Superior de Artes Aplicadas do Instituto Politécnico de Castelo Branco.»
 
 7 de dezembro de 2022. - O Presidente da ESMAE, Marco Paulo Barbosa Conceição.
 

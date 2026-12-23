@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 # Declaração de rectificação n.º 1452/2010
 
-Por ter saído com inexactidão o aviso n.º 13758/2010 publicado no Diário da República, 2.ª série, n.º 133, de 12 de Julho, no ponto 5.2, «5.2 - Modo de apresentação de candidaturas», 3.º parágrafo, rectifica-se que onde se lê «O Formulário e os documentos que o acompanham devem ser enviados por correio electrónico para o endereço tgr.candidatura@apambiente.pt ou, em alternativa, entregues em CD ou DVD, directamente na Agência Portuguesa do Ambiente (APA), no Serviço de Expediente/Entradas, na Rua da Murgueira, 9/9-A, Zambujal, Ap. 7585, 2611 -865 Amadora, das 9 horas às 17 horas e 30 minutos, ou enviados por correio registado para a mesma morada, desde que a recepção ocorra dentro do prazo fixado no ponto 6.» deve ler-se «O Formulário e os documentos que o acompanham devem ser enviados por correio electrónico para o endereço tgr.candidatura@apambiente.pt ou, em alternativa, entregues em CD ou DVD, directamente na Agência Portuguesa do Ambiente (APA), no Serviço de Expediente/Entradas, na Rua da Murgueira, 9/9-A, Zambujal, Ap. 7585, 2611 -865 Amadora, das 9 às 17 horas, ou enviados por correio registado para a mesma morada, desde que a recepção ocorra dentro do prazo fixado no ponto 6.»
+Por ter saído com inexactidão o aviso n.º 13758/2010 publicado no Diário da República, 2.ª série, n.º 133, de 12 de Julho, no ponto 5.2, «5.2 - Modo de apresentação de candidaturas», 3.º parágrafo, rectifica-se que onde se lê «O Formulário e os documentos que o acompanham devem ser enviados por correio electrónico para o endereço [número] ou, em alternativa, entregues em CD ou DVD, directamente na Agência Portuguesa do Ambiente (APA), no Serviço de Expediente/Entradas, na Rua da Murgueira, 9/9-A, Zambujal, Ap. 7585, 2611 -865 Amadora, das 9 horas às 17 horas e 30 minutos, ou enviados por correio registado para a mesma morada, desde que a recepção ocorra dentro do prazo fixado no ponto 6.» deve ler-se «O Formulário e os documentos que o acompanham devem ser enviados por correio electrónico para o endereço [número] ou, em alternativa, entregues em CD ou DVD, directamente na Agência Portuguesa do Ambiente (APA), no Serviço de Expediente/Entradas, na Rua da Murgueira, 9/9-A, Zambujal, Ap. 7585, 2611 -865 Amadora, das 9 às 17 horas, ou enviados por correio registado para a mesma morada, desde que a recepção ocorra dentro do prazo fixado no ponto 6.»
 
 14 de Julho de 2010. - A Directora do Departamento de Gestão de Recursos Humanos Financeiros e Patrimoniais, Fernanda da Piedade Martins Chilrito Mendes Bernardo.
 

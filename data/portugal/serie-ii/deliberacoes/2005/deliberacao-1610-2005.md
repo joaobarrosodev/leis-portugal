@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1610/2005. - Por deliberação de 7 de Setembro de 2005 do conselho de administração deste Centro:
 
-Fernando Jorge Rodrigues Henriques, enfermeiro graduado, nível 1, do quadro deste Centro - autorizada a renovação da licença sem vencimento pelo período de mais um ano, a partir de 1 de Outubro de 2005, nos termos do n.º 1 do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março.
+[nome], enfermeiro graduado, nível 1, do quadro deste Centro - autorizada a renovação da licença sem vencimento pelo período de mais um ano, a partir de 1 de Outubro de 2005, nos termos do n.º 1 do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março.
 
 16 de Novembro de 2005. - O Administrador Hospitalar, Carlos Gante.

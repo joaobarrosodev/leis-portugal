@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,13 +140,13 @@ Missão
 
 1 - [...].
 
-2 - A sua missão é o ensino, a formação e a investigação em medicina e outras ciências da saúde, promovendo a inovação e a excelência, com vista à melhoria da qualidade dos cuidados de saúde, em estreita colaboração com os parceiros do Centro Académico de Medicina de Lisboa (CAML), a saber, Centro Hospitalar Universitário Lisboa Norte (CHULN) e Instituto de Medicina Molecular João Lobo Antunes (iMM-JLA).
+2 - A sua missão é o ensino, a formação e a investigação em medicina e outras ciências da saúde, promovendo a inovação e a excelência, com vista à melhoria da qualidade dos cuidados de saúde, em estreita colaboração com os parceiros do Centro Académico de Medicina de Lisboa (CAML), a saber, Centro Hospitalar Universitário Lisboa Norte (CHULN) e Instituto de Medicina Molecular [nome] (iMM-JLA).
 
 3 - Para o cumprimento integral da sua missão no domínio do ensino da Medicina, das Ciências da Nutrição e da Investigação Biomédica, a FMUL deverá assegurar a prática da Medicina e da Nutrição ao mais alto nível de desenvolvimento científico e tecnológico, através da ação dos seus docentes no âmbito da assistência médica e nutricional, quer hospitalar, quer ambulatória.
 
 4 - A FMUL assume uma consciência coletiva e um compromisso de responsabilidade e sustentabilidade em diferentes dimensões: ambiental, económica, cultural e social.
 
-5 - A FMUL integra o Centro Académico de Medicina de Lisboa (CAML), consórcio estabelecido em conjunto com o Instituto de Medicina Molecular - João Lobo Antunes (iMM-JLA) e o Centro Hospitalar Universitário Lisboa Norte (CHULN), com vista à implementação de um modelo de organização integrada no ensino, investigação e da prestação de serviços de saúde, de acordo com a [Portaria n.º 1371/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1371-2009-483132), publicada no Diário da República, 1.ª série, n.º 208, de 27 de outubro. O CAML poderá integrar unidades de cuidados de saúde primários e outras unidades de saúde.
+5 - A FMUL integra o Centro Académico de Medicina de Lisboa (CAML), consórcio estabelecido em conjunto com o Instituto de Medicina Molecular - [nome] (iMM-JLA) e o Centro Hospitalar Universitário Lisboa Norte (CHULN), com vista à implementação de um modelo de organização integrada no ensino, investigação e da prestação de serviços de saúde, de acordo com a [Portaria n.º 1371/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1371-2009-483132), publicada no Diário da República, 1.ª série, n.º 208, de 27 de outubro. O CAML poderá integrar unidades de cuidados de saúde primários e outras unidades de saúde.
 
 6 - A FMUL poderá estabelecer protocolos de cooperação com outras instituições públicas ou privadas, no âmbito da educação médica, das ciências da nutrição, investigação científica e prestação de serviços de saúde.
 
@@ -252,9 +254,9 @@ Artigo 12.º
 
 Artigo 13.º
 
-Instituto de Medicina Molecular - João Lobo Antunes
+Instituto de Medicina Molecular - [nome]
 
-1 - O Instituto de Medicina Molecular - João Lobo Antunes (iMM-JLA) é uma associação de direito privado, com o estatuto de Laboratório Associado, atribuído pelo Ministério da Educação e Ciência.
+1 - O Instituto de Medicina Molecular - [nome] (iMM-JLA) é uma associação de direito privado, com o estatuto de Laboratório Associado, atribuído pelo Ministério da Educação e Ciência.
 
 2 - A FMUL é associada fundadora do iMM-JLA e, pelo menos, dois membros da Direção do iMM-JLA devem manter um vínculo académico à FMUL.
 

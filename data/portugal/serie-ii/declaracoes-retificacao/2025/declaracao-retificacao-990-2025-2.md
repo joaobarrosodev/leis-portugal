@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:942958295:por
 title: Declaração de Retificação n.º 990/2025/2
 short_title: null
-summary: Retifica o Louvor n.º 550/2025, de 12 de junho, que concede louvor público a Raquel Andrade Bastos pelo exercício
-  das funções de adjunta do Gabinete do Secretário de Estado dos Negócios Estrangeiros e da Cooperação.
+summary: Retifica o Louvor n.º 550/2025, de 12 de junho, que concede louvor público a [nome] pelo exercício das funções de
+  adjunta do Gabinete do Secretário de Estado dos Negócios Estrangeiros e da Cooperação.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,17 +93,17 @@ validation:
 
 # Declaração de Retificação n.º 990/2025/2
 
-Para os devidos efeitos, observado o disposto nos n.os2, 3 e 4 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que o [Louvor n.º 550/2025](https://diariodarepublica.pt/dr/detalhe/louvor/550-2025-921331566), publicado no Diário da República, 2.ª série, n.º 112, de 12 de junho de 2025, que concede louvor público a Raquel Andrade Bastos pelo exercício das funções de adjunta do Gabinete do Secretário de Estado dos Negócios Estrangeiros e da Cooperação, saiu com inexatidões, pelo que se procede à sua retificação nos seguintes termos:
+Para os devidos efeitos, observado o disposto nos n.os2, 3 e 4 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que o [Louvor n.º 550/2025](https://diariodarepublica.pt/dr/detalhe/louvor/550-2025-921331566), publicado no Diário da República, 2.ª série, n.º 112, de 12 de junho de 2025, que concede louvor público a [nome] pelo exercício das funções de adjunta do Gabinete do Secretário de Estado dos Negócios Estrangeiros e da Cooperação, saiu com inexatidões, pelo que se procede à sua retificação nos seguintes termos:
 
 No sumário, onde se lê:
 
-«Concede louvor público a Raquel Andrade Bastos da Silva pelo exercício das funções de adjunta.»
+«Concede louvor público a [nome] pelo exercício das funções de adjunta.»
 
 deve suprimir-se «da Silva».
 
 No Louvor, onde se lê:
 
-«[...] quero expressar público louvor a Raquel Andrade Bastos da Silva pelo sentido de serviço público, lealdade, competência técnica e elevado empenho revelados no exercício das funções que lhe foram atribuídas enquanto adjunta no meu Gabinete.»
+«[...] quero expressar público louvor a [nome] pelo sentido de serviço público, lealdade, competência técnica e elevado empenho revelados no exercício das funções que lhe foram atribuídas enquanto adjunta no meu Gabinete.»
 
 deve suprimir-se «da Silva».
 

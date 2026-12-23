@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,11 +99,11 @@ Para cumprimento do disposto no artigo 159.º, do Código do Procedimento Admini
 
 Onde se lê:
 
-‘Chefe da Divisão de Ambiente e Obras, Eng. José Paulo Silva Pereira.’
+‘Chefe da Divisão de Ambiente e Obras, Eng. [nome].’
 
 deve ler-se:
 
-‘Chefe da Divisão de Ambiente e Obras, Eng.º José Paulo Pinto Pereira.’»
+‘Chefe da Divisão de Ambiente e Obras, Eng.º [nome].’»
 
 24 de fevereiro de 2026. - A Vereadora do Pelouro do Ordenamento do Território, Urbanismo e Modernização Administrativa, Eng.ª Michele Alves.
 

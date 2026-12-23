@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1206/2004 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 25 de Maio de 2004:
 
-João Gabriel dos Reis Quintinha, enfermeiro graduado do quadro de pessoal da Maternidade Dr. Alfredo da Costa, atribuída a prática do regime de horário acrescido no período compreendido entre 1 de Junho e 31 de Dezembro de 2004.
+[nome], enfermeiro graduado do quadro de pessoal da Maternidade Dr. Alfredo da Costa, atribuída a prática do regime de horário acrescido no período compreendido entre 1 de Junho e 31 de Dezembro de 2004.
 
 7 de Junho de 2004. - O Vogal do Conselho de Administração, Amândio Antunes.

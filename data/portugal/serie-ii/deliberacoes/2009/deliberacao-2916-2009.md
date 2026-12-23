@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho de Administração do Hospital de Magalhães Lemos, E. P. E., de 24 de Julho de 2009:
 
-Autorizada a celebração do contrato de trabalho sem termo, com inicio em 03 de Agosto de 2009, ao abrigo da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de Fevereiro com o trabalhador Ricardo António Gil Cardoso - técnico superior especialista em informática. (Isento de fiscalização prévia do Tribunal de Contas.)
+Autorizada a celebração do contrato de trabalho sem termo, com inicio em 03 de Agosto de 2009, ao abrigo da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de Fevereiro com o trabalhador [nome] - técnico superior especialista em informática. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 24 de Setembro de 2009. - A Vogal Executiva, Margarida Madalena Martins França.
 

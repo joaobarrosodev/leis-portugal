@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 186/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 22 de Dezembro de 1999:
 
-Dr. Manuel Alberto Braga Ferreira Marinho - nomeado, definitivamente, chefe de serviço de neurologia, do quadro de pessoal da carreira médica do Hospital de Sousa Martins, Guarda, após concurso de provimento, em regime de tempo completo de 35 horas semanais, a que corresponde o escalão 1, índice 173, considerando-se exonerado da anterior categoria à data da aceitação do novo lugar.
+Dr. [nome] - nomeado, definitivamente, chefe de serviço de neurologia, do quadro de pessoal da carreira médica do Hospital de Sousa Martins, Guarda, após concurso de provimento, em regime de tempo completo de 35 horas semanais, a que corresponde o escalão 1, índice 173, considerando-se exonerado da anterior categoria à data da aceitação do novo lugar.
 
 29 de Dezembro de 1999. - O Director, José Guilherme Abrantes do Carmo.

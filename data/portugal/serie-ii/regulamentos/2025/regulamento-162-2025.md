@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:904926569:por
 title: Regulamento n.º 162/2025
 short_title: null
-summary: Aprova o Regulamento de Exercício de Atividade de Comércio a Retalho não Sedentária ­Exercida por Feirantes e Vendedores
+summary: Aprova o Regulamento de Exercício de Atividade de Comércio a Retalho não Sedentária Exercida por Feirantes e Vendedores
   Ambulantes.
 jurisdiction: portugal
 territory: null
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -695,7 +697,7 @@ b) Num raio de 200 m contados do perímetro exterior dos estabelecimentos escola
 
 2 - A Câmara Municipal titulará a autorização de venda ambulante de peixe fresco no concelho através de uma “licença de venda ambulante de peixe fresco”.
 
-#### SECÇÃO II — ATRIBUIÇÃO E TITULAÇÃO DA AUTORIZAÇÃO DE VENDA DE PEIXE FRESCO
+#### SECÇÃO II — ATRIBUIÇÃO E TITULAÇÃO DA AUTORIZAÇÃO DE VENDA DE [nome]
 
 ###### Artigo 42.º — Atribuição licença de venda ambulante de peixe fresco
 
@@ -733,7 +735,7 @@ d) Locais, dias e horas onde pretende exercer a venda ambulante.
 
 ###### Artigo 44.º — Direito à venda ambulante de peixe fresco
 
-1 - O direito à venda ambulante de peixe fresco no concelho de Vila Nova de Cerveira é titulado pela “Licença de Venda Ambulante de Peixe Fresco”, emitida pelo Município de Vila Nova de Cerveira.
+1 - O direito à venda ambulante de peixe fresco no concelho de Vila Nova de Cerveira é titulado pela “Licença de Venda Ambulante de [nome]”, emitida pelo Município de Vila Nova de Cerveira.
 
 2 - Na licença de venda ambulante de peixe fresco é identificado o vendedor ambulante e o número de registo na (DGAE).
 

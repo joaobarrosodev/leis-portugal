@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:867249694:por
 title: Regulamento n.º 606/2024
 short_title: null
-summary: Aprova o Regulamento Academia Estrela.
+summary: Aprova o Regulamento [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Regulamento n.º 606/2024
 
-Regulamento Academia Estrela
+Regulamento [nome]
 
 Nota justificativa
 
@@ -114,25 +116,25 @@ Consciente da importância que a prática desportiva e a interação social assu
 
 Este regulamento foi criado com a intenção de estabelecer as normas e os princípios gerais que regem o funcionamento da Academia, visando garantir a organização e o bom funcionamento das suas atividades.
 
-Salientamos que o cumprimento deste regulamento é essencial para o bom funcionamento da Academia Estrela, e a sua observância é da responsabilidade de todos os utentes e utilizadores das instalações. Por esta razão, é indispensável que quem frequenta esteja ciente das normas aqui estabelecidas.
+Salientamos que o cumprimento deste regulamento é essencial para o bom funcionamento da [nome], e a sua observância é da responsabilidade de todos os utentes e utilizadores das instalações. Por esta razão, é indispensável que quem frequenta esteja ciente das normas aqui estabelecidas.
 
 ### CAPÍTULO I — DISPOSIÇÕES GERAIS
 
 ###### Artigo 1.º — Âmbito
 
-O presente regulamento estabelece as normas e princípios gerais que regem o funcionamento da Academia Estrela, nomeadamente o acesso, a utilização das instalações, os pagamentos e a frequência nas atividades desenvolvidas, assim como a utilização a título individual ou em grupo durante uma reserva de instalações.
+O presente regulamento estabelece as normas e princípios gerais que regem o funcionamento da [nome], nomeadamente o acesso, a utilização das instalações, os pagamentos e a frequência nas atividades desenvolvidas, assim como a utilização a título individual ou em grupo durante uma reserva de instalações.
 
 ###### Artigo 2.º — Destinatários
 
-1 - A Academia Estrela está aberta a utentes de todas as idades, de acordo com as atividades disponibilizadas.
+1 - A [nome] está aberta a utentes de todas as idades, de acordo com as atividades disponibilizadas.
 
 2 - A frequência da Academia por menores, até aos 18 (dezoito) anos de idade, tem de ser autorizada pelo seu representante legal.
 
 ### CAPÍTULO II — FUNCIONAMENTO DA ACADEMIA
 
-###### Artigo 3.º — Funcionamento da Academia Estrela
+###### Artigo 3.º — Funcionamento da [nome]
 
-1 - A Academia Estrela funciona nas instalações da Junta de Freguesia de Estrela (doravante designada como JFE), na Rua Almeida Brandão 39, 1200-602, Lisboa.
+1 - A [nome] funciona nas instalações da Junta de Freguesia de Estrela (doravante designada como JFE), na Rua Almeida Brandão 39, 1200-602, Lisboa.
 
 2 - Algumas atividades podem funcionar em outros locais, devidamente divulgados nas instalações e meios de informação da JFE.
 
@@ -142,7 +144,7 @@ O presente regulamento estabelece as normas e princípios gerais que regem o fun
 
 1 - Em cada ano é apresentado o período de funcionamento, normalmente entre os meses de setembro e julho, em função das atividades definidas para cada época.
 
-2 - A Academia Estrela encontra-se aberta de 2.ª a 6.ª feira, das 09:00 às 23:00 e aos sábados das 09:00 às 17:00, exceto aos feriados, 3.ª feira de Carnaval e nos dias 31 de outubro e 24, 26 e 31 de dezembro.
+2 - A [nome] encontra-se aberta de 2.ª a 6.ª feira, das 09:00 às 23:00 e aos sábados das 09:00 às 17:00, exceto aos feriados, 3.ª feira de Carnaval e nos dias 31 de outubro e 24, 26 e 31 de dezembro.
 
 3 - O horário de funcionamento dos serviços administrativos é de 2.ª a 6.ª feira das 09:00 às 17:00.
 
@@ -156,7 +158,7 @@ O presente regulamento estabelece as normas e princípios gerais que regem o fun
 
 1 - Cada atividade só entra em funcionamento se existir um número mínimo de utentes pré-inscritos, definidos para cada atividade.
 
-2 - A Academia Estrela reserva-se no direito de encerrar atividades nas quais não participem um número mínimo de utentes.
+2 - A [nome] reserva-se no direito de encerrar atividades nas quais não participem um número mínimo de utentes.
 
 ###### Artigo 6.º — Categorias
 
@@ -184,7 +186,7 @@ c) Categoria C: pessoas não recenseadas na Freguesia de Estrela.
 
 1 - As inscrições podem ser efetuadas no balcão de atendimento da JFE de 2.ª a 6.ª feira entre as 09h00 e as 17h00.
 
-2 - Caso não consiga deslocar-se às instalações no horário mencionado no ponto anterior, deve contactar-nos por e-mail para academia.estrela@jf-estrela.pt, para providenciarmos uma alternativa.
+2 - Caso não consiga deslocar-se às instalações no horário mencionado no ponto anterior, deve contactar-nos por e-mail para [número], para providenciarmos uma alternativa.
 
 3 - No ato de inscrição deverá ser apresentado o documento de identificação para a criação da ficha com os dados pessoais do utente, necessários para formalizar o registo nas atividades que pretende realizar, e deverá ser preenchido o formulário de adesão.
 
@@ -222,7 +224,7 @@ c) Por débito direto, tendo de ser preenchido formulário para autorização de
 
 2 - O seguro de acidentes pessoais assegura as coberturas definidas de acordo com a legislação em vigor e tem uma franquia de € 25,00 (vinte e cinco euros) por sinistro.
 
-3 - Em caso de sinistro durante a prática de atividade física na Academia Estrela, o utente deve comunicar de imediato o sucedido aos serviços da JFE para que o seguro seja acionado.
+3 - Em caso de sinistro durante a prática de atividade física na [nome], o utente deve comunicar de imediato o sucedido aos serviços da JFE para que o seguro seja acionado.
 
 ###### Artigo 12.º — Cartão de acesso
 
@@ -244,7 +246,7 @@ c) Por débito direto, tendo de ser preenchido formulário para autorização de
 
 2 - A existência de uma mensalidade em atraso implica o cancelamento da inscrição, sem prejuízo do pagamento dessa mensalidade e sendo a vaga atribuída a outro utente.
 
-3 - Se o utente pretender cancelar a inscrição, tem de comunicar a desistência por escrito no balcão de atendimento da JFE ou por email para academia.estrela@jf-estrela.pt, até ao dia 15 do mês anterior.
+3 - Se o utente pretender cancelar a inscrição, tem de comunicar a desistência por escrito no balcão de atendimento da JFE ou por email para [número], até ao dia 15 do mês anterior.
 
 4 - A desistência no próprio mês implica o pagamento da mensalidade.
 
@@ -252,15 +254,15 @@ c) Por débito direto, tendo de ser preenchido formulário para autorização de
 
 1 - Em caso de incapacidade temporária para a prática da atividade, por motivos de saúde, o utente pode solicitar a suspensão da atividade, mediante a apresentação de atestado médico.
 
-2 - A suspensão temporária tem de ser comunicada por escrito no balcão de atendimento da JFE ou por e-mail para academia.estrela@jf-estrela.pt, até 2 dias após a ocorrência dos factos que provocaram a incapacidade.
+2 - A suspensão temporária tem de ser comunicada por escrito no balcão de atendimento da JFE ou por e-mail para [número], até 2 dias após a ocorrência dos factos que provocaram a incapacidade.
 
-3 - Em situação de suspensão temporária a mensalidade fica suspensa e a Academia Estrela reserva-se ao direito de atribuir a vaga a outro utente que se encontre em lista de espera, caso a suspensão seja superior a 1 (um) mês.
+3 - Em situação de suspensão temporária a mensalidade fica suspensa e a [nome] reserva-se ao direito de atribuir a vaga a outro utente que se encontre em lista de espera, caso a suspensão seja superior a 1 (um) mês.
 
 ### CAPÍTULO IV — ALUGUER DE ESPAÇOS
 
 ###### Artigo 15.º — Procedimento
 
-1 - Os pedidos de informação sobre o aluguer de espaços da Academia Estrela devem ser formalizados via e-mail para academia.estrela@jf-estrela.pt.
+1 - Os pedidos de informação sobre o aluguer de espaços da [nome] devem ser formalizados via e-mail para [número].
 
 2 - Após receção do pedido será dada a indicação da disponibilidade, do preço e das condições de utilização.
 
@@ -402,7 +404,7 @@ i) Não são permitidas filmagens, fotografias ou captação de som, sem a prév
 
 ###### Artigo 28.º — Reclamação
 
-Qualquer reclamação tem de ser entregue, por escrito, no balcão da Junta de Freguesia de Estrela ou enviada para o e-mail academia.estrela@jf-estrela.pt.
+Qualquer reclamação tem de ser entregue, por escrito, no balcão da Junta de Freguesia de Estrela ou enviada para o e-mail [número].
 
 ###### Artigo 29.º — Disposições finais
 

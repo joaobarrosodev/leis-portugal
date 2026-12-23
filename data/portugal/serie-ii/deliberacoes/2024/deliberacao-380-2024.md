@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:857145472:por
 title: Deliberação n.º 380/2024
 short_title: null
-summary: Nomeação da licenciada Cristina Maria Paulo do Nascimento Milagre, em regime de substituição, como diretora de serviços
-  de Política Migratória.
+summary: Nomeação da licenciada [nome], em regime de substituição, como diretora de serviços de Política Migratória.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +100,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 2023, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da licenciada Cristina Maria Paulo do Nascimento Milagre, em regime de substituição, como Diretora de Serviços de Política Migratória (SPMIG), do Departamento de Integração de Migrantes da AIMA, I. P.
+1 - Proceder à nomeação da licenciada [nome], em regime de substituição, como Diretora de Serviços de Política Migratória (SPMIG), do Departamento de Integração de Migrantes da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Diretora de Serviços de Política Migratória (SPMIG), o cargo de dirigente intermédio de 2.º grau.
 
@@ -111,8 +112,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 ## ANEXO — Nota curricular
 
-Cristina Maria Paulo do Nascimento Milagre, Portuguesa, nascida a [data].
-
-Licenciada em Psicologia Educacional (ISPA, 1997), Mestre em Psicologia Social e das Organizações (Iscte.IUL, 2001) e Doutoranda em Políticas Públicas (Iscte.IUL, início em 2022), tem assumido diferentes funções na Administração Pública em várias áreas do combate às desigualdades, designadamente no desenho e acompanhamento de políticas públicas; integração de populações ciganas e migrantes; prevenção e combate a discriminações, incluindo múltiplas e intersecionais; educação, qualificação e emprego; diálogo intercultural e inter-religioso. Foi Adjunta da Secretária de Estado para a Integração e as Migrações (2019-2022) e da Secretária de Estado para a Cidadania e a Igualdade (2018-2019), Coordenadora do Núcleo para o Diálogo Intercultural no Alto Comissariado para as Migrações (2014-2018), Coordenadora da Equipa de Metodologias para os Centros Novas Oportunidades na Agência Nacional para a Qualificação (2008-2012) e Coordenadora do Núcleo para a Inclusão Social do Instituto Português da Juventude (2001-2003). Participou ainda em vários projetos de investigação nas mesmas áreas e integrou a equipa do Observatório das Comunidades Ciganas no Alto Comissariado para as Migrações (2022-2023).
+[…]
 
 317476378

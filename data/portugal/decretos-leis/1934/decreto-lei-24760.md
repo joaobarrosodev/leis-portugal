@@ -99,13 +99,13 @@ validation:
 
 > Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/12/28800/20992099.pdf)
 
-Pretendendo a professora da escola feminina da freguesia de S. João de Negrilhos, concelho de Aljustrel, Elvira Francisco Galvão Alves, perpetuar um prémio, que instituíu em 1927, para ser dado às alunas da referida escola, em determinadas condições;
+Pretendendo a professora da escola feminina da freguesia de S. João de Negrilhos, concelho de Aljustrel, [nome], perpetuar um prémio, que instituíu em 1927, para ser dado às alunas da referida escola, em determinadas condições;
 
 Tornando-se necessário assegurar, em termos legais, a execução da referida pretensão;
 
 Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
 
-Artigo 1.º É autorizada a Junta de Freguesia de S. João de Negrilhos, concelho de Aljustrel, a aceitar e administrar a doação feita pela professora da escola feminina da referida freguesia, Elvira Francisca Galvão Alves, para instituïção de um prémio anual destinado à aluna mais classificada no exame da 4.ª classe ou à mais pobre que freqüente a escola com aproveitamento, no caso de não haver exames.
+Artigo 1.º É autorizada a Junta de Freguesia de S. João de Negrilhos, concelho de Aljustrel, a aceitar e administrar a doação feita pela professora da escola feminina da referida freguesia, [nome], para instituïção de um prémio anual destinado à aluna mais classificada no exame da 4.ª classe ou à mais pobre que freqüente a escola com aproveitamento, no caso de não haver exames.
 
 § 1.º Constitue a doação um título de dívida interna fundada do valor nominal de 1.000$.
 

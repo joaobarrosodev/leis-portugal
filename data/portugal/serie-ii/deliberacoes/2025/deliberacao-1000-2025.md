@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:927634618:por
 title: Deliberação n.º 1000/2025
 short_title: null
-summary: Renovação da designação da licenciada Vanda Cristina Madeira Alves Reis como chefe da Equipa Multidisciplinar do
-  Laboratório de Referência do Ambiente da Agência Portuguesa do Ambiente, IP.
+summary: Renovação da designação da licenciada [nome] como chefe da Equipa Multidisciplinar do Laboratório de Referência do
+  Ambiente da Agência Portuguesa do Ambiente, IP.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,19 +117,19 @@ validation:
 
 # Deliberação n.º 1000/2025
 
-Renovação da designação da Licenciada Vanda Cristina Madeira Alves Reis como Chefe da Equipa Multidisciplinar do Laboratório de Referência do Ambiente da Agência Portuguesa do Ambiente, I. P.
+Renovação da designação da Licenciada [nome] como Chefe da Equipa Multidisciplinar do Laboratório de Referência do Ambiente da Agência Portuguesa do Ambiente, I. P.
 
 Considerando que o [Decreto-Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2012-553603), de 12/03, alterado pelo [Decreto-Lei n.º 55/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2016-75207498), de 26/08, pelo [Decreto-Lei n.º 108/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), de 03/12, pelo [Decreto-Lei n.º 101-D/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), de 07/12 e o [Decreto-Lei n.º 122/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2024-901661921), de 31/12 e a Portaria n.º 108/2013, de 15/03, alterada pela Portaria n.º 170/2019, 31/05 e [Decreto-Lei n.º 122/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2024-901661921), de 31/12, aprovaram, respetivamente a Orgânica e os Estatutos da Agência Portuguesa do Ambiente, I. P. (APA, I. P.);
 
 Considerando a criação da Equipa Multidisciplinar para o Laboratório de Referência do Ambiente, abreviadamente designada por LRA, estabelecida no Despacho n.º 5271/2013, publicado no Diário da República, 2.ª série, n.º 77, de 19 de abril de 2013;
 
-Considerando que através da [Deliberação n.º 421/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/421-2022-181527369), publicada no DR, 2.ª série, n.º 65, de 1 de abril, a licenciada Vanda Cristina Madeira Alves Reis foi designada para chefiar o LRA, com produção de efeitos a 11/04/2022, pelo período de três anos;
+Considerando que através da [Deliberação n.º 421/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/421-2022-181527369), publicada no DR, 2.ª série, n.º 65, de 1 de abril, a licenciada [nome] foi designada para chefiar o LRA, com produção de efeitos a 11/04/2022, pelo período de três anos;
 
 O Conselho Diretivo da APA, I. P. delibera, por unanimidade, ao abrigo do disposto no n.º 2 do artigo 5.º e do n.º 2 do artigo 33.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, conjugado com o estatuído nos n.os5 e 6 do artigo 1.º da Portaria n.º 108/2013, de 15 de março, alterada pela Portaria n.º 170/2019, de 31 de maio, o seguinte:
 
-1 - Manter a estrutura orgânica da Equipa Multidisciplinar para o Laboratório de Referência do Ambiente, abreviadamente designada por LRA, com as competências definidas no Despacho n.º 5271/2013, publicado no Diário da República, 2.ª série, n.º 77, de 19 de abril de 2013, na dependência do Conselho Diretivo e reportando à Vogal Ana Cristina Carrola, pelo período de três anos, com efeitos a 11 de abril de 2022.
+1 - Manter a estrutura orgânica da Equipa Multidisciplinar para o Laboratório de Referência do Ambiente, abreviadamente designada por LRA, com as competências definidas no Despacho n.º 5271/2013, publicado no Diário da República, 2.ª série, n.º 77, de 19 de abril de 2013, na dependência do Conselho Diretivo e reportando à Vogal [nome], pelo período de três anos, com efeitos a 11 de abril de 2022.
 
-2 - Renovar a designação da Licenciada Vanda Cristina Madeira Alves Reis, técnica superior do mapa de pessoal da APA, I. P. como Chefe da Equipa Multidisciplinar do Laboratório de Referência do Ambiente, pelo período de três anos, ficando equiparada, para efeitos remuneratórios, a dirigente intermédia de 1.º grau, detendo as competências previstas para os titulares de cargos de direção intermédia de 1.º grau, nos termos previstos no n.º 1 do artigo 8.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de março, na sua redação atual.
+2 - Renovar a designação da Licenciada [nome], técnica superior do mapa de pessoal da APA, I. P. como Chefe da Equipa Multidisciplinar do Laboratório de Referência do Ambiente, pelo período de três anos, ficando equiparada, para efeitos remuneratórios, a dirigente intermédia de 1.º grau, detendo as competências previstas para os titulares de cargos de direção intermédia de 1.º grau, nos termos previstos no n.º 1 do artigo 8.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de março, na sua redação atual.
 
 A presente deliberação foi aprovada na reunião do Conselho Diretivo da APA 4.03.2025, e produz efeitos a partir de 11 de abril de 2025.
 

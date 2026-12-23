@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ Determino:
 
 2 - Este despacho entra em vigor no dia seguinte ao da sua publicação no Diário da República.
 
-25 de agosto de 2014. - O Secretário de Estado do Ensino Superior, ao abrigo de competência delegada pelo [Despacho n.º 10368/2013](https://diariodarepublica.pt/dr/detalhe/despacho/10368-2013-1496400), de 31 de julho, publicado no Diário da República, 2.ª série, n.º 152, de 8 de agosto de 2013, José Alberto Nunes Ferreira Gomes.
+25 de agosto de 2014. - O Secretário de Estado do Ensino Superior, ao abrigo de competência delegada pelo [Despacho n.º 10368/2013](https://diariodarepublica.pt/dr/detalhe/despacho/10368-2013-1496400), de 31 de julho, publicado no Diário da República, 2.ª série, n.º 152, de 8 de agosto de 2013, [nome].
 
 ## ANEXO
 

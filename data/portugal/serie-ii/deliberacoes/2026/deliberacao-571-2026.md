@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -169,7 +171,7 @@ deve ler-se:
 
 «delegação de poderes nos membros do Conselho Diretivo».
 
-2 - No ponto 2 da deliberação relativo às competências delegadas no Vice-Presidente José Manuel Pereira Alho, importa:
+2 - No ponto 2 da deliberação relativo às competências delegadas no Vice-Presidente [nome], importa:
 
 a) Aditar o subponto 2.1.1, imputando-lhe o texto subsequente à epígrafe do ponto 2.1 que se identifica aqui “2.1.1 - Proferir decisão final em todos os processos da Divisão de Planeamento, Avaliação e Educação, referentes à área do Planeamento e Desenvolvimento Regional, em matérias da estrita competência da CCDR Lisboa e Vale do Tejo, I. P.;
 
@@ -199,7 +201,7 @@ e) Aditar os seguintes pontos:
 
 2.9 - Representar a CCDR, LVT, I. P., na outorga de contratos, protocolos, ou outros instrumentos de idêntica natureza, dos quais não decorram quaisquer compromissos ou apoios financeiros, com conhecimento ao Conselho Diretivo quanto à respetiva celebração
 
-3 - No ponto 3 da deliberação relativo às competências delegadas no Vice-Presidente Jorge Bruno da Silva Barbosa Gaspar, importa:
+3 - No ponto 3 da deliberação relativo às competências delegadas no Vice-Presidente [nome], importa:
 
 a) Na área de Fiscalização:
 
@@ -255,17 +257,17 @@ Aditar o seguinte subponto “Proferir decisão final de todos os processos refe
 
 e) Aditar o ponto 3.10 com a seguinte redação “Representar a CCDR, LVT, I. P., na outorga de contratos, protocolos, ou outros instrumentos de idêntica natureza, dos quais não decorram quaisquer compromissos ou apoios financeiros, com conhecimento ao Conselho Diretivo quanto à respetiva celebração”.
 
-4 - No ponto 4 da deliberação relativo às competências delegadas no Vice-Presidente Gonçalo Martins Conde da Costa, importa:
+4 - No ponto 4 da deliberação relativo às competências delegadas no Vice-Presidente [nome], importa:
 
 a) Eliminar o ponto 4.5 - “Autorizar o uso de veículo próprio em serviço nos termos previstos no artigo 15.º do [Decreto-Lei n.º 170/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2008-453538), de 26 de agosto”, operando-se subsequentemente a renumeração adequada.
 
 b) Conferir a seguinte nova redação ao ponto 4.7 “Proferir decisão final em todos os processos referentes às áreas da Unidade Orgânica mencionada em 4, em matérias da estrita competência da CCDR Lisboa e Vale do Tejo, I. P.”
 
-5 - No ponto 5 da deliberação relativo às competências delegadas na Vice-Presidente Susana Maria Graça Pereira de Oliveira, importa:
+5 - No ponto 5 da deliberação relativo às competências delegadas na Vice-Presidente [nome], importa:
 
 Eliminar o ponto 5.6 - “Autorizar o uso de veículo próprio em serviço nos termos previstos no artigo 15.º do [Decreto-Lei n.º 170/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2008-453538), de 26 de agosto;”, operando-se subsequentemente a renumeração adequada.
 
-6 - No ponto 6 da deliberação relativo às competências delegadas na Vice-Presidente Anabela Mendes Garcia Barata, importa:
+6 - No ponto 6 da deliberação relativo às competências delegadas na Vice-Presidente [nome], importa:
 
 Eliminar o ponto 6.3 - “Autorizar o uso de veículo próprio em serviço nos termos previstos no artigo 15.º do [Decreto-Lei n.º 170/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2008-453538), de 26 de agosto;”, operando-se subsequentemente a renumeração adequada.
 
@@ -297,7 +299,7 @@ f) A necessidade urgente de assegurar e operacionalizar o normal funcionamento d
 
 O Conselho Diretivo da CCDR Lisboa e Vale do Tejo, I. P; no âmbito das competências próprias constantes do artigo 21.ºda Lei-Quadro dos Institutos Públicos, a saber a [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e ao abrigo do disposto nos artigos 44.º a 49.º do Código do Procedimento Administrativo, conjugado com o disposto no n.º 2 do artigo 9.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio, na sua atual redação, deliberou em sua reunião extraordinária realizada em 4 de março de 2026, proceder à seguinte delegação de poderes, com faculdade de subdelegação e sem prejuízo do direito de avocação:
 
-1 - Delegar na Presidente, Maria Teresa Mourão de Almeida, as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
+1 - Delegar na Presidente, [nome], as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
 
 a) Unidade de Ordenamento do Território;
 
@@ -319,7 +321,7 @@ e) Núcleo de Documentação e Comunicação.
 
 1.5 - Solicitar pareceres ao fiscal único;
 
-1.6 - Representar a CCDR Lisboa e Vale do Tejo, I. P. em juízo e fora dele e nomear os representantes e constituir mandatários do instituto, sem prejuízo da matéria ora delegada no Vice-Presidente José Manuel Pereira Alho;
+1.6 - Representar a CCDR Lisboa e Vale do Tejo, I. P. em juízo e fora dele e nomear os representantes e constituir mandatários do instituto, sem prejuízo da matéria ora delegada no Vice-Presidente [nome];
 
 1.7 - Autorizar a aceitação de doações, heranças e legados;
 
@@ -343,7 +345,7 @@ e) Núcleo de Documentação e Comunicação.
 
 1.17 - Exercer as competências ora delegadas nos Vice-Presidentes, nas respetivas ausências e impedimentos;
 
-2 - Delegar no Vice-Presidente José Manuel Pereira Alho, as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
+2 - Delegar no Vice-Presidente [nome], as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
 
 a) Unidade de Planeamento e Desenvolvimento Regional no que tange à Divisão de Planeamento, Avaliação e Educação;
 
@@ -415,7 +417,7 @@ d) Processo de apoio às vítimas das tempestades 2026.
 
 2.9 - Representar a CCDR, LVT, I. P., na outorga de contratos, protocolos, ou outros instrumentos de idêntica natureza, dos quais não decorram quaisquer compromissos ou apoios financeiros, com conhecimento ao Conselho Diretivo quanto à respetiva celebração.
 
-3 - Delegar no Vice-Presidente Jorge Bruno da Silva Barbosa Gaspar, as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
+3 - Delegar no Vice-Presidente [nome], as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
 
 a) Unidade de Serviços Jurídicos e de Apoio à Administração Local;
 
@@ -513,7 +515,7 @@ e) Núcleo Centro Qualifica.
 
 3.10 - Representar a CCDR, LVT, I. P., na outorga de contratos, protocolos, ou outros instrumentos de idêntica natureza, dos quais não decorram quaisquer compromissos ou apoios financeiros, com conhecimento ao Conselho Diretivo quanto à respetiva celebração.
 
-4 - Delegar no Vice-Presidente Gonçalo Martins Conde da Costa, as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes à seguinte unidade orgânica: Unidade de Ambiente, Conservação da Natureza e Biodiversidade.
+4 - Delegar no Vice-Presidente [nome], as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes à seguinte unidade orgânica: Unidade de Ambiente, Conservação da Natureza e Biodiversidade.
 
 4.1 - Na área do Ambiente:
 
@@ -559,7 +561,7 @@ e) Núcleo Centro Qualifica.
 
 4.8 - Representar a CCDR Lisboa e Vale do Tejo, I. P., na outorga de contratos, protocolos ou outros instrumentos de idêntica natureza, dos quais não decorram quaisquer compromissos ou apoios financeiros, com conhecimento ao Conselho Diretivo, quanto à sua celebração.
 
-5 - Delegar na Vice-Presidente Susana Maria Graça Pereira de Oliveira, as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes à seguinte unidade orgânica: Unidade de Cultura
+5 - Delegar na Vice-Presidente [nome], as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes à seguinte unidade orgânica: Unidade de Cultura
 
 5.1 - Assinar a correspondência e outra documentação relativa às matérias delegadas.
 
@@ -581,7 +583,7 @@ e) Núcleo Centro Qualifica.
 
 5.10 - Representar a CCDR Lisboa e Vale do Tejo, I. P., na outorga de contratos, protocolos ou outros instrumentos de idêntica natureza, dos quais não decorram quaisquer compromissos ou apoios financeiros, com conhecimento ao Conselho Diretivo, quanto à sua celebração.
 
-6 - Delegar na Vice-Presidente Anabela Mendes Garcia Barata, as competências para implementação das atribuições do Instituto em matéria de Saúde, plasmadas nas alíneas l) a u) do n.º 1 do artigo 4.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio na sua atual redação.
+6 - Delegar na Vice-Presidente [nome], as competências para implementação das atribuições do Instituto em matéria de Saúde, plasmadas nas alíneas l) a u) do n.º 1 do artigo 4.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio na sua atual redação.
 
 6.1 - Assinar a correspondência e outra documentação relativa às matérias delegadas.
 
@@ -597,7 +599,7 @@ e) Núcleo Centro Qualifica.
 
 6.7 - Representar a CCDR Lisboa e Vale do Tejo, I. P., na outorga de contratos, protocolos ou outros instrumentos de idêntica natureza, dos quais não decorram quaisquer compromissos ou apoios financeiros, com conhecimento ao Conselho Diretivo, quanto à sua celebração.
 
-7 - Manter no Vice-Presidente José Bernardo Nunes, as competências constantes das anteriores deliberações de delegação de competências do Conselho Diretivo que lhe foram cometidas para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
+7 - Manter no Vice-Presidente [nome], as competências constantes das anteriores deliberações de delegação de competências do Conselho Diretivo que lhe foram cometidas para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
 
 a) Unidade de Investimento na Agricultura e Pescas
 
@@ -605,11 +607,11 @@ b) Unidade Agroalimentar e Licenciamentos
 
 8 - Mais deliberou o Conselho Diretivo pelas seguintes designações:
 
-a) Designação do Vice-Presidente José Manuel Pereira Alho, como Secretário do Conselho Diretivo, a quem competirá a certificação dos atos e deliberações deste conselho;
+a) Designação do Vice-Presidente [nome], como Secretário do Conselho Diretivo, a quem competirá a certificação dos atos e deliberações deste conselho;
 
-b) Designação do Vice-Presidente José Manuel Pereira Alho, como legal substituto da Senhora Presidente do Conselho Diretivo, nas suas ausências e impedimentos;
+b) Designação do Vice-Presidente [nome], como legal substituto da Senhora Presidente do Conselho Diretivo, nas suas ausências e impedimentos;
 
-c) Designação do Chefe da Divisão de Auditoria e Controlo Interno, António Correia de Magalhães, para as funções de apoio aos trabalhos das reuniões ordinárias e extraordinárias deste Conselho Diretivo.
+c) Designação do Chefe da Divisão de Auditoria e Controlo Interno, [nome], para as funções de apoio aos trabalhos das reuniões ordinárias e extraordinárias deste Conselho Diretivo.
 
 9 - A presente deliberação produz efeitos a 2 de março de 2026, ficando ratificados, em conformidade com o disposto no n.º 3 do artigo 164.º do Código do Procedimento Administrativo, todos os atos praticados pelos Vice-Presidentes do Conselho Diretivo da CCDR Lisboa e Vale do Tejo, I. P., em conformidade com a lei e no âmbito das competências abrangidas por esta delegação.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2308379:por
 title: Declaração de Rectificação n.º 847/2009
 short_title: null
-summary: Rectifica o despacho (extracto) n.º 18782/2008, relativo à licenciada Marta Negro Romero
+summary: Rectifica o despacho (extracto) n.º 18782/2008, relativo à licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 847/2009
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 18 782/2008 (2.ª série), no Diário da República, 2.ª série, n.º 134, de 14 de Julho de 2008, rectifica-se que, onde se lê «foi autorizado o pedido de rescisão do contrato administrativo de provimento da Leitora, Marta Negro Romero, por mútuo acordo, com efeitos a partir de 30-09-2008» deve ler-se «foi autorizada a rescisão do contrato administrativo de provimento da Leitora Marta Negro Romero, no seu termo, com efeitos a partir de 30-09-2008».
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 18 782/2008 (2.ª série), no Diário da República, 2.ª série, n.º 134, de 14 de Julho de 2008, rectifica-se que, onde se lê «foi autorizado o pedido de rescisão do contrato administrativo de provimento da Leitora, [nome], por mútuo acordo, com efeitos a partir de 30-09-2008» deve ler-se «foi autorizada a rescisão do contrato administrativo de provimento da [nome], no seu termo, com efeitos a partir de 30-09-2008».
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

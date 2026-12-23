@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1276,7 +1278,7 @@ Cada período de 4 horas ... 100,00
 
 Cada dia ou extra ... 75,00
 
-###### Artigo 81.º — Centro Cultural de Rio Tinto Amália Rodrigues
+###### Artigo 81.º — Centro Cultural de Rio Tinto [nome]
 
 Anfiteatro:
 

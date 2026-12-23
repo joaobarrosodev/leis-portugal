@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,16 +148,16 @@ Presidente - Maria Arminda da Silva Mendes Carneiro da Costa, professora-coorden
 
 Vogais efectivos:
 
-Artur Manuel Perez Neves Águas, professor catedrático do Instituto de Ciências Biomédicas de Abel Salazar.
+[nome], professor catedrático do Instituto de Ciências Biomédicas de Abel Salazar.
 
-Maria Manuela Ferreira Pereira da Silva Martins, professora-coordenadora e vice-presidente do conselho directivo da Escola Superior de Enfermagem Cidade do Porto.
+[nome], professora-coordenadora e vice-presidente do conselho directivo da Escola Superior de Enfermagem Cidade do Porto.
 
-José Luís Nunes Ramos, professor-coordenador da Escola Superior de Enfermagem Cidade do Porto.
+[nome], professor-coordenador da Escola Superior de Enfermagem Cidade do Porto.
 
 Vogais suplentes:
 
-Marília Manuela de Bessa Teixeira Oliveira Alves, professora-coordenadora e vice-presidente do conselho directivo da Escola Superior de Enfermagem Cidade do Porto.
+[nome], professora-coordenadora e vice-presidente do conselho directivo da Escola Superior de Enfermagem Cidade do Porto.
 
-Maria Júlia Silva Lopes, professora-coordenadora da Escola Superior de Enfermagem de D. Ana Guedes.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de [nome].
 
 15 de Dezembro de 2000. - A Presidente do Conselho Directivo, Maria Arminda da Silva Mendes Carneiro da Costa.

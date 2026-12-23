@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,83 +100,83 @@ O Chefe do Estado-Maior-General das Forças Armadas, António Silva Ribeiro, Alm
 
 Onde se lê:
 
-"7100294, Comodoro Médico, Francisco Manuel Gamito Ferreira Quaresma Guerreiro. Estado-Maior-General das Forças Armadas de 16 de janeiro de 2023."
+"[número], Comodoro Médico, [nome]. Estado-Maior-General das Forças Armadas de 16 de janeiro de 2023."
 
 deve ler-se:
 
-"7100294, Comodoro Médico, Francisco Manuel Gamito Ferreira Quaresma Guerreiro. Estado-Maior-General das Forças Armadas de 31 de janeiro de 2023."
+"[número], Comodoro Médico, [nome]. Estado-Maior-General das Forças Armadas de 31 de janeiro de 2023."
 
 Onde se lê:
 
-"9306292, Segundo-Tenente Técnico de Saúde, Pedro Miguel Oliveira Gueifão. Estado-Maior-General das Forças Armadas de 05 de janeiro de 2023."
+"[número], Segundo-Tenente Técnico de Saúde, [nome]. Estado-Maior-General das Forças Armadas de 05 de janeiro de 2023."
 
 deve ler-se:
 
-"9802505, Segundo-Tenente Técnico de Saúde, Pedro Miguel Oliveira Gueifão. Estado-Maior-General das Forças Armadas de 05 de janeiro de 2023."
+"[número], Segundo-Tenente Técnico de Saúde, [nome]. Estado-Maior-General das Forças Armadas de 05 de janeiro de 2023."
 
 Onde se lê:
 
-"139446-F, Tenente Técnico de Manutenção de Armamento e Equipamento, José Manuel Carvalho Lourenço. Estado-Maior-General das Forças Armadas de 07 de fevereiro de 2023."
+"[número], Tenente Técnico de Manutenção de Armamento e Equipamento, [nome]. Estado-Maior-General das Forças Armadas de 07 de fevereiro de 2023."
 
 deve ler-se:
 
-"134446-F, Tenente Técnico de Manutenção de Armamento e Equipamento, José Manuel Carvalho Lourenço. Estado-Maior-General das Forças Armadas de 07 de fevereiro de 2023."
+"[número], Tenente Técnico de Manutenção de Armamento e Equipamento, [nome]. Estado-Maior-General das Forças Armadas de 07 de fevereiro de 2023."
 
 Onde se lê:
 
-"9815900, Primeiro-Sargento Fuzileiro, Nuno Rafael dos Santos. Estado-Maior-General das Forças Armadas de 12 de outubro de 2022."
+"[número], Primeiro-Sargento Fuzileiro, [nome]. Estado-Maior-General das Forças Armadas de 12 de outubro de 2022."
 
 deve ler-se:
 
-"9815900, Primeiro-Sargento Fuzileiro, Nuno Rafael dos Santos. Estado-Maior-General das Forças Armadas de 12 de novembro de 2022."
+"[número], Primeiro-Sargento Fuzileiro, [nome]. Estado-Maior-General das Forças Armadas de 12 de novembro de 2022."
 
 Onde se lê:
 
-"09071799, Sargento-Ajudante de Artilharia, Paulo Jorge Antunes da Cruz. Estado-Maior-General das Forças Armadas de 24 de novembro de 2022."
+"[número], Sargento-Ajudante de Artilharia, [nome]. Estado-Maior-General das Forças Armadas de 24 de novembro de 2022."
 
 deve ler-se:
 
-"17191296, Sargento-Ajudante de Artilharia, Paulo Jorge Antunes da Cruz. Estado-Maior-General das Forças Armadas de 24 de novembro de 2022."
+"[número], Sargento-Ajudante de Artilharia, [nome]. Estado-Maior-General das Forças Armadas de 24 de novembro de 2022."
 
 Onde se lê:
 
-"09071799, Sargento-Ajudante de Administração Militar, José Augusto Ribeiro da Silva. Estado-Maior-General das Forças Armadas de 24 de novembro de 2022."
+"[número], Sargento-Ajudante de Administração Militar, [nome]. Estado-Maior-General das Forças Armadas de 24 de novembro de 2022."
 
 deve ler-se:
 
-"06841299, Sargento-Ajudante de Administração Militar, José Augusto Ribeiro da Silva. Estado-Maior-General das Forças Armadas de 24 de novembro de 2022."
+"[número], Sargento-Ajudante de Administração Militar, [nome]. Estado-Maior-General das Forças Armadas de 24 de novembro de 2022."
 
 Onde se lê:
 
-"09071799, Sargento-Ajudante de Administração Militar, José Alberto da Conceição Teixeira. Estado-Maior-General das Forças Armadas de 24 de novembro de 2022."
+"[número], Sargento-Ajudante de Administração Militar, [nome]. Estado-Maior-General das Forças Armadas de 24 de novembro de 2022."
 
 deve ler-se:
 
-"12690392, Sargento-Ajudante de Administração Militar, José Alberto da Conceição Teixeira. Estado-Maior-General das Forças Armadas de 24 de novembro de 2022."
+"[número], Sargento-Ajudante de Administração Militar, [nome]. Estado-Maior-General das Forças Armadas de 24 de novembro de 2022."
 
 Onde se lê:
 
-"09071799, Sargento-Ajudante de Infantaria, Márcio Filipe de Almeida Gonçalves. Estado-Maior-General das Forças Armadas de 24 de novembro de 2022."
+"[número], Sargento-Ajudante de Infantaria, [nome]. Estado-Maior-General das Forças Armadas de 24 de novembro de 2022."
 
 deve ler-se:
 
-"18268602, Sargento-Ajudante de Infantaria, Márcio Filipe de Almeida Gonçalves. Estado-Maior-General das Forças Armadas de 24 de novembro de 2022."
+"[número], Sargento-Ajudante de Infantaria, [nome]. Estado-Maior-General das Forças Armadas de 24 de novembro de 2022."
 
 Onde se lê:
 
-"103598-D, Sargento-Ajudante de Secretariado e Apoio dos Serviços, Carlos Maria Maltez da Silva. Estado-Maior-General das Forças Armadas de 20 de fevereiro de 2023."
+"[número], Sargento-Ajudante de Secretariado e Apoio dos Serviços, [nome]. Estado-Maior-General das Forças Armadas de 20 de fevereiro de 2023."
 
 deve ler-se:
 
-"103598-D, Sargento-Ajudante de Secretariado e Apoio dos Serviços, Carla Cristina do Nascimento de Sousa. Estado-Maior-General das Forças Armadas de 20 de fevereiro de 2023."
+"[número], Sargento-Ajudante de Secretariado e Apoio dos Serviços, [nome]. Estado-Maior-General das Forças Armadas de 20 de fevereiro de 2023."
 
 Onde se lê:
 
-"19258613, Primeiro-Cabo de Susana Sofia Pereira Ferreira. Estado-Maior-General das Forças Armadas de 20 de fevereiro de 2023."
+"[número], Primeiro-Cabo de [nome]. Estado-Maior-General das Forças Armadas de 20 de fevereiro de 2023."
 
 deve ler-se:
 
-"19258613, Primeiro-Cabo da classe de Comunicações Susana Sofia Pereira Ferreira. Estado-Maior-General das Forças Armadas de 20 de fevereiro de 2023."
+"[número], Primeiro-Cabo da classe de Comunicações [nome]. Estado-Maior-General das Forças Armadas de 20 de fevereiro de 2023."
 
 20 de junho de 2024. - O Chefe do Estado-Maior-General das Forças Armadas, José Nunes da Fonseca, General.
 

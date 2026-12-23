@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:873052080:por
 title: Deliberação n.º 941/2024
 short_title: null
-summary: Reconhecimento profissional e pessoal à técnica superior Maria José Martins Guardado.
+summary: Reconhecimento profissional e pessoal à técnica superior [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,11 +84,11 @@ validation:
 
 # Deliberação n.º 941/2024
 
-Considerando ter cessado funções no Instituto da Mobilidade e dos Transportes, I. P., por aposentação, o Conselho Diretivo do IMT, I. P., em reunião de 14 de junho de 2024, deliberou expressar público louvor à técnica superior Maria José Martins Guardado, por ter sido o pilar basilar da área de condutores da Delegação Distrital de Santarém.
+Considerando ter cessado funções no Instituto da Mobilidade e dos Transportes, I. P., por aposentação, o Conselho Diretivo do IMT, I. P., em reunião de 14 de junho de 2024, deliberou expressar público louvor à técnica superior [nome], por ter sido o pilar basilar da área de condutores da Delegação Distrital de Santarém.
 
 A sua capacidade de organização e orientação para o serviço público, aliada a um verdadeiro compromisso com o serviço, a disponibilidade para ensinar novos colegas, propor e divulgar boas práticas na tramitação dos processos relacionados com a área de condutores, elevados conhecimentos técnico-jurídicos, invulgar dedicação, elevada competência e notável zelo patenteados no exercício de funções ao longo de uma carreira de mais de 50 anos ao serviço da Administração Pública, associados a uma postura de irrefutável integridade e relevantes qualidades pessoais e profissionais contribuíram de forma marcante e significativa para o bem deste Instituto.
 
-Por todas as qualidades demonstradas, a técnica superior Maria José Guardado deixa um legado de valor inigualável no IMT, I. P. que importa reconhecer.
+Por todas as qualidades demonstradas, a técnica superior [nome] deixa um legado de valor inigualável no IMT, I. P. que importa reconhecer.
 
 26 de junho de 2024. - O Presidente do Conselho Diretivo, João Jesus Caetano. - 21 de junho de 2024. - A Vogal do Conselho Diretivo, Maria da Luz Rodrigues António. - 20 de junho de 2024. - O Vogal do Conselho Diretivo, Pedro Miguel Silva.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -196,7 +198,7 @@ O Cartão será válido pelo período de um ano, podendo ser, ou não, renovado,
 
 ###### Artigo 15.º
 
-Sempre que se constate o desrespeito dos intervenientes no processo pelos seus compromissos, tal deve ser comunicado, por escrito, dirigido: Exmo. Senhor Presidente da Câmara Municipal de Penacova, Câmara Municipal de Penacova, Largo de Alberto Leitão 3360-191 Penacova.
+Sempre que se constate o desrespeito dos intervenientes no processo pelos seus compromissos, tal deve ser comunicado, por escrito, dirigido: Exmo. Senhor Presidente da Câmara Municipal de Penacova, Câmara Municipal de Penacova, Largo [morada]-191 Penacova.
 
 ###### Artigo 16.º
 

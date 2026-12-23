@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ Deliberação n.º 368/2005 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Mogadouro:
 
-Rosalina Maria Eiras, a. administrativa - início em 1 de Julho de 2004.
+[nome], a. administrativa - início em 1 de Julho de 2004.
 
 Sede da S. R. S. Bragança:
 
-Lúcia de Fátima Inocêncio Afonso Santos, a. administrativa - início em 9 de Agosto de 2004.
+[nome], a. administrativa - início em 9 de Agosto de 2004.
 
 Centro de Saúde de Torre de Moncorvo:
 
-Amadeu Martins Teixeira, a. administrativo - início em 15 de Julho de 2004.
+[nome], a. administrativo - início em 15 de Julho de 2004.
 
 Centro de Saúde de Carrazeda de Ansiães:
 
-Maria José Trigo Borges, a. administrativa - início em 2 de Agosto de 2004.
+[nome], a. administrativa - início em 2 de Agosto de 2004.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

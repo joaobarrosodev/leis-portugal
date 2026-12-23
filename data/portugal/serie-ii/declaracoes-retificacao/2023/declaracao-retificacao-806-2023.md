@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -157,7 +159,7 @@ E. Financiamento
 
 O Programa mobiliza um montante anual indicativo de 6 milhões de euros, sendo 5 milhões de euros provenientes do Fundo Ambiental (Ministério do Ambiente e da Ação Climática) e 1 milhão de euros do Camões - Instituto da Cooperação e da Língua, I. P. (Ministério dos Negócios Estrangeiros), valorizando uma abordagem intergovernamental e o reforço do investimento público na cooperação com os países beneficiários.
 
-O montante poderá evoluir positivamente mediante a avaliação dos resultados obtidos e de novos compromissos internacionais, tais como o novo objetivo coletivo quantificado (New Collective Quantified Goal) no âmbito do Acordo de Paris.
+O montante poderá evoluir positivamente mediante a avaliação dos resultados obtidos e de novos compromissos internacionais, tais como o novo objetivo coletivo quantificado (New [nome]) no âmbito do Acordo de Paris.
 
 A verba indicativa de 6 milhões de euros deverá ser repartida por três tipos de financiamento, da seguinte forma:
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,12 +99,12 @@ validation:
 
 Portaria n.º 7/2000 (2.ª série). - Por portaria de 2 de Dezembro de 1999 do GEN CEME, ingressou nos QP do serviço de assistência religiosa e foi graduado no posto de tenente capelão militar titular, nos termos do artigo 14.º e da alínea a) do n.º 3 do artigo 15.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415), de 26 de Fevereiro, com as alterações introduzidas pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444), de 6 de Março, o seguinte militar:
 
-TEN GRAD capelão militar RC 19378083, António de Oliveira Madureira Loureiro.
+TEN GRAD capelão militar RC [número], [nome].
 
 Este oficial conta a antiguidade do novo posto desde 20 de Setembro de 1993, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 Ingressa nos QP do quadro do serviço de assistência religiosa como capelão militar titular desde 29 de Setembro de 1999.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do CAP SAR 09943278, José Manuel Cecílio Pereira.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do CAP SAR [número], [nome].
 
 7 de Dezembro de 1999. - O Chefe da Repartição, Mário Augusto Mourato Cabrita, coronel de artilharia.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 1154/2000 - AP. - Por despachos do Secretário de Estado dos 
 
 Renovados os contratos de trabalho a termo certo, por um período de seis meses, com as seguintes profissionais:
 
-Maria Manuela Martins Sousa Dias, como auxiliar de acção médica - com efeitos a 1 de Fevereiro de 2000.
+[nome], como auxiliar de acção médica - com efeitos a 1 de Fevereiro de 2000.
 
-Joana Micaela Pires Martins Cruz, como técnica de 2.ª classe de análises clínicas - com efeitos a 2 de Fevereiro de 2000.
+[nome], como técnica de 2.ª classe de análises clínicas - com efeitos a 2 de Fevereiro de 2000.
 
-Olinda da Conceição Ribeiro Machado Melo, como assistente, ramo de farmácia - com efeitos a 1 de Março de 2000.
+[nome], como assistente, ramo de farmácia - com efeitos a 1 de Março de 2000.
 
-Lara Iolanda Valente Sousa Santos, como técnica de 2.ª classe de análises clínicas - com efeitos a 1 de Março de 2000.
+[nome], como técnica de 2.ª classe de análises clínicas - com efeitos a 1 de Março de 2000.
 
-Ana Pontes Silva, como técnica de 2.ª classe de cardiopneumologia - com efeitos a 2 de Março de 2000.
+[nome], como técnica de 2.ª classe de cardiopneumologia - com efeitos a 2 de Março de 2000.
 
 16 de Junho de 2000. - O Administrador-Delegado, Carlos Alberto Silva.

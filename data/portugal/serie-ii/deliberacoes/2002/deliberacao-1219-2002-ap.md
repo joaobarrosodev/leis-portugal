@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1219/2002 - AP. - Por deliberação de 22 de Novembro de 2001 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Autorizada à profissional de enfermagem Luísa Maria Patrício Machado Apóstolo a equiparação a bolseiro, a fim de frequentar o mestrado em Saúde Pública, a tempo parcial, no período de 10 de Outubro de 2001 a 31 de Julho de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Autorizada à profissional de enfermagem [nome] a equiparação a bolseiro, a fim de frequentar o mestrado em Saúde Pública, a tempo parcial, no período de 10 de Outubro de 2001 a 31 de Julho de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 12 de Dezembro de 2001. - Pela Coordenadora, a Directora de Serviços, Adelaide Maria Carvalho China.

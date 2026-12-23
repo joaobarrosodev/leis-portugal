@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1931/2000 - AP. - Por deliberação de 3 de Outubro de 2000 do conselho de administração da Administração Regional de Saúde do Norte, por delegação:
 
-Maria Helena Brito de Oliveira Neves Pereira, assistente graduada de clínica geral - nomeada, em regime de substituição, para o cargo de directora de serviços de saúde da Sub-Região de Saúde de Braga, com efeitos a partir de 16 de Outubro de 2000. (Isento de fiscalização prévia. Não são devidos emolumentos.)
+[nome], assistente graduada de clínica geral - nomeada, em regime de substituição, para o cargo de directora de serviços de saúde da Sub-Região de Saúde de Braga, com efeitos a partir de 16 de Outubro de 2000. (Isento de fiscalização prévia. Não são devidos emolumentos.)
 
 20 de Outubro de 2000. - O Coordenador da Sub-Região de Saúde, José Manuel de Barros Guerra.

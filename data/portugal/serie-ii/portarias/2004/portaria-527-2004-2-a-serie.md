@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ validation:
 
 # Portaria n.º 527/2004 (2.ª série)
 
-Portaria n.º 527/2004 (2.ª série). - O sargento-chefe SE João Salvador Ricardo prestou serviço no Sub-Registo OTAN do Ministério da Defesa Nacional durante quatro anos, ao longo dos quais demonstrou grandes qualidades humanas e profissionais consubstanciadas numa vincada determinação de bem servir, num apurado sentido das responsabilidades, competência técnica e exemplar lealdade, qualidades que, associadas ao bom senso e ponderação com que sempre encarou as situações que se lhe depararam, permitiram-lhe encontrar ou propor soluções eficazes e oportunas.
+Portaria n.º 527/2004 (2.ª série). - O sargento-chefe SE [nome] prestou serviço no Sub-Registo OTAN do Ministério da Defesa Nacional durante quatro anos, ao longo dos quais demonstrou grandes qualidades humanas e profissionais consubstanciadas numa vincada determinação de bem servir, num apurado sentido das responsabilidades, competência técnica e exemplar lealdade, qualidades que, associadas ao bom senso e ponderação com que sempre encarou as situações que se lhe depararam, permitiram-lhe encontrar ou propor soluções eficazes e oportunas.
 
-O sargento-chefe SE Ricardo serviu sempre o Sub-Registo OTAN do Ministério da Defesa Nacional de forma entusiástica, com grande sentido de iniciativa e capacidade de trabalho, que a par de uma facilidade de relacionamento humano muito contribuiu para a eficiência do serviço e bom ambiente de trabalho.
+O sargento-chefe SE [nome] serviu sempre o Sub-Registo OTAN do Ministério da Defesa Nacional de forma entusiástica, com grande sentido de iniciativa e capacidade de trabalho, que a par de uma facilidade de relacionamento humano muito contribuiu para a eficiência do serviço e bom ambiente de trabalho.
 
-Esta comissão no Sub-Registo OTAN do Ministério da Defesa Nacional encerra uma carreira de 36 anos de serviço dedicados com grande empenho e dignidade à Marinha, e, através dela, a Portugal. Pelo que aqui fica dito, o Ministro da Defesa Nacional manifesta público apreço louvando o sargento-chefe SE João Salvador Ricardo pela longa carreira ao serviço da Marinha onde o espírito de bem servir e dedicação estiveram sempre presentes, bem como pelo trabalho desenvolvido e qualidades demonstradas durante a comissão de quatro anos em que serviu no Sub-Registo OTAN deste Ministério.
+Esta comissão no Sub-Registo OTAN do Ministério da Defesa Nacional encerra uma carreira de 36 anos de serviço dedicados com grande empenho e dignidade à Marinha, e, através dela, a Portugal. Pelo que aqui fica dito, o Ministro da Defesa Nacional manifesta público apreço louvando o sargento-chefe SE [nome] pela longa carreira ao serviço da Marinha onde o espírito de bem servir e dedicação estiveram sempre presentes, bem como pelo trabalho desenvolvido e qualidades demonstradas durante a comissão de quatro anos em que serviu no Sub-Registo OTAN deste Ministério.
 
-Assim, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, ao abrigo dos artigos 34.º, 25.º e 27.º, n.º 1, alínea d), do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da defesa nacional de 4.ª classe o sargento-chefe SE João Salvador Ricardo.
+Assim, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, ao abrigo dos artigos 34.º, 25.º e 27.º, n.º 1, alínea d), do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da defesa nacional de 4.ª classe o sargento-chefe SE [nome].
 
 29 de Abril de 2004. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

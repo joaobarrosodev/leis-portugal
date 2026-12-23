@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 723/2002 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 3 de Outubro de 2001:
 
-Paulo Jorge Baptista Feio, especialista de informática, do grau 2, nível 2, do quadro do Hospital de D. Estefânia, designado para o exercício de funções de coordenador técnico da área de informática, pelo período de dois anos, nos termos do artigo 14.º do [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de Março. A presente designação produz efeitos à data de 3 de Outubro de 2001.
+[nome], especialista de informática, do grau 2, nível 2, do quadro do Hospital de D. Estefânia, designado para o exercício de funções de coordenador técnico da área de informática, pelo período de dois anos, nos termos do artigo 14.º do [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de Março. A presente designação produz efeitos à data de 3 de Outubro de 2001.
 
 28 de Fevereiro de 2002. - Pelo Conselho de Administração, o Presidente, Luís Nunes.

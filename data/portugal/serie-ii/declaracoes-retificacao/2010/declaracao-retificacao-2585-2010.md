@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:899461:por
 title: Declaração de Rectificação n.º 2585/2010
 short_title: null
-summary: Rectifica a portaria de promoção a ASPOF do ASPOFG PIL 134002-G, Emanuel Oliveira Correia
+summary: Rectifica a portaria de promoção a [nome] [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ validation:
 
 # Declaração de rectificação n.º 2585/2010
 
-Manda o Chefe do Estado-Maior da Força Aérea, nos termos da alínea a) do n.º 1 do artigo 296.º, da alínea a) do artigo 304.º e do n.º 3 do artigo 305.º, todos do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, e ao abrigo do artigo 148.º do Código do Procedimento Administrativo, que seja rectificada a portaria n.º 307/2008, publicada no Diário da República, 2.ª série, n.º 39, de 25 de Fevereiro de 2009, a p. 7537, respeitante à promoção a aspirante a oficial do ASPOG PIL 134002 G, Emanuel Oliveira Correia CFMTFA.
+Manda o Chefe do Estado-Maior da Força Aérea, nos termos da alínea a) do n.º 1 do artigo 296.º, da alínea a) do artigo 304.º e do n.º 3 do artigo 305.º, todos do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, e ao abrigo do artigo 148.º do Código do Procedimento Administrativo, que seja rectificada a portaria n.º 307/2008, publicada no Diário da República, 2.ª série, n.º 39, de 25 de Fevereiro de 2009, a p. 7537, respeitante à promoção a aspirante a oficial do [nome] [número] G, [nome].
 
 Assim, onde se lê «Conta a antiguidade e os efeitos administrativos desde 12SET07.» deve ler-se «Conta a antiguidade e os efeitos administrativos desde 17 de Dezembro de 2005.»
 
-Alfragide, 25 de Novembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+Alfragide, 25 de Novembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204044227

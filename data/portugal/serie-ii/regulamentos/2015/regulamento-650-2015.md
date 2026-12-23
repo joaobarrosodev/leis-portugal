@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,7 +137,7 @@ d) O aluno de mestrado não poderá realizar a dissertação em regime de tempo 
 
 e) O aluno no regime de estudos em tempo parcial não pode frequentar simultaneamente 2 ciclos de estudos;
 
-f) As normas aplicáveis ao estudante em regime de estudos em tempo parcial em cursos de doutoramento são as que constam no regulamento de Estudos de Pós-Graduação da Universidade de Lisboa ([Despacho n.º 2950/2015](https://diariodarepublica.pt/dr/detalhe/despacho/2950-2015-66831697) de 23 de março). O número de anos em que um doutorando pode estar inscrito em regime de tempo parcial não pode ultrapassar os quatro, correspondendo cada ano em tempo parcial a meio ano em tempo integral, nomeadamente para efeito de duração máxima e mínima do ciclo de estudos (de acordo com o Regulamento Geral dos Ciclos de Estudos Conducentes ao Grau de Doutor do ISA, regulamento n.º 539/2015 de 12 de agosto).
+f) As normas aplicáveis ao estudante em regime de estudos em tempo parcial em cursos de doutoramento são as que constam no regulamento de Estudos de Pós-Graduação da Universidade de Lisboa ([Despacho n.º 2950/2015](https://diariodarepublica.pt/dr/detalhe/despacho/2950-2015-66831697) de 23 de março). O número de anos em que um doutorando pode estar inscrito em regime de tempo parcial não pode ultrapassar os quatro, correspondendo cada ano em tempo parcial a meio ano em tempo integral, nomeadamente para efeito de duração máxima e mínima do ciclo de estudos (de acordo com o Regulamento Geral dos Ciclos de Estudos Conducentes ao Grau de Doutor [nome], regulamento n.º 539/2015 de 12 de agosto).
 
 2 - O regime de estudante em tempo parcial permanece válido durante o ano letivo em que é solicitado. A transição do regime de estudos em tempo parcial para tempo integral é objeto de requerimento, devidamente fundamentado, dirigido ao Presidente do ISA até trinta dias após a inscrição no regime de tempo parcial.
 

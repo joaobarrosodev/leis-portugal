@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,25 +99,25 @@ validation:
 
 Por terem sido publicados com inexatidão no Diário da República, 2.ª série, n.º 76, de 17 de abril de 2024, os avisos infraindicados, retificam-se os mesmos nos seguintes termos:
 
-[Aviso n.º 8130/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/8130-2024-860805760), manutenção do contrato do Doutor João Manuel da Fonseca Gomes de Lemos como professor auxiliar da Faculdade de Medicina da Universidade de Coimbra
+[Aviso n.º 8130/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/8130-2024-860805760), manutenção do contrato do Doutor [nome] como professor auxiliar da Faculdade de Medicina da Universidade de Coimbra
 
 No paragrafo único, onde se lê:
 
-"Por despacho exarado a 24/03/2024, pelo Magnífico Reitor da Universidade de Coimbra, Professor Doutor Amílcar Falcão, proferido no uso de competência própria, foi autorizada, a partir de 01/09/2024, a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, do Professor Doutor João Manuel da Fonseca Gomes de Lemos, como Professor Auxiliar, em regime de tempo integral, do mapa de pessoal da Universidade de Coimbra, para o exercício de funções na Faculdade de Medicina da Universidade de Coimbra, nos termos do artigo 25.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto."
+"Por despacho exarado a 24/03/2024, pelo Magnífico Reitor da Universidade de Coimbra, Professor Doutor Amílcar Falcão, proferido no uso de competência própria, foi autorizada, a partir de 01/09/2024, a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, do Professor Doutor [nome], como Professor Auxiliar, em regime de tempo integral, do mapa de pessoal da Universidade de Coimbra, para o exercício de funções na Faculdade de Medicina da Universidade de Coimbra, nos termos do artigo 25.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto."
 
 deve ler-se:
 
-"Por despacho exarado a 24 de março de 2024, pelo magnífico reitor da Universidade de Coimbra, Prof. Doutor Amílcar Falcão, proferido no uso de competência própria, foi autorizada, a partir de 1 de setembro de 2024, a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, do Prof. Doutor João Manuel da Fonseca Gomes de Lemos, como professor auxiliar, em regime de tempo integral, do mapa de pessoal da Universidade de Coimbra, para o exercício de funções na Faculdade de Medicina da Universidade de Coimbra, nos termos do artigo 25.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto."
+"Por despacho exarado a 24 de março de 2024, pelo magnífico reitor da Universidade de Coimbra, Prof. Doutor Amílcar Falcão, proferido no uso de competência própria, foi autorizada, a partir de 1 de setembro de 2024, a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, do Prof. [nome], como professor auxiliar, em regime de tempo integral, do mapa de pessoal da Universidade de Coimbra, para o exercício de funções na Faculdade de Medicina da Universidade de Coimbra, nos termos do artigo 25.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto."
 
-[Aviso n.º 8131/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/8131-2024-860805761), manutenção do contrato da Doutora Natália Sofia Cláudio António como professora auxiliar da Faculdade de Medicina da Universidade de Coimbra
+[Aviso n.º 8131/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/8131-2024-860805761), manutenção do contrato da Doutora [nome] como professora auxiliar da Faculdade de Medicina da Universidade de Coimbra
 
 No paragrafo único, onde se lê:
 
-"Por despacho exarado a 24/03/2024, pelo Magnífico Reitor da Universidade de Coimbra, Professor Doutor Amílcar Falcão, proferido no uso de competência própria, foi autorizada, a partir de 01/09/2024, a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, da Professora Doutora Natália Sofia Cláudio António, como Professora Auxiliar, em regime de tempo integral, do mapa de pessoal da Universidade de Coimbra, para o exercício de funções na Faculdade de Medicina da Universidade de Coimbra, nos termos do artigo 25.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto."
+"Por despacho exarado a 24/03/2024, pelo Magnífico Reitor da Universidade de Coimbra, Professor Doutor Amílcar Falcão, proferido no uso de competência própria, foi autorizada, a partir de 01/09/2024, a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, da Professora [nome], como Professora Auxiliar, em regime de tempo integral, do mapa de pessoal da Universidade de Coimbra, para o exercício de funções na Faculdade de Medicina da Universidade de Coimbra, nos termos do artigo 25.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto."
 
 deve ler-se:
 
-"Por despacho exarado a 24 de março de 2024, pelo magnífico reitor da Universidade de Coimbra, Prof. Doutor Amílcar Falcão, proferido no uso de competência própria, foi autorizada, a partir de 1 de setembro de 2024, a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, da Prof.ª Doutora Natália Sofia Cláudio António, como professora auxiliar, em regime de tempo integral, do mapa de pessoal da Universidade de Coimbra, para o exercício de funções na Faculdade de Medicina da Universidade de Coimbra, nos termos do artigo 25.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto."
+"Por despacho exarado a 24 de março de 2024, pelo magnífico reitor da Universidade de Coimbra, Prof. Doutor Amílcar Falcão, proferido no uso de competência própria, foi autorizada, a partir de 1 de setembro de 2024, a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, da Prof.ª [nome], como professora auxiliar, em regime de tempo integral, do mapa de pessoal da Universidade de Coimbra, para o exercício de funções na Faculdade de Medicina da Universidade de Coimbra, nos termos do artigo 25.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto."
 
 24 de abril de 2024. - A Chefe de Divisão da Divisão de Recrutamento e Gestão de Contratos, Lília Sofia Lopes Marques.
 

@@ -4,7 +4,7 @@ id: pt:dre:1916920:por
 title: Declaração de Rectificação n.º 1074/2011
 short_title: null
 summary: Rectifica o despacho n.º 8573/2011, publicado no Diário da República, 2.ª série, de 24 de Junho de 2011, referente
-  a Isabel Maria Mendes de Almeida Mendes dos Santos
+  a [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1074/2011
 
-Por ter saído com inexactidão o despacho n.º 8573/2011, publicado no Diário da República, 2.ª série, n.º 120, de 24 de Junho de 2011, a p. 26582, rectifica-se a publicação referente a Isabel Maria Mendes de Almeida Mendes dos Santos, pelo que onde se lê «autorizada a passar à situação de licença extraordinária, pelo período de dez anos, com efeitos a 29 de Junho de 2010» deve ler-se «autorizada a passar à situação de licença extraordinária, pelo período de 10 anos, com efeitos a 6 de Maio de 2011».
+Por ter saído com inexactidão o despacho n.º 8573/2011, publicado no Diário da República, 2.ª série, n.º 120, de 24 de Junho de 2011, a p. [número], rectifica-se a publicação referente a [nome], pelo que onde se lê «autorizada a passar à situação de licença extraordinária, pelo período de dez anos, com efeitos a 29 de Junho de 2010» deve ler-se «autorizada a passar à situação de licença extraordinária, pelo período de 10 anos, com efeitos a 6 de Maio de 2011».
 
 27 de Junho de 2011. - A Secretária-Geral, Maria Isabel Lopes Afonso Pereira Leitão.
 

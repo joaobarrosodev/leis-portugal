@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 # Portaria n.º 338/2004 (2.ª série)
 
-Portaria n.º 338/2004 (2.ª série). - Pela [Portaria n.º 362/76](https://diariodarepublica.pt/dr/detalhe/portaria/362-1976-427098), de 12 de Junho, foi expropriado a José Manuel Passanha Guedes o prédio rústico denominado "Esfola Caras", com a área de 254,7250 ha, inscrito sobre o artigo matricial 3 da secção C da freguesia de Santiago do Escoural, concelho de Montemor-o-Novo.
+Portaria n.º 338/2004 (2.ª série). - Pela [Portaria n.º 362/76](https://diariodarepublica.pt/dr/detalhe/portaria/362-1976-427098), de 12 de Junho, foi expropriado a [nome] o prédio rústico denominado "Esfola Caras", com a área de 254,7250 ha, inscrito sobre o artigo matricial 3 da secção C da freguesia de Santiago do Escoural, concelho de Montemor-o-Novo.
 
-Na sequência do pedido de reversão apresentado por José Luís Barreira Passanha Guedes e João Carlos Barreira Passanha Guedes, legítimos herdeiros do sujeito passivo da expropriação, foi organizado e instruído o respectivo processo administrativo no decurso do qual foi constatado que sobre o referido prédio rústico está pendente um concurso público para arrendamento do mesmo, pelo que, nos termos do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, e do parecer da auditoria jurídica do Ministério da Agricultura, do Desenvolvimento Rural e das Pescas na informação n.º 7/97, de 13 de Janeiro, homologado por despacho de 15 de Janeiro de 1997 do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, estão preenchidos os requisitos legais para a reversão.
+Na sequência do pedido de reversão apresentado por [nome], legítimos herdeiros do sujeito passivo da expropriação, foi organizado e instruído o respectivo processo administrativo no decurso do qual foi constatado que sobre o referido prédio rústico está pendente um concurso público para arrendamento do mesmo, pelo que, nos termos do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, e do parecer da auditoria jurídica do Ministério da Agricultura, do Desenvolvimento Rural e das Pescas na informação n.º 7/97, de 13 de Janeiro, homologado por despacho de 15 de Janeiro de 1997 do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, estão preenchidos os requisitos legais para a reversão.
 
 Nestes termos, manda o Governo, pelo Primeiro-Ministro e pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, ao abrigo do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, reverter a favor dos requerentes o prédio rústico denominado "Esfola Caras", com a área de 254,7250 ha, determinando-se, para o efeitos, a derrogação da [Portaria n.º 362/76](https://diariodarepublica.pt/dr/detalhe/portaria/362-1976-427098), de 12 de Junho, na parte em que expropria tal área.
 

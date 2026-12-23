@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Ao abrigo do disposto nos n.os 3 e 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680) de 20 de Agosto, e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, o Conselho de Administração delibera:
 
-1 - Delegar na administradora hospitalar Dr.ª Maria do Rosário Soares Franco Beirão, responsável pela área de recursos humanos do Hospital Miguel Bombarda, a competência para a prática dos seguintes actos:
+1 - Delegar na administradora hospitalar Dr.ª [nome], responsável pela área de recursos humanos do Hospital Miguel Bombarda, a competência para a prática dos seguintes actos:
 
 a) Autorizar os pedidos de férias e respectivas alterações, nos termos da legislação e normas internas aplicáveis;
 
@@ -114,7 +116,7 @@ k) Solicitar aos serviços centrais informações e pareceres sobre matéria de 
 
 l) Assinar toda a correspondência ou expediente necessário relativo ao Serviço de Recursos Humanos, com a faculdade de subdelegar.
 
-2 - Delegar na administradora hospitalar Dr.ª Cristina Maria Miguel Cunha, responsável pela área de doentes do Hospital Miguel Bombarda, a competência para a prática dos seguintes actos:
+2 - Delegar na administradora hospitalar Dr.ª [nome], responsável pela área de doentes do Hospital Miguel Bombarda, a competência para a prática dos seguintes actos:
 
 a) Assinar termos de responsabilidade relativos a consultas externas, meios complementares de diagnóstico e terapêutica e outros actos médicos, destinados a assegurar a prestação de cuidados de saúde a doentes internados, nos casos em que se verifique ausência ou insuficiência de meios.
 

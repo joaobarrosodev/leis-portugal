@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 551/2001 - AP. - Por deliberação do conselho de administração deste Hospital de 25 de Janeiro de 2001:
 
-Cristina Maria Vairinho Alves Figueiredo, assistente administrativa do Instituto Português do Sangue - autorizada a prorrogação da requisição neste Hospital, por mais um ano, com efeitos a partir de 1 de Fevereiro de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa do Instituto Português do Sangue - autorizada a prorrogação da requisição neste Hospital, por mais um ano, com efeitos a partir de 1 de Fevereiro de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 20 de Fevereiro de 2001. - O Director, Alfredo Lacerda Cabral.

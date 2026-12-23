@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,29 +94,29 @@ validation:
 
 Por deliberação de 19 de Dezembro de 2008 do Conselho Directivo do Instituto Portuário e dos Transportes Marítimos, I. P.:
 
-José António Rico dos Santos - nomeado, precedendo concurso, Inspector Superior Assessor Principal, da carreira de inspecção de navios, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeado, precedendo concurso, Inspector Superior Assessor Principal, da carreira de inspecção de navios, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-Manuel António da Cruz Galveia - nomeado, precedendo concurso, Inspector Superior Assessor Principal, da carreira de inspecção de navios, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeado, precedendo concurso, Inspector Superior Assessor Principal, da carreira de inspecção de navios, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-José Manuel Pereira Maciel Andrade - nomeado, precedendo concurso, Inspector Superior Assessor Principal, da carreira de inspecção de navios, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeado, precedendo concurso, Inspector Superior Assessor Principal, da carreira de inspecção de navios, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-António José Borrani Crisóstomo Teixeira - nomeado, precedendo concurso, Assessor Principal, da carreira de técnico superior, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeado, precedendo concurso, Assessor Principal, da carreira de técnico superior, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-Alcinda Paiva Caramona Antunes - nomeada, precedendo concurso, Assessor, da carreira de técnico superior, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeada, precedendo concurso, Assessor, da carreira de técnico superior, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-Maria Luisa Fernandes de Sousa - nomeada, precedendo concurso, Técnico Superior Principal, da carreira de técnico superior, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeada, precedendo concurso, Técnico Superior Principal, da carreira de técnico superior, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-Júlio Portela Bernardino - nomeado, precedendo concurso, Técnico Superior Principal, da carreira de técnico superior, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeado, precedendo concurso, Técnico Superior Principal, da carreira de técnico superior, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-José Manuel Ribeiro Leal - nomeado, precedendo concurso, Técnico Superior Principal, da carreira de técnico superior, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeado, precedendo concurso, Técnico Superior Principal, da carreira de técnico superior, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
-Carla Maria Coelho Fonseca - nomeada, precedendo concurso, Técnico Superior Principal, da carreira de técnico superior, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 266/2004](https://diariodarepublica.pt/dr/detalhe/portaria/266-2004-532643), de 15 de Março.
+[nome] - nomeada, precedendo concurso, Técnico Superior Principal, da carreira de técnico superior, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 266/2004](https://diariodarepublica.pt/dr/detalhe/portaria/266-2004-532643), de 15 de Março.
 
-Maria Gisela Miranda Pires - nomeada, precedendo concurso, Técnico Superior Principal, da carreira de técnico superior, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 266/2004](https://diariodarepublica.pt/dr/detalhe/portaria/266-2004-532643), de 15 de Março.
+[nome] - nomeada, precedendo concurso, Técnico Superior Principal, da carreira de técnico superior, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 266/2004](https://diariodarepublica.pt/dr/detalhe/portaria/266-2004-532643), de 15 de Março.
 
-Teresa Sofia Claro Gonçalves - nomeada, precedendo concurso, Técnico Superior Principal, da carreira de técnico superior, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 266/2004](https://diariodarepublica.pt/dr/detalhe/portaria/266-2004-532643), de 15 de Março.
+[nome] - nomeada, precedendo concurso, Técnico Superior Principal, da carreira de técnico superior, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 266/2004](https://diariodarepublica.pt/dr/detalhe/portaria/266-2004-532643), de 15 de Março.
 
-Marina Gomes Matias - nomeada, precedendo concurso, Assessor, da carreira de consultor jurídico, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
+[nome] - nomeada, precedendo concurso, Assessor, da carreira de consultor jurídico, do quadro de pessoal transitório, constante do mapa I anexo à [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas)
 

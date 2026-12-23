@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:123473465:por
 title: Regulamento n.º 586/2019
 short_title: null
-summary: Regulamento «Constância Maior Valor», Ação 4 - Valoriza-te, Valoriza-nos - Atribuição de Bolsas de Estudo ao Ensino
-  Superior
+summary: Regulamento «[nome]», Ação 4 - Valoriza-te, Valoriza-nos - Atribuição de Bolsas de Estudo ao Ensino Superior
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +98,7 @@ validation:
 
 # Regulamento n.º 586/2019
 
-«Constância Maior Valor», Ação 4 - Valoriza-te, Valoriza-nos - Atribuição de Bolsas de Estudo ao Ensino Superior
+«[nome]», Ação 4 - Valoriza-te, Valoriza-nos - Atribuição de Bolsas de Estudo ao Ensino Superior
 
 O Município de Constância, no uso das atribuições e as competências que lhe estão cometidas pelo artigo 241.º da Constituição da República Portuguesa, e ao abrigo da alínea k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, propôs à Assembleia Municipal de Constância, em 22 de fevereiro de 2019, que aprovou o presente Regulamento.
 
@@ -343,7 +344,7 @@ O presente Regulamento entra em vigor no dia seguinte ao da sua publicação nos
 
 22 - Revogação:
 
-É revogada a versão da Ação 4. «Valoriza-te, Valoriza-nos» do Regulamento Constância Maior Valor, aprovada pela Assembleia Municipal na sua sessão de 19.12.2016
+É revogada a versão da Ação 4. «Valoriza-te, Valoriza-nos» do Regulamento [nome], aprovada pela Assembleia Municipal na sua sessão de 19.12.2016
 
 26 de junho de 2019. - O Presidente da Câmara Municipal, Sérgio Miguel Santos Pereira de Oliveira.
 

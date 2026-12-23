@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:904227448:por
 title: Deliberação n.º 104/2025
 short_title: null
-summary: Aprovação do Regulamento «Prémio Fátima Espírito Santo».
+summary: Aprovação do Regulamento «Prémio [nome]».
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ validation:
 
 # Deliberação n.º 104/2025
 
-Aprovação do Regulamento “Prémio Fátima Espírito Santo”
+Aprovação do Regulamento “Prémio [nome]”
 
 O Instituto Português do Mar e da Atmosfera, I. P. (IPMA, I. P.) é o laboratório do Estado que tem por missão assegurar a prossecução das estratégias e políticas nacionais nos domínios do mar e da atmosfera, promovendo e coordenando a investigação, o desenvolvimento tecnológico, a inovação e a prestação de serviços, sendo investido nas funções de autoridade nacional do clima, da sismologia, do geomagnetismo e da meteorologia, com exceção da meteorologia aeronáutica civil, nos termos da sua Lei Orgânica, consagrada no Decreto-Lei n.º 68/20212, de 20 de março, com as alterações introduzidas pelo [Decreto-Lei n.º 236/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-2015-70686130), de 14 de outubro e pelo [Decreto-Lei n.º 75/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2024-892125865), de 22 de outubro.
 
 Conforme resulta do artigo 3.º, n.º 2, alínea a) da sua Lei Orgânica, o IPMA, I. P. tem como atribuições a promoção, coordenação e realização das atividades de investigação, experimentação e demonstração no domínio da meteorologia e do clima.
 
-Nessa conformidade e no seguimento da aposentação, por limite de idade, da Mestre Maria de Fátima Espírito Santo Coelho, Diretora de Serviços do Departamento de Meteorologia e Geofísica, desde 1 de novembro de 2018, e trabalhadora deste Instituto durante cerca de 40 anos, no dia 4 de outubro de 2024, o Conselho Diretivo deliberou prestar-lhe a devida homenagem, instituindo o “Prémio Fátima Espírito Santo”.
+Nessa conformidade e no seguimento da aposentação, por limite de idade, da Mestre [nome], Diretora de Serviços do Departamento de Meteorologia e Geofísica, desde 1 de novembro de 2018, e trabalhadora deste Instituto durante cerca de 40 anos, no dia 4 de outubro de 2024, o Conselho Diretivo deliberou prestar-lhe a devida homenagem, instituindo o “Prémio [nome]”.
 
 Este prémio visa galardoar trabalhos científicos e/ou académicos nas áreas da Meteorologia e do Clima realizados por jovens investigadores até aos 35 anos e terá periodicidade bienal.
 
@@ -104,15 +106,15 @@ Através da referida deliberação foi, ainda, aprovado o regulamento do concurs
 
 9 de janeiro de 2025. - O Vogal do Conselho Diretivo, Telmo Jorge Alves de Carvalho.
 
-## ANEXO — Regulamento do “Prémio Fátima Espírito Santo”
+## ANEXO — Regulamento do “Prémio [nome]”
 
 ###### Artigo 1.º — Objeto
 
-Este regulamento aplica-se ao concurso para atribuição do “Prémio Fátima Espírito Santo”, com uma periodicidade bienal que visa galardoar trabalhos científicos e/ou académicos nas áreas da Meteorologia e do Clima realizados por jovens investigadores até aos 35 anos.
+Este regulamento aplica-se ao concurso para atribuição do “Prémio [nome]”, com uma periodicidade bienal que visa galardoar trabalhos científicos e/ou académicos nas áreas da Meteorologia e do Clima realizados por jovens investigadores até aos 35 anos.
 
 ###### Artigo 2.º — Destinatários
 
-1 - Podem candidatar-se ao “Prémio Fátima Espírito Santo” jovens investigadores até aos 35 anos.
+1 - Podem candidatar-se ao “Prémio [nome]” jovens investigadores até aos 35 anos.
 
 2 - Os membros do júri e o Conselho Diretivo do IPMA, I. P. não podem candidatar-se ao prémio previsto no presente regulamento.
 
@@ -170,7 +172,7 @@ g) Solicitar o parecer ou a colaboração de qualquer entidade ou individualidad
 
 3 - O concurso é lançado através de anúncio, publicado no site do IPMA, I. P., em https://www.ipma.pt, e nas redes sociais do instituto, onde constam o período de candidatura, formulário de candidatura, regulamento, composição do júri, valor do prémio e ponderações dos critérios de avaliação critérios.
 
-4 - As candidaturas são dirigidas ao júri do prémio “Prémio Fátima Espírito Santo”, através de formulário disponível no site do Instituto.
+4 - As candidaturas são dirigidas ao júri do prémio “Prémio [nome]”, através de formulário disponível no site do Instituto.
 
 5 - São admitidos ao concurso e elegíveis ao prémio apenas trabalhos em língua portuguesa e/ou inglesa e inéditos.
 

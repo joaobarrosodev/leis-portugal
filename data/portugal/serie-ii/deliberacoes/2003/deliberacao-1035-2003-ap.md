@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1035/2003 - AP. - Por deliberação de 2 de Julho de 2003 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Ilda Maria dos Santos Perdigoto, enfermeira no Centro de Saúde da Figueira da Foz - autorizada e ratificada a celebração de contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, pelo período de três meses, a partir de 7 de Julho de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira no Centro de Saúde da Figueira da Foz - autorizada e ratificada a celebração de contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, pelo período de três meses, a partir de 7 de Julho de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de Julho de 2003. - Pelo Coordenador, a Directora de Serviços, Adelaide Maria Carvalho China.

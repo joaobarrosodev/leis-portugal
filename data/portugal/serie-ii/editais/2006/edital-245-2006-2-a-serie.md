@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor António Manuel Dias Farinha, professor catedrático da Faculdade de Letras da Universidade de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Letras da Universidade de Lisboa.
 
-Doutor José Esteves Pereira, professor catedrático da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
 
-Doutor José Adelino Eufrásio de Campos Maltez, professor catedrático do Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
 
-Doutor António Costa de Albuquerque de Sousa Lara, professor catedrático do Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
 
-Doutor António Marques Bessa, professor catedrático do Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

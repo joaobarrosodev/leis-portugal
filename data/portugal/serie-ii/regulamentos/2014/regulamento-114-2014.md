@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Regulamento n.º 114/2014
 
-Dr. Carlos Alexandre Henriques Saldanha, Chefe de Divisão de Administração Urbanismo e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 21 de novembro de 2013.
+Dr. [nome], Chefe de Divisão de Administração Urbanismo e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 21 de novembro de 2013.
 
 Torna público que, a Assembleia Municipal de Elvas, no uso da competência conferida pela alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, aprovou em sessão de 27 de fevereiro de 2014, sob proposta da Câmara Municipal, aprovada em sua reunião realizada no dia 12 de fevereiro de 2014, a alteração ao Regulamento de Ocupação Municipal dos Tempos Livres - OMTL, e para os efeitos legais é feita a presente publicação da referida alteração ao Regulamento.
 

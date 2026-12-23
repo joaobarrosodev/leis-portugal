@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,33 +92,33 @@ validation:
 
 # Edital n.º 944/2005 (2.ª série)
 
-Edital n.º 944/2005 (2.ª série). - Por despacho de 21 de Novembro de 2005 do vice-reitor da Universidade Técnica de Lisboa Prof. Doutor António Romão, proferido por delegação, é constituído, de acordo com o estabelecido no artigo 46.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo aviso n.º 5557/2005 (2.ª série), publicado no Diário da República, 2.ª série, n.º 105, de 1 de Junho de 2005, para provimento de um lugar de professor associado para o Departamento de Matemática, grupo de disciplinas de Análise Matemática ou Geometria ou Topologia, do Instituto Superior Técnico, nos seguintes termos:
+Edital n.º 944/2005 (2.ª série). - Por despacho de 21 de Novembro de 2005 do vice-reitor da Universidade Técnica de Lisboa Prof. [nome], proferido por delegação, é constituído, de acordo com o estabelecido no artigo 46.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo aviso n.º 5557/2005 (2.ª série), publicado no Diário da República, 2.ª série, n.º 105, de 1 de Junho de 2005, para provimento de um lugar de professor associado para o Departamento de Matemática, grupo de disciplinas de Análise Matemática ou Geometria ou Topologia, do Instituto Superior Técnico, nos seguintes termos:
 
 Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Eduardo Manuel Freire Marques de Sá, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor Miguel de Paula Nogueira Ramos, professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
 
-Doutora Maria Teresa de Lemos Monteiro Fernandes, professora catedrática da Faculdade de Ciências da Universidade de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Ciências da Universidade de Lisboa.
 
-Doutor Mário Sequeira Rodrigues Figueira, professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
 
-Doutor José Agostinho Basto Gonçalves, professor catedrático da Faculdade de Ciências da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade do Porto.
 
-Doutor António Franco de Oliveira Falcão, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor António Francisco Ferreira dos Santos, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Luís Pereira de Quintanilha e Mendonça Dias Torres Magalhães, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Carlos Alberto Varelas da Rocha, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutora Ana Bela Ferreira Cruzeiro Zambrini, professora catedrática do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Luís Manuel Gonçalves Barreira, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

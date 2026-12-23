@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,9 +116,9 @@ Papel normal A4 - 50$ - 0,249 euros;
 
 Papel normal A3 - 100$ - 0,499 euros;
 
-Papel Ink Jet A4 - 100$ - 0,499 euros;
+Papel [nome] A4 - 100$ - 0,499 euros;
 
-Papel Ink Jet A3 - 175$ - 0,873 euros;
+Papel [nome] A3 - 175$ - 0,873 euros;
 
 Papel glossy A4 - 200$ - 0,998 euros;
 

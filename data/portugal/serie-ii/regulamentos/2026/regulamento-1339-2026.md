@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,7 +170,7 @@ A coordenação do Projeto “Vivências Seniores” compete à Junta de Fregues
 
 ###### Artigo 5.º — Local de funcionamento
 
-O Projeto “Vivências Seniores” funciona no Centro de Convívio e Desportivo “Vítor Oliveira”, da Junta de Freguesia de Matosinhos, situado na Rua Augusto Gomes, 313, 4450-053 Matosinhos.
+O Projeto “Vivências Seniores” funciona no Centro de Convívio e Desportivo “[nome]”, da Junta de Freguesia de Matosinhos, situado na Rua Augusto Gomes, 313, 4450-053 Matosinhos.
 
 ###### Artigo 6.º — Competências
 
@@ -242,7 +244,7 @@ c) Pessoas com menos de 65 anos de idade, sem grau de dependência, mas devidame
 
 ###### Artigo 10.º — Inscrição/Reinscrição
 
-1 - A inscrição nas atividades do Projeto “Vivências Seniores” será efetuada presencialmente no Centro de Convívio e Desportivo “Vítor Oliveira” em Matosinhos.
+1 - A inscrição nas atividades do Projeto “Vivências Seniores” será efetuada presencialmente no Centro de Convívio e Desportivo “[nome]” em Matosinhos.
 
 2 - A inscrição só é válida após preenchimento da ficha de inscrição (Anexo I) e pagamento da taxa correspondente.
 
@@ -282,7 +284,7 @@ c) Conhecer as normas de funcionamento do Projeto “Vivências Seniores”;
 
 d) Ter condições de segurança para realização de todas as aulas/atividades;
 
-e) Ter o contacto do Centro de Convívio e Desportivo “Vítor Oliveira” a fim de colocar todas as questões que considerarem pertinentes;
+e) Ter o contacto do Centro de Convívio e Desportivo “[nome]” a fim de colocar todas as questões que considerarem pertinentes;
 
 f) Ter transporte para as atividades sempre que se justifique;
 

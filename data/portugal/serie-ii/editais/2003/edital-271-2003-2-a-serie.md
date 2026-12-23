@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,18 +156,18 @@ Serão especialmente valorizados os itens considerados adequados à área e grup
 
 8 - O júri tem a seguinte constituição:
 
-Presidente - Fernando Manuel Gomes de Sousa, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Presidente - [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
 Vogais efectivos:
 
-José Manuel Bagarrão Paraíso, professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa.
+[nome], professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Pedro Alexandre de Seia e Cunha Ribeiro Pereira, professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa.
+[nome], professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa.
 
 Vogais suplentes:
 
-Jorge Manuel Rodrigues Martins Pião, professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa.
+[nome], professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Hernâni Jorge Cardoso Mergulhão, professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa.
+[nome], professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa.
 
 21 de Fevereiro de 2003. - Pelo Presidente do Conselho Directivo, (Assinatura ilegível.)

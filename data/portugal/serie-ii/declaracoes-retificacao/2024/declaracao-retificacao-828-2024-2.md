@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 828/2024/2
 
-Marta Inês Dinis Brás Cardoso Fernandes, Vice-Presidente da Câmara Municipal de Figueiró dos Vinhos, torna público, para efeitos de retificação, que no [Aviso n.º 20611/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/20611-2024-887971539), publicado no Diário da República, 2.ª série, n.º 180, de 17 de setembro de 2024, onde se lê "que seja mantida a Comissão de Serviço da Arq.ª Sónia Maria Dias Costa no Cargo de Chefe da Unidade Ordenamento do Território e Urbanismo, por haver afinidade da maioria das funções na nova Divisão que foi criada expressamente igual em termos orgânicos e funcionais e sucede à anteriormente existente e de que era titular desde 03 de agosto de 2020, mantendo-se a decorrer o prazo desde essa data." deve ler-se "que seja mantida a Comissão de Serviço da Arq.ª Sónia Maria Dias Costa no Cargo de Chefe da Unidade Ordenamento do Território e Urbanismo, por haver afinidade da maioria das funções na nova Unidade que foi criada expressamente igual em termos orgânicos e funcionais e sucede à anteriormente existente e de que era titular desde 03 de agosto de 2020, mantendo-se a decorrer o prazo desde essa data."
+Marta Inês Dinis Brás Cardoso Fernandes, Vice-Presidente da Câmara Municipal de Figueiró dos Vinhos, torna público, para efeitos de retificação, que no [Aviso n.º 20611/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/20611-2024-887971539), publicado no Diário da República, 2.ª série, n.º 180, de 17 de setembro de 2024, onde se lê "que seja mantida a Comissão de Serviço da Arq.ª [nome] no Cargo de Chefe da Unidade Ordenamento do Território e Urbanismo, por haver afinidade da maioria das funções na nova Divisão que foi criada expressamente igual em termos orgânicos e funcionais e sucede à anteriormente existente e de que era titular desde 03 de agosto de 2020, mantendo-se a decorrer o prazo desde essa data." deve ler-se "que seja mantida a Comissão de Serviço da Arq.ª [nome] no Cargo de Chefe da Unidade Ordenamento do Território e Urbanismo, por haver afinidade da maioria das funções na nova Unidade que foi criada expressamente igual em termos orgânicos e funcionais e sucede à anteriormente existente e de que era titular desde 03 de agosto de 2020, mantendo-se a decorrer o prazo desde essa data."
 
 20 de setembro de 2024. - A Vice-Presidente da Câmara Municipal, Marta Inês Dinis Brás Cardoso Fernandes.
 

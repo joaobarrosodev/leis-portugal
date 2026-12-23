@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Deliberação n.º 1692/2002. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 16 de Outubro de 2002:
 
-Ana Rita Filipe Monteiro, Carla Andrésia Albasini Mourão e Elsa Maria Venâncio Gomes, técnicas superiores vinculadas ao Instituto para o Desenvolvimento Social em regime de contrato individual de trabalho - autorizada a requisição para o Instituto de Gestão Financeira da Segurança Social, nos termos do disposto no artigo 31.º do [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, com efeitos a 1 de Novembro de 2002.
+[nome], [nome], técnicas superiores vinculadas ao Instituto para o Desenvolvimento Social em regime de contrato individual de trabalho - autorizada a requisição para o Instituto de Gestão Financeira da Segurança Social, nos termos do disposto no artigo 31.º do [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, com efeitos a 1 de Novembro de 2002.
 
-Margarida Alexandra dos Mártires Rodrigues Jordão, técnica principal vinculada ao Instituto para o Desenvolvimento Social em regime de contrato individual de trabalho - autorizada a requisição para o Instituto de Gestão Financeira da Segurança Social, nos termos do disposto no artigo 31.º do [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, com efeitos a 1 de Novembro de 2002.
+[nome], técnica principal vinculada ao Instituto para o Desenvolvimento Social em regime de contrato individual de trabalho - autorizada a requisição para o Instituto de Gestão Financeira da Segurança Social, nos termos do disposto no artigo 31.º do [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, com efeitos a 1 de Novembro de 2002.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

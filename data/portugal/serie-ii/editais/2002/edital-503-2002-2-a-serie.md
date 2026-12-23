@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,53 +184,53 @@ III - A comissão de avaliação é presidida pela directora do Gabinete das Rel
 
 1 - Artes visuais:
 
-Efectivo - Dr.ª Lúcia Soares Marques.
+Efectivo - Dr.ª [nome].
 
-Suplente - Dr.ª Adelaide Ginga Tchen.
+Suplente - Dr.ª [nome].
 
 2 - Conservação e restauro do património arquitectónico:
 
-Efectivo - Dr.ª Maria José Moinhos.
+Efectivo - Dr.ª [nome].
 
-Suplente - Arquitecta Irene Frazão.
+Suplente - [nome].
 
 3 - Conservação e restauro do património móvel:
 
 3.1 - Conservação preventiva:
 
-Efectivo - Engenheira Isabel Ribeiro.
+Efectivo - Engenheira [nome].
 
-Suplente - Dr.ª Ana Isabel Seruy.
+Suplente - Dr.ª [nome].
 
 3.2 - Pedra e pedra policromada:
 
-Efectivo - Dr.ª Gabriela Carvalho.
+Efectivo - Dr.ª [nome].
 
-Suplente - Técnica de conservação e restauro Alexandrina Barreiro.
+Suplente - Técnica de conservação e restauro [nome].
 
 4 - Museus:
 
-Efectivo - Dr.ª Anabela Carvalho.
+Efectivo - Dr.ª [nome].
 
-Suplente - Dr.ª Maria Amélia Fernandes.
+Suplente - Dr.ª [nome].
 
 5 - Conservação e restauro em cinema:
 
-Efectivo - Filipe Boavida.
+Efectivo - [nome].
 
-Suplente - Dr.ª Sara Moreira.
+Suplente - Dr.ª [nome].
 
 6 - Fotografia:
 
-Efectivo - Engenheiro Luís Pavão.
+Efectivo - Engenheiro [nome].
 
-Suplente - Dr. Fernando Costa.
+Suplente - Dr. [nome].
 
 7 - Arqueologia:
 
-Efectivo - Doutor José Eduardo Mateus.
+Efectivo - Doutor [nome].
 
-Suplente - Dr.ª Cidália Maria Pereira Duarte.
+Suplente - Dr.ª [nome].
 
 8 - Artes do espectáculo:
 
@@ -236,21 +238,21 @@ Suplente - Dr.ª Cidália Maria Pereira Duarte.
 
 Dança:
 
-Efectivo - Prof. Doutor Daniel Tércio Ramos Guimarães.
+Efectivo - Prof. [nome].
 
-Suplente - Dr.ª Maria de Assis Swinnerton.
+Suplente - Dr.ª [nome].
 
 Teatro:
 
-Efectivo - Doutora Vera de San-Payo Lemos.
+Efectivo - Doutora [nome].
 
-Suplente - Prof.ª Doutora Maria João Brilhante.
+Suplente - Prof.ª [nome].
 
 8.2 - Música:
 
-Efectivo - Dr. José Luís Mendes da Maia.
+Efectivo - Dr. [nome].
 
-Suplente - Dr.ª Ana Paula Meira de Carvalho.
+Suplente - Dr.ª [nome].
 
 IV - O número total de bolsas a atribuir não deverá ser superior a 15.
 

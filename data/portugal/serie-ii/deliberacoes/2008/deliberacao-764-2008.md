@@ -4,7 +4,7 @@ id: pt:dre:1208763:por
 title: Deliberação n.º 764/2008
 short_title: null
 summary: Autorização da cessação, a seu pedido, da comissão de serviço no cargo de director de serviços de saúde da Sub-Região
-  de Saúde de Setúbal do chefe de serviço de clínica geral Dr. Francisco Amílcar do Vale
+  de Saúde de Setúbal do chefe de serviço de clínica geral Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Deliberação n.º 764/2008
 
-Por deliberação de 28 de Fevereiro de 2008 do Conselho Directivo da ARSLVT, I. P., foi autorizada a cessação, a seu pedido, da comissão de serviço no cargo de Director de Serviços de Saúde da Sub-Região de Saúde de Setúbal do Chefe de Serviço de Clínica Geral, Dr. Francisco Amílcar do Vale, com efeitos a partir de 01/02/2008.
+Por deliberação de 28 de Fevereiro de 2008 do Conselho Directivo da ARSLVT, I. P., foi autorizada a cessação, a seu pedido, da comissão de serviço no cargo de Director de Serviços de Saúde da Sub-Região de Saúde de Setúbal do Chefe de Serviço de Clínica Geral, Dr. [nome], com efeitos a partir de 01/02/2008.
 
 3 de Março de 2008. - O Coordenador, Rui António Correia Monteiro.

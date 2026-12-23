@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Declaração n.º 151/2004 (2.ª série):
 
-Raul José Banha Padeiro - convertida em definitiva, em 12 de Maio de 2004, a nomeação em comissão de serviço como motorista de ligeiros, no quadro do pessoal do Tribunal da Relação de Évora, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Não carece de fiscalização prévia do Tribunal de Contas. Os encargos são suportados pelo Orçamento do Estado.)
+[nome] - convertida em definitiva, em 12 de Maio de 2004, a nomeação em comissão de serviço como motorista de ligeiros, no quadro do pessoal do Tribunal da Relação de Évora, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Não carece de fiscalização prévia do Tribunal de Contas. Os encargos são suportados pelo Orçamento do Estado.)
 
 19 de Maio de 2004. - A Directora de Serviços, Helena Almeida.

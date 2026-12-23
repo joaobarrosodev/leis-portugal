@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,12 +148,12 @@ Presidente - Prof. Doutor João Pedro de Barros, professor-coordenador da Escola
 
 Vogais efectivos:
 
-Prof. Doutor Alberto Manuel Vara Branco, professor-coordenador da Escola Superior de Educação de Viseu e presidente do conselho directivo da ESEV.
+Prof. [nome], professor-coordenador da Escola Superior de Educação de Viseu e presidente do conselho directivo da ESEV.
 
-Mestre Álvaro Manuel Teixeira Bonito, professor-adjunto da Escola Superior de Educação de Viseu.
+Mestre [nome], professor-adjunto da Escola Superior de Educação de Viseu.
 
 Vogal suplente:
 
-Mestra Maria Dalila Aguiar Rodrigues, professora-adjunta da Escola Superior de Educação de Viseu.
+[nome], professora-adjunta da Escola Superior de Educação de Viseu.
 
 1 de Março de 2000. - O Presidente, João Pedro de Barros.

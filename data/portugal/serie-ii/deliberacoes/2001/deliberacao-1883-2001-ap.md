@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1883/2001 - AP. - Por deliberação do conselho de administração de 3 de Outubro de 2001:
 
-Ana Paula Esteves Talaia do Amaral, Cecília Olímpia Pereira Neto, Clementina da Conceição Gomes, Esmeralda da Glória Fernandes Pereira da Silva, Isaura Vitoriano Roma Caleira, Maria Emília da Conceição Vieira Vicente, Maria de Fátima Serra Mimoso Ruas, Maria João Reis Santos Meirinha e Maria Manuela Gonçalves Gomes Fialho - nomeadas definitivamente, após concurso interno de acesso limitado, assistentes administrativos especialistas do quadro deste Hospital, ficando exoneradas do lugar anterior após a data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - nomeadas definitivamente, após concurso interno de acesso limitado, assistentes administrativos especialistas do quadro deste Hospital, ficando exoneradas do lugar anterior após a data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 4 de Outubro de 2001. - O Director, Alfredo Lacerda Cabral.

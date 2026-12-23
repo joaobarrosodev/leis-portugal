@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,9 +132,9 @@ Maria Elisa Carvalho Ferraz, Presidente da Câmara Municipal de Vila do Conde
 
 Pelo Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos
 
-Maria Helena Rodrigues, Presidente
+[nome], Presidente
 
-José Carlos Fragosos, Vice-Presidente e Dirigente
+[nome], Vice-Presidente e Dirigente
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -564,9 +566,9 @@ Maria Elisa Carvalho Ferraz, Presidente da Câmara Municipal de Vila do Conde.
 
 Pela Associação Sindical:
 
-Maria Helena Rodrigues, na qualidade de Presidente do STE.
+[nome], na qualidade de Presidente do STE.
 
-José Carlos Fragosos, na qualidade de Vice-Presidente e Dirigente do STE.
+[nome], na qualidade de Vice-Presidente e Dirigente do STE.
 
 Depositado em 09 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 214/2015, a fl. 62 do livro n.º 1.
 

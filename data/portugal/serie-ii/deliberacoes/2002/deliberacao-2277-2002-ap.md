@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,36 +86,36 @@ validation:
 
 Deliberação n.º 2277/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 13 de Novembro de 2002, foram nomeados, precedendo concurso, para a categoria de assistente administrativo especialista, os funcionários abaixo indicados, ficando exonerados da categoria que eram detentores a partir da data de aceitação:
 
-Albino Carvalho Alves da Silva.
+[nome].
 
-Amélia da Conceição Pereira Miranda.
+[nome].
 
-Ana Paula Ribeiro Teixeira Veiga Coelho.
+[nome].
 
-Aurora Afonseca Campos.
+[nome].
 
-Esperança Maria Silva Martins Oliveira.
+[nome].
 
-Maria Adelaide da Silva Abreu Rodrigues.
+[nome].
 
-Maria do Céu Rodrigues Vieira de Sousa.
+[nome].
 
-Maria Deolinda da Costa Ramalho.
+[nome].
 
-Maria da Glória Martins Moreira.
+[nome].
 
-Maria José Laranjeira Baptista.
+[nome].
 
-Maria Prudência Cruz Novo Oliveira.
+[nome].
 
-Maria Teresa Silva Costa Cunha.
+[nome].
 
-Olívia Lopes Vieira.
+[nome].
 
-Paula Quintas de Jesus Silva.
+[nome].
 
-José Manuel Leal Lopes Brandão.
+[nome].
 
-Rosa Maria Campos Baptista Silva.
+[nome].
 
 18 de Novembro de 2002. - O Director, Pedro dos Reis Pedroso Lima.

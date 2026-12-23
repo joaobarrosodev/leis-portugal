@@ -4,7 +4,7 @@ id: pt:dre:205694738:por
 title: Declaração de Retificação n.º 12/2023
 short_title: null
 summary: Retifica o Despacho n.º 7175/2022, de 3 de junho, relativo à consolidação de mobilidade intercarreiras do trabalhador
-  José Carlos Dias de Sousa
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +93,15 @@ validation:
 
 # Declaração de Retificação n.º 12/2023
 
-Retificação do [Despacho n.º 7175/2022](https://diariodarepublica.pt/dr/detalhe/despacho/7175-2022-184382340), de 3 de junho, relativo à consolidação de mobilidade intercarreiras do trabalhador José Carlos Dias de Sousa
+Retificação do [Despacho n.º 7175/2022](https://diariodarepublica.pt/dr/detalhe/despacho/7175-2022-184382340), de 3 de junho, relativo à consolidação de mobilidade intercarreiras do trabalhador [nome]
 
-Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 108, de 3 de junho de 2022, o [Despacho n.º 7175/2022](https://diariodarepublica.pt/dr/detalhe/despacho/7175-2022-184382340), relativo à consolidação de mobilidade intercarreiras do trabalhador José Carlos Dias de Sousa, retifica-se que onde se lê:
+Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 108, de 3 de junho de 2022, o [Despacho n.º 7175/2022](https://diariodarepublica.pt/dr/detalhe/despacho/7175-2022-184382340), relativo à consolidação de mobilidade intercarreiras do trabalhador [nome], retifica-se que onde se lê:
 
-«Assim, atento o exposto, determino, com efeitos a 01.01.2022, a consolidação da mobilidade intercarreiras do trabalhador José Carlos Dias de Sousa, na carreira e categoria de Técnico Superior, nos termos do artigo 99.º-A, do anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho [...].»
+«Assim, atento o exposto, determino, com efeitos a 01.01.2022, a consolidação da mobilidade intercarreiras do trabalhador [nome], na carreira e categoria de Técnico Superior, nos termos do artigo 99.º-A, do anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho [...].»
 
 deve ler-se:
 
-«Assim, atento o exposto, determino, com efeitos a 01.02.2021, a consolidação da mobilidade intercarreiras do trabalhador José Carlos Dias de Sousa, na carreira e categoria de técnico superior, nos termos do artigo 99.º-A, do anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho [...].»
+«Assim, atento o exposto, determino, com efeitos a 01.02.2021, a consolidação da mobilidade intercarreiras do trabalhador [nome], na carreira e categoria de técnico superior, nos termos do artigo 99.º-A, do anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho [...].»
 
 15 de dezembro de 2022. - O Reitor, Luís Ferreira.
 

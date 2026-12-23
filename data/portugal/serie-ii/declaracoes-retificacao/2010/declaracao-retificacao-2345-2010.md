@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2345/2010
 
-Por não ter assinado o respectivo contrato, é retirado da lista publicada no Diário da República, 2.ª série, n.º 120, de 23 de Junho de 2010, a p. 34 310, aviso (extracto) n.º 12 520/2010 (2.ª série), o trabalhador Luís Miguel Barreira Fraga.
+Por não ter assinado o respectivo contrato, é retirado da lista publicada no Diário da República, 2.ª série, n.º 120, de 23 de Junho de 2010, a p. 34 310, aviso (extracto) n.º 12 520/2010 (2.ª série), o trabalhador [nome].
 
 5 de Novembro de 2010. - O Director de Serviços, Laudelino Pinheiro.
 

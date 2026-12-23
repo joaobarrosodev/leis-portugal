@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -934,9 +936,9 @@ c) Os pisos superiores sejam destinados à habitação.
 
 6 - Sem prejuízo do disposto nos números anteriores, está dispensada da apresentação do estudo justificativo previsto no artigo 39.º, a alteração do uso do rés-do-chão dos edifícios situados nos seguintes eixos:
 
-a) Sá da Bandeira, Tenente Valadim, Lourenço Almeida de Azevedo, Almeida Garrett, Alexandre Herculano, Oliveira de Matos, Castro Mattoso;
+a) Sá da Bandeira, Tenente Valadim, [nome], Almeida Garrett, [nome], Oliveira de Matos, [nome];
 
-b) Bernardo de Albuquerque;
+b) [nome];
 
 c) Figueira da Foz;
 
@@ -3586,7 +3588,7 @@ Autorização das operações de loteamento
 
 5 - Extractos das plantas de implantação e de condicionantes do plano de pormenor, assinalando devidamente a área objecto da operação.
 
-6 - Planta de localização e enquadramento à escala a fornecer pela Câmara Municipal, assinalando devidamente os limites da área objecto da operação, incluindo uma faixa envolvente com dimensão adequada à avaliação da integração da operação na área em que se insere, assinalando os elementos ou valores naturais e construídos, infra-estruturas existentes e as servidões administrativas e restrições de utilidade pública, incluindo os solos abrangidos pelos regimes de RAN e REN.
+6 - Planta de localização e enquadramento à escala a fornecer pela Câmara Municipal, assinalando devidamente os limites da área objecto da operação, incluindo uma faixa envolvente com dimensão adequada à avaliação da integração da operação na área em que se insere, assinalando os elementos ou valores naturais e construídos, infra-estruturas existentes e as servidões administrativas e restrições de utilidade pública, incluindo os solos abrangidos pelos regimes de [nome].
 
 7 - Declaração conjunta nos termos do disposto no [Decreto-Lei n.º 292/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/292-1995-689635), de 14 de Novembro, dos técnicos que integram a equipa técnica, com identificação do coordenador técnico do projecto.
 
@@ -3630,7 +3632,7 @@ Licenciamento das operações de loteamento
 
 5 - Extractos das plantas de ordenamento e de condicionantes do plano municipal de ordenamento do território vigente, de maior pormenor, assinalando a área objecto da operação.
 
-6 - Planta de localização e enquadramento à escala a fornecer pela Câmara Municipal, assinalando devidamente os limites da área objecto da operação, incluindo uma faixa envolvente com dimensão adequada à avaliação da integração da operação na área em que se insere, assinalando os elementos ou valores naturais e construídos, infra-estruturas existentes e as servidões administrativas e restrições de utilidade pública, incluindo os solos abrangidos pelos regimes de RAN e REN. (ver nota a)
+6 - Planta de localização e enquadramento à escala a fornecer pela Câmara Municipal, assinalando devidamente os limites da área objecto da operação, incluindo uma faixa envolvente com dimensão adequada à avaliação da integração da operação na área em que se insere, assinalando os elementos ou valores naturais e construídos, infra-estruturas existentes e as servidões administrativas e restrições de utilidade pública, incluindo os solos abrangidos pelos regimes de [nome]. (ver nota a)
 
 7 - Declaração conjunta nos termos do disposto no [Decreto-Lei n.º 292/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/292-1995-689635), de 14 de Novembro, dos técnicos que integram a equipa técnica, com identificação do coordenador técnico do projecto.
 
@@ -5066,7 +5068,7 @@ b) Construção não precedida de loteamento: Taxas pela emissão da licença, p
 
 3.º cenário - encargo único:
 
-Esta possibilidade está descrita no livro Perequação Taxas e Cedências, Administração Urbanística em Portugal da autoria de Jorge Carvalho e Fernanda Paula de Oliveira, correspondendo essencialmente à agregação das diferentes componentes pecuniárias num único encargo, encargo urbanístico, assumindo-o como o somatório das duas taxas e cedências, qualquer que seja o tipo de operação urbanística: loteamento ou edificação não precedida de loteamento;
+Esta possibilidade está descrita no livro Perequação Taxas e Cedências, Administração Urbanística em Portugal da autoria de [nome], correspondendo essencialmente à agregação das diferentes componentes pecuniárias num único encargo, encargo urbanístico, assumindo-o como o somatório das duas taxas e cedências, qualquer que seja o tipo de operação urbanística: loteamento ou edificação não precedida de loteamento;
 
 Esta possibilidade ultrapassa as eventuais controversas jurídicas nas situações em que não ocorram obras realizadas pelo município directamente associáveis à operação urbanística que suscitou a aplicação da taxa;
 
@@ -5226,7 +5228,7 @@ Toda a argumentação exposta até aqui pressupõe que o território onde as inf
 
 Mas, há infra-estruturas de rede que não assentam na estrutura já existente da circulação rodoviária, utilizando, por exemplo, o espaço aéreo.
 
-Ora, segundo Marcelo Caetano (in Manual de Direito Administrativo) o elenco dos bens do domínio público municipal está sujeito ao princípio da taxatividade: "...o carácter público das coisas deve resultar sempre de taxativo preceito legal ou do uso directo e imediato do público."
+Ora, segundo [nome] (in Manual de Direito Administrativo) o elenco dos bens do domínio público municipal está sujeito ao princípio da taxatividade: "...o carácter público das coisas deve resultar sempre de taxativo preceito legal ou do uso directo e imediato do público."
 
 Ou seja, não se demonstrando que estamos perante um bem que integra o domínio público municipal, logo não se verifica a inconstitucionalidade da norma que isentou a PT de pagar taxas, porque também não violou o princípio da autonomia local (artigo 238.º, n.º 1 da CRP), nem a regra de que as receitas das autarquias provenientes da gestão do seu património são receitas autárquicas obrigatórias (artigo 283.º, n.º 3 da CRP).
 
@@ -5238,6 +5240,6 @@ Pretende-se com o presente documento a compreensão da problemática das taxas u
 
 (nota 1) Nesta abordagem a problemática das empresas de rede a palavra "licenciamento" é usada no sentido de controlo administrativo.
 
-(nota 2) Este trabalho teve por base o parecer jurídico elaborado pelo Dr. Pedro Gonçalves, a pedido da ANMP, a propósito da ocupação do domínio público municipal pelas empresas de rede (as condições de ocupação e, em especial, a questão da cobrança de taxas municipais pelo ocupação).
+(nota 2) Este trabalho teve por base o parecer jurídico elaborado pelo Dr. [nome], a pedido da ANMP, a propósito da ocupação do domínio público municipal pelas empresas de rede (as condições de ocupação e, em especial, a questão da cobrança de taxas municipais pelo ocupação).
 
 (nota 3) Sobre a situação actual da cada uma das empresas de rede esta ser elaborado um quadro comparativo quanto à ocupação/utilização do domínio público, na vertente de controlo prévio da obra e sujeição a taxas.

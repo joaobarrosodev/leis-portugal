@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1936/2009
 
 O despacho n.º 17 951/2008, de 3 de Julho, publicado no Diário da República, 2.ª série, n.º 127, saiu publicado com inexactidão.
 
-Sendo assim, onde se lê «Grupo 200 - Irene Castelo Alves - Ciências Sociais e Humanas» deve-se ler «Grupo 400 - Irene Castelo Alves - História».
+Sendo assim, onde se lê «Grupo 200 - [nome] - Ciências Sociais e Humanas» deve-se ler «Grupo 400 - [nome] - História».
 
 6 de Agosto de 2009. - A Directora, Rosa Maria Ramalho Martins Ralo.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1097227:por
 title: Deliberação n.º 638/2007
 short_title: null
-summary: Nomeação de Ana Maria Matos Cabral de Castro na categoria de técnico especialista de fisioterapia da carreira técnica
-  de diagnóstico e terapêutica
+summary: Nomeação de [nome] na categoria de técnico especialista de fisioterapia da carreira técnica de diagnóstico e terapêutica
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 638/2007
 
-Por deliberação do conselho de administração de 27 de Fevereiro de 2007, foi Ana Maria Matos Cabral de Castro, técnica principal de fisioterapia da carreira de pessoal técnico de diagnóstico e terapêutica deste Hospital, nomeada definitivamente, precedendo concurso, na categoria de técnico especialista de fisioterapia, escalão 1, índice 175, da carreira de pessoal técnico de diagnóstico e terapêutica do quadro de pessoal deste Hospital, ficando exonerada do lugar que ocupa com efeitos à data da aceitação da nomeação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração de 27 de Fevereiro de 2007, foi [nome], técnica principal de fisioterapia da carreira de pessoal técnico de diagnóstico e terapêutica deste Hospital, nomeada definitivamente, precedendo concurso, na categoria de técnico especialista de fisioterapia, escalão 1, índice 175, da carreira de pessoal técnico de diagnóstico e terapêutica do quadro de pessoal deste Hospital, ficando exonerada do lugar que ocupa com efeitos à data da aceitação da nomeação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Março de 2007. - O Presidente do Conselho de Administração, Lino Mesquita Machado.

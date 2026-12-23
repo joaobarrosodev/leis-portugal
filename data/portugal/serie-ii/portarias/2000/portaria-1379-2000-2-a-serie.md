@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 1379/2000 (2.ª série)
 
-Portaria n.º 1379/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas do artigo 258.º e do n.º 2 do artigo 233.º, ambos do CJM, e da portaria do GEN CEME, de 2 de Junho de 2000, exonerar do cargo de defensor oficioso do Tribunal Militar Territorial de Coimbra o COR INF RES NIM 50063111, Luís Andrade de Barros, a partir de 30 de Setembro de 2000.
+Portaria n.º 1379/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas do artigo 258.º e do n.º 2 do artigo 233.º, ambos do CJM, e da portaria do GEN CEME, de 2 de Junho de 2000, exonerar do cargo de defensor oficioso do Tribunal Militar Territorial de Coimbra o COR INF RES NIM [número], [nome], a partir de 30 de Setembro de 2000.
 
 23 de Agosto de 2000. - O Chefe do Estado-Maior do Exército, António Eduardo Queiroz Martins Barrento, general.

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -383,13 +385,13 @@ Nota. - Este quadro deverá ser preenchido discriminando as despesas mais releva
 
 No ano letivo anterior
 
-Bolsa de Estudo: SIM___ NÃO___ Montante:___
+Bolsa de Estudo: [nome]:___
 
 Outro: ___ Qual?___
 
 No presente ano letivo, solicitou apoio a outra entidade para além da Câmara Municipal?
 
-Bolsa de Estudo: SIM___ NÃO___ Montante:___
+Bolsa de Estudo: [nome]:___
 
 Entidade: ___
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,9 +113,9 @@ Nos termos do n.º 1 do artigo 13.º em conjugação com os n.os 1 e 3 do artigo
 
 1 - Renovar, sob proposta conjunta do presidente do Tribunal de Contas e do governador do Banco de Portugal, os mandatos dos seguintes vogais não executivos do conselho superior do Conselho das Finanças Públicas, cujo mérito e experiência nas áreas económica e de finanças públicas é evidenciado nas notas curriculares, que constam do anexo à presente resolução e da qual fazem parte integrante:
 
-a) George Kopits;
+a) [nome];
 
-b) Carlos José Fonseca Marinheiro.
+b) [nome].
 
 2 - Estabelecer que a presente resolução produz efeitos a 22 de dezembro de 2014.
 
@@ -121,84 +123,6 @@ b) Carlos José Fonseca Marinheiro.
 
 ## ANEXO — Notas curriculares
 
-George Kopits
-
-Habilitações académicas:
-
-1971 - Doutoramento em Economia pela Universidade de Georgetown.
-
-1965 - Licenciatura em Relações Internacionais pela Universidade de Georgetown.
-
-1964 - Universidade de Fribourg, Suiça.
-
-Atividade profissional:
-
-Desde 2011 - Membro sénior do Woodrow Wilson Internacional Center for Scholars, EUA.
-
-De 2009 a 2011 - Presidente do Conselho orçamental da Hungria.
-
-De 2004 a 2009 - Membro do Conselho Monetário do Banco Central da Hungria.
-
-De 1996 a 2003 - Diretor-Adjunto do Departamento de Assuntos Orçamentais do FMI.
-
-De 1993 a 1996 - Representante Permanente Sénior do FMI na Hungria.
-
-De 1988 a 1993 - Chefe, Assuntos Fiscais Especiais, FMI.
-
-1990 - Líder do Grupo de Missão para a Economia da União Soviética (FMI/OCDE/BM).
-
-De 1975 a 1988 - Economista Sénior, Departamento Europeu, FMI.
-
-De 1969 a 1974 - Economista Financeiro, Departamento do Tesouro dos EUA (Office of the Secretary).
-
-1968 - Assistente de Investigação, Brookings Institution.
-
-Nomeações académicas:
-
-Desde 2004 - Professor Visitante, Universidade Centro-Europeia, Budapeste.
-
-2004 - Professor Visitante, Universidade Cape Town.
-
-2004 - Professor Visitante, Universidade de Bocconi.
-
-1997-98 - Professor Visitante, Universidade de Siena.
-
-1997-98 - Investigador Visitante, Universidade de Viena.
-
-1973-79 - Professor Visitante, Universidade de Johns Hopkins, SAIS.
-
-George Kopits realiza atualmente investigação sobre a crise na zona euro. Recentemente integrou a Comissão para a Reforma do Enquadramento Macro-Orçamental no Peru, e presidiu ao grupo de referência da Organização de Cooperação e Desenvolvimento Económico (OCDE) sobre instituições orçamentais independentes.
-
-Para além do seu envolvimento na definição de políticas na Hungria e nos EUA, liderou equipas de assistência técnica e foi consultor em vários domínios de política económica de governos na Europa (Áustria, Bélgica, Irlanda, Portugal, Ucrânia, Rússia, Reino Unido),na América Latina (Argentina, Brasil, Costa Rica, Equador, México, Peru, Venezuela), na Ásia (China, Índia, Indonésia, Israel) e em África (Madagáscar, Nigéria, África do Sul). É autor de numerosas publicações. Entre os títulos mais recentes, contam-se: Restoring Public Debt Sustainability (coord., Oxford University Press, 2013) e Ireland's Fiscal Framework: Options for the Future, (Economic and Social Review, vol. 45, n.º1, Spring 2014, pp. 135-158). É membro da Academia Húngara das Ciências.
-
-Carlos José Fonseca Marinheiro
-
-Qualificações académicas:
-
-Doutoramento em Economia pela Universidade Católica de Leuven (KUL), Bélgica (2003), tendo elaborado a dissertação «EMU and Fiscal Stabilisation Policy: the case of small countries», sob orientação do Prof. Doutor Paul de Grauwe.
-
-MBA, Mestrado em Gestão (Master in Business Administration) pela KUL (2000).
-
-Mestrado em Economia Europeia pela Faculdade de Economia da Universidade de Coimbra (1996), tendo elaborado a dissertação «O Teorema da Equivalência Ricardiana: discussão teórica e aplicação à economia portuguesa», sob orientação do Prof. Doutor João de Sousa Andrade.
-
-Licenciado em Economia pela Faculdade de Economia da Universidade de Coimbra (1993).
-
-Experiência Profissional:
-
-Desde 2012, vogal não executivo do conselho superior do Conselho das Finanças Públicas.
-
-De novembro de 2006 a fevereiro de 2012 - Consultor da Unidade Técnica de Apoio Orçamental (UTAO) da Assembleia da República, em regime de mobilidade interna (Universidade de Coimbra) e, desde 21.02.2011, coordenador da UTAO.
-
-Desde 24.09.2003 - Professor Auxiliar das disciplinas de Econometria Aplicada e Política Económica (Licenciatura de Economia) e de Política Orçamental (no Mestrado em Economia), da Faculdade de Economia da Universidade de Coimbra (FEUC).
-
-De 05.04.1996 a 23.09.2003 - Assistente das disciplinas de Introdução à Economia, Econometria Aplicada e Política Económica na FEUC.
-
-De 05.11.1993 a 04.04.1996 - Assistente Estagiário da disciplina de Introdução à Economia na FEUC.
-
-2005 - 2006 - Coordenador dos Programas de Mestrado e Doutoramento em Economia da FEUC.
-
-Agosto de 2005 - Professor visitante da Universidade Agostinho Neto (Luanda, Angola) - Mestrado em Economia do Desenvolvimento.
-
-Membro colaborador do Grupo de Estudos Monetários e Financeiros (GEMF) da FEUC. O principal interesse de investigação centra-se na área da política orçamental no contexto da União Económica e Monetária (UEM).
+[…]
 
 208233726

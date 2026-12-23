@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1128,7 +1130,7 @@ QUADRO 1.3.A - CONTA CONSOLIDADA DA ADMINISTRAÇÃO CENTRAL E SEGURANÇA SOCIAL 
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2001/02/036000001/0000200207.pdf)
 
-(nota 25) Não inclui o FRDP, a Assembleia da República, o Instituto Nacional do Desporto, o Teatro Nacional S. Carlos e as Contas de Ordem. Nas receitas correntes do subsector Estado estão incluídas as Reposições Não Abatidas e os Recursos Próprios Comunitários.
+(nota 25) Não inclui o FRDP, a Assembleia da República, o Instituto Nacional do Desporto, o Teatro Nacional [nome] e as Contas de Ordem. Nas receitas correntes do subsector Estado estão incluídas as Reposições Não Abatidas e os Recursos Próprios Comunitários.
 
 1.4 - Subsector Estado
 
@@ -1268,7 +1270,7 @@ Pela via da dotação provisional, estão em causa os seguintes reforços:
 
 - A ADSE com mais de 9,2 milhões de contos, dos quais 8,9 milhões de contos relacionados com encargos com a saúde e os restantes 0,3 milhões de contos destinados à aquisição de um terreno para as novas instalações;
 
-- Mais 8,3 milhões de contos, respeitante à Contribuição Financeira de Portugal para a União Europeia na componente Recursos Próprios IVA;
+- Mais 8,3 milhões de contos, respeitante à Contribuição Financeira de Portugal para a União Europeia na componente Recursos [nome];
 
 - A Direcção-Geral dos Impostos com mais de 5,1 milhões de contos, dos quais 2,8 milhões aplicados em despesas com pessoal decorrentes, nomeadamente, da entrada de 1.000 Liquidadores Tributários, do reposicionamento de funcionários por progressão de escalão e da aplicação do [Decreto-Lei n.º 404/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-1998-191111), de 18 de Dezembro. Refira-se, ainda que, 1,4 milhões de contos foram utilizados na aquisição de bens e serviços correntes, e 0,9 milhões de contos revestiram a forma de transferência para o Fundo de Estabilização Tributária (FET) para pagamento dos suplementos ao pessoal tributário;
 
@@ -1716,7 +1718,7 @@ No plano fiscal destaca-se a entrada em vigor da Lei Geral Tributária (aprovada
 
 O n.º 10 do artigo 29.º da [Lei n.º 87-B/98](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), de 31 de Dezembro, instituí o regime transitório das apostas mútuas hípicas a vigorar a partir da concessão e nos cinco anos posteriores. O regime traduz-se na isenção de IRS e na isenção de imposto do selo sobre os bilhetes emitidos e sobre os prémios pagos aos apostadores (para apostas efectuadas dentro dos hipódromos), bem como na fixação de taxas de sujeição a imposto do selo.
 
-O n.º 10 do artigo 32.º da [Lei n.º 87-B/98](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520) altera a alínea b) do n.º 2 artigo 6.º do [Decreto-Lei n.º 127/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-1990-331998), de 17 de Abril (ver nota 36), sobre a assistência mútua das autoridades competentes dos Estados membros (troca de informação) no domínio de vários impostos indirectos (IVA e IEC's), estendendo a dispensa de notificação da pessoa em relação à qual são prestadas as informações aos elementos relacionados, directa ou indirectamente, com facturas (e não apenas aos elementos que delas constam).
+O n.º 10 do artigo 32.º da [Lei n.º 87-B/98](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520) altera a alínea b) do n.º 2 artigo 6.º do [Decreto-Lei n.º 127/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-1990-331998), de 17 de Abril (ver nota 36), sobre a assistência mútua das autoridades competentes dos Estados membros (troca de informação) no domínio de vários impostos indirectos ([nome]'s), estendendo a dispensa de notificação da pessoa em relação à qual são prestadas as informações aos elementos relacionados, directa ou indirectamente, com facturas (e não apenas aos elementos que delas constam).
 
 O n.º 1 do artigo 42.º da [Lei n.º 87-B/98](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520) altera a redacção dos artigos 32.º, 34.º e 49.º-C do Estatuto dos Benefícios Fiscais (EBF) de aplicação em sede de IRS ou IRC. Pelo artigo 32.º os dividendos de acções adquiridas na sequência de processo de privatização realizado até ao final do ano de 2002 (anteriormente sem limite temporal) contam apenas por 50 por cento do seu quantitativo, líquido de outros benefícios, desde a data de início do processo até decorridos os cinco primeiros exercícios encerrados após a sua data de finalização. As novas regras do artigo 34.º, aplicáveis aos rendimentos líquidos, positivos ou negativos, de contratos de futuros e opções celebrados em bolsa de valores (nas demais condições), vêm possibilitar a renúncia ao benefício previsto nos seus n.os 2 e 3 (atenuação temporária e decrescente da sua tributação, até 2001, nos casos em que não seja aplicável o disposto no n.º 1). O n.º 2 do artigo 49.º-C vem flexibilizar o prazo da comunicação à administração, até ao fim do primeiro mês do período de tributação relativo ao exercício de opção, pelos sujeitos passivos de IRS e IRC que adoptem o sistema de inventário permanente, para poderem beneficiar da majoração em 1,3 do valor da dotação da provisão para depreciação das existências, calculada nos termos do Código do IRC.
 
@@ -1800,7 +1802,7 @@ Aos créditos especiais em contrapartida de Reposições não abatidas nos pagam
 
 Os créditos especiais afectos a Contas de ordem (11,8 milhões contos) são originados, essencialmente, por organismos tutelados pelos Ministérios do Equipamento, do Planeamento e da Administração do Território (5,8 milhões de contos), da Educação (3,5 milhões de contos) e da Cultura (1,2 milhões de contos), representando 89,4 por cento daquele total. Por sua vez nas Transferências de capital (7,3 milhões de contos), salientam-se os 2,7 milhões de contos afectos ao Ministério do Ambiente e os 2,0 milhões de contos originados pelo Ministério da Educação.
 
-O orçamento rectificativo, aprovado pela [Lei n.º 176-A/99](https://diariodarepublica.pt/dr/detalhe/lei/176-a-1999-368070), de 30 de Dezembro, introduz alterações ao orçamento inicial da receita, consubstanciadas, por um lado, em mais-valias esperadas na cobrança de impostos indirectos de 58,1 e 17,5 milhões de contos em IVA e Imposto Automóvel respectivamente e, por outro, em um maior recurso ao crédito interno no montante de 70,0 milhões de contos.
+O orçamento rectificativo, aprovado pela [Lei n.º 176-A/99](https://diariodarepublica.pt/dr/detalhe/lei/176-a-1999-368070), de 30 de Dezembro, introduz alterações ao orçamento inicial da receita, consubstanciadas, por um lado, em mais-valias esperadas na cobrança de impostos indirectos de 58,1 e 17,5 milhões de contos em [nome] respectivamente e, por outro, em um maior recurso ao crédito interno no montante de 70,0 milhões de contos.
 
 1.4.4.2 - Execução Orçamental de 1999
 
@@ -1958,13 +1960,13 @@ QUADRO 1.4.4.2.3.A - SALDOS TRANSITADOS DAS RECEITAS POR COBRAR (POR CAPÍTULOS)
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2001/02/036000001/0000200207.pdf)
 
-No quadro 1.4.4.2.3.B discriminam-se os saldos transitados das receitas fiscais por cobrar pelos principais impostos que as compõem, realçando-se o peso assumido pelos IRC, IVA e IRS, apesar de os Impostos sobre produtos petrolíferos (ISP) e de consumo sobre o tabaco, sobretudo se analisados em termos de variação, apresentarem também valores algo significativos. Salienta-se que a quebra no saldo transitado dos "Impostos abolidos" apresentados nos Impostos directos resulta, essencialmente, de ao longo do ano de 1999 terem sido anuladas liquidações no montante 23,8 de milhões de contos.
+No quadro 1.4.4.2.3.B discriminam-se os saldos transitados das receitas fiscais por cobrar pelos principais impostos que as compõem, realçando-se o peso assumido pelos IRC, [nome], apesar de os Impostos sobre produtos petrolíferos (ISP) e de consumo sobre o tabaco, sobretudo se analisados em termos de variação, apresentarem também valores algo significativos. Salienta-se que a quebra no saldo transitado dos "Impostos abolidos" apresentados nos Impostos directos resulta, essencialmente, de ao longo do ano de 1999 terem sido anuladas liquidações no montante 23,8 de milhões de contos.
 
 QUADRO 1.4.4.2.3.B - SALDOS TRANSITADOS DAS RECEITAS FISCAIS POR COBRAR
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2001/02/036000001/0000200207.pdf)
 
-Conforme é referido no início deste capítulo, a natureza "eventual" dada a parte das receitas, em especial as que decorrem de processos de execução fiscal pendentes nas repartições de finanças, que são as entidades gestoras das dívidas, não permite que alguns saldos transitados apresentem o valor total dessas dívidas. A incorporação da informação dos impostos sobre o rendimento, com base nas tabelas de uma entidade administradora central, ocorrida no ano anterior, permitiu obviar parte deste facto. Em relação ao IVA, os saldos transitados apresentam a mesma discrepância, devendo ser tido em atenção que parte é imputado ao IVA Aduaneiro. A partir dos dados adicionais, estranhos às tabelas que suportam a contabilização da receita do Estado, fornecidos pela Direcção-Geral dos Impostos (DGCI), é possível apresentar o quadro 1.4.4.2.3.C. Nele discriminam-se os valores da dívida exequenda, ou seja, que se encontra em fase de execução fiscal, e, a título indicativo, o número de processos pendentes, no que respeita aos impostos sobre o rendimento (IRS e IRC), IVA e restantes receitas administradas pela DGCI, com uma natureza mais real e exaustiva que os saldos transitados de liquidação da Conta.
+Conforme é referido no início deste capítulo, a natureza "eventual" dada a parte das receitas, em especial as que decorrem de processos de execução fiscal pendentes nas repartições de finanças, que são as entidades gestoras das dívidas, não permite que alguns saldos transitados apresentem o valor total dessas dívidas. A incorporação da informação dos impostos sobre o rendimento, com base nas tabelas de uma entidade administradora central, ocorrida no ano anterior, permitiu obviar parte deste facto. Em relação ao IVA, os saldos transitados apresentam a mesma discrepância, devendo ser tido em atenção que parte é imputado ao [nome]. A partir dos dados adicionais, estranhos às tabelas que suportam a contabilização da receita do Estado, fornecidos pela Direcção-Geral dos Impostos (DGCI), é possível apresentar o quadro 1.4.4.2.3.C. Nele discriminam-se os valores da dívida exequenda, ou seja, que se encontra em fase de execução fiscal, e, a título indicativo, o número de processos pendentes, no que respeita aos impostos sobre o rendimento (IRS e IRC), IVA e restantes receitas administradas pela DGCI, com uma natureza mais real e exaustiva que os saldos transitados de liquidação da Conta.
 
 QUADRO 1.4.4.2.3.C - CONTENCIOSO ADMINISTRATIVO EM 1999 (DADOS DA DGCI)
 
@@ -1988,7 +1990,7 @@ QUADRO 1.4.4.2.4.B - PAGAMENTOS DE REEMBOLSOS E RESTITUIÇÕES DE RECEITAS FISCA
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2001/02/036000001/0000200207.pdf)
 
-Em termos de crescimento absoluto, merecem destaque os pagamentos de reembolsos e restituições do IRS e em menor escala os do IVA e IRC. A partir da análise da coluna "Percentagem na receita bruta" é inegável o peso superior dos reembolsos dos impostos mais recentes da estrutura fiscal portuguesa, em especial do IVA e IRS, que incorporam claramente no seu funcionamento este mecanismo.
+Em termos de crescimento absoluto, merecem destaque os pagamentos de reembolsos e restituições do IRS e em menor escala os do [nome]. A partir da análise da coluna "Percentagem na receita bruta" é inegável o peso superior dos reembolsos dos impostos mais recentes da estrutura fiscal portuguesa, em especial do [nome], que incorporam claramente no seu funcionamento este mecanismo.
 
 1.4.4.3 - Análise Comparativa da Execução de 1999 com a Execução de 1998
 
@@ -2244,13 +2246,13 @@ Milhões de contos
 
 Serviços Centrais (DGCI - DSCIVA) ... 1339,6
 
-IVA Aduaneiro (DGAIEC) ... 193,2
+[nome] (DGAIEC) ... 193,2
 
 Direcções Distritais de Finanças (DDF) ... 54,4
 
 Direcção-Geral do Tesouro (DGT) ... -2,2
 
-O valor sob administração da DSCIVA (ver nota 69) respeita quase na totalidade a IVA cobrado através de autoliquidações do Regime normal (inclui o imposto incidente sobre as aquisições intracomunitárias efectuadas em território nacional (ver nota 70), O IVA Aduaneiro, cobrado pela Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo (DGAIEC), reflecte essencialmente o IVA incidente sobre as importações de bens provenientes de países terceiros, externos à União Europeia, bem como determinadas operações intracomunitárias. O IVA contabilizado pelas Direcções Distritais de Finanças encontra-se em grande parte dependente do nível de dívidas recuperadas em processo de execução fiscal, incluindo ainda as autoliquidações do Regime Especial dos Pequenos Retalhistas e cobranças em resultado de liquidações prévias contabilizadas pelos Serviços locais e distritais. O valor negativo que aparece contabilizado pela Direcção-Geral do Tesouro, está relacionado com um movimento escritural de afectação de receitas consignadas ao Fundo de Estabilização Tributário.
+O valor sob administração da DSCIVA (ver nota 69) respeita quase na totalidade a IVA cobrado através de autoliquidações do Regime normal (inclui o imposto incidente sobre as aquisições intracomunitárias efectuadas em território nacional (ver nota 70), O [nome], cobrado pela Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo (DGAIEC), reflecte essencialmente o IVA incidente sobre as importações de bens provenientes de países terceiros, externos à União Europeia, bem como determinadas operações intracomunitárias. O IVA contabilizado pelas Direcções Distritais de Finanças encontra-se em grande parte dependente do nível de dívidas recuperadas em processo de execução fiscal, incluindo ainda as autoliquidações do Regime Especial dos Pequenos Retalhistas e cobranças em resultado de liquidações prévias contabilizadas pelos Serviços locais e distritais. O valor negativo que aparece contabilizado pela Direcção-Geral do Tesouro, está relacionado com um movimento escritural de afectação de receitas consignadas ao Fundo de Estabilização Tributário.
 
 Tendo em atenção a sua natureza e mecanismos de funcionamento, nomeadamente, os relativos à dedução do IVA suportado nas compras de bens e serviços, nas exportações e nos investimentos, o IVA é o imposto que apresenta um valor mais elevado de reembolsos e restituições (numa proporção de cerca de 99 por cento de reembolsos para 1 por cento de restituições). No ano de 1999 os pagamentos de reembolsos e restituições ascendem a 426,9 milhões de contos (419,8 milhões de contos em 1998), este valor acentua um facto referido anteriormente, uma vez que o IVA, responsável por 33,1 por cento das cobranças fiscais, assume 62,7 por cento dos reembolsos e restituições pagas em conta dos mesmos no decorrer de 1999.
 
@@ -2350,7 +2352,7 @@ O imposto automóvel (IA) permitiu a arrecadação de 241,4 milhões de contos, 
 
 O n.º 1 do artigo 38.º da [Lei n.º 87-B/98](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), de 31 de Dezembro, altera as tabelas I, III e IV anexas ao [Decreto-Lei n.º 40/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-1993-656424), de 18 de Fevereiro, que adapta a estrutura do imposto automóvel (IA) aos procedimentos aduaneiros decorrentes da realização do mercado interno. O IA é de natureza específica e variável em função do escalão de cilindrada do veículo automóvel e determinável de acordo com as tabelas I (veículos ligeiros de passageiros ou mistos), III (veículos ligeiros todo-o-terreno e furgões ligeiros de passageiros) e IV (veículos ligeiros de mercadorias derivados de ligeiros de passageiros), correspondendo a tabela II às fórmulas de conversão em centímetros cúbicos a aplicar aos veículos não convencionais (tipos de motores: eléctricos e solares, Wankel e álcool e gás). A actualização da tabela aplicável aos veículos automóveis ligeiros de passageiros ou mistos traduz-se num aumento médio, na carga fiscal do IA, de cerca de 2 por cento. Os veículos abrangidos pelas tabelas III e IV estão sujeitos às mesmas taxas do IA, tendo sofrido face a 1998 uma actualização ligeiramente superior à verificada para os veículos da tabela I, sendo esta de sentido decrescente à sua cilindrada (nos veículos até 2500 a subida foi sempre acima dos 2,5 por cento, sendo de 2 por cento nos veículos de cilindrada superior).
 
-Através do artigo 8.º da [Lei n.º 176-A/99](https://diariodarepublica.pt/dr/detalhe/lei/176-a-1999-368070), de 30 de Dezembro, permite-se que o cidadão português residente em Macau que transfira a residência para Portugal beneficie da isenção do imposto automóvel na introdução no consumo de um automóvel ligeiro nas condições previstas para os cidadãos portugueses residentes em países terceiros (redução em 75 por cento do imposto se optar pela aquisição do automóvel no território comunitário).
+Através do artigo 8.º da [Lei n.º 176-A/99](https://diariodarepublica.pt/dr/detalhe/lei/176-a-1999-368070), de 30 de Dezembro, permite-se que o cidadão português residente em [morada] que transfira a residência para Portugal beneficie da isenção do imposto automóvel na introdução no consumo de um automóvel ligeiro nas condições previstas para os cidadãos portugueses residentes em países terceiros (redução em 75 por cento do imposto se optar pela aquisição do automóvel no território comunitário).
 
 Em termos legislativos mencionam-se também as Leis n.os [151/99](https://diariodarepublica.pt/dr/detalhe/lei/151-1999-570558) e [158/99](https://diariodarepublica.pt/dr/detalhe/lei/158-1999-570565), de 14 de Setembro, a que se faz referência na introdução deste capítulo das receitas.
 
@@ -2788,7 +2790,7 @@ Saldo do produto de empréstimos de anos anteriores susceptíveis de utilizaçã
 
 Montante do produto de empréstimos aplicado por operações específicas do Tesouro - ... 172.017.671.163$00
 
-Total das entradas de fundos na tesouraria do Estado susceptível de utilização no financiamento da despesa orçamental de 1999 ... 1 877 961 551 696$20
+Total das entradas de fundos na tesouraria do Estado susceptível de utilização no financiamento da despesa orçamental de 1999 ... 1 877 [número]$20
 
 Montante do produto de "Empréstimos internos-1998" aplicado em despesaorçamental - ... 66 502 272 366$20
 
@@ -3196,7 +3198,7 @@ O valor apresentado para as contas de regularização credoras (29.842,0 milhare
 
 (nota 85) Devidos, nomeadamente, quando, por facto imputável ao sujeito passivo, for retardado a liquidação do imposto devido ou este tenha recebido reembolso superior ao devido.
 
-(nota 86) Engloba dividendos pagos pela TABAQUEIRA - Empresas Industrial de Tabacos, SA (0,3 milhões de contos) e pela CIMPOR - Cimentos de Portugal, SA (0,1 milhões de contos), para além de um valor residual da Salvador Caetano Comércio de Automóveis, SA.
+(nota 86) Engloba dividendos pagos pela TABAQUEIRA - Empresas Industrial de Tabacos, SA (0,3 milhões de contos) e pela CIMPOR - Cimentos de Portugal, SA (0,1 milhões de contos), para além de um valor residual da [nome], SA.
 
 (nota 88) No uso da autorização legislativa concedida pelo artigo 85.º da [Lei n.º 87-B/98](https://diariodarepublica.pt/dr/detalhe/lei/87-b-1998-570520), de 31 de Dezembro, tendo a Portaria 79/2000, de 19 de Fevereiro, aprovado o formulário dos mapas respectivos.
 

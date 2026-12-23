@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,7 +152,7 @@ Assim:
 
 Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo III ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de dezembro, alterado e republicado pelo [Decreto-Lei n.º 12/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), de 26 de janeiro, alterado pelo [Decreto-Lei n.º 183/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2015-70139963), de 31 de agosto, dos n.os 2 e 3 do artigo 13.º e da alínea c) do n.º 3 do artigo 20.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, e alterado pelo [Decreto-Lei n.º 39/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2016-75049338), de 28 de julho, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta dos Ministros das Finanças e da Saúde, Carlos Alberto Vaz para o cargo de presidente do conselho de administração da Unidade Local de Saúde do Nordeste, E. P. E., cuja idoneidade, experiência e competências profissionais para o desempenho do cargo são evidenciadas na respetiva nota curricular, que consta do anexo à presente resolução, da qual faz parte integrante.
+1 - Nomear, sob proposta dos Ministros das Finanças e da Saúde, [nome] para o cargo de presidente do conselho de administração da Unidade Local de Saúde do Nordeste, E. P. E., cuja idoneidade, experiência e competências profissionais para o desempenho do cargo são evidenciadas na respetiva nota curricular, que consta do anexo à presente resolução, da qual faz parte integrante.
 
 2 - Estabelecer, de acordo com o disposto no n.º 1 do artigo 15.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, e alterado pelo [Decreto-Lei n.º 39/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2016-75049338), de 28 de julho, que a presente nomeação é feita pelo período restante do mandato em curso dos membros do mesmo conselho de administração.
 
@@ -162,17 +164,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo III ao [De
 
 ## ANEXO — Nota curricular
 
-Carlos Alberto Vaz
-
-Formação Académica:
-
-1986-1987 - Curso "Application of Industrial Engineering Techniques to Hospital Management", ministrado pela Boston University Health Policy Institute.
-
-Out. 1983-jul. 1985 - Ingressa na Escola Nacional de Saúde Pública, onde frequenta o XIV Curso de Administração Hospitalar. Classificação final de «Bom», 14 valores.
-
-1983 - Licenciatura em Direito pela Faculdade de Direito da Universidade de Coimbra. Classificação final de 12 valores.
-
-Experiência profissional:
+[…]
 
 25.03.2013 - Nomeado no cargo de Presidente do Conselho de Administração do Centro Hospitalar do Tâmega e Sousa, E. P. E.;
 

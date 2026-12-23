@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 872/2004. - Por deliberação de 19 de Maio de 2004 do conselho de administração do Hospital Garcia de Orta, S. A.:
 
-Ana Sofia Pimenta dos Santos, técnica superior do quadro de pessoal do Instituto Português da Juventude - nomeada em regime de comissão de serviço, pelo período de três anos, com produção de efeitos à data da deliberação.
+[nome], técnica superior do quadro de pessoal do Instituto Português da Juventude - nomeada em regime de comissão de serviço, pelo período de três anos, com produção de efeitos à data da deliberação.
 
 4 de Junho de 2004. - Pelo Conselho de Administração, Paulo Martins.

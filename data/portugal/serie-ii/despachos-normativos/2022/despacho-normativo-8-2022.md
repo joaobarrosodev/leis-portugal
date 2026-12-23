@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -324,7 +326,7 @@ Tendo em vista a formação e a valorização dos não docentes e não investiga
 
 ###### Artigo 24.º — Antigos estudantes
 
-A Universidade estabelece um quadro de ligação aos seus antigos estudantes, também designados de alumni, através da dinamização de ações e da criação de mecanismos que os unam à sua Alma Mater e promovam a sua contribuição para o desenvolvimento estratégico e a projeção da instituição.
+A Universidade estabelece um quadro de ligação aos seus antigos estudantes, também designados de alumni, através da dinamização de ações e da criação de mecanismos que os unam à sua [nome] e promovam a sua contribuição para o desenvolvimento estratégico e a projeção da instituição.
 
 ###### Artigo 25.º — Provedor do estudante
 
@@ -608,7 +610,7 @@ As UI&D são unidades de investigação da Universidade acreditadas no Sistema C
 
 ###### Artigo 52.º — Núcleos especializados de investigação e desenvolvimento (NEI&D)
 
-1 - Os NEI&D são unidades de investigação da Universidade não acreditadas no Sistema Científico e Tecnológico Nacional.
+1 - [nome]&D são unidades de investigação da Universidade não acreditadas no Sistema Científico e Tecnológico Nacional.
 
 2 - A acreditação dos NEI&D no Sistema Científico e Tecnológico Nacional, diretamente, ou em associação com outras instituições nos termos previstos no artigo 49.º, é condição suficiente para a sua passagem automática a UI&D.
 
@@ -2222,7 +2224,7 @@ Elementos heráldicos
 
 A Universidade dos Açores adota elementos heráldicos de acordo com as seguintes memórias descritivas:
 
-a) Brasão de armas - Escudo nacional de prata com açor de púrpura acompanhado em ponta de quatro faixas de azul e prata; Chefe de azul com sol nascente de ouro acompanhado de nove estrelas do mesmo metal, dispostas em semicírculo. No topo do chefe um listel de cor branca com o lema «SICUT AURORA SCIENTIA LUCET». Na base do escudo um listel de cor púrpura com a designação «UNIVERSIDADE DOS AÇORES» inscrita em branco;
+a) Brasão de armas - Escudo nacional de prata com açor de púrpura acompanhado em ponta de quatro faixas de azul e prata; Chefe de azul com sol nascente de ouro acompanhado de nove estrelas do mesmo metal, dispostas em semicírculo. No topo do chefe um listel de cor branca com o lema «[nome]». Na base do escudo um listel de cor púrpura com a designação «UNIVERSIDADE DOS AÇORES» inscrita em branco;
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2022/06/106000000/0006000111.pdf)
 
@@ -2234,7 +2236,7 @@ c) Selo branco - escudete a preto e branco como síntese de brasão de armas cir
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2022/06/106000000/0006000111.pdf)
 
-d) Emblema - De cor preta, branca, azul, prata ou ouro, o seu centro é construído a partir do corpo do Brasão de Armas, limitado por duas circunferências entre as quais se inscrevem o lema «SICUT AURORA SCIENTIA LUCET», na parte superior, e a designação «UNIVERSIDADE DOS AÇORES» na parte inferior.
+d) Emblema - De cor preta, branca, azul, prata ou ouro, o seu centro é construído a partir do corpo do Brasão de Armas, limitado por duas circunferências entre as quais se inscrevem o lema «[nome]», na parte superior, e a designação «UNIVERSIDADE DOS AÇORES» na parte inferior.
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2022/06/106000000/0006000111.pdf)
 
@@ -2262,6 +2264,6 @@ Marcas, símbolos e logótipos
 
 Cartas de curso e de título
 
-A carta de curso, assim como a carta de título, é escrita em azul institucional, nela se destacando, a negrito, o nome do diplomado e o curso a que respeita. É impressa em papel A3, na vertical, no qual se identifica parte do emblema da Universidade em marca d'água. O documento, escrito em português, é assinado pelo reitor e pelo administrador, apondo­se à assinatura do primeiro o selo branco. No lado inferior direito é colocada uma fita de cor azul institucional, com 2,5 cm de largura e 10 cm de comprimento, lacrada de cor prata com o emblema da Universidade com o diâmetro de 3 cm. São emitidas cartas de curso para todos os cursos conferentes de grau, e cartas de título para os títulos de especialista e de agregado.
+A carta de curso, assim como a carta de título, é escrita em azul institucional, nela se destacando, a negrito, o nome do diplomado e o curso a que respeita. É impressa em papel A3, na vertical, no qual se identifica parte do emblema da Universidade em marca d'água. O documento, escrito em português, é assinado pelo reitor e pelo administrador, apondose à assinatura do primeiro o selo branco. No lado inferior direito é colocada uma fita de cor azul institucional, com 2,5 cm de largura e 10 cm de comprimento, lacrada de cor prata com o emblema da Universidade com o diâmetro de 3 cm. São emitidas cartas de curso para todos os cursos conferentes de grau, e cartas de título para os títulos de especialista e de agregado.
 
 315364391

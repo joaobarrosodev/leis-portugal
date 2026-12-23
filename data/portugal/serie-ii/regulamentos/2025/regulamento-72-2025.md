@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -333,7 +335,7 @@ Objeto
 
 1 - O objeto deste Contrato é estabelecer uma parceria entre os aqui Outorgantes, com vista à integração de uma parcela do(s) prédio(s) rústico(s) acima identificado(s), abrangendo uma área global de ___ hectares, na rede de microrreservas do Município de Lousada, conforme se passa a descrever:
 
-a) Prédio rústico inscrito na matriz rústica sob o artigo ___ - ___ m2;
+a) Prédio rústico inscrito na matriz rústica sob o artigo ___ - ___ m[número];
 
 2 - A localização geográfica e a caracterização completa desta área, doravante designada de Microrreserva ___, bem como dos valores a preservar, encontram-se descritas no Anexo I, que faz parte integrante do presente Contrato.
 
@@ -421,7 +423,7 @@ Primeiro outorgante Segundo(a) outorgante
 
 ___ ___
 
-Pedro Daniel Machado Gomes ___
+[nome] ___
 
 Presidente da Câmara Municipal de Lousada
 

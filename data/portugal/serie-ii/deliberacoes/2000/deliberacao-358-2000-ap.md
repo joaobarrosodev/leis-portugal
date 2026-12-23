@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 358/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 6 de Janeiro de 2000:
 
-Luís Filipe Ferreira José, Elisabete Maria Ferreira Alves e Álvaro Agostinho Gomes dos Santos - nomeados, precedendo concurso público, técnicos-profissionais de 1.ª classe, da carreira de secretariado de serviços de saúde, do quadro de pessoal do Hospital de São Teotónio - Viseu. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome] - nomeados, precedendo concurso público, técnicos-profissionais de 1.ª classe, da carreira de secretariado de serviços de saúde, do quadro de pessoal do Hospital de São Teotónio - Viseu. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 31 de Janeiro de 2000. - O Chefe de Repartição de Pessoal, António Martins da Silva.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,7 +146,7 @@ Edital n.º 129/2000 (2.ª série) - AP. - Inquérito público. - Regulamento de
 
 Faz público, no uso da competência que lhe confere a alínea u) do n.º 1 do artigo n.º 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, e nos termos do disposto no artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, e da deliberação tomada pela Câmara Municipal de Alcoutim na reunião de 9 de Fevereiro de 2000, que se encontra em fase de inquérito público, durante o período de 30 dias a contar da data da publicação no Diário da República, o projecto de Regulamento de Actividade de Transporte de Aluguer em Veículos Ligeiros de Passageiros - Transportes em Táxi.
 
-As reclamações e as sugestões poderão ser apresentadas pessoalmente, ou enviadas por correio à Divisão Administrativa e Financeira da Câmara Municipal de Alcoutim (Rua do Município, 12, 8970-066 Alcoutim), ou remetidas por fax (281546363).
+As reclamações e as sugestões poderão ser apresentadas pessoalmente, ou enviadas por correio à Divisão Administrativa e Financeira da Câmara Municipal de Alcoutim (Rua do Município, 12, 8970-066 Alcoutim), ou remetidas por fax ([número]).
 
 O referido projecto de Regulamento encontra-se ainda patente, durante o prazo indicado, para consulta, na secretaria dos Paços do Município, no horário de funcionamento ao público.
 

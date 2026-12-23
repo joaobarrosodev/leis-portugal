@@ -4,7 +4,7 @@ id: pt:dre:149417780:por
 title: Portaria n.º 706/2020
 short_title: null
 summary: Concede autorização à Guarda Nacional Republicana para assumir os encargos orçamentais relativos à aquisição de três
-  embarcações - Coastal Patrol Boat (CPB)
+  embarcações - [nome] (CPB)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ Considerando que as despesas que deem lugar a encargos orçamentais em mais do q
 
 ###### Artigo 1.º
 
-Fica a Guarda Nacional Republicana autorizada a assumir os encargos orçamentais relativos à aquisição de três (03) embarcações - Coastal Patrol Boat (CPB), até ao montante máximo de (euro) 1 800 000,00 (um milhão e oitocentos mil euros), acrescido do IVA nos termos legais.
+Fica a Guarda Nacional Republicana autorizada a assumir os encargos orçamentais relativos à aquisição de três (03) embarcações - [nome] (CPB), até ao montante máximo de (euro) 1 800 000,00 (um milhão e oitocentos mil euros), acrescido do IVA nos termos legais.
 
 ###### Artigo 2.º
 

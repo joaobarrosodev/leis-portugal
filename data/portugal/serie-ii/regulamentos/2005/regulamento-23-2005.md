@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ Fabricação Automática;
 
 Desenho e Projecto de Construções Mecânicas.
 
-Numa primeira fase, os cursos irão funcionar em três locais distintos: Figueiró dos Vinhos, Nazaré e Leiria.
+Numa primeira fase, os cursos irão funcionar em três locais distintos: Figueiró dos Vinhos, [nome].
 
 Para além dos CET já aprovados, encontram-se em fase de aprovação no MCIES oito cursos, estando em preparação e desenvolvimento nas escolas que integram o IPL um vasto conjunto de novos cursos.
 

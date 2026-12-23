@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ Declaração de rectificação n.º 1826/2010
 
 O aviso publicado no Diário da República, 2.ª série, n.º 154, de 10 de Agosto de 2010, referente à celebração de contrato a tempo indeterminado, foi publicado com inexactidão. Assim, rectifica-se que onde se lê:
 
-«Cláudia Isabel Cordeiro Angelino, com início a 30 de Julho de 2010, para a categoria de Técnico Superior - Engenharia Civil [...]
+«[nome], com início a 30 de Julho de 2010, para a categoria de Técnico Superior - Engenharia Civil [...]
 
-Ana Cristina Rodrigues Galhardo, com início a 2 de Agosto de 2010, para a categoria de Técnico Superior - Engenharia Civil, sujeita a um período experimental de 180 dias, sendo a remuneração correspondentes à 3.ª posição remuneratória e ao nível remuneratório 19 da tabela remuneratória única dos trabalhadores que exercem funções públicas.
+[nome], com início a 2 de Agosto de 2010, para a categoria de Técnico Superior - Engenharia Civil, sujeita a um período experimental de 180 dias, sendo a remuneração correspondentes à 3.ª posição remuneratória e ao nível remuneratório 19 da tabela remuneratória única dos trabalhadores que exercem funções públicas.
 
-Elsa Cristina Rego Santos, com início a 28 de Julho de 2010, para a categoria de Técnico Superior - Engenharia Civil, [...]»
+[nome], com início a 28 de Julho de 2010, para a categoria de Técnico Superior - Engenharia Civil, [...]»
 
 deve ler-se:
 
-«Cláudia Isabel Cordeiro Angelino, com início em 2 de Agosto de 2010, para a categoria de técnico superior - engenharia civil [...]
+«[nome], com início em 2 de Agosto de 2010, para a categoria de técnico superior - engenharia civil [...]
 
-Ana Cristina Rodrigues Galhardo, com início em 2 de Agosto de 2010, para a categoria de técnico superior - engenharia civil, sujeita a um período experimental de 180 dias, sendo a remuneração correspondentes à 2.ª posição remuneratória e ao nível remuneratório 15 da tabela remuneratória única dos trabalhadores que exercem funções públicas.
+[nome], com início em 2 de Agosto de 2010, para a categoria de técnico superior - engenharia civil, sujeita a um período experimental de 180 dias, sendo a remuneração correspondentes à 2.ª posição remuneratória e ao nível remuneratório 15 da tabela remuneratória única dos trabalhadores que exercem funções públicas.
 
-Elsa Cristina Rego Santos, com início em 2 de Agosto de 2010, para a categoria de técnico superior - engenharia civil, [...]».
+[nome], com início em 2 de Agosto de 2010, para a categoria de técnico superior - engenharia civil, [...]».
 
 27 de Agosto de 2010. - O Presidente da Câmara, José Ernesto d'Oliveira.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,46 +86,46 @@ validation:
 
 Portaria n.º 1229/2005 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente, em conformidade com o previsto na alínea e) do artigo 216.º do mesmo Estatuto, os seguintes guardas-marinhas da classe de marinha (no quadro), que satisfazem as condições gerais e especiais de promoção a que se referem respectivamente os artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de Outubro de 2005, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocados no 1.º escalão do novo posto:
 
-22299, GMAR Paulo Jorge Antunes Nunes.
+[número], GMAR [nome].
 
-23099, GMAR Carlos da Silva Lopes Oliveira.
+[número], GMAR [nome].
 
-21699, GMAR Pedro Miguel Cordeiro Cavaleiro.
+[número], GMAR [nome].
 
-817894, GMAR Abdul Aziz Salé.
+[número], GMAR [nome].
 
-24199, GMAR Vasco Toledo Cristo.
+[número], GMAR [nome].
 
-21198, GMAR Filipe Clemente Taveira Pinto.
+[número], GMAR [nome].
 
-24298, GMAR Hugo Miguel Paciência da Silva.
+[número], GMAR [nome].
 
-21399, GMAR Marina Colaço Ferreira.
+[número], GMAR [nome].
 
-26199, GMAR Ricardo José Borges Lopes.
+[número], GMAR [nome].
 
-21998, GMAR Nuno Alexandre Dias de Oliveira.
+[número], GMAR [nome].
 
-21199, GMAR Pedro Manuel Palma Neves Rodrigues.
+[número], GMAR [nome].
 
-24698, GMAR Pedro Miguel Costa Caetano.
+[número], GMAR [nome].
 
-9304396, GMAR Sandra Cristina Lopes Pereira.
+[número], GMAR [nome].
 
-21698, GMAR André da Costa Lamego.
+[número], GMAR [nome].
 
-22099, GMAR Ricardo José Sá Granja.
+[número], GMAR [nome].
 
-23798, GMAR Helena Isabel Braga dos Reys Santos.
+[número], GMAR [nome].
 
-26499, GMAR Tiago Gonçalo Pereira Roxo.
+[número], GMAR [nome].
 
-27099, GMAR Dinis Filipe Vargas Cabrita.
+[número], GMAR [nome].
 
-24699, GMAR Luís Filipe Gomes de Gomes Guerra.
+[número], GMAR [nome].
 
-23199, GMAR Amílcar Gomes Braz.
+[número], GMAR [nome].
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 21598, segundo-tenente da classe de marinha Jorge Mendes Valente.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], segundo-tenente da classe de marinha [nome].
 
 22 de Novembro de 2005. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

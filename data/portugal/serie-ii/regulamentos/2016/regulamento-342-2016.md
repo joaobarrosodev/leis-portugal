@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:73993368:por
 title: Regulamento n.º 342/2016
 short_title: null
-summary: Publicação de Projeto de Regulamento do Pavilhão David Freitas
+summary: Publicação de Projeto de Regulamento do Pavilhão [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,17 +109,17 @@ validation:
 
 # Regulamento n.º 342/2016
 
-José Maria da Cunha Costa, presidente da Câmara Municipal de Viana do Castelo, torna público, que a Câmara Municipal, em reunião de 18 de fevereiro do ano corrente, deliberou submeter, nos termos do artigo 101.º do Código do Procedimento Administrativo, a discussão pública e pelo prazo de 30 dias, o presente Projeto de Regulamento de Utilização do Pavilhão Desportivo Municipal David Freitas, para recolha de sugestões.
+José Maria da Cunha Costa, presidente da Câmara Municipal de Viana do Castelo, torna público, que a Câmara Municipal, em reunião de 18 de fevereiro do ano corrente, deliberou submeter, nos termos do artigo 101.º do Código do Procedimento Administrativo, a discussão pública e pelo prazo de 30 dias, o presente Projeto de Regulamento de Utilização do Pavilhão Desportivo Municipal [nome], para recolha de sugestões.
 
 Mais se informa que o presente Projeto está disponível para consulta no Serviço de Atendimento ao Município (SAM) desta Câmara Municipal, sito no Passeio da Mordomas da Romaria, durante o horário de expediente, na página eletrónica da Câmara Municipal, www.cm-viana-castelo.pt.
 
-As sugestões deverão ser formuladas por escrito e dirigidas ao Presidente da Câmara Municipal de Viana do Castelo, podendo ser apresentadas no SAM da Câmara Municipal, ou enviadas por correio para a Câmara Municipal de Viana do Castelo, Passeio das Mordomas da Romaria, 4904 - 877 Viana do Castelo, dentro do prazo supra referido.
+As sugestões deverão ser formuladas por escrito e dirigidas ao Presidente da Câmara Municipal de Viana do Castelo, podendo ser apresentadas no [nome], ou enviadas por correio para a Câmara Municipal de Viana do Castelo, Passeio das Mordomas da Romaria, 4904 - 877 Viana do Castelo, dentro do prazo supra referido.
 
-Projeto de Regulamento de Utilização do Pavilhão Desportivo Municipal David Freitas
+Projeto de Regulamento de Utilização do Pavilhão Desportivo Municipal [nome]
 
 Preâmbulo
 
-A crescente importância do desporto e das atividades físicas como fator de promoção de saúde, de bem-estar e da qualidade de vida dos cidadãos vincula e responsabiliza as autarquias locais na oferta de condições que satisfaçam tais necessidades e expectativas. Nesse âmbito, a Câmara Municipal de Viana do Castelo com o funcionamento do Pavilhão Desportivo David Freitas, pretende dar cobertura às necessidades de prática e desenvolvimento desportivo da população de meio mais rural, em condições de segurança e comodidade, proporcionando um desenvolvimento físico saudável e equilibrado de todos os utilizadores.
+A crescente importância do desporto e das atividades físicas como fator de promoção de saúde, de bem-estar e da qualidade de vida dos cidadãos vincula e responsabiliza as autarquias locais na oferta de condições que satisfaçam tais necessidades e expectativas. Nesse âmbito, a Câmara Municipal de Viana do Castelo com o funcionamento do Pavilhão Desportivo [nome], pretende dar cobertura às necessidades de prática e desenvolvimento desportivo da população de meio mais rural, em condições de segurança e comodidade, proporcionando um desenvolvimento físico saudável e equilibrado de todos os utilizadores.
 
 Nota justificativa
 
@@ -127,7 +129,7 @@ O presente projeto de regulamento é elaborado com base nas disposições consta
 
 ###### Artigo 1.º — Definição
 
-1 - As instalações do Pavilhão Desportivo Municipal David Freitas constituem património municipal visam contribuir para o desenvolvimento desportivo do concelho de uma forma racional e harmoniosa e para a promoção de hábitos de vida saudável.
+1 - As instalações do Pavilhão Desportivo Municipal [nome] constituem património municipal visam contribuir para o desenvolvimento desportivo do concelho de uma forma racional e harmoniosa e para a promoção de hábitos de vida saudável.
 
 2 - As instalações (recinto de jogo e sala) destinam-se, exclusivamente, à prática desportiva.
 

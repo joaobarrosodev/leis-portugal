@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -248,21 +250,21 @@ e) Instalações sanitárias para utilização dos/as funcionários/as e para os
 
 a) Atendimento:
 
-Marisa Garcia;
+[nome];
 
 b) Coordenadora:
 
-Tânia Filipa Carvalho.
+[nome].
 
 c) Na ausência da Coordenadora, assumirá as suas funções:
 
-Marta Sofia Ramos Madureira.
+[nome].
 
 d) Apoio Administrativo:
 
-Daniela Mendes;
+[nome];
 
-Carla Pires.
+[nome].
 
 ###### Artigo 15.º — Competências da Equipa Técnica
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:202294066:por
 title: Deliberação n.º 1104/2022
 short_title: null
-summary: Nomeação do licenciado Pedro Tavares Monteiro no cargo de coordenador da Unidade de Contabilidade do Departamento
-  de Gestão Financeira
+summary: Nomeação do licenciado [nome] no cargo de coordenador da Unidade de Contabilidade do Departamento de Gestão Financeira
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,34 +104,12 @@ Com a vacatura do cargo de Coordenador da Unidade de Contabilidade do Departamen
 
 Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P., deliberou:
 
-Nomear em regime de substituição, com efeitos a 12 de setembro de 2022, o licenciado Pedro Tavares Monteiro no cargo de Coordenador da Unidade de Contabilidade do Departamento de Gestão Financeira da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
+Nomear em regime de substituição, com efeitos a 12 de setembro de 2022, o licenciado [nome] no cargo de Coordenador da Unidade de Contabilidade do Departamento de Gestão Financeira da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
 
 10 de outubro de 2022. - A Diretora do Departamento de Gestão e Administração Geral, Sara Magalhães.
 
 Nota curricular
 
-Identificação: Pedro Tavares Monteiro.
-
-Habilitações Académicas:
-
-Pós-graduação em "Auditoria em Saúde" - Escola Nacional de Saúde Pública da Universidade Nova de Lisboa - 2022;
-
-Pós-graduação em "Business Intelligence e Gestão da Informação em Saúde" - Universidade Nova de Lisboa - 2013-2014;
-
-Pós-graduação em «Controlo de Gestão e Finanças Empresariais - Instituto Superior de Economia e Gestão da Universidade de Lisboa - 2012;
-
-Licenciatura em Economia - Universidade Lusófona de Humanidades e Tecnologias - 1999-2004;
-
-Percurso Profissional:
-
-Auditor Interno no Centro Hospitalar Psiquiátrico de Lisboa;
-
-Técnico Superior na Unidade de Contabilidade e na Unidade de Orçamento e Controlo da Administração Central do Sistema de Saúde;
-
-Responsável Financeiro na Unidade Nacional de Gestão do Mecanismo Financeiro do Espaço Económico Europeu;
-
-Coordenador do Núcleo de Gestão Orçamental da Direção-Geral das Instalações e Equipamentos da Saúde.
-
-Formação Profissional: Frequência de vários cursos ministrados por entidades públicas e privadas, como o programa avançado de novos desafios na gestão financeira pública do ISCTE, e diversos nas áreas financeiras e económicas, contabilidade e auditoria.
+[…]
 
 315764953

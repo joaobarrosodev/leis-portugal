@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,27 +100,27 @@ validation:
 
 Para os devidos efeitos torna-se público que, por meus despachos de 22/05/2024, ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, conjugado com o artigo 10.º do [Decreto-Lei n.º 93/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2004-223426), de 20 de abril, nomeei, em regime de substituição, com efeitos a 03/05/2024, por preencherem os requisitos legais e serem detentores de aptidão e competência técnica para o exercício das funções inerentes aos respetivos cargos de dirigentes, os seguintes licenciados:
 
-Ana Maria Ferreira Loureiro Pereira Viana Taborda Barata - Diretora da Direção Municipal de Apoio à Gestão;
+[nome] - Diretora da Direção Municipal de Apoio à Gestão;
 
-Milene Alexandra Mourato Leitão Vieira - Diretora do Departamento de Administração Geral;
+[nome] - Diretora do Departamento de Administração Geral;
 
-Ana Rita Custódio Vaz Antunes Xavier - Chefe da Divisão de Turismo e Desenvolvimento Económico;
+[nome] - Chefe da Divisão de Turismo e Desenvolvimento Económico;
 
-Bruno Alexandre Camarate Matias Pereira - Chefe da Divisão Administrativa e Procedimentos Urbanísticos;
+[nome] - Chefe da Divisão Administrativa e Procedimentos Urbanísticos;
 
-José Manuel de Sousa Fernandes Pina - Chefe da Divisão de Projeto;
+[nome] - Chefe da Divisão de Projeto;
 
-Anabela Cruchinho Carvalho Dias Pereira Santos Baginha - Dirigente de 3.º Grau da Unidade de Edições Municipais;
+[nome] - Dirigente de 3.º Grau da Unidade de Edições Municipais;
 
-Lucília Batalha Duarte Gaspar - Dirigente de 3.º Grau da Unidade de Informação Geográfica e Cidades Inteligentes;
+[nome] - Dirigente de 3.º Grau da Unidade de Informação Geográfica e Cidades Inteligentes;
 
-Susan Alves Costa de Jesus - Dirigente de 3.º Grau da Unidade de Relações Internacionais e Protocolo;
+[nome] - Dirigente de 3.º Grau da Unidade de Relações Internacionais e Protocolo;
 
-Susana Alexandra Santos Silva Gonçalves da Costa - Dirigente de 3.º Grau da Unidade de Planeamento, Sensibilização e Informação;
+[nome] - Dirigente de 3.º Grau da Unidade de Planeamento, Sensibilização e Informação;
 
-Susana da Conceição Coimbra Marques - Dirigente de 3.º Grau da Unidade de Segurança.
+[nome] - Dirigente de 3.º Grau da Unidade de Segurança.
 
-Susana Isabel Gregório Duarte - Dirigente de 3.º Grau da Unidade de Mobilidade;
+[nome] - Dirigente de 3.º Grau da Unidade de Mobilidade;
 
 A presente nomeação produz efeitos a 03 de maio de 2024.
 

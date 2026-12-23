@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 3083/2009
 
-Para os devidos efeitos se torna público que o aviso n.º 22733/2009, publicado no Diário da República, 2.ª série, n.º 243, de 17 de Dezembro, saiu com inexactidão, que desta forma se rectifica. Assim, onde se lê «1.º Vera Sónia Pinto da Silva - 4,20 valores» deve ler-se «1.º Vera Sónia Pinto da Silva - 14,20 valores».
+Para os devidos efeitos se torna público que o aviso n.º 22733/2009, publicado no Diário da República, 2.ª série, n.º 243, de 17 de Dezembro, saiu com inexactidão, que desta forma se rectifica. Assim, onde se lê «1.º [nome] - 4,20 valores» deve ler-se «1.º [nome] - 14,20 valores».
 
 Lamego, 17 de Dezembro de 2009. - O Presidente da Câmara, Eng. Francisco Lopes.
 

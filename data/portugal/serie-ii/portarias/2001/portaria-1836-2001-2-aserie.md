@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 # Portaria n.º 1836/2001 (2.ª série)
 
-Portaria n.º 1836/2001 (2.ª série). - Pela [Portaria n.º 740/75](https://diariodarepublica.pt/dr/detalhe/portaria/740-1975-311215), de 13 de Dezembro, foi expropriado o prédio rústico Quinta de São Vicente, inscrito na matriz cadastral sob o artigo 1 da secção HH1, da freguesia e concelho de Ferreira do Alentejo, com a área de 911,2250 ha, em nome de Diogo Francisco da Fonseca Passanha.
+Portaria n.º 1836/2001 (2.ª série). - Pela [Portaria n.º 740/75](https://diariodarepublica.pt/dr/detalhe/portaria/740-1975-311215), de 13 de Dezembro, foi expropriado o prédio rústico Quinta de São Vicente, inscrito na matriz cadastral sob o artigo [número] da secção HH[número], da freguesia e concelho de Ferreira do Alentejo, com a área de 911,2250 ha, em nome de [nome].
 
-Verificou-se, contudo, que à data da expropriação o prédio supra-identificado era propriedade, em comum e em partes iguais de Luís Passanha e Wanda de Sousa Jardim Maldonado Passanha.
+Verificou-se, contudo, que à data da expropriação o prédio supra-identificado era propriedade, em comum e em partes iguais de [nome].
 
 Constituído e instruído o processo de reversão, na sequência de pedido formulado pelos herdeiros do sujeito passivo da expropriação, confirmou-se a existência dos requisitos exigidos pelo n.º 1 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, relativamente à área de 164,24 ha, confirmando-se também o preenchimento dos requisitos exigidos pelo n.º 2 da mesma disposição legal, em relação à área de 74,96 ha.
 

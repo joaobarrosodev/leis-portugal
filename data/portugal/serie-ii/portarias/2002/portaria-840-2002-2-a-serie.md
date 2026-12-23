@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Portaria n.º 840/2002 (2.ª série). - Considerando que o Regimento de Infantaria n.º 13 tem a sua origem no Batalhão de Infantaria n.º 13 e foi transformado em regimento na sequência da reorganização do Exército de 1842, mantendo a sua sede em Vila Real, após determinação inscrita na Ordem do Exército de 31 de Dezembro de 1888, cumprindo-se a 15 do próximo mês de Junho o 50.º aniversário sobre a data da inauguração do seu actual aquartelamento;
 
-Considerando que ao longo de toda a sua história, nomeadamente o destacamento de uma companhia, em 1908, para a Guiné, durante as duas Grandes Guerras, contribuiu, em 1918, na acção heróica na defesa de La Couture no decorrer da Batalha de La Lys, na Flandres e, em 1940, em Moçambique, com uma unidade expedicionária onde foi reconhecido o extraordinário e relevante comportamento dos "Infantes do Marão", consagrado por aqueles que deram a vida no cumprimento do dever e pelos que, por iguais actos de bravura e heroicidade, estiveram na origem de elevadas distinções e das mais altas condecorações e ainda a mobilização de um batalhão a quatro companhias para Angola, que embarcou no início de 1942 em missão de soberania;
+Considerando que ao longo de toda a sua história, nomeadamente o destacamento de uma companhia, em 1908, para a Guiné, durante as duas Grandes Guerras, contribuiu, em 1918, na acção heróica na defesa de La Couture no decorrer da [nome], na Flandres e, em 1940, em Moçambique, com uma unidade expedicionária onde foi reconhecido o extraordinário e relevante comportamento dos "Infantes do Marão", consagrado por aqueles que deram a vida no cumprimento do dever e pelos que, por iguais actos de bravura e heroicidade, estiveram na origem de elevadas distinções e das mais altas condecorações e ainda a mobilização de um batalhão a quatro companhias para Angola, que embarcou no início de 1942 em missão de soberania;
 
 Considerando o extraordinário esforço do Regimento de Infantaria n.º 13 no contributo à Guerra do Ultramar, numa primeira fase (1961-1963), organizando e mobilizando unidades para Angola e Guiné e, numa segunda fase (a partir de 1963), incorporando e instruindo as várias gerações de jovens a quem era dada uma adequada, rigorosa e exigente formação técnica, militar e humana, que muito contribuiu para que se distinguissem de forma mui nobre e honrosa no cumprimento das suas missões;
 
@@ -97,7 +99,7 @@ Considerando que o Regimento de Infantaria n.º 13 se tem distinguido na organiz
 
 Na Bósnia-Herzegovina (de 15 de Julho de 1998 a 15 de Janeiro de 1999), com o Agrupamento ALFA integrado na Força Internacional de Segurança SFOR;
 
-No Kosovo (de 11 de Fevereiro a 11 de Agosto de 2000), com o Agrupamento CHARLIE integrado na Força Internacional de Segurança KFOR;
+No Kosovo (de 11 de Fevereiro a 11 de Agosto de 2000), com o [nome] integrado na Força Internacional de Segurança KFOR;
 
 Em Timor Lorosae (desde 12 de Outubro de 2001) com o 1.º Batalhão de Infantaria integrado na Força de Manutenção de Paz da UNTAET;
 

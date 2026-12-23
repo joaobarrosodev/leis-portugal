@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2061124:por
 title: Declaração de Rectificação n.º 709/2010
 short_title: null
-summary: Declaração de rectificação de Cristina da Conceição Varandas e Arvana Moreno Calado
+summary: Declaração de rectificação de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter adquirido nova habilitação académica, rectifica-se, nos termos do [Decreto-Lei n.º 432/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/432-1977-279382), de 15 de Outubro, a classificação profissional publicada no Diário da República, 2.ª série, n.º 26, de 31 de Janeiro de 1997, relativa à profissionalização em serviço realizada pela docente abaixo indicada, pelo que, onde se lê:
 
-«5.º grupo - Cristina da Conceição Varandas Arvana Moreno Calado - classificação profissional: 14, 4 valores.»
+«5.º grupo - [nome] - classificação profissional: 14, 4 valores.»
 
 deve ler-se:
 
-«5.º grupo - Cristina da Conceição Varandas Arvana Moreno Calado - classificação profissional: 14, 5 valores.»
+«5.º grupo - [nome] - classificação profissional: 14, 5 valores.»
 
 1 de Abril de 2010. - O Director-Geral, Mário Agostinho Alves Pereira.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,29 +91,29 @@ Rectifica o aviso (extracto) n.º 14982/2011, publicado no Diário da República
 
 Onde se lê:
 
-«Desligados em 01/03/2010: José Paulino Carvalho Costa, Técnico Superior, posição remuneratória 7; Zeferino Valério Veríssimo, Encarregado Operacional, posição remuneratória entre a 4.ª e 5.ª; José Alves Pinto Lourenço, Assistente Operacional, posição remuneratória entre a 8.ª e 9.ª; José António Martins Antunes, Assistente Operacional, posição remuneratória entre a 5.ª e 6.ª; José Manuel Ferreira Magalhães, Assistente Operacional, posição remuneratória 8.»
+«Desligados em 01/03/2010: [nome], Técnico Superior, posição remuneratória 7; [nome], Encarregado Operacional, posição remuneratória entre a 4.ª e 5.ª; [nome], Assistente Operacional, posição remuneratória entre a 8.ª e 9.ª; [nome], Assistente Operacional, posição remuneratória entre a 5.ª e 6.ª; [nome], Assistente Operacional, posição remuneratória 8.»
 
 deve ler-se:
 
-«Desligados em 1 de Março de 2011: José Paulino Carvalho Costa, técnico superior, posição remuneratória 7; Zeferino Valério Veríssimo, encarregado operacional, posição remuneratória entre a 4.ª e 5.ª; José Alves Pinto Lourenço, assistente operacional, posição remuneratória entre a 8.ª e 9.ª; José António Martins Antunes, assistente operacional, posição remuneratória entre a 5.ª e 6.ª; José Manuel Ferreira Magalhães, assistente operacional, posição remuneratória 8.»
+«Desligados em 1 de Março de 2011: [nome], técnico superior, posição remuneratória 7; [nome], encarregado operacional, posição remuneratória entre a 4.ª e 5.ª; [nome], assistente operacional, posição remuneratória entre a 8.ª e 9.ª; [nome], assistente operacional, posição remuneratória entre a 5.ª e 6.ª; [nome], assistente operacional, posição remuneratória 8.»
 
 Onde se lê:
 
-«Desligados em 01/04/2010: Carlos Manuel Mourão Martins, Assistente Operacional, posição remuneratória 8; José Sousa Cunha, assistente operacional, posição remuneratória 10.»
+«Desligados em 01/04/2010: [nome], Assistente Operacional, posição remuneratória 8; [nome], assistente operacional, posição remuneratória 10.»
 
 deve ler-se:
 
-«Desligados em 1 de Abril de 2011: Carlos Manuel Mourão Martins, assistente operacional, posição remuneratória 8; José Sousa Cunha, assistente operacional, posição remuneratória 10.»
+«Desligados em 1 de Abril de 2011: [nome], assistente operacional, posição remuneratória 8; [nome], assistente operacional, posição remuneratória 10.»
 
 E onde se lê:
 
-«Desligado em 01/07/2010: Carlos Francisco Caroço Pereira, Assistente Operacional, posição remuneratória 8; António Miguel da Silva Canita, Assistente Operacional, posição remuneratória 3.»
+«Desligado em 01/07/2010: [nome], Assistente Operacional, posição remuneratória 8; [nome], Assistente Operacional, posição remuneratória 3.»
 
 deve ler-se:
 
-«Desligado em 1 de Julho de 2010: Carlos Francisco Caroço Pereira, assistente operacional, posição remuneratória 8.
+«Desligado em 1 de Julho de 2010: [nome], assistente operacional, posição remuneratória 8.
 
-Desligado em 1 de Julho de 2011: António Miguel da Silva Canita, assistente operacional, posição remuneratória 3.»
+Desligado em 1 de Julho de 2011: [nome], assistente operacional, posição remuneratória 3.»
 
 16 de Agosto de 2011. - O Vogal do Conselho de Administração, João Manuel Passos Galhardas.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração de rectificação n.º 814/2009
 
-Por ter saído com inexactidão o [Despacho n.º 6496/2009](https://diariodarepublica.pt/dr/detalhe/despacho/6496-2009-3611804), publicado no Diário da República n.º 41, 2.ª série, de 27/02/2009, a páginas 7882 e 7883, relativo à nomeação de José Alberto Gaspar Gomes no cargo de Chefe de Divisão da Dívida Aduaneira e dos Recursos Próprios Comunitários, rectifica-se que onde se lê «5» deve ler-se «4».
+Por ter saído com inexactidão o [Despacho n.º 6496/2009](https://diariodarepublica.pt/dr/detalhe/despacho/6496-2009-3611804), publicado no Diário da República n.º 41, 2.ª série, de 27/02/2009, a páginas 7882 e 7883, relativo à nomeação de [nome] no cargo de Chefe de Divisão da Dívida Aduaneira e dos Recursos Próprios Comunitários, rectifica-se que onde se lê «5» deve ler-se «4».
 
 6 de Março de 2009. - O Director de Serviços, Vasco Manuel de Carvalho Costa Ramos.

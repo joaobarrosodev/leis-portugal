@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -196,7 +198,7 @@ j) «RJSA», o Regime Jurídico da Supervisão de Auditoria, aprovado em anexo �
 
 2 - Quando em qualquer um dos Anexos ao presente regulamento não se encontre expresso o formato do ficheiro para o reporte da informação, o reporte é efetuado em ficheiro de dados com extensão XLSX, exceto se estiver disponível, no balcão único eletrónico da CMVM, formulário específico para o efeito.
 
-3 - Quando não estejam concretizadas quaisquer regras de forma e conteúdo subjacentes ao reporte de informação previsto em lei ou em regulamento e não exista, no balcão único eletrónico da CMVM, formulário ou meio específico para o efeito, é utilizado o canal geral de mensagens do balcão único eletrónico da CMVM ou, em caso de impossibilidade de envio através deste, os ficheiros são remetidos através de correio eletrónico para o endereço auditores@cmvm.pt.
+3 - Quando não estejam concretizadas quaisquer regras de forma e conteúdo subjacentes ao reporte de informação previsto em lei ou em regulamento e não exista, no balcão único eletrónico da CMVM, formulário ou meio específico para o efeito, é utilizado o canal geral de mensagens do balcão único eletrónico da CMVM ou, em caso de impossibilidade de envio através deste, os ficheiros são remetidos através de correio eletrónico para o endereço [número].
 
 4 - Os reportes previstos no presente regulamento são feitos:
 
@@ -314,7 +316,7 @@ b) Caso corresponda a uma SROC, o Relatório e Contas da SROC referente ao mesmo
 
 ###### Artigo 15.º — Deveres e procedimentos de reporte pelas EIP à CMVM
 
-1 - As EIP ou, quando estas não tenham personalidade jurídica, as respetivas entidades gestoras, asseguram a nomeação, pelo menos, do utilizador principal até um mês após a assunção dessa qualidade, por correio eletrónico, para o endereço auditores@cmvm.pt, juntando os elementos constantes do regulamento que rege o balcão único eletrónico da CMVM.
+1 - As EIP ou, quando estas não tenham personalidade jurídica, as respetivas entidades gestoras, asseguram a nomeação, pelo menos, do utilizador principal até um mês após a assunção dessa qualidade, por correio eletrónico, para o endereço [número], juntando os elementos constantes do regulamento que rege o balcão único eletrónico da CMVM.
 
 2 - As EIP reportam à CMVM a informação relativa à constituição e mandato do órgão de fiscalização, nos termos do Anexo 14, sempre que se inicie um novo mandato ou se verifiquem alterações à composição do órgão de fiscalização.
 
@@ -338,7 +340,7 @@ c) A abertura de procedimento de suspensão ou cancelamento de inscrição de su
 
 ###### Artigo 17.º — Disposições finais e transitórias
 
-1 - As EIP e a OROC indicam, no prazo de um mês após a data de entrada em vigor do presente regulamento, os respetivos utilizadores principais, por correio eletrónico, para o endereço auditores@cmvm.pt, juntando, para o efeito, os elementos constantes do regulamento que rege o balcão único eletrónico da CMVM.
+1 - As EIP e a OROC indicam, no prazo de um mês após a data de entrada em vigor do presente regulamento, os respetivos utilizadores principais, por correio eletrónico, para o endereço [número], juntando, para o efeito, os elementos constantes do regulamento que rege o balcão único eletrónico da CMVM.
 
 2 - Às EIP e à OROC aplica-se o regime dos supervisionados previsto no regulamento que rege o balcão único eletrónico da CMVM, nomeadamente nos seus deveres, faculdades e limites.
 
@@ -1358,7 +1360,7 @@ Fator (Campo 14): Campo de preenchimento obrigatório, que identifica a percenta
 
 N.º KAM (Campo 15): Campo de preenchimento obrigatório caso o tipo de entidade (campo 1) corresponda a EIP, que identifica o número de Matérias relevantes de auditoria identificadas pelo auditor e incluídas na CLC.
 
-Assunto KAM (Campo 16): Campo de preenchimento obrigatório caso o tipo de entidade (campo 1) corresponda a EIP e o n.º de KAM (campo 15) seja diferente de zero, que identifica os assuntos que foram objeto de divulgação como matéria relevante de auditoria na CLC, podendo ser preenchido com conjugação das opcionais aplicáveis, separadas por "/", entre as seguintes:
+[nome] (Campo 16): Campo de preenchimento obrigatório caso o tipo de entidade (campo 1) corresponda a EIP e o n.º de KAM (campo 15) seja diferente de zero, que identifica os assuntos que foram objeto de divulgação como matéria relevante de auditoria na CLC, podendo ser preenchido com conjugação das opcionais aplicáveis, separadas por "/", entre as seguintes:
 
 RNG - Recuperabilidade de ativos não correntes, incluindo goodwill;
 

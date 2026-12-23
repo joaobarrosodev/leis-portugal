@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1023/2001 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 30 de Março de 2001:
 
-Autorizada a permuta entre o Dr. Carlos Alberto de Noronha Tavares, assistente de pediatria do Hospital Dr. Francisco Zagalo - Ovar, e a Dr.ª Maria de Fátima de Jesus da Costa Madruga, assistente de pediatria do Centro de Saúde de Marco de Canaveses - Sub-Região de Saúde do Porto, com efeitos a partir de 1 de Maio de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Autorizada a permuta entre o Dr. [nome], assistente de pediatria do Hospital Dr. Francisco Zagalo - Ovar, e a Dr.ª [nome], assistente de pediatria do Centro de Saúde de Marco de Canaveses - Sub-Região de Saúde do Porto, com efeitos a partir de 1 de Maio de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 30 de Abril de 2001. - O Administrador-Delegado, Jorge Nobre Mourão.

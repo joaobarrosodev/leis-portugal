@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3353550:por
 title: Portaria n.º 233/2014
 short_title: null
-summary: Concessão da medalha de filantropia e dedicação, grau cobre, ao motorista principal de embarcação salva-vidas Antero
-  Venceslau Coutinho
+summary: Concessão da medalha de filantropia e dedicação, grau cobre, ao motorista principal de embarcação salva-vidas [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ O Almirante Autoridade Marítima Nacional, nos termos definidos na [Portaria n.�
 
 ###### Artigo único
 
-É concedida a medalha de filantropia e dedicação, grau cobre, ao 11501283, motorista principal de embarcação salva-vidas Antero Venceslau Coutinho, pelos importantes serviços prestados ao Instituto de Socorros a Náufragos.
+É concedida a medalha de filantropia e dedicação, grau cobre, ao [número], motorista principal de embarcação salva-vidas [nome], pelos importantes serviços prestados ao Instituto de Socorros a Náufragos.
 
 18 de março de 2014. - O Almirante Autoridade Marítima Nacional, Luís Manuel Fourneaux Macieira Fragoso, almirante.
 

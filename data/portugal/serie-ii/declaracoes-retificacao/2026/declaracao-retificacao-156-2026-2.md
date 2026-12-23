@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,17 +92,17 @@ validation:
 
 # Declaração de Retificação n.º 156/2026/2
 
-Delegação de competências - Vereadores Luís Carlos Reis Ventura e Maria de Fátima Lopes
+Delegação de competências - Vereadores [nome]
 
 Para os devidos efeitos e de acordo com competência delegada pelo Despacho n.º 43/2025, de 19 de novembro, do presidente da Câmara, em matéria de gestão de recursos humanos, conferida pela alínea a) do n.º 2 do artigo 35.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, torno público, que foi publicado no Diário da República, 2.ª série, n.º 15, de 22 de janeiro de 2026, o [Aviso n.º 1241/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/1241-2026-1020447722), com a seguinte incorreção, que agora se retifica e que tem efeito retroativo à data da publicação do referido aviso, não prejudicando os efeitos jurídicos do mesmo.
 
 Onde se lê:
 
-«No uso da competência que me é conferida pelo n.º 2, do artigo 36.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, delego no Vereador Luís Ventura, as seguintes competências próprias:»
+«No uso da competência que me é conferida pelo n.º 2, do artigo 36.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, delego no Vereador [nome], as seguintes competências próprias:»
 
 deve ler-se:
 
-«No uso da competência que me é conferida pelo n.º 2, do artigo 36.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, delego na Vereadora Maria de Fátima Lopes, as seguintes competências próprias:»
+«No uso da competência que me é conferida pelo n.º 2, do artigo 36.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, delego na Vereadora [nome], as seguintes competências próprias:»
 
 22 de janeiro de 2026. - O Presidente da Câmara, Manuel José de Jesus Marreiros.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ Declaração de rectificação n.º 2525/2010
 
 Por meu despacho de 12 de Novembro de 2010, foi alterado o júri do procedimento concursal comum para recrutamento de 14 postos de trabalho na carreira/categoria de assistente técnico, constante do mapa de pessoal da ACT, publicado no Diário da República, 2.ª série, n.º 3, de 6 de Janeiro de 2010, a pp. 386 a 388, que passa a ter a seguinte constituição:
 
-«Presidente - Maria Joana Sardinha Soldador, directora de serviços.
+«Presidente - [nome], directora de serviços.
 
-1.º vogal efectivo - António Norberto Rodrigues, chefe de divisão, que substitui o presidente nas suas faltas e impedimentos.
+1.º vogal efectivo - [nome], chefe de divisão, que substitui o presidente nas suas faltas e impedimentos.
 
-2.º vogal - Marta Maria dos Reis Pires, técnica superior.
+2.º vogal - [nome], técnica superior.
 
-1.º vogal suplente - Antónia de Jesus Mendes Cardoso de Sousa Cardona, assistente técnica.
+1.º vogal suplente - [nome], assistente técnica.
 
-2.º vogal suplente - Maria Adelina Gaspar Carapinha, assistente técnica.»
+2.º vogal suplente - [nome], assistente técnica.»
 
 18 de Novembro de 2010. - O Inspector-Geral do Trabalho, José Luís Pereira Forte.
 

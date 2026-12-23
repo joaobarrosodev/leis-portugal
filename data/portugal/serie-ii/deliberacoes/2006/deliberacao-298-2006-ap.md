@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,87 +88,87 @@ Deliberação n.º 298/2006 - AP. - Por deliberação do conselho de administra�
 
 Data do despacho ... Nome ... Categoria
 
-24-11-2005 ... Maria João Cadete Paisana Ferreira ... Assistente graduada - anestesia.
+24-11-2005 ... [nome] ... Assistente graduada - anestesia.
 
-24-11-2005 ... Paula Alexandra Rocha Barroso Serôdio ... Assistente graduada - anestesia.
+24-11-2005 ... [nome] ... Assistente graduada - anestesia.
 
-24-11-2005 ... Susana Maria Simões Fonseca Pereira ... Assistente graduada - anestesia.
+24-11-2005 ... [nome] ... Assistente graduada - anestesia.
 
-29-11-2005 ... Maria Isabel Sousa Passos ... Enfermeira-chefe.
+29-11-2005 ... [nome] ... Enfermeira-chefe.
 
-9-12-2005 ... José Coelho Oliveira ... Cozinheiro principal.
+9-12-2005 ... [nome] ... Cozinheiro principal.
 
-9-12-2005 ... Ana Maria Gomes Oliveira Pereira ... Assistente administrativa especialista.
+9-12-2005 ... [nome] ... Assistente administrativa especialista.
 
-9-12-2005 ... Susana Maria Amorim Pereira ... Assistente administrativa especialista.
+9-12-2005 ... [nome] ... Assistente administrativa especialista.
 
-9-12-2005 ... Maria Sofia Lima Moreira Santos ... Assistente administrativa especialista.
+9-12-2005 ... [nome] ... Assistente administrativa especialista.
 
-9-12-2005 ... Maria Elisabete Silva Ribeiro ... Assistente administrativa especialista.
+9-12-2005 ... [nome] ... Assistente administrativa especialista.
 
-9-12-2005 ... Mercedes Santos Teixeira Coutinho ... Assistente administrativa especialista.
+9-12-2005 ... [nome] ... Assistente administrativa especialista.
 
-9-12-2005 ... Filomena Maria Silva Santos ... Assistente administrativa especialista.
+9-12-2005 ... [nome] ... Assistente administrativa especialista.
 
-9-12-2005 ... Teresa Jesus Silva Santos ... Assistente administrativa especialista.
+9-12-2005 ... [nome] ... Assistente administrativa especialista.
 
-9-12-2005 ... Ema Pereira Lopes Ramos ... Assistente administrativa especialista.
+9-12-2005 ... [nome] ... Assistente administrativa especialista.
 
-9-12-2005 ... Maria Almerinda Silva Correia Barbosa ... Assistente administrativa especialista.
+9-12-2005 ... [nome] ... Assistente administrativa especialista.
 
-9-12-2005 ... Deolinda Maria Azevedo Ribeiro Ferreira ... Assistente administrativa especialista.
+9-12-2005 ... [nome] ... Assistente administrativa especialista.
 
-9-12-2005 ... Alzira Maria Alves Sousa ... Assistente administrativa especialista.
+9-12-2005 ... [nome] ... Assistente administrativa especialista.
 
-9-12-2005 ... Maria Teresa Quelhas Costa ... Assistente administrativa especialista.
+9-12-2005 ... [nome] ... Assistente administrativa especialista.
 
-9-12-2005 ... Susana Maria Nunes Gonçalves ... Assistente administrativa especialista.
+9-12-2005 ... [nome] ... Assistente administrativa especialista.
 
-9-12-2005 ... Maria Conceição Fonseca Costa ... Assistente administrativa especialista.
+9-12-2005 ... [nome] ... Assistente administrativa especialista.
 
-9-12-2005 ... Maria Luísa Silva Correia Ferreira Ascensão ... Assistente administrativa especialista.
+9-12-2005 ... [nome] ... Assistente administrativa especialista.
 
-9-12-2005 ... Albina Conceição Carvalho Santos Fonseca ... Assistente administrativa especialista.
+9-12-2005 ... [nome] ... Assistente administrativa especialista.
 
-9-12-2005 ... Ana Maria Borges Sousa ... Assistente administrativa especialista.
+9-12-2005 ... [nome] ... Assistente administrativa especialista.
 
-9-12-2005 ... Maria Laura Guedes Pereira Reis Cardoso ... Assistente administrativa especialista.
+9-12-2005 ... [nome] ... Assistente administrativa especialista.
 
-9-12-2005 ... Maria Rosa Magalhães Pereira ... Assistente administrativa especialista.
+9-12-2005 ... [nome] ... Assistente administrativa especialista.
 
-9-12-2005 ... Luís Manuel Noura Grabulho ... Assistente administrativo especialista.
+9-12-2005 ... [nome] ... Assistente administrativo especialista.
 
-9-12-2005 ... Flávia Soares Costa ... Assistente administrativa especialista.
+9-12-2005 ... [nome] ... Assistente administrativa especialista.
 
-9-12-2005 ... Eduarda Maria Pais Felgueiras ... Assistente graduada - ginecologia.
+9-12-2005 ... [nome] ... Assistente graduada - ginecologia.
 
-9-12-2005 ... Maria Graça Machado Dias Ferreira ... Assistente graduada - pediatria.
+9-12-2005 ... [nome] ... Assistente graduada - pediatria.
 
-9-12-2005 ... Rui Fernando Vieira Ferreira Rosas ... Chefe de serviço - cardiologia.
+9-12-2005 ... [nome] ... Chefe de serviço - cardiologia.
 
-9-12-2005 ... Maria Júlia Ferreira Valério Mesquita ... Assessora - psicologia clínica.
+9-12-2005 ... [nome] ... Assessora - psicologia clínica.
 
-13-12-2005 ... Maria Manuela Soares de Pina ... Assistente administrativa principal.
+13-12-2005 ... [nome] ... Assistente administrativa principal.
 
-13-12-2005 ... Ilídio Miguel Lacerda da Mota ... Assistente administrativo principal.
+13-12-2005 ... [nome] ... Assistente administrativo principal.
 
-13-12-2005 ... Susana Cristina Rebelo Silva ... Assistente administrativa principal.
+13-12-2005 ... [nome] ... Assistente administrativa principal.
 
-13-12-2005 ... Júlia Cândida Santos Monteiro ... Técnico superior principal - serviço social.
+13-12-2005 ... [nome] ... Técnico superior principal - serviço social.
 
-13-12-2005 ... Ana Cristina Monteiro Briga ... Técnico superior principal - serviço social.
+13-12-2005 ... [nome] ... Técnico superior principal - serviço social.
 
-13-12-2005 ... Maria Elisabete Oliveira Alves Ribeiro ... Técnico superior principal - serviço social.
+13-12-2005 ... [nome] ... Técnico superior principal - serviço social.
 
-13-12-2005 ... Maria Helena Gonçalves Ferreira Carvalho ... Técnico superior principal - serviço social.
+13-12-2005 ... [nome] ... Técnico superior principal - serviço social.
 
-13-12-2005 ... Sandra Esmeralda Ribeiro Osório ... Técnica superior de 2.ª classe - biblioteca.
+13-12-2005 ... [nome] ... Técnica superior de 2.ª classe - biblioteca.
 
-13-12-2005 ... Maria Júlia Campos Pinto Ferreira ... Chefe de secção.
+13-12-2005 ... [nome] ... Chefe de secção.
 
-13-12-2005 ... Clarisse Magalhães Moreira Assunção Carvalho ... Chefe de secção.
+13-12-2005 ... [nome] ... Chefe de secção.
 
-13-12-2005 ... Maria Teresa Pereira Nunes ... Chefe de secção.
+13-12-2005 ... [nome] ... Chefe de secção.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

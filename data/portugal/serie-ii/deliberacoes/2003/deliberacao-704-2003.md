@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ validation:
 
 Deliberação n.º 704/2003. - Por deliberação de 25 de Março de 2003 do conselho de administração deste Hospital:
 
-Maria da Conceição Martins Vieira Marques - nomeada provisoriamente, precedendo concurso externo geral de ingresso para provimento de um lugar na categoria de técnico profissional de 2.ª classe (secretário dos serviços de saúde), da carreira técnico-profissional do quadro de pessoal do Hospital Garcia de Orta, S. A., aprovado pela [Portaria n.º 754/95](https://diariodarepublica.pt/dr/detalhe/portaria/754-1995-465985), de 17 de Agosto, alterada pelas Portarias n.os [674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, [988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e [1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro.
+[nome] - nomeada provisoriamente, precedendo concurso externo geral de ingresso para provimento de um lugar na categoria de técnico profissional de 2.ª classe (secretário dos serviços de saúde), da carreira técnico-profissional do quadro de pessoal do Hospital Garcia de Orta, S. A., aprovado pela [Portaria n.º 754/95](https://diariodarepublica.pt/dr/detalhe/portaria/754-1995-465985), de 17 de Agosto, alterada pelas Portarias n.os [674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, [988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e [1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro.
 
 31 de Março de 2003. - Pelo Conselho de Administração, Paulo Martins.

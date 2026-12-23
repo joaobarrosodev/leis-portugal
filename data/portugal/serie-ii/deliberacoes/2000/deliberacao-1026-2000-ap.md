@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1026/2000 - AP. - Por deliberação de 8 de Fevereiro de 2000 do presidente do conselho de administração do Hospital Distrital de Lamego e despacho de 27 de Março de 2000 do coordenador da Saúde desta Sub-Região de Saúde do Porto:
 
-João Francisco de Castro e Maria de Fátima Pereira Freitas, enfermeiros, nível 1 - autorizadas as acumulações de funções e o início das mesmas, com efeitos a partir de 2 de Maio de 2000, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Baião, em regime de 18 horas semanais, escalão 1, da carreira de enfermagem.
+[nome], enfermeiros, nível 1 - autorizadas as acumulações de funções e o início das mesmas, com efeitos a partir de 2 de Maio de 2000, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Baião, em regime de 18 horas semanais, escalão 1, da carreira de enfermagem.
 
 30 de Maio de 2000. - A Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

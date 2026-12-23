@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -328,25 +330,25 @@ Referência J - As previstas no anexo à [Lei n.º 12-A/2008](https://diariodare
 
 10 - O Júri dos procedimentos concursais terá a seguinte constituição:
 
-Ref. A - Membros efectivos: Chefe de Divisão, Dr.ª Maria de Fátima Dourado Andrade dos Santos Azevedo, que presidirá, Técnica Superior, Dr.ª Ana Paula Pratas Figueira Santos Braga, que substituirá a presidente nas suas faltas e impedimentos, e o Chefe de Divisão, Prof. Ângelo Manuel Carvalho dos Santos.
+Ref. A - Membros efectivos: Chefe de Divisão, Dr.ª [nome], que presidirá, Técnica Superior, Dr.ª [nome], que substituirá a presidente nas suas faltas e impedimentos, e o Chefe de Divisão, Prof. [nome].
 
-Membros suplentes: Chefe de Divisão, Dr. Jaime Manuel Coelho Maia (1.º vogal suplente) e Chefe de Divisão, Eng.º José Carlos Morais Pinto Cardoso (2.º vogal suplente).
+Membros suplentes: Chefe de Divisão, Dr. [nome] (1.º vogal suplente) e Chefe de Divisão, Eng.º [nome] (2.º vogal suplente).
 
-Ref. B, C, e G - Membros efectivos: Chefe de Divisão, Prof. Ângelo Manuel Carvalho dos Santos, que presidirá, Chefe de Divisão, Dr.ª Maria de Fátima Dourado Andrade dos Santos Azevedo, que substituirá o presidente nas suas faltas e impedimentos, e a Técnica Superior, Dr.ª Ana Paula Pratas Figueira Santos Braga.
+Ref. B, C, e G - Membros efectivos: Chefe de Divisão, Prof. [nome], que presidirá, Chefe de Divisão, Dr.ª [nome], que substituirá o presidente nas suas faltas e impedimentos, e a Técnica Superior, Dr.ª [nome].
 
-Membros suplentes: Chefe de Divisão, Dr. Jaime Manuel Coelho Maia (1.º vogal suplente) e Chefe de Divisão, Eng.º José Carlos Morais Pinto Cardoso (2.º vogal suplente).
+Membros suplentes: Chefe de Divisão, Dr. [nome] (1.º vogal suplente) e Chefe de Divisão, Eng.º [nome] (2.º vogal suplente).
 
-Ref. D, E e F - Membros efectivos: Chefe de Divisão, Dr.ª Maria de Fátima Dourado Andrade dos Santos Azevedo, que presidirá, Técnica Superior, Dr.ª Ana Paula Pratas Figueira Santos Braga que substituirá a presidente nas suas faltas e impedimentos e o Chefe de Divisão, Prof. Ângelo Manuel Carvalho dos Santos.
+Ref. D, E e F - Membros efectivos: Chefe de Divisão, Dr.ª [nome], que presidirá, Técnica Superior, Dr.ª [nome] que substituirá a presidente nas suas faltas e impedimentos e o Chefe de Divisão, Prof. [nome].
 
-Membros suplentes: Chefe de Divisão, Dr. Jaime Manuel Coelho Maia (1.º vogal suplente) e Chefe de Divisão, Eng.º José Carlos Morais Pinto Cardoso (2.º vogal suplente).
+Membros suplentes: Chefe de Divisão, Dr. [nome] (1.º vogal suplente) e Chefe de Divisão, Eng.º [nome] (2.º vogal suplente).
 
-Ref. H - Membros efectivos: Chefe de Divisão, Eng.º Carlos Alberto Pereira Cosme, que presidirá, Chefe de Divisão Eng.º José Carlos Morais Pinto Cardoso, que substituirá o presidente nas suas faltas e impedimentos e pelo Encarregado Operacional, Sr. Nelson Alves Rosa.
+Ref. H - Membros efectivos: Chefe de Divisão, Eng.º [nome], que presidirá, Chefe de Divisão Eng.º [nome], que substituirá o presidente nas suas faltas e impedimentos e pelo Encarregado Operacional, Sr. [nome].
 
-Membros suplentes: Chefe de Divisão, Arq. Adelino da Silva Neves (1.º vogal suplente) e pelo Técnico Superior, Rui Miguel dos Santos Terrível (2.º vogal suplente).
+Membros suplentes: Chefe de Divisão, Arq. [nome] (1.º vogal suplente) e pelo Técnico Superior, [nome] (2.º vogal suplente).
 
-Ref. I e J - Membros efectivos: Chefe de Divisão Eng.º José Carlos Morais Pinto Cardoso, que presidirá, Chefe de Divisão, Eng.º Carlos Alberto Pereira Cosme, que substituirá o presidente nas suas faltas e impedimentos e pelo Encarregado Operacional, Sr. Nelson Alves Rosa.
+Ref. I e J - Membros efectivos: Chefe de Divisão Eng.º [nome], que presidirá, Chefe de Divisão, Eng.º [nome], que substituirá o presidente nas suas faltas e impedimentos e pelo Encarregado Operacional, Sr. [nome].
 
-Membros suplentes: Chefe de Divisão, Arq. Adelino da Silva Neves (1.º vogal suplente) e pelo Técnico Superior, Rui Miguel dos Santos Terrível (2.º vogal suplente).
+Membros suplentes: Chefe de Divisão, Arq. [nome] (1.º vogal suplente) e pelo Técnico Superior, [nome] (2.º vogal suplente).
 
 11 - O recrutamento inicia-se de entre:
 
@@ -446,7 +448,7 @@ Estatuto Disciplinar dos Trabalhadores Que Exercem Funções Públicas ([Lei n.�
 
 Regime de Contrato de Trabalho em Funções Públicas ([Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro alterado pelo [Decreto-Lei n.º 124/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2010-308762), de 17 de Novembro);
 
-Regulamento da Biblioteca Municipal de Anadia (www.cm-anadia.pt//pdf/Cultura/Biblioteca_municipal/REGUL_BMA.pdf)
+Regulamento da Biblioteca Municipal de Anadia (www.cm-anadia.pt//pdf/Cultura/Biblioteca_municipal/[nome].pdf)
 
 Plano Nacional de Leitura ([Resolução do Conselho de Ministros n.º 86/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/86-2006-537246) de 12 de Julho e [Despacho Conjunto n.º 1081/2005](https://diariodarepublica.pt/dr/detalhe/despacho-conjunto/1081-2005-2335586) de 22 de Dezembro);
 
@@ -454,11 +456,11 @@ Rede de Leitura Pública: Programa de Apoio às Bibliotecas Municipais (doc. 01,
 
 Manifesto da UNESCO para Bibliotecas Públicas;
 
-SILVA, Armando Jorge - Política de catalogação para as Bibliotecas da Rede Nacional de Bibliotecas Públicas. Versão 1 /2009.02.
+SILVA, [nome] - Política de catalogação para as Bibliotecas da Rede Nacional de Bibliotecas Públicas. Versão 1 /2009.02.
 
 Ref. E - terá a forma escrita com duração máxima de 60 minutos e versará sobre os temas a seguir indicados:
 
-Regulamento da Biblioteca Municipal de Anadia (www.cm-anadia.pt//pdf/Cultura/Biblioteca_municipal/REGUL_BMA.pdf);
+Regulamento da Biblioteca Municipal de Anadia (www.cm-anadia.pt//pdf/Cultura/Biblioteca_municipal/[nome].pdf);
 
 Atribuições e competências das autarquias locais ([Lei n.º 159/99](https://diariodarepublica.pt/dr/detalhe/lei/159-1999-570562), de 14/09);
 
@@ -470,13 +472,13 @@ Ref. F - terá a forma escrita com duração máxima de 60 minutos e versará so
 
 Regime de Contrato de Trabalho em Funções Públicas ([Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, alterado pelo [Decreto-Lei n.º 124/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2010-308762), de 17 de Novembro);
 
-Regulamento da Biblioteca Municipal de Anadia (www.cm-anadia.pt//pdf/Cultura/Biblioteca_municipal/REGUL_BMA.pdf).
+Regulamento da Biblioteca Municipal de Anadia (www.cm-anadia.pt//pdf/Cultura/Biblioteca_municipal/[nome].pdf).
 
 Ref. G - terá a forma escrita com duração máxima de 60 minutos e versará sobre os temas a seguir indicados:
 
 Regime de Contrato de Trabalho em Funções Públicas ([Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, alterado pelo [Decreto-Lei n.º 124/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2010-308762), de 17 de Novembro);
 
-Noções básicas de HACCP (podendo ser consultado entre outros, Ana Vaz, Raquel Moreira, Tim Hogg. Introdução ao HACCP - AESBUC - Associação para a Escola Superior de Biotecnologia da Universidade Católica, (http://www.esac.pt/noronha/manuais/manual %20HACCP %20spiral.pdf).
+Noções básicas de HACCP (podendo ser consultado entre outros, [nome], [nome], [nome]. Introdução ao HACCP - AESBUC - Associação para a Escola Superior de Biotecnologia da Universidade Católica, (http://www.esac.pt/noronha/manuais/manual %20HACCP %20spiral.pdf).
 
 Ref. H - Terá carácter prático, a duração máxima de trinta minutos e versará sobre: inspecção e verificação diária da viatura; condução de veículo de transporte de passageiros; procedimentos genéricos de limpeza, manutenção e lubrificação do mesmo.
 

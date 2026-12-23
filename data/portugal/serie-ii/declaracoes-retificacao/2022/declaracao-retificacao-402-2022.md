@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:183074248:por
 title: Declaração de Retificação n.º 402/2022
 short_title: null
-summary: Retifica o anexo ao Despacho n.º 4946/2022, de 27 de abril, que designa António Miguel Aldeia Carvalho para exercer
-  funções de adjunto no Gabinete da Ministra do Trabalho, Solidariedade e Segurança Social
+summary: Retifica o anexo ao Despacho n.º 4946/2022, de 27 de abril, que designa [nome] para exercer funções de adjunto no
+  Gabinete da Ministra do Trabalho, Solidariedade e Segurança Social
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,20 +86,20 @@ validation:
 
 Deliberação n.º 1341/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Gonçalo de 24 de Maio de 2001 foram nomeados para chefes de equipa os seguintes elementos:
 
-Dr. Pedro Leonel Dias Marques da Cunha.
+Dr. [nome].
 
-Dr. Alberto António Ribeiro da Conceição Gouveia.
+Dr. [nome].
 
-Dr. Albano Quintino Granja Tamegão.
+Dr. [nome].
 
-Dr. Joaquim Manuel Teixeira Carvalho.
+Dr. [nome].
 
-Dr. Manuel da Silva Freitas Tavares.
+Dr. [nome].
 
-Dr.ª Zélia Maria Mendes Vaz.
+Dr.ª [nome].
 
-Dr.ª Ana Maria Moura Mogo Marques Batista.
+Dr.ª [nome].
 
-Dr. José António Silva Macieira.
+Dr. [nome].
 
 26 de Junho de 2001. - O Administrador-Delegado, Vítor Manuel da Silva Macedo.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,16 +102,16 @@ Quadro de Oficiais ENGAER
 
 Tenente, os:
 
-ALF - ENGAER - 132982 - A - Jorge Miguel Monteiro Pestana - DMSA.
+ALF - ENGAER - [número] - A - [nome] - DMSA.
 
-ALF - ENGAER - 133012 - J - José Alberto Silva Cardoso - DEP.
+ALF - ENGAER - [número] - J - [nome] - DEP.
 
-ALF - ENGAER - 132989 - J - Dinis Jorge Pereira Paiva - DMSA.
+ALF - ENGAER - [número] - J - [nome] - DMSA.
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT2010.
 
 São integrados na posição remuneratória 1 do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14OUT.
 
-12 de Maio de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+12 de Maio de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204878586

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -284,11 +286,11 @@ n) Um representante da Cruz Vermelha Portuguesa - Centro Humanitário Litoral Oe
 
 o) Um representante da Direção da Associação Humanitária dos Bombeiros Voluntários do Bombarral;
 
-p) Um representante do Centro Social Padre Fernando Diogo;
+p) Um representante do Centro Social [nome];
 
 q) Um representante da Santa Casa da Misericórdia do Bombarral;
 
-r) Um representante do Agrupamento de Escolas Fernão do Pó;
+r) Um representante do Agrupamento de Escolas [nome];
 
 s) Um representante do Corpo Nacional de Escutas - Agrupamento 516.
 

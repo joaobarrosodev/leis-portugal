@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -263,7 +265,7 @@ a) Cumprir as presentes normas sobre as quais foram previamente informados e esc
 
 b) Garantir que as crianças cumpram os horários definidos;
 
-c) No caso de não cumprimento do disposto na alínea anterior informar a Coordenação das Escolinhas de Futebol do Areeiro em Férias no verão através do n.º 938045273 ou outro que venha a ser designado pelos Serviços da Junta de Freguesia;
+c) No caso de não cumprimento do disposto na alínea anterior informar a Coordenação das Escolinhas de Futebol do Areeiro em Férias no verão através do n.º [número] ou outro que venha a ser designado pelos Serviços da Junta de Freguesia;
 
 d) Garantir que a(s) sua(s) criança(s) não levam consigo dinheiro, objetos e/ou outros materiais pessoais, exceto os recomendados pela entidade organizadora;
 

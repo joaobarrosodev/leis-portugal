@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,41 +87,41 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), e de harmonia com a alínea a) do n.º 1 do artigo 296.º e alínea a) do artigo 304.º ambos do mesmo estatuto, ingressar na categoria de oficiais, no posto de aspirante a oficial, os seguintes cadetes da classe de Técnicos Navais em Regime de Contrato:
 
-9102213, Ana Catarina Santos Carloto Ferreira
+[número], [nome]
 
-9103613, Elisabete Raquel Ferreira Soares de Almeida
+[número], [nome]
 
-9103813, Ivo Manuel Pais Serôdio
+[número], [nome]
 
-9102413, Ângela Maria Tavares Oliveira
+[número], [nome]
 
-9104113, Tiago Filipe Cardoso Pereira
+[número], [nome]
 
-9102313, Tânia Filipa Gomes Pinto
+[número], [nome]
 
-9103713, David José da Costa Damil
+[número], [nome]
 
-9105413, Diogo Filipe Marques Fernandes
+[número], [nome]
 
-9104213, Virgínia Matilde Cordeiro Moreiras
+[número], [nome]
 
-9105913, Bruno Miguel Boto das Neves
+[número], [nome]
 
-9105713, Alexandre Soldado Silvestre
+[número], [nome]
 
-9105613, André Filipe Freitas Teixeira
+[número], [nome]
 
-9103913, Álvaro Gonçalves Castelão
+[número], [nome]
 
-9103213, Lia Margarida Duarte Gordo
+[número], [nome]
 
-9105313, André Filipe Madureira Martins
+[número], [nome]
 
-9105813, Rúben Marquês da Silva
+[número], [nome]
 
 que concluíram com aproveitamento o Curso de Formação Básica de Oficiais, em 11 de julho de 2013, data a partir da qual lhes conta a respetiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
-Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9101013 subtenente da classe de Técnicos Navais em Regime de Contrato David Miguel Dias Gonçalves.
+Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] subtenente da classe de Técnicos Navais em Regime de Contrato [nome].
 
 22 de julho de 2013. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

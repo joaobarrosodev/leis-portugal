@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1124/2005
 
-Deliberação n.º 1124/2005. - Por deliberação do conselho de administração do Hospital de Egas Moniz, S. A., de 7 de Julho de 2005, foi nomeada, ao abrigo do disposto no artigo 16.º, n.º 5, do [Decreto-Lei n.º 278/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2002-438219), de 9 de Novembro, e no artigo 28.º, n.º 1, alínea f), do regulamento interno do Hospital de Egas Moniz, S. A., directora do Serviço de Apoio a Clientes, em comissão de serviço, com efeitos a partir do dia 4 de Julho de 2005, a Dr.ª Maria João de Matos Leal Gonsalves Lupi, administradora hospitalar de 1.ª classe do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 1124/2005. - Por deliberação do conselho de administração do Hospital de Egas Moniz, S. A., de 7 de Julho de 2005, foi nomeada, ao abrigo do disposto no artigo 16.º, n.º 5, do [Decreto-Lei n.º 278/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2002-438219), de 9 de Novembro, e no artigo 28.º, n.º 1, alínea f), do regulamento interno do Hospital de Egas Moniz, S. A., directora do Serviço de Apoio a Clientes, em comissão de serviço, com efeitos a partir do dia 4 de Julho de 2005, a Dr.ª [nome], administradora hospitalar de 1.ª classe do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 21 de Julho de 2005. - Pelo Presidente do Conselho de Administração, o Vogal Executivo, João Nabais.

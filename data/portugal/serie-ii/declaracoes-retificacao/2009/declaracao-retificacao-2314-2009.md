@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Declaração de rectificação n.º 2314/2009
 
-Rectificação da [Declaração de Rectificação n.º 2054/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2054-2009-3119835) de 24/08, do [Anúncio n.º 6333/2009](https://diariodarepublica.pt/dr/detalhe/anuncio/6333-2009-2209190) de 13/08/2009. - Procedimento concursal de contratação em regime de contrato de trabalho em funções públicas por tempo indeterminado de 57 postos de trabalho.
+[nome] n.º 2054/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2054-2009-3119835) de 24/08, do [Anúncio n.º 6333/2009](https://diariodarepublica.pt/dr/detalhe/anuncio/6333-2009-2209190) de 13/08/2009. - Procedimento concursal de contratação em regime de contrato de trabalho em funções públicas por tempo indeterminado de 57 postos de trabalho.
 
 1 - Através da [Declaração de Rectificação n.º 2054/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2054-2009-3119835) de 24/08, pretendia-se, entre outras situações, corrigir no [Anúncio n.º 6333/2009](https://diariodarepublica.pt/dr/detalhe/anuncio/6333-2009-2209190) um erro ortográfico praticado em diversas fórmulas da avaliação curricular e da entrevista profissional de selecção, que resultava da existência de um parêntese indevido no final de cada fórmula, o qual, todavia, não tinha qualquer efeito matemático; contudo, por lapso, reproduziu-se com inexactidão um conjunto de fórmulas a alterar que, na verdade, não constavam do Anúncio, pelo que se deverá sanar este erro procedendo a nova rectificação.
 
@@ -254,15 +256,15 @@ EPS=(1,5 x PO + 1,5 x OR + 1,5 x ARP + 0,5 x AM + 1 x OQ + 1,5 x P + 0,5 x D + 1
 
 Composição do júri de selecção:
 
-Presidente: Quirino Manuel Dias do Nascimento Mealha
+Presidente: [nome]
 
-1.º Vogal: Joana do Ó dos Santos Coradinho
+1.º Vogal: Joana do Ó dos [nome]
 
-2.º Vogal: Mariana Fogaça do Canto e Castro
+2.º Vogal: [nome]
 
-1.º Vogal suplente: Ana Paula Figueiredo Duarte
+1.º Vogal suplente: [nome]
 
-2.º Vogal suplente: Sílvia Maria da Silva Estevão
+2.º Vogal suplente: [nome]
 
 Ref. A2) Área de Comunicação
 
@@ -298,15 +300,15 @@ EPS=(1 x PO + 1,5 x OR + 1 x ARP + 1,5 x AM + 1 x OQ + 1 x P + 1 x D + 0,5 x GC 
 
 Composição do júri de selecção:
 
-Presidente: Paulo Jorge dos Santos Emerenciano
+Presidente: [nome]
 
-1.º Vogal: Maria Albina de Sousa Martinho
+1.º Vogal: [nome]
 
-2.º Vogal: Cidália Maria de Jesus Marcelino Pereira
+2.º Vogal: [nome]
 
-1.º Vogal suplente: Maria Rita Bustorff Brito Vinhas
+1.º Vogal suplente: [nome]
 
-2.º Vogal suplente: Vítor Manuel Rolo dos Santos
+2.º Vogal suplente: [nome]
 
 Ref. A3) Área de Apoio Jurídico-Contencioso
 
@@ -346,15 +348,15 @@ EPS= (1,5 x PO + 1 x OR + 1,5 x ARP + 1 x AM + 1 x OQ + 1 x P + 0,5 x D + 1,5 x 
 
 Composição do júri de selecção:
 
-Presidente: Sandra Maria Ferreira Rodrigues
+Presidente: [nome]
 
-1.º Vogal: Quirino Manuel Dias do Nascimento Mealha
+1.º Vogal: [nome]
 
-2.º Vogal: Cidália Maria de Jesus Marcelino Pereira
+2.º Vogal: [nome]
 
-1.º Vogal suplente: Joana do Ó dos Santos Coradinho
+1.º Vogal suplente: Joana do Ó dos [nome]
 
-2.º Vogal suplente: João Manuel Sanches Morgado Bule
+2.º Vogal suplente: [nome]
 
 Ref. A4) Área de Coordenação Financeira
 
@@ -392,15 +394,15 @@ EPS=(1,5 x PO + 1,5 x OR + 1,5 x ARP + 0,5 x AM + 1 x OQ + 1 x P + 0,5 x D + 1,5
 
 Composição do júri de selecção:
 
-Presidente: Fernando Augusto Correia
+Presidente: [nome]
 
-1.º Vogal: Margarida Maria Coelho Cabral Joanaz de Melo
+1.º Vogal: [nome]
 
-2.º Vogal: Cidália Maria de Jesus Marcelino Pereira
+2.º Vogal: [nome]
 
-1.º Vogal suplente: Carla Cristina Mendes Leal
+1.º Vogal suplente: [nome]
 
-2.º Vogal suplente: Fernando José Pereira Ramalhinho
+2.º Vogal suplente: [nome]
 
 Ref. A5) Área de Certificação
 
@@ -446,15 +448,15 @@ EPS=(1,5 x PO + 1,5 x OR + 1,5 x ARP + 0,5 x AM + 1 x OQ + 1,5 x P + 0,5 x D + 1
 
 Composição do júri de selecção:
 
-Presidente: Maria Teresa Pereira de Oliveira
+Presidente: [nome]
 
-1.º Vogal: Sílvia Maria da Silva Estevão
+1.º Vogal: [nome]
 
-2.º Vogal: Cidália Maria de Jesus Marcelino Pereira
+2.º Vogal: [nome]
 
-1.º Vogal suplente: Vítor Manuel Rolo dos Santos
+1.º Vogal suplente: [nome]
 
-2.º Vogal suplente: Inês Maria da Silveira de Carvalho Passão
+2.º Vogal suplente: [nome]
 
 Ref. A6) Área de Apoio à Gestão Institucional
 
@@ -508,15 +510,15 @@ EPS=(1,5 x PO + 1,5 x OR + 1,5 x ARP + 1 x AM + 1,5 x OQ + 1 x P + 0,5 x D + 1 x
 
 Composição do júri de selecção:
 
-Presidente: Maria da Assunção Crespo Abranches de Soveral
+Presidente: [nome]
 
-1.º Vogal: Maria Helena Costa Luiz Conde Barroso Geraldes
+1.º Vogal: [nome]
 
-2.º Vogal: Mariana Fogaça do Canto e Castro
+2.º Vogal: [nome]
 
-1.º Vogal suplente: Elvira Lino Teles Branco dos Santos
+1.º Vogal suplente: [nome]
 
-2.º Vogal suplente: Fernando José Pereira Ramalhinho
+2.º Vogal suplente: [nome]
 
 Ref. A.6.2) Gestão Financeira
 
@@ -556,15 +558,15 @@ EPS=(1,5 x PO + 1,5 x OR + 1,5 x ARP + 0,5 x AM + 1,5 x OQ + 1 x P + 0,5 x D + 1
 
 Composição do júri de selecção:
 
-Presidente: Maria da Assunção Crespo Abranches de Soveral
+Presidente: [nome]
 
-1.º Vogal: Maria Helena Costa Luiz Conde Barroso Geraldes
+1.º Vogal: [nome]
 
-2.º Vogal: Mariana Fogaça do Canto e Castro
+2.º Vogal: [nome]
 
-1.º Vogal suplente: Elvira Lino Teles Branco dos Santos
+1.º Vogal suplente: [nome]
 
-2.º Vogal suplente: Fernando José Pereira Ramalhinho
+2.º Vogal suplente: [nome]
 
 Ref. A.6.3) Recursos Humanos
 
@@ -608,15 +610,15 @@ EPS=(1,5 x PO + 1 x OR + 1,5 x ARP + 1 x AM + 1 x OQ + 1 x P + 0,5 x D + 1 x GC 
 
 Composição do júri de selecção:
 
-Presidente: Maria da Assunção Crespo Abranches de Soveral
+Presidente: [nome]
 
-1.º Vogal: Maria Helena Costa Luiz Conde Barroso Geraldes
+1.º Vogal: [nome]
 
-2.º Vogal: Mariana Fogaça do Canto e Castro
+2.º Vogal: [nome]
 
-1.º Vogal suplente: Elvira Lino Teles Branco dos Santos
+1.º Vogal suplente: [nome]
 
-2.º Vogal suplente: Fernando José Pereira Ramalhinho
+2.º Vogal suplente: [nome]
 
 Ref. A7) Área de Coordenação da Gestão Operacional
 
@@ -664,15 +666,15 @@ EPS=(1,5 x PO + 1,5 x OR + 1,5 x ARP + 1 x AM + 0,5 x OQ + 1 x P + 1 x D + 1 x G
 
 Composição do júri de selecção:
 
-Presidente: Maria Francisca Cabral Cordovil
+Presidente: [nome]
 
-1.º Vogal: Pedro Vasco Grilo da Costa Leite
+1.º Vogal: [nome]
 
-2.º Vogal: Mariana Fogaça do Canto e Castro
+2.º Vogal: [nome]
 
-1.º Vogal suplente: Maria Teresa Pereira de Oliveira
+1.º Vogal suplente: [nome]
 
-2.º Vogal suplente: Sofia Alexandra Figueiredo Moura Pinha
+2.º Vogal suplente: [nome]
 
 Ref. A8) Área de Sistemas de Informação
 
@@ -720,15 +722,15 @@ EPS=(1,5 x PO + 1,5 x OR + 1,5 x ARP + 1 x AM + 1 x OQ + 0,5 x P + 1 x D + 1 x G
 
 Composição do júri de selecção:
 
-Presidente: Carlos Manuel Plácido Rodrigues
+Presidente: [nome]
 
-1.º Vogal: Gonçalo Manuel Bragança Rubio Barreira Vieira
+1.º Vogal: [nome]
 
-2.º Vogal: Mariana Fogaça do Canto e Castro
+2.º Vogal: [nome]
 
-1.º Vogal suplente: Sílvia Maria da Silva Estevão
+1.º Vogal suplente: [nome]
 
-2.º Vogal suplente: Carla Maria dos Santos Gomes da Silva
+2.º Vogal suplente: [nome]
 
 Ref. A.8.2) Sistemas de informação - Acompanhamento das áreas funcionais
 
@@ -770,15 +772,15 @@ EPS=(1,5 x PO + 1 x OR + 1,5 x ARP + 1 x AM + 1 x OQ + 1 x P + 0,5 x D + 1 x GC 
 
 Composição do júri de selecção:
 
-Presidente: Carlos Manuel Plácido Rodrigues
+Presidente: [nome]
 
-1.º Vogal: Gonçalo Manuel Bragança Rubio Barreira Vieira
+1.º Vogal: [nome]
 
-2.º Vogal: Mariana Fogaça do Canto e Castro
+2.º Vogal: [nome]
 
-1.º Vogal suplente: Sílvia Maria da Silva Estevão
+1.º Vogal suplente: [nome]
 
-2.º Vogal suplente: Carla Maria dos Santos Gomes da Silva
+2.º Vogal suplente: [nome]
 
 Ref. A.8.3) Sistemas de Informação - Tecnologia II
 
@@ -828,19 +830,19 @@ EPS=(1,5 x PO + 1,5 x OR + 1,5 x ARP + 0,5 x AM + 1,5 x OQ + 1 x P + 1 x D + 1 x
 
 Composição do júri de selecção:
 
-Presidente: Carlos Manuel Plácido Rodrigues
+Presidente: [nome]
 
-1.º Vogal: Gonçalo Manuel Bragança Rubio Barreira Vieira
+1.º Vogal: [nome]
 
-2.º Vogal: Mariana Fogaça do Canto e Castro
+2.º Vogal: [nome]
 
-1.º Vogal suplente: Sílvia Maria da Silva Estevão
+1.º Vogal suplente: [nome]
 
-2.º Vogal suplente: Carla Maria dos Santos Gomes da Silva
+2.º Vogal suplente: [nome]
 
 Ref. A9) Área de Documentação Técnica
 
-Carreira técnica superior - 1 Posto de Trabalho
+[nome] técnica superior - 1 Posto de Trabalho
 
 Actividades:
 
@@ -884,15 +886,15 @@ EPS=(1 x PO + 1 x OR + 1,5 x ARP + 1 x AM + 1 x OQ + 1 x P + 1 x D + 1 x GC + 1 
 
 Composição do júri de selecção:
 
-Presidente: Maria Eugénia Pinto Revez da Silva Neves
+Presidente: [nome]
 
-1.º Vogal: Maria Albina de Sousa Martinho
+1.º Vogal: [nome]
 
-2.º Vogal: Mariana Fogaça do Canto e Castro
+2.º Vogal: [nome]
 
-1.º Vogal suplente: Fernando Jorge do Nascimento Pires Nogueira
+1.º Vogal suplente: [nome]
 
-2.º Vogal suplente: Maria Rita Bustorff Brito Vinhas
+2.º Vogal suplente: [nome]
 
 Ref. A10) Secretariado de Alta Direcção
 
@@ -936,15 +938,15 @@ EPS=(1,5 x PO + 1 x OR + 1,5 x ARP + 0,5 x AM + 1 x OQ + 1 x P + 1 x D + 0,5 x G
 
 Composição do júri de selecção:
 
-Presidente: Elvira Lino Teles Branco dos Santos
+Presidente: [nome]
 
-1.º Vogal: João Manuel Sanches Morgado Bule
+1.º Vogal: [nome]
 
-2.º Vogal: Mariana Fogaça do Canto e Castro
+2.º Vogal: [nome]
 
-1.º Vogal suplente: Cidália Maria de Jesus Marcelino Pereira
+1.º Vogal suplente: [nome]
 
-2.º Vogal suplente: Joana do Ó dos Santos Coradinho
+2.º Vogal suplente: Joana do Ó dos [nome]
 
 Ref. A11) Área de Secretariado
 
@@ -986,19 +988,19 @@ EPS=(1,5 x PO + 0,5 x OR + 1,5 x ARP + 1 x AM + 1 x OQ + 1 x P + 1 x D + 0,5 x G
 
 Composição do júri de selecção:
 
-Presidente: Elvira Lino Teles Branco dos Santos
+Presidente: [nome]
 
-1.º Vogal: Maria Irene de Almeida Elvas Duarte
+1.º Vogal: [nome]
 
-2.º Vogal: Mariana Fogaça do Canto e Castro
+2.º Vogal: [nome]
 
-1.º Vogal suplente: Jorge Manuel Dias da Silva
+1.º Vogal suplente: [nome]
 
-2.º Vogal suplente: Lúcia Cristina Sousa Rodrigues
+2.º Vogal suplente: [nome]
 
 Ref. A12) Motorista
 
-Carreira de assistente operacional - 1 Posto de Trabalho
+[nome] de assistente operacional - 1 Posto de Trabalho
 
 Actividades:
 
@@ -1028,14 +1030,14 @@ EPS=(1 x PO + 1 x OR + 1 x ARP + 1 x AM + 0,5 x OQ + 1,5 x P + 1,5 x D + 0,5 x G
 
 Composição do júri de selecção:
 
-Presidente: Elvira Lino Teles Branco dos Santos
+Presidente: [nome]
 
-1.º Vogal: Maria Irene de Almeida Elvas Duarte
+1.º Vogal: [nome]
 
-2.º Vogal: Mariana Fogaça do Canto e Castro
+2.º Vogal: [nome]
 
-1.º Vogal suplente: Jorge Manuel Dias da Silva
+1.º Vogal suplente: [nome]
 
-2.º Vogal suplente: Lúcia Cristina Sousa Rodrigues
+2.º Vogal suplente: [nome]
 
 202295202

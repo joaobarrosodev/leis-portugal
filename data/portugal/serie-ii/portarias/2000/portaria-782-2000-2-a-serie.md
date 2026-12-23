@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,27 +98,27 @@ Quadro de oficiais MED:
 
 Tenente:
 
-ALF MED 129047 K, Sérgio Tavares dos Santos - AFA.
+ALF MED [número] K, [nome] - AFA.
 
-ALF MED 129048 H, Luís Manuel Monteiro Tatá - AFA.
+ALF MED [número] H, [nome] - AFA.
 
-ALF MED 129038 L, Maria Manuela Lopes Craveiro Tatá - AFA.
+ALF MED [número] L, [nome] - AFA.
 
-ALF MED 129045 C, Ricardo Jorge Figueiredo Mendes Andrade - AFA.
+ALF MED [número] C, [nome] - AFA.
 
-ALF MED 129043 G, Marisa Alexandra Sacadura Barbosa - AFA.
+ALF MED [número] G, [nome] - AFA.
 
-ALF MED 129052 F, Andréa da Rocha Gomes Martins - AFA.
+ALF MED [número] F, [nome] - AFA.
 
-ALF MED 129042 J, Carla Isabel Proença Mendes - AFA.
+ALF MED [número] J, [nome] - AFA.
 
-ALF MED 129041 L, Sofia de Jesus Vidigal e Almada - AFA.
+ALF MED [número] L, [nome] - AFA.
 
-ALF MED 129040 B, Filipa Rosa Gomes da Rocha Páris - AFA.
+ALF MED [número] B, [nome] - AFA.
 
-ALF MED 129049 F, Luís Manuel de Oliveira Santos Martins - AFA.
+ALF MED [número] F, [nome] - AFA.
 
-ALF MED 129058 E, Marina de Jesus Coelho Lopes - AFA.
+ALF MED [número] E, [nome] - AFA.
 
 Contam a antiguidade desde 1 de Outubro de 1998 e os efeitos administrativos desde 22 de Novembro de 1999.
 

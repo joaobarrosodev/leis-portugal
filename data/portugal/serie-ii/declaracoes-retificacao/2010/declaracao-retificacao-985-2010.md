@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -209,7 +211,7 @@ CF = 70 % AC + 30 % EPS = 100 %
 
 21 - Composição do júri:
 
-21.1 - O júri do concurso é presidido pelo técnico superior licenciado Nuno Fernando de Vasconcelos Figueiredo Tavares, tendo como vogais efectivos os técnicos superiores licenciados Aldina Martins Carvalho e Nélson Lourenço e como suplentes as técnicas superiores licenciadas Maria dos Anjos Laranjeiro Alfaiate e Maria Manuela de Araújo Vieira Pereira.
+21.1 - O júri do concurso é presidido pelo técnico superior licenciado [nome], tendo como vogais efectivos os técnicos superiores licenciados [nome] e como suplentes as técnicas superiores licenciadas [nome].
 
 21.2 - O presidente do júri será substituído, nas suas faltas e impedimentos, pelo vogal efectivo identificado em primeiro lugar.
 

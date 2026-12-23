@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:857146386:por
 title: Deliberação n.º 368/2024
 short_title: null
-summary: Nomeação da licenciada Isabel Cristina Nunes Lima de Oliveira, em regime de substituição, como diretora de serviços
-  de Gestão das Lojas Agência para a Integração, Migrações e Asilo Norte e Centro.
+summary: Nomeação da licenciada [nome], em regime de substituição, como diretora de serviços de Gestão das Lojas Agência para
+  a Integração, Migrações e Asilo Norte e Centro.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 7 de dezembro de 2023, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da Lei 3/2004, de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da licenciada Isabel Cristina Nunes Lima de Oliveira, em regime de substituição, como Diretora de Serviços de Gestão das Lojas AIMA Norte e Centro (GLANC), do Departamento de Acesso Omnicanal da AIMA, I. P.
+1 - Proceder à nomeação da licenciada [nome], em regime de substituição, como Diretora de Serviços de Gestão das Lojas AIMA Norte e Centro (GLANC), do Departamento de Acesso Omnicanal da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Diretora de Serviços de Gestão das Lojas AIMA Norte e Centro (GLANC), o cargo de dirigente intermédio de 2.º grau.
 
@@ -103,40 +105,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 7 de dezembro de 20
 
 ## ANEXO — Nota Curricular
 
-Isabel Cristina Nunes Lima de Oliveira
-
-Dados pessoais:
-
-Nasceu a 18 de julho de 1976.
-
-Natural da Sé, distrito do Porto.
-
-Habilitações Académicas:
-
-2000 - Licenciatura em Psicologia, com especialização em Consulta de Jovens e Adultos pela Faculdade de Psicologia e Ciências da Educação da Universidade do Porto;
-
-2003 - Pós-Graduação em Consulta Psicológica Conjugal e Sexual pela Faculdade de Psicologia e Ciência da Educação da Universidade do Porto;
-
-2005 - Pós-graduação em Psicologia Clínica Infantojuvenil, pelo Instituto Superior de Estudos Psicológicos (ISEP) de Barcelona, Espanha.
-
-Experiência Profissional:
-
-Desde novembro 2023: Orientadora de Atendimento - Loja AIMA Porto Agência para a Integração, Migrações e Asilo, I. P. | Porto;
-
-Outubro 2018-outubro 2023 - Responsável do Centro Nacional de Apoio à Integração de Migrantes do Norte (CNAIM Norte) no Alto Comissariado para as Migrações, I. P. | Porto;
-
-Novembro 2011-setembro 2018 - Mediadora Intercultural, onde também exerceu funções de coordenação do Gabinete de Acolhimento e Triagem (2016-2018) no Centro Nacional de Apoio à Integração de Migrantes do Norte (CNAIM Norte) do Alto Comissariado para as Migrações, I. P. | Porto;
-
-Janeiro 2008-setembro 2010 - Mediadora Penal no Gabinete de Resolução Alternativa de Litígios|Porto;
-
-Maio 2003-setembro 2010 - Psicóloga na Associação Portuguesa de Apoio à Vítima (APAV), onde exerceu funções de coordenação de Projetos de prevenção integrada em contexto escolar|Porto;
-
-Janeiro 2001-junho 2007 - Psicóloga na Clínica Médica e Dentária da Arroteia|Matosinhos;
-
-Setembro 2003-dezembro 2004: Psicóloga no Infantário OGA MITÁ|Porto;
-
-Janeiro de 2002-outubro 2003: Formadora, em entidades de Formação Profissional do Porto;
-
-Junho 2001-junho 2002: Técnica Superior, na Divisão de Saúde e Ação Social da Câmara Municipal de Vila Nova de Gaia.
+[…]
 
 317433236

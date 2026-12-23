@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +106,9 @@ validation:
 
 # Portaria n.º 653/2022
 
-O núcleo original da atual Escola Superior de Artes e Design de Caldas da Rainha (ESAD) resultou de um concurso público internacional do qual foi vencedora a proposta de Vítor Figueiredo. Desenhada entre 1992-1993, e concluída em 1997, a ESAD constitui um dos passos mais marcantes da obra deste arquiteto, que teve a oportunidade de realizar os seus projetos mais significativos a partir do final dos anos 80 do século xx.
+O núcleo original da atual Escola Superior de Artes e Design de Caldas da Rainha (ESAD) resultou de um concurso público internacional do qual foi vencedora a proposta de [nome]. Desenhada entre 1992-1993, e concluída em 1997, a ESAD constitui um dos passos mais marcantes da obra deste arquiteto, que teve a oportunidade de realizar os seus projetos mais significativos a partir do final dos anos 80 do século xx.
 
-No campus das Caldas da Rainha, Vítor Figueiredo soube contrapor a massa tendencialmente horizontal dos edifícios à verticalidade do pinhal envolvente, criando assim uma nova polaridade entre a natureza e o imóvel. A elementaridade do esquema do conjunto arquitetónico, organizado em dois corpos longitudinais de grande unidade formal e estética, remete para um vocabulário quase minimalista. A utilização criteriosa dos materiais, com predomínio do betão aparente, contribui igualmente para definir uma modernidade racional que se alia a um certo sentido poético, reforçado pela presença do pinhal, que filtra a luz refletida no branco omnipresente.
+No campus das Caldas da Rainha, [nome] soube contrapor a massa tendencialmente horizontal dos edifícios à verticalidade do pinhal envolvente, criando assim uma nova polaridade entre a natureza e o imóvel. A elementaridade do esquema do conjunto arquitetónico, organizado em dois corpos longitudinais de grande unidade formal e estética, remete para um vocabulário quase minimalista. A utilização criteriosa dos materiais, com predomínio do betão aparente, contribui igualmente para definir uma modernidade racional que se alia a um certo sentido poético, reforçado pela presença do pinhal, que filtra a luz refletida no branco omnipresente.
 
 O edifício, distinguido em 1998 com o Prémio SECIL de Arquitetura, atribuído por unanimidade do júri, constitui uma obra de referência na história da arquitetura portuguesa contemporânea.
 

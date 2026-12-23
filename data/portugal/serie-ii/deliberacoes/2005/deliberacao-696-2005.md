@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 696/2005. - Por deliberação do conselho de administração deste Hospital de 13 de Abril de 2005:
 
-Joaquim António Pinto de Oliveira, chefe de serviço de ginecologia do quadro de pessoal deste Hospital - autorizado o exercício do regime de trabalho de dedicação exclusiva (quarenta e duas horas semanais), ao abrigo do disposto no artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com as alterações dispostas no artigo 31.º do [Decreto-Lei n.º 412/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), de 15 de Outubro, com efeitos a 1 de Junho de 2005.
+[nome], chefe de serviço de ginecologia do quadro de pessoal deste Hospital - autorizado o exercício do regime de trabalho de dedicação exclusiva (quarenta e duas horas semanais), ao abrigo do disposto no artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com as alterações dispostas no artigo 31.º do [Decreto-Lei n.º 412/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), de 15 de Outubro, com efeitos a 1 de Junho de 2005.
 
 22 de Abril de 2005. - Pelo Conselho de Administração, a Administradora, Cristina Carvalho.

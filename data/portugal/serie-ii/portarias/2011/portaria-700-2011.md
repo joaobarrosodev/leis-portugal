@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3266691:por
 title: Portaria n.º 700/2011
 short_title: null
-summary: Prorroga a nomeação do coronel António Melchior Pereira Melo como «CIS branch chief» na Força Operacional Rápida
-  Europeia (EUROFOR), em Florença, República Italiana
+summary: Prorroga a nomeação do coronel [nome] como «CIS branch chief» na Força Operacional Rápida Europeia (EUROFOR), em
+  Florença, República Italiana
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 700/2011
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, ouvido o general Chefe do Estado-Maior-General das Forças Armadas, nos termos do disposto no [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, prorrogar por mais um ano a comissão de serviço do coronel TM (08929484) António Melchior Pereira Melo no desempenho do cargo «CIS branch chief» na Força Operacional Rápida Europeia (European Rapid Operational Force - EUROFOR) em Florença, República Italiana, para que foi nomeado através da portaria n.º 309/2010, de 8 de Abril, publicada no Diário da República, 2.ª série, de 5 de Maio de 2010, considerando o compromisso de Portugal em liderar o Agrupamento de Combate da EUROFOR 2011-2 (EUROFOR Battle Group 2011-2).
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, ouvido o general Chefe do Estado-Maior-General das Forças Armadas, nos termos do disposto no [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, prorrogar por mais um ano a comissão de serviço do coronel TM ([número]) [nome] no desempenho do cargo «CIS branch chief» na Força Operacional Rápida Europeia (European Rapid Operational Force - EUROFOR) em Florença, República Italiana, para que foi nomeado através da portaria n.º 309/2010, de 8 de Abril, publicada no Diário da República, 2.ª série, de 5 de Maio de 2010, considerando o compromisso de Portugal em liderar o Agrupamento de Combate da EUROFOR 2011-2 (EUROFOR Battle Group 2011-2).
 
 A presente portaria produz efeitos a partir de 8 de Agosto de 2011. (Isenta de visto do Tribunal de Contas.)
 

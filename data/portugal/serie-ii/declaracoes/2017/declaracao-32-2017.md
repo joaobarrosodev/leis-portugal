@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Alcobaça Clube de Ciclismo, NIPC 506433170, referente ao ano 2016, por despacho
 
 Grupo de Convívio e Amizade nas Donas, NIPC 502207892, referente ao ano 2016, por despacho de 23/02/2017;
 
-Sport Clube Maria da Fonte, NIPC 501441654, referente ao ano 2016, por despacho de 23/02/2017;
+Sport Clube [nome], NIPC [número], referente ao ano 2016, por despacho de 23/02/2017;
 
 Futebol Clube de Gaia, NIPC 501138773, referente ao ano 2017, por despacho de 23/02/2017;
 

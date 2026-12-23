@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3227768:por
 title: Declaração n.º 370/2009
 short_title: null
-summary: Dispensa de serviço ao cabo n.º 1846280 - Fernando Jorge Ribeiro Escabelado, do Comando Territorial de Faro
+summary: Dispensa de serviço ao cabo n.º [número] - [nome], do Comando Territorial de Faro
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Declaração n.º 370/2009
 
-Por despacho de S. Ex.ª o Secretario de Estado da Administração Interna, de 07 de Setembro de 2009, foi aplicada a medida estatutária de Dispensa de Serviço, nos termos da alínea a) do n.º 1, e do n.º 3, do artigo 75.º do EMGNR, ao Cabo n.º 1846280 - Fernando Jorge Ribeiro Escabelado, do Comando Territorial de Faro da Guarda Nacional Republicana, por a conduta adoptada mostrar uma postura não compatível com a função de «soldado da lei» e comprovar que o visado revela notórios desvios dos requisitos morais, éticos e profissionais exigíveis a um militar da GNR, previstos no n.º 2, do artigo 2.º do EMGNR.
+Por despacho de S. Ex.ª o Secretario de Estado da Administração Interna, de 07 de Setembro de 2009, foi aplicada a medida estatutária de Dispensa de Serviço, nos termos da alínea a) do n.º 1, e do n.º 3, do artigo 75.º do EMGNR, ao Cabo n.º [número] - [nome], do Comando Territorial de Faro da Guarda Nacional Republicana, por a conduta adoptada mostrar uma postura não compatível com a função de «soldado da lei» e comprovar que o visado revela notórios desvios dos requisitos morais, éticos e profissionais exigíveis a um militar da GNR, previstos no n.º 2, do artigo 2.º do EMGNR.
 
 (Esta Declaração é feita nos termos do artigo 131.º do CPA).
 
-21 de Setembro de 2009. - O Director de Justiça e Disciplina, Libertário Poeiras Fróis, TEN COR INF.
+21 de Setembro de 2009. - O Director de Justiça e Disciplina, [nome], TEN COR INF.
 
 202459341

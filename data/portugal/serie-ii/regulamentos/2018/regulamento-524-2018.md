@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -206,15 +208,15 @@ b) No caso da aquisição direta de cadernos de atividades/fichas e/ou material 
 
 4 - Por requerimento devidamente justificado, poderá o/a encarregado/a de educação solicitar que o prazo referido na alínea b) do número anterior seja alargado até aos 90 dias após o deferimento do pedido.
 
-###### Artigo 7.º — Competências do Agrupamento de Escolas Joaquim Inácio da Cruz Sobral
+###### Artigo 7.º — Competências do Agrupamento de Escolas [nome]
 
-1 - São competências do Agrupamento de Escolas Joaquim Inácio da Cruz Sobral:
+1 - São competências do Agrupamento de Escolas [nome]:
 
 a) Remeter ao Serviço de Educação, até 31 de julho, a constituição provisória de turmas ou lista de alunos/as admitidos/as (na Educação Pré-Escolar e no 1.º Ciclo do Ensino Básico).
 
 b) Remeter ao Serviço de Educação, até 31 de julho, a listagem dos livros escolares adotados em cada ano de escolaridade, e respetivos cadernos de atividades.
 
-2 - São ainda competências do Agrupamento de Escolas Joaquim Inácio da Cruz Sobral, no âmbito da comparticipação das visitas de estudo:
+2 - São ainda competências do Agrupamento de Escolas [nome], no âmbito da comparticipação das visitas de estudo:
 
 a) Remeter ao Serviço de Educação, até 30 dias antes da data prevista para a realização da Visita de Estudo, documento no qual constem os seguintes dados:
 

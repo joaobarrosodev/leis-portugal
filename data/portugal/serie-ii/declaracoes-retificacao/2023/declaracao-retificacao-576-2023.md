@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 576/2023
 
-Para os devidos efeitos se torna público que no [Aviso n.º 12809/2023](https://diariodarepublica.pt/dr/detalhe/aviso/12809-2023-215144515), publicado no Diário da República, 2.ª série, n.º 128, de 4 de julho de 2023, relativo à nomeação em regime de substituição para o cargo de chefe de Unidade de Apoio Administrativo e Recursos Humanos, unidade de direção intermédia de 4.º grau, do técnico superior Pedro Miguel Gaspar de Assunção, saiu com a seguinte inexatidão que assim se retifica. Assim, onde se lê «com efeitos a 1 de janeiro de 2023» deve ler-se «com efeitos a 28 de fevereiro de 2023».
+Para os devidos efeitos se torna público que no [Aviso n.º 12809/2023](https://diariodarepublica.pt/dr/detalhe/aviso/12809-2023-215144515), publicado no Diário da República, 2.ª série, n.º 128, de 4 de julho de 2023, relativo à nomeação em regime de substituição para o cargo de chefe de Unidade de Apoio Administrativo e Recursos Humanos, unidade de direção intermédia de 4.º grau, do técnico superior [nome], saiu com a seguinte inexatidão que assim se retifica. Assim, onde se lê «com efeitos a 1 de janeiro de 2023» deve ler-se «com efeitos a 28 de fevereiro de 2023».
 
 7 de julho de 2023. - O Presidente da Câmara, António José Vicente Domingues.
 

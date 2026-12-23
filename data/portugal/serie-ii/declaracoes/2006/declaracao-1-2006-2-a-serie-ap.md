@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 1/2006 (2.ª série) - AP
 
-Declaração n.º 1/2006 (2.ª série) - AP. - Por ter sido publicado indevidamente o aviso n.º 7791/2005, no Diário da República, 2.ª série, n.º 222, apêndice n.º 151, de 18 de Novembro de 2005, relativo à transferência de Maria Júlia Coelho da Silva, auxiliar de acção médica principal, do quadro de pessoal do Hospital de Magalhães Lemos para o Hospital Visconde de Salreu - Estarreja, é dada sem efeito a sua publicação.
+Declaração n.º 1/2006 (2.ª série) - AP. - Por ter sido publicado indevidamente o aviso n.º 7791/2005, no Diário da República, 2.ª série, n.º 222, apêndice n.º 151, de 18 de Novembro de 2005, relativo à transferência de [nome], auxiliar de acção médica principal, do quadro de pessoal do Hospital de Magalhães Lemos para o Hospital Visconde de Salreu - Estarreja, é dada sem efeito a sua publicação.
 
 28 de Novembro de 2005. - A Presidente do Conselho de Administração, Ana Paula Santos de Sousa.

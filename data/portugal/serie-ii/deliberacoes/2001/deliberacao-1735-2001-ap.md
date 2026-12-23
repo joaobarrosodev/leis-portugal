@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,28 +88,28 @@ Deliberação n.º 1735/2001 - AP. - Por deliberação do conselho de administra
 
 Autorizado o exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, com início em 1 de Setembro de 2001, por um período de seis meses, aos seguintes enfermeiros:
 
-Lígia Maria Teixeira Sousa.
+[nome].
 
-Raquel Costa Januário.
+[nome].
 
-Sílvia Isabel Gomes Antunes Monteiro.
+[nome].
 
-Cláudia Patrícia Lopes Pereira Mendonça.
+[nome].
 
-Ana Cristina Santos Fonseca.
+[nome].
 
-Ana Isabel Anjos Filipe Fonseca.
+[nome].
 
-Maria João Almeida Coelho Roque Magalhães Filipe.
+[nome].
 
-Paula Jesus Mendonça Rodrigues.
+[nome].
 
-Paula Alexandra Pedrosa Gonçalves Silva.
+[nome].
 
-Fernando Santos Quintino Lameira.
+[nome].
 
-Maria Luísa Almeida Valadares.
+[nome].
 
-Célia Maria Silva Romão.
+[nome].
 
 7 de Setembro de 2001. - A Administradora-Delegada, Maria do Rosário Sabino.

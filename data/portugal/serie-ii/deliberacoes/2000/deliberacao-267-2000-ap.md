@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,14 +94,14 @@ validation:
 
 Deliberação n.º 267/2000 - AP. - Por deliberação do conselho de administração de 18 de Outubro de 1999 e ratificação do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde de 13 de Dezembro de 1999:
 
-Celebrado contrato de trabalho a termo certo, ao abrigo do n.º 3, do artigo 18.º, do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, eventualmente renovável, por um único e igual período, com início em 19 de Outubro de 1999, com Lúcia Maria Brunheta Rosa, para exercer as funções correspondentes à categoria de assistente administrativa da carreira de assistente administrativo.
+Celebrado contrato de trabalho a termo certo, ao abrigo do n.º 3, do artigo 18.º, do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, eventualmente renovável, por um único e igual período, com início em 19 de Outubro de 1999, com [nome], para exercer as funções correspondentes à categoria de assistente administrativa da carreira de assistente administrativo.
 
 Por deliberação do conselho de administração de 11 de Outubro de 1999 e ratificação do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde de 30 de Novembro de 1999:
 
-Celebrado contrato de trabalho a termo certo, ao abrigo do n.º 3, do artigo 18.º, do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, eventualmente renovável, por um único e igual período, com início em 13 de Outubro de 1999, com Hélia Sofia Rebelo Carona e Vânia Cristina Viriato Oliveira, para exercerem as funções correspondentes à categoria de técnico de 2.ª classe de análises clínicas e saúde pública da carreira de pessoal técnico de diagnóstico e terapêutica.
+Celebrado contrato de trabalho a termo certo, ao abrigo do n.º 3, do artigo 18.º, do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, eventualmente renovável, por um único e igual período, com início em 13 de Outubro de 1999, com [nome], para exercerem as funções correspondentes à categoria de técnico de 2.ª classe de análises clínicas e saúde pública da carreira de pessoal técnico de diagnóstico e terapêutica.
 
 Por deliberação do conselho de administração de 6 de Outubro de 1999 e ratificação do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde de 30 de Dezembro de 1999:
 
-Celebrado contrato de trabalho a termo certo, ao abrigo do n.º 3, do artigo 18.º, do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, eventualmente renovável, por um único e igual período, com início em 6 de Outubro de 1999, com Ana Maria Lozano Lozano, Maria Isabel Garcia Sanchez e Maria Sara Valle Diaz, para exercerem as funções correspondentes à categoria de enfermeiras, nível 1, da carreira de pessoal de enfermagem.
+Celebrado contrato de trabalho a termo certo, ao abrigo do n.º 3, do artigo 18.º, do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, eventualmente renovável, por um único e igual período, com início em 6 de Outubro de 1999, com [nome], [nome], para exercerem as funções correspondentes à categoria de enfermeiras, nível 1, da carreira de pessoal de enfermagem.
 
 17 de Janeiro de 2000. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

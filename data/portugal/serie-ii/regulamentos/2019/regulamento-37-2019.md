@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -217,7 +219,7 @@ Classe I (Gato) - taxa "N" de profilaxia médica.
 
 3 - As licenças são renovadas anualmente e implicam o pagamento de uma taxa nos termos do n.º 2.
 
-4 - Quando se tratar de um animal adotado no canil intermunicipal ou na ANI S. João, o registo do referido animal ficará isento da respetiva taxa, bem como da primeira e segunda anuidade da licença.
+4 - Quando se tratar de um animal adotado no canil intermunicipal ou na [nome], o registo do referido animal ficará isento da respetiva taxa, bem como da primeira e segunda anuidade da licença.
 
 5 - Para a aplicação do número anterior, o adotante terá de comprovar a adoção do animal por documento passado pelas entidades referidas.
 

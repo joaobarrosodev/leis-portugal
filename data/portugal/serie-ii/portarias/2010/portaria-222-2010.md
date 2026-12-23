@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2298649:por
 title: Portaria n.º 222/2010
 short_title: null
-summary: Fixa a zona especial de protecção de Trevões conjunta ao Solar do Paço Episcopal, à Igreja de Santa Marinha e ao
-  Solar do Caiado Ferrão, freguesia de Trevões, concelho de São João da Pesqueira, distrito de Viseu
+summary: Fixa a zona especial de protecção de Trevões conjunta ao Solar do [nome], à Igreja de Santa Marinha e ao Solar do
+  [nome], freguesia de Trevões, concelho de São João da Pesqueira, distrito de Viseu
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,11 +107,11 @@ validation:
 
 A Igreja Matriz de Trevões foi classificada como monumento nacional através do [Decreto n.º 7586](https://diariodarepublica.pt/dr/detalhe/decreto/7586-1921-512381), de 8 de Julho de 1921.
 
-Também o solar da família Caiado Ferrão se encontra classificado como imóvel de interesse público pelo [Decreto n.º 251/70](https://diariodarepublica.pt/dr/detalhe/decreto/251-1970-142504), de 3 de Junho. Por último, foi classificado também como imóvel de interesse público, o solar do Paço Episcopal do Largo da Igreja, através da Portaria n.º 1159/2009, de 2 de Novembro.
+Também o solar da família [nome] se encontra classificado como imóvel de interesse público pelo [Decreto n.º 251/70](https://diariodarepublica.pt/dr/detalhe/decreto/251-1970-142504), de 3 de Junho. Por último, foi classificado também como imóvel de interesse público, o solar do [nome], através da Portaria n.º 1159/2009, de 2 de Novembro.
 
-Acresce que no caso de Trevões estamos perante um aglomerado com particular valor patrimonial, o que conduziu, nomeadamente, à sua classificação como Aldeia Vinhateira.
+Acresce que no caso de Trevões estamos perante um aglomerado com particular valor patrimonial, o que conduziu, nomeadamente, à sua classificação como [nome].
 
-Com a fixação da presente zona especial de protecção procura-se delimitar o núcleo antigo de Trevões - espaço patrimonial mais significativo, garantindo também a salvaguarda dos percursos de aproximação aos monumentos e as relações visuais para a zona norte onde a paisagem se abre num vale amplo ocupado por campos agrícolas, matricialmente relacionados com o antigo Paço Episcopal e com o Solar do Caiado Ferrão. Visa-se ainda, garantir a salvaguarda dos imóveis classificados e da paisagem que com eles estabelece uma relação informativa e interpretativa.
+Com a fixação da presente zona especial de protecção procura-se delimitar o núcleo antigo de Trevões - espaço patrimonial mais significativo, garantindo também a salvaguarda dos percursos de aproximação aos monumentos e as relações visuais para a zona norte onde a paisagem se abre num vale amplo ocupado por campos agrícolas, matricialmente relacionados com o antigo [nome] e com o Solar do [nome]. Visa-se ainda, garantir a salvaguarda dos imóveis classificados e da paisagem que com eles estabelece uma relação informativa e interpretativa.
 
 Releva-se em Trevões a qualidade e diversidade do património arquitectónico, a sua integridade e autenticidade.
 
@@ -121,7 +123,7 @@ Sob proposta dos serviços competentes e ao abrigo do disposto no n.º 2 do arti
 
 ###### Artigo único
 
-É fixada a zona especial de protecção de Trevões conjunta ao Solar do Paço Episcopal, à Igreja de Santa Marinha e ao Solar do Caiado Ferrão, freguesia de Trevões, concelho de São João da Pesqueira, distrito de Viseu, de acordo com a delimitação constante da planta anexa à presente portaria, da qual faz parte integrante.
+É fixada a zona especial de protecção de Trevões conjunta ao Solar do [nome], à Igreja de Santa Marinha e ao Solar do [nome], freguesia de Trevões, concelho de São João da Pesqueira, distrito de Viseu, de acordo com a delimitação constante da planta anexa à presente portaria, da qual faz parte integrante.
 
 12 de Março de 2010. - Pela Ministra da Cultura, Elísio Costa Santos Summavielle, Secretário de Estado da Cultura.
 

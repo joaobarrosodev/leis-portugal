@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ validation:
 
 # Deliberação n.º 674/2004
 
-Deliberação n.º 674/2004. - Tendo em conta a cessação de funções, a seu pedido, da coordenadora da Sub-Região de Saúde de Faro, Dr.ª Maria Filomena Horta Costa Correia, e a nomeação para o mesmo cargo da Dr.ª Maria do Céu Garção Baptista Polainas Nicau, por despacho do Ministro da Saúde de 22 de Março de 2004, ao abrigo dos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e no uso da faculdade conferida pelo n.º 3 do artigo 6.º do [Decreto-Lei n.º 335/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/335-1993-651705), de 29 de Setembro, pelo artigo 7.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e pelo despacho n.º 18 925/2002, de 30 de Junho, do Secretário de Estado Adjunto do Ministro da Saúde, o conselho de administração da Administração Regional de Saúde do Algarve, em 1 de Abril, deliberou delegar e subdelegar, com a faculdade de subdelegação, na coordenadora sub-regional, licenciada Maria do Céu Garção Baptista Polainas Nicau, a competência para a prática dos seguintes actos:
+Deliberação n.º 674/2004. - Tendo em conta a cessação de funções, a seu pedido, da coordenadora da Sub-Região de Saúde de Faro, Dr.ª [nome], e a nomeação para o mesmo cargo da Dr.ª [nome], por despacho do Ministro da Saúde de 22 de Março de 2004, ao abrigo dos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e no uso da faculdade conferida pelo n.º 3 do artigo 6.º do [Decreto-Lei n.º 335/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/335-1993-651705), de 29 de Setembro, pelo artigo 7.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e pelo despacho n.º 18 925/2002, de 30 de Junho, do Secretário de Estado Adjunto do Ministro da Saúde, o conselho de administração da Administração Regional de Saúde do Algarve, em 1 de Abril, deliberou delegar e subdelegar, com a faculdade de subdelegação, na coordenadora sub-regional, licenciada [nome], a competência para a prática dos seguintes actos:
 
 1 - Delegações:
 

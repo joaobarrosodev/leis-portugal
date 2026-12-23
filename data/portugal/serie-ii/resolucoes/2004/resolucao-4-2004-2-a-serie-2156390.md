@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear adjunto do encarregado de missão da estrutura de missão "Parcerias.Saúde" o licenciado José Alberto Pinheiro Rifes.
+1 - Nomear adjunto do encarregado de missão da estrutura de missão "Parcerias.Saúde" o licenciado [nome].
 
 2 - Atribuir ao nomeado o estatuto remuneratório previsto no n.º 8 da [Resolução do Conselho de Ministros n.º 162/2001](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/162-2001-605102), de 16 de Novembro.
 

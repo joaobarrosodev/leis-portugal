@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,21 +86,21 @@ validation:
 
 Deliberação n.º 1114/2001 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 9 de Maio de 2001, no uso das competências delegadas:
 
-Maria Carolina Caimoto Jácome - promovida, precedida de concurso, no lugar de assessor principal de serviço social, da carreira de técnico superior de serviço social, do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data de aceitação no novo lugar.
+[nome] - promovida, precedida de concurso, no lugar de assessor principal de serviço social, da carreira de técnico superior de serviço social, do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data de aceitação no novo lugar.
 
 Nomeados provisoriamente, precedidos de concurso, no lugar de assistente administrativo da carreira de pessoal administrativo, do quadro de pessoal deste Centro:
 
-Emanuel Orlando Pinheiro Bento Costa.
+[nome].
 
-Luís Miguel Moreira Ribeiro Santos.
+[nome].
 
-Marco André Oliveira Lourenço.
+[nome].
 
-Sónia Cristina Duarte Cruz.
+[nome].
 
-Zita Susana Maurício Durão.
+[nome].
 
-Manuel Pereira Besteiro - promovido, precedido de concurso, no lugar de encarregado de sector, área de apoio e vigilância, da carreira de pessoal dos serviços gerais, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação no novo lugar.
+[nome] - promovido, precedido de concurso, no lugar de encarregado de sector, área de apoio e vigilância, da carreira de pessoal dos serviços gerais, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação no novo lugar.
 
 (Isenta de declaração de conformidade do Tribunal de Contas.)
 

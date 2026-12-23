@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1955673:por
 title: Deliberação n.º 2217/2013
 short_title: null
-summary: Mobilidade interna intercarreiras da assistente operacional Mónica Irene de Sousa Miranda Teixeira
+summary: Mobilidade interna intercarreiras da assistente operacional [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho Diretivo de 25/10/2013:
 
-Mónica Irene de Sousa Miranda Teixeira, Assistente Operacional, em regime de contrato de trabalho em funções públicas, por tempo indeterminado, do mapa de pessoal deste Instituto, afeta ao Centro de Sangue e da Transplantação do Porto, Área Funcional do Sangue - determinada a mobilidade interna intercarreiras, com efeitos a 1 de novembro de 2013, para o exercício de funções inerentes à carreira e categoria de Assistente Técnico no Setor de Secretariado do Centro de Sangue e da Transplantação do Porto, Área Funcional do Sangue, pelo período de 18 meses, nos termos do artigo 59.º e seguintes da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, na sua redação atual.
+[nome], Assistente Operacional, em regime de contrato de trabalho em funções públicas, por tempo indeterminado, do mapa de pessoal deste Instituto, afeta ao Centro de Sangue e da Transplantação do Porto, Área Funcional do Sangue - determinada a mobilidade interna intercarreiras, com efeitos a 1 de novembro de 2013, para o exercício de funções inerentes à carreira e categoria de Assistente Técnico no Setor de Secretariado do Centro de Sangue e da Transplantação do Porto, Área Funcional do Sangue, pelo período de 18 meses, nos termos do artigo 59.º e seguintes da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, na sua redação atual.
 
 4 de novembro de 2013. - O Presidente do Conselho Diretivo, Hélder Fernando Branco Trindade.
 

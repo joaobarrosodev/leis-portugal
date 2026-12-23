@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1632/2001 - AP. - Por deliberação do conselho de administração do Hospital Distrital de Lagos de 13 de Agosto de 2001:
 
-José Mendonça, assistente graduado de medicina interna - nomeado definitivamente, precedendo concurso, chefe de serviço de medicina interna do quadro de pessoal deste Hospital, em regime de dedicação exclusiva, ficando exonerado do lugar que ocupa à data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduado de medicina interna - nomeado definitivamente, precedendo concurso, chefe de serviço de medicina interna do quadro de pessoal deste Hospital, em regime de dedicação exclusiva, ficando exonerado do lugar que ocupa à data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 13 de Agosto de 2001. - O Administrador-Delegado, Vítor de Carvalho Mota.

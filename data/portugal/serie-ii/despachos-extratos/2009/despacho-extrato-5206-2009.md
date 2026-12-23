@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1395231:por
 title: Despacho (extracto) n.º 5206/2009
 short_title: null
-summary: Nomeação de Paula Isabel Fatela Ribeiro Valentim Filipe e Elisabete Maria Jorge Costa para a categoria de técnico
-  superior de 1.ª classe da carreira de técnico superior
+summary: Nomeação de [nome] para a categoria de técnico superior de 1.ª classe da carreira de técnico superior
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +87,10 @@ validation:
 
 Por despacho da Presidente do Conselho Directivo do IFAP,IP de 27 de Janeiro de 2008:
 
-Paula Isabel Fatela Ribeiro Valentim Filipe - nomeada para a categoria de Técnico Superior de 1.ª classe, da carreira de Técnico Superior, do quadro de pessoal do ex-INGA, escalão 1 e índice 460, considerando-se exonerada da anterior categoria a partir da aceitação deste lugar.
+[nome] - nomeada para a categoria de Técnico Superior de 1.ª classe, da carreira de Técnico Superior, do quadro de pessoal do ex-INGA, escalão 1 e índice 460, considerando-se exonerada da anterior categoria a partir da aceitação deste lugar.
 
-Elisabete Maria Jorge Costa - nomeada para a categoria de Técnico Superior de 1.ª classe, da carreira de Técnico Superior, do quadro de pessoal do ex-INGA, escalão 1 e índice 460, considerando-se exonerada da anterior categoria a partir da aceitação deste lugar.
+[nome] - nomeada para a categoria de Técnico Superior de 1.ª classe, da carreira de Técnico Superior, do quadro de pessoal do ex-INGA, escalão 1 e índice 460, considerando-se exonerada da anterior categoria a partir da aceitação deste lugar.
 
 (Não carece de Visto do Tribunal de Contas.)
 
-6 de Fevereiro de 2009. - O Conselho Directivo: Francisco Brito Onofre - José Egídio Barbeito.
+6 de Fevereiro de 2009. - O Conselho Directivo: [nome] - [nome].

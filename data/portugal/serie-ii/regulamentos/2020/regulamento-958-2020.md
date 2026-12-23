@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2216,7 +2218,7 @@ b) O benefício económico obtido pelo agente com a prática da contraordenaçã
 
 1 - Os litígios de consumo no âmbito do serviço de abastecimento de água e do serviço de recolha de águas residuais, estão sujeitos à arbitragem necessária quando, por opção expressa dos utilizadores (que sejam pessoas singulares), sejam submetidos à apreciação do tribunal arbitral dos centros de arbitragem de conflitos de consumo legalmente autorizados.
 
-2 - A entidade de resolução alternativa de litígios a que podem recorrer os utilizadores supra mencionados, é o Centro de Arbitragem de Consumo do Lisboa, sito na Rua dos Douradores, 116, 2.º, 1100-207 Lisboa, (Tel: 218 807 030/Fax: +351 218 807 038; E-mail: juridico@centroarbitragemlisboa.pt/director@centroarbitragemlisboa.pt; Sítio na Internet: www.centroarbitragemlisboa.pt).
+2 - A entidade de resolução alternativa de litígios a que podem recorrer os utilizadores supra mencionados, é o Centro de Arbitragem de Consumo do Lisboa, sito na Rua dos Douradores, 116, 2.º, 1100-207 Lisboa, (Tel: [número]/Fax: +[número]; E-mail: [número]/[número]; Sítio na Internet: www.centroarbitragemlisboa.pt).
 
 3 - Quando as partes, em caso de litígio resultante dos serviços de águas ou resíduos, optem por recorrer a mecanismos de resolução extrajudicial de conflitos, suspendem -se, no seu decurso, os prazos previstos nos n.os 1 e 4 do artigo 10.º da [Lei n.º 23/96](https://diariodarepublica.pt/dr/detalhe/lei/23-1996-408366), de 26 de julho, na redação em vigor.
 

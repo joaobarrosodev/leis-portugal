@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 Os 28 Estados-Membros da União Europeia decidiram avançar com a criação de um sistema conjunto integrado de monitorização e vigilância da atividade física e desportiva que visa identificar a participação da população europeia neste tipo de atividades, os seus níveis de prática, locais, motivações e barreiras, bem como as principais determinantes associadas ao tempo passado em comportamentos sedentários.
 
-No âmbito do Programa Erasmus+ Sport da Comissão Europeia, o Instituto Português do Desporto e Juventude, I. P., apresentou a candidatura do projeto designado por "EUPASMOS - European Union Physical Activity and Sport Monitoring System", no contexto das candidaturas à área "Youth and EU Aid Volunteers 2017 - EAC/A03/2016 - Collaborative Partnerships to Encourage Participation in Sport and Physical Activity especially by supporting Council Recommendations on HEPA and EU Physical Activity Guidelines", no qual assume o papel de entidade coordenadora e líder de projeto.
+No âmbito do Programa Erasmus+ Sport da Comissão Europeia, o Instituto Português do Desporto e Juventude, I. P., apresentou a candidatura do projeto designado por "EUPASMOS - European Union Physical Activity and Sport Monitoring System", no contexto das candidaturas à área "Youth and [nome] 2017 - EAC/A03/2016 - [nome] to Encourage Participation in Sport and Physical Activity especially by supporting Council Recommendations on HEPA and EU Physical Activity Guidelines", no qual assume o papel de entidade coordenadora e líder de projeto.
 
 Avaliado pela sua relevância, dimensão e impacto em termos da implementação de um sistema conjunto de monitorização das atividades físicas e desportivas capaz de fornecer informação de suporte ao ajustamento e definição de políticas desportivas públicas, quer em termos europeus, quer nacionais, o projeto "EUPASMOS - European Union Physical Activity and Sport Monitoring System", foi aprovado com um valor total de (euro) 433.529,00, dos quais (euro) 380.629,00 são financiados por fundos comunitários do Programa Erasmus+ Sport.
 

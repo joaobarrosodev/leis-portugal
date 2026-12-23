@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -282,6 +284,6 @@ No decurso da vigência do estado de emergência em data igual ou posterior a 1 
 
 A aplicação das regras previstas neste regulamento entra em vigor no dia seguinte à sua publicação, produzindo efeitos a partir de 1 de janeiro de 2021.
 
-16 de fevereiro de 2021. - O Conselho de Administração: Maria Cristina Portugal - Mariana Oliveira - Pedro Verdelho.
+16 de fevereiro de 2021. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 313993897

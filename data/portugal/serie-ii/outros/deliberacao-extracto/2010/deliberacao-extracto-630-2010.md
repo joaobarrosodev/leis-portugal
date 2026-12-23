@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:966045:por
 title: Deliberação (extracto) n.º 630/2010
 short_title: null
-summary: Nomeia Anabela Morais Varziela Soares Ferreira chefe de equipa do projecto «Sistemas da área da identificação civil»
+summary: Nomeia [nome] chefe de equipa do projecto «Sistemas da área da identificação civil»
 jurisdiction: portugal
 territory: null
 document_type: deliberacao-extracto
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação (extracto) n.º 630/2010
 
-Por deliberação do Conselho Directivo do Instituto das Tecnologias de Informação na Justiça, I. P., de 1 de Março de 2010, é prorrogada por um ano, a duração da equipa do projecto "Sistemas da Área da Identificação Civil", nos termos e condições fixadas na deliberação de criação da referida equipa de projecto, sendo igualmente prorrogada por igual período, a duração da nomeação da chefe de projecto, Anabela Morais Varziela Soares Ferreira.
+Por deliberação do Conselho Directivo do Instituto das Tecnologias de Informação na Justiça, I. P., de 1 de Março de 2010, é prorrogada por um ano, a duração da equipa do projecto "Sistemas da Área da Identificação Civil", nos termos e condições fixadas na deliberação de criação da referida equipa de projecto, sendo igualmente prorrogada por igual período, a duração da nomeação da chefe de projecto, [nome].
 
 Lisboa, 1 de Março de 2010. - O Vogal do Conselho Directivo, Ponciano de Oliveira.
 

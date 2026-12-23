@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:887971037:por
 title: Despacho (extrato) n.º 10935/2024
 short_title: null
-summary: Designação, delegação e subdelegação de competências na diretora nacional-adjunta Maria Luísa Lambelho Proença.
+summary: Designação, delegação e subdelegação de competências na diretora nacional-adjunta [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,13 +144,13 @@ validation:
 
 # Despacho (extrato) n.º 10935/2024
 
-Por despacho de 04 de setembro de 2024, do Diretor Nacional Adjunto da Polícia Judiciária, Dr. Luís Neves:
+Por despacho de 04 de setembro de 2024, do Diretor Nacional Adjunto da Polícia Judiciária, Dr. [nome]:
 
 1 - Nos termos da alínea b) do artigo 21.º, do n.º 2 do artigo 22.º e do artigo 24.º do [Decreto-Lei n.º 137/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594), de 13 de setembro, na sua redação atual (LOPJ), e ao abrigo do disposto nos artigos 42.º e 44.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, bem como na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, e 109.º do Código dos Contratos Públicos (CCP):
 
 1.1 - Nas faltas ou impedimentos do Diretor Nacional é designado em substituição, de entre os que se encontrem em exercício de funções no período respetivo, o Diretor Nacional-Adjunto com maior antiguidade.
 
-1.2 - É designada a Diretora Nacional-Adjunta, Maria Luísa Lambelho Proença, para dirigir superiormente as seguintes unidades orgânicas da Polícia Judiciária (PJ):
+1.2 - É designada a Diretora Nacional-Adjunta, [nome], para dirigir superiormente as seguintes unidades orgânicas da Polícia Judiciária (PJ):
 
 a) A Unidade de Sistemas de Informação e Comunicações;
 
@@ -156,7 +158,7 @@ b) A Direção de Serviços de Gestão Financeira e Patrimonial;
 
 c) A Direção de Serviços de Inovação e Desenvolvimento.
 
-1.3 - São delegadas na Diretora Nacional-Adjunta, Maria Luísa Lambelho Proença, as seguintes competências:
+1.3 - São delegadas na Diretora Nacional-Adjunta, [nome], as seguintes competências:
 
 No âmbito da atividade global da PJ:
 

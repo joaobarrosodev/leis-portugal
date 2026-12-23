@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,19 +174,19 @@ j) Outras experiências consideradas relevantes.
 
 14 - O júri terá a seguinte composição:
 
-Presidente - Maria Teresa F. Silva Santos Figueira, presidente do conselho directivo da ESEnfFG.
+Presidente - [nome], presidente do conselho directivo da ESEnfFG.
 
 Vogais efectivos:
 
-Maria Ivete da Fonseca J. Ribeiro Cavalheiro Dias, professora-coordenadora da Escola Superior de Enfermagem Maria Fernanda Resende.
+[nome], professora-coordenadora da Escola Superior de Enfermagem [nome].
 
-Maria Conceição Pina Teixeira, professora-coordenadora da Escola Superior de Enfermagem Maria Fernanda Resende.
+[nome], professora-coordenadora da Escola Superior de Enfermagem [nome].
 
-Maria Teresa Braga Maia, professora-coordenadora da Escola Superior de Enfermagem D. Ana Guedes.
+[nome], professora-coordenadora da Escola Superior de Enfermagem [nome].
 
 Vogal suplente:
 
-Wilson Jorge Correia Pinto de Abreu, professor-coordenador da Escola Superior de Enfermagem D. Ana Guedes.
+[nome], professor-coordenador da Escola Superior de Enfermagem [nome].
 
 O 1.º vogal efectivo substituirá a presidente do júri nas suas faltas e impedimentos.
 

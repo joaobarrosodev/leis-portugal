@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1872/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 167, de 27 de Agosto de 2010, o aviso n.º 17 037/2010, rectifica-se que no n.º 19 onde se lê «1.º vogal efectivo Lic. Maria Margarida Pereira Costa Nascimento Costa, chefe de divisão da DSGM» deve ler-se «1.º vogal efectivo Lic. Maria Margarida Pereira Costa Nascimento Costa, chefe de divisão da DSGM, que substituirá o presidente nas suas faltas e impedimentos» e, no n.º 10 onde se lê «carreira e categoria de técnico superior» deve ler-se «categoria e carreira de assistente técnico».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 167, de 27 de Agosto de 2010, o aviso n.º 17 037/2010, rectifica-se que no n.º 19 onde se lê «1.º vogal efectivo Lic. [nome], chefe de divisão da DSGM» deve ler-se «1.º vogal efectivo Lic. [nome], chefe de divisão da DSGM, que substituirá o presidente nas suas faltas e impedimentos» e, no n.º 10 onde se lê «carreira e categoria de técnico superior» deve ler-se «categoria e carreira de assistente técnico».
 
 Em 2 de Setembro de 2010. - O Secretário-Geral, João S. Baptista.
 

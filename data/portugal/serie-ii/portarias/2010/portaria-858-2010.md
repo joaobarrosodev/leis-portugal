@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,23 +86,23 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada ao abrigo da alínea c) do n.º 1 do artigo 68.º e de acordo com o artigo 129.º e com o n.º 1 do artigo 213.º do Estatuto dos Militares das Forças Armadas (EMFAR), ingressarem na categoria de oficial na classe do Serviço Técnico os seguintes militares:
 
-9327994 1SAR ETC Reinaldo José Pimentel da Cunha
+[número] 1SAR ETC [nome]
 
-9325296 1 SAR MQ Gonçalo Filipe Cordeiro Alexandre Azevedo
+[número] SAR MQ [nome]
 
-356992 2SAR US Marco Alexandre da Costa de Sousa
+[número]AR US [nome]
 
-9327595 1SAR ETS Sandro Cristiano Pereira Ventura
+[número]AR ETS [nome]
 
-9320893 1SAR ETC Carla Sofia Martins Antunes
+[número]AR ETC [nome]
 
-919089 1SAR C Américo José Vidigal Alves
+[número]AR C [nome]
 
-9310993 1SAR MQ Gonçalo Nuno Rodrigues de Vilas Boas Potes
+[número]AR MQ [nome]
 
 no posto de subtenente, a contar de 01 de Outubro de 2010, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os respectivos vencimentos, do novo posto, de acordo com a alínea c) do n.º 1 e com o n.º 2, ambos do artigo 68.º do EMFAR, ficando colocados na 1.ª posição remuneratória do novo posto, tendo direito, se aplicável, ao diferencial remuneratório previsto no n.º 2 do artigo 12.º do decreto-lei n.º 328/99, de 18 de Agosto, conforme previsto no n.º 2 do artigo 34.º do Decreto-Lei n.º 296/09, de 14 de Outubro.
 
-Estes militares, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da 9102406 subtenente da classe do Serviço Técnico Ana Cláudia Pereira Pessoa Nunes.
+Estes militares, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da [número] subtenente da classe do Serviço Técnico [nome].
 
 Ministério da Defesa Nacional - Marinha, 12-11-2010. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

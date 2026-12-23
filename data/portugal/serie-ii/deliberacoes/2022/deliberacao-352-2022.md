@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:180863400:por
 title: Deliberação n.º 352/2022
 short_title: null
-summary: Renovação da comissão de serviço da licenciada Vera Lúcia Jorge Gaiola no cargo de diretora de serviços de Regulamentação
-  Jurídico-Económica
+summary: Renovação da comissão de serviço da licenciada [nome] no cargo de diretora de serviços de Regulamentação Jurídico-Económica
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,13 +96,13 @@ validation:
 
 # Deliberação n.º 352/2022
 
-Pelo [Aviso n.º 8521/2018](https://diariodarepublica.pt/dr/detalhe/aviso/8521-2018-115559227), publicado na 2.ª série do Diário da República n.º 118, de 21 de junho e divulgado na Bolsa de Emprego Público com o código de oferta OE201806/0635, foi aberto procedimento concursal para preenchimento do cargo de direção intermédia do 1.º grau - Diretor de Serviços de Regulamentação Jurídico-Económica do IMT, I. P. - tendo a licenciada Vera Lúcia Jorge Gaiola sido designada em comissão de serviço com efeitos a partir de 1 de março de 2019, no cargo de Diretora de Serviços de Regulamentação Jurídico-Económica, pela [Deliberação n.º 268/2019](https://diariodarepublica.pt/dr/detalhe/deliberacao/268-2019-120919409), do Conselho Diretivo do IMT, I. P., de 11 de fevereiro de 2019, publicada no Diário da República, 2.ª série, n.º 51, de 13 de março de 2019;
+Pelo [Aviso n.º 8521/2018](https://diariodarepublica.pt/dr/detalhe/aviso/8521-2018-115559227), publicado na 2.ª série do Diário da República n.º 118, de 21 de junho e divulgado na Bolsa de Emprego Público com o código de oferta OE201806/0635, foi aberto procedimento concursal para preenchimento do cargo de direção intermédia do 1.º grau - Diretor de Serviços de Regulamentação Jurídico-Económica do IMT, I. P. - tendo a licenciada [nome] sido designada em comissão de serviço com efeitos a partir de 1 de março de 2019, no cargo de Diretora de Serviços de Regulamentação Jurídico-Económica, pela [Deliberação n.º 268/2019](https://diariodarepublica.pt/dr/detalhe/deliberacao/268-2019-120919409), do Conselho Diretivo do IMT, I. P., de 11 de fevereiro de 2019, publicada no Diário da República, 2.ª série, n.º 51, de 13 de março de 2019;
 
 Considerando que, nos termos do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2014](https://diariodarepublica.pt/dr/detalhe/lei/2-2014-571007), de 15 de janeiro, a renovação da comissão de serviço dos titulares de cargos de direção intermédia depende da análise circunstanciada do respetivo desempenho e dos resultados obtidos, tendo como referência o processo de avaliação do dirigente cessante, assim como de relatório de demonstração das atividades prosseguidas e dos resultados obtidos;
 
 Considerando que a dirigente em apreço cumpriu o estipulado e apresentou o relatório de demonstração das atividades prosseguidas e resultados obtidos, o qual foi objeto de análise circunstanciada.
 
-Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º do Estatuto do pessoal Dirigente, na sua atual redação, o Conselho Diretivo, em reunião de 2 de março de 2022, deliberou renovar a comissão de serviço da licenciada Vera Lúcia Jorge Gaiola, no cargo de Diretor de Serviços de Regulamentação Jurídico-Económica, por um período de três anos, com efeitos a partir do dia 1 de março de 2022.
+Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º do Estatuto do pessoal Dirigente, na sua atual redação, o Conselho Diretivo, em reunião de 2 de março de 2022, deliberou renovar a comissão de serviço da licenciada [nome], no cargo de Diretor de Serviços de Regulamentação Jurídico-Económica, por um período de três anos, com efeitos a partir do dia 1 de março de 2022.
 
 2 de março de 2022. - O Conselho Diretivo: Eduardo Elísio Silva Peralta Feio, presidente -Maria da Luz Rodrigues António, vogal - Pedro Miguel Guerreiro Silva, vogal.
 

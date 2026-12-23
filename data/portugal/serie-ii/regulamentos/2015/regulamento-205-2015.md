@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,7 +158,7 @@ Acolhe-se, nesta sede, o conceito jurídico de taxa no seu sentido lato, quer no
 
 Nestes termos, taxas e tarifas (taxas, lato sensu) enquadram-se igualmente no campo, ainda mais vasto, do conceito de tributo, tal como este é hoje consagrado.
 
-Na verdade, com a doutrina mais abalizada, v. g. Joaquim Freitas da Rocha, in Lições de Procedimento e Processo Tributário, Almedina, 3.ª Edição, pp 6-7, «por tributo entendemos toda a prestação coativa com finalidades financeiras»; na alçada da figura do tributo cairão os impostos, as taxas e as contribuições especiais, pelo que «normas tributárias» e «matéria tributária» serão conceitos que sempre a tais realidades dirão respeito [...]" - cf., o artigo 4.º/2 da Lei Geral Tributária, nos termos do qual (i) as taxas assentam na prestação concreta de um serviço público, (ii) na utilização de um bem do domínio público ou (iii) na remoção de um obstáculo jurídico ao comportamento dos particulares.
+Na verdade, com a doutrina mais abalizada, v. g. [nome], in Lições de Procedimento e Processo Tributário, Almedina, 3.ª Edição, pp 6-7, «por tributo entendemos toda a prestação coativa com finalidades financeiras»; na alçada da figura do tributo cairão os impostos, as taxas e as contribuições especiais, pelo que «normas tributárias» e «matéria tributária» serão conceitos que sempre a tais realidades dirão respeito [...]" - cf., o artigo 4.º/2 da Lei Geral Tributária, nos termos do qual (i) as taxas assentam na prestação concreta de um serviço público, (ii) na utilização de um bem do domínio público ou (iii) na remoção de um obstáculo jurídico ao comportamento dos particulares.
 
 Está, deste modo, subjacente aos preços referidos no artigo 21.º da Lei de Finanças Locais a sua intrínseca natureza tributária.
 

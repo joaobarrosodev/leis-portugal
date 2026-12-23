@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -848,11 +850,11 @@ c) A preparação da edição de catálogos de exposições, boletins bibliográ
 
 2 - A fim de assegurar o financiamento e a edição das respectivas publicações, os departamentos poderão propor superiormente a assinatura de protocolos com entidades públicas ou privadas exteriores à Faculdade.
 
-###### Artigo 55.º — Teatro Paulo Quintela
+###### Artigo 55.º — Teatro [nome]
 
-1 - A Faculdade de Letras dispõe do Teatro Paulo Quintela como espaço privilegiado para realizações artísticas, científicas e culturais promovidas no âmbito da própria Faculdade ou no quadro da sua extensão à comunidade.
+1 - A Faculdade de Letras dispõe do Teatro [nome] como espaço privilegiado para realizações artísticas, científicas e culturais promovidas no âmbito da própria Faculdade ou no quadro da sua extensão à comunidade.
 
-2 - A aprovação do regulamento de utilização do Teatro Paulo Quintela é da competência do Director da Faculdade.
+2 - A aprovação do regulamento de utilização do Teatro [nome] é da competência do Director da Faculdade.
 
 ###### Artigo 56.º — Criação de Grupos de Missão e de outros serviços de apoio
 
@@ -968,7 +970,7 @@ d) Departamento de Filosofia, Artes e Comunicação: Grupo de Filosofia, Grupo d
 
 a) Departamento de Línguas, Literaturas e Culturas: 1.º ciclo: Estudos Clássicos; Estudos Portugueses e Lusófonos; Línguas Modernas; 2.º ciclo: Estudos Clássicos - Mundo Antigo; Estudos Clássicos - Língua, Cultura e Literatura; Estudos Clássicos - Cultura Clássica (b-learning); Poética, Retórica e Hermenêutica; Poesia e Poética; Literatura Portuguesa (Investigação e Ensino); Linguística: Investigação e Ensino; Estudos Americanos; Estudos Literários e Culturais; Mundo Antigo; Tradução; Estudos Anglo-Americanos; Português como Língua Estrangeira e Língua Segunda; Português, Língua Segunda; 3.º ciclo: Estudos Americanos; Estudos de Tradução; Língua Portuguesa: Investigação e Ensino; Literatura Portuguesa (Investigação e Ensino); Mundo Antigo; Poética, Retórica e Hermenêutica. Cursos não conferentes de grau: Curso Anual de Língua e Cultura Portuguesa para Estrangeiros; curso de Férias de Língua e Cultura Portuguesa para Estrangeiros.
 
-b) Departamento de História: 1.º ciclo: Arqueologia e História; História; História da Arte; 2.º ciclo: História Contemporânea e Estudos Internacionais Comparativos; História das Ideologias e das Utopias Contemporâneas; História Moderna: Poderes, Ideias e Instituições; História, especialização em História Contemporânea: Economia, Sociedade e Relações Internacionais; História da Arte, Património e Turismo Cultural; História, especialização em Museologia; Arqueologia e Território; História da Idade Média - Espaços, Poderes, Quotidianos; História da Arte; Gestão e Programação do Património Cultural; 3.º ciclo:
+b) Departamento de História: 1.º ciclo: Arqueologia e História; História; História da Arte; 2.º ciclo: História Contemporânea e Estudos Internacionais Comparativos; História das [nome]; História Moderna: Poderes, Ideias e Instituições; História, especialização em História Contemporânea: Economia, Sociedade e Relações Internacionais; História da Arte, Património e Turismo Cultural; História, especialização em Museologia; Arqueologia e Território; História da Idade Média - Espaços, Poderes, Quotidianos; História da Arte; Gestão e Programação do Património Cultural; 3.º ciclo:
 
 Altos Estudos Contemporâneos (História Contemporânea e Estudos Internacionais Comparativos); Identidades, Práticas e Representações no Mundo Contemporâneo.
 
@@ -984,55 +986,55 @@ d) Departamento de Filosofia, Artes e Comunicação: 1.º ciclo: Filosofia; Estu
 
 1 - Para além da Biblioteca Central e dos fundos bibliográficos que tinham a designação dos antigos Institutos, existem ainda os seguintes fundos especiais:
 
-1 - Centre de Littérature Belge de l'Université de Coimbra;
+1 - Centre de [nome] de l'Université de Coimbra;
 
-2 - Fundo Bibliográfico Bairrão Oleiro;
+2 - Fundo Bibliográfico [nome];
 
 3 - Fundo Bibliográfico Beau;
 
-4 - Fundo Bibliográfico Carolina Michaelis;
+4 - Fundo Bibliográfico [nome];
 
 5 - Fundo Bibliográfico e Videográfico de Estudos Cinematográficos;
 
-6 - Fundo Bibliográfico Fernandes Martins;
+6 - Fundo Bibliográfico [nome];
 
-7 - Fundo Bibliográfico Ferrand de Almeida;
+7 - Fundo Bibliográfico [nome];
 
-8 - Fundo Bibliográfico Ferreira Lima;
+8 - Fundo Bibliográfico [nome];
 
-9 - Fundo Bibliográfico Gama Barros;
+9 - Fundo Bibliográfico [nome];
 
-10 - Fundo Bibliográfico João Pedro Ribeiro;
+10 - Fundo Bibliográfico [nome];
 
-11 - Fundo Bibliográfico Joaquim de Carvalho;
+11 - Fundo Bibliográfico [nome];
 
-12 - Fundo Bibliográfico Jorge de Alarcão;
+12 - Fundo Bibliográfico [nome];
 
-13 - Fundo Bibliográfico Jorge de Faria;
+13 - Fundo Bibliográfico [nome];
 
-14 - Fundo Bibliográfico José Herculano de Carvalho;
+14 - Fundo Bibliográfico [nome];
 
-15 - Fundo Bibliográfico e Fonográfico Manuel de Faria;
+15 - Fundo Bibliográfico e [nome];
 
-16 - Fundo Bibliográfico Marquês de Faria;
+16 - Fundo Bibliográfico [nome];
 
-17 - Fundo Bibliográfico Miguel Baptista Pereira;
+17 - Fundo Bibliográfico [nome];
 
-18 - Fundo Bibliográfico Paiva Boléo;
+18 - Fundo Bibliográfico [nome];
 
 19 - Fundo Bibliográfico Providência e Costa;
 
-20 - Fundo Bibliográfico Robert Étienne;
+20 - Fundo Bibliográfico [nome];
 
-21 - Fundo Bibliográfico Silva Dias;
+21 - Fundo Bibliográfico [nome];
 
-22 - Fundo Bibliográfico Victor de Matos;
+22 - Fundo Bibliográfico [nome];
 
 23 - Fundo Fascista;
 
 24 - Fundo Rei Humberto II;
 
-25 - Inquérito Linguístico Paiva Boléo.
+25 - Inquérito Linguístico [nome].
 
 2 - Existem ainda na Faculdade os seguintes núcleos:
 
@@ -1040,6 +1042,6 @@ a) Gabinete de Numismática
 
 b) Museu Didáctico de Arqueologia
 
-c) Núcleo Etnográfico Amorim Girão
+c) Núcleo Etnográfico [nome]
 
 201689712

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1529/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia datada de 23 de Agosto de 2000:
 
-Joana Helena Monteiro Pereira, Joana Isabel Corredoura Reis, Ana Lina Martins Teixeira, e Nuno Alexandre Gonçalves Pinto, enfermeiros, nível 1, e Nhaga Mané, enfermeira graduada, do quadro do Hospital de D. Estefânia - autorizado o regime de horário acrescido, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 1 de Setembro de 2000.
+[nome], [nome], [nome], e [nome], enfermeiros, nível 1, e [nome], enfermeira graduada, do quadro do Hospital de D. Estefânia - autorizado o regime de horário acrescido, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 1 de Setembro de 2000.
 
 28 de Agosto de 2000. - Pelo Conselho de Administração, a Enfermeira Directora, Amélia Cepa Matias.

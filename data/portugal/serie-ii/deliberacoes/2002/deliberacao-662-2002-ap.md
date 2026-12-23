@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,22 +90,22 @@ Ratificadas as renovações dos contratos de trabalho a termo certo, pelo perío
 
 Centro de Saúde de Aldoar:
 
-Damião Oliveira Silva - início em 26 de Dezembro de 2001.
+[nome] - início em 26 de Dezembro de 2001.
 
 Centro de Saúde de Amarante:
 
-Maria Cristina Silva Pereira - início em 18 de Dezembro de 2002.
+[nome] - início em 18 de Dezembro de 2002.
 
 Centro de Saúde do Castelo da Maia:
 
-Manuel Silva Coelho - início em 19 de Dezembro de 2001.
+[nome] - início em 19 de Dezembro de 2001.
 
 Centro de Saúde de Penafiel:
 
-Maria Alexandra Rocha Cruz - início em 11 de Dezembro de 2001.
+[nome] - início em 11 de Dezembro de 2001.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Fernando José Bessa Silva - início em 19 de Dezembro de 2001.
+[nome] - início em 19 de Dezembro de 2001.
 
 15 de Fevereiro de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

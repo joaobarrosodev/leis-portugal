@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Considerando:
 
 O Conselho Técnico-Científico da Escola Superior de Tecnologia e Gestão (ESTG) do Instituto Politécnico do Porto (IPP), considerando a necessidade de proceder à elaboração do Regulamento Eleitoral dos Diretores de Departamento, nomeadamente para dar cumprimento aos Estatutos da ESTG, de acordo com o [Despacho n.º 9618/2019](https://diariodarepublica.pt/dr/detalhe/despacho/9618-2019-125602955), de 23 de outubro, reunido em vinte e dois de janeiro de 2020, aprovou, por unanimidade, o presente Regulamento Eleitoral dos Diretores de Departamento nos termos do n.º 4 do artigo 31.º dos Estatutos da ESTG, o qual foi submetido a audiência dos interessados, pelo prazo de 30 dias úteis, de acordo com o previsto no artigo 100.º, n.º 1 do Código do Procedimento Administrativo (CPA - [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07/01).
 
-24 de janeiro de 2020. - O Presidente do Conselho Técnico-Científico da ESTG|IPP, Prof. Doutor Nelson Duarte.
+24 de janeiro de 2020. - O Presidente do Conselho Técnico-Científico da ESTG|IPP, Prof. [nome].
 
 Regulamento Eleitoral dos Diretores de Departamento da Escola Superior de Tecnologia e Gestão do Instituto Politécnico do Porto
 

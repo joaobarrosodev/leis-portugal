@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1042891:por
 title: Portaria n.º 388/2011
 short_title: null
-summary: Portaria de ingresso e promoção a Alferes Graduado em TEN da TEN/EXE PS 133041-B Elsa de Brito Alves Pereira
+summary: Portaria de ingresso e promoção a Alferes Graduado em TEN da TEN/EXE PS [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Quadro de Oficiais ADMAER
 
 Alferes Graduado em Tenente, o:
 
-TEN/EXE PS 133041 B Elsa de Brito Alves Pereira, BALUM.
+TEN/EXE PS [número] B [nome], BALUM.
 
 Conta a antiguidade e os efeitos administrativos desde 01OUT2009.
 
 Preenche vaga em aberto no respectivo quadro.
 
-É colocado na respectiva lista de antiguidade à esquerda do TEN/ADMAER 134580-D Valter Ferreira Jordão.
+É colocado na respectiva lista de antiguidade à esquerda do TEN/ADMAER [número] [nome].
 
 Mantém a posição remuneratória em que se encontra.
 

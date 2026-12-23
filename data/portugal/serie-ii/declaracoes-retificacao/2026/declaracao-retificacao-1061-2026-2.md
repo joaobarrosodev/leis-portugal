@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Ao abrigo do disposto na alínea f) do n.º 3 do artigo 5.º do anexo i do [Decreto-Lei n.º 43-B/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-b-2024-870757938), de 2 de julho, conjugado com o disposto no n.º 1 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, e no artigo 5.º da [Lei n.º 74/98](https://diariodarepublica.pt/dr/detalhe/lei/74-1998-234316), de 11 de novembro, alterada e republicada pela [Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/lei/43-2014-25345900), de 11 de julho, declara-se que o [Aviso n.º 29053/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/29053-2026-1196996226), publicado no Diário da República, 2.ª série, n.º 227, de 23 de novembro de 2026, saiu com a seguinte inexatidão, que, mediante declaração da entidade emitente, assim se retifica.
 
-No n.º 12, onde se lê «[…] O requerimento de candidatura e demais documentação, a que se referem os n.º 9 e 10 anteriores, devem ser remetidos, em formato digital (.pdf), exclusivamente por correio eletrónico, identificado no campo ‘Assunto’ com a expressão ‘Procedimento concursal para provimento do cargo de Chefe de Chancelaria e Contabilidade no Consulado de Portugal em Londres e para o endereço (rec.chanceleres@mne.pt), até ao termo do prazo de apresentação de candidaturas indicado no n.º 9 do presente aviso.» deve ler-se «[…] O requerimento de candidatura e demais documentação, a que se referem os n.os 9 e 10 anteriores, devem ser remetidos, em formato digital (.pdf), exclusivamente por correio eletrónico, identificado no campo ‘Assunto’ com a expressão ‘Procedimento concursal para provimento do cargo de Chefe de Chancelaria e Contabilidade na Embaixada de Portugal em São Tomé’ e para o endereço (rec.chanceleres@mne.pt), até ao termo do prazo de apresentação de candidaturas indicado no n.º 9 do presente aviso.».
+No n.º 12, onde se lê «[…] O requerimento de candidatura e demais documentação, a que se referem os n.º 9 e 10 anteriores, devem ser remetidos, em formato digital (.pdf), exclusivamente por correio eletrónico, identificado no campo ‘Assunto’ com a expressão ‘Procedimento concursal para provimento do cargo de Chefe de Chancelaria e Contabilidade no Consulado de Portugal em Londres e para o endereço ([número]), até ao termo do prazo de apresentação de candidaturas indicado no n.º 9 do presente aviso.» deve ler-se «[…] O requerimento de candidatura e demais documentação, a que se referem os n.os 9 e 10 anteriores, devem ser remetidos, em formato digital (.pdf), exclusivamente por correio eletrónico, identificado no campo ‘Assunto’ com a expressão ‘Procedimento concursal para provimento do cargo de Chefe de Chancelaria e Contabilidade na Embaixada de Portugal em São Tomé’ e para o endereço ([número]), até ao termo do prazo de apresentação de candidaturas indicado no n.º 9 do presente aviso.».
 
 7 de dezembro de 2026. - O Diretor-Adjunto do Departamento Geral de Administração, André Oliveira.
 

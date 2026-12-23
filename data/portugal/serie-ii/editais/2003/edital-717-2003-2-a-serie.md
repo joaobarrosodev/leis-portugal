@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 717/2003 (2.ª série)
 
-Edital n.º 717/2003 (2.ª série). - 1 - A Prof.ª Doutora Maria Isabel Vieira Carvalho de Melo Torres, vice-reitora da Universidade da Madeira, torna público que está aberto, pelo prazo de 15 dias a contar da data de publicação do presente edital no Diário da República, 2.ª série, e em conformidade com os artigos 12.º e 13.º do Estatuto da Carreira Docente Universitária, publicado em anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, e demais disposições legais em vigor, concurso documental para recrutamento de uma vaga para assistente ou assistente estagiário, em regime de contrato administrativo de provimento e além do quadro da Universidade da Madeira, para o Departamento de Matemática e Engenharias, áreas de Telecomunicações e Redes.
+Edital n.º 717/2003 (2.ª série). - 1 - A Prof.ª [nome], vice-reitora da Universidade da Madeira, torna público que está aberto, pelo prazo de 15 dias a contar da data de publicação do presente edital no Diário da República, 2.ª série, e em conformidade com os artigos 12.º e 13.º do Estatuto da Carreira Docente Universitária, publicado em anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, e demais disposições legais em vigor, concurso documental para recrutamento de uma vaga para assistente ou assistente estagiário, em regime de contrato administrativo de provimento e além do quadro da Universidade da Madeira, para o Departamento de Matemática e Engenharias, áreas de Telecomunicações e Redes.
 
 Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 
@@ -146,19 +148,19 @@ j) Menção expressa da disponibilidade para o exercício de funções em dedica
 
 7 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Doutor José Manuel Cunha Leal Molarinho Carmo, professor catedrático do Departamento de Matemática e Engenharias.
+Presidente - Doutor [nome], professor catedrático do Departamento de Matemática e Engenharias.
 
 Vogais efectivos:
 
-Doutor Joaquim Amândio Rodrigues Azevedo, professor auxiliar do Departamento de Matemática e Engenharias.
+Doutor [nome], professor auxiliar do Departamento de Matemática e Engenharias.
 
-Doutor Duarte Nuno Jardim Nunes, professor auxiliar do Departamento de Matemática e Engenharias.
+Doutor [nome], professor auxiliar do Departamento de Matemática e Engenharias.
 
 Vogais suplentes:
 
-Doutor António Jorge Silva Cardoso, professor auxiliar convidado do Departamento de Matemática e Engenharias.
+Doutor [nome], professor auxiliar convidado do Departamento de Matemática e Engenharias.
 
-Doutor Eduardo Leopoldo Fermé, professor auxiliar convidado do Departamento de Matemática e Engenharias.
+Doutor [nome], professor auxiliar convidado do Departamento de Matemática e Engenharias.
 
 8 - O presidente do júri será substituído nas suas faltas e impedimentos pelo 1.º vogal efectivo.
 

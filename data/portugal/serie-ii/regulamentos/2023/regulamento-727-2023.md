@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -419,7 +421,7 @@ e) Levantamento fotográfico legendado e a cores do exterior, com clara identifi
 
 a) Os edifícios construídos na sede do Concelho, até 7 de agosto de 1951 (data da deliberação camarária referida no § único do artigo 1.º do RGEU), integrados na área representada no anexo III;
 
-b) Os edifícios construídos nas sedes de freguesia Azambujeira, Marmeleira, Alcobertas, São João da Ribeira, Arrouquelas, Outeiro da Cortiçada, Arruda dos Pisões, Fráguas e nas povoações de Asseiceira, Ribeira de São João, Malaqueijo, Assentiz, São Sebastião, Alto da Serra, Fonte da Bica e Azinheira, até 26 de setembro de 1968 (data da deliberação camarária referida no § único do artigo 1.º do RGEU);
+b) Os edifícios construídos nas sedes de freguesia Azambujeira, Marmeleira, Alcobertas, São João da Ribeira, Arrouquelas, Outeiro da Cortiçada, Arruda dos Pisões, Fráguas e nas povoações de Asseiceira, Ribeira de São João, Malaqueijo, Assentiz, São Sebastião, Alto da Serra, Fonte da [nome], até 26 de setembro de 1968 (data da deliberação camarária referida no § único do artigo 1.º do RGEU);
 
 c) Os edifícios construídos em todo o concelho, com exceção dos números anteriores, até
 

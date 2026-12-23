@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 1 - O Conselho Directivo delega poderes para autorização e realização de despesas, e estabelece os respectivos limites, conforme tabela em anexo.
 
-2 - O Conselho Directivo delega poderes para a autorização de pagamentos na Dra. Maria Jacinta Dias, responsável pelo DFI - Departamento Financeiro. Esta delegação de poderes pode ser subdelegada noutro elemento que reporte directamente à subdelegante depois de proposta ao Conselho Directivo, e aprovada pelo mesmo.
+2 - O Conselho Directivo delega poderes para a autorização de pagamentos na Dra. [nome], responsável pelo DFI - Departamento Financeiro. Esta delegação de poderes pode ser subdelegada noutro elemento que reporte directamente à subdelegante depois de proposta ao Conselho Directivo, e aprovada pelo mesmo.
 
 25 de Junho de 2009. - O Conselho Directivo: Fernando Nogueira, presidente - António Osório, vice-presidente - Rodrigo Lucena, vogal - Rui Alvarez Carp, vogal.
 

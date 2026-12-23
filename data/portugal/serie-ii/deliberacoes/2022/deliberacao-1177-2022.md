@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,7 +131,7 @@ O disposto nos artigos 32.º e seguintes do [Decreto-Lei n.º 155/92](https://di
 
 As normas constantes dos artigos 44.º a 50.º do CPA,
 
-1 - O Conselho de Gestão do Politécnico de Leiria, reunido em 6 de outubro de 2022, delega no Diretor do Centro para o Desenvolvimento Rápido e Sustentando do Produto, Professor Artur Jorge dos Santos Mateus, as competências para:
+1 - O Conselho de Gestão do Politécnico de Leiria, reunido em 6 de outubro de 2022, delega no Diretor do Centro para o Desenvolvimento Rápido e Sustentando do Produto, Professor [nome], as competências para:
 
 1.1 - Autorizar despesas da respetiva unidade orgânica até ao limite de (euro)12.500, respeitado o plafond anual a definir pelo Conselho de Gestão;
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:129360325:por
 title: Regulamento n.º 140/2020
 short_title: null
-summary: Regulamento do Prémio Literário Cónego Albano Martins de Sousa
+summary: Regulamento do Prémio Literário [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,11 +109,11 @@ validation:
 
 # Regulamento n.º 140/2020
 
-Paulo Manuel Lopes dos Santos, Presidente da Câmara Municipal de Sátão, torna público, ao abrigo e para os efeitos do artigo 139.º do Decreto [Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), de 7 de janeiro, que a Assembleia Municipal de Sátão, em sessão ordinária realizada em 18 de dezembro de 2019, sob proposta da Câmara Municipal, decidida em reunião ordinária realizada no dia 08 de novembro de 2019, deliberou, por unanimidade e ao abrigo das competências que lhe são cometidas em matéria regulamentar, previstas no artigo 112.º e 241.º da Constituição da Republica Portuguesa, alínea g) do n.º 1 do artigo 25.º, conjugada com a alínea k) do n.º 1 do artigo 33.º, do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro (na redação atual) aprovar o Regulamento do Prémio Literário Cónego Albano Martins de Sousa, que a seguir se reproduz na íntegra.
+Paulo Manuel Lopes dos Santos, Presidente da Câmara Municipal de Sátão, torna público, ao abrigo e para os efeitos do artigo 139.º do Decreto [Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), de 7 de janeiro, que a Assembleia Municipal de Sátão, em sessão ordinária realizada em 18 de dezembro de 2019, sob proposta da Câmara Municipal, decidida em reunião ordinária realizada no dia 08 de novembro de 2019, deliberou, por unanimidade e ao abrigo das competências que lhe são cometidas em matéria regulamentar, previstas no artigo 112.º e 241.º da Constituição da Republica Portuguesa, alínea g) do n.º 1 do artigo 25.º, conjugada com a alínea k) do n.º 1 do artigo 33.º, do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro (na redação atual) aprovar o Regulamento do Prémio Literário [nome], que a seguir se reproduz na íntegra.
 
 28 de janeiro de 2020. - O Presidente da Câmara Municipal de Sátão, Paulo Manuel Lopes dos Santos.
 
-Prémio Literário Cónego Albano Martins de Sousa
+Prémio Literário [nome]
 
 Normas de concurso
 
@@ -119,15 +121,15 @@ Normas de concurso
 
 ###### Artigo 1.º — Lei habilitante
 
-O concurso para atribuição do Prémio Literário Cónego Albano Martins de Sousa, tem como lei habilitante a alínea e) do n.º 1, do Artigo 13.º e alínea g) do n.º 2, do Artigo 20.º, ambos da [Lei n.º 159/99](https://diariodarepublica.pt/dr/detalhe/lei/159-1999-570562), de 14/9 e a alínea b) do n.º 4, do Artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886) de 18 de setembro, alterada pela Lei n.º 5-A/02, de 11/1.
+O concurso para atribuição do Prémio Literário [nome], tem como lei habilitante a alínea e) do n.º 1, do Artigo 13.º e alínea g) do n.º 2, do Artigo 20.º, ambos da [Lei n.º 159/99](https://diariodarepublica.pt/dr/detalhe/lei/159-1999-570562), de 14/9 e a alínea b) do n.º 4, do Artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886) de 18 de setembro, alterada pela Lei n.º 5-A/02, de 11/1.
 
 ###### Artigo 2.º — Objeto e âmbito de aplicação
 
-O Prémio Literário Albano Martins de Sousa instituído pelos órgãos da respetiva autarquia pretende prestigiar e valorizar a produção literária, a divulgação da nossa cultura incentivando a criatividade literária, o gosto pela escrita e pela leitura, bem como, homenagear a memória do Cónego Albano Martins de Sousa.
+O Prémio Literário [nome] instituído pelos órgãos da respetiva autarquia pretende prestigiar e valorizar a produção literária, a divulgação da nossa cultura incentivando a criatividade literária, o gosto pela escrita e pela leitura, bem como, homenagear a memória do [nome].
 
 ###### Artigo 3.º — Objetivos
 
-A atribuição do Prémio Literário Cónego Albano Martins de Sousa prossegue os seguintes objetivos:
+A atribuição do Prémio Literário [nome] prossegue os seguintes objetivos:
 
 a) Valorizar a língua portuguesa;
 
@@ -155,7 +157,7 @@ A organização e gestão de todo o procedimento de atribuição do Prémio Lite
 
 ###### Artigo 5.º — Caracterização
 
-São instituídas as seguintes modalidades no Prémio Literário Cónego albano Martins Sousa:
+São instituídas as seguintes modalidades no Prémio Literário Cónego albano [nome]:
 
 a) Poesia;
 
@@ -163,7 +165,7 @@ b) Ficção narrativa/romance/infantojuvenil.
 
 ###### Artigo 6.º — Periodicidade
 
-O Prémio Literário Cónego Albano Martins de Sousa será atribuído anualmente.
+O Prémio Literário [nome] será atribuído anualmente.
 
 ### CAPÍTULO IV — Destinatários, características e formalização das candidaturas
 
@@ -297,7 +299,7 @@ Deliberações do Júri:
 
 6 - Caso o autor da obra premiada pretenda responsabilizar-se pela edição da mesma, tal situação pode ocorrer desde que:
 
-a) Conste a menção de que se trata de obra premiada pela Autarquia, no âmbito da atribuição do Prémio Literário Cónego Albano Martins de Sousa, na respetiva modalidade;
+a) Conste a menção de que se trata de obra premiada pela Autarquia, no âmbito da atribuição do Prémio Literário [nome], na respetiva modalidade;
 
 b) Conste a inserção do logótipo da Câmara Municipal de Sátão.
 

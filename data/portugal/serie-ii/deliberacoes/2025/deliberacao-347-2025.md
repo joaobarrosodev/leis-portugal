@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,131 +97,131 @@ Para conhecimento dos interessados torna-se pública a lista unitária de ordena
 
 | Posição | Nome | Nota final |
 | --- | --- | --- |
-| 1 | Joaquim Pedro Gonçalves de Carvalho Santos | 18.824 |
-| 2 | Maria Inês da Cunha Durães | 18.266 |
-| 3 | Daniela Patrícia Nogueira Mota | 17.942 |
-| 4 | Carolina Ferreira Gomes de Andrade | 17.886 |
-| 5 | Ana Catarina de Castro Gomes | 17.824 |
-| 6 | Karolina Mohosh | 17.780 |
-| 7 | Joana Gonçalves Luís | 17.608 |
-| 8 | Cátia Andreia Alves Fernandes | 17.606 |
-| 9 | Jorge Manuel Ramos das Neves da Silva | 17.548 |
-| 10 | Joana Catarina Costa Martins | 17.510 |
-| 11 | Sara Catarina Martins Pinto | 17.502 |
-| 12 | Inês Oliveira Rodrigues | 17.306 |
-| 13 | Cláudia Alexandra Rodrigues Alves | 17.306 |
-| 14 | Ana Catarina Coelho da Silva | 17.294 |
-| 15 | Catarina Metelo Coimbra dos Santos Ferreira | 17.252 |
-| 16 | Madalena Peixoto de Sousa Braga | 17.026 |
-| 17 | Ana Rita Pinto Raimundo | 17.022 |
-| 18 | Ana Raquel Estebainha Azevedo | 17.008 |
-| 19 | Gisela Rosa Neves dos Santos Leite | 17.000 |
-| 20 | Joana Fernandes Ribeiro | 16.994 |
-| 21 | João Pedro Marques Ribeiro | 16.976 |
-| 22 | Ricardo Daniel Araújo Bertoluci Brito | 16.972 |
-| 23 | Marina Conceição Mendes Magno | 16.970 |
-| 24 | Teresa Raquel da Silva Vaz | 16.954 |
-| 25 | Mariana de Oliveira Sá | 16.954 |
-| 26 | Ana Rosa Cristão Afonso Lucas | 16.924 |
-| 27 | Joana Catarina Santos Mendes | 16.856 |
-| 28 | Joana Patrícia Gonçalves Coelho | 16.812 |
-| 29 | Tiago Fernandes Flores | 16.764 |
-| 30 | Ana Sofia Saraiva Morgado | 16.748 |
-| 31 | Ana Rita Rodrigues Moreira | 16.744 |
-| 32 | Nuno Álvaro Andrez Pereira | 16.728 |
-| 33 | Ana Catarina Moreira dos Santos Andrade | 16.706 |
-| 34 | Joana Pinto Sousa | 16.648 |
-| 35 | Duarte Filipe Santos Sousa | 16.634 |
-| 36 | Francisca do Vale Peixoto Vilas-Boas | 16.622 |
-| 37 | Ana Teresa de Araújo Fróis | 16.604 |
-| 38 | Maria João Assunção Maia Marques | 16.600 |
-| 39 | Ana Isabel Fernandes Pereira | 16.576 |
-| 40 | Pedro Miguel Santos Leite Lopes Alves | 16.556 |
-| 41 | Ana Filipa Peixoto Miranda | 16.556 |
-| 42 | Mariana Fonseca Cruz da Silva | 16.388 |
-| 43 | Nuno André Santos Sousa | 16.532 |
-| 44 | Ana Manuel Peixoto Lopes Lira | 16.478 |
-| 45 | José Diogo da Silva Castro Faria de Freitas | 16.454 |
-| 46 | Marta Catarina Moreira Rocha Carvalhinho | 16.392 |
-| 47 | Sandra Marisa Igreja da Cunha | 16.390 |
-| 48 | Ana Rita Ribeiro Félix | 16.360 |
-| 49 | Ana Rita Santos Nunes Correia | 16.360 |
-| 50 | Mariana Seoane Serrano | 16.276 |
-| 51 | Rodolfo Costa Vieira de Castro Duarte | 16.268 |
-| 52 | Ana Rita Gonçalves Pedrosa | 16.220 |
-| 53 | Bárbara Raquel Mendes Pereira | 16.220 |
-| 54 | Joana Isabel de Vasconcelos Pereira Pinto | 16.210 |
-| 55 | Ana Cláudia Martins Novais | 16.210 |
-| 56 | Raquel Reis Lima Gonçalves Rebelo | 16.208 |
-| 57 | Patrícia Daniela Martins Moreira | 16.196 |
-| 58 | Tiago Emanuel Gomes de Oliveira | 16.184 |
-| 59 | Inês Freitas da Costa | 16.168 |
-| 60 | Jéssica Oliveira Tavares | 16.166 |
-| 61 | Pedro Martinho Gonçalves de Abreu Gouveia | 16.150 |
-| 62 | Sónia Cristina Ferreira Silva | 16.142 |
-| 63 | Diana Filipa Santos Murteira | 16.082 |
-| 64 | José Pedro Dias Coelho Nunes Carneiro | 16.066 |
-| 65 | João Nunes de Sousa | 16.060 |
-| 66 | Filipa Carneiro Cunha | 16.024 |
-| 67 | Mariana Abreu Gonçalves | 16.022 |
-| 68 | Bruno Daniel Oliveira Peixoto | 16.022 |
-| 69 | José Tiago Miranda Afonso | 15.968 |
-| 70 | Cláudia Sofia Costa Almeida | 15.952 |
-| 71 | Ana Catarina Duarte Marques e Silva | 15.920 |
-| 72 | Tiago André Oliveira Guimarães de Matos | 15.914 |
-| 73 | Maria Francisca de Pinho e Costa Oliveira Amorim | 15.906 |
-| 74 | Inês Magalhães Lopes Terra | 15.904 |
-| 75 | Gisela Marta Monteiro dos Santos | 15.872 |
-| 76 | Diana Maria da Silva Gonçalves | 15.866 |
-| 77 | Mafalda Cristina da Silva Sá Moreira | 15.860 |
-| 78 | Cecília Fernandes Vieira | 15.854 |
-| 79 | Tiago André de Castro Almeida | 15.808 |
-| 80 | Keilla Meliza Borges | 15.752 |
-| 81 | Mariana Isabel Rocha Cruz | 15.734 |
-| 82 | Pedro Manuel Silva Torrão Pinheiro | 15.650 |
-| 83 | António Rui Carvalho Moreira Lobo | 15.640 |
-| 84 | Anabela Carvalho Rodrigues | 15.638 |
-| 85 | Mónica Sofia Alípio Durães | 15.626 |
-| 86 | Francisca Ferreira de Andrade | 15.598 |
-| 87 | Helena Isabel Ramalho de Vasconcelos Araújo | 15.590 |
-| 88 | Ana Isabel Borges dos Santos Marques | 15.578 |
-| 89 | Ana Filipa Oliveira Moreira | 15.560 |
-| 90 | Mariana Guerreiro Cravo | 15.542 |
-| 91 | Catarina Sofia Correia Pinto | 15.530 |
-| 92 | Ana Sofia de Sousa Ribeiro | 15.530 |
-| 93 | Sílvia Cristina Silvana Garcia | 15.526 |
-| 94 | Daniela Filipa Silva Cerqueira | 15.518 |
-| 95 | Mariana Brito Oliveira | 15.500 |
-| 96 | Mónica Maria Pinheiro Silva | 15.488 |
-| 97 | Catarina Sofia Torrado Ramos | 15.464 |
-| 98 | Manuel Castro Pereira | 15.414 |
-| 99 | Sara Patrícia Leite Magalhães | 15.398 |
-| 100 | Viviana Isabel Rasteiro Ribeiro | 15.314 |
-| 101 | Carla Alexandra Dias Rodrigues | 15.302 |
-| 102 | Ana Sofia Rodrigues Pinheiro | 15.266 |
-| 103 | Pedro Santos Paulo | 15.248 |
-| 104 | Pedro David Teixeira Marques Pinto | 15.026 |
-| 105 | Sofia Cláudia da Silva Machado | 14.990 |
-| 106 | Raquel Salazar Flores da Silva Brites | 14.960 |
-| 107 | Iolanda Soraia Ferreira Marques | 14.920 |
-| 108 | Mariana Rodrigues de Carvalho | 14.764 |
-| 109 | Joana Manuela Moreira | 14.708 |
-| 110 | José Filipe Morim de Sá Moreira | 14.690 |
-| 111 | Maria Romana Salazar Sousa Silva | 14.582 |
-| 112 | Raquel Filipa Martins Peixoto | 14.450 |
-| 113 | Ana Rita de Miranda Marinho Gomes Monteiro | 14.372 |
-| 114 | Maria João Pereira Freitas Novais Costa | 14.372 |
-| 115 | Soraia Raquel Azevedo Oliveira | 14.336 |
-| 116 | Ana Laura Esteves e Silva | 14.234 |
-| 117 | Ana Luísa Fernandes de Castro Leite | 13.958 |
-| 118 | Fernando Miguel Andrade Silva | 13.952 |
-| 119 | Mariana Ramos Carvalho | 13.832 |
-| 120 | Francisco Correia de Almeida Fertusinhos | 13.721 |
-| 121 | Ana Paula Caravana Pereira Carvoeiro | 13.692 |
-| 122 | Mariana Salazar Seabra de Freitas | 13.418 |
-| 123 | Diana Filipa Poínhas Gaspar | 12.542 |
-| 124 | Marta Filipa Oliveira Almeida Silva | 12.014 |
-| 125 | Isabel Maria Veríssimo Moreira de Carvalho e Almeida | 11.672 |
+| 1 | [nome] | 18.824 |
+| 2 | [nome] | 18.266 |
+| 3 | [nome] | 17.942 |
+| 4 | [nome] | 17.886 |
+| 5 | [nome] | 17.824 |
+| 6 | [nome] | 17.780 |
+| 7 | [nome] | 17.608 |
+| 8 | [nome] | 17.606 |
+| 9 | [nome] | 17.548 |
+| 10 | [nome] | 17.510 |
+| 11 | [nome] | 17.502 |
+| 12 | [nome] | 17.306 |
+| 13 | [nome] | 17.306 |
+| 14 | [nome] | 17.294 |
+| 15 | [nome] | 17.252 |
+| 16 | [nome] | 17.026 |
+| 17 | [nome] | 17.022 |
+| 18 | [nome] | 17.008 |
+| 19 | [nome] | 17.000 |
+| 20 | [nome] | 16.994 |
+| 21 | [nome] | 16.976 |
+| 22 | [nome] | 16.972 |
+| 23 | [nome] | 16.970 |
+| 24 | [nome] | 16.954 |
+| 25 | [nome] | 16.954 |
+| 26 | [nome] | 16.924 |
+| 27 | [nome] | 16.856 |
+| 28 | [nome] | 16.812 |
+| 29 | [nome] | 16.764 |
+| 30 | [nome] | 16.748 |
+| 31 | [nome] | 16.744 |
+| 32 | [nome] | 16.728 |
+| 33 | [nome] | 16.706 |
+| 34 | [nome] | 16.648 |
+| 35 | [nome] | 16.634 |
+| 36 | [nome] | 16.622 |
+| 37 | [nome] | 16.604 |
+| 38 | [nome] | 16.600 |
+| 39 | [nome] | 16.576 |
+| 40 | [nome] | 16.556 |
+| 41 | [nome] | 16.556 |
+| 42 | [nome] | 16.388 |
+| 43 | [nome] | 16.532 |
+| 44 | [nome] | 16.478 |
+| 45 | [nome] | 16.454 |
+| 46 | [nome] | 16.392 |
+| 47 | [nome] | 16.390 |
+| 48 | [nome] | 16.360 |
+| 49 | [nome] | 16.360 |
+| 50 | [nome] | 16.276 |
+| 51 | [nome] | 16.268 |
+| 52 | [nome] | 16.220 |
+| 53 | [nome] | 16.220 |
+| 54 | [nome] | 16.210 |
+| 55 | [nome] | 16.210 |
+| 56 | [nome] | 16.208 |
+| 57 | [nome] | 16.196 |
+| 58 | [nome] | 16.184 |
+| 59 | [nome] | 16.168 |
+| 60 | [nome] | 16.166 |
+| 61 | [nome] | 16.150 |
+| 62 | [nome] | 16.142 |
+| 63 | [nome] | 16.082 |
+| 64 | [nome] | 16.066 |
+| 65 | [nome] | 16.060 |
+| 66 | [nome] | 16.024 |
+| 67 | [nome] | 16.022 |
+| 68 | [nome] | 16.022 |
+| 69 | [nome] | 15.968 |
+| 70 | [nome] | 15.952 |
+| 71 | [nome] | 15.920 |
+| 72 | [nome] | 15.914 |
+| 73 | [nome] | 15.906 |
+| 74 | [nome] | 15.904 |
+| 75 | [nome] | 15.872 |
+| 76 | [nome] | 15.866 |
+| 77 | [nome] | 15.860 |
+| 78 | [nome] | 15.854 |
+| 79 | [nome] | 15.808 |
+| 80 | [nome] | 15.752 |
+| 81 | [nome] | 15.734 |
+| 82 | [nome] | 15.650 |
+| 83 | [nome] | 15.640 |
+| 84 | [nome] | 15.638 |
+| 85 | [nome] | 15.626 |
+| 86 | [nome] | 15.598 |
+| 87 | [nome] | 15.590 |
+| 88 | [nome] | 15.578 |
+| 89 | [nome] | 15.560 |
+| 90 | [nome] | 15.542 |
+| 91 | [nome] | 15.530 |
+| 92 | [nome] | 15.530 |
+| 93 | [nome] | 15.526 |
+| 94 | [nome] | 15.518 |
+| 95 | [nome] | 15.500 |
+| 96 | [nome] | 15.488 |
+| 97 | [nome] | 15.464 |
+| 98 | [nome] | 15.414 |
+| 99 | [nome] | 15.398 |
+| 100 | [nome] | 15.314 |
+| 101 | [nome] | 15.302 |
+| 102 | [nome] | 15.266 |
+| 103 | [nome] | 15.248 |
+| 104 | [nome] | 15.026 |
+| 105 | [nome] | 14.990 |
+| 106 | [nome] | 14.960 |
+| 107 | [nome] | 14.920 |
+| 108 | [nome] | 14.764 |
+| 109 | [nome] | 14.708 |
+| 110 | [nome] | 14.690 |
+| 111 | [nome] | 14.582 |
+| 112 | [nome] | 14.450 |
+| 113 | [nome] | 14.372 |
+| 114 | [nome] | 14.372 |
+| 115 | [nome] | 14.336 |
+| 116 | [nome] | 14.234 |
+| 117 | [nome] | 13.958 |
+| 118 | [nome] | 13.952 |
+| 119 | [nome] | 13.832 |
+| 120 | [nome] | 13.721 |
+| 121 | [nome] | 13.692 |
+| 122 | [nome] | 13.418 |
+| 123 | [nome] | 12.542 |
+| 124 | [nome] | 12.014 |
+| 125 | [nome] | 11.672 |
 
 Da presente lista, cabe recurso nos termos da legislação em vigor. (Isento de fiscalização prévia do Tribunal de Contas.)
 

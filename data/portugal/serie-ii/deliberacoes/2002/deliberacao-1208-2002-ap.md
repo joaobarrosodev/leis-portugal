@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1208/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 21 de Março de 2002:
 
-Ana Cristina Esteves Figueiredo, Mara Alexandra Cardoso Mendes da Silva, Sandra Maria de Jesus Matos, Jorge Manuel Carvalho Monteiro, Maria Jacinta da Conceição Benigno, Lurdes Maria Seixas Simões Ferreira e Isabel Margarida Sousa Figueiredo - nomeados, precedendo concurso público, assistentes administrativos da carreira de assistente administrativo do quadro de pessoal do Hospital de São Teotónio - Viseu, por conveniência de serviço, com efeitos reportados a 22 de Março de 2002. (Isento de visto do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome] - nomeados, precedendo concurso público, assistentes administrativos da carreira de assistente administrativo do quadro de pessoal do Hospital de São Teotónio - Viseu, por conveniência de serviço, com efeitos reportados a 22 de Março de 2002. (Isento de visto do Tribunal de Contas.)
 
 23 de Abril de 2002. - O Chefe de Repartição de Pessoal, António Martins da Silva.

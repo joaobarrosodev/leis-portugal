@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -191,15 +193,15 @@ e) Cinco exemplares de um plano de gestão para discussão na prova prática;
 
 21 - Composição e identificação do Júri:
 
-Presidente: Maria Da Luz Rodrigues Loureiro Amorim | Assistente Graduado Sénior de Medicina Geral e Familiar | ULS Médio Ave, E. P. E.;
+Presidente: [nome] | Assistente Graduado Sénior de Medicina Geral e Familiar | ULS Médio Ave, E. P. E.;
 
-1.º vogal efetivo: Maria Adelina Abreu Pacheco Moreira Guedes Torrão | Assistente Graduado Sénior de Medicina Geral e Familiar | ULS Vale do Sousa, E. P. E.;
+1.º vogal efetivo: [nome] | Assistente Graduado Sénior de Medicina Geral e Familiar | ULS Vale do Sousa, E. P. E.;
 
-2.º vogal efetivo: Ana Maria Costa Sá Marques Pires | Assistente Graduado Sénior de Medicina Geral e Familiar | ULS Alto Minho, E. P. E.;
+2.º vogal efetivo: [nome] | Assistente Graduado Sénior de Medicina Geral e Familiar | ULS Alto Minho, E. P. E.;
 
-1.º vogal suplente: Maria José Ribas Albuquerque Castro Yaphe | Assistente Graduado Sénior de Medicina Geral e Familiar | ULS Santo António, E. P. E.;
+1.º vogal suplente: [nome] | Assistente Graduado Sénior de Medicina Geral e Familiar | ULS Santo António, E. P. E.;
 
-2.º vogal suplente: Maria Antónia Guerra Bonito | Assistente Graduado Sénior de Medicina Geral e Familiar | ULS Alto Minho, E. P. E.;
+2.º vogal suplente: [nome] | Assistente Graduado Sénior de Medicina Geral e Familiar | ULS Alto Minho, E. P. E.;
 
 O primeiro vogal efetivo substituirá o presidente nas suas faltas e impedimentos.
 

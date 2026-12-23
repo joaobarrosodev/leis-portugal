@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 967/2024/2
 
-Por ter saído com inexatidão o [Aviso (extrato) n.º 11773/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11773-2024-867815235), publicado no Diário da República, 2.ª série, n.º 107, de 4 de junho de 2024, retifica-se que onde se lê «Chefe da Unidade Orgânica de 4.º Grau - Serviço de Equipamentos Lúdicos e Praticas desportiva - Francisco José Fialho Patrício, efeitos a 01-08-2023,» deve ler-se «Chefe da Unidade Orgânica de 4.º grau - Serviço de Equipamentos Lúdicos e Práticas Desportivas - Henrique Manuel Cuiça, efeitos a 01-08-2023».
+Por ter saído com inexatidão o [Aviso (extrato) n.º 11773/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11773-2024-867815235), publicado no Diário da República, 2.ª série, n.º 107, de 4 de junho de 2024, retifica-se que onde se lê «Chefe da Unidade Orgânica de 4.º Grau - Serviço de Equipamentos Lúdicos e Praticas desportiva - [nome], efeitos a 01-08-2023,» deve ler-se «Chefe da Unidade Orgânica de 4.º grau - Serviço de Equipamentos Lúdicos e Práticas Desportivas - [nome], efeitos a 01-08-2023».
 
 6 de junho de 2024. - O Presidente da Câmara, Luís António Pita Ameixa.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,37 +102,37 @@ Quadro de oficiais PILAV:
 
 Major:
 
-CAP PILAV Q 091730-D, João Paulo Nunes Vicente, BA 11.
+CAP PILAV Q [número], [nome], BA 11.
 
-CAP PILAV Q 091822-K, José Augusto Silva Diniz, BA 6.
+CAP PILAV Q [número], [nome], BA 6.
 
-CAP PILAV Q 091829-G, João Paulo Pires, BA 5.
+CAP PILAV Q [número], [nome], BA 5.
 
-CAP PILAV Q 091722-C, Rui Miguel Rosa Mendes, BA 11.
+CAP PILAV Q [número], [nome], BA 11.
 
-CAP PILAV Q 086045-L, Carlos Alberto Nunes Lourenço, BA 5.
+CAP PILAV Q [número], [nome], BA 5.
 
-CAP PILAV Q 083169-H, Fernando Pereira Leitão, BA 11.
+CAP PILAV Q [número], [nome], BA 11.
 
-CAP PILAV Q 091813-L, Paulo da Silva Peres, BA 6.
+CAP PILAV Q [número], [nome], BA 6.
 
-CAP PILAV Q 091728-B, Carlos José Serrano Paulino, BA 11.
+CAP PILAV Q [número], [nome], BA 11.
 
-CAP PILAV Q 080026-A, José Manuel Afonso Pereira, BA 6.
+CAP PILAV Q [número], [nome], BA 6.
 
-CAP PILAV Q 092067-D, Pedro Augusto Branco Batista, BA 6.
+CAP PILAV Q [número], [nome], BA 6.
 
-CAP PILAV Q 091719-C, Hélder Jorge Teixeira da Costa Silva, BA 5.
+CAP PILAV Q [número], [nome], BA 5.
 
-CAP PILAV Q 092070-D, Francisco Manuel Ferreira Nobre Dionísio, BA 5.
+CAP PILAV Q [número], [nome], BA 5.
 
-CAP PILAV Q 086046-J, António da Graça e Jesus Pereira, COFA.
+CAP PILAV Q [número], [nome], COFA.
 
-CAP PILAV Q 091716-J, Fernando Manuel Geraldes Castro, BA 1.
+CAP PILAV Q [número], [nome], BA 1.
 
-CAP PILAV Q 091830-L, Joaquim José Morais de Oliveira, BA 6.
+CAP PILAV Q [número], [nome], BA 6.
 
-CAP PILAV Q 091714-B, Hilário João da Fonseca Margarido, BA 6.
+CAP PILAV Q [número], [nome], BA 6.
 
 Preenchem as vagas em aberto no respectivo quadro especial.
 

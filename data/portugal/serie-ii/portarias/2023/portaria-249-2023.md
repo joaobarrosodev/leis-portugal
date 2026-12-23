@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,13 +101,13 @@ validation:
 
 # Portaria n.º 249/2023
 
-A Ermida de Santo António do Alto, em Faro, resulta da associação de uma ermida quatrocentista ou quinhentista a uma torre de atalaia gótico-medieval, levantada - de acordo com a sua função de vigia - no ponto mais alto da região. A torre foi construída em 1355, no reinado de D. Afonso IV, de forma a completar o sistema defensivo da cidade, ficando o templo implantado no seu piso térreo.
+A Ermida de Santo António do Alto, em Faro, resulta da associação de uma ermida quatrocentista ou quinhentista a uma torre de atalaia gótico-medieval, levantada - de acordo com a sua função de vigia - no ponto mais alto da região. A torre foi construída em 1355, no reinado de [nome], de forma a completar o sistema defensivo da cidade, ficando o templo implantado no seu piso térreo.
 
 O conjunto contribuiu para a definição de um importante eixo da localidade, a Rua de Santo António do Alto, que, partindo da zona ribeirinha, separava os bairros da Mouraria e da Judiaria de Faro, seguia pelo local das antigas Alcaçarias e terminava nesta elevação, então situada a alguma distância do núcleo urbano.
 
 A primeira intervenção de monta realizada na pequena ermida original data de meados do século xvi, quando foi construída a abóbada nervurada da capela-mor, correspondendo a uma tipologia manuelina já algo anacrónica para a época da sua construção, embora normal em obras periféricas. De uma profunda campanha do século xviii resultou a ampliação da nave, a remodelação da fachada, antecedida de adro lajeado, e a construção da galilé alpendrada, da sacristia e da casa do ermitão. No século xx foi acrescentado à torre um depósito de água.
 
-A secular Ermida de Santo António do Alto constitui um interessante exemplar de templo da periferia urbana da região, conjugando arquitetura militar e religiosa, apresentando elementos góticos, manuelinos e barrocos, destacando-se, entre estes últimos, o retábulo-mor em talha dourada, de estilo joanino. É, atualmente, sede do Museu Antonino de Faro.
+A secular Ermida de Santo António do Alto constitui um interessante exemplar de templo da periferia urbana da região, conjugando arquitetura militar e religiosa, apresentando elementos góticos, manuelinos e barrocos, destacando-se, entre estes últimos, o retábulo-mor em talha dourada, de estilo joanino. É, atualmente, sede do Museu [nome].
 
 A classificação da Ermida de Santo António do Alto reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico e religioso, ao seu valor estético e material intrínseco, à sua conceção arquitetónica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

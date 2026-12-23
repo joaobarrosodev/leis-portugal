@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ Considerando que o Município de Lamego, empenhado na maior eficácia e eficiên
 
 E considerando ainda a necessidade de gerir de forma mais eficiente as horas de trabalho a cumprir pelos trabalhadores em estrito respeito dos planos de contingência financeira que não pode deixar de ser assegurado;
 
-É estabelecido, neste contexto, o presente Acordo Coletivo de Empregador Público, também designado de ACEP, entre a Câmara Municipal de Lamego, representada pelo Presidente da Câmara Municipal, Ângelo Manuel Mendes Moura, e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionários e Afins, representado pela Vice-Presidente, Cristina Maria Saavedra Torres, e pela Dirigente Nacional, Maria de Fátima Amaral, na qualidade de mandatários.
+É estabelecido, neste contexto, o presente Acordo Coletivo de Empregador Público, também designado de ACEP, entre a Câmara Municipal de Lamego, representada pelo Presidente da Câmara Municipal, Ângelo Manuel Mendes Moura, e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionários e Afins, representado pela Vice-Presidente, [nome], e pela Dirigente Nacional, [nome], na qualidade de mandatários.
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -729,9 +731,9 @@ Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Cristina Maria Saavedra Torres, na qualidade de Membro da Direção Nacional e Mandatária, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos estatutos do STAL e
+[nome], na qualidade de Membro da Direção Nacional e Mandatária, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos estatutos do STAL e
 
-Maria de Fátima Amaral, na qualidade de Membro da Direção Nacional e Mandatária, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatária, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos estatutos do STAL.
 
 Depositado em 11 de agosto de 2020, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 27/2020, a fls. 21 do Livro n.º 3.
 

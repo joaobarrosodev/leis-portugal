@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1172/2000 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 8 de Junho de 2000, proferido por delegação de competências:
 
-Ana Paula Oliveira César Rodrigues Martins Pereira, assessora da carreira técnica superior do regime geral, área jurídica, escalão 1, índice 610, do NSR - nomeada, em regime de substituição, pelo período de seis meses, chefe de divisão, área jurídica, escalão 1, índice 70, do NSR, com efeitos à data da presente deliberação, nos termos do disposto no artigo 23.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, em conjugação com o artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho.
+[nome], assessora da carreira técnica superior do regime geral, área jurídica, escalão 1, índice 610, do NSR - nomeada, em regime de substituição, pelo período de seis meses, chefe de divisão, área jurídica, escalão 1, índice 70, do NSR, com efeitos à data da presente deliberação, nos termos do disposto no artigo 23.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, em conjugação com o artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho.
 
 15 de Junho de 2000. - O Administrador-Delegado, Leonel Rodrigues.

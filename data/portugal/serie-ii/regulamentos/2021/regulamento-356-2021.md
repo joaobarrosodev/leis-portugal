@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ O projeto de Regulamento do Conselho Municipal de Segurança foi objeto de parec
 
 O projeto do Regulamento do Conselho Municipal de Segurança encontra-se disponível para consulta na página eletrónica de Internet do Município do Porto (https://www.cm-porto.pt/editais) e no Gabinete do Munícipe (dias úteis das 09h00 às 17h00 mediante marcação prévia através da linha Porto. 220 100 220). No Gabinete do Munícipe os documentos serão preferencialmente disponibilizados em formato digital (atendendo às restrições impostas pelo período de pandemia que atravessamos). Tal não impedirá o acesso ao processo em formato papel, devendo para isso, no âmbito da marcação prévia efetuada, ser referido que é pretendida a consulta do processo em formato papel.
 
-Quaisquer questões, pronúncias ou sugestões devem ser submetidas através do menu Fale Connosco (Sugestão» Âmbito: Cidadania e Associativismo/Assunto: Discussão Pública) disponível no Portal do Munícipe (https://portaldomunicipe.cm-porto.pt/home). Nas situações em que se demonstrar a impossibilidade da sua realização digitalmente, poderão ser apresentadas por correio, para a morada Câmara Municipal do Porto, Praça General Humberto Delgado, 4049-001 Porto.
+Quaisquer questões, pronúncias ou sugestões devem ser submetidas através do menu [nome] (Sugestão» Âmbito: Cidadania e Associativismo/Assunto: Discussão Pública) disponível no Portal do Munícipe (https://portaldomunicipe.cm-porto.pt/home). Nas situações em que se demonstrar a impossibilidade da sua realização digitalmente, poderão ser apresentadas por correio, para a morada Câmara Municipal do Porto, Praça General Humberto Delgado, 4049-001 Porto.
 
 12 de abril de 2021. - O Diretor Municipal da Presidência, Adolfo Sousa.
 

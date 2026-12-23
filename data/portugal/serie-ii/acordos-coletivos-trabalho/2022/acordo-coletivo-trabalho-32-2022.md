@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,7 +137,7 @@ Considerando que a LIPOR, empenhada na maior eficácia e eficiência dos serviç
 
 LIPOR - "Serviço Intermunicipalizado de Gestão de Resíduos do Grande Porto", representado por Dr. José Manuel Pereira Ribeiro, Presidente do Conselho de Administração, conforme poderes que lhe foram atribuídos pelo Conselho de Administração da LIPOR, e
 
-SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado por Sr. Manuel da Silva Braga, membro do Secretariado Nacional do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário.
+SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado por Sr. [nome], membro do Secretariado Nacional do SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário.
 
 ### CAPÍTULO I — Âmbito e Vigência
 
@@ -981,7 +983,7 @@ Pela Associação Sindical:
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e Entidades com Fins Públicos:
 
-Manuel da Silva Braga, membro do Secretariado Nacional na qualidade de mandatário.
+[nome], membro do Secretariado Nacional na qualidade de mandatário.
 
 Depositado em 28 de junho de 2022, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 27/2022, a fls. 37 do Livro n.º 3.
 

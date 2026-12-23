@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -177,19 +179,19 @@ VI - Composição do júri:
 
 Presidente: Doutor João Pinto Guerreiro, Reitor da Universidade do Algarve.
 
-Doutora Maria Margarida Duarte Ramos Caramona - professora catedrática da Faculdade de Farmácia, Universidade de Coimbra.
+Doutora [nome] - professora catedrática da Faculdade de Farmácia, Universidade de Coimbra.
 
-Doutora Leonor Martins Almeida - professora catedrática da Faculdade de Farmácia, Universidade de Coimbra.
+Doutora [nome] - professora catedrática da Faculdade de Farmácia, Universidade de Coimbra.
 
-Doutor Amílcar Celta Falcão Ramos Ferreira - professor catedrático da Faculdade de Farmácia, Universidade de Coimbra.
+Doutor [nome] - professor catedrático da Faculdade de Farmácia, Universidade de Coimbra.
 
-Doutor José Augusto Guimarães Morais - professor catedrático da Faculdade de Farmácia, Universidade de Lisboa.
+Doutor [nome] - professor catedrático da Faculdade de Farmácia, Universidade de Lisboa.
 
-Doutora Maria Beatriz da Silva Lima - professora catedrática da Faculdade de Farmácia, Universidade de Lisboa.
+Doutora [nome] - professora catedrática da Faculdade de Farmácia, Universidade de Lisboa.
 
-Doutor José Manuel Correia Neves de Sousa Lobo - professor catedrático da Faculdade de Farmácia, Universidade do Porto.
+Doutor [nome] - professor catedrático da Faculdade de Farmácia, Universidade do Porto.
 
-Doutora Maria de Lourdes Pinho de Almeida Souteiro Bastos - professora catedrática da Faculdade de Farmácia, Universidade do Porto.
+Doutora [nome] - professora catedrática da Faculdade de Farmácia, Universidade do Porto.
 
 VII - Critérios para a Avaliação Curricular:
 

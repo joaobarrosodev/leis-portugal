@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de Oficiais PA
 
 ALF, o:
 
-ASPOFG PA 127693 L, Ricardo Manuel Marques Rodrigues - AFA.
+ASPOFG PA [número] L, [nome] - AFA.
 
 ALF GRAD TEN, o:
 
-TEN PA 131005 E, Nelson Manuel Nunes Cardoso - AFA.
+TEN PA [número] E, [nome] - AFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2010.
 

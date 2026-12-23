@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 231/2003. - Por deliberação de 4 de Dezembro de 2002 do conselho de administração do Hospital do Conde de Bertiandos:
 
-Dr. António José Oliveira Mimoso, assistente de medicina física e de reabilitação da carreira médica hospitalar do quadro de pessoal do Hospital do Conde de Bertiandos - autorizada a licença sem vencimento de longa duração, nos termos do n.º 1 do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos reportados a 15 de Dezembro de 2002.
+Dr. [nome], assistente de medicina física e de reabilitação da carreira médica hospitalar do quadro de pessoal do Hospital do Conde de Bertiandos - autorizada a licença sem vencimento de longa duração, nos termos do n.º 1 do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos reportados a 15 de Dezembro de 2002.
 
 10 de Dezembro de 2002. - O Presidente do Conselho de Administração, Domingos Pinto de Araújo.

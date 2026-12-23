@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1212/2004 - AP
 
-Deliberação n.º 1212/2004 - AP. - Por deliberação do conselho de administração de 13 de Maio de 2004, foi autorizada a exoneração do auxiliar de acção médica Eduardo Manuel Silva Pinho, com efeitos a partir de 4 de Maio de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 1212/2004 - AP. - Por deliberação do conselho de administração de 13 de Maio de 2004, foi autorizada a exoneração do auxiliar de acção médica [nome], com efeitos a partir de 4 de Maio de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 15 de Junho de 2004. - A Vogal Executiva, Ana Lúcia Castro.

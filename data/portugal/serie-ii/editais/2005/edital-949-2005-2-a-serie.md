@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Edital n.º 949/2005 (2.ª série)
 
-Edital n.º 949/2005 (2.ª série). - Processo disciplinar n.º 04/2005. - Jorge Martins da Silva, chefe da Sucursal do Porto da Manutenção Militar, faz saber que, nos termos do disposto no artigo 90.º do Regulamento de Disciplina Militar, é deduzida contra o soldado NIM 18666598, Hugo Miguel Martins Andrade, com última morada, por si indicada, na Rua do Sapato, lote 5, rés-do-chão, esquerdo, 5300 Bragança, a acusação articulada da seguinte forma:
+Edital n.º 949/2005 (2.ª série). - Processo disciplinar n.º 04/2005. - [nome], chefe da Sucursal do Porto da Manutenção Militar, faz saber que, nos termos do disposto no artigo 90.º do Regulamento de Disciplina Militar, é deduzida contra o soldado NIM [número], [nome], com última morada, por si indicada, na Rua do Sapato, lote 5, rés-do-chão, esquerdo, 5300 Bragança, a acusação articulada da seguinte forma:
 
 1 - No dia 9 de Janeiro de 2005, quando se encontrava no exercício das funções de barista do bar das praças deste estabelecimento, o arguido retirou da caixa registadora a quantia de Euro 238,60 e integrou-a no seu património.
 

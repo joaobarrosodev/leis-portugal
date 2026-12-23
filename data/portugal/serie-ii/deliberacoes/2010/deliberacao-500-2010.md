@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,15 +114,15 @@ Proponho que a Câmara Municipal delibere:
 
 3 - Para a condução do procedimento, nos termos do artigo 67.º do CCP, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, a designação do seguinte júri:
 
-Engenheiro José Leonel das Neves Teixeira Ramos (presidente).
+Engenheiro [nome] (presidente).
 
-Engenheiro Mário Joaquim Ferreira da Silva (1.º vogal efectivo).
+Engenheiro [nome] (1.º vogal efectivo).
 
-Arquitecto José Eurico Mendes Dias (2.º vogal efectivo).
+[nome] (2.º vogal efectivo).
 
-Engenheiro Paulo Fernando Lopes Lima (vogal suplente).
+Engenheiro [nome] (vogal suplente).
 
-Arquitecto António José Espinheira Rio (vogal suplente).
+[nome] (vogal suplente).
 
 Nas suas faltas ou impedimentos, o presidente do júri é substituído pelo 1.º vogal efectivo.
 
@@ -130,9 +132,9 @@ A delegação no júri da competência, nos termos do n.º 2 do artigo 69.º do 
 
 BRITALAR - Sociedade de Construções, S. A.;
 
-ABB - Alexandre Barbosa Borges, S. A.;
+ABB - [nome], S. A.;
 
-Ferreira Construções, S. A.
+[nome], S. A.
 
 6 - Aprovar as peças do procedimento em anexo (projecto de execução, programa de procedimento, caderno de encargos e convite).
 
@@ -144,7 +146,7 @@ Assim, e como aditamento à deliberação de Câmara de 30 de Dezembro de 2009, 
 
 MATRIZ - Sociedade de Construções, Lda.;
 
-Mota Engil - Engenharia e Construção, S. A.
+[nome] - Engenharia e Construção, S. A.
 
 1 de Março de 2010. - O Vice-Presidente da Câmara Municipal, José Luís da Silva Oliveira.
 

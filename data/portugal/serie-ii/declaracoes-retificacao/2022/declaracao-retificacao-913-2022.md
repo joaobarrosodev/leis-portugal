@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por se ter detetado uma incorreção na Declaração n.º 1056/2022, publicada no Diário da República, 2.ª série, n.º 190, de 30 de setembro de 2022, procede-se à devida retificação:
 
-Onde se lê «Nomeação da Dr.ª Cláudia de Albuquerque Borges e Maia para coordenadora regional de Saúde Mental da Administração Regional de Saúde.» deve ler-se «Nomeação da Dr.ª Cláudia de Albuquerque Borges e Maia como elemento constituinte da Coordenação Regional de Saúde Mental da Administração Regional de Saúde.».
+Onde se lê «Nomeação da Dr.ª [nome] para coordenadora regional de Saúde Mental da Administração Regional de Saúde.» deve ler-se «Nomeação da Dr.ª [nome] como elemento constituinte da Coordenação Regional de Saúde Mental da Administração Regional de Saúde.».
 
 20 de outubro de 2022. - A Vogal do Conselho Diretivo da Administração Regional de Saúde do Algarve, I. P., Josélia Maria Gomes Mestre Gonçalves.
 

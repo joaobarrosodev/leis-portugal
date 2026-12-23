@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,35 +102,13 @@ validation:
 
 # Deliberação n.º 171/2011
 
-Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 22 de Novembro de 2010, nos termos e ao abrigo dos Estatutos do IEFP, I. P., aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeado, em regime de comissão de serviço, pelo período de 3 anos, o licenciado, Pedro Miguel Martins Miguéns Amaro, no cargo de Director de Centro do Centro de Formação Profissional de Coimbra da Delegação Regional do Centro, cargo de direcção intermédia de 1.º grau.
+Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 22 de Novembro de 2010, nos termos e ao abrigo dos Estatutos do IEFP, I. P., aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeado, em regime de comissão de serviço, pelo período de 3 anos, o licenciado, [nome], no cargo de Director de Centro do Centro de Formação Profissional de Coimbra da Delegação Regional do Centro, cargo de direcção intermédia de 1.º grau.
 
 A presente nomeação é fundamentada no facto de, em sede de procedimento concursal, o licenciado ter revelado comprovada experiência profissional na área de actuação do cargo, formação profissional nas áreas de interesse do lugar a prover, forte motivação, sentido de organização e capacidade de liderança.
 
 Nota Curricular
 
-Pedro Miguel Martins Miguéns Amaro, nascido a [data].
-
-Licenciado em Engenharia Mecânica, pela Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
-
-Mestre em Ciências em Engenharia Mecânica, pela Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
-
-No período compreendido entre Agosto de 1992 e 30 Junho de 1996, exerceu funções de Técnico Superior no Centro de Formação Profissional de Coimbra.
-
-No período compreendido entre Janeiro de 1996 e Junho de 1996, exerceu funções Técnico de Controlo de 1.º nível na Direcção de Serviços de Programas Comunitários na Delegação Regional do Centro do IEFP, I. P.
-
-No período compreendido entre Julho de 1996 e Setembro de 1996, exerceu funções de Técnico Superior na Direcção de Serviços de Emprego e Formação Profissional na Delegação Regional do Centro do IEFP, I. P.
-
-No período compreendido entre Setembro de 1996 e Janeiro de 2003, exerceu o cargo de Chefe de Divisão da Formação Profissional na Delegação Regional do Centro do IEFP, I. P.
-
-No período compreendido entre Janeiro de 2003 e Dezembro de 2009, exerceu o cargo de Director de Centro do Centro de Formação Profissional de Coimbra.
-
-No período compreendido entre 29 de Dezembro de 2009 e 26 de Fevereiro de 2010, exerceu em regime de substituição, o cargo de Director de Centro do Centro de Formação Profissional de Coimbra.
-
-No período compreendido entre 27 de Fevereiro de 2010 e até à presente data, exerceu em regime de substituição, o cargo de Director de Centro do Centro de Formação Profissional de Coimbra.
-
-No período compreendido entre Outubro de 1996 e Janeiro de 2003, foi membro do Conselho Técnico - Pedagógico do Centro de Formação Profissional do Artesanato (CEARTE).
-
-Desde Outubro de 1996, é docente convidado, equiparado a Professor Adjunto, no Instituto Superior de Engenharia de Coimbra.
+[…]
 
 2011-01-07. - A Directora de Serviços, Maria Teresa Gonçalves de Matos Vitorino.
 

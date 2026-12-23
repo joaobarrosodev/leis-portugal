@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,11 +106,11 @@ validation:
 
 Considerando que:
 
-a) O Camões - Instituto da Cooperação e da Língua, I. P. (Camões, I. P.) possui uma rede de bibliotecas com elevado valor histórico-patrimonial que contribui para potenciar a capacidade de intervenção do Instituto no desenvolvimento da política de cooperação internacional e na promoção externa da língua e da cultura portuguesas;
+a) O [nome] - Instituto da Cooperação e da Língua, I. P. ([nome], I. P.) possui uma rede de bibliotecas com elevado valor histórico-patrimonial que contribui para potenciar a capacidade de intervenção do Instituto no desenvolvimento da política de cooperação internacional e na promoção externa da língua e da cultura portuguesas;
 
-b) O Camões, I. P., tem, na sua sede, em Lisboa, uma biblioteca especializada para os estudos da cooperação e do apoio ao desenvolvimento, do ensino do português no estrangeiro, da internacionalização da língua e da cultura portuguesas, que pretende regularizar o seu funcionamento;
+b) O [nome], I. P., tem, na sua sede, em Lisboa, uma biblioteca especializada para os estudos da cooperação e do apoio ao desenvolvimento, do ensino do português no estrangeiro, da internacionalização da língua e da cultura portuguesas, que pretende regularizar o seu funcionamento;
 
-c) Em conformidade com a alínea e) do n.º 5 do artigo 5.º da Portaria n.º 194/2012, de 20 de junho, compete ao Camões, I. P., no domínio da comunicação, arquivo e documentação, assegurar a pesquisa, aquisição, tratamento, conservação e difusão de toda a informação relevante para a atividade do Instituto.
+c) Em conformidade com a alínea e) do n.º 5 do artigo 5.º da Portaria n.º 194/2012, de 20 de junho, compete ao [nome], I. P., no domínio da comunicação, arquivo e documentação, assegurar a pesquisa, aquisição, tratamento, conservação e difusão de toda a informação relevante para a atividade do Instituto.
 
 Por deliberação do Diretivo do Camões, I. P., de 14 de fevereiro de 2025, foi aprovado o Regulamento da Biblioteca do Camões - Instituto da Cooperação e da Língua, I. P., que se publica em anexo.
 
@@ -120,17 +122,17 @@ Regulamento da Biblioteca do Camões - Instituto da Cooperação e da Língua, I
 
 ###### Artigo 1.º — Objeto
 
-1 - O presente regulamento estabelece as normas gerais do funcionamento da Biblioteca Camões, I. P., bem como as condições de acesso e os serviços prestados.
+1 - O presente regulamento estabelece as normas gerais do funcionamento da [nome], I. P., bem como as condições de acesso e os serviços prestados.
 
-2 - A Biblioteca Camões, I. P., é uma unidade de informação especializada do Camões - Instituto da Cooperação e da Língua, I. P., doravante designado por Camões, I. P.
+2 - A [nome], I. P., é uma unidade de informação especializada do Camões - Instituto da Cooperação e da Língua, I. P., doravante designado por [nome], I. P.
 
-3 - São considerados acervos bibliográficos do Camões, I. P., a Biblioteca Camões, I. P., a Biblioteca Digital Camões (BDC), as Bibliotecas dos Centros Culturais Portugueses (CCP), as Bibliotecas dos Centros de Língua Portuguesa (CLP) e as Bibliotecas das Coordenações do Ensino do Português no Estrangeiro (CEPE), doravante designada por Rede de Bibliotecas Camões, I. P.
+3 - São considerados acervos bibliográficos do Camões, I. P., a [nome], I. P., a Biblioteca Digital [nome] (BDC), as Bibliotecas dos Centros Culturais Portugueses (CCP), as Bibliotecas dos Centros de Língua Portuguesa (CLP) e as Bibliotecas das Coordenações do Ensino do Português no Estrangeiro (CEPE), doravante designada por Rede de [nome], I. P.
 
 ###### Artigo 2.º — Atribuições
 
-1 - A Biblioteca Camões, I. P., tem como missão dar resposta às necessidades de informação dos seus utilizadores, promovendo a aquisição, o tratamento, a divulgação e o acesso à documentação e informação fundamentais às atividades desenvolvidas no Instituto, no que respeita às suas áreas de atribuição: cooperação, língua e cultura portuguesas.
+1 - A [nome], I. P., tem como missão dar resposta às necessidades de informação dos seus utilizadores, promovendo a aquisição, o tratamento, a divulgação e o acesso à documentação e informação fundamentais às atividades desenvolvidas no Instituto, no que respeita às suas áreas de atribuição: cooperação, língua e cultura portuguesas.
 
-2 - A Biblioteca Camões, I. P., integra, reúne e trata:
+2 - A [nome], I. P., integra, reúne e trata:
 
 a) Um núcleo de documentação especializada em língua e cultura portuguesas, constituído a partir edições próprias e de edições com o apoio do Camões, I. P., com temáticas referentes às atribuições dos organismos que o antecederam; o acervo foi constituído a partir de 1929 (data da criação da Junta de Educação Nacional) e sofreu incorporações de vários organismos;
 
@@ -138,11 +140,11 @@ b) Um núcleo de documentação especializada em cooperação e desenvolvimento 
 
 c) Um fundo bibliográfico resultado das atividades desenvolvidas, das parcerias, e apoios editoriais estabelecidos com outras entidades, das ofertas institucionais e das aquisições bibliográficas realizadas;
 
-d) A coleção de documentos, em formato digital, da Biblioteca Digital Camões (BDC), assegurando a qualidade, pertinência e atualidade dos registos inseridos.
+d) A coleção de documentos, em formato digital, da Biblioteca Digital [nome] (BDC), assegurando a qualidade, pertinência e atualidade dos registos inseridos.
 
-3 - A Biblioteca Camões, I. P., presta apoio técnico à rede externa de Bibliotecas do Instituto, com vista à adoção de critérios de organização, de procedimentos de uniformização da informação e de tratamento bibliográfico, assegurando:
+3 - A [nome], I. P., presta apoio técnico à rede externa de Bibliotecas do Instituto, com vista à adoção de critérios de organização, de procedimentos de uniformização da informação e de tratamento bibliográfico, assegurando:
 
-a) A administração do software do Sistema Integrado de Gestão de Bibliotecas, partilhado por toda a Rede de Bibliotecas Camões, I. P.;
+a) A administração do software do Sistema Integrado de Gestão de Bibliotecas, partilhado por toda a Rede de [nome], I. P.;
 
 b) A qualidade e utilização da informação inserida no sistema, bem como a coordenação do trabalho em rede;
 
@@ -152,7 +154,7 @@ d) Reuniões de acompanhamento com as equipas das bibliotecas e formação cont�
 
 ###### Artigo 3.º — Acervo documental
 
-1 - A Biblioteca Camões, I. P., detém um acervo documental constituído por várias tipologias documentais dentro das temáticas da cooperação e do desenvolvimento, do ensino do português no estrangeiro, da internacionalização da língua e da cultura portuguesas.
+1 - A [nome], I. P., detém um acervo documental constituído por várias tipologias documentais dentro das temáticas da cooperação e do desenvolvimento, do ensino do português no estrangeiro, da internacionalização da língua e da cultura portuguesas.
 
 2 - O acervo documental compreende, designadamente, coleções de:
 
@@ -172,19 +174,19 @@ g) Documentos vídeo (DVD);
 
 h) Documentos sonoros (CD);
 
-i) Bases de dados online (Catálogo Bibliográfico da Rede de Bibliotecas Camões, I. P., e Biblioteca Digital Camões (BDC).
+i) Bases de dados online (Catálogo Bibliográfico da Rede de [nome], I. P., e Biblioteca Digital [nome] (BDC).
 
 ###### Artigo 4.º — Horário de atendimento
 
-O atendimento presencial na Biblioteca Camões, I. P., é, preferencialmente, sujeito a marcação prévia, e realiza-se de 2.ª a 6.ª feira das 10h00 às 12h30 e das 14h30 às 16h30, nas suas instalações, em Lisboa.
+O atendimento presencial na [nome], I. P., é, preferencialmente, sujeito a marcação prévia, e realiza-se de 2.ª a 6.ª feira das 10h00 às 12h30 e das 14h30 às 16h30, nas suas instalações, em Lisboa.
 
 ### CAPÍTULO II — SERVIÇOS PRESTADOS
 
 ###### Artigo 5.º — Tratamento técnico da documentação
 
-1 - O tratamento técnico da documentação do acervo da Biblioteca Camões, I. P., é um serviço que visa a organização da informação de forma a facultar aos utilizadores um acesso rápido e eficaz à recuperação dessa mesma informação. Todos os documentos estão sujeitos a um circuito documental registado em software próprio que engloba a catalogação, a indexação, a classificação, a carimbagem e a cotagem.
+1 - O tratamento técnico da documentação do acervo da [nome], I. P., é um serviço que visa a organização da informação de forma a facultar aos utilizadores um acesso rápido e eficaz à recuperação dessa mesma informação. Todos os documentos estão sujeitos a um circuito documental registado em software próprio que engloba a catalogação, a indexação, a classificação, a carimbagem e a cotagem.
 
-2 - A Biblioteca Camões, I. P., reúne e trata toda a produção bibliográfica do Camões, I. P., nomeadamente as publicações dos projetos de cooperação executados ou apoiados pelo Camões, I. P., a produção científica das suas cátedras e das estruturas que dele dependem (CCP, CLP, CEPE). Centraliza e gere os pedidos de atribuição do International Standard Book Number (ISBN) e do International Standard Serial Number (ISSN), bem como do número de registo do Depósito Legal, para as publicações do Camões, I. P.
+2 - A [nome], I. P., reúne e trata toda a produção bibliográfica do Camões, I. P., nomeadamente as publicações dos projetos de cooperação executados ou apoiados pelo [nome], I. P., a produção científica das suas cátedras e das estruturas que dele dependem (CCP, CLP, CEPE). Centraliza e gere os pedidos de atribuição do International Standard Book Number (ISBN) e do International Standard Serial Number (ISSN), bem como do número de registo do Depósito Legal, para as publicações do Camões, I. P.
 
 3 - O tratamento técnico é realizado de acordo com as normas nacionais e internacionais em vigor e engloba a elaboração de instrumentos de descrição documental, a pesquisa e difusão da informação, a preservação e a gestão e desenvolvimento das coleções.
 
@@ -194,19 +196,19 @@ O atendimento presencial na Biblioteca Camões, I. P., é, preferencialmente, su
 
 1 - Este serviço visa apoiar e orientar os utilizadores nas suas pesquisas bibliográficas através da seleção, organização e disponibilização de fontes de informação.
 
-2 - Contempla ainda um apoio individualizado na pesquisa e disponibilização de informação sobre um tema específico que se relacione com as áreas de atuação do Camões, I. P., referenciando, se necessário, outras fontes de informação externas ao Camões, I. P., que possam contribuir para uma resposta efetiva e fidedigna.
+2 - Contempla ainda um apoio individualizado na pesquisa e disponibilização de informação sobre um tema específico que se relacione com as áreas de atuação do Camões, I. P., referenciando, se necessário, outras fontes de informação externas ao [nome], I. P., que possam contribuir para uma resposta efetiva e fidedigna.
 
 3 - Este serviço é assegurado presencialmente ou através de correio eletrónico:
 
-(biblioteca@camoes.mne.pt).
+([número]).
 
 ###### Artigo 7.º — Aquisições
 
-1 - A atualização do acervo bibliográfico da Biblioteca Camões, I. P., é efetuada através da aquisição de recursos informativos por compra, oferta, permuta ou doação.
+1 - A atualização do acervo bibliográfico da [nome], I. P., é efetuada através da aquisição de recursos informativos por compra, oferta, permuta ou doação.
 
-2 - A aquisição por compra é realizada mediante orçamento disponível e pretende dar resposta às necessidades de informação dos colaboradores do Instituto, no decorrer do desempenho das suas funções. As Unidades Orgânicas (UO) do Camões, I. P., devem, por isso, sempre que possível, enviar propostas de aquisições bibliográficas. A Biblioteca Camões, I. P., aceita sugestões de aquisição de documentação de todos os seus utilizadores, reservando-se o direito da pertinência da sua aceitação.
+2 - A aquisição por compra é realizada mediante orçamento disponível e pretende dar resposta às necessidades de informação dos colaboradores do Instituto, no decorrer do desempenho das suas funções. As Unidades Orgânicas (UO) do Camões, I. P., devem, por isso, sempre que possível, enviar propostas de aquisições bibliográficas. A [nome], I. P., aceita sugestões de aquisição de documentação de todos os seus utilizadores, reservando-se o direito da pertinência da sua aceitação.
 
-3 - A Biblioteca Camões, I. P., integra no seu acervo documentos que decorrem de ofertas institucionais de diversas entidades. Contudo, a Biblioteca reserva-se o direito de efetuar uma seleção desses documentos. Na sua incorporação, pode organizar, manter e utilizar os documentos de acordo com as suas necessidades, inclusive proceder, mais tarde, ao desbaste, se verificar que já não se enquadram nos termos no n.º 1 do artigo 2.º
+3 - A [nome], I. P., integra no seu acervo documentos que decorrem de ofertas institucionais de diversas entidades. Contudo, a Biblioteca reserva-se o direito de efetuar uma seleção desses documentos. Na sua incorporação, pode organizar, manter e utilizar os documentos de acordo com as suas necessidades, inclusive proceder, mais tarde, ao desbaste, se verificar que já não se enquadram nos termos no n.º 1 do artigo 2.º
 
 4 - A aquisição por permuta é uma ação realizada entre instituições, onde ambas trocam documentos que visam enriquecer o acervo das instituições envolvidas.
 
@@ -214,21 +216,21 @@ O atendimento presencial na Biblioteca Camões, I. P., é, preferencialmente, su
 
 ###### Artigo 8.º — Catálogo Bibliográfico online
 
-1 - A consulta pública do acervo bibliográfico da Biblioteca Camões, I. P., é feita através do Catálogo Bibliográfico Rede de Bibliotecas Camões, I. P., disponível em: https://bibliotecas.instituto-camoes.pt/.
+1 - A consulta pública do acervo bibliográfico da [nome], I. P., é feita através do Catálogo Bibliográfico Rede de [nome], I. P., disponível em: https://bibliotecas.instituto-camoes.pt/.
 
-2 - Trata-se de um sistema que permite a pesquisa integrada dos acervos de todas as bibliotecas da rede do Camões, I. P.: Biblioteca Camões, I. P., Bibliotecas dos Centros Culturais Portugueses (CCP), Bibliotecas dos Centros de Língua Portuguesa (CLP), Bibliotecas das Coordenações do Ensino do Português no Estrangeiro (CEPE) e da Biblioteca Digital Camões (BDC).
+2 - Trata-se de um sistema que permite a pesquisa integrada dos acervos de todas as bibliotecas da rede do Camões, I. P.: [nome], I. P., Bibliotecas dos Centros Culturais Portugueses (CCP), Bibliotecas dos Centros de Língua Portuguesa (CLP), Bibliotecas das Coordenações do Ensino do Português no Estrangeiro (CEPE) e da Biblioteca Digital [nome] (BDC).
 
 3 - Através do Catálogo Bibliográfico, os utilizadores podem:
 
 a) Efetuar pesquisas simples e avançadas recuperando a informação com os elementos bibliográficos solicitados, assim como a sua localização física;
 
-b) Aceder aos documentos em formato digital que se encontram na Biblioteca Digital Camões (BDC).
+b) Aceder aos documentos em formato digital que se encontram na Biblioteca Digital [nome] (BDC).
 
-4 - Os utilizadores da Biblioteca Camões, I. P., podem, mediante pedido presencial, solicitar ao responsável as credenciais de acesso a uma área pessoal dentro do catálogo, onde podem gerir a sua informação bibliográfica e usufruir das seguintes funcionalidades e serviços extra:
+4 - Os utilizadores da [nome], I. P., podem, mediante pedido presencial, solicitar ao responsável as credenciais de acesso a uma área pessoal dentro do catálogo, onde podem gerir a sua informação bibliográfica e usufruir das seguintes funcionalidades e serviços extra:
 
-a) Reservar obras do acervo da Biblioteca Camões, I. P., que estejam emprestadas;
+a) Reservar obras do acervo da [nome], I. P., que estejam emprestadas;
 
-b) Renovar empréstimos de obras do acervo da Biblioteca Camões, I. P.;
+b) Renovar empréstimos de obras do acervo da [nome], I. P.;
 
 c) Criar listas públicas ou privadas;
 
@@ -236,7 +238,7 @@ d) Consultar o seu histórico de pesquisas e de movimentos (empréstimos, renova
 
 e) Exportar registos de acordo com Normas de Referências Bibliográficas.
 
-###### Artigo 9.º — Biblioteca Digital Camões (BDC)
+###### Artigo 9.º — Biblioteca Digital [nome] (BDC)
 
 1 - A BDC é uma base de dados bibliográfica que disponibiliza documentos, digitais ou digitalizados, para leitura e download gratuito, sem necessidade de registo ou subscrição.
 
@@ -248,15 +250,15 @@ e) Exportar registos de acordo com Normas de Referências Bibliográficas.
 
 1 - Os utilizadores distinguem-se em dois tipos: utilizadores internos e utilizadores externos.
 
-2 - São considerados utilizadores internos da Biblioteca Camões, I. P., todos os colaboradores do Instituto. Estes utilizadores têm acesso livre aos serviços presenciais.
+2 - São considerados utilizadores internos da [nome], I. P., todos os colaboradores do Instituto. Estes utilizadores têm acesso livre aos serviços presenciais.
 
-3 - São considerados utilizadores externos os investigadores e o público em geral, maiores de 18 anos, devidamente identificados, que manifestem necessidades de informação nas áreas especializadas do conhecimento refletidas nas coleções da Biblioteca Camões, I. P. Estes utilizadores têm acesso condicionado aos serviços presenciais.
+3 - São considerados utilizadores externos os investigadores e o público em geral, maiores de 18 anos, devidamente identificados, que manifestem necessidades de informação nas áreas especializadas do conhecimento refletidas nas coleções da [nome], I. P. Estes utilizadores têm acesso condicionado aos serviços presenciais.
 
 ###### Artigo 11.º — Direitos e deveres dos utilizadores
 
-1 - Os utilizadores da Biblioteca Camões, I. P., têm à sua disposição o apoio e orientação necessários na utilização dos serviços disponíveis, através dos vários instrumentos de trabalho existentes.
+1 - Os utilizadores da [nome], I. P., têm à sua disposição o apoio e orientação necessários na utilização dos serviços disponíveis, através dos vários instrumentos de trabalho existentes.
 
-2 - Os técnicos da Biblioteca Camões, I. P., prestam um serviço de referência através de orientação de pesquisas bibliográficas e sistematização da informação.
+2 - Os técnicos da [nome], I. P., prestam um serviço de referência através de orientação de pesquisas bibliográficas e sistematização da informação.
 
 3 - Os utilizadores são responsáveis pelas obras requisitadas desde a receção até à sua devolução e deverão garantir a integridade física dos exemplares consultados.
 
@@ -268,7 +270,7 @@ e) Exportar registos de acordo com Normas de Referências Bibliográficas.
 
 ###### Artigo 12.º — Empréstimo Domiciliário a utilizadores internos
 
-1 - O Serviço de Empréstimo Domiciliário permite aos utilizadores internos da Biblioteca Camões, I. P., a requisição de documentos para leitura externa.
+1 - O Serviço de Empréstimo Domiciliário permite aos utilizadores internos da [nome], I. P., a requisição de documentos para leitura externa.
 
 2 - Não são passíveis de empréstimo domiciliário publicações periódicas, obras de referência, obras em mau estado de conservação e obras raras ou valiosas.
 
@@ -280,7 +282,7 @@ e) Exportar registos de acordo com Normas de Referências Bibliográficas.
 
 6 - Os utilizadores internos podem realizar reservas até 2 documentos em simultâneo. A reserva só se aplica aos documentos que se encontram emprestados. Assim que o documento pretendido der entrada na Biblioteca, o utilizador que solicitou a reserva será informado por e-mail e poderá levantar o documento até ao final do dia útil posterior à data de entrada. Se o utilizador não levantar o documento no prazo estipulado, a reserva ficará sem efeito.
 
-7 - Os utilizadores internos podem usufruir do Serviço de Empréstimo Interbibliotecas (EIB) estabelecido através de parcerias entre a Biblioteca Camões, I. P., e outras entidades congéneres, conforme disponibilidade das mesmas. Este serviço permite o acesso e partilha de fundos documentais entre bibliotecas, através do empréstimo de obras, tendo em vista colmatar possíveis necessidades dos colaboradores do Instituto. O EIB está condicionado no que respeita às tipologias de publicações, objeto de empréstimo, e aos regulamentos internos de funcionamento das bibliotecas que emprestam.
+7 - Os utilizadores internos podem usufruir do Serviço de Empréstimo Interbibliotecas (EIB) estabelecido através de parcerias entre a [nome], I. P., e outras entidades congéneres, conforme disponibilidade das mesmas. Este serviço permite o acesso e partilha de fundos documentais entre bibliotecas, através do empréstimo de obras, tendo em vista colmatar possíveis necessidades dos colaboradores do Instituto. O EIB está condicionado no que respeita às tipologias de publicações, objeto de empréstimo, e aos regulamentos internos de funcionamento das bibliotecas que emprestam.
 
 ###### Artigo 13.º — Empréstimo de Longa Duração a utilizadores internos
 
@@ -294,23 +296,23 @@ e) Exportar registos de acordo com Normas de Referências Bibliográficas.
 
 ###### Artigo 14.º — Condições de acesso dos utilizadores externos
 
-1 - O atendimento presencial de utilizadores externos está sujeito a marcação prévia, mediante pedido por correio eletrónico (biblioteca@camoes.mne.pt) ou por telefone, efetuados com, pelo menos, 24 horas de antecedência, sem prejuízo do disposto no artigo 4.º
+1 - O atendimento presencial de utilizadores externos está sujeito a marcação prévia, mediante pedido por correio eletrónico ([número]) ou por telefone, efetuados com, pelo menos, 24 horas de antecedência, sem prejuízo do disposto no artigo 4.º
 
-2 - Para a consulta presencial do acervo é obrigatório o preenchimento da Ficha de Inscrição de Leitores que recolhe e trata os dados pessoais dos utilizadores da Biblioteca Camões, I. P., necessários para usufruir dos serviços, dando cumprimento ao RGPD - Regulamento Geral sobre a Proteção de Dados (anexo i).
+2 - Para a consulta presencial do acervo é obrigatório o preenchimento da Ficha de Inscrição de Leitores que recolhe e trata os dados pessoais dos utilizadores da [nome], I. P., necessários para usufruir dos serviços, dando cumprimento ao RGPD - Regulamento Geral sobre a Proteção de Dados (anexo i).
 
-3 - A Biblioteca Camões, I. P., disponibiliza um espaço de leitura, onde é possível utilizar o computador pessoal ou outros equipamentos de apoio à pesquisa, estudo e investigação em curso. Neste espaço, existe um computador apenas para aceder ao catálogo bibliográfico e realizar pesquisas nessa página.
+3 - A [nome], I. P., disponibiliza um espaço de leitura, onde é possível utilizar o computador pessoal ou outros equipamentos de apoio à pesquisa, estudo e investigação em curso. Neste espaço, existe um computador apenas para aceder ao catálogo bibliográfico e realizar pesquisas nessa página.
 
 4 - Os utilizadores devem zelar pela utilização adequada do espaço de leitura e das coleções, evitando algum ato que perturbe o normal funcionamento do serviço, que incomode os outros utilizadores ou que ponha em risco a integridade das coleções.
 
 5 - Para as mesas de consulta, os utilizadores devem, se possível, levar apenas um estojo, caderno, telemóvel e computador portátil.
 
-6 - A comunicação entre a Biblioteca Camões, I. P., e os seus utilizadores será efetuada, preferencialmente, por correio eletrónico. Em alternativa, será utilizado o telefone. Qualquer alteração destes contactos deverá ser comunicada à Biblioteca Camões, I. P., com a maior brevidade possível.
+6 - A comunicação entre a [nome], I. P., e os seus utilizadores será efetuada, preferencialmente, por correio eletrónico. Em alternativa, será utilizado o telefone. Qualquer alteração destes contactos deverá ser comunicada à [nome], I. P., com a maior brevidade possível.
 
-7 - Os contactos da Biblioteca Camões, I. P., encontram-se publicados na página do Catálogo Bibliográfico online (https://bibliotecas.instituto-camoes.pt/).
+7 - Os contactos da [nome], I. P., encontram-se publicados na página do Catálogo Bibliográfico online (https://bibliotecas.instituto-camoes.pt/).
 
 ###### Artigo 15.º — Empréstimo Domiciliário a utilizadores externos
 
-1 - O serviço de empréstimo domiciliário a utilizadores externos, da Biblioteca Camões, I. P., está sujeito a autorização.
+1 - O serviço de empréstimo domiciliário a utilizadores externos, da [nome], I. P., está sujeito a autorização.
 
 2 - Não são passíveis de empréstimo domiciliário publicações periódicas, obras de referência, obras em mau estado de conservação e obras raras ou valiosas.
 
@@ -336,7 +338,7 @@ e) Exportar registos de acordo com Normas de Referências Bibliográficas.
 
 1 - Os documentos requisitados e a utilização que lhes é dada são da exclusiva responsabilidade do utilizador que efetuou o empréstimo.
 
-2 - Nas situações de extravio e/ou dano de uma publicação (dobrar, cortar ou rasgar, escrever ou riscar, desenhar, sublinhar, sujar ou molhar as suas folhas ou capas, bem como arrancar ou inutilizar quaisquer sinalizações colocadas pela Biblioteca Camões, I. P.), o utilizador fica obrigado a proceder à sua reposição ou indemnização no respetivo valor comercial atual, no prazo máximo de 30 dias.
+2 - Nas situações de extravio e/ou dano de uma publicação (dobrar, cortar ou rasgar, escrever ou riscar, desenhar, sublinhar, sujar ou molhar as suas folhas ou capas, bem como arrancar ou inutilizar quaisquer sinalizações colocadas pela [nome], I. P.), o utilizador fica obrigado a proceder à sua reposição ou indemnização no respetivo valor comercial atual, no prazo máximo de 30 dias.
 
 3 - O incumprimento desta disposição poderá levar à suspensão ou revogação do direito de utilização.
 

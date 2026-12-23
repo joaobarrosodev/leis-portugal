@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 28/2000
 
-Deliberação n.º 28/2000. - A sociedade Sanofi Winthrop, Produtos Farmacêuticos, Lda., é titular da autorização de introdução no
+Deliberação n.º 28/2000. - A sociedade [nome], Produtos Farmacêuticos, Lda., é titular da autorização de introdução no
 
 mercado do medicamento Dilrene, nas formas farmacêuticas, apresentações e dosagens seguintes:
 
@@ -92,6 +94,6 @@ Dilrene, cápsulas de libertação prolongada, na apresentação em embalagens d
 
 A titular da AIM vem solicitar o seu cancelamento, uma vez que deixou de comercializar o medicamente Dilrene, cápsulas de libertação prolongada, na apresentação em embalagens de 20 e 60 cápsulas, respectivamente, com a dosagem de 300 mg.
 
-Assim, a pedido da sociedade Sanofi Winthrop, Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Dilrene, cápsulas de libertação prolongada, na apresentação em embalagens de 20 e 60 cápsulas, respectivamente, com a dosagem de 300 mg, consubstanciadas nos registos n.os 8677468 e 8677476, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade [nome], Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Dilrene, cápsulas de libertação prolongada, na apresentação em embalagens de 20 e 60 cápsulas, respectivamente, com a dosagem de 300 mg, consubstanciadas nos registos n.os 8677468 e 8677476, e anular os respectivos registos no INFARMED.
 
 13 de Dezembro de 1999. - O Conselho de Administração: J. A. Aranda da Silva, presidente - Rui Santos Ivo, vogal - Maria Armanda Miranda, vogal.

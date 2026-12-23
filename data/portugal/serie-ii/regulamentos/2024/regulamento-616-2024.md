@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:867563365:por
 title: Regulamento n.º 616/2024
 short_title: null
-summary: Aprova o Regulamento do Cemitério da Fonte do Oleiro, da Freguesia de Porto de Mós ― São João Baptista e São Pedro.
+summary: Aprova o Regulamento do Cemitério da Fonte [nome], da Freguesia de Porto de Mós ― São João Baptista e São Pedro.
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,9 +118,9 @@ validation:
 
 # Regulamento n.º 616/2024
 
-Regulamento do Cemitério da Fonte do Oleiro, da Freguesia de Porto de Mós - São João Baptista e São Pedro
+Regulamento do Cemitério da Fonte [nome], da Freguesia de Porto de Mós - São João Baptista e São Pedro
 
-Manuel Freitas Barroso, Presidente da Freguesia da Porto de Mós - São João Baptista e São Pedro, torna público, nos termos e para efeitos do disposto na alínea h) do n.º 1, do artigo 16.º e alínea f) do n.º 1 do artigo 9.º, ambos da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, conjugado com o disposto no artigo 139.º do Código de Procedimento Administrativo aprovado pelo anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que o Projeto de Regulamento do Cemitério da Fonte do Oleiro, da Freguesia de Porto de Mós - São João Baptista e São Pedro, publicitado através do Diário da República, 2.ª série, n.º 63/2024 de 28 de março de 2024, sob o [Aviso n.º 6940/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/6940-2024-857832577) de 28 de março, após o decurso do prazo para consulta pública, não se registando qualquer sugestão ou reclamação, foi aprovado por unanimidade, na sessão ordinária de 29 de abril de 2024 da Assembleia da Freguesia de Porto de Mós - São João Baptista e São Pedro.
+Manuel Freitas Barroso, Presidente da Freguesia da Porto de Mós - São João Baptista e São Pedro, torna público, nos termos e para efeitos do disposto na alínea h) do n.º 1, do artigo 16.º e alínea f) do n.º 1 do artigo 9.º, ambos da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, conjugado com o disposto no artigo 139.º do Código de Procedimento Administrativo aprovado pelo anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que o Projeto de Regulamento do Cemitério da Fonte [nome], da Freguesia de Porto de Mós - São João Baptista e São Pedro, publicitado através do Diário da República, 2.ª série, n.º 63/2024 de 28 de março de 2024, sob o [Aviso n.º 6940/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/6940-2024-857832577) de 28 de março, após o decurso do prazo para consulta pública, não se registando qualquer sugestão ou reclamação, foi aprovado por unanimidade, na sessão ordinária de 29 de abril de 2024 da Assembleia da Freguesia de Porto de Mós - São João Baptista e São Pedro.
 
 Mais torna público, para geral conhecimento se publica este e outros de igual teor que serão afixados nos lugares de estilo, bem como no sítio eletrónico desta Freguesia www.freguesiadeportodemos.pt.
 
@@ -206,9 +208,9 @@ f) Qualquer pessoa ou entidade.
 
 ###### Artigo 4.º — Âmbito
 
-1 - O Cemitério da Fonte do Oleiro, da Freguesia de Porto de Mós destina-se à inumação de cadáveres ou depósito de cinzas de indivíduos naturais, falecidos ou residentes nos seguintes lugares da Freguesia: Fonte dos Marcos, Carrasqueira, Fonte do Oleiro, Mendigos e Ribeira de Baixo.
+1 - O Cemitério da Fonte [nome], da Freguesia de Porto de Mós destina-se à inumação de cadáveres ou depósito de cinzas de indivíduos naturais, falecidos ou residentes nos seguintes lugares da Freguesia: Fonte dos Marcos, Carrasqueira, Fonte do Oleiro, Mendigos e Ribeira de Baixo.
 
-2 - Poderão ainda ser inumados ou depositadas cinzas no Cemitério da Fonte do Oleiro, da Freguesia de Porto de Mós, observadas as seguintes disposições legais e regulamentares:
+2 - Poderão ainda ser inumados ou depositadas cinzas no Cemitério da Fonte [nome], da Freguesia de Porto de Mós, observadas as seguintes disposições legais e regulamentares:
 
 a) Os cadáveres ou cinzas de indivíduos falecidos noutras Freguesias do Concelho quando, por motivo de insuficiência de espaço, ou pela sua inexistência, não seja possível a sua inumação ou depósito de cinzas nos respetivos cemitérios;
 

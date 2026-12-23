@@ -4,7 +4,7 @@ id: pt:dre:831400:por
 title: Declaração de Rectificação n.º 1661/2010
 short_title: null
 summary: Rectifica o despacho n.º 11854/2010, de 5 de Julho, que autoriza a mobilidade interna intercarreiras do trabalhador
-  Pedro Machado Fonseca Pereira, publicado no Diário da República, 2.ª série, n.º 141, de 22 de Julho de 2010
+  [nome], publicado no Diário da República, 2.ª série, n.º 141, de 22 de Julho de 2010
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

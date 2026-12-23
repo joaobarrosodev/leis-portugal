@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,44 +86,44 @@ validation:
 
 Deliberação n.º 1488/2002 - AP. - Por deliberação do conselho de administração de 5 de Junho de 2002, os assistentes administrativos principais, escalão 6, índice 280, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, a seguir indicados, foram nomeados, precedendo concurso, assistentes administrativos especialistas, escalão 4, índice 305, do quadro do mesmo Subgrupo Hospitalar, ficando exonerados do anterior lugar desde a data de aceitação da nomeação:
 
-Ana Loureiro da Costa.
+[nome].
 
-António Lourenço Silva Moura Marques.
+[nome].
 
-Dália Maria Curto Nunes Lopes.
+[nome].
 
-Dália Maria Vairinho Alves Figueiredo Francisco.
+[nome].
 
-Deltina Azevedo Marques Ramos.
+[nome].
 
-Dília Simões Graça Afonso.
+[nome].
 
-Fernando José Rego Marques.
+[nome].
 
-Filomena Maria Nascimento Ventura.
+[nome].
 
-Isabel Augusta Valdigem.
+[nome].
 
-Isabel Maria da Fonseca Claro.
+[nome].
 
-Isabel Maria Merrit Marques.
+[nome].
 
-Maria Antónia Graça Oliveira Belas.
+[nome].
 
-Maria Augusta Cabral Figueiredo Sousa.
+[nome].
 
-Maria Clara Rodrigues Martins Reis.
+[nome].
 
-Maria de Fátima Rocha Almeida Soares Ribeiro.
+[nome].
 
-Maria de Lurdes Santos Alves.
+[nome].
 
-Maria Jacinta Nunes Barata.
+[nome].
 
-Maria Margarida Manso Marques.
+[nome].
 
-Mariana Rocha Santos Folgado.
+[nome].
 
-Rosa da Purificação Pires Alves Reis.
+[nome].
 
 6 de Junho de 2002. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

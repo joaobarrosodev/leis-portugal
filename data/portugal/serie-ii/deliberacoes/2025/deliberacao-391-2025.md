@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -307,7 +309,7 @@ d) Autorizar a realização de despesas até ao montante de 30 000 euros, não i
 
 e) Aferir e acautelar, nos termos do n.º 2 do artigo 43.º dos Estatutos da ANACOM, a existência de conflitos de interesse, quando, no uso da delegação prevista na alínea anterior, estiver em causa designadamente a prestação de serviços nas áreas jurídica e económico-financeira.
 
-3) Delegar na Vogal do Conselho de Administração, Patrícia Alexandra Martinho Correia da Silva Gonçalves, que também usa o nome abreviado de Patrícia Silva Gonçalves, os poderes necessários para:
+3) Delegar na Vogal do Conselho de Administração, [nome], que também usa o nome abreviado de [nome], os poderes necessários para:
 
 a) Solicitar informações, ao abrigo do disposto nos artigos 170.º e 171.º da LCE, no artigo 45.º da [Lei n.º 17/2012](https://diariodarepublica.pt/dr/detalhe/lei/17-2012-553038), de 26 de abril, na redação em vigor, no artigo 87.º do [Decreto-Lei n.º 123/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2009-608758), de 21 de maio, na redação em vigor, nas alíneas b) e d) do artigo 13.º do [Decreto-Lei n.º 7/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2004-240775), de 7 de janeiro, na redação em vigor, nas alíneas d) e e) do n.º 2 do artigo 6.º e no artigo 12.º, ambos do [Decreto-Lei n.º 177/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-1999-321675), de 21 de maio, na redação em vigor, e no artigo 13.º-E da [Lei n.º 41/2004](https://diariodarepublica.pt/dr/detalhe/lei/41-2004-480710), de 18 de agosto, na redação em vigor, às entidades abrangidas por estes diplomas;
 
@@ -319,7 +321,7 @@ d) Autorizar a realização de despesas até ao montante de 30 000 euros, não i
 
 e) Aferir e acautelar, nos termos do n.º 2 do artigo 43.º dos Estatutos da ANACOM, a existência de conflitos de interesse, quando, no uso da delegação prevista na alínea anterior, estiver em causa, designadamente, a prestação de serviços nas áreas jurídica e económico-financeira.
 
-4) Delegar no Vogal do Conselho de Administração, Manuel Francisco Magalhães Cabugueira, que também usa o nome abreviado de Manuel Magalhães Cabugueira, os poderes necessários para:
+4) Delegar no Vogal do Conselho de Administração, [nome], que também usa o nome abreviado de [nome], os poderes necessários para:
 
 a) Solicitar informações, ao abrigo do disposto nos artigos 170.º e 171.º da LCE, no artigo 45.º da [Lei n.º 17/2012](https://diariodarepublica.pt/dr/detalhe/lei/17-2012-553038), de 26 de abril, na redação em vigor, e no artigo 87.º do [Decreto-Lei n.º 123/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2009-608758), de 21 de maio, na redação em vigor, bem como nas alíneas b) e d) do artigo 13.º do [Decreto-Lei n.º 7/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2004-240775), de 7 de janeiro, na redação em vigor, nas alíneas d) e e) do n.º 2 do artigo 6.º e no artigo 12.º, ambos do [Decreto-Lei n.º 177/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-1999-321675), de 21 de maio, na redação em vigor, e no artigo 13.º-E da [Lei n.º 41/2004](https://diariodarepublica.pt/dr/detalhe/lei/41-2004-480710), de 18 de agosto, na redação em vigor, às entidades abrangidas por estes diplomas;
 
@@ -331,7 +333,7 @@ d) Autorizar a realização de despesas até ao montante de 30 000 euros, não i
 
 e) Aferir e acautelar, nos termos do n.º 2 do artigo 43.º dos Estatutos da ANACOM, a existência de conflitos de interesse, quando, no uso da delegação prevista na alínea anterior, estiver em causa designadamente a prestação de serviços nas áreas jurídica e económico-financeira.
 
-5) Delegar no Vogal do Conselho de Administração, Marco Paulo Monsanto Biscaia Fernandes, que também usa o nome abreviado de Marco Biscaia Fernandes, os poderes necessários para:
+5) Delegar no Vogal do Conselho de Administração, [nome], que também usa o nome abreviado de [nome], os poderes necessários para:
 
 a) Solicitar informações, ao abrigo do disposto nos artigos 170.º e 171.º da Lei das Comunicações Eletrónicas, aprovada em anexo à [Lei n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), de 16 de agosto, na redação em vigor, no artigo 45.º da [Lei n.º 17/2012](https://diariodarepublica.pt/dr/detalhe/lei/17-2012-553038), de 26 de abril, na redação em vigor, no artigo 87.º do [Decreto-Lei n.º 123/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2009-608758), de 21 de maio, na redação em vigor, bem como nas alíneas b) e d) do artigo 13.º do [Decreto-Lei n.º 7/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2004-240775), de 7 de janeiro, na redação em vigor, nas alíneas d) e e) do n.º 2 do artigo 6.º e no artigo 12.º, ambos do [Decreto-Lei n.º 177/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-1999-321675), de 21 de maio, na redação em vigor, e no artigo 13.º-E da [Lei n.º 41/2004](https://diariodarepublica.pt/dr/detalhe/lei/41-2004-480710), de 18 de agosto, na redação em vigor, às entidades abrangidas por estes diplomas;
 
@@ -343,9 +345,9 @@ d) Autorizar a realização de despesas até ao montante de 30 000 euros, não i
 
 e) Aferir e acautelar, nos termos do n.º 2 do artigo 43.º dos Estatutos da ANACOM, a existência de conflitos de interesse, quando, no uso da delegação prevista na alínea anterior, estiver em causa designadamente a prestação de serviços nas áreas jurídica e económico-financeira.
 
-6) Delegar na Presidente do Conselho de Administração, Sandra Maximiano, na Vice-Presidente do Conselho de Administração, Raquel Brízida Castro, na Vogal do Conselho de Administração, Patrícia Silva Gonçalves, no Vogal do Conselho de Administração, Manuel Magalhães Cabugueira, e no Vogal do Conselho de Administração, Marco Biscaia Fernandes, os poderes necessários para, individualmente, praticar todos os atos de gestão dos Diretores-Gerais, dos Diretores-Adjuntos, dos Diretores de Gabinetes, do Responsável de Segurança, e dos demais trabalhadores afetos ao Conselho de Administração, incluindo os relativos a deslocações em serviço, no território nacional, ao gozo de férias, à justificação de faltas, à prestação de trabalho suplementar ou noturno, e à participação em ações de formação, bem como os relativos ao pagamento dos correspondentes abonos ou despesas.
+6) Delegar na Presidente do Conselho de Administração, Sandra Maximiano, na Vice-Presidente do Conselho de Administração, Raquel Brízida Castro, na Vogal do Conselho de Administração, [nome], no Vogal do Conselho de Administração, [nome], e no Vogal do Conselho de Administração, [nome], os poderes necessários para, individualmente, praticar todos os atos de gestão dos Diretores-Gerais, dos Diretores-Adjuntos, dos Diretores de Gabinetes, do Responsável de Segurança, e dos demais trabalhadores afetos ao Conselho de Administração, incluindo os relativos a deslocações em serviço, no território nacional, ao gozo de férias, à justificação de faltas, à prestação de trabalho suplementar ou noturno, e à participação em ações de formação, bem como os relativos ao pagamento dos correspondentes abonos ou despesas.
 
-7) Delegar no Diretor do Gabinete de Apoio ao Conselho de Administração (GAC), e do Gabinete de Relações Externas e Desenvolvimento (GRE), Pedro Fernando Loureiro Ferreira, que também usa o nome abreviado de Pedro Ferreira, os poderes necessários para:
+7) Delegar no Diretor do Gabinete de Apoio ao Conselho de Administração (GAC), e do Gabinete de Relações Externas e Desenvolvimento (GRE), [nome], que também usa o nome abreviado de [nome], os poderes necessários para:
 
 a) Assinar a correspondência e o expediente necessário à execução de deliberações ou decisões do Conselho de Administração ou de qualquer dos seus membros, assim como outras comunicações cujo envio seja solicitado pelo Conselho de Administração ou pelos seus membros;
 
@@ -357,7 +359,7 @@ d) Prestar e solicitar informações e/ou esclarecimentos junto de tribunais, de
 
 e) Tratar, dar resposta e determinar o arquivamento das solicitações que sejam dirigidas à ANACOM no âmbito de processos judiciais em curso ou em fase de investigação, assinando a correspondência necessária para o efeito.
 
-8) Delegar no Diretor do Gabinete de Auditoria Interna (GAI) e Responsável pelo Cumprimento Normativo (RCN), Álvaro Manuel Ferro Silva, que também usa o nome abreviado de Álvaro Ferro, os poderes necessários para:
+8) Delegar no Diretor do Gabinete de Auditoria Interna (GAI) e Responsável pelo Cumprimento Normativo (RCN), [nome], que também usa o nome abreviado de [nome], os poderes necessários para:
 
 a) Averiguar, nos termos e para os efeitos do disposto no artigo 43.º dos Estatutos da ANACOM, a existência de conflitos de interesse;
 
@@ -379,7 +381,7 @@ i) Determinar a realização das auditorias internas nos termos do plano anual d
 
 j) Assinar a correspondência e o expediente associado aos Canais de Denúncia da ANACOM.
 
-9) Delegar no Diretor-Geral da Direção-Geral Supervisão (DGS), Luís Alexandre da Costa Madeira Correia, que utiliza o nome abreviado de Luís Alexandre Correia, os poderes necessários para:
+9) Delegar no Diretor-Geral da Direção-Geral Supervisão (DGS), [nome], que utiliza o nome abreviado de Luís Alexandre Correia, os poderes necessários para:
 
 a) Solicitar informações, ao abrigo do disposto nos artigos 63.º, 170.º e 171.º da LCE, no artigo 45.º da [Lei n.º 17/2012](https://diariodarepublica.pt/dr/detalhe/lei/17-2012-553038), de 26 de abril, na redação em vigor, no artigo 87.º do [Decreto-Lei n.º 123/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2009-608758), de 21 de maio, na redação em vigor, nas alíneas b) e d) do artigo 13.º do [Decreto-Lei n.º 7/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2004-240775), de 7 de janeiro, na redação em vigor, na alínea d) do n.º 2 do artigo 6.º e no artigo 12.º, ambos do [Decreto-Lei n.º 177/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-1999-321675), de 21 de maio, na redação em vigor, e no artigo 13.º-E da [Lei n.º 41/2004](https://diariodarepublica.pt/dr/detalhe/lei/41-2004-480710), de 18 de agosto, na redação em vigor, às entidades abrangidas por estes diplomas;
 
@@ -487,7 +489,7 @@ v) Determinar, nos termos previstos no CPA e no artigo 13.º do [Decreto-Lei n.�
 
 w) Tratar e dar resposta a solicitações que sejam dirigidas à ANACOM no âmbito de procedimentos de supervisão e fiscalização e de processos de contraordenação, bem como a solicitações respeitantes a serviços da sociedade da informação, incluindo comércio eletrónico, assinando a correspondência necessária para o efeito e subscrever notificações relativas a procedimentos administrativos nestas matérias.
 
-10) Delegar no Diretor-Geral da Direção-Geral de Regulação (DGR), Luís Miguel Paradela Gaspar, que também usa o nome abreviado de Luís Gaspar, os poderes necessários para:
+10) Delegar no Diretor-Geral da Direção-Geral de Regulação (DGR), [nome], que também usa o nome abreviado de Luís Gaspar, os poderes necessários para:
 
 a) Publicitar e manter atualizado o Quadro Nacional de Atribuição de Frequências (QNAF) nos termos do artigo 35.º da LCE;
 
@@ -513,7 +515,7 @@ k) Atribuir, gerir e revogar o código de empresa, bem como notificar os referid
 
 l) Solicitar informações para instruir pedidos de intervenção da ANACOM com vista à resolução de litígios entre entidades, no âmbito dos procedimentos previstos nos artigos 12.º e 13.º da LCE, nos artigos 54.º e 55.º da [Lei n.º 17/2012](https://diariodarepublica.pt/dr/detalhe/lei/17-2012-553038), de 26 de abril, na redação em vigor, e nos artigos 16.º, 19.º, 22.º, 24.º e 33.º do [Decreto-Lei n.º 123/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2009-608758), de 21 de maio, na redação em vigor.
 
-11) Delegar no Diretor-Geral da Direção-Geral de Informação e Inovação (DGII), Augusto Manuel de Matos Parreira Fragoso, que também usa o nome abreviado de Augusto Fragoso, os poderes necessários para:
+11) Delegar no Diretor-Geral da Direção-Geral de Informação e Inovação (DGII), [nome], que também usa o nome abreviado de Augusto Fragoso, os poderes necessários para:
 
 a) Decidir as questões relativas à avaliação técnica da conformidade de equipamentos de rádio e de comunicações eletrónicas, nos termos previstos no [Decreto-Lei n.º 57/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2017-107495704), de 9 de junho, e do [Decreto-Lei n.º 31/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2017-106642830), de 22 de março, na redação em vigor;
 
@@ -571,7 +573,7 @@ u) Inscrever objetos espaciais no Registo Nacional de Objetos Espaciais e proced
 
 v) Solicitar o suprimento de deficiências e a prestação de informações ou documentos no âmbito de processos relativos ao licenciamento de operações espaciais, operações de centro de lançamento e atribuição de certificados de qualificação prévia de operadores espaciais, nos termos previstos no [Decreto-Lei n.º 16/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2019-118275382), de 22 de janeiro, na redação em vigor.
 
-12) Delegar no Diretor-Geral da Direção-Geral de Gestão de Pessoas e de Recursos Financeiros (DGPR), João Pedro de Aleluia Gomes Sequeira, que também usa o nome abreviado de João Sequeira, os poderes necessários para:
+12) Delegar no Diretor-Geral da Direção-Geral de Gestão de Pessoas e de Recursos Financeiros (DGPR), [nome], que também usa o nome abreviado de João Sequeira, os poderes necessários para:
 
 a) Autorizar a realização de despesas respeitantes a ações de formação em território nacional, até ao montante de 15 000 euros, não incluindo o imposto sobre o valor acrescentado, por cada ato;
 
@@ -595,7 +597,7 @@ j) Decidir pedidos dos trabalhadores para exercício das respetivas funções em
 
 k) Decidir pedidos dos trabalhadores para exercício das respetivas funções em regime de horário de trabalho em jornada contínua, requeridos ao abrigo e nos termos no disposto no Regulamento de Horários e no Acordo de Regulamentação Coletiva de Trabalho (ARCT) da ANACOM.
 
-13) Delegar nos Diretores das Delegações dos Açores (DEA) e da Madeira (DEM), João Frederico Vasconcelos Beleza Vaz, que também usa o nome abreviado de João Beleza Vaz, e José Nelson dos Reis Melim, que também usa o nome abreviado de Nelson Melim, os poderes necessários para:
+13) Delegar nos Diretores das Delegações dos Açores (DEA) e da Madeira (DEM), [nome], que também usa o nome abreviado de [nome], e [nome], que também usa o nome abreviado de [nome], os poderes necessários para:
 
 a) Autorizar, relativamente a processos que corram trâmites pelas respetivas delegações (DEA e DEM), a emissão de licenças e de certificados de amador nacional, a atribuição de indicativos de chamada, bem como para conceder autorizações especiais no âmbito dos serviços de amador e amador por satélite e proceder à realização de exames de aptidão de amador, nos termos dos artigos 3.º, 4.º, 6.º, 7.º, do n.º 2 do artigo 9.º, e dos artigos 11.º, 14.º, 15.º e 16.º do [Decreto-Lei n.º 53/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2009-604653), de 2 de março;
 
@@ -629,7 +631,7 @@ o) Apoiar e dar resposta a solicitações das entidades e serviços regionais no
 
 p) Assegurar a representação da ANACOM junto dos órgãos de governo próprio e demais entidades públicas das respetivas Regiões Autónomas.
 
-14) Delegar no Diretor da Delegação do Porto (DEP), Luís Manuel Roque Pedro, que também usa o nome abreviado de Luís Roque Pedro, os poderes necessários para:
+14) Delegar no Diretor da Delegação do Porto (DEP), [nome], que também usa o nome abreviado de [nome], os poderes necessários para:
 
 a) Autorizar, relativamente a processos que corram trâmites na delegação, a atribuição de título profissional a instaladores de ITED e ITUR e o tratamento de termos de responsabilidade, nos termos dos artigos 42.º e 75.º do [Decreto-Lei n.º 123/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2009-608758), de 21 de maio, na redação em vigor, bem como praticar os atos necessários à fiscalização das obrigações decorrentes deste regime (ITED/ITUR) e do regime relativo à circulação, colocação no mercado e em serviço de equipamentos de rádio, nos termos do artigo 40.º do [Decreto-Lei n.º 57/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2017-107495704), de 9 de junho, na redação em vigor;
 
@@ -657,7 +659,7 @@ l) Averiguar factos e situações objeto de denúncia ou de reclamação por par
 
 m) Tratar e dar resposta a solicitações que sejam dirigidas à ANACOM no âmbito de processos judiciais em curso ou em fase de investigação, bem como a solicitações respeitantes a serviços da sociedade da informação, incluindo comércio eletrónico, assinando a correspondência necessária para o efeito e subscrever notificações relativas a procedimentos administrativos nesta última matéria.
 
-15) Delegar no Responsável de Segurança (RdS), João Filipe Tomaz Alves, que também usa o nome abreviado de João Filipe Alves, os poderes necessários para:
+15) Delegar no Responsável de Segurança (RdS), [nome], que também usa o nome abreviado de [nome], os poderes necessários para:
 
 a) Gerir o conjunto das medidas adotadas em matéria de requisitos de segurança e de notificação de incidentes, por força do artigo 5.º do [Decreto-Lei n.º 65/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2021-168697988), de 30 de julho, nos termos deste diploma legal e do Regime Jurídico da Segurança do Ciberespaço, conjugados com o [Regulamento n.º 183/2022](https://diariodarepublica.pt/dr/detalhe/regulamento/183-2022-179325870), de 21 de fevereiro;
 
@@ -675,29 +677,29 @@ g) Propor ao Conselho de Administração a realização de avaliações de segur
 
 h) Solicitar informações, ao abrigo do disposto nos artigos 170.º e 171.º da LCE, no artigo 87.º do [Decreto-Lei n.º 123/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2009-608758), de 21 de maio, na redação em vigor, e no artigo 13.º-E da [Lei n.º 41/2004](https://diariodarepublica.pt/dr/detalhe/lei/41-2004-480710), de 18 de agosto, aditada pela [Lei n.º 46/2012](https://diariodarepublica.pt/dr/detalhe/lei/46-2012-174793), de 29 de agosto, às entidades abrangidas por estes diplomas.
 
-16) Delegar no Diretor do GAC e do GRE, Pedro Ferreira, no Diretor do GAI e RCN, Álvaro Ferro, na Diretora do Gabinete de Comunicação (GCO), Ilda Maria Velez de Matos, que também usa o nome abreviado de Ilda Matos, no Diretor-Geral da DGS, Luís Alexandre Correia, no Diretor-Geral da DGR, Luís Gaspar, no Diretor-Geral DGII, Augusto Fragoso, no Diretor-Geral DGPR, João Sequeira, no Diretor da DEA, João Beleza Vaz, no Diretor da DEM, Nelson Melim, no Diretor da DEP, Luís Roque Pedro, e no RdS, João Filipe Alves, os poderes necessários para, individualmente:
+16) Delegar no Diretor do GAC e do GRE, [nome], no Diretor do GAI e RCN, [nome], na Diretora do Gabinete de Comunicação (GCO), [nome], que também usa o nome abreviado de [nome], no Diretor-Geral da DGS, Luís Alexandre Correia, no Diretor-Geral da DGR, Luís Gaspar, no Diretor-Geral DGII, Augusto Fragoso, no Diretor-Geral DGPR, João Sequeira, no Diretor da DEA, [nome], no Diretor da DEM, [nome], no Diretor da DEP, [nome], e no RdS, [nome], os poderes necessários para, individualmente:
 
 a) Assinar as notificações e comunicações relativas a processos e procedimentos que sejam tratados pelas respetivas Unidades Orgânicas e Áreas Funcionais, bem como certidões emitidas pela Unidade que dirijam;
 
 b) Praticar todos os atos de gestão dos colaboradores afetos às respetivas Unidades Orgânicas e Áreas Funcionais, incluindo os relativos a deslocações em serviço no território nacional, aprovação de contas de deslocações ao estrangeiro superiormente autorizadas, ao gozo de férias, à justificação de faltas, à prestação de trabalho suplementar ou noturno e a participação em ações de formação, bem como os relativos ao pagamento dos correspondentes abonos ou despesas.
 
-17) Autorizar que os poderes delegados no Diretor GAC e do GRE, Pedro Ferreira, no Diretor do GAI e RCN, Álvaro Ferro, na Diretora do GCO, Ilda Matos, no Diretor-Geral da DGS, Luís Alexandre Correia, no Diretor-Geral da DGR, Luís Gaspar, no Diretor-Geral da DGII, Augusto Fragoso, no Diretor-Geral da DGPR, João Sequeira, no Diretor da DEA, João Beleza Vaz, no Diretor DEM, Nelson Melim, no Diretor da DEP, Luís Roque Pedro e no RdS, João Filipe Alves, nos termos dos números anteriores, sejam subdelegados nos Diretores-Gerais Adjuntos, Coordenadores, suplentes ou em outros colaboradores da ANACOM.
+17) Autorizar que os poderes delegados no Diretor GAC e do GRE, [nome], no Diretor do GAI e RCN, [nome], na Diretora do GCO, [nome], no Diretor-Geral da DGS, Luís Alexandre Correia, no Diretor-Geral da DGR, Luís Gaspar, no Diretor-Geral da DGII, Augusto Fragoso, no Diretor-Geral da DGPR, João Sequeira, no Diretor da DEA, [nome], no Diretor DEM, [nome], no Diretor da DEP, [nome] e no RdS, [nome], nos termos dos números anteriores, sejam subdelegados nos Diretores-Gerais Adjuntos, Coordenadores, suplentes ou em outros colaboradores da ANACOM.
 
-18) Delegar no Diretor do GAC e do GRE, Pedro Ferreira, no Diretor do GAI e RCN, Álvaro Ferro, na Diretora do GCO, Ilda Matos, no Diretor da DEA, João Beleza Vaz, no Diretor da DEM, Nelson Melim, no Diretor da DEP, Luís Roque Pedro, e no RdS, João Filipe Alves, os poderes para autorizar a realização de despesas, até ao montante de 7 500 euros, não incluindo o imposto sobre o valor acrescentado, por cada ato, com exceção das que resultem da celebração de contratos visando a obtenção de estudos e consultoria externa consubstanciados em serviços e ou tarefas de suporte e ou instrumentais relativamente às decisões da ANACOM, ou no âmbito da coadjuvação ao Governo, situações em que a decisão de realizar a despesa é do Conselho de Administração, aferindo e acautelando, nos termos do n.º 2 do artigo 43.º dos Estatutos da ANACOM, a existência de conflitos de interesse, quando estiver em causa, designadamente, a prestação de serviços nas áreas jurídica e económico-financeira.
+18) Delegar no Diretor do GAC e do GRE, [nome], no Diretor do GAI e RCN, [nome], na Diretora do GCO, [nome], no Diretor da DEA, [nome], no Diretor da DEM, [nome], no Diretor da DEP, [nome], e no RdS, [nome], os poderes para autorizar a realização de despesas, até ao montante de 7 500 euros, não incluindo o imposto sobre o valor acrescentado, por cada ato, com exceção das que resultem da celebração de contratos visando a obtenção de estudos e consultoria externa consubstanciados em serviços e ou tarefas de suporte e ou instrumentais relativamente às decisões da ANACOM, ou no âmbito da coadjuvação ao Governo, situações em que a decisão de realizar a despesa é do Conselho de Administração, aferindo e acautelando, nos termos do n.º 2 do artigo 43.º dos Estatutos da ANACOM, a existência de conflitos de interesse, quando estiver em causa, designadamente, a prestação de serviços nas áreas jurídica e económico-financeira.
 
-19) Autorizar que os poderes delegados no Diretor do GAC e do GRE, Pedro Ferreira, no Diretor do GAI e RCN, Álvaro Ferro, na Diretora do GCO, Ilda Matos, no Diretor da DEA, João Beleza Vaz, no Diretor da DEM, Nelson Melim, no Diretor da DEP, Luís Roque Pedro, e no RdS, João Filipe Alves, nos termos do número anterior, sejam subdelegados nos Diretores-Adjuntos, Coordenadores, suplentes ou em outros colaboradores da ANACOM, até ao limite de 3 750 euros, não incluindo o imposto sobre o valor acrescentado, por cada ato, e sem possibilidade de nova subdelegação, aferindo e acautelando, nos termos do n.º 2 do artigo 43.º dos Estatutos da ANACOM, a existência de conflito de interesses quando estiver em causa, designadamente, a prestação de serviços nas áreas jurídica e económico-financeira.
+19) Autorizar que os poderes delegados no Diretor do GAC e do GRE, [nome], no Diretor do GAI e RCN, [nome], na Diretora do GCO, [nome], no Diretor da DEA, [nome], no Diretor da DEM, [nome], no Diretor da DEP, [nome], e no RdS, [nome], nos termos do número anterior, sejam subdelegados nos Diretores-Adjuntos, Coordenadores, suplentes ou em outros colaboradores da ANACOM, até ao limite de 3 750 euros, não incluindo o imposto sobre o valor acrescentado, por cada ato, e sem possibilidade de nova subdelegação, aferindo e acautelando, nos termos do n.º 2 do artigo 43.º dos Estatutos da ANACOM, a existência de conflito de interesses quando estiver em causa, designadamente, a prestação de serviços nas áreas jurídica e económico-financeira.
 
 20) Delegar no Diretor-Geral da DGS, Luís Alexandre Correia, no Diretor-Geral da DGR, Luís Gaspar, no Diretor-Geral da DGII, Augusto Fragoso, e no Diretor-Geral da DGPR, João Sequeira, os poderes necessários para autorizarem a realização de despesas até ao montante de 15 000 euros, não incluindo imposto sobre o valor acrescentado, por cada ato, com exceção das que resultem da celebração de contratos visando a obtenção de estudos e consultoria externa consubstanciados em serviços e ou tarefas de suporte e ou instrumentais relativamente às decisões da ANACOM, ou no âmbito da coadjuvação ao Governo, situações em que a decisão de realizar a despesa é do Conselho de Administração, aferindo e acautelando, nos termos do n.º 2 do artigo 43.º dos Estatutos da ANACOM, a existência de conflitos de interesse, quando estiver em causa, designadamente, a prestação de serviços nas áreas jurídica e económico-financeira.
 
 21) Autorizar que os poderes delegados no Diretor-Geral da DGII, Augusto Fragoso, no Diretor-Geral da DGPR, João Sequeira, no Diretor-Geral da DGR, Luís Gaspar, no Diretor-Geral da DGS, Luís Alexandre Correia, nos termos do número anterior, sejam subdelegados nos Diretores-Gerais Adjuntos, Coordenadores, suplentes ou em outros colaboradores da ANACOM, até ao limite de 7 500 euros, não incluindo o imposto sobre o valor acrescentado, por cada ato, e sem possibilidade de nova subdelegação, aferindo e acautelando, nos termos do n.º 2 do artigo 43.º dos Estatutos da ANACOM, a existência de conflito de interesses quando estiver em causa, designadamente, a prestação de serviços nas áreas jurídica e económico-financeira.
 
-22) Ratificar, para os devidos efeitos, todos os atos praticados, desde o dia 6 de março de 2025, inclusive, que se incluam no âmbito desta delegação de poderes, pela Presidente do Conselho de Administração, Sandra Maximiano, pela Vogal do Conselho de Administração, Patrícia Silva Gonçalves e pelo Vogal do Conselho de Administração, Manuel Magalhães Cabugueira.
+22) Ratificar, para os devidos efeitos, todos os atos praticados, desde o dia 6 de março de 2025, inclusive, que se incluam no âmbito desta delegação de poderes, pela Presidente do Conselho de Administração, Sandra Maximiano, pela Vogal do Conselho de Administração, [nome] e pelo Vogal do Conselho de Administração, [nome].
 
 23) Ratificar, para os devidos efeitos, todos os atos praticados, desde o dia 1 de fevereiro de 2025, inclusive, que se incluam no âmbito desta delegação de poderes, pela Vice-Presidente de Conselho de Administração, Raquel Brízida Castro.
 
-24) Ratificar, para os devidos efeitos, todos os atos praticados, desde o dia 4 de novembro de 2024, inclusive, que se incluam no âmbito desta delegação de poderes, pelo Vogal do Conselho de Administração, Marco Biscaia Fernandes.
+24) Ratificar, para os devidos efeitos, todos os atos praticados, desde o dia 4 de novembro de 2024, inclusive, que se incluam no âmbito desta delegação de poderes, pelo Vogal do Conselho de Administração, [nome].
 
-25) Delegar no Diretor do GAC e do GRE, Pedro Ferreira, no Diretor do GAI e RCN, Álvaro Ferro, na Diretora do GCO, Ilda Matos, no Diretor-Geral da DGR, Luís Gaspar, no Diretor-Geral da DGII, Augusto Fragoso, no Diretor-Geral da DGPR, João Sequeira, no Diretor da DEA, João Beleza Vaz, no Diretor da DEM, Nelson Melim, no Diretor da DEP, Luís Roque Pedro, e no RdS, João Filipe Alves, os poderes para ratificarem todos os atos praticados, que se incluam no âmbito desta delegação de poderes e que tenham sido praticados pelos Diretores-Gerais Adjuntos ou por outros colaboradores da ANACOM pertencentes à Unidade Orgânica ou Área Funcional pela qual eram responsáveis à data dos atos praticados.
+25) Delegar no Diretor do GAC e do GRE, [nome], no Diretor do GAI e RCN, [nome], na Diretora do GCO, [nome], no Diretor-Geral da DGR, Luís Gaspar, no Diretor-Geral da DGII, Augusto Fragoso, no Diretor-Geral da DGPR, João Sequeira, no Diretor da DEA, [nome], no Diretor da DEM, [nome], no Diretor da DEP, [nome], e no RdS, [nome], os poderes para ratificarem todos os atos praticados, que se incluam no âmbito desta delegação de poderes e que tenham sido praticados pelos Diretores-Gerais Adjuntos ou por outros colaboradores da ANACOM pertencentes à Unidade Orgânica ou Área Funcional pela qual eram responsáveis à data dos atos praticados.
 
 26) Ratificar, para os devidos efeitos, todos os atos praticados desde o dia 5 de fevereiro de 2025, inclusive, que se incluam no âmbito desta delegação de poderes, pelo Diretor-Geral de Supervisão, Luís Alexandre Correia.
 

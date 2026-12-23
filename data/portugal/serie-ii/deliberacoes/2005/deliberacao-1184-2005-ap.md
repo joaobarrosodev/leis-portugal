@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1184/2005 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 2 de Março de 2005:
 
-Maria José Oliveira Leal Bravo da Costa, chefe de serviço de cirurgia pediátrica, do quadro do Hospital de D. Estefânia - nomeada directora do serviço de cirurgia pediátrica do quadro do mesmo Hospital, com efeitos a 28 de Setembro de 2004.
+[nome], chefe de serviço de cirurgia pediátrica, do quadro do Hospital de D. Estefânia - nomeada directora do serviço de cirurgia pediátrica do quadro do mesmo Hospital, com efeitos a 28 de Setembro de 2004.
 
 21 de Março de 2005. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

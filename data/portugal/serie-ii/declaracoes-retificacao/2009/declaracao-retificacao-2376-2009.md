@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1587210:por
 title: Declaração de Rectificação n.º 2376/2009
 short_title: null
-summary: Rectifica o despacho n.º 19601/2009, referente ao COR ART NIM 02586675, Carlos Manuel Terron da Silva Videira
+summary: Rectifica o despacho n.º 19601/2009, referente ao COR ART NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 2376/2009
 
 Passagem à situação de reserva
 
-Por ter saído com inexactidão o despacho n.º 19601/2009, publicado no Diário da República, 2.ª série, n.º 165, de 26 de Agosto de 2009, a p. 34680, rectifica-se que onde se lê «TCOR ART NIM 02586675, Carlos Manuel Terron da Silva Videira» deve ler-se «COR ART NIM 02586675, Carlos Manuel Terron da Silva Videira».
+Por ter saído com inexactidão o despacho n.º 19601/2009, publicado no Diário da República, 2.ª série, n.º 165, de 26 de Agosto de 2009, a p. [número], rectifica-se que onde se lê «TCOR ART NIM [número], [nome]» deve ler-se «COR ART NIM [número], [nome]».
 
 7 de Setembro de 2009. - Por subdelegação do Chefe do Estado-Maior do Exército, o Director de Administração de Recursos Humanos, Rui Manuel da Silva Rodrigues, major-general.
 

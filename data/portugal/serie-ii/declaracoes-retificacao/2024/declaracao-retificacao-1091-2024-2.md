@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Vogais:
 
 [...]
 
-Doutor Paulo Jorge da Silva Nogueira, Professor Associado com Agregação da Faculdade de Medicina da Universidade de Lisboa.»
+Doutor [nome], Professor Associado com Agregação da Faculdade de Medicina da Universidade de Lisboa.»
 
 deve ler-se
 
@@ -114,8 +116,8 @@ Vogais:
 
 [...]
 
-Doutor Paulo Jorge da Silva Nogueira, Professor Associado da Faculdade de Medicina da Universidade de Lisboa.»
+Doutor [nome], Professor Associado da Faculdade de Medicina da Universidade de Lisboa.»
 
-5 de dezembro de 2024. - O Diretor, Prof. Doutor João Eurico Cabral a Fonseca.
+5 de dezembro de 2024. - O Diretor, Prof. Doutor [nome] a Fonseca.
 
 318462536

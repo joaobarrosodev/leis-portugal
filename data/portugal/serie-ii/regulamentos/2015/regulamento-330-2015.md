@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -249,7 +251,7 @@ i) Toda a água no seu estado original, ou após tratamento, destinada a ser beb
 
 ii) Toda a água utilizada numa empresa da indústria alimentar para fabrico, transformação, conservação ou comercialização de produtos ou substâncias destinadas ao consumo humano, assim como a utilizada na limpeza de superfícies, objetos e materiais que podem estar em contacto com os alimentos, exceto quando a utilização dessa água não afeta a salubridade do género alimentício na sua forma acabada.
 
-c) Águas do Norte Alentejano, S. A.: entidade responsável pelo abastecimento em alta de água para abastecimento público, adiante designada por ADNA;
+c) [nome], S. A.: entidade responsável pelo abastecimento em alta de água para abastecimento público, adiante designada por ADNA;
 
 d) Avaria: evento detetado em qualquer componente do sistema que necessite de medidas de reparação/renovação, incluindo causado por:
 
@@ -1457,7 +1459,7 @@ e) Valor da componente variável resultante da sua aplicação aos consumos real
 
 f) Preços aplicados a eventuais serviços auxiliares do serviço de abastecimento que tenham sido prestados;
 
-g) Informação, em caixa autónoma, relativa ao custo médio unitário dos serviços prestados pela Águas do Norte Alentejano, S. A.
+g) Informação, em caixa autónoma, relativa ao custo médio unitário dos serviços prestados pela [nome], S. A.
 
 3 - Salvo o disposto no número seguinte, a reclamação do consumidor contra a faturação apresentada não o exime da obrigação do seu pagamento, sem prejuízo da restituição das diferenças que posteriormente se verifique que venham a ter direito.
 

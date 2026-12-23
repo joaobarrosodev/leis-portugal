@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,17 +120,17 @@ A Câmara Municipal deliberou ainda:
 
 Membros Efectivos:
 
-Eng. Nuno Pinto - Presidente;
+Eng. [nome] - Presidente;
 
-Eng. Célia Pereira;
+Eng. [nome];
 
-Dr. Neiva Marques;
+Dr. [nome];
 
 Membros Suplentes:
 
-Eng. Luis Mata;
+Eng. [nome];
 
-Dra. Hirondina Machado.
+Dra. [nome].
 
 2 - Delegar no presente júri a competência para prestar esclarecimentos e rectificações das peças do procedimento, pronunciar-se sobre os erros e as omissões identificados pelos interessados, prorrogar o prazo fixado para a apresentação das propostas e classificar os documentos das proposta nos termos dos artigos 50.º, 61.º, 64.º e 66.º do Código dos Contratos Públicos, aprovado pelo Decreto [Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/lei/18-2008-249977), de 29 de Janeiro.
 
@@ -136,19 +138,19 @@ Dra. Hirondina Machado.
 
 4 - Convidar as seguintes entidades a apresentar proposta neste procedimento de ajuste directo, em conformidade com o n.º 1 do artigo 6.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), conjugado com o n.º 1 do artigo 113.º do Código dos Contratos Públicos:
 
-Sá Machado & Filhos, S. A.
+[nome] & Filhos, S. A.
 
 Vodul - Sociedade Construções Civis, Lda.;
 
-José Gomes Borlido, Lda.;
+[nome], Lda.;
 
 Habitilima, S. A.;
 
 Alfredo & Carvalhido, Lda.
 
-Valentim José Luis & Filhos, S. A.
+[nome] & Filhos, S. A.
 
-Esta deliberação foi tomada por unanimidade estando presente o Presidente e os Vereadores Flora Passos Silva, José Maria Costa, Vítor Lemos, Luís Nobre, Ana Margarida Silva, António Martins e Patrício Rocha.
+Esta deliberação foi tomada por unanimidade estando presente o Presidente e os Vereadores Flora [nome], José Maria Costa, [nome], [nome], [nome], [nome].
 
 22 de Outubro de 2009. - O Vereador, no exercício de funções de Presidente da Câmara, José Maria Costa.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -201,7 +203,7 @@ c) Procuração, quando for caso disso.
 
 2 - No caso de candidatos do regime de mudança de curso provenientes de estabelecimentos de ensino nacionais:
 
-a) Ficha ENES ou documento comprovativo da titularidade das provas especialmente adequadas destinadas a avaliar a capacidade para a frequência do ensino superior dos maiores de 23 anos e respetivo conteúdo programático;
+a) [nome] ou documento comprovativo da titularidade das provas especialmente adequadas destinadas a avaliar a capacidade para a frequência do ensino superior dos maiores de 23 anos e respetivo conteúdo programático;
 
 b) Declaração de matrícula/inscrição no curso/instituição da qual se pretende transferir.
 
@@ -213,7 +215,7 @@ b) Certidão das disciplinas/unidades curriculares efetuadas, correspondentes EC
 
 c) Plano curricular do curso e cargas horárias, devidamente autenticadas pela instituição de origem;
 
-d) Ficha ENES ou documento comprovativo da qualificação académica específica exigida no âmbito do Concurso Especial para Estudantes Internacionais;
+d) [nome] ou documento comprovativo da qualificação académica específica exigida no âmbito do Concurso Especial para Estudantes Internacionais;
 
 e) Documento oficial que comprove que o curso de proveniência é reconhecido como curso superior pela legislação do país em causa;
 

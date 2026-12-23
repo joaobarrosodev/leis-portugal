@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,20 +144,20 @@ Os candidatos poderão acrescentar outros documentos que entendam convenientes.
 
 10 - O júri é constituído pelos seguintes docentes:
 
-Presidente - Maria Arminda da Silva Mendes Carneiro da Costa, professora-coordenadora e directora da Escola Superior de Enfermagem Cidade do Porto.
+Presidente - [nome], professora-coordenadora e directora da Escola Superior de Enfermagem Cidade do Porto.
 
 Vogais efectivos:
 
-Maria Constança Leite Freitas Paul dos Reis Torgal, professora auxiliar do Instituto de Ciências Biomédicas de Abel Salazar.
+[nome], professora auxiliar do Instituto de Ciências Biomédicas de Abel Salazar.
 
-Alzira da Conceição Ferreira Afonso Ourives, professora-coordenadora da Escola Superior de Enfermagem Cidade do Porto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem Cidade do Porto.
 
-Marília Manuela Bessa Teixeira Oliveira Alves, professora-coordenadora da Escola Superior de Enfermagem Cidade do Porto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem Cidade do Porto.
 
 Vogais suplentes:
 
-Maria Fernanda Neves Cardoso, professora-coordenadora da Escola Superior de Enfermagem de São João.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de São João.
 
-Maria Manuela Ferreira Pereira da Silva Martins, professora-coordenadora da Escola Superior de Enfermagem Cidade do Porto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem Cidade do Porto.
 
 14 de Março de 2000. - A Directora, Maria Arminda da Silva Mendes Carneiro da Costa.

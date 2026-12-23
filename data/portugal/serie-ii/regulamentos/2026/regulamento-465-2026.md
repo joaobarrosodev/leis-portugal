@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 A SINTDEI - Sociedade Internacional de Desenvolvimento, Ensino e Investigação, L.da, entidade instituidora do ISAVE - Instituto Superior de Saúde, nos termos do n.º 1 do artigo 45.º-A do Regime Jurídico dos Graus e Diplomas do Ensino Superior (RJGDES), aprovado pelo [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, e sucessivas alterações, procede à publicação do “Regulamento de Creditação de Formação e Experiência Profissional do ISAVE”, anexo ao presente despacho e que dele faz parte integrante. O regulamento foi previamente aprovado pelo Conselho Técnico-Científico a 13 de março de 2026 e homologado pela Presidente do ISAVE a 20 de março de 2026, revogando o anterior, publicado através do Despacho n.º 1290/2024, de 1 de fevereiro de 2024.
 
-20 de março de 2026. - O Gerente, Fausto José Robalo Amaro.
+20 de março de 2026. - O Gerente, [nome].
 
 Regulamento de Creditação de Formação e Experiência Profissional do ISAVE
 

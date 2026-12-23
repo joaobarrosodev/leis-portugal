@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,35 +90,35 @@ validation:
 
 No uso das competências que me foram delegadas pelo Despacho n.º 72/ PCM/2021, de 20 de outubro, em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, torna-se público que, reunidas as condições previstas no artigo 99.º-A do anexo à Lei Geral de Trabalho em Funções Públicas, aditado pelo artigo 270.º da LOE 2017, por despachos do Senhor Presidente da Câmara, datados de 23 e 24 de maio de 2022, de 08 e 22 de junho de 2022 e 5 de julho de 2022, foram autorizadas as consolidações definitivas das mobilidades intercarreiras dos seguintes trabalhadores:
 
-Alberto Silvério Carvalho, consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionado na 2.ª posição, nível 7 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 809,13, com efeitos a 9 de maio de 2022;
+[nome], consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionado na 2.ª posição, nível 7 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 809,13, com efeitos a 9 de maio de 2022;
 
-Ângela Marisa Barreiros Vilaverde, consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionada na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 30 de abril de 2022;
+[nome], consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionada na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 30 de abril de 2022;
 
-Ana Lídia Moreira Santos, consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionada na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 13 de maio de 2022;
+[nome], consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionada na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 13 de maio de 2022;
 
-Fernanda Maria Sousa Moura, consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionada na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 05 de maio de 2022;
+[nome], consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionada na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 05 de maio de 2022;
 
-Fernando Valente Quaresma Teixeira Duarte, consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionado na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 2 de maio de 2022;
+[nome], consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionado na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 2 de maio de 2022;
 
-Iolanda Isabel de Sousa Dias, consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionada na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 09 de maio de 2022;
+[nome], consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionada na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 09 de maio de 2022;
 
-Jorge Manuel Sousa Ferreira, na carreira/categoria de Assistente Técnico, posicionado na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 1 de maio de 2022;
+[nome], na carreira/categoria de Assistente Técnico, posicionado na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 1 de maio de 2022;
 
-José Paulo Santos Baía, na carreira/categoria de Assistente Técnico, posicionado na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 2 de maio de 2022;
+[nome], na carreira/categoria de Assistente Técnico, posicionado na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 2 de maio de 2022;
 
-Manuel António Sousa Barbosa, consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionado na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 14 de maio de 2022;
+[nome], consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionado na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 14 de maio de 2022;
 
-Maria Regina de Abreu Oliveira, consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionada na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 1 de abril de 2022;
+[nome], consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionada na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 1 de abril de 2022;
 
-Paula Cristina Campos Costa, na carreira/categoria de Assistente Técnico, posicionada na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 4 de maio de 2022.
+[nome], na carreira/categoria de Assistente Técnico, posicionada na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 4 de maio de 2022.
 
-Paulo Nuno Ramos Barbosa, consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionado na 2.ª posição, nível 7 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 809,13, com efeitos a 9 de maio de 2022;
+[nome], consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionado na 2.ª posição, nível 7 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 809,13, com efeitos a 9 de maio de 2022;
 
-Rosa Clarinda Moura Santos, consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionada na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 1 de maio de 2022;
+[nome], consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionada na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 1 de maio de 2022;
 
-Sandra Manuela Ribeiro de Oliveira Alves, consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionada na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 2 de maio de 2022;
+[nome], consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionada na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 2 de maio de 2022;
 
-Susana Fernanda Carvalho Pereira Fernandes, consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionada na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 7 de maio de 2022.
+[nome], consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionada na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46, com efeitos a 7 de maio de 2022.
 
 12 de julho de 2022. - A Vereadora, Dr.ª Célia Correia.
 

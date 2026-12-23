@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,71 +88,71 @@ Por despachos da presidente do Instituto Politécnico de Setúbal, proferidos na
 
 De 18/01/2023
 
-Ana Cristina Costa Nunes - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada em regime de acumulação a tempo parcial a 25 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 284,77(euro), correspondente ao escalão 1, índice 100, pelo período 20/01/2023 a 13/04/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada em regime de acumulação a tempo parcial a 25 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 284,77(euro), correspondente ao escalão 1, índice 100, pelo período 20/01/2023 a 13/04/2023.
 
 De 27/01/2023
 
-Ana Cristina Costa Gaspar da Silva Domingos - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada em regime de acumulação a tempo parcial a 40 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 455,63(euro), correspondente ao escalão 1, índice 100, pelo período de 20/02/2023 a 10/08/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada em regime de acumulação a tempo parcial a 40 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 455,63(euro), correspondente ao escalão 1, índice 100, pelo período de 20/02/2023 a 10/08/2023.
 
-Elsa Marisa Alves Sustelo Marianito da Silva Nunes - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de acumulação a tempo parcial a 25 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 520,97(euro), correspondente ao escalão 1, índice 185, pelo período de 20/02/2023 a 10/08/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de acumulação a tempo parcial a 25 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 520,97(euro), correspondente ao escalão 1, índice 185, pelo período de 20/02/2023 a 10/08/2023.
 
 De 01/02/2023
 
-Ana Rute Côrte-Real Martins - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de tempo parcial a 60 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 1.250,33(euro), correspondente ao escalão 1, índice 185, pelo período de 20/02/2023 a 10/08/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de tempo parcial a 60 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 1.250,33(euro), correspondente ao escalão 1, índice 185, pelo período de 20/02/2023 a 10/08/2023.
 
 De 03/02/2023
 
-Fernando Paulo Sebastião Rocha - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professor adjunto convidado, em regime de acumulação a tempo parcial a 45 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 937,74(euro), correspondente ao escalão 1, índice 185, pelo período de 20/02/2023 a 10/08/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professor adjunto convidado, em regime de acumulação a tempo parcial a 45 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 937,74(euro), correspondente ao escalão 1, índice 185, pelo período de 20/02/2023 a 10/08/2023.
 
-Filipe Manuel do Nascimento Silvestre - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado em regime de acumulação a tempo parcial a 30 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 341,73(euro), correspondente ao escalão 1, índice 100, pelo período de 20/02/2023 a 10/08/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado em regime de acumulação a tempo parcial a 30 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 341,73(euro), correspondente ao escalão 1, índice 100, pelo período de 20/02/2023 a 10/08/2023.
 
-Gonçalo Miguel Martins Mareco - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 30 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 341,73(euro), correspondente ao escalão 1, índice 100, pelo período de 20/02/2023 a 10/08/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 30 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 341,73(euro), correspondente ao escalão 1, índice 100, pelo período de 20/02/2023 a 10/08/2023.
 
-Luís Emanuel Mendes Vicente Barbeiro - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado em regime de acumulação a tempo parcial a 45 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 512,59(euro), correspondente ao escalão 1, índice 100, pelo período de 20/02/2023 a 10/08/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado em regime de acumulação a tempo parcial a 45 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 512,59(euro), correspondente ao escalão 1, índice 100, pelo período de 20/02/2023 a 10/08/2023.
 
-Luísa Maria Carvalho Ferreira - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de tempo parcial a 60 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 1.250,33(euro), correspondente ao escalão 1, índice 185, pelo período de 20/02/2023 a 10/08/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de tempo parcial a 60 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 1.250,33(euro), correspondente ao escalão 1, índice 185, pelo período de 20/02/2023 a 10/08/2023.
 
-Nuno Miguel Pinheiro Gonçalves - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado em regime de acumulação a tempo parcial a 25 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 284,77(euro), correspondente ao escalão 1, índice 100, pelo período de 20/02/2023 a 10/08/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado em regime de acumulação a tempo parcial a 25 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 284,77(euro), correspondente ao escalão 1, índice 100, pelo período de 20/02/2023 a 10/08/2023.
 
-Rúben Leonel Rodrigues Esteves - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 10 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 113,91(euro), correspondente ao escalão 1, índice 100, pelo período de 20/02/2023 a 10/08/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 10 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 113,91(euro), correspondente ao escalão 1, índice 100, pelo período de 20/02/2023 a 10/08/2023.
 
-Thomas Behrens - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professor adjunto convidado, em regime de tempo parcial a 30 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 625,16(euro), correspondente ao escalão 1, índice 185, pelo período de 20/02/2023 a 10/08/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professor adjunto convidado, em regime de tempo parcial a 30 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 625,16(euro), correspondente ao escalão 1, índice 185, pelo período de 20/02/2023 a 10/08/2023.
 
 De 06/02/2023
 
-Rita Bebiana Cabral Rito - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada em regime de acumulação a tempo parcial a 25 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 284,77(euro), correspondente ao escalão 1, índice 100, pelo período de 07/02/2023 a 13/04/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada em regime de acumulação a tempo parcial a 25 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 284,77(euro), correspondente ao escalão 1, índice 100, pelo período de 07/02/2023 a 13/04/2023.
 
 De 13/02/2023
 
-Antónia Maria Pratas Fernandes - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada, em regime de tempo parcial a 55 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 626,50 (euro), correspondente ao escalão 1, índice 100, pelo período de 20/02/2023 a 10/08/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada, em regime de tempo parcial a 55 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 626,50 (euro), correspondente ao escalão 1, índice 100, pelo período de 20/02/2023 a 10/08/2023.
 
-Pedro Filipe Morais Araújo Cunha - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professor adjunto convidado, em regime de tempo parcial a 10 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 208,39(euro), correspondente ao escalão 1, índice 185, pelo período de 20/02/2023 a 10/08/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professor adjunto convidado, em regime de tempo parcial a 10 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 208,39(euro), correspondente ao escalão 1, índice 185, pelo período de 20/02/2023 a 10/08/2023.
 
-Danilo José Moniz Ferreira - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 25 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 284,77 (euro), correspondente ao escalão 1, índice 100, pelo período de 20/02/2023 a 10/08/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 25 %, para exercer funções na Escola Superior de Tecnologia de Setúbal deste Instituto Politécnico, com a remuneração mensal de 284,77 (euro), correspondente ao escalão 1, índice 100, pelo período de 20/02/2023 a 10/08/2023.
 
-Rita Baião Roberto - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada em regime de acumulação a tempo parcial a 55 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 626,50(euro), correspondente ao escalão 1, índice 100, pelo período de 20/02/2023 a 10/08/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada em regime de acumulação a tempo parcial a 55 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 626,50(euro), correspondente ao escalão 1, índice 100, pelo período de 20/02/2023 a 10/08/2023.
 
 De 16/02/2023
 
-Ana Sofia Mendes Bordeira Ferreira - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada em regime de acumulação a tempo parcial a 30 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 341,73(euro), correspondente ao escalão 1, índice 100, pelo período de 20/02/2023 a 10/08/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada em regime de acumulação a tempo parcial a 30 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 341,73(euro), correspondente ao escalão 1, índice 100, pelo período de 20/02/2023 a 10/08/2023.
 
-Bianor Antónia da Cruz Valente - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de tempo parcial a 30 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 625,16(euro), correspondente ao escalão 1, índice 185, pelo período de 20/02/2023 a 10/08/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de tempo parcial a 30 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 625,16(euro), correspondente ao escalão 1, índice 185, pelo período de 20/02/2023 a 10/08/2023.
 
-Margarida Maria Amaro Teixeira Rodrigues - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de acumulação a tempo parcial a 30 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 1.115,16(euro), correspondente ao escalão 1, índice 185, pelo período de 20/02/2023 a 10/08/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de acumulação a tempo parcial a 30 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 1.115,16(euro), correspondente ao escalão 1, índice 185, pelo período de 20/02/2023 a 10/08/2023.
 
-Teresa Isabel Matos Pereira - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de acumulação a tempo parcial a 20 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 416,78(euro), correspondente ao escalão 1, índice 185, pelo período de 20/02/2023 a 10/08/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de acumulação a tempo parcial a 20 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 416,78(euro), correspondente ao escalão 1, índice 185, pelo período de 20/02/2023 a 10/08/2023.
 
 De 27/02/2023
 
-Carina Miguel Figueiredo da Cruz Rosa Rodrigues - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de acumulação a tempo parcial a 25 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 520,97(euro), correspondente ao escalão 1, índice 185, pelo período de 01/03/2023 a 10/08/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de acumulação a tempo parcial a 25 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 520,97(euro), correspondente ao escalão 1, índice 185, pelo período de 01/03/2023 a 10/08/2023.
 
 De 28/02/2023
 
-Diogo Rafael Pereira Esteves - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado em regime de acumulação a tempo parcial a 30 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 341,73(euro), correspondente ao escalão 1, índice 100, pelo período de 01/03/2023 a 10/08/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado em regime de acumulação a tempo parcial a 30 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 341,73(euro), correspondente ao escalão 1, índice 100, pelo período de 01/03/2023 a 10/08/2023.
 
 De 06/04/2023
 
-Goreti Maria Lourenço Sousa Nunes - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada em regime de acumulação a tempo parcial a 10 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 113,91(euro), correspondente ao escalão 1, índice 100, pelo período de 10/04/2023 a 10/08/2023.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada em regime de acumulação a tempo parcial a 10 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 113,91(euro), correspondente ao escalão 1, índice 100, pelo período de 10/04/2023 a 10/08/2023.
 
 13 de junho de 2023. - A Administradora, Doutora Lurdes Pedro.
 

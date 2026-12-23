@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:204428646:por
 title: Regulamento n.º 1156/2022
 short_title: null
-summary: Aprova o novo Regulamento Municipal de Atribuição do Prémio Gaspar Fructuoso
+summary: Aprova o novo Regulamento Municipal de Atribuição do Prémio [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,21 +105,21 @@ validation:
 
 # Regulamento n.º 1156/2022
 
-Regulamento Municipal de Atribuição do "Prémio Gaspar Fructuoso"
+Regulamento Municipal de Atribuição do "Prémio [nome]"
 
 Nota Justificativa
 
-O Dr. Gaspar Fructuoso foi e continua a ser uma figura de relevo internacional e de especial relevância para o Município da Ribeira Grande, pelo seu trabalho como narrador da historiografia, da geografia e das ciências naturais dos arquipélagos que constituem a Macaronésia, em particular do Arquipélago dos Açores. A ele é atribuída a maior obra escrita e mais recuada memória atlântica que se conhece, as Saudades da Terra, onde se incluem amplas informações sobre este Concelho.
+O Dr. [nome] foi e continua a ser uma figura de relevo internacional e de especial relevância para o Município da Ribeira Grande, pelo seu trabalho como narrador da historiografia, da geografia e das ciências naturais dos arquipélagos que constituem a Macaronésia, em particular do Arquipélago dos Açores. A ele é atribuída a maior obra escrita e mais recuada memória atlântica que se conhece, as Saudades da Terra, onde se incluem amplas informações sobre este Concelho.
 
-Gaspar Fructuoso nasceu na cidade de Ponta Delgada em 1522 e faleceu em 24 de agosto de 1591, na então vila da Ribeira Grande. Estudou na Universidade de Salamanca, onde completou bacharelato em Teologia e Artes. Paroquiou na Igreja de Nossa Senhora da Estrela, matriz da Ribeira Grande, durante 26 anos, tendo sido confirmado como seu vigário a 20 de maio de 1565 e como seu pregador a 19 de junho do mesmo ano. A julgar pela participação em reuniões da vereação, terá sido na Ribeira Grande, na década de 80 do século XVI que terão sido redigidas, ou pelo menos corrigidas e acrescentadas as Saudades da Terra.
+[nome] nasceu na cidade de Ponta Delgada em 1522 e faleceu em 24 de agosto de 1591, na então vila da Ribeira Grande. Estudou na Universidade de Salamanca, onde completou bacharelato em Teologia e Artes. Paroquiou na Igreja de Nossa Senhora da Estrela, matriz da Ribeira Grande, durante 26 anos, tendo sido confirmado como seu vigário a 20 de maio de 1565 e como seu pregador a 19 de junho do mesmo ano. A julgar pela participação em reuniões da vereação, terá sido na Ribeira Grande, na década de 80 do século XVI que terão sido redigidas, ou pelo menos corrigidas e acrescentadas as Saudades da Terra.
 
-Gaspar Fructuoso foi sempre considerado figura de referência, sendo que a sua obra apresenta uma abordagem de globalização atlântica e evidencia não só um homem letrado, mas um humanista preocupado e atento às maiores novidades literárias e científicas do seu tempo.
+[nome] foi sempre considerado figura de referência, sendo que a sua obra apresenta uma abordagem de globalização atlântica e evidencia não só um homem letrado, mas um humanista preocupado e atento às maiores novidades literárias e científicas do seu tempo.
 
-A atribuição do "Prémio Gaspar Fructuoso" foi objeto do [Regulamento n.º 5/2008](https://diariodarepublica.pt/dr/detalhe/regulamento/5-2008-2267116), de 4 de março de 2008, que sofreu alteração pelo [Regulamento n.º 1131/2016](https://diariodarepublica.pt/dr/detalhe/regulamento/1131-2016-105653085), de 30 de dezembro de 2016, o qual instituiu o prémio de reconhecimento dos autores da melhor investigação, obra literária ou projeto jornalístico, encontrando-se desdobrado em duas categorias: a de Estudante e a Geral.
+A atribuição do "Prémio [nome]" foi objeto do [Regulamento n.º 5/2008](https://diariodarepublica.pt/dr/detalhe/regulamento/5-2008-2267116), de 4 de março de 2008, que sofreu alteração pelo [Regulamento n.º 1131/2016](https://diariodarepublica.pt/dr/detalhe/regulamento/1131-2016-105653085), de 30 de dezembro de 2016, o qual instituiu o prémio de reconhecimento dos autores da melhor investigação, obra literária ou projeto jornalístico, encontrando-se desdobrado em duas categorias: a de Estudante e a Geral.
 
-Neste ano de comemoração do quingentésimo aniversário de Gaspar Fructuoso, torna-se necessário atribuir uma nova formulação ao "Prémio Gaspar Fructuoso", pela publicação de um novo Regulamento, que enfatize as obras de investigação, nas diferentes áreas de estudo científico, alterando as modalidades, finalidades e objetivos de atribuição do prémio, os períodos e termos do procedimento de concurso, bem como aumentando o valor do prémio a atribuir, dando-lhe assim maior relevância e abrangência.
+Neste ano de comemoração do quingentésimo aniversário de [nome], torna-se necessário atribuir uma nova formulação ao "Prémio [nome]", pela publicação de um novo Regulamento, que enfatize as obras de investigação, nas diferentes áreas de estudo científico, alterando as modalidades, finalidades e objetivos de atribuição do prémio, os períodos e termos do procedimento de concurso, bem como aumentando o valor do prémio a atribuir, dando-lhe assim maior relevância e abrangência.
 
-O Município pretende, assim, dinamizar a investigação e a produção literária no e sobre o concelho da Ribeira Grande, como forma de promoção cultural da população concelhia, valorização das obras e estudos literários sobre a Ribeira Grande e contribuição para perpetuar a figura de relevo que Gaspar Fructuoso representa.
+O Município pretende, assim, dinamizar a investigação e a produção literária no e sobre o concelho da Ribeira Grande, como forma de promoção cultural da população concelhia, valorização das obras e estudos literários sobre a Ribeira Grande e contribuição para perpetuar a figura de relevo que [nome] representa.
 
 Assim, é intenção do Município galardoar, em particular, obras de investigação e obras literárias, que contribuam para a valorização, dignificação, engrandecimento e projeção do Concelho, da sua história, cultura e sociologia, bem como as que se revelem um contributo para o conhecimento científico da flora, fauna e geologia local.
 
@@ -125,9 +127,9 @@ Tendo em conta o conjunto de alterações aos objetivos do prémio, às mutaçõ
 
 Nestes termos, deu-se início ao procedimento de participação procedimental do projeto de Regulamento, em conformidade com os fundamentos supra apresentados, para cumprimento do previsto no artigo 98.º, n.º 1 do Código de Procedimento Administrativo. Não foram constituídos interessados no procedimento.
 
-Assim, no uso dos poderes regulamentares conferidos às autarquias locais pelos artigos 112.º e 241.º da Constituição da República Portuguesa e do estabelecido na alínea k), do n.º 1, do artigo 33.º, na alínea g), do n.º 1, do artigo 25.º, e nas alíneas d), e), f) e m) do artigo 23.º do Regime Jurídico das Autarquias Locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua versão em vigor, a Câmara Municipal da Ribeira Grande, em reunião de 13 de outubro e a Assembleia Municipal da Ribeira Grande, em sessão de 24 de novembro, aprovam o Novo Regulamento Municipal de Atribuição do "Prémio Gaspar Fructuoso", com a seguinte redação:
+Assim, no uso dos poderes regulamentares conferidos às autarquias locais pelos artigos 112.º e 241.º da Constituição da República Portuguesa e do estabelecido na alínea k), do n.º 1, do artigo 33.º, na alínea g), do n.º 1, do artigo 25.º, e nas alíneas d), e), f) e m) do artigo 23.º do Regime Jurídico das Autarquias Locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua versão em vigor, a Câmara Municipal da Ribeira Grande, em reunião de 13 de outubro e a Assembleia Municipal da Ribeira Grande, em sessão de 24 de novembro, aprovam o Novo Regulamento Municipal de Atribuição do "Prémio [nome]", com a seguinte redação:
 
-Regulamento Municipal de Atribuição do "Prémio Gaspar Fructuoso"
+Regulamento Municipal de Atribuição do "Prémio [nome]"
 
 ### CAPÍTULO I — Disposição gerais
 
@@ -137,9 +139,9 @@ O presente Regulamento é elaborado nos termos do artigo 112.º e 241.º da Cons
 
 ###### Artigo 2.º — Objeto e Finalidade
 
-1 - A Câmara Municipal da Ribeira Grande instituiu o concurso de atribuição do "Prémio Gaspar Fructuoso", a conceder anualmente, durante as Festas da Cidade.
+1 - A Câmara Municipal da Ribeira Grande instituiu o concurso de atribuição do "Prémio [nome]", a conceder anualmente, durante as Festas da Cidade.
 
-2 - O "Prémio Gaspar Fructuoso" destina-se a galardoar, anualmente, o autor ou autores, da melhor investigação ou obra literária, que possa revestir um contributo para a valorização, dignificação, engrandecimento e projeção da cidade e do concelho da Ribeira Grande.
+2 - O "Prémio [nome]" destina-se a galardoar, anualmente, o autor ou autores, da melhor investigação ou obra literária, que possa revestir um contributo para a valorização, dignificação, engrandecimento e projeção da cidade e do concelho da Ribeira Grande.
 
 3 - O Prémio tem como finalidades:
 
@@ -159,7 +161,7 @@ g) Valorização da ciência e da cultura ribeiragrandenses.
 
 ###### Artigo 3.º — Modalidades
 
-1 - O "Prémio Gaspar Fructuoso", abrange as seguintes modalidades:
+1 - O "Prémio [nome]", abrange as seguintes modalidades:
 
 a) Literatura;
 
@@ -169,11 +171,11 @@ c) Ciências da Natureza e Ciências Exatas;
 
 d) Sociologia, Estudos Sociais e Demografia.
 
-2 - Aquando da abertura de cada edição anual do concurso "Prémio Gaspar Fructuoso", nos termos do disposto no artigo 6.º do presente Regulamento, será anunciada a modalidade ou o tema específico dos trabalhos a premiar.
+2 - Aquando da abertura de cada edição anual do concurso "Prémio [nome]", nos termos do disposto no artigo 6.º do presente Regulamento, será anunciada a modalidade ou o tema específico dos trabalhos a premiar.
 
 ###### Artigo 4.º — Prémio
 
-1 - O "Prémio Gaspar Fructuoso" tem natureza pecuniária, no valor de três mil euros, a atribuir diretamente ao autor premiado.
+1 - O "Prémio [nome]" tem natureza pecuniária, no valor de três mil euros, a atribuir diretamente ao autor premiado.
 
 2 - Às obras literárias, projetos, investigações e divulgações apresentadas, que não sejam premiadas, poderá ser atribuída a distinção de Menção Honrosa, quando o trabalho o justifique, em virtude da sua especial qualidade.
 
@@ -193,7 +195,7 @@ d) Sociologia, Estudos Sociais e Demografia.
 
 ###### Artigo 6.º — Início do Procedimento
 
-1 - Anualmente, o Presidente da Câmara determina a abertura do concurso para a atribuição do "Prémio Gaspar Fructuoso" no ano seguinte, definindo:
+1 - Anualmente, o Presidente da Câmara determina a abertura do concurso para a atribuição do "Prémio [nome]" no ano seguinte, definindo:
 
 a) A modalidade ou a temática prevista dos trabalhos a premiar, prevista no artigo 3.º;
 
@@ -201,7 +203,7 @@ b) A composição do Júri;
 
 c) Data final para entrega do(s) trabalho(s) a concurso;
 
-2 - Após o despacho, emitido nos termos do número precedente, a abertura do concurso de atribuição do "Prémio Gaspar Fructuoso" é anunciada na página eletrónica oficial do Município, sem prejuízo da divulgação em outros meios de comunicação social.
+2 - Após o despacho, emitido nos termos do número precedente, a abertura do concurso de atribuição do "Prémio [nome]" é anunciada na página eletrónica oficial do Município, sem prejuízo da divulgação em outros meios de comunicação social.
 
 ###### Artigo 7.º — Candidatura
 

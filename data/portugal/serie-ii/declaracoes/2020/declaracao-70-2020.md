@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -665,19 +667,19 @@ Plano de Urbanização do Alto do Lumiar (Diário da República n.º 149, de 05 
 
 Plano de Pormenor de Reabilitação Urbana do Campus de Campolide (Diário da República n.º 163, de 26 de agosto de 2014, 2.ª série, [Aviso n.º 9664/2014](https://diariodarepublica.pt/dr/detalhe/aviso/9664-2014-56358182));
 
-Plano de Pormenor do Eixo Luz Benfica (Diário da República n.º 172, de 08 de setembro de 2014, 2.ª série - [Aviso n.º 10067/2014](https://diariodarepublica.pt/dr/detalhe/aviso/10067-2014-56479713));
+Plano de Pormenor do Eixo [nome] (Diário da República n.º 172, de 08 de setembro de 2014, 2.ª série - [Aviso n.º 10067/2014](https://diariodarepublica.pt/dr/detalhe/aviso/10067-2014-56479713));
 
 Plano de Pormenor da Zona Envolvente ao Mercado de Benfica (Diário da República n.º 64, 01 de abril de 2015, 2.ª série - [Aviso n.º 3526/2015](https://diariodarepublica.pt/dr/detalhe/aviso/3526-2015-66896420));
 
-Plano de Pormenor da Pedreira do Alvito (Diário da República n.º 28, de 10 de fevereiro de 2016, 2.ª série - [Aviso n.º 1600/2016](https://diariodarepublica.pt/dr/detalhe/aviso/1600-2016-73474549));
+Plano de Pormenor da [nome] (Diário da República n.º 28, de 10 de fevereiro de 2016, 2.ª série - [Aviso n.º 1600/2016](https://diariodarepublica.pt/dr/detalhe/aviso/1600-2016-73474549));
 
 Plano de Pormenor de Reabilitação Urbana da Madragoa (Diário da República, n.º 125, de 01 de julho de 2016, 2.ª série - [Aviso n.º 8302/2016](https://diariodarepublica.pt/dr/detalhe/aviso/8302-2016-74848575));
 
 Plano de Pormenor 3 - PP3 - Zona Sul, Av. Marechal Gomes da Costa (Diário da República n.º 184, de 22 de setembro de 2017, 2.ª série - [Aviso n.º 11018/2017](https://diariodarepublica.pt/dr/detalhe/aviso/11018-2017-108195835));
 
-Plano de Pormenor do Aterro de Boavista Poente (Diário da República n.º 175, de 11 de setembro de 2018, 2.ª série, [Aviso n.º 13019/2018](https://diariodarepublica.pt/dr/detalhe/aviso/13019-2018-116374448));
+Plano de Pormenor do Aterro de [nome] (Diário da República n.º 175, de 11 de setembro de 2018, 2.ª série, [Aviso n.º 13019/2018](https://diariodarepublica.pt/dr/detalhe/aviso/13019-2018-116374448));
 
-Plano de Pormenor do Casal do Pinto (Diário da República n.º 248, de 26 de dezembro de 2018, 2.ª série - [Aviso n.º 19314/2018](https://diariodarepublica.pt/dr/detalhe/aviso/19314-2018-117484621));
+Plano de Pormenor do [nome] (Diário da República n.º 248, de 26 de dezembro de 2018, 2.ª série - [Aviso n.º 19314/2018](https://diariodarepublica.pt/dr/detalhe/aviso/19314-2018-117484621));
 
 c) Aditada pela transposição do regime consagrado nos Planos, que já se encontravam em vigor e que passaram a estar incluídos no Município de Lisboa, na sequência da entrada em vigor da [Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/lei/56-2012-191865), de 8 de novembro, na atual redação conferida pela [Lei n.º 114/2017](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), de 29 de dezembro, que estabelece o novo limite administrativo do Município de Lisboa e que também integrou áreas anteriormente pertencentes ao Município de Loures, designadamente:
 
@@ -699,7 +701,7 @@ A área do Centro de Saúde da Pontinha altera a categoria de Espaços centrais 
 
 A área do Centro Social e Igreja de S. Lourenço altera a categoria Espaços de uso especial de equipamentos consolidados para Espaços centrais e habitacionais consolidados - Traçado urbano A.
 
-A área da Av. Cidade de Praga, Azinhaga da Cova da Onça, Rua Norte com a Estrada da Pontinha, altera a categoria Espaços verdes de recreio e produção consolidados para Espaços centrais e habitacionais consolidados - Traçado urbano A.
+A área da Av. Cidade de Praga, [nome], Rua Norte com a Estrada da Pontinha, altera a categoria Espaços verdes de recreio e produção consolidados para Espaços centrais e habitacionais consolidados - Traçado urbano A.
 
 A área da Quinta da D. Justa altera a categoria Espaços centrais e residenciais consolidados - Traçado urbano C para Espaços centrais e habitacionais a consolidar.
 
@@ -719,7 +721,7 @@ Deixam de estar integrados os seguintes bens imóveis de interesse municipal e o
 
 11.23 - Palácio dos Condes de Carnide/Largo do Jogo da Bola, 6-12; Largo do Malvar, 2-3; Rua Maria Brown, 2A.
 
-11.36 - Jardim da Luz/Jardim Marechal Teixeira Rebelo, Largo da Luz.
+11.36 - Jardim da Luz/Jardim [nome], Largo da Luz.
 
 11.50 - Alto do Poço/Rua Neves Costa.
 
@@ -737,19 +739,19 @@ São integrados os seguintes bens imóveis de interesse municipal e outros bens 
 
 13.26 - Conjunto de dois edifícios de habitação/Campo das Amoreiras, 22-23 e 24-25.
 
-18.47 - Palacete/Alameda das Linhas de Torres, 6.
+18.47 - Palacete/Alameda [morada].
 
-18.87 - Edifício de habitação, Junta de Freguesia do Lumiar/Estrada da Torre, 19.
+18.87 - Edifício de habitação, Junta de Freguesia do Lumiar/Estrada [morada].
 
-18.88 - Prédio de rendimento/Estrada da Torre, 35.
+18.88 - Prédio de rendimento/Estrada [morada].
 
-18.89 - Edifício de habitação pombalino/Estrada da Torre, 53-59.
+18.89 - Edifício de habitação pombalino/Estrada [morada]-59.
 
-18.90 - Edifício de habitação/Estrada da Torre, 71-73 A.
+18.90 - Edifício de habitação/Estrada [morada]-73 A.
 
-18.91 - Conjunto de duas moradias/Alameda das Linhas de Torres, 78-80 e 82-86.
+18.91 - Conjunto de duas moradias/Alameda [morada]-80 e 82-86.
 
-18.92 - Antiga central telefónica/Alameda das Linhas de Torres, 98.
+18.92 - Antiga central telefónica/Alameda [morada].
 
 18.93 - Azinhaga de Entremuros/Alameda das Linhas de Torres, entre os n.os 20 e 22.
 
@@ -759,9 +761,9 @@ Deixam de estar integrados os seguintes bens imóveis de interesse municipal e o
 
 Plano de Pormenor de Reabilitação Urbana do Campus de Campolide:
 
-A área da Parcela A1, que envolve o Palácio da Justiça (parque de estacionamento entre a Rua Marquês de Fronteira e o Palácio da Justiça e área a sul do Parque de Estacionamento SAMS) - Limite da Área do Corredor Verde de Monsanto, altera a categoria Espaços de uso especial de equipamentos consolidados para Espaços verdes de recreio e produção consolidados.
+A área da Parcela A1, que envolve o Palácio da Justiça (parque de estacionamento entre a Rua Marquês de Fronteira e o Palácio da Justiça e área a sul do Parque de Estacionamento SAMS) - Limite da Área do Corredor Verde [nome], altera a categoria Espaços de uso especial de equipamentos consolidados para Espaços verdes de recreio e produção consolidados.
 
-Plano de Pormenor do Eixo Luz Benfica:
+Plano de Pormenor do Eixo [nome]:
 
 A área do troço sul do nó da Av. Lusíada com a Av. Marechal Teixeira Rebelo, altera a categoria de Espaços verdes de enquadramento a infraestruturas consolidados para Espaços verdes de recreio e produção consolidados.
 
@@ -785,11 +787,11 @@ Plano de Pormenor da Zona Envolvente ao Mercado de Benfica:
 
 São integrados os seguintes bens imóveis de interesse municipal e outros bens culturais imóveis da Carta Municipal do Património Edificado e Paisagístico:
 
-08.21 - B - (Antiga) habitação popular da Quinta da Feiteira, Externato Grão Vasco; Colégio Grão Vasco/Avenida Grão Vasco, 38-44.
+08.21 - B - (Antiga) habitação popular da Quinta da Feiteira, [nome]; Colégio [nome]/Avenida [morada]-44.
 
-08.43 - (Antigo) edifício de habitação unifamiliar/Externato S. Cristóvão, Rua Emília das Neves, 7-7.ª
+08.43 - (Antigo) edifício de habitação unifamiliar/Externato S. Cristóvão, Rua [morada]-7.ª
 
-Plano de Pormenor da Pedreira do Alvito:
+Plano de Pormenor da [nome]:
 
 A área Norte e Nordeste da pedreira altera a categoria de Espaços verdes de recreio e produção consolidados para Espaços centrais e habitacionais a consolidar.
 
@@ -819,25 +821,25 @@ São integrados os seguintes bens imóveis de interesse municipal e outros bens 
 
 33.63 - Estação de Serviço Repsol/Rua dos Argonautas, 1-1D.
 
-Plano de Pormenor do Aterro da Boavista Poente:
+Plano de Pormenor do Aterro da [nome]:
 
-A área localizada a norte da Rua D. Luís I e a frente edificada da Av. D. Carlos I, até à frente urbana da Madragoa, S. Bento e Santa Catarina altera a categoria Espaços centrais e residenciais a consolidar para Espaços centrais e habitacionais consolidados - Traçado urbano A. A área de Espaços centrais e habitacionais a consolidar - POLU, é alterada de acordo com a alteração da categoria acima referida.
+A área localizada a norte da Rua D. Luís I e a frente edificada da Av. D. Carlos I, até à frente urbana da Madragoa, [nome] altera a categoria Espaços centrais e residenciais a consolidar para Espaços centrais e habitacionais consolidados - Traçado urbano A. A área de Espaços centrais e habitacionais a consolidar - POLU, é alterada de acordo com a alteração da categoria acima referida.
 
 A área situada a norte, pela Calçada Marquês de Abrantes, pelo Largo do Conde Barão e pela Rua da Boavista; a sul, pela Avenida 24 de julho; a nascente, pela Rua do Instituto Industrial; a poente, pela Avenida D. Carlos I, onde se representa Nível Arqueológico III, passa a representar-se Área de Nível Arqueológico II.
 
 São integrados os seguintes bens imóveis de interesse municipal e outros bens culturais imóveis da Carta Municipal do Património Edificado e Paisagístico:
 
-49.26 - (Antiga) Fábrica Vulcano e Colares/Largo do Conde Barão, 13-14; Boqueirão do Duro, 32-42; Rua D. Luís I, 28-28B.
+49.26 - (Antiga) Fábrica [nome]/Largo do Conde Barão, 13-14; Boqueirão do Duro, 32-42; Rua D. Luís I, 28-28B.
 
 49.44 - (Antigo) Edifício de escritórios também designado por IADE Criative University, Instituto de Arte, Design e Empresa/Avenida D. Carlos I, 4-4 E.
 
-49.70 - Conjunto arquitetónico - eixo urbano S. Paulo/ Boavista (parte)/Rua do Instituto Industrial, 9; Rua da Boavista, 87-93; Largo do Conde Barão, 1-36; Travessa do Cais do Tojo, 1-25; Calçada do Marquês de Abrantes, 1-27; Avenida. D. Carlos I, 60.
+49.70 - Conjunto arquitetónico - eixo urbano S. Paulo/ Boavista (parte)/Rua do Instituto Industrial, 9; Rua da Boavista, 87-93; Largo do Conde Barão, 1-36; Travessa do Cais do Tojo, 1-25; Calçada do Marquês de Abrantes, 1-27; Avenida. [nome] I, 60.
 
-49.71 - Edifício de habitação plurifamiliar/Largo do Conde Barão, 9-12.
+49.71 - Edifício de habitação plurifamiliar/Largo [morada]-12.
 
-49.72 - Edifício de habitação plurifamiliar/Largo do Conde Barão, 31-36A; Travessa do Cais do Tojo, 10.
+49.72 - Edifício de habitação plurifamiliar/Largo [morada]-36A; Travessa [morada].
 
-Plano de Pormenor do Casal do Pinto:
+Plano de Pormenor do [nome]:
 
 A área da frente urbana da Rua Capitão Roby e da Calçada da Picheleira, altera a categoria de Espaços centrais e residenciais a consolidar para Espaços centrais e habitacionais consolidados - Traçado urbano B.
 
@@ -859,11 +861,11 @@ Plano de Urbanização Carnide Luz (Diário da República n.º 149, de 5 de agos
 
 Plano de Pormenor de Reabilitação Urbana do Campus de Campolide (Diário da República n.º 163, de 26 de agosto de 2014, 2.ª série, [Aviso n.º 9664/2014](https://diariodarepublica.pt/dr/detalhe/aviso/9664-2014-56358182));
 
-Plano de Pormenor do Eixo Luz Benfica (Diário da República n.º 172, de 08 de setembro de 2014, 2.ª série - [Aviso n.º 10067/2014](https://diariodarepublica.pt/dr/detalhe/aviso/10067-2014-56479713));
+Plano de Pormenor do Eixo [nome] (Diário da República n.º 172, de 08 de setembro de 2014, 2.ª série - [Aviso n.º 10067/2014](https://diariodarepublica.pt/dr/detalhe/aviso/10067-2014-56479713));
 
-Plano de Pormenor da Pedreira do Alvito (Diário da República n.º 28, de 10 de fevereiro de 2016, 2.ª série - [Aviso n.º 1600/2016](https://diariodarepublica.pt/dr/detalhe/aviso/1600-2016-73474549));
+Plano de Pormenor da [nome] (Diário da República n.º 28, de 10 de fevereiro de 2016, 2.ª série - [Aviso n.º 1600/2016](https://diariodarepublica.pt/dr/detalhe/aviso/1600-2016-73474549));
 
-Plano de Pormenor do Casal do Pinto (Diário da República n.º 248, de 26 de dezembro de 2018, 2.ª série - [Aviso n.º 19314/2018](https://diariodarepublica.pt/dr/detalhe/aviso/19314-2018-117484621));
+Plano de Pormenor do [nome] (Diário da República n.º 248, de 26 de dezembro de 2018, 2.ª série - [Aviso n.º 19314/2018](https://diariodarepublica.pt/dr/detalhe/aviso/19314-2018-117484621));
 
 b) Descrição das alterações decorrentes da entrada em vigor dos Planos suprarreferidos:
 
@@ -871,23 +873,23 @@ Plano de Urbanização Carnide Luz:
 
 A área da Quinta do Bom Nome deixa de estar representada como Espaços Verdes.
 
-A área da Av. Cidade de Praga, Azinhaga da Cova da Onça, Rua Norte com a Estrada da Pontinha, deixa de estar representada como Espaços verdes.
+A área da Av. Cidade de Praga, [nome], Rua Norte com a Estrada da Pontinha, deixa de estar representada como Espaços verdes.
 
 Plano de Pormenor de Reabilitação Urbana do Campus de Campolide:
 
-A área junto ao limite do Corredor Verde de Monsanto adjacente ao Ministério, estacionamento a poente do plano situado na Rua Marques da Fronteira, passa a estar representada como Espaços verdes.
+A área junto ao limite do Corredor Verde [nome] adjacente ao Ministério, estacionamento a poente do plano situado na Rua Marques da Fronteira, passa a estar representada como Espaços verdes.
 
-Plano de Pormenor do Eixo Luz Benfica:
+Plano de Pormenor do Eixo [nome]:
 
 A área do troço sul do nó da Av. Lusíada com a Av. Marechal Teixeira Rebelo, passa a estar representada como Espaços verdes.
 
 A área a sul da Rua José Marinho e confluência com Rua Santos Lucas deixa de estar representada como Espaços Verdes.
 
-Plano de Pormenor da Pedreira do Alvito:
+Plano de Pormenor da [nome]:
 
 A área Norte e Nordeste da pedreira deixa de estar representada como Espaços verdes.
 
-Plano de Pormenor do Casal do Pinto:
+Plano de Pormenor do [nome]:
 
 A área do Parque da Quinta da Conceição passa a estar representada como Espaços verdes.
 
@@ -925,19 +927,19 @@ b) Plano de Urbanização do Alto do Lumiar (Diário da República n.º 149, de 
 
 c) Plano de Pormenor de Reabilitação Urbana do Campus de Campolide (Diário da República n.º 163, de 26 de agosto de 2014, 2.ª série, [Aviso n.º 9664/2014](https://diariodarepublica.pt/dr/detalhe/aviso/9664-2014-56358182));
 
-d) Plano de Pormenor do Eixo Luz Benfica (Diário da República n.º 172, de 08 de setembro de 2014, 2.ª série - [Aviso n.º 10067/2014](https://diariodarepublica.pt/dr/detalhe/aviso/10067-2014-56479713));
+d) Plano de Pormenor do Eixo [nome] (Diário da República n.º 172, de 08 de setembro de 2014, 2.ª série - [Aviso n.º 10067/2014](https://diariodarepublica.pt/dr/detalhe/aviso/10067-2014-56479713));
 
 e) Plano de Pormenor da Zona Envolvente ao Mercado de Benfica (Diário da República n.º 64, 01 de abril de 2015, 2.ª série - [Aviso n.º 3526/2015](https://diariodarepublica.pt/dr/detalhe/aviso/3526-2015-66896420));
 
-f) Plano de Pormenor da Pedreira do Alvito (Diário da República n.º 28, de 10 de fevereiro de 2016, 2.ª série - [Aviso n.º 1600/2016](https://diariodarepublica.pt/dr/detalhe/aviso/1600-2016-73474549));
+f) Plano de Pormenor da [nome] (Diário da República n.º 28, de 10 de fevereiro de 2016, 2.ª série - [Aviso n.º 1600/2016](https://diariodarepublica.pt/dr/detalhe/aviso/1600-2016-73474549));
 
 g) Plano de Pormenor de Reabilitação Urbana da Madragoa (Diário da República, n.º 125, de 01 de julho de 2016, 2.ª série - [Aviso n.º 8302/2016](https://diariodarepublica.pt/dr/detalhe/aviso/8302-2016-74848575));
 
 h) Plano de Pormenor 3 - PP3 - Zona Sul, Av. Marechal Gomes da Costa (Diário da República n.º 184, de 22 de setembro de 2017, 2.ª série - [Aviso n.º 11018/2017](https://diariodarepublica.pt/dr/detalhe/aviso/11018-2017-108195835));
 
-i) Plano de Pormenor do Aterro de Boavista Poente (Diário da República n.º 175, de 11 de setembro de 2018, 2.ª série, [Aviso n.º 13019/2018](https://diariodarepublica.pt/dr/detalhe/aviso/13019-2018-116374448));
+i) Plano de Pormenor do Aterro de [nome] (Diário da República n.º 175, de 11 de setembro de 2018, 2.ª série, [Aviso n.º 13019/2018](https://diariodarepublica.pt/dr/detalhe/aviso/13019-2018-116374448));
 
-j) Plano de Pormenor do Casal do Pinto (Diário da República n.º 248, de 26 de dezembro de 2018, 2.ª série - [Aviso n.º 19314/2018](https://diariodarepublica.pt/dr/detalhe/aviso/19314-2018-117484621));
+j) Plano de Pormenor do [nome] (Diário da República n.º 248, de 26 de dezembro de 2018, 2.ª série - [Aviso n.º 19314/2018](https://diariodarepublica.pt/dr/detalhe/aviso/19314-2018-117484621));
 
 Na sequência da entrada em vigor da [Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/lei/56-2012-191865), de 8 de novembro, na atual redação conferida pela [Lei n.º 114/2017](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), de 29 de dezembro, que estabelece o novo limite administrativo do Município de Lisboa, é transposto para o PDM de Lisboa o regime consagrado nos seguintes Planos que já se encontravam em vigor à data da alteração aos limites administrativos do Município de Lisboa que integrou áreas anteriormente pertencentes ao Município de Loures:
 
@@ -1303,7 +1305,7 @@ d) Arco Interior;
 
 e) Corredor Verde Oriental (Vales da Zona Oriental);
 
-f) Corredor Verde de Monsanto;
+f) Corredor Verde [nome];
 
 g) Corredor do Vale de Alcântara;
 
@@ -1375,7 +1377,7 @@ c) Subsistema de vales, onde se estabelecem relações visuais com as encostas e
 
 4 - É exigida a realização de estudos de impacte visual que permitam avaliar e estabelecer condicionamentos relativamente a novas construções, ampliações, alterações de coberturas e outras intervenções suscetíveis de prejudicar este sistema, nomeadamente nas situações em que estão em causa infraestruturas da atividade ou exploração portuária, quando não se dispõe de alternativas de localização.
 
-5 - É exigida a realização de estudos de impacte visual com o objetivo de preservar a atual panorâmica a partir do rio e da margem sul relativamente aos seguintes monumentos, praças e edifícios notáveis: Capela de S. Jerónimo, Conjunto Monumental de Belém, Palácio da Ajuda, Capela de S. Amaro, Instituto Superior de Agronomia, Palácio das Necessidades, Igreja da Estrela, Castelo de S. Jorge, Panteão Nacional, Convento de Santos-o-Novo, Convento de Madre de Deus, Sé de Lisboa e Conjunto de S. Vicente de Fora.
+5 - É exigida a realização de estudos de impacte visual com o objetivo de preservar a atual panorâmica a partir do rio e da margem sul relativamente aos seguintes monumentos, praças e edifícios notáveis: [nome], Conjunto Monumental [nome], Palácio da Ajuda, [nome], Instituto Superior de Agronomia, Palácio das Necessidades, Igreja da Estrela, Castelo de S. Jorge, Panteão Nacional, Convento de Santos-o-Novo, Convento de Madre de Deus, Sé de Lisboa e Conjunto de S. Vicente de Fora.
 
 6 - Os planos de urbanização e de pormenor e as unidades de execução estabelecem, quando se justifique em função dos estudos de impacte visual previamente realizados, condicionamentos à altura, implantação e características das construções, de forma a preservar e valorizar o sistema de vistas nas condições constantes do presente artigo.
 
@@ -1619,9 +1621,9 @@ As lojas de referência histórica e/ou artística da Carta Municipal do Patrim�
 
 a) Áreas de Nível Arqueológico I - áreas de valor patrimonial arqueológico consolidado: Área monumentalizada do Castelo de São Jorge, Teatro Romano de Lisboa, Sé Catedral, Termas dos Cássios/Largo da Madalena, Largo da Sé/Largo da Igreja de Santo António da Sé, Troços das Cercas Medievais de Lisboa, Galerias Romanas da Rua da Prata e Núcleo Arqueológico da Rua dos Correeiros, locais com pré-existências já identificadas de inegável valor e potencialidade patrimonial;
 
-b) Áreas de Nível Arqueológico II - áreas de potencial valor arqueológico elevado: Centros Históricos Antigos (área delimitada pela Cerca Fernandina, incluindo a Mouraria, Bairro Alto e Encosta de Santana; Belém; Benfica; Carnide/Luz; Paço do Lumiar/Lumiar; Charneca; Ameixoeira e Chelas), Fábrica Romana de Belém, Arqueossítios de Monsanto (Montes Claros e Vila Pouca), Tapada da Ajuda e Sete Moinhos, locais onde já foram detetados testemunhos arqueológicos e onde se presume a existência de maior densidade e/ou espessura diacrónica de vestígios;
+b) Áreas de Nível Arqueológico II - áreas de potencial valor arqueológico elevado: Centros Históricos Antigos (área delimitada pela [nome], incluindo a Mouraria, Bairro Alto e Encosta de Santana; [nome]; [nome]; Carnide/Luz; [nome]/Lumiar; Charneca; Ameixoeira e Chelas), Fábrica [nome], Arqueossítios de Monsanto (Montes Claros e Vila Pouca), Tapada da Ajuda e Sete Moinhos, locais onde já foram detetados testemunhos arqueológicos e onde se presume a existência de maior densidade e/ou espessura diacrónica de vestígios;
 
-c) Áreas de Nível Arqueológico III - áreas condicionadas de potencial valor arqueológico: Zonas de Expansão Periférica dos Núcleos Históricos, Núcleos Históricos Periféricos (Olivais Velho, Telheiras, Benfica, São Domingos de Benfica, Campolide, Belém, Ajuda, Palma de Baixo e Palma de Cima), Frente Ribeirinha (interface fluvial antigo), Zonas Pré-Industriais e Industriais de Primeira Geração, Estruturas Militares, Eixos Viários Fósseis, Arqueossítios da Pré-História à Época Romana e Aqueduto das Águas Livres, locais onde as informações disponíveis indiciam a existência de vestígios arqueológicos.
+c) Áreas de Nível Arqueológico III - áreas condicionadas de potencial valor arqueológico: Zonas de Expansão Periférica dos Núcleos Históricos, Núcleos Históricos Periféricos (Olivais Velho, Telheiras, Benfica, São Domingos de Benfica, Campolide, Belém, Ajuda, [nome]), Frente Ribeirinha (interface fluvial antigo), Zonas Pré-Industriais e Industriais de Primeira Geração, Estruturas Militares, Eixos Viários Fósseis, Arqueossítios da Pré-História à Época Romana e Aqueduto das Águas Livres, locais onde as informações disponíveis indiciam a existência de vestígios arqueológicos.
 
 2 - Independentemente da zona da cidade em que se inserem, as operações urbanísticas obedecem ao disposto na legislação em matéria de salvaguarda do património arqueológico.
 
@@ -1839,7 +1841,7 @@ d) Quando se trate de pisos térreos confinantes com via pública com acesso ind
 
 a) No bairro do Restelo: Av. das Descobertas, Av. Vasco da Gama, Av. do Restelo e Av. Torre de Belém;
 
-b) No bairro de Santa Cruz (Benfica): Rua da Venezuela;
+b) No bairro de Santa Cruz ([nome]): Rua da Venezuela;
 
 c) No bairro de Alvalade: Av. Gago Coutinho;
 
@@ -1959,7 +1961,7 @@ ii) 0,7 em lote ou parcela com área igual ou superior a 150 m2, sendo sempre pe
 
 a) Logradouros verdes permeáveis a preservar assinalados na Planta de qualificação do espaço urbano;
 
-b) Quintais dos Traçados urbanos A, localizados nas áreas de intervenção do Plano de Urbanização da Avenida da Liberdade e do Plano de Urbanização do Núcleo Histórico de Alfama e da Colina do Castelo, os quais são espaços onde historicamente se processaram formas de agricultura urbana e que, pelo seu valor cultural e paisagístico, devem ser salvaguardados;
+b) Quintais dos Traçados urbanos A, localizados nas áreas de intervenção do Plano de Urbanização da Avenida da Liberdade e do Plano de Urbanização do Núcleo Histórico de [nome], os quais são espaços onde historicamente se processaram formas de agricultura urbana e que, pelo seu valor cultural e paisagístico, devem ser salvaguardados;
 
 c) Restantes logradouros, que já se encontram, em grande medida, total ou parcialmente ocupados ou impermeabilizados, os quais se pretendem requalificar, com aumento de área permeável.
 
@@ -2697,7 +2699,7 @@ c) Programa de execução da rede viária indispensável à estruturação e org
 
 d) Programa de melhoria da qualidade dos espaços públicos de estadia e sociabilização, e dos de elevado valor histórico;
 
-e) Programa de valorização e reabilitação do Eixo Histórico do Paço do Lumiar, das áreas históricas do Lumiar e da Ameixoeira;
+e) Programa de valorização e reabilitação do Eixo Histórico do [nome], das áreas históricas do Lumiar e da Ameixoeira;
 
 f) Projeto Urbano Calçada de Carriche;
 
@@ -2793,7 +2795,7 @@ c) Projeto Urbano Vale Fundão - Matinha - Poço do Bispo;
 
 d) Projeto Urbano Viver Marvila.
 
-UOPG 3 Almirante Reis/Roma
+UOPG 3 [nome]/Roma
 
 1) Bairros abrangidos:
 
@@ -2937,7 +2939,7 @@ a) Programa de reabilitação, ampliação ou construção de equipamentos de n�
 
 b) Programa de intervenção estratégica de reabilitação urbana em conjuntos edificados;
 
-c) Projeto Urbano Quatro Praças/Saldanha-Picoas-José Fontana-Estefânia;
+c) Projeto Urbano Quatro Praças/[nome];
 
 d) Projeto Urbano Avenida da Liberdade;
 
@@ -2947,11 +2949,11 @@ f) Projeto Urbano Sete Rios;
 
 g) Projeto Urbano Praça de Espanha.
 
-UOPG 5 - Benfica
+UOPG 5 - [nome]
 
 1) Bairros abrangidos:
 
-a) Benfica;
+a) [nome];
 
 b) São Domingos de Benfica.
 
@@ -3027,7 +3029,7 @@ UOPG 6 - Graça/Beato
 
 1) Bairros abrangidos:
 
-a) Graça e Penha de França;
+a) [nome];
 
 b) São João;
 
@@ -3179,7 +3181,7 @@ c) Programa de melhoria da qualidade dos espaços públicos de estadia e sociabi
 
 d) Projeto Urbano Colina do Castelo;
 
-e) Projeto Urbano Príncipe Real - Bairro Alto - Bica;
+e) Projeto Urbano [nome] - Bairro Alto - Bica;
 
 f) Projeto Urbano Frente Ribeirinha/Avenida 24 de Julho - Alcântara;
 
@@ -3331,11 +3333,11 @@ b) Programa de requalificação do Vale de Alcântara, com a recuperação da an
 
 c) Programa de reforço da articulação da Zona Ocidental com a A5 e a CRIL;
 
-d) Projeto Urbano Alcântara Mar;
+d) Projeto Urbano [nome];
 
 e) Projeto Urbano Alto do Restelo;
 
-f) Projeto Urbano Ajuda - Belém;
+f) Projeto Urbano Ajuda - [nome];
 
 g) Projeto Urbano Zona Monumental de Belém.
 

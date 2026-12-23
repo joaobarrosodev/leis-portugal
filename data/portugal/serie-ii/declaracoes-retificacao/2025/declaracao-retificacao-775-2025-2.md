@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Para os devidos efeitos se declara que o Aviso n.º 19334/2025/2, publicado no D
 
 Onde se lê:
 
-«Paula Cristina Lima Varela Passarinho - investigadora auxiliar, promovida a investigadora principal, no escalão 1, índice 220, entre o nível 61 e 62, da tabela remuneratória única (TRU).»
+«[nome] - investigadora auxiliar, promovida a investigadora principal, no escalão 1, índice 220, entre o nível 61 e 62, da tabela remuneratória única (TRU).»
 
 deve ler-se:
 
-«Paula Cristina Lima Varela Passarinho - investigadora auxiliar, promovida a investigadora principal, no escalão 1, índice 220, entre o nível 61 e 62, da tabela remuneratória única (TRU), com efeitos a 1 de maio de 2025.»
+«[nome] - investigadora auxiliar, promovida a investigadora principal, no escalão 1, índice 220, entre o nível 61 e 62, da tabela remuneratória única (TRU), com efeitos a 1 de maio de 2025.»
 
 13 de agosto de 2025. - A Presidente do Conselho Diretivo, Teresa Ponce de Leão.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ validation:
 
 # Portaria n.º 380/2004 (2.ª série)
 
-Portaria n.º 380/2004 (2.ª série). - Alteração do estado e situação de armamento de unidades navais - NRP Comandante Hermenegildo Capelo. - Tornando-se necessário alterar o estado de armamento do NRP Comandante Hermenegildo Capelo;
+Portaria n.º 380/2004 (2.ª série). - Alteração do estado e situação de armamento de unidades navais - NRP Comandante [nome]. - Tornando-se necessário alterar o estado de armamento do NRP Comandante [nome];
 
 No uso da competência que me é conferida pelo disposto na alínea a) do n.º 4 do artigo 8.º da [Lei n.º 111/91](https://diariodarepublica.pt/dr/detalhe/lei/111-1991-404104), de 29 de Agosto, e em conformidade com o despacho de 23 de Maio de 1983 do Ministro da Defesa Nacional:
 
-Determino que o NRP Comandante Hermenegildo Capelo passe ao estado de desarmamento a partir de 5 de Abril de 2004.
+Determino que o NRP Comandante [nome] passe ao estado de desarmamento a partir de 5 de Abril de 2004.
 
 29 de Março de 2004. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

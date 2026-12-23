@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,18 +146,18 @@ d) Resultado de entrevista, se julgada necessária.
 
 9 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Doutor António Alberto Monteiro Alves, professor catedrático aposentado do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Presidente - Doutor [nome], professor catedrático aposentado do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
 Vogais efectivos:
 
-Doutor José Nobre de Oliveira Peça, professor associado da Universidade de Évora.
+Doutor [nome], professor associado da Universidade de Évora.
 
-Doutor Francisco Luís Mondragão Rodrigues, professor-coordenador da Escola Superior Agrária de Elvas do Instituto Politécnico de Portalegre.
+Doutor [nome], professor-coordenador da Escola Superior Agrária de Elvas do Instituto Politécnico de Portalegre.
 
 Vogais suplentes:
 
-Doutor José Paulo Pimentel Castro Coelho, professor associado do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Mestre Gonçalo Júdice Pargana Antunes Barradas, presidente do conselho directivo da Escola Superior Agrária de Elvas do Instituto Politécnico de Portalegre.
+Mestre [nome], presidente do conselho directivo da Escola Superior Agrária de Elvas do Instituto Politécnico de Portalegre.
 
 7 de Maio de 2002. - O Presidente, Nuno Manuel Grilo de Oliveira.

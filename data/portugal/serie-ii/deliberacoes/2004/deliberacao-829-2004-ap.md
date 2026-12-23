@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ Deliberação n.º 829/2004 - AP. - Por despacho da vogal executiva do conselho 
 
 Celebrados contratos de trabalho a termo certo, com efeitos à data indicada, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, entre este Centro Hospitalar e as seguintes auxiliares de acção médica:
 
-Ana Teresa Domingos Ferreira - de 11 de Fevereiro a 10 de Maio de 2004.
+[nome] - de 11 de Fevereiro a 10 de Maio de 2004.
 
-Maria Rosa Felicidade Santos - de 6 de Fevereiro a 5 de Maio de 2004.
+[nome] - de 6 de Fevereiro a 5 de Maio de 2004.
 
-Célia Maria Santos Almeida Silva - de 7 de Fevereiro a 6 de Maio de 2004.
+[nome] - de 7 de Fevereiro a 6 de Maio de 2004.
 
-Maria Jesus Marques Lourenço - de 1 de Fevereiro a 30 de Abril de 2004.
+[nome] - de 1 de Fevereiro a 30 de Abril de 2004.
 
-Sandra Isabel Conceição Silva - de 1 de Fevereiro a 30 de Abril de 2004.
+[nome] - de 1 de Fevereiro a 30 de Abril de 2004.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

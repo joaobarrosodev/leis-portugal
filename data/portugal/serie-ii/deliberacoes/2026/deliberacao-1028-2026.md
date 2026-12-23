@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ Nos termos do artigo 10.º do [Decreto-Lei n.º 42/2026](https://diariodarepubli
 
 Decorrente, do mesmo artigo, mantiveram-se em exercício de funções nos cargos de direção intermédia de 1.º grau, os trabalhadores infra elencados, que agora cessam funções:
 
-Vítor Alberto Fernandes Macedo, no cargo de Diretor de Centro do Centro de Emprego de Valongo, com efeitos a 23 de agosto de 2026;
+[nome], no cargo de Diretor de Centro do Centro de Emprego de Valongo, com efeitos a 23 de agosto de 2026;
 
-Manuel Luís Cruz Henriques, no cargo de Diretor-Adjunto de Centro do Centro de Emprego da Maia, com efeitos a 23 de agosto de 2026.
+[nome], no cargo de Diretor-Adjunto de Centro do Centro de Emprego da Maia, com efeitos a 23 de agosto de 2026.
 
 27-08-2026. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

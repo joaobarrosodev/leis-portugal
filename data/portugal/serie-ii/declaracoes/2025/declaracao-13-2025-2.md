@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Revogação parcial da Declaração de utilidade Pública n.º 89/2019, de 10 de
 
 António de Jesus Figueira Mendes, presidente da Câmara Municipal de Grândola, torna público que a Assembleia Municipal de Grândola, em Sessão Ordinária de 16 de dezembro de 2024, aprovou a revogação parcial da Declaração de utilidade Pública n.º 89/2019, de 10 de outubro, relativamente às servidões 2, 3 e 4, com a manutenção apenas da servidão 1 - necessária ao acesso viário do NDTC à aldeia do Carvalhal, conforme segue:
 
-Servidão 1: Direito de servidão de passagem para o acesso viário do NDTC à Estrada Regional n.º 261, que incide sobre o prédio descrito na Conservatória do Registo Predial de Grândola sob o n.º 1066, freguesia de Carvalhal, e inscrito na matriz predial rústica sob o artigo R-5, B1 (parte), Secção B-2 (parte) da freguesia de Melides (prédio serviente), que terá como objeto uma faixa com 108,74 metros de comprimento, por 40,00 metros de largura, com a área total de 4.350,00 m2.
+Servidão 1: Direito de servidão de passagem para o acesso viário do NDTC à Estrada [morada], que incide sobre o prédio descrito na Conservatória do Registo Predial de Grândola sob o n.º [número], freguesia de Carvalhal, e inscrito na matriz predial rústica sob o artigo R-[número], B[número] (parte), Secção B-2 (parte) da freguesia de Melides (prédio serviente), que terá como objeto uma faixa com 108,74 metros de comprimento, por 40,00 metros de largura, com a área total de 4.350,00 m2.
 
 A servidão de passagem consistirá no direito à passagem, a qualquer hora do dia ou da noite, todos os dias do ano, de quaisquer pessoas e/ou veículos, implicando para a proprietária do prédio serviente as restrições legais e regulamentares aplicáveis a este tipo de infraestrutura, bem como no direito de instalação, operação, manutenção e gestão de infraestruturas gerais do NDTC, nos termos definidos no Alvará de Loteamento, nomeadamente de infraestruturas de água, de telecomunicações, de gás, de eletricidade e de saneamento.
 

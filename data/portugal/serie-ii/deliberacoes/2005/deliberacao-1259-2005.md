@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1259/2005
 
-Deliberação n.º 1259/2005. - No uso da faculdade conferida pelo artigo 36.º do Código do Procedimento Administrativo e do artigo 6.º, n.º 4, do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, o conselho de administração, em sessão de 29 de Agosto de 2005, delibera delegar na chefe de repartição do aprovisionamento Natércia Beatriz de Sousa Pina a competência para a prática dos seguintes actos:
+Deliberação n.º 1259/2005. - No uso da faculdade conferida pelo artigo 36.º do Código do Procedimento Administrativo e do artigo 6.º, n.º 4, do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, o conselho de administração, em sessão de 29 de Agosto de 2005, delibera delegar na chefe de repartição do aprovisionamento [nome] a competência para a prática dos seguintes actos:
 
 1) Praticar todos os actos subsequentes à autorização de despesas pela entidade competente, com excepção da celebração de contratos ou aprovação das respectivas minutas;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,18 +90,18 @@ Autorizadas as renovações dos contratos de trabalho a termo certo, pelo perío
 
 Centro de Saúde de Barão do Corvo:
 
-Ana Brígida Borges Silva, técnica de 2.ª classe de saúde ambiental - início em 26 de Setembro de 2001.
+[nome], técnica de 2.ª classe de saúde ambiental - início em 26 de Setembro de 2001.
 
 Centro de Saúde de Campanhã:
 
-Ana Luísa Sousa Mendes, técnica de 2.ª classe de saúde ambiental - início em 23 de Outubro de 2001.
+[nome], técnica de 2.ª classe de saúde ambiental - início em 23 de Outubro de 2001.
 
 Centro de Saúde de Paredes:
 
-Ermelinda Manuela Teixeira Pinheiro, técnica de 2.ª classe de saúde ambiental - início em 12 de Agosto de 2001.
+[nome], técnica de 2.ª classe de saúde ambiental - início em 12 de Agosto de 2001.
 
 Centro de Saúde de Penafiel:
 
-Lígia Celeste Gonçalves Rocha, técnica de 2.ª classe de saúde ambiental - início em 1 de Setembro de 2001.
+[nome], técnica de 2.ª classe de saúde ambiental - início em 1 de Setembro de 2001.
 
 9 de Fevereiro de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

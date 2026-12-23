@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,16 +86,16 @@ validation:
 
 Deliberação n.º 1526/2002. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 10 de Outubro de 2002:
 
-Cristina Maria Leonardo Henriques de Carvalho, assistente administrativa principal, escalão 1, índice 215, do quadro de pessoal do Subgrupo Hospitalar dos Capuchos e Desterro - nomeada, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, na categoria de assistente administrativo principal, escalão 1, índice 215, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa principal, escalão 1, índice 215, do quadro de pessoal do Subgrupo Hospitalar dos Capuchos e Desterro - nomeada, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, na categoria de assistente administrativo principal, escalão 1, índice 215, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
 
-Maria João Faria Pequito Pereira, assistente administrativa principal, escalão 1, índice 215, do quadro de pessoal do Hospital de Santa Maria - nomeada, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, na categoria de assistente administrativo principal, escalão 1, índice 215, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa principal, escalão 1, índice 215, do quadro de pessoal do Hospital de Santa Maria - nomeada, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, na categoria de assistente administrativo principal, escalão 1, índice 215, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
 
-Alexandra Filipe Portugal dos Santos, assistente administrativa principal, escalão 1, índice 215, do quadro de pessoal da Universidade Nova de Lisboa - nomeada, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, na categoria de assistente administrativo principal, escalão 1, índice 215, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa principal, escalão 1, índice 215, do quadro de pessoal da Universidade Nova de Lisboa - nomeada, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, na categoria de assistente administrativo principal, escalão 1, índice 215, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
 
-Alexandra Lídia Viegas Pinheiro, assistente administrativa principal, escalão 1, índice 215, do quadro de pessoal do Subgrupo Hospitalar dos Capuchos e Desterro - nomeada, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, na categoria de assistente administrativo principal, escalão 1, índice 215, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa principal, escalão 1, índice 215, do quadro de pessoal do Subgrupo Hospitalar dos Capuchos e Desterro - nomeada, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, na categoria de assistente administrativo principal, escalão 1, índice 215, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
 
-Maria de Fátima Coelho Amaral da Conceição Simões, assistente administrativa, escalão 1, índice 202, do quadro de pessoal do Ministério da Administração Interna - nomeada, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, na categoria de assistente administrativo principal, escalão 1, índice 215, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa, escalão 1, índice 202, do quadro de pessoal do Ministério da Administração Interna - nomeada, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, na categoria de assistente administrativo principal, escalão 1, índice 215, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
 
-Paula Maria Santos Jesus Pagamim, assistente administrativa, escalão 1, índice 192, do quadro de pessoal da Escola Secundária D. João V, Damaia - nomeada, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, na categoria de assistente administrativo principal, escalão 1, índice 215, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa, escalão 1, índice 192, do quadro de pessoal da Escola Secundária D. João V, Damaia - nomeada, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, na categoria de assistente administrativo principal, escalão 1, índice 215, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
 
 15 de Outubro de 2002. - A Directora de Carreiras e Desenvolvimento, Isabel Rodrigues.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,15 +142,15 @@ Coordenação
 
 1 - A organização e a gestão do programa são da responsabilidade do Departamento de Economia do Instituto Superior de Ciências do Trabalho e da Empresa (ISCTE), sendo a composição da comissão científica do mestrado a seguinte:
 
-Prof. Doutor José Maria Castro Caldas (coordenador).
+Prof. [nome] (coordenador).
 
-Prof. Doutor Francisco Cordovil.
+Prof. [nome].
 
-Prof. Doutor José Manuel Henriques.
+Prof. [nome].
 
-Prof. Doutor Raul Lopes.
+Prof. [nome].
 
-Prof.ª Doutora Isabel Salavisa.
+Prof.ª [nome].
 
 2 - Compete à comissão científica do mestrado:
 

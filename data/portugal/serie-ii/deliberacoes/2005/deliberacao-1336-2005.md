@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1336/2005
 
-Deliberação n.º 1336/2005. - A firma LABESFAL - Laboratórios Almiro, S. A., titular da autorização de introdução no mercado (AIM) do medicamento Cloreto de Sódio Labesfal, Solução Injectável a 50 mg/ml, concedida em 18 de Dezembro de 1992, consubstanciada na autorização com o registo n.º 2157691, requereu ao INFARMED a revogação da mesma, conforme ofício de 15 de Julho de 2005.
+Deliberação n.º 1336/2005. - A firma LABESFAL - [nome], S. A., titular da autorização de introdução no mercado (AIM) do medicamento [nome], Solução Injectável a 50 mg/ml, concedida em 18 de Dezembro de 1992, consubstanciada na autorização com o registo n.º 2157691, requereu ao INFARMED a revogação da mesma, conforme ofício de 15 de Julho de 2005.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento supramencionado e anular o respectivo registo no INFARMED.
 

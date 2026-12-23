@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 818/2004 - AP. - Por deliberação de 3 de Março de 2004 do 
 
 Centro de Saúde de Lousada:
 
-Maria Alice Freire Teixeira - início em 23 de Dezembro de 2003.
+[nome] - início em 23 de Dezembro de 2003.
 
 Centro de Saúde de Penafiel:
 
-Susana Fernanda Magalhães Pereira - início em 10 de Fevereiro de 2003.
+[nome] - início em 10 de Fevereiro de 2003.
 
 Centro de Saúde de Vila do Conde:
 
-Tiago Castro Ribeiro Campos Monteiro - início em 11 de Dezembro de 2003.
+[nome] - início em 11 de Dezembro de 2003.
 
 13 de Abril de 2004. - Pela Coordenadora, a Directora de Serviços, Maria Elisa F. Silva Nata.

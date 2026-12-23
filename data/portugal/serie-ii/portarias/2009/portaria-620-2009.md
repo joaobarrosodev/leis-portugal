@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1752220:por
 title: Portaria n.º 620/2009
 short_title: null
-summary: Concessão de medalha - Dr.ª Filipa Klut
+summary: Concessão de medalha - Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ validation:
 
 # Portaria n.º 620/2009
 
-Louvo a mestre em Direito Filipa de Azevedo Klut Ferreira da Costa Filipe Neves, pela forma extremamente competente e dedicada como, entre 8 de Maio de 2007 e 9 de Fevereiro de 2009, exerceu as funções de adjunta do meu Gabinete.
+Louvo a mestre em Direito [nome], pela forma extremamente competente e dedicada como, entre 8 de Maio de 2007 e 9 de Fevereiro de 2009, exerceu as funções de adjunta do meu Gabinete.
 
-Durante este período, a Dr.ª Filipa Klut demonstrou possuir sólidos conhecimentos da sua área de especialização, aplicados em todas as circunstâncias com inexcedível dedicação e segurança, consubstanciados na competente análise das matérias e na consistência dos pareceres por si emitidos, versando grande diversidade de temas, alguns de reconhecida complexidade jurídica.
+Durante este período, a Dr.ª [nome] demonstrou possuir sólidos conhecimentos da sua área de especialização, aplicados em todas as circunstâncias com inexcedível dedicação e segurança, consubstanciados na competente análise das matérias e na consistência dos pareceres por si emitidos, versando grande diversidade de temas, alguns de reconhecida complexidade jurídica.
 
-O desempenho da Dr.ª Filipa Klut ficará indelevelmente associado a importantes processos legislativos, designadamente na colaboração que prestou aos trabalhos relativos à reforma da Estrutura Superior da Defesa Nacional e das Forças Armadas, evidenciando uma invulgar perspicácia e juízo crítico, decisivos para a qualidade técnica e bom andamento dos projectos de diploma em preparação.
+O desempenho da Dr.ª [nome] ficará indelevelmente associado a importantes processos legislativos, designadamente na colaboração que prestou aos trabalhos relativos à reforma da Estrutura Superior da Defesa Nacional e das Forças Armadas, evidenciando uma invulgar perspicácia e juízo crítico, decisivos para a qualidade técnica e bom andamento dos projectos de diploma em preparação.
 
-O conjunto de qualidades profissionais e pessoais da Dr.ª Filipa Klut revelou-se nas inúmeras ocasiões em que colocou ao serviço do Gabinete toda a sua inteligência e zelo, denotando uma invulgar capacidade de trabalho, espírito de iniciativa e persistência na consecução dos objectivos, a par de uma atitude pessoal sempre construtiva e de grande serenidade.
+O conjunto de qualidades profissionais e pessoais da Dr.ª [nome] revelou-se nas inúmeras ocasiões em que colocou ao serviço do Gabinete toda a sua inteligência e zelo, denotando uma invulgar capacidade de trabalho, espírito de iniciativa e persistência na consecução dos objectivos, a par de uma atitude pessoal sempre construtiva e de grande serenidade.
 
-Dotada de sólidas virtudes de carácter e relevante sentido de serviço público, a actuação da Dr.ª Filipa Klut foi ainda, em todas as circunstâncias, pautada pela correcção, extrema lealdade, discrição, disponibilidade e capacidade de relacionamento interpessoal, características que contribuíram para um bom ambiente de trabalho entre os membros do Gabinete, levando-me a considerar que, mercê das qualidades por si evidenciadas, resultou um trabalho muito profícuo e completo.
+Dotada de sólidas virtudes de carácter e relevante sentido de serviço público, a actuação da Dr.ª [nome] foi ainda, em todas as circunstâncias, pautada pela correcção, extrema lealdade, discrição, disponibilidade e capacidade de relacionamento interpessoal, características que contribuíram para um bom ambiente de trabalho entre os membros do Gabinete, levando-me a considerar que, mercê das qualidades por si evidenciadas, resultou um trabalho muito profícuo e completo.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, atento o disposto no artigo 25.º e no n.º 2 do artigo 27.º do mesmo diploma, concedo a medalha da defesa nacional - 2.ª classe à mestre em Direito Filipa de Azevedo Klut Ferreira da Costa Filipe Neves, porquanto considero que a sua acção contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, atento o disposto no artigo 25.º e no n.º 2 do artigo 27.º do mesmo diploma, concedo a medalha da defesa nacional - 2.ª classe à mestre em Direito [nome], porquanto considero que a sua acção contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
 22 de Abril de 2009. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.
 

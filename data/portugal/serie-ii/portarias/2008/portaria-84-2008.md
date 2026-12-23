@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2712175:por
 title: Portaria n.º 84/2008
 short_title: null
-summary: Promoção ao posto de SAJ do 1SAR SS 043711-F, Manuel Coutinho Carreteiro
+summary: Promoção ao posto de SAJ do 1SAR SS [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,12 +98,12 @@ Quadro de Sargentos SS
 
 Sargento-ajudante:
 
-1SAR SS Q 043711-F Manuel Coutinho Carreteiro - CMA
+1SAR SS Q [número] [nome] - CMA
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do SAJ SS 033341-H Francisco António Lages, verificada em 30DEZ07.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do SAJ SS [número] [nome], verificada em 30DEZ07.
 
 Conta a antiguidade e os efeitos administrativos desde 30DEZ07.
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO, tendo direito a 5 pontos de diferencial ao abrigo da conjugação dos n.os 2, 3 e 4 do mesmo artigo.
 
-3 de Janeiro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+3 de Janeiro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

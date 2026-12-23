@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,17 +116,17 @@ Quadro de Oficiais PILAV
 
 Tenente-coronel:
 
-MAJ PILAV Q 106137 C, Afonso Miguel dos Santos Gaiolas, BA5
+MAJ PILAV Q [número] C, [nome], BA5
 
-MAJ PILAV Q 106169 A, Sérgio Lino de Almeida Estrela, BA6
+MAJ PILAV Q [número] A, [nome], BA6
 
-MAJ PILAV Q 106683 J, João Filipe Vitorino Rosa, BA5
+MAJ PILAV Q [número] J, [nome], BA5
 
-MAJ PILAV Q 106112 H, Alexandre Filipe Marques da Rocha, BA5
+MAJ PILAV Q [número] H, [nome], BA5
 
-MAJ PILAV ADCN 099747 B, Pedro M S Gouveia Pedrosa, NAEWCFC
+MAJ PILAV ADCN [número] B, Pedro M S [nome], NAEWCFC
 
-MAJ PILAV Q 105105 K, Jorge F P Alves de Oliveira Inácio, BA11
+MAJ PILAV Q [número] K, Jorge F P [nome], BA11
 
 2 - As presentes promoções são realizadas ao abrigo do n.º 2 do artigo 6.º da [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, para satisfazerem necessidades de cariz operacional da Força Aérea, nomeadamente de desempenho de funções de comando e chefia em unidades operacionais e para a formação, treino, aprontamento e sustentação operacional, e que são indispensáveis para o cumprimento da missão.
 
@@ -136,6 +138,6 @@ MAJ PILAV Q 105105 K, Jorge F P Alves de Oliveira Inácio, BA11
 
 6 - São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-15 de novembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+15 de novembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207403735

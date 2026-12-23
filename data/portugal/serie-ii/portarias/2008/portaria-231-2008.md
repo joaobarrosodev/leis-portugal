@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1973313:por
 title: Portaria n.º 231/2008
 short_title: null
-summary: Concessão da medalha da defesa nacional de 2.ª classe ao TCOR Cândido António Marques Pais Abrantes
+summary: Concessão da medalha da defesa nacional de 2.ª classe ao TCOR [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 231/2008
 
-Louvo o tenente-coronel do quadro técnico de secretariado (NIM 00197169) Cândido António Marques Pais Abrantes, pela forma dedicada e eficiente como desempenhou, durante cerca de cinco anos, as funções de Director de Serviços da Direcção de Serviços de Administração Financeira e Patrimonial da Secretaria-Geral do Ministério da Defesa Nacional.
+Louvo o tenente-coronel do quadro técnico de secretariado (NIM [número]) [nome], pela forma dedicada e eficiente como desempenhou, durante cerca de cinco anos, as funções de Director de Serviços da Direcção de Serviços de Administração Financeira e Patrimonial da Secretaria-Geral do Ministério da Defesa Nacional.
 
 Dotado de elevadas qualidades pessoais e profissionais, demonstrou no desempenho do seu cargo uma permanente disponibilidade, espírito de missão e sentido de dever, tendo dirigido a Direcção de Serviços de forma competente, criativa e dinâmica.
 
@@ -94,10 +96,10 @@ Oficial muito leal, com vincada personalidade, que alia a frontalidade à persev
 
 Enquanto Chefe da Divisão de Estatística e Análise Financeira da Secretaria-Geral, função desempenhada em acumulação, e na qualidade de representante do Ministério da Defesa Nacional, participou activamente no Conselho Superior de Estatística pautando sempre a sua actuação pela escrupulosa fiabilidade dos dados apresentados e pela defesa da veracidade dos relatórios estatísticos produzidos, conseguindo reconhecimento e respeito dos representantes dos outros organismos.
 
-Como dirigente, o tenente-coronel Cândido Abrantes soube motivar o pessoal sob as suas ordens, civis e militares, para o cumprimento da missão, mantendo um relacionamento irrepreensível, franco e aberto com subordinados e superiores que, a par do reconhecimento das suas qualidades humanas e profissionais o tornam merecedor de estima e respeito generalizados.
+Como dirigente, o tenente-coronel [nome] soube motivar o pessoal sob as suas ordens, civis e militares, para o cumprimento da missão, mantendo um relacionamento irrepreensível, franco e aberto com subordinados e superiores que, a par do reconhecimento das suas qualidades humanas e profissionais o tornam merecedor de estima e respeito generalizados.
 
-Pelo que antecede, pelo elevado nível de desempenho e pelas qualidades técnico-profissionais demonstradas, onde revelou elevada competência, extraordinário desempenho e relevantes qualidades pessoais, considero que o desempenho do tenente-coronel Cândido Abrantes contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelo que antecede, pelo elevado nível de desempenho e pelas qualidades técnico-profissionais demonstradas, onde revelou elevada competência, extraordinário desempenho e relevantes qualidades pessoais, considero que o desempenho do tenente-coronel [nome] contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea b) do n.º 1 do artigo 27.º, todos do [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 2ª classe ao tenente-coronel do quadro técnico de secretariado (NIM 00197169) Cândido António Marques Pais Abrantes.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea b) do n.º 1 do artigo 27.º, todos do [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 2ª classe ao tenente-coronel do quadro técnico de secretariado (NIM [número]) [nome].
 
 4 de Outubro de 2007. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ Assim, nos termos da alínea c) do n.º 1 do artigo 17.º e dos n.º 1 e 2 do ar
 
 3 - Determinar que os encargos financeiros decorrentes da presente portaria são satisfeitos pelas verbas adequadas inscritas no orçamento da Defesa Nacional (OMDN), conforme Declaração de Inscrição Orçamental n.º 13/19 da Direção de Finanças do Exército.
 
-4 - Delegar no Chefe de Estado-Maior do Exército, General José Nunes da Fonseca, com faculdade de subdelegação no Comandante da Logística, Tenente-General João Manuel Lopes Nunes dos Reis, a competência para a prática de todos os atos a realizar no âmbito da presente portaria.
+4 - Delegar no Chefe de Estado-Maior do Exército, General [nome], com faculdade de subdelegação no Comandante da Logística, Tenente-General [nome], a competência para a prática de todos os atos a realizar no âmbito da presente portaria.
 
 5 - Determinar que a presente portaria produz efeitos a partir da data da sua aprovação.
 

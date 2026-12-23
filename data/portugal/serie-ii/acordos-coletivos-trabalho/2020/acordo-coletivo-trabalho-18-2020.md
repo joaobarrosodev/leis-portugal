@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Considerando que o Município de Lagos, empenhado na maior eficácia e eficiênc
 
 Município de Lagos, adiante designado por empregador público ou EP, sendo representado por Hugo Miguel Marreiros Henrique Pereira, na qualidade de Presidente da Câmara Municipal de Lagos.
 
-SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, adiante designado por sindicato, sendo representado por Victor Manuel dos Santos Correia e Pedro Miguel dos Santos Vieira, na qualidade de Secretário Nacional e Secretário Regional, respetivamente, e mandatários.
+SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, adiante designado por sindicato, sendo representado por [nome] e Pedro Miguel dos Santos Vieira, na qualidade de Secretário Nacional e Secretário Regional, respetivamente, e mandatários.
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -512,7 +514,7 @@ Pela Associação Sindical:
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Victor Manuel dos Santos Correia, na qualidade de Secretário Nacional e mandatário.
+[nome], na qualidade de Secretário Nacional e mandatário.
 
 Pedro Miguel dos Santos Vieira, na qualidade de Secretário Regional e mandatário.
 

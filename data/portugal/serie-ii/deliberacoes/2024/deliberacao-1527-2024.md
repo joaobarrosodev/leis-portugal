@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:897217664:por
 title: Deliberação n.º 1527/2024
 short_title: null
-summary: Renova a comissão de serviço do licenciado Miguel Ângelo Romeiro Ferreira, no cargo de chefe de Departamento de Desenvolvimento
-  de Sistemas e Aplicações.
+summary: Renova a comissão de serviço do licenciado [nome], no cargo de chefe de Departamento de Desenvolvimento de Sistemas
+  e Aplicações.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +93,13 @@ validation:
 
 # Deliberação n.º 1527/2024
 
-O Conselho Diretivo do Instituto da Mobilidade e dos Transportes, I. P. (IMT, I. P.) por deliberação 29 de setembro de 2021 designou, em comissão de serviço pelo período de três anos, renovável, no cargo de Chefe de Departamento de Desenvolvimento de Sistemas e Aplicações da Direção de Serviços de Sistemas de Informação, o licenciado Miguel Ângelo Romeiro Ferreira, com efeitos a 1 de novembro de 2021, após concluído o respetivo procedimento concursal e mediante proposta fundamentada do respetivo júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente (EDP), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, cuja designação foi publicada no Diário da República n.º 219/2021, Série II, de 11.11.2021 como [Deliberação n.º 1167/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao/1167-2021-174172710).
+O Conselho Diretivo do Instituto da Mobilidade e dos Transportes, I. P. (IMT, I. P.) por deliberação 29 de setembro de 2021 designou, em comissão de serviço pelo período de três anos, renovável, no cargo de Chefe de Departamento de Desenvolvimento de Sistemas e Aplicações da Direção de Serviços de Sistemas de Informação, o licenciado [nome], com efeitos a 1 de novembro de 2021, após concluído o respetivo procedimento concursal e mediante proposta fundamentada do respetivo júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente (EDP), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, cuja designação foi publicada no Diário da República n.º 219/2021, Série II, de 11.11.2021 como [Deliberação n.º 1167/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao/1167-2021-174172710).
 
 Considerando que, nos termos do EDP a renovação da comissão de serviço dos titulares de cargos de direção intermédia depende da análise circunstanciada do respetivo desempenho e dos resultados obtidos, tendo como referência o processo de avaliação do dirigente cessante, assim como de relatório de demonstração das atividades prosseguidas e dos resultados obtidos,
 
 Considerando que o dirigente em apreço cumpriu o estipulado e apresentou o relatório de demonstração das atividades prosseguidas e resultados obtidos, o qual foi objeto de análise circunstanciada.
 
-Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º do EPD, o Conselho Diretivo por Deliberação IMT-CD/2024/1543 de 30 de outubro de 2024, renova a comissão de serviço do licenciado Miguel Ângelo Romeiro Ferreira, no cargo de Chefe de Departamento de Desenvolvimento de Sistemas e Aplicações, com efeitos a 1 de novembro de 2024.
+Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º do EPD, o Conselho Diretivo por Deliberação IMT-CD/2024/1543 de 30 de outubro de 2024, renova a comissão de serviço do licenciado [nome], no cargo de Chefe de Departamento de Desenvolvimento de Sistemas e Aplicações, com efeitos a 1 de novembro de 2024.
 
 14 de novembro de 2024. - O Presidente do Conselho Diretivo, João Jesus Caetano. - 12 de novembro de 2024. - A Vogal do Conselho Diretivo, Maria da Luz Rodrigues António. - 8 de novembro de 2024. - O Vogal do Conselho Diretivo, Pedro Miguel Guerreiro da Silva.
 

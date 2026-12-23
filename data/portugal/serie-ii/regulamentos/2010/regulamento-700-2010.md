@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -137,13 +139,13 @@ O [Decreto-Lei n.º 289/2003](https://diariodarepublica.pt/dr/detalhe/decreto-le
 
 Nos termos do citado regime legal, a exploração comercial de aeronaves só pode ser efectuada por operadores titulares de uma licença de exploração e de um certificado de operador aéreo emitido pelo Instituto Nacional de Aviação Civil, I. P. (INAC, I. P.), cujo respectivo modelo foi aprovado pela [Portaria n.º 1007/98](https://diariodarepublica.pt/dr/detalhe/portaria/1007-1998-210188), de 30 de Novembro.
 
-O referido modelo nunca foi objecto de revisão, pelo que, desde o ano de 2007 e com o intuito de acolher e uniformizar os procedimentos adoptados internacionalmente, o INAC, I. P. tem vindo a adoptar o formato constante do Joint Aviation Authorities, Administrative and Guidance Material, Section Four: Operations, Part Two: Procedures (JAR-OPS), Appendix Two, JAA Form 100, ainda que com algumas variações.
+O referido modelo nunca foi objecto de revisão, pelo que, desde o ano de 2007 e com o intuito de acolher e uniformizar os procedimentos adoptados internacionalmente, o INAC, I. P. tem vindo a adoptar o formato constante do Joint Aviation Authorities, Administrative and Guidance Material, Section Four: Operations, Part Two: Procedures (JAR-OPS), [nome], JAA Form 100, ainda que com algumas variações.
 
 Ocorre que, o Regulamento (CEE) n.º 3922/91 do Conselho, de 16 de Dezembro de 1991, na redacção que lhe foi introduzida pelo Regulamento (CE) n.º 859/2008 da Comissão, de 20 de Agosto de 2008, veio estabelecer o conteúdo e condições do modelo de certificado de operador aéreo, no apêndice 1 à norma técnica OPS 1.175, Subparte C do Anexo àquele Regulamento, revogando tacitamente o conteúdo do modelo de certificado de operador aéreo aprovado, em anexo, à [Portaria n.º 1007/98](https://diariodarepublica.pt/dr/detalhe/portaria/1007-1998-210188), de 30 de Novembro.
 
 Em 20 de Novembro de 2008, foi introduzida, para vigorar a partir de 1 de Janeiro de 2010, a Emenda 32 à Parte I do Anexo 6 à Convenção sobre a Aviação Civil Internacional, assinada em Chicago, a 7 de Dezembro de 1944, aprovada para ratificação pelo [Decreto-Lei n.º 36158](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36158-1947-414216), de 17 de Fevereiro de 1947, e ratificada por carta de ratificação de 28 de Abril de 1948, que introduz, designadamente, alterações ao modelo de certificado de operador aéreo em uso, as quais devem ser acolhidas pelos Estados Contratantes, nos termos do artigo 37.º da referida Convenção.
 
-O modelo de certificado de operador aéreo agora aprovado procura, assim, acolher os requisitos legalmente estabelecidos no Regulamento (CE) n.º 859/2008 da Comissão, de 20 de Agosto de 2008, e no [Decreto-Lei n.º 289/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2003-445970), de 14 de Novembro, não contendendo com os preceitos exigidos no Joint Aviation Authorities, Administrative and Guidance Material, Section Four: Operations, Part Two: Procedures (JAR-OPS), Appendix Two, JAA Form 100.
+O modelo de certificado de operador aéreo agora aprovado procura, assim, acolher os requisitos legalmente estabelecidos no Regulamento (CE) n.º 859/2008 da Comissão, de 20 de Agosto de 2008, e no [Decreto-Lei n.º 289/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2003-445970), de 14 de Novembro, não contendendo com os preceitos exigidos no Joint Aviation Authorities, Administrative and Guidance Material, Section Four: Operations, Part Two: Procedures (JAR-OPS), [nome], JAA Form 100.
 
 Nesta medida, e em face do exposto, urge adoptar um novo modelo de certificado de operador aéreo que dê cumprimento às novas exigências de forma e de conteúdo.
 
@@ -173,7 +175,7 @@ Especificações da operação
 
 01 - Tipo(s) de Aeronave(s) e Marcas de Nacionalidade e Matrícula:
 
-Aircraft model and Registration Marks
+Aircraft model and [nome]
 
 Inscrever a designação do Grupo de Segurança da Aviação Comercial (Commercial Aviation Safety Team - CAST)/ICAO. A designação do fabricante da aeronave, modelo e série, ou número de série de referência se tiverem sido designadas várias séries. A taxonomia CAST/ICAO está disponível no site http://www.intlaviationstandards.org/.
 
@@ -225,13 +227,13 @@ List the geographical area(s) of authorized operation (by geographical coordinat
 
 LPPC-FIR (Mainland Portugal)
 
-LPPC e LPPO FIR (Mainland Portugal and Madeira and Azores Autonomous Regions)
+LPPC e LPPO FIR (Mainland Portugal and Madeira and [nome])
 
 LPPC FIR (Madeira Autonomous Region)
 
 LPPO FIR (Azores Autonomous Region)
 
-LPPC e LPPO FIR (between Madeira and Azores Autonomous Regions)
+LPPC e LPPO FIR (between Madeira and [nome])
 
 EUR, AFI, NAT, NAM, CAR, SAM, PAC, WORLD WIDE, MID/ASIA, WATRS
 
@@ -255,7 +257,7 @@ D3 - Outras a serem especificadas pelo INAC, I. P. (Other to be specified by INA
 
 05 - Autorizações Especiais/Aprovações Específicas
 
-Special Authorization/Specific Approvals
+Special Authorization/[nome]
 
 Mercadorias perigosas:
 
@@ -281,13 +283,13 @@ Deve ser utilizada uma linha por cada aprovação se tiverem sido emitidas aprov
 
 Códigos:
 
-E1 - Operações CAT II
+E1 - Operações [nome]
 
-E2 - Operações CAT IIIA
+E2 - Operações [nome]
 
-E3 - Operações CAT IIIB
+E3 - Operações [nome]
 
-E4 - Operações CAT IIIC
+E4 - Operações [nome]
 
 E5 - Operações de descolagem abaixo dos mínimos especificados (especificar o(s) tipo(s) de aeronave(s) com o RVR mínimo em cada caso)
 
@@ -303,13 +305,13 @@ One line per approval may be used if different approvals are granted.
 
 Codes:
 
-E1 - CAT II Operations
+E1 - [nome]
 
-E2 - CAT IIIA Operations
+E2 - [nome]
 
-E3 - CAT IIIB Operations
+E3 - [nome]
 
-E4 - CAT IIIC Operations
+E4 - [nome]
 
 E5 - Take-off operations below minima (specifying type(s) of aircraft with the associated RVR minima in each case)
 
@@ -367,7 +369,7 @@ E8 - Operações RNAV
 
 E10 - RNP
 
-Performance-based navigation (PBN): one line is used for each PBN specification authorization (e.g. RNAV, RNAV 10, RNAV 1, RNP 4), with appropriate limitations or conditions listed in the «Specific Approvals» and/or «Remarks» columns.
+Performance-based navigation (PBN): one line is used for each PBN specification authorization (e.g. RNAV, RNAV 10, RNAV 1, RNP 4), with appropriate limitations or conditions listed in the «[nome]» and/or «Remarks» columns.
 
 Limitations, conditions and regulatory basis for operational approval associated with the performance-based navigation specifications (e.g. GNSS, DME/DME/IRU) are listed in the «Remarks» column.
 
@@ -405,14 +407,14 @@ E12 - Helicopter offshore operations
 
 E13 - Sea pilot transfers
 
-E14 - Authorization to provide Cabin Crew Initial Safety Training
+E14 - Authorization to provide [nome]
 
 07 - Continuidade da Aeronavegabilidade
 
-Continuing Airworthiness
+[nome]
 
 Inscrever na coluna «Aprovações específicas» o nome da pessoa/organização responsável pela gestão da continuidade da aeronavegabilidade da aeronave e a regulamentação aplicável aos trabalhos no âmbito do COA ou a uma aprovação específica (por exemplo, o Regulamento (CE) n.º 2042/2003, da Comissão, de 20 de Novembro de 2003, Parte M, Subparte G).
 
-Insert in the «Specific Approvals» column the name of the person/organization responsible for ensuring that the continuing airworthiness of the aircraft is maintained and the regulation that requires the work, i.e. within the AOC regulation or a specific approval (e.g. Commission Regulation (EC) No 2042/2003, of 20 November 2003, Part M, Subpart G).
+Insert in the «[nome]» column the name of the person/organization responsible for ensuring that the continuing airworthiness of the aircraft is maintained and the regulation that requires the work, i.e. within the AOC regulation or a specific approval (e.g. Commission Regulation (EC) No 2042/2003, of 20 November 2003, Part M, Subpart G).
 
 203608123

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ validation:
 
 # Portaria n.º 390/2005 (2.ª série)
 
-Portaria n.º 390/2005 (2.ª série). - Louvo o sargento-chefe TM Vítor Miguel Marques Alves, NIM 02939178, pela forma inteligente, dedicada, competente e eficaz como tem vindo a desempenhar as suas funções no Departamento de Relações Bilaterais, da Direcção-Geral de Política de Defesa Nacional.
+Portaria n.º 390/2005 (2.ª série). - Louvo o sargento-chefe TM [nome], NIM [número], pela forma inteligente, dedicada, competente e eficaz como tem vindo a desempenhar as suas funções no Departamento de Relações Bilaterais, da Direcção-Geral de Política de Defesa Nacional.
 
 Militar muito bem preparado, dominando as línguas francesa e inglesa, qualidades a que junta uma permanente dedicação e disponibilidade para o trabalho, mesmo fora do seu período normal de serviço, tem dado um contributo de grande valor para o desenvolvimento das relações bilaterais de defesa e para a equipa em que se insere.
 
-Responsável pela área das relações públicas e de protocolo naquele Departamento, e dando também o seu apoio a outros órgãos nessa área, o SCH Alves tem revelado uma perfeita capacidade de acompanhamento e organização das diversas actividades que lhe são cometidas, agindo sempre com grande sentido de responsabilidade e iniciativa. Em momentos de escassez de pessoal e de aumento considerável do trabalho do Departamento, soube também dar o seu apoio em áreas que extravasam claramente a sua área de competência, sendo justo relevar o contributo inestimável por si dado ao processo de autorizações de visitas e trabalhos de navios estrangeiros em águas nacionais.
+Responsável pela área das relações públicas e de protocolo naquele Departamento, e dando também o seu apoio a outros órgãos nessa área, o SCH [nome] tem revelado uma perfeita capacidade de acompanhamento e organização das diversas actividades que lhe são cometidas, agindo sempre com grande sentido de responsabilidade e iniciativa. Em momentos de escassez de pessoal e de aumento considerável do trabalho do Departamento, soube também dar o seu apoio em áreas que extravasam claramente a sua área de competência, sendo justo relevar o contributo inestimável por si dado ao processo de autorizações de visitas e trabalhos de navios estrangeiros em águas nacionais.
 
-Dotado de excelentes qualidades profissionais e humanas, evidenciou em todos os seus actos dotes de carácter, espírito de obediência e aptidão para bem servir nas diferentes circunstâncias. Íntegro, correcto, disciplinado e de esmerada educação, o SCH Alves pratica em elevado grau a virtude da lealdade, mostrando-se digno de ocupar postos de maior responsabilidade pela afirmação constante de reconhecida coragem moral, desempenhando as suas funções de uma forma prestigiante para a classe a que pertence e para as Forças Armadas, pelo que me é muito grato classificar os serviços por si prestados como relevantes e distintos.
+Dotado de excelentes qualidades profissionais e humanas, evidenciou em todos os seus actos dotes de carácter, espírito de obediência e aptidão para bem servir nas diferentes circunstâncias. Íntegro, correcto, disciplinado e de esmerada educação, o SCH [nome] pratica em elevado grau a virtude da lealdade, mostrando-se digno de ocupar postos de maior responsabilidade pela afirmação constante de reconhecida coragem moral, desempenhando as suas funções de uma forma prestigiante para a classe a que pertence e para as Forças Armadas, pelo que me é muito grato classificar os serviços por si prestados como relevantes e distintos.
 
-Assim, atento o presente louvor, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 1 do artigo 34.º e dos artigos 13.º e 17.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de serviços distintos, grau cobre, o sargento-chefe, NIM 02939178, Vítor Miguel Marques Aves.
+Assim, atento o presente louvor, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 1 do artigo 34.º e dos artigos 13.º e 17.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de serviços distintos, grau cobre, o sargento-chefe, NIM [número], [nome].
 
 11 de Março de 2005. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

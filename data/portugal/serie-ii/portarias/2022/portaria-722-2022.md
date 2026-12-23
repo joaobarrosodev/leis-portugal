@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:202432801:por
 title: Portaria n.º 722/2022
 short_title: null
-summary: Nomeação do Coronel Carlos Pedro Silvestre Oliveira para o cargo de adido de defesa junto da Embaixada de Portugal
-  em Bissau, República da Guiné-Bissau
+summary: Nomeação do Coronel [nome] para o cargo de adido de defesa junto da Embaixada de Portugal em Bissau, República da
+  Guiné-Bissau
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, nos termos do disposto nos artigos 1.º, 2.º, 3.º, 8.º, 9.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, na sua redação atual, e da [Portaria n.º 780/2015](https://diariodarepublica.pt/dr/detalhe/portaria/780-2015-70510001), de 28 de setembro, e cumprida toda a tramitação legal, o seguinte:
 
-1 - Nomear o 12755091 COR INF Carlos Pedro Silvestre Oliveira para o cargo «121.120.001 - adido de defesa», no Gabinete do Adido de Defesa junto da Embaixada de Portugal em Bissau, República da Guiné-Bissau, acumulando com idênticas funções em Dakar, República do Senegal.
+1 - Nomear o [número] COR INF [nome] para o cargo «121.120.001 - adido de defesa», no Gabinete do Adido de Defesa junto da Embaixada de Portugal em Bissau, República da Guiné-Bissau, acumulando com idênticas funções em Dakar, República do Senegal.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual prorrogação ou antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

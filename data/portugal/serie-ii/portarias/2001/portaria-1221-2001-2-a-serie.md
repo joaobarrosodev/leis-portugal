@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 # Portaria n.º 1221/2001 (2.ª série)
 
-Portaria n.º 1221/2001 (2.ª série). - Louvo o tenente-general PILAV Gerardo José Leal Estevens pela forma notável e competente como desempenhou as funções de inspector-geral da Defesa Nacional.
+Portaria n.º 1221/2001 (2.ª série). - Louvo o tenente-general PILAV [nome] pela forma notável e competente como desempenhou as funções de inspector-geral da Defesa Nacional.
 
 Militar exemplar, dotado de personalidade forte e trato afável, senhor de grande experiência de comando, direcção e chefia, demonstrou no desempenho das suas funções de inspector-geral da Defesa Nacional, as suas já reconhecidas qualidades pessoais, espírito de missão e de bem servir na valiosa, essencial e excelente colaboração que me prestou, no âmbito da função inspectiva.
 
@@ -100,14 +102,14 @@ O alto nível do cumprimento das suas funções foi materializado pela elaboraç
 
 Estes instrumentos, um fecundo e inovador trabalho já por si, tornaram-se extremamente importantes e valiosos por permitirem conduzir a bom termo as várias acções inspectivas que o inspector-geral e os seus directos colaboradores desenvolveram junto das Forças Armadas e dos órgãos e serviços centrais do Ministério da Defesa Nacional.
 
-Através da sua actividade de direcção, o tenente-general Estevens guindou a IGDN ao seu actual estado de desenvolvimento e de actuação, para a qual contribuiu uma visão prospectiva da actividade de inspecção e, mérito da sua acção de liderança, a criação, renovação e manutenção de uma equipa de trabalho que sempre se pautou por um bom desempenho e pela defesa do interesse nacional.
+Através da sua actividade de direcção, o tenente-general [nome] guindou a IGDN ao seu actual estado de desenvolvimento e de actuação, para a qual contribuiu uma visão prospectiva da actividade de inspecção e, mérito da sua acção de liderança, a criação, renovação e manutenção de uma equipa de trabalho que sempre se pautou por um bom desempenho e pela defesa do interesse nacional.
 
-Mas a actividade do tenente-general Estevens não ficou acantonada no interior do Ministério, sendo de extraordinário realce a sua participação no conselho coordenador do Sistema de Controlo Interno da Administração Interna do Estado. A habilidade e o tacto demonstrados nesta área da sua actividade granjearam-lhe o respeito dos seus pares, responsáveis pelos serviços homólogos dos demais departamentos ministeriais.
+Mas a actividade do tenente-general [nome] não ficou acantonada no interior do Ministério, sendo de extraordinário realce a sua participação no conselho coordenador do Sistema de Controlo Interno da Administração Interna do Estado. A habilidade e o tacto demonstrados nesta área da sua actividade granjearam-lhe o respeito dos seus pares, responsáveis pelos serviços homólogos dos demais departamentos ministeriais.
 
-Por tudo isso, considero de inteira justiça realçar publicamente os serviços prestados pelo tenente-general Geraldo José Leal Estevens como inspector-geral da Defesa Nacional e classificá-los como extraordinários, relevantes e distintos, que dão honra e lustre às Forças Armadas, à Defesa Nacional e ao País.
+Por tudo isso, considero de inteira justiça realçar publicamente os serviços prestados pelo tenente-general [nome] como inspector-geral da Defesa Nacional e classificá-los como extraordinários, relevantes e distintos, que dão honra e lustre às Forças Armadas, à Defesa Nacional e ao País.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.ºº 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o tenente-general PILAV Geraldo José Leal Estevens.
+Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.ºº 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o tenente-general PILAV [nome].
 
 2 de Julho de 2001. - O Ministro da Defesa Nacional, Júlio de Lemos Castro Caldas.

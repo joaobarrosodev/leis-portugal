@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:70170162:por
 title: Regulamento n.º 604/2015
 short_title: null
-summary: Regulamento dos Cursos Técnicos Superiores Profissionais da Escola Superior de Educação de Paula Frassinetti
+summary: Regulamento dos Cursos Técnicos Superiores Profissionais da Escola Superior de Educação de [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ validation:
 
 # Regulamento n.º 604/2015
 
-Regulamento dos Cursos Técnicos Superiores Profissionais da Escola Superior de Educação de Paula Frassinetti
+Regulamento dos Cursos Técnicos Superiores Profissionais da Escola Superior de Educação de [nome]
 
-A Província Portuguesa do Instituto das Irmãs de Santa Doroteia - PPIISD -, entidade instituidora da Escola Superior de Educação de Paula Frassinetti - ESEPF -, procede nos termos do [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937), de 18 de março, à publicação do Regulamento dos Cursos Técnicos Superiores Profissionais, aprovado pelo órgão legal e estatutariamente competente em 10 de dezembro de 2014.
+A Província Portuguesa do Instituto das Irmãs de Santa Doroteia - PPIISD -, entidade instituidora da Escola Superior de Educação de [nome] - ESEPF -, procede nos termos do [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937), de 18 de março, à publicação do Regulamento dos Cursos Técnicos Superiores Profissionais, aprovado pelo órgão legal e estatutariamente competente em 10 de dezembro de 2014.
 
-1 de julho de 2015. - A Provincial da PPIISD, Irmã Maria Lúcia Ferreira Soares.
+1 de julho de 2015. - A Provincial da PPIISD, [nome].
 
 Regulamento dos Cursos Técnicos Superiores Profissionais
 
@@ -112,7 +114,7 @@ O presente Regulamento visa dar cumprimento ao estabelecido pelo [Decreto-Lei n.
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento aplica-se aos ciclos de estudos superiores denominados de Cursos Técnicos Superiores Profissionais, a serem ministrados na Escola Superior de Educação de Paula Frassinetti, adiante designada como ESEPF.
+O presente Regulamento aplica-se aos ciclos de estudos superiores denominados de Cursos Técnicos Superiores Profissionais, a serem ministrados na Escola Superior de Educação de [nome], adiante designada como ESEPF.
 
 ###### Artigo 2.º — Conceito
 
@@ -158,13 +160,13 @@ c) Desenvolver no diplomado a capacidade de gestão e supervisão, em contextos 
 
 ###### Artigo 5.º — Condições de acesso
 
-1 - Seguindo o estipulado pelo [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937), de 18 de março, especialmente os Artigos 9.º, 10.º e 11.º, podem candidatar-se ao acesso aos Cursos Técnicos Superiores Profissionais autorizados na Escola Superior de Educação de Paula Frassinetti:
+1 - Seguindo o estipulado pelo [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937), de 18 de março, especialmente os Artigos 9.º, 10.º e 11.º, podem candidatar-se ao acesso aos Cursos Técnicos Superiores Profissionais autorizados na Escola Superior de Educação de [nome]:
 
 a) Os titulares de um curso de ensino secundário ou de habilitação legalmente equivalente;
 
 b) Os que tenham sido aprovados nas provas especialmente adequadas destinadas a avaliar a capacidade para a frequência do ensino superior dos maiores de 23 anos, realizadas para o curso em causa, nos termos do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de março.
 
-2 - Podem ainda candidatar-se ao acesso aos Cursos Técnicos Superiores Profissionais os estudantes que, tendo obtido aprovação em todas as disciplinas dos 10.º e 11.º anos de um curso de ensino secundário, ou de habilitação legalmente equivalente, e não tendo concluído o curso de ensino secundário, sejam considerados aptos através de prova de avaliação de capacidade a realizar pela Escola Superior de Educação de Paula Frassinetti nos termos previstos no Artigo 10.º [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937), de 18 de março.
+2 - Podem ainda candidatar-se ao acesso aos Cursos Técnicos Superiores Profissionais os estudantes que, tendo obtido aprovação em todas as disciplinas dos 10.º e 11.º anos de um curso de ensino secundário, ou de habilitação legalmente equivalente, e não tendo concluído o curso de ensino secundário, sejam considerados aptos através de prova de avaliação de capacidade a realizar pela Escola Superior de Educação de [nome] nos termos previstos no Artigo 10.º [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937), de 18 de março.
 
 3 - Podem igualmente candidatar-se ao acesso aos Cursos Técnicos Superiores Profissionais os titulares de um diploma de especialização tecnológica, de um diploma de técnico superior profissional ou de um grau de ensino superior, que pretendam a sua requalificação profissional.
 

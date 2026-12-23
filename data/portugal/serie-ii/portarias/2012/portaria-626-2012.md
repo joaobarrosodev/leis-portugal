@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ validation:
 
 # Portaria n.º 626/2012
 
-Manda o Chefe do Estado-Maior da Armada, graduar no posto de aspirante a oficial, o cadete do curso "Padre Fernando Oliveira" que concluiu com aproveitamento o 4.º ano da Escola Naval, a contar de 10 de setembro de 2012, nos termos do n.º 1 do artigo 198.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141) de 28 de agosto de 1986.
+Manda o Chefe do Estado-Maior da Armada, graduar no posto de aspirante a oficial, o cadete do curso "[nome]" que concluiu com aproveitamento o 4.º ano da Escola Naval, a contar de 10 de setembro de 2012, nos termos do n.º 1 do artigo 198.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141) de 28 de agosto de 1986.
 
 Marinha:
 
-9335805, Joana Raquel Henriques Fernandes.
+[número], [nome].
 
 Este cadete uma vez graduado, será colocada na escala de antiguidade do seu posto e classe, produzindo a graduação efeitos remuneratórios no dia seguinte ao da publicação do presente Despacho, nos termos do n.º 1 e n.º 3 do artigo 20.º-A, da [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), de 30 de dezembro, aditado pela [Lei n.º 20/2012](https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023), de 14 de maio, ficando na primeira posição da estrutura remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

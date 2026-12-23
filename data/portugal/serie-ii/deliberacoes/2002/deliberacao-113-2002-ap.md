@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 113/2002 - AP. - Por deliberação do conselho de administração de 5 de Dezembro de 2001:
 
-Adriana Maria Pinto Soares Ribeiro, técnica de 1.ª classe - nomeada técnica principal da área de neurofisiografia, escalão 1, índice 155, do quadro de pessoal deste Hospital, precedendo concurso, ficando exonerada da situação anterior com efeitos à data da publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica de 1.ª classe - nomeada técnica principal da área de neurofisiografia, escalão 1, índice 155, do quadro de pessoal deste Hospital, precedendo concurso, ficando exonerada da situação anterior com efeitos à data da publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 6 de Dezembro de 2001. - A Administradora-Delegada, Maria Regina Vieira.

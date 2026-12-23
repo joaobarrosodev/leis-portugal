@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,29 +115,29 @@ Deve ler-se:
 
 5 - As falsas declarações apresentadas pelos candidatos nos requerimentos ou nos curricula são puníveis nos termos da lei penal e constituem infracção disciplinar.
 
-6 - A lista de classificação final será publicitada em Diário da República 2.ª série e afixada no placard existente nos edifícios da ARSLVT.I. P., sita na Avenida Estados Unidos da América N.º 75 e 77, em Lisboa.
+6 - A lista de classificação final será publicitada em Diário da República 2.ª série e afixada no placard existente nos edifícios da ARSLVT.I. P., sita na Avenida [morada] e 77, em Lisboa.
 
 7 - Composição do Júri:
 
 Presidente:
 
-Fernando Vasco Silva Marques - Chefe de Serviço de Saúde Pública - Departamento de Saúde Publica da ARSLVT.I. P.
+[nome] - Chefe de Serviço de Saúde Pública - Departamento de Saúde Publica da ARSLVT.I. P.
 
 Vogais efectivos:
 
-Luís Ferreira Marquês - Chefe de Serviço de Saúde Pública; - Centro de Saúde de Almada;
+[nome] - Chefe de Serviço de Saúde Pública; - Centro de Saúde de Almada;
 
-Celeste Lopes Gonçalves - Chefe de Serviço de Saúde Pública - Centro de Saúde do Seixal
+[nome] - Chefe de Serviço de Saúde Pública - Centro de Saúde do Seixal
 
-José Joaquim Monteiro Júnior - Chefe de Serviço de Saúde Pública - Centro de Saúde da Ajuda;
+[nome] - Chefe de Serviço de Saúde Pública - Centro de Saúde da Ajuda;
 
-Ana Paula Brigham Silva Ramalho Correia - Chefe de Serviço de Saúde Pública - Centro de Salvaterra de Magos;
+[nome] - Chefe de Serviço de Saúde Pública - Centro de Salvaterra de Magos;
 
 Vogais suplentes:
 
-José Armando Marques Neves - Chefe de Serviço de Saúde Pública - ACES de Viseu
+[nome] - Chefe de Serviço de Saúde Pública - ACES de Viseu
 
-Rui Manuel Domingues Calado - Chefe de Serviço de Saúde Pública - ACES do Zêzere, Centro de Saúde de Constância.
+[nome] - Chefe de Serviço de Saúde Pública - ACES do Zêzere, Centro de Saúde de Constância.
 
 Nas ausências ou impedimentos do presidente do júri, este será substituído pelo 1.º Vogal efectivo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 783/2001
 
-Deliberação n.º 783/2001. - Considerando que a sociedade LABESFAL - Laboratórios Almiro, S. A., é titular da autorização de introdução no mercado do medicamento Cefapor 1000 mg, Ceftriaxona solução injectável, 10 ml, consubstanciada na autorização com o registo n.º 2675999;
+Deliberação n.º 783/2001. - Considerando que a sociedade LABESFAL - [nome], S. A., é titular da autorização de introdução no mercado do medicamento Cefapor 1000 mg, Ceftriaxona solução injectável, 10 ml, consubstanciada na autorização com o registo n.º 2675999;
 
 Considerando que o INFARMED recebeu um alerta de um hospital sito na cidade de Lisboa comunicando que tinha detectado a presença de vidros no interior de um frasco do lote C 3259 de Cefapor 1000 mg, Ceftriaxona, solução injectável, 10 ml, validade Outubro de 2002;
 
@@ -100,6 +102,6 @@ Considerando que, em face do exposto, se conclui que o produto apresenta risco p
 
 O conselho de administração do INFARMED, ao abrigo das disposições conjugadas dos artigos 15.º, n.º 1, alínea a), 11.º, n.º 1, alínea e), e 15.º, n.º 6, todos do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, com as alterações introduzidas pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, e do n.º 3.1 do despacho n.º 6099/2000, de 8 de Fevereiro, do Secretário de Estado da Saúde, publicado no Diário da República, 2.ª série, n.º 65, de 17 de Março de 2000, delibera ordenar a retirada imediata do mercado do lote C3259 de Cefapor 1000 mg, Ceftriaxona, solução injectável, 10 ml, validade Outubro de 2002.
 
-A presente deliberação deve ser notificada à sociedade Labesfal - Laboratórios Almiro, S. A.
+A presente deliberação deve ser notificada à sociedade Labesfal - [nome], S. A.
 
 28 de Março de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - C. Laranjeira Henriques, vogal - Emília Alves, vogal.

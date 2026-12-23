@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 1646/2003. - Por deliberação do conselho de administração do Hospital de Santa Marta, S. A., de 30 de Julho de 2003, foram autorizadas as prorrogações do regime de horário acrescido (quarenta e duas horas semanais) aos enfermeiros do quadro deste Hospital abaixo indicados, pelo prazo de 90 dias, a partir das datas adiante indicadas:
 
-Maria Clara Silva de Oliveira Vital - 21 de Agosto de 2003.
+[nome] - 21 de Agosto de 2003.
 
-Mário Alberto Matos Duque - 1 de Setembro de 2003.
+[nome] - 1 de Setembro de 2003.
 
-Maria da Graça Quaresma Pessoa - 1 de Setembro de 2003.
+[nome] - 1 de Setembro de 2003.
 
-Armandina Carmo Antunes Lopes - 10 de Setembro de 2003.
+[nome] - 10 de Setembro de 2003.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

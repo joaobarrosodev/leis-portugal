@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:165797107:por
 title: Regulamento n.º 581/2021
 short_title: null
-summary: Regulamento do Estudante-Atleta do Ensino Superior da Escola Superior de Saúde Egas Moniz
+summary: Regulamento do Estudante-Atleta do Ensino Superior da Escola Superior de Saúde [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Regulamento n.º 581/2021
 
-A Egas Moniz - Cooperativa de Ensino Superior, CRL., entidade instituidora da Escola Superior de Saúde Egas Moniz (ESSEM), torna público o Regulamento do Estudante-Atleta do Ensino Superior na ESSEM, após aprovação pelos seus órgãos competentes.
+A Egas Moniz - Cooperativa de Ensino Superior, CRL., entidade instituidora da Escola Superior de Saúde [nome] (ESSEM), torna público o Regulamento do Estudante-Atleta do Ensino Superior na ESSEM, após aprovação pelos seus órgãos competentes.
 
 17 de junho de 2021. - O Presidente da Direção, José João Baltazar Mendes.
 
@@ -108,7 +110,7 @@ Regulamento do Estudante-Atleta do Ensino Superior
 
 ###### Artigo 1.º — Objeto
 
-Este Regulamento define o Estatuto do Estudante-Atleta da Escola Superior de Saúde Egas Moniz (ESSEM), de acordo com o previsto no [Decreto-Lei n.º 55/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2019-122157759), de 24 de abril, definindo os requisitos de elegibilidade, direitos e deveres do estudante-atleta.
+Este Regulamento define o Estatuto do Estudante-Atleta da Escola Superior de Saúde [nome] (ESSEM), de acordo com o previsto no [Decreto-Lei n.º 55/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2019-122157759), de 24 de abril, definindo os requisitos de elegibilidade, direitos e deveres do estudante-atleta.
 
 ###### Artigo 2.º — Âmbito de Aplicação
 
@@ -216,7 +218,7 @@ d) Outros motivos de manifesta força maior, sem prejuízo de expressa comprova�
 
 ###### Artigo 9.º — Procedimentos de requerimento de atribuição ou renovação do Estatuto
 
-1 - O pedido de atribuição ou renovação do Estatuto de Estudante-Atleta depende de requerimento entregue pelo estudante, acompanhado dos respetivos comprovativos, através do e-mail estatutos@egasmoniz.edu.pt, até dia 30 de setembro de cada ano. No caso dos estudantes que ingressam pela 1.ª vez na ESSEM após esta data, esse requerimento deve ser entregue até ao limite de dez (10) dias úteis após o ato da matrícula.
+1 - O pedido de atribuição ou renovação do Estatuto de Estudante-Atleta depende de requerimento entregue pelo estudante, acompanhado dos respetivos comprovativos, através do e-mail [número], até dia 30 de setembro de cada ano. No caso dos estudantes que ingressam pela 1.ª vez na ESSEM após esta data, esse requerimento deve ser entregue até ao limite de dez (10) dias úteis após o ato da matrícula.
 
 2 - O requerimento deve ser acompanhado dos seguintes documentos:
 

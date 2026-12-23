@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 261/2000
 
-Deliberação n.º 261/2000. - 1 - Nos termos do artigo 35.º do Código do Procedimento Administrativo e do n.º 3 do artigo 6.º do [Decreto-Lei n.º 96/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-1992-523408), de 23 de Maio, o conselho directivo do Centro Nacional de Pensões delibera delegar nos chefes de repartição da Direcção de Serviços de Benefícios Diferidos III, Aquilino Ribeiro das Dores, Maria Helena do Rosário Braga Neiva Rosa, Odete dos Anjos Martins Bicheiro Rainho Saraiva e Maria Rosa Gomes Vieira Costa Caetano, esta em regime de substituição, os seguintes poderes:
+Deliberação n.º 261/2000. - 1 - Nos termos do artigo 35.º do Código do Procedimento Administrativo e do n.º 3 do artigo 6.º do [Decreto-Lei n.º 96/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-1992-523408), de 23 de Maio, o conselho directivo do Centro Nacional de Pensões delibera delegar nos chefes de repartição da Direcção de Serviços de Benefícios Diferidos III, Aquilino Ribeiro das Dores, [nome], [nome], esta em regime de substituição, os seguintes poderes:
 
 1.1 - Despachar os pedidos de concessão de prestações de segurança social que se insiram na área de actuação das respectivos repartições, podendo subdelegar nos chefes de secção;
 

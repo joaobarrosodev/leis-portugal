@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Contrato de trabalho em funções públicas por tempo indeterminado
 
-Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, na sequência de procedimento concursal comum, para um posto de trabalho na carreira/categoria de Assistente Técnico, aberto por aviso n.º 24556/2023 publicado no Diário da República, 2.ª série, n.º 241 de 15 de dezembro de 2023, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, nos termos da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, com início de funções em 2023/06/03, com a trabalhadora, Vânia Isabel Trindade Sabóia com a remuneração mensal ilíquida no valor de € 922,47; correspondente à 1.ª posição remuneratória da respetiva categoria e 7.º nível remuneratório da Tabela Remuneratória Única;
+Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, na sequência de procedimento concursal comum, para um posto de trabalho na carreira/categoria de Assistente Técnico, aberto por aviso n.º 24556/2023 publicado no Diário da República, 2.ª série, n.º 241 de 15 de dezembro de 2023, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, nos termos da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, com início de funções em 2023/06/03, com a trabalhadora, [nome] com a remuneração mensal ilíquida no valor de € 922,47; correspondente à 1.ª posição remuneratória da respetiva categoria e 7.º nível remuneratório da Tabela Remuneratória Única;
 
 A trabalhadora está sujeita a período experimental, nos termos constantes das disposições combinadas dos artigos 49 a 51 da LTFP e da cláusula 20.ª do [Acordo Coletivo de Trabalho n.º 85/2016](https://diariodarepublica.pt/dr/detalhe/acordo-coletivo-trabalho/85-2016-73203076).
 

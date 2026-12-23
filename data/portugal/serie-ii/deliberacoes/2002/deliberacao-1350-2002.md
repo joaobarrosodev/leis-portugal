@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Deliberação n.º 1350/2002. - No âmbito das competências previstas na alíne
 
 O texto referido no número anterior considera-se, para todos os efeitos legais, como fazendo parte integrante da presente deliberação e produz efeitos na candidatura à matrícula e inscrição no ensino superior a partir do ano lectivo de 2003-2004, inclusive.
 
-29 de Julho de 2002. - O Presidentes da Comissão, Virgílio Meira Soares.
+29 de Julho de 2002. - O Presidentes da Comissão, [nome].
 
 ## ANEXO
 

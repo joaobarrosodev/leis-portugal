@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,12 +142,12 @@ g) Certificado de habilitações académicas.
 
 12 - O júri terá a constituição que a seguir se refere, sendo o presidente substituído, nas suas faltas e ou impedimentos, pelo 1.º vogal:
 
-Presidente - Prof. Doutor Vítor Manuel Bairrada Murtinho, professor auxiliar da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Presidente - Prof. [nome], professor auxiliar da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
 Vogais:
 
-Mestre Fernando Manuel Raposo, professor-adjunto da Escola Superior de Artes Aplicadas do Instituto Politécnico de Castelo Branco.
+Mestre [nome], professor-adjunto da Escola Superior de Artes Aplicadas do Instituto Politécnico de Castelo Branco.
 
-Mestre Filipe Manuel Antunes Pires, professor-adjunto da Escola Superior de Gestão do Instituto Politécnico de Castelo Branco.
+Mestre [nome], professor-adjunto da Escola Superior de Gestão do Instituto Politécnico de Castelo Branco.
 
 21 de Dezembro de 2005. - A Presidente, Ana Maria Batista Oliveira Dias Malva Vaz.

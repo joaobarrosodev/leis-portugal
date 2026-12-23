@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Por ter saído com inexactidão, retifica-se o [Aviso n.º 13087/2022](https://d
 
 Assim, onde se lê «grupo de recrutamento 100» deve ler-se «grupo de recrutamento 110».
 
-18 de julho de 2022. - A Diretora do Agrupamento de Escolas Braamcamp Freire - Pontinha, Odivelas, Rosa Maria Dias Fernandes.
+18 de julho de 2022. - A Diretora do Agrupamento de Escolas [nome] - Pontinha, Odivelas, Rosa Maria Dias Fernandes.
 
 315852108

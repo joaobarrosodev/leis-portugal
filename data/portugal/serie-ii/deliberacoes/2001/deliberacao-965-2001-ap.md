@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 965/2001 - AP
 
-Deliberação n.º 965/2001 - AP. - Por deliberação de 5 de Abril de 2001 do conselho de administração da Administração Regional de Saúde do Centro, foi autorizado o regime de dedicação exclusiva de quarenta e duas horas semanais à Dr.ª Maria Manuela Figueiredo Joaquim que exerce funções no Centro de Saúde de Viseu 1, com efeitos a partir de 1 de Maio de 2001.
+Deliberação n.º 965/2001 - AP. - Por deliberação de 5 de Abril de 2001 do conselho de administração da Administração Regional de Saúde do Centro, foi autorizado o regime de dedicação exclusiva de quarenta e duas horas semanais à Dr.ª [nome] que exerce funções no Centro de Saúde de Viseu 1, com efeitos a partir de 1 de Maio de 2001.
 
 26 de Abril de 2001. - O Coordenador Sub-Regional de Saúde, Fernando Alberto Tomás Nascimento Girão.

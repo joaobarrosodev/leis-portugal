@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1158501:por
 title: Portaria n.º 509/2009
 short_title: null
-summary: Graduar no posto de subtenente da classe de técnicos superiores navais o militar 63114931 SAR B Ricardo Jorge Vicente
-  de Jesus
+summary: Graduar no posto de subtenente da classe de técnicos superiores navais o militar [número] SAR B [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +90,7 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, de acordo com o número 9 da [Portaria n.º 1129/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1129-2000-599694), de 29 de Novembro, e do artigo 69.º do Estatuto dos Militares das Forças Armadas (EMFAR), graduar no posto de subtenente o seguinte primeiro-sargento da classe de Músicos:
 
-6311493 Ricardo Jorge Vicente de Jesus (no quadro), a contar de 23 de Março de 2009, data a partir da qual lhe são devidos os vencimentos correspondentes ao 1.º escalão do posto de graduação, em conformidade com o estipulado na alínea c) do n.º 1 e do n.º 2 do artigo 68.º do EMFAR.
+[número] [nome] (no quadro), a contar de 23 de Março de 2009, data a partir da qual lhe são devidos os vencimentos correspondentes ao 1.º escalão do posto de graduação, em conformidade com o estipulado na alínea c) do n.º 1 e do n.º 2 do artigo 68.º do EMFAR.
 
 1 de Abril de 2009. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

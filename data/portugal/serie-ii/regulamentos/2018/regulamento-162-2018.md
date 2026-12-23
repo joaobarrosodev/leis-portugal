@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Regulamento n.º 162/2018
 
-Isaltino Afonso Morais, licenciado em Direito, presidente da Câmara Municipal de Oeiras:
+[nome], licenciado em Direito, presidente da Câmara Municipal de Oeiras:
 
 Faz público que a Assembleia Municipal de Oeiras aprovou na sessão extraordinária n.º 2, realizada em 15 de janeiro de 2018, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º da Lei n.º 75/13, de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 27 de dezembro de 2017, o Regulamento das Hortas Urbanas do Concelho de Oeiras e que seguidamente se transcreve:
 
@@ -176,7 +178,7 @@ h) Gestor do projeto - trabalhador do Município responsável pela gestão do es
 
 i) Grupo de Utilizadores - Conjunto de utilizadores que partilham equipamentos de utilização comum;
 
-j) Horta Urbana/Comunitária - Espaço cultivado sem a utilização de qualquer produto químico de síntese, através do uso de práticas agrícolas tradicionais e ou em meio de produção biológica;
+j) [nome]/Comunitária - Espaço cultivado sem a utilização de qualquer produto químico de síntese, através do uso de práticas agrícolas tradicionais e ou em meio de produção biológica;
 
 k) Hortas/talhões pedagógicos - Espaço destinado à formação dos utilizadores, onde se realizam ações de formação, educação e sensibilização;
 

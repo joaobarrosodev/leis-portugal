@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1224549:por
 title: Deliberação n.º 657/2010
 short_title: null
-summary: Delibera sobre a mobilidade interna intercarreiras de Isabel Cristina da Costa Vila Nova
+summary: Delibera sobre a mobilidade interna intercarreiras de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto da Droga e da Toxicodependência, IP de 12/11/2009:
 
-Nos termos dos artigos 60.º a 63.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro - Isabel Cristina da Costa Vila Nova, em regime de contrato de trabalho em funções públicas por tempo indeterminado, com a categoria de Assistente Técnico do Mapa de Pessoal deste Instituto, passa, em regime de mobilidade interna intercarreiras, a exercer funções com a categoria de Técnico Superior, 2.ª posição remuneratória, nível remuneratório 15, a que corresponde a remuneração mensal de 1.201,48 (euro), com início a 1 de Dezembro de 2009 e pelo período de um ano.
+Nos termos dos artigos 60.º a 63.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro - [nome], em regime de contrato de trabalho em funções públicas por tempo indeterminado, com a categoria de Assistente Técnico do Mapa de Pessoal deste Instituto, passa, em regime de mobilidade interna intercarreiras, a exercer funções com a categoria de Técnico Superior, 2.ª posição remuneratória, nível remuneratório 15, a que corresponde a remuneração mensal de 1.201,48 (euro), com início a 1 de Dezembro de 2009 e pelo período de um ano.
 
-Data: 21/12/2009. - Nome: Dr. Adelino Vale Ferreira, Cargo: Delegado da Delegação Regional do Norte do IDT, IP.
+Data: 21/12/2009. - Nome: [nome]: Delegado da Delegação Regional do Norte do IDT, IP.
 
 203109163

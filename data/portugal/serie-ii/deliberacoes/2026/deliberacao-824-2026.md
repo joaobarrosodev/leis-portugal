@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Delegação de poderes no Presidente do Tribunal Constitucional
 
 Plenário
 
-Aos quinze dias do mês de julho de dois mil e vinte e seis, achando-se presentes o Conselheiro Presidente João Carlos Loureiro e os Conselheiros Luís Filipe Lameiras, Mariana Canotilho, Afonso Patrão, António Ascensão Ramos, Gabriela Cunha Rodrigues, Paula Ribeiro de Faria, Maria Benedita Urbano, José Eduardo Figueiredo Dias, Rui Guerra da Fonseca, Joaquim Pedro Cardoso da Costa e Carlos Medeiros de Carvalho, o Conselheiro Presidente submeteu à apreciação do Plenário uma proposta de delegação de poderes relativa à prática de atos referentes à execução do orçamento do Tribunal Constitucional (§1) e à prática de atos relativos aos procedimentos de contratação pública, com a faculdade de subdelegar (§§ 2 e 3) e que, nos termos da legislação aplicável, competem ao Plenário do Tribunal Constitucional, enquanto órgão competente para autorização da despesa.
+Aos quinze dias do mês de julho de dois mil e vinte e seis, achando-se presentes o Conselheiro Presidente [nome] e os Conselheiros [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], o Conselheiro Presidente submeteu à apreciação do Plenário uma proposta de delegação de poderes relativa à prática de atos referentes à execução do orçamento do Tribunal Constitucional (§1) e à prática de atos relativos aos procedimentos de contratação pública, com a faculdade de subdelegar (§§ 2 e 3) e que, nos termos da legislação aplicável, competem ao Plenário do Tribunal Constitucional, enquanto órgão competente para autorização da despesa.
 
 Após debate e votação, foi deliberado pelo Plenário, ao abrigo do disposto nos n.os1 e 3 do artigo 47.º-C da Lei n.º 28/82, de 15 de novembro, na sua redação atual (doravante LTC), do artigo 109.º do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua redação atual - Código dos Contratos Públicos (doravante CCP) e, ainda, do previsto nos artigos 44.º a 50.º do Código do Procedimento Administrativo (doravante CPA) publicado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o seguinte:
 

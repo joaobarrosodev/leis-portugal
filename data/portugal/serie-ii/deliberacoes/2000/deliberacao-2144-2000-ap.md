@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 2144/2000 - AP. - Por deliberação do conselho de administração de 8 de Novembro de 2000:
 
-Joaquim Francisco Batista Rojão - nomeado, provisoriamente, carpinteiro do quadro deste Hospital, após concurso externo geral de ingresso, a partir da data da posse.
+[nome] - nomeado, provisoriamente, carpinteiro do quadro deste Hospital, após concurso externo geral de ingresso, a partir da data da posse.
 
-José Alves das Neves Fialho - nomeado, provisoriamente, serralheiro civil do quadro deste Hospital, após concurso externo geral de ingresso, a partir da data da posse.
+[nome] - nomeado, provisoriamente, serralheiro civil do quadro deste Hospital, após concurso externo geral de ingresso, a partir da data da posse.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

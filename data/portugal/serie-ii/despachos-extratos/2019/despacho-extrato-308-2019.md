@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:117629724:por
 title: Despacho (extrato) n.º 308/2019
 short_title: null
-summary: Nomeação na categoria de Agente Principal, por concurso de avaliação curricular n.º 08/2018, do Agente M/150386 -
-  Firmino José Lourenço Jesus
+summary: Nomeação na categoria de Agente Principal, por concurso de avaliação curricular n.º 08/2018, do Agente M/[número]
+  - [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,8 +89,8 @@ validation:
 
 # Despacho (extrato) n.º 308/2019
 
-Por despacho de 05-12-2018, de S. Ex.ª o Diretor Nacional Adjunto/UORH e por terem cessado os fundamentos de suspensão da eficácia, é nomeado, nos termos do artigo 74.º, n.º 10, da [Lei n.º 7/90](https://diariodarepublica.pt/dr/detalhe/lei/7-1990-332906), de 20-02, na categoria de Agente Principal, por concurso de avaliação curricular n.º 08/2018, o Agente M/150386 - Firmino José Lourenço Jesus, do CM do Porto, ocupando o lugar n.º 28, na lista de classificação final do concurso, com efeitos administrativos a 25-10-2018.
+Por despacho de 05-12-2018, de S. Ex.ª o Diretor Nacional Adjunto/UORH e por terem cessado os fundamentos de suspensão da eficácia, é nomeado, nos termos do artigo 74.º, n.º 10, da [Lei n.º 7/90](https://diariodarepublica.pt/dr/detalhe/lei/7-1990-332906), de 20-02, na categoria de Agente Principal, por concurso de avaliação curricular n.º 08/2018, o Agente M/[número] - [nome], do CM do Porto, ocupando o lugar n.º 28, na lista de classificação final do concurso, com efeitos administrativos a 25-10-2018.
 
-10-12-2018. - O Diretor do DRH, Dr. Manuel João, Técnico Superior.
+10-12-2018. - O Diretor do DRH, Dr. [nome], Técnico Superior.
 
 311932291

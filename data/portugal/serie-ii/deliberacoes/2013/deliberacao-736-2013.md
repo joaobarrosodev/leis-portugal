@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ Lista de classificação final do XV Ciclo de Estudos Especiais em Neonatologia,
 
 Em 27 de fevereiro de 2013, o conselho de administração do Centro Hospitalar de Lisboa Central, E. P. E., homologou a ata da classificação final do XV Ciclo de Estudos Especiais em Neonatologia, aberto pelo aviso n.º 16916/2011, publicado no Diário da República, 2.ª série, n.º 167, de 31 de agosto de 2011, no qual foram aprovadas, por unanimidade, as seguintes médicas:
 
-Dr.ª Andreia Sofia Figueira César de Barros.
+Dr.ª [nome].
 
-Dr.ª Sónia Isabel dos Santos Antunes.
+Dr.ª [nome].
 
 4 de março de 2013. - O Diretor da Área Estratégica de Recursos Humanos, António Romano Delgado.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 342/2011
 
-Em virtude de ter saído com inexactidão o aviso (extracto) n.º 3112/2011, publicado no Diário da República, 2.ª série, n.º 20, de 28 de Janeiro de 2011, rectifica-se que onde se lê «cessou funções em 8 de Janeiro de 2011, [...] Vítor Manuel Simões Martins, assistente técnico» deve ler-se «cessou funções em 15 de Janeiro de 2011, [...] Vítor Manuel Simões Martins, assistente técnico».
+Em virtude de ter saído com inexactidão o aviso (extracto) n.º 3112/2011, publicado no Diário da República, 2.ª série, n.º 20, de 28 de Janeiro de 2011, rectifica-se que onde se lê «cessou funções em 8 de Janeiro de 2011, [...] [nome], assistente técnico» deve ler-se «cessou funções em 15 de Janeiro de 2011, [...] [nome], assistente técnico».
 
 2 de Fevereiro de 2011. - O Vogal do Conselho de Administração, Carlos Canaveira.
 

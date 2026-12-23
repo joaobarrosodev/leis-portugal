@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ validation:
 
 Deliberação n.º 2076/2002 - AP. - Por deliberação do conselho de administração do Hospital de Santo André - Leiria de 7 de Fevereiro de 2002:
 
-Cecília Isabel Garrido Andrade, Lurdes Maria Guarda Duque Brogueira, Margarida Maria Monteiro Sousa de Castro, Felisbela dos Anjos Magro Brás Cardoso, Patrícia Isabel de Oliveira Venâncio, Ricardina Costa dos Santos Marques, Marisa Isabel Coelho Moreira, Sara Catarina Carvalho de Magalhães, Anabela Maria de Carvalho Brás Neto e Ester Filipa Gomes e Felgueiras Pedro, técnicas profissionais de 2.ª classe, secretária-recepcionista em regime de contrato de trabalho a termo certo, celebrado com esta instituição, ao abrigo do n.º 3 do artigo 18.º do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com nova redacção dada pelo n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março e sucessivamente prorrogado ao abrigo do n.º 2 do [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril e do artigo 1.º do [Decreto-Lei n.º 126/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2001-164202), de 17 de Abril - nomeadas, provisoriamente, precedendo concurso, técnicas profissionais de 2.ª classe, secretária-recepcionista, para o quadro de pessoal deste Hospital, com efeitos a partir de 1 de Março de 2002, rescindindo o referido contrato a partir da mesma data.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], técnicas profissionais de 2.ª classe, secretária-recepcionista em regime de contrato de trabalho a termo certo, celebrado com esta instituição, ao abrigo do n.º 3 do artigo 18.º do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com nova redacção dada pelo n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março e sucessivamente prorrogado ao abrigo do n.º 2 do [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril e do artigo 1.º do [Decreto-Lei n.º 126/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2001-164202), de 17 de Abril - nomeadas, provisoriamente, precedendo concurso, técnicas profissionais de 2.ª classe, secretária-recepcionista, para o quadro de pessoal deste Hospital, com efeitos a partir de 1 de Março de 2002, rescindindo o referido contrato a partir da mesma data.
 
-Esthela Gameiro Antunes, Isabel Maria Pereira Frazão, Maria de Fátima Guarda Duque Gabriel - nomeadas, provisoriamente, precedendo concurso, técnicas profissionais de 2.ª classe, secretária-recepcionista, para o quadro de pessoal deste Hospital, com efeitos a partir de 1 de Março de 2002.
+[nome], [nome], [nome] - nomeadas, provisoriamente, precedendo concurso, técnicas profissionais de 2.ª classe, secretária-recepcionista, para o quadro de pessoal deste Hospital, com efeitos a partir de 1 de Março de 2002.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

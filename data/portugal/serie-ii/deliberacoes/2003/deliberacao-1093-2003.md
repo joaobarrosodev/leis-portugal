@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1093/2003. - Por despacho do Secretário de Estado Adjunto do Ministro da Saúde de 4 de Junho de 2003:
 
-Inmaculada Ramos Garcia, interna do internato complementar de oncologia médica deste Centro - autorizada a interrupção do referido internato no período de 24 de Março a 30 de Junho de 2003, ao abrigo do artigo 37.º da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], interna do internato complementar de oncologia médica deste Centro - autorizada a interrupção do referido internato no período de 24 de Março a 30 de Junho de 2003, ao abrigo do artigo 37.º da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 10 de Julho de 2003. - O Administrador Hospitalar, Carlos Gante.

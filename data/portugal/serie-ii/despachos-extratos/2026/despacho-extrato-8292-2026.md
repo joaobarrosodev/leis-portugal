@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1140260355:por
 title: Despacho (extrato) n.º 8292/2026
 short_title: null
-summary: Delegação da presidência de júri de prova para atribuição do título de especialista da candidata Ana Raquel Gonçalves
-  de Barros.
+summary: Delegação da presidência de júri de prova para atribuição do título de especialista da candidata [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -29,6 +28,8 @@ legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE lista este diploma como consolidado mas não tem texto consolidado em nenhuma data (verificado em
   2026-11-20).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -100,9 +101,9 @@ validation:
 
 # Despacho (extrato) n.º 8292/2026
 
-Delegação da presidência de júri de prova para atribuição do título de especialista da candidata Ana Raquel Gonçalves de Barros
+Delegação da presidência de júri de prova para atribuição do título de especialista da candidata [nome]
 
-Por despacho do Presidente do Instituto Politécnico de Castelo Branco, de 09 de junho de 2026, nos termos do disposto na alínea a) do n.º 1 do artigo 10.º e, n.º 4 do artigo do Decreto-Lei n.º 206/2009, de 31 de agosto, delego na diretora da Escola Superior de Saúde Dr. Lopes Dias do Instituto Politécnico de Castelo Branco (IPCB), Professora Coordenadora Rute Sofia dos Santos Crisóstomo, a presidência do júri das provas públicas para atribuição do título de especialista na Área de Cardiopneumologia, requeridas pela candidata Ana Raquel Gonçalves de Barros.
+Por despacho do Presidente do Instituto Politécnico de Castelo Branco, de 09 de junho de 2026, nos termos do disposto na alínea a) do n.º 1 do artigo 10.º e, n.º 4 do artigo do Decreto-Lei n.º 206/2009, de 31 de agosto, delego na diretora da Escola Superior de Saúde Dr. [nome] do Instituto Politécnico de Castelo Branco (IPCB), Professora Coordenadora [nome], a presidência do júri das provas públicas para atribuição do título de especialista na Área de Cardiopneumologia, requeridas pela candidata [nome].
 
 > Retificado pelo/a [Declaração de Retificação n.º 864/2026/2 - Diário da República n.º 196/2026, Série II de 2026-10-09](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/864-2026-1178600911), com efeitos a partir de 2026-07-01.
 

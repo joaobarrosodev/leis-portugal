@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ a) Bolsa de Estudo - Ensino secundário;
 
 b) Bolsa de Estudo - Ensino superior;
 
-c) Bolsa de Mérito Dr. Justino Abreu dos Santos;
+c) Bolsa de Mérito Dr. [nome];
 
 d) Prémio de Mérito do Secundário.
 
@@ -250,7 +252,7 @@ d) Ter aproveitamento escolar.
 
 a) Ser indicado como aluno de mérito pelas escolas do concelho que ministram o ensino secundário ou equivalente.
 
-6 - Pode candidatar-se à «Bolsa de Mérito Dr. Justino Abreu Santos» o estudante que satisfaça cumulativamente as seguintes condições:
+6 - Pode candidatar-se à «Bolsa de Mérito Dr. [nome]» o estudante que satisfaça cumulativamente as seguintes condições:
 
 a) Cumprir os requisitos previstos nas alíneas a) e b) do n.º 2 do presente artigo;
 
@@ -272,9 +274,9 @@ c) Sempre que o número de reduções perfaça o valor correspondente ao montant
 
 d) O acréscimo referido na alínea c) terá efeitos a partir da data da retirada ou última redução de bolsa.
 
-3 - O valor da Bolsa de Mérito Dr. Justino Abreu dos Santos será definido anualmente pela Câmara Municipal e divulgado no Aviso de Abertura de candidaturas, conforme descrito na alínea b) do n.º 1 do artigo 7.º do presente regulamento.
+3 - O valor da Bolsa de Mérito Dr. [nome] será definido anualmente pela Câmara Municipal e divulgado no Aviso de Abertura de candidaturas, conforme descrito na alínea b) do n.º 1 do artigo 7.º do presente regulamento.
 
-4 - A atribuição da Bolsa de Mérito Dr. Justino Abreu dos Santos é compatível com a atribuição de Bolsa de Estudo - Ensino Superior, não sendo considerada, para efeitos do disposto no n.º 2 do presente artigo, como bolsa atribuída por outra entidade.
+4 - A atribuição da Bolsa de Mérito Dr. [nome] é compatível com a atribuição de Bolsa de Estudo - Ensino Superior, não sendo considerada, para efeitos do disposto no n.º 2 do presente artigo, como bolsa atribuída por outra entidade.
 
 ###### Artigo 6.º — Direitos e deveres dos bolseiros
 
@@ -364,7 +366,7 @@ d) Comprovativo de morada fiscal emitido pela Autoridade Tributária e Aduaneira
 
 e) Documentos comprovativos da situação tributária e situação contributiva do próprio ou respetiva autorização de acesso (a solicitar pelos serviços caso necessário).
 
-3 - Os candidatos à bolsa de mérito Dr. Justino Abreu dos Santos devem instruir o processo com os seguintes documentos:
+3 - Os candidatos à bolsa de mérito Dr. [nome] devem instruir o processo com os seguintes documentos:
 
 a) Todos os indicados no ponto anterior;
 
@@ -384,13 +386,13 @@ b) Comprovativo da média de conclusão do ensino secundário e comprovativo da 
 
 3 - Dos candidatos a «prémio de mérito do secundário» indicados pelas Escolas, será elaborada uma lista provisória onde constarão primeiro e último nomes e condição de admissão ou exclusão (fundamentado no presente Regulamento).
 
-4 - À Bolsa de Mérito Dr. Justino Abreu dos Santos aplicam-se os seguintes critérios de ordenação:
+4 - À Bolsa de Mérito Dr. [nome] aplicam-se os seguintes critérios de ordenação:
 
 a) Classificação final do ensino secundário;
 
 b) Em caso de empate, considera-se a classificação de candidatura ao ensino superior (nota de ingresso).
 
-5 - Dos candidatos a «bolsa de mérito Dr. Justino Abreu dos Santos», será elaborada uma lista provisória onde constarão primeiro e último nomes e condição de admissão ou exclusão (fundamentado no presente Regulamento).
+5 - Dos candidatos a «bolsa de mérito Dr. [nome]», será elaborada uma lista provisória onde constarão primeiro e último nomes e condição de admissão ou exclusão (fundamentado no presente Regulamento).
 
 6 - As listas provisórias a que se referem os números anteriores serão afixadas através de edital, em data a definir anualmente e divulgada no aviso de abertura de candidaturas, para consulta dos interessados no edifício do Município de Odemira e na sede de todas as Freguesias do concelho, dela se dando conhecimento individual aos interessados e as listas estarão ainda disponíveis no site do Município em www.cm-odemira.pt.
 
@@ -424,7 +426,7 @@ b) Em caso de empate, considera-se a classificação de candidatura ao ensino su
 
 4 - Não serão pagas bolsas que, depois de se verificar a atribuição de bolsa pela instituição de ensino que frequenta e feito o respetivo encontro entre valores de bolsas, sejam de valor inferior a 20 €.
 
-5 - O pagamento da Bolsa de Mérito Dr. Justino Abreu Santos será efetuado da seguinte forma:
+5 - O pagamento da Bolsa de Mérito Dr. [nome] será efetuado da seguinte forma:
 
 a) 60 % do valor total no primeiro ano de candidatura (ano de ingresso no curso), em data a estipular no aviso de abertura;
 
@@ -466,7 +468,7 @@ d) Cancelamento de matrícula, sendo obrigatório informar o Município e caso c
 
 2 - Nos casos previstos no número anterior, a Câmara Municipal reserva-se o direito de exigir do bolseiro ou daqueles de quem estiver a cargo, a restituição da bolsa eventualmente paga, desde o início da situação de incumprimento, bem como de adotar os procedimentos julgados adequados.
 
-3 - No caso da Bolsa de Mérito Dr. Justino Abreu dos Santos, em caso de desistência ou mudança de curso, deve o candidato informar o Município dessa situação e restituir o valor inicialmente pago.
+3 - No caso da Bolsa de Mérito Dr. [nome], em caso de desistência ou mudança de curso, deve o candidato informar o Município dessa situação e restituir o valor inicialmente pago.
 
 ### CAPÍTULO III — DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 

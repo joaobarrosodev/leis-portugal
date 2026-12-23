@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 814/2025/2
 
-Por ter saído com inexatidão, retifica-se o [Aviso n.º 15643/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/15643-2025-922400410), de 25 de junho. Assim, onde se lê «foi autorizada a consolidação da mobilidade interna interserviços, da trabalhadora Anita Raquel Madaleno Oliveira Mendes» deve ler-se «foi autorizada a consolidação da mobilidade interna interserviços da trabalhadora Anita Raquel Madaleno Oliveira».
+Por ter saído com inexatidão, retifica-se o [Aviso n.º 15643/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/15643-2025-922400410), de 25 de junho. Assim, onde se lê «foi autorizada a consolidação da mobilidade interna interserviços, da trabalhadora [nome]» deve ler-se «foi autorizada a consolidação da mobilidade interna interserviços da trabalhadora [nome]».
 
 Publique-se no Diário da República.
 

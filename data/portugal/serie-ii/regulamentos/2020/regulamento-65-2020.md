@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Regulamento n.º 65/2020
 
-António José Martins Coutinho, Dr., na qualidade de Presidente da Câmara Municipal de Sever do Vouga, torna público, no cumprimento da alínea c), n.º 1, do artigo 35.º do anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 setembro, que a Assembleia Municipal, na sessão do dia 13 de dezembro de 2019, aprovou, no âmbito da respetiva competência, conforme a alínea g), n.º 1, do artigo 25.º da referida Lei, a versão final da 2.ª alteração ao Regulamento de Apoios ao Desenvolvimento Cultural, Social, Recreativo e Desportivo ao Associativismo do Concelho de Sever do Vouga, que passara a denominar-se "Regulamento de Apoio ao Associativismo" elaborada pela Câmara Municipal na reunião ordinária do dia 11 de dezembro deste ano.
+[nome], Dr., na qualidade de Presidente da Câmara Municipal de Sever do Vouga, torna público, no cumprimento da alínea c), n.º 1, do artigo 35.º do anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 setembro, que a Assembleia Municipal, na sessão do dia 13 de dezembro de 2019, aprovou, no âmbito da respetiva competência, conforme a alínea g), n.º 1, do artigo 25.º da referida Lei, a versão final da 2.ª alteração ao Regulamento de Apoios ao Desenvolvimento Cultural, Social, Recreativo e Desportivo ao Associativismo do Concelho de Sever do Vouga, que passara a denominar-se "Regulamento de Apoio ao Associativismo" elaborada pela Câmara Municipal na reunião ordinária do dia 11 de dezembro deste ano.
 
 O presente Regulamento foi objeto de audiência pública, nos termos do artigo 101.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, materializado pelo [Aviso n.º 15411/2019](https://diariodarepublica.pt/dr/detalhe/aviso/15411-2019-125047216), publicado no Diário da República, 2.ª série, n.º 189, de 2 de outubro, não tendo existido qualquer apresentação de contributos, pelo que se publica este Regulamento, para entrar em vigor, no quinto dia seguinte ao da sua publicação no Diário da República.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Cabendo ao Reitor a competência referida na alínea f) do n.º 1 do artigo 49.�
 
 Preâmbulo
 
-O ensino médico em Portugal iniciou-se em Coimbra, no ano de 1132. Era então ministrado no Mosteiro de Santa Cruz, escola que viria a participar na fundação da Universidade concretizada em 1290, durante o reinado de D. Dinis.
+O ensino médico em Portugal iniciou-se em Coimbra, no ano de 1132. Era então ministrado no Mosteiro de Santa Cruz, escola que viria a participar na fundação da Universidade concretizada em 1290, durante o reinado de [nome].
 
 Coimbra tem assim uma antiga tradição no âmbito do ensino da medicina, o qual foi ministrado na cidade ao longo dos séculos, assumindo-se e consolidando-se progressivamente como centro de referência do ensino médico em Portugal.
 
@@ -264,7 +266,7 @@ b) Medicina Dentária Preventiva, Odontopediatria e Ortodoncia;
 
 c) Periodontologia, Medicina Oral e Cirurgia Oral;
 
-d) Prostodoncia e Reabilitação Oclusal.
+d) [nome].
 
 8 - Cabe ao conselho científico propor a criação, fusão, cisão e extinção de Grupos de Ensino, competindo ao Director da Faculdade a sua aprovação, ouvida a Assembleia da Faculdade.
 

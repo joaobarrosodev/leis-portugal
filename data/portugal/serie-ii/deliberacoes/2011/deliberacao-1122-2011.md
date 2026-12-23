@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1122/2011
 
-Por deliberação de 28 de Abril de 2011 do Conselho de Administração do Hospital Distrital da Figueira da Foz, E. P. E., foi autorizado o pedido de exoneração apresentado pelo Assistente Operacional, Paulo Jorge Henriques de Figueiredo Alves do mapa residual de pessoal, nos termos do artigo n.º 16 do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067) de 29 de Dezembro, por opção definitiva pelo regime de contrato individual de trabalho, mediante acordo escrito, tornando-se efectiva a cessação do vínculo à função pública à data desta publicação.
+Por deliberação de 28 de Abril de 2011 do Conselho de Administração do Hospital Distrital da Figueira da Foz, E. P. E., foi autorizado o pedido de exoneração apresentado pelo Assistente Operacional, [nome] do mapa residual de pessoal, nos termos do artigo n.º 16 do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067) de 29 de Dezembro, por opção definitiva pelo regime de contrato individual de trabalho, mediante acordo escrito, tornando-se efectiva a cessação do vínculo à função pública à data desta publicação.
 
 (Isento de fiscalização do Tribunal de Contas.)
 

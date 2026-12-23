@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -145,19 +147,19 @@ O Regulamento de Atribuição de Habitações Sociais do Município de Gavião �
 
 2 - O parque habitacional do Município de Gavião destinado ao regime de renda apoiada é constituído pelos seguintes fogos:
 
-a) Fogo n.º 1 - da tipologia T1, com um piso, sito na Rua da Misericórdia, n.º 6, no Gavião, registado na Conservatória do Registo Predial sob o n.º 3945 e inscrito na matriz com o artigo 1857;
+a) Fogo n.º 1 - da tipologia T1, com um piso, sito na Rua da Misericórdia, n.º 6, no Gavião, registado na Conservatória do Registo Predial sob o n.º 3945 e inscrito na matriz com o artigo [número];
 
-b) Fogo n.º 2 - da tipologia T1, com um piso, sito na Rua Nova de São João, n.º 43, no Gavião, registado na Conservatória do Registo Predial e inscrito na matriz com o artigo 628;
+b) Fogo n.º 2 - da tipologia T1, com um piso, sito na Rua Nova de São João, n.º 43, no Gavião, registado na Conservatória do Registo Predial e inscrito na matriz com o artigo [número];
 
-c) Fogo n.º 3 - da tipologia T1, com dois pisos, sito na Rua Nova de São João, n.º 41, no Gavião, registado na Conservatória do Registo Predial sob o n.º 150 e inscrito na matriz com o artigo 1227;
+c) Fogo n.º 3 - da tipologia T1, com dois pisos, sito na Rua Nova de São João, n.º 41, no Gavião, registado na Conservatória do Registo Predial sob o n.º 150 e inscrito na matriz com o artigo [número];
 
-d) Fogo n.º 4 - da tipologia T2, com um piso, sito na Rua Nova de São João, n.º 22, no Gavião, registado na Conservatória do Registo Predial sob o n.º 03197 e inscrito na matriz com o artigo 639;
+d) Fogo n.º 4 - da tipologia T2, com um piso, sito na Rua Nova de São João, n.º 22, no Gavião, registado na Conservatória do Registo Predial sob o n.º 03197 e inscrito na matriz com o artigo [número];
 
-e) Fogo n.º 5 - da tipologia T2, com dois pisos, sito na Rua Dr. António Pequito, n.º 53, no Gavião, registado na Conservatória do Registo Predial e inscrito na matriz com o artigo 1164;
+e) Fogo n.º 5 - da tipologia T2, com dois pisos, sito na Rua [morada], no Gavião, registado na Conservatória do Registo Predial e inscrito na matriz com o artigo [número];
 
-f) Fogo n.º 6 - da tipologia T3, com um piso, sito na Rua Nova de São João, n.º 53, no Gavião, registado na Conservatória do Registo Predial e inscrito na matriz com o artigo 624;
+f) Fogo n.º 6 - da tipologia T3, com um piso, sito na Rua Nova de São João, n.º 53, no Gavião, registado na Conservatória do Registo Predial e inscrito na matriz com o artigo [número];
 
-g) Fogo n.º 7 - da tipologia T3, com dois pisos, sito na Rua Manuel Marques de Oliveira, n.º 3, no Gavião, registado na Conservatória do Registo Predial sob o n.º 03755 e inscrito na matriz com o artigo 751.
+g) Fogo n.º 7 - da tipologia T3, com dois pisos, sito na Rua [morada], no Gavião, registado na Conservatória do Registo Predial sob o n.º [número] e inscrito na matriz com o artigo [número].
 
 3 - O presente Regulamento aplica-se ao arrendamento das habitações referidas no número anterior e a outras que a Câmara Municipal de Gavião venha a destinar a arrendamento em regime de renda apoiada.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,9 +127,9 @@ Regulamento do Museu de Lagos
 
 Nota justificativa
 
-Fundado por iniciativa de José Formosinho em 1930, o Museu de Lagos instalou-se inicialmente na sacristia da Igreja de Santo António, desde logo integrada no percurso de visita, exibindo uma coleção de Arte Sacra e adotando a designação de Museu Regional de Santo António. Nos anos seguintes, o museu foi incorporando outras coleções, passando a designar-se, em 1936, Museu Regional de Lagos, considerando o âmbito supramunicipal do seu acervo, e, até 1954, foi expandindo as suas instalações pelo casario adjacente. Passando, em 1998, a ser designado como Museu Municipal de Lagos Dr. José Formosinho o museu tem, desde 21 de julho de 2021, a designação de Museu de Lagos.
+Fundado por iniciativa de [nome] em 1930, o Museu de Lagos instalou-se inicialmente na sacristia da Igreja de Santo António, desde logo integrada no percurso de visita, exibindo uma coleção de Arte Sacra e adotando a designação de Museu Regional de Santo António. Nos anos seguintes, o museu foi incorporando outras coleções, passando a designar-se, em 1936, Museu Regional de Lagos, considerando o âmbito supramunicipal do seu acervo, e, até 1954, foi expandindo as suas instalações pelo casario adjacente. Passando, em 1998, a ser designado como Museu Municipal de Lagos Dr. [nome] o museu tem, desde 21 de julho de 2021, a designação de Museu de Lagos.
 
-Decorrida mais de uma década sobre a aprovação e entrada em vigor de um anterior Regulamento, aprovado por Deliberação n.º 350/2009, em reunião de Câmara realizada em 16 de setembro de 2009 e alterado por Deliberação n.º 244/2011, de 3 de agosto, a consolidação da natureza polinucleada do museu, a profunda remodelação do seu Núcleo Sede, Dr. José Formosinho, a requalificação e diversidade dos serviços atualmente prestados aos utentes e visitantes de forma inclusiva, a recente alteração da designação para Museu de Lagos, mais consentânea com a sua natureza polinucleada e abrangência sub-regional das suas coleções, são razões que justificam a adoção de um novo Regulamento que tenha em conta a diversidade dos serviços prestados pelo museu e a adequada utilização dos espaços.
+Decorrida mais de uma década sobre a aprovação e entrada em vigor de um anterior Regulamento, aprovado por Deliberação n.º 350/2009, em reunião de Câmara realizada em 16 de setembro de 2009 e alterado por Deliberação n.º 244/2011, de 3 de agosto, a consolidação da natureza polinucleada do museu, a profunda remodelação do seu Núcleo Sede, Dr. [nome], a requalificação e diversidade dos serviços atualmente prestados aos utentes e visitantes de forma inclusiva, a recente alteração da designação para Museu de Lagos, mais consentânea com a sua natureza polinucleada e abrangência sub-regional das suas coleções, são razões que justificam a adoção de um novo Regulamento que tenha em conta a diversidade dos serviços prestados pelo museu e a adequada utilização dos espaços.
 
 ### CAPÍTULO I — DISPOSIÇÕES GERAIS
 
@@ -151,13 +153,13 @@ O presente Regulamento visa estabelecer as regras relativas à estrutura, gestã
 
 1 - O ML é constituído pelos seguintes núcleos:
 
-a) Dr. José Formosinho (que inclui a Igreja de Santo António), sito na Rua General Alberto da Silveira, s/n, 8600-594 Lagos;
+a) Dr. [nome] (que inclui a Igreja de Santo António), sito na Rua General Alberto da Silveira, s/n, 8600-594 Lagos;
 
 b) Rota da Escravatura, sito na Rua Sr.ª da Graça, n.º 26, 8600-315 Lagos;
 
 c) Forte Ponta da Bandeira, Avenida dos Descobrimentos, sito no Cais da Solaria, 8600-306 Lagos;
 
-d) Armazém dos Espingardeiro, sito na Travessa da Coroa, 8600-525 Lagos;
+d) Armazém dos Espingardeiro, sito na Travessa [morada]-525 Lagos;
 
 e) Centro de Documentação, sito na Rua Castelo dos Governadores, n.º 18, 8600-563 Lagos.
 
@@ -165,7 +167,7 @@ e) Centro de Documentação, sito na Rua Castelo dos Governadores, n.º 18, 8600
 
 a) Estação Arqueológica de Monte Molião;
 
-b) Balneário Romano da Praia da Luz;
+b) Balneário [nome];
 
 c) Ruínas do Hospital de Leprosos do Vale da Gafaria;
 
@@ -177,7 +179,7 @@ d) Villa Romana de São Pedro de Pulgão.
 
 ###### Artigo 4.º — Missão, Objetivo, Vocação e Visão do Museu
 
-1 - O ML tem a missão de estudar e investigar, inventariar e documentar, conservar, salvaguardar, interpretar, expor, valorizar, promover e divulgar os acervos nele incorporados ou depositados, os fundos iconográficos, documentais e bibliográficos conservados no seu Centro de Documentação (CD), assim como os testemunhos materiais e imateriais da natureza e da presença humana no Barlavento Algarvio, em especial no Município de Lagos, numa perspetiva regional, mas também os testemunhos de âmbito nacional e internacional que constituem o seu acervo.
+1 - O ML tem a missão de estudar e investigar, inventariar e documentar, conservar, salvaguardar, interpretar, expor, valorizar, promover e divulgar os acervos nele incorporados ou depositados, os fundos iconográficos, documentais e bibliográficos conservados no seu Centro de Documentação (CD), assim como os testemunhos materiais e imateriais da natureza e da presença humana no [nome], em especial no Município de Lagos, numa perspetiva regional, mas também os testemunhos de âmbito nacional e internacional que constituem o seu acervo.
 
 2 - O ML tem como objetivo contribuir para a construção e transmissão da memória e identidade coletivas, que visem o desenvolvimento local integrado e sustentado da sociedade e a valorização das pessoas, para fins de estudo, formação cultural e cívica, criação de novos públicos e fruição.
 
@@ -397,7 +399,7 @@ Todas as atividades do ML serão divulgadas e promovidas no sítio da Internet d
 
 3 - Anualmente, é implementado um plano de mediação cultural que contempla um conjunto de atividades de exploração das exposições de longa duração e temporárias, bem como da descoberta do património cultural da região, dirigidas à comunidade, com atividades específicas em datas especiais.
 
-4 - O Museu realiza atividades de mediação cultural para proporcionar o acesso às exposições nos seus espaços, ao património e manifestações culturais da região. A participação nas atividades é feita mediante marcação prévia, devendo ser solicitada pessoalmente, por correio eletrónico museu@cm-lagos.pt, ou por telefone (282771724), ficando sujeita à disponibilidade do Museu.
+4 - O Museu realiza atividades de mediação cultural para proporcionar o acesso às exposições nos seus espaços, ao património e manifestações culturais da região. A participação nas atividades é feita mediante marcação prévia, devendo ser solicitada pessoalmente, por correio eletrónico museu@cm-lagos.pt, ou por telefone ([número]), ficando sujeita à disponibilidade do Museu.
 
 5 - É possível desenvolver outros projetos em conjunto com os diferentes agentes culturais, estando o ML disponível para colaborar em experiências de mediação, através de parcerias e protocolos.
 
@@ -475,7 +477,7 @@ l) Antigos combatentes do Ultramar e respetivo cônjuge sobrevivo;
 
 m) Bombeiros voluntários;
 
-n) Cidadãos desempregados residentes em Estados-membros da União Europeia.
+n) Cidadãos desempregados residentes em [morada].
 
 4 - Será aplicável o desconto de 50 % no valor do bilhete individual, mediante apresentação de documento comprovativo, a:
 

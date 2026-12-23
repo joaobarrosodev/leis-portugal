@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 259/2004 (2.ª série)
 
-Declaração n.º 259/2004 (2.ª série). - Para constar, se declara que, por meu despacho de 9 de Setembro de 2004, autorizei a alteração para o dia 1 de Novembro próximo a entrada na situação de licença sem vencimento por 90 dias que havia concedido por meu despacho de 6 de Agosto próximo passado ao guarda José Dinis Moniz dos Santos, inicialmente prevista para 1 de Setembro de 2004, conforme publicado no Diário da República, 2.ª série, n.º 204, de 30 de Agosto de 2004.
+Declaração n.º 259/2004 (2.ª série). - Para constar, se declara que, por meu despacho de 9 de Setembro de 2004, autorizei a alteração para o dia 1 de Novembro próximo a entrada na situação de licença sem vencimento por 90 dias que havia concedido por meu despacho de 6 de Agosto próximo passado ao guarda [nome], inicialmente prevista para 1 de Setembro de 2004, conforme publicado no Diário da República, 2.ª série, n.º 204, de 30 de Agosto de 2004.
 
 16 de Setembro de 2004. - A Subdirectora-Geral, Maria Fernanda Farinha.

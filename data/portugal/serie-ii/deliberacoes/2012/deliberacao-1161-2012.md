@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação de 01/08/2012, da Presidente do Conselho de Administração do Hospital do Litoral Alentejano, E. P. E.
 
-Nuno Matias de Jesus Pereira - Assistente Hospitalar de Anestesiologia, em regime de contrato individual de trabalho por tempo indeterminado no Hospital do Litoral Alentejano, E. P. E., autorizada a efetuar SIGIC no Hospital de Santiago (Setúbal) e no Hospital da Misericórdia de Évora, fora do horário normal de trabalho.
+[nome] - Assistente Hospitalar de Anestesiologia, em regime de contrato individual de trabalho por tempo indeterminado no Hospital do Litoral Alentejano, E. P. E., autorizada a efetuar SIGIC no Hospital de Santiago (Setúbal) e no Hospital da Misericórdia de Évora, fora do horário normal de trabalho.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

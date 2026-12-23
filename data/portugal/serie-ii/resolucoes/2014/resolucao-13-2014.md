@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,11 +140,11 @@ Assim:
 
 Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de dezembro, dos n.os 2 e 3 do artigo 13.º e da alínea c) do n.º 3 do artigo 20.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta dos Ministros de Estado e das Finanças e da Saúde, Júlio Paulo Candeias Pedro, para o cargo de vogal executivo do conselho de administração do Centro Hospitalar de Lisboa Norte, E. P. E., cuja idoneidade, experiência e competência profissional para o desempenho do cargo é evidenciado na respetiva sinopse curricular, que consta do anexo à presente resolução e da qual faz parte integrante.
+1 - Nomear, sob proposta dos Ministros de Estado e das Finanças e da Saúde, [nome], para o cargo de vogal executivo do conselho de administração do Centro Hospitalar de Lisboa Norte, E. P. E., cuja idoneidade, experiência e competência profissional para o desempenho do cargo é evidenciado na respetiva sinopse curricular, que consta do anexo à presente resolução e da qual faz parte integrante.
 
 2 - Estabelecer, de acordo com o disposto no n.º 1 do artigo 15.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, que a presente nomeação é feita pelo período restante do mandato em curso dos atuais membros do mesmo conselho de administração.
 
-3 - Autorizar o nomeado Júlio Paulo Candeias Pedro a exercer a atividade de docência em estabelecimentos de ensino superior público ou de interesse público.
+3 - Autorizar o nomeado [nome] a exercer a atividade de docência em estabelecimentos de ensino superior público ou de interesse público.
 
 4 - Determinar que a presente resolução produz efeitos no dia seguinte ao da sua aprovação.
 
@@ -150,18 +152,6 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Nota curricular
 
-Júlio Paulo Candeias Pedro, nascido em [data].
-
-Formação Académica e Profissional: Licenciatura em Gestão de Recursos Humanos pela Universidade Lusófona, em 1999; Especialização em Administração Hospitalar na ENSP em 2002; PADIS - Programa de Alta Direção de Instituições de Saúde na AESE, em 2008; Mastering Health Care Finance - International Executive Program, realizado pela Univertsité Lausanne/Harvard Medical School/Hospital Geral de Santo António em 2007; Curso de Enfermagem Geral pela Escola Superior de Enfermagem de Artur Ravara, de 1988 a 1991.
-
-Carreira: Administrador Hospitalar, 4.º grau, vinculado ao quadro único de administradores hospitalares, desde 14 de novembro de 2007.
-
-Cargos Exercidos: Vogal do Conselho Diretivo do INEM IP desde 7 de outubro 2010; Vogal executivo do Conselho de Administração do Hospital do Litoral Alentejano desde 30 de janeiro de 2006 a 6 de outubro de 2010.
-
-Desempenho de Funções: Administrador no Hospital Egas Moniz, S. A., de 7 de abril de 2003 a janeiro de 2006, com a responsabilidade de gestão da contratualização interna e coordenação dos projetos de investimento e desenvolvimento da Área de Gestão Cirúrgica; Administrador no Serviço de Aprovisionamento do Hospital de São José entre 2002 e abril de 2003; Enfermeiro no Hospital dos Capuchos entre 1991 e 2002 nos serviços de neurocirurgia, serviço de urgência e unidade médico-cirúrgica gastrenterologia.
-
-Atividade académica e científica: Arguente convidado de júris da ENSP em trabalhos finais do Curso de Especialização em Administração Hospitalar desde, 2007; Orientador institucional de estágios da ENSP do curso de especialização em Administração Hospitalar, desde 2006; Preletor convidado da ESTSL no curso superior de Fisioterapia na área da Gestão dos Serviços de Saúde, desde 2002; Docente convidado da pós-graduação em Gestão de Serviços de Saúde da Universidade Moderna na unidade curricular de Estatística Aplicada à Gestão dos Serviços de Saúde em 2004; Estudo das desigualdades socioeconómicas em saúde em Portugal com trabalhos apresentados e publicados em reuniões e publicações de economia da saúde com a coautoria do Prof. João Pereira da ENSP; Integrou os órgãos sociais da Associação Portuguesa de Economia da Saúde de 2005 a 2008 com participação na organização de eventos científicos.
-
-Participação em grupos de trabalho: Coordenou o grupo de trabalho criado para a revisão do Regulamento de Transporte de Doentes por via terrestre e congregou a participação de vários especialistas dos Ministérios da Administração Interna e da Saúde, bem como de representantes da Liga de Bombeiros Portugueses; Participou nas visitas de avaliação aos pontos da rede de urgência realizado pela Comissão para a Reavaliação da Rede Nacional de Emergência e Urgência; Participou no grupo de trabalho para o desenvolvimento e promoção da cirurgia de ambulatório - Unidade de Missão Hospitais, S. A. - com apresentação pública dos resultados em dezembro de 2005, no INFARMED, Lisboa, e divulgação através do site dos Hospitais, S. A.
+[…]
 
 207730238

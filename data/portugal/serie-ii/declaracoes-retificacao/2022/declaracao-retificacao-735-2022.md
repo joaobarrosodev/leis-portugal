@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 735/2022
 
-Por ter sido publicada com inexatidão a [Deliberação (extrato) n.º 874/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/874-2022-186942656), no Diário da República, 2.ª série, n.º 148, de 2 de agosto de 2022, a p. 278, retifica-se que onde se lê «foi nomeada a Assistente Hospitalar de Patologia Clínica, Dr.ª Maria Filomena da Silva Baptista Caldeira Massas, em Comissão de Serviço,» deve ler-se «foi nomeada a assistente graduada sénior hospitalar de patologia clínica Dr.ª Maria Filomena da Silva Baptista Caldeira Massas, em comissão de serviço,». (Isenta de fiscalização prévia do Tribunal de Contas.)
+Por ter sido publicada com inexatidão a [Deliberação (extrato) n.º 874/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/874-2022-186942656), no Diário da República, 2.ª série, n.º 148, de 2 de agosto de 2022, a p. 278, retifica-se que onde se lê «foi nomeada a Assistente Hospitalar de Patologia Clínica, Dr.ª [nome], em Comissão de Serviço,» deve ler-se «foi nomeada a assistente graduada sénior hospitalar de patologia clínica Dr.ª [nome], em comissão de serviço,». (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 9 de agosto de 2022. - A Diretora do Serviço de Gestão de Recursos Humanos, Aida João Vieira Cristóvão Serra Lobo.
 

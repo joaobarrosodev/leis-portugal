@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 17/2000 - AP. - Por deliberação do conselho de administração de 6 de Outubro de 1999:
 
-Carla Maria Antunes Rafael - contratada, por urgente conveniência de serviço, com efeitos desde 19 de Outubro de 1999, em regime de contrato administrativo de provimento, como enfermeira, nível 1, índice 102. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - contratada, por urgente conveniência de serviço, com efeitos desde 19 de Outubro de 1999, em regime de contrato administrativo de provimento, como enfermeira, nível 1, índice 102. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 3 de Dezembro de 1999. - O Presidente do Conselho de Administração, José Manuel Bento Sampaio.

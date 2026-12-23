@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Edital n.º 616/2004 (2.ª série) - AP. - Revisão do Plano de Pormenor da Zona
 
 A proposta do plano, o parecer da Comissão de Coordenação e Desenvolvimento Regional do Alentejo e os demais pareceres emitidos pelas entidades consultadas encontram-se disponíveis no Gabinete Técnico da Câmara Municipal de Borba.
 
-A formulação de sugestões ou observações, bem como a apresentação de reclamações que possam ser consideradas no âmbito do respectivo procedimento de revisão, deverão ser endereçadas, por escrito, ao presidente da Câmara Municipal de Borba (identificando claramente tratar-se de assunto relativo à revisão do Plano de Pormenor da Zona Industrial do Alto dos Bacelos) para a seguinte morada, Praça da República, 7150-249 Borba.
+A formulação de sugestões ou observações, bem como a apresentação de reclamações que possam ser consideradas no âmbito do respectivo procedimento de revisão, deverão ser endereçadas, por escrito, ao presidente da Câmara Municipal de Borba (identificando claramente tratar-se de assunto relativo à revisão do Plano de Pormenor da Zona Industrial do Alto dos Bacelos) para a seguinte morada, Praça [morada]-249 Borba.
 
 Para conhecimento geral se publica o presente edital e outros de igual teor que vão ser afixados nos locais habituais e publicados na imprensa regional e nacional.
 

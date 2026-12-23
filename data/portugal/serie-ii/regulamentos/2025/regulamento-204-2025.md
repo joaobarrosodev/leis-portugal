@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ validation:
 
 # Regulamento n.º 204/2025
 
-António Francisco Ferreira Martins, Presidente da Junta de Freguesia de Alte, para os devidos e legais efeitos promove a publicação do Regulamento do Cemitério da Freguesia de Alte, aprovado pelo órgão Assembleia de Freguesia em 27 de setembro de 2024.
+[nome], Presidente da Junta de Freguesia de Alte, para os devidos e legais efeitos promove a publicação do Regulamento do Cemitério da Freguesia de Alte, aprovado pelo órgão Assembleia de Freguesia em 27 de setembro de 2024.
 
 22 de janeiro de 2025. - O Presidente da Junta de Freguesia de Alte, António Francisco Ferreira Martins
 

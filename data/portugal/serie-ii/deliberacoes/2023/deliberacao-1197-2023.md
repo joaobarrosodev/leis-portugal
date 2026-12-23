@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,13 +111,13 @@ Assim, de harmonia com o disposto no n.º 3 do artigo 95.º da [Lei n.º 62/2007
 
 1 - O Conselho de Gestão desta Universidade, em reunião de 16 de outubro de 2023, deliberou por unanimidade, delegar, sem prejuízo dos poderes de avocação e revogação e sem possibilidade de subdelegação, nos Diretores das unidades orgânicas de ensino e investigação da Universidade e seguidamente indicados:
 
-Prof. Doutor Jorge Adelino Rodrigues da Costa, Diretor do Departamento de Educação e Psicologia;
+Prof. [nome], Diretor do Departamento de Educação e Psicologia;
 
-Prof. Doutor Nuno Miguel Gonçalves Borges de Carvalho, Diretor do Departamento de Eletrónica, Telecomunicações e Informática;
+Prof. [nome], Diretor do Departamento de Eletrónica, Telecomunicações e Informática;
 
-Prof.ª Doutora Maria de Fátima Lopes Alves, Diretora do Departamento de Ambiente e Ordenamento;
+Prof.ª [nome], Diretora do Departamento de Ambiente e Ordenamento;
 
-Prof. Doutor Rui Jorge Dias Costa, Diretor da Escola Superior de Saúde da Universidade de Aveiro;
+Prof. [nome], Diretor da Escola Superior de Saúde da Universidade de Aveiro;
 
 a competência e os poderes necessários, no âmbito da realização de despesas, para a prática dos atos enumerados nas alíneas subsequentes, desde que, em todos os casos, estejam asseguradas a cabimentação e o compromisso orçamentais:
 

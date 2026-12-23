@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1174/2000 - AP. - Por despacho de 17 de Abril de 2000 do administrador-delegado do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Sónia Maria Gaspar Caixeirinho Gomes, enfermeira graduada, da carreira de enfermagem do quadro deste Centro - concedida licença sem vencimento de longa duração, a partir de 2 de Maio de 2000.
+[nome], enfermeira graduada, da carreira de enfermagem do quadro deste Centro - concedida licença sem vencimento de longa duração, a partir de 2 de Maio de 2000.
 
 30 de Maio de 2000. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

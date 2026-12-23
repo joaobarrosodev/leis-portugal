@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ Rectificação da listagem n.º 161/2010, publicada no Diário da República, 2.
 
 Por ter saído com inexactidão a listagem n.º 161/2010, publicada no Diário da República, 2.ª série, n.º 197, de 11 de Outubro de 2010, referente ao procedimento concursal comum para recrutamento de trabalhador com vista à constituição de relação jurídica de emprego público por tempo indeterminado para o preenchimento de 20 postos de trabalho destinados a enfermeiros, aviso n.º 15694/2010, rectifica-se que se incluem na lista de admitidos os seguintes candidatos:
 
-Ana Sofia Rodrigues Avelar Botelho Neves.
+[nome].
 
-Ana Teresa Gordo da Costa Novo Vieira.
+[nome].
 
-Célia Fernanda dos Santos Oliveira Galante.
+[nome].
 
-Cláudia Sofia Pedro Fernandes.
+[nome].
 
 15 de Março de 2011. - A Presidente do Júri, Cristina Alexandra Garcia de Albuquerque Brás.
 

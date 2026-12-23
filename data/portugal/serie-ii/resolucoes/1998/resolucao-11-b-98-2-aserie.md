@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -73,14 +75,12 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:1818461:por
-  label: "Exonerado o Dr. Luís Domingos Silva Morais, pela RES.39/2001(2ªSÉRIE).2001.03.01.PCM, DR.IIS [68] de 21/Mar/2001\0\
-    \0"
+  label: "Exonerado o Dr. [nome], pela RES.39/2001(2ªSÉRIE).2001.03.01.PCM, DR.IIS [68] de 21/Mar/2001\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/39-2001-1818461
   date: '2001-03-01'
 - type: amended_by
   target: pt:dre:1414073:por
-  label: "Exonerado José Pocinho dos Santos Batista pela RES.142-A/2001(2ªSÉRIE).2001.11.29.PCM, DR.IIS [283]Supl de 07/Dez/2001\0\
-    \0"
+  label: "Exonerado [nome] pela RES.142-A/2001(2ªSÉRIE).2001.11.29.PCM, DR.IIS [283]Supl de 07/Dez/2001\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/142-a-2001-1414073
   date: '2001-11-29'
 article_structure:

@@ -4,7 +4,7 @@ id: pt:dre:135514951:por
 title: Regulamento n.º 520/2020
 short_title: null
 summary: Alteração do Regulamento de Regimes de Reingresso e de Mudança de Par Instituição/Curso no Ensino Superior na Escola
-  Superior de Saúde Egas Moniz
+  Superior de Saúde [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,11 +114,11 @@ validation:
 
 # Regulamento n.º 520/2020
 
-Conforme o disposto do Artigo 25.º do Regulamento Geral dos Regimes de Reingresso e de Mudança de Par Instituição/Curso no Ensino Superior aprovado pela [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, a Escola Superior de Saúde Egas Moniz (ESSEM), torna público a alteração ao [Regulamento n.º 836/2019](https://diariodarepublica.pt/dr/detalhe/regulamento/836-2019-125699433), designado de Regimes de Reingresso e de Mudança de Par Instituição/Curso no Ensino Superior. Ouvidos os órgãos académicos e após aprovação pelo Diretor da Escola Superior de Saúde Egas Moniz, a Egas Moniz - Cooperativa de Ensino Superior, CRL., sua entidade instituidora, manda publicar o referido Regulamento.
+Conforme o disposto do Artigo 25.º do Regulamento Geral dos Regimes de Reingresso e de Mudança de Par Instituição/Curso no Ensino Superior aprovado pela [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, a Escola Superior de Saúde [nome] (ESSEM), torna público a alteração ao [Regulamento n.º 836/2019](https://diariodarepublica.pt/dr/detalhe/regulamento/836-2019-125699433), designado de Regimes de Reingresso e de Mudança de Par Instituição/Curso no Ensino Superior. Ouvidos os órgãos académicos e após aprovação pelo Diretor da Escola Superior de Saúde [nome], a Egas Moniz - Cooperativa de Ensino Superior, CRL., sua entidade instituidora, manda publicar o referido Regulamento.
 
 27 de maio de 2020. - O Presidente da Direção, José João Baltazar Mendes.
 
-Regulamento Geral dos Regimes de Reingresso e de Mudança de Par Instituição/Curso no Ensino Superior na Escola Superior de Saúde Egas Moniz
+Regulamento Geral dos Regimes de Reingresso e de Mudança de Par Instituição/Curso no Ensino Superior na Escola Superior de Saúde [nome]
 
 ### CAPÍTULO I — Disposições Gerais
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -456,7 +458,7 @@ a) Jardim de Infância;
 
 b) 1.º Ciclo do Ensino Básico;
 
-c) Componente de Apoio à Família (CAF) e AAAF geridas pela Cáritas Diocesanas de Coimbra, nos períodos de interrupção letiva e férias escolares.
+c) Componente de Apoio à Família (CAF) e AAAF geridas pela [nome], nos períodos de interrupção letiva e férias escolares.
 
 4 - Refeitório Escolar - Centro Escolar de São Martinho da Cortiça
 
@@ -480,25 +482,25 @@ a) Jardim de Infância;
 
 b) 1.º Ciclo do Ensino Básico;
 
-c) CAF e AAAF geridas pela Cáritas Diocesana de Coimbra, nos períodos de interrupção letivas e férias escolares.
+c) CAF e AAAF geridas pela [nome], nos períodos de interrupção letivas e férias escolares.
 
 7 - Refeitório Escolar - Escola Básica n.º 2 de Arganil
 
 a) 2.º e 3.º Ciclos do Ensino Básico;
 
-b) CATL, gerido pela Cáritas Diocesana de Coimbra.
+b) CATL, gerido pela [nome].
 
 8 - Refeitório Escolar - Escola Professor Mendes Ferrão de Côja
 
 a) 2.º e 3.º Ciclos do Ensino Básico;
 
-b) CATL, gerido pela Cáritas Diocesana de Coimbra.
+b) CATL, gerido pela [nome].
 
 9 - Refeitório Escolar - Escola Secundária de Arganil
 
 a) Ensino Secundário e Profissional;
 
-b) CATL, gerido pela Cáritas Diocesana de Coimbra.
+b) CATL, gerido pela [nome].
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2023/04/067000000/0019400204.pdf)
 

@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1818,13 +1820,13 @@ QUADRO VIII
 
 Determinação da TMU
 
-Construção de piscinas - 030101010109-A - 74,80 (euro).
+Construção de piscinas - [número]-A - 74,80 (euro).
 
-Construção de Lares, Centros de Dia, Creches e Infantários - 030101010110-A - 37,40 (euro).
+Construção de Lares, Centros de Dia, Creches e Infantários - [número]-A - 37,40 (euro).
 
-Construção com uso turístico - 030101010111-A - 74,80 (euro).
+Construção com uso turístico - [número]-A - 74,80 (euro).
 
-Outros usos não previstos nas alíneas anteriores - 030101010112-A - 74,80 (euro)
+Outros usos não previstos nas alíneas anteriores - [número]-A - 74,80 (euro)
 
 Regulamento municipal de instrução de operações urbanísticas e atividades conexas em formato digital
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ validation:
 
 # Deliberação n.º 114/2002 - AP
 
-Deliberação n.º 114/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 21 de Novembro de 2001, foi celebrado contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, conjugado com o n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 24 de Abril, com a profissional Marta Andrea Costa Pinto, com efeitos a 8 de Outubro de 2001, para exercer funções correspondentes a técnica de 2.ª classe de farmácia.
+Deliberação n.º 114/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 21 de Novembro de 2001, foi celebrado contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, conjugado com o n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 24 de Abril, com a profissional [nome], com efeitos a 8 de Outubro de 2001, para exercer funções correspondentes a técnica de 2.ª classe de farmácia.
 
 7 de Dezembro de 2001. - A Administradora-Delegada, Maria Regina Vieira.

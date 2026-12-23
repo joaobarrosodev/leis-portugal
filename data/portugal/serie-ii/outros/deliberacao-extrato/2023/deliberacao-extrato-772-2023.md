@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,89 +86,89 @@ validation:
 
 Por deliberação do Conselho Superior do Ministério Público de 12 de julho de 2023, são nomeados Procuradores da República, em regime de estágio, e colocados nas comarcas que vão indicadas, com efeitos a partir de 16 de julho de 2023, os seguintes auditores de justiça:
 
-Licenciada Ana Raquel Fernandes Ribeiro - Leiria/Pombal
+Licenciada [nome] - Leiria/Pombal
 
-Licenciada Ana Raquel Moreira Mota - Santarém/Santarém
+Licenciada [nome] - Santarém/Santarém
 
-Licenciado José Pedro Coutinho Barreiros de Freitas - Braga/Guimarães
+Licenciado [nome] - Braga/Guimarães
 
-Licenciada Sara Patrícia Pedroso Guedes - Lisboa Oeste/Cascais
+Licenciada [nome] - Lisboa Oeste/Cascais
 
-Licenciado Edgar António de Sousa Fernandes - Lisboa Oeste/Oeiras
+Licenciado [nome] - Lisboa Oeste/Oeiras
 
-Licenciada Mónica Cecília Jorge Vieira - Leiria/Pombal
+Licenciada [nome] - Leiria/Pombal
 
-Licenciada Ana Nuna Amorim Oliveira - Braga/Braga
+Licenciada [nome] - Braga/Braga
 
-Licenciada Márcia Cristina da Costa Bento - Aveiro/Aveiro
+Licenciada [nome] - Aveiro/Aveiro
 
-Licenciada Juliana Filipa Campos Araújo - Porto/Maia
+Licenciada [nome] - Porto/Maia
 
-Licenciada Marta Aroso Ribeiro da Veiga e Moura - Lisboa Oeste/Oeiras
+Licenciada [nome] - Lisboa Oeste/Oeiras
 
-Licenciada Anabela Rodrigues Pereira Brites Rei - Santarém/Tomar
+Licenciada [nome] - Santarém/Tomar
 
-Licenciado Hugo Miguel Dias Gomes - Lisboa/Lisboa
+Licenciado [nome] - Lisboa/Lisboa
 
-Licenciada Érica Andreia Neves Graça Dias Luís - Porto/Maia
+Licenciada [nome] - Porto/Maia
 
-Licenciado Gonçalo Miguel Giestas Cancela Duarte - Viseu/Viseu
+Licenciado [nome] - Viseu/Viseu
 
-Licenciada Andreia Oliveira Fernandes - Lisboa/Barreiro
+Licenciada [nome] - Lisboa/Barreiro
 
-Licenciada Sofia Magalhães Delgado - Aveiro/Aveiro
+Licenciada [nome] - Aveiro/Aveiro
 
-Licenciado Bruno Fernando dos Santos Cruz - Porto/Porto
+Licenciado [nome] - Porto/Porto
 
-Licenciada Ana Catarina Sousa Lopes - Viana do Castelo/Viana do Castelo
+Licenciada [nome] - Viana do Castelo/Viana do Castelo
 
-Licenciada Joana Cristina Braz Afonso - Aveiro/Águeda
+Licenciada [nome] - Aveiro/Águeda
 
-Licenciada Maria Margarida Arêlo Manso Gonçalves - Lisboa/Lisboa
+Licenciada [nome] - Lisboa/Lisboa
 
-Licenciada Tatiana Isabel Laranjeira Botelho - Leiria/Leiria
+Licenciada [nome] - Leiria/Leiria
 
-Licenciada Mónica Pereira Sousa Mota da Fonseca Alves - Lisboa Oeste/Cascais
+Licenciada [nome] - Lisboa Oeste/Cascais
 
-Licenciada Tânia Soraia Rodrigues Lourenço - Leiria/Leiria
+Licenciada [nome] - Leiria/Leiria
 
-Licenciada Sónia Isabel Duarte Dias - Lisboa/Lisboa
+Licenciada [nome] - Lisboa/Lisboa
 
-Licenciada Maria José Azevedo da Silva - Viana do Castelo/Ponte de Lima
+Licenciada [nome] - Viana do Castelo/Ponte de Lima
 
-Licenciado Paulo Jorge Mateus Gomes - Lisboa/Almada
+Licenciado [nome] - Lisboa/Almada
 
-Licenciada Sílvia Leonor Ferreira Gante - Lisboa/Montijo
+Licenciada [nome] - Lisboa/Montijo
 
-Licenciada Sara Pinheiro da Costa Amorim - Porto Este/Amarante
+Licenciada [nome] - Porto Este/Amarante
 
-Licenciada Nélia Vilares Valente - Lisboa Oeste/Sintra
+Licenciada [nome] - Lisboa Oeste/Sintra
 
-Licenciado João Figueiredo Saraiva - Coimbra/Coimbra
+Licenciado [nome] - Coimbra/Coimbra
 
-Licenciada Liliana Isabel de Freitas Pratas - Santarém/Torres Novas
+Licenciada [nome] - Santarém/Torres Novas
 
-Licenciada Mónica Marques da Silva Vitto - Setúbal/Setúbal
+Licenciada [nome] - Setúbal/Setúbal
 
-Licenciada Carla Vanessa Timóteo e Gaviz - Santarém/Santarém
+Licenciada [nome] - Santarém/Santarém
 
-Licenciada Rita Catarina Barbosa Rodrigues - Faro/Portimão
+Licenciada [nome] - Faro/Portimão
 
-Licenciada Débora Soraia Diogo Marcelino - Beja/Beja
+Licenciada [nome] - Beja/Beja
 
-Licenciada Cláudia Rafaela Ribeiro Trigo - Lisboa/Almada
+Licenciada [nome] - Lisboa/Almada
 
-Licenciada Patrícia Alexandra Domingues Oliveira - Évora/Évora
+Licenciada [nome] - Évora/Évora
 
-Licenciada Érica Alexandra Tomás Gomes - Lisboa Oeste/Oeiras
+Licenciada [nome] - Lisboa Oeste/Oeiras
 
-Licenciado Marco Fábio dos Reis Santos - Beja/Beja
+Licenciado [nome] - Beja/Beja
 
-Licenciada Soraia Raquel Barbosa Campos - Faro/Portimão
+Licenciada [nome] - Faro/Portimão
 
-Licenciada Ana Mafalda Tenório Ribeiro - Santarém/Cartaxo
+Licenciada [nome] - Santarém/Cartaxo
 
-Licenciada Filipa Luísa Ribeiro da Cruz Pereira - Faro/Faro
+Licenciada [nome] - Faro/Faro
 
 28 de julho de 2023. - A Secretária-Geral da Procuradoria-Geral da República, Cristina Vicente.
 

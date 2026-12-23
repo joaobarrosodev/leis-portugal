@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1310/2007
 
-Por deliberação do conselho de administração do Hospital do Divino Espírito Santo de Ponta Delgada, E. P. E., de 6 de Junho de 2007, foram nomeadas assistentes hospitalares de medicina interna, escalão 1, índice 120, em regime de trinta e cinco horas, sem dedicação exclusiva, Ana Marisa Estorninho Rocha e Gracinda Maria Correia Brasil.
+Por deliberação do conselho de administração do Hospital do Divino Espírito Santo de Ponta Delgada, E. P. E., de 6 de Junho de 2007, foram nomeadas assistentes hospitalares de medicina interna, escalão 1, índice 120, em regime de trinta e cinco horas, sem dedicação exclusiva, [nome].
 
 13 de Junho de 2007. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

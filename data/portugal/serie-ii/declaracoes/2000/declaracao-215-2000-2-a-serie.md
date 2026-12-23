@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração n.º 215/2000 (2.ª série)
 
-Declaração n.º 215/2000 (2.ª série). - Torna-se público, nos termos do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que a Assembleia Municipal de Moura, por deliberação de 22 de Junho de 1999, aprovou o Plano de Pormenor da Zona de Reconversão das Piscinas de Moura, cujos regulamento, planta de implantação e planta de condicionantes se publicam em anexo a esta declaração.
+Declaração n.º 215/2000 (2.ª série). - Torna-se público, nos termos do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que a Assembleia Municipal de Moura, por deliberação de 22 de Junho de 1999, aprovou o Plano de Pormenor da Zona de Reconversão das Piscinas [nome], cujos regulamento, planta de implantação e planta de condicionantes se publicam em anexo a esta declaração.
 
 Em anexo publica-se também a deliberação da Assembleia Municipal de Moura relativa à aprovação do Plano de Pormenor.
 
@@ -104,7 +106,7 @@ Certidão
 
 Joaquim Carrilho Guerreiro, segundo-secretário da Assembleia Municipal de Moura, certifica, para os devidos efeitos, que da acta n.º 3, referente à sessão ordinária desta Assembleia realizada aos 22 dias do mês de Junho de 1999, consta uma deliberação com o seguinte teor:
 
-Proposta de Plano de Pormenor da Zona de Reconversão das Piscinas de Moura - deliberado, por unanimidade, aprovar o Plano de Pormenor da Zona de Reconversão das Piscinas de Moura.
+Proposta de Plano de Pormenor da Zona de Reconversão das Piscinas [nome] - deliberado, por unanimidade, aprovar o Plano de Pormenor da Zona de Reconversão das Piscinas [nome].
 
 Por ser verdade, passo a presente, que assino e faço autenticar com o selo branco em uso nesta Câmara Municipal.
 
@@ -120,7 +122,7 @@ O Plano de Pormenor da Zona de Reconversão das Piscinas, adiante designado por 
 
 ###### Artigo 2.º — Âmbito
 
-A área de intervenção do Plano, indicada nas plantas anexas ao presente Regulamento, é delimitada a norte pela Rua da Amareleja, a sul pela Rua do Arouche e a Rua do Espírito Santo, a Poente pela Rua de Sacadura Cabral, o castelo de Mouras e o jardim Dr. Santiago e a nascente pela Rua de Santa Catarina e o troço da muralha moderna, designado como baluarte de Santa Catarina.
+A área de intervenção do Plano, indicada nas plantas anexas ao presente Regulamento, é delimitada a norte pela Rua da Amareleja, a sul pela Rua do Arouche e a Rua do Espírito Santo, a Poente pela Rua de Sacadura Cabral, o castelo de Mouras e o jardim Dr. [nome] e a nascente pela Rua de Santa Catarina e o troço da muralha moderna, designado como baluarte de Santa Catarina.
 
 ###### Artigo 3.º — Vinculação
 
@@ -348,7 +350,7 @@ As prescrições a observar na elaboração dos projectos para aquelas áreas no
 
 A reabilitação dos edifícios inseridos nos lotes n.os 1, 2 e 4 deverá assegurar a manutenção:
 
-a) Da volumetria existente, exceptuando o "Casão do Dr. Pinto", onde se poderá admitir a alteração à situação existente, desde que a intervenção assegure a individualização da nova construção;
+a) Da volumetria existente, exceptuando o "Casão do Dr. [nome]", onde se poderá admitir a alteração à situação existente, desde que a intervenção assegure a individualização da nova construção;
 
 b) Do sistema de coberturas tradicionais, nomeadamente pela reposição da cobertura tradicional;
 
@@ -400,7 +402,7 @@ g) Cedência das áreas destinadas ao público em geral: ligação das Ruas da R
 
 2 - As intervenções a realizar no lote n.º 2 deverão assegurar a reabilitação do interior do quarteirão definido pela Rua do Espírito Santo/Rua da Romeira e assentarão nos seguintes princípios:
 
-a) Recuperação do "Casão do Dr. Pinto" para instalação de equipamento público: museu etnográfico, reinstalação da ludoteca ou ateliers de tempos livres;
+a) Recuperação do "Casão do Dr. [nome]" para instalação de equipamento público: museu etnográfico, reinstalação da ludoteca ou ateliers de tempos livres;
 
 b) Construção de uma estrutura amovível que permita exposições ao ar livre ou um espaço de estar coberto;
 

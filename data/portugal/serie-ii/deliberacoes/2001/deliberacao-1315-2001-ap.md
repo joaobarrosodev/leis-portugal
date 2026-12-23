@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 1315/2001 - AP. - Por deliberação do conselho de administração de 21 de Junho de 2001:
 
-Ana Paula de Oliveira Melo Santos, técnica superior de saúde, assistente principal/ramo laboratorial - nomeada técnica superior de saúde assessora/ramo laboratorial, ficando exonerada da categoria anterior a partir da data de aceitação do novo lugar.
+[nome], técnica superior de saúde, assistente principal/ramo laboratorial - nomeada técnica superior de saúde assessora/ramo laboratorial, ficando exonerada da categoria anterior a partir da data de aceitação do novo lugar.
 
-Ercília Gomes Monteiro, assistente administrativa especialista - nomeada chefe de secção, precedendo concurso, ficando exonerada da categoria anterior a partir da data de aceitação do novo lugar.
+[nome], assistente administrativa especialista - nomeada chefe de secção, precedendo concurso, ficando exonerada da categoria anterior a partir da data de aceitação do novo lugar.
 
-Paula Cristina da Cruz Pereira, técnica profissional de 2.ª classe - nomeada técnica profissional de 1.ª classe, precedendo concurso, ficando exonerada da categoria anterior a partir da data de aceitação do novo lugar.
+[nome], técnica profissional de 2.ª classe - nomeada técnica profissional de 1.ª classe, precedendo concurso, ficando exonerada da categoria anterior a partir da data de aceitação do novo lugar.
 
 (Não carece de visto do Tribunal de Contas.)
 

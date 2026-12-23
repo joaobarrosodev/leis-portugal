@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2459023:por
 title: Deliberação n.º 424/2009
 short_title: null
-summary: Licença sem vencimento de longa duração do enfermeiro graduado Alfredo Jorge Barroso Peixoto
+summary: Licença sem vencimento de longa duração do enfermeiro graduado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração de 18 de Novembro de 2008:
 
-Alfredo Jorge Barroso Peixoto, enfermeiro graduado da carreira de enfermagem deste Hospital - autorizada a licença sem vencimento de longa duração, com efeitos a partir de 1 de Janeiro de 2009. (Isento de fiscalização prévia do Tribunal de Contas).
+[nome], enfermeiro graduado da carreira de enfermagem deste Hospital - autorizada a licença sem vencimento de longa duração, com efeitos a partir de 1 de Janeiro de 2009. (Isento de fiscalização prévia do Tribunal de Contas).
 
 23 de Janeiro de 2009. - O Presidente do Conselho de Administração, Lino Mesquita Machado.

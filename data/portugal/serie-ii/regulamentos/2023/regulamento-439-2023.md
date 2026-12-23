@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Regulamento n.º 439/2023
 
-Regulamento de Acesso e Utilização do Espaço "Alto Minho cowork_Villa Moraes" nas Instalações da Comunidade Intermunicipal do Alto Minho
+Regulamento de Acesso e Utilização do Espaço "Alto Minho cowork_[nome]" nas Instalações da Comunidade Intermunicipal do Alto Minho
 
 Preâmbulo
 
@@ -112,13 +114,13 @@ O presente Regulamento é elaborado ao abrigo do disposto no artigo 241.º da Co
 
 ###### Artigo 1.º — Âmbito
 
-1 - O espaço de cowork, adiante designado como "Alto Minho cowork_Villa Moraes", corresponde a uma estrutura física destinada a promover modos mais ágeis e flexíveis de desempenho do trabalho em funções públicas na Comunidade intermunicipal do Alto Minho, doravante designada CIM Alto Minho, designadamente através da modalidade de teletrabalho, como potenciador da melhoria da conciliação da vida pessoal e profissional e reforço da atratividade do trabalho em funções públicas.
+1 - O espaço de cowork, adiante designado como "Alto Minho cowork_[nome]", corresponde a uma estrutura física destinada a promover modos mais ágeis e flexíveis de desempenho do trabalho em funções públicas na Comunidade intermunicipal do Alto Minho, doravante designada CIM Alto Minho, designadamente através da modalidade de teletrabalho, como potenciador da melhoria da conciliação da vida pessoal e profissional e reforço da atratividade do trabalho em funções públicas.
 
 2 - O presente regulamento estabelece as normas de acesso e funcionamento do espaço referido no número anterior.
 
 ###### Artigo 2.º — Objetivos
 
-O espaço "Alto Minho cowork_Villa Moraes" está assente na consecução dos seguintes objetivos:
+O espaço "Alto Minho cowork_[nome]" está assente na consecução dos seguintes objetivos:
 
 a) Dotar a região do Alto Minho de um espaço que disponha das condições necessárias ao exercício das funções públicas na modalidade de teletrabalho, permitindo aos trabalhadores da administração pública optar por modos mais ágeis e flexíveis de desempenho do respetivo trabalho;
 
@@ -138,19 +140,19 @@ h) Valorizar e reutilizar o património público, através do objeto da interven
 
 ###### Artigo 3.º — Localização e gestão
 
-1 - As instalações do espaço "Alto Minho cowork_Villa Moraes" funcionarão no piso 1, do Edifício Villa Moraes, Rua João Rodrigues Morais, 4990-121 Ponte de Lima.
+1 - As instalações do espaço "Alto Minho cowork_[nome]" funcionarão no piso 1, do Edifício Villa [nome], Rua João Rodrigues Morais, 4990-121 Ponte de Lima.
 
 2 - Para o efeito do número anterior o Município de Ponte de Lima, mediante um contrato de arrendamento, cedeu o espaço à CIM Alto Minho que é a entidade gestora e promotora do referido espaço.
 
 ###### Artigo 4.º — Horário de funcionamento
 
-1 - O horário de acesso ao espaço "Alto Minho cowork_Villa Moraes" é de segunda a sexta-feira das 9h00 às 17h30.
+1 - O horário de acesso ao espaço "Alto Minho cowork_[nome]" é de segunda a sexta-feira das 9h00 às 17h30.
 
-2 - Sem prejuízo do disposto no número anterior, o horário de acesso ao espaço "Alto Minho cowork_Villa Moraes" pode ser alterado, mediante solicitação dos seus utilizadores, em virtude das necessidades pretendidas e devidamente fundamentadas, que deverá ser dirigida ao Presidente do Conselho Intermunicipal da CIM Alto Minho.
+2 - Sem prejuízo do disposto no número anterior, o horário de acesso ao espaço "Alto Minho cowork_[nome]" pode ser alterado, mediante solicitação dos seus utilizadores, em virtude das necessidades pretendidas e devidamente fundamentadas, que deverá ser dirigida ao Presidente do Conselho Intermunicipal da CIM Alto Minho.
 
 ###### Artigo 5.º — Destinatários
 
-1 - O espaço "Alto Minho cowork_Villa Moraes" destina-se a trabalhadores e/ou organismos da administração pública, sem prejuízo de poderem ser cedidas vagas, a título ocasional e não recorrente, a outros utilizadores, caso existam vagas disponíveis.
+1 - O espaço "Alto Minho cowork_[nome]" destina-se a trabalhadores e/ou organismos da administração pública, sem prejuízo de poderem ser cedidas vagas, a título ocasional e não recorrente, a outros utilizadores, caso existam vagas disponíveis.
 
 2 - Caso o espaço cowork esteja ocupado por outros utilizadores, é da responsabilidade da entidade gestora deste mesmo espaço a disponibilização de vagas a trabalhadores e /ou entidades da função pública, num prazo não superior a 30 dias, cessando as que possam ter sido cedidas a título ocasional.
 
@@ -168,7 +170,7 @@ Trabalhadores portadores de deficiência e com dificuldade de acessos.
 
 ###### Artigo 6.º — Infraestruturas e equipamentos
 
-1 - O espaço "Alto Minho cowork_Villa Moraes" dispõe das seguintes infraestruturas:
+1 - O espaço "Alto Minho cowork_[nome]" dispõe das seguintes infraestruturas:
 
 1.1 - 1 sala partilhada com 4 postos de trabalho;
 
@@ -228,7 +230,7 @@ O termo de utilização confere ao utilizador a possibilidade de acesso ao espa�
 
 ###### Artigo 9.º — Regras da utilização e limites
 
-1 - O espaço "Alto Minho cowork_Villa Moraes", bem como demais espaços utilizados pelo trabalhador, devem ser mantidos limpos e em bom estado de conservação.
+1 - O espaço "Alto Minho cowork_[nome]", bem como demais espaços utilizados pelo trabalhador, devem ser mantidos limpos e em bom estado de conservação.
 
 2 - Cada trabalhador ou instituição é responsável pela boa manutenção do mobiliário e equipamento colocado à sua disposição, responsabilizando-se também pela sua reparação ou substituição em caso de danos causados por si ou por terceiros à sua responsabilidade.
 
@@ -270,7 +272,7 @@ g) Manter ao seu serviço, pessoal que não respeite normas irrepreensíveis de 
 
 ###### Artigo 11.º — Cessação da utilização
 
-1 - A utilização do espaço "Alto Minho cowork_Villa Moraes" cessa nos seguintes termos:
+1 - A utilização do espaço "Alto Minho cowork_[nome]" cessa nos seguintes termos:
 
 a) Caducidade, no termo do prazo acordado e sem necessidade de aviso prévio ou denúncia;
 
@@ -312,7 +314,7 @@ O presente Regulamento entra em vigor no dia seguinte ao da sua publicação no 
 
 ## ANEXO I — Termo de utilização
 
-Eu, ..., portador/a do BI/CC n.º ..., válido até .../.../20..., NIF..., declaro pelo presente que passarei a ter acesso e a utilizar, a partir desta data, as seguintes instalações, equipamentos e serviços do espaço "Alto Minho cowork_Villa Moraes":
+Eu, ..., portador/a do BI/CC n.º ..., válido até .../.../20..., NIF..., declaro pelo presente que passarei a ter acesso e a utilizar, a partir desta data, as seguintes instalações, equipamentos e serviços do espaço "Alto Minho cowork_[nome]":
 
 [] Posto de trabalho individual
 
@@ -342,7 +344,7 @@ Mais declaro que me responsabilizo pela utilização do(s) espaço(s) e equipame
 
 Mais declaro que serei responsável pelo pagamento ou reparação de quaisquer danos causados.
 
-Declaro que tomei conhecimento do conteúdo do Regulamento de Acesso e Utilização do "Alto Minho cowork_Villa Moraes" nas Instalações da Comunidade Intermunicipal do Alto Minho.
+Declaro que tomei conhecimento do conteúdo do Regulamento de Acesso e Utilização do "Alto Minho cowork_[nome]" nas Instalações da Comunidade Intermunicipal do Alto Minho.
 
 ... de ... de 202 ...
 

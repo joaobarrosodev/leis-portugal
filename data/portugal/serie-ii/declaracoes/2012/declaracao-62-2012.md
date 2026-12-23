@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,19 +93,19 @@ validation:
 
 Por ter sido alterada a composição do júri do concurso documental internacional para provimento de uma vaga de professor catedrático, na área disciplinar de Medicina (Grupo Ciências Morfo-Funcionais/Fisiologia), da Faculdade de Medicina desta Universidade, publicado no Diário da República, 2.ª série, n.º 244, de 22 de dezembro de 2011, [Edital n.º 1255/2011](https://diariodarepublica.pt/dr/detalhe/edital/1255-2011-2344081), páginas 49946/49947, de novo se publica a constituição do júri:
 
-Presidente - Vice-Reitor, Professor Doutor Henrique Santos do Carmo Madeira
+Presidente - Vice-Reitor, Professor Doutor [nome]
 
 Vogais:
 
-Doutor Joaquim Adelino Correia Ferreira Leite Moreira, Professor Catedrático da Faculdade de Medicina da Universidade do Porto;
+Doutor [nome], Professor Catedrático da Faculdade de Medicina da Universidade do Porto;
 
-Doutor Pedro Manuel Freire da Costa, Professor Catedrático da Faculdade de Ciências Médicas da Universidade Nova de Lisboa;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências Médicas da Universidade Nova de Lisboa;
 
-Doutor Paulo Jorge da Silva Correia de Sá, Professor Catedrático do Instituto de Ciências Biomédicas da Universidade de Porto;
+Doutor [nome], Professor Catedrático do Instituto de Ciências Biomédicas da Universidade de Porto;
 
-Doutor Manuel Amaro de Matos Santos Rosa, Professor Catedrático da Faculdade de Medicina da Universidade de Coimbra;
+Doutor [nome], Professor Catedrático da Faculdade de Medicina da Universidade de Coimbra;
 
-Doutor Fernando Jesus Regateiro, Professor Catedrático da Faculdade de Medicina da Universidade de Coimbra.
+Doutor [nome], Professor Catedrático da Faculdade de Medicina da Universidade de Coimbra.
 
 21 de março de 2012. - O Vice-Reitor, Prof. Doutor Henrique Santos do Carmo Madeira.
 

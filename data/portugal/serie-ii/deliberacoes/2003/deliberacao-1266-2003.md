@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -210,7 +212,7 @@ Patologia e Clínica das Doenças Parasitárias ... Anual ... 4 ... 7 ... Medici
 
 Reprodução Animal ... Semestral ... 4 ... 6 ... Zootecnia.
 
-Semiologia Cirúrgica e Técnicas Operatórias ... Semestral ... 5 ... 8 ... Medicina Veterinária.
+[nome] ... Semestral ... 5 ... 8 ... Medicina Veterinária.
 
 Semiologia Médica ... Anual ... 5 ... 11 ... Medicina Veterinária.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -302,7 +304,7 @@ validation:
 
 # Edital n.º 620/2005 (2.ª série) - AP
 
-Edital n.º 620/2005 (2.ª série) - AP. - O Dr. Carlos Manuel Faia São Martinho Gomes, vice-presidente da Câmara Municipal do Fundão, torna público que a Câmara Municipal do Fundão, em sua reunião ordinária realizada no dia 2 de Agosto de 2005, e a Assembleia Municipal, em sessão realizada no dia 24 de Setembro do corrente ano, no uso das competências atribuídas pelos artigos 64.º, n.º 6, alínea a), e 53.º, n.º 2, alínea a), da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, aprovaram as alterações ao Regulamento Municipal e Tabela de Taxas e Licenças que a seguir se publicam.
+Edital n.º 620/2005 (2.ª série) - AP. - O Dr. [nome], vice-presidente da Câmara Municipal do Fundão, torna público que a Câmara Municipal do Fundão, em sua reunião ordinária realizada no dia 2 de Agosto de 2005, e a Assembleia Municipal, em sessão realizada no dia 24 de Setembro do corrente ano, no uso das competências atribuídas pelos artigos 64.º, n.º 6, alínea a), e 53.º, n.º 2, alínea a), da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, aprovaram as alterações ao Regulamento Municipal e Tabela de Taxas e Licenças que a seguir se publicam.
 
 Para constar e devidos efeitos se lavrou o presente aviso e outros de igual teor, que vão ser afixados nos lugares de estilo deste município.
 

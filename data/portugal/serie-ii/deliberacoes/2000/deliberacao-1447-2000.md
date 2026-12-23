@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 # Deliberação n.º 1447/2000
 
-Deliberação n.º 1447/2000. - No uso da faculdade conferida pelos artigos 35.º e 36.º do CPA e artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), e no âmbito das competências delegadas pelo despacho da Ministra da Saúde n.º 5562/2000, de 4 de Fevereiro, publicado no Diário da República, 2.ª série, n.º 59, deliberou o conselho de administração do Hospital Geral de Santo António, em reunião de 8 de Novembro de 2000, delegar e subdelegar na administradora-delegada, licenciada Élia da Costa Gomes, as seguintes competências:
+Deliberação n.º 1447/2000. - No uso da faculdade conferida pelos artigos 35.º e 36.º do CPA e artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), e no âmbito das competências delegadas pelo despacho da Ministra da Saúde n.º 5562/2000, de 4 de Fevereiro, publicado no Diário da República, 2.ª série, n.º 59, deliberou o conselho de administração do Hospital Geral de Santo António, em reunião de 8 de Novembro de 2000, delegar e subdelegar na administradora-delegada, licenciada [nome], as seguintes competências:
 
 1 - Delegações:
 

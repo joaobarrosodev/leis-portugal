@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,25 +89,25 @@ validation:
 
 # Deliberação n.º 14/2023
 
-Torna-se público que, por deliberação do Conselho de Administração do Hospital Garcia de Orta, E. P. E., de 09 de dezembro de 2022, foi homologada a lista unitária de ordenação final relativa ao procedimento concursal destinado ao preenchimento de 9 (nove) postos de trabalho de enfermeiro especialista, da carreira de enfermagem e especial de enfermagem de Saúde Mental e Psiquiátrica, no âmbito do mapa de pessoal do Hospital - Garcia de Orta, E. P. E., a que se reporta o [Aviso (extrato) n.º 12759/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/12759-2022-185229314), publicado na 2.ª série do Diário da República, n.º 122, de 27 de junho.
+Torna-se público que, por deliberação do Conselho de Administração do Hospital Garcia de Orta, E. P. E., de 09 de dezembro de 2022, foi homologada a lista unitária de ordenação final relativa ao procedimento concursal destinado ao preenchimento de 9 (nove) postos de trabalho de enfermeiro especialista, da carreira de enfermagem e especial de enfermagem de Saúde Mental e Psiquiátrica, no âmbito do mapa de pessoal do Hospital - [nome], E. P. E., a que se reporta o [Aviso (extrato) n.º 12759/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/12759-2022-185229314), publicado na 2.ª série do Diário da República, n.º 122, de 27 de junho.
 
-1 - Marina Joana Pires Nunes - 13,80 valores;
+1 - [nome] - 13,80 valores;
 
-2 - Diana Cunha Afonso - 13,76 valores;
+2 - [nome] - 13,76 valores;
 
-3 - Paulo Jorge Nascimento Teixeira - 13,44 valores;
+3 - [nome] - 13,44 valores;
 
-4 - Soraia Marques Lopes Ferreira - 13,40 valores;
+4 - [nome] - 13,40 valores;
 
-5 - Ana Margarida Dâmaso - 12,90 valores;
+5 - [nome] - 12,90 valores;
 
-6 - Inês Maria Vieira Monteiro Ferreira Baptista - 11,60 valores;
+6 - [nome] - 11,60 valores;
 
-7 - Maria do Carmo Fialho Vargas - 11,60 valores;
+7 - [nome] - 11,60 valores;
 
-8 - Sara Isabel Guerrilha Martins - 11,40 valores;
+8 - [nome] - 11,40 valores;
 
-9 - Maria Helena Quinta Guerreiro - 10,45 valores;
+9 - [nome] - 10,45 valores;
 
 A presente homologação será disponibilizada na página eletrónica do Hospital Garcia de Orta, E. P. E.
 

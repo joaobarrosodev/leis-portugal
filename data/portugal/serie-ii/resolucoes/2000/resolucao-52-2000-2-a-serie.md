@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ Assim:
 
 Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-Exonerar, a seu pedido, o Dr. Pedro Manuel da Almeida Gonçalves do cargo de vogal do conselho de gerência da ML - Metropolitano de Lisboa, E. P., com efeitos reportados a 7 de Abril de 2000.
+Exonerar, a seu pedido, o Dr. [nome] do cargo de vogal do conselho de gerência da ML - Metropolitano de Lisboa, E. P., com efeitos reportados a 7 de Abril de 2000.
 
 6 de Abril de 2000. - O Primeiro-Ministro, António Manuel de Oliveira Guterres.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -159,7 +161,7 @@ b) No caso de nascimentos múltiplos, será atribuído o subsídio equivalente a
 
 ###### Artigo 7.º — Processo de Candidatura
 
-1 - A candidatura deve ser formalizada através de impresso próprio, fornecido gratuitamente aos interessados pela Junta de Freguesia de Tamel São Veríssimo, sita na Avenida Central, 766, 4750-721 Tamel S. Veríssimo, Barcelos, ou através do sítio oficial da Freguesia de Tamel São Veríssimo (www.jf-tamelsaoverissimo.pt), e entregue na secretaria presencialmente desta mesma Autarquia Local.
+1 - A candidatura deve ser formalizada através de impresso próprio, fornecido gratuitamente aos interessados pela Junta de Freguesia de Tamel São Veríssimo, sita na Avenida [morada], [morada] [nome], Barcelos, ou através do sítio oficial da Freguesia de Tamel São Veríssimo (www.jf-tamelsaoverissimo.pt), e entregue na secretaria presencialmente desta mesma Autarquia Local.
 
 2 - A candidatura deverá ser acompanhada com os seguintes documentos:
 

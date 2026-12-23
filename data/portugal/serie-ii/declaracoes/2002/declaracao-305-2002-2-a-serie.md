@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 305/2002 (2.ª série)
 
-Declaração n.º 305/2002 (2.ª série). - Por ter sido publicada indevidamente no Diário da República, 2.ª série, n.º 172, de 27 de Julho de 2002, a p. 13 097, a equiparação a bolseiro pelo período de 15 dias, com início em 3 de Junho de 2002, do Doutor João Paulo Rodrigues Fernandes André, professor auxiliar, declara-se que a mesma deve ser considerada sem efeito.
+Declaração n.º 305/2002 (2.ª série). - Por ter sido publicada indevidamente no Diário da República, 2.ª série, n.º 172, de 27 de Julho de 2002, a p. 13 097, a equiparação a bolseiro pelo período de 15 dias, com início em 3 de Junho de 2002, do Doutor [nome], professor auxiliar, declara-se que a mesma deve ser considerada sem efeito.
 
-19 de Setembro de 2002. - O Chefe de Divisão, A. P. Falcão.
+19 de Setembro de 2002. - O Chefe de Divisão, [nome].

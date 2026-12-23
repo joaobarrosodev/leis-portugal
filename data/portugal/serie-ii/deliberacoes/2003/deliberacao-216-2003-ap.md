@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 216/2003 - AP
 
-Deliberação n.º 216/2003 - AP. - 1 - Considerando que o cargo de director do Internato Complementar de Clínica Geral da Sub-Região de Lisboa das Unidades B e C se encontra vago, ao abrigo e nos termos dos n.os 1 e 2 do artigo 13.º do Regulamento dos Internatos Complementares, aprovado pela [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho, e dos n.os 4 e 5 do despacho da Ministra da Saúde n.º 12 095/99, de 27 de Maio, publicado no Diário da República, 2.ª série, de 24 de Junho de 1999, sob proposta da coordenadora do Internato Complementar de Clínica Geral da Zona Sul, o conselho de administração da Região de Saúde de Lisboa e Vale do Tejo deliberou nomear a licenciada Clélia Maria Silva Saraiva Ferreira da Silva, chefe de serviço da carreira médica de clínica geral, a exercer funções no Centro de Saúde da Reboleira, para o exercício do cargo de directora do Internato Complementar de Clínica Geral da Sub-Região de Saúde de Lisboa das Unidades B e C.
+Deliberação n.º 216/2003 - AP. - 1 - Considerando que o cargo de director do Internato Complementar de Clínica Geral da Sub-Região de Lisboa das Unidades B e C se encontra vago, ao abrigo e nos termos dos n.os 1 e 2 do artigo 13.º do Regulamento dos Internatos Complementares, aprovado pela [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho, e dos n.os 4 e 5 do despacho da Ministra da Saúde n.º 12 095/99, de 27 de Maio, publicado no Diário da República, 2.ª série, de 24 de Junho de 1999, sob proposta da coordenadora do Internato Complementar de Clínica Geral da Zona Sul, o conselho de administração da Região de Saúde de Lisboa e Vale do Tejo deliberou nomear a licenciada [nome], chefe de serviço da carreira médica de clínica geral, a exercer funções no Centro de Saúde da Reboleira, para o exercício do cargo de directora do Internato Complementar de Clínica Geral da Sub-Região de Saúde de Lisboa das Unidades B e C.
 
 2 - O tempo destinado ao exercício das funções da directora agora nomeada é de vinte horas semanais, abrangendo a dispensa do exercício das funções inerentes ao respectivo lugar de origem, proporcionalmente, as actividades assistenciais e não assistenciais.
 

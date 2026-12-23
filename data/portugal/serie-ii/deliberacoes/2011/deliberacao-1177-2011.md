@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1177/2011
 
-Organização e Estrutura da Junta de Freguesia de S. Joao da Talha
+Organização e Estrutura da Junta de Freguesia de [nome]
 
 Para os devidos efeitos torna-se pública a Organização e Estrutura da Junta de Freguesia de S. João da Talha, aprovada pela Assembleia de Freguesia na sua sessão de 29 de Dezembro de 2010, sob proposta e mediante aprovação prévia da Junta de Freguesia de S. João da Talha na sua reunião de 10 de Dezembro de 2010.
 

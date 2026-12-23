@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,10 +96,10 @@ Portaria n.º 936/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Força 
 
 Quadro de oficiais MED:
 
-TCOR MED Res-QPfe 020495-B, José Luís Almeida de Pinho Lopes, CRMOB.
+TCOR [nome] [número], [nome], CRMOB.
 
 Conta esta situação desde 30 de Julho de 2004.
 
 Transita para o ARQC desde a mesma data.
 
-30 de Julho de 2004. - Por subdelegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director de Pessoal, em exercício de funções, José Carlos Faria Antunes, COR/PILAV.
+30 de Julho de 2004. - Por subdelegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director de Pessoal, em exercício de funções, [nome], COR/PILAV.

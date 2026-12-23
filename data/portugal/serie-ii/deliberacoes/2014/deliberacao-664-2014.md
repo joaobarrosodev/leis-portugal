@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 # Deliberação n.º 664/2014
 
-Ao abrigo das disposições conjugadas do n.º 1 do artigo 35.º do Código de Procedimento Administrativo (Decreto Lei n.º 442/91, de 15 de novembro, com as alterações introduzidas pelo Decreto [Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/lei/6-1996-621342), de 31 de janeiro) e n.º 3 do artigo 51.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de janeiro, delego, com efeitos imediatos, as competências que me são atribuídas pela alínea n) do n.º 1 do artigo 51.º do EOA, nas Delegações de Aveiro (área das Comarcas de Albergaria-a-Velha, Águeda, Anadia, Aveiro, Ílhavo, Oliveira do Bairro, Sever do Vouga e Vagos), Leiria (área das Comarcas de Leiria e Marinha Grande), Guarda (área das Comarcas de Almeida, Figueira de Castelo Rodrigo, Guarda, Meda, Pinhel, Sabugal, Trancoso, Vila Nova de Foz Coa, Celorico da Beira e Fornos de Algodres) e Viseu (área das Comarcas de Mangualde, Oliveira de Frades, Santa Comba Dão, S. Pedro do Sul, Sátão, Tondela, Viseu, Vouzela, Gouveia, Nelas, Oliveira do Hospital e Seia), bem como na Senhora Vogal do Conselho Distrital de Coimbra, Dra. Paula Fernando, para a área dos Agrupamentos de Delegações de Coimbra e Castelo Branco, e, ainda, para a área das Comarcas não abrangidas pela delegação de competências nas Delegações.
+Ao abrigo das disposições conjugadas do n.º 1 do artigo 35.º do Código de Procedimento Administrativo (Decreto Lei n.º 442/91, de 15 de novembro, com as alterações introduzidas pelo Decreto [Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/lei/6-1996-621342), de 31 de janeiro) e n.º 3 do artigo 51.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de janeiro, delego, com efeitos imediatos, as competências que me são atribuídas pela alínea n) do n.º 1 do artigo 51.º do EOA, nas Delegações de Aveiro (área das Comarcas de Albergaria-a-Velha, Águeda, Anadia, Aveiro, Ílhavo, Oliveira do Bairro, Sever do Vouga e Vagos), Leiria (área das Comarcas de Leiria e Marinha Grande), Guarda (área das Comarcas de Almeida, Figueira de Castelo Rodrigo, Guarda, Meda, Pinhel, Sabugal, Trancoso, Vila Nova de Foz Coa, Celorico da Beira e Fornos de Algodres) e Viseu (área das Comarcas de Mangualde, Oliveira de Frades, Santa Comba Dão, S. Pedro do Sul, Sátão, Tondela, Viseu, Vouzela, Gouveia, Nelas, Oliveira do Hospital e Seia), bem como na Senhora Vogal do Conselho Distrital de Coimbra, Dra. [nome], para a área dos Agrupamentos de Delegações de Coimbra e Castelo Branco, e, ainda, para a área das Comarcas não abrangidas pela delegação de competências nas Delegações.
 
 Ficam ratificados os atos que, no âmbito das competências ora delegadas, tenham sido praticados desde 14 de fevereiro de 2014.
 

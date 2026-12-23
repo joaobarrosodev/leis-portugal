@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ validation:
 
 # Declaração de Retificação n.º 151/2026/2
 
-No Diário da República, 2.ª série, n.º 28, de 10 de fevereiro de 2026, foi publicado com inexatidão o Despacho n.º 1646/2026, relativo à designação, em comissão de serviço, da licenciada Ana Cristina Rodrigues Caetano Rôlo, no exercício do cargo de chefe de divisão do Gabinete de Planeamento Estratégico e Formação, cargo de direção intermédia de 2.º grau.
+No Diário da República, 2.ª série, n.º 28, de 10 de fevereiro de 2026, foi publicado com inexatidão o Despacho n.º 1646/2026, relativo à designação, em comissão de serviço, da licenciada [nome], no exercício do cargo de chefe de divisão do Gabinete de Planeamento Estratégico e Formação, cargo de direção intermédia de 2.º grau.
 
 Assim, onde se lê:
 
 «Nos termos do disposto nos artigos 20.º e 27.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, determino o seguinte:
 
-1 - Considerando que o cargo de Chefe da Divisão do Gabinete de Planeamento Estratégico e Formação se encontra vago, por termo da comissão de serviço, da Licenciada Maria Salomé de Sousa Quinteiro Ribeiro, no exercício do cargo de Chefe da Divisão Gabinete de Planeamento Estratégico e Formação, cargo de direção intermédia de 2.º grau.
+1 - Considerando que o cargo de Chefe da Divisão do Gabinete de Planeamento Estratégico e Formação se encontra vago, por termo da comissão de serviço, da Licenciada [nome], no exercício do cargo de Chefe da Divisão Gabinete de Planeamento Estratégico e Formação, cargo de direção intermédia de 2.º grau.
 
 2 - A ora designada possui os requisitos legais exigidos, nos termos do artigo 20.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, a competência técnica, a aptidão, a experiência profissional e a formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, evidenciados na nota curricular anexa ao presente despacho e do qual faz parte integrante.
 
@@ -100,9 +102,9 @@ Assim, onde se lê:
 
 deve ler-se:
 
-«Considerando que o cargo de Chefe da Divisão do Gabinete de Planeamento Estratégico e Formação se encontra vago, por termo da comissão de serviço, da Licenciada Maria Salomé de Sousa Quinteiro Ribeiro.
+«Considerando que o cargo de Chefe da Divisão do Gabinete de Planeamento Estratégico e Formação se encontra vago, por termo da comissão de serviço, da Licenciada [nome].
 
-Ao abrigo do disposto nos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, designo, em regime de substituição, a Licenciada Ana Cristina Rodrigues Caetano Rôlo no cargo de Chefe da Divisão do Gabinete de Planeamento Estratégico e Formação, uma vez que após análise curricular, se verificou que a mesma, para além de possuir os requisitos legais exigidos para o provimento do cargo, corresponde ao perfil pretendido para prosseguir as atribuições e objetivos do serviço, evidenciado na nota curricular anexa ao presente despacho do qual faz parte integrante.
+Ao abrigo do disposto nos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, designo, em regime de substituição, a Licenciada [nome] no cargo de Chefe da Divisão do Gabinete de Planeamento Estratégico e Formação, uma vez que após análise curricular, se verificou que a mesma, para além de possuir os requisitos legais exigidos para o provimento do cargo, corresponde ao perfil pretendido para prosseguir as atribuições e objetivos do serviço, evidenciado na nota curricular anexa ao presente despacho do qual faz parte integrante.
 
 A presente designação produz efeitos a partir de 1 de janeiro de 2026.»
 

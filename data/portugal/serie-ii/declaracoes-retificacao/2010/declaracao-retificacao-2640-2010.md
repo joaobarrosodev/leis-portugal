@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2640/2010
 
-Para os devidos efeitos, rectifica-se o aviso n.º 21 253/2010, publicado no Diário da República, 2.ª série, n.º 206, de 22 de Outubro de 2010, pelo que onde se lê «Sara Mieiro Ferreira da Silva Oliveira» deve ler-se «Sara Mieiro dos Santos», referente ao procedimento concursal n.º 2/2010.
+Para os devidos efeitos, rectifica-se o aviso n.º 21 253/2010, publicado no Diário da República, 2.ª série, n.º 206, de 22 de Outubro de 2010, pelo que onde se lê «[nome]» deve ler-se «[nome]», referente ao procedimento concursal n.º 2/2010.
 
 15 de Novembro de 2010. - O Presidente da Câmara, Mário João Ferreira da Silva Oliveira.
 

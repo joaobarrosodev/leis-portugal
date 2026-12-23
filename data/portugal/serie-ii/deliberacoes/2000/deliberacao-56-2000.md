@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 56/2000. - Por deliberação do conselho directivo deste Centro Regional de 29 de Outubro de 1999 e despacho de 14 de Outubro de 1999 do Secretário Regional dos Assuntos Sociais e Parlamentares da Região Autónoma da Madeira:
 
-Paula Alexandra Arvela dos Reis Grave, assistente administrativa do quadro de pessoal do Centro de Segurança Social da Madeira - autorizada a sua transferência na mesma categoria e carreira para o quadro de pessoal do Centro Regional de Segurança Social do Algarve.
+[nome], assistente administrativa do quadro de pessoal do Centro de Segurança Social da Madeira - autorizada a sua transferência na mesma categoria e carreira para o quadro de pessoal do Centro Regional de Segurança Social do Algarve.
 
 7 de Janeiro de 2000. - Pelo Conselho Directivo, Jorge Manuel do Nascimento Botelho.

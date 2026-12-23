@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Regulamento n.º 369/2014
 
-A Escola Superior Ribeiro Sanches S. A., entidade instituidora da Escola Superior de Saúde Ribeiro Sanches, cujo interesse público é reconhecido pelo [Decreto-Lei n.º 2/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2002-584863), de 11 de janeiro, procede, nos termos do n.º 1 do artigo 10.º, do n.º 2 do artigo 11.º e do n.º 3 do artigo 24.º do [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937), de 18 de março, à publicação do Regulamento dos Cursos Técnicos Superiores Profissionais.
+A Escola Superior Ribeiro Sanches S. A., entidade instituidora da Escola Superior de Saúde [nome], cujo interesse público é reconhecido pelo [Decreto-Lei n.º 2/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2002-584863), de 11 de janeiro, procede, nos termos do n.º 1 do artigo 10.º, do n.º 2 do artigo 11.º e do n.º 3 do artigo 24.º do [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937), de 18 de março, à publicação do Regulamento dos Cursos Técnicos Superiores Profissionais.
 
 31 de julho de 2014. - O Presidente do Conselho de Administração, Manuel de Almeida Damásio.
 

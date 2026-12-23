@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Delegação de Poderes
 
-Nos termos do disposto nos artigos 44.º e seguintes do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 17 de janeiro, e ao abrigo do n.º 1 do artigo 27.º dos Estatutos da Entidade Reguladora para a Comunicação Social - ERC, adotados pela [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de novembro, o Conselho Regulador da Entidade Reguladora para a Comunicação Social delega na licenciada Ana Isabel Dias de Sousa Ferreira, técnica superior da ERC, nomeada em regime de comissão de serviço como Coordenadora da Unidade de Contraordenações com possibilidade de subdelegação: os poderes previstos na alínea ac) do n.º 3 do artigo 24.º dos Estatutos da Entidade Reguladora para a Comunicação Social, atribuídos ao Conselho Regulador pelos Estatutos da ERC ou por qualquer outro diploma legal, relativos à condução do processamento das contraordenações cometidas através de órgão de comunicação social em matéria afeta ao Departamento de Análise de Media, Departamento Jurídico, Departamento de Supervisão, Unidade de Transparência dos Media e Unidade de Registos incluindo os poderes para deduzir acusação, proceder à inquirição de testemunhas e demais diligências instrutórias, bem como para a elaboração da proposta de aplicação das respetivas coimas e sanções acessórias, com exceção da decisão final do processo de contraordenação cuja competência continua reservada exclusivamente para o Conselho Regulador.
+Nos termos do disposto nos artigos 44.º e seguintes do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 17 de janeiro, e ao abrigo do n.º 1 do artigo 27.º dos Estatutos da Entidade Reguladora para a Comunicação Social - ERC, adotados pela [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de novembro, o Conselho Regulador da Entidade Reguladora para a Comunicação Social delega na licenciada [nome], técnica superior da ERC, nomeada em regime de comissão de serviço como Coordenadora da Unidade de Contraordenações com possibilidade de subdelegação: os poderes previstos na alínea ac) do n.º 3 do artigo 24.º dos Estatutos da Entidade Reguladora para a Comunicação Social, atribuídos ao Conselho Regulador pelos Estatutos da ERC ou por qualquer outro diploma legal, relativos à condução do processamento das contraordenações cometidas através de órgão de comunicação social em matéria afeta ao Departamento de Análise de Media, Departamento Jurídico, Departamento de Supervisão, Unidade de Transparência dos Media e Unidade de Registos incluindo os poderes para deduzir acusação, proceder à inquirição de testemunhas e demais diligências instrutórias, bem como para a elaboração da proposta de aplicação das respetivas coimas e sanções acessórias, com exceção da decisão final do processo de contraordenação cuja competência continua reservada exclusivamente para o Conselho Regulador.
 
 A presente deliberação produz efeitos a partir desta data, sendo ratificados todos os atos praticados desde o dia 07 de março de 2024, nos termos do disposto no artigo 164.º do Código do Procedimento Administrativo.
 

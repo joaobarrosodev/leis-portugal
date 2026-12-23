@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3978/2005 - AP. - Por deliberação de 7 de Outubro de 2005 do conselho de administração da Administração Regional de Saúde do Centro, ratificado pela mesma deliberação:
 
-Dulce Maria Oliveira Rodrigues e Maria Alice Godinho Gonçalves, assistentes administrativas - autorizada a celebração do contrato de trabalho a termo, por um período de três meses, com início em 17 de Outubro de 2005, para o Centro de Saúde de Soure. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistentes administrativas - autorizada a celebração do contrato de trabalho a termo, por um período de três meses, com início em 17 de Outubro de 2005, para o Centro de Saúde de Soure. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 22 de Novembro de 2005. - A Coordenadora, Isabel Maria Diniz dos Santos Alves Ventura.

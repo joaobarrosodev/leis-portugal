@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,18 +84,18 @@ validation:
 
 # Deliberação n.º 1353/2005
 
-Deliberação n.º 1353/2005. - Por deliberação do conselho de administração do Hospital de Sousa Martins de 21 de Setembro de 2005, foi autorizada a alteração da composição do júri do concurso interno geral de acesso à categoria de enfermeiro-chefe, publicado no Diário da República, 2.ª série, n.º 182, de 4 de Agosto de 2004, tendo na mesma data sido homologado novo júri com a seguinte constituição:
+Deliberação n.º 1353/2005. - Por deliberação do conselho de administração do Hospital de Sousa [nome] de 21 de Setembro de 2005, foi autorizada a alteração da composição do júri do concurso interno geral de acesso à categoria de enfermeiro-chefe, publicado no Diário da República, 2.ª série, n.º 182, de 4 de Agosto de 2004, tendo na mesma data sido homologado novo júri com a seguinte constituição:
 
-Presidente - Maria Matilde Afonso da Silva Cardoso, enfermeira-directora.
+Presidente - [nome], enfermeira-directora.
 
-1.º vogal efectivo - Maria Julieta Nunes Borrego, enfermeira-supervisora.
+1.º vogal efectivo - [nome], enfermeira-supervisora.
 
-2.º vogal efectivo - Manuel Domingos Pires Monteiro Ramos, enfermeiro-chefe.
+2.º vogal efectivo - [nome], enfermeiro-chefe.
 
-1.º vogal suplente - Domingos Martins Rodrigues, enfermeiro-chefe.
+1.º vogal suplente - [nome], enfermeiro-chefe.
 
-2.º vogal suplente - David Manuel Pinto Coutinho, enfermeiro-chefe.
+2.º vogal suplente - [nome], enfermeiro-chefe.
 
-Todos os elementos do júri fazem parte do quadro de pessoal do Hospital de Sousa Martins, Guarda.
+Todos os elementos do júri fazem parte do quadro de pessoal do Hospital de Sousa [nome], Guarda.
 
 28 de Setembro de 2005. - O Presidente do Conselho de Administração, Fernando Monteiro Girão.

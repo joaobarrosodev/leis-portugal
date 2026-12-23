@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,66 +92,66 @@ Portaria n.º 57/2000 (2.ª série). - Manda o Governo da República Portuguesa,
 
 Infantaria:
 
-(840026) Francisco José Martins Rodrigues - 1 de Janeiro de 1998.
+([número]) [nome] - 1 de Janeiro de 1998.
 
-(696043) Agostinho da Silva Correia - 1 de Janeiro de 1998.
+([número]) [nome] - 1 de Janeiro de 1998.
 
-(726235) Francisco António Cóias de Oliveira - 1 de Janeiro de 1998.
+([número]) [nome] - 1 de Janeiro de 1998.
 
-(849914) José Mário Porteira de Almeida - 1 de Janeiro de 1998.
+([número]) [nome] - 1 de Janeiro de 1998.
 
-(746206) Viriato Amoedo Rodrigues - 1 de Janeiro de 1998.
+([número]) [nome] - 1 de Janeiro de 1998.
 
-(756266) Abílio Alves Barreira - 1 de Janeiro de 1998.
+([número]) [nome] - 1 de Janeiro de 1998.
 
-(840025) Eduardo Augusto Marques Fernandes - 1 de Janeiro de 1998.
+([número]) [nome] - 1 de Janeiro de 1998.
 
-(840037) Carlos Alberto - 1 de Janeiro de 1998.
+([número]) [nome] - 1 de Janeiro de 1998.
 
-(840019) Pedro António Gonçalves de Almeida - 1 de Janeiro de 1998.
+([número]) [nome] - 1 de Janeiro de 1998.
 
-(840016) Carlos Alberto Pedrosa Vieira - 1 de Janeiro de 1998.
+([número]) [nome] - 1 de Janeiro de 1998.
 
-(840015) Carlos Manuel Gervásio Branco - 1 de Janeiro de 1998.
+([número]) [nome] - 1 de Janeiro de 1998.
 
-(840023) Albano da Conceição Martins Pereira - 1 de Janeiro de 1998.
+([número]) [nome] - 1 de Janeiro de 1998.
 
-(840047) António José Fernandes Rosa - 1 de Janeiro de 1998.
+([número]) [nome] - 1 de Janeiro de 1998.
 
-(840024) José Manuel Monteiro Antunes - 1 de Janeiro de 1998.
+([número]) [nome] - 1 de Janeiro de 1998.
 
-(840013) Carlos Alberto Gomes dos Santos - 1 de Janeiro de 1998.
+([número]) [nome] - 1 de Janeiro de 1998.
 
-(840035) António José Mendes de Oliveira - 1 de Janeiro de 1998.
+([número]) [nome] - 1 de Janeiro de 1998.
 
-(840034) Francisco José Damião - 22 de Janeiro de 1998.
+([número]) [nome] - 22 de Janeiro de 1998.
 
-(840038) Victor Alberto Dias Rosa - 25 de Janeiro de 1998.
+([número]) [nome] - 25 de Janeiro de 1998.
 
-(840030) Fernando José Machado Nascimento - 21 de Fevereiro de 1998.
+([número]) [nome] - 21 de Fevereiro de 1998.
 
-(706185) José Joaquim Rosado Rocha - 2 de Março de 1998.
+([número]) [nome] - 2 de Março de 1998.
 
-(686150) Felisbino Monteiro Garcia - 9 de Maio de 1998.
+([número]) [nome] - 9 de Maio de 1998.
 
-(786192) António dos Santos Martins Fernandes - 27 de Maio de 1998.
+([número]) [nome] - 27 de Maio de 1998.
 
-(776099) João da Silva Sousa - 27 de Maio de 1998.
+([número]) [nome] - 27 de Maio de 1998.
 
-(756267) Eduardo Duarte da Silva Branco - 27 de Maio de 1998.
+([número]) [nome] - 27 de Maio de 1998.
 
 Cavalaria:
 
-(840044) Bartolomeu Nuno Guanilho da Costa Cabral - 1 de Janeiro de 1998.
+([número]) [nome] - 1 de Janeiro de 1998.
 
-(840042) Rui Ferreira Pereira - 1 de Janeiro de 1998.
+([número]) [nome] - 1 de Janeiro de 1998.
 
-(840046) Jorge Manuel Gaspar Esteves - 2 de Março de 1998.
+([número]) [nome] - 2 de Março de 1998.
 
 Administração militar:
 
-(840056) João Carlos Santos Carvalho - 1 de Janeiro de 1998.
+([número]) [nome] - 1 de Janeiro de 1998.
 
-(840054) João Fernandes Pedrosa - 1 de Janeiro de 1998.
+([número]) [nome] - 1 de Janeiro de 1998.
 
 28 de Dezembro de 1999. - Pelo Ministro da Administração Interna, Luís Manuel Santos Silva Patrão, Secretário de Estado da Administração Interna.

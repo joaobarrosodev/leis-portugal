@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -222,9 +224,9 @@ f) Documentos em mau estado de conservação.
 
 7 - Após concretizada a oferta ou doação, toda a documentação passa a ser propriedade da BMVC, reservando-se a esta o direito de tratar de forma diferenciada situações especiais, de acordo com as circunstâncias em causa.
 
-###### Artigo 13.º — Regras de utilização da Sala Couto Viana
+###### Artigo 13.º — Regras de utilização da Sala [nome]
 
-1 - A Sala Couto Viana da Biblioteca Municipal constitui um espaço privilegiado de promoção do livro e da leitura, assim como de outras iniciativas de índole cultural e de manifesto interesse municipal.
+1 - A Sala [nome] Municipal constitui um espaço privilegiado de promoção do livro e da leitura, assim como de outras iniciativas de índole cultural e de manifesto interesse municipal.
 
 2 - A utilização deste espaço destina-se prioritariamente a atos organizados ou patrocinados pela Biblioteca e pela Câmara.
 
@@ -244,11 +246,11 @@ f) Recursos materiais (equipamento e adaptação do espaço);
 
 g) Período de utilização (preparação, realização e desmontagem).
 
-4 - A Sala Couto Viana poderá ser cedida por períodos temporários gratuita ou onerosamente, sendo o valor monetário definido de acordo com o Regulamento de Liquidação e Cobrança de Taxas Municipais.
+4 - A Sala [nome] poderá ser cedida por períodos temporários gratuita ou onerosamente, sendo o valor monetário definido de acordo com o Regulamento de Liquidação e Cobrança de Taxas Municipais.
 
 5 - Estão isentas do pagamento da taxa de utilização a que se refere o número anterior as iniciativas nas áreas da cultura, da formação, nomeadamente no campo da educação e do desporto, da solidariedade ou de caráter cívico.
 
-6 - A Sala Couto Viana e o equipamento cedido pela Biblioteca ficam sob a plena responsabilidade da entidade promotora, comprometendo-se esta a zelar pela sua boa utilização e conservação. Qualquer dano causado, será sujeito a indemnização.
+6 - A Sala [nome] e o equipamento cedido pela Biblioteca ficam sob a plena responsabilidade da entidade promotora, comprometendo-se esta a zelar pela sua boa utilização e conservação. Qualquer dano causado, será sujeito a indemnização.
 
 7 - A venda de livros ou quaisquer outros produtos, deverá ser mencionada na proposta de cedência e, se autorizada, será efetuada pelos próprios interessados em local e modo a estabelecer;
 

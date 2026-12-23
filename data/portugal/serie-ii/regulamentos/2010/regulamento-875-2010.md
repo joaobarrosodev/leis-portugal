@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -354,9 +356,9 @@ l) Promover todos os procedimentos que se mostrem necessários à boa gestão do
 
 Os acertos e ou rectificações das áreas das propriedades constantes do plano municipal de ordenamento do território, e sua prova, têm que ser acauteladas pelos proprietários e seus confrontantes no quadro de implementação do mesmo, atendendo a que o concelho de Loulé não possui cadastro predial oficial, da responsabilidade do Instituto Geográfico Português.
 
-###### Artigo 16.º — Plano de Pormenor de Loulé Sul
+###### Artigo 16.º — Plano de Pormenor de [nome]
 
-O presente regulamento aplica-se, com as devidas adaptações, ao Plano de Pormenor de Loulé Sul (PPLS), ratificado pela [Resolução do Conselho de Ministros n.º 123/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/123-2006-541595), publicada no Diário da República, 1.ª série, N.º 187, de 27 de Setembro de 2006, (rectificado pela [Rectificação n.º 1286/2008](https://diariodarepublica.pt/dr/detalhe/rectificacao/1286-2008-3000470), publicado no Diário da República, 2.ª série, n.º 109, de 6 de Junho de 2008).
+O presente regulamento aplica-se, com as devidas adaptações, ao Plano de Pormenor de [nome] (PPLS), ratificado pela [Resolução do Conselho de Ministros n.º 123/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/123-2006-541595), publicada no Diário da República, 1.ª série, N.º 187, de 27 de Setembro de 2006, (rectificado pela [Rectificação n.º 1286/2008](https://diariodarepublica.pt/dr/detalhe/rectificacao/1286-2008-3000470), publicado no Diário da República, 2.ª série, n.º 109, de 6 de Junho de 2008).
 
 ###### Artigo 17.º — Delegação de Competências
 

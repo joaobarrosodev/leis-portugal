@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -208,7 +210,7 @@ d) Os veículos de transporte eventual podem ser utilizados pelas autarquias loc
 
 1 - Salvo em casos devidamente justificados e superiormente autorizados os veículos da frota municipal referidos nas alíneas b) e c) do n.º 2 do artigo anterior, com exceção do serviço de «Táxi», só podem circular na área do concelho de Vila Nova de Gaia.
 
-2 - Os veículos autorizados a circular fora do concelho só o podem fazer nos concelhos limítrofes (Espinho, Santa Maria da Feira, Porto, Gondomar, Matosinhos, Maia, Valongo, Vila do Conde e Póvoa de Varzim), mediante autorização prévia do dirigente máximo do serviço respetivo ou equiparado.
+2 - Os veículos autorizados a circular fora do concelho só o podem fazer nos concelhos limítrofes (Espinho, Santa Maria da Feira, Porto, Gondomar, Matosinhos, Maia, Valongo, Vila do [nome]), mediante autorização prévia do dirigente máximo do serviço respetivo ou equiparado.
 
 3 - A autorização de saída para além dos limites fixados no ponto anterior depende de autorização do dirigente máximo do serviço, com competência delegada, da área de gestão da frota municipal.
 

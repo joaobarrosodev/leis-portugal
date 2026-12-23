@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ o) Plafom para despesas de gestão: somatório dos valores das ordens de pagamen
 
 p) Plafom para despesas gerais: valor que o titular pode autorizar por cada ocorrência, isto é, pelo valor do respetivo documento.
 
-3 - Nos termos do artigo 21.º do Regulamento Interno do Instituto de Seguros de Portugal (ISP), aprovado pelo Despacho n.º 53/2002-SETF, de 18 de janeiro, e para o funcionamento dos serviços do ISP, o respetivo Conselho Diretivo delega poderes em cada um dos membros do Conselho Diretivo, Professor Doutor José António Figueiredo Almaça, Dr. Filipe Alexandre Aleman Ferreira Serrano, e Professora Doutora Maria de Nazaré Rala Esparteiro Barroso, para aprovar a regularização de sinistros e reembolsos, decorrentes de processos extrajudiciais ou judiciais, bem como para validar as correspondentes indemnizações e autorizar a realização de despesas de gestão e despesas gerais, com os seguintes limites:
+3 - Nos termos do artigo 21.º do Regulamento Interno do Instituto de Seguros de Portugal (ISP), aprovado pelo Despacho n.º 53/2002-SETF, de 18 de janeiro, e para o funcionamento dos serviços do ISP, o respetivo Conselho Diretivo delega poderes em cada um dos membros do Conselho Diretivo, Professor Doutor [nome], Dr. [nome], e Professora [nome], para aprovar a regularização de sinistros e reembolsos, decorrentes de processos extrajudiciais ou judiciais, bem como para validar as correspondentes indemnizações e autorizar a realização de despesas de gestão e despesas gerais, com os seguintes limites:
 
 a) Plafom decisório em sinistros, contencioso de sinistros, reembolsos e contencioso de reembolsos: 150 000 (euro).
 
@@ -159,7 +161,7 @@ c) Plafom para despesas de gestão: 500 (euro).
 
 11 - Nos casos referidos nos dois números anteriores, tem poderes para autorizar a despesa, aprovar a indemnização ou decidir sobre o reembolso quem, imediatamente acima na estrutura hierárquica, tenha poderes para o efeito.
 
-12 - São delegados poderes na Dr.ª Maria Jacinta Dias, responsável pelo Departamento Financeiro (DFI), para autorizar ou proceder a pagamentos de indemnizações, despesas de gestão e despesas gerais, desde que previamente aprovadas ou autorizadas nos termos da presente deliberação, e após verificar a legalidade do documento suporte da despesa e a existência de disponibilidade orçamental e de tesouraria.
+12 - São delegados poderes na Dr.ª [nome], responsável pelo Departamento Financeiro (DFI), para autorizar ou proceder a pagamentos de indemnizações, despesas de gestão e despesas gerais, desde que previamente aprovadas ou autorizadas nos termos da presente deliberação, e após verificar a legalidade do documento suporte da despesa e a existência de disponibilidade orçamental e de tesouraria.
 
 13 - A presente deliberação entra imediatamente em vigor.
 

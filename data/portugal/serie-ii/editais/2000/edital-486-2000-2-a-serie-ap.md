@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -181,7 +183,7 @@ O CLEMB é composto pelos membros que a seguir se discriminam:
 
 10) Representante da Escola E. B. 2,3 Santiago Maior;
 
-11) Representante da Escola E. B. 2,3 Mário Beirão;
+11) Representante da Escola E. B. 2,3 [nome];
 
 12) Representante das I. P. S. S. com valência de jardim-de-infância;
 

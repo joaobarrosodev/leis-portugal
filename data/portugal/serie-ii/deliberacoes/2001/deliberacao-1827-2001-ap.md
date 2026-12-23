@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 1827/2001 - AP
 
-Deliberação n.º 1827/2001 - AP. - Por deliberação dos conselhos de administração do Hospital de São Bernardo - Setúbal e do Hospital Ortopédico Sant'Iago do Outão, respectivamente de 29 e 31 de Agosto de 2001:
+Deliberação n.º 1827/2001 - AP. - Por deliberação dos conselhos de administração do Hospital de São Bernardo - Setúbal e do Hospital Ortopédico Sant'[nome], respectivamente de 29 e 31 de Agosto de 2001:
 
-Fernanda Manuela Loureiro, enfermeira do quadro do Hospital de São Bernardo - Setúbal - autorizada a praticar o regime de acumulação de trinta e cinco horas semanais, com efeitos a partir de 3 de Setembro de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira do quadro do Hospital de São Bernardo - Setúbal - autorizada a praticar o regime de acumulação de trinta e cinco horas semanais, com efeitos a partir de 3 de Setembro de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 17 de Setembro de 2001. - O Director, Alfredo Lacerda Cabral.

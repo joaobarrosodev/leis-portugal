@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 49/2025
 
-Na sequência do procedimento concursal conducente ao recrutamento de pessoal médico para a categoria de Assistente Graduado Sénior de Medicina Geral e Familiar, aberto pelo [Aviso (extrato) n.º 15290/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/15290-2024-873180359), publicado no Diário da República, 2.ª série, n.º 142, de 24 de julho de 2024 e pela deliberação do Conselho de Administração da Unidade Local de Saúde do Alto Minho, E. P. E., de 28 de novembro de 2024, o Dr. António Nelson Gomes Rodrigues, Assistente Graduado de Medicina Geral e Familiar, é nomeado Assistente Graduado Sénior de Medicina Geral e Familiar, da carreira especial médica, do mapa de pessoal da Unidade Local de Saúde do Alto Minho, E. P. E., com efeitos à data da publicação no Diário da República, ficando exonerado da categoria anterior.
+Na sequência do procedimento concursal conducente ao recrutamento de pessoal médico para a categoria de Assistente Graduado Sénior de Medicina Geral e Familiar, aberto pelo [Aviso (extrato) n.º 15290/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/15290-2024-873180359), publicado no Diário da República, 2.ª série, n.º 142, de 24 de julho de 2024 e pela deliberação do Conselho de Administração da Unidade Local de Saúde do Alto Minho, E. P. E., de 28 de novembro de 2024, o Dr. [nome], Assistente Graduado de Medicina Geral e Familiar, é nomeado Assistente Graduado Sénior de Medicina Geral e Familiar, da carreira especial médica, do mapa de pessoal da Unidade Local de Saúde do Alto Minho, E. P. E., com efeitos à data da publicação no Diário da República, ficando exonerado da categoria anterior.
 
 26 de dezembro de 2024. - A Vogal Executiva do Conselho de Administração, Susana Maria Lopes Cardoso.
 

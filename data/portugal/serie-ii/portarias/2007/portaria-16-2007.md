@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
-Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo à ENERALTIUS - Produção de Energia Eléctrica, S. A., pessoa colectiva n.º 504308408, do prédio rústico com a área de 6680 m2, inscrito na matriz predial rústica da freguesia de Bucelas sob o artigo 3, secção AA, descrito na 2.ª Conservatória do Registo Predial de Loures na ficha n.º 3962/20060119, e registado, a favor do Estado, pela inscrição G-20060119059;
+Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo à ENERALTIUS - Produção de Energia Eléctrica, S. A., pessoa colectiva n.º 504308408, do prédio rústico com a área de 6680 m2, inscrito na matriz predial rústica da freguesia de Bucelas sob o artigo [número], secção AA, descrito na 2.ª Conservatória do Registo Predial de Loures na ficha n.º 3962/20060119, e registado, a favor do Estado, pela inscrição G-20060119059;
 
 Reconhecer o interesse público da cessão, uma vez que o imóvel se destina a desenvolver o parque eólico de Fanhões para produção de energia eléctrica.
 

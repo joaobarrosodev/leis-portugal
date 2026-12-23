@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2473361:por
 title: Declaração n.º 215/2013
 short_title: null
-summary: Eleição do juiz conselheiro, Dr. Sebastião José Coutinho Póvoas, como vice-presidente do Supremo Tribunal de Justiça
+summary: Eleição do juiz conselheiro, Dr. [nome], como vice-presidente do Supremo Tribunal de Justiça
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 Por eleição realizada no dia 3 de outubro de 2013:
 
-Juiz Conselheiro Sebastião José Coutinho Póvoas - eleito Vice-Presidente do Supremo Tribunal de Justiça, nos termos dos artigos 49.º e 53.º da Lei de Organização e Funcionamento dos Tribunais Judiciais (aprovada pela [Lei n.º 52/2008](https://diariodarepublica.pt/dr/detalhe/lei/52-2008-453251), de 28 de agosto).
+Juiz Conselheiro [nome] - eleito Vice-Presidente do Supremo Tribunal de Justiça, nos termos dos artigos 49.º e 53.º da Lei de Organização e Funcionamento dos Tribunais Judiciais (aprovada pela [Lei n.º 52/2008](https://diariodarepublica.pt/dr/detalhe/lei/52-2008-453251), de 28 de agosto).
 
 4 de outubro de 2013. - O Administrador, Joaquim Pereira Delgado.
 

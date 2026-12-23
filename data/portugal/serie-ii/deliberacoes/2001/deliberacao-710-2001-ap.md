@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 710/2001 - AP. - Por deliberação do conselho de administração deste Hospital de 9 de Março de 2001:
 
-Dr. Jorge Manuel Gonçalves Aperta - nomeado definitivamente, precedendo concurso, assessor da carreira técnica superior de saúde (ramo de farmácia) do quadro de pessoal deste Hospital, a que corresponde o escalão 1, índice 160, da respectiva carreira, ficando exonerado da anterior categoria após aceitação do novo lugar.
+Dr. [nome] - nomeado definitivamente, precedendo concurso, assessor da carreira técnica superior de saúde (ramo de farmácia) do quadro de pessoal deste Hospital, a que corresponde o escalão 1, índice 160, da respectiva carreira, ficando exonerado da anterior categoria após aceitação do novo lugar.
 
 13 de Março de 2001. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

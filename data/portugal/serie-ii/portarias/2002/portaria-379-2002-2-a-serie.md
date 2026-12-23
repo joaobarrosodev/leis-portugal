@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 379/2002 (2.ª série)
 
-Portaria n.º 379/2002 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.os 3, alínea b), e 4, 2.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, nomear o capitão-de-fragata M (21278) Emanuel Maria de Montenegro Ferreira Coelho, para o cargo civil OTAN "Senior principal scientist" no Saclantcen, em Spézia, República de Itália.
+Portaria n.º 379/2002 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.os 3, alínea b), e 4, 2.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, nomear o capitão-de-fragata M ([número]) [nome], para o cargo civil OTAN "Senior principal scientist" no Saclantcen, em Spézia, República de Itália.
 
 A presente portaria produz efeitos desde 10 de Setembro de 2001. (Isenta de visto do Tribunal de Contas.)
 

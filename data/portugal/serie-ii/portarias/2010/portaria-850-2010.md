@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,51 +84,51 @@ validation:
 
 # Portaria n.º 850/2010
 
-Manda o Chefe do Estado-Maior da Armada, pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela Portaria 471/86 de 28 de Agosto de 1986, abater ao efectivo do Corpo de Alunos da Escola Naval, ingressarem nos quadros permanentes de acordo com o n.º 1 do artigo 167.º e serem promovidos ao posto de guarda-marinha da classe de Marinha, a contar de 01 de Outubro de 2010, de acordo com o artigo 213.º, ambos do EMFAR, os seguintes aspirantes do Curso "VALM Pereira Crespo":
+Manda o Chefe do Estado-Maior da Armada, pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela Portaria 471/86 de 28 de Agosto de 1986, abater ao efectivo do Corpo de Alunos da Escola Naval, ingressarem nos quadros permanentes de acordo com o n.º 1 do artigo 167.º e serem promovidos ao posto de guarda-marinha da classe de Marinha, a contar de 01 de Outubro de 2010, de acordo com o artigo 213.º, ambos do EMFAR, os seguintes aspirantes do Curso "VALM [nome]":
 
-20205 Catarina de Jesus Lázaro Sequeira Rolo
+[número] [nome]
 
-20805 António Carlos Gonçalves Tavares
+[número] [nome]
 
-20305 Luís Carlos dos Santos Melo
+[número] [nome]
 
-20404 André Francisco Taveira Seixas Nunes
+[número] [nome]
 
-26804 Tiago Emanuel Lopes Monteiro
+[número] [nome]
 
-22405 Ana Catarina Martinho Nunes
+[número] [nome]
 
-25805 Sérgio Filipe de Deus Pardal
+[número] [nome]
 
-22404 Miguel Relvas Pena Vargas da Costa
+[número] [nome]
 
-24605 João Pedro da Silva Ferreira
+[número] [nome]
 
-20405 Hugo Casanova Neves Agostinho
+[número] [nome]
 
-21405 Pedro Rodrigues Lopes
+[número] [nome]
 
-23704 Jorge Miguel Violante da Luz
+[número] [nome]
 
-23305 Pedro Miguel Torcato Faustino
+[número] [nome]
 
-24405 Leonel Alexandre Duarte Grácio Rodrigues
+[número] [nome]
 
-22105 Miguel da Câmara Leme Lançós de Sottomayor
+[número] [nome]
 
-24805 Bruno Miguel Nunes Esguedelhado
+[número] [nome]
 
-21505 Tiago Alberto Américo Mendes
+[número] [nome]
 
-25605 Tiago André Fernandes de Oliveira Martinho
+[número] [nome]
 
-21904 Tiago Miguel Vieira
+[número] [nome]
 
-21404 Fernando José Miranda de Moura e Silva
+[número] [nome]
 
-21905 Sofia Alexandre dos Santos
+[número] [nome]
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na escala de antiguidades do seu posto e classe à esquerda do 21804 guarda-marinha da classe de Marinha Nuno Miguel Martins Moreira da Costa.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na escala de antiguidades do seu posto e classe à esquerda do [número] guarda-marinha da classe de Marinha [nome].
 
 Os vencimentos do novo posto são devidos a partir de 01 de Outubro de 2010, nos termos do n.º 2 do Artigo 68.º do Estatuto dos Militares das Forças Armadas.
 

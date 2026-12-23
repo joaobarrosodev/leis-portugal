@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 449/2011
 
-Por ter saído com inexactidão o aviso n.º 3109/2011, publicado no Diário da República, 2.ª série, n.º 20, de 28 de Janeiro de 2011, rectifica-se que, no último parágrafo, onde se lê «Maria Cristina Silva Gonçalves Marrote - 17,40 valores» deve ler-se «Maria Cristina Silva Gonçalves Marrote - 18,87 valores».
+Por ter saído com inexactidão o aviso n.º 3109/2011, publicado no Diário da República, 2.ª série, n.º 20, de 28 de Janeiro de 2011, rectifica-se que, no último parágrafo, onde se lê «[nome] - 17,40 valores» deve ler-se «[nome] - 18,87 valores».
 
 14 de Fevereiro de 2011. - A Administradora, Elsa Rocha Sousa Justino.
 

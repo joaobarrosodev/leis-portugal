@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 7909/2026/2](https://diario
 
 Onde se lê:
 
-«Carina Branco Ramalho, celebrou contrato de trabalho em funções públicas por tempo indeterminado, em 1 de outubro de 2026, [...]»
+«[nome], celebrou contrato de trabalho em funções públicas por tempo indeterminado, em 1 de outubro de 2026, [...]»
 
 deve ler-se:
 
-«Carina Branco Ramalho, celebrou contrato de trabalho em funções públicas por tempo indeterminado, em 1 de outubro de 2025, cuja homologação da avaliação do período experimental ocorreu em 17 de março de 2026, tendo obtido a classificação de 17,67 valores.»
+«[nome], celebrou contrato de trabalho em funções públicas por tempo indeterminado, em 1 de outubro de 2025, cuja homologação da avaliação do período experimental ocorreu em 17 de março de 2026, tendo obtido a classificação de 17,67 valores.»
 
 14 de abril de 2026. - O Presidente da Câmara, Jorge Humberto Fernandes Cancelinha.
 

@@ -4,7 +4,7 @@ id: pt:dre:115366874:por
 title: Portaria n.º 311/2018
 short_title: null
 summary: Atribui competências alargadas ao Cônsul Honorário de Portugal em S. Luís do Maranhão, dependente do Vice-Consulado
-  de Portugal em Belém do Pará, no Brasil
+  de Portugal em [nome], no Brasil
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 O Ministro dos Negócios Estrangeiros pode autorizar que os cônsules honorários exerçam as competências próprias dos funcionários consulares, definidas nas alíneas a) a c) do n.º 3 do artigo 25.º do Regulamento Consular, aprovado pelo [Decreto-Lei n.º 71/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2009-603208) de 31 de março, na sua redação atual.
 
-O Consulado Honorário de Portugal em S. Luís do Maranhão, dependente do Vice-Consulado de Portugal em Belém do Pará, no Brasil, preenche os fatores previstos no n.º 4 do artigo 25.º do Regulamento Consular.
+O Consulado Honorário de Portugal em S. Luís do Maranhão, dependente do Vice-Consulado de Portugal em [nome], no Brasil, preenche os fatores previstos no n.º 4 do artigo 25.º do Regulamento Consular.
 
 Assim:
 

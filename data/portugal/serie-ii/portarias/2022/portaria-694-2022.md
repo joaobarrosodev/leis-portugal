@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -141,7 +143,7 @@ Assim, nos termos do disposto na alínea b) do n.º 1 do artigo 5.º e dos n.os 
 
 5 - Os encargos decorrentes da presente portaria serão suportados através das verbas do PRR, inscritas e a inscrever no Orçamento da Marinha.
 
-6 - Delegar, com faculdade de subdelegação, no Chefe do Estado-Maior da Armada, Almirante Henrique Eduardo Passaláqua de Gouveia e Melo, a competência para a prática de todos ao atos e formalidades a realizar na concretização da despesa autorizada, nomeadamente, procedimentos pré-contratuais e contratos deles consequentes até à sua completa execução.
+6 - Delegar, com faculdade de subdelegação, no Chefe do Estado-Maior da Armada, Almirante [nome], a competência para a prática de todos ao atos e formalidades a realizar na concretização da despesa autorizada, nomeadamente, procedimentos pré-contratuais e contratos deles consequentes até à sua completa execução.
 
 7 - A presente portaria produz efeitos a partir da data da sua publicação.
 

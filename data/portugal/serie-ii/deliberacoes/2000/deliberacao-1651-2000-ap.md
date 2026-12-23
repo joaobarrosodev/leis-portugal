@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 1651/2000 - AP. - Por deliberação de 25 de Maio de 2000 do 
 
 Autorizada a prorrogação do regime de horário acrescido, com efeitos a partir de 14 de Junho de 2000 até 1 de Junho de 2001, ao pessoal de enfermagem abaixo indicado:
 
-Lucinda Carriço Cunha Ferreira Letra.
+[nome].
 
 Autorizada a prorrogação do regime de horário acrescido, com efeitos a partir de 20 de Maio de 2000 até 1 de Junho de 2001, ao pessoal de enfermagem abaixo indicado:
 
-Maria Glória Oliveira Sousa Barreira Costa.
+[nome].
 
 18 de Agosto de 2000. - O Administrador-Delegado, Manuel Andrade.

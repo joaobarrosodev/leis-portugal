@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -74,14 +76,13 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:1878659:por
-  label: "Exonerado os Lic. Vítor Manuel Camacho de Carvalho e João Prates Bebiano pela RES.1-A/97IIS.1997.01.02.PCM DR.IIS\
-    \ [1]2ºSupl\0\0"
+  label: "Exonerado os Lic. [nome] pela RES.1-A/97IIS.1997.01.02.PCM DR.IIS [1]2ºSupl\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/1-a-1997-1878659
   date: '1997-01-02'
 - type: amended_by
   target: pt:dre:878909:por
-  label: "Exonerado, a partir do termo do respectivo mandato, o Gen. Narciso Mendes Dias, pela RES.182/98(2ªSÉRIE).1998.11.05.PCM\
-    \ DR.IIS [267] DE 18/NOV/1998\0\0"
+  label: "Exonerado, a partir do termo do respectivo mandato, o Gen. [nome], pela RES.182/98(2ªSÉRIE).1998.11.05.PCM DR.IIS\
+    \ [267] DE 18/NOV/1998\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/182-1998-878909
   date: '1998-11-05'
 article_structure:

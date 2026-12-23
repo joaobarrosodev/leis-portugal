@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 27/2000 (2.ª série) - AP. - Por despacho do conselho de administração do Hospital de Cândido de Figueiredo - Tondela de 6 de Outubro de 2000:
 
-Filomena Maria Duarte Silveiro, enfermeira-chefe - cessa a prática do regime de horário acrescido, a partir de 1 de Outubro de 2000.
+[nome], enfermeira-chefe - cessa a prática do regime de horário acrescido, a partir de 1 de Outubro de 2000.
 
 13 de Outubro de 2000. - O Administrador-Delegado, José Manuel Lopes Martins.

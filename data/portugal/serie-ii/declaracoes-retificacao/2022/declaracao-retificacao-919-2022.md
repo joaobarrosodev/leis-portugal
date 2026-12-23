@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,9 +91,9 @@ validation:
 
 Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 12119/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/12119-2022-202281083), de 17 de outubro, no Diário da República, 2.ª série, n.º 200, de 17 de outubro de 2022, retifica-se o seguinte:
 
-No sumário, onde se lê «[...] Sérgio José Vieira Pedro Pimenta.» deve ler-se «[...] Sérgio José Vieira Pedroso Pimenta.»
+No sumário, onde se lê «[...] [nome].» deve ler-se «[...] [nome].»
 
-No texto, onde se lê «[...] Sérgio José Vieira Pedro Pimenta.» deve ler-se «[...] Sérgio José Vieira Pedroso Pimenta.»
+No texto, onde se lê «[...] [nome].» deve ler-se «[...] [nome].»
 
 25 de outubro de 2022. - A Secretária-Geral da Procuradoria-Geral da República, Cristina Vicente, procuradora-geral adjunta.
 

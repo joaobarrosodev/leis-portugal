@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2032/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 18 de Julho de 2000:
 
-Maria de Lurdes de Jesus Leitão Norinha e Helena Isabel Pereira da Silva - nomeadas precedendo concurso público enfermeiras, da carreira de enfermagem do quadro de pessoal do Hospital de São Teotónio - Viseu, por conveniência de serviço, com início de funções a 19 de Julho de 2000. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeadas precedendo concurso público enfermeiras, da carreira de enfermagem do quadro de pessoal do Hospital de São Teotónio - Viseu, por conveniência de serviço, com início de funções a 19 de Julho de 2000. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 31 de Outubro de 2000. - O Chefe da Repartição de Pessoal, António Martins da Silva.

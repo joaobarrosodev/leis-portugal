@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,41 +84,41 @@ validation:
 
 # Portaria n.º 849/2010
 
-Manda o Chefe do Estado-Maior da Armada, pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela Portaria 471/86 de 28 de Agosto de 1986, abater ao efectivo do Corpo de Alunos da Escola Naval, ingressarem nos quadros permanentes de acordo com o n.º 1 do artigo 167.º e serem promovidos ao posto de guarda-marinha da classe de Engenheiros Navais, a contar de 01 de Outubro de 2010, de acordo com o artigo 213.º, ambos do EMFAR, os seguintes aspirantes do Curso "VALM Pereira Crespo":
+Manda o Chefe do Estado-Maior da Armada, pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela Portaria 471/86 de 28 de Agosto de 1986, abater ao efectivo do Corpo de Alunos da Escola Naval, ingressarem nos quadros permanentes de acordo com o n.º 1 do artigo 167.º e serem promovidos ao posto de guarda-marinha da classe de Engenheiros Navais, a contar de 01 de Outubro de 2010, de acordo com o artigo 213.º, ambos do EMFAR, os seguintes aspirantes do Curso "VALM [nome]":
 
-20005, Germano Gonçalves Capela
+[número], [nome]
 
-20605, João Guilherme Cercas Filipe
+[número], [nome]
 
-22305, Nuno Alexandre Antunes Martins Pessanha Santos
+[número], [nome]
 
-21805, Carlos Manuel Pimenta Imperadeiro
+[número], [nome]
 
-24905, Ricardo Filipe Torpes Limão
+[número], [nome]
 
-22505, Tiago Miguel Cunha Gomes
+[número], [nome]
 
-22905, Tiago Manuel Alves Rodrigues
+[número], [nome]
 
-22605, Artur Baptista Claro
+[número], [nome]
 
-26005, Pedro Lino Santana
+[número], [nome]
 
-24904, Sandro Filipe Perdigão Lemos
+[número], [nome]
 
-23505, Carlos Jorge Martelo Correia
+[número], [nome]
 
-21604, David Miguel Albino Pina
+[número], [nome]
 
-22805, Miguel José Roxo Felício
+[número], [nome]
 
-27004, Pedro Alexandre de Jesus Rodrigues
+[número], [nome]
 
-26704, Diogo António Correia de Oliveira
+[número], [nome]
 
-23204, João Francisco Pedro Graça da Mota
+[número], [nome]
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na escala de antiguidades do seu posto e classe à esquerda do 21704 guarda-marinha da classe de Engenheiros Navais João Daniel Santos Gardete.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na escala de antiguidades do seu posto e classe à esquerda do [número] guarda-marinha da classe de Engenheiros Navais [nome].
 
 Os vencimentos do novo posto são devidos a partir de 01 de Outubro de 2010, nos termos do n.º 2 do Artigo 68.º do Estatuto dos Militares das Forças Armadas.
 

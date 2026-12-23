@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 1558/2001 (2.ª série)
 
-Portaria n.º 1558/2001 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, exonerar a assistente administrativa especialista do quadro de pessoal civil do Exército (92005569), Maria Antonieta Bairros Rocha Alves, do cargo de secretária do Gabinete Conjunto dos Adidos junto da Embaixada de Portugal em Washington, Estados Unidos da América, cargo para o qual foi nomeada pela [Portaria n.º 690/99](https://diariodarepublica.pt/dr/detalhe/portaria/690-1999-433793) (2.ª série), de 21 de Junho, dos Ministros dos Negócios Estrangeiros e da Defesa Nacional, publicada no Diário da República, 2.ª série, n.º 158, de 9 de Julho de 1999, por não ter havido lugar à sua substituição.
+Portaria n.º 1558/2001 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, exonerar a assistente administrativa especialista do quadro de pessoal civil do Exército ([número]), [nome], do cargo de secretária do Gabinete Conjunto dos Adidos junto da Embaixada de Portugal em Washington, Estados Unidos da América, cargo para o qual foi nomeada pela [Portaria n.º 690/99](https://diariodarepublica.pt/dr/detalhe/portaria/690-1999-433793) (2.ª série), de 21 de Junho, dos Ministros dos Negócios Estrangeiros e da Defesa Nacional, publicada no Diário da República, 2.ª série, n.º 158, de 9 de Julho de 1999, por não ter havido lugar à sua substituição.
 
 A presente portaria produz efeitos desde 1 de Agosto de 2001. (Isenta de visto do Tribunal de Contas.)
 

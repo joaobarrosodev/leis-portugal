@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,4 +95,4 @@ Onde se lê «Por despacho da Presidente do Conselho Directivo do IFAP, I. P., d
 
 (Não carece de Visto do Tribunal de Contas.)
 
-16 de Fevereiro de 2009. - O Conselho Directivo: Francisco Brito Onofre - José Egídio Barbeito.
+16 de Fevereiro de 2009. - O Conselho Directivo: [nome] - [nome].

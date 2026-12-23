@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto da Droga e da Toxicodependência, IP de 02/09/2010:
 
-Nos termos do artigo 1.º do Decreto-Lei n.º 269/09, de 30 de Setembro - Maria Paula Pinto de Andrade Mouta, em regime de contrato de trabalho em funções públicas por tempo indeterminado, com a categoria de Assistente Técnico do Mapa de Pessoal deste Instituto, autorizada a prorrogação de mobilidade interna intercarreiras, no desempenho de funções de Técnico Superior, 2.ª posição remuneratória, nível remuneratório 15, a que corresponde a remuneração mensal de 1.201,48 (euro) até 31 de Dezembro de 2010.
+Nos termos do artigo 1.º do Decreto-Lei n.º 269/09, de 30 de Setembro - [nome], em regime de contrato de trabalho em funções públicas por tempo indeterminado, com a categoria de Assistente Técnico do Mapa de Pessoal deste Instituto, autorizada a prorrogação de mobilidade interna intercarreiras, no desempenho de funções de Técnico Superior, 2.ª posição remuneratória, nível remuneratório 15, a que corresponde a remuneração mensal de 1.201,48 (euro) até 31 de Dezembro de 2010.
 
-12/11/2010. - Dr. Adelino Vale Ferreira, Delegado da Delegação Regional do Norte do IDT, IP.
+12/11/2010. - Dr. [nome], Delegado da Delegação Regional do Norte do IDT, IP.
 
 204022324

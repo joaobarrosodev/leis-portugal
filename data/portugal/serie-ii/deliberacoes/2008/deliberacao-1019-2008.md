@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1230369:por
 title: Deliberação n.º 1019/2008
 short_title: null
-summary: Equiparação a Bolseiro de Maria José Dias Carocinho Sousa
+summary: Equiparação a Bolseiro de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Por deliberação de 16 de Janeiro de 2008, do Conselho Directivo:
 
 Nos termos do disposto no [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 3 de Agosto, regulamentado através do Despacho n.º 92/SESS/90, de SS. Ex.ª o Secretário de Estado da Segurança Social, publicado no Diário da República n.º 278, 2.ª série, de 3 de Dezembro de 1990, os funcionários e agentes da Administração Pública podem requerer o estatuto de equiparação a bolseiro no País, quando se proponham frequentar cursos ou estágios de reconhecido interesse público.
 
-Considerando que a conclusão da tese de Doutoramento em Gestão Industrial, especialização na área de Inovação Organizacional, ministrado na Universidade de Aveiro, pela Técnica Superior de 2.ª Classe do quadro de pessoal do ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo, Maria José Dias Carocinho Sousa, em exercício de funções no Departamento de Recursos Humanos dos Serviços Centrais do Instituto da Segurança Social, I.P., se reveste de interesse para esta instituição, não existindo prejuízo para o normal funcionamento do Serviço onde presta funções.
+Considerando que a conclusão da tese de Doutoramento em Gestão Industrial, especialização na área de Inovação Organizacional, ministrado na Universidade de Aveiro, pela Técnica Superior de 2.ª Classe do quadro de pessoal do ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo, [nome], em exercício de funções no Departamento de Recursos Humanos dos Serviços Centrais do Instituto da Segurança Social, I.P., se reveste de interesse para esta instituição, não existindo prejuízo para o normal funcionamento do Serviço onde presta funções.
 
 Ao abrigo do disposto no regime supra mencionado e no uso da subdelegação de competências conferida no ponto 1.1.5 do [Despacho n.º 18266/2007](https://diariodarepublica.pt/dr/detalhe/despacho/18266-2007-2933804), de 20.07.2007, de SS. Ex.ª o Secretário de Estado da Segurança Social, publicado no Diário da República, 2.ª Série, N.º 157, de 16 de Agosto de 2007, o Conselho Directivo determina o seguinte:
 
-1 - Conceder equiparação a bolseiro no País à Técnica Superior de 2.º Classe, Maria José Dias Carocinho Sousa, no período compreendido entre 1 de Janeiro e 31 de Julho de 2008.
+1 - Conceder equiparação a bolseiro no País à Técnica Superior de 2.º Classe, [nome], no período compreendido entre 1 de Janeiro e 31 de Julho de 2008.
 
 2 - A presente equiparação a bolseiro implica a dispensa do exercício de funções de três dias por semana (quarta-feira, quinta-feira e sexta-feira) e produz efeitos desde 01 de Janeiro de 2008.
 

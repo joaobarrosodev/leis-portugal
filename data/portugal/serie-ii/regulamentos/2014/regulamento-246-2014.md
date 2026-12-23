@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Mais torna público, que nos termos do n.º 1 do artigo 20.º da [Lei n.º 27/20
 
 Para constar e devidos efeitos, se publica o presente edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 
-E eu, Alexandra Sofia Carlos Mota Luís, Diretora do Departamento de Administração Geral, em regime de substituição, o subscrevi.
+E eu, [nome], Diretora do Departamento de Administração Geral, em regime de substituição, o subscrevi.
 
 26 de maio de 2014. - O Presidente da Câmara, Dr. Carlos Manuel Soares Miguel.
 

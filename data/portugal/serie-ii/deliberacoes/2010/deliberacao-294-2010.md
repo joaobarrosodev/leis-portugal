@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Deliberação do Conselho Superior do Ministério de 22 de Janeiro de 2010:
 
 Renovadas por mais três anos, as comissões de serviço, que vêm exercendo os seguintes magistrados:
 
-Licenciada Francisca Eugénia Dias da Silva Van Dunem - Procuradora-Geral-Adjunta a exercer funções de Procuradora-Geral Distrital de Lisboa, com efeitos a partir de 09/02/2010;
+Licenciada [nome] - Procuradora-Geral-Adjunta a exercer funções de Procuradora-Geral Distrital de Lisboa, com efeitos a partir de 09/02/2010;
 
-Licenciado Alberto Mário Coelho Braga Temido - Procurador-Geral-Adjunto a exercer funções de Procurador-Geral Distrital de Coimbra, com efeitos a partir de 23/02/2010;
+Licenciado [nome] - Procurador-Geral-Adjunto a exercer funções de Procurador-Geral Distrital de Coimbra, com efeitos a partir de 23/02/2010;
 
-Licenciada Maria Cândida Guimarães Pinto de Almeida - Procuradora-Geral-Adjunta a exercer funções de Coordenadora do DCIAP, com efeitos a partir de 09/03/2010.
+Licenciada [nome] - Procuradora-Geral-Adjunta a exercer funções de Coordenadora do DCIAP, com efeitos a partir de 09/03/2010.
 
 Isento de fiscalização prévia do Tribunal de Contas.
 

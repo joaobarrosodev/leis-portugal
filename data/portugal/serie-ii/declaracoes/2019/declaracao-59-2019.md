@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -161,7 +163,7 @@ b) ...
 
 4 - ...
 
-5 - A Área de Terrenos Coluvionares, identificada na Planta de Implantação, corresponde à estrutura de solos coluvionares entre a Área de Sistema Dunar de Retaguarda e a estrutura viária existente (avenida D. Sebastião e Estrada Florestal); a sua recuperação e manutenção como espaço natural de fruição pública é fundamental na proteção e articulação entre o Sistema Dunar a poente e as Áreas de Paisagem Protegida da Arriba Fóssil a nascente; e está sujeita às condicionantes e restrições de uso estabelecidas nos artigos 150.º, 151.º, 152.º, 157.º e 161.º do Regime de Salvaguarda da Orla Costeira constante do Capítulo VI do Regulamento do Plano Diretor Municipal de Almada.
+5 - A Área de Terrenos Coluvionares, identificada na Planta de Implantação, corresponde à estrutura de solos coluvionares entre a Área de Sistema Dunar de Retaguarda e a estrutura viária existente (avenida [nome]); a sua recuperação e manutenção como espaço natural de fruição pública é fundamental na proteção e articulação entre o Sistema Dunar a poente e as Áreas de Paisagem Protegida da Arriba Fóssil a nascente; e está sujeita às condicionantes e restrições de uso estabelecidas nos artigos 150.º, 151.º, 152.º, 157.º e 161.º do Regime de Salvaguarda da Orla Costeira constante do Capítulo VI do Regulamento do Plano Diretor Municipal de Almada.
 
 6 - ...
 

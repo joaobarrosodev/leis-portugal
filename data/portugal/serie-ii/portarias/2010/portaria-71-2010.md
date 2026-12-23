@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1629432:por
 title: Portaria n.º 71/2010
 short_title: null
-summary: Promove ao posto de capitão-tenente da classe de Marinha o primeiro-tenente Nuno Paulo Brazuna Ranhola
+summary: Promove ao posto de capitão-tenente da classe de Marinha o primeiro-tenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do EMFAR, o primeiro-tenente graduado em capitão-tenente da classe de Marinha:
 
-22792 Nuno Paulo Brazuna Ranhola (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 01 de Outubro de 2008, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o n.º 2 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida em 15 de Setembro de 2008, resultante da promoção ao posto imediato do 24086 capitão-tenente da classe de Marinha José António Velho Gouveia, ficando colocado no 1.º escalão do novo posto e deixando de estar graduado no posto de capitão-tenente.
+[número] [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 01 de Outubro de 2008, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o n.º 2 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida em 15 de Setembro de 2008, resultante da promoção ao posto imediato do [número] capitão-tenente da classe de Marinha [nome], ficando colocado no 1.º escalão do novo posto e deixando de estar graduado no posto de capitão-tenente.
 
-Este oficial uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe à esquerda do 21392 capitão-tenente da classe de Marinha Luís Paulo dos Santos Fernandes.
+Este oficial uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe à esquerda do [número] capitão-tenente da classe de Marinha [nome].
 
 Ministério da Defesa Nacional - Marinha, 08-01-2010. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,27 +101,13 @@ validation:
 
 # Deliberação n.º 168/2011
 
-Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 22 de Novembro de 2010, nos termos e ao abrigo dos Estatutos do IEFP, I. P., aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeada, em regime de comissão de serviço, pelo período de 3 anos, a licenciada, Maria Adelaide dos Santos Crespo, no cargo de Directora de Centro do Centro de Emprego da Figueira da Foz da Delegação Regional do Centro, cargo de direcção intermédia de 1.º grau.
+Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 22 de Novembro de 2010, nos termos e ao abrigo dos Estatutos do IEFP, I. P., aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeada, em regime de comissão de serviço, pelo período de 3 anos, a licenciada, [nome], no cargo de Directora de Centro do Centro de Emprego da Figueira da Foz da Delegação Regional do Centro, cargo de direcção intermédia de 1.º grau.
 
 A presente nomeação é fundamentada no facto de, em sede de procedimento concursal, a licenciada ter revelado comprovada experiência profissional na área de actuação do cargo, formação profissional nas áreas de interesse do lugar a prover, forte motivação, sentido de organização e capacidade de liderança.
 
 Nota Curricular
 
-Maria Adelaide dos Santos Crespo, nascida em [data].
-
-Licenciada em Psicologia pela Faculdade de Psicologia e Ciências da Educação da Universidade de Coimbra.
-
-Componente curricular do mestrado em Psicologia Pedagógica.
-
-No período compreendido entre Outubro de 1983 e Julho de 1986, exerceu actividade como profissional liberal em Psicologia Clínica.
-
-No período compreendido entre Setembro de 1986 e Setembro de 1987, estágio na função de Conselheira de Orientação Profissional, no IEFP, I. P.
-
-Ingressa no IEFP, I. P., em Setembro de 87, na carreira de Conselheira de Orientação profissional, exercendo as suas funções inicialmente no Centro de Emprego da Marinha Grande e a partir de Maio de 1988 no Centro de Emprego da Figueira da Foz
-
-No período compreendido entre 2 de Outubro de 2006 e 3 de Novembro de 2010, exerceu o cargo de Chefe de Serviços da Unidade de Desenvolvimento do Emprego do Centro de Emprego da Figueira da Foz
-
-No período compreendido entre 4 de Novembro de 2010 e até à presente data, exerceu o cargo de Chefe de Serviços da Unidade de Desenvolvimento do Emprego do Centro de Emprego da Figueira da Foz
+[…]
 
 7 de Janeiro de 2011. - A Directora de Serviços, Maria Teresa Gonçalves de Matos Vitorino.
 

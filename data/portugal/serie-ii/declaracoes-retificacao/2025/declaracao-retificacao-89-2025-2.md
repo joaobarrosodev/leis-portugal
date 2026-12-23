@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,8 +100,8 @@ Onde se lê:
 | N.º | Categoria | N.º matrícula | Nome | Comando |
 | --- | --- | --- | --- | --- |
 | [...] | [...] | [...] | [...] | [...] |
-| 312 | Chefe Principal | 140731 | António Arlindo Lima Barbosa | CM Porto |
-| 328 | Chefe | 140660 | José Cunha Ribeiro | CD Braga |
+| 312 | Chefe Principal | [número] | [nome] | CM Porto |
+| 328 | Chefe | [número] | [nome] | CD Braga |
 | [...] | [...] | [...] | [...] | [...] |
 
 deve ler-se:
@@ -107,23 +109,23 @@ deve ler-se:
 | N.º | Categoria | N.º matrícula | Nome | Comando |
 | --- | --- | --- | --- | --- |
 | [...] | [...] | [...] | [...] | [...] |
-| 312 | Chefe Principal | 140731 | António Arlindo Lima Barbosa | CM Porto |
-| 313 | Chefe Principal | 138959 | José Joaquim Martins Gaspar | CM Porto |
-| 314 | Chefe Principal | 142712 | Rui Manuel Correia Pereira | CM Lisboa |
-| 315 | Chefe Principal | 139214 | Luís Jorge Correia Ribeiro | CM Porto a) |
-| 316 | Chefe Principal | 143791 | Carlos Alberto Moreira Camões | CM Lisboa |
-| 317 | Chefe Principal | 144138 | Rui Manuel da Costa Pinheiro | CR Açores |
-| 318 | Chefe Principal | 144476 | Sérgio Manuel Nunes Gonçalves | CM Lisboa |
-| 319 | Chefe Principal | 144630 | Carlos Alberto Rodrigues Martinho | D.Nacional |
-| 320 | Chefe Principal | 142934 | José Adérito Rodrigues da Fonseca | CM Porto |
-| 321 | Chefe Principal | 143806 | Ricardo Nuno Pedrosa da Silva | UEP |
-| 322 | Chefe Principal | 142384 | Albano José Lopes Coelho | CD Santarém |
-| 323 | Chefe Principal | 142293 | Manuel António Monteiro Morgado | CM Lisboa |
-| 324 | Chefe Principal | 143304 | Valdemar Rosa dos Santos Remédios | CD Faro |
-| 325 | Chefe Principal | 141473 | Jorge Alexandre Pinto Loureiro | CM Lisboa |
-| 326 | Chefe Principal | 143402 | Luís Miguel Teixeira Afonso | CM Lisboa |
-| 327 | Chefe Principal | 141478 | Jorge da Conceição Véstia Pereira | CD Setúbal |
-| 328 | Chefe | 140660 | José Cunha Ribeiro | CD Braga |
+| 312 | Chefe Principal | [número] | [nome] | CM Porto |
+| 313 | Chefe Principal | [número] | [nome] | CM Porto |
+| 314 | Chefe Principal | [número] | [nome] | CM Lisboa |
+| 315 | Chefe Principal | [número] | [nome] | CM Porto a) |
+| 316 | Chefe Principal | [número] | [nome] | CM Lisboa |
+| 317 | Chefe Principal | [número] | [nome] | CR Açores |
+| 318 | Chefe Principal | [número] | [nome] | CM Lisboa |
+| 319 | Chefe Principal | [número] | [nome] | D.Nacional |
+| 320 | Chefe Principal | [número] | [nome] | CM Porto |
+| 321 | Chefe Principal | [número] | [nome] | UEP |
+| 322 | Chefe Principal | [número] | [nome] | CD Santarém |
+| 323 | Chefe Principal | [número] | [nome] | CM Lisboa |
+| 324 | Chefe Principal | [número] | [nome] | CD Faro |
+| 325 | Chefe Principal | [número] | [nome] | CM Lisboa |
+| 326 | Chefe Principal | [número] | [nome] | CM Lisboa |
+| 327 | Chefe Principal | [número] | [nome] | CD Setúbal |
+| 328 | Chefe | [número] | [nome] | CD Braga |
 | [...] | [...] | [...] | [...] | [...] |
 
 22 de janeiro de 2025. - O Diretor da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, S. A., Bruno Pereira.

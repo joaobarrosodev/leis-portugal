@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:995002:por
 title: Portaria n.º 310/2007
 short_title: null
-summary: Abate ao QP do 1SAR AM NIM 03923485, Nuno Miguel Costa Crisóstomo, da DSP/CMDPESS
+summary: Abate ao QP do 1SAR AM NIM [número], [nome], da DSP/CMDPESS
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 310/2007
 
-Manda o Chefe do Estado-Maior do Exército abater aos quadros permanentes o 1SAR AM NIM 03923485, Nuno Miguel Costa Crisóstomo, da DSP/CMDPESS, nos termos do n.º 7 do artigo 206.º, conjugado com a alínea e) do n.º 1 do artigo 170.º, ambos do EMFAR, a partir de 14 de Novembro de 2006, por não ter efectuado a sua apresentação da situação de licença ilimitada.
+Manda o Chefe do Estado-Maior do Exército abater aos quadros permanentes o 1SAR AM NIM [número], [nome], da DSP/CMDPESS, nos termos do n.º 7 do artigo 206.º, conjugado com a alínea e) do n.º 1 do artigo 170.º, ambos do EMFAR, a partir de 14 de Novembro de 2006, por não ter efectuado a sua apresentação da situação de licença ilimitada.
 
-12 de Dezembro de 2006. - Por delegação do Chefe do Estado-Maior do Exército, o Ajudante-General, Jorge Manuel Silvério, tenente-general.
+12 de Dezembro de 2006. - Por delegação do Chefe do Estado-Maior do Exército, o Ajudante-General, [nome], tenente-general.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 315/2004
 
-Deliberação n.º 315/2004. - Delegação de competências. - 1 - Ao abrigo do disposto no n.º 2 do artigo 35.º do Código do Procedimento Administrativo e do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, colhido o pronunciamento do Departamento de Administração Geral e considerando que, por deliberação do conselho directivo de 3 de Dezembro de 2001, as funções inerentes à direcção da Delegação de Coimbra foram cometidas ao conselho directivo, ficando a gestão administrativa e financeira a cargo do vice-presidente Dr. Bernardes Tralhão e a gestão técnico-científica a cargo do vice-presidente Prof. Doutor Francisco Corte-Real, os quais, nas suas faltas e impedimentos e para o exercício das funções inerentes a ambas as áreas, serão substituídos pelo presidente do conselho, Prof. Doutor Duarte Nuno Vieira, por deliberação do conselho directivo de 25 de Março de 2003, são delegadas no presidente do conselho directivo, Prof. Doutor Duarte Nuno Vieira, no vice-presidente licenciado José António Bernardes Tralhão e no vice-presidente Prof. Doutor Francisco Manuel Corte Real Gonçalves, com referência à Delegação de Coimbra e ao pessoal a ela afecto, as competências plasmadas nos pontos seguintes:
+Deliberação n.º 315/2004. - Delegação de competências. - 1 - Ao abrigo do disposto no n.º 2 do artigo 35.º do Código do Procedimento Administrativo e do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, colhido o pronunciamento do Departamento de Administração Geral e considerando que, por deliberação do conselho directivo de 3 de Dezembro de 2001, as funções inerentes à direcção da Delegação de Coimbra foram cometidas ao conselho directivo, ficando a gestão administrativa e financeira a cargo do vice-presidente Dr. [nome] e a gestão técnico-científica a cargo do vice-presidente Prof. [nome], os quais, nas suas faltas e impedimentos e para o exercício das funções inerentes a ambas as áreas, serão substituídos pelo presidente do conselho, Prof. Doutor Duarte Nuno Vieira, por deliberação do conselho directivo de 25 de Março de 2003, são delegadas no presidente do conselho directivo, Prof. Doutor Duarte Nuno Vieira, no vice-presidente licenciado [nome] e no vice-presidente Prof. [nome], com referência à Delegação de Coimbra e ao pessoal a ela afecto, as competências plasmadas nos pontos seguintes:
 
 1.1 - Assinar o termo de aceitação ou conferir posse aos funcionários nomeados pelo conselho directivo, observados os condicionalismos legais e regulamentares;
 

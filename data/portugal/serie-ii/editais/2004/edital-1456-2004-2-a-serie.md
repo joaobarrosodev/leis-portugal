@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 1456/2004 (2.ª série)
 
-Edital n.º 1456/2004 (2.ª série). - Abílio Lima de Carvalho, professor catedrático e presidente do Instituto Politécnico de Viana do Castelo, faz saber que:
+Edital n.º 1456/2004 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico de Viana do Castelo, faz saber que:
 
 1 - Nos termos do disposto nos artigos 15.º e 16.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, encontra-se aberto concurso documental, pelo prazo de 30 dias consecutivos a partir da data da publicação no Diário da República, para recrutamento de um professor-adjunto para a Escola Superior Agrária de Ponte de Lima, na área de Economia Agrária, com especial formação em Mercados Agro-Alimentares, para provimento de uma vaga existente no quadro de pessoal docente aprovado pela [Portaria n.º 364/96](https://diariodarepublica.pt/dr/detalhe/portaria/364-1996-406697), de 19 de Agosto.
 
@@ -140,13 +142,13 @@ g) Três exemplares do curriculum vitae e das publicações e trabalhos citados 
 
 13 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Professora Maria Raquel David Pereira Ventura Lucas, professora associada da Universidade de Évora.
+Presidente - Professora [nome], professora associada da Universidade de Évora.
 
 Vogais:
 
-Professor José Carlos da Silva Medeira dos Santos, professor-adjunto da Escola Superior Agrária do Instituto Politécnico de Viana do Castelo.
+Professor [nome], professor-adjunto da Escola Superior Agrária do Instituto Politécnico de Viana do Castelo.
 
-Professor Fernando Jorge Simões de Sousa Nunes, professor-adjunto da Escola Superior Agrária do Instituto Politécnico de Viana do Castelo.
+Professor [nome], professor-adjunto da Escola Superior Agrária do Instituto Politécnico de Viana do Castelo.
 
 14 - O primeiro vogal efectivo substituirá o presidente do júri nas suas faltas e impedimentos legais.
 

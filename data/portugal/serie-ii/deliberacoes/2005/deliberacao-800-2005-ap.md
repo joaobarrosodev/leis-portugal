@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 800/2005 - AP
 
-Deliberação n.º 800/2005 - AP. - Por deliberação do conselho de administração de 27 de Janeiro de 2005, foi homologada a informação favorável proferida pela comissão curricular nomeada para, nos termos do n.º 1, alínea b), do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a alteração introduzida pelo [Decreto-Lei n.º 210/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1990-575355), de 12 de Junho, proceder à avaliação curricular do assistente de medicina interna Dr. António Ramos Soares.
+Deliberação n.º 800/2005 - AP. - Por deliberação do conselho de administração de 27 de Janeiro de 2005, foi homologada a informação favorável proferida pela comissão curricular nomeada para, nos termos do n.º 1, alínea b), do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a alteração introduzida pelo [Decreto-Lei n.º 210/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1990-575355), de 12 de Junho, proceder à avaliação curricular do assistente de medicina interna Dr. [nome].
 
 31 de Janeiro de 2005. - O Presidente do Conselho de Administração, Pedro dos Reis Pedroso de Lima.

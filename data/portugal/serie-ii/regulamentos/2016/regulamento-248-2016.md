@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -190,7 +192,7 @@ c) Realização de três sessões da "Autarquia Jovem", onde serão discutidas e
 
 Ensino secundário e Associações Juvenis Concelhias.
 
-2 - O calendário das diferentes fases da "Autarquia Jovem" será definido anualmente pelo Executivo Camarário, em articulação com o Agrupamento de Escolas, e divulgado através do site do Município, Órgãos de Comunicação Social Local e através de comunicação ao Agrupamento de Escolas de Vila Pouca e Aguiar e Associações Juvenis Concelhias.
+2 - O calendário das diferentes fases da "Autarquia Jovem" será definido anualmente pelo Executivo Camarário, em articulação com o Agrupamento de Escolas, e divulgado através do site do Município, Órgãos de Comunicação Social Local e através de comunicação ao Agrupamento de Escolas de Vila Pouca e [nome].
 
 ###### Artigo 7.º — Apresentação de propostas
 

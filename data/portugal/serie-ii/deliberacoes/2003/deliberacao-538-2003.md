@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -532,7 +534,7 @@ Uma peça de lâminas (quatro baquetas);
 
 Exemplo: andamento de uma suite de Bach (duas baquetas);
 
-Estudos de Burrit, Restless, Rich O'Mehara (quatro baquetas), ou peças de igual dificuldade.
+Estudos de Burrit, Restless, [nome] (quatro baquetas), ou peças de igual dificuldade.
 
 Nota. - Em alternativa, uma das peças pode ser substituída por uma peça de vibrafone;
 

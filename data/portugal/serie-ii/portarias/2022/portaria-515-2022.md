@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Almirante Chefe do Estado-Maior da Armada, nos termos da alínea e) do n.º 1 do artigo 1.º, do artigo 3.º e do n.º 1 do artigo 8.º, todos do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, e da [Portaria n.º 265/2000](https://diariodarepublica.pt/dr/detalhe/portaria/265-2000-274233), de 17 de maio:
 
-1 - Exonerar o Coronel ENGINF José Manuel António Gorgulho do cargo de oficial de ligação junto à NATO Support and Procurement Agency (NSPA), no Luxemburgo, para o qual foi nomeado pela [Portaria n.º 490/2019](https://diariodarepublica.pt/dr/detalhe/portaria/490-2019-123798761), de 12 de julho, publicada no Diário da República, 2.ª série, n.º 152, de 9 de agosto de 2019.
+1 - Exonerar o Coronel ENGINF [nome] do cargo de oficial de ligação junto à NATO Support and Procurement Agency (NSPA), no Luxemburgo, para o qual foi nomeado pela [Portaria n.º 490/2019](https://diariodarepublica.pt/dr/detalhe/portaria/490-2019-123798761), de 12 de julho, publicada no Diário da República, 2.ª série, n.º 152, de 9 de agosto de 2019.
 
-2 - Nomear o Capitão-de-Mar-e-Guerra AN Carlos Manuel Pereira Mendes para o cargo de oficial de ligação junto à NSPA, no Luxemburgo, por um período de três anos.
+2 - Nomear o Capitão-de-Mar-e-Guerra AN [nome] para o cargo de oficial de ligação junto à NSPA, no Luxemburgo, por um período de três anos.
 
 3 - A presente portaria produz efeitos a partir de 1 de setembro de 2022.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,12 +96,12 @@ Onde se lê:
 
 | Nome | Carreira | Categoria | Posição<br>remuneratória | Nível<br>remuneratório | Situação jurídica<br>funcional | Nota |
 | --- | --- | --- | --- | --- | --- | --- |
-| Irene Conceição Costa Pinto | Assistente Técnico | Assistente Técnico | 9.ª | 15 | CTFP TI |  |
-| Cláudia Maria Pereira Marques Martins | Técnico Superior | Técnico Superior | 1.ª | 16 | CTFP TI |  |
-| Luís Duarte Santos Sebastião | Assistente Técnico | Assistente Técnico | 7.º | 13 | CTFP TI |  |
-| Elsa Maria Antunes Ferreira Lopes | Técnico Superior | Técnico Superior | – | – | CTFP TI |  |
-| Eunice Marisa Serras Rodrigues | Assistente Técnico | Assistente Técnico | 1.ª | 7 | CIT sem termo | a) |
-| Sílvia Andreia Varela Santos | Assistente Técnico | Assistente Técnico | 1.ª | 7 | CIT sem termo | a) |
+| [nome] | Assistente Técnico | Assistente Técnico | 9.ª | 15 | CTFP TI |  |
+| [nome] | Técnico Superior | Técnico Superior | 1.ª | 16 | CTFP TI |  |
+| [nome] | Assistente Técnico | Assistente Técnico | 7.º | 13 | CTFP TI |  |
+| [nome] | Técnico Superior | Técnico Superior | – | – | CTFP TI |  |
+| [nome] | Assistente Técnico | Assistente Técnico | 1.ª | 7 | CIT sem termo | a) |
+| [nome] | Assistente Técnico | Assistente Técnico | 1.ª | 7 | CIT sem termo | a) |
 
 a) Acordo de cedência de interesse público."
 
@@ -109,7 +111,7 @@ deve ler-se:
 
 | Nome | Carreira | Categoria | Posição<br>remuneratória | Nível<br>remuneratório | Situação jurídica funcional | Nota |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Irene Conceição Costa Pinto | Assistente Técnico | Assistente Técnico | 10.ª | 16 | CTFP TI |  |  |
+| [nome] | Assistente Técnico | Assistente Técnico | 10.ª | 16 | CTFP TI |  |  |
 | - | - | - | _ | _ | - |  |  |
 | - | - | - | _ | _ | - |  |  |
 | - | - | - | _ | _ | - |  |  |

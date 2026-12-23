@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,14 +101,14 @@ Em cumprimento do disposto do artigo 4.º da [Lei n.º 35/2014](https://diarioda
 
 | Nome | Carreira/Categoria | Posição remuneratória | Nível remuneratório | Data de início do contrato | Data do Despacho |
 | --- | --- | --- | --- | --- | --- |
-| Lígia Maria Nogueira Janeiro | AssTec | 4.ª | 10 | 01/06/2025 | 30/03/2026 |
-| Cíntia Judite da Silva Brites | AssTec | 1.ª | 7 | 01/06/2025 | 30/03/2026 |
-| César Augusto Calado Mergulhão | AssOp | 1.ª | 5 | 01/08/2025 | 08/04/2026 |
-| Rui Pedro do Paço da Silva | AssOp | 1.ª | 5 | 01/08/2025 | 08/04/2026 |
-| João Daniel Gomes Moreno | TSTI | 2.ª | 14 | 01/09/2025 | 05/05/2026 |
-| Patrícia Alexandra Alves Pires | TecSup | 0-1 | 12 | 01/09/2025 | 06/05/2026 |
-| Ângela Filipa dos Santos Anastácio | TecSup | 3-4 | 26-30 | 01/09/2025 | 11/05/2026 |
-| João Miguel Raposo Sousa | ESTI | 1.ª | 24 | 01/09/2025 | 27/05/2026 |
+| [nome] | AssTec | 4.ª | 10 | 01/06/2025 | 30/03/2026 |
+| [nome] | AssTec | 1.ª | 7 | 01/06/2025 | 30/03/2026 |
+| [nome] | AssOp | 1.ª | 5 | 01/08/2025 | 08/04/2026 |
+| [nome] | AssOp | 1.ª | 5 | 01/08/2025 | 08/04/2026 |
+| [nome] | TSTI | 2.ª | 14 | 01/09/2025 | 05/05/2026 |
+| [nome] | TecSup | 0-1 | 12 | 01/09/2025 | 06/05/2026 |
+| [nome] | TecSup | 3-4 | 26-30 | 01/09/2025 | 11/05/2026 |
+| [nome] | ESTI | 1.ª | 24 | 01/09/2025 | 27/05/2026 |
 
 deve ler-se:
 
@@ -114,9 +116,9 @@ Em cumprimento do disposto no artigo 4.º da [Lei n.º 35/2014](https://diarioda
 
 | Nome | Carreira/Categoria | Posição remuneratória | Nível remuneratório | Data de início do contrato | Data do despacho |
 | --- | --- | --- | --- | --- | --- |
-| Patrícia Alexandra Alves Pires | TecSup | 0-1 | 12 | 01/09/2025 | 06/05/2026 |
-| Ângela Filipa dos Santos Anastácio | TecSup | 3-4 | 26-30 | 01/09/2025 | 11/05/2026 |
+| [nome] | TecSup | 0-1 | 12 | 01/09/2025 | 06/05/2026 |
+| [nome] | TecSup | 3-4 | 26-30 | 01/09/2025 | 11/05/2026 |
 
-10 de agosto de 2026. - O Chefe da Divisão de Pessoal Civil, COR ENG Miguel Pires Rodrigues.
+10 de agosto de 2026. - O Chefe da Divisão de Pessoal Civil, COR ENG [nome].
 
 320032380

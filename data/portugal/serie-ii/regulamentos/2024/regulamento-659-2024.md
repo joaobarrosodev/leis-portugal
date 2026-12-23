@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Após esta alteração, e com a subsequente monitorização do programa em si, l
 
 O regulamento de bolsas também deverá ter em conta as médias de ingresso dos estudantes, facto que era muito pouco expressivo na ordenação dos candidatos. Esta valorização permitirá que aqueles que obtiveram resultados excecionais antes mesmo de iniciar a sua formação superior sejam reconhecidos e incentivados a continuar com o bom desempenho académico.
 
-Assim, o regulamento de bolsas, deve considerar não apenas o desempenho académico, mas também a situação socioeconómica dos estudantes, devendo ser priorizados os candidatos com ­rendimentos mais baixos, de forma a garantir oportunidades equitativas e de forma a suplementar as suas necessidades financeiras garantindo uma condição de vida adequada durante os estudos.
+Assim, o regulamento de bolsas, deve considerar não apenas o desempenho académico, mas também a situação socioeconómica dos estudantes, devendo ser priorizados os candidatos com rendimentos mais baixos, de forma a garantir oportunidades equitativas e de forma a suplementar as suas necessidades financeiras garantindo uma condição de vida adequada durante os estudos.
 
 O regulamento de bolsas deverá ser revisado periodicamente para garantir sua eficácia e adequação aos objetivos de inclusão e equidade. Serão realizadas análises regulares dos critérios adotados, considerando a evolução socioeconómica e educacional da população estudantil.
 
@@ -198,7 +200,7 @@ a) Atestado de residência, emitido pela Junta de Freguesia da área da sua resi
 
 b) Documento comprovativo da titularidade do curso do ensino secundário;
 
-c) Ficha ENES passada pelo estabelecimento de ensino secundário que o candidato frequentou, onde conste a média de candidatura ao ensino superior;
+c) [nome] passada pelo estabelecimento de ensino secundário que o candidato frequentou, onde conste a média de candidatura ao ensino superior;
 
 d) Certificado de matrícula no ensino superior com especificação do curso e ano curricular em que está matriculado;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Declaração de rectificação n.º 771/2011
 
-Por ter sido publicado com inexactidão o despacho n.º 2746/2010, no Diário da República, 2.ª série, n.º 27, de 8 de Fevereiro de 2011, e mediante declaração da entidade emitente, rectifica-se que onde se lê «...é designado Prof. Doutor Álvaro da Cunha Gomes Rodrigues presidente do conselho consultivo do referido Centro Hospitalar...» deve ler-se «...é designado Doutor Juiz Conselheiro Álvaro da Cunha Gomes Rodrigues presidente do conselho consultivo do referido Centro Hospitalar...».
+Por ter sido publicado com inexactidão o despacho n.º 2746/2010, no Diário da República, 2.ª série, n.º 27, de 8 de Fevereiro de 2011, e mediante declaração da entidade emitente, rectifica-se que onde se lê «...é designado Prof. [nome] presidente do conselho consultivo do referido Centro Hospitalar...» deve ler-se «...é designado Doutor [nome] presidente do conselho consultivo do referido Centro Hospitalar...».
 
 18 de Abril de 2011. - O Secretário-Geral, João Nabais.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Acordo coletivo de entidade empregadora pública entre o Município de Vizela, o
 
 Preâmbulo
 
-O Regime de Contrato de Trabalho em Funções Públicas, doravante abreviadamente designado por RCTFP, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, prevê que determinadas matérias possam ser objeto de regulamentação coletiva de trabalho. Atendendo às especificidades dos serviços que as autarquias prestam aos seus munícipes e a todos os utentes, aos meios disponíveis para prossecução dos objetivos, e aos interesses legítimos dos trabalhadores, ao abrigo do disposto nas alíneas a) e b) do n.º 3 e dos n.os 6 e 9 do artigo 347.º da citada lei, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública, também designado por ACEEP, entre o Município de Vizela, aqui representado pelo Presidente da Câmara Municipal, Dinis Manuel da Silva Costa, o STAL - Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, aqui representado por Manuel da Conceição Mendes e Adélio Mendes de Araújo, o STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte, aqui representado por Helena Sofia Pinheiro Peixoto e João Oliveira Lourenço, e o STAAE - ZN - Sindicato dos Técnicos Superiores, Assistentes Administrativos e Auxiliares de Educação do Norte, aqui representado por Carlos Alberto Guimarães.
+O Regime de Contrato de Trabalho em Funções Públicas, doravante abreviadamente designado por RCTFP, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, prevê que determinadas matérias possam ser objeto de regulamentação coletiva de trabalho. Atendendo às especificidades dos serviços que as autarquias prestam aos seus munícipes e a todos os utentes, aos meios disponíveis para prossecução dos objetivos, e aos interesses legítimos dos trabalhadores, ao abrigo do disposto nas alíneas a) e b) do n.º 3 e dos n.os 6 e 9 do artigo 347.º da citada lei, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública, também designado por ACEEP, entre o Município de Vizela, aqui representado pelo Presidente da Câmara Municipal, Dinis Manuel da Silva Costa, o STAL - Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, aqui representado por [nome], o STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte, aqui representado por [nome], e o STAAE - ZN - Sindicato dos Técnicos Superiores, Assistentes Administrativos e Auxiliares de Educação do Norte, aqui representado por [nome].
 
 Acordo Coletivo de Entidade Empregadora Pública do Município de Vizela
 
@@ -387,23 +389,23 @@ Pelo STAL - Sindicato dos Trabalhadores da Administração Local e Regional, Emp
 
 Os Mandatários:
 
-Manuel da Conceição Mendes, na qualidade de mandatário.
+[nome], na qualidade de mandatário.
 
-Adélio Mendes de Araújo, na qualidade de mandatário.
+[nome], na qualidade de mandatário.
 
 Pelo STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte:
 
 Os Mandatários:
 
-Helena Sofia Pinheiro Peixoto, na qualidade de mandatária.
+[nome], na qualidade de mandatária.
 
-João Oliveira Lourenço, na qualidade de mandatário.
+[nome], na qualidade de mandatário.
 
 Pelo STAAE-ZN - Sindicato dos Técnicos Superiores, Assistentes Administrativos e Auxiliares de Educação da Zona Norte:
 
 O Presidente:
 
-Carlos Alberto Guimarães, na qualidade de Presidente.
+[nome], na qualidade de Presidente.
 
 Depositado em 1 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 352/2015, a fl. 81 do Livro n.º 1.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 54/2012
 
-Declara-se que fica sem efeito a inclusão de Carlos Alberto Moutinho França, técnico profissional principal da Escola Secundária do 3.º ciclo do ensino básico Cristina Torres, no Diário da República, 2.ª série, n.º 148, de 28 de junho de 2001 (aviso n.º 8339/2001), em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], técnico profissional principal da Escola Secundária do 3.º ciclo do ensino básico [nome], no Diário da República, 2.ª série, n.º 148, de 28 de junho de 2001 (aviso n.º 8339/2001), em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 2012-02-29. - O Presidente do Conselho Diretivo, Norberto Sequeira da Rosa.
 

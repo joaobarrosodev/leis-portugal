@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ Resolução n.º 128/2001 (2.ª série). - Através da [Resolução do Conselho 
 
 Nos termos da citada resolução do Conselho de Ministros, a coordenação global da Agência compete a um encarregado de missão, designado por director da Agência.
 
-Ainda nos termos da referida resolução do Conselho de Ministros e considerando que a Agência, na sua estrutura técnica e funcionamento, se apoia no Instituto Português da Juventude, foi nomeado director da Agência, não remunerado, o licenciado Pedro Augusto Corte-Real Vieira de Meireles, então presidente da comissão executiva do Instituto Português da Juventude.
+Ainda nos termos da referida resolução do Conselho de Ministros e considerando que a Agência, na sua estrutura técnica e funcionamento, se apoia no Instituto Português da Juventude, foi nomeado director da Agência, não remunerado, o licenciado [nome], então presidente da comissão executiva do Instituto Português da Juventude.
 
-Tendo o licenciado Pedro Meireles cessado a sua comissão de serviço como presidente da comissão executiva do Instituto Português da Juventude, por ter sido nomeado Secretário-Geral do Ministério da Juventude e do Desporto, cessou também as funções como director da Agência Nacional para o programa "Juventude".
+Tendo o licenciado [nome] cessado a sua comissão de serviço como presidente da comissão executiva do Instituto Português da Juventude, por ter sido nomeado Secretário-Geral do Ministério da Juventude e do Desporto, cessou também as funções como director da Agência Nacional para o programa "Juventude".
 
 Torna-se portanto necessário nomear um membro da comissão executiva do Instituto Português da Juventude que possa continuar a assegurar o exercício das funções de director da Agência.
 
@@ -108,7 +110,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, ao abrigo do disposto no artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a vogal da comissão executiva do Instituto Português da Juventude licenciada Maria Engrácia Carvalho dos Reis Janela Cardim, com o estatuto de encarregado de missão não remunerado, directora da Agência Nacional para o programa "Juventude".
+1 - Nomear, ao abrigo do disposto no artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a vogal da comissão executiva do Instituto Português da Juventude licenciada [nome], com o estatuto de encarregado de missão não remunerado, directora da Agência Nacional para o programa "Juventude".
 
 2 - O prazo para a execução da missão corresponde ao da vigência do programa, incluindo o período necessário à apresentação do relatório final, salvo determinação contrária do membro do Governo responsável pela área da Juventude, junto do qual as funções são exercidas.
 

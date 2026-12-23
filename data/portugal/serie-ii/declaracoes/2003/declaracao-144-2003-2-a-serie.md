@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 144/2003 (2.ª série)
 
-Declaração n.º 144/2003 (2.ª série). - Declara-se que, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, foi a nomeação em comissão de serviço de Lucília Maria Teixeira Pinto de Vasconcelos como telefonista dos serviços do Ministério Público dos Juízos Criminais, do Tribunal de Instrução Criminal e Departamento de Investigação e Acção Penal do Porto, convertida em definitiva, com efeitos a partir de 6 de Dezembro de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Declaração n.º 144/2003 (2.ª série). - Declara-se que, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, foi a nomeação em comissão de serviço de [nome] como telefonista dos serviços do Ministério Público dos Juízos Criminais, do Tribunal de Instrução Criminal e Departamento de Investigação e Acção Penal do Porto, convertida em definitiva, com efeitos a partir de 6 de Dezembro de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 19 de Março de 2003. - A Directora de Serviços, Helena Almeida.

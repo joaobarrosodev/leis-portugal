@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,17 +93,17 @@ Torna-se público, que por ter saído com inexatidão a publicação efetuada no
 
 «Na sequência de procedimento concursal aberto pelo Aviso n.º 11965/2022, publicado no Diário da República, 2.ª série, n.º 114, de 14 de junho de 2022, e por deliberação do conselho de administração de 26 de outubro de 2022, os enfermeiros abaixo identificados, transitam para a categoria de enfermeiros especialistas, auferindo o valor de 1424,38 euros, com efeitos a 1 de novembro de 2022:
 
-Inês Isabel Marujo Carvalho Santos, do Centro Hospitalar Universitário do Algarve.
+[nome], do Centro Hospitalar Universitário do Algarve.
 
-Cora Machado dos Santos Moreira, da Unidade Local de Saúde do Baixo Alentejo, E. P. E.»
+[nome], da Unidade Local de Saúde do Baixo Alentejo, E. P. E.»
 
 deve ler-se:
 
 «Na sequência de procedimento concursal aberto pelo Aviso n.º 11965/2022, publicado no Diário da República, 2.ª série, n.º 114, de 14 de junho de 2022, e por deliberação do conselho de administração de 26 de outubro de 2022, os enfermeiros abaixo identificados, transitam para a categoria de enfermeiros especialistas, auferindo o valor de 1424,38 euros, com efeitos a 1 de novembro de 2022:
 
-Inês Isabel Marujo Carvalho Santos.
+[nome].
 
-Cora Machado dos Santos Moreira.»
+[nome].»
 
 30 de novembro de 2022. - A Presidente do Conselho de Administração, Dr.ª Maria da Conceição Margalha.
 

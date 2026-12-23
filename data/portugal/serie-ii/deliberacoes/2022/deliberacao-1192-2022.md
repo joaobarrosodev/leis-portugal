@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,11 +104,7 @@ Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](h
 
 Nota Curricular
 
-Hugo Emanuel Pereira Fardilha, nasceu em Santa Maria da Feira em 1981.
-
-Mestre em Psicologia do Desenvolvimento e Educação da Criança, pela Faculdade de Psicologia e Ciências da Educação da Universidade do Porto, detentor de licenciatura em Psicologia, pela Universidade Lusíada do Porto. Pós-graduado em Gestão e Direção de Serviços de Saúde, pela Porto Business School. Pós-graduado em Psicoterapia Cognitivo-comportamental em Crianças e Adolescentes e Especialização Avançada em Avaliação Psicológica de Crianças e Adolescentes.
-
-Entre 2019 e 2022, desempenhou as funções de coordenador da Unidade de Recursos Assistenciais Partilhados do ACES Entre Douro e Vouga I - Feira/Arouca. Colabora desde 2017, com o núcleo de formação e desenvolvimento da ARS Norte. Desde 2020, exerce funções de Assistente Convidado da ESHT - Instituto Politécnico do Porto. Salienta-se, ainda, a presença enquanto palestrante convidado em vários eventos científicos e enquanto formador externo, junto de empresas/instituições.
+[…]
 
 24/10/2022. - A Vice-Presidente do Conselho Diretivo, Dr.ª Maria Clara Vieira Castro Cabanas.
 

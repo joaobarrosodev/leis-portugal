@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 742/2004 - AP. - Por deliberação de 27 de Fevereiro de 2004 do conselho de administração do Hospital do Conde do Bracial:
 
-Jaime Augusto Ferreira Alves, técnico de 1.ª classe de radiologia do quadro do Hospital Garcia de Orta, S. A., Almada - autorizada a renovação de acumulação de funções nesta instituição (doze horas semanais), por um ano, com início em 22 de Novembro de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de 1.ª classe de radiologia do quadro do Hospital Garcia de Orta, S. A., Almada - autorizada a renovação de acumulação de funções nesta instituição (doze horas semanais), por um ano, com início em 22 de Novembro de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 9 de Março de 2004. - O Presidente do Conselho de Administração, Luís Duarte.

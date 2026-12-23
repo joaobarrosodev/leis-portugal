@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1528/2011
 
-Por ter saído com inexactidão a deliberação n.º 1719/2011, publicada no Diário da República, 2.ª série, n.º 176, de 13 de Setembro de 2011, rectifica-se que onde se lê «Lic. Anabela Sofia Lourenço dos Santos» deve ler-se «licenciada Anabela Sofia Gonçalves dos Santos».
+Por ter saído com inexactidão a deliberação n.º 1719/2011, publicada no Diário da República, 2.ª série, n.º 176, de 13 de Setembro de 2011, rectifica-se que onde se lê «Lic. [nome]» deve ler-se «licenciada [nome]».
 
 30 de Setembro de 2011. - O Presidente do Conselho Directivo, José Augusto Antunes Gaspar.
 

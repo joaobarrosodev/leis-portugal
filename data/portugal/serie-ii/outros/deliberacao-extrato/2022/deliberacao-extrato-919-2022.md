@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,65 +89,65 @@ Por não ter sido publicado em tempo, é divulgada a designação dos profission
 
 ACES Almada/Seixal:
 
-Inês Andrade Oliveira Maio, por deliberação do Conselho Diretivo da ARSLVT, I. P., de 15/09/2016, ata n.º 28, com efeitos a 01/11/2016 (nomeação diretora de internato do ACES Almada-Seixal).
+[nome], por deliberação do Conselho Diretivo da ARSLVT, I. P., de 15/09/2016, ata n.º 28, com efeitos a 01/11/2016 (nomeação diretora de internato do ACES Almada-Seixal).
 
-Inês Andrade Oliveira Maio, por deliberação do Conselho Diretivo da ARSLVT, I. P., de 18/02/2021, ata n.º 173, com efeitos a 15/03/2021 (nomeação diretora de internato em apoio à coordenadora).
+[nome], por deliberação do Conselho Diretivo da ARSLVT, I. P., de 18/02/2021, ata n.º 173, com efeitos a 15/03/2021 (nomeação diretora de internato em apoio à coordenadora).
 
-Ana Cristina dos Santos Ferreira, por deliberação do Conselho Diretivo da ARSLVT, I. P., de 18/02/2021, ata n.º 173, com efeitos a 15/03/2021.
+[nome], por deliberação do Conselho Diretivo da ARSLVT, I. P., de 18/02/2021, ata n.º 173, com efeitos a 15/03/2021.
 
-Joana Sara da Silva Oliveira, por deliberação do Conselho Diretivo da ARSLVT, I. P., de 18/02/2021, ata n.º 173, com efeitos a 15/03/2021.
+[nome], por deliberação do Conselho Diretivo da ARSLVT, I. P., de 18/02/2021, ata n.º 173, com efeitos a 15/03/2021.
 
-Marta Serrazina Ferreira Marquês, por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 211, ata n.º 172, de 11/02/2021, com efeitos a 01/02/2021.
+[nome], por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 211, ata n.º 172, de 11/02/2021, com efeitos a 01/02/2021.
 
 ACES Arco Ribeirinho:
 
-Teresa Alexandra Lopes Dias Antunes, por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 46, ata n.º 39, de 15/12/2016, com efeitos a 01/01/2017.
+[nome], por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 46, ata n.º 39, de 15/12/2016, com efeitos a 01/01/2017.
 
 ACES de Cascais:
 
-Ana Sofia Teixeira Dantas, por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 25, ata n.º 11, de 09/03/2018, com efeitos a esta data.
+[nome], por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 25, ata n.º 11, de 09/03/2018, com efeitos a esta data.
 
 ACES Estuário do Tejo:
 
-Mara Joana Silva Matos Bessa Dias, por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 235, ata n.º 205, de 09/09/2021, com efeitos a 01/08/2021.
+[nome], por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 235, ata n.º 205, de 09/09/2021, com efeitos a 01/08/2021.
 
 ACES Lezíria:
 
-Ana Cristina Rodrigues Neves Borges Nobre, por deliberação do Conselho Diretivo da ARSLVT, I. P., ata n.º 99, de 17/06/2014, com efeitos a esta data.
+[nome], por deliberação do Conselho Diretivo da ARSLVT, I. P., ata n.º 99, de 17/06/2014, com efeitos a esta data.
 
 ACES Lisboa Central:
 
-Helena Luísa Magalhães Lopes, por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 171, ata n.º 151, de 24/09/2020, com efeitos a 01/08/2020.
+[nome], por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 171, ata n.º 151, de 24/09/2020, com efeitos a 01/08/2020.
 
-Sara João Branco Cardoso, por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 166, ata n.º 147, de 03/09/2020, com efeitos a 01/10/2020.
+[nome], por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 166, ata n.º 147, de 03/09/2020, com efeitos a 01/10/2020.
 
 ACES Lisboa Norte:
 
-Ana Rita Ferreira Sebastião, por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 215, ata n.º 176, de 11/03/2021, com efeitos a 12/03/2021.
+[nome], por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 215, ata n.º 176, de 11/03/2021, com efeitos a 12/03/2021.
 
 ACES Lisboa Ocidental e Oeiras:
 
-José Carlos Silva Russo, por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 260, ata n.º 226, de 20/01/2022, com efeitos a 01/02/2022.
+[nome], por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 260, ata n.º 226, de 20/01/2022, com efeitos a 01/02/2022.
 
-Nelson Manuel Ferreira da Mota Gaspar, por deliberação do Conselho Diretivo da ARSLVT, I. P., ata n.º 236 de 31/03/2022, com efeitos a partir de 01/05/2022.
+[nome], por deliberação do Conselho Diretivo da ARSLVT, I. P., ata n.º 236 de 31/03/2022, com efeitos a partir de 01/05/2022.
 
 ACES Loures Odivelas:
 
-Cecília Louise Shinn, por deliberação do Conselho Diretivo da ARSLVT, I. P., ata n.º 114, de 02/12/2014, com efeitos a partir de 01/10/2014.
+[nome], por deliberação do Conselho Diretivo da ARSLVT, I. P., ata n.º 114, de 02/12/2014, com efeitos a partir de 01/10/2014.
 
-Cecília Louise Shinn, por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 112, de 19/12/2019, com efeitos a 01/01/2020 (nomeação como coordenadora).
+[nome], por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 112, de 19/12/2019, com efeitos a 01/01/2020 (nomeação como coordenadora).
 
 ACES Médio Tejo:
 
-Vanda Isabel Silva Farias Sousa Duarte Torre, por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 167, ata n.º 147, de 03/09/2020, com efeitos a 04/09/2020.
+[nome], por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 167, ata n.º 147, de 03/09/2020, com efeitos a 04/09/2020.
 
 ACES Oeste Sul:
 
-Nelson Pena Milagre, por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 11, ata n.º 4, de 11/01/2018, com efeitos a esta data.
+[nome], por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 11, ata n.º 4, de 11/01/2018, com efeitos a esta data.
 
 ACES Sintra:
 
-Susana Medeiros Costa, por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 130, ata n.º 119, de 30/01/2020, com efeitos a 01/02/2020.
+[nome], por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 130, ata n.º 119, de 30/01/2020, com efeitos a 01/02/2020.
 
 18 de julho de 2022. - O Vogal do Conselho Diretivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., Nuno Venade.
 

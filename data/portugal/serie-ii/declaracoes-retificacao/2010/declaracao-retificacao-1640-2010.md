@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ O presente recrutamento destina-se ao preenchimento dos 4 postos de trabalho col
 
 Vogais suplentes:
 
-2.º Elsa Patrícia Vieira de Bastos, técnica de 1.ª Classe, área de Higiene Oral - ACES Barlavento.»
+2.º [nome], técnica de 1.ª Classe, área de Higiene Oral - ACES Barlavento.»
 
 deve ler-se:
 
@@ -118,7 +120,7 @@ O presente recrutamento destina-se ao preenchimento dos cinco postos de trabalho
 
 Vogais suplentes:
 
-2.º Elsa Patrícia Vieira dos Santos, técnica de 1.ª classe, área de higiene oral - ACES Barlavento.»
+2.º [nome], técnica de 1.ª classe, área de higiene oral - ACES Barlavento.»
 
 6 de Agosto de 2010. - O Vogal do Conselho Directivo, Joaquim Grave Ramalho.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Declaração n.º 30/2019
 
-Obtida que foi a disponibilidade financeira da DGPJ, nos termos legais enunciados no Despacho 9/2019, do Conselho dos Julgados de Paz este prorroga a nomeação da Dr.ª Helena Alexandra Alão Soares como Juiz de Paz "auxiliar" do Julgado de Paz do Seixal até ao próximo dia 31 de julho, inclusive. Não é necessário nova posse, porque se trata, apenas de prorrogação de situação.
+Obtida que foi a disponibilidade financeira da DGPJ, nos termos legais enunciados no Despacho 9/2019, do Conselho dos Julgados de Paz este prorroga a nomeação da Dr.ª [nome] como Juiz de Paz "auxiliar" do Julgado de Paz do Seixal até ao próximo dia 31 de julho, inclusive. Não é necessário nova posse, porque se trata, apenas de prorrogação de situação.
 
-9 de abril de 2019. - O Presidente do Conselho dos Julgados de Paz, J. O. Cardona Ferreira, Juiz Conselheiro.
+9 de abril de 2019. - O Presidente do Conselho dos Julgados de Paz, [nome], Juiz Conselheiro.
 
 312216106

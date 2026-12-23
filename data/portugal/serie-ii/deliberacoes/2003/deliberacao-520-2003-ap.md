@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,50 +90,50 @@ Ratificadas as renovações dos contratos de trabalho a termo certo, pelo perío
 
 Centro de Saúde de Baião:
 
-Hélio Domingues Custódio Oliveira - com início em 2 de Novembro de 2002.
+[nome] - com início em 2 de Novembro de 2002.
 
 Centro de Saúde de Barão do Corvo:
 
-Ana Sofia Tavares Almeida - com início em 19 de Novembro de 2002.
+[nome] - com início em 19 de Novembro de 2002.
 
 Centro de Saúde do Bonfim:
 
-António Miguel Alves Queirós - com início em 18 de Dezembro de 2002.
+[nome] - com início em 18 de Dezembro de 2002.
 
-Carla Pinto Mota Pimentel - com início em 19 de Novembro de 2002.
+[nome] - com início em 19 de Novembro de 2002.
 
 Centro de Saúde de Carvalhosa:
 
-José Manuel Sousa - com início em 19 de Novembro de 2002.
+[nome] - com início em 19 de Novembro de 2002.
 
 Centro de Saúde de Ermesinde:
 
-Isabel Morais Henriques - com início em 6 de Novembro de 2002.
+[nome] - com início em 6 de Novembro de 2002.
 
 Centro de Saúde de Gondomar:
 
-Rute Alexandra Matos Cunha - com início em 11 de Setembro de 2002.
+[nome] - com início em 11 de Setembro de 2002.
 
 Centro de Saúde de Rebordosa:
 
-Marisa Isabel Sousa Nunes - com início em 13 de Novembro de 2002.
+[nome] - com início em 13 de Novembro de 2002.
 
 Centro de Saúde de Rio Tinto:
 
-José Manuel Santos Araújo - com início em 5 de Novembro de 2002.
+[nome] - com início em 5 de Novembro de 2002.
 
 Centro de Saúde de Santo Tirso:
 
-Sara Mónica Magalhães Santos Martins - com início em 5 de Novembro de 2002.
+[nome] - com início em 5 de Novembro de 2002.
 
 Centro de Saúde de Soares Reis:
 
-Jorge Luís Carneiro Araújo - com início em 7 de Novembro de 2002.
+[nome] - com início em 7 de Novembro de 2002.
 
 Centro de Saúde de Termas de São Vicente:
 
-José Abílio Afonso Pinto - com início em 6 de Novembro de 2002.
+[nome] - com início em 6 de Novembro de 2002.
 
-Maria Sandrina Costa Matos - com início em 6 de Novembro de 2002.
+[nome] - com início em 6 de Novembro de 2002.
 
 7 de Abril de 2003. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,9 +113,9 @@ Assim:
 
 Nos termos do n.º 1 do artigo 3.º do [Decreto-Lei n.º 252/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/252-1992-584790), de 19 de Novembro, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, por proposta do Ministro da Administração Interna e a pedido expresso dos interessados, a licenciada Isilda Maria Prazeres dos Santos Varges Gomes, a licenciada Maria Isabel Coelho Santos e o licenciado Miguel Bernardo Ginestal Machado Monteiro Albuquerque dos cargos de governador civil dos distritos de Faro, Porto e Viseu, respectivamente.
+1 - Exonerar, por proposta do Ministro da Administração Interna e a pedido expresso dos interessados, a licenciada [nome], a licenciada [nome] e o licenciado [nome] dos cargos de governador civil dos distritos de Faro, Porto e Viseu, respectivamente.
 
-2 - Nomear, por proposta do Ministro da Administração Interna, para os cargos de governador civil dos distritos de Faro, Porto e Viseu, o tenente-coronel de cavalaria da GNR Carlos Jorge dos Santos Silva Gomes, o licenciado António Fernando Rebelo Moreira e a licenciada Mónica Patrícia Pinto da Costa, respectivamente.
+2 - Nomear, por proposta do Ministro da Administração Interna, para os cargos de governador civil dos distritos de Faro, Porto e Viseu, o tenente-coronel de cavalaria da GNR [nome], o licenciado [nome] e a licenciada [nome], respectivamente.
 
 3 - A presente resolução produz efeitos a 26 de Abril de 2011.
 

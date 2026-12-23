@@ -4,7 +4,7 @@ id: pt:dre:2263864:por
 title: Despacho n.º 26/2012
 short_title: null
 summary: Subdelegação de competências no diretor do Departamento de Recursos Humanos, Financeiros e Patrimoniais, licenciado
-  João Ramiro Henriques Lisboa Loureiro
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ validation:
 
 # Despacho n.º 26/2012
 
-1 - Nos termos e ao abrigo das disposições conjugadas do n.º 3 do artigo 5.º, do [Decreto-Lei n.º 168/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-2007-521250), de 3 de maio, e dos artigos 35.º e 36.º do Código do Procedimento Administrativo, e ainda no uso das competências que me foram delegadas através do [Despacho n.º 16223/2011](https://diariodarepublica.pt/dr/detalhe/despacho/16223-2011-2006232), da presidente do Instituto Português da Juventude, I. P., publicado no Diário da República, 2.ª série, n.º 230, de 30 de novembro de 2011, subdelego no diretor do Departamento de Recursos Humanos, Financeiros e Patrimoniais, licenciado João Ramiro Henriques Lisboa Loureiro, os poderes necessários para a prática dos seguintes atos:
+1 - Nos termos e ao abrigo das disposições conjugadas do n.º 3 do artigo 5.º, do [Decreto-Lei n.º 168/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-2007-521250), de 3 de maio, e dos artigos 35.º e 36.º do Código do Procedimento Administrativo, e ainda no uso das competências que me foram delegadas através do [Despacho n.º 16223/2011](https://diariodarepublica.pt/dr/detalhe/despacho/16223-2011-2006232), da presidente do Instituto Português da Juventude, I. P., publicado no Diário da República, 2.ª série, n.º 230, de 30 de novembro de 2011, subdelego no diretor do Departamento de Recursos Humanos, Financeiros e Patrimoniais, licenciado [nome], os poderes necessários para a prática dos seguintes atos:
 
 a) Despachar assuntos correntes ou de mero expediente e assinar a respetiva correspondência, bem como a correspondência necessária à mera instrução de processos e à execução de decisões proferidas nos mesmos, assim como autorizar publicações no Diário da República;
 

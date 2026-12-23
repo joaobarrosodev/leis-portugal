@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista 252/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Luana Nogueira Faria Ramos Louzada | 05/05/1988 |
-| Paola Olimpio Mendonca | 24/07/1993 |
-| Silmara Lopes Fernandes Cruz | 16/03/1990 |
-| Leandro de Oliveira Fernandes | 29/07/1984 |
-| Nathan Cruz Francisco Vieira | 21/11/2002 |
-| Tamires Maria dos Santos Prazeres | 15/03/1989 |
-| Douglas Matheus Camagno Martineli | 08/03/1996 |
-| Oseias Geraldo Pereira Beu | 26/03/1998 |
-| José Evandro Filgueiras Magalhães Júnior | 25/04/1984 |
-| Priscila La Banca de Oliveira | 17/07/1989 |
-| Lennon Wingert Parisotto | 02/05/1990 |
-| Ana Beatriz Lopes Aranovich | 16/09/1998 |
-| Regina Silva Rabelo | 02/08/1990 |
-| Mateus Rodrigues Mata da Silva Oliveira | 10/11/1998 |
-| Davidson de Souza Vieira | 04/07/1977 |
-| Lucas Borges de Oliveira | 30/08/1983 |
-| Francielle Cristina Ferreira de Oliveira | 02/07/1993 |
-| Claudio Marcio Simula | 23/11/1972 |
-| Lilian Cristina dos Santos Carlos | 16/01/1981 |
-| Deborah da Silva Almeida | 15/08/1994 |
-| Cleber da Silva Alves | 06/11/1972 |
-| Lucca Adamovich Gonçalves Santos | 11/01/2000 |
-| Natalia Ferreira de Souza Miguel Sena | 01/12/1993 |
-| Bruno Almeida Silva | 08/06/1987 |
-| Stella Frantchele Santos Ferreira Bragança | 01/06/1999 |
-| Diacuy dos Anjos Aquino Menezes de Alencar | 24/04/1984 |
-| Daniel Barbosa Ferraz | 14/12/1974 |
-| Gabrieli Martins da Silva | 26/04/2002 |
-| Jullyano Henrique Rodrigues Silva | 13/08/1993 |
-| Elaine Nogueira de Souza Ferraz | 02/06/1986 |
-| Rafael Fernandes de Melo Gomes | 08/04/1986 |
-| Patricia Germano da Silva | 27/06/1985 |
-| Esmeralda de Oliveira Pereira | 25/12/1962 |
-| Claudio Castelo Branco Gurgel | 30/11/1998 |
-| Francisco Wemerson dos Reis Vieira | 16/02/1992 |
-| Carlos Rennan de Sousa Soares | 11/10/1992 |
-| Matheus Rodrigues da Rocha | 15/08/1997 |
-| Beatriz da Silva | 13/04/1996 |
-| Elionara do Nascimento Nunes Vieira | 01/10/1999 |
-| Marco Rogerio Vieira | 08/02/1981 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 4 de setembro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Nos termos do disposto no n.º 3 do artigo 95.º do Regime Jurídico das Institu
 | (Em euros) |  |  |  |
 | --- | --- | --- | --- |
 | Unidade Orgânica \| Serviço \| Projeto ou Atividade | Responsável | Valor inicial | Valor anual |
-| Biblioteca do Pólo das Ciências da Saúde | Prof.ª Doutora Maria Joana Lima Barbosa Melo | 200 | 200 |
+| Biblioteca do Pólo das Ciências da Saúde | Prof.ª [nome] | 200 | 200 |
 
 2 - Autorizar os/as responsáveis identificados/as no número anterior a realizar e pagar despesas através de fundo de maneio constituído, por conta das seguintes rubricas orçamentais:
 

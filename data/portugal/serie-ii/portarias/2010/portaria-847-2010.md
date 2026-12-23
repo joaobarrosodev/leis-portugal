@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,17 +84,17 @@ validation:
 
 # Portaria n.º 847/2010
 
-Manda o Chefe do Estado-Maior da Armada, pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela Portaria 471/86 de 28 de Agosto de 1986, abater ao efectivo do Corpo de Alunos da Escola Naval, ingressarem nos quadros permanentes de acordo com o n.º 1 do artigo 167.º e serem promovidos ao posto de guarda-marinha da classe de Fuzileiros, a contar de 01 de Outubro de 2010, de acordo com o artigo 213.º, ambos do EMFAR, os seguintes aspirantes do Curso "VALM Pereira Crespo":
+Manda o Chefe do Estado-Maior da Armada, pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela Portaria 471/86 de 28 de Agosto de 1986, abater ao efectivo do Corpo de Alunos da Escola Naval, ingressarem nos quadros permanentes de acordo com o n.º 1 do artigo 167.º e serem promovidos ao posto de guarda-marinha da classe de Fuzileiros, a contar de 01 de Outubro de 2010, de acordo com o artigo 213.º, ambos do EMFAR, os seguintes aspirantes do Curso "VALM [nome]":
 
-22004, Nuno Filipe Branco Correia Marques
+[número], [nome]
 
-21305, Hugo Filipe Faria Pinheiro dos Santos
+[número], [nome]
 
-27504, Nuno Alexandre Feio Luís
+[número], [nome]
 
-22005, Tiago André da Silva e Maia
+[número], [nome]
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na escala de antiguidades do seu posto e classe à esquerda do 20104 segundo-tenente da classe de Fuzileiros Carlos Fernando Ribeiro Ferreira.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na escala de antiguidades do seu posto e classe à esquerda do [número] segundo-tenente da classe de Fuzileiros [nome].
 
 Os vencimentos do novo posto são devidos a partir de 01 de Outubro de 2010, nos termos do n.º 2 do Artigo 68.º do Estatuto dos Militares das Forças Armadas.
 

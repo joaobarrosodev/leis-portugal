@@ -4,7 +4,7 @@ id: pt:dre:1165823360:por
 title: Declaração de Retificação n.º 763/2026/2
 short_title: null
 summary: Retifica o Despacho n.º 9843/2026, publicado no Diário da República, 2.ª série, n.º 150, de 5 de agosto de 2026 —
-  concessão de licença ao Prof. Doutor Silvério Simões Rosa.
+  concessão de licença ao Prof. [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ Onde se lê:
 
 «Para o ano letivo 2026/2027:
 
-Doutor Silvério Simões Rosa, Professor Auxiliar do Departamento de Matemática da Faculdade de Ciências - autorizado a 13 de julho de 2026;»
+Doutor [nome], Professor Auxiliar do Departamento de Matemática da Faculdade de Ciências - autorizado a 13 de julho de 2026;»
 
 deve ler-se:
 
 «Para o 1.º semestre do ano letivo de 2026-2027:
 
-Doutor Silvério Simões Rosa, professor auxiliar do Departamento de Matemática da Faculdade de Ciências - autorizado a 13 de julho de 2026;»
+Doutor [nome], professor auxiliar do Departamento de Matemática da Faculdade de Ciências - autorizado a 13 de julho de 2026;»
 
 25 de agosto de 2026. - A Chefe de Recursos Humanos, Alda Emília Bebiano de Castro Martins Oliveira Ribeiro.
 

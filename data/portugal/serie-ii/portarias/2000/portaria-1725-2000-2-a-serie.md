@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,12 +87,12 @@ validation:
 
 Portaria n.º 1725/2000 (2.ª série). - Por portaria de 25 de Outubro de 2000, foi promovido ao posto de coronel, nos termos do n.º 1 do artigo 184.º e da alínea a) do artigo 217.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 218.º, alínea e), e 243.º do referido Estatuto, o seguinte militar:
 
-TCOR ADMIL 05823572, José Manuel dos Reis Vermelho Moreira.
+TCOR ADMIL [número], [nome].
 
 Este oficial conta a antiguidade do novo posto desde 10 de Outubro de 2000, data a partir da qual lhe são devidos os respectivos vencimentos.
 
 Fica na situação de supranumerário no respectivo QE, nos termos do n.º 1 do artigo 175.º do EMFAR, ocupando transitoriamente uma vaga do QE de superior de apoio.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do COR ADMIL 00448970, Mário Alexandre Alves Antunes.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do COR ADMIL [número], [nome].
 
 26 de Outubro de 2000. - O Chefe da Repartição, Mário Augusto Mourato Cabrita, COR ART.

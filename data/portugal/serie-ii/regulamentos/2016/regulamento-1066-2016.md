@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Regulamento n.º 1066/2016
 
-Pedro Miguel Magalhães Ribeiro, licenciado em economia e presidente da Câmara Municipal do Cartaxo: Torna público que, em sessão ordinária realizada no dia 29 de setembro de 2016, a Assembleia Municipal do Cartaxo aprovou a alteração do Regulamento Municipal de Toponímia e de Numeração de Polícia, que a seguir se transcreve na íntegra e que entrará em vigor no primeiro dia útil após a sua publicação na 2.ª série do Diário da República.
+[nome], licenciado em economia e presidente da Câmara Municipal do Cartaxo: Torna público que, em sessão ordinária realizada no dia 29 de setembro de 2016, a Assembleia Municipal do Cartaxo aprovou a alteração do Regulamento Municipal de Toponímia e de Numeração de Polícia, que a seguir se transcreve na íntegra e que entrará em vigor no primeiro dia útil após a sua publicação na 2.ª série do Diário da República.
 
 Para constar se publica o presente edital e outros de igual teor que vão ser afixados nos lugares públicos de estilo e no sítio da internet do Município do Cartaxo em www.cm-cartaxo.pt.
 
@@ -490,7 +492,7 @@ d) Empresas com responsabilidade no fornecimento de água, eletricidade, gás na
 
 e) Serviço de Finanças do Cartaxo;
 
-f) Conservatória do Registo Civil, Predial, Comercial e Automóveis do Cartaxo.
+f) Conservatória do Registo Civil, Predial, Comercial e [nome].
 
 ### CAPÍTULO V — Fiscalização e regime sancionatório
 
@@ -930,7 +932,7 @@ d) Empresas com responsabilidade no fornecimento de água, eletricidade, gás na
 
 e) Serviço de Finanças do Cartaxo;
 
-f) Conservatória do Registo Civil, Predial, Comercial e Automóveis do Cartaxo.
+f) Conservatória do Registo Civil, Predial, Comercial e [nome].
 
 ### CAPÍTULO V — Fiscalização e regime sancionatório
 

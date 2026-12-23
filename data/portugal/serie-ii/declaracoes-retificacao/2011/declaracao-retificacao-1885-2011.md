@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1885/2011
 
-Por ter sido publicado com inexactidão o aviso n.º 16368/2011, no Diário da República, 2.ª série, n.º 161, de 23 de Agosto de 2011, relativo à concessão da nacionalidade portuguesa, por naturalização, rectifica-se que onde se lê «nascido a 10/17/1978» deve ler-se «nascido em 10 de Julho de 1978».
+Por ter sido publicado com inexactidão o aviso n.º 16368/2011, no Diário da República, 2.ª série, n.º 161, de 23 de Agosto de 2011, relativo à concessão da nacionalidade portuguesa, por naturalização, rectifica-se que onde se lê «nascido a [data]» deve ler-se «nascido em [data]».
 
 30 de Novembro de 2011. - Pelo Director Nacional, a Inspectora Superior, Teresa Maria Carneiro de Andrade.
 

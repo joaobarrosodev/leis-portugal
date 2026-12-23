@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 Nos termos do artigo 4.º, da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, por motivo de aposentação, cessa a relação jurídica de emprego público por tempo indeterminado com os seguintes trabalhadores:
 
-Célia Maria Vieira Sousa, Assistente Técnica, Posição 10 e Nível remuneratório 16 (1499,15€),a partir de 01 de abril de 2026;
+[nome], Assistente Técnica, Posição 10 e Nível remuneratório 16 (1499,15€),a partir de 01 de abril de 2026;
 
-Luzia Moreira Rocha Silva, Assistente Operacional, Posição 5 e Nível remuneratório 9 (1.130,72 €), a partir de 01 de fevereiro de 2026;
+[nome], Assistente Operacional, Posição 5 e Nível remuneratório 9 (1.130,72 €), a partir de 01 de fevereiro de 2026;
 
-António Manuel Pinheiro Ribeiro Sousa, Assistente Técnico, Posição 10 e Nível remuneratório 16 (1499,15€), a partir de 01 de abril de 2026; e com
+[nome], Assistente Técnico, Posição 10 e Nível remuneratório 16 (1499,15€), a partir de 01 de abril de 2026; e com
 
-Maria Elvira Madureira Ferreira Magalhães, Assistente Operacional, Posição 3 e Nível remuneratório 7 (1.035,63 €),a partir de 01 de maio de 2026.
+[nome], Assistente Operacional, Posição 3 e Nível remuneratório 7 (1.035,63 €),a partir de 01 de maio de 2026.
 
 27 de abril de 2026. - O Vereador dos Recursos Humanos, Dr. Henrique Manuel Azevedo Martins.
 

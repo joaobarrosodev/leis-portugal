@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,33 +102,33 @@ Quadro de Oficiais PILAV
 
 Alferes, os:
 
-ASPOFG PILAV 135312 J, João Pedro Silva Vieira Gomes - AFA
+ASPOFG PILAV [número] J, [nome] - AFA
 
-ASPOFG PILAV 135317 K, Samuel Henrique da Fonseca Gartner - AFA
+ASPOFG PILAV [número] K, [nome] - AFA
 
-ASPOFG PILAV 135321 H, Tiago Miguel Ferreira Marques - AFA
+ASPOFG PILAV [número] H, [nome] - AFA
 
-ASPOFG PILAV 135327 G, Rómulo Magalhães Alves Pereira - AFA
+ASPOFG PILAV [número] G, [nome] - AFA
 
-ASPOFG PILAV 135328 E, Steve Santos Morais - AFA
+ASPOFG PILAV [número] E, [nome] - AFA
 
-ASPOFG PILAV 135331 E, Diogo Alexandre Coelho Bento - AFA
+ASPOFG PILAV [número] E, [nome] - AFA
 
-ASPOFG PILAV 135334 K, Fábio David Fernandes Gonçalves - AFA
+ASPOFG PILAV [número] K, [nome] - AFA
 
-ASPOFG PILAV 135335 H, Nelson Ferreira - AFA
+ASPOFG PILAV [número] H, [nome] - AFA
 
-ASPOFG PILAV 135350 A, Daniel Filipe Rodrigues Teixeira - AFA
+ASPOFG PILAV [número] A, [nome] - AFA
 
-ASPOFG PILAV 135353 F, Luís Tiago da Silva Fernandes - AFA
+ASPOFG PILAV [número] F, [nome] - AFA
 
-ASPOFG PILAV 135354 D, Rui André Góis Sancho - AFA
+ASPOFG PILAV [número] D, [nome] - AFA
 
-ASPOFG PILAV 135356 L, Pedro Filipe Taveira Seixas Nunes - AFA
+ASPOFG PILAV [número] L, [nome] - AFA
 
-ASPOFG PILAV 135374 J, Diogo Filipe Lourenço Jorge - AFA
+ASPOFG PILAV [número] J, [nome] - AFA
 
-ASPOFG PILAV 135378 A, Bruno Alexandre do Rego Pais de Aguiar - AFA
+ASPOFG PILAV [número] A, [nome] - AFA
 
 Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2012.
 

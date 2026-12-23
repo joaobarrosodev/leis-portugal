@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,23 +88,23 @@ Deliberação n.º 752/2005 - AP. - Por deliberação do presidente do conselho 
 
 Renovados os contratos de trabalho a termo certo, celebrados por três meses, renováveis por idêntico período, ao abrigo do n.º 3 do artigo 18.º do Estatuto do Serviço Nacional de Saúde, com os profissionais abaixo mencionados e com efeitos às datas que se indicam:
 
-Elisabete da Silva Castro, auxiliar de apoio e vigilância - 24 de Julho de 2004.
+[nome], auxiliar de apoio e vigilância - 24 de Julho de 2004.
 
-Maria de Fátima Santos Silva, auxiliar de apoio e vigilância - 24 de Julho de 2004.
+[nome], auxiliar de apoio e vigilância - 24 de Julho de 2004.
 
-Rosa Maria Moutinho Rodrigues, auxiliar de apoio e vigilância - 24 de Julho de 2004.
+[nome], auxiliar de apoio e vigilância - 24 de Julho de 2004.
 
-Isabel Maria Ferreira dos Santos Pinto, auxiliar de apoio e vigilância - 26 de Julho de 2004.
+[nome], auxiliar de apoio e vigilância - 26 de Julho de 2004.
 
-Miguel Ângelo Barros Guerra Cardoso, auxiliar de acção médica - 26 de Agosto de 2004.
+[nome], auxiliar de acção médica - 26 de Agosto de 2004.
 
-Maria Teresa Costa Almeida, auxiliar de acção médica - 1 de Setembro de 2004.
+[nome], auxiliar de acção médica - 1 de Setembro de 2004.
 
-Paula Susana Ferreira Dantas, técnica de 2.ª classe - 1 de Setembro de 2004.
+[nome], técnica de 2.ª classe - 1 de Setembro de 2004.
 
-João Pedro Branco Pires, técnica superior de 2.ª classe - 1 de Setembro de 2004.
+[nome], técnica superior de 2.ª classe - 1 de Setembro de 2004.
 
-Rosa Branca Azevedo Oliveira Vieira, operadora de lavandaria - 2 de Setembro de 2004.
+[nome], operadora de lavandaria - 2 de Setembro de 2004.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

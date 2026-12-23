@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:204471653:por
 title: Portaria n.º 896/2022
 short_title: null
-summary: Nomeação do Capitão-de-Mar-e-Guerra Luís Filipe Patrocínio Tomás para o cargo «121.400.001 - Chefe», na Representação
-  Nacional de Ligação ao Supreme Allied Command Transformation Headquarters, em Norfolk, Estados Unidos da América
+summary: Nomeação do Capitão-de-Mar-e-Guerra [nome] para o cargo «121.400.001 - Chefe», na Representação Nacional de Ligação
+  ao Supreme Allied Command Transformation Headquarters, em Norfolk, Estados Unidos da América
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea c) do n.º 1 do artigo 1.º e dos artigos 3.º, 7.º, 8.º e 9.º, do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, na sua redação atual, e atendendo ao disposto na [Portaria n.º 982/81](https://diariodarepublica.pt/dr/detalhe/portaria/982-1981-568481), de 18 de novembro, o seguinte:
 
-1 - Nomear o 25587 CMG M Luís Filipe Patrocínio Tomás para o cargo «121.400.001 - Chefe», na Representação Nacional de Ligação ao Supreme Allied Command Transformation Headquarters (PRT NLR SACT HQ), em Norfolk, EUA, em substituição do COR PILAV Sérgio Lino de Almeida Estrela, que fica exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
+1 - Nomear o [número] CMG M [nome] para o cargo «121.400.001 - Chefe», na Representação Nacional de Ligação ao Supreme Allied Command Transformation Headquarters (PRT NLR SACT HQ), em Norfolk, EUA, em substituição do COR PILAV [nome], que fica exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual prorrogação ou antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

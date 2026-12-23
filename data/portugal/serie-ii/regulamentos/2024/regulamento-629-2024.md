@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -427,7 +429,7 @@ c) Em processos de integração de refugiados.
 
 3 - Através da referida plataforma, o encarregado de educação poderá aceder diretamente aos serviços usufruídos pelo(s) seu(s) educando(s), extrair faturas, consultar notificações, entre outras funcionalidades.
 
-4 - No caso de dúvidas na ativação e/ou funcionamento do Cartão Escolar Pré-Pago, o serviço de educação do Município presta apoio presencial, por email (educacao@cm-olb.pt) e telefone 234 732 131.
+4 - No caso de dúvidas na ativação e/ou funcionamento do Cartão Escolar Pré-Pago, o serviço de educação do Município presta apoio presencial, por email (educacao@cm-olb.pt) e telefone [número].
 
 5 - A faturação referente aos serviços de AAAF e CAF é emitida até ao dia 10 (dez) do mês seguinte àquele a que disser respeito.
 
@@ -601,7 +603,7 @@ c) Para os alunos posicionados nos escalões seguintes, o custo da refeição é
 
 3 - Sempre que o encarregado de educação preveja que a criança ou aluno irá faltar ao almoço, caso tenha procedido à sua marcação prévia, deverá proceder à desmarcação da refeição independentemente do escalão de abono.
 
-4 - A desmarcação de refeição referida no número anterior deverá ser efetuada na plataforma SIGA, ou na impossibilidade de acesso, entrar em contacto por email educacao@cm-olb.pt ou via telefone 234 732 131, e solicitar a respetiva anulação, dentro do horário previsto no n.º 2 do presente artigo.
+4 - A desmarcação de refeição referida no número anterior deverá ser efetuada na plataforma SIGA, ou na impossibilidade de acesso, entrar em contacto por email educacao@cm-olb.pt ou via telefone [número], e solicitar a respetiva anulação, dentro do horário previsto no n.º 2 do presente artigo.
 
 5 - Será disponibilizado um número limite de marcações de refeições escolares entre as 16h31 do dia útil anterior e as 09h30 do próprio dia.
 
@@ -627,7 +629,7 @@ c) Para os alunos posicionados nos escalões seguintes, o custo da refeição é
 
 3 - Através da referida plataforma, o encarregado de educação poderá aceder diretamente aos serviços usufruídos pelo(s) seu(s) educando(s), extrair faturas, consultar notificações, entre outras funcionalidades.
 
-4 - No caso de dúvidas na ativação e/ou funcionamento do Cartão Escolar Pré-Pago, o serviço de Educação do Município presta apoio presencial, por email (educacao@cm-olb.pt) e telefone 234 732 131.
+4 - No caso de dúvidas na ativação e/ou funcionamento do Cartão Escolar Pré-Pago, o serviço de Educação do Município presta apoio presencial, por email (educacao@cm-olb.pt) e telefone [número].
 
 5 - Os encarregados de educação deverão carregar o Cartão Escolar Pré-Pago para efetuarem as marcações das refeições escolares pretendidas.
 

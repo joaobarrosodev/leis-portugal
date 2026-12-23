@@ -4,7 +4,7 @@ id: pt:dre:853524348:por
 title: Portaria n.º 336/2024
 short_title: null
 summary: Autoriza o conselho diretivo do Instituto Português do Desporto e Juventude, I. P., a celebrar um contrato-programa
-  com a Federação de Andebol de Portugal relacionado com a preparação da organização do Men's EHF Euro 2028
+  com a Federação de Andebol de Portugal relacionado com a preparação da organização do [nome] 2028
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -131,7 +133,7 @@ Considerando que, de acordo com o [Decreto-Lei n.º 98/2011](https://diariodarep
 
 Considerando que o Campeonato da Europa de Andebol, organizado sob a égide da Federação Europeia de Andebol (EHF - European Handball Federation) é a maior competição de andebol de seleções nacionais a nível europeu;
 
-Considerando que a candidatura conjunta apresentada por Portugal, Espanha e Suíça foi escolhida para a organização, entre os dias 13 e 30 de janeiro de 2028, da 18.ª edição do Campeonato da Europa de Andebol de 2028 de Seniores Masculinos (Men's EHF Euro 2028), uma competição que conta com a participação de 24 seleções masculinas, sendo esperada uma assistência global de 100 000 pessoas em Lisboa, cabendo à Federação de Andebol de Portugal a organização em Portugal de dois grupos de quatro equipas cada na fase preliminar e um grupo de seis equipas na fase principal;
+Considerando que a candidatura conjunta apresentada por Portugal, Espanha e Suíça foi escolhida para a organização, entre os dias 13 e 30 de janeiro de 2028, da 18.ª edição do Campeonato da Europa de Andebol de 2028 de Seniores Masculinos ([nome] 2028), uma competição que conta com a participação de 24 seleções masculinas, sendo esperada uma assistência global de 100 000 pessoas em Lisboa, cabendo à Federação de Andebol de Portugal a organização em Portugal de dois grupos de quatro equipas cada na fase preliminar e um grupo de seis equipas na fase principal;
 
 Considerando que a participação nesta organização potenciará, pela sua dimensão universal, a promoção e divulgação da modalidade de andebol no país, com especial impacto em Lisboa, podendo servir de veículo para Portugal como país que acolhe espetáculos desportivos de enorme impacto e significado, quer desportivo, quer económico;
 
@@ -143,7 +145,7 @@ Nestes termos, e considerando que o referido contrato-programa irá dar lugar a 
 
 ###### Artigo 1.º
 
-É autorizado o Conselho Diretivo do Instituto Português do Desporto e Juventude, I. P., a celebrar um contrato-programa com a Federação de Andebol de Portugal relacionados com a preparação da organização do Men's EHF Euro 2028, pelo montante global de 480 000,00 (euro) (quatrocentos e oitenta mil euros), com a seguinte distribuição:
+É autorizado o Conselho Diretivo do Instituto Português do Desporto e Juventude, I. P., a celebrar um contrato-programa com a Federação de Andebol de Portugal relacionados com a preparação da organização do [nome] 2028, pelo montante global de 480 000,00 (euro) (quatrocentos e oitenta mil euros), com a seguinte distribuição:
 
 a) Em 2024 - 120 000,00 (euro) (cento e vinte mil euros);
 

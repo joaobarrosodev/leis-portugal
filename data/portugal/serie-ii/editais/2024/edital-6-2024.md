@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -295,15 +297,15 @@ Presidente: Professora Doutora Maria de Fátima de Sousa Basto Vieira, Vice-Reit
 
 Vogais:
 
-Doutor Duarte Nuno Pessoa Vieira, Professor Catedrático da Universidade de Coimbra
+Doutor [nome], Professor Catedrático da Universidade de Coimbra
 
-Doutor Nuno Manuel Barreiros Neuparth, Professor Catedrático da Faculdade de Ciências Médicas da Universidade Nova de Lisboa
+Doutor [nome], Professor Catedrático da Faculdade de Ciências Médicas da Universidade Nova de Lisboa
 
-Doutor Miguel Castelo-Branco Craveiro Sousa, Professor Catedrático da Universidade da Beira Interior
+Doutor [nome], Professor Catedrático da Universidade da Beira Interior
 
-Doutor Rui Manuel Lopes Nunes, Professor Catedrático da Faculdade de Medicina da Universidade do Porto
+Doutor [nome], Professor Catedrático da Faculdade de Medicina da Universidade do Porto
 
-Doutora Carla Maria de Moura Lopes, Professora Catedrática da Faculdade de Medicina da Universidade do Porto
+Doutora [nome], Professora Catedrática da Faculdade de Medicina da Universidade do Porto
 
 9 - Outras Disposições
 

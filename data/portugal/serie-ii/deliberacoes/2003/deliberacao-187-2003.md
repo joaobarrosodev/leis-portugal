@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 187/2003. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 13 de Janeiro de 2003:
 
-Dr. Mário Manuel Feliciano Rebelo, juiz de direito, nomeado, em comissão permanente de serviço, juiz do 1.º Juízo, 2.ª Secção, do Tribunal Tributário de 1.ª Instância de Lisboa - destacado, por urgente conveniência de serviço, como juiz auxiliar do Tribunal Tributário de 1.ª Instância de Leiria, logo que tome posse como juiz daquele Tribunal. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Dr. [nome], juiz de direito, nomeado, em comissão permanente de serviço, juiz do 1.º Juízo, 2.ª Secção, do Tribunal Tributário de 1.ª Instância de Lisboa - destacado, por urgente conveniência de serviço, como juiz auxiliar do Tribunal Tributário de 1.ª Instância de Leiria, logo que tome posse como juiz daquele Tribunal. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 23 de Janeiro de 2003. - O Presidente, Manuel Fernando dos Santos Serra.

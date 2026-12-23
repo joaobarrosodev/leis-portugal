@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -267,7 +269,7 @@ Proibição de venda ambulante, fixa ou não, fora do recinto da Feira.
 
 1 - Nos dias de realização das Feiras é expressamente proibida a Venda Ambulante, fixa ou não, fora do recinto das mesmas em toda a área da Freguesia.
 
-2 - Entende-se como recinto das Feiras a Praça da República (Rossio), em Vila Nogueira de Azeitão e a Praceta 29 de Dezembro, no parque da Cooperativa, em Vendas de Azeitão.
+2 - Entende-se como recinto das Feiras a Praça da República (Rossio), em Vila [nome] e a Praceta 29 de Dezembro, no parque da Cooperativa, em Vendas de Azeitão.
 
 ###### Artigo 34.º — Ordenamento do trânsito local nos dias de feira
 
@@ -591,7 +593,7 @@ Proibição de venda ambulante, fixa ou não, fora do recinto da Feira.
 
 1 - Nos dias de realização das Feiras é expressamente proibida a Venda Ambulante, fixa ou não, fora do recinto das mesmas em toda a área da Freguesia.
 
-2 - Entende-se como recinto das Feiras a Praça da República (Rossio), em Vila Nogueira de Azeitão e a Praceta 29 de dezembro, no parque da Cooperativa, em Vendas de Azeitão.
+2 - Entende-se como recinto das Feiras a Praça da República (Rossio), em Vila [nome] e a Praceta 29 de dezembro, no parque da Cooperativa, em Vendas de Azeitão.
 
 ###### Artigo 34.º — Ordenamento do trânsito local nos dias de feira
 

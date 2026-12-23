@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 199/2005 (2.ª série)
 
-Portaria n.º 199/2005 (2.ª série). - Manda o Governo, pelos Ministros de Estado, da Defesa Nacional e dos Assuntos do Mar e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do almirante Chefe do Estado-Maior-General das Forças Armadas, nos termos do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, exonerar o major-general (01614165) António Alberto da Palma, do cargo "AFJ GDX 0010 - Deputy Commander" no JHQ Southwest, em Madrid, Reino de Espanha, cargo para o qual foi nomeado pela portaria n.º 1663/2002 (2.ª série), de 28 de Outubro, dos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, publicada no Diário da República, 2.ª série, n.º 260, de 11 de Novembro de 2002.
+Portaria n.º 199/2005 (2.ª série). - Manda o Governo, pelos Ministros de Estado, da Defesa Nacional e dos Assuntos do Mar e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do almirante Chefe do Estado-Maior-General das Forças Armadas, nos termos do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, exonerar o major-general ([número]) [nome], do cargo "AFJ GDX 0010 - Deputy Commander" no JHQ Southwest, em Madrid, Reino de Espanha, cargo para o qual foi nomeado pela portaria n.º 1663/2002 (2.ª série), de 28 de Outubro, dos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, publicada no Diário da República, 2.ª série, n.º 260, de 11 de Novembro de 2002.
 
 A presente portaria produz efeitos desde 1 de Janeiro de 2005. (Isenta de visto do Tribunal de Contas.)
 

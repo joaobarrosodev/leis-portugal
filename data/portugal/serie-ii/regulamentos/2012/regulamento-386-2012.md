@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -279,7 +281,7 @@ As sociedades de solicitadores que já são titulares de CCexequentes podem cont
 
 ###### Artigo 13.º — Norma revogatória
 
-O presente regulamento revoga o regulamento da conta clientes de solicitador de execução n.º 201/2007, de 16 de agosto.
+O presente regulamento revoga o regulamento da conta clientes de solicitador de execução n.º [número], de 16 de agosto.
 
 ###### Artigo 14.º — Entrada em vigor
 

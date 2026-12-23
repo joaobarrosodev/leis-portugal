@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,103 +94,103 @@ validation:
 
 Deliberação n.º 772/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 13 de Dezembro de 2001, foi celebrado contrato administrativo de provimento ao abrigo do disposto no n.º 2 do artigo 14.º, no n.º 1 do artigo 15.º e no artigo 16.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, artigo 66.º, nos seus n.os 15 a 22, do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, por conveniência de serviço, com início de funções a 1 de Janeiro de 2002, pelo período de um ano, considerando-se tácita e sucessivamente renovável por períodos de idêntica duração, se não for oportunamente denunciado, com os seguintes enfermeiros:
 
-Albino dos Anjos Moura Alberto.
+[nome].
 
-Alexandra Sofia Ferreira dos Santos.
+[nome].
 
-Alzira Gomes Coelho Rey.
+[nome].
 
-Ana Isabel Cardoso Machado.
+[nome].
 
-Ana Lúcia Lopes Albuquerque.
+[nome].
 
-Anabela Vila Real Dias Fadigas.
+[nome].
 
-António Manuel Santos Pereira.
+[nome].
 
-Carla Alexandra Machado Morais de Almeida.
+[nome].
 
-Carla Alexandra Rodrigues de Sousa Andrade.
+[nome].
 
-Carla Isabel Almeida dos Santos.
+[nome].
 
-Carla Isabel Amaral Lopes.
+[nome].
 
-Catarina Alexandra Ferreira de Lemos Belo.
+[nome].
 
-Catarina Raquel Botica Gouveia.
+[nome].
 
-Cecília Emanuela Leitão Costa Ferreirinha da Rocha Paula.
+[nome].
 
-Célia Maria Silva Ferreira.
+[nome].
 
-Cláudia Cecília Farias da Silva.
+[nome].
 
-Constância Maria Páscoa Silva.
+[nome].
 
-Cristina Ann Amaral.
+[nome].
 
-Cristina Maria Costa.
+[nome].
 
-Dolores Lopes.
+[nome].
 
-Fátima Correia da Silva Magno.
+[nome].
 
-Fernando Jorge Campos Manso.
+[nome].
 
-Fernando Manuel Monteiro Carvalho.
+[nome].
 
-Helena Cristina Churrito Beliz.
+[nome].
 
-Íris Marisa Pereira Teixeira da Silva.
+[nome].
 
-Jorge Manuel Morgado Moreira.
+[nome].
 
-Liliana Cristina Silva Almeida.
+[nome].
 
-Maria Amélia dos Santos Lopes.
+[nome].
 
-Maria Elisabete Figueiredo Mota.
+[nome].
 
-Maria Isabel Marto Pina Marinho.
+[nome].
 
-Marilina Tomás Marques.
+[nome].
 
-Marta Filipa Barbosa Dias Pinto.
+[nome].
 
-Micaela Cristina Rodrigues Nunes.
+[nome].
 
-Micaela Sofia Gabriel Pinto.
+[nome].
 
-Paula Rosa Lopes Sequeira.
+[nome].
 
-Rodrigo Ricardo da Costa Lopes.
+[nome].
 
-Rosa Maria Cordeiro Silva Gonçalo.
+[nome].
 
-Rosária de Fátima Santos Esteves.
+[nome].
 
-Rui Filipe Barge Pereira.
+[nome].
 
-Rui Filipe Marques Ferreira Felícia Mendes.
+[nome].
 
-Rui Miguel Cabral Monteiro.
+[nome].
 
-Rui Miguel Veríssimo Oliveira.
+[nome].
 
-Sandra Isabel Marques Rocha.
+[nome].
 
-Sandra Maria Santos de Almeida.
+[nome].
 
-Sónia Alexandra Figueiredo Ferreira.
+[nome].
 
-Sónia Alexandra Ribeiro Matos Almeida.
+[nome].
 
-Sónia Isabel Britos Barbós Aparício.
+[nome].
 
-Sónia Joana Santos Almeida Monteiro.
+[nome].
 
-Sónia Lúcia Monteiro Leal.
+[nome].
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

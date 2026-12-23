@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 176/2004
 
-Deliberação n.º 176/2004. - O conselho administrativo da Faculdade de Medicina de Lisboa, em reunião de 19 de Janeiro de 2004, sob a presidência do director da Faculdade, deliberou, ao abrigo do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e dos artigos 35.º e 41.º do Código do Procedimento Administrativo, delegar no secretário da Faculdade Dr. David João Varela Xavier, a competência para autorizar despesas e pagamentos na aquisição de bens e serviços, até ao valor de Euro 5000 das verbas do orçamento da Faculdade de Medicina de Lisboa.
+Deliberação n.º 176/2004. - O conselho administrativo da Faculdade de Medicina de Lisboa, em reunião de 19 de Janeiro de 2004, sob a presidência do director da Faculdade, deliberou, ao abrigo do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e dos artigos 35.º e 41.º do Código do Procedimento Administrativo, delegar no secretário da Faculdade Dr. [nome], a competência para autorizar despesas e pagamentos na aquisição de bens e serviços, até ao valor de Euro 5000 das verbas do orçamento da Faculdade de Medicina de Lisboa.
 
 Esta deliberação produz efeitos desde 1 de Janeiro de 2004.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Declaração n.º 21/2004 (2.ª série) - AP
 
-Declaração n.º 21/2004 (2.ª série) - AP. - Declaração de utilidade pública. - Torna-se público que a Assembleia Municipal da Marinha Grande, por deliberação tomada na sua sessão de 28 de Setembro de 2004, a pedido da Câmara Municipal, declarou a utilidade pública da expropriação da parcela de 730,70 m2, a desanexar do prédio urbano descrito na Conservatória do Registo Predial da Marinha Grande sob o n.º 03184, registado a favor de Agostinho de Oliveira Costa e Dulcina Maria Gomes da Silva Rodrigues Costa pela inscrição G-1 e inscrito na respectiva matriz sob o artigo 3518, com as seguintes confrontações - norte, Alcídio Rodrigues Lourenço Monteiro; sul, Raúl Teodósio Coelho da Silva; nascente, herdeiros de Fernando Sá Pereira; poente, Rua de 25 de Abril.
+Declaração n.º 21/2004 (2.ª série) - AP. - Declaração de utilidade pública. - Torna-se público que a Assembleia Municipal da Marinha Grande, por deliberação tomada na sua sessão de 28 de Setembro de 2004, a pedido da Câmara Municipal, declarou a utilidade pública da expropriação da parcela de 730,70 m2, a desanexar do prédio urbano descrito na Conservatória do Registo Predial da Marinha Grande sob o n.º [número], registado a favor de [nome] pela inscrição G-1 e inscrito na respectiva matriz sob o artigo 3518, com as seguintes confrontações - norte, [nome]; sul, [nome]; nascente, herdeiros de [nome]; poente, Rua de 25 de Abril.
 
 A expropriação destina-se à execução de área arborizada de protecção e à constituição dos lotes 20 e 21 do Plano de Pormenor da Área Industrial de Vieira de Leiria.
 

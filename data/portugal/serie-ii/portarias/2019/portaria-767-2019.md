@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 767/2019
 
-Em novembro de 2016, a Organização do Tratado Atlântico Norte (OTAN) estabeleceu a Operação Sea Guardian, com o objetivo de contribuir para a manutenção de um ambiente marítimo seguro e protegido, colaborando com outras instituições e organizações da União Europeia e fornecendo ainda apoio à EUNAVFORMED SOPHIA. Presentemente, a operação Sea Guardian desenvolve-se na região do Mediterrâneo, no sentido de reforçar a consciência situacional marítima, o esforço na luta contra o terrorismo e a capacidade de segurança no mar Mediterrâneo.
+Em novembro de 2016, a Organização do Tratado Atlântico Norte (OTAN) estabeleceu a Operação Sea Guardian, com o objetivo de contribuir para a manutenção de um ambiente marítimo seguro e protegido, colaborando com outras instituições e organizações da União Europeia e fornecendo ainda apoio à [nome]. Presentemente, a operação Sea Guardian desenvolve-se na região do Mediterrâneo, no sentido de reforçar a consciência situacional marítima, o esforço na luta contra o terrorismo e a capacidade de segurança no mar Mediterrâneo.
 
 Portugal, como membro da OTAN, reafirma o seu forte compromisso com esta organização e reitera o seu empenho nos esforços internacionais para a manutenção da paz, continuando assim na Operação Sea Guardian.
 

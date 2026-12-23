@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2179957:por
 title: Deliberação n.º 1969/2011
 short_title: null
-summary: Celebração de contrato individual de trabalho a termo certo com a enfermeira Paula Cristina Espinheira Borges e o
-  técnico de diagnóstico e terapêutica João Marco Gonçalves Carvalho Leite
+summary: Celebração de contrato individual de trabalho a termo certo com a enfermeira [nome] e o técnico de diagnóstico e
+  terapêutica [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por deliberação do Conselho de Administração do Hospital de Magalhães Lemos, E. P. E., de 01 de Março de 2011:
 
-Autorizada a celebração do contrato individual de trabalho a termo certo, com inicio em 07 de Março de 2011 e até ao dia 13 de Janeiro de 2012, ao abrigo da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de Fevereiro, com a enfermeira Paula Cristina Espinheira Borges e o técnico de diagnostico e terapêutica, área de terapia ocupacional João Marco Gonçalves Carvalho Leite.
+Autorizada a celebração do contrato individual de trabalho a termo certo, com inicio em 07 de Março de 2011 e até ao dia 13 de Janeiro de 2012, ao abrigo da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), de 12 de Fevereiro, com a enfermeira [nome] e o técnico de diagnostico e terapêutica, área de terapia ocupacional [nome].
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

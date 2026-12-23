@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ Deliberação n.º 2128/2001 - AP. - Por deliberação de 25 de Outubro de 2001 
 
 Autorizada a prorrogação do horário acrescido (quarenta e duas horas semanais), por um período de um mês, com início em 1 de Dezembro de 2001, com as seguintes enfermeiras do serviço de sala de partos:
 
-Maria Alice Magalhães Teixeira Pinto.
+[nome].
 
-Maria Isabel Oliveira Carvalho.
+[nome].
 
-Cristina Maria Sousa Teixeira.
+[nome].
 
-Claudina Eduarda Pereira Silva Dias Pimenta.
+[nome].
 
-Maria Joaquina Pedrosa Lourenço Godinho.
+[nome].
 
-Maria Manuela Silva Carvalho.
+[nome].
 
 8 de Novembro de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

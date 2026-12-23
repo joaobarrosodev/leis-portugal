@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,31 +102,31 @@ Nos termos do n.º 2 do artigo 11.º do Regulamento de Publicação de Atos no D
 
 Onde se lê:
 
-«Sumário: Designação, em regime de substituição, da mestre Ana Semião Carvalho Gomes para exercer o cargo de subdiretora-geral da Direção-Geral da Administração e do Emprego Público.»
+«Sumário: Designação, em regime de substituição, da mestre [nome] para exercer o cargo de subdiretora-geral da Direção-Geral da Administração e do Emprego Público.»
 
 deve ler-se:
 
-«Sumário: Designação, em regime de substituição, da mestre Ana Luísa Carvalho Gomes para exercer o cargo de subdiretora-geral da Direção-Geral da Administração e do Emprego Público.»
+«Sumário: Designação, em regime de substituição, da mestre [nome] para exercer o cargo de subdiretora-geral da Direção-Geral da Administração e do Emprego Público.»
 
 Onde se lê:
 
-«1 - A designação, em regime de substituição, da mestre Ana Semião Carvalho Gomes [...]»
+«1 - A designação, em regime de substituição, da mestre [nome] [...]»
 
 deve ler-se:
 
-«1 - A designação, em regime de substituição, da mestre Ana Luísa Carvalho Gomes [...]»
+«1 - A designação, em regime de substituição, da mestre [nome] [...]»
 
 Onde se lê:
 
 «1 - Dados pessoais:
 
-Ana Semião Carvalho Gomes»
+[nome]»
 
 deve ler-se:
 
 «1 - Dados pessoais:
 
-Ana Luísa Carvalho Gomes»
+[nome]»
 
 5 de janeiro de 2026. - A Secretária de Estado da Administração Pública, Marisa da Luz Bento Garrido Marques Oliveira.
 

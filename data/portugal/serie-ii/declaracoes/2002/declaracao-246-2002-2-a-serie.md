@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ do Parque da Cidade de Viana do Castelo
 
 O presidente da mesa submeteu à apreciação da Assembleia Municipal o Plano de Pormenor indicado em título, o qual foi presente à reunião camarária realizada em 30 de Janeiro findo (documento n.º 8) tendo o presidente da Câmara dado uma explicação sumária acerca deste assunto e registando-se a intervenção dos seguintes deputados municipais:
 
-Emanuel Araújo Miranda, Manuel Domingos Cunha da Silva (documento n.º 9), Joaquim Fernando Rocha Neves (documento n.º 10), Luís Manuel Miranda Palma, Júlio Manuel Silva Magalhães e Vasconcelos (documento n.º 11), Sebastião Almerindo Gonçalves Seixas e Domingos Miguéis Gonçalves Cachadinha.
+[nome], [nome] (documento n.º 9), [nome] (documento n.º 10), [nome], [nome] (documento n.º 11), [nome].
 
 Findas estas intervenções, o presidente da Câmara prestou os esclarecimentos solicitados.
 
@@ -131,7 +133,7 @@ Concluídas estas intervenções, o presidente da mesa submeteu a referida propo
 
 De seguida foram apresentadas declarações de voto pelos seguintes deputados municipais:
 
-Paulo de Azevedo Vilaverde Ribeiro, Carlos Alberto Faria Torres (I), Emanuel Araújo Miranda, em representação do PSD (documento n.º 12).
+[nome], [nome] (I), [nome], em representação do PSD (documento n.º 12).
 
 Está conforme o original.
 

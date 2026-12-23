@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -191,7 +193,7 @@ Subsídio anual por turma/curso
 |  | Operador/a de Eletrónica/Computadores... | 46 930,00 (euro) | 53 749,48 (euro) |
 |  | Instalador/a - Reparador/a de Computadores... | 46 930,00 (euro) | 53 749,48 (euro) |
 | 525 - Construção e Reparação de Veículos a Motor. | Mecânico/a de Automóveis Ligeiros... | 46 930,00 (euro) | 53 749,48 (euro) |
-| Reparador/a de Carroçarias de Automóveis Ligeiros... | 46 930,00 (euro) | 53 749,48 (euro) |  |
+| Reparador/a de [nome]... | 46 930,00 (euro) | 53 749,48 (euro) |  |
 |  | Eletricista de Automóveis... | 46 930,00 (euro) | 53 749,48 (euro) |
 |  | Pintor/a de Veículos... | 46 930,00 (euro) | 53 749,48 (euro) |
 |  | Mecânico/a de Automóveis Pesados de Passageiros e de Mercadorias. | 46 930,00 (euro) | 53 749,48 (euro) |

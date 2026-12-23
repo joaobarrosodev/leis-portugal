@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:924672840:por
 title: Deliberação n.º 890/2025
 short_title: null
-summary: Mobilidade intercarreiras de Gina Maria Jorge de Oliveira para a carreira de assistente técnico.
+summary: Mobilidade intercarreiras de [nome] para a carreira de assistente técnico.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 890/2025
 
-Por deliberação da Ex.ma Junta de Freguesia de 09/06/2025, nos termos do disposto nos artigos 92.º, 93.º e 97.º do Anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, foi autorizado o regime de mobilidade interna na modalidade de mobilidade intercarreiras, com efeitos a 01 de julho de 2025, da Assistente Operacional, Gina Maria Jorge de Oliveira, para exercer funções correspondentes às da carreira de Assistente Técnico, no mapa de pessoal da Freguesia de Tocha.
+Por deliberação da Ex.ma Junta de Freguesia de 09/06/2025, nos termos do disposto nos artigos 92.º, 93.º e 97.º do Anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, foi autorizado o regime de mobilidade interna na modalidade de mobilidade intercarreiras, com efeitos a 01 de julho de 2025, da Assistente Operacional, [nome], para exercer funções correspondentes às da carreira de Assistente Técnico, no mapa de pessoal da Freguesia de Tocha.
 
 Nos termos do artigo 153.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, durante o período em que se encontra em mobilidade, a trabalhadora é remunerada pela 1.ª posição remuneratória e nível remuneratório 12 da carreira/categoria de Assistente Técnico, a que corresponde o vencimento de 979,05 € (novecentos e setenta e nove euros e cinco cêntimos), da tabela única, da Tabela Remuneratória Única, nos termos do n.º 2 e 3 do artigo 153.º da LTFP.
 

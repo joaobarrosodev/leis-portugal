@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 1086/2006
 
-Por deliberação de 14 de Junho de 2006 o conselho de administração do Hospital do Espírito Santo - Évora nada tem a opor e toma conhecimento, no uso da sua competência de fiscalização, da acumulação de funções privadas do Dr. José Eduardo Nascimento Cardoso de Oliveira, assistente hospitalar de urologia do quadro de pessoal do Hospital de São Bernardo, S. A. , Setúbal, em regime de requisição neste Hospital, um máximo de oito horas semanais com o Hospital da Misericórdia de Évora, nos termos estabelecidos do artigo 32.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, em conjugação com o artigo 8.º do [Decreto-Lei n.º 413/71](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1971-632738), de 23 de Dezembro.(Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 14 de Junho de 2006 o conselho de administração do Hospital do Espírito Santo - Évora nada tem a opor e toma conhecimento, no uso da sua competência de fiscalização, da acumulação de funções privadas do Dr. [nome], assistente hospitalar de urologia do quadro de pessoal do Hospital de São Bernardo, S. A. , Setúbal, em regime de requisição neste Hospital, um máximo de oito horas semanais com o Hospital da Misericórdia de Évora, nos termos estabelecidos do artigo 32.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, em conjugação com o artigo 8.º do [Decreto-Lei n.º 413/71](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1971-632738), de 23 de Dezembro.(Isento de fiscalização prévia do Tribunal de Contas.)
 
 17 de Julho de 2006. - O Administrador Hospitalar, José Hermano Bravo Cosinha.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ Assim, ao abrigo do disposto no artigo 174.º do Código do Procedimento Adminis
 
 No parágrafo inicial onde se lê:
 
-«No uso da competência conferida pela alínea b), do n.º 2, do artigo 13.º, do [Decreto-Lei n.º 29/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2022-181756966), de 7 de abril e nos termos do n.º 7, do artigo 2.º, do anexo à Portaria n.º 211/2022, de 23 de agosto e da Portaria n.º 359/2023 de 14 de novembro, aprovo os manómetros, marca Eciberia modelo P101, fabricado por Mecesa e requerido pela firma Mecanica Egarense, S. A. ‘MECESA’, com sede em C/Joan Monpeó 35, 08223 Terrassa, Barcelona Espanha.»
+«No uso da competência conferida pela alínea b), do n.º 2, do artigo 13.º, do [Decreto-Lei n.º 29/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2022-181756966), de 7 de abril e nos termos do n.º 7, do artigo 2.º, do anexo à Portaria n.º 211/2022, de 23 de agosto e da Portaria n.º 359/2023 de 14 de novembro, aprovo os manómetros, marca Eciberia modelo P101, fabricado por Mecesa e requerido pela firma [nome], S. A. ‘MECESA’, com sede em C/[nome] 35, [número] Terrassa, Barcelona Espanha.»
 
 deve ler-se:
 
-«No uso da competência conferida pela alínea b) do n.º 2 do artigo 13.º do [Decreto-Lei n.º 29/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2022-181756966), de 7 de abril, e nos termos do n.º 7, do artigo 2.º do anexo à Portaria n.º 211/2022, de 23 de agosto, e da Portaria n.º 359/2023, de 14 de novembro, aprovo os manómetros, marca ITEC modelo P101, fabricado por ITEC srl., com sede em Via Cesare Battisti, 114/b, 28045 Invorio (NO) Italy e requerido pela firma Mecanica Egarense, S. A. ‘MECESA’, com sede em C/Joan Monpeó, 35, 08223 Terrassa, Barcelona Espanha.»
+«No uso da competência conferida pela alínea b) do n.º 2 do artigo 13.º do [Decreto-Lei n.º 29/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2022-181756966), de 7 de abril, e nos termos do n.º 7, do artigo 2.º do anexo à Portaria n.º 211/2022, de 23 de agosto, e da Portaria n.º 359/2023, de 14 de novembro, aprovo os manómetros, marca ITEC modelo P101, fabricado por ITEC srl., com sede em Via [nome], 114/b, [número] Invorio (NO) Italy e requerido pela firma [nome], S. A. ‘MECESA’, com sede em C/[nome], 35, [número] Terrassa, Barcelona Espanha.»
 
 Mantém-se todo o restante teor do Despacho n.º 11195/2024, ora retificado.
 

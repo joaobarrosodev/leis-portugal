@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ e) Outros documentos que os candidatos considerem relevantes para a apreciação
 
 6 - Os documentos de candidatura devem ser entregues no Gabinete de Ingresso ou enviados por correio, com aviso de recepção, dentro dos prazos fixados no anexo I deste edital e que dele faz parte integrante, para:
 
-Escola Superior de Saúde do Vale do Sousa, Gabinete de Ingresso, Rua Central de Gandra, 1317, 4585-116 Gandra PRD, telefone: 224157100, ou Escola Superior de Saúde do Vale do Ave, Gabinete de Ingresso, Rua de Amélia Rey Colaço, 206, 4760-293, Vila Nova de Famalicão, telefone: 252301720.
+Escola Superior de Saúde do Vale do Sousa, Gabinete de Ingresso, Rua Central de Gandra, 1317, 4585-116 [nome], telefone: [número], ou Escola Superior de Saúde do Vale do Ave, Gabinete de Ingresso, Rua de Amélia Rey Colaço, 206, 4760-293, Vila Nova de Famalicão, telefone: [número].
 
 7 - A análise das candidaturas e seriação daí resultante terão por base as regras e os critérios de selecção aprovados pelos conselhos científicos das Escolas Superiores de Enfermagem da Zona Norte, e outras orientações definidas, em conformidade com o disposto nos artigos 19.º e 20.º da [Portaria n.º 799-E/99](https://diariodarepublica.pt/dr/detalhe/portaria/799-e-1999-581592), de 18 de Setembro, e que constam do anexo II deste edital e que dele faz parte integrante.
 

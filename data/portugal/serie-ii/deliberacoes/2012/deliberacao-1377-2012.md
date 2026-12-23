@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1377/2012
 
-1 - Nos termos dos artigos 35.º do Código de Procedimento Administrativo e 18.º do Estatuto do ISP, aprovado pelo [Decreto-Lei n.º 289/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2001-603511), de 13 de novembro, o Conselho Diretivo do Instituto de Seguros de Portugal delibera delegar em cada um dos seus membros, Professor Doutor José António Figueiredo Almaça, Dr. Filipe Alexandre Aleman Ferreira Serrano e Professora Doutora Maria de Nazaré Rala Esparteiro Barroso, os poderes para a prática dos atos administrativos necessários à inscrição, alteração, suspensão e cancelamento de inscrição no registo, junto do Instituto de Seguros de Portugal, dos mediadores de seguros ou de resseguros residentes ou cuja sede social se situe em Portugal, atentas as condições de acesso e de exercício da atividades de mediação de seguros ou de resseguros, previstas pelo [Decreto-Lei n.º 144/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2006-539398), de 31 de julho.
+1 - Nos termos dos artigos 35.º do Código de Procedimento Administrativo e 18.º do Estatuto do ISP, aprovado pelo [Decreto-Lei n.º 289/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2001-603511), de 13 de novembro, o Conselho Diretivo do Instituto de Seguros de Portugal delibera delegar em cada um dos seus membros, Professor Doutor [nome], Dr. [nome], os poderes para a prática dos atos administrativos necessários à inscrição, alteração, suspensão e cancelamento de inscrição no registo, junto do Instituto de Seguros de Portugal, dos mediadores de seguros ou de resseguros residentes ou cuja sede social se situe em Portugal, atentas as condições de acesso e de exercício da atividades de mediação de seguros ou de resseguros, previstas pelo [Decreto-Lei n.º 144/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2006-539398), de 31 de julho.
 
 2 - Os poderes ora delegados podem ser subdelegados no responsável pela Direção de Supervisão e no responsável pelo Departamento de Autorizações e Registo.
 

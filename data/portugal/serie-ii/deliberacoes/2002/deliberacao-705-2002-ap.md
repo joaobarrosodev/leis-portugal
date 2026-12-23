@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 705/2002 - AP. - Por deliberação de 13 de Dezembro de 2001 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Maria do Rosário Ferreira Fonseca, administradora hospitalar de 2.ª classe - nomeada, em regime de substituição, administradora hospitalar de 1.ª classe, enquanto durar o impedimento do titular do lugar, com efeitos reportados a 1 de Janeiro de 2002.
+[nome], administradora hospitalar de 2.ª classe - nomeada, em regime de substituição, administradora hospitalar de 1.ª classe, enquanto durar o impedimento do titular do lugar, com efeitos reportados a 1 de Janeiro de 2002.
 
 Por deliberação de 26 de Dezembro de 2001 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Maria Alice Passos Guerreiro Ferrão Cardoso, assessora principal - nomeada, em regime de substituição, pelo período de seis meses, chefe de divisão de gestão de efectivos e formação profissional, com efeitos reportados a 1 de Janeiro de 2002.
+[nome], assessora principal - nomeada, em regime de substituição, pelo período de seis meses, chefe de divisão de gestão de efectivos e formação profissional, com efeitos reportados a 1 de Janeiro de 2002.
 
 11 de Fevereiro de 2002. - O Administrador-Delegado, Jorge Varanda.

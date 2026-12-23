@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,106 +88,106 @@ Deliberação n.º 17/2004 - AP. - Por deliberação do conselho de administraç
 
 Centro de Saúde de Arcozelo:
 
-Maria Fernanda Moreira Duarte Santos - início em 5 de Junho de 2003.
+[nome] - início em 5 de Junho de 2003.
 
 Centro de Saúde de Arcozelo - R. R. E. da Aguda:
 
-Maria Emília Rodrigues Ramadas - início em 28 de Maio de 2003.
+[nome] - início em 28 de Maio de 2003.
 
 Centro de Saúde de Barão do Corvo:
 
-Maria Amélia Mesquita Paulo - início em 1 de Julho de 2003.
+[nome] - início em 1 de Julho de 2003.
 
 Centro de Saúde da Boa Nova:
 
-Alexandra Manuela Ribeiro Pinto - início em 17 de Junho de 2003.
+[nome] - início em 17 de Junho de 2003.
 
-Maria Clara Cangueiro Ferreira - início em 17 de Junho de 2003.
+[nome] - início em 17 de Junho de 2003.
 
-Maria Conceição Sousa Soares - início em 17 de Junho de 2003.
+[nome] - início em 17 de Junho de 2003.
 
 Centro de Saúde da Carvalhosa:
 
-Maria Esperança Martins Ribeiro Moreira - início em 3 de Junho de 2003.
+[nome] - início em 3 de Junho de 2003.
 
 Centro de Saúde da Foz do Douro:
 
-Elsa Maria Varela Vumbi - início em 24 de Junho de 2003.
+[nome] - início em 24 de Junho de 2003.
 
-Raquel Maria de Souza - início em 1 de Julho de 2003.
+[nome] - início em 1 de Julho de 2003.
 
 Centro de Saúde de Gondomar - R. R. E. de Sete Caminhos:
 
-Andreia Liliana Mesquita Almeida - início em 5 de Junho de 2003.
+[nome] - início em 5 de Junho de 2003.
 
 Centro de Saúde de Modivas:
 
-Maria Celina Faria - início em 26 de Junho de 2003.
+[nome] - início em 26 de Junho de 2003.
 
-Maria Gabriela Moreira Silva Pinto - início em 26 de Junho de 2003.
+[nome] - início em 26 de Junho de 2003.
 
 Centro de Saúde de Negrelos:
 
-Célia Natália Carneiro Melo Maia Almeida - início em 26 de Junho de 2003.
+[nome] - início em 26 de Junho de 2003.
 
-Maria Conceição Martins Costa - início em 3 de Junho de 2003.
+[nome] - início em 3 de Junho de 2003.
 
-Miquelina Silva Pereira Costa - início em 5 de Junho de 2003.
+[nome] - início em 5 de Junho de 2003.
 
 Centro de Saúde de Oliveira do Douro:
 
-Gina Maria Cruz Monteiro Azevedo - início em 10 de Junho de 2003.
+[nome] - início em 10 de Junho de 2003.
 
 Centro de Saúde de Paredes:
 
-Gracinda Maria Azevedo Moreira - início em 1 de Julho de 2003.
+[nome] - início em 1 de Julho de 2003.
 
-Maria Laurinda Sousa Carvalho - início em 1 de Julho de 2003.
+[nome] - início em 1 de Julho de 2003.
 
 Centro de Saúde de Rio Tinto:
 
-Maria das Dores Oliveira Martins - início em 5 de Junho de 2003.
+[nome] - início em 5 de Junho de 2003.
 
 Centro de Saúde de Rio Tinto - R. R. E. de Fânzeres:
 
-Cristina Maria Jesus Ferreira Soares - início em 24 de Junho de 2003.
+[nome] - início em 24 de Junho de 2003.
 
 Centro de Saúde de Santo Tirso:
 
-Maria Emília Ferreira Silva Morais - início em 1 de Julho de 2003.
+[nome] - início em 1 de Julho de 2003.
 
-Maria La Salete Borges dos Santos - início em 14 de Julho de 2003.
+[nome] - início em 14 de Julho de 2003.
 
-Rosa Conceição Ramos Santos - início em 1 de Julho de 2003.
+[nome] - início em 1 de Julho de 2003.
 
 Centro de Saúde de Soares dos Reis:
 
-Beatriz Silva Ferreira Costa - início em 17 de Junho de 2003.
+[nome] - início em 17 de Junho de 2003.
 
 Centro de Saúde de Termas de São Vicente:
 
-Maria Augusta Ferreira Couto - início em 18 de Junho de 2003.
+[nome] - início em 18 de Junho de 2003.
 
 Centro de Saúde da Trofa:
 
-Fernanda Sousa Carvalho - início em 17 de Maio de 2003.
+[nome] - início em 17 de Maio de 2003.
 
 Centro de Saúde de Rebordosa:
 
-Ana Maria Gonçalves Barbosa - início em 17 de Maio de 2003.
+[nome] - início em 17 de Maio de 2003.
 
-Maria Filomena Barbosa Ferreira Silva - início em 17 de Maio de 2003.
+[nome] - início em 17 de Maio de 2003.
 
 Centro de Saúde de Valongo:
 
-Paula Conceição Vieira Gomes Oliveira - início em 2 de Setembro de 2003.
+[nome] - início em 2 de Setembro de 2003.
 
 Centro de Saúde de Vila do Conde:
 
-Emília Varusca Nóbrega Teixeira Andrade da Conceição - início em 26 de Agosto de 2003.
+[nome] - início em 26 de Agosto de 2003.
 
-Maria Madalena Ferreira Barroso Carvalho - início em 12 de Agosto de 2003.
+[nome] - início em 12 de Agosto de 2003.
 
-Sandra Maria Silva Maciel - início em 2 de Setembro de 2003.
+[nome] - início em 2 de Setembro de 2003.
 
 5 de Dezembro de 2003. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

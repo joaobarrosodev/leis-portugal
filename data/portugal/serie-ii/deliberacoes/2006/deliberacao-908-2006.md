@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 908/2006
 
-Por deliberações de 26 de Abril de 2006 do conselho de administração deste Centro Hospitalar, foi autorizada a prorrogação do regime de horário acrescido à enfermeira supervisora Idalina Conceição Santos Peres de Bessa Vilela e ao técnico de diagnóstico e terapêutica especialista de 1.ª classe, radiologia, Américo Mário dos Santos Macedo. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberações de 26 de Abril de 2006 do conselho de administração deste Centro Hospitalar, foi autorizada a prorrogação do regime de horário acrescido à enfermeira supervisora [nome] e ao técnico de diagnóstico e terapêutica especialista de 1.ª classe, radiologia, [nome]. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 30 de Maio de 2006. - O Chefe de Repartição, por competência subdelegada, Domingos Moreira Lopes.

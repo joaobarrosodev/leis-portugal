@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 985/2000 - AP. - Por deliberação do conselho de administração de 24 de Maio de 2000:
 
-Maria João Almeida Pereira Emídio e Paula Rosa Pinto Estêvão Gonçalves - autorizadas as renovações dos contratos de trabalho a termo certo como assistentes administrativas, pelo período de seis meses, com efeitos, respectivamente, a 10 e 16 de Julho de 2000.
+[nome] - autorizadas as renovações dos contratos de trabalho a termo certo como assistentes administrativas, pelo período de seis meses, com efeitos, respectivamente, a 10 e 16 de Julho de 2000.
 
-Isabel Cristina Giadas Freitas - autorizada a renovação do contrato de trabalho a termo certo, como auxiliar de apoio e vigilância, pelo período de seis meses, com efeitos a partir de 31 de Julho de 2000.
+[nome] - autorizada a renovação do contrato de trabalho a termo certo, como auxiliar de apoio e vigilância, pelo período de seis meses, com efeitos a partir de 31 de Julho de 2000.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

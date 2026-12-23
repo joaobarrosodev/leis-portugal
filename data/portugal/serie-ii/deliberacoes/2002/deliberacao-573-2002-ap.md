@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 573/2002 - AP. - Por deliberação do conselho de administração do Instituto Português de Oncologia de Francisco Gentil, Centro Regional do Porto, de 4 de Janeiro de 2002, no uso das competências delegadas:
 
-Lusitano da Costa Correia, assistente principal de medicina nuclear do quadro de pessoal deste Centro - passou à situação de licença sem vencimento de longa duração, desde 13 de Janeiro de 2001, em conformidade com o disposto no n.º 3 do artigo 47.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março. (Isento de declaração de conformidade do Tribunal de Contas.)
+[nome], assistente principal de medicina nuclear do quadro de pessoal deste Centro - passou à situação de licença sem vencimento de longa duração, desde 13 de Janeiro de 2001, em conformidade com o disposto no n.º 3 do artigo 47.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março. (Isento de declaração de conformidade do Tribunal de Contas.)
 
-28 de Janeiro de 2002. - O Administrador Hospitalar, J. M. Aguiar Coelho.
+28 de Janeiro de 2002. - O Administrador Hospitalar, [nome].

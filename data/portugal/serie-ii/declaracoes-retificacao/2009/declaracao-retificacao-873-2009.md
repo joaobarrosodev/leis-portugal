@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,11 +120,11 @@ A nota final do candidato correspondente à soma dos quatro valores apurados.
 
 5 - O júri tem a seguinte composição:
 
-Presidente - Eng. José Maria Tadeu Henriques, Director de Serviços da Administração Patrimonial, nos termos da alínea a) do n.º 3 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção introduzida pela Lei n.º 51/200, de 30 de Agosto.
+Presidente - Eng. [nome], Director de Serviços da Administração Patrimonial, nos termos da alínea a) do n.º 3 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção introduzida pela Lei n.º 51/200, de 30 de Agosto.
 
-1.º Vogal efectivo - Doutor Vasco Nunes da Ponte Moreira Rato, Professor Auxiliar do Departamento de Engenharia Civil da Universidade Nova de Lisboa, nos termos da alínea c) do n.º 3 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção introduzida pela Lei n.º 51/200, de 30 de Agosto.
+1.º Vogal efectivo - Doutor [nome], Professor Auxiliar do Departamento de Engenharia Civil da Universidade Nova de Lisboa, nos termos da alínea c) do n.º 3 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção introduzida pela Lei n.º 51/200, de 30 de Agosto.
 
-2.º Vogal efectivo - Dr.ª Paula Crispim, Directora de serviços de Planeamento, Orçamento e Conta do DGA, designado pelo Secretário-Geral, nos termos da alínea b) do n.º 3 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção introduzida pela Lei n.º 51/2000, de 30 de Agosto.»
+2.º Vogal efectivo - Dr.ª [nome], Directora de serviços de Planeamento, Orçamento e Conta do DGA, designado pelo Secretário-Geral, nos termos da alínea b) do n.º 3 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção introduzida pela Lei n.º 51/2000, de 30 de Agosto.»
 
 deve ler-se:
 
@@ -152,15 +154,15 @@ A nota final do candidato correspondente à soma dos quatro valores apurados.
 
 5 - O júri tem a seguinte composição:
 
-Presidente - Eng. José Maria Tadeu Henriques, Director de Serviços da Administração Patrimonial, nos termos da alínea a) do n.º 3 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção introduzida pela Lei n.º 51/200, de 30 de Agosto.
+Presidente - Eng. [nome], Director de Serviços da Administração Patrimonial, nos termos da alínea a) do n.º 3 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção introduzida pela Lei n.º 51/200, de 30 de Agosto.
 
-1.º Vogal efectivo - Professor Doutor Davide Pina Antunes dos Santos, designado pelo Instituto Superior de Contabilidade e Administração, nos termos da alínea c) do n.º 3 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção introduzida pela Lei n.º 51/200, de 30 de Agosto.
+1.º Vogal efectivo - Professor Doutor [nome], designado pelo Instituto Superior de Contabilidade e Administração, nos termos da alínea c) do n.º 3 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção introduzida pela Lei n.º 51/200, de 30 de Agosto.
 
-2.º Vogal efectivo - Dr.ª Paula Crispim, Directora de serviços de Planeamento, Orçamento e Conta do DGA, designado pelo Secretário-Geral, nos termos da alínea b) do n.º 3 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção introduzida pela Lei n.º 51/2000, de 30 de Agosto.
+2.º Vogal efectivo - Dr.ª [nome], Directora de serviços de Planeamento, Orçamento e Conta do DGA, designado pelo Secretário-Geral, nos termos da alínea b) do n.º 3 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção introduzida pela Lei n.º 51/2000, de 30 de Agosto.
 
-1.º Vogal suplente - Dr.ª Elsa Prata, Chefe de Divisão de Instalações e Equipamentos da Direcção de Serviços de Administração Patrimonial.
+1.º Vogal suplente - Dr.ª [nome], Chefe de Divisão de Instalações e Equipamentos da Direcção de Serviços de Administração Patrimonial.
 
-2.º Vogal suplente - Francisco Mira - chefe de divisão de Estudos, Organização e Monitorização da Direcção de Serviços de Planeamento, Orçamento e Conta.
+2.º Vogal suplente - [nome] - chefe de divisão de Estudos, Organização e Monitorização da Direcção de Serviços de Planeamento, Orçamento e Conta.
 
 O 2.º vogal efectivo substituirá o Presidente nas suas faltas e impedimentos.»
 

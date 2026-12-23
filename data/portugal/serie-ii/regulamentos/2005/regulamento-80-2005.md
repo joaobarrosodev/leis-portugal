@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -609,7 +611,7 @@ Não havendo alteração no risco, qualquer alteração do prémio aplicável ao
 
 Não havendo alteração no risco, qualquer alteração do prémio aplicável ao contrato apenas poderá efectivar-se no vencimento anual seguinte."
 
-9 - Os artigos 6.º, 7.º, 8.º, 16.º e 17.º das condições gerais uniformes do seguro obrigatório de responsabilidade civil do revisor oficial de contas, aprovadas pela norma n.º 4/96-R, de 1 de Fevereiro, com as alterações introduzidas pelas normas n.os 10/97-R, de 3 de Julho, 11/2000-R, de 13 de Novembro, e 16/2000-R, de 21 de Dezembro, passam a ter a seguinte redacção:
+9 - Os artigos 6.º, 7.º, 8.º, 16.º e 17.º das condições gerais uniformes do seguro obrigatório de responsabilidade civil do revisor oficial de contas, aprovadas pela norma n.º [número], de 1 de Fevereiro, com as alterações introduzidas pelas normas n.os 10/97-R, de 3 de Julho, 11/2000-R, de 13 de Novembro, e 16/2000-R, de 21 de Dezembro, passam a ter a seguinte redacção:
 
 "Artigo 6.º
 
@@ -1143,7 +1145,7 @@ g) Condições gerais uniformes do seguro obrigatório de responsabilidade civil
 
 h) Condições gerais uniformes do seguro obrigatório de responsabilidade civil das entidades mediadoras imobiliárias, aprovadas pela norma n.º 4/96-R, de 1 de Fevereiro, com as alterações introduzidas pelas normas n.os 10/97-R, de 3 de Julho, 11/2000-R, de 13 de Novembro, e 16/2000-R, de 21 de Dezembro;
 
-i) Condições gerais uniformes do seguro obrigatório de responsabilidade civil do revisor oficial de contas, aprovadas pela norma n.º 4/96-R, de 1 de Fevereiro, com as alterações introduzidas pelas normas n.os 10/97-R, de 3 de Julho, 11/2000-R, de 13 de Novembro, e 16/2000-R, de 21 de Dezembro;
+i) Condições gerais uniformes do seguro obrigatório de responsabilidade civil do revisor oficial de contas, aprovadas pela norma n.º [número], de 1 de Fevereiro, com as alterações introduzidas pelas normas n.os 10/97-R, de 3 de Julho, 11/2000-R, de 13 de Novembro, e 16/2000-R, de 21 de Dezembro;
 
 j) Condições gerais uniformes do seguro obrigatório de responsabilidade civil das entidades montadoras e ou reparadoras de componentes inerentes à adaptação de veículos à utilização de GPL, aprovadas pela norma n.º 12/98-R, de 4 de Setembro, com as alterações introduzidas pelas normas n.os 11/2000-R, de 13 de Novembro, e 16/2000-R, de 21 de Dezembro;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2066/2001 - AP. - Por deliberação de 9 de Outubro de 2001 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Maria José Ferreira Ferros Hespanha, chefe de serviço da carreira médica de clínica geral - nomeada, precedendo concurso, no cargo de directora de Serviços de Saúde da Sub-Região de Saúde de Coimbra. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], chefe de serviço da carreira médica de clínica geral - nomeada, precedendo concurso, no cargo de directora de Serviços de Saúde da Sub-Região de Saúde de Coimbra. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 8 de Novembro de 2001. - A Coordenadora Sub-Regional de Saúde, Maria Hermínia Simões.

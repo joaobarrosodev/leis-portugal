@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 489/2000 - AP. - Por deliberação do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência de 10 de Fevereiro de 2000:
 
-Teresa Maria Filipe Nunes Vicente Amaral Dias, chefe de serviço de psiquiatria, da carreira médica hospitalar, do quadro de pessoal desta Direcção Regional - autorizada a passagem ao regime de trabalho de dedicação exclusiva, de 42 horas semanais, com início a 1 de Março de 2000.
+[nome], chefe de serviço de psiquiatria, da carreira médica hospitalar, do quadro de pessoal desta Direcção Regional - autorizada a passagem ao regime de trabalho de dedicação exclusiva, de 42 horas semanais, com início a 1 de Março de 2000.
 
 22 de Fevereiro de 2000. - A Vogal, Adelaide Maria Carvalho China.

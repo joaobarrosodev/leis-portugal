@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,14 +106,14 @@ Quadro de oficiais ADMAER:
 
 Tenente-coronel:
 
-MAJ ADMAER ADCN (032210-F) Francisco José Pires Sebastião - EMGFA.
+MAJ ADMAER ADCN ([número]) [nome] - EMGFA.
 
-MAJ ADMAER ADCN (014587-E) Fernando Ferreira dos Reis - MDN.
+MAJ ADMAER ADCN ([número]) [nome] - MDN.
 
-MAJ ADMAER ADCN (049907-C) Manuel Diogo Mendes - EMFADI.
+MAJ ADMAER ADCN ([número]) [nome] - EMFADI.
 
-MAJ ADMAER Q (060159-E) João Carlos Faleiro Gomes - IAEFA.
+MAJ ADMAER Q ([número]) [nome] - IAEFA.
 
-Os três primeiros oficiais mantêm-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, e o quarto ocupa a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR ADMAER (018508-G) Francisco Jorge da Costa Oliveira, verificada em 11 de Setembro de 2000. Contam a antiguidade e os efeitos administrativos desde 11 de Setembro de 2000. São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
+Os três primeiros oficiais mantêm-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, e o quarto ocupa a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR ADMAER ([número]) [nome], verificada em 11 de Setembro de 2000. Contam a antiguidade e os efeitos administrativos desde 11 de Setembro de 2000. São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 16 de Outubro de 2000. - O Chefe do Estado-Maior da Força Aérea, interino, António José Vaz Afonso, TGEN PILAV.

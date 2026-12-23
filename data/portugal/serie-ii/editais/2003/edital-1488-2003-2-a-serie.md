@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ validation:
 
 # Edital n.º 1488/2003 (2.ª série)
 
-Edital n.º 1488/2003 (2.ª série). - 1 - João Esaú Toste Dinis, director da Escola Superior de Tecnologia da Saúde de Lisboa, faz saber, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, 7.º, 15.º, 16.º, n.º 2, 18.º, 20.º, 22.º, 24.º, 25.º, 27.º, 28.º e 29.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho, que está aberto, pelo prazo de 30 dias úteis, concurso de provas públicas para admissão de um professor-adjunto da Escola Superior de Tecnologia da Saúde de Lisboa para a área científica de Anatomia Patológica, Citológica e Tanatológica do Núcleo das Tecnologias da Saúde.
+Edital n.º 1488/2003 (2.ª série). - 1 - [nome], director da Escola Superior de Tecnologia da Saúde de Lisboa, faz saber, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, 7.º, 15.º, 16.º, n.º 2, 18.º, 20.º, 22.º, 24.º, 25.º, 27.º, 28.º e 29.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho, que está aberto, pelo prazo de 30 dias úteis, concurso de provas públicas para admissão de um professor-adjunto da Escola Superior de Tecnologia da Saúde de Lisboa para a área científica de Anatomia Patológica, Citológica e Tanatológica do Núcleo das Tecnologias da Saúde.
 
 2 - A vaga colocada a concurso enquadra-se no despacho n.º 26 876/2002, de 29 de Novembro, publicado no Diário da República, 2.ª série, n.º 294, de 20 de Dezembro de 2002, que atribui a esta Escola Superior a quota de docentes ETI padrão.
 
@@ -246,14 +248,14 @@ c) Apreciação e discussão do curriculum vitae do candidato.
 
 14 - A composição do júri, aprovada pelo conselho científico da Escola Superior de Tecnologia da Saúde de Lisboa em 30 de Abril de 2003, é a seguinte:
 
-Presidente - Prof. Doutor Eduardo Jorge da Costa Alves, presidente do conselho científico da Escola Superior de Tecnologia da Saúde de Lisboa.
+Presidente - Prof. [nome], presidente do conselho científico da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 Vogais:
 
-Prof. Doutor Afonso Camilo Rodrigues Fernandes, professor associado convidado da Faculdade de Medicina UL.
+Prof. [nome], professor associado convidado da Faculdade de Medicina UL.
 
-Doutora Maria Helena Antunes Soares, professora-coordenadora da Escola Superior de Tecnologia da Saúde de Lisboa.
+Doutora [nome], professora-coordenadora da Escola Superior de Tecnologia da Saúde de Lisboa.
 
-Mestra Elisa da Conceição Durão Machado Caria, professora-coordenadora da Escola Superior de Tecnologia da Saúde de Lisboa.
+[nome], professora-coordenadora da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 2 de Outubro de 2003. - O Director, João Esaú Toste Dinis.

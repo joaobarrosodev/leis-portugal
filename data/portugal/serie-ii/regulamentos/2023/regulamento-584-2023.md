@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Regulamento para Atribuição do Selo Equestre
 
 Preâmbulo
 
-O projeto Vilas e Aldeias Equestres entre Arga e Lima visa a valorização do turismo equestre e da Serra d'Arga, unindo esforços dos Municípios de Viana do Castelo, Caminha e Ponte de Lima, apoiados pelo Turismo de Portugal no âmbito do Programa Valorizar.
+O projeto [nome] entre Arga e Lima visa a valorização do turismo equestre e da Serra d'Arga, unindo esforços dos Municípios de Viana do Castelo, Caminha e Ponte de Lima, apoiados pelo Turismo de Portugal no âmbito do Programa Valorizar.
 
 De acordo com os promotores do projeto, "a estratégia intermunicipal de consolidação da oferta de turismo equestre no território-alvo pretende a articulação e exploração de sinergias entre o turismo equestre e outros produtos turísticos estratégicos à escala regional, especialmente com o turismo rural, o turismo de natureza e o 'touring' cultural e paisagístico".
 
@@ -266,7 +268,7 @@ a) Entidades de acolhimento com capacidade para pernoita dos cavalos;
 
 b) Entidades de acolhimento sem pernoita.
 
-3 - As candidaturas devem ser formalizadas através do preenchimento do formulário de candidatura, disponibilizado na Plataforma do projeto Vilas e Aldeias Equestres entre Arga e Lima (www.destinoequestre.pt), e enviadas através de correio eletrónico.
+3 - As candidaturas devem ser formalizadas através do preenchimento do formulário de candidatura, disponibilizado na Plataforma do projeto [nome] entre Arga e Lima (www.destinoequestre.pt), e enviadas através de correio eletrónico.
 
 4 - Ao formulário de candidatura devem ser anexados os seguintes documentos:
 
@@ -340,13 +342,13 @@ As entidades às quais seja atribuído o Selo poderão:
 
 2 - Utilizar a aplicação para dispositivos móveis desenvolvida pela entidade gestora (disponível para os sistemas operativos Android, iOS, Windows 8 e Windows Phone), como forma de promoção dos seus produtos e serviços.
 
-3 - Beneficiar da integração no guia oficial do destino Vilas e Aldeias Equestres do Minho e/ou noutros materiais promocionais.
+3 - Beneficiar da integração no guia oficial do destino [nome] e/ou noutros materiais promocionais.
 
 4 - Usufruir de um serviço de intermediação prestado pela entidade gestora, junto dos agentes regionais e operadores turísticos, no sentido de promover parcerias, programas ou quaisquer outras formas de colaboração que se considerem ser de interesse para o desenvolvimento regional.
 
 5 - Beneficiar de vantagens formativas na adoção de boas práticas e na melhoria dos serviços e produtos associados, inerentes ao próprio processo de certificação.
 
-6 - Participar em ações de formação e/ou promoção/divulgação do destino Vilas e Aldeias Equestres do Minho, sejam elas organizadas em formato presencial ou através de recurso a plataforma de ensino à distância.
+6 - Participar em ações de formação e/ou promoção/divulgação do destino [nome], sejam elas organizadas em formato presencial ou através de recurso a plataforma de ensino à distância.
 
 7 - Aceder ao repositório de guias, manuais técnicos e outra documentação de interesse, propriedade da entidade gestora.
 

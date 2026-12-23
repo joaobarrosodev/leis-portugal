@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Declaração de rectificação n.º 329/2009
 
 Por ter sido publicado com inexactidão, procede-se à seguinte rectificação do Despacho n.º 2807/2009 (2.ª Série) publicado no Diário da República, n.º 15, de 22 de Janeiro de 2009:
 
-Onde se lê «Capitão-de-Mar-e-Guerra M RES NIM 13183591, Nuno Miguel Faria de Mendonça» deve ler-se «Capitão-de-Mar-e-Guerra M RES NIM 815973, Nuno Jorge Faria de Mendonça».
+Onde se lê «Capitão-de-Mar-e-Guerra M RES NIM [número], [nome]» deve ler-se «Capitão-de-Mar-e-Guerra M RES NIM [número], [nome]».
 
 28 de Janeiro de 2009. - O Director-Geral, Paulo Vizeu Pinheiro.

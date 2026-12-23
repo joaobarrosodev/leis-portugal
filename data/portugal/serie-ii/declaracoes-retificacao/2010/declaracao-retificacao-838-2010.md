@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ deve ler-se:
 
 "4 - Todos os elementos referidos neste relatório constam da acta da sessão do conselho científico da Escola de Ciências e Tecnologia de 10 de Fevereiro de 2010."
 
-Data: Universidade de Évora, 21 de Abril de 2010. - Rui Manuel Gonçalves Pingo, cargo: Administrador.
+Data: Universidade de Évora, 21 de Abril de 2010. - [nome], cargo: Administrador.
 
 203173883

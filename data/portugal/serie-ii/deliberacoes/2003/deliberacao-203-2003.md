@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 203/2003. - Por deliberação de 10 de Dezembro de 2002 do conselho de administração deste Hospital:
 
-Maria Daniela Oliveira Lobo Gonçalves Martins, enfermeira do bloco operatório da sala de partos - autorizada a prorrogação do horário acrescido de quarenta e duas horas semanais, por um período de seis meses, com início em 1 de Janeiro de 2003.
+[nome], enfermeira do bloco operatório da sala de partos - autorizada a prorrogação do horário acrescido de quarenta e duas horas semanais, por um período de seis meses, com início em 1 de Janeiro de 2003.
 
 22 de Janeiro de 2003. - O Presidente do Conselho de Administração, António Pinheiro.

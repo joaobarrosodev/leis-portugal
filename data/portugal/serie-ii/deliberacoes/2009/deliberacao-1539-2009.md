@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,15 +107,15 @@ Proponho que a Câmara Municipal delibere:
 
 3 - Para a condução do procedimento, nos termos do artigo 67.º do CCP, aprovado pelo DL 18/2008, de 29 de Janeiro, a designação do seguinte Júri:
 
-Eng.º José Leonel das Neves Teixeira Ramos (Presidente)
+Eng.º [nome] (Presidente)
 
-Eng.º Mário Joaquim Ferreira da Silva (1.º Vogal efectivo)
+Eng.º [nome] (1.º Vogal efectivo)
 
-Eng.º Paulo Fernando Lopes Lima (2.º Vogal efectivo)
+Eng.º [nome] (2.º Vogal efectivo)
 
-Arq. José Eurico Mendes Dias (Vogal suplente)
+Arq. [nome] (Vogal suplente)
 
-Arq. António José Espinheira Rio (Vogal suplente)
+Arq. [nome] (Vogal suplente)
 
 Nas suas faltas ou impedimentos o Presidente do Júri é substituído pelo 1.º vogal efectivo.
 

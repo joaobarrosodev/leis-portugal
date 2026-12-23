@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -214,11 +216,11 @@ Delegado escolar;
 
 Directoras das escolas do 1.º ciclo do ensino básico do concelho (excepto Salvaterra de Magos e Foros de Salvaterra);
 
-Presidente do conselho executivo do agrupamento de escolas de Salvaterra e Foros de Salvaterra;
+Presidente do conselho executivo do agrupamento de escolas de [nome];
 
 Presidente do conselho executivo da Escola Secundária de Salvaterra de Magos;
 
-Presidente do conselho executivo da escola E. B. 2, 3 Professor António Lopes;
+Presidente do conselho executivo da escola E. B. 2, 3 Professor [nome];
 
 Presidente da direcção da Escola Profissional de Salvaterra de Magos;
 

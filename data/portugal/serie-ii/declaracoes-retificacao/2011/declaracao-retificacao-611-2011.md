@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Declaração de rectificação n.º 611/2011
 
 Por ter havido lapso na publicação inserta no Diário da República, 2.ª série, n.º 52, de 15 de Março de 2011, é anulada a declaração de rectificação n.º 541/2011 (2.ª série), a p. 12376, 2.ª col., do concurso interno geral de acesso para provimento de 15 lugares de enfermeiro-chefe da carreira de enfermagem, do quadro de pessoal do Hospital de S. João, E. P. E., aberto pelo aviso n.º 4753/2011, publicado na mesma série do Diário da República n.º 33, de 16 de Fevereiro de 2011.
 
-21 de Março de 2011. - O Técnico Superior, Paulo Silva, ME.
+21 de Março de 2011. - O Técnico Superior, [nome], ME.
 
 204487606

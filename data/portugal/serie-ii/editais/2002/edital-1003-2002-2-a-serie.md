@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,12 +162,12 @@ Presidente - Prof. Doutor João Pedro de Barros (professor-coordenador da ESEV e
 
 Vogais efectivos:
 
-Prof. Doutor Alberto Manuel Vara Branco (professor-coordenador da ESEV).
+Prof. [nome] (professor-coordenador da ESEV).
 
-Dr.ª Maria Teresa Osório Antas de Barros (professora-adjunta da ESEV).
+Dr.ª [nome] (professora-adjunta da ESEV).
 
 Vogal suplente:
 
-Prof.ª Doutora Ana Paula Pereira de Oliveira Cardoso (professora-adjunta ESEV).
+Prof.ª [nome] (professora-adjunta ESEV).
 
 17 de Julho de 2002. - Pelo Presidente, (Assinatura ilegível.)

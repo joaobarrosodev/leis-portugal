@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ A nova Planta de Ordenamento será depositada na Direcção-Geral do Ordenamento
 
 ## ANEXO — Acta n.º 7/2005, da 1.ª Reunião da 4.ª Sessão Ordinária de 2005 da Assembleia Municipal de Odivelas
 
-"Aos 20 dias do mês de Setembro do ano dois mil e cinco, pelas quinze horas e vinte minutos reuniu em Assembleia Municipal de Odivelas, em 1.ª Reunião da 4.ª Sessão Ordinária, no Salão Nobre dos Paços do Concelho, sito na Quinta da Memória, Rua Guilherme Gomes Fernandes, em Odivelas, sob a Presidência de Susana de Fátima Carvalho Amador e Secretariada por José Manuel Tudela e Alcina dos Prazeres Lourenço Gomes Trindade, respectivamente 1.º e 2.º Secretários, com a seguinte Ordem de Trabalhos:
+"Aos 20 dias do mês de Setembro do ano dois mil e cinco, pelas quinze horas e vinte minutos reuniu em Assembleia Municipal de Odivelas, em 1.ª Reunião da 4.ª Sessão Ordinária, no Salão Nobre dos Paços do Concelho, sito na Quinta da Memória, Rua Guilherme Gomes Fernandes, em Odivelas, sob a Presidência de [nome] por [nome], respectivamente 1.º e 2.º Secretários, com a seguinte Ordem de Trabalhos:
 
 (...)
 

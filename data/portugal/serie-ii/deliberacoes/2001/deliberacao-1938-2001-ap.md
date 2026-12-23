@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1938/2001 - AP. - Por deliberação do conselho de administração de 9 de Outubro de 2001:
 
-Delmina da Conceição Afonso, enfermeira especialista do quadro de pessoal deste Hospital - nomeada definitivamente, precedendo concurso, enfermeira-chefe do quadro de pessoal deste Hospital.
+[nome], enfermeira especialista do quadro de pessoal deste Hospital - nomeada definitivamente, precedendo concurso, enfermeira-chefe do quadro de pessoal deste Hospital.
 
-Carlos Manuel Monteiro Ferreira e Maria Madalena Silveira Santos Gordinho Antunes, enfermeiros especialistas do quadro de pessoal do Hospital de São João - nomeados definitivamente, precedendo concurso, enfermeiros-chefes do quadro de pessoal deste Hospital, ficando todos exonerados do anterior lugar à data de aceitação da nomeação.
+[nome], enfermeiros especialistas do quadro de pessoal do Hospital de São João - nomeados definitivamente, precedendo concurso, enfermeiros-chefes do quadro de pessoal deste Hospital, ficando todos exonerados do anterior lugar à data de aceitação da nomeação.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

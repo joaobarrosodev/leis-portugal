@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,15 +180,15 @@ Outras experiências consideradas relevantes.
 
 15 - Constituição do júri:
 
-Presidente - Maria José Teixeira, professora-adjunta da Escola Superior de Enfermagem de Leiria.
+Presidente - [nome], professora-adjunta da Escola Superior de Enfermagem de Leiria.
 
 Vogais efectivos:
 
-Clementina Maria Gomes de Oliveira Gordo, professora-adjunta da Escola Superior de Enfermagem de Leiria.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Leiria.
 
-Helena da Conceição Borges Pereira Catarino, professora-adjunta da Escola Superior de Enfermagem de Leiria.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Leiria.
 
-Vogal suplente - Célia Maria Jordão Simões Silva, professora-adjunta da Escola Superior de Enfermagem de Leiria.
+Vogal suplente - [nome], professora-adjunta da Escola Superior de Enfermagem de Leiria.
 
 16 - Em caso de impedimento o presidente do júri será substituído pelo 1.º vogal efectivo.
 

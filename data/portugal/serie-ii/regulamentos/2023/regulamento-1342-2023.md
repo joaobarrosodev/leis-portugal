@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,11 +125,11 @@ iv) Desenvolver novas dinâmicas laborais e a troca de experiências.
 
 1 - Os espaços CoWork da CIM-BSE localizam-se nos concelhos de Almeida, Belmonte e Manteigas.
 
-2 - O CoWork de Almeida tem as suas instalações localizadas na Imaculada Business Center, sito na Rua do Comércio, n.º 45, 6355-248 Vilar Formoso.
+2 - O CoWork de Almeida tem as suas instalações localizadas na Imaculada Business Center, sito na Rua do Comércio, n.º 45, 6355-248 [nome].
 
 3 - O CoWork de Belmonte tem as suas instalações localizadas na Edifício Anexo à Biblioteca Municipal, sito na Rua Pedro Álvares Cabral, n.º 68, 6250-088 Belmonte.
 
-4 - O CoWork de Manteigas tem as suas instalações localizadas no Ninho de Empresas da Área de Acolhimento Empresarial de Manteigas, Rua da Sotave, n.º 5, 6260-028 Manteigas.
+4 - O CoWork de Manteigas tem as suas instalações localizadas no Ninho de Empresas da Área de Acolhimento Empresarial [nome], Rua da Sotave, n.º 5, 6260-028 Manteigas.
 
 5 - A gestão e a divulgação dos espaços referidos anteriormente é assegurada pela CIM Beiras e Serra da Estrela, em articulação com os respetivos Municípios.
 

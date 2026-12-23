@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -237,7 +239,7 @@ As Atividades de Animação e Apoio à Família encontram-se regulamentadas em d
 
 1 - A Ludoteca «Pampilho» promove os seguintes programas de férias:
 
-a) Natal - «Natal Mágico»;
+a) Natal - «[nome]»;
 
 b) Páscoa - «Páscoa em Movimento»;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Deliberação n.º 1158/2000. - Por deliberação de 28 de Agosto de 2000 do conselho directivo do Centro Regional de Segurança Social do Centro, obtida a anuência do Centro de Segurança Social da Madeira (despacho de 13 de Julho de 2000 do Secretário Regional dos Assuntos Sociais e Parlamentares):
 
-Dina Paula Almeida Cardoso, técnica superior de 1.ª classe de serviço social do quadro de pessoal do Centro de Segurança social da Madeira - transferida para este Centro Regional, com efeitos a 1 de Setembro de 2000, ficando exonerada do lugar que ocupava, com efeitos a esta data. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica superior de 1.ª classe de serviço social do quadro de pessoal do Centro de Segurança social da Madeira - transferida para este Centro Regional, com efeitos a 1 de Setembro de 2000, ficando exonerada do lugar que ocupava, com efeitos a esta data. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 7 de Setembro de 2000. - Pelo Director, a Chefe de Repartição, Maria Estela Santos.

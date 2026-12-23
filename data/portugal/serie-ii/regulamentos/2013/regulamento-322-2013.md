@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,7 +166,7 @@ a) Em caso de mudança de curso:
 
 Documento comprovativo de matrícula e inscrição no ensino superior ou documento equivalente (original ou cópia devidamente autenticada);
 
-Ficha ENES (Exames Nacionais do Ensino Secundário) ou certificado de conclusão do ensino secundário com classificações por disciplina e certificado da classificação obtida na(s) prova(s) de ingresso;
+[nome] (Exames Nacionais do Ensino Secundário) ou certificado de conclusão do ensino secundário com classificações por disciplina e certificado da classificação obtida na(s) prova(s) de ingresso;
 
 b) Em caso de transferência:
 
@@ -174,7 +176,7 @@ Plano de estudos do curso de origem;
 
 Programas das unidades curriculares/disciplinas realizadas no curso de origem devidamente autenticados;
 
-Ficha ENES ou certificado de conclusão do ensino secundário com classificações por disciplina e certificado da classificação obtida na(s) prova(s) de ingresso.
+[nome] ou certificado de conclusão do ensino secundário com classificações por disciplina e certificado da classificação obtida na(s) prova(s) de ingresso.
 
 2 - Nos casos de mudança de curso dentro da Escola será apenas necessário apresentar o requerimento em impresso próprio.
 

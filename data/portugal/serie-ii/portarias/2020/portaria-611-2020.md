@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:145698870:por
 title: Portaria n.º 611/2020
 short_title: null
-summary: Classifica como monumento de interesse público a Saboaria e Perfumaria Confiança, ou Fábrica Confiança, na Rua Nova
-  de Santa Cruz, 107 a 115, Braga, freguesia de Braga (São Vítor), concelho e distrito de Braga
+summary: Classifica como monumento de interesse público a [nome], ou Fábrica Confiança, na Rua Nova de Santa Cruz, 107 a 115,
+  Braga, freguesia de Braga (São Vítor), concelho e distrito de Braga
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,13 +97,13 @@ validation:
 
 # Portaria n.º 611/2020
 
-A Saboaria e Perfumaria Confiança foi fundada em Braga no ano de 1894, tendo funcionado desde esta data, e até 2005, ano do seu encerramento, nas instalações da Rua Nova de Santa Cruz, que foram sendo sucessivamente acrescentadas e remodeladas. A oficina primitiva deu lugar, em 1929, a um novo edifício, conhecido como Fábrica Confiança, dotado de uma impressiva frente urbana, bem representativa da arquitetura industrial oitocentista, que em muito contribuiu para a definição urbanística do eixo viário principal e de toda a envolvente, onde se concentravam outrora diversas unidades fabris.
+A [nome] foi fundada em Braga no ano de 1894, tendo funcionado desde esta data, e até 2005, ano do seu encerramento, nas instalações da Rua Nova de Santa Cruz, que foram sendo sucessivamente acrescentadas e remodeladas. A oficina primitiva deu lugar, em 1929, a um novo edifício, conhecido como Fábrica Confiança, dotado de uma impressiva frente urbana, bem representativa da arquitetura industrial oitocentista, que em muito contribuiu para a definição urbanística do eixo viário principal e de toda a envolvente, onde se concentravam outrora diversas unidades fabris.
 
 Este autêntico parque industrial, integrando uma série de pavilhões e logradouros, incluindo espaços sociais, foi sendo progressivamente abandonado, à medida que a laboração da Confiança passava para infraestruturas mais modernas, num movimento que decorria a par do desaparecimento do tecido industrial tardo-oitocentista de Braga.
 
-O edifício da Fábrica da Saboaria e Perfumaria Confiança, bem como o espólio que ainda se conserva, do qual faz parte um importante arquivo, representa, assim, o último testemunho bracarense de um património do qual existem cada vez menos vestígios. Porém, a sua dimensão histórica e social não se esgota na história da industrialização da cidade, e nem sequer no período oitocentista, mas respeita a todo o Norte de Portugal, e a uma cronologia que se alarga, provavelmente, a épocas bem mais remotas, havendo razões para acreditar que no local ainda se conserva parte da Via Romana XVII, que ligava Braga a Astorga.
+O edifício da Fábrica da [nome], bem como o espólio que ainda se conserva, do qual faz parte um importante arquivo, representa, assim, o último testemunho bracarense de um património do qual existem cada vez menos vestígios. Porém, a sua dimensão histórica e social não se esgota na história da industrialização da cidade, e nem sequer no período oitocentista, mas respeita a todo o Norte de Portugal, e a uma cronologia que se alarga, provavelmente, a épocas bem mais remotas, havendo razões para acreditar que no local ainda se conserva parte da Via Romana XVII, que ligava Braga a Astorga.
 
-A classificação da Saboaria e Perfumaria Confiança, ou Fábrica Confiança, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva, à sua importância do ponto de vista da investigação histórica ou científica e às circunstâncias suscetíveis de acarretarem diminuição ou perda da sua perenidade ou integridade.
+A classificação da [nome], ou Fábrica Confiança, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva, à sua importância do ponto de vista da investigação histórica ou científica e às circunstâncias suscetíveis de acarretarem diminuição ou perda da sua perenidade ou integridade.
 
 Foram cumpridos os procedimentos de audição dos interessados, previstos no artigo 27.º da referida lei e no artigo 25.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, de acordo com o disposto no Código do Procedimento Administrativo.
 
@@ -111,7 +113,7 @@ Ao abrigo do disposto no n.º 2 do artigo 28.º da [Lei n.º 107/2001](https://d
 
 ###### Artigo único — Classificação
 
-É classificada como monumento de interesse público a Saboaria e Perfumaria Confiança, ou Fábrica Confiança, na Rua Nova de Santa Cruz, 107 a 115, Braga, freguesia de Braga (São Vítor), concelho e distrito de Braga, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+É classificada como monumento de interesse público a [nome], ou Fábrica Confiança, na Rua Nova de Santa Cruz, 107 a 115, Braga, freguesia de Braga (São Vítor), concelho e distrito de Braga, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 8 de outubro de 2020. - A Secretária de Estado Adjunta e do Património Cultural, Ângela Carvalho Ferreira.
 

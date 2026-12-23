@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1088/2000 - AP. - Por deliberação do conselho de administração do Instituto Português de Oncologia de Francisco Gentil, Centro Regional do Porto, de 25 de Maio de 2000, no uso das competências delegadas:
 
-Maria Emília Madureira Sousa Justiniano Sousa e Maria Inês Meneses Moreira Magalhães Godinho, técnicas superiores de 2.ª classe, da carreira técnica superior, do quadro de pessoal deste Centro - nomeadas, precedidas de concurso no lugar de técnicas superiores de 1.ª classe, da carreira técnica superior, do mesmo quadro de pessoal, ficando exoneradas da categoria anterior, à data de aceitação do novo lugar. (Não carece de fiscalização prévia por parte do Tribunal de Contas.)
+[nome], técnicas superiores de 2.ª classe, da carreira técnica superior, do quadro de pessoal deste Centro - nomeadas, precedidas de concurso no lugar de técnicas superiores de 1.ª classe, da carreira técnica superior, do mesmo quadro de pessoal, ficando exoneradas da categoria anterior, à data de aceitação do novo lugar. (Não carece de fiscalização prévia por parte do Tribunal de Contas.)
 
 26 de Maio de 2000. - O Administrador-Delegado, Manuel Andrade.

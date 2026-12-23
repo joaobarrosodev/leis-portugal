@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -176,9 +178,9 @@ v) Custo de Recuperação Economicamente Aceitável (BER "beyond economic repair
 
 w) Preço de substituição das biCas em função do respetivo tipo (as fotografias das biCas Tipo "A", Tipo "B" e Tipo "C" encontram-se patenteadas no "Regulamento dos Sistemas de Partilha de Veículos de Mobilidade Suave do Concelho de Cascais" aprovado):
 
-a) Bica Tipo "A" tem o custo de substituição de (euro) 850,00;
+a) [nome] "A" tem o custo de substituição de (euro) 850,00;
 
-b) Bica Tipo "B" tem o custo de substituição de (euro) 250,00;
+b) [nome] "B" tem o custo de substituição de (euro) 250,00;
 
 c) Bica tipo "C" (elétrica) tem o custo de substituição de (euro) 1387,50.
 
@@ -376,7 +378,7 @@ d) Nos respetivos termos e condições de utilização dos serviços partilhados
 
 E-mail: geral@mobicascais.pt
 
-Carta: Complexo Municipal Multisserviços da Adroana, Estrada de Manique, 1830, 2645-550 Alcabideche.
+Carta: Complexo Municipal Multisserviços da Adroana, Estrada [morada], [morada] Alcabideche.
 
 ###### Artigo 15.º — Foro competente
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -110,41 +112,41 @@ Lista n.º 39/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Eliane Fernandes Carvalho Cavalcante De Lacerda | 28/09/1964 |
-| Katarina Gueiros Hernandez | 08/02/1986 |
-| Larissa Silva Gonçalves Lauro | 07/11/2004 |
-| Thiago Bruno Fontoura de Oliveira | 20/01/1994 |
-| Amanda Nóbrega Colaço de Souza | 21/09/1996 |
-| Lilian Silva Dos Santos | 26/09/1980 |
-| Dominique Vieira D’Yppolito dos Santos | 02/06/1991 |
-| Michel Dionizio dos Santos | 03/04/1986 |
-| Victor Hugo Teixeira | 11/01/1999 |
-| Williana Bezerra de Albuquerque | 12/08/1985 |
-| Leovegildo Moraes França | 08/09/1963 |
-| Weslley Ferreira Gonçalves | 28/12/1997 |
-| Lorena Gonçalves França | 22/06/1994 |
-| Alexia Vitória de Oliveira Araújo | 30/12/2002 |
-| Tesseu Brandão Fraga de Carvalho | 07/11/1987 |
-| Jean César dos Santos | 25/11/1994 |
-| Eduardo D Albuquerque Augusto | 17/06/1951 |
-| Ana Caroline Bettanin | 22/01/1995 |
-| Luciano Silvério Batista | 16/11/1970 |
-| Diego Gomes de Abdias | 10/05/1990 |
-| Diego Ruan da Silva | 08/12/1990 |
-| Daniel Soares Pimenta | 25/06/1986 |
-| Marisete Ritta de Souza | 26/07/1971 |
-| José Luciano Gonçalves | 19/12/1977 |
-| Graziele Neves da Silva | 23/11/1979 |
-| Pamella Caires Silva | 22/08/1986 |
-| Karoline dos Santos Moreira | 23/08/1993 |
-| Guilherme França Serpa | 21/07/1993 |
-| Erison dos Santos Lima | 13/12/1994 |
-| Luana Guimarães Vieira | 19/11/1995 |
-| Hélio de Melo Lucas | 21/06/1983 |
-| Karen Vivian Valençola | 11/11/1988 |
-| Emerson de Melo Poletti | 19/02/1994 |
-| Luiz César Florentino Silva | 09/08/1990 |
-| Thiago de Souza Faria | 24/11/1997 |
-| Tiago Matheus Gonçalves Pereira | 12/05/2003 |
-| Nadia Rosemere dos Santos de Santana | 14/04/1970 |
-| Márcio José de Santana dos Santos<br>Thiago Frederick Ritelli Santos | 11/05/1975<br>12/11/1984 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [morada] |

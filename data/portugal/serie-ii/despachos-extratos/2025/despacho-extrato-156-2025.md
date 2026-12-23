@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,18 +92,18 @@ Nos termos do disposto no [Decreto-Lei n.º 75/2023](https://diariodarepublica.p
 
 | Nome | Categoria | PR 31/12/2020 | NR 31/12/2020 | PR 01/01/2021 | NR 01/01/2021 |
 | --- | --- | --- | --- | --- | --- |
-| Ana Catarina Cabeças | Técnico superior | [5 e 6] | 36 | 7 | 42 |
-| Ana Cláudia Silveira | Técnico superior | [5 e 6] | 36 | 7 | 42 |
-| António João Padrão | Técnico superior | [5 e 6] | 36 | 7 | 42 |
-| Carlos Alberto Fernandes | Técnico superior | 1 | 16 | 2 | 21 |
-| Carlos Frederico Carvalho | Técnico superior | [2 e 3] | 24 | 4 | 30 |
-| José Manuel Augusto | Técnico superior | [4 e 5] | 32 | 6 | 38 |
-| Fernando José Chambel | Técnico superior | [3 e 4] | 28 | 5 | 34 |
-| Maria Elisabete Figueiredo | Assistente técnico | 2 | 8 | 3 | 9 |
-| Maria Fernanda Oliveira | Assistente técnico | 6 | 12 | 7 | 13 |
-| Maria Manuela Bicho | Assistente técnico | 8 | 14 | 9 | 15 |
-| Cristina Roque Crespo | Assistente técnico | 8 | 14 | 9 | 15 |
-| Cátia Margarete Oliveira | Assistente operacional | 4 | 8 | 5 | 9 |
+| [nome] | Técnico superior | [5 e 6] | 36 | 7 | 42 |
+| [nome] | Técnico superior | [5 e 6] | 36 | 7 | 42 |
+| [nome] | Técnico superior | [5 e 6] | 36 | 7 | 42 |
+| [nome] | Técnico superior | 1 | 16 | 2 | 21 |
+| [nome] | Técnico superior | [2 e 3] | 24 | 4 | 30 |
+| [nome] | Técnico superior | [4 e 5] | 32 | 6 | 38 |
+| [nome] | Técnico superior | [3 e 4] | 28 | 5 | 34 |
+| [nome] | Assistente técnico | 2 | 8 | 3 | 9 |
+| [nome] | Assistente técnico | 6 | 12 | 7 | 13 |
+| [nome] | Assistente técnico | 8 | 14 | 9 | 15 |
+| [nome] | Assistente técnico | 8 | 14 | 9 | 15 |
+| [nome] | Assistente operacional | 4 | 8 | 5 | 9 |
 
 18 de dezembro de 2024. - A Diretora-Geral, Maria Fernanda Soares Rebelo Heitor.
 

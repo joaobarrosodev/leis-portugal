@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,13 +99,13 @@ deve ler-se:
 
 Mais se deliberou aprovar a alteração do posicionamento remuneratório dos trabalhadores abaixo identificados dado que os mesmos reúnem os requisitos previstos na lei, sem prejuízo dos que já se encontram identificados no aviso n.º 14 087/2010:
 
-Maria da Conceição Jorge Monteiro, assistente operacional, com a posição remuneratória 1, nível 1-3, para a posição remuneratória 3, nível 3;
+[nome], assistente operacional, com a posição remuneratória 1, nível 1-3, para a posição remuneratória 3, nível 3;
 
-Helena Marina Alves Cardoso, assistente operacional, com a posição remuneratória 1, nível 1, para a posição remuneratória 2, nível 2;
+[nome], assistente operacional, com a posição remuneratória 1, nível 1, para a posição remuneratória 2, nível 2;
 
-José Carlos Cardoso Alves, assistente operacional, com a posição remuneratória 1, nível 1, para a posição remuneratória 2, nível 2;
+[nome], assistente operacional, com a posição remuneratória 1, nível 1, para a posição remuneratória 2, nível 2;
 
-Rui José Catarino Ribeiro, assistente operacional, com a posição remuneratória 1, nível 1, para a posição remuneratória 2, nível 2.»
+[nome], assistente operacional, com a posição remuneratória 1, nível 1, para a posição remuneratória 2, nível 2.»
 
 22 de Julho de 2010. - O Presidente da Câmara, Joaquim Carlos Dias Valente.
 

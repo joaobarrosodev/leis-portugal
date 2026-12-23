@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 237/2005 (2.ª série)
 
-Declaração n.º 237/2005 (2.ª série). - Concurso externo geral de ingresso para provimento na categoria de assistente da carreira de técnico superior de saúde (ramo de farmácia). - Relativamente à deliberação do conselho de administração do Hospital de D. Estefânia de 29 de Junho de 2005, declara-se o reconhecimento da renúncia do direito de ocupação do lugar para que fora nomeada Carla Maria Loureiro Lopes Arriegas, nos termos do n.º 2 do artigo 13.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e da deliberação do conselho de administração de 30 de Setembro de 2005.
+Declaração n.º 237/2005 (2.ª série). - Concurso externo geral de ingresso para provimento na categoria de assistente da carreira de técnico superior de saúde (ramo de farmácia). - Relativamente à deliberação do conselho de administração do Hospital de D. Estefânia de 29 de Junho de 2005, declara-se o reconhecimento da renúncia do direito de ocupação do lugar para que fora nomeada [nome], nos termos do n.º 2 do artigo 13.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e da deliberação do conselho de administração de 30 de Setembro de 2005.
 
 13 de Outubro de 2005. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

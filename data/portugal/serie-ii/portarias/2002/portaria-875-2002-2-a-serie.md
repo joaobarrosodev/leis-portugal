@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Portaria n.º 875/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que a oficial em seguida mencionada seja abatida ao quadro permanente:
 
-Lígia Panaca Maçaroco Marques Fernandes, NIM 05145288, capitão do serviço de saúde/medicina do Hospital Militar Principal, nos termos da alínea c) do n.º 1 do artigo 171.º do EMFAR aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerada nesta situação desde 6 de Maio de 2002.
+[nome], NIM [número], capitão do serviço de saúde/medicina do Hospital Militar Principal, nos termos da alínea c) do n.º 1 do artigo 171.º do EMFAR aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerada nesta situação desde 6 de Maio de 2002.
 
 13 de Maio de 2002. - O Chefe do Estado-Maior do Exército, José Manuel da Silva Viegas, general.

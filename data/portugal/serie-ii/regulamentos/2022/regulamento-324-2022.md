@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -145,7 +147,7 @@ d) Maior número de disciplinas com classificação quantitativa elevada.
 
 3 - Após a receção de todas as listagens a Junta de freguesia procederá à aplicação dos critérios definidos no n.º 2 do artigo 4.º à totalidade dos alunos, de acordo com as informações prestadas pelas escolas e formará uma única lista de premiados do 1.º e 2.º ciclos.
 
-4 - A lista nominal de atribuição será aprovada pela Junta de Freguesia do Cadaval e Pêro Moniz e comunicada aos alunos a premiar até dia 1 de setembro do ano em curso.
+4 - A lista nominal de atribuição será aprovada pela Junta de Freguesia do [nome] e comunicada aos alunos a premiar até dia 1 de setembro do ano em curso.
 
 ###### Artigo 6.º — Reclamações
 
@@ -175,7 +177,7 @@ A Junta de freguesia do Cadaval e Pêro Moniz divulgará a lista dos premiados, 
 
 ###### Artigo 10.º — Dúvidas e Omissões
 
-As dúvidas suscitadas na interpretação do presente regulamento, bem como os casos omissos são resolvidos através de deliberação da Junta de Freguesia do Cadaval e Pêro Moniz, não sendo as, eventuais, deliberações passíveis de recurso ou reclamações.
+As dúvidas suscitadas na interpretação do presente regulamento, bem como os casos omissos são resolvidos através de deliberação da Junta de Freguesia do [nome], não sendo as, eventuais, deliberações passíveis de recurso ou reclamações.
 
 ###### Artigo 11.º — Norma Revogatória
 

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -131,7 +133,7 @@ Por outro lado, no quadro da transferência de competências para os órgãos mu
 
 O Conselho Municipal de Saúde irá dotar o município da Batalha de uma estrutura consultiva, de envolvimento, cooperação, participação cívica e democrática, que promove o desenvolvimento de uma abordagem integrada na definição de uma estratégia e de uma política municipal de saúde.
 
-Pretende-se também que este seja também um órgão que assegure a continuidade e avaliação ao trabalho já realizado no âmbito da implementação de «políticas públicas saudáveis», entre outros, em domínios como a promoção da saúde sénior, o programa municipal de combate às dependências - "Like Saúde - ou o projeto "Batalha Saudável", ação de sensibilização para hábitos alimentares saudáveis.
+Pretende-se também que este seja também um órgão que assegure a continuidade e avaliação ao trabalho já realizado no âmbito da implementação de «políticas públicas saudáveis», entre outros, em domínios como a promoção da saúde sénior, o programa municipal de combate às dependências - "[nome] - ou o projeto "[nome]", ação de sensibilização para hábitos alimentares saudáveis.
 
 Assim, ao abrigo do poder regulamentar próprio que o artigo 241.º da Constituição da República Portuguesa confere ao município e do disposto no artigo 9.º, n.º 4, do [Decreto-Lei n.º 23/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2019-118748850), de 30 de janeiro, em conjugação com o disposto no artigo 33.º, n.º 1, alíneas k) e ccc), do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, deverão ser elaboradas as regras de funcionamento do Conselho Municipal de Saúde, a aprovar pela assembleia municipal, sob proposta da câmara municipal.
 

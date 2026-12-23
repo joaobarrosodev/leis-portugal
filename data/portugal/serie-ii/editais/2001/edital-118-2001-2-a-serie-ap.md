@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Faz público que, em cumprimento do disposto no artigo 91.º do [Decreto-Lei n.�
 
 Para constar se publica o presente edital e outros de igual teor, que vão ser afixados nos locais do costume e publicado no jornal mais lido na área do concelho e no Diário da República, 2.ª série.
 
-E eu, Maria Antónia Martins do Nascimento, directora do Departamento de Planeamento e Administração, o subscrevi.
+E eu, [nome], directora do Departamento de Planeamento e Administração, o subscrevi.
 
 23 de Fevereiro de 2001. - O Presidente da Câmara, José Macário Correia.
 

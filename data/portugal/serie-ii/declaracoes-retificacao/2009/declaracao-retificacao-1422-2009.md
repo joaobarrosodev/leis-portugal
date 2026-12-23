@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1422/2009
 
 Por ter saído com incorrecções no Diário da República, 2.ª série, de 09.04.09, o Aviso extracto) n.º 7852/2009, a seguir se republica a lista do Movimento dos Oficiais de Justiça referente ao segundo movimento extraordinário de 2009, aprovado por meu despacho de 03-04-2009, por delegação:
 
-Número: 55212 Ana Maria Louro Vaz Ramalho
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -104,7 +106,7 @@ Tribunal: Vila Franca Xira Trabalho
 
 Obs: artigo 52 n.º 3 - cessa destacamento
 
-Número: 52781 Sara Isabel Oliveira Gomes Dias de Barros
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -118,7 +120,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Verde
 
-Número: 50472 Joana Ofélia Ramalho Gomes Fernandes
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -134,7 +136,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Évora Relação - cessa Mobilidade Interna
 
-Número: 50461 Helder José Almeida Ferreira
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -148,7 +150,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Seia
 
-Número: 51418 Maria Manuela Rodrigues Maciel
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -162,7 +164,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Almada
 
-Número: 52978 Raquel Ameixa Cohen
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -178,7 +180,7 @@ Tribunal: Lisboa Secretaria-Geral Tr. Trabalho
 
 Obs: artigo 13 n.º 3
 
-Número: 52023 António Miguel Simões Abrantes
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -194,7 +196,7 @@ Tribunal: Lisboa Varas Cíveis (13,14)
 
 Obs: artigo 13 n.º 3
 
-Número: 53030 Paula Alexandra da Costa Almeida
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -208,7 +210,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Matosinhos
 
-Número: 52787 Isabel Maria Batista Soares
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -222,7 +224,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Figueiró dos Vinhos
 
-Número: 52910 José Luciano Vale Cerqueira
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -240,7 +242,7 @@ Tribunal: Matosinhos
 
 Obs: mantém com. serviço extraordinária
 
-Número: 53000 Eunice Caldeira Trindade
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -254,7 +256,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Portalegre
 
-Número: 53053 Francisco Manuel Fernandes Garcia
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -272,7 +274,7 @@ Tribunal: Pombal
 
 Obs: mantém destacamento excepcional
 
-Número: 53249 Anabela Farinha Cerqueira Figueiredo
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -286,7 +288,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa Varas Cíveis (13,14)
 
-Número: 52552 Cristina da Conceição Estevinha Marques
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -300,7 +302,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Torres Novas
 
-Número: 53114 Vicente João Gomes de Almeida Barros
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -316,7 +318,7 @@ Tribunal: Anadia Secretaria dos Juízos
 
 Obs: art.13 n.º 3
 
-Número: 53908 Carlos Daniel Amaral de Antas
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -330,7 +332,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Nova Famalicão
 
-Número: 52067 Carla Isabel Mestre Coelho
+Número: [número] [nome]
 
 Categoria: Tec. Just. Auxiliar
 
@@ -344,7 +346,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Faro
 
-Número: 52998 Paulo Jorge Henriques da Silva
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -358,7 +360,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Tomar
 
-Número: 54685 Zélia Maria Marques Rito
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -372,7 +374,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa Administrativo Circulo
 
-Número: 50800 Júlia Maria Sebastião Ribeiro da Silva
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -386,7 +388,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Amarante
 
-Número: 52196 Ana Paula Charneco Gaudêncio
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -400,7 +402,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Santarém
 
-Número: 52207 Mário Luis Teixeira do Vale
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -414,7 +416,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Paredes
 
-Número: 53038 Maria Arminda Ferreira Lopes
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -428,7 +430,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Guimarães Varas Mistas
 
-Número: 54215 Patrícia Paula Alvelos Teodoro
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -442,7 +444,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa Trabalho
 
-Número: 54077 Maria do Carmo Oliveira Rodrigues
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -456,7 +458,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa Execução Juízos
 
-Número: 55118 Ana Cristina Prazeres Ferreira
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -470,7 +472,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Nova Gaia
 
-Número: 54869 Irene da Conceição Alves
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -484,7 +486,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Nova Gaia
 
-Número: 42415 Joaquim Celio Brito da Silva
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -498,7 +500,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Lisboa Secretaria-Geral do Serviço Externo da Comarca
 
-Número: 54228 Maria José Bizarro Gomes Nisa
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -516,7 +518,7 @@ Tribunal: Fronteira
 
 Obs: cessa destacamento
 
-Número: 54320 Lília Moreira Mendes Marouvo
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -530,7 +532,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Leiria
 
-Número: 54844 António Lopes Rodrigues
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -548,7 +550,7 @@ Tribunal: Espinho
 
 Obs: cessa destacamento
 
-Número: 55094 Maria da Conceição Correia Lopes Mendes
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -562,7 +564,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Arouca
 
-Número: 54911 Isabel Maria Mota Ferreira Carneiro
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -576,7 +578,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Vila Nova Gaia
 
-Número: 55033 Sandra Cláudia de Sousa Cordeiro Pereira Oliveira
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -590,7 +592,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Ribeira Grande
 
-Número: 55105 António Manuel da Silva Rodrigues
+Número: [número] [nome]
 
 Categoria: Tec. Just. Auxiliar
 
@@ -604,7 +606,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Marinha Grande
 
-Número: 55113 António José Brito Fernandes Neves
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -622,7 +624,7 @@ Tribunal: Seixal
 
 Obs: cessa requisição
 
-Número: 54963 Maria Filomena de Sousa Faria Silva
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -636,7 +638,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Paredes
 
-Número: 55126 Cristina Maria de Sousa Mendes Maia Pratas
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -650,7 +652,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Oliveira do Bairro
 
-Número: 54858 Isabel Maria dos Reis Diniz
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -668,7 +670,7 @@ Tribunal: Vila Nova Gaia
 
 Obs: cessa destacamento
 
-Número: 55149 Paulo Manuel Seco de Lavos
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -688,7 +690,7 @@ Tribunal: Vila Nova Gaia Tr. Comércio
 
 Obs: cessa destacamento
 
-Número: 54707 Laurinda Maria Fernandes Domingues da Silva
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -702,7 +704,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Albufeira
 
-Número: 53798 Nuno José Martins Alves
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -720,7 +722,7 @@ Tribunal: Guimarães Trabalho
 
 Obs: cessa destacamento
 
-Número: 54055 Fátima Cristina da Silva Godinho Franco
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -738,7 +740,7 @@ Tribunal: Oliveira de Azeméis
 
 Obs: cessa requisição
 
-Número: 54903 Maria Hermínia da Costa Soares
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -752,7 +754,7 @@ Categoria: Escrivão Auxiliar
 
 Tribunal: Guimarães Varas Mistas
 
-Número: 56004 Célia Maria de Noronha Valente
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -768,7 +770,7 @@ Tribunal: Gondomar
 
 Obs: artigo 13 n.º 3
 
-Número: 25409 Maria de Lurdes Bordalo de Carvalho
+Número: [número] [nome]
 
 Categoria: Tec. Just. Auxiliar
 
@@ -786,7 +788,7 @@ Tribunal: Central Administrativo Norte M. P. Un. Apoio
 
 Obs: cessa destacamento
 
-Número: 48627 Luis Miguel Sousa Lobo Pinho
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -800,7 +802,7 @@ Categoria: Tec. Just. Auxiliar
 
 Tribunal: Porto Instr. Criminal/J. Crim. M. P./Diap
 
-Número: 48694 Fernando Manuel Monteiro
+Número: [número] [nome]
 
 Categoria: Tec. Just. Auxiliar
 
@@ -814,7 +816,7 @@ Categoria: Tec. Just. Auxiliar
 
 Tribunal: Amadora Juízos M. P./DIAP (comarca Grande Lisboa-Noroeste)
 
-Número: 51429 Rosa Joaquina Veladas Santana Piteira
+Número: [número] [nome]
 
 Categoria: Tec. Just. Auxiliar
 
@@ -828,7 +830,7 @@ Categoria: Tec. Just. Auxiliar
 
 Tribunal: Évora Relação M. Público Un. Apoio
 
-Número: 52022 Helder Manuel Chaves Gonçalves
+Número: [número] [nome]
 
 Categoria: Tec. Just. Auxiliar
 
@@ -842,7 +844,7 @@ Categoria: Tec. Just. Auxiliar
 
 Tribunal: Amadora Juízos M. P./DIAP (comarca Grande Lisboa-Noroeste)
 
-Número: 52629 Pedro Miguel Batista da Silva
+Número: [número] [nome]
 
 Categoria: Tec. Just. Auxiliar
 
@@ -856,7 +858,7 @@ Categoria: Tec. Just. Auxiliar
 
 Tribunal: Alenquer M. Público Un. Apoio
 
-Número: 53933 António Manuel Abreu dos Santos
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -870,7 +872,7 @@ Categoria: Tec. Just. Auxiliar
 
 Tribunal: Cascais M. Público
 
-Número: 54090 Maria Francisca Dias do Vale
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -884,7 +886,7 @@ Categoria: Tec. Just. Auxiliar
 
 Tribunal: Porto Instr. Criminal/J. Crim. M. P./Diap
 
-Número: 54888 Maria Helena Pacheco de Castro
+Número: [número] [nome]
 
 Categoria: Tec. Just. Auxiliar
 
@@ -898,7 +900,7 @@ Categoria: Tec. Just. Auxiliar
 
 Tribunal: Ponta Delgada M. Público
 
-Número: 54699 Pedro Nuno Osório de Matos Ferreira
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -914,7 +916,7 @@ Tribunal: Sines Juízo M. Público Un. Apoio
 
 Obs: artigo 13 n.º 3
 
-Número: 49642 Paula Alexandra Guedes Costa
+Número: [número] [nome]
 
 Categoria: Tec. Just. Auxiliar
 
@@ -928,7 +930,7 @@ Categoria: Tec. Just. Auxiliar
 
 Tribunal: Lisboa Peq. Inst. Criminal M. Público
 
-Número: 45186 Elisabete Maria Duarte Ferreira
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -942,7 +944,7 @@ Categoria: Tec. Just. Auxiliar
 
 Tribunal: Lisboa Instr. Criminal M. P./Diap
 
-Número: 54023 António Alberto Madeira Gouveia
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -956,7 +958,7 @@ Categoria: Tec. Just. Auxiliar
 
 Tribunal: Porto Administrativo Fiscal M. P. Un. Apoio
 
-Número: 53963 João Luis Vieira dos Santos Lima
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -970,7 +972,7 @@ Categoria: Tec. Just. Auxiliar
 
 Tribunal: Porto Instr. Criminal/J. Crim. M. P./Diap
 
-Número: 55122 Natalina Adélia Lagarelhos Videira Dias Pereira
+Número: [número] [nome]
 
 Categoria: Tec. Just. Auxiliar
 
@@ -984,7 +986,7 @@ Categoria: Tec. Just. Auxiliar
 
 Tribunal: Porto Instr. Criminal/J. Crim. M. P./Diap
 
-Número: 54851 Sandra Marisa Magalhães Costa Duarte
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -1002,7 +1004,7 @@ Tribunal: Santa Maria da Feira M. Público
 
 Obs: cessa requisição
 
-Número: 55181 Maria Margarida Moreira Marques
+Número: [número] [nome]
 
 Categoria: Tec. Just. Auxiliar
 
@@ -1016,7 +1018,7 @@ Categoria: Tec. Just. Auxiliar
 
 Tribunal: Porto Instr. Criminal/J. Crim. M. P./Diap
 
-Número: 52457 Nuno José Silvestre Gonçalves
+Número: [número] [nome]
 
 Categoria: Escrivão Auxiliar
 
@@ -1030,7 +1032,7 @@ Categoria: Tec. Just. Auxiliar
 
 Tribunal: Sintra Juízos M. P./DIAP (comarca Grande Lisboa-Noroeste)
 
-Número: 56037 Elisabete Maria Narciso Martins
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1040,7 +1042,7 @@ Tribunal: Sintra Secretaria-Geral dos Juízos
 
 Ano Formação: 2008 Graduação da Formação: 1
 
-Número: 56038 Ana Rita Pedrosa Marinho Leite
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1050,7 +1052,7 @@ Tribunal: Alcobaça
 
 Ano Formação: 2008 Graduação da Formação: 2
 
-Número: 56039 Ana Paula de Moura Correia
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1060,7 +1062,7 @@ Tribunal: Faro
 
 Ano Formação: 2008 Graduação da Formação: 3
 
-Número: 56040 Pedro Joaquim Afonso Pinela
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1070,7 +1072,7 @@ Tribunal: Nazaré
 
 Ano Formação: 2008 Graduação da Formação: 4
 
-Número: 56041 Vítor Hugo Pereira dos Santos
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1080,7 +1082,7 @@ Tribunal: Lisboa Tr. Tributario
 
 Ano Formação: 2008 Graduação da Formação: 5
 
-Número: 56042 Helena Maria Morim dos Santos Vieira Mendes e Costa
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1090,7 +1092,7 @@ Tribunal: Faro Trabalho
 
 Ano Formação: 2008 Graduação da Formação: 6
 
-Número: 56043 Maria de Lurdes Domingos Quintas
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1100,7 +1102,7 @@ Tribunal: Lisboa Família Menores
 
 Ano Formação: 2008 Graduação da Formação: 7
 
-Número: 56044 David José Gomes Alves
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1110,7 +1112,7 @@ Tribunal: Lisboa 1,2,3 Varas Criminais
 
 Ano Formação: 2008 Graduação da Formação: 8
 
-Número: 56045 Maria Vanda Augusto de Sousa Almas
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1120,7 +1122,7 @@ Tribunal: Amadora M. Público
 
 Ano Formação: 2008 Graduação da Formação: 9
 
-Número: 56046 Mário Aureliano Ferreira José
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1130,7 +1132,7 @@ Tribunal: Loulé
 
 Ano Formação: 2008 Graduação da Formação: 10
 
-Número: 56047 Maria Marisa Pinto Massi Real Figueiredo
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1140,7 +1142,7 @@ Tribunal: Lisboa Juízos Criminais Min. Público
 
 Ano Formação: 2008 Graduação da Formação: 11
 
-Número: 56048 António Manuel Patrício dos Santos
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1150,7 +1152,7 @@ Tribunal: Vila Franca Xira
 
 Ano Formação: 2008 Graduação da Formação: 12
 
-Número: 56049 José Miguel Sousa de Azevedo
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1160,7 +1162,7 @@ Tribunal: Funchal
 
 Ano Formação: 2008 Graduação da Formação: 13
 
-Número: 56050 Cármen Antonieta Dourado Castanhinha
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1170,7 +1172,7 @@ Tribunal: Olhão
 
 Ano Formação: 2008 Graduação da Formação: 14
 
-Número: 56051 José Augusto Pedro Salvador
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1180,7 +1182,7 @@ Tribunal: Lisboa Trabalho M. Público
 
 Ano Formação: 2008 Graduação da Formação: 15
 
-Número: 56052 Paulo Alexandre da Costa Fernandes
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1190,7 +1192,7 @@ Tribunal: Caldas da Rainha
 
 Ano Formação: 2008 Graduação da Formação: 16
 
-Número: 56053 Avelino Pacheco da Silva
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -1200,7 +1202,7 @@ Tribunal: Sintra Secretaria Geral dos Juízos
 
 Ano Formação: 2008 Graduação da Formação: 17
 
-Número: 56054 Paulo Jorge da Ponte Ferreira
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1210,7 +1212,7 @@ Tribunal: Amadora
 
 Ano Formação: 2008 Graduação da Formação: 18
 
-Número: 56055 Sónia Cláudia da Silva Bastos
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -1220,17 +1222,17 @@ Tribunal: Sintra Secretaria Geral dos Juízos
 
 Ano Formação: 2008 Graduação da Formação: 19
 
-Número: 56056 Jorge Humberto da Fonseca Sequeira
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
 Categoria: Tec. Just. Auxiliar
 
-Tribunal: Lisboa Familia Menores M. Público
+Tribunal: Lisboa [nome]
 
 Ano Formação: 2008 Graduação da Formação: 20
 
-Número: 56057 Ana Catarina Leite Alves da Silva Lopes
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1240,7 +1242,7 @@ Tribunal: Sintra Secretaria Geral dos Juízos
 
 Ano Formação: 2008 Graduação da Formação: 21
 
-Número: 56058 Cláudia Sofia Mónica Martins Lopes
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1250,7 +1252,7 @@ Tribunal: Lisboa 4,5,6 Varas Criminais
 
 Ano Formação: 2008 Graduação da Formação: 22
 
-Número: 56059 Sandra Maria Alves Gonçalves
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1260,7 +1262,7 @@ Tribunal: Oeiras
 
 Ano Formação: 2008 Graduação da Formação: 23
 
-Número: 56060 José Carlos Martins Venâncio
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1270,7 +1272,7 @@ Tribunal: Almada Administrativo Fiscal
 
 Ano Formação: 2008 Graduação da Formação: 24
 
-Número: 56061 Elsa Cristina Lourenço dos Santos
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1280,7 +1282,7 @@ Tribunal: Vila do Porto
 
 Ano Formação: 2008 Graduação da Formação: 25
 
-Número: 56062 Rogério Manuel de Almeida Coelho
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1290,7 +1292,7 @@ Tribunal: Olhão
 
 Ano Formação: 2008 Graduação da Formação: 26
 
-Número: 56063 Belinda Coronel Leite da Silva Silva
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1300,7 +1302,7 @@ Tribunal: Sintra Secretaria Geral dos Juízos
 
 Ano Formação: 2008 Graduação da Formação: 27
 
-Número: 56064 Ricardo Jorge Jardim Freitas
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1310,7 +1312,7 @@ Tribunal: Funchal
 
 Ano Formação: 2008 Graduação da Formação: 28
 
-Número: 56065 Tiago Nuno Pereira da Silva
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1320,7 +1322,7 @@ Tribunal: Rio Maior
 
 Ano Formação: 2008 Graduação da Formação: 29
 
-Número: 56066 Maria Cristina Rocha de Almeida
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1330,7 +1332,7 @@ Tribunal: Sintra Juízos M. P./DIAP (comarca Grande Lisboa-Noroeste)
 
 Ano Formação: 2008 Graduação da Formação: 30
 
-Número: 56067 David Miguel da Rocha Macedo
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -1340,7 +1342,7 @@ Tribunal: Sintra Secretaria Geral dos Juízos
 
 Ano Formação: 2008 Graduação da Formação: 31
 
-Número: 56068 Carlos Alberto Fernandes Pires
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1350,7 +1352,7 @@ Tribunal: Lisboa Tr. Tributario
 
 Ano Formação: 2008 Graduação da Formação: 32
 
-Número: 56069 Ana Paula Inácio Mendes
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1360,7 +1362,7 @@ Tribunal: Lisboa Cíveis 5,6 Juízos
 
 Ano Formação: 2008 Graduação da Formação: 33
 
-Número: 56070 Raul Manuel Atracado Pereira Teodoro
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1370,7 +1372,7 @@ Tribunal: Lisboa Cíveis 1,2 Juízos
 
 Ano Formação: 2008 Graduação da Formação: 34
 
-Número: 56071 Paula Cristina Leitão Mendes Pires
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1380,7 +1382,7 @@ Tribunal: Oeiras
 
 Ano Formação: 2008 Graduação da Formação: 35
 
-Número: 56072 Maria Clara Henriques Simões
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1390,7 +1392,7 @@ Tribunal: São Roque do Pico
 
 Ano Formação: 2008 Graduação da Formação: 36
 
-Número: 56073 Maria Helena Vicente Lopes
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1400,7 +1402,7 @@ Tribunal: Lisboa Cíveis 3,4 Juízos
 
 Ano Formação: 2008 Graduação da Formação: 37
 
-Número: 56074 Paula Cristina Saraiva Ramos
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -1410,7 +1412,7 @@ Tribunal: Sintra Secretaria-Geral dos Juízos
 
 Ano Formação: 2008 Graduação da Formação: 38
 
-Número: 56075 Margarida Rosa da Natividade Velindro
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -1420,7 +1422,7 @@ Tribunal: Sintra Secretaria-Geral dos Juízos
 
 Ano Formação: 2008 Graduação da Formação: 39
 
-Número: 56076 Ildeberta Moniz Raposo Medeiros
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1430,7 +1432,7 @@ Tribunal: Ponta Delgada
 
 Ano Formação: 2008 Graduação da Formação: 40
 
-Número: 56077 Marco António Borges Bem
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1440,7 +1442,7 @@ Tribunal: Lourinha
 
 Ano Formação: 2008 Graduação da Formação: 41
 
-Número: 56078 António Manuel Gonçalves Rodrigues
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -1450,7 +1452,7 @@ Tribunal: Sintra Secretaria-Geral dos Juízos
 
 Ano Formação: 2008 Graduação da Formação: 42
 
-Número: 56079 Joaquim Vitorino Garces Santos
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -1460,7 +1462,7 @@ Tribunal: Sesimbra
 
 Ano Formação: 2008 Graduação da Formação: 43
 
-Número: 56080 Sandra Cristina dos Santos Cardoso
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1470,7 +1472,7 @@ Tribunal: Lisboa Família Menores M. Público
 
 Ano Formação: 2008 Graduação da Formação: 44
 
-Número: 56081 Virgínia Isabel Soares Correia dos Santos Sousa
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1480,7 +1482,7 @@ Tribunal: Lisboa Tr. Comércio M. Público Un. Apoio
 
 Ano Formação: 2008 Graduação da Formação: 45
 
-Número: 56082 Telma Maria Monteiro Guerreiro Costa
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1490,7 +1492,7 @@ Tribunal: Vila Real de Santo António
 
 Ano Formação: 2008 Graduação da Formação: 46
 
-Número: 56083 Ana Sofia Pimenta de Abreu
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1500,7 +1502,7 @@ Tribunal: Lisboa Cíveis 5,6 Juízos
 
 Ano Formação: 2008 Graduação da Formação: 47
 
-Número: 56084 Sónia Cristina Castro Carvalho
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1510,7 +1512,7 @@ Tribunal: Setúbal
 
 Ano Formação: 2008 Graduação da Formação: 48
 
-Número: 56085 João Pedro Rodrigues Chincho
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1520,7 +1522,7 @@ Tribunal: Lisboa 4,5,6 Varas Criminais
 
 Ano Formação: 2008 Graduação da Formação: 49
 
-Número: 56086 Sandra Margarida Mendes Magalhães Gonçalves
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1530,7 +1532,7 @@ Tribunal: Amadora Secretaria dos Juízos
 
 Ano Formação: 2008 Graduação da Formação: 50
 
-Número: 56087 Alexandra Manuela Resende da Silveira Monforte
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1540,7 +1542,7 @@ Tribunal: Caldas da Rainha
 
 Ano Formação: 2008 Graduação da Formação: 51
 
-Número: 56088 João Paulo Alves Borralho
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1552,7 +1554,7 @@ Ano Formação: 2008 Graduação da Formação: 52
 
 Obs: artigo 40 c)
 
-Número: 56089 António Manuel Freitas Matos
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1562,7 +1564,7 @@ Tribunal: Lisboa Cíveis 3,4 Juízos
 
 Ano Formação: 2008 Graduação da Formação: 53
 
-Número: 56090 José António Pontes Torres da Costa Vilarinho
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -1572,7 +1574,7 @@ Tribunal: Seixal
 
 Ano Formação: 2008 Graduação da Formação: 54
 
-Número: 56091 Rodrigo Filipe dos Santos de Carvalho
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1582,7 +1584,7 @@ Tribunal: Lisboa Instr. Criminal M. P./Diap
 
 Ano Formação: 2008 Graduação da Formação: 55
 
-Número: 56092 Ana Sofia Calretas de Figueiredo Fino
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1592,7 +1594,7 @@ Tribunal: Seixal
 
 Ano Formação: 2008 Graduação da Formação: 56
 
-Número: 56093 Carlos Luis Martins
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1602,7 +1604,7 @@ Tribunal: Silves
 
 Ano Formação: 2008 Graduação da Formação: 57
 
-Número: 56094 Manuela Maria Rodrigues Cardoso Marques
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -1612,7 +1614,7 @@ Tribunal: Seixal
 
 Ano Formação: 2008 Graduação da Formação: 58
 
-Número: 56095 Maria Helena Ildefonso Mendes Rodrigues
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1622,7 +1624,7 @@ Tribunal: Almada
 
 Ano Formação: 2008 Graduação da Formação: 59
 
-Número: 56096 Margarida Cristina Fernandes de Matos
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1632,7 +1634,7 @@ Tribunal: Cartaxo
 
 Ano Formação: 2008 Graduação da Formação: 60
 
-Número: 56097 Ana Cristina Marques da Silva
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1642,7 +1644,7 @@ Tribunal: Sintra Secretaria-Geral dos Juízos
 
 Ano Formação: 2008 Graduação da Formação: 61
 
-Número: 56098 António Joaquim Caseiro Barranha
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -1652,7 +1654,7 @@ Tribunal: Seixal
 
 Ano Formação: 2008 Graduação da Formação: 62
 
-Número: 56099 Carlos Manuel Martins Ferreira Vicente
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -1662,7 +1664,7 @@ Tribunal: Seixal
 
 Ano Formação: 2008 Graduação da Formação: 63
 
-Número: 56100 Telmo Manuel Alves Madeira
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1672,7 +1674,7 @@ Tribunal: Lisboa Família Menores
 
 Ano Formação: 2008 Graduação da Formação: 64
 
-Número: 56101 Helena Isabel Brandão Valente Saloio
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1682,7 +1684,7 @@ Tribunal: Setúbal
 
 Ano Formação: 2008 Graduação da Formação: 65
 
-Número: 56102 Paulo Delfim de Sousa Morgado
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1692,7 +1694,7 @@ Tribunal: Lisboa Cíveis 3,4 Juízos
 
 Ano Formação: 2008 Graduação da Formação: 66
 
-Número: 56103 Clara Sofia Gonçalves Pinto
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1702,7 +1704,7 @@ Tribunal: Loulé
 
 Ano Formação: 2008 Graduação da Formação: 67
 
-Número: 56104 Rui Carlos Moreira Ferreira de Freitas Matos
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1712,7 +1714,7 @@ Tribunal: Caldas da Rainha
 
 Ano Formação: 2008 Graduação da Formação: 68
 
-Número: 56105 Vítor Manuel Alves Brites
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1722,7 +1724,7 @@ Tribunal: Loures M. Público
 
 Ano Formação: 2008 Graduação da Formação: 69
 
-Número: 56106 Natália Maria Agostinho Lagarto
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1732,7 +1734,7 @@ Tribunal: Lisboa 2 Juízo Criminal
 
 Ano Formação: 2008 Graduação da Formação: 70
 
-Número: 56107 Maria Margarete Silva Tavares de Almeida
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1742,7 +1744,7 @@ Tribunal: Oeiras
 
 Ano Formação: 2008 Graduação da Formação: 71
 
-Número: 56108 Paulo Jorge Rocha da Silva
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1752,7 +1754,7 @@ Tribunal: Vila Franca Xira
 
 Ano Formação: 2008 Graduação da Formação: 72
 
-Número: 56109 Maria Christina Martins Soares Campos Henriques
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1762,7 +1764,7 @@ Tribunal: Loures Criminais Juízos/Peq. Instância Criminal
 
 Ano Formação: 2008 Graduação da Formação: 73
 
-Número: 56110 Lídia Maria Macedo Esteves
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1772,7 +1774,7 @@ Tribunal: Caldas da Rainha
 
 Ano Formação: 2008 Graduação da Formação: 74
 
-Número: 56111 Maria Adelaide Martins Gonçalves
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1782,7 +1784,7 @@ Tribunal: Funchal
 
 Ano Formação: 2008 Graduação da Formação: 75
 
-Número: 56112 Rui Manuel Araújo Cleto
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1792,7 +1794,7 @@ Tribunal: Lisboa Cíveis 9,10 Juízos
 
 Ano Formação: 2008 Graduação da Formação: 76
 
-Número: 56113 Carla Maria de Oliveira Moreira Peneda
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1802,7 +1804,7 @@ Tribunal: Lisboa Execução Juízos
 
 Ano Formação: 2008 Graduação da Formação: 77
 
-Número: 56114 José Henrique Nunes Dias Coelho
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1812,7 +1814,7 @@ Tribunal: Caldas da Rainha
 
 Ano Formação: 2008 Graduação da Formação: 78
 
-Número: 56115 Rogério Nuno Leitão dos Santos de Sousa Amaral
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1822,7 +1824,7 @@ Tribunal: Lisboa Execução Penas
 
 Ano Formação: 2008 Graduação da Formação: 79
 
-Número: 56116 Célia Maria Lopes Dias da Graça Nascimento
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1832,7 +1834,7 @@ Tribunal: Vila Franca Xira
 
 Ano Formação: 2008 Graduação da Formação: 80
 
-Número: 56117 Daniel da Fonseca Monteiro
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1842,7 +1844,7 @@ Tribunal: Sintra Secretaria-Geral dos Juízos
 
 Ano Formação: 2008 Graduação da Formação: 81
 
-Número: 56118 Valério José Cavaco Messias
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1852,7 +1854,7 @@ Tribunal: Loulé
 
 Ano Formação: 2008 Graduação da Formação: 82
 
-Número: 56119 Alexandre Luis Albuquerque e Quinhones Gaiolas
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1862,7 +1864,7 @@ Tribunal: Sintra Secretaria-Geral dos Juízos
 
 Ano Formação: 2008 Graduação da Formação: 83
 
-Número: 56120 Luísa Isabel dos Santos Bernardino Soveral
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1872,7 +1874,7 @@ Tribunal: Lisboa Cíveis 3,4 Juízos
 
 Ano Formação: 2008 Graduação da Formação: 84
 
-Número: 56121 Sheila Maria Serra Campos Fernandes
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1882,7 +1884,7 @@ Tribunal: Vila Franca Xira
 
 Ano Formação: 2008 Graduação da Formação: 85
 
-Número: 56122 Denise de Fátima Fernandes Pinto
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1892,7 +1894,7 @@ Tribunal: Cascais
 
 Ano Formação: 2008 Graduação da Formação: 86
 
-Número: 56123 Patrícia Cristina Coelho Marques
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -1902,7 +1904,7 @@ Tribunal: Seixal
 
 Ano Formação: 2008 Graduação da Formação: 87
 
-Número: 56124 Laura da Conceição dos Santos Silveira
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1912,7 +1914,7 @@ Tribunal: Horta
 
 Ano Formação: 2008 Graduação da Formação: 88
 
-Número: 56125 Pedro Miguel Correia Gomes
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1922,7 +1924,7 @@ Tribunal: Ribeira Grande
 
 Ano Formação: 2008 Graduação da Formação: 89
 
-Número: 56126 Sandra Reino Gonçalves Mendes
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1932,7 +1934,7 @@ Tribunal: Lisboa Secretaria-Geral de Execução
 
 Ano Formação: 2008 Graduação da Formação: 90
 
-Número: 56127 Bruno Adílio Festa Martins
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -1942,7 +1944,7 @@ Tribunal: Seixal
 
 Ano Formação: 2008 Graduação da Formação: 91
 
-Número: 56128 Maria de Fátima das Neves Pinto Salgado
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1952,7 +1954,7 @@ Tribunal: Amadora
 
 Ano Formação: 2008 Graduação da Formação: 92
 
-Número: 56129 Eliseu Gomes Gaspar
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1962,7 +1964,7 @@ Tribunal: Lisboa Secretaria-Geral de Execução
 
 Ano Formação: 2008 Graduação da Formação: 93
 
-Número: 56130 Maria Emília de Matos Martins
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -1972,7 +1974,7 @@ Tribunal: Santa Cruz
 
 Ano Formação: 2008 Graduação da Formação: 94
 
-Número: 56131 Leonel Fernando Oliveira Bernardo
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1982,7 +1984,7 @@ Tribunal: Lisboa Trabalho
 
 Ano Formação: 2008 Graduação da Formação: 95
 
-Número: 56132 Pedro Miguel David Portela
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -1992,7 +1994,7 @@ Tribunal: Silves
 
 Ano Formação: 2008 Graduação da Formação: 96
 
-Número: 56133 Duarte Manuel Magalhães da Rocha
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2002,7 +2004,7 @@ Tribunal: Lisboa Instrução Criminal
 
 Ano Formação: 2008 Graduação da Formação: 97
 
-Número: 56134 Vítor Manuel Caeiro Dionísio
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2012,7 +2014,7 @@ Tribunal: Lisboa Cíveis 3,4 Juízos
 
 Ano Formação: 2008 Graduação da Formação: 98
 
-Número: 56135 Helder Jardim Fernandes
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2022,7 +2024,7 @@ Tribunal: Funchal
 
 Ano Formação: 2008 Graduação da Formação: 99
 
-Número: 56136 Helder Pedro Teixeira Pinto
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2032,7 +2034,7 @@ Tribunal: Lisboa Trabalho
 
 Ano Formação: 2008 Graduação da Formação: 100
 
-Número: 56137 Mónica Patrícia da Silva Rochinha Galego Maroco
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2042,7 +2044,7 @@ Tribunal: Setúbal
 
 Ano Formação: 2008 Graduação da Formação: 101
 
-Número: 56138 João Paulo Rei
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2052,7 +2054,7 @@ Tribunal: Santa Cruz
 
 Ano Formação: 2008 Graduação da Formação: 102
 
-Número: 56139 Carlos António de Jesus Oliveira Moreira Bernardes
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2062,7 +2064,7 @@ Tribunal: Lisboa 2 Juízo Criminal
 
 Ano Formação: 2008 Graduação da Formação: 103
 
-Número: 56140 Sofia Alexandra Simões Major
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2072,7 +2074,7 @@ Tribunal: Loures
 
 Ano Formação: 2008 Graduação da Formação: 104
 
-Número: 56141 Maria Teresa Batista de Sousa
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2082,7 +2084,7 @@ Tribunal: Olhão M. Público
 
 Ano Formação: 2008 Graduação da Formação: 105
 
-Número: 56142 Susana da Gloria Teixeira da Cunha
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2092,7 +2094,7 @@ Tribunal: Santa Cruz
 
 Ano Formação: 2008 Graduação da Formação: 106
 
-Número: 56143 Ana Isabel Ribeiro de Almeida
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2102,7 +2104,7 @@ Tribunal: Lisboa Cíveis 5,6 Juízos
 
 Ano Formação: 2008 Graduação da Formação: 107
 
-Número: 56144 José Luis Gonçalves Pereira
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2112,7 +2114,7 @@ Tribunal: Ponta do Sol
 
 Ano Formação: 2008 Graduação da Formação: 108
 
-Número: 56145 Luis Miguel Maximiano Marques
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2122,7 +2124,7 @@ Tribunal: Sintra M. Público
 
 Ano Formação: 2008 Graduação da Formação: 109
 
-Número: 56146 Nuno Ricardo Caldeira Paredes
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2132,7 +2134,7 @@ Tribunal: Lisboa Instr. Criminal M. P./Diap
 
 Ano Formação: 2008 Graduação da Formação: 110
 
-Número: 56147 Natércia Teixeira Chambel D'Abreu
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2142,7 +2144,7 @@ Tribunal: Vila Franca Xira
 
 Ano Formação: 2008 Graduação da Formação: 111
 
-Número: 56148 Duarte Nuno Santos Figueira Chaves
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2152,7 +2154,7 @@ Tribunal: Funchal M. Público
 
 Ano Formação: 2008 Graduação da Formação: 112
 
-Número: 56149 Paulo Jorge Ferreira Antunes
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2162,7 +2164,7 @@ Tribunal: Sintra Secretaria Geral dos Juízos
 
 Ano Formação: 2008 Graduação da Formação: 113
 
-Número: 56150 Hugo António Rocha Campos Loureiro
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2172,7 +2174,7 @@ Tribunal: Loulé
 
 Ano Formação: 2008 Graduação da Formação: 114
 
-Número: 56151 Hugo Alexandre Bento da Palma Vargues
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2182,7 +2184,7 @@ Tribunal: Lisboa Instrução Criminal
 
 Ano Formação: 2008 Graduação da Formação: 115
 
-Número: 56152 Paulo Sérgio Dias de Oliveira
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2192,7 +2194,7 @@ Tribunal: Ponta do Sol
 
 Ano Formação: 2008 Graduação da Formação: 116
 
-Número: 56153 Catarina Luísa Oliveira Neto
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2202,7 +2204,7 @@ Tribunal: Loulé
 
 Ano Formação: 2008 Graduação da Formação: 117
 
-Número: 56154 António Miguel Carreira Mendes
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2212,7 +2214,7 @@ Tribunal: Beja Trabalho
 
 Ano Formação: 2008 Graduação da Formação: 118
 
-Número: 56155 Helena de Jesus Ferreira Alexandre Prado
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2222,7 +2224,7 @@ Tribunal: Ponta Delgada
 
 Ano Formação: 2008 Graduação da Formação: 119
 
-Número: 56156 Rute Orquídea Carneiro Pimenta
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2232,7 +2234,7 @@ Tribunal: Ponta Delgada
 
 Ano Formação: 2008 Graduação da Formação: 120
 
-Número: 56157 Ana Teresa Silvestre dos Santos Costa da Silva
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2242,7 +2244,7 @@ Tribunal: Vila Real de Santo António
 
 Ano Formação: 2008 Graduação da Formação: 121
 
-Número: 56158 Ana Paula de Araújo Cardoso Areias
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2252,7 +2254,7 @@ Tribunal: Oeiras
 
 Ano Formação: Num. Ano Formação: Graduação da Formação: 122
 
-Número: 56159 Maria Goreti Moreira da Silva
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2262,7 +2264,7 @@ Tribunal: Oeiras
 
 Ano Formação: 2008 Graduação da Formação: 123
 
-Número: 56160 Ana Laura Ribeiro Campos Cunha
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2272,7 +2274,7 @@ Tribunal: Oeiras
 
 Ano Formação: 2008 Graduação da Formação: 124
 
-Número: 56161 Bernardino Carvalho Martins
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2282,7 +2284,7 @@ Tribunal: Funchal
 
 Ano Formação: 2008 Graduação da Formação: 125
 
-Número: 56162 Hugo Miguel do Nascimento Guimarães
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2292,7 +2294,7 @@ Tribunal: Oeiras
 
 Ano Formação: 2008 Graduação da Formação: 126
 
-Número: 56163 Vítor Paulo Polónio Correia
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2302,7 +2304,7 @@ Tribunal: Almada
 
 Ano Formação: 2008 Graduação da Formação: 127
 
-Número: 56164 Tânia Camarneiro Cid
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2312,7 +2314,7 @@ Tribunal: Lisboa Secret. Geral Varas Cíveis/J. Cíveis/P. Inst. Crim
 
 Ano Formação: 2008 Graduação da Formação: 128
 
-Número: 56165 Ivone Sofia Mourão Pinheiro Gameiro
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2322,7 +2324,7 @@ Tribunal: Vila Franca Xira
 
 Ano Formação: 2008 Graduação da Formação: 129
 
-Número: 56166 Carla Marisa da Fonseca Rodrigues
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2332,7 +2334,7 @@ Tribunal: Cascais
 
 Ano Formação: 2008 Graduação da Formação: 130
 
-Número: 56167 Pedro Bruno da Silva Ferreira
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2342,7 +2344,7 @@ Tribunal: Lisboa Instr. Criminal M. P./Diap
 
 Ano Formação: 2008 Graduação da Formação: 131
 
-Número: 56168 Pedro Tiago Lima de Carvalho
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2352,7 +2354,7 @@ Tribunal: Vila Franca Xira
 
 Ano Formação: 2008 Graduação da Formação: 132
 
-Número: 56169 Pedro Guilherme Morais Roque
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2362,7 +2364,7 @@ Tribunal: Cascais
 
 Ano Formação: 2008 Graduação da Formação: 133
 
-Número: 56170 Liliana da Costa Horta e Costa
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2372,7 +2374,7 @@ Tribunal: Oeiras
 
 Ano Formação: 2008 Graduação da Formação: 134
 
-Número: 56171 Marco Alberto Correia Branco
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2382,7 +2384,7 @@ Tribunal: Cascais
 
 Ano Formação: 2008 Graduação da Formação: 135
 
-Número: 56172 Sara João Lazaro Silva
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2392,7 +2394,7 @@ Tribunal: Sintra Secretaria-Geral dos Juízos
 
 Ano Formação: 2008 Graduação da Formação: 136
 
-Número: 56173 Dário Miguel Guerreiro Das Neves
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2402,7 +2404,7 @@ Tribunal: Lagos
 
 Ano Formação: 2008 Graduação da Formação: 137
 
-Número: 56174 Daniel Filipe Martins da Rocha
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2412,7 +2414,7 @@ Tribunal: Funchal
 
 Ano Formação: 2008 Graduação da Formação: 138
 
-Número: 56175 Vítor Manuel Areias Alves
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2422,7 +2424,7 @@ Tribunal: Nordeste
 
 Ano Formação: 2008 Graduação da Formação: 139
 
-Número: 56176 António Francisco de Carvalho Maximino
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2432,7 +2434,7 @@ Tribunal: Lagos
 
 Ano Formação: 2008 Graduação da Formação: 140
 
-Número: 56177 Maria da Conceição de Jesus Fernandes Cardoso
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2442,7 +2444,7 @@ Tribunal: Lisboa Cíveis 9,10 Juízos
 
 Ano Formação: 2008 Graduação da Formação: 141
 
-Número: 56178 Isabel Cristina de Jesus Ramos Sousa
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2452,7 +2454,7 @@ Tribunal: Grândola
 
 Ano Formação: 2008 Graduação da Formação: 142
 
-Número: 56179 Ana Cristina Moreira da Silva
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2462,7 +2464,7 @@ Tribunal: Amadora
 
 Ano Formação: 2008 Graduação da Formação: 143
 
-Número: 56180 Eduardo Miguel Figueiredo Sobral
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2472,7 +2474,7 @@ Tribunal: Loures Criminais Juízos/Peq. Instância Criminal
 
 Ano Formação: 2008 Graduação da Formação: 144
 
-Número: 56181 Nelson de Jesus Lopes da Trindade
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2482,7 +2484,7 @@ Tribunal: Lisboa Instr. Criminal M. P./Diap
 
 Ano Formação: 2008 Graduação da Formação: 145
 
-Número: 56182 Vítor Manuel Aires Taveira
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2492,7 +2494,7 @@ Tribunal: Ponta Delgada M. Público
 
 Ano Formação: 2008 Graduação da Formação: 146
 
-Número: 56183 José Ferreira Sousa
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2502,7 +2504,7 @@ Tribunal: Ponta Delgada
 
 Ano Formação: 2008 Graduação da Formação: 147
 
-Número: 56184 José António Caeiro Ramos
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2512,7 +2514,7 @@ Tribunal: Sesimbra
 
 Ano Formação: 2008 Graduação da Formação: 148
 
-Número: 56185 Ana Fátima da Costa Nunes
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2522,7 +2524,7 @@ Tribunal: Sines Secretaria do Juízo
 
 Ano Formação: 2008 Graduação da Formação: 149
 
-Número: 56186 Sérgio Manuel Barbosa Ricardo Ferreira
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2532,7 +2534,7 @@ Tribunal: Sintra Juízos M. P./DIAP (comarca Grande Lisboa-Noroeste)
 
 Ano Formação: 2008 Graduação da Formação: 150
 
-Número: 56187 Anabela Marques Silveirinha
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2542,7 +2544,7 @@ Tribunal: Funchal M. Público
 
 Ano Formação: 2008 Graduação da Formação: 151
 
-Número: 56188 Rui Pedro Cardoso Dias Rodrigues dos Santos
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2552,7 +2554,7 @@ Tribunal: Funchal Trabalho
 
 Ano Formação: 2008 Graduação da Formação: 152
 
-Número: 56189 João Paulo Nunes Marques
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2562,7 +2564,7 @@ Tribunal: Lisboa Secretaria-Geral de Execução
 
 Ano Formação: 2008 Graduação da Formação: 153
 
-Número: 56190 Carlos Alberto Monteiro de Castro Nunes
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2572,7 +2574,7 @@ Tribunal: Loures Criminais Juízos/Peq. Instância Criminal
 
 Ano Formação: 2008 Graduação da Formação: 154
 
-Número: 56191 Sérgio Manuel Correia da Costa
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2582,7 +2584,7 @@ Tribunal: Vila Franca do Campo M. Público Un. Apoio
 
 Ano Formação: 2008 Graduação da Formação: 155
 
-Número: 56192 José Pedro Pereira Esteves Barroca
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2592,7 +2594,7 @@ Tribunal: Almada
 
 Ano Formação: 2008 Graduação da Formação: 156
 
-Número: 56193 Anabela Faria Barosa dos Reis Pontes
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2602,7 +2604,7 @@ Tribunal: Alenquer
 
 Ano Formação: 2008 Graduação da Formação: 157
 
-Número: 56194 Anabela Cotrim Redondo de Lima Gabriel
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2614,7 +2616,7 @@ Ano Formação: 2008 Graduação da Formação: 158
 
 Obs: artigo 40 c)
 
-Número: 56195 António Luis Curado Freitas
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2624,7 +2626,7 @@ Tribunal: Lisboa 2 Juízo Criminal
 
 Ano Formação: 2008 Graduação da Formação: 159
 
-Número: 56196 Ricardo Jorge Pereira dos Santos
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2634,7 +2636,7 @@ Tribunal: Torres Vedras
 
 Ano Formação: 2008 Graduação da Formação: 160
 
-Número: 56197 Cristalia Maria Valente Coelho da Rocha
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2644,7 +2646,7 @@ Tribunal: Lisboa Cíveis 9,10 Juízos
 
 Ano Formação: 2008 Graduação da Formação: 161
 
-Número: 56198 Pedro Miguel Lopes de Oliveira
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2654,7 +2656,7 @@ Tribunal: Loures Criminais Juízos/Peq. Instância Criminal
 
 Ano Formação: 2008 Graduação da Formação: 162
 
-Número: 56199 Gabriel Carneiro Roque
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2664,7 +2666,7 @@ Tribunal: Lisboa Cíveis 9,10 Juízos
 
 Ano Formação: 2008 Graduação da Formação: 163
 
-Número: 56200 Gonçalo de Almiro Matos Costa
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2674,7 +2676,7 @@ Tribunal: Ponta Delgada
 
 Ano Formação: 2008 Graduação da Formação: 164
 
-Número: 56201 Américo Filipe da Silva Lopes
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2684,7 +2686,7 @@ Tribunal: Amadora M. Público
 
 Ano Formação: 2008 Graduação da Formação: 165
 
-Número: 56202 Herlander Augusto Nogueira Moreira
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2694,7 +2696,7 @@ Tribunal: Torres Vedras
 
 Ano Formação: 2008 Graduação da Formação: 166
 
-Número: 56203 Luis Miguel Carvalho Pereira
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2704,7 +2706,7 @@ Tribunal: Lisboa Secretaria-Geral de Execução
 
 Ano Formação: 2008 Graduação da Formação: 167
 
-Número: 56204 Elza Maria Garcia Ferreira
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2714,7 +2716,7 @@ Tribunal: Almada M. Público
 
 Ano Formação: 2008 Graduação da Formação: 168
 
-Número: 56205 Lucília de Sousa Pereira Rosa
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2724,7 +2726,7 @@ Tribunal: Loures
 
 Ano Formação: 2008 Graduação da Formação: 169
 
-Número: 56206 Cláudia Sofia de Oliveira Ferreira
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2734,7 +2736,7 @@ Tribunal: Loures
 
 Ano Formação: 2008 Graduação da Formação: 170
 
-Número: 56207 António Filipe Cerqueira Amorim
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2744,7 +2746,7 @@ Tribunal: Loures
 
 Ano Formação: 2008 Graduação da Formação: 171
 
-Número: 56208 Sérgio Manuel Galvão Pedro
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2754,7 +2756,7 @@ Tribunal: Sintra Juízos M. P./DIAP (comarca Grande Lisboa-Noroeste)
 
 Ano Formação: 2008 Graduação da Formação: 172
 
-Número: 56209 Cláudia Alexandra Cavaco Amaro Jordão Maria
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2764,7 +2766,7 @@ Tribunal: Lisboa Tr. Central Instrução Criminal
 
 Ano Formação: 2008 Graduação da Formação: 173
 
-Número: 56210 Bruno Miguel Bernardes Lucas Neira Nunes
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2774,7 +2776,7 @@ Tribunal: Lisboa Instr. Criminal M. P./Diap
 
 Ano Formação: 2008 Graduação da Formação: 174
 
-Número: 56211 António Carlos Rodrigues
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2784,7 +2786,7 @@ Tribunal: Loures
 
 Ano Formação: 2008 Graduação da Formação: 175
 
-Número: 56212 Gonçalo Alexandre Duarte Gomes
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2794,7 +2796,7 @@ Tribunal: Lisboa Instrução Criminal
 
 Ano Formação: 2008 Graduação da Formação: 176
 
-Número: 56213 Luísa Carmina de Jesus Sousa da Silva
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2804,7 +2806,7 @@ Tribunal: Sintra Secretaria-Geral dos Juízos
 
 Ano Formação: 2008 Graduação da Formação: 177
 
-Número: 56214 Maria José Cardoso da Silva
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2814,7 +2816,7 @@ Tribunal: Sintra Secretaria-Geral dos Juízos
 
 Ano Formação: 2008 Graduação da Formação: 178
 
-Número: 56215 Fátima Cristina Dias Nobre
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2824,7 +2826,7 @@ Tribunal: Sintra Secretaria-Geral dos Juízos
 
 Ano Formação: 2008 Graduação da Formação: 179
 
-Número: 56216 Maria das Dores de Moura Coutinho Castro Barbeitos
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2834,7 +2836,7 @@ Tribunal: Lisboa Família Menores
 
 Ano Formação: 2008 Graduação da Formação: 180
 
-Número: 56217 Maria Joao Cruz de Carvalho Maia
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2844,7 +2846,7 @@ Tribunal: Sintra M. Público
 
 Ano Formação: 2008 Graduação da Formação: 181
 
-Número: 56218 Maria da Conceição Magalhães da Silva
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2854,7 +2856,7 @@ Tribunal: Lisboa Instrução Criminal
 
 Ano Formação: 2008 Graduação da Formação: 182
 
-Número: 56219 Isabel da Encarnação Costa
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2864,7 +2866,7 @@ Tribunal: Lisboa Instr. Criminal M. P./Diap
 
 Ano Formação: 2008 Graduação da Formação: 183
 
-Número: 56220 António Miguel Santos Peixoto
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2874,7 +2876,7 @@ Tribunal: Lisboa Família Menores
 
 Ano Formação: 2008 Graduação da Formação: 184
 
-Número: 56221 Gabriela Guedes de Jesus
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2884,7 +2886,7 @@ Tribunal: Évora Trabalho M. Público
 
 Ano Formação: 2008 Graduação da Formação: 185
 
-Número: 56222 José Luis Canudo Linguiça
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2894,7 +2896,7 @@ Tribunal: Lisboa Instrução Criminal
 
 Ano Formação: 2008 Graduação da Formação: 186
 
-Número: 56223 João Manuel Lamin Beiramar Barbosa
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2904,7 +2906,7 @@ Tribunal: Lisboa Instr. Criminal M. P./Diap
 
 Ano Formação: 2008 Graduação da Formação: 187
 
-Número: 56224 Sandra Maria Lima Viegas
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2914,7 +2916,7 @@ Tribunal: Lisboa Instrução Criminal
 
 Ano Formação: 2008 Graduação da Formação: 188
 
-Número: 56225 Paula Adriana dos Santos Costa
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2924,7 +2926,7 @@ Tribunal: Lisboa 2 Juízo Criminal
 
 Ano Formação: 2008 Graduação da Formação: 189
 
-Número: 56226 Nuno Miguel Pereira Aleixo
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2934,7 +2936,7 @@ Tribunal: Lisboa Instr. Criminal M. P./Diap
 
 Ano Formação: 2008 Graduação da Formação: 190
 
-Número: 56227 Maria Rafaela Bettencourt Alves
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2944,7 +2946,7 @@ Tribunal: Velas
 
 Ano Formação: 2008 Graduação da Formação: 191
 
-Número: 56228 Sofia da Conceição Camelo Vilarquide
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2954,7 +2956,7 @@ Tribunal: Lisboa Instrução Criminal
 
 Ano Formação: 2008 Graduação da Formação: 192
 
-Número: 56229 Luis Miguel Ferreira Martins
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2964,7 +2966,7 @@ Tribunal: Sintra Secretaria-Geral dos Juízos
 
 Ano Formação: 2008 Graduação da Formação: 193
 
-Número: 56230 João Cláudio Gaspar Cordeiro
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2974,7 +2976,7 @@ Tribunal: Lisboa Instrução Criminal
 
 Ano Formação: 2008 Graduação da Formação: 194
 
-Número: 56231 Jorge do Espírito Santo Afonso
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -2984,7 +2986,7 @@ Tribunal: Lisboa Peq. Inst. Criminal
 
 Ano Formação: 2008 Graduação da Formação: 195
 
-Número: 56232 Vítor Manuel Montez da Silva
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -2994,7 +2996,7 @@ Tribunal: Lisboa Peq. Inst. Criminal
 
 Ano Formação: 2008 Graduação da Formação: 196
 
-Número: 56233 José Francisco Ribeiro Roque
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -3004,7 +3006,7 @@ Tribunal: Setúbal
 
 Ano Formação: 2008 Graduação da Formação: 197
 
-Número: 56234 Laura Maria Teixeira de Carvalho
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3014,7 +3016,7 @@ Tribunal: Torres Vedras
 
 Ano Formação: 2008 Graduação da Formação: 198
 
-Número: 56235 Paulo Luis Oliveira da Silva
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3024,7 +3026,7 @@ Tribunal: Amadora
 
 Ano Formação: 2008 Graduação da Formação: 199
 
-Número: 56236 José Manuel Lancastre Osório Medeiros Ferreira
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3034,7 +3036,7 @@ Tribunal: Vila Franca do Campo
 
 Ano Formação: 2008 Graduação da Formação: 200
 
-Número: 56237 Fernando Jorge Alas Relvas
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3044,7 +3046,7 @@ Tribunal: Amadora
 
 Ano Formação: 2008 Graduação da Formação: 201
 
-Número: 56238 Rui José da Costa Carvalho
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3054,7 +3056,7 @@ Tribunal: Seixal
 
 Ano Formação: 2008 Graduação da Formação: 202
 
-Número: 56239 Fernando Manuel Castanheira Cordeiro
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3064,7 +3066,7 @@ Tribunal: Lisboa Tr. Comércio
 
 Ano Formação: 2008 Graduação da Formação: 203
 
-Número: 56240 Ana Cristina Pereira Ferreira Ruivo
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3074,7 +3076,7 @@ Tribunal: Almada
 
 Ano Formação: 2008 Graduação da Formação: 204
 
-Número: 56241 Natividade do Carmo Pereira Almeida Lopes
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3084,7 +3086,7 @@ Tribunal: Torres Vedras
 
 Ano Formação: 2008 Graduação da Formação: 205
 
-Número: 56242 João Carlos Afonso do Canto Brandão
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3094,7 +3096,7 @@ Tribunal: Lisboa Instr. Criminal M. P./Diap
 
 Ano Formação: 2008 Graduação da Formação: 206
 
-Número: 56243 Linda da Cunha Prelada de Castro Paiva
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3104,7 +3106,7 @@ Tribunal: Lisboa Instr. Criminal M. P./Diap
 
 Ano Formação: 2008 Graduação da Formação: 207
 
-Número: 56244 Maria Laurinda de Jesus Bastos
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -3114,7 +3116,7 @@ Tribunal: Lisboa Peq. Inst. Criminal
 
 Ano Formação: 2008 Graduação da Formação: 208
 
-Número: 56245 Jogão Paulo Pereira Hortênsio
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3124,7 +3126,7 @@ Tribunal: Ponta Delgada
 
 Ano Formação: 2008 Graduação da Formação: 209
 
-Número: 56246 Fernando António da Rosa Francisco
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3134,7 +3136,7 @@ Tribunal: Serpa
 
 Ano Formação: 2008 Graduação da Formação: 210
 
-Número: 56247 Pedro Miguel Pires Alves
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3144,7 +3146,7 @@ Tribunal: Lisboa Peq. Inst. Criminal
 
 Ano Formação: 2008 Graduação da Formação: 211
 
-Número: 56248 Sérgio Alexandre Castelo Branco Patrício
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3154,7 +3156,7 @@ Tribunal: Amadora M. Público
 
 Ano Formação: 2008 Graduação da Formação: 212
 
-Número: 56249 Luis Filipe Pires da Silva
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3164,7 +3166,7 @@ Tribunal: Cascais
 
 Ano Formação: 2008 Graduação da Formação: 213
 
-Número: 56250 Carla Isabel de Oliveira Fragão
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -3174,7 +3176,7 @@ Tribunal: Lisboa Peq. Inst. Criminal
 
 Ano Formação: 2008 Graduação da Formação: 214
 
-Número: 56251 Ana Maria da Conceição Pereira
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -3184,7 +3186,7 @@ Tribunal: Sesimbra
 
 Ano Formação: 2008 Graduação da Formação: 215
 
-Número: 56252 Maria Júlia dos Santos Antunes Dias
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -3194,7 +3196,7 @@ Tribunal: Lisboa Peq. Inst. Criminal
 
 Ano Formação: 2008 Graduação da Formação: 216
 
-Número: 56253 Anastácio de Jesus Vieira
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3204,7 +3206,7 @@ Tribunal: Ponta Delgada
 
 Ano Formação: 2008 Graduação da Formação: 217
 
-Número: 56254 Maria Fernanda da Cunha Batista
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3214,7 +3216,7 @@ Tribunal: Lisboa 5 Juízo Criminal
 
 Ano Formação: 2008 Graduação da Formação: 218
 
-Número: 56255 Maria do Rosário Louro Milheiro da Silva Carvalho
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3224,7 +3226,7 @@ Tribunal: Lisboa Família Menores
 
 Ano Formação: 2008 Graduação da Formação: 219
 
-Número: 56256 Teresa Paula Coelho de Aguiar
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3234,7 +3236,7 @@ Tribunal: Amadora Secretaria dos Juízos
 
 Ano Formação: 2008 Graduação da Formação: 220
 
-Número: 56257 Sandra Isabel Ferreira Coelho
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -3244,7 +3246,7 @@ Tribunal: Lisboa Peq.Inst.Criminal
 
 Ano Formação: 2008 Graduação da Formação: 221
 
-Número: 56258 Cesar Franclim Carvalho Mucha
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -3254,7 +3256,7 @@ Tribunal: Lisboa Peq.Inst.Criminal
 
 Ano Formação: 2008 Graduação da Formação: 222
 
-Número: 56259 Mónica Carina Martins Mendonça Guimarães
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3264,7 +3266,7 @@ Tribunal: Sintra Juízos M.P./DIAP(comarca Grande Lisboa-Noroeste)
 
 Ano Formação: 2008 Graduação da Formação: 223
 
-Número: 56260 Hugo Lopes e Silva Chambel Dionísio
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3274,7 +3276,7 @@ Tribunal: Oeiras
 
 Ano Formação: 2008 Graduação da Formação: 224
 
-Número: 56261 António Victor Mascarenhas Fernandes
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -3284,7 +3286,7 @@ Tribunal: Lisboa Peq.Inst.Criminal
 
 Ano Formação: 2008 Graduação da Formação: 225
 
-Número: 56262 Manuel Augusto Domingues Pereira
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -3294,7 +3296,7 @@ Tribunal: Lisboa Peq. Inst. Criminal
 
 Ano Formação: 2008 Graduação da Formação: 226
 
-Número: 56263 Maria Helena Morgado Andrade Domingues Marta
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -3304,7 +3306,7 @@ Tribunal: Lisboa 7,8 Varas Criminais
 
 Ano Formação: 2008 Graduação da Formação: 227
 
-Número: 56264 Manuel Marinho Cerqueira
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -3314,7 +3316,7 @@ Tribunal: Lisboa 7,8 Varas Criminais
 
 Ano Formação: 2008 Graduação da Formação: 228
 
-Número: 56265 Ângela dos Anjos Aguiar Salgueiro
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -3324,7 +3326,7 @@ Tribunal: Lisboa 6 Juízo Criminal
 
 Ano Formação: 2008 Graduação da Formação: 229
 
-Número: 56266 Maria Miquelina Cerejo Serra
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -3334,7 +3336,7 @@ Tribunal: Lisboa 6 Juízo Criminal
 
 Ano Formação: 2008 Graduação da Formação: 230
 
-Número: 56267 João Pedro Gomes Sapinho
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3344,7 +3346,7 @@ Tribunal: Oeiras
 
 Ano Formação: 2008 Graduação da Formação: 231
 
-Número: 56268 Miguel Plácido Ferreira de Carvalho
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3354,7 +3356,7 @@ Tribunal: Cascais
 
 Ano Formação: 2008 Graduação da Formação: 232
 
-Número: 56269 João Manuel Ramos Tavares
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -3364,7 +3366,7 @@ Tribunal: Lisboa Instr. Criminal M. P./Diap
 
 Ano Formação: 2008 Graduação da Formação: 233
 
-Número: 56270 Miguel Ângelo de Carvalho Margal Pereira
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3374,7 +3376,7 @@ Tribunal: Lisboa Secretaria - Geral de Execução
 
 Ano Formação: 2008 Graduação da Formação: 234
 
-Número: 56271 Sónia Isabel Teixeira de Sousa
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3384,7 +3386,7 @@ Tribunal: Funchal
 
 Ano Formação: 2008 Graduação da Formação: 235
 
-Número: 56272 João Manuel Serra da Silva
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3394,7 +3396,7 @@ Tribunal: Almada M. Público
 
 Ano Formação: 2008 Graduação da Formação: 236
 
-Número: 56273 Luis Manuel Duarte Rosa
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3404,7 +3406,7 @@ Tribunal: Almada
 
 Ano Formação: 2008 Graduação da Formação: 237
 
-Número: 56274 Marcos Jorge Alves Costa
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3414,7 +3416,7 @@ Tribunal: Lisboa Instr. Criminal M. P./Diap
 
 Ano Formação: 2008 Graduação da Formação: 238
 
-Número: 56275 Tânia Maria da Gama Candelaria
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3424,7 +3426,7 @@ Tribunal: Funchal Vara Mista
 
 Ano Formação: 2008 Graduação da Formação: 239
 
-Número: 56276 Rui Pedro Luis Esteves Taborda
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3434,7 +3436,7 @@ Tribunal: Almada Trabalho M. Público Un. Apoio
 
 Ano Formação: 2008 Graduação da Formação: 240
 
-Número: 56277 Dulce Alexandra Pereira da Silva Costa
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3444,7 +3446,7 @@ Tribunal: Loures
 
 Ano Formação: 2008 Graduação da Formação: 241
 
-Número: 56278 Ana Paula da Silva Mateus
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3454,7 +3456,7 @@ Tribunal: Lisboa Tr. Comércio
 
 Ano Formação: 2008 Graduação da Formação: 242
 
-Número: 56279 Maria Cristina da Costa Faria
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -3464,7 +3466,7 @@ Tribunal: Cascais
 
 Ano Formação: 2008 Graduação da Formação: 243
 
-Número: 56280 Ângela da Luz Sousa dos Santos
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -3474,7 +3476,7 @@ Tribunal: Cascais
 
 Ano Formação: 2008 Graduação da Formação: 244
 
-Número: 56281 Álvaro José Pacheco de Magalhães
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -3484,7 +3486,7 @@ Tribunal: Angra do Heroísmo
 
 Ano Formação: 2008 Graduação da Formação: 245
 
-Número: 56282 Marisa Leong Ley Ha Santos
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3494,7 +3496,7 @@ Tribunal: Sintra Juízos M. P./DIAP (comarca Grande Lisboa-Noroeste)
 
 Ano Formação: 2008 Graduação da Formação: 246
 
-Número: 56299 Clara Manuela Sampaio Ferreira Leite
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -3504,7 +3506,7 @@ Tribunal: Angra do Heroísmo
 
 Ano Formação: 2008 Graduação da Formação:
 
-Número: 56284 Nelson José Hipólito Gomes Rato
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3514,7 +3516,7 @@ Tribunal: Lisboa Instr. Criminal M. P./Diap
 
 Ano Formação: 2008 Graduação da Formação: 248
 
-Número: 56285 Carlos Manuel Martins Batista
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3524,7 +3526,7 @@ Tribunal: Lisboa Tr. Comércio
 
 Ano Formação: 2008 Graduação da Formação: 249
 
-Número: 56286 Maria Leonor Sirgado Porto Campos Tavares
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3534,7 +3536,7 @@ Tribunal: Lisboa 5 Juízo Criminal
 
 Ano Formação: 2008 Graduação da Formação: 250
 
-Número: 56287 Inês Maria de Lucena Azevedo
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3544,7 +3546,7 @@ Tribunal: Lisboa 7,8 Varas Criminais
 
 Ano Formação: 2008 Graduação da Formação: 251
 
-Número: 56288 Luis Alexandre Camacho Duarte Belo
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -3554,7 +3556,7 @@ Tribunal: Loures
 
 Ano Formação: 2008 Graduação da Formação: 252
 
-Número: 56289 Esmeralda da Cruz Reis de Matos Tome
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3564,7 +3566,7 @@ Tribunal: Sintra Secretaria-Geral dos Juízos
 
 Ano Formação: 2008 Graduação da Formação: 253
 
-Número: 56290 Ricardo Jorge dos Santos Cruz
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3574,7 +3576,7 @@ Tribunal: Lisboa Tr. Tributario Juízo Liquidatário
 
 Ano Formação: 2008 Graduação da Formação: 254
 
-Número: 56291 Artur Duarte Abreu Mendonça
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3584,7 +3586,7 @@ Tribunal: Funchal Família Menores
 
 Ano Formação: 2008 Graduação da Formação: 255
 
-Número: 56292 André Vasconcelos de Oliveira Monteiro
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3594,7 +3596,7 @@ Tribunal: Alcácer do Sal Secretaria dos Juízos
 
 Ano Formação: 2008 Graduação da Formação: 256
 
-Número: 56293 Ana Patrícia Marques de Lobão Bernardo dos Santos Brandão
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3604,7 +3606,7 @@ Tribunal: Lisboa Instr. Criminal M. P./Diap
 
 Ano Formação: 2008 Graduação da Formação: 257
 
-Número: 56294 Sandra Luísa Oliveira Neves
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3614,7 +3616,7 @@ Tribunal: São Vicente
 
 Ano Formação: 2008 Graduação da Formação: 258
 
-Número: 56295 Branca Filomena Ferreira dos Santos Adagas
+Número: [número] Branca [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -3624,7 +3626,7 @@ Tribunal: Angra do Heroísmo M. Público
 
 Ano Formação: 2008 Graduação da Formação: 259
 
-Número: 56296 Maria de Fátima Ribeiro Fernandes Silva
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação/Oficiosa
 
@@ -3634,7 +3636,7 @@ Tribunal: Lisboa 5 Juízo Criminal
 
 Ano Formação: 2008 Graduação da Formação: 260
 
-Número: 56297 Isabel Maria Almeida Casqueiro
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 
@@ -3644,7 +3646,7 @@ Tribunal: Lisboa 7,8 Varas Criminais
 
 Ano Formação: 2008 Graduação da Formação: 261
 
-Número: 56298 Andreia Sofia Figueiredo Padilha da Silva Baião
+Número: [número] [nome]
 
 Provimento: 1.ª Colocação
 

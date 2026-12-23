@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 705/2001 - AP. - Por deliberação de 8 de Fevereiro de 2001 
 
 Autorizada a concessão do horário acrescido (quarenta e duas horas semanais) aos adjuntos da direcção de enfermagem, por um período de seis meses, com efeitos a partir de 1 de Março de 2001:
 
-Américo Jorge Marinho Lopes, enfermeiro-chefe.
+[nome], enfermeiro-chefe.
 
-Isabel Maria Castro Pinho Ribeiro Gonçalves, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Joaquim Fernando Carvalho Rocha, enfermeiro especialista.
+[nome], enfermeiro especialista.
 
-Maria Eugénia Guedes Sótano Teixeira Freitas, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
 6 de Março de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

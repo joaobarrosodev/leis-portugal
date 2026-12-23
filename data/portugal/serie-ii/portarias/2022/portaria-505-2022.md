@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:183074176:por
 title: Portaria n.º 505/2022
 short_title: null
-summary: Nomeação do Sargento-Ajudante Vítor Miguel da Costa Cruz
+summary: Nomeação do Sargento-Ajudante [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea a) do n.º 3 do artigo 1.º, dos artigos 2.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, o seguinte:
 
-1 - Nomear o 119018-A Sargento-Ajudante Mecânico de Armamento e Equipamento Vítor Miguel da Costa Cruz para o cargo «OAC ESL 0050 - Staff Assistant (Logistics)», no Air Command Headquarters (AIRCOM), em Ramstein, Alemanha, em substituição do 091758-D Sargento-Ajudante Mecânico de Eletrónica Sérgio Henrique Carrilho Saraiva, que fica exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
+1 - Nomear o [número] Sargento-Ajudante [nome] para o cargo «OAC ESL 0050 - Staff Assistant (Logistics)», no Air Command Headquarters (AIRCOM), em Ramstein, Alemanha, em substituição do [número] Sargento-Ajudante [nome], que fica exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual prorrogação ou antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

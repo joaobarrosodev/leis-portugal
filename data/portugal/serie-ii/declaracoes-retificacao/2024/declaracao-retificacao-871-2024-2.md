@@ -4,8 +4,7 @@ id: pt:dre:891779420:por
 title: Declaração de Retificação n.º 871/2024/2
 short_title: null
 summary: Retifica o Aviso n.º 21007/2024/2, de 20 de setembro, publicado no Diário da República, 2.ª série, n.º 183, de 20
-  de setembro de 2024, referente à concessão de licença sem remuneração, por 12 meses, ao técnico superior António Mucharreira
-  Azeredo Lopes.
+  de setembro de 2024, referente à concessão de licença sem remuneração, por 12 meses, ao técnico superior [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 871/2024/2
 
-Na sequência da publicação do [Aviso n.º 21007/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/21007-2024-888364980) no Diário da República, 2.ª série, n.º 183, de 20 de setembro de 2024, referente à concessão de licença sem remuneração, por 12 meses, ao técnico superior António Mucharreira Azeredo Lopes, retifica-se o seguinte:
+Na sequência da publicação do [Aviso n.º 21007/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/21007-2024-888364980) no Diário da República, 2.ª série, n.º 183, de 20 de setembro de 2024, referente à concessão de licença sem remuneração, por 12 meses, ao técnico superior [nome], retifica-se o seguinte:
 
 Assim, onde se lê "[...] com início a 9 de outubro de 2024 e término a 8 de outubro de 2025" deve ler-se "[...]com início a 10 de setembro de 2024 e término a 9 de setembro de 2025".
 

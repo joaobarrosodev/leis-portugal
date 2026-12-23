@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -210,7 +212,7 @@ Apuramento dos minutos de trabalho dos intervenientes
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2015/08/165000000/2440024410.pdf)
 
-Fonte: adaptado de Carvalho, Teixeira e Fernandes [2006] (1)
+Fonte: adaptado de Carvalho, [nome] [2006] (1)
 
 O custo anual de cada funcionário [CA] foi apurado através da soma dos encargos com remunerações [ENCREM] com o subsídio de alimentação [SUBALM], as despesas de representação [DESREP], os seguros [SAT] e outros encargos com o pessoal [OUTENC]. Sendo assim, o seu apuramento foi realizado através seguinte fórmula:
 
@@ -252,7 +254,7 @@ Apuramento dos minutos de funcionamento dos equipamentos
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2015/08/165000000/2440024410.pdf)
 
-Fonte: adaptado de Carvalho, Teixeira e Fernandes [2006] (2)
+Fonte: adaptado de Carvalho, [nome] [2006] (2)
 
 Os critérios adotados para cálculo dos custos de reposição e manutenção dos equipamentos e edifícios tiveram como objetivo a determinação do custo por minuto de forma a facilitar a sua imputação.
 
@@ -494,8 +496,8 @@ A componente económica do estudo efetuado foi também influenciada pela compone
 
 Por fim, é de salientar o excelente contributo, empenho, dedicação e disponibilidade por parte dos serviços do município para a obtenção do relatório apresentado.
 
-(1) Carvalho, J.; Fernandes, M. e Teixeira, A. (2006). POCAL Comentado - 2.ª Edição, Rei dos Livros, Lisboa.
+(1) Carvalho, J.; [nome], M. e Teixeira, A. (2006). POCAL Comentado - 2.ª Edição, Rei dos Livros, Lisboa.
 
-(2) Carvalho, J.; Fernandes, M. e Teixeira, A. [2006]. POCAL Comentado - 2.ª Edição, pp. 612-613, Rei dos Livros, Lisboa.
+(2) Carvalho, J.; [nome], M. e Teixeira, A. [2006]. POCAL Comentado - 2.ª Edição, pp. 612-613, Rei dos Livros, Lisboa.
 
 208871512

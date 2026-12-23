@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -161,7 +163,7 @@ O apoio a conceder como Incentivo à Natalidade consiste na atribuição de bene
 
 2 - O apoio mencionado no número anterior, concretiza-se na comparticipação das despesas elegíveis, a ocorrer nos seguintes termos:
 
-a) Os beneficiários deverão entregar os vales nos comércios aderentes, devendo cada comerciante aderente entregar os vales recebidos no âmbito do presente programa na Sede da Junta de Freguesia da União de Freguesias de S. João da Pesqueira e Várzea de Trevões, na rua D. Afonso III de Leão, 1, 5130-367 São João da Pesqueira, acompanhados das respetivas faturas, que podem ser emitidas a qualquer membro do agregado familiar;
+a) Os beneficiários deverão entregar os vales nos comércios aderentes, devendo cada comerciante aderente entregar os vales recebidos no âmbito do presente programa na Sede da Junta de Freguesia da União de Freguesias de S. João da Pesqueira e Várzea de Trevões, na rua [nome], 1, 5130-367 São João da Pesqueira, acompanhados das respetivas faturas, que podem ser emitidas a qualquer membro do agregado familiar;
 
 b) As despesas podem ser efetuadas até 120 dias antes do nascimento da criança e/ou até 1 ano após o referido nascimento, sendo que, no caso de crianças nascidos antes da entrada em vigor do presente regulamento, as despesas podem ser efetuadas até 180 dias após a entrada em vigor do mesmo.
 

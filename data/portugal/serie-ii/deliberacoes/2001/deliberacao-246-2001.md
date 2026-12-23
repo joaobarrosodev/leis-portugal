@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 246/2001
 
-Deliberação n.º 246/2001. - A sociedade Reckitt & Colman Products, Ltd. - UK, é titular da autorização de introdução no mercado do medicamento Gaviscon Advance, suspensão oral, em frascos com as dosagens de 100, 125, 140, 200, 250, 500 e 560 ml, consubstanciada na autorização com os registos n.os 3072287, 3072386, 3072485, 3072584, 3072683, 3072782 e 3282183, respectivamente.
+Deliberação n.º 246/2001. - A sociedade Reckitt & Colman Products, Ltd. - UK, é titular da autorização de introdução no mercado do medicamento [nome], suspensão oral, em frascos com as dosagens de 100, 125, 140, 200, 250, 500 e 560 ml, consubstanciada na autorização com os registos n.os 3072287, 3072386, 3072485, 3072584, 3072683, 3072782 e 3282183, respectivamente.
 
-A titular da AIM vem solicitar o seu cancelamento, uma vez que deixou de comercializar o medicamento Gaviscon Advance, suspensão oral, em frascos com as dosagens de 100, 125, 140, 200, 250, 500 e 560 ml.
+A titular da AIM vem solicitar o seu cancelamento, uma vez que deixou de comercializar o medicamento [nome], suspensão oral, em frascos com as dosagens de 100, 125, 140, 200, 250, 500 e 560 ml.
 
-Assim, a pedido da sociedade Reckitt & Colman Products, Ltd. - UK e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do Gaviscon Advance, suspensão oral, em frascos com as dosagens de 100 ml, 125 ml, 140 ml, 200 ml, 250 ml, 500 ml e 560 ml, consubstanciada na autorização com os registos n.os 3072287, 3072386, 3072485, 3072584, 3072683, 3072782 e 3282183, respectivamente, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade Reckitt & Colman Products, Ltd. - UK e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a [nome], suspensão oral, em frascos com as dosagens de 100 ml, 125 ml, 140 ml, 200 ml, 250 ml, 500 ml e 560 ml, consubstanciada na autorização com os registos n.os 3072287, 3072386, 3072485, 3072584, 3072683, 3072782 e 3282183, respectivamente, e anular os respectivos registos no INFARMED.
 
 17 de Novembro de 2000. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - C. Laranjeira Henriques, vogal - Rosário Sobral, vogal.

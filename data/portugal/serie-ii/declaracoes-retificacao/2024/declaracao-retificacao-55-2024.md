@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o [Despacho n.º 13236/2023](https://diar
 
 Onde se lê:
 
-«Professor Doutor Marco Paulo Seabra Santos»
+«Professor Doutor [nome]»
 
 deve ler-se:
 
-«Professor Doutor Marco Paulo Seabra dos Reis».
+«Professor Doutor [nome]».
 
 29 de dezembro de 2023. - O Diretor da Faculdade de Ciências e Tecnologia da Universidade de Coimbra, Prof. Doutor Paulo Eduardo Aragão Aleixo e Neves de Oliveira.
 

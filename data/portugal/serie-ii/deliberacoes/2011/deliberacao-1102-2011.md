@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -870,27 +872,27 @@ O presente Regulamento entra em vigor no primeiro dia útil do mês seguinte ao 
 
 USF Carnide Quer - Azinhaga do Serrado - Quinta do Bacelo, Lisboa;
 
-USF das Conchas - Alameda das Linhas de Torres n.º 243, Localidade;
+USF das Conchas - Alameda [morada], Localidade;
 
-USF Luz - Rua Doutor José Baptista de Sousa n.º 15, R/C, Lisboa;
+USF Luz - Rua [morada], Lisboa;
 
 USF Rodrigues Migueis - Rua José Rodrigues Miguéis, Lisboa;
 
-USF do Parque - Parque da Saúde de Lisboa Pavilhão n.º 33, Avenida do Brasil n.º 53, Lisboa;
+USF do Parque - Parque da Saúde de Lisboa Pavilhão n.º 33, Avenida [morada], Lisboa;
 
-USF das Tílias - Bairro Novo das Furnas - Rua Padre Carlos dos Santos Bloco B, 1.º, Lisboa;
+USF das Tílias - Bairro Novo das Furnas - Rua [morada].º, Lisboa;
 
 UCSP Alto do Lumiar - Rua David Mourão Ferreira, Malha 15, Lote 15.4 Lojas G e H 1750-204, Lisboa;
 
-UCSP de Alvalade - Parque da Saúde de Lisboa Pavilhão n.º 33, Avenida do Brasil n.º 53, Lisboa;
+UCSP de Alvalade - Parque da Saúde de Lisboa Pavilhão n.º 33, Avenida [morada], Lisboa;
 
 UCSP de Benfica - Rua General Morais Sarmento, Lisboa;
 
 UCSP Charneca - Estrada Cidade de Lisboa lote 3 1.º e 2.º, 2685-447, Camarate;
 
-UCSP Gerações - Rua Doutor José Baptista de Sousa n.º 15, 4.º piso, Lisboa;
+UCSP Gerações - Rua [morada] piso, Lisboa;
 
-UCSP do Lumiar - Alameda das Linhas de Torres n.º 243, Lisboa;
+UCSP do Lumiar - Alameda [morada], Lisboa;
 
 UCSP de Sete Rios - Largo Professor Arnaldo Sampaio, Lisboa;
 

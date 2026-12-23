@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182135300:por
 title: Portaria n.º 468/2022
 short_title: null
-summary: Louvor e concessão da Medalha de Serviços Distintos, de grau ouro, ao Capitão-de-Fragata Bruno Alexandre Cortes Banha
+summary: Louvor e concessão da Medalha de Serviços Distintos, de grau ouro, ao Capitão-de-Fragata [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ validation:
 
 # Portaria n.º 468/2022
 
-Louvo o 23497, Capitão-de-Fragata M Bruno Alexandre Cortes Banha, pelo seu elevado profissionalismo, sentido de serviço público, competência e zelo com que desempenhou as funções de assessor militar no meu Gabinete, assegurando de forma eficiente a ligação à Marinha.
+Louvo o [número], Capitão-de-Fragata M [nome], pelo seu elevado profissionalismo, sentido de serviço público, competência e zelo com que desempenhou as funções de assessor militar no meu Gabinete, assegurando de forma eficiente a ligação à Marinha.
 
-Oficial dotado de uma sólida cultura institucional e formação militar, profundo conhecedor da estrutura e meios das Forças Armadas, com particular relevo na Marinha, o Comandante Cortes Banha distinguiu-se como um importante colaborador no acompanhamento dos processos relacionados com este ramo, para além de outras áreas das quais foi incumbido. São de realçar a sua irrepreensível conduta e elevada competência técnico-profissional, da qual resultam pareceres competentes e bem fundamentados, de forma refletida, adequada e isenta, contribuindo para a concretização e acompanhamento de vários objetivos e, por consequência, no apoio à decisão ministerial.
+Oficial dotado de uma sólida cultura institucional e formação militar, profundo conhecedor da estrutura e meios das Forças Armadas, com particular relevo na Marinha, o Comandante [nome] distinguiu-se como um importante colaborador no acompanhamento dos processos relacionados com este ramo, para além de outras áreas das quais foi incumbido. São de realçar a sua irrepreensível conduta e elevada competência técnico-profissional, da qual resultam pareceres competentes e bem fundamentados, de forma refletida, adequada e isenta, contribuindo para a concretização e acompanhamento de vários objetivos e, por consequência, no apoio à decisão ministerial.
 
-No âmbito da sua atividade de ligação à Marinha, assim como a outras entidades externas, o Comandante Cortes Banha foi exemplar na procura de opções e soluções adequadas à defesa da posição da defesa nacional, demonstrando elevado nível nas suas competências técnico-profissionais e no relacionamento interpessoal, para além de elevados padrões de ética e de honestidade. A forma colaborante e eficiente como desenvolveu a sua atividade de assessoria nos variados processos são demonstrativos do seu elevado espírito de missão e singular capacidade de trabalho.
+No âmbito da sua atividade de ligação à Marinha, assim como a outras entidades externas, o Comandante [nome] foi exemplar na procura de opções e soluções adequadas à defesa da posição da defesa nacional, demonstrando elevado nível nas suas competências técnico-profissionais e no relacionamento interpessoal, para além de elevados padrões de ética e de honestidade. A forma colaborante e eficiente como desenvolveu a sua atividade de assessoria nos variados processos são demonstrativos do seu elevado espírito de missão e singular capacidade de trabalho.
 
 No desempenho das suas funções, é de destacar o seu pragmatismo, a par da sua experiência e serenidade, que permitiram dar o melhor tratamento aos dossiers em que foi envolvido, destacando-se as várias matérias relacionadas com a segurança militar e a coordenação com o Sub-Registo OTAN, a segurança marítima, matérias ligadas ao ensino superior militar, a preparação dos Conselhos Superiores de Defesa Nacional e o acompanhamento das estratégias nacionais para o espaço e para a ciberdefesa, para além da coordenação de vários aspetos diretamente relacionados com processos relativos à Marinha, a exercícios nacionais e internacionais e às Forças Nacionais Destacadas.
 
-Pelas razões expostas, é com enorme agrado que manifesto o meu reconhecimento público pelas excecionais qualidades evidenciadas pelo Comandante Cortes Banha, sendo de toda a justiça considerar extraordinários, relevantes e distintíssimos os altos serviços prestados no meu Gabinete, tendo deles resultado honra e lustre para as Forças Armadas, para o Ministério da Defesa Nacional e para o País.
+Pelas razões expostas, é com enorme agrado que manifesto o meu reconhecimento público pelas excecionais qualidades evidenciadas pelo Comandante [nome], sendo de toda a justiça considerar extraordinários, relevantes e distintíssimos os altos serviços prestados no meu Gabinete, tendo deles resultado honra e lustre para as Forças Armadas, para o Ministério da Defesa Nacional e para o País.
 
-Assim, nos termos da competência que me é conferida pelo artigo 34.º, atento o disposto nos artigos 13.º e 14.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, de grau ouro, ao 23497, Capitão-de-Fragata M Bruno Alexandre Cortes Banha.
+Assim, nos termos da competência que me é conferida pelo artigo 34.º, atento o disposto nos artigos 13.º e 14.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, de grau ouro, ao [número], Capitão-de-Fragata M [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

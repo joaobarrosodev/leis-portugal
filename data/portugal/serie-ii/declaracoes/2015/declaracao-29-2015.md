@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:66640255:por
 title: Declaração n.º 29/2015
 short_title: null
-summary: Declara-se sem efeito a inclusão de Maria Susana Bispo Raposo Moreira Dias, na Lista Nominativa dos trabalhadores
-  a colocar em situação de requalificação da carreira/categoria de assistente operacional, da unidade desconcentrada do Instituto
-  da Segurança Social, I. P. - Centro Distrital de Setúbal
+summary: Declara-se sem efeito a inclusão de [nome], na Lista Nominativa dos trabalhadores a colocar em situação de requalificação
+  da carreira/categoria de assistente operacional, da unidade desconcentrada do Instituto da Segurança Social, I. P. - Centro
+  Distrital de Setúbal
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 # Declaração n.º 29/2015
 
-Declara-se que fica sem efeito a inclusão de Maria Susana Bispo Raposo Moreira Dias, na Lista Nominativa dos trabalhadores a colocar em situação de requalificação da carreira/categoria de assistente operacional, da unidade desconcentrada do Instituto da Segurança Social, I. P. - Centro Distrital de Setúbal, publicada na 2.ª série do Diário da República n.º 27 de 09 de fevereiro de 2015, sob o [Aviso n.º 1475/2015](https://diariodarepublica.pt/dr/detalhe/aviso/1475-2015-66451631), em virtude da trabalhadora estar na situação de mobilidade interna na categoria, noutro organismo, desde 09 de fevereiro de 2015.
+Declara-se que fica sem efeito a inclusão de [nome], na Lista Nominativa dos trabalhadores a colocar em situação de requalificação da carreira/categoria de assistente operacional, da unidade desconcentrada do Instituto da Segurança Social, I. P. - Centro Distrital de Setúbal, publicada na 2.ª série do Diário da República n.º 27 de 09 de fevereiro de 2015, sob o [Aviso n.º 1475/2015](https://diariodarepublica.pt/dr/detalhe/aviso/1475-2015-66451631), em virtude da trabalhadora estar na situação de mobilidade interna na categoria, noutro organismo, desde 09 de fevereiro de 2015.
 
 09-02-2015. - O Vogal do Conselho Diretivo, Luís Monteiro.
 

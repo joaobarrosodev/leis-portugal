@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ Os lotes são atribuídos na sequência de um processo de selecção e avaliaç�
 
 2 - O formulário referido no número anterior é enviado por e-mail para o endereço parquetecnologico@cm-obidos.pt, devendo ser acompanhado de cópias das certidões comprovativas da inexistência de dívidas à Administração Fiscal e à Segurança Social ou, alternativamente, de autorização de consulta da situação tributária e contributiva nos sítios na Internet relativos às declarações electrónicas e à Segurança Social.
 
-3 - No caso de autorização de consulta da situação tributária e contributiva nos sítios na Internet relativos às declarações electrónicas e à Segurança Social, a autorização será conferida à Óbidos Requalifica, E. E. M., com o NIF 507566343 e o NISS 20017485765.
+3 - No caso de autorização de consulta da situação tributária e contributiva nos sítios na Internet relativos às declarações electrónicas e à Segurança Social, a autorização será conferida à Óbidos Requalifica, E. E. M., com o NIF 507566343 e o NISS [número].
 
 4 - Os candidatos podem indicar uma ordem de preferência para os lotes disponíveis, no formulário de candidatura.
 
@@ -148,13 +150,13 @@ Os lotes são atribuídos na sequência de um processo de selecção e avaliaç�
 
 a) Presidente do Conselho de Administração da Óbidos Requalifica, E. E. M., que preside: Telmo Henrique Correia Daniel Faria;
 
-b) Administrador da Óbidos Requalifica, E. E. M.; Pedro José Barros Félix;
+b) Administrador da Óbidos Requalifica, E. E. M.; [nome];
 
-c) Administrador Executivo da Óbidos Requalifica, E. E. M.: Luiz Filipe de Salles Caldeira Corrêa da Silva;
+c) Administrador Executivo da Óbidos Requalifica, E. E. M.: [nome];
 
-d) Director Executivo da Óbidos Requalifica, E. E. M.: Alexandre dos Santos Ferreira;
+d) Director Executivo da Óbidos Requalifica, E. E. M.: [nome];
 
-e) Director Executivo do Parque Tecnológico de Óbidos, na Óbidos Requalifica, E. E. M.: Filipe José de Oliveira Frescata e Marques Montargil.
+e) Director Executivo do Parque Tecnológico de Óbidos, na Óbidos Requalifica, E. E. M.: [nome].
 
 2 - A comissão reúne semanalmente, desde que apresentadas candidaturas.
 

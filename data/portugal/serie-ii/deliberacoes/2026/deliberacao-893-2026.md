@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1153504697:por
 title: Deliberação n.º 893/2026
 short_title: null
-summary: Designação, em regime de substituição, da licenciada Dulce Maria Correia Rodrigues Chagas Coutinho da Costa para
-  o cargo de diretora do Departamento de Desenvolvimento da Missão.
+summary: Designação, em regime de substituição, da licenciada [nome] para o cargo de diretora do Departamento de Desenvolvimento
+  da Missão.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 893/2026
 
-Ao abrigo do disposto no n.º 1 do artigo 27.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, conjugado com o n.º 4 do artigo 1.º e o n.º 1 do artigo 2.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 216/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/216-2026-1119818250), de 12 de maio, o Conselho Diretivo da Casa Pia de Lisboa, I. P., deliberou, em reunião de 16 de julho de 2026, designar, em regime de substituição, a licenciada Dulce Maria Correia Rodrigues Chagas Coutinho da Costa para exercer o cargo de Diretora do Departamento de Desenvolvimento da Missão, cargo de direção intermédia de 1.º grau, com efeitos a 1 de agosto de 2026.
+Ao abrigo do disposto no n.º 1 do artigo 27.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, conjugado com o n.º 4 do artigo 1.º e o n.º 1 do artigo 2.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 216/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/216-2026-1119818250), de 12 de maio, o Conselho Diretivo da Casa Pia de Lisboa, I. P., deliberou, em reunião de 16 de julho de 2026, designar, em regime de substituição, a licenciada [nome] para exercer o cargo de Diretora do Departamento de Desenvolvimento da Missão, cargo de direção intermédia de 1.º grau, com efeitos a 1 de agosto de 2026.
 
 Foi ainda autorizada à designada a opção pelo vencimento ou retribuição base da sua função, cargo ou categoria de origem, nos termos do n.º 3 do artigo 31.º do referido Estatuto do Pessoal Dirigente.
 
@@ -99,16 +101,6 @@ Foi ainda autorizada à designada a opção pelo vencimento ou retribuição bas
 
 ## ANEXO — Nota curricular
 
-Dulce Maria Correia Rodrigues Chagas Coutinho da Costa é licenciada em Ensino da Matemática pela Faculdade de Ciências da Universidade de Lisboa, possui pós-graduação em Estatística e Gestão da Informação pela Universidade Nova de Lisboa, frequentou o Curso de Valorização Técnica orientada para a Administração Escolar, promovido pelo INA/ISCSP, e concluiu formação especializada em Educação Especial - Domínio Cognitivo e Motor, pela Universidade Lusófona.
-
-Iniciou funções docentes em 1990, tendo exercido funções de professora de Matemática, diretora de turma, delegada de grupo disciplinar e assessora técnico-pedagógica em centro de formação de professores.
-
-Exerceu sucessivamente os cargos de Vice-Presidente do Conselho Executivo, Presidente do Conselho Executivo e da Comissão Instaladora da Escola Secundária Padre António Vieira, Diretora daquela escola, Presidente da Comissão Administrativa Provisória do Agrupamento de Escolas de Alvalade e Diretora do mesmo Agrupamento.
-
-Desde 2025, integra a Equipa Multidisciplinar para a Transformação e Inovação Técnico-Pedagógica da Casa Pia de Lisboa, I. P.
-
-Foi membro eleito do Conselho das Escolas em diversos mandatos, integrando a respetiva Comissão Permanente, e participou na elaboração de pareceres e em iniciativas nacionais nas áreas da liderança escolar, autonomia, descentralização e inovação educativa.
-
-Ao longo do seu percurso profissional adquiriu experiência consolidada em direção e gestão de organizações educativas, liderança de equipas, gestão da mudança, desenvolvimento organizacional, educação inclusiva, transformação digital e implementação de projetos estratégicos.
+[…]
 
 320026498

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:918884668:por
 title: Deliberação n.º 677/2025
 short_title: null
-summary: Designação de Maria José do Anjo Vieira, para o cargo de coordenador do serviço local de grande dimensão correspondendo
-  ao concelho de Ponte de Lima e freguesia de Barroselas, do Centro Distrital de Viana do Castelo.
+summary: Designação de [nome], para o cargo de coordenador do serviço local de grande dimensão correspondendo ao concelho
+  de Ponte de Lima e freguesia de Barroselas, do Centro Distrital de Viana do Castelo.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Concluído o procedimento concursal divulgado pelo [Aviso n.º 26822/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/26822-2024-898378194), de 29 de novembro, tendo o respetivo júri apresentado proposta de designação, conforme n.º 6 do artigo 21.º do mesmo Estatuto;
 
-O Conselho Diretivo deliberou, em 20 de março de 2025, nos termos e ao abrigo do disposto na alínea g) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, n.º 9 do artigo 21.º e n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, designar pelo período de três anos, Maria José do Anjo Vieira, para o cargo de Coordenador do Serviço Local de grande dimensão correspondendo ao concelho de Ponte de Lima e freguesia de Barroselas, do Núcleo de Gestão do Cliente, do Centro Distrital de Viana do Castelo, constando em anexo a nota curricular da mesma.
+O Conselho Diretivo deliberou, em 20 de março de 2025, nos termos e ao abrigo do disposto na alínea g) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, n.º 9 do artigo 21.º e n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, designar pelo período de três anos, [nome], para o cargo de Coordenador do Serviço Local de grande dimensão correspondendo ao concelho de Ponte de Lima e freguesia de Barroselas, do Núcleo de Gestão do Cliente, do Centro Distrital de Viana do Castelo, constando em anexo a nota curricular da mesma.
 
 A presente Deliberação produz efeitos a 24 de março de 2025.
 
@@ -105,8 +107,6 @@ A presente Deliberação produz efeitos a 24 de março de 2025.
 
 Nota curricular
 
-Maria José do Anjo Vieira, Licenciada em Solicitadoria pelo Instituto Politécnico do Cávado e do Ave, é Técnica Superior do Instituto da Segurança Social, I. P. - Centro Distrital de Viana do Castelo.
-
-Admitida em 15/10/1986 na Escola C+S de Freixo, onde desempenhou funções administrativas. Em 09/11/1994, nomeada 3.º oficial do quadro do Centro Regional da Segurança Social Norte, Serviço Sub-Regional de Viana do Castelo, onde exerceu funções na Secção de Análise e Contas Correntes até 01/02/1998. Em 02/02/1998, foi colocada no Balcão de Atendimento Permanente de Freixo, onde exerceu simultaneamente funções de Atendimento e Tesouraria, sendo também a responsável administrativa do mesmo. Em 13/11/2006 foi designada Coordenadora do Serviço Local de Ponte de Lima. Em 01/01/2013 foi designada Coordenadora do Serviço Local de Ponte de Lima. Desde 01/08/2024, é Coordenadora de Serviço Local de Ponte de Lima e freguesia de Barroselas, do Núcleo de Gestão do Cliente, do Centro Distrital de Viana do Castelo.
+[…]
 
 318980953

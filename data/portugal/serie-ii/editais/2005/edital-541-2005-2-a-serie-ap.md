@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Tendo também em consideração que o Clube Atlético Ouriense é uma das associ
 
 Considerando ainda que esta associação pretende realizar, ao longo dos próximos anos, investimentos de vulto na melhoria das suas instalações desportivas, incluindo a instalação de um campo relvado sintético, o que será um grande contributo para a qualificação da prática desportiva,
 
-A Câmara Municipal de Ourém, representada pelo seu presidente, David Pereira Catarino, adiante designada por primeiro outorgante e o Clube Atlético Ouriense, representado por José Luís Barrento Ferreira e adiante designado por segundo outorgante, celebram entre si o presente Contrato-Programa que se regerá pelas cláusulas seguintes:
+A Câmara Municipal de Ourém, representada pelo seu presidente, David Pereira Catarino, adiante designada por primeiro outorgante e o Clube Atlético Ouriense, representado por [nome] e adiante designado por segundo outorgante, celebram entre si o presente Contrato-Programa que se regerá pelas cláusulas seguintes:
 
 CLÁUSULA I
 
@@ -138,9 +140,9 @@ CLÁUSULA IV
 
 Regime de comparticipações
 
-O primeiro outorgante obriga-se a transferir para a conta n.º 0033 0000 45294631994 05 junto do Millennium-BCP - Banco Comercial Português, até aos dias do mapa anexo (anexo II) valor correspondente à prestação a liquidar pelo segundo outorgante, durante vinte trimestres, isto é, até ao dia 1 de Maio de 2010.
+O primeiro outorgante obriga-se a transferir para a conta n.º [número] junto do Millennium-BCP - Banco Comercial Português, até aos dias do mapa anexo (anexo II) valor correspondente à prestação a liquidar pelo segundo outorgante, durante vinte trimestres, isto é, até ao dia 1 de Maio de 2010.
 
-O segundo outorgante emitirá ordem de transferência irrevogável, a partir de conta n.º 0033 0000 45294631994 05 junto do Millennium-BCP - Banco Comercial Português, a favor do mesmo banco, para liquidação das prestações correspondentes à operação de crédito contratada para apoio aos investimentos referidos.
+O segundo outorgante emitirá ordem de transferência irrevogável, a partir de conta n.º [número] junto do Millennium-BCP - Banco Comercial Português, a favor do mesmo banco, para liquidação das prestações correspondentes à operação de crédito contratada para apoio aos investimentos referidos.
 
 O segundo outorgante obriga-se a manter a conta referida no número um da cláusula IV exclusivamente para os movimentos respeitantes ao presente contrato-programa.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 2115/2010
 
 Por ter saído com inexactidão o despacho n.º 13209/2010, publicado no Diário da República, 2.ª série, n.º 158, de 16 de Agosto de 2010, adita-se o seguinte parágrafo ao texto anteriormente publicado:
 
-O vice-presidente Professor Armando António Pereira Teles Fortes poderá subdelegar, total ou parcialmente, a competência ora delegada.
+O vice-presidente Professor [nome] poderá subdelegar, total ou parcialmente, a competência ora delegada.
 
 13 de Outubro de 2010. - O Presidente, José Carlos Lourenço Quadrado.
 

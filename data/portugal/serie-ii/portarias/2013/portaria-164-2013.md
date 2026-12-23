@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Portaria n.º 164/2013
 
-A paisagem rural da Europa nos séculos XII e XIII foi marcada pela proliferação das domus fortis, e a região do Entre-Douro-e-Minho não constituiu exceção. A monumental Torre de Penegate foi excecionalmente autorizada por D. Dinis em 1322, e erguida por Mem Rodrigues de Vasconcelos, alcaide-mor do Castelo de Guimarães e companheiro de armas do rei, possivelmente sobre uma primitiva torre românica ou proto-românica da qual não restam vestígios aparentes, e junto da qual passava a antiga estrada medieval, de origem romana, ligando Braga a Valença.
+A paisagem rural da Europa nos séculos XII e XIII foi marcada pela proliferação das domus fortis, e a região do Entre-Douro-e-Minho não constituiu exceção. A monumental Torre de Penegate foi excecionalmente autorizada por [nome] em 1322, e erguida por [nome], alcaide-mor do Castelo de Guimarães e companheiro de armas do rei, possivelmente sobre uma primitiva torre românica ou proto-românica da qual não restam vestígios aparentes, e junto da qual passava a antiga estrada medieval, de origem romana, ligando Braga a Valença.
 
 Em posição dominante sobre o vasto território circundante, e assente num afloramento de difícil acesso, a torre quatrocentista de Penegate destaca-se pela sua inacessibilidade e caráter ostensivamente militar, muito embora tratando-se de arquitetura residencial. A própria estrutura em aparelho de granito, com porta principal situada muito acima do solo, escasso fenestramento e coroamento ameado, evoca a função defensiva.
 

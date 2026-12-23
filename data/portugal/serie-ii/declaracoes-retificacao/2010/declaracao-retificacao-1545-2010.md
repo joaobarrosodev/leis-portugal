@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Rectificação do despacho n.º 9033/2010, de 26 de Maio
 
-Por ter sido publicado com inexactidão o despacho n.º 9033/2010, no Diário da República, 2.ª série, n.º 102, de 26 de Maio de 2010, rectifica-se que onde se lê «Nos termos do ponto 5, do artigo 21.º, do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, e em conformidade com a alínea b), do ponto 1, do artigo 2.º do [Despacho n.º 9745/2009](https://diariodarepublica.pt/dr/detalhe/despacho/9745-2009-1232481), de 8 de Abril, nomeio subdirector, o professor titular, Dino Augusto Ferreira Rasga, adjuntos a professora titular, Nubélia Fortunato Coelho Faria, Professor Paulo Miguel Mamede Neves e Professora Emília Maria Ferreira de Oliveira, com efeitos a 6 de Julho de 2009.» deve ler-se «Nos termos do n.º 5 do artigo 21.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, e em conformidade com a alínea b) do n.º 1 do artigo 2.º do despacho n.º 9745/2009, de 8 de Abril, nomeio subdirector o professor titular Dino Augusto Ferreira Rasga, adjuntos a professora titular Nubélia Fortunato Coelho Faria e o professor Paulo Miguel Mamede Neves, com efeitos a 6 de Julho de 2009.».
+Por ter sido publicado com inexactidão o despacho n.º 9033/2010, no Diário da República, 2.ª série, n.º 102, de 26 de Maio de 2010, rectifica-se que onde se lê «Nos termos do ponto 5, do artigo 21.º, do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, e em conformidade com a alínea b), do ponto 1, do artigo 2.º do [Despacho n.º 9745/2009](https://diariodarepublica.pt/dr/detalhe/despacho/9745-2009-1232481), de 8 de Abril, nomeio subdirector, o professor titular, [nome], adjuntos a professora titular, [nome], Professor [nome], com efeitos a 6 de Julho de 2009.» deve ler-se «Nos termos do n.º 5 do artigo 21.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, e em conformidade com a alínea b) do n.º 1 do artigo 2.º do despacho n.º 9745/2009, de 8 de Abril, nomeio subdirector o professor titular [nome], adjuntos a professora titular [nome] e o professor [nome], com efeitos a 6 de Julho de 2009.».
 
 23 de Julho de 2010. - O Director, Luís António Sousa Pinto dos Santos.
 

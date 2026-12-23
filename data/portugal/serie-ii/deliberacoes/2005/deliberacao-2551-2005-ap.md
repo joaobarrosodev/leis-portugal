@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,25 +86,25 @@ validation:
 
 Deliberação n.º 2551/2005 - AP. - Por deliberação do conselho de administração de 27 de Abril de 2005:
 
-Carlos Manuel Brandão Flores, chefe de serviço de psiquiatria - nomeado director do departamento de ambulatório;
+[nome], chefe de serviço de psiquiatria - nomeado director do departamento de ambulatório;
 
-Mário Jorge Aguiar Peixoto Coentro, chefe de serviço de psiquiatria - nomeado director do departamento dos meios complementares de diagnóstico e terapêutica;
+[nome], chefe de serviço de psiquiatria - nomeado director do departamento dos meios complementares de diagnóstico e terapêutica;
 
-Raul Guimarães Lopes, chefe de serviço de psiquiatria - nomeado director do departamento de internamento;
+[nome], chefe de serviço de psiquiatria - nomeado director do departamento de internamento;
 
-Henrique Ramos Pereira, chefe de serviço de psiquiatria - nomeado director do serviço de Matosinhos;
+[nome], chefe de serviço de psiquiatria - nomeado director do serviço de Matosinhos;
 
-Joaquim da Silva Ramos, chefe de serviço de psiquiatria - nomeado director do serviço de reabilitação psicossocial;
+[nome], chefe de serviço de psiquiatria - nomeado director do serviço de reabilitação psicossocial;
 
-Luís Manuel Cardoso Ferreira, chefe de serviço de psiquiatria - nomeado director do serviço Póvoa de Varzim-Vila do Conde;
+[nome], chefe de serviço de psiquiatria - nomeado director do serviço Póvoa de Varzim-Vila do Conde;
 
-Manuel Miguel Bartillotti Martins de Matos, chefe de serviço de psiquiatria - nomeado director do serviço de Santo Tirso-Trofa;
+[nome], chefe de serviço de psiquiatria - nomeado director do serviço de Santo Tirso-Trofa;
 
-Maria Helena Rocha Ribeiro da Silva, chefe de serviço de psiquiatria - nomeada directora do serviço Porto;
+[nome], chefe de serviço de psiquiatria - nomeada directora do serviço Porto;
 
-Marieta Kuski Vaz Osório Leão Rosas, assistente hospitalar graduada de psiquiatria - nomeada directora do serviço de intervenção intensiva;
+[nome], assistente hospitalar graduada de psiquiatria - nomeada directora do serviço de intervenção intensiva;
 
-Teresa Maria Madureira Salgado Rodrigues, assistente hospitalar graduada de psiquiatria - nomeada directora do serviço de psicogeriatria.
+[nome], assistente hospitalar graduada de psiquiatria - nomeada directora do serviço de psicogeriatria.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

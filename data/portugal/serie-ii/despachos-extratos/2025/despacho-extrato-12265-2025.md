@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista 258/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Samara Heloise Pereiara da Costa | 03/12/1992 |
-| Alexia Santos Guidini | 19/02/1995 |
-| Larissa da Silva Rodrigues | 09/09/1991 |
-| Carlos Henrique da Silva | 14/08/1993 |
-| Romeu Oliveira dos Santos | 10/04/1977 |
-| Raphael Junio Silva Braga | 16/08/1991 |
-| Darlan Emerson Monteiro dos Santos | 26/01/1989 |
-| Maria Joeline Lopes Ferreira | 24/07/1990 |
-| Marcella Treyce Elias da Silva | 20/11/1987 |
-| Anderson Henrique Barbosa Alves | 13/05/1989 |
-| Alinne Lays Belarmina de Sales Santos | 11/04/1999 |
-| Guylherme Kelvyn dos Santos | 01/05/1995 |
-| Melissa Santos Scotti | 02/08/1998 |
-| Fabíola dos Santos Rodrigues | 20/06/1995 |
-| Maraisa Medeiros de Sousa Ramos | 26/04/1985 |
-| Ana Luisa Mariano Prolungatti | 05/05/1992 |
-| Alex Lee Araruna Mesquita | 18/09/1976 |
-| Johnny David Ribeiro Nicacio | 23/05/1989 |
-| Claudirene de Camargos | 24/10/1979 |
-| Silvio de Oliveira Lira | 11/05/1986 |
-| robson ferreira maciel | 04/03/1970 |
-| Euller Samuel Ramos da Silva | 09/04/1998 |
-| Helena Miucha Palhano da Rosa | 29/03/1980 |
-| Natália Pereira Oliveira | 24/02/1999 |
-| Geisiane Cristina de Souza Ferreira | 13/08/1981 |
-| Clarice Louzado de Souza | 01/11/1969 |
-| Kennedy Arcanjo de Souza Ferreira | 29/12/2000 |
-| Felipe da Silva Salles | 08/04/1993 |
-| Maria Neuzani da Silva | 01/06/1968 |
-| Wellington da Silva Carmo | 19/07/1991 |
-| Luis Fernando Francisco da Silva | 06/02/1991 |
-| Filipe dos Santos Sousa | 12/10/1990 |
-| Cynthia Plácido da Costa Gonçalves | 04/08/1989 |
-| Petr Tsupal Tenorio Gomes | 18/02/1999 |
-| Felipe Gomes Pereira | 06/04/1994 |
-| Flavia Paim de Sousa Dourado | 30/04/1996 |
-| Ivna Blasque Combat | 17/07/1980 |
-| Thais Ricoy Leite Silva | 08/09/1983 |
-| Alex Graciano Maciel | 13/03/1985 |
-| Lucas Silva Oliveira | 25/03/1999 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| robson ferreira maciel | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 10 de outubro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -165,7 +167,7 @@ Sendo que, a 01 de março de 2024, apesar de não ter entrado dentro do prazo pr
 
 Na reunião do Executivo Municipal de 08 de abril de 2024 a proposta foi retirada por unanimidade, com o intuito de incorporar um novo artigo que cria uma Comissão de Acompanhamento sugerida pelo Sindicato CENA.STE.
 
-Ainda neste âmbito, no dia 11 de abril de 2024, fora do prazo da consulta pública, recebemos uma comunicação via e-mail do Senhor Geert Thyssen. Sucede que, as propostas de alteração apresentadas não foram incorporadas na proposta, por já terem sido alvo de análise e ponderação.
+Ainda neste âmbito, no dia 11 de abril de 2024, fora do prazo da consulta pública, recebemos uma comunicação via e-mail do Senhor [nome]. Sucede que, as propostas de alteração apresentadas não foram incorporadas na proposta, por já terem sido alvo de análise e ponderação.
 
 Por fim, e após a proposta ter sido novamente retirada na reunião de Executivo Municipal de 6 de maio, no dia 14 de maio de 2024, o Partido Socialista remeteu, via e-mail, uma sugestão para o artigo referente à Comissão de Acompanhamento, que foi parcialmente aceite.
 
@@ -303,7 +305,7 @@ b) Na Praça de D. João I;
 
 c) No Largo Amor de Perdição;
 
-d) No passeio em frente ao Jardim do Palácio de Cristal;
+d) No passeio em frente ao Jardim do [nome];
 
 e) Nos passeios com paragens de veículos de transportes pesados de passageiros, na área de dez metros para cada lado da paragem.
 
@@ -478,7 +480,7 @@ Número máximo de animadores por topónimo:
 
 (v) Rua de Cedofeita e Rua de Miguel Bombarda - 2 (dois)
 
-(vi) Rua de Sampaio Bruno 1 - (um)
+(vi) Rua [morada] - (um)
 
 (vii) Rua de Santa Catarina - 3 (três)
 
@@ -666,7 +668,7 @@ b) Na Praça de D. João I;
 
 c) No Largo Amor de Perdição;
 
-d) No passeio em frente ao Jardim do Palácio de Cristal;
+d) No passeio em frente ao Jardim do [nome];
 
 e) Nos passeios com paragens de veículos de transportes pesados de passageiros, na área de dez metros para cada lado da paragem.
 
@@ -879,7 +881,7 @@ Número máximo de animadores por topónimo:
 
 (v) Rua de Cedofeita e Rua de Miguel Bombarda - 2 (dois)
 
-(vi) Rua de Sampaio Bruno 1 - (um)
+(vi) Rua [morada] - (um)
 
 (vii) Rua de Santa Catarina - 3 (três)
 

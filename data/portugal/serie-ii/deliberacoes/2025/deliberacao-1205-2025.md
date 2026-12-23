@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +93,9 @@ Homologação da lista de classificação final dos candidatos ao procedimento c
 
 Torna-se público que, por deliberação do Conselho de Administração da Unidade Local de Saúde Almada Seixal, E. P. E. de 02/09/2025, foi homologada a lista de classificação final dos candidatos ao procedimento concursal comum para provimento de um lugar de assistente graduado sénior de cirurgia geral da carreira médica e especial médica, aberto [Aviso n.º 14972/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/14972-2025-921436665) no Diário da República n.º 114, 2.ª série de 16/06/2025, tendo os candidatos ficado assim ordenados:
 
-1.º Nuno Manuel Duarte Carvalho - 15,72 valores (quinze valores e setenta e duas centésimas).
+1.º [nome] - 15,72 valores (quinze valores e setenta e duas centésimas).
 
-2.º Paulo Fernando Lopes Alves - 13,66 (treze valores e sessenta e seis centésimas).
+2.º [nome] - 13,66 (treze valores e sessenta e seis centésimas).
 
 15/09/2025. - O Presidente do Conselho de Administração, Pedro Correia Azevedo.
 

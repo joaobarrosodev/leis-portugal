@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Portaria n.º 1159/2000 (2.ª série). - Manda o chefe do Estado-Maior do Exército que o oficial em seguida mencionado tenha a situação que a seguir lhe vai indicada:
 
-CAP QTS (NIM 01218566) Alberto Rui Branco de Oliveira Neves - passagem à situação de reserva, nos termos da alínea c) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 5 de Fevereiro de 2000, e ficando com a remuneração mensal de 414 679$00. Conta 38 anos e 9 meses de serviço, nos termos do artigo 45.º do EMFAR.
+CAP QTS (NIM [número]) [nome] - passagem à situação de reserva, nos termos da alínea c) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 5 de Fevereiro de 2000, e ficando com a remuneração mensal de 414 679$00. Conta 38 anos e 9 meses de serviço, nos termos do artigo 45.º do EMFAR.
 
 20 de Junho de 2000. - Pelo Chefe do Estado-Maior do Exército, por delegação, o Ajudante-General, José Pedro da Cruz, tenente-general.

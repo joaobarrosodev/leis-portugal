@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Deliberação n.º 410/2006
 
-Deliberação n.º 410/2006. - A firma Stada Arzneimittel, A. G., titular da autorização de introdução no mercado (AIM) dos medicamentos:
+Deliberação n.º 410/2006. - A firma [nome], A. G., titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
-Fluconazol Ciclum, 50 mg, cápsulas, concedida em 28 de Dezembro de 2002, consubstanciada na autorização com os registos n.os 4249983, 4250080, 4250189, 4250288, 4250387, 4250486, 4250585, 4250684, 4250783, 4250882, 4250981, 4251088, 4251187, 4251286 e 4251385;
+[nome], 50 mg, cápsulas, concedida em 28 de Dezembro de 2002, consubstanciada na autorização com os registos n.os [número], 4250080, 4250189, 4250288, 4250387, 4250486, 4250585, 4250684, 4250783, 4250882, 4250981, 4251088, 4251187, 4251286 e [número];
 
-Fluconazol Ciclum, 100 mg, cápsulas, concedida em 28 de Dezembro de 2002, consubstanciada na autorização com os registos n.os 4251484, 4251583, 4251682, 4251781, 4251880, 4251989, 4252086, 4252185, 4252284, 4252383, 4252482, 4252581, 4252680, 4252789 e 4252888;
+[nome], 100 mg, cápsulas, concedida em 28 de Dezembro de 2002, consubstanciada na autorização com os registos n.os [número], 4251583, 4251682, 4251781, 4251880, 4251989, 4252086, 4252185, 4252284, 4252383, 4252482, 4252581, 4252680, 4252789 e [número];
 
-Fluconazol Ciclum, 150 mg, cápsulas, concedida em 28 de Dezembro de 2002, consubstanciada na autorização com os registos n.os 4255287, 4255386, 4255485, 4255584, 4255683, 4255782, 4255881, 4255980, 4256087, 4256186, 4256285, 4256384, 4256483, 4256582 e 4256681;
+[nome], 150 mg, cápsulas, concedida em 28 de Dezembro de 2002, consubstanciada na autorização com os registos n.os [número], 4255386, 4255485, 4255584, 4255683, 4255782, 4255881, 4255980, 4256087, 4256186, 4256285, 4256384, 4256483, 4256582 e [número];
 
-Fluconazol Ciclum, 200 mg, cápsulas, concedida em 28 de Dezembro de 2002, consubstanciada na autorização com os registos n.os 4252987, 4253084, 4253183, 4253282, 4253381, 4253480, 4253589, 4253688, 4253787, 4253886, 4253985, 4254082, 4254181, 4254280 e 4254389;
+[nome], 200 mg, cápsulas, concedida em 28 de Dezembro de 2002, consubstanciada na autorização com os registos n.os [número], 4253084, 4253183, 4253282, 4253381, 4253480, 4253589, 4253688, 4253787, 4253886, 4253985, 4254082, 4254181, 4254280 e 4254389;
 
 requereu ao INFARMED a revogação dos mesmos, conforme ofícios de 23 de Janeiro de 2006.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,47 +91,47 @@ Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, 
 
 «Vogais:
 
-Doutor Vasco Manuel Araújo Peixoto de Freitas, professor catedrático da Faculdade de Engenharia da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Engenharia da Universidade do Porto.
 
-Doutor Vítor Carlos Trindade Abrantes Almeida, professor catedrático da Faculdade de Engenharia da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Engenharia da Universidade do Porto.
 
-Doutor Fernando António Baptista Branco, professor catedrático do Instituto Superior Técnico.
+Doutor [nome], professor catedrático do Instituto Superior Técnico.
 
-Doutor Jorge Manuel Caliço Lopes de Brito, professor catedrático do Instituto Superior Técnico.
+Doutor [nome], professor catedrático do Instituto Superior Técnico.
 
-Doutor Fernando Manuel Anjos Henriques, professor catedrático da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Universidade Nova de Lisboa.
 
-Doutor Luís Miguel da Cruz Simões, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor Luís Joaquim Leal Lemos, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor Luís Alberto Proença Simões da Silva, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor João Luís Mendes Pedrosa de Lima, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
 
 deve ler-se:
 
 «Vogais:
 
-Doutor Vasco Manuel Araújo Peixoto de Freitas, professor catedrático da Faculdade de Engenharia da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Engenharia da Universidade do Porto.
 
-Doutor Vítor Carlos Trindade Abrantes Almeida, professor catedrático da Faculdade de Engenharia da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Engenharia da Universidade do Porto.
 
-Doutor Fernando António Baptista Branco, professor catedrático do Instituto Superior Técnico.
+Doutor [nome], professor catedrático do Instituto Superior Técnico.
 
-Doutor Jorge Manuel Caliço Lopes de Brito, professor catedrático do Instituto Superior Técnico.
+Doutor [nome], professor catedrático do Instituto Superior Técnico.
 
-Doutor Fernando Manuel Anjos Henriques, professor catedrático da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Universidade Nova de Lisboa.
 
-Doutor Luís Miguel da Cruz Simões, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor Luís Joaquim Leal Lemos, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor Luís Alberto Proença Simões da Silva, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor António José Barreto Tadeu, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor João Luís Mendes Pedrosa de Lima, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
 
 6 de Outubro de 2009. - O Reitor, Fernando Seabra Santos.
 

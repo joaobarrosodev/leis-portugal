@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,36 +142,4 @@ Nos termos dos n.os 1 e 3 do artigo 5.º dos Estatutos da Navegação Aérea de 
 
 ## ANEXO — Nota curricular de Teresa Maria da Silva Gomes
 
-1 - Dados pessoais:
-
-Nome: Teresa Maria da Silva Gomes;
-
-Ano de nascimento: 1949.
-
-2 - Formação académica:
-
-Licenciatura em Finanças pelo Instituto Superior de Ciências Económicas e Financeiras.
-
-3 - Funções anteriores:
-
-Diretora Administrativa e Financeira - Navegação Aérea de Portugal - NAV Portugal, E. P. E. (desde 1999);
-
-Chefe do Projeto de Instalação da Navegação Aérea de Portugal - NAV Portugal, E. P. (1998-1999);
-
-Responsável pela Divisão de Taxas e Estudos Económicos - ANA, Aeroportos de Portugal, S. A. (1993-1998);
-
-Técnica responsável pelo Serviço de Taxas e Rotas - ANA, E. P. (1980-1993);
-
-Responsável pelo Serviço de Política de Preços da ANA, E. P. (1978-1979);
-
-Técnica na Direção-Geral de Preços e na Direção-Geral do Comércio Interno - Ministério da Economia (1974-1977);
-
-Técnica da Direção Financeira - CINORTE, Cimentos Norte (1973-1974).
-
-4 - Outras atividades:
-
-Representante de Portugal no EUROCONTROL: participa no Comité Alargado para Taxas de Rota;
-
-Desde 1978 participa em fóruns de trabalho da ICAO e do EUROCONTROL, bem como em reuniões de organizações representativas como a IATA, ATA, IACA, ERA, EBAA, IAOPA.
-
-13432012
+[…]

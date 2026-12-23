@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182135294:por
 title: Portaria n.º 462/2022
 short_title: null
-summary: Louvor e concessão da Medalha de Serviços Distintos, de grau prata, à primeiro-tenente Rita Carvalho Spínola da Silveira
-  Ramos
+summary: Louvor e concessão da Medalha de Serviços Distintos, de grau prata, à primeiro-tenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,19 +88,19 @@ validation:
 
 # Portaria n.º 462/2022
 
-Louvo a 22908 primeiro-tenente Rita Carvalho Spínola da Silveira Ramos pela forma extraordinariamente competente, dedicada e eficiente como desempenhou as exigentes funções de ajudante-de-campo do Ministro da Defesa Nacional.
+Louvo a [número] primeiro-tenente [nome] pela forma extraordinariamente competente, dedicada e eficiente como desempenhou as exigentes funções de ajudante-de-campo do Ministro da Defesa Nacional.
 
-A primeiro-tenente Rita Ramos demonstrou um digno espírito de missão, caracterizado por competência e profissionalismo, permanente disponibilidade e elevado espírito de cooperação. No exercício das suas funções desenvolveu uma valiosa e muito eficiente ação na preparação, acompanhamento, execução e apoio às múltiplas deslocações, participação em cerimónias e demais atividades oficiais, incluindo no exigente contexto da Presidência Portuguesa do Conselho da União Europeia.
+A primeiro-tenente [nome] demonstrou um digno espírito de missão, caracterizado por competência e profissionalismo, permanente disponibilidade e elevado espírito de cooperação. No exercício das suas funções desenvolveu uma valiosa e muito eficiente ação na preparação, acompanhamento, execução e apoio às múltiplas deslocações, participação em cerimónias e demais atividades oficiais, incluindo no exigente contexto da Presidência Portuguesa do Conselho da União Europeia.
 
-Durante a sua comissão, a primeiro-tenente Ramos sempre demonstrou vontade de bem servir, tendo desenvolvido um intenso esforço de preparação individual, revelando permanente iniciativa e uma atitude de inexcedível empenho, grande dedicação, capacidade e tenacidade na resolução dos problemas emergentes.
+Durante a sua comissão, a primeiro-tenente [nome] sempre demonstrou vontade de bem servir, tendo desenvolvido um intenso esforço de preparação individual, revelando permanente iniciativa e uma atitude de inexcedível empenho, grande dedicação, capacidade e tenacidade na resolução dos problemas emergentes.
 
-Mercê do seu dinamismo, espírito de sacrifício e abnegação, a primeiro-tenente Rita Ramos soube sempre desenvolver as tarefas que lhe foram cometidas e estabelecer a ligação entre o meu Gabinete e os Gabinetes do Secretário de Estado Adjunto e da Defesa Nacional e da Secretária de Estado de Recursos Humanos e Antigos Combatentes, bem como com todas as entidades e organizações com as quais foram desenvolvidos os mais variados contactos, assegurando uma permanente disponibilidade e prontidão, revelando-se uma excelente colaboradora e de trato sempre afável.
+Mercê do seu dinamismo, espírito de sacrifício e abnegação, a primeiro-tenente [nome] soube sempre desenvolver as tarefas que lhe foram cometidas e estabelecer a ligação entre o meu Gabinete e os Gabinetes do Secretário de Estado Adjunto e da Defesa Nacional e da Secretária de Estado de Recursos Humanos e Antigos Combatentes, bem como com todas as entidades e organizações com as quais foram desenvolvidos os mais variados contactos, assegurando uma permanente disponibilidade e prontidão, revelando-se uma excelente colaboradora e de trato sempre afável.
 
-Do carácter da primeiro-tenente Rita Ramos destacam-se ainda as suas altas qualidades sociais e morais, exemplar correção e brio, pautando a sua ação pela prática continuada de valores como a lealdade, a simplicidade e a frontalidade, tendo desempenhado as suas funções de forma segura, coerente e de acordo com as determinações superiores.
+Do carácter da primeiro-tenente [nome] destacam-se ainda as suas altas qualidades sociais e morais, exemplar correção e brio, pautando a sua ação pela prática continuada de valores como a lealdade, a simplicidade e a frontalidade, tendo desempenhado as suas funções de forma segura, coerente e de acordo com as determinações superiores.
 
-Pelas razões enunciadas, expresso o meu público reconhecimento à primeiro-tenente Rita Ramos pela sua dedicação, elevada competência técnico-profissional, sendo que os serviços por si prestados devem ser considerados como extraordinários, relevantes e distintos, dos quais resultou honra e lustre para a Defesa Nacional.
+Pelas razões enunciadas, expresso o meu público reconhecimento à primeiro-tenente [nome] pela sua dedicação, elevada competência técnico-profissional, sendo que os serviços por si prestados devem ser considerados como extraordinários, relevantes e distintos, dos quais resultou honra e lustre para a Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no artigo 13.º e na alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, grau prata, à 22908 primeiro-tenente Rita Carvalho Spínola da Silveira Ramos.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no artigo 13.º e na alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, grau prata, à [número] primeiro-tenente [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

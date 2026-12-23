@@ -4,7 +4,7 @@ id: pt:dre:1243061:por
 title: Regulamento n.º 197/2007
 short_title: null
 summary: Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso no Ensino Superior da Escola Superior de
-  Educação Jean Piaget/Arcozelo
+  Educação [nome]/Arcozelo
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,13 +105,13 @@ validation:
 
 # Regulamento n.º 197/2007
 
-Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso no Ensino Superior da Escola Superior de Educação Jean Piaget/Arcozelo
+Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso no Ensino Superior da Escola Superior de Educação [nome]/Arcozelo
 
-Nos termos da Portaria n.º 401/2007, de 5 de Abril, que publicita o Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso no Ensino Superior, a Escola Superior de Educação Jean Piaget/Arcozelo, através do seu órgão legal e estatutariamente competente, aprova o Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso, nos termos e de acordo com o artigo 10.º da Portaria n.º 401/2007, de 5 de Abril, aprovado em reunião de direcção em 25 de Junho de 2007 e homologado em 27 de Junho de 2007 pelo conselho pedagógico.
+Nos termos da Portaria n.º 401/2007, de 5 de Abril, que publicita o Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso no Ensino Superior, a Escola Superior de Educação [nome]/Arcozelo, através do seu órgão legal e estatutariamente competente, aprova o Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso, nos termos e de acordo com o artigo 10.º da Portaria n.º 401/2007, de 5 de Abril, aprovado em reunião de direcção em 25 de Junho de 2007 e homologado em 27 de Junho de 2007 pelo conselho pedagógico.
 
 O presente Regulamento passa a ter a redacção em anexo.
 
-29 de Junho de 2007. - O Responsável, Luís Manuel Cardoso.
+29 de Junho de 2007. - O Responsável, [nome].
 
 ###### Artigo 1.º — Objecto
 

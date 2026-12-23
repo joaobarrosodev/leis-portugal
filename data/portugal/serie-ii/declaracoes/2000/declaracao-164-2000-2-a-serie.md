@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 164/2000 (2.ª série)
 
-Declaração n.º 164/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 10 de Maio de 2000, a pedido da ECAN/MARN - Mercado Abastecedor da Região do Noroeste, S. A., com sede na Avenida da Liberdade, 1, cidade de Braga, declarou a utilidade pública da expropriação de seis prédios sitos em Trezeste, freguesia de Celeirós, município de Braga, pertencentes a Baltazar Ferreira Barbosa da Cruz, assinalados na planta anexa, os quais têm na matriz e no registo predial os número indicados no quadro inserto na mesma planta.
+Declaração n.º 164/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 10 de Maio de 2000, a pedido da ECAN/MARN - Mercado Abastecedor da Região do Noroeste, S. A., com sede na Avenida da Liberdade, 1, cidade de Braga, declarou a utilidade pública da expropriação de seis prédios sitos em Trezeste, freguesia de Celeirós, município de Braga, pertencentes a [nome], assinalados na planta anexa, os quais têm na matriz e no registo predial os número indicados no quadro inserto na mesma planta.
 
 Os terrenos destinam-se à construção do mercado abastecedor da Região do Noroeste.
 

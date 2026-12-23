@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -485,7 +487,7 @@ Com a entrada em vigor deste regulamento ficam revogados todos os regulamentos d
 
 O presente regulamento foi aprovado em Assembleia de Freguesias n da União de Freguesias de Leiria Pousos arreira e Cortes, em sessão de 22 de dezembro de 2025.
 
-22 de dezembro de 2025. - O Presidente Manuel Rodrigues Faria.
+22 de dezembro de 2025. - O Presidente [nome].
 
 ## ANEXO I — Tabela de Taxas e Licenças
 
@@ -591,10 +593,10 @@ Cedência de Instalações
 | Pavilhão Municipal do Lis |  |  |
 | Pavilhão Gimnodesportivo para particulares | 1 hora | 25,00 € |
 | Pavilhões Gimnodesportivos para associações | 1 hora | 15,00 € |
-| Pavilhão Desportivo e Municipal da Correia Mateus |  |  |
+| Pavilhão Desportivo e Municipal da [nome] |  |  |
 | Pavilhão Gimnodesportivo para particulares | 1 hora | 25,00 € |
 | Pavilhões Gimnodesportivos para associações | 1 hora | 15,00 € |
-| Pavilhões - Protocolo Escola Dr. Correia Mateus | 1 hora | 12,26 € |
+| Pavilhões - Protocolo Escola Dr. Correia [nome] | 1 hora | 12,26 € |
 | Casas Velório |  |  |
 | Utilização da casa velório p/dia | 60,00 € |  |
 

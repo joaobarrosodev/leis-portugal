@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ validation:
 
 Considerando que o Serviço de Estrangeiros e Fronteiras (SEF) tem como missão assegurar e controlar a circulação de pessoas nas fronteiras; a permanência e atividades de estrangeiros em território nacional; estudar, promover, coordenar e executar as medidas e ações relacionadas com aquelas atividades e com os movimentos migratórios; bem como, enquanto órgão de polícia criminal, atuar, nos termos da lei processual penal, sob a direção e em dependência funcional da autoridade judiciária competente, realizando as ações determinadas e os atos delegados pela referida autoridade;
 
-Considerando que o SEF pretende proceder à aquisição de serviços para o desenvolvimento e implementação de alterações Recast e NextGen no sistema nacional SIS II (NSIS), para o cumprimento das responsabilidades assumidas pelo SEF no contexto internacional no projeto SISII Recast NextGen e para a correta identificação dos problemas e verificação de novos requisitos;
+Considerando que o SEF pretende proceder à aquisição de serviços para o desenvolvimento e implementação de alterações Recast e NextGen no sistema nacional SIS II (NSIS), para o cumprimento das responsabilidades assumidas pelo SEF no contexto internacional no projeto [nome] e para a correta identificação dos problemas e verificação de novos requisitos;
 
 Considerando que esta necessidade se enquadra nos projetos PT/2020/FSI/617-SISRecats, PT/2019/FSI/452-EES e na Componente 19 do Plano de Recuperação e Resiliência (PRR), todos financiados a 100 % por fundos europeus;
 

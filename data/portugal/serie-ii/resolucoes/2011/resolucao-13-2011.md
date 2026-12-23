@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,41 +130,41 @@ Nos termos das alíneas d) e e) do artigo 199.º da Constituição, o Conselho d
 
 1 - Exonerar os governadores civis de:
 
-a) Aveiro, José Barbosa Mota;
+a) Aveiro, [nome];
 
-b) Beja, major-general Manuel Soares Monge;
+b) Beja, major-general [nome];
 
-c) Braga, licenciado Fernando Ribeiro Moniz;
+c) Braga, licenciado [nome];
 
-d) Bragança, Jorge Manuel Nogueiro Gomes;
+d) Bragança, [nome];
 
-e) Castelo Branco, licenciada Maria Alzira de Lima Rodrigues Serrasqueiro;
+e) Castelo Branco, licenciada [nome];
 
-f) Coimbra, licenciado Henrique José Lopes Fernandes;
+f) Coimbra, licenciado [nome];
 
-g) Évora, licenciada Fernanda de Sousa Gonçalves Carvalho Ramos;
+g) Évora, licenciada [nome];
 
-h) Faro, tenente-coronel de cavalaria da GNR Carlos Jorge dos Santos Silva Gomes;
+h) Faro, tenente-coronel de cavalaria da GNR [nome];
 
-i) Guarda, licenciado António José Santinho Pacheco;
+i) Guarda, licenciado [nome];
 
-j) Leiria, Prof. Doutor José Humberto Paiva de Carvalho;
+j) Leiria, Prof. [nome];
 
-l) Lisboa, licenciado António Bento da Silva Galamba;
+l) Lisboa, licenciado [nome];
 
-m) Portalegre, Jaime da Conceição Cordas Estorninho;
+m) Portalegre, [nome];
 
-n) Porto, licenciado António Fernando Rebelo Moreira;
+n) Porto, licenciado [nome];
 
-o) Santarém, licenciada Sónia Isabel Fernandes Sanfona Cruz Mendes;
+o) Santarém, licenciada [nome];
 
-p) Setúbal, licenciado Manuel Luís Macaísta Malheiros;
+p) Setúbal, licenciado [nome];
 
-q) Viana do Castelo, licenciado José Joaquim Pita Guerreiro;
+q) Viana do Castelo, licenciado [nome];
 
-r) Vila Real, licenciado Alexandre António Alves Chaves;
+r) Vila Real, licenciado [nome];
 
-s) Viseu, licenciada Mónica Patrícia Pinto da Costa.
+s) Viseu, licenciada [nome].
 
 2 - Determinar que até à redistribuição legal das funções cometidas aos Governos Civis, os respectivos secretários asseguram o exercício das respectivas competências.
 

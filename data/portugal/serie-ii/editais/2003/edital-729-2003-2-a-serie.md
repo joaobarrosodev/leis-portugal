@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,14 +84,14 @@ validation:
 
 # Edital n.º 729/2003 (2.ª série)
 
-Edital n.º 729/2003 (2.ª série). - O conselho científico na reunião da sua comissão coordenadora de 8 de Maio de 2003 aprovou o seguinte júri para apreciar o pedido de equivalência ao grau de mestre em Economia, apresentado pelo licenciado Jorge Miguel Cardoso Ribeiro de Jesus:
+Edital n.º 729/2003 (2.ª série). - O conselho científico na reunião da sua comissão coordenadora de 8 de Maio de 2003 aprovou o seguinte júri para apreciar o pedido de equivalência ao grau de mestre em Economia, apresentado pelo licenciado [nome]:
 
-Presidente - Doutor José Martins Barata, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Presidente - Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutora Leonida Amaral Tomás Correia, professora auxiliar da Universidade de Trás-os-Montes e Alto Douro.
+[nome], professora auxiliar da Universidade de Trás-os-Montes e Alto Douro.
 
-Doutora Margarida Paula Calado Neca Vieira de Abreu, professora auxiliar do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutora [nome], professora auxiliar do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
 14 de Maio de 2003. - O Presidente do Conselho Científico, (Assinatura ilegível.)

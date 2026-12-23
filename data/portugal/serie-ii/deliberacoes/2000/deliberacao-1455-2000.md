@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1455/2000. - Por deliberação de 26 de Outubro de 2000 do conselho directivo:
 
-Jorge Orlando Duarte Vouga, motorista de ligeiros do quadro de pessoal da ARS de Lisboa e Vale do Tejo, Sub-Região de Saúde de Lisboa - nomeado motorista de ligeiros do Instituto de Gestão Financeira da Segurança Social, precedendo concurso de provimento, ficando posicionado no escalão 2, índice 142, considerando-se exonerado do lugar anterior a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], motorista de ligeiros do quadro de pessoal da ARS de Lisboa e Vale do Tejo, Sub-Região de Saúde de Lisboa - nomeado motorista de ligeiros do Instituto de Gestão Financeira da Segurança Social, precedendo concurso de provimento, ficando posicionado no escalão 2, índice 142, considerando-se exonerado do lugar anterior a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-3 de Novembro de 2000. - O Assessor do Conselho Directivo, Rui Corrêa de Mello.
+3 de Novembro de 2000. - O Assessor do Conselho Directivo, [nome].

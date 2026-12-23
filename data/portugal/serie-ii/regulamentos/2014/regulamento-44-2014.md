@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:916979:por
 title: Regulamento n.º 44/2014
 short_title: null
-summary: Aprova os Regulamentos de Estatuto Disciplinar do Estudante da Escola Superior de Enfermagem Dr. José Timóteo Montalvão
-  Machado
+summary: Aprova os Regulamentos de Estatuto Disciplinar do Estudante da Escola Superior de Enfermagem Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,19 +94,19 @@ validation:
 
 # Regulamento n.º 44/2014
 
-Regulamento de estatuto disciplinar do estudante da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado
+Regulamento de estatuto disciplinar do estudante da Escola Superior de Enfermagem Dr. [nome]
 
 Despacho da Presidente do Conselho de Direção n.º 10 A/2013
 
-Aprova os Regulamentos: De estatuto disciplinar do estudante da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado
+Aprova os Regulamentos: De estatuto disciplinar do estudante da Escola Superior de Enfermagem Dr. [nome]
 
-No uso da competência que me é reconhecida na alínea g) do artigo 3.º competências da ESEDJTMM dos Estatutos da Escola, e ouvido Conselho Técnico Científico, aprovo os Regulamento do Estatuto disciplinar do estudante da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado.
+No uso da competência que me é reconhecida na alínea g) do artigo 3.º competências da ESEDJTMM dos Estatutos da Escola, e ouvido Conselho Técnico Científico, aprovo os Regulamento do Estatuto disciplinar do estudante da Escola Superior de Enfermagem Dr. [nome].
 
 O regulamento fica apenso a este despacho dele fazendo parte integrante.
 
 ###### Artigo 1.º — Objeto e âmbito
 
-1 - O presente regulamento visa definir o regime de aplicação do estatuto disciplinar do estudante da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado (ESEDJTMM).
+1 - O presente regulamento visa definir o regime de aplicação do estatuto disciplinar do estudante da Escola Superior de Enfermagem Dr. [nome] (ESEDJTMM).
 
 2 - Aplica-se a todos os estudantes da ESEDJTMM e ainda aos que, tendo suspendido ou cessado a matrícula, tenham cometido infrações naquela qualidade.
 

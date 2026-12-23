@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E.P.E., de 05/06/2008:
 
-Joaquim Fernando Fontes Lebre - nomeado chefe de serviço de ortopedia, em regime de trabalho de tempo completo, 2.º escalão/índice 185, com efeitos a 05/06/208.
+[nome] - nomeado chefe de serviço de ortopedia, em regime de trabalho de tempo completo, 2.º escalão/índice 185, com efeitos a 05/06/208.
 
-Rolando Manuel Bezerra de Freitas - nomeado chefe de serviço de ortopedia, em regime de trabalho de tempo completo, 1.º escalão/índice 175, com efeitos a 05/06/2008.
+[nome] - nomeado chefe de serviço de ortopedia, em regime de trabalho de tempo completo, 1.º escalão/índice 175, com efeitos a 05/06/2008.
 
 12 de Junho de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

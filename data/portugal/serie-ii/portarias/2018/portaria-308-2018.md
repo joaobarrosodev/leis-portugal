@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Considerando que
 
 a) O Instituto Português do Mar e da Atmosfera, I. P., é o laboratório de Estado que tem por missão promover e coordenar a investigação científica, o desenvolvimento tecnológico, a inovação e a prestação de serviços nos domínios do mar e da atmosfera, assegurando a implementação das estratégias e políticas nacionais nas suas áreas de atuação, contribuindo para o desenvolvimento económico e social, sendo investido nas funções de autoridade nacional nos domínios da meteorologia, meteorologia aeronáutica, do clima, da sismologia e do geomagnetismo;
 
-b) O Instituto Português do Mar e da Atmosfera, I. P. (IPMA, I. P.), assumiu o compromisso internacional com a EUMETSAT (European Organisation for the Exploitation of Meteorologica Satellites), no âmbito do projeto Land-SAF (o Land-SAF/CDOP-3), constituído por um consórcio de 10 instituições europeias, liderado pelo IPMA I. P., e formalmente aprovada pelo 85.º Conselho da EUMETSAT em junho 2016;
+b) O Instituto Português do Mar e da Atmosfera, I. P. (IPMA, I. P.), assumiu o compromisso internacional com a EUMETSAT (European Organisation for the Exploitation of [nome]), no âmbito do projeto Land-SAF (o Land-SAF/CDOP-3), constituído por um consórcio de 10 instituições europeias, liderado pelo IPMA I. P., e formalmente aprovada pelo 85.º Conselho da EUMETSAT em junho 2016;
 
 c) Neste âmbito foi estabelecido que o IPMA I. P. tem a responsabilidade de subcontratar uma empresa de engenharia de sistemas para o desenvolvimento do Land-SAF/CDOP-3, revelando-se fundamental iniciar um procedimento que permita apoiar o desenvolvimento das cadeias de processamento para a próxima geração de satélites da EUMETSAT (Meteosat Third Generation e EPS Second Generation), bem como para a atualização do serviço web associado ao projeto;
 

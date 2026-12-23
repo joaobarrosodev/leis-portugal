@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:202571332:por
 title: Regulamento n.º 1016/2022
 short_title: null
-summary: Regulamento Municipal de Utilização da Horta Comunitária
+summary: Regulamento Municipal de Utilização da [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ validation:
 
 # Regulamento n.º 1016/2022
 
-Regulamento Municipal de Utilização da Horta Comunitária
+Regulamento Municipal de Utilização da [nome]
 
-Ricardo Manuel da Silva Fernandes, Presidente da Câmara Municipal de Bombarral, ao abrigo das disposições conjugadas da alínea t) do n.º 1 do artigo 35.º e do artigo 56.º, ambos do Regime Jurídico da Autarquias Locais aprovado em anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e do artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, torna público que, por deliberação da Assembleia Municipal de Bombarral, tomada na sua Sessão de 24 de junho de 2022, sob proposta da Câmara Municipal de Bombarral, foi aprovado o Regulamento Municipal de Utilização da Horta Comunitária, o qual entra em vigor no primeiro dia útil após a sua publicação no Diário da República.
+Ricardo Manuel da Silva Fernandes, Presidente da Câmara Municipal de Bombarral, ao abrigo das disposições conjugadas da alínea t) do n.º 1 do artigo 35.º e do artigo 56.º, ambos do Regime Jurídico da Autarquias Locais aprovado em anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e do artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, torna público que, por deliberação da Assembleia Municipal de Bombarral, tomada na sua Sessão de 24 de junho de 2022, sob proposta da Câmara Municipal de Bombarral, foi aprovado o Regulamento Municipal de Utilização da [nome], o qual entra em vigor no primeiro dia útil após a sua publicação no Diário da República.
 
 29 de junho de 2022. - O Presidente da Câmara Municipal do Bombarral, Ricardo Manuel da Silva Fernandes.
 
@@ -112,7 +114,7 @@ O desenvolvimento da atividade agrícola de subsistência, através da horticult
 
 O projeto das Hortas Comunitárias do Bombarral tem como principal objetivo a disponibilização de talhões de terreno a cidadãos do município, em especial aos mais carenciados, para que desta forma seja incentivada a produção dos seus próprios produtos agrícolas de forma sustentável, promovendo não só hábitos alimentares mais saudáveis, bem como o respeito pelo meio ambiente, utilizando técnicas de agricultura biológica na produção dos seus alimentos.
 
-Outros dos objetivos da Horta Comunitária do Bombarral encontra-se no auxilio das famílias com dificuldades económicas, disponibilizando a estas os talhões gratuitamente, mediante candidatura efetuada ao Município.
+Outros dos objetivos da [nome] encontra-se no auxilio das famílias com dificuldades económicas, disponibilizando a estas os talhões gratuitamente, mediante candidatura efetuada ao Município.
 
 A implantação das Hortas Comunitárias vem também promover a valorização de espaços, propriedade do Município, que se encontram sem utilização, e que apresentam potencial de cultivo, ou que onde outrora se praticava agricultura.
 
@@ -124,17 +126,17 @@ Assim, ao abrigo do disposto nos artigos 112.º e 241.º da Constituição da Re
 
 ###### Artigo 1.º — Objeto
 
-1 - O Regulamento aqui elaborado visa definir as regras de atribuição, participação e funcionamento da Horta Comunitária do Município do Bombarral.
+1 - O Regulamento aqui elaborado visa definir as regras de atribuição, participação e funcionamento da [nome] do Município do Bombarral.
 
 2 - O projeto da Hortas Comunitária, consiste na atribuição de talhões, propriedade do Município do Bombarral, para o cultivo de produtos hortícolas de modo sustentável.
 
 ###### Artigo 2.º — Âmbito e Aplicação
 
-O regulamento previsto aplica-se a todos os utilizadores da Horta Comunitária do concelho do Bombarral.
+O regulamento previsto aplica-se a todos os utilizadores da [nome] do concelho do Bombarral.
 
 ###### Artigo 3.º — Objetivos
 
-1 - Os principais objetivos a atingir com o desenvolvimento da Horta Comunitária no concelho do Bombarral são:
+1 - Os principais objetivos a atingir com o desenvolvimento da [nome] no concelho do Bombarral são:
 
 a) Contribuir para a subsistência alimentar das famílias;
 
@@ -162,7 +164,7 @@ k) Incentivar a requalificação ambiental de terrenos municipais abandonados, s
 
 ###### Artigo 4.º — Definições
 
-No âmbito da Horta Comunitária do Município do Bombarral entende-se por:
+No âmbito da [nome] do Município do Bombarral entende-se por:
 
 a) Agricultura Biológica - sistema de cultivo agrícola que não usa produtos de síntese química, tais como, fertilizantes e pesticidas sintéticos, nem a organismos geneticamente modificados (OGM), respeitando o ambiente e a biodiversidade;
 
@@ -172,7 +174,7 @@ c) Economia Comum - situação de pessoas que vivam em comunhão de mesa e habit
 
 d) Horta - Espaço composto por talhões destinados à prática agrícola de acordo com os princípios da agricultura biológica/tradicional equipados com pontos de rega, zonas de compostagem, casa abrigo para arrumação dos utensílios agrícolas e área de lazer, cuja utilização será disponibilizada nos termos do presente Regulamento;
 
-e) Horta Comunitária - espaço de cultivo usado por grupos de pessoas, em conjunto ou em talhões distintos numa mesma área, que partilhem infraestruturas e equipamentos públicos. Nestes espaços é praticada a agricultura biológica/tradicional e um dos seus principais objetivos é a promoção das relações entre os cidadãos;
+e) [nome] - espaço de cultivo usado por grupos de pessoas, em conjunto ou em talhões distintos numa mesma área, que partilhem infraestruturas e equipamentos públicos. Nestes espaços é praticada a agricultura biológica/tradicional e um dos seus principais objetivos é a promoção das relações entre os cidadãos;
 
 f) Talhão - Terreno demarcado fisicamente para o cultivo de hortícolas;
 
@@ -182,7 +184,7 @@ h) Utilizador - Pessoa que cultiva e mantém produtivo o talhão disponibilizado
 
 ###### Artigo 5.º — Localização
 
-1 - A Horta Comunitária do Município do Bombarral está localizada na Rua Arlindo de Carvalho, junto ao Centro de Saúde do Bombarral, numa área de intervenção total de cerca de 4.116 m2, perfazendo dois lotes de aproximadamente 1.800 m2 e 2.316 m2 respetivamente, de acordo com a planta apresentada no anexo I.
+1 - A [nome] do Município do Bombarral está localizada na Rua Arlindo de Carvalho, junto ao Centro de Saúde do Bombarral, numa área de intervenção total de cerca de 4.116 m2, perfazendo dois lotes de aproximadamente 1.800 m2 e 2.316 m2 respetivamente, de acordo com a planta apresentada no anexo I.
 
 2 - O lote 1 é composto por:
 
@@ -196,7 +198,7 @@ d) 1 compostor;
 
 3 - A composição do lote 2 será determinada de acordo com a necessidade.
 
-4 - Sempre que a Câmara Municipal do Bombarral o entenda, poderá vir a alargar o número e a localização da Horta Comunitária.
+4 - Sempre que a Câmara Municipal do Bombarral o entenda, poderá vir a alargar o número e a localização da [nome].
 
 ###### Artigo 6.º — Organização
 
@@ -222,7 +224,7 @@ c) Áreas de passagem que permitam a circulação dos utilizadores e materiais n
 
 1 - As candidaturas deverão ser apresentadas dentro de um período estipulado pelos Serviços Municipais, publicitado no site da Câmara e nas redes sociais.
 
-2 - Quaisquer munícipes poderão candidatar-se para a atribuição de talhões na Horta Comunitária, desde que, sejam residentes e recenseados no concelho do Bombarral há mais de dois anos e pretendam usufruir de um talhão para cultivo agrícola biológico e tradicional de bens alimentares, destinadas a consumo próprio.
+2 - Quaisquer munícipes poderão candidatar-se para a atribuição de talhões na [nome], desde que, sejam residentes e recenseados no concelho do Bombarral há mais de dois anos e pretendam usufruir de um talhão para cultivo agrícola biológico e tradicional de bens alimentares, destinadas a consumo próprio.
 
 3 - Não serão aceites as candidaturas que sejam apresentadas por interessados que:
 
@@ -248,7 +250,7 @@ c) Sejam proprietários, possuidores, detentores, arrendatários, usufrutuários
 
 ###### Artigo 9.º — Critérios de atribuição dos talhões
 
-1 - Às candidaturas de participação na Horta Comunitária por parte de indivíduos ou de agregados familiares carenciados, nos termos da alínea a) do n.º 1 do artigo 6.º, será dada prioridade às que reunirem o maior número dos requisitos seguidamente apresentados:
+1 - Às candidaturas de participação na [nome] por parte de indivíduos ou de agregados familiares carenciados, nos termos da alínea a) do n.º 1 do artigo 6.º, será dada prioridade às que reunirem o maior número dos requisitos seguidamente apresentados:
 
 a) Comprovativo de inscrição no Centro de Emprego (IEFP) como desempregado;
 
@@ -268,7 +270,7 @@ e) Se encontre à frente na ordem de inscrição;
 
 1 - A utilização dos talhões é gratuita.
 
-2 - A utilização dos talhões no âmbito da Horta Comunitária implica a aceitação do presente Regulamento de Utilização e a assinatura do Acordo de Utilização (Anexo II).
+2 - A utilização dos talhões no âmbito da [nome] implica a aceitação do presente Regulamento de Utilização e a assinatura do Acordo de Utilização (Anexo II).
 
 3 - O Acordo de Utilização é celebrado entre o utilizador e a Câmara Municipal.
 
@@ -298,7 +300,7 @@ a) Iniciar o cultivo do talhão no prazo máximo de 30 dias após a assinatura d
 
 b) Zelar pela salubridade, segurança e bom uso do espaço e equipamento de utilização individual e comum;
 
-c) Assumir responsabilidade sobre acidentes pessoais ou provocados a terceiros, no âmbito da utilização da Horta Comunitária e dentro dos limites da lei;
+c) Assumir responsabilidade sobre acidentes pessoais ou provocados a terceiros, no âmbito da utilização da [nome] e dentro dos limites da lei;
 
 d) Utilizar apenas técnicas de produtos de horticultura sustentável/biológica e não utilizar produtos químicos como herbicidas, pesticidas, entre outros;
 
@@ -342,7 +344,7 @@ b) Utilizar os recursos, pontos de água, pontos de compostagem, infraestruturas
 
 c) Aceder ao talhão e nele permanecer, de acordo com o estipulado no Acordo de Utilização;
 
-d) Ser ouvido sobre todas as ações, previstas para a Horta Comunitária e ou com elas relacionadas.
+d) Ser ouvido sobre todas as ações, previstas para a [nome] e ou com elas relacionadas.
 
 ###### Artigo 13.º — Cessação da utilização e restituição do talhão
 
@@ -364,7 +366,7 @@ d) Ser ouvido sobre todas as ações, previstas para a Horta Comunitária e ou c
 
 ###### Artigo 14.º — Regulamento de utilização
 
-A participação dos utilizadores na Horta Comunitária implica a aceitação de o cumprimento do articulado constante no presente documento e a assinatura de Acordo de Utilização.
+A participação dos utilizadores na [nome] implica a aceitação de o cumprimento do articulado constante no presente documento e a assinatura de Acordo de Utilização.
 
 ###### Artigo 15.º — Cumprimento
 
@@ -374,7 +376,7 @@ A participação dos utilizadores na Horta Comunitária implica a aceitação de
 
 ###### Artigo 16.º — Responsabilidade
 
-A Câmara Municipal do Bombarral não será responsabilizada por quaisquer acidentes pessoais ou provocados a terceiros, prejuízos ou danos sofridos pelos utilizadores, independentemente das causas, sejam furto, roubo, ato de vandalismo, intempérie ou outras, que ocorram na Horta Comunitária do Município do Bombarral.
+A Câmara Municipal do Bombarral não será responsabilizada por quaisquer acidentes pessoais ou provocados a terceiros, prejuízos ou danos sofridos pelos utilizadores, independentemente das causas, sejam furto, roubo, ato de vandalismo, intempérie ou outras, que ocorram na [nome] do Município do Bombarral.
 
 ### CAPÍTULO IV — Disposições finais
 

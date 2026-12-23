@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Deliberação n.º 1704/2001 - AP. - Por deliberação do conselho de administra
 
 Nomeados adjuntos do director clínico, em regime de comissão de serviço, pelo prazo de três anos, com efeitos a partir de 1 de Setembro de 2001, para as áreas de actuação que a seguir se indicam:
 
-Carlos José Ramos de Sousa Moniz, chefe de serviço de ortopedia - serviço de urgência;
+[nome], chefe de serviço de ortopedia - serviço de urgência;
 
-Carlos Alberto Antunes Ribeiro, assistente graduado de ortopedia - bloco operatório;
+[nome], assistente graduado de ortopedia - bloco operatório;
 
-Francisco Osório Trindade da Cunha, assistente de ortopedia - consulta externa.
+[nome], assistente de ortopedia - consulta externa.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

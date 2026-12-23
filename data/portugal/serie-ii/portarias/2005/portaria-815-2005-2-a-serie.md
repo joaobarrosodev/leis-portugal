@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Portaria n.º 815/2005 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por diuturnidade, ao posto de subtenente as seguintes aspirantes da classe de técnicos navais em regime de contrato:
 
-9100904, ASPOF TN RC Ana Lúcia Higino Paulino.
+[número], ASPOF TN RC [nome].
 
-9102104, ASPOF TN RC Margareth Djamila Nunes Ribeiro.
+[número], ASPOF TN RC [nome].
 
 Estas oficiais satisfazem as condições gerais de promoção fixadas e previstas no artigo 299.º, conjugado com o artigo 56.º, e as condições especiais de promoção fixadas no artigo 305.º do mencionado Estatuto, a contar de 9 de Julho de 2005, data a partir da qual se lhes conta a respectiva antiguidade e lhes é devido o vencimento do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto.
 
-Estas oficiais, uma vez promovidas e tal como vão ordenadas, deverão ser colocadas na lista de antiguidade do seu posto e classe à esquerda do 9102203, subtenente da classe de técnicos navais em regime de contrato António Guerreiro Pacheco.
+Estas oficiais, uma vez promovidas e tal como vão ordenadas, deverão ser colocadas na lista de antiguidade do seu posto e classe à esquerda do [número], subtenente da classe de técnicos navais em regime de contrato [nome].
 
 11 de Agosto de 2005. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

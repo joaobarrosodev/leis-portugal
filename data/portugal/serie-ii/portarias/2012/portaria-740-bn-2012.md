@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 740-BN/2012
 
-A casa da Quinta do Lapuz foi mandada edificar em 1504 por Diogo Pereira de Sampaio, tendo sido totalmente reedificada no século XVII. Da estrutura original subsiste uma janela de mainel, testemunho importante da introdução do Manuelino na bacia do Mondego.
+A casa da Quinta do Lapuz foi mandada edificar em 1504 por [nome], tendo sido totalmente reedificada no século XVII. Da estrutura original subsiste uma janela de mainel, testemunho importante da introdução do Manuelino na bacia do Mondego.
 
 A casa seiscentista, que integra harmoniosamente a janela na fachada principal, é constituída por três corpos, apresentando uma estrutura maneirista, de linhas depuradas rodeada por um jardim.
 

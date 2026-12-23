@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ na parte dos métodos de selecção - avaliação curricular - [...]Avaliação 
 
 na parte de composição do Júri - [...] Concursos D:
 
-Presidente - Eng.º José Manuel Pires, Director Municipal de Ambiente e Serviços Ambientais;
+Presidente - Eng.º [nome], Director Municipal de Ambiente e Serviços Ambientais;
 
-Vogais efectivos - Eng.ª Fernanda Maria de Sousa Machado, Departamento de Ambiente, [...] e Dr.ª Sónia Andrea Xavier, Técnica Superior. [...]
+Vogais efectivos - Eng.ª [nome], Departamento de Ambiente, [...] e Dr.ª [nome], Técnica Superior. [...]
 
 Deverá ler-se, respectivamente:
 
@@ -108,9 +110,9 @@ Deverá ler-se, respectivamente:
 
 [...] Concurso D:
 
-Presidente - Eng.º José Manuel Pires, Director Municipal de Ambiente e Serviços Ambientais;
+Presidente - Eng.º [nome], Director Municipal de Ambiente e Serviços Ambientais;
 
-Vogais efectivos - Eng.ª Fernanda Maria de Sousa Machado, Directora do Departamento de Ambiente, [...] e Eng.ª Sónia Andrea Xavier, Técnica Superior. [...]
+Vogais efectivos - Eng.ª [nome], Directora do Departamento de Ambiente, [...] e Eng.ª [nome], Técnica Superior. [...]
 
 6 de Maio de 2009. - O Presidente da Câmara, Guilherme Manuel Lopes Pinto.
 

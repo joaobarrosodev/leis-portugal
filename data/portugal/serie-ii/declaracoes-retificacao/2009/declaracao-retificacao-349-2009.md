@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3571398:por
 title: Declaração de Rectificação n.º 349/2009
 short_title: null
-summary: Rectificação da validade do contrato do equiparado a professor-adjunto Bétina Baére de Faria Campos Neves
+summary: Rectificação da validade do contrato do equiparado a professor-adjunto [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 349/2009
 
-Por ter saído com inexactidão a publicação do contrato (extracto) n.º 27231/2007, de Bétina Baére de Faria Campos Neves, publicado na página 34328 do DR, 2.ª série, n.º 229, de 2007.11.28, rectifica-se que onde se lê «e validade até 2009/09/09» deve ler-se «e validade até 2008/09/09».
+Por ter saído com inexactidão a publicação do contrato (extracto) n.º 27231/2007, de [nome], publicado na página [número] do DR, 2.ª série, n.º 229, de 2007.11.28, rectifica-se que onde se lê «e validade até 2009/09/09» deve ler-se «e validade até 2008/09/09».
 
 27 de Janeiro de 2009. - O Vice-Presidente, José Freitas Santos.

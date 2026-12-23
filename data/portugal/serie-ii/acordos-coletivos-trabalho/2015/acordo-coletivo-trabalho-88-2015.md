@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ O Presidente da Câmara Municipal, Eng. Rui Jorge Cordeiro Gonçalves Santos;
 
 e
 
-SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado pelo Secretário-geral, Sr. José Joaquim Abraão e Vice-Secretário-Geral Sr. Fernando Gonçalves Fraga, na qualidade de mandatários.
+SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado pelo Secretário-geral, Sr. [nome]. [nome], na qualidade de mandatários.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -477,9 +479,9 @@ Pela Associação Sindical:
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e Entidades com Fins Públicos
 
-José Joaquim Abraão, Secretário-Geral, na qualidade de mandatário
+[nome], Secretário-Geral, na qualidade de mandatário
 
-Fernando Gonçalves Fraga, Vice-Secretário-Geral, na qualidade de mandatário
+[nome], Vice-Secretário-Geral, na qualidade de mandatário
 
 Depositado em 8 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 90/2015, a fls. 46 do Livro n.º 1.
 

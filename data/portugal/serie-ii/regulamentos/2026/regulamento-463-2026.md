@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -163,7 +165,7 @@ A entrega do Prémio ao autor galardoado ocorrerá numa cerimónia pública a de
 
 ###### Artigo 8.º — Forma de Apresentação a concurso
 
-1 - A obra a concurso deverá ser remetida para o seguinte email: plndiasdemelo@gmail.com, com o Assunto, no email, “Candidatura ao Prémio Literário Nacional Dias de Melo”.
+1 - A obra a concurso deverá ser remetida para o seguinte email: [número], com o Assunto, no email, “Candidatura ao Prémio Literário Nacional Dias de Melo”.
 
 2 - No email referido no ponto anterior deverá constar:
 

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,11 +99,11 @@ validation:
 
 # Regulamento n.º 931/2020
 
-Francisco Lopes de Carvalho, Presidente da Câmara Municipal de Penalva do Castelo, torna público e, para efeitos do disposto no artigo 139.º do Código do Procedimento Administrativo, o "Regulamento Municipal de Incentivo à Produção de Ovinos de Raça Bordaleira Serra da Estrela, Churra Mondegueira, Caprinos e Bovinos do concelho de Penalva do Castelo", que foi presente à reunião da Câmara Municipal de 25 de maio de 2020, aprovado em sessão da Assembleia Municipal de 25 de setembro de 2020.
+Francisco Lopes de Carvalho, Presidente da Câmara Municipal de Penalva do Castelo, torna público e, para efeitos do disposto no artigo 139.º do Código do Procedimento Administrativo, o "Regulamento Municipal de Incentivo à Produção de Ovinos de Raça Bordaleira Serra da Estrela, Churra [nome], Caprinos e Bovinos do concelho de Penalva do Castelo", que foi presente à reunião da Câmara Municipal de 25 de maio de 2020, aprovado em sessão da Assembleia Municipal de 25 de setembro de 2020.
 
 8 de outubro de 2020. - O Presidente da Câmara, Francisco Lopes de Carvalho.
 
-Regulamento Municipal de Incentivo à Produção de Ovinos de Raça Bordaleira Serra da Estrela, Churra Mondegueira, Caprinos e Bovinos do Concelho de Penalva do Castelo
+Regulamento Municipal de Incentivo à Produção de Ovinos de Raça Bordaleira Serra da Estrela, Churra [nome], Caprinos e Bovinos do Concelho de Penalva do Castelo
 
 Preâmbulo
 
@@ -123,7 +125,7 @@ Apoio à sustentabilidade da área associada à atividade pecuária, muito impor
 
 Criação de condições propícias para um maior cumprimento das regras de saúde pública e saúde animal, mas também do bem-estar dos animais e das boas condições agrícolas e ambientais;
 
-Promoção e valorização da raça ovina Bordaleira Serra da Estrela e Churra Mondegueira, autóctone da Região.
+Promoção e valorização da raça ovina Bordaleira Serra da [nome], autóctone da Região.
 
 ### CAPÍTULO I — Disposições gerais
 
@@ -165,7 +167,7 @@ d) Cumpram as condições legais necessárias ao exercício da respetiva ativida
 
 e) Tenham a sua sede fiscal e assento de lavoura no Concelho de Penalva do Castelo.
 
-2 - No que respeita ao incentivo destinado à instalação de explorações agropecuárias de gado ovino raça Bordaleira Serra da Estrela, Churra Mondegueira e ou caprino, deverá o beneficiário ainda reunir, cumulativamente, os seguintes requisitos especiais:
+2 - No que respeita ao incentivo destinado à instalação de explorações agropecuárias de gado ovino raça Bordaleira Serra da Estrela, Churra [nome] e ou caprino, deverá o beneficiário ainda reunir, cumulativamente, os seguintes requisitos especiais:
 
 a) Ter idade compreendida entre 18 e 40 anos;
 
@@ -223,9 +225,9 @@ f) Declaração de não dívida à administração fiscal e segurança social.
 
 a) O animal elegível ovino/caprino terá de ter idade igual ou superior a 12 meses, até final do ano em vigor;
 
-b) Ovina Serra da Estrela - animal aderente ao programa de conservação e melhoramento da raça, inscrito no livro genealógico da raça Ovina Bordaleira Serra da Estrela e ou Churra Mondegueira;
+b) Ovina Serra da Estrela - animal aderente ao programa de conservação e melhoramento da raça, inscrito no livro genealógico da raça Ovina Bordaleira Serra da Estrela e ou Churra [nome];
 
-6 - Para efeitos do presente Regulamento, entende-se por leite Serra da Estrela aquele que é proveniente de fêmeas ovinas da raça Bordaleira Serra da Estrela e ou Churra Mondegueira inscritas no livro genealógico da raça.
+6 - Para efeitos do presente Regulamento, entende-se por leite Serra da Estrela aquele que é proveniente de fêmeas ovinas da raça Bordaleira Serra da Estrela e ou Churra [nome] inscritas no livro genealógico da raça.
 
 7 - A Câmara Municipal de Penalva do Castelo poderá solicitar os elementos complementares que considere necessários para efeitos de admissão e de apreciação dos pedidos de apoio, os quais deverão ser fornecidos pelo candidato no prazo máximo de 10 dias úteis, sob pena de inviabilização da atribuição dos apoios.
 
@@ -241,7 +243,7 @@ a) Na atribuição de um incentivo financeiro para a instalação e comparticipa
 
 i) Incentivo financeiro de 5.000,00 (euro), para jovens agricultores primeira instalação no setor da ovinicultura - Raça Serra da Estrela e ou caprinicultura;
 
-ii) Incentivo à manutenção do efetivo pecuário reprodutor das explorações existentes, no valor de 4 (euro) por animal para ovinos da raça Bordaleira Serra da Estrela, ou Churra Mondegueira e de 2 (euro) por animal para ovinos de outras raças, caprinos e bovinos;
+ii) Incentivo à manutenção do efetivo pecuário reprodutor das explorações existentes, no valor de 4 (euro) por animal para ovinos da raça Bordaleira Serra da Estrela, ou Churra [nome] e de 2 (euro) por animal para ovinos de outras raças, caprinos e bovinos;
 
 iii) Incentivo para aumento de efetivo pecuário reprodutor de 10 (euro) por animal até ao máximo de 30 animais, 6 (euro) por animal para mais de 30 animais no que respeita a ovinos das raças referidas e bovinos.
 

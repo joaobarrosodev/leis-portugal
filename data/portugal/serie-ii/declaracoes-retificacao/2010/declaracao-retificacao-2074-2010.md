@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ Declaração de rectificação n.º 2074/2010
 
 Por ter sido publicado com inexactidão o louvor n.º 430/2010, inserto no Diário da República, 2.ª série, n.º 156, de 12 de Agosto de 2010, procede-se à rectificação. Assim, onde se lê:
 
-«No momento em que cesso as funções de Directora da Escola Secundária Dr.ª Laura Ayres, louvo publicamente os elementos do Conselho Pedagógico da ESLA, professores Maria Mestre Manuel, Gabriel António Afonso Almeida, Eduardo Jorge Gonçalves Abreu Naia, João Francisco Felizardo Viegas, Carla Marina Lopes Candeias, Graça Maria Cruz Cardoso, Carla Cristina Dias Gonçalves Neto Lopes, Helena Maria Silva Pereira, Maria da Conceição Monteiro Patrício Silva; o Psicólogo Manuel Bandeira Vera Cruz; a assistente operacional, Maria Filomena Patrício Sebastião Alfredo, e o pai, José Manuel Cruz Brás, pela competência e pelo profissionalismo com que desempenharam as funções que lhes foram confiadas.
+«No momento em que cesso as funções de Directora da Escola Secundária Dr.ª Laura Ayres, louvo publicamente os elementos do Conselho Pedagógico da ESLA, professores [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome]; o Psicólogo [nome] Vera Cruz; a assistente operacional, [nome], e o pai, [nome], pela competência e pelo profissionalismo com que desempenharam as funções que lhes foram confiadas.
 
 Pelo desempenho evidenciado, pela lealdade demonstrada e pelo contributo dado para a melhoria da imagem da escola é de inteira justiça conferir-lhes este público louvor.»
 
 deve ler-se:
 
-«No momento em que cesso as funções de directora da Escola Secundária Dr.ª Laura Ayres, louvo publicamente os elementos do conselho pedagógico da ESLA, professores Maria Mestre Manuel, Gabriel António Afonso Almeida, Eduardo Jorge Gonçalves Abreu Naia, Maria Inês Martins Oliveira Aguiar, João Francisco Felizardo Viegas, Carla Marina Lopes Candeias, Graça Maria Cruz Cardoso, Carla Cristina Dias Gonçalves Neto Lopes, Helena Maria Silva Pereira, Maria da Conceição Monteiro Patrício Silva; o psicólogo Manuel Bandeira Vera Cruz; a assistente operacional Maria Filomena Patrício Sebastião Alfredo e o pai, José Manuel Cruz Brás, pela competência e pelo profissionalismo com que desempenharam as funções que lhes foram confiadas.
+«No momento em que cesso as funções de directora da Escola Secundária Dr.ª Laura Ayres, louvo publicamente os elementos do conselho pedagógico da ESLA, professores [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome]; o psicólogo [nome] Vera Cruz; a assistente operacional [nome] e o pai, [nome], pela competência e pelo profissionalismo com que desempenharam as funções que lhes foram confiadas.
 
 Pelo desempenho evidenciado, pela lealdade demonstrada e pelo contributo dado para a melhoria da imagem da escola é de inteira justiça conferir-lhes este público louvor.»
 

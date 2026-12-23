@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -542,6 +544,6 @@ Projeto de Regulamento aprovado em Reunião de Executivo da União das Freguesia
 
 Regulamento aprovado na Sessão da Assembleia da União das Freguesias de Santo Tirso, Couto (Santa Cristina e São Miguel) e Burgães em: 18 de junho de 2020.
 
-16 de outubro de 2020 - O Presidente da União das Freguesias de Santo Tirso, Couto (Santa Cristina e São Miguel) e Burgães, Fernando Jorge Gomes da Silva.
+16 de outubro de 2020 - O Presidente da União das Freguesias de Santo Tirso, Couto (Santa Cristina e São Miguel) e Burgães, [nome].
 
 313648917

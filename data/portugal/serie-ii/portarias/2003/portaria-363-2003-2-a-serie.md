@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ validation:
 
 # Portaria n.º 363/2003 (2.ª série)
 
-Portaria n.º 363/2003 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do almirante Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, com a nova redacção dada pelo Decreto-Lei n.º 232/2202, de 2 de Setembro, nomear o capitão-tenente fuzileiro (22885) Pedro Nuno Pereira de Freitas Coroado no cargo F-CJ-521 - Assistant Plans and Policy, no estado-maior do Comando da Força de Intervenção do Atlântico (COMSTRIKFLANT), em Norfolk, Estado Unidos da América, em substituição do capitão-de-fragata fuzileiro (394277) Alberto António Ova Correia, que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Agosto de 2003. (Isenta de visto do Tribunal de Contas.)
+Portaria n.º 363/2003 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do almirante Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, com a nova redacção dada pelo Decreto-Lei n.º 232/2202, de 2 de Setembro, nomear o capitão-tenente fuzileiro ([número]) [nome] no cargo F-CJ-521 - Assistant Plans and Policy, no estado-maior do Comando da Força de Intervenção do Atlântico (COMSTRIKFLANT), em Norfolk, Estado Unidos da América, em substituição do capitão-de-fragata fuzileiro ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Agosto de 2003. (Isenta de visto do Tribunal de Contas.)
 
 11 de Março de 2003. - Pelo Ministro de Estado e da Defesa Nacional, Henrique José Praia da Rocha de Freitas, Secretário de Estado da Defesa e Antigos Combatentes. - O Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas, António Manuel de Mendonça Martins da Cruz.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1574/2001 - AP. - Por deliberação de 5 de Julho de 2001 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Cristina Maria Figueiredo Barroso da Cunha, enfermeira graduada - autorizado o regresso ao serviço após licença de longa duração, com efeitos a 1 de Agosto de 2001, para o quadro da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Valongo.
+[nome], enfermeira graduada - autorizado o regresso ao serviço após licença de longa duração, com efeitos a 1 de Agosto de 2001, para o quadro da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Valongo.
 
 3 de Agosto de 2001. - Pelo Coordenador da Sub-Região, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,12 +90,12 @@ Ratificadas as renovações dos contratos de trabalho a termo certo celebrados p
 
 Serviço de âmbito sub-regional:
 
-Olinda Rosalina Ribeiro Loureiro Lage - com início em 2 de Novembro de 2001.
+[nome] - com início em 2 de Novembro de 2001.
 
 Centro de Saúde da Foz do Douro:
 
-André Tiago Pinto Figueiredo Barbosa - com início em 16 de Outubro de 2001.
+[nome] - com início em 16 de Outubro de 2001.
 
-Maria de Fátima Penela Braga Fernandes - com início em 16 de Outubro de 2001.
+[nome] - com início em 16 de Outubro de 2001.
 
 26 de Agosto de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

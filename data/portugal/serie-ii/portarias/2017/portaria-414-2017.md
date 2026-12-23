@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 A igreja e o edifício do antigo Convento de Nossa Senhora da Penha de França resultam da reedificação parcial, concluída em finais do século XVIII, do anterior complexo seiscentista, que veio a ruir em 1755, o qual, por sua vez, já viera substituir uma pequena ermida tardoquinhentista que testemunhara o surgimento do culto lisboeta desta invocação peninsular.
 
-A austera e monumental fachada do templo contrasta com a riqueza dos elementos artísticos do interior, acessível por largo pórtico com escadaria monumental. Na nave, coberta por abóbada com pano central ornado por pintura atribuível a Pedro Alexandrino de Carvalho ou a Vieira Portuense, destacam-se a riqueza de mármores policromos, bem como os altares laterais de talha dourada e o grandioso retábulo da capela-mor; nas dependências anexas, os azulejos seiscentistas, os mármores policromos, o lavabo com espaldar marmóreo e o majestoso túmulo com arcossólio da sacristia, o acervo azulejar e de ex-votos da Sala dos Milagres, e os excelentes lambris de azulejo das salas ao nível do coro-alto e da Portaria.
+A austera e monumental fachada do templo contrasta com a riqueza dos elementos artísticos do interior, acessível por largo pórtico com escadaria monumental. Na nave, coberta por abóbada com pano central ornado por pintura atribuível a [nome] ou a [nome], destacam-se a riqueza de mármores policromos, bem como os altares laterais de talha dourada e o grandioso retábulo da capela-mor; nas dependências anexas, os azulejos seiscentistas, os mármores policromos, o lavabo com espaldar marmóreo e o majestoso túmulo com arcossólio da sacristia, o acervo azulejar e de ex-votos da Sala dos Milagres, e os excelentes lambris de azulejo das salas ao nível do coro-alto e da Portaria.
 
 As antigas dependências conventuais, com salas, corredores e escadarias revestidos por painéis de azulejos de diversas épocas, tipologias e valias artísticas, organizam-se em torno do claustro retangular, centrado por um poço cuja água, vinda da grande cisterna do convento, chegou a alimentar a zona oriental da cidade.
 

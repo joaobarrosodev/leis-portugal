@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 90/2005 (2.ª série)
 
-Portaria n.º 90/2005 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º, conjugado com a alínea a) do artigo 304.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante a oficial os cadetes da classe de técnicos superiores navais em regime de contrato 9104004, CAD TSN RC Nuno Miguel Teixeira Vendeirinho, 9103704, CAD TSN RC Ana Rita Alves Rodrigues, 9103504, CAD TSN RC Cristina Isabel Gonçalves Macedo Neves, 9103904, CAD TSN RC Patrícia Carla Pimentel Borges, 9103804, CAD TSN RC Daniel Vieira de Lemos Lino, e 9103604, CAD TSN RC Ana Filipa Viegas dos Santos, que concluíram com aproveitamento o curso de formação básica de oficiais, a contar de 17 de Dezembro de 2004, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
+Portaria n.º 90/2005 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º, conjugado com a alínea a) do artigo 304.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante a oficial os cadetes da classe de técnicos superiores navais em regime de contrato [número], CAD TSN RC [nome], [número], CAD TSN RC [nome], [número], CAD TSN RC [nome], [número], CAD TSN RC [nome], [número], CAD TSN RC [nome], e [número], CAD TSN RC [nome], que concluíram com aproveitamento o curso de formação básica de oficiais, a contar de 17 de Dezembro de 2004, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da 9102204, aspirante da classe de técnicos superiores navais em regime de contrato Vanda Maria Marau Tomé.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da [número], aspirante da classe de técnicos superiores navais em regime de contrato [nome].
 
 4 de Janeiro de 2005. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

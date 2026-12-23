@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 991/2009
 
 No número do Diário da República, a seguir indicado, deve ser considerada a seguinte rectificação:
 
-Por ter saído com inexactidão o aviso n.º 23677/2007, publicado no Diário da República, 2.ª Série, n.º 235, de 6 de Dezembro de 2007, rectifica-se que, a pág. 34873, onde se lê «Ana Maria Santos Costa Treno (...) (euro) 0.00» deve ler-se «Ana Maria Santos Costa Treno (...) (euro) 1 468,65».
+Por ter saído com inexactidão o aviso n.º 23677/2007, publicado no Diário da República, 2.ª Série, n.º 235, de 6 de Dezembro de 2007, rectifica-se que, a pág. [número], onde se lê «[nome] (...) (euro) 0.00» deve ler-se «[nome] (...) (euro) 1 468,65».
 
 30 de Março de 2009. - O Presidente do Conselho Directivo, Francisco Bandeira.
 

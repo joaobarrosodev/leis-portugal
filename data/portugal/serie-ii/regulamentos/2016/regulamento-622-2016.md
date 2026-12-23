@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -818,7 +820,7 @@ Salvo disposição expressa em contrário, os prazos constantes do presente regu
 
 ###### Artigo 44.º — Norma Revogatória
 
-São revogadas todas as disposições municipais sobre a matéria contrárias ao presente regulamento, nomeadamente o Regulamento Municipal de Publicidade e Propaganda de Moura, aprovado pelo Município de Moura em 4 de março de 1987.
+São revogadas todas as disposições municipais sobre a matéria contrárias ao presente regulamento, nomeadamente o Regulamento Municipal de Publicidade e Propaganda [nome], aprovado pelo Município de Moura em 4 de março de 1987.
 
 ###### Artigo 45.º — Entrada em vigor
 

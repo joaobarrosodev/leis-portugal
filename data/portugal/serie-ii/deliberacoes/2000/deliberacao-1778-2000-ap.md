@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1778/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 13 de Setembro de 2000:
 
-Elisabete Diogo Proença Nave Leal e Ana Cristina Veiga Sequeira, técnicas de fisioterapia de 2.ª classe em regime de contrato de trabalho a termo certo no Hospital Garcia de Orta - nomeadas técnicas de fisioterapia de 2.ª classe do quadro do Hospital de Santa Marta.
+[nome], técnicas de fisioterapia de 2.ª classe em regime de contrato de trabalho a termo certo no Hospital Garcia de Orta - nomeadas técnicas de fisioterapia de 2.ª classe do quadro do Hospital de Santa Marta.
 
-Graça do Rosário Sardinha Bento da Nave, técnica de fisioterapia de 2.ª classe em regime de contrato de trabalho a termo certo no Hospital de Santa Maria - nomeada técnica de fisioterapia de 2.ª classe do quadro do Hospital de Santa Marta.
+[nome], técnica de fisioterapia de 2.ª classe em regime de contrato de trabalho a termo certo no Hospital de Santa Maria - nomeada técnica de fisioterapia de 2.ª classe do quadro do Hospital de Santa Marta.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

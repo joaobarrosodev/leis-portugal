@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3335249:por
 title: Declaração de Rectificação n.º 1491/2009
 short_title: null
-summary: Declaração de rectificação de Isabel Maria Vaz Domingos dos Santos Laginha
+summary: Declaração de rectificação de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexactidão o [Despacho n.º 10136/2009](https://dia
 
 Onde se lê:
 
-"Isabel Maria Vaz dos Santos Laginha"
+"[nome]"
 
 deve ler-se:
 
-"Isabel Maria Vaz Domingos dos Santos Laginha".
+"[nome]".
 
 4 de Junho de 2009. - O Director-Geral, Mário Lobo.
 

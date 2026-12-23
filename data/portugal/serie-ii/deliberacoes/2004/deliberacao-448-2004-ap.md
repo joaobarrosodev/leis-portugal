@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 448/2004 - AP. - Por deliberação do conselho de administração de 5 de Janeiro de 2004:
 
-Dr.ª Andrea Haas Rosa, assistente de anestesiologia, escalão 1, índice 120, ao abrigo do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, no Hospital de Nossa Senhora do Rosário, S. A., Barreiro - nomeada, precedendo concurso, assistente de anestesiologia, escalão 1, índice 120, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de tempo completo, com efeitos desde 5 de Janeiro de 2004, tendo sido obtido confirmação de cabimento orçamental da 12.ª Delegação da Direcção-Geral do Orçamento.
+Dr.ª [nome], assistente de anestesiologia, escalão 1, índice 120, ao abrigo do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, no Hospital de Nossa Senhora do Rosário, S. A., Barreiro - nomeada, precedendo concurso, assistente de anestesiologia, escalão 1, índice 120, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de tempo completo, com efeitos desde 5 de Janeiro de 2004, tendo sido obtido confirmação de cabimento orçamental da 12.ª Delegação da Direcção-Geral do Orçamento.
 
 30 de Janeiro de 2004. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

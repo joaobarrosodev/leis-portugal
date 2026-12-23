@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ g) Autorizar o pagamento de despesas através do Fundo Fixo de Caixa, cujo valor
 
 ###### Artigo 2.º
 
-São delegadas no Vogal do Conselho de Administração, Filipe António Alves da Silva, com faculdade de subdelegação em qualquer dos restantes elementos do Conselho de Administração, as seguintes competências, no quadro das atribuições das unidades orgânicas que integram os seus pelouros:
+São delegadas no Vogal do Conselho de Administração, [nome], com faculdade de subdelegação em qualquer dos restantes elementos do Conselho de Administração, as seguintes competências, no quadro das atribuições das unidades orgânicas que integram os seus pelouros:
 
 a) Praticar todos os atos de gestão de recursos humanos, designadamente a aprovação de férias, a justificação de faltas, a autorização de deslocações em serviço, a aprovação de despesas efetuadas em representação da Empresa e a autorização de realização de despesas com deslocações e estadias em território nacional;
 
@@ -144,7 +146,7 @@ k) Decidir sobre a aprovação das listas de erros e omissões dos cadernos de e
 
 ###### Artigo 3.º
 
-1 - São delegadas no Vogal do Conselho de Administração, Montezuma Boaventura Guimarães Dumangane, com faculdade de subdelegação em qualquer dos elementos do Conselho de Administração, as seguintes competências, no quadro das atribuições das unidades orgânicas que integram os seus pelouros:
+1 - São delegadas no Vogal do Conselho de Administração, [nome], com faculdade de subdelegação em qualquer dos elementos do Conselho de Administração, as seguintes competências, no quadro das atribuições das unidades orgânicas que integram os seus pelouros:
 
 a) Praticar todos os atos de gestão de recursos humanos, designadamente a aprovação de férias, a justificação de faltas, a autorização de deslocações em serviço, a aprovação de despesas efetuadas em representação da Empresa e a autorização de realização de despesas com deslocações e estadias em território nacional;
 
@@ -168,7 +170,7 @@ i) Autorizar o pagamento de despesas através do Fundo Fixo de Caixa, cujo valor
 
 1 - Todos os atos praticados ao abrigo da presente delegação de competências serão reportados, trimestralmente, ao Conselho de Administração.
 
-2 - É revogada a delegação de competências nos vogais do Conselho de Administração, Dr. Filipe António Alves da Silva e Dr. Montezuma Boaventura Guimarães Dumangane, aprovada pelo Conselho de Administração, por deliberação de 24 de maio de 2013.
+2 - É revogada a delegação de competências nos vogais do Conselho de Administração, Dr. [nome]. [nome], aprovada pelo Conselho de Administração, por deliberação de 24 de maio de 2013.
 
 3 - A presente deliberação entra em vigor no dia seguinte ao da sua aprovação, considerando-se ratificados todos os atos praticados pelos elementos do Conselho de Administração no âmbito das competências delegadas, a partir dessa data e até à data da sua publicação no Diário da República.
 

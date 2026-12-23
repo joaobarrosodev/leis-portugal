@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 240/2000 - AP. - Por deliberação de 10 de Novembro de 1999 do conselho de administração, nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 135/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1996-405373), de 13 de Agosto, conjugado com o n.º 10 do mapa II anexo à [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 
-Nomeada, precedendo concurso interno geral de ingresso, na categoria de assistente administrativa do quadro de pessoal do Hospital de Garcia de Orta, a candidata Maria Ondina Araújo Ramos Ferraz, com efeitos a partir da data de deliberação do conselho de administração. (Isento de fiscalização prévia do Tribunal de Contas.)
+Nomeada, precedendo concurso interno geral de ingresso, na categoria de assistente administrativa do quadro de pessoal do Hospital de Garcia de Orta, a candidata [nome], com efeitos a partir da data de deliberação do conselho de administração. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 11 de Janeiro de 2000. - Pelo Conselho de Administração, (Assinatura ilegível.)

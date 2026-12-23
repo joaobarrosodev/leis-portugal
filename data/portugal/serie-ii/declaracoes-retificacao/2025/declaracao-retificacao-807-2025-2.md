@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 807/2025/2
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 130, de 9 de julho de 2025, o Despacho n.º 7716/2025, de 2 de julho, que designa o mestre Nuno Miguel Rodrigues dos Santos para exercer funções de coordenador do apoio técnico-administrativo no Gabinete do Secretário de Estado do Tesouro e das Finanças, retifica-se que onde se lê:
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 130, de 9 de julho de 2025, o Despacho n.º 7716/2025, de 2 de julho, que designa o mestre [nome] para exercer funções de coordenador do apoio técnico-administrativo no Gabinete do Secretário de Estado do Tesouro e das Finanças, retifica-se que onde se lê:
 
 «4 - Para efeitos do disposto no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, a nota curricular do designado é publicada em anexo ao presente despacho.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181459058:por
 title: Portaria n.º 427/2022
 short_title: null
-summary: Louvor e concessão da Medalha de Serviços Distintos, de grau ouro, ao Capitão-de-Fragata Ricardo Manuel Nunes dos
-  Santos Arrabaça
+summary: Louvor e concessão da Medalha de Serviços Distintos, de grau ouro, ao Capitão-de-Fragata [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,17 +88,17 @@ validation:
 
 # Portaria n.º 427/2022
 
-Louvo, por proposta do Secretário de Estado Adjunto e da Defesa Nacional, o 23188 Capitão-de-Fragata Ricardo Manuel Nunes dos Santos Arrabaça pela forma extraordinariamente competente, profissional, dedicada e eficiente como desempenha as exigentes funções de assessor militar no seu Gabinete.
+Louvo, por proposta do Secretário de Estado Adjunto e da Defesa Nacional, o [número] Capitão-de-Fragata [nome] pela forma extraordinariamente competente, profissional, dedicada e eficiente como desempenha as exigentes funções de assessor militar no seu Gabinete.
 
-Dotado de relevantes qualidades e virtudes militares, e de elevada competência profissional, o Comandante Santos Arrabaça revelou uma rápida adaptação às funções exercidas, executando-as de forma rigorosa, cuidada e ponderada, pugnando sempre pelo superior interesse nacional nas diversas tarefas em que participou.
+Dotado de relevantes qualidades e virtudes militares, e de elevada competência profissional, o Comandante [nome] revelou uma rápida adaptação às funções exercidas, executando-as de forma rigorosa, cuidada e ponderada, pugnando sempre pelo superior interesse nacional nas diversas tarefas em que participou.
 
 Os seus conhecimentos e ação têm sido decisivos no acompanhamento dos processos correntes, e nas diversas iniciativas relacionadas com a Autoridade Marítima Nacional e com a Marinha. De realçar, a sua larga experiência e conhecimentos nas vertentes organizacionais, funcionais e legais da Autoridade Marítima, bem como da Marinha, que claramente revelaram ser uma mais-valia para o exercício das suas funções de assessoria.
 
-O Comandante Santos Arrabaça demonstra exemplar correção e frontalidade, pautando a sua ação pela prática continuada de valores como a lealdade, camaradagem, disponibilidade e cordialidade, contribuindo assim sobremaneira para o bom ambiente de trabalho, e para a elevada qualidade das diversas tarefas em que está envolvido.
+O Comandante [nome] demonstra exemplar correção e frontalidade, pautando a sua ação pela prática continuada de valores como a lealdade, camaradagem, disponibilidade e cordialidade, contribuindo assim sobremaneira para o bom ambiente de trabalho, e para a elevada qualidade das diversas tarefas em que está envolvido.
 
-Pelas razões expostas, é com enorme satisfação que manifesto o meu reconhecimento público pelas qualidades e desempenho evidenciados pelo Capitão-de-Fragata Santos Arrabaça, sendo de toda a justiça considerar extraordinários, relevantes e distintíssimos os altos serviços prestados no Gabinete do Secretário de Estado Adjunto e da Defesa Nacional, tendo deles resultado honra e lustre para as Forças Armadas, para o Ministério da Defesa Nacional e para o País.
+Pelas razões expostas, é com enorme satisfação que manifesto o meu reconhecimento público pelas qualidades e desempenho evidenciados pelo Capitão-de-Fragata [nome], sendo de toda a justiça considerar extraordinários, relevantes e distintíssimos os altos serviços prestados no Gabinete do Secretário de Estado Adjunto e da Defesa Nacional, tendo deles resultado honra e lustre para as Forças Armadas, para o Ministério da Defesa Nacional e para o País.
 
-Assim, nos termos da competência que me é conferida pelo artigo 34.º, atento o disposto nos artigos 13.º e 14.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, de grau ouro, ao 23188 Capitão-de-Fragata Ricardo Manuel Nunes dos Santos Arrabaça.
+Assim, nos termos da competência que me é conferida pelo artigo 34.º, atento o disposto nos artigos 13.º e 14.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, de grau ouro, ao [número] Capitão-de-Fragata [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

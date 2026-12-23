@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Declaração de retificação do aviso de mobilidade na modalidade de mobilidade intercarreiras
 
-Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 24498/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/24498-2025-937698629), publicado no Diário da República, 2.ª série, n.º 191, de 3 de outubro de 2025, referente à mobilidade na modalidade de mobilidade intercarreiras pelo período de 18 meses da trabalhadora Marília de Jesus Agulhas Bergano, procede-se à sua retificação:
+Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 24498/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/24498-2025-937698629), publicado no Diário da República, 2.ª série, n.º 191, de 3 de outubro de 2025, referente à mobilidade na modalidade de mobilidade intercarreiras pelo período de 18 meses da trabalhadora [nome], procede-se à sua retificação:
 
 Onde se lê:
 

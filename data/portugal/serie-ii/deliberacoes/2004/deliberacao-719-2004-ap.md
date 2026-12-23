@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,46 +88,46 @@ Deliberação n.º 719/2004 - AP. - Por deliberação de 22 de Janeiro de 2004 d
 
 Centro de Saúde do Bonfim:
 
-Célia Fernandes - com início em 19 de Novembro de 2003.
+[nome] - com início em 19 de Novembro de 2003.
 
-Joana Andreia Gomes Ferreira dos Santos - com início em 10 de Dezembro de 2003.
+[nome] - com início em 10 de Dezembro de 2003.
 
-José Alberto Garcia Azevedo Alves - com início em 15 de Dezembro de 2003.
+[nome] - com início em 15 de Dezembro de 2003.
 
-Rui Manuel Pinto Fernandes - com início em 19 de Novembro de 2003.
+[nome] - com início em 19 de Novembro de 2003.
 
 Centro de Saúde da Foz do Douro:
 
-Helena Sofia Gomes Saavedra - com início em 25 de Novembro de 2003.
+[nome] - com início em 25 de Novembro de 2003.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Ana Paula Moura Pichel - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
-Helena Costa Moreira - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
-João Miguel Ferreira Dias - com início em 25 de Novembro de 2003.
+[nome] - com início em 25 de Novembro de 2003.
 
 Centro de Saúde de Marco de Canaveses:
 
-Gisela de La Salete Florindo Fernandes - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
-Graça Maria Almeida Fernandes Lameiro - com início em 8 de Dezembro de 2003.
+[nome] - com início em 8 de Dezembro de 2003.
 
-Leda Maria Ferreira Domingues - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
 Centro de Saúde de Termas de São Vicente:
 
-Ana Cristina Pinto Martins - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
-Isabel Maria Pereira Fernandes - com início em 25 de Novembro de 2003.
+[nome] - com início em 25 de Novembro de 2003.
 
-Lisa Vânia Vaz Escobar - com início em 11 de Novembro de 2003.
+Lisa [nome] - com início em 11 de Novembro de 2003.
 
-Vera Lúcia Oliveira Rodrigues - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
 Centro de Saúde da Trofa:
 
-Artur Filipe Azevedo Sá - com início em 11 de Novembro de 2003.
+[nome] - com início em 11 de Novembro de 2003.
 
 10 de Março de 2004. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

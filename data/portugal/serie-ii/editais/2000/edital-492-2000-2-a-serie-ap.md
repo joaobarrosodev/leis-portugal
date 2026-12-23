@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ Mais anuncia que, nos termos do n.º 2 do artigo 77.º, e a contar da data desta
 
 E para constar se publica este e outros de igual teor, que vão ser afixados nos lugares públicos de estilo.
 
-E eu, Armando Francisco Adriano Ribeiro, chefe da D. P., o subscrevi e assino.
+E eu, [nome], chefe da D. P., o subscrevi e assino.
 
 10 de Novembro de 2000. - O Presidente da Câmara, António José de Oliveira Fonseca.

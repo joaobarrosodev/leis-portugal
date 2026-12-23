@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Declaração de Retificação n.º 772/2026/2
 
-Por ter saído com inexatidão o [Aviso n.º 19399/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/19399-2026-1154310760) (Diário da República, 2.ª série, n.º 150, de 5 de agosto de 2026), retifica-se que a publicação referente a Ana Cristina Brito Santos Alves Martins, Auditora Verificadora, não deve ser considerada sob o título «JUSTIÇA», mas sim sob «TRIBUNAL DE CONTAS», e a publicação referente a José Fernando Cruz Pascueiro, Marinheiro, não deve ser considerada sob o título «ESTADO-MAIOR DA ARMADA», mas sim sob «DEFICIENTE DAS FORÇAS ARMADAS - ARMADA».
+Por ter saído com inexatidão o [Aviso n.º 19399/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/19399-2026-1154310760) (Diário da República, 2.ª série, n.º 150, de 5 de agosto de 2026), retifica-se que a publicação referente a [nome], Auditora Verificadora, não deve ser considerada sob o título «JUSTIÇA», mas sim sob «TRIBUNAL DE CONTAS», e a publicação referente a [nome], Marinheiro, não deve ser considerada sob o título «ESTADO-MAIOR DA ARMADA», mas sim sob «DEFICIENTE DAS FORÇAS ARMADAS - ARMADA».
 
-Retifica-se ainda que onde se lê «Filomena Lopes Codesso Dantas, Assistente Técnica» deve ler-se «Filomena Lopes Codesso Dantas, Coordenadora Técnica».
+Retifica-se ainda que onde se lê «[nome], Assistente Técnica» deve ler-se «[nome], Coordenadora Técnica».
 
 31 de agosto de 2026. - A Diretora-Adjunta, Ana Brígida Nunes.
 

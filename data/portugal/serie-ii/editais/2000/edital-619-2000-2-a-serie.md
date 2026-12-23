@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 619/2000 (2.ª série)
 
-Edital n.º 619/2000 (2.ª série). - Concurso de acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em tecnologias da saúde criados pela [Portaria n.º 505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho, para candidatos nas condições definidas no Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde, aprovado pela [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro. - A mestre Maria de Fátima Carvalho Rosado, directora da Escola Superior de Tecnologia da Saúde de Coimbra (ESTES Coimbra), tendo em conta as deliberações do conselho científico da ESTES de Coimbra, e competente aprovação de vagas por parte da tutela ministerial, faz saber que se encontra aberto concurso para acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em tecnologias da saúde dos cursos abaixo discriminados (criados pela [Portaria n.º 505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho), nos termos da [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro, que aprovou o Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde:
+Edital n.º 619/2000 (2.ª série). - Concurso de acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em tecnologias da saúde criados pela [Portaria n.º 505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho, para candidatos nas condições definidas no Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde, aprovado pela [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro. - A mestre [nome], directora da Escola Superior de Tecnologia da Saúde de Coimbra (ESTES Coimbra), tendo em conta as deliberações do conselho científico da ESTES de Coimbra, e competente aprovação de vagas por parte da tutela ministerial, faz saber que se encontra aberto concurso para acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em tecnologias da saúde dos cursos abaixo discriminados (criados pela [Portaria n.º 505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho), nos termos da [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro, que aprovou o Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde:
 
 Análises Clínicas e Saúde Pública;
 
@@ -204,33 +206,33 @@ As falsas declarações serão punidas nos termos da lei.
 
 7 - Constituição do júri:
 
-Presidente - Professor Doutor João José Pedroso de Lima.
+Presidente - Professor Doutor [nome].
 
 Vogais:
 
-Professora-adjunta Ana Cristina Tavares Paixão dos Santos Girão.
+Professora-adjunta [nome].
 
-Professora-adjunta Ana Paula Monteiro Amaral.
+Professora-adjunta [nome].
 
-Professor-adjunto António Carlos Peres Saraiva.
+Professor-adjunto [nome].
 
-Professor Delfim Manuel Loureiro Simões.
+Professor [nome].
 
-Professor-adjunto Graciano do Nascimento Nobre Paulo.
+Professor-adjunto [nome].
 
-Professor Jorge Manuel Correia Cruz.
+Professor [nome].
 
-Professor-adjunto Jorge Manuel dos Santos Conde.
+Professor-adjunto [nome].
 
-Professora Lucete Maria Ferreira Diogo.
+Professora [nome].
 
-Professor-adjunto Luís Manuel Neves da Silva Cavalheiro.
+Professor-adjunto [nome].
 
-Professora-adjunta Maria José Fernandes Morais.
+Professora-adjunta [nome].
 
-Professor-adjunto Rui Santos Cruz.
+Professor-adjunto [nome].
 
-Professor Vladimiro dos Santos Polónio.
+Professor [nome].
 
 8 - Calendário escolar:
 

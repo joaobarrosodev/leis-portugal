@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 816/2005
 
-Deliberação n.º 816/2005. - A firma Lilly Farma - Produtos Farmacêuticos, Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
+Deliberação n.º 816/2005. - A firma [nome] - Produtos Farmacêuticos, Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
 CEFRINA, pó e solvente para solução injectável 250 mg/2 ml, concedida em 15 de Janeiro de 1976, consubstanciada na autorização com o registo n.º 9436907;
 

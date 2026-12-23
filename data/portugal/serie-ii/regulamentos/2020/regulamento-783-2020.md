@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,7 +168,7 @@ b) Área dos veículos pesados de passageiros com Cais de Embarque, Zonas de Est
 
 c) Área de Parque de Veículos Ligeiros de Passageiros destinados aos Utentes.
 
-2 - As áreas do CCT da Povoa de Varzim, com exceção dos Espaços Comerciais e Escritórios, são consideradas como espaço público, pelo que, a Câmara Municipal da Póvoa de Varzim não pode garantir condições especiais de segurança ou a assunção de responsabilidades civis ou criminais que extravasem a sua competência e declina toda e qualquer responsabilidade por eventuais acidentes que se verifiquem no interior do CCT, bem como em todas as áreas anexas.
+2 - As áreas do CCT da [nome], com exceção dos Espaços Comerciais e Escritórios, são consideradas como espaço público, pelo que, a Câmara Municipal da Póvoa de Varzim não pode garantir condições especiais de segurança ou a assunção de responsabilidades civis ou criminais que extravasem a sua competência e declina toda e qualquer responsabilidade por eventuais acidentes que se verifiquem no interior do CCT, bem como em todas as áreas anexas.
 
 ###### Artigo 4.º — Competências de Gestão
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1196/2002 - AP. - Por deliberação de 23 de Abril de 2002 do conselho de administração deste Hospital:
 
-Maria Cristina Henriques Marques Simões de Oliveira, Maria Manuela Rebordão da Costa, Maria Virgínia Silva Duarte Jara Franco, Maria Fernanda dos Santos Nogueira, Maria Elisa Martins Nabais Claro, Maria Pedro Ferreira Marques da Silva Mendes, Maria Luísa Ribeiro dos Santos Rodrigues Pinto, Edite Figueiredo Quaresma Castelo, Maria José Ferreira Carreira Alves, Esmeralda Maria Peres da Costa Vieira, Cristina Maria Soares Durão Pereira, Maria Teresa de Carvalho Belfo Sousa, Ana Maria Pereira Costa Correia, Anabela Gomes da Costa Pereira Duarte, Mário Baeta da Silva, Isabel Maria Soares Durão, Maria Teresa Arsénio Dias dos Santos José, António Redondo Mendes, Maria do Rosário António Moço Chaleira, Maria Narcisa Moleira da Silva Ponte, Ana Paula Xavier Patrício Batista, Maria Rosa Brás Santos, Maria Luísa Quintas de Oliveira da Silva Lima, Maria de Lurdes da Conceição Ribeiro, Helena Maria Marques Araújo Castendo, Ana Paula da Silva Duarte Galo, Maria Isabel Rosa de Sousa Horta, Maria Manuela Filipe Rebelo, Isa Jesus Galamba Orelhas Cabano, Maria Teresa Luís Ricardo da Cunha, Célia Maria Vieira Belo da Silva, Maria Isabel Barradas Vila Boim Rodrigues Joaquim e Maria Elisabete da Fonseca Dionísio Dias - nomeados definitivamente, precedendo concurso interno de acesso misto, para a categoria de assistentes administrativos especialistas, da carreira de assistente administrativo, do quadro de pessoal do Hospital de Garcia de Orta, com efeitos à data da deliberação do conselho de administração deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - nomeados definitivamente, precedendo concurso interno de acesso misto, para a categoria de assistentes administrativos especialistas, da carreira de assistente administrativo, do quadro de pessoal do Hospital de Garcia de Orta, com efeitos à data da deliberação do conselho de administração deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 26 de Abril de 2002. - O Director, Manuel Barbosa.

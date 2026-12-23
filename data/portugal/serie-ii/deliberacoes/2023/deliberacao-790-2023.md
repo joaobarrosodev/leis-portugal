@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,7 +172,7 @@ c) Na sequência de identificação de deficiência em inspeção realizada num 
 
 11 - O veículo deve seguidamente ser submetido a inspeção determinada pelo IMT, I. P., para verificação da chapa do fabricante e da gravação do número do quadro, num CITV da categoria B, que para além do previsto no n.º 7 da presente deliberação, confirmará a realização da gravação, a conformidade do número do quadro gravado, com o constante no Certificado de Matrícula, bem como a legitimidade da entidade que realizou a gravação e dos elementos da declaração que emitiu, procedendo à emissão do correspondente Certificado de Inspeção, se existir conformidade entre todos os elementos.
 
-12 - A existência de uma nova gravação do número do quadro do veículo, é assinalada no Certificado de Matrícula do veículo, em anotações, através da inscrição «Chapa Fabric. Subst.-VIN Regrav.».
+12 - A existência de uma nova gravação do número do quadro do veículo, é assinalada no Certificado de Matrícula do veículo, em anotações, através da inscrição «Chapa Fabric. Subst.-[nome].».
 
 13 - Para efeitos do previsto nos n.os 8 e 12, os interessados submetem ao IMT, I. P. o pedido de emissão de novo Certificado de Matrícula, acompanhado da Declaração e do Certificado de Inspeção, a que se referem respetivamente os n.os 6 e 7, e 10 e 11 da presente deliberação.
 

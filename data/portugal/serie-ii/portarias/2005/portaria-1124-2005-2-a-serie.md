@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 1124/2005 (2.ª série)
 
-Portaria n.º 1124/2005 (2.ª série). - Manda o Chefe do Estado-Maior do Exército abater ao quadro permanente das Forças Armadas, nos termos da alínea d) do n.º 1 do artigo 170.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com redacção, renumeração e republicação do [Decreto-Lei n.º 197-A/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2001-571969), de 30 de Agosto, 1 SAR MAT NIM 04113093, Maria do Céu Ribeiro Nunes Alves, em virtude de a militar ter pedido autorização para concorrer e aceitar nomeação, e respectivo provimento no cargo de especialista auxiliar do quadro da Polícia Judiciária.
+Portaria n.º 1124/2005 (2.ª série). - Manda o Chefe do Estado-Maior do Exército abater ao quadro permanente das Forças Armadas, nos termos da alínea d) do n.º 1 do artigo 170.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com redacção, renumeração e republicação do [Decreto-Lei n.º 197-A/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2001-571969), de 30 de Agosto, 1 [nome] [número], [nome], em virtude de a militar ter pedido autorização para concorrer e aceitar nomeação, e respectivo provimento no cargo de especialista auxiliar do quadro da Polícia Judiciária.
 
 Deve ser considerada nesta situação desde 19 de Novembro de 2004, data a partir da qual foi nomeada definitivamente especialista auxiliar do quadro da Polícia Judiciária.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 79/2023
 
-Tendo sido publicado com inexatidão o [Aviso n.º 16684/2022](https://diariodarepublica.pt/dr/detalhe/aviso/16684-2022-200305607), no Diário da República, 2.ª série, n.º 165, de 26 de agosto de 2022, retifica-se que onde se lê «José Fernando Soeiro Quintaneira Barreto» deve ler-se «José Fernando Soeiro Quintaneiro Barreto».
+Tendo sido publicado com inexatidão o [Aviso n.º 16684/2022](https://diariodarepublica.pt/dr/detalhe/aviso/16684-2022-200305607), no Diário da República, 2.ª série, n.º 165, de 26 de agosto de 2022, retifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 23 de janeiro de 2023. - O Chefe de Divisão, Manuel Silvares Pinheiro.
 

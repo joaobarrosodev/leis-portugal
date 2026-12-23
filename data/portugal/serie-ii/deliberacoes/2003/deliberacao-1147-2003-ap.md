@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1147/2003 - AP. - Por deliberação de 24 de Julho de 2003 do conselho de administração da Administração Regional de Saúde do Centro, por subdelegação:
 
-Maria Helena Garcia de Brojo Silva Paranhos, técnica superior principal - integrada, após licença sem vencimento de longa duração, em lugar a extinguir quando vagar do quadro da Administração Regional de Saúde do Centro/Sub-Região de Saúde de Coimbra, constante da [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, publicado em Diário da República, 1.ª série-B, n.º 302, de 31 de Dezembro de 1996, com colocação no Centro de Saúde de Norton de Matos. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica superior principal - integrada, após licença sem vencimento de longa duração, em lugar a extinguir quando vagar do quadro da Administração Regional de Saúde do Centro/Sub-Região de Saúde de Coimbra, constante da [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, publicado em Diário da República, 1.ª série-B, n.º 302, de 31 de Dezembro de 1996, com colocação no Centro de Saúde de Norton de Matos. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 6 de Agosto de 2003. - O Coordenador, Fernando José Lopes de Almeida.

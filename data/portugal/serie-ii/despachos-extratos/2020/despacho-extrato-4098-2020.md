@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:131058336:por
 title: Despacho (extrato) n.º 4098/2020
 short_title: null
-summary: A licenciada Maria Eugénia Nobre Gamboa é exonerada do cargo de assessora do Grupo Parlamentar do Partido Social
-  Democrata
+summary: A licenciada [nome] é exonerada do cargo de assessora do Grupo Parlamentar do Partido Social Democrata
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -99,4 +100,4 @@ validation:
 
 Nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, por despacho de 5 de março de 2020, do Vice-Presidente do Grupo Parlamentar do Partido Social Democrata, é exonerada do cargo de assessora no Grupo Parlamentar do Partido Social Democrata:
 
-Licenciada Maria Eugénia Nobre Gamboa, com efeitos a 9 de março de 2020.
+Licenciada [nome], com efeitos a 9 de março de 2020.

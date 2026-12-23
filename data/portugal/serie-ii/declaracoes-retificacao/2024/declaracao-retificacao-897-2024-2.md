@@ -4,7 +4,7 @@ id: pt:dre:893765873:por
 title: Declaração de Retificação n.º 897/2024/2
 short_title: null
 summary: Declara sem efeito a publicação do Aviso n.º 11991/2024/2, de 6 de junho, referente à cessação da relação jurídica
-  de emprego público por motivo de aposentação do assistente operacional Francisco Manuel Cavaca da Silva.
+  de emprego público por motivo de aposentação do assistente operacional [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1278/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 7 de Junho de 2001:
 
-António José Horta Oliveira, chefe de serviço de cirurgia geral, João Manuel Meruje Dias, assistente graduado de ortopedia, Carlos Alberto Leocádio Daniel e Carlos Alberto de Oliveira Casimiro, ambos assistentes de cirurgia geral, todos do quadro de pessoal deste Hospital - nomeados chefes de equipa, com efeitos a partir de 18 de Junho de 2001. (Isento de visto do Tribunal de Contas.)
+[nome], chefe de serviço de cirurgia geral, [nome], assistente graduado de ortopedia, [nome], ambos assistentes de cirurgia geral, todos do quadro de pessoal deste Hospital - nomeados chefes de equipa, com efeitos a partir de 18 de Junho de 2001. (Isento de visto do Tribunal de Contas.)
 
 18 de Junho de 2001. - O Chefe da Repartição, António Martins da Silva.

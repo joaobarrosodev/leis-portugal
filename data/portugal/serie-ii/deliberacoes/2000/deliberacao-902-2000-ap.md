@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 902/2000 - AP. - Por deliberação do conselho de administração de 14 de Abril de 2000:
 
-Ana Paula Silva Moisés Dias, Fernanda Maria de Almeida Louro e Paulo António Gancinho Caeiro, auxiliares de acção médica, em regime de contrato de trabalho a termo certo, ao abrigo do [Decreto-Lei n.º 81-A/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-a-1996-485381), de 21 de Junho, no Subgrupo Hospitalar dos Capuchos e Desterro - nomeados, definitivamente, precedendo concurso, auxiliares de acção médica, escalão 1, índice 130, do quadro do mesmo Subgrupo Hospitalar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], auxiliares de acção médica, em regime de contrato de trabalho a termo certo, ao abrigo do [Decreto-Lei n.º 81-A/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-a-1996-485381), de 21 de Junho, no Subgrupo Hospitalar dos Capuchos e Desterro - nomeados, definitivamente, precedendo concurso, auxiliares de acção médica, escalão 1, índice 130, do quadro do mesmo Subgrupo Hospitalar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 18 de Maio de 2000. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

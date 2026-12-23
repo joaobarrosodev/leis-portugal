@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ A competência para a elaboração do Regulamento Disciplinar, de acordo com a a
 
 O Conselho Jurisdicional elaborou o presente projeto de Regulamento após receção dos contributos dos Conselhos Disciplinares das Regiões, tendo ainda solicitado colaboração a todos os ex-Presidentes do Conselho Jurisdicional.
 
-A presente versão encontra-se patente no portal da Ordem dos Engenheiros para efeito de recolha de sugestões no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: consultapublica@oep.pt.
+A presente versão encontra-se patente no portal da Ordem dos Engenheiros para efeito de recolha de sugestões no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: [número].
 
 ### CAPÍTULO I — DISPOSIÇÕES GERAIS
 

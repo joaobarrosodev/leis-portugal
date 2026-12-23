@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,17 +86,17 @@ validation:
 
 Por deliberação do Conselho Superior do Ministério Público de 6 de Junho de 2007, foram renovadas, por mais três anos, as comissões de serviço que vêm exercendo os seguintes magistrados:
 
-Licenciada Maria Helena dos Santos Varandas, procuradora-geral-adjunta no Supremo Tribunal de Justiça - com efeitos a partir de 21 de Junho de 2007.
+Licenciada [nome], procuradora-geral-adjunta no Supremo Tribunal de Justiça - com efeitos a partir de 21 de Junho de 2007.
 
-Licenciado Francisco José Miller de Oliveira Mendes, procurador-geral-adjunto a exercer as funções de inspector do Ministério Público - com efeitos a partir de 21 de Junho de 2007.
+Licenciado [nome], procurador-geral-adjunto a exercer as funções de inspector do Ministério Público - com efeitos a partir de 21 de Junho de 2007.
 
-Licenciado António Francisco de Araújo Lima Cluny, procurador-geral-adjunto no Tribunal de Contas - com efeitos a partir de 22 de Junho de 2007.
+Licenciado [nome], procurador-geral-adjunto no Tribunal de Contas - com efeitos a partir de 22 de Junho de 2007.
 
-Licenciada Maria Manuela Flores Ferreira, procuradora-geral-adjunta-coordenadora do Tribunal Central Administrativo Sul - com efeitos a partir de 23 de Junho de 2007.
+Licenciada [nome], procuradora-geral-adjunta-coordenadora do Tribunal Central Administrativo Sul - com efeitos a partir de 23 de Junho de 2007.
 
-Licenciada Ruth Maria Ferreira de Castro, procuradora-geral-adjunta-coordenadora do Tribunal Central Administrativo Norte - com efeitos a partir de 23 de Junho de 2007.
+Licenciada [nome], procuradora-geral-adjunta-coordenadora do Tribunal Central Administrativo Norte - com efeitos a partir de 23 de Junho de 2007.
 
-Licenciado Jorge Manuel Ferreira da Cruz Leal, procurador-geral-adjunto no Tribunal de Contas - com efeitos a partir de 2 de Julho de 2007.
+Licenciado [nome], procurador-geral-adjunto no Tribunal de Contas - com efeitos a partir de 2 de Julho de 2007.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

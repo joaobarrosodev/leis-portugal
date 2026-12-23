@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1571708:por
 title: Deliberação n.º 981/2012
 short_title: null
-summary: Consolidação definitiva da mobilidade interna, na mesma categoria e posição remuneratória, da técnica superior Madalena
-  Fernanda Martins Pereira Fortunato Antunes
+summary: Consolidação definitiva da mobilidade interna, na mesma categoria e posição remuneratória, da técnica superior [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Deliberação n.º 981/2012
 
-Nos termos do disposto no n.º 2 do artigo 64.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, com a alteração introduzida no artigo 35.º da [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), de 30 de dezembro, por deliberação de 4 de maio de 2012, do Conselho Diretivo da Casa Pia de Lisboa, IP, e na sequência da concordância da Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas (INA), foi autorizada a consolidação definitiva da mobilidade interna, na mesma categoria e posição remuneratória, da técnica superior Madalena Fernanda Martins Pereira Fortunato Antunes, em regime de mobilidade interna na categoria na CPL desde 1 de julho de 2008, passando a integrar o mapa de pessoal deste Serviço, tendo sido celebrado contrato de trabalho em funções públicas, com efeitos a 1 de junho de 2012.
+Nos termos do disposto no n.º 2 do artigo 64.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, com a alteração introduzida no artigo 35.º da [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), de 30 de dezembro, por deliberação de 4 de maio de 2012, do Conselho Diretivo da Casa Pia de Lisboa, IP, e na sequência da concordância da Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas (INA), foi autorizada a consolidação definitiva da mobilidade interna, na mesma categoria e posição remuneratória, da técnica superior [nome], em regime de mobilidade interna na categoria na CPL desde 1 de julho de 2008, passando a integrar o mapa de pessoal deste Serviço, tendo sido celebrado contrato de trabalho em funções públicas, com efeitos a 1 de junho de 2012.
 
 27 de junho de 2012. - O Diretor de Serviços Partilhados, Álvaro Eduardo Costa Amaral.
 

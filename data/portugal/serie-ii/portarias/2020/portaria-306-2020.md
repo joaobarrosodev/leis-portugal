@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 306/2020
 
-Em novembro de 2016, a Organização do Tratado Atlântico Norte (OTAN) estabeleceu a Operação Sea Guardian, com o objetivo de contribuir para a promoção de um ambiente marítimo seguro e protegido na região do Mediterrâneo, através do reforço da consciência situacional marítima, da luta contra o terrorismo e da capacidade de segurança no mar Mediterrâneo. A operação Sea Guardian colabora com outras instituições e organizações, fornecendo apoio à operação militar da União Europeia EUNAVFORMED SOPHIA, além de beneficiar da atribuição, na modalidade de apoio associado, tanto durante os trânsitos, como durante a participação na missão principal, de meios navais portugueses que venham a ser empenhados na área de operações, em benefício desta.
+Em novembro de 2016, a Organização do Tratado Atlântico Norte (OTAN) estabeleceu a Operação Sea Guardian, com o objetivo de contribuir para a promoção de um ambiente marítimo seguro e protegido na região do Mediterrâneo, através do reforço da consciência situacional marítima, da luta contra o terrorismo e da capacidade de segurança no mar Mediterrâneo. A operação Sea Guardian colabora com outras instituições e organizações, fornecendo apoio à operação militar da União Europeia [nome], além de beneficiar da atribuição, na modalidade de apoio associado, tanto durante os trânsitos, como durante a participação na missão principal, de meios navais portugueses que venham a ser empenhados na área de operações, em benefício desta.
 
 Portugal, como membro da OTAN, reafirma o seu forte compromisso com esta organização e reitera o seu empenho nos esforços internacionais para a manutenção da paz, prosseguindo assim na Operação Sea Guardian. O estatuto dos militares das Forças Armadas envolvidos em missões humanitárias e de paz, fora do território nacional, no quadro dos compromissos internacionais assumidos por Portugal, está definido no [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, na sua redação atual, aplicando-se esse estatuto aos militares das Forças Armadas envolvidos na Operação Sea Guardian.
 
@@ -112,7 +114,7 @@ Assim, ao abrigo do disposto no n.º 1 do artigo 12.º e nas alíneas f) e n) do
 
 a) Uma aeronave P-3C CUP+ e respetiva tripulação, com o empenhamento de uma missão mensal, com duração de oito horas de voo (8HV), até um ano, a partir do território nacional;
 
-b) Uma unidade naval (tipo submarino) com um efetivo de 33 militares, por um período de 60 dias (incluindo trânsitos), em apoio à Operação Sea Guardian, com possibilidade de emprego simultâneo na EUNAVFORMED SOPHIA.
+b) Uma unidade naval (tipo submarino) com um efetivo de 33 militares, por um período de 60 dias (incluindo trânsitos), em apoio à Operação Sea Guardian, com possibilidade de emprego simultâneo na [nome].
 
 2 - Os encargos decorrentes da participação nacional na Operação Sea Guardian são suportados pela dotação orçamental inscrita para as Forças Nacionais Destacadas de 2020.
 

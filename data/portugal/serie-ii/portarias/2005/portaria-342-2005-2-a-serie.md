@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,12 +100,12 @@ validation:
 
 # Portaria n.º 342/2005 (2.ª série)
 
-Portaria n.º 342/2005 (2.ª série). - Pela [Portaria n.º 442/76](https://diariodarepublica.pt/dr/detalhe/portaria/442-1976-430823), de 22 de Julho, foram expropriados a António Francisco Silvestre Ferreira, entre outros, o prédio rústico denominado "Vale Bom", artigo matricial 59 da secção A1 da freguesia de Peroguarda, concelho de Ferreira do Alentejo, com a área de 0,7750 ha.
+Portaria n.º 342/2005 (2.ª série). - Pela [Portaria n.º 442/76](https://diariodarepublica.pt/dr/detalhe/portaria/442-1976-430823), de 22 de Julho, foram expropriados a [nome], entre outros, o prédio rústico denominado "Vale Bom", artigo matricial 59 da secção A1 da freguesia de Peroguarda, concelho de Ferreira do Alentejo, com a área de 0,7750 ha.
 
-Na sequência do pedido de reversão formulado pelos legítimos herdeiros do sujeito passivo da expropriação, foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado que o rendeiro do Estado naquele prédio rústico, Francisco Manuel Almeida Pereira, celebrou acordo com os requerentes da reversão que salvaguarda os seus direitos nessa qualidade, declarando ainda o rendeiro em causa que abdica dos direitos que o [Decreto-Lei n.º 349/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1991-301654), de 19 de Setembro, lhe confere, nomeadamente o de adquirir o prédio arrendado, pelo que se verificam preenchidos os requisitos legais para a reversão, nos termos do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975) de 1 de Setembro.
+Na sequência do pedido de reversão formulado pelos legítimos herdeiros do sujeito passivo da expropriação, foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado que o rendeiro do Estado naquele prédio rústico, [nome], celebrou acordo com os requerentes da reversão que salvaguarda os seus direitos nessa qualidade, declarando ainda o rendeiro em causa que abdica dos direitos que o [Decreto-Lei n.º 349/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1991-301654), de 19 de Setembro, lhe confere, nomeadamente o de adquirir o prédio arrendado, pelo que se verificam preenchidos os requisitos legais para a reversão, nos termos do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975) de 1 de Setembro.
 
 Nestes termos:
 
-Manda o Governo, pelo Primeiro-Ministro e pelo Ministro da Agricultura, Pescas e Florestas, nos termos do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, reverter a favor dos herdeiros de António Francisco Silvestre Ferreira o prédio rústico denominado "Vale Bom", artigo 59 da secção A1 da freguesia de Peroguarda, concelho de Ferreira do Alentejo, com a área de 0,7750 ha, e a consequente derrogação da [Portaria n.º 442/76](https://diariodarepublica.pt/dr/detalhe/portaria/442-1976-430823), de 22 de Julho, na parte em que expropria tal área.
+Manda o Governo, pelo Primeiro-Ministro e pelo Ministro da Agricultura, Pescas e Florestas, nos termos do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, reverter a favor dos herdeiros de [nome] o prédio rústico denominado "Vale Bom", artigo 59 da secção A1 da freguesia de Peroguarda, concelho de Ferreira do Alentejo, com a área de 0,7750 ha, e a consequente derrogação da [Portaria n.º 442/76](https://diariodarepublica.pt/dr/detalhe/portaria/442-1976-430823), de 22 de Julho, na parte em que expropria tal área.
 
 7 de Março de 2005. - O Primeiro-Ministro, Pedro Miguel de Santana Lopes. - O Ministro da Agricultura, Pescas e Florestas, Carlos Henrique da Costa Neves.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,15 +87,15 @@ validation:
 
 Recrutamento de três professores auxiliares na área disciplinar de Matemática
 
-Por ter sido publicado com inexatidão o Edital n.º 2000/2025 no Diário da República, 2.ª série, n.º 246, de 23 de dezembro de 2025, procede-se à retificação da afiliação do Prof. Doutor Luís Filipe Pinheiro de Castro, professor catedrático da Universidade de Aveiro, nos seguintes termos:
+Por ter sido publicado com inexatidão o Edital n.º 2000/2025 no Diário da República, 2.ª série, n.º 246, de 23 de dezembro de 2025, procede-se à retificação da afiliação do Prof. [nome], professor catedrático da Universidade de Aveiro, nos seguintes termos:
 
 Onde se lê:
 
-«Doutor Luís Filipe Pinheiro de Castro, Professor Catedrático do Departamento de Matemática da Universidade da Beira Interior.»
+«Doutor [nome], Professor Catedrático do Departamento de Matemática da Universidade da Beira Interior.»
 
 deve ler-se:
 
-«Doutor Luís Filipe Pinheiro de Castro, Professor Catedrático do Departamento de Matemática da Universidade de Aveiro.»
+«Doutor [nome], Professor Catedrático do Departamento de Matemática da Universidade de Aveiro.»
 
 19 de janeiro de 2026. - A Reitora, Maria de Lurdes Rodrigues.
 

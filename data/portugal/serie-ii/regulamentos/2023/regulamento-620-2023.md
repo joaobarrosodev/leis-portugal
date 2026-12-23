@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,7 +180,7 @@ o) Um representante da Direção Regional de Desporto;
 
 p) Um representante da Secretaria Regional de Educação, Ciência e Tecnologia;
 
-q) Um representante do Externato da Apresentação de Maria;
+q) Um representante do [nome];
 
 r) Um representante do setor do Turismo da Associação Comercial e Industrial do Funchal;
 

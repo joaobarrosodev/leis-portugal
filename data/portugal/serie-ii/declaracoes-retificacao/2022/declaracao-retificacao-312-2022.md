@@ -4,7 +4,7 @@ id: pt:dre:182135350:por
 title: Declaração de Retificação n.º 312/2022
 short_title: null
 summary: Retifica-se o Aviso (extrato) n.º 3093/2022, publicado no Diário da República, 2.ª série, n.º 32, de 15 de fevereiro,
-  relativo à celebração de contrato de trabalho com Eva Carolina Pedro Henriques
+  relativo à celebração de contrato de trabalho com [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,31 +89,31 @@ validation:
 
 # Declaração de Retificação n.º 312/2022
 
-Por ter saído com inexatidão o [Aviso (extrato) n.º 3093/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/3093-2022-179083565), publicado no Diário da República, 2.ª série, n.º 32, de 15 de fevereiro, relativo à celebração de contrato de trabalho em funções públicas por tempo indeterminado com Eva Carolina Pedro Henriques, para a categoria de técnico superior das áreas de diagnóstico e terapêutica, cumpre proceder à respetiva retificação, nos termos que se segue:
+Por ter saído com inexatidão o [Aviso (extrato) n.º 3093/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/3093-2022-179083565), publicado no Diário da República, 2.ª série, n.º 32, de 15 de fevereiro, relativo à celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome], para a categoria de técnico superior das áreas de diagnóstico e terapêutica, cumpre proceder à respetiva retificação, nos termos que se segue:
 
 Onde se lê:
 
 «Júri do período experimental
 
-Presidente: José Manuel Neto Almeida Calado, Assistente Graduado Sénior de Saúde Pública;
+Presidente: [nome], Assistente Graduado Sénior de Saúde Pública;
 
 Vogais Efetivos:
 
-Margarida Maria Lúcio Seabra, que substituirá o presidente nas suas faltas ou impedimentos e Fernando Alves Dias, ambos Técnicos Superiores Especialistas de Diagnóstico e Terapêutica da área de saúde ambiental;
+[nome], que substituirá o presidente nas suas faltas ou impedimentos e [nome], ambos Técnicos Superiores Especialistas de Diagnóstico e Terapêutica da área de saúde ambiental;
 
-Vogais Suplentes: Cátia Alexandra Lopes Gabriel e Sandra Isabel Oliveira Pinheiro, ambas Técnicas Superiores de Diagnóstico e Terapêutica da área de saúde ambiental.»
+Vogais Suplentes: [nome], ambas Técnicas Superiores de Diagnóstico e Terapêutica da área de saúde ambiental.»
 
 Deve ler-se:
 
 «Júri do período experimental
 
-Presidente: Margarida Maria Lúcio Seabra, técnica superior especialista de diagnóstico e terapêutica da área de saúde ambiental;
+Presidente: [nome], técnica superior especialista de diagnóstico e terapêutica da área de saúde ambiental;
 
 Vogais Efetivos:
 
-Fernando Alves Dias, técnico superior especialista de diagnóstico e terapêutica da área de saúde ambiental, que substituirá a presidente nas suas faltas ou impedimentos e Vanessa Pó Freiras, técnica superior de diagnóstico e terapêutica da área de saúde ambiental;
+[nome], técnico superior especialista de diagnóstico e terapêutica da área de saúde ambiental, que substituirá a presidente nas suas faltas ou impedimentos e [nome], técnica superior de diagnóstico e terapêutica da área de saúde ambiental;
 
-Vogais Suplentes: Cátia Alexandra Lopes Gabriel e Sandra Isabel Oliveira Pinheiro, ambas técnicas superiores de diagnóstico e terapêutica da área de saúde ambiental.»
+Vogais Suplentes: [nome], ambas técnicas superiores de diagnóstico e terapêutica da área de saúde ambiental.»
 
 11 de março de 2022. - O Vogal do Conselho Diretivo, Nuno Ribeiro de Matos Venade.
 

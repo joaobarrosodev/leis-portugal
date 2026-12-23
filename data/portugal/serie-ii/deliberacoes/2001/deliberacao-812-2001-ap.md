@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 812/2001 - AP
 
-Deliberação n.º 812/2001 - AP. - Por deliberação dos conselhos de administração do Hospital de São Bernardo - Setúbal e do Hospital Ortopédico de Sant'Iago do Outão, respectivamente de 12 e de 21 de Março de 2001:
+Deliberação n.º 812/2001 - AP. - Por deliberação dos conselhos de administração do Hospital de São Bernardo - Setúbal e do Hospital Ortopédico de Sant'[nome], respectivamente de 12 e de 21 de Março de 2001:
 
-Ana Maria Almeida de Sousa Pinto da Silva - autorizada a praticar o regime de acumulação de funções neste Hospital de trinta e cinco horas semanais, com início em 21 de Março de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada a praticar o regime de acumulação de funções neste Hospital de trinta e cinco horas semanais, com início em 21 de Março de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 26 de Março de 2001. - O Director, Alfredo Lacerda Cabral.

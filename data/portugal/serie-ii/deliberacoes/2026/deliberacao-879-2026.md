@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,43 +98,43 @@ Nos termos e para os efeitos do disposto no artigo 18.º e no n.º 3 do artigo 5
 
 1 - Delegar nos trabalhadores seguidamente identificados os poderes para a subscrição de atos de mero expediente:
 
-a) Ana Figueira Moitinho de Almeida Byrne, responsável pelo Gabinete de Inovação Tecnológica (GIT);
+a) [nome], responsável pelo Gabinete de Inovação Tecnológica (GIT);
 
-b) Ana Rita da Conceição Silva Máximo, responsável pela Secretaria-Geral do Conselho de Administração (SGCA);
+b) [nome], responsável pela Secretaria-Geral do Conselho de Administração (SGCA);
 
-c) Ana Sofia Arsénio Viana Fernandes, responsável pelo Departamento de Compras e Contratação (DCC);
+c) [nome], responsável pelo Departamento de Compras e Contratação (DCC);
 
-d) Carla Maria Marques Pereira Ferreira, responsável pelo Departamento Financeiro (DFI);
+d) [nome], responsável pelo Departamento Financeiro (DFI);
 
-e) Célia Maria de Jesus Gomes Correia de Matos, responsável pela Unidade de Apoio ao Fundo de Acidentes de Trabalho (UAFAT);
+e) [nome], responsável pela Unidade de Apoio ao Fundo de Acidentes de Trabalho (UAFAT);
 
-f) Gil Manuel da Gama Lobo Salema da Costa, responsável pelo Departamento de Sistemas de Informação (DSI);
+f) [nome], responsável pelo Departamento de Sistemas de Informação (DSI);
 
-g) Hugo Miguel de Jesus Veiga Sousa, responsável pelo Departamento de Análise de Riscos e Solvência (DRS);
+g) [nome], responsável pelo Departamento de Análise de Riscos e Solvência (DRS);
 
-h) Hugo Miguel Moreira Borginho, responsável pelo Departamento de Supervisão Prudencial (DSP);
+h) [nome], responsável pelo Departamento de Supervisão Prudencial (DSP);
 
-i) Isabel Cristina Baptista Carrola, responsável pela Unidade de Apoio ao Fundo de Garantia Automóvel (UAFGA);
+i) [nome], responsável pela Unidade de Apoio ao Fundo de Garantia Automóvel (UAFGA);
 
-j) Joana Alves Gaudêncio Coelho, responsável pelo Departamento de Desenvolvimento de Recursos Humanos (DRH);
+j) [nome], responsável pelo Departamento de Desenvolvimento de Recursos Humanos (DRH);
 
-k) João Miguel Roberto de Santa Rita Colaço, responsável pelo Departamento Jurídico (DJU);
+k) [nome], responsável pelo Departamento Jurídico (DJU);
 
-l) João Miguel Sobreiro e Sousa, responsável pelo Gabinete de Controlo Interno (GCI);
+l) [nome], responsável pelo Gabinete de Controlo Interno (GCI);
 
-m) José Manuel Santos Pavão Nunes, responsável pelo Departamento de Estatística e Qualidade da Informação (DEQ);
+m) [nome], responsável pelo Departamento de Estatística e Qualidade da Informação (DEQ);
 
-n) Lucélia Maria Antão Fernandes, responsável pelo Gabinete de Literacia Financeira (GLF);
+n) [nome], responsável pelo Gabinete de Literacia Financeira (GLF);
 
-o) Manuel Alexandre Pereira Martins Leiria, responsável pelo Gabinete do Património e Continuidade do Negócio (GPC);
+o) [nome], responsável pelo Gabinete do Património e Continuidade do Negócio (GPC);
 
-p) Maria Eduarda Vieira Ribeiro, responsável pelo Departamento de Política Regulatória (DPR);
+p) [nome], responsável pelo Departamento de Política Regulatória (DPR);
 
-q) Mário Rui Garcia Ribeiro, responsável pelo Departamento de Mediação e Novos Canais (DMC);
+q) [nome], responsável pelo Departamento de Mediação e Novos Canais (DMC);
 
-r) Rui Manuel Lopes Fidalgo, responsável pelo Departamento de Comunicação (DC);
+r) [nome], responsável pelo Departamento de Comunicação (DC);
 
-s) Vicente Rato Barracas Mendes Godinho, responsável pelo Departamento de Autorizações e Registos (DAR).
+s) [nome], responsável pelo Departamento de Autorizações e Registos (DAR).
 
 2 - Para efeitos do número anterior, apenas são considerados atos de mero expediente:
 

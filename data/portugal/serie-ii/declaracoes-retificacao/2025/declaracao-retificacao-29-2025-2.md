@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,6 +93,6 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 No n.º 2 do artigo 1.º, onde se lê «2024» deve ler-se «2025».
 
-3 de janeiro de 2025. - O Vice-Presidente do Conselho Superior da Magistratura, Juiz Conselheiro Dr. Luís Miguel Ferreira de Azevedo Mendes.
+3 de janeiro de 2025. - O Vice-Presidente do Conselho Superior da Magistratura, Juiz Conselheiro Dr. [nome].
 
 318534878

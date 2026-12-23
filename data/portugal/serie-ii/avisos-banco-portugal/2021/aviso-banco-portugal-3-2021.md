@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -213,7 +215,7 @@ Avenida Almirante Reis, 71
 
 6 - A nomenclatura dos meios comprovativos e demais elementos documentais a que se refere o n.º 4 deve conter menção explícita aos campos do modelo de notificação a que tais elementos se reportam.
 
-7 - A comunicação de início de atividade a que alude o n.º 5 do artigo 4.º é efetuada, sem formalidades especiais, para o endereço de correio eletrónico ativosvirtuais@bportugal.pt.
+7 - A comunicação de início de atividade a que alude o n.º 5 do artigo 4.º é efetuada, sem formalidades especiais, para o endereço de correio eletrónico [número].
 
 ###### Artigo 7.º — Idioma e formalidades aplicáveis a documentação estrangeira
 
@@ -249,7 +251,7 @@ O disposto no presente Aviso não prejudica a possibilidade de o Banco de Portug
 
 ###### Artigo 12.º — Apoio informativo
 
-Quaisquer pedidos de informação ou de esclarecimento relacionados com a aplicação deste Aviso devem ser enviados para o endereço ativosvirtuais@bportugal.pt.
+Quaisquer pedidos de informação ou de esclarecimento relacionados com a aplicação deste Aviso devem ser enviados para o endereço [número].
 
 ###### Artigo 13.º — Entrada em vigor
 
@@ -279,7 +281,7 @@ E compromete-se, por último, a comunicar ao Banco de Portugal imediatamente ap�
 
 Nome completo: ___
 
-Tipo, número, autoridade emitente e data de validade do documento de identificação:
+[nome], número, autoridade emitente e data de validade do documento de identificação:
 
 ___
 

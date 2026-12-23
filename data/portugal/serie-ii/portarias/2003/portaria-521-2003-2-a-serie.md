@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,18 +90,18 @@ validation:
 
 Portaria n.º 521/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Força Aérea, considerando o disposto na alínea b) do n.º 1 do artigo 69.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, e ao abrigo do artigo 147.º do Código do Procedimento Administrativo, que a antiguidade no posto de aspirante a oficial dos militares a seguir mencionados seja alterada como se indica:
 
-ASPOF RHL 131045-D, Olga Isabel Costa da Graça, CRM.
+ASPOF RHL [número], [nome], CRM.
 
-ASPOF RHL 131044-F, Cátia Vanessa Silveira Pinto, CRM.
+ASPOF RHL [número], [nome], CRM.
 
-ASPOF RHL 131046-B, Rita Dias Rodrigues, CFMTFA.
+ASPOF RHL [número], [nome], CFMTFA.
 
-ASPOF RHL 131043-H, Vera Mónica Caetano de Matos, CRM.
+ASPOF RHL [número], [nome], CRM.
 
-ASPOF RHL 131042-K, Sara Alexandra Duarte Ramos Lima da Silva, CRM.
+ASPOF RHL [número], [nome], CRM.
 
 Contam a antiguidade e os efeitos administrativos desde 22 de Dezembro de 2001.
 
 Fica revogada a minha portaria de 22 de Maio de 2002 publicada na OFA, 2.ª série, de 29 de Julho de 2002, a pp. 296 e 297.
 
-17 de Março de 2003. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal da Força Aérea, Rui Alberto Fidalgo Ferreira, TGEN/PILAV.
+17 de Março de 2003. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal da Força Aérea, [nome], TGEN/PILAV.

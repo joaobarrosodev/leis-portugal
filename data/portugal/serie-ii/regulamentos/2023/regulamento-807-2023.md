@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,9 +166,9 @@ vi) No [Despacho n.º 9817-A/2021](https://diariodarepublica.pt/dr/detalhe/despa
 
 4) Não obstante os esforços realizados para fazer face aos acontecimentos recentes, dos quais se destaca a pandemia provocada pela COVID 19 e a Guerra na Ucrânia, a atividade Municipal está vinculada ao princípio da legalidade (precedência e prevalência) - devendo conter-se nos limites decisórios concedidos pela Lei em sentido amplo (Leis, Decretos-Lei, Regulamentos e outros diplomas normativos) - , razão pela qual a sua ação social deve refletir o estipulado nos atos normativos disciplinadores das matérias a decidir.
 
-5) A necessidade de promover uma efetiva e contínua coesão social, entendida como a "dinâmica da vida social, designando a harmonia, a união das forças sociais e das instituições que as sustentam e que concorrem para um fim harmonioso e coerente de vida em comum" [MADEIRA, Maria Joaquina Ruas, Coesão Social e Ação Social - Comunicação apresentada na comemoração do Dia da Segurança Social, em 8 de Maio de 1996, Direção-Geral da Ação Social).
+5) A necessidade de promover uma efetiva e contínua coesão social, entendida como a "dinâmica da vida social, designando a harmonia, a união das forças sociais e das instituições que as sustentam e que concorrem para um fim harmonioso e coerente de vida em comum" [MADEIRA, [nome], Coesão Social e Ação Social - Comunicação apresentada na comemoração do Dia da Segurança Social, em 8 de Maio de 1996, Direção-Geral da Ação Social).
 
-6) A coesão social implica, por isso, e necessariamente, um certo grau de solidariedade para a concretização da qual a integração social é o processo mais indicado [MADEIRA, Maria Joaquina Ruas, Coesão Social e Ação Social, op. cit.].
+6) A coesão social implica, por isso, e necessariamente, um certo grau de solidariedade para a concretização da qual a integração social é o processo mais indicado [MADEIRA, [nome], Coesão Social e Ação Social, op. cit.].
 
 7) Para atingir um nível mínimo de coesão social, impõe-se o desenvolvimento de uma política social apta a resolver os concretos problemas das populações, os quais vão assumindo contornos e características específicas ao longo dos tempos sendo, por isso, muito dinâmicos.
 
@@ -174,7 +176,7 @@ vi) No [Despacho n.º 9817-A/2021](https://diariodarepublica.pt/dr/detalhe/despa
 
 9) Compete à Câmara Municipal participar na prestação de serviços e prestar apoio a pessoas em situação de vulnerabilidade, em parceria com as entidades competentes da administração central e com instituições particulares de solidariedade social, nas condições constantes de regulamento municipal [cf. alínea v), do n.º 1, do artigo 33.º do Regime Jurídico das Autarquias Locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro (na sua atual redação)].
 
-10) É "[i]nquestionável, da competência da Câmara municipal participar na prestação de serviços a estratos sociais desfavorecidos ou dependentes pelos meios adequados. Este apoio pode ser efetuado por iniciativa da Câmara municipal ou em parceria com as entidades competentes da administração central. Trata-se de uma competência inovadora que comete à Câmara municipal a competência para apoiar os mais desfavorecidos ou dependentes [...] O regulamento municipal compreenderá os termos gerais das condições de acesso aos apoios" [GARCIA, Alberto Álvaro, PINTO, Eliana de Almeida, FONSECA, João Evangelista, Comentários à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), Lisboa, Rei dos Livros, 2018, pp. 315 e 316].
+10) É "[i]nquestionável, da competência da Câmara municipal participar na prestação de serviços a estratos sociais desfavorecidos ou dependentes pelos meios adequados. Este apoio pode ser efetuado por iniciativa da Câmara municipal ou em parceria com as entidades competentes da administração central. Trata-se de uma competência inovadora que comete à Câmara municipal a competência para apoiar os mais desfavorecidos ou dependentes [...] O regulamento municipal compreenderá os termos gerais das condições de acesso aos apoios" [GARCIA, [nome], PINTO, [nome], FONSECA, [nome], Comentários à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), Lisboa, Rei dos Livros, 2018, pp. 315 e 316].
 
 Dito isto,
 

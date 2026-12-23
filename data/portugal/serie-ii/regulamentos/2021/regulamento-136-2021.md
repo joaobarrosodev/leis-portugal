@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -188,7 +190,7 @@ A Feira da Merceana, faz parte de numa tradição que se encontra enraizada nos 
 
 Neste sentido, considerando que a competência da gestão e manutenção corrente de feiras e mercados, foi transferida pelo Município de Alenquer para a União das Freguesias de Aldeia Galega da Merceana e Aldeia Gavinha, a 30 de setembro de 2019, nos termos do [Decreto-Lei n.º 57/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2019-122195230), de 30 de abril, que a concretiza ao abrigo do n.º 2 do artigo 38.º da [Lei n.º 50/2018](https://diariodarepublica.pt/dr/detalhe/lei/50-2018-116068877), de 16 de agosto; diligenciou-se atualizar os mecanismos jurídicos que sustentam as regras de ocupação, permanência e aluguer dos espaços. O presente Regulamento enquadra-se no âmbito da legislação que o habilita, o [Decreto-Lei n.º 10/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), de 16 de janeiro, na sua redação atual, fixando os parâmetros legais pelo que o mesmo se deve reger.
 
-Por conseguinte, no uso da competência transferida, em articulação com a que é conferida pela alínea h) do n.º 1 do artigo 16.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, é elaborado o presente projeto de regulamento que, após aprovação em reunião ordinária do executivo da União das Freguesias de Aldeia Galega da Merceana e Aldeia Gavinha, de 16 de dezembro de 2020 e aprovação pelo órgão deliberativo, na sessão ordinária de 28 de dezembro de 2020, é submetido para apreciação pública, pelo período de 30 dias, nos termos do disposto no artigo 101.º do Código do Procedimento Administrativo, sendo para o efeito publicado na 2.ª série do Diário da República e na sede da União das Freguesias de Aldeia Galega da Merceana e Aldeia Gavinha. As eventuais sugestões, deverão ser remetidas preferencialmente, através do endereço eletrónico ufgalega.gavinha@sapo.pt.
+Por conseguinte, no uso da competência transferida, em articulação com a que é conferida pela alínea h) do n.º 1 do artigo 16.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, é elaborado o presente projeto de regulamento que, após aprovação em reunião ordinária do executivo da União das Freguesias de Aldeia Galega da Merceana e Aldeia Gavinha, de 16 de dezembro de 2020 e aprovação pelo órgão deliberativo, na sessão ordinária de 28 de dezembro de 2020, é submetido para apreciação pública, pelo período de 30 dias, nos termos do disposto no artigo 101.º do Código do Procedimento Administrativo, sendo para o efeito publicado na 2.ª série do Diário da República e na sede da União das Freguesias de Aldeia Galega da Merceana e Aldeia Gavinha. As eventuais sugestões, deverão ser remetidas preferencialmente, através do endereço eletrónico [número].
 
 Regulamento da Feira Mensal da Merceana
 
@@ -222,7 +224,7 @@ c) «Recinto» o espaço público, ao ar livre, destinado à realização da fei
 
 2 - A feira poderá não se realizar em dado mês, desde que o executivo para tal delibere, por motivo justificado, situação que será preferencialmente anunciada com 30 dias (seguidos) de antecedência, ou em casos excecionais com um mínimo de 8 dias (seguidos).
 
-3 - Compreende-se como recinto da Feira, a área situada do lado direito do rio da Merceana (na parte nascente do lugar), confinada entre o início da Rua dos Bombeiros Voluntários da Merceana e a Estrada Nacional 9.
+3 - Compreende-se como recinto da Feira, a área situada do lado direito do rio da Merceana (na parte nascente do lugar), confinada entre o início da Rua dos Bombeiros Voluntários da Merceana e a Estrada [morada].
 
 4 - A entrada dos feirantes no recinto é feita a partir das 06:00h até às 08:00h. A sua saída pode efetuar-se a partir das 15:00h, desde que não implique transtorno para os restantes feirantes.
 
@@ -236,7 +238,7 @@ c) «Recinto» o espaço público, ao ar livre, destinado à realização da fei
 
 3 - Para efeitos do disposto no n.º 1, encontra-se assegurada a não discriminação entre operadores económicos nacionais e provenientes de outros Estados-Membros da União Europeia ou do Espaço Económico Europeu.
 
-4 - Os interessados em vender na feira devem para o efeito, dirigir comunicação por escrito, seja por carta para a morada Praça do Pelourinho, n.º 8 Aldeia Galega, 2580-081 Aldeia Galega da Merceana, ou através do endereço eletrónico ufgalega.gavinha@sapo.pt
+4 - Os interessados em vender na feira devem para o efeito, dirigir comunicação por escrito, seja por carta para a morada Praça [morada] Aldeia Galega, [morada] Aldeia Galega da Merceana, ou através do endereço eletrónico [número]
 
 5 - Os pedidos devem ser formulados contendo os seguintes elementos de identificação: nome completo, data de nascimento, morada completa com código postal, número de telefone e/ou telemóvel, número do cartão de cidadão e validade, número de identificação fiscal, documento emitido pela Direcção-Geral das Atividades Económicas (DGAE), natureza do comércio que pretende exercer e a área de terrado que pretende ocupar.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:66451895:por
 title: Regulamento n.º 59/2015
 short_title: null
-summary: Regulamento Municipal para as Aldeias de Figueira e Cunqueiros
+summary: Regulamento Municipal para as [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Regulamento n.º 59/2015
 
-João Paulo Marçal Lopes Catarino, Presidente da Câmara Municipal de Proença-a-Nova, torna público, nos termos e para efeitos do disposto do artigo 56.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que a Assembleia Municipal de Proença-a-Nova, na sua sessão ordinária de 19 de dezembro de 2014, aprovou o Regulamento Municipal para as Aldeias de Figueira e Cunqueiros, sob proposta da Câmara Municipal, aprovada em reunião ordinária de 17 de novembro de 2014, que se publica na íntegra.
+João Paulo Marçal Lopes Catarino, Presidente da Câmara Municipal de Proença-a-Nova, torna público, nos termos e para efeitos do disposto do artigo 56.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que a Assembleia Municipal de Proença-a-Nova, na sua sessão ordinária de 19 de dezembro de 2014, aprovou o Regulamento Municipal para as [nome], sob proposta da Câmara Municipal, aprovada em reunião ordinária de 17 de novembro de 2014, que se publica na íntegra.
 
 23 de janeiro de 2015. - O Presidente da Câmara, João Paulo Marçal Lopes Catarino.
 
@@ -128,7 +130,7 @@ j) Permitir a liberdade criativa nas intervenções devendo esta contribuir para
 
 Neste contexto, dispõe os municípios nos termos do estatuído na alínea n) do n.º 2 do artigo 23.º da [Lei n.º 75/2003](https://diariodarepublica.pt/dr/detalhe/lei/75-2003-632715), de 12 de setembro, atribuições no domínio do ordenamento do território e urbanismo, sendo atribuídas competências à câmara municipal para administrar, manter, recuperar e divulgar o património urbanístico do município mediante a alínea t) do n.º 1 do artigo 33.º do mesmo diploma. Podendo as autarquias produzir regulamentos autónomos conducentes a assegurarem a realização das suas competências e atribuições.
 
-Pelo que, a câmara municipal propõe no âmbito da alínea k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro a elaboração do presente Projeto de Regulamento Municipal para as Aldeias de Figueira e Cunqueiros para ser submetido à aprovação da assembleia municipal.
+Pelo que, a câmara municipal propõe no âmbito da alínea k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro a elaboração do presente Projeto de Regulamento Municipal para as [nome] para ser submetido à aprovação da assembleia municipal.
 
 ### CAPÍTULO I — Disposições gerais
 
@@ -404,17 +406,17 @@ Aos procedimentos em curso à data da entrada em vigor do presente regulamento, 
 
 ###### Artigo 21.º — Norma revogatória
 
-Com a entrada em vigor do presente regulamento é revogado o Regulamento Municipal para as Aldeias Típicas de Figueira, Pedreira, Oliveiras e Cunqueiros no concelho de Proença-a-Nova, publicado no apêndice n.º 63, do Diário da República, 2.ª série n.º 119, de 23/5/2001.
+Com a entrada em vigor do presente regulamento é revogado o Regulamento Municipal para as [nome], Pedreira, Oliveiras e Cunqueiros no concelho de Proença-a-Nova, publicado no apêndice n.º 63, do Diário da República, 2.ª série n.º 119, de 23/5/2001.
 
 ###### Artigo 22.º — Entrada em vigor
 
 O regulamento entra em vigor 15 dias após a sua publicação, na 2.ª série do Diário da República, nos termos do n.º 4, do artigo 3.º do Regime Jurídico da Urbanização e Edificação.
 
-## ANEXO 1 — Figueira
+## ANEXO 1 — [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2015/02/027000000/0373403738.pdf)
 
-## ANEXO 2 — Cunqueiros
+## ANEXO 2 — [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2015/02/027000000/0373403738.pdf)
 

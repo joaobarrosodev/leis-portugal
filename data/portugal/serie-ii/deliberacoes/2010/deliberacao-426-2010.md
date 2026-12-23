@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Delegação de competências
 
 Ao abrigo do disposto nos artigos n.os 35.º, 37.º a 39.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com a nova redacção dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, o Conselho Directivo do Instituto de Gestão de Fundos de Capitalização da Segurança Social delibera:
 
-1 - Delegar, sem prejuízo das competências previstas no anexo II à [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2005-584400), de 30 de Agosto, em cada um dos Directores do Instituto, Drs. Ana Maria Oliveira Abreu, José António da Silva Vidrago e Pedro Manuel Gomes Costa Gomes Andrade, os poderes necessários para, no âmbito das Direcções a que estão afectos, respectivamente, de Investimento, de Estudos, Planeamento e Controlo, e de Apoio à Gestão, praticarem os seguintes actos:
+1 - Delegar, sem prejuízo das competências previstas no anexo II à [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2005-584400), de 30 de Agosto, em cada um dos Directores do Instituto, Drs. [nome], [nome], os poderes necessários para, no âmbito das Direcções a que estão afectos, respectivamente, de Investimento, de Estudos, Planeamento e Controlo, e de Apoio à Gestão, praticarem os seguintes actos:
 
 1.1 - Autorizar a realização de despesas com a aquisição de bens e serviços, dentro do orçamento parcial atribuído a cada Direcção, até ao limite de 1250 euros;
 

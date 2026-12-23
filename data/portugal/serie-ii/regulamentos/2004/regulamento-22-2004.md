@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -220,7 +222,7 @@ Equipa de investigadores (quando existente);
 
 Curriculum(a) vitae do(s) responsável(eis) pelo projecto (no máximo, duas páginas A4). Neste documento devem vir referidos os cinco principais estudos e publicações efectuadas no domínio do conhecimento específico do projecto, o grau académico e outras graduações na área do desporto.
 
-8.1.2 - As candidaturas deverão ser entregues ou enviadas para o Instituto do Desporto de Portugal, PAFID, Rua de Almeida Brandão, 39, 1200-602 Lisboa, ou, através de correio electrónico, para df.idp@mail.telepac.pt, no prazo definido no n.º 8.6 do presente regulamento.
+8.1.2 - As candidaturas deverão ser entregues ou enviadas para o Instituto do Desporto de Portugal, PAFID, Rua de Almeida Brandão, 39, 1200-602 Lisboa, ou, através de correio electrónico, para [número], no prazo definido no n.º 8.6 do presente regulamento.
 
 8.1.3 - As candidaturas que não cumpram o estabelecido no n.º 5 do presente regulamento, bem como nos n.os 8.1.1 e 8.1.2, são excluídas do processo. Quando necessário, o IDP reserva-se o direito de solicitar esclarecimentos sobre as informações prestadas pelo candidato.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 166, 
 
 «[...]
 
-Procurador-Geral-Adjunto Viriato Gonçalves Reis, no Tribunal Constitucional, até 31 de dezembro de 2026;
+Procurador-Geral-Adjunto [nome], no Tribunal Constitucional, até 31 de dezembro de 2026;
 
 [...]»
 
@@ -99,7 +101,7 @@ deve ler-se:
 
 «[...]
 
-«Procurador-Geral-Adjunto Viriato Gonçalves Reis, no Supremo Tribunal de Justiça, até 31 de dezembro de 2026;
+«Procurador-Geral-Adjunto [nome], no Supremo Tribunal de Justiça, até 31 de dezembro de 2026;
 
 [...]»
 

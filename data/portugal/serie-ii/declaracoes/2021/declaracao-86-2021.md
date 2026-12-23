@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:168686857:por
 title: Declaração n.º 86/2021
 short_title: null
-summary: Alteração por adaptação do Plano de Pormenor da Área de Localização Empresarial da Benedita
+summary: Alteração por adaptação do Plano de Pormenor da Área de Localização Empresarial [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,21 +92,21 @@ validation:
 
 # Declaração n.º 86/2021
 
-Alteração do Plano de Pormenor da Área de Localização Empresarial da Benedita por Adaptação ao Plano de Ordenamento do Parque Natural das Serras de Aire e Candeeiros (POPNSAC)
+Alteração do Plano de Pormenor da Área de Localização Empresarial [nome] por Adaptação ao Plano de Ordenamento do Parque Natural das Serras de Aire e Candeeiros (POPNSAC)
 
-Hermínio José Augusto Rodrigues, Vice-Presidente da Câmara Municipal de Alcobaça, torna público que, nos termos da alínea b) do n.º 2 do artigo 121.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, a Câmara Municipal de Alcobaça deliberou por unanimidade, na reunião ordinária de 14 de junho de 2021, aprovar a alteração por Adaptação do Plano de Pormenor da Área de Localização Empresarial da Benedita por Adaptação ao Plano de Ordenamento do Parque Natural das Serras de Aire e Candeeiros, tendo sido dado conhecimento à Assembleia Municipal na sua reunião Ordinária de 25 de junho de 2021.
+Hermínio José Augusto Rodrigues, Vice-Presidente da Câmara Municipal de Alcobaça, torna público que, nos termos da alínea b) do n.º 2 do artigo 121.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, a Câmara Municipal de Alcobaça deliberou por unanimidade, na reunião ordinária de 14 de junho de 2021, aprovar a alteração por Adaptação do Plano de Pormenor da Área de Localização Empresarial [nome] por Adaptação ao Plano de Ordenamento do Parque Natural das Serras de Aire e Candeeiros, tendo sido dado conhecimento à Assembleia Municipal na sua reunião Ordinária de 25 de junho de 2021.
 
-Assim a Câmara Municipal declara, de acordo com o n.º 3 do artigo 121.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio proceder à alteração do Regulamento do Plano de Pormenor da Área de Localização Empresarial da Benedita, por forma a ficar clara a aplicação das normas do Plano de Ordenamento do Parque Natural das Serras de Aire e Candeeiros, aprovado pela [Resolução do Conselho de Ministros n.º 57/2010](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/57-2010-342856), de 12 de agosto.
+Assim a Câmara Municipal declara, de acordo com o n.º 3 do artigo 121.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio proceder à alteração do Regulamento do Plano de Pormenor da Área de Localização Empresarial [nome], por forma a ficar clara a aplicação das normas do Plano de Ordenamento do Parque Natural das Serras de Aire e Candeeiros, aprovado pela [Resolução do Conselho de Ministros n.º 57/2010](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/57-2010-342856), de 12 de agosto.
 
-Mais se informa que a presente alteração consiste na alteração dos artigos 5.º, 19.º, 23.º, 32.º, 33.º e 34.º do Regulamento do Plano de Pormenor da Área de Localização Empresarial da Benedita.
+Mais se informa que a presente alteração consiste na alteração dos artigos 5.º, 19.º, 23.º, 32.º, 33.º e 34.º do Regulamento do Plano de Pormenor da Área de Localização Empresarial [nome].
 
 28 de junho de 2021. - O Vice-Presidente da Câmara Municipal, Hermínio José Augusto Rodrigues.
 
-Alteração ao Regulamento do Plano de Pormenor da Área de Localização Empresarial da Benedita
+Alteração ao Regulamento do Plano de Pormenor da Área de Localização Empresarial [nome]
 
 ###### Artigo 1.º
 
-Os artigos 5.º, 19.º, 23.º, 32.º, 33.º e 34.º do Regulamento do Plano de Pormenor da Área de Localização Empresarial da Benedita passam a ter a seguinte redação:
+Os artigos 5.º, 19.º, 23.º, 32.º, 33.º e 34.º do Regulamento do Plano de Pormenor da Área de Localização Empresarial [nome] passam a ter a seguinte redação:
 
 «CAPÍTULO I
 

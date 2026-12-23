@@ -4,7 +4,7 @@ id: pt:dre:1897510:por
 title: Deliberação n.º 2541/2008
 short_title: null
 summary: Delegação de competências do conselho directivo no director de Segurança Social do Centro Nacional de Pensões (CNP),
-  licenciado José Maria de Carvalho Barrias
+  licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 2541/2008
 
-1 - Nos termos do disposto no artigo 35.º, n.º 1 do CPA e do artigo 5.º, n.º 4 da orgânica do Instituto de Segurança Social, I.P., aprovada pelo [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 29 de Maio, o Conselho Directivo delibera delegar no director de segurança social do Centro Nacional de Pensões (CNP), licenciado José Maria de Carvalho Barrias, com a faculdade de subdelegação, os poderes necessários para, no âmbito da sua intervenção substantiva, praticar os seguintes actos:
+1 - Nos termos do disposto no artigo 35.º, n.º 1 do CPA e do artigo 5.º, n.º 4 da orgânica do Instituto de Segurança Social, I.P., aprovada pelo [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 29 de Maio, o Conselho Directivo delibera delegar no director de segurança social do Centro Nacional de Pensões (CNP), licenciado [nome], com a faculdade de subdelegação, os poderes necessários para, no âmbito da sua intervenção substantiva, praticar os seguintes actos:
 
 1.1 - Em matéria de gestão em geral, de gestão financeira e contabilidade e de administração e património e desde que, precedendo o indispensável e prévio cabimento orçamental, sejam observados os condicionalismos legais, os regulamentos aplicáveis e as orientações técnicas do Conselho Directivo sobre a matéria:
 

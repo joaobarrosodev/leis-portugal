@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -366,9 +368,9 @@ b) Outros meios de comunicação disponibilizados pela Junta de Freguesia.
 
 4 - Os Pais/Encarregados de Educação devem comunicar à Junta de Freguesia qualquer ausência que interfira com a presença do seu educando nas atividades desenvolvidas através dos seguintes meios:
 
-a) Correio eletrónico - freguesiadailha@gmail.com;
+a) Correio eletrónico - [número];
 
-b) Contacto telefónico - 968 516 277.
+b) Contacto telefónico - [número].
 
 ### CAPÍTULO IV — COORDENAÇÃO E RECURSOS HUMANOS
 

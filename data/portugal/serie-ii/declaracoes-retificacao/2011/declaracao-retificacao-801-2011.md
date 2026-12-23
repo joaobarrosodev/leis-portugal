@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 801/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 40, de 25 de Fevereiro de 2011, a p. 9914, o despacho n.º 3760/2011, rectifica-se que onde se lê «contrato de trabalho em funções públicas por tempo indeterminado do Licenciado Marco Alexandre dos Santos Ferreira Lopes» deve ler-se «contrato de trabalho em funções públicas por tempo indeterminado, em período experimental de 180 dias, do licenciado Marco Alexandre dos Santos Ferreira Lopes».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 40, de 25 de Fevereiro de 2011, a p. 9914, o despacho n.º 3760/2011, rectifica-se que onde se lê «contrato de trabalho em funções públicas por tempo indeterminado do Licenciado [nome]» deve ler-se «contrato de trabalho em funções públicas por tempo indeterminado, em período experimental de 180 dias, do licenciado [nome]».
 
 29 de Abril de 2011. - O Director, João Sàágua.
 

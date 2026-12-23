@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -385,7 +387,7 @@ Os estacionamentos permanentes renovam-se automaticamente, nos termos do previst
 
 ###### Artigo 19.º — Lista de espera
 
-1 - Os pedidos dos interessados ficam em lista de espera após o envio de e-mail para o endereço: nautica@portodelisboa.pt, com a seguinte informação:
+1 - Os pedidos dos interessados ficam em lista de espera após o envio de e-mail para o endereço: [número], com a seguinte informação:
 
 1.1 - Informação do cliente: Nome, contacto, endereço de email e número de telefone
 

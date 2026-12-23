@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,21 +86,21 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada ao abrigo do disposto da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), de acordo com o estipulado no n.º 1 do artigo 167.º e no n.º 2 do artigo 222.º do mesmo estatuto e conforme o estabelecido no artigo 2.º da portaria 1129/2000, de 29 de novembro, ingressar na classe de Técnicos Superiores Navais os seguintes militares:
 
-91049062 TEN TSN (EDU) RC Mónica Catarina da Silva Cardoso
+[número] TEN TSN (EDU) RC [nome]
 
-91025072 TEN TSN (JUR) RC Fernanda Maria Costa e Costa
+[número] TEN TSN (JUR) RC [nome]
 
-91053072 TEN TSN (JUR) RC Helena Isabel Nunes Ramos
+[número] TEN TSN (JUR) RC [nome]
 
-91020062 TEN TSN (INF) RC Michael Sá de Araújo
+[número] TEN TSN (INF) RC [nome]
 
-91040072 TEN TSN (ECON) RC Márcia Dias Lopes Ventura
+[número] TEN TSN (ECON) RC [nome]
 
 no posto de subtenente, a contar de 07 de março de 2013, data a partir da qual lhes conta a respetiva antiguidade e lhes são devidos os vencimentos do novo posto, ficando colocados na 1.ª posição remuneratória do novo posto, tendo direito, se aplicável, ao diferencial remuneratório previsto no n.º 2 do artigo 12.º do decreto-lei n.º 328/99, de 18 de agosto, conforme previsto no n.º 2 do artigo 34.º do Decreto-Lei n.º 296/09, de 14 de outubro.
 
 Conforme estipulado no n.º 4 do artigo 167.º do EMFAR, os segundos-tenentes RC ficam graduados no posto de segundo-tenente, sendo-lhes aplicável o previsto no n.º 5 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 de outubro.
 
-Estes militares, uma vez ingressados, e tal como vão ordenados, deverão ser colocados na lista de antiguidade e classe à esquerda do 9103605 subtenente da classe de Técnicos Superiores Navais Hugo César da Cruz Lourenço Ferreira.
+Estes militares, uma vez ingressados, e tal como vão ordenados, deverão ser colocados na lista de antiguidade e classe à esquerda do [número] subtenente da classe de Técnicos Superiores Navais [nome].
 
 12-04-2013. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

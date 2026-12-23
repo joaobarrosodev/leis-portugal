@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 1636/2002 (2.ª série)
 
-Portaria n.º 1636/2002 (2.ª série). - Lotações normais dos navios das classes "Vasco da Gama" e "Comandante João Belo" - MOD. - Manda o Chefe do Estado-Maior da Armada, no uso da competência que lhe é conferida pelo artigo 8.º da [Lei n.º 111/91](https://diariodarepublica.pt/dr/detalhe/lei/111-1991-404104), de 29 de Agosto (LOBOFA), e nos termos do disposto no artigo 1.11 do Regulamento Interno das Forças e Unidades Navais, o seguinte:
+Portaria n.º 1636/2002 (2.ª série). - Lotações normais dos navios das classes "Vasco da Gama" e "Comandante [nome]" - MOD. - Manda o Chefe do Estado-Maior da Armada, no uso da competência que lhe é conferida pelo artigo 8.º da [Lei n.º 111/91](https://diariodarepublica.pt/dr/detalhe/lei/111-1991-404104), de 29 de Agosto (LOBOFA), e nos termos do disposto no artigo 1.11 do Regulamento Interno das Forças e Unidades Navais, o seguinte:
 
 1.º A lotação completa e normal dos navios da classe "Vasco da Gama", aprovada pela portaria do almirante Chefe do Estado-Maior da Armada de 23 de Maio de 1995, com as alterações introduzidas pelas portarias do almirante Chefe do Estado-Maior da Armada n.os 743/99 (2.ª série), de 13 de Julho, e 561/2002 (2.ª série), de 18 de Março, é alterada, pelo que onde se lê:
 
@@ -104,7 +106,7 @@ deve ler-se:
 
 (e) 1 ST-AEL, pode ser SEE; 1 ST-MEC, pode ser EN-MEC ou SEM."
 
-2.º A lotação completa e normal dos navios da classe "Comandante João Belo", modernizados, aprovada pela portaria do almirante Chefe do Estado-Maior da Armada de 1 de Agosto de 1995, com as alterações introduzidas pela portaria do almirante Chefe do Estado-Maior da Armada n.º 743/99 (2.ª série), de 13 de Julho, é alterada da seguinte forma:
+2.º A lotação completa e normal dos navios da classe "Comandante [nome]", modernizados, aprovada pela portaria do almirante Chefe do Estado-Maior da Armada de 1 de Agosto de 1995, com as alterações introduzidas pela portaria do almirante Chefe do Estado-Maior da Armada n.º 743/99 (2.ª série), de 13 de Julho, é alterada da seguinte forma:
 
 Onde se lê:
 

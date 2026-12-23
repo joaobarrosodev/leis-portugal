@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ validation:
 
 Declaração n.º 339/2001 (2.ª série). - Torna-se público que esta Direcção-Geral registou em 19 de Outubro de 2001, com o n.º 03.11.15.02/06.01.P.P., o Plano de Pormenor do Quarteirão 52 - Brandoa, no município da Amadora, aprovado por deliberação de 17 de Setembro de 1998 da Assembleia Municipal da Amadora.
 
-Em anexo a esta declaração publicam-se o Regulamento do Plano, a planta de síntese (planta de implantação) e a planta de condicionantes, desdobrada no cartograma de servidões e no cartograma de RAN e REN.
+Em anexo a esta declaração publicam-se o Regulamento do Plano, a planta de síntese (planta de implantação) e a planta de condicionantes, desdobrada no cartograma de servidões e no cartograma de [nome].
 
 Publica-se também em anexo o extracto da acta n.º 10/98 com a referida deliberação de 17 de Setembro de 1998 da Assembleia Municipal da Amadora.
 

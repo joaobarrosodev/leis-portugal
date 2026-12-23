@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1255/2003 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 5 de Maio de 2003, no âmbito da competência delegada no n.º 1.5 do despacho n.º 21 428/2002, do Secretário de Estado Adjunto do Ministro da Saúde, publicado no Diário da República, 2.ª série, n.º 229, de 3 de Outubro de 2002, e com a anuência do conselho de administração do Hospital de Santa Marta:
 
-Isabel Cristina Guerreiro Martins, enfermeira do quadro de pessoal do Hospital de Santa Marta - autorizada a acumulação de funções na Maternidade do Dr. Alfredo da Costa, até ao limite de dezanove horas semanais, nos termos do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com as alterações introduzidas pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com efeitos a 16 de Julho de 2003, pelo período de mais um ano, eventualmente renovável.
+[nome], enfermeira do quadro de pessoal do Hospital de Santa Marta - autorizada a acumulação de funções na Maternidade do Dr. Alfredo da Costa, até ao limite de dezanove horas semanais, nos termos do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com as alterações introduzidas pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com efeitos a 16 de Julho de 2003, pelo período de mais um ano, eventualmente renovável.
 
 27 de Agosto de 2003. - O Administrador-Delegado, Amândio Antunes.

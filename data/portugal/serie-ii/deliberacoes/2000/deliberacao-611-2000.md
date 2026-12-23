@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 611/2000. - Por deliberação de 9 de Maio de 2000 do conselho directivo:
 
-Helena Maria Ferreira Lacerda Giestas Gouveia Botelho Lemos, a estagiar na carreira técnica superior neste Centro Regional, com contrato administrativo de provimento - nomeada, após concurso, definitivamente, na categoria de técnico superior de 2.ª classe, área funcional de auditoria, da carreira técnica superior, no quadro de pessoal deste Centro Regional, aprovado pela [Portaria n.º 1056/93](https://diariodarepublica.pt/dr/detalhe/portaria/1056-1993-668945), de 21 de Outubro, cessando aquele contrato a partir da data da posse nesta categoria. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], a estagiar na carreira técnica superior neste Centro Regional, com contrato administrativo de provimento - nomeada, após concurso, definitivamente, na categoria de técnico superior de 2.ª classe, área funcional de auditoria, da carreira técnica superior, no quadro de pessoal deste Centro Regional, aprovado pela [Portaria n.º 1056/93](https://diariodarepublica.pt/dr/detalhe/portaria/1056-1993-668945), de 21 de Outubro, cessando aquele contrato a partir da data da posse nesta categoria. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 11 de Maio de 2000. - Pelo Conselho Directivo, a Directora de Serviços de Gestão do Pessoal, Zélia Brito.

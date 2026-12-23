@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 400/2009
 
-A Comissão Instaladora do Instituto Politécnico do Cávado e do Ave, ao abrigo do estabelecido no artigo 29.º, do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho, no artigo 5.º, n.º 3, do [Decreto-Lei n.º 215/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1997-208255), de 18 de Agosto e no artigo 35.º do Código do Procedimento, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, delibera por unanimidade delegar na Administradora do Instituto Politécnico do Cávado e do Ave, Mestre Susana Maria de Oliveira e Silva Gonçalves, no âmbito das atribuições do Instituto e da dotação inscrita no Orçamento de Estado, a competência para autorizar pagamentos, em conjunto com o Presidente do Instituto Politécnico do Cávado e do Ave, Prof. Doutor João Baptista da Costa Carvalho.
+A Comissão Instaladora do Instituto Politécnico do Cávado e do Ave, ao abrigo do estabelecido no artigo 29.º, do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho, no artigo 5.º, n.º 3, do [Decreto-Lei n.º 215/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1997-208255), de 18 de Agosto e no artigo 35.º do Código do Procedimento, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, delibera por unanimidade delegar na Administradora do Instituto Politécnico do Cávado e do Ave, Mestre [nome], no âmbito das atribuições do Instituto e da dotação inscrita no Orçamento de Estado, a competência para autorizar pagamentos, em conjunto com o Presidente do Instituto Politécnico do Cávado e do Ave, Prof. Doutor João Baptista da Costa Carvalho.
 
 A presente delegação de competências não pode ser subdelegada.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ As primeiras referências à igreja paroquial de Chaviães remontam a meados do 
 
 Destas campanhas resultaram, pelo menos, três camadas de pintura mural sobrepostas na capela-mor, arco triunfal e paredes adjacentes da nave, distinguindo-se o programa de transição para a época moderna, desenvolvido em diversos registos enquadrados por barras decorativas, cuja execução e temática se inscrevem numa dinâmica de encomenda regional atribuível a diversas mãos e oficinas. Merece ainda referência a intervenção barroca, nomeadamente a instalação do retábulo de talha da capela-mor e a construção da torre sineira adossada à fachada principal do templo.
 
-A Igreja de Santa Maria Madalena de Chaviães distingue-se, desta forma, pela conservação da sua espacialidade original, pela conjugação entre os elementos românicos, quinhentistas e barrocos, e pela sua condição de exemplar do românico do Alto Minho, com modelos em templos como os de Paderne ou Orada, ilustrando ainda o percurso tradicional dos edifícios de fundação medieval ao longo dos séculos.
+A Igreja de Santa Maria [nome] distingue-se, desta forma, pela conservação da sua espacialidade original, pela conjugação entre os elementos românicos, quinhentistas e barrocos, e pela sua condição de exemplar do românico do Alto Minho, com modelos em templos como os de Paderne ou Orada, ilustrando ainda o percurso tradicional dos edifícios de fundação medieval ao longo dos séculos.
 
 A classificação da Igreja de Santa Maria Madalena, paroquial de Chaviães, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao carácter matricial do bem, ao seu interesse como testemunho simbólico ou religioso, ao seu valor estético, técnico ou material intrínseco, à sua conceção arquitetónica e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1122,7 +1124,7 @@ f) Torneira inserida na tubagem de saída, destinada à recolha de água para an
 
 Natureza dos materiais.
 
-1 - Os reservatórios podem ser construídos em Aço Inox (AISI 316 L ou superior) ou outros materiais, que reúnam as necessárias condições de utilização.
+1 - Os reservatórios podem ser construídos em [nome] (AISI 316 L ou superior) ou outros materiais, que reúnam as necessárias condições de utilização.
 
 2 - Nos reservatórios de água destinada a fins alimentares e sanitários, os materiais e revestimentos usados na sua construção não devem alterar a sua qualidade.
 

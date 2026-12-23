@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -236,7 +238,7 @@ q) Projeto do manual de organização de manutenção com referência às estaç
 
 r) Contrato de Gestão de Aeronavegabilidade entre o Operador de trabalho aéreo e a CAMO ou CAO, se o operador for diferente de tais organizações, por não se encontrar certificado para o efeito;
 
-s) Contrato de Manutenção entre a CAMO ou CAO e AMO, se a CAMO ou CAO for diferente da AMO;
+s) Contrato de Manutenção entre a CAMO ou [nome], se a CAMO ou CAO for diferente da AMO;
 
 t) Outra documentação, se aplicável.
 

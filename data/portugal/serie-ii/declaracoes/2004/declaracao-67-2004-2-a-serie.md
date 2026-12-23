@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 67/2004 (2.ª série)
 
-Declaração n.º 67/2004 (2.ª série). - Pelo despacho n.º 211/04/MEF, de 11 de Fevereiro, da Ministra de Estado e das Finanças, e por despacho de 4 de Dezembro de 2003 do Secretário de Estado Adjunto da Ministra da Justiça, foi concedida a permissão genérica de condução de viaturas automóveis aos técnicos de justiça auxiliares dos Serviços do Ministério Público do Tribunal de Instrução Criminal e Departamento de Investigação e Acção Penal de Lisboa Luís Manuel Alves Moreira Esteves e João Miguel de Campos Sepúlveda. (Não carece de fiscalização prévia do Tribunal de Contas. Os encargos são suportados pelo Orçamento do Estado.)
+Declaração n.º 67/2004 (2.ª série). - Pelo despacho n.º 211/04/MEF, de 11 de Fevereiro, da Ministra de Estado e das Finanças, e por despacho de 4 de Dezembro de 2003 do Secretário de Estado Adjunto da Ministra da Justiça, foi concedida a permissão genérica de condução de viaturas automóveis aos técnicos de justiça auxiliares dos Serviços do Ministério Público do Tribunal de Instrução Criminal e Departamento de Investigação e Acção Penal de Lisboa [nome]. (Não carece de fiscalização prévia do Tribunal de Contas. Os encargos são suportados pelo Orçamento do Estado.)
 
 5 de Março de 2004. - O Subdirector-Geral, J. Matos Mota.

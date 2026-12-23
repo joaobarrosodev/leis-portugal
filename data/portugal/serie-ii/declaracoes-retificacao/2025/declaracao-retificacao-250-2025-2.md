@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Declaração de Retificação n.º 250/2025/2
 
-No Diário da República, 2.ª série, n.º 28, de 10 de fevereiro de 2025, foi publicado com inexatidão o [Aviso n.º 3889/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/3889-2025-906559941), relativo à consolidação da mobilidade intercarreiras para a carreira e categoria de técnico superior da assistente técnica Rosa Maria Gomes Mendes Mascarenhas.
+No Diário da República, 2.ª série, n.º 28, de 10 de fevereiro de 2025, foi publicado com inexatidão o [Aviso n.º 3889/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/3889-2025-906559941), relativo à consolidação da mobilidade intercarreiras para a carreira e categoria de técnico superior da assistente técnica [nome].
 
-Assim, onde se lê «Rosa Maria Gomes Mendes Mascarenhas» deve ler-se «Rosa Maria Gomes Mendes Soares de Mascarenhas».
+Assim, onde se lê «[nome]» deve ler-se «[nome]».
 
 28 de fevereiro de 2025. - O Inspetor-Geral, Luís Filipe Cardoso Lourenço.
 

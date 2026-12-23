@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 119/2006
 
-Por despacho do Ministro de Estado e da Administração Interna de 26 de Junho de 2006, foi punido com a pena disciplinar de repreensão escrita, por violação dos artigos 11.º, n.os 1, alínea a), e 2, alínea a), e 12.º, n.os 1 e 2, alíneas a) e b), do RDGNR ([Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro), previsto e punido pelas disposições conjugadas dos artigos 4.º, n.º 1, 19.º, 27.º, alínea a), 28.º e 41.º, n.os 1 e 2, alínea a), do RDGNR, o sargento-ajudante n.º 1846301, António João dos Santos Noruegas Sapateiro, do Grupo Territorial de Portimão, da Brigada n.º 3 da Guarda Nacional Republicana.
+Por despacho do Ministro de Estado e da Administração Interna de 26 de Junho de 2006, foi punido com a pena disciplinar de repreensão escrita, por violação dos artigos 11.º, n.os 1, alínea a), e 2, alínea a), e 12.º, n.os 1 e 2, alíneas a) e b), do RDGNR ([Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro), previsto e punido pelas disposições conjugadas dos artigos 4.º, n.º 1, 19.º, 27.º, alínea a), 28.º e 41.º, n.os 1 e 2, alínea a), do RDGNR, o sargento-ajudante n.º [número], [nome], do Grupo Territorial de Portimão, da Brigada n.º 3 da Guarda Nacional Republicana.
 
 Esta declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento.
 

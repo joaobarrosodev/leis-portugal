@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ Mediante declaração da entidade emitente e em virtude de ter sido publicado co
 
 Assim, onde se lê:
 
-«Filipa Sttau Monteiro Perestrello de Vasconcelos, [...] pelo período de 20 anos, com início em 10 de Novembro de 2009.»
+«[nome], [...] pelo período de 20 anos, com início em 10 de Novembro de 2009.»
 
 deve ler-se:
 
-«Filipa Sttau Monteiro Perestrello de Vasconcelos, [...] pelo período de 20 anos, com início em 10 de Novembro de 2008.»
+«[nome], [...] pelo período de 20 anos, com início em 10 de Novembro de 2008.»
 
 27 de Outubro de 2009. - O Secretário-Geral, João Nabais.
 

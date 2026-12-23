@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 1845/2009
 
-Por ter saído com inexactidão o [Aviso n.º 12688/2009](https://diariodarepublica.pt/dr/detalhe/aviso/12688-2009-3083256), publicado no Diário da República, 2.ª série, n.º 138, de 20 de Julho de 2009, rectifica-se, onde se lê" foi conferida posse ao docente Alberto Jorge da Silva Machado no dia 08 de Junho" deve ler-se "conferida posse ao docente Alberto Jorge da Silva Machado no dia 08 de Julho".
+Por ter saído com inexactidão o [Aviso n.º 12688/2009](https://diariodarepublica.pt/dr/detalhe/aviso/12688-2009-3083256), publicado no Diário da República, 2.ª série, n.º 138, de 20 de Julho de 2009, rectifica-se, onde se lê" foi conferida posse ao docente [nome] no dia 08 de Junho" deve ler-se "conferida posse ao docente [nome] no dia 08 de Julho".
 
 27 de Julho de 2009. - O Presidente do Conselho Geral Transitório, Ricardo Costa Barros.
 

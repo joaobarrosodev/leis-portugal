@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,20 +88,20 @@ Deliberação n.º 1756/2004 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Carvalhosa e Foz do Douro - US da Foz do Douro:
 
-Elsa Maria Varela Vumbi - início em 1 de Abril de 2004.
+[nome] - início em 1 de Abril de 2004.
 
-Raquel Maria Souza - início em 1 de Abril de 2004.
+[nome] - início em 1 de Abril de 2004.
 
 Centro de Saúde de Gondomar e Foz do Sousa - US de Gondomar:
 
-Madalena Conceição Ramos Oliveira Santos - início em 20 de Abril de 2004.
+[nome] - início em 20 de Abril de 2004.
 
 Centro de Saúde de Soares dos Reis e Oliveira do Douro - US de Soares dos Reis:
 
-Beatriz Silva Ferreira Costa - início em 1 de Abril de 2004.
+[nome] - início em 1 de Abril de 2004.
 
 Centro de Saúde de Vila do Conde e Modivas - US de Modivas:
 
-Maria Celina Faria - início em 8 de Abril de 2004.
+[nome] - início em 8 de Abril de 2004.
 
 6 de Agosto de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

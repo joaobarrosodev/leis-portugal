@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,29 +90,29 @@ Autorizada a prorrogação do regime de horário acrescido, por um período de s
 
 Centro de Saúde de Tábua:
 
-Angelina Maria Silva Simões.
+[nome].
 
-Eduarda Maria Berenguel dos Santos Soares Albergaria.
+[nome].
 
-Ernesto Manuel Julião Gomes.
+[nome].
 
-Fernando Ernesto Rodrigues Branco Brito.
+[nome].
 
-Luísa Maria Branco Rodrigues Brito Coimbra.
+[nome].
 
-Maria de Lurdes Vale Martins Borges.
+[nome].
 
-Maria Odete Borges Gonçalves e Gonçalves.
+[nome].
 
 Autorizado o regime de horário acrescido por um período de seis meses, a partir de 1 de Junho de 2001, aos enfermeiros a seguir designados:
 
-Anabela Maria Castanheira Cardoso.
+[nome].
 
-Maria Alina Nunes Soares Borges.
+[nome].
 
-Maria José da Silva Morais Esteves.
+[nome].
 
-Paulo Jorge de Matos Pais.
+[nome].
 
 (Não carece de fiscalização do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1307/2007
 
-Por deliberação de 14 de Março de 2007 do conselho de administração do Centro Hospitalar de Lisboa (Zona Central), E. P. E., foi autorizada a exoneração da Dr.ª Maria Teresa Loureiro Timóteo, assistente graduada hospitalar de medicina interna, do quadro residual do Centro Hospitalar de Lisboa (Zona Central), E. P. E., Hospital dos Capuchos, com efeitos a 16 de Março de 2007, ao abrigo do artigo 29.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro.
+Por deliberação de 14 de Março de 2007 do conselho de administração do Centro Hospitalar de Lisboa (Zona Central), E. P. E., foi autorizada a exoneração da Dr.ª [nome], assistente graduada hospitalar de medicina interna, do quadro residual do Centro Hospitalar de Lisboa (Zona Central), E. P. E., Hospital dos Capuchos, com efeitos a 16 de Março de 2007, ao abrigo do artigo 29.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro.
 
 14 de Junho de 2007. - O Director de Serviços, Inácio Oliveira.

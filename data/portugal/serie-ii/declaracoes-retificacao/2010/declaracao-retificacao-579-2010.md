@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 579/2010
 
-Para os devidos efeitos se rectifica que no despacho (extracto) n.º 4456/2010, publicado no Diário da República, 2.ª série, n.º 50, de 12 de Março de 2010, na p. 11 700, onde se lê «Doutor Yuri Genekovich Pogorelov» deve ler-se «Doutor Yuriy Genekovich Pogorelov».
+Para os devidos efeitos se rectifica que no despacho (extracto) n.º 4456/2010, publicado no Diário da República, 2.ª série, n.º 50, de 12 de Março de 2010, na p. 11 700, onde se lê «Doutor [nome]» deve ler-se «Doutor [nome]».
 
 18 de Março de 2010. - O Reitor, José Carlos Diogo Marques dos Santos.
 

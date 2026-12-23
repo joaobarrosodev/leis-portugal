@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2112/2002 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 2 de Outubro de 2002:
 
-Hermínia Amélia Vidigal Amaro Lacerda, chefe de serviço de anestesiologia do quadro de pessoal do Hospital de D. Estefânia - autorizada a dispensa da prestação de serviço de urgência nocturno, ao abrigo do disposto no n.º 9 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com efeitos reportados a 1 de Janeiro de 2003.
+[nome], chefe de serviço de anestesiologia do quadro de pessoal do Hospital de D. Estefânia - autorizada a dispensa da prestação de serviço de urgência nocturno, ao abrigo do disposto no n.º 9 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com efeitos reportados a 1 de Janeiro de 2003.
 
 23 de Outubro de 2002. - Pelo Conselho de Administração, o Presidente, Luís Nunes.

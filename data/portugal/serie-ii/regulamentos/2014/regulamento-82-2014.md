@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Dá-se sem efeito a publicação do [Regulamento n.º 358/2013](https://diariodarepublica.pt/dr/detalhe/regulamento/358-2013-2834546), publicado no Diário da República, 2.ª série, n.º 175 de 11 de setembro de 2013.
 
-Por despacho da Presidente do Conselho de Direção da ESEDJTMM, de 14 de fevereiro, de 2014, procedeu-se à anulação do [Regulamento n.º 358/2013](https://diariodarepublica.pt/dr/detalhe/regulamento/358-2013-2834546), publicado no Diário da República, 2.ª série, n.º 175 de 11 de setembro de 2013, relativo aos regimes de reingresso, mudança de curso e transferências para a Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado.
+Por despacho da Presidente do Conselho de Direção da ESEDJTMM, de 14 de fevereiro, de 2014, procedeu-se à anulação do [Regulamento n.º 358/2013](https://diariodarepublica.pt/dr/detalhe/regulamento/358-2013-2834546), publicado no Diário da República, 2.ª série, n.º 175 de 11 de setembro de 2013, relativo aos regimes de reingresso, mudança de curso e transferências para a Escola Superior de Enfermagem Dr. [nome].
 
 14 de fevereiro de 2014. - A Presidente do Conselho Direção, Maria Inês Pereira Dias.
 

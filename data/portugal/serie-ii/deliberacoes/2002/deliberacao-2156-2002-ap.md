@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 2156/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 22 de Agosto de 2002:
 
-Ana Berta Ferreira Esteves Rodrigues - contratada, ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto de Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, e acrescentado pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, pelo perazo de três meses, renovável por um único e igual período, se necessário, para exercer funções de administrador hospitalar de 3.ª classe, com início em 1 de Setembro de 2002.
+[nome] - contratada, ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto de Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, e acrescentado pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, pelo perazo de três meses, renovável por um único e igual período, se necessário, para exercer funções de administrador hospitalar de 3.ª classe, com início em 1 de Setembro de 2002.
 
 11 de Outubro de 2002. - O Chefe da Repartição de Pessoal, António Martins da Silva.

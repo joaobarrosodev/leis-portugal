@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 235/2010
 
-Por ter sido publicado com inexactidão o aviso n.º 19997/2009, no Diário da República, 2.ª série, n.º 216, de 6 de Novembro de 2009, rectifica-se que, a p. 45 245, onde se lê «Patrocínia Leonilde Araújo [...] Secretaria-Geral do Ministério da Defesa Nacional,» deve ler-se «Patrocínia Leonilde Araújo [...] Direcção do Serviço de Pessoal da Marinha,».
+Por ter sido publicado com inexactidão o aviso n.º 19997/2009, no Diário da República, 2.ª série, n.º 216, de 6 de Novembro de 2009, rectifica-se que, a p. 45 245, onde se lê «[nome] [...] Secretaria-Geral do Ministério da Defesa Nacional,» deve ler-se «[nome] [...] Direcção do Serviço de Pessoal da Marinha,».
 
 29 de Janeiro de 2010. - O Presidente do Conselho Directivo, Francisco Bandeira.
 

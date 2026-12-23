@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ O piso 0 apresenta interiormente paredes de alvenaria rebocadas e pintadas, em b
 
 O piso superior tem paredes e pavimentos interiores em madeira, em avançado estado de degradação.
 
-Não possui qualquer processo camarário e encontra-se inscrito na matriz predial urbana da freguesia da praia de Mira sob o n.º 3331 e na Conservatória do Registo Predial de Mira sob o n.º 868, em nome de João Evangelista da Cruz Patarra.
+Não possui qualquer processo camarário e encontra-se inscrito na matriz predial urbana da freguesia da praia de Mira sob o n.º [número] e na Conservatória do Registo Predial [nome] sob o n.º 868, em nome de [nome].
 
 Construção 2
 
@@ -138,6 +140,6 @@ Os pavimentos e tectos são em madeira.
 
 Ambas as construções encontram-se bastante degradadas, sem condições mínimas de utilização, com anomalias que podem colocar em risco a saúde e a segurança das pessoas, podendo motivar acidentes graves.
 
-Não foi encontrado qualquer processo camarário, encontrando-se inscritas na matriz predial urbana da freguesia da praia de Mira sob o n.º 3079 em nome de Maria F. Santos Sampaio Nunes (herdeiros) e na Conservatória do Registo Predial de Mira, com o n.º 1654/20021105, em nome de Maria de Lurdes Teixeira Santos Antunes da Cunha, Maria Fernanda Teixeira Santos de Sampaio Nunes, Maria Helena Teixeira Santos Vieira das Neves e Zulmira Marques de Melo.
+Não foi encontrado qualquer processo camarário, encontrando-se inscritas na matriz predial urbana da freguesia da praia de Mira sob o n.º [número] em nome de [nome] (herdeiros) e na Conservatória do Registo Predial [nome], com o n.º 1654/[número], em nome de [nome], [nome], [nome].
 
 202230378

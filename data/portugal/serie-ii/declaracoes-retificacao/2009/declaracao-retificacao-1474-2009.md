@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,6 +97,6 @@ Na página 209950, em 9, alínea d (3), onde se lê: «(...) Os detentores de ha
 
 Na página 20950, em 12., alínea b) onde se lê «(...) Os candidatos podem requerer a admissão provisória ao concurso quando não puderem apresentar no prazo estabelecido algum dos documentos referidos no número 10 (...)», deve ler-se «(...), (...)» Os candidatos podem requerer a admissão provisória ao concurso quando não puderem apresentar no prazo estabelecido algum dos documentos referidos no número 10, alínea c (...)».
 
-3 de Junho de 2009. - O Presidente da Comissão de Admissão, José Manuel Pinheiro Serôdio Fernandes, MGEN/PILAV.
+3 de Junho de 2009. - O Presidente da Comissão de Admissão, [nome], MGEN/PILAV.
 
 201885927

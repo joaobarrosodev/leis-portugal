@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Perto, três cruzeiros têm ligação directa com o mesmo culto e datam dos séc
 
 A construção do principal cruzeiro no adro do Santuário, em meados do século xvi, reflecte o período de apogeu que, então, o monte da Atalaia viveu. O Cruzeiro principal foi construído em 1551, conforme dupla inscrição na base da cruz, ficando a dever-se à confraria de Lisboa, certamente uma das mais importantes (senão mesmo a mais importante) de quantas chegaram a constituir-se. Este Cruzeiro assume-se como um elemento fundamental no ritual efectuado quando os Círios chegavam em procissão à Atalaia. Do grupo de Cruzeiros da Atalaia fazem parte outros dois, colocados lateralmente ao santuário, respectivamente nas estradas de Pegões e Alcochete.
 
-A fixação da zona especial de protecção (ZEP) da Igreja de Nossa Senhora da Atalaia e de Três Cruzeiros na sua envolvente tem em conta a sua implantação e assegura e protege a zona envolvente próxima do imóvel, salvaguardando o seu enquadramento, enfiamento visual e pontos de vista, relevantes para a defesa do contexto e espaço de romaria, do conjunto classificado.
+A fixação da zona especial de protecção (ZEP) da Igreja de Nossa Senhora da [nome] na sua envolvente tem em conta a sua implantação e assegura e protege a zona envolvente próxima do imóvel, salvaguardando o seu enquadramento, enfiamento visual e pontos de vista, relevantes para a defesa do contexto e espaço de romaria, do conjunto classificado.
 
 Foram cumpridos os procedimentos de audição de todos os interessados previstos no artigo 27.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, bem como nos artigos 100.º e seguintes do Código do Procedimento Administrativo;
 

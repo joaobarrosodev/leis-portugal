@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2540362:por
 title: Deliberação n.º 648/2011
 short_title: null
-summary: Nomeação, em regime de substituição, como directora da Unidade de Aprovisionamento e Logística, da licenciada Maria
-  Alexandra Bento Pires Videira
+summary: Nomeação, em regime de substituição, como directora da Unidade de Aprovisionamento e Logística, da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,33 +100,17 @@ Considerando que cessou no seu termo, a 31 de Janeiro de 2011, a comissão de se
 
 Considerando a natural morosidade das formalidades e diligências para a promoção e realização do procedimento concursal para recrutamento e provimento do cargo dirigente em apreço, e atenta a natureza das competências ao mesmo cometidas,
 
-Considerando que a licenciada Maria Alexandra Bento Pires Videira, técnica superior do mapa de pessoal do Instituto de Gestão Financeira da Segurança Social, apresenta o perfil de competências, experiência e conhecimentos adequados para o desempenho do cargo de Directora de Unidade de Aprovisionamento e Logística,
+Considerando que a licenciada [nome], técnica superior do mapa de pessoal do Instituto de Gestão Financeira da Segurança Social, apresenta o perfil de competências, experiência e conhecimentos adequados para o desempenho do cargo de Directora de Unidade de Aprovisionamento e Logística,
 
 O Conselho Directivo deliberou, em 3 de Fevereiro 2010, o seguinte:
 
-a) Nomear a licenciada Maria Alexandra Bento Pires Videira, Directora de Unidade de Aprovisionamento e Logística, cargo de direcção intermédia de 2.º grau da Administração Pública, conforme o disposto no n.º 5 do artigo 41.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 1637-A/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1637-a-2007-529218), de 31 de Dezembro,
+a) Nomear a licenciada [nome], Directora de Unidade de Aprovisionamento e Logística, cargo de direcção intermédia de 2.º grau da Administração Pública, conforme o disposto no n.º 5 do artigo 41.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 1637-A/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1637-a-2007-529218), de 31 de Dezembro,
 
 b) A presente nomeação é feita em regime de substituição, nos termos e para os efeitos previstos no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto; e produz efeitos a 1 de Fevereiro de 2011.
 
 Nota Curricular
 
-Maria Alexandra Bento Pires Videira
-
-Licenciatura em Gestão pela Universidade Internacional
-
-Funções e cargos desempenhados:
-
-Directora de Unidade de Aprovisionamento e Logística na Casa Pia de Lisboa; Formadora do módulo de material management do Sistema de Informação Financeira, na Segurança Social;
-
-Técnica Superior no grupo de trabalho do Sistema de Informação Financeira do IGFSS, I. P.;
-
-Responsável do Aprovisionamento pela Gestão de Stocks do IGFSS, I. P.;
-
-Integrada no grupo de Trabalho de Reorganização e Informatização do Serviço de Gestão de Recursos Humanos do HSM;
-
-Responsável pelo Atendimento Público nas áreas de Enfermagem, Administrativa e Auxiliar do HSM;
-
-Secretariado da Gestão de Recursos Humanos do HSM.
+[…]
 
 17 de Fevereiro de 2011. - A Presidente do Conselho Directivo, Maria Cristina Ricardo Inês Fangueiro.
 

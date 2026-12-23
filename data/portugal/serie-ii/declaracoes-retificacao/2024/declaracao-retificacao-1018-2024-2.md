@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,8 +111,8 @@ Avaliação final do período experimental
 
 | Nome | Período | Classificação final | Resultado |
 | --- | --- | --- | --- |
-| Ana Paula Vieira Perpétua Teixeira | 90 dias com início em 01/07/2024 | 17,82 valores | Concluiu com sucesso o período experimental |
-| Maria da Graça Rodrigues | 90 dias com início em 01/07/2024 | 13,64 valores | Concluiu com sucesso o período experimental |
+| [nome] | 90 dias com início em 01/07/2024 | 17,82 valores | Concluiu com sucesso o período experimental |
+| [nome] | 90 dias com início em 01/07/2024 | 13,64 valores | Concluiu com sucesso o período experimental |
 
 Da homologação cabe recurso nos termos do regime geral do contencioso administrativo.
 

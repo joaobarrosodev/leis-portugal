@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 859/2004 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 24 de Março de 2004:
 
-António João Pereira dos Santos Beirão Amador, assistente hospitalar de pediatria médica do quadro de pessoal do Hospital de Nossa Senhora do Rosário, S. A., colocado no Hospital de D. Estefânia em regime de acumulação de funções - autorizada a licença parental por dois meses e 15 dias, ao abrigo do disposto na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 70/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2000-281661), de 4 de Maio, com início a 1 de Abril de 2004.
+[nome], assistente hospitalar de pediatria médica do quadro de pessoal do Hospital de Nossa Senhora do Rosário, S. A., colocado no Hospital de D. Estefânia em regime de acumulação de funções - autorizada a licença parental por dois meses e 15 dias, ao abrigo do disposto na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 70/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2000-281661), de 4 de Maio, com início a 1 de Abril de 2004.
 
 31 de Março de 2004. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

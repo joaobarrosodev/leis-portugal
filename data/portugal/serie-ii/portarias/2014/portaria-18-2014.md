@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2098335:por
 title: Portaria n.º 18/2014
 short_title: null
-summary: Promoção por distinção ao posto de cabo-chefe do Cabo de infantaria nº 1950856, António Manuel Pereira Coelho Avelãs,
-  da Guarda Nacional Republicana
+summary: Promoção por distinção ao posto de cabo-chefe do Cabo de infantaria nº [número], [nome], da Guarda Nacional Republicana
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ Considerando o reconhecimento pela sua dedicação, determinação, abnegação 
 
 Considerando ainda as excecionais qualidades profissionais, sentido do dever, elevado profissionalismo e total dedicação à causa pública, demonstradas pelo desempenho das suas funções, caracterizadas por elevado risco, no âmbito da sua especialidade de inativação de engenhos explosivos improvisados, cuja prática revelou atos de coragem e excecional abnegação na defesa, mesmo com sacrifício da própria vida, de pessoas e bens, tendo, em consequência de um acidente ocorrido em serviço, causado por uma explosão, sofrido graves e irreparáveis lesões corporais e uma incapacidade permanente parcial (IPP) de 69,7% (sessenta e nove vírgula sete por cento);
 
-Manda o Governo da República Portuguesa, pelo Ministro da Administração Interna, ao abrigo do n.º 6 do artigo 121.º e da alínea b) do n.º 1 do artigo 143.º do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo [Decreto-Lei n.º 297/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), de 14 de outubro, com as alterações introduzidas pela Declaração de Retificação n.º 92/2009, de 27 de novembro, promover ao posto de cabo-chefe, por distinção, em conformidade com o previsto no n.º 1 e na alínea a) do n.º 2 do artigo 121.º do mesmo Estatuto, o Cabo de Infantaria (1950856) António Manuel Pereira Coelho Avelãs, desde 19 de julho de 2007, de acordo com a alínea c) do n.º 1 do artigo 132.º do EMGNR, data a partir da qual conta a respetiva antiguidade e lhe são devidos os vencimentos do novo posto.
+Manda o Governo da República Portuguesa, pelo Ministro da Administração Interna, ao abrigo do n.º 6 do artigo 121.º e da alínea b) do n.º 1 do artigo 143.º do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo [Decreto-Lei n.º 297/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), de 14 de outubro, com as alterações introduzidas pela Declaração de Retificação n.º 92/2009, de 27 de novembro, promover ao posto de cabo-chefe, por distinção, em conformidade com o previsto no n.º 1 e na alínea a) do n.º 2 do artigo 121.º do mesmo Estatuto, o Cabo de Infantaria ([número]) [nome], desde 19 de julho de 2007, de acordo com a alínea c) do n.º 1 do artigo 132.º do EMGNR, data a partir da qual conta a respetiva antiguidade e lhe são devidos os vencimentos do novo posto.
 
 30 de dezembro de 2013. - O Ministro da Administração Interna, Miguel Bento Martins Costa Macedo e Silva.
 

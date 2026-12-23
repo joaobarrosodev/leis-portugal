@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 646/2004
 
-Deliberação n.º 646/2004. - Em reunião de 27 de Fevereiro do conselho de administração do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia de Lisboa, S. A., foi deliberado autorizar o pedido de licença sem vencimento de longa duração da assistente administrativa Sandra Marina da Conceição Machado Paulo, a partir de 3 de Maio de 2004.
+Deliberação n.º 646/2004. - Em reunião de 27 de Fevereiro do conselho de administração do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia de Lisboa, S. A., foi deliberado autorizar o pedido de licença sem vencimento de longa duração da assistente administrativa [nome], a partir de 3 de Maio de 2004.
 
 15 de Abril de 2004. - A Administradora Executiva, Teresa Delgado.

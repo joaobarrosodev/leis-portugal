@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 2/2003 (2.ª série) - AP. - Por despacho do conselho de administração do Hospital de Cândido de Figueiredo de 5 de Dezembro de 2002:
 
-Áurea Maria Neves Varela, profissional de enfermagem - autorizada a prorrogação do regime de trabalho de horário acrescido de quarenta e duas horas semanais por mais um ano, com efeitos a 1 de Dezembro de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], profissional de enfermagem - autorizada a prorrogação do regime de trabalho de horário acrescido de quarenta e duas horas semanais por mais um ano, com efeitos a 1 de Dezembro de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 10 de Dezembro de 2002. - O Administrador-Delegado, José Manuel Lopes Martins.

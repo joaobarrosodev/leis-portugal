@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ Funcionamento
 
 1 - O Gabinete de Apoio à Família pode ser contactado presencialmente, por e-mail ou telefone no horário de atendimento em vigor na Câmara Municipal de Baião, de segunda a sexta-feira.
 
-2 - Para efeitos do disposto no número anterior a morada do Gabinete de Apoio à Família é a Rua Comandante Agatão Lança, 59, Campelo, 4640 -147 Baião, com o número de telefone 255 541 390 e o e-mail: social@cm-baiao.pt.
+2 - Para efeitos do disposto no número anterior a morada do Gabinete de Apoio à Família é a Rua Comandante Agatão Lança, 59, Campelo, 4640 -147 Baião, com o número de telefone [número] e o e-mail: social@cm-baiao.pt.
 
 3 - Em termos de funcionamento, o Gabinete de Apoio à Família prima pelo atendimento agendado por forma a garantir os padrões de qualidade, nos seguintes moldes:
 

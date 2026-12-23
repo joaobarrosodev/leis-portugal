@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,33 +86,33 @@ validation:
 
 Por proposta da Direcção Clínica o Conselho de Administração do Hospital Distrital da Figueira da Foz, EPE, deliberou na sua reunião de 16/04/2009, nomear os seguintes Directores de Serviço, com efeitos reportados a 1 de Abril de 2009:
 
-Directora do Serviço de Anestesiologia - Dr.ª Maria Emília Vicente Trindade Simões, Assistente Graduada de Anestesiologia;
+Directora do Serviço de Anestesiologia - Dr.ª [nome], Assistente Graduada de Anestesiologia;
 
-Director do Bloco Operatório - Dr. Sérgio Vieira Martins, Assistente Graduado de Ortopedia;
+Director do Bloco Operatório - Dr. [nome], Assistente Graduado de Ortopedia;
 
-Director do Serviço de Cirurgia Geral - Dr. Alberto Ferreira Seabra, Chefe de Serviço de Cirurgia Geral;
+Director do Serviço de Cirurgia Geral - Dr. [nome], Chefe de Serviço de Cirurgia Geral;
 
-Directora das Consultas Externas - Dr.ª Maria Isabel dos Anjos Pereira Mateus, Assistente Graduada de Pneumologia;
+Directora das Consultas Externas - Dr.ª [nome], Assistente Graduada de Pneumologia;
 
-Serviço de Especialidades Cirúrgicas e Serviço de Ginecologia/Obstetrícia - Dr. Joaquim José Branco da Rocha, Assistente Graduado e Ginecologia/Obstetrícia;
+Serviço de Especialidades Cirúrgicas e Serviço de Ginecologia/Obstetrícia - Dr. [nome], Assistente Graduado e Ginecologia/Obstetrícia;
 
-Serviço de Especialidades Médicas - Dr.ª Maria da Conceição Machado Veloso Gomes Morais, Chefe de Serviço de Neurologia;
+Serviço de Especialidades Médicas - Dr.ª [nome], Chefe de Serviço de Neurologia;
 
-Serviço de Imagiologia - Dr. José Miguel Bento Dias Ferreira, Chefe de Serviço de Imagiologia;
+Serviço de Imagiologia - Dr. [nome], Chefe de Serviço de Imagiologia;
 
-Serviço de Imunohemoterapia - Dr.ª Maria Eduarda Coelho Castanheira Carvalho D'Antas Ferrão, Chefe de Serviço de Imunohemoterapia;
+Serviço de Imunohemoterapia - Dr.ª [nome], Chefe de Serviço de Imunohemoterapia;
 
-Serviço de Medicina - Dr.ª Maria Amélia Fonseca Pereira, Chefe de Serviço de Medicina Interna;
+Serviço de Medicina - Dr.ª [nome], Chefe de Serviço de Medicina Interna;
 
-Serviço de Medicina Física e Reabilitação - Dr. Jorge Manuel Pimentel de Almeida, Assistente Graduado de Medicina Física e Reabilitação;
+Serviço de Medicina Física e Reabilitação - Dr. [nome], Assistente Graduado de Medicina Física e Reabilitação;
 
-Serviço de Ortopedia - Dr. Fernando Alberto Gonçalves Pereira, Assistente Graduado de Ortopedia;
+Serviço de Ortopedia - Dr. [nome], Assistente Graduado de Ortopedia;
 
-Serviço de Patologia Clínica - Dr.ª Maria Natália Pina dos Reis Novais, Assistente Graduada de Patologia Clínica;
+Serviço de Patologia Clínica - Dr.ª [nome], Assistente Graduada de Patologia Clínica;
 
-Serviço de Pediatria - Dr. Nuno Oliveira Figueiredo, Chefe de Serviço de Pediatria;
+Serviço de Pediatria - Dr. [nome], Chefe de Serviço de Pediatria;
 
-Serviço de Urgência - Dr. Abílio Manuel Dias Gonçalves, Assistente Graduado de Medicina Interna.
+Serviço de Urgência - Dr. [nome], Assistente Graduado de Medicina Interna.
 
 (Isento de fiscalização do Tribunal de Contas)
 

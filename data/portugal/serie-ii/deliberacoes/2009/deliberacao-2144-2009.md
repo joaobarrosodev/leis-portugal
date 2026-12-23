@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,33 +93,33 @@ Nos termos do n.º 6 do artigo 36.º da [Portaria n.º 83-A/2009](https://diario
 
 Concurso de Assistente Operacional
 
-1.º Susana Cristina Balhé Marques Barbosa Mocho - 12,83 valores;
+1.º [nome] - 12,83 valores;
 
-2.º Sílvia Barros de Almeida Rosa - 12,79 valores;
+2.º [nome] - 12,79 valores;
 
-3.º Maria da Piedade de Oliveira Nuno Policarpo - 12,71 valores;
+3.º [nome] - 12,71 valores;
 
-4.º Denise Pedro Mendonça Santana Logrado - 12,50 valores;
+4.º [nome] - 12,50 valores;
 
-5.º Carlos Alberto Victor Monteiro Perpétuo - 12,42 valores
+5.º [nome] - 12,42 valores
 
-6.º Cristina Maria Rodrigues de Oliveira - 12,13 valores;
+6.º [nome] - 12,13 valores;
 
-7.º Ricardo José Mansidão Fernandes - 11,96 valores;
+7.º [nome] - 11,96 valores;
 
-8.º Joana Timóteo Vitorino - 11,54 valores;
+8.º [nome] - 11,54 valores;
 
-9.º Francisco Alexandre Rodrigues Correia - 10,92 valores;
+9.º [nome] - 10,92 valores;
 
-10.º Sérgio João Braga Moita da Luz Caeiro - 10,67 valores;
+10.º [nome] - 10,67 valores;
 
-11.º Ana Maria Oliveira dos Reis - 10,50 valores
+11.º [nome] - 10,50 valores
 
 Candidatos excluídos
 
-Maria Isabel Farinha Bolseiro Quita
+[nome]
 
-Carla Alice de Almeida Nunes Prata
+[nome]
 
 7 de Julho de 2009. - A Presidente, Susana da Rosa Correia de Almeida.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182033238:por
 title: Portaria n.º 450/2022
 short_title: null
-summary: Concessão da Medalha da Defesa Nacional, de 1.ª classe, ao Coronel António Alberto Crispim Paradelo
+summary: Concessão da Medalha da Defesa Nacional, de 1.ª classe, ao Coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,21 +88,21 @@ validation:
 
 # Portaria n.º 450/2022
 
-Louvo, por proposta do diretor-geral de Política de Defesa Nacional, o 12282686, Coronel de Artilharia António Alberto Crispim Paradelo, pela extraordinária dedicação, sentido de serviço público e constante lealdade demonstrados no desempenho, desde 6 de outubro de 2020, das funções de assessor especial da Direção-Geral de Política de Defesa Nacional (DGPDN).
+Louvo, por proposta do diretor-geral de Política de Defesa Nacional, o [número], Coronel de [nome], pela extraordinária dedicação, sentido de serviço público e constante lealdade demonstrados no desempenho, desde 6 de outubro de 2020, das funções de assessor especial da Direção-Geral de Política de Defesa Nacional (DGPDN).
 
-O Coronel António Alberto Crispim Paradelo, na situação de reserva na efetividade de serviço, constitui um exemplo de abnegação e de zelo nas inúmeras e exigentes responsabilidades que lhe estão atribuídas, demonstrando disponibilidade e diligência dignas de reconhecimento público.
+O Coronel [nome], na situação de reserva na efetividade de serviço, constitui um exemplo de abnegação e de zelo nas inúmeras e exigentes responsabilidades que lhe estão atribuídas, demonstrando disponibilidade e diligência dignas de reconhecimento público.
 
 Na qualidade de assessor especial da Direção por ele passa a vasta maioria das atividades de coordenação e supervisão de agenda, estando-lhe ainda confiada, devido ao seu conhecimento e experiência, a exigente triagem diária de todos os documentos recebidos e enviados.
 
 Merece igualmente realce a sua participação no âmbito das comemorações das três décadas da DGPDN, do envolvimento profundo desta Direção-Geral durante a Presidência Portuguesa da UE, da Primeira Edição do Prémio DGPDN, bem como na gestão interna da pandemia COVID-19.
 
-No extraordinário desempenho da sua missão de apoio à Direção, o Coronel António Alberto Crispim Paradelo tem revelado assinalável sentido de dever e elevada competência técnico-profissional, distinguindo-se pela eficácia e espírito de equipa. As suas relevantes qualidades pessoais, de entre as quais se distingue o fácil trato, são igualmente reconhecidas por todos aqueles com quem se cruza, contribuindo para um ambiente de trabalho saudável, necessário ao bom funcionamento desta Direção-Geral.
+No extraordinário desempenho da sua missão de apoio à Direção, o Coronel [nome] tem revelado assinalável sentido de dever e elevada competência técnico-profissional, distinguindo-se pela eficácia e espírito de equipa. As suas relevantes qualidades pessoais, de entre as quais se distingue o fácil trato, são igualmente reconhecidas por todos aqueles com quem se cruza, contribuindo para um ambiente de trabalho saudável, necessário ao bom funcionamento desta Direção-Geral.
 
-O Coronel António Alberto Crispim Paradelo tem demonstrado grande capacidade de adaptação, colaboração, entreajuda, sentido prático e elevados dotes de carácter, características que lhe granjeiam a estima e o respeito dos seus pares e superiores hierárquicos, creditando-o como um exemplo a seguir.
+O Coronel [nome] tem demonstrado grande capacidade de adaptação, colaboração, entreajuda, sentido prático e elevados dotes de carácter, características que lhe granjeiam a estima e o respeito dos seus pares e superiores hierárquicos, creditando-o como um exemplo a seguir.
 
-Atento quanto precede, considero de elementar justiça dar público testemunho da forma como o Coronel António Alberto Crispim Paradelo tem vindo a desempenhar as suas funções na DGPDN, pautando a sua ação por um vincado sentido de serviço público e contribuindo efetivamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Atento quanto precede, considero de elementar justiça dar público testemunho da forma como o Coronel [nome] tem vindo a desempenhar as suas funções na DGPDN, pautando a sua ação por um vincado sentido de serviço público e contribuindo efetivamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 1.ª classe, ao Coronel António Alberto Crispim Paradelo.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 1.ª classe, ao Coronel [nome].
 
 25 de março de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

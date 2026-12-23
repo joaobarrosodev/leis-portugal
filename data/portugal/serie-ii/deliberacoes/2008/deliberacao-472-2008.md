@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,32 +92,32 @@ validation:
 
 Por despacho de 25 de Janeiro de 2008, por subdelegação do contra-almirante Director do Serviço de Pessoal, ingresso na categoria de sargentos dos quadros permanentes, no posto de segundo-sargento da classe de electrotécnicos, nos termos do n.º 1 do artigo 260.º do Estatuto dos Militares das Forças Armadas ([Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto), ficando no quadro, os seguintes militares:
 
-9309703, segundo-marinheiro V RC Andreia Daniela Esteves Alves.
+[número], segundo-marinheiro V RC [nome].
 
-9325202, segundo-marinheiro E RC Ricardo André Pinhal Leite Ferreira.
+[número], segundo-marinheiro E RC [nome].
 
-9336501, segundo-marinheiro CM RC Helder Duarte Carvalho Laranjeira.
+[número], segundo-marinheiro CM RC [nome].
 
-9333001, segundo-marinheiro E RC Virgílio Emanuel Couto da Silva.
+[número], segundo-marinheiro E RC [nome].
 
-9320703, segundo-marinheiro E RC Leonel José Afonso Mateus.
+[número], segundo-marinheiro E RC [nome].
 
-9332101, segundo-marinheiro E RC Luís Miguel Oliveira Marques.
+[número], segundo-marinheiro E RC [nome].
 
-311902, segundo-marinheiro L RC Ricardo Filipe Rodrigues Celorico.
+[número], segundo-marinheiro L RC [nome].
 
-9311503, segundo-marinheiro E RC Pedro Humberto Inês Caçador.
+[número], segundo-marinheiro E RC [nome].
 
-9343902, segundo-marinheiro R RC Samir Figueiredo Yahiaoui.
+[número], segundo-marinheiro R RC [nome].
 
-9315500, cabo M QP Pedro Miguel Caboz Malaquias.
+[número], cabo M QP [nome].
 
-9332096, cabo T QP Marco Paulo Ribeiro Martins Dias.
+[número], cabo T QP [nome].
 
-9318899, cabo R QP Liliana Maria Castro Moreira.
+[número], cabo R QP [nome].
 
 Ingressam a contar de 01 de Outubro de 2007, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o n.º 3 do artigo 260.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto.
 
-Ficam colocados na escala de antiguidade à esquerda do, 9309701, segundo-sargento ETI Toni Anciães de Jesus, pela ordem indicada.
+Ficam colocados na escala de antiguidade à esquerda do, [número], segundo-sargento [nome], pela ordem indicada.
 
 25 de Janeiro de 2008. - O Chefe da Repartição, José António Peixoto de Queiroz, capitão-de-mar-e-guerra.

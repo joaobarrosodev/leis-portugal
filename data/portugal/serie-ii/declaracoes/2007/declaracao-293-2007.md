@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3230605:por
 title: Declaração n.º 293/2007
 short_title: null
-summary: Desistência de equiparação a bolseiro da Dr.ª Estela Maria Sousa Silveira Fabião
+summary: Desistência de equiparação a bolseiro da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

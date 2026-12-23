@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,11 +150,11 @@ Comissão coordenadora
 
 Docentes que constituem a comissão coordenadora:
 
-Prof. Doutor João Manuel da Costa Amado;
+Prof. [nome];
 
-Prof. Doutor João José Lopes Gomes;
+Prof. [nome];
 
-Mestre António Rui Marcelino Leal.
+Mestre [nome].
 
 7.º
 

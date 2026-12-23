@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,25 +96,25 @@ Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 8, d
 
 «5 - O júri tem a seguinte composição:
 
-Presidente - Dra. Paula Crispim, Directora de Serviços de Planeamento, Orçamento e Conta do DGA, designado pelo Secretário-Geral, nos termos da alínea a) do n.º 3 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção introduzida pela Lei n.º 51/2000, de 30 de Agosto.
+Presidente - Dra. [nome], Directora de Serviços de Planeamento, Orçamento e Conta do DGA, designado pelo Secretário-Geral, nos termos da alínea a) do n.º 3 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção introduzida pela Lei n.º 51/2000, de 30 de Agosto.
 
-1.º Vogal efectivo - Dra. Maria do Rosário Costa e Silva da Veiga, designada pelo Instituto Superior de Ciências do Trabalho e da Empresa, nos termos da alínea c) do n.º 3 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção introduzida pela Lei n.º 51/200, de 30 de Agosto.
+1.º Vogal efectivo - Dra. [nome], designada pelo Instituto Superior de Ciências do Trabalho e da Empresa, nos termos da alínea c) do n.º 3 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção introduzida pela Lei n.º 51/200, de 30 de Agosto.
 
-2.º Vogal efectivo - Dra. Elsa Francisco, Directora de Serviços da Administração Financeira, designada nos termos da alínea b) do n.º 3 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção introduzida pela Lei n.º 51/200, de 30 de Agosto.»
+2.º Vogal efectivo - Dra. [nome], Directora de Serviços da Administração Financeira, designada nos termos da alínea b) do n.º 3 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção introduzida pela Lei n.º 51/200, de 30 de Agosto.»
 
 deve ler-se:
 
 «5 - O júri tem a seguinte composição:
 
-Presidente - Dra. Paula Crispim, Directora de Serviços de Planeamento, Orçamento e Conta do DGA, designado pelo Secretário-Geral, nos termos da alínea a) do n.º 3 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção introduzida pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.
+Presidente - Dra. [nome], Directora de Serviços de Planeamento, Orçamento e Conta do DGA, designado pelo Secretário-Geral, nos termos da alínea a) do n.º 3 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção introduzida pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.
 
-1.º Vogal efectivo - Dra. Maria do Rosário Costa e Silva da Veiga, designada pelo Instituto Superior de Ciências do Trabalho e da Empresa, nos termos da alínea c) do n.º 3 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção introduzida pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.
+1.º Vogal efectivo - Dra. [nome], designada pelo Instituto Superior de Ciências do Trabalho e da Empresa, nos termos da alínea c) do n.º 3 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção introduzida pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.
 
-2.º Vogal efectivo - Dra. Elsa Francisco, Directora de Serviços da Administração Financeira do DGA, designada nos termos da alínea b) do n.º 3 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção introduzida pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, que substituirá a presidente nas suas ausências e impedimentos.
+2.º Vogal efectivo - Dra. [nome], Directora de Serviços da Administração Financeira do DGA, designada nos termos da alínea b) do n.º 3 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção introduzida pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, que substituirá a presidente nas suas ausências e impedimentos.
 
-1.º Vogal suplente - Eng.º Francisco Mira, Chefe de Divisão de Estudos, Organização e Monitorização da Direcção de Serviços de Planeamento, Orçamento e Conta do DGA.
+1.º Vogal suplente - Eng.º [nome], Chefe de Divisão de Estudos, Organização e Monitorização da Direcção de Serviços de Planeamento, Orçamento e Conta do DGA.
 
-2.º Vogal Suplente - Dr. Miguel Augusto Henriques, Chefe de Divisão de Gestão Orçamental da Direcção de Serviços de Administração Financeira do DGA»
+2.º Vogal Suplente - Dr. [nome], Chefe de Divisão de Gestão Orçamental da Direcção de Serviços de Administração Financeira do DGA»
 
 O prazo de candidaturas é prorrogado por mais 10 dias úteis contados a partir da publicação desta rectificação, sem prejuízo das candidaturas já entregues.
 

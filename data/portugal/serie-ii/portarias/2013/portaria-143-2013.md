@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2228362:por
 title: Portaria n.º 143/2013
 short_title: null
-summary: Concessão da medalha de serviços distintos, de grau ouro, ao Major-General José Filipe da Silva Arnaut Moreira
+summary: Concessão da medalha de serviços distintos, de grau ouro, ao Major-General [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 143/2013
 
-Louvo o major-general, NIM 17073280, José Filipe da Silva Arnaut Moreira, pela forma muito distinta, altamente eficiente e excecionalmente competente, como desempenhou as exigentes funções de chefe do Gabinete do Ministro da Defesa Nacional, no período compreendido entre 22 de junho 2011 e 15 de fevereiro de 2013.
+Louvo o major-general, NIM [número], [nome], pela forma muito distinta, altamente eficiente e excecionalmente competente, como desempenhou as exigentes funções de chefe do Gabinete do Ministro da Defesa Nacional, no período compreendido entre 22 de junho 2011 e 15 de fevereiro de 2013.
 
 Colaborador exímio, dotado de uma invulgar cultura geral e militar, atuou sempre de forma muito esclarecida, determinada e com grande pragmatismo, demonstrando continuadamente extrema capacidade de trabalho, altos conhecimentos técnicos e profissionais, inexcedível disponibilidade, dedicação e honroso sentido de serviço público.
 
@@ -98,13 +100,13 @@ Em todos os complexos e delicados processos que foi chamado a liderar colocou em
 
 Destaca-se a sua notável capacidade de liderança pela forma extremamente diligente e rigorosa como presidiu aos trabalhos do Comité de Acompanhamento das Novas Estruturas de Comando da NATO, abrangendo os processos da instalação em Portugal da STRIKFORNATO e da NATO Communications and Information Systems School.
 
-O seu importantíssimo papel ao nível da articulação institucional com os demais gabinetes ministeriais, entidades tuteladas e órgãos e serviços centrais do ministério, acompanhando sempre os muitos e delicados assuntos com elevada clarividência, assertividade e perspicácia, a par de uma insuperável cordialidade, distinguiu o major-general Arnaut Moreira como um elemento muito facilitador deste relacionamento institucional, com evidentes contributos no modo claro, célere e eficaz como muitas questões sensíveis foram ultrapassadas.
+O seu importantíssimo papel ao nível da articulação institucional com os demais gabinetes ministeriais, entidades tuteladas e órgãos e serviços centrais do ministério, acompanhando sempre os muitos e delicados assuntos com elevada clarividência, assertividade e perspicácia, a par de uma insuperável cordialidade, distinguiu o major-general [nome] como um elemento muito facilitador deste relacionamento institucional, com evidentes contributos no modo claro, célere e eficaz como muitas questões sensíveis foram ultrapassadas.
 
 Militar de irrepreensível integridade, de excelsa urbanidade no trato, impondo respeito e confiança, granjeou constante, genuína e espontaneamente a reconhecida estima e consideração em que é tido por todos os que com ele tiveram o privilégio de privar.
 
-Pelo extraordinário conjunto de qualidades pessoais e profissionais reveladas, de que se destacam a irrepreensível conduta moral, a irrefutável lealdade, a firmeza de carácter radicada no culto da honra, do dever e do brio profissional, a força moral e anímica para encarar resolutamente contrariedades de qualquer natureza e o singular exemplo de dedicação e abnegação, é com enorme agrado que publicamente louvo o major-general, José Filipe Arnaut Moreira, sendo de toda a justiça considerar extraordinários, relevantes e distintíssimos os altos serviços prestados como chefe do meu Gabinete, dos quais resultou honra e lustre para as Forças Armadas e para o Ministério da Defesa Nacional.
+Pelo extraordinário conjunto de qualidades pessoais e profissionais reveladas, de que se destacam a irrepreensível conduta moral, a irrefutável lealdade, a firmeza de carácter radicada no culto da honra, do dever e do brio profissional, a força moral e anímica para encarar resolutamente contrariedades de qualquer natureza e o singular exemplo de dedicação e abnegação, é com enorme agrado que publicamente louvo o major-general, [nome], sendo de toda a justiça considerar extraordinários, relevantes e distintíssimos os altos serviços prestados como chefe do meu Gabinete, dos quais resultou honra e lustre para as Forças Armadas e para o Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto nos artigos 13.º e 14.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, de grau ouro, ao major-general José Filipe da Silva Arnaut Moreira.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto nos artigos 13.º e 14.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, de grau ouro, ao major-general [nome].
 
 25 de fevereiro de 2013. - O Ministro da Defesa Nacional, José Pedro Correia de Aguiar-Branco.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:207483554:por
 title: Deliberação n.º 170/2023
 short_title: null
-summary: Delegação de competências do Conselho Geral no Dr. Alberto Barreiros e na Dr.ª Andrea Oliveira Santos
+summary: Delegação de competências do Conselho Geral no Dr. [nome] e na Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 170/2023
 
-O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 10 de janeiro de 2023, deliberou, ao abrigo das disposições conjugadas do n.º 1, do artigo 44.º, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e do n.º 2, do artigo 46.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 9 de setembro, delegar no Senhor Dr. Alberto Barreiros e na Senhora Dr.ª Andrea Oliveira Santos, as competências conferidas ao Conselho Geral em matéria de Sociedades de Advogados, designadamente, a aprovação dos pactos sociais das Sociedades de Advogados, prevista na alínea bb), do n.º 1, do artigo 46.º, bem como, no artigo 217.º, ambos do EOA, assim como, as competências conferidas à Ordem dos Advogados pela [Lei n.º 53/2015](https://diariodarepublica.pt/dr/detalhe/lei/53-2015-67458279), de 11 de junho, que aprova o Regime Jurídico da Constituição e Funcionamento das Sociedades de Profissionais que estejam sujeitas a Associações Públicas Profissionais.
+O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 10 de janeiro de 2023, deliberou, ao abrigo das disposições conjugadas do n.º 1, do artigo 44.º, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e do n.º 2, do artigo 46.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 9 de setembro, delegar no Senhor Dr. [nome] e na Senhora Dr.ª [nome], as competências conferidas ao Conselho Geral em matéria de Sociedades de Advogados, designadamente, a aprovação dos pactos sociais das Sociedades de Advogados, prevista na alínea bb), do n.º 1, do artigo 46.º, bem como, no artigo 217.º, ambos do EOA, assim como, as competências conferidas à Ordem dos Advogados pela [Lei n.º 53/2015](https://diariodarepublica.pt/dr/detalhe/lei/53-2015-67458279), de 11 de junho, que aprova o Regime Jurídico da Constituição e Funcionamento das Sociedades de Profissionais que estejam sujeitas a Associações Públicas Profissionais.
 
 1 de fevereiro de 2023. - A Presidente do Conselho Geral, Fernanda de Almeida Pinheiro.
 

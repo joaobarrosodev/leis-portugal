@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1121899:por
 title: Declaração de Rectificação n.º 275/2009
 short_title: null
-summary: Rectifica o nome de João Paulo Rodrigues da Conceição Anastácio
+summary: Rectifica o nome de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 275/2009
 
-Por ter sido publicada com inexactidão a deliberação n.º108/2009, inserta no Diário da República, 2.ª série, n.º 8, de 13 de Janeiro de 2009, rectifica-se que onde se lê «João Paulo da Conceição Rodrigues Anastácio» deve ler-se «João Paulo Rodrigues da Conceição Anastácio». (Isento de fiscalização prévia do Tribunal de Contas.)
+Por ter sido publicada com inexactidão a deliberação n.º108/2009, inserta no Diário da República, 2.ª série, n.º 8, de 13 de Janeiro de 2009, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]». (Isento de fiscalização prévia do Tribunal de Contas.)
 
 22 de Janeiro de 2009. - O Presidente do Conselho de Administração, Rui Sousa Santos.

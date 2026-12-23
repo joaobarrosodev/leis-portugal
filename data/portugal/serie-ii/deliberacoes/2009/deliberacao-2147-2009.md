@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2429147:por
 title: Deliberação n.º 2147/2009
 short_title: null
-summary: Redução de horário de 39 horas para 38 horas semanais, da Dr.ª Maria Helena Canelhas Palminha
+summary: Redução de horário de 39 horas para 38 horas semanais, da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por despacho, de 23 de Junho de 2009, da vogal do conselho de administração:
 
-Maria Helena Canelhas Palminha, assistente graduada de anestesiologia, a exercer funções no Hospital Curry Cabral, autorizada a redução de uma hora do seu horário semanal (de 39 horas para 38 horas semanais), ao abrigo do n.º 15 do artigo 31.º do Dec-Lei n.º 73/90 de 6 de Março, na redacção dada pelo DL 44/2007, de 23 de Fevereiro, com início a 14 de Julho de 2009.
+[nome], assistente graduada de anestesiologia, a exercer funções no Hospital Curry Cabral, autorizada a redução de uma hora do seu horário semanal (de 39 horas para 38 horas semanais), ao abrigo do n.º 15 do artigo 31.º do Dec-Lei n.º 73/90 de 6 de Março, na redacção dada pelo DL 44/2007, de 23 de Fevereiro, com início a 14 de Julho de 2009.
 
 16 de Julho de 2009. - A Vogal Executiva do Conselho de Administração, Maria do Rosário Simões Raposo Graça Mira Correia Sepúlveda.
 

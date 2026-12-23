@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1363/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Gonçalo de 28 de Março de 2002:
 
-Lara Iolanda Valente Sousa - nomeada, precedendo concurso interno, técnica de diagnóstico e terapêutica, área de análises clínicas e saúde pública, por urgente conveniência de serviço, a partir de 1 de Abril de 2002. (Não carece de visto nem anotação do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso interno, técnica de diagnóstico e terapêutica, área de análises clínicas e saúde pública, por urgente conveniência de serviço, a partir de 1 de Abril de 2002. (Não carece de visto nem anotação do Tribunal de Contas.)
 
 15 de Maio de 2002. - O Administrador-Delegado, Vítor Manuel da Silva Macedo.

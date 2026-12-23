@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,19 +98,19 @@ Quadro de Oficiais PILAV
 
 ALF, os:
 
-ASPOFG PILAV 132966 K, João Paulo Guerra Ferreira AFA
+ASPOFG PILAV [número] K, [nome]
 
-ASPOFG PILAV 132910 D, Diogo Gonçalves Duarte AFA
+ASPOFG PILAV [número] D, [nome]
 
-ASPOFG PILAV 132902 C, David João Varela Santos AFA
+ASPOFG PILAV [número] C, [nome]
 
-ASPOFG PILAV 132965 A, Diogo Ricardo Matias FILIPE AFA
+ASPOFG PILAV [número] A, [nome]
 
-ASPOFG PILAV 132908 B, Pedro Murraças Cardoso AFA
+ASPOFG PILAV [número] B, [nome]
 
-ASPOFG PILAV 132958 J, Nuno Miguel Correia Santos Rodrigues AFA
+ASPOFG PILAV [número] J, [nome]
 
-ASPOFG PILAV 132947 C, Hugo Alexandre Nunes da Silva AFA
+ASPOFG PILAV [número] C, [nome]
 
 Contam a antiguidade desde 1 de Outubro de 2009 e os efeitos administrativos desde 24 de Setembro de 2009.
 

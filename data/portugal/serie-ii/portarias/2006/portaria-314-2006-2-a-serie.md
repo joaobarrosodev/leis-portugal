@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 314/2006 (2.ª série)
 
-Portaria n.º 314/2006 (2.ª série). - Louvo o NIM 19599583, tenente-coronel de infantaria João Vasco Sousa de Castro e Quadros, pela forma como, com esclarecido e excepcional zelo, desde Julho de 2001, tem vindo a desempenhar as suas funções no Departamento de Planeamento Estratégico de Defesa, da Direcção-Geral de Política de Defesa Nacional.
+Portaria n.º 314/2006 (2.ª série). - Louvo o NIM [número], tenente-coronel de infantaria [nome], pela forma como, com esclarecido e excepcional zelo, desde Julho de 2001, tem vindo a desempenhar as suas funções no Departamento de Planeamento Estratégico de Defesa, da Direcção-Geral de Política de Defesa Nacional.
 
-Extremamente leal e frontal, tem o tenente-coronel João Quadros a capacidade de analisar as situações que se lhe deparam de forma perspicaz e objectiva, o que lhe permite aconselhar os seus superiores de uma forma clara, propondo soluções sempre equilibradas e que bem reflectem o seu espírito metódico e ponderado. Só alguém com estas qualidades poderia, efectivamente, desempenhar, com assinalável sucesso, as importantes e complexas tarefas de que tem sido incumbido.
+Extremamente leal e frontal, tem o tenente-coronel [nome] a capacidade de analisar as situações que se lhe deparam de forma perspicaz e objectiva, o que lhe permite aconselhar os seus superiores de uma forma clara, propondo soluções sempre equilibradas e que bem reflectem o seu espírito metódico e ponderado. Só alguém com estas qualidades poderia, efectivamente, desempenhar, com assinalável sucesso, as importantes e complexas tarefas de que tem sido incumbido.
 
 Neste contexto, é justo destacar o trabalho desenvolvido na elaboração de estudos, memorandos e preparação de respostas nacionais, mormente aquando da revisão da estrutura de comandos NATO, concluída em Junho de 2003, com reconhecido êxito para Portugal, face ao desiderato de ser mantido um quartel-general de nível operacional da NATO em território nacional, o Joint Command Lisbon.
 
@@ -98,10 +100,10 @@ O seu dinamismo está ainda bem patente na forma como tem liderado a preparaçã
 
 Trata-se de uma difícil e importante actividade, em que se tem empenhado denodadamente e que tem conseguido levar a bom termo mercê da sua perseverança e capacidade de iniciativa, qualidades que, aliás, tem posto ao serviço do seu Departamento em todas as inúmeras situações em que foi chamado a participar e que lhe permitiram um elevado desempenho profissional de que muito tem beneficiado a Direcção-Geral de Política de Defesa Nacional.
 
-Dotado de um elevado espírito de sacrifício e notável sentido do dever, o tenente-coronel João Quadros demonstrou sempre um exemplar sentido de responsabilidade, lealdade, abnegação e rigor, mostrando-se digno de ocupar funções de maior risco.
+Dotado de um elevado espírito de sacrifício e notável sentido do dever, o tenente-coronel [nome] demonstrou sempre um exemplar sentido de responsabilidade, lealdade, abnegação e rigor, mostrando-se digno de ocupar funções de maior risco.
 
-Pelas excepcionais qualidades e virtudes militares evidenciadas e pela afirmação constante de elevados dotes de carácter, o tenente-coronel João Quadros tornou-se credor de elevada consideração, sendo, pois, de toda a justiça que veja os seus serviços reconhecidos e considerados extraordinários, relevantes e distintos.
+Pelas excepcionais qualidades e virtudes militares evidenciadas e pela afirmação constante de elevados dotes de carácter, o tenente-coronel [nome] tornou-se credor de elevada consideração, sendo, pois, de toda a justiça que veja os seus serviços reconhecidos e considerados extraordinários, relevantes e distintos.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos de prata ao NIM 19599583, tenente-coronel de infantaria João Vasco Sousa de Castro e Quadros.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos de prata ao NIM [número], tenente-coronel de infantaria [nome].
 
 4 de Janeiro de 2006. - O Ministro da Defesa Nacional, Luís Filipe Marques Amado.

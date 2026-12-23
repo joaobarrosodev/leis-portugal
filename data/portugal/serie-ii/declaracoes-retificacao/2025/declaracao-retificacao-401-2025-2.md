@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por ter sido publicado com inexatidão o Edital n.º 960/2024, no Diário da República, 2.ª série, n.º 136, de 16 de julho de 2024, retifica-se que onde se lê:
 
-«Doutora Filipa Vieira da Silva Castanheira, Professora Associada com Agregação da Faculdade de Economia/NOVA SBE - School of Business and Economics da Universidade Nova de Lisboa»
+«Doutora [nome], Professora Associada com Agregação da Faculdade de Economia/NOVA SBE - School of Business and Economics da Universidade Nova de Lisboa»
 
 deve ler-se:
 
-«Doutora Filipa Vieira da Silva Castanheira, Professora Catedrática da Faculdade de Economia/NOVA SBE - School of Business and Economics da Universidade Nova de Lisboa»
+«Doutora [nome], Professora Catedrática da Faculdade de Economia/NOVA SBE - School of Business and Economics da Universidade Nova de Lisboa»
 
 17 de março de 2025. - O Diretor, Prof. Doutor Telmo Mourinho Baptista.
 

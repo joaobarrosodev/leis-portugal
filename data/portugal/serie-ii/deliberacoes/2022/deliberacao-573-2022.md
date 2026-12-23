@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:183231700:por
 title: Deliberação n.º 573/2022
 short_title: null
-summary: Cessação de funções, a seu pedido, da licenciada Maria Letícia Pereira Sabino Martins Bairrada no cargo de chefe
-  de divisão de Assuntos Europeus
+summary: Cessação de funções, a seu pedido, da licenciada [nome] no cargo de chefe de divisão de Assuntos Europeus
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Deliberação n.º 573/2022
 
-1 - Ao abrigo do disposto no n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na versão atual, que aprova o estatuto do pessoal dirigente dos serviços e órgãos da administração central, local e regional do Estado, cessa funções, a seu pedido, a licenciada Maria Letícia Pereira Sabino Martins Bairrada, no cargo de Chefe de Divisão de Assuntos Europeus, para o qual havia sido designada, em regime de substituição, através do [Despacho n.º 10480/2018](https://diariodarepublica.pt/dr/detalhe/despacho/10480-2018-116950311), publicado no Diário da República, 2.ª série, n.º 218, de 13 de novembro de 2018.
+1 - Ao abrigo do disposto no n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na versão atual, que aprova o estatuto do pessoal dirigente dos serviços e órgãos da administração central, local e regional do Estado, cessa funções, a seu pedido, a licenciada [nome], no cargo de Chefe de Divisão de Assuntos Europeus, para o qual havia sido designada, em regime de substituição, através do [Despacho n.º 10480/2018](https://diariodarepublica.pt/dr/detalhe/despacho/10480-2018-116950311), publicado no Diário da República, 2.ª série, n.º 218, de 13 de novembro de 2018.
 
 2 - A referida cessação de funções produz efeitos a 1 de abril de 2022.
 

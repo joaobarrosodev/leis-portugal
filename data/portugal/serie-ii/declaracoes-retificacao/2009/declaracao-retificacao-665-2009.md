@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Declaração de rectificação n.º 665/2009
 
 Por ter havido lapso na publicação inserta no Diário da República, 2.ª série, n.º 29 de 11 de Fevereiro de 2009, deliberação n.º 462/2009, referente ao concurso para Técnico Especialista de Ortóptica, rectifica-se que onde se lê:
 
-"Maria Fátima Martins Bandeira Veloso Matos"
+"[nome]"
 
 deve ler-se:
 
-"Fátima Maria Martins Bandeira Veloso Matos"
+"[nome]"
 
-23 de Fevereiro de 2009. - A Técnica Superior do Serviço de Gestão de Recursos Humanos, Fernanda Maria Ferreira.
+23 de Fevereiro de 2009. - A Técnica Superior do Serviço de Gestão de Recursos Humanos, [nome].

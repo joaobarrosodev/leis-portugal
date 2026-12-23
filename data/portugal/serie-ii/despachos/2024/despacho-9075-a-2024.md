@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -159,11 +161,11 @@ e) Acompanhar a execução do novo modelo de organização e gestão dos serviç
 
 a) Um coordenador, que será o secretário-geral do Governo ou, até à respetiva nomeação, uma personalidade designada por despacho conjunto do Ministro de Estado e das Finanças e do Ministro da Presidência;
 
-b) O subcoordenador, David Varela Xavier, Secretário-Geral da Presidência do Conselho de Ministros (SGPCM), que coadjuva o coordenador no exercício das suas funções e o substitui nas respetivas ausências;
+b) O subcoordenador, [nome], Secretário-Geral da Presidência do Conselho de Ministros (SGPCM), que coadjuva o coordenador no exercício das suas funções e o substitui nas respetivas ausências;
 
-c) O subcoordenador, Miguel Martins Agrochão, vogal do conselho diretivo do Instituto Nacional de Administração, I. P., que coadjuva o coordenador no exercício das suas funções;
+c) O subcoordenador, [nome], vogal do conselho diretivo do Instituto Nacional de Administração, I. P., que coadjuva o coordenador no exercício das suas funções;
 
-d) O subcoordenador, Bruno Miguel de Jesus Marques Santos, subdiretor-geral da Direção-Geral da Administração e do Emprego Público (DGAEP), que coadjuva o coordenador no exercício das suas funções.
+d) O subcoordenador, [nome], subdiretor-geral da Direção-Geral da Administração e do Emprego Público (DGAEP), que coadjuva o coordenador no exercício das suas funções.
 
 4 - Para concretização das suas missões, o grupo de trabalho reúne nos seguintes termos:
 

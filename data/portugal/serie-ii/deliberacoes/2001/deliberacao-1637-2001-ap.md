@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,12 +104,12 @@ Deliberação n.º 1637/2001 - AP. - Por deliberação de 14 de Agosto de 2001 d
 
 ... Valores
 
-Maria da Graça Pires Lourenço Gonçalves Sobrinho ... 17,2
+[nome] ... 17,2
 
-Fernanda Aida Mateus ... 16,9
+[nome] ... 16,9
 
-Célia Conceição Torres da Barca ... 16,4
+[nome] ... 16,4
 
 As nomeações efectuaram-se ao abrigo do artigo 41.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, e do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
-17 de Agosto de 2001. - A Técnica Superior, Elsa Mesquita.
+17 de Agosto de 2001. - A Técnica Superior, [nome].

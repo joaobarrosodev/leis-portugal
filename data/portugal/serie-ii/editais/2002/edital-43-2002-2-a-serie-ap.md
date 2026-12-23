@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Edital n.º 43/2002 (2.ª série) - AP. - Dr. António Carlos Figueiredo, presidente da Câmara Municipal do concelho de São Pedro do Sul:
 
-Torna público que, a Câmara Municipal de São Pedro do Sul, na sua reunião de 13 de Novembro do corrente ano, deliberou proceder à desafectação do domínio público de uma parcela de terreno, com a área de 14 m2, sita no lugar e freguesia de Valadares, deste concelho, a confrontar do norte, sul e poente com estrada e do nascente com José Rodrigues Fernandes, que se encontra devidamente assinalada em planta existente no processo, assinalada com a letra B, para o domínio privado a favor de José Rodrigues Fernandes, por permuta.
+Torna público que, a Câmara Municipal de São Pedro do Sul, na sua reunião de 13 de Novembro do corrente ano, deliberou proceder à desafectação do domínio público de uma parcela de terreno, com a área de 14 m2, sita no lugar e freguesia de Valadares, deste concelho, a confrontar do norte, sul e poente com estrada e do nascente com [nome], que se encontra devidamente assinalada em planta existente no processo, assinalada com a letra B, para o domínio privado a favor de [nome], por permuta.
 
 As reclamações poderão ser apresentadas, por escrito, na Secção de Contencioso, Taxas e Licenças desta Edilidade, num prazo de 20 dias a contar da publicação deste edital no Diário da República.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,11 +113,11 @@ O Conselho Diretivo do INRB, I. P., reunido em 03/01/2012, deliberou:
 
 1 - Por urgente conveniência de serviço e nos termos do disposto nos n.os 1 a 3 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com a redação dada pelas Leis n.os [51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, e [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, nomear, em regime de substituição:
 
-Engenheiro José Manuel Bento Santos Silva - Coordenador do Centro de Atividades «Pólo de investigação Quinta da Fonte Boa» do L-INIA;
+Engenheiro [nome] - Coordenador do Centro de Atividades «Pólo de investigação Quinta da Fonte Boa» do L-INIA;
 
-Engenheiro Rui Manuel Maia de Sousa - Coordenador do Centro de Atividades «Fruticultura» do L-INIA.
+Engenheiro [nome] - Coordenador do Centro de Atividades «Fruticultura» do L-INIA.
 
-2 - Os referidos dirigentes dependem hierárquica e funcionalmente da Diretora do INIA, Doutora Fátima Calouro.
+2 - Os referidos dirigentes dependem hierárquica e funcionalmente da Diretora do INIA, Doutora [nome].
 
 3 - A presente Deliberação produz efeitos a 24 de dezembro de 2011.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,21 +91,21 @@ validation:
 
 Portaria n.º 1622/2000 (2.ª série). - Por portaria de 1 de Outubro de 2000 do GEN CEME, ingressaram nos QP do serviço de Administração Militar e foram promovidos ao posto de alferes, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-ASP OF AL 08260594, Leonel Lopes Henriques ... 14,21
+ASP OF AL [número], [nome] ... 14,21
 
-TEN AL 11346593, José Humberto Faria Pinheiro ... 13,91
+TEN AL [número], [nome] ... 13,91
 
-ASP OF AL 24971993, Luís Miguel Caetano Alberto ... 13,66
+ASP OF AL [número], [nome] ... 13,66
 
-ASP OF AL 28234093, Ana Rosa Mira Teles Chaleta ... 13,53
+ASP OF AL [número], [nome] ... 13,53
 
-ASP OF AL 14402095, Margarida Alexandra da Costa Albano ... 13,37
+ASP OF AL [número], [nome] ... 13,37
 
-ASP OF AL 06186094, Nuno Miguel Paulino Henriques ... 13,03
+ASP OF AL [número], [nome] ... 13,03
 
-ASP OF AL 00949994, Jorge Marques Rodrigues ... 13,01
+ASP OF AL [número], [nome] ... 13,01
 
-ASP OF AL 07353395, Joaquim Luís Marques Filipe ... 12,95
+ASP OF AL [número], [nome] ... 12,95
 
 Estes oficiais contam a antiguidade desde 1 de Outubro de 2000, data a partir da qual têm direito ao vencimento do novo posto, ficando integrados no escalão 1 da estrutura remuneratória do posto de alferes.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Regulamento n.º 476-A/2015
 
-Dr. Carlos Alexandre Henriques Saldanha, Chefe de Divisão de Administração Urbanismo e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 1 de setembro de 2014.
+Dr. [nome], Chefe de Divisão de Administração Urbanismo e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 1 de setembro de 2014.
 
 Torna público que, a Assembleia Municipal de Elvas, em sessão ordinária de 27 de julho de 2015, aprovou o Regulamento Municipal de Apoios Sociais do Município de Elvas, oportunamente aprovado em reunião de Câmara Municipal realizada no dia 20 de julho de 2015 e para os efeitos legais é feita a presente publicação do referido regulamento.
 
@@ -418,7 +420,7 @@ f) Fazer o controlo mensal da atribuição dos cheques alimentos.
 
 2 - Por outro lado, o Programa apresenta outra vertente, denominada Viagens Sociais e que pretende proporcionar aos munícipes, um fim de semana ou um dia na praia.
 
-3 - O presente programa visa, ainda, apoiar famílias numerosas (três ou mais filhos) residentes em Elvas através de uma redução dos preços/taxas a pagar nos equipamentos públicos do Município de Elvas.
+3 - O presente programa visa, ainda, apoiar famílias numerosas (três ou mais filhos) residentes em [morada] através de uma redução dos preços/taxas a pagar nos equipamentos públicos do Município de Elvas.
 
 ###### Artigo 22.º — Definições
 
@@ -460,7 +462,7 @@ b) Existência de eventual situação de desemprego.
 
 ###### Artigo 26.º — Apoio e destinatários
 
-1 - A Câmara Municipal de Elvas apoiará até (euro)500,00 (quinhentos euros) por cada nascimento de residentes em Elvas cujo rendimento anual do agregado familiar não exceda os 6.000,00(euro) per capita, mediante a apresentação de faturas ou outros documentos comprovativos das despesas realizadas com o recém-nascido.
+1 - A Câmara Municipal de Elvas apoiará até (euro)500,00 (quinhentos euros) por cada nascimento de residentes em [morada] cujo rendimento anual do agregado familiar não exceda os 6.000,00(euro) per capita, mediante a apresentação de faturas ou outros documentos comprovativos das despesas realizadas com o recém-nascido.
 
 2 - A Câmara Municipal de Elvas apoiará ainda as famílias, aquando do primeiro ano de vida do(s) seu(s) filho(s), pela forma seguinte:
 
@@ -480,7 +482,7 @@ c) Rendimentos correspondentes ao 3.º escalão de abono de família: apoio de m
 
 ###### Artigo 28.º — Família Numerosas
 
-1 - As famílias numerosas residentes em Elvas usufruem de uma redução de 50 % nos preços/taxas a pagar em eventos promovidos pela autarquia nos equipamentos públicos do Município de Elvas.
+1 - As famílias numerosas residentes em [morada] usufruem de uma redução de 50 % nos preços/taxas a pagar em eventos promovidos pela autarquia nos equipamentos públicos do Município de Elvas.
 
 2 - Usufruem ainda de Tarifas para serviços de águas para famílias numerosas conforme Regulamento e Tarifário em vigor no Município.
 
@@ -1600,7 +1602,7 @@ O presente Capítulo estabelece os termos, condições de acesso e utilização 
 
 ###### Artigo 144.º — Destinatários
 
-O Cartão Smart Jovem destina-se aos jovens, com idade compreendida entre os 16 (entendendo-se que a partir de 1 de Janeiro do ano em que perfaçam os 16, já podem usufruir do Cartão) e os 35 anos, residentes em Elvas e ainda aos jovens que frequentem a Escola Superior Agrária de Elvas.
+O Cartão Smart Jovem destina-se aos jovens, com idade compreendida entre os 16 (entendendo-se que a partir de 1 de Janeiro do ano em que perfaçam os 16, já podem usufruir do Cartão) e os 35 anos, residentes em [morada] e ainda aos jovens que frequentem a Escola Superior Agrária de Elvas.
 
 ###### Artigo 145.º — Benefícios
 

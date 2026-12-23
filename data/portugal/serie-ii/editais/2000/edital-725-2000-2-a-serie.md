@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,20 +90,20 @@ validation:
 
 Edital n.º 725/2000 (2.ª série). - Por despacho de 2 de Outubro de 2000 do reitor da Universidade da Madeira:
 
-Constituído, nos termos do artigo 26.º do [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809), de 13 de Outubro, pela forma seguinte o júri das provas de doutoramento cujo tema é "Tempos locais das auto-intersecções do movimento browniano" requeridas pela Dr.ª Custódia Mercês Reis Rodrigues Drumond:
+Constituído, nos termos do artigo 26.º do [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809), de 13 de Outubro, pela forma seguinte o júri das provas de doutoramento cujo tema é "Tempos locais das auto-intersecções do movimento browniano" requeridas pela Dr.ª [nome]:
 
 Presidente - Prof. Doutor Rúben Antunes Capela, reitor da Universidade da Madeira.
 
 Vogais:
 
-Prof. Doutor Luiz Vasquez Martinez, professor catedrático do Departamento de Matemática Aplicada da Escuela Superior de Informática da Universidad Complutense.
+Prof. [nome], professor catedrático do Departamento de Matemática Aplicada da Escuela Superior de Informática da Universidad Complutense.
 
-Prof. Doutor Ludwing Paul Ary Evert Streit,professor catedrático do Departamento de Matemática da Universidade da Madeira.
+Prof. [nome],professor catedrático do Departamento de Matemática da Universidade da Madeira.
 
-Prof. Doutor Jean Claud Zambrini, professor associado do Departamento de Matemática da Faculdade de Ciências da Universidade de Lisboa.
+Prof. [nome], professor associado do Departamento de Matemática da Faculdade de Ciências da Universidade de Lisboa.
 
-Prof. Doutor José Manuel Cunha Leal Molarinho Carmo, professor associado (com agregação) do Departamento de Matemática da Universidade da Madeira.
+Prof. [nome], professor associado (com agregação) do Departamento de Matemática da Universidade da Madeira.
 
-Prof. Doutor José Luís da Silva, professor auxiliar do Departamento de Matemática da Universidade da Madeira.
+Prof. [nome], professor auxiliar do Departamento de Matemática da Universidade da Madeira.
 
 2 de Outubro de 2000. - A Administradora, Maria da Graça Moniz.

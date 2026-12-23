@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -184,11 +186,11 @@ Ponto 16 da ordem do dia - Regulamento do Plano de Pormenor do Espaço do Antigo
 
 Aberto o período de discussão, intervieram:
 
-Vereador Ramiro Matos;
+Vereador [nome];
 
-Francisco Santos;
+[nome];
 
-Dias de Almeida.
+[nome].
 
 O ponto 16 da ordem do dia foi aprovado, por unanimidade, pela Assembleia Municipal de Vila Franca de Xira.
 

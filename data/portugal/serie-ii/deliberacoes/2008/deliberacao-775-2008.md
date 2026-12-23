@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,21 +98,21 @@ Nos termos do artigo 19º dos Estatutos da AMA, I.P., os gerentes e subgerentes 
 
 1 - Nos termos do disposto no nº 3 do artº 6º de Decreto-Lei 116/07, de 27 de Abril, e do n.º 2 do artº 35 do Código do Procedimento Administrativo, o Conselho Directivo da AMA, I.P. delega nos gerentes das Lojas do Cidadão a seguir identificados:
 
-Maria do Céus Ramos - LC de Aveiro;
+[nome] - LC de Aveiro;
 
-Armando Leite - LC de Braga;
+[nome] - LC de Braga;
 
-Carla Gisela Silva - LC de Coimbra;
+[nome] - LC de Coimbra;
 
-Paula Murta, Lisboa - LC de Laranjeiras e LC de Odivelas;
+[nome], Lisboa - LC de Laranjeiras e LC de Odivelas;
 
-Zélia Godinho, Lisboa - LC de Restauradores;
+[nome], Lisboa - LC de Restauradores;
 
-José Manuel Costa - LC do Porto;
+[nome] - LC do Porto;
 
-Nuno Cardoso - LC de Setúbal;
+[nome] - LC de Setúbal;
 
-Victor Carvalho - LC de Viseu.
+[nome] - LC de Viseu.
 
 as competências que a seguir se indicam:
 

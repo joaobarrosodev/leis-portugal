@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,18 +94,18 @@ validation:
 
 O Conselho dos Julgados de Paz proferiu a Deliberação n.º 40/2018, em 11 do corrente, aprovando nomeação e colocação de Juízes de Paz em:
 
-Julgado de Paz de Palmela/Setúbal: Sr.ª Dr.ª Liliana Patrícia Sousa Teixeira;
+Julgado de Paz de Palmela/Setúbal: Sr.ª Dr.ª [nome];
 
-Julgado de Paz do Oeste: Sr.ª Dr.ª Joana Rita Oliveira Sampaio;
+Julgado de Paz do Oeste: Sr.ª Dr.ª [nome];
 
-Julgado de Paz de Cascais: Sr.ª Dr.ª Amélia Luísa dos Santos Ferreira Saraiva (interina).
+Julgado de Paz de Cascais: Sr.ª Dr.ª [nome] (interina).
 
-Julgado de Paz de Câmara de Lobos/ Funchal: Sr. Dr. Dr. Carlos Manuel Encarnação Ferreira.
+Julgado de Paz de Câmara de Lobos/ Funchal: Sr. Dr. Dr. [nome].
 
 Não se verificou qualquer impugnação no prazo legal de dez dias.
 
 Assim sendo e considerando a urgência do assunto, o Conselho dos Julgados de Paz declara definitiva e executória a referida Deliberação: artigos 25 n.º 2 e 65 n.º 3 a) da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), revista pela [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.03.
 
-28 de agosto de 2018. - O Presidente do Conselho dos Julgados de Paz, J. O. Cardona Ferreira, Juiz Conselheiro.
+28 de agosto de 2018. - O Presidente do Conselho dos Julgados de Paz, [nome], Juiz Conselheiro.
 
 311689081

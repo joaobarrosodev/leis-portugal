@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,9 +129,9 @@ validation:
 
 # Regulamento n.º 36/2005
 
-Regulamento n.º 36/2005. - Regulamento das categorias especiais do vinho do Porto. - O reconhecimento e a disciplina de certas menções do vinho do Porto são muito antigas. É o caso, por exemplo, do vinho do Porto Ruby e Vintage. Se o uso de algumas dessas menções remonta a meados do século XVIII, a disciplina jurídica começa a esboçar-se no início do século XX com o [Decreto n.º 20956](https://diariodarepublica.pt/dr/detalhe/decreto/20956-1932-523053), de 2 de Março de 1932, relativo ao comércio dos vinhos do Porto.
+Regulamento n.º 36/2005. - Regulamento das categorias especiais do vinho do Porto. - O reconhecimento e a disciplina de certas menções do vinho do Porto são muito antigas. É o caso, por exemplo, do vinho do Porto [nome]. Se o uso de algumas dessas menções remonta a meados do século XVIII, a disciplina jurídica começa a esboçar-se no início do século XX com o [Decreto n.º 20956](https://diariodarepublica.pt/dr/detalhe/decreto/20956-1932-523053), de 2 de Março de 1932, relativo ao comércio dos vinhos do Porto.
 
-A importância económica e o prestígio entretanto adquiridos por essas menções exigiram uma intervenção legislativa ou regulamentar rigorosa. Nesse sentido, o Instituto do Vinho do Porto (IVP), no uso dos seus poderes de disciplina, emanou o regulamento das categorias especiais do vinho do Porto, aprovado pelo conselho geral do IVP em 27 de Novembro de 1973 e em vigor até à presente data, em que se sujeita a um conjunto de regras pormenorizadas o uso das menções Vintage, Late Bottled Vintage, vinho do Porto com data de colheita e vinho do Porto com indicação de idade. De seguida, é publicado o [Decreto-Lei n.º 166/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1986-228465), de 26 de Junho, que aprova o Regulamento da Denominação de Origem Vinho do Porto, que, no seu artigo 11.º, n.º 1, alínea c), define e regulamenta, nomeadamente, o vinho do Porto Vintage, Crusted, Late Bottled Vintage ou LBV, Tawny, Ruby, com data de colheita e com indicação de idade.
+A importância económica e o prestígio entretanto adquiridos por essas menções exigiram uma intervenção legislativa ou regulamentar rigorosa. Nesse sentido, o Instituto do Vinho do Porto (IVP), no uso dos seus poderes de disciplina, emanou o regulamento das categorias especiais do vinho do Porto, aprovado pelo conselho geral do IVP em 27 de Novembro de 1973 e em vigor até à presente data, em que se sujeita a um conjunto de regras pormenorizadas o uso das menções [nome], Late Bottled Vintage, vinho do Porto com data de colheita e vinho do Porto com indicação de idade. De seguida, é publicado o [Decreto-Lei n.º 166/86](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1986-228465), de 26 de Junho, que aprova o Regulamento da Denominação de Origem Vinho do Porto, que, no seu artigo 11.º, n.º 1, alínea c), define e regulamenta, nomeadamente, o vinho do Porto [nome], Crusted, Late Bottled Vintage ou LBV, Tawny, Ruby, com data de colheita e com indicação de idade.
 
 As menções tradicionais gozam actualmente de uma tutela jurídica específica ao abrigo quer do [Decreto-Lei n.º 212/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2004-479875), de 23 de Agosto, que estabelece a organização institucional do sector vitivinícola, quer do Regulamento (CE) n.º 753/2002, da Comissão, de 29 de Abril, que fixa certas normas de execução do Regulamento (CE) n.º 1493/1999, do Conselho, no que diz respeito à designação, denominação, apresentação e protecção de determinados produtos vitivinícolas, quer, ainda, da [Portaria n.º 1484/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1484-2002-448724), de 22 de Novembro, que reconhece e disciplina algumas das menções tradicionais do vinho do Porto.
 
@@ -145,11 +147,11 @@ Regulamento das categorias especiais do vinho do Porto
 
 Às categorias especiais de vinho do Porto são atribuídas menções tradicionais reconhecidas no presente regulamento, associadas àquela denominação de origem, e que obedeçam cumulativamente às características físico-químicas e organolépticas legalmente fixadas para a denominação de origem e às regras consagradas neste regulamento.
 
-###### Artigo 2.º — Vintage
+###### Artigo 2.º — [nome]
 
-1 - "Vintage" - vinho do Porto com características organolépticas de excepcional qualidade, proveniente de uma só vindima, retinto e encorpado, no momento da aprovação, de aroma e paladar muito finos, reconhecido pelo Instituto dos Vinhos do Douro e do Porto (IVDP) com direito ao uso da designação e data correspondente, nos termos dos números seguintes.
+1 - "[nome]" - vinho do Porto com características organolépticas de excepcional qualidade, proveniente de uma só vindima, retinto e encorpado, no momento da aprovação, de aroma e paladar muito finos, reconhecido pelo Instituto dos Vinhos do Douro e do Porto (IVDP) com direito ao uso da designação e data correspondente, nos termos dos números seguintes.
 
-2 - Para obter a aprovação da designação "Vintage", devem ser entregues no IVDP, nas 3.ªs semanas dos meses de Janeiro a Junho do 2.º ano a contar do ano da vindima, quatro garrafas do vinho a apreciar, representativas do lote a constituir.
+2 - Para obter a aprovação da designação "[nome]", devem ser entregues no IVDP, nas 3.ªs semanas dos meses de Janeiro a Junho do 2.º ano a contar do ano da vindima, quatro garrafas do vinho a apreciar, representativas do lote a constituir.
 
 3 - Pelo menos 15 dias antes do início do engarrafamento, os agentes económicos podem requerer ao IVDP uma apreciação de características dos lotes efectivamente constituídos a engarrafar.
 

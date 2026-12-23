@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1545/2006
 
-Por deliberação do conselho de administração de 19 de Outubro de 2006, foi prorrogado o regime de horário acrescido de Abel António Varela Rebeca, enfermeiro graduado do quadro deste Hospital, com efeitos a partir de 1 de Dezembro de 2006 até à negociação com a agência de contratualização.
+Por deliberação do conselho de administração de 19 de Outubro de 2006, foi prorrogado o regime de horário acrescido de [nome], enfermeiro graduado do quadro deste Hospital, com efeitos a partir de 1 de Dezembro de 2006 até à negociação com a agência de contratualização.
 
 25 de Outubro de 2006. - O Administrador Hospitalar, Victor M. G. Ribeiro Paulo.

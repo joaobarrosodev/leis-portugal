@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,25 +90,25 @@ Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n
 
 «Presidente - Manuel Mendes da Cruz, Vice-Presidente do Instituto Politécnico de Lisboa;
 
-1.º Vogal Efectivo - António José Carvalho Marques, Administrador do Instituto Politécnico de Lisboa;
+1.º Vogal Efectivo - [nome], Administrador do Instituto Politécnico de Lisboa;
 
-2.º Vogal Efectivo - Vítor Jesus Sousa de Almeida, Professor Adjunto do Instituto Superior de Engenharia de Lisboa;
+2.º Vogal Efectivo - [nome], Professor Adjunto do Instituto Superior de Engenharia de Lisboa;
 
-1.º Vogal Suplente - Pedro Pinto Coelho - Director de Serviços dos Serviços da Presidência do Instituto Politécnico de Lisboa
+1.º Vogal Suplente - [nome] - Director de Serviços dos Serviços da Presidência do Instituto Politécnico de Lisboa
 
-2.º Vogal Suplente - Rui Pedro Dias Coelho, Especialista de Informática dos Serviços da Presidência do Instituto Politécnico de Lisboa.»
+2.º Vogal Suplente - [nome], Especialista de Informática dos Serviços da Presidência do Instituto Politécnico de Lisboa.»
 
 deve ler-se:
 
-«Presidente - Maria Teresa Martins Antunes Campanella de Carvalho, directora de serviços da Escola Superior de Educação de Lisboa.
+«Presidente - [nome], directora de serviços da Escola Superior de Educação de Lisboa.
 
-1.º vogal efectivo - Rui Pedro Dias Coelho, especialista de informática dos serviços da presidência do Instituto Politécnico de Lisboa.
+1.º vogal efectivo - [nome], especialista de informática dos serviços da presidência do Instituto Politécnico de Lisboa.
 
-2.º vogal efectivo - Nuno Alexandre Soares Gomes, técnico de informática e coordenador do Núcleo de Informática dos Serviços da Presidência do Instituto Politécnico de Lisboa.
+2.º vogal efectivo - [nome], técnico de informática e coordenador do Núcleo de Informática dos Serviços da Presidência do Instituto Politécnico de Lisboa.
 
-1.º vogal suplente - Pedro Pinto Coelho, director dos Serviços da Presidência do Instituto Politécnico de Lisboa.
+1.º vogal suplente - [nome], director dos Serviços da Presidência do Instituto Politécnico de Lisboa.
 
-2.º vogal suplente - Rute Santos Silva, chefe de divisão dos Serviços da Presidência do Instituto Politécnico de Lisboa.»
+2.º vogal suplente - [nome], chefe de divisão dos Serviços da Presidência do Instituto Politécnico de Lisboa.»
 
 26 de Outubro de 2010. - O Administrador, António José Carvalho Marques.
 

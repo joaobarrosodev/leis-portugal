@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ Deliberação n.º 1110/2001 - AP. - Por deliberação do conselho de administra
 
 Nome ....................................... Data
 
-Ana Cristina da Conceição Chambel Morais ... 2-5-2001
+[nome] ... 2-5-2001
 
-Maria Manuela Lameiras Leitão Pereira ...... 2-5-2001
+[nome] ...... 2-5-2001
 
 O direito à remuneração vence-se no dia 1 do mês seguinte.
 

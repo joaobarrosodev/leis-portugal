@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista n.º 77/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Natália Fröhlich | 12/10/1997 |
-| Gabriel Maciel Azevedo | 05/03/2002 |
-| Gleidismar Maciel Rocha Gomes Azevedo | 12/08/1966 |
-| Vania Rizzo de Almeida | 27/01/1989 |
-| Sérgio Bastos Guimarães | 05/12/1967 |
-| Thais Farias Machado | 10/03/1997 |
-| Allyson Kahler | 12/09/1991 |
-| Mauro Alexandre Andre | 31/10/1976 |
-| Fernanda Augusta da Silva | 12/07/1986 |
-| Marcos Aurelio Leal de Oliveira | 23/12/1974 |
-| Marcio Jose Torra | 20/02/1977 |
-| Arlene Bruna Oliveira | 31/01/1984 |
-| Francisco Celio Freitas de Alencar | 28/02/1994 |
-| Cacia Teixeira Pires | 01/03/1990 |
-| Arlelson Pereira da Silva | 14/11/1986 |
-| Claudia Kelly Emos de Melo | 16/05/1978 |
-| Bruce Duarte Mendonça | 22/04/1990 |
-| Luciene de Jesus Nascimento | 04/06/1987 |
-| Josefa dos Santos de Paulo | 27/08/1977 |
-| Nathalia dos Santos Machado de Araujo | 28/07/2002 |
-| Graziela de Moraes Torra | 01/12/1985 |
-| Amanda Jéssyca Rodrigues Moncorvo | 22/02/1997 |
-| Ivo Nascimento de Assis | 07/03/1963 |
-| Everton Nunes Silva | 20/07/1991 |
-| Bruna Vitoria Cristina Franco da Silva | 20/08/2001 |
-| Yuri Goncalves de Souza | 20/04/1998 |
-| Marilia Gonçalves Moreira | 23/08/1988 |
-| Thiago Henrique Carlos Souza | 02/04/1990 |
-| Ana Luíza Fonseca Vitorino Trancoso | 20/02/1994 |
-| Mônica Regina Alves da Silva de Araújo | 12/09/1984 |
-| Igor Soto Campos | 04/01/1991 |
-| Leidiane Faustina do Nascimento Campos | 20/09/1987 |
-| Leticia Nunes Teixeira | 04/05/1995 |
-| Ronaldo Fernandes Teixeira | 29/11/1982 |
-| Marcus Thulyo Ferreira Chaves | 25/02/1995 |
-| Isaelis Gonçalves dos Santos | 10/11/1988 |
-| Anderson Tamagnini | 22/01/1986 |
-| Renee Torres de Madeiro Rocha | 14/05/2004 |
-| André de Oliveira Alves | 11/05/1989 |
-| Silvania Lilian Bezerra da Silva | 10/09/1972 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 30 de abril de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

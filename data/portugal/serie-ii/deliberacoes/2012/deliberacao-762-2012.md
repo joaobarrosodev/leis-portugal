@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Atualmente é Gestor da UNA-PD acumulando este cargo com o de Presidente não ex
 
 Remunerações totais, ilíquidas anuais previstas no contrato de gestão: (euro) 29.422,26.
 
-2 - Arménio de Figueiredo - Vogal Executivo
+2 - [nome] - Vogal Executivo
 
 Data de Nascimento: [data].
 
@@ -154,7 +156,7 @@ Não exerce cargos em outras empresas.
 
 Remunerações totais, ilíquidas anuais previstas no contrato de gestão: (euro) 80.306,93.
 
-3 - José Manuel Leitão Sardinha - Vogal Não Executivo
+3 - [nome] - Vogal Não Executivo
 
 Data de Nascimento: [data].
 
@@ -180,7 +182,7 @@ Cargos ocupados em outras empresas
 
 Remunerações totais, ilíquidas anuais previstas no contrato de gestão: (euro) 19.511,10.
 
-4 - Carlos Manuel Soares Miguel - Vogal Não Executivo
+4 - [nome] - Vogal Não Executivo
 
 Data de Nascimento: [data].
 
@@ -198,7 +200,7 @@ Exerce as funções de Presidente da Câmara Municipal de Torres Vedras.
 
 Remunerações totais, ilíquidas anuais previstas no contrato de gestão: Não aplicável.
 
-5 - Fernando José da Costa - Vogal Não Executivo
+5 - [nome] - Vogal Não Executivo
 
 Data de Nascimento: [data].
 
@@ -212,11 +214,11 @@ Exerce as funções de Presidente da Câmara Municipal de Caldas da Rainha.
 
 Remunerações totais, ilíquidas anuais previstas no contrato de gestão: Não aplicável.
 
-Também, nos termos do aludido na alínea g), no artigo 13.º-B, informa-se que a remuneração total anual auferida pelo Fiscal Único (Ersnt & Young Audit e Associados - SROC, S. A. ) é de (euro)12.000,00.
+Também, nos termos do aludido na alínea g), no artigo 13.º-B, informa-se que a remuneração total anual auferida pelo Fiscal Único (Ersnt & [nome] - SROC, S. A. ) é de (euro)12.000,00.
 
-Na sequência da apresentação das cartas de renúncia, com data de 1 de março de 2012, do Eng.º Arnaldo Lobo Moreira Pêgo, Presidente do Conselho de Administração, e do Eng.º José Manuel Leitão Sardinha, Vogal não executivo, aos cargos desempenhados na Águas do Oeste, S. A. , foi substituído o presidente do conselho de administração, por cooptação, no dia 29 de março de 2012, pelo Eng.º Carlos Manuel Martins, nos termos do artigo 393.º- 3-b) do Código das Sociedades Comerciais, e do artigo 14.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, para o mandato em curso, sendo esta designação submetida a ratificação na próxima Assembleia Geral da empresa, nos termos da lei. Sendo assim, o Conselho de Administração da Águas do Oeste, S. A. passou a ser composto pelos seguintes membros:
+Na sequência da apresentação das cartas de renúncia, com data de 1 de março de 2012, do Eng.º Arnaldo Lobo Moreira Pêgo, Presidente do Conselho de Administração, e do Eng.º [nome], Vogal não executivo, aos cargos desempenhados na Águas do Oeste, S. A. , foi substituído o presidente do conselho de administração, por cooptação, no dia 29 de março de 2012, pelo Eng.º [nome], nos termos do artigo 393.º- 3-b) do Código das Sociedades Comerciais, e do artigo 14.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, para o mandato em curso, sendo esta designação submetida a ratificação na próxima Assembleia Geral da empresa, nos termos da lei. Sendo assim, o Conselho de Administração da Águas do Oeste, S. A. passou a ser composto pelos seguintes membros:
 
-1 - Carlos Manuel Martins - Presidente
+1 - [nome] - Presidente
 
 Data de Nascimento: [data].
 
@@ -238,7 +240,7 @@ Em 2005 foi nomeado pela Câmara Municipal de Loures para Administrador não exe
 
 Em 2007 passou a exercer funções de Presidente da Comissão Executiva da SIMTEJO, SA, lugar que ocupou até novembro de 2009.
 
-De maio de 2009 a fevereiro de 2012 foi administrador da EGF - Empresa Geral de Fomento do Grupo AdP, foi administrador não executivo da RESINORTE e exerceu funções não executivas na VALORSUL,SA de 2009 até março de 2012, tendo sido Presidente do Conselho de Administração da AMARSUL de maio 2009 até 9 de março de 2012, atualmente é Presidente do ACE EGD/Dourogás, e administrador da AQUASIS.
+De maio de 2009 a fevereiro de 2012 foi administrador da EGF - Empresa Geral de Fomento do Grupo AdP, foi administrador não executivo da RESINORTE e exerceu funções não executivas na VALORSUL,SA de 2009 até março de 2012, tendo sido Presidente do Conselho de Administração da AMARSUL de maio 2009 até 9 de março de 2012, atualmente é Presidente do [nome]/Dourogás, e administrador da AQUASIS.
 
 Foi nomeado Presidente da Águas do Zêzere e Côa em março de 2012.
 
@@ -250,15 +252,15 @@ Membro do Senado da Fundaçion para la Sustenibilidad de los Recursos (ISR), Mad
 
 Cargos ocupados em outras empresas
 
-Presidente do ACE EGD/Dourogás, administrador da AQUASIS.
+Presidente do [nome]/Dourogás, administrador da AQUASIS.
 
 Foi nomeado Presidente da Águas do Zêzere e Côa em março de 2012.
 
-2 - Arménio de Figueiredo - Vogal Executivo (acima já identificado)
+2 - [nome] - Vogal Executivo (acima já identificado)
 
-3 - Carlos Manuel Soares Miguel - Vogal Não Executivo (acima já identificado)
+3 - [nome] - Vogal Não Executivo (acima já identificado)
 
-4 - Fernando José da Costa - Vogal Não Executivo (acima já identificado)
+4 - [nome] - Vogal Não Executivo (acima já identificado)
 
 28 de maio de 2012. - O Administrador-Delegado, Arménio de Figueiredo.
 

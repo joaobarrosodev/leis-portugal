@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1106828111:por
 title: Deliberação n.º 528/2026
 short_title: null
-summary: Subdelegação de competências na diretora coordenadora da Direção de Valorização da Oferta, Leonor Soares da Costa
-  Picão de Abreu Ramos de Carvalho ― pagamentos decorrentes dos pedidos de cobertura de custos apresentados pelas empresas
-  do setor do turismo, no âmbito do programa «O Turismo Acolhe».
+summary: Subdelegação de competências na diretora coordenadora da Direção de Valorização da Oferta, [nome] ― pagamentos decorrentes
+  dos pedidos de cobertura de custos apresentados pelas empresas do setor do turismo, no âmbito do programa «O Turismo Acolhe».
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +93,7 @@ validation:
 
 # Deliberação n.º 528/2026
 
-1 - Ao abrigo do disposto no artigo 5.º, n.º 2, alínea b) do [Despacho Normativo n.º 1-A/2026](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/1-a-2026-1043313553), de 9 de fevereiro e no artigo 5.º, n.º 3 do [Decreto-Lei n.º 129/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-2012-178510), de 22 de junho, na sua redação atual, o Conselho Diretivo do Instituto do Turismo de Portugal, I. P. subdelega na Diretora Coordenadora da Direção de Valorização da Oferta, Arq.ª Leonor Soares da Costa Picão de Abreu Ramos de Carvalho, a seguinte competência:
+1 - Ao abrigo do disposto no artigo 5.º, n.º 2, alínea b) do [Despacho Normativo n.º 1-A/2026](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/1-a-2026-1043313553), de 9 de fevereiro e no artigo 5.º, n.º 3 do [Decreto-Lei n.º 129/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-2012-178510), de 22 de junho, na sua redação atual, o Conselho Diretivo do Instituto do Turismo de Portugal, I. P. subdelega na Diretora Coordenadora da Direção de Valorização da Oferta, Arq.ª [nome], a seguinte competência:
 
 a) Aprovar todos os pagamentos decorrentes dos pedidos de cobertura de custos apresentados pelas empresas do setor do turismo, aderentes ao programa «O Turismo Acolhe», nos termos do disposto no artigo 4.º do [Despacho Normativo n.º 1-A/2026](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/1-a-2026-1043313553), de 9 de fevereiro que criou o programa «O Turismo Acolhe».
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:105698815:por
 title: Portaria (extrato) n.º 7/2017
 short_title: null
-summary: Nomeação do COR Carlos Manuel Alves Batalha da Silva
+summary: Nomeação do COR [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 Manda o Governo, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, 2.º, 3.º, 8.º e 9.º e do n.º 1 do artigo 10.º do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, e pela [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de dezembro, e atendendo ao disposto na [Portaria n.º 780/2015](https://diariodarepublica.pt/dr/detalhe/portaria/780-2015-70510001), de 28 de setembro, publicada no Diário da República, 2.ª série, n.º 200, de 13 de outubro de 2015, o seguinte:
 
-1.º Nomear o 06979783, coronel INF Carlos Manuel Alves Batalha da Silva, para o cargo de adido de defesa junto da Embaixada de Portugal em Maputo, República de Moçambique, acumulando idênticas funções em Adis Abeba, República Democrática Federal da Etiópia, e em Pretória, República da África do Sul, em substituição do 0708880-B, coronel PILAV José Rui de Sousa Pacheco, que fica exonerado do cargo na data em que o militar ora nomeado assume funções.
+1.º Nomear o [número], coronel INF [nome], para o cargo de adido de defesa junto da Embaixada de Portugal em Maputo, República de Moçambique, acumulando idênticas funções em Adis Abeba, República Democrática Federal da Etiópia, e em Pretória, República da África do Sul, em substituição do [número], coronel PILAV [nome], que fica exonerado do cargo na data em que o militar ora nomeado assume funções.
 
 2.º Nos termos do n.º 1 do artigo 10.º do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

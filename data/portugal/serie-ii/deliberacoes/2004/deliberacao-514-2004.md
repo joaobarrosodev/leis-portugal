@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 514/2004. - Por deliberação de 6 de Novembro de 2003 do conselho de administração do Hospital Garcia de Orta, S. A.:
 
-Luísa Maria Martins Raimundo Tato Marinho, assistente graduada de endocrinologia, da carreira médica hospitalar, do quadro público do Hospital Garcia de Orta, S. A. - cessa horário de trabalho em regime de dedicação exclusiva (quarenta e duas horas semanais), nos termos do n.º 4 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, a partir de 1 de Fevereiro de 2004, por ter optado pelo regime de trabalho de tempo completo (trinta e cinco horas semanais):
+[nome], assistente graduada de endocrinologia, da carreira médica hospitalar, do quadro público do Hospital Garcia de Orta, S. A. - cessa horário de trabalho em regime de dedicação exclusiva (quarenta e duas horas semanais), nos termos do n.º 4 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, a partir de 1 de Fevereiro de 2004, por ter optado pelo regime de trabalho de tempo completo (trinta e cinco horas semanais):
 
 8 de Abril de 2004. - Pelo Conselho de Administração, Paulo Martins.

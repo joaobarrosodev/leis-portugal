@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração de Retificação n.º 632/2024/2
 
-Dando cumprimento ao despacho da vice-reitora Prof.ª Doutora Ana Maria de Melo Sampaio de Freitas, no uso de competência delegada, e na sequência do pedido de escusa apresentado pelo Prof. Doutor Ângelo Miguel Cardoso Jesus, procede-se à retificação da composição do júri do concurso documental internacional, para a categoria de professor adjunto, na área disciplinar de Ciências Farmacêuticas - Farmácia, da Escola Superior de Saúde da Universidade do Algarve, constante do ponto vii do [Edital n.º 912/2024](https://diariodarepublica.pt/dr/detalhe/edital/912-2024-870941987), publicado no Diário da República, 2.ª série, n.º 128, de 4 de julho de 2024.
+Dando cumprimento ao despacho da vice-reitora Prof.ª Doutora Ana Maria de Melo Sampaio de Freitas, no uso de competência delegada, e na sequência do pedido de escusa apresentado pelo Prof. [nome], procede-se à retificação da composição do júri do concurso documental internacional, para a categoria de professor adjunto, na área disciplinar de Ciências Farmacêuticas - Farmácia, da Escola Superior de Saúde da Universidade do Algarve, constante do ponto vii do [Edital n.º 912/2024](https://diariodarepublica.pt/dr/detalhe/edital/912-2024-870941987), publicado no Diário da República, 2.ª série, n.º 128, de 4 de julho de 2024.
 
 Assim, onde se lê:
 
@@ -103,19 +105,19 @@ Presidente: Doutora Ana Maria de Melo Sampaio de Freitas, Vice-reitora da Univer
 
 Vogais:
 
-Doutor Agostinho Luis da Silva Cruz, Professor Coordenador Principal da Escola Superior de Saúde do Politécnico do Porto;
+Doutor [nome], Professor Coordenador Principal da Escola Superior de Saúde do Politécnico do Porto;
 
-Mestre Anabela Rodrigues da Graça, Professora Coordenadora da Escola Superior de Tecnologia da Saúde de Lisboa do Instituto Politécnico de Lisboa;
+Mestre [nome], Professora Coordenadora da Escola Superior de Tecnologia da Saúde de Lisboa do Instituto Politécnico de Lisboa;
 
-Doutor Rui Santos Cruz, Professor Coordenador da Escola Superior de Tecnologia da Saúde de Coimbra do Instituto Politécnico de Coimbra;
+Doutor [nome], Professor Coordenador da Escola Superior de Tecnologia da Saúde de Coimbra do Instituto Politécnico de Coimbra;
 
-Doutora Ana Paula Gomes Fonseca, Professora Coordenadora da Escola Superior de Tecnologia da Saúde de Coimbra do Instituto Politécnico de Coimbra;
+Doutora [nome], Professora Coordenadora da Escola Superior de Tecnologia da Saúde de Coimbra do Instituto Politécnico de Coimbra;
 
-Doutora Ana Isabel de Freitas Tavares de Oliveira, Professora Coordenadora da Escola Superior de Saúde do Politécnico do Porto;
+Doutora [nome], Professora Coordenadora da Escola Superior de Saúde do Politécnico do Porto;
 
-Doutor Ângelo Miguel Cardoso Jesus, Professor Coordenador da Escola Superior de Saúde do Instituto Politécnico do Porto;
+Doutor [nome], Professor Coordenador da Escola Superior de Saúde do Instituto Politécnico do Porto;
 
-Doutora Maria Dulce da Mota Antunes de Oliveira Estêvão, Professora Coordenadora da Escola Superior de Saúde da Universidade do Algarve."
+Doutora [nome], Professora Coordenadora da Escola Superior de Saúde da Universidade do Algarve."
 
 deve ler-se:
 
@@ -127,21 +129,21 @@ Presidente: Doutora Ana Maria de Melo Sampaio de Freitas, vice-reitora da Univer
 
 Vogais:
 
-Doutor Agostinho Luis da Silva Cruz, professor coordenador principal da Escola Superior de Saúde do Politécnico do Porto;
+Doutor [nome], professor coordenador principal da Escola Superior de Saúde do Politécnico do Porto;
 
-Mestre Anabela Rodrigues da Graça, professora coordenadora da Escola Superior de Tecnologia da Saúde de Lisboa do Instituto Politécnico de Lisboa;
+Mestre [nome], professora coordenadora da Escola Superior de Tecnologia da Saúde de Lisboa do Instituto Politécnico de Lisboa;
 
-Doutor Rui Santos Cruz, professor coordenador da Escola Superior de Tecnologia da Saúde de Coimbra do Instituto Politécnico de Coimbra;
+Doutor [nome], professor coordenador da Escola Superior de Tecnologia da Saúde de Coimbra do Instituto Politécnico de Coimbra;
 
-Doutora Ana Paula Gomes Fonseca, professora coordenadora da Escola Superior de Tecnologia da Saúde de Coimbra do Instituto Politécnico de Coimbra;
+Doutora [nome], professora coordenadora da Escola Superior de Tecnologia da Saúde de Coimbra do Instituto Politécnico de Coimbra;
 
-Doutora Ana Isabel de Freitas Tavares de Oliveira, professora coordenadora da Escola Superior de Saúde do Politécnico do Porto;
+Doutora [nome], professora coordenadora da Escola Superior de Saúde do Politécnico do Porto;
 
-Doutor Ângelo Miguel Cardoso Jesus, professor coordenador da Escola Superior de Saúde do Instituto Politécnico do Porto;
+Doutor [nome], professor coordenador da Escola Superior de Saúde do Instituto Politécnico do Porto;
 
-Doutora Maria Dulce da Mota Antunes de Oliveira Estêvão, professora coordenadora da Escola Superior de Saúde da Universidade do Algarve;
+Doutora [nome], professora coordenadora da Escola Superior de Saúde da Universidade do Algarve;
 
-Doutora Ana Margarida Moutinho Grenha, professora associada com agregação, da Faculdade de Ciências e Tecnologia da Universidade do Algarve."
+Doutora [nome], professora associada com agregação, da Faculdade de Ciências e Tecnologia da Universidade do Algarve."
 
 19 de julho de 2024. - A Diretora dos Serviços de Recursos Humanos, Maria Carlos Ferreira.
 

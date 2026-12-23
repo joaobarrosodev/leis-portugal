@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 520/2023
 
-As ruínas arqueológicas das Thermae Cassiorum, situadas em plena zona histórica de Lisboa, correspondem ao que resta de antigas termas públicas utilizadas entre os séculos i ou ii e o século v, erguidas numa área em cujo subsolo se encontram alguns dos mais monumentais vestígios arqueológicos da antiga Felicitas Iulia Olisipo.
+As ruínas arqueológicas das [nome], situadas em plena zona histórica de Lisboa, correspondem ao que resta de antigas termas públicas utilizadas entre os séculos i ou ii e o século v, erguidas numa área em cujo subsolo se encontram alguns dos mais monumentais vestígios arqueológicos da antiga [nome].
 
 As grandiosas estruturas termais, visíveis em dois núcleos distintos, aproveitaram a inclinação da colina virada ao rio seguindo o modelo do Teatro Romano de Lisboa, divergindo da orientação dos atuais quarteirões pombalinos. Os compartimentos escavados, articulados através de corredores e pátios de comunicação, incluem espaços de lazer, balneários, áreas de serviço, fornalha e hypocastum. A situação destes últimos sugere que a zona aquecida se situaria no local do atual Palácio Penafiel, onde o Terramoto de 1755 deixou a descoberto os primeiros testemunhos documentados das Termas, ainda se descrevendo, em finais de Setecentos, a existência do que poderia constituir o caldarium, para além de diversos sistemas hidráulicos ligados a um aqueduto.
 
@@ -121,7 +123,7 @@ Nos termos do n.º 2 do artigo 28.º da [Lei n.º 107/2001](https://diariodarepu
 
 ###### Artigo 1.º — Classificação
 
-1 - É classificado como sítio de interesse público o sítio arqueológico «Termas dos Cássios», no subsolo dos edifícios situados na Rua de São Mamede, 21, na Rua das Pedras Negras, na Calçada do Correio Velho e na Travessa do Almada (corresponde ao Palácio do Conde de Penafiel), na Rua de São Mamede, 23, na Rua das Pedras Negras, 35 a 41, na Travessa do Almada, 1 a 9, e na Travessa das Pedras Negras, 2 a 2 B, em Lisboa, freguesia de Santa Maria Maior, concelho e distrito de Lisboa, conforme planta constante do anexo à presente portaria e da qual faz parte integrante.
+1 - É classificado como sítio de interesse público o sítio arqueológico «Termas dos Cássios», no subsolo dos edifícios situados na Rua de São Mamede, 21, na Rua das Pedras Negras, na Calçada do Correio Velho e na Travessa do Almada (corresponde ao [nome]), na Rua de São Mamede, 23, na Rua das Pedras Negras, 35 a 41, na Travessa do Almada, 1 a 9, e na Travessa das Pedras Negras, 2 a 2 B, em Lisboa, freguesia de Santa Maria Maior, concelho e distrito de Lisboa, conforme planta constante do anexo à presente portaria e da qual faz parte integrante.
 
 2 - Nos termos do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, na sua redação atual, são fixadas as seguintes restrições:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 296/2004
 
-Deliberação n.º 296/2004. - A firma Schering-Plough Farma, Lda., titular das autorizações de introdução no mercado (AIM) dos medicamentos Isepacin, solução injectável, 100 mg/ml, concedida em 11 de Maio de 1996, consubstanciada na autorização com os registos n.os 2404580 e 2404283, e Isepacin, solução injectável, 250 mg/ml, concedida em 11 de Maio de 1996, consubstanciada na autorização com os registos n.os 2404382, 2404481, 2404085 e 2404184, requereu ao INFARMED a revogação dos mesmos.
+Deliberação n.º 296/2004. - A firma [nome], Lda., titular das autorizações de introdução no mercado (AIM) dos medicamentos Isepacin, solução injectável, 100 mg/ml, concedida em 11 de Maio de 1996, consubstanciada na autorização com os registos n.os 2404580 e 2404283, e Isepacin, solução injectável, 250 mg/ml, concedida em 11 de Maio de 1996, consubstanciada na autorização com os registos n.os 2404382, 2404481, 2404085 e 2404184, requereu ao INFARMED a revogação dos mesmos.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar as AIM dos medicamentos supramencionados e anular os respectivos registos no INFARMED.
 

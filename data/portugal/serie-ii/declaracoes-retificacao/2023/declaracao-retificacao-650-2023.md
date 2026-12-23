@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,20 +94,20 @@ Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 8084/2023](htt
 | Referência | Nome do Candidato | Avaliação | Observação |
 | --- | --- | --- | --- |
 |  |  |  |  |
-| FPDRM-CP1/2023 | Ivo Chaves Fonseca Rodrigues... | Excluído... | a) |
-| FPDRM-CP2/2023 | Diogo Sousa Neves... | Excluído... | b) |
-| FPDRM-CP3/2023 | Filipa Calado Rodrigues... | Excluído... | b) |
-| FPDRM-CP4/2023 | Catarina Ovelheiro Carreiro... | Excluído... | b) |
+| FPDRM-CP1/2023 | [nome] | Excluído... | a) |
+| FPDRM-CP2/2023 | [nome] | Excluído... | b) |
+| FPDRM-CP3/2023 | [nome] | Excluído... | b) |
+| FPDRM-CP4/2023 | [nome] | Excluído... | b) |
 
 deve ler-se:
 
 | Referência | Nome do Candidato | Avaliação | Observação |
 | --- | --- | --- | --- |
 |  |  |  |  |
-| FPDRM-CP1/2023 | Ivo Chaves Fonseca Rodrigues... | Excluído... | a) |
-| FPDRM-CP2/2023 | Diogo Sousa Neves... | Excluído... | b) |
-| FPDRM-CP3/2023 | Filipa Calado Rodrigues... | Excluído... | b) |
-| FPDRM-CP4/2023 | Catarina Ovelheiro Carreiro... | Excluído... | a) |
+| FPDRM-CP1/2023 | [nome] | Excluído... | a) |
+| FPDRM-CP2/2023 | [nome] | Excluído... | b) |
+| FPDRM-CP3/2023 | [nome] | Excluído... | b) |
+| FPDRM-CP4/2023 | [nome] | Excluído... | a) |
 
 07.08.2023. - A Vice-Presidente do IPL, Prof.ª Doutora Maria João Escudeiro.
 

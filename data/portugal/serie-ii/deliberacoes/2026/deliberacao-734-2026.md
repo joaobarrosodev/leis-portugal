@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Nos termos do disposto no n.º 2 do artigo 71.º do Estatuto do Serviço Naciona
 
 1 - Objeto da delegação
 
-Delegar, sem faculdade de subdelegação, no Diretor do Serviço de Gestão de Património, integrado no Departamento de Gestão Financeira e Património, Dr. José dos Santos Martins Cardoso, a competência para:
+Delegar, sem faculdade de subdelegação, no Diretor do Serviço de Gestão de Património, integrado no Departamento de Gestão Financeira e Património, Dr. [nome], a competência para:
 
 Autorizar o abate de ativos fixos tangíveis, na sequência do respetivo processo de avaliação técnica, económica e funcional, devidamente instruído e concluído na plataforma GHAF (Gestão Hospitalar Armazém e Farmácia), que constitui a aplicação de gestão de património e imobilizado da instituição.
 

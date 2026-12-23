@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,27 +89,27 @@ Por ter saído com inexatidão a Portaria n.º 29/2023, publicada no Diário da 
 
 No sumário, onde se lê:
 
-«Louva e concede a Medalha da Defesa Nacional, 4.ª classe, ao técnico informático adjunto Sérgio Carlos Cardoso Ferreira.»
+«Louva e concede a Medalha da Defesa Nacional, 4.ª classe, ao técnico informático adjunto [nome].»
 
 deve ler-se:
 
-«Louva e concede a Medalha da Defesa Nacional, 4.ª classe, ao técnico informático adjunto Sérgio Paulo Cardoso Ferreira.»
+«Louva e concede a Medalha da Defesa Nacional, 4.ª classe, ao técnico informático adjunto [nome].»
 
 No 1.º parágrafo, onde se lê:
 
-«o técnico informático adjunto Sérgio Carlos Cardoso Ferreira»
+«o técnico informático adjunto [nome]»
 
 deve ler-se:
 
-«o técnico informático adjunto Sérgio Paulo Cardoso Ferreira»
+«o técnico informático adjunto [nome]»
 
 No último parágrafo, onde se lê:
 
-«concedo a Medalha da Defesa Nacional de 4.ª classe ao técnico informático adjunto Sérgio Carlos Cardoso Ferreira.»
+«concedo a Medalha da Defesa Nacional de 4.ª classe ao técnico informático adjunto [nome].»
 
 deve ler-se:
 
-«concedo a Medalha da Defesa Nacional de 4.ª classe ao técnico informático adjunto Sérgio Paulo Cardoso Ferreira.»
+«concedo a Medalha da Defesa Nacional de 4.ª classe ao técnico informático adjunto [nome].»
 
 15 de fevereiro de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

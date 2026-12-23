@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Portaria n.º 2088/2001 (2.ª série)
 
-Portaria n.º 2088/2001 (2.ª série). - Mandam o Chefe do Estado-Maior General das Forças Armadas, o Chefe do Estado-Maior da Armada e o Chefe do Estado-Maior do Exército exonerar, a contar de 7 de Novembro de 2001, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o 07669277, TCOR CAV Luís Eduardo Marquês Saraiva, do cargo "SC-21, head personnel administration & support branch", geminado com o cargo "SJ-111, head manpower - personnel branch", vindo a ser no dia seguinte substituído pelo 09637880, TCor INF António Gualdino Ventura Moura Pinto, no Quartel-General Regional Sul do Atlântico.
+Portaria n.º 2088/2001 (2.ª série). - Mandam o Chefe do Estado-Maior General das Forças Armadas, o Chefe do Estado-Maior da Armada e o Chefe do Estado-Maior do Exército exonerar, a contar de 7 de Novembro de 2001, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o [número], TCOR CAV [nome], do cargo "SC-21, head personnel administration & support branch", geminado com o cargo "SJ-111, head manpower - personnel branch", vindo a ser no dia seguinte substituído pelo [número], TCor INF [nome], no Quartel-General Regional Sul do Atlântico.
 
 29 de Novembro de 2001. - O Chefe do Estado-Maior-General das Forças Armadas, Manuel José Alvarenga de Sousa Santos, general. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante. - O Chefe do Estado-Maior do Exército, José Manuel da Silva Viegas, general.

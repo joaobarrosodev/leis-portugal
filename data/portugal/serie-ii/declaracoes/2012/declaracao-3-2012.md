@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 3/2012
 
-Por despacho de S. Ex.ª o Ministro da Administração Interna, de 14 de Novembro de 2011, foi punido com a pena única de suspensão agravada, graduada em 151 dias efectivos, nos termos dos artigos 27.º, alínea d), 31.º, n.os 1 e 2 alínea b) e 42.º do Regulamento de Disciplina da Guarda Nacional Republicana (RD/GNR), por violação dos deveres de Zelo, e Proficiência, o Tenente-Coronel NM 1840054, João Fernandes Pedrosa, do Comando de Administração de Recursos Internos da Guarda Nacional Republicana.
+Por despacho de S. Ex.ª o Ministro da Administração Interna, de 14 de Novembro de 2011, foi punido com a pena única de suspensão agravada, graduada em 151 dias efectivos, nos termos dos artigos 27.º, alínea d), 31.º, n.os 1 e 2 alínea b) e 42.º do Regulamento de Disciplina da Guarda Nacional Republicana (RD/GNR), por violação dos deveres de Zelo, e Proficiência, o Tenente-Coronel NM [número], [nome], do Comando de Administração de Recursos Internos da Guarda Nacional Republicana.
 
 (Declaração feita nos termos do artigo 36.º, n.º 2, do RD/GNR - [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620) de 01 de Setembro)
 

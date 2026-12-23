@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,10 +120,10 @@ Delegação de competências
 
 O Conselho Directivo da Agência para a Modernização Administrativa, I. P. (AMA, I. P.), ao abrigo do disposto nos artigos 35.º e 40.º do Código do Procedimento Administrativo e do n.º 3 do artigo 6.º do [Decreto-Lei n.º 116/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2007-521024), de 27 de Abril, delibera:
 
-1 - Delegar no Presidente, Elísio Borges Maia, e no vogal, Gonçalo Caseiro, as competências previstas no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, com as alterações que lhe foram introduzidas pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pelos Decretos-Leis n.os [200/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2006-545779), de 25 de Outubro, [105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, e pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, no artigo 7.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada pelas Leis n.º 51/2005, de 30 de Agosto, e 64-A/2008, de 31 de Dezembro, e no n.º 2 do artigo 6.º do [Decreto-Lei n.º 116/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2007-521024), de 27 de Abril, competências a exercer obrigatoriamente em conjunto, sem prejuízo das competências próprias do Presidente do Conselho Directivo e do exercício individual das competências anteriormente delegadas através da [Deliberação n.º 2368/2010](https://diariodarepublica.pt/dr/detalhe/deliberacao/2368-2010-2342764), de 25.11.2010, publicada em 2.ª série do Diário da República de 20 de Dezembro.
+1 - Delegar no Presidente, [nome], e no vogal, [nome], as competências previstas no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, com as alterações que lhe foram introduzidas pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pelos Decretos-Leis n.os [200/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2006-545779), de 25 de Outubro, [105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, e pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, no artigo 7.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada pelas Leis n.º 51/2005, de 30 de Agosto, e 64-A/2008, de 31 de Dezembro, e no n.º 2 do artigo 6.º do [Decreto-Lei n.º 116/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2007-521024), de 27 de Abril, competências a exercer obrigatoriamente em conjunto, sem prejuízo das competências próprias do Presidente do Conselho Directivo e do exercício individual das competências anteriormente delegadas através da [Deliberação n.º 2368/2010](https://diariodarepublica.pt/dr/detalhe/deliberacao/2368-2010-2342764), de 25.11.2010, publicada em 2.ª série do Diário da República de 20 de Dezembro.
 
 2 - Determinar que a presente deliberação produz efeitos a partir de 1 de Junho de 2011.
 
-19 de Maio de 2011. - O Conselho Directivo da AMA, I. P.: Elísio Borges Maia - Gonçalo Caseiro - Rita Granado Antunes.
+19 de Maio de 2011. - O Conselho Directivo da AMA, I. P.: [nome] - [nome] - [nome].
 
 204901159

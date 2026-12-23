@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Declaração de rectificação n.º 880/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 29, de 11 de Fevereiro de 2009, a deliberação (extracto) n.º 457/2009, rectifica-se que onde se lê "... Célia Maria Palaré Gomes de Almeida ..." deve ler-se "... Célia Maria Palaré Gomes de Almeida ... com efeitos a 1 de Janeiro de 2009".
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 29, de 11 de Fevereiro de 2009, a deliberação (extracto) n.º 457/2009, rectifica-se que onde se lê "... [nome] ..." deve ler-se "... [nome] ... com efeitos a 1 de Janeiro de 2009".
 
 17 de Março de 2009. - O Administrador, Licínio Oliveira de Carvalho.

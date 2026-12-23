@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Declaração n.º 1/2000 (2.ª série) - AP
 
-Declaração n.º 1/2000 (2.ª série) - AP. - De terem sido revogados por mútuo acordo, nos termos da alínea b) do n.º 2 do artigo 3.º do Regime Jurídico de Cessação do Contrato Individual de Trabalho e da Celebração e Caducidade do Contrato de Trabalho a Termo Certo, aprovado pelo [Decreto-Lei n.º 64-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-1989-621302), de 27 de Fevereiro, os contratos de trabalho a termo certo, celebrados entre o Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil e Fernanda Maria Félix da Silva e Sofia Isabel Túlio Gomes, assistentes administrativas, a partir de 24 de Novembro de 1999.
+Declaração n.º 1/2000 (2.ª série) - AP. - De terem sido revogados por mútuo acordo, nos termos da alínea b) do n.º 2 do artigo 3.º do Regime Jurídico de Cessação do Contrato Individual de Trabalho e da Celebração e Caducidade do Contrato de Trabalho a Termo Certo, aprovado pelo [Decreto-Lei n.º 64-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-1989-621302), de 27 de Fevereiro, os contratos de trabalho a termo certo, celebrados entre o Centro Regional de Lisboa do Instituto Português de Oncologia de [nome], assistentes administrativas, a partir de 24 de Novembro de 1999.
 
-De terem sido revogados por mútuo acordo, nos termos da alínea b) do n.º 2 do artigo 3.º do Regime Jurídico de Cessação do Contrato Individual de Trabalho e da Celebração e Caducidade do Contrato de Trabalho a Termo Certo, aprovado pelo [Decreto-Lei n.º 64-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-1989-621302), de 27 de Fevereiro, o contrato de trabalho a termo certo, celebrado entre o Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil e Luís Filipe Delgadinho Ribeiro, auxiliar de acção médica, a partir de 24 de Novembro de 1999.
+De terem sido revogados por mútuo acordo, nos termos da alínea b) do n.º 2 do artigo 3.º do Regime Jurídico de Cessação do Contrato Individual de Trabalho e da Celebração e Caducidade do Contrato de Trabalho a Termo Certo, aprovado pelo [Decreto-Lei n.º 64-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-1989-621302), de 27 de Fevereiro, o contrato de trabalho a termo certo, celebrado entre o Centro Regional de Lisboa do Instituto Português de Oncologia de [nome], auxiliar de acção médica, a partir de 24 de Novembro de 1999.
 
 29 de Novembro de 1999. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

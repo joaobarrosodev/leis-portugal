@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 226/2003 - AP. - Por deliberação de 27 de Novembro de 2002 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Maria Manuela Antunes Salgado, auxiliar de apoio e vigilância - autorizada a contratação, em regime de contrato de trabalho a termo certo, pelo período de três meses, trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Águas Santas, com efeitos a partir de 30 de Dezembro de 2002.
+[nome], auxiliar de apoio e vigilância - autorizada a contratação, em regime de contrato de trabalho a termo certo, pelo período de três meses, trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Águas Santas, com efeitos a partir de 30 de Dezembro de 2002.
 
 9 de Janeiro de 2003. - Pelo Coordenador, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

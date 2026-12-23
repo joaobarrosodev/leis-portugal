@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,9 +91,9 @@ validation:
 
 Por ter saído inexata a publicação no Diário da República, 2.ª série, n.º 213, de 4 de novembro de 2024, do [Despacho (extrato) n.º 13001/2024](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/13001-2024-895231165), relativamente à consolidação da mobilidade intercarreiras na carreira/categoria de técnico superior de diversos trabalhadores, retifica-se o seguinte:
 
-Onde se lê «Cláudia Maria Geitoira dos Santos Martins» deve ler-se «Cláudia Maria Geitoeira dos Santos Martins».
+Onde se lê «[nome]» deve ler-se «[nome]».
 
-Onde se lê «Rita Maria Silva Paz» deve ler-se «Rita Isabel Silva Paz».
+Onde se lê «[nome]» deve ler-se «[nome]».
 
 4 de novembro de 2024. - O Diretor do Departamento Financeiro e de Recursos Humanos, Pedro Marques.
 

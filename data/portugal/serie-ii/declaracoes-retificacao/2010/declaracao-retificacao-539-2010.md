@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 539/2010
 
-Assim se rectifica o aviso n.º 4306/2010, publicado do Diário da República, 2.ª série, n.º 41, de 1 de Março de 2010, por não constar a homologação do contrato administrativo de serviço docente referente ao ano lectivo de 2009-2010 da docente Aida das Neves Pereira da Silva, do grupo 420.
+Assim se rectifica o aviso n.º 4306/2010, publicado do Diário da República, 2.ª série, n.º 41, de 1 de Março de 2010, por não constar a homologação do contrato administrativo de serviço docente referente ao ano lectivo de 2009-2010 da docente [nome], do grupo 420.
 
 11 de Março de 2010. - O Director, Jorge Augusto Sousa.
 

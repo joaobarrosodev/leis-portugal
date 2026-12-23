@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter saído com inexatidão o [Aviso n.º 2897/2024](https://diariodarepublic
 
 Onde se lê:
 
-"Augusta Maria Veríssimo d’Oliveira Martins"
+"[nome]"
 
 deve ler-se:
 
-"Augusta Maria Veríssimo d’Oliveira dos Santos"
+"[nome]"
 
 07-03-2024. - O Diretor do DRH, Dr. Manuel João, técnico superior.
 

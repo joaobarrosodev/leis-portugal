@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,17 +114,17 @@ onde se lê:
 
 «10 - Composição e identificação do júri:
 
-Presidente - Maria Irena Milheiro, enfermeira-chefe, Agrupamento dos Centros de Saúde da Lezíria II - Lezíria.
+Presidente - [nome], enfermeira-chefe, Agrupamento dos Centros de Saúde da Lezíria II - Lezíria.
 
-1.º vogal efectivo - Ana Zita Nunes, enfermeira, Agrupamento dos Centros de Saúde da Lezíria II - Lezíria.»
+1.º vogal efectivo - [nome], enfermeira, [nome] II - Lezíria.»
 
 deve ler-se:
 
 «10 - Composição e identificação do júri:
 
-Presidente - Maria Irene Milheiro, enfermeira-chefe, Agrupamento dos Centros de Saúde da Lezíria II - Lezíria.
+Presidente - [nome], enfermeira-chefe, Agrupamento dos Centros de Saúde da Lezíria II - Lezíria.
 
-1.º vogal efectivo - Ana Zita Bettencourt Correia Antunes, enfermeira, Agrupamento dos Centros de Saúde da Lezíria II - Lezíria.»
+1.º vogal efectivo - [nome], enfermeira, [nome] II - Lezíria.»
 
 e onde se lê, na grelha de avaliação curricular, no n.º 6, «Apresentação curricular», rectifica-se a identificação dos critérios referentes ao curriculum com ordem sequencial e projecto profissional, conforme consta em anexo.
 

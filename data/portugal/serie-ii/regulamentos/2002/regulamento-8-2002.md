@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,7 +172,7 @@ b) O valor correspondente ao capital de remição das pensões em pagamento à d
 
 #### SECÇÃO II — Procedimentos de pagamento
 
-7 - As empresas de seguros devem, até ao final de cada mês, depositar o quantitativo global referente à percentagem incluída nos recibos cobrados no mês anterior, líquido de estornos e anulações, referentes ao mesmo mês, na conta n.º 0697801572926 da Caixa Geral de Depósitos, denominada "Instituto de Seguros de Portugal FAT".
+7 - As empresas de seguros devem, até ao final de cada mês, depositar o quantitativo global referente à percentagem incluída nos recibos cobrados no mês anterior, líquido de estornos e anulações, referentes ao mesmo mês, na conta n.º [número] da Caixa Geral de Depósitos, denominada "Instituto de Seguros de Portugal FAT".
 
 8 - O valor correspondente à percentagem a ser suportada pelas empresas de seguros, de acordo com o disposto na alínea b) do n.º 2 da presente norma, deverá ser depositado na conta mencionada no número anterior até 30 de Novembro do ano seguinte.
 

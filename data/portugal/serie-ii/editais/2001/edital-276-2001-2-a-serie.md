@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,19 +98,19 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor César Augusto Nunes Viana, professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
 
-Doutor José Filipe Santos Oliveira, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Doutor João Filipe Coutinho Mendes, professor catedrático da Universidade de Trás-os-Monte e Alto Douro.
+Doutor [nome], professor catedrático da Universidade de Trás-os-Monte e Alto Douro.
 
-Doutor Edgar da Conceição e Sousa, professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutor Pedro Augusto Lynce de Faria, professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutora Amarilis Paula Alberti de Varennes e Mendonça, professora catedrática do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutor Raul Filipe Xisto Bruno de Sousa, professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

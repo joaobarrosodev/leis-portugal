@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Declaração de Retificação n.º 1017/2024/2
 
-Tendo sido publicada no Diário da República, 2.ª série, n.º 223, de 18 de novembro de 2024, pelo [Aviso n.º 25694/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/25694-2024-896830231), a composição do júri das provas de doutoramento em Ciências da Comunicação, requeridas por Uriel Cruz Silva Ferreira de Oliveira, e tendo-se verificado uma incorreção, procede-se à sua retificação:
+Tendo sido publicada no Diário da República, 2.ª série, n.º 223, de 18 de novembro de 2024, pelo [Aviso n.º 25694/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/25694-2024-896830231), a composição do júri das provas de doutoramento em Ciências da Comunicação, requeridas por [nome], e tendo-se verificado uma incorreção, procede-se à sua retificação:
 
 Onde se lê:
 
-«Doutor Salvato Miguel Rombert Trigo, Professor Catedrático da Universidade Fernando Pessoa (orientador).»
+«Doutor [nome], Professor Catedrático da Universidade Fernando Pessoa (orientador).»
 
 deve ler-se:
 
-«Doutor Salvato Miguel Rombert Trigo, professor associado da Universidade Fernando Pessoa (orientador).»
+«Doutor [nome], professor associado da Universidade Fernando Pessoa (orientador).»
 
 20 de novembro de 2024. - O Reitor, Álvaro José Barrigas do Nascimento.
 

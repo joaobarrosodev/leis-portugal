@@ -4,7 +4,7 @@ id: pt:dre:182135351:por
 title: Declaração de Retificação n.º 313/2022
 short_title: null
 summary: Retifica a Deliberação (extrato) n.º 306/2022, publicada no Diário da República, 2.ª série, n.º 48, de 9 de março
-  de 2022, referente a Manuel Maria Gonçalves Pereira
+  de 2022, referente a [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 313/2022
 
-Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 48, de 09/03/2022, a [Deliberação (extrato) n.º 306/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/306-2022-180198512), referente à designação dos profissionais que integram a Coordenação Regional de Saúde Mental da Região de Lisboa e Vale do Tejo, retifica-se que onde se lê «Manuel Maria Gonçalves Pereira - Especialista em Psiquiatria Geriátrica, do Centro Hospitalar Lisboa Ocidental, E. P.E e Professor auxiliar na Faculdade de Ciências Médicas da Universidade Nova de Lisboa, onde se doutorou em Psiquiatria e Saúde Mental (2010) e obteve o título de Agregado em Medicina, especialidade de Saúde Mental» deve ler-se «Manuel Maria dos Santos Matroco Gonçalves Pereira - Professor Auxiliar com Agregação da Faculdade de Ciências Médicas da Universidade Nova de Lisboa».
+Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 48, de 09/03/2022, a [Deliberação (extrato) n.º 306/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/306-2022-180198512), referente à designação dos profissionais que integram a Coordenação Regional de Saúde Mental da Região de Lisboa e Vale do Tejo, retifica-se que onde se lê «[nome] - Especialista em Psiquiatria Geriátrica, do Centro Hospitalar Lisboa Ocidental, E. P.E e Professor auxiliar na Faculdade de Ciências Médicas da Universidade Nova de Lisboa, onde se doutorou em Psiquiatria e Saúde Mental (2010) e obteve o título de Agregado em Medicina, especialidade de Saúde Mental» deve ler-se «[nome] - Professor Auxiliar com Agregação da Faculdade de Ciências Médicas da Universidade Nova de Lisboa».
 
 22 de março de 2022. - O Vogal do Conselho Diretivo da ARSLVT, I. P., Nuno Venade.
 

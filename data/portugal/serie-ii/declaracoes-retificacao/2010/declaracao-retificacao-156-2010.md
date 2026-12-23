@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,7 +194,7 @@ i) Conhecimentos de inglês.
 
 10 - A candidatura pode ser apresentada pelos seguintes meios:
 
-a) Por correio, sob registo e com aviso de recepção, para INRB, I. P./LNIV, em Lisboa, Estrada de Benfica, 701, 1549-011 Lisboa, até ao termo do prazo fixado;
+a) Por correio, sob registo e com aviso de recepção, para INRB, I. P./LNIV, em Lisboa, Estrada [morada], [morada] Lisboa, até ao termo do prazo fixado;
 
 b) Pode também ser entregue pessoalmente em INRB, I. P./LNIV, em Lisboa, Estrada de Benfica, 701, 1549-011 Lisboa, entre as 9 e as 17 horas.
 
@@ -298,7 +300,7 @@ ISO 14001:2004; Sistemas de gestão da ambiental;
 
 [Decreto-Lei n.º 99/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2000-292963); [Decreto-Lei n.º 95/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2000-300036); Directiva 2004/9/CE: 11/02/2004 - relativos às boas práticas de laboratório (BPL);
 
-Alton GG, Jones LM, Angus RD et al: Techniques for the brucellosis laboratory, INRA, Paris, 1988;
+[nome], [nome], [nome] et al: Techniques for the brucellosis laboratory, INRA, Paris, 1988;
 
 Manual of Diagnostic Test and Vacines for Terrestrial Animals (OIE): (nos capítulos relacionados com as doenças bacterianas e biossegurança em laboratórios).
 
@@ -308,19 +310,19 @@ b) Nos casos previstos na alínea anterior, além do método de selecção obrig
 
 17 - Composição do júri:
 
-Presidente - Maria Alcina Pereira de Magalhães Paulos Tavares, técnica superior.
+Presidente - [nome], técnica superior.
 
 Vogais efectivos:
 
-1.º vogal - Margarida Maria Geraldes Fernandes, técnica superior.
+1.º vogal - [nome], técnica superior.
 
-2.º vogal - Manuel Joaquim de Azevedo Ramos, investigador principal.
+2.º vogal - [nome], investigador principal.
 
 Vogais suplentes:
 
-1.º vogal - Ana Cristina Ochôa Fernandes Carvalho, técnica superior.
+1.º vogal - [nome], técnica superior.
 
-2.º vogal - Maria Teresa Ferreira de Albuquerque Ribeiro, investigadora auxiliar.
+2.º vogal - [nome], investigadora auxiliar.
 
 18 - Exclusão e notificação de candidatos:
 

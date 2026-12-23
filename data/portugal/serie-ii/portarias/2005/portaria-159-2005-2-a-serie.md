@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Portaria n.º 159/2005 (2.ª série). - Manda o chefe do Estado Maior do Exército, por subsubdelegação do major general DAMP, após subdelegação do tenente general AGE, por delegação do general CEME, promover ao posto de tenente desde 3 de Agosto de 2004, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, aprovado pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, contando a antiguidade e efeitos administrativos desde a mesma data, o alferes em seguida mencionado:
 
-ALF A CAMP DIR TIRO RC (33333593) Dinora Maria Santos Batista.
+ALF A CAMP DIR TIRO RC ([número]) [nome].
 
 20 de Dezembro de 2004. - O Chefe da Repartição, Rui Garcia Simões, TCOR INF.

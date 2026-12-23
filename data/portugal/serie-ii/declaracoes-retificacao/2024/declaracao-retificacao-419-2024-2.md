@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Retificação do [Aviso n.º 10794/2024/2](https://diariodarepublica.pt/dr/detal
 
 Por ter sido publicado com inexatidão o [Aviso n.º 10794/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/10794-2024-865301466), no Diário da República, 2.ª série, n.º 97, de 20 de maio de 2024, retifica-se que onde se lê:
 
-"Andreia Luísa Granito Somsen Diogo"
+"[nome]"
 
 deve ler-se:
 
-"Andreia Luísa Granito Aguiar Somsen Diogo"
+"[nome]"
 
 27 de maio de 2024. - A Chefe de Divisão de Gestão de Pessoas, Maria Margarida Ribes.
 

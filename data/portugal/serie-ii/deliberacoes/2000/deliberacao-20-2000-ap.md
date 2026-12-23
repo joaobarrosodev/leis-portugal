@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,18 +88,18 @@ Deliberação n.º 20/2000 - AP. - Por deliberação de 16 de Novembro de 1999 d
 
 Autorizado o regime de horário acrescido, 42 horas semanais, com efeitos a 1 de Dezembro de 1999, às enfermeiras abaixo mencionadas:
 
-Ana Cristina Mendes Aveiro.
+[nome].
 
-Gorete Gomes Pelica.
+[nome].
 
-Maria Conceição Marcos Pires.
+[nome].
 
-Maria João Amaral Vidasinha.
+[nome].
 
-Sónia Isabel Mestre Vieira.
+[nome].
 
-Vanda Sofia Silveira Machado Pereira.
+[nome].
 
 24 de Novembro de 1999. - O Chefe de Repartição de
 
-Administração de Pessoal, Marcelino Gonçalves.
+Administração de Pessoal, [nome].

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 332/2005. - Por deliberação de 15 de Fevereiro de 2005 do conselho de administração deste Centro:
 
-Paulo Bernardo Silvério de Figueiredo, assistente graduado de anatomia patológica, da carreira médica hospitalar, escalão 2, índice 160, do quadro deste Centro, de nomeação definitiva - promovido a chefe de serviço de anatomia patológica, da carreira médica hospitalar, escalão 1, índice 175, do quadro deste Centro, mediante prévia aprovação em concurso. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduado de anatomia patológica, da carreira médica hospitalar, escalão 2, índice 160, do quadro deste Centro, de nomeação definitiva - promovido a chefe de serviço de anatomia patológica, da carreira médica hospitalar, escalão 1, índice 175, do quadro deste Centro, mediante prévia aprovação em concurso. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 18 de Fevereiro de 2005. - O Administrador Hospitalar, Carlos Gante.

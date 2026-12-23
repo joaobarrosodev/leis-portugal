@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Deliberação n.º 351/2000 - AP. - Por deliberação do conselho de administra�
 
 Autorizado o regime de horário acrescido às seguintes técnicas de diagnóstico e terapêutica:
 
-Adelaide da Conceição de Oliveira Martins Pinheiro - a partir de 1 de Julho de 1998.
+[nome] - a partir de 1 de Julho de 1998.
 
-Maria do Amparo Graça Pereira - a partir de 1 de Janeiro de 2000.
+[nome] - a partir de 1 de Janeiro de 2000.
 
 14 de Janeiro de 2000. - O Administrador-Delegado, Vítor Manuel da Silva Macedo.

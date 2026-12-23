@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1345920:por
 title: Portaria n.º 844/2007
 short_title: null
-summary: Nomeia oficial de ligação para a República Bolivariana da Venezuela o inspector de escalão 8 Jerónimo Anselmo da
-  Silva Fernandes
+summary: Nomeia oficial de ligação para a República Bolivariana da Venezuela o inspector de escalão 8 [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +114,7 @@ Assim:
 
 Ao abrigo do artigo 145.º do [Decreto-Lei n.º 275-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-a-2000-353541), de 9 de Novembro, manda o Governo, pelos Ministros dos Negócios Estrangeiros e da Justiça, o seguinte:
 
-1 - É nomeado oficial de ligação para a República Bolivariana da Venezuela o inspector de escalão 8 Jerónimo Anselmo da Silva Fernandes.
+1 - É nomeado oficial de ligação para a República Bolivariana da Venezuela o inspector de escalão 8 [nome].
 
 2 - A nomeação é feita em regime de comissão de serviço, por três anos, prorrogáveis.
 

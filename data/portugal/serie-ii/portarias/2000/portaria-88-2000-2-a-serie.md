@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ Portaria n.º 88/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Força A
 
 Quadro de oficiais TABST:
 
-COR TABST Q 000885-A, Avelino José Portela Ribeiro - IGFA.
+COR TABST Q [número], [nome] - IGFA.
 
 Conta esta situação desde 18 de Setembro de 1999.
 
-20 de Setembro de 1999. - Por Subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director de Pessoal, em exercício, João Manuel Mendes de Oliveira, coronel piloto aviador.
+20 de Setembro de 1999. - Por Subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director de Pessoal, em exercício, [nome], coronel piloto aviador.

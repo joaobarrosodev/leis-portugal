@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -159,7 +161,7 @@ Visam estimular a prática regular de atividade física, vital ao robustecimento
 
 São prestadas pela Empresa Municipal Matosinhos Sport e têm lugar nas piscinas municipais do concelho.
 
-O Programa MATOSINHOSénior disponibiliza também atividades culturais e de lazer, nomeadamente o acesso a espetáculos de música clássica, dança, cinema, teatro e café-concerto, que decorrem no Teatro Constantino Nery. Nos Museus Municipais a visitas guiadas, cursos temáticos e outras atividades. As atividades culturais e de lazer são promovidas pelo Departamento de Desenvolvimento Cultural e Económico da Autarquia (Anexo II - Escalões de Rendimento e Tabelas de Comparticipação/Desconto de Atividades e Serviços Tabela de Descontos.
+O Programa MATOSINHOSénior disponibiliza também atividades culturais e de lazer, nomeadamente o acesso a espetáculos de música clássica, dança, cinema, teatro e café-concerto, que decorrem no Teatro [nome]. Nos Museus Municipais a visitas guiadas, cursos temáticos e outras atividades. As atividades culturais e de lazer são promovidas pelo Departamento de Desenvolvimento Cultural e Económico da Autarquia (Anexo II - Escalões de Rendimento e Tabelas de Comparticipação/Desconto de Atividades e Serviços Tabela de Descontos.
 
 O Programa também permite aceder a desconto de 50 % em publicações com mais de 1 ano, editadas pela Autarquia.
 

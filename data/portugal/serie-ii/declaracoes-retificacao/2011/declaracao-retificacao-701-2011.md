@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,19 +89,19 @@ Declaração de rectificação n.º 701/2011
 
 A publicação da listagem (extracto) n.º 66/2011, inserta no Diário da República, 2.ª série, n.º 68, de 6 de Abril de 2011, a p. 15 915, saiu com a seguinte incorrecção, pelo que onde se lê:
 
-«1.º Pedro Filipe navais Neves Renca - 15,50
+«1.º [nome] navais [nome] - 15,50
 
 ...
 
-3.º Carlos Alberto Reis Monteiro Pratas - 13,64»
+3.º [nome] - 13,64»
 
 deve ler-se:
 
-«1.º Pedro Filipe Nabais Neves Renca - 15,50.
+«1.º [nome] - 15,50.
 
 ...
 
-3.º Carlos Manuel Reis Monteiro Pratas - 13,64.»
+3.º [nome] - 13,64.»
 
 6 de Abril de 2011. - O Presidente do Conselho de Administração, Fernando Almeida.
 

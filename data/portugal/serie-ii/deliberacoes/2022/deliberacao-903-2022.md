@@ -4,7 +4,7 @@ id: pt:dre:187212923:por
 title: Deliberação n.º 903/2022
 short_title: null
 summary: Delegação de competências do conselho de administração do Hospital Distrital de Santarém, E. P. E., na vogal executiva
-  Dr.ª Ana Vanda de Fátima Alambre de Almeida Nunes de Matos
+  Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 903/2022
 
-O Conselho de Administração do Hospital Distrital de Santarém, E. P. E., reunido a 14 de julho de 2022, nos termos do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, delega na Vogal Executiva Dra. Ana Vanda de Fátima Alambre de Almeida Nunes de Matos, a coordenação do Serviço de Recursos Humanos, Gabinete de Formação e Gabinete Jurídico com competência para a prática dos seguintes atos:
+O Conselho de Administração do Hospital Distrital de Santarém, E. P. E., reunido a 14 de julho de 2022, nos termos do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, delega na Vogal Executiva Dra. [nome], a coordenação do Serviço de Recursos Humanos, Gabinete de Formação e Gabinete Jurídico com competência para a prática dos seguintes atos:
 
 1) Justificar e injustificar faltas nos termos da lei;
 

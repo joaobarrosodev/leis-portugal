@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Rectificação n.º 552/2004
 
-Rectificação n.º 552/2004. - Verificando-se que a portaria n.º 1520/2003 (2.ª série), publicada no Diário da República, 2.ª série, n.º 289, de 16 de Dezembro de 2003, que autorizou a cessão a título definitivo, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, do prédio rústico com a área de 4720 m2, sito na Avenida de Duarte Pacheco, em Queluz, ao município de Sintra, destinado a integrar o Parque Urbano Felício Loureiro, contém um lapso na identificação do prédio, bem como no valor da compensação, importa proceder à sua rectificação.
+Rectificação n.º 552/2004. - Verificando-se que a portaria n.º 1520/2003 (2.ª série), publicada no Diário da República, 2.ª série, n.º 289, de 16 de Dezembro de 2003, que autorizou a cessão a título definitivo, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, do prédio rústico com a área de 4720 m2, sito na Avenida de Duarte Pacheco, em Queluz, ao município de Sintra, destinado a integrar o Parque Urbano [nome], contém um lapso na identificação do prédio, bem como no valor da compensação, importa proceder à sua rectificação.
 
 Assim, onde se lê "prédio rústico com a área de 4700 m2" deve ler-se "prédio rústico com a área de 4720 m2" e onde se lê "mediante a compensação de Euro 105 944,55" deve ler-se "mediante a compensação de Euro 105 994,55".
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,7 +176,7 @@ d) Nome do(a) professor(a) responsável e respetivo contacto telefónico.
 
 8 - Caso a escola envie mais do que 4 (quatro) trabalhos regulamentados, esta será desqualificada.
 
-9 - As eventuais dúvidas ou questões poderão ser esclarecidas por telefone, através do n.º 214 369 055, ou por e-mail, através do endereço amadorabd@cm-amadora.pt.
+9 - As eventuais dúvidas ou questões poderão ser esclarecidas por telefone, através do n.º [número], ou por e-mail, através do endereço amadorabd@cm-amadora.pt.
 
 ###### Artigo 5.º — Prazos
 

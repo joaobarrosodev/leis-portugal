@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ Manda o Governo, pelo Ministro de Estado e da Administração Interna, ao abrigo
 
 Medicina:
 
-Alferes 1991078, Leonel Bernardo Ricardo.
+Alferes [número], [nome].
 
-Alferes 1991079, Ricardo Jorge António Cardoso Gomes.
+Alferes [número], [nome].
 
-Alferes 1991080, Francisco Manuel Moscovo Costa.
+Alferes [número], [nome].
 
-Alferes 1991081, Gonçalo José Rosa Inácio Rodrigues.
+Alferes [número], [nome].
 
 Veterinária:
 
-Alferes 1991083, Hugo Manuel Bernardo Rocha.
+Alferes [número], [nome].
 
-Alferes 1991082, Patrícia Isabel Figueiredo Jorge.
+Alferes [número], [nome].
 
 Estes oficiais contam a antiguidade relativa ao posto de tenente desde 1 de Outubro de 2005, data em que reuniram as condições de promoção previstas na alínea a) do n.º 1 do artigo 125.º, sendo-lhes devidos os vencimentos do novo posto desde a mesma data, nos termos do n.º 2 do artigo 133.º do referido Estatuto dos Militares da Guarda Nacional Republicana.
 

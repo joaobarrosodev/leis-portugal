@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por despacho de S. Ex.ª o Ministro da Administração Interna de 5 de fevereiro de 2013:
 
-Joaquim Paulo Cardoso Campos, 1.º Sargento de Cavalaria n.º 1960484, do Comando-Geral da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
+[nome], 1.º Sargento de Cavalaria n.º [número], do Comando-Geral da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
 
 15 de fevereiro de 2013. - O Diretor de Justiça e Disciplina, José Fernando Magalhães Gaspar, coronel.
 

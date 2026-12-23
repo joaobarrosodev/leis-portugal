@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -596,7 +598,7 @@ Regime de IVA: a) Incluído à taxa normal; b) Incluído à taxa reduzida; c) Is
 
 Regime de IVA: a) Incluído à taxa normal; b) Incluído à taxa reduzida; c) Isento; d) Não sujeito; e) Acresce à taxa normal.
 
-## ANEXO IX — Verão Penha
+## ANEXO IX — [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2021/10/206000000/0076200783.pdf)
 

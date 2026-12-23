@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 89/2006 (2.ª série)
 
-Portaria n.º 89/2006 (2.ª série). - O Centro Social da Foz do Douro solicitou a cessão do imóvel denominado "Quartel da Foz do Douro", sito na Rua de D. Luís Filipe, Avenida de D. Carlos I e Jardim do Passeio Alegre, no Porto, composto por três prédios urbanos, inscritos na matriz predial da freguesia da Foz do Douro, sob os artigos 2675, 2676 e 2677, destinados a permitir o desenvolvimento das actividades de apoio à infância e juventude e ou à terceira idade ou ainda à criação de outras actividades consideradas de interesse para a promoção social e cultural da comunidade local, enquanto instituição particular de solidariedade social, sem fins lucrativos.
+Portaria n.º 89/2006 (2.ª série). - O Centro Social da Foz do Douro solicitou a cessão do imóvel denominado "Quartel da Foz do Douro", sito na Rua de D. Luís Filipe, Avenida de D. Carlos I e Jardim do [nome], no Porto, composto por três prédios urbanos, inscritos na matriz predial da freguesia da Foz do Douro, sob os artigos [número], destinados a permitir o desenvolvimento das actividades de apoio à infância e juventude e ou à terceira idade ou ainda à criação de outras actividades consideradas de interesse para a promoção social e cultural da comunidade local, enquanto instituição particular de solidariedade social, sem fins lucrativos.
 
 Nos termos do artigo 36.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, foi ouvido o Instituto Português do Património Arquitectónico.
 
@@ -109,11 +111,11 @@ Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
 1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo e oneroso, ao Centro Social da Foz do Douro, dos seguintes imóveis:
 
-Prédio urbano situado na Rua de D. Luís Filipe, Avenida de D. Carlos I e Jardim do Passeio Alegre, inscrito na matriz predial urbana da freguesia da Foz do Douro sob o artigo 2675, registado na Conservatória do Registo Predial do Porto (2.º) com a descrição n.º 00424/110892 e inscrição a favor do Estado Português G-1, confrontando de norte com prédio do Estado, de sul com a Avenida de D. Carlos I, nascente com prédio do Estado e do poente com a Rua de D. Luís Filipe;
+Prédio urbano situado na Rua de D. Luís Filipe, Avenida de D. Carlos I e Jardim do [nome], inscrito na matriz predial urbana da freguesia da Foz do Douro sob o artigo [número], registado na Conservatória do Registo Predial do Porto (2.º) com a descrição n.º 00424/110892 e inscrição a favor do Estado Português G-1, confrontando de norte com prédio do Estado, de sul com a Avenida de D. Carlos I, nascente com prédio do Estado e do poente com a Rua de D. Luís Filipe;
 
-Prédio urbano situado na Rua de D. Luís Filipe, Avenida de D. Carlos I e Jardim do Passeio Alegre, inscrito na matriz predial urbana da freguesia da Foz do Douro sob o artigo 2676, registado na Conservatória do Registo Predial do Porto (2.ª) com a descrição n.º 00425/110892 e inscrição a favor do Estado Português G-1, confrontado de norte com prédio do Estado, de sul com prédio do Estado, Avenida de D. Carlos I e Jardim do Passeio Alegre e do poente com Rua de D. Luís Filipe e prédio do Estado;
+Prédio urbano situado na Rua de D. Luís Filipe, Avenida de D. Carlos I e Jardim do [nome], inscrito na matriz predial urbana da freguesia da Foz do Douro sob o artigo [número], registado na Conservatória do Registo Predial do Porto (2.ª) com a descrição n.º 00425/110892 e inscrição a favor do Estado Português G-1, confrontado de norte com prédio do Estado, de sul com prédio do Estado, Avenida de D. Carlos I e Jardim do [nome] e do poente com Rua de D. Luís Filipe e prédio do Estado;
 
-Prédio urbano situado na Rua de D. Luís Filipe, Avenida de D. Carlos I e Jardim do Passeio Alegre, inscrito na matriz predial urbana da freguesia da Foz do Douro sob o artigo 2677, registado na Conservatória do Registo Predial do Porto (2.ª) com a descrição n.º 00426/110892 e inscrição a favor do Estado Português G-1, confrontando de norte com Jardim do Passeio Alegre, do sul com prédio do Estado, nascente com Jardim do Passeio Alegre e do poente com Rua de D. Luís Filipe.
+Prédio urbano situado na Rua de D. Luís Filipe, Avenida de D. Carlos I e Jardim do [nome], inscrito na matriz predial urbana da freguesia da Foz do Douro sob o artigo [número], registado na Conservatória do Registo Predial do Porto (2.ª) com a descrição n.º 00426/110892 e inscrição a favor do Estado Português G-1, confrontando de norte com Jardim do [nome], do sul com prédio do Estado, nascente com Jardim do [nome] e do poente com Rua de D. Luís Filipe.
 
 2.º Reconhecer o interesse público da cessão, dado os imóveis se destinarem ao desenvolvimento das actividades de apoio à infância e juventude e ou à terceira idade, ou ainda à criação de outras actividades consideradas de interesse para a promoção social e cultural da comunidade local, podendo os referidos prédios ser afectados, nomeadamente a creche, jardim-de-infância, ocupação de tempos livres para crianças ou jovens, centro de dia para a terceira idade ou serviços de apoio domiciliário ou outras actividades relacionadas com este fim.
 
@@ -123,6 +125,6 @@ Prédio urbano situado na Rua de D. Luís Filipe, Avenida de D. Carlos I e Jardi
 
 5.º O auto de cessão deve ser celebrado no prazo máximo de 90 dias a contar da data da presente autorização.
 
-6.º Os imóveis em apreço estão incluídos na zona do Passeio Alegre, classificada como imóvel de interesse público pelo [Decreto n.º 45/93](https://diariodarepublica.pt/dr/detalhe/decreto/45-1993-552318), publicado no Diário da República, 1.ª série, de 30 de Novembro de 1993, pelo que se encontram abrangidos pelo disposto na [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro.
+6.º Os imóveis em apreço estão incluídos na zona do [nome], classificada como imóvel de interesse público pelo [Decreto n.º 45/93](https://diariodarepublica.pt/dr/detalhe/decreto/45-1993-552318), publicado no Diário da República, 1.ª série, de 30 de Novembro de 1993, pelo que se encontram abrangidos pelo disposto na [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro.
 
 22 de Dezembro de 2005. - O Secretário de Estado do Tesouro e Finanças, Carlos Manuel Costa Pina.

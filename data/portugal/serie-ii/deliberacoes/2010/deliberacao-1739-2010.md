@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Que se proceda à notificação prevista no artigo 77.º do CCP; e
 
 Aprove a minuta do contrato que se anexa, nos termos do artigo 98.º, n.º 2, do CCP.
 
-A Coordenadora Técnica, Maria João Henriques. - A Coordenadora da DICP, Helena Soares. - O Director do DAF, Pedro Coimbra.»
+A Coordenadora Técnica, [nome]. - A Coordenadora da DICP, [nome]. - O Director do DAF, [nome].»
 
 Assim sendo, e nos termos do artigo 98.º do Código dos Contratos Públicos, autorizo a adjudicação da aquisição acima referida, de acordo com a proposta apresentada, à empresa U. E. M. - Unidade de Estruturas Metálicas, S. A., a publicitação no portal, a notificação, bem como aprovo a minuta do contrato.
 

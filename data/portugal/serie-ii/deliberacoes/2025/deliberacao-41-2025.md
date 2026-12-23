@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:902227006:por
 title: Deliberação n.º 41/2025
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado, em período experimental, com João
-  Paulo Narciso dos Reis, como investigador auxiliar, na área científica de Engenharia Eletrónica e de Instrumentação.
+summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado, em período experimental, com [nome],
+  como investigador auxiliar, na área científica de Engenharia Eletrónica e de Instrumentação.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação de 2024-12-20 do Conselho Diretivo do LNEC, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, em período experimental, como investigador auxiliar, na área científica de Engenharia Eletrónica e de Instrumentação, com o escalão e índice que se indica:
 
-João Paulo Narciso dos Reis, com o escalão 1, índice 195, entre o nível 53 e 54, da tabela remuneratória única (TRU), com efeitos a 2024-12-23, data da assinatura do contrato, na sequência de aprovação no concurso externo, de seleção internacional, de um investigador auxiliar.
+[nome], com o escalão 1, índice 195, entre o nível 53 e 54, da tabela remuneratória única (TRU), com efeitos a 2024-12-23, data da assinatura do contrato, na sequência de aprovação no concurso externo, de seleção internacional, de um investigador auxiliar.
 
 23 de dezembro de 2024. - A Diretora de Serviços de Recursos Humanos e Logística, Ana Paula Seixas Morais.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Para os devidos efeitos se torna público que, por ter sido publicado com inexac
 
 No n.º 1, onde se lê «Ref. B - 1 Assistente Técnico na área de actividade de Cultural.» deve ler-se «Ref. B - um assistente técnico na área de actividade de gestão cultural.»;
 
-No n.º 23, onde se lê «Ref. C [...] Luís Pedro Miguel Nobre Garcia» deve ler-se «Ref. C [...] Pedro Miguel Nobre Garcia».
+No n.º 23, onde se lê «Ref. C [...] [nome]» deve ler-se «Ref. C [...] [nome]».
 
 26 de Outubro de 2010. - A Presidente da Câmara, Maria Isabel Fernandes da Silva Soares.
 

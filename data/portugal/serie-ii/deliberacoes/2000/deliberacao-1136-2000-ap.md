@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1136/2000 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 23 de Maio de 2000, após parecer do conselho de administração da Administração Regional de Saúde do Norte:
 
-Autorizada a nomeação, por transferência, do assistente graduado de cirurgia geral, Dr. José Henriques Fernandes Flores, do Hospital Distrital de Chaves para o quadro de pessoal deste Hospital, por urgente conveniência de serviço, a partir de 1 de Junho de 2000, em regime de exclusividade, 42 horas semanais.
+Autorizada a nomeação, por transferência, do assistente graduado de cirurgia geral, Dr. [nome], do Hospital Distrital de Chaves para o quadro de pessoal deste Hospital, por urgente conveniência de serviço, a partir de 1 de Junho de 2000, em regime de exclusividade, 42 horas semanais.
 
 5 de Junho de 2000. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

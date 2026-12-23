@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 283/2000. - Por deliberação do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência de 24 de Fevereiro de 2000:
 
-João José Fernandes Garcia, enfermeiro graduado da carreira de enfermagem do quadro de pessoal desta Direcção Regional - autorizada a equiparação a bolseiro no País, com dispensa de dois dias por semana (quinta-feira e sexta-feira), no período de Março a Dezembro de 2000.
+[nome], enfermeiro graduado da carreira de enfermagem do quadro de pessoal desta Direcção Regional - autorizada a equiparação a bolseiro no País, com dispensa de dois dias por semana (quinta-feira e sexta-feira), no período de Março a Dezembro de 2000.
 
 14 de Março de 2000. - A Presidente da Direcção, Maria da Luz Vaz Patto.

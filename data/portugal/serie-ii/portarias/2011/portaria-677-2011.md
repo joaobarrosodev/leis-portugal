@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2654270:por
 title: Portaria n.º 677/2011
 short_title: null
-summary: Promoção ao posto de MAJ do MAJG ENGAER 111554-F, Carlos Alberto Lopes Ramos Batalha
+summary: Promoção ao posto de MAJ do MAJG ENGAER [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,16 +98,16 @@ Quadro de Oficiais ENGAER
 
 Major:
 
-MAJG ENGAER Q 111554-F, Carlos Alberto Lopes Ramos Batalha - DMSA
+MAJG ENGAER Q [número], [nome] - DMSA
 
-Preenche a vaga deixada em aberto pelo abate ao Quadro Permanente do MAJ ENGAER 105063-L, Nuno Miguel Leite Lavado, verificada em 30 de Julho de 2010.
+Preenche a vaga deixada em aberto pelo abate ao Quadro Permanente do MAJ ENGAER [número], [nome], verificada em 30 de Julho de 2010.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Outubro de 2010.
 
-Fica colocado na respectiva lista de antiguidades à direita do MAJ ENGAER 119832-H, Isabel Alexandra Menau Machado.
+Fica colocado na respectiva lista de antiguidades à direita do MAJ ENGAER [número], [nome].
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 de Outubro.
 
-8 de Julho de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+8 de Julho de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204965985

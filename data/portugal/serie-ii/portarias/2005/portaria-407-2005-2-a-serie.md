@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 # Portaria n.º 407/2005 (2.ª série)
 
-Portaria n.º 407/2005 (2.ª série). - Nos termos do disposto no artigo 158.º, n.º 2, do Código Civil, e no artigo 17.º do [Decreto-Lei n.º 215/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1987-421775), de 29 de Maio, e ao abrigo do despacho de delegação de competências n.º 22 978/2004 (2.ª série), de 21 de Setembro, publicado no Diário da República, 2.ª série, n.º 264, de 10 de Novembro de 2004, manda o Governo, pelo Secretário de Estado Adjunto do Ministro da Administração Interna, reconhecer a Fundação Kangyur Rinpoché - Fundação para a Preservação da Cultura Tibetana.
+Portaria n.º 407/2005 (2.ª série). - Nos termos do disposto no artigo 158.º, n.º 2, do Código Civil, e no artigo 17.º do [Decreto-Lei n.º 215/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1987-421775), de 29 de Maio, e ao abrigo do despacho de delegação de competências n.º 22 978/2004 (2.ª série), de 21 de Setembro, publicado no Diário da República, 2.ª série, n.º 264, de 10 de Novembro de 2004, manda o Governo, pelo Secretário de Estado Adjunto do Ministro da Administração Interna, reconhecer a Fundação [nome] - Fundação para a Preservação da Cultura Tibetana.
 
 10 de Março de 2005. - O Secretário de Estado Adjunto do Ministro da Administração Interna, António Paulo Martins Pereira Coelho.

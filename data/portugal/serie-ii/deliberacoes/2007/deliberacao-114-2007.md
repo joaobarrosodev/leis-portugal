@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2637190:por
 title: Deliberação n.º 114/2007
 short_title: null
-summary: Autorização de acumulação de funções privadas a Amândio Rodrigues de Matos
+summary: Autorização de acumulação de funções privadas a [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 114/2007
 
-Por deliberação do conselho de administração do Hospital Distrital da Figueira da Figueira da Foz, E. P. E., de 15 de Novembro de 2006, foi Amândio Rodrigues de Matos, assistente de cirurgia geral do quadro de pessoal do Hospital Distrital da Figueira da Foz, E. P. E., autorizado a exercer funções na Casa de Saúde de Coimbra, em regime de acumulação de funções privadas, ao abrigo do artigo 32.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Hospital Distrital da Figueira da Figueira da Foz, E. P. E., de 15 de Novembro de 2006, foi [nome], assistente de cirurgia geral do quadro de pessoal do Hospital Distrital da Figueira da Foz, E. P. E., autorizado a exercer funções na Casa de Saúde de Coimbra, em regime de acumulação de funções privadas, ao abrigo do artigo 32.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 11 de Janeiro de 2007. - A Vogal do Conselho de Administração, Isabel Bento.

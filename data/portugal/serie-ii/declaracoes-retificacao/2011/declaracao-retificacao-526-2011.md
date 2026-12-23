@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 526/2011
 
-Carlos Alberto Lopes Pereira, director da Escola Secundária Artística Conservatório de Música Calouste Gulbenkian, no uso das competências que lhe foram delegadas através do despacho n.º 24 9410/2006, procede à rectificação do aviso n.º 5072/2009, publicado no Diário da República, 2.ª série, n.º 47, de 9 de Março de 2009. Assim, onde se lê «com efeitos a partir de 1 de Setembro de 2008» deve ler-se «com efeitos a partir de 1 de Setembro de 2007».
+[nome], director da Escola Secundária Artística Conservatório de Música Calouste Gulbenkian, no uso das competências que lhe foram delegadas através do despacho n.º 24 9410/2006, procede à rectificação do aviso n.º 5072/2009, publicado no Diário da República, 2.ª série, n.º 47, de 9 de Março de 2009. Assim, onde se lê «com efeitos a partir de 1 de Setembro de 2008» deve ler-se «com efeitos a partir de 1 de Setembro de 2007».
 
 1 de Setembro de 2009. - O Director do Conservatório, Carlos Alberto Lopes Pereira.
 

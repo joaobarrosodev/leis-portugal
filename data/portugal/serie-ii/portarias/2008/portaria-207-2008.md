@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1920303:por
 title: Portaria n.º 207/2008
 short_title: null
-summary: Concede a medalha da defesa nacional a Gilberto Jorge Sousa Jerónimo
+summary: Concede a medalha da defesa nacional a [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 207/2008
 
-Louvo o licenciado Gilberto Jorge Sousa Jerónimo pela forma distinta e muito dedicada como, durante um ano e meio, exerceu as funções de Adjunto Diplomático do Secretário de Estado da Defesa Nacional e dos Assuntos do Mar.
+Louvo o licenciado [nome] pela forma distinta e muito dedicada como, durante um ano e meio, exerceu as funções de Adjunto Diplomático do Secretário de Estado da Defesa Nacional e dos Assuntos do Mar.
 
-O Dr. Gilberto Jerónimo demonstrou, no desempenho das variadas e complexas tarefas que lhe foram cometidas, excelentes qualidades de trabalho, sólidos conhecimentos e inexcedível dedicação, conjuntamente com notáveis qualidades pessoais.
+O Dr. [nome] demonstrou, no desempenho das variadas e complexas tarefas que lhe foram cometidas, excelentes qualidades de trabalho, sólidos conhecimentos e inexcedível dedicação, conjuntamente com notáveis qualidades pessoais.
 
 No seu desempenho é de destacar não só o apoio ao planeamento e execução da agenda internacional do Secretário de Estado da Defesa Nacional e dos Assuntos do Mar, mas também a preparação de apresentações e intervenções, particularmente no âmbito dos assuntos do mar relativos à Presidência Portuguesa do Conselho da UE.
 
@@ -100,6 +102,6 @@ Refira-se ainda que preparou e acompanhou, com imenso zelo e rigor, todas as aud
 
 Dotado de sólidos dotes de carácter e relevante espírito de bem servir, o seu procedimento foi em todas as circunstâncias pautado pela correcção, extrema lealdade, discrição e boa disposição que ajudaram a criar um são, agradável e motivador ambiente de trabalho entre os membros de ambos os Gabinetes.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 312/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-2002-405484) de 27 de Dezembro, atento o disposto no artigo 25.º e no n.º 2 do artigo 27.º do mesmo diploma, concedo a Medalha da Defesa Nacional - 2.ª Classe, ao licenciado Gilberto Jorge Sousa Jerónimo, porquanto considero que a sua acção contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 312/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-2002-405484) de 27 de Dezembro, atento o disposto no artigo 25.º e no n.º 2 do artigo 27.º do mesmo diploma, concedo a Medalha da Defesa Nacional - 2.ª Classe, ao licenciado [nome], porquanto considero que a sua acção contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
 14 de Janeiro de 2008. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,13 +116,13 @@ Proceder à delegação de competências nos membros do Conselho Diretivo median
 
 1.1 - Presidente, Gustavo André Esteves Alves Madeira: Direção de Serviços de Operações; Direção de Serviços de Recursos Humanos; área de assessoria, comunicação institucional e relações internacionais.
 
-1.2 - Vice-Presidente, Mónica Mira d’Andrade: Direção de Serviços de Transportes; Direção de Serviços de Infraestruturas, em competência concorrente com Francisco Figueira Pereira Moitinho de Almeida; Direção de Serviços Jurídicos; Direção de Serviços Financeiros e de Contratação.
+1.2 - Vice-Presidente, Mónica Mira d’Andrade: Direção de Serviços de Transportes; Direção de Serviços de Infraestruturas, em competência concorrente com [nome]; Direção de Serviços Jurídicos; Direção de Serviços Financeiros e de Contratação.
 
-1.3 - Vogal, Francisco Figueira Pereira Moitinho de Almeida: Direção de Serviços de Infraestruturas, em competência concorrente com Mónica Mira d’Andrade; Direção de Serviços de Conectividade; Direção de Serviços de Estudos e Planeamento; Direção de Serviços de Sistemas de Informação; Equipa Multidisciplinar de Estudos e Financiamento de Concessões; acompanhamento da Autoridade Nacional de Segurança Ferroviária e a coordenação operacional da EGAPA - Estrutura de Gestão e Acompanhamento dos Projetos de Aeroportos.
+1.3 - Vogal, [nome]: Direção de Serviços de Infraestruturas, em competência concorrente com Mónica Mira d’Andrade; Direção de Serviços de Conectividade; Direção de Serviços de Estudos e Planeamento; Direção de Serviços de Sistemas de Informação; Equipa Multidisciplinar de Estudos e Financiamento de Concessões; acompanhamento da Autoridade Nacional de Segurança Ferroviária e a coordenação operacional da EGAPA - Estrutura de Gestão e Acompanhamento dos Projetos de Aeroportos.
 
-1.4 - Vogal, Pedro Miguel Guerreiro da Silva: Direção de Serviços de Veículos; Direções Regionais do Norte, Centro, Lisboa e Vale do Tejo, Alentejo e Algarve e Direção de Serviços de Património e Arquivo.
+1.4 - Vogal, [nome]: Direção de Serviços de Veículos; Direções Regionais do Norte, Centro, Lisboa e Vale do Tejo, Alentejo e Algarve e Direção de Serviços de Património e Arquivo.
 
-1.5 - Vogal, Teresa Isabel Martins Lopes Marchão: Direção de Serviços de Formação e Certificação; Direção de Serviços de Inspeção e Fiscalização; área de cibersegurança, área de controlo da qualidade e auditoria interna, com as salvaguardas previstas no n.º 6.4.
+1.5 - Vogal, [nome]: Direção de Serviços de Formação e Certificação; Direção de Serviços de Inspeção e Fiscalização; área de cibersegurança, área de controlo da qualidade e auditoria interna, com as salvaguardas previstas no n.º 6.4.
 
 1.6 - Sem prejuízo das competências próprias do Presidente, permanecem sob responsabilidade colegial o Plano de Ação Externa, designadamente a sua aprovação, alterações e avaliação.
 
@@ -158,8 +160,8 @@ A delegação compreende, designadamente, os poderes para decidir contratar, esc
 
 | Membro do Conselho Diretivo | Valor global da despesa |
 | --- | --- |
-| Presidente Gustavo Madeira e Vice-Presidente Mónica d’Andrade | 150.000 € |
-| Vogais Francisco Moitinho, Pedro Miguel Silva e Teresa Marchão | 75.000 € |
+| Presidente [nome] | 150.000 € |
+| Vogais [nome], [nome] | 75.000 € |
 
 3.3 - São, ainda, delegadas em cada um dos membros do Conselho Diretivo, no âmbito dos respetivos pelouros:
 
@@ -183,15 +185,15 @@ c) Autorizar a celebração de negócios jurídicos que consubstanciem a arrecad
 
 6 - Responsabilidades específicas:
 
-6.1 - Infraestruturas: A Vice-Presidente Mónica Mira d’Andrade e o Vogal Francisco Figueira Pereira Moitinho de Almeida exercem individualmente os poderes delegados sobre a Direção de Serviços de Infraestruturas. Cada procedimento identifica o membro responsável, sendo vedada a duplicação de decisões. Os limites financeiros individuais não se acumulam.
+6.1 - Infraestruturas: A Vice-Presidente Mónica Mira d’Andrade e o Vogal [nome] exercem individualmente os poderes delegados sobre a Direção de Serviços de Infraestruturas. Cada procedimento identifica o membro responsável, sendo vedada a duplicação de decisões. Os limites financeiros individuais não se acumulam.
 
 6.2 - É delegada na Vice-Presidente Mónica Mira d’Andrade a competência para autorizar os Pedidos de Autorização de Pagamento (PAP).
 
 6.3 - Denúncias e participações de irregularidades: São delegados na Vice-Presidente Mónica Mira d’Andrade os poderes legalmente delegáveis de supervisão institucional, encaminhamento e acompanhamento do trâmite dos respetivos processos, incluindo as tramitadas pelos canais próprios, sem prejuízo dos poderes sancionatórios e de investigação legalmente atribuídos a outros órgãos, bem como a competência para a adoção das decisões que, nesta matéria, caibam ao Conselho Diretivo e sejam legalmente delegáveis.
 
-6.4 - Auditoria interna: A Vogal Teresa Isabel Martins Lopes Marchão assegura o acompanhamento e a articulação institucional e administrativa com a área responsável pela auditoria interna. Os planos de auditoria, relatórios, conclusões e recomendações são submetidos diretamente ao Conselho Diretivo.
+6.4 - Auditoria interna: A Vogal [nome] assegura o acompanhamento e a articulação institucional e administrativa com a área responsável pela auditoria interna. Os planos de auditoria, relatórios, conclusões e recomendações são submetidos diretamente ao Conselho Diretivo.
 
-6.5 - Cibersegurança: A Vogal Teresa Isabel Martins Lopes Marchão assegura o acompanhamento e a articulação institucional da área da cibersegurança, sem prejuízo das competências próprias do Conselho Diretivo, das funções legalmente atribuídas ao responsável de cibersegurança e das competências técnicas e operacionais da Direção de Serviços de Sistemas de Informação. As matérias que, nos termos legais, dependam de aprovação, supervisão ou decisão do órgão de gestão são submetidas ao Conselho Diretivo.
+6.5 - Cibersegurança: A Vogal [nome] assegura o acompanhamento e a articulação institucional da área da cibersegurança, sem prejuízo das competências próprias do Conselho Diretivo, das funções legalmente atribuídas ao responsável de cibersegurança e das competências técnicas e operacionais da Direção de Serviços de Sistemas de Informação. As matérias que, nos termos legais, dependam de aprovação, supervisão ou decisão do órgão de gestão são submetidas ao Conselho Diretivo.
 
 6.6 - Fundo para a Mobilidade e Transportes. A gestão permanece sob responsabilidade colegial; a prática dos atos e a movimentação das contas respeitam o regime legal específico, incluindo, quando exigida, a assinatura conjunta de dois membros do Conselho Diretivo.
 
@@ -227,13 +229,13 @@ f) A definição de orientações comuns em matérias de natureza transversal qu
 
 a) O Presidente do Conselho Diretivo, Gustavo André Esteves Alves Madeira, será substituído nas suas faltas, ausências e impedimentos pela Vice-Presidente do Conselho Diretivo, Mónica Mira d’Andrade;
 
-b) A Vice-Presidente do Conselho Diretivo, Mónica Mira d’Andrade, será substituída nas suas faltas, ausências e impedimentos pelo Vogal Francisco Figueira Pereira Moitinho de Almeida;
+b) A Vice-Presidente do Conselho Diretivo, Mónica Mira d’Andrade, será substituída nas suas faltas, ausências e impedimentos pelo Vogal [nome];
 
-c) O Vogal do Conselho Diretivo Francisco Figueira Pereira Moitinho de Almeida será substituído pelo Vogal Pedro Miguel Guerreiro Silva;
+c) O Vogal do Conselho Diretivo [nome] será substituído pelo Vogal [nome];
 
-d) O Vogal Pedro Miguel Guerreiro Silva será substituído nas suas faltas, ausências e impedimentos pela vogal Teresa Isabel Martins Lopes Marchão;
+d) O Vogal [nome] será substituído nas suas faltas, ausências e impedimentos pela vogal [nome];
 
-e) A Vogal Teresa Isabel Martins Lopes Marchão, será substituída nas suas faltas, ausências e impedimentos pelo vogal Francisco Figueira Pereira Moitinho de Almeida e, na ausência deste, pelo Vogal Pedro Miguel Guerreiro Silva.
+e) A Vogal [nome], será substituída nas suas faltas, ausências e impedimentos pelo vogal [nome] e, na ausência deste, pelo Vogal [nome].
 
 8.4 - A presente deliberação produz efeitos a 1 de outubro de 2026.
 

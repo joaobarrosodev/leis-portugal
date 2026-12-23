@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ Quadro de Oficiais ENGEL
 
 Tenente-coronel:
 
-MAJ ENGEL Q 083356 J, Delfim Zambujo das Dores - DEP
+MAJ ENGEL Q [número] J, [nome] - DEP
 
-Preenche vaga em aberto no respetivo quadro especial pela passagem à situação de adido ao quadro especial do TCOR ENGEL 076433-H Luís Manuel Fernandes Pereira verificada em 11 de abril de 2011.
+Preenche vaga em aberto no respetivo quadro especial pela passagem à situação de adido ao quadro especial do TCOR ENGEL [número] [nome] verificada em 11 de abril de 2011.
 
 Conta a antiguidade desde 1 de outubro de 2012.
 
@@ -118,6 +120,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, Tgen/Pilav.
+1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], Tgen/Pilav.
 
 206437121

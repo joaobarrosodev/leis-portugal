@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,30 +88,30 @@ Deliberação n.º 1761/2004 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Aldoar:
 
-Nélson Sousa Magalhães - início em 2 de Abril de 2004.
+[nome] - início em 2 de Abril de 2004.
 
 Centro de Saúde de Amarante:
 
-José Pedro Branco Pinheiro - início em 25 de Março de 2004.
+[nome] - início em 25 de Março de 2004.
 
 Centro de Saúde de Barão do Corvo:
 
-Sílvia Raquel Sousa Osório - início em 25 de Março de 2004.
+[nome] - início em 25 de Março de 2004.
 
 Centro de Saúde da Carvalhosa e Foz do Douro - US de Carvalhosa:
 
-Carla Cristina Lourenço Pereira Osório - início em 25 de Março de 2004.
+[nome] - início em 25 de Março de 2004.
 
 Centro de Saúde da Maia e Águas Santas - US da Maia:
 
-Ana Paula Fernandes Nogueira Pinho - início em 18 de Março de 2004.
+[nome] - início em 18 de Março de 2004.
 
-Júlia Cristina Martins Oliveira - início em 8 de Março de 2004.
+[nome] - início em 8 de Março de 2004.
 
 Centro de Saúde de Soares dos Reis e Oliveira do Douro - US de Soares dos Reis:
 
-Anabela Alves Pereira - início em 4 de Março de 2004.
+[nome] - início em 4 de Março de 2004.
 
-Ângela Maria Moreno Lumiar Ramos - início em 1 de Abril de 2004.
+[nome] - início em 1 de Abril de 2004.
 
 6 de Agosto de 2004. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

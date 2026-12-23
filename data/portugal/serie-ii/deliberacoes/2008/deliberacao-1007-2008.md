@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1820029:por
 title: Deliberação n.º 1007/2008
 short_title: null
-summary: Nomeação de Assistente Graduada de Cirurgia Geral - Maria Cacilda Neves Cidade da Costa
+summary: Nomeação de Assistente Graduada de Cirurgia Geral - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar de Vila Nova de Gaia/Espinho E.P.E., de 19/03/2008:
 
-Maria Cassilda Neves Cidade da Costa, nomeada Assistente Graduada de Cirurgia Geral, em regime de trabalho de dedicação exclusiva, 1º escalão/índice 145, com feitos a 21/10/2007.
+[nome], nomeada Assistente Graduada de Cirurgia Geral, em regime de trabalho de dedicação exclusiva, 1º escalão/índice 145, com feitos a 21/10/2007.
 
 26 de Março de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

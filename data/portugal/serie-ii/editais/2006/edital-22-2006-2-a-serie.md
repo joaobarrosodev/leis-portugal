@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,14 +84,14 @@ validation:
 
 # Edital n.º 22/2006 (2.ª série)
 
-Edital n.º 22/2006 (2.ª série). - Por despacho do presidente do conselho científico de 21 de Dezembro de 2005 (proferido por delegação de competências), foram designados os seguintes professores para constituírem o júri de equivalência do grau de mestre, requerido por Francisco Luís Rocha Neto:
+Edital n.º 22/2006 (2.ª série). - Por despacho do presidente do conselho científico de 21 de Dezembro de 2005 (proferido por delegação de competências), foram designados os seguintes professores para constituírem o júri de equivalência do grau de mestre, requerido por [nome]:
 
-Presidente - Doutor Pedro Luís Camecelha Pezarat Correia, professor associado da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Presidente - Doutor [nome], professor associado da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Peter Prosper August Elodie Vogelaere, professor catedrático convidado da Universidade de Évora.
+Doutor [nome], professor catedrático convidado da Universidade de Évora.
 
-Doutor Jan Maria Hendrick Cabri, professor associado convidado da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado convidado da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
 22 de Dezembro de 2005. - O Secretário, João Fernando Pires Mendes Jacinto.

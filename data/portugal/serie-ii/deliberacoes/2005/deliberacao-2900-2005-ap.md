@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,18 +86,18 @@ validation:
 
 Deliberação n.º 2900/2005 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 20 de Junho de 2005, foi autorizada a prática do regime de horário acrescido (quarenta e duas horas semanais) no período compreendido entre 1 de Julho e 31 de Dezembro de 2005 às profissionais desta Maternidade a seguir referenciadas:
 
-Lúcia Maria Rodrigues Martins Prisco, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Guilhermina Rosa Saavedra Pinheiro Lança, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria da Conceição Barata Nicolau, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria de Lurdes Fragoso Rodrigues, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Virgínia Aires dos Reis Freire Monteiro, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Carla Margarida Dias Costa Lopes, enfermeira.
+[nome], enfermeira.
 
-Marta Parente de Figueiredo, enfermeira.
+[nome], enfermeira.
 
 20 de Julho de 2005. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

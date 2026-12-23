@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1669909:por
 title: Deliberação n.º 2160/2013
 short_title: null
-summary: Autorização de acumulação de funções de Cristina Maria Marinho Brandão Faria, médica de clínica geral
+summary: Autorização de acumulação de funções de [nome], médica de clínica geral
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Por deliberação de 22 de outubro de 2013, do Conselho de Administração:
 
-Cristina Maria Marinho Brandão Faria, Médica de Clínica Geral, em contrato em funções públicas, no regime de horário completo no Hospital Distrital da Figueira da Foz, E. P. E., foi autorizado a acumulação de funções privadas, nos termos da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, alterada pela [Lei n.º 66/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), de 31 de dezembro. (Isento de fiscalização do Tribunal de Contas)
+[nome], Médica de Clínica Geral, em contrato em funções públicas, no regime de horário completo no Hospital Distrital da Figueira da Foz, E. P. E., foi autorizado a acumulação de funções privadas, nos termos da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, alterada pela [Lei n.º 66/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), de 31 de dezembro. (Isento de fiscalização do Tribunal de Contas)
 
 24 de outubro de 2013. - O Presidente do Conselho de Administração, Adriano Rodrigues.
 

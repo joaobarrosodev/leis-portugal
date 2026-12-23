@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Manda o Governo, pelo Secretário de Estado do Tesouro e das Finanças, o seguin
 
 1.º O n.º 1.º da portaria n.º 1306/2004 (2.ª série), publicada no Diário da República, 2.ª série, n.º 287, de 9 de Dezembro de 2004, passa a ter a seguinte redacção:
 
-"1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão ao município de Nisa do prédio rústico designado 'Viveiros', inscrito na matriz predial rústica da freguesia de Nossa Senhora da Graça sob o artigo 626 da secção E, registado na Conservatória do Registo Predial de Nisa com a descrição n.º 01688/261000 e inscrito a favor do Estado Português pela inscrição G-1."
+"1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão ao município de Nisa do prédio rústico designado 'Viveiros', inscrito na matriz predial rústica da freguesia de Nossa Senhora da Graça sob o artigo [número] da secção E, registado na Conservatória do Registo Predial de Nisa com a descrição n.º 01688/261000 e inscrito a favor do Estado Português pela inscrição G-1."
 
 2.º O prazo de 90 dias, estabelecido no n.º 5.º da portaria referida no número anterior, conta-se a partir da data da publicação da presente portaria.
 

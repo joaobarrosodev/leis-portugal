@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 1736/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 143, de 26 de Julho de 2007, p. 21 213, o [Despacho n.º 16249/2007](https://diariodarepublica.pt/dr/detalhe/despacho/16249-2007-3518310), relativo à transferência dos Educadores de Infância, referentes ao ano lectivo 2005/2006, para o Distrito de Faro, rectifica-se que onde se lê «Lina Maria Florêncio Domingues Baeta» deve ler-se «Lina Maria Florência Domingues Viegas».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 143, de 26 de Julho de 2007, p. 21 213, o [Despacho n.º 16249/2007](https://diariodarepublica.pt/dr/detalhe/despacho/16249-2007-3518310), relativo à transferência dos Educadores de Infância, referentes ao ano lectivo 2005/2006, para o Distrito de Faro, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 18 de Junho de 2009. - A Chefe da Equipa Multidisciplinar de Apoio à Gestão e Modernização das Escolas, Aurora Correia Martins.
 

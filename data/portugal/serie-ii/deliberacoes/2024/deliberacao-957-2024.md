@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:873179978:por
 title: Deliberação n.º 957/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de José Luís Palma Viseu Laia Rodrigues no cargo de chefe da Divisão Sub-Regional
-  de Castelo Branco, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de chefe da Divisão Sub-Regional de Castelo Branco, da Comissão
+  de Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 03/01/2024, deliberou:
 
-1 - Nomear em regime de substituição José Luís Palma Viseu Laia Rodrigues, no cargo de Chefe da Divisão Sub-Regional de Castelo Branco.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe da Divisão Sub-Regional de Castelo Branco.
 
 2 - O nomeado possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,30 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota Curricular
 
-1 - Dados biográficos:
-
-Nome: José Luís Palma Viseu Laia Rodrigues; Data de nascimento: [data].
-
-2 - Habilitações literárias:
-
-Licenciatura em Arquitetura pela Escola Superior de Belas Artes de Lisboa, Departamento de Arquitetura, 1982.
-
-3 - Experiência profissional (percurso mais relevante):
-
-1983-1984 - Consultor Técnico do C. R. S. S. de Castelo Branco;
-
-1985-1986 - Projeto MEREC - C. M. da Guarda, Setor de Planeamento Municipal, Guarda;
-
-1986-1987 - Câmara Municipal do Fundão, STO - Serviços Técnicos de Obras, Fundão;
-
-1987 - Serviços Desconcentrados da CCRC/DROT de Castelo Branco;
-
-1987 - Gabinete de Apoio Técnico - GAT da Covilhã;
-
-1999-2001 - Chefe de Divisão do Núcleo Operativo de Castelo Branco da CCRC/DROT;
-
-2001-2003 - Chefe de Divisão da Divisão Sub-Regional de Castelo Branco da DRAOT Direção Regional do Ambiente e Ordenamento do Território do Centro;
-
-2003-2023 - Chefe de Divisão da Divisão Sub-Regional de Castelo Branco da CCDRC Comissão de Coordenação e Desenvolvimento Regional do Centro.
+[…]
 
 317753332

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 759/2005 - AP
 
-Deliberação n.º 759/2005 - AP. - Nos termos do n.º 2 do artigo 20.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, por deliberação do conselho de administração de 20 de Janeiro de 2005, sob proposta do director clínico e de acordo com o previsto no regulamento interno deste Hospital, homologado por despacho do Secretário de Estado Adjunto do Ministro da Saúde de 20 de Agosto de 2004, foi nomeado director de serviços de anatomia patológica o Prof. Doutor Afonso Camilo Rodrigues Fernandes, chefe de serviço, com efeitos a 20 de Janeiro de 2005.
+Deliberação n.º 759/2005 - AP. - Nos termos do n.º 2 do artigo 20.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, por deliberação do conselho de administração de 20 de Janeiro de 2005, sob proposta do director clínico e de acordo com o previsto no regulamento interno deste Hospital, homologado por despacho do Secretário de Estado Adjunto do Ministro da Saúde de 20 de Agosto de 2004, foi nomeado director de serviços de anatomia patológica o Prof. [nome], chefe de serviço, com efeitos a 20 de Janeiro de 2005.
 
 A presente nomeação é efectuada em regime de comissão de serviço, por um período de três anos, sendo remunerado com base na alínea b) do n.º 1 e no n.º 2 do artigo 44.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março.
 

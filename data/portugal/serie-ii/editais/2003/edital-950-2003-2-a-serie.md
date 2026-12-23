@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Edital n.º 950/2003 (2.ª série)
 
-Edital n.º 950/2003 (2.ª série). - 1 - O Doutor Augusto Manuel Carvalho Albuquerque Barroso, professor catedrático e presidente do conselho científico da Faculdade de Ciências da Universidade de Lisboa, faz saber que, perante esta Faculdade, pelo prazo de 15 dias úteis a contar do dia imediato ao da publicação deste edital no Diário da República, está aberto concurso documental para recrutamento de um professor auxiliar para o Departamento de Química e Bioquímica, nos termos dos n.os 1, 2 e 4 do artigo 13.º, n.os 1 e 2 do artigo 67.º e artigo 68.º do Estatuto da Carreira Docente Universitária, [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, rectificado, com alterações, pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho.
+Edital n.º 950/2003 (2.ª série). - 1 - O Doutor [nome], professor catedrático e presidente do conselho científico da Faculdade de Ciências da Universidade de Lisboa, faz saber que, perante esta Faculdade, pelo prazo de 15 dias úteis a contar do dia imediato ao da publicação deste edital no Diário da República, está aberto concurso documental para recrutamento de um professor auxiliar para o Departamento de Química e Bioquímica, nos termos dos n.os 1, 2 e 4 do artigo 13.º, n.os 1 e 2 do artigo 67.º e artigo 68.º do Estatuto da Carreira Docente Universitária, [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, rectificado, com alterações, pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho.
 
 2 - Nos termos do disposto no despacho conjunto n.º 373/2000, de 1 de Março, publicado no Diário da República, 2.ª série, n.º 77, de 31 de Março de 2000, faz-se constar a seguinte menção: "Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação."
 

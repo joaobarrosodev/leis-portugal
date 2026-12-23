@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 160/2000. - Por deliberação do Conselho Superior do Ministério Público de 3 de Novembro de 1999:
 
-Licenciada Isabel Celeste Alves Pais Martins, juíza desembargadora, em comissão de serviço e em regime de destacamento, como auxiliar no Conselho Consultivo da Procuradoria-Geral da República - nomeada, em comissão de serviço, pelo período de um ano, para o referido Conselho Consultivo, tendo sido autorizada a referida comissão de serviço pelo Conselho Superior da Magistratura. (Isento de fiscalização prévia do Tribunal de Contas.) (Prazo para aceitação da nomeação: cinco dias.)
+Licenciada [nome], juíza desembargadora, em comissão de serviço e em regime de destacamento, como auxiliar no Conselho Consultivo da Procuradoria-Geral da República - nomeada, em comissão de serviço, pelo período de um ano, para o referido Conselho Consultivo, tendo sido autorizada a referida comissão de serviço pelo Conselho Superior da Magistratura. (Isento de fiscalização prévia do Tribunal de Contas.) (Prazo para aceitação da nomeação: cinco dias.)
 
 31 de Janeiro de 2000. - O Secretário, José Luís Lopes da Mota.

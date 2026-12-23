@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,11 +109,11 @@ Assim:
 
 Nos termos do disposto no artigo 11.º do [Decreto-Lei n.º 309/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2003-429408), de 10 de Dezembro, e das alíneas d) e g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Fazer cessar, por renúncia, nos termos da alínea b) do n.º 4 do artigo 14.º do [Decreto-Lei n.º 309/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2003-429408), de 10 de Dezembro, o mandato do Prof. Doutor Rui Manuel Lopes Nunes e do Dr. Paulo Alexandre Videira Pinheiro de Freitas enquanto presidente e vogal do conselho directivo da Entidade Reguladora da Saúde, respectivamente.
+1 - Fazer cessar, por renúncia, nos termos da alínea b) do n.º 4 do artigo 14.º do [Decreto-Lei n.º 309/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2003-429408), de 10 de Dezembro, o mandato do Prof. [nome]. [nome] enquanto presidente e vogal do conselho directivo da Entidade Reguladora da Saúde, respectivamente.
 
-2 - Nomear, sob proposta do Ministro da Saúde, para o cargo de presidente do conselho directivo da Entidade Reguladora da Saúde o Prof. Doutor Álvaro Fernando Santos Almeida.
+2 - Nomear, sob proposta do Ministro da Saúde, para o cargo de presidente do conselho directivo da Entidade Reguladora da Saúde o Prof. [nome].
 
-3 - Nomear, sob proposta do Ministro da Saúde, para os cargos de vogais do conselho directivo da Entidade Reguladora da Saúde os licenciados Eurico Emanuel Castro Alves e Joaquim dos Santos Duarte Brandão.
+3 - Nomear, sob proposta do Ministro da Saúde, para os cargos de vogais do conselho directivo da Entidade Reguladora da Saúde os licenciados [nome].
 
 4 - A presente resolução produz efeitos a partir da data da sua aprovação.
 

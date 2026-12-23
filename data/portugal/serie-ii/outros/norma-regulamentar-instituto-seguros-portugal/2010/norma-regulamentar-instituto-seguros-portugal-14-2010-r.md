@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -299,7 +301,7 @@ O registo central de contratos de seguro de vida, de acidentes pessoais e de ope
 
 ###### Artigo 14.º — Produção de efeitos
 
-1 - Até 30 dias após a data da entrada em vigor da presente Norma Regulamentar, devem as empresas de seguros que explorem seguros de vida ou de acidentes pessoais, ou operações de capitalização com beneficiários em caso de morte do segurado, do subscritor ou do portador comunicar para o endereço de e-mail isp@isp.pt os contactos relevantes para efeitos do disposto nos n.os 4 e 5 do artigo 12.º
+1 - Até 30 dias após a data da entrada em vigor da presente Norma Regulamentar, devem as empresas de seguros que explorem seguros de vida ou de acidentes pessoais, ou operações de capitalização com beneficiários em caso de morte do segurado, do subscritor ou do portador comunicar para o endereço de e-mail [número] os contactos relevantes para efeitos do disposto nos n.os 4 e 5 do artigo 12.º
 
 2 - As empresas de seguros devem iniciar o registo, nos termos do n.º 1 do artigo 6.º, dos contratos de seguros e operações de capitalização subscritos após a data de entrada em vigor da presente Norma Regulamentar, até 60 dias após essa data.
 

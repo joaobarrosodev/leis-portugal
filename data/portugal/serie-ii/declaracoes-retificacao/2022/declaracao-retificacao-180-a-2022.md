@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Onde se lê:
 
 [...]
 
-Rita Isabel Marçal Afonso Rita Margarida Reis Pires.»
+[nome].»
 
 deve ler-se:
 
@@ -118,9 +120,9 @@ deve ler-se:
 
 [...]
 
-Rita Isabel Marçal Afonso.
+[nome].
 
-Rita Margarida Reis Pires.»
+[nome].»
 
 8 de março de 2022. - A Presidente do Conselho Diretivo, Filomena Sofia Gaspar Rosa.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1968/2000 - AP
 
-Deliberação n.º 1968/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Gonçalo de 2 de Outubro de 2000, é nomeada internamente chefe de repartição do Hospital de São Gonçalo, a partir de 1 de Outubro de 2000, a chefe de secção Fernanda de Jesus Martins Cerqueira. (Não carece de visto nem anotação do Tribunal de Contas).
+Deliberação n.º 1968/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Gonçalo de 2 de Outubro de 2000, é nomeada internamente chefe de repartição do Hospital de São Gonçalo, a partir de 1 de Outubro de 2000, a chefe de secção [nome]. (Não carece de visto nem anotação do Tribunal de Contas).
 
 11 de Outubro de 2000. - O Administrador-Delegado, Vítor Manuel da Silva Macedo.

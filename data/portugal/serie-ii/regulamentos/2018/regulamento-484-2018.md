@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -494,7 +496,7 @@ Linhas orientadoras dos Serviços Educativos do Museu Natural da Eletricidade:
 
 a) os programas educativos do Museu são, em conjunto com as exposições permanente e temporárias, um dos meios privilegiados de comunicação com os diferentes tipos de público;
 
-b) o Museu Natural da Eletricidade organiza, ao longo de cada ano, atividades dedicadas às escolas, ao público jovem fora do contexto escolar, às famílias, aos públicos adulto e sénior. Dessa forma, dará a conhecer o meio onde se insere, seja o Aproveitamento Hidrelétrico da Serra da Estrela, o Castro de S. Romão ou o Santuário de Nossa Sr.ª do Desterro. Integram-se neste ponto as exposições permanente e temporárias do Museu;
+b) o Museu Natural da Eletricidade organiza, ao longo de cada ano, atividades dedicadas às escolas, ao público jovem fora do contexto escolar, às famílias, aos públicos adulto e sénior. Dessa forma, dará a conhecer o meio onde se insere, seja o Aproveitamento Hidrelétrico da Serra da Estrela, o [nome] ou o Santuário de Nossa Sr.ª do Desterro. Integram-se neste ponto as exposições permanente e temporárias do Museu;
 
 c) os responsáveis pelos serviços educativos do Museu podem, com marcação prévia, receber professores ou organizadores de eventos que pretendam preparar antecipadamente a visita ao Museu e selecionar as atividades em que pretendam participar;
 

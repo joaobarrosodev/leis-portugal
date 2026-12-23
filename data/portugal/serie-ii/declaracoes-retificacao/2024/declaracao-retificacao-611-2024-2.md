@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Para os devidos efeitos, retifica-se o [Aviso n.º 14076/2024/2](https://diariod
 
 Conclusão com sucesso do período experimental dos seguintes trabalhadores:
 
-Carlos Manuel Mateus Costa, Carlos Manuel Mendes Soares, Luís Miguel Santos Silva Medalha e Ricardo Acácio Constantino.
+[nome], [nome], [nome].
 
 Carreira/Categoria de Assistente Operacional, 1.ª posição nível 5 da Tabela Remuneratória Única.
 
@@ -100,7 +102,7 @@ deve ler-se.
 
 Conclusão com sucesso do período experimental dos seguintes trabalhadores:
 
-Carlos Alberto Mateus Costa, Carlos Manuel Mendes Soares, Luís Miguel Santos Silva Medalha e Ricardo Acácio Constantino.
+[nome], [nome], [nome].
 
 Carreira/Categoria de Assistente Operacional, 1.ª posição nível 5 da Tabela Remuneratória Única.
 

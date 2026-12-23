@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Regulamento n.º 1417/2026
 
-Sob proposta dos órgãos legal e estatutariamente competentes da Faculdade de Ciências e Tecnologia, da Faculdade de Ciências Médicas, do Instituto de Higiene e Medicina Tropical, do Instituto de Tecnologia Química e Biológica António Xavier e do Instituto Superior de Estatística e Gestão de Informação, da Universidade NOVA de Lisboa, e nos termos das disposições legais em vigor, nomeadamente o artigo 61.º do Regime Jurídico das Instituições de Ensino Superior (RJIES), publicado pelo [Decreto-Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2007-518415), de 10 de setembro, do Regime Jurídico dos Graus e Diplomas do Ensino Superior (RJGDES), publicado pelo [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, e sucessivas alterações, republicado pelo [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, e dos Estatutos da Universidade NOVA de Lisboa, homologados pelo [Despacho Normativo n.º 3/2020](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/3-2020-128951222), de 6 de fevereiro, foi aprovada, mediante parecer favorável do Colégio de Diretores, a criação do ciclo de estudos conducente ao grau de mestre em Biologia Computacional e Bioinformática.
+Sob proposta dos órgãos legal e estatutariamente competentes da Faculdade de Ciências e Tecnologia, da Faculdade de Ciências Médicas, do Instituto de Higiene e Medicina Tropical, do Instituto de Tecnologia Química e Biológica [nome] Superior de Estatística e Gestão de Informação, da Universidade NOVA de Lisboa, e nos termos das disposições legais em vigor, nomeadamente o artigo 61.º do Regime Jurídico das Instituições de Ensino Superior (RJIES), publicado pelo [Decreto-Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2007-518415), de 10 de setembro, do Regime Jurídico dos Graus e Diplomas do Ensino Superior (RJGDES), publicado pelo [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, e sucessivas alterações, republicado pelo [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, e dos Estatutos da Universidade NOVA de Lisboa, homologados pelo [Despacho Normativo n.º 3/2020](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/3-2020-128951222), de 6 de fevereiro, foi aprovada, mediante parecer favorável do Colégio de Diretores, a criação do ciclo de estudos conducente ao grau de mestre em Biologia Computacional e Bioinformática.
 
 Este ciclo de estudos foi acreditado pela Agência de Avaliação e Acreditação do Ensino Superior a 29 de abril de 2020 e, posteriormente, registado pela Direção-Geral do Ensino Superior com o n.º R/A-Cr 72/2020 de 14 de julho de 2020.
 
@@ -120,7 +122,7 @@ Regulamento do Mestrado em Biologia Computacional e Bioinformática
 
 ###### Artigo 1.º — Criação e âmbito
 
-1) A Universidade NOVA de Lisboa (NOVA), através da Faculdade de Ciências e Tecnologia (NOVA FCT), o Instituto de Tecnologia Química e Biológica António Xavier (ITQB NOVA), a Faculdade de Ciências Médicas (NOVA MS), o Instituto Superior de Estatística e Gestão de Informação (NOVA IMS) e o Instituto de Higiene e Medicina Tropical (IHMT NOVA), confere o grau de mestre em Biologia Computacional e Bioinformática - de acordo com o determinado nos artigos 41.º a 43.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, com a redação que lhe foi dada pelo [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto.
+1) A Universidade NOVA de Lisboa (NOVA), através da Faculdade de Ciências e Tecnologia (NOVA FCT), o Instituto de Tecnologia Química e Biológica [nome] (ITQB NOVA), a Faculdade de Ciências Médicas (NOVA MS), o Instituto Superior de Estatística e Gestão de Informação (NOVA IMS) e o Instituto de Higiene e Medicina Tropical (IHMT NOVA), confere o grau de mestre em Biologia Computacional e Bioinformática - de acordo com o determinado nos artigos 41.º a 43.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, com a redação que lhe foi dada pelo [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto.
 
 2) O grau ou diploma de mestre em Biologia Computacional e Bioinformática é titulado através de um documento único subscrito pelos órgãos legal e estatutariamente competentes da NOVA, de acordo com a alínea c) do n.º 1 do artigo 42.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, com a redação que lhe foi dada pelo [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto.
 
@@ -557,7 +559,7 @@ II - Plano de estudos/Study plan
 
 Universidade NOVA de Lisboa
 
-Faculdade de Ciências e Tecnologia | Faculdade de Ciências Médicas | Instituto de Higiene e Medicina Tropical | Instituto de Tecnologia Química e Biológica António Xavier | Instituto Superior de Estatística e Gestão de Informação
+Faculdade de Ciências e Tecnologia | Faculdade de Ciências Médicas | Instituto de Higiene e Medicina Tropical | Instituto de Tecnologia Química e Biológica [nome] | Instituto Superior de Estatística e Gestão de Informação
 
 Mestrado em Biologia Computacional e Bioinformática/Master in Computational Biology and Bioinformatics
 
@@ -576,13 +578,13 @@ QUADRO N.º 3
 | Opção A/Elective A | Biol Comp/M/B/CC/Bq | 1.º | 1.º Semestre | 168 | Horas de contacto dependem da unidade curricular escolhida/ Contact hours depend on the chosen course unit | 6 | Optativa/Optional |  |  |  |  |  |  |  |  |
 | Técnicas de Inteligência Artificial para Biologia/Artificial Intelligence Techniques for Biology | I | 1.º | 2.º Semestre | 84 | 14 | 0 | 12 | 0 | 0 | 0 | 0 | 0 | 26 | 3 | Obrigatória/Mandatory |
 | Métodos Computacionais em Multi-Ómicas/Applied Computational Multi-Omics | Biol Comp | 1.º | 2.º Semestre | 168 | 21 | 0 | 42 | 0 | 0 | 0 | 0 | 0 | 63 | 6 | Obrigatória/Mandatory |
-| Modulação da Expressão Genética/Gene Expression Modulation | B | 1.º | 2.º Semestre | 168 | 0 | 64 | 0 | 0 | 0 | 0 | 0 | 0 | 64 | 6 | Obrigatória/Mandatory |
-| Genómica Evolutiva Avançada/Advanced Evolutionary Genomics | Biol Comp | 1.º | 2.º Semestre | 84 | 11 | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 29 | 3 | Obrigatória/Mandatory |
+| Modulação da Expressão Genética/[nome] | B | 1.º | 2.º Semestre | 168 | 0 | 64 | 0 | 0 | 0 | 0 | 0 | 0 | 64 | 6 | Obrigatória/Mandatory |
+| Genómica Evolutiva Avançada/[nome] | Biol Comp | 1.º | 2.º Semestre | 84 | 11 | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 29 | 3 | Obrigatória/Mandatory |
 | Tópicos Avançados de Proteómica e Metabolómica/Advanced Proteomics and Metabolomics | Biol Comp | 1.º | 2.º Semestre | 84 | 22 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 29 | 3 | Obrigatória/Mandatory |
 | Opção B/Elective B | Biol Comp/I/CC/M/B/Bq | 1.º | 2.º Semestre | 252 | Horas de contacto dependem da unidade curricular escolhida/ Contact hours depend on the chosen course unit | 9 | Optativa/Optional |  |  |  |  |  |  |  |  |
 | Dissertação em Biologia Computacional e Bioinformática/Dissertation in Computational Biology or Bioinformatics | Biol Comp | 2.º | Anual/Annual | 1680 | 0 | 0 | 0 | 0 | 0 | 0 | 56 | 0 | 56 | 60 | Obrigatória/Mandatory |
 
-Unidades Curriculares Opcionais/Optional Curricular Units
+Unidades Curriculares Opcionais/[nome]
 
 Área de especialização em Multi-Ómicas para as Ciências da Vida e da Saúde/Multi-Omics for Life and Health Sciences
 
@@ -594,7 +596,7 @@ QUADRO N.º 4
 | T | Tp | Pl | Tc | S | E | Ot | O | Horas totais de contacto/total contact hours |  |  |  |  |  |  |  |  |
 | Opção A/Elective A | Perspetivas em Biologia Computacional/Perspectives in Computational Biology | Biol Comp | 1.º | 1.º Semestre | 84 | 14 | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 3 | Optativa/Optional; (a) |
 |  | Estatística Multivariada/Multivariate Statistics | M | 1.º | 1.º Semestre | 168 | 0 | 56 | 0 | 0 | 0 | 0 | 0 | 0 | 56 | 6 | Optativa/Optional; (a) |
-|  | Lesão e Morte Celular/Cell Death and Lesion | B | 1.º | 1.º Semestre | 84 | 10,5 | 0 | 21 | 0 | 0 | 0 | 0 | 0 | 31,5 | 3 | Optativa/Optional; (a) |
+|  | Lesão e Morte Celular/[nome] and Lesion | B | 1.º | 1.º Semestre | 84 | 10,5 | 0 | 21 | 0 | 0 | 0 | 0 | 0 | 31,5 | 3 | Optativa/Optional; (a) |
 |  | Biomateriais e Nanomedicina/Biomaterials and Nanomedicine | B | 1.º | 1.º Semestre | 84 | 0 | 17,5 | 0 | 0 | 6 | 0 | 0 | 0 | 23,5 | 3 | Optativa/Optional; (a) |
 |  | Empreendedorismo/Entrepreneurship | CC | 1.º | 1.º Semestre | 84 | 0 | 28 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 3 | Optativa/Optional; (a) |
 |  | Descoberta, Design e Desenvolvimento de Fármacos/Drug Discovery, Design and Development | Bq | 1.º | 1.º Semestre | 84 | 20 | 0 | 0 | 0 | 8 | 0 | 0 | 0 | 28 | 3 | Optativa/Optional; (a) |
@@ -636,7 +638,7 @@ QUADRO N.º 5
 | Opção B/Elective B | Biol Comp/I/M/B/Bq | 1.º | 2.º Semestre | 252 | Horas de contacto dependem da unidade curricular escolhida/ Contact hours depend on the chosen course unit | 9 | Optativa/Optional |  |  |  |  |  |  |  |  |
 | Dissertação em Biologia Computacional e Bioinformática/Dissertation in Computational Biology or Bioinformatics | Biol Comp | 2.º | Anual/Annual | 1680 | 0 | 0 | 0 | 0 | 0 | 0 | 56 | 0 | 56 | 60 | Obrigatória/Mandatory |
 
-Unidades Curriculares Opcionais/Optional Curricular Units
+Unidades Curriculares Opcionais/[nome]
 
 Área de especialização em Simulação de Biossistemas para as Ciências da Vida e da Saúde/Biosystems Simulation for Life and Health Sciences
 
@@ -648,7 +650,7 @@ QUADRO N.º 6
 | T | Tp | Pl | Tc | S | E | Ot | O | Horas totais de contacto/total contact hours |  |  |  |  |  |  |  |  |
 | Opção A/Elective A | Perspetivas em Biologia Computacional/Perspectives in Computational Biology | Biol Comp | 1.º | 1.º Semestre | 84 | 14 | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 3 | Optativa/Optional; (a) |
 |  | Estatística Multivariada/Multivariate Statistics | M | 1.º | 1.º Semestre | 168 | 0 | 56 | 0 | 0 | 0 | 0 | 0 | 0 | 56 | 6 | Optativa/Optional; (a) |
-|  | Lesão e Morte Celular/Cell Death and Lesion | B | 1.º | 1.º Semestre | 84 | 10,5 | 0 | 21 | 0 | 0 | 0 | 0 | 0 | 31,5 | 3 | Optativa/Optional; (a) |
+|  | Lesão e Morte Celular/[nome] and Lesion | B | 1.º | 1.º Semestre | 84 | 10,5 | 0 | 21 | 0 | 0 | 0 | 0 | 0 | 31,5 | 3 | Optativa/Optional; (a) |
 |  | Biomateriais e Nanomedicina/Biomaterials and Nanomedicine | B | 1.º | 1.º Semestre | 84 | 0 | 17,5 | 0 | 0 | 6 | 0 | 0 | 0 | 23,5 | 3 | Optativa/Optional; (a) |
 |  | Empreendedorismo/Entrepreneurship | CC | 1.º | 1.º Semestre | 84 | 0 | 45 | 0 | 0 | 0 | 0 | 0 | 0 | 45 | 3 | Optativa/Optional; (a) |
 |  | Descoberta, Design e Desenvolvimento de Fármacos/Drug Discovery, Design and Development | Bq | 1.º | 1.º Semestre | 84 | 20 | 0 | 0 | 0 | 8 | 0 | 0 | 0 | 28 | 3 | Optativa/Optional; (a) |
@@ -660,8 +662,8 @@ QUADRO N.º 6
 |  | Neurobiologia da Doença/Neurobiology and Disease | B | 1.º | 2.º Semestre | 84 | 10,5 | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 24,5 | 3 | Optativa/Optional; (b) |
 |  | Bioquímica Estrutural/Structural Biochemistry | Bq | 1.º | 2.º Semestre | 168 | 28 | 14 | 14 | 0 | 10 | 0 | 5 | 0 | 71 | 6 | Optativa/Optional; (b) |
 |  | Métodos Computacionais em Multi-Ómicas/Applied Computational Multi-Omics | Biol Comp | 1.º | 2.º Semestre | 168 | 21 | 0 | 42 | 0 | 0 | 0 | 0 | 0 | 63 | 6 | Optativa/Optional; (b) |
-|  | Modulação da Expressão Genética/Gene Expression Modulation | B | 1.º | 2.º Semestre | 168 | 0 | 64 | 0 | 0 | 0 | 0 | 0 | 0 | 64 | 6 | Optativa/Optional; (b) |
-|  | Genómica Evolutiva Avançada/Advanced Evolutionary Genomics | Biol Comp | 1.º | 2.º Semestre | 84 | 11 | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 29 | 3 | Optativa/Optional; (b) |
+|  | Modulação da Expressão Genética/[nome] | B | 1.º | 2.º Semestre | 168 | 0 | 64 | 0 | 0 | 0 | 0 | 0 | 0 | 64 | 6 | Optativa/Optional; (b) |
+|  | Genómica Evolutiva Avançada/[nome] | Biol Comp | 1.º | 2.º Semestre | 84 | 11 | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 29 | 3 | Optativa/Optional; (b) |
 |  | Tópicos Avançados de Proteómica e Metabolómica/Advanced Proteomics and Metabolomics | Biol Comp | 1.º | 2.º Semestre | 84 | 22 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 29 | 3 | Optativa/Optional; (b) |
 |  | Visualização e Análise de Dados/Visualization and Data Analytics | I | 1.º | 2.º Semestre | 168 | 28 | 0 | 28 | 0 | 0 | 0 | 0 | 0 | 56 | 6 | Optativa/Optional; (b) |
 

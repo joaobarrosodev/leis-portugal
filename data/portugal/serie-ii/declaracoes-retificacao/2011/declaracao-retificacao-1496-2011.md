@@ -4,7 +4,7 @@ id: pt:dre:1519927:por
 title: Declaração de Rectificação n.º 1496/2011
 short_title: null
 summary: Rectificação do despacho n.º 8298/2011, publicado no Diário da República, 2.ª série, n.º 115, de 16 de Junho de 2011,
-  relativo à colocação em situação de mobilidade especial do investigador auxiliar Rui Palha de Melo Freitas
+  relativo à colocação em situação de mobilidade especial do investigador auxiliar [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1496/2011
 
-Por ter sido publicado com inexactidão o despacho n.º 8298/2011, no Diário da República, 2.ª série, n.º 115, de 16 de Junho de 2011, relativo à colocação a situação de mobilidade especial do investigador auxiliar Rui Palha de Melo Freitas, rectifica-se que onde se lê:
+Por ter sido publicado com inexactidão o despacho n.º 8298/2011, no Diário da República, 2.ª série, n.º 115, de 16 de Junho de 2011, relativo à colocação a situação de mobilidade especial do investigador auxiliar [nome], rectifica-se que onde se lê:
 
 «O presente despacho produz efeitos a 7 de Fevereiro de 2011.»
 

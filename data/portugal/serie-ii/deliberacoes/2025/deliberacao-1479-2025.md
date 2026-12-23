@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:952063113:por
 title: Deliberação n.º 1479/2025
 short_title: null
-summary: Redução de horário de trabalho semanal de pessoal médico ― Dr.ª Maria Assunção Oliveira Costa Rocha.
+summary: Redução de horário de trabalho semanal de pessoal médico ― Dr.ª [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Deliberação n.º 1479/2025
 
-Por deliberação de 23 de outubro de 2025, do Conselho de Administração da ULS-Castelo Branco, E. P. E., foi autorizada à Dr.ª Maria Assunção Oliveira Costa Rocha, Assistente Graduada de Medicina Geral e Familiar na Unidade de Cuidados de Saúde Personalizados de Penamacor, da Unidade Local de Saúde de Castelo Branco, E. P. E., a redução do seu horário semanal (para 37 horas semanais), ao abrigo da alínea c) do n.º 2 do artigo 5.º do [Decreto-Lei n.º 266-D/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-d-2012-632430), de 31 de dezembro, com produção de efeitos a 01 de novembro de 2025.
+Por deliberação de 23 de outubro de 2025, do Conselho de Administração da ULS-Castelo Branco, E. P. E., foi autorizada à Dr.ª [nome], Assistente Graduada de Medicina Geral e Familiar na Unidade de Cuidados de Saúde Personalizados de Penamacor, da Unidade Local de Saúde de Castelo Branco, E. P. E., a redução do seu horário semanal (para 37 horas semanais), ao abrigo da alínea c) do n.º 2 do artigo 5.º do [Decreto-Lei n.º 266-D/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-d-2012-632430), de 31 de dezembro, com produção de efeitos a 01 de novembro de 2025.
 
-19 de novembro de 2025. - O Responsável do Serviço de Recursos Humanos da ULSCB, E. P. E., Dr. José António Basílio.
+19 de novembro de 2025. - O Responsável do Serviço de Recursos Humanos da ULSCB, E. P. E., Dr. [nome].
 
 319794225

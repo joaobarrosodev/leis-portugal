@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração de Retificação n.º 73/2023
 
-Por ter sido publicado com inexatidão o aviso (extrato) n.º 952/2023, no Diário da República, 2.ª série, n.º 10, de 13 de janeiro de 2023, relativamente ao nome que consta na assinatura do presidente, retifica-se que onde se lê «Dr. Francisco Manuel de Oliveira Andrade» deve ler-se «João Paulo Simões de Moura Rebelo».
+Por ter sido publicado com inexatidão o aviso (extrato) n.º 952/2023, no Diário da República, 2.ª série, n.º 10, de 13 de janeiro de 2023, relativamente ao nome que consta na assinatura do presidente, retifica-se que onde se lê «Dr. [nome]» deve ler-se «João Paulo Simões de Moura Rebelo».
 
 16 de janeiro de 2023. - O Presidente da Freguesia de Murtosa, João Paulo Simões de Moura Rebelo.
 

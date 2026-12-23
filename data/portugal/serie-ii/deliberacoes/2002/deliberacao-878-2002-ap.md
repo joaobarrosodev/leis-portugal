@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 878/2002 - AP. - Por deliberação de 6 de Novembro de 2001 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Olinda Rosalina Ribeiro Loureiro Lage - autorizada a celebração do contrato de trabalho a termo certo, com a categoria de auxiliar de apoio e vigilância, pelo período de seis meses, em regime de trinta e cinco horas semanais, com efeitos a partir de 13 de Fevereiro de 2002, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, serviço de âmbito sub-regional.
+[nome] - autorizada a celebração do contrato de trabalho a termo certo, com a categoria de auxiliar de apoio e vigilância, pelo período de seis meses, em regime de trinta e cinco horas semanais, com efeitos a partir de 13 de Fevereiro de 2002, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, serviço de âmbito sub-regional.
 
 11 de Março de 2002. - Pelo Coordenador, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 480/2001 (2.ª série)
 
-Edital n.º 480/2001 (2.ª série). - José Eduardo Lopes Nunes, professor catedrático e presidente do Instituto Politécnico do Cávado e do Ave, torna público, nos termos do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que:
+Edital n.º 480/2001 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico do Cávado e do Ave, torna público, nos termos do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que:
 
 1 - Nos termos dos artigos 15.º e 16.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, encontram-se abertos concursos documentais, pelo prazo de 30 dias consecutivos partir da data da publicação do presente aviso no Diário da República, para efeitos de recrutamento de assistentes do 1.º triénio, para a Escola Superior de Gestão do Instituto Politécnico do Cávado e do Ave, para as seguintes áreas científicas, assim referenciados:
 
@@ -150,33 +152,33 @@ Formação complementar.
 
 9.1 - ESG/2001-03(C):
 
-Presidente - Prof. Doutor Armandino Cordeiro dos Santos Rocha.
+Presidente - Prof. [nome].
 
 Vogais:
 
-Prof.ª Doutora Lúcia Maria Portela de Lima Rodrigues.
+Prof.ª [nome].
 
-Mestre Maria José da Silva Fernandes.
+Mestre [nome].
 
 9.2 - ESG/2001-04(D):
 
-Presidente - Prof. Doutor António Cândido Macedo de Oliveira.
+Presidente - Prof. [nome].
 
 Vogais:
 
-Mestre Maria José da Silva Fernandes.
+Mestre [nome].
 
-Mestre Cláudia Rita Lopes Carvalho Viana Pimentel Torres.
+Mestre [nome].
 
 9.3 - ESG/2001-05(M):
 
-Presidente - Mestre Maria José da Silva Fernandes.
+Presidente - Mestre [nome].
 
 Vogais:
 
-Mestre Maria Manuela Cruz da Cunha.
+Mestre [nome].
 
-Mestre Mário João Freitas de Sousa Basto.
+Mestre [nome].
 
 10 - A apresentação da candidatura pode ser feita pessoalmente ou enviada pelo correio, em carta registada com aviso de recepção, para o Instituto Politécnico do Cávado e do Ave, Avenida do Dr. Sidónio Pais, 222, 4750-333 Barcelos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2184/2005 - AP. - Por deliberação de 28 de Abril de 2005 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Maria Gabriela de Sousa Rodrigues - deliberado celebrar o contrato de trabalho a termo certo como técnica superior de saúde, pelo período de três meses, em trinta e cinco horas semanais, sendo remunerada pelo escalão 1, com efeitos a partir de 5 de Maio de 2005.
+[nome] - deliberado celebrar o contrato de trabalho a termo certo como técnica superior de saúde, pelo período de três meses, em trinta e cinco horas semanais, sendo remunerada pelo escalão 1, com efeitos a partir de 5 de Maio de 2005.
 
 12 de Maio de 2005. - Pelo Conselho de Administração, o Presidente, A. Maciel Barbosa.

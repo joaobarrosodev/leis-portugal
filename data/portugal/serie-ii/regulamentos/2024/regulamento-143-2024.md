@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -167,7 +169,7 @@ e) [...]
 
 a) Constituídas para levar a cabo determinado evento pontual, de interesse municipal, nomeadamente, comissões de festas;
 
-b) Para suporte de deslocações de atletas, artistas e estudantes, residentes em Fafe, tendo em vista participar em competições desportivas, concursos (educação e cultura) ou em representação das entidades, organizações e/ou estabelecimentos de ensino, com sede em Fafe, privilegiando-se o apoio às deslocações ao estrangeiro e/ou participação em provas internacionais oficiais (campeonatos europeus, mundiais oficiais).
+b) Para suporte de deslocações de atletas, artistas e estudantes, residentes em [morada], tendo em vista participar em competições desportivas, concursos (educação e cultura) ou em representação das entidades, organizações e/ou estabelecimentos de ensino, com sede em Fafe, privilegiando-se o apoio às deslocações ao estrangeiro e/ou participação em provas internacionais oficiais (campeonatos europeus, mundiais oficiais).
 
 Artigo 5.º
 
@@ -575,7 +577,7 @@ f) Apresentem candidatura dentro dos prazos previstos no presente regulamento.
 
 a) Constituídas para levar a cabo determinado evento pontual, de interesse municipal, nomeadamente, comissões de festas;
 
-b) Para suporte de deslocações de atletas, artistas e estudantes, residentes em Fafe, tendo em vista participar em competições desportivas, concursos (educação e cultura) ou em representação das entidades, organizações e/ou estabelecimentos de ensino, com sede em Fafe, privilegiando-se o apoio às deslocações ao estrangeiro e/ou participação em provas internacionais oficiais (campeonatos europeus, mundiais oficiais).
+b) Para suporte de deslocações de atletas, artistas e estudantes, residentes em [morada], tendo em vista participar em competições desportivas, concursos (educação e cultura) ou em representação das entidades, organizações e/ou estabelecimentos de ensino, com sede em Fafe, privilegiando-se o apoio às deslocações ao estrangeiro e/ou participação em provas internacionais oficiais (campeonatos europeus, mundiais oficiais).
 
 ###### Artigo 5.º — Natureza e tipologia de apoios
 

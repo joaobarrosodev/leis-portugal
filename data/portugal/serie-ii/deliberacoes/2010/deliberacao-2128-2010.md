@@ -4,7 +4,7 @@ id: pt:dre:1268147:por
 title: Deliberação n.º 2128/2010
 short_title: null
 summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado na categoria de assistente de medicina
-  legal com o licenciado Mykola Stasyuk
+  legal com o licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I. P., em sessão de 30 de Setembro de 2010:
 
-Na sequência da homologação da lista de classificação final do processo de recrutamento de médicos, com a especialidade de medicina legal, que concluíram o respectivo período de formação específica na 2.ª época de 2009 no INML, I. P., autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado na categoria de assistente de medicina legal com o licenciado Mykola Stasyuk, consagrando o horário de 42 horas semanais, com exclusividade e remuneração correspondente ao primeiro escalão da categoria de assistente a que corresponde actualmente o valor de 3.398,92 (euro), para exercer actividade no Gabinete Médico Legal de Santa Maria da Feira.
+Na sequência da homologação da lista de classificação final do processo de recrutamento de médicos, com a especialidade de medicina legal, que concluíram o respectivo período de formação específica na 2.ª época de 2009 no INML, I. P., autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado na categoria de assistente de medicina legal com o licenciado [nome], consagrando o horário de 42 horas semanais, com exclusividade e remuneração correspondente ao primeiro escalão da categoria de assistente a que corresponde actualmente o valor de 3.398,92 (euro), para exercer actividade no Gabinete Médico Legal de Santa Maria da Feira.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

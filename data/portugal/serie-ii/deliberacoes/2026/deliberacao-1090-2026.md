@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1172559687:por
 title: Deliberação n.º 1090/2026
 short_title: null
-summary: Cessação da comissão de serviço da licenciada Vera Lúcia Jorge Gaiola, como diretora de serviços da Direção de Serviços
-  de Regulamentação Jurídico-Económica.
+summary: Cessação da comissão de serviço da licenciada [nome], como diretora de serviços da Direção de Serviços de Regulamentação
+  Jurídico-Económica.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Em conformidade com o Estatuto do Pessoal Dirigente (EPD), aprovado pela [Lei n.
 
 Assim, nos termos do disposto no artigo 4.º da Lei do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, e da alínea b) do n.º 1 do artigo 25.º do EPD, por Deliberação IMT-CD/2026/1383 do Conselho Diretivo do Instituto da Mobilidade e dos Transportes, I. P., de 9 de setembro de 2026, foi determinado o seguinte:
 
-A cessação da comissão de serviço da licenciada Vera Lúcia Jorge Gaiola, como Diretora de Serviços da Direção de Serviços de Regulamentação Jurídico-Económica, cargo de direção intermédia de 1.º grau, com efeitos a 15 de setembro de 2026.
+A cessação da comissão de serviço da licenciada [nome], como Diretora de Serviços da Direção de Serviços de Regulamentação Jurídico-Económica, cargo de direção intermédia de 1.º grau, com efeitos a 15 de setembro de 2026.
 
 O Conselho Diretivo: 17 de setembro de 2026. - O Presidente, João Jesus Caetano. - 16 de setembro de 2026. - O Vogal, Pedro Miguel Silva.
 

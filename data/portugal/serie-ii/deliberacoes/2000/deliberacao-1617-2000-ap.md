@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1617/2000 - AP. - Por deliberação do conselho de administração de 21 de Agosto de 2000:
 
-Maria Gabriela Martins de Carvalho Quintas Vieira, enfermeira graduada - autorizado o seu regresso após um período de licença sem vencimento de longa duração, com efeitos a 4 de Setembro de 2000, nos termos do artigo 82.º do [Decreto-Lei n.º 110/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-1999-542230), de 31 de Março. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada - autorizado o seu regresso após um período de licença sem vencimento de longa duração, com efeitos a 4 de Setembro de 2000, nos termos do artigo 82.º do [Decreto-Lei n.º 110/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-1999-542230), de 31 de Março. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 28 de Agosto de 2000. - O Administrador-Delegado, Vasconcellos Guimarães.

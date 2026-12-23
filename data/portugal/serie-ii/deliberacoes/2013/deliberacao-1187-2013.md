@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1173626:por
 title: Deliberação n.º 1187/2013
 short_title: null
-summary: Autorizada a redução de uma hora na carga horária semanal à assistente graduada de medicina geral e familiar Maria
-  Manuela de Jesus Agostinho
+summary: Autorizada a redução de uma hora na carga horária semanal à assistente graduada de medicina geral e familiar [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 17 de abril de 2013:
 
-Maria Manuela de Jesus Agostinho, Assistente Graduada de Medicina Geral e Familiar, autorizada a redução de uma hora no seu horário semanal (de 40 para 39 horas semanais), ao abrigo do n.º 10 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 06 de março, em vigor nos termos do n.º 3 do artigo 32.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), de 04 de agosto e alínea b) do n.º 2 da Circular Informativa n.º 6/2010, de 06 de junho da ACSS, com efeitos a partir de 24 de abril de 2013.
+[nome], Assistente Graduada de Medicina Geral e Familiar, autorizada a redução de uma hora no seu horário semanal (de 40 para 39 horas semanais), ao abrigo do n.º 10 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 06 de março, em vigor nos termos do n.º 3 do artigo 32.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), de 04 de agosto e alínea b) do n.º 2 da Circular Informativa n.º 6/2010, de 06 de junho da ACSS, com efeitos a partir de 24 de abril de 2013.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

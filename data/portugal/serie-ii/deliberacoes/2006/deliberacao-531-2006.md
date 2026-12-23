@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 531/2006. - Por deliberação do conselho de administração do INFTUR de 30 de Março de 2006:
 
-Licenciada Maria Madalena Ribeiro Carrito, directora da Escola de Hotelaria e Turismo de Coimbra - cessa funções em comissão de serviço, nos termos das disposições conjugadas dos artigos 16.º, n.º 7, 17.º, n.º 6, e 25.º, n.º 1, alíneas d) e e), subalínea iii), da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção que lhe foi introduzida pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto. A presente deliberação produz efeitos a 4 de Abril de 2006.
+Licenciada [nome], directora da Escola de Hotelaria e Turismo de Coimbra - cessa funções em comissão de serviço, nos termos das disposições conjugadas dos artigos 16.º, n.º 7, 17.º, n.º 6, e 25.º, n.º 1, alíneas d) e e), subalínea iii), da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção que lhe foi introduzida pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto. A presente deliberação produz efeitos a 4 de Abril de 2006.
 
 10 de Abril de 2006. - A Vogal do Conselho de Administração, Cecília Silveira.

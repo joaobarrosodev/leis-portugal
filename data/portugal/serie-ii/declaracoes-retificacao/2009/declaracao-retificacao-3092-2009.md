@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,17 +90,17 @@ Rectifica-se o aviso n.º 15600/2009, publicado no Diário da República, 2.ª s
 
 «Vogais efectivos:
 
-Dr. Pedro de Alexandre Ferreira Alves - Chefe de Divisão de Estratégia e Planeamento, que substituirá a Presidente do Júri nas suas faltas e impedimentos.
+Dr. [nome] - Chefe de Divisão de Estratégia e Planeamento, que substituirá a Presidente do Júri nas suas faltas e impedimentos.
 
-Dr.ª Nilde de Jesus Alonso Grave - técnica superior da Divisão de Cultura, Desporto e Turismo.»
+Dr.ª [nome] - técnica superior da Divisão de Cultura, Desporto e Turismo.»
 
 deve ler-se:
 
 «Vogais efectivos:
 
-Dr. Pedro de Alexandre Ferreira Alves - Chefe de Divisão de Estratégia e Planeamento que substituirá a Presidente do Júri nas suas faltas e impedimentos.
+Dr. [nome] - Chefe de Divisão de Estratégia e Planeamento que substituirá a Presidente do Júri nas suas faltas e impedimentos.
 
-Dr.ª Paula Susana Miranda Loureiro, técnica superior da Divisão de Cultura, Desporto e Turismo.»
+Dr.ª [nome], técnica superior da Divisão de Cultura, Desporto e Turismo.»
 
 Águeda, 04 de Dezembro de 2009. - O Presidente, Dr. Gil Nadais.
 

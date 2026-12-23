@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -72,8 +74,8 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:73536032:por
-  label: Renovada comissão de serviço do juiz de paz José Henrique Mouro Metelo Ribeiro de Almeida pelo(a) Declaração n.º
-    9/2016 - Diário da República n.º 30/2016, Série II de 2016-02-12
+  label: Renovada comissão de serviço do juiz de paz [nome] pelo(a) Declaração n.º 9/2016 - Diário da República n.º 30/2016,
+    Série II de 2016-02-12
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao/9-2016-73536032
   date: '2016-02-12'
 - type: cites
@@ -96,14 +98,14 @@ validation:
 
 # Declaração n.º 24/2013
 
-Dr. José Henrique Mouro Metelo Ribeiro de Almeida: nomeado, Juiz de Paz, conforme requereu, por deliberação de 15 de janeiro de 2013, do Conselho de Acompanhamento dos Julgados de Paz, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07, por um período de três anos, a começar imediatamente a seguir ao termo do triénio atual.
+Dr. [nome]: nomeado, Juiz de Paz, conforme requereu, por deliberação de 15 de janeiro de 2013, do Conselho de Acompanhamento dos Julgados de Paz, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07, por um período de três anos, a começar imediatamente a seguir ao termo do triénio atual.
 
 Sem necessidade de nova posse, visto que continua colocado no Julgado de Paz do Agrupamento de concelhos de Aljustrel, Almodôvar, Castro Verde, Mértola e Ourique.
 
-Dr. José João de Ávila Bernarús da Silva Brum: nomeado, Juiz de Paz, conforme requereu, por deliberação de 15 de janeiro de 2013, do Conselho de Acompanhamento dos Julgados de Paz, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07, por um período de três anos, a começar imediatamente a seguir ao termo do triénio atual.
+Dr. [nome]: nomeado, Juiz de Paz, conforme requereu, por deliberação de 15 de janeiro de 2013, do Conselho de Acompanhamento dos Julgados de Paz, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07, por um período de três anos, a começar imediatamente a seguir ao termo do triénio atual.
 
 Sem necessidade de nova posse, visto que continua colocado no Julgado de Paz do Agrupamento de concelhos de Belmonte, Covilhã e Fundão.
 
-29 de janeiro de 2013. - O Presidente, J. O. Cardona Ferreira, juiz conselheiro.
+29 de janeiro de 2013. - O Presidente, [nome], juiz conselheiro.
 
 206719497

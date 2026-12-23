@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 532/2011
 
-Por ter saído com inexactidão o aviso (extracto) n.º 5689/2011, publicado no Diário da República, 2.ª série, n.º 40, de 25 de Fevereiro de 2011, a p. 9845, referente à celebração de contrato por tempo indeterminado para o exercício de funções públicas com Maria Amália Santos Almeida Aguiar, para ocupação de um posto de trabalho na categoria e carreira de assistente operacional, com o posicionamento remuneratório entre a 7.ª e a 8.ª posição, no mapa de pessoal deste Instituto - Centro Distrital de Viseu, rectifica-se como se segue:
+Por ter saído com inexactidão o aviso (extracto) n.º 5689/2011, publicado no Diário da República, 2.ª série, n.º 40, de 25 de Fevereiro de 2011, a p. 9845, referente à celebração de contrato por tempo indeterminado para o exercício de funções públicas com [nome], para ocupação de um posto de trabalho na categoria e carreira de assistente operacional, com o posicionamento remuneratório entre a 7.ª e a 8.ª posição, no mapa de pessoal deste Instituto - Centro Distrital de Viseu, rectifica-se como se segue:
 
 Onde se lê:
 

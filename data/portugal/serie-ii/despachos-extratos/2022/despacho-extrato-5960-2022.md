@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:183432485:por
 title: Despacho (extrato) n.º 5960/2022
 short_title: null
-summary: Adenda ao contrato de trabalho em funções públicas a termo certo de Edgar Aristides Lemos Pereira, com a categoria
-  de professor adjunto convidado, para a Escola Superior de Tecnologia da Saúde de Lisboa
+summary: Adenda ao contrato de trabalho em funções públicas a termo certo de [nome], com a categoria de professor adjunto
+  convidado, para a Escola Superior de Tecnologia da Saúde de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Despacho (extrato) n.º 5960/2022
 
-Por despacho do Presidente do Instituto Politécnico de Lisboa de 02.02.2022, foi autorizada a adenda ao contrato de trabalho em funções públicas a termo resolutivo certo, do docente Edgar Aristides Lemos Pereira, com a categoria de Professor Adjunto Convidado, para Escola Superior de Tecnologia da Saúde de Lisboa, auferindo o vencimento correspondente ao índice 185, escalão 1 da tabela do pessoal docente do ensino superior politécnico, pelo período de 14.02.2022 a 31.08.2022, em regime de tempo parcial a 10 %.
+Por despacho do Presidente do Instituto Politécnico de Lisboa de 02.02.2022, foi autorizada a adenda ao contrato de trabalho em funções públicas a termo resolutivo certo, do docente [nome], com a categoria de Professor Adjunto Convidado, para Escola Superior de Tecnologia da Saúde de Lisboa, auferindo o vencimento correspondente ao índice 185, escalão 1 da tabela do pessoal docente do ensino superior politécnico, pelo período de 14.02.2022 a 31.08.2022, em regime de tempo parcial a 10 %.
 
 06.04.2022 - O Vice-Presidente, António da Cruz Belo.
 

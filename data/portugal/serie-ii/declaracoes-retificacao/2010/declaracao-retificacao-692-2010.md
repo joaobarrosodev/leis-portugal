@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -284,13 +286,13 @@ Competências e Atribuições das Autarquias Locais - [Lei n.º 159/99](https://
 
 Ref. H:
 
-Presidente: Dr. Nuno Alfredo Castro, Director de Departamento.
+Presidente: Dr. [nome], Director de Departamento.
 
-Vogais efectivos: Eng. Paulo Alexandre Guia Carvalho, Chefe de Divisão Dr.ª Maria Manuela Castro Gonçalves Lima, Técnica superior,
+Vogais efectivos: Eng. [nome], Chefe de Divisão Dr.ª [nome], Técnica superior,
 
-Vogais suplentes: Dr.ª Susana Maria Neves Vidal, Técnica Superior
+Vogais suplentes: Dr.ª [nome], Técnica Superior
 
-Dr. Alberto Manuel Oliveira Laranjeira, Técnico Superior;
+Dr. [nome], Técnico Superior;
 
 15 - Forma de publicitação da lista unitária de ordenação final dos candidatos - A publicação dos resultados obtidos nos métodos de selecção é efectuada através de lista, ordenada alfabeticamente, afixada em local visível e público nos Paços do Concelho e disponibilizada na sua página electrónica, os candidatos aprovados em cada método de selecção serão convocados para a realização do método seguinte, através de notificação, por um das formas previstas nas alíneas a), b), c) ou d) do n.º 3 do artigo 30.º, da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401). de 22 de Janeiro.
 

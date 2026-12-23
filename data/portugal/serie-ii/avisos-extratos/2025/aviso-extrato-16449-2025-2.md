@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ Concurso de bolsa para constituição de reserva de recrutamento na carreira e c
 | Referência - 10A4 - AO - C.S. Penamacor | Aviso 10A4/AO/Penamacor/CITST/2025/SRH/ULSCB | conc-10A4-AO-Penamacor-CITST-2025@ulscb.min-saude.pt |  |  |
 | Referência - 10A5 - AO - C.S. Vila Velha Rodão | Aviso 10A5/AO/VVRodão/CITST/2025/SRH/ULSCB | conc-10A5-AO-VVRodao-CITST-2025@ulscb.min-saude.pt |  |  |
 | Referência - 10A6 - AO - C.S. Sertã | Aviso 10A6/AO/Serta/CITST/2025/SRH/ULSCB | conc-10A6-AO-Serta-CITST-2025@ulscb.min-saude.pt |  |  |
-| Referência - 10A7 - AO - C.S. Proença-a-Nova | Aviso 10A7/AO/Proença/CITST/2025/SRH/ULSCB | conc-10A7-AO-Proenca-CITST-2025@ulscb.min-saude.pt |  |  |
+| Referência - 10A7 - AO - C.S. Proença-a-Nova | Aviso 10A7/AO/Proença/CITST/2025/SRH/ULSCB | [número] |  |  |
 | Referência - 10A8 - AO - C.S. Oleiros | Aviso 10A8/AO/Oleiros/CITST/2025/SRH/ULSCB | conc-10A8-AO-Oleiros-CITST-2025@ulscb.min-saude.pt |  |  |
 
 | CarreiraAssistente Operacional (AO) | Identif. Conc. | Vinculação | Referências de candidatura - Aviso | Email exclusivo de candidatura para contacto com o júri |
@@ -108,11 +110,11 @@ Concurso de bolsa para constituição de reserva de recrutamento na carreira e c
 | Referência - 10B4 - AO - C.S. Penamacor | Aviso 10B4/AO/Penamacor/CITST/2025/SRH/ULSCB | conc-10B4-AO-Penamacor-CITInc-2025@ulscb.min-saude.pt |  |  |
 | Referência - 10B5 - AO - C.S. Vila Velha Rodão | Aviso 10B5/AO/VVRodão/CITST/2025/SRH/ULSCB | conc-10B5-AO-VVRodao-CITInc2025@ulscb.min-saude.pt |  |  |
 | Referência - 10B6 - AO - C.S. Sertã | Aviso 10B6/AO/Serta/CITST/2025/SRH/ULSCB | conc-10B6-AO-Serta-CITInc-2025@ulscb.min-saude.pt |  |  |
-| Referência - 10B7 - AO - C.S. Proença-a-Nova | Aviso 10B7/AO/Proença/CITST/2025/SRH/ULSCB | conc-10B7-AO-Proenca-CITInc-2025@ulscb.min-saude.pt |  |  |
+| Referência - 10B7 - AO - C.S. Proença-a-Nova | Aviso 10B7/AO/Proença/CITST/2025/SRH/ULSCB | [número] |  |  |
 | Referência - 10B8 - AO - C.S. Oleiros | Aviso 10B8/AO/Oleiros/CITST/2025/SRH/ULSCB | conc-10B8-AO-Oleiros-CITInc2025@ulscb.min-saude.pt |  |  |
 
 3 - Os requisitos, a composição do júri, critérios e parâmetros de avaliação e outras informações de interesse para a apresentação das candidaturas e para o desenvolvimento do procedimento concursal, constam de ata afixada no expositor do Serviço de Recursos Humanos da ULSCB, de publicação para consulta na BEP, na página da Intranet e na página da internet da ULSCB, EPE, acessível em http://www.ulscb.min-saude.pt, a partir do dia seguinte à data da publicação do presente extrato no Diário da República.
 
-27-06-2025. - O Responsável do Serviço de Recursos Humanos da ULSCB, EPE, Dr. José António Basílio.
+27-06-2025. - O Responsável do Serviço de Recursos Humanos da ULSCB, EPE, Dr. [nome].
 
 319233648

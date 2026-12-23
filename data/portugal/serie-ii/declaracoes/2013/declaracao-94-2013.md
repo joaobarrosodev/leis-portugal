@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 94/2013
 
-Por despacho de Sua Excelência o Ministro da Administração Interna, de 27 de março de 2013, o Cabo de Infantaria n.º 1930554 Francisco José Hipotecas Rosado, do Comando Territorial de Faro da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
+Por despacho de Sua Excelência o Ministro da Administração Interna, de 27 de março de 2013, o Cabo de Infantaria n.º [número] [nome], do Comando Territorial de Faro da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
 
 11 de abril de 2013. - O Diretor de Justiça e Disciplina, José Fernando Magalhães Gaspar, coronel.
 

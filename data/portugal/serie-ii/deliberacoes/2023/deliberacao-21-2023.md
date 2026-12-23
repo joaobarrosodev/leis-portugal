@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:205744049:por
 title: Deliberação n.º 21/2023
 short_title: null
-summary: Cessação de funções do coordenador da Unidade de Regimes Jurídicos de Emprego e Relações Coletivas de Trabalho, João
-  Miguel Pinheiro de Almeida Costa
+summary: Cessação de funções do coordenador da Unidade de Regimes Jurídicos de Emprego e Relações Coletivas de Trabalho, [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ O n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/de
 
 Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.), na sua reunião de 15 de dezembro de 2022, deliberou:
 
-1 - Determinar, a seu pedido, a cessação de funções do licenciado João Miguel Pinheiro de Almeida Costa no cargo de Coordenador da Unidade de Regimes Jurídicos de Emprego e Relações Coletivas de Trabalho da ACSS, I. P., em regime de substituição.
+1 - Determinar, a seu pedido, a cessação de funções do licenciado [nome] no cargo de Coordenador da Unidade de Regimes Jurídicos de Emprego e Relações Coletivas de Trabalho da ACSS, I. P., em regime de substituição.
 
 2 - A presente deliberação produz efeitos a partir de 15 de dezembro de 2022.
 

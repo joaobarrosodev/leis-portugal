@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,15 +96,15 @@ validation:
 
 # Deliberação n.º 1395/2005
 
-Deliberação n.º 1395/2005. - Considerando que a firma Sandoz Farmacêutica, Lda., comunicou ao Instituto Nacional da Farmácia e do Medicamento (INFARMED) que irá proceder à recolha voluntária do lote n.º 4693906G, válido até Junho de 2007, do medicamento, Amoxicilina + Ácido Clavulânico Sandoz, 80 mg/ml+11.4 mg/ml, em virtude de ter sido detectado um defeito de qualidade no acondicionamento primário do medicamento motivado pela ausência de marca visível no frasco para a reconstituição da suspensão oral, conforme indicado no folheto informativo;
+Deliberação n.º 1395/2005. - Considerando que a firma Sandoz Farmacêutica, Lda., comunicou ao Instituto Nacional da Farmácia e do Medicamento (INFARMED) que irá proceder à recolha voluntária do lote n.º 4693906G, válido até Junho de 2007, do medicamento, Amoxicilina + Ácido [nome], 80 mg/ml+11.4 mg/ml, em virtude de ter sido detectado um defeito de qualidade no acondicionamento primário do medicamento motivado pela ausência de marca visível no frasco para a reconstituição da suspensão oral, conforme indicado no folheto informativo;
 
-Considerando que a firma Sandoz Farmacêutica, Lda., informa que em Portugal foi distribuído o lote n.º 4693906G, válido até Junho de 2007, do medicamento Amoxicilina + Ácido Clavulânico Sandoz, 80 mg/ml+11.4 mg/ml;
+Considerando que a firma Sandoz Farmacêutica, Lda., informa que em Portugal foi distribuído o lote n.º 4693906G, válido até Junho de 2007, do medicamento Amoxicilina + Ácido [nome], 80 mg/ml+11.4 mg/ml;
 
 Considerando que o medicamento em causa encontra-se registado em Portugal, sendo titular do registo de autorização de introdução no mercado n.º 5062088 e distribuído pela sociedade Sandoz Farmacêutica, Lda.;
 
 Considerando que a sociedade Sandoz Farmacêutica, Lda., confirmou ao INFARMED a intenção de proceder à recolha voluntária do lote em causa:
 
-Assim por razões de precaução e zelo pela saúde pública, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 2, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, nos termos conjugadas dos artigos 15.º, n.º 1, alíneas b) e d), e 11.º, n.º 1, alínea e), do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, delibera ordenar a retirada do mercado do lote n.º 4693906G, válido até Junho de 2007, do medicamento, Amoxicilina + Ácido Clavulânico Sandoz, 80 mg/ml+11.4 mg/ml, distribuído em Portugal pela Sandoz Farmacêutica, Lda., bem como comunicar às entidades envolvidas no circuito de distribuição deste medicamento a suspensão da sua utilização.
+Assim por razões de precaução e zelo pela saúde pública, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 2, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, nos termos conjugadas dos artigos 15.º, n.º 1, alíneas b) e d), e 11.º, n.º 1, alínea e), do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, delibera ordenar a retirada do mercado do lote n.º 4693906G, válido até Junho de 2007, do medicamento, Amoxicilina + Ácido [nome], 80 mg/ml+11.4 mg/ml, distribuído em Portugal pela Sandoz Farmacêutica, Lda., bem como comunicar às entidades envolvidas no circuito de distribuição deste medicamento a suspensão da sua utilização.
 
 A presente deliberação deve ser notificada à sociedade Sandoz Farmacêutica, Lda.
 

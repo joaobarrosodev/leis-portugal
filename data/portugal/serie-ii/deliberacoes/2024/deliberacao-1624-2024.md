@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -935,7 +937,7 @@ g) Elaborar indicadores de execução quantitativos e qualitativos, que permitam
 
 Ao Departamento de Procedimentos Administrativos e Qualidade (DPAQ) compete:
 
-a) Gerir os procedimentos e instruir os pedidos de prorrogações de permanência, autorizações de residência, renovações de autorizações de residência, cartões de residência e cartões de residência permanente de familiares de cidadãos da União Europeia nacionais de Estado terceiro, certificados de residência permanente de cidadãos da União Europeia e títulos de residência para cidadãos britânicos beneficiários do Acordo sobre a Saída do Reino Unido da Grã -Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica e de emissão de parecer sobre os vistos;
+a) Gerir os procedimentos e instruir os pedidos de prorrogações de permanência, autorizações de residência, renovações de autorizações de residência, cartões de residência e cartões de residência permanente de familiares de cidadãos da União Europeia nacionais de Estado terceiro, certificados de residência permanente de cidadãos da União Europeia e títulos de residência para cidadãos britânicos beneficiários do Acordo sobre a [nome] Unido da Grã -Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica e de emissão de parecer sobre os vistos;
 
 b) Assegurar que o tratamento dos procedimentos administrativos da AIMA é promovido, garantindo a articulação entre o acesso omnicanal e a centralização da decisão, com elevação da eficiência do funcionamento do instituto e da qualidade do serviço prestado aos utentes;
 
@@ -1003,7 +1005,7 @@ h) Elaborar indicadores de execução quantitativos e qualitativos, que permitam
 
 a) Gerir os procedimentos e instruir os pedidos de autorizações de residência e de renovações de autorizações de residência excecionais;
 
-b) Participar na instrução dos pedidos de autorizações de residência e de renovações de autorização de residência CPLP e dos títulos de residência para cidadãos britânicos beneficiários do Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, em articulação com o Departamento de Procedimentos Administrativos e Qualidade (DPAQ);
+b) Participar na instrução dos pedidos de autorizações de residência e de renovações de autorização de residência CPLP e dos títulos de residência para cidadãos britânicos beneficiários do Acordo sobre a [nome] Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, em articulação com o Departamento de Procedimentos Administrativos e Qualidade (DPAQ);
 
 c) Assegurar que o tratamento dos procedimentos administrativos da AIMA é promovido, garantindo a articulação entre o acesso omnicanal e a centralização da decisão, com elevação da eficiência do funcionamento do instituto e da qualidade do serviço prestado aos utentes;
 
@@ -1037,7 +1039,7 @@ p) Elaborar indicadores de execução quantitativos e qualitativos, que permitam
 
 À Unidade de Apoio para os Procedimentos Administrativos Diferenciados (UAPAD) compete:
 
-a) Participar na instrução dos pedidos de autorizações de residência e de renovações de autorização de residência CPLP e dos títulos de residência para cidadãos britânicos beneficiários do Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, em articulação com o Departamento de Procedimentos Administrativos e Qualidade (DPAQ);
+a) Participar na instrução dos pedidos de autorizações de residência e de renovações de autorização de residência CPLP e dos títulos de residência para cidadãos britânicos beneficiários do Acordo sobre a [nome] Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, em articulação com o Departamento de Procedimentos Administrativos e Qualidade (DPAQ);
 
 b) Apoiar na tramitação dos processos de proteção temporária;
 
@@ -1053,11 +1055,11 @@ f) Elaborar indicadores de execução quantitativos e qualitativos, que permitam
 
 Ao Centro de Competências Jurídicas das Migrações (CJM) compete:
 
-a) Gerir os procedimentos e instruir os pedidos de prorrogações de permanência, autorizações de residência, renovações de autorizações de residência, cartões de residência e cartões de residência permanente de familiares de cidadãos da União Europeia nacionais de Estado terceiro, certificados de residência permanente de cidadãos da União Europeia e títulos de residência para cidadãos britânicos beneficiários do Acordo sobre a Saída do Reino Unido da Grã -Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica e de emissão de parecer sobre os vistos;
+a) Gerir os procedimentos e instruir os pedidos de prorrogações de permanência, autorizações de residência, renovações de autorizações de residência, cartões de residência e cartões de residência permanente de familiares de cidadãos da União Europeia nacionais de Estado terceiro, certificados de residência permanente de cidadãos da União Europeia e títulos de residência para cidadãos britânicos beneficiários do Acordo sobre a [nome] Unido da Grã -Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica e de emissão de parecer sobre os vistos;
 
 b) Assegurar que o tratamento dos procedimentos administrativos da AIMA é promovido, garantindo a articulação entre o acesso omnicanal e a centralização da decisão, com elevação da eficiência do funcionamento do instituto e da qualidade do serviço prestado aos utentes;
 
-c) Participar na instrução dos pedidos de autorizações de residência e de renovações de autorização de residência CPLP e dos títulos de residência para cidadãos britânicos beneficiários do Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, em articulação com o Direção de Serviços de Acompanhamento dos Procedimentos Administrativos Especiais;
+c) Participar na instrução dos pedidos de autorizações de residência e de renovações de autorização de residência CPLP e dos títulos de residência para cidadãos britânicos beneficiários do Acordo sobre a [nome] Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, em articulação com o Direção de Serviços de Acompanhamento dos Procedimentos Administrativos Especiais;
 
 d) Assegurar que o tratamento dos procedimentos administrativos da AIMA é promovido, garantindo a articulação entre o acesso omnicanal e a centralização da decisão, com elevação da eficiência do funcionamento do instituto e da qualidade do serviço prestado aos utentes;
 
@@ -1081,11 +1083,11 @@ l) Elaborar indicadores de execução quantitativos e qualitativos, que permitam
 
 À Unidade de Apoio Geral às Autorizações de Residência (UAGAR) compete:
 
-a) Gerir os procedimentos e instruir os pedidos de prorrogações de permanência, autorizações de residência, renovações de autorizações de residência, cartões de residência e cartões de residência permanente de familiares de cidadãos da União Europeia nacionais de Estado terceiro, certificados de residência permanente de cidadãos da União Europeia e títulos de residência para cidadãos britânicos beneficiários do Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica e de emissão de parecer sobre os vistos;
+a) Gerir os procedimentos e instruir os pedidos de prorrogações de permanência, autorizações de residência, renovações de autorizações de residência, cartões de residência e cartões de residência permanente de familiares de cidadãos da União Europeia nacionais de Estado terceiro, certificados de residência permanente de cidadãos da União Europeia e títulos de residência para cidadãos britânicos beneficiários do Acordo sobre a [nome] Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica e de emissão de parecer sobre os vistos;
 
 b) Assegurar que o tratamento dos procedimentos administrativos da AIMA é promovido, garantindo a articulação entre o acesso omnicanal e a centralização da decisão, com elevação da eficiência do funcionamento do instituto e da qualidade do serviço prestado aos utentes;
 
-c) Participar na instrução dos pedidos de autorizações de residência e de renovações de autorização de residência CPLP e dos títulos de residência para cidadãos britânicos beneficiários do Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, em articulação com o Direção de Serviços de Acompanhamento dos Procedimentos Administrativos Diferenciados (SAPAD);
+c) Participar na instrução dos pedidos de autorizações de residência e de renovações de autorização de residência CPLP e dos títulos de residência para cidadãos britânicos beneficiários do Acordo sobre a [nome] Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, em articulação com o Direção de Serviços de Acompanhamento dos Procedimentos Administrativos Diferenciados (SAPAD);
 
 d) Assegurar que o tratamento dos procedimentos administrativos da AIMA é promovido, garantindo a articulação entre o acesso omnicanal e a centralização da decisão, com elevação da eficiência do funcionamento do instituto e da qualidade do serviço prestado aos utentes;
 

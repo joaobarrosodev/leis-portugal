@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 931/2002
 
-Deliberação n.º 931/2002. - Por deliberação de 18 de Março de 2002, o conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento deferiu a caducidade da AIM para o medicamento Isofluranod, tendo como titular de AIM a empresa Rhône-Poulenc Rorer, Lda.
+Deliberação n.º 931/2002. - Por deliberação de 18 de Março de 2002, o conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento deferiu a caducidade da AIM para o medicamento Isofluranod, tendo como titular de AIM a empresa [nome], Lda.
 
 A referida deliberação contém uma incorrecção, uma vez que o titular de AIM é a empresa Rhône-Poulenc Chemicals, Ltd., e não a supracitada.
 

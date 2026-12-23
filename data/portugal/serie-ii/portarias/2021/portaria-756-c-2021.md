@@ -4,7 +4,7 @@ id: pt:dre:175659849:por
 title: Portaria n.º 756-C/2021
 short_title: null
 summary: Autoriza a Infraestruturas de Portugal, S.A., a proceder à repartição de encargos relativos ao contrato para a empreitada
-  «EN109, km 118+108, ponte Edgar Cardoso sobre o rio Mondego. Substituição do sistema de tirantes»
+  «EN109, km 118+108, ponte [nome] sobre o rio Mondego. Substituição do sistema de tirantes»
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 756-C/2021
 
-A Infraestruturas de Portugal, S. A., lançou um procedimento ao abrigo do Código dos Contratos Públicos tendo em vista a contratação para a empreitada «EN109, km 118+108, ponte Edgar Cardoso sobre o rio Mondego. Substituição do sistema de tirantes».
+A Infraestruturas de Portugal, S. A., lançou um procedimento ao abrigo do Código dos Contratos Públicos tendo em vista a contratação para a empreitada «EN109, km 118+108, ponte [nome] sobre o rio Mondego. Substituição do sistema de tirantes».
 
 Para o efeito, e ao abrigo do n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, foi concedida pelo Secretário de Estado do Orçamento e pelo Secretário de Estado das Infraestruturas a autorização para assunção dos encargos orçamentais estimados, através da [Portaria n.º 544/2020](https://diariodarepublica.pt/dr/detalhe/portaria/544-2020-142112298), publicada no Diário da República, 2.ª série, n.º 174, de 7 de setembro de 2020, a repartição de encargos plurianuais associada à referida empreitada, num total de (euro) 18 000 000,00, a executar nos anos de 2020 a 2022.
 
@@ -113,7 +115,7 @@ A reprogramação dos encargos plurianuais em apreço não ultrapassa o prazo de
 
 Assim, manda o Governo, pelo Secretário de Estado das Infraestruturas, ao abrigo da competência delegada, e de acordo com o disposto nos n.os 9 e 10 do artigo 46.º do [Decreto-Lei n.º 84/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), de 28 de junho, o seguinte:
 
-1 - Fica a Infraestruturas de Portugal, S. A., autorizada a proceder à repartição de encargos relativos ao contrato para a empreitada «EN109, km 118+108, ponte Edgar Cardoso sobre o rio Mondego. Substituição do sistema de tirantes» até ao montante global de (euro) 18 000 000,00.
+1 - Fica a Infraestruturas de Portugal, S. A., autorizada a proceder à repartição de encargos relativos ao contrato para a empreitada «EN109, km 118+108, ponte [nome] sobre o rio Mondego. Substituição do sistema de tirantes» até ao montante global de (euro) 18 000 000,00.
 
 2 - Os encargos orçamentais decorrentes da execução do contrato acima referido são repartidos da seguinte forma, não podendo exceder estes valores em cada ano económico:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 732/2004 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 3 de Março de 2004:
 
-Maria Helena Marques Vicente, técnica especialista de cardiopneumologia do quadro do Hospital de D. Estefânia - autorizada a licença parental de três meses, ao abrigo do disposto na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 70/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2000-281661), de 4 de Maio, com início a 13 de Fevereiro de 2004 e término a 12 de Maio do corrente ano.
+[nome], técnica especialista de cardiopneumologia do quadro do Hospital de D. Estefânia - autorizada a licença parental de três meses, ao abrigo do disposto na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 70/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2000-281661), de 4 de Maio, com início a 13 de Fevereiro de 2004 e término a 12 de Maio do corrente ano.
 
 16 de Março de 2004. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

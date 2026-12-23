@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 189/2000 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 20 de Dezembro de 1999, proferida por competência própria:
 
-Deliberado renovar os contratos de trabalho a termo certo, celebrados com as enfermeiras, Ana Maria Boleto de Brito e Ana Rosa Javad Pereira, nos termos do artigo único do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, que deu nova redacção ao artigo 20.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, pelo período de mais seis meses, com efeitos a partir de 4 de Janeiro de 2000.
+Deliberado renovar os contratos de trabalho a termo certo, celebrados com as enfermeiras, [nome], nos termos do artigo único do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, que deu nova redacção ao artigo 20.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, pelo período de mais seis meses, com efeitos a partir de 4 de Janeiro de 2000.
 
 22 de Dezembro de 1999. - O Administrador-Delegado, Leonel Rodrigues.

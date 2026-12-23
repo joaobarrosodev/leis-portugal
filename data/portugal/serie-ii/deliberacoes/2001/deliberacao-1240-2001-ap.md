@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1240/2001 - AP. - Por deliberações do conselho de administração deste Centro Hospitalar de 31 de Maio de 2001, foram autorizadas as renovações dos contratos de trabalho a termo certo, por mais seis meses, com efeitos a 1 de Junho de 2001, dos seguintes enfermeiros:
 
-José Abraão do Mar Organista.
+[nome].
 
-Sérgio André Ferreira Moreira.
+[nome].
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

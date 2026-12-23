@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,27 +88,27 @@ Declaração de rectificação n.º 632/2011
 
 Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 55, de 18 de Março de 2011, a p. 13094, a deliberação n.º 695/2011, rectifica-se o mesmo e, assim, onde se lê:
 
-«Licenciado Joaquim Manuel Borges Garcia - Portimão.
+«Licenciado [nome] - Portimão.
 
-Licenciado Nuno Miguel Elvas Borges Soeiro - Covilhã.
+Licenciado [nome] - Covilhã.
 
-Licenciada Ana Rita Alves de Sousa Almeida Guerra - Silves.
+Licenciada [nome] - Silves.
 
 [...]
 
-Licenciada Odília Rubina Martins dos Santos - Viseu.»
+Licenciada [nome] - Viseu.»
 
 deve ler-se:
 
-«Licenciado Joaquim Manuel Borges Garcia - Faro.
+«Licenciado [nome] - Faro.
 
-Licenciado Nuno Miguel Elvas Borges Soeiro - Covilhã.
+Licenciado [nome] - Covilhã.
 
-Licenciada Ana Rita Alves de Sousa Almeida Guerra - Portimão.
+Licenciada [nome] - Portimão.
 
 [...]
 
-Licenciada Odília Rubina Martins dos Santos - Tondela.»
+Licenciada [nome] - Tondela.»
 
 21 de Março de 2011. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes.
 

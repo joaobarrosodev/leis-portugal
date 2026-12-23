@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1103944865:por
 title: Deliberação n.º 525/2026
 short_title: null
-summary: Consolidação definitiva da mobilidade intercarreiras das trabalhadoras Patrícia Renata Jacinto Marçal do Carmo e
-  Sílvia Maria dos Santos Pereira.
+summary: Consolidação definitiva da mobilidade intercarreiras das trabalhadoras [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,9 +100,9 @@ Considerando que:
 
 3) O artigo 99.º-A aditado ao anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, permite a consolidação definitiva da mobilidade intercarreiras, desde que se verifiquem cumulativamente os requisitos elencados no mesmo;
 
-4) A trabalhadora Patrícia Renata Jacinto Marçal do Carmo, inserida Mapa de Pessoal desta União de Freguesias, na categoria de assistente técnico, encontra-se em situação de mobilidade intercarreiras na carreira e categoria de técnico superior desde 01/07/2025;
+4) A trabalhadora [nome], inserida Mapa de Pessoal desta União de Freguesias, na categoria de assistente técnico, encontra-se em situação de mobilidade intercarreiras na carreira e categoria de técnico superior desde 01/07/2025;
 
-5) A trabalhadora Sílvia Maria dos Santos Pereira, inserida no Mapa de Pessoal desta União de Freguesias, na categoria de assistente operacional, encontra-se em situação de mobilidade intercarreiras na carreira e categoria de assistente técnico desde 01/07/2025;
+5) A trabalhadora [nome], inserida no Mapa de Pessoal desta União de Freguesias, na categoria de assistente operacional, encontra-se em situação de mobilidade intercarreiras na carreira e categoria de assistente técnico desde 01/07/2025;
 
 6) As trabalhadoras são titulares das habilitações adequadas, possuem formação e experiência necessária à ocupação dos postos de trabalho que ocupam em mobilidade; as mesmas têm desempenhado as funções inerentes à categoria com elevado grau de autonomia e responsabilidade; mantém-se a necessidade de ocupação dos postos de trabalho de técnico superior e assistente técnico, previstos no Mapa de Pessoal da União das Freguesias de Aldeia Galega da Merceana e Aldeia Gavinha para o ano de 2026, e que essa mesma necessidade é de caráter permanente e continuado;
 
@@ -109,7 +110,7 @@ Considerando que:
 
 Assim sendo e para os devidos efeitos determina-se:
 
-No seguimento de deliberação do executivo da junta na sua reunião de 6 de abril de 2026, usando da competência prevista na alínea e) do artigo 19.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, articulado nos termos e para efeitos do disposto nos artigos 92.º a 97.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, que se consolide definitivamente a mobilidade intercarreiras das trabalhadoras: Patrícia Renata Jacinto Marçal do Carmo para a carreira/categoria de técnico superior, 1.ª posição remuneratória da categoria, nível 16 da tabela remuneratória única; Sílvia Maria dos Santos Pereira para a carreira/categoria de assistente técnica, 1.ª posição remuneratória da categoria de assistente técnica, nível 7 da tabela remuneratória única.
+No seguimento de deliberação do executivo da junta na sua reunião de 6 de abril de 2026, usando da competência prevista na alínea e) do artigo 19.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, articulado nos termos e para efeitos do disposto nos artigos 92.º a 97.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, que se consolide definitivamente a mobilidade intercarreiras das trabalhadoras: [nome] para a carreira/categoria de técnico superior, 1.ª posição remuneratória da categoria, nível 16 da tabela remuneratória única; [nome] para a carreira/categoria de assistente técnica, 1.ª posição remuneratória da categoria de assistente técnica, nível 7 da tabela remuneratória única.
 
 Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, a presente deliberação é publicada no Diário da República.
 

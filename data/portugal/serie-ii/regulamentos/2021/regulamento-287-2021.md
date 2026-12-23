@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ validation:
 
 # Regulamento n.º 287/2021
 
-Maria da Conceição Rodrigues de Azevedo, Vice-Presidente da Câmara Municipal de Viseu, com competências delegadas, torna público que, foi aprovada em reunião ordinária da Câmara Municipal de Viseu, realizada no dia 12 de novembro de 2020 e sequencialmente na Assembleia Municipal, na sua sessão ordinária realizada em 17 de dezembro de 2020, relativa ao Projeto de alteração do Regulamento Viseu Investe, agora com a denominação de «Regulamento de Apoio a Iniciativas Económicas de Interesse Municipal - Viseu Investe», do concelho de Viseu, e que entrará em vigor após a publicação do presente aviso, no Diário da República, 2.ª série, o qual será também divulgado através do Portal Municipal, da comunicação social e nos lugares de estilo. Os interessados poderão consultar a versão do referido regulamento, no Portal Municipal e no Atendimento Único, desta Câmara Municipal, em dias e horas de expediente, muito concretamente, de segunda-feira a sexta-feira, das 10h00 às 16h00 (sujeito a marcação prévia através do telefone 232427427, de email urbanismo@vmviseu.pt ou junto da Área de Acolhimento da Câmara Municipal de Viseu). Para constar e devidos efeitos, será este edital afixado nos Paços do Município, publicado na 2.ª série do Diário da República, nos lugares de estilo e no sítio da Internet em www.cmviseu.pt.
+Maria da Conceição Rodrigues de Azevedo, Vice-Presidente da Câmara Municipal de Viseu, com competências delegadas, torna público que, foi aprovada em reunião ordinária da Câmara Municipal de Viseu, realizada no dia 12 de novembro de 2020 e sequencialmente na Assembleia Municipal, na sua sessão ordinária realizada em 17 de dezembro de 2020, relativa ao Projeto de alteração do Regulamento Viseu Investe, agora com a denominação de «Regulamento de Apoio a Iniciativas Económicas de Interesse Municipal - Viseu Investe», do concelho de Viseu, e que entrará em vigor após a publicação do presente aviso, no Diário da República, 2.ª série, o qual será também divulgado através do Portal Municipal, da comunicação social e nos lugares de estilo. Os interessados poderão consultar a versão do referido regulamento, no Portal Municipal e no Atendimento Único, desta Câmara Municipal, em dias e horas de expediente, muito concretamente, de segunda-feira a sexta-feira, das 10h00 às 16h00 (sujeito a marcação prévia através do telefone [número], de email [número] ou junto da Área de Acolhimento da Câmara Municipal de Viseu). Para constar e devidos efeitos, será este edital afixado nos Paços do Município, publicado na 2.ª série do Diário da República, nos lugares de estilo e no sítio da Internet em www.cmviseu.pt.
 
 14 de janeiro de 2021. - A Vice-Presidente da Câmara Municipal de Viseu, Maria da Conceição Rodrigues Azevedo.
 

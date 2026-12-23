@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 940/2000 - AP. - Por deliberações de 21 de Março de 2000 do conselho de administração da Administração Regional de Saúde do Norte e do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 5 de Abril de 2000:
 
-Fátima Maria Bandeira Barros Duarte, assistente administrativa - autorizada a transferência da Administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Santarém, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Paços de Ferreira.
+[nome], assistente administrativa - autorizada a transferência da Administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Santarém, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Paços de Ferreira.
 
 26 de Maio de 2000. - A Directora de Serviços, Maria Elisa F. Silva Nata.

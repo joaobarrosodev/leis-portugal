@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ validation:
 
 Nos termos do n.º 2 do artigo 13.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de Março, que aprovou o estatuto do gestor público, e dos Estatutos do Teatro Nacional D. Maria II, E. P. E., abreviadamente designado por TNDM II, E. P. E., aprovados pelo [Decreto-Lei n.º 158/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-2007-521022), de 27 de Abril, os respectivos membros do conselho de administração foram nomeados pela resolução do Conselho de Ministros n.º 30/2008, de 28 de Agosto (2.ª série), sob proposta dos membros do Governo responsáveis pelas áreas das finanças e da cultura, pelo prazo de três anos.
 
-Na sequência do pedido de renúncia apresentado pela licenciada Maria do Pilar Simões Silva de Castro Soromenho Lourinho ao cargo de vogal do conselho de administração do TNDM II, E. P. E., há que proceder à nomeação de um novo vogal deste órgão. O membro do conselho da administração nomeado pela presente resolução completa o mandato actualmente em curso do conselho de administração, correspondente ao triénio de 2008-2010, nos termos do n.º 1 do artigo 15.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de Março.
+Na sequência do pedido de renúncia apresentado pela licenciada [nome] ao cargo de vogal do conselho de administração do TNDM II, E. P. E., há que proceder à nomeação de um novo vogal deste órgão. O membro do conselho da administração nomeado pela presente resolução completa o mandato actualmente em curso do conselho de administração, correspondente ao triénio de 2008-2010, nos termos do n.º 1 do artigo 15.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de Março.
 
 Assim:
 
 Ao abrigo do disposto no n.º 2 do artigo 6.º dos Estatutos do Teatro Nacional D. Maria II, E. P. E., aprovados pelo [Decreto-Lei n.º 158/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-2007-521022), de 27 de Abril, e nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro de Estado e das Finanças e da Ministra da Cultura, o licenciado João Pedro Villa-Lobos Monteiro Nunes para o cargo de vogal do conselho de administração do Teatro Nacional D. Maria II, E. P. E.
+1 - Nomear, sob proposta do Ministro de Estado e das Finanças e da Ministra da Cultura, o licenciado [nome] para o cargo de vogal do conselho de administração do Teatro Nacional D. Maria II, E. P. E.
 
 2 - Determinar que a presente resolução produz efeitos a 1 de Dezembro de 2009.
 

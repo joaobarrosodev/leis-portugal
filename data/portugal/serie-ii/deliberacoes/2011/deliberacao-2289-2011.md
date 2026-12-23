@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 2289/2011
 
-I - Nos termos do disposto no n.º 6 do artigo 34.º dos Estatutos do ISCTE-IUL, aprovados pelo [Despacho Normativo n.º 11/2011](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/11-2011-3227400), de 30 de Junho, e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção conferida pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e para efeitos do disposto no artigo 66.º dos Estatutos do ISCTE-IUL e nas alíneas a) e k) do n.º 1 do artigo 12.º do Regulamento da Escola de Gestão, o Conselho de Gestão delega, sem prejuízo do poder de avocação e revogação e sem possibilidade de subdelegação, no Director da Escola de Gestão, Professor Doutor António Gomes Mota, competências para, sem prejuízo de outras que venham a ser-lhe atribuídas:
+I - Nos termos do disposto no n.º 6 do artigo 34.º dos Estatutos do ISCTE-IUL, aprovados pelo [Despacho Normativo n.º 11/2011](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/11-2011-3227400), de 30 de Junho, e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção conferida pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e para efeitos do disposto no artigo 66.º dos Estatutos do ISCTE-IUL e nas alíneas a) e k) do n.º 1 do artigo 12.º do Regulamento da Escola de Gestão, o Conselho de Gestão delega, sem prejuízo do poder de avocação e revogação e sem possibilidade de subdelegação, no Director da Escola de Gestão, Professor Doutor [nome], competências para, sem prejuízo de outras que venham a ser-lhe atribuídas:
 
 1) Autorizar despesas no âmbito e nos termos dos orçamentos dos cursos, enquanto projectos auto financiados, que gere, nos termos da lei, dos Estatutos e dos regulamentos e procedimentos em vigor, para o funcionamento desses cursos, até ao montante de (euro)2.000 (dois mil euros), nas seguintes rubricas:
 

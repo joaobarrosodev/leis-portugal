@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Inspecções periódicas e reinspecções às instalações - por equipamento Eu
 
 Inspecções extraordinárias a pedido dos interessados - por equipamento - Euro 157,59.
 
-Mais se torna público que foi estabelecido entre a Câmara Municipal de Constância e E. I. F. C. - Engenharia, Inspecção, Formação e Consultadoria, Lda., com sede na Rua do Orfeão do Porto, 229, 11.º, C, Porto, um contrato de prestação de serviços com vista à execução, por parte da E. I. F. C., das inspecções periódicas e especiais previstas no artigo 7.º do [Decreto-Lei n.º 320/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2002-391196), de 28 de Dezembro, cujo teor consta do documento anexo ao presente edital e do qual faz parte integrante.
+Mais se torna público que foi estabelecido entre a Câmara Municipal de [nome] - Engenharia, Inspecção, Formação e Consultadoria, Lda., com sede na Rua do Orfeão do Porto, 229, 11.º, C, Porto, um contrato de prestação de serviços com vista à execução, por parte da E. I. F. C., das inspecções periódicas e especiais previstas no artigo 7.º do [Decreto-Lei n.º 320/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2002-391196), de 28 de Dezembro, cujo teor consta do documento anexo ao presente edital e do qual faz parte integrante.
 
 A presente publicação tem como objectivo dar cumprimento ao disposto no n.º 4 do artigo 19.º do [Decreto-Lei n.º 320/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2002-391196), de 28 de Dezembro.
 
@@ -102,7 +104,7 @@ Para conhecimento se publica este e outros de igual teor, os quais irão ser afi
 
 Contrato de prestação de serviços
 
-Entre o município de Constância, pessoa colectiva n.º 506826546, sito na Estrada Nacional n.º 3, 2250-909 Constância, representada pelo presidente da Câmara Municipal, António Manuel dos Santos Mendes, adiante designada por CM, e E. I. F. C. - Engenharia, Inspecção, Formação e Consultadoria, Lda., pessoa colectiva n.º 506541843, com sede na Rua do Orfeão do Porto, 229, 11.º, C, 4150-798 Porto, na qualidade de entidade inspectora, representada por Eduardo Manuel Restivo Ferreira Martins de Oliveira, gerente e director técnico, adiante designada por E. I. F. C., é celebrado o presente contrato de prestação de serviços, nos termos do n.º 4 do artigo 7.º do [Decreto-Lei n.º 320/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2002-391196), de 28 de Dezembro, o qual será regido pelas disposições legais aplicáveis e pelas cláusulas contratuais seguintes, que ambas as partes se obrigam a cumprir e a respeitar:
+Entre o município de Constância, pessoa colectiva n.º 506826546, sito na Estrada Nacional n.º 3, 2250-909 Constância, representada pelo presidente da Câmara Municipal, António Manuel dos Santos Mendes, adiante designada por CM, e E. I. F. C. - Engenharia, Inspecção, Formação e Consultadoria, Lda., pessoa colectiva n.º 506541843, com sede na Rua do Orfeão do Porto, 229, 11.º, C, 4150-798 Porto, na qualidade de entidade inspectora, representada por [nome], gerente e director técnico, adiante designada por E. I. F. C., é celebrado o presente contrato de prestação de serviços, nos termos do n.º 4 do artigo 7.º do [Decreto-Lei n.º 320/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2002-391196), de 28 de Dezembro, o qual será regido pelas disposições legais aplicáveis e pelas cláusulas contratuais seguintes, que ambas as partes se obrigam a cumprir e a respeitar:
 
 Cláusula 1.ª
 
@@ -216,4 +218,4 @@ Julgamento de litígios
 
 No caso de recurso à via judicial para resolução de eventuais litígios sobre a execução ou interpretação do presente contrato, as partes acordam que o tribunal competente será o da comarca de Póvoa de Lanhoso.
 
-18 de Abril de 2006. - Pela Câmara Municipal, António Manuel dos Santos Mendes. - Pela E. I. F. C., Eduardo Manuel Restivo Ferreira Martins de Oliveira.
+18 de Abril de 2006. - Pela Câmara Municipal, António Manuel dos Santos Mendes. - Pela E. I. F. C., [nome].

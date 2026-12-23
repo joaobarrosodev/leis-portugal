@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,100 +90,100 @@ Ratificados os contratos de trabalho a termo certo, pelo período de três meses
 
 Centro de Saúde de Arcozelo:
 
-Maria Teresa Figueiredo Silva Sampaio - com início em 9 de Outubro de 2002.
+[nome] - com início em 9 de Outubro de 2002.
 
 Centro de Saúde de Baião:
 
-Hélio Domingues Custódio Oliveira - com início em 2 de Agosto de 2002.
+[nome] - com início em 2 de Agosto de 2002.
 
 Centro de Saúde da Batalha:
 
-Carla Alexandra Monteiro Dias - com início em 5 de Agosto de 2002.
+[nome] - com início em 5 de Agosto de 2002.
 
-Sílvia Maria Dinis Corte Real M. P. Albuquerque Rocha - com início em 12 de Setembro de 2002.
+[nome] - com início em 12 de Setembro de 2002.
 
 Centro de Saúde do Bonfim:
 
-António Miguel Alves Queirós - com início em 18 de Setembro de 2002.
+[nome] - com início em 18 de Setembro de 2002.
 
-Carla Pinto Mota Pimentel - com início em 19 de Agosto de 2002.
+[nome] - com início em 19 de Agosto de 2002.
 
-Sílvia Maria Pereira Mesquita Pereira - com início em 21 de Outubro de 2002.
+[nome] - com início em 21 de Outubro de 2002.
 
 Centro de Saúde de Campanhã:
 
-Clotilde Maria Sousa Machado - com início em 14 de Outubro de 2002.
+[nome] - com início em 14 de Outubro de 2002.
 
-Sofia Brígido Gouveia Graça Moura - com início em 18 de Setembro de 2002.
+[nome] - com início em 18 de Setembro de 2002.
 
 Centro de Saúde dos Carvalhos:
 
-Maria Isabel Ferreira Matos Handak - com início em 11 de Novembro de 2002.
+[nome] - com início em 11 de Novembro de 2002.
 
 Centro de Saúde de Carvalhosa:
 
-José Manuel Sousa - com início em 19 de Agosto de 2002.
+[nome] - com início em 19 de Agosto de 2002.
 
 Centro de Saúde de Ermesinde:
 
-Isabel Morais Henriques - com início em 6 de Agosto de 2002.
+[nome] - com início em 6 de Agosto de 2002.
 
 Centro de Saúde de Foz do Douro:
 
-Isabelle Vaylet Henry Guedes - com início em 8 de Outubro de 2002.
+[nome] - com início em 8 de Outubro de 2002.
 
 Centro de Saúde de Lousada:
 
-Rosa Maria Campos Ferreira - com início em 4 de Novembro de 2002.
+[nome] - com início em 4 de Novembro de 2002.
 
 Centro de Saúde de Marco de Canaveses:
 
-Tiago João Pereira Alves Freixo - com início em 2 de Agosto de 2002.
+[nome] - com início em 2 de Agosto de 2002.
 
 Centro de Saúde de Negrelos:
 
-Fátima Raquel Carneiro Carvalho Oliveira - com início em 4 de Setembro de 2002.
+[nome] - com início em 4 de Setembro de 2002.
 
-Tânia Isabel Braz Fernandes - com início em 19 de Agosto de 2002.
+[nome] - com início em 19 de Agosto de 2002.
 
 Centro de Saúde de Oliveira do Douro:
 
-Susana Alexandra Fonseca Teixeira - com início em 5 de Agosto de 2002.
+[nome] - com início em 5 de Agosto de 2002.
 
 Centro de Saúde de Penafiel:
 
-Constança Sousa Nunes Moreira - com início em 23 de Setembro de 2002.
+[nome] - com início em 23 de Setembro de 2002.
 
-Cristina Marques Teixeira Fernandes - com início em 1 de Outubro de 2002.
+[nome] - com início em 1 de Outubro de 2002.
 
 Centro de Saúde de Póvoa de Varzim:
 
-Maria de Lurdes Castanho Fangueiro - com início em 1 de Agosto de 2002.
+[nome] - com início em 1 de Agosto de 2002.
 
-Vera Mónica Pontes Correia - com início em 27 de Novembro de 2002.
+[nome] - com início em 27 de Novembro de 2002.
 
 Centro de Saúde de Rebordosa:
 
-Marisa Isabel Sousa Nunes - com início em 13 de Agosto de 2002.
+[nome] - com início em 13 de Agosto de 2002.
 
 Centro de Saúde de Rio Tinto:
 
-Ana Isabel Ferreira Canez - com início em 23 de Setembro de 2002.
+[nome] - com início em 23 de Setembro de 2002.
 
-José Manuel Santos Araújo - com início em 5 de Agosto de 2002.
+[nome] - com início em 5 de Agosto de 2002.
 
-Maritila Joana Alves Torres Fernandes - com iníco em 24 de Setembro de 2002.
+[nome] - com iníco em 24 de Setembro de 2002.
 
 Centro de Saúde de Santo Tirso:
 
-Sara Mónica Magalhães Santos Martins - com início em 5 de Agosto de 2002.
+[nome] - com início em 5 de Agosto de 2002.
 
 Centro de Saúde de Soares Reis:
 
-Célia Aldina Negrão Araújo Moreira - com início em 14 de Outubro de 2002.
+[nome] - com início em 14 de Outubro de 2002.
 
-Jorge Luís Carneiro Araújo - com início em 7 de Agosto de 2002.
+[nome] - com início em 7 de Agosto de 2002.
 
-Pedro Manuel Ribeiro Faria Azevedo - com início em 2 de Setembro de 2002.
+[nome] - com início em 2 de Setembro de 2002.
 
 7 de Abril de 2003. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

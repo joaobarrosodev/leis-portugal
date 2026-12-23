@@ -5,7 +5,7 @@ title: Declaração de Rectificação n.º 1556/2009
 short_title: null
 summary: Rectifica o despacho (extracto) n.º 13 847/2009, publicado no Diário da República, 2.ª série, n.º 114, de 16 de Junho
   de 2009, referente ao contrato de trabalho em funções públicas, por tempo indeterminado, do professor auxiliar do Doutor
-  Joaquim Eduardo de Sousa Góis
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 # Declaração de rectificação n.º 1556/2009
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 13847/2009, publicado no Diário da República, 2.ª série, n.º 114, de 16 de Junho de 2009, pagina 23697, onde se lê «Por despacho de 23 de Abril de 2009 do Director da Faculdade de Engenharia da Universidade do Porto, no uso de competências delegadas pelo Reitor desta Universidade e publicada no D.R., 2.ª série n.º 12, de 17 de Janeiro de 2007, foi autorizada a celebração de contrato de trabalho em funções públicas, como Professor Auxiliar do Doutor Joaquim Eduardo de Sousa Góis, ao abrigo do artigo 20.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, com efeitos a partir de 27 de Abril de 2009, dia seguinte ao termo do período inicial de 5 anos nas condições previstas no artigo 25.º do ECDU, sendo remunerado pelo 1.º escalão índice 195 da tabela remuneratória aplicável aos docentes Universitários (Não carece de visto do Tribunal de Contas. Não são devidos emolumentos.)» deve ler-se «Por despacho de 23 de Abril de 2009 do Director da Faculdade de Engenharia da Universidade do Porto, no uso de competências delegadas pelo Reitor desta Universidade e publicada no D.R., 2.ª série n.º 12, de 17 de Janeiro de 2007, foi nomeado definitivamente o Doutor Joaquim Eduardo de Sousa Góis, Professor Auxiliar desta Faculdade, com efeitos a partir de 27 de Abril de 2009, e consequentemente, foi autorizado o contrato de trabalho em regime de funções públicas, por tempo indeterminado, para a carreira docente, na mesma categoria, posicionado no 1.º escalão, índice 195, da respectiva escala salarial, com efeitos a partir da mesma data. (Não carece de fiscalização prévia do Tribunal de Contas.)».
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 13847/2009, publicado no Diário da República, 2.ª série, n.º 114, de 16 de Junho de 2009, pagina 23697, onde se lê «Por despacho de 23 de Abril de 2009 do Director da Faculdade de Engenharia da Universidade do Porto, no uso de competências delegadas pelo Reitor desta Universidade e publicada no D.R., 2.ª série n.º 12, de 17 de Janeiro de 2007, foi autorizada a celebração de contrato de trabalho em funções públicas, como Professor Auxiliar do Doutor [nome], ao abrigo do artigo 20.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, com efeitos a partir de 27 de Abril de 2009, dia seguinte ao termo do período inicial de 5 anos nas condições previstas no artigo 25.º do ECDU, sendo remunerado pelo 1.º escalão índice 195 da tabela remuneratória aplicável aos docentes Universitários (Não carece de visto do Tribunal de Contas. Não são devidos emolumentos.)» deve ler-se «Por despacho de 23 de Abril de 2009 do Director da Faculdade de Engenharia da Universidade do Porto, no uso de competências delegadas pelo Reitor desta Universidade e publicada no D.R., 2.ª série n.º 12, de 17 de Janeiro de 2007, foi nomeado definitivamente o Doutor [nome], Professor Auxiliar desta Faculdade, com efeitos a partir de 27 de Abril de 2009, e consequentemente, foi autorizado o contrato de trabalho em regime de funções públicas, por tempo indeterminado, para a carreira docente, na mesma categoria, posicionado no 1.º escalão, índice 195, da respectiva escala salarial, com efeitos a partir da mesma data. (Não carece de fiscalização prévia do Tribunal de Contas.)».
 
 17 de Junho de 2009. - A Chefe da Divisão de Recursos Humanos, Maria Emília Santos Silva.
 

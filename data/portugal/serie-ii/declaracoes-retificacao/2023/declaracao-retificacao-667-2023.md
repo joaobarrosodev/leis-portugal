@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 667/2023
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 158, de 16 de agosto de 2023, a [Declaração de Retificação n.º 600/2023](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/600-2023-219973634), retifica-se que onde se lê «Maria Cristina Sales Viana Serôdio Cernadas» deve ler-se «Maria Cristina Sales Viana Serôdio Sernadas».
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 158, de 16 de agosto de 2023, a [Declaração de Retificação n.º 600/2023](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/600-2023-219973634), retifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 21 de agosto de 2023. - A Vice-Presidente para a Gestão Administrativa, Prof.ª Helena Geirinhas Ramos.
 

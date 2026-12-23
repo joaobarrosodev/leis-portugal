@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,12 +160,12 @@ g) Uma fotocópia da capa e índice dos livros e de artigos publicados.
 
 10 - O júri de selecção terá a seguinte composição:
 
-Presidente - Dr. António Pedro Loureiro Manique, professor-coordenador da Escola Superior de Educação de Santarém.
+Presidente - Dr. [nome], professor-coordenador da Escola Superior de Educação de Santarém.
 
 Vogais efectivos:
 
-Dr. Ramiro Fernando Lopes Marques, professor-coordenador da Escola Superior de Educação de Santarém.
+Dr. [nome], professor-coordenador da Escola Superior de Educação de Santarém.
 
-Dr. João Manuel Grossinho Sebastião, professor-adjunto da Escola Superior de Educação de Santarém.
+Dr. [nome], professor-adjunto da Escola Superior de Educação de Santarém.
 
 14 de Junho de 2000. - O Presidente do Instituto, Jorge Alberto Guerra Justino.

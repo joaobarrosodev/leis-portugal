@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3386743:por
 title: Portaria n.º 536/2013
 short_title: null
-summary: Nomeação do Primeiro-Cabo MMT, Philipe André Duarte Pereira, em substituição do Primeiro-Cabo MMT, André da Silva
-  Oliveira
+summary: Nomeação do Primeiro-Cabo MMT, [nome], em substituição do Primeiro-Cabo MMT, [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +97,7 @@ validation:
 
 # Portaria n.º 536/2013
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea b) do n.º 1 do artigo 1.º e dos artigos 3.º, 7.º, 8.º e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, com as alterações introduzidas pelos Decretos-[Lei n.º 95/85](https://diariodarepublica.pt/dr/detalhe/lei/95-1985-261709), de 3 de abril, e 62/90, de 20 de fevereiro, e nos termos da [Portaria n.º 524/89](https://diariodarepublica.pt/dr/detalhe/portaria/524-1989-619683), de 10 de julho, nomear o primeiro-cabo MMT (137465-G) Philipe André Duarte Pereira para o cargo de "Condutor Auto" da Representação Militar Nacional junto do Quartel-general do Comando Supremo das Forças Aliadas na Europa (SHAPE), em Mons, Reino da Bélgica, em substituição do primeiro-cabo MMT (0135191-F) André da Silva Oliveira, que fica exonerado do referido cargo pela presente portaria na data em que o militar agora nomeado assuma funções.
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea b) do n.º 1 do artigo 1.º e dos artigos 3.º, 7.º, 8.º e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, com as alterações introduzidas pelos Decretos-[Lei n.º 95/85](https://diariodarepublica.pt/dr/detalhe/lei/95-1985-261709), de 3 de abril, e 62/90, de 20 de fevereiro, e nos termos da [Portaria n.º 524/89](https://diariodarepublica.pt/dr/detalhe/portaria/524-1989-619683), de 10 de julho, nomear o primeiro-cabo MMT ([número]) [nome] para o cargo de "Condutor Auto" da Representação Militar Nacional junto do Quartel-general do Comando Supremo das Forças Aliadas na Europa (SHAPE), em Mons, Reino da Bélgica, em substituição do primeiro-cabo MMT ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o militar agora nomeado assuma funções.
 
 Nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, a duração normal da comissão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

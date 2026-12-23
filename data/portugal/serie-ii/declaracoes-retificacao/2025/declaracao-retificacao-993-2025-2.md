@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 26165/2025/2](https://diari
 
 Assim, onde se lê:
 
-«Ana Sofia da Cunha Rosa Ferreira»
+«[nome]»
 
 deve ler-se:
 
-«Ana Sofia Bento da Silva Abreu»
+«[nome]»
 
 22 de outubro de 2025. - O Diretor, Luís Miguel Ribeiro de Oliveira.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1183521:por
 title: Portaria n.º 581/2008
 short_title: null
-summary: Promoção a major do capitão NIM 00314987, António Jorge de Sousa Narra
+summary: Promoção a major do capitão NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,12 +87,12 @@ validation:
 
 Por portaria de 06 de Março de 2008 de S.Exa. o general Chefe do Estado-Maior do Exército foi promovido ao posto de major, nos termos do n.º 1 do artigo 183.º e da alínea c) do artigo 216.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea c) do n.º 1 do 217.º e 240.º do referido Estatuto, o:
 
-CAP TM 00314987 - António Jorge de Sousa Narra
+CAP TM [número] - [nome]
 
 Este oficial conta a antiguidade do novo posto, desde 09 de Outubro de 2007, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do Decreto-Lei 328/99, de 18 de Agosto.
 
 É promovido para o Quadro.
 
-Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do MAJ TM 23469291 - Pedro Alexandre Coutinho dos Santos.
+Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do MAJ TM [número] - [nome].
 
 5 de Maio de 2008. - O Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.

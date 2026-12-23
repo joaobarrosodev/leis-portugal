@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 355/2000 (2.ª série)
 
-Declaração n.º 355/2000 (2.ª série). - Para os devidos efeitos se declara que Carla Cristina Pagês Andrade Santos Magalhães da Silva, única candidata classificada no concurso interno de ingresso para admissão a estágio tendo em vista o preenchimento de dois lugares vagos na categoria de programador-adjunto de 2.ª classe da carreira de programador (de dotação global de lugares de programador-adjunto de 2.ª classe até 1.ª classe) do grupo de pessoal de informática do quadro de pessoal da Biblioteca Nacional, a que se refere o aviso publicado no Diário da República, 2.ª série, n.º 25, de 31 de Janeiro de 2000, foi retirada da lista de classificação final por ter recusado a aceitação do lugar.
+Declaração n.º 355/2000 (2.ª série). - Para os devidos efeitos se declara que [nome], única candidata classificada no concurso interno de ingresso para admissão a estágio tendo em vista o preenchimento de dois lugares vagos na categoria de programador-adjunto de 2.ª classe da carreira de programador (de dotação global de lugares de programador-adjunto de 2.ª classe até 1.ª classe) do grupo de pessoal de informática do quadro de pessoal da Biblioteca Nacional, a que se refere o aviso publicado no Diário da República, 2.ª série, n.º 25, de 31 de Janeiro de 2000, foi retirada da lista de classificação final por ter recusado a aceitação do lugar.
 
 20 de Outubro de 2000. - O Director de Serviços de Administração Geral, Abel Carlos R. Santos Martins.

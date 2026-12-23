@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Portaria n.º 1009/2004 (2.ª série)
 
-Portaria n.º 1009/2004 (2.ª série). - Mandam os Chefes do Estado-Maior-General das Forças Armadas, do Estado-Maior da Armada e do Estado-Maior da Força Aérea exonerar a contar de 3 de Agosto de 2004, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o TCOR PILAV 062305-K, Rui José dos Santos Pedroso Pinheiro de Freitas, do cargo "SJ-3121 Offensive Operations/EW Officer", sendo na mesma data substituído pelo TCOR PILAV 062310-F, José Manuel Baptista, no Quartel-General Conjunto de Lisboa (JHQ Lisbon).
+Portaria n.º 1009/2004 (2.ª série). - Mandam os Chefes do Estado-Maior-General das Forças Armadas, do Estado-Maior da Armada e do Estado-Maior da Força Aérea exonerar a contar de 3 de Agosto de 2004, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o TCOR PILAV [número], [nome], do cargo "SJ-3121 Offensive Operations/EW Officer", sendo na mesma data substituído pelo TCOR PILAV [número], [nome], no Quartel-General Conjunto de Lisboa ([nome]).
 
 3 de Setembro de 2004. - O Chefe do Estado-Maior-General das Forças Armadas, José Manuel Garcia Mendes Cabeçadas, almirante. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante. - O Chefe do Estado-Maior da Força Aérea, Manuel José Taveira Martins, general.

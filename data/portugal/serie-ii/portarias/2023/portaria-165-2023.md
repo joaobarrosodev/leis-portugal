@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +110,11 @@ Pelos factos expostos, os serviços prestados pelos três militares portugueses 
 
 Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º, 26.º e 27.º, todos do Regulamento da Medalha Militar e da Medalha Comemorativa das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha de Defesa Nacional aos seguintes militares:
 
-2.ª classe, 336192, Capitão-de-Fragata Fuzileiro, José António da Costa Dias;
+2.ª classe, [número], Capitão-de-Fragata Fuzileiro, [nome];
 
-2.ª classe, 02588495, Tenente-Coronel de Cavalaria, Hugo Duarte Benevides Pamplona de Sousa;
+2.ª classe, [número], Tenente-Coronel de Cavalaria, [nome];
 
-2.ª classe, 11947301, Major de Cavalaria, Hélio Pedro Cordeiro Caetano.
+2.ª classe, [número], Major de Cavalaria, [nome].
 
 27 de março de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

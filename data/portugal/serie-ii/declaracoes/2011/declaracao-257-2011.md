@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -71,7 +73,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:2459951:por
-  label: Exonerada Dulce Maria Martins do Nascimento, pela DECL.27/2013.07.02.2013.CAJP-AR, DR.IIS [27] de 07.02.2013
+  label: Exonerada [nome], pela DECL.27/2013.07.02.2013.CAJP-AR, DR.IIS [27] de 07.02.2013
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao/27-2013-2459951
   date: '2013-02-07'
 - type: cites
@@ -96,30 +98,30 @@ validation:
 
 O Conselho de Acompanhamento dos Julgados de Paz deliberou, em 30 de Agosto de 2011, as seguintes nomeações de Juízes de Paz por um triénio, nos termos do artigo 25.º, n.º 1 da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07:
 
-Deliberação n.º 36/2011 - Atento o disposto no artigo 25.º, n.º 1 da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07, o Conselho de Acompanhamento dos Julgados de Paz delibera deferir o requerimento da Sr.ª Juíza de Paz Dr.ª Elisa da Silva Flores, e nomeá-la para um novo triénio como Juíza de Paz, a iniciar-se após o termo do actual.
+Deliberação n.º 36/2011 - Atento o disposto no artigo 25.º, n.º 1 da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07, o Conselho de Acompanhamento dos Julgados de Paz delibera deferir o requerimento da Sr.ª [nome].ª [nome], e nomeá-la para um novo triénio como Juíza de Paz, a iniciar-se após o termo do actual.
 
 Sem necessidade de nova posse, visto que continua no Julgado de Paz de Agrupamento de concelhos de Carregal do Sal/ Mangualde/ Nelas.
 
-Deliberação n.º 37/2011 Atento o disposto no artigo 25.º, n.º 1 da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07, o Conselho de Acompanhamento dos Julgados de Paz delibera deferir o requerimento do Sr. Juiz de Paz Dr. Luís Filipe Brito da Silva Guerra, e nomeá-lo para um novo triénio como Juiz de Paz, a iniciar-se após o termo do actual.
+Deliberação n.º 37/2011 Atento o disposto no artigo 25.º, n.º 1 da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07, o Conselho de Acompanhamento dos Julgados de Paz delibera deferir o requerimento do Sr. [nome]. [nome], e nomeá-lo para um novo triénio como Juiz de Paz, a iniciar-se após o termo do actual.
 
 Sem necessidade de nova posse, visto que continua no Julgado de Paz do Porto.
 
-Deliberação n.º 39/2011 - Atento o disposto no artigo 25.º, n.º 1 da Lei n.º 78/2011, de 13.07, o Conselho de Acompanhamento dos Julgados de Paz delibera deferir o requerimento da Sr.ª Juíza de Paz Dr.ª Dulce Maria Martins do Nascimento, e nomeá-la para um novo triénio como Juíza de Paz, a iniciar-se após o termo do actual.
+Deliberação n.º 39/2011 - Atento o disposto no artigo 25.º, n.º 1 da Lei n.º 78/2011, de 13.07, o Conselho de Acompanhamento dos Julgados de Paz delibera deferir o requerimento da Sr.ª [nome].ª [nome], e nomeá-la para um novo triénio como Juíza de Paz, a iniciar-se após o termo do actual.
 
 Sem necessidade de nova posse, visto que continua no Julgado de Paz de Santa Maria da Feira.
 
-Deliberação n.º 40/2011 - Atento o disposto no artigo 25.º, n.º 1 da Lei n.º 78/2011, de 13.07, o Conselho de Acompanhamento dos Julgados de Paz delibera deferir o requerimento da Sr.ª Juíza de Paz Dr.ª Iria de Fátima Teixeira Pinto de Oliveira, e nomeá-la para um novo triénio como Juíza de Paz, a iniciar-se após o termo do actual.
+Deliberação n.º 40/2011 - Atento o disposto no artigo 25.º, n.º 1 da Lei n.º 78/2011, de 13.07, o Conselho de Acompanhamento dos Julgados de Paz delibera deferir o requerimento da Sr.ª [nome].ª [nome], e nomeá-la para um novo triénio como Juíza de Paz, a iniciar-se após o termo do actual.
 
 Sem necessidade de nova posse, visto que continua no Julgado de Paz da Trofa.
 
-Deliberação n.º 45/2011 - Atento o disposto no artigo 25.º, n.º 1 da Lei n.º 78/2011, de 13.07, o Conselho de Acompanhamento dos Julgados de Paz delibera deferir o requerimento da Sr.ª Juíza de Paz Dr.ª Martinha Ribeiro Pinheiro e nomeá-la para um novo triénio como Juíza de Paz, a iniciar-se após o termo do actual.
+Deliberação n.º 45/2011 - Atento o disposto no artigo 25.º, n.º 1 da Lei n.º 78/2011, de 13.07, o Conselho de Acompanhamento dos Julgados de Paz delibera deferir o requerimento da Sr.ª [nome].ª [nome] e nomeá-la para um novo triénio como Juíza de Paz, a iniciar-se após o termo do actual.
 
 Sem necessidade de nova posse, visto que continua no Julgado de Paz de Agrupamento de Concelhos de Oliveira do Bairro/Águeda/Anadia/Mealhada.
 
-Deliberação n.º 46/2011 - Atento o disposto no artigo 25.º, n.º 1 da Lei n.º 78/2011, de 13.07, o Conselho de Acompanhamento dos Julgados de Paz delibera deferir o requerimento da Sr.ª Juíza de Paz Dr.ª Marta Duarte Nogueira e nomeá-la para um novo triénio como Juíza de Paz, a iniciar-se após o termo do actual.
+Deliberação n.º 46/2011 - Atento o disposto no artigo 25.º, n.º 1 da Lei n.º 78/2011, de 13.07, o Conselho de Acompanhamento dos Julgados de Paz delibera deferir o requerimento da Sr.ª [nome].ª [nome] e nomeá-la para um novo triénio como Juíza de Paz, a iniciar-se após o termo do actual.
 
 Sem necessidade de nova posse, visto que continua no Julgado de Paz do Agrupamento de Concelhos de Oleiros/Mação/Proença-a-Nova/Sertã/Vila de Rei.
 
-2 de Setembro de 2011. - O Presidente, J. O. Cardona Ferreira, juiz conselheiro.
+2 de Setembro de 2011. - O Presidente, [nome], juiz conselheiro.
 
 205087176

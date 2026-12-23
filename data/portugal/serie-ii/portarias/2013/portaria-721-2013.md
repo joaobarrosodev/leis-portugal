@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que os militares em seguida mencionados, que concluíram o Curso de Mestrado em Aeronáutica Militar, da especialidade de Medicina, tenham o posto de Alferes e ingressem no quadro que lhes vai indicado, desde 16 de julho de 2013, nos termos do n.º 1 do artigo 167.º, dos n.os 1 e 2 do artigo 213.º e do n.º 1 do artigo 249.º, do Estatuto dos Militares das Forças Armadas aprovado pelo Decreto-Lei n.º 236/1999, de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto.
 
-Quadro de Oficiais MED:
+Quadro de [nome]:
 
-ALFG MED 135400 A Marta Filipa Daniel Lages - AFA.
+[nome] [número] A [nome] - AFA.
 
-ALFG MED 135453 B Guilherme Coutinho Martins Mendes Simões - AFA.
+[nome] [número] B [nome] - AFA.
 
-ALFG MED 135404 D Tatiana Camoesas da Fonseca Santiago - AFA.
+[nome] [número] D [nome] - AFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2012.
 

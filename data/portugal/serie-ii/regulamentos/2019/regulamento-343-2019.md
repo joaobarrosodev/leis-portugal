@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Em 1995.08.01, foi outorgado entre a Administração dos Portos de Setúbal e Sesimbra, na qualidade de Concedente, e a DOCAPESCA - Portos e Lotas, S. A., na qualidade de Concessionária, o Contrato de Concessão de Exploração do Porto de Pesca de Sesimbra.
 
-Assim, em cumprimento do n.º 2 da Cláusula Nona do Contrato de Concessão, de 1995.08.01, é da competência da DOCAPESCA - Portos e Lotas, S. A., na qualidade de Concessionária, a elaboração do respetivo Regulamento de Exploração do Porto de Pesca de Sesimbra.
+Assim, em cumprimento do n.º 2 da Cláusula [nome], de 1995.08.01, é da competência da DOCAPESCA - Portos e Lotas, S. A., na qualidade de Concessionária, a elaboração do respetivo Regulamento de Exploração do Porto de Pesca de Sesimbra.
 
 Regulamento de Exploração do Porto de Pesca de Sesimbra para a área de Concessão da DOCAPESCA
 
@@ -516,7 +518,7 @@ Quaisquer conflitos resultantes da interpretação ou aplicação do presente re
 
 Este Regulamento entra em vigor no dia útil seguinte ao da sua publicação.
 
-28 de março de 2019. - O Conselho de Administração da DOCAPESCA: Dr.ª Teresa Alexandra Meca Valverde Gouveia Coelho Estevão Pedro, Presidente do Conselho de Administração. - Prof. Sérgio Miguel Redondo Faias, Vogal do Conselho de Administração. - Dr. Carlos Manuel Inácio Figueiredo, Vogal do Conselho de Administração.
+28 de março de 2019. - O Conselho de Administração da DOCAPESCA: Dr.ª Teresa Alexandra Meca Valverde Gouveia Coelho Estevão Pedro, Presidente do Conselho de Administração. - Prof. [nome], Vogal do Conselho de Administração. - Dr. [nome], Vogal do Conselho de Administração.
 
 ## ANEXO 1 — [(ver documento original)](https://files.diariodarepublica.pt/2s/2019/04/072000000/1154111546.pdf)
 

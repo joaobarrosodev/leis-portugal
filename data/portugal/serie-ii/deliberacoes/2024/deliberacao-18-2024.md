@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Cessação do exercício de funções dirigentes, exercidas em regime de substituição, da Coordenadora da Área de Organização do Departamento de Organização e Gestão de Pessoas
 
-Nos termos do n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, o Conselho Diretivo do Instituto de Informática, I. P. deliberou deferir o pedido de cessação da designação em regime de substituição da mestre Carina Heloísa Gonçalves Cunha da Cruz Vieira, no cargo de direção intermédia de 2.º grau, de Coordenadora da Área de Organização do Departamento de Organização e Gestão de Pessoas, com efeitos a 30 de novembro de 2023.
+Nos termos do n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, o Conselho Diretivo do Instituto de Informática, I. P. deliberou deferir o pedido de cessação da designação em regime de substituição da mestre [nome], no cargo de direção intermédia de 2.º grau, de Coordenadora da Área de Organização do Departamento de Organização e Gestão de Pessoas, com efeitos a 30 de novembro de 2023.
 
 11 de dezembro de 2023. - A Presidente do Conselho Diretivo do Instituto de Informática, I. P., Paula Margarida Barrocas Salgado.
 

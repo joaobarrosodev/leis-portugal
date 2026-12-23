@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1050/2000 (2.ª série)
 
-Portaria n.º 1050/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas do n.º 2 do artigo 258.º e do n.º 2 do artigo 233.º, ambas do CJM, reconduzir o COR INF RES NIM 50063111, Luís Andrade de Barros, defensor oficioso do TMT de Coimbra.
+Portaria n.º 1050/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas do n.º 2 do artigo 258.º e do n.º 2 do artigo 233.º, ambas do CJM, reconduzir o COR INF RES NIM [número], [nome], defensor oficioso do TMT de Coimbra.
 
 Inicia a comissão em 1 de Junho de 2000 ficando o seu termo condicionado à verificação de conveniência para o serviço a partir de Outubro de 2000.
 

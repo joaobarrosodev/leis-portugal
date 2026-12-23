@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,82 +90,82 @@ validation:
 
 Deliberação n.º 253/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 25 de Novembro de 2004, proferido no âmbito das competências subdelegadas pelo Secretário de Estado Adjunto do Ministro da Saúde (despacho n.º 18 925/2002, de 26 de Agosto), foi ratificada a renovação, por mais três meses, dos contratos de trabalho a termo certo celebrados ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto de Serviço Nacional de Saúde, na redacção que lhe foi dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com os seguintes auxiliares de acção médica e às datas indicadas:
 
-Alexandra Sofia Rosa Santos - 12 de Novembro de 2004.
+[nome] - 12 de Novembro de 2004.
 
-Ana Cristina Garcias Vilar Marques - 16 de Novembro de 2004.
+[nome] - 16 de Novembro de 2004.
 
-Ana Cristina Morgado Rufino - 19 de Novembro de 2004.
+[nome] - 19 de Novembro de 2004.
 
-Ana Régia Pires Freitas - 13 de Novembro de 2004.
+[nome] - 13 de Novembro de 2004.
 
-Ana Sofia Pinheiro Santos - 9 de Novembro de 2004.
+[nome] - 9 de Novembro de 2004.
 
-Angelina Jesus Ganso Sameiro Fernandes - 11 de Novembro de 2004.
+[nome] - 11 de Novembro de 2004.
 
-Carolina Maria Oliveira Fernandes Montez - 7 de Outubro de 2004.
+[nome] - 7 de Outubro de 2004.
 
-Carolina Sofia Almeida Rodrigues Venâncio - 18 de Novembro de 2004.
+[nome] - 18 de Novembro de 2004.
 
-Célia Alexandra Ferreira Pissarra - 7 de Outubro de 2004.
+[nome] - 7 de Outubro de 2004.
 
-Corina Rosário Silva Monteiro - 11 de Novembro de 2004.
+[nome] - 11 de Novembro de 2004.
 
-Cristina Fernanda Vieira Costa Filipe - 16 de Novembro de 2004.
+[nome] - 16 de Novembro de 2004.
 
-Cristina Monteiro Lourenço Mano - 21 de Junho de 2004.
+[nome] - 21 de Junho de 2004.
 
-Dilva Helena Gomes Martins Delgado - 23 de Outubro de 2004.
+[nome] - 23 de Outubro de 2004.
 
-Elisa Carla Teixeira Cardoso - 4 de Novembro de 2004.
+[nome] - 4 de Novembro de 2004.
 
-Filomena Rosário Guerreiro Silva - 9 de Novembro de 2004.
+[nome] - 9 de Novembro de 2004.
 
-Francisco José Almas Lanzinha - 10 de Novembro de 2004.
+[nome] - 10 de Novembro de 2004.
 
-Helena Paula Ramos Silva - 7 de Outubro de 2004.
+[nome] - 7 de Outubro de 2004.
 
-Iracema Carla Valdez Barros - 5 de Novembro de 2004.
+[nome] - 5 de Novembro de 2004.
 
-João Filipe Amante Ribeiro - 4 de Novembro de 2004.
+[nome] - 4 de Novembro de 2004.
 
-João Manuel Brito Santos - 12 de Novembro de 2004.
+[nome] - 12 de Novembro de 2004.
 
-Jorge Beirão Morais Palmeiro - 13 de Novembro de 2004.
+[nome] - 13 de Novembro de 2004.
 
-Júlio Joaquim Fernandes Silva - 18 de Novembro de 2004.
+[nome] - 18 de Novembro de 2004.
 
-Leopoldina Dores Paiva Correia Filipe Amado - 9 de Novembro de 2004.
+[nome] - 9 de Novembro de 2004.
 
-Maria Adelina Fernandes Fortunato Pereira - 16 de Novembro de 2004.
+[nome] - 16 de Novembro de 2004.
 
-Maria Conceição Correia - 9 de Novembro de 2004.
+[nome] - 9 de Novembro de 2004.
 
-Maria Conceição Pereira Tomé - 5 de Novembro de 2004.
+[nome] - 5 de Novembro de 2004.
 
-Maria Dulce Fernandes Matos - 14 de Outubro de 2004.
+[nome] - 14 de Outubro de 2004.
 
-Maria Eduarda Fidalgo Proença Pina - 11 de Novembro de 2004.
+[nome] - 11 de Novembro de 2004.
 
-Maria Fátima Jesus Coutinho Costa - 11 de Novembro de 2004.
+[nome] - 11 de Novembro de 2004.
 
-Maria Fátima Matias Sousa Valente - 7 de Outubro de 2004.
+[nome] - 7 de Outubro de 2004.
 
-Maria Goreti Santos Serôdio Pereira - 9 de Novembro de 2004.
+[nome] - 9 de Novembro de 2004.
 
-Maria João Barreto Albino Carvalho - 3 de Novembro de 2004.
+[nome] - 3 de Novembro de 2004.
 
-Nuno Manuel Alves Bernardo - 10 de Novembro de 2004.
+[nome] - 10 de Novembro de 2004.
 
-Palmira Maria Lopes Sabino Pereira - 2 de Novembro de 2004.
+[nome] - 2 de Novembro de 2004.
 
-Pedro Miguel Rocha Antunes - 19 de Novembro de 2004.
+[nome] - 19 de Novembro de 2004.
 
-Raquel Sofia Silva Ribeiro - 11 de Novembro de 2004.
+[nome] - 11 de Novembro de 2004.
 
-Sandra Cristina Teixeira Pinheiro - 13 de Novembro de 2004.
+[nome] - 13 de Novembro de 2004.
 
-Vera Lúcia Guerra Nascimento Fernandes - 18 de Novembro de 2004.
+[nome] - 18 de Novembro de 2004.
 
-Wilson Morais Amorety Palmeiro - 9 de Novembro de 2004.
+[nome] - 9 de Novembro de 2004.
 
 23 de Dezembro de 2004. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

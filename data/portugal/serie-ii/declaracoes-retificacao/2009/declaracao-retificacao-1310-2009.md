@@ -4,7 +4,7 @@ id: pt:dre:1467017:por
 title: Declaração de Rectificação n.º 1310/2009
 short_title: null
 summary: Rectifica o despacho (extracto) n.º 11583/2009, publicado no Diário da República, 2.ª série, n.º 92, 13 de Maio de
-  2009 - contratação de pessoal docente - IPC/ISEC - Doutor Carlos Manuel Borralho Machado Ferreira
+  2009 - contratação de pessoal docente - IPC/ISEC - Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 1310/2009
 
-Por ter saído com inexactidão o texto publicado no Diário da República n.º 92 de 13.05.2009, [Despacho (extracto) n.º 11583/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/11583-2009-3503233), relativo ao Doutor Carlos Manuel Borralho Machado Ferreira onde se lê "com efeitos a partir de 01.01.2009, ficando posicionado, em termos remuneratórios, pelo valor correspondente ao escalão 2, índice 250" deve ler-se com efeitos a partir de 30.01.2009, ficando posicionado, em termos remuneratórios, pelo valor correspondente ao escalão 3, índice 250.
+Por ter saído com inexactidão o texto publicado no Diário da República n.º 92 de 13.05.2009, [Despacho (extracto) n.º 11583/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/11583-2009-3503233), relativo ao Doutor [nome] onde se lê "com efeitos a partir de 01.01.2009, ficando posicionado, em termos remuneratórios, pelo valor correspondente ao escalão 2, índice 250" deve ler-se com efeitos a partir de 30.01.2009, ficando posicionado, em termos remuneratórios, pelo valor correspondente ao escalão 3, índice 250.
 
 13 de Maio de 2009. - O Presidente, José Manuel Torres Farinha.
 

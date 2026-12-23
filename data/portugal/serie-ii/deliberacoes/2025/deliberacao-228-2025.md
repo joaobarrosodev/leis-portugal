@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:907600402:por
 title: Deliberação n.º 228/2025
 short_title: null
-summary: Celebração de contrato individual de trabalho sem termo com o Dr. Carlos Alberto Martins Gomes como assistente graduado
-  sénior de obstetrícia/ginecologia da carreira médica hospitalar.
+summary: Celebração de contrato individual de trabalho sem termo com o Dr. [nome] como assistente graduado sénior de obstetrícia/ginecologia
+  da carreira médica hospitalar.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 228/2025
 
-Por Deliberação do Conselho de Administração da Unidade Local de Saúde da Cova da Beira, E. P. E., de 26 de novembro de 2024, torna-se público que, na sequência do procedimento concursal para Assistente Graduado Sénior de Obstetrícia/Ginecologia da carreira médica hospitalar, aberto pelo [Aviso n.º 11690-A/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/11690-a-2024-867745009) de 03 de junho, foi autorizada a celebração de contrato individual de trabalho sem termo com o Dr. Carlos Alberto Martins Gomes, como Assistente Graduado Sénior de Obstetrícia/Ginecologia da carreira médica hospitalar, com efeitos à data da homologação da lista de classificação final.
+Por Deliberação do Conselho de Administração da Unidade Local de Saúde da Cova da Beira, E. P. E., de 26 de novembro de 2024, torna-se público que, na sequência do procedimento concursal para Assistente Graduado Sénior de Obstetrícia/Ginecologia da carreira médica hospitalar, aberto pelo [Aviso n.º 11690-A/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/11690-a-2024-867745009) de 03 de junho, foi autorizada a celebração de contrato individual de trabalho sem termo com o Dr. [nome], como Assistente Graduado Sénior de Obstetrícia/Ginecologia da carreira médica hospitalar, com efeitos à data da homologação da lista de classificação final.
 
 26 de novembro de 2024. - O Presidente do Conselho de Administração, Prof. Dr. João Pedro Marques Gomes.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 280/2003 (2.ª série)
 
-Declaração n.º 280/2003 (2.ª série). - Por ter sido publicado com inexactidão do despacho n.º 10 898/2003 (2.ª série), no Diário da República, 2.ª série, n.º 127, de 2 de Junho de 2003, a p. 8532, referente à nomeação da Dr.ª Íris Cristina Costa da Fonseca, para coadjuvar na organização e coordenação administrativa do Gabinete do Secretário de Estado Adjunto do Ministro da Ciência e do Ensino Superior, n.º 3 do mencionado despacho onde se lê "À nomeada é atribuído o direito a subsídios de férias e de Natal de valor correspondente à remuneração fixada no número anterior." deve ler-se "À nomeada é atribuído o direito a subsídios de refeição, férias e de Natal de valores correspondentes à remuneração fixada no número anterior.".
+Declaração n.º 280/2003 (2.ª série). - Por ter sido publicado com inexactidão do despacho n.º 10 898/2003 (2.ª série), no Diário da República, 2.ª série, n.º 127, de 2 de Junho de 2003, a p. 8532, referente à nomeação da Dr.ª [nome], para coadjuvar na organização e coordenação administrativa do Gabinete do Secretário de Estado Adjunto do Ministro da Ciência e do Ensino Superior, n.º 3 do mencionado despacho onde se lê "À nomeada é atribuído o direito a subsídios de férias e de Natal de valor correspondente à remuneração fixada no número anterior." deve ler-se "À nomeada é atribuído o direito a subsídios de refeição, férias e de Natal de valores correspondentes à remuneração fixada no número anterior.".
 
 1 de Setembro de 2003. - O Secretário-Geral, António Raul Capaz Coelho.

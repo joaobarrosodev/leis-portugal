@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:784368:por
 title: Declaração n.º 374/2009
 short_title: null
-summary: Punido com a pena disciplinar de reforma compulsiva o soldado n.º 1970894 - João Alexandre da Encarnação Cachaço,
-  do Comando Territorial de Faro
+summary: Punido com a pena disciplinar de reforma compulsiva o soldado n.º [número] - [nome], do Comando Territorial de Faro
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Declaração n.º 374/2009
 
-Por despacho de S. Ex.ª o Secretario de Estado da Administração Interna, de 07 de Setembro de 2009, foi punido com a pena disciplinar de Reforma Compulsiva, por violação do Dever de Obediência, previsto no artigo 9.º, n.º 2, alínea a), do RDGNR, conjugado com o artigo 7.º, do Estatuto dos Militares da GNR, com referência à alínea b) do n.º 2, do artigo 89.º e ao n.º 1 do artigo 86.º, ambos do Código de Justiça Militar, do Dever de Correcção, previsto no artigo 14.º, n.º 2, alínea a), d) e j), do Dever de Proficiência, previsto no artigo 11.º, n.º 2, alínea a), e do Dever de Aprumo, previsto no artigo 17.º, n.º 2, alínea a), todos do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o Soldado n.º 1970894 - João Alexandre da Encarnação Cachaço, do Comando Territorial de Faro da Guarda Nacional Republicana. (Esta Declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento).
+Por despacho de S. Ex.ª o Secretario de Estado da Administração Interna, de 07 de Setembro de 2009, foi punido com a pena disciplinar de Reforma Compulsiva, por violação do Dever de Obediência, previsto no artigo 9.º, n.º 2, alínea a), do RDGNR, conjugado com o artigo 7.º, do Estatuto dos Militares da GNR, com referência à alínea b) do n.º 2, do artigo 89.º e ao n.º 1 do artigo 86.º, ambos do Código de Justiça Militar, do Dever de Correcção, previsto no artigo 14.º, n.º 2, alínea a), d) e j), do Dever de Proficiência, previsto no artigo 11.º, n.º 2, alínea a), e do Dever de Aprumo, previsto no artigo 17.º, n.º 2, alínea a), todos do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o Soldado n.º [número] - [nome], do Comando Territorial de Faro da Guarda Nacional Republicana. (Esta Declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento).
 
 16 de Setembro de 2009. - O Director de Justiça e Disciplina, Libertário Poeiras Fróis, tenente-coronel de infantaria.
 

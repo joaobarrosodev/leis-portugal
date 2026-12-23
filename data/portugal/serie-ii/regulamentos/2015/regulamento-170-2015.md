@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ validation:
 
 # Regulamento n.º 170/2015
 
-Regulamento dos Mercados Municipais de Alverca Afonso
+Regulamento dos Mercados Municipais de [nome]
 
-Lourenço Correia da Costa, vem na qualidade de Presidente da União das Juntas de Freguesia de Alverca do Ribatejo e Sobralinho e no âmbito das competências que lhe são atribuídas pela alínea f) do n.º 1 do artigo 18.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, fazer público que se encontra em exposição para consulta pública, pelo período de 30 dias a contar da data desta publicação no Diário da República, o Projeto de Regulamento dos Mercados Municipais de Alverca, de forma a dar cumprimento ao preceituado no artigo 118.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935) de 15 de novembro.
+[nome], vem na qualidade de Presidente da União das Juntas de Freguesia de Alverca do Ribatejo e Sobralinho e no âmbito das competências que lhe são atribuídas pela alínea f) do n.º 1 do artigo 18.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, fazer público que se encontra em exposição para consulta pública, pelo período de 30 dias a contar da data desta publicação no Diário da República, o Projeto de Regulamento dos Mercados Municipais de Alverca, de forma a dar cumprimento ao preceituado no artigo 118.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935) de 15 de novembro.
 
 O Regulamento dos Mercados Municipais da Freguesia de Alverca do Ribatejo, que disciplinava a ocupação, exploração e utilização dos lugares de venda nos mercados municipais, entrou em vigor em março de 1987.
 

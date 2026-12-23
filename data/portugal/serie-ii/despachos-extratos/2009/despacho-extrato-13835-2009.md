@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3335809:por
 title: Despacho (extracto) n.º 13835/2009
 short_title: null
-summary: Celebração de contrato em funções públicas, por tempo indeterminado, com a mestre Sandra Carina Machado Guimarães
-  como assistente
+summary: Celebração de contrato em funções públicas, por tempo indeterminado, com a mestre [nome] como assistente
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Despacho (extracto) n.º 13835/2009
 
-Por despacho de 23 de Abril de 2009 do Reitor da Universidade da Beira Interior, foi a Mestre Sandra Carina Machado Guimarães, Assistente Convidada nesta Universidade, contratada em regime de contrato de trabalho em Funções Públicas por Tempo Indeterminado, na categoria de Assistente, com efeitos a partir de 4 de Maio de 2009, com o vencimento correspondente ao escalão 1, índice 140, considerando-se rescindido o contrato anterior a partir da mesma data. (Isento de fiscalização prévia do Tribunal de Contas).
+Por despacho de 23 de Abril de 2009 do Reitor da Universidade da Beira Interior, foi a Mestre [nome], Assistente Convidada nesta Universidade, contratada em regime de contrato de trabalho em Funções Públicas por Tempo Indeterminado, na categoria de Assistente, com efeitos a partir de 4 de Maio de 2009, com o vencimento correspondente ao escalão 1, índice 140, considerando-se rescindido o contrato anterior a partir da mesma data. (Isento de fiscalização prévia do Tribunal de Contas).
 
 6 de Junho de 2009. - A Chefe de Divisão do Expediente e Pessoal, Alda Bebiano Ribeiro.
 

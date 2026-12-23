@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação de 10-01-08, do Conselho Directivo da Administração Regional de Saúde do Centro, I. P.:
 
-Marta Alexandra Ferreira Belo Santos Rovira, Técnica Superior de 2.ª Classe, pertencente ao quadro do Instituto da Droga e da Toxicodependência - Delegação Regional do Centro, autorizada a transferência, ao abrigo do artigo 4.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 07 de Dezembro, para o quadro de pessoal da Administração Regional Saúde do Centro, I. P., Centro de Saúde da Figueira da Foz.
+[nome], Técnica Superior de 2.ª Classe, pertencente ao quadro do Instituto da Droga e da Toxicodependência - Delegação Regional do Centro, autorizada a transferência, ao abrigo do artigo 4.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 07 de Dezembro, para o quadro de pessoal da Administração Regional Saúde do Centro, I. P., Centro de Saúde da Figueira da Foz.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

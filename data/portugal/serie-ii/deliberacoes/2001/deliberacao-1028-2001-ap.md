@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1028/2001 - AP. - Por deliberação do conselho de administração de 7 de Março de 2001:
 
-Maria do Rosário Matos Duarte Guimarães, fisioterapeuta especialista de 1.ª classe deste Hospital - renovado o regime de horário acrescido de quarenta e duas horas semanais, pelo período de um ano, com efeitos a partir de 15 de Março de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], fisioterapeuta especialista de 1.ª classe deste Hospital - renovado o regime de horário acrescido de quarenta e duas horas semanais, pelo período de um ano, com efeitos a partir de 15 de Março de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 4 de Maio de 2001. - O Director, Alfredo Lacerda Cabral.

@@ -4,7 +4,7 @@ id: pt:dre:989282010:por
 title: Aviso (extrato) n.º 30679/2025/2
 short_title: null
 summary: Homologação da avaliação final do período experimental, concluído com sucesso, na carreira e categoria de assistente
-  operacional (limpa-coletores), do funcionário António Santos Silva Brito.
+  operacional (limpa-coletores), do funcionário [nome].
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Aviso (extrato) n.º 30679/2025/2
 
-Nos termos do disposto nos n.os4 a 6 do artigo 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que foi homologada, por deliberação do Presidente do Conselho de Administração, no dia 11 de novembro de 2025, a Avaliação Final do Período Experimental, concluído com sucesso, na carreira e categoria de Assistente Operacional (Limpa-Coletores), do funcionário António Santos Silva Brito, na sequência de Procedimento Concursal Comum para constituição de vínculo de emprego público na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, na carreira e categoria de Assistente Operacional, aberto pelo [Aviso (extrato) n.º 24992/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/24992-2024-895967903), publicado no Diário da República, 2.ª série, n.º 217, de 08 de novembro de 2024.
+Nos termos do disposto nos n.os4 a 6 do artigo 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que foi homologada, por deliberação do Presidente do Conselho de Administração, no dia 11 de novembro de 2025, a Avaliação Final do Período Experimental, concluído com sucesso, na carreira e categoria de Assistente Operacional (Limpa-Coletores), do funcionário [nome], na sequência de Procedimento Concursal Comum para constituição de vínculo de emprego público na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, na carreira e categoria de Assistente Operacional, aberto pelo [Aviso (extrato) n.º 24992/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/24992-2024-895967903), publicado no Diário da República, 2.ª série, n.º 217, de 08 de novembro de 2024.
 
 12 de novembro de 2025. - O Presidente do Conselho de Administração, Sérgio Fernando da Silva Costa.
 

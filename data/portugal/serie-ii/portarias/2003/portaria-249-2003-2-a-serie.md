@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,11 +114,11 @@ Quadro de oficiais TINF:
 
 Tenente-coronel:
 
-MAJ TINF ADCN 032116-J, José Manuel Morais Codeço - SHAPE-C.
+MAJ TINF ADCN [número], [nome] - SHAPE-C.
 
-MAJ TINF Q 032108-H, José Casimiro Fernandes Lopes - DINFA.
+MAJ TINF Q [número], [nome] - DINFA.
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TINF 031119-H, António Carlos dos Santos Delfim, verificada em 2 de Setembro de 2002.
+O primeiro oficial mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TINF [número], [nome], verificada em 2 de Setembro de 2002.
 
 Contam a antiguidade e os efeitos administrativos desde 2 de setembro de 2002.
 

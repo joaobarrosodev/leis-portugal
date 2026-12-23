@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,6 +142,6 @@ Assim, a sua grelha de programas e respectivo horário e as linhas gerais da pro
 
 3.7 - Nestes termos, a Alta Autoridade para a Comunicação Social, analisado o processo relativo ao pedido de transmissão do alvará para o exercício de radiodifusão sonora com a denominação "Memória FM" de SIRS - Sociedade Independente de Radiodifusão Sonora, S. A., a favor de RC - Empresa de Radiodifusão, S. A., delibera, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, e nos termos do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, autorizar a transmissão do referido alvará para emitir no concelho de Matosinhos, em FM, na frequência de 89,5 MHz.
 
-Esta deliberação foi aprovada por unanimidade, com votos de José Maria Gonçalves Pereira, Artur Portela, Sebastião Lima Rego, José Garibaldi, Amândio de Oliveira, Fátima Resende, Rui Assis Ferreira, Maria de Lurdes Monteiro, Pegado Liz, Carlos Veiga Pereira e José Sasportes.
+Esta deliberação foi aprovada por unanimidade, com votos de [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome].
 
 6 de Novembro de 2001. - O Presidente, Armando Torres Paulo, juiz conselheiro.

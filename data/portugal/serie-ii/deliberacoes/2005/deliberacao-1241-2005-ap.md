@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 1241/2005 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Paços de Ferreira:
 
-Cristina Isabel Sousa Teixeira - início em 19 de Outubro de 2004.
+[nome] - início em 19 de Outubro de 2004.
 
-Patrícia Isabel Martins Caseiro - início em 19 de Outubro de 2004.
+[nome] - início em 19 de Outubro de 2004.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Maria Líbia Pereira Figueiredo - início em 20 de Outubro de 2004.
+[nome] - início em 20 de Outubro de 2004.
 
-Maria Teresa Fernandes Moreira Alves Carneiro - início em 20 de Outubro de 2004.
+[nome] - início em 20 de Outubro de 2004.
 
 18 de Março de 2005. - Pela Coordenadora, a Directora de Serviços, Maria Elisa F. Silva Nata.

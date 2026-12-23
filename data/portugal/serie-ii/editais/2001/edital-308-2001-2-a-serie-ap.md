@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -281,4 +283,4 @@ Das 14 horas às 16 horas - período de presença obrigatória: duas horas.
 
 Das 16 horas às 19 horas - margem móvel para saída: três horas.
 
-Junho de 2001 - O Vice-Presidente, Manuel José dos Mártires Rodrigues.
+Junho de 2001 - O Vice-Presidente, [nome].

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,6 +140,6 @@ Deliberação n.º 200/2001. - 1 - A Alta Autoridade para a Comunicação Social
 
 4 - Nestes termos, analisado o processo relativo ao pedido de renovação do alvará em causa e encontrando-se satisfeitas as normas legais atinentes, a AACS, de acordo com a alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, delibera renovar o alvará para o exercício de radiodifusão sonora, com a denominação de Rádio Cidade Hoje, de que é titular Círculo de Cultura Famalicence.
 
-Esta deliberação foi aprovada por maioria, com votos a favor de Fátima Resende (relatora), José Maria Gonçalves Pereira, Sebastião Lima Rego, José Garibaldi, Maria de Lurdes Monteiro, Pegado Liz, Carlos Veiga Pereira e José Manuel Mendes e a abstenção de Artur Portela (com declaração de voto).
+Esta deliberação foi aprovada por maioria, com votos a favor de [nome] (relatora), [nome], [nome], [nome], [nome], [nome], [nome] e a abstenção de [nome] (com declaração de voto).
 
 25 de Janeiro de 2001. - O Presidente, José Maria Gonçalves Pereira.

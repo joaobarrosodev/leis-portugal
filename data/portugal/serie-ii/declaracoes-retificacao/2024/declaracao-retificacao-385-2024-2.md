@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Declaração de Retificação n.º 385/2024/2
 
-Nos termos das disposições da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, e do Regulamento da Estrutura Orgânica da Universidade Aberta, nas suas versões atualizadas, declara-se que o [Despacho n.º 10484/2023](https://diariodarepublica.pt/dr/detalhe/despacho/10484-2023-222693755), publicado no Diário da República, 2.ª série, n.º 198, de 12 de outubro de 2023, que procede à nomeação, na sequência de procedimento concursal, para o cargo de chefe de divisão do Gabinete Jurídico da Universidade Aberta, cargo de direção intermédia de 2.º grau, da Dr.ª Maria do Carmo Barreto Caeiro, saiu com inexatidão, e que assim se retifica:
+Nos termos das disposições da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, e do Regulamento da Estrutura Orgânica da Universidade Aberta, nas suas versões atualizadas, declara-se que o [Despacho n.º 10484/2023](https://diariodarepublica.pt/dr/detalhe/despacho/10484-2023-222693755), publicado no Diário da República, 2.ª série, n.º 198, de 12 de outubro de 2023, que procede à nomeação, na sequência de procedimento concursal, para o cargo de chefe de divisão do Gabinete Jurídico da Universidade Aberta, cargo de direção intermédia de 2.º grau, da Dr.ª [nome], saiu com inexatidão, e que assim se retifica:
 
 1 - Onde se lê:
 

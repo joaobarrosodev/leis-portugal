@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 408/2001 (2.ª série)
 
-Edital n.º 408/2001 (2.ª série). - 1 - Maria de Fátima Carvalho Rosado, directora da Escola Superior de Tecnologia da Saúde de Coimbra, faz saber que está aberto, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, e 4.º, 15.º, 16.º, n.º 1, 20.º, 21.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, pelo prazo de 30 dias consecutivos a partir da data da publicação do presente edital no Diário da República, concurso documental para admissão de um assistente de unidades curriculares da área predominantemente técnica em Radiologia.
+Edital n.º 408/2001 (2.ª série). - 1 - [nome], directora da Escola Superior de Tecnologia da Saúde de Coimbra, faz saber que está aberto, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, e 4.º, 15.º, 16.º, n.º 1, 20.º, 21.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, pelo prazo de 30 dias consecutivos a partir da data da publicação do presente edital no Diário da República, concurso documental para admissão de um assistente de unidades curriculares da área predominantemente técnica em Radiologia.
 
 2 - Ao presente concurso podem candidatar-se indivíduos, vinculados à Administração Pública, possuidores de licenciatura em Radiologia.
 
@@ -162,12 +164,12 @@ e) Adequação do currículo profissional para se integrar nos projectos de inte
 
 11 - Precedendo solicitação ao conselho científico, foram designados para integrar o júri do concurso os seguintes elementos:
 
-Presidente - Francisco José da Silva Cabrita Grade, subdirector e professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra.
+Presidente - [nome], subdirector e professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra.
 
 Vogais:
 
-Adelino Manuel Moreira dos Santos, professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra.
+[nome], professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra.
 
-Graciano Nascimento Nobre Paulo, professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra.
+[nome], professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra.
 
 28 de Maio de 2001. - A Directora, Maria de Fátima C. Rosado.

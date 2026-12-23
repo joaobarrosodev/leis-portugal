@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ Declaração de rectificação n.º 1596/2011
 
 Por ter saído com inexactidão o despacho n.º 14043/2011 no Diário da República, 2.ª série, n.º 200, de 18 de Outubro de 2011, rectifica-se que onde se lê:
 
-«Rita Catarina Vieira Pereira - Técnico Superior - 3.ª»
+«[nome] - Técnico Superior - 3.ª»
 
 deve ler-se:
 
-«Rita Catarina Vieira Ribeiro - Técnico superior - 3.ª»
+«[nome] - Técnico superior - 3.ª»
 
 19 de Outubro de 2011. - A Directora do Departamento de Gestão de Recursos Humanos, Financeiros e Patrimoniais, Fernanda da Piedade Martins Chilrito Mendes Bernardo.
 

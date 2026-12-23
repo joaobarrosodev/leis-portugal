@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 884/2001 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 29 de Março de 2001:
 
-Manuel Simões Pereira Nobre, assistente graduado de cirurgia geral do quadro de pessoal deste Centro Hospitalar - autorizado a praticar o regime de trabalho de dedicação exclusiva de 42 horas semanais, a partir de 1 de Abril de 2001.
+[nome], assistente graduado de cirurgia geral do quadro de pessoal deste Centro Hospitalar - autorizado a praticar o regime de trabalho de dedicação exclusiva de 42 horas semanais, a partir de 1 de Abril de 2001.
 
 9 de Abril de 2001. - O Presidente do Conselho de Administração, Vasco Rui Rodrigues de Noronha Trancoso.

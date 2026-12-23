@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1273451:por
 title: Portaria n.º 802/2013
 short_title: null
-summary: Promoção ao posto de COR do TCOR ENGAED 077208-K, Carlos Tavares Rosa Pereira
+summary: Promoção ao posto de COR do TCOR ENGAED [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,9 +112,9 @@ Quadro de Oficiais ENGAED
 
 Coronel:
 
-TCOR ENGAED Q 077208-K Carlos Tavares Rosa Pereira, CPESFA
+TCOR ENGAED Q [número] [nome], CPESFA
 
-2 - Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de reserva do COR ENGAED 077207-A Joaquim João da Cruz Salvado, ocorrida a 16 de outubro de 2013.
+2 - Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de reserva do COR ENGAED [número] [nome], ocorrida a 16 de outubro de 2013.
 
 3 - Conta a antiguidade desde 16 de outubro de 2013.
 

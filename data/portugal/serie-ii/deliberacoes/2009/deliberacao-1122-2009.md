@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -139,7 +141,7 @@ v. As normas constantes dos artigos 35.º a 41.º do CPA:
 
 O Conselho Administrativo do Instituto Politécnico de Leiria, reunido em 1 de Abril de 2009, delibera, ao abrigo do artigo 8.º da [Lei n.º 8/90](https://diariodarepublica.pt/dr/detalhe/lei/8-1990-332895), de 20 de Fevereiro conjugado com o n.º 2 do artigo 23.º e com o n.º 1 do artigo 29.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho, e bem assim nos termos do n.º 3 do artigo 35.º do CPA:
 
-1 - Autorizar o Presidente do Instituto Politécnico de Leiria, nos termos do n.º 2 do artigo 23.º, do n.º 1 do artigo 29.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho e do n.º 1 do artigo 36.º do CPA, a subdelegar a competência para autorizar despesas e pagamentos, a que se refere o n.º 1 da deliberação de Delegação de Competências n.º 3116/2008 de 13 de Novembro de 2008, publicada na 2.ª série do Diário da República n.º 230 de 26 de Novembro de 2008, no Director da Escola Superior de Tecnologia e Gestão de Leiria, Professor Carlos Fernando Couceiro de Sousa Neves e no Director da Escola Superior de Tecnologia e Turismo do Mar de Peniche, Professor Júlio Alberto da Silva Coelho.
+1 - Autorizar o Presidente do Instituto Politécnico de Leiria, nos termos do n.º 2 do artigo 23.º, do n.º 1 do artigo 29.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho e do n.º 1 do artigo 36.º do CPA, a subdelegar a competência para autorizar despesas e pagamentos, a que se refere o n.º 1 da deliberação de Delegação de Competências n.º 3116/2008 de 13 de Novembro de 2008, publicada na 2.ª série do Diário da República n.º 230 de 26 de Novembro de 2008, no Director da Escola Superior de Tecnologia e Gestão de Leiria, Professor [nome] e no Director da Escola Superior de Tecnologia e Turismo do Mar de Peniche, Professor [nome].
 
 2 - Autorizar o Presidente do Instituto Politécnico de Leiria a ratificar todos os actos, que no âmbito dos poderes agora delegados, tenham sido entretanto praticados desde a data em que os Presidentes dos Conselhos Directivos assumiram as funções de Directores, i.e., a 31 de Março de 2009 e até à publicação da presente deliberação no Diário da República.
 

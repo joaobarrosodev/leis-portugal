@@ -37,6 +37,8 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Numeração corrigida: o DRE escreve «Artigo 18.º» entre os artigos 19.º e 21.º; usado o 20.º.'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -297,7 +299,7 @@ b) O conjunto das freguesias de Oliveirinha e Eixo, nos seguintes locais:
 
 Estação das Quintãs;
 
-Capela de Costa do Vaiado;
+[nome];
 
 Rotunda de 2 de Maio;
 
@@ -339,7 +341,7 @@ f) A freguesia de São Jacinto, na Avenida Marginal.
 
 Nos dias de feiras e mercados ficam todos os táxis licenciados para prestar serviços na área do Município autorizados a praticar o regime de estacionamento fixo na:
 
-a) Sede de concelho, no seguinte local - Mercado Manuel Firmino;
+a) Sede de concelho, no seguinte local - Mercado [nome];
 
 b) Freguesia de Eixo, junto à feira;
 

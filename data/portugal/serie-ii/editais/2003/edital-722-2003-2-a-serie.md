@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,18 +140,18 @@ h) Outros elementos que permitam ajuizar sobre as competências do candidato.
 
 14 - O júri que apreciará as candidaturas foi designado pelo conselho científico, tendo a seguinte constituição:
 
-Presidente - Doutora Maria Emília Nabuco, professora-adjunta da Escola Superior de Educação de Lisboa.
+Presidente - Doutora [nome], professora-adjunta da Escola Superior de Educação de Lisboa.
 
 Vocais efectivos:
 
-Mestre Ana Maria Sarmento Coelho, professora-adjunta da Escola Superior de Educação de Coimbra.
+Mestre [nome], professora-adjunta da Escola Superior de Educação de Coimbra.
 
-Doutora Maria João Cardona Correia Antunes, professora-adjunta da Escola Superior de Educação de Santarém.
+Doutora [nome], professora-adjunta da Escola Superior de Educação de Santarém.
 
 Vogais suplentes:
 
-Doutor António Ferreira Gomes, professor-adjunto da Escola Superior de Educação de Viseu.
+Doutor [nome], professor-adjunto da Escola Superior de Educação de Viseu.
 
-Doutora Esperança Rosário Jales Ribeiro, professora-adjunta da Escola Superior de Educação de Viseu.
+Doutora [nome], professora-adjunta da Escola Superior de Educação de Viseu.
 
 5 de Maio de 2003. - O Presidente, José Manuel Torres Farinha.

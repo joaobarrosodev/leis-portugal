@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1624/2003 - AP. - Por deliberação do conselho de administração do Hospital Distrital de Lagos de 22 de Outubro de 2003:
 
-David Manuel Maria Marreiros, Graça Maria Gonçalves Guerreiro, Maria do Rosário Varela Caetano Martins, Maria Gertrudes da Conceição, Carla Maria Cachão Luz, Zélia Maria Barata Costa Barros e Maria de Fátima Furtado Serafim, assistentes administrativos - nomeados definitivamente assistentes administrativos principais do quadro de pessoal deste Hospital, ficando exonerados do lugar que ocupam à data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], assistentes administrativos - nomeados definitivamente assistentes administrativos principais do quadro de pessoal deste Hospital, ficando exonerados do lugar que ocupam à data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 29 de Outubro de 2003. - A Administradora-Delegada, Anabela Chau.

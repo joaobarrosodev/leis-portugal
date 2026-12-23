@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 180/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 29 de Novembro de 2001:
 
-Maria de Lurdes Lopes da Silva Carvalho, enfermeira, do quadro de pessoal da Sub-Região de Saúde de Viseu - nomeada, precedendo concurso público, enfermeira, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos a partir de 17 de Dezembro de 2001, por conveniência de serviço, com exoneração das anterior funções naquela data.
+[nome], enfermeira, do quadro de pessoal da Sub-Região de Saúde de Viseu - nomeada, precedendo concurso público, enfermeira, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos a partir de 17 de Dezembro de 2001, por conveniência de serviço, com exoneração das anterior funções naquela data.
 
-Edite Maria da Cruz Nunes, enfermeira, do quadro de pessoal do Hospital de Egas Moniz - nomeada, precedendo concurso público, enfermeira, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos a partir de 1 de Janeiro de 2002, por conveniência de serviço, com exoneração das anteriores funções naquela data.
+[nome], enfermeira, do quadro de pessoal do Hospital de Egas Moniz - nomeada, precedendo concurso público, enfermeira, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos a partir de 1 de Janeiro de 2002, por conveniência de serviço, com exoneração das anteriores funções naquela data.
 
 (Isenta de visto do Tribunal de Contas.)
 

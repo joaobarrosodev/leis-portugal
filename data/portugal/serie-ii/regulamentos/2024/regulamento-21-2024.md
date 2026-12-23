@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,7 +194,7 @@ As presentes normas podem ser alteradas por despacho do presidente da câmara mu
 
 Os presentes termos e condições são regidos e elaborados de acordo com as leis portuguesas. Para a resolução dos litígios, emergentes dos presentes termos e condições, fica estipulada a competência do Tribunal Administrativo e Fiscal de Mirandela, com expressa renúncia a qualquer outro. Ao aceitar estes termos e condições, o utilizador concorda com a Política de Privacidade do Município de Mondim de Basto, publicada no sítio institucional https://municipio.mondimdebasto.pt/index.php/politica-privacidade.html.
 
-Para o esclarecimento de qualquer questão relacionada com o presente regulamento, o utilizador deve contactar a Câmara Municipal de Mondim de Basto, através do email: bu@cmmondimdebasto.pt ou do telefone com o n.º 255389300.
+Para o esclarecimento de qualquer questão relacionada com o presente regulamento, o utilizador deve contactar a Câmara Municipal de Mondim de Basto, através do email: [número] ou do telefone com o n.º [número].
 
 O presente regulamento aplica-se no dia seguinte ao da sua publicação no Diário da República.
 

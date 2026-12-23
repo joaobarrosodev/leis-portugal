@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1111/2011
 
-Para os devidos efeitos, torna-se público que, no aviso n.º 13196/2011, publicado no Diário da República, 2.ª série, n.º 120, de 24 de Junho de 2011, onde se lê «Presidente: Eng.º Luís Filipe Lopes Lourido, Chefe de Divisão Logística» deve ler-se «Presidente - engenheiro Luís Filipe Lopes Lourido, chefe da Divisão de Rede Viária e Espaço Público».
+Para os devidos efeitos, torna-se público que, no aviso n.º 13196/2011, publicado no Diário da República, 2.ª série, n.º 120, de 24 de Junho de 2011, onde se lê «Presidente: Eng.º [nome], Chefe de Divisão Logística» deve ler-se «Presidente - engenheiro [nome], chefe da Divisão de Rede Viária e Espaço Público».
 
 30 de Junho de 2011. - O Vereador, em regime de permanência, Ricardo Cardoso.
 

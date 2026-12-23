@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,9 +97,9 @@ Resolução n.º 59/2006 (2.ª série). - Nos termos dos n.os 2 e 6 do artigo 21
 
 A resolução n.º 61/2002 (2.ª série), de 4 de Julho, procedeu à nomeação, em bloco, de três membros do conselho de administração do ICP - ANACOM, ao abrigo do artigo 21.º dos respectivos Estatutos.
 
-Entretanto, o engenheiro José Alfredo de Carvalho Saraiva Mendes, que havia sido nomeado para vogal do conselho de administração do ICP - ANACOM, através da referida resolução n.º 61/2002, solicitou ao membro do Governo responsável pela área das comunicações a renúncia do cargo para o qual havia sido nomeado, tendo esta sido aceite por despacho do Secretário de Estado Adjunto, das Obras Públicas e das Comunicações, no âmbito das competências que lhe foram delegadas pelo Ministro das Obras Públicas, Transportes e Comunicações, em 5 de Janeiro de 2006.
+Entretanto, o engenheiro [nome], que havia sido nomeado para vogal do conselho de administração do ICP - ANACOM, através da referida resolução n.º 61/2002, solicitou ao membro do Governo responsável pela área das comunicações a renúncia do cargo para o qual havia sido nomeado, tendo esta sido aceite por despacho do Secretário de Estado Adjunto, das Obras Públicas e das Comunicações, no âmbito das competências que lhe foram delegadas pelo Ministro das Obras Públicas, Transportes e Comunicações, em 5 de Janeiro de 2006.
 
-Por outro lado, pela resolução n.º 52/2006 (2.ª série), de 27 de Abril, o Governo procedeu à exoneração, a seu pedido, do Prof. Doutor Pedro Duarte Neves do cargo de presidente do conselho de administração do ICP - ANACOM, para o qual tinha sido nomeado pela resolução n.º 88/2004 (2.ª série), de 30 de Julho, não obstante este continuar em exercício de funções, nos termos do n.º 6 do artigo 21.º dos referidos Estatutos.
+Por outro lado, pela resolução n.º 52/2006 (2.ª série), de 27 de Abril, o Governo procedeu à exoneração, a seu pedido, do Prof. [nome] do cargo de presidente do conselho de administração do ICP - ANACOM, para o qual tinha sido nomeado pela resolução n.º 88/2004 (2.ª série), de 30 de Julho, não obstante este continuar em exercício de funções, nos termos do n.º 6 do artigo 21.º dos referidos Estatutos.
 
 Atentas as missões e atribuições do ICP - ANACOM, designadamente as de coadjuvação do Governo na definição das linhas estratégicas e das políticas gerais das comunicações e da actividade dos operadores de comunicações e, simultanemente, as de regulação e supervisão do sector das comunicações, torna-se fundamental e urgente dotar o conselho de administração com as competências necessárias ao seu funcionamento, nomeadamente capacidade operacional necessária para cumprir as missões e atribuições atrás referidas, bem como proceder à reestruturação interna de acordo com as orientações do PRACE - Programa de Reestruturação da Administração Central do Estado.
 
@@ -109,15 +111,15 @@ Ao abrigo do artigo 21.º dos Estatutos do ICP - ANACOM, aprovados pelo [Decreto
 
 1 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, os membros do conselho de administração do ICP - Autoridade Nacional de Comunicações (ICP - ANACOM), nos seguintes termos:
 
-Presidente - Prof. Doutor José Manuel Amado da Silva.
+Presidente - Prof. [nome].
 
-Vice-presidente - Mestre Alberto Souto de Miranda.
+Vice-presidente - Mestre [nome].
 
 Vogais:
 
-Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro.
+Prof. [nome].
 
-Licenciado José Manuel Ferrari Careto.
+Licenciado [nome].
 
 2 - A presente nomeação produz efeitos a partir da data da sua aprovação.
 

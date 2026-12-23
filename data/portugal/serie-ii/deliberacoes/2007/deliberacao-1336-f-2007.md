@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,6 +107,6 @@ Nos termos do artigo 118.º do Código do Procedimento Administrativo, aprovado 
 
 Para constar se publica o presente edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 
-E eu, Gilberto Pereira Martinho, director do Departamento de Administração Geral e Finanças, o subscrevi.
+E eu, [nome], director do Departamento de Administração Geral e Finanças, o subscrevi.
 
 29 de Maio de 2007. - O Presidente da Câmara, Jaime Manuel Gonçalves Ramos.

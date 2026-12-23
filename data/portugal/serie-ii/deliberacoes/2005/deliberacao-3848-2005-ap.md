@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 3848/2005 - AP
 
-Deliberação n.º 3848/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 14 de Outubro de 2005, foi ratificado o despacho do conselho de administração do Hospital de Sousa Martins, Guarda, de 26 de Setembro de 2005, que renovou o contrato de trabalho a termo certo com a técnica de 2.ª classe de cardiopneumologia Sónia Andreia da Cunha Moreira, com efeitos a 1 de Outubro de 2005.
+Deliberação n.º 3848/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 14 de Outubro de 2005, foi ratificado o despacho do conselho de administração do Hospital de Sousa Martins, Guarda, de 26 de Setembro de 2005, que renovou o contrato de trabalho a termo certo com a técnica de 2.ª classe de cardiopneumologia [nome], com efeitos a 1 de Outubro de 2005.
 
 27 de Outubro de 2005. - A Vogal Executiva do Conselho de Administração, Maria Manuela dos Santos Bandarra Veiga.

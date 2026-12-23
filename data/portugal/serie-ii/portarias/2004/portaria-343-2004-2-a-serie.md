@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 343/2004 (2.ª série)
 
-Portaria n.º 343/2004 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do EMFAR, o 26287, primeiro-tenente da classe de fuzileiros, graduado em capitão-tenente Joel Carlos Neto dos Santos Formiga (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de Outubro de 2003, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea d) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, conforme previsto no n.º 3 do artigo 62.º do EMFAR, deixando de estar graduado em capitão-tenente, ocupando a vacatura resultante da promoção ao posto imediato do 394377, capitão-tenente da classe de fuzileiros Luís Jorge Rodrigues Semedo de Matos, em 1 de Março de 2001, ficando colocado no 1.º escalão do novo posto.
+Portaria n.º 343/2004 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do EMFAR, o [número], primeiro-tenente da classe de fuzileiros, graduado em capitão-tenente [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de Outubro de 2003, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea d) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, conforme previsto no n.º 3 do artigo 62.º do EMFAR, deixando de estar graduado em capitão-tenente, ocupando a vacatura resultante da promoção ao posto imediato do [número], capitão-tenente da classe de fuzileiros [nome], em 1 de Março de 2001, ficando colocado no 1.º escalão do novo posto.
 
-Este oficial, uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe à esquerda do 27387, capitão-tenente da classe de fuzileiros José António Duarte Mendes.
+Este oficial, uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe à esquerda do [número], capitão-tenente da classe de fuzileiros [nome].
 
 17 de Março de 2004. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

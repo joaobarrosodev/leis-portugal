@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 25/05/2011:
 
-Maria de Fátima Leiria Dias Coelho, Assistente Operacional, em regime de contrato de trabalho funções públicas deste Hospital - autorizada a licença sem vencimento por um período de 364 dias ao abrigo do artº. 234 n.º.1 da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11/09, a partir de 01 de Agosto de 2011.
+[nome], Assistente Operacional, em regime de contrato de trabalho funções públicas deste Hospital - autorizada a licença sem vencimento por um período de 364 dias ao abrigo do artº. 234 n.º.1 da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11/09, a partir de 01 de Agosto de 2011.
 
-26 de Maio de 2011. - A Técnica Superior, Jacinta Charneca.
+26 de Maio de 2011. - A Técnica Superior, [nome].
 
 204732339

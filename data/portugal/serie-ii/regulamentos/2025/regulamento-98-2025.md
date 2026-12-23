@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -247,7 +249,7 @@ a) 20 % na utilização livre de ginásios municipais, piscinas cobertas e campo
 
 b) 10 % nos serviços a prestar pelas casas da juventude;
 
-c) 10 % nas visitas ao Museu Barco Varino “Liberdade” organizadas pela Câmara Municipal, para adultos;
+c) 10 % nas visitas ao Museu [nome] “Liberdade” organizadas pela Câmara Municipal, para adultos;
 
 d) 10 % nas ações de formação a realizar pelas casas da juventude;
 
@@ -339,9 +341,9 @@ a) Os serviços a realizar no concelho por viaturas municipais de transporte col
 
 b) Tendo a conta a especificidade do transporte de material associado à atividade teatral, o município de Vila Franca de Xira assegura gratuitamente, dentro do concelho e no contexto da disponibilidade de parque automóvel próprio, o transporte de material inerente a atuações dos grupos de teatro de amadores do concelho, consideradas ao abrigo do Programa de Apoio ao Movimento Associativo (PAMA).
 
-12 - Barco Varino “Liberdade”:
+12 - [nome] “Liberdade”:
 
-a) Estão isentas de pagamento as crianças até aos 4 anos, inclusive, nas visitas ao núcleo museu Barco Varino “Liberdade”. O número de crianças conta para efeitos de lotação do barco.
+a) Estão isentas de pagamento as crianças até aos 4 anos, inclusive, nas visitas ao núcleo museu [nome] “Liberdade”. O número de crianças conta para efeitos de lotação do barco.
 
 13 - Cortes ou condicionamentos de trânsito e utilização do domínio público municipal:
 
@@ -964,7 +966,7 @@ Este Regulamento e a Tabela de Taxas e Preços que o integra entram em vigor, ap
 | iii) 12 m2 a 15 m2 | 3.39 € |
 | iv) Mais 15 m2 | 3.94 € |
 | s) Abastecimento e descarga de autocaravana | 4.51 € |
-| 1.2 - Alojamentos complementares - bungalows (Tejo, Avieiro, Barco Varino, Colete Encarnado, Campino, Lezíria), obrigatório o mínimo de 2 noites.Todas as reservas têm direito a um lugar de parqueamento para 1 viatura, inclui roupa de cama e de casa de banho. Estadias superiores a 10 noites - 10 % desconto. |  |
+| 1.2 - Alojamentos complementares - bungalows (Tejo, Avieiro, Barco [nome], Colete Encarnado, Campino, Lezíria), obrigatório o mínimo de 2 noites.Todas as reservas têm direito a um lugar de parqueamento para 1 viatura, inclui roupa de cama e de casa de banho. Estadias superiores a 10 noites - 10 % desconto. |  |
 | 1.2.1 - Alojamento por dia (entrada após as 15h e saída até às 12h), em regime de self catering: |  |
 | a) 2 pessoas | 52.79 € |
 | b) 4 pessoas | 74.86 € |
@@ -1008,7 +1010,7 @@ Este Regulamento e a Tabela de Taxas e Preços que o integra entram em vigor, ap
 | iii) 12 m2 a 15 m2 | 4.53 € |
 | iv) Mais 15 m2 | 5.64 € |
 | s) Abastecimento e descarga de autocaravana | 4.51 € |
-| 2.2 - Alojamentos complementares - bungalows (Tejo, Avieiro, Barco Varino, Colete Encarnado, Campino, Lezíria), obrigatório o mínimo de 2 noites.Todas as reservas têm direito a um lugar de parqueamento para 1 viatura, inclui roupa de cama e de casa de banho. Estadias superiores a 10 noites - 10 % desconto. |  |
+| 2.2 - Alojamentos complementares - bungalows (Tejo, Avieiro, Barco [nome], Colete Encarnado, Campino, Lezíria), obrigatório o mínimo de 2 noites.Todas as reservas têm direito a um lugar de parqueamento para 1 viatura, inclui roupa de cama e de casa de banho. Estadias superiores a 10 noites - 10 % desconto. |  |
 | 2.2.1 - Alojamento por dia (entrada após as 15h e saída até às 12h), em regime de self catering: |  |
 | a) 2 pessoas | 72.25 € |
 | b) 4 pessoas | 96.33 € |
@@ -1387,43 +1389,43 @@ Este Regulamento e a Tabela de Taxas e Preços que o integra entram em vigor, ap
 | h) Pesquisa de Fermentação Maloláctica | 4.10 € |
 | i) Determinação de Açucares Redutores | 2.85 € |
 | 7 - Venda de Garrafa de Vinho, com a denominação de “Encostas de Xira”, produzido na Quinta Municipal de Subserra: |  |
-| 7.1 - Garrafa 750 ml de “Encostas de Xira” Blend Tinto, Blend Branco ou Blend Rosé - Venda ao Público | 4.21 € |
+| 7.1 - Garrafa 750 ml de “Encostas de Xira” [nome], [nome] ou [nome] - Venda ao Público | 4.21 € |
 | 7.2 - Garrafa de vinho branco - venda ao público | Revogado |
 | 7.3 - Garrafa de vinho tinto - venda a restaurantes | Revogado |
 | 7.4 - Garrafa de vinho branco - venda a restaurantes | Revogado |
-| 7.5 - Garrafa 750 ml de “Encostas de Xira” Blend Tinto, Blend Branco ou Blend Rosé - Ação Promocional para Distribuidores (na compra de 1 a 4 caixas de 6 garrafas) | 2.53 € |
+| 7.5 - Garrafa 750 ml de “Encostas de Xira” [nome], [nome] ou [nome] - Ação Promocional para Distribuidores (na compra de 1 a 4 caixas de 6 garrafas) | 2.53 € |
 | 7.6 - Garrafa de vinho branco - venda a distribuidores | Revogado |
 | 7.7 - Garrafa de vinho tinto - ações promocionais para restaurantes do concelho (na compra de 6 garrafas) | Revogado |
 | 7.8 - Garrafa de vinho branco - ações promocionais para restaurantes do concelho (na compra de 6 garrafas) | Revogado |
 | 7.9 - Garrafa de vinho tinto - ações promocionais para restaurantes do concelho (na compra de 4 caixas de 6 garrafas) | Revogado |
 | 7.10 - Garrafa de vinho branco - ações promocionais para restaurantes do concelho (na compra de 4 caixas de 6 garrafas) | Revogado |
-| 7.11 - Garrafa 750 ml de “Encostas de Xira” Blend Tinto, Blend Branco ou Blend Rosé - Ação Promocional para Distribuidores (na compra de 5 a 9 caixas de 6 garrafas) | 2.10 € |
+| 7.11 - Garrafa 750 ml de “Encostas de Xira” [nome], [nome] ou [nome] - Ação Promocional para Distribuidores (na compra de 5 a 9 caixas de 6 garrafas) | 2.10 € |
 | 7.12 - Garrafa de vinho branco - ações promocionais para distribuidores (na compra de 6 garrafas) | Revogado |
-| 7.13 - Garrafa 750 ml de “Encostas de Xira” Blend Tinto, Blend Branco ou Blend Rosé - Ação Promocional para Distribuidores (na compra de 10 a 19 caixas de 6 garrafas) | 1.89 € |
+| 7.13 - Garrafa 750 ml de “Encostas de Xira” [nome], [nome] ou [nome] - Ação Promocional para Distribuidores (na compra de 10 a 19 caixas de 6 garrafas) | 1.89 € |
 | 7.14 - Garrafa de vinho branco - ações promocionais para distribuidores (na compra de 4 caixas de 6 garrafas) | Revogado |
 | 8 - Venda de garrafa de vinho, com a denominação de “Encostas de Xira” Monocasta, produzido na Quinta Municipal de Subserra: |  |
-| 8.1 - Garrafa 750 ml de “Encostas de Xira” Monocasta Tinto, Monocasta Branco ou Monocasta Rosé - Venda ao Público | 8.05 € |
+| 8.1 - Garrafa 750 ml de “Encostas de Xira” Monocasta Tinto, Monocasta Branco ou [nome] - Venda ao Público | 8.05 € |
 | 8.2 - Garrafa de vinho branco Arinto - venda ao público | Revogado |
 | 8.3 - Garrafa de vinho tinto Touriga Nacional - venda a restaurantes | Revogado |
 | 8.4 - Garrafa de vinho branco Arinto - venda a restaurantes | Revogado |
-| 8.5 - Garrafa 750 ml de “Encostas de Xira” Monocasta Tinto, Monocasta Branco ou Monocasta Rosé - ações promocionais para distribuidores (na compra de 1 a 4 caixas de 6 garrafas) | 4.54 € |
+| 8.5 - Garrafa 750 ml de “Encostas de Xira” Monocasta Tinto, Monocasta Branco ou [nome] - ações promocionais para distribuidores (na compra de 1 a 4 caixas de 6 garrafas) | 4.54 € |
 | 8.6 - Garrafa de vinho branco Arinto - venda a distribuidores | Revogado |
 | 8.7 - Garrafa de vinho tinto Touriga Nacional - ações promocionais para restaurantes do concelho (na compra de 6 garrafas) | Revogado |
 | 8.8 - Garrafa de vinho branco Arinto - ações promocionais para restaurantes do concelho (na compra de 6 garrafas) | Revogado |
 | 8.9 - Garrafa de vinho tinto Touriga Nacional - ações promocionais para restaurantes do concelho (na compra de 4 caixas de 6 garrafas) | Revogado |
 | 8.10 - Garrafa de vinho branco Arinto - Ações promocionais para restaurantes do concelho (na compra de 4 caixas de 6 garrafas) | Revogado |
 | 8.11 - Garrafa de vinho Touriga Nacional - Edição Premium | 67.39 € |
-| 8.12 - Garrafa de vinho magnum 1,5 lts “Encostas de Xira” Monocasta Tinto, Monocasta Branco ou Monocasta Rosé com Caixa de Madeira - Venda ao Público | 19.65 € |
+| 8.12 - Garrafa de vinho magnum 1,5 lts “Encostas de Xira” Monocasta Tinto, Monocasta Branco ou [nome] com Caixa de Madeira - Venda ao Público | 19.65 € |
 | 8.13 - Garrafa de vinho magnum branco Arinto com Caixa de Madeira - Venda ao Público | Revogado |
-| 8.14 - Garrafa de vinho magnum 1,5 lts “Encostas de Xira” Monocasta Tinto, Monocasta Branco ou Monocasta Rosé sem Caixa de Madeira - Venda ao Público | 16.85 € |
+| 8.14 - Garrafa de vinho magnum 1,5 lts “Encostas de Xira” Monocasta Tinto, Monocasta Branco ou [nome] sem Caixa de Madeira - Venda ao Público | 16.85 € |
 | 8.15 - Garrafa de vinho magnum branco Arinto sem Caixa de Madeira - Venda ao Público | Revogado |
-| 8.16 - Garrafa de vinho magnum 1,5 lts “Encostas de Xira” Monocasta Tinto, Monocasta Branco ou Monocasta Rosé com Caixa de Madeira - Venda a Distribuidores | 12.72 € |
+| 8.16 - Garrafa de vinho magnum 1,5 lts “Encostas de Xira” Monocasta Tinto, Monocasta Branco ou [nome] com Caixa de Madeira - Venda a Distribuidores | 12.72 € |
 | 8.17 - Garrafa de vinho magnum branco Arinto com Caixa de Madeira - Venda a distribuidores | Revogado |
-| 8.18 - Garrafa de vinho magnum 1,5 lts “Encostas de Xira” Monocasta Tinto, Monocasta Branco ou Monocasta Rosé sem Caixa de Madeira - Venda a Distribuidores | 9.38 € |
+| 8.18 - Garrafa de vinho magnum 1,5 lts “Encostas de Xira” Monocasta Tinto, Monocasta Branco ou [nome] sem Caixa de Madeira - Venda a Distribuidores | 9.38 € |
 | 8.19.Ggarrafa de vinho magnum branco Arinto sem Caixa de Madeira - Venda a distribuidores | Revogado |
-| 8.20 - Garrafa 750 ml “Encostas de Xira” Monocasta Tinto, Monocasta Branco ou Monocasta Rosé - Ações promocionais para distribuidores (na compra de 5 a 9 caixas de 6 garrafas) | 3.78 € |
+| 8.20 - Garrafa 750 ml “Encostas de Xira” Monocasta Tinto, Monocasta Branco ou [nome] - Ações promocionais para distribuidores (na compra de 5 a 9 caixas de 6 garrafas) | 3.78 € |
 | 8.21 - Garrafa de vinho branco Arinto - ações promocionais para distribuidores (na compra de 6 garrafas) | Revogado |
-| 8.22 - Garrafa 750 ml “Encostas de Xira” Monocasta Tinto, Monocasta Branco ou Monocasta Rosé - ações promocionais para distribuidores (na compra de 10 a 19 caixas de 6 garrafas) | 3.41 € |
+| 8.22 - Garrafa 750 ml “Encostas de Xira” Monocasta Tinto, Monocasta Branco ou [nome] - ações promocionais para distribuidores (na compra de 10 a 19 caixas de 6 garrafas) | 3.41 € |
 | 8.23 - garrafa de vinho branco Arinto - Ações promocionais para distribuidores (na compra de 4 caixas de 6 garrafas) | Revogado |
 | 9 - Visita à Quinta Municipal de Subserra com prova de Vinhos (2 horas, sem enólogo): |  |
 | 9.1 - Válido para: 2 pessoas - prova de 2 vinhos Blend | 28.19 € |

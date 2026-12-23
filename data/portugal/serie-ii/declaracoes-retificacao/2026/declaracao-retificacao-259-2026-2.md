@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Por ter saído com inexatidão o [Aviso (extrato) n.º 3204/2026/2](https://diar
 
 | « | Nome | Carreira/categoria | Avaliação final | Data produção de efeitos |
 | --- | --- | --- | --- | --- |
-| Ribua Luciana Barbosa | TEPH | 13,675 | 20/01/2026 | » |
+| [nome] | [nome] | 13,675 | 20/01/2026 | » |
 
 deve ler-se:
 
 | « | Nome | Carreira/categoria | Avaliação final | Data de produção de efeitos |
 | --- | --- | --- | --- | --- |
-| Rúbia Luciana Barbosa | TEPH | 13,675 | 20/01/2026 | » |
+| [nome] | [nome] | 13,675 | 20/01/2026 | » |
 
 24 de março de 2026. - A Diretora do Departamento de Gestão de Recursos Humanos, Edi Vieira da Luz Gomes.
 

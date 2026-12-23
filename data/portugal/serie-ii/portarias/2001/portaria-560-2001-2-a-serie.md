@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 560/2001 (2.ª série)
 
-Portaria n.º 560/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada ingressar na classe de técnicos superiores navais, em regime de contrato, e graduar no posto de subtenente a 9319093, 2MAR RC Marta da Conceição dos Santos Gabriel, a contar de 16 de Fevereiro de 2001, em conformidade com o previsto no artigo 5.º e na alínea a) do n.º 1 do artigo 393.º do Estatuto dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, data a partir da qual conta a respectiva antiguidade.
+Portaria n.º 560/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada ingressar na classe de técnicos superiores navais, em regime de contrato, e graduar no posto de subtenente a [número], 2MAR RC [nome], a contar de 16 de Fevereiro de 2001, em conformidade com o previsto no artigo 5.º e na alínea a) do n.º 1 do artigo 393.º do Estatuto dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, data a partir da qual conta a respectiva antiguidade.
 
 26 de Fevereiro de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

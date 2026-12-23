@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2923467:por
 title: Regulamento n.º 368/2008
 short_title: null
-summary: Alteração dos artigos 14.º e 15.º do Regulamento Municipal dos Campos de Férias de Manteigas - período de 30 dias
-  para apreciação pública
+summary: Alteração dos artigos 14.º e 15.º do Regulamento Municipal dos Campos de Férias [nome] - período de 30 dias para
+  apreciação pública
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,9 +91,9 @@ validation:
 
 O Município de Manteigas deu início a um procedimento com vista ao licenciamento de campos de férias e o Instituto Português da Juventude é a entidade legalmente responsável pelo licenciamento dos mesmos, solicitou a inclusão, na norma regulamentar, dos direitos do Coordenador e dos direitos e deveres do restante Pessoal Técnico.
 
-A Câmara Municipal de Manteigas, em reunião ordinária de 24 de Outubro de 2007, deliberou, nos termos do disposto no artigo 64.º, n.º 6, a) da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886) de 18.09, na redacção dada pela Lei 5-A/2002 de 11.01, sujeitar a um período de 30 dias de apreciação pública, a alteração dos artigos 14.º e 15.º do Regulamento Municipal dos Campos de Férias de Manteigas, o qual passará a ter a seguinte redacção:
+A Câmara Municipal de Manteigas, em reunião ordinária de 24 de Outubro de 2007, deliberou, nos termos do disposto no artigo 64.º, n.º 6, a) da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886) de 18.09, na redacção dada pela Lei 5-A/2002 de 11.01, sujeitar a um período de 30 dias de apreciação pública, a alteração dos artigos 14.º e 15.º do Regulamento Municipal dos Campos de Férias [nome], o qual passará a ter a seguinte redacção:
 
-Proposta de 1.ª alteração ao Regulamento Municipal dos Campos de Férias de Manteigas
+Proposta de 1.ª alteração ao Regulamento Municipal dos Campos de Férias [nome]
 
 ###### Artigo 14.º — Direitos da equipa técnica
 

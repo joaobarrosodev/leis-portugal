@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:206705239:por
 title: Deliberação n.º 118/2023
 short_title: null
-summary: Cessação da nomeação, em regime de substituição, da dirigente Maria de Lurdes Gameiro Brito, no cargo de diretora
-  de serviços do Departamento de Consultoria Clínica do Instituto de Proteção e Assistência na Doença, I. P
+summary: Cessação da nomeação, em regime de substituição, da dirigente [nome], no cargo de diretora de serviços do Departamento
+  de Consultoria Clínica do Instituto de Proteção e Assistência na Doença, I. P
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Considerando que:
 
-1 - Se encontrava a ser exercido, em regime de substituição, ao abrigo do Estatuto do pessoal dirigente dos serviços e órgãos da administração central, local e regional do Estado, o cargo de Diretora de Serviços do Departamento de Consultoria Clínica pela licenciada Maria de Lurdes Gameiro Brito;
+1 - Se encontrava a ser exercido, em regime de substituição, ao abrigo do Estatuto do pessoal dirigente dos serviços e órgãos da administração central, local e regional do Estado, o cargo de Diretora de Serviços do Departamento de Consultoria Clínica pela licenciada [nome];
 
 2 - A licenciada supra referida completou no decurso deste ano 70 anos de idade;
 

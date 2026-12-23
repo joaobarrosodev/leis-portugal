@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ Datado de 30 de Abril de 2009, foi proferido pelo director da Escola Superior de
 
 ## ANEXO — Delegação e subdelegação de competências
 
-Nos termos do n.º 2 do artigo 15.º dos Estatutos da Escola Superior de Saúde, publicados através do despacho n.º 10626/2009, no Diário da República, 2.ª série, n.º 79, de 23 de Abril de 2009, ao abrigo do n.º 6 do despacho n.º 8680/2009, do presidente do Instituto Politécnico da Guarda, publicado no Diário da República, 2.ª série, n.º 60, de 26 de Março de 2009, e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, delego e subdelego na subdirectora da Escola, Doutora Paula Isabel Teixeira Gonçalves Coutinho Borges, as seguintes competências:
+Nos termos do n.º 2 do artigo 15.º dos Estatutos da Escola Superior de Saúde, publicados através do despacho n.º 10626/2009, no Diário da República, 2.ª série, n.º 79, de 23 de Abril de 2009, ao abrigo do n.º 6 do despacho n.º 8680/2009, do presidente do Instituto Politécnico da Guarda, publicado no Diário da República, 2.ª série, n.º 60, de 26 de Março de 2009, e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, delego e subdelego na subdirectora da Escola, Doutora [nome], as seguintes competências:
 
 1 - Delego, nos termos da alínea c) do n.º 1 do artigo 15.º dos Estatutos da Escola Superior de Saúde, publicados através do despacho n.º 10626/2009, no Diário da República, 2.ª série, n.º 79, de 23 de Abril de 2009, a competência para exercer funções de administração corrente no âmbito das áreas académica, de pessoal docente e não docente e de instalações e equipamentos.
 

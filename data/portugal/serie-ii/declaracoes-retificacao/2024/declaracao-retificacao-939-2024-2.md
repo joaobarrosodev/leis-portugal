@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ As revistas onde estes artigos estão publicados, ou aceites definitivamente par
 
 Academic Journal Guide da Chartered Association of Business Schools (ABS) (Academic Journal Guide 2021): Business and Economic History; Economics, Econometrics and Statistics; Finance; Innovation; International Business and Area Studies; Regional Studies, Planning and Environment.
 
-Journal Citation Reports (Clarivate, 2021): Business, Finance; Development Studies; Economics; Industrial Relations & Labor; Urban Studies.
+Journal Citation Reports (Clarivate, 2021): Business, Finance; Development Studies; Economics; Industrial Relations & Labor; [nome].
 
 O Quartil/Ranking das revistas a ser considerado é o da edição mais recente de cada base bibliográfica, independentemente do ano de publicação do artigo.
 
@@ -134,7 +136,7 @@ c) De o candidato não apresentar, pelo menos, três artigos publicados, ou acei
 
 Academic Journal Guide da Chartered Association of Business Schools (ABS) (Academic Journal Guide 2021): Business and Economic History; Economics, Econometrics and Statistics; Finance; Innovation; International Business and Area Studies; Regional Studies, Planning and Environment.
 
-Journal Citation Reports (Clarivate, 2021): Business, Finance; Development Studies; Economics; Industrial Relations & Labor; Urban Studies.
+Journal Citation Reports (Clarivate, 2021): Business, Finance; Development Studies; Economics; Industrial Relations & Labor; [nome].
 
 Scimago Journal Rank (Scopus, 2020): Economics, Econometrics and Finance (miscellaneous); Economics and Econometrics; Finance.
 

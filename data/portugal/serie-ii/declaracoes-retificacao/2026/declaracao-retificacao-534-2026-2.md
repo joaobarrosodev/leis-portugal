@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,11 +104,11 @@ deve ler-se:
 
 No n.º 29, onde se lê:
 
-«Presidente - Cristiana Isabel Pereira Jesus, Terapeuta da Fala, na Unidade Local de Saúde do Litoral Alentejano;»
+«Presidente - [nome], Terapeuta da Fala, na Unidade Local de Saúde do Litoral Alentejano;»
 
 deve ler-se:
 
-«Presidente - Diana Sofia Letras Pinto, Assistente Social, na Unidade Local de Saúde do Litoral Alentejano;»
+«Presidente - [nome], Assistente Social, na Unidade Local de Saúde do Litoral Alentejano;»
 
 Em tudo o que não se referencia, vigora o que consta do aviso publicado.
 

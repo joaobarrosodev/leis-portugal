@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 14 de Setembro de 2011, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-José António Ribeiro da Cruz, Enfermeiro, acumulação de funções privadas, profissão liberal.
+[nome], Enfermeiro, acumulação de funções privadas, profissão liberal.
 
-José Custódio Marques Lucas, Enfermeiro, acumulação de funções privadas como formador.
+[nome], Enfermeiro, acumulação de funções privadas como formador.
 
-Maria da Conceição da Graça Monteiro Louro Hilário, Enfermeira, acumulação de funções privadas na actividade agrícola.
+[nome], Enfermeira, acumulação de funções privadas na actividade agrícola.
 
-Maria Isabel Pinto Gonçalves Peladinho, Enfermeira, acumulação de funções privadas, na Nephrocare Portugal, S. A.
+[nome], Enfermeira, acumulação de funções privadas, na Nephrocare Portugal, S. A.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

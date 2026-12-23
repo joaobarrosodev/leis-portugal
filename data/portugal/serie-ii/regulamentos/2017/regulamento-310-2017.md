@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -560,11 +562,11 @@ O presente Regulamento e Tabela de Taxas e Preços entra em vigor 15 dias após 
 
 Aprovado em reunião do Executivo de Junta de Freguesia do Areeiro pela Proposta n.º 90/2017, no dia 17 de abril de 2017.
 
-O Presidente da Junta de Freguesia do Areeiro, Fernando Manuel Moreno d'Eça Braamcamp.
+O Presidente da Junta de Freguesia do Areeiro, [nome].
 
 Aprovado em reunião de Assembleia de Freguesia do Areeiro pela Deliberação n.º 6/2017, no dia 27 de abril de 2017.
 
-A Presidente da Mesa da Assembleia de Freguesia do Areeiro, Ana Paula dos Santos Oliveira.
+A Presidente da Mesa da Assembleia de Freguesia do Areeiro, [nome].
 
 ## ANEXO I — [(ver documento original)](https://files.diariodarepublica.pt/2s/2017/06/111000000/1192211933.pdf)
 

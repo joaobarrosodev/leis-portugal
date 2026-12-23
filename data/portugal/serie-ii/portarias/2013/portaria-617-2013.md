@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 A Casa do Corpo Santo encontra-se integrada na antiga muralha trecentista de Setúbal, que constitui a parede nascente do edifício, adossada ao Palácio dos Cabedos, do qual chegou a fazer parte. Constitui um símbolo do importante papel político e social detido pela Confraria dos Navegantes e Pescadores de uma cidade cuja economia se baseava nas atividades marítimas, assumindo lugar fundamental na memória coletiva e identidade da comunidade setubalense, e albergando atualmente o Museu do Barroco, um núcleo do Museu de Setúbal.
 
-No interior do imóvel merecem realce o património azulejar e os tetos pintados setecentistas, o primeiro composto por painéis azuis e brancos do século XVIII, incluindo um conjunto assinado por P.M.P., famoso ceramista do "Ciclo dos Mestres", destacando-se entre os segundos o teto de madeira ricamente decorado da antecâmara, com uma composição geométrica enquadrando uma representação evocativa de São Pedro Gonçalves Telmo, padroeiro dos homens do mar, e a magnífica pintura de cariz barroco do teto da Sala do Despacho. A talha dourada que reveste na íntegra a pequena capela, incluindo relicários de busto do período de transição do estilo nacional para o joanino, constitui muito possivelmente um trabalho do mestre entalhador José Rodrigues Ramalho, artista que trabalhou na capela-mor e tribuna da Igreja de Santa Maria da Graça, fronteira à Casa do Corpo Santo, e na Igreja de São Julião.
+No interior do imóvel merecem realce o património azulejar e os tetos pintados setecentistas, o primeiro composto por painéis azuis e brancos do século XVIII, incluindo um conjunto assinado por P.M.P., famoso ceramista do "Ciclo dos Mestres", destacando-se entre os segundos o teto de madeira ricamente decorado da antecâmara, com uma composição geométrica enquadrando uma representação evocativa de São Pedro [nome], padroeiro dos homens do mar, e a magnífica pintura de cariz barroco do teto da Sala do Despacho. A talha dourada que reveste na íntegra a pequena capela, incluindo relicários de busto do período de transição do estilo nacional para o joanino, constitui muito possivelmente um trabalho do mestre entalhador [nome], artista que trabalhou na capela-mor e tribuna da Igreja de Santa Maria da Graça, fronteira à Casa do Corpo Santo, e na Igreja de São Julião.
 
 A classificação da Casa do Corpo Santo reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao interesse do bem como testemunho simbólico, ao seu interesse como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

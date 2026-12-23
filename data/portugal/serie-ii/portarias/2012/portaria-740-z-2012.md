@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 O Campus do Laboratório Nacional de Engenharia Civil (LNEC) inclui atualmente um conjunto de imóveis de variado interesse arquitectónico e cronologias distintas, mas funcional e formalmente homogéneo.
 
-Inaugurado em 1952, nele se destaca o edifício Calouste Gulbenkian, concluído na década seguinte e integrando-se de forma equilibrada no mesmo espaço do edifício sede, projetado em finais da década de 40 pelo arquiteto Porfírio Pardal Monteiro. O edifício Gulbenkian, de Januário Godinho e João Andersen, assume uma rentabilização moderna e racional dos espaços destinados a diversos domínios da investigação científica, onde a sobriedade formal se adequa perfeitamente com a função.
+Inaugurado em 1952, nele se destaca o edifício Calouste Gulbenkian, concluído na década seguinte e integrando-se de forma equilibrada no mesmo espaço do edifício sede, projetado em finais da década de 40 pelo arquiteto [nome]. O edifício Gulbenkian, de [nome], assume uma rentabilização moderna e racional dos espaços destinados a diversos domínios da investigação científica, onde a sobriedade formal se adequa perfeitamente com a função.
 
 O atual conjunto de construções distribui-se de forma equilibrada pelo terreno ajardinado segundo projeto modernista, com arruamentos que articulam com desenvoltura os vários serviços, resultando num programa global bem sucedido e cujos resultados práticos influenciaram largamente o progresso da engenharia civil a nível nacional.
 

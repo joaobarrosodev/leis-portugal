@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 1088/2002 (2.ª série)
 
-Edital n.º 1088/2002 (2.ª série). - José Guilherme Fernandes da Cunha-Vaz, professor catedrático da Faculdade de Medicina e presidente do conselho directivo da mesma Faculdade, faz saber que, pelo prazo de 10 dias a contar da data da publicação deste edital no Diário da República, está aberto concurso documental nos termos do artigo 13.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado, com alterações, pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, para provimento de um lugar de assistente estagiário da Faculdade de Medicina.
+Edital n.º 1088/2002 (2.ª série). - [nome], professor catedrático da Faculdade de Medicina e presidente do conselho directivo da mesma Faculdade, faz saber que, pelo prazo de 10 dias a contar da data da publicação deste edital no Diário da República, está aberto concurso documental nos termos do artigo 13.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado, com alterações, pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, para provimento de um lugar de assistente estagiário da Faculdade de Medicina.
 
 Serão admitidos ao concurso os licenciados em Medicina com a classificação mínima de Bom.
 

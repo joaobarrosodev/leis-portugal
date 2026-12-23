@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:177732025:por
 title: Despacho n.º 712/2022
 short_title: null
-summary: Nomeação da Prof.ª Doutora Helena Cristina de Matos Canhão no cargo de diretora da Faculdade de Ciências Médicas/NOVA
-  Medical School da Universidade Nova de Lisboa e despacho de delegação de competências
+summary: Nomeação da Prof.ª [nome] no cargo de diretora da Faculdade de Ciências Médicas/NOVA Medical School da Universidade
+  Nova de Lisboa e despacho de delegação de competências
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -33,7 +33,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:205694752:por#n-3'
     detail: c) [Despacho n.º 712/2022], de 4 de janeiro de 2022, publicado no Diário da República, 2.ª série, n.º 11, de 17
       de janeiro de 2022
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,11 +124,11 @@ validation:
 
 # Despacho n.º 712/2022
 
-Na sequência da eleição ocorrida em 14 de dezembro de 2021 e cujo resultado foi por mim homologado em 21 de dezembro de 2021, é conferida posse à Doutora Helena Cristina de Matos Canhão, Professora Catedrática, no cargo de Diretora da Faculdade de Ciências Médicas/NOVA Medical School para um mandato de quatro anos, com efeitos a partir de 1 de janeiro de 2022.
+Na sequência da eleição ocorrida em 14 de dezembro de 2021 e cujo resultado foi por mim homologado em 21 de dezembro de 2021, é conferida posse à Doutora [nome], Professora Catedrática, no cargo de Diretora da Faculdade de Ciências Médicas/NOVA Medical School para um mandato de quatro anos, com efeitos a partir de 1 de janeiro de 2022.
 
 Ao abrigo do disposto no n.º 4 do artigo 92.º do Regime Jurídico das Instituições de Ensino Superior, aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, no n.º 1 do artigo 22.º dos Estatutos da Universidade Nova de Lisboa, homologados pelo [Despacho Normativo n.º 3/2020](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/3-2020-128951222), de 22 de janeiro, publicado no Diário da República, 2.ª série, n.º 26, de 6 de fevereiro e na alínea a) do n.º 2 do artigo 34.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na sua redação atual, conjugados com o disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro Lisboa, 14 de julho de 2021;
 
-1 - Delego, com a faculdade de subdelegar, na Diretora da Faculdade de Ciências Médicas/NOVA Medical School, em concreto na Professora Doutora Helena Cristina de Matos Canhão, as seguintes competências:
+1 - Delego, com a faculdade de subdelegar, na Diretora da Faculdade de Ciências Médicas/NOVA Medical School, em concreto na Professora [nome], as seguintes competências:
 
 1.1 - Dar posse aos membros dos conselhos de Faculdade, de Instituto ou de Escola, dos conselhos científicos e dos conselhos pedagógicos;
 
@@ -158,7 +160,7 @@ Ao abrigo do disposto no n.º 4 do artigo 92.º do Regime Jurídico das Institui
 
 2 - Delego ainda, nos termos da alínea a) do n.º 1 do artigo 10.º do [Decreto-Lei n.º 239/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2007-639289), de 19 de junho, a presidência dos júris das provas de agregação, com a possibilidade de subdelegação;
 
-3 - Deliberou ainda o Conselho de Gestão da Universidade Nova de Lisboa, delegar com a faculdade de subdelegar, na Diretora da Faculdade de Ciências Médicas/NOVA Medical School, em concreto na Professora Doutora Helena Cristina de Matos Canhão, as seguintes competências:
+3 - Deliberou ainda o Conselho de Gestão da Universidade Nova de Lisboa, delegar com a faculdade de subdelegar, na Diretora da Faculdade de Ciências Médicas/NOVA Medical School, em concreto na Professora [nome], as seguintes competências:
 
 3.1 - Praticar todos os atos administrativos inerentes aos procedimentos de recrutamento de pessoal não docente e não investigador, qualquer que seja a sua modalidade, após a autorização de abertura do procedimento pelo Reitor, incluindo a representação da Universidade na outorga dos respetivos contratos;
 

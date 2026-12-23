@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Regulamento n.º 526/2025
 
-Regulamento de Utilização do Sistema Público de Bicicletas Partilhadas em Viseu Dão Lafões
+Regulamento de Utilização do Sistema Público de Bicicletas Partilhadas em Viseu [nome]
 
 Nota justificativa
 
@@ -264,7 +266,7 @@ c) Termo de responsabilidade assinado pelos pais, encarregados de educação ou 
 
 4 - No caso de desatualização ou alteração dos dados de registo, estes devem ser comunicados ao Município, através de um dos balcões de atendimento disponibilizados ou da aplicação móvel.
 
-5 - No caso de roubo ou perda do cartão, o Utilizador deve comunicar tal facto, de imediato, presencialmente, num dos balcões de atendimento disponibilizados ou por correio eletrónico, através do endereço bora@cimvdl.pt, para que se proceda à respetiva anulação.
+5 - No caso de roubo ou perda do cartão, o Utilizador deve comunicar tal facto, de imediato, presencialmente, num dos balcões de atendimento disponibilizados ou por correio eletrónico, através do endereço [número], para que se proceda à respetiva anulação.
 
 ###### Artigo 12.º — Proibições
 
@@ -352,9 +354,9 @@ A responsabilidade contraordenacional não exclui a responsabilidade civil e cri
 
 3 - Todos os Utilizadores têm direito de acesso, retificação, cancelamento e oposição ao tratamento dos seus dados e caso o desejem podem, a qualquer momento, deixar de fazer parte da base de dados, podendo exercer esse direito através dos seguintes meios:
 
-a) E-mail: bora@cimvdl.pt
+a) E-mail: [número]
 
-b) Via postal: CIM Viseu Dão Lafões, Rua Dr. Ricardo Mota, 16, 3460-613 Tondela.
+b) Via postal: CIM Viseu Dão Lafões, Rua [morada], [morada] Tondela.
 
 ###### Artigo 18.º — Dúvidas e Omissões
 

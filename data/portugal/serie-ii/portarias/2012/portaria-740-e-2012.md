@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2213933:por
 title: Portaria n.º 740-E/2012
 short_title: null
-summary: Classifica como monumento de interesse público o Paço do Bispo, no Terreiro do Paço, Vila Viçosa, freguesia da Conceição,
+summary: Classifica como monumento de interesse público o [nome], no Terreiro do Paço, Vila Viçosa, freguesia da Conceição,
   concelho de Vila Viçosa, distrito de Évora
 jurisdiction: portugal
 territory: null
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,13 +101,13 @@ validation:
 
 # Portaria n.º 740-E/2012
 
-O Paço do Bispo foi edificado cerca de 1542 por D. Joana de Mendonça, duquesa de Bragança, servindo inicialmente como habitação particular. Quando em 1743 D. João V destinou o paço a residência dos deões da Colegiada de São Jerónimo, o edifício foi alterado, numa obra que lhe acrescentou um novo espaço numa das extremidades.
+O [nome] foi edificado cerca de 1542 por [nome], duquesa de Bragança, servindo inicialmente como habitação particular. Quando em 1743 [nome] V destinou o paço a residência dos deões da Colegiada de São Jerónimo, o edifício foi alterado, numa obra que lhe acrescentou um novo espaço numa das extremidades.
 
 O modelo estrutural primitivo é uma habitação de cariz senhorial de planta retangular, cuja fachada é marcada pela disposição simétrica das janelas, de diferentes tipologias aplicadas consoante o piso. As fachadas laterais acompanham o mesmo ritmo da fachada principal. A fachada posterior possui uma arcada, no piso térreo, e uma galeria superior de dez tramos.
 
-A disposição do espaço interior corresponde à disposição exterior. O andar nobre divide-se por diversas salas, com tetos em estuque moldado, que apresentam vestígios de pinturas de brutesco executadas pelo pintor Tomás Luís cerca de 1602.
+A disposição do espaço interior corresponde à disposição exterior. O andar nobre divide-se por diversas salas, com tetos em estuque moldado, que apresentam vestígios de pinturas de brutesco executadas pelo pintor [nome] cerca de 1602.
 
-A classificação do Paço do Bispo reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o interesse do bem como testemunho simbólico; o valor estético e técnico do bem; a conceção arquitetónica e urbanística.
+A classificação do [nome] reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o interesse do bem como testemunho simbólico; o valor estético e técnico do bem; a conceção arquitetónica e urbanística.
 
 A zona especial de proteção do bem imóvel agora classificado é fixada por portaria, nos termos do disposto no artigo 43.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro.
 
@@ -117,7 +119,7 @@ Sob proposta dos serviços competentes, ao abrigo do disposto nos artigos 15.º,
 
 ###### Artigo único — Classificação
 
-É classificado como monumento de interesse público o Paço do Bispo, no Terreiro do Paço, Vila Viçosa, freguesia da Conceição, concelho de Vila Viçosa, distrito de Évora, conforme planta constante do anexo à presente portaria e que dela faz parte integrante.
+É classificado como monumento de interesse público o [nome], no Terreiro do Paço, Vila Viçosa, freguesia da Conceição, concelho de Vila Viçosa, distrito de Évora, conforme planta constante do anexo à presente portaria e que dela faz parte integrante.
 
 20 de novembro de 2012. - O Secretário de Estado da Cultura, Jorge Barreto Xavier.
 

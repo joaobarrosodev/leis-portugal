@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 3 de 06.01.2009, o despacho (extracto) n.º 374/2009 e declaração de rectificação n.º 150/2009, publicada no Diário da República, 2.ª série, n.º 14, de 21.01.2009, de novo se publica:
 
-Por despacho do Presidente do Instituto Politécnico de Lisboa, de 12.12.2008 foi autorizado o contrato de trabalho em funções públicas por tempo indeterminado, por força do disposto da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, precedido de concurso, com Maria da Conceição Lima Alves Costa, como Técnica Principal, para o Instituto Politécnico de Lisboa, com efeitos a partir de 01.01.2009, auferindo a remuneração mensal ilíquida de acordo com o sistema remuneratório em vigor. (Não carece de Fiscalização Prévia).
+Por despacho do Presidente do Instituto Politécnico de Lisboa, de 12.12.2008 foi autorizado o contrato de trabalho em funções públicas por tempo indeterminado, por força do disposto da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, precedido de concurso, com [nome], como Técnica Principal, para o Instituto Politécnico de Lisboa, com efeitos a partir de 01.01.2009, auferindo a remuneração mensal ilíquida de acordo com o sistema remuneratório em vigor. (Não carece de Fiscalização Prévia).
 
 29 de Janeiro de 2009. - O Administrador, António José Carvalho Marques.

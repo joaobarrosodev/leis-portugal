@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Considerando que a Lei Geral do Trabalho em Funções Públicas, aprovada pela [
 
 Considerando que o Município de Póvoa de Varzim, empenhado na maior eficácia e eficiência dos serviços municipais, entende que a matéria da organização e duração do tempo de trabalho é merecedora do concreto ajustamento à realidade e especificidades do Município, justificando a celebração de Acordo que introduza o necessário ajustamento dos períodos de duração, semanal e diária de trabalho, às concretas necessidades e exigências dos serviços municipais, proporcionando, em simultâneo, melhores condições de trabalho e de conciliação entre a vida profissional e pessoal dos seus trabalhadores, elevando, desse modo, níveis de motivação e produtividade;
 
-É estabelecido, neste contexto, o seguinte Acordo Coletivo de Empregador Público, entre o Município da Póvoa de Varzim, neste ato representado pelo Presidente da Câmara Municipal, Aires Henrique do Couto Pereira e o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, neste ato representado por Manuel da Silva Braga, membro do Secretariado Nacional, e Fernando Gonçalves Fraga, Vice-Secretário Geral, na qualidade de mandatários, conforme credenciais passadas nesta data.
+É estabelecido, neste contexto, o seguinte Acordo Coletivo de Empregador Público, entre o Município da Póvoa de Varzim, neste ato representado pelo Presidente da Câmara Municipal, Aires Henrique do Couto Pereira e o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, neste ato representado por [nome], membro do Secretariado Nacional, e [nome], Vice-Secretário Geral, na qualidade de mandatários, conforme credenciais passadas nesta data.
 
 ### CAPÍTULO I — Âmbito e Vigência
 
@@ -347,7 +349,7 @@ Pela Associação Sindical:
 
 SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Manuel da Silva Braga, membro do Secretariado Nacional, e Fernando Gonçalves Fraga, Vice-Secretário-Geral, na qualidade de mandatários.
+[nome], membro do Secretariado Nacional, e [nome], Vice-Secretário-Geral, na qualidade de mandatários.
 
 Depositado em 30 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 485/ 2015, a fls. 1, do Livro n.º 2.
 

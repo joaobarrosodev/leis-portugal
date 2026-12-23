@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 624/2006. - Por deliberação do conselho de administração do Centro Hospitalar do Médio Tejo, E. P. E., de 19 de Abril de 2006:
 
-Carlos Luís Adão de Castro Lousada e José Augusto da Silva Vieira, assistentes graduados de pneumologia - nomeados, mediante concurso interno de acesso condicionado, chefes de serviço de pneumologia do Centro Hospitalar do Médio Tejo, E. P. E. (quadro residual de pessoal das unidades hospitalares de Abrantes e Torres Novas, respectivamente). (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], assistentes graduados de pneumologia - nomeados, mediante concurso interno de acesso condicionado, chefes de serviço de pneumologia do Centro Hospitalar do Médio Tejo, E. P. E. (quadro residual de pessoal das unidades hospitalares de Abrantes e Torres Novas, respectivamente). (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 27 de Abril de 2006. - O Vogal do Conselho de Administração, João M. R. Vaz Rico.

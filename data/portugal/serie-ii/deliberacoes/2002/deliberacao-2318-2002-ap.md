@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2318/2002 - AP. - Por deliberação do conselho de administração deste Centro de 30 de Outubro de 2002:
 
-Maria da Conceição Jacinto Martins - nomeada definitivamente, por conveniência de serviço, com efeitos a partir de 15 de Novembro de 2002, assistente de anestesiologia da carreira médica hospitalar do quadro deste Centro, em regime de dedicação exclusiva de quarenta e duas horas semanais, mediante prévia aprovação em concurso. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada definitivamente, por conveniência de serviço, com efeitos a partir de 15 de Novembro de 2002, assistente de anestesiologia da carreira médica hospitalar do quadro deste Centro, em regime de dedicação exclusiva de quarenta e duas horas semanais, mediante prévia aprovação em concurso. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 4 de Novembro de 2002. - O Administrador Hospitalar, Carlos Gante.

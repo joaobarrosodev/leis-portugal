@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ validation:
 
 # Deliberação n.º 156/2006 - AP
 
-Deliberação n.º 156/2006 - AP. - Por deliberação do conselho de administração do Hospital de Nossa Senhora da Ajuda - Espinho de 29 de Novembro de 2005, foram designadas para o exercício de funções de secretariado do conselho de administração, nos termos dos n.os 1 e 2 do artigo 35.º do [Decreto-Lei n.º 248/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1985-183426), de 15 de Julho, auferindo a gratificação mensal constante do n.º 4 do artigo 11.º do [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, na redacção introduzida pelo artigo 6.º do [Decreto-Lei n.º 393/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-1990-565270), de 11 de Dezembro, a assistente administrativa especialista Maria Antónia da Costa Vieira e a assistente administrativa principal Gabriela Maria Ferreira Peixoto, com efeitos a 1 de Dezembro de 2005.
+Deliberação n.º 156/2006 - AP. - Por deliberação do conselho de administração do Hospital de Nossa Senhora da Ajuda - Espinho de 29 de Novembro de 2005, foram designadas para o exercício de funções de secretariado do conselho de administração, nos termos dos n.os 1 e 2 do artigo 35.º do [Decreto-Lei n.º 248/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1985-183426), de 15 de Julho, auferindo a gratificação mensal constante do n.º 4 do artigo 11.º do [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, na redacção introduzida pelo artigo 6.º do [Decreto-Lei n.º 393/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-1990-565270), de 11 de Dezembro, a assistente administrativa especialista [nome] e a assistente administrativa principal [nome], com efeitos a 1 de Dezembro de 2005.
 
 5 de Dezembro de 2005. - O Vogal Executivo, Nuno Lopes.

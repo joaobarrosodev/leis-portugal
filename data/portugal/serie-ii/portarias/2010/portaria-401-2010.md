@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:3339209:por
 title: Portaria n.º 401/2010
 short_title: null
-summary: Classifica o Edifício Pedro Álvares Cabral, actual Museu do Oriente, sito na Avenida de Brasília, Doca de Alcântara
-  Norte, freguesia dos Prazeres, concelho e distrito de Lisboa, como monumento de interesse público e fixa a respectiva zona
-  especial de protecção
+summary: Classifica o Edifício Pedro Álvares Cabral, actual Museu do Oriente, sito na Avenida de Brasília, Doca de [nome],
+  freguesia dos Prazeres, concelho e distrito de Lisboa, como monumento de interesse público e fixa a respectiva zona especial
+  de protecção
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ validation:
 
 Na linha programática de Duarte Pacheco, com o seu Plano de Urbanização de Lisboa, a Administração do Porto de Lisboa começa a intervir racionalmente na nova frente portuária do rio Tejo.
 
-A todo este novo cenário ribeirinho não seria estranho também o impulso dado e o papel que o País desempenhou (ou foi naturalmente obrigado a desempenhar) como porto de abrigo e entreposto de reabastecimentos para refugiados, beligerantes e «neutrais», a partir de meados da década de 30. Nesse sentido, e numa perspectiva de um modernismo «monumental» e funcionalista, inicia-se nos finais dos anos 30 a construção dos armazéns frigoríficos de Alcântara, projecto do arquitecto João Simões, antecedidos e prosseguidos por outras facilidades portuárias do arquitecto Jorge Segurado e outros, e, durante a primeira metade dos anos 40, as carismáticas Gares Marítimas, primeiro de Alcântara, depois da Rocha do Conde de Óbidos, ambas de Porfírio Pardal Monteiro, tudo isto de acordo com o seu projecto de urbanização do Porto de Lisboa-doca de Alcântara, de 1936.
+A todo este novo cenário ribeirinho não seria estranho também o impulso dado e o papel que o País desempenhou (ou foi naturalmente obrigado a desempenhar) como porto de abrigo e entreposto de reabastecimentos para refugiados, beligerantes e «neutrais», a partir de meados da década de 30. Nesse sentido, e numa perspectiva de um modernismo «monumental» e funcionalista, inicia-se nos finais dos anos 30 a construção dos armazéns frigoríficos de Alcântara, projecto do arquitecto [nome], antecedidos e prosseguidos por outras facilidades portuárias do arquitecto [nome] e outros, e, durante a primeira metade dos anos 40, as carismáticas Gares Marítimas, primeiro de Alcântara, depois da [nome], ambas de [nome], tudo isto de acordo com o seu projecto de urbanização do Porto de Lisboa-doca de Alcântara, de 1936.
 
 Construído para funcionar como armazém frigorífico para conservação de bacalhau seco e frutas frescas, a sua estrutura funcional compreendia: câmaras frigoríficas diferenciadas (bacalhau e frutas) - 8 antecâmaras e 50 câmaras frigoríficas; zonas para recepção, preparação e expedição (piso térreo) e distintos armazéns para as embalagens usadas (no piso situado sob a laje da cobertura); dois núcleos de acessos verticais situados em extremos opostos do volume (com escada e ascensores); casa das máquinas e um ginásio, no piso superior, com ringues de patinagem, balneário e terraço para jogos. Toda a construção do edifício, nomeadamente a distribuição e o dimensionamento do sistema de lajes, pilares e vigas de betão armado que constituem a estrutura portante do edifício foram concebidos tendo em conta o peso excepcional dos produtos a armazenar.
 
 O «Museu do Oriente», obra nova e reinterpretação da obra antiga, adquire novo simbolismo enquanto equipamento cultural capaz de reintegrar a ordem social e económica contemporânea, ou seja, reintegrar de forma criativa e inspiradora um edifício abandonado na história da cidade. O Museu, testemunho das relações históricas entre Portugal e o Oriente, alberga colecções de interesse nacional e internacional, com uma temática comum: o Oriente, nas suas vertentes histórica, social, etnológica, antropológica, arqueológica e artística. Tendo como critério estrutural o interesse estratégico nacional do próprio Museu na preservação das relações culturais entre Portugal e os países do Oriente e do Extremo Oriente.
 
-A classificação do edifício dos antigos Armazéns Frigoríficos de Alcântara, actual Museu do Oriente, é o reconhecimento legal da capacidade que o edifício adquiriu de se (re)inserir no tecido urbano (de Lisboa) e cultural de Portugal. Considerando, assim, que a «monumentalização cultural» deste edifício poderá iniciar o descongelamento funcional da parte da cidade em que o edifício se encontra implantado. A sua relevância para compreensão do património arquitectónico do século xx português justifica a sua classificação como monumento de interesse público (MIP).
+A classificação do edifício dos antigos Armazéns Frigoríficos [nome], actual Museu do Oriente, é o reconhecimento legal da capacidade que o edifício adquiriu de se (re)inserir no tecido urbano (de Lisboa) e cultural de Portugal. Considerando, assim, que a «monumentalização cultural» deste edifício poderá iniciar o descongelamento funcional da parte da cidade em que o edifício se encontra implantado. A sua relevância para compreensão do património arquitectónico do século xx português justifica a sua classificação como monumento de interesse público (MIP).
 
 Foram cumpridos os procedimentos de audição de todos os interessados previstos no artigo 27.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, bem como nos artigos 100.º e seguintes do Código do Procedimento Administrativo:
 
@@ -112,7 +114,7 @@ Ao abrigo do disposto no n.º 5 do artigo 15.º, no artigo 18.º, no n.º 2 do a
 
 ###### Artigo 1.º
 
-É classificado como monumento de interesse público (MIP) o Edifício Pedro Álvares Cabral, antigos armazéns frigoríficos do bacalhau, actual Museu do Oriente, na Avenida de Brasília, Doca de Alcântara Norte, freguesia dos Prazeres, concelho e distrito de Lisboa.
+É classificado como monumento de interesse público (MIP) o Edifício Pedro Álvares Cabral, antigos armazéns frigoríficos do bacalhau, actual Museu do Oriente, na Avenida de Brasília, Doca de [nome], freguesia dos Prazeres, concelho e distrito de Lisboa.
 
 ###### Artigo 2.º
 

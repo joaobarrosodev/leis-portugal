@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ validation:
 
 O Conselho de Gestão, em reunião de 27 de Outubro de 2009, deliberou:
 
-a) Delegar nos Vice-Reitores, Doutores Rui Manuel Costa Vieira Castro, Maria Margarida Santos Proença Almeida, José Fernando Gomes Mendes e Graciete Tavares Dias, a competência para autorizar a realização de despesas com a aquisição de bens móveis e com a aquisição de serviços, excluindo a aquisição de serviços a pessoas singulares, no âmbito dos respectivos pelouros, de valor inferior a (euro) 75.000,00, sempre que cumpridas as disposições legais a que se refere a alínea a) do n.º 1 do artigo 16.º e a alínea a) do n.º 1 do artigo 20.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, com as alterações introduzidas pelo [Decreto-Lei n.º 278/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), de 2 de Outubro, desde que cabimentadas por centros de custos próprios;
+a) Delegar nos Vice-Reitores, Doutores [nome], [nome], [nome], a competência para autorizar a realização de despesas com a aquisição de bens móveis e com a aquisição de serviços, excluindo a aquisição de serviços a pessoas singulares, no âmbito dos respectivos pelouros, de valor inferior a (euro) 75.000,00, sempre que cumpridas as disposições legais a que se refere a alínea a) do n.º 1 do artigo 16.º e a alínea a) do n.º 1 do artigo 20.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, com as alterações introduzidas pelo [Decreto-Lei n.º 278/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), de 2 de Outubro, desde que cabimentadas por centros de custos próprios;
 
-b) Delegar nos Pró-Reitores, Doutores Vasco Manuel Pinto Teixeira, Felisbela Maria Carvalho Lopes e Paula Cristina Marques Martins, a competência para autorizar a realização de despesas com a aquisição de bens móveis e com a aquisição de serviços, excluindo a aquisição de serviços a pessoas singulares, no âmbito dos respectivos pelouros, até ao limite de (euro) 50.000,00, sempre que cumpridas as disposições legais a que se refere a alínea a) do n.º 1 do artigo 16.º e a alínea a) do n.º 1 do artigo 20.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, com as alterações introduzidas pelo [Decreto-Lei n.º 278/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), de 2 de Outubro, desde que cabimentadas por centros de custos próprios.
+b) Delegar nos Pró-Reitores, Doutores [nome], [nome], a competência para autorizar a realização de despesas com a aquisição de bens móveis e com a aquisição de serviços, excluindo a aquisição de serviços a pessoas singulares, no âmbito dos respectivos pelouros, até ao limite de (euro) 50.000,00, sempre que cumpridas as disposições legais a que se refere a alínea a) do n.º 1 do artigo 16.º e a alínea a) do n.º 1 do artigo 20.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, com as alterações introduzidas pelo [Decreto-Lei n.º 278/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), de 2 de Outubro, desde que cabimentadas por centros de custos próprios.
 
 2 - As presentes delegações de competências produzem efeitos a partir da data da sua publicação no Diário da República, considerando-se ratificados os actos entretanto praticados nas matérias ora delegadas.
 

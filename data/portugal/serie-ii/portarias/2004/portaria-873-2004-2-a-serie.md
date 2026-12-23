@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,32 +96,32 @@ Portaria n.º 873/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Força 
 
 RHL-OFI:
 
-ASPOFG RHL-OFI 132685-G, Ricardo Filipe Farto Barata Moreira, CFMTFA.
+[nome] [número], [nome], CFMTFA.
 
-ASPOFG RHL-OFI 132671-G, Ricardo Jorge Oliveira Torres Simões, HFA.
+[nome] [número], [nome], HFA.
 
-ASPOFG RHL-OFI 132672-E, Bruno César Diogo Martins Afonso, DI.
+[nome] [número], [nome], DI.
 
-ASPOFG RHL-OFI 132527-C, Hugo André Teixeira de Sousa Coimbra, DINST.
+[nome] [número], [nome], DINST.
 
-ASPOFG RHL-OFI 132669-E, Ana Cristina Fernandes Gomes Custódio, BA 11.
+[nome] [número], [nome], BA 11.
 
-ASPOFG RHL-OFI 132676-H, Luís Miguel Rodrigues Genebra, DINST.
+[nome] [número], [nome], DINST.
 
-ASPOFG RHL-OFI 132678-D, Cláudia Cristina Pires Martins, BA 1.
+[nome] [número], [nome], BA 1.
 
-ASPOFG RHL-OFI 132677-F, Inês Filipa Figueiredo de Almeida, BA 5.
+[nome] [número], [nome], BA 5.
 
-ASPOFG RHL-OFI 132679-B, Pedro Luís Ferreira Martins, AM 1.
+[nome] [número], [nome], AM 1.
 
-ASPOFG RHL-OFI 132670-J, Pedro Miguel Mendes Pires, DI.
+[nome] [número], [nome], DI.
 
-ASPOFG RHL-OFI 132687-C, Júlia Carvalho de Sousa Pinto, BA 4.
+[nome] [número], [nome], BA 4.
 
-ASPOFG RHL-OFI 132673-C, Eunice Marques da Rocha Barreto, CFMTFA.
+[nome] [número], [nome], CFMTFA.
 
-ASPOFG RHL-OFI 132674-A, Ana Rita da Silva Vidal Nunes Barqueiro, BA 11.
+[nome] [número], [nome], BA 11.
 
 Contam a antiguidade e os efeitos administrativos desde 21 de Fevereiro de 2004.
 
-16 de Julho de 2004. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal da Força Aérea, João Manuel Mendes de Oliveira, TGEN/PILAV.
+16 de Julho de 2004. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal da Força Aérea, [nome], TGEN/PILAV.

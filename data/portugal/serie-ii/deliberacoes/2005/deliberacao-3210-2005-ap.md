@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3210/2005 - AP. - Por deliberação do conselho de administração deste Hospital de 12 de Julho de 2005:
 
-Maria Helena da Costa Alçada - nomeada definitivamente, precedida de concurso interno geral de acesso, técnica superior de serviço social principal, com efeitos a 1 de Agosto de 2005, ficando exonerada do lugar que ocupa à data da nova aceitação. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada definitivamente, precedida de concurso interno geral de acesso, técnica superior de serviço social principal, com efeitos a 1 de Agosto de 2005, ficando exonerada do lugar que ocupa à data da nova aceitação. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 29 de Agosto de 2005. - A Vogal Executiva, Ana Lúcia Castro.

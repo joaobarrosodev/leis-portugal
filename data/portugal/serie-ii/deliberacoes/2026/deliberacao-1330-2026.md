@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,29 +103,13 @@ Considerando:
 
 2 - A publicação da [Portaria n.º 230/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), de 26 de maio, que aprova os Estatutos do IEFP, I. P., os quais estabelecem a organização interna dos serviços centrais e dos serviços desconcentrados e operam transformações significativas com vista a racionalizar os recursos e a garantir ganhos de eficácia e eficiência nos diversos níveis de intervenção. Assim, ao abrigo dos artigos 2.º e 3.º dos Estatutos do Instituto do Emprego e Formação Profissional, I. P., aprovados pela [Portaria n.º 230/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), de 26 de maio, o Conselho Diretivo delibera designar, para o Departamento de Planeamento e Inovação, em regime de substituição e até à conclusão dos respetivos procedimentos concursais para recrutamento e provimento, sem prejuízo do direito de opção pelo vencimento ou retribuição base da função, cargo ou categoria de origem, conforme previsto no artigo 31.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, o seguinte trabalhador, que detém a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo:
 
-O licenciado, Pedro Simões da Costa Alves, no cargo de Coordenador de Núcleo do Núcleo de Inovação e Experiência, na dependência hierárquica do Departamento de Planeamento e Inovação.
+O licenciado, [nome], no cargo de Coordenador de Núcleo do Núcleo de Inovação e Experiência, na dependência hierárquica do Departamento de Planeamento e Inovação.
 
 A presente deliberação produz efeitos a 1 de novembro de 2026.
 
 Nota curricular
 
-Pedro Simões da Costa Alves
-
-Nascido em [data].
-
-Licenciado em Política Social pelo Instituto Superior de Ciências Sociais e Políticas, com pós-graduação em Service Design pela Faculdade de Ciências Humanas da Universidade Católica Portuguesa (2021).
-
-Detém certificação profissional de Scrum Master e de auditor de acessibilidade web, nível ouro, atribuída pela Agência para a Reforma Tecnológica do Estado, exercendo atividade de auditor de acessibilidade digital.
-
-Integra o Instituto do Emprego e da Formação Profissional, I. P., desde janeiro de 2024, onde exerceu funções na equipa de Atendimento Omnicanal e Centrado nas Pessoas. Exerceu o cargo de Coordenador do Núcleo de Experiência e Participação, com foco na melhoria da experiência de cidadãos e entidades, recorrendo à investigação com utilizadores, à definição de estratégia de produto e a metodologias ágeis.
-
-Entre 2023 e 2024, exerceu as funções de User Experience Research Lead na Agência para a Reforma Tecnológica do Estado. Foi Senior User Experience Researcher na Estrutura de Missão Portugal Digital, entre 2021 e 2023.
-
-Exerceu anteriormente atividade profissional no Instituto de Informática, I. P., no âmbito da modernização dos serviços digitais do Ministério do Trabalho, Solidariedade e Segurança Social.
-
-Possui experiência profissional no setor privado.
-
-Foi User Experience Researcher na OutSystems, onde planeou e conduziu investigação com utilizadores na região EMEA e nos EUA. Foi Senior User Experience Researcher na Tangível.
+[…]
 
 2026-11-18. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

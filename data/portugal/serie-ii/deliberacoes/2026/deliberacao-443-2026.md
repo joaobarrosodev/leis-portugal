@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,7 +158,7 @@ Em virtude da designação dos novos elementos do Conselho Diretivo da Comissão
 
 Assim, ao abrigo do disposto no n.º 2 do artigo 9.º da Lei Orgânica, no artigo 44.º do Código do Procedimento Administrativo, no n.º 1 do artigo 109.º do Código dos Contratos Públicos (aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua redação atual), e no artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho (regime de realização de despesas públicas, repristinado pela [Resolução da Assembleia da República n.º 86/2011](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/86-2011-276851), de 11 de abril), tendo presente as competências do conselho diretivo, estabelecidas no n.º 1 do artigo 9.º da Lei Orgânica e as áreas funcionais e competências orgânicas dos serviços consagradas nos Estatutos da Comissão de Coordenação e Desenvolvimento Regional do Norte, I. P. (aprovados em anexo à Portaria n.º 407/2023, de 5 de dezembro), o Conselho Diretivo delibera a seguinte distribuição de áreas funcionais e delegação de competências nos seus membros, com faculdade de subdelegação, observados os limites legalmente aplicáveis:
 
-1 - Presidente do Conselho Diretivo Álvaro Manuel Reis Santos
+1 - Presidente do Conselho Diretivo [nome]
 
 1.1 - Áreas funcionais adstritas:
 
@@ -212,11 +214,11 @@ c) Promover a articulação e coordenação entre as entidades das administraç�
 
 1.2.6 - Autorizar as deslocações em serviço ao estrangeiro.
 
-2 - Vice-Presidente Ricardo Jorge e Silva Bento
+2 - Vice-Presidente [nome]
 
 2.1 - Substituto legal:
 
-Nos termos do n.º 9 do artigo 13.º da Lei Orgânica das CCDR, I. P., o Vice-Presidente Ricardo Jorge e Silva Bento foi designado pelo Presidente para o substituir nas suas faltas e impedimentos.
+Nos termos do n.º 9 do artigo 13.º da Lei Orgânica das CCDR, I. P., o Vice-Presidente [nome] foi designado pelo Presidente para o substituir nas suas faltas e impedimentos.
 
 2.2 - Áreas funcionais adstritas:
 
@@ -264,9 +266,9 @@ b) Coordenação da Gestão do Programa Regional de Ordenamento do Território d
 
 2.4 - Suplência:
 
-Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, o Vice-Presidente Ricardo Jorge e Silva Bento é substituído, nas suas faltas e impedimentos, pelo Vice-Presidente Pedro Daniel Machado Gomes.
+Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, o Vice-Presidente [nome] é substituído, nas suas faltas e impedimentos, pelo Vice-Presidente [nome].
 
-3 - Vice-Presidente Pedro Daniel Machado Gomes
+3 - Vice-Presidente [nome]
 
 3.1 - Áreas funcionais adstritas:
 
@@ -394,9 +396,9 @@ e) Determinar as medidas necessárias para a reposição da legalidade quando, p
 
 3.3 - Suplência:
 
-Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, o Vice-Presidente Pedro Daniel Machado Gomes é substituído, nas suas faltas e impedimentos, pelo Vice-Presidente Ricardo Jorge e Silva Bento.
+Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, o Vice-Presidente [nome] é substituído, nas suas faltas e impedimentos, pelo Vice-Presidente [nome].
 
-4 - Vice-Presidente Paulo Fernando de Sousa Ramalho
+4 - Vice-Presidente [nome]
 
 4.1 - Áreas funcionais adstritas:
 
@@ -424,7 +426,7 @@ d) Serviços Sub-regionais integrados na Unidade de Coordenação Territorial, n
 
 4.3.1 - Praticar todos os atos no domínio das seguintes temáticas, no âmbito dos correspondentes regimes jurídicos aplicáveis:
 
-a) Sistema Importante do Património Agrícola Mundial - Património Alimentar do Barroso (SIPAM);
+a) Sistema Importante do Património Agrícola Mundial - Património Alimentar [nome] (SIPAM);
 
 b) Sistema Nacional de Gestão Integrada de Fogos Rurais.
 
@@ -434,9 +436,9 @@ Compete ao Vice-Presidente representar a CCDR Norte, I. P. no âmbito dos proces
 
 4.5 - Suplência:
 
-Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, o Vice-Presidente Paulo Fernando de Sousa Ramalho é substituído, nas suas faltas e impedimentos, pelo Vice-Presidente Jorge Manuel Salgueiro Mendes.
+Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, o Vice-Presidente [nome] é substituído, nas suas faltas e impedimentos, pelo Vice-Presidente [nome].
 
-5 - Vice-Presidente Jorge Manuel Salgueiro Mendes
+5 - Vice-Presidente [nome]
 
 5.1 - Áreas funcionais adstritas:
 
@@ -452,9 +454,9 @@ Compete ao Vice-Presidente representar a CCDR Norte, I. P. no âmbito dos proces
 
 5.4 - Suplência:
 
-Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, o Vice-Presidente Jorge Manuel Salgueiro Mendes é substituído, nas suas faltas e impedimentos, pelo Vice-Presidente Paulo Fernando de Sousa Ramalho.
+Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, o Vice-Presidente [nome] é substituído, nas suas faltas e impedimentos, pelo Vice-Presidente [nome].
 
-6 - Vice-Presidente Teresa Gabriela Marques Leite
+6 - Vice-Presidente [nome]
 
 6.1 - Áreas funcionais adstritas:
 
@@ -488,9 +490,9 @@ Conselho Diretivo, incluindo a outorga de contratos, protocolos ou outros instru
 
 6.5 - Suplência:
 
-Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, a Vice-Presidente Teresa Gabriela Marques Leite é substituída, nas suas faltas e impedimentos, pelo Vice-Presidente Ricardo Jorge e Silva Bento.
+Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, a Vice-Presidente [nome] é substituída, nas suas faltas e impedimentos, pelo Vice-Presidente [nome].
 
-7 - Vice-Presidente Rui Manuel Oliveira Costa
+7 - Vice-Presidente [nome]
 
 7.1 - Áreas funcionais adstritas:
 
@@ -516,9 +518,9 @@ Compete ao Vice-Presidente representar a CCDR Norte, I. P. no âmbito dos proces
 
 7.5 - Suplência:
 
-Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, o Vice-Presidente Rui Manuel Oliveira Costa é substituído, nas suas faltas e impedimentos, pela Vice-Presidente Maria José da Silva Fernandes.
+Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, o Vice-Presidente [nome] é substituído, nas suas faltas e impedimentos, pela Vice-Presidente [nome].
 
-8 - Vice-Presidente Maria José da Silva Fernandes
+8 - Vice-Presidente [nome]
 
 8.1 - Áreas funcionais adstritas:
 
@@ -534,7 +536,7 @@ Compete à Vice-Presidente representar a CCDR Norte, I. P. no âmbito dos proces
 
 8.4 - Suplência:
 
-Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, a Vice-Presidente Maria José da Silva Fernandes é substituída, nas suas faltas e impedimentos, pelo Vice-Presidente Rui Manuel Oliveira Costa.
+Nos termos do disposto no n.º 1 do artigo 42.º do Código do Procedimento Administrativo, a Vice-Presidente [nome] é substituída, nas suas faltas e impedimentos, pelo Vice-Presidente [nome].
 
 Mais foi deliberado pelo Conselho Diretivo:
 
@@ -570,7 +572,7 @@ e) Atos suscetíveis de gerar risco jurídico ou escrutínio externo, designadam
 
 12 - A presente deliberação produz efeitos a 27 de fevereiro de 2026, no caso do Presidente, e a 2 de março de 2026, no caso dos Vice-Presidentes, sendo ratificados, nos termos do artigo 164.º do Código de Procedimento Administrativo, todos os atos praticados pelos referidos membros do Conselho Diretivo no âmbito desta delegação de competências, até à data da sua publicação.
 
-13 - A delegação de competências na Vice-Presidente designada para a área da Educação, Maria José da Silva Fernandes, produz efeitos a 7 de abril de 2026 nos termos do previsto no ponto 5 da [Resolução do Conselho de Ministros n.º 47-A/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/47-a-2026-1063831109).
+13 - A delegação de competências na Vice-Presidente designada para a área da Educação, [nome], produz efeitos a 7 de abril de 2026 nos termos do previsto no ponto 5 da [Resolução do Conselho de Ministros n.º 47-A/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/47-a-2026-1063831109).
 
 31 de março de 2026. - O Presidente do Conselho Diretivo da CCDR Norte, I. P., Álvaro Manuel Reis Santos.
 

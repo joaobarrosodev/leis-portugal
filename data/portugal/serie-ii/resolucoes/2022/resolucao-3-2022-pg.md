@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -913,7 +915,7 @@ Cláusula 27.ª
 
 Comunicações
 
-Todas as comunicações a efetuar à DGTC, designadamente as referidas na alínea e) do n.º 2 da cláusula 19.ª, no n.º 3 da mesma cláusula e no n.º 2 da cláusula 22.ª, devem ser efetuadas por escrito, preferencialmente para o endereço de correio eletrónico econtas@tcontas.pt ou, não sendo tal possível, por via postal para a morada Av. da República, n.º 65, código postal 1050-189, Lisboa.
+Todas as comunicações a efetuar à DGTC, designadamente as referidas na alínea e) do n.º 2 da cláusula 19.ª, no n.º 3 da mesma cláusula e no n.º 2 da cláusula 22.ª, devem ser efetuadas por escrito, preferencialmente para o endereço de correio eletrónico econtas@tcontas.pt ou, não sendo tal possível, por via postal para a morada Av. [morada], código postal [morada], Lisboa.
 
 Declaração de subscrição das Condições Gerais
 

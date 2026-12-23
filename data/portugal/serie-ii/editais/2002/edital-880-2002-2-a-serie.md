@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,27 +98,27 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Armando Henrique Prazeres Machado, professor catedrático da Faculdade de Ciências da Universidade de Lisboa;
+Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade de Lisboa;
 
-Doutor Luís Fernando Sanchez Rodrigues, professor catedrático da Faculdade de Ciências da Universidade de Lisboa;
+Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade de Lisboa;
 
-Doutor Mário Sequeira Rodrigues Figueira, professor catedrático da Faculdade de Ciências da Universidade de Lisboa;
+Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade de Lisboa;
 
-Doutora Maria Teresa de Lemos Monteiro Fernandes, professora catedrática da Faculdade de Ciências da Universidade de Lisboa;
+Doutora [nome], professora catedrática da Faculdade de Ciências da Universidade de Lisboa;
 
-Doutor José Agostinho Bastos Gonçalves, professor catedrático da Faculdade de Ciências da Universidade do Porto;
+Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade do Porto;
 
-Doutor António Franco de Oliveira Falcão, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
 
-Doutor António Francisco Ferreira dos Santos, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
 
-Doutora Maria Cristina Sales Viana Serôdio Sernandas, professora catedrática do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
+Doutora [nome], professora catedrática do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
 
-Doutor Luís Pereira de Quintanilha e Mendonça Dias Torres Magalhães, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
 
-Doutor Carlos Alberto Varelas da Rocha, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa;
 
-Doutor Rui Luís Vilela de Lima Mendes, investigador-coordenador da Universidade Técnica de Lisboa.
+Doutor [nome], investigador-coordenador da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

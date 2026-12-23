@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Deliberação do Conselho de Gestão da Universidade de Coimbra, tomada na reuni
 
 Nos termos do n.º 3 do artigo 95.º do Regime Jurídico das Instituições do Ensino Superior, constante da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, do n.º 1 do artigo 9.º, do n.º 3 do artigo 25.º dos Estatutos da Universidade de Coimbra, constantes do [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382) (2.ª série), e dos Despachos Reitorais n.º 2/2009, de 12 de Janeiro e 20/2009, de 23 de Janeiro, e ao abrigo do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, dos artigos 38.º e 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, o Conselho de Gestão delibera delegar:
 
-1 - No Presidente da Comissão de Gestão da Biblioteca da Ciências da Saúde da Universidade de Coimbra, Doutor Manuel Amaro de Matos Santos Rosa, a competência para:
+1 - No Presidente da Comissão de Gestão da Biblioteca da Ciências da Saúde da Universidade de Coimbra, Doutor [nome], a competência para:
 
 1.1 - Autorizar despesas com locação e aquisição de bens e serviços até ao montante de (euro) 12.500,00, exceptuando as prestações de serviços por pessoas singulares, nomeadamente trabalhadores independentes ou profissionais liberais e as que originem a celebração de contratos de tarefa e avença, escolhendo o adequado procedimento de entre os previstos e regulamentados no Código dos Contratos Públicos e praticando os actos a ele inerentes, sem possibilidade de subdelegação.
 

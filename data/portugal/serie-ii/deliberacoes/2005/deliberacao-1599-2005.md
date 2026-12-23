@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1599/2005. - Por deliberação do conselho de administração deste Centro Hospitalar de 16 de Novembro de 2005:
 
-Maria Armanda Pacheco de Araújo Miranda, Maria Agonia Mendes Alves da Silva, Rosa Marta Domingues Sampaio Gigante Tiago e Cristina Maria Carvalho Mesquita Guimarães - nomeadas na categoria de técnico principal de análises clínicas e de saúde pública da carreira de técnico de diagnóstico e terapêutica, precedendo concurso, ficado exoneradas da anterior categoria na data de aceitação da presente nomeação.
+[nome], [nome], [nome] - nomeadas na categoria de técnico principal de análises clínicas e de saúde pública da carreira de técnico de diagnóstico e terapêutica, precedendo concurso, ficado exoneradas da anterior categoria na data de aceitação da presente nomeação.
 
 18 de Novembro de 2005. - O Director da Gestão de Recursos Humanos, Amadeu Martins M. Antas.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ a) O Plano de Pormenor da Herdade do Barrocal, adiante designado por PPHB, estab
 
 b) O PPHB adopta a modalidade simplificada de Projecto de Intervenção em Espaço Rural prevista na legislação em vigor.
 
-c) O PPHB abrange uma área com 778ha, correspondente a um total de dois prédios mistos inseridos na unidade agrícola conhecida por Herdade do Barrocal de S. Lourenço, inscrita na matriz predial sob o artigo n.º 007.0249.000, localizada na freguesia de Monsaraz, e na proximidade da Albufeira de Alqueva.
+c) O PPHB abrange uma área com 778ha, correspondente a um total de dois prédios mistos inseridos na unidade agrícola conhecida por Herdade do Barrocal de S. Lourenço, inscrita na matriz predial sob o artigo n.º [número].0249.000, localizada na freguesia de Monsaraz, e na proximidade da Albufeira de Alqueva.
 
 ###### Artigo 2º — Objectivos
 

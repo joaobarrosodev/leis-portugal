@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ deve ler-se:
 
 8.1 - Nos termos do disposto nos n.os 3 a 7 do artigo 6.º da LVCR, o recrutamento faz-se prioritariamente de entre os trabalhadores com relação jurídica de emprego público por tempo indeterminado previamente estabelecida.
 
-8.2 - Tendo em conta os princípios da racionalização e eficiência que devem presidir à actividade administrativa, em caso de impossibilidade de ocupação do posto de trabalho por recurso a trabalhadores com relação jurídica de emprego público por tempo indeterminado previamente estabelecida, o recrutamento poderá fazer-se de entre trabalhadores com relação jurídica de emprego público por tempo determinado ou determinável, ou sem relação jurídica de emprego público previamente estabelecida, atendendo ao despacho de autorização da presidente do IPP, Prof.ª Doutora Rosário Gamboa, de 1 de Junho de 2011, nos termos do n.º 6 do artigo 6.º e do n.º 1 do artigo 52.º da LVCR.»
+8.2 - Tendo em conta os princípios da racionalização e eficiência que devem presidir à actividade administrativa, em caso de impossibilidade de ocupação do posto de trabalho por recurso a trabalhadores com relação jurídica de emprego público por tempo indeterminado previamente estabelecida, o recrutamento poderá fazer-se de entre trabalhadores com relação jurídica de emprego público por tempo determinado ou determinável, ou sem relação jurídica de emprego público previamente estabelecida, atendendo ao despacho de autorização da presidente do IPP, Prof.ª [nome], de 1 de Junho de 2011, nos termos do n.º 6 do artigo 6.º e do n.º 1 do artigo 52.º da LVCR.»
 
 21 de Julho de 2011. - O Presidente, Flávio Ferreira.
 

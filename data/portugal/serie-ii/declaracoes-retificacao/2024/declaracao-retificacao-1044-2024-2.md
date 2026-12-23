@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,41 +92,41 @@ Por ter sido publicado com inexatidão o [Edital n.º 1537/2024](https://diariod
 
 Onde se lê:
 
-«13 - O júri, nomeado pelo despacho IPVC-P-80/2024, é constituído pelos seguintes elementos: Presidente: Pedro Miguel do Vale Moreira, por delegação de competências, Professor Coordenador do Instituto Politécnico de Viana do Castelo.
+«13 - O júri, nomeado pelo despacho IPVC-P-80/2024, é constituído pelos seguintes elementos: Presidente: [nome], por delegação de competências, Professor Coordenador do Instituto Politécnico de Viana do Castelo.
 
 Membros efetivos
 
-Célia Samarina Vilaça de Brito Santos, Professora Coordenadora da Escola Superior de Enfermagem do Porto;
+[nome], Professora Coordenadora da Escola Superior de Enfermagem do Porto;
 
-José Carlos Pereira dos Santos, Professor Coordenador da Escola Superior de Enfermagem de Coimbra;
+[nome], Professor Coordenador da Escola Superior de Enfermagem de Coimbra;
 
-Luís Manuel da Cunha Batalha, Professor Coordenador da Escola Superior de Enfermagem de Coimbra;
+[nome], Professor Coordenador da Escola Superior de Enfermagem de Coimbra;
 
-Manuela Josefa Rocha Teixeira, Professora Coordenadora da Escola Superior de Enfermagem do Porto;
+[nome], Professora Coordenadora da Escola Superior de Enfermagem do Porto;
 
 Membros Suplentes
 
-Daniel Marques da Silva, Professor Coordenador da Escola Superior de Saúde do Instituto Politécnico de Viseu»
+[nome], Professor Coordenador da Escola Superior de Saúde do Instituto Politécnico de Viseu»
 
 deve ler-se:
 
-«13 - O júri, nomeado pelo despacho IPVC-P-80/2024, é constituído pelos seguintes elementos: Presidente: Pedro Miguel do Vale Moreira, por delegação de competências, Professor Coordenador do Instituto Politécnico de Viana do Castelo.
+«13 - O júri, nomeado pelo despacho IPVC-P-80/2024, é constituído pelos seguintes elementos: Presidente: [nome], por delegação de competências, Professor Coordenador do Instituto Politécnico de Viana do Castelo.
 
 Membros efetivos:
 
-Célia Samarina Vilaça de Brito Santos, Professora Coordenadora da Escola Superior de Enfermagem do Porto;
+[nome], Professora Coordenadora da Escola Superior de Enfermagem do Porto;
 
-José Carlos Pereira dos Santos, Professor Coordenador da Escola Superior de Enfermagem de Coimbra;
+[nome], Professor Coordenador da Escola Superior de Enfermagem de Coimbra;
 
-Luís Manuel da Cunha Batalha, Professor Coordenador da Escola Superior de Enfermagem de Coimbra;
+[nome], Professor Coordenador da Escola Superior de Enfermagem de Coimbra;
 
-Manuela Josefa Rocha Teixeira, Professora Coordenadora da Escola Superior de Enfermagem do Porto;
+[nome], Professora Coordenadora da Escola Superior de Enfermagem do Porto;
 
-Maria Teresa Gouvea Magão, Professora Coordenadora da Escola Superior de Enfermagem de Lisboa.
+[nome], Professora Coordenadora da Escola Superior de Enfermagem de Lisboa.
 
 Membros Suplentes:
 
-Daniel Marques da Silva, Professor Coordenador da Escola Superior de Saúde do Instituto Politécnico de Viseu.»
+[nome], Professor Coordenador da Escola Superior de Saúde do Instituto Politécnico de Viseu.»
 
 15 de novembro de 2024. - O Presidente, Carlos Manuel da Silva Rodrigues.
 

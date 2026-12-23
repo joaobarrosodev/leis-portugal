@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,23 +92,23 @@ Deliberação n.º 160/2006 - AP. - Por deliberação do conselho de administra�
 
 Nome ... Categoria ... Autorização ... Ratificação ... Efeitos
 
-Duarte Miguel Raposinho Justo ... Assistente administrativo ... 21-10-2005 ... 23-11-2005 ... 29-11-2005
+[nome] ... Assistente administrativo ... 21-10-2005 ... 23-11-2005 ... 29-11-2005
 
-Paula Apolónia Pereira Silva Fernandes ... Assistente administrativo ... 21-10-2005 ... 23-11-2005 ... 29-11-2005
+[nome] ... Assistente administrativo ... 21-10-2005 ... 23-11-2005 ... 29-11-2005
 
-Rosa Alexandra Santana Soares Vigário ... Assistente administrativo ... 21-10-2005 ... 23-11-2005 ... 29-11-2005
+[nome] ... Assistente administrativo ... 21-10-2005 ... 23-11-2005 ... 29-11-2005
 
-Emília Contreiras Colaço Brito ... Auxiliar de acção médica ... 21-10-2005 ... 23-11-2005 ... 5-12-2005
+[nome] ... Auxiliar de acção médica ... 21-10-2005 ... 23-11-2005 ... 5-12-2005
 
-Eugénia Maria Santos da Luz Viegas Casalinho ... Auxiliar de acção médica ... 21-10-2005 ... 23-11-2005 ... 5-12-2005
+[nome] ... Auxiliar de acção médica ... 21-10-2005 ... 23-11-2005 ... 5-12-2005
 
-Maria Donatília Cavaleiro Vinagreiro ... Auxiliar de acção médica ... 21-10-2005 ... 23-11-2005 ... 5-12-2005
+[nome] ... Auxiliar de acção médica ... 21-10-2005 ... 23-11-2005 ... 5-12-2005
 
-Ana Teresa Carvalho Pereira Guerreiro ... Técnico-adjunto de informática ... 14-10-2005 ... 23-11-2005 ... 16-11-2005
+[nome] ... Técnico-adjunto de informática ... 14-10-2005 ... 23-11-2005 ... 16-11-2005
 
-Josué Simão Ribeiro Pereira ... Técnico-adjunto de informática ... 21-10-2005 ... 23-11-2005 ... 29-11-2005
+[nome] ... Técnico-adjunto de informática ... 21-10-2005 ... 23-11-2005 ... 29-11-2005
 
-Alexandre Miguel Lança Amador ... Auxiliar de acção médica ... 7-10-2005 ... 28-11-2005 ... 30-11-2005
+[nome] ... Auxiliar de acção médica ... 7-10-2005 ... 28-11-2005 ... 30-11-2005
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

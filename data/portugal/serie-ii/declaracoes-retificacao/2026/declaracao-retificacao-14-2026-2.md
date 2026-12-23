@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 14/2026/2
 
-Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 244, de 19 de dezembro de 2025, o [Aviso n.º 30998/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/30998-2025-989598841), referente à designação em regime de substituição, nos cargos de direção superior de 1.º grau e de direção intermédia de 1.º, 2.º e 3.º graus, retifica-se que onde se lê «Maria Adelina Morais de Carvalho de Matos» deve ler-se «Maria Adelina Navais de Carvalho de Matos».
+Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 244, de 19 de dezembro de 2025, o [Aviso n.º 30998/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/30998-2025-989598841), referente à designação em regime de substituição, nos cargos de direção superior de 1.º grau e de direção intermédia de 1.º, 2.º e 3.º graus, retifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 19 de dezembro de 2025. - O Vereador, Dr. António Fernando da Silva Rodrigues Machado.
 

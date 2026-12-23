@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -157,7 +159,7 @@ e) Shuttle: modo de transporte coletivo privado para transporte de clientes, que
 
 a) A entidade que pretenda promover a entrega de veículo e/ou a recolha de clientes no aeroporto através da utilização de cartão de avença deve, com antecedência nunca inferior a 72h, dirigir o seu pedido de emissão de cartão por escrito, bem como preencher e enviar digitalização do respetivo «Formulário de Avença para Estacionamento no Parque» (ver Anexo III) à ANA, SA, acompanhado por digitalização do certificado de matrícula do veículo/shuttle a que aquela fica associada, através do seguinte contacto (ou presencialmente no local de recolha dos cartões, indicado abaixo):
 
-parques@ana.pt
+[número]
 
 A recolha posterior do cartão de avença deve ser efetuada na caixa manual do Parque de Estacionamento da ANA, SA no aeroporto, no piso 0 da aerogare;
 
@@ -233,7 +235,7 @@ n) O transporte de cliente nos shuttles até aos locais referidos na alínea ant
 
 O presente regulamento entra em vigor na data da publicação no Diário da República.
 
-23 de fevereiro de 2018. - Presidente da comissão executiva, Carlos Filipe Pires de Gouveia Correia de Lacerda.
+23 de fevereiro de 2018. - Presidente da comissão executiva, [nome].
 
 ## ANEXO I — Plantas
 

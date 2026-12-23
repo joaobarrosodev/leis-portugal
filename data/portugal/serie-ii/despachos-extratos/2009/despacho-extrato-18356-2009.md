@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,33 +84,33 @@ validation:
 
 # Despacho (extracto) n.º 18356/2009
 
-Por despacho da Professora Ana Maria Melo Ventura Reis, proferido por delegação de competências, foram concedidas as seguintes equiparações a bolseiro:
+Por despacho da Professora [nome], proferido por delegação de competências, foram concedidas as seguintes equiparações a bolseiro:
 
 Fora do País:
 
-Professora Auxiliar Ana Paula de Frias Proença Rocha - 12 a 18 de Setembro de 2009
+Professora Auxiliar [nome] - 12 a 18 de Setembro de 2009
 
-Professora Auxiliar Isabel Maria Teixeira Vergueiro Pereira Osório - 31 de Julho a 17 de Agosto de 2009
+Professora Auxiliar [nome] - 31 de Julho a 17 de Agosto de 2009
 
-Professor Associado José Luis Campos de Oliveira Santos - 8 a 11 de Setembro de 2009
+Professor Associado [nome] - 8 a 11 de Setembro de 2009
 
-Professora Associada Maria Fernanda Martins Borges - 29 a 31 de Julho de 2009
+Professora Associada [nome] - 29 a 31 de Julho de 2009
 
-Professora Auxiliar Maria Isabel Gonçalves Fernandes - 10 a 20 de Setembro de 2009
+Professora Auxiliar [nome] - 10 a 20 de Setembro de 2009
 
-Investigadora Principal Maria Luisa Machado Cerqueira Bastos - 28 de Agosto a 7 de Setembro de 2009
+Investigadora Principal [nome] - 28 de Agosto a 7 de Setembro de 2009
 
-Professor Auxiliar Paulo Célio Pereira Martins Alves - 27 de Julho a 11 de Agosto de 2009
+Professor Auxiliar [nome] - 27 de Julho a 11 de Agosto de 2009
 
-Professor Associado Yuri Genekovich Pogorelov - 26 a 30 de Julho de 2009
+Professor Associado [nome] - 26 a 30 de Julho de 2009
 
 No País:
 
-Professora Auxiliar Maria do Carmo Vaz de Miranda Guedes - 7 a 9 de Setembro e de 30 de Setembro a 3 de Outubro de 2009
+Professora Auxiliar [nome] - 7 a 9 de Setembro e de 30 de Setembro a 3 de Outubro de 2009
 
-Professora Associada Maria Fernanda Martins Borges - 28 de Julho de 2009
+Professora Associada [nome] - 28 de Julho de 2009
 
-Professor Auxiliar Paulo Célio Pereira Martins Alves - 7 a 12 de Setembro de 2009
+Professor Auxiliar [nome] - 7 a 12 de Setembro de 2009
 
 31 de Julho de 2009. - A Chefe de Divisão, Prazeres Freitas.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 543/2002 - AP
 
-Deliberação n.º 543/2002 - AP. - Por despacho do conselho de administração do Hospital Doutor José Maria Grande, Portalegre, de 4 de Janeiro de 2002, foi deliberado conceder gratificação de função à secretária de administração, Cláudia Maria Frota Nunes Andrade Garção da Silva, com efeitos a 4 de Janeiro de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 543/2002 - AP. - Por despacho do conselho de administração do Hospital Doutor José Maria Grande, Portalegre, de 4 de Janeiro de 2002, foi deliberado conceder gratificação de função à secretária de administração, [nome], com efeitos a 4 de Janeiro de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 15 de Janeiro de 2002. - O Director, João do Carmo Dias.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Assim:
 
 Nos termos do n.º 1 do artigo 8.º dos estatutos da Agência Nacional de Compras Públicas, E. P. E., aprovados pelo [Decreto-Lei n.º 37/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2007-517987), de 19 de Fevereiro, do n.º 2 do artigo 13.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de Março, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro de Estado e das Finanças, os licenciados Paulo José da Silva Magina, Joana Lopes de Carvalho e João Paulo Martins de Almeida para os cargos, respectivamente, de presidente e de vogais do conselho de administração da Agência Nacional de Compras Públicas, E. P. E.
+1 - Nomear, sob proposta do Ministro de Estado e das Finanças, os licenciados [nome], [nome] para os cargos, respectivamente, de presidente e de vogais do conselho de administração da Agência Nacional de Compras Públicas, E. P. E.
 
 2 - Estabelecer que a presente resolução produz efeitos a partir da data da sua aprovação.
 

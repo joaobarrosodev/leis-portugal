@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -189,7 +191,7 @@ a) Apresentar a candidatura de acordo com o Edital;
 
 b) Não ter dívidas para com os SASIPC;
 
-c) Não estar a decorrer período de suspensão da qualidade de residente nas Residências dos SASIPC;
+c) Não estar a decorrer período de suspensão da qualidade de residente nas [morada];
 
 d) Ter sido considerado desistente em candidatura às Residências dos SASIPC no ano letivo anterior;
 
@@ -211,7 +213,7 @@ ii) Em caso de empate, prevalece o realojamento
 
 d) Não bolseiros deslocados:
 
-i) Residentes na UE, ordenados por capitação;
+i) Residentes na [morada], ordenados por capitação;
 
 ii) Não residentes na UE, ordenados por capitação;
 
@@ -223,7 +225,7 @@ iii) Em caso de empate, prevalece o realojamento.
 
 2 - Qualquer correção ou reclamação deverá ser apresentada por escrito, ao Administrador dos SASIPC, no prazo de cinco dias úteis, a contar da data de divulgação das listagens referidas no ponto anterior.
 
-### CAPÍTULO III — Admissão e Saída das Residências dos SASIPC
+### CAPÍTULO III — Admissão e [nome]
 
 ###### Artigo 6.º — Admissão na Residência
 

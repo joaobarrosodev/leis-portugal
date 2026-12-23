@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 19685/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/19685-2023-222778204), no Diário da República, 2.ª série, n.º 199, de 13 de outubro de 2023, retifica-se que onde se lê:
 
-«Maria Helena Santana Félix e Telma Sofia Viveiros Nascimento Lima, com produção de efeitos a 20 de setembro de 2023.»
+«[nome], com produção de efeitos a 20 de setembro de 2023.»
 
 deve ler-se:
 
-«Maria Helena Santana Félix, com produção de efeitos a 29 de novembro de 2023, e Telma Sofia Viveiros Nascimento Lima, com produção de efeitos a 20 de setembro de 2023.»
+«[nome], com produção de efeitos a 29 de novembro de 2023, e [nome], com produção de efeitos a 20 de setembro de 2023.»
 
 (Isento de fiscalização do Tribunal de Contas.)
 

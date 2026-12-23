@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:122142324:por
 title: Regulamento n.º 358/2019
 short_title: null
-summary: Publicação do Regulamento dos Cursos Técnicos Superiores Profissionais da Escola Superior de Saúde Ribeiro Sanches
+summary: Publicação do Regulamento dos Cursos Técnicos Superiores Profissionais da Escola Superior de Saúde [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,11 +125,11 @@ validation:
 
 # Regulamento n.º 358/2019
 
-SESC - Sociedade de Estudos Superiores e Culturais, S. A., entidade instituidora da Escola Superior de Saúde Ribeiro Sanches, procede nos termos do n.º 4 do artigo 40.º-F, do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação que lhe foi dada pelo [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, à publicação do Regulamento dos Cursos Técnicos Superiores Profissionais.
+SESC - Sociedade de Estudos Superiores e Culturais, S. A., entidade instituidora da Escola Superior de Saúde [nome], procede nos termos do n.º 4 do artigo 40.º-F, do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação que lhe foi dada pelo [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, à publicação do Regulamento dos Cursos Técnicos Superiores Profissionais.
 
 3 de abril de 2019. - O Presidente do Conselho de Administração, Manuel de Almeida Damásio.
 
-Escola Superior de Saúde Ribeiro Sanches - ERISA
+Escola Superior de Saúde [nome] - ERISA
 
 Regulamento dos Cursos Técnico Superiores Profissionais
 
@@ -139,7 +141,7 @@ No cumprimento do estipulado no [Decreto-Lei n.º 74/2006](https://diariodarepub
 
 ###### Artigo 1.º — Âmbito
 
-O presente documento regulamenta o funcionamento dos Cursos Técnico Superiores Profissionais da Escola Superior de Saúde Ribeiro Sanches, adiante designada por ERISA, tendo em conta os objetivos previstos nos seus Estatutos e demais regulamentos da Instituição.
+O presente documento regulamenta o funcionamento dos Cursos Técnico Superiores Profissionais da Escola Superior de Saúde [nome], adiante designada por ERISA, tendo em conta os objetivos previstos nos seus Estatutos e demais regulamentos da Instituição.
 
 ###### Artigo 2.º — Objeto
 

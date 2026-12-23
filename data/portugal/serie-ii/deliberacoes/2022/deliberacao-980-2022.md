@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Por deliberação do Conselho Diretivo da ARS Centro, I. P., de 31 de agosto do 
 
 2 de setembro de 2022. - A Presidente do Conselho Diretivo da ARS Centro, I. P., Rosa Maria dos Reis Marques Furtado de Oliveira.
 
-Sara Raquel Pereira Dias
+[nome]
 
 Médica Assistente de Saúde Pública.
 
@@ -115,7 +117,7 @@ Coordenadora do rastreio de saúde visual infantil e o grupo de Coordenação lo
 
 Integra, entre outros, a coordenação dos programas regionais para as infeções sexualmente transmissíveis e infeção VIH e Hepatites da ARS Centro, o programa saúde sazonal do ACES Dão Lafões e a equipa local de saúde escolar do concelho de Viseu.
 
-Bruno Baptista da Costa
+[nome]
 
 Licenciado em Enfermagem pela Escola Superior de saúde de Viseu (2006).
 
@@ -141,7 +143,7 @@ Integra a Direção de Enfermagem do ACES Dão Lafões desde abril de 2021.
 
 Integra a equipa de gestão e coordenação da equipa multidisciplinar do Centro de Vacinação de Viseu contra a COVID 19.
 
-Etelvina Maria Santos Pina Marques Alves
+[nome]
 
 Licenciada em Serviço Social pelo Instituto de Serviço Social de Coimbra (1986).
 
@@ -161,7 +163,7 @@ Exerce a sua atividade na UCF da Saúde Materna e Neonatal, e na UCF da Saúde d
 
 Vogal do Conselho Clínico e de Saúde do ACES Dão Lafões, desde 2015.
 
-Inês Jorge de Figueiredo
+[nome]
 
 Mestrado em Medicina pela Faculdade de Medicina da Universidade de Lisboa (2012).
 

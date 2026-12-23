@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1624292:por
 title: Portaria n.º 21/2008
 short_title: null
-summary: Ingresso na especialidade ENGEL do TENG ENGEL 128702-J, Vera Lúcia Gomes Mota de Carvalho
+summary: Ingresso na especialidade [nome] [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ Quadro de Oficiais ENGEL:
 
 ALF GRAD em TEN:
 
-TENG ENGEL 128702 J, Vera Lúcia Gomes Mota de Carvalho, DMA.
+TENG ENGEL [número] J, [nome], DMA.
 
-Fica colocado na lista de antiguidade do seu posto e especialidade imediatamente à esquerda do TENG ENGEL 129880-B João Pedro Silva Boita.
+Fica colocado na lista de antiguidade do seu posto e especialidade imediatamente à esquerda do TENG ENGEL [número] [nome].
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Outubro de 2005.
 

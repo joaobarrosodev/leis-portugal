@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,11 +111,11 @@ Nos termos dos n.os2 e 3 do artigo 11.º do Regulamento de Publicação de Atos 
 
 Onde se lê:
 
-"3 - Ao abrigo do disposto no n.º 4 do artigo 5.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo o mestre Luís Miguel Bernardo Farrajota, adjunto do meu Gabinete, para substituir o chefe do Gabinete nas suas ausências e impedimentos."
+"3 - Ao abrigo do disposto no n.º 4 do artigo 5.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo o mestre [nome], adjunto do meu Gabinete, para substituir o chefe do Gabinete nas suas ausências e impedimentos."
 
 deve ler-se:
 
-"3 - Ao abrigo do disposto no n.º 4 do artigo 5.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo o mestre Luís Miguel Bernardo Farrajota e a licenciada Joana Rabaça Gíria, adjuntos do meu Gabinete, para, em articulação, substituírem o chefe do Gabinete nas suas ausências e impedimentos."
+"3 - Ao abrigo do disposto no n.º 4 do artigo 5.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo o mestre [nome] e a licenciada [nome], adjuntos do meu Gabinete, para, em articulação, substituírem o chefe do Gabinete nas suas ausências e impedimentos."
 
 14 de junho de 2024. - A Ministra do Trabalho, Solidariedade e Segurança Social, Maria do Rosário Valente Rebelo Pinto Palma Ramalho.
 

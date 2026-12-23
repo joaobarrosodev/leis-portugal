@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -387,7 +389,7 @@ Anexo - fixação das áreas de actuação, conforme previsto no n.º 1 do artig
 
 5 - Inicia no Largo dos Combatentes, Avenida do General Daniel de Sousa até ao posto de abastecimento de combustível, até à Escola do 1.º Ciclo do Viso, Rua de José Adelino dos Santos, Fonte Nova, lado norte da Avenida de Luísa Todi até ao início da Avenida de 22 de Dezembro.
 
-6 - Toda a zona a poente da Rua Ocidental do Mercado, Avenida de Luísa Todi, lado sul, desde o Mercado do Livramento até à rotunda onde começa a Avenida do General Daniel de Sousa, daqui toda a Avenida de Luísa Todi até à Estrada da Rasca, incluindo todas as ruas à beira-mar e a sul da Avenida de Luísa Todi. Abrange ainda todas as artérias a poente da Fonte Nova e Escola do 1.º Ciclo do Viso à Rua de São Francisco Xavier, Bairro do Viso, Casal das Figueiras e Reboreda.
+6 - Toda a zona a poente da Rua Ocidental do Mercado, Avenida de Luísa Todi, lado sul, desde o Mercado do Livramento até à rotunda onde começa a Avenida do General Daniel de Sousa, daqui toda a Avenida de Luísa Todi até à Estrada da Rasca, incluindo todas as ruas à beira-mar e a sul da Avenida de Luísa Todi. Abrange ainda todas as artérias a poente da Fonte Nova e Escola do 1.º Ciclo do Viso à Rua de São Francisco Xavier, Bairro do Viso, [nome].
 
 2.ª Esquadra
 
@@ -401,4 +403,4 @@ Anexo - fixação das áreas de actuação, conforme previsto no n.º 1 do artig
 
 5 - Praça do Brasil - início na Rua de Almeida Garrett, Rua de Alexandre Herculano, Avenida da Guiné-Bissau, Rua de Amílcar Cabral, Rua de Damão, Rua de Mormugão, Praça do Brasil, Rua de Olavo Bilac, entrando de novo na Avenida da Guiné-Bissau.
 
-6 - Peixe Frito - início na Rua de Celestino Alves, Rua de Eça de Queirós, Rua das Gaivotas, Rua dos Melros, Avenida de Bento de Jesus Caraça até à Rua de Celestino Alves.
+6 - [nome] - início na Rua de Celestino Alves, Rua de Eça de Queirós, Rua das Gaivotas, Rua dos Melros, Avenida de Bento de Jesus Caraça até à Rua de Celestino Alves.

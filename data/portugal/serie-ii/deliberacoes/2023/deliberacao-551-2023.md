@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,11 +114,11 @@ Assim, nos termos do n.º 10 do citado artigo 14.º do [Decreto-Lei n.º 5/2023]
 
 2 - São, desde já, designados como secretários técnicos do Programa Regional de Lisboa 2030:
 
-a) Licenciada Isabel Alexandra Pinto Quaresma de Sá Luís, para a Unidade de Gestão Desenvolvimento Urbano e Sustentabilidade (UG DUS);
+a) Licenciada [nome], para a Unidade de Gestão Desenvolvimento Urbano e Sustentabilidade (UG DUS);
 
-b) Licenciada Maria Dulce Rodrigues Barros, para a Unidade de Gestão Demografia e Inclusão (UG DI);
+b) Licenciada [nome], para a Unidade de Gestão Demografia e Inclusão (UG DI);
 
-c) Licenciada Maria Joaquina Loupa Sim Sim, para a Unidade de Gestão Controlo e Auditoria (UG CA).
+c) Licenciada [nome], para a Unidade de Gestão Controlo e Auditoria (UG CA).
 
 3 - As notas curriculares dos designados fundamentam a aptidão, competência técnica, experiência profissional para o exercício do cargo e são publicadas em anexo à presente deliberação.
 
@@ -124,112 +126,8 @@ c) Licenciada Maria Joaquina Loupa Sim Sim, para a Unidade de Gestão Controlo e
 
 8 de maio de 2023. - A Presidente da Comissão Diretiva da Autoridade de Gestão do Programa Regional de Lisboa 2030, Teresa Almeida.
 
-Nota curricular de Isabel Alexandra Pinto Quaresma de Sá Luís
+Nota curricular de [nome]
 
-1 - Dados pessoais:
-
-Nome: Isabel Alexandra Pinto Quaresma de Sá Luís;
-
-Data de nascimento: [data].
-
-2 - Habilitações académicas:
-
-1999 - Pós-graduação em Marketing Research, pelo Instituto Superior de Economia e Gestão;
-
-1996 - Pós-graduação em Estudos Europeus, pelo Instituto Superior de Economia e Gestão;
-
-1994 - Licenciatura em Economia pela Universidade Lusíada.
-
-3 - Experiência profissional:
-
-Desde 2009 até à presente data - Secretária Técnica no Programa Operacional Regional de Lisboa, na Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo;
-
-2000-2008 - Técnica superior no Programa Operacional da Região de Lisboa e Vale do Tejo, desempenhando funções de análise/acompanhamento de projetos cofinanciados e apoio à gestão;
-
-1998-2000 - Técnica superior no Regime de Incentivos às Microempresas (CCDR LVT - Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo) desempenhando funções de análise técnica de projetos cofinanciados, atendimento técnico a promotores, apoio à gestão, entre outros;
-
-1996-1997 - Professora no ensino secundário;
-
-1997 - Estágio profissional na área de Finanças Locais, na Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo.
-
-Nota curricular de Maria Dulce Rodrigues Barros
-
-1 - Dados pessoais:
-
-Nome: Maria Dulce Rodrigues Barros;
-
-Data de nascimento: [data].
-
-2 - Habilitações académicas:
-
-1979 - Licenciatura em Economia, pelo Instituto Superior de Economia.
-
-3 - Formação Profissional:
-
-2014 - CAGEP - Curso Avançado em Gestão Pública do Instituto Nacional de Administração;
-
-1990 - Pós-graduação em Estudos Europeus, pela Universidade Católica Portuguesa.
-
-4 - Experiência profissional:
-
-Desde 2015, março - Secretária Técnica Unidade de Gestão do FSE do PORLisboa 2020;
-
-De 2009-2015, março - Secretária Técnica da Unidade de Avaliação e Controlo Interno do POPH - Programa Operacional Potencial Humano;
-
-2001-2009 - Chefe de Projeto do Controlo de 1.º Nível do POEFDS - Programa Operacional do Emprego, Formação e Desenvolvimento Social (POEFDS);
-
-1997-2001 - Diretora de Serviços da Estrutura de Projeto de Controlo de 1.º Nível do PESSOA - Programa Operacional de Formação Profissional e Emprego;
-
-1996-1997 - Diretora de Serviços de Avaliação e Acompanhamento de Programas do Instituto do Emprego e Formação Profissional;
-
-1992-1996 - Diretora de Serviços de Avaliação para Acompanhamento de Programa, do Instituto do Emprego e Formação Profissional;
-
-1991-1992, - Chefe do Serviço de Gestão e Acompanhamento (equiparada a Diretora de Serviços), do Instituto do Emprego e Formação Profissional;
-
-1990, fevereiro-1991 - Técnica Superior na Unidade de Gestão Integrada de Programas do Instituto do Emprego e Formação Profissional;
-
-1987, julho-1990, fevereiro - Técnica Superior no Departamento Assuntos do Fundo Social Europeu, destacada do IEFP - Instituto do Emprego e Formação Profissional;
-
-1986, julho-1987, julho - Técnica Superior do Instituto do Emprego e Formação Profissional;
-
-1986, fevereiro - Técnica superior em regime prestação de serviços do Serviço Nacional de Parques, Reservas e Conservação da Natureza;
-
-Setembro 1981-setembro 1985 - Técnica externa na Secretaria de Estado da Região do Limpopo e Incomáti da República Popular de Moçambique;
-
-1980-1981 - Professora do Ensino Secundário, Escola Secundária de Carcavelos.
-
-Nota curricular de Maria Joaquina Loupa Sim Sim
-
-1 - Dados pessoais:
-
-Nome: Maria Joaquina Loupa Sim Sim;
-
-Data de nascimento: [data].
-
-2 - Habilitações académicas:
-
-2015 - Pós-Graduação em Contabilidade e Fiscalidade pelo ISEG - Lisboa School of Economics & Management;
-
-1999 - Curso Geral de Gestão pelo ISG - Instituto Superior de Gestão;
-
-1991 - Licenciatura em Economia pela Universidade de Évora.
-
-3 - Experiência profissional:
-
-De 2015 até à data, no POR Lisboa 2020/Portugal 2020 - Programa Operacional Regional de Lisboa (CCDR LVT - Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo), como Secretária Técnica da Unidade de Gestão Controlo Interno, Auditoria, Assistência Técnica e Comunicação;
-
-De 2012 a 2015, no POR Lisboa/QREN - Programa Operacional Regional de Lisboa (CCDR LVT - Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo), como Secretária Técnica da Unidade Auditoria, Controlo, Comunicação e Assistência Técnica;
-
-De 2008 a 2012, no POR Lisboa/QREN - Programa Operacional Regional de Lisboa (CCDR LVT - Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo), como Secretária Técnica da Unidade Auditoria e Controlo;
-
-De 2002 a 2008, no PORLVT - Programa Operacional da Região de Lisboa e Vale do Tejo (CCDR LVT - Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo), como Chefe de Projeto da Estrutura de Apoio Técnico ao Controlo de 1.º Nível das ações cofinanciadas pelo PORLVT (vertentes FEDER, FEOGA-O e FSE);
-
-De 2001 a 2002, no GPF - Gabinete de Coordenação de Parcerias e Formação Profissional (Ministério da Economia), como coordenadora de uma Área de Formação no âmbito do POE - Programa Operacional da Economia;
-
-De 1997 a 2001, no GDA-FP - Gabinete de Dinamização e Acompanhamento de Formação Profissional (Ministério da Economia), como diretora da Área de Apoio à Gestão e, posteriormente, como coordenadora de uma Área de Formação no âmbito do PEDIP II e da Iniciativa Comunitária PME;
-
-De 1994 a 1996, colaboradora do ITEC - Instituto Tecnológico para a Europa Comunitária tendo como atividade principal a preparação de candidaturas e elaboração dos respetivos orçamentos a vários Programas Operacionais e Iniciativas Comunitárias, nomeadamente na área da Formação Profissional;
-
-De 1989 a 1994, no INETI - Instituto Nacional de Engenharia e Tecnologia Industrial, como técnica no âmbito do Programa JTI - Jovens Técnicos para a Indústria, desempenhando as funções de coordenadora do Núcleo de Avaliação Técnica da área de Gestão do Programa 2 do PEDIP - Formação Profissional.
+[…]
 
 316476295

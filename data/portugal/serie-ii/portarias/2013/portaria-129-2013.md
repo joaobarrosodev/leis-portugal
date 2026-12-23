@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,19 +98,19 @@ Quadro de Oficiais TOCART
 
 Alferes graduado em Tenente, o:
 
-TEN TOCART 134432 D Nuno Alexandre Tampinhas Oriola BA6.
+TEN TOCART [número] D [nome] BA6.
 
 Alferes graduados em Tenente, os:
 
-TEN TOPS 135682 J Irina Moniz da Silva BA5.
+TEN TOPS [número] J [nome] BA5.
 
-TEN TOCART 135106 A Mariana Andreia Lopes Ferreira da Silva BA11.
+TEN TOCART [número] A [nome] BA11.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2011.
 
 Preenchem vagas em aberto no respetivo Quadro.
 
-O primeiro militar é colocado na respetiva lista de antiguidade, imediatamente à esquerda do TENG/TOCART 133508-B Marcos Pacheco Rodrigues e os seguintes, pela ordem indicada, imediatamente à esquerda do TENG/ TOCART 134430-H Cristina Colaço Ferreira Cardoso Ribeiro.
+O primeiro militar é colocado na respetiva lista de antiguidade, imediatamente à esquerda do TENG/TOCART [número] [nome] e os seguintes, pela ordem indicada, imediatamente à esquerda do TENG/ TOCART [número] [nome].
 
 Mantêm a posição remuneratória em que se encontram.
 

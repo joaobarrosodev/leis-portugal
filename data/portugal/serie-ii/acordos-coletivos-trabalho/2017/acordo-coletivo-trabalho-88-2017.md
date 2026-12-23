@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -131,11 +133,11 @@ Hugo Manuel dos Santos Martins, Presidente da Câmara Municipal de Odivelas,
 
 Pelas Associações Sindicais:
 
-José Joaquim Abraão, em representação da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos;
+[nome], em representação da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos;
 
-João Carlos Quintino Samina Coelho e Ludgero Paulo Nascimento Pintão, em representação do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins;
+[nome], em representação do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins;
 
-Maria Helena Correia da Silva Rodrigues e Paulo Bernardo e Sousa, em representação do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos;
+[nome], em representação do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos;
 
 doravante designadas partes, quando referidas conjuntamente.
 
@@ -1137,15 +1139,15 @@ Hugo Martins, Presidente da Câmara Municipal de Odivelas.
 
 Pelas Associações Sindicais:
 
-José Joaquim Abraão, Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos.
+[nome], Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos.
 
-João Carlos Quintino Samina Coelho, Vice-Tesoureiro e Membro da Direção Nacional do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins.
+[nome], Vice-Tesoureiro e Membro da Direção Nacional do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins.
 
-Ludgero Paulo Nascimento Pintão, Membro da Direção Nacional do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins.
+[nome], Membro da Direção Nacional do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins.
 
-Maria Helena Correia da Silva Rodrigues, Presidente da Direção do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
+[nome], Presidente da Direção do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
 
-Paulo Bernardo e Sousa, Membro da Direção Nacional do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
+[nome], Membro da Direção Nacional do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
 
 Depositado em 6 de outubro de 2017, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 127/2017, a fls. 63 do Livro n.º 2.
 

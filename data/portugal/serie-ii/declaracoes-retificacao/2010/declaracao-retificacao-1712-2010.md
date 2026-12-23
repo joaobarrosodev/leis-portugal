@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Tendo sido publicado com inexactidão o aviso para composição do júri para pr
 
 «Presidente:
 
-Lic.ª Laurinda Rodrigues Ferreira, Directora da Divisão de Gestão de Recursos Patrimoniais e Financeiros, da Secretaria-Geral do Ministério das Finanças e da Administração Pública»
+Lic.ª [nome], Directora da Divisão de Gestão de Recursos Patrimoniais e Financeiros, da Secretaria-Geral do Ministério das Finanças e da Administração Pública»
 
 deve ler-se:
 
-«Presidente - licenciada Laurinda Rodrigues Ferreira, directora de serviços de Gestão de Recursos, da Secretaria-Geral do Ministério das Finanças e da Administração Pública.»
+«Presidente - licenciada [nome], directora de serviços de Gestão de Recursos, da Secretaria-Geral do Ministério das Finanças e da Administração Pública.»
 
 16 de Agosto de 2010. - O Presidente, Amândio José de Oliveira Torres.
 

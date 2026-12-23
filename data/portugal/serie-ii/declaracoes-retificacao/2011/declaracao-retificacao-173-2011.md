@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Nos termos dos n.os 8 e 9 do artigo 21.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro, e por impedimento legal do anterior presidente do júri do procedimento concursal comum para constituição de relação jurídica de emprego em contrato de trabalho em funções públicas, por tempo indeterminado, para preenchimento de dois postos de trabalho na categoria e carreira de técnico superior, licenciatura em Engenharia do Ambiente, publicado no Diário da República, 2.ª série, n.º 230, de 26 de Novembro de 2010, aviso n.º 24537/2010, referência A, procede-se à rectificação do júri do citado procedimento, pelo que onde se lê:
 
-«Presidente - Eng.ª Romana Medeiros, Técnica Superior;»
+«Presidente - Eng.ª [nome], Técnica Superior;»
 
 deve ler-se:
 
-«Presidente - Engenheira Ana Sofia Santana Sequeira de Matos, técnica superior.»
+«Presidente - Engenheira [nome], técnica superior.»
 
 21 de Dezembro de 2010. - O Vice-Presidente e Vereador, com competências delegadas, José António Marcos Soares.
 

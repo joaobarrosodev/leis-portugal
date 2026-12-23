@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -325,7 +327,7 @@ Manuel Avelar Cunha Santos, Presidente da Câmara Municipal de Santa Cruz da Gra
 
 Pela Associação Sindical:
 
-Benvinda de Fátima Lima Borges Santos e Nuno Paulo da Rocha Gonçalves, na qualidade de membros da direção nacional e mandatários nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos estatutos do STAL.
+[nome], na qualidade de membros da direção nacional e mandatários nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos estatutos do STAL.
 
 Depositado em 11 de agosto de 2014, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 109/2014, a fl. 23 do livro n.º 1.
 

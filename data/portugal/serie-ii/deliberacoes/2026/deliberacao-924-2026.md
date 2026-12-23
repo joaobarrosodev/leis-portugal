@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -418,7 +420,7 @@ d) Do módulo integrado de canais de pagamento;
 
 17.1 - Definir o modelo organizacional de inteligência artificial no II, I. P.;
 
-17.2 - Identificar, conceber e implementar projetos de renovação tecnológica, de inovação e idealização com o apoio das demais unidades do DATI, DIMO e DSTS;
+17.2 - Identificar, conceber e implementar projetos de renovação tecnológica, de inovação e idealização com o apoio das demais unidades do DATI, [nome];
 
 17.3 - Antecipar as tendências de mercado e explorar o potencial de novas soluções tecnológicas;
 
@@ -572,7 +574,7 @@ Departamento de Soluções Transversais e Suporte
 
 28.3 - Assegurar e coordenar os serviços de apoio ao utilizador, internos e externos, incluindo a gestão operacional do Centro de Contacto e o suporte aplicacional a nível central, distrital e local;
 
-28.4 - Desenvolver, entregar e gerir aplicações Low Code, soluções de automação robótica de processos, ferramentas colaborativas e de produtividade, em conformidade com a arquitetura tecnológica definida;
+28.4 - Desenvolver, entregar e gerir aplicações [nome], soluções de automação robótica de processos, ferramentas colaborativas e de produtividade, em conformidade com a arquitetura tecnológica definida;
 
 28.5 - Promover, acompanhar e avaliar, no domínio das respetivas competências, a execução das relações contratuais de aquisição de bens ou serviços, bem como a qualidade exigível e os planos de atividade.
 
@@ -596,7 +598,7 @@ Departamento de Soluções Transversais e Suporte
 
 30.6 - Gerir e administrar soluções e aplicações relativas ao envio massivo de emails e a gestão documental;
 
-30.7 - Desenvolver, gerir e entregar aplicações Low Code, soluções de automação robótica de processos, ferramentas colaborativas e de produtividade, em conformidade com a arquitetura tecnológica definida.
+30.7 - Desenvolver, gerir e entregar aplicações [nome], soluções de automação robótica de processos, ferramentas colaborativas e de produtividade, em conformidade com a arquitetura tecnológica definida.
 
 31 - Compete à Unidade de Apoio Aplicacional ao Utilizador, abreviadamente designada por UAAU:
 

@@ -4,7 +4,7 @@ id: pt:dre:923681684:por
 title: Deliberação n.º 839/2025
 short_title: null
 summary: Delegação da competência fixada nos n.os 1 e 3 do artigo 6.º do Regulamento Nacional de Estágio (Deliberação n.º
-  1096-A/2017, de 11 de dezembro) na vogal do Conselho Regional de Coimbra da Ordem dos Advogados, Dr.ª Paula Fernando.
+  1096-A/2017, de 11 de dezembro) na vogal do Conselho Regional de Coimbra da Ordem dos Advogados, Dr.ª [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,9 +101,9 @@ validation:
 
 # Deliberação n.º 839/2025
 
-O Conselho Regional de Coimbra da Ordem dos Advogados, reunido em sessão ordinária de 30 de maio de 2025 deliberou, ao abrigo das disposições conjugadas do n.º 1 artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), publicado no Diário da República, 1.º Série, n.º 4, de 7 de janeiro de 2015, e da alínea v) do n.º 1 e n.º 2 do artigo 54.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 09 de setembro, na redação da [Lei n.º 6/2024](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), de 19 de janeiro, delegar, com efeitos imediatos, na Vogal Senhora Dra. Paula Fernando, a competência fixada nos n.os1 e 3 do artigo 6.º do Regulamento Nacional de Estágio ([Deliberação n.º 1096-A/2017](https://diariodarepublica.pt/dr/detalhe/deliberacao/1096-a-2017-114337028), de 11 de dezembro de 2017).
+O Conselho Regional de Coimbra da Ordem dos Advogados, reunido em sessão ordinária de 30 de maio de 2025 deliberou, ao abrigo das disposições conjugadas do n.º 1 artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), publicado no Diário da República, 1.º Série, n.º 4, de 7 de janeiro de 2015, e da alínea v) do n.º 1 e n.º 2 do artigo 54.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 09 de setembro, na redação da [Lei n.º 6/2024](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), de 19 de janeiro, delegar, com efeitos imediatos, na Vogal Senhora Dra. [nome], a competência fixada nos n.os1 e 3 do artigo 6.º do Regulamento Nacional de Estágio ([Deliberação n.º 1096-A/2017](https://diariodarepublica.pt/dr/detalhe/deliberacao/1096-a-2017-114337028), de 11 de dezembro de 2017).
 
-Mais deliberou o Conselho Regional de Coimbra ratificar todos os atos que, no âmbito da competência agora delegada, tenham sido praticados pela Senhora Dra. Paula Fernando desde o dia 22 de maio de 2025.
+Mais deliberou o Conselho Regional de Coimbra ratificar todos os atos que, no âmbito da competência agora delegada, tenham sido praticados pela Senhora Dra. [nome] desde o dia 22 de maio de 2025.
 
 30 de junho de 2025. - A Presidente do Conselho Regional de Coimbra da Ordem dos Advogados, Teresa Letras.
 

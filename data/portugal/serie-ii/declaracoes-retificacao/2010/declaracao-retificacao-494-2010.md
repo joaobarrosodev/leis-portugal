@@ -4,7 +4,7 @@ id: pt:dre:1338957:por
 title: Declaração de Rectificação n.º 494/2010
 short_title: null
 summary: Por não ter sido publicada no despacho n.º 3067/2010, publicado no Diário da República, 2.ª série, n.º 34, de 18
-  de Fevereiro de 2010, a p. 7242, junto se envia a nota curricular referente ao licenciado Celso Manuel de Sousa Maurício
+  de Fevereiro de 2010, a p. 7242, junto se envia a nota curricular referente ao licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -77,7 +79,9 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-10-23T14:26:18Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -91,60 +95,6 @@ Por não ter sido publicada no despacho n.º 3067/2010, publicado no Diário da 
 
 Nota curricular
 
-Celso Manuel de Sousa Maurício.
-
-Data de nascimento - [data].
-
-Estado civil - casado.
-
-Naturalidade - freguesia da Sé, concelho e distrito de Faro.
-
-Telemóvel - [número].
-
-Habilitações académicas:
-
-Licenciatura em Economia pelo Instituto Superior de Economia, concluída em 1980;
-
-Diplomado, em Administração Hospitalar pela Escola Nacional de Saúde Pública, 1988-1990;
-
-Curso complementar do currículo académico em Contabilidade Geral, Contabilidade Analítica e Direito Fiscal pela Universidade Lusíada, em 1991;
-
-Curso de pós-graduação em Contabilidade e Fiscalidade na Universidade Lusófona, em Lisboa, concluído em 2000.
-
-Habilitações profissionais:
-
-Técnico oficial de contas (TOC), desde 1991.
-
-Cargos desempenhados:
-
-Desde Maio de 2008 - nomeado, em comissão de serviço, para o cargo de director da DSAFP - Direcção do Serviço Administrativo, Financeiro e Patrimonial da Secretaria-Geral do Ministério da Defesa Nacional;
-
-2007-2009 - coordenação, em colaboração com a direcção clínica da unidade de gestão da lista de inscritos em cirurgia (UHGIC) no Hospital de Faro, E. P. E.;
-
-2002-2007 - nomeado, em comissão de serviço, para o cargo de director do Departamento Financeiro do Hospital de Egas Moniz;
-
-1998-2002 - desempenhou, igualmente, funções na área financeira, no âmbito do Ministério da Cultura e de director administrativo e financeiro na Câmara Municipal de Sintra;
-
-1994-1997 - director dos Serviços Financeiros do Hospital de Santa Marta e, tendo acompanhado a directora do Hospital na mudança para o Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil (IPOFG), foi, neste Instituto, nomeado director para as áreas do aprovisionamento e de informática;
-
-De 1992 a 1994 - inspector de finanças, na Inspecção-Geral de Finanças, onde desenvolveu a sua actividade no âmbito do Sector Empresarial do Estado, tendo realizado auditorias nas áreas contabilística, financeira, fiscal e de projectos de investimento co-financiados por fundos da UE;
-
-De 1971 a 1992 - desempenhou várias funções numa companhia de seguros, designadamente técnico de organização e gerente de dependência.
-
-Outras actividades no âmbito hospitalar:
-
-Participou no fornecimento de elementos e acompanhou o trabalho das consultoras externas Deloitte e Gesa World na elaboração dos planos de negócios necessários para a empresarialização, respectivamente, dos Hospitais Egas Moniz e de Faro;
-
-Coordenou a elaboração do Manual do Sistema de Controlo Interno (SCI) no Hospital de Faro;
-
-Integrou diversas comissões técnicas relacionadas com a aquisição de bens e serviços e de júris de pessoal;
-
-Foi instrutor de vários processos de averiguação e desenvolveu trabalhos na área da auditoria interna.
-
-Valorização profissional:
-
-Cursos e seminários sobre diversas áreas de contabilidade, fiscalidade, auditoria e administração hospitalar;
-
-Cursos e seminários sobre regimes aplicáveis à Administração Pública e às empresas, designadamente sobre o regime de despesas públicas com a aquisição de bens e serviços e empreitadas de obras públicas, Código do Procedimento Administrativo e Código das Sociedades Comerciais.
+[…]
 
 203002201

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -321,12 +323,12 @@ Regulamento aprovado na reunião do Concelho Científico da ESHTE de 29.04.2009 
 
 O Presidente da ESHTE
 
-(Fernando João Matos Moreira)
+([nome])
 
 Anexo I - Prazos - Compete ao júri definir o prazo de inscrição e o calendário geral de realização das provas, que serão objecto de publicação anual no Diário da República e divulgados através do site da internet da ESHTE.
 
 Anexo II - Conteúdos - Compete ao júri tornar público, na data prevista no Anexo I, por afixação na ESHTE e no site da Escola, os conteúdos e matérias a avaliar.
 
-Data: 1 de Maio de 2010. - Nome: Cristina Maria Santos, Cargo: Administrador da ESHTE.
+Data: 1 de Maio de 2010. - Nome: [nome]: Administrador da ESHTE.
 
 203213556

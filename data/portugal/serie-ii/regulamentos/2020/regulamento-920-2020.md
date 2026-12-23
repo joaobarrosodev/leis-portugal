@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Carlos Ângelo Ferreira Monteiro, Presidente da Câmara Municipal da Figueira da
 
 Preâmbulo
 
-Inaugurado em 1953, o Complexo Desportivo constituído pelo Estádio José Bento Pessoa e Campos de Treino adjacentes é, porventura, a infraestrutura desportiva mais importante do Município da Figueira da Foz, pela sua dimensão e pelas suas potencialidades na promoção da atividade física e desportiva.
+Inaugurado em 1953, o Complexo Desportivo constituído pelo Estádio [nome] adjacentes é, porventura, a infraestrutura desportiva mais importante do Município da Figueira da Foz, pela sua dimensão e pelas suas potencialidades na promoção da atividade física e desportiva.
 
 Em 2013, o Município da Figueira da Foz realizou um importante investimento na requalificação do campo de treinos, substituindo o piso de saibro por relvado sintético para a prática de futebol de 7 e de 11, construiu balneários compostos por 4 cabines de jogadores, 2 cabines de árbitros, 1 posto médico e 2 gabinetes técnicos.
 
@@ -386,7 +388,7 @@ O Município da Figueira da Foz não se responsabiliza pelo eventual extravio ou
 
 a) Presencialmente, no Balcão de Atendimento Único (BAU) do Município;
 
-b) Por transferência bancária, através do IBAN___, enviando o comprovativo para o email município@cmfigfoz.pt com referência ao processo.
+b) Por transferência bancária, através do IBAN___, enviando o comprovativo para o email [número] com referência ao processo.
 
 5 - Este pagamento será efetuado sempre previamente à utilização do campo, após a confirmação de disponibilidade do espaço.
 

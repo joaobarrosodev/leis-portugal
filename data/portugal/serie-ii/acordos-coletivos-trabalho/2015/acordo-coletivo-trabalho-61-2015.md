@@ -31,7 +31,9 @@ legal_status_basis:
   - status: repealed
     provenance: 'DRE repealed_by: pt:dre:1129830760:por'
     detail: Revogado pelo Acordo Colectivo de Trabalho n.º 29/2026
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -615,17 +617,17 @@ Pelo Empregador Público:
 
 Dr. José Leite Martins, Secretário de Estado da Administração Pública.
 
-Dr.ª Maria do Céu Antunes Albuquerque, Presidente da Comunidade Intermunicipal do Médio Tejo.
+Dr.ª [nome], Presidente da Comunidade Intermunicipal do Médio Tejo.
 
 Pelas Associações Sindicais:
 
 Pelo STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos:
 
-Dr.ª Maria Helena Correia Silva Rodrigues, Presidente do Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos, e Dr. Jorge Manuel do Vale Alves Pereira, Vice-Presidente do Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos na qualidade de mandatário.
+Dr.ª [nome], Presidente do Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos, e Dr. [nome], Vice-Presidente do Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos na qualidade de mandatário.
 
 Pela FESAP, Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos:
 
-Jorge Nobre dos Santos, Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos, e José Joaquim Abraão, Vice-Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos na qualidade de mandatário.
+[nome], Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos, e [nome], Vice-Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos na qualidade de mandatário.
 
 Depositado em 7 de setembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 59/2015, a fl. 42 do livro n.º 1.
 

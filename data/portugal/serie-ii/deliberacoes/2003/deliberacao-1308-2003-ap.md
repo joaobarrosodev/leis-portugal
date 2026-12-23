@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1308/2003 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 7 de Agosto de 2003:
 
-Maria José Paço Oliveira Costa, técnica de 1.ª classe de análises clínicas e saúde pública do quadro do Instituto Português do Sangue - nomeada, precedendo concurso, técnica principal, área funcional de análises clínicas e saúde pública da carreira de técnico de diagnóstico e terapêutica, escalão 3, índice 170, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse.
+[nome], técnica de 1.ª classe de análises clínicas e saúde pública do quadro do Instituto Português do Sangue - nomeada, precedendo concurso, técnica principal, área funcional de análises clínicas e saúde pública da carreira de técnico de diagnóstico e terapêutica, escalão 3, índice 170, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse.
 
 8 de Setembro de 2003. - Pelo Conselho de Administração, o Presidente, Luís Nunes.

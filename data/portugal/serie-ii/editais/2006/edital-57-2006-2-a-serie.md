@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -198,19 +200,19 @@ h) Nota biográfica.
 
 13 - O júri do presente concurso terá a seguinte constituição:
 
-Presidente - Mestre Lídia do Rosário Cabral, professora-coordenadora da Escola Superior de Saúde de Viseu.
+Presidente - Mestre [nome], professora-coordenadora da Escola Superior de Saúde de Viseu.
 
 Vogais efectivos:
 
-Mestre Suzana Maria Fernandes Serrano André, professora-adjunta da Escola Superior de Saúde de Viseu.
+Mestre [nome], professora-adjunta da Escola Superior de Saúde de Viseu.
 
-Mestre Amarílis Pereira Rocha, professora-coordenadora da Escola Superior de Saúde de Viseu.
+Mestre [nome], professora-coordenadora da Escola Superior de Saúde de Viseu.
 
 Vogais suplentes:
 
-Maria do Carmo Garcia Ribeiro Cabral de Andrade, professora-adjunta da Escola Superior de Saúde de Viseu.
+[nome], professora-adjunta da Escola Superior de Saúde de Viseu.
 
-Mestre Emília Carvalho Coutinho, professora-adjunta da Escola Superior de Saúde de Viseu.
+Mestre [nome], professora-adjunta da Escola Superior de Saúde de Viseu.
 
 O presidente do júri será substituído, nas suas faltas e impedimentos, pelo primeiro vogal efectivo.
 

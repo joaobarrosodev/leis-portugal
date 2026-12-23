@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,9 +91,9 @@ validation:
 
 # Despacho Conjunto n.º 149/2004
 
-Despacho conjunto n.º 149/2004. - Considerando que o engenheiro electrotécnico Carlos José Matias Leitão foi afectado ao quadro de supranumerários criado junto do Departamento de Modernização e Recursos da Saúde pelo despacho conjunto n.º 1057/2003, de 1 de Novembro, publicado no Diário da República, 2.ª série, n.º 274, de 26 de Novembro de 2003, nos termos do n.º 1 do artigo 10.º do [Decreto-Lei n.º 193/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2002-647501), de 25 de Setembro:
+Despacho conjunto n.º 149/2004. - Considerando que o engenheiro electrotécnico [nome] foi afectado ao quadro de supranumerários criado junto do Departamento de Modernização e Recursos da Saúde pelo despacho conjunto n.º 1057/2003, de 1 de Novembro, publicado no Diário da República, 2.ª série, n.º 274, de 26 de Novembro de 2003, nos termos do n.º 1 do artigo 10.º do [Decreto-Lei n.º 193/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2002-647501), de 25 de Setembro:
 
-Considerando que o Instituto de Gestão Financeira e Patrimonial da Justiça requereu a integração do engenheiro electrotécnico Carlos José Matias Leitão:
+Considerando que o Instituto de Gestão Financeira e Patrimonial da Justiça requereu a integração do engenheiro electrotécnico [nome]:
 
 Assim, ao abrigo do disposto na alínea b) do n.º 1 do artigo 14.º, conjugado com o n.º 5 do mesmo artigo, ambos do [Decreto-Lei n.º 193/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2002-647501), de 25 de Setembro:
 
@@ -99,6 +101,6 @@ Determina-se que seja integrado no quadro de pessoal do Instituto de Gestão Fin
 
 Nome ... Carreira ... Categoria ... Escalão e índice
 
-Carlos José Matias Leitão ... Engenheiro electrotécnico ... Técnico superior principal ... 2/560
+[nome] ... Engenheiro electrotécnico ... Técnico superior principal ... 2/560
 
 1 de Março de 2004. - O Presidente do Conselho Directivo do Instituto de Gestão Financeira e Patrimonial da Justiça, Ruy Seabra. - O Director-Geral do Departamento de Modernização e Recursos da Saúde, Pedro Portugal.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Nos termos do n.º 3 do artigo 95.º do Regime Jurídico das Instituições de E
 
 A presente tabela de emolumentos entra em vigor no dia seguinte ao da sua publicação no Diário da República, considerando-se revogada a tabela aprovada pela [Deliberação n.º 1002/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/1002-2025-927634643), publicada no Diário da República n.º 148/2025, Série II, de 4 de agosto, com exceção dos emolumentos previstos nos pontos 13.4 e 14, que entram em vigor no dia 16 de setembro de 2026, caso a presente deliberação seja publicada em data anterior.
 
-21 de agosto de 2026. - O Conselho de Gestão: Carlos Manuel da Silva Rabadão, reitor - Pedro António Amado de Assunção, vice-reitor - Paula Marisa Lopes Gomes, administradora.
+21 de agosto de 2026. - O Conselho de Gestão: Carlos Manuel da Silva Rabadão, reitor - [nome], vice-reitor - Paula Marisa Lopes Gomes, administradora.
 
 Tabela de Emolumentos da Universidade de Leiria e Oeste
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:889767398:por
 title: Deliberação n.º 1293/2024
 short_title: null
-summary: Promoção à categoria de assistente graduado ― Máximo Fernandez Colon e Safira Pardal Hanemann Portas Magalhães.
+summary: Promoção à categoria de assistente graduado ― [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,8 +96,8 @@ Para cumprimento do disposto na alínea b) do artigo 4.º da [Lei n.º 35/2014](
 
 | Trabalhador | Categoria | Posicionamento<br>remuneratório (TRU) | Produção<br>de efeitos |
 | --- | --- | --- | --- |
-| Máximo Fernandez Colon | Assistente graduado (35 horas) | 1/41- 2.728,65 € | 11/10/2022 |
-| Safira Pardal Hanemann Portas Magalhães | Assistente graduado (40 horas) | 1/60 - 3.778,53 € | 01/03/2023 |
+| [nome] | Assistente graduado (35 horas) | 1/41- 2.728,65 € | 11/10/2022 |
+| [nome] | Assistente graduado (40 horas) | 1/60 - 3.778,53 € | 01/03/2023 |
 
 26 de setembro de 2024. - O Diretor do Departamento de Administração Geral, Nuno Ferreira de Almeida.
 

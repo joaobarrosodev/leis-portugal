@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Ao abrigo do artigo 148.º do Código do Procedimento Administrativo, torna-se p
 
 [...]
 
-c) Vogal - Dr.ª Fátima Pereira Marques, Subdirectora da Direcção-Geral das Artes.»
+c) Vogal - Dr.ª [nome], Subdirectora da Direcção-Geral das Artes.»
 
 deve ler-se:
 
@@ -99,7 +101,7 @@ deve ler-se:
 
 [...]
 
-d) Vogal - Dr.ª Fátima Marques Pereira, subdirectora da Direcção-Geral das Artes.»
+d) Vogal - Dr.ª [nome], subdirectora da Direcção-Geral das Artes.»
 
 14 de Julho de 2011. - A Directora do Departamento de Gestão, Cláudia Matos Silva.
 

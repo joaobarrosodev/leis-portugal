@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:223151862:por
 title: Deliberação n.º 1052/2023
 short_title: null
-summary: Nomeação em regime de substituição do licenciado João Carlos Pereira Rebelo do Carmo Parreira no cargo de coordenador
-  da Unidade de Regime Jurídico de Emprego e das Relações Coletivas de Trabalho
+summary: Nomeação em regime de substituição do licenciado [nome] no cargo de coordenador da Unidade de Regime Jurídico de
+  Emprego e das Relações Coletivas de Trabalho
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ O [Decreto-Lei n.º 35/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei
 
 Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P., na reunião de 27 de setembro, deliberou:
 
-1 - Nomear, em regime de substituição, o licenciado João Carlos Pereira Rebelo do Carmo Parreira no cargo de Coordenador da Unidade de Regime Jurídico de Emprego e das Relações Coletivas de Trabalho da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
+1 - Nomear, em regime de substituição, o licenciado [nome] no cargo de Coordenador da Unidade de Regime Jurídico de Emprego e das Relações Coletivas de Trabalho da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
 
 2 - A presente nomeação produz efeitos a 1 de outubro de 2023.
 
@@ -103,36 +105,6 @@ Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P
 
 ## ANEXO — Nota curricular
 
-Dados pessoais:
-
-Nome: João Carlos Pereira Rebelo do Carmo Parreira;
-
-Data de nascimento: [data];
-
-Nacionalidade: Portuguesa.
-
-Habilitações Académicas e Profissionais:
-
-Frequência do XLVII Curso de Especialização em Administração Hospitalar (Escola Nacional de Saúde Pública, da Universidade Nova de Lisboa) - concluída com aproveitamento a parte teórico-prática;
-
-Curso de Extensão Universitária em Direito do Trabalho e da Segurança Social (Faculdade de Direito, da Universidade de Lisboa);
-
-Curso de Formação Inicial para Técnicos Superiores - FITS (Instituto Nacional de Administração, I. P.);
-
-Curso de Pós-Graduação em Ciências Jurídico-Administrativas (Faculdade de Direito, da Universidade de Lisboa);
-
-Licenciatura em Direito (Faculdade de Direito, da Universidade de Lisboa).
-
-Experiência Profissional:
-
-Desde novembro de 2021: exercício de funções como Diretor do Serviço de Gestão de Recursos Humanos, do Centro Hospitalar Psiquiátrico de Lisboa, cargo de direção intermédia, de 1.º grau, em regime de substituição;
-
-Entre julho de 2020 e outubro de 2021: exercício de funções como técnico superior na Unidade de Regime Jurídico de Emprego e das Relações Coletivas de Trabalho, da Administração Central do Sistema de Saúde, I. P.;
-
-Entre janeiro de 2019 e julho de 2020: exercício de funções como coordenador da Unidade de Regime Jurídico de Emprego e das Relações Coletivas de Trabalho, da Administração Central do Sistema de Saúde, I. P., cargo de direção intermédia de 2.º grau, em regime de substituição;
-
-Entre junho de 2007 e dezembro de 2018: exercício de funções como técnico superior na Unidade de Regime Jurídico de Emprego e das Relações Coletivas de Trabalho, da Administração Central do Sistema de Saúde, I. P.;
-
-Entre março de 2001 e maio de 2007: exercício de funções como técnico superior na Direção de Serviços de Carreiras e Exercício Profissional, do Departamento de Modernização e Recursos da Saúde, posteriormente extinto, tendo-lhe sucedido a Secretaria-Geral do Ministério da Saúde.
+[…]
 
 316934852

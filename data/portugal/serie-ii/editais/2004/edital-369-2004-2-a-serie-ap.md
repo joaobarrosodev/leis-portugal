@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
 
 Edital n.º 369/2004 (2.ª série) - AP. - A Câmara Municipal de Vinhais, na sua reunião ordinária de 8 de Abril de 2004, deliberou submeter a discussão pública o presente projecto de Regulamento Municipal para Inspecção de Ascensores, Monta-cargas, Escadas Mecânicas e Tapetes Rolantes, em cumprimento do artigo 118.º do Código do Procedimento Administrativo.
 
-As sugestões podem ser apresentadas, durante o prazo de 30 dias contados da publicação deste aviso/edital no Diário da República, presencialmente, ou por correio, na Divisão Administrativa e Financeira, Paços do Município, Rua das Freiras, 13, 5320-326 Vinhais, todos os dias úteis, das 9 às 16 horas, através do número de fax 273771108 ou pelo endereço electrónico c.m.vinhais@mail.telepac.pt.
+As sugestões podem ser apresentadas, durante o prazo de 30 dias contados da publicação deste aviso/edital no Diário da República, presencialmente, ou por correio, na Divisão Administrativa e Financeira, Paços do Município, Rua das Freiras, 13, 5320-326 Vinhais, todos os dias úteis, das 9 às 16 horas, através do número de fax [número] ou pelo endereço electrónico [número].
 
 15 de Abril de 2004. - O Presidente da Câmara, José Carlos Taveira.
 
@@ -278,7 +280,7 @@ c) Para as instalações existentes deverá actuar-se de acordo com o previsto n
 
 ###### Artigo 12.º — Acidentes
 
-1 - As EMA e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à Câmara Municipal todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vítimas mortais.
+1 - [nome] e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à Câmara Municipal todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vítimas mortais.
 
 2 - Sempre que dos acidentes resultem mortes, ferimentos graves ou prejuízos materiais importantes deve a instalação ser imobilizada e selada até ser feita uma inspecção às instalações a fim de ser elaborado um relatório técnico que faça a descrição pormenorizada do acidente.
 
@@ -356,7 +358,7 @@ c) Inspecção extraordinária - 150 euros.
 
 1 - Os instaladores devem entregar na Câmara Municipal, até 31 de Janeiro e 31 de Julho de cada ano, uma lista em suporte informático com a relação de todas as instalações que colocaram em serviço, nos seis meses anteriores.
 
-2 - As EMA devem entregar na Câmara Municipal, até 31 de Outubro de cada ano, uma lista em suporte informático com a relação das instalações por cuja manutenção sejam responsáveis.
+2 - [nome] devem entregar na Câmara Municipal, até 31 de Outubro de cada ano, uma lista em suporte informático com a relação das instalações por cuja manutenção sejam responsáveis.
 
 3 - Para efeitos de instrução do pedido de licença ou autorização administrativa de utilização, os requerentes deverão apresentar cópia do certificado e do contrato de manutenção celebrado com a EMA.
 
@@ -378,7 +380,7 @@ b) Benfeitorias úteis, as de beneficiação.
 
 1 - A competência para a fiscalização do cumprimento das disposições relativas às instalações previstas neste diploma compete à Câmara Municipal, sem prejuízo das competências atribuídas, por lei, a outras entidades.
 
-2 - O disposto no número anterior não prejudica a execução das acções necessárias à realização de auditorias às EMA e EI no âmbito das competências atribuídas à DGE.
+2 - O disposto no número anterior não prejudica a execução das acções necessárias à realização de auditorias às [nome] no âmbito das competências atribuídas à DGE.
 
 ###### Artigo 22.º — Casos omissos
 

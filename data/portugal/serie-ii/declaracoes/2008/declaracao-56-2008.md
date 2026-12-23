@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2909247:por
 title: Declaração n.º 56/2008
 short_title: null
-summary: Aprova a proposta do Plano de Urbanização da Unidade de Planeamento 12 do PDM de Lagoa
+summary: Aprova a proposta do Plano de Urbanização [morada] do PDM de Lagoa
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Dr. José Inácio Marques Eduardo, presidente da Câmara Municipal de Lagoa (Alg
 
 Torna público, para os efeitos previstos no n.º 4 o artigo 148º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, alterado e republicado pelo [Decreto-Lei n.º 316/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), de 19 de Setembro, que a Câmara Municipal de Lagoa deliberou, na sua reunião ordinária de 18 de Dezembro de 2007, aprovar a proposta do Plano de Urbanização da Unidade de Planeamento 12 do PDM de Lagoa, e remeter o processo à Assembleia Municipal.
 
-Mais torna público que a Assembleia Municipal de Lagoa, na sua sessão ordinária de 27 de Dezembro, aprovou o Plano de Urbanização da Unidade de Planeamento 12 do PDM de Lagoa.
+Mais torna público que a Assembleia Municipal de Lagoa, na sua sessão ordinária de 27 de Dezembro, aprovou o Plano de Urbanização [morada] do PDM de Lagoa.
 
 Nos termos da alínea d) do n.º 4 do artigo 148º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), para efeitos de eficácia, manda publicar a deliberação da Assembleia Municipal na parte da aprovação do Plano, bem como o respectivo regulamento, a planta de zonamento e a planta de condicionantes.
 
@@ -606,7 +608,7 @@ Para efeitos do nível de ruído admitido, a área de intervenção é composta 
 
 #### Secção V — Acessibilidade de Pessoas com Mobilidade Condicionada
 
-###### Artigo 37º — Barreiras Urbanísticas e Arquitectónicas
+###### Artigo 37º — [nome]
 
 As intervenções urbanísticas e arquitectónicas previstas neste plano devem obedecer às normas técnicas destinadas a permitir a acessibilidade das pessoas com mobilidade condicionada, nomeadamente através da supressão das barreiras urbanísticas e arquitectónicas em equipamentos colectivos e via pública constantes do regime legal em vigor.
 
@@ -620,7 +622,7 @@ Constituem áreas de cedência ao município, as necessárias à implantação d
 
 ###### Artigo 39º — Vestígios Arqueológicos Fortuitos
 
-1 - O aparecimento de vestígios arqueológicos durante a realização de qualquer obra na área abrangida pelo Plano de Urbanização da UP 12 obrigará, de imediato à paragem dos trabalhos e à comunicação da ocorrência à Autarquia e à entidade pública responsável pela protecção do património arqueológico.
+1 - O aparecimento de vestígios arqueológicos durante a realização de qualquer obra na área abrangida pelo Plano de Urbanização [morada] obrigará, de imediato à paragem dos trabalhos e à comunicação da ocorrência à Autarquia e à entidade pública responsável pela protecção do património arqueológico.
 
 2 - Os trabalhos suspensos nos termos do número anterior só poderão ser retomados após as entidades aí referidas se pronunciarem.
 
@@ -660,9 +662,9 @@ b) Zona 2 Áreas passíveis da ocorrência de vestígios arqueológicos:
 
 (10) Castelo de Porches CNS 10846;
 
-(11) Furna de N - Senhora da Rocha CNS 12838;
+(11) Furna de N - Senhora da [nome] [número];
 
-(12) Fortaleza CNS 10859 e Igreja de N. Senhora da Rocha CNS 3937.
+(12) Fortaleza CNS [número] e Igreja de N. Senhora da [nome] 3937.
 
 3 - Constitui ainda elemento de interesse arqueológico o meio húmido e aquático dos antigos paleoestuários das ribeiras.
 

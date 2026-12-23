@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 5001/2023](htt
 
 Onde se lê:
 
-«4 - No Diretor do Centro Local do Ave, Alexandre de Aguiar Berbereia Costa;»
+«4 - No Diretor do Centro Local do Ave, [nome];»
 
 deve ler-se:
 
-«4 - No Diretor do Centro Local do Ave, Miguel Alexandre de Aguiar Berbereia Costa;»
+«4 - No Diretor do Centro Local do Ave, [nome];»
 
 5 de maio de 2023. - A Inspetora-Geral da ACT, Maria Fernanda Ferreira Campos.
 

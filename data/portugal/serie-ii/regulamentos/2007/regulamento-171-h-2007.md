@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -226,7 +228,7 @@ b) Na ponte dos Avelames, excepto veículos com peso inferior a 5 t.
 
 6.3.2.2 - Freguesia de Vreia de Jales:
 
-6.3.2.2.1 - Quintã de Jales e Raiz do Monte - todas as ruas destas localidades.
+6.3.2.2.1 - [nome] - todas as ruas destas localidades.
 
 ###### Artigo 7.º
 
@@ -308,7 +310,7 @@ e) Travessa do Toural para a Rua do Engenheiro Manuel das Neves;
 
 f) Rua do Dr. Mota Pinto para a Rua do 1.º de Maio;
 
-g) Rua do Quarto Negro para o CM de Cidadelha de Aguiar;
+g) Rua do Quarto Negro para o [nome];
 
 h) Rua do Dr. Gomes da Costa para a Rua do General Humberto Delgado;
 
@@ -320,7 +322,7 @@ a) Todos os arruamentos que liguem à N 2, N 206, R 206 e N 212 perderão a prio
 
 Todos os seguintes caminhos e estradas municipais serão prioritários relativamente a outros com os quais haja cruzamentos ou entroncamentos;
 
-b) EM 549 - troço Pedras Salgadas-Capeludos;
+b) EM 549 - troço [nome];
 
 c) EM 548 - troço Pedras Salgadas-Parada de Monteiros;
 
@@ -328,7 +330,7 @@ d) EM 547 - troço Pedras Salgadas-cruzamento a nascente com Soutelinho do Monte
 
 e) CM 1149 - troço Sabroso-cruzamento a poente com Soutelinho do Monte;
 
-f) CM 1149-1 - troço EM 547-cruzamento Soutelinho do Monte-Vila do Conde;
+f) CM 1149-1 - troço EM 547-cruzamento [nome];
 
 g) EM 549-2 - troço Sabroso-cruzamento Ponte dos Avelames;
 
@@ -342,7 +344,7 @@ k) CM 1162-C - troço N 212-R 206 (Guilhado);
 
 l) EM 567 - troço N 206-(Barrela) limite do concelho;
 
-m) EM 568-1 - troço Alfarela de Jales-Reboredo de Jales;
+m) EM 568-1 - troço [nome];
 
 n) EM 555 - troço N 206-Afonsim;
 

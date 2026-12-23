@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1038181:por
 title: Deliberação n.º 335/2007
 short_title: null
-summary: Autoriza o regresso de licença sem vencimento por um ano da assistente principal de farmácia Helena Maria Milheiro
-  de Mira Galvão
+summary: Autoriza o regresso de licença sem vencimento por um ano da assistente principal de farmácia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +88,6 @@ validation:
 
 # Deliberação n.º 335/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 20 de Dezembro de 2006, foi autorizado o regresso da licença sem vencimento por um ano de Helena Maria Milheiro Mira Galvão, assistente principal de farmácia do quadro de pessoal do Hospital José Joaquim Fernandes, Beja, ao abrigo do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 29 de Dezembro de 2006. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 20 de Dezembro de 2006, foi autorizado o regresso da licença sem vencimento por um ano de [nome], assistente principal de farmácia do quadro de pessoal do Hospital José [nome], Beja, ao abrigo do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 29 de Dezembro de 2006. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 31 de Janeiro de 2007. - O Presidente do Conselho de Administração, Rui Sousa Santos.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Por ter saído com inexatidão o Despacho n.º 3834/2025, publicado no Diário d
 
 Onde se lê:
 
-«Leandro do Nascimento Sousa Silva»
+«[nome]»
 
 deve ler-se:
 
-«Leandro Pereira Monteiro»
+«[nome]»
 
 1 de abril de 2025. - O Chefe da Repartição de Militarizados e Civis, Paulo Jorge Mateus.
 

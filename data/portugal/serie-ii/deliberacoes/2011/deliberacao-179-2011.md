@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1156,7 +1158,7 @@ f) Instalar e gerir espaços adequados para viveiro de apoio aos trabalhos de re
 
 g) Desenvolver acções de educação e sensibilização ambiental e gerir um voluntariado regular de apoio às intervenções a realizar no Parque;
 
-h) Gerir e dinamizar o Centro de Recepção e Interpretação, a Estação de Tratamento de Águas dos Tornos e o Núcleo Museológico -Centro Temático da Água.
+h) Gerir e dinamizar o Centro de Recepção e Interpretação, a Estação de Tratamento de [nome] e o Núcleo Museológico -Centro Temático da Água.
 
 i) Gerir os bens e serviços produzidos no Parque e a respectiva transformação e escoamento;
 

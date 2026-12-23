@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Declaração n.º 43/2002 (2.ª série)
 
-Declaração n.º 43/2002 (2.ª série). - Torna-se público que, por despacho do subdirector-geral do Ordenamento do Território e Desenvolvimento Urbano de 8 de Janeiro de 2002, foi registado o plano de pormenor da Quinta do Rego Travesso, no município do Seixal, cujo Regulamento, planta de implantação e planta de condicionantes se publicam em anexo.
+Declaração n.º 43/2002 (2.ª série). - Torna-se público que, por despacho do subdirector-geral do Ordenamento do Território e Desenvolvimento Urbano de 8 de Janeiro de 2002, foi registado o plano de pormenor da Quinta do Rego [nome], no município do Seixal, cujo Regulamento, planta de implantação e planta de condicionantes se publicam em anexo.
 
 Nos termos da alínea c) do n.º 3 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, publicam-se em anexo a esta declaração as deliberações da Assembleia Municipal do Seixal de 30 de Setembro de 1997 e de 30 de Outubro de 2000, que aprovaram o plano.
 
@@ -116,23 +118,23 @@ O plano foi registado com o n.º 03.15.10.02/01.02 - P. P., em 10 de Janeiro de 
 
 ## ANEXO — Certidão
 
-António Augusto Rodrigues Palaio, secretário da Assembleia Municipal, certifica que, por deliberação da Assembleia Municipal do Seixal, tomada na 4.ª sessão ordinária, realizada em 30 de Setembro de 1997, foi aprovado o plano de pormenor da Quinta do Rego Travesso/Regulamento, proc. n.º 17/M/96, constante do anexo n.º 4 da respectiva acta e que se junta a esta certidão, devidamente autenticado.
+António Augusto Rodrigues Palaio, secretário da Assembleia Municipal, certifica que, por deliberação da Assembleia Municipal do Seixal, tomada na 4.ª sessão ordinária, realizada em 30 de Setembro de 1997, foi aprovado o plano de pormenor da Quinta do Rego [nome]/Regulamento, proc. n.º 17/M/96, constante do anexo n.º 4 da respectiva acta e que se junta a esta certidão, devidamente autenticado.
 
 13 de Outubro de 1997. - O Secretário, António Augusto Rodrigues Palaio.
 
 Certidão
 
-António Augusto Rodrigues Palaio, secretário da Assembleia Municipal, certifica que, por deliberação da Assembleia Municipal do Seixal, tomada na 3.ª sessão extraordinária, realizada em 31 de Outubro de 2000, foi aprovada a proposta de plano de pormenor da Quinta do Rego Travesso - processo n.º 17/M/96, alterações, constante do anexo n.º 6 da respectiva acta, que se junta a esta certidão, devidamente autenticada.
+António Augusto Rodrigues Palaio, secretário da Assembleia Municipal, certifica que, por deliberação da Assembleia Municipal do Seixal, tomada na 3.ª sessão extraordinária, realizada em 31 de Outubro de 2000, foi aprovada a proposta de plano de pormenor da Quinta do Rego [nome] - processo n.º 17/M/96, alterações, constante do anexo n.º 6 da respectiva acta, que se junta a esta certidão, devidamente autenticada.
 
 11 de Dezembro de 2001. - O Secretário, António Augusto Rodrigues Palaio.
 
-Regulamento do Plano de Pormenor do Rego Travesso
+Regulamento do Plano de Pormenor do [nome]
 
 ###### Artigo 1.º — Âmbito de aplicação
 
-1 - O plano de pormenor do Rego Travesso abrange uma zona conhecida por Quinta do Rego Travesso, tal como se encontra delimitada no extracto da planta de síntese do PDMS - Plano Director Municipal do Seixal (planta n.º 3 dos elementos anexos do presente plano de pormenor).
+1 - O plano de pormenor do [nome] abrange uma zona conhecida por Quinta do Rego [nome], tal como se encontra delimitada no extracto da planta de síntese do PDMS - Plano Director Municipal do Seixal (planta n.º 3 dos elementos anexos do presente plano de pormenor).
 
-2 - O plano de pormenor do Rego Travesso institui-se nos termos e para os efeitos do [Decreto-Lei n.º 69/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-1990-332412), de 2 de Março, com as alterações que lhe foram introduzidas pelo [Decreto-Lei n.º 211/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-1992-228186), de 8 de Outubro, e em conformidade com o Plano Director Municipal (publicado no Diário da República por força da [Resolução do Conselho de Ministros n.º 65/93](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/65-1993-690795), de 14 de Outubro).
+2 - O plano de pormenor do [nome] institui-se nos termos e para os efeitos do [Decreto-Lei n.º 69/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-1990-332412), de 2 de Março, com as alterações que lhe foram introduzidas pelo [Decreto-Lei n.º 211/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-1992-228186), de 8 de Outubro, e em conformidade com o Plano Director Municipal (publicado no Diário da República por força da [Resolução do Conselho de Ministros n.º 65/93](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/65-1993-690795), de 14 de Outubro).
 
 ###### Artigo 2.º — Destino e parâmetros espaciais
 
@@ -206,7 +208,7 @@ Parcela n.º 3 - hotel - 47 404 m2;
 
 Parcela n.º 4 - aparthotel ou apartamentos turísticos - 55 048 m2.
 
-3 - A diferença entre a área total de 1 019 989 m2 e a soma das parcelas referidas no n.º 2 é absorvida pela área de implantação da ETAR de Fernão Ferro - 23 651 m2 - e pela área ocupada pela via pública a criar para acesso aos empreendimentos - 8252 m2.
+3 - A diferença entre a área total de 1 019 989 m2 e a soma das parcelas referidas no n.º 2 é absorvida pela área de implantação da [nome] - [número] m2 - e pela área ocupada pela via pública a criar para acesso aos empreendimentos - 8252 m2.
 
 4 - As parcelas designadas por campo de golfe, aldeamento turístico, hotel e aparthotel ou apartamentos turísticos darão origem à constituição de lotes, nos termos e para os efeitos do [Decreto-Lei n.º 448/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1991-308715), de 29 de Novembro.
 
@@ -402,7 +404,7 @@ d) Rede primária de esgotos - dada a localização da ETAR e perante as pendent
 
 Prevê-se a ligação do esgoto do hotel ao colector que corre ao longo do limite nascente do terreno, devendo o clube de golfe ligar-se ao colector de ligação ao aldeamento turístico e ao aparthotel/apartamentos turísticos. Quanto às instalações de apoio ao campo de golfe [nomeadamente os sanitários a que se refere a alínea d) do n.º 1 do artigo 5.º do presente Regulamento], dependendo da respectiva localização, poderão dispor de ligações aos tramos das redes que lhe estiverem mais próximas e para onde essa ligação se apresente tecnicamente conveniente;
 
-e) Rede primária de águas - o abastecimento deverá ser assegurado a partir de uma ligação à conduta distribuidora existente junto à entrada do Laranjeiro. Esta deverá ser estendida até à entrada no Rego Travesso através de uma conduta de 450 mm, a executar em PVC.
+e) Rede primária de águas - o abastecimento deverá ser assegurado a partir de uma ligação à conduta distribuidora existente junto à entrada do Laranjeiro. Esta deverá ser estendida até à entrada no [nome] através de uma conduta de 450 mm, a executar em PVC.
 
 No desenvolvimento do respectivo projecto de execução (a levar a cabo em fase ulterior e em correspondência com o faseamento definido neste plano de pormenor), deverá adoptar-se uma capitação de 300 l por dia por habitante e um coeficiente de afluência de 0,8.
 
@@ -410,7 +412,7 @@ Relativamente ao abastecimento de água para regas (nomeadamente no que respeita
 
 ###### Artigo 9.º — Condicionamentos
 
-De acordo com o fixado na carta de condicionamentos (peça desenhada n.º 2 - elementos fundamentais), constituem condicionamentos reconhecidos nesta área os que decorrem das características geomorfológicas do terreno (áreas de REN e RAN e áreas de erosão), os que decorrem da proximidade de vias de comunicação e os que decorrem do atravessamento do terreno por linhas aéreas.
+De acordo com o fixado na carta de condicionamentos (peça desenhada n.º 2 - elementos fundamentais), constituem condicionamentos reconhecidos nesta área os que decorrem das características geomorfológicas do terreno (áreas de [nome] e áreas de erosão), os que decorrem da proximidade de vias de comunicação e os que decorrem do atravessamento do terreno por linhas aéreas.
 
 1:
 
@@ -422,7 +424,7 @@ b) Áreas de RAN - nas áreas de RAN (Reserva Agrícola Nacional), que se encont
 
 3 - Condicionamento resultante do atravessamento do terreno por diversas linhas aéreas - de acordo com o [Decreto-Lei n.º 1/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-1992-169420), de 18 de Fevereiro, o condicionamento imposto dentro dos limites assinalados na planta de condicionamentos respeita ao afastamento das cotas a que correm as redes e a cota superior das edificações. Assim, e em fase ulterior, deverá proceder-se à medição rigorosa das cotas e distâncias e, caso se imponha a introdução de correcção da situação, esta deverá ser feita através do alteamento das linhas.
 
-A compatibilização do traçado dos buracos de golfe com as linhas existentes foi conseguida pelo posicionamento dos buracos fora do curso das linhas: 60 kV C. Barreiro-F. Ferro, 60 kV F. Ferro-QUIMIGAL, 150 kV Palmela - F. Ferro, e 2.ª linha 150 Kv Palmela-F. Ferro, das respectivas faixas de protecção e pelo enterramento das linhas 60-32 F. Ferro - Mata I e 60-33 F. Ferro-Mata II, no troço correspondente à Quinta do Rego Travesso, ou seja entre P2 e P8.
+A compatibilização do traçado dos buracos de golfe com as linhas existentes foi conseguida pelo posicionamento dos buracos fora do curso das linhas: 60 kV C. Barreiro-F. Ferro, 60 kV F. Ferro-QUIMIGAL, 150 kV Palmela - F. Ferro, e 2.ª linha 150 Kv Palmela-F. Ferro, das respectivas faixas de protecção e pelo enterramento das linhas 60-32 F. Ferro - Mata I e 60-33 F. Ferro-Mata II, no troço correspondente à Quinta do Rego [nome], ou seja entre P2 e P8.
 
 ###### Artigo 10.º — Ligação da rede viária principal à EN 378
 

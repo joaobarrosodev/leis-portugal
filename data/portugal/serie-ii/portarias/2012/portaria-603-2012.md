@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1422241:por
 title: Portaria n.º 603/2012
 short_title: null
-summary: Nomeação do coronel INF José Pedro Simões Contente Fernandes, em substituição do coronel INF Manuel Lourenço Pires
-  Medina de Sousa
+summary: Nomeação do coronel INF [nome], em substituição do coronel INF [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +93,7 @@ validation:
 
 # Portaria n.º 603/2012
 
-Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, nomear o coronel INF (14891580) José Pedro Simões Contente Fernandes para o cargo «IMS IBI 0010 - Chief Info and Intel Sharing Section», no International Military Staff - (IMS), em Bruxelas, no Reino da Bélgica, em substituição do coronel INF (11086380) Manuel Lourenço Pires Medina de Sousa, que fica exonerado do referido cargo pela presente portaria na data em que o militar agora nomeado assuma funções.
+Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, nomear o coronel INF ([número]) [nome] para o cargo «IMS IBI 0010 - Chief Info and Intel Sharing Section», no International Military Staff - (IMS), em Bruxelas, no Reino da Bélgica, em substituição do coronel INF ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o militar agora nomeado assuma funções.
 
 Nos termos do artigo 6.º, n.º 1, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

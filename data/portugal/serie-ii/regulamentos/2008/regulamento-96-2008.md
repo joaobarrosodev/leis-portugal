@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -360,7 +362,7 @@ taxa de instalação de sinalização vertical em cada lugar - 125 (euro).
 
 2 - Quando terminar o prazo concedido para o impedimento, deverá fazer a respectiva comunicação aos serviços ou solicitar a respectiva prorrogação.
 
-3 - Poderá obter informações através do número de telefone 232980000, das 9 às 16 horas, através do número de fax 232982093, ou através do endereço cm.satao@mail.telepac.pt.
+3 - Poderá obter informações através do número de telefone [número], das 9 às 16 horas, através do número de fax [número], ou através do endereço cm.satao@mail.telepac.pt.
 
 Postura de Regulamento de Trânsito
 
@@ -448,13 +450,13 @@ Freguesia de Ferreira de Aves:
 
 1) Avenida Marquês de Ferreira - lado esquerdo (sentido Sátão - Corujeira), do início da povoação até à Rua do Forno - Lamas.
 
-2) Avenida Marquês de Ferreira, desde a Rua do Forno até à casa do Sr. Adalberto Frias Figueiredo - lado direito - Lamas.
+2) Avenida Marquês de Ferreira, desde a Rua do Forno até à casa do Sr. [nome] - lado direito - Lamas.
 
 3) Avenida Marquês de Ferreira, desde a Rua da Igreja até ao cruzamento do Castelo - lado esquerdo.
 
 4) Avenida Marquês de Ferreira, desde a Rua do cruzamento do Castelo até ao limite da povoação - lado direito.
 
-5) Dois lados desde a casa do Sr. Nobre até ao fim da Rua - Lamas
+5) Dois lados desde a casa do Sr. [nome] até ao fim da Rua - Lamas
 
 6) Rua do Candal ao lado do Forno.
 

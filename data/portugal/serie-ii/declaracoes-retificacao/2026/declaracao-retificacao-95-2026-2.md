@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 95/2026/2
 
-Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 1027/2026](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/1027-2026-1028040941), no Diário da República, 2.ª série, n.º 20, de 29 de janeiro de 2026, retifica-se que onde se lê «Vasco Favião Mendonça» deve ler-se «Vasco Fabião Mendonça».
+Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 1027/2026](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/1027-2026-1028040941), no Diário da República, 2.ª série, n.º 20, de 29 de janeiro de 2026, retifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 29.01.2026. - A Administradora do IPL, Dr.ª Sílvia Sousa Alves.
 

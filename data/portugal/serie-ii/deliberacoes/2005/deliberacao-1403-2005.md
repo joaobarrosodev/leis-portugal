@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,302 +102,302 @@ validation:
 
 Deliberação n.º 1403/2005. - Por despacho de 23 de Setembro de 2005 do conselho de administração deste Hospital, foram nomeados definitivamente, na data de 23 de Setembro de 2005, data da deliberação do conselho de administração, nos termos da alínea a) do n.º 2 do artigo 128.º do Código do Procedimento Administrativo, precedendo concurso interno de acesso misto na categoria de auxiliar de acção médica principal, da carreira de auxiliar de acção médica, do quadro de pessoal do Hospital Garcia de Orta, S. A., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pelas Portarias n.os [674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, [988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e [1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro, os seguintes candidatos internos:
 
-Anabela Pereira Pinto Soares Ferreira.
+[nome].
 
-Ana Paula Lopes Maurício.
+[nome].
 
-Elisabete de Jesus Boneca dos Santos.
+[nome].
 
-Maria Inácia da Silva Baptista Castanheira.
+[nome].
 
-Carla Alexandra Gerardo Marques.
+[nome].
 
-Maria da Graça Gomes dos Santos Broa.
+[nome].
 
-Helena Maria Andrade Mendes Vendeira.
+[nome].
 
-Maria de Lurdes Mateus Rafael Godinho.
+[nome].
 
-Isabel Maria Luís Martins.
+[nome].
 
-Paula Cristina Marques Pereira.
+[nome].
 
-Áurea Fernandes de Sousa.
+[nome].
 
-Lisete Maria Favinha Domingos Antunes.
+[nome].
 
-Isabel Maria Angélico.
+[nome].
 
-Cristina Maria Costa Fernandes Meneses Gaspar.
+[nome].
 
-Anabela Alves Simões Valente.
+[nome].
 
-Adélia Delgado dos Santos Duarte Silva.
+[nome].
 
-José Paulo Gonçalves Vendeira.
+[nome].
 
-Anabela Brito Rosa Gomes Pratas.
+[nome].
 
-Helena Cristina Ambrioso Mendes de Almeida.
+[nome].
 
-António Carlos Marques Mosca.
+[nome].
 
-Júlia Fátima Varela Abegão Alves.
+[nome].
 
-Lídia de Fátima Scala Nobre.
+[nome].
 
-Isidro Silva Marques.
+[nome].
 
-Maria do Céu Azevedo Martins Carolino.
+[nome].
 
-Maria de Lurdes Marques Pardal.
+[nome].
 
-Maria Amália Santos Silva Lopes.
+[nome].
 
-Rogélia Maria Ferreira Gomes Pais Mamede.
+[nome].
 
-Maria das Dores Alves Marques Pina Dionísio.
+[nome].
 
-Lídia de Jesus Sousa Neves da Silva.
+[nome].
 
-Maria Arlete da Conceição Monteiro Branco Martins.
+[nome].
 
-Maria da Conceição da Rocha Silva da Costa.
+[nome].
 
-Maria do Rosário Prino Califórnia Caldeira.
+[nome].
 
-Marina do Amparo Silva Gomes.
+[nome].
 
-João Manuel da Silva.
+[nome].
 
-Helena Paula Silva Marques Cabral.
+[nome].
 
-Laurinda dos Prazeres Fiúza da Silva.
+[nome].
 
-Assunção de Jesus Carvalho.
+[nome].
 
-Domingas Luísa Marques da Rosa Arrifes.
+[nome].
 
-Maria José Curto Correia Gonçalves.
+[nome].
 
-Maria de Fátima Benvinda Martins Balixa.
+[nome].
 
-Iva Conceição Ramos Cruz.
+[nome].
 
-Marília da Conceição Ribeiro Samina Caleiro.
+[nome].
 
-Fernanda Maria Roque Martins.
+[nome].
 
-Perpétua Deolinda Neto Bonecas dos Santos.
+[nome].
 
-Angelina Maria Rito Martins Pinto.
+[nome].
 
-Anabela de Carvalho Coelho David Alves.
+[nome].
 
-Preciosa Maria Tavares das Neves Celikkaya.
+[nome].
 
-Maria Fernanda Lobo Barco Longo.
+[nome].
 
-Beatriz Candeias Henriques.
+[nome].
 
-Maria Helena Pinto Fonseca Marinheiro.
+[nome].
 
-Maria João Ferreira Duarte Barros.
+[nome].
 
-Edmundo José Xavier Patrício.
+[nome].
 
-Maria da Conceição Filomena Lopes de Miranda Soeiro.
+[nome].
 
-Laura Maria Dias Ribeiro Lopes.
+[nome].
 
-Maria de Lurdes Ferreira Rosa dos Santos Barros.
+[nome].
 
-Vítor Amadeu Peres de Oliveira.
+[nome].
 
-Maria Ivone Lucas Mateus Correia.
+[nome].
 
-Maria Madalena Nunes dos Santos Baptista.
+[nome].
 
-Ana Paula Gil Beites Salgado.
+[nome].
 
-Carlos Manuel Tavares da Silva.
+[nome].
 
-Maria Isilda Costa Pires dos Santos Pelica.
+[nome].
 
-Cecília Maria Carvalho Cruz Almeida.
+[nome].
 
-Ângela Maria Quaresma de Almeida Abegão.
+[nome].
 
-Paula Sofia Estrela Carvalho Guerreiro.
+[nome].
 
-Valdemar António Pereira Rosa.
+[nome].
 
-Maria do Rosário Henriques.
+[nome].
 
-Mário Paulo Jude dos Remédios.
+[nome].
 
-Carolina Magalhães da Costa Rodrigues.
+[nome].
 
-Otelinda Casal Santos Maximiano.
+[nome].
 
-Maria da Conceição Carranca Lourenço da Silva.
+[nome].
 
-Anabela Felicidade Florindo Silva.
+[nome].
 
-Maria Fernanda de Sousa Fortunato Bernardo.
+[nome].
 
-Maria Antónia Azedo Gaiato da Silva.
+[nome].
 
-Maria de Aguiar Sequeira Varelas Paquete.
+[nome].
 
-João Moreira Figueiredo.
+[nome].
 
-Natália Cristina Amante Fachadas Borges.
+[nome].
 
-Fernanda Soares Lopes.
+[nome].
 
-Felisbela d'Almeida Diogo Marques.
+[nome].
 
-Maria Isabel Figueiredo.
+[nome].
 
-Ana Cristina Sales Henriques Pinto.
+[nome].
 
-Joaquina de Fátima da Fonseca Góis Figueiredo.
+[nome].
 
-Maria Vitória Carvalho Profeta Rodrigues.
+[nome].
 
-Maria de Fátima Tavares Batista da Silva.
+[nome].
 
-Maria de Lurdes Martins Pereira.
+[nome].
 
-Inácia da Conceição Fontes Pacheco.
+[nome].
 
-Maria Dolores Rocha Dionísio.
+[nome].
 
-Cristina Maria da Costa Silva Santos.
+[nome].
 
-Teresa da Conceição António Vilhena Mourinho.
+[nome].
 
-Teodora Maria Correia dos Santos Nunes.
+[nome].
 
-Maria de Jesus Carias Florindo.
+[nome].
 
-Cátia Eunice Lucassa de Freitas Assunção.
+[nome].
 
-Maria Madalena Brás dos Santos Vaz.
+[nome].
 
-Lúcia dos Reis Pereira.
+[nome].
 
-Alzira Brás dos Santos Ferreira.
+[nome].
 
-Otília Caldeira Dias Belo.
+[nome].
 
-Irene Guedes Azevedo Correia Massano.
+[nome].
 
-Luísa Duarte Simões Balixa.
+[nome].
 
-Alexandra Maria Veríssimo Robalo.
+[nome].
 
-Maria Conceição Sousa Azevedo Lurdes.
+[nome].
 
-Anabela Santos Nobre.
+[nome].
 
-Miquelina do Carmo Alves Dias Ventura.
+[nome].
 
-Rute Susana Pereira da Silva.
+[nome].
 
-Maria da Graça Mexia Dias.
+[nome].
 
-Maria de Fátima Dias Garcia Galinha.
+[nome].
 
-Cidália do Carmo Guiomar Ganso Valente.
+[nome].
 
-António Manuel Firme dos Santos Barradas.
+[nome].
 
-Teresa Maria Luís.
+[nome].
 
-Rosália Maria da Conceição Colaço Casmarrinho.
+[nome].
 
-Luísa Fernanda dos Santos.
+[nome].
 
-Maria de Fátima Martinho Almada Ferreira.
+[nome].
 
-Maria Domingas Pereira Martins Ferreira.
+[nome].
 
-Maria Manuela Bastos Ferreira da Mata.
+[nome].
 
-Maria Alice de Jesus Porfírio.
+[nome].
 
-Maria Helena Nunes Henriques Francisco.
+[nome].
 
-João Pedro Gonçalves Bastos Pais.
+[nome].
 
-Carla Sofia Cotrim Marques Ribeiro.
+[nome].
 
-Isabel Maria Ferreira Pinto.
+[nome].
 
-Teresa de Jesus Teixeira Amaro Galamba.
+[nome].
 
-Belmira Lourenço Soares.
+[nome].
 
-Maria Olívia de Jesus Nunes Antunes.
+[nome].
 
-Sandra Paula Rijo Lopes.
+[nome].
 
-Isabel Maria Pereira da Silva Ferreira.
+[nome].
 
-Zelinda Isabel Oliveira Fernandes Alves.
+[nome].
 
-Maria Inácia da Cola Curtinha Fragoso.
+[nome].
 
-Maria Adalgisa Martins de Aguilar.
+[nome].
 
-Maria Alice Tomásia Pardal Alves.
+[nome].
 
-Maria Filomena Guerreiro.
+[nome].
 
-Paula Maria Marques da Silva.
+[nome].
 
-Elisabete Garaia Fernandes Serra.
+[nome].
 
-Maria da Piedade Castanheira Cardoso.
+[nome].
 
-Maria de Fátima Gomes Gouveia dos Santos.
+[nome].
 
-João José Dias Guaparrão.
+[nome].
 
-Lucília Maria Martins Patrício dos Santos.
+[nome].
 
-Anabela Dias Pereira Ferreira da Costa.
+[nome].
 
-Cidália Maria Camilo Pimentel.
+[nome].
 
-Maria Augusta Ferreira do Carmo.
+[nome].
 
-Isabel Maria Pereira de Sousa Vilela Garrido.
+[nome].
 
-Maria Teresa de Jesus Amaral Aragonês.
+[nome].
 
-Nuno Nélson Aço Martins.
+[nome].
 
-Maria Manuela dos Santos Milheirão.
+[nome].
 
-Teresa Maria Ferreira.
+[nome].
 
-Sandra Maria Morais Simões Polena Correia Pedro.
+[nome].
 
-Luís Filipe Silveira Claudino Dias.
+[nome].
 
-Maria Julieta Ferreira Pereira.
+[nome].
 
-Maria Luísa Teixeira de Freitas.
+[nome].
 
-Maria Manuela Ribeiro Dias Martins.
+[nome].
 
-Ana Cristina Lamelas Moutinho Dias.
+[nome].
 
-Francisca Nunes Garcia Frasquilho.
+[nome].
 
-Iolanda Maria dos Santos Lima Amaro.
+[nome].
 
 6 de Outubro de 2005. - O Presidente do Conselho de Administração, Álvaro Carvalho.

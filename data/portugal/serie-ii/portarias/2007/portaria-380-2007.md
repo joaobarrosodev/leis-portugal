@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 380/2007
 
-Pela portaria n.º 649/98 (2.ª série), publicada no Diário da República, 2.ª série, n.º 156, de 9 de Junho de 1998, foi autorizada a cessão, a título definitivo, nos termos do disposto no [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, ao município do Cadaval, do prédio rústico denominado "Murtório", com a área de 41 080 m2, inscrito na matriz predial da freguesia do Cercal sob o artigo 119, secção G, descrito na Conservatória do Registo Predial do Cadaval na ficha n.º 00233/150293 e registado a favor do Estado pela inscrição G1, para realização de infra-estruturas de carácter desportivo, cultural e de apoio à terceira idade.
+Pela portaria n.º 649/98 (2.ª série), publicada no Diário da República, 2.ª série, n.º 156, de 9 de Junho de 1998, foi autorizada a cessão, a título definitivo, nos termos do disposto no [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, ao município do Cadaval, do prédio rústico denominado "Murtório", com a área de 41 080 m2, inscrito na matriz predial da freguesia do Cercal sob o artigo [número], secção G, descrito na Conservatória do Registo Predial do Cadaval na ficha n.º [número] e registado a favor do Estado pela inscrição G1, para realização de infra-estruturas de carácter desportivo, cultural e de apoio à terceira idade.
 
 De acordo com o estabelecido no n.º 4 da referida portaria, foi concedido àquele município o prazo de dois anos para conferir ao prédio o fim de utilidade pública que justifica a cessão, prazo que o município solicitou fosse prorrogado dado que a escassez de meios financeiros impediu a sua realização atempadamente.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:836524294:por
 title: Portaria n.º 13/2024
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional, 4.ª classe, à Sargento-Chefe Helena Sofia Ferreira da Silva
+summary: Louva e concede a Medalha da Defesa Nacional, 4.ª classe, à Sargento-Chefe [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ validation:
 
 # Portaria n.º 13/2024
 
-Louvo, por proposta do diretor-geral de Recursos da Defesa Nacional, a 111362-D, Sargento-Chefe, Secretariado e Apoio dos Serviços, Helena Sofia Ferreira da Silva, pela elevada competência técnico-profissional, extraordinárias e relevantes qualidades pessoais demonstradas, ao longo dos últimos 19 anos, nas funções que lhe foram confiadas na Direção-Geral de Recursos da Defesa Nacional.
+Louvo, por proposta do diretor-geral de Recursos da Defesa Nacional, a [número], Sargento-Chefe, Secretariado e Apoio dos Serviços, [nome], pela elevada competência técnico-profissional, extraordinárias e relevantes qualidades pessoais demonstradas, ao longo dos últimos 19 anos, nas funções que lhe foram confiadas na Direção-Geral de Recursos da Defesa Nacional.
 
-Possuidora de relevantes virtudes militares, que constituem garante da qualidade do seu extraordinário desempenho, a Sargento-Chefe Helena Silva tem-se afirmado como uma valiosa trabalhadora no âmbito da Profissionalização do Serviço Militar, designadamente nos processos relativos à área de pessoal e logística do Dia da Defesa Nacional, que devotadamente apoia, de forma metódica, sistemática, eficiente e inovadora, evidenciando espírito de sacrifício e uma inquestionável lealdade.
+Possuidora de relevantes virtudes militares, que constituem garante da qualidade do seu extraordinário desempenho, a Sargento-Chefe [nome] tem-se afirmado como uma valiosa trabalhadora no âmbito da Profissionalização do Serviço Militar, designadamente nos processos relativos à área de pessoal e logística do Dia da Defesa Nacional, que devotadamente apoia, de forma metódica, sistemática, eficiente e inovadora, evidenciando espírito de sacrifício e uma inquestionável lealdade.
 
-Militar dinâmica e criativa na sua atividade, extremamente disciplinada e com espírito de obediência, exigente consigo própria e com os seus pares, a Sargento-Chefe Helena Silva soube, de igual modo, com capacidade de adaptação e invulgar abnegação, integrar-se com entusiasmo e proatividade na gestão de todos os processos relativos aos objetores de consciência, revelando um claro domínio técnico das matérias atinentes ao Dia da Defesa Nacional.
+Militar dinâmica e criativa na sua atividade, extremamente disciplinada e com espírito de obediência, exigente consigo própria e com os seus pares, a Sargento-Chefe [nome] soube, de igual modo, com capacidade de adaptação e invulgar abnegação, integrar-se com entusiasmo e proatividade na gestão de todos os processos relativos aos objetores de consciência, revelando um claro domínio técnico das matérias atinentes ao Dia da Defesa Nacional.
 
-Para além do seu extraordinário desempenho, a Sargento-Chefe Helena Silva soube promover excelentes relações humanas orientadas para a consecução dos objetivos e para a valorização de todos aqueles com quem trabalha, destacando-se, em todas as circunstâncias, pela afirmação constante de elevados dotes de caráter, razões pelas quais é merecedora de que os serviços por si prestados sejam considerados relevantes e de muito elevado mérito.
+Para além do seu extraordinário desempenho, a Sargento-Chefe [nome] soube promover excelentes relações humanas orientadas para a consecução dos objetivos e para a valorização de todos aqueles com quem trabalha, destacando-se, em todas as circunstâncias, pela afirmação constante de elevados dotes de caráter, razões pelas quais é merecedora de que os serviços por si prestados sejam considerados relevantes e de muito elevado mérito.
 
-Pelas razões expostas, manifesto o meu reconhecimento público pelas excecionais qualidades pessoais e profissionais evidenciadas no desempenho das suas funções pela Sargento-Chefe Helena Silva, que tem contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas razões expostas, manifesto o meu reconhecimento público pelas excecionais qualidades pessoais e profissionais evidenciadas no desempenho das suas funções pela Sargento-Chefe [nome], que tem contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua atual redação, concedo a Medalha da Defesa Nacional, de 4.ª classe, à 111362-D, Sargento-Chefe, Secretariado e Apoio dos Serviços, Helena Sofia Ferreira da Silva.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua atual redação, concedo a Medalha da Defesa Nacional, de 4.ª classe, à [número], Sargento-Chefe, Secretariado e Apoio dos Serviços, [nome].
 
 4 de dezembro de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

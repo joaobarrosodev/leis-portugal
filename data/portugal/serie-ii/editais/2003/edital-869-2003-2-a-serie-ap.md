@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -208,7 +210,7 @@ O original deste certificado será enviado à EMA, sendo também enviadas cópia
 
 ###### Artigo 4.º — Acidentes
 
-1 - As EMA e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à Câmara Municipal todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vitimas mortais.
+1 - [nome] e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à Câmara Municipal todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vitimas mortais.
 
 2 - Sempre que dos acidentes resultem mortes, feridos graves ou prejuízos materiais importantes deve a EI proceder à sua imediata imobilização e selagem das instalações, comunicar tal facto de imediato à Câmara Municipal, até ser feita uma inspecção às instalações a fim de ser elaborado um relatório técnico que faça a descrição pormenorizada do acidente.
 

@@ -4,8 +4,7 @@ id: pt:dre:1146131122:por
 title: Declaração de Retificação n.º 587/2026/2
 short_title: null
 summary: Retifica o Aviso n.º 16528/2026/2, de 2 de julho, respeitante à contratação em funções públicas, com dedicação exclusiva,
-  em período experimental, da Doutora Vanessa Natália dos Santos Silva, como investigadora auxiliar, na Universidade de Trás-os-Montes
-  e Alto Douro.
+  em período experimental, da Doutora [nome], como investigadora auxiliar, na Universidade de Trás-os-Montes e Alto Douro.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +97,11 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Onde se lê:
 
-«Doutora Vanessa Natália dos Santos Silva, como Investigadora Auxiliar, em dedicação exclusiva, posicionado no escalão 1.º índice 195, da tabela remuneratória própria da carreira e, bem assim, entre o 53.º e os 54.º níveis remuneratórios da Tabela Remuneratória Única, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31/12, a que corresponde a remuneração base mensal de 3.501,28 € com início a 03/02/2025.»
+«Doutora [nome], como Investigadora Auxiliar, em dedicação exclusiva, posicionado no escalão 1.º índice 195, da tabela remuneratória própria da carreira e, bem assim, entre o 53.º e os 54.º níveis remuneratórios da Tabela Remuneratória Única, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31/12, a que corresponde a remuneração base mensal de 3.501,28 € com início a 03/02/2025.»
 
 deve ler-se:
 
-«Doutora Vanessa Natália dos Santos Silva, como investigadora auxiliar, em dedicação exclusiva, posicionada no escalão 1.º, índice 195, da tabela remuneratória própria da carreira e, bem assim, entre o 53.º e o 54.º níveis remuneratórios da tabela remuneratória única, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, com início a 3 de fevereiro de 2026.»
+«Doutora [nome], como investigadora auxiliar, em dedicação exclusiva, posicionada no escalão 1.º, índice 195, da tabela remuneratória própria da carreira e, bem assim, entre o 53.º e o 54.º níveis remuneratórios da tabela remuneratória única, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, com início a 3 de fevereiro de 2026.»
 
 3 de julho de 2026. - O Administrador, João Paulo Fonseca da Costa Moura.
 

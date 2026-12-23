@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,50 +92,50 @@ Portaria n.º 1810/2001 (2.ª série). - Por portaria de 15 de Outubro de 2001 e
 
 Infantaria:
 
-Tenente (910781) Rui Alberto Ribeiro Veloso.
+Tenente ([número]) [nome].
 
-Tenente (910779) Paulo Jorge Alves Silvério.
+Tenente ([número]) [nome].
 
-Tenente (910776) Manuel Fernandes Borlido da Rocha.
+Tenente ([número]) [nome].
 
-Tenente (910774) Pedro Miguel Pinto Patrício.
+Tenente ([número]) [nome].
 
-Tenente (910778) José Manuel da Conceição Rosário Rosa.
+Tenente ([número]) [nome].
 
-Tenente (910770) Jorge Manuel Ribeiro Goulão.
+Tenente ([número]) [nome].
 
-Tenente (910765) Jorge Ludovico Bolas.
+Tenente ([número]) [nome].
 
-Tenente (910764) Maximiano Vaz Alves.
+Tenente ([número]) [nome].
 
-Tenente (910763) Manuel Carlos Afonso.
+Tenente ([número]) [nome].
 
-Tenente (910769) Carlos Alberto Carvalho Felizardo.
+Tenente ([número]) [nome].
 
-Tenente (910780) Albino Fernando Quaresma Tavares.
+Tenente ([número]) [nome].
 
-Tenente (910767) Altide António Santos Serra Cruz.
+Tenente ([número]) [nome].
 
-Tenente (910766) Carlos João Soares Costa.
+Tenente ([número]) [nome].
 
-Tenente (910773) Pedro Emílio da Silva Oliveira.
+Tenente ([número]) [nome].
 
-Tenente (910771) Joaquim Manuel da Silva Lourenço.
+Tenente ([número]) [nome].
 
 Cavalaria:
 
-Tenente (910772) Pedro Manuel Sequeira Estrela Moleirinho.
+Tenente ([número]) [nome].
 
-Tenente (910768) Hugo Telmo Rebelo Marques de Faria.
+Tenente ([número]) [nome].
 
-Tenente (910777) José Ricardo Gomes Rodrigues.
+Tenente ([número]) [nome].
 
 Administração militar:
 
-Tenente (910782) António Manuel de Oliveira Bogas.
+Tenente ([número]) [nome].
 
-Tenente (910783) Paulo Jorge Vitorino dos Santos.
+Tenente ([número]) [nome].
 
-Tenente (910784) Nuno Miguel Parreira da Silva.
+Tenente ([número]) [nome].
 
 19 de Outubro de 2001. - O Chefe do Estado-Maior, Abílio José Barbosa Monteiro de Macedo, major-general.

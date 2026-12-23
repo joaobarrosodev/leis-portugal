@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ A delegação e a subdelegação de competências constituem um instrumento esse
 
 Considerando a alteração ocorrida, na presente data, na composição do Conselho Diretivo do IRN, I. P. e as competências delegadas através do Despacho n.º 10842/2025, de 10 de setembro de 2025, da Secretária de Estado da Justiça, publicado no Diário da República, n.º 177, 2.ª série, de 15 de setembro de 2025, o Conselho Diretivo do mesmo Instituto, nos termos do disposto nos artigos 44.º, n.º 1 do 46.º e artigo 47.º, todos do Código do Procedimento Administrativo, subdelega nos seus membros, os poderes infra identificados:
 
-1 - No presidente do Conselho Diretivo, mestre Blandina Maria Silva Soares, e sem prejuízo das competências que ficam reservadas ao mesmo Conselho, são especificamente subdelegadas as seguintes competências:
+1 - No presidente do Conselho Diretivo, mestre [nome], e sem prejuízo das competências que ficam reservadas ao mesmo Conselho, são especificamente subdelegadas as seguintes competências:
 
 a) Autorizar as deslocações de trabalhadores e as respetivas ajudas de custo, para missão extraordinária de serviço público no âmbito de projetos e programas de cooperação, nos termos da [Resolução do Conselho de Ministros n.º 51/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/51-2006-660728), de 13 de abril, publicada no Diário da República, 1.ª série, n.º 87, de 5 de maio de 2006;
 
@@ -156,7 +158,7 @@ b) Autorização da equiparação a bolseiro no estrangeiro, nos termos do dispo
 
 c) Conceder passaportes especiais ao abrigo do disposto na alínea b) do n.º 1 e na alínea b) do n.º 4 do artigo 31.º do [Decreto-Lei n.º 83/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2000-275430) de 11 de maio.
 
-3 - No vogal do Conselho Diretivo, Licenciado Frederico André Veiga Gomes, e sem prejuízo das competências que ficam reservadas ao mesmo Conselho, são especificamente subdelegadas as seguintes competências:
+3 - No vogal do Conselho Diretivo, Licenciado [nome], e sem prejuízo das competências que ficam reservadas ao mesmo Conselho, são especificamente subdelegadas as seguintes competências:
 
 a) Autorização do pagamento de contribuições para entidades internacionais em que a representação portuguesa seja assegurada pelo Instituto dos Registos e do Notariado, I. P.;
 

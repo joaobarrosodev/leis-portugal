@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:958645933:por
 title: Declaração de Retificação n.º 1102/2025/2
 short_title: null
-summary: Retifica o Despacho (extrato) n.º 13120/2025, referente ao docente João José Fernandes Cardoso Araújo Cerqueira,
-  publicado no Diário da República, 2.ª série, n.º 216, de 7 de novembro de 2025.
+summary: Retifica o Despacho (extrato) n.º 13120/2025, referente ao docente [nome], publicado no Diário da República, 2.ª
+  série, n.º 216, de 7 de novembro de 2025.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 1102/2025/2
 
-Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 216, de 7 de novembro de 2025, o [Despacho (extrato) n.º 13120/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/13120-2025-944873925), referente ao docente João José Fernandes Cardoso Araújo Cerqueira, retifica-se que onde se lê:
+Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 216, de 7 de novembro de 2025, o [Despacho (extrato) n.º 13120/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/13120-2025-944873925), referente ao docente [nome], retifica-se que onde se lê:
 
 «Por despacho de 14/11/2025, do Reitor da Universidade, [...] com efeitos a partir de 21/11/2025, com direito à remuneração base de 3.411,51€ [...]»
 

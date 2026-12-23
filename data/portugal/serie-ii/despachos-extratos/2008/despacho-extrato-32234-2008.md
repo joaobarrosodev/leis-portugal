@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3656871:por
 title: Despacho (extracto) n.º 32234/2008
 short_title: null
-summary: Nomeação definitiva da professora auxiliar, Doutora Maria do Carmo Teixeira Pinto
+summary: Nomeação definitiva da professora auxiliar, [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Despacho (extracto) n.º 32234/2008
 
-Por despacho reitoral de 2 de Dezembro de 2008, foi a Doutora Maria do Carmo Teixeira Pinto, professora auxiliar, de nomeação provisória, em regime de contrato administrativo de provimento nesta Universidade, nomeada definitivamente na mesma categoria, com efeitos a partir de 31 de Janeiro de 2008.
+Por despacho reitoral de 2 de Dezembro de 2008, foi a Doutora [nome], professora auxiliar, de nomeação provisória, em regime de contrato administrativo de provimento nesta Universidade, nomeada definitivamente na mesma categoria, com efeitos a partir de 31 de Janeiro de 2008.
 
 Relatório a que se refere o n.º 2 do artigo 25.º do Estatuto da Carreira Docente Universitária, publicado em anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho
 
-Considerando a actividade científica e pedagógica desenvolvida no quinquénio de 2004 a 2009, descrita no relatório apresentado pela Doutora Maria do Carmo Teixeira Pinto, professora auxiliar da Universidade Aberta, e tendo sido ponderados os pareceres circunstanciados e fundamentados acerca do referido relatório, elaborados e subscritos pelos Doutores Avelino de Freitas de Meneses, Professor Catedrático da Universidade dos Açores e João Luís Serrão da Cunha Cardoso, Professor Catedrático da Universidade Aberta, os professores catedráticos, associados e auxiliares com nomeação definitiva da Universidade Aberta, em exercício efectivo de funções e presentes na reunião do conselho científico de 20 de Novembro do corrente ano deliberaram, por unanimidade, a favor da nomeação definitiva da Doutora Maria do Carmo Teixeira Pinto.
+Considerando a actividade científica e pedagógica desenvolvida no quinquénio de 2004 a 2009, descrita no relatório apresentado pela Doutora [nome], professora auxiliar da Universidade Aberta, e tendo sido ponderados os pareceres circunstanciados e fundamentados acerca do referido relatório, elaborados e subscritos pelos Doutores [nome], Professor Catedrático da Universidade dos Açores e [nome], Professor Catedrático da Universidade Aberta, os professores catedráticos, associados e auxiliares com nomeação definitiva da Universidade Aberta, em exercício efectivo de funções e presentes na reunião do conselho científico de 20 de Novembro do corrente ano deliberaram, por unanimidade, a favor da nomeação definitiva da Doutora [nome].
 
 20 de Novembro de 2008. - O Presidente do Conselho Científico, João Luís Cardoso.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +103,11 @@ Ao abrigo do disposto nos n.os2 e 3 do artigo 11.º do Regulamento de Publicaç�
 
 No ponto 1, onde se lê:
 
-«1 - Subdelego na secretária-geral do Ministério do Trabalho, Solidariedade e Segurança Social, Maria João Lourença, a competência para a outorga do contrato e demais formalidades inerentes à sua execução, relativas ao procedimento de ‘Aquisição de serviços de tradução de inglês-português’, cuja abertura do processo aquisitivo foi por mim decidida sobre a informação n.º I-SG/DCAPDCOP/7628/2026.»
+«1 - Subdelego na secretária-geral do Ministério do Trabalho, Solidariedade e Segurança Social, [nome], a competência para a outorga do contrato e demais formalidades inerentes à sua execução, relativas ao procedimento de ‘Aquisição de serviços de tradução de inglês-português’, cuja abertura do processo aquisitivo foi por mim decidida sobre a informação n.º I-SG/DCAPDCOP/7628/2026.»
 
 deve ler-se:
 
-«1 - Subdelego na secretária-geral do Ministério do Trabalho, Solidariedade e Segurança Social, Maria João Lourenço, a competência para a outorga do contrato e demais formalidades inerentes à sua execução, relativas ao procedimento de ‘Aquisição de serviços de tradução de inglês-português’, cuja abertura do processo aquisitivo foi por mim decidida sobre a informação n.º I-SG/DCAPDCOP/7628/2026.»
+«1 - Subdelego na secretária-geral do Ministério do Trabalho, Solidariedade e Segurança Social, [nome], a competência para a outorga do contrato e demais formalidades inerentes à sua execução, relativas ao procedimento de ‘Aquisição de serviços de tradução de inglês-português’, cuja abertura do processo aquisitivo foi por mim decidida sobre a informação n.º I-SG/DCAPDCOP/7628/2026.»
 
 10 de julho de 2026. - O Secretário de Estado Adjunto e do Trabalho, Adriano Rafael Sousa Moreira.
 

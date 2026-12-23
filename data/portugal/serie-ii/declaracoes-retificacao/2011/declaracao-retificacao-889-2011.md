@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 889/2011
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 62, de 29 de Março de 2011, o despacho (extracto) n.º 5447/2011 (2.ª série), rectifica-se que onde se lê «Doutor Fernando José Pires Santana, professor catedrático da Faculdade de Engenharia do Ambiente da Universidade Nova de Lisboa» deverá ler-se «Doutor Fernando José Pires Santana, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 62, de 29 de Março de 2011, o despacho (extracto) n.º 5447/2011 (2.ª série), rectifica-se que onde se lê «Doutor [nome], professor catedrático da Faculdade de Engenharia do Ambiente da Universidade Nova de Lisboa» deverá ler-se «Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa».
 
 16 de Maio de 2011. - O Reitor, Carlos Alberto Sequeira.
 

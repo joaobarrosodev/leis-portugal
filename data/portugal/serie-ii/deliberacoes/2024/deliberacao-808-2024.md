@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:869609092:por
 title: Deliberação n.º 808/2024
 short_title: null
-summary: Designação de Ana Maria Gonçalves de Brito Evangelista Rothes Barbosa no cargo de diretora do estabelecimento Centro
-  de Educação Especial António Cândido, do Centro Distrital do Porto.
+summary: Designação de [nome] no cargo de diretora do estabelecimento Centro de Educação Especial [nome], do Centro Distrital
+  do Porto.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,9 +97,9 @@ validation:
 
 # Deliberação n.º 808/2024
 
-Considerando que foi concluído o procedimento concursal relativo ao cargo de Diretor do Estabelecimento Centro de Educação Especial António Cândido, do Centro Distrital do Porto, divulgado pelo [Aviso n.º 168/2024](https://diariodarepublica.pt/dr/detalhe/aviso/168-2024-836105795), de 4 de janeiro, tendo o júri apresentado proposta fundamentada de designação, conforme n.º 6 do artigo 21.º do mesmo Estatuto;
+Considerando que foi concluído o procedimento concursal relativo ao cargo de Diretor do Estabelecimento Centro de Educação Especial [nome], do Centro Distrital do Porto, divulgado pelo [Aviso n.º 168/2024](https://diariodarepublica.pt/dr/detalhe/aviso/168-2024-836105795), de 4 de janeiro, tendo o júri apresentado proposta fundamentada de designação, conforme n.º 6 do artigo 21.º do mesmo Estatuto;
 
-O Conselho Diretivo deliberou, em 14 de março de 2024, nos termos e ao abrigo do disposto na alínea g), do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, n.º 9 do artigo 21.º e n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, designar, pelo período de três anos, a licenciada Ana Maria Gonçalves de Brito Evangelista Rothes Barbosa, no cargo de Diretora do Estabelecimento Centro de Educação Especial António Cândido, do Centro Distrital do Porto, cargo qualificado na alínea d) do n.º 6 do artigo 2.º da Portaria n.º 135/2012, de 8 de maio, como Diretor de Estabelecimento, tipo D, constando em anexo à presente Deliberação a nota curricular da mesma.
+O Conselho Diretivo deliberou, em 14 de março de 2024, nos termos e ao abrigo do disposto na alínea g), do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, n.º 9 do artigo 21.º e n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, designar, pelo período de três anos, a licenciada [nome], no cargo de Diretora do Estabelecimento Centro de Educação Especial [nome], do Centro Distrital do Porto, cargo qualificado na alínea d) do n.º 6 do artigo 2.º da Portaria n.º 135/2012, de 8 de maio, como Diretor de Estabelecimento, tipo D, constando em anexo à presente Deliberação a nota curricular da mesma.
 
 A presente Deliberação produz efeitos a 14 de março de 2024.
 
@@ -105,16 +107,6 @@ A presente Deliberação produz efeitos a 14 de março de 2024.
 
 Nota curricular
 
-Ana Maria Gonçalves de Brito Evangelista Rothes Barbosa é licenciada em Serviço Social, com especialização na área de Infância e Juventude e pós-graduação em Gestão de Organizações da Economia Social, pelo Instituto Superior de Serviço Social do Porto.
-
-Co-fundadora e diretora técnica do Projeto Alfobre Ação Sócio-Educativa (1992-2007);
-
-Técnica Superior de Serviço Social no Centro Social Paroquial Padrão da Légua (1994-2000).
-
-Técnica Superior de Serviço Social na Associação Católica ao Serviço da Juventude Feminina (2001).
-
-Desde setembro de 2021, é diretora do Centro António Cândido - Casa de Acolhimento Residencial em regime de substituição.
-
-Ingressa no Instituto da Segurança Social, IP - Centro Distrital do Porto, em 2001. Integra a Equipa de Ação Social Porto Ocidental como representante da Segurança Social na CPCJ (2007) e a Equipa técnica do Centro António Cândido em 2009, como responsável pela Unidade de Emergência.
+[…]
 
 317728588

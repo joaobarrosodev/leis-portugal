@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,7 +135,7 @@ h) Promover valores e ou atividades que se insiram no espírito refletido nas al
 
 1 - No quadro do presente regulamento, entende-se por:
 
-a) Horta Urbana - espaço cultivado sem a utilização de qualquer produto químico de síntese, em meio de produção biológica e promovendo os ecossistemas naturais;
+a) [nome] - espaço cultivado sem a utilização de qualquer produto químico de síntese, em meio de produção biológica e promovendo os ecossistemas naturais;
 
 b) Horta comunitária - a que é usada principalmente como local de recreio, lazer, educação ambiental, formação e, ainda como meio generativo de autossuficiência complementar de necessidades alimentares da população;
 

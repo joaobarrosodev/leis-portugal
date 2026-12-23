@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 196, de 9 de outubro de 2024, o Despacho n.º 11911/2024, o Chefe do Estado-Maior-General das Forças Armadas, nos termos do artigo 39.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, e alterado pelo [Decreto-Lei n.º 77/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2022-203083712), de 7 de novembro, retifica que:
 
-Deve considerar-se nulo e sem quaisquer efeitos o «15210713, Primeiro-Sargento de Infantaria “Operações Especiais”, David Manuel Ferreira Pimentel. Estado-Maior-General das Forças Armadas, 22 de abril de 2024».
+Deve considerar-se nulo e sem quaisquer efeitos o «[número], Primeiro-Sargento de Infantaria “Operações Especiais”, [nome]. Estado-Maior-General das Forças Armadas, 22 de abril de 2024».
 
 21 de outubro de 2024. - O Chefe do Estado-Maior-General das Forças Armadas, José Nunes da Fonseca, General.
 

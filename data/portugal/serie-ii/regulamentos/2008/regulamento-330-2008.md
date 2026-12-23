@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -210,7 +212,7 @@ Regem-se pelo disposto na legislação aplicável as servidões e restrições d
 
 Pelourinho do Redondo (IIP), Decreto n.º 23122 DG 231 de 11 de Outubro de 1933;
 
-Restos da Muralha e Torre de Menagem do Castelo de Redondo (MN), [Decreto n.º 35443](https://diariodarepublica.pt/dr/detalhe/decreto/35443-1946-235678) DG 1 de 2 Janeiro de 1946 e ZEP publicada no DG 2.ª série n.º 72 de 26 Março de 1962;
+Restos da Muralha e [nome] (MN), [Decreto n.º 35443](https://diariodarepublica.pt/dr/detalhe/decreto/35443-1946-235678) DG 1 de 2 Janeiro de 1946 e ZEP publicada no DG 2.ª série n.º 72 de 26 Março de 1962;
 
 Igreja da Santa Casa da Misericórdia, no Redondo (IIP), [Decreto n.º 45/93](https://diariodarepublica.pt/dr/detalhe/decreto/45-1993-552318) DR 280 de 31 Novembro de 1993.
 

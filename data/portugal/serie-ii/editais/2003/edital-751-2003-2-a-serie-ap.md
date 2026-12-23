@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Edital n.º 751/2003 (2.ª série) - AP
 
-Edital n.º 751/2003 (2.ª série) - AP. - Para os devidos efeitos torna-se público que, por deliberação da Junta de Freguesia de 25 de Junho de 2003 e Assembleia de Freguesia de 12 de Julho de 2003, foram aprovados o Regulamento de Toponímia e Numeração de Polícia da Freguesia de Vilarinho e o Regulamento do Cemitério Paroquial de Vilarinho.
+Edital n.º 751/2003 (2.ª série) - AP. - Para os devidos efeitos torna-se público que, por deliberação da Junta de Freguesia de 25 de Junho de 2003 e Assembleia de Freguesia de 12 de Julho de 2003, foram aprovados o Regulamento de Toponímia e Numeração de Polícia da Freguesia de Vilarinho e o Regulamento do Cemitério Paroquial [nome].
 
 8 de Agosto de 2003. - O Presidente da Junta, Armindo Tarsício Andrade Silva.
 

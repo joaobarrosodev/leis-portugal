@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Declaração de Retificação n.º 689/2025/2
 
-Para os devidos efeitos, observado o disposto nos n.os2, 3, 4, 6 e 7 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, no uso de competência delegada pelo conselho de administração da Imprensa Nacional-Casa da Moeda, SA, em 2 de janeiro de 2025, e obtido parecer favorável da entidade emitente, declara-se que o Despacho n.º 7272/2025, publicado no Diário da República, 2.ª série, n.º 124, de 1 de julho de 2025, referente à nomeação de Cristina Paula Ribeiro Marques para o cargo de secretária do Instituto Superior de Engenharia do Porto, saiu com uma inexatidão no sumário, pelo que se procede à sua retificação nos seguintes termos:
+Para os devidos efeitos, observado o disposto nos n.os2, 3, 4, 6 e 7 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, no uso de competência delegada pelo conselho de administração da Imprensa Nacional-Casa da Moeda, SA, em 2 de janeiro de 2025, e obtido parecer favorável da entidade emitente, declara-se que o Despacho n.º 7272/2025, publicado no Diário da República, 2.ª série, n.º 124, de 1 de julho de 2025, referente à nomeação de [nome] para o cargo de secretária do Instituto Superior de Engenharia do Porto, saiu com uma inexatidão no sumário, pelo que se procede à sua retificação nos seguintes termos:
 
 No sumário, onde se lê:
 
-«Nomeação de Cristina Paula Ribeiro Marques para o cargo de secretária do Instituto Superior de Engenharia do Porto.»
+«Nomeação de [nome] para o cargo de secretária do Instituto Superior de Engenharia do Porto.»
 
 deve ler-se:
 
-«Nomeação de Cristina Paula Ribeiro Marques para o cargo de secretário do Instituto Superior de Engenharia do Porto.»
+«Nomeação de [nome] para o cargo de secretário do Instituto Superior de Engenharia do Porto.»
 
 23 de julho de 2025. - O Diretor da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, SA, Bruno Pereira.
 

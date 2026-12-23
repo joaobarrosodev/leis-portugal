@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:940847885:por
 title: Deliberação n.º 1321/2025
 short_title: null
-summary: Designa Paulo Jorge dos Santos Carvalho Miranda para exercer funções de consultor na estrutura de missão Programa
-  Temático Inovação e Transição Digital ― COMPETE 2030.
+summary: Designa [nome] para exercer funções de consultor na estrutura de missão Programa Temático Inovação e Transição Digital
+  ― COMPETE 2030.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Considerando ainda que o Mapa II da [Resolução do Conselho de Ministros n.º 1
 
 Nestes termos e em conformidade com o disposto no artigo 14.º e no n.º 4 do artigo 13.º, ambos do Decreto- [Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/lei/5-2023-206350928), de 25 de janeiro na redação atual, na alínea d) do n.º 17 da [Resolução do Conselho de Ministros n.º 14/2023](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/14-2023-207272802), de 10 de fevereiro, na sua redação atual e na alínea a) do n.º 1 do artigo 9.º da Lei Geral do Trabalho em Funções Públicas (LTFP), após análise rigorosa de vários perfis com determinadas competências, valências e conhecimento na área dos sistemas de informação, onde se regista uma significativa carência de recursos especializados, em cumprimento dos limites definidos nos n.os16 e 19 da [Resolução do Conselho de Ministros n.º 14/2023](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/14-2023-207272802), de 10 de fevereiro alterada pela [Resolução do Conselho de Ministros n.º 83/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/83-2024-870515826), de 2 de julho, é designado em regime de comissão de serviço, como consultor do COMPETE 2030, por evidenciar experiência profissional, competência técnica, aptidão e formação adequada ao perfil pretendido, pelo período de 2 anos eventualmente renováveis por períodos de igual duração e até ao encerramento do programa, conforme nota curricular em anexo:
 
-Paulo Jorge dos Santos Carvalho Miranda, na área dos sistemas de informação, com o nível remuneratório 38 da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada, com efeitos a partir de 1 de fevereiro de 2025.
+[nome], na área dos sistemas de informação, com o nível remuneratório 38 da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada, com efeitos a partir de 1 de fevereiro de 2025.
 
 A presente deliberação deve ser objeto de divulgação no Diário da República.
 
@@ -119,30 +121,8 @@ Deliberada pela Comissão Diretiva, em reunião datada de 31 de janeiro de 2025
 
 4 de outubro de 2025. - A Presidente da Comissão Diretiva, Maria Alexandra dos Santos Vilela.
 
-## ANEXO — Nota curricular de Paulo Jorge dos Santos Carvalho Miranda
+## ANEXO — Nota curricular de [nome]
 
-1 - Dados pessoais
-
-Nome: Paulo Jorge dos Santos Carvalho Miranda
-
-Data de nascimento: [data]
-
-2 - Habilitações académicas e profissionais:
-
-Licenciatura em Informática e Gestão de Empresas pelo ISCTE - Instituto Universitário de Lisboa, 1997.
-
-3 - Atividade profissional
-
-Desde o 2019 - Analista/ Programador - desenvolvimento de projetos de sistemas de informação e ferramentas de análise no âmbito dos sistemas de gestão de fundos comunitários e em projetos de consultadoria na FCT relacionados com o PT2020, com recurso às tecnologias JAVA, Javascript, PHP, HTML, XML, LINUX, MySQL, e Android, entre outras no âmbito dos serviços prestados à “Binomial - Sistemas de Informação L.da”;
-
-De março de 2014 a outubro de 2018 - ALCHIMIE - Country Manager - integração de produtos e serviços no mercado português;
-
-De setembro de 2013 a fevereiro de 2014 - TIMWETECH - Product/Projet Manager na equipa GIM & Portals com participação em diversos projetos nacionais e internacionais;
-
-De julho de 2000 a junho de 2013 - VODAFONE, Product Manager com participação na criação e integração de diversos produtos e serviços da área de consumer and mobile internet;
-
-De junho de 1999 a junho de 2000 - Banco de Investimento Global (BIC) - responsável pela coordenação da equipa de desenvolvimento aplicacional;
-
-De junho de 1997 a maio de 1999 - Banco Chemical Finance - serviços de desenvolvimento aplicacional.
+[…]
 
 319647559

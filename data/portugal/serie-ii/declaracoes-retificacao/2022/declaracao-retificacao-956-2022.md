@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,6 +104,6 @@ A ENSILIS - Educação e Formação, Unipessoal, Lda., entidade instituidora da 
 
 No anexo, especificamente no quadro n.º 7, na unidade curricular «Trabalho Final de Curso», na col. «Horas trabalho/Working hours», onde se lê «150» deve ler-se «450».
 
-2 de novembro de 2022. - A Representante Legal da ENSILIS - Educação e Formação, Unipessoal, Lda., Filipa Pissarra.
+2 de novembro de 2022. - A Representante Legal da ENSILIS - Educação e Formação, Unipessoal, Lda., [nome].
 
 315842153

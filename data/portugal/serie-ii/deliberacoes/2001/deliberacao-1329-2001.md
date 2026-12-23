@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1329/2001
 
-Deliberação n.º 1329/2001. - A empresa Recordati Industria Quimica e Farmacêutica, S.p.A., é titular da autorização de introdução no mercado (AIM) do medicamento Zanicord, comprimido revestido, 10 mg, consubstanciada na autorização com os registos n.os 2511681, 2511780, 2511889, 2511988, 2871184 e 2512085, concedida em 30 de Abril de 1997.
+Deliberação n.º 1329/2001. - A empresa [nome], S.p.A., é titular da autorização de introdução no mercado (AIM) do medicamento Zanicord, comprimido revestido, 10 mg, consubstanciada na autorização com os registos n.os 2511681, 2511780, 2511889, 2511988, 2871184 e 2512085, concedida em 30 de Abril de 1997.
 
 As AIM dos medicamentos de uso humano têm uma validade de cinco anos, podendo ser renovadas por iguais períodos, a pedido do seu titular, pelo menos 90 dias antes do termo da autorização.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1133/2006
 
-Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 1 de Junho de 2006, proferida por competência própria, Teresa de Jesus Castro, enfermeira, escalão 1, índice 114, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, foi nomeada enfermeira especialista em enfermagem de saúde mental e psiquiátrica, escalão 1, índice 153, do mesmo quadro de pessoal, precedendo concurso, com produção de efeitos à data de aceitação da presente nomeação.
+Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 1 de Junho de 2006, proferida por competência própria, [nome], enfermeira, escalão 1, índice 114, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, foi nomeada enfermeira especialista em enfermagem de saúde mental e psiquiátrica, escalão 1, índice 153, do mesmo quadro de pessoal, precedendo concurso, com produção de efeitos à data de aceitação da presente nomeação.
 
 10 de Agosto de 2006. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

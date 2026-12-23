@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Edital n.º 443/2005 (2.ª série) - AP. - Regulamento do Cartão Municipal Jove
 
 Para constar e devidos efeitos se passou o presente e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 
-E eu, Maria de Lurdes M. E. Alves dos Santos, chefe de secção, o subscrevi.
+E eu, [nome], chefe de secção, o subscrevi.
 
 27 de Junho de 2005. - O Presidente da Câmara, Jaime Manuel Gonçalves Ramos.
 

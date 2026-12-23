@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Edital n.º 115/2002 (2.ª série) - AP. - Defensor Oliveira Moura, presidente da Câmara Municipal de Viana do Castelo:
 
-Torna-se público que a Assembleia Municipal de Viana do Castelo, por deliberação tomada em sua sessão de 27 de Dezembro do ano findo, por solicitação da Câmara Municipal de Viana do Castelo, em cumprimento da deliberação camarária de 23 de Outubro do mesmo ano, declarou a utilidade pública e autorização de posse administrativa, do prédio rústico, sito no lugar da Igreja, freguesia da Meadela, deste concelho, com a área de 10,656 m2, inscrito na respectiva matriz predial sob o artigo 1019 e descrito na conservatória do registo predial sob o n.º 306/080487, propriedade de Francisco Esteves Laranjeira, destinado à execução da obra de construção do jardim-de-infância e do pavilhão desportivo da Meadela.
+Torna-se público que a Assembleia Municipal de Viana do Castelo, por deliberação tomada em sua sessão de 27 de Dezembro do ano findo, por solicitação da Câmara Municipal de Viana do Castelo, em cumprimento da deliberação camarária de 23 de Outubro do mesmo ano, declarou a utilidade pública e autorização de posse administrativa, do prédio rústico, sito no lugar da Igreja, freguesia da Meadela, deste concelho, com a área de 10,656 m2, inscrito na respectiva matriz predial sob o artigo 1019 e descrito na conservatória do registo predial sob o n.º [número], propriedade de [nome], destinado à execução da obra de construção do jardim-de-infância e do pavilhão desportivo da Meadela.
 
 A referida deliberação foi tomada ao abrigo do disposto nos artigos 10.º e 14.º, n.º 2, do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro.
 

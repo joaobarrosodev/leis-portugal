@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Capitão:
 
 Quadro de oficiais PILAV:
 
-TEN PILAV Q 111429-J, Natália Azevedo Cardoso, BA 1.
+TEN PILAV Q [número], [nome], BA 1.
 
-TEN PILAV Q 119347-D, João Ricardo Campos da Silva, BA 11.
+TEN PILAV Q [número], [nome], BA 11.
 
-TEN PILAV Q 125521-F, Bruno Paulo Tavares da Silva Fernandes, BA 11.
+TEN PILAV Q [número], [nome], BA 11.
 
-TEN PILAV Q 125380-J, Luís Miguel Medeiros Pimenta, BA 6.
+TEN PILAV Q [número], [nome], BA 6.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2005.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 1016/2009
 
-Por ter saído com inexactidão o [Despacho n.º 8738/2009](https://diariodarepublica.pt/dr/detalhe/despacho/8738-2009-3697270), Diário da República, 2.ª série, n.º 61, de 27 de Março de 2009, rectifica-se onde se lê "Maria João Seixas", deve ler-se "Maria João Freitas".
+Por ter saído com inexactidão o [Despacho n.º 8738/2009](https://diariodarepublica.pt/dr/detalhe/despacho/8738-2009-3697270), Diário da República, 2.ª série, n.º 61, de 27 de Março de 2009, rectifica-se onde se lê "[nome]", deve ler-se "[nome]".
 
 30 de Março de 2009. - O Presidente do Conselho Directivo, Nuno Vasconcelos.
 

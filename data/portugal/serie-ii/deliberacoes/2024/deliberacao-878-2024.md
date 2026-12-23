@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Jorge Santana Farinho, Enfermeiro Especialista exercendo funções no serviço de Medicina Intensiva, acumulando funções na ULSBA - Bolsa de Formadores Internos.
+[nome], Enfermeiro Especialista exercendo funções no serviço de Medicina Intensiva, acumulando funções na ULSBA - Bolsa de Formadores Internos.
 
-Eugénia Suzana Ramos Tareco, Enfermeira Especialista exercendo funções no serviço de Cardiologia, acumulando funções na ULSBA como Formadora Interna;
+[nome], Enfermeira Especialista exercendo funções no serviço de Cardiologia, acumulando funções na ULSBA como Formadora Interna;
 
-Isabel Maria Sevinate Espinho, Técnica Superior de Serviço Social, exercendo funções no Serviço Social, acumulando funções no Agrupamento de Escolas n.º 1 de Beja - Escola Secundária Diogo de Gouveia;
+[nome], Técnica Superior de Serviço Social, exercendo funções no Serviço Social, acumulando funções no Agrupamento de Escolas n.º 1 de Beja - Escola Secundária Diogo de Gouveia;
 
-Maria do Carmo Inverno Geadas, Enfermeira Especialista em Reabilitação, exercendo funções no serviço de Urgência de Moura, acumulando funções na ULSBA como Formadora Interna;
+[nome], Enfermeira Especialista em Reabilitação, exercendo funções no serviço de Urgência de Moura, acumulando funções na ULSBA como Formadora Interna;
 
-Sílvia do Rosário Duarte, Enfermeira Especialista em Saúde Comunitária na UCC de Castro Verde acumulando funções na ULSBA como Formadora Interna.
+[nome], Enfermeira Especialista em Saúde Comunitária na UCC de Castro Verde acumulando funções na ULSBA como Formadora Interna.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

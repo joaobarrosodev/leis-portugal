@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Deliberação n.º 1904/2001 - AP. - Por deliberação de 13 de Setembro de 2001
 
 Nome ... Categoria ... Serviço ... Período ... Data
 
-Dominda Elisabete Gomes Carreira ... Enfermeira graduada ... C. S. Norton de Matos ... Três meses ... 1-10-2001
+[nome] ... Enfermeira graduada ... [nome] ... Três meses ... 1-10-2001
 
 19 de Outubro de 2001. - A Coordenadora Sub-Regional, Maria Hermínia Simões.

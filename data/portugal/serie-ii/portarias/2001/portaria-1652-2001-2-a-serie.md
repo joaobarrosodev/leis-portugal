@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1652/2001 (2.ª série)
 
-Portaria n.º 1652/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército nomear, nos termos dos artigos 233.º e 236.º, ambos do Código de Justiça Militar, juiz do 1.º Tribunal Militar Territorial de Lisboa o COR ART RES NIM 02578463, António Ferreira da Silva.
+Portaria n.º 1652/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército nomear, nos termos dos artigos 233.º e 236.º, ambos do Código de Justiça Militar, juiz do 1.º Tribunal Militar Territorial de Lisboa o COR ART RES NIM [número], [nome].
 
 Inicia o biénio em 15 de Setembro de 2001 com termo a 14 de Setembro de 2003.
 

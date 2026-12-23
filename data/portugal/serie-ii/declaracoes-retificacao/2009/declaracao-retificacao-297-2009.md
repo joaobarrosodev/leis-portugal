@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,10 +93,10 @@ Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 32667/2008](
 
 Onde se lê:
 
-[...] Maria Isabel Alves de Carvalho Melo [...]
+[...] [nome] [...]
 
 Deve ler-se:
 
-[...] Isabel Maria Alves de Carvalho de Melo [...]
+[...] [nome] [...]
 
 27 de Janeiro de 2009. - O Chefe de Divisão de Gestão de Recursos Humanos, Michele Cambraia Branco.

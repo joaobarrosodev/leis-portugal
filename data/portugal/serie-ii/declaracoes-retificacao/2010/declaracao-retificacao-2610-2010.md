@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2610/2010
 
-Por ter saído com inexactidão o aviso n.º 25890/2010, publicado no Diário da República, 2.ª série, n.º 239, de 13 de Dezembro de 2010, referente à lista nominativa dos trabalhadores que transitaram à posição remuneratória seguinte, rectifica-se que a técnica superior Rosa da Silva Marques Pereira não deve constar da referida lista por não reunir os requisitos necessários para transitar à posição remuneratória seguinte.
+Por ter saído com inexactidão o aviso n.º 25890/2010, publicado no Diário da República, 2.ª série, n.º 239, de 13 de Dezembro de 2010, referente à lista nominativa dos trabalhadores que transitaram à posição remuneratória seguinte, rectifica-se que a técnica superior [nome] não deve constar da referida lista por não reunir os requisitos necessários para transitar à posição remuneratória seguinte.
 
 13 de Dezembro de 2010. - O Director, António José Rodrigues da Cunha.
 

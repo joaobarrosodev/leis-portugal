@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Portaria n.º 1287/2003 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 4, 6, 7, e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que a licenciada Maria Margarida Vieira Jordão, técnica superior principal da carreira técnica superior, a exercer em comissão de serviço o cargo de administrador do Centro Regional de Alcoologia do Sul, reúne os requisitos necessários para acesso à categoria de assessor principal da carreira técnica superior e requereu, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do respectivo lugar:
+Considerando que a licenciada [nome], técnica superior principal da carreira técnica superior, a exercer em comissão de serviço o cargo de administrador do Centro Regional de Alcoologia do Sul, reúne os requisitos necessários para acesso à categoria de assessor principal da carreira técnica superior e requereu, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do respectivo lugar:
 
 Manda o Governo, pelos Ministros de Estado e das Finanças e da Saúde, que seja criado no quadro de pessoal da Direcção-Geral da Saúde, constante da [Portaria n.º 1105/93](https://diariodarepublica.pt/dr/detalhe/portaria/1105-1993-666560), de 2 de Novembro, um lugar de assessor principal da carreira técnica superior, a extinguir quando vagar.
 

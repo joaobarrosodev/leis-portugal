@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais TODCI:
 
 Tenente-coronel:
 
-MAJ TODCI ADCN 029779-J, Francisco José dos Santos Pereira, EMFA.
+MAJ TODCI ADCN [número], [nome], EMFA.
 
-MAJ TODCI Q 004506-D, António Teixeira Cardoso, EMFA.
+MAJ TODCI Q [número], [nome], EMFA.
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, nos termos do artigo 191.º do EMFAR, e o segundo, ao abrigo do n.º 5 do artigo 165.º do mesmo Estatuto, ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TODCI 018468-D, António José Fernandes Tavares, verificada em 2 de Junho de 2004.
+O primeiro oficial mantém-se na situação de adido em comissão normal, nos termos do artigo 191.º do EMFAR, e o segundo, ao abrigo do n.º 5 do artigo 165.º do mesmo Estatuto, ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TODCI [número], [nome], verificada em 2 de Junho de 2004.
 
 Contam a antiguidade e os efeitos administrativos desde 2 de Junho de 2004.
 

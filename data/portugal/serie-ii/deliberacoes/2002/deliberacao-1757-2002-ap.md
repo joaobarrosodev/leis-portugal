@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 1757/2002 - AP. - Por deliberação do conselho de administração de 10 de Abril de 2002:
 
-Marta Maria Pinto Ranito Magalhães Silva e Tânia Cristina Lima Pedrinho Pereira - nomeadas provisoriamente, precedendo concurso, assistentes administrativas do quadro de pessoal do Hospital do Conde de Ferreira, com a remuneração mensal correspondente ao 1.º escalão, índice 192.
+[nome] - nomeadas provisoriamente, precedendo concurso, assistentes administrativas do quadro de pessoal do Hospital do Conde de Ferreira, com a remuneração mensal correspondente ao 1.º escalão, índice 192.
 
-Marcela Fernanda Coelho Oliveira e Maria Luísa Bandeira Cunha - nomeadas provisoriamente, precedendo concurso, auxiliares de alimentação do quadro de pessoal do Hospital do Conde de Ferreira, com a remuneração mensal correspondente ao 1.º escalão, índice 137.
+[nome] - nomeadas provisoriamente, precedendo concurso, auxiliares de alimentação do quadro de pessoal do Hospital do Conde de Ferreira, com a remuneração mensal correspondente ao 1.º escalão, índice 137.
 
-Carla Alexandra Rocha Vilela e Rui Filipe Teixeira Gomes - nomeados provisoriamente, precedendo concurso, auxiliares de apoio e vigilância do quadro de pessoal do Hospital do Conde de Ferreira, com a remuneração mensal correspondente ao 1.º escalão, índice 137.
+[nome] - nomeados provisoriamente, precedendo concurso, auxiliares de apoio e vigilância do quadro de pessoal do Hospital do Conde de Ferreira, com a remuneração mensal correspondente ao 1.º escalão, índice 137.
 
-Ivone Conceição Rodrigues dos Santos - nomeada provisoriamente, precedendo concurso, barbeira/cabeleireira do quadro de pessoal do Hospital do Conde de Ferreira, com a remuneração mensal correspondente ao 1.º escalão, índice 137.
+[nome] - nomeada provisoriamente, precedendo concurso, barbeira/cabeleireira do quadro de pessoal do Hospital do Conde de Ferreira, com a remuneração mensal correspondente ao 1.º escalão, índice 137.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

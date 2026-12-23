@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1050,7 +1052,7 @@ A ... Áreas das freguesias das Angústias, Conceição e Matriz.
 
 B ... Áreas das freguesias da Feteira, moxarife e Zona Turística do Varadouro.
 
-C ... Áreas das freguesias de Castelo Branco e Pedro Miguel.
+C ... Áreas das freguesias de Castelo Branco e [nome].
 
 D ... Restantes áreas do concelho.
 

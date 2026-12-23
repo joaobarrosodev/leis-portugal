@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 No número do Diário da República, a seguir indicado, deve ser considerada a seguinte rectificação:
 
-Por ter saído com inexactidão o aviso n.º 12 010/2009, publicado na 2.ª série do Diário da República, n.º 130, de 8 de Julho de 2009, rectifica-se que, a pág. 26 671, onde se lê «Jaime Silva Barbosa, assistente técnico,» deve ler-se «Jaime Silva Barbosa, assistente operacional,».
+Por ter saído com inexactidão o aviso n.º 12 010/2009, publicado na 2.ª série do Diário da República, n.º 130, de 8 de Julho de 2009, rectifica-se que, a pág. 26 671, onde se lê «[nome], assistente técnico,» deve ler-se «[nome], assistente operacional,».
 
 30 de Julho de 2009. - O Presidente do Conselho Directivo, Francisco Bandeira.
 

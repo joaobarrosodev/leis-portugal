@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 249/2026/2
 
-Na sequência da publicação do [Aviso n.º 5026/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/5026-2026-1068097360) no Diário da República, 2.ª série, n.º 46, de 6 de março de 2026, referente ao regresso antecipado da licença sem remuneração da técnica superior Filipa Tavares Antolin Ramalho Baptista, publica-se o seguinte aviso retificativo:
+Na sequência da publicação do [Aviso n.º 5026/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/5026-2026-1068097360) no Diário da República, 2.ª série, n.º 46, de 6 de março de 2026, referente ao regresso antecipado da licença sem remuneração da técnica superior [nome], publica-se o seguinte aviso retificativo:
 
 Assim, onde se lê «[...], com efeitos a 28 de dezembro de 2025.» deve ler-se «[...], com efeitos a 28 de fevereiro de 2026.».
 

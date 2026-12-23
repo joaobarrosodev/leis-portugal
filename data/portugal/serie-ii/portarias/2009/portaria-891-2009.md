@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,37 +87,37 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de subtenente, os aspirantes da Classe de Técnicos Superiores Navais em Regime de Contrato:
 
-9100508 Cátia Vanessa Félix Rodrigues
+[número] [nome]
 
-9101008 Joana dos Santos Carvalho
+[número] [nome]
 
-9101908 Sara Margarida da Silva Peralta
+[número] [nome]
 
-9102108 Manuel André da Costa Maias
+[número] [nome]
 
-9100308 Ana Raquel Correia Simões
+[número] [nome]
 
-9101408 Janine de Oliveira
+[número] [nome]
 
-9100208 Maria Leonor dos Santos Folgado
+[número] [nome]
 
-9101208 Marta Alexandra Gonçalves Fernandes
+[número] [nome]
 
-9100908 Vera Lúcia de Sousa Soares
+[número] [nome]
 
-9101608 Ângela Luísa de Sousa Coelho
+[número] [nome]
 
-9100108 Ana Sílvia Bernardo Vinhas Frade
+[número] [nome]
 
-9101508 Vanda Elisabete Fontes de Abrantes
+[número] [nome]
 
-9101108 Maria Adelaide Scarlatti de Quádrio Costa Raposo
+[número] [nome]
 
-9101808 Carina Raquel Antunes Esteves
+[número] [nome]
 
 que satisfazem as condições gerais de promoção fixadas e previstas no artigo 299.º e as condições especiais de promoção fixadas no artigo 305.º do mencionado Estatuto, a contar de 04 de Junho de 2009, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da 9104107 subtenente da classe de Técnicos Superiores Navais em Regime de Contrato Rita Gomes Ferreira Anacleto Alonso.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da [número] subtenente da classe de Técnicos Superiores Navais em Regime de Contrato [nome].
 
 16 de Setembro de 2009. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

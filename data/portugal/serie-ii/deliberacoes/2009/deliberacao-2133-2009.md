@@ -4,7 +4,7 @@ id: pt:dre:2542388:por
 title: Deliberação n.º 2133/2009
 short_title: null
 summary: Autoriza a passagem a regime de trabalho de dedicação exclusiva de quarenta e duas horas semanais ao assistente graduado
-  de clínica geral Dr. Rui Manuel Moreira da Rocha Medon
+  de clínica geral Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 2133/2009
 
-Por deliberação do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., datada de 6 de Abril de 2009, foi autorizada a passagem a regime de trabalho de dedicação exclusiva de 42 horas semanais, ao assistente graduado de clínica geral, Rui Manuel Moreira da Rocha Medon, na Administração Regional de Saúde do Norte, I. P./Agrupamento de Centros de Saúde do Grande Porto VI - Porto Ocidental, com efeitos a 1 de Abril de 2009.
+Por deliberação do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., datada de 6 de Abril de 2009, foi autorizada a passagem a regime de trabalho de dedicação exclusiva de 42 horas semanais, ao assistente graduado de clínica geral, [nome], na Administração Regional de Saúde do Norte, I. P./Agrupamento de Centros de Saúde do Grande Porto VI - Porto Ocidental, com efeitos a 1 de Abril de 2009.
 
 13 de Julho de 2009. - O Vice-Presidente do Conselho Directivo, Fernando Manuel Ferreira Araújo.
 

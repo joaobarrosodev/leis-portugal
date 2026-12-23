@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Para os devidos efeitos e considerando que saiu com inexatidão o [Aviso n.º 16
 
 Onde se lê:
 
-"[...] a comissão de serviço, da Técnica Superior, Ana Teresa de Melo Martins Rodrigues, no cargo de Chefe de Unidade de Gestão e Promoção da Receita (cargo de direção intermédia de 3.º grau), pelo período de três anos, com efeitos a 2 de setembro de 2024."
+"[...] a comissão de serviço, da Técnica Superior, [nome], no cargo de Chefe de Unidade de Gestão e Promoção da Receita (cargo de direção intermédia de 3.º grau), pelo período de três anos, com efeitos a 2 de setembro de 2024."
 
 deve ler-se:
 
-"[...] a comissão de serviço, da técnica superior, Ana Teresa de Melo Martins Rodrigues, no cargo de chefe de unidade de Gestão e Promoção da Receita (cargo de direção intermédia de 3.º grau), pelo período de três anos, com efeitos a 3 de setembro de 2024."
+"[...] a comissão de serviço, da técnica superior, [nome], no cargo de chefe de unidade de Gestão e Promoção da Receita (cargo de direção intermédia de 3.º grau), pelo período de três anos, com efeitos a 3 de setembro de 2024."
 
 13 de setembro de 2024. - A Vereadora da Câmara Municipal, Teresa Santos.
 

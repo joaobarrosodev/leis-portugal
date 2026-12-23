@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:911807390:por
 title: Regulamento n.º 390/2025
 short_title: null
-summary: Aprova o Regulamento de Venda de Lotes da Área de Acolhimento Empresarial da Portela de Santa Eulália.
+summary: Aprova o Regulamento de Venda de Lotes da Área de Acolhimento Empresarial [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +103,11 @@ validation:
 
 # Regulamento n.º 390/2025
 
-João Avelino Noronha Rodrigues de Carvalho, Presidente da Câmara Municipal de Ribeira de Pena, para os devidos efeitos, torna público, que a Assembleia Municipal de Ribeira de Pena aprovou o Regulamento de Venda de Lotes da Área de Acolhimento Empresarial da Portela de Santa Eulália - na sua sessão de 28 de fevereiro de 2025, sob proposta da Câmara Municipal de Ribeira de Pena aprovada na sua reunião de 26 de fevereiro de 2025.
+João Avelino Noronha Rodrigues de Carvalho, Presidente da Câmara Municipal de Ribeira de Pena, para os devidos efeitos, torna público, que a Assembleia Municipal de Ribeira de Pena aprovou o Regulamento de Venda de Lotes da Área de Acolhimento Empresarial [nome] - na sua sessão de 28 de fevereiro de 2025, sob proposta da Câmara Municipal de Ribeira de Pena aprovada na sua reunião de 26 de fevereiro de 2025.
 
 13 de março de 2025. - O Presidente da Câmara, Dr. João Noronha.
 
-Regulamento de Venda de Lotes da Área de Acolhimento Empresarial da Portela de Santa Eulália
+Regulamento de Venda de Lotes da Área de Acolhimento Empresarial [nome]
 
 Preâmbulo
 
@@ -113,13 +115,13 @@ Os Municípios têm competência para “promover e apoiar o desenvolvimento de 
 
 Nesta demanda, o Município de Ribeira de Pena assume a necessidade de captação do desenvolvimento económico, incentivando a formação e/ou implementação de atividades económicas que levem à criação de novos postos de trabalho, contribuindo para a fixação da população e a diminuição do despovoamento do interior;
 
-O desenvolvimento deverá ser sustentado, assegurando a qualidade de vida das populações, o que levou à ampliação da Área de Acolhimento Empresarial da Portela de Santa Eulália, sendo, por isso, necessário estabelecer as normas destinadas à alienação dos lotes existentes;
+O desenvolvimento deverá ser sustentado, assegurando a qualidade de vida das populações, o que levou à ampliação da Área de Acolhimento Empresarial [nome], sendo, por isso, necessário estabelecer as normas destinadas à alienação dos lotes existentes;
 
 Nesse sentido, a opção pelo Concurso Público, com critérios definidos, revela-se como a que melhor poderá assegurar o princípio da transparência, da igualdade e da concorrência entre os candidatos interessados na aquisição de lotes;
 
-O projeto de ampliação da Área de Acolhimento Empresarial da Portela de Santa Eulália constitui um projeto de enorme relevância económica para o concelho de Ribeira de Pena, dando resposta à procura de áreas empresariais que podem oferecer lotes de terreno para implantação de uma atividade económica/industrial a preços que, por um lado, possam fomentar e promover a competitividade empresarial e, por outro lado, a competitividade territorial do concelho na captação de investimento e localização de empresas que criem valor acrescentado e emprego no concelho de Ribeira de Pena.
+O projeto de ampliação da Área de Acolhimento Empresarial [nome] constitui um projeto de enorme relevância económica para o concelho de Ribeira de Pena, dando resposta à procura de áreas empresariais que podem oferecer lotes de terreno para implantação de uma atividade económica/industrial a preços que, por um lado, possam fomentar e promover a competitividade empresarial e, por outro lado, a competitividade territorial do concelho na captação de investimento e localização de empresas que criem valor acrescentado e emprego no concelho de Ribeira de Pena.
 
-A ampliação Área de Acolhimento Empresarial da Portela de Santa Eulália da Zona Industrial da Portela de Santa Eulalia implicou um forte investimento na infraestruturação física, cuja candidatura ao Portugal 2020/Portugal 2030 foi aprovada, implicando a obtenção de financiamento comunitário, tendo sido considerado um projeto gerador de receitas que não cobre os custos operacionais, contudo os benefícios económicos e sociais que gera superam os custos associados, demonstrando a relevância deste investimento para o concelho de Ribeira de Pena;
+A ampliação Área de Acolhimento Empresarial [nome] da Zona Industrial da Portela de Santa Eulalia implicou um forte investimento na infraestruturação física, cuja candidatura ao Portugal 2020/Portugal 2030 foi aprovada, implicando a obtenção de financiamento comunitário, tendo sido considerado um projeto gerador de receitas que não cobre os custos operacionais, contudo os benefícios económicos e sociais que gera superam os custos associados, demonstrando a relevância deste investimento para o concelho de Ribeira de Pena;
 
 A atratividade empresarial encontra-se intimamente correlacionada com a capacidade de resposta do território em termos de disponibilização de recursos humanos qualificados e de espaços de acolhimento empresarial adequados às exigências competitivas das empresas, da existência de acessibilidades aos principais polos consumidores, de proximidade aos recursos base do respetivo processo produtivo;
 
@@ -143,7 +145,7 @@ O presente regulamento foi elaborado ao abrigo do disposto no artigo 241.º da C
 
 ###### Artigo 2.º — Âmbito
 
-O presente Regulamento estabelece as normas atinentes à alienação dos lotes inseridos na Área de Acolhimento Empresarial da Portela de Santa Eulália, adiante designada como AAE.
+O presente Regulamento estabelece as normas atinentes à alienação dos lotes inseridos na Área de Acolhimento Empresarial [nome], adiante designada como AAE.
 
 ###### Artigo 3.º — Objetivos Gerais
 
@@ -449,6 +451,6 @@ Quaisquer omissões ou dúvidas relativas à aplicação do presente Regulamento
 
 ###### Artigo 23.º — Entrada em Vigor
 
-O presente Regulamento entra em vigor no dia seguinte à sua publicação no Diário da República, aplicando-se a todas as alienações de lotes existentes na Área de Acolhimento Empresarial da Portela de Santa Eulália realizadas após a sua entrada em vigor.
+O presente Regulamento entra em vigor no dia seguinte à sua publicação no Diário da República, aplicando-se a todas as alienações de lotes existentes na Área de Acolhimento Empresarial [nome] realizadas após a sua entrada em vigor.
 
 318813988

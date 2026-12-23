@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 647/2001 (2.ª série)
 
-Portaria n.º 647/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do ISN, que seja concedida a medalha de cobre de filantropia e dedicação aos nadadores-salvadores António José Clemente Pereira e Luís Filipe Matos Gonçalves Pires, constantes da relação adjunta, que faz parte integrante desta portaria.
+Portaria n.º 647/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do ISN, que seja concedida a medalha de cobre de filantropia e dedicação aos nadadores-salvadores [nome], constantes da relação adjunta, que faz parte integrante desta portaria.
 
 23 de Março de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.
 

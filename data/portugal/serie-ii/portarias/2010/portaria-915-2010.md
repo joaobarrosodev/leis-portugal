@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1132633:por
 title: Portaria n.º 915/2010
 short_title: null
-summary: Graduação em coronel do tenente-coronel SAR NIM 04932780, Agostinho Freitas
+summary: Graduação em coronel do tenente-coronel SAR NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por Portaria de 13 de Maio de 2010 de S. Ex.ª o Chefe do Estado-Maior do Exército, foi graduado no posto de Coronel titular, nos termos do n.º 2 do artigo 12.º do [Decreto-Lei n.º 251/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2009-490421) de 23 de Setembro, o:
 
-Tenente-Coronel SAR 04932780 - Agostinho Rodrigues de Freitas
+Tenente-Coronel SAR [número] - [nome]
 
 Conta a graduação no posto de Coronel titular desde 01 de Março de 2010, data a partir da qual lhe são devidos os respectivos vencimentos.
 

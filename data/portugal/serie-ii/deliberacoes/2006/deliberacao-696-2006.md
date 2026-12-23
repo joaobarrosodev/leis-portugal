@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,19 +86,19 @@ validation:
 
 Deliberação n.º 696/2006. - Por deliberação do conselho de administração deste Hospital de 1 de Fevereiro de 2006:
 
-Ana Sofia Campina Pinheiro Pinto, enfermeira graduada do quadro deste Hospital - autorizada a equiparação a bolseiro para o período de 15 de Março de 2006 a 28 de Fevereiro de 2008.
+[nome], enfermeira graduada do quadro deste Hospital - autorizada a equiparação a bolseiro para o período de 15 de Março de 2006 a 28 de Fevereiro de 2008.
 
 Por deliberação do conselho de administração deste Hospital de 8 de Fevereiro de 2006:
 
-Júlia Macató Alexandre, enfermeira do quadro deste Hospital - autorizada a equiparação a bolseiro, a tempo parcial, para o período de 6 de Outubro de 2005 a 30 de Julho de 2007.
+[nome], enfermeira do quadro deste Hospital - autorizada a equiparação a bolseiro, a tempo parcial, para o período de 6 de Outubro de 2005 a 30 de Julho de 2007.
 
 Por deliberação do conselho de administração deste Hospital de 15 de Fevereiro de 2006:
 
-José António Neutel Martins da Silva, enfermeiro graduado do quadro deste Hospital - autorizada a equiparação a bolseiro, a tempo parcial, para o período de 15 de Fevereiro de 2006 a 13 de Julho de 2007.
+[nome], enfermeiro graduado do quadro deste Hospital - autorizada a equiparação a bolseiro, a tempo parcial, para o período de 15 de Fevereiro de 2006 a 13 de Julho de 2007.
 
 Por deliberação do conselho de administração deste Hospital de 12 de Abril de 2006:
 
-Severino Manuel Camacho Carreira, enfermeiro-supervisor do quadro deste Hospital - autorizada a equiparação a bolseiro, a tempo par-
+[nome], enfermeiro-supervisor do quadro deste Hospital - autorizada a equiparação a bolseiro, a tempo par-
 
 cial, para o período de 23 de Março de 2006 a 10 de Março de 2007.
 

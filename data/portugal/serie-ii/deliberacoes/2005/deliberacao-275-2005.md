@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 275/2005. - Considerando que a sociedade Laboratório Medinfar - Produtos Farmacêuticos, S. A., com sede social na Rua de Manuel Ribeiro de Pavia, 1, 1.º, Venda Nova, 2700-547 Amadora, é detentora da autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, concedida ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, com o registo A006/97, de 12 de Fevereiro, para as instalações sitas na Rua de Jorge Barradas, 18-A e 18-B, 1500 Lisboa;
 
-Considerando que, em 12 de Agosto de 2002, a sociedade remeteu, a este Instituto, o original da autorização provisória com o registo A006/97, de 12 de Fevereiro, e requereu o cancelamento da mencionada autorização provisória, com fundamento no facto de não estar a exercer a actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, na morada acima identificada, tendo obtido o licenciamento de instalações sitas na Zona Industrial do Casal de Colaride, Rua C, lote 0, rés-do-chão, piso 1, Cacém:
+Considerando que, em 12 de Agosto de 2002, a sociedade remeteu, a este Instituto, o original da autorização provisória com o registo A006/97, de 12 de Fevereiro, e requereu o cancelamento da mencionada autorização provisória, com fundamento no facto de não estar a exercer a actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, na morada acima identificada, tendo obtido o licenciamento de instalações sitas na Zona Industrial do [nome], Rua C, lote 0, rés-do-chão, piso 1, Cacém:
 
 O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e do artigo 140.º, n.º 2, alínea b), do Código do Procedimento Administrativo, delibera revogar a autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos de uso humano com o registo A006/97, de 12 de Fevereiro, concedida à sociedade Laboratório Medinfar - Produtos Farmacêuticos, S. A., para as instalações sitas na Rua de Jorge Barradas, 18-A e 18-B, 1500 Lisboa, freguesia de Benfica, concelho de Lisboa, distrito de Lisboa, e ordenar a publicação no Diário da República da presente deliberação, bem como a notificação a todos os interessados da mesma.
 

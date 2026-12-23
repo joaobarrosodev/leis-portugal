@@ -4,7 +4,7 @@ id: pt:dre:1759021:por
 title: Deliberação n.º 1605/2013
 short_title: null
 summary: Técnicos de 2.ª classe de radiologia, aviso n.º 17195/2010 celebração de contratos de trabalho em funções públicas
-  por tempo indeterminado com Márcia Filipa Mendes Dias Amaral, Anabela Tavares Fernandes e Roland Tavares Dias Sousa
+  por tempo indeterminado com [nome], [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3287888:por
 title: Portaria n.º 484/2007
 short_title: null
-summary: Promoção a tenente RC do alferes RC NIM 02521394, Luís Miguel Pinheiro
+summary: Promoção a tenente RC do alferes RC NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Portaria n.º 484/2007
 
-Manda o Chefe do Estado-Maior do Exército promover ao posto de tenente desde 8 de Fevereiro de 2007, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, o alferes 02521394, ALF RC Luís Miguel Pinheiro - CPAE.
+Manda o Chefe do Estado-Maior do Exército promover ao posto de tenente desde 8 de Fevereiro de 2007, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, o alferes [número], [nome] - CPAE.
 
-30 de Maio de 2007. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, José Manuel P. Esperança da Silva, COR INF.
+30 de Maio de 2007. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

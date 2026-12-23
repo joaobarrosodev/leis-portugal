@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ Para cumprimento do disposto no n.º 1 do Artigo 2.º do [Decreto-Lei n.º 34/20
 
 Extracto da acta n.º 25 da reunião pública de 29 de Julho de 2009 e referente à seguinte deliberação: 14 - Ajuste directo para prestação dos serviços de fiscalização da empreitada "EB 1 Venteira 1 - Elaboração/execução de salas de J.I." Amadora - Abertura (Proposta n.º 333/2009).
 
-No tocante ao assunto em epígrafe, foi apresentada uma proposta, subscrita pelo Sr. Vereador Gabriel Oliveira, com o seguinte teor:
+No tocante ao assunto em epígrafe, foi apresentada uma proposta, subscrita pelo Sr. [nome], com o seguinte teor:
 
 "Considerando que:
 
@@ -119,6 +121,6 @@ No tocante ao assunto em epígrafe, foi apresentada uma proposta, subscrita pelo
 
 - Delegar no referido júri, nos termos do n.º 1 do artigo 109.º, conjugado com o n.º 2 do artigo 69.º, as competências previstas no n.º 3 do artigo 50.º, no n.º 5 do artigo 61.º e no n.º 4 do artigo 64.º, todos do mencionado Código, de acordo com o constante nas informações dos serviços."
 
-Deliberação n.º 311/CMA/2009: Aprovada, por unanimidade. Na votação não estava presente o Sr. Vereador Carlos Reis.
+Deliberação n.º 311/CMA/2009: Aprovada, por unanimidade. Na votação não estava presente o Sr. [nome].
 
 302561222

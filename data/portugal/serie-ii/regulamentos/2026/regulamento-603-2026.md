@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -494,7 +496,7 @@ c) Desenvolver e promover projetos de apoio à infância;
 
 d) Gerir e desenvolver o projeto Refeições Saudáveis;
 
-e) Desenvolver a Programação Cultural dos espaços alocados à Junta de Freguesia, como são o Auditório Carlos Paredes, Palácio Baldaya e Cine-Teatro Turim;
+e) Desenvolver a Programação Cultural dos espaços alocados à Junta de Freguesia, como são o Auditório [nome], Palácio Baldaya e Cine-Teatro Turim;
 
 f) Planear, dinamizar e organizar Eventos de Cariz lúdico e cultural na freguesia.
 
@@ -516,7 +518,7 @@ Realizar e apoiar ações de formação dirigidas aos agentes desportivos;
 
 d) Apoiar e promover ações que visem o desenvolvimento de competências pessoais, sociais e pedagógicas, impulsionando ações de formação que proporcionem os valores no desporto;
 
-e) Gerir os equipamentos desportivos da freguesia com gestão direta, nomeadamente o Complexo Desportivo António Livramento e o Complexo Desportivo do Bairro da Boavista;
+e) Gerir os equipamentos desportivos da freguesia com gestão direta, nomeadamente o Complexo Desportivo [nome] e o Complexo Desportivo do Bairro da Boavista;
 
 f) Elaborar programas funcionais das instalações desportivas e acompanhar e apoiar ações de reparação e manutenção;
 

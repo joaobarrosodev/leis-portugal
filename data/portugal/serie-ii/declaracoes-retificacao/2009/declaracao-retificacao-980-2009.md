@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ Declaração de rectificação n.º 980/2009
 
 Para os devidos efeitos se rectifica a deliberação n.º 801/2009, inserida no Diário da República n.º 57 de 23 de Março, onde se lê:
 
-«propõe-se que seja autorizada a transição ... Alexandra Teles Monteiro - no nível remuneratório entre 15 e 19
+«propõe-se que seja autorizada a transição ... [nome] - no nível remuneratório entre 15 e 19
 
 Coimbra, 19 de Fevereiro de 2009»
 
 Deve ler-se:
 
-«foi autorizada a transição ...Alexandra Teles Monteiro - no nível remuneratório entre 19 e 23
+«foi autorizada a transição ...[nome] - no nível remuneratório entre 19 e 23
 
 Coimbra, 9 de Março de 2009»
 

@@ -5,7 +5,7 @@ title: Portaria n.º 467/2015
 short_title: null
 summary: Autoriza o Instituto dos Vinhos do Douro e do Porto, I. P. (IVDP, I. P.) a efetuar a repartição de encargos relativos
   ao contrato de prestação de serviços de promoção, comunicação e assessoria de imprensa nos mercados Brasil, EUA, Canadá
-  e China (incluindo Macau, Hong Kong e Taiwan)
+  e China (incluindo Macau, [nome])
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Ao abrigo do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublic
 
 ###### Artigo 1.º
 
-Fica o Instituto dos Vinhos do Douro e do Porto, I. P. (IVDP, I. P.) autorizado a efetuar a repartição de encargos relativos ao contrato de prestação de serviços de promoção, comunicação e assessoria de imprensa nos mercados Brasil, EUA, Canadá e China (incluindo Macau, Hong Kong e Taiwan) até ao montante de 1.342.569,90 EUR (um milhão, trezentos e quarenta e dois mil, quinhentos e sessenta e nove Euros e noventa cêntimos), acrescido de IVA à taxa legal em vigor.
+Fica o Instituto dos Vinhos do Douro e do Porto, I. P. (IVDP, I. P.) autorizado a efetuar a repartição de encargos relativos ao contrato de prestação de serviços de promoção, comunicação e assessoria de imprensa nos mercados Brasil, EUA, Canadá e China (incluindo Macau, [nome]) até ao montante de 1.342.569,90 EUR (um milhão, trezentos e quarenta e dois mil, quinhentos e sessenta e nove Euros e noventa cêntimos), acrescido de IVA à taxa legal em vigor.
 
 ###### Artigo 2.º
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TMMEL:
 
 Tenente-coronel:
 
-MAJ TMMEL Q 035838-L, Carlos Mendes da Silva, BA 5.
+MAJ TMMEL Q [número], [nome], BA 5.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TMMEL 016436-E, Carlos Miguel de Oliveira, verificada em 2 de Junho de 2004.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TMMEL [número], [nome], verificada em 2 de Junho de 2004.
 
 Conta a antiguidade e os efeitos administrativos desde 2 de Junho de 2004.
 

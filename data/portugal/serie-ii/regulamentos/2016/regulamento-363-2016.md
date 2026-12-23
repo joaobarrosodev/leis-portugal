@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ Assim, fixou-se o valor das taxas municipais segundo o princípio da proporciona
 
 Importa referir, por último, que se optou pela manutenção da estrutura formal tradicionalmente adotada pela Autarquia, ou seja: um Regulamento e respetiva Tabela de Taxas e Outras Receitas que dele faz parte integrante, uma vez que tal feição assegura, simultaneamente, um cabal cumprimento da lei assim como uma efetiva facilidade de leitura, entendimento e aplicação por parte dos serviços e dos sujeitos passivos.
 
-Foram consultadas a ACIFF - Associação Comercial e Industrial da Figueira da Foz, Associação da Hotelaria, Restauração e Similares de Portugal, a Associação de Dinamização e Promoção do Bairro Novo de Figueira da Foz e Associação Gastronómica Figueira com Sabor a Mar, as quais se pronunciaram.
+Foram consultadas a ACIFF - Associação Comercial e Industrial da Figueira da Foz, Associação da Hotelaria, Restauração e Similares de Portugal, a Associação de Dinamização e Promoção do Bairro Novo de Figueira da Foz e Associação [nome] com Sabor a Mar, as quais se pronunciaram.
 
 Finda a consulta, as sugestões apresentadas foram tomadas em consideração na redação final do presente Regulamento.
 

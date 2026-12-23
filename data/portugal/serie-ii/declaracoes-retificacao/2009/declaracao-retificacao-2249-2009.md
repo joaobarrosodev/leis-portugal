@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2249/2009
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 9, de 14 de Janeiro de 2009, a deliberação n.º 129/2009, rectifica-se que onde se lê «Sara Maria Teixeira Graça Monteiro» deve ler-se «Sara Maria Teixeira Graça».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 9, de 14 de Janeiro de 2009, a deliberação n.º 129/2009, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 1 de Setembro de 2009. - O Director de Serviços de Administração, José Luís dos Santos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,21 +92,21 @@ validation:
 
 # Edital n.º 452/2002 (2.ª série)
 
-Edital n.º 452/2002 (2.ª série). - Por despacho de 16 de Janeiro de 2002 do vice-reitor da Universidade Técnica de Lisboa, professor F. Ramôa Ribeiro, proferido por delegação, é constituído, de acordo com o estabelecido no artigo 46.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo edital n.º 646/2001, publicado no Diário da República, 2.ª série, n.º 214, de 14 de Setembro de 2001, para provimento de um lugar de professor associado do 3.º grupo - Antropologia e Sociologia (disciplina de Cultura e Sociedade na Área Islâmica) do Instituto Superior de Ciências Sociais e Políticas, nos seguintes termos:
+Edital n.º 452/2002 (2.ª série). - Por despacho de 16 de Janeiro de 2002 do vice-reitor da Universidade Técnica de Lisboa, professor [nome], proferido por delegação, é constituído, de acordo com o estabelecido no artigo 46.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo edital n.º 646/2001, publicado no Diário da República, 2.ª série, n.º 214, de 14 de Setembro de 2001, para provimento de um lugar de professor associado do 3.º grupo - Antropologia e Sociologia (disciplina de Cultura e Sociedade na Área Islâmica) do Instituto Superior de Ciências Sociais e Políticas, nos seguintes termos:
 
 Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor António Manuel Dias Farinha, professor catedrático da Faculdade de Letras da Universidade de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Letras da Universidade de Lisboa.
 
-Doutor José Carlos Gomes da Silva, professor catedrático do Instituto Superior de Ciências do Trabalho e da Empresa.
+Doutor [nome], professor catedrático do Instituto Superior de Ciências do Trabalho e da Empresa.
 
-Doutor Óscar Soares Barata, professor catedrático do Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
 
-Doutor João Baptista Nunes Pereira Neto, professor catedrático do Instituto Superior de Ciências Socias e Políticas da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Ciências Socias e Políticas da Universidade Técnica de Lisboa.
 
-Doutor Carlos Diogo Pereira Moreira, professor catedrático do Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

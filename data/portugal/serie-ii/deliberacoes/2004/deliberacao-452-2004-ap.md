@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 452/2004 - AP. - Por deliberação do conselho de administração de 28 de Janeiro de 2004 e proposta da enfermeira-directora da mesma data:
 
-Maria do Céu Novais Silva, Maria Inês da Cruz Moreira e Maria Rosária Gomes Duarte do Vale - nomeadas adjuntas da enfermeira-directora, nos termos do despacho, do Ministro da Saúde, n.º 423/2003 e do n.º 4 do artigo 13.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome] - nomeadas adjuntas da enfermeira-directora, nos termos do despacho, do Ministro da Saúde, n.º 423/2003 e do n.º 4 do artigo 13.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 5 de Fevereiro de 2004. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

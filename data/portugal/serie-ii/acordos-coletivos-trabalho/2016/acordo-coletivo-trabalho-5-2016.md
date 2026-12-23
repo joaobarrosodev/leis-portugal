@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -322,9 +324,9 @@ José Luís Correia, na qualidade de Presidente da Câmara Carrazeda de Ansiães
 
 Pela Associação Sindical:
 
-José António Vara Freire, Membro da Direção Nacional e Mandatário
+[nome], Membro da Direção Nacional e Mandatário
 
-Ezequiel Lopes Diegues, na qualidade de Membro da Direção Nacional e Mandatário.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário.
 
 Depositado em 30 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 345/2015, a fls. 80 do Livro n.º 1.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E.P.E., de 11 de Novembro de 2008.
 
-Maria de Fátima Valente João, Maria de Guadalupe Arruda Cruz Moquenco Paraíba, Dulce Maria Alves Vitória Gonçalves e António da Silva Lança Pereira, foram nomeados definitivamente na categoria de assistente administrativo especialista, do quadro de pessoal residual do ex-Hospital de São Paulo - Serpa, tendo precedido concurso interno de acesso limitado, ficando exonerados da anterior categoria à data da tomada de posse.
+[nome], [nome], [nome], foram nomeados definitivamente na categoria de assistente administrativo especialista, do quadro de pessoal residual do ex-Hospital de São Paulo - Serpa, tendo precedido concurso interno de acesso limitado, ficando exonerados da anterior categoria à data da tomada de posse.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

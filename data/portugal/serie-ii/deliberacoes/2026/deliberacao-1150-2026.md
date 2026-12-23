@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1178600880:por
 title: Deliberação n.º 1150/2026
 short_title: null
-summary: Cessação, a pedido, da designação, em regime de substituição, de Ana Sofia de Figueiredo Pereira Casimiro de Albuquerque
-  no cargo de diretora técnica do Centro de Educação e Desenvolvimento de Santa Catarina.
+summary: Cessação, a pedido, da designação, em regime de substituição, de [nome] no cargo de diretora técnica do Centro de
+  Educação e Desenvolvimento de Santa Catarina.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 1150/2026
 
-Ao abrigo do disposto no n.º 6 do artigo 27.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, torna-se público que o Conselho Diretivo da Casa Pia de Lisboa, I. P., em reunião de 10 de setembro de 2026, deliberou dar por finda, a pedido da interessada, a designação, em regime de substituição, da licenciada Ana Sofia de Figueiredo Pereira Casimiro de Albuquerque, no cargo de Diretora Técnica do Centro de Educação e Desenvolvimento de Santa Catarina, cargo de direção intermédia de 3.º grau, com efeitos a 30 de setembro de 2026.
+Ao abrigo do disposto no n.º 6 do artigo 27.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, torna-se público que o Conselho Diretivo da Casa Pia de Lisboa, I. P., em reunião de 10 de setembro de 2026, deliberou dar por finda, a pedido da interessada, a designação, em regime de substituição, da licenciada [nome], no cargo de Diretora Técnica do Centro de Educação e Desenvolvimento de Santa Catarina, cargo de direção intermédia de 3.º grau, com efeitos a 30 de setembro de 2026.
 
 30 de setembro de 2026. - A Diretora da Unidade de Desenvolvimento do Potencial Humano, Maria João Martins Ferreira.
 

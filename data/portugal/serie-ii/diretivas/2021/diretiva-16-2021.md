@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,7 +142,7 @@ Assim sendo, torna-se essencial encontrar soluções alternativas que possam mit
 
 O Regulamento (UE) 2019/943 do Parlamento Europeu e do Conselho, de 5 de junho de 2019, relativo ao mercado interno da eletricidade (Regulamento MIE), obriga à elaboração de uma avaliação europeia de adequação de recursos, para verificar e validar a existência de problemas de adequação que justifiquem a implementação de soluções alternativas para garantir o funcionamento dos sistemas elétricos, nas quais se incluem os mecanismos do tipo de reserva estratégica. Caso se justifique essa avaliação europeia poderá ser complementada por avaliações nacionais.
 
-No entanto, no estudo sobre os riscos de cobertura com base nos cenários e previsões do Relatório de Monitorização da Segurança do Abastecimento do SEN (RMSA-E 2021), a REN identifica as necessidades de reserva operacional para cumprimento dos padrões de segurança do abastecimento, ICP (Índice de Cobertura Probabilístico) e LOLE (Loss of Load Expectation), atualizando as suas necessidades de capacidade para 2022, evidenciando a não garantia da segurança de abastecimento em determinados cenários e a consequente necessidade de reserva adicional.
+No entanto, no estudo sobre os riscos de cobertura com base nos cenários e previsões do Relatório de Monitorização da Segurança do Abastecimento do SEN (RMSA-E 2021), a REN identifica as necessidades de reserva operacional para cumprimento dos padrões de segurança do abastecimento, ICP (Índice de Cobertura Probabilístico) e LOLE (Loss of [nome]), atualizando as suas necessidades de capacidade para 2022, evidenciando a não garantia da segurança de abastecimento em determinados cenários e a consequente necessidade de reserva adicional.
 
 Para responder a situações como esta, no enquadramento dado pelo Regulamento (UE) 2017/2195 da Comissão, de 23 de novembro de 2017, que estabelece orientações relativas ao equilíbrio do sistema elétrico (Regulamento EBGL), no n.º 1 do artigo 26.º está prevista a possibilidade da eventual aplicação de um produto específico no âmbito do mercado de serviços de sistema, sendo a entidade reguladora nacional competente, em conformidade com estabelecido na alínea d) do n.º 4 do artigo 5.º do Regulamento EBGL, responsável pela aprovação dos termos e condições ou metodologias elaborados pelos operadores de rede de transporte de produtos específicos.
 
@@ -172,7 +174,7 @@ São aprovados os termos e condições aplicáveis à banda de reserva de regula
 
 A presente Diretiva entra em vigor no dia seguinte à sua publicação.
 
-3 de novembro de 2021. - O Conselho de Administração: Mariana Oliveira - Pedro Verdelho.
+3 de novembro de 2021. - O Conselho de Administração: [nome] - [nome].
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2021/11/224000000/0014000217.pdf)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,19 +90,19 @@ validation:
 
 Deliberação n.º 359/2005 - AP. - Por deliberação de 25 de Novembro de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, foi autorizada a concessão de regimes de horário acrescido para o Centro de Saúde de Santiago do Cacém, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, conjugado com o estabelecido no despacho n.º 3/92, de 5 de Fevereiro, do Secretário de Estado Adjunto do Ministro da Saúde, tendo o regime de trabalho referido sido atribuído aos profissionais a seguir indicados, com efeitos a partir de 10 de Janeiro de 2005:
 
-Ângela Isabel Veiga A. V. Martins, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Isilda Maria Guerreiro, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Judite Maria Terlica Belchior Henriques, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria do Carmo Gomes S. Cruz, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Teresa Beja P. F. Guerra, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Paulo Jorge Guedes da Silva Mata, enfermeiro graduado.
+[nome], enfermeiro graduado.
 
-Valentina Rosa Simões Parado, enfermeira graduada.
+[nome], enfermeira graduada.
 
 (Não carece de fiscalização prévia.)
 

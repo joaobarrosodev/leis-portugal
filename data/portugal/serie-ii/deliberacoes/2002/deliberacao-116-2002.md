@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,4 +90,4 @@ A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter inte
 
 Assim, a pedido da sociedade Sanofi-Synthelabo - Produtos Farmacêuticos, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Ercefuryl, cápsula dura - 200 mg, consubstanciada no registo n.º 9710608, e anular o respectivo registo no INFARMED.
 
-28 de Novembro de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria,vice-presidente - Emília Alves, vogal.
+28 de Novembro de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - [nome],vice-presidente - Emília Alves, vogal.

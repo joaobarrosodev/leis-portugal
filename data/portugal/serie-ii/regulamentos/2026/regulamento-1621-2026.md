@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -239,7 +241,7 @@ Aprovação
 
 O presente Regulamento, foi aprovado por unanimidade na reunião da Junta de Freguesia que se realizou no passado dia 03 de junho de 2026, em conformidade com o estabelecido na alínea h) do n.º 1 do artigo 16.º do Regime Jurídico das Autarquias Locais, aprovado pelo [Decreto-Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2013-513620) de 12 de setembro.
 
-São Cipriano, 03 de junho de 2026. - O Presidente da Junta de Freguesia, Aníbal Filipe Monteiro Cardoso. - A Secretária da Junta de Freguesia, Ana Maria Pereira Cabral. - O Tesoureiro da Junta de Freguesia, José Luís Silveira Lage.
+São Cipriano, 03 de junho de 2026. - O Presidente da Junta de Freguesia, Aníbal Filipe Monteiro Cardoso. - A Secretária da Junta de Freguesia, Ana Maria Pereira Cabral. - O Tesoureiro da Junta de Freguesia, [nome].
 
 Aprovado em sessão ordinária da Assembleia de Freguesia, realizada no dia 27 de junho de 2026, em conformidade com a alínea f) do n.º 1 do artigo 9.º do Regime Jurídico das Autarquias Locais, aprovado pelo [Decreto-Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2013-513620) de 12 de setembro.
 

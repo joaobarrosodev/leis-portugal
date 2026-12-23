@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,29 +96,29 @@ Deliberação n.º 437/2005 - AP. - Por deliberação de sessão de 27 de Julho 
 
 Celebrados contratos de trabalho a termo certo, nos termos do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, eventualmente renováveis por igual período até ao limite de seis meses, para o exercício de funções correspondentes à categoria de enfermeiro, nível 1, com efeitos às datas abaixo indicadas:
 
-Alexandra Sofia Manso Tomás Fernandes Caseiro - 20 de Agosto de 2004.
+[nome] - 20 de Agosto de 2004.
 
-Ana Cristina Brás Nunes Tomaz - 11 de Agosto de 2004.
+[nome] - 11 de Agosto de 2004.
 
-Catarina Alexandra Querido da Cruz - 20 de Agosto de 2004.
+[nome] - 20 de Agosto de 2004.
 
-Catarina Mendes Beirão - 20 de Agosto de 2004.
+[nome] - 20 de Agosto de 2004.
 
-Cátia Alexandra Dias Moreira Afonso - 27 de Agosto de 2004.
+[nome] - 27 de Agosto de 2004.
 
-Daniela Rute Marques Ferreira Cruz - 6 de Agosto de 2004.
+[nome] - 6 de Agosto de 2004.
 
-Fernanda Isabel Anselmo Fonseca - 2 de Setembro de 2004.
+[nome] - 2 de Setembro de 2004.
 
-Natércia Lourenço Carvalho - 6 de Agosto de 2004.
+[nome] - 6 de Agosto de 2004.
 
-Neusa Cristina Cavaco Palma - 2 de Setembro de 2004.
+[nome] - 2 de Setembro de 2004.
 
-Sónia Isabel de Jesus Correia - 6 de Agosto de 2004.
+[nome] - 6 de Agosto de 2004.
 
-Tânia Isabel Alves Nobre - 9 de Agosto de 2004.
+[nome] - 9 de Agosto de 2004.
 
-Vera Lúcia Cordeiro Martins - 6 de Agosto de 2004.
+[nome] - 6 de Agosto de 2004.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

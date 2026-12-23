@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ validation:
 
 # Deliberação n.º 17/2003
 
-Deliberação n.º 17/2003. - Deliberação de transmissão de alvará para o exercício da actividade de radiodifusão sonora local de que é titular Emissora Independente de Águeda - Rádio Botaréu, C. R. L., a favor de Sons de Botaréu - Actividade de Rádio, Unipessoal, Lda. (aprovada em reunião plenária de 18 de Dezembro de 2002). - 1 - Em 22 de Outubro de 2001 deu entrada na Alta Autoridade para a Comunicação Social (AACS) um pedido de transmissão de alvará para o exercício da actividade de radiodifusão sonora local de que é titular a Emissora Independente de Águeda - Rádio Botaréu, C. R. L., na frequência de 100,0 MHz, ambas do concelho de Águeda, a favor de Sons de Botaréu - Actividades de Rádio, Unipessoal, Lda., para, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser concedida a devida autorização.
+Deliberação n.º 17/2003. - Deliberação de transmissão de alvará para o exercício da actividade de radiodifusão sonora local de que é titular Emissora Independente [nome] - Rádio Botaréu, C. R. L., a favor de Sons de Botaréu - Actividade de Rádio, Unipessoal, Lda. (aprovada em reunião plenária de 18 de Dezembro de 2002). - 1 - Em 22 de Outubro de 2001 deu entrada na Alta Autoridade para a Comunicação Social (AACS) um pedido de transmissão de alvará para o exercício da actividade de radiodifusão sonora local de que é titular a Emissora Independente [nome] - Rádio Botaréu, C. R. L., na frequência de 100,0 MHz, ambas do concelho de Águeda, a favor de Sons de Botaréu - Actividades de Rádio, Unipessoal, Lda., para, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser concedida a devida autorização.
 
 2 - A AACS, para cumprimento desta sua atribuição, analisou, de acordo com o estipulado no [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, aplicável por força do disposto no n.º 1 do artigo 79.º da [Lei n.º 4/2001](https://diariodarepublica.pt/dr/detalhe/lei/4-2001-386239), de 23 de Fevereiro, os seguintes documentos:
 
-2.1 - Da entidade transmitente, Emissora Independente de Águeda - Rádio Botaréu, C. R. L.:
+2.1 - Da entidade transmitente, Emissora Independente [nome] - Rádio Botaréu, C. R. L.:
 
 a) Requerimento a solicitar a autorização da transmissão de alvará para o exercício da actividade de radiodifusão sonora local;
 
@@ -124,7 +126,7 @@ f) Estatuto editorial.
 
 3 - Da análise dos referidos elementos, conclui-se que:
 
-3.1 - A Emissora Independente de Águeda - Rádio Botaréu, C. R. L., deseja transmitir o seu alvará, que detém há mais de três anos, para a Sons de Botaréu - Actividades de Rádio, Unipessoal, Lda., pelo que se encontra preenchido o requisito temporal estabelecido no n.º 1 do artigo 15.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio;
+3.1 - A Emissora Independente [nome] - Rádio Botaréu, C. R. L., deseja transmitir o seu alvará, que detém há mais de três anos, para a Sons de Botaréu - Actividades de Rádio, Unipessoal, Lda., pelo que se encontra preenchido o requisito temporal estabelecido no n.º 1 do artigo 15.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio;
 
 3.2 - A Sons de Botaréu - Actividades de Rádio, Unipessoal, Lda., é uma pessoa colectiva, satisfazendo, assim, o exigido pelo disposto no n.º 1 do artigo 2.º do decreto-lei acima referido;
 
@@ -138,8 +140,8 @@ f) Estatuto editorial.
 
 3.7 - Perante o estudo de viabilidade económico-financeiro apresentado, verifica-se que satisfaz as condições mínimas tidas como necessárias à emissão de parecer favorável por esta Alta Autoridade.
 
-4 - Nestes termos, a AACS, analisado o processo relativo ao pedido de transmissão do alvará para o exercício da actividade de radiodifusão sonora local de que é titular a Emissora Independente de Águeda - Rádio Botaréu, C. R. L., a favor de Sons de Botaréu - Actividades de Rádio, Unipessoal, Lda., delibera, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, e nos termos do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, aplicável por força do disposto no n.º 1 do artigo 79.º da [Lei n.º 4/2001](https://diariodarepublica.pt/dr/detalhe/lei/4-2001-386239), de 23 de Fevereiro, autorizar a transmissão do referido alvará, do concelho de Águeda, que emite em FM, na frequência de 100,0 MHz.
+4 - Nestes termos, a AACS, analisado o processo relativo ao pedido de transmissão do alvará para o exercício da actividade de radiodifusão sonora local de que é titular a Emissora Independente [nome] - Rádio Botaréu, C. R. L., a favor de Sons de Botaréu - Actividades de Rádio, Unipessoal, Lda., delibera, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, e nos termos do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, aplicável por força do disposto no n.º 1 do artigo 79.º da [Lei n.º 4/2001](https://diariodarepublica.pt/dr/detalhe/lei/4-2001-386239), de 23 de Fevereiro, autorizar a transmissão do referido alvará, do concelho de Águeda, que emite em FM, na frequência de 100,0 MHz.
 
-Esta deliberação foi aprovada por unanimidade com votos a favor de Manuela Matos (relatora), Armando Torres Paulo (presidente), Sebastião Lima Rego, José Garibaldi (vice-presidente), Carlos Veiga Pereira, Maria de Lurdes Monteiro e José Manuel Mendes.
+Esta deliberação foi aprovada por unanimidade com votos a favor de [nome] (relatora), [nome] (presidente), [nome], [nome] (vice-presidente), [nome], [nome].
 
 18 de Dezembro de 2002. - O Presidente, Armando Torres Paulo.

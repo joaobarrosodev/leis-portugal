@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,16 +158,16 @@ c) Possuir experiência profissional no ensino superior politécnico.
 
 Júri do concurso:
 
-Presidente - Prof. Doutor João Alberto Manuel Vara Branco (professor-coordenador da ESEV).
+Presidente - Prof. [nome] (professor-coordenador da ESEV).
 
 Vogais efectivos:
 
-Prof.ª Doutora Ana Paula de Oliveira Cardoso (professora-adjunta da ESEV).
+Prof.ª [nome] (professora-adjunta da ESEV).
 
-Dr.ª Maria Teresa Osório Antas de Barros (professora-adjunta da ESEV).
+Dr.ª [nome] (professora-adjunta da ESEV).
 
 Vogal suplente:
 
-Mestre Álvaro Manuel Teixeira Bonito (professor-adjunto da ESEV e director da Escola Superior de Tecnologia e Gestão de Lamego).
+Mestre [nome] (professor-adjunto da ESEV e director da Escola Superior de Tecnologia e Gestão de Lamego).
 
 17 de Julho de 2002. - Pelo Presidente, (Assinatura ilegível.)

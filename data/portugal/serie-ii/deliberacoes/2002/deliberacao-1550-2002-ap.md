@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1550/2002 - AP. - Por deliberação de 2 de Abril de 2002 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Maria Alcina Morgado Barbeiro, enfermeira, nível 1, em regime de acumulação de funções no Centro de Saúde da Figueira da Foz - autorizada a alteração do regime de doze horas semanais para dezasseis horas semanais. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira, nível 1, em regime de acumulação de funções no Centro de Saúde da Figueira da Foz - autorizada a alteração do regime de doze horas semanais para dezasseis horas semanais. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de Junho de 2002. - A Coordenadora, Maria Hermínia Trindade Simões.

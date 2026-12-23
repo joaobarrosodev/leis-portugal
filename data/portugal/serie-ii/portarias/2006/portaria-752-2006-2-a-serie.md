@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,14 +94,14 @@ validation:
 
 Portaria n.º 752/2006 (2.ª série). - Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao regime de contrato em seguida mencionados sejam promovidos no posto de ASPOF, nos termos da alínea a) do n.º 1 do artigo 296.º e da alínea a) do n.º 1 do artigo 304.º, ambos do EMFAR, com a redacção que lhes foi dada pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, por terem concluído com aproveitamento a instrução complementar da respectiva especialidade:
 
-ASPOFG RHL-OFI 133525-B, Gonçalo Fernandes Farinha, BA 4.
+[nome] [número], [nome], BA 4.
 
-ASPOFG RHL-OFI 133508-B, Marcos Pacheco Rodrigues, DINST.
+[nome] [número], [nome], DINST.
 
-ASPOFG RHL-OFI 128955-B, Lília Maria Sobral Pereira Fernandes, SAS.
+[nome] [número], [nome], SAS.
 
-ASPOFG RHL-OFI 133569-D, Mónica Raquel Soares de Oliveira, CZAA.
+[nome] [número], [nome], CZAA.
 
 Contam a antiguidade e os efeitos administrativos desde 30 de Julho de 2005.
 
-7 de Fevereiro de 2006. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal, João Manuel Mendes de Oliveira, TGEN/PILAV.
+7 de Fevereiro de 2006. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal, [nome], TGEN/PILAV.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ Com o presente regulamento pretende-se a definição dos princípios orientadore
 
 ###### Artigo 3.º — Procedimento
 
-1 - A reserva de espaços, de equipamentos ou de quaisquer serviços complementares (audiovisuais, ou outros) deverá ser realizada junto do secretariado do centro de congressos do LNEC, por telefone (218 443 866), por correio eletrónico (cursos@lnec.pt), ou através do preenchimento de formulário próprio, disponível internamente na intranet.
+1 - A reserva de espaços, de equipamentos ou de quaisquer serviços complementares (audiovisuais, ou outros) deverá ser realizada junto do secretariado do centro de congressos do LNEC, por telefone ([número]), por correio eletrónico ([número]), ou através do preenchimento de formulário próprio, disponível internamente na intranet.
 
 2 - A reserva só se considerará realizada após a receção de comunicação escrita (formulário ou e-mail), devidamente identificado com o nome do evento, o responsável pela reserva, o número de pessoas esperado, sala(s) e/ou espaço(s) necessários e meios técnicos necessários.
 
@@ -146,7 +148,7 @@ Com o presente regulamento pretende-se a definição dos princípios orientadore
 
 4 - As marcações são efetuadas por ordem de entrada nos serviços de secretariado e os eventos LNEC têm sempre prioridade sobre quaisquer outras entidades.
 
-5 - O cancelamento de reserva deve sempre ser efetuado para cursos@lnec.pt.
+5 - O cancelamento de reserva deve sempre ser efetuado para [número].
 
 6 - O cancelamento de reserva, total ou parcial, implica:
 

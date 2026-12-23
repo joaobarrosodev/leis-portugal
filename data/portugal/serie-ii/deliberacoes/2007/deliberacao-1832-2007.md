@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2574463:por
 title: Deliberação n.º 1832/2007
 short_title: null
-summary: Autoriza a Dina Maria Aiveca Gonçalves Romão, auxiliar de acção médica principal, a opção pelo contrato individual
-  de trabalho
+summary: Autoriza a [nome], auxiliar de acção médica principal, a opção pelo contrato individual de trabalho
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +88,6 @@ validation:
 
 # Deliberação n.º 1832/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 22 de Agosto de 2007, foi a Dina Maria Aiveca Gonçalves Romão, auxiliar de acção médica principal do quadro de pessoal do Hospital José Joaquim Fernandes, Beja, autorizada, ao abrigo do artigo16.º do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de Dezembro, a sua opção pelo contrato individual de trabalho com a categoria de assistente administrativa a partir de 1 de Setembro de 2007, cessando nesta data o seu vínculo à função pública. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 22 de Agosto de 2007, foi a [nome], auxiliar de acção médica principal do quadro de pessoal do Hospital José [nome], Beja, autorizada, ao abrigo do artigo16.º do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de Dezembro, a sua opção pelo contrato individual de trabalho com a categoria de assistente administrativa a partir de 1 de Setembro de 2007, cessando nesta data o seu vínculo à função pública. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 3 de Setembro de 2007. - O Presidente do Conselho de Administração, Rui Sousa Santos.

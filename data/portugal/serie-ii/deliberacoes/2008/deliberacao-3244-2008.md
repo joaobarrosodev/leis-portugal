@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ validation:
 
 # Deliberação n.º 3244/2008
 
-Nos termos do disposto nos artigos 35 e 36 do Código de Procedimento Administrativo e do n.º 3 do artigo 5.º da Lei Orgânica do INEM, aprovada pelo [Decreto-Lei n.º 220/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2007-638543), de 29 de Maio, o Conselho Directivo do Instituto Nacional de Emergência Médica, I.P. (INEM, IP) delega, no seu Presidente, coronel-médico Abílio António Ferreira Gomes, e Vogais, licenciado José Pedro Lopes e licenciado Altino Armelim Sá de Almeida, os seguintes poderes, a exercer no âmbito dos pelouros que se lhes encontram atribuídos:
+Nos termos do disposto nos artigos 35 e 36 do Código de Procedimento Administrativo e do n.º 3 do artigo 5.º da Lei Orgânica do INEM, aprovada pelo [Decreto-Lei n.º 220/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2007-638543), de 29 de Maio, o Conselho Directivo do Instituto Nacional de Emergência Médica, I.P. (INEM, IP) delega, no seu Presidente, coronel-médico [nome], e Vogais, licenciado [nome] e licenciado [nome], os seguintes poderes, a exercer no âmbito dos pelouros que se lhes encontram atribuídos:
 
 1 - Ao abrigo da alínea b) do n.º 2 do artigo 21 da Lei n.º 03/2004, de 25 de Janeiro.
 
@@ -156,7 +158,7 @@ Nos termos do disposto nos artigos 35 e 36 do Código de Procedimento Administra
 
 2.10 - Conceder regalias decorrentes do estatuto de trabalhador-estudante, nos termos da [Lei n.º 116/97](https://diariodarepublica.pt/dr/detalhe/lei/116-1997-675641), de 04 de Novembro.
 
-3 - Ao abrigo das alíneas m) e n), do n.º 3, do artigo 3.º, da Lei Orgânica do INEM, aprovada pelo [Decreto-Lei n.º 220/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2007-638543), de 29 de Maio, e do ponto 10 do Regulamento de Transporte de Doentes, aprovado pela [Portaria n.º 1147/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1147-2001-614364), de 28 de Setembro, delega ainda, no Vogal, licenciado José Pedro Lopes, os poderes de:
+3 - Ao abrigo das alíneas m) e n), do n.º 3, do artigo 3.º, da Lei Orgânica do INEM, aprovada pelo [Decreto-Lei n.º 220/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2007-638543), de 29 de Maio, e do ponto 10 do Regulamento de Transporte de Doentes, aprovado pela [Portaria n.º 1147/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1147-2001-614364), de 28 de Setembro, delega ainda, no Vogal, licenciado [nome], os poderes de:
 
 3.1 - Autorizar a emissão de certificados de vistoria;
 

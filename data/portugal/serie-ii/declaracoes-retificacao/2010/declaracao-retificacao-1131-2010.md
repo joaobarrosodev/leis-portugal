@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1131/2010
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 9480/2010 no Diário da República, 2.ª série, n.º 108, de 4 de Junho de 2010, a p. 30898, acto com referência 203312213, rectifica-se que onde se lê «CTFPTRC - Marta Susana de Jesus dos Reis Batista Gameiro - Escola Básica do 2.º Ciclo Com Jardim de Infância de Pataias» deve ler-se «CTFPTRI - Marta Susana de Jesus dos Reis Batista Gameiro - Escola Básica do 1.º Ciclo com Jardim de Infância de Pataias» e ainda onde se lê «CTFPTRI - Cláudia Alexandra Lopes Ferreira» deve ler-se CTFPTRC - Cláudia Alexandra Lopes Ferreira».
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 9480/2010 no Diário da República, 2.ª série, n.º 108, de 4 de Junho de 2010, a p. [número], acto com referência [número], rectifica-se que onde se lê «CTFPTRC - [nome] - Escola Básica do 2.º Ciclo Com Jardim de Infância de Pataias» deve ler-se «CTFPTRI - [nome] - Escola Básica do 1.º Ciclo com Jardim de Infância de Pataias» e ainda onde se lê «CTFPTRI - [nome]» deve ler-se CTFPTRC - [nome]».
 
 4 de Junho de 2010. - A Directora, Maria Manuela de Jesus Faustino Prata.
 

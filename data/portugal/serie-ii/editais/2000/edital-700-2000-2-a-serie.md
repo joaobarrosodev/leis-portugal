@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 700/2000 (2.ª série)
 
-Edital n.º 700/2000 (2.ª série). - 1 - Maria de Fátima Carvalho Rosado, directora da Escola Superior de Tecnologia da Saúde, faz saber que está aberto, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, e 4.º, 15.º, 16.º, n.º 1, 20.º, 21.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, pelo prazo de 30 dias consecutivos a partir da data da publicação do presente edital no Diário da República, concurso documental para admissão de um assistente na área científica de Análises Clínicas e Saúde Pública, para a licenciatura bietápica de Análises Clínicas e Saúde Pública, da Escola Superior de Tecnologia da Saúde de Coimbra.
+Edital n.º 700/2000 (2.ª série). - 1 - [nome], directora da Escola Superior de Tecnologia da Saúde, faz saber que está aberto, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, e 4.º, 15.º, 16.º, n.º 1, 20.º, 21.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, pelo prazo de 30 dias consecutivos a partir da data da publicação do presente edital no Diário da República, concurso documental para admissão de um assistente na área científica de Análises Clínicas e Saúde Pública, para a licenciatura bietápica de Análises Clínicas e Saúde Pública, da Escola Superior de Tecnologia da Saúde de Coimbra.
 
 2 - Ao presente concurso podem candidatar-se indivíduos, vinculados ou não à Administração Pública, detentores do curso de Análises Clínicas e Saúde Pública das ESTES ou equivalente legal.
 
@@ -174,12 +176,12 @@ g) Adequação do currículo profissional para se integrar nos projectos de inte
 
 13 - Precedendo solicitação ao conselho científico, foram designados para integrar o júri do concurso os seguintes elementos:
 
-Presidente - Ana Cristina Tavares Paixão dos Santos Girão, professora-adjunta da Escola Superior de Tecnologia da Saúde de Coimbra.
+Presidente - [nome], professora-adjunta da Escola Superior de Tecnologia da Saúde de Coimbra.
 
 Vogais:
 
-Maria José Fernandes Morais, professora-adjunta da Escola Superior de Tecnologia da Saúde de Coimbra.
+[nome], professora-adjunta da Escola Superior de Tecnologia da Saúde de Coimbra.
 
-Maria Teresa Monteiro Proença, professora-adjunta da Escola Superior de Tecnologia da Saúde de Coimbra.
+[nome], professora-adjunta da Escola Superior de Tecnologia da Saúde de Coimbra.
 
 19 de Setembro de 2000. - A Directora, Maria de Fátima Carvalho Rosado.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,27 +93,27 @@ Para cumprimento do estipulado no artigo 89.º da Lei Geral do Trabalho em Funç
 
 1 - A alteração obrigatória de posição remuneratória dos trabalhadores abaixo designados, com efeitos a 01/01/2026, atendendo ao disposto no n.º 7 e n.º 8 do artigo 156.º da LTFP, conjugados com Lei do Orçamento de Estado para o ano de 2026:
 
-a) Ricardo Filipe Sousa Fernandes, carreira e categoria de Assistente Técnico, 1.ª posição remuneratória e nível remuneratório n.º 7;
+a) [nome], carreira e categoria de Assistente Técnico, 1.ª posição remuneratória e nível remuneratório n.º 7;
 
-b) Sandra Raquel Duarte Salvado, carreira e categoria de Assistente Técnico, 1.ª posição remuneratória e nível remuneratório n.º 7;
+b) [nome], carreira e categoria de Assistente Técnico, 1.ª posição remuneratória e nível remuneratório n.º 7;
 
-c) António de Amoreira Antunes, carreira e categoria de Assistente Operacional, 1.ª posição remuneratória e nível remuneratório n.º 5;
+c) [nome], carreira e categoria de Assistente Operacional, 1.ª posição remuneratória e nível remuneratório n.º 5;
 
-d) Artur Manuel Farinha Leal, carreira e categoria de Assistente Operacional, 1.ª posição remuneratória e nível remuneratório n.º 5;
+d) [nome], carreira e categoria de Assistente Operacional, 1.ª posição remuneratória e nível remuneratório n.º 5;
 
-e) Artur Manuel Geraldes Ramos, carreira e categoria de Assistente Operacional, 1.ª posição remuneratória e nível remuneratório n.º 5;
+e) [nome], carreira e categoria de Assistente Operacional, 1.ª posição remuneratória e nível remuneratório n.º 5;
 
-f) Carlos Miguel Paulos Garcia Clemente, carreira e categoria de Assistente Operacional, 1.ª posição remuneratória e nível remuneratório n.º 5;
+f) [nome], carreira e categoria de Assistente Operacional, 1.ª posição remuneratória e nível remuneratório n.º 5;
 
-g) Jaime Francisco Caria Rito, carreira e categoria de Assistente Operacional, 1.ª posição remuneratória e nível remuneratório n.º 5;
+g) [nome], carreira e categoria de Assistente Operacional, 1.ª posição remuneratória e nível remuneratório n.º 5;
 
-h) Vítor Manuel Gonçalves de Sousa, carreira e categoria de Assistente Operacional, 1.ª posição remuneratória e nível remuneratório n.º 5;
+h) [nome], carreira e categoria de Assistente Operacional, 1.ª posição remuneratória e nível remuneratório n.º 5;
 
-i) Ana Rita Gonçalves Martins, carreira e categoria de Assistente Operacional, 1.ª posição remuneratória e nível remuneratório n.º 5;
+i) [nome], carreira e categoria de Assistente Operacional, 1.ª posição remuneratória e nível remuneratório n.º 5;
 
-j) Maria de Lurdes Antunes Dos Santos, carreira e categoria de Assistente Operacional, 1.ª posição remuneratória e nível remuneratório n.º 5;
+j) [nome], carreira e categoria de Assistente Operacional, 1.ª posição remuneratória e nível remuneratório n.º 5;
 
-k) Rosa Maria Gil Gonçalves Mota, carreira e categoria de Assistente Operacional, 1.ª posição remuneratória e nível remuneratório n.º 5.
+k) [nome], carreira e categoria de Assistente Operacional, 1.ª posição remuneratória e nível remuneratório n.º 5.
 
 2 - Determina-se assim a alteração do posicionamento remuneratório obrigatório, para a posição seguinte àquela em que se encontram em resultado das avaliações de desempenho.
 

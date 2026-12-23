@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ Declaração de rectificação n.º 1327/2009
 
 Para os devidos efeitos se declara que o despacho n.º 9833/2009, de 1 de Abril, publicado no Diário da República, 2.ª série, n.º 70, de 9 de Abril de 2009, saiu com a seguinte inexactidão, que assim se rectifica:
 
-No segundo parágrafo, onde se lê «Associação S. Julião» deve ler-se «AssociaSão Julião».
+No segundo parágrafo, onde se lê «Associação S. Julião» deve ler-se «[nome]».
 
 18 de Maio de 2009. - Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Ascenso Luís Seixas Simões, Secretário de Estado do Desenvolvimento Rural e das Florestas.
 

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1289,7 +1291,7 @@ Taxas e licenças
 | 7. Transporte de animais ou cadáver a pedido do dono ou detentor | 25,60 |
 | Nota. - Aos valores acima referidos acresce IVA à taxa legal em vigor. |  |
 | CAPÍTULO XIXEQUIPAMENTOS CULTURAIS |  |
-| Biblioteca Municipal “ Maria Natércia Ruivo” |  |
+| Biblioteca Municipal “ [nome]” |  |
 | 1. Cartões de Utilizador: |  |
 | 1.1. Primeira Via | Gratuita |
 | 1.2. Segunda Via | 2,50 |
@@ -1322,7 +1324,7 @@ Taxas e licenças
 | * Descontos: Têm desconto de 50 % os bilhetes de escola, de 25 % os bilhetes de estudante, seniores de idade igual ou maior a 65 anos, grupos com mais de 10 pessoas, portadores de deficiência e militares |  |
 | Rota da Tolerância, Liberdade e da Paz |  |
 | 1. Passaporte | 1,00 |
-| 1.1. O passaporte pode ser adquirido em qualquer dos três espaços museológicos (Museu Fronteira da Paz - Vilar Formoso, Museu Aristides Sousa Mendes - Carregal do Sal e Museu Judaico de Belmonte) |  |
+| 1.1. O passaporte pode ser adquirido em qualquer dos três espaços museológicos (Museu Fronteira da Paz - Vilar Formoso, Museu [nome] - Carregal do Sal e Museu Judaico de Belmonte) |  |
 | 1.2. Desconto de 50 % com a apresentação do passaporte nos museus, exceto no museu onde foi adquirido. O desconto é válido apenas para 1 visita a cada espaço |  |
 | CAPÍTULO XXEQUIPAMENTOS DESPORTIVOS |  |
 | Picadeiro d’El Rey (Iva incluído à taxa legal) |  |
@@ -1538,7 +1540,7 @@ Taxas e licenças
 | 7. Cadeiras - por unidade e por dia | 0,50 |
 | 8. Mesas redondas 1,20 m - por unidade e por dia | 1,00 |
 | 9. Mesas 2,20 m x 0,80 m - por unidade e por dia | 1,00 |
-| CAPÍTULO XXIIIIMACULADA BUSINESS CENTER (IVA INCLUÍDO À TAXA LEGAL) |  |
+| CAPÍTULO XXIIIIMACULADA BUSINESS CENTER ([nome] À TAXA LEGAL) |  |
 | 1. Sala de Trabalho - por m2 e por mês ou fração |  |
 | 1.1. Modalidade Incubação |  |
 | 1.1.1. Pré Incubação | 4,00 |

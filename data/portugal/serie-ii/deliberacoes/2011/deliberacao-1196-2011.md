@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:828967:por
 title: Deliberação n.º 1196/2011
 short_title: null
-summary: Cessação da mobilidade interna da assistente de medicina geral e familiar Maria Armandina Alves Martins Moutinho
+summary: Cessação da mobilidade interna da assistente de medicina geral e familiar [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho Directivo de 12/04/2011, da Administração Regional de Saúde do Centro, I. P.:
 
-Maria Armandina Alves Martins Moutinho - Assistente de Medicina Geral e Familiar do mapa de pessoal da ARSC,IP - ACES Pinhal Interior Norte I - CS de Arganil, autorizada a cessação da mobilidade interna na categoria no Centro de Saúde de Santa Cruz das Flores, com efeitos a 14/05/2011. (Isento de fiscalização prévia do TC)
+[nome] - Assistente de Medicina Geral e Familiar do mapa de pessoal da ARSC,IP - ACES Pinhal Interior Norte I - CS de Arganil, autorizada a cessação da mobilidade interna na categoria no Centro de Saúde de Santa Cruz das Flores, com efeitos a 14/05/2011. (Isento de fiscalização prévia do TC)
 
 24 de Maio de 2011. - O Presidente do Conselho Directivo, Dr. João Pedro Pimentel.
 

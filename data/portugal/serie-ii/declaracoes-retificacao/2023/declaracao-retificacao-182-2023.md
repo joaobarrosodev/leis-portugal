@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República o [Despacho n.º 14398/2022](https://diariodarepublica.pt/dr/detalhe/despacho/14398-2022-204808080), 2.ª série, n.º 240, de 15 de dezembro de 2022, procede-se à retificação do mesmo, nos seguintes termos:
 
-Onde se lê «Rui Miguel Norberto Nunes, em regime de tempo parcial 15 % no período de 06/10/2022 a 28/02/2022» deve ler-se «Rui Miguel Norberto Nunes, em regime de tempo parcial 25 % no período de 06/10/2021 a 28/02/2022».
+Onde se lê «[nome], em regime de tempo parcial 15 % no período de 06/10/2022 a 28/02/2022» deve ler-se «[nome], em regime de tempo parcial 25 % no período de 06/10/2021 a 28/02/2022».
 
 23 de fevereiro de 2023. - O Presidente, João Miguel Raimundo Peres Moutão.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 129/2001 (2.ª série)
 
-Declaração n.º 129/2001 (2.ª série). - Sob proposta do investigador responsável do Projecto Coordenação Nacional do Rastreio de Cancro de Mama, no uso dos poderes que me foram delegados como presidente do conselho directivo da Faculdade de Medicina da Universidade de Coimbra, por despacho do reitor da Universidade de Coimbra, publicado no Diário da República, 2.ª série, n.º 13, de 16 de Janeiro de 2001, subdelego no Prof. Doutor Vítor José Lopes Rodrigues competência para autorizar a realização de despesas com aquisição de bens e serviços dentro do respectivo Projecto, até ao montante de 2 500 000$00, e para pagamento das mesmas, até ao montante de 1 000 000$00.
+Declaração n.º 129/2001 (2.ª série). - Sob proposta do investigador responsável do Projecto Coordenação Nacional do Rastreio de Cancro de Mama, no uso dos poderes que me foram delegados como presidente do conselho directivo da Faculdade de Medicina da Universidade de Coimbra, por despacho do reitor da Universidade de Coimbra, publicado no Diário da República, 2.ª série, n.º 13, de 16 de Janeiro de 2001, subdelego no Prof. [nome] competência para autorizar a realização de despesas com aquisição de bens e serviços dentro do respectivo Projecto, até ao montante de 2 500 000$00, e para pagamento das mesmas, até ao montante de 1 000 000$00.
 
 Consideram-se ratificados os actos que hajam sido praticados pelo investigador responsável no âmbito do Projecto acima referido.
 

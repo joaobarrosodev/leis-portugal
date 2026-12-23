@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 194/2000 - AP. - Por deliberação de 24 de Novembro de 1999 do conselho de administração deste Centro:
 
-João Pedro Marques Arede Simões e Paula Cristina Miguel Azevedo, auxiliares de acção médica, do quadro de pessoal deste Centro, de nomeação definitiva - nomeados, em comissão de serviço, mediante prévia aprovação em concurso, na categoria de telefonistas, escalão 2, índice 130, da carreira de telefonista, do quadro do mesmo Centro.
+[nome], auxiliares de acção médica, do quadro de pessoal deste Centro, de nomeação definitiva - nomeados, em comissão de serviço, mediante prévia aprovação em concurso, na categoria de telefonistas, escalão 2, índice 130, da carreira de telefonista, do quadro do mesmo Centro.
 
-Lúcia dos Santos Lucas, auxiliar administrativa, nomeada, em regime de comissão extraordinária de serviço, para exercer funções no Instituto Superior de Engenharia de Coimbra - nomeada, em comissão de serviço, mediante prévia aprovação em concurso, na categoria de telefonista, escalão 3, índice 140, da carreira de telefonista, do quadro deste Centro Regional de Oncologia de Coimbra do Instituto Português de Oncologia de Francisco Gentil.
+[nome], auxiliar administrativa, nomeada, em regime de comissão extraordinária de serviço, para exercer funções no Instituto Superior de Engenharia de Coimbra - nomeada, em comissão de serviço, mediante prévia aprovação em concurso, na categoria de telefonista, escalão 3, índice 140, da carreira de telefonista, do quadro deste Centro Regional de Oncologia de Coimbra do Instituto Português de Oncologia de Francisco Gentil.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

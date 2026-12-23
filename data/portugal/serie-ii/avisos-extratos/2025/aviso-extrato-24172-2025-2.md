@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Procedimento concursal comum para preenchimento de 1 posto de trabalho na carrei
 
 Homologação da lista unitária de ordenação final
 
-1 - Nos termos e para os efeitos previstos no n.º 4 do artigo 25.º da Portaria n.º 233/2022, de 9 de setembro, torna-se público que as listas unitárias de ordenação final dos candidatos aprovados no procedimento concursal comum para ocupação de um posto de trabalho previsto e não ocupado, da carreira/categoria de Assistente Operacional, do mapa de pessoal da Freguesia de Pontével, visando o exercício de funções em regime de contrato de trabalho em funções públicas a termo resolutivo certo, cujo aviso de abertura foi publicado no Diário da República, 2.ª série, [Aviso (extrato) n.º 7268/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/7268-2025-911344368), de 18/03/2025, bem como na Bolsa de Emprego Público com as referências OE202503/0782, foi homologada pela Junta de Freguesia de Pontével, em 25/09/2025, encontrando-se a mesma disponibilizada na página eletrónica em, https://www.jf-pontevel.pt/, e no lugar de estilo da Freguesia de Pontével, sita na Rua Mateus Peixoto Barreto n.º 1, 2070-430 Pontével.
+1 - Nos termos e para os efeitos previstos no n.º 4 do artigo 25.º da Portaria n.º 233/2022, de 9 de setembro, torna-se público que as listas unitárias de ordenação final dos candidatos aprovados no procedimento concursal comum para ocupação de um posto de trabalho previsto e não ocupado, da carreira/categoria de Assistente Operacional, do mapa de pessoal da Freguesia de Pontével, visando o exercício de funções em regime de contrato de trabalho em funções públicas a termo resolutivo certo, cujo aviso de abertura foi publicado no Diário da República, 2.ª série, [Aviso (extrato) n.º 7268/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/7268-2025-911344368), de 18/03/2025, bem como na Bolsa de Emprego Público com as referências OE202503/0782, foi homologada pela Junta de Freguesia de Pontével, em 25/09/2025, encontrando-se a mesma disponibilizada na página eletrónica em, https://www.jf-pontevel.pt/, e no lugar de estilo da Freguesia de Pontével, sita na Rua [morada], [morada] Pontével.
 
 2 - Após cumpridas todas as formalidades legais, mais determino, que se iniciem os trâmites legais tendo em vista o respetivo recrutamento dos candidatos.
 

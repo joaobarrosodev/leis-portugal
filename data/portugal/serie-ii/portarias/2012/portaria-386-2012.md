@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,145 +110,145 @@ Alferes
 
 NAV
 
-ASPOF NAV 137630 G, Filipe Miguel Pires Rosa - BA6.
+ASPOF NAV [número] G, [nome] - BA6.
 
 RHL-OFI
 
-ASPOF RHL-OFI 137682 K, João Carlos Correia Soares Ribeiro - CRFA.
+[nome] [número] K, [nome] - CRFA.
 
-ASPOF RHL-OFI 137683 H, Carlos Magno Filipe de Oliveira - CRFA.
+[nome] [número] H, [nome] - CRFA.
 
-ASPOF RHL-OFI 137693 E, Bruno André Videira e Castro Rodrigues Viana - HFA.
+[nome] [número] E, [nome] - HFA.
 
-ASPOF RHL-OFI 137690 L, Paulo Tiago de Paiva Bastos - CRFA.
+[nome] [número] L, [nome] - CRFA.
 
-ASPOF RHL-OFI 137689 G, Maria Madalena Marquez Passarinho - BA5.
+[nome] [número] G, [nome] - BA5.
 
-ASPOF RHL-OFI 137691 J, Teresa Isabel Pereira Neves - BA5.
+[nome] [número] J, [nome] - BA5.
 
-ASPOF RHL-OFI 137680 C, João Tiago da Conceição Silva Marques Gil - SDFA.
+[nome] [número] C, [nome] - SDFA.
 
-ASPOF RHL-OFI 137685 D, Patrícia Alexandra Teixeira de Carvalho - CRFA.
+[nome] [número] D, [nome] - CRFA.
 
-ASPOF RHL-OFI 137694 C, Ana Filipa Da Silva Pinto - CZAA.
+[nome] [número] C, [nome] - CZAA.
 
-ASPOF RHL-OFI 137688 J, Daniel Candeias Machado - CRFA.
+[nome] [número] J, [nome] - CRFA.
 
-ASPOF RHL-OFI 137681 A, David José Cordeiro Lavado Cardoso - SDFA.
+[nome] [número] A, [nome] - SDFA.
 
-ASPOF RHL-OFI 137687 L, Tiago Martins de Figueiredo - CRFA.
+[nome] [número] L, [nome] - CRFA.
 
-ASPOF RHL-OFI 137692 G, Gil Manuel Parreira Mourão - CT.
+[nome] [número] G, [nome] - CT.
 
 TINF
 
-ASPOF TINF 137708 G, João Ricardo de Almeida Paiva Loureiro - CA.
+ASPOF TINF [número] G, [nome] - CA.
 
-ASPOF TINF 137636 F, Filipe Manuel Lopes Dias - DCSI.
+ASPOF TINF [número] F, [nome] - DCSI.
 
-ASPOF TINF 137637 D, Vítor Hugo de Bastos Matos - DCSI.
+ASPOF TINF [número] D, [nome] - DCSI.
 
-ASPOF TINF 137633 A, Telmo Ricardo Lucas Gomes - DCSI.
+ASPOF TINF [número] A, [nome] - DCSI.
 
-ASPOF TINF 137634 K, Daniel Duarte Andrade - DCSI.
+ASPOF TINF [número] K, [nome] - DCSI.
 
 TOCC
 
-ASPOF TOCC 137639 L, Rogélio Manuel Nascimento Palma Rodrigues - CA.
+ASPOF TOCC [número] L, [nome] - CA.
 
-ASPOF TOCC 137640 D, Joana Rita do Brito Beldade - BA6.
+ASPOF TOCC [número] D, [nome] - BA6.
 
-ASPOF TOCC 137638 B, Ana Cláudia Paiva Dinis - BA5.
+ASPOF TOCC [número] B, [nome] - BA5.
 
 TOMET
 
-ASPOF TOMET 137699 D, João Pedro Lourenço Farinha de Faria Gomes - CA.
+ASPOF TOMET [número] D, [nome] - CA.
 
-ASPOF TOMET 137653 F, Vanessa Maria de Oliveira Teixeira - BA4.
+ASPOF TOMET [número] F, [nome] - BA4.
 
-ASPOF TOMET 137652 H, Carolina Mourão Correia - CA.
+ASPOF TOMET [número] H, [nome] - CA.
 
-ASPOF TOMET 136656 E, Patrícia Alexandra Borges Guerra - BA4.
+ASPOF TOMET [número] E, [nome] - BA4.
 
 TOCART
 
-ASPOF TOCART 137641 B, Nuno Miguel de Pinho Prado - BA5.
+ASPOF TOCART [número] B, [nome] - BA5.
 
-ASPOF TOCART 137645 E, Jorge André Bento Paz da Silva - BA1.
+ASPOF TOCART [número] E, [nome] - BA1.
 
-ASPOF TOCART 137643 J, João Pedro dos Reis Sousa Queirós - BA4.
+ASPOF TOCART [número] J, [nome] - BA4.
 
-ASPOF TOCART 137644 G, Tiago Alexandre Mestrinho Pereira - BA11.
+ASPOF TOCART [número] G, [nome] - BA11.
 
-ASPOF TOCART 137642 L, Sílvia Maria Amaral da Silva - BA4.
+ASPOF TOCART [número] L, [nome] - BA4.
 
 TODCI
 
-ASPOF TODCI 137650 A, Filipa Alexandra Garcia do Nascimento - CA.
+ASPOF TODCI [número] A, [nome] - CA.
 
-ASPOF TODCI 137648 K, Hugo Henrique Tavares da Silva - CA.
+ASPOF TODCI [número] K, [nome] - CA.
 
-ASPOF TODCI 137649 H, Rui Soares de Azevedo - CA.
+ASPOF TODCI [número] H, [nome] - CA.
 
-ASPOF TODCI 137651 K, Lénia Cristina Monteiro Pinto - CA.
+ASPOF TODCI [número] K, [nome] - CA.
 
 TABST
 
-ASPOF TABST 137656 L, Hugo Miguel Matos Lopes - CFMTFA.
+ASPOF TABST [número] L, [nome] - CFMTFA.
 
-ASPOF TABST 137655 B, Paulo Jorge Bento Amaro - BA6.
+ASPOF TABST [número] B, [nome] - BA6.
 
-ASPOF TABST 137714 A, Márcia Andreia Cruz Pontinha - AFA.
+ASPOF TABST [número] A, [nome] - AFA.
 
-ASPOF TABST 137718 D, Nelson Miguel Guimarães de Oliveira Mendes - BA1.
+ASPOF TABST [número] D, [nome] - BA1.
 
 TPAA
 
-ASPOF TPAA 137663 C, Miguel da Silva Canedo Delgado Martins - BA5.
+ASPOF TPAA [número] C, [nome] - BA5.
 
-ASPOF TPAA 137665 K, Miguel Gomes Ribeiro - DS.
+ASPOF TPAA [número] K, [nome] - DS.
 
-ASPOF TPAA 137658 G, Ricardo Jorge Pessoa Pinhal - DFFA.
+ASPOF TPAA [número] G, [nome] - DFFA.
 
-ASPOF TPAA 137671 D, Inês Faria Galo de Vasconcelos Almeida - DP.
+ASPOF TPAA [número] D, [nome] - DP.
 
-ASPOF TPAA 137659 E, Gabriela Jorge dos Santos - GAEMFA.
+ASPOF TPAA [número] E, [nome] - GAEMFA.
 
-ASPOF TPAA 137660 J, Filipe Samico Costinha - SJD.
+ASPOF TPAA [número] J, [nome] - SJD.
 
-ASPOF TPAA 137672 B, Pedro Gomes Lopes - CRFA.
+ASPOF TPAA [número] B, [nome] - CRFA.
 
-ASPOF TPAA 137715 K, Jorge Luís Rendeiro Cardoso - CFMTFA.
+ASPOF TPAA [número] K, [nome] - CFMTFA.
 
-ASPOF TPAA 137674 J, Sandra Cristina dos Santos da Silva - CFMTFA.
+ASPOF TPAA [número] J, [nome] - CFMTFA.
 
-ASPOF TPAA 137657 J, Gonçalo Nuno Balby Antunes Pombo - AFA.
+ASPOF TPAA [número] J, [nome] - AFA.
 
-ASPOF TPAA 137667 F, Cláudia Cristina de Melo Freire - CFMTFA.
+ASPOF TPAA [número] F, [nome] - CFMTFA.
 
-ASPOF TPAA 137661 G, Vera Lúcia Gonçalves de Melo - BALUM.
+ASPOF TPAA [número] G, [nome] - BALUM.
 
-ASPOF TPAA 137666 H, Bruna Madalena Couto de Sousa - ER3.
+ASPOF TPAA [número] H, [nome] - ER3.
 
-ASPOF TPAA 137662 E, Marisa Silva Alves Manito - AT1.
+ASPOF TPAA [número] E, [nome] - AT1.
 
-ASPOF TPAA 137669 B, Bruno José Teixeira Alves - BA11.
+ASPOF TPAA [número] B, [nome] - BA11.
 
-ASPOF TPAA 137673 L, Maria Susana Faria Pereira - CZAA.
+ASPOF TPAA [número] L, [nome] - CZAA.
 
-ASPOF TPAA 137670 F, Suzana Isabel Camuto Mangova - MUSAR.
+ASPOF TPAA [número] F, [nome] - MUSAR.
 
-ASPOF TPAA 137668 D, Mariana Gomes da Luz - CFMTFA.
+ASPOF TPAA [número] D, [nome] - CFMTFA.
 
 PA
 
-ASPOF PA-OFI 137675 G, Marco André Duarte da Costa - BA11.
+ASPOF PA-OFI [número] G, [nome] - BA11.
 
-ASPOF PA-OFI 137677 C, Tiago de Oliveira Leite - BA4.
+ASPOF PA-OFI [número] C, [nome] - BA4.
 
-ASPOF PA-OFI 137676 E, Tiago Manuel Mendes Rodrigues - AM1.
+ASPOF PA-OFI [número] E, [nome] - AM1.
 
-ASPOF PA-OFI 137679 K, Rui Pedro Duarte Valente Cipriano - GAEMFA.
+ASPOF PA-OFI [número] K, [nome] - GAEMFA.
 
 Contam a antiguidade desde 17 de julho de 2012.
 
@@ -254,6 +256,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-30 de julho de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante Interino, José Manuel Pinheiro Serôdio Fernandes, MGEN/PILAV.
+30 de julho de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante Interino, [nome], MGEN/PILAV.
 
 206318084

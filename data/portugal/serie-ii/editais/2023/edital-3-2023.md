@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -337,19 +339,19 @@ VIII - Constituição do júri
 
 Nos termos do disposto nos artigos 45.º e 46.º do ECDU, conjugado com o artigo 14.º do Regulamento, e nos termos do Despacho Reitoral RT 84/2022, de 18 de novembro de 2022, o júri é composto pelos seguintes membros:
 
-Presidente, por delegação do Reitor: Carlos da Costa Assunção, Professor Catedrático da Escola de Ciências Humanas e Sociais da Universidade de Trás-os-Montes e Alto Douro.
+Presidente, por delegação do Reitor: [nome], Professor Catedrático da Escola de Ciências Humanas e Sociais da Universidade de Trás-os-Montes e Alto Douro.
 
 Vogais:
 
-Tiago Miguel Guterres Neves Sequeira, Professor Catedrático da Universidade de Coimbra;
+[nome], Professor Catedrático da Universidade de Coimbra;
 
-António Manuel Pedro Afonso, Professor Catedrático do Instituto Superior de Economia e Gestão da Universidade de Lisboa;
+[nome], Professor Catedrático do Instituto Superior de Economia e Gestão da Universidade de Lisboa;
 
-Ana Maria Matias Santos Balcão Reis, Professora Associada com Agregação da School of Business & Economics da Universidade Nova de Lisboa;
+[nome], Professora Associada com Agregação da School of Business & Economics da Universidade Nova de Lisboa;
 
-Maria Elisabeth Teixeira Pereira e Rocha, Professora Associada da Universidade de Aveiro;
+[nome], Professora Associada da Universidade de Aveiro;
 
-Pedro Miguel Guerreiro Patolea Pintassilgo, Professor Associado com Agregação da Universidade do Algarve.
+[nome], Professor Associado com Agregação da Universidade do Algarve.
 
 Caso o Presidente do Júri não pertença à área ou domínio científico para o qual é aberto o presente concurso, deve, antes do conhecimento da identidade dos candidatos e dos seus curricula, definir os critérios de que se vai socorrer se, eventualmente, for chamado a exercer a competência de desempate, sendo que, caso não o faça, usará os seguintes critérios de desempate pela ordem a seguir indicada até conseguir o desempate:
 

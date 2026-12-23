@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -202,7 +204,7 @@ O presente regulamento visa pois transpor para o âmbito municipal a nova legisl
 
 Em cumprimento do n.º 1 do artigo 118.º do Código de Procedimento Administrativo e n.º 3 do artigo 62.º do [Decreto-Lei n.º 194/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2009-488144) de 20 de agosto, na sua redação atual, o projeto do presente regulamento, aprovado por deliberação tomada na reunião de Câmara datada de 9 de abril de 2014, foi publicado no Diário da República n.º 109, 2.ª série, em 06/06/2014, foi posto à discussão pública pelo período de 30 dias para recolha de sugestões dos interessados, tendo sido consultada a ERSAR para parecer nos termos do n.º 4 do citado artigo 62.º do [Decreto-Lei n.º 194/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2009-488144) de 20 de agosto, na sua redação atual, que foi positivo.
 
-Findo o prazo de consulta supramencionado pronunciaram-se as seguintes entidades: SUMA - Serviços Urbanos e Meio Ambiente, Sr. Prof. Manuel Arlindo Matos e ERSAR, tendo as sugestões apresentadas sido tomadas em parte em consideração na redação final do presente regulamento, aprovado em reunião de Câmara de 17/09/2014 e na 2.ª reunião da sessão ordinária de setembro de Assembleia Municipal de Aveiro realizada no dia 01/10/2014
+Findo o prazo de consulta supramencionado pronunciaram-se as seguintes entidades: SUMA - Serviços Urbanos e Meio Ambiente, Sr. Prof. [nome], tendo as sugestões apresentadas sido tomadas em parte em consideração na redação final do presente regulamento, aprovado em reunião de Câmara de 17/09/2014 e na 2.ª reunião da sessão ordinária de setembro de Assembleia Municipal de Aveiro realizada no dia 01/10/2014
 
 ### CAPÍTULO I — Disposições gerais
 

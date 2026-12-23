@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2349/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 218, de 10 de Novembro de 2010, a p. 55566, o aviso (extracto) n.º 22908/2010, referente à celebração de contrato por tempo indeterminado para o exercício de funções públicas com Sérgio Paulo Gomes Passos, para ocupação de um posto de trabalho na categoria e carreira de assistente técnico, posição remuneratória 2, no mapa de pessoal deste Instituto - Centro Distrital de Braga, rectifica-se que onde se lê «para a ocupação de um posto de trabalho na categoria e carreira de assistente técnico» deve ler-se «para ocupação de um posto de trabalho na categoria e carreira de técnico superior».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 218, de 10 de Novembro de 2010, a p. 55566, o aviso (extracto) n.º 22908/2010, referente à celebração de contrato por tempo indeterminado para o exercício de funções públicas com [nome], para ocupação de um posto de trabalho na categoria e carreira de assistente técnico, posição remuneratória 2, no mapa de pessoal deste Instituto - Centro Distrital de Braga, rectifica-se que onde se lê «para a ocupação de um posto de trabalho na categoria e carreira de assistente técnico» deve ler-se «para ocupação de um posto de trabalho na categoria e carreira de técnico superior».
 
 10 de Novembro de 2010. - A Directora de Unidade de Gestão Administrativa de Recursos Humanos, Lurdes Lourenço.
 

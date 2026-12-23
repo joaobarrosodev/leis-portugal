@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,9 +107,9 @@ Considerando que a Freguesia de Rio Tinto, empenhada na maior eficácia e efici�
 
 É estabelecido, neste contexto, o presente Acordo Coletivo de Empregador Público, entre:
 
-Junta de Freguesia de Rio Tinto, representada por Nuno Filipe Brito Fonseca, Presidente da Junta de Freguesia de Rio Tinto e
+Junta de Freguesia de Rio Tinto, representada por [nome], Presidente da Junta de Freguesia de Rio Tinto e
 
-SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado por Manuel da Silva Braga, Membro do Secretariado Nacional na qualidade de mandatário.
+SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado por [nome], Membro do Secretariado Nacional na qualidade de mandatário.
 
 ### Capítulo I — Âmbito e Vigência
 
@@ -551,14 +553,14 @@ Rio Tinto, 5 de janeiro de 2016.
 
 Pelo Empregador Público:
 
-Nuno Filipe Brito da Fonseca, na qualidade de Presidente da Junta de Freguesia de Rio Tinto.
+[nome], na qualidade de Presidente da Junta de Freguesia de Rio Tinto.
 
 Pela Associação Sindical:
 
-Manuel da Silva Braga, Membro do Secretariado Nacional do SINTAP, na qualidade de mandatário.
+[nome], Membro do Secretariado Nacional do SINTAP, na qualidade de mandatário.
 
 Depositado em 11 de janeiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 28/2016, a fl. 6 do livro n.º 2.
 
-11 de janeiro de 2016. - A Subdiretora-Geral (no âmbito da competência delegada - [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado em DR 2.ª série, de 30 de outubro), Sílvia Gonçalves.
+11 de janeiro de 2016. - A Subdiretora-Geral (no âmbito da competência delegada - [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado em DR 2.ª série, de 30 de outubro), [nome].
 
 209308134

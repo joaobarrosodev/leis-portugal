@@ -42,7 +42,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:150571193:por#art-42'
     detail: O presente regulamento revoga expressamente o [Regulamento n.º 323/2009] publicado no Diário da República, 2.ª
       série, n.º 144, em 28/07/2009.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -229,7 +231,7 @@ III) Tenha sido declarado voluntariamente, pelo seu detentor, à Junta de Fregue
 
 IV) Tenha sido considerado pela autoridade competente como um risco para a segurança de pessoas ou animais, devido ao seu comportamento agressivo ou especificidade fisiológica.
 
-k) Animal Potencialmente Perigoso - Qualquer animal que, devido às suas características da espécie, comportamento agressivo, tamanho ou potência da mandíbula, possa causar lesão ou morte a pessoas ou outros animais, nomeadamente os cães pertencentes às raças incluídas na Portaria 422/2004, de 24 de Abril - Cão de Fila brasileiro; Dogue argentino; Pit Bul Terrier; Rottweiller; Staffordshire Terrier americano; Staffordshire Bull Terrier; Tosa inu - , bem como os cruzamentos de primeira geração destas, os cruzamentos destas entre si ou cruzamentos destas com outras raças, obtendo assim uma tipologia semelhante a algumas raças ali referidas;
+k) Animal Potencialmente Perigoso - Qualquer animal que, devido às suas características da espécie, comportamento agressivo, tamanho ou potência da mandíbula, possa causar lesão ou morte a pessoas ou outros animais, nomeadamente os cães pertencentes às raças incluídas na Portaria 422/2004, de 24 de Abril - [nome] brasileiro; Dogue argentino; [nome]; Rottweiller; Staffordshire Terrier americano; Staffordshire Bull Terrier; Tosa inu - , bem como os cruzamentos de primeira geração destas, os cruzamentos destas entre si ou cruzamentos destas com outras raças, obtendo assim uma tipologia semelhante a algumas raças ali referidas;
 
 l) Ofensas graves à integridade física - Ofensas ao corpo ou saúde de uma pessoa de forma a:
 

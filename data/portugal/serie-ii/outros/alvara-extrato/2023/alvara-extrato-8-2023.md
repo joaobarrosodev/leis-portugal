@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -94,11 +96,11 @@ validation:
 
 Por alvará de 26 de janeiro de 2023:
 
-Ordem Militar de Sant'Iago da Espada
+Ordem Militar de Sant'[nome]
 
 Grande-Oficial
 
-Prof. Doutor Aires Augusto Nascimento.
+Prof. [nome].
 
 Membro-Honorário
 
@@ -108,51 +110,51 @@ Ordem do Infante D. Henrique
 
 Grã-Cruz
 
-Prof.ª Doutora Miriam Halpern Pereira.
+Prof.ª [nome].
 
-Prof. Doutor Nuno Espinosa Gomes da Silva.
+Prof. [nome].
 
 Grande-Oficial
 
-Engenheiro Fernando Eduardo Machado Vilhena Magalhães Crespo.
+Engenheiro [nome].
 
-Prof. Doutor José Guilherme Xavier de Basto.
+Prof. [nome].
 
-Pedro Cabrita Reis.
+[nome].
 
 Comendador
 
-António Homem Cardoso.
+[nome].
 
-Maestro António Manuel Correia Saiote.
+[nome].
 
-Christopher Bochmann, de nacionalidade inglesa.
+[nome], de nacionalidade inglesa.
 
-Dr. José Nuno Cid Proença.
+Dr. [nome].
 
 Ordem do Mérito
 
 Comendador
 
-Dr. Altamiro da Ressurreição Claro.
+Dr. [nome].
 
-Fernando Domingos Moreira Torres.
+[nome].
 
-Arquiteto Gaspar André Moreira Domingues, a título póstumo.
+Arquiteto [nome], a título póstumo.
 
-Joaquim Maria de São José Cardoso.
+[nome].
 
-Prof. Doutor José Joaquim Salvador Santos Meco.
+Prof. [nome].
 
-Dr. José Mendes Bota.
+Dr. [nome].
 
 Oficial
 
-Manuel João Rodrigues Veloso.
+[nome].
 
 Medalha
 
-Adriano Correia Cardoso.
+[nome].
 
 Membro-Honorário
 
@@ -162,7 +164,7 @@ Ordem da Instrução Pública
 
 Grande-Oficial
 
-Prof. Doutor David António Rodrigues.
+Prof. [nome].
 
 Membro-Honorário
 
@@ -174,11 +176,11 @@ Ordem do Mérito Empresarial
 
 Grande-Oficial
 
-Engenheiro Luís Azevedo de Vasconcellos e Sousa.
+Engenheiro [nome].
 
 Comendador
 
-Joaquim José Mota.
+[nome].
 
 Membro-Honorário
 
@@ -190,9 +192,9 @@ Ordem do Mérito Empresarial
 
 Comendador
 
-Paulo Alexandre Soares Coelho.
+[nome].
 
-Tito Magalhães Gomes.
+[nome].
 
 Por alvará de 25 de janeiro de 2023:
 
@@ -200,7 +202,7 @@ Ordem do Mérito
 
 Grande-Oficial
 
-Dr. Luís Alves Costa, a título póstumo.
+Dr. [nome], a título póstumo.
 
 Por alvará de 22 de dezembro de 2022:
 
@@ -208,7 +210,7 @@ Ordem da Instrução Pública
 
 Grande-Oficial
 
-Prof.ª Doutora Manuela Rosa Coelho Mendonça de Matos Fernandes.
+Prof.ª [nome].
 
 Por alvará de 16 de novembro de 2022:
 
@@ -216,7 +218,7 @@ Ordem do Infante D. Henrique
 
 Comendador
 
-Dr. Myron Nicolatos, de nacionalidade cipriota.
+Dr. [nome], de nacionalidade cipriota.
 
 Por alvará de 10 de setembro de 2022:
 
@@ -224,4 +226,4 @@ Ordem da Instrução Pública
 
 Grande-Oficial
 
-Prof. Doutor Daniel Traça.
+Prof. [nome].

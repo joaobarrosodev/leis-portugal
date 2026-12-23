@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:982055:por
 title: Portaria n.º 817/2007
 short_title: null
-summary: Promoção ao posto de MAJ do CAP TINF (037752-L) Pedro Manuel Lopes dos Reis
+summary: Promoção ao posto de MAJ do CAP TINF ([número]) [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TINF:
 
 Major:
 
-CAP TINF Q (037752-L) Pedro Manuel Lopes dos Reis, COFA.
+CAP TINF Q ([número]) [nome], COFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TINF (048082-H) Rui António Pereira de Almeida, verificada em 5 de Março de 2007.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TINF ([número]) [nome], verificada em 5 de Março de 2007.
 
 Conta a antiguidade e os efeitos administrativos desde 5 de Março de 2007.
 

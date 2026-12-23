@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -147,7 +149,7 @@ Todos os interessados poderão agendar as visitas para todos os dias do ano, exc
 
 ###### Artigo 7.º — Marcações
 
-1 - As marcações devem ser feitas por escrito, remetidas por correio para as seguintes moradas: Câmara Municipal de Almeida, Praça de Liberdade, 6350-132 Almeida ou Turismo Municipal de Almeida, Portas de S. Francisco, 6350 Almeida. Poderão ainda ser remetidas via fax para o n.º 271 570 021 ou por e-mail para o endereço electrónico: turismo.almeida@cm-almeida.pt ou turismoalmeida@sapo.pt.
+1 - As marcações devem ser feitas por escrito, remetidas por correio para as seguintes moradas: Câmara Municipal de Almeida, Praça de Liberdade, 6350-132 Almeida ou Turismo Municipal de Almeida, Portas de S. Francisco, 6350 Almeida. Poderão ainda ser remetidas via fax para o n.º [número] ou por e-mail para o endereço electrónico: [número] ou [número].
 
 2 - A marcação da visita guiada dever ser feita dentro do horário de funcionamento dos Serviços.
 

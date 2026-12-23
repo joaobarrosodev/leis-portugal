@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ e) Desenvolver sistemas de monitorização, acompanhamento e estudo das atividad
 
 a) Membro da equipa reitoral com a tutela da cultura, que preside;
 
-b) Diretor/a do Teatro Académico de Gil Vicente;
+b) Diretor/a do Teatro Académico de [nome];
 
 c) Um/a professor/a designado/a pelo Senado;
 

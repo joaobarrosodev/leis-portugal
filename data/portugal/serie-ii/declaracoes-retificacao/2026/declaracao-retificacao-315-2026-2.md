@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,27 +88,27 @@ No seguimento da publicação do Despacho n.º 2675/2026, de 27 de fevereiro, no
 
 Onde se lê:
 
-«Inês Paiva Sampaio, Técnico de Sistemas e Tecnologias de Informação, em 05-09-2025»
+«[nome], Técnico de Sistemas e Tecnologias de Informação, em 05-09-2025»
 
 deve ler-se:
 
-«Inês Paiva Sampaio, Especialista de Sistemas e Tecnologias de Informação, em 05-09-2025»
+«[nome], Especialista de Sistemas e Tecnologias de Informação, em 05-09-2025»
 
 Onde se lê:
 
-«Gonçalo Manuel Martins Rocha, Técnico de Sistemas e Tecnologias de Informação, em 08-01-2026»
+«[nome], Técnico de Sistemas e Tecnologias de Informação, em 08-01-2026»
 
 deve ler-se:
 
-«Gonçalo Manuel Martins Rocha, Especialista de Sistemas e Tecnologias de Informação, em 08-01-2026»
+«[nome], Especialista de Sistemas e Tecnologias de Informação, em 08-01-2026»
 
 Onde se lê:
 
-«Saúl José Simões Galvão, Técnico de Sistemas e Tecnologias de Informação, em 10-02-2026»
+«[nome], Técnico de Sistemas e Tecnologias de Informação, em 10-02-2026»
 
 deve ler-se:
 
-«Saúl José Simões Galvão, Especialista de Sistemas e Tecnologias de Informação, em 10-02-2026»
+«[nome], Especialista de Sistemas e Tecnologias de Informação, em 10-02-2026»
 
 10 de março de 2026. - O Reitor, Luís Ferreira.
 

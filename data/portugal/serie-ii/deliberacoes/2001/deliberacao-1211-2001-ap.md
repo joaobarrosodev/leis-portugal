@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ Deliberação n.º 1211/2001 - AP. - Por deliberação do conselho de administra
 
 Autorizada a renovação do horário acrescido de quarenta e duas horas semanais, por um período de três meses, com início em 1 de Junho de 2001, aos seguintes enfermeiros do bloco operatório central:
 
-Aníbal José Leite Silva Lopes - enfermeiro graduado.
+[nome] - enfermeiro graduado.
 
-Dulce Carmo Machado Soares Pacheco Coelho - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Isabel Maria Sá Duarte - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Laura Isabel Remédios Couto Gonçalves - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Fernanda Guimarães Silva Rego André Ferreira - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Susana Maria Campos Martins - enfermeira graduada.
+[nome] - enfermeira graduada.
 
 1 de Junho de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

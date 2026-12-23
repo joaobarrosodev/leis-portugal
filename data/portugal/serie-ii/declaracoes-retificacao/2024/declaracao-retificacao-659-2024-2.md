@@ -4,8 +4,7 @@ id: pt:dre:885192170:por
 title: Declaração de Retificação n.º 659/2024/2
 short_title: null
 summary: Retifica o Despacho n.º 7886/2024, publicado no Diário da República, 2.ª série, n.º 137, de 17 de julho de 2024,
-  promoção a Primeiro-Sargento do Segundo-Sargento de Infantaria (2030330) Carlos António Lopes Paralvas, em vagas de 2021,
-  da Guarda Nacional Republicana.
+  promoção a Primeiro-Sargento do Segundo-Sargento de Infantaria ([número]) [nome], em vagas de 2021, da Guarda Nacional Republicana.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,21 +85,21 @@ validation:
 
 # Declaração de Retificação n.º 659/2024/2
 
-Por meu despacho de 31 de julho de 2024, proferido no uso da competência delegada pelo Tenente-General Comandante-Geral, foi promovido ao posto de Primeiro-Sargento, por antiguidade, em vagas de 2021, o atual Primeiro-Sargento de Infantaria (2030330) Carlos António Lopes Paralvas.
+Por meu despacho de 31 de julho de 2024, proferido no uso da competência delegada pelo Tenente-General Comandante-Geral, foi promovido ao posto de Primeiro-Sargento, por antiguidade, em vagas de 2021, o atual Primeiro-Sargento de Infantaria ([número]) [nome].
 
 Assim, relativamente ao Despacho n.º 7886/2024, publicado no Diário da República, 2.ª série, n.º 137, de 17 de julho de 2024, retifica-se que onde se lê:
 
-"Segundo-Sargento de Infantaria (2030330) Carlos António Lopes Paralvas, em 1 de janeiro de 2018.
+"Segundo-Sargento de Infantaria ([número]) [nome], em 1 de janeiro de 2018.
 
-Fica colocado na lista de antiguidade da sua categoria, quadro e posto, à esquerda do Primeiro-Sargento de Infantaria (2040517) Gilberto António da Costa Ferreira Monteiro e à direita da Primeiro-Sargento de Infantaria (2090203) Patrícia Daniela Ferreira de Oliveira.
+Fica colocado na lista de antiguidade da sua categoria, quadro e posto, à esquerda do Primeiro-Sargento de Infantaria ([número]) [nome] e à direita da Primeiro-Sargento de Infantaria ([número]) [nome].
 
 Tem direito ao vencimento pelo novo posto, desde o dia 1 de outubro de 2019, por força do despacho do Ex.mo Comandante do Comando da Administração dos Recursos Internos, de 1 de outubro de 2019, exarado na informação n.º I438921-201909-DRH, de 26 de setembro de 2019."
 
 deve ler-se:
 
-"Segundo-Sargento de Infantaria (2030330) Carlos António Lopes Paralvas, em 1 de julho de 2021.
+"Segundo-Sargento de Infantaria ([número]) [nome], em 1 de julho de 2021.
 
-Fica colocado na lista de antiguidade da sua categoria, quadro e posto, à esquerda da Primeiro-Sargento de Infantaria (2070110) Maria do Rosário Ferreira Coelho e à direita do Primeiro-Sargento de Infantaria (2100106) Paulo Jorge Martins Carvalho.
+Fica colocado na lista de antiguidade da sua categoria, quadro e posto, à esquerda da Primeiro-Sargento de Infantaria ([número]) [nome] e à direita do Primeiro-Sargento de Infantaria ([número]) [nome].
 
 Tem direito ao vencimento pelo novo posto, desde o dia 23 de dezembro de 2021, por força do meu despacho, de 23 de dezembro de 2021, exarado na informação n.º I569536-202112-DRH, de 22 de dezembro de 2021."
 

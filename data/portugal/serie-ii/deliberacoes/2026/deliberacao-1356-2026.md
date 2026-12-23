@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Nos termos da Lei Orgânica e dos Estatutos do Instituto de Informática, IP (II
 
 Neste âmbito, e em conformidade com o disposto no artigo 2.º da referida [Portaria n.º 232/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/232-2026-1126594012), através da [Deliberação n.º 17/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/17-2026-994000305), de 28 de maio, foram criadas as unidades orgânicas flexíveis, designadas por unidades, entre as quais se inclui a Unidade de Contratação Pública, pelo que compete, a fim de assegurar o regular funcionamento dos serviços, designar o respetivo Dirigente.
 
-Nestes termos, e ao abrigo das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, a licenciada Susana Cristina Gamito Fernandes Baptista, para exercer, em regime de substituição, o cargo de Diretora da Unidade de Contratação Pública.
+Nestes termos, e ao abrigo das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, a licenciada [nome], para exercer, em regime de substituição, o cargo de Diretora da Unidade de Contratação Pública.
 
 A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
@@ -117,40 +119,6 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota curricular
 
-Dados pessoais:
-
-Nome: Susana Cristina Gamito Fernandes Baptista.
-
-Data de nascimento: [data].
-
-Nacionalidade: Portuguesa.
-
-Habilitações académicas e profissionais:
-
-Licenciatura em Direito, pela Faculdade de Direito da Universidade Lusíada de Lisboa (2006); Pós-Graduação (frequência) em Direito e Prática da Contratação Pública, Faculdade de Direito da Universidade Católica Portuguesa (2019);
-
-Pós-Graduação (frequência) em Direito dos Concursos, no Instituto de Ciências Jurídico-Políticas, da Faculdade de Direito da Universidade de Lisboa (2011);
-
-Pós-Graduação (frequência) em Contencioso Administrativo, no Instituto de Ciências Jurídico-Políticas, da Faculdade de Direito da Universidade de Lisboa (2009);
-
-Programa de Formação em Gestão Pública - FORGEP, no ISCTE - Instituto Universitário de Lisboa (2013);
-
-Diploma de Especialização em Compras e Contratação Pública - DECCP, no INA - Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas (2012);
-
-Diploma de Especialização Jurídica na Administração Pública - DEJUR, no INA - Instituto Nacional de Administração, I. P. (2010);
-
-Frequência de ações de formação nas áreas jurídicas, recursos humanos, contratação pública e informática.
-
-Experiência profissional:
-
-Coordenadora da Área de Contratação Pública do Instituto de Informática, I. P., desde janeiro de 2024;
-
-Diretora do Gabinete Jurídico e da Contratação do Laboratório Nacional de Energia e Geologia, I. P. - LNEG, I. P., de junho de 2013 a dezembro de 2023;
-
-Técnica Superior no Gabinete Jurídico e da Contratação do Laboratório Nacional de Energia e Geologia, I. P. - LNEG, I. P., entre agosto de 2012 e maio de 2013;
-
-Técnica Superior na Direção de Serviços de Apoio Jurídico e Contencioso da Secretaria-Geral do Ministério da Economia e do Emprego, entre julho de 2006 e julho de 2012;
-
-Assistente administrativa na Inspeção-Geral de Jogos, entre junho de 2001 e julho de 2006.
+[…]
 
 320066421

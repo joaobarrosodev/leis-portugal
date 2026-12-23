@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 340/2000 - AP
 
-Deliberação n.º 340/2000 - AP. - Por deliberação dos conselhos de administração do Hospital de São Bernardo - Setúbal e do Hospital Ortopédico Sant'Iago do Outão, respectivamente, de 22 de Dezembro de 1999 e 5 de Janeiro de 2000:
+Deliberação n.º 340/2000 - AP. - Por deliberação dos conselhos de administração do Hospital de São Bernardo - Setúbal e do Hospital Ortopédico Sant'[nome], respectivamente, de 22 de Dezembro de 1999 e 5 de Janeiro de 2000:
 
-Alda Cristina Profano Nunes Tito Lívio, enfermeira, do Hospital de São Bernardo - Setúbal - autorizada a praticar o regime de acumulação de funções neste Hospital, de 19 horas semanais, com início em 18 de Janeiro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira, do Hospital de São Bernardo - Setúbal - autorizada a praticar o regime de acumulação de funções neste Hospital, de 19 horas semanais, com início em 18 de Janeiro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 25 de Janeiro de 2000. - O Director, Alfredo Lacerda Cabral.

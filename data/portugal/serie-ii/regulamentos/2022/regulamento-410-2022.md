@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182712909:por
 title: Regulamento n.º 410/2022
 short_title: null
-summary: Regulamento do Prémio Municipal de Arquitetura João Álvaro Rocha
+summary: Regulamento do Prémio Municipal de Arquitetura [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ validation:
 
 # Regulamento n.º 410/2022
 
-Regulamento do Prémio Municipal de Arquitetura João Álvaro Rocha
+Regulamento do Prémio Municipal de Arquitetura [nome]
 
-António Domingos da Silva Tiago, Presidente da Câmara Municipal da Maia, no uso da competência que lhe é conferida pela alínea b) do artigo 35.º do anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, submete para publicação o Regulamento Municipal do Prémio Municipal de Arquitetura João Álvaro Rocha, aprovado na reunião de câmara de 7 de fevereiro de 2022 e na reunião da assembleia municipal de 25 de fevereiro de 2022, nos seguintes termos:
+António Domingos da Silva Tiago, Presidente da Câmara Municipal da Maia, no uso da competência que lhe é conferida pela alínea b) do artigo 35.º do anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, submete para publicação o Regulamento Municipal do Prémio Municipal de Arquitetura [nome], aprovado na reunião de câmara de 7 de fevereiro de 2022 e na reunião da assembleia municipal de 25 de fevereiro de 2022, nos seguintes termos:
 
-Ao dar o nome do arquiteto João Álvaro Rocha ao Prémio Municipal de Arquitetura, pretende-se reconhecer o trabalho deste arquiteto em prol da qualidade da arquitetura e do urbanismo, trabalho esse indelevelmente associado ao concelho e à cidade da Maia, onde se localizam as suas maiores e mais complexas obras, como toda a esteira de inserção urbana da Linha Verde do Metro do Porto e os conjuntos habitacionais do Programa Especial de Realojamento (PER), entre muitas outras, que testemunham um coerente percurso disciplinar e profissional, comprometido com a função social da arquitetura, indissociável da construção da cidade.
+Ao dar o nome do arquiteto [nome] ao Prémio Municipal de Arquitetura, pretende-se reconhecer o trabalho deste arquiteto em prol da qualidade da arquitetura e do urbanismo, trabalho esse indelevelmente associado ao concelho e à cidade da Maia, onde se localizam as suas maiores e mais complexas obras, como toda a esteira de inserção urbana da Linha Verde do Metro do Porto e os conjuntos habitacionais do Programa Especial de Realojamento (PER), entre muitas outras, que testemunham um coerente percurso disciplinar e profissional, comprometido com a função social da arquitetura, indissociável da construção da cidade.
 
 Em diversos momentos importantes do crescimento e consolidação do tecido urbano na transição do século, esse comprometimento com a profissão e para com a cidade ganhou expressão de cumplicidade técnica, com sentido de missão de serviço público e em assinalável proximidade aos mais altos objetivos do exercício profissional.
 
@@ -104,15 +106,15 @@ Pretende-se ainda com este prémio disseminar e dar a conhecer boas práticas, r
 
 ###### Artigo 1.º — Organização e apoios
 
-O Prémio Municipal de Arquitetura João Álvaro Rocha (PMAJAR) é uma iniciativa organizada pela Câmara Municipal da Maia (CMM) e pela Associação Pró-Arquitetura João Álvaro Rocha (APJAR), que conta com o apoio técnico da Secção Regional do Norte da Ordem dos Arquitetos (OASRN).
+O Prémio Municipal de Arquitetura [nome] (PMAJAR) é uma iniciativa organizada pela Câmara Municipal da Maia (CMM) e pela Associação Pró-Arquitetura [nome] (APJAR), que conta com o apoio técnico da Secção Regional do Norte da Ordem dos Arquitetos (OASRN).
 
-Toda a programação e toda a logística necessária ao desenvolvimento do PMAJAR - meios e forma de lançamento do Prémio, receção e organização das candidaturas, assessoria às reuniões do júri, entre outras - serão garantidas pelo Centro de Documentação e Interpretação Urbana de João Álvaro Rocha (CDIUJAR), através da APJAR.
+Toda a programação e toda a logística necessária ao desenvolvimento do PMAJAR - meios e forma de lançamento do Prémio, receção e organização das candidaturas, assessoria às reuniões do júri, entre outras - serão garantidas pelo Centro de Documentação e Interpretação Urbana de [nome] (CDIUJAR), através da APJAR.
 
 As ações que decorrerão do desenvolvimento do PMAJAR serão divulgadas pela APJAR, CDIUJAR, CMM, OASRN e instituições parceiras, através dos meios de comunicação ao seu dispor.
 
 ###### Artigo 2.º — Periodicidade
 
-O Prémio Municipal de Arquitetura João Álvaro Rocha tem uma periodicidade bienal.
+O Prémio Municipal de Arquitetura [nome] tem uma periodicidade bienal.
 
 O presente Regulamento estabelece as normas regulamentares gerais e comuns a todas as edições do Prémio, sucedendo que para cada edição será emitido um Aviso, a publicar até 31 de julho do ano a que diz respeito o Prémio, contendo as normas que lhe sejam variáveis e complementares.
 
@@ -288,7 +290,7 @@ Intervenções que demonstrem exercer a sua função social, evidenciada pela su
 
 11.2 - Os resultados do Prémio serão divulgados nas páginas da APJAR, CDIUJAR, CMM e OASRN, com a identificação dos candidatos ao Prémio e com referência explícita e bem visível às respetivas autorias.
 
-11.3 - A APJAR compromete-se a realizar uma cerimónia solene para entrega do Prémio, a realizar no CDIUJAR ou, na sua eventual indisponibilidade, em local considerado adequado. Aquela cerimónia realizar-se-á na data de nascimento do Arquiteto João Álvaro Rocha, no dia dez de janeiro do ano seguinte ao do lançamento do concurso, ou em data aproximada.
+11.3 - A APJAR compromete-se a realizar uma cerimónia solene para entrega do Prémio, a realizar no CDIUJAR ou, na sua eventual indisponibilidade, em local considerado adequado. Aquela cerimónia realizar-se-á na data de nascimento do Arquiteto [nome], no dia dez de janeiro do ano seguinte ao do lançamento do concurso, ou em data aproximada.
 
 11.4 - A APJAR compromete-se ainda a realizar uma exposição com todos os trabalhos candidatos ao prémio, no CDIUJAR, ou noutro local a definir, caso aquele espaço se encontre indisponível ou não comporte a quantidade de trabalhos a expor. A inauguração daquela exposição coincidirá com a data definida para a cerimónia solene indicada no número anterior.
 
@@ -304,13 +306,13 @@ Os elementos que compõem a candidatura premiada passarão a constituir propried
 
 ###### Artigo 14.º — Contactos
 
-APJAR - Associação Pró-arquitetura João Álvaro Rocha
+APJAR - Associação Pró-arquitetura [nome]
 
-Morada: Rua Professora Carolina de Freitas Soares Carvalho, 32, 4470-480 Maia
+Morada: [morada]
 
 Tel.: xxxxxxxxxxxxxxxxxxxxxx
 
-E-mail: apjar@joaoalvarorocha.pt
+E-mail: [número]
 
 Site: www.joaoalvarorocha.pt/apjar
 
@@ -392,7 +394,7 @@ do Regime Jurídico da Urbanização e da Edificação)
 
 ___
 
-(a), com morada na ___ contribuinte número ___ inscrito na Ordem dos Arquitetos sob o número ___ declara, na qualidade de candidato ao Prémio Municipal de Arquitetura João Álvaro Rocha e autor do projeto de arquitetura, referente às obras isentas de controlo prévio, nos termos do Regime Jurídico da Urbanização e da Edificação, realizadas na edificação localizada em___ (b), se encontram totalmente concluídas, dentro do intervalo de tempo definido na alínea b), do n.º 3.5. do presente Regulamento, e cumprem todas as disposições legais e regulamentares aplicáveis a cada especialidade e a respeitar por cada autor de projeto.
+(a), com morada na ___ contribuinte número ___ inscrito na Ordem dos Arquitetos sob o número ___ declara, na qualidade de candidato ao Prémio Municipal de Arquitetura [nome] e autor do projeto de arquitetura, referente às obras isentas de controlo prévio, nos termos do Regime Jurídico da Urbanização e da Edificação, realizadas na edificação localizada em___ (b), se encontram totalmente concluídas, dentro do intervalo de tempo definido na alínea b), do n.º 3.5. do presente Regulamento, e cumprem todas as disposições legais e regulamentares aplicáveis a cada especialidade e a respeitar por cada autor de projeto.
 
 Assinatura (c)
 
@@ -412,7 +414,7 @@ c) Assinatura do arquiteto, autor do projeto de arquitetura.
 
 ## ANEXO III — Declaração de autorização do proprietário público
 
-___(a) com morada na ___contribuinte número ___, representante legal da ___(b) na qualidade de ___declara autorizar o candidato ___ (c) a apresentar candidatura ao Prémio Municipal de Arquitetura João Álvaro Rocha, com a obra localizada em ___ (d) da propriedade da Entidade Pública que representa, e autoriza as publicações, exposições e as visitas guiadas à obra, no caso daquela vir a ser premiada, sem que daí receba qualquer tipo de contrapartida financeira.
+___(a) com morada na ___contribuinte número ___, representante legal da ___(b) na qualidade de ___declara autorizar o candidato ___ (c) a apresentar candidatura ao Prémio Municipal de Arquitetura [nome], com a obra localizada em ___ (d) da propriedade da Entidade Pública que representa, e autoriza as publicações, exposições e as visitas guiadas à obra, no caso daquela vir a ser premiada, sem que daí receba qualquer tipo de contrapartida financeira.
 
 Assinatura (e)
 
@@ -438,7 +440,7 @@ e) Assinatura do representante legal da Entidade Pública, proprietária da edif
 
 (relativa a edificação do domínio privado)
 
-___(a) com morada na ___ contribuinte número ___ declara autorizar o candidato ___(b) a apresentar candidatura ao Prémio Municipal de Arquitetura João Álvaro Rocha, com a obra localizada em ___(c) de que é proprietário, e autoriza as publicações, exposições e as visitas guiadas à obra, no caso daquela vir a ser premiada, sem que daí receba qualquer tipo de contrapartida financeira.
+___(a) com morada na ___ contribuinte número ___ declara autorizar o candidato ___(b) a apresentar candidatura ao Prémio Municipal de Arquitetura [nome], com a obra localizada em ___(c) de que é proprietário, e autoriza as publicações, exposições e as visitas guiadas à obra, no caso daquela vir a ser premiada, sem que daí receba qualquer tipo de contrapartida financeira.
 
 Assinatura (d)
 
@@ -460,7 +462,7 @@ d) Assinatura do proprietário da edificação submetida ao Prémio.
 
 ## ANEXO V — Declaração de autorização do arquiteto autor do projeto de arquitetura
 
-___ (a) com morada na ___ contribuinte número___ declara autorizar o candidato ___ (b) a apresentar candidatura ao Prémio Municipal de Arquitetura João Álvaro Rocha, com a obra localizada em ___ (c) de que é autor, e autoriza as publicações, exposições e as visitas guiadas à obra, no caso daquela vir a ser premiada, sem que daí receba qualquer tipo de contrapartida financeira.
+___ (a) com morada na ___ contribuinte número___ declara autorizar o candidato ___ (b) a apresentar candidatura ao Prémio Municipal de Arquitetura [nome], com a obra localizada em ___ (c) de que é autor, e autoriza as publicações, exposições e as visitas guiadas à obra, no caso daquela vir a ser premiada, sem que daí receba qualquer tipo de contrapartida financeira.
 
 Assinatura (d)
 

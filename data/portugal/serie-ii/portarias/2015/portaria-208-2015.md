@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ A primitiva Igreja da Misericórdia de Leiria foi erguida em 1544, no local da s
 
 No interior destacam-se o coro-alto, assente em três arcos de pedra, as tribunas das galerias superiores, as microarquiteturas dos nichos que abrigam as imagens dos quatro Evangelistas e, sobretudo, o conjunto do património integrado, já de filiação tardo-barroca, nomeadamente o teto pintado, os medalhões em tela e o retábulo da capela-mor, em talha dourada e mármores policromos, os retábulos dos altares colaterais, os púlpitos da nave, e ainda o arcaz em madeira e o lavabo marmóreo da sacristia.
 
-Para além do seu interesse patrimonial, a igreja afirma-se como um espaço com grande simbolismo, conservando muito presente a memória judaica e cristã-nova de Leiria, cuja importância histórica é acrescida pelo facto de na antiga judiaria, junto à sinagoga, ter funcionado a tipografia, de fundação quatrocentista, de onde saiu em 1495 o célebre Almanaque Perpétuo de Abraão Zacuto, a primeira obra científica impressa em Portugal.
+Para além do seu interesse patrimonial, a igreja afirma-se como um espaço com grande simbolismo, conservando muito presente a memória judaica e cristã-nova de Leiria, cuja importância histórica é acrescida pelo facto de na antiga judiaria, junto à sinagoga, ter funcionado a tipografia, de fundação quatrocentista, de onde saiu em 1495 o célebre [nome], a primeira obra científica impressa em Portugal.
 
 A classificação da Igreja da Misericórdia de Leiria reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico ou religioso, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

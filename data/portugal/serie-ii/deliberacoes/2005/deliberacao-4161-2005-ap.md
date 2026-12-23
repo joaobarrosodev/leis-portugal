@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,23 +88,23 @@ Deliberação n.º 4161/2005 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Carrazeda de Ansiães:
 
-Helena Cristina Figueiredo Lopes Pereira, enfermagem - com início em 4 de Julho de 2005.
+[nome], enfermagem - com início em 4 de Julho de 2005.
 
 Centro de Saúde de Freixo de Espada à Cinta:
 
-Marco Paulo Malojo Borges, enfermagem - com início em 17 de Agosto de 2005.
+[nome], enfermagem - com início em 17 de Agosto de 2005.
 
 Centro de Saúde de Torre de Moncorvo:
 
-Sónia Patrícia Ruivo Cornélio, enfermagem - com início em 17 de Junho de 2005.
+[nome], enfermagem - com início em 17 de Junho de 2005.
 
 Centro de Saúde de Vila Flor:
 
-Sónia Maria Araújo dos Santos Morais, enfermagem - com início em 2 de Agosto de 2005.
+[nome], enfermagem - com início em 2 de Agosto de 2005.
 
 Centro de Saúde de Vimioso:
 
-Maria Emília Teixeira Pinheiro, enfermagem - com início em 14 de Junho de 2005.
+[nome], enfermagem - com início em 14 de Junho de 2005.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1242/2002. - Por deliberação do conselho directivo do Instituto Nacional de Medicina Legal de 3 de Julho de 2002:
 
-Sílvia Maria Nogueira Ribeiro, técnica de informática estagiária da carreira de técnico de informática - nomeada definitivamente, após aprovação no estágio, técnica de informática do grau 1, índice 320, nível 1, escalão 1, do quadro de pessoal do ex-Instituto de Medicina Legal do Porto, ainda em vigor. (Isento de visto do Tribunal de Contas.)
+[nome], técnica de informática estagiária da carreira de técnico de informática - nomeada definitivamente, após aprovação no estágio, técnica de informática do grau 1, índice 320, nível 1, escalão 1, do quadro de pessoal do ex-Instituto de Medicina Legal do Porto, ainda em vigor. (Isento de visto do Tribunal de Contas.)
 
 18 de Julho de 2002. - A Directora da Delegação do Porto, Teresa Magalhães.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 Declaração de rectificação n.º 48/2009
 
-Por ter saído com inexactidão o aviso n.º 27871/2008 inserto no Diário da República, 2.ª Série n.º 226, de 20 de Novembro de 2008 referente à autorização de funcionamento do ciclo de estudos conducentes à obtenção do grau de mestre em Educação Especial, Domínio Cognitivo e Motor a ministrar na Escola Superior de Educação João de Deus e no que se refere ao plano de estudos, faltando unidades curriculares nos 2.º, 3.º e 4.º Semestres, rectifica-se o mesmo, republicando na íntegra o respectivo plano de estudos.
+Por ter saído com inexactidão o aviso n.º 27871/2008 inserto no Diário da República, 2.ª Série n.º 226, de 20 de Novembro de 2008 referente à autorização de funcionamento do ciclo de estudos conducentes à obtenção do grau de mestre em Educação Especial, Domínio Cognitivo e Motor a ministrar na Escola Superior de Educação [nome] e no que se refere ao plano de estudos, faltando unidades curriculares nos 2.º, 3.º e 4.º Semestres, rectifica-se o mesmo, republicando na íntegra o respectivo plano de estudos.
 
 19 de Dezembro de 2008. - O Presidente da Direcção, António de Deus Ramos Ponces de Carvalho.
 
-1 - Estabelecimento de ensino: Escola Superior de Educação João de Deus.
+1 - Estabelecimento de ensino: Escola Superior de Educação [nome].
 
 Denominação do Curso: Mestrado em Educação Especial: Domínio Cognitivo e Motor.
 

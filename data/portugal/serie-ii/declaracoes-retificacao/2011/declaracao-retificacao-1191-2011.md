@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 1191/2011
 
-Por ter saído com inexactidão o edital n.º 286/2011, no Diário da República, 2.ª série, n.º 57, de 22 de Março de 2011, relativo à abertura do concurso documental para provimento de um lugar de professor associado da área disciplinar de Educação - Currículo, Didáctica e Formação de Professores/Currículo e Formação de Professores do Instituto de Educação da Universidade de Lisboa, rectifica-se que onde se lê «2) O relatório da disciplina será avaliado em cinco parâmetros:» deve ler-se «2) O relatório da disciplina será avaliado em quatro parâmetros:» e onde se lê «Doutora Maria Luísa Alonso, Professora Catedrática do Instituto de Educação da Universidade do Minho» deve ler-se «Doutora Laurinda Sousa Ferreira Leite, Professora Catedrática do Instituto de Educação da Universidade do Minho».
+Por ter saído com inexactidão o edital n.º 286/2011, no Diário da República, 2.ª série, n.º 57, de 22 de Março de 2011, relativo à abertura do concurso documental para provimento de um lugar de professor associado da área disciplinar de Educação - Currículo, Didáctica e Formação de Professores/Currículo e Formação de Professores do Instituto de Educação da Universidade de Lisboa, rectifica-se que onde se lê «2) O relatório da disciplina será avaliado em cinco parâmetros:» deve ler-se «2) O relatório da disciplina será avaliado em quatro parâmetros:» e onde se lê «Doutora [nome], Professora Catedrática do Instituto de Educação da Universidade do Minho» deve ler-se «Doutora [nome], Professora Catedrática do Instituto de Educação da Universidade do Minho».
 
 11 de Julho de 2011. - O Reitor, António Sampaio da Nóvoa.
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 # Portaria n.º 663/2015
 
-O prédio descrito na Conservatória do Registo Predial de Ílhavo com o n.º 1714/19870520 e inscrito na matriz predial da freguesia de Ílhavo (São Salvador) sob o artigo 6737-urbano, sito no Lugar de Bolho - Malhada, freguesia de Ílhavo (São Salvador), concelho de Ílhavo, encontra-se atualmente inscrito a favor de Lote 96 - Sociedade de Construções, Lda. que, ao abrigo do disposto no artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro e no [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, veio requerer a delimitação do domínio público marítimo na confrontação com esse prédio, conforme processo que corre termos na Agência Portuguesa do Ambiente, I. P. sob o n.º DLPC.DOV.00170.2014.
+O prédio descrito na Conservatória do Registo Predial de Ílhavo com o n.º [número] e inscrito na matriz predial da freguesia de Ílhavo (São Salvador) sob o artigo [número]urbano, sito no Lugar de Bolho - Malhada, freguesia de Ílhavo (São Salvador), concelho de Ílhavo, encontra-se atualmente inscrito a favor de Lote 96 - Sociedade de Construções, Lda. que, ao abrigo do disposto no artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro e no [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, veio requerer a delimitação do domínio público marítimo na confrontação com esse prédio, conforme processo que corre termos na Agência Portuguesa do Ambiente, I. P. sob o n.º DLPC.DOV.00170.2014.
 
 Dando cumprimento ao disposto no n.º 3 do artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro, alterada pela [Lei n.º 34/2014](https://diariodarepublica.pt/dr/detalhe/lei/34-2014-25676901), de 19 de junho e no artigo 4.º do [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, importa proceder à nomeação da comissão de delimitação.
 
@@ -118,7 +120,7 @@ Nos termos do n.º 2 do artigo 17.º da [Lei n.º 54/2005](https://diariodarepub
 
 ###### Artigo 1.º — Constituição da comissão de delimitação
 
-É constituída a comissão de delimitação do processo de delimitação do domínio público marítimo na confrontação com o prédio sito no Lugar de Bolho - Malhada, freguesia de Ílhavo (São Salvador), concelho de Ílhavo, descrito na Conservatória do Registo Predial da Ílhavo com o n.º 0714/19870520, com a seguinte composição:
+É constituída a comissão de delimitação do processo de delimitação do domínio público marítimo na confrontação com o prédio sito no Lugar de Bolho - Malhada, freguesia de Ílhavo (São Salvador), concelho de Ílhavo, descrito na Conservatória do Registo Predial da Ílhavo com o n.º [número], com a seguinte composição:
 
 a) Um representante da Agência Portuguesa do Ambiente, I. P., que preside;
 

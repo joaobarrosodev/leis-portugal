@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -387,8 +389,8 @@ Normas de execução do Orçamento do Estado de 2011 - [Decreto-Lei n.º 29-A/20
 
 Manuais aconselhados:
 
-António Pires Caiado e Ana Calado Pinto - Manual do Plano Oficial de Contabilidade Pública, Áreas Editora.
+[nome] - Manual do Plano Oficial de Contabilidade Pública, Áreas Editora.
 
-Domingos Cravo, João Carvalho e Susana Silva - POC Educação Explicado, Editora Rei dos Livros.
+[nome], [nome] - POC Educação Explicado, Editora Rei dos Livros.
 
 205315222

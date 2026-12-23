@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 780/2000 - AP. - Por deliberação de 17 de Fevereiro de 2000
 
 Autorizado o regime de horário acrescido de 42 horas semanais, com efeitos a 1 de Março de 2000, aos técnicos de diagnóstico e terapêutica de radiologia abaixo mencionados:
 
-Milidora Montinhos Figueira Fernandes.
+[nome].
 
-Patrícia Maria Gabriel Araújo Melgas.
+[nome].
 
-Rui Paulo Marques Lopes.
+[nome].
 
 14 de Abril de 2000. - O Chefe de Repartição de Administração de Pessoal, Marcelino Gonçalves.

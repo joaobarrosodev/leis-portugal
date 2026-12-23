@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,12 +94,12 @@ validation:
 
 Edital n.º 1-A/2000 (2.ª série). - Plano de pormenor da ex-Mague, Alverca do Ribatejo - abertura de inquérito público. - Maria da Luz Gameiro Beja Ferreira Rosinha, presidente da Câmara Municipal de Vila Franca de Xira, faz saber que, em cumprimento do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, a Câmara Municipal, na sua reunião de 29 de Novembro de 2000, deliberou aprovar o Plano de Pormenor da ex-Mague, Alverca do Ribatejo, e a abertura de consulta pública, por um período de 60 dias, desde o dia 8 de Janeiro até ao dia 2 de Abril de 2001, nos termos dos n.os 3 e 4 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro.
 
-O respectivo processo pode ser consultado na Junta de Freguesia de Alverca do Ribatejo, sita na Rua de Alves Redol, 98, ou no Serviço de Expediente e Arquivo do Departamento de Habitação e Urbanismo, sito na Travessa do Curral, 24, em Vila Franca de Xira.
+O respectivo processo pode ser consultado na Junta de Freguesia de Alverca do Ribatejo, sita na Rua [morada], ou no Serviço de Expediente e Arquivo do Departamento de Habitação e Urbanismo, sito na Travessa [morada], em Vila Franca de Xira.
 
 Eventuais reclamações, observações ou sugestões podem ser dirigidas, por escrito, para os locais acima indicados, dentro do prazo referido.
 
 Para constar se publica o presente edital, e outros de igual teor que vão ser afixados nos locais de costume e publicados no Diário da República, 2.ª série, bem como nos órgãos de comunicação social.
 
-E eu, Maria Paula Cordeiro Ascensão, directora do Departamento de Administração Geral, o subscrevi.
+E eu, [nome], directora do Departamento de Administração Geral, o subscrevi.
 
 6 de Dezembro de 2000. - A Presidente da Câmara, Maria da Luz Rosinha.

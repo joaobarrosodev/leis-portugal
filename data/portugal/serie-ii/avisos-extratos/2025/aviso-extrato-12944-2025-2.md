@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 2 - Local de trabalho - Serviços da Reitoria da Universidade de Évora, Largo dos Colegiais n.º 2, 7002-554 Évora.
 
-3 - Caracterização do posto de trabalho: Os postos de trabalho caracterizam-se pelo exercício de funções na categoria de técnico superior, tal como descrito no anexo a que se refere o n.º 2 do artigo 88.º da [Lei n.º 35/2004](https://diariodarepublica.pt/dr/detalhe/lei/35-2004-502399), de 20 de junho, nomeadamente, funções de Gestor de projetos no âmbito do PRR Prometheus e IPI.Sucesso+.
+3 - Caracterização do posto de trabalho: Os postos de trabalho caracterizam-se pelo exercício de funções na categoria de técnico superior, tal como descrito no anexo a que se refere o n.º 2 do artigo 88.º da [Lei n.º 35/2004](https://diariodarepublica.pt/dr/detalhe/lei/35-2004-502399), de 20 de junho, nomeadamente, funções de Gestor de projetos no âmbito do PRR [nome].Sucesso+.
 
 Principais tarefas:
 

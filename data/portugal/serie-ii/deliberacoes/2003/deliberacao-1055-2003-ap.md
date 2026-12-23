@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 1055/2003 - AP. - Por deliberação de 11 de Junho de 2003 do
 
 Centro de Saúde de Arcozelo:
 
-João Pedro Florim Nunes Silva - início em 6 de Fevereiro de 2003.
+[nome] - início em 6 de Fevereiro de 2003.
 
-Maria Manuela Ferreira Guimarães - início em 6 de Fevereiro de 2003.
+[nome] - início em 6 de Fevereiro de 2003.
 
 Centro de Saúde de Negrelos:
 
-Isabel Maria Joaquim Ribeiro - início em 27 de Fevereiro de 2003.
+[nome] - início em 27 de Fevereiro de 2003.
 
-Paula Cristina Joaquim Ribeiro - início em 13 de Fevereiro de 2003.
+[nome] - início em 13 de Fevereiro de 2003.
 
 31 de Julho de 2003. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

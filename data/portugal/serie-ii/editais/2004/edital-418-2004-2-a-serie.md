@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ validation:
 
 # Edital n.º 418/2004 (2.ª série)
 
-Edital n.º 418/2004 (2.ª série). - Faz-se saber que, por despacho de 3 de Março de 2004 da directora da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca, sob proposta do conselho científico:
+Edital n.º 418/2004 (2.ª série). - Faz-se saber que, por despacho de 3 de Março de 2004 da directora da Escola Superior de Enfermagem do Dr. [nome], sob proposta do conselho científico:
 
-1 - Está aberto concurso documental, pelo prazo de 30 dias úteis a contar da data da publicação do presente edital, nos termos do n.º 1 do artigo 4.º do [Decreto-Lei n.º 166/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1992-274440), de 5 de Agosto, conjugado com os artigos 4.º, 15.º, 16.º e 21.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, para o recrutamento de um assistente da carreira do pessoal docente do ensino superior politécnico para a Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+1 - Está aberto concurso documental, pelo prazo de 30 dias úteis a contar da data da publicação do presente edital, nos termos do n.º 1 do artigo 4.º do [Decreto-Lei n.º 166/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1992-274440), de 5 de Agosto, conjugado com os artigos 4.º, 15.º, 16.º e 21.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, para o recrutamento de um assistente da carreira do pessoal docente do ensino superior politécnico para a Escola Superior de Enfermagem do Dr. [nome].
 
 2 - O concurso é aberto para a área científica de Enfermagem de Saúde Mental e Psiquiátrica.
 
@@ -122,7 +124,7 @@ g) Quatro exemplares do curriculum vitae detalhado e quaisquer outros documentos
 
 8 - É dispensada a apresentação dos documentos referidos nas alíneas a), c), d) e e) do número anterior aos candidatos que declararem nos respectivos requerimentos, em alíneas separadas, sob compromisso de honra, a situação precisa em que se encontram relativamente ao conteúdo de cada uma das alíneas.
 
-9 - Dos requerimentos de admissão ao concurso, dirigidos à directora da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca, deverão constar os seguintes elementos:
+9 - Dos requerimentos de admissão ao concurso, dirigidos à directora da Escola Superior de Enfermagem do Dr. [nome], deverão constar os seguintes elementos:
 
 a) Nome completo;
 
@@ -172,21 +174,21 @@ Noutras áreas;
 
 b) Entrevista individual.
 
-11 - As candidaturas deverão ser entregues pessoalmente ou pelo correio, registado e com aviso de recepção, para a Escola Superior de Enfermagem do Dr. Ângelo da Fonseca, Avenida de Bissaya Barreto, 3000-075 Coimbra.
+11 - As candidaturas deverão ser entregues pessoalmente ou pelo correio, registado e com aviso de recepção, para a Escola Superior de Enfermagem do Dr. [nome], Avenida de Bissaya Barreto, 3000-075 Coimbra.
 
 12 - O não cumprimento do presente edital ou a entrega dos documentos fora do prazo implica a eliminação dos candidatos.
 
 13 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Maria da Ascensão Calvário Antunes, professora-coordenadora da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+Presidente - [nome], professora-coordenadora da Escola Superior de Enfermagem do Dr. [nome].
 
 Vogais efectivos:
 
-Maria Isabel Dias Marques, professora-adjunta da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+[nome], professora-adjunta da Escola Superior de Enfermagem do Dr. [nome].
 
-Maria Luísa da Silva Brito, professora-adjunta da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+[nome], professora-adjunta da Escola Superior de Enfermagem do Dr. [nome].
 
-Vogal suplente - Aida Maria de Oliveira Cruz Mendes, professora-coordenadora da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+Vogal suplente - [nome], professora-coordenadora da Escola Superior de Enfermagem do Dr. [nome].
 
 14 - Ao júri reserva-se a possibilidade de solicitar informações complementares, se tal considerar necessário.
 

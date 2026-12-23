@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2348817:por
 title: Deliberação n.º 3352/2009
 short_title: null
-summary: Licença sem vencimento de Eugénio Manuel Ferreira Maleitas
+summary: Licença sem vencimento de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do conselho de administração do Centro Hospitalar de Entre o Douro e Vouga, E. P. E., de 16 de Julho de 2009:
 
-Eugénio Manuel Ferreira Maleitas, chefe de serviço de anestesiologia do quadro de pessoal do Centro Hospitalar de Entre o Douro e Vouga, E. P. E. - Unidade de Oliveira de Azeméis - autorizada a licença sem vencimento de longa duração, com efeitos a 1 de Agosto de 2009, conforme o disposto no artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro.
+[nome], chefe de serviço de anestesiologia do quadro de pessoal do Centro Hospitalar de Entre o Douro e Vouga, E. P. E. - Unidade de Oliveira de Azeméis - autorizada a licença sem vencimento de longa duração, com efeitos a 1 de Agosto de 2009, conforme o disposto no artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro.
 
 16 de Novembro de 2009. - O Presidente do Conselho de Administração, Fernando Silva.
 

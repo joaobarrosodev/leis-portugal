@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1743/2001 - AP. - Por deliberação do conselho de administração do Hospital Distrital do Montijo de 2 de Agosto de 2001:
 
-Maria Luísa Gião Ramos Mata da Silva, Rui Miguel Matias Rosa Gonçalves Pinho e Rui da Silva Dias - nomeados provisoriamente, precedendo concurso externo geral de ingresso, auxiliares de apoio e vigilância, da carreira de pessoal de serviços gerais, do quadro deste Hospital, com efeitos a partir da data da posse. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome] - nomeados provisoriamente, precedendo concurso externo geral de ingresso, auxiliares de apoio e vigilância, da carreira de pessoal de serviços gerais, do quadro deste Hospital, com efeitos a partir da data da posse. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 14 de Setembro de 2001. - A Administradora-Delegada, Ana Maria Nunes.

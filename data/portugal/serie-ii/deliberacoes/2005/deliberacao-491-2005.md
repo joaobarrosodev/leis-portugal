@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 491/2005. - Por deliberação de 24 de Fevereiro de 2005 do conselho de administração deste Centro:
 
-César Luís Silva Castanheira, técnico principal de radioterapia, da carreira técnica de diagnóstico e terapêutica, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 21 de Março de 2005, pelo período de um ano.
+[nome], técnico principal de radioterapia, da carreira técnica de diagnóstico e terapêutica, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 21 de Março de 2005, pelo período de um ano.
 
-Maria Conceição Cruz Santos, enfermeira especialista, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Março de 2005, pelo período de seis meses.
+[nome], enfermeira especialista, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Março de 2005, pelo período de seis meses.
 
 Por deliberação de 1 de Março de 2005 do conselho de administração deste Centro:
 
-Maria Helena Alves Pereira, enfermeira-chefe, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 2 de Março de 2005, pelo período de três meses.
+[nome], enfermeira-chefe, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 2 de Março de 2005, pelo período de três meses.
 
 17 de Março de 2005. - O Administrador Hospitalar, Carlos Gante.

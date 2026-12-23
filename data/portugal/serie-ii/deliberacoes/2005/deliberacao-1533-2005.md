@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,35 +88,35 @@ Deliberação n.º 1533/2005. - Por deliberação do conselho de administração
 
 26 de Outubro de 2005:
 
-Ana Paula Feliz Branco, enfermeira graduada.
+[nome], enfermeira graduada.
 
 28 de Outubro de 2005:
 
-Maria de Fátima Oliveira Martins Fangueiro, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Rosa Tavares Jesus Costa Resende, enfermeira graduada.
+[nome], enfermeira graduada.
 
 1 de Novembro de 2005:
 
-Maria Amélia Maia Pereira de Carvalho Tomás, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Alda Rosa Alves Rodrigues, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Ângela Maria Rabumba Santos Monteiro, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Fátima Carvalho Silva Terra, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Graça Magalhães Farelo, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Manuela Valente Pereira Oliveira, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria João Santos Vieira, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Judite Fernandes Castro, enfermeira graduada.
+[nome], enfermeira graduada.
 
 2 de Novembro de 2005:
 
-Maria Conceição Oliveira Osório, enfermeira graduada.
+[nome], enfermeira graduada.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

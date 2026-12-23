@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -208,7 +210,7 @@ O controlo de qualidade consiste na verificação pela entidade competente do cu
 
 1 - Salvo disposição em contrário, a informação exigida pelo presente Regulamento é enviada à CMVM através da Extranet, aplicando-se o disposto no [Regulamento da CMVM n.º 3/2016](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/3-2016-75078183), de 2 de agosto, que regula o modo de prestação de informação à CMVM por pessoas e entidades sujeitas à sua supervisão.
 
-2 - Em caso de impossibilidade de envio através do domínio Extranet, os ficheiros são remetidos por correio eletrónico, para o endereço auditores@cmvm.pt, ou em suporte digital (dispositivo USB), garantindo a segurança, a integridade, a confidencialidade e a tempestividade da informação.
+2 - Em caso de impossibilidade de envio através do domínio Extranet, os ficheiros são remetidos por correio eletrónico, para o endereço [número], ou em suporte digital (dispositivo USB), garantindo a segurança, a integridade, a confidencialidade e a tempestividade da informação.
 
 ### Capítulo II — Processo de controlo de qualidade
 

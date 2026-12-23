@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2078887:por
 title: Portaria n.º 918/2009
 short_title: null
-summary: Promoção ao posto de COR do TCOR PILAV 062280-L Rui Pedro Matos Tendeiro e do TCOR PILAV 059472-F Tito Augusto Pimenta
-  de Quintanilha Mendonça
+summary: Promoção ao posto de COR do TCOR PILAV [número] [nome] [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +102,11 @@ Quadro de Oficiais PILAV
 
 Coronel:
 
-TCOR PILAV ADCN062280-L, Rui Pedro Matos Tendeiro Delnato.
+TCOR PILAV ADCN062280-L, [nome].
 
-TCOR PILAVQ 059472-F, Tito Augusto Pimenta de Quintanilha Mendonça - COFA.
+TCOR PILAVQ [número], [nome] - COFA.
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo oficial, ocupa provisoriamente, nos termos do n.º 5 do artigo 165.º do EMFAR, a vaga deixada em aberto pela passagem à situação de adido em comissão normal do MGEN PILAV 032204-A, António Afonso dos Santos Allen Revez, verificada em 27 de Julho de 2009.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo oficial, ocupa provisoriamente, nos termos do n.º 5 do artigo 165.º do EMFAR, a vaga deixada em aberto pela passagem à situação de adido em comissão normal do MGEN PILAV [número], [nome], verificada em 27 de Julho de 2009.
 
 Contam a antiguidade e os efeitos administrativos desde 27 de Julho de 2009.
 

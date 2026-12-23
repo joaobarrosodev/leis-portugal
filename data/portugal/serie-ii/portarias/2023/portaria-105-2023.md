@@ -32,7 +32,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:853818212:por#n-6'
     detail: 6 - Determinar que a presente portaria revoga a [Portaria n.º 105/2023], publicada no Diário da República, 2.ª
       série, n.º 44, de 2 de março de 2023.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ validation:
 
 Em novembro de 2016, a Organização do Tratado do Atlântico Norte (OTAN) estabeleceu a operação Sea Guardian, com o objetivo de contribuir para a promoção de um ambiente marítimo seguro e protegido na região do Mediterrâneo, através do reforço da consciência situacional marítima, da luta contra o terrorismo e da capacidade de segurança no mar Mediterrâneo.
 
-A operação Sea Guardian colabora com outras instituições e organizações, fornecendo apoio à operação militar da União Europeia EUNAVFORMED IRINI, além de beneficiar da atribuição, na modalidade de apoio associado, quer durante os trânsitos, como durante a participação na missão principal, de meios navais portugueses que venham a ser empenhados na área de operações, em benefício desta.
+A operação Sea Guardian colabora com outras instituições e organizações, fornecendo apoio à operação militar da União Europeia [nome], além de beneficiar da atribuição, na modalidade de apoio associado, quer durante os trânsitos, como durante a participação na missão principal, de meios navais portugueses que venham a ser empenhados na área de operações, em benefício desta.
 
 Portugal, enquanto Estado fundador da OTAN, reafirma o seu forte compromisso com esta organização e reitera o seu empenho nos esforços internacionais para a manutenção da paz, prosseguindo assim na operação Sea Guardian.
 

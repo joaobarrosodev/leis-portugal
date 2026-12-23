@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -141,7 +143,7 @@ validation:
 
 # Edital n.º 70-A/2000 (2.ª série) - AP
 
-Edital n.º 70-A/2000 (2.ª série) - AP. - Dr. Jorge Agostinho Borges Machado, vice-presidente da Câmara Municipal de Cabeceiras de Basto:
+Edital n.º 70-A/2000 (2.ª série) - AP. - Dr. [nome], vice-presidente da Câmara Municipal de Cabeceiras de Basto:
 
 Torna público que a Assembleia Municipal, em sua sessão de 25 de Fevereiro de 2000, e sob proposta da Câmara Municipal aprovada em sua reunião de 27 de Dezembro de 1999, deliberou aprovar o Regulamento e Tabela de Taxas, Tarifas e Licenças Municipais, que se publica em anexo.
 

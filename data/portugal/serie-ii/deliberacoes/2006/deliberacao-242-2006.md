@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ validation:
 
 # Deliberação n.º 242/2006
 
-Deliberação n.º 242/2006. - A firma Ciclum, Farma Unipessoal, Lda., titular das autorizações de introdução no mercado (AIM) dos medicamentos:
+Deliberação n.º 242/2006. - A firma [nome], Farma Unipessoal, Lda., titular das autorizações de introdução no mercado (AIM) dos medicamentos:
 
-Carvedilol Ciclum, 3,125 mg, comprimidos revestidos, concedida em 23 de Novembro de 2003, consubstanciada na autorização com os registos n.os 4879581, 4879680 e 4879482;
+[nome], 3,125 mg, comprimidos revestidos, concedida em 23 de Novembro de 2003, consubstanciada na autorização com os registos n.os 4879581, 4879680 e [número];
 
-Carvedilol Ciclum, 6,25 mg, comprimidos revestidos, concedida em 23 de Novembro de 2003, consubstanciada na autorização com os registos n.os 4879789 e 4879888;
+[nome], 6,25 mg, comprimidos revestidos, concedida em 23 de Novembro de 2003, consubstanciada na autorização com os registos n.os 4879789 e [número];
 
-Carvedilol Ciclum, 12,5 mg, comprimidos revestidos, concedida em 23 de Novembro de 2003, consubstanciada na autorização com os registos n.os 4879987 e 4880084;
+[nome], 12,5 mg, comprimidos revestidos, concedida em 23 de Novembro de 2003, consubstanciada na autorização com os registos n.os 4879987 e 4880084;
 
 requereu ao INFARMED a revogação dos mesmos, conforme ofícios de 10 de Janeiro de 2006.
 

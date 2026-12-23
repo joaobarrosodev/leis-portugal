@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1616/2001 - AP. - Por deliberação do conselho de administração do Serviço de Prevenção e Toxicodependência de 27 de Julho de 2001:
 
-Célia Maria Monteiro Carreira, enfermeira a exercer funções em regime de contrato administrativo de provimento no Hospital de Santo André - Leiria - autorizada a alteração do regime da acumulação de funções de doze para dezanove horas semanais na Direcção Regional do Centro de Serviço de Prevenção da Toxicodependência - CAT de Leiria, com efeitos a 1 de Agosto de 2001.
+[nome], enfermeira a exercer funções em regime de contrato administrativo de provimento no Hospital de Santo André - Leiria - autorizada a alteração do regime da acumulação de funções de doze para dezanove horas semanais na Direcção Regional do Centro de Serviço de Prevenção da Toxicodependência - [nome], com efeitos a 1 de Agosto de 2001.
 
 8 de Agosto de 2001. - A Presidente, Maria da Luz Vaz Patto.

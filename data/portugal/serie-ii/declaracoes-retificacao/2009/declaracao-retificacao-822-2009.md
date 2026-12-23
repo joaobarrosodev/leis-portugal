@@ -4,7 +4,7 @@ id: pt:dre:2124232:por
 title: Declaração de Rectificação n.º 822/2009
 short_title: null
 summary: Rectificação do despacho (extracto) n.º 6380/2009, publicado no Diário da República, 2.ª série, n.º 40, de 26 de
-  Fevereiro de 2009, relativamente ao regresso ao serviço de José Carlos Carvalho Coelho
+  Fevereiro de 2009, relativamente ao regresso ao serviço de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ validation:
 
 # Declaração de rectificação n.º 822/2009
 
-Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 6380/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/6380-2009-1804109), no Diário da República n.º 40, 2.ª série, de 26 de Fevereiro de 2009, relativamente ao regresso ao serviço da situação de licença sem vencimento de longa duração, de José Carlos Carvalho Coelho, novamente se publica o seguinte:
+Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 6380/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/6380-2009-1804109), no Diário da República n.º 40, 2.ª série, de 26 de Fevereiro de 2009, relativamente ao regresso ao serviço da situação de licença sem vencimento de longa duração, de [nome], novamente se publica o seguinte:
 
-Onde se lê: João Carlos Carvalho Coelho
+Onde se lê: [nome]
 
-Deve se ler: José Carlos Carvalho Coelho
+Deve se ler: [nome]
 
 2 de Março de 2009. - A Subdirectora-Geral, Idalete Gonçalves.

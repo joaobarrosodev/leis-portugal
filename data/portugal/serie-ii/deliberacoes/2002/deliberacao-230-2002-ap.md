@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 230/2002 - AP. - Por deliberação de 7 de Dezembro de 2001 do conselho de administração da Administração Regional de Saúde do Norte:
 
-António de Sousa Pinho, assistente administrativo principal - reclassificado como tesoureiro, nos termos do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
+[nome], assistente administrativo principal - reclassificado como tesoureiro, nos termos do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
 
 21 de Dezembro de 2001. - Pelo Conselho de Administração, o Vogal, Domingos Gonçalves.

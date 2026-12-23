@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ validation:
 
 # Edital n.º 696/2003 (2.ª série)
 
-Edital n.º 696/2003 (2.ª série). - 1 - Torna-se público que, pelo prazo de 30 dias seguidos a contar da data da publicação do presente edital no Diário da República, nos termos do n.º 2 do artigo 15.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, se encontra aberto concurso documental para recrutamento de um professor-adjunto para a Escola Superior de Saúde Dr. Lopes Dias deste Instituto, área científica de Enfermagem de Saúde Mental e Psiquiátrica.
+Edital n.º 696/2003 (2.ª série). - 1 - Torna-se público que, pelo prazo de 30 dias seguidos a contar da data da publicação do presente edital no Diário da República, nos termos do n.º 2 do artigo 15.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, se encontra aberto concurso documental para recrutamento de um professor-adjunto para a Escola Superior de Saúde Dr. [nome] deste Instituto, área científica de Enfermagem de Saúde Mental e Psiquiátrica.
 
 2 - O concurso é válido apenas para o lugar mencionado, caducando com o seu preenchimento.
 
 3 - O conteúdo funcional e a remuneração são os que se encontram previstos nos Decretos-Leis n.os [185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 408/89, de 18 de Janeiro, para a respectiva categoria.
 
-4 - O local de trabalho é a Escola Superior de Saúde do Dr. Lopes Dias, em Castelo Branco, e noutros locais desta cidade onde a Escola desenvolva as suas actividades.
+4 - O local de trabalho é a Escola Superior de Saúde do Dr. [nome], em Castelo Branco, e noutros locais desta cidade onde a Escola desenvolva as suas actividades.
 
 5 - Ao concurso serão admitidos os candidatos que se encontrem numa das condições previstas no artigo 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e no artigo 29.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, e habilitados com o curso de especialização em Enfermagem de Saúde Mental e Psiquiátrica.
 
@@ -156,18 +158,18 @@ i) Outros elementos que o candidato julgue constituírem motivo de valorização
 
 17 - O júri do concurso terá a constituição que a seguir se refere:
 
-Presidente - Aida Maria de Oliveira Cruz Mendes, professora-coordenadora da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+Presidente - [nome], professora-coordenadora da Escola Superior de Enfermagem do Dr. [nome].
 
 Vogais efectivos:
 
-José Manuel Preto Ribeiro, professor-adjunto da Escola Superior de Saúde Dr. Lopes Dias.
+[nome], professor-adjunto da Escola Superior de Saúde Dr. [nome].
 
-Francisco António Fragoso Duarte, professor-adjunto da Escola Superior de Enfermagem da Guarda.
+[nome], professor-adjunto da Escola Superior de Enfermagem da Guarda.
 
 Vogais suplentes:
 
-Maria do Céu Antunes Martins, professora-adjunta da Escola Superior de Saúde Dr. Lopes Dias.
+[nome], professora-adjunta da Escola Superior de Saúde Dr. [nome].
 
-João Claudino Junceiro, professor-adjunto da Escola Superior de Enfermagem de Portalegre.
+[nome], professor-adjunto da Escola Superior de Enfermagem de Portalegre.
 
 7 de Maio de 2003. - O Presidente, Válter Victorino Lemos.

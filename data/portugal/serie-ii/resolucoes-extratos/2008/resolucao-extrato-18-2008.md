@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Considerando o disposto conjugadamente nos artigos 17.º e 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e nos artigos 35.º e 36.º do Código do Procedimento Administrativo, o Conselho Administrativo dos Serviços de Acção Social do Instituto Politécnico do Porto, em reunião de 4 de Janeiro de 2008, deliberou:
 
-1 - Delegar no administrador destes Serviços, Orlando de Freitas Barreiro Fernandes, a competência para autorizar a realização de despesas com a aquisição ou locação de bens e serviços ou empreitadas, com observância das normas legais em vigor relativas à realização de despesas públicas, até ao limite de 10 000 euros.
+1 - Delegar no administrador destes Serviços, [nome], a competência para autorizar a realização de despesas com a aquisição ou locação de bens e serviços ou empreitadas, com observância das normas legais em vigor relativas à realização de despesas públicas, até ao limite de 10 000 euros.
 
 2 - Esta delegação, que se entende feita sem prejuízo dos poderes de avocação e de superintendência, produz efeitos a partir da data da data da presente deliberação.
 

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -187,7 +189,7 @@ h) «Caráter permanente», reveste caráter permanente, a permanência do prest
 
 a) [...];
 
-b) Nas áreas classificadas pela rede Natura 2000, inseridas no sítio Serra da Freita e Arada e sítio Montemuro, acima da cota altimétrica dos 850,00 metros, bem como no sítio Rio Paiva a menos de 100 metros em linha reta à margem do Rio.
+b) Nas áreas classificadas pela rede Natura 2000, inseridas no sítio Serra da Freita e Arada e sítio Montemuro, acima da cota altimétrica dos 850,00 metros, bem como no sítio [nome] a menos de 100 metros em linha reta à margem do Rio.
 
 c) Em locais situados, medidos em linha reta, a menos de 100 metros dos Paços do Concelho, e 50 metros de imóveis classificados como monumentos nacionais e estabelecimentos comerciais fixos que comercializem os mesmos tipo de produtos ou serviços;
 
@@ -321,7 +323,7 @@ d) A cessação da atividade.
 
 a) Na área delimitada pela Avenida 25 de Abril, Avenida das Escolas, Rua Dr. Gil da costa, Rua Dr. Figueiredo Sobrinho, Rua Dr. Teixeira de Brito, Largo de Santo António, Rua de Santo António, Rua Alexandre Herculano e Largo Ângelo Miranda;
 
-b) Nas áreas classificadas pela rede Natura 2000, inseridas no sítio Serra da Freita e Arada e sítio Montemuro, acima da cota altimétrica dos 850,00 metros, bem como no sítio Rio Paiva a menos de 100 metros em linha reta à margem do Rio.
+b) Nas áreas classificadas pela rede Natura 2000, inseridas no sítio Serra da Freita e Arada e sítio Montemuro, acima da cota altimétrica dos 850,00 metros, bem como no sítio [nome] a menos de 100 metros em linha reta à margem do Rio.
 
 c) Em locais situados, medidos em linha reta, a menos de 100 metros dos Paços do Concelho, e 50 metros de imóveis classificados como monumentos nacionais e estabelecimentos comerciais fixos que comercializem os mesmos tipo de produtos ou serviços;
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ Sumário: Designação de júri de concurso documental internacional para ocupa�
 
 No parágrafo respeitante à designação dos vogais do júri, onde se lê:
 
-«João Carlos Bettencourt de Medeiros Relvas, Investigador Coordenador do Instituto de Investigação e Inovação em Saúde (I3S, Universidade do Porto)»
+«[nome], Investigador Coordenador do Instituto de Investigação e Inovação em Saúde (I3S, Universidade do Porto)»
 
 deve ler-se:
 
-«João Carlos Bettencourt de Medeiros Relvas, professor catedrático convidado da Faculdade de Medicina da Universidade do Porto.»
+«[nome], professor catedrático convidado da Faculdade de Medicina da Universidade do Porto.»
 
 6 de março de 2025. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena Silva Matos.
 

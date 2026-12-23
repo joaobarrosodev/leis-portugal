@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 Retifica o [Despacho (extrato) n.º 11312/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/11312-2025-936587089), publicado no Diário da República, 2.ª série, n.º 185, de 25 de setembro de 2025
 
-Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 11312/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/11312-2025-936587089) no Diário da República, 2.ª série, n.º 185, de 25 de setembro de 2025, referente à alteração ao Regulamento Definitivo do Aproveitamento Hidroagrícola do Mira, procede-se à seguinte retificação:
+Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 11312/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/11312-2025-936587089) no Diário da República, 2.ª série, n.º 185, de 25 de setembro de 2025, referente à alteração ao Regulamento Definitivo do Aproveitamento Hidroagrícola [nome], procede-se à seguinte retificação:
 
 Onde se lê:
 

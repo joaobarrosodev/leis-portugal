@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ Deliberação n.º 943/2004. - Ao abrigo do disposto nos artigos 35.º, 36.º e 
 
 Ao presidente do conselho de administração, para além do previsto no n.º 5 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680) e da coordenação da actividade do conselho de administração, a gestão corrente e coordenação das áreas de recursos humanos e serviço de instalações e equipamentos;
 
-Ao vogal executivo Susana Maria Sampaio Pacheco Pereira de Oliveira a responsabilidade pela gestão corrente e coordenação das áreas do serviço de aprovisionamento, serviços de farmácia, serviços hoteleiros e serviços financeiros, os de apoio geral, serviço de gestão de doentes e documentação clínica, sistemas de informação (incluindo a informática), Gabinete do Utente, coordenação de projectos de gestão da qualidade e organização.
+Ao vogal executivo [nome] a responsabilidade pela gestão corrente e coordenação das áreas do serviço de aprovisionamento, serviços de farmácia, serviços hoteleiros e serviços financeiros, os de apoio geral, serviço de gestão de doentes e documentação clínica, sistemas de informação (incluindo a informática), Gabinete do Utente, coordenação de projectos de gestão da qualidade e organização.
 
 3 - Delegar e subdelegar no presidente do conselho de administração, Luís António Castanheira Nunes, com a faculdade de subdelegar a competência, em matéria de recursos humanos, para a prática dos seguintes actos:
 
@@ -200,7 +202,7 @@ Ao vogal executivo Susana Maria Sampaio Pacheco Pereira de Oliveira a responsabi
 
 3.33 - Conceder adiantamentos a empreiteiros e a fornecedores de bens e serviços desde que cumpridos os condicionamentos previstos nos n.os 1, 2 e 3 do artigo 72.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e no artigo 214.º do [Decreto-Lei n.º 59/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1999-152526), de 2 de Março.
 
-4 - Delegar e subdelegar, com a faculdade de subdelegar, no vogal executivo Susana Maria Sampaio Pacheco Pereira de Oliveira os poderes necessários para, no âmbito da gestão orçamental e realização de despesas:
+4 - Delegar e subdelegar, com a faculdade de subdelegar, no vogal executivo [nome] os poderes necessários para, no âmbito da gestão orçamental e realização de despesas:
 
 4.1 - Autorizar despesas com locação e aquisição de bens e serviços até ao montante de Euro 1 500 000 previsto nos n.os 1 e 2 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
 
@@ -220,7 +222,7 @@ Ao vogal executivo Susana Maria Sampaio Pacheco Pereira de Oliveira a responsabi
 
 4.9 - Autorizar os reembolsos de quantias devidas pelo Hospital referentes a taxas moderadoras cobradas em excesso.
 
-5 - Delegar no director clínico, António Cândido dos Santos Vilarinho, as seguintes competências:
+5 - Delegar no director clínico, [nome], as seguintes competências:
 
 5.1 - Praticar todos os actos subsequentes à abertura de concursos, salvo decidir dos recursos hierárquicos interpostos e homologar as listas de classificação final das carreiras de pessoal médico;
 
@@ -242,7 +244,7 @@ Ao vogal executivo Susana Maria Sampaio Pacheco Pereira de Oliveira a responsabi
 
 5.10 - Autorizar as AUE de acordo com o despacho n.º 9114/2002.
 
-6 - Delegar na enfermeira-directora Filomena Maria Gonçalves Macedo as seguintes competências:
+6 - Delegar na enfermeira-directora [nome] as seguintes competências:
 
 6.1 - Praticar todos os actos subsequentes à abertura de concursos de enfermeiros e de auxiliares de acção médica afectos aos serviços de prestação de cuidados salvo decidir dos recursos hierárquicos interpostos e homologar as listas de classificação final;
 

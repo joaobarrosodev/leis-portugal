@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,23 +100,23 @@ validation:
 
 1 - Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), após despacho conjunto n.º 7178/2013, de 24 de maio, do Ministro de Estado e das Finanças e do Ministro da Defesa Nacional, promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do mesmo estatuto, os primeiros-tenentes da classe do Serviço Técnico:
 
-318384 - Carlos Alberto Bandeira de Abreu.
+[número] - [nome].
 
-114679 - Joaquim Manuel Mendes Grilo.
+[número] - [nome].
 
-190880 - Porfírio Vitorino de Oliveira Marinho.
+[número] - [nome].
 
-108279 - José dos Santos Domingues.
+[número] - [nome].
 
-727383 - Eduardo Matias Calvo.
+[número] - [nome].
 
-417081 - Francisco Pedro Marques Mourato.
+[número] - [nome].
 
-235081 - Paulo Jorge Dias Martinho Monteiro.
+[número] - [nome].
 
-501882 - Paulo Baptista Maia Marques.
+[número] - [nome].
 
-251481 - Diamantino Fortio Lopes.
+[número] - [nome].
 
 (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 56.º e 227.º do mencionado estatuto, a contar de 1 de outubro de 2013, data a partir da qual lhes conta a respetiva antiguidade de acordo com o n.º 2 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos daquele estatuto, em consequência da alteração do quadro especial, aprovado pelo despacho do ALM CEMA n.º 57/12, de 17 de dezembro de 2012.
 

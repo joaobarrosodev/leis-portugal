@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,38 +88,38 @@ Deliberação n.º 8/2000 - AP. - Por deliberação do conselho de administraç�
 
 Nomeados, por urgente conveniência de serviço, os seguintes enfermeiros:
 
-Anabela Mendes Pereira - enfermeira, escalão 1, com efeitos a 11 de Novembro de 1999.
+[nome] - enfermeira, escalão 1, com efeitos a 11 de Novembro de 1999.
 
-António Miguel Nogueira da Cunha - enfermeiro, escalão 1, com efeitos a 11 de Novembro de 1999.
+[nome] - enfermeiro, escalão 1, com efeitos a 11 de Novembro de 1999.
 
-Augusta Maria Soares Rocha Moreira Tavares - enfermeiro, escalão 2, com efeitos a 15 de Novembro de 1999.
+[nome] - enfermeiro, escalão 2, com efeitos a 15 de Novembro de 1999.
 
-Carla Inês Soares Ribeiro - enfermeira, escalão 1, com efeitos a 11 de Novembro de 1999.
+[nome] - enfermeira, escalão 1, com efeitos a 11 de Novembro de 1999.
 
-Carla Susana Pinto Gonçalves - enfermeira, escalão 1, com efeitos a 11 de Novembro de 1999.
+[nome] - enfermeira, escalão 1, com efeitos a 11 de Novembro de 1999.
 
-Cláudia Maria Ribeiro Moscoso - enfermeira, escalão 1, com efeitos a 11 de Novembro de 1999.
+[nome] - enfermeira, escalão 1, com efeitos a 11 de Novembro de 1999.
 
-Domingos António Rodrigues Malta - enfermeira, escalão 1, com efeitos a 11 de Novembro de 1999.
+[nome] - enfermeira, escalão 1, com efeitos a 11 de Novembro de 1999.
 
-Elisabete Quintino Santos Afonso - enfermeira, escalão 1, com efeitos a 11 de Novembro de 1999.
+[nome] - enfermeira, escalão 1, com efeitos a 11 de Novembro de 1999.
 
-Jorge dos Santos Morais - enfermeira, escalão 1, com efeitos a 11 de Novembro de 1999.
+[nome] - enfermeira, escalão 1, com efeitos a 11 de Novembro de 1999.
 
-Maria da Luz de Pinho Ferreira Pinto - enfermeira, escalão 1, com efeitos a 15 de Novembro de 1999.
+[nome] - enfermeira, escalão 1, com efeitos a 15 de Novembro de 1999.
 
-Marta Maria da Rocha Soares - enfermeira, escalão 1, com efeitos a 11 de Novembro de 1999.
+[nome] - enfermeira, escalão 1, com efeitos a 11 de Novembro de 1999.
 
-Paula Susana Teixeira Rodrigues - enfermeira, escalão 1, com efeitos a 11 de Novembro de 1999.
+[nome] - enfermeira, escalão 1, com efeitos a 11 de Novembro de 1999.
 
-Rute Isabel Azevedo Guimarães Sousa Moreira - enfermeira, escalão 1, com efeitos a 11 de Novembro de 1999.
+[nome] - enfermeira, escalão 1, com efeitos a 11 de Novembro de 1999.
 
-Sandra Fernanda Pinto Pacheco - enfermeira, escalão 1, com efeitos a 11 de Novembro de 1999.
+[nome] - enfermeira, escalão 1, com efeitos a 11 de Novembro de 1999.
 
-Sónia Fernanda Machado Pereira - enfermeira, escalão 1, com efeitos a 15 de Novembro de 1999.
+[nome] - enfermeira, escalão 1, com efeitos a 15 de Novembro de 1999.
 
-Sónia Luísa Oliveira Dias - enfermeira, escalão 1, com efeitos a 15 de Novembro de 1999.
+[nome] - enfermeira, escalão 1, com efeitos a 15 de Novembro de 1999.
 
-Vitória Judite Alves Felgueiras - enfermeira, escalão 1, com efeitos a 11 de Novembro de 1999. (Não carecem de fiscalização prévia do Tribunal de Contas.)
+[nome] - enfermeira, escalão 1, com efeitos a 11 de Novembro de 1999. (Não carecem de fiscalização prévia do Tribunal de Contas.)
 
 19 de Novembro de 1999. - O Presidente do Conselho de Administração, António Joaquim Sousa e Silva.

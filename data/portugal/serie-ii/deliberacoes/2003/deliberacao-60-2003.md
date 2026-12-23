@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Regulamento do mestrado europeu de Estudos de Desenvolvimento em Ciências Socia
 
 ###### Artigo 1.º — Criação
 
-A Universidade do Porto, através da Faculdade de Psicologia e de Ciências da Educação, confere, no âmbito de um mestrado europeu em que participam também as Universidades Técnica de Lisboa, Hochschule Magdeburg-Stendal, da Alemanha, Eotvos Lorand Tudomanyegyetem, da Hungria, Alexandru Ion Cuza, da Roménia, Karlstads, da Suécia, e Edge Hill University College, da Grã-Bretanha, o grau de mestre em Estudos de Desenvolvimento em Ciências Sociais e Educacionais na área de especialização de Perspectivas Europeias sobre a Inclusão Social.
+A Universidade do Porto, através da Faculdade de Psicologia e de Ciências da Educação, confere, no âmbito de um mestrado europeu em que participam também as Universidades Técnica de Lisboa, [nome], da Alemanha, [nome], da Hungria, [nome], da Roménia, Karlstads, da Suécia, e Edge Hill University College, da Grã-Bretanha, o grau de mestre em Estudos de Desenvolvimento em Ciências Sociais e Educacionais na área de especialização de Perspectivas Europeias sobre a Inclusão Social.
 
 ###### Artigo 2.º — Coordenação do mestrado
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 1559/2003 - AP. - Por deliberação de 1 de Outubro de 2003, do conselho de administração da Administração Regional de Saúde do Centro:
 
-Luís Miguel Marques Ribeiro - autorizada a celebração do contrato de trabalho a termo certo, para a categoria de enfermeiro, por um período de três meses, com início em 6 de Outubro de 2003, para o Centro de Saúde de Eiras.
+[nome] - autorizada a celebração do contrato de trabalho a termo certo, para a categoria de enfermeiro, por um período de três meses, com início em 6 de Outubro de 2003, para o Centro de Saúde de Eiras.
 
-Flávia Margarida Duarte Alegre - autorizada a celebração do contrato de trabalho a termo certo, para a categoria de assistente administrativo, por um período de três meses, com início em 6 de Outubro de 2003, para o Centro de Saúde de Pampilhosa da Serra.
+[nome] - autorizada a celebração do contrato de trabalho a termo certo, para a categoria de assistente administrativo, por um período de três meses, com início em 6 de Outubro de 2003, para o Centro de Saúde de Pampilhosa da Serra.
 
-Emília da Conceição Barata de Matos - autorizada a celebração do contrato de trabalho a termo certo, para a categoria de auxiliar de acção médica, por um período de três meses, com início em 8 de Outubro de 2003, para o Centro de Saúde de Pampilhosa da Serra.
+[nome] - autorizada a celebração do contrato de trabalho a termo certo, para a categoria de auxiliar de acção médica, por um período de três meses, com início em 8 de Outubro de 2003, para o Centro de Saúde de Pampilhosa da Serra.
 
-Paulo Alexandre Gomes Nunes - autorizada a renovação do contrato de trabalho a termo certo, na categoria de enfermeiro, por um período de três meses, com início em 16 de Setembro de 2003, para o Centro de Saúde de Eiras.
+[nome] - autorizada a renovação do contrato de trabalho a termo certo, na categoria de enfermeiro, por um período de três meses, com início em 16 de Setembro de 2003, para o Centro de Saúde de Eiras.
 
 (Isento de fiscalização do Tribunal de Contas.)
 

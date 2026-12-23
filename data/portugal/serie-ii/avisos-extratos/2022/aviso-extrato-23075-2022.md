@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:204310045:por
 title: Aviso (extrato) n.º 23075/2022
 short_title: null
-summary: Conclusão do período experimental do vínculo na carreira e categoria de técnico superior da trabalhadora Carla Alexandra
-  da Silva Santos
+summary: Conclusão do período experimental do vínculo na carreira e categoria de técnico superior da trabalhadora [nome]
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Aviso (extrato) n.º 23075/2022
 
-Nos termos e para os efeitos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho e dos n.os 4 e 5 do artigo 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela referida Lei, torna-se público que, por meu despacho de 24 de outubro de 2022, concluiu com sucesso o período experimental do vínculo na carreira e categoria de técnico superior, a trabalhadora Carla Alexandra da Silva Santos, com a avaliação de 18,60 valores, na sequência de procedimento concursal na modalidade de recrutamento centralizado para constituição de reservas de recrutamento em entidade centralizada, aberto pelo [Aviso (extrato) n.º 11257-A/2019](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11257-a-2019-123036573), publicado no Diário da República, 2.ª série, n.º 129, de 9 de julho.
+Nos termos e para os efeitos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho e dos n.os 4 e 5 do artigo 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela referida Lei, torna-se público que, por meu despacho de 24 de outubro de 2022, concluiu com sucesso o período experimental do vínculo na carreira e categoria de técnico superior, a trabalhadora [nome], com a avaliação de 18,60 valores, na sequência de procedimento concursal na modalidade de recrutamento centralizado para constituição de reservas de recrutamento em entidade centralizada, aberto pelo [Aviso (extrato) n.º 11257-A/2019](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11257-a-2019-123036573), publicado no Diário da República, 2.ª série, n.º 129, de 9 de julho.
 
 23 de novembro de 2022. - O Diretor-Geral dos Estabelecimentos Escolares, João Miguel dos Santos Gonçalves.
 

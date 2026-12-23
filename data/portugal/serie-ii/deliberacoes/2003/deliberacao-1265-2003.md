@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,7 +194,7 @@ Mecânica de Solos e Fundações I ... Semestral ... 4 ... 6 ... Engenharia Civi
 
 Mineralogia e Cristalografia ... Semestral ... 4 ... 6 ... Geociências.
 
-Petrologia Ígnea e Metamórfica ... Semestral ... 4 ... 6 ... Geociências.
+[nome] ... Semestral ... 4 ... 6 ... Geociências.
 
 Prospecção Geológica ... Semestral ... 4 ... 6 ... Geociências.
 

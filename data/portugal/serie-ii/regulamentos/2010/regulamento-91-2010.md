@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -401,6 +403,6 @@ As deliberações da Comissão do Controlo de Qualidade são recorríveis para o
 
 3 - O presente Regulamento entra em vigor na data da respectiva publicação no Diário da República e ficará disponível para consulta no sítio da Ordem na internet.
 
-Data: 27 de Janeiro de 2010. - Nome: António Gonçalves Monteiro, Cargo: Presidente do Conselho Directivo.
+Data: 27 de Janeiro de 2010. - Nome: [nome]: Presidente do Conselho Directivo.
 
 202872174

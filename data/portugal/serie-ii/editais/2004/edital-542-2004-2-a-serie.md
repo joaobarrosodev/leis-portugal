@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,12 +144,12 @@ e) Formação pedagógica na área de Língua e Cultura Inglesa.
 
 10 - O júri do concurso terá a seguinte composição:
 
-Presidente - Mestre Raul Manuel da Roucas Filipe, professor-adjunto de nomeação definitiva da Escola Superior de Hotelaria e Turismo do Estoril.
+Presidente - Mestre [nome], professor-adjunto de nomeação definitiva da Escola Superior de Hotelaria e Turismo do Estoril.
 
 Vogais efectivos:
 
-Mestre Luís Miguel Lourenço Mendes de Brito, professor-adjunto de nomeação provisória da Escola Superior de Hotelaria e Turismo do Estoril.
+Mestre [nome], professor-adjunto de nomeação provisória da Escola Superior de Hotelaria e Turismo do Estoril.
 
-Mestre António José Costa Alves Gonçalves, professor-adjunto de nomeação provisória da Escola Superior de Hotelaria e Turismo do Estoril.
+Mestre [nome], professor-adjunto de nomeação provisória da Escola Superior de Hotelaria e Turismo do Estoril.
 
 13 de Janeiro de 2004. - A Presidente do Conselho Directivo, Eunice Rute Gonçalves.

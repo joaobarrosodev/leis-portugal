@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Um dos principais objetivos que estiveram na base da apresentação, negociaçã
 
 É também relevante e pertinente proceder à regulamentação destas áreas, que passam por reintroduzir alguns dos direitos que os trabalhadores anteriormente detinham e que foram retirados pela legislação recente e a estabelecer novos direitos, bem como trabalhar no sentido da eficácia e eficiência que interessam ao funcionamento dos órgãos e serviços públicos da Junta de Freguesia Praia de Mira. Deste modo, permite -se conciliar a dignificação e motivação dos trabalhadores com vínculo de emprego público com a necessidade de prestar um melhor serviço público.
 
-Assim, e com estes fundamentos, celebra -se o presente Acordo Coletivo de Empregador Público, também designado de ACEP, no uso dos poderes conferidos às autarquias locais pela alínea a) do n.º 2 do artigo 27.º, e pela alínea b) do n.º 3 do artigo 364.º da Lei Geral do Trabalho em Funções Públicas, entre a Junta de Freguesia Praia de Mira, representado pelo Presidente da Junta de Freguesia, Dr. Francisco Daniel Soares Reigota, e o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos representado pelo Secretário Nacional José Ribeiro Jacinto dos Santos e pelo Secretário Nacional Gonçalo Mendes, na qualidade de mandatários, fica estabelecido o presente Acordo Coletivo de Empregador Público.
+Assim, e com estes fundamentos, celebra -se o presente Acordo Coletivo de Empregador Público, também designado de ACEP, no uso dos poderes conferidos às autarquias locais pela alínea a) do n.º 2 do artigo 27.º, e pela alínea b) do n.º 3 do artigo 364.º da Lei Geral do Trabalho em Funções Públicas, entre a Junta de Freguesia Praia de Mira, representado pelo Presidente da Junta de Freguesia, Dr. Francisco Daniel Soares Reigota, e o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos representado pelo Secretário Nacional [nome] e pelo Secretário Nacional [nome], na qualidade de mandatários, fica estabelecido o presente Acordo Coletivo de Empregador Público.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -693,9 +695,9 @@ Pela Associação Sindical:
 
 SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, na qualidade de secretários nacionais e mandatários:
 
-José Ribeiro Jacinto dos Santos.
+[nome].
 
-Gonçalo Miguel Cruz Mendes.
+[nome].
 
 Depositado em 20 de novembro de 2018, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 172/2018, a fls. 97 do Livro n.º 2.
 

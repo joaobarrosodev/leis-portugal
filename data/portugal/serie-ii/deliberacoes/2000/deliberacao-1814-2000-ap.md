@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 1814/2000 - AP. - Por deliberação de 22 de Agosto de 2000 do conselho de administração do Centro Regional de Coimbra do Instituto Português de Oncologia de Francisco Gentil:
 
-António João Mendes Moreira e Artur Jorge Ascenço Simões, enfermeiros especialistas, nível II, do quadro deste Centro, de nomeação definitiva - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Setembro de 2000, pelo período de 60 dias.
+[nome], enfermeiros especialistas, nível II, do quadro deste Centro, de nomeação definitiva - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Setembro de 2000, pelo período de 60 dias.
 
-Alda Mendes Peça, Armando Jorge Santos Vaz, Luís Manuel das Neves Veloso, Margarida Paula Arroteia Afonso e Maria da Conceição Jasmins Pereira Lopes dos Santos, enfermeiros graduados, nível I, do quadro deste Centro, de nomeação definitiva - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Setembro de 2000, pelo período de 60 dias.
+[nome], [nome], [nome], [nome], enfermeiros graduados, nível I, do quadro deste Centro, de nomeação definitiva - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Setembro de 2000, pelo período de 60 dias.
 
-António dos Santos Pereira, António José Alves Magalhães, Carla Patrícia Arribança Rato, Jorge Ramalho de Oliveira Simões, Marlene João Soares Bernardes, Paula Manuela Pires Marques Miguel Batista, Raquel Sofia Macieira Nogueira e Rui Alberto Carvalho Diz, enfermeiros, nível I, do quadro deste Centro, de nomeação definitiva - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Setembro de 2000, pelo período de 60 dias.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], enfermeiros, nível I, do quadro deste Centro, de nomeação definitiva - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Setembro de 2000, pelo período de 60 dias.
 
-Cláudia Loureiro Santos e Maria Odete Godinho Borges, efermeiras, nível I, em regime de contrato administrativo de provimento neste Centro - autorizadas a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Setembro de 2000, pelo período de 60 dias.
+[nome], efermeiras, nível I, em regime de contrato administrativo de provimento neste Centro - autorizadas a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Setembro de 2000, pelo período de 60 dias.
 
 25 de Setembro de 2000. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

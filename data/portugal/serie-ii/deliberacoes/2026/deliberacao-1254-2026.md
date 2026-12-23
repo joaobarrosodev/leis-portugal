@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1192911571:por
 title: Deliberação n.º 1254/2026
 short_title: null
-summary: Subdelega no diretor do Serviço de Gestão de Recursos Humanos, Dr. João Faustino, as competências para a prática
-  de atos no âmbito da gestão de recursos humanos da Unidade Local de Saúde da Arrábida, E. P. E.
+summary: Subdelega no diretor do Serviço de Gestão de Recursos Humanos, Dr. [nome], as competências para a prática de atos
+  no âmbito da gestão de recursos humanos da Unidade Local de Saúde da Arrábida, E. P. E.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Deliberação n.º 1254/2026
 
-De acordo com os termos conjugados dos artigos 44.º e seguintes do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, e do n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, por deliberação de 3 de setembro de 2026 do Conselho de Administração da Unidade Local de Saúde da Arrábida, E. P. E., o Presidente do Conselho de Administração, Dr. Luís Pombo, no uso das competências que lhe foram delegadas na [Deliberação n.º 806/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/806-2024-869420819), de 22 de janeiro de 2024, publicada no Diário da República, 2.ª série, n.º 118, de 20 de junho de 2024, subdelega, sem prejuízo do poder de avocação a todo o tempo, no Diretor do Serviço de Gestão e Planeamento de Recursos Humanos, Dr. João Carlos Gordilho Faustino, as competências para a prática dos seguintes atos, no âmbito da Gestão de Recursos Humanos da Unidade Local de Saúde da Arrábida, E. P. E.:
+De acordo com os termos conjugados dos artigos 44.º e seguintes do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, e do n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, por deliberação de 3 de setembro de 2026 do Conselho de Administração da Unidade Local de Saúde da Arrábida, E. P. E., o Presidente do Conselho de Administração, Dr. Luís Pombo, no uso das competências que lhe foram delegadas na [Deliberação n.º 806/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/806-2024-869420819), de 22 de janeiro de 2024, publicada no Diário da República, 2.ª série, n.º 118, de 20 de junho de 2024, subdelega, sem prejuízo do poder de avocação a todo o tempo, no Diretor do Serviço de Gestão e Planeamento de Recursos Humanos, Dr. [nome], as competências para a prática dos seguintes atos, no âmbito da Gestão de Recursos Humanos da Unidade Local de Saúde da Arrábida, E. P. E.:
 
 a) Autorizar e emitir declarações/certidões a trabalhadores da Instituição;
 

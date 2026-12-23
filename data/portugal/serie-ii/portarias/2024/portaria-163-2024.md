@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:839796291:por
 title: Portaria n.º 163/2024
 short_title: null
-summary: Nomeação do Coronel Amaro José Zambujo Carapuço para o cargo «121.200.002 - Vice-Chefe da Missão Militar», na MILREP,
-  em Bruxelas, Bélgica
+summary: Nomeação do Coronel [nome] para o cargo «121.200.002 - Vice-Chefe da Missão Militar», na MILREP, em Bruxelas, Bélgica
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea a) do n.º 1 do artigo 1.º e dos artigos 3.º, 7.º, 8.º e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, na sua redação atual, e da [Portaria n.º 606/2009](https://diariodarepublica.pt/dr/detalhe/portaria/606-2009-3534175), de 22 de junho, na sua redação atual, o seguinte:
 
-1 - Nomear o 03019890 COR INF Amaro José Zambujo Carapuço para o cargo «121.200.002 - Vice-Chefe da Missão Militar», na MILREP, em Bruxelas, Bélgica, em substituição do 15833191 COR ART Vítor Manuel Ferreira Lopes, que é exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
+1 - Nomear o [número] COR INF [nome] para o cargo «121.200.002 - Vice-Chefe da Missão Militar», na MILREP, em Bruxelas, Bélgica, em substituição do [número] COR ART [nome], que é exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

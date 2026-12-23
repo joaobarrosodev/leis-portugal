@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ O conselho diretivo da Agência para a Modernização Administrativa, I. P. (AMA
 
 1 - Atribuir os pelouros da AMA, I. P., nos seguintes termos:
 
-a) Ao presidente do conselho diretivo, Mestre Elísio Borges Maia:
+a) Ao presidente do conselho diretivo, Mestre [nome]:
 
 (i) Gestão e desenvolvimento da Rede Nacional de Serviços de Atendimento;
 
@@ -142,7 +144,7 @@ a) Ao presidente do conselho diretivo, Mestre Elísio Borges Maia:
 
 (v) Gestão do sistema de apoios à modernização administrativa do Programa Operacional Fatores de Competitividade.
 
-b) Ao vogal do conselho diretivo, Eng.º Gonçalo Caseiro:
+b) Ao vogal do conselho diretivo, Eng.º [nome]:
 
 (i) Administração eletrónica e sistemas de informação;
 
@@ -154,11 +156,11 @@ b) Ao vogal do conselho diretivo, Eng.º Gonçalo Caseiro:
 
 2 - Determinar que nos casos de ausência ou impedimento dos titulares dos pelouros, vigoram as seguintes regras de substituição:
 
-a) O presidente, Elísio Borges Maia, é substituído pelo vogal Gonçalo Caseiro;
+a) O presidente, [nome], é substituído pelo vogal [nome];
 
-b) O vogal, Gonçalo Caseiro, é substituído pelo presidente, Elísio Borges Maia.
+b) O vogal, [nome], é substituído pelo presidente, [nome].
 
-3 - Delegar no presidente do conselho diretivo, Elísio Borges Maia:
+3 - Delegar no presidente do conselho diretivo, [nome]:
 
 a) Na área da gestão geral, praticar os seguintes atos da competência dos titulares dos cargos de direção superior do 1.º grau previstos no artigo 7.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada pelas Leis n.º 51/2005, de 30 de agosto, 64-A/2008, de 31 de dezembro, e 64/2011, de 22 de dezembro:
 
@@ -236,7 +238,7 @@ c) Na área de gestão do pessoal:
 
 (xii) Autorizar a atribuição de abonos e regalias a que os funcionários tenham direito, nos termos da lei.
 
-4 - Delegar no vogal do conselho diretivo, Gonçalo Caseiro:
+4 - Delegar no vogal do conselho diretivo, [nome]:
 
 a) Na área da gestão geral:
 
@@ -278,7 +280,7 @@ c) Na área de gestão do pessoal:
 
 6 - A presente deliberação produz efeitos a partir de 31 de janeiro de 2012.
 
-Lisboa, 30 de janeiro de 2012. - O Conselho Diretivo da AMA, I. P.: Elísio Borges Maia - Gonçalo Caseiro.
+Lisboa, 30 de janeiro de 2012. - O Conselho Diretivo da AMA, I. P.: [nome] - [nome].
 
 1 de março de 2012. - O Diretor do Departamento de Administração Geral da AMA, I. P., João Miguel Martins Ribeiro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,7 +148,7 @@ iv) A previsão do artigo 20.º do [Decreto-Lei n.º 72-A/2010](https://diarioda
 
 iv) As normas constantes dos artigos 35.º a 41.º do Código do Procedimento Administrativo;
 
-1 - O Conselho de Gestão do Instituto Politécnico de Leiria, reunido em 30 de Setembro de 2010, delega no Doutor Paulo Jorge da Silva Bártolo, Director do CDRsp, as competências para:
+1 - O Conselho de Gestão do Instituto Politécnico de Leiria, reunido em 30 de Setembro de 2010, delega no Doutor [nome], Director do CDRsp, as competências para:
 
 a) Autorizar despesas da respectiva unidade orgânica até ao limite de (euro) 4.987, respeitado o limite máximo do financiamento plurianual;
 

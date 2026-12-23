@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1683/2003 - AP. - Por deliberação do conselho de administração de 29 de Outubro de 2003:
 
-Isabel Maria Osório Ribeiro Coimbra Pinto Oliveira e Maria da Graça Pinto dos Santos Carvalho, assistentes principais, ramo de farmácia - nomeadas definitivamente, precedendo concurso, assessoras do mesmo ramo. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], assistentes principais, ramo de farmácia - nomeadas definitivamente, precedendo concurso, assessoras do mesmo ramo. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 31 de Outubro de 2003. - O Administrador-Delegado, Nuno Valença Ferreira.

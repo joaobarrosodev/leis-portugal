@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,59 +88,59 @@ validation:
 
 # Portaria n.º 832/2011
 
-Manda o Chefe do Estado-Maior da Armada promover no posto de Aspirante a Oficial os cadetes do curso "D. Rodrigo de Sousa Coutinho" que concluíram com aproveitamento o 4.º ano da Escola Naval, pela ordem que vão indicados, a contar de 01 de Setembro de 2011, nos termos do Artigo 195.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141) de 28 de Agosto de 1986.
+Manda o Chefe do Estado-Maior da Armada promover no posto de Aspirante a Oficial os cadetes do curso "[nome]" que concluíram com aproveitamento o 4.º ano da Escola Naval, pela ordem que vão indicados, a contar de 01 de Setembro de 2011, nos termos do Artigo 195.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141) de 28 de Agosto de 1986.
 
 Marinha
 
-20107, Diogo Alexandre Pacheco Ribeiro.
+[número], [nome].
 
-24407, David Samuel Martins Morgado.
+[número], [nome].
 
-20307, Daniel Filipe da Conceição João Roxo.
+[número], [nome].
 
-22807, João Paulo Vinagre Pedro Janicas.
+[número], [nome].
 
-24307, Artur Alexandre Fernandes Nunes.
+[número], [nome].
 
-21206, Miguel Filipe Dias Nobre Navalhas.
+[número], [nome].
 
-23506, Carlos Amadeu Andrade Gomes.
+[número], [nome].
 
-22206, João de Sousa Trabula.
+[número], [nome].
 
-22307, Rogério Luís Ribeiro Barata Costa Alves.
+[número], [nome].
 
-23607, Pedro Filipe Figueira Saial.
+[número], [nome].
 
-23406, Daniel Filipe Cesário Benitez Cunha.
+[número], [nome].
 
-20707, Tiago Marinho Areias Ferreira.
+[número], [nome].
 
-25406, Daniel Pais Berardinelli.
+[número], [nome].
 
 Administração Naval
 
-20007, Pedro de Sousa e Menezes Nogueira Ribeiro.
+[número], [nome].
 
-24007, Carlos Manuel Dias do Carmo.
+[número], [nome].
 
-20806, Tiago Martins Valverde.
+[número], [nome].
 
 Engenheiros Navais
 
-24807, Manuel Dias Godinho, EN-MEC.
+[número], [nome], EN-MEC.
 
-20607, Gilberto Martinho Cerqueira Malheiro, EN-MEC.
+[número], [nome], EN-MEC.
 
-23907, Nuno Miguel Xavier Marques, EN-AEL.
+[número], [nome], EN-AEL.
 
-23207, Patrícia Margarida Soeiro Neto, EN-MEC.
+[número], [nome], EN-MEC.
 
 Fuzileiros
 
-20507, André Nunes Pedro.
+[número], [nome].
 
-20807, André Filipe Silva Caseira.
+[número], [nome].
 
 1 - Estes oficiais uma vez promovidos, serão colocados na escala de antiguidades do seu posto e classe, pela ordem como vão indicados.
 

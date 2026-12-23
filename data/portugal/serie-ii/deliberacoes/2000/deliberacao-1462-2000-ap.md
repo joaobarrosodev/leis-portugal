@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1462/2000 - AP. - Por deliberação do conselho de administração deste Centro de 23 de Maio de 2000:
 
-Fernanda Maria Alves Preto e Ana Célia Horta Louro, técnicas de 2.ª classe de radioterapia, da carreira técnica de diagnóstico e terapêutica, escalão 2, índice 115, de nomeação definitiva - promovidas, mediante prévia aprovação em concurso a técnicas de 1.ª classe de radioterapia, da carreira de técnico de diagnóstico e terapêutica, escalão 1, índice 120, do mesmo quadro, considerando-se exoneradas do anterior lugar, a partir da data de aceitação de nomeação da nova categoria. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], técnicas de 2.ª classe de radioterapia, da carreira técnica de diagnóstico e terapêutica, escalão 2, índice 115, de nomeação definitiva - promovidas, mediante prévia aprovação em concurso a técnicas de 1.ª classe de radioterapia, da carreira de técnico de diagnóstico e terapêutica, escalão 1, índice 120, do mesmo quadro, considerando-se exoneradas do anterior lugar, a partir da data de aceitação de nomeação da nova categoria. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 16 de Junho de 2000. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

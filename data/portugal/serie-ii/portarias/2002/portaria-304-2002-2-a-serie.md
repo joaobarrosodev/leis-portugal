@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Portaria n.º 304/2002 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 3, 5, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, aplicável por força do [Decreto-Lei n.º 514/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/514-1999-643089), de 24 de Novembro;
 
-Considerando que o licenciado Rui Manuel Matias Várzea, exercendo funções dirigentes no cargo de chefe da Divisão de Informática da Câmara Municipal de Oeiras e reunindo os requisitos necessários para acesso à categoria de assessor informático principal em data anterior à data da entrada em vigor do [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de Março, requereu a criação do correspondente lugar:
+Considerando que o licenciado [nome], exercendo funções dirigentes no cargo de chefe da Divisão de Informática da Câmara Municipal de Oeiras e reunindo os requisitos necessários para acesso à categoria de assessor informático principal em data anterior à data da entrada em vigor do [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de Março, requereu a criação do correspondente lugar:
 
 Manda o Governo, pelos Ministros da Economia e da Reforma do Estado e da Administração Pública, o seguinte:
 

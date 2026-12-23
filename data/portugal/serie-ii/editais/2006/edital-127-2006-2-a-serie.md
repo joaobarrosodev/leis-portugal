@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -232,19 +234,19 @@ Entrevista profissional de selecção, caso o júri entenda ser necessário.
 
 16 - A constituição do júri será a seguinte:
 
-Presidente - Amílcar António Teiga Teixeira, professor-adjunto da Escola Superior Agrária deste Instituto Politécnico.
+Presidente - [nome], professor-adjunto da Escola Superior Agrária deste Instituto Politécnico.
 
 Vogais efectivos:
 
-Luís Carlos Magalhães Pires, assistente do 2.º triénio da Escola Superior Agrária deste Instituto Politécnico.
+[nome], assistente do 2.º triénio da Escola Superior Agrária deste Instituto Politécnico.
 
-Fernando António Torrão, técnico superior 1.ª classe da Escola Superior Agrária deste Instituto Politécnico.
+[nome], técnico superior 1.ª classe da Escola Superior Agrária deste Instituto Politécnico.
 
 Vogais suplentes:
 
-Pedro Miguel Lopes Bastos, assistente do 2.º triénio da Escola Superior Agrária deste Instituto Politécnico.
+[nome], assistente do 2.º triénio da Escola Superior Agrária deste Instituto Politécnico.
 
-Maria Jesus Rodrigues Caldeireiro Nunes, técnica superior de 1.ª classe da Escola Agrária deste Instituto Politécnico.
+[nome], técnica superior de 1.ª classe da Escola Agrária deste Instituto Politécnico.
 
 O primeiro vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

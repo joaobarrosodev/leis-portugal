@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração de rectificação n.º 99/2009
 
-Por ter saído com inexactidão a publicação no [Despacho n.º 15857/2008](https://diariodarepublica.pt/dr/detalhe/despacho/15857-2008-2942598), publicado no Diário da República, 2.ª série, n.º 110 de 9 de Junho de 2008, rectifica-se onde se lê «Grupo 300 - Maria de Fátima Lima Barrilaro Ruas Casa Nova Martins - Departamento de Línguas» deve ler-se «Grupo 330 - Maria de Fátima Lima Barrilaro Ruas Casa Nova Martins - Departamento de Línguas», e onde se lê «Grupo 530 - Eduardo Luciano Crespo Relvas - Departamento de Matemáticas e Ciências Experimentais» deve ler-se «Grupo 540 - Eduardo Luciano Crespo Relvas Departamento de Matemáticas e Ciências Experimentais».
+Por ter saído com inexactidão a publicação no [Despacho n.º 15857/2008](https://diariodarepublica.pt/dr/detalhe/despacho/15857-2008-2942598), publicado no Diário da República, 2.ª série, n.º 110 de 9 de Junho de 2008, rectifica-se onde se lê «Grupo 300 - [nome] Casa Nova Martins - Departamento de Línguas» deve ler-se «Grupo 330 - [nome] Casa Nova Martins - Departamento de Línguas», e onde se lê «Grupo 530 - Eduardo Luciano Crespo Relvas - Departamento de Matemáticas e Ciências Experimentais» deve ler-se «Grupo 540 - [nome] Departamento de Matemáticas e Ciências Experimentais».
 
 7 de Janeiro de 2009. - O Presidente do Conselho Executivo, Eduardo Luciano Crespo Relvas.

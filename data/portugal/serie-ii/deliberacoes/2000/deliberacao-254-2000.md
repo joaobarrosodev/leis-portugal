@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 254/2000. - Por deliberação do Conselho Superior do Ministério Público de 23 de Fevereiro de 2000:
 
-Licenciado João Manuel da Silva Miguel, procurador-geral-adjunto, em comissão de serviço, como assessor do Gabinete do Procurador-Geral da República - nomeado, por urgente conveniência de serviço, em comissão de serviço e em regime de destacamento, como auxiliar para o conselho consultivo da Procuradoria-Geral da República. Prazo para aceitação da nomeação: 15 dias. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Licenciado [nome], procurador-geral-adjunto, em comissão de serviço, como assessor do Gabinete do Procurador-Geral da República - nomeado, por urgente conveniência de serviço, em comissão de serviço e em regime de destacamento, como auxiliar para o conselho consultivo da Procuradoria-Geral da República. Prazo para aceitação da nomeação: 15 dias. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 9 de Março de 2000. - O Secretário, José Luís Lopes da Mota.

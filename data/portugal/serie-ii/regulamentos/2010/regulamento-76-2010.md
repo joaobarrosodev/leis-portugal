@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -333,6 +335,6 @@ As dúvidas e casos omissos serão resolvidos pelo Director da ESECS, sem preju�
 
 O presente Regulamento entra em vigor no ano lectivo de 2009-2010.
 
-Data: 28 de Janeiro de 2010. - Nome: Luís Filipe Tomás Barbeiro, cargo: Director.
+Data: 28 de Janeiro de 2010. - Nome: [nome], cargo: Director.
 
 202853382

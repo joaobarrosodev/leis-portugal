@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -293,7 +295,7 @@ Quadro resumo
 | Formação Formal | Formação Não Formal | Formação Informal |  |  |  |
 | Ações de formação | Eventos técnico-científicos | Atividades profissionais (Experiência) |  |  |  |
 | Formações conferentes de grau académico | Formações não conferentes de grau académico | Clínica | Gestão | Ensino/ investigação |  |
-| DoutoramentoMestrado | Pós-graduação (designaçã o reservada a IES)Curso de formaçãoOutro tipo de formação (com avaliação de conhecimentos) | CongressoSeminárioSimpósioEncontroJornada Workshop/webinar Conferência/ciclo de conferências Palestra Outros não enquadrados nas designações acima listas | Tempo de exercício profissional (em geral)Tempo de exercício em áreas ou contextos específicos Estágio supervisionado | Cargos de Chefia /Coordenação Participação em Comissões ou Grupos de trabalho Júri de concursos Participação em órgãos sociais de organizações | CoordenaçãoDocênciaSupervisão OrientaçãoFormadorConferencista Apresentação de trabalhos em congressos. Autor de artigos ou livrosJúri de provas académicas Participação em Comissões ou Grupos de trabalho |
+| DoutoramentoMestrado | Pós-graduação (designaçã o reservada a IES)Curso de formaçãoOutro tipo de formação (com avaliação de conhecimentos) | CongressoSeminárioSimpósioEncontroJornada Workshop/webinar Conferência/ciclo de conferências Palestra Outros não enquadrados nas designações acima listas | Tempo de exercício profissional (em geral)Tempo de exercício em áreas ou contextos específicos Estágio supervisionado | Cargos de Chefia /Coordenação Participação em Comissões ou Grupos de trabalho Júri de concursos Participação em órgãos sociais de organizações | [nome] de trabalhos em congressos. Autor de artigos ou livrosJúri de provas académicas Participação em Comissões ou Grupos de trabalho |
 
 Nota. - As atividades apresentadas surgem a título exemplificativo. As listas não são exaustivas.
 

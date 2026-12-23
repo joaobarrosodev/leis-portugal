@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,6 +121,6 @@ b) Os agentes de fiscalização e todos aqueles que desempenhem funções de fis
 
 3 - A presente delegação de competências produz efeitos desde 2 de Dezembro de 2011, considerando-se ratificados todos os actos entretanto praticados sobre as matérias objecto da presente delegação de competências.
 
-9 de Dezembro de 2011. - O Conselho Directivo: Presidente, Carlos Alberto do Maio Correia - Vice-Presidente, Maria Isabel de Jesus da Silva Marques Vicente - Vogal, Ana Isabel Silva Pereira de Miranda Vieira de Freitas.
+9 de Dezembro de 2011. - O Conselho Directivo: Presidente, [nome] - Vice-Presidente, [nome] - Vogal, [nome].
 
 205462376

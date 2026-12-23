@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,57 +98,57 @@ Ponto 16, onde se lê:
 
 «Composição do júri do Concurso A:
 
-Presidente do Júri: Directora do Departamento de Educação, Acção Social, Juventude e Desporto, Dr.ª Ilda Maria L. Teixeira Soares.
+Presidente do Júri: Directora do Departamento de Educação, Acção Social, Juventude e Desporto, Dr.ª [nome].
 
 Vogais efectivos:
 
-Chefe de Divisão da Juventude e Desporto, Dr.ª Elsa Rute Oliveira Santos da Cruz Carvalho, que substituirá o presidente nas suas faltas e impedimentos;
+Chefe de Divisão da Juventude e Desporto, Dr.ª [nome], que substituirá o presidente nas suas faltas e impedimentos;
 
-Técnico Superior, Dr. Luís Filipe C. Santos Silva;
+Técnico Superior, Dr. [nome];
 
 Constituição do júri do Concurso B:
 
-Presidente do Júri: Directora do Departamento de Educação, Acção Social, Juventude e Desporto, Dr.ª Ilda Maria Lopes Teixeira Soares.
+Presidente do Júri: Directora do Departamento de Educação, Acção Social, Juventude e Desporto, Dr.ª [nome].
 
 Vogais efectivos:
 
-Chefe de Divisão, Dr.ª Elsa Rute Oliveira Santos da cruz Carvalho, que substituirá o Presidente nas suas faltas e impedimentos;
+Chefe de Divisão, Dr.ª [nome] da cruz Carvalho, que substituirá o Presidente nas suas faltas e impedimentos;
 
-Encarregado operacional Fernando José Magalhães Gomes.»
+Encarregado operacional [nome].»
 
 deve ler-se:
 
 «Composição do júri do Concurso A:
 
-Presidente do Júri: Directora do Departamento de Educação, Acção Social, Juventude e Desporto, Dr.ª Ilda Maria L. Teixeira Soares.
+Presidente do Júri: Directora do Departamento de Educação, Acção Social, Juventude e Desporto, Dr.ª [nome].
 
 Vogais efectivos:
 
-Chefe de Divisão da Juventude e Desporto, Dr.ª Elsa Rute Oliveira Santos da Cruz Carvalho, que substituirá o presidente nas suas faltas e impedimentos;
+Chefe de Divisão da Juventude e Desporto, Dr.ª [nome], que substituirá o presidente nas suas faltas e impedimentos;
 
-Técnico Superior, Dr. Luís Filipe C. Santos Silva;
+Técnico Superior, Dr. [nome];
 
 Vogais suplentes:
 
-Chefe de Divisão de Acção Social, Dr.ª Sónia Dalila Ferreira Macedo;
+Chefe de Divisão de Acção Social, Dr.ª [nome];
 
-Técnica Superior Dr.ª Helena Maria Alves Oliveira.
+Técnica Superior Dr.ª [nome].
 
 Constituição do júri do Concurso B:
 
-Presidente do Júri: Directora do Departamento de Educação, Acção Social, Juventude e Desporto, Dr.ª Ilda Maria Lopes Teixeira Soares.
+Presidente do Júri: Directora do Departamento de Educação, Acção Social, Juventude e Desporto, Dr.ª [nome].
 
 Vogais efectivos:
 
-Chefe de Divisão, Dr.ª Elsa Rute Oliveira Santos da cruz Carvalho, que substituirá o Presidente nas suas faltas e impedimentos;
+Chefe de Divisão, Dr.ª [nome] da cruz Carvalho, que substituirá o Presidente nas suas faltas e impedimentos;
 
-Encarregado operacional Fernando José Magalhães Gomes.
+Encarregado operacional [nome].
 
 Vogais suplentes:
 
-Técnico Superior, Dr. Luís Filipe Cardoso Santos Silva;
+Técnico Superior, Dr. [nome];
 
-Chefe de Divisão de Acção Social, Dr.ª Sónia Dalila Ferreira Macedo.»
+Chefe de Divisão de Acção Social, Dr.ª [nome].»
 
 23 de Julho de 2009. - O Vereador, com poderes delegados, Mário Duarte.
 

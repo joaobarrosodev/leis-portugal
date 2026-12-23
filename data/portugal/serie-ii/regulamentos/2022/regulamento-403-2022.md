@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Regulamento da Academia do Saber
 
 Preâmbulo
 
-A Academia do Saber é um projeto de intervenção comunitária, da União das Freguesias de Ovar, São João, Arada e São Vicente Pereira Jusã (adiante designada UFO) destinada aos cidadãos residentes, com idade igual ou superior a 55 anos. Terá como pressuposto, dar resposta à procura de ensino informal em vários domínios, bem como incentivar a frequência de atividades recreativas ou outras por parte da população sénior, contribuindo para a resolução de um problema que assume proporções crescentes nos dias que correm: o problema do isolamento, da solidão e da deficiente qualidade de vida que estes dois fatores provocam.
+A Academia do Saber é um projeto de intervenção comunitária, da União das Freguesias de Ovar, São João, Arada e São Vicente [nome] (adiante designada UFO) destinada aos cidadãos residentes, com idade igual ou superior a 55 anos. Terá como pressuposto, dar resposta à procura de ensino informal em vários domínios, bem como incentivar a frequência de atividades recreativas ou outras por parte da população sénior, contribuindo para a resolução de um problema que assume proporções crescentes nos dias que correm: o problema do isolamento, da solidão e da deficiente qualidade de vida que estes dois fatores provocam.
 
 As atividades levadas a cabo pela Academia do Saber visam proporcionar uma elevada acessibilidade ao saber e ao conhecimento e uma enorme satisfação de viver, que é conseguida através do contacto com outras pessoas, com as trocas de experiências, motivações e de afetos.
 
@@ -238,6 +240,6 @@ Aprovado em reunião de Junta de Freguesia em 16/03/2022.
 
 Aprovado em reunião da Assembleia de Freguesia em 28/03/2022.
 
-29 de março de 2022. - O Presidente da União das Freguesias de Ovar, São João, Arada e São Vicente de Pereira Jusã, Bruno Manuel Martins Oliveira e Silva.
+29 de março de 2022. - O Presidente da União das Freguesias de Ovar, São João, Arada e São Vicente de [nome], Bruno Manuel Martins Oliveira e Silva.
 
 315173522

@@ -4,7 +4,7 @@ id: pt:dre:1438844:por
 title: Portaria n.º 536/2010
 short_title: null
 summary: Promove ao posto de segundo-tenente da classe de técnicos superiores navais em regime de contrato a subtenente da
-  classe de técnicos superiores navais Tânia Alexandra da Fonseca Moedas
+  classe de técnicos superiores navais [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente, a subtenente da classe de Técnicos Superiores Navais em Regime de Contrato
 
-9101506 Tânia Alexandra da Fonseca Moedas
+[número] [nome]
 
 que satisfaz as condições gerais de promoção fixadas e previstas no artigo 299.º e as condições especiais de promoção fixadas no artigo 305.º do mencionado Estatuto, a contar de 10 de Fevereiro de 2010, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto.
 
-Esta oficial, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe, respectivamente à esquerda do 9102006 segundo-tenente da classe de Técnicos Superiores Navais em Regime de Contrato Michael Sá de Araújo e à direita do 9100806 segundo-tenente da classe de Técnicos Superiores Navais em Regime de Contrato Hugo António Ribeiro Mendes.
+Esta oficial, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe, respectivamente à esquerda do [número] segundo-tenente da classe de Técnicos Superiores Navais em Regime de Contrato [nome] e à direita do [número] segundo-tenente da classe de Técnicos Superiores Navais em Regime de Contrato [nome].
 
 Ministério da Defesa Nacional - Marinha, 12-07-2010. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

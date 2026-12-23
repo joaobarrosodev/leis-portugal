@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Edital n.º 46/2005 (2.ª série) - AP. - Professor António Baptista Ribeiro, vereador com competências delegadas, da Câmara Municipal do município de Almeida:
 
-Torna público que, no âmbito da criação do Gabinete Técnico Local, da Câmara Municipal de Almeida, o executivo, na sua reunião ordinária do dia 21 de Dezembro de 2004, deliberou, por unanimidade, ao abrigo do n.º 1 do artigo 47.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, dar início à elaboração do Plano de Pormenor para a conservação e recuperação do Núcleo Antigo de Vilar Formoso, dando-se conhecimento público desta deliberação através de publicação na 3.ª série, no Diário da República e num dos jornais mais lidos da região.
+Torna público que, no âmbito da criação do Gabinete Técnico Local, da Câmara Municipal de Almeida, o executivo, na sua reunião ordinária do dia 21 de Dezembro de 2004, deliberou, por unanimidade, ao abrigo do n.º 1 do artigo 47.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, dar início à elaboração do Plano de Pormenor para a conservação e recuperação do Núcleo Antigo de [nome], dando-se conhecimento público desta deliberação através de publicação na 3.ª série, no Diário da República e num dos jornais mais lidos da região.
 
 Mais deliberou, ainda, ao abrigo do n.º 2 do artigo 77.º do referido decreto-lei, que, no prazo de 60 dias a contar da data da publicação, todas as questões e sugestões que possam ser consideradas no âmbito do respectivo procedimento de elaboração devem, por escrito, ser apresentadas.
 

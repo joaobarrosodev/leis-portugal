@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Designação, em regime de substituição, para o cargo de Diretor do Departamen
 
 No âmbito do processo de reestruturação do Instituto de Informática, I. P. e da publicação dos Estatutos através da [Portaria n.º 232/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/232-2026-1126594012), de 26 de maio, foram criadas as unidades nucleares, entre as quais se encontra o Departamento de Analítica e Risco, pelo que compete, a fim de assegurar o regular funcionamento dos serviços, designar o respetivo Dirigente.
 
-Nos termos das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, o licenciado Pedro Manuel da Silva Mendonça Rodrigues, para exercer, em regime de substituição, o cargo de Diretor do Departamento de Analítica e Risco.
+Nos termos das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, o licenciado [nome], para exercer, em regime de substituição, o cargo de Diretor do Departamento de Analítica e Risco.
 
 A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
@@ -103,8 +105,6 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota Curricular
 
-Pedro Manuel da Silva Mendonça Rodrigues, Licenciado em Matemáticas Aplicadas, ramo de Estatística e Investigação Operacional, pela Faculdade de Ciências da Universidade de Lisboa. Entre 1996 e maio de 1999 desempenhou funções como técnico na Direção de Desenvolvimento Organizacional dos CTT - Correios de Portugal. Em junho de 1999, entrou para o Instituto de Informática e Estatística da Solidariedade, atualmente Instituto de Informática do MTSSS, desempenhando funções de técnico de estatística e posteriormente gestor de informação e gestor de projetos na área de business intelligence.
-
-Em 2013 assumiu a coordenação da área de produção e divulgação de dados do Instituto de Informática, I. P. e, em 2015, a direção do Departamento de Análise e Gestão de Informação do mesmo Instituto.
+[…]
 
 320065573

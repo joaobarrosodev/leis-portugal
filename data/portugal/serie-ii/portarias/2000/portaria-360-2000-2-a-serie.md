@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 360/2000 (2.ª série)
 
-Portaria n.º 360/2000 (2.ª série). - Considerando que António Marques Amarelo cessou, em 1 de Novembro de 1998, o exercício de funções dirigentes;
+Portaria n.º 360/2000 (2.ª série). - Considerando que [nome] cessou, em 1 de Novembro de 1998, o exercício de funções dirigentes;
 
 Considerando o disposto no artigo 3.º do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, mantido em vigor pelo artigo 40.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e nos n.os 6 e 8 do artigo 32.º da referida [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578):
 

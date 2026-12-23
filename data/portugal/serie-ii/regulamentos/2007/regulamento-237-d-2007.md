@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -760,11 +762,11 @@ As certidões relativas a situação militar.
 
 9.1 - Espaço Internet de Sintra;
 
-9.2 - Espaço Jovem e Internet de Fitares e de Pêro Pinheiro;
+9.2 - Espaço Jovem e Internet de [nome];
 
 9.3 - Casa da Juventude;
 
-9.4 - Casa da Cultura de Mira Sintra e seus Pólos;
+9.4 - Casa da Cultura de [nome] e seus Pólos;
 
 9.5 - Espaços públicos de acesso à internet nas Juntas de Freguesia, designadamente de Almargem do Bispo, Colares, Montelavar, São João das Lampas, São Marcos, Terrugem e Belas;
 
@@ -3220,7 +3222,7 @@ As taxas a cobrar são liquidadas de acordo com o estipulado no [Decreto-Lei n.�
 
 ###### Artigo 86.º
 
-Cartão de leitor (artigo 13.º do Regulamento de Leitura da Biblioteca Municipal de Sintra, aprovado em sessão da Assembleia Municipal de Sintra em 22 de Maio de 1992, Regulamento de Leitura da Biblioteca da Tapada das Mercês, Regulamento de Leitura da Biblioteca de Agualva-Cacém, aprovado pela Assembleia Municipal de Sintra em 14 de Abril de 1992).
+Cartão de leitor (artigo 13.º do Regulamento de Leitura da Biblioteca Municipal de Sintra, aprovado em sessão da Assembleia Municipal de Sintra em 22 de Maio de 1992, Regulamento de Leitura da Biblioteca da [nome], Regulamento de Leitura da Biblioteca de Agualva-Cacém, aprovado pela Assembleia Municipal de Sintra em 14 de Abril de 1992).
 
 Pela emissão de segunda-via - 2,80 euros (ver nota d).
 

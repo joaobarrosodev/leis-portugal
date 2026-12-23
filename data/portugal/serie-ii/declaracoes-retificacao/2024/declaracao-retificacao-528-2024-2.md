@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:873180001:por
 title: Declaração de Retificação n.º 528/2024/2
 short_title: null
-summary: Retifica a Deliberação n.º 705/2024, que procede à cessação de funções, a seu pedido, da Doutora Ana Maria Valente
-  da Cunha no cargo de chefe de divisão de Gestão Financeira e Patrimonial.
+summary: Retifica a Deliberação n.º 705/2024, que procede à cessação de funções, a seu pedido, da Doutora [nome] no cargo
+  de chefe de divisão de Gestão Financeira e Patrimonial.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Para os devidos efeitos se declara que a [Deliberação n.º 705/2024](https://d
 
 Onde se lê:
 
-"[...] cessou funções, a seu pedido, no cargo de Chefe de Divisão de Gestão Financeira e Patrimonial, a Doutora Ana Maria Valente da Cunha, conforme deliberação do Conselho Diretivo deste Instituto, tomada em sua reunião de 25 de fevereiro de 2024."
+"[...] cessou funções, a seu pedido, no cargo de Chefe de Divisão de Gestão Financeira e Patrimonial, a Doutora [nome], conforme deliberação do Conselho Diretivo deste Instituto, tomada em sua reunião de 25 de fevereiro de 2024."
 
 deve ler-se:
 
-"[...] cessou funções, a seu pedido, no cargo de Chefe de Divisão de Gestão Financeira e Patrimonial, a Doutora Ana Maria Valente da Cunha, conforme deliberação do Conselho Diretivo deste Instituto, tomada em sua reunião de 9 de fevereiro de 2024."
+"[...] cessou funções, a seu pedido, no cargo de Chefe de Divisão de Gestão Financeira e Patrimonial, a Doutora [nome], conforme deliberação do Conselho Diretivo deste Instituto, tomada em sua reunião de 9 de fevereiro de 2024."
 
 2 de julho de 2024. - A Vogal do Conselho Diretivo, Paula Pedro Loureiro.
 

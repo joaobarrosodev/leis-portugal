@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1363132:por
 title: Portaria n.º 716/2008
 short_title: null
-summary: Plano de Melhoria da Qualidade do Ar na Região Norte, aplicável às aglomerações Porto Litoral, Vale do Ave e Vale
-  do Sousa
+summary: Plano de Melhoria da Qualidade do Ar na Região Norte, aplicável às aglomerações Porto Litoral, Vale do [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +131,7 @@ validation:
 
 A definição das linhas de orientação da política de gestão da qualidade do ar, a nível nacional, foi efectuada pelo [Decreto-Lei n.º 276/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-1999-352526), de 23 de Julho, alterado pelo [Decreto-Lei n.º 279/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/279-2007-637229), de 6 de Agosto, que determina, para as zonas onde os níveis de poluentes são superiores aos valores limite, a elaboração de planos de melhoria da qualidade do ar e respectivos programas de execução, destinados a fazer cumprir esses mesmos valores.
 
-Dando cumprimento ao disposto no referido decreto-lei, a Comissão de Coordenação e Desenvolvimento Regional do Norte elaborou o Plano de Melhoria da Qualidade do Ar na Região Norte, aplicável às aglomerações Porto Litoral, Vale do Ave e Vale do Sousa, áreas onde se registaram níveis do poluente partículas PM(índice 10) superiores aos valores limite, acrescidos da respectiva margem de tolerância.
+Dando cumprimento ao disposto no referido decreto-lei, a Comissão de Coordenação e Desenvolvimento Regional do Norte elaborou o Plano de Melhoria da Qualidade do Ar na Região Norte, aplicável às aglomerações Porto Litoral, Vale do [nome], áreas onde se registaram níveis do poluente partículas PM(índice 10) superiores aos valores limite, acrescidos da respectiva margem de tolerância.
 
 De acordo com o disposto no artigo 9.º-B do [Decreto-Lei n.º 276/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-1999-352526), este Plano servirá de base ao respectivo Programa de Execução, no qual serão definidas as acções a realizar para a sua concretização e respectiva calendarização, quais as entidades responsáveis pela execução dessas acções, bem como os indicadores para avaliar a sua eficácia.
 
@@ -144,7 +145,7 @@ Ao abrigo do artigo 9.º-A do Decreto-Lei n.º 276/999, de 23 de Julho, na redac
 
 É aprovado o Plano de Melhoria da Qualidade do Ar da Região Norte, cujo relatório síntese é publicado em anexo à presente portaria.
 
-18 de Julho de 2008. - O Secretário de Estado Adjunto e da Administração Local, Eduardo Arménio do Nascimento Cabrita. - O Secretário de Estado da Protecção Civil, José Miguel Abreu de Figueiredo Medeiros. - O Secretário de Estado do Ambiente, Humberto Delgado Ubach Chaves Rosa. - O Secretário de Estado Adjunto, da Indústria e da Inovação, António José de Castro Guerra. - A Secretária de Estado dos Transportes, Ana Paula Mendes Vitorino.
+18 de Julho de 2008. - O Secretário de Estado Adjunto e da Administração Local, Eduardo Arménio do Nascimento Cabrita. - O Secretário de Estado da Protecção Civil, José Miguel Abreu de Figueiredo Medeiros. - O Secretário de Estado do Ambiente, Humberto Delgado [nome]. - O Secretário de Estado Adjunto, da Indústria e da Inovação, António José de Castro Guerra. - A Secretária de Estado dos Transportes, Ana Paula Mendes Vitorino.
 
 ## ANEXO — Relatório síntese do Plano de Melhoria da Qualidade do Ar da Região Norte
 
@@ -168,7 +169,7 @@ O objectivo deste trabalho consiste na elaboração do Plano de Melhoria da Qual
 
 2 - Diagnóstico da qualidade do ar - a Directiva n.º 96/62/CE, de 27 de Setembro, implicou uma redefinição e uniformização das políticas de gestão da qualidade do ar a nível europeu, levando à divisão do território em zonas e aglomerações, sujeitas a uma avaliação obrigatória da qualidade do ar. Para a Região Norte, na área de jurisdição da CCDR - Norte, foram definidas duas zonas (Norte Litoral e Norte Interior) e quatro aglomerações (Braga, Vale do Ave, Vale do Sousa e Porto Litoral).
 
-Os diagnósticos da qualidade do ar desta Região para os anos de 2001-2004 identificaram as aglomerações Porto Litoral, Vale do Ave e Vale do Sousa como estando em incumprimento relativamente aos VL anual e diário de PM(índice 10).
+Os diagnósticos da qualidade do ar desta Região para os anos de 2001-2004 identificaram as aglomerações Porto Litoral, Vale do [nome] como estando em incumprimento relativamente aos VL anual e diário de PM(índice 10).
 
 2.1 - Rede de qualidade do ar da Região Norte - a figura 2.1 apresenta a rede de qualidade do ar da Região Norte e no quadro n.º 2.1 são descritas algumas das características das estações de qualidade do ar em funcionamento.
 
@@ -192,7 +193,7 @@ Valores limite de concentrações atmosféricas de PM(índice 10) para protecç�
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2008/08/151000000/3496834973.pdf)
 
-Da avaliação efectuada constata-se que na aglomeração Porto Litoral em 2001, 2002 e 2003 o VL diário para as PM(índice 10), acrescido da MT, é excedido para além do número de vezes permitido em cada ano civil (35). Da mesma forma, o VL anual acrescido da respectiva MT é também ultrapassado. Para o ano de 2004, encontram-se em incumprimento as aglomerações Vale do Ave, Vale do Sousa e Porto Litoral.
+Da avaliação efectuada constata-se que na aglomeração Porto Litoral em 2001, 2002 e 2003 o VL diário para as PM(índice 10), acrescido da MT, é excedido para além do número de vezes permitido em cada ano civil (35). Da mesma forma, o VL anual acrescido da respectiva MT é também ultrapassado. Para o ano de 2004, encontram-se em incumprimento as aglomerações [nome], Vale do Sousa e Porto Litoral.
 
 As estações que fazem parte da Região Norte e para as quais se verifica o incumprimento do VL diário + MT e VL diário, e que apresentam uma eficiência superior a 85 % para o período de 2001-2003 e, no caso do ano de 2004, uma eficiência superior a um valor determinado caso a caso, ou seja, que foram identificadas como sendo objecto de aplicação de planos e programas, são indicadas no quadro n.º 2.3.
 
@@ -216,7 +217,7 @@ Estações em incumprimento em relação ao VL anual + MT em 2001-2004
 
 Algumas das fontes naturais de partículas mais significativas em território nacional são:
 
-a) Poeiras do Norte de África - a acção erosiva do vento sobre o solo em regiões áridas conduz à ressuspensão de partículas, sendo que as mais finas ((menor que) 10 (mi)m) poderão ser transportadas a longas distâncias, podendo viajar mais de 5000 km. De facto, uma das causas apontadas para a ocorrência de partículas de origem natural no Sul da Europa, e em particular na bacia do Mediterrâneo, tem sido a poeira transportada do Norte de África, com origem nos desertos do Sahara e Sahel;
+a) [nome] - a acção erosiva do vento sobre o solo em regiões áridas conduz à ressuspensão de partículas, sendo que as mais finas ((menor que) 10 (mi)m) poderão ser transportadas a longas distâncias, podendo viajar mais de 5000 km. De facto, uma das causas apontadas para a ocorrência de partículas de origem natural no Sul da Europa, e em particular na bacia do Mediterrâneo, tem sido a poeira transportada do Norte de África, com origem nos desertos do Sahara e Sahel;
 
 b) Incêndios florestais - em Portugal, tal como noutros países do Sul da Europa, o aumento da ocorrência, dimensão e intensidade de incêndios florestais nos últimos anos tem vindo a gerar preocupação. A ocorrência de fogos florestais pode originar um aumento das concentrações de material particulado na atmosfera, uma vez que as partículas são um dos poluentes emitidos por este tipo de fontes. Os fogos são também responsáveis pela emissão de outros gases como óxidos de azoto (NO(índice X)), compostos orgânicos voláteis (COV), e amoníaco (NH(índice 3)), que podem ser precursores da formação de PM(índice 2.5) secundário;
 
@@ -236,9 +237,9 @@ As grandes áreas agrícolas e a queima de combustíveis fósseis e de biomassa 
 
 a) Modelo DREAM - o modelo DREAM (Dust Regional Atmospheric Model) foi desenvolvido pelo Euro-Mediterranean Centre on Insular Coastal Dynamics da Universidade de Malta com o objectivo de descrever correctamente o ciclo de vida atmosférico das partículas resultantes da acção erosiva dos ventos sobre os desertos africanos. O sistema funciona operacionalmente, fornecendo o valor do índice de aerossóis (g.m(elevado a -2)) para a região do Mediterrâneo; os resultados estão disponíveis na Internet. A utilização deste modelo permite analisar qual a distribuição do índice de aerossóis sobre o território nacional e identificar a contribuição das tempestades de poeiras com origem nos desertos africanos nos dias em que se tenham verificado ultrapassagens ao VL das partículas;
 
-b) Índice de aerossóis NASA-TOMS - como complemento à informação proveniente do modelo DREAM, foi também analisado o índice de aerossóis fornecido pela NASA-TOMS (Total Ozone Mapping Spectrometer);
+b) Índice de aerossóis NASA-TOMS - como complemento à informação proveniente do modelo DREAM, foi também analisado o índice de aerossóis fornecido pela NASA-TOMS (Total [nome]);
 
-c) Modelo HYSPLIT - o modelo HYSPLIT (Hybrid Single-Particle Lagrangian Integrated Trajectory model), desenvolvido pela National Oceanic and Atmospheric Administration dos Estados Unidos, é um sistema que calcula trajectórias e campos de dispersão e deposição de partículas e gases. O modelo encontra-se disponível online, sendo de aplicação simples. No presente estudo, o HYSPLIT foi utilizado para calcular as retro-trajectórias de partículas de ar de modo a determinar a sua origem. O modelo foi aplicado para altitudes de massas de ar de 750 m, 1500 m e 2500 m e para um período de 5 a 10 dias, no caso de suspeita de transporte a partir dos desertos africanos, de acordo com a literatura, e de 250 m, 500 m e 750 m e para um período de 1 a 2 dias, no caso de ocorrência de incêndios florestais.
+c) Modelo HYSPLIT - o modelo HYSPLIT ([nome] model), desenvolvido pela National Oceanic and Atmospheric Administration dos Estados Unidos, é um sistema que calcula trajectórias e campos de dispersão e deposição de partículas e gases. O modelo encontra-se disponível online, sendo de aplicação simples. No presente estudo, o HYSPLIT foi utilizado para calcular as retro-trajectórias de partículas de ar de modo a determinar a sua origem. O modelo foi aplicado para altitudes de massas de ar de 750 m, 1500 m e 2500 m e para um período de 5 a 10 dias, no caso de suspeita de transporte a partir dos desertos africanos, de acordo com a literatura, e de 250 m, 500 m e 750 m e para um período de 1 a 2 dias, no caso de ocorrência de incêndios florestais.
 
 3.3.2 - Caracterização dos episódios - foi efectuada uma análise dos dias em que se verificaram ultrapassagens ao VL diário de PM(índice 10) em três ou mais estações simultaneamente durante os anos de 2001-2004. A estes períodos foram aplicadas as ferramentas descritas no número anterior, o que permitiu classificar os episódios em três tipos:
 
@@ -330,7 +331,7 @@ Saliente-se que este conjunto de medidas foi seleccionado tendo em conta a sua e
 
 Assim, da análise dos resultados da modelação do cenário de redução para as excedências verificadas no ano de 2004, observa-se que a qualidade do ar na Região Norte apresenta melhorias, não sendo, no entanto, suficientes para que todas as estações passem a estar em cumprimento da legislação. Para as estações que mantêm o incumprimento, deverá, em sede de preparação do programa de execução, programar-se a aplicação das medidas previstas no cenário de redução em conjunto com outras medidas descritas no presente Plano de Melhoria.
 
-6 - Considerações finais - este trabalho permitiu identificar as principais fontes de material particulado em Portugal, bem como as causas dos episódios de poluição por PM(índice 10) verificados nas aglomerações Porto Litoral, Vale do Ave e Vale do Sousa em 2001, 2002, 2003 e 2004. Uma análise detalhada dos períodos de excedência ao valor limite de PM(índice 10), acrescido da margem de tolerância, levou a concluir que uma parte significativa dos episódios está associada ao transporte de poeiras oriundas do deserto da Costa Norte de África e ou à ocorrência de incêndios florestais (88 %, 35 %, 36 % e 18 % dos episódios registados, respectivamente entre 2001 e 2004), fontes naturais emissoras de material particulado, PM(índice 10) e PM(índice 2.5).
+6 - Considerações finais - este trabalho permitiu identificar as principais fontes de material particulado em Portugal, bem como as causas dos episódios de poluição por PM(índice 10) verificados nas aglomerações Porto Litoral, Vale do [nome] em 2001, 2002, 2003 e 2004. Uma análise detalhada dos períodos de excedência ao valor limite de PM(índice 10), acrescido da margem de tolerância, levou a concluir que uma parte significativa dos episódios está associada ao transporte de poeiras oriundas do deserto da Costa Norte de África e ou à ocorrência de incêndios florestais (88 %, 35 %, 36 % e 18 % dos episódios registados, respectivamente entre 2001 e 2004), fontes naturais emissoras de material particulado, PM(índice 10) e PM(índice 2.5).
 
 Dado que a aplicação do cenário base, que contempla medidas de redução de emissões incluídas na legislação em vigor, bem como iniciativas fora dos âmbitos de aplicação da mesma, não aparenta ser suficiente para reduzir o número de ultrapassagens ao valor limite diário de PM(índice 10), é necessário implementar um conjunto de medidas adicionais de forma a reduzir as emissões impedindo a ultrapassagem do valor limite legislado.
 

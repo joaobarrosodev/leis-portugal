@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 920/2004 - AP. - Por deliberação de 7 de Abril de 2004 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Dr. César Duarte Fernandes, assistente graduado da carreira médica de clínica geral no Centro de Saúde de Miranda do Corvo - autorizado o regime de trabalho de dedicação exclusiva, de quarenta e duas horas semanais, a partir de 1 de Maio de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Dr. [nome], assistente graduado da carreira médica de clínica geral no Centro de Saúde de Miranda do Corvo - autorizado o regime de trabalho de dedicação exclusiva, de quarenta e duas horas semanais, a partir de 1 de Maio de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 21 de Abril de 2004. - O Coordenador, Luiz Miguel Santiago.

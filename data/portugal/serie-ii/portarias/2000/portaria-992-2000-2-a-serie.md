@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,11 +84,11 @@ validation:
 
 # Portaria n.º 992/2000 (2.ª série)
 
-Portaria n.º 992/2000 (2.ª série). - Louvo a CADJ/SAS, NIP 111424-H, Helena Beatriz Miranda Maurício Rebelo, da Força Aérea, pela forma muito competente, eficiente e dedicada como durante certa de três anos desempenhou as suas funções como assistente administrativa da Secretaria de Apoio dos Gabinetes do Ministro da Defesa Nacional e do Secretário de Estado da Defesa Nacional.
+Portaria n.º 992/2000 (2.ª série). - Louvo a CADJ/SAS, NIP [número], [nome], da Força Aérea, pela forma muito competente, eficiente e dedicada como durante certa de três anos desempenhou as suas funções como assistente administrativa da Secretaria de Apoio dos Gabinetes do Ministro da Defesa Nacional e do Secretário de Estado da Defesa Nacional.
 
 Militar de grande competência, muito dinâmica e participativa, sempre revelou possuir um elevado espírito de equipa, lealdade e afabilidade.
 
-No desempenho das tarefas que lhe foram cometidas, a CADJ Helena Maurício mostrou-se sempre generosa, discreta e ponderada, sacrificando muitas vezes os seus tempos de descanso, com o objectivo de bem servir.
+No desempenho das tarefas que lhe foram cometidas, a CADJ [nome] mostrou-se sempre generosa, discreta e ponderada, sacrificando muitas vezes os seus tempos de descanso, com o objectivo de bem servir.
 
 É de salientar a excelente colaboração que dispensou a todos os adjuntos, assessores, consultores e ajudantes-de-campo do meu Gabinete, que foi unanimemente apreciada e reconhecida como de grande mérito.
 
@@ -94,10 +96,10 @@ Ultimamente viu acrescentadas às suas tarefas o apoio regular ao adjunto juríd
 
 De um modo geral, fruto da sua abnegação e sacrifício, construiu uma imagem de exemplar espírito de disciplina e obediência, com elevados dotes de carácter pessoal e profissional, conquistando a admiração e apreço de todos os que com ela partilharam tarefas, tornando-a digna de desempenhar funções de maior responsabilidade.
 
-Pelos motivos acima indicados é muito grato ao Ministro da Defesa Nacional distinguir com público louvor a CADJ Helena Maurício, sendo que os serviços por si prestados a este Gabinete devem ser considerados distintos, relevantes e de muito mérito.
+Pelos motivos acima indicados é muito grato ao Ministro da Defesa Nacional distinguir com público louvor a CADJ [nome], sendo que os serviços por si prestados a este Gabinete devem ser considerados distintos, relevantes e de muito mérito.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos do artigo 33.º, da alínea d) do n.º 2 do artigo 35.º e do artigo 39.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de mérito militar de 4.ª classe a CADJ/SAS, NIP 111424-H, Helena Beatriz Miranda Maurício Rebelo, da Força Aérea.
+Manda o Ministro da Defesa Nacional, nos termos do artigo 33.º, da alínea d) do n.º 2 do artigo 35.º e do artigo 39.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de mérito militar de 4.ª classe a CADJ/SAS, NIP [número], [nome], da Força Aérea.
 
 3 de Julho de 2000. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

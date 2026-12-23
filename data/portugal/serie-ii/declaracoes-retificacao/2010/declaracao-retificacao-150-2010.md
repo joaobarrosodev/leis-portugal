@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ Por ter saído com inexactidão o aviso n.º 23474-F/2009, publicado no suplemen
 
 [...]
 
-1.º Vogal Efectivo - Sofia Silva Araújo Simões Carrelo - Técnica Coordenadora de Fisioterapia do Mapa de Pessoal da Maternidade Dr. Alfredo da Costa
+1.º Vogal Efectivo - [nome] - Técnica Coordenadora de Fisioterapia do Mapa de Pessoal da Maternidade Dr. Alfredo da Costa
 
 [...]
 
-1.º Vogal Suplente - Cristina Isabel Agreira Gonçalves Freitas - Técnica Coordenadora de Análises Clínicas e Saúde Pública do Mapa de Pessoal da Maternidade Dr. Alfredo da Costa.»
+1.º Vogal Suplente - [nome] - Técnica Coordenadora de Análises Clínicas e Saúde Pública do Mapa de Pessoal da Maternidade Dr. Alfredo da Costa.»
 
 deve ler-se:
 
@@ -111,11 +113,11 @@ deve ler-se:
 
 [...]
 
-1.º vogal efectivo - Sofia Silva Araújo Simões Carrelo, técnica principal de diagnóstico e terapêutica área de fisioterapia do mapa de pessoal da Maternidade do Dr. Alfredo da Costa.
+1.º vogal efectivo - [nome], técnica principal de diagnóstico e terapêutica área de fisioterapia do mapa de pessoal da Maternidade do Dr. Alfredo da Costa.
 
 [...]
 
-1.º vogal suplente - Cristina Isabel Agreira Gonçalves Freitas, técnica de diagnóstico e terapêutica de 1.ª classe de análises clínicas e saúde pública do mapa de pessoal da Maternidade do Dr. Alfredo da Costa.»
+1.º vogal suplente - [nome], técnica de diagnóstico e terapêutica de 1.ª classe de análises clínicas e saúde pública do mapa de pessoal da Maternidade do Dr. Alfredo da Costa.»
 
 19 de Janeiro de 2010. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.
 

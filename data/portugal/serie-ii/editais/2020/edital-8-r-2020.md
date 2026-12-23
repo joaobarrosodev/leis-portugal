@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -228,15 +230,15 @@ Presidente: Reitor da Universidade dos Açores, Professor Doutor João Luís Roq
 
 Vogais:
 
-Doutora Ana Margarida Veiga Simão, Professora Catedrática da Faculdade de Psicologia da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática da Faculdade de Psicologia da Universidade de Lisboa;
 
-Doutor Feliciano Henriques Veiga, Professor Catedrático do Instituto de Educação da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático do Instituto de Educação da Universidade de Lisboa;
 
-Doutor Joaquim Armando Gomes Ferreira, Professor Catedrático Faculdade de Psicologia e Ciências da Educação da Universidade de Coimbra;
+Doutor [nome], Professor Catedrático Faculdade de Psicologia e Ciências da Educação da Universidade de Coimbra;
 
-Doutor Manuel Joaquim da Silva Loureiro, Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade da Beira Interior;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade da Beira Interior;
 
-Doutora Maria Teresa Pires de Medeiros, Professora Catedrática da Faculdade de Ciências Sociais e Humanas da Universidade dos Açores.
+Doutora [nome], Professora Catedrática da Faculdade de Ciências Sociais e Humanas da Universidade dos Açores.
 
 5.2 - As competências do júri, assim como o respetivo apoio de secretariado, funcionamento, tipo de reuniões e prazos para o proferimento de decisões respeitam o disposto nos artigos 9.º a 14.º do RRPD.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1454/2010
 
-Por ter sido publicado com inexactidão o despacho n.º 11 416/2010, publicado no Diário da República, 2.ª série, n.º 134, de 13 de Julho de 2010, rectifica-se que onde se lê «Doutor Fernando Manuel Santos Martins - autorizado o contrato de trabalho em funções públicas por tempo indeterminado na categoria de Professora Auxiliar» deve-se ler «Doutor Fernando Manuel Santos Martins - autorizado o contrato de trabalho em funções públicas por tempo indeterminado na categoria de professor auxiliar».
+Por ter sido publicado com inexactidão o despacho n.º 11 416/2010, publicado no Diário da República, 2.ª série, n.º 134, de 13 de Julho de 2010, rectifica-se que onde se lê «Doutor [nome] - autorizado o contrato de trabalho em funções públicas por tempo indeterminado na categoria de Professora Auxiliar» deve-se ler «Doutor [nome] - autorizado o contrato de trabalho em funções públicas por tempo indeterminado na categoria de professor auxiliar».
 
 14 de Julho de 2010. - O Administrador, Rui Manuel Gonçalves Pingo.
 

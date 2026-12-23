@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1412/2005. - Por deliberação do conselho de administração de 21 de Setembro de 2005 do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia do Porto, S. A.:
 
-Sónia Cristina Duarte Cruz, assistente administrativa - exonerada a seu pedido, com efeitos a 21 de Setembro de 2005, da relação jurídica de emprego público. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa - exonerada a seu pedido, com efeitos a 21 de Setembro de 2005, da relação jurídica de emprego público. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 4 de Outubro de 2005. - A Administradora, Marta Araújo.

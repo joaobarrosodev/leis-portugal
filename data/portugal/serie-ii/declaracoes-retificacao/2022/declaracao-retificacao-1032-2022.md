@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 192, de 4 de outubro de 2022, o [Despacho n.º 11712/2022](https://diariodarepublica.pt/dr/detalhe/despacho/11712-2022-201834427), retifica-se onde se lê:
 
-«Doutor João Manuel de Almeida Serra, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
+«Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
 
-Doutora Paula Maria Garcia Louro Antunes, professora coordenadora do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa.»
+Doutora [nome], professora coordenadora do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa.»
 
 deve ler-se:
 
-«Doutor João Manuel de Almeida Serra, professor catedrático da Faculdade de Ciências da Universidade de Lisboa;
+«Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade de Lisboa;
 
-Doutora Paula Maria Garcia Louro, professora coordenadora com agregação do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa.»
+Doutora [nome], professora coordenadora com agregação do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa.»
 
 30 de novembro de 2022. - O Presidente do Instituto Politécnico de Lisboa, Prof. Doutor Elmano da Fonseca Margato.
 

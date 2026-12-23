@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ No decurso da discussão pública dos documentos produzidos pelo INAFOP para ori
 
 Acresce que a diversidade e dispersão dos actuais normativos, todos anteriores ao regime jurídico da formação, de 1989, que não veio a ser regulamentado, como se previa, mais dificulta a organização dessa dimensão de iniciação às práticas profissionais.
 
-Tendo em conta tal situação e os critérios definidos sobre a iniciação à prática profissional nos padrões de qualidade da formação inicial de professores, a Comissão de Estudos e Pareceres formula algumas recomendações em resposta às necessidades explicitadas, tendo em vista o desenvolvimento qualitativo da formação de professores. Esta recomendação foi enquadrada por uma análise prévia da responsabilidade do Prof. Doutor João Formosinho e do Dr. Sérgio Niza (www.inafop.pt).
+Tendo em conta tal situação e os critérios definidos sobre a iniciação à prática profissional nos padrões de qualidade da formação inicial de professores, a Comissão de Estudos e Pareceres formula algumas recomendações em resposta às necessidades explicitadas, tendo em vista o desenvolvimento qualitativo da formação de professores. Esta recomendação foi enquadrada por uma análise prévia da responsabilidade do Prof. [nome] e do Dr. [nome] (www.inafop.pt).
 
 I - Ao Ministério da Educação
 

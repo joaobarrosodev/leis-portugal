@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ validation:
 
 Na sequência da ativação dos Graduated Response Plans, sob o comando do Supreme Allied Commander Europe (SACEUR), como resultado da invasão da Ucrânia por parte da Federação da Rússia, está em curso, desde fevereiro de 2022, a Operação Noble Shield, focada na Europa meridional e centro-oriental.
 
-A Organização do Tratado do Atlântico Norte (OTAN), através do Headquarters Allied Air Command (AIRCOM), solicitou junto dos aliados ofertas adicionais como Voluntary National Contributions de forma a garantir as atividades aéreas de tranquilização, dissuasão e defesa na fronteira leste da aliança, até janeiro de 2023, com o objetivo de preservar o controlo do SACEUR na sua área de responsabilidade.
+A Organização do Tratado do Atlântico Norte (OTAN), através do Headquarters Allied Air Command (AIRCOM), solicitou junto dos aliados ofertas adicionais como [nome] de forma a garantir as atividades aéreas de tranquilização, dissuasão e defesa na fronteira leste da aliança, até janeiro de 2023, com o objetivo de preservar o controlo do SACEUR na sua área de responsabilidade.
 
 A República Portuguesa, como membro fundador da OTAN, reafirma o seu forte compromisso com esta organização e reitera o seu empenho nos esforços internacionais, através da participação nacional das forças aeronavais na Operação Noble Shield, contribuindo, assim, para a manutenção da liberdade de navegação e transporte marítimo, patrulha marítima e minimização da ameaça convencional e não convencional na fronteira leste da aliança.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 614/2000. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 20 de Março de 2000:
 
-Licenciado António Simões Redinha, juiz conselheiro, actualmente a exercer funções, além do quadro, na Secção do Contencioso Administrativo do Supremo Tribunal Administrativo - colocado, em comissão permanente de serviço, na mesma secção do Supremo Tribunal Administrativo. Posse imediata. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Licenciado [nome], juiz conselheiro, actualmente a exercer funções, além do quadro, na Secção do Contencioso Administrativo do Supremo Tribunal Administrativo - colocado, em comissão permanente de serviço, na mesma secção do Supremo Tribunal Administrativo. Posse imediata. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 12 de Maio de 2000. - O Presidente, Manuel Fernando dos Santos Serra.

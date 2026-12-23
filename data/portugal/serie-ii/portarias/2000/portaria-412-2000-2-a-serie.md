@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de oficiais TMMT:
 
 Tenente:
 
-TENG TMMT Q 095509 E, João António Dias Elvas - RT.
+TENG TMMT Q [número] E, [nome] - RT.
 
-ALF TMMT Q 073857 D, João Paulo Marques da Cunha Silva - GEAFA.
+ALF TMMT Q [número] D, [nome] - GEAFA.
 
-TENG TMMT Q 092714 H, Bruno Wissmann Terenas - AT1.
+TENG TMMT Q [número] H, [nome] - AT1.
 
-ALF TMMT Q 045071 F, José Valentim Rosa Figueiredo - BA4.
+ALF TMMT Q [número] F, [nome] - BA4.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 1999.
 

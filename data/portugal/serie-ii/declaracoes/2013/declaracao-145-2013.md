@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 Torna-se público que o Secretário de Estado da Administração Local, por despacho de 6 de junho de 2013, no exercício das competências previstas no n.º 1 do artigo 3.º do [Decreto-Lei n.º 123/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2010-309323), de 12 de novembro, e nos termos e para os efeitos previstos nos artigos 1.º, 2.º, 3.º e 7.º, todos do mesmo decreto-lei, a pedido da AR - Águas do Ribatejo, EM, SA, com os fundamentos de facto e de direito expostos na IT n.º I-000569-2013, de 28 de maio de 2013, da Direção-Geral das Autarquias Locais, e tendo em consideração os documentos que integram o processo n.º 13.007.13/DMAJ, daquela Direção-Geral, onde podem ser consultados, determinou que:
 
-1 - Os bens imóveis a onerar, com caráter de urgência, pela constituição de servidão administrativa de aqueduto público subterrâneo, necessária à implantação de infraestruturas afetas ao "Subsistema de Abastecimento de Chamusca, Vale de Cavalos e Ulme", constam do seguinte mapa.
+1 - Os bens imóveis a onerar, com caráter de urgência, pela constituição de servidão administrativa de aqueduto público subterrâneo, necessária à implantação de infraestruturas afetas ao "Subsistema de Abastecimento [nome], Vale de Cavalos e Ulme", constam do seguinte mapa.
 
 Mapa de concretização dos bens a sujeitar a servidão administrativa
 

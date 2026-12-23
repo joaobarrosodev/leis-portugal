@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ Quadro de Oficiais TODCI
 
 Alferes graduada em Tenente, a:
 
-TEN TOMET 133493 L Ana Elisabete Correia dos Santos AFA,
+TEN TOMET [número] L [nome],
 
 Alferes graduado em Tenente, o:
 
-TEN TODCI 131755 F Bruno Miguel Rodrigues Pereira AFA.
+TEN TODCI [número] F [nome].
 
 Alferes, o:
 
-1SAR MMT 112301 H Carlos Manuel Pereira Capela Bernardino AFA.
+1SAR MMT [número] H [nome].
 
 Contam a antiguidade e os efeitos administrativos desde 01 de outubro de 2011.
 

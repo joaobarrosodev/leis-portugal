@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ Considerando que o n.º 5 do artigo 21.º da [Lei n.º 2/2004](https://diariodar
 
 Considerando ainda que o n.º 8 do mesmo artigo consagra que «Os titulares de cargos de direcção intermédia são providos por despacho do dirigente máximo do serviço ou organismo, em comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo.».
 
-E atendendo, por fim, a que o júri de selecção do referido procedimento concursal, através da sua acta n.º 3, datada de 12 de Maio de 2011, propôs ao Conselho Directivo a nomeação no cargo a prover do candidato José António da Silva Vidrago, por apesar de ter sido o único candidato ao cargo ter obtido a classificação de 18.7 V, em 20, e por ter demonstrado possuir competência técnica e aptidão para o exercício das funções de direcção postas a concurso.
+E atendendo, por fim, a que o júri de selecção do referido procedimento concursal, através da sua acta n.º 3, datada de 12 de Maio de 2011, propôs ao Conselho Directivo a nomeação no cargo a prover do candidato [nome], por apesar de ter sido o único candidato ao cargo ter obtido a classificação de 18.7 V, em 20, e por ter demonstrado possuir competência técnica e aptidão para o exercício das funções de direcção postas a concurso.
 
 Existe cabimento orçamental nas rubricas 01.01.03.01; 01.01.11; 01.01.13; 01.01.14 e 01.03.05.02.
 
@@ -109,7 +111,7 @@ Nestes termos, com fundamento na acta n.º 3 do júri do supra referido procedim
 
 1 - Homologar a acta n.º 3 do júri cuja cópia se anexa à presente deliberação dela fazendo parte integrante;
 
-2 - Nomear o Mestre José António da Silva Vidrago para exercer o cargo de Director do Departamento de Estudos Planeamento e Controlo - cargo de direcção intermédia de 1.º grau, por se considerar que este candidato reúne os requisitos legais exigidos para o provimento do cargo, por apesar de ter sido o único candidato ter obtido a pontuação de 18.7 V, em 20, e por ter demonstrado possuir a competência técnica e a aptidão para o exercício das funções de direcção postas a concurso, conforme se constata do procedimento concursal;
+2 - Nomear o Mestre [nome] para exercer o cargo de Director do Departamento de Estudos Planeamento e Controlo - cargo de direcção intermédia de 1.º grau, por se considerar que este candidato reúne os requisitos legais exigidos para o provimento do cargo, por apesar de ter sido o único candidato ter obtido a pontuação de 18.7 V, em 20, e por ter demonstrado possuir a competência técnica e a aptidão para o exercício das funções de direcção postas a concurso, conforme se constata do procedimento concursal;
 
 3 - A presente nomeação é efectuada em regime de comissão de serviço, pelo período de 3 anos, renovável por iguais períodos de tempo e produz efeitos à data da presente deliberação;
 
@@ -119,6 +121,6 @@ Nestes termos, com fundamento na acta n.º 3 do júri do supra referido procedim
 
 Nota curricular
 
-José António da Silva Vidrago, Licenciado em Economia, pela Faculdade de Economia da Universidade do Porto, M.B.A. e Mestre em Gestão de Empresas pela EGP - Escola de Gestão do Porto (UP), com especialização na área do mercado de capitais e tese sobre gestão de carteiras de investimento e o caso do FEFSS - Fundo de Estabilização Financeira da Segurança Social. Frequentou e obteve aprovação, em 2010, no Forgep (Formação em Gestão Pública - INA) e desde 1 de Janeiro de 2004 que desempenha as funções de Director de Estudos, Planeamento e Controlo, do Instituto de Gestão de Fundos de Capitalização da Segurança Social, I. P. Desempenhou, anteriormente, cargos na Bolsa de Derivados do Porto, na Interbolsa e, no IGFCSS, I. P., concretamente na Direcção de Controlo e Planeamento, primeiro enquanto técnico e depois (de Março de 2001 a Dezembro de 2003) enquanto coordenador.
+[…]
 
 204989272

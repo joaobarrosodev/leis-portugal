@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 33/2026/2
 
-A Egas Moniz - Cooperativa de Ensino Superior, CRL, enquanto entidade instituidora do Instituto Universitário Egas Moniz (IUEM) e da Escola Superior de Saúde Egas Moniz (ESSEM), no uso da autonomia estatutária, pedagógica, científica e cultural que lhe é conferida pelo Regime Jurídico das Instituições de Ensino Superior (RJIES), aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro;
+A Egas Moniz - Cooperativa de Ensino Superior, CRL, enquanto entidade instituidora do Instituto Universitário Egas Moniz (IUEM) e da Escola Superior de Saúde [nome] (ESSEM), no uso da autonomia estatutária, pedagógica, científica e cultural que lhe é conferida pelo Regime Jurídico das Instituições de Ensino Superior (RJIES), aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro;
 
 Atendendo aos princípios fundamentais da dignidade humana, da igualdade e da cooperação internacional consagrados nos Artigos 13.º e 7.º da Constituição da República Portuguesa, bem como aos compromissos globais decorrentes da Declaração Universal sobre a Diversidade Cultural da UNESCO;
 
@@ -107,7 +109,7 @@ A Egas Moniz School of Health & Science é hoje uma das instituições de ensino
 
 A presente Declaração Institucional sobre Diversidade Cultural, Internacionalização e Cooperação Global afirma os princípios e compromissos que enquadram, protegem e potenciam esta realidade. Complementa o Plano para a Diversidade, Equidade e Inclusão da Egas Moniz e a Declaração para a Igualdade de Género, aprofundando especificamente a dimensão da diversidade cultural, da internacionalização e da cooperação global enquanto pilares estratégicos da identidade institucional.
 
-Num contexto académico cada vez mais global, marcado pela mobilidade de estudantes, docentes, investigadores e colaboradores, a Egas Moniz assume um papel ativo na promoção do diálogo intercultural, da cooperação internacional e da formação de cidadãos globalmente responsáveis. Este compromisso concretiza-se através da participação na Erasmus Charter for Higher Education (ECHE) para o período 2021-2027, da pertença à EURASHE, Associação Europeia de Instituições de Ensino Superior, da adoção em 2024 do modelo pedagógico da Organização Mundial de Saúde, sendo a primeira instituição de saúde portuguesa a fazê-lo, e da adesão, desde 2018, à Carta Portuguesa para a Diversidade.
+Num contexto académico cada vez mais global, marcado pela mobilidade de estudantes, docentes, investigadores e colaboradores, a Egas Moniz assume um papel ativo na promoção do diálogo intercultural, da cooperação internacional e da formação de cidadãos globalmente responsáveis. Este compromisso concretiza-se através da participação na [nome] for Higher Education (ECHE) para o período 2021-2027, da pertença à EURASHE, Associação Europeia de Instituições de Ensino Superior, da adoção em 2024 do modelo pedagógico da Organização Mundial de Saúde, sendo a primeira instituição de saúde portuguesa a fazê-lo, e da adesão, desde 2018, à Carta Portuguesa para a Diversidade.
 
 A Egas Moniz reconhece igualmente o valor estratégico da língua e cultura portuguesas como instrumentos de diálogo intercultural e aproximação entre povos. Enquanto língua global, o português constitui um elemento de ligação entre comunidades académicas e científicas distribuídas por diferentes continentes, criando orgulhosamente uma ponte que permite a circulação de conhecimento e o encontro de outras perspetivas e formas de conhecimento.
 
@@ -171,7 +173,7 @@ A investigação científica deve promover a cooperação internacional, a circu
 
 ###### Artigo 6.º — Mobilidade académica e circulação do conhecimento
 
-A mobilidade de estudantes, docentes, investigadores e colaboradores constitui um instrumento essencial para a internacionalização do ensino superior e para a construção de comunidades académicas globais. A Egas Moniz detém a Erasmus Charter for Higher Education (ECHE) para o período 2021-2027, concedida pela Comissão Europeia, e é membro da EURASHE, reafirmando o seu compromisso com os valores europeus de mobilidade, qualidade e cooperação académica.
+A mobilidade de estudantes, docentes, investigadores e colaboradores constitui um instrumento essencial para a internacionalização do ensino superior e para a construção de comunidades académicas globais. A Egas Moniz detém a [nome] for Higher Education (ECHE) para o período 2021-2027, concedida pela Comissão Europeia, e é membro da EURASHE, reafirmando o seu compromisso com os valores europeus de mobilidade, qualidade e cooperação académica.
 
 A instituição incentiva a participação em programas de mobilidade Erasmus+ e noutras iniciativas internacionais de formação, investigação e cooperação científica, nomeadamente com as universidades e centros de investigação com os quais mantém parcerias ativas em França, Brasil, Espanha, Alemanha, Reino Unido e outros países.
 

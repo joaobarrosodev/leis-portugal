@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração de rectificação n.º 718/2009
 
-[Deliberação n.º 491/2009](https://diariodarepublica.pt/dr/detalhe/deliberacao/491-2009-2310243) - Por ter sido publicado com inexactidão a publicação inserta no DR, 2.ª série, n.º 32 de 16 de Fevereiro de 2009, referente à transferência de Armanda Isabel Fortuna Fernandes Barbosa Valcôvo, rectifica-se: Onde se lê "por deliberação de 30/12'09" deve ler-se "por deliberação de 30/12'08".
+[Deliberação n.º 491/2009](https://diariodarepublica.pt/dr/detalhe/deliberacao/491-2009-2310243) - Por ter sido publicado com inexactidão a publicação inserta no DR, 2.ª série, n.º 32 de 16 de Fevereiro de 2009, referente à transferência de [nome], rectifica-se: Onde se lê "por deliberação de 30/12'09" deve ler-se "por deliberação de 30/12'08".
 
 16 de Fevereiro de 2009. - A Chefe de Divisão de Gestão de Recursos Humanos, Arlete da Fonseca Mendes.

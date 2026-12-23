@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1624063:por
 title: Despacho n.º 89/2008
 short_title: null
-summary: Promoção ao posto de Sargento-Ajudante do 1SAR Mário Simões
+summary: Promoção ao posto de Sargento-Ajudante do 1SAR [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por despacho de 06 de Dezembro de 2007 do Exmo. do Chefe da RPM/DARH, por competência subdelegada, foi promovido ao posto de sargento-ajudante, para preenchimento de uma vaga prevista no [Despacho n.º 6252/2007](https://diariodarepublica.pt/dr/detalhe/despacho/6252-2007-2615426) publicado no Diário da República, n.º 62 em 28 de Março de 2007 (2.ª série), para qualquer quadro especial, nos termos do artigo 183º e da alínea c) do artigo 262º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas no artigo 56º, alínea b) do n.º 1 do artigo 263º e n.º 2 do artigo 274º do referido Estatuto, o militar a seguir indicado:
 
-1SAR INF 04507588 - Mário de Jesus Simões
+1SAR INF [número] - [nome]
 
 Conta a antiguidade desde 31 de Outubro de 2007, data a partir da qual tem direito ao vencimento do novo posto, ficando integrado no escalão 1 da estrutura remuneratória do posto de Sargento-Ajudante.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1940171:por
 title: Deliberação n.º 694/2007
 short_title: null
-summary: Progressão à categoria de assistente graduado, por avaliação curricular, de Maria de Fátima Piedade Álvares Furtado
+summary: Progressão à categoria de assistente graduado, por avaliação curricular, de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 694/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 1 de Março de 2007, foi autorizada a progressão para a categoria de assistente graduado de Maria de Fátima Piedade Álvares Furtado, assistente hospitalar de pediatria do quadro de pessoal do Hospital de José Joaquim Fernandes, Beja, após homologação em acta da comissão de avaliação curricular de 26 de Fevereiro de 2007, nos termos da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 1 de Março de 2007, foi autorizada a progressão para a categoria de assistente graduado de [nome], assistente hospitalar de pediatria do quadro de pessoal do Hospital de José Joaquim Fernandes, Beja, após homologação em acta da comissão de avaliação curricular de 26 de Fevereiro de 2007, nos termos da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 27 de Março de 2007. - O Presidente do Conselho de Administração, Rui Sousa Santos.

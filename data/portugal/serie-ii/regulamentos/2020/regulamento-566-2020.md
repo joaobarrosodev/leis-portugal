@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -173,7 +175,7 @@ O transporte solidário funciona dias úteis das 09h00 às 13h00 e das 14h00 às
 
 1 - Após notificação ao utente de que o mesmo foi admitido, este poderá solicitar transportes para os locais de atividades ou serviços nos termos definidos no artigo 3.º
 
-2 - Os pedidos de transporte poderão ser efetuados presencialmente nos polos de atendimento da Junta de Freguesia de Alvalade, para o endereço de correio eletrónico acao.social@jf-alvalade.pt ou por telefone para os números 211369925/218428370.
+2 - Os pedidos de transporte poderão ser efetuados presencialmente nos polos de atendimento da Junta de Freguesia de Alvalade, para o endereço de correio eletrónico acao.social@jf-alvalade.pt ou por telefone para os números [número]/218428370.
 
 3 - Os pedidos deverão ser efetuados com a maior antecedência possível e, em todo o caso, pelo menos 48 horas de antecedência da data na qual deverá ocorrer o transporte.
 
@@ -205,7 +207,7 @@ Sem prejuízo do cumprimento do Código da Estrada e demais legislação aplicá
 
 a) Cumprir as regras expressas neste regulamento, tendo em conta a organização e funcionamento do serviço.
 
-b) No caso de desmarcação, informar, com a maior brevidade possível, no polo no qual agendou a deslocação ou mediante contacto telefónico para o n.º 211369925/218428370.
+b) No caso de desmarcação, informar, com a maior brevidade possível, no polo no qual agendou a deslocação ou mediante contacto telefónico para o n.º [número]/218428370.
 
 c) Informar a Junta de Freguesia de Alvalade sempre que ocorra alguma alteração relativamente aos dados facultados aquando da inscrição, sem prejuízo da obrigação prevista no n.º 4 do artigo 4.º
 

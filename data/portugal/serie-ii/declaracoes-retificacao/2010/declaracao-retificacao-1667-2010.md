@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,15 +91,15 @@ Declaração de rectificação n.º 1667/2010
 
 Por ter saído com inexactidão o aviso n.º 15 698/2010, respeitante procedimento concursal comum para recrutamento de trabalhador com vista à constituição de relação jurídica de emprego público por tempo indeterminado, para o preenchimento de um posto de trabalho destinado a técnico de diagnóstico e terapêutica - anatomia patológica, ramo laboratorial, no âmbito regional do mapa de pessoal da ARS Lisboa e Vale do Tejo, I. P., publicado no Diário da República, 2.ª série, n.º 152, de 6 de Agosto de 2010, onde se lê:
 
-«Presidente - Ana Maria de Oliveira Morais, assessora de laboratório, do ACES GL IV - Oeiras;
+«Presidente - [nome], assessora de laboratório, do ACES GL IV - Oeiras;
 
-1.º Vogal Efectivo - Maria de Lurdes Rodrigues dos Santos Brito Lourenço, Assessora de Laboratório, do ACES GL IV - Oeiras;»
+1.º Vogal Efectivo - [nome], Assessora de Laboratório, do ACES GL IV - Oeiras;»
 
 deve ler -se:
 
-«Presidente - Maria Arlete Duarte de Castro Albano, técnica especialista de laboratório do ACES Grande Lisboa IV - Oeiras.
+«Presidente - [nome], técnica especialista de laboratório do ACES Grande Lisboa IV - Oeiras.
 
-1.º vogal efectivo - Maria Augusta Marques Sousa Reis, técnica principal de laboratório do ACES Grande Lisboa IV - Oeiras.»
+1.º vogal efectivo - [nome], técnica principal de laboratório do ACES Grande Lisboa IV - Oeiras.»
 
 9 de Agosto de 2010. - O Presidente do Conselho Directivo, Rui Gentil de Portugal e Vasconcelos Fernandes.
 

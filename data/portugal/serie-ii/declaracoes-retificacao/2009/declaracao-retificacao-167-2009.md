@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,10 +108,10 @@ validation:
 
 Ao abrigo da alínea d) do n.º 2 do artigo 6.º do [Decreto-Lei n.º 312/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-2007-640354), de 17 de Setembro, alterado pelo [Decreto-Lei n.º 74/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2008-249865), de 22 de Abril, declara-se que o despacho n.º 32 299/2008, publicado no Diário da República, 2.ª série, n.º 244, de 18 de Dezembro de 2008, saiu com as seguintes inexactidões que, mediante declaração da entidade emitente, assim se rectifica:
 
-1 - Na lista nominativa constante do n.º 1, onde se lê «Adozinda Maria da Costa Elisário [...] Susana Dolores Pedro Silva Assis Conceição [...] Telma Maria Ferreira Delgado [...] Madalena Colucas Gonçalves Ventura» deve ler-se «Adosinda Maria da Costa Elisário [...] Susana Dolores Pedro da Silva Assis Conceição [...] Telma Marina Ferreira Delgado [...] Maria Madalena Colucas Gonçalves Ventura».
+1 - Na lista nominativa constante do n.º 1, onde se lê «[nome] [...] [nome] [...] [nome] [...] [nome]» deve ler-se «[nome] [...] [nome] [...] [nome] [...] [nome]».
 
-2 - Na lista nominativa constante do n.º 2, onde se lê «Bertília Jordão Valadas» deve ler-se «Bertília Jordão Valadas Gonçalves».
+2 - Na lista nominativa constante do n.º 2, onde se lê «[nome]» deve ler-se «[nome]».
 
-3 - No n.º 6, onde se lê «Sandra Maria Ângelo Coelho - Técnico Superior» deve ler-se «Sandra Maria Ângelo Coelho - Assistente Técnico».
+3 - No n.º 6, onde se lê «[nome] - Técnico Superior» deve ler-se «[nome] - Assistente Técnico».
 
 15 de Janeiro de 2009. - O Ministro das Obras Públicas, Transportes e Comunicações, Mário Lino Soares Correia.

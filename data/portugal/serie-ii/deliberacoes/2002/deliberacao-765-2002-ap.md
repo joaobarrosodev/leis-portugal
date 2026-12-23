@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 765/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 20 de Fevereiro de 2002:
 
-Dr. Jorge Barranha Sobral, assistente graduado de ORL, da carreira médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeado director do serviço de ORL, para o próximo triénio, nos termos do n.º 3 do artigo 41.º do [Decreto-Lei n.º 396/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1993-674025), de 24 de Novembro, com efeitos a partir de 25 de Fevereiro de 2002. (Isento de visto do Tribunal de Contas.)
+Dr. [nome], assistente graduado de ORL, da carreira médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeado director do serviço de ORL, para o próximo triénio, nos termos do n.º 3 do artigo 41.º do [Decreto-Lei n.º 396/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1993-674025), de 24 de Novembro, com efeitos a partir de 25 de Fevereiro de 2002. (Isento de visto do Tribunal de Contas.)
 
 25 de Fevereiro de 2002. - O Chefe da Repartição de Pessoal, António Martins da Silva.

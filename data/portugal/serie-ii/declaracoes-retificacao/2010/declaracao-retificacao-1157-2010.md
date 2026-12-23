@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1157/2010
 
 Nos termos do n.º 2 do artigo 9.º do Regulamento de Publicação de Actos no Diário da República, aprovado pelo despacho normativo n.º 35-A/2008, de 29 de Julho, e alterado pelo despacho normativo n.º 13/2009, de 1 de Abril, declara -se que o aviso n.º 11228/2010, de 7 de Junho, publicado no Diário da República, 2.ª série, n.º 109, de 7 de Junho de 2010, saiu com a seguinte inexactidão, que, mediante declaração da entidade emitente, assim se rectifica:
 
-Na minuta de requerimento anexa, onde se lê: «Rua da Lapa, 73 - 1200-701 Lisboa» deve ler-se «Rua de Santa Marta, 55, 1150-194 Lisboa» e onde se lê «Para efeitos do disposto no ponto 11.4 do aviso de abertura» deve ler-se «Para efeitos do disposto no n.º 6.1.1 do aviso de abertura».
+Na minuta de requerimento anexa, onde se lê: «Rua [morada] - [morada] Lisboa» deve ler-se «Rua de Santa Marta, 55, [morada] Lisboa» e onde se lê «Para efeitos do disposto no ponto 11.4 do aviso de abertura» deve ler-se «Para efeitos do disposto no n.º 6.1.1 do aviso de abertura».
 
 7 de Junho de 2010. - O Presidente, Tito Rosa.
 

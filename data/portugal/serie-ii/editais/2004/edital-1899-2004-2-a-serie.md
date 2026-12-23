@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,18 +162,18 @@ Ao júri reserva-se a possibilidade de solicitar informações complementares ou
 
 11 - O júri é constituído pelos seguintes docentes da Escola Superior de Enfermagem Cidade do Porto:
 
-Presidente - Marília Manuela de Bessa Teixeira Oliveira Alves, vice-presidente do conselho directivo.
+Presidente - [nome], vice-presidente do conselho directivo.
 
 Vogais efectivos:
 
-Bárbara Pereira Gomes, professora-coordenadora.
+[nome], professora-coordenadora.
 
-Marinha do Nascimento Fernandes Carneiro, professora-coordenadora.
+Marinha do Nascimento [nome], professora-coordenadora.
 
 Vogais suplentes:
 
-José Luís Nunes Ramos, professor-coordenador.
+[nome], professor-coordenador.
 
-Graça Maria Ferreira Pimenta, professora-adjunta.
+[nome], professora-adjunta.
 
 28 de Outubro de 2004. - A Presidente do Conselho Directivo, Maria Arminda da Silva Mendes Carneiro da Costa.

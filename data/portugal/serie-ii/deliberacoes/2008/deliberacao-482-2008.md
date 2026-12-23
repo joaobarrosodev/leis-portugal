@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1921803:por
 title: Deliberação n.º 482/2008
 short_title: null
-summary: Cessação de funções do Dr. Joaquim Paulo Oliveira Saraiva da Silva
+summary: Cessação de funções do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 482/2008
 
-Em cumprimento do Acórdão do Tribunal Central Administrativo do Norte, proferido no Recurso Administrativo nº 2661/06.8 BEPRT, que concedeu provimento ao recurso jurisdicional interposto pelo Centro Hospitalar Vila Nova de Gaia de Gaia/Espinho, E.P.E. e, por deliberação do Conselho de administração de 31/01/2008, é dada sem efeito a nomeação provisória de Joaquim Paulo Oliveira Saraiva da Silva, Assistente de Ginecologia/Obstetrícia, com efeitos a partir da presente publicação.
+Em cumprimento do Acórdão do Tribunal Central Administrativo do Norte, proferido no Recurso Administrativo nº 2661/06.8 BEPRT, que concedeu provimento ao recurso jurisdicional interposto pelo Centro Hospitalar Vila Nova de Gaia de Gaia/Espinho, E.P.E. e, por deliberação do Conselho de administração de 31/01/2008, é dada sem efeito a nomeação provisória de [nome], Assistente de Ginecologia/Obstetrícia, com efeitos a partir da presente publicação.
 
 2 de Fevereiro de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

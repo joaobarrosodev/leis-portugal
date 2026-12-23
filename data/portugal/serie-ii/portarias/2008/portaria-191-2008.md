@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,38 +86,38 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de subtenente, os aspirantes da Classe de Técnicos Superiores Navais em Regime de Contrato
 
-9104406 Carlos André da Luz Santos
+[número] [nome]
 
-9104306 Cesário Manuel dos Reis Videira
+[número] [nome]
 
-9104206 Luís Filipe Gonçalves Peerally
+[número] [nome]
 
-9104106 Andreia Margarida Barreira de Oliveira
+[número] [nome]
 
-9105106 Joana Maria Pinto Nogueira
+[número] [nome]
 
-9103806 Fabíola Maria Sousa Gaspar
+[número] [nome]
 
-9104706 Margarida Isabel Silva Leite
+[número] [nome]
 
-9104006 Joana de Matos Caldeira
+[número] [nome]
 
-9104806 Ana Margarida Afonso Marques Sério
+[número] [nome]
 
-9104606 Carina Isabel de Moura Constantino
+[número] [nome]
 
-9103706 Ana Carla Serra Acácio
+[número] [nome]
 
-9103606 Rita Isabel Marques Esteves
+[número] [nome]
 
-9104506 Bruno Alexandre Pereira Camões
+[número] [nome]
 
-9103906 Ana Filipa Correia Antunes Bento
+[número] [nome]
 
-9104906 Mónica Catarina da Silva Cardoso
+[número] [nome]
 
 que satisfazem as condições gerais de promoção fixadas e previstas no artigo 299.º, conjugado com o artigo 56.º e as condições especiais de promoção fixadas no artigo 305.º do mencionado Estatuto, a contar de 31 de Outubro de 2007, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no número 2 do artigo 68.º do referido Estatuto.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidades do seu posto e classe à esquerda do 9102606 subtenente da classe de Técnicos Superiores Navais em Regime de Contrato Diogo Gustavo Henrique Mourão Salvador.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidades do seu posto e classe à esquerda do [número] subtenente da classe de Técnicos Superiores Navais em Regime de Contrato [nome].
 
 21 de Janeiro de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

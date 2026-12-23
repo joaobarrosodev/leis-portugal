@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Despacho n.º 26603/2001 (2.ª série)
 
-Despacho n.º 26 603/2001 (2.ª série). - Nos termos do n.º 2 do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, determino, a seu pedido, a cessação do exercício de funções do licenciado Francisco José Mendonça Pinto, nomeado gestor do Programa Operacional do Algarve do QCA II, através da Resolução n.º 10/94, de 17 de Maio, na redacção dada pela Resolução n.º 42/96, de 10 de Julho.
+Despacho n.º 26 603/2001 (2.ª série). - Nos termos do n.º 2 do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, determino, a seu pedido, a cessação do exercício de funções do licenciado [nome], nomeado gestor do Programa Operacional do Algarve do QCA II, através da Resolução n.º 10/94, de 17 de Maio, na redacção dada pela Resolução n.º 42/96, de 10 de Julho.
 
 O presente despacho produz efeitos desde o dia 8 de Novembro de 2001.
 

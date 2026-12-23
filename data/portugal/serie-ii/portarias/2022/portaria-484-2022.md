@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182679744:por
 title: Portaria n.º 484/2022
 short_title: null
-summary: Louvor e concessão da Medalha de Serviços Distintos, de grau ouro, ao Tenente-Coronel José Pedro Rebola Mataloto
+summary: Louvor e concessão da Medalha de Serviços Distintos, de grau ouro, ao Tenente-Coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Portaria n.º 484/2022
 
-Louvo o 24437892 Tenente-Coronel de Cavalaria José Pedro Rebola Mataloto pela forma competente, organizada e diligente como desempenhou as exigentes funções de assessor militar do meu Gabinete, assegurando ainda a ligação ao Exército.
+Louvo o [número] Tenente-Coronel de [nome] pela forma competente, organizada e diligente como desempenhou as exigentes funções de assessor militar do meu Gabinete, assegurando ainda a ligação ao Exército.
 
-Oficial dotado de relevantes qualidades e virtudes militares e de elevada competência profissional, o Tenente-Coronel José Mataloto executou as suas funções de forma empenhada, demonstrando sempre uma grande eficiência na prossecução de todas as tarefas que lhe foram atribuídas, contribuindo, assim, com a sua experiência e saber, para os respetivos processos de decisão de forma isenta, cuidada e oportuna.
+Oficial dotado de relevantes qualidades e virtudes militares e de elevada competência profissional, o Tenente-Coronel [nome] executou as suas funções de forma empenhada, demonstrando sempre uma grande eficiência na prossecução de todas as tarefas que lhe foram atribuídas, contribuindo, assim, com a sua experiência e saber, para os respetivos processos de decisão de forma isenta, cuidada e oportuna.
 
-O Tenente-Coronel José Mataloto é um oficial distinto e de cujas qualidades pessoais entendo de elementar justiça realçar a dedicação ao serviço, as capacidades de planeamento, iniciativa e responsabilidade, ponderação, serenidade e competência técnico-profissional, que contribuíram, todas elas, de forma determinante, para o acompanhamento e condução dos assuntos em que foi envolvido no meu Gabinete, e de que destaco as matérias relacionadas com as Forças Nacionais Destacadas, Saúde Militar, ligação ao Estado-Maior General das Forças Armadas e dos processos relativos ao Exército.
+O Tenente-Coronel [nome] é um oficial distinto e de cujas qualidades pessoais entendo de elementar justiça realçar a dedicação ao serviço, as capacidades de planeamento, iniciativa e responsabilidade, ponderação, serenidade e competência técnico-profissional, que contribuíram, todas elas, de forma determinante, para o acompanhamento e condução dos assuntos em que foi envolvido no meu Gabinete, e de que destaco as matérias relacionadas com as Forças Nacionais Destacadas, Saúde Militar, ligação ao Estado-Maior General das Forças Armadas e dos processos relativos ao Exército.
 
 A sua atitude, centrada nos princípios e orientada por valores de ética moral e militar, consubstanciou o condimento fundamental para ultrapassar com sucesso um grande e diversificado conjunto de problemas, para os quais sempre soube encontrar, em tempo, solução adequada e eficaz. Neste contexto, é de destacar a excelente colaboração e articulação com as diversas entidades envolvidas no Grupo de Trabalho para a retirada e trânsito de cidadãos afegãos e respetivas famílias que estiveram ao serviço das nossas Forças Nacionais Destacadas naquele teatro de operações.
 
-A par do desempenho e das características acima descritas, o Tenente-Coronel José Mataloto assumiu uma natural postura de humildade e integridade de carácter, revelando ser um excelente camarada e companheiro, disponível e prestável, franco e sociável no seu relacionamento com todos os elementos do meu Gabinete, conquistando a amizade, o apreço e o respeito de todos aqueles com quem trabalhou.
+A par do desempenho e das características acima descritas, o Tenente-Coronel [nome] assumiu uma natural postura de humildade e integridade de carácter, revelando ser um excelente camarada e companheiro, disponível e prestável, franco e sociável no seu relacionamento com todos os elementos do meu Gabinete, conquistando a amizade, o apreço e o respeito de todos aqueles com quem trabalhou.
 
-Pelas razões expostas, é com enorme satisfação que manifesto o meu reconhecimento público pelas qualidades evidenciadas pelo Tenente-Coronel José Mataloto, sendo de toda a justiça considerar extraordinários, relevantes e distintíssimos os altos serviços prestados no meu Gabinete, tendo deles resultado honra e lustre para as Forças Armadas, para o Ministério da Defesa Nacional e para o País.
+Pelas razões expostas, é com enorme satisfação que manifesto o meu reconhecimento público pelas qualidades evidenciadas pelo Tenente-Coronel [nome], sendo de toda a justiça considerar extraordinários, relevantes e distintíssimos os altos serviços prestados no meu Gabinete, tendo deles resultado honra e lustre para as Forças Armadas, para o Ministério da Defesa Nacional e para o País.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, grau ouro, ao 24437892 Tenente-Coronel de Cavalaria José Pedro Rebola Mataloto.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, grau ouro, ao [número] Tenente-Coronel de [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

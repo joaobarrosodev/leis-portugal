@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 614/2001 - AP. - Por deliberação do conselho de administração de 13 de Dezembro de 2000, ratificado por despacho do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde de 12 de Fevereiro de 2001:
 
-Ana Lúcia das Chagas Fernandes, Emília Contreiras Colaço Brito, Eugénia Maria da Luz Viegas Casalinho e Leandro Manuel César da Assunção - contratados, por urgente conveniência de serviço, como auxiliares de acção médica, em regime de contrato de trabalho a termo certo, ao abrigo dos n.os 3 e 4 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com efeitos a partir de 16, 18, 27 e 18 de Dezembro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome] - contratados, por urgente conveniência de serviço, como auxiliares de acção médica, em regime de contrato de trabalho a termo certo, ao abrigo dos n.os 3 e 4 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com efeitos a partir de 16, 18, 27 e 18 de Dezembro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 1 de Março de 2001. - A Vogal do Conselho de Administração, Olga Maria Santos Ferreira.

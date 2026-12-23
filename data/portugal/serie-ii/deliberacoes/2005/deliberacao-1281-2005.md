@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Deliberação n.º 1281/2005. - Por deliberação do conselho superior do Ministério Público de 11 de Julho de 2005:
 
-Licenciado Orlando de Andrade Ventura da Silva, procurador-geral-adjunto magistrado - nomeado em comissão de serviço procurador-geral-adjunto na Secção Regional da Madeira do Tribunal de Contas.
+Licenciado [nome], procurador-geral-adjunto magistrado - nomeado em comissão de serviço procurador-geral-adjunto na Secção Regional da Madeira do Tribunal de Contas.
 
 A presente nomeação produz efeitos a partir de 15 de Setembro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 

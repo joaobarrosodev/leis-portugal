@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -168,7 +170,7 @@ Lagoa do Vale do Rossim, freguesias de Mangualde da Serra, Sabugueiro e Santa Ma
 
 Lagoa do Viriato, freguesia de Cortes do Meio, concelho da Covilhã;
 
-Lagoa do Covão de Ferro (ou albufeira da Barragem do Padre Alfredo), freguesia de Unhais da Serra, concelho da Covilhã;
+Lagoa do Covão de Ferro (ou albufeira da Barragem do [nome]), freguesia de Unhais da Serra, concelho da Covilhã;
 
 Albufeira da Barragem do Lagoacho, freguesia do Sabugueiro, concelho de Seia;
 

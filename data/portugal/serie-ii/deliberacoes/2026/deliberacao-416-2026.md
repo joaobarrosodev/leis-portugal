@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1082345440:por
 title: Deliberação n.º 416/2026
 short_title: null
-summary: Cessa, a pedido da própria, a nomeação em regime de substituição da licenciada Catarina Natércia de Sousa Duarte,
-  no cargo de diretora de serviços de Proteção de Dados, Auditoria e Prevenção da Corrupção (AUDIT).
+summary: Cessa, a pedido da própria, a nomeação em regime de substituição da licenciada [nome], no cargo de diretora de serviços
+  de Proteção de Dados, Auditoria e Prevenção da Corrupção (AUDIT).
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Nos termos do disposto na Orgânica da Agência para a Integração, Migrações
 
 Assim, ao abrigo do n.º 2 do artigo 5.º, do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, conjugado com a alínea a) do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e com o n.º 6 do artigo 27.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, o conselho diretivo da AIMA, IP, na sua sessão de 24 de março de 2026, delibera:
 
-Cessar, a pedido da própria, a nomeação em regime de substituição da licenciada Catarina Natércia de Sousa Duarte, no cargo de Diretora de Serviços de Proteção de Dados, Auditoria e Prevenção da Corrupção (AUDIT), com efeitos a partir 1 de abril de 2026.
+Cessar, a pedido da própria, a nomeação em regime de substituição da licenciada [nome], no cargo de Diretora de Serviços de Proteção de Dados, Auditoria e Prevenção da Corrupção (AUDIT), com efeitos a partir 1 de abril de 2026.
 
 27 de março de 2026. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

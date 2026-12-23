@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2134/2001 - AP. - Por deliberação de 16 de Outubro de 2001 do conselho de administração deste Centro:
 
-Odete Cândida Baptista Pires Real Fontes, assistente graduada de citopatologia, do quadro deste Centro, de nomeação definitiva - autorizado o gozo de licença sem vencimento, por 30 dias, com efeitos a partir de 12 de Novembro de 2001, nos termos da alínea a) do artigo 73.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março.
+[nome], assistente graduada de citopatologia, do quadro deste Centro, de nomeação definitiva - autorizado o gozo de licença sem vencimento, por 30 dias, com efeitos a partir de 12 de Novembro de 2001, nos termos da alínea a) do artigo 73.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março.
 
 13 de Novembro de 2001. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

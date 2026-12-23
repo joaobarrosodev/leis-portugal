@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ validation:
 
 Santiago Augusto Ferreira Macias, Presidente da Câmara Municipal de Moura: Torna público, que por deliberação da Câmara Municipal de Moura, de dia 10 de abril de 2017, foi aprovado o projeto de Regulamento dos horários de funcionamento dos Estabelecimentos Comerciais e de Prestação de Serviços do Município de Moura, e proceder à abertura de um período de apreciação pública pelo prazo de 30 dias, a contar da data de publicação, do presente edital na 2.ª serie do Diário da República, nos termos do disposto no artigo 101.º do Código do Procedimento Administrativo.
 
-Os interessados podem, dirigir por escrito as suas sugestões, dentro do período atrás referido, ao Presidente da Câmara Municipal, Praça Sacadura Cabral, 7860-207 Moura ou ainda por fax n.º 285 2251702 ou por e-mail geral (cmmoura@cm-moura.pt).
+Os interessados podem, dirigir por escrito as suas sugestões, dentro do período atrás referido, ao Presidente da Câmara Municipal, Praça Sacadura Cabral, 7860-207 Moura ou ainda por fax n.º [número] ou por e-mail geral (cmmoura@cm-moura.pt).
 
 O Regulamento está disponível para consulta, no horário de expediente todos os dias úteis, nos serviços de atendimento, que funcionam no rés do hão e no segundo andar do edifício sede, bem como no sítio do município na Internet (www.cm-moura.pt).
 

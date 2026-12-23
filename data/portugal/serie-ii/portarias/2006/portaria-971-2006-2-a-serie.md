@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,16 +91,16 @@ validation:
 
 Portaria n.º 971/2006 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de alferes desde 9 de Maio de 2006, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, aprovado pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, contando a antiguidade e os efeitos administrativos desde a mesma data, os aspirantes a oficial em seguida mencionados:
 
-ASP A AA MISSIL RC (03286398) Célia Cardoso dos Reis, RAA 1.
+ASP A AA MISSIL RC ([número]) [nome], RAA 1.
 
-ASP A AA MISSIL RC (01343499) Diana Sofia Ferreira de Sá Moreira, RAA 1.
+ASP A AA MISSIL RC ([número]) [nome], RAA 1.
 
-ASP SP TRAD. LIC. ROMANI RC (12108498) Francisco José Ferreira Capelas, AGE.
+ASP SP TRAD. LIC. ROMANI RC ([número]) [nome], AGE.
 
-ASP SP LIC. DIREITO RC (00017496) Maria Vânia Marques Rosa, CTAT.
+ASP SP LIC. DIREITO RC ([número]) [nome], CTAT.
 
-ASP I ATIRADOR RC (08711799) Tânia Isabel Rodrigues Guerreiro, RI 2.
+ASP I ATIRADOR RC ([número]) [nome], RI 2.
 
-ASP C CC RC (11864598) Túlio Fernando Mamede Alberto, GCC/BMI.
+ASP C CC RC ([número]) [nome], GCC/BMI.
 
 10 de Maio de 2006. - O Chefe da Repartição, por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, José Manuel P. Esperança da Silva, COR INF.

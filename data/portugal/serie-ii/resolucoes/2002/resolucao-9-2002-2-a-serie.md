@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:2455451:por
 title: Resolução n.º 9/2002 (2.ª série)
 short_title: null
-summary: Nomeia o encarregado de missão Prof. Doutor Gaspar Martins Pereira para o desenvolvimento do projecto "Museu do Douro"
-  e cria uma estrutura de projecto, por ele presidida, para viabilizar a concretização das atribuições definidas no artigo
-  6.º da Lei n.º 125/97, de 2 de Dezembro, que criou o Museu do Douro
+summary: Nomeia o encarregado de missão Prof. [nome] para o desenvolvimento do projecto "Museu do Douro" e cria uma estrutura
+  de projecto, por ele presidida, para viabilizar a concretização das atribuições definidas no artigo 6.º da Lei n.º 125/97,
+  de 2 de Dezembro, que criou o Museu do Douro
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear encarregado de missão o Prof. Doutor Gaspar Martins Pereira, junto do Ministro da Cultura, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, com a remuneração correspondente a director-geral, incluindo despesas de representação.
+1 - Nomear encarregado de missão o Prof. [nome], junto do Ministro da Cultura, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, com a remuneração correspondente a director-geral, incluindo despesas de representação.
 
 2 - Compete ao encarregado de missão:
 

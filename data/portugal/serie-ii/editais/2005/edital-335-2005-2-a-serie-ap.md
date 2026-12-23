@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ a) Na curva existente a seguir à entrada para o Casal Malpique, colocação de 
 
 b) Na curva existente à entrada da Torre, colocação de duas baias direccionais O6a;
 
-c) Na curva situada próximo da casa do coronel Silva Carvalho, colocação de três baias direccionais O6a;
+c) Na curva situada próximo da casa do coronel [nome], colocação de três baias direccionais O6a;
 
 d) Na curva situada próximo da casa de repouso, colocação de duas baias direccionais O6a;
 
@@ -174,15 +176,15 @@ Na Estrada do Hilário, sentido norte/sul - junto do entroncamento com a Estrada
 
 6 - Para o lugar da Estrada Nacional n.º 360 situada entre Salir de Matos e Trabalhias:
 
-Na Rua do Moinho, sentido norte/sul - junto do entroncamento com a Estrada Nacional n.º 360, colocar um sinal B2 - Stop;
+Na Rua do Moinho, sentido norte/sul - junto do entroncamento com a Estrada [morada], colocar um sinal B2 - Stop;
 
-Na Rua do Pinheiro Manso, sentido norte/sul - junto do entroncamento com a Estrada Nacional n.º 360, substituir o sinal B2 - Stop (por se encontrar desactualizado).
+Na Rua do Pinheiro Manso, sentido norte/sul - junto do entroncamento com a Estrada [morada], substituir o sinal B2 - Stop (por se encontrar desactualizado).
 
 7 - Para o lugar das Trabalhias:
 
-No Beco dos Queridos, sentido sul/norte - junto do entroncamento com a Estrada Nacional n.º 360, substituir o sinal B2 - Stop (por se encontrar desactualizado);
+No Beco dos Queridos, sentido sul/norte - junto do entroncamento com a Estrada [morada], substituir o sinal B2 - Stop (por se encontrar desactualizado);
 
-Na Rua dos Queridos, sentido norte/sul - junto do entroncamento com a Estrada Nacional n.º 360, substituir o sinal B2 - Stop (por se encontrar desactualizado);
+Na Rua dos Queridos, sentido norte/sul - junto do entroncamento com a Estrada [morada], substituir o sinal B2 - Stop (por se encontrar desactualizado);
 
 No Beco do Cabeço, sentido norte/sul - junto do entroncamento com a EN 360, colocar um sinal B2 - Stop;
 
@@ -232,13 +234,13 @@ Na Rua Principal, sentido sul/norte - junto da oficina do Canas:
 
 2) Colocar um sinal H7 - passagem para peões, junto da referida passadeira.
 
-Na Rua Principal, sentido norte/sul - frente à taberna do Manel Dulvina:
+Na Rua Principal, sentido norte/sul - frente à taberna do [nome]:
 
 1) Colocar um sinal A16b - travessia de peões à distância de 150 m de cada uma das duas passadeiras de peões;
 
 2) Colocar um sinal H7 - passagem para peões, junto de cada uma das duas passadeiras.
 
-Na Rua Principal, sentido sul/norte, frente à taberna do Manel Dulvina:
+Na Rua Principal, sentido sul/norte, frente à taberna do [nome]:
 
 1) Colocar um sinal A16b - travessia de peões, à distância de 150 m de cada uma das duas passadeiras de peões ali existentes;
 
@@ -306,25 +308,25 @@ Na Rua Principal, sentido norte/sul - junto do entroncamento com a estrada Barra
 
 No Beco n.º 1, sentido sul/norte - junto da saída para a EN 360, colocar um sinal B2 - Stop;
 
-Na Estrada Nacional n.º 360, sentido poente/nascente:
+Na Estrada [morada], sentido poente/nascente:
 
 a) Em frente da junta de freguesia, colocar um sinal A16b - travessia de peões, 150 m antes da passadeira de peões;
 
 b) Em frente da junta de freguesia, colocar um sinal H7 - passagem para peões, junto da referida passadeira;
 
-c) Em frente do Café Zé da Glória, colocar um sinal A16b - travessia de peões, 150 m antes da passadeira de peões;
+c) Em frente do Café [nome], colocar um sinal A16b - travessia de peões, 150 m antes da passadeira de peões;
 
-b) Em frente do Café Zé da Glória, colocar um sinal H7 - passagem para peões, junto da referida passadeira.
+b) Em frente do Café [nome], colocar um sinal H7 - passagem para peões, junto da referida passadeira.
 
-Na Estrada Nacional n.º 360, sentido nascente/poente:
+Na Estrada [morada], sentido nascente/poente:
 
 a) Em frente da junta de freguesia, colocar um sinal A16b - travessia de peões, 150 m antes da passadeira de peões;
 
 b) Em frente da junta de freguesia, colocar um sinal H7 - passagem para peões, junto da referida passadeira;
 
-c) Em frente do Café Zé da Glória, colocar um sinal A16b - travessia de peões, 150 metros antes da passadeira de peões;
+c) Em frente do Café [nome], colocar um sinal A16b - travessia de peões, 150 metros antes da passadeira de peões;
 
-c) Em frente do Café Zé da Glória, colocar um sinal H7 - passagem para peões, junto da referida passadeira.
+c) Em frente do Café [nome], colocar um sinal H7 - passagem para peões, junto da referida passadeira.
 
 Na Rua da Brejoeira, sentido poente/nascente - junto do entroncamento com a EN 360, substituir o sinal B2 - Stop (por se encontrar desactualizado);
 

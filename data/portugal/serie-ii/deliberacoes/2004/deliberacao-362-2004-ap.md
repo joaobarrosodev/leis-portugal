@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Deliberação n.º 362/2004 - AP
 
-Deliberação n.º 362/2004 - AP. - A Junta e Assembleia de Freguesia de Veiros, em reuniões levadas a efeito nos dias 9 e 22 de Dezembro de 2003, deliberaram, por unanimidade, e nos termos do n.º 1 do artigo 30.º do [Decreto-Lei n.º 184/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1989-609807), de 2 de Junho, atribuir mérito excepcional à funcionária Maria João Bento Garcia Luís, assim descrito:
+Deliberação n.º 362/2004 - AP. - A Junta e Assembleia de Freguesia de Veiros, em reuniões levadas a efeito nos dias 9 e 22 de Dezembro de 2003, deliberaram, por unanimidade, e nos termos do n.º 1 do artigo 30.º do [Decreto-Lei n.º 184/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1989-609807), de 2 de Junho, atribuir mérito excepcional à funcionária [nome], assim descrito:
 
-Maria João Bento Garcia Luís, auxiliar administrativo, posicionada no escalão 3, índice 143, passa para o escalão 4, índice 152, esta deliberação foi considerada pela sua pronta disponibilidade, assiduidade, pontualidade, capacidade e acuidade no desempenho das suas funções nas tarefas que lhe estão distribuídas, sendo que o volume de trabalho não corresponde ao salário auferido, factos tidos em conta para a concessão do mérito atribuído.
+[nome], auxiliar administrativo, posicionada no escalão 3, índice 143, passa para o escalão 4, índice 152, esta deliberação foi considerada pela sua pronta disponibilidade, assiduidade, pontualidade, capacidade e acuidade no desempenho das suas funções nas tarefas que lhe estão distribuídas, sendo que o volume de trabalho não corresponde ao salário auferido, factos tidos em conta para a concessão do mérito atribuído.
 
 22 de Dezembro de 2003. - O Presidente da Junta, João Henriques Raimundo.

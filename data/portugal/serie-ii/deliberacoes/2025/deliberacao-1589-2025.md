@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,11 +107,11 @@ O Conselho de Administração, ao abrigo das disposições conjugadas do artigo 
 
 a) [...]
 
-b) Delegar nos Vogais do Conselho de Administração, Dr. Fernando Elísio Pedrosa Cravo, Dr. Diogo Luís Casa Nova da Saudade Vieira, Dr.ª Cláudia Margarida Carvalho dos Santos Nazareth - Diretora Clínica para a área dos Cuidados de Saúde Hospitalar, Dr.ª Almerinda da Purificação de Freitas Rodrigues Marques, Diretora Clínica para a área dos Cuidados de Saúde Primários e Enf.ª Áurea da Cruz Flamino Andrade - Enfermeira Diretora, os poderes para, no âmbito de atos de gestão corrente dirigida ao regular funcionamento da ULS de Coimbra, E. P. E. correspondentes aos respetivos pelouros, autorizarem a contratação, o procedimento, a adjudicação, as despesas e o pagamento com a locação e aquisição de bens e serviços até ao montante de 300.000 EUR, sem IVA incluído, nos termos e de acordo com os procedimentos fixados no Código dos Contratos Públicos.
+b) Delegar nos Vogais do Conselho de Administração, Dr. [nome], Dr. [nome], Dr.ª [nome] - Diretora Clínica para a área dos Cuidados de Saúde Hospitalar, Dr.ª [nome], Diretora Clínica para a área dos Cuidados de Saúde Primários e Enf.ª [nome] - Enfermeira Diretora, os poderes para, no âmbito de atos de gestão corrente dirigida ao regular funcionamento da ULS de Coimbra, E. P. E. correspondentes aos respetivos pelouros, autorizarem a contratação, o procedimento, a adjudicação, as despesas e o pagamento com a locação e aquisição de bens e serviços até ao montante de 300.000 EUR, sem IVA incluído, nos termos e de acordo com os procedimentos fixados no Código dos Contratos Públicos.
 
-c) Delegar nos Vogais do Conselho de Administração, Dr. Fernando Elísio Pedrosa Cravo e Dr. Diogo Luís Casa Nova da Saudade Vieira os poderes para a autorização do pagamento da despesa da ULS de Coimbra, E. P. E.
+c) Delegar nos Vogais do Conselho de Administração, Dr. [nome]. [nome] os poderes para a autorização do pagamento da despesa da ULS de Coimbra, E. P. E.
 
-2 - As competências do Presidente do Conselho de Administração, nas suas ausências ou impedimentos, serão exercidas pela Dr.ª Cláudia Margarida Carvalho dos Santos Nazareth - Diretora Clínica para a área dos Cuidados de Saúde Hospitalar, Dr.ª Almerinda da Purificação de Freitas Rodrigues Marques, Diretora Clínica para a área dos Cuidados de Saúde Primários, pela Enf.ª Áurea da Cruz Flamino Andrade - Enfermeira Diretora, pelo Vogal Executivo, Dr. Fernando Elísio Pedrosa Cravo e pelo Vogal Executivo, Dr. Diogo Luís Casa Nova da Saudade Vieira, por esta respetiva ordem na ausência ou impedimento do vogal que o precede.
+2 - As competências do Presidente do Conselho de Administração, nas suas ausências ou impedimentos, serão exercidas pela Dr.ª [nome] - Diretora Clínica para a área dos Cuidados de Saúde Hospitalar, Dr.ª [nome], Diretora Clínica para a área dos Cuidados de Saúde Primários, pela Enf.ª [nome] - Enfermeira Diretora, pelo Vogal Executivo, Dr. [nome] e pelo Vogal Executivo, Dr. [nome], por esta respetiva ordem na ausência ou impedimento do vogal que o precede.
 
 3 - [...]
 

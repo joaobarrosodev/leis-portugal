@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:206107846:por
 title: Regulamento n.º 37/2023
 short_title: null
-summary: Aprova o Regulamento de Utilização da Viatura Citroën Jumper 49-92-RS
+summary: Aprova o Regulamento de Utilização da Viatura [nome] [número]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,13 +99,13 @@ validation:
 
 # Regulamento n.º 37/2023
 
-Regulamento de Utilização da Viatura Citroën Jumper 49-92-RS
+Regulamento de Utilização da Viatura [nome] [número]
 
 Nota Introdutória
 
 Considerando que:
 
-A viatura Citroën modelo Jumper 1.9 TD, matrícula 49-92-RS, é propriedade da União das Freguesias de Marmeleira e Assentiz;
+A viatura Citroën modelo [nome] 1.9 TD, matrícula [número], é propriedade da União das Freguesias de Marmeleira e Assentiz;
 
 Esta viatura foi adquirida com os donativos financeiros dos elementos do executivo da extinta Freguesia da Vila da Marmeleira e também dos elementos da Assembleia de Freguesia eleitos pela lista do PS, correspondente ao abono dos primeiros e às senhas de presença dos segundos no exercício das suas atividades na Freguesia da Vila da Marmeleira, no mandato correspondente ao período de 2000/2005.
 

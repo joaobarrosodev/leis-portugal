@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1031/2000 - AP. - Por deliberações do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo e Administração Regional de Saúde do Centro, repectivamente, de 18 de Novembro de 1999 e 20 de Abril de 2000 e após concordância dos conselhos de administração do Subgrupo Hospitalar dos Capuchos e Desterro e Hospital de São Teotónio - Viseu:
 
-Dr.ª Maria Henrique Hilário de Sousa, assistente de hematologia do quadro do Hospital de São Teotónio - Viseu, na situação de requisitada no Hospital de Egas Moniz - autorizada a transferência para o quadro do Subgrupo Hospitalar dos Capuchos e Desterro, com efeitos a 18 de Novembro de 1999, ficando exonerada do anterior lugar desde a mesma data e cessando igualmente a situação de requisição.
+Dr.ª [nome], assistente de hematologia do quadro do Hospital de São Teotónio - Viseu, na situação de requisitada no Hospital de Egas Moniz - autorizada a transferência para o quadro do Subgrupo Hospitalar dos Capuchos e Desterro, com efeitos a 18 de Novembro de 1999, ficando exonerada do anterior lugar desde a mesma data e cessando igualmente a situação de requisição.
 
 26 de Maio de 2000. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

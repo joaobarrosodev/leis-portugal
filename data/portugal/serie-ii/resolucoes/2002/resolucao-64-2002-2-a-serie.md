@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2584096:por
 title: Resolução n.º 64/2002 (2.ª série)
 short_title: null
-summary: Nomeia o licenciado João Manuel da Costa Delgado gestor da Intervenção Operacional da Educação
+summary: Nomeia o licenciado [nome] gestor da Intervenção Operacional da Educação
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,8 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-10-23T15:11:30Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -125,7 +128,7 @@ Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear o licenciado João Manuel da Costa Delgado gestor da Intervenção Operacional da Educação com o estatuto de encarregado de missão junto do Ministro da Educação, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, para proceder à gestão técnica, administrativa e financeira da Intervenção Operacional, nos termos do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, com a remuneração correspondente a presidente do conselho de administração de empresa pública do grupo B, nível 1.
+1 - Nomear o licenciado [nome] gestor da Intervenção Operacional da Educação com o estatuto de encarregado de missão junto do Ministro da Educação, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, para proceder à gestão técnica, administrativa e financeira da Intervenção Operacional, nos termos do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, com a remuneração correspondente a presidente do conselho de administração de empresa pública do grupo B, nível 1.
 
 2 - A presente nomeação produz efeitos a partir da data da sua aprovação.
 
@@ -133,32 +136,4 @@ Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Minis
 
 Curriculum vitae
 
-João Manuel da Costa Delgado, nascido a [data], na Lourinhã, portador do bilhete de identidade n.º [número], emitido pelo Arquivo de Identificação de Lisboa em 17 de Outubro de 1994, casado, residente na [morada], professor do quadro de nomeação definitiva da Escola EB 2, 3 Dr. João das Regras, Lourinhã.
-
-Formação académica:
-
-Engenheiro técnico electrotécnico;
-
-Licenciatura em Ciências da Educação (área de Administração e Gestão) pela Faculdade de Psicologia e Ciências da Educação da Universidade de Lisboa (bolsa de mérito para o melhor aluno do curso).
-
-Antecedentes profissionais:
-
-Professor do 4.º grupo do ensino básico (Matemática e Ciências da Natureza), de 1 de Outubro de 1975 a 30 de Junho de 1993;
-
-Desempenho de funções de delegado de disciplina, director de turma e coordenador dos directores de turma de 1 de Outubro de 1975 a 30 de Junho de 1993;
-
-Presidente do conselho directivo e conselho administrativo da Escola Preparatória da Lourinhã - seis anos;
-
-Vice-presidente do conselho directivo e presidente do conselho administrativo da Escola Preparatória da Lourinhã - dois anos;
-
-Vice-presidente do conselho directivo e presidente do conselho administrativo da Escola C+S de Freiria (Torres Vedras) - dois anos;
-
-Secretário do conselho directivo e vice-presidente do conselho administrativo da Escola Preparatória de Lourinhã - dois anos.
-
-Coordenador do Centro de Área Educativa do Oeste (Maio de 1993-Abril de 1996), cujo desempenho foi objecto do reconhecimento das mais variadas entidades públicas e privadas, tendo-lhe sido conferido público louvor, publicado no Diário da República, 2.ª série, n.º 103, de 3 de Maio de 1996;
-
-Responsável pela medida n.º 1 do PRODEP II, "Infra-estruturas e equipamentos do ensino básico, secundário e profissional" (Abril de 1996 a Agosto de 2001); responsável pela elaboração dos relatórios de execução anual e final a apresentar à Comissão Europeia da vertente FEDER;
-
-Co-autor da publicação Autonomia, Administração e Gestão das Escolas Portuguesas 1974-1999: Continuidade e Rupturas, editada pelo Departamento de Avaliação, Prospectiva e Planeamento do Ministério da Educação (Julho de 2001);
-
-Desde 1 de Setembro de 2001, requisitado na Agência Nacional para os Programas Comunitários Sócrates e Leonardo da Vinci, responsável pelo Programa EUROPASS-Formação.
+[…]

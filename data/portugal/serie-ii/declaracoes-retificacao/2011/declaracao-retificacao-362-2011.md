@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 362/2011
 
 O aviso n.º 357/2011, inserto no Diário da República, 2.ª série, n.º 3, de 5 de Janeiro de 2011, foi publicado com algumas inexactidões pelo que se procede à sua rectificação.
 
-Assim, onde se lê «1.º - Bruno Miguel Ranales Nascimento - 12,80 valores» deve ler-se «1.º Bruno Miguel Ranales Nascimento - 12,60 valores».
+Assim, onde se lê «1.º - [nome] - 12,80 valores» deve ler-se «1.º [nome] - 12,60 valores».
 
 5 de Janeiro de 2011. - O Presidente da Câmara, José Manuel Caldeira Santos.
 

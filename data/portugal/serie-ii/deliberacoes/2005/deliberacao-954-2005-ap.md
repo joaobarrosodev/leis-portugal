@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,65 +94,65 @@ validation:
 
 Deliberação n.º 954/2005 - AP. - Por deliberação de sessão de 27 de Maio de 2004 do conselho de administração do Centro Hospitalar de Lisboa (Zona Central), devidamente ratificado por despacho do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 19 de Janeiro de 2005, foram celebrados contratos de trabalho a termo certo, nos termos do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, eventualmente renováveis por igual período até ao limite de seis meses, para o exercício de funções de auxiliar de acção médica e com efeitos às datas abaixo indicadas:
 
-Ana Paula da Costa Carapeto Fernandes - 11 de Junho de 2004.
+[nome] - 11 de Junho de 2004.
 
-Ana Sara Amoroso de Almeida e Silva Lopes - 2 de Julho de 2004.
+[nome] - 2 de Julho de 2004.
 
-António Júlio Campos - 14 de Junho de 2004.
+[nome] - 14 de Junho de 2004.
 
-Avelina Évora da Cruz - 16 de Junho de 2004.
+[nome] - 16 de Junho de 2004.
 
-Bárbara Catarina Silva Ameixa Oliveira - 29 de Junho de 2004.
+[nome] - 29 de Junho de 2004.
 
-Bárbara Guerreiro Lampreia - 16 de Junho de 2004.
+[nome] - 16 de Junho de 2004.
 
-Carina Sofia Francisco Fernandes - 16 de Junho de 2004.
+[nome] - 16 de Junho de 2004.
 
-Carlos Manuel de Almeida Ramos - 14 de Junho de 2004.
+[nome] - 14 de Junho de 2004.
 
-César Filipe Matias Machado - 8 de Junho de 2004.
+[nome] - 8 de Junho de 2004.
 
-Cristiana Antunes Luís da Cruz - 3 de Junho de 2004.
+[nome] - 3 de Junho de 2004.
 
-Elsa Maria Pereira Moreno - 16 de Junho de 2004.
+[nome] - 16 de Junho de 2004.
 
-Fábio Cristiano Pinto Vinagre - 8 de Junho de 2004.
+[nome] - 8 de Junho de 2004.
 
-Fátima Fatú Jaló Cambai - 16 de Junho de 2004.
+[nome] - 16 de Junho de 2004.
 
-Hugo César da Graça Correia - 11 de Junho de 2004.
+[nome] - 11 de Junho de 2004.
 
-Jorge Casimiro de Jesus Tavares - 2 de Julho de 2004.
+[nome] - 2 de Julho de 2004.
 
-José António Barreto Gonçalves Pinto - 2 de Julho de 2004.
+[nome] - 2 de Julho de 2004.
 
-Lucinda da Conceição Dias Aguiar Rodrigues Alves - 14 de Junho de 2004.
+[nome] - 14 de Junho de 2004.
 
-Luzia João Moreno Cortiço Gonçalves - 11 de Junho de 2004.
+[nome] - 11 de Junho de 2004.
 
-Maria Anita Alves Batista - 14 de Junho de 2004.
+[nome] - 14 de Junho de 2004.
 
-Maria do Céu Santinhos Silva Machado - 21 de Junho de 2004.
+[nome] - 21 de Junho de 2004.
 
-Maria Fernanda Pereira do Carmo Pedroso - 14 de Junho de 2004.
+[nome] - 14 de Junho de 2004.
 
-Maria Gabriela Neves Brito Santos - 18 de Junho de 2004.
+[nome] - 18 de Junho de 2004.
 
-Maria João Moreira Carvalho Rosa dos Santos - 8 de Junho de 2004.
+[nome] - 8 de Junho de 2004.
 
-Maria Teresa Costa Lima Bertolo Morgado - 24 de Junho de 2004.
+[nome] - 24 de Junho de 2004.
 
-Patrícia Alexandra Cosme da Sousa Dinis - 7 de Junho de 2004.
+[nome] - 7 de Junho de 2004.
 
-Paulo Jorge Rodrigues dos Santos - 16 de Junho de 2004.
+[nome] - 16 de Junho de 2004.
 
-Sandra Isabel Ramos Castelo - 18 de Junho de 2004.
+[nome] - 18 de Junho de 2004.
 
-Sara Isabel Rodrigues Frade Câmara Vasconcelos - 24 de Junho de 2004.
+[nome] - 24 de Junho de 2004.
 
-Vanda Sofia Miguel Ramos - 7 de Junho de 2004.
+[nome] - 7 de Junho de 2004.
 
-Vítor Manuel Porto Raposo - 14 de Junho de 2004.
+[nome] - 14 de Junho de 2004.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -321,6 +323,6 @@ O presente Regulamento, que revoga o Regulamento de Formação Profissional dos 
 
 Aprovado em Assembleia Geral de 18 de Dezembro de 2009.
 
-Data: 18 de Dezembro de 2009. - Nome: António Gonçalves Monteiro, Cargo: Presidente do Conselho Directivo.
+Data: 18 de Dezembro de 2009. - Nome: [nome]: Presidente do Conselho Directivo.
 
 202866164

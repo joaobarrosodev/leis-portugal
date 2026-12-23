@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Deliberação n.º 1185/2004. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 9 de Setembro de 2004:
 
-Maria Emília Mira Gaio e Elsa Alexandra Tareco Rosário Lourido, assistentes administrativas, escalão 2, índice 209, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., Évora - nomeadas, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de assistente administrativo principal, escalão 1, índice 222, considerando-se exoneradas dos anteriores lugares a partir da data da aceitação dos novos lugares.
+[nome], assistentes administrativas, escalão 2, índice 209, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., Évora - nomeadas, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de assistente administrativo principal, escalão 1, índice 222, considerando-se exoneradas dos anteriores lugares a partir da data da aceitação dos novos lugares.
 
-João Alexandre Saramago Barona, vinculado em regime de contrato ao Ministério da Defesa Nacional, com o posto primeiro-sargento, sendo o respectivo contrato considerado equivalente ao contrato administrativo de provimento, nos termos do [Decreto-Lei n.º 289/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2000-615041), de 14 de Novembro - nomeado, na sequência de concurso de provimento para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., Évora, na categoria de assistente administrativo principal, escalão 1, índice 222.
+[nome], vinculado em regime de contrato ao Ministério da Defesa Nacional, com o posto primeiro-sargento, sendo o respectivo contrato considerado equivalente ao contrato administrativo de provimento, nos termos do [Decreto-Lei n.º 289/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2000-615041), de 14 de Novembro - nomeado, na sequência de concurso de provimento para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., Évora, na categoria de assistente administrativo principal, escalão 1, índice 222.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

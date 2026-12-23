@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1554/2001. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 21 de Maio de 2001:
 
-Dr. Carlos Manuel Marques Querido, juiz de direito, a exercer funções no círculo judicial de Torres Vedras - nomeado, em comissão de serviço, juiz auxiliar no Tribunal Administrativo de Círculo de Lisboa. Prazo para a posse: cinco dias. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Dr. [nome], juiz de direito, a exercer funções no círculo judicial de Torres Vedras - nomeado, em comissão de serviço, juiz auxiliar no Tribunal Administrativo de Círculo de Lisboa. Prazo para a posse: cinco dias. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 17 de Setembro de 2001. - O Presidente, Manuel Fernando dos Santos Serra.

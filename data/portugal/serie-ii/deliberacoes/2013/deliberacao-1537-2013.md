@@ -4,7 +4,7 @@ id: pt:dre:2653320:por
 title: Deliberação n.º 1537/2013
 short_title: null
 summary: Delegação de competências na diretora do Departamento de Planeamento e Gestão Patrimonial e Financeira, licenciado
-  Ana Raquel Dinis Gonçalves de Castro Gomes
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por Deliberação do Conselho Diretivo de 11/07/2013:
 
-Nos termos do disposto no artº. 35.º do Código do Procedimento Administrativo, conjugado com os artigos 4.º e 5.º dos Estatutos do Instituto Português do Sangue e da Transplantação, IP (IPST), aprovados pela Portaria n.º 165/2012, de 22 de maio, o Conselho Diretivo delibera delegar as seguintes competências na Diretora do Departamento de Planeamento e Gestão Patrimonial e Financeira (DPGPF) do IPST, em regime de substituição, Lic. Ana Raquel Dinis Gonçalves de Castro Gomes:
+Nos termos do disposto no artº. 35.º do Código do Procedimento Administrativo, conjugado com os artigos 4.º e 5.º dos Estatutos do Instituto Português do Sangue e da Transplantação, IP (IPST), aprovados pela Portaria n.º 165/2012, de 22 de maio, o Conselho Diretivo delibera delegar as seguintes competências na Diretora do Departamento de Planeamento e Gestão Patrimonial e Financeira (DPGPF) do IPST, em regime de substituição, Lic. [nome]:
 
 1 - Autorizar despesas com aquisições de bens e serviços, com observância das formalidades legais, até ao montante de 5.000(euro) (cinco mil euros);
 

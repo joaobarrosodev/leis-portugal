@@ -4,7 +4,7 @@ id: pt:dre:286125:por
 title: Decreto n.º 1423
 short_title: null
 summary: Decreto n.º 1423, resolvendo, sob consulta do Supremo Tribunal Administrativo, os recursos n.os 14892 e 15080, em
-  que eram recorrentes, respectivamente, a Câmara Municipal de Seia e a Câmara Municipal de Oeiras e José da Costa Cravo
+  que eram recorrentes, respectivamente, a Câmara Municipal de Seia e a Câmara Municipal de Oeiras e [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto

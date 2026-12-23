@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -642,7 +644,7 @@ Constituem atribuições desta unidade, as relacionadas com as áreas do planeam
 
 10) Assegurar outras atribuições ou competências que lhe sejam superiormente cometidas em matérias de políticas intermunicipais;
 
-11) A Estrutura Técnica Local do GAL Costeiro Região de Aveiro (GAC-RA) será responsável pela operacionalização das competências de Organismo Intermédio contratualizadas entre a CIRA e a Autoridade de Gestão (AG Mar2030) do Programa temático Mar 2030 (PO Mar2030), que compreende:
+11) A Estrutura Técnica Local do [nome] Região de Aveiro (GAC-RA) será responsável pela operacionalização das competências de Organismo Intermédio contratualizadas entre a CIRA e a Autoridade de Gestão (AG Mar2030) do Programa temático Mar 2030 (PO Mar2030), que compreende:
 
 a) A interlocução com a estrutura da Autoridade de Gestão;
 

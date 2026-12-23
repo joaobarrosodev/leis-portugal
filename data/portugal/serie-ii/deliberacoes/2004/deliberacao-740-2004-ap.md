@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 740/2004 - AP. - Por deliberação do conselho de administração de 3 de Março de 2004:
 
-António Miguel Laranjeira Paiva e Ana Paula Carneiro Alves - nomeados assistentes de anestesiologia do quadro de pessoal deste Hospital, escalão 1, índice 120, em regime de trinta e cinco horas semanais, com efeitos a 1 e 5 de Abril de 2004, respectivamente, ficando exonerados da situação anterior com efeitos àquelas datas. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeados assistentes de anestesiologia do quadro de pessoal deste Hospital, escalão 1, índice 120, em regime de trinta e cinco horas semanais, com efeitos a 1 e 5 de Abril de 2004, respectivamente, ficando exonerados da situação anterior com efeitos àquelas datas. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 15 de Março de 2004. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

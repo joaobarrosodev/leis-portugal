@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ validation:
 
 # Portaria n.º 536/2005 (2.ª série)
 
-Portaria n.º 536/2005 (2.ª série). - Tornando-se necessário rever a lotação completa e normal do NRP Schultz Xavier, por forma a contemplar a substituição de um CAB U por um CAB A ou de QQ:
+Portaria n.º 536/2005 (2.ª série). - Tornando-se necessário rever a lotação completa e normal do NRP [nome], por forma a contemplar a substituição de um CAB U por um CAB A ou de QQ:
 
 Manda o Chefe do Estado Maior da Armada, no uso da competência que lhe é conferida pelo artigo 8.º da [Lei n.º 111/91](https://diariodarepublica.pt/dr/detalhe/lei/111-1991-404104), de 29 de Agosto (ver nota 1) (LOBOFA), e nos termos do disposto no artigo 1.11 do Regulamento Interno das Forças e Unidades Navais, o seguinte:
 
-A lotação completa e normal do NRP Schultz Xavier, estabelecida pela portaria n.º 997/2001 (2.ª série), de 23 de Maio (ver nota 2) do almirante Chefe do Estado-Maior da Armada, e alterada pelas portarias n.os 1870/2001 (2.ª série), de 31 de Outubro (ver nota 3), [479/2002](https://diariodarepublica.pt/dr/detalhe/portaria/479-2002-287991) (2.ª série), de 28 de Fevereiro (ver nota 4), e [1196/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1196-2003-481480) (2.ª série), de 11 de Setembro (ver nota 5), do almirante Chefe do Estado Maior da Armada, é corrigida da seguinte forma:
+A lotação completa e normal do NRP [nome], estabelecida pela portaria n.º 997/2001 (2.ª série), de 23 de Maio (ver nota 2) do almirante Chefe do Estado-Maior da Armada, e alterada pelas portarias n.os 1870/2001 (2.ª série), de 31 de Outubro (ver nota 3), [479/2002](https://diariodarepublica.pt/dr/detalhe/portaria/479-2002-287991) (2.ª série), de 28 de Fevereiro (ver nota 4), e [1196/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1196-2003-481480) (2.ª série), de 11 de Setembro (ver nota 5), do almirante Chefe do Estado Maior da Armada, é corrigida da seguinte forma:
 
 Onde se lê:
 

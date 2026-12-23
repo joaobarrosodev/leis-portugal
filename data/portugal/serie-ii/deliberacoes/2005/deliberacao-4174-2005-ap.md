@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,130 +88,130 @@ Deliberação n.º 4174/2005 - AP. - Por deliberação do conselho de administra
 
 Auxiliares de acção médica:
 
-Soraia Cristina Viegas Fernandes - 2 de Agosto de 2005.
+[nome] - 2 de Agosto de 2005.
 
-Joana Anunciação Delicado Gomes Abreu - 2 de Agosto de 2005.
+[nome] - 2 de Agosto de 2005.
 
-Ricardo Jorge Silva Soeiro - 12 de Agosto de 2005.
+[nome] - 12 de Agosto de 2005.
 
-Francisco Manuel Dias Costa Sousa - 12 de Agosto de 2005.
+[nome] - 12 de Agosto de 2005.
 
-Maria Carmo Correia Valério Neves - 12 de Agosto de 2005.
+[nome] - 12 de Agosto de 2005.
 
-Ana Cristina Ferreira Sousa Baptista - 23 de Agosto de 2005.
+[nome] - 23 de Agosto de 2005.
 
-Fernando Joaquim Martins Coutinho - 1 de Setembro de 2005.
+[nome] - 1 de Setembro de 2005.
 
-Maria de la Salete Mesquita Barreto - 1 de Setembro de 2005.
+[nome] - 1 de Setembro de 2005.
 
-Sandra Rute Oliveira Branco - 6 de Setembro de 2005.
+[nome] - 6 de Setembro de 2005.
 
 Assistente administrativo:
 
-Madalena Pereira Marques - 28 de Julho de 2005.
+[nome] - 28 de Julho de 2005.
 
 Enfermeiros:
 
-Daniela Sofia Assunção Sardinha Silva Oliveira - 22 de Maio de 2005.
+[nome] - 22 de Maio de 2005.
 
-Maria Conceição Pereira - 1 de Junho de 2005.
+[nome] - 1 de Junho de 2005.
 
-Ana Paula Canelas Santana - 8 de Junho de 2005.
+[nome] - 8 de Junho de 2005.
 
-Leonor Isabel Simões Carvalho - 10 de Junho de 2005.
+[nome] - 10 de Junho de 2005.
 
-Paula Alexandra Rocha Silva - 10 de Junho de 2005.
+[nome] - 10 de Junho de 2005.
 
-Alfonso Garcia Beltran - 15 de Junho de 2005.
+[nome] - 15 de Junho de 2005.
 
-Sofia Nunes Mendes Lourenço - 21 de Junho de 2005.
+[nome] - 21 de Junho de 2005.
 
-Ana Luísa Mesquita Costa Martiniano - 21 de Junho de 2005.
+[nome] - 21 de Junho de 2005.
 
-Célia Regina Marques Pereira - 21 de Junho de 2005.
+[nome] - 21 de Junho de 2005.
 
-Rosa Maria Fernandez Garrido - 21 de Junho de 2005.
+[nome] - 21 de Junho de 2005.
 
-Maria Glória Cala Paez - 21 de Junho de 2005.
+[nome] - 21 de Junho de 2005.
 
-Elsa Maria Peralta Reis - 28 de Junho de 2005.
+[nome] - 28 de Junho de 2005.
 
-Flávia Rezende Colombi - 28 de Junho de 2005.
+[nome] - 28 de Junho de 2005.
 
-Ana Raquel Saraiva Gonçalves - 28 de Junho de 2005.
+[nome] - 28 de Junho de 2005.
 
-Assuncion Rivero Guerrero - 30 de Junho de 2005.
+[nome] - 30 de Junho de 2005.
 
-Helena Maria Silva Gonçalves - 4 de Julho de 2005.
+[nome] - 4 de Julho de 2005.
 
-Núria Vaquero Sanchez - 4 de Julho de 2005.
+[nome] - 4 de Julho de 2005.
 
-Carina Gomes Sousa - 4 de Julho de 2005.
+[nome] - 4 de Julho de 2005.
 
-Cecília Rego Rodrigues - 13 de Julho de 2005.
+[nome] - 13 de Julho de 2005.
 
-Laura Gonzalez Arias - 19 de Julho de 2005.
+[nome] - 19 de Julho de 2005.
 
-Sara Raquel Araújo Alves - 5 de Julho de 2005.
+[nome] - 5 de Julho de 2005.
 
-Joana Rita Guarda Venda Rodrigues - 12 de Julho de 2005.
+[nome] - 12 de Julho de 2005.
 
-Ana Lúcia Duarte Marques - 26 de Julho de 2005.
+[nome] - 26 de Julho de 2005.
 
-Eva Patrícia Silva Guilherme - 26 de Julho de 2005.
+[nome] - 26 de Julho de 2005.
 
-Ana Conceição Pereira Vieira - 9 de Agosto de 2005.
+[nome] - 9 de Agosto de 2005.
 
-Inês Maria Calles Barranco - 23 de Agosto de 2005.
+[nome] - 23 de Agosto de 2005.
 
 Médico com grau de assistente de ginecologia/obstetrícia:
 
-Maria Paula Morete Barros Ventura - 16 de Junho de 2005.
+[nome] - 16 de Junho de 2005.
 
 Motoristas de ligeiros:
 
-Pedro Miguel Raposo Jesus Rodrigues - 11 de Julho de 2005.
+[nome] - 11 de Julho de 2005.
 
-Mário João Sameiro Fernandes - 26 de Julho de 2005.
+[nome] - 26 de Julho de 2005.
 
-José Guilherme Araújo Basto - 2 de Agosto de 2005.
+[nome] - 2 de Agosto de 2005.
 
 Operário:
 
-Rui Manuel Clemente Santos Condessa - 21 de Julho de 2005.
+[nome] - 21 de Julho de 2005.
 
 Técnicos de diagnóstico e terapêutica:
 
-Sílvia Maria Soares Godinho Nunes - 7 de Junho de 2005.
+[nome] - 7 de Junho de 2005.
 
-Rodrigo José Cabrita Estiveira - 4 de Julho de 2005.
+[nome] - 4 de Julho de 2005.
 
-Dolores Maria Corôa Prudêncio - 28 de Julho de 2005.
+[nome] - 28 de Julho de 2005.
 
-Joana Ferrão Henriques Leitão - 4 de Julho de 2005.
+[nome] - 4 de Julho de 2005.
 
 Técnicos superiores:
 
-Vanessa Sofia Cardoso Correia - 2 de Junho de 2005.
+[nome] - 2 de Junho de 2005.
 
-António Alexandre Mendes Pereira - 2 de Junho de 2005.
+[nome] - 2 de Junho de 2005.
 
-Diogo Filipe Santos Almeida Barata - 14 de Junho de 2005.
+[nome] - 14 de Junho de 2005.
 
-Hélia Isabel Oliveira Machuco Estevens - 14 de Junho de 2005.
+[nome] - 14 de Junho de 2005.
 
-Susana Paula Fidalgo Pedrosa Guilherme Quitério - 21 de Junho de 2005.
+[nome] - 21 de Junho de 2005.
 
-Patrícia Nabais Vicente - 16 de Junho de 2005.
+[nome] - 16 de Junho de 2005.
 
-Rita Margarida Borges Prazeres Carvalho Fonseca Marques - 4 de Julho de 2005.
+[nome] - 4 de Julho de 2005.
 
-Teresa Dias Vidinha - 11 de Julho de 2005.
+[nome] - 11 de Julho de 2005.
 
-Frederico José Canas Cavaco - 13 de Julho de 2005.
+[nome] - 13 de Julho de 2005.
 
-Rita Santos Branco Aires Mateus - 27 de Julho de 2005.
+[nome] - 27 de Julho de 2005.
 
-Paula Cristina Anjos Morais - 30 de Agosto de 2005.
+[nome] - 30 de Agosto de 2005.
 
 23 de Novembro de 2005. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

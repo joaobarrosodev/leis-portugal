@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -302,7 +304,7 @@ A liquidação das taxas ou outras receitas municipais tem como suporte uma guia
 
 5 - A autoliquidação pode efetivar-se através de pagamento em numerário, cheque, vale postal ou transferência através da entidade bancária para conta expressamente indicada pelo Município de Góis, devendo, nesta última situação, ser sempre entregue nos serviços Municipais o comprovativo adequado sob pena de o pagamento não ser considerado por impossibilidade de identificação do sujeito passivo.
 
-6 - Para efeitos do previsto no presente artigo, o cheque e o vale postal devem ser emitidos à ordem de ou ter como beneficiário o Município de Góis e a transferência deve concretizar-se para a conta bancária titulada pelo Município junto da Caixa Geral Depósitos com o IBAN PT50 0035 0345 00000001930 25.
+6 - Para efeitos do previsto no presente artigo, o cheque e o vale postal devem ser emitidos à ordem de ou ter como beneficiário o Município de Góis e a transferência deve concretizar-se para a conta bancária titulada pelo Município junto da Caixa Geral Depósitos com o IBAN [número] 25.
 
 7 - A cobrança coerciva da quantia em divida efetua-se através de processos de execução fiscal, nos termos da lei.
 
@@ -827,7 +829,7 @@ O presente Regulamento entra em vigor na data estabelecida ou no quinto dia segu
 |  | c) | Refeições: pequeno-almoço | (b) | 1,47 |
 | 3 |  | Situações não previstas nos números anteriores, autorizadas pelo Presidente da Câmara |  | Orçamento prévio |
 |  |  | Nota. - Os estudantes e estagiários devem fazer prova dessa situação para poderem ser contemplados no ponto 2 do presente artigo. |  |  |
-|  |  | SECÇÃO IVCAMPO DE FUTEBOLArtigo 30.ºCedência/Utilização do Campo de Futebol Eng. Augusto Nogueira Pereira |  |  |
+|  |  | SECÇÃO IVCAMPO DE FUTEBOLArtigo 30.ºCedência/Utilização do Campo de Futebol Eng. [nome] |  |  |
 | 1 |  | Treino (90 min.) | (a)/(d) | 74,10 |
 | 2 |  | Jogo (90 min.) | (a)/(d) | 112,63 |
 | 3 |  | Suplemento de eletricidade, por hora ou fração | (a) | 12,02 |
@@ -1599,7 +1601,7 @@ Nesta secção foi impossível calcular o custo unitário das diversas component
 
 Nesta secção, de uma forma genérica aplicaram-se agravamentos decorrentes fundamentalmente do benefício do requerente, que não é possível quantificar.
 
-###### Artigo 30.º — Cedência/Utilização do Campo de Futebol Eng. Augusto Nogueira Pereira
+###### Artigo 30.º — Cedência/Utilização do Campo de Futebol Eng. [nome]
 
 |  | Custos | Benefício auferido pelo particular | Desincentivo | Custo social suportado pelo Município | Incentivo | Valor |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

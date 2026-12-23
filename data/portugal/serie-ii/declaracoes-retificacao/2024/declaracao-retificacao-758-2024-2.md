@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,29 +94,29 @@ Assim, onde se lê:
 
 "[...] A composição e constituição do Júri é a seguinte:
 
-Presidente: José Manuel Novo de Matos, Assistente Graduado Sénior de Cirurgia Geral, da ULS São José, E. P. E.;
+Presidente: [nome], Assistente Graduado Sénior de Cirurgia Geral, da ULS São José, E. P. E.;
 
-1.º Vogal efetivo: Manuel Gonçalves Carvalho, Assistente Graduado Sénior de Cirurgia Geral da ULS da Alentejo Central, E. P. E.
+1.º Vogal efetivo: [nome], Assistente Graduado Sénior de Cirurgia Geral da ULS da Alentejo Central, E. P. E.
 
-2.º Vogal efetivo: Miguel Coelho dos Santos, Assistente Graduado Sénior de Cirurgia Geral da ULS da Região de Leiria, E. P. E.
+2.º Vogal efetivo: [nome], Assistente Graduado Sénior de Cirurgia Geral da ULS da Região de Leiria, E. P. E.
 
-1.º Vogal suplente: Paula Maria Pereira Barroso Rolha, Assistente Graduado Sénior de Cirurgia Geral do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E.
+1.º Vogal suplente: [nome], Assistente Graduado Sénior de Cirurgia Geral do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E.
 
-2.º Vogal suplente: Luís Palma Féria - Assistente Graduado de Cirurgia da ULS Lisboa Ocidental, E. P. E."
+2.º Vogal suplente: [nome] - Assistente Graduado de Cirurgia da ULS Lisboa Ocidental, E. P. E."
 
 deve ler-se:
 
 "[...] A composição e constituição do Júri é a seguinte:
 
-Presidente: José Manuel Novo de Matos, Assistente Graduado Sénior de Cirurgia Geral, da ULS São José, E. P. E.;
+Presidente: [nome], Assistente Graduado Sénior de Cirurgia Geral, da ULS São José, E. P. E.;
 
-1.º Vogal efetivo: Manuel Gonçalves Carvalho, Assistente Graduado Sénior de Cirurgia Geral da ULS da Alentejo Central, E. P. E.
+1.º Vogal efetivo: [nome], Assistente Graduado Sénior de Cirurgia Geral da ULS da Alentejo Central, E. P. E.
 
-2.º Vogal efetivo: Miguel Coelho dos Santos, Assistente Graduado Sénior de Cirurgia Geral da ULS da Região de Leiria, E. P. E.
+2.º Vogal efetivo: [nome], Assistente Graduado Sénior de Cirurgia Geral da ULS da Região de Leiria, E. P. E.
 
-1.º Vogal suplente: Manuel Castro Sobral Blanco Limbert, Assistente Graduado Sénior de Cirurgia Geral do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E.
+1.º Vogal suplente: [nome], Assistente Graduado Sénior de Cirurgia Geral do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E.
 
-2.º Vogal suplente: Luis Palma Féria - Assistente Graduado de Cirurgia da ULS Lisboa Ocidental, E. P. E."
+2.º Vogal suplente: [nome] - Assistente Graduado de Cirurgia da ULS Lisboa Ocidental, E. P. E."
 
 6 de setembro de 2024. - A Presidente do Conselho de Administração, Teresa Machado Luciano.
 

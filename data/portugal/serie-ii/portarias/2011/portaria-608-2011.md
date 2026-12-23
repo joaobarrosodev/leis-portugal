@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3285561:por
 title: Portaria n.º 608/2011
 short_title: null
-summary: Concessão da medalha da defesa nacional, de 1.ª classe, ao tenente-general Duarte Manuel Alves dos Reis
+summary: Concessão da medalha da defesa nacional, de 1.ª classe, ao tenente-general [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Portaria n.º 608/2011
 
-Louvo o tenente-general Duarte Manuel Alves dos Reis pela forma altamente dedicada e competente como exerceu as importantes funções de director-geral da Polícia Judiciária Militar (PJM).
+Louvo o tenente-general [nome] pela forma altamente dedicada e competente como exerceu as importantes funções de director-geral da Polícia Judiciária Militar (PJM).
 
-A grande experiência de comando do tenente-general Alves dos Reis e as suas reconhecidas qualidades pessoais, tornaram-se evidentes na forma como soube exercer as superiores funções em que foi investido, imprimindo uma direcção e chefia pautadas por um elevado grau de exigência, acção perseverante e metódica.
+A grande experiência de comando do tenente-general [nome] e as suas reconhecidas qualidades pessoais, tornaram-se evidentes na forma como soube exercer as superiores funções em que foi investido, imprimindo uma direcção e chefia pautadas por um elevado grau de exigência, acção perseverante e metódica.
 
-Sob a superior coordenação do tenente-general Alves dos Reis, a PJM tem assegurado as suas missões e competências no âmbito da investigação criminal dos crimes estritamente militares, alargando a sua competência à investigação de crimes cometidos no interior de unidades, estabelecimentos e órgãos militares.
+Sob a superior coordenação do tenente-general [nome], a PJM tem assegurado as suas missões e competências no âmbito da investigação criminal dos crimes estritamente militares, alargando a sua competência à investigação de crimes cometidos no interior de unidades, estabelecimentos e órgãos militares.
 
 Foi com uma esclarecida visão, inteligência e espírito aberto, aliando um notável conjunto de qualidades e dotes de carácter, o elevado grau de cooperação estabelecido com as autoridades judiciárias na investigação, e na forma como desenvolveu e promoveu a prevenção e investigação sob sua competência, ou que lhe foram cometidas pelas autoridades judiciárias competentes.
 
-A acção do tenente-general Alves dos Reis contribuiu decisivamente para o reforço do prestígio da Polícia Judiciária Militar, patente na forma como, tal como em outras vezes no decurso da sua longa e brilhante carreira, defendeu os superiores interesses nacionais, dirigindo este corpo superior de polícia criminal auxiliar da administração da justiça, na dependência do Ministro da Defesa Nacional.
+A acção do tenente-general [nome] contribuiu decisivamente para o reforço do prestígio da Polícia Judiciária Militar, patente na forma como, tal como em outras vezes no decurso da sua longa e brilhante carreira, defendeu os superiores interesses nacionais, dirigindo este corpo superior de polícia criminal auxiliar da administração da justiça, na dependência do Ministro da Defesa Nacional.
 
-Nesta ocasião, considero pois de elementar justiça expressar o meu público reconhecimento pela forma altamente meritória como o tenente-general Duarte Manuel Alves dos Reis tem vindo a desempenhar as funções de director da Polícia Judiciária Militar, com elevada competência, desempenho e relevantes qualidades pessoais, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Nesta ocasião, considero pois de elementar justiça expressar o meu público reconhecimento pela forma altamente meritória como o tenente-general [nome] tem vindo a desempenhar as funções de director da Polícia Judiciária Militar, com elevada competência, desempenho e relevantes qualidades pessoais, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, pela competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional, de 1.ª classe, ao tenente-general Duarte Manuel Alves dos Reis.
+Assim, pela competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional, de 1.ª classe, ao tenente-general [nome].
 
 16 de Junho de 2011. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

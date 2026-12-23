@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ validation:
 
 # Portaria n.º 643/2012
 
-O Castelo de Montalvão foi uma importante fortaleza do Alto Alentejo na Idade Média, atribuindo-se a sua fundação ao reinado de D. Dinis. Situa-se isolado no topo de um outeiro, tendo feito parte de uma linha de defesa da fronteira norte-alentejana.
+O Castelo de Montalvão foi uma importante fortaleza do Alto Alentejo na Idade Média, atribuindo-se a sua fundação ao reinado de [nome]. Situa-se isolado no topo de um outeiro, tendo feito parte de uma linha de defesa da fronteira norte-alentejana.
 
-Do castelo subsistem parte dos panos de muralha circulares bem como remanescentes de torres e da cisterna. No interior conserva-se uma arca tumular com uma das faces lavradas com elementos vegetalistas e a Cruz de Cristo ao centro.
+Do castelo subsistem parte dos panos de muralha circulares bem como remanescentes de torres e da cisterna. No interior conserva-se uma arca tumular com uma das faces lavradas com elementos vegetalistas e a [nome] ao centro.
 
 A classificação do Castelo de Montalvão reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, como o interesse do bem como testemunho simbólico e a extensão do bem e o que nela se reflete do ponto de vista da memória coletiva.
 

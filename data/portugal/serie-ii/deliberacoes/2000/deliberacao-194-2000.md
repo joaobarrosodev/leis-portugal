@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 194/2000. - Por deliberação de 8 de Fevereiro de 2000 do conselho directivo do Centro Regional de Segurança Social do Centro:
 
-Maria Isabel Mateus Fernandes Veríssimo, Nuno André Bento de Matos e Vítor Manuel Abrantes Matos - nomeados, em comissão de serviço (n.º 4 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro), na categoria de assistente administrativo, nos termos da alínea b) do n.º 1 do artigo 22.º do [Decreto-Lei n.º 248/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1985-183426), de 15 de Julho, do n.º 1 do artigo 17.º do [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, e dos n.os 1 e 2 do artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Isento do visto do Tribunal de Contas.)
+[nome], [nome] - nomeados, em comissão de serviço (n.º 4 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro), na categoria de assistente administrativo, nos termos da alínea b) do n.º 1 do artigo 22.º do [Decreto-Lei n.º 248/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1985-183426), de 15 de Julho, do n.º 1 do artigo 17.º do [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, e dos n.os 1 e 2 do artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Isento do visto do Tribunal de Contas.)
 
 10 de Fevereiro de 2000. - Pelo Director, o Director de Serviços, (Assinatura ilegível.)

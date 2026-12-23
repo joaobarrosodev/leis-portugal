@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 307/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 19 de Janeiro de 2000:
 
-Dr. António Jacinto Macedo, assistente hospitalar graduado de cardiologia pediátrica do quadro do Hospital de Santa Marta, em regime de tempo completo, 35 horas semanais - promovido a chefe de serviço de cardiologia pediátrica do quadro do mesmo Hospital, com efeitos a partir de 19 de Janeiro de 2000, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerado da anterior categoria, a partir da mesma data.
+Dr. [nome], assistente hospitalar graduado de cardiologia pediátrica do quadro do Hospital de Santa Marta, em regime de tempo completo, 35 horas semanais - promovido a chefe de serviço de cardiologia pediátrica do quadro do mesmo Hospital, com efeitos a partir de 19 de Janeiro de 2000, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerado da anterior categoria, a partir da mesma data.
 
-Dr.ª Anabela Subtil Paixão, assistente hospitalar graduada de cardiologia pediátrica do quadro do Hospital de Santa Marta, em regime de dedicação exclusiva, 42 horas semanais - promovida a chefe de serviço de cardiologia pediátrica, em regime de dedicação exclusiva, 42 horas semanais, com efeitos a partir de 19 de Janeiro de 2000, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada da anterior categoria, a partir da mesma data.
+Dr.ª [nome], assistente hospitalar graduada de cardiologia pediátrica do quadro do Hospital de Santa Marta, em regime de dedicação exclusiva, 42 horas semanais - promovida a chefe de serviço de cardiologia pediátrica, em regime de dedicação exclusiva, 42 horas semanais, com efeitos a partir de 19 de Janeiro de 2000, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerada da anterior categoria, a partir da mesma data.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

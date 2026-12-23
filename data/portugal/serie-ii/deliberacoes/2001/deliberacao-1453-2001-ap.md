@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1453/2001 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 11 de Julho de 2001:
 
-Considera-se nula a nomeação da enfermeira de nível 1, Josefa Guerra Ávila, publicada no apêndice n.º 81 ao Diário da República, 2.ª série, n.º 149, de 29 de Junho de 2001, por falta da respectiva aceitação, no prazo previsto por lei, designamente artigo 11.º do Diário da República, 2.ª série, n.º 427/89, de 7 de Dezembro.
+Considera-se nula a nomeação da enfermeira de nível 1, [nome], publicada no apêndice n.º 81 ao Diário da República, 2.ª série, n.º 149, de 29 de Junho de 2001, por falta da respectiva aceitação, no prazo previsto por lei, designamente artigo 11.º do Diário da República, 2.ª série, n.º 427/89, de 7 de Dezembro.
 
-18 de Julho de 2001. - Pelo Conselho de Administração, o Presidente do Conselho de Administração, Luís Nunes.
+18 de Julho de 2001. - Pelo Conselho de Administração, o Presidente do Conselho de Administração, [nome].

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 459/2003. - Devidamente homologada por deliberação de 25 de Fevereiro de 2003 do conselho de administração deste Centro, publica-se, para os devidos efeitos, a classificação da prova de avaliação final global do internato complementar na área de radioterapia, realizada neste Centro em 24 de Fevereiro de 2003, tendo os candidatos adquirido o grau de assistente:
 
-Hermínio Arturo Gonzalez Suarez - 17,8 valores.
+[nome] - 17,8 valores.
 
-Roberto Jesus Manchon Asenjo - 17,6 valores.
+[nome] - 17,6 valores.
 
 28 de Fevereiro de 2003. - O Administrador Hospitalar, Carlos Gante.

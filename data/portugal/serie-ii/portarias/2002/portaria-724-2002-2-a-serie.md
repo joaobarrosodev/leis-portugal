@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,17 +96,17 @@ Portaria n.º 724/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Força,
 
 Quadro de oficiais PILAV:
 
-TEN PILAV 119298 B, Nuno Gonçalo Caseiro Miguel - BA11.
+TEN PILAV [número] B, [nome] - BA11.
 
-TEN PILAV 119304 L, Gonçalo Paleta Allen Revez - BA1.
+TEN PILAV [número] L, [nome] - BA1.
 
-TEN PILAV 119345 H, João Manuel Borba Meira - BA11.
+TEN PILAV [número] H, [nome] - BA11.
 
-TEN PILAV 119295 H, Nuno Miguel Fernandes Alves - BA1.
+TEN PILAV [número] H, [nome] - BA1.
 
-TEN PILAV 11595 C, Pedro Miguel de Freitas Gonçalves - BA11.
+TEN PILAV [número] C, [nome] - BA11.
 
-TEN PILAV 11452 C, Luís Carlos Frutuoso da Silva - BA11.
+TEN PILAV [número] C, [nome] - BA11.
 
 Ficam revogadas, no que respeita à ordenação dos referidos militares, as portarias n.os 19/2000 (2.ª série), publicada no Diário da República, 2.ª série, n.º 5, de 7 de Janeiro de 2000, e 1961/2000 (2.ª série), publicada no Diário da República, 2.ª série, n.º 288, de 15 de Dezembro de 2000.
 

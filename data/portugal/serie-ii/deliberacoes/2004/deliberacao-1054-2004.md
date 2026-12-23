@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1054/2004. - Por deliberação de 16 de Julho de 2004 do conselho de administração do Hospital Garcia de Orta, S. A.:
 
-Didier Jean Michel Bruére, auxiliar de acção médica, da carreira de auxiliar de acção médica, do quadro público do Hospital Garcia de Orta, S. A.- exonerado, nos termos do artigo 29.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a partir de 19 de Julho de 2004, por ter optado pela transição para o regime de contrato individual de trabalho com a categoria de técnico de 2.ª classe, área de fisioterapia, da carreira de técnico de diagnóstico e terapêutica, de acordo com o disposto no n.º 2 do artigo 15.º do [Decreto-Lei n.º 298/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/298-2002-438057), de 11 de Dezembro.
+[nome], auxiliar de acção médica, da carreira de auxiliar de acção médica, do quadro público do Hospital Garcia de Orta, S. A.- exonerado, nos termos do artigo 29.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a partir de 19 de Julho de 2004, por ter optado pela transição para o regime de contrato individual de trabalho com a categoria de técnico de 2.ª classe, área de fisioterapia, da carreira de técnico de diagnóstico e terapêutica, de acordo com o disposto no n.º 2 do artigo 15.º do [Decreto-Lei n.º 298/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/298-2002-438057), de 11 de Dezembro.
 
 28 de Julho de 2004. - Pelo Conselho de Administração, Paulo Martins.

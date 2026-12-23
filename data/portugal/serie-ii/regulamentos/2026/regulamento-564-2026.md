@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,7 +154,7 @@ Podem ser apresentadas propostas em todas as áreas de atribuição da Junta de 
 
 ###### Artigo 7.º — Apresentação das propostas
 
-1 - A apresentação das propostas deverá ser feita dentro dos prazos definidos, redigido em formulário próprio disponível no site da Junta de Freguesia www.jfmarco.pt, através do endereço juntamarco@outlook.com, entregues em envelope fechado nos serviços da Junta de Freguesia ou por via de correio postal dirigido à Junta de Freguesia, Para a Avenida Dr. Francisco Sá Carneiro, 235 - 1.º, 4630-205 Marco de Canaveses (contando para o cumprimento do prazo de entrega a data do carimbo do correio).
+1 - A apresentação das propostas deverá ser feita dentro dos prazos definidos, redigido em formulário próprio disponível no site da Junta de Freguesia www.jfmarco.pt, através do endereço [número], entregues em envelope fechado nos serviços da Junta de Freguesia ou por via de correio postal dirigido à Junta de Freguesia, Para a Avenida Dr. Francisco Sá Carneiro, 235 - 1.º, 4630-205 Marco de Canaveses (contando para o cumprimento do prazo de entrega a data do carimbo do correio).
 
 2 - Só podem apresentar propostas cidadãos residentes na Freguesia do Marco.
 

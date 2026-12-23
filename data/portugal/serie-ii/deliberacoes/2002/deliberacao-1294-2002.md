@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 1294/2002. - Nos termos e ao abrigo das disposições conjugadas dos artigos 35.º a 37.º do Código do Procedimento Administrativo (CPA), do artigo 12.º, n.º 1, do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, tendo ainda em consideração o seu regulamento interno publicado em anexo à [Portaria n.º 1087/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1087-2001-631249), de 6 de Setembro, o conselho de administração do INFARMED, Instituto Nacional da Farmácia e do Medicamento delibera o seguinte:
 
-1 - Delegar no vice-presidente do conselho de administração do INFARMED, Dr. António Marques da Costa, as competências que por lei lhe estão atribuídas em matéria da comprovação da qualidade de medicamentos e produtos de saúde.
+1 - Delegar no vice-presidente do conselho de administração do INFARMED, Dr. [nome], as competências que por lei lhe estão atribuídas em matéria da comprovação da qualidade de medicamentos e produtos de saúde.
 
 2 - A presente deliberação produz efeitos desde o dia 16 de Julho de 2002, ficando deste modo ratificados todos os actos entretanto praticados no âmbito dos poderes ora delegados.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2241705:por
 title: Deliberação n.º 803/2007
 short_title: null
-summary: Nomeação de Augusto Manuel Almeida Lourenço no cargo de director de serviço de cirurgia geral
+summary: Nomeação de [nome] no cargo de director de serviço de cirurgia geral
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 803/2007
 
-Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 5 de Março de 2007, foi o Dr. Augusto Manuel Almeida Lourenço nomeado no cargo de director de serviço de cirurgia geral, com efeitos a partir de 5 de Março de 2007, em substituição do Dr. Paulo Manuel Alexandre da Costa Correia.
+Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 5 de Março de 2007, foi o Dr. [nome] nomeado no cargo de director de serviço de cirurgia geral, com efeitos a partir de 5 de Março de 2007, em substituição do Dr. [nome].
 
 19 de Abril 2007. - O Presidente do Conselho de Administração, Fernando Monteiro Girão.

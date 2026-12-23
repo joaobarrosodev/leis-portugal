@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2805712:por
 title: Declaração de Rectificação n.º 1495/2011
 short_title: null
-summary: Mobilidade interna intercarreiras de Maria Fernanda Lima Simões
+summary: Mobilidade interna intercarreiras de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1495/2011
 
-Por ter sido publicada com inexactidão, no Diário da República, 2.ª série, n.º 12, de 19 de Janeiro de 2010, a deliberação (extracto) n.º 132/2010, rectifica-se que onde se lê «Maria Fernanda Lima Simões, passou a exercer funções na categoria de Técnico de Informática Adjunto, nível 3 índice 290, da carreira de informática pelo período de um ano, com efeito a partir de 1 de Janeiro de 2010.» deve ler -se «Maria Fernanda Lima Simões, passou a exercer funções na categoria de técnico de informática-adjunto, nível 3, índice 290, da carreira de informática, com efeito a partir de 1 de Janeiro de 2010.».
+Por ter sido publicada com inexactidão, no Diário da República, 2.ª série, n.º 12, de 19 de Janeiro de 2010, a deliberação (extracto) n.º 132/2010, rectifica-se que onde se lê «[nome], passou a exercer funções na categoria de Técnico de Informática Adjunto, nível 3 índice 290, da carreira de informática pelo período de um ano, com efeito a partir de 1 de Janeiro de 2010.» deve ler -se «[nome], passou a exercer funções na categoria de técnico de informática-adjunto, nível 3, índice 290, da carreira de informática, com efeito a partir de 1 de Janeiro de 2010.».
 
 22 de Setembro de 2011. - A Directora de Serviços, Valentina Matoso.
 

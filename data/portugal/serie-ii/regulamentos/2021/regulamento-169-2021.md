@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:158398940:por
 title: Regulamento n.º 169/2021
 short_title: null
-summary: Projeto de Regulamento Porta do Neiva do Geoparque Viana do Castelo - Museu do Mel e do Caulino
+summary: Projeto de Regulamento Porta do [nome] Viana do Castelo - Museu do [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,21 +115,21 @@ José Maria da Cunha Costa, Presidente da Câmara Municipal de Viana do Castelo,
 
 Mais se informa que o presente Projeto de Regulamento está disponível para consulta no Serviço de Atendimento ao Município (SAM) desta Câmara Municipal, sito no Passeio das Mordomas da Romaria, durante o horário de expediente, bem como na página eletrónica do município, www.cm-viana-castelo.pt.
 
-As sugestões deverão ser formuladas por escrito, dirigidas ao Presidente da Câmara Municipal de Viana do Castelo, podendo ser apresentadas no SAM da Câmara Municipal, enviadas por correio para a Câmara Municipal de Viana do Castelo, Passeio das Mordomas da Romaria, 4904-877 Viana do Castelo, ou por correio eletrónico, para consultapublica@cm-viana-castelo.pt, dentro do prazo suprarreferido.
+As sugestões deverão ser formuladas por escrito, dirigidas ao Presidente da Câmara Municipal de Viana do Castelo, podendo ser apresentadas no [nome], enviadas por correio para a Câmara Municipal de Viana do Castelo, Passeio das Mordomas da Romaria, 4904-877 Viana do Castelo, ou por correio eletrónico, para consultapublica@cm-viana-castelo.pt, dentro do prazo suprarreferido.
 
-Projeto de regulamento Porta do Neiva do Geoparque Viana do Castelo Museu do Mel e do Caulino
+Projeto de regulamento Porta do [nome] Viana do Castelo Museu do [nome]
 
 I - Enquadramento
 
 1) O Geoparque Viana do Castelo é reconhecido desde setembro de 2017 pelo Fórum Português de Geoparques da UNESCO como membro aspirante à rede mundial. A missão do Geoparque Viana do Castelo é garantir a proteção e conservação do património natural e cultural, com ênfase no património geológico e no seu interesse geocultural, promovendo a sua efetiva valorização educativa e turística.
 
-2) O Geoparque Viana do Castelo integra três Portas, que constituem a Rede de Portas do Geoparque de Viana do Castelo, cada qual representativa de um setor-território e destinadas à sua divulgação e promoção: (1) a Porta do Atlântico - Observatório do Litoral Norte, responsável pela valorização do setor costeiro de Viana do Castelo; (2) a Porta do Neiva - Museu do Mel e do Caulino, responsável pela valorização do setor marginal-sul do rio Lima e (3) a Porta das Argas - Museu do Património Mineiro das Argas, responsável pela valorização do setor marginal-norte do rio Lima.
+2) O Geoparque Viana do Castelo integra três Portas, que constituem a Rede de Portas do Geoparque de Viana do Castelo, cada qual representativa de um setor-território e destinadas à sua divulgação e promoção: (1) a Porta do Atlântico - Observatório do Litoral Norte, responsável pela valorização do setor costeiro de Viana do Castelo; (2) a Porta do Neiva - Museu do [nome], responsável pela valorização do setor marginal-sul do rio Lima e (3) a Porta das Argas - Museu do Património [nome], responsável pela valorização do setor marginal-norte do rio Lima.
 
-3) A Porta do Neiva do Geoparque Viana do Castelo, adiante designada por PNG, instalada na sede do Agrupamento de Escolas de Arga e Lima, constitui um equipamento sob alçada do Gabinete de Gestão de Áreas Classificadas da Divisão de Ambiente e Sustentabilidade - Departamento de Gestão Territorial, Coesão e Sustentabilidade da Câmara Municipal de Viana do Castelo, adiante designada por CMVC, que é responsável pelo seu planeamento, gestão e preservação.
+3) A Porta do [nome] Viana do Castelo, adiante designada por PNG, instalada na sede do Agrupamento de Escolas de Arga e Lima, constitui um equipamento sob alçada do Gabinete de Gestão de Áreas Classificadas da Divisão de Ambiente e Sustentabilidade - Departamento de Gestão Territorial, Coesão e Sustentabilidade da Câmara Municipal de Viana do Castelo, adiante designada por CMVC, que é responsável pelo seu planeamento, gestão e preservação.
 
 4) A PNG constitui-se como um centro de acolhimento turístico-educativo vocacionado para a valorização do património identitário da margem esquerda da Ribeira Lima, permitindo aos visitantes conhecer os sítios da geodiversidade (ex. Troncos Fósseis de Juniperoxylon pachyderma) e as áreas classificadas locais, nomeadamente os monumentos naturais (ex. Dunas Trepadoras do Faro de Anha), as ZEC da Rede NATURA2000 (Rio lima) e os arqueossítios. Para além da promoção do património identitário da margem esquerda da Ribeira Lima, pretende ainda incentivar à visitação do restante território - geoparque, reforçando ao turismo sustentável, e sensibilizar à importância na proteção e conservação dos elementos naturais, e culturais classificados.
 
-5) A PNG tem como valência o Museu do Mel e do Caulino, que destaca e valoriza dois produtos endógenos - o mel e o caulino, tendo em conta que: (1) o vale do Neiva é a área apícola com maior tradição e implantação no concelho de Viana do Castelo; (2) a Junta de Freguesia de Vila de Punhe tem apostado na dinamização de produtos naturais como o mel e de valor acrescentado como a saboaria que integra o mel, o azeite e o caulino local; (3) são conhecidas grandes manchas de flora melífera (Alnus sp., Betula sp., Castanea sp., Eucalyptus sp., Ilex sp., Pinus sp., Quercus sp., Salix sp., entre outras) cujos ecossistemas prestam serviços locais essenciais - produção, regulação, cultural e de suporte - e dependem em larga medida das abelhas (a Porta permitirá a realização de experiências no exterior, nomeadamente o maneio de apiários pedagógicos a instalar nos Baldios de Carvoeiro); (4) a presença de caulinos (e outros inertes) é resultado de uma história geológica única e complexa (Formação de Alvarães) com elevado impacto socioeconómico (ex. produção de telha, faianças e porcelana).
+5) A PNG tem como valência o Museu do [nome], que destaca e valoriza dois produtos endógenos - o mel e o caulino, tendo em conta que: (1) o vale do Neiva é a área apícola com maior tradição e implantação no concelho de Viana do Castelo; (2) a Junta de Freguesia de Vila de Punhe tem apostado na dinamização de produtos naturais como o mel e de valor acrescentado como a saboaria que integra o mel, o azeite e o caulino local; (3) são conhecidas grandes manchas de flora melífera (Alnus sp., Betula sp., Castanea sp., Eucalyptus sp., Ilex sp., Pinus sp., Quercus sp., Salix sp., entre outras) cujos ecossistemas prestam serviços locais essenciais - produção, regulação, cultural e de suporte - e dependem em larga medida das abelhas (a Porta permitirá a realização de experiências no exterior, nomeadamente o maneio de apiários pedagógicos a instalar nos Baldios de Carvoeiro); (4) a presença de caulinos (e outros inertes) é resultado de uma história geológica única e complexa (Formação de Alvarães) com elevado impacto socioeconómico (ex. produção de telha, faianças e porcelana).
 
 ###### Artigo 1.º — Lei Habilitante
 
@@ -141,7 +143,7 @@ A gestão da PNG rege-se pelo presente regulamento e pelas demais normas gerais 
 
 1) A PNG constitui-se como um centro de acolhimento turístico-educativo vocacionado para a valorização do património identitário da margem esquerda da Ribeira Lima, permitindo aos visitantes conhecer os sítios da geodiversidade (ex. Troncos Fósseis de Juniperoxylon pachyderma) e as áreas classificadas locais, nomeadamente os monumentos naturais (ex. Dunas Trepadoras do Faro de Anha), as ZEC da Rede NATURA2000 (Rio lima) e os arqueossítios. Para além da promoção do património identitário da margem esquerda da Ribeira Lima, pretende ainda incentivar à visitação do restante território - geoparque, reforçando ao turismo sustentável, e sensibilizar à importância na proteção e conservação dos elementos naturais, e culturais classificados.
 
-2) A PNG tem como valência o Museu do Mel e do Caulino, que destaca e valoriza dois produtos endógenos - o mel e o caulino, tendo em conta que: (1) o vale do Neiva é a área apícola com maior tradição e implantação no concelho de Viana do Castelo; (2) a Junta de Freguesia de Vila de Punhe tem apostado na dinamização de produtos naturais como o mel e de valor acrescentado como a saboaria que integra o mel, o azeite e o caulino local; (3) são conhecidas grandes manchas de flora melífera (Alnus sp., Betula sp., Castanea sp., Eucalyptus sp., Ilex sp., Pinus sp., Quercus sp., Salix sp., entre outras) cujos ecossistemas prestam serviços locais essenciais - produção, regulação, cultural e de suporte - e dependem em larga medida das abelhas (a Porta permitirá a realização de experiências no exterior, nomeadamente o maneio de apiários pedagógicos a instalar nos Baldios de Carvoeiro); (4) a presença de caulinos (e outros inertes) é resultado de uma história geológica única e complexa (Formação de Alvarães) com elevado impacto socioeconómico (ex. produção de telha, faianças e porcelana).
+2) A PNG tem como valência o Museu do [nome], que destaca e valoriza dois produtos endógenos - o mel e o caulino, tendo em conta que: (1) o vale do Neiva é a área apícola com maior tradição e implantação no concelho de Viana do Castelo; (2) a Junta de Freguesia de Vila de Punhe tem apostado na dinamização de produtos naturais como o mel e de valor acrescentado como a saboaria que integra o mel, o azeite e o caulino local; (3) são conhecidas grandes manchas de flora melífera (Alnus sp., Betula sp., Castanea sp., Eucalyptus sp., Ilex sp., Pinus sp., Quercus sp., Salix sp., entre outras) cujos ecossistemas prestam serviços locais essenciais - produção, regulação, cultural e de suporte - e dependem em larga medida das abelhas (a Porta permitirá a realização de experiências no exterior, nomeadamente o maneio de apiários pedagógicos a instalar nos Baldios de Carvoeiro); (4) a presença de caulinos (e outros inertes) é resultado de uma história geológica única e complexa (Formação de Alvarães) com elevado impacto socioeconómico (ex. produção de telha, faianças e porcelana).
 
 ###### Artigo 4.º — Objetivos
 
@@ -153,7 +155,7 @@ b) Conceber materiais de divulgação, permanente atualizados, no âmbito das su
 
 c) Criar serviços e produtos de qualidade como marca diferenciadora do território, promovendo uma dinâmica territorial e reforçando o sentido de pertença;
 
-d) Promover a valorização turística e educativa das áreas classificadas da biodiversidade e da geodiversidade, e arqueossítios do território envolvente à margem direita do rio Lima (Porta das Argas), bem como sinalizar a existência das duas restantes áreas de valorização do concelho (Porta do Atlântico e Porta do Neiva).
+d) Promover a valorização turística e educativa das áreas classificadas da biodiversidade e da geodiversidade, e arqueossítios do território envolvente à margem direita do rio Lima (Porta das Argas), bem como sinalizar a existência das duas restantes áreas de valorização do concelho (Porta do [nome]).
 
 ###### Artigo 5.º — Descrição das instalações
 

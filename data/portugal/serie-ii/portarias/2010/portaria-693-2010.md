@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1392294:por
 title: Portaria n.º 693/2010
 short_title: null
-summary: Promoção ao posto de ASPOF do ASPOFG TOCART 133504-K, César Manuel Alves Borges
+summary: Promoção ao posto de [nome] [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,10 +96,10 @@ Manda o Chefe do Estado-Maior da Força Aérea, que o militar destinado ao regim
 
 TOCART:
 
-ASPOFG TOCART 133504-K, César Manuel Alves Borges - BA 1.
+ASPOFG TOCART [número], [nome] - BA 1.
 
 Conta a antiguidade e os efeitos administrativos desde 30JUL05.
 
-Ministério da Defesa Nacional, 06 de Abril de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+Ministério da Defesa Nacional, 06 de Abril de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 203696625

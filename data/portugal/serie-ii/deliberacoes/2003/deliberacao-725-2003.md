@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 725/2003. - Por deliberação do conselho de administração do Hospital de Santa Marta, S. A., de 9 de Outubro de 2002:
 
-Maria Joaquina Sobral de Matos, administradora hospitalar de 2.ª classe do quadro do Hospital Infante D. Pedro - Aveiro - autorizada a nomeação, em regime de substituição, como administradora hospitalar de 1.ª classe, por vacatura do lugar no quadro deste Hospital, pelo período de seis meses, com efeitos a partir de 10 de Outubro de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], administradora hospitalar de 2.ª classe do quadro do Hospital Infante D. Pedro - Aveiro - autorizada a nomeação, em regime de substituição, como administradora hospitalar de 1.ª classe, por vacatura do lugar no quadro deste Hospital, pelo período de seis meses, com efeitos a partir de 10 de Outubro de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 24 de Abril de 2003. - A Presidente do Conselho de Administração, Teresa Sustelo.

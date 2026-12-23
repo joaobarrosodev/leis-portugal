@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:214476436:por
 title: Deliberação n.º 608/2023
 short_title: null
-summary: Subdelegação de competências na coordenadora da Unidade de Gestão de Recursos Humanos, Dr.ª Cláudia Alexandra Durão
-  Vaz de Sousa Catarina, em relação ao respetivo serviço e aos trabalhadores a ele afetos
+summary: Subdelegação de competências na coordenadora da Unidade de Gestão de Recursos Humanos, Dr.ª [nome], em relação ao
+  respetivo serviço e aos trabalhadores a ele afetos
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 608/2023
 
-1 - Nos termos e ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, e no uso da faculdade conferida pelo n.º 2 do artigo 6.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com as alterações em vigor, os membros do Conselho Diretivo da Administração Regional de Saúde do Algarve, I. P., o seu Presidente, Dr. Paulo José Dias Morgado, e a sua Vogal, Mestre Josélia Maria Gomes Mestre Gonçalves, deliberam, em reunião datada de 19.04.2023, subdelegar na Coordenadora da Unidade de Gestão de Recursos Humanos, Dra. Cláudia Alexandra Durão Vaz de Sousa Catarina (cargo de direção intermédia de 2.º grau), as seguintes competências em relação ao respetivo serviço e aos trabalhadores a ele afetos:
+1 - Nos termos e ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, e no uso da faculdade conferida pelo n.º 2 do artigo 6.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com as alterações em vigor, os membros do Conselho Diretivo da Administração Regional de Saúde do Algarve, I. P., o seu Presidente, Dr. [nome], e a sua Vogal, Mestre [nome], deliberam, em reunião datada de 19.04.2023, subdelegar na Coordenadora da Unidade de Gestão de Recursos Humanos, Dra. [nome] (cargo de direção intermédia de 2.º grau), as seguintes competências em relação ao respetivo serviço e aos trabalhadores a ele afetos:
 
 1.1 - Visar as folhas de assiduidade e os boletins itinerários;
 

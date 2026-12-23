@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1620/2010
 
-Para os devidos efeitos se declara que o termo do período experimental de Paulo Jorge Alberto Afonso, publicado no Diário da República, 2.ª série, n.º 148, de 2 de Agosto de 2010, pelo despacho n.º 12 447/2010, saiu com a seguinte incorrecção, que assim se rectifica:
+Para os devidos efeitos se declara que o termo do período experimental de [nome], publicado no Diário da República, 2.ª série, n.º 148, de 2 de Agosto de 2010, pelo despacho n.º 12 447/2010, saiu com a seguinte incorrecção, que assim se rectifica:
 
 Onde se lê «do Licenciado» deve ler-se «do Mestre».
 

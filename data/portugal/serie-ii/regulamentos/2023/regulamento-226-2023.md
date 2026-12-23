@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -282,7 +284,7 @@ Apartado 457
 
 6200-151 Covilhã
 
-Fax: 275 330 622
+Fax: [número]
 
 E-mail: associativismo@cm-covilha.pt; desporto@cm-covilha.pt
 

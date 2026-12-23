@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ Deliberação n.º 2189/2005 - AP. - Por deliberação do conselho de administra
 
 Sede da SRS Bragança:
 
-Sónia Cristina Bártolo Ruivo, técnica superior de 2.ª classe - início a 10 de Fevereiro de 2005.
+[nome], técnica superior de 2.ª classe - início a 10 de Fevereiro de 2005.
 
-Sofia da Glória Morais Paula, técnica superior de 2.ª classe - início a 21 de Fevereiro de 2005.
+[nome], técnica superior de 2.ª classe - início a 21 de Fevereiro de 2005.
 
 Centro de Saúde de Mogadouro:
 
-Ana Maria Ferreira Camisa, TDT, técnica de saúde ambiental - início a 19 de Janeiro de 2005.
+[nome], TDT, técnica de saúde ambiental - início a 19 de Janeiro de 2005.
 
 Centro de Saúde de Vimioso:
 
-Márcia Alexandra da Silva Marques, TDT, técnica de saúde ambiental - início a 19 de Janeiro de 2005.
+[nome], TDT, técnica de saúde ambiental - início a 19 de Janeiro de 2005.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

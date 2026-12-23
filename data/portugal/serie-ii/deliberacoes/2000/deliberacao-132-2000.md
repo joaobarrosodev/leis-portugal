@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 132/2000. - Por deliberação do conselho directivo do Centro Regional de Segurança Social do Alentejo de 5 de Dezembro de 1999:
 
-Isabel Maria Ricardo Fêo e Torres Martins Transmontano e Cláudia Sofia Barros Mirante Pedroso Hernandez, educadoras de infância a exercer funções em regime de contrato a termo certo - renovados os contratos por um ano, com efeitos a partir de 9 de Dezembro de 1999. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], educadoras de infância a exercer funções em regime de contrato a termo certo - renovados os contratos por um ano, com efeitos a partir de 9 de Dezembro de 1999. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 26 de Janeiro de 2000. - O Presidente do Conselho Directivo, Carlos Barbas.

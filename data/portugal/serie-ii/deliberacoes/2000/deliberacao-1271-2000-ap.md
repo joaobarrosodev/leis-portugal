@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 1271/2000 - AP. - Autorizadas as nomeações dos seguintes adjuntos do enfermeiro-director, com efeitos à data da deliberação (29 de Março de 2000):
 
-Enfermeira Lurdes Albino Mendes Bento Loreto, enfermeira-supervisora.
+Enfermeira [nome], enfermeira-supervisora.
 
-Enfermeiro José Loreto da Costa, enfermeiro-chefe.
+Enfermeiro [nome], enfermeiro-chefe.
 
-Enfermeiro Luís Jesus Coquim, enfermeiro-chefe.
+Enfermeiro [nome], enfermeiro-chefe.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

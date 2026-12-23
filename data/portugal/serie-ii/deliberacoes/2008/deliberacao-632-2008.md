@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1744816:por
 title: Deliberação n.º 632/2008
 short_title: null
-summary: Nomeação de João Lourenco Fernandes da Costa como chefe de serviço de otorrinolaringologia
+summary: Nomeação de [nome] como chefe de serviço de otorrinolaringologia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,11 +84,11 @@ validation:
 
 # Deliberação n.º 632/2008
 
-Nomeação de João Lourenço Fernandes da Costa como Chefe de Serviço de Otorrinolaringologia
+Nomeação de [nome] como Chefe de Serviço de Otorrinolaringologia
 
 Por deliberação do Conselho de Administração, de 06/02/2008:
 
-João Lourenço Fernandes da Costa, nomeado com a categoria de Chefe de Serviço de Otorrinolaringologia, da carreira médica hospitalar, do ex-quadro de pessoal deste Hospital, mediante prévia aprovação em concurso, ficando exonerado do lugar que ocupava anteriormente.
+[nome], nomeado com a categoria de Chefe de Serviço de Otorrinolaringologia, da carreira médica hospitalar, do ex-quadro de pessoal deste Hospital, mediante prévia aprovação em concurso, ficando exonerado do lugar que ocupava anteriormente.
 
 A nomeação é definitiva e feita de acordo com a alínea c) do n.º 1, artigo 23º e artigos 30º e 31º. do Dec.-Lei n.º 73/90, de 6 de Março.
 

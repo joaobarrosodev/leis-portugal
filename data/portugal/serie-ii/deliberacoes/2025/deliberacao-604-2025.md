@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:916178250:por
 title: Deliberação n.º 604/2025
 short_title: null
-summary: Delibera expressar louvor à técnica superior Maria Cristina Belo Silva.
+summary: Delibera expressar louvor à técnica superior [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 604/2025
 
-Considerando ter cessado funções no Instituto da Mobilidade e dos Transportes, I. P. (IMT, I. P.), por aposentação, o Conselho Diretivo do IMT, I. P., em reunião de 9 de abril de 2025, deliberou expressar público louvor à técnica superior Maria Cristina Belo Silva, pelo empenho e compromisso pessoal com o serviço, com respeito pelos valores e princípios éticos do serviço público com que desempenhou as suas funções, na sua longa carreira de mais de 36 anos ao serviço do IMT, I. P. e das entidades que lhe deram origem, com especialização na área do transporte público de passageiros, onde desempenhou funções de elevada complexidade, designadamente:
+Considerando ter cessado funções no Instituto da Mobilidade e dos Transportes, I. P. (IMT, I. P.), por aposentação, o Conselho Diretivo do IMT, I. P., em reunião de 9 de abril de 2025, deliberou expressar público louvor à técnica superior [nome], pelo empenho e compromisso pessoal com o serviço, com respeito pelos valores e princípios éticos do serviço público com que desempenhou as suas funções, na sua longa carreira de mais de 36 anos ao serviço do IMT, I. P. e das entidades que lhe deram origem, com especialização na área do transporte público de passageiros, onde desempenhou funções de elevada complexidade, designadamente:
 
 Acompanhamento e operacionalização de cálculos mensais para apresentação de propostas de pagamento aos operadores dos títulos de transporte: Passes 4_18. Sub_23, Social +, Passe Gratuito para Jovens Estudantes, Passe Gratuito Jovem, Passe Antigo Combatente e Circula PT;
 

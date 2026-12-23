@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 326/2006 - AP. - Por deliberação do conselho de administração do Centro Hospitalar de Vila Nova de Gaia de 14 de Fevereiro de 2006:
 
-Alexandre Correia Costa e Manuel Eduardo Vasconcelos Araújo - nomeados assistentes de cirurgia geral, em regime de trabalho de dedicação exclusiva, com efeitos a 14 de Fevereiro de 2006. (Não carecem de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeados assistentes de cirurgia geral, em regime de trabalho de dedicação exclusiva, com efeitos a 14 de Fevereiro de 2006. (Não carecem de fiscalização prévia do Tribunal de Contas.)
 
 21 de Fevereiro de 2006. - O Chefe de Repartição, por competência subdelegada, Domingos Moreira Lopes.

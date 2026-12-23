@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1386019:por
 title: Declaração de Rectificação n.º 2350/2009
 short_title: null
-summary: Rectifica a deliberação (extracto) n.º 2619/2009, referente a celebração de contrato em funções públicas com Margarida
-  Apetato e Maria de Lurdes Lobo
+summary: Rectifica a deliberação (extracto) n.º 2619/2009, referente a celebração de contrato em funções públicas com [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +96,11 @@ Por ter saído com inexactidão a publicação inserta no Diário da República,
 
 Onde se lê:
 
-"Em 02/09/2009, o Conselho de Administração do Centro Hospitalar de Lisboa Central, E. P. E. deliberou, na sequência de concurso interno condicionado, celebrar contrato de trabalho em funções públicas, por tempo indeterminado, com as Dr.as Maria Margarida Jardim Lopes Ferreira Apetato e Maria de Lurdes Leite Taveira Lobo, como Assistentes Graduadas Sénior de Dermatologia, da carreira médica hospitalar, ao abrigo do disposto na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro e na [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, com efeitos reportados a 18 de Maio de 2009."
+"Em 02/09/2009, o Conselho de Administração do Centro Hospitalar de Lisboa Central, E. P. E. deliberou, na sequência de concurso interno condicionado, celebrar contrato de trabalho em funções públicas, por tempo indeterminado, com as Dr.as [nome], como Assistentes Graduadas Sénior de Dermatologia, da carreira médica hospitalar, ao abrigo do disposto na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro e na [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, com efeitos reportados a 18 de Maio de 2009."
 
 Deve ler-se:
 
-"Em 02/09/2009, o Conselho de Administração do Centro Hospitalar de Lisboa Central, E. P. E. deliberou, na sequência de concurso interno condicionado, celebrar contrato de trabalho em funções públicas, por tempo indeterminado, com as Dr.as Maria Margarida Jardim Lopes Ferreira Apetato e Maria de Lurdes Leite Taveira Lobo, como Assistentes Graduadas Sénior de Dermatologia, da carreira médica hospitalar, ao abrigo do disposto na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro e na [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro."
+"Em 02/09/2009, o Conselho de Administração do Centro Hospitalar de Lisboa Central, E. P. E. deliberou, na sequência de concurso interno condicionado, celebrar contrato de trabalho em funções públicas, por tempo indeterminado, com as Dr.as [nome], como Assistentes Graduadas Sénior de Dermatologia, da carreira médica hospitalar, ao abrigo do disposto na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro e na [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro."
 
 16 de Setembro de 2009. - A Directora da Área Administrativa de Recursos Humanos, M. Teresa Alvim.
 

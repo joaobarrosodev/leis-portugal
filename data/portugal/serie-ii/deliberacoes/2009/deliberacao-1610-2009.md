@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1181560:por
 title: Deliberação n.º 1610/2009
 short_title: null
-summary: Notificação do assistente operacional Marçal Fernandes Lago na sequência do processo disciplinar n.º 03/2009
+summary: Notificação do assistente operacional [nome] na sequência do processo disciplinar n.º 03/2009
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Deliberação n.º 1610/2009
 
-Notificação do assistente operacional Marçal Fernandes Lago na sequência do processo disciplinar n.º 03/2009, mandado instaurar pelo conselho de administração, deste Cento Hospitalar, em 9 de Abril de 2009:
+Notificação do assistente operacional [nome] na sequência do processo disciplinar n.º 03/2009, mandado instaurar pelo conselho de administração, deste Cento Hospitalar, em 9 de Abril de 2009:
 
-Nos termos do n.º 2, do artigo 49.º do Estatuto Disciplinar dos trabalhadores que exercem funções públicas, aprovado pela [Lei n.º 58/2008](https://diariodarepublica.pt/dr/detalhe/lei/58-2008-454014), de 9 de Setembro, notifica-se o Assistente Operacional do Centro Hospitalar do Alto Ave, EPE, Marçal Fernandes Lago, para apresentar a sua defesa, em procedimento disciplinar que se encontra pendente, no prazo de 30 dias contados a partir da data da presente publicação.
+Nos termos do n.º 2, do artigo 49.º do Estatuto Disciplinar dos trabalhadores que exercem funções públicas, aprovado pela [Lei n.º 58/2008](https://diariodarepublica.pt/dr/detalhe/lei/58-2008-454014), de 9 de Setembro, notifica-se o Assistente Operacional do Centro Hospitalar do Alto Ave, EPE, [nome], para apresentar a sua defesa, em procedimento disciplinar que se encontra pendente, no prazo de 30 dias contados a partir da data da presente publicação.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

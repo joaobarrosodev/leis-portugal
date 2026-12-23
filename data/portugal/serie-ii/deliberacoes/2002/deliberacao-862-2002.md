@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,18 +90,18 @@ validation:
 
 Deliberação n.º 862/2002. - Por despacho da administradora-delegada do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 24 de Abril de 2001, em conformidade com o disposto na alínea b) do n.º 1 do artigo 44.º, secção VI, do Código do Procedimento Administrativo, [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, é alterado o júri do concurso externo geral de ingresso para preenchimento de 17 lugares da categoria de assistente administrativo, da carreira de pessoal administrativo, aberto pelo aviso n.º 1627/2001 (2.ª série), publicado no Diário da República, 2.ª série, n.º 24, de 29 de Janeiro de 2001, e sua rectificação n.º 470/2001, publicada no Diário da República, 2.ª série, n.º 44, de 21 de Fevereiro de 2001, o qual passa a ter a seguinte constituição:
 
-Presidente - Dr. João Manuel Aguiar Coelho, administrador hospitalar no IPO Porto.
+Presidente - Dr. [nome], administrador hospitalar no IPO Porto.
 
 Vogais efectivos:
 
-Alice Rosa Santos Oliveira Araújo, chefe de repartição no IPO Porto.
+[nome], chefe de repartição no IPO Porto.
 
-Martiniano Rodrigues Fonte, chefe de secção no IPO Porto.
+[nome], chefe de secção no IPO Porto.
 
 Vogais suplentes:
 
-Gravelina Maria Calçada Oliveira Lourenço, chefe de secção no IPO Porto.
+[nome], chefe de secção no IPO Porto.
 
-Manuel Luís Mota Teixeira, chefe de secção no IPO Porto.
+[nome], chefe de secção no IPO Porto.
 
-29 de Abril de 2002. - O Administrador Hospitalar, J. M. Aguiar Coelho.
+29 de Abril de 2002. - O Administrador Hospitalar, [nome].

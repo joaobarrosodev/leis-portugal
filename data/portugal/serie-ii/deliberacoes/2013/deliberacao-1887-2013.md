@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1250763:por
 title: Deliberação n.º 1887/2013
 short_title: null
-summary: Autoriza a licença sem vencimento à técnica superior Marta Luísa Santos Mendes
+summary: Autoriza a licença sem vencimento à técnica superior [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1887/2013
 
-Por deliberação de 30 de setembro de 2013, do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., foi autorizada a passagem à situação de licença sem vencimento pelo período de 11 meses, ao abrigo do n.º 1 do artigo 234.º, do regime do contrato em funções públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, à técnica superior Marta Luísa Santos Mendes, em exercício de funções no Agrupamento de Centros de Saúde de Tâmega III - Vale do Sousa Norte, com efeitos a 1 de outubro de 2013.
+Por deliberação de 30 de setembro de 2013, do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., foi autorizada a passagem à situação de licença sem vencimento pelo período de 11 meses, ao abrigo do n.º 1 do artigo 234.º, do regime do contrato em funções públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, à técnica superior [nome], em exercício de funções no Agrupamento de Centros de Saúde de Tâmega III - Vale do Sousa Norte, com efeitos a 1 de outubro de 2013.
 
 07-10-2013. - O Vogal do Conselho Diretivo, Ponciano Manuel Castanheira de Oliveira.
 

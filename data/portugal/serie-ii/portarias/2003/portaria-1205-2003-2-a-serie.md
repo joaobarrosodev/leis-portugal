@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,12 +114,12 @@ Quadro de oficiais TMMEL:
 
 Tenente-coronel:
 
-MAJ TMMEL 036505-L, Joaquim José da Silva Ferreira, COFA.
+MAJ TMMEL [número], [nome], COFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TMMEL 018012-C, José Claudino Domingues, verificada em 5 de Agosto de 2003.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TMMEL [número], [nome], verificada em 5 de Agosto de 2003.
 
 Conta a antiguidade e os efeitos administrativos desde 5 de Agosto de 2003.
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-6 de Agosto de 2003. - O Chefe do Estado-Maior da Força Aérea, em exercício de funções, José Francisco Fernandes Nico, TGEN/PILAV.
+6 de Agosto de 2003. - O Chefe do Estado-Maior da Força Aérea, em exercício de funções, [nome], TGEN/PILAV.

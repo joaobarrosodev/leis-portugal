@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1465/2003 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 1 de Outubro de 2003:
 
-Cátia Susana Meirinhos Aparício - autorizada a celebração do contrato de trabalho a termo certo, como enfermeira, para o Centro de Saúde de Mangualde, pelo período de três meses, renovável por um único e igual período, a partir de 6 de Outubro de 2003.
+[nome] - autorizada a celebração do contrato de trabalho a termo certo, como enfermeira, para o Centro de Saúde de Mangualde, pelo período de três meses, renovável por um único e igual período, a partir de 6 de Outubro de 2003.
 
 15 de Outubro de 2003. - O Coordenador, José Manuel Henriques Mota de Faria.

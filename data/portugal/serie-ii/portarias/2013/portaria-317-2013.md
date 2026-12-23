@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), e de harmonia com a alínea a) do n.º 1 do artigo 296.º e alínea a) do artigo 304.º ambos do mesmo estatuto, ingressar na categoria de oficiais, no posto de aspirante a oficial, os seguintes cadetes da classe de Técnicos Navais em Regime de Contrato:
 
-9100313 Inês Alexandra Fernandes Vieira
+[número] [nome]
 
-9101013 David Miguel Dias Gonçalves
+[número] [nome]
 
 Que concluíram com aproveitamento o Curso de Formação Básica de Oficiais, em 22 de abril de 2013, data a partir da qual lhes conta a respetiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
-Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9106210 subtenente da classe de Técnicos Navais em Regime de Contrato Luís Miguel Serralha Pita.
+Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] subtenente da classe de Técnicos Navais em Regime de Contrato [nome].
 
 21 de maio de 2013. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

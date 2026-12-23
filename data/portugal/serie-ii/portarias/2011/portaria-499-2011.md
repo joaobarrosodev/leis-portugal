@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2223949:por
 title: Portaria n.º 499/2011
 short_title: null
-summary: Concessão da medalha da defesa nacional de 2.ª classe ao capitão-tenente Hélder João Craveiro Dias
+summary: Concessão da medalha da defesa nacional de 2.ª classe ao capitão-tenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 499/2011
 
-Louvo o capitão-tenente NII 21289, EN-MEC Hélder João Craveiro Dias pelas excepcionais qualidades técnico-profissionais e virtudes militares evidenciadas no desempenho das suas funções na Delegação da Missão da Construção dos Submarinos em Kiel, na Alemanha, ao longo dos últimos dois anos.
+Louvo o capitão-tenente NII [número], EN-MEC [nome] pelas excepcionais qualidades técnico-profissionais e virtudes militares evidenciadas no desempenho das suas funções na Delegação da Missão da Construção dos Submarinos em Kiel, na Alemanha, ao longo dos últimos dois anos.
 
-Ao longo da sua comissão de serviço além fronteiras, o engenheiro Craveiro Dias exerceu a função de oficial responsável pelo sistema de controlo da plataforma (EMCS) e adjunto para a área de mecânica com dedicação e espírito empreendedor, fazendo uso dos seus conhecimentos técnicos e experiência submarinista.
+Ao longo da sua comissão de serviço além fronteiras, o engenheiro [nome] exerceu a função de oficial responsável pelo sistema de controlo da plataforma (EMCS) e adjunto para a área de mecânica com dedicação e espírito empreendedor, fazendo uso dos seus conhecimentos técnicos e experiência submarinista.
 
 No período em apreço, demonstrou uma atitude permanente de rigor técnico nos trabalhos que executou, permitindo que se conseguissem atingir significativas melhorias no sistema de comando e controlo da plataforma, coadjuvou de forma exemplar e versátil o responsável pela área da mecânica na realização de acções de inspecção e testes e contribuiu, ainda, de forma expressiva, na busca de soluções para o futuro apoio logístico aos novos submarinos da classe «Tridente».
 
-Pelas exemplares qualidades de competência, dedicação e entusiasmo, o capitão-tenente EN-MEC Hélder João Craveiro Dias tornou-se credor do reconhecimento público, exercendo com notabilidade as suas funções, o que em muito contribuiu para a eficiência, prestígio e cumprimento da missão da Delegação da Missão da Construção dos Submarinos, da Marinha e do Ministério da Defesa Nacional.
+Pelas exemplares qualidades de competência, dedicação e entusiasmo, o capitão-tenente EN-MEC [nome] tornou-se credor do reconhecimento público, exercendo com notabilidade as suas funções, o que em muito contribuiu para a eficiência, prestígio e cumprimento da missão da Delegação da Missão da Construção dos Submarinos, da Marinha e do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto nos artigos 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea b) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 2.ª classe ao capitão-tenente EN-MEC Hélder João Craveiro Dias.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto nos artigos 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea b) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 2.ª classe ao capitão-tenente EN-MEC [nome].
 
 21 de Março de 2011. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

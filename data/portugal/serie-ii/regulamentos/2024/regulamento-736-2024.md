@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -476,7 +478,7 @@ QUADRO N.º 7
 |  | Empresas, Direitos Humanos e Sustentabilidade/Business, Human Rights and Sustainability | DIE | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 |  | Estudos Interdisciplinares/Interdisciplinary Studies | DIE | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 |  | Inglês Jurídico/Legal English | DIE | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
-|  | Justiça de Transição/Transitional Justice | DIE | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
+|  | Justiça de Transição/[nome] | DIE | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 |  | Moot Courts | DIE | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 |  | Organização judiciária da União Europeia/Judicial Organization of the European Union | DIE | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 |  | Sistemas Internacionais de Proteção dos Direitos Humanos/Human Rights International Protection Systems | DIE | 1.º | Semestral | 168,0 | 0,0 | 36,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 36,0 | 6,0 |  |
@@ -514,7 +516,7 @@ QUADRO N.º 9
 |  | Direito da Concorrência/Competition Law | DP | 1.º | Semestral | 168,0 | 0,0 | 36,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 36,0 | 6,0 |  |
 |  | Direito da Energia/Energy Law | DP | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 |  | Direito da Proteção e Gestão de Dados/Data Protection and Management Law | DP | 1.º | Semestral | 168,0 | 0,0 | 36,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 36,0 | 6,0 |  |
-|  | Fundamentos Constitucionais da Atividade Administrativa/Constitutional Foundations of Administrative Activity | DP | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
+|  | Fundamentos Constitucionais da Atividade Administrativa/[nome] of Administrative Activity | DP | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 |  | Constituição Económica e Direitos Fundamentais/Economic Constitution and Fundamental Rights | DP | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 |  | Análise Económica do Direito Público/Law & Economics of Public Law | DP | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 |  | Regulação e Supervisão dos Mercados Financeiros/Regulation and Supervision of Financial Markets | DP | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
@@ -523,7 +525,7 @@ QUADRO N.º 9
 |  | Direito e Políticas Públicas/Law and Public Policies | DP | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 |  | Regulação e Riscos Ambientais/Regulation and Environmental Risks | DP | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 |  | Auxílios de Estado, Subvenções e Fundos Estruturais/State Aid, Grants and Structural Funds | DP | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
-|  | Direito das Contraordenações/Administrative Offences Law | DP | 1.º | Semestral | 168,0 | 0,0 | 36,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 36,0 | 6,0 |  |
+|  | Direito das Contraordenações/[nome] | DP | 1.º | Semestral | 168,0 | 0,0 | 36,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 36,0 | 6,0 |  |
 |  | Tecnologias Emergentes: Governação e Regulação/Emerging Technologies: Governance and Regulation | DP | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 |  | Ética e Regulação da Inteligência Artificial/Ethics and Regulation of Artificial Intelligence | DP | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 |  | Direito da Comunicação Social/Media Law | DP | 1.º | Semestral | 168,0 | 0,0 | 36,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 36,0 | 6,0 |  |
@@ -571,7 +573,7 @@ QUADRO N.º 11
 |  | Inglês Jurídico/Legal English | DET | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 |  | Direito das Marcas e Patentes/Patent and Trademark Law | DET | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 |  | Programação/Programming | DET | 1.º | Semestral | 168,0 | 0,0 | 36,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 36,0 | 6,0 |  |
-|  | Resolução Alternativa de Litígios/Alternative Dispute Resolution | DET | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
+|  | Resolução Alternativa de Litígios/[nome] | DET | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 |  | Startup Life Cycle | DET | 1.º | Semestral | 168,0 | 0,0 | 36,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 36,0 | 6,0 |  |
 |  | Tecnologias Emergentes: Governação e Regulação/Emerging Technologies: Governance and Regulation | DET | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 |  | Direito das Plataformas Digitais/Law of Online Platforms | DET | 1.º | Semestral | 168,0 | 0,0 | 36,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 36,0 | 6,0 |  |
@@ -637,7 +639,7 @@ QUADRO N.º 13
 |  | Ética e Regulação da Inteligência Artificial/Ethics and Regulation of Artificial Intelligence | DSI | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 |  | Insolvência/Insolvency | DSI | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 |  | Medicina Legal/Forensic Medicine | DSI | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
-|  | Resolução Alternativa de Litígios/Alternative Dispute Resolution | DSI | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
+|  | Resolução Alternativa de Litígios/[nome] | DSI | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 |  | Tecnologias Emergentes: Governação e Regulação/Emerging Technologies: Governance and Regulation | DSI | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 |  | Três formas de injustiça: novo trabalho em filosofia jurídica e política/Threee forms of injustice: new work in legal and political philosophy | DSI | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 | Opção 2 (livre) | OpLivre - Pode ser escolhida de qualquer área do Mestrado em Direito ou de qualquer mestrado da FDUNL | OL | 1.º | Semestral | 616,0 | 0,0 | 132,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 132,0 | 22,0 |  |
@@ -677,7 +679,7 @@ QUADRO N.º 15
 |  | Direito do Consumo/Consumer Law | DPR | 1.º | Semestral | 168 | 0 | 36 | 0 | 0 | 0 | 0 | 0 | 0 | 36 | 6 |  |
 |  | Direito do Desporto/Sports Law | DPR | 1.º | Semestral | 112 | 0 | 24 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 4 |  |
 |  | Direito do Trabalho Especial/Special Labour Law | DPR | 1.º | Semestral | 168 | 0 | 36 | 0 | 0 | 0 | 0 | 0 | 0 | 36 | 6 |  |
-|  | Direito do Urbanismo/Urban Planning Law | DPR | 1.º | Semestral | 168 | 0 | 36 | 0 | 0 | 0 | 0 | 0 | 0 | 36 | 6 |  |
+|  | Direito do Urbanismo/[nome] | DPR | 1.º | Semestral | 168 | 0 | 36 | 0 | 0 | 0 | 0 | 0 | 0 | 36 | 6 |  |
 |  | Direito dos Instrumentos Financeiros/Financial Instruments Law | DPR | 1.º | Semestral | 112 | 0 | 24 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 4 |  |
 |  | Direito dos Seguros/Insurance Law | DPR | 1.º | Semestral | 112 | 0 | 24 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 4 |  |
 |  | Direito Europeu do Trabalho/European Labour Law | DPR | 1.º | Semestral | 168 | 0 | 36 | 0 | 0 | 0 | 0 | 0 | 0 | 36 | 6 |  |
@@ -686,7 +688,7 @@ QUADRO N.º 15
 |  | Insolvência/Insolvency | DPR | 1.º | Semestral | 112 | 0 | 24 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 4 |  |
 |  | Direito das Marcas e Patentes/Patent and Trademark Law | DPR | 1.º | Semestral | 112,0 | 0,0 | 24,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 24,0 | 4,0 |  |
 |  | Processos Civis Especiais/Special Civil Procedures | DPR | 1.º | Semestral | 168 | 0 | 36 | 0 | 0 | 0 | 0 | 0 | 0 | 36 | 6 |  |
-|  | Resolução Alternativa de Litígios/Alternative Dispute Resolution | DPR | 1.º | Semestral | 112 | 0 | 24 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 4 |  |
+|  | Resolução Alternativa de Litígios/[nome] | DPR | 1.º | Semestral | 112 | 0 | 24 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 4 |  |
 | Opção 2 (livre) | OpLivre - Pode ser escolhida de qualquer área do Mestrado em Direito ou de qualquer mestrado da FDUNL | OL | 1.º | Semestral | 616 | 0 | 132 | 0 | 0 | 0 | 0 | 0 | 0 | 132 | 22 |  |
 
 317777836

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ validation:
 
 # Edital n.º 628/2005 (2.ª série) - AP
 
-Edital n.º 628/2005 (2.ª série) - AP. - Dr. Jorge Agostinho Borges Machado, vice-presidente da Câmara Municipal de Cabeceiras de Basto, torna público que a Assembleia Municipal, em sua sessão de 15 de Setembro de 2005, e sob proposta da Câmara Municipal aprovada em sua reunião de 8 de Setembro de 2005, deliberou aprovar as alterações ao Regulamento Municipal do Licenciamento e Exercício das Actividades de Guarda-Nocturno, Venda Ambulante de Lotarias, Arrumador de Automóveis, Realização de Acampamentos Ocasionais, Exploração de Máquinas Automáticas, Mecânicas, Eléctricas e Electrónicas de Diversão, Realização de Espectáculos Desportivos e de Divertimentos Públicos nas Vias, Jardins e Demais Lugares Públicos ao Ar Livre, Venda de Bilhetes para Espectáculos ou Divertimentos Públicos em Agências ou Postos de Venda, Realização de Fogueiras e Queimadas e Realização de Leilões, que se publica em anexo.
+Edital n.º 628/2005 (2.ª série) - AP. - Dr. Jorge Agostinho Borges Machado, vice-presidente da Câmara Municipal de Cabeceiras de Basto, torna público que a Assembleia Municipal, em sua sessão de 15 de Setembro de 2005, e sob proposta da Câmara Municipal aprovada em sua reunião de 8 de Setembro de 2005, deliberou aprovar as alterações ao Regulamento Municipal do Licenciamento e Exercício das Actividades de Guarda-Nocturno, Venda Ambulante de Lotarias, Arrumador de Automóveis, Realização de Acampamentos Ocasionais, Exploração de Máquinas Automáticas, Mecânicas, [nome], Realização de Espectáculos Desportivos e de Divertimentos Públicos nas Vias, Jardins e Demais Lugares Públicos ao Ar Livre, Venda de Bilhetes para Espectáculos ou Divertimentos Públicos em Agências ou Postos de Venda, Realização de Fogueiras e Queimadas e Realização de Leilões, que se publica em anexo.
 
 As alterações ao referido Regulamento entram em vigor no dia imediato ao da sua publicação no Diário da República.
 
@@ -135,7 +137,7 @@ Para constar e devidos efeitos se lavrou o presente edital e outros de igual teo
 
 25 de Outubro de 2005. - O Vice-Presidente da Câmara, Jorge Agostinho Borges Machado.
 
-Regulamento Municipal do Licenciamento e Exercício das Actividades de Guarda-Nocturno, Venda Ambulante de Lotarias, Arrumador de Automóveis, Realização de Acampamentos Ocasionais, Exploração de Máquinas Automáticas, Mecânicas, Eléctricas e Electrónicas de Diversão, Realização de Espectáculos Desportivos e de Divertimentos Públicos nas Vias, Jardins e Demais Lugares Públicos ao Ar Livre, Venda de Bilhetes para Espectáculos ou Divertimentos Públicos em Agências ou Postos de Venda, Realização de Fogueiras e Queimadas e Realização de Leilões.
+Regulamento Municipal do Licenciamento e Exercício das Actividades de Guarda-Nocturno, Venda Ambulante de Lotarias, Arrumador de Automóveis, Realização de Acampamentos Ocasionais, Exploração de Máquinas Automáticas, Mecânicas, [nome], Realização de Espectáculos Desportivos e de Divertimentos Públicos nas Vias, Jardins e Demais Lugares Públicos ao Ar Livre, Venda de Bilhetes para Espectáculos ou Divertimentos Públicos em Agências ou Postos de Venda, Realização de Fogueiras e Queimadas e Realização de Leilões.
 
 Preâmbulo
 
@@ -147,7 +149,7 @@ O artigo 53.º deste último diploma preceitua que o exercício das actividades 
 
 Pretende-se, pois, com o presente Regulamento, estabelecer as condições do exercício de tais actividades, cumprindo-se o desiderato legal.
 
-Assim, nos termos do disposto nos artigos 112.º, n.º 8, e 241.º da Constituição da República Portuguesa, do preceituado na alínea a) do n.º 2 do artigo 53.º e na alínea a) do n.º 6 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, do referido no [Decreto-Lei n.º 264/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2002-448163), de 25 de Novembro, e nos artigos 1.º, 9.º, 17.º e 53.º do [Decreto-Lei n.º 310/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2002-405693), de 18 de Dezembro, a Assembleia Municipal de Cabeceiras de Basto, sob proposta da Câmara Municipal, aprova o seguinte Regulamento Municipal do Licenciamento e Exercício das Actividades de Guarda-Nocturno, Venda Ambulante de Lotarias, Arrumador de Automóveis, Realização de Acampamentos Ocasionais, Exploração de Máquinas Automáticas, Mecânicas, Eléctricas e Electrónicas de Diversão, Realização de Espectáculos Desportivos e de Divertimentos Públicos nas Vias, Jardins e Demais Lugares Públicos ao Ar Livre, Venda de Bilhetes para Espectáculos ou Divertimentos Públicos em Agências ou Postos de Venda, Realização de Fogueiras e Queimadas e Realização de Leilões:
+Assim, nos termos do disposto nos artigos 112.º, n.º 8, e 241.º da Constituição da República Portuguesa, do preceituado na alínea a) do n.º 2 do artigo 53.º e na alínea a) do n.º 6 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, do referido no [Decreto-Lei n.º 264/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2002-448163), de 25 de Novembro, e nos artigos 1.º, 9.º, 17.º e 53.º do [Decreto-Lei n.º 310/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2002-405693), de 18 de Dezembro, a Assembleia Municipal de Cabeceiras de Basto, sob proposta da Câmara Municipal, aprova o seguinte Regulamento Municipal do Licenciamento e Exercício das Actividades de Guarda-Nocturno, Venda Ambulante de Lotarias, Arrumador de Automóveis, Realização de Acampamentos Ocasionais, Exploração de Máquinas Automáticas, Mecânicas, [nome], Realização de Espectáculos Desportivos e de Divertimentos Públicos nas Vias, Jardins e Demais Lugares Públicos ao Ar Livre, Venda de Bilhetes para Espectáculos ou Divertimentos Públicos em Agências ou Postos de Venda, Realização de Fogueiras e Queimadas e Realização de Leilões:
 
 ### CAPÍTULO I — Disposições gerais
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1111/2004 - AP. - Por deliberação de 29 de Março de 2004 do conselho de administração do Hospital do Conde do Bracial:
 
-Mário Matias Balbino Fragoso, auxiliar de apoio e vigilância, 2.º escalão, na situação de licença de longa duração desde 10 de Setembro de 2001 - autorizado o regresso para o lugar do quadro do Hospital do Conde do Bracial, com efeitos a partir de 3 de Maio de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de apoio e vigilância, 2.º escalão, na situação de licença de longa duração desde 10 de Setembro de 2001 - autorizado o regresso para o lugar do quadro do Hospital do Conde do Bracial, com efeitos a partir de 3 de Maio de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 12 de Maio de 2004. - O Presidente do Conselho de Administração, Luís Duarte.

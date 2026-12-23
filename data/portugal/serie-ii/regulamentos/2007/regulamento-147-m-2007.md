@@ -1,7 +1,7 @@
 ---
 schema_version: '1.0'
 id: pt:dre:1861863:por
-title: Regulamento n.º 147-M/2007
+title: Regulamento n.º 147-M/[número]
 short_title: null
 summary: Projecto de Regulamento de Alienação do Direito de Superfície sobre Imóveis para Construção e Instalação de (a definir)
 jurisdiction: portugal
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
   errors: []
 ---
 
-# Regulamento n.º 147-M/2007
+# Regulamento n.º 147-M/[número]
 
 Nos termos do artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, submete-se a apreciação pública, pelo período de 30 dias, o projecto de Regulamento de Alienação do Direito de Superfície sobre Imóveis para Construção e Instalação de (a definir), aprovado pela Câmara Municipal na sua reunião ordinária de 30 de Maio de 2007, conforme consta do edital n.º 224/2007, afixado nos Paços do Município em 31 de Maio de 2007.
 

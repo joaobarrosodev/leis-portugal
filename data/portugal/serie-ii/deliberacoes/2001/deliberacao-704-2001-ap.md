@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 704/2001 - AP. - Por deliberação de 8 de Fevereiro de 2001 do conselho de administração:
 
-Dr. Miguel Afonso Almeida Pinto Bilhoto, interno complementar de cirurgia geral do 1.º ano - autorizada a interrupção do internato complementar a partir de 14 de Fevereiro de 2001, por um período de dois anos.
+Dr. [nome], interno complementar de cirurgia geral do 1.º ano - autorizada a interrupção do internato complementar a partir de 14 de Fevereiro de 2001, por um período de dois anos.
 
 6 de Março de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, por urgente conveniência de serviço, a licenciada Maria Lídia Ferreira Sequeira gestora de eixo prioritário da Intervenção Operacional da Ciência, Tecnologia e Inovação.
+1 - Nomear, por urgente conveniência de serviço, a licenciada [nome] gestora de eixo prioritário da Intervenção Operacional da Ciência, Tecnologia e Inovação.
 
 2 - À gestora referida no número anterior compete prestar ao gestor da Intervenção Operacional da Ciência, Tecnologia e Inovação todo o apoio que lhe for solicitado no âmbito do exercício das competências que a este cabem.
 

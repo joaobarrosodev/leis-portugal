@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,27 +125,27 @@ b) Elaboração de propostas fundamentadas sobre eventuais alterações ao model
 
 2 - O grupo de trabalho tem a seguinte composição:
 
-a) João Augusto Castel-Branco Goulão, Coordenador Nacional para os Problemas da Droga, da Toxicodependência e do Uso Nocivo do Álcool, que coordena;
+a) [nome], Coordenador Nacional para os Problemas da Droga, da Toxicodependência e do Uso Nocivo do Álcool, que coordena;
 
 b) Francisco Moura George, Diretor-Geral da Saúde, que substitui o Coordenador nas suas faltas e impedimentos;
 
 c) Marta Alexandra Fartura Braga Temido de Almeida Simões, Presidente do Conselho Diretivo da Administração Central do Sistema de Saúde, I. P.;
 
-d) Manuel Ribeiro Cardoso, Subdiretor-Geral do SICAD;
+d) [nome], Subdiretor-Geral do SICAD;
 
 e) António Alfredo de Sá Leuschner Fernandes, Presidente do Conselho Nacional da Saúde Mental;
 
 f) Os Presidentes dos Conselhos Diretivos das Administrações Regionais do Norte (ARS-Norte), do Centro (ARS-Centro), de Saúde de Lisboa e Vale do Tejo (ARS-LVT), do Alentejo (ARS-Alentejo), e do Algarve (ARS-Algarve);
 
-g) Álvaro Andrade de Carvalho, Diretor do Programa Nacional para a Saúde Mental;
+g) [nome], Diretor do Programa Nacional para a Saúde Mental;
 
-h) Constantino Theodor Sakellarides, Consultor do Núcleo de Apoio Estratégico;
+h) [nome], Consultor do Núcleo de Apoio Estratégico;
 
-i) Henrique Manuel da Silva Botelho, Coordenador Nacional para a Reforma do Serviço Nacional de Saúde na área dos Cuidados de Saúde Primários;
+i) [nome], Coordenador Nacional para a Reforma do Serviço Nacional de Saúde na área dos Cuidados de Saúde Primários;
 
-j) Ana Sofia Freitas Monteiro Ferreira, adjunta no Gabinete do Secretário de Estado da Saúde;
+j) [nome], adjunta no Gabinete do Secretário de Estado da Saúde;
 
-k) Francisco Goiana Godinho da Silva, técnico especialista no Gabinete do Secretário de Estado Adjunto e da Saúde.
+k) [nome], técnico especialista no Gabinete do Secretário de Estado Adjunto e da Saúde.
 
 4 - O apoio administrativo e logístico ao grupo de trabalho é prestado pelo SICAD.
 

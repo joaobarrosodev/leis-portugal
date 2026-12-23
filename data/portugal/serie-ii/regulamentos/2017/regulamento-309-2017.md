@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Regulamento n.º 309/2017
 
-Dr. Carlos Alexandre Henriques Saldanha, Diretor de Departamento Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 30 de dezembro de 2015.
+Dr. [nome], Diretor de Departamento Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 30 de dezembro de 2015.
 
 Torna público que, a Assembleia Municipal de Elvas, em sua sessão extraordinária de 28 de julho de 2016, aprovou o Regulamento Municipal de Estacionamento no Centro Histórico de Elvas oportunamente aprovado em reunião de Câmara Municipal realizada no dia 22 de junho de 2016 e para os efeitos legais é feita a presente publicação do referido regulamento.
 
@@ -208,7 +210,7 @@ c) Os veículos que exibam o cartão de estacionamento para pessoas com mobilida
 
 3 - Não será ainda cobrada taxa de estacionamento pela primeira hora de estacionamento numa das seguintes Zonas de Estacionamento Controlado:
 
-a) Zona Vermelha - Parque de Estacionamento Subterrâneo Comendador José Rondão Almeida;
+a) Zona Vermelha - Parque de Estacionamento Subterrâneo Comendador [nome];
 
 b) Zona Amarela - Parques de Estacionamento Exteriores do Baluarte da Praça de Armas e Av.ª Garcia da Orta.
 
@@ -296,7 +298,7 @@ A introdução de novos meios de pagamento, bem como as respetivas regras de uti
 
 4 - A isenção e redução referidas no número anterior apenas se aplica ao estacionamento, pelo residente, numa das seguintes Zonas de Estacionamento Controlado:
 
-a) Zona Vermelha - Parque de Estacionamento Subterrâneo Comendador José Rondão Almeida;
+a) Zona Vermelha - Parque de Estacionamento Subterrâneo Comendador [nome];
 
 b) Zona Amarela - Parques de Estacionamento Exteriores do Baluarte da Praça de Armas e Av.ª Garcia da Orta.
 
@@ -372,7 +374,7 @@ c.b) Nos casos em que o veículo seja «carro de serviço», declaração da res
 
 4 - A isenção e redução referidas no número anterior apenas se aplica ao estacionamento, pelo comerciante, numa das seguintes Zonas de Estacionamento Controlado:
 
-a) Zona Vermelha - Parque de Estacionamento Subterrâneo Comendador José Rondão Almeida;
+a) Zona Vermelha - Parque de Estacionamento Subterrâneo Comendador [nome];
 
 b) Zona Amarela - Parques de Estacionamento Exteriores do Baluarte da Praça de Armas e Av.ª Garcia da Orta.
 
@@ -624,7 +626,7 @@ ANEXOS
 
 Vias e Espaços Públicos integrados nas Zonas de Estacionamento Controlado previstas no artigo 6.º e Respetiva Planta:
 
-1) A Zona Vermelha - Parque Subterrâneo Comendador José Rondão Almeida;
+1) A Zona Vermelha - Parque Subterrâneo Comendador [nome];
 
 2) A Zona Amarela - Parques Exteriores do Baluarte da Praça de Armas e Av.ª Garcia da Orta;
 

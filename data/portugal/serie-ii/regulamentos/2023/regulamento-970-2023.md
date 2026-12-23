@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Regulamento n.º 970/2023
 
-Rui Miguel Pereira Santos presidente da Junta de Freguesia de Fernão Ferro, torna público que:
+[nome] presidente da Junta de Freguesia de [nome], torna público que:
 
 Para efeitos do artigo 139.º do Código do Procedimento Administrativo, publicado com o [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, a Junta de Freguesia, na sua 37.ª reunião ordinária, referente ao mandato 2021-2025, realizada no dia 4 de abril de 2023 e na 1.ª Sessão Ordinária da Assembleia de Freguesia, realizada no dia 26 de abril de 2023, aprovou o Regulamento do Orçamento Participativo da Freguesia de Fernão Ferro.
 
@@ -110,7 +112,7 @@ Publicação integral do texto:
 
 Preâmbulo
 
-O executivo da Junta de Freguesia de Fernão Ferro considera da maior importância o aproximar da população às decisões deste órgão autárquico e uma cada vez maior participação da população na vida da freguesia, uma participação que se pretende ser ativa informada e responsável dos cidadãos, das organizações e da sociedade civil na governação da Freguesia, nomeadamente no que concerne à afetação de recursos às políticas públicas de âmbito local.
+O executivo da Junta de Freguesia de [nome] considera da maior importância o aproximar da população às decisões deste órgão autárquico e uma cada vez maior participação da população na vida da freguesia, uma participação que se pretende ser ativa informada e responsável dos cidadãos, das organizações e da sociedade civil na governação da Freguesia, nomeadamente no que concerne à afetação de recursos às políticas públicas de âmbito local.
 
 Neste seguimento e inspirando-se em valores da democracia participativa, inscritos nos artigos 2.º e 48.º da Constituição da República Portuguesa, vem esta junta de freguesia apresentar o Orçamento Participativo que assume uma matriz simultaneamente consultiva e deliberativa, ao envolver os cidadãos na definição das prioridades de investimento dos recursos da Freguesia e ao hierarquizar as mesmas através de um processo de votação que obriga à execução, por parte da Junta de Freguesia, do(s) projeto(s) vencedor(es). Este Regulamento, embora de caráter geral e de duração indefinida, visará já a sua aplicação no ano de 2023, para o qual foi orçamentado um valor de 5.000,00 (Cinco Mil Euros).
 
@@ -120,13 +122,13 @@ na freguesia, bem como organizações ou associações com a sua morada e sede f
 
 A criação do presente Regulamento prende-se com a necessidade de definir um conjunto de procedimentos e regras para a participação dos cidadãos assim como apresentar os critérios pelos quais os projetos apresentados irão ser avaliados.
 
-Destarte, no uso do poder regulamentar conferido às Autarquias Locais pelo artigo 241.º da Constituição da República Portuguesa, ao abrigo e nos termos do disposto nos artigos 9.º n.º 1, alínea f) e 16.º, n.º1, alínea h) do Regime jurídico das Autarquias Locais anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, elabora-se o presente projeto de regulamento que, sob proposta da Junta de Freguesia de Fernão Ferro se submete à aprovação da Assembleia de Freguesia.
+Destarte, no uso do poder regulamentar conferido às Autarquias Locais pelo artigo 241.º da Constituição da República Portuguesa, ao abrigo e nos termos do disposto nos artigos 9.º n.º 1, alínea f) e 16.º, n.º1, alínea h) do Regime jurídico das Autarquias Locais anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, elabora-se o presente projeto de regulamento que, sob proposta da Junta de Freguesia de [nome] se submete à aprovação da Assembleia de Freguesia.
 
 ###### Artigo 1.º — Habilitação e princípios estruturantes
 
 1 - O presente Regulamento tem como normas habilitantes o artigo 241.º da Constituição da República Portuguesa e o artigo 9.º, n.º 1, alínea f) conjugado com o artigo 16.º, n.º1, alínea h) do regime jurídico das Autarquias Locais, anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro.
 
-2 - A adoção do Orçamento Participativo da Junta de Freguesia de Fernão Ferro (doravante denominado pela sigla OPFF) visa prosseguir os valores da democracia participativa, constantes dos artigos 2.º e 48.º da Constituição da República Portuguesa.
+2 - A adoção do Orçamento Participativo da Junta de Freguesia de [nome] (doravante denominado pela sigla OPFF) visa prosseguir os valores da democracia participativa, constantes dos artigos 2.º e 48.º da Constituição da República Portuguesa.
 
 ###### Artigo 2.º — Objeto
 
@@ -136,11 +138,11 @@ Destarte, no uso do poder regulamentar conferido às Autarquias Locais pelo arti
 
 3 - Através do OPFF pretende-se dar a todos os cidadãos maiores de 18 anos, recenseados na freguesia de Fernão Ferro, a possibilidade de, em igualdade de condições, poderem participar na tomada de decisões e na gestão de recursos.
 
-4 - Para a maior abrangência e amplitude que se pretende dar a este OPFF, é possível, e respeitando o n.º 3 do Artigo 2.º, que um representante de uma associação com sede fiscal e morada na freguesia Fernão Ferro, participe, em nome desta, com as suas ideias e projetos nesta aproximação entre junta de freguesia e a população.
+4 - Para a maior abrangência e amplitude que se pretende dar a este OPFF, é possível, e respeitando o n.º 3 do Artigo 2.º, que um representante de uma associação com sede fiscal e morada na freguesia [nome], participe, em nome desta, com as suas ideias e projetos nesta aproximação entre junta de freguesia e a população.
 
 ###### Artigo 3.º — Montantes do Orçamento Participativo
 
-1 - A Junta de Freguesia de Fernão Ferro definirá, anualmente, a verba que irá disponibilizar para o OPFF, verba essa que será inscrita no orçamento anual da Junta de Freguesia e, apenas com a aprovação deste último, poderá o OPFF ser realizado anualmente.
+1 - A Junta de Freguesia de [nome] definirá, anualmente, a verba que irá disponibilizar para o OPFF, verba essa que será inscrita no orçamento anual da Junta de Freguesia e, apenas com a aprovação deste último, poderá o OPFF ser realizado anualmente.
 
 2 - A existir valor sobrante dentro do valor cabimentado, o valor não será transportado para o ano seguinte, ficando desta forma contabilizado nas contas anuais da junta.
 
@@ -156,15 +158,15 @@ Destarte, no uso do poder regulamentar conferido às Autarquias Locais pelo arti
 
 ###### Artigo 5.º — Divulgação do Orçamento Participativo
 
-1 - A Junta de Freguesia de Fernão Ferro assegura o recurso a diversos meios de divulgação de forma a garantir o acesso à informação e possibilidade de participação alargada a todos os cidadãos no OPFF, nomeadamente através de Publicações, na página eletrónica https://jf-fernaoferro.pt, nas redes sociais da Junta e através da afixação da informação nos diversos locais de estilo existentes na freguesia ou outros que se entendam convenientes.
+1 - A Junta de Freguesia de [nome] assegura o recurso a diversos meios de divulgação de forma a garantir o acesso à informação e possibilidade de participação alargada a todos os cidadãos no OPFF, nomeadamente através de Publicações, na página eletrónica https://jf-fernaoferro.pt, nas redes sociais da Junta e através da afixação da informação nos diversos locais de estilo existentes na freguesia ou outros que se entendam convenientes.
 
-2 - A Junta de Freguesia de Fernão Ferro compromete-se a informar regularmente todos os cidadãos sobre as diferentes fases do OPFF.
+2 - A Junta de Freguesia de [nome] compromete-se a informar regularmente todos os cidadãos sobre as diferentes fases do OPFF.
 
-3 - A Junta de Freguesia de Fernão Ferro divulgará a lista definitiva de projetos a votação, bem como a lista final com os resultados da votação do OPFF, através da afixação das mesmas na Sede da Junta, de divulgação em publicações, no site https://jf-fernaoferro.pt, nas redes sociais da Freguesia e nos vários locais de divulgação utilizados para diversos fins pela Junta de Freguesia.
+3 - A Junta de Freguesia de [nome] divulgará a lista definitiva de projetos a votação, bem como a lista final com os resultados da votação do OPFF, através da afixação das mesmas na Sede da Junta, de divulgação em publicações, no site https://jf-fernaoferro.pt, nas redes sociais da Freguesia e nos vários locais de divulgação utilizados para diversos fins pela Junta de Freguesia.
 
 ###### Artigo 6.º — Comissão de Acompanhamento
 
-1 - A Comissão de Acompanhamento do Orçamento Participativo da Junta de Freguesia de Fernão Ferro será constituída por:
+1 - A Comissão de Acompanhamento do Orçamento Participativo da Junta de Freguesia de [nome] será constituída por:
 
 Presidente e dois vogais da Junta Freguesia;
 
@@ -226,7 +228,7 @@ g) Apresentação do projeto vencedor.
 
 ###### Artigo 8.º — Apresentação de propostas
 
-1 - As propostas são apresentadas através do preenchimento de um formulário criado para este efeito, que estará disponível na sede da Junta de Freguesia de Fernão Ferro, no site da Junta em https://jf-fernaoferro.pt ou solicitando o mesmo pelo e-mail geral@jf-fernaoferro.pt para posterior envio por esta via.
+1 - As propostas são apresentadas através do preenchimento de um formulário criado para este efeito, que estará disponível na sede da Junta de Freguesia de [nome], no site da Junta em https://jf-fernaoferro.pt ou solicitando o mesmo pelo e-mail geral@jf-fernaoferro.pt para posterior envio por esta via.
 
 2 - As propostas devem ser específicas, bem delimitadas na sua execução e território, sendo fator de exclusão imediata o desrespeito pelo estipulado no 2 do artigo 4.º do presente Regulamento.
 
@@ -240,7 +242,7 @@ a) Na sede da Junta de Freguesia no horário normal de funcionamento;
 
 b) Via correio eletrónico para: geral@jf-fernaoferro.pt
 
-c) Através de correio postal, com aviso de receção dirigido à Junta de freguesia de Fernão Ferro, Mercado Municipal de Fernão Ferro, R. Luísa Tody Loja 20, 2865-675 Fernão Ferro.
+c) Através de correio postal, com aviso de receção dirigido à Junta de freguesia de Fernão Ferro, Mercado Municipal de Fernão Ferro, R. Luísa Tody Loja 20, 2865-675 [nome].
 
 6 - Não serão consideradas as propostas entregues por outra qualquer via e fora do tempo determinado para o efeito.
 
@@ -250,7 +252,7 @@ c) Através de correio postal, com aviso de receção dirigido à Junta de fregu
 
 1 - Findo o prazo de apresentação de propostas, a Comissão de Acompanhamento do OPFF procederá à sua apreciação e selecionará as que obedecerem aos seguintes critérios:
 
-a) Sejam referentes ao espaço geográfico da Junta de Freguesia de Fernão Ferro;
+a) Sejam referentes ao espaço geográfico da Junta de Freguesia de [nome];
 
 b) Versem sobre matérias da competência da Junta de Freguesia ou de competência delegada pela Câmara Municipal do Seixal;
 
@@ -292,17 +294,17 @@ g) A proposta não pode incluir pedidos de apoio a entidades públicas ou privad
 
 3 - Os restantes projetos serão sucessivamente selecionados até se esgotar o valor reservado para o OPFF, podendo, em caso da verba ainda existente não ser suficiente para a execução do projeto seguinte, passar para outro que tenha sido aprovado e votado e que possa ser realizado com o valor ainda sobrante.
 
-4 - Os resultados da votação dos projetos do OPFF serão anunciados, logo que possível após o fecho da votação, e publicados nos meios de comunicação oficiais da Junta de Freguesia de Fernão Ferro.
+4 - Os resultados da votação dos projetos do OPFF serão anunciados, logo que possível após o fecho da votação, e publicados nos meios de comunicação oficiais da Junta de Freguesia de [nome].
 
 ###### Artigo 13.º — Dever de informação
 
-1 - A Junta de Freguesia de Fernão Ferro compromete-se a informar os cidadãos de todas as fases do OPFF, incluindo todas as propostas apresentadas e projetos a votação, bem como dos resultados da mesma.
+1 - A Junta de Freguesia de [nome] compromete-se a informar os cidadãos de todas as fases do OPFF, incluindo todas as propostas apresentadas e projetos a votação, bem como dos resultados da mesma.
 
-2 - A Junta de Freguesia de Fernão Ferro compromete-se a informar os cidadãos sobre a execução dos projetos vencedores.
+2 - A Junta de Freguesia de [nome] compromete-se a informar os cidadãos sobre a execução dos projetos vencedores.
 
 ###### Artigo 14.º — Garantias de imparcialidade
 
-É expressamente vedado à Junta de Freguesia de Fernão Ferro, à Assembleia de Freguesia, assim como aos seus membros, bem como a todos os funcionários da Junta, manifestarem, publicamente, a sua preferência por qualquer uma das propostas e projetos apresentados a votação.
+É expressamente vedado à Junta de Freguesia de [nome], à Assembleia de Freguesia, assim como aos seus membros, bem como a todos os funcionários da Junta, manifestarem, publicamente, a sua preferência por qualquer uma das propostas e projetos apresentados a votação.
 
 ###### Artigo 15.º — Proteção de dados
 

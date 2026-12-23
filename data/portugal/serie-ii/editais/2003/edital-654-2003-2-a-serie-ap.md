@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ d) Detentor - qualquer pessoa, singular ou colectiva, responsável pelos animais
 
 ###### Artigo 3.º — Localização
 
-O CRAP está localizado no Casal Fernão João, sito no Largo da Feira.
+O CRAP está localizado no [nome], sito no Largo da Feira.
 
 ###### Artigo 4.º — Orgânica
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,22 +88,22 @@ Deliberação n.º 2072/2001 - AP. - Por deliberação do conselho de administra
 
 De 1 de Novembro de 2001 a 30 de Abril de 2002:
 
-Rosa Marques Silva Vicente.
+[nome].
 
-Maria Conceição Severino Ferreira.
+[nome].
 
-Anabela Madeira Lorvão Gomes.
+[nome].
 
 De 1 de Dezembro de 2001 a 31 de Maio de 2002:
 
-Maria Deus Amaral Carvalho.
+[nome].
 
-Maria Graça Alves.
+[nome].
 
-Sónia Maria Ferreira Coelho.
+[nome].
 
-Sílvia Maria Jurado Ferreira.
+[nome].
 
-Élia Guiomar Costa Pedro.
+[nome].
 
 5 de Novembro de 2001. - A Administradora-Delegada, Maria do Rosário S. Sabino.

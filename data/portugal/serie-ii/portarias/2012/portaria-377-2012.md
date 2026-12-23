@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2624289:por
 title: Portaria n.º 377/2012
 short_title: null
-summary: Promoção ao posto de COR do TCOR ENGAER 082273-G, José Manuel Freitas Santiago
+summary: Promoção ao posto de COR do TCOR ENGAER [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ Quadro de Oficiais ENGAER
 
 Coronel:
 
-TCOR ENGAER Q082273-G José Manuel Freitas Santiago CFMTFA
+TCOR ENGAER Q082273-G [nome]
 
-Ocupa transitoriamente, nos termos do n.º 5 do artigo 165.º do EMFAR, a vaga deixada em aberto pela passagem à situação de adido nos termos da alínea l) do n.º 2 do artigo 173.º, do EMFAR, do COR ENGAER 020829-K Pedro Miguel de Palhares Veloso da Silva, em 29 de abril de 2012, que nos mesmos termos a ocupava pela passagem à situação de reserva do MGEN ENGAER 013013-D Olegário Eugénio Tavares Mendes Patrício.
+Ocupa transitoriamente, nos termos do n.º 5 do artigo 165.º do EMFAR, a vaga deixada em aberto pela passagem à situação de adido nos termos da alínea l) do n.º 2 do artigo 173.º, do EMFAR, do COR ENGAER [número] [nome], em 29 de abril de 2012, que nos mesmos termos a ocupava pela passagem à situação de reserva do MGEN ENGAER [número] [nome].
 
 Conta a antiguidade desde 29 de abril de 2012.
 
@@ -118,6 +120,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-7 de agosto de 2012. - O Chefe do Estado-Maior em exercício de funções, Victor Manuel Lourenço Morato, TGEN/PILAV.
+7 de agosto de 2012. - O Chefe do Estado-Maior em exercício de funções, [nome], TGEN/PILAV.
 
 206320108

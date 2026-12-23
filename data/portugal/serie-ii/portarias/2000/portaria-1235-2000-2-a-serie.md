@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ Portaria n.º 1235/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Força
 
 Quadro de oficiais PA - major:
 
-CAP PA Q (032098-G) Henrique Augusto Dias Grossinho - COFA.
+CAP PA Q ([número]) [nome] - COFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ PA (016582-E) António Macedo Alves, verificada em 3 de Janeiro de 2000.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ PA ([número]) [nome], verificada em 3 de Janeiro de 2000.
 
 Conta a antiguidade e os efeitos administrativos desde 3 de Janeiro de 2000.
 

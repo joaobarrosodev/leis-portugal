@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -954,7 +956,7 @@ Desconto 10 % Aplicável a partir do 2.º filho (inclusive) na mesma semana.
 
 Descontos Diversos
 
-Desconto de 100 % - Programa de apoio à Natação Curricular no 1.º Ciclo e Programa Desporto Mexe Comigo
+Desconto de 100 % - Programa de apoio à Natação Curricular no 1.º Ciclo e Programa Desporto [nome]
 
 Desconto de 75 % a:
 

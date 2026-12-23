@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1897994:por
 title: Portaria n.º 461/2012
 short_title: null
-summary: Fixa a zona especial de proteção do Terreiro da Batalha do Ameixial, nas freguesias de Santo Estêvão, Santa Vitória
-  do Ameixial e São Bento do Ameixial, concelho de Estremoz e distrito de Évora, classificado como Monumento Nacional pelo
-  Decreto n.º 16/2011, de 25 de maio
+summary: Fixa a zona especial de proteção do Terreiro da [nome], nas freguesias de Santo Estêvão, Santa Vitória do Ameixial
+  e São Bento do Ameixial, concelho de Estremoz e distrito de Évora, classificado como Monumento Nacional pelo Decreto n.º
+  16/2011, de 25 de maio
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ validation:
 
 # Portaria n.º 461/2012
 
-O Terreiro da Batalha do Ameixial, nas freguesias de Santo Estêvão, Santa Vitória e São Bento do Ameixial, concelho de Estremoz e distrito de Évora, encontra-se classificado como Monumento Nacional pelo [Decreto n.º 16/2011](https://diariodarepublica.pt/dr/detalhe/decreto/16-2011-673416), de 25 de maio.
+O Terreiro da [nome], nas freguesias de Santo Estêvão, Santa Vitória e São Bento do Ameixial, concelho de Estremoz e distrito de Évora, encontra-se classificado como Monumento Nacional pelo [Decreto n.º 16/2011](https://diariodarepublica.pt/dr/detalhe/decreto/16-2011-673416), de 25 de maio.
 
 A zona especial de proteção (ZEP) tem em consideração a zona de movimentação das tropas espanholas e do ataque português na terceira fase da batalha, correspondente aos combates que deram a vitória aos portugueses, bem como o local onde esteve originalmente o padrão evocativo do acontecimento, e ainda a zona por onde o exército português entrou no campo.
 
@@ -125,7 +127,7 @@ Sob proposta dos serviços competentes, ao abrigo do disposto no n.º 2 do artig
 
 ###### Artigo único — Zona especial de proteção
 
-É fixada a zona especial de proteção do Terreiro da Batalha do Ameixial, nas freguesias de Santo Estêvão, Santa Vitória do Ameixial e São Bento do Ameixial, concelho de Estremoz e distrito de Évora, classificado como Monumento Nacional pelo [Decreto n.º 16/2011](https://diariodarepublica.pt/dr/detalhe/decreto/16-2011-673416), de 25 de maio, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+É fixada a zona especial de proteção do Terreiro da [nome], nas freguesias de Santo Estêvão, Santa Vitória do Ameixial e São Bento do Ameixial, concelho de Estremoz e distrito de Évora, classificado como Monumento Nacional pelo [Decreto n.º 16/2011](https://diariodarepublica.pt/dr/detalhe/decreto/16-2011-673416), de 25 de maio, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
 27 de agosto de 2012. - O Secretário de Estado da Cultura, Francisco José Viegas.
 

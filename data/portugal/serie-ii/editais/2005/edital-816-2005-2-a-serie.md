@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,19 +162,19 @@ h) Documento comprovativo de terem satisfeito a Lei do Serviço Militar.
 
 10 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Vanda de Campos Henriques da Silva, professora-coordenadora da Escola Superior de Dança.
+Presidente - [nome], professora-coordenadora da Escola Superior de Dança.
 
 Vogais efectivos:
 
-Alberto Barros de Sousa, professor-coordenador da Escola Superior de Dança.
+[nome], professor-coordenador da Escola Superior de Dança.
 
-Gil Mendo Valente e Branco, professor-coordenador da Escola Superior de Dança.
+[nome], professor-coordenador da Escola Superior de Dança.
 
 Vogais suplentes:
 
-Edgard Fortes Rodrigues, professor-adjunto da Escola Superior de Dança.
+[nome], professor-adjunto da Escola Superior de Dança.
 
-Maria José Fazenda Martins, professora-adjunta da Escola Superior de Dança.
+[nome], professora-adjunta da Escola Superior de Dança.
 
 11 - A presidente do júri é substituída nas suas faltas e impedimentos pelo 1.º vogal efectivo.
 

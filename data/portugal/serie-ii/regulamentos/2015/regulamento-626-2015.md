@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,7 +145,7 @@ Regulamento de Estágios dos Cursos de Licenciatura em Dietética, Fisioterapia,
 
 da Escola Superior de Saúde do Instituto Politécnico de Leiria
 
-Nos termos do n.º 4 do artigo 42.º e do artigo 50.º do Regulamento Académico do 1.º Ciclo de Estudos do Instituto Politécnico de Leiria (IPLeiria) (1), foi homologado por despacho da senhora Vice-Presidente (2) do Instituto Politécnico de Leiria, Rita Alexandra Cainço Dias Cadima, de 24 de agosto de 2015, o Regulamento de Estágios dos Cursos de Licenciatura em Dietética, Fisioterapia, Terapia da Fala e Terapia Ocupacional da Escola Superior de Saúde do Instituto Politécnico de Leiria, que se publica em anexo.
+Nos termos do n.º 4 do artigo 42.º e do artigo 50.º do Regulamento Académico do 1.º Ciclo de Estudos do Instituto Politécnico de Leiria (IPLeiria) (1), foi homologado por despacho da senhora Vice-Presidente (2) do Instituto Politécnico de Leiria, [nome], de 24 de agosto de 2015, o Regulamento de Estágios dos Cursos de Licenciatura em Dietética, Fisioterapia, Terapia da Fala e Terapia Ocupacional da Escola Superior de Saúde do Instituto Politécnico de Leiria, que se publica em anexo.
 
 7 de setembro de 2015. - O Presidente, Nuno André Oliveira Mangas Pereira.
 

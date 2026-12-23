@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Nos termos da alínea f) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 20/2021](
 
 Onde se lê:
 
-"[...] Coronel José Manuel Carvalho Moisés, [...]"
+"[...] Coronel [nome], [...]"
 
 deve ler-se:
 
-"[...] Coronel José Manuel Cascalho Moisés, [...]"
+"[...] Coronel [nome], [...]"
 
 26 de setembro de 2024. - A Ministra da Administração Interna, Margarida Blasco.
 

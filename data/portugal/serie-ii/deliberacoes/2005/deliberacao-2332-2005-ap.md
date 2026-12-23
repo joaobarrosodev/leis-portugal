@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ Deliberação n.º 2332/2005 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Baião:
 
-Maria de Fátima Ribeiro Nogueira - início em 13 de Dezembro de 2004.
+[nome] - início em 13 de Dezembro de 2004.
 
-Paula Cristina Oliveira Nogueira - início em 13 de Dezembro de 2004.
+[nome] - início em 13 de Dezembro de 2004.
 
-Paulo Nuno Pato Rosa Silva Cardoso - início em 13 de Janeiro de 2004.
+[nome] - início em 13 de Janeiro de 2004.
 
 Centro de Saúde da Maia e Águas Santas - Unidade da Maia:
 
-Ana Paula Fernandes Nogueira Pinho - início em 26 de Janeiro de 2005.
+[nome] - início em 26 de Janeiro de 2005.
 
-Júlia cristina Martins Oliveira - início em 24 de Dezembro de 2004.
+Júlia cristina [nome] - início em 24 de Dezembro de 2004.
 
 24 de Maio de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

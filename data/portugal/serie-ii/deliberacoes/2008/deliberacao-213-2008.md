@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ a) A Norte, pelo limite Norte da Av. 25 de Abril;
 
 b) A Sul, pela linha de costa (incluindo o Pontão);
 
-c) A Oeste, pelo limite do Cais Herculano e Rua Gonçalo de Lagos;
+c) A Oeste, pelo limite do Cais [nome];
 
 d) A Leste, pelo topo da Arriba.
 
@@ -388,7 +390,7 @@ d) Largo do Cais Herculano, Rua Diogo Cão e Rua Gonçalo Lagos (B,G,H): qualifi
 
 3 - Identificam-se dois tipos de esplanadas:
 
-a) Esplanadas existentes a manter no Cais Herculano;
+a) Esplanadas existentes a manter no [nome];
 
 b) Esplanadas na Rua Gonçalo de Lagos.
 
@@ -428,7 +430,7 @@ c) Suportes de sinalética;
 
 d) Bancos.
 
-2 - O mobiliário urbano é seleccionado de forma garantir uma unidade de imagem no âmbito da intervenção Polis de Albufeira, bem como com a envolvente urbana exterior à intervenção, nas seguintes vertentes:
+2 - O mobiliário urbano é seleccionado de forma garantir uma unidade de imagem no âmbito da intervenção [nome], bem como com a envolvente urbana exterior à intervenção, nas seguintes vertentes:
 
 a) Uniformidade de cores e materiais;
 
@@ -556,9 +558,9 @@ c) Obras de beneficiação, alteração e ampliação;
 
 3 - É sujeito a obras de conservação o Telheiro da Antiga Lota, designado por EDF02 e considerado como Edifício de Interesse Arqueológico, Histórico e Arquitectónico.
 
-4 - Está sujeito a obras de beneficiação, alteração e ampliação o conjunto urbano constituído pelos edifícios situados nos dois quarteirões do Cais Herculano e por outras edificações situadas na Rua Diogo Cão, na Rua Gonçalo Lagos e na Av. 25 de Abril:
+4 - Está sujeito a obras de beneficiação, alteração e ampliação o conjunto urbano constituído pelos edifícios situados nos dois quarteirões do [nome] e por outras edificações situadas na Rua Diogo Cão, na Rua Gonçalo Lagos e na Av. 25 de Abril:
 
-a) Os dois quarteirões do Cais Herculano são considerados como Conjunto Urbano com Interesse Arquitectónico e Urbanístico e incluem as edificações identificadas por EDF 03 a EDF 11, na Planta de Implantação;
+a) Os dois quarteirões do [nome] são considerados como Conjunto Urbano com Interesse Arquitectónico e Urbanístico e incluem as edificações identificadas por EDF 03 a EDF 11, na Planta de Implantação;
 
 b) As restantes edificações são identificadas por EDF12 a EDF18, na Planta de Implantação.
 
@@ -574,7 +576,7 @@ b) Boas condições de habitabilidade;
 
 c) Estabilidade e segurança para os usos a que se destinam.
 
-2 - Os edifícios do conjunto urbano dos dois quarteirões do Cais Herculano, identificados pelo n.º 4 do artigo anterior, constituem elementos de grande valor na imagem urbana e memória local, testemunhando os vários períodos de evolução da cidade, pelo que devem ser alvo de intervenções que não adulterem as suas características arquitectónicas nas seguintes condições:
+2 - Os edifícios do conjunto urbano dos dois quarteirões do [nome], identificados pelo n.º 4 do artigo anterior, constituem elementos de grande valor na imagem urbana e memória local, testemunhando os vários períodos de evolução da cidade, pelo que devem ser alvo de intervenções que não adulterem as suas características arquitectónicas nas seguintes condições:
 
 a) Nenhuma obra de beneficiação, alteração e ampliação pode ser efectuada se dela resultar alteração significativa das suas características arquitectónicas, urbanísticas e históricas;
 
@@ -606,7 +608,7 @@ b) Área bruta de construção máxima, na qual se inclui a área de esplanada E
 
 c) A cobertura é plana e não pode ser utilizável como espaço de esplanada.
 
-d) A fachada sul é construída alinhada com o muro de suporte do Cais Herculano.
+d) A fachada sul é construída alinhada com o muro de suporte do [nome].
 
 3 - O apoio de praia completo deve cumprir o seguinte programa:
 

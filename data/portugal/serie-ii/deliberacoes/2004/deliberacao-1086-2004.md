@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1086/2004
 
-Deliberação n.º 1086/2004. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 15 de Julho de 2004, foi revogada a deliberação do mesmo orgão, tomada em reunião de 2 de Julho de 2004, relativa à concessão de licença sem vencimento de longa duração requerida pela auxiliar de acção médica principal Ercília Correia Marques, para ter início em 23 de Julho de 2004.
+Deliberação n.º 1086/2004. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 15 de Julho de 2004, foi revogada a deliberação do mesmo orgão, tomada em reunião de 2 de Julho de 2004, relativa à concessão de licença sem vencimento de longa duração requerida pela auxiliar de acção médica principal [nome], para ter início em 23 de Julho de 2004.
 
 2 de Agosto de 2004. - O Chefe de Repartição de Pessoal, António Martins da Silva.

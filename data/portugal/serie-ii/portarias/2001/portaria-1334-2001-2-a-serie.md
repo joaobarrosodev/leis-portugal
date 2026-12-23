@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ Quadro de oficiais ADMAER:
 
 Tenente-coronel:
 
-MAJ ADMER Q 062284-C, José Isidro Maltez Capucho - SA-CLAFA.
+MAJ ADMER Q [número], [nome] - SA-CLAFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR ADMAER 013249-H, Aires Leite Pratas Leitão, verificada a 1 de Junho de 2001.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR ADMAER [número], [nome], verificada a 1 de Junho de 2001.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Junho de 2001.
 

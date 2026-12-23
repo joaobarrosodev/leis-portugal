@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2592452:por
 title: Despacho (extracto) n.º 23768/2008
 short_title: null
-summary: Celebração de contrato administrativo de provimento com Ana Teixeira Ribeiro dos Reis
+summary: Celebração de contrato administrativo de provimento com [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Despacho (extracto) n.º 23768/2008
 
-Por despacho de 1 de Agosto de 2008 do Presidente do Instituto Politécnico do Cávado e do Ave, foi autorizada a celebração de contrato administrativo de provimento, por um ano, renovável por período bienal, com Ana Teixeira Ribeiro dos Reis como encarregada de trabalhos, em regime de tempo integral, para apoio ao curso de Design Gráfico na área da comunicação, com efeitos a partir de 1 de Outubro de 2008.
+Por despacho de 1 de Agosto de 2008 do Presidente do Instituto Politécnico do Cávado e do Ave, foi autorizada a celebração de contrato administrativo de provimento, por um ano, renovável por período bienal, com [nome] como encarregada de trabalhos, em regime de tempo integral, para apoio ao curso de Design Gráfico na área da comunicação, com efeitos a partir de 1 de Outubro de 2008.
 
 12 de Setembro de 2008 - O Presidente, João Baptista da Costa Carvalho.

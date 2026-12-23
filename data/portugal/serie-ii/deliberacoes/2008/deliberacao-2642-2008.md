@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1533062:por
 title: Deliberação n.º 2642/2008
 short_title: null
-summary: Nomeação na categoria de assistente administrativo especialista de Rosa Maria Correia da Silva Freitas
+summary: Nomeação na categoria de assistente administrativo especialista de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho Directivo do INML, IP em sessão de 19 de Setembro de 2008:
 
-Rosa Maria Correia da Silva Freitas - nomeada na categoria de assistente administrativo especialista, da carreira de assistente administrativo, em reconhecimento de excelência, independentemente de concurso, nos termos da alínea b) do n.º 3 do artigo 15.º da Lei 10/2004, de 22 de Março. (Não carece de visto ou declaração de conformidade do Tribunal de Contas.)
+[nome] - nomeada na categoria de assistente administrativo especialista, da carreira de assistente administrativo, em reconhecimento de excelência, independentemente de concurso, nos termos da alínea b) do n.º 3 do artigo 15.º da Lei 10/2004, de 22 de Março. (Não carece de visto ou declaração de conformidade do Tribunal de Contas.)
 
 23 de Setembro de 2008. - O Presidente do Conselho Directivo, Duarte Nuno Vieira.

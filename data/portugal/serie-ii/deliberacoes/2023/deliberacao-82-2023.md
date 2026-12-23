@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,33 +91,33 @@ validation:
 
 Para conhecimento dos interessados torna-se pública a lista unitária de ordenação final devidamente homologada por Deliberação do Conselho de Administração da Unidade Local de Saúde do Nordeste, E. P. E., de 21 de dezembro de 2022, do procedimento concursal de recrutamento conducente ao preenchimento de 3 postos de trabalho na categoria de enfermeiros especialistas em enfermagem médico-cirúrgica, da carreira especial de enfermagem e de enfermagem do mapa de pessoal da ULSNE, aberto pelo [Aviso n.º 13109/2022](https://diariodarepublica.pt/dr/detalhe/aviso/13109-2022-185504071), de 01 de junho, publicado no D.R, 2.ª série, n.º 126, página 217.
 
-1.ª Sandra Cristina Mendo Moura - 17.00 valores
+1.ª [nome] - 17.00 valores
 
-2.ª Maria do céu Vaqueiro da Silva - 15.70 valores
+2.ª [nome] do céu Vaqueiro da Silva - 15.70 valores
 
-3.ª Ilda Maria Morais Barreira - 15.20 valores
+3.ª [nome] - 15.20 valores
 
-4.º Alfredo Carlos Preto Fernandes - 13.80 valores
+4.º [nome] - 13.80 valores
 
-5.ª Vera Ângela Lopes Pires - 13.70 valores
+5.ª [nome] - 13.70 valores
 
-6.º Maria Cristina Mós Bemposta - 13.20 valores
+6.º [nome] - 13.20 valores
 
-7.º Luís Carlos Almeida Pires - 10.70 valores
+7.º [nome] - 10.70 valores
 
-8.ª Andreia Marisa Afonso Alves - 10.65 valores
+8.ª [nome] - 10.65 valores
 
-9.ª Lucinda Neves Félix - 10.50 valores
+9.ª [nome] - 10.50 valores
 
-10.ª Vânia Maria Dionísio Ala - 10.50 valores
+10.ª [nome] - 10.50 valores
 
-11.ª Luísa Margarida Real Mesquita Gomes - 10.50 valores
+11.ª [nome] - 10.50 valores
 
-12.ª Cristiana Isabel Alves Rodrigues - 10.30 valores
+12.ª [nome] - 10.30 valores
 
-13.ª Andreia Cristina Pimparel Maia Guerreiro - 9.70 valores
+13.ª [nome] - 9.70 valores
 
-14.ª Sílvia Maria Gonçalves Fernandes - 9,60 valores
+14.ª [nome] - 9,60 valores
 
 3 de janeiro de 2023. - O Presidente do Conselho de Administração, Dr. Carlos Alberto Vaz.
 

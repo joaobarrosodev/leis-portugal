@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 216/2002 - AP. - Por deliberação de 29 de Novembro de 2001 do conselho de administração do Serviço de Prevenção e Tratamento da Toxidependência:
 
-Virgínia Maria Ribeiro Silva, auxiliar de apoio e vigilância, da carreira de auxiliar de apoio e vigilância, do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxidependência - nomeada definitivamente, precedendo concurso, na categoria de encarregada de sector, do mesmo quadro de pessoal, considerando-se exonerada do cargo anterior, com efeitos à data de início de funções. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de apoio e vigilância, da carreira de auxiliar de apoio e vigilância, do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxidependência - nomeada definitivamente, precedendo concurso, na categoria de encarregada de sector, do mesmo quadro de pessoal, considerando-se exonerada do cargo anterior, com efeitos à data de início de funções. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 12 de Dezembro de 2001. - A Presidente, Maria da Luz Vaz Patto.

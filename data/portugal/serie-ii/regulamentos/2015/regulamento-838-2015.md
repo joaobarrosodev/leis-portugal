@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Nos termos do disposto na alínea g) do artigo 3.º do Decreto-Lei 115/2013, de 7 de agosto, a FCO/ Fundação Convento da Orada - Fundação para Salvaguarda e Reabilitação do Património Arquitectónico, Entidade Instituidora da Escola Superior Gallaecia de Ensino Superior Universitário, vem publicar o Regulamento para Atribuição do Certificado de Especialista da Escola Superior Gallaecia (ESG), que revoga o Regulamento 301/2015, publicado no Diário da República, 2.ª série, n.º 107, de 3 de junho de 2015.
 
-21 de novembro de 2015. - Membro do Conselho Executivo e Administradora da FCO/Fundação Convento da Orada, Mariana Rita Alberto Rosado Correia.
+21 de novembro de 2015. - Membro do Conselho Executivo e Administradora da FCO/Fundação Convento da Orada, [nome].
 
 Regulamento para Atribuição do Certificado de Especialista da Escola Superior Gallaecia
 
@@ -244,7 +246,7 @@ b) Em caso de empate, situação na qual exerce o voto de qualidade.
 
 ###### Artigo 17.º — Depósito legal
 
-1 - O trabalho a que se refere a alínea b) do artigo 4.º está sujeito a depósito legal de um exemplar em papel e em formato digital na Biblioteca Delmira Calado da ESG.
+1 - O trabalho a que se refere a alínea b) do artigo 4.º está sujeito a depósito legal de um exemplar em papel e em formato digital na Biblioteca [nome].
 
 2 - O depósito é da responsabilidade da ESG, enquanto entidade instrutora.
 

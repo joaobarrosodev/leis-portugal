@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ Profissão;
 
 Residência.
 
-7 - As candidaturas deverão ser entregues pessoalmente ou remetidas pelo correio, com aviso de recepção, para o Instituto Politécnico de Viseu, Rua de Maximiano Aragão, 3500-155 Viseu.
+7 - As candidaturas deverão ser entregues pessoalmente ou remetidas pelo correio, com aviso de recepção, para o Instituto Politécnico de Viseu, Rua [morada]-155 Viseu.
 
 O júri será constituído pelos seguintes elementos:
 
@@ -142,10 +144,10 @@ Presidente - Prof. Doutor João Pedro de Barros, presidente do Instituto Polité
 
 Vogais:
 
-Prof. Doutor António Jacinto Rodrigues, professor associado com agregação da Faculdade de Arquitectura da Universidade do Porto.
+Prof. [nome], professor associado com agregação da Faculdade de Arquitectura da Universidade do Porto.
 
-Prof. Doutor Luís Canotilho, professor-adjunto da Escola Superior de Educação de Bragança e presidente do conselho directivo da Escola Superior de Educação de Bragança.
+Prof. [nome], professor-adjunto da Escola Superior de Educação de Bragança e presidente do conselho directivo da Escola Superior de Educação de Bragança.
 
-Doutora Maria de Jesus Fonseca, professora-adjunta da Escola Superior de Educação.
+Doutora [nome], professora-adjunta da Escola Superior de Educação.
 
 7 de Junho de 2000. - O Presidente, João Pedro de Barros.

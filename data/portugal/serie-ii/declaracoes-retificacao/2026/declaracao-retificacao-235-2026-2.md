@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1077349628:por
 title: Declaração de Retificação n.º 235/2026/2
 short_title: null
-summary: Retifica o Despacho n.º 3358/2026, de 16 de março, que exonera Maria Moreira Lopes Saraiva das funções de chefe do
-  Gabinete do Secretário de Estado para a Digitalização.
+summary: Retifica o Despacho n.º 3358/2026, de 16 de março, que exonera [nome] das funções de chefe do Gabinete do Secretário
+  de Estado para a Digitalização.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ Ao abrigo do disposto na alínea f) do n.º 3 do artigo 5.º do anexo i do [Decr
 
 Onde se lê:
 
-«2 - No momento em que cessa funções como chefe do meu Gabinete quero sublinhar a competência da mestre Moreira Lopes Saraiva no exercício das suas funções.»
+«2 - No momento em que cessa funções como chefe do meu Gabinete quero sublinhar a competência da mestre [nome] no exercício das suas funções.»
 
 deve ler-se:
 
-«2 - No momento em que cessa funções como chefe do meu Gabinete quero sublinhar a competência da mestre Maria Moreira Lopes Saraiva no exercício das suas funções.»
+«2 - No momento em que cessa funções como chefe do meu Gabinete quero sublinhar a competência da mestre [nome] no exercício das suas funções.»
 
 19 de março de 2026. - O Secretário-Geral Adjunto, Joaquim Cruz.
 

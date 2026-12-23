@@ -4,7 +4,7 @@ id: pt:dre:1997996:por
 title: Declaração de Rectificação n.º 12/2010
 short_title: null
 summary: Rectificação da renovação da comissão de serviço no cargo de chefe de divisão de Gestão de Recursos Humanos e Formação
-  da reverificadora assessora principal Maria Margarida Correia Proença Fortes Moreno
+  da reverificadora assessora principal [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 12/2010
 
-Por ter sido, por lapso, publicado duas vezes o despacho de renovação da comissão de serviço no cargo de chefe de divisão de Gestão de Recursos Humanos e Formação da reverificadora assessora principal Maria Margarida Correia Proença Fortes Moreno, dá-se sem efeito o despacho (extracto) n.º 26723/2009, publicado no Diário da República, 2.ª série, n.º 239, de 11 de Dezembro de 2009, a p. 50016.
+Por ter sido, por lapso, publicado duas vezes o despacho de renovação da comissão de serviço no cargo de chefe de divisão de Gestão de Recursos Humanos e Formação da reverificadora assessora principal [nome], dá-se sem efeito o despacho (extracto) n.º 26723/2009, publicado no Diário da República, 2.ª série, n.º 239, de 11 de Dezembro de 2009, a p. 50016.
 
 22 de Dezembro de 2009. - O Director de Serviços de Gestão de Recursos Humanos, Vasco Manuel de Carvalho Costa Ramos.
 

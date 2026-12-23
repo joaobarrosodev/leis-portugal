@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,12 +104,12 @@ Deliberação n.º 273/2000. - Torna-se público que o conselho administrativo d
 
 De acordo com o estipulado no artigo 23.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho, e no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Julho, e com o previsto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, delibera o conselho administrativo:
 
-a) Delegar no presidente do conselho administrativo, Dr. José Manuel Seabra Benzinho da Silva, as competências que lhe são atribuídas para a prática de todos os actos decisórios, no âmbito do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
+a) Delegar no presidente do conselho administrativo, Dr. [nome], as competências que lhe são atribuídas para a prática de todos os actos decisórios, no âmbito do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
 
-b) Delegar no vice-presidente do conselho administrativo, engenheiro Fernando Paulo dos Santos Rodrigues Belfo, a competência para autorizar a realização de despesas com aquisição de bens e serviços, até ao montante de 1000 contos;
+b) Delegar no vice-presidente do conselho administrativo, engenheiro [nome], a competência para autorizar a realização de despesas com aquisição de bens e serviços, até ao montante de 1000 contos;
 
-c) Delegar no secretário do Instituto Superior de Contabilidade e Administração de Coimbra, Dr. João Manuel de Carvalho Góis Ramalho, a competência para autorizar a realização de despesas com aquisição de bens e serviços, até ao montante de 1000 contos;
+c) Delegar no secretário do Instituto Superior de Contabilidade e Administração de Coimbra, Dr. [nome], a competência para autorizar a realização de despesas com aquisição de bens e serviços, até ao montante de 1000 contos;
 
-d) Ratificar os actos praticados pelo presidente do conselho administrativo, Dr. José Manuel Seabra Benzinho da Silva, pelo vice-presidente, engenheiro Fernando Paulo dos Santos Rodrigues Belfo, e pelo secretário, Dr. João Manuel de Carvalho Góis Ramalho, desde a entrada emvigor do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Julho, no âmbito das matérias delegadas.
+d) Ratificar os actos praticados pelo presidente do conselho administrativo, Dr. [nome], pelo vice-presidente, engenheiro [nome], e pelo secretário, Dr. [nome], desde a entrada emvigor do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Julho, no âmbito das matérias delegadas.
 
 17 de Fevereiro de 2000. - Pelo Presidente do Conselho Administrativo, (Assinatura ilegível.)

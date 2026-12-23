@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 # Portaria n.º 872/2005 (2.ª série)
 
-Portaria n.º 872/2005 (2.ª série). - O NRP Andorinha foi construído no Arsenal do Alfeite e aumentado ao efectivo dos navios da Armada em Dezembro de 1974.
+Portaria n.º 872/2005 (2.ª série). - O [nome] foi construído no Arsenal do Alfeite e aumentado ao efectivo dos navios da Armada em Dezembro de 1974.
 
 Em 4 de Abril de 2003 o navio passou ao estado de desarmamento, tendo em vista o seu abate ao efectivo de navios da Armada.
 
@@ -97,6 +99,6 @@ Estão agora criadas as condições para se efectivar o seu abate e posterior al
 
 Assim:
 
-Ao abrigo do disposto no artigo 21.º do [Decreto Regulamentar n.º 40/94](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/40-1994-654524), de 1 de Setembro, manda o Governo, pelo Ministro da Defesa Nacional, abater ao efectivo dos navios de guerra o navio-patrulha NRP Andorinha, com efeitos a partir de 1 de Agosto de 2005.
+Ao abrigo do disposto no artigo 21.º do [Decreto Regulamentar n.º 40/94](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/40-1994-654524), de 1 de Setembro, manda o Governo, pelo Ministro da Defesa Nacional, abater ao efectivo dos navios de guerra o navio-patrulha [nome], com efeitos a partir de 1 de Agosto de 2005.
 
 17 de Agosto de 2005. - O Ministro da Defesa Nacional, Luís Filipe Marques Amado.

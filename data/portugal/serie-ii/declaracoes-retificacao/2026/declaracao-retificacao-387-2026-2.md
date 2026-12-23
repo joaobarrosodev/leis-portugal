@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ Assim, onde se lê:
 
 | Nome | Categoria/Carreira | Data do Despacho | Classificação Final do P. E. |
 | --- | --- | --- | --- |
-| Filipa Alexandra Samões de Oliveira | Técnica Superior | 18/03/2026 | 17,30 |
+| [nome] | Técnica Superior | 18/03/2026 | 17,30 |
 
 deve ler-se:
 
 | Nome | Categoria/Carreira | Data do Despacho | Classificação Final do P. E. |
 | --- | --- | --- | --- |
-| Filipa Alexandra Samões de Azevedo | Técnica Superior | 18/03/2026 | 17,30 |
+| [nome] | Técnica Superior | 18/03/2026 | 17,30 |
 
 28 de abril de 2026. - A Diretora dos Serviços de Recursos Humanos da DGRSP, Maria José Cruz e Silva.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,165 +97,165 @@ validation:
 
 # Declaração de Retificação n.º 768/2025/2
 
-Nos termos dos n.os5 e 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República (LOFAR), republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de julho, na sua atual redação, por despacho, datado de 16 de julho de 2025, do Presidente do Grupo Parlamentar do Partido Social Democrata, deputado Hugo Soares, retifica-se o [Despacho (extrato) n.º 6710/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/6710-2025-921943715), publicado no Diário da República, 2.ª série, n.º 117, de 20 de junho de 2025:
+Nos termos dos n.os5 e 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República (LOFAR), republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de julho, na sua atual redação, por despacho, datado de 16 de julho de 2025, do Presidente do Grupo Parlamentar do Partido Social Democrata, deputado [nome], retifica-se o [Despacho (extrato) n.º 6710/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/6710-2025-921943715), publicado no Diário da República, 2.ª série, n.º 117, de 20 de junho de 2025:
 
 «São nomeados, com efeitos a partir de 3 de junho de 2025:
 
 Para o cargo de chefe de gabinete:
 
-Jorge Paulo da Silva Oliveira.
+[nome].
 
 Para o cargo de assessor:
 
-Ana Luísa de Sousa e Nascimento;
+[nome];
 
-Ana Margarida das Neves Silva Henriques, do mapa de pessoal da AICP, Agência para o Investimento e Comércio Externo de Portugal, EPE;
+[nome], do mapa de pessoal da AICP, Agência para o Investimento e Comércio Externo de Portugal, EPE;
 
-Beatriz Mateus Coelho Guerra Simões;
+[nome];
 
-Carla Sofia Botelho Lucas;
+[nome];
 
-Carlos Manuel Guerreiro Germano;
+[nome];
 
-Carolina Rodrigues Ribeiro;
+[nome];
 
-Cristiana Vera Mendes Romeira Alves dos Santos Penedo, do mapa de pessoal do PSD;
+[nome], do mapa de pessoal do PSD;
 
-Diana Camões Moreira;
+[nome];
 
-Edgar Alexandre Sampaio Nunes Braz;
+[nome];
 
-Fernando Jorge Oliveira d’Alcântara Corvelo;
+[nome];
 
-Fernando Jorge Pinto Lopes, do mapa de pessoal da Câmara Municipal de Meda;
+[nome], do mapa de pessoal da Câmara Municipal de Meda;
 
-Francisca Maria Fernandes Cosme Ferreira;
+[nome];
 
-Francisco Tinoco Barreto Weinberg de Magalhães;
+[nome];
 
-Gonçalo Resende Fernandes;
+[nome];
 
-Hugo Alberto Dias Cadete;
+[nome];
 
-Jacinta Dantas Barros;
+[nome];
 
-João Pedro de Paiva Pinhel Rosa Domingos, do mapa de pessoal do PSD;
+[nome], do mapa de pessoal do PSD;
 
-Jorge Fernandes Campos da Costa;
+[nome];
 
-José Miguel Filipe Baptista, do mapa de pessoal do Conselho Económico e Social;
+[nome], do mapa de pessoal do Conselho Económico e Social;
 
-José Pedro Araújo Antunes da Silva, do mapa de pessoal do PSD;
+[nome], do mapa de pessoal do PSD;
 
-Lara Maria Marques Cardoso;
+[nome];
 
-Leonor Laviada Morais Pequeno Azevedo;
+[nome];
 
-Liliana Cristina Baião Cabecinha;
+[nome];
 
-Lourenço Farrajota Cristina Bray;
+[nome];
 
-Maria Catarina Vieira Godinho e Santos Barreiros;
+[nome];
 
-Maria Conceição Ventura de Castro;
+[nome];
 
-Marina Samúdio Resende;
+[nome];
 
-Marisa da Conceição Alves Pereira;
+[nome];
 
-Pedro Alexandre Oliveira Cardoso Pinto, do mapa de pessoal da Câmara Municipal de Barcelos;
+[nome], do mapa de pessoal da Câmara Municipal de Barcelos;
 
-Pedro Manuel Ribeiro Tomás;
+[nome];
 
-Ruben Casquinha de Lima;
+[nome];
 
-Rui Crull Tabosa, do mapa da Secretaria-Geral do Ministério da Saúde;
+[nome], do mapa da Secretaria-Geral do Ministério da Saúde;
 
-Rui Maria Cardoso Lopo;
+[nome];
 
-Rui Tiago Pereira Viana;
+[nome];
 
-Sara Teixeira Seruca, do mapa de pessoal do PSD;
+[nome], do mapa de pessoal do PSD;
 
-Silvia Damila Macedo Lino Gonçalves.
+[nome].
 
 Para o cargo de assessor de imprensa:
 
-Cristina Maria Ministra de Carvalho Rita;
+[nome];
 
-José Manuel Feijão de Castro Moura.
+[nome].
 
 Para o cargo de secretária do presidente:
 
-Maria Eduarda Almeida Pedro.
+[nome].
 
 Para o cargo de secretária da direção:
 
-Ana Cristina Marques Barros Lourenço Anglin Castro;
+[nome];
 
-Maria Manuela Apolinário Craveiro Moreira;
+[nome];
 
-Mariana Sofia Palma Reis;
+[nome];
 
 Para o cargo de secretária:
 
-Ana Cristina Serra Bargão Robalo;
+[nome];
 
-Anabela de Jesus Reis Vieira, do mapa de pessoal da Câmara Municipal de Cascais;
+[nome], do mapa de pessoal da Câmara Municipal de Cascais;
 
-Isabel Maria Alves Aguiar Álvaro Leitão Figueiras, do mapa de pessoal do PSD;
+[nome], do mapa de pessoal do PSD;
 
-Isabel Maria Mendonça Nunes Paiva Carvalho, do mapa de pessoal do PSD;
+[nome], do mapa de pessoal do PSD;
 
-Joana Santa Marta de Faria Leal;
+[nome];
 
-Maria João Ferreira dos Reis Teixeira;
+[nome];
 
-Maria de Lurdes Silveira Leitão Ribeiro, do mapa de pessoal do PSD.
+[nome], do mapa de pessoal do PSD.
 
 Para o cargo de motorista:
 
-Hélio Duarte Ferreira Filipe;
+[nome];
 
-Ivo Alcaide da Silva Ramos;
+[nome];
 
-José Luís Abrantes dos Santos Malveiro;
+[nome];
 
-Nuno Miguel Gouveia Coelho;
+[nome];
 
-Paulo Alexandre Canastra Nunes, do mapa de pessoal do PSD;
+[nome], do mapa de pessoal do PSD;
 
-Tadeu Manuel Pereira Vieira, do mapa de pessoal do PSD;
+[nome], do mapa de pessoal do PSD;
 
-Vítor Rafael dos Santos Mendes.
+[nome].
 
 Para o cargo de técnico parlamentar:
 
-Ângelo Manuel Hipólito Samouqueiro;
+[nome];
 
-João Filipe Lopes Samouqueiro.
+[nome].
 
 Para o cargo de consultor de informática:
 
-José Manuel Loureiro Teixeira.
+[nome].
 
 Para o cargo de contabilista:
 
-Clarisse Maria Braga Pacheco.
+[nome].
 
 Para o cargo de designer:
 
-Maria Elisabete Freitas Andrade, do mapa de pessoal do PSD.
+[nome], do mapa de pessoal do PSD.
 
 Para o cargo de técnico de audiovisuais:
 
-Mário Jorge Patinho Correia, do mapa de pessoal do PSD;
+[nome], do mapa de pessoal do PSD;
 
-Gonçalo Filipe da Silva Morgado.
+[nome].
 
 Para o cargo de técnico de informática:
 
-Carlos Manuel Maurício Cristina Pinho.
+[nome].
 
 Os nomeados, com exceção dos motoristas, estão autorizados a exercer atividades de docência em instituições de ensino superior, bem como a exercer atividades compreendidas na respetiva especialidade profissional, nos termos das alíneas a) e b) do n.º 3 do artigo 7.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro. Ficam ainda autorizados a exercer as suas funções em regime de teletrabalho, se assim lhes for determinado e impuserem as necessidades de serviço.»
 

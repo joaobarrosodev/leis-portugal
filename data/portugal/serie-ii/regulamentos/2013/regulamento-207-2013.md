@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -982,7 +984,7 @@ Cascos Históricos
 
 ###### Artigo 65.º — Âmbito e área de aplicação
 
-O presente capítulo aplica-se às áreas edificadas que na cidade de Setúbal estão compreendidas no interior dos limites do perímetro das muralhas medievais e seiscentistas, e pelas áreas edificadas que correspondem aos cascos históricos existentes em Vila Fresca de Azeitão, Vila Nogueira de Azeitão, Aldeia Rica, Aldeia de Irmãos, Oleiros e outros relacionados com sítios arqueológicos.
+O presente capítulo aplica-se às áreas edificadas que na cidade de Setúbal estão compreendidas no interior dos limites do perímetro das muralhas medievais e seiscentistas, e pelas áreas edificadas que correspondem aos cascos históricos existentes em Vila Fresca de Azeitão, Vila [nome], [nome], Aldeia de Irmãos, Oleiros e outros relacionados com sítios arqueológicos.
 
 ###### Artigo 66.º — Trabalhos arqueológicos, achados e obras
 

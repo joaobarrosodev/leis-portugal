@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ validation:
 
 # Edital n.º 309/2006 (2.ª série) - AP
 
-Edital n.º 309/2006 (2.ª série) - AP. - Regulamento para Ascensores, Monta-Cargas, Escadas Mecânicas e Tapetes Rolantes do Município de Lagos. - Célia de Fátima da Assunção Correia, directora do Departamento de Administração Geral, faz público que o Regulamento para Ascensores, Monta-Cargas, Escadas Mecânicas e Tapetes Rolantes do Município de Lagos, anexo ao presente edital, foi aprovado pela Assembleia Municipal de Lagos, na 2.ª reunião da sua sessão ordinária de Abril de 2006, realizada a 2 de Maio de 2006, e entrará em vigor no dia 14 de Junho de 2006, podendo ser consultado no sítio da Câmara Municipal - www.cm-lagos.pt (ligação - balcão virtual) -, ou presencialmente no Gabinete do Munícipe, Edifício dos Paços do Concelho, nas juntas de freguesia e na Secção de Expediente Geral, Edifício da Trindade.
+Edital n.º 309/2006 (2.ª série) - AP. - Regulamento para Ascensores, Monta-Cargas, Escadas Mecânicas e Tapetes Rolantes do Município de Lagos. - [nome], directora do Departamento de Administração Geral, faz público que o Regulamento para Ascensores, Monta-Cargas, Escadas Mecânicas e Tapetes Rolantes do Município de Lagos, anexo ao presente edital, foi aprovado pela Assembleia Municipal de Lagos, na 2.ª reunião da sua sessão ordinária de Abril de 2006, realizada a 2 de Maio de 2006, e entrará em vigor no dia 14 de Junho de 2006, podendo ser consultado no sítio da Câmara Municipal - www.cm-lagos.pt (ligação - balcão virtual) -, ou presencialmente no Gabinete do Munícipe, Edifício dos Paços do Concelho, nas juntas de freguesia e na Secção de Expediente Geral, Edifício da Trindade.
 
 E para geral conhecimento se publica o presente e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 
@@ -257,7 +259,7 @@ c) Monta-cargas - seis anos.
 
 ###### Artigo 9.º — Acidentes
 
-1 - As EMA e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à Câmara Municipal todos os acidentes ocorridos nas instalações no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vítimas mortais.
+1 - [nome] e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à Câmara Municipal todos os acidentes ocorridos nas instalações no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vítimas mortais.
 
 2 - Sempre que dos acidentes resultem vítimas mortais, feridos graves ou prejuízos materiais importantes, deve a instalação ser imobilizada e selada até ser feita uma inspecção às instalações a fim de ser elaborado um relatório técnico que faça a descrição pormenorizada do acidente.
 
@@ -291,9 +293,9 @@ Após a substituição total das instalações a empresa instaladora/EMA deve pr
 
 2 - Os instaladores devem entregar à Câmara Municipal, até 31 de Janeiro e 31 de Julho de cada ano, uma lista em suporte informático com a relação de todas as instalações que colocaram em serviço nos seis meses anteriores.
 
-3 - As EMA devem entregar à Câmara Municipal, até 31 de Outubro de cada ano, lista em suporte informático com a relação das instalações por cuja manutenção sejam responsáveis e que operem neste município.
+3 - [nome] devem entregar à Câmara Municipal, até 31 de Outubro de cada ano, lista em suporte informático com a relação das instalações por cuja manutenção sejam responsáveis e que operem neste município.
 
-4 - As EMA devem participar imediatamente à Câmara Municipal e à EI, por escrito, sempre que assumam a manutenção de uma instalação, procedendo de igual modo logo que cesse esse encargo.
+4 - [nome] devem participar imediatamente à Câmara Municipal e à EI, por escrito, sempre que assumam a manutenção de uma instalação, procedendo de igual modo logo que cesse esse encargo.
 
 5 - Os modelos das listagens referidas nos números anteriores serão fornecidos pela Câmara Municipal de Lagos, às EMA e aos instaladores que o solicitem, em suporte informático.
 
@@ -301,7 +303,7 @@ Após a substituição total das instalações a empresa instaladora/EMA deve pr
 
 1 - A fiscalização do cumprimento das disposições relativas às instalações previstas neste Regulamento compete à Câmara Municipal, sem prejuízo das competências atribuídas a outras entidades.
 
-2 - O disposto no número anterior não prejudica a execução das acções necessárias à realização de auditorias às EMA e EI, no âmbito das competências atribuídas à DGE.
+2 - O disposto no número anterior não prejudica a execução das acções necessárias à realização de auditorias às [nome], no âmbito das competências atribuídas à DGE.
 
 ###### Artigo 15.º — Omissões
 

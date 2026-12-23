@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1709/2009
 
-Por ter saído com inexactidão no DR, 2.ª série, n.º 130, de 8 de Julho de 2009, a pág. 26745, o despacho n.º 15510/2009, rectifica-se o mesmo, e assim onde se lê «Licenciado Carlos Alberto dos Santos Monteiro - procurador-geral-adjunto na Secção de Contencioso Administrativo do Tribunal Central Administrativo Sul» deve ler-se «Licenciado Carlos Alberto de Fátima Rebordão Teixeira - procurador da República no Porto, área de jurisdição cível».
+Por ter saído com inexactidão no DR, 2.ª série, n.º 130, de 8 de Julho de 2009, a pág. [número], o despacho n.º 15510/2009, rectifica-se o mesmo, e assim onde se lê «Licenciado [nome] - procurador-geral-adjunto na Secção de Contencioso Administrativo do Tribunal Central Administrativo Sul» deve ler-se «Licenciado [nome] - procurador da República no Porto, área de jurisdição cível».
 
 9 de Julho de 2009. - O Secretário, Carlos José de Sousa Mendes.
 

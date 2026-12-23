@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1389/2004. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 4 de Novembro de 2004:
 
-Teresa Maria Azevedo Alves Pinto, enfermeira especialista do quadro de pessoal do extinto Hospital de São Teotónio - Viseu - nomeada, precedendo concurso público, enfermeira-chefe da carreira de enfermagem do quadro de pessoal deste mesmo Hospital, com exoneração das actuais funções à data da aceitação. (Isento de visto do Tribunal de Contas.)
+[nome], enfermeira especialista do quadro de pessoal do extinto Hospital de São Teotónio - Viseu - nomeada, precedendo concurso público, enfermeira-chefe da carreira de enfermagem do quadro de pessoal deste mesmo Hospital, com exoneração das actuais funções à data da aceitação. (Isento de visto do Tribunal de Contas.)
 
 9 de Novembro de 2004. - O Administrador da Área de Recursos Humanos, Luís Botelho.

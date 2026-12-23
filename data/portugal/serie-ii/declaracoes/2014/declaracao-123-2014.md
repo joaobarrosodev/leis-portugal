@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 123/2014
 
-Por despacho do Ministro da Administração Interna, de 4 de junho de 2014, foi aplicada a pena disciplinar de separação de serviço, nos termos das disposições conjugadas dos artigos 27.º, alínea e), e 33.º, conjugados com os artigos 21.º, n.os 1 e 2, alíneas c) e e), 41.º, n.º 2, alínea c), e 43.º, todos do Regulamento de Disciplina da Guarda Nacional Republicana, ao cabo n.º 1876193, António Manuel Pinto Gomes, do Comando Territorial de Aveiro da Guarda Nacional Republicana.
+Por despacho do Ministro da Administração Interna, de 4 de junho de 2014, foi aplicada a pena disciplinar de separação de serviço, nos termos das disposições conjugadas dos artigos 27.º, alínea e), e 33.º, conjugados com os artigos 21.º, n.os 1 e 2, alíneas c) e e), 41.º, n.º 2, alínea c), e 43.º, todos do Regulamento de Disciplina da Guarda Nacional Republicana, ao cabo n.º [número], [nome], do Comando Territorial de Aveiro da Guarda Nacional Republicana.
 
 (Esta declaração é feita nos termos dos artigos 36.º, n.º 2, e 106.º n.º 4, ambos do RDGNR - [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620) de 1 de setembro.)
 

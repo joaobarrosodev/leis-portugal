@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Preâmbulo
 
 A biblioteca da Faculdade de Medicina da Universidade do Porto remonta ao ano de 1825, altura da criação das Régias Escolas de Cirurgia de Lisboa e Porto.
 
-Em 1868, o Prof. Gomes Coelho (Júlio Dinis), então bibliotecário por ser Lente-Secretário, segundo o regulamento da Escola, pediu autorização para regulamentar os serviços da biblioteca.
+Em 1868, o Prof. [nome] ([nome]), então bibliotecário por ser Lente-Secretário, segundo o regulamento da Escola, pediu autorização para regulamentar os serviços da biblioteca.
 
 Quando a Escola Médico-Cirúrgica passou para a então criada Faculdade de Medicina, em 1911, ainda se encontrava situada na Cerca do Carmo permanecendo nesse local até à inauguração do Hospital de S. João, em 24 de junho de 1959. Dotado este estabelecimento de Estatuto de Hospital Universitário, a Faculdade de Medicina passou a deter instalações próprias e ensino clínico próprio, reservando, na altura, uma área para a Biblioteca que ficava distribuída pelo Piso 6 e Piso 02.
 
-Atualmente a Biblioteca da FMUP encontra-se localizada no complexo de edifícios que integra o CIM - Centro de Investigação Médica - que foi inaugurado em 2012 por sua Ex.ª o Senhor Presidente da República Prof. Doutor Aníbal Cavaco Silva.
+Atualmente a Biblioteca da FMUP encontra-se localizada no complexo de edifícios que integra o CIM - Centro de Investigação Médica - que foi inaugurado em 2012 por sua Ex.ª o Senhor Presidente da República Prof. Doutor [nome].
 
 O carácter normativo deste Regulamento inspira-se nas melhores práticas de instituições congéneres, nacionais e estrangeiras. Merece especial referência a observância, por parte dos profissionais desta Biblioteca, do conteúdo do Código de Ética Profissional aprovado pela Associação Portuguesa de Bibliotecários, Arquivistas e Documentalistas (APBAD), pela Associação Portuguesa de Documentação e Informação na Saúde (APDIS) e pela Associação Portuguesa para o Desenvolvimento da Informação Científica e Técnica (INCITE). Importa igualmente referir que a Biblioteca da FMUP enquadra a sua atividade de acordo com os princípios gerais contidos nos manifestos da IFLA/UNESCO para as Bibliotecas, com especial destaque para o princípio que estabelece o direito à liberdade intelectual, de especial importância numa instituição académica. Este princípio, referido no Artigo 19 da Declaração Universal dos Direitos Humanos, é expressamente reconhecido pelo Comité para o Livre Acesso à Informação e Liberdade de Expressão (FAIFE) da IFLA, e é dado por adquirido nas principais instituições documentais das sociedades democráticas.
 

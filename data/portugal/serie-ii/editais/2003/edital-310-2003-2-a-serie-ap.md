@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1116,7 +1118,7 @@ As montras não são consideradas como ornamentos e não podem formar saliência
 
 ###### Artigo 97.º — Património arquitectónico
 
-Nos núcleos de interesse histórico e arquitectónico, nomeadamente na vila de Almodôvar e nas áreas antigas de Santa Clara-a-Nova, Santa Cruz, Gomes Aires, São Barnabé, Graça de Padrões e Rosário, demarcadas nas plantas em anexo ao presente Regulamento, as intervenções urbanísticas estão sujeitas aos seguintes condicionalismos:
+Nos núcleos de interesse histórico e arquitectónico, nomeadamente na vila de Almodôvar e nas áreas antigas de Santa Clara-a-Nova, Santa Cruz, [nome], São Barnabé, [nome], demarcadas nas plantas em anexo ao presente Regulamento, as intervenções urbanísticas estão sujeitas aos seguintes condicionalismos:
 
 1) As construções a executar de raiz terão de integrar-se nas características da envolvente e respeitar alinhamentos e cérceas;
 

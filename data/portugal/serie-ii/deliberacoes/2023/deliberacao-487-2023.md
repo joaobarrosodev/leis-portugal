@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 487/2023
 
-Na sequência de procedimento concursal comum publicado no Diário da República, 2.ª série, n.º 91, de 11/05/2022 ([Aviso n.º 9527/2022](https://diariodarepublica.pt/dr/detalhe/aviso/9527-2022-183294130)), por deliberação do Conselho de Administração de 06/04/2023, transitam para a categoria de Assistente Graduado Sénior de Medicina Interna da carreira especial médica, Dr.ª Ana Paula Gomes Pona Augusto Pisco e Dr.ª Ana Teresa Nobre Duque Monteiro Leite Marques Xavier, em regime de contrato de trabalho em funções públicas por tempo indeterminado, com efeitos à data de publicação.
+Na sequência de procedimento concursal comum publicado no Diário da República, 2.ª série, n.º 91, de 11/05/2022 ([Aviso n.º 9527/2022](https://diariodarepublica.pt/dr/detalhe/aviso/9527-2022-183294130)), por deliberação do Conselho de Administração de 06/04/2023, transitam para a categoria de Assistente Graduado Sénior de Medicina Interna da carreira especial médica, Dr.ª [nome] e Dr.ª [nome], em regime de contrato de trabalho em funções públicas por tempo indeterminado, com efeitos à data de publicação.
 
 18 de abril de 2023. - A Presidente do Conselho de Administração, Teresa Carneiro.
 

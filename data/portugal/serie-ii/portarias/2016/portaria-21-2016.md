@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:73398570:por
 title: Portaria n.º 21/2016
 short_title: null
-summary: Lotação completa e normal do NRP Schultz Xavier
+summary: Lotação completa e normal do NRP [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ validation:
 
 # Portaria n.º 21/2016
 
-Decorrente do processo de ajustamento organizacional da Marinha e considerando ainda a necessidade de agilizar a afetação de pessoal aos cargos a desempenhar a bordo, torna-se necessário rever a lotação completa e normal do NRP Schultz Xavier;
+Decorrente do processo de ajustamento organizacional da Marinha e considerando ainda a necessidade de agilizar a afetação de pessoal aos cargos a desempenhar a bordo, torna-se necessário rever a lotação completa e normal do NRP [nome];
 
 Assim, no uso da competência que me é conferida pelo artigo 17.º da Lei Orgânica de Bases da Organização das Forças Armadas (LOBOFA) (1), e nos termos do disposto no artigo 1.11 do Regulamento Interno das Forças e Unidades Navais (RIFUN), determino que:
 
 ###### Artigo Único
 
-1 - A lotação completa e normal do NRP Schultz Xavier é a que consta no mapa anexo à presente portaria e da qual faz parte integrante;
+1 - A lotação completa e normal do NRP [nome] é a que consta no mapa anexo à presente portaria e da qual faz parte integrante;
 
 2 - É revogada a Portaria do Almirante Chefe do Estado-Maior da Armada n.º 997/2001 (2), de 23 de maio, alterada pelas Portarias do Almirante Chefe do Estado-Maior da Armada n.º 1870/2001 (3), de 31 de outubro, n.º 479/2002 (4), de 28 de fevereiro, n.º 1196/2003 (5), de 11 de setembro, e n.º 536/2005 (6), de 19 de abril.
 
@@ -110,7 +112,7 @@ Assim, no uso da competência que me é conferida pelo artigo 17.º da Lei Orgâ
 
 12-01-2016. - O Almirante Chefe do Estado-Maior da Armada, Luís Manuel Fourneaux Macieira Fragoso, Almirante.
 
-## ANEXO — Lotação completa e normal do NRP Schultz Xavier
+## ANEXO — Lotação completa e normal do NRP [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2016/02/022000000/0385703858.pdf)
 

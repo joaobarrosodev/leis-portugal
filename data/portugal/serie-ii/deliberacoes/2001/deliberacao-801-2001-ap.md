@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 801/2001 - AP. - Por deliberação do conselho de administração do Hospital Doutor José Maria Grande de 28 de Março de 2001:
 
-Mónica Esther Guerrero Perez e Miguel Angel Fernandez Romero, internos do internato complementar de cirurgia geral - autorizada a passagem ao regime de trabalho de dedicação exclusiva de quarenta e duas horas semanais, com efeitos a 1 de Março de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], internos do internato complementar de cirurgia geral - autorizada a passagem ao regime de trabalho de dedicação exclusiva de quarenta e duas horas semanais, com efeitos a 1 de Março de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 30 de Março de 2001. - O Director, João do Carmo Dias.

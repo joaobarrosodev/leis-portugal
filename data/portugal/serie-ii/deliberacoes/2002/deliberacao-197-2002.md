@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 197/2002. - O conselho de administração do INFARMED, Instituto Nacional da Farmácia e do Medicamento, tendo em conta que:
 
-Através da deliberação n.º 1088/2001, de 2 de Julho, publicada no Diário da República, 2.ª série, n.º 185, de 10 de Agosto de 2001, foi por este conselho de administração autorizada a transferência da Farmácia Matilde Augusta, sita na Rua do Presidente Arriaga, 39, freguesia dos Prazeres, concelho e distrito de Lisboa, para o Pátio de São João de Brito, Estrada da Torre, bloco B-4, loja 1, rés-do-chão, concelho e distrito de Lisboa;
+Através da deliberação n.º 1088/2001, de 2 de Julho, publicada no Diário da República, 2.ª série, n.º 185, de 10 de Agosto de 2001, foi por este conselho de administração autorizada a transferência da Farmácia [nome], sita na Rua [morada], freguesia dos Prazeres, concelho e distrito de Lisboa, para o Pátio de São João de Brito, Estrada da Torre, bloco B-4, loja 1, rés-do-chão, concelho e distrito de Lisboa;
 
 De entre os pressupostos da autorização concedida contava-se o facto de constar do processo uma certidão emitida pela Câmara Municipal de Lisboa em 20 de Março de 2001 (informação n.º 40/DIU/2001, fl. 5, processo n.º 4045/DOGEC/ PG/2001), nos termos da qual o local proposto distava de 520,30 m da Farmácia Alto do Lumiar, sita na Rua de Maria Carlota, lote 2, loja 3, em Lisboa;
 
@@ -104,9 +106,9 @@ A tudo acresce o facto de não ter sido publicado o aviso previsto no n.º 3 des
 
 deliberou o seguinte:
 
-1 - Revogar, nos termos do artigo 141.º, n.º 1, do Código do Procedimento Administrativo, a autorização de transferência da Farmácia Matilde Augusta e ordenar que o processo baixe à Comissão de Avaliação de Transferências, a fim de, com observância do formalismo legal, ser reapreciado o pedido e produzida a prova necessária à completa dilucidação da questão da distância à Farmácia Alto do Lumiar e de outras questões que eventualmente se suscitem.
+1 - Revogar, nos termos do artigo 141.º, n.º 1, do Código do Procedimento Administrativo, a autorização de transferência da Farmácia [nome] e ordenar que o processo baixe à Comissão de Avaliação de Transferências, a fim de, com observância do formalismo legal, ser reapreciado o pedido e produzida a prova necessária à completa dilucidação da questão da distância à Farmácia Alto do Lumiar e de outras questões que eventualmente se suscitem.
 
-2 - Nos termos do disposto no artigo 103.º, n.º 1, alínea a), do Código do Procedimento Administrativo, encontra-se dispensada a audiência prévia da proprietária da Farmácia Matilde Augusta, porquanto, atento o prazo para revogação das deliberações inválidas previsto no artigo 141.º, n.º 1, do Código do Procedimento Administrativo, a presente deliberação se revela urgente.
+2 - Nos termos do disposto no artigo 103.º, n.º 1, alínea a), do Código do Procedimento Administrativo, encontra-se dispensada a audiência prévia da proprietária da Farmácia [nome], porquanto, atento o prazo para revogação das deliberações inválidas previsto no artigo 141.º, n.º 1, do Código do Procedimento Administrativo, a presente deliberação se revela urgente.
 
 3 - A presente deliberação deve ser publicada no Diário da República, 2.ª série.
 

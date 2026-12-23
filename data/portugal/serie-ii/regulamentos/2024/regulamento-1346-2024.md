@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -291,8 +293,8 @@ QUADRO N.º 3
 | Educação, Currículo e Multiculturalismo | FEG | Semestral | 140 |  |  |  |  | 24 |  |  | 8 | 32 | 5 | a) |  |
 | Gestão Flexível do Currículo e da Integração Curricular | FEG | Semestral | 140 |  |  |  |  | 24 |  |  | 8 | 32 | 5 | a) |  |
 | Opção condicionada 4 a 5 | O Médio Oriente Antigo: Sociedades e Culturas | FAD | Semestral | 280 |  |  |  |  | 48 |  |  | 16 | 64 | 10 | b) |
-| Origem e Formação das Religiões na Ásia Antiga | FAD | Semestral | 280 |  |  |  |  | 48 |  |  | 16 | 64 | 10 | b) |  |
-|  | Reis e Deuses | FAD | Semestral | 280 |  |  |  |  | 48 |  |  | 16 | 64 | 10 | b) |
+| Origem e Formação das Religiões na [nome] | FAD | Semestral | 280 |  |  |  |  | 48 |  |  | 16 | 64 | 10 | b) |  |
+|  | [nome] | FAD | Semestral | 280 |  |  |  |  | 48 |  |  | 16 | 64 | 10 | b) |
 |  | História da Cidade Medieval | FAD | Semestral | 280 |  |  |  |  | 48 |  |  | 16 | 64 | 10 | b) |
 |  | Sistemas de Poderes na Idade Média | FAD | Semestral | 280 |  |  |  |  | 48 |  |  | 16 | 64 | 10 | b) |
 |  | Sociedade e Cultura na Idade Média | FAD | Semestral | 280 |  |  |  |  | 48 |  |  | 16 | 64 | 10 | b) |

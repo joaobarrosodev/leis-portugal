@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Considerando o disposto no n.º 2 do artigo 15.º e nos n.os 1 e 3 do 16.º, amb
 
 1 - Proceder à distribuição de pelouros pelos membros da comissão diretiva do PESSOAS 2030, nos seguintes termos:
 
-1.1 - Presidente da comissão diretiva - Ana Isabel Mota da Silva Coelho
+1.1 - Presidente da comissão diretiva - [nome]
 
 a) Coordenação geral do Programa;
 
@@ -120,7 +122,7 @@ Unidade de Gestão de Sistemas de Informação e Inovação (USII);
 
 Unidade de Gestão Financeira e Institucional (UGFI).
 
-1.2 - Vogal executivo da comissão diretiva - Joaquim José de Pina Antunes Bernardo
+1.2 - Vogal executivo da comissão diretiva - [nome]
 
 a) Coordenação das seguintes unidades transversais do secretariado técnico do PESSOAS 2030:
 
@@ -140,7 +142,7 @@ Unidade de Encerramento 2 (UE2);
 
 Coordenação de Encerramento 2 (CE2).
 
-1.3 - Vogal executiva da comissão diretiva - Sandra Lopes de Castro Tavares
+1.3 - Vogal executiva da comissão diretiva - [nome]
 
 a) Coordenação das seguintes unidades transversais do secretariado técnico do PESSOAS 2030:
 
@@ -164,20 +166,20 @@ Coordenação de Encerramento 1 (CE1).
 
 2.1 - Na presidente e vogais executivos da comissão diretiva do PESSOAS 2030, a faculdade de praticar os atos previstos e assumir as competências previstas nas alíneas a), b), c), e), f), j), l), n) o), p), q), s), t), u), v), w), x), y), z), aa), bb), ff), ii), jj), kk), ll), mm), nn), oo), pp), qq) e rr) do n.º 1 do artigo 15.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, de acordo com a respetiva distribuição dos pelouros.
 
-3 - Nos termos do n.º 3 do artigo 16.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, a presidente da comissão diretiva delega nos vogais executivos da comissão diretiva, Joaquim José de Pina Antunes Bernardo e Sandra Lopes de Castro Tavares, as competências previstas no n.º 1 do mesmo artigo para as áreas de intervenção do PESSOAS 2030 que lhes ficam afetas pelo n.º 2.1. da presente deliberação.
+3 - Nos termos do n.º 3 do artigo 16.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, a presidente da comissão diretiva delega nos vogais executivos da comissão diretiva, [nome], as competências previstas no n.º 1 do mesmo artigo para as áreas de intervenção do PESSOAS 2030 que lhes ficam afetas pelo n.º 2.1. da presente deliberação.
 
 4 - Nas faltas, ausências ou impedimentos dos membros da comissão diretiva do PESSOAS 2030, as suas competências próprias e delegadas são exercidas nos seguintes termos:
 
-a) A presidente da comissão diretiva, Ana Isabel Mota da Silva Coelho, é substituída pelo vogal executivo, Joaquim José de Pina Antunes Bernardo;
+a) A presidente da comissão diretiva, [nome], é substituída pelo vogal executivo, [nome];
 
-b) O vogal executivo, Joaquim José de Pina Antunes Bernardo, é substituído pela vogal executiva Sandra Lopes de Castro Tavares;
+b) O vogal executivo, [nome], é substituído pela vogal executiva [nome];
 
-c) A vogal executiva, Sandra Lopes de Castro Tavares, é substituída pela presidente da comissão diretiva, Ana Isabel Mota da Silva Coelho.
+c) A vogal executiva, [nome], é substituída pela presidente da comissão diretiva, [nome].
 
 5 - A presente deliberação produz efeitos a 1 de julho de 2023, ficando ratificados, nos termos do artigo 164.º do Código do Procedimento Administrativo, todos os atos que tenham sido praticados no âmbito das competências agora delegadas.
 
 Visto e aprovado em 03 de novembro de 2023.
 
-18 de dezembro de 2023. - Pela Comissão Diretiva, a Presidente da Comissão Diretiva do PESSOAS 2030, Ana Isabel Mota da Silva Coelho.
+18 de dezembro de 2023. - Pela Comissão Diretiva, a Presidente da Comissão Diretiva do PESSOAS 2030, [nome].
 
 317176378

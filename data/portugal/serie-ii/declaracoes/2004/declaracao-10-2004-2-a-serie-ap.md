@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 10/2004 (2.ª série) - AP. - Por despacho do conselho de administração do Hospital de Cândido de Figueiredo, Tondela, de 23 de Março de 2004:
 
-Nuno Fernando Matos Damas Areias Avidago, técnico de diagnóstico e terapêutica principal, área de radiologia - autorizada, a prorrogação das funções de coordenador, pelo período de mais um ano, com efeitos a 25 de Setembro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de diagnóstico e terapêutica principal, área de radiologia - autorizada, a prorrogação das funções de coordenador, pelo período de mais um ano, com efeitos a 25 de Setembro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 25 de Março de 2004. - A Presidente do Conselho de Administração, Ana Maria Abrantes Mendes Abrantes.

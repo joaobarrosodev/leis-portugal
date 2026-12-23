@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1005/2010
 
-Por ter sido publicado com inexactidão o aviso n.º 26373/2007 (Diário da República, 2.ª série, n.º 251, de 31 de Dezembro de 2007), relativo à concessão da nacionalidade portuguesa, por naturalização, rectifica-se que onde se lê «Evgenia Vladimirovna Chvets» deve ler-se «Eugénia Chvets».
+Por ter sido publicado com inexactidão o aviso n.º 26373/2007 (Diário da República, 2.ª série, n.º 251, de 31 de Dezembro de 2007), relativo à concessão da nacionalidade portuguesa, por naturalização, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 17 de Maio de 2010. - Pelo Director Nacional, Maria Helena Bastos Martins.
 

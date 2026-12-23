@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Portaria n.º 79/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Força Aérea, na sequência do Acórdão do STA de 20 de Maio de 1999, e ao abrigo do disposto na alínea a) do n.º 4 do artigo 8.º da [Lei n.º 111/91](https://diariodarepublica.pt/dr/detalhe/lei/111-1991-404104), de 29 de Agosto, nos termos dos artigos 138.º e 146.º do Código do Procedimento Administrativo, que fique nula e de nenhum efeito a portaria n.º 420/97 (2.ª série), publicada no Diário da República, 2.ª série, n.º 159, de 12 de Julho de 1997, e que seja repristinada a portaria n.º 211/97 (2.ª série), publicada no Diário da República, 2.ª série, n.º 109, de 12 de Maio de 1997, referente à rectificação da antiguidade do posto de major do oficial em seguida mencionado:
 
-MAJ TPAA 024739-B, Albertino da Costa Henriques - CFMTFA.
+MAJ TPAA [número], [nome] - CFMTFA.
 
 28 de Setembro de 1999. - O Chefe do Estado-Maior da Força Aérea, Manuel José Alvarenga de Sousa Santos, general.

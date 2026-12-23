@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1872082:por
 title: Deliberação n.º 2686/2009
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com Vítor Manuel Alexandre dos Santos
+summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 2686/2009
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., datada de 9 de Setembro de 2009 precedendo de concurso interno de Acesso Limitado para provimento de um lugar na categoria de Enfermeiro Especialista, área de enfermagem de reabilitação da carreira de Enfermagem, do mapa residual de pessoal do Ex-Hospital do Barlavento Algarvio, autorizado a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com Vítor Manuel Alexandre dos Santos, ao abrigo do disposto no artigo 41.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852) de 8 de Novembro, conjugado com o n.º 3 do artigo 9.º e artigo 20.º, todos da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro e do n.º 3 do artigo 17.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11 de Setembro, com efeitos à data da publicação. (Isento de Fiscalização Prévia do Tribunal de Contas)
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento [nome], E. P. E., datada de 9 de Setembro de 2009 precedendo de concurso interno de Acesso Limitado para provimento de um lugar na categoria de Enfermeiro Especialista, área de enfermagem de reabilitação da carreira de Enfermagem, do mapa residual de pessoal do Ex-Hospital do [nome], autorizado a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com [nome], ao abrigo do disposto no artigo 41.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852) de 8 de Novembro, conjugado com o n.º 3 do artigo 9.º e artigo 20.º, todos da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro e do n.º 3 do artigo 17.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11 de Setembro, com efeitos à data da publicação. (Isento de Fiscalização Prévia do Tribunal de Contas)
 
 17 de Setembro de 2009. - A Vogal do Conselho de Administração, Maria da Conceição Chagas Saúde.
 

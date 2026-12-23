@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,16 +86,16 @@ validation:
 
 Deliberação n.º 389/2005 - AP. - Por deliberação de 7 de Dezembro de 2004 do conselho de administração da Administração Regional de Saúde do Norte, foram ratificados os contratos de trabalho a termo resolutivo certo, pelo período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Lousada, dos enfermeiros abaixo designados:
 
-Ana Cristina Lemos Pereira - início em 20 de Agosto de 2004.
+[nome] - início em 20 de Agosto de 2004.
 
-Ana Isabel Ribeiro Peixoto - início em 20 de Agosto de 2004.
+[nome] - início em 20 de Agosto de 2004.
 
-Célia Fernanda Silva Soares - início em 6 de Setembro de 2004.
+[nome] - início em 6 de Setembro de 2004.
 
-Estela Luciana Cardoso Vieira - início em 20 de Agosto de 2004.
+[nome] - início em 20 de Agosto de 2004.
 
-Gisela Patrícia Barbosa Monteiro - início em 30 de Setembro de 2004.
+[nome] - início em 30 de Setembro de 2004.
 
-Nuno Alexandre Batista Meireles - início em 20 de Agosto de 2004.
+[nome] - início em 20 de Agosto de 2004.
 
 17 de Janeiro de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

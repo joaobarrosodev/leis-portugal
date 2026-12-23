@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,19 +120,19 @@ I - O Conselho de Administração da Unidade Local de Saúde da Lezíria, E. P. 
 
 1.6 - Todos os atos entretanto praticados.
 
-2 - Na Diretora Clínica, Dr.ª Teresa Maria Martins Rodrigues, as competências de coordenação das áreas, Serviços Clínicos dos Cuidados de Saúde Hospitalares, Serviço de Nutrição, Serviço de Psicologia, Serviço Farmacêutico, Gabinete do Cidadão, Serviço de Assistência Espiritual e Religiosa, TSDT, Gabinete de Formação, Comissão de Coordenação Oncológica, Comissão de Emergência e Catástrofe, Comissão de Humanização (partilhado com a Enf.ª Diretora), Comissão Técnica de Certificação da Interrupção da Gravidez, Comissão Transfusional, Direção do Internato Médico, Grupo Coordenador da Violência contra os Profissionais de Saúde no Local de Trabalho, Grupo de Coordenação Local do Programa de Prevenção e Controlo de Infeções e de Resistência aos Antimicrobianos, Grupo de Nutrição Entérica e Parentérica, Conselho Técnico dos Técnicos Superiores de Diagnóstico e Terapêutica, incluindo, relativamente ao pessoal médico, a competência para:
+2 - Na Diretora Clínica, Dr.ª [nome], as competências de coordenação das áreas, Serviços Clínicos dos Cuidados de Saúde Hospitalares, Serviço de Nutrição, Serviço de Psicologia, Serviço Farmacêutico, Gabinete do Cidadão, Serviço de Assistência Espiritual e Religiosa, TSDT, Gabinete de Formação, Comissão de Coordenação Oncológica, Comissão de Emergência e Catástrofe, Comissão de Humanização (partilhado com a Enf.ª Diretora), Comissão Técnica de Certificação da Interrupção da Gravidez, Comissão Transfusional, Direção do Internato Médico, Grupo Coordenador da Violência contra os Profissionais de Saúde no Local de Trabalho, Grupo de Coordenação Local do Programa de Prevenção e Controlo de Infeções e de Resistência aos Antimicrobianos, Grupo de Nutrição Entérica e Parentérica, Conselho Técnico dos Técnicos Superiores de Diagnóstico e Terapêutica, incluindo, relativamente ao pessoal médico, a competência para:
 
 2.1 - Autorizar a mobilidade entre os vários Serviços e Unidades Funcionais;
 
 2.2 - Autorizar a constituição das equipas de urgência e a substituição pontual dos seus elementos.
 
-3 - Na Enfermeira Diretora, Enf.ª Maria de Fátima dos Santos Lopes, as competências da gestão no âmbito da enfermagem nas Áreas Clínicas, bem como as competências relativas à Direção de Enfermagem, Serviço Social, Serviço de Informações e Relações Públicas, Comissão de Humanização (partilhado com Diretora Clínica Cuidados Saúde Hospitalares), Comissão de Prevenção e Tratamento de Feridas, Unidade de Esterilização, Responsabilidade dos Recursos Humanos de Enfermagem, Assistentes Operacionais e Técnicos Auxiliares de Saúde, relativamente ao pessoal de enfermagem e aos assistentes operacionais inseridos nas áreas clínicas, a competência para:
+3 - Na Enfermeira Diretora, Enf.ª [nome], as competências da gestão no âmbito da enfermagem nas Áreas Clínicas, bem como as competências relativas à Direção de Enfermagem, Serviço Social, Serviço de Informações e Relações Públicas, Comissão de Humanização (partilhado com Diretora Clínica Cuidados Saúde Hospitalares), Comissão de Prevenção e Tratamento de Feridas, Unidade de Esterilização, Responsabilidade dos Recursos Humanos de Enfermagem, Assistentes Operacionais e Técnicos Auxiliares de Saúde, relativamente ao pessoal de enfermagem e aos assistentes operacionais inseridos nas áreas clínicas, a competência para:
 
 3.1 - Autorizar a mobilidade entre os vários Serviços e Unidades Funcionais
 
 3.2 - Aprovar o plano anual de férias dos trabalhadores e quaisquer alterações a ele referentes, autorizar o gozo de férias antes da sua aprovação.
 
-4 - No Vogal Executivo, Dr. Hugo Filipe Patrício da Costa, as competências da gestão nas áreas de Serviço de Planeamento e Controlo de Gestão, Serviço de Gestão Financeira, Serviço de Gestão Hoteleira, Serviço de Instalações e Equipamentos, Serviço de Gestão de Doentes, incluindo a competência para:
+4 - No Vogal Executivo, Dr. [nome], as competências da gestão nas áreas de Serviço de Planeamento e Controlo de Gestão, Serviço de Gestão Financeira, Serviço de Gestão Hoteleira, Serviço de Instalações e Equipamentos, Serviço de Gestão de Doentes, incluindo a competência para:
 
 4.1 - Autorizar despesas de conservação, reparação e beneficiação das instalações até ao montante de 250.000€;
 
@@ -168,7 +170,7 @@ I - O Conselho de Administração da Unidade Local de Saúde da Lezíria, E. P. 
 
 4.18 - Aprovar o plano anual de férias dos trabalhadores e quaisquer alterações a ele referentes, autorizar o gozo de férias antes da sua aprovação.
 
-5 - No Vogal Executivo, Dr. Hugo Miguel Garcia de Sousa, as competências de gestão nas áreas de Comissão de Integração de Cuidados de Saúde, Comissão de Qualidade e Segurança do Doente, Encarregado da Proteção de Dados, Serviço de Gestão da Qualidade, Serviço de Gestão de Cuidados Saúde Primários, Serviço de Gestão de Tecnologias e Informação, Serviço de Segurança e Saúde no Trabalho, Serviço de Recursos Humanos, incluindo a competência para:
+5 - No Vogal Executivo, Dr. [nome], as competências de gestão nas áreas de Comissão de Integração de Cuidados de Saúde, Comissão de Qualidade e Segurança do Doente, Encarregado da Proteção de Dados, Serviço de Gestão da Qualidade, Serviço de Gestão de Cuidados Saúde Primários, Serviço de Gestão de Tecnologias e Informação, Serviço de Segurança e Saúde no Trabalho, Serviço de Recursos Humanos, incluindo a competência para:
 
 5.1 - Autorizar despesas de conservação, reparação e beneficiação das instalações até ao montante de 250.000€;
 

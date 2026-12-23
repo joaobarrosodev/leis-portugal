@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,7 +131,7 @@ Prazo de execução de 12 meses;
 
 Opção pelo critério de adjudicação do mais baixo preço, bem como relativamente à tramitação procedimental, propõe-se que sejam convidadas as seguintes entidades:
 
-José Nunes Pereira - Soc. de Construções, S. A.;
+[nome] - Soc. de Construções, S. A.;
 
 Ladário - Soc. de Construções, Lda;
 

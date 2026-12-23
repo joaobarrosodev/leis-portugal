@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ validation:
 
 # Declaração n.º 153/2015
 
-Por despacho de S. Ex.ª a Ministra da Administração Interna, de 24 de junho de 2015, foi aplicada ao Guarda do quadro de Infantaria, NM 2040616, Pedro Joel dos Santos Carvalho, a pena disciplinar de suspensão agravada por 240 (duzentos e quarenta) dias, nos termos do disposto no artigo 31.º, n.os 1 e 2, por referência ao disposto na alínea d) do artigo 27.º, do RDGNR, na versão dada pela [Lei n.º 66/2014](https://diariodarepublica.pt/dr/detalhe/lei/66-2014-56376286), de 28 de agosto.
+Por despacho de S. Ex.ª a Ministra da Administração Interna, de 24 de junho de 2015, foi aplicada ao Guarda do quadro de Infantaria, NM [número], [nome], a pena disciplinar de suspensão agravada por 240 (duzentos e quarenta) dias, nos termos do disposto no artigo 31.º, n.os 1 e 2, por referência ao disposto na alínea d) do artigo 27.º, do RDGNR, na versão dada pela [Lei n.º 66/2014](https://diariodarepublica.pt/dr/detalhe/lei/66-2014-56376286), de 28 de agosto.
 
 (Esta Declaração é feita nos termos do artigo 36.º, n.º 3, do Regulamento de Disciplina da Guarda Nacional Republicana aprovado em anexo à [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620) de 1 de setembro, com as alterações introduzidas pela [Lei n.º 66/2014](https://diariodarepublica.pt/dr/detalhe/lei/66-2014-56376286), de 28 de agosto.)
 
-6 de julho de 2015. - O Diretor de Justiça e Disciplina, José Carlos Alves Gorgulho Santos, Tenente-Coronel.
+6 de julho de 2015. - O Diretor de Justiça e Disciplina, [nome], Tenente-Coronel.
 
 208789777

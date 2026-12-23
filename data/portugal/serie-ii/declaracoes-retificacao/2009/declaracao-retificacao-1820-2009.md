@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:756666:por
 title: Declaração de Rectificação n.º 1820/2009
 short_title: null
-summary: Rectifica a designação de subdirectora e adjuntos do director do Agrupamento de Escolas da Nazaré
+summary: Rectifica a designação de subdirectora e adjuntos do director do Agrupamento de Escolas [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de rectificação n.º 1820/2009
 
-Jorge Augusto Sousa, Director do Agrupamento de Escolas da Nazaré, nos termos do ponto 5, do artigo 21.º, do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril e em conformidade com a alínea b), do ponto 1, do artigo 2.º do [Despacho n.º 9745/2009](https://diariodarepublica.pt/dr/detalhe/despacho/9745-2009-1232481), de 8 de Abril, onde se lê "nomeio" deve ler-se "designo" em 01/07/2009, Subdirectora a professora, Maria Carlos Quinzico Delgado, e Adjuntos, os professores João José Ribeiro Magueta, Maria Carlos Gonçalves Marques Cordeiro Fernandes e Vítor Manuel Esgaio Balau.
+[nome], [nome], nos termos do ponto 5, do artigo 21.º, do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril e em conformidade com a alínea b), do ponto 1, do artigo 2.º do [Despacho n.º 9745/2009](https://diariodarepublica.pt/dr/detalhe/despacho/9745-2009-1232481), de 8 de Abril, onde se lê "nomeio" deve ler-se "designo" em 01/07/2009, Subdirectora a professora, [nome], e Adjuntos, os professores [nome], [nome].
 
 1 de Julho de 2009. - O Director, Jorge Augusto Sousa.
 

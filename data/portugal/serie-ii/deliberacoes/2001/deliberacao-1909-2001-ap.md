@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 1909/2001 - AP. - Por deliberação do conselho de administra
 
 Autorizada a atribuição do regime de horário acrescido, quarenta e duas horas semanais, pelo período de um ano, às enfermeiras a seguir identificadas, da Administração Regional de Saúde do Norte/Sub-Região de Saúde do Porto, Centro de Saúde da Trofa:
 
-Maria Antónia Santos Pinto Cabo - início em 24 de Setembro de 2001.
+[nome] - início em 24 de Setembro de 2001.
 
-Maria Helena Campos Couto - início em 1 de Outubro de 2001.
+[nome] - início em 1 de Outubro de 2001.
 
-Mónica Azevedo Mesquita Costa - início em 24 de Setembro de 2001.
+[nome] - início em 24 de Setembro de 2001.
 
 12 de Outubro de 2001. - Pelo Coordenador Sub-Regional, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

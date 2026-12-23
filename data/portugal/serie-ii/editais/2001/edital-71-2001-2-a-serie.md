@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,7 +150,7 @@ j) Quatro exemplares dos diplomas dos cursos referidos.
 
 7.2 - Diploma de mestrado na área de Gestão de Projectos;
 
-7.3 - Formação específica na área CAD/CAE, nomeadamente AutoCAD 2D e 3D, AutoCAD Mechanical, Mechanical Desktop, SoliWorks, Comos Works, etc.
+7.3 - Formação específica na área CAD/CAE, nomeadamente AutoCAD 2D e 3D, AutoCAD Mechanical, Mechanical Desktop, SoliWorks, [nome], etc.
 
 8 - Critérios de selecção e ordenação dos candidatos:
 
@@ -160,14 +162,14 @@ j) Quatro exemplares dos diplomas dos cursos referidos.
 
 9 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Doutor João Manuel Candeias Travassos, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa.
+Presidente - Doutor [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa.
 
 Vogais efectivos:
 
-Licenciado Octávio Luis Carolo, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa - aposentado.
+Licenciado [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa - aposentado.
 
-Mestre António Samuel Mirrado Farraia, professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa.
+Mestre [nome], professor-coordenador do quadro do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa.
 
-Vogal suplente - Licenciado António Manuel Matos Guerra, professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa.
+Vogal suplente - Licenciado [nome], professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa.
 
 17 de Janeiro de 2001. - O Presidente do Conselho Directivo, Luís Manuel Vicente Ferreira Simões.

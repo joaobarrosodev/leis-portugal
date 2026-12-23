@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Acordo Coletivo de Entidade Empregadora Pública entre a Junta de Freguesia de A
 
 Preâmbulo
 
-O Regime de Contrato de Trabalho em Funções Públicas, doravante abreviadamente designado por RCTFP, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, prevê que determinadas matérias possam ser objeto de regulamentação coletiva de trabalho. Atendendo às especificidades dos serviços que as autarquias prestam aos seus munícipes e a todos os utentes, aos meios disponíveis para a prossecução dos objetivos, e aos interesses legítimos dos trabalhadores, ao abrigo do disposto nas alíneas a) e b) do n.º 3 e dos n.os 6 e 9 do artigo 347.º da citada lei, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública, também designado por ACEEP, entre a Junta de Freguesia de Alpiarça representada pela sua Presidente, Fernanda Amorim Cardigo, e o Sindicato Nacional dos Trabalhadores da Administração Local e Regional, empresas públicas, concessionárias e afins, representado pelos Dirigentes Nacionais Arménio David Coito e Maria de Fátima Amaral.
+O Regime de Contrato de Trabalho em Funções Públicas, doravante abreviadamente designado por RCTFP, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, prevê que determinadas matérias possam ser objeto de regulamentação coletiva de trabalho. Atendendo às especificidades dos serviços que as autarquias prestam aos seus munícipes e a todos os utentes, aos meios disponíveis para a prossecução dos objetivos, e aos interesses legítimos dos trabalhadores, ao abrigo do disposto nas alíneas a) e b) do n.º 3 e dos n.os 6 e 9 do artigo 347.º da citada lei, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública, também designado por ACEEP, entre a Junta de Freguesia de Alpiarça representada pela sua Presidente, [nome], e o Sindicato Nacional dos Trabalhadores da Administração Local e Regional, empresas públicas, concessionárias e afins, representado pelos Dirigentes Nacionais [nome].
 
 ### Capítulo I — Âmbito e Vigência
 
@@ -334,15 +336,15 @@ Pelo Empregador Público:
 
 Pela Junta de Freguesia de Alpiarça:
 
-Fernanda Maia Coutinho Precaté Fontainhas Amorim Cardigo, na qualidade de Presidente da Junta de Freguesia.
+[nome], na qualidade de Presidente da Junta de Freguesia.
 
 Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, empresas públicas, concessionárias e afins:
 
-Maria de Fátima Amaral, Dirigente Nacional do STAL, na qualidade de mandatária.
+[nome], Dirigente Nacional do STAL, na qualidade de mandatária.
 
-Arménio David Coito, Dirigente Nacional do STAL, na qualidade de mandatário.
+[nome], Dirigente Nacional do STAL, na qualidade de mandatário.
 
 Depositado em 23 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 320/2015, a fls. 77 do Livro n.º 1.
 

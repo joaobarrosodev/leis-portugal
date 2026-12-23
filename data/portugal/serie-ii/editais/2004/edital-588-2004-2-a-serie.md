@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 588/2004 (2.ª série)
 
-Edital n.º 588/2004 (2.ª série). - Dionísio Afonso Gonçalves, professor catedrático e presidente do Instituto Politécnico de Bragança, torna público, nos termos dos artigos 5.º, 7.º, 10.º, 15.º e 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que:
+Edital n.º 588/2004 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico de Bragança, torna público, nos termos dos artigos 5.º, 7.º, 10.º, 15.º e 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que:
 
 1 - Autorizado por seu despacho de 20 de Abril de 2004, encontra-se aberto concurso documental para recrutamento de dois professores-adjuntos para a Escola Superior de Tecnologia e Gestão deste Instituto, no Departamento de Construções Civis e Planeamento, área científica de Materiais e Tecnologias de Construção, pelo prazo de 30 dias seguidos, a partir da publicação do presente edital no Diário da República, a que poderão concorrer:
 
@@ -154,12 +156,12 @@ Entrevista, caso o júri entenda necessário - entre 0 e 2 valores.
 
 7 - O júri terá a seguinte constituição:
 
-Presidente - Professora Doutora Anabela Gonçalves Correia de Paiva, professora associada da Universidade de Trás-os-Montes e Alto Douro.
+Presidente - Professora [nome], professora associada da Universidade de Trás-os-Montes e Alto Douro.
 
 Vogais:
 
-Professor Doutor Jorge Pedro Lopes, professor coordenador da Escola Superior de Tecnologia e de Gestão do Instituto Politécnico de Bragança.
+Professor Doutor [nome], professor coordenador da Escola Superior de Tecnologia e de Gestão do Instituto Politécnico de Bragança.
 
-Mestre Manuel Joaquim da Costa Minhoto, professor-adjunto da Escola Superior de Tecnologia e de Gestão do Instituto Politécnico de Bragança.
+Mestre [nome], professor-adjunto da Escola Superior de Tecnologia e de Gestão do Instituto Politécnico de Bragança.
 
 14 de Maio de 2004. - O Presidente, Dionísio Afonso Gonçalves.

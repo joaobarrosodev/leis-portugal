@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -494,6 +496,6 @@ Fundamentação Económica e Financeira do Valor das Taxas e Outras Receitas da 
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/01/014000000/0310803113.pdf)
 
-Data: 19 de Dezembro de 2009. - Nome: Jacinto Aguiar Agostinho, Cargo: Presidente da Junta.
+Data: 19 de Dezembro de 2009. - Nome: [nome]: Presidente da Junta.
 
 202800861

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2213469:por
 title: Deliberação n.º 1417/2010
 short_title: null
-summary: Nomeação do assistente graduado senior Jorge Manuel Monteiro Silva Gabriel como director do Serviço de Otorrinolaringologia
-  com efeitos a 1 de Agosto de 2010 por um período de 3 anos
+summary: Nomeação do assistente graduado senior [nome] como director do Serviço de Otorrinolaringologia com efeitos a 1 de
+  Agosto de 2010 por um período de 3 anos
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 28 de Julho de 2010:
 
-Jorge Manuel Monteiro Silva Gabriel, assistente graduado sénior de Otorrinolaringologia do mapa de pessoal do Hospital de Faro, E. P. E. - nomeado, como Director do Serviço de Otorrinolaringologia, em comissão de serviço, por um período de três anos, com efeitos a partir de 1 de Agosto de 2010, nos termos do disposto no Decreto-Lei n.º 188/03, de 20 de Agosto.
+[nome], assistente graduado sénior de Otorrinolaringologia do mapa de pessoal do Hospital de Faro, E. P. E. - nomeado, como Director do Serviço de Otorrinolaringologia, em comissão de serviço, por um período de três anos, com efeitos a partir de 1 de Agosto de 2010, nos termos do disposto no Decreto-Lei n.º 188/03, de 20 de Agosto.
 
 30.07.2010. - A Presidente do Conselho de Administração, Ana Paula Gonçalves.
 

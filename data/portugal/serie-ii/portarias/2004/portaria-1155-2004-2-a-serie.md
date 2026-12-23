@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Quadro de oficiais TABST:
 
 ALF GRAD TEN:
 
-TEN TPAA (120273-B) Carlos Manuel Dias de Abreu, GEAFA.
+TEN TPAA ([número]) [nome], GEAFA.
 
 Contam a antiguidade desde 1 de Outubro de 2003 e os efeitos administrativos desde 2 de Dezembro de 2003.
 
 Preenche vaga em aberto no respectivo quadro.
 
-Fica colocado na lista de antiguidade imediatamente à esquerda do ALF TABST (057354-L) Cândido Manuel Ferreira Rosa.
+Fica colocado na lista de antiguidade imediatamente à esquerda do ALF TABST ([número]) [nome].
 
 Mantém o escalão remuneratório em que se encontra.
 

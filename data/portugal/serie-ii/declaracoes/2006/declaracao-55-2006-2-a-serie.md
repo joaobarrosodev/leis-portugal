@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Deliberação aprovada em minuta
 
 Reunião ordinária da Assembleia Municipal de Borba realizada no dia 16 de Dezembro de 2005
 
-A Assembleia Municipal de Borba reunida em 16 de Dezembro de 2005 com a presença da maioria dos seus membros e sob a presidência de António José Moura Proença, secretariado por Augusto Manuel Bilro Guégués e Jerónimo João Pereira Cavaco, e em conformidade com o n.º 4 do artigo 92.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na nova redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, decidiu aprovar em minuta a matéria referente ao ponto 3.8 da ordem do dia:
+A Assembleia Municipal de Borba reunida em 16 de Dezembro de 2005 com a presença da maioria dos seus membros e sob a presidência de António José Moura Proença, secretariado por [nome], e em conformidade com o n.º 4 do artigo 92.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na nova redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, decidiu aprovar em minuta a matéria referente ao ponto 3.8 da ordem do dia:
 
 Revisão do Plano de Pormenor da Zona Industrial do Alto dos Bacelos - Alteração
 
@@ -120,7 +122,7 @@ O referido documento ficará arquivado em pasta anexa.
 
 A presente minuta foi aprovada por unanimidade.
 
-16 de Dezembro de 2005. - O Presidente da Assembleia Municipal, António José Moura Proença. - O Primeiro-Secretário, Augusto Manuel Bilro Guégués. - A Auxiliar Administrativa, Fátima de Oliveira Peixe. - O Segundo-Secretário, Jerónimo João Pereira Cavaco.
+16 de Dezembro de 2005. - O Presidente da Assembleia Municipal, António José Moura Proença. - O Primeiro-Secretário, Augusto Manuel Bilro Guégués. - A Auxiliar Administrativa, [nome]. - O Segundo-Secretário, Jerónimo João Pereira Cavaco.
 
 ### CAPÍTULO I — Disposições gerais
 
@@ -192,7 +194,7 @@ Para efeitos da aplicação do presente Regulamento, são adoptadas as seguintes
 
 ###### Artigo 7.º — Zonas non aedificandi rodoviárias
 
-Relativamente às distâncias mínimas e zonas non aedificandi associadas à Estrada Municipal n.º 508-3 e à variante de Borba à EN 255, deverão ser respeitadas as servidões administrativas e restrições de utilidade pública previstas na legislação aplicável.
+Relativamente às distâncias mínimas e zonas non aedificandi associadas à Estrada [morada]-3 e à variante de Borba à EN 255, deverão ser respeitadas as servidões administrativas e restrições de utilidade pública previstas na legislação aplicável.
 
 ### CAPÍTULO III — Uso do solo e concepção do espaço
 

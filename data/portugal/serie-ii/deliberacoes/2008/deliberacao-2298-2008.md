@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:806937:por
 title: Deliberação n.º 2298/2008
 short_title: null
-summary: Delegação de poderes em João Graça Pina
+summary: Delegação de poderes em [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Delegação de poderes
 
-Nos termos do artigo 35.º e seguintes do Código do Procedimento Administrativo o Presidente da Comissão Instaladora da Entidade Turística do Alentejo delega os seus poderes de gestão corrente previstos no n.º 2 do artigo 19.º do [Decreto-Lei n.º 67/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2008-249827) de 10 de Abril em, João Graça Pina, funcionário mais antigo em serviço na extinta na Região de Turismo de São Mamede.
+Nos termos do artigo 35.º e seguintes do Código do Procedimento Administrativo o Presidente da Comissão Instaladora da Entidade Turística do Alentejo delega os seus poderes de gestão corrente previstos no n.º 2 do artigo 19.º do [Decreto-Lei n.º 67/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2008-249827) de 10 de Abril em, [nome], funcionário mais antigo em serviço na extinta na Região de Turismo de São Mamede.
 
 Nos poderes ora legados inclui-se o poder de contrair despesas até 1.500,00(euro) (mil e quinhentos euros) mensalmente e proceder ao pagamento até igual montante.
 

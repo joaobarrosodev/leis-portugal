@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 1544/2005. - Por deliberação do Conselho Superior do Ministério Público de 8 de Novembro de 2005, foram renovadas, por mais três anos, com efeitos a 19 de Novembro de 2005, as comissões de serviço que vêm exercendo os seguintes magistrados:
 
-Licenciada Maria da Graça Lopes Marques, procuradora-geral-adjunta nos Supremos Tribunais.
+Licenciada [nome], procuradora-geral-adjunta nos Supremos Tribunais.
 
-Licenciado Avelino Afonso Gonçalves, procurador-geral-adjunto, a exercer funções de inspector do Ministério Público.
+Licenciado [nome], procurador-geral-adjunto, a exercer funções de inspector do Ministério Público.
 
-Licenciado Vítor Manuel Santos Silva, procurador-geral-adjunto, a exercer funções de inspector do Ministério Público.
+Licenciado [nome], procurador-geral-adjunto, a exercer funções de inspector do Ministério Público.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,9 +95,9 @@ validation:
 
 # Portaria n.º 227/2005 (2.ª série)
 
-Portaria n.º 227/2005 (2.ª série). - Pela [Portaria n.º 740/75](https://diariodarepublica.pt/dr/detalhe/portaria/740-1975-311215), de 13 de Dezembro, foi expropriado o prédio rústico denominado "Herdade dos Machados", inscrito na matriz cadastral sob o artigo 1 da secção I a I-8, da freguesia de Santo Agostinho, do concelho de Moura, com a área de 6101,0825 ha, em nome de Ermelinda Neves Bernardino Santos Jorge.
+Portaria n.º 227/2005 (2.ª série). - Pela [Portaria n.º 740/75](https://diariodarepublica.pt/dr/detalhe/portaria/740-1975-311215), de 13 de Dezembro, foi expropriado o prédio rústico denominado "Herdade dos Machados", inscrito na matriz cadastral sob o artigo [número] da secção I a I-[número], da freguesia de Santo Agostinho, do concelho de Moura, com a área de 6101,0825 ha, em nome de [nome].
 
-Na sequência do pedido de reversão apresentado pelos herdeiros do sujeito passivo da expropriação, foi organizado e instruído o respectivo processo administrativo, no decurso do qual se verificou estarem preenchidos os requisitos enunciados no n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, para a reversão, do lote 66-O, com a área de 10,3965 ha, arrendado pelo Estado a Maria Margarida Chaparro, e dos lotes 79-O e 82-F, com as áreas de 10,0943 ha e 4,4685 ha, arrendados pelo Estado a Joaquim José Pica Cecílio.
+Na sequência do pedido de reversão apresentado pelos herdeiros do sujeito passivo da expropriação, foi organizado e instruído o respectivo processo administrativo, no decurso do qual se verificou estarem preenchidos os requisitos enunciados no n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, para a reversão, do lote 66-O, com a área de 10,3965 ha, arrendado pelo Estado a [nome], e dos lotes 79-O e 82-F, com as áreas de 10,0943 ha e 4,4685 ha, arrendados pelo Estado a [nome].
 
 Nestes termos:
 

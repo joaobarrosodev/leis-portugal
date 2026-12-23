@@ -4,7 +4,7 @@ id: pt:dre:117753692:por
 title: Regulamento n.º 56/2019
 short_title: null
 summary: Regulamento da Unidade Curricular Dissertação/Projeto/Estágio do Curso de Mestrado em Gestão Comercial da Escola
-  Superior de Tecnologia e Gestão de Águeda da Universidade de Aveiro
+  Superior de Tecnologia e Gestão de [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 # Regulamento n.º 56/2019
 
-Regulamento da Unidade Curricular Dissertação/Projeto/Estágio do Curso de Mestrado em Gestão Comercial da Escola Superior de Tecnologia e Gestão de Águeda da Universidade de Aveiro.
+Regulamento da Unidade Curricular Dissertação/Projeto/Estágio do Curso de Mestrado em Gestão Comercial da Escola Superior de Tecnologia e Gestão de [nome].
 
 Ao abrigo da autonomia científica, pedagógica e cultural das unidades orgânicas de ensino e de investigação, nos respetivos âmbitos de intervenção, prevista no n.º 1 do artigo 35.º dos Estatutos da Universidade de Aveiro, homologados pelo Despacho normativo n.º 1-C/2017, de 19 de abril, publicado no Diário da República, 2.ª série, n.º 80, de 24 de abril, e no artigo 3.º do Regulamento de Estudos da Universidade de Aveiro, na redação que lhe foi dada pelo [Regulamento n.º 836/2016](https://diariodarepublica.pt/dr/detalhe/regulamento/836-2016-75194187), de 31 de agosto, publicado no Diário da República n.º 173, 2.ª série, de 08 de setembro.
 

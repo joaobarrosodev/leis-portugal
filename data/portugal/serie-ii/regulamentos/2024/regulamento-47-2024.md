@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1005,6 +1007,6 @@ Utilização e ocupação de via pública - Comunicação prévia com prazo
 
 13 de dezembro de 2023. - O Presidente da Junta de Freguesia de Juncal, Artur Jorge
 
-Cordeiro Louceiro.
+[nome].
 
 317159773

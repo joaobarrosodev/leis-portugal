@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -196,7 +198,7 @@ e) Nota biográfica de acesso ao ensino superior onde conste, de acordo com o ap
 
 i) Certidão de um curso do ensino secundário (12 anos de escolaridade) ou de habilitação legalmente equivalente ou do 10.º/11.º e do 12.º ano de escolaridade, com a respectiva classificação final;
 
-ii) Documento comprovativo das classificações nos exames nacionais/provas específicas exigidas no n.º 3 do artigo 4.º do presente regulamento (Ficha ENES);
+ii) Documento comprovativo das classificações nos exames nacionais/provas específicas exigidas no n.º 3 do artigo 4.º do presente regulamento ([nome]);
 
 f) Documento comprovativo da satisfação do pré-requisito previsto no artigo 5.º (quando aplicável);
 

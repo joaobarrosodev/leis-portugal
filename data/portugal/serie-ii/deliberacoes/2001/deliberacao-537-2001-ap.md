@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Deliberação n.º 537/2001 - AP. - Por deliberação do conselho de administração de 23 de Novembro de 2000:
 
-Rogério Gomes Aveiro de Sousa Marques, Mafalda Sofia Ferreira Pina Varela, Maria do Rosário Fontes Pratas, Celina Maria Peixoto Ladeira, Sílvia dos Anjos Ferreira Duarte, Cristina Maria Marques Domingues, Patrícia Isabel Pedrosa Nunes, Adelino José Soares da Silva, Elizabete Filomena Carpinteiro Gomes, Nélia Alexandra de Sousa Matos e David da Silva Moderno - nomeados enfermeiros do quadro de pessoal deste Hospital, por urgente conveniência de serviço, com efeitos a 1 de Dezembro de 2000, precedendo concurso.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - nomeados enfermeiros do quadro de pessoal deste Hospital, por urgente conveniência de serviço, com efeitos a 1 de Dezembro de 2000, precedendo concurso.
 
-Catarina Sofia Gonçalves Simões de Oliveira - nomeada enfermeira do quadro de pessoal deste Hospital, por urgente conveniência de serviço, com efeitos a 1 de Janeiro de 2001, precedendo concurso. (Não carecem de visto de Tribunal de Contas.)
+[nome] - nomeada enfermeira do quadro de pessoal deste Hospital, por urgente conveniência de serviço, com efeitos a 1 de Janeiro de 2001, precedendo concurso. (Não carecem de visto de Tribunal de Contas.)
 
 Por deliberação do conselho de administração de 21 de Dezembro de 2000:
 
-Maria Cristina da Silva Estanqueiro, Susana Maria Augusto Martins Brites, Ana Paula Maia Bairrão e Joaquim Manuel dos Santos Ribeiro - nomeados enfermeiros do quadro de pessoal deste Hospital, por urgente conveniência de serviço, com efeitos a 1 de Janeiro de 2001, precedendo concurso.
+[nome], [nome], [nome] - nomeados enfermeiros do quadro de pessoal deste Hospital, por urgente conveniência de serviço, com efeitos a 1 de Janeiro de 2001, precedendo concurso.
 
-Margarida Alexandra da Silva Olaio, Paula Margarida Moreira Roque - nomeadas enfermeiras do quadro de pessoal deste Hospital, por urgente conveniência de serviço, com efeitos a 2 de Fevereiro de 2001, precedendo concurso.
+[nome], [nome] - nomeadas enfermeiras do quadro de pessoal deste Hospital, por urgente conveniência de serviço, com efeitos a 2 de Fevereiro de 2001, precedendo concurso.
 
 (Não carecem de visto do Tribunal de Contas.)
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:893148122:por
 title: Deliberação n.º 1404/2024
 short_title: null
-summary: Designação, em regime de substituição, de Pedro Duarte Lopes Gonçalves, no cargo de chefe da Equipa de Prestações
-  Diferidas e Verificação de Incapacidades, do Centro Distrital de Viseu.
+summary: Designação, em regime de substituição, de [nome], no cargo de chefe da Equipa de Prestações Diferidas e Verificação
+  de Incapacidades, do Centro Distrital de Viseu.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 O Conselho Diretivo deliberou, em 29 de agosto de 2024, nos termos e ao abrigo do disposto na alínea g) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, artigo 27.º e n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, designar, em regime de substituição, o seguinte trabalhador do mapa de pessoal do ISS, I. P., que detém a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular anexa à presente deliberação:
 
-1 - Pedro Duarte Lopes Gonçalves, técnico superior, no cargo Chefe de Equipa de Prestações Diferidas e Verificação de Incapacidades, do Núcleo de Prestações Previdenciais, da Unidade de Prestações e Contribuições, do Centro Distrital de Viseu.
+1 - [nome], técnico superior, no cargo Chefe de Equipa de Prestações Diferidas e Verificação de Incapacidades, do Núcleo de Prestações Previdenciais, da Unidade de Prestações e Contribuições, do Centro Distrital de Viseu.
 
 2 - A presente Deliberação produz efeitos 1 de setembro de 2024.
 
@@ -101,12 +103,6 @@ O Conselho Diretivo deliberou, em 29 de agosto de 2024, nos termos e ao abrigo d
 
 Nota Curricular
 
-Pedro Duarte Lopes Gonçalves, Licenciado em Ciências Sociais pela Universidade Aberta, é Técnico Superior do Quadro do Pessoal do Instituto de Segurança Social, I. P. Desempenhou funções de Assistente Técnico no Agrupamento de Escolas do Caramulo de 24/03/2008 a 31/01/2013.
-
-De 01/02/2013 a 30/06/2016 exerceu funções de Assistente Técnico no Núcleo de Apoio à Direção do Centro Distrital de Viseu - Instituto da Segurança Social, I. P.
-
-De 01/07/2016 a 31/10/2023 exerceu funções de Chefe de Equipa de Prestações Diferidas e Verificação de Incapacidades do Núcleo de Prestações Previdenciais, do Centro Distrital de Viseu - Instituto da Segurança Social, I. P.
-
-De 02/11/2023 até a presente data, exerce funções de Técnico Superior no Núcleo de Prestações Previdenciais.
+[…]
 
 318243106

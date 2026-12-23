@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ A deliberação da declaração de utilidade pública da expropriação foi prof
 
 Todo o processo poderá ser consultado nas instalações da Divisão Municipal de Planeamento e Projetos no horário geral de atendimento.
 
-Lista com a identificação dos proprietários - Expropriação AAE Loureiro
+Lista com a identificação dos proprietários - Expropriação [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2012/01/022000000/0387903902.pdf)
 

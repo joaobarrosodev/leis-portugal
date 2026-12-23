@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 588/2007
 
-[nome], divorciada, natural da freguesia de São João Baptista, concelho de Tomar, portadora do bilhete de identidade com o n.º [número], emitido em [número], pelos Serviços de Identificação Civil de Lisboa, contribuinte fiscal n.º [número], residente na [morada], revisora oficial de contas n.º 792, adiante designada por primeira outorgante; [nome], divorciado, natural da freguesia de Marmeleiro, concelho da Guarda, portador do bilhete de identidade com o n.º [número], emitido em [número], pelos Serviços de Identificação Civil de Lisboa, contribuinte fiscal n.º [número], residente na [morada], revisor oficial de contas n.º 343, adiante designado segundo outorgante; [nome], casada, natural de Angola, portadora do bilhete de identidade com o n.º [número], emitido em [número], pelos Serviços de Identificação Civil de Lisboa, contribuinte fiscal n.º [número], residente na [morada], revisora oficial de contas n.º 1227, adiante designada por terceira outorgante, e [nome], solteira, natural da freguesia de São Sebastião da Pedreira, concelho de Lisboa, portadora do bilhete de identidade com o n.º [número], emitido em [número], pelo Serviços de Identificação Civil de Lisboa, contribuinte fiscal n.º [número], residente na [morada], adiante designada por quarta outorgante;
+[nome], divorciada, natural da freguesia de São João Baptista, concelho de Tomar, portadora do bilhete de identidade com o n.º [número], emitido em [número], pelos Serviços de Identificação Civil de Lisboa, contribuinte fiscal n.º [número], residente na [morada], revisora oficial de contas n.º [número], adiante designada por primeira outorgante; [nome], divorciado, natural da freguesia de Marmeleiro, concelho da Guarda, portador do bilhete de identidade com o n.º [número], emitido em [número], pelos Serviços de Identificação Civil de Lisboa, contribuinte fiscal n.º [número], residente na [morada], revisor oficial de contas n.º [número], adiante designado segundo outorgante; [nome], casada, natural de Angola, portadora do bilhete de identidade com o n.º [número], emitido em [número], pelos Serviços de Identificação Civil de Lisboa, contribuinte fiscal n.º [número], residente na [morada], revisora oficial de contas n.º [número], adiante designada por terceira outorgante, e [nome], solteira, natural da freguesia de São Sebastião da Pedreira, concelho de Lisboa, portadora do bilhete de identidade com o n.º [número], emitido em [número], pelo Serviços de Identificação Civil de Lisboa, contribuinte fiscal n.º [número], residente na [morada], adiante designada por quarta outorgante;
 
 Considerando que:
 
@@ -142,7 +144,7 @@ A sociedade tem por objecto o exercício das funções legalmente permitidas ou 
 
 ###### Artigo 3.º (alterado)
 
-O capital social é de Euro 7500, integralmente realizado em dinheiro, e é representado por quatro quotas, uma de Euro 2400, pertencendo a Maria [nome] (revisora oficial de contas n.º 792), outra de Euro 2900, pertencendo a [nome] (revisor oficial de contas n.º 343), outra de Euro 1800, pertencendo a [nome] (revisora oficial de contas n.º 1227), e outra de Euro 400, pertencendo a [nome].
+O capital social é de Euro 7500, integralmente realizado em dinheiro, e é representado por quatro quotas, uma de Euro 2400, pertencendo a Maria [nome] (revisora oficial de contas n.º [número]), outra de Euro 2900, pertencendo a [nome] (revisor oficial de contas n.º [número]), outra de Euro 1800, pertencendo a [nome] (revisora oficial de contas n.º [número]), e outra de Euro 400, pertencendo a [nome].
 
 ###### Artigo 4.º (alterado)
 

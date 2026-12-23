@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 400/2005 - AP. - Por deliberação do conselho de administração deste Hospital de 2 de Novembro de 2004, precedendo concurso interno de ingresso:
 
-Liliana Alves Vieira, Lucinda Maria de Carvalho Pimenta, Maria Inês de Sousa Ramos, Sara Cristina da Silva Ruivo e Sílvia Daniela Teixeira Palavra - nomeadas provisoriamente para lugares do quadro de pessoal, com efeitos produzidos a 15 de Novembro de 2004, na categoria de enfermeiro, ficando rescindidos os contratos administrativos de provimento com este Hospital à data da posse. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome] - nomeadas provisoriamente para lugares do quadro de pessoal, com efeitos produzidos a 15 de Novembro de 2004, na categoria de enfermeiro, ficando rescindidos os contratos administrativos de provimento com este Hospital à data da posse. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 10 de Janeiro de 2005. - A Vogal Executiva, Ana Lúcia Castro.

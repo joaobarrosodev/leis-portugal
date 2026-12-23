@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1752416:por
 title: Declaração de Rectificação n.º 1549/2009
 short_title: null
-summary: Rectificação do despacho de nomeação do júri de equivalência ao grau de mestre requerido por Luís Filipe Vieira Carneiro
+summary: Rectificação do despacho de nomeação do júri de equivalência ao grau de mestre requerido por [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter saído com inexactidão a publicação do despacho de nomeação do júr
 
 - onde se lê:
 
-Doutora Maria Nazaré Gomes dos Santos, professora auxiliar da Faculdade de Ciências Sociais e Humanas da Universidade Autónoma de Lisboa.
+Doutora [nome], professora auxiliar da Faculdade de Ciências Sociais e Humanas da Universidade Autónoma de Lisboa.
 
 - deve ler-se:
 
-Doutora Maria Nazaré Gomes dos Santos, professora auxiliar da Universidade Autónoma de Lisboa.
+Doutora [nome], professora auxiliar da Universidade Autónoma de Lisboa.
 
 16 de Junho de 2009. - A Directora, Julieta do Nascimento Mateus.
 

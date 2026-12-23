@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Declaração de rectificação n.º 340/2009
 
-Maria Celeste Alves Vidal de Lemos, Presidente da Comissão Provisória do Agrupamento de Escolas de S. João de Loure, faz saber que, no uso das competências que lhe foram delegadas através do [Despacho n.º 10975/2008](https://diariodarepublica.pt/dr/detalhe/despacho/10975-2008-2218739) publicado no Diário da República 2.ª série de 15 de Abril de 2008, rectifica o [Aviso n.º 1159/2009](https://diariodarepublica.pt/dr/detalhe/aviso/1159-2009-3412318) do Diário da República 2.ª série n.º 8 de 13 de Janeiro de 2009 - relativo à docente Raquel Adriana Matos Oliveira onde se lê grupo 100 deverá ler-se 550.
+Maria Celeste Alves Vidal de Lemos, Presidente da Comissão Provisória do Agrupamento de Escolas de S. João de Loure, faz saber que, no uso das competências que lhe foram delegadas através do [Despacho n.º 10975/2008](https://diariodarepublica.pt/dr/detalhe/despacho/10975-2008-2218739) publicado no Diário da República 2.ª série de 15 de Abril de 2008, rectifica o [Aviso n.º 1159/2009](https://diariodarepublica.pt/dr/detalhe/aviso/1159-2009-3412318) do Diário da República 2.ª série n.º 8 de 13 de Janeiro de 2009 - relativo à docente [nome] onde se lê grupo 100 deverá ler-se 550.
 
 28 de Janeiro de 2009. - A Presidente da Comissão Provisória, Maria Celeste Alves Vidal de Lemos.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:171441561:por
 title: Portaria n.º 398/2021
 short_title: null
-summary: Participação nacional na Operação SOLACE - Afghan Staff Relocation - Destacamento Conjunto de Cooperação Civil-Militar/Apoio
-  Sanitário
+summary: Participação nacional na Operação SOLACE - [nome] - Destacamento Conjunto de Cooperação Civil-Militar/Apoio Sanitário
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,13 +86,13 @@ validation:
 
 A retração das Forças da Organização do Tratado do Atlântico Norte (OTAN) do Afeganistão originou profundas alterações no seu contexto político-social.
 
-As determinações impostas pelos talibãs originaram uma movimentação e agitação intensa na população com o intuito de abandonar as zonas controladas pelos talibãs, sendo atualmente o aeroporto Hamid Karzai International Airport (HKIA-OAKB) um dos principais pontos de evacuação de cidadãos, civis e militares pertencentes à OTAN e outras entidades presentes.
+As determinações impostas pelos talibãs originaram uma movimentação e agitação intensa na população com o intuito de abandonar as zonas controladas pelos talibãs, sendo atualmente o aeroporto [nome] (HKIA-OAKB) um dos principais pontos de evacuação de cidadãos, civis e militares pertencentes à OTAN e outras entidades presentes.
 
 O North Atlantic Council ordenou, em 19 de agosto de 2021, a operação de extração de pessoal elegível para evacuação (PEEv), uma operação da OTAN para a evacuação de afegãos através de meios aéreos.
 
-Em apoio, foi estabelecida pela OTAN a Operação SOLACE - Afghan Staff Relocation, com intuito de estabelecer uma ponte aérea entre Doah e Ramstein no sentido de relocalizar os afegãos elegíveis para evacuação.
+Em apoio, foi estabelecida pela OTAN a Operação SOLACE - [nome], com intuito de estabelecer uma ponte aérea entre Doah e Ramstein no sentido de relocalizar os afegãos elegíveis para evacuação.
 
-Portugal, como membro da OTAN, reafirma o seu forte compromisso com esta organização, integrando a operação de extração de PEEv, e apoiando a Operação SOLACE - Afghan Staff Relocation nas ações de triagem de civis afegãos, através do Multinational Civil Military Cooperation Group. Assim e no sentido de integrar a operação de extração de PEEv, que tenham tido vínculos com as forças portuguesas, foi decidido pelo Governo Português, através do Ministro da Defesa Nacional, a extração dessas pessoas com recurso às Forças Armadas e sob orientação do EMGFA.
+Portugal, como membro da OTAN, reafirma o seu forte compromisso com esta organização, integrando a operação de extração de PEEv, e apoiando a Operação SOLACE - [nome] nas ações de triagem de civis afegãos, através do Multinational Civil Military Cooperation Group. Assim e no sentido de integrar a operação de extração de PEEv, que tenham tido vínculos com as forças portuguesas, foi decidido pelo Governo Português, através do Ministro da Defesa Nacional, a extração dessas pessoas com recurso às Forças Armadas e sob orientação do EMGFA.
 
 O contributo nacional para a operação NATO de evacuação de afegãos de HKIA decorrerá entre 24 e 27 de agosto de 2021, envolvendo uma célula de coordenação local (CCL), destinada à coordenação de embarque dos PEEv nos meios aéreos disponíveis. Envolverá ainda uma célula permanente de crise estabelecida no CCOM com vista ao acompanhamento da operação, bem como o controlo e coordenação, por parte da FAP, da aeronave civil fretada pelo Estado Português. A extração do pessoal elegível para evacuação (PEEv) ocorrerá com recurso à capacidade sobrante das aeronaves militares pertencentes a um conjunto de Estados-Membros da NATO, sem prejuízo de outros que se manifestem disponíveis.
 
@@ -99,7 +100,7 @@ O estatuto dos militares das Forças Armadas envolvidos em missões humanitária
 
 Assim, nos termos do n.º 1 do artigo 12.º e das alíneas f) e n) do n.º 3 do artigo 14.º da Lei de Defesa Nacional, aprovada pela [Lei Orgânica n.º 1-B/2009](https://diariodarepublica.pt/dre/detalhe/declaracao-rectificacao/52-2009-492378), de 7 de julho, alterada e republicada pela [Lei Orgânica n.º 3/2021](https://diariodarepublica.pt/dre/detalhe/lei-organica/3-2021-169256654), de 9 de agosto, e nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dre/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, na sua redação atual, manda o Governo, pelo Ministro da Defesa Nacional, o seguinte:
 
-1 - Autorizo o Chefe do Estado-Maior-General das Forças Armadas a aprontar, projetar e sustentar, como contributo nacional para apoio da Operação SOLACE - Afghan Staff Relocation:
+1 - Autorizo o Chefe do Estado-Maior-General das Forças Armadas a aprontar, projetar e sustentar, como contributo nacional para apoio da Operação SOLACE - [nome]:
 
 a) O Destacamento Conjunto de Cooperação Civil-Militar 3 (DestConjCIMIC3), constituído por onze militares;
 

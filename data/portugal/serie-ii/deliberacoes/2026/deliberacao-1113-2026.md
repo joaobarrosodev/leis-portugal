@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1174093346:por
 title: Deliberação n.º 1113/2026
 short_title: null
-summary: Delegação de competências do conselho de administração no presidente do conselho de administração, Arnaldo Frade,
-  para efeitos de realização de despesa até ao montante de 10 000,00 €.
+summary: Delegação de competências do conselho de administração no presidente do conselho de administração, [nome], para efeitos
+  de realização de despesa até ao montante de 10 000,00 €.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Deliberação do Conselho de Administração do CTE
 
 Delegação de competências do Conselho de Administração do CTE - Centro de Formação para a Transição Energética no seu Presidente
 
-Nos termos do disposto nos artigos 44.º a 47.º do Código do Procedimento Administrativo e ao abrigo do proémio da cláusula VIII do Protocolo de criação do CTE - Centro de Formação para a Transição Energética, publicado em anexo à Portaria n.º 163/2023, de 14 de junho, o Conselho de Administração do CTE, na reunião de 30 de janeiro de 2025, deliberou delegar, sem prejuízo do poder de avocação, no seu Presidente, Arnaldo Frade, a competência para autorizar a realização de despesa até ao montante de 10.000,00 € e para praticar os atos preparatórios e instrumentais necessários à abertura e tramitação dos respetivos procedimentos adjudicatórios, tendo em vista a aquisição de bens e serviços necessários ao funcionamento do Centro.
+Nos termos do disposto nos artigos 44.º a 47.º do Código do Procedimento Administrativo e ao abrigo do proémio da cláusula VIII do Protocolo de criação do CTE - Centro de Formação para a Transição Energética, publicado em anexo à Portaria n.º 163/2023, de 14 de junho, o Conselho de Administração do CTE, na reunião de 30 de janeiro de 2025, deliberou delegar, sem prejuízo do poder de avocação, no seu Presidente, [nome], a competência para autorizar a realização de despesa até ao montante de 10.000,00 € e para praticar os atos preparatórios e instrumentais necessários à abertura e tramitação dos respetivos procedimentos adjudicatórios, tendo em vista a aquisição de bens e serviços necessários ao funcionamento do Centro.
 
 1 - No âmbito da presente delegação, ficam compreendidos, designadamente, os poderes para:
 

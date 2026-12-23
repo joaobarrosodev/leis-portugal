@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:205049424:por
 title: Portaria n.º 939/2022
 short_title: null
-summary: Concessão da Medalha de Defesa Nacional, 1.ª classe, ao Doutor Guilherme Rui Canta
+summary: Concessão da Medalha de Defesa Nacional, 1.ª classe, ao Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Portaria n.º 939/2022
 
-Psicólogo clínico e psicoterapeuta, o Doutor Guilherme Rui Canta foi o responsável, durante 20 anos, pela consulta clínica de psicoterapia de grupo em stress de guerra com antigos combatentes, primeiro no Hospital Miguel Bombarda e, depois, no Centro Hospitalar Psiquiátrico de Lisboa, desenvolvendo este trabalho a título gratuito e de forma voluntária.
+Psicólogo clínico e psicoterapeuta, o Doutor [nome] foi o responsável, durante 20 anos, pela consulta clínica de psicoterapia de grupo em stress de guerra com antigos combatentes, primeiro no Hospital Miguel Bombarda e, depois, no Centro Hospitalar Psiquiátrico de Lisboa, desenvolvendo este trabalho a título gratuito e de forma voluntária.
 
 A entrega deste profissional ao serviço dos ex-combatentes que padecem de stress pós-traumático de guerra constitui um apoio muito relevante para a qualidade de vida e a dignificação dos antigos combatentes, devendo este serviço ser considerado de muito elevado mérito e merecedor de público reconhecimento, tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Face ao que antecede e reconhecendo que os serviços por si prestados contribuíram significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º do Regulamento da Medalha Militar e da Medalha Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha de Defesa Nacional, de 1.ª classe, ao Dr. Guilherme Rui Canta.
+Face ao que antecede e reconhecendo que os serviços por si prestados contribuíram significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º do Regulamento da Medalha Militar e da Medalha Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha de Defesa Nacional, de 1.ª classe, ao Dr. [nome].
 
 12 de dezembro de 2022. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

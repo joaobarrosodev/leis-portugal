@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -176,7 +178,7 @@ j) Outorgar quaisquer contratos públicos em que a Construção Pública, E. P. 
 
 ###### Artigo 2.º
 
-1 - São delegados no Vogal do Conselho de Administração, Luís Filipe Machado da Silva Andrade, os seguintes poderes, no quadro das atribuições das unidades orgânicas que integram os seus pelouros:
+1 - São delegados no Vogal do Conselho de Administração, [nome], os seguintes poderes, no quadro das atribuições das unidades orgânicas que integram os seus pelouros:
 
 a) Praticar todos os atos de gestão de recursos humanos dos dirigentes de si diretamente dependentes, designadamente a aprovação de férias, a justificação de faltas, a autorização de deslocações em serviço, a aprovação de despesas efetuadas em representação da Empresa e a autorização de realização de despesas com deslocações e estadias em território nacional;
 
@@ -206,11 +208,11 @@ m) Alterar e denunciar, nos termos legal e contratualmente admissíveis, contrat
 
 n) Outorgar quaisquer contratos públicos em que a Construção Pública, E. P. E., seja parte, quando para tal designado por deliberação do Conselho de Administração.
 
-2 - Nas ausências e impedimentos do Vogal do Conselho de Administração, Luís Filipe Machado da Silva Andrade ou de seu suplente, os poderes mencionados no número anterior são delegados no Presidente do Conselho de Administração, Jorge Manuel Bonito Santos.
+2 - Nas ausências e impedimentos do Vogal do Conselho de Administração, [nome] ou de seu suplente, os poderes mencionados no número anterior são delegados no Presidente do Conselho de Administração, Jorge Manuel Bonito Santos.
 
 ###### Artigo 3.º
 
-1 - São delegados na Vogal do Conselho de Administração, Sandra Sofia Coelho Rodrigues, os seguintes poderes, no quadro das atribuições das unidades orgânicas que integram os seus pelouros:
+1 - São delegados na Vogal do Conselho de Administração, [nome], os seguintes poderes, no quadro das atribuições das unidades orgânicas que integram os seus pelouros:
 
 a) Praticar todos os atos de gestão de recursos humanos dos dirigentes de si diretamente dependentes, designadamente a aprovação de férias, a justificação de faltas, a autorização de deslocações em serviço, a aprovação de despesas efetuadas em representação da Empresa e a autorização de realização de despesas com deslocações e estadias em território nacional;
 
@@ -230,7 +232,7 @@ h) Alterar e denunciar, nos termos legal e contratualmente admissíveis, contrat
 
 i) Outorgar quaisquer contratos públicos em que a Construção Pública, E. P. E., seja parte, quando para tal designado por deliberação do Conselho de Administração.
 
-2 - Nas ausências e impedimentos da Vogal do Conselho de Administração, Sandra Sofia Coelho Rodrigues ou de seu suplente, os poderes mencionados no número anterior são delegados no Presidente do Conselho de Administração, Jorge Manuel Bonito Santos.
+2 - Nas ausências e impedimentos da Vogal do Conselho de Administração, [nome] ou de seu suplente, os poderes mencionados no número anterior são delegados no Presidente do Conselho de Administração, Jorge Manuel Bonito Santos.
 
 ###### Artigo 4.º
 

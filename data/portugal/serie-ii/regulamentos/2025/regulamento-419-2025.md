@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1228,7 +1230,7 @@ Pelo bloqueamento, remoção e recolha de veículos são cobradas as taxas nos t
 
 Zona da via pública especialmente concebida para utilização partilhada por peões e veículos, onde vigoram regras especiais de trânsito e sinalizada como tal.
 
-#### SECÇÃO I — CIRCULAÇÃO E ESTACIONAMENTO CONDICIONADOS NA PRAÇA MUNICIPAL, RUA DR. JOAQUIM COTTA,RUA DA MISERICÓRDIA, RUA DO PAÇO, LARGO DA AJUDA E RUA ALFREDO PEREIRA
+#### SECÇÃO I — CIRCULAÇÃO E ESTACIONAMENTO CONDICIONADOS NA PRAÇA MUNICIPAL, RUA DR. [nome],RUA DA MISERICÓRDIA, RUA DO PAÇO, LARGO DA AJUDA E RUA [nome]
 
 ###### Artigo 91.º — Definição
 

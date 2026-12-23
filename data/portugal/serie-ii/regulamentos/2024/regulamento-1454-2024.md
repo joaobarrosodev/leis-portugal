@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -308,7 +310,7 @@ c) Anúncio luminoso: o suporte publicitário que emita luz própria;
 
 d) Área contígua à fachada do estabelecimento: a zona imediatamente adjacente à fachada do estabelecimento até uma distância de 0,30 m, medida na perpendicular à mesma, não excedendo a largura da fachada do respetivo estabelecimento;
 
-e) Atividades de rua: aquelas que proporcionem entretenimento como cantar, recitar, dançar, representar, tocar instrumentos musicais, homem-estátua, mimos, manipulares de marionetas, atividades de índole circense, pinturas, incluindo pintura na face ou corpo, caricatura, bem como a realização de filmagens e de fotografias para fins publicitários, artísticos ou cinematográficos. Não são consideradas animações de rua atividades, entre outras, comércio, angariação de fundos, propaganda política, religiosa ou de outra índole, tarot, leitura na mão, massagens ou qualquer outro tipo de manipulação física, aplicação de tatuagens, prospeção de mercado, recolha de elementos para fins estatísticos, rastreios diversos, ou o ato de mendigar, bem como as atividades promovidas pela Câmara Municipal da Nazaré, Serviços Municipalizados da Nazaré ou pela Nazaré Qualifica, E. M.;
+e) Atividades de rua: aquelas que proporcionem entretenimento como cantar, recitar, dançar, representar, tocar instrumentos musicais, homem-estátua, mimos, manipulares de marionetas, atividades de índole circense, pinturas, incluindo pintura na face ou corpo, caricatura, bem como a realização de filmagens e de fotografias para fins publicitários, artísticos ou cinematográficos. Não são consideradas animações de rua atividades, entre outras, comércio, angariação de fundos, propaganda política, religiosa ou de outra índole, tarot, leitura na mão, massagens ou qualquer outro tipo de manipulação física, aplicação de tatuagens, prospeção de mercado, recolha de elementos para fins estatísticos, rastreios diversos, ou o ato de mendigar, bem como as atividades promovidas pela Câmara Municipal da Nazaré, Serviços Municipalizados da Nazaré ou pela [nome], E. M.;
 
 f) Banca: a estrutura ou equipamento próprio para apresentação de produtos;
 

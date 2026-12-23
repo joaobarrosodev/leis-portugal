@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Onde se lê:
 
 | Posto | Arma/Serviço | NM | Nome | Data reserva |
 | --- | --- | --- | --- | --- |
-| Cabo | INF | 1920007 | João Miguel Couto Campos | 23/01/2024 |
+| Cabo | INF | [número] | [nome] | 23/01/2024 |
 
 deve ler-se:
 
 | Posto | Arma/Serviço | NM | Nome | Data reserva |
 | --- | --- | --- | --- | --- |
-| Cabo | INF | 1920007 | João Miguel Couto Campos | 23/12/2024 |
+| Cabo | INF | [número] | [nome] | 23/12/2024 |
 
 19 de fevereiro de 2025. - O Diretor de Departamento de Recursos Humanos, Paulo Jorge Macedo Gonçalves, Brigadeiro-General.
 

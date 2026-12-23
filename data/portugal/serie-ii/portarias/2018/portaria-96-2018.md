@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Portaria n.º 96/2018
 
-Considerando que a Parque Escolar, E. P. E., tem necessidade de contratar a prestação de serviços de vigilância e segurança humana e de ligação a central de receção e monitorização de alarmes para os imóveis que estão sob a sua gestão operacional, em Lisboa, sitos na Avenida Infante Santo, n.º 2, na Avenida 24 de Julho, n.os 134 a 142 (partes comuns), para o Palácio Valadares (antiga Escola Veiga Beirão), sito no Largo do Carmo, n.º 32/Calçada do Sacramento n.os 34 a 52, e para o Antigo Colégio dos Olivais, sito na Rua Cidade de Benguela, ao abrigo do Acordo Quadro n.º 14.13.20 - Região Lisboa e Vale do Tejo, celebrado com a ESPAP, I. P.;
+Considerando que a Parque Escolar, E. P. E., tem necessidade de contratar a prestação de serviços de vigilância e segurança humana e de ligação a central de receção e monitorização de alarmes para os imóveis que estão sob a sua gestão operacional, em Lisboa, sitos na Avenida [morada], na Avenida 24 de Julho, n.os 134 a 142 (partes comuns), para o [nome] (antiga Escola Veiga Beirão), sito no Largo do Carmo, n.º 32/Calçada do Sacramento n.os 34 a 52, e para o Antigo Colégio dos Olivais, sito na Rua Cidade de Benguela, ao abrigo do Acordo Quadro n.º 14.13.20 - Região Lisboa e Vale do Tejo, celebrado com a ESPAP, I. P.;
 
 Considerando que a Parque Escolar, E. P. E., foi integrada no setor público administrativo, equiparada a serviço e fundo autónomo e assumiu a natureza de Entidade Pública Reclassificada, pela redação dada pela [Lei n.º 22/2011](https://diariodarepublica.pt/dr/detalhe/lei/22-2011-287674), de 20 de maio, ao n.º 5 do artigo 2.º da [Lei n.º 91/2001](https://diariodarepublica.pt/dr/detalhe/lei/91-2001-516051), de 20 de agosto, Lei de Enquadramento Orçamental (LEO), passando a estar listada no Anexo I da Circular, série A, n.º 1367, de 1 de agosto de 2011, da Direção-Geral do Orçamento;
 
@@ -119,7 +121,7 @@ Nestes termos, e em conformidade com o disposto na alínea a) do n.º 1 do artig
 
 ###### Artigo 1.º — Objeto
 
-Fica a Parque Escolar, E. P. E., autorizada a assumir os encargos relativos ao contrato para a prestação de serviços de vigilância e segurança humana e de ligação a central de receção e monitorização de alarmes para os imóveis, sitos em Lisboa, na Avenida Infante Santo n.º 2, na Avenida 24 de Julho, n.os 134 a 142 (partes comuns), para o Palácio Valadares (antiga Escola Veiga Beirão), sito no Largo do Carmo, n.º 32/Calçada do Sacramento n.os 34 a 52, e para o Antigo Colégio dos Olivais, sito na Rua Cidade de Benguela, ao abrigo do Acordo Quadro n.º 14.13.20 - Região Lisboa e Vale do Tejo, celebrado com a ESPAP, I. P., até ao montante global de (euro) 284.877,84 (duzentos e oitenta e quatro mil oitocentos e setenta e sete euros e oitenta e quatro cêntimos), não incluindo o IVA.
+Fica a Parque Escolar, E. P. E., autorizada a assumir os encargos relativos ao contrato para a prestação de serviços de vigilância e segurança humana e de ligação a central de receção e monitorização de alarmes para os imóveis, sitos em Lisboa, na Avenida Infante Santo n.º 2, na Avenida 24 de Julho, n.os 134 a 142 (partes comuns), para o [nome] (antiga Escola Veiga Beirão), sito no Largo do Carmo, n.º 32/Calçada do Sacramento n.os 34 a 52, e para o Antigo Colégio dos Olivais, sito na Rua Cidade de Benguela, ao abrigo do Acordo Quadro n.º 14.13.20 - Região Lisboa e Vale do Tejo, celebrado com a ESPAP, I. P., até ao montante global de (euro) 284.877,84 (duzentos e oitenta e quatro mil oitocentos e setenta e sete euros e oitenta e quatro cêntimos), não incluindo o IVA.
 
 ###### Artigo 2.º — Repartição e cobertura dos encargos orçamentais
 

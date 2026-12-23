@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,16 +97,16 @@ Por ter saído inexata a publicação no Diário da República, 2.ª série, n.�
 | Nome | Data de nascimento |
 | --- | --- |
 |  |  |
-| Caroline Glatthardt Santos Gomes ... | 01/07/1991 |
-| Cíntia Maria Tenóro Dias ... | 14/03/1991 |
+| [nome] | [data] |
+| [nome] | [data] |
 
 deve ler-se:
 
 | Nome | Data de nascimento |
 | --- | --- |
 |  |  |
-| Caroline Glatthardt dos Santos Gomes ... | 01/07/1991 |
-| Cíntia Maria Tenório Dias ... | 14/03/1991 |
+| [nome] | [data] |
+| [nome] | [data] |
 
 29 de setembro de 2023. - A Diretora Nacional Adjunta, Maria Alexandra Martins.
 

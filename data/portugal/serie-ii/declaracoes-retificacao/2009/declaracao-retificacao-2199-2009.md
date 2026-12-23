@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ validation:
 
 # Declaração de rectificação n.º 2199/2009
 
-Por ter sido publicado com inexactidão no Diário da República 2.ª série n.º 109 de 5 de Junho de 2009, página 22849, o [Despacho (extracto) n.º 13318/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/13318-2009-3001285) (2.ª série) relativo ao Doutor Ricardo Silvestre, rectifica-se que onde se lê:
+Por ter sido publicado com inexactidão no Diário da República 2.ª série n.º 109 de 5 de Junho de 2009, página 22849, o [Despacho (extracto) n.º 13318/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/13318-2009-3001285) (2.ª série) relativo ao Doutor [nome], rectifica-se que onde se lê:
 
-"Doutor Ricardo Silvestre - autorizado o contrato administrativo de provimento por um quinquénio em regime de (50 %), por conveniência urgente de serviço como professor auxiliar convidado além do quadro desta Faculdade, com efeitos a partir de 1 de Outubro de 2008.
+"Doutor [nome] - autorizado o contrato administrativo de provimento por um quinquénio em regime de (50 %), por conveniência urgente de serviço como professor auxiliar convidado além do quadro desta Faculdade, com efeitos a partir de 1 de Outubro de 2008.
 
 (Isento de fiscalização prévia do T. C.)
 
 deve ler-se:
 
-"Doutor Ricardo Silvestre - autorizado o contrato administrativo de provimento, por um ano, em regime de (50 %), por urgente conveniência de serviço como professor auxiliar convidado além quadro desta Faculdade, com efeitos a partir de 1 de Outubro de 2008.
+"Doutor [nome] - autorizado o contrato administrativo de provimento, por um ano, em regime de (50 %), por urgente conveniência de serviço como professor auxiliar convidado além quadro desta Faculdade, com efeitos a partir de 1 de Outubro de 2008.
 
 26 de Junho de 2009. - O Secretário, João Mendes Jacinto.
 

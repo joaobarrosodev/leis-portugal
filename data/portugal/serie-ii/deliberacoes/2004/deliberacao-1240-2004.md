@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ d) A previsão dos artigos 17.º e 27.º do [Decreto-Lei n.º 197/99](https://di
 
 e) As normas constantes dos artigos 35.º a 41.º do Código do Procedimento Administrativo:
 
-o presidente do Instituto Politécnico de Leiria, por despacho de 1 de Outubro de 2004, e o conselho administrativo do Instituto Politécnico de Leiria, reunido em 1 de Outubro de 2004, deliberaram delegar no vice-presidente do Instituto Politécnico de Leiria, professor Nuno André Oliveira Mangas Pereira, no período de 2 a 10 de Outubro de 2004, respectivamente, as seguintes competências:
+o presidente do Instituto Politécnico de Leiria, por despacho de 1 de Outubro de 2004, e o conselho administrativo do Instituto Politécnico de Leiria, reunido em 1 de Outubro de 2004, deliberaram delegar no vice-presidente do Instituto Politécnico de Leiria, professor [nome], no período de 2 a 10 de Outubro de 2004, respectivamente, as seguintes competências:
 
 a) Para proceder à outorga de contratos;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1696/2006
 
-Por deliberação de 24 de Outubro de 2006 do conselho de administração deste Instituto, foi autorizada, nos termos do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a licença sem vencimento pelo período de 90 dias a Graça Sofia Borges Fontes Negrão Beirão, assistente eventual de anestesiologia, em regime de contrato administrativo de provimento neste Instituto a partir de 2 de Novembro de 2006.
+Por deliberação de 24 de Outubro de 2006 do conselho de administração deste Instituto, foi autorizada, nos termos do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a licença sem vencimento pelo período de 90 dias a [nome], assistente eventual de anestesiologia, em regime de contrato administrativo de provimento neste Instituto a partir de 2 de Novembro de 2006.
 
 14 de Novembro de 2006. - O Administrador Hospitalar, Carlos Gante.

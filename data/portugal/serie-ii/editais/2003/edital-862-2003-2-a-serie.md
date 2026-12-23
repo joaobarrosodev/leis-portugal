@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,14 +166,14 @@ Presidente - Professor-coordenador, Prof. Doutor João Pedro Barros, presidente 
 
 Vogais efectivos:
 
-Professora catedrática, Prof.ª Doutora Maria Teresa Soares Mendes, da Universidade de Coimbra.
+Professora catedrática, Prof.ª Doutora [nome], da Universidade de Coimbra.
 
-Professor catedrático, Prof. Doutor Paulo Maria Bastos da Silva Dias, da Universidade do Minho.
+Professor catedrático, Prof. Doutor [nome], da Universidade do Minho.
 
-Professor-coordenador, Prof. Doutor Belmiro Tavares da Silva Rego, da Escola Superior de Educação de Viseu.
+Professor-coordenador, Prof. [nome], da Escola Superior de Educação de Viseu.
 
 Vogal suplente:
 
-Professora-coordenadora, Prof.ª Doutora Maria João Jesus Duarte Silva, do Instituto Politécnico do Porto.
+Professora-coordenadora, Prof.ª [nome], do Instituto Politécnico do Porto.
 
 10 de Julho de 2003. - O Presidente, João Pedro de Barros.

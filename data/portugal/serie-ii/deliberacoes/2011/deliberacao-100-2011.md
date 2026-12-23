@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2097195:por
 title: Deliberação n.º 100/2011
 short_title: null
-summary: Procedimento por ajuste directo, construção de um polidesportivo com bancadas e trabalhos complementares na EB Pedro
-  Jacques Magalhães - Alverca do Ribatejo
+summary: Procedimento por ajuste directo, construção de um polidesportivo com bancadas e trabalhos complementares na EB [nome]
+  - Alverca do Ribatejo
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ validation:
 
 # Deliberação n.º 100/2011
 
-Construção de um polidesportivo com bancadas e trabalhos complementares na EB Pedro Jacques de Magalhães - Alverca do Ribatejo
+Construção de um polidesportivo com bancadas e trabalhos complementares na EB [nome] - Alverca do Ribatejo
 
-Construção de um Polidesportivo com bancadas e trabalhos complementares na EB Pedro Jacques Magalhães - Alverca do Ribatejo - Procedimento por Ajuste Directo - Maria da Luz Gameiro Beja Ferreira Rosinha, Presidente da Câmara Municipal de Vila Franca de Xira, torna público nos termos e para os efeitos previstos no n.º 1 do artigo 2.º do Decreto -[Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/lei/34-2009-492407), de 6 de Fevereiro, a deliberação, tomada em sua reunião camarária de 29 de Dezembro de 2010, do teor seguinte:
+Construção de um Polidesportivo com bancadas e trabalhos complementares na EB [nome] - Alverca do Ribatejo - Procedimento por Ajuste Directo - Maria da Luz Gameiro Beja Ferreira Rosinha, Presidente da Câmara Municipal de Vila Franca de Xira, torna público nos termos e para os efeitos previstos no n.º 1 do artigo 2.º do Decreto -[Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/lei/34-2009-492407), de 6 de Fevereiro, a deliberação, tomada em sua reunião camarária de 29 de Dezembro de 2010, do teor seguinte:
 
-a) Estabelecer como prioritário para os efeitos previstos no n.º 5, do artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, o investimento na "Construção de um Polidesportivo com bancadas e trabalhos complementares na EB Pedro Jacques de Magalhães - Alverca do Ribatejo";
+a) Estabelecer como prioritário para os efeitos previstos no n.º 5, do artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, o investimento na "Construção de um Polidesportivo com bancadas e trabalhos complementares na EB [nome] - Alverca do Ribatejo";
 
 b) Que o investimento em causa, atenta a sua natureza, se insere no âmbito do eixo prioritário relativo a "Modernização do Parque Escolar", previsto na alínea a), do n.º 1, do artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro;
 

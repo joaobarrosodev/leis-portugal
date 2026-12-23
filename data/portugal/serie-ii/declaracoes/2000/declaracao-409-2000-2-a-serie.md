@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Declaração n.º 409/2000 (2.ª série). - Em conformidade com a acta n.º 520/2000, de 31 de Outubro, da Comissão de Observação e Acompanhamento dos Concursos para Cargos Dirigentes, se declara que a composição dos júris dos concursos abaixo indicados se consideram alterados conforme se seguem:
 
-Presidente da comissão directiva do Parque Natural do Douro Internacional, a que se refere o aviso n.º 15 014/99, publicado no Diário da República, 2.ª série, n.º 239, de 13 de Outubro de 1999 - Presidente do júri - licenciado Carlos Alberto Moreira Alves Oliveira Guerra.
+Presidente da comissão directiva do Parque Natural do Douro Internacional, a que se refere o aviso n.º 15 014/99, publicado no Diário da República, 2.ª série, n.º 239, de 13 de Outubro de 1999 - Presidente do júri - licenciado [nome].
 
-Presidente da comissão directiva da Reserva Natural das Dunas de São Jacinto, a que se refere o aviso n.º 15 016/99, publicado no Diário da República, 2.ª série, n.º 239, de 13 de Outubro de 1999 - presidente do júri - licenciado Mário Jorge Cardoso Coelho Freitas.
+Presidente da comissão directiva da Reserva Natural das Dunas de São Jacinto, a que se refere o aviso n.º 15 016/99, publicado no Diário da República, 2.ª série, n.º 239, de 13 de Outubro de 1999 - presidente do júri - licenciado [nome].
 
-Chefe da Divisão de Ordenamento e Avaliação de Áreas Protegidas, a que se refere o aviso n.º 10 935/99, publicado no Diário da República, 2.ª série, n.º 155, de 6 de Julho de 1999 - presidente do júri - licenciada Isabel Maria de Jesus Gomes das Neves.
+Chefe da Divisão de Ordenamento e Avaliação de Áreas Protegidas, a que se refere o aviso n.º 10 935/99, publicado no Diário da República, 2.ª série, n.º 155, de 6 de Julho de 1999 - presidente do júri - licenciada [nome].
 
-Chefe da Divisão de Aplicação de Convenções, a que se refere o aviso n.º 10 983/99, publicado no Diário da República, 2.ª série, n.º 156, de 7 de Julho de 1999 - presidente do júri - licenciada Maria de Lurdes Martins de Serpa Carvalho.
+Chefe da Divisão de Aplicação de Convenções, a que se refere o aviso n.º 10 983/99, publicado no Diário da República, 2.ª série, n.º 156, de 7 de Julho de 1999 - presidente do júri - licenciada [nome].
 
 29 de Novembro de 2000. - A Directora de Serviços Administrativos e Financeiros, Isabel Neves.

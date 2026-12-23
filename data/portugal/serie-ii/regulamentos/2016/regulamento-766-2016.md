@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -324,7 +326,7 @@ h) Escola Básica Integrada de Ferreiras;
 
 i) Escola Básica Integrada c/ JI de Paderne;
 
-j) E.B.2,3 Professora Diamantina Negrão.
+j) E.B.2,3 Professora [nome].
 
 3 - Para além do estipulado no n.º 2 do presente artigo, o Agrupamento de Escolas de Ferreiras constitui-se ainda como:
 
@@ -938,7 +940,7 @@ g) Um coordenador dos diretores de turma dos 2.º e 3.º ciclos;
 
 h) Um representante dos cursos do ensino profissional e de formação de adultos;
 
-i) O coordenador de estabelecimento da E.B. 2,3 Prof.ª Diamantina Negrão;
+i) O coordenador de estabelecimento da E.B. 2,3 Prof.ª [nome];
 
 j) O coordenador de estabelecimento da E.B.I./J.I. de Paderne;
 
@@ -1058,7 +1060,7 @@ f) Coordenação do JI e da EB1 de Olhos d'Água;
 
 g) Coordenação da EBI/JI de Paderne;
 
-h) Coordenação da EB 2,3 Professora Diamantina Negrão.
+h) Coordenação da EB 2,3 Professora Diamantina [nome].
 
 3 - Nas escolas em que funcione a sede do agrupamento, bem como nas que tenham menos de três docentes em exercício efetivo de funções, não há lugar à designação de coordenador.
 
@@ -1910,9 +1912,9 @@ c) Outros técnicos colocados no Agrupamento de Escolas de Ferreiras que desenvo
 
 3 - O grupo disciplinar de educação especial compreende as seguintes estruturas organizacionais:
 
-a) A estrutura organizacional de Ferreiras é constituída pela totalidade dos professores colocados nos grupos de recrutamento 910, 920 e 930 a exercer funções nos estabelecimentos de ensino de EBI de Ferreiras, EB1 de Fontaínhas, JI de Ferreiras, JI de Vale Serves e Unidade de Ensino Estruturado para Alunos com Perturbações do Espectro do Autismo;
+a) A estrutura organizacional de Ferreiras é constituída pela totalidade dos professores colocados nos grupos de recrutamento 910, 920 e 930 a exercer funções nos estabelecimentos de ensino de [nome], EB1 de Fontaínhas, JI de Ferreiras, JI de Vale Serves e Unidade de Ensino Estruturado para Alunos com Perturbações do Espectro do Autismo;
 
-b) A estrutura organizacional de Diamantina Negrão é constituída pela totalidade dos professores colocados nos grupos de recrutamento 910, 920 e 930 a exercer funções nos estabelecimentos de ensino de EB 2,3 Professora Diamantina Negrão, EB1/JI de Olhos de Água, EB1 de Brejos, JI de Vale de Carro e EB1 de Vale de Carro;
+b) A estrutura organizacional de [nome] é constituída pela totalidade dos professores colocados nos grupos de recrutamento 910, 920 e 930 a exercer funções nos estabelecimentos de ensino de EB 2,3 Professora Diamantina [nome], EB1/JI de Olhos de Água, EB1 de Brejos, JI de Vale [morada] de Vale de Carro;
 
 c) A estrutura organizacional de Paderne é constituída pela totalidade dos professores colocados nos grupos de recrutamento 910, 920 e 930 a exercer funções na EBI/JI de Paderne.
 
@@ -3850,7 +3852,7 @@ g) E.B.1/J.I. de Paderne;
 
 h) E.B. 2,3 de Paderne;
 
-i) E.B. 2,3 Prof.ª Diamantina Negrão.
+i) E.B. 2,3 Prof.ª [nome].
 
 ###### Artigo 175.º — Missão
 
@@ -4024,7 +4026,7 @@ a) Os serviços telefónicos funcionam à entrada do piso;
 
 b) As chamadas exteriores são feitas através de uma extensão, com exceção das efetuadas pelos alunos;
 
-c) As chamadas particulares deverão ser pagas após a sua realização, exceto na EBI de Ferreiras, que usam o telefone público;
+c) As chamadas particulares deverão ser pagas após a sua realização, exceto na [nome], que usam o telefone público;
 
 d) Os telefonemas oficiais deverão ser requisitados e registados em impresso próprio.
 

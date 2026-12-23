@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3232612:por
 title: Despacho (extracto) n.º 14660/2009
 short_title: null
-summary: Renovação de licença sem remuneração por um ano, à técnica superior Cristina Maria da Cunha Pinto
+summary: Renovação de licença sem remuneração por um ano, à técnica superior [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extracto) n.º 14660/2009
 
-Por meu despacho de 9 de Junho de 2009, foi concedida a Cristina Maria da Cunha Pinto, técnica superior desta Direcção-Geral, nos termos e ao abrigo do n.º 1 do artigo 234º da Lei 59/2009, de 11 de Setembro, que aprova o Regime de Contrato de Trabalho em Funções Públicas, a renovação de licença sem remuneração por um ano, com início a 1 de Julho do presente ano e por tempo indeterminado, tendo em vista a continuação do exercício de funções em Timor-Leste, enquanto se mantiverem as condições de interesse público.
+Por meu despacho de 9 de Junho de 2009, foi concedida a [nome], técnica superior desta Direcção-Geral, nos termos e ao abrigo do n.º 1 do artigo 234º da Lei 59/2009, de 11 de Setembro, que aprova o Regime de Contrato de Trabalho em Funções Públicas, a renovação de licença sem remuneração por um ano, com início a 1 de Julho do presente ano e por tempo indeterminado, tendo em vista a continuação do exercício de funções em Timor-Leste, enquanto se mantiverem as condições de interesse público.
 
 19 de Junho de 2009. - O Director-Geral, Alberto Rodrigues Coelho.
 

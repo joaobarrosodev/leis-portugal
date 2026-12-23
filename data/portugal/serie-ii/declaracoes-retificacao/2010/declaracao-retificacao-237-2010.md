@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,17 +91,17 @@ Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n
 
 1 - No anexo ii, onde se lê:
 
-«Abrantes/Trabalho - Maria da Graça Janeiro Rodrigues Branco f).
+«Abrantes/Trabalho - [nome] f).
 
-Amadora/Secretaria dos Juízos - Mário Vaz Dias Nunes f).
+Amadora/Secretaria dos Juízos - [nome] f).
 
-Avis - Filomena da Saudade Soares Gonçalves Galvão f).»
+Avis - [nome] f).»
 
 deve ler-se:
 
-«Abrantes/Trabalho - Maria da Graça Janeiro Rodrigues Branco f).
+«Abrantes/Trabalho - [nome] f).
 
-Avis - Filomena da Saudade Soares Gonçalves Galvão f).»
+Avis - [nome] f).»
 
 2 - Onde se lê, no mesmo anexo ii, «Vila Franca de Xira» deve ler-se «Vila Franca de Xira/Trabalho».
 

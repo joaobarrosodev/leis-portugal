@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ Declaração de rectificação n.º 1842/2011
 
 Por ter saído com inexactidão a portaria n.º 815/2011, publicada no Diário da República, 2.ª série, n.º 217, de 11 de Novembro de 2011, rectifica-se que onde se lê:
 
-«Este oficial uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe à esquerda do 22492 capitão-tenente da classe de Administração Naval Anselmo Manuel dos Santos Victorino e à direita do 21693 capitão-tenente da classe de Administração Naval Paulo Martins Gonçalves.»
+«Este oficial uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe à esquerda do [número] capitão-tenente da classe de Administração Naval [nome] e à direita do [número] capitão-tenente da classe de Administração Naval [nome].»
 
 deve ler-se:
 
-«Este oficial, uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe à esquerda do 22492, capitão-tenente da classe de administração naval Anselmo Manuel dos Santos Victorino.»
+«Este oficial, uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe à esquerda do [número], capitão-tenente da classe de administração naval [nome].»
 
 23 de Novembro de 2011. - O Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 166, 
 
 «[...]
 
-Procurador da República Válter da Silva Alves, Diretor do DIAP Regional de Évora; em agregação com as funções de Diretor do DIAP da Comarca de Évora,
+Procurador da República [nome], Diretor do DIAP Regional de Évora; em agregação com as funções de Diretor do DIAP da Comarca de Évora,
 
 [...]»
 
@@ -99,7 +101,7 @@ deve ler-se:
 
 «[...]
 
-Procurador da República Valter da Silva Alves, dirigente do DIAP Regional de Évora;
+Procurador da República [nome], dirigente do DIAP Regional de Évora;
 
 [...]»
 

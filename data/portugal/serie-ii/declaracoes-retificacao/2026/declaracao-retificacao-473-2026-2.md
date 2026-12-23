@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,13 +85,13 @@ validation:
 
 # Declaração de Retificação n.º 473/2026/2
 
-Por ter sido publicado com inexatidão o Despacho n.º 6572/2026, publicado no Diário da República, 2.ª série, n.º 99, de 22 de maio de 2026, referente à nomeação para o cargo de adjunta da professora Elsa Carla Sanches Lourenço e Cunha, do grupo de recrutamento 910, do Agrupamento de Escolas Patrício Prazeres, retifica-se que, onde se lê:
+Por ter sido publicado com inexatidão o Despacho n.º 6572/2026, publicado no Diário da República, 2.ª série, n.º 99, de 22 de maio de 2026, referente à nomeação para o cargo de adjunta da professora [nome], do grupo de recrutamento 910, do Agrupamento de Escolas [nome], retifica-se que, onde se lê:
 
-«[...] nomeio, para o cargo de Adjunta, a professora Elsa Carla Lourenço e Cunha, do Grupo de Recrutamento 910.»
+«[...] nomeio, para o cargo de Adjunta, a professora [nome], do Grupo de Recrutamento 910.»
 
 deve ler-se:
 
-«[...] nomeio, para o cargo de adjunta, a professora Elsa Carla Sanches Lourenço e Cunha, do grupo de recrutamento 910.»
+«[...] nomeio, para o cargo de adjunta, a professora [nome], do grupo de recrutamento 910.»
 
 Em tudo o que não se referencia, vigora o que consta do aviso publicado.
 

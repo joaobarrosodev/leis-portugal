@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:945711628:por
 title: Deliberação n.º 1439/2025
 short_title: null
-summary: Cessa funções no cargo de chefe de divisão de Gestão Financeira e Patrimonial, a licenciada Vera Alexandra Ferreira
-  de Brito.
+summary: Cessa funções no cargo de chefe de divisão de Gestão Financeira e Patrimonial, a licenciada [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Deliberação n.º 1439/2025
 
-1 - Torna-se público que, por deliberação do Conselho Diretivo de 31 de outubro de 2025, ao abrigo do n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, cessa funções de dirigente intermédio de 2.º grau, como Chefe de Divisão de Gestão Financeira e Patrimonial, a licenciada Vera Alexandra Ferreira de Brito, para o qual havia sido designada, em regime de substituição, através da [Deliberação n.º 119/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/119-2025-904811659), publicada no Diário da República, 2.ª série, n.º 18, de 27 de janeiro de 2025.
+1 - Torna-se público que, por deliberação do Conselho Diretivo de 31 de outubro de 2025, ao abrigo do n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, cessa funções de dirigente intermédio de 2.º grau, como Chefe de Divisão de Gestão Financeira e Patrimonial, a licenciada [nome], para o qual havia sido designada, em regime de substituição, através da [Deliberação n.º 119/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/119-2025-904811659), publicada no Diário da República, 2.ª série, n.º 18, de 27 de janeiro de 2025.
 
 2 - A referida cessação de funções produz efeitos a 31 de outubro de 2025.
 

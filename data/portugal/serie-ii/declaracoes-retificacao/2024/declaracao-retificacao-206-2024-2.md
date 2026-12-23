@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ validation:
 
 # Declaração de Retificação n.º 206/2024/2
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 41, de 27 de fevereiro de 2024, o [Aviso (extrato) n.º 4464/2024](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/4464-2024-853818239), referente à consolidação definitiva da mobilidade interna na carreira e categoria do assistente operacional Gabriel Arcanjo Candeias Assis Carlos, procede-se à sua retificação.
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 41, de 27 de fevereiro de 2024, o [Aviso (extrato) n.º 4464/2024](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/4464-2024-853818239), referente à consolidação definitiva da mobilidade interna na carreira e categoria do assistente operacional [nome], procede-se à sua retificação.
 
 Assim, onde se lê:
 
-"[...] foi autorizada, com efeitos a 1 de janeiro de 2024, a consolidação definitiva da mobilidade interna na carreira e categoria do Assistente Operacional Gabriel Arcanjo Candeias Assis no mapa de pessoal da Direção-Geral dos Estabelecimentos Escolares, para o exercício de funções na Direção de Serviços da Região Algarve, mantendo-se o mesmo posicionado na 1.ª posição remuneratória, nível 5 da Tabela Remuneratória Única."
+"[...] foi autorizada, com efeitos a 1 de janeiro de 2024, a consolidação definitiva da mobilidade interna na carreira e categoria do Assistente Operacional [nome] no mapa de pessoal da Direção-Geral dos Estabelecimentos Escolares, para o exercício de funções na Direção de Serviços da Região Algarve, mantendo-se o mesmo posicionado na 1.ª posição remuneratória, nível 5 da Tabela Remuneratória Única."
 
 deve ler-se:
 
-"[...] foi autorizada, com efeitos a 1 de janeiro de 2024, a consolidação definitiva da mobilidade interna na carreira e categoria do assistente operacional Gabriel Arcanjo Candeias Assis Carlos no mapa de pessoal da Direção-Geral dos Estabelecimentos Escolares, para o exercício de funções na Direção de Serviços da Região Algarve, mantendo-se o mesmo posicionado na 1.ª posição remuneratória, nível 5, da tabela remuneratória única."
+"[...] foi autorizada, com efeitos a 1 de janeiro de 2024, a consolidação definitiva da mobilidade interna na carreira e categoria do assistente operacional [nome] no mapa de pessoal da Direção-Geral dos Estabelecimentos Escolares, para o exercício de funções na Direção de Serviços da Região Algarve, mantendo-se o mesmo posicionado na 1.ª posição remuneratória, nível 5, da tabela remuneratória única."
 
 29 de fevereiro de 2024. - O Diretor-Geral dos Estabelecimentos Escolares, João Miguel dos Santos Gonçalves.
 

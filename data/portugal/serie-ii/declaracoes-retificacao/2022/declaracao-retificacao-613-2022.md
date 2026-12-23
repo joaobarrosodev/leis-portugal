@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Declaração de Retificação n.º 613/2022
 
-Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 210, de 28 de outubro de 2021, a p. 289, o [Aviso n.º 20442/2021](https://diariodarepublica.pt/dr/detalhe/aviso/20442-2021-173516759), referente à consolidação da mobilidade da trabalhadora Dina Isabel Garcia Duarte Cordeiro, retifica-se que o seguinte:
+Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 210, de 28 de outubro de 2021, a p. 289, o [Aviso n.º 20442/2021](https://diariodarepublica.pt/dr/detalhe/aviso/20442-2021-173516759), referente à consolidação da mobilidade da trabalhadora [nome], retifica-se que o seguinte:
 
 Onde se lê:
 
-«Dina Isabel Garcia Duarte Cordeiro, assistente operacional, para o exercício de funções de assistente técnico, correspondendo a 1.ª posição remuneratória, nível remuneratório 5, com efeitos a 15 de setembro de 2021.»
+«[nome], assistente operacional, para o exercício de funções de assistente técnico, correspondendo a 1.ª posição remuneratória, nível remuneratório 5, com efeitos a 15 de setembro de 2021.»
 
 deve ler-se:
 
-«Dina Isabel Garcia Duarte Cordeiro, assistente operacional, para o exercício de funções de assistente técnico, correspondendo a 2.ª posição remuneratória, nível remuneratório 7, com efeitos a 15 de setembro de 2021.»
+«[nome], assistente operacional, para o exercício de funções de assistente técnico, correspondendo a 2.ª posição remuneratória, nível remuneratório 7, com efeitos a 15 de setembro de 2021.»
 
 22 de março de 2022. - A Vereadora dos Recursos Humanos, Inês Barroso.
 

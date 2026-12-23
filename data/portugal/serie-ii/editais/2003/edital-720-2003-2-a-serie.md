@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,18 +140,18 @@ h) Outros elementos que permitam ajuizar sobre as competências do candidato.
 
 14 - O júri que apreciará as candidaturas foi designado pelo conselho científico, tendo a seguinte constituição:
 
-Presidente - Doutor João Luís Pimentel Vaz, professor-coordenador da Escola Superior de Educação de Coimbra.
+Presidente - Doutor [nome], professor-coordenador da Escola Superior de Educação de Coimbra.
 
 Vogais efectivos:
 
-Mestre Isabel Maria Carrilho Calado Antunes, professora-adjunta da Escola Superior de Educação de Coimbra.
+Mestre [nome], professora-adjunta da Escola Superior de Educação de Coimbra.
 
-Mestre Maria Inês Borges Simões dos Reis, professora-adjunta da Escola Superior de Educação de Coimbra.
+Mestre [nome], professora-adjunta da Escola Superior de Educação de Coimbra.
 
 Vogais suplentes:
 
-Mestre Anabela Bárbara Domingues Panão Góis Ramalho, professora-adjunta da Escola Superior de Educação de Coimbra.
+Mestre [nome], professora-adjunta da Escola Superior de Educação de Coimbra.
 
-Mestre José Pedro Cerdeira Coelho e Silva, professor-adjunto da Escola Superior de Educação de Coimbra.
+Mestre [nome], professor-adjunto da Escola Superior de Educação de Coimbra.
 
 5 de Maio de 2003. - O Presidente, José Manuel Torres Farinha.

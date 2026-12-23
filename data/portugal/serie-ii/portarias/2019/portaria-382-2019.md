@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
 
 Considerando que o aumento da qualificação dos portugueses é assumido como uma das alavancas fundamentais em que assenta o crescimento económico e a coesão social, revela-se fundamental conhecer em profundidade as competências da população portuguesa adulta, comparando-as a nível internacional e analisando a sua relação quer com as dinâmicas económicas e dos mercados laborais, quer com as diferentes modalidades de educação, formação e certificação.
 
-O Inquérito às Competências dos Adultos, promovido pela Organização para a Cooperação e Desenvolvimento Económico (OCDE), no âmbito do chamado Programme for the International Assessment of Adult Competencies (PIAAC), é hoje aplicado em mais de 40 países, constituindo o instrumento de referência a nível internacional, sendo utilizado em inúmeros estudos de vários departamentos, não apenas da OCDE mas também de outros organismos intergovernamentais, como a União Europeia ou a UNESCO, ou ainda em decisões de investimento no âmbito empresarial.
+O Inquérito às Competências dos Adultos, promovido pela Organização para a Cooperação e Desenvolvimento Económico (OCDE), no âmbito do chamado Programme for the International Assessment of [nome] (PIAAC), é hoje aplicado em mais de 40 países, constituindo o instrumento de referência a nível internacional, sendo utilizado em inúmeros estudos de vários departamentos, não apenas da OCDE mas também de outros organismos intergovernamentais, como a União Europeia ou a UNESCO, ou ainda em decisões de investimento no âmbito empresarial.
 
 Na medida em que a participação de Portugal no 2.º ciclo deste programa envolve a assunção de encargos orçamentais em mais de um ano económico, torna-se necessária a autorização prévia conferida em portaria conjunta dos membros do Governo responsáveis pelas áreas das finanças e da tutela, nos termos do n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, em conjugação com o disposto na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, na sua atual redação, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, todos na sua redação vigente.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1171794:por
 title: Portaria n.º 578/2011
 short_title: null
-summary: Concessão da medalha da defesa nacional de 1.ª classe ao coronel Hermínio Teodoro Maio
+summary: Concessão da medalha da defesa nacional de 1.ª classe ao coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Portaria n.º 578/2011
 
-Louvo o coronel, NIM 02742883, Hermínio Teodoro Maio pela forma muito competente, excepcionalmente interessada, dedicada e eficiente como desempenhou as exigentes funções de adjunto do responsável de missão da Estrutura de Missão para a Cimeira da Organização do Tratado do Atlântico Norte (OTAN).
+Louvo o coronel, NIM [número], [nome] pela forma muito competente, excepcionalmente interessada, dedicada e eficiente como desempenhou as exigentes funções de adjunto do responsável de missão da Estrutura de Missão para a Cimeira da Organização do Tratado do Atlântico Norte (OTAN).
 
-Nomeado pelo Ministro da Defesa Nacional como adjunto do responsável de missão e fazendo parte do núcleo permanente, o profundo empenhamento e o desempenho muito profissional do coronel Teodoro Maio contribuiram para a prossecução dos objectivos da Estrutura de Missão para a Cimeira e do sucesso da Cimeira de Chefes de Estado e de Governo da OTAN realizado em Lisboa em 19 e 20 de Novembro de 2010.
+Nomeado pelo Ministro da Defesa Nacional como adjunto do responsável de missão e fazendo parte do núcleo permanente, o profundo empenhamento e o desempenho muito profissional do coronel [nome] contribuiram para a prossecução dos objectivos da Estrutura de Missão para a Cimeira e do sucesso da Cimeira de Chefes de Estado e de Governo da OTAN realizado em Lisboa em 19 e 20 de Novembro de 2010.
 
-Profundo conhecedor da estrutura e meios das Forças Armadas, distinguiu-se na organização, no acompanhamento e no apoio à decisão da Estrutura de Missão e constituindo-se como um elemento fundamental na equipa que preparou esta Cimeira, o coronel Teodoro Maio foi um elemento fundamental na articulação dos variados assuntos e agentes envolvidos, actuando sempre no estrito cumprimento dos seus deveres e na obtenção dos melhores resultados inerentes às difíceis tarefas que foi chamado a desempenhar.
+Profundo conhecedor da estrutura e meios das Forças Armadas, distinguiu-se na organização, no acompanhamento e no apoio à decisão da Estrutura de Missão e constituindo-se como um elemento fundamental na equipa que preparou esta Cimeira, o coronel [nome] foi um elemento fundamental na articulação dos variados assuntos e agentes envolvidos, actuando sempre no estrito cumprimento dos seus deveres e na obtenção dos melhores resultados inerentes às difíceis tarefas que foi chamado a desempenhar.
 
 Também a sua acção dinamizadora na coordenação entre ministérios e com outras entidades garantiu um eficaz funcionamento da Estrutura de Missão, estabelecendo uma forte ligação funcional entre a Estrutura de Missão e toda a estrutura do Ministério da Defesa Nacional.
 
-Do desempenho do COR Teodoro Maio foi possível observar um oficial detentor de grande experiência e elevada capacidade de organização, revelando, ainda, excepcional espírito de missão, lealdade e disponibilidade, demonstrando sempre um elevado sentido das responsabilidades.
+Do desempenho do COR [nome] foi possível observar um oficial detentor de grande experiência e elevada capacidade de organização, revelando, ainda, excepcional espírito de missão, lealdade e disponibilidade, demonstrando sempre um elevado sentido das responsabilidades.
 
-Atento às assinaláveis qualidades e virtudes militares evidenciadas, elevada competência técnica e ao seu extraordinário desempenho, o coronel Hermínio Teodoro Maio tornou-se digno de realce e dos serviços por si prestados, contribuindo de forma significativa para a eficiência e cumprimento dos objectivos da Estrutura de Missão, resultando honra e lustre para as Forças Armadas, o Ministério da Defesa Nacional, tendo contribuído para o prestígio de Portugal junto da Aliança Atlântica e das nações participantes.
+Atento às assinaláveis qualidades e virtudes militares evidenciadas, elevada competência técnica e ao seu extraordinário desempenho, o coronel [nome] tornou-se digno de realce e dos serviços por si prestados, contribuindo de forma significativa para a eficiência e cumprimento dos objectivos da Estrutura de Missão, resultando honra e lustre para as Forças Armadas, o Ministério da Defesa Nacional, tendo contribuído para o prestígio de Portugal junto da Aliança Atlântica e das nações participantes.
 
-Assim, pela competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 1.ª classe ao coronel Hermínio Teodoro Maio.
+Assim, pela competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 1.ª classe ao coronel [nome].
 
 25 de Maio de 2011. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

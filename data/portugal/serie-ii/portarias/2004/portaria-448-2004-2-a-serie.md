@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Assim:
 
 Ao abrigo do disposto no [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, manda o Governo, pelos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, o seguinte:
 
-1.º É nomeado o tenente-coronel João Manuel de Sousa Meneses Ormonde Mendes para o cargo de perito nacional destacado da equipa instaladora da Agência Europeia de Armamento, Investigação e Capacidades Militares.
+1.º É nomeado o tenente-coronel [nome] para o cargo de perito nacional destacado da equipa instaladora da Agência Europeia de Armamento, Investigação e Capacidades Militares.
 
 2.º O regime remuneratório do militar ora nomeado será definido por despacho do Ministro de Estado e da Defesa Nacional.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -402,7 +404,7 @@ b) Se o comprador utilizar o lote adquirido ou as instalações para fim diverso
 
 A realização de negócios jurídicos de transmissão, oneração e similares que tenham por objeto o lote e ou as instalações e benfeitorias, sem prévia autorização do Município, quando exigível, determina a resolução automática do contrato, aplicando-se o disposto no n.º 3 do artigo anterior.
 
-### CAPÍTULO IV — CONDIÇÔES DE TRANSMISSÂO E ONERAÇÂO DOS LOTES
+### CAPÍTULO IV — [nome]
 
 ###### Artigo 19.º — Negócios jurídicos
 

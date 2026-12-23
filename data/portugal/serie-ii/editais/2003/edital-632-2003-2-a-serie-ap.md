@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Edital n.º 632/2003 (2.ª série) - AP. - Joaquim António Mourão Viegas, vice
 
 Torna público que, no uso da competência referida na alínea a) n.º 2 do artigo 53.º da [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, a Assembleia Municipal, em sua sessão ordinária, realizada no dia 27 de Junho de 2003, sob proposta da Câmara Municipal de Vila Viçosa, aprovada na reunião extraordinária do dia 31 de Março e nas reuniões ordinárias dos dias 2 de Abril e 26 de Maio de 2003, aprovou as alterações aos seguintes Regulamentos:
 
-Regulamento do Prémio de Pintura Henrique Pousão;
+Regulamento do Prémio de Pintura [nome];
 
 Regulamento de Venda Ambulante;
 

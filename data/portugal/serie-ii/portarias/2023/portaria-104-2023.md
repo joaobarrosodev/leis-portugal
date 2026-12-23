@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:208087577:por
 title: Portaria n.º 104/2023
 short_title: null
-summary: Autoriza a participação nacional na operação militar da União Europeia EUNAVFOR MED IRINI em 2023
+summary: Autoriza a participação nacional na operação militar da União Europeia [nome] em 2023
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -32,7 +32,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:853818213:por#n-4'
     detail: 4 - Determinar que a presente portaria revoga a [Portaria n.º 104/2023], publicada no Diário da República, 2.ª
       série, n.º 44, de 2 de março de 2023.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,13 +115,13 @@ validation:
 
 # Portaria n.º 104/2023
 
-A operação militar de gestão de crises da União Europeia denominada EUNAVFOR MED IRINI, que decorre da Decisão (PESC) 2020/472 do Conselho da União Europeia (Conselho), de 31 de março, alterada pela Decisão (PESC) 2021/542 do Conselho, de modo a prorrogar a duração da operação até 31 de março de 2023, visa contribuir para a prevenção do tráfico de armas de e para a Líbia, impedir a exportação ilícita de petróleo proveniente daquele país, desenvolver as capacidades da guarda costeira e da marinha líbias, e contribuir para o desmantelamento de redes clandestinas de tráfico de seres humanos.
+A operação militar de gestão de crises da União Europeia denominada [nome], que decorre da Decisão (PESC) 2020/472 do Conselho da União Europeia (Conselho), de 31 de março, alterada pela Decisão (PESC) 2021/542 do Conselho, de modo a prorrogar a duração da operação até 31 de março de 2023, visa contribuir para a prevenção do tráfico de armas de e para a Líbia, impedir a exportação ilícita de petróleo proveniente daquele país, desenvolver as capacidades da guarda costeira e da marinha líbias, e contribuir para o desmantelamento de redes clandestinas de tráfico de seres humanos.
 
-A operação EUNAVFOR MED IRINI beneficia da atribuição, na modalidade de apoio associado, dos navios e aeronaves portugueses que venham a ser empenhados na área de operações, durante a participação da missão principal, incluindo os trânsitos.
+A operação [nome] beneficia da atribuição, na modalidade de apoio associado, dos navios e aeronaves portugueses que venham a ser empenhados na área de operações, durante a participação da missão principal, incluindo os trânsitos.
 
-Portugal, enquanto membro da União Europeia, reitera o seu empenho no cumprimento dos compromissos assumidos junto desta organização internacional, continuando a sua participação na operação EUNAVFOR MED IRINI.
+Portugal, enquanto membro da União Europeia, reitera o seu empenho no cumprimento dos compromissos assumidos junto desta organização internacional, continuando a sua participação na operação [nome].
 
-Os militares das Forças Armadas envolvidos na operação militar da União Europeia EUNAVFOR MED IRINI são enquadrados pelo estatuto dos militares das Forças Armadas envolvidos em missões humanitárias e de paz, fora do território nacional, no quadro dos compromissos internacionais assumidos por Portugal, definido no [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, na sua redação atual.
+Os militares das Forças Armadas envolvidos na operação militar da União Europeia [nome] são enquadrados pelo estatuto dos militares das Forças Armadas envolvidos em missões humanitárias e de paz, fora do território nacional, no quadro dos compromissos internacionais assumidos por Portugal, definido no [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, na sua redação atual.
 
 O Conselho Superior de Defesa Nacional, em 23 de dezembro de 2022, emitiu parecer favorável sobre a continuação da participação de Portugal na referida operação, nos termos da alínea g) do n.º 1 do artigo 17.º da Lei de Defesa Nacional, aprovada pela [Lei Orgânica n.º 1-B/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/52-2009-492378), de 7 de julho, na sua redação atual.
 
@@ -127,11 +129,11 @@ A presente decisão do Governo foi comunicada à Assembleia da República, nos t
 
 Assim, nos termos do n.º 1 do artigo 12.º e das alíneas f) e n) do n.º 3 do artigo 14.º da Lei de Defesa Nacional, e nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, na sua redação atual, manda o Governo, pela Ministra da Defesa Nacional, o seguinte:
 
-1 - É autorizado o Chefe do Estado-Maior-General das Forças Armadas a empregar e sustentar como contributo de Portugal para a operação militar da União Europeia EUNAVFOR MED IRINI, em 2023, dois militares no Quartel-General da Operação [Operation Headquarters (OHQ)], em Roma, Itália, e dois militares no Quartel-General embarcado da Força [Force Headquarters (FHQ)], por um período de até 12 meses.
+1 - É autorizado o Chefe do Estado-Maior-General das Forças Armadas a empregar e sustentar como contributo de Portugal para a operação militar da União Europeia [nome], em 2023, dois militares no Quartel-General da Operação [Operation Headquarters (OHQ)], em Roma, Itália, e dois militares no Quartel-General embarcado da Força [Force Headquarters (FHQ)], por um período de até 12 meses.
 
 2 - A participação nacional acima identificada fica na dependência direta do Chefe do Estado-Maior-General das Forças Armadas.
 
-3 - Os encargos decorrentes da participação nacional na operação militar da União Europeia EUNAVFOR MED IRINI são suportados pela dotação orçamental inscrita para as forças nacionais destacadas de 2023.
+3 - Os encargos decorrentes da participação nacional na operação militar da União Europeia [nome] são suportados pela dotação orçamental inscrita para as forças nacionais destacadas de 2023.
 
 4 - A presente portaria revoga a [Portaria n.º 750/2022](https://diariodarepublica.pt/dr/detalhe/portaria/750-2022-203215778), de 31 de outubro, publicada no Diário da República, 2.ª série, n.º 216, de 9 de novembro de 2022.
 

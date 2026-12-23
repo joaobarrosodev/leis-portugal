@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 58/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 7 de Junho de 2001:
 
-Pedro Miguel Marques do Pomar, auxiliar de acção educativa da Escola Básica dos 2.º e 3.º Ciclos do Caramulo, em regime de contrato administrativo de provimento - nomeado técnico profissional de 2.ª classe, da carreira de secretário-recepcionista de 2.ª classe, do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Dezembro de 2001, por conveniência de serviço, com cessação do contrato administrativo de provimento nesta data. (Isento de visto do Tribunal de Contas.)
+[nome], auxiliar de acção educativa da Escola Básica dos 2.º e 3.º Ciclos do Caramulo, em regime de contrato administrativo de provimento - nomeado técnico profissional de 2.ª classe, da carreira de secretário-recepcionista de 2.ª classe, do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Dezembro de 2001, por conveniência de serviço, com cessação do contrato administrativo de provimento nesta data. (Isento de visto do Tribunal de Contas.)
 
 27 de Novembro de 2001. - O Chefe de Repartição, António Martins da Silva.

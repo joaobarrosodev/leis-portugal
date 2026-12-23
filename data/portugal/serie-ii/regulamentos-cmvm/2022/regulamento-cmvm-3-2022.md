@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Prestação de informação pelas Centrais de Valores Mobiliários ("CSD") relat
 
 O presente Regulamento da Comissão do Mercado de Valores Mobiliários (doravante designada por "CMVM") decorre da necessidade de alterar o Anexo I do [Regulamento da CMVM n.º 2/2022](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2022-178478625), publicado no Diário da República a 31 de janeiro de 2022, que operacionaliza e concretiza os procedimentos no âmbito da prestação de informação, relativa às falhas de liquidação com periodicidade mensal e anual, à CMVM, pelas CSD, nos termos dos artigos 6.º e 7.º do CSDR.
 
-Mais especificamente, o n.º 2 do Anexo I do [Regulamento da CMVM n.º 2/2022](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2022-178478625), deve ser alterado por questões técnicas de cumprimento do CSDR Settlement Fails Reporting Instructions, esquemas XSD, das Functional Specifications e das Guidelines da ESMA.
+Mais especificamente, o n.º 2 do Anexo I do [Regulamento da CMVM n.º 2/2022](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2022-178478625), deve ser alterado por questões técnicas de cumprimento do CSDR [nome], esquemas XSD, das [nome].
 
 Em concreto, a alteração consubstancia-se em acrescentar dois carateres à denominação do ficheiro a ser remetido a esta Comissão para o reporte das falhas de liquidação, nos termos abaixo expostos.
 

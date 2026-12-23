@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -167,7 +169,7 @@ e) Guardar pelo período de 5 anos os registos dos documentos relacionados com a
 
 ###### Artigo 6.º — Emissão de Pareceres
 
-1 - O pedido de emissão de parecer sobre projetos de investigação ou de extensão universitária envolvendo experimentação animal, deve ser dirigido pelo seu responsável ao ORBEA (orbea@fct.unl.pt), mediante preenchimento de formulário próprio disponível on line, sendo-lhe atribuído um número identificativo.
+1 - O pedido de emissão de parecer sobre projetos de investigação ou de extensão universitária envolvendo experimentação animal, deve ser dirigido pelo seu responsável ao ORBEA ([número]), mediante preenchimento de formulário próprio disponível on line, sendo-lhe atribuído um número identificativo.
 
 2 - O pedido do parecer previsto no número anterior deverá ser acompanhado do Formulário para licenciamento de projetos de investigação/experimentação animal da Direção Geral de Alimentação e Veterinária.
 

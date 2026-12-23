@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,7 +146,7 @@ As presentes normas estabelecem as condições de utilização da Casa dos Berna
 
 1 - A reserva só se torna efetiva após a receção do pedido por escrito para o correio eletrónico: casadosbernardos@cm-terrasdebouro.pt, do pagamento de 50 % do valor correspondente e da receção do respetivo envio de comprovativo para o mesmo correio eletrónico.
 
-2 - Poderão ser solicitadas todas as informações aos clientes e efetuadas pré-reservas através de seguinte contacto telefónico: 253350010.
+2 - Poderão ser solicitadas todas as informações aos clientes e efetuadas pré-reservas através de seguinte contacto telefónico: [número].
 
 3 - Considera-se pré-reserva o registo em nome do potencial cliente durante o período não superior a 24 horas de um pedido de reserva sem pagamento confirmado.
 

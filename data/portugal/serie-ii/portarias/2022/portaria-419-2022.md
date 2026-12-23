@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181459050:por
 title: Portaria n.º 419/2022
 short_title: null
-summary: Louvor e concessão da Medalha de Serviços Distintos, Grau Ouro, ao Tenente-Coronel Ricardo Rogado Salvador Pinheiro
-  Veloso
+summary: Louvor e concessão da Medalha de Serviços Distintos, Grau Ouro, ao Tenente-Coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +88,15 @@ validation:
 
 # Portaria n.º 419/2022
 
-Louvo, por proposta da Secretária de Estado de Recursos Humanos e Antigos Combatentes, o Tenente-Coronel de Administração Aeronáutica, 119783-F, Ricardo Rogado Salvador Pinheiro Veloso, pela forma extraordinariamente competente e eficiente como exerceu as funções de técnico especialista no seu gabinete.
+Louvo, por proposta da Secretária de Estado de Recursos Humanos e Antigos Combatentes, o Tenente-Coronel de Administração Aeronáutica, [número], [nome], pela forma extraordinariamente competente e eficiente como exerceu as funções de técnico especialista no seu gabinete.
 
-Oficial dotado de relevantes qualidades e virtudes militares, de elevada competência técnico-profissional e de excecional capacidade de análise, o Tenente-Coronel Ricardo Veloso executou as suas funções de forma cuidada e diligente, pugnando sempre pelo rigor, ponderação, isenção e oportunidade nas diversas tarefas em que participou. A sua relevante experiência e conhecimentos na área financeira foram decisivos para o acompanhamento de vários processos em curso.
+Oficial dotado de relevantes qualidades e virtudes militares, de elevada competência técnico-profissional e de excecional capacidade de análise, o Tenente-Coronel [nome] executou as suas funções de forma cuidada e diligente, pugnando sempre pelo rigor, ponderação, isenção e oportunidade nas diversas tarefas em que participou. A sua relevante experiência e conhecimentos na área financeira foram decisivos para o acompanhamento de vários processos em curso.
 
-Apraz-me destacar a total disponibilidade para o serviço evidenciada pelo Tenente-Coronel Ricardo Veloso, bem como o empenho denodado nos objetivos a atingir, rigor exemplar no desempenho das suas atribuições e, não menos importante, um conjunto de excecionais qualidades e virtudes humanas e pessoais de relevo.
+Apraz-me destacar a total disponibilidade para o serviço evidenciada pelo Tenente-Coronel [nome], bem como o empenho denodado nos objetivos a atingir, rigor exemplar no desempenho das suas atribuições e, não menos importante, um conjunto de excecionais qualidades e virtudes humanas e pessoais de relevo.
 
-Pelas razões expostas, é com enorme satisfação que manifesto o meu reconhecimento público pelas qualidades evidenciadas pelo Tenente-Coronel Ricardo Veloso, cujo desempenho contribuiu significativamente para a eficiência, prestígio e cumprimento da missão da Defesa Nacional, considerando que os serviços por si prestados extraordinários, relevantes e distintos.
+Pelas razões expostas, é com enorme satisfação que manifesto o meu reconhecimento público pelas qualidades evidenciadas pelo Tenente-Coronel [nome], cujo desempenho contribuiu significativamente para a eficiência, prestígio e cumprimento da missão da Defesa Nacional, considerando que os serviços por si prestados extraordinários, relevantes e distintos.
 
-Assim, nos termos da competência que me é conferida pelo artigo 34.º, atento o disposto nos artigos 13.º e 14.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, de Grau Ouro, ao Tenente-Coronel Ricardo Rogado Salvador Pinheiro Veloso.
+Assim, nos termos da competência que me é conferida pelo artigo 34.º, atento o disposto nos artigos 13.º e 14.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, de Grau Ouro, ao Tenente-Coronel [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

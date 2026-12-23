@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,18 +116,18 @@ d) Três exemplares do curriculum vitae detalhado dactilografado, em papel de fo
 
 8 - O júri terá a seguinte composição:
 
-Presidente - Mestre Francisco José Lucas Moutinho Rúbio, professor-adjunto da ESEC.
+Presidente - Mestre [nome], professor-adjunto da ESEC.
 
 Vogais efectivos:
 
-Doutora Dulce Ricardina Barros, professora-adjunta da ESE de Viseu.
+Doutora [nome], professora-adjunta da ESE de Viseu.
 
-Doutor José Alberto Saraiva, professor-adjunto da ESE de Santarém.
+Doutor [nome], professor-adjunto da ESE de Santarém.
 
 Vogais suplentes:
 
-Mestre Cristina Adriana Toscano Faria, professora-adjunta da ESEC.
+Mestre [nome], professora-adjunta da ESEC.
 
-Doutor Rui Manuel Sousa Mendes, professor-coordenador da ESEC.
+Doutor [nome], professor-coordenador da ESEC.
 
 26 de Junho de 2000. - O Vice-Presidente, José Manuel Torres Farinha.

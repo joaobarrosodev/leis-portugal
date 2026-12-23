@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2502600:por
 title: Portaria n.º 400/2013
 short_title: null
-summary: Manda passar à situação de reserva o TGen COG (NIM 09989572) Vítor Manuel Amaral Vieira
+summary: Manda passar à situação de reserva o TGen COG (NIM [número]) [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 400/2013
 
-Manda o Chefe do Estado-Maior do Exército que o TGen COG NIM 09989572 Vítor Manuel Amaral Vieira transite para a situação de reserva, nos termos da alínea a) do n.º 1 do artigo 152 EMFAR, c/c alínea e) do n.º 2 do artigo 84.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), devendo ser considerado nesta situação desde 26 de abril de 2013.
+Manda o Chefe do Estado-Maior do Exército que o TGen COG NIM [número] [nome] transite para a situação de reserva, nos termos da alínea a) do n.º 1 do artigo 152 EMFAR, c/c alínea e) do n.º 2 do artigo 84.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), devendo ser considerado nesta situação desde 26 de abril de 2013.
 
 29 de maio de 2013. - Por delegação do Chefe do Estado-Maior do Exército Português, o Comandante do Pessoal do Exército, Luís Miguel de Negreiros Morais de Medeiros, tenente-general.
 

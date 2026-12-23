@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Nos termos dos n.os 8 e 9 do artigo 21.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro, e por impedimento legal, nos termos do artigo 44.º do CPA, do 1.º vogal suplente do júri do procedimento concursal comum para constituição de relação jurídica de emprego em contrato de trabalho em funções públicas por tempo indeterminado para preenchimento de um posto de trabalho na categoria e carreira de assistente técnico - 12.º ano de escolaridade ou equiparado, publicado no Diário da República, 2.ª série, n.º 230, de 26 de Novembro de 2010, aviso n.º 24538/2010, referência A, e declaração de rectificação n.º 174/2011, publicada no Diário da República, 2.ª série, n.º 16, de 24 de Janeiro de 2011, procede-se a nova rectificação da constituição do júri do citado procedimento, pelo que onde se lê:
 
-«Vogais suplentes - Maria da Conceição G. Jorge, coordenadora técnica, e Ana Maria F. Melo, assistente técnica.»
+«Vogais suplentes - [nome], coordenadora técnica, e [nome], assistente técnica.»
 
 deve ler-se:
 
-«Vogais suplentes - Maria Isabel Garcia da Costa, assistente técnica, e Ana Maria F. Melo, assistente técnica.»
+«Vogais suplentes - [nome], assistente técnica, e [nome], assistente técnica.»
 
 26 de Janeiro de 2011. - O Vice-Presidente e Vereador com Competências Delegadas, José António Marcos Soares.
 

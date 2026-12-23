@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,4 +114,4 @@ Deliberação n.º 1374/2004. - Ao abrigo do disposto nos n.os 2, 4 e 5 do despa
 
 4 - A presente deliberação ratifica todos os actos praticados pelo subdirector-geral de Veterinária, no âmbito das competências subdelegadas, desde 21 de Julho de 2004.
 
-12 de Novembro de 2004. - O Conselho Administrativo: Carlos Manuel de Agrela Pinheiro - Aida Sebastião Palminha.
+12 de Novembro de 2004. - O Conselho Administrativo: [nome] - [nome].

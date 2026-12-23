@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,6 +104,6 @@ Parte de um caminho com a área de 200 m2, no sítio do Calvário, junto ao eixo
 
 Para constar e devidos efeitos se publica o presente edital no Diário da República, 2.ª série.
 
-E eu, Graça Isabel P. Henry Robbins, licenciada, chefe da Divisão de Administração Geral e Finanças, o subscrevo.
+E eu, [nome], licenciada, chefe da Divisão de Administração Geral e Finanças, o subscrevo.
 
 29 de Outubro de 2004. - O Vereador, Luís Manuel Fino Gil Barreiros.

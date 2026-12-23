@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -147,7 +149,7 @@ O presente Regulamento estabelece as normas relativas à gestão da utilização
 
 1 - Os estabelecimentos escolares sob gestão municipal integram todos os estabelecimentos do Agrupamento de Escolas de Oliveira do Bairro, nomeadamente:
 
-a) Escola E.B. 2.ºe 3.º Ciclos Dr. Acácio Azevedo de Oliveira do Bairro (Sede do Agrupamento de Escolas de Oliveira do Bairro);
+a) Escola E.B. 2.ºe 3.º Ciclos Dr. [nome] (Sede do Agrupamento de Escolas de Oliveira do Bairro);
 
 b) Escola Básica da Mamarrosa;
 
@@ -165,7 +167,7 @@ h) Escola Básica de Vila Verde;
 
 i) Escola Básica do Troviscal;
 
-j) Escola E.B. Frei Gil;
+j) Escola E.[nome];
 
 k) Escola Básica Integrada Dr. Fernando Peixinho de Oiã;
 

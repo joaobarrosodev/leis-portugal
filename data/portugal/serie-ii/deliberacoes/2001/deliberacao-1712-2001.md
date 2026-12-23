@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1712/2001. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 16 de Agosto de 2001:
 
-Esmeralda Sobreira de Carvalho Lopes e Maria de Jesus Ladeira, costureiras da carreira de pessoal dos serviços gerais, posicionadas no escalão 8, índice 215 - autorizada a transição para a categoria de auxiliar de acção médica principal, escalão 4, índice 215, da mesma carreira, com efeitos reportados a 1 de Julho de 2000, de acordo com o disposto nos artigos 6.º e 10.º do [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro.
+[nome], costureiras da carreira de pessoal dos serviços gerais, posicionadas no escalão 8, índice 215 - autorizada a transição para a categoria de auxiliar de acção médica principal, escalão 4, índice 215, da mesma carreira, com efeitos reportados a 1 de Julho de 2000, de acordo com o disposto nos artigos 6.º e 10.º do [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro.
 
 3 de Setembro de 2001. - O Chefe da Repartição de Pessoal, António Martins da Silva.

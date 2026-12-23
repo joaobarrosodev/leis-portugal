@@ -4,8 +4,8 @@ id: pt:dre:1147001185:por
 title: Deliberação n.º 773/2026
 short_title: null
 summary: Designação do diretor da Unidade de Gestão e Apoio ao Contribuinte II, integrado no Departamento de Gestão de Contribuições
-  e Dívida, Nuno Ricardo Chaves Gonçalves, para assegurar, em regime de substituição transitória e de acumulação, a coordenação
-  do Núcleo de Apoio ao Contribuinte da Guarda.
+  e Dívida, [nome], para assegurar, em regime de substituição transitória e de acumulação, a coordenação do Núcleo de Apoio
+  ao Contribuinte da Guarda.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ A presente deliberação tem natureza estritamente transitória, vigorando apena
 
 Assim, em reunião ordinária de 01 de julho de 2026, o Conselho Diretivo do IGFSS, I. P. ao abrigo da competência prevista na alínea g) do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação conjugado com o disposto no artigo 16.º e no artigo 27.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, ao abrigo da organização interna dos seus serviços, em conformidade com o disposto na [Portaria n.º 217/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/217-2026-1119818251), de 12 de maio, conjugada com a Deliberação n.º 18/CD/2026, de 21 de maio de 2026, delibera:
 
-1 - Designar o Diretor de Unidade de Gestão e Apoio ao Contribuinte II, integrado no Departamento de Gestão de Contribuições e Dívida, Nuno Ricardo Chaves Gonçalves, para assegurar, em regime de substituição transitória e de acumulação, a coordenação do Núcleo de Apoio ao Contribuinte da Guarda, por possuir os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas ao exercício do cargo a prover.
+1 - Designar o Diretor de Unidade de Gestão e Apoio ao Contribuinte II, integrado no Departamento de Gestão de Contribuições e Dívida, [nome], para assegurar, em regime de substituição transitória e de acumulação, a coordenação do Núcleo de Apoio ao Contribuinte da Guarda, por possuir os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas ao exercício do cargo a prover.
 
 2 - O exercício destas funções tem carácter temporário e visa exclusivamente garantir a continuidade e regularidade do funcionamento do serviço, não configurando provimento autónomo do cargo dirigente.
 

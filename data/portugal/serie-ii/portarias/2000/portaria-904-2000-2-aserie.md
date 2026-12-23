@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Tendo em vista as disposições do artigo 22.º do [Decreto-Lei n.º 197/99](htt
 
 Manda o Governo da República Portuguesa, pelos Ministros da Defesa Nacional e das Finanças, o seguinte:
 
-1.º É autorizado o conselho administrativo da direcção de Abastecimento da Marinha a celebrar um contrato com a Hollandse Signaalapparaten B. V. até ao montante de 957 000 000$00, para aquisição de sobressalantes e equipamentos, componentes do sistema de comando e controlo das fragatas da classe Vasco da Gama.
+1.º É autorizado o conselho administrativo da direcção de Abastecimento da Marinha a celebrar um contrato com a [nome] até ao montante de 957 000 000$00, para aquisição de sobressalantes e equipamentos, componentes do sistema de comando e controlo das fragatas da classe Vasco da Gama.
 
 2.º Os encargos anuais resultantes da execução do presente diploma serão satisfeitos por verbas inscritas ou a inscrever no orçamento do Ministério da Defesa Nacional, Marinha, no que se refere à aquisição de sobressalentes para utilização imediata e para reposição dos respectivos stocks, e não poderão exceder as seguintes importâncias:
 

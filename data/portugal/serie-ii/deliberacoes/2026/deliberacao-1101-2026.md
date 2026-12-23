@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1101/2026
 
-O Conselho Diretivo do Instituto da Vinha e do Vinho, IP, ao abrigo do disposto nos artigos 44.º e seguintes do Código do Procedimento Administrativo e no âmbito das competências atribuídas ao Dono da Obra pelo Código dos Contratos Públicos, na sua redação atual, delega na Diretora do Departamento de Gestão Financeira e Administração, Luísa de Sá Gomes, os necessários poderes para:
+O Conselho Diretivo do Instituto da Vinha e do Vinho, IP, ao abrigo do disposto nos artigos 44.º e seguintes do Código do Procedimento Administrativo e no âmbito das competências atribuídas ao Dono da Obra pelo Código dos Contratos Públicos, na sua redação atual, delega na Diretora do Departamento de Gestão Financeira e Administração, [nome], os necessários poderes para:
 
 Acompanhamento e gestão corrente das empreitadas de obras públicas, cujo dono da obra, seja o Instituto da Vinha e do Vinho, IP;
 

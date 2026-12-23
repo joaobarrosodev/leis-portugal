@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2437061:por
 title: Deliberação n.º 576/2008
 short_title: null
-summary: Delegação de competências no técnico superior Paulo Alves
+summary: Delegação de competências no técnico superior [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,4 +116,4 @@ Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procediment
 
 Ficam ratificados todos os actos praticados ao abrigo da presente delegação, desde 14 de Janeiro de 2008.
 
-12 de Fevereiro de 2008. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+12 de Fevereiro de 2008. - A Técnica Superior de Recursos Humanos, [nome].

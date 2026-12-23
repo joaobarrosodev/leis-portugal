@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1676475:por
 title: Portaria n.º 40/2012
 short_title: null
-summary: Prorrogação por mais seis meses da comissão de serviço do tenente-coronel INF Miguel António Pereira da Silva
+summary: Prorrogação por mais seis meses da comissão de serviço do tenente-coronel INF [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 40/2012
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, ouvido o General Chefe do Estado-Maior-General das Forças Armadas, nos termos no disposto no [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, prorrogar por mais seis meses a comissão de serviço do tenente-coronel de infantaria (09610189) Miguel António Pereira da Silva para desempenho do cargo de 07PE OPS 037 - Staff Officer Assessment no Quartel-general do Corpo de Reação Rápida em França (Rapid Reaction Corps France Headquarters - RRC FR HQ), em Lille, República Francesa, para que foi nomeado através da portaria n.º 218/2009, de 26 de dezembro de 2008, publicada no Diário da República, 2.ª série, de 17 de fevereiro de 2009.
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, ouvido o General Chefe do Estado-Maior-General das Forças Armadas, nos termos no disposto no [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, prorrogar por mais seis meses a comissão de serviço do tenente-coronel de infantaria ([número]) [nome] para desempenho do cargo de 07PE OPS 037 - Staff Officer Assessment no Quartel-general do Corpo de Reação Rápida em França (Rapid Reaction Corps France Headquarters - RRC FR HQ), em Lille, República Francesa, para que foi nomeado através da portaria n.º 218/2009, de 26 de dezembro de 2008, publicada no Diário da República, 2.ª série, de 17 de fevereiro de 2009.
 
 A presente portaria produz efeitos a partir de 6 de janeiro de 2012. (Isenta de visto do Tribunal de Contas.)
 

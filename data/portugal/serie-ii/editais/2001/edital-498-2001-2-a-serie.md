@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,12 +142,12 @@ Experiência no exercício de docência.
 
 9 - A composição do júri, aprovada pelo conselho científico da Escola Superior de Enfermagem da Guarda em 17 de Maio de 2001, será a seguinte:
 
-Presidente - Deolinda Augusta de Castro, professora-adjunta da Escola Superior de Enfermagem da Guarda.
+Presidente - [nome], professora-adjunta da Escola Superior de Enfermagem da Guarda.
 
-1.º vogal - Maria Irene da Paz Valente, professora-adjunta da Escola Superior de Enfermagem da Guarda.
+1.º vogal - [nome], professora-adjunta da Escola Superior de Enfermagem da Guarda.
 
-2.º vogal - Maria José Martins Amaro Barata da Silva, professora-adjunta da Escola Superior de Enfermagem da Guarda.
+2.º vogal - [nome], professora-adjunta da Escola Superior de Enfermagem da Guarda.
 
-Suplente - Luís Manuel Capelo Martins, professor-adjunto da Escola Superior de Enfermagem da Guarda.
+Suplente - [nome], professor-adjunto da Escola Superior de Enfermagem da Guarda.
 
 2 de Julho de 2001. - O Presidente, Jorge Manuel Mendes.

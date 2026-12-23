@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -850,7 +852,7 @@ Marcações
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2023/07/141000000/0027100290.pdf)
 
-Residentes na Pontinha e em Famões
+Residentes na [morada] e em Famões
 
 Marcações
 
@@ -862,7 +864,7 @@ Marcações
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2023/07/141000000/0027100290.pdf)
 
-Residentes na Ramada e em Caneças
+Residentes na [morada] e em Caneças
 
 Marcações
 

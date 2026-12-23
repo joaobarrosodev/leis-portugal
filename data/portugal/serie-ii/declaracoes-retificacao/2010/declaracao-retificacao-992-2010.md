@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ Por ter saído com inexactidão o anúncio publicado no Diário da República, 2
 
 «Presidente:
 
-Dr.ª Helena Cristina Cunha Carvalho Salazar - técnica superior de Saúde de Psicologia Clínica, do Mapa de Pessoal do Hospital de Reynaldo dos Santos.»
+Dr.ª [nome] - técnica superior de Saúde de Psicologia Clínica, do Mapa de Pessoal do Hospital de Reynaldo dos Santos.»
 
 deve ler-se:
 
-«Presidente - Dr.ª Helena Cristina Cunha Carvalho Salazar, técnica superior de saúde de psicologia clínica, do mapa de pessoal do Agrupamento dos Centros de Saúde de Setúbal e Palmela.»
+«Presidente - Dr.ª [nome], técnica superior de saúde de psicologia clínica, do mapa de pessoal do Agrupamento dos Centros de Saúde de Setúbal e Palmela.»
 
 7 de Maio de 2010. - Pelo Conselho de Administração, o Vogal Executivo, Lourenço Braga.
 

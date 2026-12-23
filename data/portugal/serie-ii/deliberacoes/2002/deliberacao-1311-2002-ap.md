@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1311/2002 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 15 de Maio de 2002:
 
-Ana Cristina Medeiros Oliveira Elias, Etelvina do Nascimento Silva, Lucinda Viegas Santos Rodrigues, Maria Ivone Fernandes dos Santos de Ornelas Correia, Natália Cardoso Farinha, Maria do Carmo dos Anjos Alves, Maria Eunice Franco Ramos e Maria do Céu Cardoso Marques Silva, enfermeiras especialistas do quadro do Hospital de D. Estefânia - autorizada a prorrogação do regime de horário acrescido, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 24 de Maio, 5 de Junho, 31 de Julho e 1 de Novembro de 2002, respectivamente.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], enfermeiras especialistas do quadro do Hospital de D. Estefânia - autorizada a prorrogação do regime de horário acrescido, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 24 de Maio, 5 de Junho, 31 de Julho e 1 de Novembro de 2002, respectivamente.
 
 23 de Maio de 2002. - Pelo Conselho de Administração, a Enfermeira-Directora, Adelina Lopes.

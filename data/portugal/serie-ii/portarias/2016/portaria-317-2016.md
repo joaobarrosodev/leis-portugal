@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ validation:
 
 # Portaria n.º 317/2016
 
-No quadro do Programa Relativo à Aquisição de Submarinos Destinados à Marinha Portuguesa (PRAS), foi celebrado, no dia 21 de abril de 2004, entre o Estado Português e o German Submarine Consortium, um contrato de aquisição de submarinos, o qual foi ratificado através da [Resolução do Conselho de Ministros n.º 122/2004](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/122-2004-481169), de 5 de agosto, e visado pelo Tribunal de Contas no dia 25 de agosto de 2004.
+No quadro do Programa Relativo à Aquisição de Submarinos Destinados à Marinha Portuguesa (PRAS), foi celebrado, no dia 21 de abril de 2004, entre o Estado Português e o [nome], um contrato de aquisição de submarinos, o qual foi ratificado através da [Resolução do Conselho de Ministros n.º 122/2004](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/122-2004-481169), de 5 de agosto, e visado pelo Tribunal de Contas no dia 25 de agosto de 2004.
 
 Atenta a elevada complexidade, especificidade e sofisticação e o avanço tecnológico do PRAS, foi criada, através da [Portaria n.º 1157/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1157-2004-617321), de 22 de outubro, publicada no Diário da República, 2.ª série, n.º 260, de 5 de novembro de 2004, a missão de fiscalização e acompanhamento do PRAS, designada «Missão da construção dos submarinos» (MCSUB), encarregue de proceder à gestão técnica e de garantir um rigoroso e pontual cumprimento do contrato de aquisição dos submarinos.
 
-Considerando que, na sequência do Despacho n.º 6581/MDN/2016, de 6 de maio, publicado no Diário da República, 2.ª série, n.º 97, de 19 de maio de 2016, uma vez expirados os períodos de garantia dos dois submarinos e encerrados todos os processos administrativos e contratuais, o Estado Português procedeu à receção definitiva dos N.R.P. "Tridente" e N.R.P. "Arpão", e à respetiva notificação ao German Submarine Consortium, nos termos do n.º 2 da cláusula 33.ª do contrato de aquisição.
+Considerando que, na sequência do Despacho n.º 6581/MDN/2016, de 6 de maio, publicado no Diário da República, 2.ª série, n.º 97, de 19 de maio de 2016, uma vez expirados os períodos de garantia dos dois submarinos e encerrados todos os processos administrativos e contratuais, o Estado Português procedeu à receção definitiva dos N.R.P. "Tridente" e N.R.P. "Arpão", e à respetiva notificação ao [nome], nos termos do n.º 2 da cláusula 33.ª do contrato de aquisição.
 
 Assim, ao abrigo do disposto na alínea d) do artigo 199.º da Constituição da República Portuguesa e no artigo 2.º da [Lei Orgânica n.º 7/2015](https://diariodarepublica.pt/dr/detalhe/lei-organica/7-2015-67232587), de 18 de maio, manda o Governo, pelos Ministros dos Negócios Estrangeiros, das Finanças e da Defesa Nacional, o seguinte:
 

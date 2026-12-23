@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 1657/2009
 
 Por ter sido publicado com inexactidão o Despacho Extracto n.º 14125, publicado no Diário da República, 2.ª série, n.º 119, de 23 de Junho de 2009, novamente se publica:
 
-Conforme despacho do Secretário de Estado da Educação de 2 de Maio de 2009, na sequência de provimento a recursos hierárquicos, as cláusulas sétima e nona dos contratos de trabalho por tempo indeterminado assinados em 31 de Julho de 2008, pelos trabalhadores: Ana Carina das Neves Pereira Almeida Oliveira, Ana Cristina Valente Vitorino, Ana Sofia Silva Alves de Sampaio Carvalho, António José Teixeira Gueifão Estevinha, Céline Margarida Lourenço Soares Ambrósio, João Manuel Costeira Mendes Margarido, José Manuel Jesus Alves Soares Rafael, Marta Isabel Franco Jeremias, Mónica da Conceição Pereira Guido Henriques, Paulo Alexandre Cardoso dos Santos, Paulo Luís Camacho Rodrigues Brás, Pedro Miguel da Silva Mesquita Pereira, Sandra Susana da Silva Marques, Sílvia Maria Silva Ferreira, Susana Frazoa Thenaisie Osório, Vasco Carlos Calado Clamote, são revogadas, sendo estes integrados na categoria de técnicos superiores de 2.ª classe, com efeitos a 1 de Agosto de 2008, data de produção de efeitos dos referidos contratos.
+Conforme despacho do Secretário de Estado da Educação de 2 de Maio de 2009, na sequência de provimento a recursos hierárquicos, as cláusulas sétima e nona dos contratos de trabalho por tempo indeterminado assinados em 31 de Julho de 2008, pelos trabalhadores: [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], são revogadas, sendo estes integrados na categoria de técnicos superiores de 2.ª classe, com efeitos a 1 de Agosto de 2008, data de produção de efeitos dos referidos contratos.
 
 1 de Julho de 2009. - A Directora, Maria Isabel Lopes Afonso Pereira Leitão.
 

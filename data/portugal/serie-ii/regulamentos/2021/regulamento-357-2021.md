@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:161928901:por
 title: Regulamento n.º 357/2021
 short_title: null
-summary: Regulamento Disciplinar dos Estudantes da Escola Superior de Saúde Egas Moniz
+summary: Regulamento Disciplinar dos Estudantes da Escola Superior de Saúde [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Regulamento n.º 357/2021
 
-Egas Moniz - Cooperativa de Ensino Superior, CRL, adiante designada, abreviadamente, por Egas Moniz, tem por objeto "a criação de estabelecimentos de ensino superior, universitário e politécnico" com a missão de promover o ensino, a investigação científica e a prestação de serviços à comunidade. A Egas Moniz é a entidade instituidora da Escola Superior de Saúde Egas Moniz (ESSEM), que é um estabelecimento privado de ensino superior politécnico não integrado, oficialmente reconhecido de interesse público e integrado no sistema educativo, exercendo a sua atividade essencialmente no domínio das Ciências da Saúde, de conformidade com os seus estatutos publicados no Diário da República, 2.ª série, n.º 216 de 4 de novembro de 2015, que, adiante, abreviadamente é designada por ESSEM.
+Egas Moniz - Cooperativa de Ensino Superior, CRL, adiante designada, abreviadamente, por Egas Moniz, tem por objeto "a criação de estabelecimentos de ensino superior, universitário e politécnico" com a missão de promover o ensino, a investigação científica e a prestação de serviços à comunidade. A Egas Moniz é a entidade instituidora da Escola Superior de Saúde [nome] (ESSEM), que é um estabelecimento privado de ensino superior politécnico não integrado, oficialmente reconhecido de interesse público e integrado no sistema educativo, exercendo a sua atividade essencialmente no domínio das Ciências da Saúde, de conformidade com os seus estatutos publicados no Diário da República, 2.ª série, n.º 216 de 4 de novembro de 2015, que, adiante, abreviadamente é designada por ESSEM.
 
 Considerando o disposto na Lei de Bases do Sistema Educativo - [Lei n.º 46/86](https://diariodarepublica.pt/dr/detalhe/lei/46-1986-222418), de 14 de outubro - nomeadamente no seu artigo 11.º e seguintes e no Regime Jurídico das Instituições do Ensino Superior - [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, nomeadamente nos seus artigos 75.º, 92.º m) e 143.º é aprovado, nos termos do n.º 4 deste último artigo, o presente Regulamento Disciplinar do Estudante.
 
@@ -163,7 +165,7 @@ i) Ter acesso aos estatutos e regulamentos aplicáveis.
 
 a) Zelar pelo bom nome da Egas Moniz e respetivas unidades orgânicas;
 
-b) Conhecer e cumprir as normas que regulam a EGAS MONIZ e suas unidades orgânicas, em consonância com a promoção da missão institucional na defesa do seu prestígio e credibilidade;
+b) Conhecer e cumprir as normas que regulam a [nome] e suas unidades orgânicas, em consonância com a promoção da missão institucional na defesa do seu prestígio e credibilidade;
 
 c) Tratar com respeito e correção qualquer membro da comunidade académica;
 
@@ -197,7 +199,7 @@ c) Respeitar as ordens e determinações legítimas que lhe sejam dirigidas por 
 
 d) Preservar a honra, a liberdade, a integridade física e moral e a reserva da vida privada de colegas, docentes, investigadores, pessoal não docente e outros colaboradores da Instituição;
 
-e) Exibir o cartão de identificação da EGAS MONIZ, ou outro documento de identificação válido, sempre que para tal seja solicitado;
+e) Exibir o cartão de identificação da [nome], ou outro documento de identificação válido, sempre que para tal seja solicitado;
 
 f) Manter-se informado sobre todos os assuntos considerados necessários e de interesse para o seu desempenho enquanto estudante, disponibilizados pelos serviços através dos meios tradicionais ou eletrónicos;
 

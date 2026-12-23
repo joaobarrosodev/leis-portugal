@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1673390:por
 title: Portaria n.º 380/2011
 short_title: null
-summary: Promoção a tenente RC do ALF RC NIM 34898393, João Rodrigues
+summary: Promoção a tenente [nome] [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,8 +87,8 @@ validation:
 
 Manda S. E.xa o Chefe de Estado-Maior do Exército promover ao Posto de Tenente desde 10Jul2010, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, o Alferes a seguir mencionado:
 
-ALF RC NIM 34898393 - João César de Oliveira Rodrigues - DS.
+ALF RC NIM [número] - [nome] - DS.
 
-20 de Dezembro de 2010. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Francisco Xavier Ferreira de Sousa, COR CAV.
+20 de Dezembro de 2010. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR CAV.
 
 204282254

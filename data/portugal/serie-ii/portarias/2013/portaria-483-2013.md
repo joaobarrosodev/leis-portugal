@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,43 +106,43 @@ Quadro de oficiais PILAV
 
 Tenente:
 
-ALF PILAV 134602-E, Rui Miguel Rodrigues de Andrade - BA 11.
+ALF PILAV [número], [nome] - BA 11.
 
-ALF PILAV 134564-J, Tiago Manuel dos Santos Oliveira - BA 6.
+ALF PILAV [número], [nome] - BA 6.
 
-ALF PILAV 134524-K, João Carlos Romano Almeida - BA 11.
+ALF PILAV [número], [nome] - BA 11.
 
-ALF PILAV 134559-B, João Carlos Borges Carvalho - CPESFA.
+ALF PILAV [número], [nome] - CPESFA.
 
-ALF PILAV 134568-A, Pedro Tiago Rosa dos Santos - BA 6.
+ALF PILAV [número], [nome] - BA 6.
 
-ALF PILAV 134569-K, Jorge Eduardo Oliveira da Silva - BA 11.
+ALF PILAV [número], [nome] - BA 11.
 
-ALF PILAV 134593-B, Tiago Miguel da Silva Alves - BA 11.
+ALF PILAV [número], [nome] - BA 11.
 
-ALF PILAV 134531-B, João Emanuel Pina Apóstolo - BA 11.
+ALF PILAV [número], [nome] - BA 11.
 
-ALF PILAV 134545-B, Rodolfo Dionísio Prego Curto - BA 11.
+ALF PILAV [número], [nome] - BA 11.
 
-ALF PILAV 134540-A, Pedro Filipe Miranda Cachouchas - BA 11.
+ALF PILAV [número], [nome] - BA 11.
 
-ALF PILAV 134594-L, João Miguel Garcia Teixeira - BA 11.
+ALF PILAV [número], [nome] - BA 11.
 
-ALF PILAV 134567-C, Pedro Alexandre de Torres Saraiva e Peixoto Mangas - BA 11.
+ALF PILAV [número], [nome] - BA 11.
 
-ALF PILAV 134566-E, Vasco Xavier Pinto da Silva Costa - BA 6.
+ALF PILAV [número], [nome] - BA 6.
 
-ALF PILAV 134556-H, Benjamim Alexandre Gelin Fernandes - BA 6.
+ALF PILAV [número], [nome] - BA 6.
 
-ALF PILAV 134595-J, Bruno Manuel da Cunha Mota - BA 11.
+ALF PILAV [número], [nome] - BA 11.
 
-ALF PILAV 134553-C, João Pedro Sá e Melo de Amaral Prata - BA 11.
+ALF PILAV [número], [nome] - BA 11.
 
-ALF PILAV 134525-H, Joel Belmiro Azevedo Correia - BA 6.
+ALF PILAV [número], [nome] - BA 6.
 
-ALF PILAV 134570-C, Maikel José Soares dos Santos - BA 11.
+ALF PILAV [número], [nome] - BA 11.
 
-ALF PILAV 133772-G, Ricardo André Mendonça da Costa - BA 6.
+ALF PILAV [número], [nome] - BA 6.
 
 Contam a antiguidade desde 1 de janeiro de 2013.
 
@@ -148,6 +150,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação da presente po
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-24 de junho de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+24 de junho de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207082084

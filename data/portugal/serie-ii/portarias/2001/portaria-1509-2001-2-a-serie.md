@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Portaria n.º 1509/2001 (2.ª série). - Em execução do Acórdão do Supremo Tribunal Administrativo de 13 de Dezembro de 2000, proferido no processo n.º 40 461, que anulou o despacho do Secretário de Estado da Administração Pública de 27 de Março de 1996;
 
-Considerando que o licenciado Carlos Manuel da Silva Broega cessou em 8 de Março de 1996 as funções dirigentes que vinha exercendo no cargo de subdirector-geral dos Serviços Judiciários;
+Considerando que o licenciado [nome] cessou em 8 de Março de 1996 as funções dirigentes que vinha exercendo no cargo de subdirector-geral dos Serviços Judiciários;
 
 Considerando o disposto no n.º 1 do artigo 3.º do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, mantido em vigor pela alínea b) do artigo 40.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e ainda nos n.os 6 e 8 do artigo 32.º da referida [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578):
 

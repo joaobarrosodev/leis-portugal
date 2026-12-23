@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,17 +110,17 @@ Considerando que se torna necessário garantir a celeridade e eficácia na anál
 
 Ao abrigo do disposto nos n.º 3 do artigo 27.º dos Estatutos da Autoridade Nacional de Comunicações (ANACOM), aprovados pelo [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), de 16 de março (doravante, Estatutos da ANACOM), do disposto no artigo 44.º e nos n.os1, 3 e 5 do artigo 164.º todos do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro (doravante, CPA), conjugado com o artigo 109.º do CCP e atendendo à estrutura organizativa da ANACOM, o Conselho de Administração deliberou proceder à delegação de poderes e à ratificação de atos, nos seguintes termos:
 
-1) Delegar na coordenadora dos Serviços Administrativos e Manutenção (SAM) da Direção-Geral de Pessoas e de Recursos Financeiros (DGPR), Virgínia Marcela da Conceição Martins, que também usa o nome abreviado de Virgínia Martins, os poderes para operar/executar o SIAV, em representação da ANACOM, como Gestora de Entidade.
+1) Delegar na coordenadora dos Serviços Administrativos e Manutenção (SAM) da Direção-Geral de Pessoas e de Recursos Financeiros (DGPR), [nome], que também usa o nome abreviado de [nome], os poderes para operar/executar o SIAV, em representação da ANACOM, como Gestora de Entidade.
 
-2) Delegar no Técnico Superior Fernando Andrade da Silva, que também usa o nome abreviado de Fernando Silva, e na Técnica Especialista Maria da Graça Frazão Pereira, que também usa o nome abreviado de Graça Pereira, ambos trabalhadores da Delegação dos Açores (DEA), os poderes para, individualmente, operar/executar o SIAV, em representação da ANACOM, como Gestores de Entidade.
+2) Delegar no Técnico Superior [nome], que também usa o nome abreviado de [nome], e na Técnica [nome], que também usa o nome abreviado de [nome], ambos trabalhadores da Delegação dos Açores (DEA), os poderes para, individualmente, operar/executar o SIAV, em representação da ANACOM, como Gestores de Entidade.
 
-3) Delegar no Diretor José Nelson dos Reis Melim, que também usa o nome abreviado de Nelson Melim, e na Consultora Renata Marisa Correia de Sousa, que também usa o nome abreviado de Renata Sousa, ambos trabalhadores da Delegação da Madeira, os poderes para, individualmente, operar/executar o SIAV, em representação da ANACOM, como Gestores de Entidade.
+3) Delegar no Diretor [nome], que também usa o nome abreviado de [nome], e na Consultora [nome], que também usa o nome abreviado de [nome], ambos trabalhadores da Delegação da Madeira, os poderes para, individualmente, operar/executar o SIAV, em representação da ANACOM, como Gestores de Entidade.
 
-4) Delegar no Diretor Luís Manuel Roque Pedro, que também usa o nome abreviado de Luís Roque Pedro, e na Técnica Especialista Maria Matilde Fernandes Pisco, que também usa o nome abreviado Matilde Amaral, ambos trabalhadores da Delegação do Porto, os poderes para, individualmente, operar/executar o SIAV, em representação da ANACOM, como Gestores de Entidade.
+4) Delegar no Diretor [nome], que também usa o nome abreviado de [nome], e na Técnica [nome], que também usa o nome abreviado [nome], ambos trabalhadores da Delegação do Porto, os poderes para, individualmente, operar/executar o SIAV, em representação da ANACOM, como Gestores de Entidade.
 
-5) Delegar na coordenadora dos SAM, Virgínia Martins, no Técnico Superior Fernando Silva, na Técnica Especialista Graça Pereira, no Diretor Nelson Melim, na Consultora Renata Sousa, no Diretor Luís Roque Pedro e na Técnica Especialista Matilde Amaral, os poderes para a prática de todos os atos necessários à realização de procedimentos de contratação de serviços de viagens e alojamento e adjudicação de propostas através do SIAV, relativamente a deslocações previamente autorizadas pelo órgão competente, cuja despesa tenha sido previamente autorizada pelo órgão competente, e sempre em execução das mesmas.
+5) Delegar na coordenadora dos SAM, [nome], no Técnico Superior [nome], na Técnica [nome], no Diretor [nome], na Consultora [nome], no Diretor [nome] e na Técnica [nome], os poderes para a prática de todos os atos necessários à realização de procedimentos de contratação de serviços de viagens e alojamento e adjudicação de propostas através do SIAV, relativamente a deslocações previamente autorizadas pelo órgão competente, cuja despesa tenha sido previamente autorizada pelo órgão competente, e sempre em execução das mesmas.
 
-6) Ratificar, para os devidos efeitos, todos os atos praticados que se incluam no âmbito desta delegação de poderes, praticados pela coordenadora dos SAM, Virgínia Martins.
+6) Ratificar, para os devidos efeitos, todos os atos praticados que se incluam no âmbito desta delegação de poderes, praticados pela coordenadora dos SAM, [nome].
 
 7) A presente deliberação produz efeitos a partir da data da sua publicação no Diário da República.
 

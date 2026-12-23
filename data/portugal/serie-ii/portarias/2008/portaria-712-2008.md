@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3431749:por
 title: Portaria n.º 712/2008
 short_title: null
-summary: Nomeação do major Manuel Fortunato Marques
+summary: Nomeação do major [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 712/2008
 
-A Emenda n.º 1 ao Memorandum of Understanding (MOU) para o Desenho e Desenvolvimento, Produção e Fase de Suporte ao In-Service do Helicóptero NATO NH-90 (NH 90 General MOU) que respeita ainda à admissão de Portugal ao Programa NH 90 (NH 90 Portugal Admission General MOU Amendment), foi assinada em Paris em 21 de Junho de 2001 pelos Ministros da Defesa da República Francesa, da República Federal da Alemanha, da República da Itália, do Reino da Holanda e da República Portuguesa.
+A Emenda n.º 1 ao Memorandum of Understanding (MOU) para o Desenho e Desenvolvimento, Produção e Fase de Suporte ao In-Service do Helicóptero NATO NH-90 (NH 90 General [nome]) que respeita ainda à admissão de Portugal ao Programa NH 90 (NH 90 Portugal [nome]), foi assinada em Paris em 21 de Junho de 2001 pelos Ministros da Defesa da República Francesa, da República Federal da Alemanha, da República da Itália, do Reino da Holanda e da República Portuguesa.
 
 Por esta Emenda, Portugal passa a integrar a NATO Helicopter for the 1990s Design and Development, Production and Logistics Management Organization (NAHEMO), uma organização estabelecida pelo Conselho do Atlântico Norte ao abrigo do artigo 9.º do Tratado do Atlântico Norte, como corpo subsidiário da NATO, com o estatuto de Organização do Tratado do Atlântico Norte.
 
@@ -100,7 +102,7 @@ Assim:
 
 Ao abrigo do disposto no artigo 2.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, o seguinte:
 
-1.º Sob proposta do Chefe do Estado-Maior do Exército e ao abrigo das disposições conjugadas da alínea b) do n.º 3 do artigo 1.º, dos artigos 2.º e 5.º e do n.º 1 do artigo 6.º, todos do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, é nomeado o major Eng Mat NIM 01405085, Manuel Fortunato Mendes Marques, para o cargo A4 na NAHEMA - NATO Helicopter for the 1990s Design and Development, Production and Logistics Agency, sem prejuízo do disposto nos números seguintes.
+1.º Sob proposta do Chefe do Estado-Maior do Exército e ao abrigo das disposições conjugadas da alínea b) do n.º 3 do artigo 1.º, dos artigos 2.º e 5.º e do n.º 1 do artigo 6.º, todos do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, é nomeado o major [nome] [número], [nome], para o cargo A4 na NAHEMA - NATO Helicopter for the 1990s Design and Development, Production and Logistics Agency, sem prejuízo do disposto nos números seguintes.
 
 2.º Os encargos decorrentes da presente nomeação são integralmente assumidos pelo orçamento da NAHEMA.
 

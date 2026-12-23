@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -188,7 +190,7 @@ a) Formulário de Candidatura, publicitado, em cada ano, nas páginas eletrónic
 
 b) Memória Descritiva, acompanhada por documentação considerada pertinente (informação clara, sintética e atual, com recurso a fotos atualizadas), comprovativa das informações prestadas no Formulário de Candidatura, para fundamentação da análise e avaliação das candidaturas por parte do Júri.
 
-2 - As candidaturas devem ser formalizadas, pelos candidatos, diretamente ao Instituto Nacional para a Reabilitação, I. P., através do endereço de correio eletrónico: INRpraia.acessivel@inr.mtsss.pt, impreterivelmente até 30 de setembro.
+2 - As candidaturas devem ser formalizadas, pelos candidatos, diretamente ao Instituto Nacional para a Reabilitação, I. P., através do endereço de correio eletrónico: [número], impreterivelmente até 30 de setembro.
 
 ###### Artigo 9.º — Condições de Admissibilidade e de Exclusão
 

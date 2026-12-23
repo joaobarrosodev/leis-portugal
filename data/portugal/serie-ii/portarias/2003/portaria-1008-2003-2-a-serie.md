@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 1008/2003 (2.ª série)
 
-Portaria n.º 1008/2003 (2.ª série). - Considerando que o licenciado José António de Sousa Alves, técnico superior principal do quadro de pessoal do extinto Centro Regional de Segurança Social do Centro, a exercer funções dirigentes no cargo de secretário nacional-adjunto do Secretariado Nacional para a Reabilitação e Integração das Pessoas com Deficiência, reúne os requisitos legais para acesso à categoria de assessor principal da carreira técnica superior e requereu ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do respectivo lugar;
+Portaria n.º 1008/2003 (2.ª série). - Considerando que o licenciado [nome], técnico superior principal do quadro de pessoal do extinto Centro Regional de Segurança Social do Centro, a exercer funções dirigentes no cargo de secretário nacional-adjunto do Secretariado Nacional para a Reabilitação e Integração das Pessoas com Deficiência, reúne os requisitos legais para acesso à categoria de assessor principal da carreira técnica superior e requereu ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do respectivo lugar;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

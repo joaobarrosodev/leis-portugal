@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,16 +93,16 @@ Por ter sido publicado com inexatidão o [Aviso n.º 8576/2024/2](https://diario
 | Nome | Carreira/Categoria | Posição/nível remuneratório | Local | Início de funções |
 | --- | --- | --- | --- | --- |
 | […] | […] | […] | […] | […] |
-| Raquel Vareda dos Santos Alves | Médica/assistente | 1.ª posição/nível 51 | USP de Évora | 24/01/2024 |
-| Juan José Rachadell Pereira | Médica/assistente | 1.ª posição/nível 51 | USP de Évora | 24/01/2024 |
+| [nome] | Médica/assistente | 1.ª posição/nível 51 | USP de Évora | 24/01/2024 |
+| [nome] | Médica/assistente | 1.ª posição/nível 51 | USP de Évora | 24/01/2024 |
 
 deve ler-se:
 
 | Nome | Carreira/Categoria | Posição/nível remuneratório | Local | Início de funções |
 | --- | --- | --- | --- | --- |
 | […] | […] | […] | […] | […] |
-| Raquel Vareda dos Santos Alves | Médica/assistente | 1.ª posição/nível 51 | USP de Évora | 22/01/2024 |
-| Juan José Rachadell Pereira | Médica/assistente | 1.ª posição/nível 51 | USP de Évora | 22/01/2024 |
+| [nome] | Médica/assistente | 1.ª posição/nível 51 | USP de Évora | 22/01/2024 |
+| [nome] | Médica/assistente | 1.ª posição/nível 51 | USP de Évora | 22/01/2024 |
 
 24 de abril de 2024. - A Vogal do Conselho Diretivo, Margarida Fernanda Coelho Murta Rebelo da Silveira.
 

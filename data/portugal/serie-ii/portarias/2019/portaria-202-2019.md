@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ O Instituto de Gestão Financeira e Equipamentos da Justiça, I. P., tem por mis
 
 Neste enquadramento, torna-se necessário dotar o Gabinete de Recuperação de Ativos (GRA) e o Gabinete de Administração de Bens (GAB) dos meios eficazes para prosseguirem com as suas missões, em conformidade com o estabelecido na [Lei n.º 45/2011](https://diariodarepublica.pt/dr/detalhe/lei/45-2011-670367), de 24 de junho, alterada e republicada pela [Lei n.º 30/2017](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), de 30 de maio.
 
-Em face desta necessidade e por forma a aumentar a eficácia e a eficiência dos operadores, facilitando e agilizando as suas atividades e preservando o valor dos ativos, é essencial contratar um sistema completo de suporte às atividades do GRA, do GAB e do Ministério Público, ou seja, de um Sistema Integrado de Recuperação e Gestão de Ativos.
+Em face desta necessidade e por forma a aumentar a eficácia e a eficiência dos operadores, facilitando e agilizando as suas atividades e preservando o valor dos ativos, é essencial contratar um sistema completo de suporte às atividades do GRA, do [nome], ou seja, de um Sistema Integrado de Recuperação e Gestão de Ativos.
 
 Este sistema de informação está inserido no plano estratégico de evolução no contexto do Ministério da Justiça e decorre das exigências da transposição da Diretiva n.º 2014/42/EU, do Parlamento Europeu e do Conselho, de 3 de abril de 2014, sobre o congelamento e a perda dos instrumentos e produtos do crime na União Europeia.
 

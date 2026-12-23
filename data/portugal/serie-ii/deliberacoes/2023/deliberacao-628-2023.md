@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Recondução do diretor do Agrupamento de Escolas de Alapraia
 
-Nos termos do artigo 25.º do Decreto-Lei n.º 75/2088, de 22 de abril, com as alterações produzidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, o Conselho Geral, reunido no dia 8 de maio de 2023, deliberou a favor da recondução de Luís Manuel Malta Teixeira no cargo de diretor do Agrupamento de Escolas de Alapraia por treze votos a favor, dois votos contra e um voto nulo, com efeitos a partir de 9 de julho de 2023.
+Nos termos do artigo 25.º do Decreto-Lei n.º 75/2088, de 22 de abril, com as alterações produzidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, o Conselho Geral, reunido no dia 8 de maio de 2023, deliberou a favor da recondução de [nome] no cargo de diretor do Agrupamento de Escolas de Alapraia por treze votos a favor, dois votos contra e um voto nulo, com efeitos a partir de 9 de julho de 2023.
 
 16 de maio de 2023. - A Presidente do Conselho Geral, Maria Celina Figueira Tavares de Almeida.
 
@@ -96,7 +98,7 @@ Elementos de certificação na qualidade
 
 Entidade: Agrupamento de Escolas da Alapraia.
 
-Nome do designado: Luís Manuel Malta Teixeira.
+Nome do designado: [nome].
 
 Cargo de direção: Diretor.
 

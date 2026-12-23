@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ Manda o Chefe do Estado-Maior da Força Aérea que os militares em seguida menci
 
 Quadro de Oficiais TMMEL
 
-ALF, o 1SAR MELECA 127794 E, Victor Manuel da Costa Nunes, CFMTFA
+ALF, o 1SAR MELECA [número] E, [nome], CFMTFA
 
-ALF GRAD TEN, o TEN TMMEL 131351 H, Marta Sofia dos Santos Simões Vasques Matos, BA 11
+ALF GRAD TEN, o TEN TMMEL [número] H, [nome], BA 11
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT09.
 

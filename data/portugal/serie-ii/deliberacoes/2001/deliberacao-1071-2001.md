@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 1071/2001
 
-Deliberação n.º 1071/2001. - 1 - Nos termos do artigo 35.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, e alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do n.º 2 do artigo 32.º do [Decreto-Lei n.º 58/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1995-174313), de 31 de Março, alterado pelo [Decreto-Lei n.º 552/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/552-1999-655934), de 15 de Dezembro, o conselho de gestão deliberou delegar na coordenadora de equipa de reinserção social, licenciada Maria Manuela Veiga de Oliveira, os poderes para autorizar a concessão de apoios financeiros a destinatários da acção do Instituto e suas famílias e a outras entidades até ao limite de 25 000$00, bem como autorizar despesas e respectivos pagamentos até ao valor máximo indicado para as seguintes rubricas orçamentais:
+Deliberação n.º 1071/2001. - 1 - Nos termos do artigo 35.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, e alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do n.º 2 do artigo 32.º do [Decreto-Lei n.º 58/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1995-174313), de 31 de Março, alterado pelo [Decreto-Lei n.º 552/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/552-1999-655934), de 15 de Dezembro, o conselho de gestão deliberou delegar na coordenadora de equipa de reinserção social, licenciada [nome], os poderes para autorizar a concessão de apoios financeiros a destinatários da acção do Instituto e suas famílias e a outras entidades até ao limite de 25 000$00, bem como autorizar despesas e respectivos pagamentos até ao valor máximo indicado para as seguintes rubricas orçamentais:
 
 02.02.06 - Consumos de secretaria - 5000$00;
 
@@ -118,4 +120,4 @@ Deliberação n.º 1071/2001. - 1 - Nos termos do artigo 35.º do Código do Pro
 
 3 - São ratificados todos os actos praticados a partir de 1 de Abril de 2001 e que se enquadrem no âmbito dos poderes delegados pela presente deliberação.
 
-2 de Julho de 2001. - O Conselho de Gestão: António Ganhão, presidente - Maria Filomena Mendes, vice-presidente - Maria Clara Albino, vice-presidente - Artur Ceia, vice-presidente - Jorge Oliveira, vice-presidente - Afonso Assis, director do Departamento de Gestão Financeira e Patrimonial.
+2 de Julho de 2001. - O Conselho de Gestão: António Ganhão, presidente - Maria Filomena Mendes, vice-presidente - Maria Clara Albino, vice-presidente - Artur Ceia, vice-presidente - Jorge Oliveira, vice-presidente - [nome], director do Departamento de Gestão Financeira e Patrimonial.

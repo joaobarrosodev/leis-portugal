@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 881/2002. - Por deliberação de 26 de Abril de 2002 do conselho directivo:
 
-Licenciada Emília Maria Lourenço dos Santos, técnica superior estagiária do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - reclassificada na categoria de técnico superior de 2.ª classe do mesmo quadro de pessoal por aplicação do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro (escalão 1, índice 400), com efeitos reportados a 2 de Novembro de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Licenciada [nome], técnica superior estagiária do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - reclassificada na categoria de técnico superior de 2.ª classe do mesmo quadro de pessoal por aplicação do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro (escalão 1, índice 400), com efeitos reportados a 2 de Novembro de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 2 de Maio de 2002. - O Director do Departamento de Recursos Humanos, Rui Corrêa de Mello.

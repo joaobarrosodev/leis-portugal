@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 Deliberação n.º 870/2002. - Por deliberação de 14 de Janeiro de 2002 do conselho directivo:
 
-Alexandre Francisco Bezerra Bilé, Nuno Miguel Martins Miranda e Isabel do Carmo Rita Barbas Sampaio, assistentes administrativos vinculados ao Instituto de Solidariedade e Segurança Social em regime de contrato individual de trabalho - autorizada a requisição para o Instituto de Gestão Financeira da Segurança Social, Delegação de Portalegre, nos termos do artigo 31.º do [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, com efeitos a partir de 12 de Março de 2002.
+[nome], [nome], assistentes administrativos vinculados ao Instituto de Solidariedade e Segurança Social em regime de contrato individual de trabalho - autorizada a requisição para o Instituto de Gestão Financeira da Segurança Social, Delegação de Portalegre, nos termos do artigo 31.º do [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, com efeitos a partir de 12 de Março de 2002.
 
-Ana Maria Costa Almeida Narciso e Maria Dulce Jacob dos Santos, auxiliares administrativas vinculadas ao Instituto de Solidariedade e Segurança Social em regime de contrato individual de trabalho - autorizada a requisição para o Instituto de Gestão Financeira da Segurança Social, Delegação de Portalegre, nos termos do artigo 31.º do [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, com efeitos a partir de 12 de Março de 2002.
+[nome], auxiliares administrativas vinculadas ao Instituto de Solidariedade e Segurança Social em regime de contrato individual de trabalho - autorizada a requisição para o Instituto de Gestão Financeira da Segurança Social, Delegação de Portalegre, nos termos do artigo 31.º do [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, com efeitos a partir de 12 de Março de 2002.
 
-Ana Isabel Guerra Carona, telefonista vinculada ao Instituto de Solidariedade e Segurança Social em regime de contrato individual de trabalho - autorizada a requisição para o Instituto de Gestão Financeira da Segurança Social, Delegação de Portalegre, nos termos do artigo 31.º do [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, com efeitos a partir de 12 de Março de 2002.
+[nome], telefonista vinculada ao Instituto de Solidariedade e Segurança Social em regime de contrato individual de trabalho - autorizada a requisição para o Instituto de Gestão Financeira da Segurança Social, Delegação de Portalegre, nos termos do artigo 31.º do [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, com efeitos a partir de 12 de Março de 2002.
 
-Filipe Almeida Gasalho, José Manuel Antunes Curado Serra, Luís Miguel Fernandes Rato das Neves, Sara Isabel Picado Martins e Marco Augusto Figueiredo Fura, assistentes administrativos vinculados ao Instituto de Solidariedade e Segurança Social em regime de contrato individual de trabalho - autorizada a requisição para o Instituto de Gestão Financeira da Segurança Social, Delegação de Portalegre, nos termos do artigo 31.º do [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, com efeitos a partir de 18 de Março de 2002.
+[nome], [nome], [nome], [nome], assistentes administrativos vinculados ao Instituto de Solidariedade e Segurança Social em regime de contrato individual de trabalho - autorizada a requisição para o Instituto de Gestão Financeira da Segurança Social, Delegação de Portalegre, nos termos do artigo 31.º do [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, com efeitos a partir de 18 de Março de 2002.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

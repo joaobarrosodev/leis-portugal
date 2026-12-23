@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Nota justificativa
 
 O Regulamento Geral dos Mercados e Feiras de Aveiro, datado de 1943, encontra-se desajustado face à realidade actual do concelho. Por um lado, encontram-se alteradas as condições de venda implantadas pelo município, por outro, é fundamental harmonizar a respectiva regulamentação com a legislação em vigor, nomeadamente, com o [Decreto-Lei n.º 340/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/340-1982-396530), de 25 de Agosto.
 
-Também a recente conclusão da construção do novo mercado de Santiago, que resultou no acréscimo de um novo equipamento desta natureza, bem como a necessidade de introduzir novas regras disciplinadoras da organização e funcionamento do já existente Mercado Manuel Firmino, são outras das razões subjacentes à elaboração da presente proposta de Regulamento.
+Também a recente conclusão da construção do novo mercado de Santiago, que resultou no acréscimo de um novo equipamento desta natureza, bem como a necessidade de introduzir novas regras disciplinadoras da organização e funcionamento do já existente Mercado [nome], são outras das razões subjacentes à elaboração da presente proposta de Regulamento.
 
 Procurou-se, então, introduzir novos aspectos relacionados, designadamente, com as condições de transferência e titularidade, direitos e obrigações das partes, o ajuste das sanções às infracções e a previsão de regras adequadas de funcionamento e gestão.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,13 +100,13 @@ Para os devidos efeitos se declara que a [Rectificação n.º 2490/2008](https:/
 
 Onde se lê:
 
-"200 651 730 - Filipe Manuel Jesus Fazendeiro, R. D. Dinis, 16, Serra da Silveira, Belas - 19.06.2008
+"[número] - [nome], R. D. Dinis, 16, Serra da Silveira, Belas - 19.06.2008
 
 Distrito do Porto
 
 Concelho da Póvoa de Varzim
 
-186 320 884 - Carlos Alberto da Silva Frasco, R. Silveira Campos, 16, A Ver-o- MAR, concelho de Trofa - 07.08.2008
+[número] - [nome], R. Silveira Campos, 16, A Ver-o- MAR, concelho de Trofa - 07.08.2008
 
 508 279 496 - Conceitos Diferentes, Unipessoal, Ld.ª, R. Nossa Senhora do Desterro, 55, Bairros, Trofa - 07.08.2008."
 

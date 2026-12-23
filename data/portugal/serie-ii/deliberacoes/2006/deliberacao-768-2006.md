@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ validation:
 
 Deliberação n.º 768/2006. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 29 de Maio de 2006, proferida por competência própria, nos termos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na nova redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, por força do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto:
 
-Ana Rosa Pereira Martins, enfermeira graduada, escalão 1, índice 128, do quadro de pessoal do Centro Hospitalar da Póvoa de Varzim/Vila do Conde - nomeada definitivamente para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 1, índice 153, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa.
+[nome], enfermeira graduada, escalão 1, índice 128, do quadro de pessoal do Centro Hospitalar da Póvoa de Varzim/Vila do Conde - nomeada definitivamente para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 1, índice 153, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa.
 
-Elisete Fátima Barros Lopes Santos, enfermeira graduada, escalão 3, índice 155, do quadro de pessoal do Hospital Distrital de Faro - nomeada definitivamente para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 2, índice 160, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa.
+[nome], enfermeira graduada, escalão 3, índice 155, do quadro de pessoal do Hospital Distrital de Faro - nomeada definitivamente para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 2, índice 160, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa.
 
-Miriam Elizabeth Silva Simões Ferraz Oliveira, enfermeira graduada, escalão 6, índice 195, do quadro de pessoal do Hospital de Nossa Senhora do Rosário, E. P. E. - nomeada definitivamente para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 5, índice 205, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa.
+[nome], enfermeira graduada, escalão 6, índice 195, do quadro de pessoal do Hospital de Nossa Senhora do Rosário, E. P. E. - nomeada definitivamente para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 5, índice 205, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa.
 
-Irene dos Santos Cristina, enfermeira graduada, escalão 3, índice 155, do quadro de pessoal do Hospital de Nossa Senhora do Rosário, E. P. E. - nomeada definitivamente para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 2, índice 160, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa.
+[nome], enfermeira graduada, escalão 3, índice 155, do quadro de pessoal do Hospital de Nossa Senhora do Rosário, E. P. E. - nomeada definitivamente para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 2, índice 160, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa.
 
-Maria Gabriela Antunes Pereira Santos, enfermeira graduada, escalão 4, índice 165, do quadro de pessoal do Hospital de Nossa Senhora do Rosário, E. P. E. - nomeada definitivamente para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 3, índice 175, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa.
+[nome], enfermeira graduada, escalão 4, índice 165, do quadro de pessoal do Hospital de Nossa Senhora do Rosário, E. P. E. - nomeada definitivamente para a categoria de enfermeira especialista em saúde materna e obstétrica, escalão 3, índice 175, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa.
 
 As referidas nomeações produzem efeitos à data da aceitação.
 

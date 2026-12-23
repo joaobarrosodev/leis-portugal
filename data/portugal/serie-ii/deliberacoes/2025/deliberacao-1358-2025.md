@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Homologação da lista de classificação final dos candidatos ao procedimento c
 
 Torna-se público que, por deliberação do Conselho de Administração da Unidade Local de Saúde Almada Seixal, E. P. E. de 01/10/2025, foi homologada a lista de classificação final dos candidatos ao procedimento concursal comum para provimento de um lugar de assistente graduado sénior de nefrologia da carreira médica e especial médica, aberto pelo [Aviso n.º 15125/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/15125-2025-921730484) no Diário da República, n.º 116, 2.ª série de 18/06/2025, tendo a candidata única obtido a seguinte classificação:
 
-1.º Cristina Maria Freitas Branco Ferro Vilela - 17,56 valores (dezassete valores e cinquenta e seis centésimas).
+1.º [nome] - 17,56 valores (dezassete valores e cinquenta e seis centésimas).
 
 17/10/2025. - O Presidente do Conselho de Administração, Pedro Correia Azevedo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,12 +154,12 @@ Escola Superior de Tecnologia da Saúde do Porto, concurso de Professor-Adjunto 
 
 10 - O júri do concurso tem a seguinte composição:
 
-Presidente - Maria Carolina Silva Tavares Costa e Silva, professora associada do Instituto de Ciências Biomédicas de Abel Salazar, UP.
+Presidente - [nome], professora associada do Instituto de Ciências Biomédicas de Abel Salazar, UP.
 
 Vogais efectivos:
 
-Luís Augusto Sieuve Monteiro, professor catedrático do Instituto de Ciências Biomédicas de Abel Salazar, UP.
+[nome], professor catedrático do Instituto de Ciências Biomédicas de Abel Salazar, UP.
 
-Cristina Maria Alvim de Matos, professora-coordenadora do Instituto Superior de Engenharia do Porto, IPP.
+[nome], professora-coordenadora do Instituto Superior de Engenharia do Porto, IPP.
 
 9 de Março de 2001. - A Directora, Maria Carolina S. T. Costa e Silva

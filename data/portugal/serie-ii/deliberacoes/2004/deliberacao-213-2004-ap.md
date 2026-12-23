@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 213/2004 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 19 de Dezembro de 2003:
 
-Patrícia Carla Soares dos Santos, Carla Sofia Pinheiro Miranda, António Eduardo Gonçalves da Silva Sobral, Isaura Maria Cardoso Vieira Diogo e Olga Maria de Sousa Figueiredo - nomeados, precedendo concurso, assistentes administrativos da carreira administrativa, escalão 1, índice 195, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse.
+[nome], [nome], [nome], [nome] - nomeados, precedendo concurso, assistentes administrativos da carreira administrativa, escalão 1, índice 195, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse.
 
 16 de Janeiro de 2004. - Pelo Conselho de Administração, o Presidente, Luís Nunes.

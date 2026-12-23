@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -289,7 +291,7 @@ c) Impliquem a utilização de terrenos ou edifícios que não sejam da União d
 
 ###### Artigo 14.º — Período de Reclamações
 
-1 - Os cidadãos e cidadãs que não concordarem com a forma de adaptação das propostas a projeto, ou com a não-adaptação de propostas a projeto, poderão reclamar através do e-mail uf.rcouros.cbernardos@gmail.com no período de consulta pública.
+1 - Os cidadãos e cidadãs que não concordarem com a forma de adaptação das propostas a projeto, ou com a não-adaptação de propostas a projeto, poderão reclamar através do e-mail [número] no período de consulta pública.
 
 2 - As reclamações que possam surgir serão apreciadas pela Comissão do OP
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 258/2006 (2.ª série) - AP
 
-Edital n.º 258/2006 (2.ª série) - AP. - Plano de Pormenor - Zona do Centro de Saúde (entre as Ruas de Almirante Reis, do Dr. Miguel Bombarda, de D. Carlos, da Galharda e C. P.). - Jaime Manuel Gonçalves Ramos, presidente da Câmara Municipal do Entroncamento, em representação do município do Entroncamento, torna público, em cumprimento do disposto no artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, com as alterações do [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 10 de Dezembro, em face da deliberação tomada pela Câmara Municipal em reunião realizada em 2 de Maio de 2006, que se encontra em discussão pública a proposta do Plano de Pormenor - Zona do Centro de Saúde (entre as Ruas do Almirante Reis, do Dr. Miguel Bombarda, de D. Carlos, da Galharda e C. P.), pelo período de 22 dias que se inicia 10 dias após a publicação do presente edital na 2.ª série do Diário da República.
+Edital n.º 258/2006 (2.ª série) - AP. - Plano de Pormenor - Zona do Centro de Saúde (entre as Ruas de Almirante Reis, do Dr. [nome], de [nome], da Galharda e C. P.). - Jaime Manuel Gonçalves Ramos, presidente da Câmara Municipal do Entroncamento, em representação do município do Entroncamento, torna público, em cumprimento do disposto no artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, com as alterações do [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 10 de Dezembro, em face da deliberação tomada pela Câmara Municipal em reunião realizada em 2 de Maio de 2006, que se encontra em discussão pública a proposta do Plano de Pormenor - Zona do Centro de Saúde (entre as Ruas do Almirante Reis, do Dr. [nome], de [nome], da Galharda e C. P.), pelo período de 22 dias que se inicia 10 dias após a publicação do presente edital na 2.ª série do Diário da República.
 
 Mais torna público que a proposta do Plano de Pormenor acompanhada do parecer da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo e dos demais pareceres emitidos, bem como dos restantes elementos constantes do processo, se encontram, para consulta, nas instalações da Divisão de Administração Urbanística, sita na Rua da Junta de Freguesia, 1, 2.º, freguesia de São João Batista e concelho de Entroncamento.
 

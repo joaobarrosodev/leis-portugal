@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -311,7 +313,7 @@ ag) Conduta - Tubagem, em geral enterrada, destinada a assegurar a distribuiçã
 
 ah) Boca-de-incêndio - Órgão destinado ao combate a incêndio localizado, geralmente, numa fachada, um muro, em marco próprio ou no passeio;
 
-ai) Marco de Incêndio - Órgão destinado ao combate a incêndio, caracterizado por ter diversas saídas de água, em regra, de maior diâmetro que a boca-de-incêndio;
+ai) [nome] - Órgão destinado ao combate a incêndio, caracterizado por ter diversas saídas de água, em regra, de maior diâmetro que a boca-de-incêndio;
 
 aj) Águas residuais pluviais - São as resultantes de precipitação, originadas quer em áreas urbanas quer em áreas industriais, que escoam livremente à superfície, se infiltram no solo, ou são coletadas por sistemas públicos de drenagem de águas residuais pluviais ou unitários e apresentam geralmente menores quantidades de matéria poluente, particularmente de origem orgânica; consideram-se equiparadas a águas residuais pluviais as provenientes de regas de jardim e espaços verdes, de lavagem de arruamentos, passeios, pátios e parques de estacionamento, normalmente são recolhidas por sarjetas, sumidouros e ralos;
 
@@ -415,7 +417,7 @@ Constituem deveres dos SMASPDL, enquanto EG:
 
 10 - Promover a atualização tecnológica dos sistemas, nomeadamente, quando daí resulte um aumento da eficiência técnica e da qualidade ambiental.
 
-11 - Promover a atualização anual do tarifário e assegurar a sua divulgação junto dos utilizadores, designadamente, nos postos de atendimento e no sítio na Internet dos SMASPDL e da Câmara Municipal de Ponta Delgada.
+11 - Promover a atualização anual do tarifário e assegurar a sua divulgação junto dos utilizadores, designadamente, nos postos de atendimento e no sítio na Internet dos [nome] Municipal de Ponta Delgada.
 
 12 - Assumir a responsabilidade da elaboração dos estudos e projetos necessários à implantação do sistema público de distribuição de água e de drenagem de águas residuais, de acordo com a legislação em vigor.
 

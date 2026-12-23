@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,21 +93,21 @@ Assim, rectifica-se que onde se lê «O júri terá a seguinte constituição:
 
 Presidente: António Olímpio da Silva Moreira, Vereador a Tempo Inteiro;
 
-Vogais efectivos: Teresa de Jesus Fernandes Lisboa, Chefe de Divisão e Branca Flor Cardoso Lopes Ribeiro, Chefe de Divisão.
+Vogais efectivos: [nome], Chefe de Divisão e Branca [nome], Chefe de Divisão.
 
-Vogais suplentes: Eng.º José Manuel Aires, Vereador a Tempo Inteiro e Luísa Maria Pinto Ferreira, Técnica Superior.
+Vogais suplentes: Eng.º José Manuel Aires, Vereador a Tempo Inteiro e [nome], Técnica Superior.
 
-O Presidente do júri será substituído nas suas faltas e impedimentos pela Vogal Efectiva Teresa de Jesus Fernandes Lisboa, Chefe de Divisão.»
+O Presidente do júri será substituído nas suas faltas e impedimentos pela Vogal Efectiva [nome], Chefe de Divisão.»
 
 deve ler-se «O júri terá a seguinte constituição:
 
-Presidente: Teresa de Jesus Fernandes Lisboa, chefe de divisão.
+Presidente: [nome], chefe de divisão.
 
-Vogais efectivos: Branca Flor Cardoso Lopes Ribeiro, chefe de divisão e Nuno Alexandre Remisio Rodrigues Saldanha, técnico superior.
+Vogais efectivos: Branca [nome], chefe de divisão e [nome], técnico superior.
 
-Vogais suplentes: Manuel Fernando Camisa, coordenador técnico e Luísa Maria Pinto Ferreira, técnica superior.
+Vogais suplentes: [nome], coordenador técnico e [nome], técnica superior.
 
-O presidente do júri será substituído nas suas faltas e impedimentos pela vogal efectiva Branca Flor Cardoso Lopes Ribeiro, chefe de divisão.».
+O presidente do júri será substituído nas suas faltas e impedimentos pela vogal efectiva Branca [nome], chefe de divisão.».
 
 24 de Maio de 2011. - O Vereador a Tempo Inteiro, António Olímpio da Silva Moreira.
 

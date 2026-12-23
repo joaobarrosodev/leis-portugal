@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:206105552:por
 title: Portaria n.º 33/2023
 short_title: null
-summary: Nomeação do Capitão-de-Fragata João Filipe Mota Duarte para o cargo «NFI ROU 0030 - Staff Officer (Coordination)»,
-  na NATO Force Integration Unit Romenia (NFIU ROU), em Bucareste, Roménia
+summary: Nomeação do Capitão-de-Fragata [nome] para o cargo «[nome] 0030 - Staff Officer (Coordination)», na NATO Force Integration
+  Unit Romenia ([nome]), em Bucareste, Roménia
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea a) do n.º 3 do artigo 1.º e dos artigos 2.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, na sua redação atual, o seguinte:
 
-1 - Nomear o 24189 CFR EN-MEC João Filipe Mota Duarte para o cargo «NFI ROU 0030 - Staff Officer (Coordination)», na NATO Force Integration Unit Romenia (NFIU ROU), em Bucareste, Roménia, em substituição do 120311-J TCOR Técnico de Abastecimento Paulo César Marques Picado, cuja exoneração produz efeitos a 11 de janeiro de 2022.
+1 - Nomear o [número] CFR EN-MEC [nome] para o cargo «[nome] 0030 - Staff Officer (Coordination)», na NATO Force Integration Unit Romenia ([nome]), em Bucareste, Roménia, em substituição do [número] TCOR Técnico de Abastecimento [nome], cuja exoneração produz efeitos a 11 de janeiro de 2022.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual prorrogação ou antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

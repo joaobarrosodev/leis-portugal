@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ validation:
 
 # Edital n.º 77/2003 (2.ª série) - AP
 
-Edital n.º 77/2003 (2.ª série) - AP. - Rolando Nunes de Sousa, vice-presidente da Câmara Municipal de Espinho, no exercício de competências delegadas:
+Edital n.º 77/2003 (2.ª série) - AP. - [nome], vice-presidente da Câmara Municipal de Espinho, no exercício de competências delegadas:
 
 Faz público que, por deliberação desta Câmara Municipal de 13 de Setembro findo, sancionada pela Assembleia Municipal na reunião de 22 de Novembro de 2002 da 4.ª sessão ordinária daquele órgão deliberativo, foi aprovado o Regulamento Municipal de Urbanização, Edificação e Taxas por Operações Urbanísticas, constante do documento em anexo, que faz parte integrante do presente edital, que entrará em vigor 15 dias após a sua publicação na 2.ª série do Diário da República.
 

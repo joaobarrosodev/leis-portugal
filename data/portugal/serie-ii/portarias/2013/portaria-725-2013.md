@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,15 +114,15 @@ Quadro de Oficiais ENGEL
 
 Capitão:
 
-TEN ENGEL 129983 C José Manuel Rocha Leite DMSA
+TEN ENGEL [número] C [nome]
 
-TEN ENGEL 130806 J José Manuel Baptista Monteiro DEP
+TEN ENGEL [número] J [nome]
 
-TEN ENGEL 129891 H José Alberto da Silva Fernandes DI
+TEN ENGEL [número] H [nome]
 
-TEN ENGEL 129912 D Luís Tiago Barroso Canilho DCSI
+TEN ENGEL [número] D [nome]
 
-TEN ENGEL 129911 F Ricardo Filipe Teixeira de Sousa AFA
+TEN ENGEL [número] F [nome]
 
 As presentes promoções são realizadas ao abrigo do n.º 2 do artigo 6.º da [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, para satisfazer necessidades de cariz operacional da Força Aérea, nomeadamente de desempenho de funções de comando e chefia em unidades operacionais e para a formação, treino, aprontamento e sustentação operacional, e que são indispensáveis para o cumprimento da missão. Atualmente existe uma carência de 35 % de efetivos no posto de Capitão.
 
@@ -130,6 +132,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação da presente po
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-22 de outubro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+22 de outubro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207342742

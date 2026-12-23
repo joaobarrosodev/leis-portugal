@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1002/2002. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 31 de Maio de 2002:
 
-Agostinho do Rio da Costa, técnico profissional de 2.ª classe, escalão 2, índice 202, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Vila Real - nomeado, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de técnico profissional de 1.ª classe, escalão 1, índice 215, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico profissional de 2.ª classe, escalão 2, índice 202, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Vila Real - nomeado, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de técnico profissional de 1.ª classe, escalão 1, índice 215, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 5 de Junho de 2002. - O Director de Recursos Humanos, Rui Corrêa de Mello.

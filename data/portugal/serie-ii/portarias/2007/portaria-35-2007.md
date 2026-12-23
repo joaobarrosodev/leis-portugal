@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1636386:por
 title: Portaria n.º 35/2007
 short_title: null
-summary: Graduação no posto de tenente-coronel do MAJ GRAD SAR 06846275, Carlos Cardoso Catarino
+summary: Graduação no posto de tenente-coronel do MAJ GRAD SAR [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 35/2007
 
-Por portaria de 2 de Novembro de 2006 do tenente-general ajudante-general do Exército, no uso da delegação de competências conferida pelo despacho n.º 250/CEME/2006, do Chefe do Estado-Maior do Exército, foi graduado no posto de tenente-coronel, nos termos da alínea d) do n.º 1 do artigo 15.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415), de 26 de Fevereiro, com as alterações introduzidas pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444), de 6 de Março, o MAJ GRAD SAR 06846275, Carlos Cardoso Catarino.
+Por portaria de 2 de Novembro de 2006 do tenente-general ajudante-general do Exército, no uso da delegação de competências conferida pelo despacho n.º 250/CEME/2006, do Chefe do Estado-Maior do Exército, foi graduado no posto de tenente-coronel, nos termos da alínea d) do n.º 1 do artigo 15.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415), de 26 de Fevereiro, com as alterações introduzidas pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444), de 6 de Março, o MAJ GRAD SAR [número], [nome].
 
 Conta a graduação no posto de tenente-coronel desde 1 de Janeiro de 2006, data a partir da qual lhe são devidos os respectivos vencimentos.
 

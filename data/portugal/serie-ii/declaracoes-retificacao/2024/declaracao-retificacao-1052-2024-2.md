@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 No número do Diário da República, a seguir indicado, deve ser considerada a seguinte retificação:
 
-Por ter saído com inexatidão o [Aviso n.º 16434/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/16434-2024-874398314), publicado no Diário da República, 2.ª série, n.º 151, de 6 de agosto de 2024, retifica-se que, a p. 2, onde se lê «Orlanda Maria Pereira Silva Nunes, assistente operacional,» deve ler-se «Orlanda Maria Pereira Silva Nunes, gestora tributária aduaneira,».
+Por ter saído com inexatidão o [Aviso n.º 16434/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/16434-2024-874398314), publicado no Diário da República, 2.ª série, n.º 151, de 6 de agosto de 2024, retifica-se que, a p. 2, onde se lê «[nome], assistente operacional,» deve ler-se «[nome], gestora tributária aduaneira,».
 
 29 de novembro de 2024. - O Diretor Central, Vasco Sérgio Costa.
 

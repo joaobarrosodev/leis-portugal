@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,15 +84,15 @@ validation:
 
 # Declaração de Retificação n.º 310/2025/2
 
-Por ter sido publicada com inexatidão a delegação da presidência no Doutor Rui Jorge da Silva Antunes, professor coordenador, do concurso documental internacional para professor adjunto para a área disciplinar de Ciências do Desporto e Motricidade, subárea disciplinar de Ciências do Desporto, para a Escola Superior de Educação de Coimbra, publicado através do Despacho n.º 3153/2025, Diário da República, 2.ª série, n.º 49, de 11 de março de 2025, procede-se à seguinte retificação:
+Por ter sido publicada com inexatidão a delegação da presidência no Doutor [nome], professor coordenador, do concurso documental internacional para professor adjunto para a área disciplinar de Ciências do Desporto e Motricidade, subárea disciplinar de Ciências do Desporto, para a Escola Superior de Educação de Coimbra, publicado através do Despacho n.º 3153/2025, Diário da República, 2.ª série, n.º 49, de 11 de março de 2025, procede-se à seguinte retificação:
 
 Onde se lê:
 
-«[...] delego no Doutor Rui Jorge da Silva Antunes, Professor Coordenador, a presidência do júri do concurso documental [...]»
+«[...] delego no Doutor [nome], Professor Coordenador, a presidência do júri do concurso documental [...]»
 
 deve ler-se:
 
-«[...] delego, com possibilidade de subdelegação, no Doutor Rui Jorge da Silva Antunes, Professor Coordenador, a presidência do júri do concurso documental [...]»
+«[...] delego, com possibilidade de subdelegação, no Doutor [nome], Professor Coordenador, a presidência do júri do concurso documental [...]»
 
 11 de março de 2025. - O Presidente do Instituto Politécnico de Coimbra, Jorge Manuel dos Santos Conde.
 

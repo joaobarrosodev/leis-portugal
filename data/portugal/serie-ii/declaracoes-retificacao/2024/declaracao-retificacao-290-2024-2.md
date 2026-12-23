@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +93,15 @@ validation:
 
 # Declaração de Retificação n.º 290/2024/2
 
-Por ter sido enviado com inexatidão para publicação no Diário da República, 2.ª série, n.º 72, de 11 de abril de 2024, retifico, nos termos do artigo 174.º do Código do Procedimento Administrativo, o despacho que designa Gonçalo de Melo Portugal Saluce de Sampaio para exercer funções de chefe do meu Gabinete.
+Por ter sido enviado com inexatidão para publicação no Diário da República, 2.ª série, n.º 72, de 11 de abril de 2024, retifico, nos termos do artigo 174.º do Código do Procedimento Administrativo, o despacho que designa [nome] para exercer funções de chefe do meu Gabinete.
 
 Assim, no n.º 1 do [Despacho n.º 4009-A/2024](https://diariodarepublica.pt/dr/detalhe/despacho/4009-a-2024-860301389), de 10 de abril, publicado no Diário da República, 2.ª série, n.º 72, de 11 de abril de 2024, onde se lê:
 
-"1 - Ao abrigo do disposto na alínea a) do n.º 1 do artigo 3.º, nos n.os1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo para exercer as funções de chefe do meu Gabinete o licenciado Gonçalo de Melo Portugal Saluce de Sampaio, com efeitos a 2 de abril de 2024."
+"1 - Ao abrigo do disposto na alínea a) do n.º 1 do artigo 3.º, nos n.os1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo para exercer as funções de chefe do meu Gabinete o licenciado [nome], com efeitos a 2 de abril de 2024."
 
 deve ler-se:
 
-"1 - Ao abrigo do disposto na alínea a) do n.º 1 do artigo 3.º, nos n.os1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo para exercer as funções de chefe do meu Gabinete o licenciado Gonçalo de Melo Portugal Saluce de Sampaio, com efeitos a 8 de abril de 2024."
+"1 - Ao abrigo do disposto na alínea a) do n.º 1 do artigo 3.º, nos n.os1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo para exercer as funções de chefe do meu Gabinete o licenciado [nome], com efeitos a 8 de abril de 2024."
 
 15 de abril de 2024. - O Ministro da Economia, Pedro Trigo de Morais de Albuquerque Reis.
 

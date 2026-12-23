@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -923,7 +925,7 @@ b) O arrendatário ou elemento do agregado familiar do arrendatário que ceda a 
 
 ###### Artigo 51.º — Gabinete de Gestão do Bairro de Habitação Social
 
-1 - Este Gabinete constitui-se como um serviço de proximidade, assegurado pela equipa multidisciplinar do Gabinete de Planeamento e Análise da Intervenção Social, e tem como principal objetivo intervir junto dos indivíduos/famílias, residentes no BHS, confrontados com situações de exclusão, marginalidade, dependências e pobreza persistente.
+1 - Este Gabinete constitui-se como um serviço de proximidade, assegurado pela equipa multidisciplinar do Gabinete de Planeamento e Análise da Intervenção Social, e tem como principal objetivo intervir junto dos indivíduos/famílias, residentes no [morada], confrontados com situações de exclusão, marginalidade, dependências e pobreza persistente.
 
 2 - Consideram-se competências deste Serviço:
 

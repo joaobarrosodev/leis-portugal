@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 269/2006 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 10 de Janeiro de 2006, proferida por competência própria:
 
-Ana Paula Oliveira César Rodrigues Martins Pereira, assessora da carreira técnica superior do regime geral, escalão 3, índice 690, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, actualmente a exercer o cargo de chefe de divisão de Gestão de Recursos Humanos - provida no lugar de assessora principal da carreira técnica superior do regime geral, escalão 1, índice 710, do NSR do mesmo quadro de pessoal, nos termos do disposto no n.º 1 do artigo 30.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com produção de efeitos à data da aceitação da presente nomeação.
+[nome], assessora da carreira técnica superior do regime geral, escalão 3, índice 690, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, actualmente a exercer o cargo de chefe de divisão de Gestão de Recursos Humanos - provida no lugar de assessora principal da carreira técnica superior do regime geral, escalão 1, índice 710, do NSR do mesmo quadro de pessoal, nos termos do disposto no n.º 1 do artigo 30.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com produção de efeitos à data da aceitação da presente nomeação.
 
 13 de Janeiro de 2006. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

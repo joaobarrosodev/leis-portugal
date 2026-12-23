@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1887/2002 - AP. - Por deliberação da comissão de gestão do Centro Psiquiátrico de Recuperação de Arnes de 19 de Fevereiro de 2002:
 
-Maria Clara Marques Peixoto Martins, enfermeira especialista, Álvaro Ferreira Isidoro, enfermeiro graduado, Maria Isabel Paiva Mendes, enfermeira graduada, Rogério Paulo Pereira da Silva, enfermeiro graduado, Sónia Andreia Silva Ramos, enfermeira do nível 1, e Teresa Margarida Gaspar Monteiro, enfermeira do nível 1 - autorizado o exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, pelo prazo de cinco meses, com efeitos a partir de 1 de Agosto de 2002.
+[nome], enfermeira especialista, [nome], enfermeiro graduado, [nome], enfermeira graduada, [nome], enfermeiro graduado, [nome], enfermeira do nível 1, e [nome], enfermeira do nível 1 - autorizado o exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, pelo prazo de cinco meses, com efeitos a partir de 1 de Agosto de 2002.
 
 14 de Agosto de 2002. - O Vogal da Comissão de Gestão, José Alberto Martins Coelho.

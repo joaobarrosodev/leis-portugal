@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ deve ler-se:
 
 «4.3 - Em cumprimento do estabelecido no n.º 4 do artigo 6.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, o recrutamento inicia-se de entre trabalhadores com relação jurídica de emprego público por tempo indeterminado previamente estabelecida»
 
-Na p. 18927, na alínea d) do n.º 6,2, onde se lê «Declaração do serviço onde se encontra a exercer funções públicas com a indicação do tipo de vínculo, da carreira e categoria e descrição das funções exercidas» deve ler-se «Declaração do serviço onde se encontra a exercer funções públicas com a indicação do tipo de vínculo, da carreira e categoria e descrição das funções exercidas (se for o caso)» e na p. 18929, onde se lê «Presidente: Dr.ª Maria José Cabral Gamito Costa - Responsável pelo Serviço de Acção Social, Educação e Formação» deve ler-se «Presidente - Dr.ª Maria José Cabral Gamito Costa, chefe da Divisão de Acção Social, Educação e Formação»
+Na p. 18927, na alínea d) do n.º 6,2, onde se lê «Declaração do serviço onde se encontra a exercer funções públicas com a indicação do tipo de vínculo, da carreira e categoria e descrição das funções exercidas» deve ler-se «Declaração do serviço onde se encontra a exercer funções públicas com a indicação do tipo de vínculo, da carreira e categoria e descrição das funções exercidas (se for o caso)» e na p. [número], onde se lê «Presidente: Dr.ª [nome] - Responsável pelo Serviço de Acção Social, Educação e Formação» deve ler-se «Presidente - Dr.ª [nome], chefe da Divisão de Acção Social, Educação e Formação»
 
 3 de Maio de 2011. - O Presidente da Câmara, Aníbal Sousa Reis Coelho da Costa.
 

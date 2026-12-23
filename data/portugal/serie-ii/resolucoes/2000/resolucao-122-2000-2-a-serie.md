@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Assim:
 
 Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1.º Exonerar do cargo de presidente do conselho de administração do Instituto das Estradas de Portugal - IEP o Prof. Doutor António Ressano Garcia Lamas.
+1.º Exonerar do cargo de presidente do conselho de administração do Instituto das Estradas de Portugal - IEP o Prof. [nome].
 
 2.º São salvaguardados todos os direitos do ora exonerado decorrentes da aplicação do artigo 6.º, n.º 2, do Decreto-Lei n.º 464/82, de 9 de Dezembro.
 

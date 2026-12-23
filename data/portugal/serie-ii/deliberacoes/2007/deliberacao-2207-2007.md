@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Por deliberação do conselho de administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 5 de Setembro de 2007, publica-se, nos termos do n.º 2 do artigo 37.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, a delegação de competências nos seus membros, com poderes de subdelegação, para a prática dos actos nos termos do disposto no n.º 3 do artigo 7.º e da alínea e) do n.º 1 do artigo 8.º do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de Dezembro:
 
-No director clínico Dr. João Pedro Rodrigues Ferreira Quaresma:
+No director clínico Dr. [nome]:
 
 1 - Na área de gestão de recursos humanos:
 

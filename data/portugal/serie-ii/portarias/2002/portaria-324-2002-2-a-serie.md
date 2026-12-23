@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,16 +86,16 @@ validation:
 
 Portaria n.º 324/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por antiguidade, ao posto de capitão-de-fragata, em conformidade com o previsto na alínea b) do artigo 217.º do EMFAR, os capitães-tenentes da classe da marinha:
 
-21178, António Manuel de Carvalho Coelho Cândido, no quadro.
+[número], [nome], no quadro.
 
-22279, Fernando José da Silva Coelho, no quadro.
+[número], [nome], no quadro.
 
-21679, Mário José Vieira de Oliveira, adido ao quadro.
+[número], [nome], adido ao quadro.
 
-22379, Vladimiro José das Neves Coelho, no quadro.
+[número], [nome], no quadro.
 
-que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 31 de Dezembro de 2001, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência de vacaturas ocorridas nessa data resultantes da promoção ao posto imediato dos capitães-de-fragata da classe de marinha 55367, Vítor Manuel Ferreira de Oliveira, 56068, Luís Carlos Vieira Ferreira, e 274069, António Manuel Lopes Antão, ficando colocados no 1.º escalão do novo posto.
+que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 31 de Dezembro de 2001, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência de vacaturas ocorridas nessa data resultantes da promoção ao posto imediato dos capitães-de-fragata da classe de marinha [número], [nome], [número], [nome], e [número], [nome], ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, devem ser colocados na lista de antiguidade do seu posto e classe à esquerda do 20979, capitão-de-fragata da classe de marinha Henrique Cardoso Passaláqua de Gouveia e Melo.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, devem ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], capitão-de-fragata da classe de marinha [nome].
 
 5 de Fevereiro de 2002. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

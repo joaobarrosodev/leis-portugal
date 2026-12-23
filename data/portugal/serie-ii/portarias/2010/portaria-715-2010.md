@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1532463:por
 title: Portaria n.º 715/2010
 short_title: null
-summary: Fixa a zona especial de protecção das Capelas dos Passos de Ovar, freguesia e concelho de Ovar, distrito de Aveiro,
-  classificadas como imóvel de interesse público pelo Decreto n.º 37450, de 16 de Junho de 1949
+summary: Fixa a zona especial de protecção das [nome], freguesia e concelho de Ovar, distrito de Aveiro, classificadas como
+  imóvel de interesse público pelo Decreto n.º 37450, de 16 de Junho de 1949
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 # Portaria n.º 715/2010
 
-As Capelas dos Passos de Ovar encontram-se classificadas como imóvel de interesse público por [Decreto n.º 37450](https://diariodarepublica.pt/dr/detalhe/decreto/37450-1949-258542), de 16 de Junho de 1949. Trata-se de um conjunto ímpar de sete capelas do século xviii que se destacam a nível artístico e que constituem o percurso dos Passos da Paixão.
+[nome] encontram-se classificadas como imóvel de interesse público por [Decreto n.º 37450](https://diariodarepublica.pt/dr/detalhe/decreto/37450-1949-258542), de 16 de Junho de 1949. Trata-se de um conjunto ímpar de sete capelas do século xviii que se destacam a nível artístico e que constituem o percurso dos Passos da Paixão.
 
 As zonas especiais de protecção definidas tiveram em conta quer a implantação das capelas, espalhadas pela cidade de Ovar, quer a realidade urbana local. Deste modo, cinco destas capelas foram integradas numa zona especial de protecção conjunta e as outras duas possuem zonas especiais de protecção em separado, o que se justifica pela integração das primeiras no traçado urbano do núcleo primitivo de Ovar, enquanto que as últimas se encontravam localizadas em lugares limítrofes, urbanizados posteriormente.
 
@@ -123,7 +125,7 @@ Sob proposta dos serviços competentes e ao abrigo do disposto no n.º 2 do arti
 
 ###### Artigo único
 
-É fixada a zona especial de protecção das Capelas dos Passos de Ovar, freguesia e concelho de Ovar, distrito de Aveiro, classificadas como imóvel de interesse público (IIP) pelo Decreto n. 37450, de 16 de Junho de 1949, de acordo com a delimitação constante da planta anexa à presente portaria, da qual faz parte integrante.
+É fixada a zona especial de protecção das [nome], freguesia e concelho de Ovar, distrito de Aveiro, classificadas como imóvel de interesse público (IIP) pelo Decreto n. 37450, de 16 de Junho de 1949, de acordo com a delimitação constante da planta anexa à presente portaria, da qual faz parte integrante.
 
 29 de Setembro de 2010. - O Secretário de Estado da Cultura, Elísio Costa Santos Summavielle.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 768/2000 - AP. - Por deliberações dos conselhos de administração do Hospital de Santa Marta e Administração Regional de Saúde de Lisboa e Vale do Tejo de 8 e 22 de Março de 2000, respectivamente:
 
-Lucinda Maria Valério Pacheco, enfermeira-chefe do quadro do Hospital de Júlio de Matos - autorizada a transferência para idêntico lugar do quadro do Hospital de Santa Marta, com efeitos a partir de 2 de Maio de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira-chefe do quadro do Hospital de Júlio de Matos - autorizada a transferência para idêntico lugar do quadro do Hospital de Santa Marta, com efeitos a partir de 2 de Maio de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 10 de Abril de 2000. - A Administradora-Delegada, Isabel Pinto Monteiro.

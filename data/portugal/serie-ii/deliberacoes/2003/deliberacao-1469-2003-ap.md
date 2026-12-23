@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1469/2003 - AP. - Por deliberação de 24 de Julho de 2003 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo:
 
-Dr. Francisco João Range Prates, assistente da carreira médica de clínica geral, pertencente ao quadro da Administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Setúbal, Centro de Saúde do Montijo - autorizada a licença sem vencimento de longa duração ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a 18 de Agosto de 2003. (Não carece de fiscalização prévia.)
+Dr. [nome], assistente da carreira médica de clínica geral, pertencente ao quadro da Administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Setúbal, Centro de Saúde do Montijo - autorizada a licença sem vencimento de longa duração ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a 18 de Agosto de 2003. (Não carece de fiscalização prévia.)
 
 11 de Setembro de 2003. - A Directora de Serviços de Administração Geral, Eduarda Paula Régio.

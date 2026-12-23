@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,18 +164,18 @@ j) Seis exemplares dos diplomas dos cursos referidos no curriculum vitae.
 
 11 - O júri tem a seguinte composição:
 
-Presidente - Doutora Maria Eugénia Santos Fronteira e Silva, professora coordenadora do quadro do Instituto Superior de Engenharia de Lisboa.
+Presidente - Doutora [nome], professora coordenadora do quadro do Instituto Superior de Engenharia de Lisboa.
 
 Vogais efectivos:
 
-Doutor José Augusto Paixão Coelho, professor coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor coordenador do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Mestre Helena Maria Nóbrega Teixeira Avelino, professora-adjunta do quadro do Instituto Superior de Engenharia de Lisboa.
+Mestre [nome], professora-adjunta do quadro do Instituto Superior de Engenharia de Lisboa.
 
 Vogais suplentes:
 
-Doutora Maria Helena de Carvalho Vaz Pinto Almeida Vasques, professora coordenadora do quadro do Instituto Superior de Engenharia de Lisboa.
+Doutora [nome], professora coordenadora do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Mestre Jacinto Nobre Urbano, professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa.
+Mestre [nome], professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa.
 
 6 de Maio de 2004. - A Presidente do Conselho Directivo, Maria Ana de Carvalho Viana Baptista.

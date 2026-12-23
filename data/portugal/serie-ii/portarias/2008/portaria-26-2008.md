@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,15 +94,15 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que os militares em seguida mencionados, que concluíram o curso de Licenciatura em Ciências Militares Aeronáuticas da especialidade de Piloto Aviador em 10 Mar 06, tenham o posto e ingressem no quadro que lhes vai indicado, desde 11 Mar 06, nos termos do n.º 1 e 2 do artigo 213º e do artigo 248º do EMFAR aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 Jun, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 Ago.
 
-Quadro de Oficiais PILAV ALF, os:
+Quadro de Oficiais [nome], os:
 
-ALFG PILAV 129817 J Bruno Miguel Martins Farinha BA 11
+ALFG PILAV [número] J [nome] 11
 
-ALFG PILAV 123706 D Nuno Tiago Macedo de Castro Goulart BA 11
+ALFG PILAV [número] D [nome] 11
 
-ALFG PILAV 129871 C João António Nunes Gil Conde BA 11
+ALFG PILAV [número] C [nome] 11
 
-ALFG PILAV 128618 J Manuel Artur Correia Alves da Costa BA 11
+ALFG PILAV [número] J [nome] 11
 
 Contam a antiguidade e os efeitos administrativos desde 01 Out 05.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:919674:por
 title: Portaria n.º 65/2013
 short_title: null
-summary: Passagem à situação de reserva do COR ADMIL NIM 05951376, Nuno Álvaro Pacheco Arruda
+summary: Passagem à situação de reserva do COR ADMIL NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,12 +84,12 @@ validation:
 
 # Portaria n.º 65/2013
 
-Manda o Chefe do Estado-Maior do Exército que o Cor AdMil NIM 05951376 Nuno Álvaro Pacheco Arruda, transite para a:
+Manda o Chefe do Estado-Maior do Exército que o Cor AdMil NIM [número] [nome], transite para a:
 
 Situação de reserva
 
 Nos termos da alínea a) do n.º 1 do Artigo 152.º do EMFAR, devendo ser considerado nesta situação desde 02 de outubro de 2012.
 
-16 de janeiro de 2013. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Diretor de Administração de Recursos Humanos, Tiago Maria Chaves de Almeida e Vasconcelos, major-general.
+16 de janeiro de 2013. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Diretor de Administração de Recursos Humanos, [nome], major-general.
 
 206722136

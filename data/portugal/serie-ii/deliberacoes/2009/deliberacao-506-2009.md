@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,16 +91,16 @@ validation:
 
 Por deliberação de 05.02.2009 do Conselho de Administração deste Hospital, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com os licenciados:
 
-Mercedes Sanchez e Sanchez
+[nome]
 
-Tina Sanai
+[nome]
 
-Artur Manuel Flores Fernandes
+[nome]
 
-Angeles Padilla Gonzalez
+[nome]
 
 na categoria de Assistente de Cirurgia Geral da carreira médica hospitalar do mapa de pessoal deste Hospital, a que corresponde a posição remuneratória entre o nível 57 e 58 e a remuneração mensal de (euro) 3.398,92 da Tabela Remuneratória Única da Administração Pública, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de Dezembro.
 
 A presente deliberação produz efeitos à data de assinatura do contrato.
 
-9 de Fevereiro de 2009. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+9 de Fevereiro de 2009. - A Técnica Superior de Recursos Humanos, [nome].

@@ -4,7 +4,7 @@ id: pt:dre:211631784:por
 title: Declaração de Retificação n.º 294/2023
 short_title: null
 summary: Retifica o Aviso n.º 11100/2022, de 1 de junho, referente à publicitação da lista nominativa de docentes transferidos
-  para o quadro do Agrupamento de Escolas Pinheiro e Rosa no ano letivo de 2021-2022
+  para o quadro do Agrupamento de Escolas [nome] no ano letivo de 2021-2022
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 294/2023
 
-Procede-se à retificação do [Aviso n.º 11100/2022](https://diariodarepublica.pt/dr/detalhe/aviso/11100-2022-184233757), de 1 de junho, referente à publicitação da lista nominativa de docentes transferidos para o quadro do Agrupamento de Escolas Pinheiro e Rosa, no ano letivo de 2021-2022, com efeitos a 1 de setembro de 2021, que saiu com a seguinte inexatidão:
+Procede-se à retificação do [Aviso n.º 11100/2022](https://diariodarepublica.pt/dr/detalhe/aviso/11100-2022-184233757), de 1 de junho, referente à publicitação da lista nominativa de docentes transferidos para o quadro do Agrupamento de Escolas [nome], no ano letivo de 2021-2022, com efeitos a 1 de setembro de 2021, que saiu com a seguinte inexatidão:
 
 Onde se lê:
 

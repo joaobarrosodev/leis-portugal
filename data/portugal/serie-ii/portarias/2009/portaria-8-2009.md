@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,15 +84,15 @@ validation:
 
 # Portaria n.º 8/2009
 
-Manda o Chefe do Estado-Maior da Armada, promover no posto de Guarda-Marinha Aluno da classe Médicos Navais, pela ordem que vão indicados a contar de 01 de Outubro de 2008, os cadetes do Curso "CTE Conceição Silva", que concluíram com aproveitamento o 5.º ano, de acordo com o despacho n.º 77/2004 de 29 de Novembro do Almirante CEMA, e nos termos da alínea c) do n.º 1 do artigo 68.º do EMFAR, por se encontrarem abrangidos pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela Portaria 471/86 de 28 de Agosto de 1986.
+Manda o Chefe do Estado-Maior da Armada, promover no posto de Guarda-Marinha Aluno da classe Médicos Navais, pela ordem que vão indicados a contar de 01 de Outubro de 2008, os cadetes do Curso "CTE [nome]", que concluíram com aproveitamento o 5.º ano, de acordo com o despacho n.º 77/2004 de 29 de Novembro do Almirante CEMA, e nos termos da alínea c) do n.º 1 do artigo 68.º do EMFAR, por se encontrarem abrangidos pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela Portaria 471/86 de 28 de Agosto de 1986.
 
 Médicos navais
 
-26203 Maria Ana Cabral Belard Kopke Túlio
+[número] [nome]
 
-26103 Silvia Sofia Rodrigues e Silva
+[número] [nome]
 
-20403 André de Medeiros Grenho
+[número] [nome]
 
 Os vencimentos do novo posto são devidos a partir de 1 de Outubro de 2008, nos termos do n.º 2 do artigo 68.º do Estatuto dos Militares das Forças Armadas.
 

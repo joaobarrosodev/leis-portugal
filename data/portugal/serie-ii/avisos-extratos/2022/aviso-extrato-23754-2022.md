@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Aviso (extrato) n.º 23754/2022
 
-Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º; artigo 92.º, n.os 1 e 2 alínea b) e artigo 93.º n.º 2 da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, torno público o meu despacho o qual determinou a mobilidade interna na modalidade intercarreiras do Assistente Operacional, João Paulo Palma Cavaco, para a categoria de assistente técnico, na posição 10, nível 10, com efeitos a 01/12/2022.
+Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º; artigo 92.º, n.os 1 e 2 alínea b) e artigo 93.º n.º 2 da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, torno público o meu despacho o qual determinou a mobilidade interna na modalidade intercarreiras do Assistente Operacional, [nome], para a categoria de assistente técnico, na posição 10, nível 10, com efeitos a 01/12/2022.
 
 28 de novembro de 2022. - A Vereadora, Maria João Regalo.
 

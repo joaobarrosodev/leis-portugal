@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -75,8 +77,8 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:69749586:por
-  label: Renovado o mandato do governador do Banco de Portugal, Carlos da Silva Costa, pelo(a) Resolução n.º 37/2015 - Diário
-    da República n.º 131/2015, Série II de 2015-07-08
+  label: Renovado o mandato do governador do Banco de Portugal, [nome], pelo(a) Resolução n.º 37/2015 - Diário da República
+    n.º 131/2015, Série II de 2015-07-08
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/37-2015-69749586
   date: '2015-07-08'
 - type: cites
@@ -113,13 +115,13 @@ validation:
 
 Nos termos do artigo 27.º da Lei Orgânica do Banco de Portugal, aprovada pela [Lei n.º 5/98](https://diariodarepublica.pt/dr/detalhe/lei/5-1998-225375), de 31 de Janeiro, alterada pelos Decretos-Leis n.os [118/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2001-164212), de 17 de Abril, [50/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2004-553879), de 10 de Março, e [39/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2007-517844), de 20 de Fevereiro, o governador e os demais membros do conselho de administração do Banco de Portugal são nomeados pelo Conselho de Ministros, sob proposta do Ministro das Finanças.
 
-Considerando que o actual governador, o Dr. Vítor Manuel Ribeiro Constâncio, assumirá o cargo de vice-presidente do Banco Central Europeu (BCE) a partir do próximo dia 1 de Junho, importa proceder à nomeação de novo titular para aquele cargo.
+Considerando que o actual governador, o Dr. [nome], assumirá o cargo de vice-presidente do Banco Central Europeu (BCE) a partir do próximo dia 1 de Junho, importa proceder à nomeação de novo titular para aquele cargo.
 
 Assim:
 
 Nos termos do artigo 27.º da Lei Orgânica do Banco de Portugal, aprovada pela [Lei n.º 5/98](https://diariodarepublica.pt/dr/detalhe/lei/5-1998-225375), de 31 de Janeiro, alterada pelos Decretos-Leis n.os [118/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2001-164212), de 17 de Abril, [50/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2004-553879), de 10 de Março, e [39/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2007-517844), de 20 de Fevereiro, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro de Estado e das Finanças, o licenciado Carlos da Silva Costa para o cargo de governador do Banco de Portugal.
+1 - Nomear, sob proposta do Ministro de Estado e das Finanças, o licenciado [nome] para o cargo de governador do Banco de Portugal.
 
 2 - Estabelecer que a presente resolução produz efeitos a 7 de Junho de 2010.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1160011:por
 title: Deliberação n.º 1099/2008
 short_title: null
-summary: Nomeação do Dr. José Alexandre Gomes Azevedo Reis para director do serviço de medicina física e reabilitação
+summary: Nomeação do Dr. [nome] para director do serviço de medicina física e reabilitação
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1099/2008
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Médio Ave, E.P.E. de 14 de Janeiro de 2008, foi nomeado Director do Serviço de Medicina Física e de Reabilitação o Dr. José Alexandre Gomes Azevedo Reis, Assistente Hospitalar de Medicina Física e Reabilitação, com efeitos a partir da data da respectiva deliberação.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Médio Ave, E.P.E. de 14 de Janeiro de 2008, foi nomeado Director do Serviço de Medicina Física e de Reabilitação o Dr. [nome], Assistente Hospitalar de Medicina Física e Reabilitação, com efeitos a partir da data da respectiva deliberação.
 
 3 de Abril de 2008. - O Presidente do Conselho de Administração, José Maria Dias.

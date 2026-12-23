@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por despacho de S. Ex.ª o Ministro da Administração Interna de 25 de Outubro de 2011:
 
-Paulo Jorge dos Reis Ferreira, Tenente-Coronel de Inf.ª n.º 1870011, do Comando Territorial de Lisboa da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha de Mestre Atirador com que foi agraciado pela Federação Portuguesa de Tiro.
+[nome], Tenente-Coronel de Inf.ª n.º 1870011, do Comando Territorial de Lisboa da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha de Mestre Atirador com que foi agraciado pela Federação Portuguesa de Tiro.
 
 2 de Novembro de 2011. - O Director de Justiça e Disciplina, Armindo da Costa Caio, coronel.
 

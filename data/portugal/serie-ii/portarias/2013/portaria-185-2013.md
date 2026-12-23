@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:966963:por
 title: Portaria n.º 185/2013
 short_title: null
-summary: Passagem à situação de reforma do EXMO TGEN Cunha Lopes
+summary: Passagem à situação de reforma do EXMO TGEN [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,12 +89,12 @@ validation:
 
 # Portaria n.º 185/2013
 
-Manda o Chefe do Estado-Maior do Exército que o TGEN NIM 04462665 Américo Pinto da Cunha Lopes transite para a:
+Manda o Chefe do Estado-Maior do Exército que o TGEN NIM [número] [nome] transite para a:
 
 Situação de reforma
 
 Nos termos da alínea c) do n.º 1 do Artigo 159.º do EMFAR, conjugado com o Decreto-Lei n.º 166/05 de 23 de setembro e [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942) de 31 de dezembro, devendo ser considerado nesta situação desde 30 de dezembro de 2011.
 
-26 de março de 2013. - Por delegação do Diretor de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva, Reforma e Disponibilidade, Jorge Ferreira de Brito, COR INF.
+26 de março de 2013. - Por delegação do Diretor de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva, Reforma e Disponibilidade, [nome], COR INF.
 
 206858039

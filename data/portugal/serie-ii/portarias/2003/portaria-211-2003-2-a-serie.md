@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Portaria n.º 211/2003 (2.ª série). - Por portaria de 21 de Janeiro de 2003 do GEN CEME, ingressou no QP do Serviço de Assistência Religiosa e foi graduado no posto de tenente capelão militar titular, nos termos do artigo 14.º e da alínea a) do n.º 3 do artigo 15.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415), de 26 de Fevereiro, com as alterações introduzidas pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444), de 6 de Março, o seguinte militar:
 
-TEN GRAD capelão militar RC 12394088, Luís Manuel Mourouço Almeida Ferreira.
+TEN GRAD capelão militar RC [número], [nome].
 
 Conta a graduação no posto de tenente desde 24 de Setembro de 1995.
 

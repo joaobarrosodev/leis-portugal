@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,9 +104,9 @@ Considerando que a fenilpropanolamina é um agente simpaticomimético utilizado 
 
 Assim, nos termos das disposições conjugadas dos artigos 15.º, n.º 1, alínea a), e 11.º, n.º 1, alínea e), ambos do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, com a redacção que lhe foi introduzida pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, e ao abrigo das alínea i) e l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, o conselho de administração do INFARMED delibera suspender por 90 dias a autorização de introdução no mercado (AIM) dos medicamentos contendo a substância fenilpropanolamina nas seguintes formulações:
 
-Antigripine, cápsulas a 12,5 mg de fenilpropanolamina, cloridrato, dextrometorfano, bromidrato a 7,5 mg e paracetamol a 500 mg, embalagem de 12 unidades, com o registo n.º 3126588, cujo titular da AIM é a sociedade Glaxo SmithKline Consumer Healthcare, produtos para a Saúde e Higiene, Lda.;
+Antigripine, cápsulas a 12,5 mg de fenilpropanolamina, cloridrato, dextrometorfano, bromidrato a 7,5 mg e paracetamol a 500 mg, embalagem de 12 unidades, com o registo n.º [número], cujo titular da AIM é a sociedade [nome], produtos para a Saúde e Higiene, Lda.;
 
-Ornade Spensule, cápsulas a 75 mg de fenilpropanolamina, cloridrato e 12 mg de clorofenamina, maleato, embalagem de 20 unidades, com o registo n.º 9195933, cujo titular da AIM é a sociedade BIOSAÚDE - Produtos Farmacêuticos, S. A.;
+[nome], cápsulas a 75 mg de fenilpropanolamina, cloridrato e 12 mg de clorofenamina, maleato, embalagem de 20 unidades, com o registo n.º 9195933, cujo titular da AIM é a sociedade BIOSAÚDE - Produtos Farmacêuticos, S. A.;
 
 Rinogan, cápsulas a 75 mg de fenilpropanolamina, cloridrato e 12 mg de clorofenamina, maleato, embalagem de 12 unidades, com o registo n.º 9874602, cujo titular da AIM é a sociedade PRODUFARMA, Lda.
 

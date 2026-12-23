@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Portaria n.º 698/2003 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 3, 5, 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, conjugado com a alínea b) do n.º 3 do artigo 10.º do [Decreto-Lei n.º 557/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/557-1999-655311), de 17 de Dezembro;
 
-Considerando que o licenciado Diamantino José Macareno Bilro exerceu ininterruptamente, desde 7 de Abril de 1994, o cargo de chefe da Divisão de Justiça Tributária da Direcção de Finanças de Setúbal, funções que cessou em 20 de Dezembro de 2001;
+Considerando que o licenciado [nome] exerceu ininterruptamente, desde 7 de Abril de 1994, o cargo de chefe da Divisão de Justiça Tributária da Direcção de Finanças de Setúbal, funções que cessou em 20 de Dezembro de 2001;
 
 Considerando que este funcionário, técnico de administração tributária principal do grupo de pessoal de administração tributária do quadro de pessoal da Direcção-Geral dos Impostos, reúne os requisitos gerais e especiais para acesso à categoria de técnico de administração tributária assessor principal da respectiva carreira:
 

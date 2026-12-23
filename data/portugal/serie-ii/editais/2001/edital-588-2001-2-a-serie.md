@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Edital n.º 588/2001 (2.ª série)
 
-Edital n.º 588/2001 (2.ª série). - Prazos aplicáveis ao concurso local de acesso - ano lectivo de 2001-2002 - cursos de Jazz e de Formação Musical. - Luís de Jesus Santos Soares, professor catedrático e presidente do Instituto Politécnico do Porto, faz saber que:
+Edital n.º 588/2001 (2.ª série). - Prazos aplicáveis ao concurso local de acesso - ano lectivo de 2001-2002 - cursos de Jazz e de Formação Musical. - [nome], professor catedrático e presidente do Instituto Politécnico do Porto, faz saber que:
 
 1 - Os prazos relativos ao concurso local de acesso à 1.ª inscrição nos cursos da Escola Superior de Música e das Artes do Espectáculo - cursos de Jazz e de Formação Musical - são os constantes do anexo I.
 

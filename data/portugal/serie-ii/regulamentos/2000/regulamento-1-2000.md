@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Norma regulamentar
 
 2 - A presente norma entra em vigor a 1 de Janeiro do ano 2000.
 
-15 de Dezembro de 1999. - O Conselho Directivo: Rui Leão Martinho - J. Santos Batista.
+15 de Dezembro de 1999. - O Conselho Directivo: [nome] - [nome].
 
 Apólice uniforme do seguro de acidentes de trabalho para trabalhadores independentes
 

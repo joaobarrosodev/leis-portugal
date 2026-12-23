@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1160012:por
 title: Deliberação n.º 1100/2008
 short_title: null
-summary: Autorização à passagem ao regime de trabalho em dedicação exclusiva com quarenta e duas horas semanais ao Dr. José
-  Maia Moreira
+summary: Autorização à passagem ao regime de trabalho em dedicação exclusiva com quarenta e duas horas semanais ao Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar do Médio Ave, E.P.E. de 17 de Dezembro de 2007, foi autorizada a passagem ao regime de trabalho em Dedicação Exclusiva com quarenta e duas horas semanais, ao seguinte médico:
 
-- Dr. José Maia Moreira - Assistente Hospitalar Graduado de Cirurgia Geral
+- Dr. [nome] - Assistente Hospitalar Graduado de Cirurgia Geral
 
 Com efeitos a partir de 01 de Janeiro de 2008.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Assim:
 
 Nos termos do disposto no n.º 1 do artigo 4.º do [Decreto-Lei n.º 382/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/382-1999-559021), de 22 de Setembro, na redacção dada pelo [Decreto-Lei n.º 226-A/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2007-340237), de 31 de Maio, manda o Governo, pelo Ministro do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional, o seguinte:
 
-1 - É aprovada a delimitação dos perímetros de protecção de três captações da empresa Águas do Mondego, S. A., designadas por furo n.º 1 (SL10), furo n.º 2 (SL13) e furo n.º 3 (SL14), todas na freguesia de Amor, concelho de Leiria, os quais captam água no denominado sistema aquífero Vieira de Leiria-Marinha Grande.
+1 - É aprovada a delimitação dos perímetros de protecção de três captações da empresa Águas do Mondego, S. A., designadas por furo n.º 1 (SL10), furo n.º 2 (SL13) e furo n.º 3 (SL14), todas na freguesia de Amor, concelho de Leiria, os quais captam água no denominado sistema aquífero [nome].
 
 2 - As zonas de protecção imediata respeitantes aos perímetros de protecção relativos ao furo n.º 1 (SL10), furo n.º 2 (SL13) e furo n.º 3 (SL14) correspondem às áreas da superfície do terreno em torno de cada uma das captações até ao limite das poligonais fechadas definidas pelos vértices cujas coordenadas são apresentadas e representadas no anexo à presente portaria, dela fazendo parte integrante.
 

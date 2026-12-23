@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:203746736:por
 title: Aviso (extrato) n.º 22307/2022
 short_title: null
-summary: Manutenção do contrato de trabalho da Doutora Maria do Céu Colaço dos Santos para o exercício de funções na Faculdade
-  de Direito da Universidade de Coimbra
+summary: Manutenção do contrato de trabalho da Doutora [nome] para o exercício de funções na Faculdade de Direito da Universidade
+  de Coimbra
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Aviso (extrato) n.º 22307/2022
 
-Por despacho exarado a 10/11/2022, pelo Magnífico Reitor da Universidade de Coimbra, Prof. Doutor Amílcar Celta Falcão Ramos Ferreira, proferido no uso de competência própria, foi autorizada, a partir de 01/04/2020, a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, da Doutora Maria do Céu Colaço dos Santos, como Professora Auxiliar, em regime dedicação exclusiva, do mapa de pessoal da Universidade de Coimbra, para o exercício de funções na Faculdade de Direito, nos termos do n.º 2 e do n.º 3 do artigo 7.º do [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto, e do n.º 1 do artigo 25.º do Estatuto da Carreira Docente Universitária. (Não carece de verificação do Tribunal de Contas.)
+Por despacho exarado a 10/11/2022, pelo Magnífico Reitor da Universidade de Coimbra, Prof. Doutor Amílcar Celta Falcão Ramos Ferreira, proferido no uso de competência própria, foi autorizada, a partir de 01/04/2020, a manutenção do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, da Doutora [nome], como Professora Auxiliar, em regime dedicação exclusiva, do mapa de pessoal da Universidade de Coimbra, para o exercício de funções na Faculdade de Direito, nos termos do n.º 2 e do n.º 3 do artigo 7.º do [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto, e do n.º 1 do artigo 25.º do Estatuto da Carreira Docente Universitária. (Não carece de verificação do Tribunal de Contas.)
 
 14/11/2022. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena da Silva Matos.
 

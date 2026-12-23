@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -270,75 +272,75 @@ Todos os candidatos são notificados, por correio eletrónico, com recibo de ent
 
 Ref.ª A - Enfermagem Comunitária:
 
-Presidente: Mário João Cunha Soares - Enfermeiro Gestor do mapa de pessoal do CHTMAD, Especialista em Enfermagem Comunitária;
+Presidente: [nome] - Enfermeiro Gestor do mapa de pessoal do CHTMAD, Especialista em Enfermagem Comunitária;
 
-1.º Vogal Efetivo: Aldina Tinhela Reis - Enfermeira Gestora do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Reabilitação (que substitui o/a presidente do júri nas suas faltas e impedimentos);
+1.º Vogal Efetivo: [nome] - Enfermeira Gestora do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Reabilitação (que substitui o/a presidente do júri nas suas faltas e impedimentos);
 
-2.º Vogal Efetivo: David de Lima Correia - Enfermeiro Gestor do mapa de pessoal do CHTMAD, Especialista em Enfermagem Comunitária;
+2.º Vogal Efetivo: [nome] - Enfermeiro Gestor do mapa de pessoal do CHTMAD, Especialista em Enfermagem Comunitária;
 
-1.º Vogal Suplente: Alda Conceição Rodrigues Claudino - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem Comunitária;
+1.º Vogal Suplente: [nome] - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem Comunitária;
 
-2.º Vogal Suplente: Rui Manuel Cunha Bento - Enfermeiro Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem Comunitária;
+2.º Vogal Suplente: [nome] - Enfermeiro Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem Comunitária;
 
 Ref.ª B - Enfermagem de Reabilitação:
 
-Presidente: Isabel Maria Ferreira Pinto Ermida - Enfermeira Gestora do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Reabilitação;
+Presidente: [nome] - Enfermeira Gestora do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Reabilitação;
 
-1.º Vogal Efetivo: José Manuel Lourenço Correia - Enfermeiro Gestor do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Reabilitação (que substitui o/a presidente do júri nas suas faltas e impedimentos);
+1.º Vogal Efetivo: [nome] - Enfermeiro Gestor do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Reabilitação (que substitui o/a presidente do júri nas suas faltas e impedimentos);
 
-2.º Vogal Efetivo: Ana Paula Cunha Rodrigues - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem Reabilitação;
+2.º Vogal Efetivo: [nome] - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem Reabilitação;
 
-1.º Vogal Suplente: Fátima Edviges de Carvalho Marques - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem Reabilitação;
+1.º Vogal Suplente: [nome] - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem Reabilitação;
 
-2.º Vogal Suplente: Paula Maria Carvalho Xavier - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem Reabilitação;
+2.º Vogal Suplente: [nome] - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem Reabilitação;
 
 Ref.ª C - Enfermagem de Saúde Infantil e Pediátrica:
 
-Presidente: Maria Fernanda Queiroga Pereira Silva - Enfermeira Gestora do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Infantil e Pediátrica;
+Presidente: [nome] - Enfermeira Gestora do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Infantil e Pediátrica;
 
-1.º Vogal Efetivo: Maria Adelaide Santos Rebelo Silva - Enfermeira Gestora do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Infantil e Pediátrica (que substitui o/a presidente do júri nas suas faltas e impedimentos);
+1.º Vogal Efetivo: [nome] - Enfermeira Gestora do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Infantil e Pediátrica (que substitui o/a presidente do júri nas suas faltas e impedimentos);
 
-2.º Vogal Efetivo: Maria Eduarda Paradinha Mourão - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Infantil e Pediátrica;
+2.º Vogal Efetivo: [nome] - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Infantil e Pediátrica;
 
-1.º Vogal Suplente: Sónia Maria Tunes Gomes Gonçalves - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Infantil e Pediátrica;
+1.º Vogal Suplente: [nome] - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Infantil e Pediátrica;
 
-2.º Vogal Suplente: Vera Mónica Ferraz Filipe - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Infantil e Pediátrica;
+2.º Vogal Suplente: [nome] - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Infantil e Pediátrica;
 
 Ref.ª D - Enfermagem de Saúde Materna e Obstetrícia:
 
-Presidente: Maria de Lurdes Marques Almeida - Enfermeira Gestora do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Materna e Obstetrícia;
+Presidente: [nome] - Enfermeira Gestora do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Materna e Obstetrícia;
 
-1.º Vogal Efetivo: Maria Joana Santos - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Materna e Obstetrícia (que substitui o/a presidente do júri nas suas faltas e impedimentos);
+1.º Vogal Efetivo: [nome] - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Materna e Obstetrícia (que substitui o/a presidente do júri nas suas faltas e impedimentos);
 
-2.º Vogal Efetivo: Maria Augusta Pereira Lopes - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Materna e Obstetrícia;
+2.º Vogal Efetivo: [nome] - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Materna e Obstetrícia;
 
-1.º Vogal Suplente: Sónia Adelaide Pinto Monteiro - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Materna e Obstetrícia;
+1.º Vogal Suplente: [nome] - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Materna e Obstetrícia;
 
-2.º Vogal Suplente: Alice Maria Sousa Araújo - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Materna e Obstetrícia;
+2.º Vogal Suplente: [nome] - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Materna e Obstetrícia;
 
 Ref.ª E - Enfermagem de Saúde Mental e Psiquiátrica:
 
-Presidente: Joaquim Eduardo da Rocha Fonseca Pinto - Enfermeiro Gestor do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Mental e Psiquiátrica;
+Presidente: [nome] - Enfermeiro Gestor do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Mental e Psiquiátrica;
 
-1.º Vogal Efetivo: Armando Moreira Soares Pereira - Enfermeiro Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Mental e Psiquiátrica (que substitui o/a presidente do júri nas suas faltas e impedimentos);
+1.º Vogal Efetivo: [nome] - Enfermeiro Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Mental e Psiquiátrica (que substitui o/a presidente do júri nas suas faltas e impedimentos);
 
-2.º Vogal Efetivo: Felicidade Cândida Pinto Fernandes - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Mental e Psiquiátrica;
+2.º Vogal Efetivo: [nome] - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Mental e Psiquiátrica;
 
-1.º Vogal Suplente: Laura Conceição Pinto de Freitas Azevedo - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Mental e Psiquiátrica;
+1.º Vogal Suplente: [nome] - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Mental e Psiquiátrica;
 
-2.º Vogal Suplente: Joaquim Feliciano Rodrigues Silva - Enfermeiro Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Mental e Psiquiátrica;
+2.º Vogal Suplente: [nome] - Enfermeiro Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Saúde Mental e Psiquiátrica;
 
 Ref.ª F - Enfermagem Médico-Cirúrgica:
 
-Presidente: José Eduardo Lima Martins - Enfermeiro Gestor do mapa de pessoal do CHTMAD, Especialista em Enfermagem Médico-Cirúrgica;
+Presidente: [nome] - Enfermeiro Gestor do mapa de pessoal do CHTMAD, Especialista em Enfermagem Médico-Cirúrgica;
 
-1.º Vogal Efetivo: Olga Maria Botelho Cardoso Ramos - Enfermeira Gestora do mapa de pessoal do CHTMAD, Especialista em Enfermagem Médico-Cirúrgica (que substitui o/a presidente do júri nas suas faltas e impedimentos);
+1.º Vogal Efetivo: [nome] - Enfermeira Gestora do mapa de pessoal do CHTMAD, Especialista em Enfermagem Médico-Cirúrgica (que substitui o/a presidente do júri nas suas faltas e impedimentos);
 
-2.º Vogal Efetivo: Maria Jandira Gonçalves Pereira Carneiro - Enfermeira Gestora do mapa de pessoal do CHTMAD, Especialista em Enfermagem Médico-Cirúrgica;
+2.º Vogal Efetivo: [nome] - Enfermeira Gestora do mapa de pessoal do CHTMAD, Especialista em Enfermagem Médico-Cirúrgica;
 
-1.º Vogal Suplente: Maria Teresa Magalhães - Enfermeira Gestora do mapa de pessoal do CHTMAD, Especialista em Enfermagem Médico-Cirúrgica;
+1.º Vogal Suplente: [nome] - Enfermeira Gestora do mapa de pessoal do CHTMAD, Especialista em Enfermagem Médico-Cirúrgica;
 
-2.º Vogal Suplente: Maria Rosa Miranda Figueiredo - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Médico-Cirúrgica;
+2.º Vogal Suplente: [nome] - Enfermeira Especialista do mapa de pessoal do CHTMAD, Especialista em Enfermagem de Médico-Cirúrgica;
 
 16 - A publicitação integral do presente procedimento concursal encontra-se disponível na Bolsa de Emprego Público, em www.bep.gov.pt e no sítio da internet do CHTMAD, em http://www.chtmad.min-saude.pt, na área "Profissional - Recursos Humanos - Recrutamento", nos termos do disposto no n.º 1 do art. 12.º da Portaria n.º 154/2020 de 23 de junho.
 

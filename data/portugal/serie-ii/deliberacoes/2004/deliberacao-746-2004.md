@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,12 +102,12 @@ validation:
 
 Deliberação n.º 746/2004. - Por deliberação de 7 de Maio de 2004 do conselho de administração deste Hospital:
 
-Ana Maria Costa Figueiredo Silveira, Ana Patrícia Ferreira, Sandra Cristina Fernandes de Passo e Sousa, Vânia de Fátima Ferreira Bação, Alexandra de Almeida Guerra Baptista Saraiva, Paulo Manuel Costa Galego, Joana Maria Barracha Pereira, Maria de Lurdes Correia Semedo, Ana Margarida Pinto Esteves Serafim, Joana Cristina Cunha Sequeira dos Santos, Vânia Lúcia Domingues Martins, Patrícia Carla Lobo de Aguiar, Cristina Maria Martinho Mata Lopes Simões, Paula Cristina Dias Vieira, Marlene da Fonseca Pereira Monteiro, Magda Brigite Gomes Santos, Cristina Maria Paz de Almeida, Ana Isabel Martins Nunes Afonso e Ana Paula Cavaca Prazeres - nomeados provisoriamente, precedendo concurso interno geral de ingresso, na categoria de enfermeiro de nível 1.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - nomeados provisoriamente, precedendo concurso interno geral de ingresso, na categoria de enfermeiro de nível 1.
 
-Elsa Maria da Cruz Palmeira e Rosendo Manuel Silva David - nomeados provisoriamente, precedendo concurso interno geral de ingresso, na categoria de enfermeiro graduado.
+[nome] - nomeados provisoriamente, precedendo concurso interno geral de ingresso, na categoria de enfermeiro graduado.
 
-Ana Susana Lima Teixeira e Ana Sofia Mota Chícaro Gonçalves - nomeadas definitivamente, precedendo concurso interno geral de ingresso, na categoria de enfermeiro de nível 1.
+[nome] - nomeadas definitivamente, precedendo concurso interno geral de ingresso, na categoria de enfermeiro de nível 1.
 
-Vera Maria dos Anjos Cardoso, José Joaquim Gomes Soares, Ana Paula de Oliveira Pereira, Paulo Jorge Pereira Gonçalves, Cristina Maria da Fonseca Teixeira Marques e Arminda Sofia Pinheiro Martins - nomeados definitivamente, precedendo concurso interno geral de ingresso, na categoria de enfermeiro graduado, da carreira de enfermagem, do quadro de pessoal do Hospital Garcia de Orta, S. A., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pelas Portarias n.os [674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, [988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e [1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro.
+[nome], [nome], [nome], [nome], [nome] - nomeados definitivamente, precedendo concurso interno geral de ingresso, na categoria de enfermeiro graduado, da carreira de enfermagem, do quadro de pessoal do Hospital Garcia de Orta, S. A., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pelas Portarias n.os [674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, [988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e [1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro.
 
 12 de Maio de 2004. - Pelo Conselho de Administração, Paulo Martins.

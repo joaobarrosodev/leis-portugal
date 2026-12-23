@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -266,7 +268,7 @@ d) Fornecer, se aplicável, um resumo ou descrição concisa de cada informaçã
 
 1 - Quando todos os dados relativos a informações específicas contidas em documentos individualmente identificados, remetidos à AMT, num ficheiro ou em outro suporte, forem confidenciais, o remetente deve fazer constar tal qualificação no nome do ficheiro através da seguinte designação: «CONF_NOME» ou de outro modo adequado ao suporte utilizado.
 
-2 - Caso apenas uma parte dos dados remetidos num ficheiro ou em outro suporte tenha cariz confidencial, deve ser enviada uma versão não confidencial dos elementos disponibilizados, em linha com o definido no artigo 14.º do presente regulamento, fazendo menção no nome do ficheiro com a designação «CONF_ NOME_PARC» ou de outro modo adequado ao suporte utilizado.
+2 - Caso apenas uma parte dos dados remetidos num ficheiro ou em outro suporte tenha cariz confidencial, deve ser enviada uma versão não confidencial dos elementos disponibilizados, em linha com o definido no artigo 14.º do presente regulamento, fazendo menção no nome do ficheiro com a designação «[nome]» ou de outro modo adequado ao suporte utilizado.
 
 ###### Artigo 11.º — Identificação fundamentada de confidencialidade
 

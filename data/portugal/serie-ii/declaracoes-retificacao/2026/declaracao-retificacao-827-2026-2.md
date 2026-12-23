@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Termo e avaliação final do período experimental dos especialistas de polícia científica colocados na UIC, GRA e UIF, oriundos do 6.º Curso de Formação de Especialistas de Polícia Científica
 
-Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 20074/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/20074-2026-1156689161), no Diário da República, 2.ª série, n.º 156, de 13 de agosto de 2026, retifica-se que, referente ao funcionário Bruno Filipe Rodrigues Lameirão, quanto à sua data de fim de período experimental, onde se lê «24/04/2026» deve ler-se «21/04/2026».
+Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 20074/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/20074-2026-1156689161), no Diário da República, 2.ª série, n.º 156, de 13 de agosto de 2026, retifica-se que, referente ao funcionário [nome], quanto à sua data de fim de período experimental, onde se lê «24/04/2026» deve ler-se «21/04/2026».
 
 13 de setembro de 2026. - A Diretora de Serviços de Gestão e Administração de Pessoal, Eugénia Simões Silva.
 

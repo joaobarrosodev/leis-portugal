@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,23 +96,23 @@ Assim, onde se lê:
 
 «Despacho de 02.03.2026:
 
-Adélia Armando Verde
+[nome]
 
-Ana Sofia da Costa Carrilho Gomes
+[nome]
 
-Ana Patricia Parreira Soares
+[nome]
 
-Ana Raquel Paulino Canelas»
+[nome]»
 
 deve ler-se:
 
 «Despacho de 02.03.2026:
 
-Adélia Armando Verde
+[nome]
 
-Ana Patricia Parreira Soares
+[nome]
 
-Ana Raquel Paulino Canelas»
+[nome]»
 
 6 de maio de 2026. - A Chefe da Divisão de Recursos Humanos, Joana Isabel Monteiro.
 

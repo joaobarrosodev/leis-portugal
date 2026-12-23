@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Torna público que, em cumprimento da deliberação tomada na reunião da Câmar
 
 A Assembleia Municipal deu também a sua aprovação ao citado Regulamento na sua sessão realizada em 30 de Abril de 2008.
 
-Os interessados deverão dirigir, por escrito, as suas sugestões ao Presidente da Câmara Municipal de Alcanena, Praça 8 de Maio, 2380-037 Alcanena, fax n.º 249 881 502, e-mail: geral@cm-alcanena.pt, no prazo de 30 dias úteis a contar da data da presente publicação.
+Os interessados deverão dirigir, por escrito, as suas sugestões ao Presidente da Câmara Municipal de Alcanena, Praça 8 de Maio, 2380-037 Alcanena, fax n.º [número], e-mail: geral@cm-alcanena.pt, no prazo de 30 dias úteis a contar da data da presente publicação.
 
 2 de Maio de 2008. - O Presidente da Câmara, Luís Manuel da Silva Azevedo.
 

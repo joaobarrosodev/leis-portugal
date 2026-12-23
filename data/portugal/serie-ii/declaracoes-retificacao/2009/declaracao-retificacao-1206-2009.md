@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 1206/2009
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 27728/2008 no Diário da República, 2.ª série n.º 210 de 29 de Outubro de 2008, referente à renovação da nomeação em comissão em serviço como Professor Titular, rectifica-se que, onde se lê "no uso das competências que lhe foram delegadas através do ponto n.º 1.2 do Despacho n.º 23189/06, publicado no Diário da República n.º 219 2.ª série, de 14 de Novembro", deve ler-se "no uso das competências que lhe foram delegadas através do Despacho n.º 23189/06, publicado no Diário da República n.º 219 2.ª série, de 14 de Novembro, renova a nomeação em Comissão de Serviço como Professor Titular, o docente do quadro de nomeação definitiva do Grupo 400 Mário Rui Simões Rodrigues, para o ano lectivo de 2008/2009, ao abrigo do ponto n.º 3 do artigo24 do [Decreto-Lei n.º 200/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2007-520607), de 22 de Maio".
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 27728/2008 no Diário da República, 2.ª série n.º 210 de 29 de Outubro de 2008, referente à renovação da nomeação em comissão em serviço como Professor Titular, rectifica-se que, onde se lê "no uso das competências que lhe foram delegadas através do ponto n.º 1.2 do Despacho n.º 23189/06, publicado no Diário da República n.º 219 2.ª série, de 14 de Novembro", deve ler-se "no uso das competências que lhe foram delegadas através do Despacho n.º 23189/06, publicado no Diário da República n.º 219 2.ª série, de 14 de Novembro, renova a nomeação em Comissão de Serviço como Professor Titular, o docente do quadro de nomeação definitiva do Grupo 400 [nome], para o ano lectivo de 2008/2009, ao abrigo do ponto n.º 3 do artigo24 do [Decreto-Lei n.º 200/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2007-520607), de 22 de Maio".
 
 29 de Abril de 2009. - O Presidente do Conselho Executivo, Luís António Godinho Nunes.
 

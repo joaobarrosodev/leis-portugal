@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,96 +102,96 @@ Alferes:
 
 Oficiais RHL:
 
-ASPOF RHL-OFI (133148-F) Rodolfo Francisco dos Santos - BA 11.
+[nome] ([número]) [nome] - BA 11.
 
-ASPOF RHL-OFI (133171-L) Filipa Alexandra Ferreira da Costa - CRM.
+[nome] ([número]) [nome] - CRM.
 
-ASPOF RHL-OFI (133189-C) Rita Soares de Sousa Branco - BA 4.
+[nome] ([número]) [nome] - BA 4.
 
-ASPOF RHL-OFI (133166-D) Maria de La Salete Faustino Timóteo - CRM.
+[nome] ([número]) [nome] - CRM.
 
-ASPOF RHL-OFI (133165-F) Vivian Anabela Pinto da Silva Hutchinson - CZAA.
+[nome] ([número]) [nome] - CZAA.
 
-ASPOF RHL-OFI (133169-J) Débora Alexandra de Matos Castro - CRM.
+[nome] ([número]) [nome] - CRM.
 
-ASPOF RHL-OFI (133170-B) Marina Xavier Martins - CRM.
+[nome] ([número]) [nome] - CRM.
 
-ASPOF RHL-OFI (13317-J) Carla Sofia Leão Nogueira - CRM.
+[nome] ([número]) [nome] - CRM.
 
-ASPOF RHL-OFI (133173-G) Sandra Cristina Bernardes Mendes - CRM.
+[nome] ([número]) [nome] - CRM.
 
-ASPOF RHL-OFI (133230-K) Daniela Filipa Alves dos Anjos Morato Lourenço - CRM.
+[nome] ([número]) [nome] - CRM.
 
-ASPOF RHL-OFI (133076-E) Ana Carolina da Costa Matos - CRM.
+[nome] ([número]) [nome] - CRM.
 
-ASPOF RHL-OFI (132843-D) Rita Pereira Rodrigues da Silva - CLAFA.
+[nome] ([número]) [nome] - CLAFA.
 
 Oficiais TABST:
 
-ASPOF TABST (133153-B) Sérgio Alexandre Vilela Campão - DMA.
+ASPOF TABST ([número]) [nome] - DMA.
 
-ASPOF TABST (133188-E) Isabel Maria Ramos Pires - DE.
+ASPOF TABST ([número]) [nome] - DE.
 
-ASPOF TABST (133180-K) Vanessa Inocência Vilela Duarte - BALUM.
+ASPOF TABST ([número]) [nome] - BALUM.
 
-ASPOF TABST (133150-H) Rogério Paulo Botas Tomás - BA 11.
+ASPOF TABST ([número]) [nome] - BA 11.
 
-ASPOF TABST (133181-H) Andreia Cecília Gonçalves Costa - DGMFA.
+ASPOF TABST ([número]) [nome] - DGMFA.
 
-ASPOF TABST (133146-K) Nélson Norte da Silva - CFMTFA.
+ASPOF TABST ([número]) [nome] - CFMTFA.
 
-ASPOF TABST (133151-F) João Alexandre Pastorinho Sanches - DGMFA.
+ASPOF TABST ([número]) [nome] - DGMFA.
 
-ASPOF TABST (133147-H) Sandra Maria Ferrão Marcos - CFMTFA.
+ASPOF TABST ([número]) [nome] - CFMTFA.
 
-ASPOF TABST (133149-D) Natália Jennifer Watts Soares - CFMTFA.
+ASPOF TABST ([número]) [nome] - CFMTFA.
 
-ASPOF TABST (133152-D) Ana Margarida da Silva Ruivo - MUSAR.
+ASPOF TABST ([número]) [nome] - MUSAR.
 
 Oficiais TMMA:
 
-ASPOF TMMA (133154-L) Pedro Martinho de Castro Monteiro Dias - BA 4.
+ASPOF TMMA ([número]) [nome] - BA 4.
 
 Oficiais TMMEL:
 
-ASPOF TMMEL (133145-A) Ricardo Godinho Soares Vieira - BA 4.
+ASPOF TMMEL ([número]) [nome] - BA 4.
 
 Oficiais TOCC:
 
-ASPOF TOCC (133157-E) Luís Filipe Torres Moreira - GAEMFA.
+ASPOF TOCC ([número]) [nome] - GAEMFA.
 
-ASPOF TOCC (133156-G) Irina Maria Melo Afonso - COFA.
+ASPOF TOCC ([número]) [nome] - COFA.
 
-ASPOF TOCC (133179-F) Filipe António Ribeiro Paiva - DGMFA
+ASPOF TOCC ([número]) [nome] - DGMFA
 
-ASPOF TOCC (133158-C) Mónica Sofia da Silva Mourão - COFA.
+ASPOF TOCC ([número]) [nome] - COFA.
 
 Oficiais TPAA:
 
-ASPOF TPAA (133138-J) Luís António Araújo Decq Mota - DA.
+ASPOF TPAA ([número]) [nome] - DA.
 
-ASPOF TPAA (133139-G) Vera Lúcia Caldeira Monteiro - CRM.
+ASPOF TPAA ([número]) [nome] - CRM.
 
-ASPOF TPAA (133142-G) Cristina Maria Sá Novais - BALUM.
+ASPOF TPAA ([número]) [nome] - BALUM.
 
-ASPOF TPAA (133141-J) Ana Rita Cardoso Silveira Lopes - ISFA.
+ASPOF TPAA ([número]) [nome] - ISFA.
 
-ASPOF TPAA (133143-E) Susana Sanches Tourais - BA 1.
+ASPOF TPAA ([número]) [nome] - BA 1.
 
 Oficiais PA:
 
-ASPOF PA-OFI (132421-H) Eduardo Filipe Areia da Silva Brás - CFMTFA.
+ASPOF PA-OFI ([número]) [nome] - CFMTFA.
 
-ASPOF PA-OFI (133182-F) Mauro Linares Mendes Fernandes - DGMFA.
+ASPOF PA-OFI ([número]) [nome] - DGMFA.
 
-ASPOF PA-OFI (133186-J) Bruno Luís Salvador Domingos - AFA.
+ASPOF PA-OFI ([número]) [nome] - AFA.
 
-ASPOF PA-OFI (133183-D) Vítor Manuel Ribeiro Ferreira - BA 4.
+ASPOF PA-OFI ([número]) [nome] - BA 4.
 
-ASPOF PA-OFI (133184-B) Belmiro Sebastião Pinto - BA 4.
+ASPOF PA-OFI ([número]) [nome] - BA 4.
 
 Contam a antiguidade e os efeitos administrativos desde 18 de Dezembro de 2005.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-28 de Dezembro de 2005. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, João Manuel Mendes de Oliveira, TGEN/PILAV.
+28 de Dezembro de 2005. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

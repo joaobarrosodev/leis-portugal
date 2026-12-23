@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 764/2010
 
-No aviso n.º 7174/2010, do Agrupamento de Escolas de Campo de Besteiros, publicado do Diário da República, 2.ª série, n.º 69, de 9 de Abril de 2010, relativo à homologação dos destacamentos por ausência da componente lectiva (DACL) para este Agrupamento de Escolas, nos termos do Decreto -[Lei n.º 51/2009](https://diariodarepublica.pt/dr/detalhe/lei/51-2009-493983), de 27 de Fevereiro, e da alínea a) do n.º 1 do artigo 64.º e do artigo 65.º do ECD, aprovado pelo Decreto -Lei n.º 139-A/90, rectifica-se que onde se lê «Maria Edite Silva do Carmo» deve ler-se «Edite Maria Silva do Carmo», onde se lê «Margarida Sofia Rodrigues» deve ler-se «Margarida Sofia Rodrigues Campos Morais» e onde se lê «Pedro Luís da Silva Peralta» deve ler-se «Pedro Luís da Silva Pereira».
+No aviso n.º 7174/2010, do Agrupamento de Escolas de Campo de Besteiros, publicado do Diário da República, 2.ª série, n.º 69, de 9 de Abril de 2010, relativo à homologação dos destacamentos por ausência da componente lectiva (DACL) para este Agrupamento de Escolas, nos termos do Decreto -[Lei n.º 51/2009](https://diariodarepublica.pt/dr/detalhe/lei/51-2009-493983), de 27 de Fevereiro, e da alínea a) do n.º 1 do artigo 64.º e do artigo 65.º do ECD, aprovado pelo Decreto -Lei n.º 139-A/90, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]», onde se lê «[nome]» deve ler-se «[nome]» e onde se lê «[nome]» deve ler-se «[nome]».
 
 14 de Abril de 2010. - O Director, Dinis Augusto Saraiva.
 

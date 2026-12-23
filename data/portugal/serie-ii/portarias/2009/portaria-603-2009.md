@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +93,15 @@ validation:
 
 Nos termos do disposto no n.º 4 do artigo 2.º da [Lei n.º 35/86](https://diariodarepublica.pt/dr/detalhe/lei/35-1986-220091), de 4 de Setembro, manda o Governo, pelo Ministro da Justiça, que sejam designados, além dos que actualmente se encontram em funções, os seguintes assessores técnicos do Tribunal Marítimo de Lisboa:
 
-Capitão-de-mar-e-guerra ECN Jorge Manuel Pereira da Silva Paulo.
+Capitão-de-mar-e-guerra ECN [nome].
 
-Capitão-de-fragata RES António Joaquim Ribeiro Ezequiel.
+Capitão-de-fragata RES [nome].
 
-Capitão-de-fragata Leonel Pereira Manteigas.
+Capitão-de-fragata [nome].
 
-Capitão-de-fragata Rui Miguel Marcelo Correio.
+Capitão-de-fragata [nome].
 
-Engenheiro Armando Pais Lourenço.
+Engenheiro [nome].
 
 2 de Junho de 2009. - Pelo Ministro da Justiça, José Manuel Vieira Conde Rodrigues, Secretário de Estado Adjunto e da Justiça.
 

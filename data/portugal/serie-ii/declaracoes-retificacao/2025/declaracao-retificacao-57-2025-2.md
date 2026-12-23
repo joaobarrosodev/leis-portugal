@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ No [Aviso n.º 28458/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/28458
 
 Onde se lê:
 
-«José Ricardo Brás de Oliveira, plasmada na Ata n.º 2 que remete para uma avaliação final de 18.75 valores.»
+«[nome], plasmada na Ata n.º 2 que remete para uma avaliação final de 18.75 valores.»
 
 deve ler-se:
 
-«Paulo Jorge Anjos Portilha, plasmada na Ata n.º 2 que remete para uma avaliação final de 18 valores.»
+«[nome], plasmada na Ata n.º 2 que remete para uma avaliação final de 18 valores.»
 
 7 de janeiro de 2025. - O Presidente da Câmara, Bruno Miguel de Moura Ferreira.
 

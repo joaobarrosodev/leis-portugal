@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 354/2022
 
-Retifica-se a [Deliberação (extrato) n.º 312/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/312-2022-180329613), publicada no Diário da República, 2.ª série, n.º 50, de 11 de março de 2022, onde se lê «Professor Associado Rui Lage Ferreira, IST/UL; Professora Associada Rita Maurício, FCT/UNL;» deve ler-se «Professor Associado Rui Miguel Lage Ferreira, IST/UL; Professora Associada Rita Maurício Rodrigues Rosa, FCT/UNL;».
+Retifica-se a [Deliberação (extrato) n.º 312/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/312-2022-180329613), publicada no Diário da República, 2.ª série, n.º 50, de 11 de março de 2022, onde se lê «Professor Associado [nome], IST/UL; Professora Associada [nome], FCT/UNL;» deve ler-se «Professor Associado [nome], IST/UL; Professora Associada [nome], FCT/UNL;».
 
 11 de abril de 2022. - A Diretora de Serviços de Recursos Humanos e Logística, Ana Paula Seixas Morais.
 

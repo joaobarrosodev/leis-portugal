@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Nos termos dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, no uso das competências que me foram delegadas e subdelegadas pelas Deliberações do Conselho Diretivo da Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.) n.º 01/CD/2024 e n.º 02/CD/2024, em reunião do dia 31 de janeiro de 2024, procedo à subdelegação de competências, nos seguintes termos:
 
-1 - Na Diretora do Departamento de Gestão e Administração Geral (DAG), Sara dos Santos Magalhães:
+1 - Na Diretora do Departamento de Gestão e Administração Geral (DAG), [nome]:
 
 a) Em matéria de gestão interna de recursos humanos:
 
@@ -128,9 +130,9 @@ d) Dirigir os processos integrados nas competências do DAG, assinando a corresp
 
 e) Analisar e propor a aplicação de medidas tendentes a promover a inovação, a modernização e a qualidade, no âmbito da ACSS, com vista à reorganização e à simplificação de procedimentos e dos respetivos métodos de trabalho, sem prejuízo das atribuições cometidas por lei a outros serviços.
 
-2 - Nos Técnicos Superiores André Filipe Jangão Frescata Vilhena e Alexandra Lirnic as competências para a prática dos atos descritos na alínea f) do n.º 1 da Deliberação do CD n.º 01/CD/2024.
+2 - Nos Técnicos Superiores [nome] as competências para a prática dos atos descritos na alínea f) do n.º 1 da Deliberação do CD n.º 01/CD/2024.
 
-3 - Na Diretora do DAG, Sara dos Santos Magalhães, e na Técnica Superior Alexandra Lirnic as competências para a prática dos atos descritos na alínea i) do n.º 1 da Deliberação do CD n.º 01/CD/2024.
+3 - Na Diretora do DAG, [nome], e na Técnica Superior [nome] as competências para a prática dos atos descritos na alínea i) do n.º 1 da Deliberação do CD n.º 01/CD/2024.
 
 4 - A Diretora do DAG remete, mensalmente, um relatório com os atos praticados ao abrigo das subalíneas i) e ii) da aliena b) do n.º 1 da presente subdelegação.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,13 +122,13 @@ d) Lista discriminada da documentação que acompanha o requerimento.
 
 8 - Constituição do júri - o júri tem a seguinte constituição:
 
-Presidente - Professor-adjunto António Baltazar Mortal.
+Presidente - Professor-adjunto [nome].
 
 Vogais efectivos:
 
-Professora-adjunta Cidália Maria Nunes Viegas Carrusca.
+Professora-adjunta [nome].
 
-Professor-adjunto Leonel da Silva Malveiro.
+Professor-adjunto [nome].
 
 O presidente do júri será substituído, nas suas faltas e impedimentos, pelo 1.º vogal efectivo.
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 # Portaria n.º 740-CT/2012
 
-A Casa do Seixal e a Capela da Madre de Deus, sitas na Rua do Voluntário Guilherme Gomes Fernandes, Aveiro, freguesia de Vera Cruz, concelho e distrito de Aveiro, encontram-se classificadas como imóvel de interesse público pelo [Decreto n.º 67/97](https://diariodarepublica.pt/dr/detalhe/decreto/67-1997-321683), de 31 de dezembro.
+A Casa do Seixal e a [nome], sitas na Rua do Voluntário Guilherme Gomes Fernandes, Aveiro, freguesia de Vera Cruz, concelho e distrito de Aveiro, encontram-se classificadas como imóvel de interesse público pelo [Decreto n.º 67/97](https://diariodarepublica.pt/dr/detalhe/decreto/67-1997-321683), de 31 de dezembro.
 
 O presente diploma define uma zona especial de proteção que teve em consideração a malha urbana da envolvente próxima, bem como a existência de edifícios com interesse patrimonial.
 

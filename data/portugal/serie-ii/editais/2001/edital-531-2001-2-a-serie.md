@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -188,17 +190,17 @@ ER=experiências relevantes.
 
 13 - O júri do concurso tem a seguinte constituição:
 
-Presidente - Maria José Teixeira, professora-adjunta da Escola Superior de Enfermagem de Leiria.
+Presidente - [nome], professora-adjunta da Escola Superior de Enfermagem de Leiria.
 
 Vogais efectivos:
 
-1.º Maria Eduarda Mendonça Martins de Lucena Mendonça, professora-adjunta da Escola Superior de Enfermagem de Leiria.
+1.º [nome], professora-adjunta da Escola Superior de Enfermagem de Leiria.
 
-2.º Maria Manuela Teixeira de Castro Gil, professora-adjunta da Escola Superior de Enfermagem de Leiria.
+2.º [nome], professora-adjunta da Escola Superior de Enfermagem de Leiria.
 
 Vogal suplente:
 
-Helena da Conceição Borges Pereira Catarino, professora-adjunta da Escola Superior de Enfermagem de Leiria.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Leiria.
 
 14 - No caso de impedimento o presidente do júri será substituído pelo 1.º vogal efectivo.
 

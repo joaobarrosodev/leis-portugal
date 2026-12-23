@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -180,7 +182,7 @@ g) Os responsáveis pelos serviços municipais de proteção civil e pelas corpo
 
 h) Representantes das entidades com atividade no setor de apoio social, cultural e desportivo;
 
-i) Um representante do Agrupamento de Escolas Gomes Monteiro;
+i) Um representante do Agrupamento de Escolas [nome];
 
 j) Um representante dos setores económicos com maior representatividade;
 

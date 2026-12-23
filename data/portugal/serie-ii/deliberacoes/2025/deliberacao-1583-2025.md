@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Mobilidade interna intercategorias
 
-Para os devidos efeitos se torna público que, de acordo com o previsto no artigo 92.º e seguintes do anexo I da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, que aprovou a Lei Geral de Trabalho em Funções Públicas, e na sequência da aprovação em reunião de executivo do passado dia 04 de dezembro de 2025, que o assistente operacional Armando Luís Ramos Marques, titular de contrato de trabalho em funções públicas por tempo indeterminado, do mapa de pessoal desta autarquia, passe a exercer as funções/competências correspondentes a encarregado operacional, através de mobilidade interna intercategorias, com efeitos a 01 de janeiro de 2026.
+Para os devidos efeitos se torna público que, de acordo com o previsto no artigo 92.º e seguintes do anexo I da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, que aprovou a Lei Geral de Trabalho em Funções Públicas, e na sequência da aprovação em reunião de executivo do passado dia 04 de dezembro de 2025, que o assistente operacional [nome], titular de contrato de trabalho em funções públicas por tempo indeterminado, do mapa de pessoal desta autarquia, passe a exercer as funções/competências correspondentes a encarregado operacional, através de mobilidade interna intercategorias, com efeitos a 01 de janeiro de 2026.
 
 O trabalhador será remunerado pela 1.ª posição remuneratória, nível 8, da categoria de encarregado operacional, da carreira de assistente operacional.
 

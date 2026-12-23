@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 490/2022
 
-Foi publicado, no Diário da República, 2.ª série, n.º 16, de 24 de janeiro de 2022, com inexatidão o [Aviso n.º 1518/2022](https://diariodarepublica.pt/dr/detalhe/aviso/1518-2022-178080747), da consolidação da mobilidade na carreira técnica superior da trabalhadora Tânia Margarida Fonseca Pinto, pelo que se retifica que onde se lê:
+Foi publicado, no Diário da República, 2.ª série, n.º 16, de 24 de janeiro de 2022, com inexatidão o [Aviso n.º 1518/2022](https://diariodarepublica.pt/dr/detalhe/aviso/1518-2022-178080747), da consolidação da mobilidade na carreira técnica superior da trabalhadora [nome], pelo que se retifica que onde se lê:
 
 «[...] com vencimento correspondente à 1.ª posição do nível remuneratório 11, da tabela remuneratória única.»
 

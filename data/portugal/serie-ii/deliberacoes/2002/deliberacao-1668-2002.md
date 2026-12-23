@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Deliberação n.º 1668/2002
 
-Deliberação n.º 1668/2002. - A firma IREX - Promoção e Comercialização de Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Furosemida Irex, solução injectável, 100 mg/10 ml, concedida em 18 de Julho de 1977, consubstanciada na autorização com o registo n.º 9462028.
+Deliberação n.º 1668/2002. - A firma IREX - Promoção e Comercialização de Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento [nome], solução injectável, 100 mg/10 ml, concedida em 18 de Julho de 1977, consubstanciada na autorização com o registo n.º 9462028.
 
-A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Furosemida Irex, solução injectável, 100 mg/10 ml, na apresentação de ampola de uma unidade.
+A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento [nome], solução injectável, 100 mg/10 ml, na apresentação de ampola de uma unidade.
 
-Assim, a pedido da sociedade IREX - Promoção e Comercialização de Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Furosemida Irex, solução injectável, 100 mg/10 ml, consubstanciada no registo n.º 9462028, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade IREX - Promoção e Comercialização de Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome], solução injectável, 100 mg/10 ml, consubstanciada no registo n.º 9462028, e anular os respectivos registos no INFARMED.
 
 Mais delibera o conselho de administração do INFARMED, nos termos do artigo 16.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, que a presente revogação seja publicada no Diário da República, 2.ª série.
 

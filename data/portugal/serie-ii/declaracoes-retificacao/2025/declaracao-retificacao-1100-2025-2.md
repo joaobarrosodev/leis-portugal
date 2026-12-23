@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +95,11 @@ Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 207, 
 
 Onde se lê:
 
-«Isaura Maria Farinha Sobral» e «Ana Marta Falua Branco, Sílvia Maria Fernandes da Silva, Cláudia Soares Guerra, e Vera Portugal dos Santos Pereira Gomes, admitidas a 1 de março de 2025»
+«[nome]» e «[nome], [nome], [nome], e [nome], admitidas a 1 de março de 2025»
 
 deve ler-se:
 
-«Isaura Maria Faria Sobral» e «Ana Marta Falua Branco, Sílvia Maria Fernandes da Silva, Cláudia Soares Guerra, e Vera Portugal dos Santos Pereira Gomes, admitidas a 15 de março de 2025»
+«[nome]» e «[nome], [nome], [nome], e [nome], admitidas a 15 de março de 2025»
 
 25 de novembro de 2025. - A Coordenadora do Núcleo de Gestão de Pessoas, Carla Rocha.
 

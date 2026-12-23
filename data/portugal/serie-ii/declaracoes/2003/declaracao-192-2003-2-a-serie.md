@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 192/2003 (2.ª série)
 
-Declaração n.º 192/2003 (2.ª série). - Por ter sido publicado com inexactidão o despacho n.º 9317/2003 (2.ª série), publicado no Diário da República, 2.ª série, n.º 110, de 13 de Maio de 2003, a p. 7198, referente à nomeação de Maria do Carmo Boavida Gonçalves Rodrigues Carrajola Lopes, para exercer funções no processo especial de organização do arquivo e da documentação do Gabinete do Secretário de Estado Adjunto do Ministro da Ciência e do Ensino Superior, dá-se o mesmo por anulado.
+Declaração n.º 192/2003 (2.ª série). - Por ter sido publicado com inexactidão o despacho n.º 9317/2003 (2.ª série), publicado no Diário da República, 2.ª série, n.º 110, de 13 de Maio de 2003, a p. 7198, referente à nomeação de [nome], para exercer funções no processo especial de organização do arquivo e da documentação do Gabinete do Secretário de Estado Adjunto do Ministro da Ciência e do Ensino Superior, dá-se o mesmo por anulado.
 
 13 de Maio de 2003. - O Secretário-Geral, António Raul Capaz Coelho.

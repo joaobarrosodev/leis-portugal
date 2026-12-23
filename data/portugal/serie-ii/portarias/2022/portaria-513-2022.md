@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ A atribuição do Estandarte Nacional faz-se por portaria da Ministra da Defesa 
 
 Em 2018, a Marinha aprontou uma Força de Fuzileiros no âmbito das Forças Nacionais Destacadas (FND). Concomitantemente, os seus Destacamentos de Mergulhadores Sapadores têm sido reiteradamente empenhados desde 2014 no quadro das FND, quer em unidades navais em missões nacionais, como em forças navais ou operações da North Atlantic Treaty Organization (NATO), além de outras missões e teatros de operações.
 
-Também o Exército, desde maio de 1993, aprontou FND para teatros de operações, as quais tiveram à sua guarda o Estandarte Nacional. Contudo, dessas unidades aprontadas apenas foi formalizada a atribuição de Estandarte Nacional a três: Agrupamento ALFA/ Stabilisation Force (Agr ALFA/SFOR), através da [Portaria n.º 29/2000](https://diariodarepublica.pt/dr/detalhe/portaria/29-2000-1409238), de 21 de dezembro; Agr CHARLIE/ Kosovo Force (Agr CHARLIE/ KFOR), através da [Portaria n.º 28/2000](https://diariodarepublica.pt/dr/detalhe/portaria/28-2000-1409237), de 21 de dezembro, e Agr DELTA/KFOR, através da [Portaria n.º 988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-803633), de 30 de junho.
+Também o Exército, desde maio de 1993, aprontou FND para teatros de operações, as quais tiveram à sua guarda o Estandarte Nacional. Contudo, dessas unidades aprontadas apenas foi formalizada a atribuição de Estandarte Nacional a três: Agrupamento ALFA/ Stabilisation Force (Agr ALFA/SFOR), através da [Portaria n.º 29/2000](https://diariodarepublica.pt/dr/detalhe/portaria/29-2000-1409238), de 21 de dezembro; [nome]/ Kosovo Force ([nome]/ KFOR), através da [Portaria n.º 28/2000](https://diariodarepublica.pt/dr/detalhe/portaria/28-2000-1409237), de 21 de dezembro, e Agr DELTA/KFOR, através da [Portaria n.º 988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-803633), de 30 de junho.
 
 A Força Aérea tem participado com FND, em diversos teatros de operações no estrangeiro, no cumprimento de missões militares internacionais necessárias para assegurar os compromissos internacionais do Estado de âmbito militar, incluindo missões humanitárias e de paz assumidas pelas organizações internacionais de que Portugal faz parte. Essas Forças, constituídas para fins operacionais, tiverem à sua guarda o Estandarte Nacional durante a respetiva participação nas missões militares.
 
@@ -222,7 +224,7 @@ vi) Agrupamento Conjunto ALFA, de 31 janeiro de 2000 a 29 de julho de 2000;
 
 vii) 2.º BIMec, de 29 de julho de 2000 a 28 de janeiro de 2001;
 
-viii) Agr ECHO, de 28 de janeiro de 2001 a 29 de julho de 2001;
+viii) [nome], de 28 de janeiro de 2001 a 29 de julho de 2001;
 
 ix) 1.º Batalhão de Infantaria Paraquedista (BIPara), de 29 de julho de 2001 a 29 de janeiro de 2002;
 
@@ -236,7 +238,7 @@ xiii) Agr GOLF, de 30 de julho de 2003 a 24 de janeiro de 2004;
 
 xiv) 3.º BIPara, de 24 de janeiro de 2004 a 23 de julho de 2004;
 
-c) No âmbito da European Force Althea (EUFOR ALTHEA):
+c) No âmbito da European Force Althea ([nome]):
 
 i) 2.º BIMec, de 23 de julho de 2004 a 12 de janeiro de 2005;
 
@@ -266,7 +268,7 @@ g) 2.º BI, de 22 de setembro de 2007 a 19 de março de 2008;
 
 h) 1.º BIPara, de 19 de março de 2008 a 25 de setembro de 2008;
 
-i) Agr MIKE, de 25 de setembro de 2008 a 24 de março de 2009;
+i) [nome], de 25 de setembro de 2008 a 24 de março de 2009;
 
 j) 1.º BI, de 24 de março de 2009 a 26 de setembro de 2009;
 
@@ -460,9 +462,9 @@ f) Destacamento Aéreo de F-16MLU, na Missão Assurance Measures - Ehanced Air P
 
 18 - No âmbito da União Europeia:
 
-a) Destacamento Aéreo de P-3C CUP+, na Operação EUNAVFOR MED SOPHIA, de 30 de agosto a 1 de outubro de 2018;
+a) Destacamento Aéreo de P-3C CUP+, na Operação [nome], de 30 de agosto a 1 de outubro de 2018;
 
-b) Destacamento Aéreo de P-3C CUP+, na Operação EUNAVFOR MED SOPHIA, de 30 de julho a 28 de agosto de 2019.
+b) Destacamento Aéreo de P-3C CUP+, na Operação [nome], de 30 de julho a 28 de agosto de 2019.
 
 ###### Artigo 2.º — Entrada em vigor
 

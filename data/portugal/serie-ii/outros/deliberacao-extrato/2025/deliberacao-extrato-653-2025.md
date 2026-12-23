@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,7 +127,7 @@ Considerando a cessação de funções do vogal do Conselho Diretivo do Institut
 
 Assim, delibera o conselho diretivo do IRN, I. P., proceder à distribuição das responsabilidades e à delegação de competências, sem prejuízo das competências especificamente delegadas em cada um, nos termos dos números seguintes e ao abrigo do disposto nos artigos 44.º a 47.º do Código do Procedimento Administrativo, conjugado com o artigo 21.º n.º 1 alínea a) da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na redação dada pelo [Decreto-Lei n.º 61/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2022-201414019), de 23 de setembro e com o n.º 4 do artigo 5.º do [Decreto-Lei n.º 148/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2012-179775), de 12 de julho, sem prejuízo da faculdade de avocação:
 
-1 - No presidente do conselho diretivo, mestre Jorge Filipe Santos Rodrigues da Ponte, e sem prejuízo das competências reservadas ao conselho diretivo, são especificamente delegadas no próprio:
+1 - No presidente do conselho diretivo, mestre [nome], e sem prejuízo das competências reservadas ao conselho diretivo, são especificamente delegadas no próprio:
 
 1.1 - É delegada a prática dos atos e a gestão das matérias atribuídas às seguintes unidades orgânicas do IRN:
 
@@ -197,7 +199,7 @@ t) Autorizar a realização de despesa até ao limite de 30.000 euros.
 
 u) Aprovar as atas minuta das reuniões do Conselho Diretivo.
 
-2 - Na vice-presidente do conselho diretivo, Licenciada Cristina Maria Rosa Mesquita Fernandes, e sem prejuízo das competências reservadas ao conselho diretivo, são especificamente delegadas na própria:
+2 - Na vice-presidente do conselho diretivo, Licenciada [nome], e sem prejuízo das competências reservadas ao conselho diretivo, são especificamente delegadas na própria:
 
 2.1 - É delegada a prática dos atos e a gestão das matérias atribuídas às seguintes unidades orgânicas do IRN:
 

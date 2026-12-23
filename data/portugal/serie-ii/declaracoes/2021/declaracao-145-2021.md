@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:172737920:por
 title: Declaração n.º 145/2021
 short_title: null
-summary: Eleição do juiz desembargador José Manuel Igreja Martins Matos para presidente do Tribunal da Relação do Porto
+summary: Eleição do juiz desembargador [nome] para presidente do Tribunal da Relação do Porto
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Declaração n.º 145/2021
 
-Eleição do Juiz Desembargador José Manuel Igreja Martins Matos para Presidente do Tribunal da Relação do Porto
+Eleição do Juiz Desembargador [nome] para Presidente do Tribunal da Relação do Porto
 
-Por eleição realizada no dia 29 de setembro de 2021, foi o Juiz Desembargador José Manuel Igreja Martins Matos eleito Presidente do Tribunal da Relação do Porto, nos termos do artigo 75.º da [Lei n.º 62/2013](https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514), de 26 de agosto (Lei de Organização do Sistema Judiciário).
+Por eleição realizada no dia 29 de setembro de 2021, foi o Juiz Desembargador [nome] eleito Presidente do Tribunal da Relação do Porto, nos termos do artigo 75.º da [Lei n.º 62/2013](https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514), de 26 de agosto (Lei de Organização do Sistema Judiciário).
 
 30 de setembro de 2021. - A Secretária de Tribunal Superior, Maria Filomena Alves Leal.
 

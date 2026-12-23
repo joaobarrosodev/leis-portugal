@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ validation:
 
 No [Aviso n.º 6902/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/6902-2024-857832334), publicado no Diário da República, 2.ª série, n.º 63, de 28 de março de 2024, por ter saído com inexatidão, retifica-se que onde se lê:
 
-"[…] foi autorizada a cessação da comissão de serviço de Alexandra Cerveira Pinto Sousa Lima, ao abrigo do disposto na alínea b) do n.º 1 do artigo 25.º do Estatuto do Pessoal Dirigente dos serviços e órgãos da administração central, local e regional do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, adaptado à administração local aplicável ao pessoal dirigente das autarquias locais pelos artigos 2.º e 18.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, no cargo de Diretora Municipal de Cultura e Património, com efeitos a 21 de fevereiro de 2024."
+"[…] foi autorizada a cessação da comissão de serviço de [nome], ao abrigo do disposto na alínea b) do n.º 1 do artigo 25.º do Estatuto do Pessoal Dirigente dos serviços e órgãos da administração central, local e regional do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, adaptado à administração local aplicável ao pessoal dirigente das autarquias locais pelos artigos 2.º e 18.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, no cargo de Diretora Municipal de Cultura e Património, com efeitos a 21 de fevereiro de 2024."
 
 deve ler-se:
 
-"[…] foi cessada a comissão de serviço de Alexandra Cerveira Pinto Sousa Lima, ao abrigo do disposto na alínea b) do n.º 1 do artigo 25.º do Estatuto do Pessoal Dirigente dos serviços e órgãos da administração central, local e regional do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, adaptado à administração local pelos artigos 2.º e 18.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, no cargo de diretora do Departamento Municipal de Gestão do Património Cultural, com efeitos a 21 de fevereiro de 2024."
+"[…] foi cessada a comissão de serviço de [nome], ao abrigo do disposto na alínea b) do n.º 1 do artigo 25.º do Estatuto do Pessoal Dirigente dos serviços e órgãos da administração central, local e regional do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, adaptado à administração local pelos artigos 2.º e 18.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, no cargo de diretora do Departamento Municipal de Gestão do Património Cultural, com efeitos a 21 de fevereiro de 2024."
 
 28 de março de 2024. - A Diretora Municipal de Gestão de Pessoas e Organização, Salomé Ferreira.
 

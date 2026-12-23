@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3285558:por
 title: Portaria n.º 605/2011
 short_title: null
-summary: Concessão da medalha da defesa nacional de 2.ª classe ao major Hugo Miguel Moutinho Fernandes
+summary: Concessão da medalha da defesa nacional de 2.ª classe ao major [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 605/2011
 
-Louvo o major de infantaria NIM 22934493, Hugo Miguel Moutinho Fernandes, pela forma altamente competente, de grande lealdade e permanente prontidão, evidenciadas no período em que exerceu as exigentes funções de ajudante-de-campo do Ministro da Defesa Nacional.
+Louvo o major de infantaria NIM [número], [nome], pela forma altamente competente, de grande lealdade e permanente prontidão, evidenciadas no período em que exerceu as exigentes funções de ajudante-de-campo do Ministro da Defesa Nacional.
 
-Oficial dotado de excelentes qualidades humanas, militares e profissionais, o major Hugo Fernandes executou as suas funções de forma muito diligente, consubstanciando a preparação e o apoio muito eficientes às múltiplas deslocações, participação em cerimónias e demais actividades oficiais, com excelentes resultados, superando os imprevistos com serenidade, dedicação e discrição.
+Oficial dotado de excelentes qualidades humanas, militares e profissionais, o major [nome] executou as suas funções de forma muito diligente, consubstanciando a preparação e o apoio muito eficientes às múltiplas deslocações, participação em cerimónias e demais actividades oficiais, com excelentes resultados, superando os imprevistos com serenidade, dedicação e discrição.
 
-O major Hugo Fernandes executou as suas funções de forma metódica e cuidada, com grande sentido das responsabilidades, consubstanciando a preparação e o apoio muito eficientes às múltiplas deslocações, participação em cerimónias e demais actividades oficiais do Ministro da Defesa Nacional.
+O major [nome] executou as suas funções de forma metódica e cuidada, com grande sentido das responsabilidades, consubstanciando a preparação e o apoio muito eficientes às múltiplas deslocações, participação em cerimónias e demais actividades oficiais do Ministro da Defesa Nacional.
 
-Atento quanto precede, louvo o major Hugo Fernandes pela elevada competência técnica, extraordinário desempenho e relevantes qualidades pessoais e profissionais evidenciadas na forma como exerceu as funções de ajudante-de-campo do Ministro da Defesa Nacional, que contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional, deixando antever que o Exército muito de si terá a esperar.
+Atento quanto precede, louvo o major [nome] pela elevada competência técnica, extraordinário desempenho e relevantes qualidades pessoais e profissionais evidenciadas na forma como exerceu as funções de ajudante-de-campo do Ministro da Defesa Nacional, que contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional, deixando antever que o Exército muito de si terá a esperar.
 
-Assim, pela competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea b) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 2.ª classe ao major Hugo Miguel Moutinho Fernandes.
+Assim, pela competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea b) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 2.ª classe ao major [nome].
 
 16 de Junho de 2011. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

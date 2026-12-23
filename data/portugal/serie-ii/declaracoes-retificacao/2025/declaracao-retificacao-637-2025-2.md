@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -302,19 +304,19 @@ Presidente: Reitor da Universidade de Lisboa
 
 Membros:
 
-Doutora Maria Joana Dantas Vaz Pais, Professora Catedrática, Instituto Superior de Economia e Gestão da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática, Instituto Superior de Economia e Gestão da Universidade de Lisboa;
 
-Doutora Maria Leonor Freire Costa, Professora Catedrática, Instituto Superior de Economia e Gestão da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática, Instituto Superior de Economia e Gestão da Universidade de Lisboa;
 
-Doutor Paulo Trigo Cortez Pereira, Professor Catedrático, Instituto Superior de Economia e Gestão da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático, Instituto Superior de Economia e Gestão da Universidade de Lisboa;
 
-Doutora Susana Maria Fernandes Peralta Perelman, Professora Associada com Agregação, NOVA SBE - Schol of Business and Economics da Universidade Nova de Lisboa;
+Doutora [nome], Professora Associada com Agregação, NOVA SBE - Schol of Business and Economics da Universidade Nova de Lisboa;
 
-Doutor Pedro Manuel Rodrigues da Silva Madeira e Góis, Professor Associado com Agregação, Faculdade de Economia da Universidade de Coimbra;
+Doutor [nome], Professor Associado com Agregação, Faculdade de Economia da Universidade de Coimbra;
 
-Doutor Hermes Augusto Tadeu Moreira da Costa, Professor Catedrático, Faculdade de Economia da Universidade de Coimbra;
+Doutor [nome], Professor Catedrático, Faculdade de Economia da Universidade de Coimbra;
 
-Doutora Maria Helena Chaves Carreiras, Professora Catedrática, Escola de Sociologia e Políticas públicas do ISCTE - Instituto Universitário de Lisboa.»
+Doutora [nome], Professora Catedrática, Escola de Sociologia e Políticas públicas do ISCTE - Instituto Universitário de Lisboa.»
 
 4 de julho de 2025. - O Presidente, Prof. Doutor João Luís Correia Duque.
 

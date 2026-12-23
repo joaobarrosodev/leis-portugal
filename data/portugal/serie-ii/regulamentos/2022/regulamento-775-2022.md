@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -221,7 +223,7 @@ f) Execução (implementação e monitorização).
 
 4 - As propostas são entregues
 
-a) Via eletrónica, para o endereço orcamentoparticipativo@bombarralvalecovo.pt, até às 23h59 da data limite do prazo de entrega de propostas;
+a) Via eletrónica, para o endereço [número], até às 23h59 da data limite do prazo de entrega de propostas;
 
 b) Presencialmente na sede ou na delegação da UFBVC, durante o horário de funcionamento das mesmas, até à data limite do prazo de entrega de propostas;
 
@@ -291,7 +293,7 @@ i) Contrariem ou sejam incompatíveis com planos e projetos da Junta de Freguesi
 
 3 - Da lista provisória de propostas admitidas e excluídas cabe reclamação, no prazo de 10 dias úteis a contar da data da sua divulgação.
 
-4 - A reclamação dos resultados deve ser efetuada e entregue pessoalmente na sede ou delegação da UFBVC ou por correio eletrónico para orcamentoparticipativo@bombarralvalecovo.pt.
+4 - A reclamação dos resultados deve ser efetuada e entregue pessoalmente na sede ou delegação da UFBVC ou por correio eletrónico para [número].
 
 5 - Cabe à Comissão de Acompanhamento analisar as reclamações e emitir um parecer sobre as mesmas, num período máximo de 10 dias úteis, após o término do período de reclamação, assim como notificar os reclamantes da decisão final.
 

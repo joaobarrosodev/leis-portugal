@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1442821:por
 title: Deliberação n.º 1984/2008
 short_title: null
-summary: Delegação de poderes do conselho directivo do Instituto de Segurança Social, I. P., na vice-presidente Maria Luísa
-  Torres de Eckenroth Guimarães Severiano Teixeira
+summary: Delegação de poderes do conselho directivo do Instituto de Segurança Social, I. P., na vice-presidente [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +106,7 @@ Efectivamente, tendo transitado para a esfera da responsabilidade do ISS, IP as 
 
 Ficaram, assim, alterados os pressupostos em que assentou a anterior afectação das áreas de intervenção deste organismo pelos membros do conselho directivo. Daí a necessidade de se proceder à sua redistribuição, facto que veio a suceder pela deliberação n.º 8/2007, de 16 de Agosto, do conselho directivo, amplamente divulgada pela Intranet deste organismo.
 
-1 - Nestes termos, ao abrigo do preceituado no artigo 35.º, n.º 1 do CPA e do artigo 5.º, n.º 4 da orgânica do ISS, I. P., aprovada pelo [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 29 de Maio, o Conselho Directivo delibera delegar na sua Vice-Presidente, licenciada Maria Luísa Torres de Eckenroth Guimarães Severiano Teixeira, com a faculdade de subdelegação, os poderes necessários para:
+1 - Nestes termos, ao abrigo do preceituado no artigo 35.º, n.º 1 do CPA e do artigo 5.º, n.º 4 da orgânica do ISS, I. P., aprovada pelo [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 29 de Maio, o Conselho Directivo delibera delegar na sua Vice-Presidente, licenciada [nome], com a faculdade de subdelegação, os poderes necessários para:
 
 1.1 - Apresentar queixas criminais em nome e no interesse do ISS, I.P., relativamente a factos ocorridos nas suas áreas de intervenção;
 

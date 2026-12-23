@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 3174/2005 - AP. - Por deliberação de 5 de Agosto de 2005 do conselho de administração da Administração Regional de Saúde do Centro, foi autorizada a celebração de contrato de trabalho a termo certo dos seguintes profissionais:
 
-Liliana Inês Silva Carvalho, enfermeira do nível 1 - autorizada a celebração de contrato de trabalho a termo certo, por um período de três meses, com início em 23 de Agosto de 2005, para o Centro de Saúde de Fernão de Magalhães.
+[nome], enfermeira do nível 1 - autorizada a celebração de contrato de trabalho a termo certo, por um período de três meses, com início em 23 de Agosto de 2005, para o Centro de Saúde de Fernão de Magalhães.
 
-Lúcia Catarina Marques Ramalho, enfermeira do nível 1 - autorizada a celebração de contrato de trabalho a termo certo, por um período de três meses, com início em 24 de Agosto de 2005, para o Centro de Saúde de Penacova.
+[nome], enfermeira do nível 1 - autorizada a celebração de contrato de trabalho a termo certo, por um período de três meses, com início em 24 de Agosto de 2005, para o Centro de Saúde de Penacova.
 
-Graça Maria Pinto Saraiva Nascimento, assistente administrativa - autorizada a celebração de contrato de trabalho a termo certo, por um período de três meses, com início em 24 de Agosto de 2005, para o Centro de Saúde da Figueira da Foz.
+[nome], assistente administrativa - autorizada a celebração de contrato de trabalho a termo certo, por um período de três meses, com início em 24 de Agosto de 2005, para o Centro de Saúde da Figueira da Foz.
 
-Liliana Maria Serrano Costa, assistente administrativa - autorizada a celebração de contrato de trabalho a termo certo, por um período de três meses, com início em 24 de Agosto de 2005, para o Centro de Saúde da Figueira da Foz.
+[nome], assistente administrativa - autorizada a celebração de contrato de trabalho a termo certo, por um período de três meses, com início em 24 de Agosto de 2005, para o Centro de Saúde da Figueira da Foz.
 
 (Isento de fiscalização do Tribunal de Contas.)
 

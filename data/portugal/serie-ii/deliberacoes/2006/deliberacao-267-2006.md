@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ validation:
 
 Deliberação n.º 267/2006. - Delegação de competências. - Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e do preceituado no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e no uso da faculdade conferida pelos despachos do Secretário de Estado da Saúde n.os 16 789/2005 (2.ª série), de 15 de Julho, publicado no Diário da República, 2.ª série, n.º 148, de 3 de Agosto de 2005, e da Secretária de Estado Adjunta e da Saúde n.º 21 437/2005 (2.ª série), de 14 de Setembro, publicado no Diário da República, 2.ª série, n.º 196, de 12 de Outubro de 2005, o conselho de administração do Hospital do Espírito Santo - Évora delega nos seus membros as seguintes responsabilidades e competências:
 
-1 - No presidente do conselho de administração, Prof. Doutor António Manuel Soares Serrano:
+1 - No presidente do conselho de administração, Prof. [nome]:
 
 1.1 - A responsabilidade pelas áreas de gestão de materiais, comunicação e marketing e gabinete do utente;
 
@@ -142,7 +144,7 @@ Deliberação n.º 267/2006. - Delegação de competências. - Ao abrigo do disp
 
 1.14 - Autorizar a venda de medicamentos que não se encontrem disponíveis nas farmácias exteriores de venda ao público;
 
-2 - No administrador executivo, Dr. Francisco Martins Guerreiro:
+2 - No administrador executivo, Dr. [nome]:
 
 2.1 - A responsabilidade pelas áreas do planeamento e controlo de gestão, serviços financeiros, serviço de pessoal, departamento de formação e serviço de saúde higiene e segurança no trabalho;
 
@@ -218,9 +220,9 @@ Deliberação n.º 267/2006. - Delegação de competências. - Ao abrigo do disp
 
 2.37 - Autorizar a realização de estágios profissionais, com recurso a financiamento do IEFP e os correspondentes encargos para o Hospital;
 
-2.38 - Executar os actos da competência do administrador executivo, engenheiro Vítor Rui Gomes Fialho, na ausência deste;
+2.38 - Executar os actos da competência do administrador executivo, engenheiro [nome], na ausência deste;
 
-3 - No administrador executivo, engenheiro Vítor Rui Gomes Fialho:
+3 - No administrador executivo, engenheiro [nome]:
 
 3.1 - A responsabilidade pelas áreas dos serviços de admissão de doentes, sistemas e tecnologias de informação, instalações e equipamentos, serviços gerais e hoteleiros, segurança e tratamento de resíduos;
 
@@ -246,9 +248,9 @@ Deliberação n.º 267/2006. - Delegação de competências. - Ao abrigo do disp
 
 3.12 - Autoriza os planos de férias alterações, bem como gozo de férias em acumulação;
 
-3.13 - Executar todos os actos da competência do administrador executivo, Dr. Francisco Martins Guerreiro, na ausência deste;
+3.13 - Executar todos os actos da competência do administrador executivo, Dr. [nome], na ausência deste;
 
-4 - No director clínico, Manuel Gonçalves Carvalho, as seguintes responsabilidades na área do pessoal médico e da prestação de cuidados, sem prejuízo das competência próprias que lhe estão atribuídas no artigo 12.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto:
+4 - No director clínico, [nome], as seguintes responsabilidades na área do pessoal médico e da prestação de cuidados, sem prejuízo das competência próprias que lhe estão atribuídas no artigo 12.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto:
 
 4.1 - Dar parecer para a admissão e mobilidade externa de pessoal;
 
@@ -276,7 +278,7 @@ Deliberação n.º 267/2006. - Delegação de competências. - Ao abrigo do disp
 
 4.13 - Autorizar o gozo e acumulação de férias, bem como aprovar o respectivo plano anual, ao pessoal da carreira médica;
 
-5 - No enfermeiro-director, José Manuel Lúcio Chora, as seguintes responsabilidades na área do pessoal de enfermagem e da prestação de cuidados, sem prejuízo das competência próprias que lhe estão atribuídas no artigo 13.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto;
+5 - No enfermeiro-director, [nome], as seguintes responsabilidades na área do pessoal de enfermagem e da prestação de cuidados, sem prejuízo das competência próprias que lhe estão atribuídas no artigo 13.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto;
 
 5.1 - Dar parecer para a admissão e mobilidade externa de pessoal;
 
@@ -302,4 +304,4 @@ Deliberação n.º 267/2006. - Delegação de competências. - Ao abrigo do disp
 
 8 - A presente delegação produz efeitos a partir de 24 de Outubro de 2005, ficando por este meio ratificados todos os actos que no âmbito dos poderes agora delegados tenham sido praticados pelos referidos elementos do conselho de administração.
 
-1 de Fevereiro de 2006. - O Conselho de Administração: António Serrano, presidente - Francisco Guerreiro, vogal executivo - Vítor Fialho, vogal executivo - Manuel Carvalho, director clínico - José Chora, enfermeiro-director.
+1 de Fevereiro de 2006. - O Conselho de Administração: António Serrano, presidente - Francisco Guerreiro, vogal executivo - Vítor Fialho, vogal executivo - [nome], director clínico - [nome], enfermeiro-director.

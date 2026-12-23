@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -371,7 +373,7 @@ Legalidade, adequada inscrição orçamental, adequada classificação orçament
 
 Desta forma, é assegurado o relato por parte das entidades sobre as suas atividades orçamentais e financeiras e a produção de demonstrações orçamentais e financeiras e atualizada a Estimativa de Execução das AP em Contas Nacionais | Artigo 64.º da LEO
 
-5) A realização de alterações orçamentais segundo os limites de competências estabelecidos pela LEO e Lei do OE e DLEO, assegurando a sua publicitação. | Artigos 59.º a 61.º da LEO
+5) A realização de alterações orçamentais segundo os limites de competências estabelecidos pela [nome], assegurando a sua publicitação. | Artigos 59.º a 61.º da LEO
 
 6) Elementos que devem ser publicados ou fornecidos à ARep e TdC para efeitos de transparência e controlo.
 

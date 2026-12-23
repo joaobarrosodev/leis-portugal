@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ validation:
 
 # Deliberação n.º 1198/2000
 
-Deliberação n.º 1198/2000. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 24 de Agosto de 2000 (acta n.º 24/CA/2000), analisada a proposta DSFIF/180, de 18 de Agosto de 2000, da comissão de avaliação de transferências de farmácias, relativa ao pedido de transferência da Farmácia Rosa Viegas, sita na Rua de São Vicente, 31, em Lisboa, formulado em 6 de Dezembro de 1999, e ouvida a ARS e as câmaras municipais competentes, deliberou autorizar a sua transferência, conforme proposto, para a Rua de Armando Guerreiro, 2, Urbanização de Santa Marta do Pinhal, Corroios, concelho do Seixal, distrito de Setúbal, nos termos do proposto nos n.os 1.º a 6.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro.
+Deliberação n.º 1198/2000. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 24 de Agosto de 2000 (acta n.º 24/CA/2000), analisada a proposta DSFIF/180, de 18 de Agosto de 2000, da comissão de avaliação de transferências de farmácias, relativa ao pedido de transferência da Farmácia [nome], sita na Rua de São Vicente, 31, em Lisboa, formulado em 6 de Dezembro de 1999, e ouvida a ARS e as câmaras municipais competentes, deliberou autorizar a sua transferência, conforme proposto, para a Rua [morada], Urbanização de Santa Marta do Pinhal, Corroios, concelho do Seixal, distrito de Setúbal, nos termos do proposto nos n.os 1.º a 6.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro.
 
-O pedido de transferência foi considerado prioritário relativamente aos pedidos formulados pelas Farmácias Délio e Romana para a mesma área, nos termos da alínea a) do n.º 5 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, aplicável por força do n.º 5.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro, por virtude daquela farmácia distar 9529 m do local actual ao pretendido, enquanto estas distam, respectivamente, 11 412 m e 12 519 m dos locais actuais aos locais pretendidos.
+O pedido de transferência foi considerado prioritário relativamente aos pedidos formulados pelas Farmácias [nome] para a mesma área, nos termos da alínea a) do n.º 5 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, aplicável por força do n.º 5.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro, por virtude daquela farmácia distar 9529 m do local actual ao pretendido, enquanto estas distam, respectivamente, 11 412 m e 12 519 m dos locais actuais aos locais pretendidos.
 
 20 de Setembro de 2000. - Pelo Conselho de Administração, o Vogal, Carlos Laranjeira Henriques.

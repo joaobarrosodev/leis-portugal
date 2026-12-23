@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,25 +94,25 @@ Por ter saído com inexatidão o [Aviso n.º 17790/2024/2](https://diariodarepub
 
 Onde se lê:
 
-"Presidente ― Eng.º Manuel Augusto Dias Andrade, Diretor de Departamento.
+"Presidente ― Eng.º [nome], Diretor de Departamento.
 
-Vogal Efetivo - Eng.º José Maria Canaveira Manso Ivo Portela - Secretário Executivo da Associação de Municípios do Planalto Beirão que substituirá o Presidente do Júri nas suas faltas e impedimentos.
+Vogal Efetivo - Eng.º [nome] - Secretário Executivo da Associação de Municípios do Planalto Beirão que substituirá o Presidente do Júri nas suas faltas e impedimentos.
 
-Vogal Efetivo - Regina Maria Lopes Rodrigues - Técnica Superior.
+Vogal Efetivo - [nome] - Técnica Superior.
 
-Vogal Suplente - Ernesto Manuel Matos Pereira - Diretor de Departamento.
+Vogal Suplente - [nome] - Diretor de Departamento.
 
-Vogal Suplente - Eunice Margarida Madeira Cruz Pereira - Técnico Superior."
+Vogal Suplente - [nome] - Técnico Superior."
 
 deve ler-se:
 
-"Presidente - Manuel Augusto Dias Andrade.
+"Presidente - [nome].
 
-Vogal Efetivo - Raquel Maria Seabra Nunes - Diretor de Departamento que substituirá o Presidente do Júri nas suas faltas e impedimentos.
+Vogal Efetivo - [nome] - Diretor de Departamento que substituirá o Presidente do Júri nas suas faltas e impedimentos.
 
-Vogal Efetivo - António Manuel Ribeiro - Chefe de Divisão da Câmara Municipal de Carregal do Sal.
+Vogal Efetivo - [nome] - Chefe de Divisão da Câmara Municipal de Carregal do Sal.
 
-Vogais Suplentes - Márcio Rafael Rodrigues Santos e Regina Maria Lopes Rodrigues - Técnicos Superiores."
+Vogais Suplentes - [nome] - Técnicos Superiores."
 
 10 de outubro de 2024. - O Vereador, João Carlos Figueiredo Antunes.
 

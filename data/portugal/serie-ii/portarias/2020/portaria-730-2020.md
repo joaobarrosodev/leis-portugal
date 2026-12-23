@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ validation:
 
 # Portaria n.º 730/2020
 
-O Instituto de Oftalmologia Dr. Gama Pinto foi autorizado a proceder à contratação de packs para facoemulsificação com colocação de equipamentos, pelos anos de 2020, 2021 e 2022, mediante a [Portaria n.º 333/2020](https://diariodarepublica.pt/dr/detalhe/portaria/333-2020-131058355), publicada no Diário da República, 2.ª série, n.º 44, de 3 de abril de 2020.
+O Instituto de Oftalmologia Dr. [nome] foi autorizado a proceder à contratação de packs para facoemulsificação com colocação de equipamentos, pelos anos de 2020, 2021 e 2022, mediante a [Portaria n.º 333/2020](https://diariodarepublica.pt/dr/detalhe/portaria/333-2020-131058355), publicada no Diário da República, 2.ª série, n.º 44, de 3 de abril de 2020.
 
 Por motivos relacionados com a necessidade de reprogramação da atividade cirúrgica programada e com a suspensão da atividade cirúrgica adicional decorrentes do estado pandémico que vivemos, não foi possível dar cumprimento à execução financeira do encargo no escalonamento inicialmente previsto, tornando-se necessário proceder ao seu reescalonamento de forma a adaptá-lo à execução prevista para o contrato.
 

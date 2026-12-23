@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 48/2000 - AP. - Por deliberação de 18 de Novembro de 1999 do conselho de administração:
 
-Dr.ª Anabela Cristina Amorim Fonseca Barroso Carvalho e Dr. Manuel Jorge Martins Leão, assistente de medicina interna do quadro de pessoal deste Hospital, a exercerem funções em regime de exclusividade, 35 horas semanais - autorizada a passagem ao regime de exclusividade, 42 horas semanais, a partir da data da publicação da deliberação em Diário da República.
+Dr.ª [nome]. [nome], assistente de medicina interna do quadro de pessoal deste Hospital, a exercerem funções em regime de exclusividade, 35 horas semanais - autorizada a passagem ao regime de exclusividade, 42 horas semanais, a partir da data da publicação da deliberação em Diário da República.
 
-Dr. José Alberto Martins de Faria, chefe de serviço de obstetrícia do quadro de pessoal deste Hospital, a exercer funções em regime de tempo completo, 35 horas semanais - autorizada a passagem ao regime de exclusividade, 42 horas semanais, a partir da data da publicação da deliberação em Diário da República.
+Dr. [nome], chefe de serviço de obstetrícia do quadro de pessoal deste Hospital, a exercer funções em regime de tempo completo, 35 horas semanais - autorizada a passagem ao regime de exclusividade, 42 horas semanais, a partir da data da publicação da deliberação em Diário da República.
 
 29 de Novembro de 1999. - O Administrador Hospitalar, Américo Fernando Sereno Afonso.

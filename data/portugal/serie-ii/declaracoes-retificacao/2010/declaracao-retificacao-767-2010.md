@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 767/2010
 
-Por ter saído com inexactidão a publicação do edital n.º 345/2010, publicado no Diário da República, 2.ª série, n.º 72, de 14 de Abril de 2010, referente à delegação da presidência do júri do concurso de provas públicas para provimento de uma vaga de professor-adjunto do mapa de pessoal da Escola Superior de Tecnologia da Saúde do Porto, para a área científica de Farmácia, rectifica-se que onde se lê «Agostinho Luís da Silva Cunha» deve ler-se «Agostinho Luís da Silva Cruz».
+Por ter saído com inexactidão a publicação do edital n.º 345/2010, publicado no Diário da República, 2.ª série, n.º 72, de 14 de Abril de 2010, referente à delegação da presidência do júri do concurso de provas públicas para provimento de uma vaga de professor-adjunto do mapa de pessoal da Escola Superior de Tecnologia da Saúde do Porto, para a área científica de Farmácia, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 14 de Abril de 2010. - A Presidente, Rosário Gambôa.
 

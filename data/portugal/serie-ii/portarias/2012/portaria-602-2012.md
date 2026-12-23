@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1422240:por
 title: Portaria n.º 602/2012
 short_title: null
-summary: Nomeação do capitão-de-mar-e-guerra António Luís dos Santos Madeira, em substituição do coronel INF Agostinho Reinaldo
-  Teixeira Paiva da Cunha
+summary: Nomeação do capitão-de-mar-e-guerra [nome], em substituição do coronel INF [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -76,8 +77,8 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:70386173:por
-  label: Exonerado António Luís dos Santos Madeira, do cargo para o qual foi nomeado pela presente Portaria, pelo(a) Portaria
-    n.º 724/2015 - Diário da República n.º 189/2015, Série II de 2015-09-28
+  label: Exonerado [nome], do cargo para o qual foi nomeado pela presente Portaria, pelo(a) Portaria n.º 724/2015 - Diário
+    da República n.º 189/2015, Série II de 2015-09-28
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/portaria/724-2015-70386173
   date: '2015-09-28'
 - type: cites
@@ -104,7 +105,7 @@ validation:
 
 # Portaria n.º 602/2012
 
-Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, nomear o capitão-de-mar-e-guerra (24981) António Luís dos Santos Madeira, para o cargo «DFC ACF 0050 - Faculty Adviser (Curriculum Planning)», no Colégio de Defesa NATO, em Roma, República Italiana, em substituição do coronel de infantaria (00842881) Agostinho Reinaldo Teixeira Paiva da Cunha, que fica exonerado do referido cargo pela presente portaria na data em que o militar agora nomeado assuma funções.
+Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, nomear o capitão-de-mar-e-guerra ([número]) [nome], para o cargo «DFC ACF 0050 - Faculty Adviser (Curriculum Planning)», no Colégio de Defesa NATO, em Roma, República Italiana, em substituição do coronel de infantaria ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o militar agora nomeado assuma funções.
 
 Nos termos do artigo 6.º, n.º 1, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

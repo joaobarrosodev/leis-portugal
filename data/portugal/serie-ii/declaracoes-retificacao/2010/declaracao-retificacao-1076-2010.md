@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1076/2010
 
-Por ter saído com inexactidão o despacho (extracto) n.º 9066/2010, publicado no Diário da República, 2.ª série, n.º 102, de 26 de Maio de 2010, a p. 29140, solicita-se que onde se lê «que o Professor Doutor Eduardo Augusto Alves Vera-Cruz» deve ler-se «que o Prof. Doutor Eduardo Augusto Alves Vera-Cruz Pinto».
+Por ter saído com inexactidão o despacho (extracto) n.º 9066/2010, publicado no Diário da República, 2.ª série, n.º 102, de 26 de Maio de 2010, a p. [número], solicita-se que onde se lê «que o Professor Doutor [nome]» deve ler-se «que o Prof. [nome]».
 
 26 de Maio de 2010. - O Secretário, Luís Waldyr Menezes Barbosa Vicente.
 

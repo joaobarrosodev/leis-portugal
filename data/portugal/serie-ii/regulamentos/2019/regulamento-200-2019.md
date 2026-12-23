@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,11 +114,11 @@ Regulamento do Curso de Mestrado em Biotecnologia para a Sustentabilidade
 
 (Acreditação A3ES NCE/15/00010)
 
-A Universidade Nova de Lisboa (NOVA), através do Instituto de Tecnologia Química e Biológica António Xavier (ITQB NOVA), ao abrigo dos Estatutos da NOVA, em cumprimento do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, alterado e republicado em anexo ao [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, confere o grau de Mestre. Promovida a consulta pública, conforme previsto no artigo 101.º do Código do Procedimento Administrativo, e homologado por Despacho pelo Senhor Reitor da Universidade Nova de Lisboa a 18 de janeiro de 2019, publicam-se as normas regulamentares do curso de mestrado em Biotecnologia para a Sustentabilidade deste Instituto.
+A Universidade Nova de Lisboa (NOVA), através do Instituto de Tecnologia Química e Biológica [nome] (ITQB NOVA), ao abrigo dos Estatutos da NOVA, em cumprimento do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, alterado e republicado em anexo ao [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, confere o grau de Mestre. Promovida a consulta pública, conforme previsto no artigo 101.º do Código do Procedimento Administrativo, e homologado por Despacho pelo Senhor Reitor da Universidade Nova de Lisboa a 18 de janeiro de 2019, publicam-se as normas regulamentares do curso de mestrado em Biotecnologia para a Sustentabilidade deste Instituto.
 
 Preâmbulo
 
-1 - O presente regulamento respeita à organização, funcionamento e atribuições dos órgãos de gestão de estudos conducentes ao grau de mestre do ciclo de estudos intitulado Biotecnologia para a Sustentabilidade do Instituto de Tecnologia Química e Biológica António Xavier da Universidade Nova de Lisboa (doravante designado por ITQB NOVA).
+1 - O presente regulamento respeita à organização, funcionamento e atribuições dos órgãos de gestão de estudos conducentes ao grau de mestre do ciclo de estudos intitulado Biotecnologia para a Sustentabilidade do Instituto de Tecnologia Química e Biológica [nome] (doravante designado por ITQB NOVA).
 
 2 - O regulamento decorre das normas sobre os graus académicos e diplomas do ensino superior introduzidas pelo [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação dada pelo [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, que o alterou e republicou.
 

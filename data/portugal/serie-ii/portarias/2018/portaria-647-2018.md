@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -139,7 +141,7 @@ Nestes termos, manda o Governo pelo Secretário de Estado do Orçamento, nos ter
 
 ###### Artigo 1.º
 
-É autorizada a Secretaria-Geral da Administração Interna, a assumir os encargos relativos à reabilitação do Posto Territorial da Guarda Nacional Republicana de Lagos, em edifício denominado «Edifício Multifunções do Chinicato» sito na EN 125, Chinicato, 8600-306 Lagos, descrito na Conservatória do Registo Predial de Lagos sob o n.º 4594, da União de Freguesias de Lagos (São Sebastião e Santa Maria) e inscrito na respetiva matriz predial urbana sob o artigo n.º 7495, até ao montante máximo de (euro) 400.000,00, ao qual acresce IVA à taxa legal em vigor.
+É autorizada a Secretaria-Geral da Administração Interna, a assumir os encargos relativos à reabilitação do Posto Territorial da Guarda Nacional Republicana de Lagos, em edifício denominado «Edifício Multifunções do Chinicato» sito na EN 125, Chinicato, 8600-306 Lagos, descrito na Conservatória do Registo Predial de Lagos sob o n.º [número], da União de Freguesias de Lagos (São Sebastião e Santa Maria) e inscrito na respetiva matriz predial urbana sob o artigo n.º [número], até ao montante máximo de (euro) 400.000,00, ao qual acresce IVA à taxa legal em vigor.
 
 ###### Artigo 2.º
 

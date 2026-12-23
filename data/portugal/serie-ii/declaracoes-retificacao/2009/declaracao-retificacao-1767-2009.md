@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1767/2009
 
-No [Despacho n.º 16308/2009](https://diariodarepublica.pt/dr/detalhe/despacho/16308-2009-865817), publicado no Diário da República n.º 136, 2.ª série, de 16 de Julho de 2009, onde se lê "José António do Carmo Dias, com categoria de Professor Titular", dever-se-á ler "José António do Carmo Dias, com categoria de Professor".
+No [Despacho n.º 16308/2009](https://diariodarepublica.pt/dr/detalhe/despacho/16308-2009-865817), publicado no Diário da República n.º 136, 2.ª série, de 16 de Julho de 2009, onde se lê "[nome], com categoria de Professor Titular", dever-se-á ler "[nome], com categoria de Professor".
 
 16 de Julho de 2009. - A Directora, Maria Filomena Carvalho dos Santos da Fonseca.
 

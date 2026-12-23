@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -205,7 +207,7 @@ a) 3,33 % do valor nocional do CFD quando o par de divisas subjacente é compost
 
 b) 5 % do valor nocional do CFD quando o índice subjacente, o par de divisas ou o produto é:
 
-i) Qualquer um dos seguintes índices de ações: Financial Times Stock Exchange 100 (FTSE 100); Cotation Assistée en Continu 40 (CAC 40); Deutsche Bourse AG German Stock Index 30 (DAX30); Dow Jones Industrial Average (DJIA); Standard & Poors 500 (S&P 500); NASDAQ Composite Index (NASDAQ), NASDAQ 100 Index (NASDAQ 100); Nikkei Index (Nikkei 225); Standard & Poors/Australian Securities Exchange 200 (ASX 200); EURO STOXX 50 Index (EURO STOXX 50);
+i) Qualquer um dos seguintes índices de ações: Financial Times Stock Exchange 100 (FTSE 100); [nome] en Continu 40 (CAC 40); [nome] 30 (DAX30); [nome] (DJIA); Standard & Poors 500 (S&P 500); NASDAQ Composite Index (NASDAQ), NASDAQ 100 Index (NASDAQ 100); Nikkei Index (Nikkei 225); Standard & Poors/Australian Securities Exchange 200 (ASX 200); EURO STOXX 50 Index (EURO STOXX 50);
 
 ii) Um par de divisas composto por, pelo menos, uma divisa não mencionada na alínea a) acima; ou
 

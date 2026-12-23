@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração de rectificação n.º 780/2009
 
-Para os devidos efeitos se rectifica o [Despacho n.º 4198/2009](https://diariodarepublica.pt/dr/detalhe/despacho/4198-2009-3184109), inserido no Diário da República, 2.ª série, n.º 23 de 3 de Fevereiro de 2009, a página 4900, coluna 2.ª, pelo que onde se lê "Eberhard Axel Wilhem" deve ler-se "Eberhard Axel Wilhelm."
+Para os devidos efeitos se rectifica o [Despacho n.º 4198/2009](https://diariodarepublica.pt/dr/detalhe/despacho/4198-2009-3184109), inserido no Diário da República, 2.ª série, n.º 23 de 3 de Fevereiro de 2009, a página 4900, coluna 2.ª, pelo que onde se lê "[nome]" deve ler-se "[nome]."
 
 17 de Fevereiro de 2009. - O Director, Francisco Guerra Tavares.

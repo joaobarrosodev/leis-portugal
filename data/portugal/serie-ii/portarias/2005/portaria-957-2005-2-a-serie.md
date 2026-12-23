@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 957/2005 (2.ª série)
 
-Portaria n.º 957/2005 (2.ª série). - Condecoro o tenente-coronel de infantaria NIM 05125486, Rogério Gonçalves da Costa Pereira, com a medalha de prata de serviço distintos, nos termos da alínea a) do artigo 16.º, do n.º 1 do artigo 34.º e do n.º 2 do artigo 38.º do Regulamento da Medalha Militar, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro.
+Portaria n.º 957/2005 (2.ª série). - Condecoro o tenente-coronel de infantaria NIM [número], [nome], com a medalha de prata de serviço distintos, nos termos da alínea a) do artigo 16.º, do n.º 1 do artigo 34.º e do n.º 2 do artigo 38.º do Regulamento da Medalha Militar, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro.
 
 31 de Agosto de 2005. - O Ministro da Defesa Nacional, Luís Filipe Marques Amado.

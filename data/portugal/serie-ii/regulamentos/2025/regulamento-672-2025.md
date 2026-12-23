@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -291,7 +293,7 @@ b) Melhor média dos últimos três anos para alunos que ingressem no ensino sup
 
 c) Melhor média do último ano para os alunos em frequência do ensino superior;
 
-d) O candidato pertencer aos quadros efetivos da corporação da Associação Humanitária dos Bombeiros Voluntários de Mira.
+d) O candidato pertencer aos quadros efetivos da corporação da Associação Humanitária dos Bombeiros Voluntários [nome].
 
 ### CAPÍTULO IV — PROCESSO DE CANDIDATURA
 
@@ -317,7 +319,7 @@ d) Atestado da Junta de Freguesia da área de residência que ateste a residênc
 
 e) Na situação em que as pessoas que, não vivendo habitualmente em comunhão de mesa e habitação, vivem com o próprio em comunhão de rendimentos, nomeadamente pessoas emigradas e pais divorciados, devem ser apresentados respetivamente comprovativo de rendimentos auferidos no estrangeiro e documento oficial de regulação das responsabilidades parentais em que esteja inscrita a prestação de alimentos;
 
-f) Ficha ENES passada pelo estabelecimento de ensino secundário que o candidato frequentou, onde conste a média de candidatura ao ensino superior, no caso de primeira candidatura;
+f) [nome] passada pelo estabelecimento de ensino secundário que o candidato frequentou, onde conste a média de candidatura ao ensino superior, no caso de primeira candidatura;
 
 g) Certificado de matrícula no ensino superior, do ano letivo a que se refere o pedido da Bolsa de Estudo, com especificação do curso e ano curricular em que está matriculado;
 
@@ -333,7 +335,7 @@ l) Em caso de desemprego, a situação deverá ser comprovada com declaração d
 
 m) Fotocópia do recibo de renda de habitação própria permanente do agregado familiar ou comprovativo bancário do valor mensal de empréstimo para aquisição de habitação própria permanente e/ou habitação para estudante deslocado;
 
-n) Na situação prevista na alínea d) do artigo 11.º, deverão os candidatos apresentar atestado que comprove o seu vínculo de Bombeira(o) à Associação Humanitária dos Bombeiros Voluntários de Mira;
+n) Na situação prevista na alínea d) do artigo 11.º, deverão os candidatos apresentar atestado que comprove o seu vínculo de Bombeira(o) à Associação Humanitária dos Bombeiros Voluntários [nome];
 
 o) Na situação prevista no n.º 3 do artigo 6.º, deverão os candidatos apresentar Atestado Médico de Incapacidade Multiúsos que comprove a deficiência ou incapacidade igual ou superior a 65 %.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 749/2005 - AP. - Por deliberação do conselho de administração deste Hospital de 29 de Dezembro de 2004:
 
-Dr.ª Beatriz Maria Palma Aleixo Cabrita, assistente graduada de ginecologia/obstetrícia do quadro deste Hospital - autorizada a nomeação em comissão de serviço, como directora do serviço de ginecologia/obstetrícia a partir de 1 de Janeiro de 2005.
+Dr.ª [nome], assistente graduada de ginecologia/obstetrícia do quadro deste Hospital - autorizada a nomeação em comissão de serviço, como directora do serviço de ginecologia/obstetrícia a partir de 1 de Janeiro de 2005.
 
 10 de Fevereiro de 2005. - O Administrador Hospitalar, Victor M. G. Ribeiro Paulo.

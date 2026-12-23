@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -165,7 +167,7 @@ validation:
 
 António Manuel das Neves Nobre Pita, Presidente da Câmara Municipal de Castelo Vide:
 
-Declara, para os devidos efeitos e nos termos do disposto no n.º 3 do artigo 121.º do Regime Jurídico dos Instrumentos de Gestão Territorial aprovado pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, que a Câmara Municipal, em reunião ordinária realizada no dia 7 de junho de 2017, deliberou, por unanimidade dos membros presentes, aprovar a alteração por adaptação do Plano Diretor Municipal de Castelo de Vide - Adequação do PDM ao PEOT (Transposição das normas do POPNSSM - Plano de Ordenamento do Parque Natural da Serra de São Mamede e do POAPM - Plano de Ordenamento da Albufeira de Póvoa e Meadas), bem como a sua submissão à Assembleia Municipal nos termos do disposto no n.º 4 do supra citado diploma legal e ainda a sua transmissão à Comissão de Coordenação e Desenvolvimento Regional do Alentejo e remissão para publicação e depósito, tudo nos termos do decreto-lei referido.
+Declara, para os devidos efeitos e nos termos do disposto no n.º 3 do artigo 121.º do Regime Jurídico dos Instrumentos de Gestão Territorial aprovado pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, que a Câmara Municipal, em reunião ordinária realizada no dia 7 de junho de 2017, deliberou, por unanimidade dos membros presentes, aprovar a alteração por adaptação do Plano Diretor Municipal de Castelo de Vide - Adequação do PDM ao PEOT (Transposição das normas do POPNSSM - Plano de Ordenamento do Parque Natural da Serra de São Mamede e do POAPM - Plano de Ordenamento da Albufeira de [nome]), bem como a sua submissão à Assembleia Municipal nos termos do disposto no n.º 4 do supra citado diploma legal e ainda a sua transmissão à Comissão de Coordenação e Desenvolvimento Regional do Alentejo e remissão para publicação e depósito, tudo nos termos do decreto-lei referido.
 
 22 de junho de 2017. - O Presidente da Câmara, António Manuel das Neves Nobre Pita.
 
@@ -185,7 +187,7 @@ b) Planta de Ordenamento, desdobrada nas seguintes plantas:
 
 i) Planta de Ordenamento;
 
-ii) Albufeira de Póvoa e Meadas e respetiva Zona de Proteção;
+ii) Albufeira de [nome] e respetiva Zona de Proteção;
 
 iii) Parque Natural da Serra de São Mamede
 
@@ -243,7 +245,7 @@ ii1) ...
 
 (i)...
 
-(ii) Zona de proteção terrestre da Albufeira de Póvoa e Meadas - Resolução do Conselho de Ministros n.º37/98, de 9 de março.
+(ii) Zona de proteção terrestre da Albufeira de [nome] - Resolução do Conselho de Ministros n.º37/98, de 9 de março.
 
 ii2)...
 
@@ -567,13 +569,13 @@ e) ...
 
 ###### Artigo 43.º — Identificação e Regime
 
-1 - Os Espaços Naturais incluem a Albufeira de Póvoa e Meadas, a Albufeira do Poio e outros planos de água cujo armazenamento de água assume grande importância na estratégia de desenvolvimento do território e, ainda, os espaços do solo rústico de elevado valor natural integrantes de áreas de reconhecido interesse natural e paisagístico em que ocorrem valores naturais com prioridade em termos de conservação, tais como Habitats da fauna e flora.
+1 - Os Espaços Naturais incluem a Albufeira de [nome], a Albufeira do Poio e outros planos de água cujo armazenamento de água assume grande importância na estratégia de desenvolvimento do território e, ainda, os espaços do solo rústico de elevado valor natural integrantes de áreas de reconhecido interesse natural e paisagístico em que ocorrem valores naturais com prioridade em termos de conservação, tais como Habitats da fauna e flora.
 
 2 - Os Espaços Naturais são constituídos pelas seguintes subcategorias de espaços:
 
 a) Afloramentos Rochosos que correspondem a valores naturais e paisagísticos de reconhecido interesse, incluindo formações geológicas, paisagísticas e com elevado grau de naturalidade, são áreas non aedificandi onde são proibidas as mobilizações de solo, alterações do perfil dos terrenos, técnicas de instalação e modelos de exploração suscetíveis de aumentar o risco de degradação dos solos bem como todas as operações urbanísticas;
 
-b) Albufeiras e Planos de Água, que incluem a Albufeira de Póvoa e Meadas e o Açude do Poioentre outros planos de água enquanto áreas non aedificandi, em que quaisquer atividades secundárias de utilização do plano de água e faixa de proteção estão condicionadas à autorização da autoridade de recursos hídricos;
+b) Albufeiras e Planos de Água, que incluem a Albufeira de [nome] e o Açude do Poioentre outros planos de água enquanto áreas non aedificandi, em que quaisquer atividades secundárias de utilização do plano de água e faixa de proteção estão condicionadas à autorização da autoridade de recursos hídricos;
 
 c) Galerias Ripícolas e habitats naturais, bem como uma faixa mínima de 10 metros para cada lado das margens são áreas non aedificandi em que são interditas as atividades enunciadas no n.º 3 do artigo 9.º
 
@@ -907,11 +909,11 @@ i) Monte da Fonte Branca;
 
 ii) Vale do rio Sever;
 
-iii) Albufeira de Póvoa e Meadas;
+iii) Albufeira de [nome];
 
 iv) Pedreiras de Castelo de Vide;
 
-v) Escarpas da Penha da Barrada/Penha do Alto;
+v) [nome]/[nome] do Alto;
 
 vi) Serra de São Paulo (carvalhais de Castelo de Vide e escarpas);
 
@@ -923,11 +925,11 @@ ix) Zonas agrícolas de sequeiro.
 
 b) Áreas de intervenção específica para a valorização cultural e patrimonial destinadas à realização de ações conducentes à valorização do património arquitetónico e arqueológico e de recuperação de estruturas tradicionais e sua vocação para turismo como atividade de suporte da economia local, designadamente:
 
-i) Albufeira de Póvoa e Meadas;
+i) Albufeira de [nome];
 
 ii) Castelo de Vide;
 
-iii) Senhora da Penha de Castelo de Vide/Miradouro e Parque de Merendas da Fonte dos Carvoeiros.
+iii) Senhora da [nome]/Miradouro e Parque de Merendas da Fonte dos Carvoeiros.
 
 2 - As ações a desenvolver nas Áreas de intervenção específica para a conservação da natureza e biodiversidade carecem da autorização da entidade da tutela da conservação da natureza.
 
@@ -937,9 +939,9 @@ iii) Senhora da Penha de Castelo de Vide/Miradouro e Parque de Merendas da Fonte
 
 ###### Artigo 84.º — Âmbito e Identificação
 
-1 - As normas do presente título, transpostas e adaptadas do Plano Especial, aplicam-se na área da Albufeira de Póvoa e Meadas e respetiva zona de proteção delimitada na Planta de Ordenamento - Albufeira de Póvoa e Meadas e Respetiva Zona de Proteção, e constituem objetivos destas a preservação da qualidade da água e seus usos e a manutenção e valorização de estruturas importantes na diversificação paisagística e ecológica concelhia.
+1 - As normas do presente título, transpostas e adaptadas do Plano Especial, aplicam-se na área da Albufeira de [nome] e respetiva zona de proteção delimitada na Planta de Ordenamento - Albufeira de [nome] Zona de Proteção, e constituem objetivos destas a preservação da qualidade da água e seus usos e a manutenção e valorização de estruturas importantes na diversificação paisagística e ecológica concelhia.
 
-2 - A Albufeira de Póvoa e Meadas e Respetiva Zona de Proteção divide-se nas seguintes zonas:
+2 - A Albufeira de [nome] Zona de Proteção divide-se nas seguintes zonas:
 
 a) Leito e plano de água da albufeira:
 
@@ -973,7 +975,7 @@ iii) Espaços naturais:
 
 ###### Artigo 85.º — Ocupações e utilizações interditas
 
-1 - Na área da Albufeira de Póvoa e Meadas e respetiva zona de proteção:
+1 - Na área da Albufeira de [nome] e respetiva zona de proteção:
 
 a) Não é permitida a circulação de veículos de qualquer natureza, nomeadamente motociclos e veículos de todo o terreno, fora dos acessos e trilhos destinados a esse fim, excluindo-se os veículos em serviço de fiscalização, manutenção ou socorro e as máquinas agrícolas.
 
@@ -983,9 +985,9 @@ b) O abate de árvores resultante da realização de quaisquer obras deve ser re
 
 a) O estabelecimento de indústrias que produzam ou usem produtos químicos tóxicos ou com elevados teores de fósforo ou de azoto;
 
-b) A caça nas praias, espaços turísticos e áreas de proteção definidas na Planta de Ordenamento - Albufeira de Póvoa e Meadas e Respetiva Zona de Proteção, bem como numa faixa de 250 m envolvente das mesmas.
+b) A caça nas praias, espaços turísticos e áreas de proteção definidas na Planta de Ordenamento - Albufeira de [nome] Zona de Proteção, bem como numa faixa de 250 m envolvente das mesmas.
 
-3 - Na zona de proteção da Albufeira de Póvoa e Meadas, cuja carga populacional não poderá exceder 1570 habitantes, incluindo as camas turísticas, as construções obedecem aos seguintes requisitos:
+3 - Na zona de proteção da Albufeira de [nome], cuja carga populacional não poderá exceder 1570 habitantes, incluindo as camas turísticas, as construções obedecem aos seguintes requisitos:
 
 a) Número máximo de pisos:2;
 
@@ -1185,7 +1187,7 @@ b) Planta de Ordenamento, desdobrada nas seguintes plantas:
 
 i) Planta de Ordenamento;
 
-ii) Albufeira de Póvoa e Meadas e respetiva Zona de Proteção;
+ii) Albufeira de [nome] e respetiva Zona de Proteção;
 
 iii) Parque Natural da Serra de São Mamede
 
@@ -1293,7 +1295,7 @@ i) Albufeiras e respetivas margens:
 
 i1) Açude do Poio;
 
-i2) Albufeira de Póvoa e Meadas.
+i2) Albufeira de [nome].
 
 ii) Zonas de Proteção:
 
@@ -1301,13 +1303,13 @@ ii1) Zona de Proteção Terrestre:
 
 (i) Zona de proteção terrestre do Açude do Poio (500m) - [Decreto-Lei n.º 107/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2009-608704), de 15 de maio;
 
-(ii) Zona de proteção terrestre da Albufeira de Póvoa e Meadas - [Resolução do Conselho de Ministros n.º 37/98](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/37-1998-219344), de 9 de março.
+(ii) Zona de proteção terrestre da Albufeira de [nome] - [Resolução do Conselho de Ministros n.º 37/98](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/37-1998-219344), de 9 de março.
 
 ii2) Zona Reservada da Zona Terrestre de Proteção
 
 (i) Zona Reservada da Zona Terrestre de Proteção do Açude do Poio (100m) - [Decreto-Lei n.º 107/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2009-608704), de 15 de maio;
 
-(ii) Zona Reservada da Zona Terrestre de Proteção do da Albufeira de Póvoa e Meadas (50m) - Resolução do Conselho de Ministros n.º37/98, de 9 de março.
+(ii) Zona Reservada da Zona Terrestre de Proteção do da Albufeira de [nome] (50m) - Resolução do Conselho de Ministros n.º37/98, de 9 de março.
 
 c) Recursos Geológicos:
 
@@ -1351,7 +1353,7 @@ ii) Menir da Meada (Decreto n.º16/2013, DR, 1.ª série, n.º 119, de 24-06-201
 
 iii) Anta da Várzea dos Mourões (Decreto de 16-06-1910; DG n.º136, de 23-06-1910);
 
-iv) Anta das Tapadas de Pedro Álvaro (Decreto de 16-06-1910; DG n.º136, de 23-06-1910);
+iv) [nome] (Decreto de 16-06-1910; DG n.º136, de 23-06-1910);
 
 v) Anta da Casa dos Galhardos (Decreto de 16-06-1910; DG n.º136, de 23-06-1910);
 
@@ -1365,11 +1367,11 @@ ix) Anta de Fonte de Mouratão/Monte do Mouratão (Decreto de 16-06-1910; DG n.�
 
 x) Anta da Coutada (Decreto de 16-06-1910; DG n.º136, de 23-06-1910);
 
-xi) Anta da Nave do Grou/Anta do Sobral (Decreto de 16-06-1910; DG n.º136, de 23-06-1910).
+xi) [nome]/Anta do Sobral (Decreto de 16-06-1910; DG n.º136, de 23-06-1910).
 
 b) MIP - Monumento de Interesse Público:
 
-i) Capela de S. Salvador do Mundo e respetiva zona especial de proteção (Portaria n.º 220/2013, DR, 2.ª série, n.º 72, de 12-04-2013);
+i) [nome] do Mundo e respetiva zona especial de proteção (Portaria n.º 220/2013, DR, 2.ª série, n.º 72, de 12-04-2013);
 
 ii) Igreja da Nossa Senhora de Alegria e respetiva zona especial de proteção ([Portaria n.º 740-CN/2012](https://diariodarepublica.pt/dr/detalhe/portaria/740-cn-2012-2213902), DR, 2.ª série, n.º248 (suplemento), de 24-12-2012);
 
@@ -1391,7 +1393,7 @@ i) Fonte da Vila e respetiva zona especial de proteção (Decreto n.º39175, DG 
 
 ii) Pelourinho de Castelo de Vide (Decreto n.º 23122, DG n.º 231 de 11 de outubro de 1933);
 
-iii) Anta do Pai Anes ([Decreto n.º 67/97](https://diariodarepublica.pt/dr/detalhe/decreto/67-1997-321683), DR n.º301, de 31-12-1997);
+iii) [nome] ([Decreto n.º 67/97](https://diariodarepublica.pt/dr/detalhe/decreto/67-1997-321683), DR n.º301, de 31-12-1997);
 
 iv) Barragem romana da Tapada Grande ([Decreto n.º 67/97](https://diariodarepublica.pt/dr/detalhe/decreto/67-1997-321683), DR n.º301, de 31-12-1997);
 
@@ -1401,7 +1403,7 @@ vi) Anta do Cerejeiro ([Decreto n.º 67/97](https://diariodarepublica.pt/dr/deta
 
 vii) Anta do Porto Aivado ([Decreto n.º 67/97](https://diariodarepublica.pt/dr/detalhe/decreto/67-1997-321683), DR n.º301, de 31-12-1997);
 
-viii) Anta do Couto Zé Godinho ([Decreto n.º 67/97](https://diariodarepublica.pt/dr/detalhe/decreto/67-1997-321683), DR n.º301, de 31-12-1997);
+viii) [nome] ([Decreto n.º 67/97](https://diariodarepublica.pt/dr/detalhe/decreto/67-1997-321683), DR n.º301, de 31-12-1997);
 
 ix) Anta dos Olheiros ([Decreto n.º 67/97](https://diariodarepublica.pt/dr/detalhe/decreto/67-1997-321683), DR n.º301, de 31-12-1997);
 
@@ -1419,7 +1421,7 @@ xv) Anta do Alcogulo II ([Decreto n.º 67/97](https://diariodarepublica.pt/dr/de
 
 xvi) Anta do Alcogulo III ([Decreto n.º 67/97](https://diariodarepublica.pt/dr/detalhe/decreto/67-1997-321683), DR n.º301, de 31-12-1997);
 
-xvii) Anta do Tapadão da Relva ([Decreto n.º 67/97](https://diariodarepublica.pt/dr/detalhe/decreto/67-1997-321683), DR n.º301, de 31-12-1997).
+xvii) [nome] ([Decreto n.º 67/97](https://diariodarepublica.pt/dr/detalhe/decreto/67-1997-321683), DR n.º301, de 31-12-1997).
 
 e) SIM - Sítio de Interesse Municipal:
 
@@ -1427,9 +1429,9 @@ i) Anta dos Currais do Galhordas (Edital Camarário de 15-05-2013).
 
 f) IIM - Imóvel de Interesse Municipal:
 
-i) Casa na Rua Nova, 20-22 (propriedade do DR. José António Raposo Semedo) ([Decreto n.º 129/77](https://diariodarepublica.pt/dr/detalhe/decreto/129-1977-278706), DR n.º 226, de 29-09-1977);
+i) Casa na Rua Nova, 20-22 (propriedade do DR. [nome]) ([Decreto n.º 129/77](https://diariodarepublica.pt/dr/detalhe/decreto/129-1977-278706), DR n.º 226, de 29-09-1977);
 
-ii) Casa e Jardim do Pintor Ventura Porfírio (Edital Camarário de 27-02-2003).
+ii) Casa e Jardim do Pintor [nome] (Edital Camarário de 27-02-2003).
 
 g) Zonas de Proteção:
 
@@ -1473,7 +1475,7 @@ iv3) Caminhos Municipais: // Zona de Servidão Non Aedificandi (Lei n.º 2110/61
 
 d) Rede Ferroviária:
 
-i) Caminho-de-ferro - Ramal de Cáceres \\ Domínio Público Ferroviário - Servidão Non Aedificandi (Lei n.º 276/2003, artigo 5.º).
+i) Caminho-de-ferro - Ramal de [nome] - Servidão Non Aedificandi (Lei n.º 276/2003, artigo 5.º).
 
 e) Marcos Geodésicos.
 
@@ -1787,7 +1789,7 @@ c) Os prédios que constituem a exploração agrícola em que se localiza a edif
 
 d) O ónus referido na aliena anterior não se aplica quando a transmissão de quaisquer direitos reais sobre esses prédios ocorrer entre agricultores e desde que se mantenha a afetação da edificação ao uso exclusivo da habitação para residência própria do adquirente-agricultor.
 
-e) A área mínima do prédio não seja inferior a 4 hectares, com exceção da freguesia de Stª Maria da Devesa onde é 2 hectares, verificando-se o cumprimento dos princípios e normas do PROT Alentejo para as áreas de forte presença de pequena propriedade, em que a soma da Superfície Agrícola Útil (SAU) das explorações com SAU inferior a 5 hectares é superior a 5 % da SAU da respetiva freguesia.
+e) A área mínima do prédio não seja inferior a 4 hectares, com exceção da freguesia de Stª [nome] onde é 2 hectares, verificando-se o cumprimento dos princípios e normas do PROT Alentejo para as áreas de forte presença de pequena propriedade, em que a soma da Superfície Agrícola Útil (SAU) das explorações com SAU inferior a 5 hectares é superior a 5 % da SAU da respetiva freguesia.
 
 5 - São permitidos estabelecimentos industriais de primeira transformação de produtos agrícolas ou florestais, desde que a localização destes estabelecimentos seja imprescindivelmente na proximidade da produção primária ou porque há inconvenientes técnicos na sua instalação nas zonas industriais sendo, nestes casos, o índice de ocupação máxima do solo de 2 % e a altura máxima da fachada de 7 m, excetuando casos de instalações especiais devidamente justificados.
 
@@ -2185,13 +2187,13 @@ e) Se localizem em área não abrangida por perímetros de proteção de captaç
 
 ###### Artigo 43.º — Identificação e Regime
 
-1 - Os Espaços Naturais incluem a Albufeira de Póvoa e Meadas, a Albufeira do Poio e outros planos de água cujo armazenamento de água assume grande importância na estratégia de desenvolvimento do território e, ainda, os espaços do solo rústico de elevado valor natural integrantes de áreas de reconhecido interesse natural e paisagístico em que ocorrem valores naturais com prioridade em termos de conservação, tais como Habitats da fauna e flora.
+1 - Os Espaços Naturais incluem a Albufeira de [nome], a Albufeira do Poio e outros planos de água cujo armazenamento de água assume grande importância na estratégia de desenvolvimento do território e, ainda, os espaços do solo rústico de elevado valor natural integrantes de áreas de reconhecido interesse natural e paisagístico em que ocorrem valores naturais com prioridade em termos de conservação, tais como Habitats da fauna e flora.
 
 2 - Os Espaços Naturais são constituídos pelas seguintes subcategorias de espaços:
 
 a) Afloramentos Rochosos que correspondem a valores naturais e paisagísticos de reconhecido interesse, incluindo formações geológicas, paisagísticas e com elevado grau de naturalidade, são áreas non aedificandi onde são proibidas as mobilizações de solo, alterações do perfil dos terrenos, técnicas de instalação e modelos de exploração suscetíveis de aumentar o risco de degradação dos solos bem como todas as operações urbanísticas;
 
-b) Albufeiras e Planos de Água, que incluem a Albufeira de Póvoa e Meadas e o Açude do Poioentre outros planos de água enquanto áreas non aedificandi, em que quaisquer atividades secundárias de utilização do plano de água e faixa de proteção estão condicionadas à autorização da autoridade de recursos hídricos;
+b) Albufeiras e Planos de Água, que incluem a Albufeira de [nome] e o Açude do Poioentre outros planos de água enquanto áreas non aedificandi, em que quaisquer atividades secundárias de utilização do plano de água e faixa de proteção estão condicionadas à autorização da autoridade de recursos hídricos;
 
 c) Galerias Ripícolas e habitats naturais, bem como uma faixa mínima de 10 metros para cada lado das margens são áreas non aedificandi em que são interditas as atividades enunciadas no n.º 3 do artigo 9.º
 
@@ -2919,11 +2921,11 @@ i) Monte da Fonte Branca;
 
 ii) Vale do rio Sever;
 
-iii) Albufeira de Póvoa e Meadas;
+iii) Albufeira de [nome];
 
 iv) Pedreiras de Castelo de Vide;
 
-v) Escarpas da Penha da Barrada/Penha do Alto;
+v) [nome]/[nome] do Alto;
 
 vi) Serra de São Paulo (carvalhais de Castelo de Vide e escarpas);
 
@@ -2935,11 +2937,11 @@ ix) Zonas agrícolas de sequeiro.
 
 b) Áreas de intervenção específica para a valorização cultural e patrimonial destinadas à realização de ações conducentes à valorização do património arquitetónico e arqueológico e de recuperação de estruturas tradicionais e sua vocação para turismo como atividade de suporte da economia local, designadamente:
 
-i) Albufeira de Póvoa e Meadas;
+i) Albufeira de [nome];
 
 ii) Castelo de Vide;
 
-iii) Senhora da Penha de Castelo de Vide/Miradouro e Parque de Merendas da Fonte dos Carvoeiros.
+iii) Senhora da [nome]/Miradouro e Parque de Merendas da Fonte dos Carvoeiros.
 
 2 - As ações a desenvolver nas Áreas de intervenção específica para a conservação da natureza e biodiversidade carecem da autorização da entidade da tutela da conservação da natureza.
 
@@ -2949,9 +2951,9 @@ iii) Senhora da Penha de Castelo de Vide/Miradouro e Parque de Merendas da Fonte
 
 ###### Artigo 84.º — Âmbito e Identificação
 
-1 - As normas do presente título, transpostas e adaptadas do Plano Especial, aplicam-se na área da Albufeira de Póvoa e Meadas e respetiva zona de proteção delimitada na Planta de Ordenamento - Albufeira de Póvoa e Meadas e Respetiva Zona de Proteção, e constituem objetivos destas a preservação da qualidade da água e seus usos e a manutenção e valorização de estruturas importantes na diversificação paisagística e ecológica concelhia.
+1 - As normas do presente título, transpostas e adaptadas do Plano Especial, aplicam-se na área da Albufeira de [nome] e respetiva zona de proteção delimitada na Planta de Ordenamento - Albufeira de [nome] Zona de Proteção, e constituem objetivos destas a preservação da qualidade da água e seus usos e a manutenção e valorização de estruturas importantes na diversificação paisagística e ecológica concelhia.
 
-2 - A Albufeira de Póvoa e Meadas e Respetiva Zona de Proteção divide-se nas seguintes zonas:
+2 - A Albufeira de [nome] Zona de Proteção divide-se nas seguintes zonas:
 
 a) Leito e plano de água da albufeira:
 
@@ -2985,7 +2987,7 @@ iii) Espaços naturais:
 
 ###### Artigo 85.º — Ocupações e utilizações interditas
 
-1 - Na área da Albufeira de Póvoa e Meadas e respetiva zona de proteção:
+1 - Na área da Albufeira de [nome] e respetiva zona de proteção:
 
 a) Não é permitida a circulação de veículos de qualquer natureza, nomeadamente motociclos e veículos de todo o terreno, fora dos acessos e trilhos destinados a esse fim, excluindo-se os veículos em serviço de fiscalização, manutenção ou socorro e as máquinas agrícolas;
 
@@ -2995,9 +2997,9 @@ b) O abate de árvores resultante da realização de quaisquer obras deve ser re
 
 a) O estabelecimento de indústrias que produzam ou usem produtos químicos tóxicos ou com elevados teores de fósforo ou de azoto;
 
-b) A caça nas praias, espaços turísticos e áreas de proteção definidas na Planta de Ordenamento - Albufeira de Póvoa e Meadas e Respetiva Zona de Proteção, bem como numa faixa de 250 m envolvente das mesmas.
+b) A caça nas praias, espaços turísticos e áreas de proteção definidas na Planta de Ordenamento - Albufeira de [nome] Zona de Proteção, bem como numa faixa de 250 m envolvente das mesmas.
 
-3 - Na zona de proteção da Albufeira de Póvoa e Meadas, cuja carga populacional não poderá exceder 1570 habitantes, incluindo as camas turísticas, as construções obedecem aos seguintes requisitos:
+3 - Na zona de proteção da Albufeira de [nome], cuja carga populacional não poderá exceder 1570 habitantes, incluindo as camas turísticas, as construções obedecem aos seguintes requisitos:
 
 a) Número máximo de pisos:2;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração n.º 51/2003 (2.ª série)
 
-Declaração n.º 51/2003 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 05.08.11.00/01.03-PU, em 27 de Janeiro de 2003, o Plano de Urbanização do Morgado do Reguengo, no município de Portimão, ratificado pela [Resolução do Conselho de Ministros n.º 7/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/7-2003-172936), publicada no Diário da República, 1.ª série-B, n.º 18, de 22 de Janeiro de 2003.
+Declaração n.º 51/2003 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 05.08.11.00/01.03-PU, em 27 de Janeiro de 2003, o Plano de Urbanização do [nome], no município de Portimão, ratificado pela [Resolução do Conselho de Ministros n.º 7/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/7-2003-172936), publicada no Diário da República, 1.ª série-B, n.º 18, de 22 de Janeiro de 2003.
 
 28 de Janeiro de 2003. - O Director-Geral, João Biencard Cruz.

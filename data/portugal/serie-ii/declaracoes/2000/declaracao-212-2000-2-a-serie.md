@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,6 +93,6 @@ validation:
 
 # Declaração n.º 212/2000 (2.ª série)
 
-Declaração n.º 212/2000 (2.ª série). - Designação do juiz conselheiro Fernando Manuel de Azevedo Moreira como presidente da Comissão para a Fiscalização do Segredo de Estado. - Para os devidos efeitos se declara que o Conselho Superior dos Tribunais Administrativos e Fiscais, na reunião de 14 de Junho de 2000, designou o juiz conselheiro Fernando Manuel de Azevedo Moreira como presidente da Comissão para a Fiscalização do Segredo de Estado, nos termos do n.º 3 do artigo 13.º da [Lei n.º 6/94](https://diariodarepublica.pt/dr/detalhe/lei/6-1994-253852), de 7 de Abril.
+Declaração n.º 212/2000 (2.ª série). - Designação do juiz conselheiro [nome] como presidente da Comissão para a Fiscalização do Segredo de Estado. - Para os devidos efeitos se declara que o Conselho Superior dos Tribunais Administrativos e Fiscais, na reunião de 14 de Junho de 2000, designou o juiz conselheiro [nome] como presidente da Comissão para a Fiscalização do Segredo de Estado, nos termos do n.º 3 do artigo 13.º da [Lei n.º 6/94](https://diariodarepublica.pt/dr/detalhe/lei/6-1994-253852), de 7 de Abril.
 
 28 de Junho de 2000. - A Secretária-Geral, Adelina Sá Carvalho.

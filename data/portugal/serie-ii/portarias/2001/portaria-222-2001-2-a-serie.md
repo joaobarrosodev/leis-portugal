@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,8 +97,7 @@ relationships:
   date: '2003-08-21'
 - type: amended_by
   target: pt:dre:67486597:por
-  label: Exonerado José António Silveira Sutil pela Portaria n.º 452/2015 - Diário da República n.º 115/2015, Série II de
-    2015-06-16
+  label: Exonerado [nome] pela Portaria n.º 452/2015 - Diário da República n.º 115/2015, Série II de 2015-06-16
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/portaria/452-2015-67486597
   date: '2015-06-16'
 - type: cites
@@ -125,21 +126,21 @@ Manda o Governo, pelo Ministro das Finanças:
 
 1.º Nos termos do n.º 2 do artigo 2.º do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de Abril, que a comissão de acompanhamento do Fundo de Acidentes de Trabalho tenha a constituição seguinte:
 
-a) Dr.ª Paula Alexandra Pombo de Noronha Rabaço, como representante do Ministério das Finanças, que presidirá;
+a) Dr.ª [nome], como representante do Ministério das Finanças, que presidirá;
 
-b) Dr. José Clemente Geraldes, como representante do Ministério do Trabalho e da Solidariedade;
+b) Dr. [nome], como representante do Ministério do Trabalho e da Solidariedade;
 
-c) Dr.ª Maria Paula Moreira Sá Fernandes, como representante do Ministério da Justiça;
+c) Dr.ª [nome], como representante do Ministério da Justiça;
 
-d) José António Silveira Sutil, como representante da Associação Nacional dos Deficientes Sinistrados no Trabalho;
+d) [nome], como representante da Associação Nacional dos Deficientes Sinistrados no Trabalho;
 
-e) Dr. Albertino Silva, como representante da Associação Portuguesa de Seguradores;
+e) Dr. [nome], como representante da Associação Portuguesa de Seguradores;
 
-f) Dr. João Melo, como representante das associações representativas das entidades empregadoras;
+f) Dr. [nome], como representante das associações representativas das entidades empregadoras;
 
-g) Dr.ª Maria Gomes Antunes Bento, como representante das associações representativas dos trabalhadores;
+g) Dr.ª [nome], como representante das associações representativas dos trabalhadores;
 
-h) Dr. Delfim Agostinho Soares e Dr.ª Célia Maria de Jesus Gomes Correia de Matos, ao abrigo da alínea g) do n.º 2 do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de Abril.
+h) Dr. [nome].ª [nome], ao abrigo da alínea g) do n.º 2 do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de Abril.
 
 2.º É revogada a portaria n.º 23/2001, de 22 de Dezembro de 2000, publicada no Diário da República, 2.ª série, de 11 de Janeiro de 2001.
 

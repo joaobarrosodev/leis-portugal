@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1902/2013
 
-O Plenário do Conselho Superior da Magistratura, em 17.09.2013, deliberou delegar, com efeitos a partir de 12 de setembro de 2013, nos termos do n.º 2 do artigo 158.º e do n.º 3 do artigo 28.º-A do Estatuto dos Magistrados Judiciais, no Presidente do Supremo Tribunal de Justiça, Juiz Conselheiro António Silva Henriques Gaspar, os poderes para:
+O Plenário do Conselho Superior da Magistratura, em 17.09.2013, deliberou delegar, com efeitos a partir de 12 de setembro de 2013, nos termos do n.º 2 do artigo 158.º e do n.º 3 do artigo 28.º-A do Estatuto dos Magistrados Judiciais, no Presidente do Supremo Tribunal de Justiça, Juiz Conselheiro [nome], os poderes para:
 
 a) Fixar o número e composição das secções do Supremo Tribunal de Justiça;
 
@@ -92,6 +94,6 @@ c) Autorizar licenças no âmbito do regime da parentalidade;
 
 d) Aprovar o mapa de férias dos magistrados judiciais em exercício de funções no Supremo Tribunal de Justiça.
 
-3 de outubro de 2013. - O Juiz-Secretário, Joel Timóteo Ramos Pereira.
+3 de outubro de 2013. - O Juiz-Secretário, [nome].
 
 207316239

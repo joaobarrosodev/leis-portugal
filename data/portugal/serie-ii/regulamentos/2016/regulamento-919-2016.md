@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Regulamento Municipal do Parque de Rebocados e de Estacionamento de Carcavelos
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento tem por objeto a definição das regras de utilização e funcionamento do Parque de Estacionamento sito na Avenida Tenente Coronel Melo Antunes, n.º 320, em Carcavelos, adiante designado abreviadamente por Parque, nos termos do disposto no Código da Estrada e no [Decreto-Lei n.º 81/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2006-649721), de 20 de abril.
+O presente regulamento tem por objeto a definição das regras de utilização e funcionamento do Parque de Estacionamento sito na Avenida [morada], em Carcavelos, adiante designado abreviadamente por Parque, nos termos do disposto no Código da Estrada e no [Decreto-Lei n.º 81/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2006-649721), de 20 de abril.
 
 ###### Artigo 2.º — Localização e número de lugares
 

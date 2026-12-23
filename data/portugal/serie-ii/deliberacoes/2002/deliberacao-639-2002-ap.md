@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 639/2002 - AP. - Por deliberação de 15 de Janeiro de 2002 do conselho de administração da Administração Regional de Sáude do Centro, por delegação:
 
-Laurindo Rosa Pires, assistente administrativo - reintegrado, após licença sem vencimento de longa duração, no quadro da Administração Regional do Centro, Sub-Região de Saúde de Coimbra, constante da [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, publicada no Diário da República, 2.ª série, n.º 302, de 31 de Dezembro de 1996, com colocação no Centro de Saúde de Santa Clara. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativo - reintegrado, após licença sem vencimento de longa duração, no quadro da Administração Regional do Centro, Sub-Região de Saúde de Coimbra, constante da [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, publicada no Diário da República, 2.ª série, n.º 302, de 31 de Dezembro de 1996, com colocação no Centro de Saúde de Santa Clara. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 18 de Fevereiro de 2002. - A Coordenadora Sub-Regional, Maria Hermínia Simões.

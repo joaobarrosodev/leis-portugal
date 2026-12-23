@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,80 +106,80 @@ Tenente:
 
 Oficiais TINF RC:
 
-ALF TINF 111872 C, Pedro Miguel Soeiro Tavares - DINFA.
+ALF TINF [número] C, [nome] - DINFA.
 
-ALF TINF 111868 E, Francisco Maria Dias Pinheiro do Amaral - DINFA.
+ALF TINF [número] E, [nome] - DINFA.
 
-ALF TINF 111867 G, Mário Miguel Reis Pereira - DINFA.
+ALF TINF [número] G, [nome] - DINFA.
 
-ALF TINF 111873 A, Elisabete de Almeida Martins Pereira - DINFA.
+ALF TINF [número] A, [nome] - DINFA.
 
 Oficiais TOMET RC:
 
-ALF TOMET 111879 L, Rui Manuel Barros Madeira - COFA.
+ALF TOMET [número] L, [nome] - COFA.
 
-ALF TOMET 111874 K, Bruno Miguel Carrada Gonçalves - AM1.
+ALF TOMET [número] K, [nome] - AM1.
 
-ALF TOMET 1118876 F, Nélson Godinho Canaveira Russo - BA6.
+ALF TOMET [número] F, [nome] - BA6.
 
-ALF TOMET 111878 B, Sandra Cristina Dias de Almeida Fonseca - COFA.
+ALF TOMET [número] B, [nome] - COFA.
 
 Oficiais TMMEL RC:
 
-ALF TMMEL 111880 D, Miguel Jorge Morgado Simões - AFA.
+ALF TMMEL [número] D, [nome] - AFA.
 
-ALF TMMEL 1118881 B, Luís Filipe David Oliveira - GAEMFA.
+ALF TMMEL [número] B, [nome] - GAEMFA.
 
-ALF TMMEL 111882 L, Bruno Miguel Veloso Quintas - BA11.
+ALF TMMEL [número] L, [nome] - BA11.
 
-ALF TMMEL 111884 G, Sónia Cristina dos Santos Figueira - AFA.
+ALF TMMEL [número] G, [nome] - AFA.
 
 Oficiais TABST RC:
 
-ALF TABST 111885 E, António José Marques de Matos Calado - AFA.
+ALF TABST [número] E, [nome] - AFA.
 
-ALF TABST 111891 K, Nuno Rafael dos Anjos Quirino Martins - AFA.
+ALF TABST [número] K, [nome] - AFA.
 
-ALF TABST 111888 K, Sónia Cristina da Silva Osório Mariano - DE.
+ALF TABST [número] K, [nome] - DE.
 
-ALF TABST 111887 A, Hélder Emanuel Pinto Varandas - DA.
+ALF TABST [número] A, [nome] - DA.
 
-ALF TABST 111890 A, Gualter Miguel dos Santos Cardoso - BA11.
+ALF TABST [número] A, [nome] - BA11.
 
 Oficiais TPAA RC:
 
-ALF TPAA 111920 G, Ana Margarida de Bastos Silva - AFA.
+ALF TPAA [número] G, [nome] - AFA.
 
-ALF TPAA 111913 D, Pedro Miguel Lopes Ferreira - EMFADI.
+ALF TPAA [número] D, [nome] - EMFADI.
 
-ALF TPAA 111918 E, Bruno Filipe Caetano da Silva Henriques - AT1.
+ALF TPAA [número] E, [nome] - AT1.
 
-ALF TPAA 111907 K, Rafael Borges Sequeira do Monte Aurélio - BA11.
+ALF TPAA [número] K, [nome] - BA11.
 
-ALF TPAA 111916 J, Pedro Alexandre Santos Amador - COFA.
+ALF TPAA [número] J, [nome] - COFA.
 
-ALF TPAA 111923 A, Dulce Maria Lourenço Dinis - SA-CLAFA.
+ALF TPAA [número] A, [nome] - SA-CLAFA.
 
-ALF TPAA 111919 C, Luís Miguel Martins Castanho - ISFA.
+ALF TPAA [número] C, [nome] - ISFA.
 
-ALF TPAA 111909 F, José Humberto Moura Coelho - AT1.
+ALF TPAA [número] F, [nome] - AT1.
 
-ALF TPAA 111915 L, Luís Miguel Costa Peres - BA11.
+ALF TPAA [número] L, [nome] - BA11.
 
-ALF TPAA 111911 H, Luís Miguel Marques Neves - DA.
+ALF TPAA [número] H, [nome] - DA.
 
 Oficiais PA RC:
 
-ALF PA 120302 K, Susana Aurora Romero Salgueiro - COFA.
+ALF PA [número] K, [nome] - COFA.
 
-ALF PA 111893 F, Rui Miguel Mendes Gago de Oliveira - CFMTFA.
+ALF PA [número] F, [nome] - CFMTFA.
 
-ALF PA 111892 H, Nuno Filipe Vieira Vila Chã Neiva - AFA.
+ALF PA [número] H, [nome] - AFA.
 
-ALF PA 111895 B, Paulo Miguel Sorrilha Ferreira Rodrigues - BA1.
+ALF PA [número] B, [nome] - BA1.
 
 Contam a antiguidade e os efeitos administrativos desde 15 de Agosto de 2000.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-29 de Agosto de 2000. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal da Força Aérea, em exercício, João Manuel Mendes de Oliveira, MGEN/PILAV.
+29 de Agosto de 2000. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal da Força Aérea, em exercício, [nome], MGEN/PILAV.

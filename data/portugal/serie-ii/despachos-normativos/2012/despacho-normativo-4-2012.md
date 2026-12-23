@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -301,7 +303,7 @@ ANEXO I
 
 2.1.1 - Sob coberto de Quercíneas: As superfícies agrícolas ocupadas com árvores em que o sobreiro não explorado para a produção de cortiça, a azinheira, o carvalho negral ou o misto destas espécies de quercus são predominantes, mais de 60 % do coberto arbóreo, em que o sob coberto apresenta condições para a produção vegetal nomeadamente pastagem permanente.
 
-2.1.2 - Sob coberto de Castanheiro ou Pinheiro Manso: As superfícies agrícolas ocupadas com árvores em que o castanheiro ou o pinheiro manso, não explorados para a produção de fruto são predominantes, mais de 60 % do coberto arbóreo, e em que o sob coberto apresenta condições para a produção vegetal, nomeadamente pastagem permanente.
+2.1.2 - Sob coberto de Castanheiro ou [nome]: As superfícies agrícolas ocupadas com árvores em que o castanheiro ou o pinheiro manso, não explorados para a produção de fruto são predominantes, mais de 60 % do coberto arbóreo, e em que o sob coberto apresenta condições para a produção vegetal, nomeadamente pastagem permanente.
 
 2.1.3 - (Revogado.)
 
@@ -605,7 +607,7 @@ Ocupações Culturais
 
 2.1.1 - Sob coberto de Quercíneas: As superfícies agrícolas ocupadas com árvores em que o sobreiro não explorado para a produção de cortiça, a azinheira, o carvalho negral ou o misto destas espécies de quercus são predominantes, mais de 60 % do coberto arbóreo, e em que o sob coberto apresenta condições para a produção vegetal nomeadamente pastagem permanente.
 
-2.1.2 - Sob coberto de Castanheiro ou Pinheiro Manso: As superfícies agrícolas ocupadas com árvores em que o castanheiro ou o pinheiro manso, não explorados para a produção de fruto são predominantes, mais de 60 % do coberto arbóreo, em que o sob coberto apresenta condições para a produção vegetal, nomeadamente pastagem permanente.
+2.1.2 - Sob coberto de Castanheiro ou [nome]: As superfícies agrícolas ocupadas com árvores em que o castanheiro ou o pinheiro manso, não explorados para a produção de fruto são predominantes, mais de 60 % do coberto arbóreo, em que o sob coberto apresenta condições para a produção vegetal, nomeadamente pastagem permanente.
 
 2.1.3 - (Revogado.)
 

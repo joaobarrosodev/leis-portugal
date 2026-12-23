@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1128499267:por
 title: Deliberação n.º 631/2026
 short_title: null
-summary: Designa o licenciado Nelson José dos Santos Alves como encarregado da proteção de dados.
+summary: Designa o licenciado [nome] como encarregado da proteção de dados.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 631/2026
 
-Torna-se público que, nos termos e ao abrigo do disposto no art. 37.º do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, - relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) -, o Conselho Diretivo, em reunião realizada no dia 28 de janeiro de 2026, deliberou designar o Licenciado Nelson José dos Santos Alves, Diretor da Unidade de Assuntos Jurídicos e Contencioso, como Encarregado da Proteção de Dados, com efeitos a 29 de janeiro de 2026.
+Torna-se público que, nos termos e ao abrigo do disposto no art. 37.º do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, - relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) -, o Conselho Diretivo, em reunião realizada no dia 28 de janeiro de 2026, deliberou designar o Licenciado [nome], Diretor da Unidade de Assuntos Jurídicos e Contencioso, como Encarregado da Proteção de Dados, com efeitos a 29 de janeiro de 2026.
 
 18/05/2026. - A Diretora da Unidade de Recursos Humanos, Maria João Martins Ferreira.
 

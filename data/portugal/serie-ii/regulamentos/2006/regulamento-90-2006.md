@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ Inscrição
 
 2 - A inscrição será efectuada mediante entrega de requerimento, acompanhado do currículo escolar e profissional do candidato, em modelos próprios, disponíveis na Internet, e o pagamento das taxas e emolumentos devidos.
 
-3 - A inscrição poderá ainda ser efectuada via Internet através da página web da ESELx, descarregando o formulário que depois de preenchido deverá ser remetido para dsacademicosgeselx.ipl.pt. A inscrição apenas será considerada definitiva após o pagamento das taxas e emolumentos devidos, devendo o candidato fazer prova do respectivo pagamento nos cinco dias úteis subsequentes. Este pagamento será efectuado localmente ou por transferência bancária (NIB 003507360000550063088). O comprovativo bancário (talão de depósito ou extracto multibanco identificados) deverá obrigatoriamente acompanhar os documentos da candidatura.
+3 - A inscrição poderá ainda ser efectuada via Internet através da página web da ESELx, descarregando o formulário que depois de preenchido deverá ser remetido para dsacademicosgeselx.ipl.pt. A inscrição apenas será considerada definitiva após o pagamento das taxas e emolumentos devidos, devendo o candidato fazer prova do respectivo pagamento nos cinco dias úteis subsequentes. Este pagamento será efectuado localmente ou por transferência bancária (NIB [número]). O comprovativo bancário (talão de depósito ou extracto multibanco identificados) deverá obrigatoriamente acompanhar os documentos da candidatura.
 
 4 - O não pagamento dos emolumentos no prazo estabelecido no número anterior implicará a recusa liminar da candidatura.
 

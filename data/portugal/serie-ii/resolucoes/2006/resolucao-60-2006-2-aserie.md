@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -77,8 +79,8 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:2407863:por
-  label: "Exonerado o Prof. Doutor engenheiro Rui Jorge Fernandes Ferreira dos Santos, nomeado pelo presente diploma, pela\
-    \ RES.100/2006.26.10.2006.PCM, DR.IIS [231] de 30.11.2006\0\0"
+  label: "Exonerado o Prof. Doutor engenheiro [nome], nomeado pelo presente diploma, pela RES.100/2006.26.10.2006.PCM, DR.IIS\
+    \ [231] de 30.11.2006\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/100-2006-2407863
   date: '2006-10-26'
 - type: cites
@@ -111,9 +113,9 @@ Assim:
 
 Ao abrigo do disposto nos n.os 1 e 2 do artigo 9.º dos Estatutos do Instituto Regulador de Águas e Resíduos, aprovados pelo [Decreto-Lei n.º 362/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/362-1998-229307), de 18 de Novembro, e nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional, o engenheiro Jaime Fernando de Melo Baptista presidente do conselho directivo do Instituto Regulador de Águas e Resíduos.
+1 - Nomear, sob proposta do Ministro do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional, o engenheiro [nome] presidente do conselho directivo do Instituto Regulador de Águas e Resíduos.
 
-2 - Nomear o Prof. Doutor Rui Jorge Fernandes Ferreira dos Santos, engenheiro, e a engenheira Dulce dos Prazeres Fidalgo Álvaro Pássaro vogais do conselho directivo do Instituto Regulador de Águas e Resíduos.
+2 - Nomear o Prof. [nome], engenheiro, e a engenheira [nome] vogais do conselho directivo do Instituto Regulador de Águas e Resíduos.
 
 3 - A presente resolução produz efeitos desde 18 de Março de 2006.
 

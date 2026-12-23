@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -195,7 +197,7 @@ O Município de Câmara de Lobos compromete-se a implementar todos os meios nece
 
 ###### Artigo 6.º — Tratamento de Dados Pessoais
 
-1 - O responsável pelo tratamento dos dados pessoais é o Município de Câmara de Lobos, com o NIPC 511233620, com sede em Praça da Autonomia, 9304-001 Câmara de Lobos, telefone n.º 291911080, fax n.º 291944499 e email geral@cm-camaradelobos.pt.
+1 - O responsável pelo tratamento dos dados pessoais é o Município de Câmara de Lobos, com o NIPC 511233620, com sede em Praça da Autonomia, 9304-001 Câmara de Lobos, telefone n.º [número], fax n.º [número] e email geral@cm-camaradelobos.pt.
 
 2 - O responsável pelo tratamento dos dados pessoais dispõe de um correio eletrónico específico para efeitos de proteção de dados pessoais, estando o Encarregado da Proteção de Dados disponível através do endereço protecaodedados@cm-camaradelobos.pt.
 

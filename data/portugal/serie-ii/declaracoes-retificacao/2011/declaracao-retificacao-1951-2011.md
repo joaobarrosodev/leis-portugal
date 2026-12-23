@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1951/2011
 
 Para os devidos efeitos se torna público a rectificação ao aviso n.º 23596/2011, publicado no Diário da República, 2 série, n.º 233, de 6 de Dezembro de 2011.
 
-Assim, onde se lê «homologou a acta de classificação final do período experimental da trabalhadora Maria da Costa Magalhães Alves Anjo, técnica superior (área de Ambiente)» deve ler-se «homologou a acta de classificação final do período experimental da trabalhadora Maria da Costa Magalhães Alves Anjo, técnica superior (área de biologia)».
+Assim, onde se lê «homologou a acta de classificação final do período experimental da trabalhadora [nome], técnica superior (área de Ambiente)» deve ler-se «homologou a acta de classificação final do período experimental da trabalhadora [nome], técnica superior (área de biologia)».
 
 9 de Dezembro de 2011. - O Director-Delegado, Jorge Ferreira da Silva Nemésio.
 

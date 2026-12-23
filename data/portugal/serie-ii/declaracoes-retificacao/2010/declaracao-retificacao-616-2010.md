@@ -4,7 +4,7 @@ id: pt:dre:2621868:por
 title: Declaração de Rectificação n.º 616/2010
 short_title: null
 summary: Rectificação do despacho (extracto) n.º 2455/2010, publicado no Diário da República, 2.ª série, n.º 25, de 5 de Fevereiro
-  de 2010, relativa à candidata Ana Isabel Fernandes Guerra
+  de 2010, relativa à candidata [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

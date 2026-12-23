@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,9 +85,8 @@ relationships:
   date: '2005-02-28'
 - type: amended_by
   target: pt:dre:2354681:por
-  label: "Exonerado o presidente do conselho directivo, Dr. Francisco António Dias Vieira e confirmada a nomeação da vogal\
-    \ do conselho directivo Dr.ª Maria Teresa Lourenço da Silva Leal Ferreira, ambos pela RES.28/2005(2ªSérie).12.05.2005.PCM,\
-    \ DR.IIS [108] de 06.06.2005\0\0"
+  label: "Exonerado o presidente do conselho directivo, Dr. [nome] e confirmada a nomeação da vogal do conselho directivo\
+    \ Dr.ª [nome], ambos pela RES.28/2005(2ªSérie).12.05.2005.PCM, DR.IIS [108] de 06.06.2005\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/28-2005-2354681
   date: '2005-05-12'
 - type: cites
@@ -122,19 +123,19 @@ Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição e ao abrigo do disposto no artigo 8.º dos Estatutos do Instituto de Formação Turística, aprovados pelo [Decreto-Lei n.º 277/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/277-2001-626254), de 19 de Outubro, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o presidente do conselho de administração do INFTUR, licenciado Joaquim Rafael Costa de Oliveira Moura.
+1 - Exonerar, a seu pedido, o presidente do conselho de administração do INFTUR, licenciado [nome].
 
-2 - Exonerar os vogais do conselho de administração do INFTUR, licenciado Armando Jorge Crespo Duarte Vitorino e licenciado Paulo Alexandre Marmeleiro de Sousa.
+2 - Exonerar os vogais do conselho de administração do INFTUR, licenciado [nome] e licenciado [nome].
 
 3 - Nomear, sob proposta do Ministro da Economia, o conselho de administração do INFTUR, nos seguintes termos:
 
-Presidente - Licenciado Francisco António Dias Vieira.
+Presidente - Licenciado [nome].
 
 Vogais:
 
-Licenciado Luís Alberto de Abranches Pereira da Veiga.
+Licenciado [nome].
 
-Licenciada Maria Teresa Lourenço da Silva Leal Ferreira.
+Licenciada [nome].
 
 4 - A presente resolução produz efeitos desde a data da sua aprovação.
 

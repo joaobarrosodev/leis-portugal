@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,35 +92,35 @@ Por ter saído com inexatidão, retifica-se o júri do procedimento concursal na
 
 Onde se lê:
 
-"Presidente: Dr. António Joaquim Vinagre Padeirinha, Chefe de Direção de Turismo e Cultura.
+"Presidente: Dr. [nome], Chefe de Direção de Turismo e Cultura.
 
 Vogais Efetivos:
 
-1.º Dr.ª Rosa Maria Gaspar Ferreira Cotrim Lagriminha, Técnico Superior, a qual substituirá a Presidente nas suas faltas e impedimentos;
+1.º Dr.ª [nome], Técnico Superior, a qual substituirá a Presidente nas suas faltas e impedimentos;
 
-2.º Dr.ª Marta Sofia Palmeiro Fiúza Oliveira Santos, Técnico Superior.
+2.º Dr.ª [nome], Técnico Superior.
 
 Vogais Suplentes:
 
-1.º David Manuel Teles Nunes, Assistente Técnico;
+1.º [nome], Assistente Técnico;
 
-2.º João Fernando Cardoso Martins, Assistente Técnico."
+2.º [nome], Assistente Técnico."
 
 deve ler-se:
 
-"Presidente: Dr. António Joaquim Vinagre Padeirinha, chefe de direção de Turismo e Cultura.
+"Presidente: Dr. [nome], chefe de direção de Turismo e Cultura.
 
 Vogais efetivos:
 
-1.º Dr.ª Rosa Maria Gaspar Ferreira Cotrim Lagriminha, técnica superior, a qual substituirá o presidente nas faltas e impedimentos.
+1.º Dr.ª [nome], técnica superior, a qual substituirá o presidente nas faltas e impedimentos.
 
-2.º Dr.ª Maria de Lurdes da Silva Alves Pascoal, técnica superior.
+2.º Dr.ª [nome], técnica superior.
 
 Vogais suplentes:
 
-1.º David Manuel Teles Nunes, assistente técnico.
+1.º [nome], assistente técnico.
 
-2.º João Fernando Cardoso Martins, assistente técnico."
+2.º [nome], assistente técnico."
 
 3 de setembro de 2024. - O Presidente da Câmara, Francisco Silvestre de Oliveira.
 

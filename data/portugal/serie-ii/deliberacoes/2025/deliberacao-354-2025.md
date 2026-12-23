@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Presidente - Teresa Ponce de Leão - Presidente do Conselho Diretivo do LNEG, I.
 
 Vogais:
 
-Helder Gonçalves - Investigador Coordenador e Vogal do Conselho Diretivo do LNEG, I. P.
+[nome] - Investigador Coordenador e Vogal do Conselho Diretivo do LNEG, I. P.
 
-Karen Hanghoj - Presidente do British Geological Survey e Professora honorária da University College London
+[nome] - Presidente do British Geological Survey e Professora honorária da University College London
 
-Isabel Soares - Professora Catedrática da Faculdade de Economia da Universidade do Porto
+[nome] - Professora Catedrática da Faculdade de Economia da Universidade do Porto
 
-Júlia Seixas - Professora Catedrática da Faculdade de Economia da Universidade Nova de Lisboa
+[nome] - Professora Catedrática da Faculdade de Economia da Universidade Nova de Lisboa
 
 5 de março de 2025. - A Presidente do Conselho Diretivo, Teresa Ponce de Leão.
 

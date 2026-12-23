@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1713/2002 - AP. - Por deliberação de 17 de Julho de 2002 do conselho de administração da Administração Regional de Saúde do Norte:
 
-José Pedro da Silva Martins - contratado a termo certo, pelo período de três meses, trinta e cinco horas semanais, como motorista, para o Projecto Autoestima, sendo remunerado pelo escalão 1, com efeitos a partir de 22 de Julho de 2002.
+[nome] - contratado a termo certo, pelo período de três meses, trinta e cinco horas semanais, como motorista, para o Projecto Autoestima, sendo remunerado pelo escalão 1, com efeitos a partir de 22 de Julho de 2002.
 
 23 de Julho de 2002. - Pelo Conselho de Administração, o Presidente, José Avides Moreira.

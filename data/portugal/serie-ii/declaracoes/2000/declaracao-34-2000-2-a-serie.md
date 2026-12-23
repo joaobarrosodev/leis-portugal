@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 34/2000 (2.ª série)
 
-Declaração n.º 34/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 13 de Janeiro de 2000, revogou o despacho de 19 de Maio de 1999, que declarou, a pedido da Junta de Freguesia de Oiã, a utilidade pública da expropriação de uma parcela de terreno sita no lugar de Vieiro de Baixo, na freguesia de Oiã, no concelho de Oliveira do Bairro, com a área de 350 m2, pertencente a Manuel Pires dos Santos Maia, necessária à implantação do jardim e parque de diversões em Vieiro, na freguesia de Oiã, no concelho de Oliveira do Bairro, publicado no Diário da República, 2.ª série, n.º 247, de 22 de Outubro de 1999.
+Declaração n.º 34/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 13 de Janeiro de 2000, revogou o despacho de 19 de Maio de 1999, que declarou, a pedido da Junta de Freguesia de Oiã, a utilidade pública da expropriação de uma parcela de terreno sita no lugar de Vieiro de Baixo, na freguesia de Oiã, no concelho de Oliveira do Bairro, com a área de 350 m2, pertencente a [nome], necessária à implantação do jardim e parque de diversões em Vieiro, na freguesia de Oiã, no concelho de Oliveira do Bairro, publicado no Diário da República, 2.ª série, n.º 247, de 22 de Outubro de 1999.
 
 O despacho de revogação referido teve como fundamento o facto de a Junta de Freguesia de Oiã ter chegado a acordo com o proprietário, nos termos do qual o mesmo vende todo o prédio à Junta de Freguesia.
 

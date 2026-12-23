@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1402737:por
 title: Portaria n.º 20/2012
 short_title: null
-summary: Concessão da Medalha de Serviços Distintos, Grau Prata, ao Tenente-Coronel PA Élio José da Silva Santos
+summary: Concessão da Medalha de Serviços Distintos, Grau Prata, ao Tenente-Coronel PA [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 20/2012
 
-Atento o louvor concedido pelo Diretor-Geral da Polícia Judiciária Militar, em substituição, em 21 de dezembro de 2011, ao Tenente-Coronel PA, NIP 024562-D, Élio José da Silva Santos, considero que o seu desempenho nas funções que lhe foram confiadas na PJM, nos últimos sete anos e meio, satisfaz os requisitos expressos no artigo 13.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, porquanto da sua ação resultou honra e lustre para a PJM, para o Ministério da Defesa Nacional e para o País.
+Atento o louvor concedido pelo Diretor-Geral da Polícia Judiciária Militar, em substituição, em 21 de dezembro de 2011, ao Tenente-Coronel PA, NIP [número], [nome], considero que o seu desempenho nas funções que lhe foram confiadas na PJM, nos últimos sete anos e meio, satisfaz os requisitos expressos no artigo 13.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, porquanto da sua ação resultou honra e lustre para a PJM, para o Ministério da Defesa Nacional e para o País.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no artigo 13.º e na alínea b) do artigo 16.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a medalha de serviços distintos, grau prata, ao Tenente-Coronel PA Élio José da Silva Santos.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no artigo 13.º e na alínea b) do artigo 16.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a medalha de serviços distintos, grau prata, ao Tenente-Coronel PA [nome].
 
 9 de janeiro de 2012. - O Ministro da Defesa Nacional, José Pedro Correia de Aguiar-Branco.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 3/2001 (2.ª série) - AP. - Por deliberação do conselho de administração deste Hospital de 14 de Dezembro de 2000:
 
-Autorizada a prática do regime de horário acrescido de quarenta e duas horas semanais à enfermeira-chefe Maria Fernanda Almeida de São João Antunes, com início a 15 de Novembro de 2000, pelo período de um ano. (Isento de fiscalização do Tribunal de Contas.)
+Autorizada a prática do regime de horário acrescido de quarenta e duas horas semanais à enfermeira-chefe [nome], com início a 15 de Novembro de 2000, pelo período de um ano. (Isento de fiscalização do Tribunal de Contas.)
 
 15 de Dezembro de 2000. - O Administrador-Delegado, José Manuel Lopes Martins.

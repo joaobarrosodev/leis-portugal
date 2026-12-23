@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ Assim:
 
 Nos termos das alíneas d) e g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1.º É nomeado gestor da iniciativa comunitária INTERREG III o licenciado José Mariano dos Santos Soeiro, junto do Ministro do Planeamento, com o estatuto de encarregado de missão, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, para proceder à gestão técnica, administrativa e financeira dos programas da iniciativa comunitária INTERREG III, nos termos do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, com a remuneração correspondente a presidente do conselho de administração de empresa pública do grupo B, nível 1, suportada pelo orçamento da Direcção-Geral de Desenvolvimento Regional do Ministério do Planeamento.
+1.º É nomeado gestor da iniciativa comunitária INTERREG III o licenciado [nome], junto do Ministro do Planeamento, com o estatuto de encarregado de missão, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, para proceder à gestão técnica, administrativa e financeira dos programas da iniciativa comunitária INTERREG III, nos termos do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, com a remuneração correspondente a presidente do conselho de administração de empresa pública do grupo B, nível 1, suportada pelo orçamento da Direcção-Geral de Desenvolvimento Regional do Ministério do Planeamento.
 
 2.º O gestor referido no número anterior será coadjuvado, especialmente no que respeita às vertentes do programa INTERREG III que envolvam um esforço de cooperação externa mais acentuada, por um subgestor com o estatuto de encarregado de missão, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, com a remuneração correspondente a vice-presidente do conselho de administração de empresa pública do grupo B, nível 1, suportada pelo orçamento da Direcção-Geral de Desenvolvimento Regional.
 

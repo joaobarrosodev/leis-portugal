@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Declaração n.º 176/2008
 
-Declara-se que fica sem efeito a inclusão de Rui Santos Brás Bernardo, capitão do Estado-Maior do Exército, no Diário da República, n.º 21, de 31 de Janeiro de 2005 (aviso n.º 831/2005, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], capitão do Estado-Maior do Exército, no Diário da República, n.º 21, de 31 de Janeiro de 2005 (aviso n.º 831/2005, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de Maria Lúcia Azevedo Lima Ferreira, professora do Agrupamento de Escolas Dr. Francisco Sanches, no Diário da República, n.º 27, de 7 de Fevereiro de 2008 (aviso n.º 2946/2008, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], professora do Agrupamento de Escolas Dr. [nome], no Diário da República, n.º 27, de 7 de Fevereiro de 2008 (aviso n.º 2946/2008, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 28 de Abril de 2008. - O Presidente do Conselho Directivo, Francisco Bandeira.

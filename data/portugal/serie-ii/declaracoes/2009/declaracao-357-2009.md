@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2778071:por
 title: Declaração n.º 357/2009
 short_title: null
-summary: Punido com a pena disciplinar de reforma compulsiva o cabo n.º 1840095, José Manuel Escarduça Canhão, do Comando
-  Territorial de Portalegre
+summary: Punido com a pena disciplinar de reforma compulsiva o cabo n.º [número], [nome], do Comando Territorial de Portalegre
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Declaração n.º 357/2009
 
-Por despacho do Secretário de Estado da Administração Interna de 14 de Setembro de 2009, foi punido com a pena disciplinar de reforma compulsiva, por violação do dever de zelo, previsto nos n.os 1 e n.º 2, alínea b), do artigo 12.º do RDGNR, conjugado com o artigo 30.º da secção ii do capítulo iii da parte ii do Regulamento Geral do Serviço da Guarda Nacional Republicana (RGSGNR), aprovado pela [Portaria n.º 722/85](https://diariodarepublica.pt/dr/detalhe/portaria/722-1985-621946), de 25 de Setembro, com referência ao n.º 2 do artigo 8.º do RDGNR, do dever de isenção, previsto nos n.os 1 e n.º 2, alíneas a), do artigo 13.º do Regulamento de Disciplina da Guarda (RDGNR), aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o cabo n.º 1840095, José Manuel Escarduça Canhão, do Comando Territorial de Portalegre da Guarda Nacional Republicana. (Esta declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento de Disciplina.)
+Por despacho do Secretário de Estado da Administração Interna de 14 de Setembro de 2009, foi punido com a pena disciplinar de reforma compulsiva, por violação do dever de zelo, previsto nos n.os 1 e n.º 2, alínea b), do artigo 12.º do RDGNR, conjugado com o artigo 30.º da secção ii do capítulo iii da parte ii do Regulamento Geral do Serviço da Guarda Nacional Republicana (RGSGNR), aprovado pela [Portaria n.º 722/85](https://diariodarepublica.pt/dr/detalhe/portaria/722-1985-621946), de 25 de Setembro, com referência ao n.º 2 do artigo 8.º do RDGNR, do dever de isenção, previsto nos n.os 1 e n.º 2, alíneas a), do artigo 13.º do Regulamento de Disciplina da Guarda (RDGNR), aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o cabo n.º [número], [nome], do Comando Territorial de Portalegre da Guarda Nacional Republicana. (Esta declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento de Disciplina.)
 
 23 de Setembro de 2009. - O Director de Justiça e Disciplina, Libertário Poeiras Fróis, tenente-coronel de infantaria.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1418286:por
 title: Deliberação n.º 2739/2008
 short_title: null
-summary: Recolocação da assistente eventual de patologia clínica Sandra Maria Almeida Silva
+summary: Recolocação da assistente eventual de patologia clínica [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 2739/2008
 
-Por deliberação de 14 de Agosto de 2008 do Conselho Directivo da ACSS, foi recolocada nesta Instituição, em contrato administrativo de provimento a Assistente Eventual de Patologia Clínica - Sandra Maria de Almeida da Silva, à data de 01 de Outubro de 2008. (Isento de fiscalização prévia do Tribunal de Contas)
+Por deliberação de 14 de Agosto de 2008 do Conselho Directivo da ACSS, foi recolocada nesta Instituição, em contrato administrativo de provimento a Assistente Eventual de Patologia Clínica - [nome], à data de 01 de Outubro de 2008. (Isento de fiscalização prévia do Tribunal de Contas)
 
 13 de Outubro de 2008. - A Presidente do Conselho de Administração, Adelaide Belo.

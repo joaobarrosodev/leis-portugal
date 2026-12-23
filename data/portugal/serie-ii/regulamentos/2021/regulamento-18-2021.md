@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:153180904:por
 title: Regulamento n.º 18/2021
 short_title: null
-summary: Regulamento da Feira de Artesanato da Batalha
+summary: Regulamento da Feira de Artesanato [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +110,11 @@ validation:
 
 # Regulamento n.º 18/2021
 
-Adolfo Manuel dos Santos Marques de Sousa, Diretor Municipal da Presidência torna público, ao abrigo da competência delegada através da Ordem de Serviço n.º I/343222/18/CMP, de 4 de outubro, que, em reunião do Executivo Municipal de 23 de novembro de 2020, e por deliberação da Assembleia Municipal de 3 de dezembro de 2020, foi aprovado o Regulamento da Feira de Artesanato da Batalha que para os devidos efeitos legais a seguir se publica.
+Adolfo Manuel dos Santos Marques de Sousa, Diretor Municipal da Presidência torna público, ao abrigo da competência delegada através da Ordem de Serviço n.º I/343222/18/CMP, de 4 de outubro, que, em reunião do Executivo Municipal de 23 de novembro de 2020, e por deliberação da Assembleia Municipal de 3 de dezembro de 2020, foi aprovado o Regulamento da Feira de Artesanato [nome] que para os devidos efeitos legais a seguir se publica.
 
 18 de dezembro de 2020. - O Diretor Municipal da Presidência, Adolfo Sousa.
 
-Regulamento Municipal da Feira de Artesanato da Batalha
+Regulamento Municipal da Feira de Artesanato [nome]
 
 Nota justificativa
 
@@ -120,7 +122,7 @@ O Município do Porto tem orientado um conjunto de políticas ativas a vários n
 
 A cidade do Porto é um destino que pretende contribuir para preservar e evidenciar o artesanato de cariz tradicional que foi desenvolvendo a sua atividade ao longo dos anos.
 
-O Município entendeu que a revisão do Regulamento da Feira de Artesanato da Batalha é uma oportunidade no sentido da salvaguarda e da importância da "atividade artesanal", como atividade económica, de reconhecido valor cultural, turístico e social, que deve ser preservada e evidenciada como grande montra da cidade.
+O Município entendeu que a revisão do Regulamento da Feira de Artesanato [nome] é uma oportunidade no sentido da salvaguarda e da importância da "atividade artesanal", como atividade económica, de reconhecido valor cultural, turístico e social, que deve ser preservada e evidenciada como grande montra da cidade.
 
 O procedimento de alteração regulamentar cumpriu as formalidades previstas nos artigos 98.º e seguintes do Código do Procedimento Administrativo, designadamente, a submissão do projeto de regulamento a consulta publica conforme o disposto no artigo 101.º do CPA,
 
@@ -132,7 +134,7 @@ Disposições gerais
 
 ###### Artigo 1.º — Objeto e âmbito
 
-1 - O presente Regulamento Municipal estabelece o modo de organização e funcionamento da Feira de Artesanato da Batalha, no Município do Porto, definindo:
+1 - O presente Regulamento Municipal estabelece o modo de organização e funcionamento da Feira de Artesanato [nome], no Município do Porto, definindo:
 
 a) As regras de funcionamento;
 
@@ -142,7 +144,7 @@ c) Os critérios de seleção;
 
 d) As condições de ocupação.
 
-2 - O teor inscrito neste Regulamento aplica-se a todos os artesãos que participem na Feira de Artesanato da Batalha.
+2 - O teor inscrito neste Regulamento aplica-se a todos os artesãos que participem na Feira de Artesanato [nome].
 
 3 - Designa-se por "atividade artesanal", a atividade económica, de reconhecido valor cultural e social, que assenta na produção, restauro ou reparação de bens de valor artístico ou utilitário, de raiz tradicional ou contemporânea, e na prestação de serviços de igual natureza, de acordo com o conceito previsto no [Decreto-Lei n.º 110/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2002-304327), de 16 de abril, que aprova o estatuto do artesão e da unidade produtiva artesanal e define o respetivo processo de reconhecimento.
 
@@ -152,7 +154,7 @@ d) As condições de ocupação.
 
 São objetivos do presente Regulamento:
 
-a) Criar um conjunto de regras que possibilitem uma melhor organização e funcionamento da Feira de Artesanato da Batalha;
+a) Criar um conjunto de regras que possibilitem uma melhor organização e funcionamento da Feira de Artesanato [nome];
 
 b) Preservar os artesãos e o artesanato, enquanto atividade de reconhecido valor cultural e social;
 
@@ -160,7 +162,7 @@ c) Mostrar ao cidadão residente, não residente e turista a arte de manufatura,
 
 ###### Artigo 3.º — Localização
 
-1 - A Feira de Artesanato da Batalha localiza-se no Largo de Santo Ildefonso, na União de Freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, conforme planta constante do Anexo I.
+1 - A Feira de Artesanato [nome] localiza-se no Largo de Santo Ildefonso, na União de Freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, conforme planta constante do Anexo I.
 
 2 - A localização da feira respeita o mercado e a economia local, mormente no que concerne às regras de livre concorrência entre os agentes económicos.
 
@@ -170,7 +172,7 @@ c) Mostrar ao cidadão residente, não residente e turista a arte de manufatura,
 
 ###### Artigo 4.º — Horário de funcionamento e periodicidade
 
-1 - A Feira de Artesanato de Batalha realiza-se todos os dias úteis e não úteis entre as 9h00 e as 18h00.
+1 - A Feira de Artesanato [nome] realiza-se todos os dias úteis e não úteis entre as 9h00 e as 18h00.
 
 2 - Entre 1 de maio e 31 de outubro, e épocas festivas, o Município do Porto determinará o horário de funcionamento, de acordo com contexto de saúde pública ou outro que se vier a revelar importante para a estratégia Municipal.
 
@@ -216,7 +218,7 @@ l) Outras informações consideradas úteis.
 
 ###### Artigo 8.º — Critérios de seleção
 
-Só são admitidos a concurso para atribuição de ocupação de espaço público na Feira de Artesanato da Batalha os candidatos que preencham os seguintes requisitos:
+Só são admitidos a concurso para atribuição de ocupação de espaço público na Feira de Artesanato [nome] os candidatos que preencham os seguintes requisitos:
 
 a) Carta da Unidade Produtiva Artesanal;
 
@@ -252,7 +254,7 @@ Os espaços de venda que, por aplicação das alíneas a), b), c) e d) do artigo
 
 ###### Artigo 13.º — Taxas
 
-A atribuição do direito de ocupação de lugar na Feira de Artesanato da Batalha implica o pagamento da taxa mensal estabelecida no Anexo G.1 da Tabela de Taxas Municipais, anexa ao Código Regulamentar do Município do Porto.
+A atribuição do direito de ocupação de lugar na Feira de Artesanato [nome] implica o pagamento da taxa mensal estabelecida no Anexo G.1 da Tabela de Taxas Municipais, anexa ao Código Regulamentar do Município do Porto.
 
 ###### Artigo 14.º — Direitos dos Artesãos
 

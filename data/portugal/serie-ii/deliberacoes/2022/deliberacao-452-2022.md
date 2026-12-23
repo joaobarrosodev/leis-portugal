@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:181847876:por
 title: Deliberação n.º 452/2022
 short_title: null
-summary: Nomeação da técnica Cláudia Joana Correia Araújo na categoria de técnico superior das áreas de diagnóstico e terapêutica
-  especialista da profissão da área de análises clínicas e de saúde pública
+summary: Nomeação da técnica [nome] na categoria de técnico superior das áreas de diagnóstico e terapêutica especialista da
+  profissão da área de análises clínicas e de saúde pública
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Nomeação da Técnica Superior das Áreas de Diagnóstico e Terapêutica na categoria de Técnico Superior das Áreas de Diagnóstico e Terapêutica Especialista da Área de Análises Clínicas e de Saúde Pública
 
-Na sequência de procedimento concursal comum, cujo aviso de abertura ([Aviso n.º 20758/2020](https://diariodarepublica.pt/dr/detalhe/aviso/20758-2020-152015882)), foi publicado no Diário da República, 2.ª série, n.º 248, de 23 de dezembro de 2020), e após deliberação do Conselho de Administração da Unidade Local de Saúde do Alto Minho, E. P. E., de 10 de março de 2022, a Técnica Cláudia Joana Correia Araújo, é nomeada na categoria de Técnico Superior das Áreas de Diagnóstico e Terapêutica Especialista da profissão da Área de Análises Clínicas e de Saúde Pública, no mapa de pessoal da Unidade Local de Saúde do Alto Minho, E. P. E., na primeira posição remuneratória, com efeitos à data da publicação da presente deliberação.
+Na sequência de procedimento concursal comum, cujo aviso de abertura ([Aviso n.º 20758/2020](https://diariodarepublica.pt/dr/detalhe/aviso/20758-2020-152015882)), foi publicado no Diário da República, 2.ª série, n.º 248, de 23 de dezembro de 2020), e após deliberação do Conselho de Administração da Unidade Local de Saúde do Alto Minho, E. P. E., de 10 de março de 2022, a Técnica [nome], é nomeada na categoria de Técnico Superior das Áreas de Diagnóstico e Terapêutica Especialista da profissão da Área de Análises Clínicas e de Saúde Pública, no mapa de pessoal da Unidade Local de Saúde do Alto Minho, E. P. E., na primeira posição remuneratória, com efeitos à data da publicação da presente deliberação.
 
 14 de março de 2022. - O Presidente do Conselho de Administração, Dr. António Franklim Ribeiro Ramos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Para os efeitos previstos no n.º 9 do artigo 21.º da [Portaria n.º 83-A/2009]
 
 Para o referido efeito republica-se a constituição do júri na íntegra:
 
-Presidente: Dr.ª Ângela Maria Ribeiro Soares, Técnica Superior;
+Presidente: Dr.ª [nome], Técnica Superior;
 
-Vogais efectivos: Maria Teresa da Rocha Matos Carneiro, Coordenadora Técnica da Secção de Pessoal e Eng.º Vítor Manuel Rodrigues Lourenço Serro, Técnico Superior;
+Vogais efectivos: [nome], Coordenadora Técnica da Secção de Pessoal e Eng.º [nome], Técnico Superior;
 
-Vogais suplentes: Dr. Fernando José Aleixo, Chefe de Divisão Administrativa e Financeira e Eng.º Miguel Nuno Penteado Dias da Costa, Técnico Superior.
+Vogais suplentes: Dr. [nome], Chefe de Divisão Administrativa e Financeira e Eng.º [nome], Técnico Superior.
 
 Rectifica-se ainda, os pontos 9.1.3 e 9.2.3.
 

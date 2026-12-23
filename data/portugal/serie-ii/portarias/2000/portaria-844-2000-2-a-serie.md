@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ Portaria n.º 844/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Força 
 
 Quadro de oficiais TOCART:
 
-CAP TOCART Q (013256-L) Carlos Carvalho Celorico Medeiros - COFA.
+CAP TOCART Q ([número]) [nome] - COFA.
 
 Conta esta situação desde 1 de Maio de 2000.
 
-2 de Maio de 2000. - Por subdelegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director de Pessoal, João Manuel Mendes de Oliveira, major-general piloto aviador.
+2 de Maio de 2000. - Por subdelegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director de Pessoal, [nome], major-general piloto aviador.

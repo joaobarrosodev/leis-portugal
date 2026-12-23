@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1252872:por
 title: Deliberação n.º 1892/2010
 short_title: null
-summary: Nomeação do coordenador do Gabinete Médico-Legal de Beja Dr. Joaquin de Toro Lopez
+summary: Nomeação do coordenador do Gabinete Médico-Legal de Beja Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I. P., proferida em sessão de 29.06.2010:
 
-Dr. Joaquin de Toro Lopez - nomeado coordenador do Gabinete Médico-Legal de Beja, em comissão de serviço, por um período de 3 anos a partir de 1 de Julho de 2010, nos termos do n.º 1 do artigo 13.º do [Decreto-Lei n.º 131/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2007-521004), de 27 de Abril.
+Dr. [nome] - nomeado coordenador do Gabinete Médico-Legal de Beja, em comissão de serviço, por um período de 3 anos a partir de 1 de Julho de 2010, nos termos do n.º 1 do artigo 13.º do [Decreto-Lei n.º 131/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2007-521004), de 27 de Abril.
 
 7 de Outubro de 2010. - O Director do Departamento de Administração Geral, Carlos Dias.
 

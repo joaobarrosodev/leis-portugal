@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Declaração n.º 266/2003 (2.ª série)
 
-Declaração n.º 266/2003 (2.ª série). - Por despacho exarado pelo presidente do conselho directivo em 16 de Junho de 2003, foi autorizado o regresso ao serviço, após licença sem vencimento de longa duração, do assistente administrativo João Martins Coelho. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Declaração n.º 266/2003 (2.ª série). - Por despacho exarado pelo presidente do conselho directivo em 16 de Junho de 2003, foi autorizado o regresso ao serviço, após licença sem vencimento de longa duração, do assistente administrativo [nome]. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 13 de Agosto de 2003. - A Directora, Filomena Bordalo.

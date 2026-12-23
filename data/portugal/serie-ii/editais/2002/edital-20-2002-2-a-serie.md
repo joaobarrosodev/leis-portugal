@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,35 +92,35 @@ validation:
 
 # Edital n.º 20/2002 (2.ª série)
 
-Edital n.º 20/2002 (2.ª série). - Por despacho de 12 de Dezembro de 2001 do vice-reitor da Universidade Técnica de Lisboa, proferido por delegação, Prof. Doutor Fernando Manuel Ramôa Cardoso Ribeiro, é constituído, de acordo com o estabelecido no artigo 46.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo edital n.º 383/2001 (2.ª série), publicado no Diário da República, 2.ª série, n.º 122, de 26 de Maio de 2001, para provimento de um lugar de professor associado do Departamento de Química Agrícola e Ambiental, na área de Química Agrícola e Ambiental do Instituto Superior de Agronomia, nos seguinte termos:
+Edital n.º 20/2002 (2.ª série). - Por despacho de 12 de Dezembro de 2001 do vice-reitor da Universidade Técnica de Lisboa, proferido por delegação, Prof. [nome], é constituído, de acordo com o estabelecido no artigo 46.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo edital n.º 383/2001 (2.ª série), publicado no Diário da República, 2.ª série, n.º 122, de 26 de Maio de 2001, para provimento de um lugar de professor associado do Departamento de Química Agrícola e Ambiental, na área de Química Agrícola e Ambiental do Instituto Superior de Agronomia, nos seguinte termos:
 
 Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor José Filipe Santos Oliveira, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Doutor João Filipe Coutinho Mendes, professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
+Doutor [nome], professor catedrático da Universidade de Trás-os-Montes e Alto Douro.
 
-Doutor José Manuel Pereira Vieira, professor catedrático da Universidade do Minho.
+Doutor [nome], professor catedrático da Universidade do Minho.
 
-Doutor Edgar da Conceição e Sousa, professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutora Amarilis Paula Alberti de Varennes e Mendonça, professora catedrática do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutor Raul Filipe Xisto Bruno de Sousa, professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutora Maria Luísa Duarte Martins Beirão da Costa, professora catedrática do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutor Jorge Ferro Silva Menezes, professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutor Ernesto José de Melo Pestana de Vasconcelos, professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutora Elizabeth da Costa Neves Fernandes de Almeida Duarte, professora catedrática do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Doutor Rui Manuel Furtado Bezerra, professor associado da Universidade de Trás-os-Montes e Alto Douro.
+Doutor [nome], professor associado da Universidade de Trás-os-Montes e Alto Douro.
 
-Doutora Maria Manuel Pereira Mendes Neto, professora associada do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Doutora [nome], professora associada do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

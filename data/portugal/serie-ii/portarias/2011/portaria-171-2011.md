@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3407342:por
 title: Portaria n.º 171/2011
 short_title: null
-summary: Constituição da comissão de delimitação do processo de delimitação do domínio público marítimo requerida por João
-  Pedro Simões Santa-Rita Fernandes e Ana Margarida Simões Santa-Rita Fernandes
+summary: Constituição da comissão de delimitação do processo de delimitação do domínio público marítimo requerida por [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +99,7 @@ validation:
 
 De acordo com o disposto no artigo 12.º do [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de Outubro, os processos de delimitação do domínio público hídrico pendentes em 27 de Outubro de 2007 são apreciados ao abrigo e nos termos das normas procedimentais aplicáveis à data do seu início, sem prejuízo do disposto na [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de Novembro.
 
-Encontra-se pendente o processo de delimitação do domínio público marítimo na confrontação com um prédio sito na Rua de Baixo, actual Rua do Coronel Barreto, 3 e 4, Ericeira, concelho de Mafra, requerida por João Pedro Simões Santa-Rita Fernandes e Ana Margarida Simões Santa-Rita Fernandes, que corre os seus termos na Comissão do Domínio Público Marítimo sob o n.º 4513/06.
+Encontra-se pendente o processo de delimitação do domínio público marítimo na confrontação com um prédio sito na Rua de Baixo, actual Rua [morada] e 4, Ericeira, concelho de Mafra, requerida por [nome], que corre os seus termos na Comissão do Domínio Público Marítimo sob o n.º 4513/06.
 
 Tendo a Comissão do Domínio Público Marítimo proferido parecer favorável ao seguimento do processo, importa proceder à nomeação da correspondente comissão de delimitação.
 
@@ -106,7 +107,7 @@ Assim, nos termos e para os efeitos do disposto no n.º 2 do artigo 17.º da [Le
 
 ###### Artigo 1.º — Comissão de delimitação
 
-É constituída a comissão de delimitação do processo de delimitação do domínio público marítimo na confrontação com um prédio sito na Rua de Baixo, actual Rua do Coronel Barreto, 3 e 4, Ericeira, concelho de Mafra, requerida por João Pedro Simões Santa-Rita Fernandes e Ana Margarida Simões Santa-Rita Fernandes, que corre os seus termos na Comissão do Domínio Público Marítimo sob o n.º 4513/06, com a seguinte composição:
+É constituída a comissão de delimitação do processo de delimitação do domínio público marítimo na confrontação com um prédio sito na Rua de Baixo, actual Rua [morada] e 4, Ericeira, concelho de Mafra, requerida por [nome], que corre os seus termos na Comissão do Domínio Público Marítimo sob o n.º 4513/06, com a seguinte composição:
 
 a) Um representante do Instituto da Água, I. P., que preside;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,147 +94,147 @@ Autorizada a reclassificação do pessoal das carreiras dos serviços gerais, pr
 
 Cozinheiro, em auxiliar de acção médica:
 
-Ana Ferreira de Oliveira e Silva.
+[nome].
 
-António de Sousa Aguiar.
+[nome].
 
-António Lopes do Amaral.
+[nome].
 
-Cândida de Jesus dos Santos Saraiva Sampaio.
+[nome].
 
-Ercília Correia Marques.
+[nome].
 
-Julieta de Campos e Sousa.
+[nome].
 
-Manuela Rosa Oliveira Carvalho Marques Espírito Santo.
+[nome].
 
-Maria Celeste de Almeida Lopes.
+[nome].
 
-Regina Fátima Pereira Fernandes Dias.
+[nome].
 
 Operador de lavandaria, em auxiliar de acção médica:
 
-Adelino Lopes Peixoto.
+[nome].
 
-Álvaro de Figueiredo Loureiro.
+[nome].
 
-Alzira Correia de Oliveira.
+[nome].
 
-Alzira de Jesus Lopes.
+[nome].
 
-Ercília Correia de Oliveira.
+[nome].
 
-Laurinda Teixeira Carpinteiro.
+[nome].
 
-Lucinda Lopes Neto.
+[nome].
 
-Maria Cidália Cardoso Lopes.
+[nome].
 
-Maria da Conceição Rodrigues da Cruz.
+[nome].
 
-Maria do Carmo Pereira Gonçalo.
+[nome].
 
-Maria do Nascimento Marques Figueiredo.
+[nome].
 
-Maria Ilda Rodrigues da Cruz.
+[nome].
 
-Maria Teresa Figueiredo Coelho.
+[nome].
 
-Regina de Figueiredo.
+[nome].
 
 Auxiliar de alimentação, em auxiliar de acção médica:
 
-Adelaide da Costa Campos Marques.
+[nome].
 
-Ana Isabel de Sousa Rodrigues.
+[nome].
 
-Ana Maria Figueiredo Bento.
+[nome].
 
-Felisbela Maria da Silva Pereira dos Santos.
+[nome].
 
-Fernanda Maria Matos Gouveia Costa.
+[nome].
 
-Isabel Cartela Sendela de Sousa.
+[nome].
 
-Joaquim Francisco da Silva Sousa.
+[nome].
 
-José de Almeida Fernandes.
+[nome].
 
-José Marcelo da Natividade Lopes.
+[nome].
 
-Margarida Maria Morgado Ferreira.
+[nome].
 
-Maria Alcina Fonte Santos Lopes.
+[nome].
 
-Maria Amélia Almeida Pereira de Oliveira.
+[nome].
 
-Maria Armanda Gomes Mendonça.
+[nome].
 
-Maria Augusta Mendes Figueiredo.
+[nome].
 
-Maria Clara Soares de Lemos.
+[nome].
 
-Maria Cristina Benigno Caldas.
+[nome].
 
-Maria da Glória Figueiredo Santos.
+[nome].
 
-Maria da Graça Fernandes Soares Ferreira.
+[nome].
 
-Maria de Fátima Almeida Lopes.
+[nome].
 
-Maria Donzília Ferreira de Almeida Oliveira.
+[nome].
 
-Maria dos Anjos da Conceição de Oliveira Martins.
+[nome].
 
-Maria Elisa Amaral Monteiro Novo.
+[nome].
 
-Maria Eugénia de Jesus Ferreira Morais.
+[nome].
 
-Maria Luísa de Melo Sobral Mota.
+[nome].
 
-Maria Lurdes Conceição Figueiredo.
+[nome].
 
-Maria Vitória Fernandes Vaz Silva.
+[nome].
 
-Paula Fernandes Rodrigues.
+[nome].
 
-Sara dos Prazeres Loureiro de Almeida.
+[nome].
 
 Auxiliar de alimentação, em auxiliar de apoio e vigilância:
 
-José Pereira Ferreira.
+[nome].
 
 Auxiliar de apoio e vigilância, em auxiliar de acção médica:
 
-Albano de Melo Coelho da Silva.
+[nome].
 
-Álvaro Marques Loureiro.
+[nome].
 
-Ana Carla Cardoso Palhares de Sá.
+[nome].
 
-António Oliveira Lourenço.
+[nome].
 
-Arlete Marques dos Santos.
+[nome].
 
-Baltazar Rodrigues Correia.
+[nome].
 
-José Alberto Meneses Gouveia.
+[nome].
 
-José Correia Soares.
+[nome].
 
-Leonor Almeida Borges Sousa.
+[nome].
 
-Luísa Maria Simões Loureiro.
+[nome].
 
-Maria Irene Correia de Almeida.
+[nome].
 
-Maria Regina Loureiro Pais da Silva.
+[nome].
 
-Paulo Delfim de Sousa Morgado.
+[nome].
 
-Virgílio Neves Costa Figueiredo.
+[nome].
 
-Zulmira do Vale Martins Ferreira.
+[nome].
 
 Nos termos do disposto no artigo 7.º do [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro, o tempo de serviço prestado na categoria e escalão detidos conta como prestado na categoria e escalão da nova categoria.
 

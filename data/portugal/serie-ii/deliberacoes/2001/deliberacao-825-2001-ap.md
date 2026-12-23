@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 825/2001 - AP. - Por deliberação de 5 de Fevereiro de 2001 do conselho de administração:
 
-Cláudia Sofia Mota Ribeiro - celebrado contrato a termo certo em 5 de Fevereiro de 2001, por três meses, eventualmente renovável por um único e igual período, ao abrigo dos n.os 3 e 4 do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para exercer funções idênticas à categoria de técnica de anatomia patológica de 2.ª classe.
+[nome] - celebrado contrato a termo certo em 5 de Fevereiro de 2001, por três meses, eventualmente renovável por um único e igual período, ao abrigo dos n.os 3 e 4 do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para exercer funções idênticas à categoria de técnica de anatomia patológica de 2.ª classe.
 
 22 de Março de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

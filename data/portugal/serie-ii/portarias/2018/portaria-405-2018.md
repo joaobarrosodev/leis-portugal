@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:115991748:por
 title: Portaria n.º 405/2018
 short_title: null
-summary: Participação nacional na operação militar da União Europeia EUNAVFOR MED SOPHIA
+summary: Participação nacional na operação militar da União Europeia [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,19 +112,19 @@ validation:
 
 # Portaria n.º 405/2018
 
-A operação militar da União Europeia EUNAVFOR MED SOPHIA tem como missão contribuir para o desmantelamento do modelo de negócio das redes de introdução clandestina de migrantes e de tráfico de pessoas na zona sul do Mediterrâneo central.
+A operação militar da União Europeia [nome] tem como missão contribuir para o desmantelamento do modelo de negócio das redes de introdução clandestina de migrantes e de tráfico de pessoas na zona sul do Mediterrâneo central.
 
 Portugal, na qualidade de membro da União Europeia, mantém o seu empenho nesta operação, contribuindo com os meios necessários para o cumprimento das suas missões principais.
 
-O estatuto dos militares das Forças Armadas envolvidos em missões humanitárias e de paz, fora do território nacional, no quadro dos compromissos internacionais assumidos por Portugal, está definido no [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, alterado pelos [Decretos-Leis n.os 348/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/348-1999-533780), de 27 de agosto, e [299/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/299-2003-440082), de 4 de dezembro, e aplica-se aos militares das Forças Armadas envolvidos na operação militar da União Europeia EUNAVFOR MED SOPHIA.
+O estatuto dos militares das Forças Armadas envolvidos em missões humanitárias e de paz, fora do território nacional, no quadro dos compromissos internacionais assumidos por Portugal, está definido no [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, alterado pelos [Decretos-Leis n.os 348/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/348-1999-533780), de 27 de agosto, e [299/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/299-2003-440082), de 4 de dezembro, e aplica-se aos militares das Forças Armadas envolvidos na operação militar da União Europeia [nome].
 
-O Conselho Superior de Defesa Nacional emitiu parecer favorável sobre a participação de Portugal na operação militar da União Europeia EUNAVFOR MED SOPHIA, nos termos da alínea g) do n.º 1 do artigo 17.º da Lei de Defesa Nacional, aprovada pela [Lei Orgânica n.º 1-B/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/52-2009-492378), de 7 de julho, alterada e republicada pela [Lei Orgânica n.º 5/2014](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2014-56384876), de 29 de agosto.
+O Conselho Superior de Defesa Nacional emitiu parecer favorável sobre a participação de Portugal na operação militar da União Europeia [nome], nos termos da alínea g) do n.º 1 do artigo 17.º da Lei de Defesa Nacional, aprovada pela [Lei Orgânica n.º 1-B/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/52-2009-492378), de 7 de julho, alterada e republicada pela [Lei Orgânica n.º 5/2014](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2014-56384876), de 29 de agosto.
 
 A presente decisão do Governo foi comunicada à Assembleia da República, nos termos do artigo 3.º da [Lei n.º 46/2003](https://diariodarepublica.pt/dr/detalhe/lei/46-2003-656130), de 22 de agosto.
 
 Assim, nos termos do n.º 1 do artigo 12.º e das alíneas f) e n) do n.º 3 do artigo 14.º da Lei de Defesa Nacional, aprovada pela [Lei Orgânica n.º 1-B/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/52-2009-492378), de 7 de julho, alterada e republicada pela [Lei Orgânica n.º 5/2014](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2014-56384876), de 29 de agosto, e nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, alterado pelos [Decretos-Leis n.os 348/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/348-1999-533780), de 27 de agosto, e [299/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/299-2003-440082), de 4 de dezembro, manda o Governo, pelo Ministro da Defesa Nacional, o seguinte:
 
-1 - Fica o Chefe do Estado-Maior-General das Forças Armadas autorizado a empregar e sustentar, como contributo de Portugal para a operação militar da União Europeia EUNAVFOR MED SOPHIA, em 2018, o seguinte:
+1 - Fica o Chefe do Estado-Maior-General das Forças Armadas autorizado a empregar e sustentar, como contributo de Portugal para a operação militar da União Europeia [nome], em 2018, o seguinte:
 
 a) Uma aeronave P-3C CUP+ e um efetivo até 30 militares, por um período de um mês, com 80 horas de voo (80HV);
 
@@ -132,7 +134,7 @@ c) Dois militares destacados no Quartel-general da Operação (Operation Headqua
 
 d) Dois militares destacados no Quartel-general da Força (Force Headquarters - FHQ), embarcados, por um período de 12 meses.
 
-2 - Os encargos decorrentes da participação nacional na operação militar da União Europeia EUNAVFOR MED SOPHIA são suportados pela dotação orçamental inscrita para as Forças Nacionais Destacadas de 2018.
+2 - Os encargos decorrentes da participação nacional na operação militar da União Europeia [nome] são suportados pela dotação orçamental inscrita para as Forças Nacionais Destacadas de 2018.
 
 3 - A presente portaria revoga a [Portaria n.º 247/2017](https://diariodarepublica.pt/dr/detalhe/portaria/247-2017-108068721), de 31 de julho de 2017, publicada no Diário da República, 2.ª série, n.º 166, de 29 de agosto de 2017.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Delegação de Competências
 
-O Conselho de Gestão da Faculdade de Medicina da Universidade de Lisboa reuniu no dia 21 de Dezembro de 2009, com as presenças do director, Professor Doutor José Manuel Matos Fernandes e Fernandes, que presidiu, e dos vogais, Professor Doutor Joaquim Alexandre Ribeiro, subdirector, e o Mestre Luís António Martins Pais Pereira, secretário coordenador.
+O Conselho de Gestão da Faculdade de Medicina da Universidade de Lisboa reuniu no dia 21 de Dezembro de 2009, com as presenças do director, Professor Doutor José Manuel Matos Fernandes e Fernandes, que presidiu, e dos vogais, Professor Doutor [nome], subdirector, e o Mestre [nome], secretário coordenador.
 
 Ao abrigo do artigo n.º 95 da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, de acordo com os artigos 43.º a 45.º dos Estatutos da Faculdade de Medicina da Universidade de Lisboa, publicados no Diário da República, 2.ª série, n.º 40, de 26 de Fevereiro de 2009, e ainda nos termos do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e dos artigos 35.º e 41.º, do Código de Procedimento Administrativo, o Conselho de Gestão da Faculdade de Medicina da Universidade de Lisboa, deliberou o seguinte:
 
@@ -100,9 +102,9 @@ Ao abrigo do artigo n.º 95 da [Lei n.º 62/2007](https://diariodarepublica.pt/d
 
 a) No Director da Faculdade, Professor Doutor José Manuel Matos Fernandes e Fernandes, a competência para autorizar despesas e pagamentos de bens ou serviços, até ao montante de 125 000(euro);
 
-b) No Subdirector da Faculdade, Professor Doutor Joaquim Alexandre Ribeiro, a competência para autorizar despesas e pagamentos de bens ou serviços, até ao montante de 75 000(euro);
+b) No Subdirector da Faculdade, Professor Doutor [nome], a competência para autorizar despesas e pagamentos de bens ou serviços, até ao montante de 75 000(euro);
 
-c) No Secretário Coordenador, Mestre Luís António Martins Pais Pereira, a competência para autorizar despesas e pagamentos com a aquisição de bens e serviços até ao montante de 12 500(euro).
+c) No Secretário Coordenador, Mestre [nome], a competência para autorizar despesas e pagamentos com a aquisição de bens e serviços até ao montante de 12 500(euro).
 
 Os montantes referidos não incluem o imposto sobre o valor acrescentado (IVA).
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1654870:por
 title: Declaração de Rectificação n.º 2806/2009
 short_title: null
-summary: Rectificação da acumulação de funções públicas do enfermeiro Paulo Gomes dos Santos
+summary: Rectificação da acumulação de funções públicas do enfermeiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2806/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 208, de 27 de Outubro de 2008, a deliberação (extracto) n.º 2816/2008, relativo a Paulo Gomes dos Santos, rectifica-se que onde se lê: «autorizada a acumulação de funções públicas, na Escola Superior de Saúde de Leiria - Instituto Politécnico de Leiria» deve ler-se «autorizada a acumulação de funções públicas na Escola Superior de Educação - Instituto Politécnico de Leiria».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 208, de 27 de Outubro de 2008, a deliberação (extracto) n.º 2816/2008, relativo a [nome], rectifica-se que onde se lê: «autorizada a acumulação de funções públicas, na Escola Superior de Saúde de Leiria - Instituto Politécnico de Leiria» deve ler-se «autorizada a acumulação de funções públicas na Escola Superior de Educação - Instituto Politécnico de Leiria».
 
 6 de Novembro de 2009. - O Administrador, Licínio Oliveira de Carvalho.
 

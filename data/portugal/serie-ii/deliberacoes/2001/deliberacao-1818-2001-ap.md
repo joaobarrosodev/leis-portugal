@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1818/2001 - AP. - Por deliberação do conselho de administração do Hospital Distrital de Lagos de 12 de Setembro de 2001:
 
-Maria Ivone Andrade Nabais - nomeada provisoriamente, procedendo concurso interno, assistente de anestesiologia, do quadro de pessoal do Hospital Distrital de Lagos, em regime de dedicação exclusiva, quarenta e duas horas semanais, com efeitos à data da deliberação, por ter sido declarada a urgente conveniência de serviço. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada provisoriamente, procedendo concurso interno, assistente de anestesiologia, do quadro de pessoal do Hospital Distrital de Lagos, em regime de dedicação exclusiva, quarenta e duas horas semanais, com efeitos à data da deliberação, por ter sido declarada a urgente conveniência de serviço. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 26 de Setembro de 2001. - O Administrador-Delegado, Vítor de Carvalho Mota.

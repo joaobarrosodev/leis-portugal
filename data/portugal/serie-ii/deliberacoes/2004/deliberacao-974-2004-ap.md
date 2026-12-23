@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 974/2004 - AP. - Por deliberação de 29 de Abril de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo:
 
-Adelino Nélson Machado dos Santos, operário qualificado - autorizada a reclassificação profissional na carreira de pessoal operário altamente qualificado dos serviços de âmbito sub-regional, ao abrigo dos Decretos-Leis n.os [497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, e [518/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/518-1999-632400), de 10 de Dezembro, com efeitos reportados a 1 de Janeiro de 2000. (Não carece de fiscalização prévia.)
+[nome], operário qualificado - autorizada a reclassificação profissional na carreira de pessoal operário altamente qualificado dos serviços de âmbito sub-regional, ao abrigo dos Decretos-Leis n.os [497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, e [518/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/518-1999-632400), de 10 de Dezembro, com efeitos reportados a 1 de Janeiro de 2000. (Não carece de fiscalização prévia.)
 
 14 de Maio de 2004. - O Chefe da Divisão de Gestão de Recursos Humanos, Agostinho Ribeiro da Silva.

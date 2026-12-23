@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Acordo Coletivo de Empregador Público entre a Freguesia de Vila do Conde e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins.
 
-O presente Acordo Coletivo de Empregador Público (ACEP) é celebrado entre a Junta de Freguesia de Vila do Conde, representado pela sua Presidente, Maria Alcide Gonçalves Esteves de Aguiar, o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionarias e Afins, representado por Eduardo da Rocha Ferreira e Manuel Lopes de Castro na qualidade de Membros da Direção Nacional e mandatários nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL
+O presente Acordo Coletivo de Empregador Público (ACEP) é celebrado entre a Junta de Freguesia de Vila do Conde, representado pela sua Presidente, [nome], o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionarias e Afins, representado por [nome] na qualidade de Membros da Direção Nacional e mandatários nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL
 
 ### CAPÍTULO I — Âmbito e Vigência
 
@@ -337,16 +339,16 @@ Pelo Empregador Público:
 
 Pela Junta de Freguesia de Vila do Conde:
 
-Maria Alcide Gonçalves Esteves de Aguiar, na qualidade de Presidente da Junta de Freguesia de Vila do Conde e outorgando nos termos da deliberação, tomada em reunião ordinária de 10.02.2016, do órgão executivo da Freguesia de Vila do Conde.
+[nome], na qualidade de Presidente da Junta de Freguesia de Vila do Conde e outorgando nos termos da deliberação, tomada em reunião ordinária de 10.02.2016, do órgão executivo da Freguesia de Vila do Conde.
 
 Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Eduardo da Rocha Ferreira e Manuel Lopes de Castro, na qualidade de Membros da Direção Nacional e mandatários nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membros da Direção Nacional e mandatários nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Depositado em 8 de março de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 149/2016, a fls. 24 do Livro n.º 2.
 
-8 de março de 2016. - A Subdiretora-Geral (no âmbito de competência delegada - [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado em DR 2.ª série, n.º 210, de 30 de outubro), Sílvia Gonçalves.
+8 de março de 2016. - A Subdiretora-Geral (no âmbito de competência delegada - [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado em DR 2.ª série, n.º 210, de 30 de outubro), [nome].
 
 209470994

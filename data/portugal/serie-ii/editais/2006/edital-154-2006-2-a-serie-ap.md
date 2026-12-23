@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -139,7 +141,7 @@ Edital n.º 154/2006 (2.ª série) - AP. - Celso Manuel Gomes Ferreira, presiden
 
 O projecto encontra-se disponível para consulta na Secção de Expediente e Serviços Gerais, pelo que deverão os interessados aí apresentar as suas sugestões, por escrito e dirigidas ao presidente da Câmara, dentro do prazo supra-indicado e nas horas de normal expediente.
 
-E eu, Verónica de Brito Castro, técnica superior principal, o subscrevi.
+E eu, [nome], técnica superior principal, o subscrevi.
 
 2 de Março de 2006. - O Presidente da Câmara, Celso Manuel Gomes Ferreira.
 

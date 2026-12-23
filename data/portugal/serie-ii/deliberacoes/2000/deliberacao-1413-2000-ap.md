@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ validation:
 
 Deliberação n.º 1413/2000 - AP. - Por deliberação do conselho de administração em 6 de Julho de 2000:
 
-João Manuel Pimentel Cainé, enfermeiro nível 1 do quadro de pessoal deste Hospital - autorizado a acumular funções ao abrigo da alínea d) do n.º 2 do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, para exercer funções como auxiliar de ensino no 14.º Curso Superior de Enfermagem no ano lectivo de 1999-2000, com a carga horária de dezoito horas semanais.
+[nome], enfermeiro nível 1 do quadro de pessoal deste Hospital - autorizado a acumular funções ao abrigo da alínea d) do n.º 2 do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, para exercer funções como auxiliar de ensino no 14.º Curso Superior de Enfermagem no ano lectivo de 1999-2000, com a carga horária de dezoito horas semanais.
 
-José Alberto Teixeira Pires Pereira, enfermeiro nível 1 - autorizado a acumular funções ao abrigo da alínea d) do n.º 2 do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, para exercer funções como auxiliar de ensino no 15.º Curso Superior em Enfermagem no ano lectivo de 1999-2000, com a carga horária de dezoito horas semanais.
+[nome], enfermeiro nível 1 - autorizado a acumular funções ao abrigo da alínea d) do n.º 2 do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, para exercer funções como auxiliar de ensino no 15.º Curso Superior em Enfermagem no ano lectivo de 1999-2000, com a carga horária de dezoito horas semanais.
 
-Sónia Maria Barbosa Silva Carvalhido, enfermeira graduada do quadro de pessoal deste Hospital - autorizada a acumular funções ao abrigo da alínea d) do n.º 2 do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, para exercer funções como auxiliar de ensino no Curso Superior de Enfermagem no ano lectivo de 1999-2000, com a carga horária de dezoito horas semanais.
+[nome], enfermeira graduada do quadro de pessoal deste Hospital - autorizada a acumular funções ao abrigo da alínea d) do n.º 2 do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, para exercer funções como auxiliar de ensino no Curso Superior de Enfermagem no ano lectivo de 1999-2000, com a carga horária de dezoito horas semanais.
 
 18 de Julho de 2000. - O Administrador Hospitalar, Américo Fernando Sereno Afonso.

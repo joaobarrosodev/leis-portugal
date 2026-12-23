@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 329/2002 (2.ª série)
 
-Portaria n.º 329/2002 (2.ª série). - Considerando que John Robert Marshall, técnico da empresa Westland Helicopters, Ltd., fabricante dos helicópteros Lynnx Mk95, desempenhou nos últimos nove anos as suas funções com elevada competência, grande dedicação, eficácia e empenhamento, contribuindo significativamente para a eficiência, prestígio e sucesso da operação daquelas aeronaves da Marinha, concedo, nos termos do disposto no n.º 1 do artigo 4.º do [Decreto-Lei n.º 398/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/398-1985-178368), de 11 de Outubro, a medalha de cruz naval de 3.ª classe a John Robert Marshall.
+Portaria n.º 329/2002 (2.ª série). - Considerando que [nome], técnico da empresa [nome], Ltd., fabricante dos helicópteros Lynnx Mk95, desempenhou nos últimos nove anos as suas funções com elevada competência, grande dedicação, eficácia e empenhamento, contribuindo significativamente para a eficiência, prestígio e sucesso da operação daquelas aeronaves da Marinha, concedo, nos termos do disposto no n.º 1 do artigo 4.º do [Decreto-Lei n.º 398/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/398-1985-178368), de 11 de Outubro, a medalha de cruz naval de 3.ª classe a [nome].
 
 28 de Janeiro de 2002. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

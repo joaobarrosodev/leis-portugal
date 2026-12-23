@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Deliberação n.º 1442/2004. - Deliberação do senado n.º 21/UTL/2004. - Sob 
 
 Projecto de Arquitectura, Urbanismo e Design ... 3,5
 
-História, Fenomenologia e Teoria da Arquitectura do Urba nismo e do Design ... 5
+História, [nome] nismo e do Design ... 5
 
 Ciências Sociais e do Território ... 3
 

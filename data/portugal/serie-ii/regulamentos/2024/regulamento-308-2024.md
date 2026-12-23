@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1104,7 +1106,7 @@ a) Propor, programar e executar as políticas de desenvolvimento cultural, museo
 
 b) Gerir o património municipal, criando e mantendo atualizada a respetiva base de dados;
 
-c) Assegurar a gestão dos equipamentos culturais municipais, designadamente o Cinema Teatro Joaquim de Almeida, Galeria Municipal, a Casa da Música Jorge Peixinho, entre outros;
+c) Assegurar a gestão dos equipamentos culturais municipais, designadamente o Cinema Teatro [nome], Galeria Municipal, a Casa da Música [nome], entre outros;
 
 d) Promover e coordenar as ações culturais municipais e estabelecer parcerias com entidades externas, visando dinamizar e otimizar os meios e os recursos disponíveis;
 
@@ -1204,7 +1206,7 @@ c) Fiscalizar as obras de conservação e beneficiação dos equipamentos cultur
 
 d) Propor, programar e executar políticas de desenvolvimento cultural, museológico, patrimonial do Município;
 
-e) Gerir os equipamentos municipais culturais diretamente relacionados com a programação e produção cultural, nomeadamente Cinema Teatro Joaquim d’Almeida, Galeria Municipal, Casa da Música Jorge Peixinho, entre outros;
+e) Gerir os equipamentos municipais culturais diretamente relacionados com a programação e produção cultural, nomeadamente Cinema Teatro [nome], Galeria Municipal, Casa da Música [nome], entre outros;
 
 f) Gerir os diferentes espaços museológicos assegurando o seu funcionamento gerando complementaridades e sinergias;
 
@@ -1572,7 +1574,7 @@ b) Gerir as oficinas, máquinas e viaturas municipais;
 
 c) Gerir o sistema municipal de recolha e tratamento de resíduos sólidos e garantir a limpeza urbana;
 
-d) Assegurar a gestão de mercados, feiras e parque de exposições do Montijo (parque de exposições Acácio Dores);
+d) Assegurar a gestão de mercados, feiras e parque de exposições do Montijo (parque de exposições [nome]);
 
 e) Assegurar os serviços de metrologia;
 
@@ -1662,7 +1664,7 @@ p) Assegurar a gestão dos viveiros municipais;
 
 q) Gerir o património arbóreo propondo e mantendo atualizado o cadastro de arborização das áreas urbanas em conformidade com o regime jurídico de gestão do arvoredo urbano;
 
-r) Assegurar a gestão de mercados, feiras e parque de exposições do Montijo (parque de exposições Acácio Dores);
+r) Assegurar a gestão de mercados, feiras e parque de exposições do Montijo (parque de exposições [nome]);
 
 s) Acompanhar e avaliar os serviços prestados em regime de outsourcing, nomeadamente nos serviços de manutenção e conservação de espaços verdes, tratamentos fitossanitários;
 

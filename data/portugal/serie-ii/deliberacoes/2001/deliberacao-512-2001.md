@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Deliberação n.º 512/2001. - 1 - O conselho administrativo do IHMT, em reunião de 9 de Fevereiro de 2001, sob a presidência do director do IHMT e a presença dos restantes membros, deliberou, ao abrigo do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e dos artigos 35.º e 41.º do Código do Procedimento Administrativo, delegar:
 
-a) No director, Prof. Doutor Jorge Torgal Garcia, a competência para autorizar as despesas com aquisição de bens e serviços, previstas na alínea b) do n.º 1 e no n.º 2 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
+a) No director, Prof. [nome], a competência para autorizar as despesas com aquisição de bens e serviços, previstas na alínea b) do n.º 1 e no n.º 2 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
 
-b) No subdirector, Prof. Doutor Jaime Nina, a competência para autorizar despesas com aquisição de bens e serviços até 2 500 000$00;
+b) No subdirector, Prof. [nome], a competência para autorizar despesas com aquisição de bens e serviços até 2 500 000$00;
 
-c) Na secretária executiva, licenciada Maria de Lourdes de Lemos Figueira, a competência para autorizar despesas com aquisição de bens e serviços até 500 000$00.
+c) Na secretária executiva, licenciada [nome], a competência para autorizar despesas com aquisição de bens e serviços até 500 000$00.
 
 2 - Deliberou ainda o conselho administrativo que os documentos de despesa incluídos em relação de documentos submetidos à sua autorização podem ser pagos com o visto de apenas dois membros do conselho.
 

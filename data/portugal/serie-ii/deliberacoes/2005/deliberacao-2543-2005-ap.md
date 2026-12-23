@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 2543/2005 - AP. - Por deliberação do conselho de administração de 27 de Maio de 2005:
 
-Isabel Ana Rosa Magalhães, enfermeira graduada e Elsa Lopes Nogueira, enfermeira - autorizadas a acumular funções, até Setembro de 2005, no Centro Hospitalar de Vila Real/Peso da Régua, S. A.
+[nome], enfermeira graduada e [nome], enfermeira - autorizadas a acumular funções, até Setembro de 2005, no Centro Hospitalar de Vila Real/Peso da Régua, S. A.
 
-Sónia Cristina Silva Pereira, enfermeira graduada - autorizada a acumular funções na Santa Casa da Misericórdia de Felgueiras.
+[nome], enfermeira graduada - autorizada a acumular funções na Santa Casa da Misericórdia de Felgueiras.
 
 7 de Junho de 2005. - O Presidente do Conselho de Administração, António Manuel Marques Luís.

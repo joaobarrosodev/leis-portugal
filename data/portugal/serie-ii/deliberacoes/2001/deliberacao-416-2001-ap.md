@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 416/2001 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 4 de Janeiro de 2001:
 
-Sandra Anécia da Silva Nunes, enfermeira - autorizada a transferência para este Hospital a partir de 15 de Janeiro de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira - autorizada a transferência para este Hospital a partir de 15 de Janeiro de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 29 de Janeiro de 2001. - O Director, Carlos Manuel Lopes Pinto Ribeiro.

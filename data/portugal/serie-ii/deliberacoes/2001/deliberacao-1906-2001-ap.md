@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 1906/2001 - AP. - Por deliberação de 22 de Agosto de 2001 d
 
 Autorizada a atribuição do regime de horário acrescido, quarenta e oito horas semanais, pelo período de um ano, aos enfermeiros abaixo mencionados, da Administração Regional de Saúde do Norte, Sub-Região de Saúde de Porto, Centro de Saúde de Baião, início em 1 de Outubro de 2001:
 
-Anabela Conceição Pereira - enfermeira.
+[nome] - enfermeira.
 
-Ângela Maria Almeida Pinto - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Luís Miguel Amaral Sousa - enfermeiro graduado.
+[nome] - enfermeiro graduado.
 
-Mónica Cristina Leite Cardoso - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Sandra Adelaide Carvalheira da Fonseca - enfermeira.
+[nome] - enfermeira.
 
 11 de Outubro de 2001. - Pelo Coordenador, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

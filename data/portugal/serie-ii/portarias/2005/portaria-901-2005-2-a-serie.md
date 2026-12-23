@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TPAA:
 
 Coronel:
 
-TCOR TPAA Q 014070-J, Aníbal António Gonçalves, AFA.
+TCOR TPAA Q [número], [nome], AFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR TPAA 012948-J, Nélson Dias da Costa Rocha, verificada em 4 de Julho de 2005.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR TPAA [número], [nome], verificada em 4 de Julho de 2005.
 
 Conta a antiguidade e os efeitos administrativos desde 4 de Julho de 2005.
 

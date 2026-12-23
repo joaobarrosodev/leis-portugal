@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Declaração n.º 81/2000 (2.ª série). - Nos termos do artigo 3.º do [Decreto
 
 Clube de Ténis do Estoril, com sede no Estoril, Cascais;
 
-Grupo Desportivo de Basquete de Leça, com sede em Matosinhos;
+Grupo Desportivo de [nome], com sede em Matosinhos;
 
 Grupo Naval de Olhão, com sede em Olhão.
 

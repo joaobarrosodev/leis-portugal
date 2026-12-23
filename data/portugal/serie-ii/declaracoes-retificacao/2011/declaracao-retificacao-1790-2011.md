@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ Abertura de concurso externo de ingresso para provimento de um lugar de fiscal m
 
 Tendo-se verificado que na declaração de rectificação n.º 1451/2011, publicada no Diário da República, 2.ª série, n.º 186, de 27 de Setembro de 2011, não foi mencionada a prorrogação do prazo da apresentação de candidaturas, vem-se pelo presente conceder o prazo de 10 dias úteis a contar da data da presente publicação para todos os interessados poderem concorrer ou, todos os que já o tenham feito, vir entregar novos elementos considerados oportunos.
 
-11 de Novembro de 2011. - Por subdelegação de competências da Vereadora dos Recursos Humanos, a Directora do Departamento de Administração Geral, Maria Paula Cordeiro Ascensão.
+11 de Novembro de 2011. - Por subdelegação de competências da Vereadora dos Recursos Humanos, a Directora do Departamento de Administração Geral, [nome].
 
 305348506

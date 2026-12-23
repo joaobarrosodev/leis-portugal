@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -77,8 +79,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:1649437:por
-  label: "Exonerado Vitor Manuel Rolo dos Santos pelo DESP.23465/2001(2ªSÉRIE).2001.10.24.MPLA, DR.IIS [269] de 20/Nov/2001\0\
-    \0"
+  label: "Exonerado [nome] pelo DESP.23465/2001(2ªSÉRIE).2001.10.24.MPLA, DR.IIS [269] de 20/Nov/2001\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/23465-2001-1649437
   date: '2001-10-24'
 article_structure:

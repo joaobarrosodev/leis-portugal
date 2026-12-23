@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1344/2005
 
-Deliberação n.º 1344/2005. - A firma Hermes Arzneimittel GmbH, titular da autorização de introdução no mercado (AIM) do medicamento Calcium 600 MG Vitamin D3 400 IU/HERMES, Comprimido efervescente a 1500 mg+400 UI, concedida em 10 de Agosto de 2000, consubstanciada na autorização com os registos n.os 3279080, 3279189, 3279288 e 3279387, requereu ao INFARMED a revogação das mesmas, conforme ofício de 2 de Agosto de 2005.
+Deliberação n.º 1344/2005. - A firma [nome] GmbH, titular da autorização de introdução no mercado (AIM) do medicamento Calcium 600 MG Vitamin D3 400 IU/HERMES, Comprimido efervescente a 1500 mg+400 UI, concedida em 10 de Agosto de 2000, consubstanciada na autorização com os registos n.os 3279080, 3279189, 3279288 e 3279387, requereu ao INFARMED a revogação das mesmas, conforme ofício de 2 de Agosto de 2005.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar as AIM do medicamento supramencionado e anular os respectivos registos no INFARMED.
 

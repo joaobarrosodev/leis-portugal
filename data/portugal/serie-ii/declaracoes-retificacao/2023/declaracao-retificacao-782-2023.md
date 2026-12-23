@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Onde se lê:
 
-«[...] por despacho da Senhora Vice-Presidente da Autoridade Nacional de Segurança Rodoviária, Eng.ª Ana Tomaz, de 5 de setembro de 2022, foi autorizada a consolidação definitiva da mobilidade na categoria da técnica superior Cidália Maria Henriques Maurício da Costa Rito, no mapa de pessoal da Autoridade Nacional de Segurança Rodoviária, com efeitos a 1 de outubro de 2022.»
+«[...] por despacho da Senhora Vice-Presidente da Autoridade Nacional de Segurança Rodoviária, Eng.ª Ana Tomaz, de 5 de setembro de 2022, foi autorizada a consolidação definitiva da mobilidade na categoria da técnica superior [nome], no mapa de pessoal da Autoridade Nacional de Segurança Rodoviária, com efeitos a 1 de outubro de 2022.»
 
 deve ler-se:
 
-«[...] por despacho da vice-presidente da Autoridade Nacional de Segurança Rodoviária, Eng.ª Ana Tomaz, de 29 de setembro de 2023, foi autorizada a consolidação definitiva da mobilidade na categoria da técnica superior Cidália Maria Henriques Maurício da Costa Rito, no mapa de pessoal da Autoridade Nacional de Segurança Rodoviária, com efeitos a 6 de março de 2023».
+«[...] por despacho da vice-presidente da Autoridade Nacional de Segurança Rodoviária, Eng.ª Ana Tomaz, de 29 de setembro de 2023, foi autorizada a consolidação definitiva da mobilidade na categoria da técnica superior [nome], no mapa de pessoal da Autoridade Nacional de Segurança Rodoviária, com efeitos a 6 de março de 2023».
 
 2 de outubro de 2023. - O Chefe da Divisão de Apoio e Desenvolvimento Organizacional, Nuno Miguel Cunha dos Santos.
 

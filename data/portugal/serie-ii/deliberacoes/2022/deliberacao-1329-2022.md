@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:204471647:por
 title: Deliberação n.º 1329/2022
 short_title: null
-summary: Designação, em regime de substituição, da licenciada Maria Teresa Pacheco Martins para exercer o cargo de diretora
-  de serviços do Departamento de Administração de Benefícios (DAB) da ADSE, I. P.
+summary: Designação, em regime de substituição, da licenciada [nome] para exercer o cargo de diretora de serviços do Departamento
+  de Administração de Benefícios (DAB) da ADSE, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Considerando a vacatura do cargo de chefia correspondente ao Departamento de Adm
 
 Considerando que importa proceder à designação do dirigente daquela unidade orgânica de forma a garantir o seu normal funcionamento, ainda que em regime de substituição;
 
-Designa-se, em regime de substituição, nos termos do n.º 1 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, que aprovou o Estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, a licenciada Maria Teresa Pacheco Martins, técnica superior do Instituto de Proteção e Assistência na Doença, I. P. (ADSE, I. P.), para exercer o cargo de Diretora de Serviços do Departamento de Administração de Benefícios (DAB) da ADSE, I. P.;
+Designa-se, em regime de substituição, nos termos do n.º 1 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, que aprovou o Estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado, a licenciada [nome], técnica superior do Instituto de Proteção e Assistência na Doença, I. P. (ADSE, I. P.), para exercer o cargo de Diretora de Serviços do Departamento de Administração de Benefícios (DAB) da ADSE, I. P.;
 
 A nomeada possui os requisitos legais exigidos para provimento no respetivo cargo dirigente, bem como as capacidades, experiência e conhecimentos adequados ao perfil do lugar a prover, conforme Sinopse Curricular anexa.
 
@@ -105,30 +107,6 @@ A designação produz efeitos desde 1 de novembro de 2022.
 
 Sinopse curricular
 
-Informação pessoal:
-
-Nome: Maria Teresa Pacheco Martins.
-
-Local e data de nascimento: Lagos, [data].
-
-Habilitação académica:
-
-Licenciatura em Contabilidade e Administração Pública pelo Instituto Superior de Contabilidade e Administração de Lisboa - 2002.
-
-Formação profissional:
-
-Da formação mais recente e relevante destaca-se a frequência de diversos cursos e ações de formação no âmbito da Contabilidade Pública, Orçamental e Controlo Interno, designadamente «Auditoria e Controlo Interno na Administração Pública», «Técnicas de Elaboração de Relatórios de Inspeção» «Gestão Orçamental nos Serviços Públicos» e no âmbito das TIC, a «Otimização e Gestão de Dados em Excel», «Data Warehouse - Conceitos e Aplicações e Exploração de dados com Pivot Tables».
-
-Percurso profissional:
-
-Nomeada a 1 de novembro de 2022, em regime de substituição, Diretora de Serviços do Departamento de Administração de Benefícios do Instituto de Gestão Partilhada, I. P.
-
-De janeiro 2013 a outubro de 2022, como Chefe de Divisão de Controlo da Prestação Convencionada da Direção-Geral de Proteção Social aos Trabalhadores em Funções Públicas, ADSE ([Despacho n.º 834/2013](https://diariodarepublica.pt/dr/detalhe/despacho/834-2013-1392851), 16.01), em regime de substituição.
-
-De março de 2008 a dezembro 2012 como Técnico Superior na Direção de Serviços de Administração de Benefícios (DSAB), exerceu funções de coordenação e controle na área dos Medicamentos, do SNS e do Regime Convencionado.
-
-Em 2004 iniciou o exercício de funções como Técnico Superior na Direção de Serviços de Gestão Financeira (DSGF), assumindo a responsabilidade pelo controlo financeiro e integrado a equipa na implementação. Em 2001, após concurso, ingressou na Direção-Geral de Proteção Social aos Trabalhadores em Funções Públicas (ADSE) como Assistente Administrativa na Direção de Serviços de Comparticipação.
-
-Entre 1987 e 2000 desempenhou funções no Setor Privado na gestão e administração financeira de diversas empresas dos Ramos de Arquitetura, Engenharia e Construção das quais se destacam Lacoplano, Lda. (1990-2000), Alinvilas, Lda. (1987-1995) e Triso, Lda. (1995-1999).
+[…]
 
 315858087

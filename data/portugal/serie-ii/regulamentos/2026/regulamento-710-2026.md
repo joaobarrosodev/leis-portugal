@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -513,21 +515,21 @@ Aprovado em reunião Extraordinária do Executivo em 13 de abril de 2026
 
 O Executivo:
 
-A Presidente - Maria Lucília da Silva de Oliveira Campos Figueiredo
+A Presidente - [nome]
 
-O Tesoureiro - Mário Jorge Cunha Amaral
+O Tesoureiro - [nome]
 
-O Secretário - João Miguel de Almeida Baptista
+O Secretário - [nome]
 
 Aprovado em reunião de Assembleia de Freguesia em 28 de abril de 2026
 
 A Mesa de Assembleia:
 
-O Presidente - Filipe Tiago Ferreira Marques
+O Presidente - [nome]
 
-1.ª Secretária - Clara Sofia Carragoso Lameira
+1.ª Secretária - [nome]
 
-2.ª Secretária - Alice Maria de Abreu dos Santos Lemos
+2.ª Secretária - [nome]
 
 28 de maio de 2026. - A Presidente da Junta de Freguesia, Maria Lucília da Silva de Oliveira Campos Figueiredo.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3639576:por
 title: Portaria n.º 870/2008
 short_title: null
-summary: Nomeação do tenente-coronel Paulo Mateus
+summary: Nomeação do tenente-coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -78,7 +80,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:3082433:por
-  label: Exonerado o coronel PILAV Paulo José Reis Mateus, pela PORT.483/2010.07.07.2010.MNE, DR.IIS [130] de 07.07.2010
+  label: Exonerado o coronel PILAV [nome], pela PORT.483/2010.07.07.2010.MNE, DR.IIS [130] de 07.07.2010
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/portaria/483-2010-3082433
   date: '2010-07-07'
 - type: cites
@@ -117,7 +119,7 @@ validation:
 
 # Portaria n.º 870/2008
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, 2.º, 3.º, 8.º, 9.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, e da [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de Novembro, com a nova redacção que lhe foi dada pelas Portarias n.os [1108/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1108-2000-593536), de 27 de Novembro, e [743/2004](https://diariodarepublica.pt/dr/detalhe/portaria/743-2004-517596), de 30 de Junho, nomear o tenente coronel PILAV (059563-C) Paulo José Reis Mateus, para o cargo de adido de defesa junto da Embaixada de Portugal em Paris, República Francesa, acumulando com idênticas funções em Bruxelas, Reino da Bélgica, e no Luxemburgo, Grão-Ducado do Luxemburgo, em substituição do capitão-de-mar-e-guerra M (1975) José Luís Branco Seabra de Melo, que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, 2.º, 3.º, 8.º, 9.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, e da [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de Novembro, com a nova redacção que lhe foi dada pelas Portarias n.os [1108/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1108-2000-593536), de 27 de Novembro, e [743/2004](https://diariodarepublica.pt/dr/detalhe/portaria/743-2004-517596), de 30 de Junho, nomear o tenente coronel PILAV ([número]) [nome], para o cargo de adido de defesa junto da Embaixada de Portugal em Paris, República Francesa, acumulando com idênticas funções em Bruxelas, Reino da Bélgica, e no Luxemburgo, Grão-Ducado do Luxemburgo, em substituição do capitão-de-mar-e-guerra M (1975) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
 
 Nos termos do artigo 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste o decurso normal da mesma.
 

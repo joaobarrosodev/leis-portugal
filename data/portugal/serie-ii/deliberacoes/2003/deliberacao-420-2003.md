@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 420/2003
 
-Deliberação n.º 420/2003. - Delegação de competências. - 1 - Ao abrigo dos preceitos constantes do artigo 35.º, n.º 1, do Código do Procedimento Administrativo e do artigo 7.º, n.º 2, dos Estatutos do Instituto de Solidariedade e Segurança Social, aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, o conselho directivo delega, com poderes de subdelegação, na sua vogal licenciada Maria Joaquina Ruas Madeira, a quem foram distribuídas as áreas de actuação a que se refere o despacho do respectivo presidente de 2 de Agosto de 2001, cujo texto, depois de devidamente comunicado aos restantes membros, foi anexado à acta n.º 27/2002, de 7 de Agosto, a competência para:
+Deliberação n.º 420/2003. - Delegação de competências. - 1 - Ao abrigo dos preceitos constantes do artigo 35.º, n.º 1, do Código do Procedimento Administrativo e do artigo 7.º, n.º 2, dos Estatutos do Instituto de Solidariedade e Segurança Social, aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, o conselho directivo delega, com poderes de subdelegação, na sua vogal licenciada [nome], a quem foram distribuídas as áreas de actuação a que se refere o despacho do respectivo presidente de 2 de Agosto de 2001, cujo texto, depois de devidamente comunicado aos restantes membros, foi anexado à acta n.º 27/2002, de 7 de Agosto, a competência para:
 
 1.1 - Relativamente às atribuições do Departamento de Protecção Social de Cidadania (DPSC), coordenar as áreas de actuação previstas no artigo 23.º da Portaria n.º 543-A/2000, de 30 de Maio, superintendendo, despachando e decidindo todos os processos e assuntos com elas relacionadas e emitindo as instruções que julgar necessárias e convenientes, adoptando orientações técnicas para a aplicação dos normativos, procedimentos e circuitos no âmbito funcional específico em causa, aprovando manuais, guiões técnicos e outros documentos destinados à modernização administrativa do sistema e, bem assim, praticando todos os actos administrativos que visem prosseguir essas mesmas atribuições.
 

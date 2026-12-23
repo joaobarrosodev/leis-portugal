@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -858,7 +860,7 @@ O presente Código Deontológico entra em vigor trinta dias após a data da sua 
 
 ## ANEXO I — Cinco liberdades do bem-estar animal
 
-O conceito das Cinco Liberdades foi desenvolvido em 1979 no Reino Unido pelo Farm Animal Welfare Council (atualmente Farm Animal Welfare Committee), para dar resposta aos desafios em termos de bem-estar da pecuária intensiva e tem origem no Relatório Brambell (Report of the Technical Committee to Enquire into the Welfare of Animals kept under Intensive Livestock Husbandry Systems, dezembro 1965). Este relatório afirmava que os animais de produção deveriam ter liberdade "para se levantar, deitar, virar-se, limpar-se e esticar os membros", uma lista por vezes chamada de Cinco Liberdades de Brambell.
+O conceito das Cinco Liberdades foi desenvolvido em 1979 no Reino Unido pelo Farm Animal Welfare Council (atualmente Farm Animal Welfare Committee), para dar resposta aos desafios em termos de bem-estar da pecuária intensiva e tem origem no Relatório Brambell (Report of the Technical Committee to Enquire into the Welfare of Animals kept under [nome], dezembro 1965). Este relatório afirmava que os animais de produção deveriam ter liberdade "para se levantar, deitar, virar-se, limpar-se e esticar os membros", uma lista por vezes chamada de Cinco Liberdades de Brambell.
 
 As Cinco Liberdades devem ser entendidas como estados ideais em vez de padrões aceitáveis de bem-estar. Elas formam uma estrutura lógica e abrangente para a análise do bem-estar dentro de qualquer sistema, juntamente com as etapas e compromissos necessários para salvaguardar e melhorar o bem-estar animal.
 

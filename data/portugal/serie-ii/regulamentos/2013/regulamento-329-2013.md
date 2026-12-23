@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,15 +104,15 @@ validation:
 
 # Regulamento n.º 329/2013
 
-Regulamento Interno do Instituto Nacional de Saúde Doutor Ricardo Jorge, (INSA) I. P.
+Regulamento Interno do Instituto Nacional de Saúde Doutor Ricardo [nome], (INSA) I. P.
 
-O [Decreto-Lei n.º 27/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2012-543721), de 8 de fevereiro, diploma que aprovou a orgânica do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P., adiante designado por INSA, I. P., definiu a sua missão e as atribuições e determinou que a organização interna deste Instituto seria prevista nos seus estatutos, bem como a estrutura e organização de cada departamento, competências e organização dos serviços desconcentrados, os quais foram aprovados pela Portaria n.º 162/2012, de 22 de maio.
+O [Decreto-Lei n.º 27/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2012-543721), de 8 de fevereiro, diploma que aprovou a orgânica do Instituto Nacional de Saúde Doutor Ricardo [nome], I. P., adiante designado por INSA, I. P., definiu a sua missão e as atribuições e determinou que a organização interna deste Instituto seria prevista nos seus estatutos, bem como a estrutura e organização de cada departamento, competências e organização dos serviços desconcentrados, os quais foram aprovados pela Portaria n.º 162/2012, de 22 de maio.
 
 Ao abrigo do n.º 3 do artigo 12.º da [Lei n.º 3/2012](https://diariodarepublica.pt/dr/detalhe/lei/3-2012-477153), de 15 de janeiro o regulamento interno deve regular a organização e disciplina do trabalho. Assim:
 
 Nos termos dos n.os 1 e 3 do artigo 12.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as alterações que lhe foram introduzidas pelo [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de abril, e do [Decreto-Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), de 17 de janeiro, determina-se o seguinte:
 
-É aprovado o Regulamento Interno do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P., anexo ao presente despacho.
+É aprovado o Regulamento Interno do Instituto Nacional de Saúde Doutor Ricardo [nome], I. P., anexo ao presente despacho.
 
 2 de agosto de 2013. - O Conselho Diretivo do INSA, I. P.: Prof. Doutor José Manuel Domingos Pereira Miguel, presidente - Prof. Doutor José Manuel Lage Campelo Calheiros, vogal.
 
@@ -136,7 +138,7 @@ c) Museu da Saúde.
 
 3 - Para prestar o apoio indispensável à prossecução dos seus objetivos o INSA, I. P., organiza-se em serviços de apoio à investigação, gestão e administração, que podem integrar setores funcionais, criados por deliberação do conselho diretivo, até ao limite máximo global de 10.
 
-4 - O INSA, I. P., tem um serviço desconcentrado no Porto, o Centro de Saúde Pública Doutor Gonçalves Ferreira, adiante designado por CSPGF.
+4 - O INSA, I. P., tem um serviço desconcentrado no Porto, o Centro de Saúde Pública Doutor [nome], adiante designado por CSPGF.
 
 5 - O INSA, I. P., integra ainda o Museu da Saúde que tem por missão preservar a memória dos serviços de saúde, promover a difusão da cultura científica e a conservação do património histórico.
 
@@ -186,7 +188,7 @@ b) Unidade de Referência;
 
 c) Unidade de Investigação e Desenvolvimento.
 
-3 - O DAN desenvolve a sua atividade na Sede e no Centro de Saúde Pública Doutor Gonçalves Ferreira.
+3 - O DAN desenvolve a sua atividade na Sede e no Centro de Saúde Pública Doutor [nome].
 
 ###### Artigo 6.º — Unidade de Observação e Vigilância
 
@@ -276,7 +278,7 @@ d) Unidade de Investigação e Desenvolvimento;
 
 e) Unidade de Apoio Técnico e Gestão.
 
-3 - O DDI desenvolve a sua atividade na Sede, no Centro de Saúde Pública Doutor Gonçalves Ferreira e no Centro de Estudos de Vetores e Doenças Infeciosas Doutor Francisco Cambournac, localizado em Águas de Moura.
+3 - O DDI desenvolve a sua atividade na Sede, no Centro de Saúde Pública Doutor [nome] e no Centro de Estudos de Vetores e Doenças Infeciosas Doutor [nome], localizado em Águas de Moura.
 
 ###### Artigo 10.º — Unidade Laboratorial Integrada
 
@@ -294,9 +296,9 @@ a) Realizar a vigilância epidemiológica das doenças infeciosas, na sua compon
 
 b) Colaborar com entidades nacionais e internacionais na avaliação do risco associado a doenças infeciosas e seus determinantes, sua prevenção e controlo;
 
-2 - A Unidade de Referência e Vigilância Epidemiológica compreende o Centro de Estudos de Vetores e Doenças Infeciosas Doutor Francisco Cambournac e os Laboratórios Nacionais de Referência.
+2 - A Unidade de Referência e Vigilância Epidemiológica compreende o Centro de Estudos de Vetores e Doenças Infeciosas Doutor [nome] e os Laboratórios Nacionais de Referência.
 
-3 - Ao Centro de Estudos de Vetores e Doenças Infeciosas Doutor Francisco Cambournac compete:
+3 - Ao Centro de Estudos de Vetores e Doenças Infeciosas Doutor [nome] compete:
 
 a) Realizar o diagnóstico de referência das doenças de transmissão vetorial;
 
@@ -348,7 +350,7 @@ b) Coordenar as atividades dos meios de cultura, lavagem, esterilização e prep
 
 c) Coordenar as atividades do Departamento relacionadas com os biobancos e com os biotérios.
 
-2 - A Unidade de Apoio Técnico e Gestão desenvolve a sua atividade de apoio transversal na Sede, no Centro de Estudos de Vetores e Doenças Infeciosas Doutor Francisco Cambournac, em Águas de Moura, e no Centro de Saúde Pública Doutor Gonçalves Ferreira, no Porto.
+2 - A Unidade de Apoio Técnico e Gestão desenvolve a sua atividade de apoio transversal na Sede, no Centro de Estudos de Vetores e Doenças Infeciosas Doutor [nome], em Águas de Moura, e no Centro de Saúde Pública Doutor [nome], no Porto.
 
 #### Secção IV — Departamento de Epidemiologia
 
@@ -432,7 +434,7 @@ f) Unidade de Apoio Técnico e Gestão.
 
 3 - As unidades referidas no número anterior colaboram entre si, tanto na valorização científica dos resultados obtidos na atividade assistencial como na implementação e transposição para a prestação de serviços dos resultados de desenvolvimento tecnológico e produção de conhecimento gerados pelas mesmas.
 
-4 - O DGH desenvolve a sua atividade na Sede e no Centro de Saúde Pública Doutor Gonçalves Ferreira.
+4 - O DGH desenvolve a sua atividade na Sede e no Centro de Saúde Pública Doutor [nome].
 
 ###### Artigo 21.º — Unidade de Citogenética
 
@@ -526,7 +528,7 @@ b) Unidade de Diagnóstico Laboratorial e Referência;
 
 c) Unidade de Investigação e Desenvolvimento.
 
-3 - O DPSPDNT desenvolve a sua atividade na Sede e no Centro de Saúde Pública Doutor Gonçalves Ferreira.
+3 - O DPSPDNT desenvolve a sua atividade na Sede e no Centro de Saúde Pública Doutor [nome].
 
 ###### Artigo 28.º — Unidade de Promoção da Saúde
 
@@ -582,7 +584,7 @@ b) Unidade de Ar e Saúde Ocupacional;
 
 c) Unidade de Investigação e Desenvolvimento.
 
-3 - O DSA desenvolve a sua atividade na Sede e no Centro de Saúde Pública Doutor Gonçalves Ferreira.
+3 - O DSA desenvolve a sua atividade na Sede e no Centro de Saúde Pública Doutor [nome].
 
 ###### Artigo 32.º — Unidade de Água e Solo
 
@@ -784,7 +786,7 @@ g) Gerir as colocações ao abrigo do programa de serviço comunitário.
 
 Área de Bolsas
 
-a) Organizar os processos de candidatura a bolsas Ricardo Jorge e outras bolsas de projetos com financiamento externo;
+a) Organizar os processos de candidatura a bolsas [nome] e outras bolsas de projetos com financiamento externo;
 
 b) Prestar apoio aos bolseiros, nomeadamente a informação relativa ao seu estatuto;
 
@@ -1130,11 +1132,11 @@ c) Apoiar a formação ministrada no INSA, I. P., bem como a difusão do conheci
 
 ### Capítulo V — Serviços Desconcentrados
 
-###### Artigo 51.º — Centro de Saúde Pública Doutor Gonçalves Ferreira
+###### Artigo 51.º — Centro de Saúde Pública Doutor [nome]
 
-Para a prossecução das suas atividades o INSA, I. P. possui um serviço desconcentrado no Porto, o Centro de Saúde Pública Doutor Gonçalves Ferreira.
+Para a prossecução das suas atividades o INSA, I. P. possui um serviço desconcentrado no Porto, o Centro de Saúde Pública Doutor [nome].
 
-#### Secção I — Centro de Saúde Pública Doutor Gonçalves Ferreira
+#### Secção I — Centro de Saúde Pública Doutor [nome]
 
 ###### Artigo 52.º — Noção e Âmbito
 

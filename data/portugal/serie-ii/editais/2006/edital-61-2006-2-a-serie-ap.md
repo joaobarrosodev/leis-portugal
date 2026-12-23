@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -317,11 +319,11 @@ b) Benfeitorias úteis, as de beneficiação.
 
 1 - Os instaladores devem entregar na CMA, até 31 de Janeiro e 31 de Julho de cada ano, uma lista em suporte informático com a relação de todas as instalações que colocaram em serviço no município de Alenquer nos seis meses anteriores.
 
-2 - As EMA devem entregar na CMA, até 31 de Outubro de cada ano, uma lista em suporte informático com a relação das instalações por cuja manutenção sejam responsáveis no município de Alenquer.
+2 - [nome] devem entregar na CMA, até 31 de Outubro de cada ano, uma lista em suporte informático com a relação das instalações por cuja manutenção sejam responsáveis no município de Alenquer.
 
 ###### Artigo 13.º — Acidentes
 
-1 - As EMA e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à CMA todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vítimas mortais.
+1 - [nome] e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à CMA todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vítimas mortais.
 
 2 - Sempre que dos acidentes resultem mortes, ferimentos graves ou prejuízos materiais importantes procede-se à imediata imobilização e selagem das instalações, até à realização de uma inspecção às instalações, a fim de ser elaborado um relatório técnico que faça a descrição pormenorizada do acidente.
 
@@ -385,7 +387,7 @@ c) De Euro 1000 a Euro 5000, o funcionamento de um ascensor, monta-cargas, escad
 
 1 - A competência para a fiscalização do cumprimento das disposições relativas às instalações previstas neste regulamento compete à CMA, sem prejuízo das competências atribuídas por lei a outras entidades.
 
-2 - O disposto no número anterior não prejudica a execução das acções necessárias à realização de auditorias às EMA e EI no âmbito das competências atribuídas à DGGE.
+2 - O disposto no número anterior não prejudica a execução das acções necessárias à realização de auditorias às [nome] no âmbito das competências atribuídas à DGGE.
 
 ###### Artigo 20.º — Legislação subsidiária
 

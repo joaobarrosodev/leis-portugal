@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,4 +90,4 @@ validation:
 
 Deliberação n.º 245/2002. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento deliberou, ao abrigo do disposto no artigo 110.º, n.º 1, do Código do Procedimento Administrativo, conjugado com o artigo 13.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual, deferir o pedido formulado pelos Laboratórios Pfizer, Lda., de harmonização das datas de autorização de introdução no mercado dos medicamentos Diflucan(marca registada), cápsula, 200 mg, AIM de 16 de Abril de 1990, Diflucan(marca registada), cápsula, 150 mg, AIM de 17 de Novembro de 1988, Diflucan(marca registada), cápsula, 100 mg, AIM de 16 de Abril de 1990, Diflucan(marca registada), cápsula, 50 mg, AIM de 24 de Novembro de 1988, Diflucan(marca registada), pó para suspensão oral, 40 mg/ml, AIM de 20 de Julho de 1992, Diflucan(marca registada), pó para suspensão oral, 10 mg/ml, AIM de 20 de Julho de 1992, e Diflucan(marca registada), solução injectável, 2 mg/ml, AIM de 1 de Abril de 1991, que consiste na renúncia a parte do prazo de validade de cada uma daquelas autorizações. Em conformidade, a autorização de introdução no mercado dos medicamentos indicados será válida até 28 de Maio de 2002, devendo os Laboratórios Pfizer, Lda., requerer a sua renovação, nos termos do artigo 13.º citado, até 28 de Fevereiro de 2002, sob pena de caducidade.
 
-25 de Fevereiro de 2002. - Pelo Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, Vogal.
+25 de Fevereiro de 2002. - Pelo Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - [nome], Vogal.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,13 +110,13 @@ Quadro de Oficiais TINF
 
 Tenente-coronel:
 
-MAJ TINF ADCN 064536-C, Vítor Manuel da Silva Viana Pinto, IASFA
+MAJ TINF ADCN [número], [nome], IASFA
 
-MAJ TINF ADCN 064542-H, Francisco José de Carvalho Cosme, NPC-G
+MAJ TINF ADCN [número], [nome], NPC-G
 
-MAJ TINF Q, 059162-K, Rui Luís Rocha Pinto, EMFA
+MAJ TINF Q, [número], [nome], EMFA
 
-Os dois primeiros oficiais mantêm-se na situação de adidos em comissão normal, ao abrigo do artigo 191.º do EMFAR, o último preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TINF 064543-F, Luís Miguel Sardinha Caracas Bravo Cordeiro, verificada em 23 de janeiro de 2013.
+Os dois primeiros oficiais mantêm-se na situação de adidos em comissão normal, ao abrigo do artigo 191.º do EMFAR, o último preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TINF [número], [nome], verificada em 23 de janeiro de 2013.
 
 Contam a antiguidade desde 23 de janeiro de 2013.
 
@@ -122,6 +124,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação da presente po
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-24 de junho de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+24 de junho de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207068914

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,22 +87,22 @@ validation:
 
 Portaria n.º 308/2006 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de alferes desde 9 de Dezembro de 2005, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os aspirantes a oficial em seguida mencionados:
 
-ASP AM Adm. finanças RC (14396396) Ana Alexandra Pereira Veríssimo.
+ASP AM Adm. finanças RC ([número]) [nome].
 
-ASP SP secretariado RC (07031399) Ângela Patrícia dos Santos Porta Gaita.
+ASP SP secretariado RC ([número]) [nome].
 
-ASP I atirador RC (03818797) António Miguel dos Santos Oliveira.
+ASP I atirador RC ([número]) [nome].
 
-ASP I atirador RC (13922397) Carlos Alberto de Albuquerque Clemente.
+ASP I atirador RC ([número]) [nome].
 
-ASP C PE RC (13596696) Cláudia Daniela Magalhães Rocha.
+ASP C PE RC ([número]) [nome].
 
-ASP I atirador RC (08378698) Nuno Rodrigo Meneses Pereira da Silva.
+ASP I atirador RC ([número]) [nome].
 
-ASP SP programador RC (00227997) Pedro Filipe da Silva Carvalho.
+ASP SP programador RC ([número]) [nome].
 
-ASP A Camp. Dir. tiro RC (08966996) Sandra Mónica Barros Azevedo.
+ASP A Camp. Dir. tiro RC ([número]) [nome].
 
-ASP SP ciências da educação RC (02008698) Susana Alice Carvalho Sena.
+ASP SP ciências da educação RC ([número]) [nome].
 
-4 de Janeiro de 2006. - Por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, José Manuel P. Esperança da Silva, COR INF.
+4 de Janeiro de 2006. - Por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

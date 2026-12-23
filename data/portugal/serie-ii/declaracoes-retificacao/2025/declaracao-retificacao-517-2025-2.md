@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ Referência A - Especialidade de Cirurgia Geral (1 vaga):
 
 Presidente - [...]
 
-1.º Vogal Efetivo - Dr. Nuno Filipe Cardoso Pratas, assistente hospitalar de cirurgia geral da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
+1.º Vogal Efetivo - Dr. [nome], assistente hospitalar de cirurgia geral da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
 
 2.º Vogal Efetivo - [...]
 
@@ -107,11 +109,11 @@ Presidente - [...]
 
 Referência B - Especialidade de Medicina Interna (2 vagas):
 
-Presidente - Dr.ª Aida Cordero Botejara, assistente graduada hospitalar de Medicina Interna da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
+Presidente - Dr.ª [nome], assistente graduada hospitalar de Medicina Interna da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
 
 1.º Vogal Efetivo - [...]
 
-2.º Vogal Efetivo - Dr. José Manuel del Aguila de Los Rios, assistente graduado sénior hospitalar de Medicina Interna da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
+2.º Vogal Efetivo - Dr. [nome], assistente graduado sénior hospitalar de Medicina Interna da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
 
 1.º Vogal Suplente - [...]
 
@@ -125,7 +127,7 @@ Referência A - Especialidade de Cirurgia Geral (1 vaga):
 
 Presidente - [...]
 
-1.º Vogal Efetivo - Dr. Hugo Chichorro Silva Capote, assistente graduado hospitalar de cirurgia geral da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
+1.º Vogal Efetivo - Dr. [nome], assistente graduado hospitalar de cirurgia geral da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
 
 2.º Vogal Efetivo - [...]
 
@@ -135,11 +137,11 @@ Presidente - [...]
 
 Referência B - Especialidade de Medicina Interna (2 vagas):
 
-Presidente - Dr. José Manuel del Aguila de Los Rios, assistente graduado sénior hospitalar de medicina interna da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
+Presidente - Dr. [nome], assistente graduado sénior hospitalar de medicina interna da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
 
 1.º Vogal Efetivo - [...]
 
-2.º Vogal Efetivo - Dr.ª Aida Cordero Botejara, assistente graduada hospitalar de medicina interna da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
+2.º Vogal Efetivo - Dr.ª [nome], assistente graduada hospitalar de medicina interna da Unidade Local de Saúde do Alto Alentejo, E. P. E.;
 
 1.º Vogal Suplente - [...]
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,7 +170,7 @@ Nestes termos, ao abrigo do artigo 31.º dos Estatutos da ERSE, anexos ao [Decre
 
 4 - A presente deliberação entra em vigor no dia seguinte ao da sua publicação.
 
-9 de novembro de 2018. - O Conselho de Administração, Maria Cristina Portugal. - Alexandre Santos. - Mariana Pereira.
+9 de novembro de 2018. - O Conselho de Administração, Maria Cristina Portugal. - [nome]. - [nome].
 
 ## ANEXO
 

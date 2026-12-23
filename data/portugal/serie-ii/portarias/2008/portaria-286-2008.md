@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2685823:por
 title: Portaria n.º 286/2008
 short_title: null
-summary: Abate da fragata N.R.P. "Comandante João Belo"
+summary: Abate da fragata N.R.P. "Comandante [nome]"
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 # Portaria n.º 286/2008
 
-O Navio da República Portuguesa N.R.P. "Comandante João Belo" é o primeiro de uma série de quatro navios construídos nos Estaleiros Navais Chantiers de l'Atlantique em Nantes, França, tendo sido aumentado ao efectivo dos navios da Armada em 1 de Julho de 1967.
+O Navio da República Portuguesa N.R.P. "Comandante [nome]" é o primeiro de uma série de quatro navios construídos nos Estaleiros Navais Chantiers de l'Atlantique em Nantes, França, tendo sido aumentado ao efectivo dos navios da Armada em 1 de Julho de 1967.
 
 Em 7 de Março de 2008 o navio passou ao estado de desarmamento, tendo em vista o seu abate ao efectivo dos navios da Armada.
 
@@ -99,6 +101,6 @@ Assim:
 
 Ao abrigo do disposto no artigo 21.º do [Decreto Regulamentar n.º 40/94](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/40-1994-654524), de 1 de Setembro, manda o Governo, pelo Ministro da Defesa Nacional:
 
-Abater ao efectivo dos navios da Armada a fragata N.R.P. "Comandante João Belo", a partir de 10 de Março de 2008.
+Abater ao efectivo dos navios da Armada a fragata N.R.P. "Comandante [nome]", a partir de 10 de Março de 2008.
 
 10 de Março de 2008. - O Secretário de Estado da Defesa Nacional e dos Assuntos do Mar, João António da Costa Mira Gomes.

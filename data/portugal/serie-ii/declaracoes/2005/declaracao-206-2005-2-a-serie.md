@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,11 +114,11 @@ Minuta da acta
 
 A 28 de Fevereiro do ano 2005, pelas 21 horas e 30 minutos, reuniu, no Salão Nobre dos Paços do Município, e em sessão ordinária, a Assembleia Municipal de Gondomar. A mesa foi constituída como segue:
 
-Presidente - Raul Chagas Fernandes Ramos.
+Presidente - [nome].
 
-1.º secretário - Rui Ferreira de Espinheira Quelhas.
+1.º secretário - [nome].
 
-2.º secretário - Delmira Santos Mendes Queirós.
+2.º secretário - [nome].
 
 Da ordem de trabalhos constam os seguintes pontos:
 
@@ -124,7 +126,7 @@ A) Período de antes da ordem do dia;
 
 B) Período da ordem do dia:
 
-1) Pedido de suspensão do mandato do Sr. Deputado Sérgio Manuel de Sousa Teixeira;
+1) Pedido de suspensão do mandato do Sr. [nome];
 
 2) Discussão e votação da acta da sessão anterior (28 de Dezembro de 2004);
 

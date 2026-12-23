@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:886513964:por
 title: Aviso (extrato) n.º 19530/2024/2
 short_title: null
-summary: Mobilidade intercategorias do trabalhador Carlos Almeida Carvalho.
+summary: Mobilidade intercategorias do trabalhador [nome].
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Aviso (extrato) n.º 19530/2024/2
 
-Para os devidos efeitos, faz-se público que, por despacho meu despacho de 31/07/2024, considerando haver conveniência para o interesse público, designadamente para efeitos de economia, eficácia e eficiência dos serviços, ao abrigo do artigo 92.º e seguintes do Anexo I à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20/06, na sua atual redação, determinei a mobilidade interna, na modalidade intercategorias, da categoria de Encarregado Operacional da carreira de assistente operacional, para a categoria de Encarregado Geral Operacional da referida carreira, do trabalhador Carlos Almeida Carvalho, com efeitos reportados a 01/07/2024, passando a ser remunerado pela 1.ª posição remuneratória, nível remuneratório 8 desta categoria.
+Para os devidos efeitos, faz-se público que, por despacho meu despacho de 31/07/2024, considerando haver conveniência para o interesse público, designadamente para efeitos de economia, eficácia e eficiência dos serviços, ao abrigo do artigo 92.º e seguintes do Anexo I à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20/06, na sua atual redação, determinei a mobilidade interna, na modalidade intercategorias, da categoria de Encarregado Operacional da carreira de assistente operacional, para a categoria de Encarregado Geral Operacional da referida carreira, do trabalhador [nome], com efeitos reportados a 01/07/2024, passando a ser remunerado pela 1.ª posição remuneratória, nível remuneratório 8 desta categoria.
 
 7 de agosto de 2024. - O Presidente da Câmara Municipal, Joaquim Jorge Ferreira, eng.º
 

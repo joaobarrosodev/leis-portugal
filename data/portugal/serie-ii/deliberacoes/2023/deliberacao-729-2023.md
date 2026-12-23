@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ d) Gabinete de Gestão de Recursos Humanos; e
 
 e) Gabinete de Planeamento, Controlo e Auditoria.
 
-1.2 - Vogal do Conselho Diretivo, Diogo Luís Batalha Soeiro Serras Lopes:
+1.2 - Vogal do Conselho Diretivo, [nome]:
 
 a) Departamento de Administração de Benefícios;
 
@@ -122,7 +124,7 @@ b) Departamento de Recursos Financeiros; e
 
 c) Gabinete contra a Fraude, Desperdício e Abuso.
 
-1.3 - Vogal do Conselho Diretivo, António Manuel Núncio Faria Vaz:
+1.3 - Vogal do Conselho Diretivo, [nome]:
 
 a) Departamento de Consultoria Clínica;
 
@@ -148,11 +150,11 @@ c) Praticar todos os atos de gestão do pessoal afeto às unidades orgânicas ou
 
 7 - No que não estiver previsto por lei em matéria de faltas, ausências ou impedimentos dos membros do Conselho Diretivo observar-se-á o seguinte:
 
-a) A Presidente do Conselho Diretivo, Maria Manuela Pinto Soares Pastor Fernandes Arraios Faria, será substituída nas suas faltas, ausências e impedimentos pelo Vogal Diogo Luís Batalha Soeiro Serras Lopes e, na ausência deste, pelo Vogal António Manuel Núncio Faria Vaz.
+a) A Presidente do Conselho Diretivo, Maria Manuela Pinto Soares Pastor Fernandes Arraios Faria, será substituída nas suas faltas, ausências e impedimentos pelo Vogal [nome] e, na ausência deste, pelo Vogal [nome].
 
-b) O Vogal do Conselho Diretivo, Diogo Luís Batalha Soeiro Serras Lopes, será substituído nas suas faltas, ausências e impedimentos pela Presidente Maria Manuela Pinto Soares Pastor Fernandes Arraios Faria e, na ausência desta, pelo Vogal António Manuel Núncio Faria Vaz.
+b) O Vogal do Conselho Diretivo, [nome], será substituído nas suas faltas, ausências e impedimentos pela Presidente Maria Manuela Pinto Soares Pastor Fernandes Arraios Faria e, na ausência desta, pelo Vogal [nome].
 
-c) O Vogal do Conselho Diretivo, António Manuel Núncio Faria Vaz, será substituído nas suas faltas, ausências e impedimentos pela Presidente Maria Manuela Pinto Soares Pastor Fernandes Arraios Faria e, na ausência desta, pelo Vogal Diogo Luís Batalha Soeiro Serras Lopes.
+c) O Vogal do Conselho Diretivo, [nome], será substituído nas suas faltas, ausências e impedimentos pela Presidente Maria Manuela Pinto Soares Pastor Fernandes Arraios Faria e, na ausência desta, pelo Vogal [nome].
 
 8 - A presente Deliberação produz efeitos a partir do dia 6 de junho de 2023, ficando como tal, ratificados todos os atos praticados pelos membros do Conselho Diretivo da ADSE, I. P., nos termos da distribuição de pelouros e das competências ora delegadas, até à presente data.
 

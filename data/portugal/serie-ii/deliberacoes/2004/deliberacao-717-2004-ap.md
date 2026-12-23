@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,58 +88,58 @@ Deliberação n.º 717/2004 - AP. - Por deliberação de 7 de Janeiro de 2004 do
 
 Centro de Saúde da Batalha:
 
-Maria José Guimarães Monteiro - com início em 1 de Setembro de 2003.
+[nome] - com início em 1 de Setembro de 2003.
 
-Marta Patrícia Roxo Pires - com início em 11 de Agosto de 2003.
+[nome] - com início em 11 de Agosto de 2003.
 
 Centro de Saúde de Campanhã:
 
-Ana Rita Dias Costa - com início em 11 de Agosto de 2003.
+[nome] - com início em 11 de Agosto de 2003.
 
-Andrea Joana Silva Fernandes - com início em 11 de Agosto de 2003.
+[nome] - com início em 11 de Agosto de 2003.
 
-José Tiago Amorim Vigário Silva - com início em 1 de Outubro de 2003.
+[nome] - com início em 1 de Outubro de 2003.
 
-Manuela Coelho Lopes - com início em 11 de Agosto de 2003.
+[nome] - com início em 11 de Agosto de 2003.
 
-Marta Sofia Cunha Abrunhosa - com início em 15 de Setembro de 2003.
+[nome] - com início em 15 de Setembro de 2003.
 
-Sandra Isabel Todo Bom Gaspar - com início em 25 de Setembro de 2003.
+[nome] - com início em 25 de Setembro de 2003.
 
-Vera Mónica Silva Assunção Ramos - com início em 1 de Setembro de 2003.
+[nome] - com início em 1 de Setembro de 2003.
 
 Centro de Saúde de Lousada:
 
-Ana Cristina Lemos Pereira - com início em 11 de Agosto de 2003.
+[nome] - com início em 11 de Agosto de 2003.
 
-Ana Isabel Ribeiro Peixoto - com início em 11 de Agosto de 2003.
+[nome] - com início em 11 de Agosto de 2003.
 
-Célia Fernanda Silva Soares - com início em 25 de Agosto de 2003.
+[nome] - com início em 25 de Agosto de 2003.
 
-Estela Luciana Cardoso Vieira - com início em 11 de Agosto de 2003.
+[nome] - com início em 11 de Agosto de 2003.
 
-Gisela Patrícia Barbosa Monteiro - com início em 17 de Setembro de 2003.
+[nome] - com início em 17 de Setembro de 2003.
 
-Nuno Alexandre Batista Meireles - com início em 11 de Agosto de 2003.
+[nome] - com início em 11 de Agosto de 2003.
 
-Susana Isabel Cunha Ribeiro Saraiva - com início em 25 de Agosto de 2003.
+[nome] - com início em 25 de Agosto de 2003.
 
 Centro de Saúde de Modivas:
 
-Patrícia Cristina Fernandes Costa - com início em 11 de Agosto de 2003.
+[nome] - com início em 11 de Agosto de 2003.
 
-Patrícia Susana Silva Costa - com início em 11 de Agosto de 2003.
+[nome] - com início em 11 de Agosto de 2003.
 
 Centro de Saúde de Paredes:
 
-Alexandra Rosário Silva Seabra - com início em 25 de Agosto de 2003.
+[nome] - com início em 25 de Agosto de 2003.
 
-Cláudia Sofia Cunha Coelho - com início em 27 de Agosto de 2003.
+[nome] - com início em 27 de Agosto de 2003.
 
-Estefânia Delerue Ferreira Dinis - com início em 25 de Agosto de 2003.
+[nome] - com início em 25 de Agosto de 2003.
 
-Hélio Alexandre Nunes Jesus - com início em 27 de Agosto de 2003.
+[nome] - com início em 27 de Agosto de 2003.
 
-Sara Joana Ferreira Socime - com início em 25 de Agosto de 2003.
+[nome] - com início em 25 de Agosto de 2003.
 
 8 de Março de 2004. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

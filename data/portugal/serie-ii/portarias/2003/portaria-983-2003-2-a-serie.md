@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 983/2003 (2.ª série)
 
-Portaria n.º 983/2003 (2.ª série). - Manda o Governo, pelo Ministro da Administração Interna, atento o despacho do tenente-general governador militar de Lisboa, de 26 de Junho de 2002, exarado no processo reaberto que considera como acidente em serviço e por motivos do seu desempenho, que sejam alteradas as datas de promoção aos postos de alferes, tenente e capitão para 13 de Agosto de 1993, 13 de Agosto de 1994 e 13 de Agosto de 1998, respectivamente, do capitão do quadro de pessoal e secretariado (796009) Cândido Moiteiro Tomás, por força da alínea c) do n.º 2 do artigo 148.º do Estatuto dos Militares da Guarda Nacional Republicana, aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho.
+Portaria n.º 983/2003 (2.ª série). - Manda o Governo, pelo Ministro da Administração Interna, atento o despacho do tenente-general governador militar de Lisboa, de 26 de Junho de 2002, exarado no processo reaberto que considera como acidente em serviço e por motivos do seu desempenho, que sejam alteradas as datas de promoção aos postos de alferes, tenente e capitão para 13 de Agosto de 1993, 13 de Agosto de 1994 e 13 de Agosto de 1998, respectivamente, do capitão do quadro de pessoal e secretariado ([número]) [nome], por força da alínea c) do n.º 2 do artigo 148.º do Estatuto dos Militares da Guarda Nacional Republicana, aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho.
 
 7 de Julho de 2003. - O Ministro da Administração Interna, António Jorge de Figueiredo Lopes.

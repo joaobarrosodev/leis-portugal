@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 898/2000 (2.ª série)
 
-Portaria n.º 898/2000 (2.ª série). - Considerando que o licenciado Paulo Manuel de Barros Barral cessou, em 23 de Dezembro de 1999, a comissão de serviço como director do Departamento dos Serviços Técnicos e Qualidade de Vida da Câmara Municipal de Portalegre, cargo equiparado a director de serviços pela alínea b) do n.º 1 do artigo 2.º do [Decreto-Lei n.º 514/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/514-1999-643089), de 24 de Novembro;
+Portaria n.º 898/2000 (2.ª série). - Considerando que o licenciado [nome] cessou, em 23 de Dezembro de 1999, a comissão de serviço como director do Departamento dos Serviços Técnicos e Qualidade de Vida da Câmara Municipal de Portalegre, cargo equiparado a director de serviços pela alínea b) do n.º 1 do artigo 2.º do [Decreto-Lei n.º 514/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/514-1999-643089), de 24 de Novembro;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, em conjugação com o [Decreto-Lei n.º 514/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/514-1999-643089), de 24 de Novembro:
 

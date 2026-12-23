@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -244,7 +246,7 @@ b) Setor de acolhimento dos animais abandonados e recolhidos pelos Serviços Mun
 
 ###### Artigo 4.º — Localização
 
-O CROACS está localizado na Avenida da República, n.º 175, Arrentela, Seixal.
+O CROACS está localizado na Avenida [morada], Arrentela, Seixal.
 
 ###### Artigo 5.º — Orgânica
 

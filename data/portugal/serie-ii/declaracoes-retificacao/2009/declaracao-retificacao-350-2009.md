@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ Por ter sido mandado publicar com inexactidão a deliberação (extracto) n.º 2
 
 «... não prorrogado o regime de horário acrescido a partir de 01.01.2009, ao seguinte pessoal de enfermagem:
 
-... Abel António Varela Rebeca, Enfermeiro Graduado»
+... [nome], Enfermeiro Graduado»
 
 Deverá ler-se:
 
-«... não prorrogado o regime de horário acrescido a partir de 01.12.2008 a Abel António Varela Rebeca, Enfermeiro Graduado.»
+«... não prorrogado o regime de horário acrescido a partir de 01.12.2008 a [nome], Enfermeiro Graduado.»
 
-23 de Janeiro de 2009. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+23 de Janeiro de 2009. - A Técnica Superior de Recursos Humanos, [nome].

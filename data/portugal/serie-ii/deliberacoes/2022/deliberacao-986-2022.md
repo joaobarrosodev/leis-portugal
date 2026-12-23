@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:201050171:por
 title: Deliberação n.º 986/2022
 short_title: null
-summary: Autorização do exercício de funções médicas pela aposentada Maria Fernanda Gonçalves Santos
+summary: Autorização do exercício de funções médicas pela aposentada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 986/2022
 
-Por deliberação do Conselho Diretivo da Administração Regional de Saúde do Alentejo, I. P., proferido a 29-07-2022, autoriza o exercício de funções médicas, a tempo parcial, até 31-12-2022, pela aposentada Maria Fernanda Gonçalves dos Santos, nos termos e para efeitos do estatuído no [Decreto-Lei n.º 89/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2010-334154), de 21 de julho, sucessivamente prorrogado pelos Decretos de Lei n.os 94/2013, de 18 de julho, 53/2015, de 15 de abril, 33/2018, de 15 de maio, 84/2019 de 28 de junho, 50/2020, de 07 de agosto, em conjugação com o artigo 54.º da [Lei n.º 75-B/2020](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), de 31 de dezembro e conjugado pelo artigo 43.º da [Lei n.º 12/2022](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), de 27 de junho.
+Por deliberação do Conselho Diretivo da Administração Regional de Saúde do Alentejo, I. P., proferido a 29-07-2022, autoriza o exercício de funções médicas, a tempo parcial, até 31-12-2022, pela aposentada [nome], nos termos e para efeitos do estatuído no [Decreto-Lei n.º 89/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2010-334154), de 21 de julho, sucessivamente prorrogado pelos Decretos de Lei n.os 94/2013, de 18 de julho, 53/2015, de 15 de abril, 33/2018, de 15 de maio, 84/2019 de 28 de junho, 50/2020, de 07 de agosto, em conjugação com o artigo 54.º da [Lei n.º 75-B/2020](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), de 31 de dezembro e conjugado pelo artigo 43.º da [Lei n.º 12/2022](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), de 27 de junho.
 
 O presente Despacho produz efeitos a partir de 1 de agosto de 2022.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,19 +184,19 @@ d) Fotocópias das fichas de notação completas, reportadas aos anos de serviç
 
 13 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Dr.ª Ana Cristina Summavielle Mendes de Abreu, administradora dos Serviços de Acção Social do Instituto Politécnico de Coimbra.
+Presidente - Dr.ª [nome], administradora dos Serviços de Acção Social do Instituto Politécnico de Coimbra.
 
 Vogais efectivos:
 
-Dr.ª Luz do Céu Cerca Esteves, chefe de divisão dos Serviços de Acção Social do Instituto Politécnico de Coimbra.
+Dr.ª [nome], chefe de divisão dos Serviços de Acção Social do Instituto Politécnico de Coimbra.
 
-Dr.ª Fátima Isabel Marreca Correia de Oliveira, técnica superior principal dos Serviços de Acção Social do Instituto Politécnico de Coimbra.
+Dr.ª [nome], técnica superior principal dos Serviços de Acção Social do Instituto Politécnico de Coimbra.
 
 Vogais suplentes:
 
-Dr.ª Sofia Margarida Vasques Braga da Cruz, técnica superior principal dos Serviços de Acção Social do Instituto Politécnico de Coimbra.
+Dr.ª [nome], técnica superior principal dos Serviços de Acção Social do Instituto Politécnico de Coimbra.
 
-Dr.ª Maria João do Vale Fernandes Nunes Jacob Costa, técnica superior principal dos Serviços de Acção Social do Instituto Politécnico de Coimbra.
+Dr.ª [nome], técnica superior principal dos Serviços de Acção Social do Instituto Politécnico de Coimbra.
 
 O presidente do júri será substituído nas suas faltas e impedimentos pelo 1.º vogal efectivo.
 

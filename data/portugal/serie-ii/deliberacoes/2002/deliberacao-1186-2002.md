@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1186/2002. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 27 de Junho de 2002:
 
-Eduardo Fernando Soares Coelho, técnico superior de 2.ª classe, escalão 2, índice 415, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Vila Real - nomeado, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de técnico superior de 1.ª classe, escalão 1, índice 460, considerando-se exonerado do lugar anterior a partir da data da aceitação do novo lugar.
+[nome], técnico superior de 2.ª classe, escalão 2, índice 415, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Vila Real - nomeado, na sequência de concurso de provimento para o mesmo quadro de pessoal, na categoria de técnico superior de 1.ª classe, escalão 1, índice 460, considerando-se exonerado do lugar anterior a partir da data da aceitação do novo lugar.
 
-Francisco José Ferreira da Rocha, técnico superior de 2.ª classe, escalão 1, índice 400, do quadro do pessoal da Direcção Regional de Agricultura de Trás-os-Montes - nomeado, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Vila Real, na categoria de técnico superior de 1.ª classe, escalão 1, índice 460, considerando-se exonerado do lugar anterior a partir da data da aceitação do novo lugar.
+[nome], técnico superior de 2.ª classe, escalão 1, índice 400, do quadro do pessoal da Direcção Regional de Agricultura de Trás-os-Montes - nomeado, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Vila Real, na categoria de técnico superior de 1.ª classe, escalão 1, índice 460, considerando-se exonerado do lugar anterior a partir da data da aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

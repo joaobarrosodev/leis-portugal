@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2247208:por
 title: Deliberação n.º 2090/2011
 short_title: null
-summary: Subdelegação de competências na Dr.ª Gabriela Peixoto
+summary: Subdelegação de competências na Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Subdelegação de competências
 
-Ao abrigo do disposto nos artigos 35.º a 37.º do Código do Procedimento Administrativo, e do estatuído nos artigos 7.º, n.º 3 dos Estatutos constantes do Anexo II do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 26 de Agosto, e, ainda, no uso da autorização conferida pelo n.º 6 da deliberação do Conselho de Administração do Hospital de Faro, E. P. E., n.º 2631/2009 publicada na 2.ª série do Diário da República de 16 de Setembro, subdelego, na Senhora Administradora Hospitalar do Serviço de Urgência do Hospital de Faro, E. P. E., Dr.ª Gabriela Peixoto, as competências para a prática dos seguintes actos:
+Ao abrigo do disposto nos artigos 35.º a 37.º do Código do Procedimento Administrativo, e do estatuído nos artigos 7.º, n.º 3 dos Estatutos constantes do Anexo II do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 26 de Agosto, e, ainda, no uso da autorização conferida pelo n.º 6 da deliberação do Conselho de Administração do Hospital de Faro, E. P. E., n.º 2631/2009 publicada na 2.ª série do Diário da República de 16 de Setembro, subdelego, na Senhora Administradora Hospitalar do Serviço de Urgência do Hospital de Faro, E. P. E., Dr.ª [nome], as competências para a prática dos seguintes actos:
 
 1 - Proceder pontualmente à alteração da "Causa do Episódio de Urgência" inserido no Sistema Informático SONHO quando existirem elementos fidedignos que apontem para uma incorrecta identificação prévia dessa causa no momento de admissão do utente;
 

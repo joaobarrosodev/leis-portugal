@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,10 +87,10 @@ validation:
 
 Manda S. Exa.. o Chefe de Estado-Maior do Exército promover ao Posto de Tenente desde 17-03-2008, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Alferes a seguir mencionadas:
 
-- ALF RC NIM 18108896 Marina Raquel Martins Campos - AM;
+- ALF RC NIM [número] [nome] - AM;
 
-- ALF RC NIM 12217496 Frederico José Pombas Catrola Franco - CID;
+- ALF RC NIM [número] [nome] - CID;
 
-- ALF RC NIM 19353194 Maria Bernardete Rodrigues Sabina R. Calhaço - Cmd Log.
+- ALF RC NIM [número] [nome] - Cmd Log.
 
-28 de Abril de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+28 de Abril de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 259/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 227, de 23 de Novembro de 2009, a p. 47617, o despacho (extracto) n.º 25587/2009, rectifica-se que onde se lê «José Carlos Fernandes Pereira» deve ler-se «José Carlos Fernandes de Azevedo Pereira».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 227, de 23 de Novembro de 2009, a p. [número], o despacho (extracto) n.º 25587/2009, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 24 de Novembro de 2009. - A Directora de Serviços de Recursos e Sistemas de Informação, Dulce O'Neill.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1289895:por
 title: Deliberação n.º 2468/2007
 short_title: null
-summary: Permuta das fisioterapeutas de 2.ª classe Cristina Isabel Fernandes dos Santos Luzio e Arlete Carla Mendonça Barrocas
-  da Fonseca Oliveira
+summary: Permuta das fisioterapeutas de 2.ª classe [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 2468/2007
 
-Por deliberação do Conselho Directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P., de 15 de Novembro de 2007, foi autorizada a permuta da fisioterapeuta de 2ª Classe Cristina Isabel Fernandes dos Santos Luzio, do quadro de pessoal do Hospital Curry Cabral, com a fisioterapeuta de 2ª Classe Arlete Carla Mendonça Barrocas da Fonseca Oliveira, do quadro de pessoal do Centro Hospitalar de Torres Vedras, nos termos do artigo 5º da lei n.º 53/2006, de 7 de Dezembro.
+Por deliberação do Conselho Directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P., de 15 de Novembro de 2007, foi autorizada a permuta da fisioterapeuta de 2ª Classe [nome], do quadro de pessoal do Hospital Curry Cabral, com a fisioterapeuta de 2ª Classe [nome], do quadro de pessoal do Centro Hospitalar de Torres Vedras, nos termos do artigo 5º da lei n.º 53/2006, de 7 de Dezembro.
 
 3 de Dezembro de 2007. - A Chefe de Divisão da Gestão de Recursos Humanos, Helena Maria Tiago Cordeiro Camilo Martins.

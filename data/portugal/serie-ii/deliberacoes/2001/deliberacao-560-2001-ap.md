@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 560/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 12 de Fevereiro de 2001:
 
-Maria Manuela Gonçalves Ferreira, técnica de 2.ª classe de ortóptica - nomeada, precedendo concurso público, técnica de 1.ª classe de ortóptica, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções a partir da data de aceitação do novo lugar.
+[nome], técnica de 2.ª classe de ortóptica - nomeada, precedendo concurso público, técnica de 1.ª classe de ortóptica, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções a partir da data de aceitação do novo lugar.
 
-Domingos Melo Gomes, técnico principal, área de farmácia - nomeado, precedendo concurso público, técnico especialista, área de farmácia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções a partir da data de aceitação do novo lugar.
+[nome], técnico principal, área de farmácia - nomeado, precedendo concurso público, técnico especialista, área de farmácia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções a partir da data de aceitação do novo lugar.
 
 (Isenta de visto do Tribunal de Contas.)
 

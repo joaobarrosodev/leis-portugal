@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2178709:por
 title: Portaria n.º 583/2012
 short_title: null
-summary: Promoção a Tcor do Maj TOMET 043597-L, Apolinário
+summary: Promoção a [nome] [número], Apolinário
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ Quadro de Oficiais TOMET
 
 Tenente-coronel:
 
-MAJ TOMET Q 043597-L, Jorge Alberto Robalo Pereira Apolinário - CFMTFA
+MAJ TOMET Q [número], [nome] - CFMTFA
 
-Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de reserva do TCOR TOMET 043596-B, Francisco José Morais Ramos, verificada em 1 de outubro de 2012.
+Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de reserva do TCOR TOMET [número], [nome], verificada em 1 de outubro de 2012.
 
 Conta a antiguidade desde 1 de outubro de 2012.
 
@@ -118,6 +120,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, O Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, O Comandante, [nome], TGEN/PILAV.
 
 206437349

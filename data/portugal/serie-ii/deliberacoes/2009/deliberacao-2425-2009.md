@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,23 +106,23 @@ Prospectiva - Projectos, Serviços, Estudos, Lda.;
 
 2 - Designar, nos termos do n.º 1, do artigo 67.º, do Código dos Contratos Públicos, para Júri do procedimento os seguintes elementos:
 
-Presidente - Vereador Rui Constantino Martins;
+Presidente - Vereador [nome];
 
 Vogais efectivos
 
-Engª. Margarida Maria da Costa Alves Veríssimo;
+Engª. [nome];
 
-Drª. Maria de Lurdes da Silva Aleixo
+Drª. [nome]
 
 Vogais suplentes
 
-Vereador Manuel Maria Ferreira Honório;
+Vereador [nome];
 
-Drª. Ana Maria Simão de Castro Leal;
+Drª. [nome];
 
-Engº. César Luís Soares de Oliveira;
+Engº. [nome];
 
-Secretária - Isabel Cristina Pereira Martins da Silva;
+Secretária - [nome];
 
 "Aprovado em minuta e por unanimidade, nos termos do n.º 3, do artigo 92.º, da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na actual redacção ".
 

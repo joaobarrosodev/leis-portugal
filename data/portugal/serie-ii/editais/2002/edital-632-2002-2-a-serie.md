@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,29 +92,29 @@ validation:
 
 # Edital n.º 632/2002 (2.ª série)
 
-Edital n.º 632/2002 (2.ª série). - Por despacho de 6 de Março de 2002 do vice-reitor da Universidade Técnica de Lisboa professor F. Ramôa Ribeiro, proferido por delegação, é constituído, de acordo com o estabelecido no artigo 45.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo edital n.º 709/2001, publicado no Diário da República, 2.ª série, n.º 250, de 27 de Outubro de 2001, para provimento de um lugar de professor catedrático do grupo de disciplinas de Ciências da Motricidade da Faculdade de Motricidade Humana, nos seguintes termos:
+Edital n.º 632/2002 (2.ª série). - Por despacho de 6 de Março de 2002 do vice-reitor da Universidade Técnica de Lisboa professor [nome], proferido por delegação, é constituído, de acordo com o estabelecido no artigo 45.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo edital n.º 709/2001, publicado no Diário da República, 2.ª série, n.º 250, de 27 de Outubro de 2001, para provimento de um lugar de professor catedrático do grupo de disciplinas de Ciências da Motricidade da Faculdade de Motricidade Humana, nos seguintes termos:
 
 Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor João Carlos Campos Gomes Pedro, professor catedrático da Faculdade de Medicina da Universidade de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Medicina da Universidade de Lisboa.
 
-Doutor João Manuel Formosinho Sanches Simões, professor catedrático do Instituto de Estudos da Criança da Universidade do Minho.
+Doutor [nome], professor catedrático do Instituto de Estudos da Criança da Universidade do Minho.
 
-Doutor Vítor Manuel Ferreira da Fonseca, professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Doutor Francisco Manuel dos Santos Madeira, professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Doutora Maria José Cabrita Lucas Laires, professora catedrática da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Doutora Maria Leonor Frazão Moniz Pereira da Silva, professora catedrática da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Doutor João Manuel Cunha da Silva Abrantes, professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Doutor Gustavo Manuel Vaz da Silva Pires, professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Doutor Francisco Alberto Arruda Carreiro da Costa, professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

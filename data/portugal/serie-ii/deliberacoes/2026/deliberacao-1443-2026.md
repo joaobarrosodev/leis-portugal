@@ -4,7 +4,7 @@ id: pt:dre:1206157016:por
 title: Deliberação n.º 1443/2026
 short_title: null
 summary: Criação da Unidade de Rede e de Ofertas Educativas e Formativas, na dependência do Departamento de Rede de Escolas
-  e Segurança Escolar, e designação do mestre Jorge Miguel Colaço Teixeira para coordenador da unidade.
+  e Segurança Escolar, e designação do mestre [nome] para coordenador da unidade.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,59 +99,59 @@ Ao abrigo do disposto no n.º 6 do artigo 1.º dos Estatutos da Agência para a 
 
 2 - Aprovar a composição da UROEF:
 
-a) Jorge Miguel Colaço Teixeira;
+a) [nome];
 
-b) Adélia Maria Sobreiro Abreu da Silva;
+b) [nome];
 
-c) Ana Cristina Carvalho Guedes Menezes Amaral Tente Saraiva;
+c) [nome];
 
-d) Ana Margarida Madeira Valente Viegas Paulino;
+d) [nome];
 
-e) Ana Maria Alves Garcia Botinas;
+e) [nome];
 
-f) Ana Sofia Antunes da Gama;
+f) [nome];
 
-g) António Jorge Simão Vidal;
+g) [nome];
 
-h) Berta Conceição Pires Afonso;
+h) [nome];
 
-i) Cristina Maria Pires Pessoa;
+i) [nome];
 
-j) José Augusto Sardinha Lopes;
+j) [nome];
 
-k) Luís José Castanheira Martins;
+k) [nome];
 
-l) Marco Aurélio do Carmo Pacheco;
+l) [nome];
 
-m) Maria Inês Toscano Ferreira Monteiro;
+m) [nome];
 
-n) Margarida Maria Silva Pereira;
+n) [nome];
 
-o) Maria Helena Neves Estêvão;
+o) [nome];
 
-p) Maria José Simões Pereira Martinho Florêncio;
+p) [nome];
 
-q) Maria Madalena Fragoso Torres;
+q) [nome];
 
-r) Pedro Manuel Gonçalves;
+r) [nome];
 
-s) Pedro Miguel da Silva Mesquita Pereira;
+s) [nome];
 
-t) Prudência Maria Martins Valente;
+t) Prudência [nome];
 
-u) Vera Lúcia Guimarães Borges;
+u) [nome];
 
-v) Maria Fátima Malveiro Sobral Rodrigues;
+v) [nome];
 
-w) Abílio Silva Queirós;
+w) [nome];
 
-x) Luís António Brito Batista;
+x) [nome];
 
-y) Jorge Manuel Carrasquinho Vieira;
+y) [nome];
 
-z) José Carlos da Silva Beatas.
+z) [nome].
 
-3 - Aprovar a designação do mestre Jorge Miguel Colaço Teixeira como coordenador da UROEF, por reunir os requisitos de competência técnica, aptidão, experiência profissional e formação legalmente exigidos, conforme é demonstrado pela nota curricular publicada em anexo à presente deliberação e dela fazendo parte integrante.
+3 - Aprovar a designação do mestre [nome] como coordenador da UROEF, por reunir os requisitos de competência técnica, aptidão, experiência profissional e formação legalmente exigidos, conforme é demonstrado pela nota curricular publicada em anexo à presente deliberação e dela fazendo parte integrante.
 
 4 - A Unidade de Rede e de Ofertas Educativas e Formativas tem os seguintes objetivos:
 
@@ -187,7 +189,7 @@ p) Participar nos processos de regularização dos estabelecimentos de educaçã
 
 q) Instruir os procedimentos relativos à celebração de contratos de patrocínio no âmbito do ensino artístico especializado;
 
-r) Instruir os procedimentos relativos à celebração de contratos para financiamento das escolas profissionais privadas nas regiões da AML e Algarve;
+r) Instruir os procedimentos relativos à celebração de contratos para financiamento das escolas profissionais privadas nas regiões da [nome];
 
 s) Acompanhar a rede de oferta nos estabelecimentos prisionais e dos centros educativos;
 
@@ -201,34 +203,8 @@ v) Assegurar outras atividades que lhe sejam cometidas por determinação superi
 
 14 de dezembro de 2026. - O Presidente do Conselho Diretivo da Agência para a Gestão do Sistema Educativo, António Raúl da Costa Tôrres Capaz Coelho.
 
-Nota curricular de Jorge Miguel Colaço Teixeira
+Nota curricular de [nome]
 
-Habilitações académicas e formação complementar:
-
-Mestrado em Ciências da Educação - Especialização em Informática Educacional, Universidade Católica Portuguesa;
-
-Licenciatura em Informática de Gestão, Universidade Moderna - Pólo de Beja;
-
-Curso de Formação em Gestão Pública - FORGEP, ISCTE - Instituto Universitário de Lisboa.
-
-Profissionalização em Serviço, Escola Superior de Educação de Setúbal.
-
-Formação Profissional e Complementar em Formação de Formadores e Tecnologias Educativas. Experiência Profissional:
-
-2023 a 2025 - Docente em mobilidade estatutária na DGEstE, com responsabilidades na gestão de projetos de Sistemas de Informação e nos processos de regulação da constituição de turmas e ofertas formativas.
-
-2022 a 2023 - Chefe de Divisão de Tecnologias, Informação e Comunicação da ANQEP, I. P.
-
-2018 a 2022 - Diretor de Serviços de Tecnologia e Sistemas de Informação da DGEEC.
-
-2015 a 2018 - Chefe da Divisão de Apoio e Modernização Tecnológica das Escolas (DAMTE) da DGEEC.
-
-2010 a 2015 - Geriu vários projetos de TI e SI no Gabinete de Estatística e Planeamento da Educação (GEPE) e na Direção-Geral de Estatísticas da Educação e Ciência (DGEEC).
-
-Desde 2007 - Formador em diversos centros de formação, acreditado pelo Conselho Científico - Pedagógico da Formação Contínua para as áreas das Tecnologias Educativas.
-
-Professor do Quadro de Nomeação Provisória (2005), Quadro de Nomeação Definitiva (2007) e, desde 2009, Professor do Quadro de Normação Definitiva da Escola Secundária de Cacilhas -Tejo, Almada.
-
-Desde 2001 - Professor do grupo 550 - Informática.
+[…]
 
 320071541

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2121698:por
 title: Despacho (extrato) n.º 5860/2013
 short_title: null
-summary: Nomeação de Joana Santa Marta de Leal Faria, para exercer funções no Grupo Parlamentar do Partido Social Democrata
+summary: Nomeação de [nome], para exercer funções no Grupo Parlamentar do Partido Social Democrata
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -98,4 +100,4 @@ validation:
 
 Por despacho de 16 de abril de 2013, do Presidente do Grupo Parlamentar do Partido Social Democrata:
 
-Joana Santa Marta de Faria Leal - nomeada, nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, para a categoria de secretária do Grupo Parlamentar do Partido Social Democrata, com efeitos a partir do dia 15 de abril de 2013.
+[nome] - nomeada, nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, para a categoria de secretária do Grupo Parlamentar do Partido Social Democrata, com efeitos a partir do dia 15 de abril de 2013.

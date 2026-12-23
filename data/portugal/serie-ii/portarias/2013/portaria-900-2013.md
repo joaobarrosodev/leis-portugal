@@ -4,7 +4,7 @@ id: pt:dre:902410:por
 title: Portaria n.º 900/2013
 short_title: null
 summary: É concedida, a título póstumo, a medalha de coragem, abnegação e humanidade, grau ouro, ao agente de 1.ª classe PM
-  Adriano Ribeiro Martins
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ O Almirante Autoridade Marítima Nacional, nos termos definidos na [Portaria n.�
 
 ###### Artigo único
 
-É concedida, a título póstumo, a medalha de coragem, abnegação e humanidade, grau ouro, ao 31001397 Agente 1.ª Classe PM Adriano Ribeiro Martins, pelo importante serviço prestado na salvação de náufragos no dia 10 de abril de 2013.
+É concedida, a título póstumo, a medalha de coragem, abnegação e humanidade, grau ouro, ao [número] Agente 1.ª Classe PM [nome], pelo importante serviço prestado na salvação de náufragos no dia 10 de abril de 2013.
 
 29-11-2013. - O Almirante Autoridade Marítima Nacional, José Carlos Torrado Saldanha Lopes, almirante.
 

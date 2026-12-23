@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,19 +98,19 @@ Quadro de Oficiais ENGAER
 
 Desde 20 de dezembro de 2012, Alferes, os:
 
-ALFG ENGAER 134631 J João Carlos dos Santos Campos - DMSA.
+ALFG ENGAER [número] J [nome] - DMSA.
 
-ALFG ENGAER 134636 K Jorge Miguel Pires Liquito - DMSA.
+ALFG ENGAER [número] K [nome] - DMSA.
 
 Desde 26 de janeiro de 2013, Alferes, o:
 
-ALFG ENGAER 133001 C Rafael Pais de Oliveira Fernandes Basto - DEP.
+ALFG ENGAER [número] C [nome] - DEP.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2011.
 
 Ficam na situação de supranumerários, nos termos do n.º 1 do artigo 174.º do Estatuto dos Militares das Forças Armadas.
 
-São colocados na respetiva lista de antiguidade, pela ordem indicada, à esquerda do TEN/ENGAER 133764-F Miguel António da Silva Almeida.
+São colocados na respetiva lista de antiguidade, pela ordem indicada, à esquerda do TEN/ENGAER [número] [nome].
 
 Mantêm a posição remuneratória em que se encontram.
 

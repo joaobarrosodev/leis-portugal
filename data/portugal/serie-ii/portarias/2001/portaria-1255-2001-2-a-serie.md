@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 1255/2001 (2.ª série)
 
-Portaria n.º 1255/2001 (2.ª série). - Considerando que o licenciado António Rogério Cabral Rodrigues Canhões, sendo técnico superior principal de 1.ª classe da carreira técnica superior do quadro de pessoal do Instituto de Reinserção Social, exerceu funções dirigentes desde 8 de Abril de 1993 a 27 de Janeiro de 2001;
+Portaria n.º 1255/2001 (2.ª série). - Considerando que o licenciado [nome], sendo técnico superior principal de 1.ª classe da carreira técnica superior do quadro de pessoal do Instituto de Reinserção Social, exerceu funções dirigentes desde 8 de Abril de 1993 a 27 de Janeiro de 2001;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 4, 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

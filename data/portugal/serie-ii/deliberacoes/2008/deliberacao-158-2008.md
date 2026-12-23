@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2154425:por
 title: Deliberação n.º 158/2008
 short_title: null
-summary: Delegação de competências no licenciado António Maximino Gomes de Oliveira
+summary: Delegação de competências no licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Delegação de competências do conselho directivo do Instituto do Emprego e Formação Profissional, I. P., no director do Departamento Financeiro e de Controlo de Gestão
 
-O Conselho Directivo, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 213/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2007-638534), de 29 de Maio, que aprovou a orgânica do Instituto do Emprego e Formação Profissional, I. P., e do estabelecido no n.º 1 e n.º 2 do artigo 35.º do Código do Procedimento Administrativo e sem prejuízo do direito de avocação, delibera delegar competências no licenciado António Maximino Gomes de Oliveira para, no âmbito das atribuições que incumbem ao Departamento Financeiro e de Controlo de Gestão que dirige:
+O Conselho Directivo, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 213/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2007-638534), de 29 de Maio, que aprovou a orgânica do Instituto do Emprego e Formação Profissional, I. P., e do estabelecido no n.º 1 e n.º 2 do artigo 35.º do Código do Procedimento Administrativo e sem prejuízo do direito de avocação, delibera delegar competências no licenciado [nome] para, no âmbito das atribuições que incumbem ao Departamento Financeiro e de Controlo de Gestão que dirige:
 
 a) Representar o IEFP, I. P., nos processos de planeamento macroeconómico, junto dos organismos competentes da Administração Pública;
 

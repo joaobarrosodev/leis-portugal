@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:222905913:por
 title: Regulamento n.º 1103/2023
 short_title: null
-summary: Aprova o Regulamento I9 - Espaço do Conhecimento da Batalha
+summary: Aprova o Regulamento I9 - Espaço do Conhecimento [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,29 +105,29 @@ validation:
 
 # Regulamento n.º 1103/2023
 
-Regulamento I9 - Espaço do Conhecimento da Batalha
+Regulamento I9 - Espaço do Conhecimento [nome]
 
 Raul Miguel de Castro, Presidente da Câmara Municipal da Batalha, torna público que, para efeitos do disposto no n.º 3 do artigo 101.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua atual redação, as alterações introduzidas no Regulamento "I9 - Espaço do Conhecimento" da Batalha foram sujeitas a consulta pública, nos termos do disposto nos n.os 1 e 2 do citado artigo, tendo sido dada a possibilidade dos interessados poderem dirigir, por escrito, as suas sugestões relativamente ao citado documento, devidamente publicitado no site oficial do Município da Batalha, em http://www.cm-batalha.pt/regulamentos e em https://www.cm-batalha.pt/avisos-editais-municipais.
 
 Decorrido o prazo de consulta pública concedido para o efeito, não foram rececionadas quaisquer sugestões à proposta de alteração introduzida no documento em apreço.
 
-Por deliberação tomada pela Assembleia Municipal em reunião realizada a 28 de setembro de 2023, sob proposta da Câmara Municipal vertida na deliberação n.º 2023/0399/GAV, tomada na reunião realizada em 18 de setembro de 2023, foi aprovada a alteração efetuada ao Regulamento "I9 - Espaço do Conhecimento da Batalha", publicado na 2.ª série, do D.R. n.º 63, de 30 de março de 2020 ([Regulamento n.º 305/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/305-2020-130829687)), e que a seguir se republica.
+Por deliberação tomada pela Assembleia Municipal em reunião realizada a 28 de setembro de 2023, sob proposta da Câmara Municipal vertida na deliberação n.º 2023/0399/GAV, tomada na reunião realizada em 18 de setembro de 2023, foi aprovada a alteração efetuada ao Regulamento "I9 - Espaço do Conhecimento [nome]", publicado na 2.ª série, do D.R. n.º 63, de 30 de março de 2020 ([Regulamento n.º 305/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/305-2020-130829687)), e que a seguir se republica.
 
 2 de outubro de 2023. - O Presidente Câmara Municipal da Batalha, Raul Miguel de Castro.
 
-Regulamento "I9 - Espaço do Conhecimento da Batalha"
+Regulamento "I9 - Espaço do Conhecimento [nome]"
 
 Preâmbulo
 
-No "I9 - Espaço do Conhecimento da Batalha", localizado no edifício Dr. Gens, propõe-se o desenvolvimento de dinâmicas capazes de promover o desenvolvimento de ideias e de projetos de negócio pelos jovens, assumindo-se o estímulo ao empreendedorismo como um verdadeiro desiderato para o Concelho Batalha.
+No "I9 - Espaço do Conhecimento [nome]", localizado no edifício Dr. Gens, propõe-se o desenvolvimento de dinâmicas capazes de promover o desenvolvimento de ideias e de projetos de negócio pelos jovens, assumindo-se o estímulo ao empreendedorismo como um verdadeiro desiderato para o Concelho Batalha.
 
-No "I9 - Espaço do Conhecimento da Batalha" pretende-se incentivar e fazer emergir a prática da interação entre profissionais de diversas áreas, nomeadamente através da partilha de conhecimentos e do acesso a espaços físicos de trabalho e de experimentação, a custos reduzidos.
+No "I9 - Espaço do Conhecimento [nome]" pretende-se incentivar e fazer emergir a prática da interação entre profissionais de diversas áreas, nomeadamente através da partilha de conhecimentos e do acesso a espaços físicos de trabalho e de experimentação, a custos reduzidos.
 
-O "I9 - Espaço do Conhecimento da Batalha" constitui um equipamento fundamental quanto ao apoio ao surgimento de novas empresas, ou a empresas constituídas há menos de 36 meses, proporcionando-lhes condições físicas e técnicas facilitando abordagens multifacetadas e que visam a interação com o tecido empresarial do Concelho da Batalha, visando a criação de postos de trabalho qualificados.
+O "I9 - Espaço do Conhecimento [nome]" constitui um equipamento fundamental quanto ao apoio ao surgimento de novas empresas, ou a empresas constituídas há menos de 36 meses, proporcionando-lhes condições físicas e técnicas facilitando abordagens multifacetadas e que visam a interação com o tecido empresarial do Concelho da Batalha, visando a criação de postos de trabalho qualificados.
 
 O equipamento visa também dar resposta à elevada procura que o nosso país e a região têm sentido quanto aos chamados nómadas digitais - trabalhadores que, por apenas necessitarem de um computador ou tablet para desempenhar a sua atividade profissional, podem fixar-se em qualquer ponto do mapa.
 
-O "I9 - Espaço do Conhecimento da Batalha" não prossegue objetivos financeiros, mas antes contribuir para o desenvolvimento económico concelhio, através de uma política municipal de apoio aos jovens empreendedores e à promoção de novas iniciativas de negócio.
+O "I9 - Espaço do Conhecimento [nome]" não prossegue objetivos financeiros, mas antes contribuir para o desenvolvimento económico concelhio, através de uma política municipal de apoio aos jovens empreendedores e à promoção de novas iniciativas de negócio.
 
 A Câmara da Batalha encara o empreendedorismo como um fator fundamental para o sucesso das gerações futuras, tendo por base a exigência dos mercados, mas também a sua extrema volatilidade e as áreas emergentes da economia.
 
@@ -137,11 +139,11 @@ O presente Regulamento tem como leis habilitantes o artigo 241.º da Constituiç
 
 ###### Artigo 2.º — Âmbito
 
-O presente regulamento estabelece as normas de acesso e de funcionamento do "I9 - Espaço do Conhecimento da Batalha", bem como a fixação das condições de utilização dos serviços disponibilizados e da formalização do processo de acesso.
+O presente regulamento estabelece as normas de acesso e de funcionamento do "I9 - Espaço do Conhecimento [nome]", bem como a fixação das condições de utilização dos serviços disponibilizados e da formalização do processo de acesso.
 
 ###### Artigo 3.º — Objetivos
 
-O "I9 - Espaço do Conhecimento da Batalha" tem como objetivos:
+O "I9 - Espaço do Conhecimento [nome]" tem como objetivos:
 
 a) Estimular, incentivar e apoiar o empreendedorismo no Concelho da Batalha;
 
@@ -161,21 +163,21 @@ h) Acolher a sede social da ACERBATALHA - Associação da Comunidade de Energia 
 
 ###### Artigo 4.º — Localização e Gestão
 
-1 - O "I9 - Espaço do Conhecimento da Batalha" tem as suas instalações no Edifício Dr. Gens, sito no Largo do Carvalho do Outeiro, na Vila da Batalha.
+1 - O "I9 - Espaço do Conhecimento [nome]" tem as suas instalações no Edifício Dr. Gens, sito no Largo do Carvalho do Outeiro, na Vila da Batalha.
 
 2 - A gestão e a promoção do espaço é da responsabilidade do Município da Batalha.
 
 ###### Artigo 5.º — Horário de Funcionamento
 
-1 - O funcionamento do "I9 - Espaço do Conhecimento da Batalha", decorre nos dias úteis, das 9h00 às 18h00.
+1 - O funcionamento do "I9 - Espaço do Conhecimento [nome]", decorre nos dias úteis, das 9h00 às 18h00.
 
 2 - Sem prejuízo do fixado nos pontos anteriores, o horário de acesso ao espaço "Coworking" pode ser alterado em função das necessidades específicas dos seus utilizadores, o qual deverá ser solicitado previamente ao Município da Batalha, especificando o horário pretendido, para avaliação e decisão e ficando sujeito às condições que venham a ser fixadas para o efeito.
 
-3 - O horário de acesso ao "I9 - Espaço do Conhecimento da Batalha" pode ser alterado, por decisão do Presidente da Câmara Municipal ou do (a) Vereador (a) com competência delegada.
+3 - O horário de acesso ao "I9 - Espaço do Conhecimento [nome]" pode ser alterado, por decisão do Presidente da Câmara Municipal ou do (a) Vereador (a) com competência delegada.
 
 ###### Artigo 6.º — Destinatários
 
-1 - O "I9 - Espaço do Conhecimento da Batalha" é dirigido a empreendedores e a promotores de projetos de negócio, desde que revelem possuir caráter inovador nos seus projetos, sendo eles:
+1 - O "I9 - Espaço do Conhecimento [nome]" é dirigido a empreendedores e a promotores de projetos de negócio, desde que revelem possuir caráter inovador nos seus projetos, sendo eles:
 
 a) Empreendedores, singulares ou coletivos, detentores de projetos ou de atividade empresarial adequada que se encontrem em fase de startup, em processo de desenvolvimento ou já na consolidação das suas ideias de negócio;
 
@@ -185,7 +187,7 @@ b) Pessoas detentoras de iniciativas locais de emprego, bem como profissionais l
 
 ###### Artigo 7.º — Instalações, Equipamentos e Serviços de Apoio
 
-1 - O "I9 - Espaço do Conhecimento da Batalha" integra as seguintes instalações:
+1 - O "I9 - Espaço do Conhecimento [nome]" integra as seguintes instalações:
 
 Piso 1 - Piso 1 - Gabinete de Direção, onde está sedeado o GD2E - Gabinete de Desenvolvimento Económico e do Empreendedorismo e o Gabinete de Apoio ao Emigrante e ao Investidor da Diáspora;
 
@@ -195,7 +197,7 @@ Piso -1 - Espaço de Incubação de empresas, sala destinada a nómadas digitais
 
 O edifício está equipado com elevador, espaços de arrumação e zona de estacionamento gratuito.
 
-2 - O "I9 - Espaço do Conhecimento da Batalha" está dotado dos seguintes equipamentos:
+2 - O "I9 - Espaço do Conhecimento [nome]" está dotado dos seguintes equipamentos:
 
 Secretárias de trabalho e cadeiras;
 
@@ -241,7 +243,7 @@ mente todas as entradas e saídas.
 
 3 - Não é permitido fumar nem consumir bebidas alcoólicas nos diversos espaços de trabalho.
 
-4 - O Coworker deve garantir que o exercício da sua atividade em nada causa inconveniente aos restantes utilizadores do espaço ou a terceiros, bem como se obriga a guardar sigilo profissional sobre todas as atividades desenvolvidas no "I9 - Espaço do Conhecimento da Batalha".
+4 - O Coworker deve garantir que o exercício da sua atividade em nada causa inconveniente aos restantes utilizadores do espaço ou a terceiros, bem como se obriga a guardar sigilo profissional sobre todas as atividades desenvolvidas no "I9 - Espaço do Conhecimento [nome]".
 
 5 - Os Coworkers ficam expressamente proibidos de, a qualquer título, arrendar, sublocar ou ceder, no todo ou em parte, o ponto de trabalho contratado, sob pena de resolução imediata e automática do contrato com todas as consequências daí resultantes.
 
@@ -249,7 +251,7 @@ mente todas as entradas e saídas.
 
 ###### Artigo 11.º — Termo de Aceitação e Contrato
 
-A formalização dos termos de cedência do espaço e dos serviços associados ao "I9 - Espaço do Conhecimento da Batalha" com o Município da Batalha será efetuado através de contrato celebrado entre ambas as partes, de acordo com o regime específico de utilização.
+A formalização dos termos de cedência do espaço e dos serviços associados ao "I9 - Espaço do Conhecimento [nome]" com o Município da Batalha será efetuado através de contrato celebrado entre ambas as partes, de acordo com o regime específico de utilização.
 
 ###### Artigo 12.º — Cessação das Relações Contratuais
 
@@ -277,7 +279,7 @@ b) Coworker Business - para empresas que se encontram em fase de arranque ou em 
 
 c) Nómadas digitais - aquele ou aquela que pretenda frequentar o espaço, com acesso aos equipamentos partilhados, adquirindo para o efeito pacotes de dias, meses e semanas;
 
-d) Teletrabalho - aquele ou aquela que, estando em situação de teletrabalho, pretenda utilizar as instalações do espaço I9 - Espaço do Conhecimento da Batalha.
+d) Teletrabalho - aquele ou aquela que, estando em situação de teletrabalho, pretenda utilizar as instalações do espaço I9 - Espaço do Conhecimento [nome].
 
 ###### Artigo 15.º — Formalização das Candidaturas
 
@@ -287,13 +289,13 @@ d) Teletrabalho - aquele ou aquela que, estando em situação de teletrabalho, p
 
 3 - O Município da Batalha reserva-se ao direito de solicitar esclarecimentos, dados adicionais ou documentos que considere necessários e relevantes para complemento das candidaturas.
 
-4 - As candidaturas ao "I9 - Espaço do Conhecimento da Batalha" decorrem em contínuo, ficando estabelecido como prioridade de integração a sua ordem de entrada nos serviços e são limitadas à disponibilidade de espaços físicos de trabalho.
+4 - As candidaturas ao "I9 - Espaço do Conhecimento [nome]" decorrem em contínuo, ficando estabelecido como prioridade de integração a sua ordem de entrada nos serviços e são limitadas à disponibilidade de espaços físicos de trabalho.
 
 5 - O Município da Batalha garante a confidencialidade dos dados submetidos nas candidaturas.
 
 6 - No que se refere à tipologia de utilização para nómadas digitais, deverá ser dirigido ao Presidente de Câmara ou ao (à) Vereador (a) com a competência delegada um e-mail solicitando a utilização do edifício.
 
-7 - Nas situações relativas às tipologias "Nómadas Digitais" e "Teletrabalho" o pedido de ocupação de espaço, com a indicação do período de permanência no mesmo, deverá ser efetuado através de e-mail dirigido ao I9 - Espaço do Conhecimento da Batalha.
+7 - Nas situações relativas às tipologias "Nómadas Digitais" e "Teletrabalho" o pedido de ocupação de espaço, com a indicação do período de permanência no mesmo, deverá ser efetuado através de e-mail dirigido ao I9 - Espaço do Conhecimento [nome].
 
 ###### Artigo 16.º — Critérios de Seleção das Candidaturas
 
@@ -343,7 +345,7 @@ Contributo para o desenvolvimento económico, social, cultural, turístico e amb
 
 5 - As atividades desenvolvidas pelos Coworkers devem estar previstas na lei e desenvolverem-se dentro dos padrões da legalidade, sob sua inteira responsabilidade.
 
-6 - A utilização das instalações do "I9 - Espaço do Conhecimento da Batalha" para fins contrários à lei e ao regulamento, incluindo a utilização dos meios informáticos e audiovisuais, confere ao Município da Batalha o direito de resolução do Termo de Aceitação ou do Contrato, sem prejuízo da responsabilidade do Coworker.
+6 - A utilização das instalações do "I9 - Espaço do Conhecimento [nome]" para fins contrários à lei e ao regulamento, incluindo a utilização dos meios informáticos e audiovisuais, confere ao Município da Batalha o direito de resolução do Termo de Aceitação ou do Contrato, sem prejuízo da responsabilidade do Coworker.
 
 ###### Artigo 20.º — Dúvidas e Omissões
 
@@ -357,7 +359,7 @@ O presente Regulamento entra em vigor no dia útil seguinte ao da sua publicaç�
 
 Com a entrada em vigor do presente regulamento fica revogado o [Regulamento n.º 305/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/305-2020-130829687), publicado no Diário da República, 2.ª série, n.º 63, de 30/03/2020.
 
-Proposta de tarifas, a que se refere o artigo 18.º do Regulamento "I9 - Espaço do Conhecimento da Batalha"
+Proposta de tarifas, a que se refere o artigo 18.º do Regulamento "I9 - Espaço do Conhecimento [nome]"
 
 | Tipo de ocupação | Valor mês | Valor ano |  |
 | --- | --- | --- | --- |

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ No [Aviso (extrato) n.º 12512/2024/2](https://diariodarepublica.pt/dr/detalhe/a
 
 Onde se lê:
 
-"3 - Luísa Carlos Machado da Silva - 15 valores."
+"3 - [nome] - 15 valores."
 
 deve ler-se:
 
-"3 - Luís Carlos Machado da Silva - 15 valores."
+"3 - [nome] - 15 valores."
 
 19 de junho de 2024. - O Presidente da Câmara, Bruno Miguel de Moura Ferreira.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ José Francisco Gomes Monteiro, Presidente da Câmara Municipal de Celorico da B
 
 As empresas a convidar são as seguintes:
 
-1 - ARQUIGRUPO - Arquitectura e Planeamento, Lda.; Rua Duque de Palmela, 117 - 2.º, 4000-370 Porto;
+1 - ARQUIGRUPO - Arquitectura e Planeamento, Lda.; Rua [morada] - 2.º, [morada] Porto;
 
 2 - Lugar do Plano - Gestão do Território e Cultura, Lda.; Rua de S. Sebastião, 119 - 1.º D.to, 3810-187 Aveiro;
 
-3 - ROTH - Projectos Unipessoal, Lda.; Rua Gonçalo Nunes 37 - 3L, 1400-185 Lisboa.
+3 - ROTH - Projectos Unipessoal, Lda.; Rua [morada] - 3L, [morada] Lisboa.
 
 Câmara Municipal de Celorico da Beira, 30 de Março de 2010. - O presidente da Câmara, (José Francisco Gomes Monteiro, Eng.º).
 

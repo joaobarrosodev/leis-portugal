@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ A Junta de Freguesia do Vau, pretende com a atribuição destes prémios, reconh
 
 2 - Conceito
 
-a) O presente regulamento estabelece as normas de atribuição dos prémios de mérito e excelência aos alunos do Complexo Escolar do Furadouro e Escola Básica e Secundária Josefa de Óbidos, a implementar pela Junta de Freguesia do Vau, com colaboração da Direção Executiva do Agrupamento Escolas Josefa de Óbidos;
+a) O presente regulamento estabelece as normas de atribuição dos prémios de mérito e excelência aos alunos do Complexo Escolar do Furadouro e Escola Básica e Secundária Josefa de Óbidos, a implementar pela Junta de Freguesia do Vau, com colaboração da Direção Executiva do Agrupamento Escolas [nome];
 
 b) Os prémios visam valorizar os três melhores alunos dos estabelecimentos de ensino referidos, no 1.º, 2.º e 3.º ciclo e que pertençam à Freguesia do Vau;
 
@@ -145,7 +147,7 @@ Nestes casos de empate, a avaliação obtida da disciplina de Educação e Relig
 
 6 - Apuramento dos alunos vencedores
 
-Será a Direção Executiva do Agrupamento de Escolas Josefa de Óbidos, que segundo os critérios acima referidos, indicará os nomes dos três alunos apurados para receber os prémios de mérito e excelência.
+Será a Direção Executiva do Agrupamento de Escolas [nome], que segundo os critérios acima referidos, indicará os nomes dos três alunos apurados para receber os prémios de mérito e excelência.
 
 7 - Caracterização dos prémios
 

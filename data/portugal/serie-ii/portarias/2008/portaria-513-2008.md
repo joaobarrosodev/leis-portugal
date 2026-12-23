@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2244324:por
 title: Portaria n.º 513/2008
 short_title: null
-summary: Promoção a alferes RC do ASP RC NIM 17636697, Bruno João Arede Reis Andrade
+summary: Promoção a alferes RC do ASP RC NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Manda S. Exa.. o Chefe de Estado Maior do Exército promover ao Posto de Alferes desde 19-03-2008, nos termos da alínea a) do N.º 1 do Artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, o Aspirante a Oficial a seguir mencionado:
 
-ASP RC - NIM 17636697 - Bruno João Arede Reis Andrade - DIE.
+ASP RC - NIM [número] - [nome] - DIE.
 
-3 de Abril de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+3 de Abril de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ Quadro de oficiais TMMT:
 
 ALF GRAD TEN:
 
-TEN TPAA 118939 F, Carlos Teodoro Augusto Morais - BA6 (ver nota a).
+TEN TPAA [número] F, [nome] - BA6 (ver nota a).
 
 ALF:
 
-1SAR MARME 088272 A, Carlos Alberto Pereira Távora - CFMTFA (ver nota b).
+1SAR MARME [número] A, [nome] - CFMTFA (ver nota b).
 
 São colocados na respectiva lista de antiguidade pela ordem indicada.
 

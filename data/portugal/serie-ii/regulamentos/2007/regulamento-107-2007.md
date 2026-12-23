@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,19 +110,19 @@ Não obstante, sem o propósito de introduzir qualquer alteração naquele regul
 
 Por isso, será tratada em primeiro lugar nesta colectânea das diversas medalhas utilizadas na e pela Ordem dos Advogados portugueses.
 
-2 - O conselho geral da Ordem dos Advogados, presidido pelo bastonário Augusto Lopes Cardoso, na sua reunião de 10 de Novembro de 1989, deliberou instituir o galardão "medalha de ouro da Ordem dos Advogados", aprovando do mesmo passo o respectivo Regulamento.
+2 - O conselho geral da Ordem dos Advogados, presidido pelo bastonário [nome], na sua reunião de 10 de Novembro de 1989, deliberou instituir o galardão "medalha de ouro da Ordem dos Advogados", aprovando do mesmo passo o respectivo Regulamento.
 
 Considerou o conselho que se tornava adequado instituir uma distinção a atribuir pela Ordem dos Advogados a advogados que, pela sua acção e mérito pessoal, tenham contribuído de forma inequivocamente relevante para a defesa dos direitos, liberdades e garantias dos cidadãos e que, de igual modo, se identifiquem com os grandes ideais da Ordem dos Advogados.
 
-Até esta data, foram distinguidos com aquele galardão os colegas Mário Alberto Nobre Lopes Soares (11 de Dezembro de 1989), Adelino da Palma Carlos (13 de Dezembro de 1991), Ângelo Vidal de Almeida Ribeiro (8 de Janeiro de 1993), Francisco Salgado Zenha (16 de Dezembro de 1998), Reginaldo Óscar de Castro (31 de Janeiro de 2001), Luís Martí Mingarro (15 de Maio de 2001), Rubens Aprobatto Machado (1 de Fevereiro de 2004), Jorge Fernando Branco de Sampaio (26 de Outubro de 2004) e Francisco Sá Carneiro (4 de Dezembro de 2006).
+Até esta data, foram distinguidos com aquele galardão os colegas [nome] (11 de Dezembro de 1989), [nome] (13 de Dezembro de 1991), [nome] (8 de Janeiro de 1993), [nome] (16 de Dezembro de 1998), [nome] (31 de Janeiro de 2001), [nome] (15 de Maio de 2001), [nome] (1 de Fevereiro de 2004), [nome] (26 de Outubro de 2004) e Francisco Sá Carneiro (4 de Dezembro de 2006).
 
-3 - Por sua vez, por sua deliberação de 16 de Abril de 2004, durante o mandato do bastonário José Miguel Júdice, o conselho geral da Ordem dos Advogados instituiu a medalha de honra.
+3 - Por sua vez, por sua deliberação de 16 de Abril de 2004, durante o mandato do bastonário [nome], o conselho geral da Ordem dos Advogados instituiu a medalha de honra.
 
 Destina-se este galardão a distinguir os advogados nacionais e estrangeiros que, pelo seu mérito, honorabilidade e modo de exercício da profissão, tenham contribuído relevantemente para a dignidade e prestígio da advocacia e também que pelo exercício empenhado de funções ao serviço da Ordem, nomeadamente no âmbito dos seus órgãos, tenham contribuído relevantemente para o reforço e prestígio da Ordem dos Advogados, bem como os cidadãos nacionais e estrangeiros que tenham prestado serviços relevantes na defesa do Estado de direito ou à advocacia.
 
-Até esta data, foram distinguidos com esta medalha os advogados Hans Jurgen Hellwig (então presidente do CCBE - 22 de Abril de 2004), José Mário Machado Ruivo (28 de Janeiro de 2005), Flávio Sardo, João de Almeida, Mário Gaioso, Fernando Oliveira e Joaquim da Silveira (9 de Fevereiro de 2007).
+Até esta data, foram distinguidos com esta medalha os advogados [nome] (então presidente do CCBE - 22 de Abril de 2004), [nome] (28 de Janeiro de 2005), [nome], [nome], [nome], [nome] (9 de Fevereiro de 2007).
 
-4 - Por deliberação do conselho geral de 13 de Novembro de 1991, era bastonária Maria de Jesus Serra Lopes, foi criada a medalha comemorativa dos 50 anos de inscrição, também designada por medalha das bodas de ouro.
+4 - Por deliberação do conselho geral de 13 de Novembro de 1991, era bastonária [nome], foi criada a medalha comemorativa dos 50 anos de inscrição, também designada por medalha das bodas de ouro.
 
 Destina-se esta medalha a galardoar os advogados com exercício impoluto e competente da advocacia durante, pelo menos, 50 anos. É costume proceder à atribuição deste galardão no Dia de Santo Ivo, ou Dia do Advogado (19 de Maio), podendo, todavia, ocorrer por ocasião de outra cerimónia considerada adequada.
 
@@ -128,7 +130,7 @@ Esta medalha foi já atribuída a um grande número de advogados.
 
 5 - As alíneas s) e x) do n.º 1 do artigo 50.º do Estatuto da Ordem dos Advogados dão abertura para os conselhos distritais criarem os galardões que entendam adequados à respectiva realidade distrital, que, por o serem, não deixam de ter repercussão e aplicação nacional desde que sejam adoptados por cada um dos restantes conselhos distritais ou até pelo conselho geral.
 
-No uso dessa prerrogativa, o conselho distrital de Coimbra, sob a presidência de José Augusto Ferreira da Silva, criou, em Março de 2001, a medalha dos 35 anos, ou medalha comemorativa dos 35 anos de inscrição.
+No uso dessa prerrogativa, o conselho distrital de Coimbra, sob a presidência de [nome], criou, em Março de 2001, a medalha dos 35 anos, ou medalha comemorativa dos 35 anos de inscrição.
 
 Destina-se esta medalha a galardoar os advogados que, pela sua qualidade e honorabilidade no exercício da advocacia, estejam inscritos como advogados há mais de 35 anos.
 

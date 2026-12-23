@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I. P., em sessão de 16 de Novembro de 2010:
 
-Lic. Maria Beatriz Proença Simões da Silva, cessa as funções de coordenadora nacional da área profissional de medicina legal e de coordenadora do internato médico de medicina legal da Delegação do Centro, com efeitos a partir de 30 de Novembro de 2010.
+Lic. [nome], cessa as funções de coordenadora nacional da área profissional de medicina legal e de coordenadora do internato médico de medicina legal da Delegação do Centro, com efeitos a partir de 30 de Novembro de 2010.
 
-Mestre Cristina Maria Gomes Cordeiro Santos, nomeada coordenadora nacional da área profissional de medicina legal e coordenadora do internato médico de medicina legal da Delegação do Centro, com efeitos a partir de 1 de Dezembro de 2010, nos termos das disposições conjugadas dos artigos 1.º, n.º 1 e 13.º, n.º 2 do Regulamento do Internato Médico, aprovado pela [Portaria n.º 183/2006](https://diariodarepublica.pt/dr/detalhe/portaria/183-2006-676200), de 22 de Fevereiro e do artigo 3.º, n.º 1 do Regulamento do Internato Médico da Especialidade de Medicinal Legal, aprovado pela Portaria n.º 1002/2007, de 30 de Agosto.
+Mestre [nome], nomeada coordenadora nacional da área profissional de medicina legal e coordenadora do internato médico de medicina legal da Delegação do Centro, com efeitos a partir de 1 de Dezembro de 2010, nos termos das disposições conjugadas dos artigos 1.º, n.º 1 e 13.º, n.º 2 do Regulamento do Internato Médico, aprovado pela [Portaria n.º 183/2006](https://diariodarepublica.pt/dr/detalhe/portaria/183-2006-676200), de 22 de Fevereiro e do artigo 3.º, n.º 1 do Regulamento do Internato Médico da Especialidade de Medicinal Legal, aprovado pela Portaria n.º 1002/2007, de 30 de Agosto.
 
 18 de Maio de 2011. - O Director do Departamento de Administração Geral, Carlos Dias.
 

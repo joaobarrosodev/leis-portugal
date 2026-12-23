@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,12 +90,12 @@ Cessadas, a seu pedido, as nomeações como adjuntos do director clínico, com e
 
 Assistentes graduados:
 
-Gina Augusta Semedo Rodrigues de Melo, cirurgia geral.
+[nome], cirurgia geral.
 
-Gustavo Orlando Raposo Rodrigues, pediatra.
+[nome], pediatra.
 
 Assistente:
 
-Rita Maria Mira Franco Belico de Velasco Resende, medicina interna.
+[nome], medicina interna.
 
 5 de Janeiro de 2006. - A Vogal Executiva, Maria do Céu Madeira.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ A Biblioteca Municipal Francisco de Sá de Miranda é um serviço público do Mu
 
 A Biblioteca Municipal de Amares foi inaugurada a 10 de novembro de 2012 e é um projeto de recuperação e reconversão do edifício dos antigos Paços do Concelho, localizado no Largo D. Gualdim Pais, na freguesia de Amares.
 
-Por deliberação da Câmara Municipal de Amares foi designado patrono da biblioteca municipal o poeta Francisco de Sá de Miranda, conferindo à biblioteca a denominação de Biblioteca Municipal Francisco de Sá de Miranda. A sigla atribuída à Biblioteca Municipal de Amares é BMA.
+Por deliberação da Câmara Municipal de Amares foi designado patrono da biblioteca municipal o poeta [nome], conferindo à biblioteca a denominação de Biblioteca Municipal Francisco de Sá de Miranda. A sigla atribuída à Biblioteca Municipal de Amares é BMA.
 
 1 - Âmbito
 

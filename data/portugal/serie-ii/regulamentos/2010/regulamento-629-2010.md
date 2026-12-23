@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 # Regulamento n.º 629/2010
 
-Regulamento da Escola Superior de Tecnologia e Gestão de Águeda da Universidade de Aveiro
+Regulamento da Escola Superior de Tecnologia e Gestão de [nome]
 
 A [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, consagra o Regime Jurídico das Instituições de Ensino Superior (RJIES), que instituiu um novo enquadramento legal que admite a consagração de Fundações Públicas com regime de direito privado. Neste contexto, a Universidade de Aveiro, paralelamente à solicitação de transformação em instituição de natureza fundacional, conforme foi posteriormente corporizado, através do [Decreto-Lei n.º 97/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2009-607752), de 27 de Abril, procedeu à revisão dos seus Estatutos, homologados pelo [Despacho Normativo n.º 18-A/2009](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/18-a-2009-3456228), de 30 de Abril, publicado no Diário da República n.º 93, 2.ª série, de 14 de Maio.
 
@@ -113,11 +115,11 @@ Em decorrência, e considerando que, nos termos do artigo 36.º, n.º 2, dos Est
 
 Nesta conformidade, após a devida verificação e no cumprimento do n.º 3 do artigo 52.º dos Estatutos da Universidade, decido aprovar o seguinte:
 
-Regulamento da Escola Superior de Tecnologia e Gestão de Águeda da Universidade de Aveiro
+Regulamento da Escola Superior de Tecnologia e Gestão de [nome]
 
 ###### Artigo 1.º — Habilitação e objecto
 
-1 - O presente Regulamento é emitido ao abrigo e para cumprimento do disposto no n.º 2 do artigo 36.º dos Estatutos da Universidade de Aveiro (doravante designados por, respectivamente, Estatutos da Universidade e Universidade), que desenvolve e concretiza no que respeita à estrutura organizativa, composição e competências dos órgãos e regras básicas de organização e funcionamento da Escola Superior de Tecnologia e Gestão de Águeda da Universidade de Aveiro (doravante abreviadamente designada por ESTGA ou Escola).
+1 - O presente Regulamento é emitido ao abrigo e para cumprimento do disposto no n.º 2 do artigo 36.º dos Estatutos da Universidade de Aveiro (doravante designados por, respectivamente, Estatutos da Universidade e Universidade), que desenvolve e concretiza no que respeita à estrutura organizativa, composição e competências dos órgãos e regras básicas de organização e funcionamento da Escola Superior de Tecnologia e Gestão de [nome] (doravante abreviadamente designada por ESTGA ou Escola).
 
 2 - Nos limites da lei, dos Estatutos da Universidade e do presente Regulamento e, designadamente, no âmbito da autonomia de que dispõe a ESTGA, podem os órgãos para o efeito competentes, nos termos adiante previstos, elaborar os regulamentos necessários e ou convenientes à boa execução das normas que visem desenvolver e ou complementar e ou à melhor prossecução das competências que lhes estejam cometidas.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por ter saído inexacta a publicação no DR n.º 56 - 2.ª Série de 20 de Março de 2009, [Despacho (extracto) n.º 8083/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/8083-2009-3649087), relativamente a Homologação dos Contratos Administrativos de Provimento, referentes ao Ano Lectivo de 2008-2009, rectifica-se:
 
-Onde se lê "Maria Alexandra Torres Mesquita Ribeiro", deve ler-se "Mara Alexandra Torres Mesquita Ribeiro"
+Onde se lê "[nome]", deve ler-se "[nome]"
 
 20 de Abril de 2009. - A Presidente do Conselho Executivo, Maria de Fátima Silva Fernandes.
 

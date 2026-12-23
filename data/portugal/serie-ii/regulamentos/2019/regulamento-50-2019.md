@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Regulamento para Atribuição do Título de Especialista de Reconhecida Experiência e Competência Profissional
 
-Nos termos do artigo n.º 8.º n.º 14 dos Estatutos da Escola Superior de Educação João de Deus aprovados por Despacho de sua Excelência o Ministro da Ciência, Tecnologia e Ensino Superior datado de 27 de julho de 2009 e do artigo n.º 140.º n.º 3 do RGIES aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de setembro, e ainda nos termos e para os efeitos do artigo 3.º alínea g) do [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879) de 16 de agosto, ouvido o Conselho Técnico-Científico, em 04.10.2018, que deu parecer favorável e aprovado o presente Regulamento pelo Diretor da Escola em 09.10.2018, vem a Associação de Jardins-Escolas João de Deus, Entidade Instituidora da Escola Superior de Educação João de Deus, promover a publicação na 2.ª série do Diário da República, do Regulamento para o Reconhecimento do Título de Especialista de Reconhecida Competência e Experiência Profissional.
+Nos termos do artigo n.º 8.º n.º 14 dos Estatutos da Escola Superior de Educação [nome] aprovados por Despacho de sua Excelência o Ministro da Ciência, Tecnologia e Ensino Superior datado de 27 de julho de 2009 e do artigo n.º 140.º n.º 3 do RGIES aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de setembro, e ainda nos termos e para os efeitos do artigo 3.º alínea g) do [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879) de 16 de agosto, ouvido o Conselho Técnico-Científico, em 04.10.2018, que deu parecer favorável e aprovado o presente Regulamento pelo Diretor da Escola em 09.10.2018, vem a Associação de Jardins-Escolas [nome], Entidade Instituidora da Escola Superior de Educação [nome], promover a publicação na 2.ª série do Diário da República, do Regulamento para o Reconhecimento do Título de Especialista de Reconhecida Competência e Experiência Profissional.
 
 27 de dezembro de 2018. - O Presidente da Direção, António de Deus Ramos Ponces de Carvalho.
 
@@ -108,7 +110,7 @@ Nos termos do artigo n.º 8.º n.º 14 dos Estatutos da Escola Superior de Educa
 
 1 - O presente Regulamento tem como objeto regular os procedimentos para a atribuição do título de especialista de reconhecida experiência e competência profissional.
 
-2 - O presente Regulamento aplica-se a todos os pedidos solicitados à Escola Superior de Educação João de Deus (ESEJD), ao abrigo do previsto no [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, e demais legislação em vigor.
+2 - O presente Regulamento aplica-se a todos os pedidos solicitados à Escola Superior de Educação [nome] (ESEJD), ao abrigo do previsto no [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, e demais legislação em vigor.
 
 ###### Artigo 2.º
 
@@ -162,7 +164,7 @@ c) Deter um currículo profissional de qualidade e relevância comprovadas para 
 
 ###### Artigo 8.º — Requerimento
 
-1 - Os candidatos à realização das provas de atribuição do título de especialista devem apresentar um requerimento nesse sentido, dirigido ao Diretor da Escola Superior de Educação João de Deus.
+1 - Os candidatos à realização das provas de atribuição do título de especialista devem apresentar um requerimento nesse sentido, dirigido ao Diretor da Escola Superior de Educação [nome].
 
 2 - O requerimento referido no número anterior deve indicar a área de realização das provas e ser acompanhado de um exemplar dos seguintes elementos:
 

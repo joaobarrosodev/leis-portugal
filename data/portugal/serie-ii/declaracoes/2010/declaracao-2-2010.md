@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,7 +148,7 @@ Unidades de alojamento - Moradias
 
 Cércea Máxima - 6,5 m.
 
-Número Máximo de Pisos - 2 + cave.
+Número [nome] - 2 + cave.
 
 Lugares Mínimos de Estacionamentos dentro dos lotes - 60 unid.
 
@@ -166,7 +168,7 @@ Unidades de alojamento - Apartamentos
 
 Cércea Máxima - 6,5 m.
 
-Número Máximo de Pisos - 2 + cave.
+Número [nome] - 2 + cave.
 
 Lugares Mínimos de Estacionamentos dentro dos lotes - 150 unid.
 
@@ -184,7 +186,7 @@ Serviços - Comércio - Equipamentos
 
 Cércea Máxima - 6,5 m.
 
-Número Máximo de Pisos - 2 + cave.
+Número [nome] - 2 + cave.
 
 Lugares Mínimos de Estacionamentos dentro dos lotes - 25 unid.
 

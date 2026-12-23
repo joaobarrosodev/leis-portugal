@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:864717:por
 title: Deliberação n.º 993/2012
 short_title: null
-summary: Exonerada a seu pedido a enfermeira Maria do Rosário de Jesus Martins
+summary: Exonerada a seu pedido a enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 993/2012
 
-Maria do Rosário de Jesus Martins, enfermeira do mapa de pessoal do Centro Hospitalar Cova da Beira, E. P. E., foi exonerada, a seu pedido, do contrato de trabalho em funções públicas por tempo indeterminado, nos termos da alínea b) do artigo 32.º e o n.º 4, do artigo 88.º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, com efeitos a partir de 30 de novembro de 2011.
+[nome], enfermeira do mapa de pessoal do Centro Hospitalar Cova da Beira, E. P. E., foi exonerada, a seu pedido, do contrato de trabalho em funções públicas por tempo indeterminado, nos termos da alínea b) do artigo 32.º e o n.º 4, do artigo 88.º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, com efeitos a partir de 30 de novembro de 2011.
 
 10 de julho de 2012. - O Presidente do Conselho de Administração, Prof. Doutor Miguel Castelo Branco Craveiro de Sousa.
 

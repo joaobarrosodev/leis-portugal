@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -295,7 +297,7 @@ h) Instituto Superior de Engenharia.
 
 3 - As unidades de gestão de centros de investigação reconhecidos e avaliados positivamente por entidades externas, sedeadas na Universidade do Algarve, desde que disponham de pelo menos dez membros, podem ficar associadas às unidades orgânicas e têm representação nos respetivos Conselhos Científicos e Técnico-Científicos.
 
-4 - Os centros de estudos e desenvolvimento (CED) têm por objetivo a incubação de uma área de investigação estratégica para a UAlg, incluindo suporte ao ensino pós-graduado. Os CED gozam de autonomia científica e a sua criação carece de parecer prévio por parte das unidades orgânicas cujos recursos humanos e materiais os integram. Estas estruturas temporárias devem preparar, de acordo com o plano de atividades anual, candidaturas a Unidades de investigação e desenvolvimento.
+4 - Os centros de estudos e desenvolvimento (CED) têm por objetivo a incubação de uma área de investigação estratégica para a UAlg, incluindo suporte ao ensino pós-graduado. [nome] gozam de autonomia científica e a sua criação carece de parecer prévio por parte das unidades orgânicas cujos recursos humanos e materiais os integram. Estas estruturas temporárias devem preparar, de acordo com o plano de atividades anual, candidaturas a Unidades de investigação e desenvolvimento.
 
 ###### Artigo 13.º — Serviços
 

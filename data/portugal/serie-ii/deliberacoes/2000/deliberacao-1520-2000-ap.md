@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1520/2000 - AP. - Por deliberação de 27 de Junho de 2000 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Cidália Gonçalves Conde, técnica superior de 1.ª classe - autorizada a transferência da Unidade Local de Saúde de Matosinhos, Centro de Saúde de Leça da Palmeira, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Foz do Douro.
+[nome], técnica superior de 1.ª classe - autorizada a transferência da Unidade Local de Saúde de Matosinhos, Centro de Saúde de Leça da Palmeira, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Foz do Douro.
 
 23 de Agosto de 2000. - Pelo Coordenador da Sub-Região, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

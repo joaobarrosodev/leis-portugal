@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,7 +146,7 @@ Assim, torna-se público o referido projeto de "Regulamento de Inscrição e Est
 
 No âmbito do processo de Consulta Pública, as sugestões devem ser comunicadas, no prazo de 30 dias a contar da presente publicação, por correio eletrónico para o endereço
 
-consulta.publica@ordemdosarquitectos.pt ou remetidas sob correio registado ou entregues pessoalmente na sede nacional da Ordem dos Arquitetos ou na sede da Secção Regional Norte da Ordem dos Arquitetos (A/C do Presidente do Conselho Diretivo Nacional da OA).
+[número] ou remetidas sob correio registado ou entregues pessoalmente na sede nacional da Ordem dos Arquitetos ou na sede da Secção Regional Norte da Ordem dos Arquitetos (A/C do Presidente do Conselho Diretivo Nacional da OA).
 
 ### CAPÍTULO I — Disposições Gerais
 

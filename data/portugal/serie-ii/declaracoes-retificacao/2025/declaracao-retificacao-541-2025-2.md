@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ Por ter sido publicado com inexatidão o Despacho (extrato) n.º 5952/2025, publ
 
 Onde se lê:
 
-«Doutora Maria Costa Potes Barroso Santa-Clara Barbas, Professor Coordenadora Principal da Escola Superior de Educação, do Instituto Politécnico de Santarém, substituindo o Sr. Presidente de júri em caso de ausência e impedimentos;
+«Doutora [nome], Professor Coordenadora Principal da Escola Superior de Educação, do Instituto Politécnico de Santarém, substituindo o Sr. Presidente de júri em caso de ausência e impedimentos;
 
-Doutora Mirian Estela Nogueira Tavares, Professor Catedrática da Faculdade Ciências Humanas e Sociais, da Universidade do Algarve; substituindo a Sr.ª Presidente de júri em caso de ausência e impedimentos;»
+Doutora [nome], Professor Catedrática da Faculdade Ciências Humanas e Sociais, da Universidade do Algarve; substituindo a Sr.ª Presidente de júri em caso de ausência e impedimentos;»
 
 deve ler-se:
 
-«Doutora Maria Costa Potes Franco Barroso Santa-Clara Barbas, Professora Coordenadora Principal da Escola Superior de Educação, do Instituto Politécnico de Santarém, substituindo o Sr. Presidente de júri em caso de ausência e impedimentos;
+«Doutora [nome], Professora Coordenadora Principal da Escola Superior de Educação, do Instituto Politécnico de Santarém, substituindo o Sr. Presidente de júri em caso de ausência e impedimentos;
 
-Doutora Mirian Estela Nogueira Tavares, Professora Catedrática da Faculdade de Ciências Humanas e Sociais, da Universidade do Algarve;»
+Doutora [nome], Professora Catedrática da Faculdade de Ciências Humanas e Sociais, da Universidade do Algarve;»
 
 30 de maio de 2025. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João Miguel Raimundo Peres Moutão.
 

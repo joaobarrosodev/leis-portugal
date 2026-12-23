@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ Considerando o disposto conjugadamente no n.º 3 do artigo 29.º dos Estatutos d
 
 a) A competência para a elaboração dos planos financeiros anuais e plurianuais e dos projectos de orçamento bem como a sua afectação às unidades orgânicas e serviços, seja exercida pelo próprio Conselho, sob proposta do Presidente;
 
-b) A requisição de verbas das dotações orçamentais, bem como, em geral, a prática dos actos necessários à arrecadação de receitas, seja efectuada pelo Vice-Presidente José de Freitas Santos, conjuntamente com outro membro do Conselho.
+b) A requisição de verbas das dotações orçamentais, bem como, em geral, a prática dos actos necessários à arrecadação de receitas, seja efectuada pelo Vice-Presidente [nome], conjuntamente com outro membro do Conselho.
 
-c) A autorização de despesas com a aquisição de bens ou serviços seja efectuada pelo Presidente, ou o Vice-Presidente, José de Freitas Santos, até aos seguintes limites:
+c) A autorização de despesas com a aquisição de bens ou serviços seja efectuada pelo Presidente, ou o Vice-Presidente, [nome], até aos seguintes limites:
 
 - até 199.519,16 euros, para despesas incluídas no plano de actividade, devidamente
 
@@ -108,21 +110,21 @@ d) Outras despesas não enquadráveis na alínea anterior, mas dentro das atribu
 
 e) A competência referida na alínea c) anterior poderá ainda ser exercida por qualquer dos vice-presidentes, nas ausências ou impedimentos do Presidente.
 
-f) A autorização do pagamento de despesas seja efectuada conjuntamente pelo Presidente e pelo Vice-Presidente José de Freitas Santos, podendo ainda ser feita, na sua ausência ou impedimento, pelo outro membro do Conselho, observadas as formalidades legais, nomeadamente no que se refere à prévia autorização da respectiva despesa.
+f) A autorização do pagamento de despesas seja efectuada conjuntamente pelo Presidente e pelo Vice-Presidente [nome], podendo ainda ser feita, na sua ausência ou impedimento, pelo outro membro do Conselho, observadas as formalidades legais, nomeadamente no que se refere à prévia autorização da respectiva despesa.
 
 g) A autorização de actos de administração relativos ao património do Instituto, seja exercida pelo próprio Conselho, sob proposta do Presidente ou de qualquer outro membro.
 
-h) A supervisão sobre a organização e actualização do inventário e cadastro dos bens móveis e imóveis seja da responsabilidade conjunta do Presidente e do Vice-Presidente José de Freitas Santos.
+h) A supervisão sobre a organização e actualização do inventário e cadastro dos bens móveis e imóveis seja da responsabilidade conjunta do Presidente e do Vice-Presidente [nome].
 
-i) A verificação regular dos fundos disponíveis seja efectuada com base em auditoria de base quadrimestral, sob a coordenação do Vice-Presidente José de Freitas Santos.
+i) A verificação regular dos fundos disponíveis seja efectuada com base em auditoria de base quadrimestral, sob a coordenação do Vice-Presidente [nome].
 
-2-O Conselho deliberou ainda, relativamente à emissão de meios de pagamento, abertura e movimentação de contas bancárias, nomeadamente quanto à emissão de cheques, que não existindo disposição legal ou estatutária que estabeleça a forma de vinculação externa, que aqueles procedimentos exigem sempre duas assinaturas, sendo uma obrigatoriamente do Presidente ou do Vice-Presidente, José de Freitas Santos.
+2-O Conselho deliberou ainda, relativamente à emissão de meios de pagamento, abertura e movimentação de contas bancárias, nomeadamente quanto à emissão de cheques, que não existindo disposição legal ou estatutária que estabeleça a forma de vinculação externa, que aqueles procedimentos exigem sempre duas assinaturas, sendo uma obrigatoriamente do Presidente ou do Vice-Presidente, [nome].
 
 3-Os pagamentos por transferência bancária no sistema homebanking, são efectuados, após autorização da respectiva ordem de pagamento:
 
 a) Pela Tesouraria, no que se refere ao carregamento de dados no sistema;
 
-b) Pela técnica superior Paula Teixeira, responsável pela Divisão de Serviços Financeiros, ou, na sua ausência, pelo Vice-Presidente José de Freitas Santos, no que se refere à validação dos pagamentos previamente inseridos no sistema pela Tesouraria.
+b) Pela técnica superior [nome], responsável pela Divisão de Serviços Financeiros, ou, na sua ausência, pelo Vice-Presidente [nome], no que se refere à validação dos pagamentos previamente inseridos no sistema pela Tesouraria.
 
 4-No mesmo contexto, ratificar os actos praticados pelos membros deste Conselho, deste 1 de Janeiro p.p., no âmbito das competências agora delegadas.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2135160:por
 title: Deliberação n.º 509/2009
 short_title: null
-summary: Nomeação na categoria de técnico superior principal, área de engenharia civil, de Maria José Oliveira Silveirinha
-  e Sónia Alexandra da Costa Madeira da Silva
+summary: Nomeação na categoria de técnico superior principal, área de engenharia civil, de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,8 +90,8 @@ Nomeadas, na sequência de concurso interno de acesso limitado, para a categoria
 
 (Isento de Fiscalização prévia do Tribunal de Contas).
 
-Sónia Alexandra da Costa Madeira da Silva
+[nome]
 
-Maria José Oliveira Silveirinha
+[nome]
 
 5 de Fevereiro de 2009. - O Presidente do Conselho Directivo, João Pedro Pimentel.

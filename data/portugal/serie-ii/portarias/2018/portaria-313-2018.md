@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:115375576:por
 title: Portaria n.º 313/2018
 short_title: null
-summary: Atribui competências alargadas ao Cônsul Honorário de Portugal em San José da Costa Rica, dependente da Secção Consular
-  da Embaixada de Portugal na Cidade do Panamá, no Panamá
+summary: Atribui competências alargadas ao Cônsul Honorário de Portugal em [nome], dependente da Secção Consular da Embaixada
+  de Portugal na Cidade do Panamá, no Panamá
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 O Ministro dos Negócios Estrangeiros pode autorizar que os cônsules honorários exerçam as competências próprias dos funcionários consulares, definidas nas alíneas a) a c) do n.º 3 do artigo 25.º do Regulamento Consular, aprovado pelo [Decreto-Lei n.º 71/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2009-603208) de 31 de março, na sua redação atual.
 
-O Consulado Honorário de Portugal em San José da Costa Rica, dependente da Secção Consular da Embaixada de Portugal na Cidade do Panamá, no Panamá, preenche os fatores previstos no n.º 4 do artigo 25.º do Regulamento Consular.
+O Consulado Honorário de Portugal em [nome], dependente da Secção Consular da Embaixada de Portugal na Cidade do Panamá, no Panamá, preenche os fatores previstos no n.º 4 do artigo 25.º do Regulamento Consular.
 
 Assim:
 
@@ -97,7 +99,7 @@ Manda o Governo, pelo Ministro dos Negócios Estrangeiros, ao abrigo do disposto
 
 ###### Artigo único
 
-O Cônsul Honorário de Portugal em San José da Costa Rica fica autorizado a praticar operações de recenseamento eleitoral.
+O Cônsul Honorário de Portugal em [nome] fica autorizado a praticar operações de recenseamento eleitoral.
 
 14 de maio de 2018. - O Ministro dos Negócios Estrangeiros, Augusto Ernesto Santos Silva.
 

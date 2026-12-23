@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,14 +86,14 @@ validation:
 
 Portaria n.º 1136/2003 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante os cadetes da classe de técnicos superiores navais em regime de contrato a seguir indicados:
 
-9101403, José Dinis Silvestre.
+[número], [nome].
 
-9101203, Cidália Cristina Pestana Bandarra.
+[número], [nome].
 
-9101103, Ana Mafalda Pereira Bastião.
+[número], [nome].
 
 Os militares supra-referidos concluíram com aproveitamento a instrução militar básica, a contar de 25 de Julho de 2003, data a partir da qual lhes é contada a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do aspirante da classe de técnicos superiores navais em regime de contrato, 9100603 António José Lúzio dos Santos.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do aspirante da classe de técnicos superiores navais em regime de contrato, [número] [nome].
 
 18 de Agosto de 2003. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

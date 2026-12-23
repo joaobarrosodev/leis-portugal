@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1160/2003 (2.ª série)
 
-Portaria n.º 1160/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade a Carlos Alberto de Carvalho Mendonça, constante da relação junta a esta portaria, da qual faz parte integrante.
+Portaria n.º 1160/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade a [nome], constante da relação junta a esta portaria, da qual faz parte integrante.
 
 21 de Agosto de 2003. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.
 
@@ -90,4 +92,4 @@ Medalha de cobre de coragem, abnegação e humanidade
 
 Nome ... Serviços prestados
 
-Carlos Alberto de Carvalho Mendonça ... Pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados nas várias acções de salvamento que realizou. De entre essas acções destacam-se três, duas das quais foram prestadas em 1997, onde em condições de mar adversas e com risco da própria vida socorreu, na Praia da Galé, sete praticantes de surf e socorreu defronte à Praia da Adraga os tripulantes da embarcação afundada Gurita, e uma que foi prestada em Agosto de 2000, onde em condições de mar alteroso socorreu um pára-quedista que tinha caído ao mar. Os resgates com vida destes sinistrados, constituíram um importante serviço na salvação de náufragos.
+[nome] ... Pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados nas várias acções de salvamento que realizou. De entre essas acções destacam-se três, duas das quais foram prestadas em 1997, onde em condições de mar adversas e com risco da própria vida socorreu, na Praia da Galé, sete praticantes de surf e socorreu defronte à Praia da Adraga os tripulantes da embarcação afundada Gurita, e uma que foi prestada em Agosto de 2000, onde em condições de mar alteroso socorreu um pára-quedista que tinha caído ao mar. Os resgates com vida destes sinistrados, constituíram um importante serviço na salvação de náufragos.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 1674/2002 (2.ª série)
 
-Portaria n.º 1674/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada graduar no posto de aspirante a oficial os cadetes do curso Martim Afonso de Sousa abaixo indicados, que concluíram com aproveitamento o 4.º ano da Escola Naval, a contar a partir de 12 de Setembro de 2002, nos termos do artigo 198.º, n.º 1, do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
+Portaria n.º 1674/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada graduar no posto de aspirante a oficial os cadetes do curso [nome] abaixo indicados, que concluíram com aproveitamento o 4.º ano da Escola Naval, a contar a partir de 12 de Setembro de 2002, nos termos do artigo 198.º, n.º 1, do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
 
-9318496, Nuno Miguel Drago Gonçalves, FZ.
+[número], [nome], FZ.
 
-9318996, Luís Miguel Dias Lourenço, AN.
+[número], [nome], AN.
 
-9355294, Sérgio Franco Leitão, MAR.
+[número], [nome], MAR.
 
-9317496, João Carlos Filipe Almeida, MAR.
+[número], [nome], MAR.
 
 O vencimento do novo posto é devido a partir de 12 de Setembro de 2002, nos termos do n.º 2 do artigo 70.º do Estatuto dos Militares das Forças Armadas.
 

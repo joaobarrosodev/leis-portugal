@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ validation:
 
 Dr. José Inácio Marques Eduardo, Presidente da Câmara Municipal de Lagoa (Algarve):
 
-Torna público que, a Assembleia Municipal, em sua sessão ordinária realizada no dia 28 de Junho de 2010, aprovou sob proposta da Câmara Municipal aprovada na reunião ordinária realizada no dia 23 de Março de 2010 o Regulamento de Inspecção de Ascensores, Monta-Cargas, Escadas Mecânicas e Tapetes Rolantes, cujo projecto foi nos termos do artigo 118.º do Código do Procedimento Administrativo submetido a apreciação pública, através de edital afixado nos lugares habituais, publicado no Jornal Gazeta de Lagoa, em 9 de Abril de 2010 e no Diário da República, 2.ª série, n.º 64 de 1 de Abril de 2010
+Torna público que, a Assembleia Municipal, em sua sessão ordinária realizada no dia 28 de Junho de 2010, aprovou sob proposta da Câmara Municipal aprovada na reunião ordinária realizada no dia 23 de Março de 2010 o Regulamento de Inspecção de Ascensores, Monta-Cargas, Escadas Mecânicas e Tapetes Rolantes, cujo projecto foi nos termos do artigo 118.º do Código do Procedimento Administrativo submetido a apreciação pública, através de edital afixado nos lugares habituais, publicado no Jornal [nome], em 9 de Abril de 2010 e no Diário da República, 2.ª série, n.º 64 de 1 de Abril de 2010
 
 Estando assim cumpridos todos os requisitos necessários, a seguir se publica o mencionado Regulamento que entrará em vigor no dia seguinte à sua publicação no Diário da República.
 
@@ -246,7 +248,7 @@ Os utilizadores poderão participar à Câmara Municipal competente o deficiente
 
 ###### Artigo 8.º — Acidentes
 
-As EMA e os proprietários das instalações directamente ou através daquelas, são obrigados a participar à Câmara Municipal todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vítimas mortais.
+[nome] e os proprietários das instalações directamente ou através daquelas, são obrigados a participar à Câmara Municipal todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vítimas mortais.
 
 Sempre que dos acidentes resultem mortes, ferimentos graves ou prejuízos materiais importantes deve a instalação ser imobilizada e selada, até ser feita uma inspecção a fim de ser elaborado um relatório técnico que faça a descrição pormenorizada do acidente.
 
@@ -322,7 +324,7 @@ As taxas devidas à Câmara Municipal pela realização de inspecções periódi
 
 A competência para a fiscalização do cumprimento das disposições relativas às instalações previstas neste diploma compete às Câmara Municipais, sem prejuízo das competências atribuídas por lei a outras entidades.
 
-O disposto no número anterior não prejudica a execução das acções necessárias à realização de auditorias às EMA e EI no âmbito das competências atribuídas à DGE.
+O disposto no número anterior não prejudica a execução das acções necessárias à realização de auditorias às [nome] no âmbito das competências atribuídas à DGE.
 
 ###### Artigo 17.º — Substituição das instalações
 

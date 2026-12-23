@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,25 +184,25 @@ j) Identificação do concurso e área a que se candidata, com menção ao Diár
 
 15 - O júri do concurso para provimento de um assistente do 1.º triénio na área científica de Enfermagem - área de especialização em Saúde Materna e Obstétrica é o seguinte:
 
-Presidente - Professora-coordenadora Marinha do Nascimento Fernandes Carneiro, da Escola Superior de Enfermagem Cidade do Porto.
+Presidente - Professora-coordenadora Marinha do Nascimento [nome], da Escola Superior de Enfermagem Cidade do Porto.
 
-1.º vogal efectivo - Professora-adjunta Maria Edite Ferreira de Castro Gomes de Pina, da Escola Superior de Enfermagem Cidade do Porto.
+1.º vogal efectivo - Professora-adjunta [nome], da Escola Superior de Enfermagem Cidade do Porto.
 
-2.º vogal efectivo - Professora-adjunta Maria Vitória Barros de Castro Parreira, da Escola Superior de Enfermagem Cidade do Porto.
+2.º vogal efectivo - Professora-adjunta [nome], da Escola Superior de Enfermagem Cidade do Porto.
 
-Vogal suplente - Professora-adjunta Maria Clementina Freitas Nóbrega Morna, da Escola Superior de Enfermagem da Madeira.
+Vogal suplente - Professora-adjunta [nome], da Escola Superior de Enfermagem da Madeira.
 
 15.1 - Nos seus impedimentos e faltas, o presidente do júri será substituído pelo 1.º vogal efectivo.
 
 16 - O júri do concurso para provimento de um assistente do 1.º triénio na área científica de Enfermagem - área de especialização em Saúde Infantil e Pediátrica é o seguinte:
 
-Presidente - Professora-coordenadora Alda Rosa Barbosa Mendes, da Escola Superior de Enfermagem Cidade do Porto.
+Presidente - Professora-coordenadora [nome], da Escola Superior de Enfermagem Cidade do Porto.
 
-1.º vogal efectivo - Professora-coordenadora Cândida de Assunção Santos Pinto, da Escola Superior de Enfermagem Cidade do Porto.
+1.º vogal efectivo - Professora-coordenadora [nome], da Escola Superior de Enfermagem Cidade do Porto.
 
-2.º vogal efectivo - Professora-coordenadora Maria do Céu Aguiar Barbieri de Figueiredo, da Escola Superior de Enfermagem Cidade do Porto.
+2.º vogal efectivo - Professora-coordenadora [nome], da Escola Superior de Enfermagem Cidade do Porto.
 
-Vogal suplente - Professora-adjunta Maria Luísa Vieira Andrade Santos, da Escola Superior de Enfermagem da Madeira.
+Vogal suplente - Professora-adjunta [nome], da Escola Superior de Enfermagem da Madeira.
 
 16.1 - Nos seus impedimentos e faltas, o presidente do júri será substituído pelo 1.º vogal efectivo.
 

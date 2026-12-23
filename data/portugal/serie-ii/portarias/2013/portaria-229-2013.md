@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 # Portaria n.º 229/2013
 
-O atual edifício da Imprensa Nacional, assim designada desde 1833, foi erguido sobre o palácio quinhentista dos Soares e Noronha, onde se instalara no último terço de Setecentos a antiga Impressão Régia. O projeto, da autoria do arquiteto Domingos Parente da Silva, com alterações introduzidas pelos engenheiros Vítor Gomes Encarnação, Veiga da Cunha e António Luís Ramos, decorreu em diversas fases, só ficando concluído em 1913. Embora o edifício tenha sido objeto de profundas adaptações, continua a acolher as oficinas da Imprensa Nacional.
+O atual edifício da Imprensa Nacional, assim designada desde 1833, foi erguido sobre o palácio quinhentista dos [nome], onde se instalara no último terço de Setecentos a antiga Impressão Régia. O projeto, da autoria do arquiteto [nome], com alterações introduzidas pelos engenheiros [nome], [nome], decorreu em diversas fases, só ficando concluído em 1913. Embora o edifício tenha sido objeto de profundas adaptações, continua a acolher as oficinas da Imprensa Nacional.
 
 O conjunto arquitetónico classicizante subordina a tipologia de edifício industrial à estética e à sobriedade habituais nos edifícios civis pombalinos. Embora não represente um testemunho inovador do ponto de vista construtivo, possui o interesse de assumir uma linguagem conivente com o poder estatal de então, evocando o caráter oficial da Imprensa Nacional. E também de destacar a sua presença num eixo urbano industrializado, ligado ao desenvolvimento do período manufatureiro de Oitocentos, nas imediações da Real Fábrica das Sedas e do bairro industrial das Amoreiras.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -702,7 +704,7 @@ f) As atividades de prospeção, pesquisa e exploração de massas minerais.
 
 ###### Artigo 73.º — Rede viária e estacionamento
 
-Sem prejuízo do disposto na legislação em vigor, nomeadamente dos regimes da REN e da RAN, a abertura de novas vias de serviço ao tráfego automóvel e a construção de parques de estacionamento, ou a alteração dos existentes, obedece aos seguintes requisitos:
+Sem prejuízo do disposto na legislação em vigor, nomeadamente dos regimes da [nome], a abertura de novas vias de serviço ao tráfego automóvel e a construção de parques de estacionamento, ou a alteração dos existentes, obedece aos seguintes requisitos:
 
 a) Não podem implantar-se na zona reservada;
 

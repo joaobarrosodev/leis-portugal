@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1214548:por
 title: Deliberação n.º 2490/2007
 short_title: null
-summary: Cessação de funções do cargo de adjunto da Direcção Clínica - área do Serviço de Urgência - Dr. António Luís Morais
-  Ferreira Isidoro
+summary: Cessação de funções do cargo de adjunto da Direcção Clínica - área do Serviço de Urgência - Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de administração, de 25/10/2007:
 
-António Luís Morais Ferreira Isidoro - Assistente Graduado de Medicina Interna, cessa a comissão de serviço do cargo de Adjunto da Direcção Clínica, para a Direcção do Serviço de Urgência, com efeitos a 31/10/2007.
+[nome] - Assistente Graduado de Medicina Interna, cessa a comissão de serviço do cargo de Adjunto da Direcção Clínica, para a Direcção do Serviço de Urgência, com efeitos a 31/10/2007.
 
 (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo. 46º., nº. 1, conjugado com o artigo. 114º., nº. 1, da lei nº. 98/97, de 26 de Agosto).
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,6 +114,6 @@ Vítor José Castelo Figueiredo, primeiro-secretário da mesa da Assembleia Muni
 
 E por ser verdade e pedida mandei passar a presente certidão, que assino e faço autenticar com o selo branco em uso nesta edilidade.
 
-E eu, José dos Santos David, assistente administrativo especialista de apoio à Assembleia Municipal de Almeirim, aos 8 dias de Março de 2005, a subscrevi.
+E eu, [nome], assistente administrativo especialista de apoio à Assembleia Municipal de Almeirim, aos 8 dias de Março de 2005, a subscrevi.
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2005/08/147000000/1103511036.pdf)

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,13 +100,13 @@ validation:
 
 # Deliberação n.º 1747/2010
 
-Ao abrigo do disposto nos n.os 1 e 3 do artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, e em harmonia com os artigos 43.º e 45.º dos Estatutos da Universidade de Lisboa, constantes de anexo ao [Despacho Normativo n.º 36/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/36-2008-2658980), do Ministro da Ciência, Tecnologia e Ensino Superior, publicado no Diário da República, 2.ª série, n.º 148, de 1 de Agosto de 2008, o Conselho de Gestão da Universidade de Lisboa, em reunião realizada no dia 2 de Agosto de 2010, sob a presidência do Reitor, Prof. Doutor António Manuel Seixas Sampaio da Nóvoa, e com a presença dos vogais, Prof. Doutor Carlos Manuel Baptista Lobo, Vice-Reitor e do Dr. Luís Pedro Gomes Costa Paulitos, Administrador, ao abrigo do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, dos artigos 38.º e 109.º do código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2009-603187), de 29 de Janeiro, e dos artigos 35.º e 41.º do Código do Procedimento Administrativo, deliberou:
+Ao abrigo do disposto nos n.os 1 e 3 do artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, e em harmonia com os artigos 43.º e 45.º dos Estatutos da Universidade de Lisboa, constantes de anexo ao [Despacho Normativo n.º 36/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/36-2008-2658980), do Ministro da Ciência, Tecnologia e Ensino Superior, publicado no Diário da República, 2.ª série, n.º 148, de 1 de Agosto de 2008, o Conselho de Gestão da Universidade de Lisboa, em reunião realizada no dia 2 de Agosto de 2010, sob a presidência do Reitor, Prof. Doutor António Manuel Seixas Sampaio da Nóvoa, e com a presença dos vogais, Prof. Doutor Carlos Manuel Baptista Lobo, Vice-Reitor e do Dr. [nome], Administrador, ao abrigo do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, dos artigos 38.º e 109.º do código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2009-603187), de 29 de Janeiro, e dos artigos 35.º e 41.º do Código do Procedimento Administrativo, deliberou:
 
 1 - Delegar:
 
-a) Na Professora Doutora Ana Maria de Carvalho Barbosa da Cruz de Sousa Eiró a competência para autorizar despesas com a aquisição de bens e serviços nos Museus da Politécnica até ao montante de 15.000,00 (euro).
+a) Na Professora [nome] a competência para autorizar despesas com a aquisição de bens e serviços nos Museus da Politécnica até ao montante de 15.000,00 (euro).
 
-b) No Professor Doutor Jorge Miguel Alberto de Miranda, a competência para autorizar despesas com a aquisição de bens e serviços, no quadro do Centro de Custos afecto ao Instituto Geofísico do Infante Dom Luís e ao Laboratório Associado IDL, até ao montante de 15.000,00 (euro).
+b) No Professor Doutor [nome], a competência para autorizar despesas com a aquisição de bens e serviços, no quadro do Centro de Custos afecto ao Instituto Geofísico do Infante Dom Luís e ao Laboratório Associado IDL, até ao montante de 15.000,00 (euro).
 
 2 - O Conselho de Gestão deliberou em consequência revogar a alínea f) do n.º 1 da deliberação n.º 1330/2010, publicada no Diário da República, 2.ª série, n.º 146, de 29 de Julho e revogar a deliberação n.º 1331/2010, publicada no Diário da República, 2.ª série, n.º 146, de 29 de Julho.
 
@@ -112,7 +114,7 @@ b) No Professor Doutor Jorge Miguel Alberto de Miranda, a competência para auto
 
 ## ANEXO
 
-Ao abrigo do disposto nos n.os 1 e 3 do artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, e em harmonia com os artigos 43.º e 45.º dos Estatutos da Universidade de Lisboa, constantes de anexo ao [Despacho Normativo n.º 36/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/36-2008-2658980), do Ministro da Ciência, Tecnologia e Ensino Superior, publicado no Diário da República, 2.ª série, n.º 148, de 1 de Agosto de 2008, o Conselho de Gestão da Universidade de Lisboa, em reunião realizada no dia 2 de Agosto de 2010, sob a presidência do Reitor, Prof. Doutor António Manuel Seixas Sampaio da Nóvoa, e com a presença dos vogais, Prof. Doutor Carlos Manuel Baptista Lobo, Vice-Reitor e do Dr. Luís Pedro Gomes Costa Paulitos, Administrador, ao abrigo do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, dos artigos 38.º e 109.º do código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2009-603187), de 29 de Janeiro, e dos artigos 35.º e 41.º do Código do Procedimento Administrativo, deliberou:
+Ao abrigo do disposto nos n.os 1 e 3 do artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, e em harmonia com os artigos 43.º e 45.º dos Estatutos da Universidade de Lisboa, constantes de anexo ao [Despacho Normativo n.º 36/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/36-2008-2658980), do Ministro da Ciência, Tecnologia e Ensino Superior, publicado no Diário da República, 2.ª série, n.º 148, de 1 de Agosto de 2008, o Conselho de Gestão da Universidade de Lisboa, em reunião realizada no dia 2 de Agosto de 2010, sob a presidência do Reitor, Prof. Doutor António Manuel Seixas Sampaio da Nóvoa, e com a presença dos vogais, Prof. Doutor Carlos Manuel Baptista Lobo, Vice-Reitor e do Dr. [nome], Administrador, ao abrigo do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, dos artigos 38.º e 109.º do código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2009-603187), de 29 de Janeiro, e dos artigos 35.º e 41.º do Código do Procedimento Administrativo, deliberou:
 
 1 - Delegar:
 
@@ -122,23 +124,23 @@ b) No Vice-Reitor, Professor Doutor Carlos Manuel Baptista Lobo, a competência 
 
 c) Na Vice-Reitora, Professora Doutora Maria Amélia Botelho de Paulo Martins Campos Loução, a competência para autorizar despesas, até ao montante de 199.519,16(euro), previstas na alínea a) do n.º 1, na alínea a) do n.º 2 e na alínea a) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho no âmbito do respectivo pelouro, respeitantes à Reitoria e às outras unidades previstas no artigo 3.º do Anexo aos Estatutos da Universidade de Lisboa;
 
-d) No Administrador, Licenciado Luís Pedro Gomes Costa Paulitos, a competência para autorizar despesas, até ao montante de 120.000,00(euro), previstas na alínea a) do n.º 1, na alínea a) do n.º 2 e alínea a) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, respeitantes à Reitoria e às outras unidades previstas no artigo 3.º do Anexo aos Estatutos da Universidade de Lisboa, bem como os pagamentos de despesas já autorizadas, observada a devida segregação de funções;
+d) No Administrador, Licenciado [nome], a competência para autorizar despesas, até ao montante de 120.000,00(euro), previstas na alínea a) do n.º 1, na alínea a) do n.º 2 e alínea a) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, respeitantes à Reitoria e às outras unidades previstas no artigo 3.º do Anexo aos Estatutos da Universidade de Lisboa, bem como os pagamentos de despesas já autorizadas, observada a devida segregação de funções;
 
-e) Na Chefe de Gabinete, Doutora Maria Luísa Machado Cerdeira, a competência para autorizar despesas, até ao montante de 15.000,00(euro), previstas na alínea a) do n.º 1, na alínea a) do n.º 2 e alínea a) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, respeitantes à Reitoria e às outras unidades previstas no artigo 3.º do Anexo aos Estatutos da Universidade de Lisboa;
+e) Na Chefe de Gabinete, Doutora [nome], a competência para autorizar despesas, até ao montante de 15.000,00(euro), previstas na alínea a) do n.º 1, na alínea a) do n.º 2 e alínea a) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, respeitantes à Reitoria e às outras unidades previstas no artigo 3.º do Anexo aos Estatutos da Universidade de Lisboa;
 
-f) Na Professora Doutora Ana Maria de Carvalho Barbosa da Cruz de Sousa Eiró a competência para autorizar despesas com a aquisição de bens e serviços nos Museus da Politécnica até ao montante de 15.000,00(euro).
+f) Na Professora [nome] a competência para autorizar despesas com a aquisição de bens e serviços nos Museus da Politécnica até ao montante de 15.000,00(euro).
 
-g) Na Professora Doutora Maria Eduarda Duarte Castanheira Fagundes Duarte, Directora do Instituto de Orientação Profissional da Universidade de Lisboa, a competência para autorizar despesas com a aquisição de bens e serviços daquele Instituto até ao montante de 15.000,00(euro).
+g) Na Professora [nome], Directora do Instituto de Orientação Profissional da Universidade de Lisboa, a competência para autorizar despesas com a aquisição de bens e serviços daquele Instituto até ao montante de 15.000,00(euro).
 
-h) No Professor Doutor Jorge Miguel Alberto de Miranda, a competência para autorizar despesas com a aquisição de bens e serviços, no quadro do Centro de Custos afecto ao Instituto Geofísico do Infante Dom Luís e ao Laboratório Associado IDL, até ao montante de 15.000,00 (euro).
+h) No Professor Doutor [nome], a competência para autorizar despesas com a aquisição de bens e serviços, no quadro do Centro de Custos afecto ao Instituto Geofísico do Infante Dom Luís e ao Laboratório Associado IDL, até ao montante de 15.000,00 (euro).
 
-i) Na técnica superior, Licenciada Maria de Fátima dos Santos Ramos Dias, a competência para autorizar pagamentos respeitantes a despesas do Instituto de Orientação Profissional da Universidade de Lisboa, até ao montante de 15.000,00(euro).
+i) Na técnica superior, [nome], a competência para autorizar pagamentos respeitantes a despesas do Instituto de Orientação Profissional da Universidade de Lisboa, até ao montante de 15.000,00(euro).
 
-j) Na Directora do Departamento de Gestão da Reitoria, Licenciada Lídia Soalheiro Manteigas, a competência para autorizar despesas, até ao montante de 10.000,00(euro), previstas na alínea a) do n.º 1, na alínea a) do n.º 2 e alínea a) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, respeitante à Reitoria e às outras unidades previstas no artigo 3.º do Anexo aos Estatutos da Universidade de Lisboa, bem como todos os restantes pagamentos respeitantes a despesas já autorizadas;
+j) Na Directora do Departamento de Gestão da Reitoria, Licenciada [nome], a competência para autorizar despesas, até ao montante de 10.000,00(euro), previstas na alínea a) do n.º 1, na alínea a) do n.º 2 e alínea a) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, respeitante à Reitoria e às outras unidades previstas no artigo 3.º do Anexo aos Estatutos da Universidade de Lisboa, bem como todos os restantes pagamentos respeitantes a despesas já autorizadas;
 
-2 - O Conselho de Gestão deliberou que para efeitos de autorização de pagamentos, a Directora do Departamento de Gestão da Reitoria, Licenciada Lídia Soalheiro Manteigas será substituída na sua ausência por qualquer elemento do Conselho de Gestão, observada a devida segregação de funções.
+2 - O Conselho de Gestão deliberou que para efeitos de autorização de pagamentos, a Directora do Departamento de Gestão da Reitoria, Licenciada [nome] será substituída na sua ausência por qualquer elemento do Conselho de Gestão, observada a devida segregação de funções.
 
-3 - Deliberou, ainda, o Conselho de Gestão que os meios de pagamento apenas serão válidos com as assinaturas de dois dos seus membros ou de um dos seus membros e da Directora do Departamento de Gestão da Reitoria, Licenciada Lídia Soalheiro Manteigas.
+3 - Deliberou, ainda, o Conselho de Gestão que os meios de pagamento apenas serão válidos com as assinaturas de dois dos seus membros ou de um dos seus membros e da Directora do Departamento de Gestão da Reitoria, Licenciada [nome].
 
 2 de Agosto de 2010. - O Presidente do Conselho de Gestão, Prof. Doutor António Sampaio da Nóvoa.
 

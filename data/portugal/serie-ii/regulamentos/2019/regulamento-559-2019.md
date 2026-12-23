@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,7 +154,7 @@ a) Identificação de todos os elementos do agregado familiar;
 
 b) Certificado de matrícula no ensino superior com especificação do curso, ano e ECTS em que está inscrito;
 
-c) Ficha ENES, no caso de se candidatar ao ensino superior pela primeira vez;
+c) [nome], no caso de se candidatar ao ensino superior pela primeira vez;
 
 d) Declaração do estabelecimento de ensino superior, comprovando a aprovação a 80 % dos ECTS em que esteve inscrito no ano anterior com a respetiva classificação por disciplina;
 

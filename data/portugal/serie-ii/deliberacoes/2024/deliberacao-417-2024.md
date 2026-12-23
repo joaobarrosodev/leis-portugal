@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,9 +122,9 @@ A 05.12.2023 foram publicadas as Portarias n.os403/2023, 404/2023, 405/2023, 406
 
 Na sua reunião de 7 de março de 2024, deliberou o seguinte:
 
-1 - Ratificar os atos praticados ao abrigo da [Deliberação n.º 175/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/175-2022-178947144), de 28 de janeiro de 2022, publicada no Diário da República, 2.ª série, n.º 29, de 10 de fevereiro, entre 16 de agosto de 2023 e 31 de dezembro de 2023, pelo Diretor Regional da DRAP Centro, Fernando Carlos Alves Martins, pelo Diretor Regional da DRAP Lisboa e Vale do Tejo, José Nuno Lacerda Fonseca, pelo Diretor Regional da DRAP Alentejo, José Manuel Godinho Calado e pelo Diretor Regional da DRAP Algarve, João Pedro Valadas da Silva Monteiro.
+1 - Ratificar os atos praticados ao abrigo da [Deliberação n.º 175/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/175-2022-178947144), de 28 de janeiro de 2022, publicada no Diário da República, 2.ª série, n.º 29, de 10 de fevereiro, entre 16 de agosto de 2023 e 31 de dezembro de 2023, pelo Diretor Regional da DRAP Centro, [nome], pelo Diretor Regional da DRAP Lisboa e Vale do Tejo, [nome], pelo Diretor Regional da DRAP Alentejo, [nome] e pelo Diretor Regional da DRAP Algarve, [nome].
 
-2 - Ratificar os atos praticados ao abrigo da [Deliberação n.º 175/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/175-2022-178947144), de 28 de janeiro de 2022, publicada no Diário da República, 2.ª série, n.º 29, de 10 de fevereiro, entre 05 de janeiro de 2023 e 31 de dezembro de 2023, por José Manuel Moreira Nunes Matias, Diretor Regional da DRAP Norte, em regime de suplência.
+2 - Ratificar os atos praticados ao abrigo da [Deliberação n.º 175/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/175-2022-178947144), de 28 de janeiro de 2022, publicada no Diário da República, 2.ª série, n.º 29, de 10 de fevereiro, entre 05 de janeiro de 2023 e 31 de dezembro de 2023, por [nome], Diretor Regional da DRAP Norte, em regime de suplência.
 
 3 - Determinar que a presente deliberação entra em vigor no dia seguinte ao da sua publicação e produz efeitos, quanto ao disposto no n.º 1, a 16 de agosto de 2023 e quanto ao disposto no n.º 2, a partir de 05 de janeiro de 2023.
 

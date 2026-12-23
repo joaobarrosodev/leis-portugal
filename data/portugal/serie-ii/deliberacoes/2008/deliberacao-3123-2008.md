@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2406633:por
 title: Deliberação n.º 3123/2008
 short_title: null
-summary: Continuação no exercício de funções do juiz desembargador Dr. José Ferreira Correia de Paiva
+summary: Continuação no exercício de funções do juiz desembargador Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 3123/2008
 
-Foi deliberado autorizar o Exmo. Juiz Desembargador do Tribunal da Relação do Porto Dr. José Ferreira Correia de Paiva, a continuar no exercício de funções na 1.ª Secção Criminal, nos processos em que é relator e que lhe foram e forem distribuídos até 28 de Novembro próximo.
+Foi deliberado autorizar o Exmo. Juiz Desembargador do Tribunal da Relação do Porto Dr. [nome], a continuar no exercício de funções na 1.ª Secção Criminal, nos processos em que é relator e que lhe foram e forem distribuídos até 28 de Novembro próximo.
 
-19 de Novembro de 2008. - A Juíza-Secretária, Maria João Sousa e Faro.
+19 de Novembro de 2008. - A Juíza-Secretária, [nome].

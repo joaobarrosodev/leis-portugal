@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,15 +146,15 @@ f) Um exemplar do curriculum vitae detalhado e quaisquer documentos que facilite
 
 13 - O júri terá a seguinte composição:
 
-Presidente - Professor-adjunto Luís Manuel Fé de Pinho, da Escola Superior de Gestão do Instituto Politécnico de Santarém.
+Presidente - Professor-adjunto [nome], da Escola Superior de Gestão do Instituto Politécnico de Santarém.
 
 Vogais efectivos:
 
-Professor-adjunto Emílio Manuel Quental Mateus, da Escola Superior de Gestão do Instituto Politécnico de Santarém.
+Professor-adjunto [nome], da Escola Superior de Gestão do Instituto Politécnico de Santarém.
 
-Professor-adjunto Francisco João Caldeira Tomatas, da Escola Superior de Tecnologia e Gestão de Portalegre do Instituto Politécnico de Portalegre.
+Professor-adjunto [nome], da Escola Superior de Tecnologia e Gestão de Portalegre do Instituto Politécnico de Portalegre.
 
-Vogal suplente - Professor-adjunto Rui Manuel Pais de Almeida, do Instituto Superior de Contabilidade e Administração de Lisboa.
+Vogal suplente - Professor-adjunto [nome], do Instituto Superior de Contabilidade e Administração de Lisboa.
 
 14 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

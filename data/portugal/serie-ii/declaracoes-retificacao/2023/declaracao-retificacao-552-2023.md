@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Tendo-se verificado que o [Aviso n.º 13353/2023](https://diariodarepublica.pt/d
 
 Onde se lê:
 
-«2.º Vogal - Dr. Fausto Manuel Vigário Santos Fernandes - Assistente Graduado Sénior - Clínica de S. Cosme de Gondomar, S. A;»
+«2.º Vogal - Dr. [nome] - Assistente Graduado Sénior - Clínica de S. Cosme de Gondomar, S. A;»
 
 deve ler-se:
 
-«2.º Vogal - Dr. Fausto Manuel Vigário Santos Fernandes - Assistente Graduado Sénior - Hospital da Luz - Guimarães, S. A.;»
+«2.º Vogal - Dr. [nome] - Assistente Graduado Sénior - Hospital da Luz - Guimarães, S. A.;»
 
 14 de julho de 2023. - O Vogal do Conselho Diretivo, Tiago Jorge Gonçalves.
 

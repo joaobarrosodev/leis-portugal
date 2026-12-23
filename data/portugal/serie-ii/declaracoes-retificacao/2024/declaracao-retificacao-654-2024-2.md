@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Por ter sido publicado com inexatidão o [Aviso n.º 15493/2024/2](https://diari
 
 2.º Vogal Efetivo:
 
-Enfermeira Alice Correia Santos Cardoso Martins, Enfermeira Gestora da Unidade Local de Saúde de Matosinhos, E. P. E.
+Enfermeira [nome], Enfermeira Gestora da Unidade Local de Saúde de Matosinhos, E. P. E.
 
 [...]"
 
@@ -102,7 +104,7 @@ deve ler-se:
 
 2.º Vogal Efetivo:
 
-Enfermeira Maria Alice Correia Santos Cardoso Martins, Enfermeira Gestora da Unidade Local de Saúde de Matosinhos, E. P. E.
+Enfermeira [nome], Enfermeira Gestora da Unidade Local de Saúde de Matosinhos, E. P. E.
 
 [...]"
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 23236/2023](https://diariod
 
 Onde se lê:
 
-«Jorge Manuel Santos Silva Brázio - Assistente Convidado, a Termo Resolutivo Certo, regime de tempo parcial (55 %), início em 19 de setembro de 2023 e término em 18 de fevereiro de 2024;»
+«[nome] - Assistente Convidado, a Termo Resolutivo Certo, regime de tempo parcial (55 %), início em 19 de setembro de 2023 e término em 18 de fevereiro de 2024;»
 
 deve ler-se:
 
-«Jorge Manuel Santos e Silva Martins da Brázia - Assistente Convidado, a Termo Resolutivo Certo, regime de tempo parcial (55 %), início em 19 de setembro de 2023 e término em 18 de fevereiro de 2024;»
+«[nome] - Assistente Convidado, a Termo Resolutivo Certo, regime de tempo parcial (55 %), início em 19 de setembro de 2023 e término em 18 de fevereiro de 2024;»
 
 5 de fevereiro de 2024. - O Administrador, José Manuel Gomes.
 

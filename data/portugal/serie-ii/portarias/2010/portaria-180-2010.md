@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 Manda S. Ex.ª o Chefe de Estado-Maior do Exército promover ao Posto de Tenente desde 17Out09, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Alferes a seguir mencionados:
 
-ALF RC NIM 04654798 Ana Rita Roque Cordeiro - CFin/CFT;
+ALF RC NIM [número] [nome] - CFin/CFT;
 
-ALF RC NIM 06315798 Silvio Filipe Lopes Gonçalves - UnAp/Cmd Pess;
+ALF RC NIM [número] [nome] - UnAp/Cmd Pess;
 
-ALF RC NIM 04685995 Célia Maria Lopes Pereira - UnAp/Cmd Pess.
+ALF RC NIM [número] [nome] - UnAp/Cmd Pess.
 
 Por subdelegação do Exmo. Major General DARH, após subdelegação do Exmo. Tenente General AGE, por delegação de S. Ex.ª o General CEME.
 

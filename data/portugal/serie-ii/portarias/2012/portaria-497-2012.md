@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,31 +98,31 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), após despacho conjunto n.º 9878-B/2012, de 20 de julho, do Ministro de Estado e das Finanças e do Ministro da Defesa Nacional, promover por diuturnidade ao posto de primeiro-tenente, em conformidade com o previsto na alínea d) do artigo 216.º do mesmo estatuto, os segundos-tenentes da classe do Serviço Técnico:
 
-6300391 Sérgio Manuel Damião Lopes.
+[número] [nome].
 
-6301091 Romão Carlos Falcão dos Santos.
+[número] [nome].
 
-851388 Paulo Jorge Gomes Lopes.
+[número] [nome].
 
-6201891 Paulo Alexandre de Sousa Falé.
+[número] [nome].
 
-901488 José Duarte Coelho Paixão.
+[número] [nome].
 
-708390 José Luís de Figueiredo Pereira.
+[número] [nome].
 
-635694 João Miguel Almeida Abrantes.
+[número] [nome].
 
-909290 Arlindo Esteves Gameiro.
+[número] [nome].
 
-6202091 Samuel Marcos Moreira Pereira.
+[número] [nome].
 
-335989 José Augusto Cabete de Oliveira.
+[número] [nome].
 
-900590 Ilídio António Dionísio Nunes.
+[número] [nome].
 
 (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 56.º e 227.º do mencionado estatuto, a contar de 01 de outubro de 2012, data a partir da qual lhes conta a respetiva antiguidade de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos daquele estatuto. A promoção produz efeitos remuneratórios no dia seguinte ao da publicação da presente portaria, nos termos do n.º 1 e n.º 3 do artigo 20.º-A da [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), de 30 de dezembro, aditado pela [Lei n.º 20/2012](https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023), de 14 de maio, ficando colocados na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 352290 primeiro-tenente da classe do Serviço Técnico Pedro Jorge Alves Estrada.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] primeiro-tenente da classe do Serviço Técnico [nome].
 
 27-09-2012. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

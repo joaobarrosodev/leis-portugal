@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,21 +118,21 @@ Constituição
 
 a) Representantes dos caçadores:
 
-i) Jaime Manuel Gonçalves Murta;
+i) [nome];
 
-ii) Joaquim José Estevens da Silva;
+ii) [nome];
 
 b) Representantes dos agricultores:
 
-i) Pedro Manuel Vale Soares Rodrigues Palma;
+i) [nome];
 
-ii) António José Francisco da Palma;
+ii) [nome];
 
-c) Autarca de freguesia, João Carlos Rodrigues;
+c) Autarca de freguesia, [nome];
 
-d) Representante da Autoridade Florestal Nacional, Silvestre Manuel Valente Marques;
+d) Representante da Autoridade Florestal Nacional, [nome];
 
-e) Representante do Instituto da Conservação da Natureza e da Biodiversidade, Pedro Nuno Azeda Rocha.»
+e) Representante do Instituto da Conservação da Natureza e da Biodiversidade, [nome].»
 
 25 de Setembro de 2010. - O Secretário de Estado das Florestas e Desenvolvimento Rural, Rui Pedro de Sousa Barreiro.
 

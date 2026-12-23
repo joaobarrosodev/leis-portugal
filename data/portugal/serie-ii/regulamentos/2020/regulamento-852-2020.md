@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -151,7 +153,7 @@ A ideia de criar um museu do neorrealismo começou a ser formada nos anos 70 e 8
 
 Criado a partir da atividade de um centro de documentação sobre o Movimento Neorrealista Português, o projeto evoluiu, sobretudo, em torno da área arquivística e bibliográfica, e, desde logo, enriqueceu e diversificou o seu património, desenvolvendo um vasto conjunto de coleções museológicas, com destaque para espólios literários, editoriais e artísticos, arquivos documentais (impressos e audiovisuais), obras de arte, publicações periódicas, bibliotecas particulares e uma biblioteca especializada na temática neorrealista.
 
-Em 2003, é aprovado pela Câmara Municipal de Vila Franca de Xira, o projeto da autoria do Arquiteto Alcino Soutinho, para a construção de um edifício de raiz no centro da cidade, cofinanciado pela União Europeia através do Programa Operacional da Cultura. O novo edifício, com cinco pisos e novas valências museológicas, nomeadamente cinco espaços de exposições temporárias e de longa duração, um auditório, reservas museológicas, uma biblioteca especializada, e dois espaços públicos que contemplam uma cafetaria e uma livraria, é inaugurado a 20 outubro de 2007.
+Em 2003, é aprovado pela Câmara Municipal de Vila Franca de Xira, o projeto da autoria do Arquiteto [nome], para a construção de um edifício de raiz no centro da cidade, cofinanciado pela União Europeia através do Programa Operacional da Cultura. O novo edifício, com cinco pisos e novas valências museológicas, nomeadamente cinco espaços de exposições temporárias e de longa duração, um auditório, reservas museológicas, uma biblioteca especializada, e dois espaços públicos que contemplam uma cafetaria e uma livraria, é inaugurado a 20 outubro de 2007.
 
 A mudança de instalações permitiu conferir ao museu um novo fôlego à sua atividade, marcando o seu espaço a nível nacional e internacional. O Museu do Neo-Realismo tende hoje a ultrapassar as fronteiras da sua vocação temática original para se situar, cada vez mais, no território das ideias e da cultura dos séculos XX e XXI, relacionando assim outras correntes literárias, artísticas e de pensamento.
 
@@ -165,15 +167,15 @@ O presente Regulamento foi a apreciação pública, nos termos do disposto no ar
 
 ###### Artigo 1.º — Identificação e fundação
 
-O Museu do Neo-Realismo (MNR) é uma instituição cultural pública tutelada pela Câmara Municipal de Vila Franca de Xira (CMVFX), e é identificada por logotipo próprio que deverá ser sempre incluído em toda a documentação produzida internamente, assim como na documentação de suporte de cedências e empréstimos externos. O MNR foi fundado em 1990 por uma comissão instaladora, para funcionar em instalações provisórias cedidas pela CMVFX, e em 2007 foi instalado em edifício próprio construído de raiz, com projeto do Arquiteto Alcino Soutinho, cofinanciado pela União Europeia através do Programa Operacional da Cultura.
+O Museu do Neo-Realismo (MNR) é uma instituição cultural pública tutelada pela Câmara Municipal de Vila Franca de Xira (CMVFX), e é identificada por logotipo próprio que deverá ser sempre incluído em toda a documentação produzida internamente, assim como na documentação de suporte de cedências e empréstimos externos. O MNR foi fundado em 1990 por uma comissão instaladora, para funcionar em instalações provisórias cedidas pela CMVFX, e em 2007 foi instalado em edifício próprio construído de raiz, com projeto do Arquiteto [nome], cofinanciado pela União Europeia através do Programa Operacional da Cultura.
 
 ###### Artigo 2.º — Localização e contactos
 
-1 - O MNR situa-se na Rua Alves Redol, n.º 45, Vila Franca de Xira, 2600-099 Vila Franca de Xira.
+1 - O MNR situa-se na Rua [morada], Vila Franca de Xira, [morada] Vila Franca de Xira.
 
 2 - Dispõe dos seguintes contactos:
 
-Telefone/Telemóvel: 263 285 626/ 964 820 806
+Telefone/Telemóvel: [número]/ [número]
 
 Endereço eletrónico: museuneorrealismo@cm-vfxira.pt
 
@@ -987,7 +989,7 @@ O MNR iniciou o seu percurso em 1990, num imóvel de propriedade não municipal,
 
 Criado a partir da atividade de um centro de documentação, desde logo evoluiu, sobretudo, em torno da área arquivística e bibliográfica, enriquecendo e diversificando o seu património, e desenvolvendo um vasto conjunto de coleções museológicas, com destaque para espólios literários, editoriais e artísticos, arquivos documentais (impressos e audiovisuais), obras de arte, publicações periódicas, bibliotecas particulares e uma biblioteca especializada na temática neorrealista.
 
-Em 2003, é aprovado pela CMVFX, o projeto da autoria do Arquiteto Alcino Soutinho, para a construção de um edifício de raiz no centro da cidade, cofinanciado pela União Europeia através do Programa Operacional da Cultura. O novo edifício, com cinco pisos e novas valências museológicas, nomeadamente cinco espaços de exposições temporárias e de longa duração, um auditório, reservas museológicas, uma biblioteca especializada, e dois espaços públicos que contemplam uma cafetaria e uma livraria, é inaugurado a 20 outubro de 2007.
+Em 2003, é aprovado pela CMVFX, o projeto da autoria do Arquiteto [nome], para a construção de um edifício de raiz no centro da cidade, cofinanciado pela União Europeia através do Programa Operacional da Cultura. O novo edifício, com cinco pisos e novas valências museológicas, nomeadamente cinco espaços de exposições temporárias e de longa duração, um auditório, reservas museológicas, uma biblioteca especializada, e dois espaços públicos que contemplam uma cafetaria e uma livraria, é inaugurado a 20 outubro de 2007.
 
 4 - Coleções:
 
@@ -1049,23 +1051,23 @@ Mesmo sem as condições essenciais para as boas práticas museológicas, nomead
 
 As coleções começaram a ser formadas de acordo com a tipologia e a técnica dos bens culturais, e de acordo com a separação natural que se assumiu desde o início, por um lado a coleção documental, centrada no Centro de Documentação que foi a sua génese, e por outro a coleção de bens artísticos, que foram sendo incorporados ou depositados.
 
-O intenso trabalho de recolha de bens culturais, nomeadamente espólios literários e editoriais, publicações periódicas, bibliotecas particulares enriquecidas pelas primeiras edições autografadas de autores neorrealistas, audiovisuais ou obras de artes plásticas, foi recompensado com importantes incorporações ao longo dos anos, e que naturalmente fazem parte da história do MNR. Assim, foi com a doação do primeiro grande acervo documental incorporado no Centro de Documentação, o Espólio Literário de Manuel da Fonseca doado pelo próprio escritor em 1991, e com a doação em 1997, do primeiro grande Espólio Artístico de José Dias Coelho, feita pelos seus herdeiros, que se assinalaram 2 momentos importantes na formação do MNR e no enriquecimento do seu acervo.
+O intenso trabalho de recolha de bens culturais, nomeadamente espólios literários e editoriais, publicações periódicas, bibliotecas particulares enriquecidas pelas primeiras edições autografadas de autores neorrealistas, audiovisuais ou obras de artes plásticas, foi recompensado com importantes incorporações ao longo dos anos, e que naturalmente fazem parte da história do MNR. Assim, foi com a doação do primeiro grande acervo documental incorporado no Centro de Documentação, o Espólio Literário de [nome] doado pelo próprio escritor em 1991, e com a doação em 1997, do primeiro grande Espólio Artístico de [nome], feita pelos seus herdeiros, que se assinalaram 2 momentos importantes na formação do MNR e no enriquecimento do seu acervo.
 
 De 1991 a 2007 foram sendo reunidos espólios de autores significativos do Movimento Neorrealista Português, com destaque para as áreas da literatura e das artes plásticas, e de espólios ligados a editoras que tiveram um papel significativo na divulgação do neorrealismo como o da revista Vértice.
 
-Os espólios literários ou artísticos incorporados no seu acervo são de escritores como Alexandre Babo, Alexandre Cabral, Álvaro Feijó, Alves Redol, Antunes da Silva, Armindo Rodrigues, Arsénio Mota, Carlos Coutinho, Carlos de Oliveira, Garcez da Silva, Faure da Rosa, Joaquim Lagoeiro, Joaquim Namorado, José Ferreira Monte, Jorge Reis, José Fonte Santa, Júlio Graça, Leão Penedo, Manuel Campos Lima, Manuel da Fonseca, Mário Braga, Mário Sacramento, Orlando da Costa, e Soeiro Pereira Gomes, ou de artistas plásticos como Alice Jorge, Avelino Cunhal, Francisco Castro Rodrigues, João Machado da Costa e Natércia Costa, José Augusto, José Dias Coelho, Jorge Oliveira, Maria Barreira e Vasco Pereira da Conceição e Rui Filipe, ou ainda os espólios editoriais da revista Vértice, dos jornais O Diabo e Horizonte, e da editora Cosmos. A coleção de artes plásticas é constituída por obras de artes plásticas nas diversas técnicas de produção como a pintura, gravura, desenho, ou escultura, de artistas conceituados como Júlio Pomar, Cipriano Dourado, Rogério Ribeiro, Alice Jorge, Lima de Freitas, Nuno San Payo, Manuel Ribeiro de Pavia, Mário Dionísio, Querubim Lapa, José Dias Coelho, Maria Barreira, ou Vasco Pereira da Conceição, entre outros.
+Os espólios literários ou artísticos incorporados no seu acervo são de escritores como [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], Garcez da Silva, Faure da Rosa, [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], e [nome], ou de artistas plásticos como [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], ou ainda os espólios editoriais da revista Vértice, dos jornais O Diabo e Horizonte, e da editora Cosmos. A coleção de artes plásticas é constituída por obras de artes plásticas nas diversas técnicas de produção como a pintura, gravura, desenho, ou escultura, de artistas conceituados como [nome], [nome], [nome], [nome], Lima de Freitas, [nome], [nome], [nome], [nome], [nome], [nome], ou [nome], entre outros.
 
-A biblioteca é especializada na temática neorrealista, e o seu acervo ultrapassa os 20 000 volumes de poesia, ficção, teatro e ensaio, com particular destaque para as primeiras edições impressas de autores neorrealistas. Inclui as bibliotecas particulares de Alves Redol, Armindo Rodrigues, Santos Silva, Aleixo Ribeiro, Ferreira Monte, Alexandre Cabral, Carlos de Oliveira, Arsénio Mota, Mário Sacramento, entre outros. Possui uma vasta bibliografia em áreas como a poesia, ficção, teatro, cinema, artes plásticas, história e política contemporâneas, sempre privilegiando a temática do neorrealismo ou com ela relacionada, para além de obras de referência (dicionários, enciclopédias, etc). Para além dos volumes monográficos, estão igualmente disponíveis para consulta a coleção de publicações periódicas, de imprensa regional e nacional, desde os anos 40 do século XX até à atualidade.
+A biblioteca é especializada na temática neorrealista, e o seu acervo ultrapassa os 20 000 volumes de poesia, ficção, teatro e ensaio, com particular destaque para as primeiras edições impressas de autores neorrealistas. Inclui as bibliotecas particulares de [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], entre outros. Possui uma vasta bibliografia em áreas como a poesia, ficção, teatro, cinema, artes plásticas, história e política contemporâneas, sempre privilegiando a temática do neorrealismo ou com ela relacionada, para além de obras de referência (dicionários, enciclopédias, etc). Para além dos volumes monográficos, estão igualmente disponíveis para consulta a coleção de publicações periódicas, de imprensa regional e nacional, desde os anos 40 do século XX até à atualidade.
 
 O acervo bibliográfico e artístico (espólios literários e espólios artísticos) é constituído por um vasto arquivo de materiais em diferentes suportes como a produção literária do autor, a história pessoal, a correspondência trocada com outros, a fotografia, artes plásticas, objetos pessoais, livros, publicações periódicas, catálogos, e documentos pós-morte.
 
 No Centro de Documentação foram ainda incorporados os documentos impressos ou em suporte multimédia que constituem os arquivos de imprensa, fotográfico, gráfico e audiovisual.
 
-Com a instalação do MNR, em 2007, num edifício construído de raiz, materializado sob o projeto do Arquiteto Alcino Soutinho, e com todas as funções museológicas adequadas à preservação e divulgação do seu acervo, foi assumida a estratégia de centrar os seus recursos no tratamento museológico das suas coleções e divulgá-las através da exposição de longa duração e das dezenas de exposições temporárias que tem vindo a produzir desde então.
+Com a instalação do MNR, em 2007, num edifício construído de raiz, materializado sob o projeto do Arquiteto [nome], e com todas as funções museológicas adequadas à preservação e divulgação do seu acervo, foi assumida a estratégia de centrar os seus recursos no tratamento museológico das suas coleções e divulgá-las através da exposição de longa duração e das dezenas de exposições temporárias que tem vindo a produzir desde então.
 
 A estratégia que as diferentes direções assumiram na sua promoção e dinamização, particularmente na captação e fidelização de públicos, foram, também, no sentido de continuar o enriquecimento do seu acervo seguindo uma política de novas incorporações de bens culturais. Assim, nos últimos anos a percentagem de bens incorporados no seu acervo, seja de espólios literários ou artísticos, de bibliotecas particulares, ou de obras de artes plásticas foi significativo.
 
-Desde 2007 o acervo foi enriquecido com novas entradas de bens culturais para incorporar em espólios literários já existentes, tais como Alexandre Cabral, Joaquim Namorado, Mário Braga, Alves Redol, e Mário Sacramento. Os novos espólios literários foram de António Ramos de Almeida, Carlos de Oliveira, Luís Amaro, Arsénio Mota, assim como as respetivas bibliotecas particulares. Também foram incorporadas as bibliotecas particulares de Orlando da Costa, Manuel Mendes, Joaquim Namorado, e Maria Barreira e Vasco Pereira da Conceição. Foram ainda incorporados os espólios artísticos de Avelino Cunhal, José Augusto, Jorge de Oliveira, Alice Jorge, Francisco Castro Rodrigues, Maria Barreira e Vasco Pereira da Conceição, João Machado da Costa e Natércia Costa e Rui Filipe. E ainda o legado e biblioteca de Severiano Falcão, e os legados artísticos de António Alfredo Paiva Nunes, Gabriela Vitorino e João Lavinha, Maria Margarida Tengarrinha, Noémia Cruz e Aida Barata e Joaquim Barata.
+Desde 2007 o acervo foi enriquecido com novas entradas de bens culturais para incorporar em espólios literários já existentes, tais como [nome], [nome], [nome], [nome], e [nome]. Os novos espólios literários foram de [nome], [nome], [nome], [nome], assim como as respetivas bibliotecas particulares. Também foram incorporadas as bibliotecas particulares de [nome], [nome], [nome], e [nome]. Foram ainda incorporados os espólios artísticos de [nome], [nome], [nome], [nome], [nome], [nome], [nome]. E ainda o legado e biblioteca de [nome], e os legados artísticos de [nome], [nome], [nome], [nome].
 
 6 - Fundamentação da atual política de incorporações:
 
@@ -1211,13 +1213,13 @@ OR - Obras de Referência
 
 Quando novos bens culturais são incorporados no acervo é-lhes atribuído um «Número de Inventário», constituído por um código alfanumérico, seguido do número, como a seguir se indica:
 
-a) Aos espólios literários (A) e editoriais (B), é atribuída uma numeração alfanumérica sequencial de entrada. Exemplo A1 - Espólio Literário de Manuel da Fonseca, 1 - Primeiro Espólio Literário incorporado no Museu. B1 - Espólio Editorial da Vértice, 1 - Primeiro Espólio Editorial incorporado no Museu. Os espólios Literários (ESPLIT), editoriais (ESPED), institucionais (ESPINST) e legados (LEG), são registados por ordem sequencial de entrada (incorporação), e é atribuída uma numeração alfanumérica com um código de referência constituído pela identificação do país/ instituição /espólio/ numeração/três letras do apelido do produtor, e o n.º individual de inventário dentro do espólio ou legado. Exemplo (PT/CMVFX-MNR/A1/ESPLIT/FON/9.139) - Espólio Literário Manuel da Fonseca;
+a) Aos espólios literários (A) e editoriais (B), é atribuída uma numeração alfanumérica sequencial de entrada. Exemplo A1 - Espólio Literário de [nome], 1 - Primeiro Espólio Literário incorporado no Museu. B1 - Espólio Editorial da Vértice, 1 - Primeiro Espólio Editorial incorporado no Museu. Os espólios Literários (ESPLIT), editoriais (ESPED), institucionais (ESPINST) e legados (LEG), são registados por ordem sequencial de entrada (incorporação), e é atribuída uma numeração alfanumérica com um código de referência constituído pela identificação do país/ instituição /espólio/ numeração/três letras do apelido do produtor, e o n.º individual de inventário dentro do espólio ou legado. Exemplo (PT/CMVFX-MNR/A1/ESPLIT/FON/9.139) - Espólio Literário [nome];
 
 b) A coleção de publicações periódicas é registada informaticamente e em fichas de existência Kardex. É atribuída uma numeração alfanumérica identificativa da coleção (PP) e sequencial por ordem de entrada e abertura de títulos. Exemplo (PP/1) Coleção da revista Vértice;
 
 c) Na biblioteca geral o número de inventário é atribuído sequencialmente por ordem de entrada das monografias e registado em livro de inventário. As monografias são catalogadas em base de dados bibliográfica;
 
-d) Às bibliotecas particulares (associadas a espólios ou não) é atribuída uma numeração alfanumérica sequencial dentro de cada biblioteca, constituída pelo código identificativo/ três letras do apelido do detentor da biblioteca/ n.º de inventário dentro da biblioteca. Exemplo (BIBPAR/OLI/400) - Biblioteca Particular de Carlos de Oliveira;
+d) Às bibliotecas particulares (associadas a espólios ou não) é atribuída uma numeração alfanumérica sequencial dentro de cada biblioteca, constituída pelo código identificativo/ três letras do apelido do detentor da biblioteca/ n.º de inventário dentro da biblioteca. Exemplo (BIBPAR/OLI/400) - Biblioteca Particular de [nome];
 
 11.2 - A área artística do MNR está organizada de acordo com a seguinte classificação:
 
@@ -1233,7 +1235,7 @@ O inventário da coleção de artes plásticas, artes decorativas, espólios art
 
 Aos bens culturais das coleções de artes plásticas nas diferentes técnicas, referidas no ponto 4. do presente documento é atribuído um número de inventário por ordem sequencial de entrada dos bens no acervo e é constituído por uma referência alfanumérica. Exemplo: MNR-R.000001-06 (Museu do Neo-Realismo-Reservas- n.º 1-ano de 2006).
 
-Aos bens culturais inseridos nos espólios artísticos (C) e legados artísticos (I) é atribuída uma referência alfanumérica, sequencial por ordem de entrada do espólio ou legado. O n.º de inventário é sequencial dentro de cada um. Exemplo: MNR-C1-R.000016-06 (Museu do Neo-Realismo-Espólio Artístico de José Dias Coelho-Reservas- n.º 16-ano de 2006).
+Aos bens culturais inseridos nos espólios artísticos (C) e legados artísticos (I) é atribuída uma referência alfanumérica, sequencial por ordem de entrada do espólio ou legado. O n.º de inventário é sequencial dentro de cada um. Exemplo: MNR-C1-R.000016-06 (Museu do [nome]- n.º 16-ano de 2006).
 
 O número de inventário das diferentes coleções, é o número que identificará os bens culturais em toda a documentação produzida e também no inventário museológico informatizado nas bases de dados dos serviços de gestão de coleções.
 
@@ -1449,7 +1451,7 @@ As obras das diversas coleções encontram-se em vários espaços do MNR, depend
 
 Para além disso, existem dois espaços do museu destinados a acolher espólios do Centro de Documentação: uma sala no primeiro andar dos pisos técnicos, onde se encontram espólios a aguardar tratamento e inventário, e ainda uma sala no piso -1, onde se encontram documentos e livros já tratados.
 
-No patamar da escada de serviço, entre os pisos 2 e 3, encontra-se exposta a obra Servidão-Despertar Esperança de Manuel Filipe, pertencente ao acervo do Museu Municipal de Vila Franca de Xira. Existe ainda um painel da autoria de Querubim Lapa, numa das paredes da cafetaria (património integrado).
+No patamar da escada de serviço, entre os pisos 2 e 3, encontra-se exposta a obra Servidão-Despertar [nome], pertencente ao acervo do Museu Municipal de Vila Franca de Xira. Existe ainda um painel da autoria de [nome], numa das paredes da cafetaria (património integrado).
 
 2.3 - Estado de conservação
 
@@ -1505,7 +1507,7 @@ As reservas estão em articulação com o elevador monta-cargas, que se encontra
 
 Os acessos às reservas são controlados mediante requisição das chaves destas, junto dos vigilantes-rececionistas, que controlam a circulação das mesmas com recurso a uma folha de registo.
 
-Relativamente à temperatura e humidade relativa, os espaços de reserva são monitorizados através de dataloggers do modelo Hygrolog Serie HL20. É realizado o controlo de infestações por meio de armadilhas para insetos rastejantes (Insect Monitoring Trap da AgriSense) colocadas no interior das quatro reservas e no corredor que dá acesso às mesmas. Nos espaços de reserva, realiza-se ainda, de forma periódica, uma recolha de resíduos sólidos para avaliação do impacto resultante do acesso a esta. A nível do controlo ambiental, as reservas encontram-se também abrangidas pelo sistema AVAC. A iluminação das reservas é artificial e apenas ligada quando se encontra alguém no seu interior.
+Relativamente à temperatura e humidade relativa, os espaços de reserva são monitorizados através de dataloggers do modelo Hygrolog Serie HL20. É realizado o controlo de infestações por meio de armadilhas para insetos rastejantes ([nome]) colocadas no interior das quatro reservas e no corredor que dá acesso às mesmas. Nos espaços de reserva, realiza-se ainda, de forma periódica, uma recolha de resíduos sólidos para avaliação do impacto resultante do acesso a esta. A nível do controlo ambiental, as reservas encontram-se também abrangidas pelo sistema AVAC. A iluminação das reservas é artificial e apenas ligada quando se encontra alguém no seu interior.
 
 No que respeita aos equipamentos das reservas, destaca-se o uso de estantes metálicas fixas para escultura, bens culturais (mesas, cadeiras, máquinas de escrever, entre outros) e livros. Para a pintura, existe um armário móvel com gradeamento. Para alguma documentação, existem armários móveis com prateleiras. No caso dos desenhos, existem armários de gavetas. Por fim, algumas esculturas e bens de maiores dimensões encontram-se sobre paletes plásticas.
 
@@ -1513,7 +1515,7 @@ No que respeita aos equipamentos das reservas, destaca-se o uso de estantes met�
 
 Para além das áreas previamente estruturadas, em detrimento das diversas funções do museu, existe um conjunto de espaços que são adaptados a novas funções, de forma permanente ou temporária.
 
-O MNR utiliza, de forma pontual e quando é possível assegurar as condições adequadas, o foyer e a receção como espaços de prolongamento das exposições. São exemplo disso, as últimas exposições temporárias como a Cosmo Politica #5 - Comunidades Provisórias, que usou a receção para albergar uma instalação e a exposição Raízes de uma coleção: Alves Redol e (seus) ilustradores, que se prolongou da sala de literatura contemporânea para o foyer.
+O MNR utiliza, de forma pontual e quando é possível assegurar as condições adequadas, o foyer e a receção como espaços de prolongamento das exposições. São exemplo disso, as últimas exposições temporárias como a [nome] #5 - Comunidades Provisórias, que usou a receção para albergar uma instalação e a exposição Raízes de uma coleção: [nome] e (seus) ilustradores, que se prolongou da sala de literatura contemporânea para o foyer.
 
 Existem ainda dois espaços no museu onde se encontram arrumados bens culturais, nomeadamente, bibliotecas particulares no piso -1, na sala com numeração de porta 6 (Sala P6) e no piso 1, que se considera de receção de bens, designadamente, bens documentais e a integrar no acervo do museu.
 
@@ -1525,7 +1527,7 @@ O Museu do Neo-Realismo procede à circulação de bens culturais de duas formas
 
 No âmbito da circulação interna, esta é motivada por uma série de atividades que fazem parte da vivência do museu: deslocação para o laboratório de conservação e restauro (situado na Quinta Municipal da Piedade); para a realização de exposições temporárias no museu; para a reorganização de reservas museológicas ou para a investigação e inventariação dos bens.
 
-No âmbito da circulação externa, existem situações de empréstimo de obras a instituições e museus ou a adjudicação de serviços de conservação e restauro a entidades externas, como por exemplo, o Instituto de Conservação e Restauro José Figueiredo.
+No âmbito da circulação externa, existem situações de empréstimo de obras a instituições e museus ou a adjudicação de serviços de conservação e restauro a entidades externas, como por exemplo, o Instituto de Conservação e Restauro [nome].
 
 5 - Recursos humanos
 
@@ -1625,7 +1627,7 @@ O Núcleo de Conservação e Restauro tem vindo a obter registos de luz, humidad
 
 2.1 - Luz
 
-O Núcleo de Conservação e Restauro efetua a monitorização da iluminação com recurso a um luxímetro, Lutron Lx-101 Lux Meter. Salienta-se o exemplo da montagem de exposições, em que são feitas medições da intensidade da luz artificial, sendo esta ajustada de acordo com as necessidades específicas de cada coleção. As salas de literatura contemporânea e de arte contemporânea, que se localizam no piso 0, têm entrada de luz natural, que é monitorizada nas horas de maior intensidade.
+O Núcleo de Conservação e Restauro efetua a monitorização da iluminação com recurso a um luxímetro, Lutron Lx-101 [nome]. Salienta-se o exemplo da montagem de exposições, em que são feitas medições da intensidade da luz artificial, sendo esta ajustada de acordo com as necessidades específicas de cada coleção. As salas de literatura contemporânea e de arte contemporânea, que se localizam no piso 0, têm entrada de luz natural, que é monitorizada nas horas de maior intensidade.
 
 2.2 - Humidade relativa e temperatura
 
@@ -1637,7 +1639,7 @@ No museu, procede-se a uma limpeza diária dos espaços, realizado por funcioná
 
 São realizadas avaliações dos estados de conservação dos objetos e feitas inspeções a potenciais riscos biológicos. Caso se verifique a necessidade, o museu pode recorrer a instituições especializadas para a realização de expurgo, como por exemplo, através de método de anoxia.
 
-No piso -1, onde se situam as reservas, para regular a monitorização da temperatura e humidade relativa, é também efetuado o controlo de agentes biológicos, em especial de insetos rastejantes. A monitorização destes agentes é realizada com recurso a armadilhas Insect Monitoring Trap da Agrisense.
+No piso -1, onde se situam as reservas, para regular a monitorização da temperatura e humidade relativa, é também efetuado o controlo de agentes biológicos, em especial de insetos rastejantes. A monitorização destes agentes é realizada com recurso a armadilhas [nome].
 
 As armadilhas são colocadas em todas as reservas e no corredor adjacente.
 

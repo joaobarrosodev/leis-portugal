@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ validation:
 
 # Declaração n.º 2/2019
 
-Dr.ª Maria Fernanda Tripa Carretas, Juíza de Paz do Julgado de Paz do Seixal, renovada a sua nomeação como Juíza de Paz, agora por mais cinco anos, a contar do termo do precedente prazo de nomeação, conforme requereu, nos termos do n.º 3 do artigo 25.º e do n.º 3 a) do artigo 65.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), nas redações da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07. Sem necessidade de nova posse, visto que continua colocado no mesmo julgado de paz.
+Dr.ª [nome], Juíza de Paz do Julgado de Paz do Seixal, renovada a sua nomeação como Juíza de Paz, agora por mais cinco anos, a contar do termo do precedente prazo de nomeação, conforme requereu, nos termos do n.º 3 do artigo 25.º e do n.º 3 a) do artigo 65.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), nas redações da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07. Sem necessidade de nova posse, visto que continua colocado no mesmo julgado de paz.
 
 Deliberação do Conselho dos Julgados de Paz de 14 de dezembro de 2018.
 
-18 de dezembro de 2018. - O Presidente, J. O. Cardona Ferreira, Juiz Conselheiro.
+18 de dezembro de 2018. - O Presidente, [nome], Juiz Conselheiro.
 
 311922822

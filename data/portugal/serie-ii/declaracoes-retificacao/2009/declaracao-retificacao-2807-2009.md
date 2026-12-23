@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2807/2009
 
-Para os devidos efeitos se informa que o aviso n.º 15 753/2009, publicado no Diário da República, 2.ª série, n.º 174, de 8 de Setembro de 2009 saiu com inexactidão. Assim, onde se lê «logradouro do prédio urbano sito na Rua do Carmo n.º 151 a 151-C» deve ler-se «logradouro do prédio urbano sito na Rua do Carmo n.º 51 a 51-C»
+Para os devidos efeitos se informa que o aviso n.º 15 753/2009, publicado no Diário da República, 2.ª série, n.º 174, de 8 de Setembro de 2009 saiu com inexactidão. Assim, onde se lê «logradouro do prédio urbano sito na Rua [morada] a 151-C» deve ler-se «logradouro do prédio urbano sito na Rua [morada] a 51-C»
 
 22 de Outubro de 2009. - A Directora de Departamento, Maribel Ferreira.
 

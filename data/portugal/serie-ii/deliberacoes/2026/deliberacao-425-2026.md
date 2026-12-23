@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Vitor Manuel Domingos Barrocas Paixão, Técnico Superior no Serviço de Recursos Humanos, acumulando funções como formador.
+[nome], Técnico Superior no Serviço de Recursos Humanos, acumulando funções como formador.
 
-José António Figueira Vargas, encarregado operacional exercendo funções no Serviço de Transportes, acumulando funções na empresa Marisol Real Estate.
+[nome], encarregado operacional exercendo funções no Serviço de Transportes, acumulando funções na empresa [nome].
 
-Renato Alexandre Serra Coelho, enfermeiro, exercendo funções no serviço de internamento de cardiologia, acumulando funções na Somincor - Sociedade Mineira Neves Corvo SA.
+[nome], enfermeiro, exercendo funções no serviço de internamento de cardiologia, acumulando funções na Somincor - Sociedade Mineira [nome].
 
-Sandra Cristina Pereira Lindeza Matos, enfermeira, exercendo funções no internamento obstetrícia, acumulando funções na empresa Davita, Beja Hemodialise.
+[nome], enfermeira, exercendo funções no internamento obstetrícia, acumulando funções na empresa Davita, Beja Hemodialise.
 
-Dulce Maria Pereira Caetano, enfermeira, exercendo funções no internamento obstetrícia, acumulando funções na empresa Davita, Beja Hemodialise.
+[nome], enfermeira, exercendo funções no internamento obstetrícia, acumulando funções na empresa Davita, Beja Hemodialise.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,11 +101,11 @@ validation:
 
 # Portaria n.º 740-ET/2012
 
-A Casa da Moeda e Valores Selados é uma das obras maiores do primeiro modernismo português, sendo igualmente considerada a obra-prima do arquiteto Jorge Segurado. Ocupa um quarteirão das Avenidas Novas, zona de expansão da cidade cuja concepção arquitectónica resulta da fusão entre as novas teorias funcionalistas e a continuidade do uso da linguagem formal de cunho eclético e nacionalista, adotada pelo Estado Novo como meio de afirmação e legitimação, que teve justamente o seu expoente máximo nas obras públicas de caráter monumental. Do conjunto urbano onde se insere fazem parte a antiga Estação do Arco do Cego, o Instituto Superior Técnico, o Instituto Nacional de Estatística e o edifício do então Liceu de Dona Filipa de Lencastre, do mesmo arquiteto, no bairro social do Arco do Cego, para além de prédios de habitação onde se destacam diversos imóveis de expressão modernista, de construção coeva ou posterior, resultantes da urbanização da zona nas décadas de 30 a 50 do século XX.
+A Casa da Moeda e Valores Selados é uma das obras maiores do primeiro modernismo português, sendo igualmente considerada a obra-prima do arquiteto [nome]. Ocupa um quarteirão das Avenidas Novas, zona de expansão da cidade cuja concepção arquitectónica resulta da fusão entre as novas teorias funcionalistas e a continuidade do uso da linguagem formal de cunho eclético e nacionalista, adotada pelo Estado Novo como meio de afirmação e legitimação, que teve justamente o seu expoente máximo nas obras públicas de caráter monumental. Do conjunto urbano onde se insere fazem parte a antiga Estação do Arco do Cego, o Instituto Superior Técnico, o Instituto Nacional de Estatística e o edifício do então [nome], do mesmo arquiteto, no bairro social do Arco do Cego, para além de prédios de habitação onde se destacam diversos imóveis de expressão modernista, de construção coeva ou posterior, resultantes da urbanização da zona nas décadas de 30 a 50 do século XX.
 
 Destinadas a receber os serviços administrativos e fabris da Casa da Moeda, em laboração contínua desde finais do século XIII, as novas instalações respondem à busca do racionalismo construtivo que caracteriza a evolução arquitectónica da época. O programa modernista do edifício, extremamente exigente do ponto de vista funcional, revela-se nas opções construtivas e nos materiais empregues. A singularidade do projeto revela-se desde logo no programa misto, que conjuga a monumentalidade do edifício da administração com os três corpos das oficinas, onde o paradigma racional se plasma na adequação exata entre forma e função. A acentuada horizontalidade do conjunto, reforçada por coberturas em terraço, conjuga-se com as largas superfícies parietais de fenestrações regulares, e os motivos decorativos e referências estéticas encontram-se perfeitamente submetidos ao caráter utilitário da obra.
 
-É igualmente de destacar a abordagem inovadora deste modernismo, que se afastava do Movimento Moderno internacional mais ortodoxo para se aproximar de experiências arquitectónicas menos divulgadas no nosso país, revelando também o amadurecimento do expressionismo austero de Jorge Segurado.
+É igualmente de destacar a abordagem inovadora deste modernismo, que se afastava do Movimento Moderno internacional mais ortodoxo para se aproximar de experiências arquitectónicas menos divulgadas no nosso país, revelando também o amadurecimento do expressionismo austero de [nome].
 
 Devido ao seu caráter funcional, a Casa da Moeda não tem nenhum paralelismo tipológico em Portugal, detendo igualmente valor único enquanto testemunho da complexa modernidade portuguesa durante a fase de maturação do regime fascista.
 

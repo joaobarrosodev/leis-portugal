@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,7 +127,7 @@ validation:
 
 O ICAD, I. P. - Instituto para os Comportamentos Aditivos e as Dependências, I. P. foi autorizado a proceder à repartição dos encargos decorrentes do contrato para Atribuição de Financiamento Público a Projeto que constitui o Programa de Respostas Integradas do território de Vila Real/Valpaços - Eixo da Reinserção, ao abrigo da [Portaria n.º 27/2013](https://diariodarepublica.pt/dr/detalhe/portaria/27-2013-256975), de 24 de janeiro, pelos anos de 2021 a 2025, mediante a [Portaria n.º 743/2021](https://diariodarepublica.pt/dr/detalhe/portaria/743-2021-175581299), de 9 de dezembro.
 
-Dado o processo para a publicação da referida Portaria ter sido moroso, não foi possível dar cumprimento à execução financeira no escalonamento inicialmente previsto. Deste modo, só a 28 de fevereiro de 2022 foi celebrado o contrato de atribuição de financiamento público com a entidade promotora Cáritas Diocesana de Vila Real, para o desenvolvimento do projeto designado Espaço Humanus 3G. Neste contexto, torna-se necessário proceder ao reescalonamento do encargo plurianual autorizado pela referida Portaria, de forma a adaptá-lo à execução agora prevista para o contrato.
+Dado o processo para a publicação da referida Portaria ter sido moroso, não foi possível dar cumprimento à execução financeira no escalonamento inicialmente previsto. Deste modo, só a 28 de fevereiro de 2022 foi celebrado o contrato de atribuição de financiamento público com a entidade promotora [nome] de Vila Real, para o desenvolvimento do projeto designado Espaço Humanus 3G. Neste contexto, torna-se necessário proceder ao reescalonamento do encargo plurianual autorizado pela referida Portaria, de forma a adaptá-lo à execução agora prevista para o contrato.
 
 Nos termos do n.º 9 do artigo 44.º do [Decreto-Lei n.º 17/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2024-839477381), de 29 de janeiro, a reprogramação de encargos plurianuais previamente autorizados ao abrigo do n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual, carece apenas da autorização do membro do Governo responsável pela área setorial, desde que não seja ultrapassado o prazo de execução do contrato abrangido pela autorização anterior, o valor total da despesa autorizada e o prazo de execução do contrato abrangido pela autorização anterior e que o alargamento temporal da despesa não ultrapasse um ano económico.
 

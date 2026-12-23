@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1920112:por
 title: Deliberação n.º 322/2007
 short_title: null
-summary: Progressão à categoria de assistente graduado de Maria João Delgado Modesto Hrotkó
+summary: Progressão à categoria de assistente graduado de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 322/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 20 de Dezembro de 2006, foi autorizada a Maria João Delgado Modesto Hrotkó, assistente hospitalar de imagiologia, do quadro de pessoal do Hospital José Joaquim Fernandes, Beja, a progressão para a categoria de assistente graduado, após homologação em acta da comissão de avaliação curricular de 8 de Novembro de 2006, nos termos da alínea b) do n.º 1 o artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 20 de Dezembro de 2006, foi autorizada a [nome], assistente hospitalar de imagiologia, do quadro de pessoal do Hospital José [nome], Beja, a progressão para a categoria de assistente graduado, após homologação em acta da comissão de avaliação curricular de 8 de Novembro de 2006, nos termos da alínea b) do n.º 1 o artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 30 de Janeiro de 2007. - O Presidente do Conselho de Administração, Rui Sousa Santos.

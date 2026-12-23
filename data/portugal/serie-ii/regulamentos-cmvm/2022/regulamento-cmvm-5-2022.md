@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,7 +137,7 @@ Com o presente Regulamento procede-se à primeira alteração ao [Regulamento da
 
 As principais alterações introduzidas resultam da aprovação do regime das sociedades de investimento e gestão imobiliária ("SIGI") pelo [Decreto-Lei n.º 19/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2019-118562581), de 28 de janeiro e das alterações realizadas à LBCFT, que atribuíram à CMVM a competência de supervisão preventiva do branqueamento de capitais e do financiamento do terrorismo destas entidades, qualificadas como entidades obrigadas de natureza financeira para efeitos da LBCFT.
 
-As SIGI têm como atividade principal a aquisição de direitos reais sobre imóveis, para arrendamento ou outras formas de exploração económica, a aquisição de participações em sociedades com objeto e requisitos equivalentes e a aquisição de participações em fundos de investimento imobiliário cuja política de distribuição de rendimentos seja similar. As suas ações devem obrigatoriamente ser admitidas à negociação em mercado regulamentado, ou selecionadas para a negociação num sistema de negociação multilateral, quando decorrido o prazo previsto no [Decreto-Lei n.º 19/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2019-118562581), de 28 de janeiro.
+[nome] têm como atividade principal a aquisição de direitos reais sobre imóveis, para arrendamento ou outras formas de exploração económica, a aquisição de participações em sociedades com objeto e requisitos equivalentes e a aquisição de participações em fundos de investimento imobiliário cuja política de distribuição de rendimentos seja similar. As suas ações devem obrigatoriamente ser admitidas à negociação em mercado regulamentado, ou selecionadas para a negociação num sistema de negociação multilateral, quando decorrido o prazo previsto no [Decreto-Lei n.º 19/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2019-118562581), de 28 de janeiro.
 
 Apesar de às SIGI, na qualidade de entidades financeiras nos termos da LBCFT, já se aplicar o [Regulamento da CMVM n.º 2/2020](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2020-130325827), importa clarificar as operações relativamente às quais estas entidades são obrigadas a adotar os procedimentos de identificação e diligência e de conservação no que respeita às suas contrapartes, assim como assegurar, por via da previsão de um dever de comunicação à CMVM da constituição de SIGI, que a CMVM dispõe da informação inicial necessária para efeitos de organização da supervisão preventiva de BCFT destas entidades.
 
@@ -199,7 +201,7 @@ Artigo 16.º
 
 Deveres de comunicação da constituição de SIGI
 
-1 - As SIGI comunicam à CMVM a sua constituição num prazo de 30 dias a contar da data da sua constituição.
+1 - [nome] comunicam à CMVM a sua constituição num prazo de 30 dias a contar da data da sua constituição.
 
 2 - Para efeitos da comunicação referida no número anterior, as SIGI enviam à CMVM, através do endereço eletrónico cmvm@cmvm.pt, os seguintes elementos:
 
@@ -219,7 +221,7 @@ e) Breve descrição das principais atividades projetadas pela sociedade, com a 
 
 ###### Artigo 4.º — Disposição transitória
 
-As SIGI constituídas à data da entrada em vigor do presente regulamento enviam à CMVM, no prazo de 30 dias a contar daquela data, a informação referida no n.º 2 do artigo 18.º-A do [Regulamento da CMVM n.º 2/2020](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2020-130325827).
+[nome] constituídas à data da entrada em vigor do presente regulamento enviam à CMVM, no prazo de 30 dias a contar daquela data, a informação referida no n.º 2 do artigo 18.º-A do [Regulamento da CMVM n.º [número]](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2020-130325827).
 
 ###### Artigo 5.º — Entrada em vigor
 
@@ -227,6 +229,6 @@ O presente regulamento entra em vigor no dia seguinte ao da sua publicação.
 
 27 de maio de 2022. - O Presidente do Conselho de Administração, Gabriel Bernardino. -
 
-O Vogal do Conselho de Administração, Rui Pinto.
+O Vogal do Conselho de Administração, [nome].
 
 315384017

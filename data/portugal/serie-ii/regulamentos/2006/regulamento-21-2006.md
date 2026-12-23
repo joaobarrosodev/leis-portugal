@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +93,13 @@ validation:
 
 # Regulamento n.º 21/2006
 
-Regulamento n.º 21/2006. - A utilização dos espaços comuns da Escola Superior de Enfermagem de Artur Ravara e da Escola Superior de Tecnologia da Saúde de Lisboa (ESEAR e ESTeSL), situadas na Avenida de D. João II, lote 4.69.01, Parque das Nações, 1990-096 Lisboa, passará a ser feita com base no regulamento aprovado por deliberação de 15 de Dezembro de 2005 dos conselhos directivos da Escola Superior de Enfermagem de Artur Ravara e da Escola Superior de Tecnologia da Saúde de Lisboa.
+Regulamento n.º 21/2006. - A utilização dos espaços comuns da Escola Superior de Enfermagem de [nome] e da Escola Superior de Tecnologia da Saúde de Lisboa (ESEAR e ESTeSL), situadas na Avenida de D. João II, lote 4.69.01, Parque das Nações, 1990-096 Lisboa, passará a ser feita com base no regulamento aprovado por deliberação de 15 de Dezembro de 2005 dos conselhos directivos da Escola Superior de Enfermagem de [nome] e da Escola Superior de Tecnologia da Saúde de Lisboa.
 
-Regulamento para a Utilização dos Espaços Comuns da Escola Superior de Enfermagem de Artur Ravara e da Escola Superior de Tecnologia da Saúde de Lisboa.
+Regulamento para a Utilização dos Espaços Comuns da Escola Superior de Enfermagem de [nome] e da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 Objectivo
 
-O presente Regulamento estabelece as condições de utilização dos espaços comuns da Escola Superior de Enfermagem de Artur Ravara e da Escola Superior de Tecnologia e Saúde de Lisboa (ESEAR e ESTeSL), situadas na Avenida de D. João II, lote 4.69-01, Parque das Nações, 1990-096 Lisboa. Os espaços comuns atrás referidos são compostos por um auditório com capacidade de 404 lugares sentados, átrios adjacentes (superior - 1.º, com 113 m2, e inferior - rés-do-chão, com 143 m2) e um espaço multiuso com a área de 290 m2, que poderá ser utilizado para exposições, permitindo também a sua adaptação a outros eventos.
+O presente Regulamento estabelece as condições de utilização dos espaços comuns da Escola Superior de Enfermagem de [nome] e da Escola Superior de Tecnologia e Saúde de Lisboa (ESEAR e ESTeSL), situadas na Avenida de D. João II, lote 4.69-01, Parque das Nações, 1990-096 Lisboa. Os espaços comuns atrás referidos são compostos por um auditório com capacidade de 404 lugares sentados, átrios adjacentes (superior - 1.º, com 113 m2, e inferior - rés-do-chão, com 143 m2) e um espaço multiuso com a área de 290 m2, que poderá ser utilizado para exposições, permitindo também a sua adaptação a outros eventos.
 
 Finalidade
 
@@ -105,7 +107,7 @@ Finalidade
 
 2 - Podem utilizar as instalações as seguintes entidades:
 
-a) A Escola Superior de Enfermagem de Artur Ravara e a Escola Superior de Tecnologia da Saúde de Lisboa;
+a) A Escola Superior de Enfermagem de [nome] e a Escola Superior de Tecnologia da Saúde de Lisboa;
 
 b) Organismos do Ministério da Ciência Tecnologia e Ensino Superior;
 
@@ -191,4 +193,4 @@ Revisão do Regulamento
 
 O presente Regulamento será objecto de revisão sempre que se considere necessário, tendo em atenção a avaliação dos resultados da sua aplicação.
 
-22 de Fevereiro de 2006. - A Presidente do Conselho Directivo da Escola Superior de Enfermagem de Artur Ravara, Elisa Maria Bernardo Garcia. - O Presidente do Conselho Directivo da Escola Superior de Tecnologia da Saúde de Lisboa, Manuel de Almeida Correia.
+22 de Fevereiro de 2006. - A Presidente do Conselho Directivo da Escola Superior de Enfermagem de [nome], Elisa Maria Bernardo Garcia. - O Presidente do Conselho Directivo da Escola Superior de Tecnologia da Saúde de Lisboa, Manuel de Almeida Correia.

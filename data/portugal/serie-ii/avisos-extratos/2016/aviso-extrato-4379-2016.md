@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -113,7 +115,7 @@ validation:
 
 # Aviso (extrato) n.º 4379/2016
 
-Por despacho da Diretora-geral da Autoridade Tributária e Aduaneira de 2016.03.21, nos termos do artigo 27.º da Lei n.º 2/2004, de 15 de janeiro, alterada e republicada pela Lei n.º 64/2011, de 22 de dezembro, com a última redação dada pela Lei n.º 128/2015, de 03 de setembro, conjugado com o n.º 1 do artigo 14.º do Decreto-Lei n.º 557/99, de 17 de dezembro, foi designado, em regime de substituição, por impedimento do titular, no cargo de Chefe de Divisão de Acompanhamento de Devedores Estratégicos (DADE), da Direção de Finanças de Lisboa, o inspetor tributário, nível 1, Hélder António Serra Leal, com efeitos a 1 de fevereiro de 2016.
+Por despacho da Diretora-geral da Autoridade Tributária e Aduaneira de 2016.03.21, nos termos do artigo 27.º da Lei n.º 2/2004, de 15 de janeiro, alterada e republicada pela Lei n.º 64/2011, de 22 de dezembro, com a última redação dada pela Lei n.º 128/2015, de 03 de setembro, conjugado com o n.º 1 do artigo 14.º do Decreto-Lei n.º 557/99, de 17 de dezembro, foi designado, em regime de substituição, por impedimento do titular, no cargo de Chefe de Divisão de Acompanhamento de Devedores Estratégicos (DADE), da Direção de Finanças de Lisboa, o inspetor tributário, nível 1, [nome], com efeitos a 1 de fevereiro de 2016.
 
 > Retificado pelo/a [Declaração de Retificação n.º 438/2016 - Diário da República n.º 83/2016, Série II de 2016-04-29](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/438-2016-74295227), com efeitos a partir de 2016-03-31.
 

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -231,7 +233,7 @@ a) Linha Aérea de Média Tensão - 30 Kv;
 
 2 - Protecção do Património - Imóvel em vias de classificação
 
-a) Protecção à Fábrica de Cortiça Robinson.
+a) Protecção à Fábrica de [nome].
 
 ### CAPÍTULO III — Uso do solo e concepção do espaço
 

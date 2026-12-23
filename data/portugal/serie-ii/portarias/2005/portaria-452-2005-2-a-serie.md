@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,61 +87,61 @@ validation:
 
 Portaria n.º 452/2005 (2.ª série). - Por portaria de 9 de Março de 2005 do GEN CEME, foram graduados ao posto de aspirante a oficial aluno, nos termos do artigo 69.º do EMFAR e do despacho n.º 66/CEME/01, de 14 de Março, os seguintes militares:
 
-1SAR AM 01840989, António Manuel Cardoso Osório.
+1SAR AM [número], [nome].
 
-1SAR AM 03385992, Artur Manuel Trindade Mimoso.
+1SAR AM [número], [nome].
 
-1SAR AM 05662790, Carmen Dolores Faria Santos.
+1SAR AM [número], [nome].
 
-1SAR ART 16504991, Vítor Miguel Martins de Jesus.
+1SAR ART [número], [nome].
 
-1SAR ART 14674090, José Manuel dos Santos Rosa.
+1SAR ART [número], [nome].
 
-1SAR ART 13241091, Rui António Cordeiro Rodrigues.
+1SAR ART [número], [nome].
 
-1SAR CAV 01048789, José António Reis Costa.
+1SAR CAV [número], [nome].
 
-1SAR CAV 02175991, Joaquim Manuel Teixeira Guerreiro.
+1SAR CAV [número], [nome].
 
-1SAR ENG 11414792, João Manuel Paixão Quirino.
+1SAR ENG [número], [nome].
 
-1SAR ENG 03988791, David José Valente Ramos Silva.
+1SAR ENG [número], [nome].
 
-1SAR INF 04878089, José Augusto Polido Catelas.
+1SAR INF [número], [nome].
 
-1SAR INF 02384490, Firmino António Gomes Vital.
+1SAR INF [número], [nome].
 
-1SAR MAT 15694293, Rita Maria Antunes Pereira Nobre.
+1SAR MAT [número], [nome].
 
-1SAR MAT 00913492, Ricardo José Ribeiro Fernandes.
+1SAR MAT [número], [nome].
 
-1SAR MAT 02753992, Miguel Nuno Tavares de Almeida Agostinho.
+1SAR MAT [número], [nome].
 
-1SAR MAT 17049392, Pedro José Gago de Brito.
+1SAR MAT [número], [nome].
 
-1SAR MAT 20648093, Ana Cristina Barroso Cardoso F. Véstia.
+1SAR MAT [número], [nome].
 
-1SAR MAT 00424291, Eduardo Vital da Cunha Vilarinho.
+1SAR MAT [número], [nome].
 
-1SAR MAT 04978193, Paula Cristina Gonçalves Branco Ragageles.
+1SAR MAT [número], [nome].
 
-1SAR MED 02048291, António José Rego Estopa.
+1SAR MED [número], [nome].
 
-1SAR SGE 19229792, Jorge Manuel Antunes Simões.
+1SAR SGE [número], [nome].
 
-1SAR SGE 01862291, Paulo Jorge Henriques Figueira.
+1SAR SGE [número], [nome].
 
-1SAR SGE 35434092, Bento Ragageles Paulino Dinis.
+1SAR SGE [número], [nome].
 
-1SAR TM 15566690, António Joaquim Braz Cunha.
+1SAR TM [número], [nome].
 
-1SAR TM 00050192, José António Saraiva Guimarães Carvalho.
+1SAR TM [número], [nome].
 
-1SAR TM 16575992, Jorge Manuel da Silva Ferreira.
+1SAR TM [número], [nome].
 
-1SAR TM 12986491, Paulo Jorge Martins da Silva.
+1SAR TM [número], [nome].
 
-1SAR TM 06866290, Sérgio Filipe Campos da Costa.
+1SAR TM [número], [nome].
 
 Contam a graduação no posto de aspirante a oficial aluno desde 7 de Março de 2005, sem prejuízo do regime remuneratório mais favorável.
 

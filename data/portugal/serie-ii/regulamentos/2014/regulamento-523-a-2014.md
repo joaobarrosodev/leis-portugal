@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,15 +114,15 @@ O presente Regulamento estabelece as regras de organização e funcionamento int
 
 1 - A constituição da Comissão foi estabelecida pelo n.º 3 da [Resolução do Conselho de Ministros n.º 61/2014](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/61-2014-58683416), de 23 de outubro, publicada no Diário da República, 1.ª série, n.º 212, de 3 de novembro de 2014, e integra os seguintes membros:
 
-a) Juiz conselheiro jubilado Dr. José Vítor Soreto de Barros, indicado pelo Conselho Superior da Magistratura, que preside;
+a) Juiz conselheiro jubilado Dr. [nome], indicado pelo Conselho Superior da Magistratura, que preside;
 
 b) O chefe do Gabinete do Secretário de Estado Adjunto e do Orçamento, licenciado Vítor Jaime Pereira Alves, designado por despacho da Ministra de Estado e das Finanças;
 
-c) Secretário-geral do Ministério da Educação e Ciência, mestre António Raúl da Costa Tôrres Capaz Coelho, representante do Ministério da Educação e Ciência, designado por despacho do Ministro da Educação e Ciência, que substitui o presidente nas suas faltas e impedimentos;
+c) Secretário-geral do Ministério da Educação e Ciência, mestre [nome], representante do Ministério da Educação e Ciência, designado por despacho do Ministro da Educação e Ciência, que substitui o presidente nas suas faltas e impedimentos;
 
-d) Mestre Álvaro Almeida dos Santos e licenciado Manuel Figueira Castilho Esperança, personalidades independentes que representam os interesses dos lesados, designadas por despacho do Ministro da Educação e Ciência.
+d) Mestre [nome] e licenciado [nome], personalidades independentes que representam os interesses dos lesados, designadas por despacho do Ministro da Educação e Ciência.
 
-2 - O secretariado da Comissão é assegurado pela licenciada Isabel Navarro Mascarenhas, técnica superior do mapa de pessoal da Secretaria-Geral do Ministério da Educação e Ciência.
+2 - O secretariado da Comissão é assegurado pela licenciada [nome], técnica superior do mapa de pessoal da Secretaria-Geral do Ministério da Educação e Ciência.
 
 ###### Artigo 3.º — Natureza e lei aplicável
 
@@ -180,7 +182,7 @@ e) Outras despesas que o docente tenha eventualmente suportado relacionadas e po
 
 4 - Os requerimentos podem ser apresentados das seguintes formas:
 
-Remetidos por correio eletrónico para o endereço comissao.acompanhamento@sec-geral.mec.pt, acompanhados de cópias digitalizadas dos documentos comprovativos das despesas;
+Remetidos por correio eletrónico para o endereço [número], acompanhados de cópias digitalizadas dos documentos comprovativos das despesas;
 
 Submetidos através do site da Secretaria-Geral do Ministério da Educação e Ciência, com o endereço www.sec-geral.mec.pt, no espaço dedicado à «Comissão de Acompanhamento»;
 

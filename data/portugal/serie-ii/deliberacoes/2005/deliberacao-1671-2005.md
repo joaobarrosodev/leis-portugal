@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Regulamento do Prémio Professor Doutor Daniel Serrão
 
 ###### Artigo 1.º — Instituição do Prémio
 
-O Prémio Professor Doutor Daniel Serrão (Prémio) é instituído pela Fundação Engenheiro António de Almeida (Fundação) em homenagem ao ilustre professor da Faculdade de Medicina da Universidade do Porto (FMUP).
+O Prémio Professor Doutor Daniel Serrão (Prémio) é instituído pela Fundação Engenheiro [nome] (Fundação) em homenagem ao ilustre professor da Faculdade de Medicina da Universidade do Porto (FMUP).
 
 ###### Artigo 2.º — Critério para atribuição do Prémio
 

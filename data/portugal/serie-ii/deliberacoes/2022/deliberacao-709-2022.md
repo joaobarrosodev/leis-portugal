@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:184888878:por
 title: Deliberação n.º 709/2022
 short_title: null
-summary: Designação da licenciada Mónica Maria Carrasco Clavijo, em comissão de serviço pelo período de três anos, renovável,
-  no cargo de coordenadora de núcleo de Veículos, Condutores e Fiscalização e Contraordenações de Castelo Branco
+summary: Designação da licenciada [nome], em comissão de serviço pelo período de três anos, renovável, no cargo de coordenadora
+  de núcleo de Veículos, Condutores e Fiscalização e Contraordenações de Castelo Branco
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Pelo [Aviso n.º 17986/2021](https://diariodarepublica.pt/dr/detalhe/aviso/17986-2021-171731040), de 22 de setembro, publicado na 2.ª série do Diário da República e divulgado na Bolsa de Emprego Público com o código de oferta OE202109/0510, foi aberto procedimento concursal para preenchimento do cargo de direção intermédia do 3.º grau: Coordenador/a de Núcleo de Veículos, Condutores e Fiscalização e Contraordenações de Castelo Branco da Direção Regional de Mobilidade e dos Transportes do Centro do Instituto da Mobilidade e dos Transportes, I. P.
 
-Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro e republicado em anexo à [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, na sua versão atual, o Conselho Diretivo do IMT, I. P. designa a licenciada Mónica Maria Carrasco Clavijo, em comissão de serviço pelo período de três anos, renovável, no cargo de Coordenador/a de Núcleo de Veículos, Condutores e Fiscalização e Contraordenações de Castelo Branco da Direção Regional de Mobilidade e dos Transportes do Centro do Instituto da Mobilidade e dos Transportes, I. P., com os seguintes fundamentos:
+Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro e republicado em anexo à [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, na sua versão atual, o Conselho Diretivo do IMT, I. P. designa a licenciada [nome], em comissão de serviço pelo período de três anos, renovável, no cargo de Coordenador/a de Núcleo de Veículos, Condutores e Fiscalização e Contraordenações de Castelo Branco da Direção Regional de Mobilidade e dos Transportes do Centro do Instituto da Mobilidade e dos Transportes, I. P., com os seguintes fundamentos:
 
 Detém os requisitos legais para o exercício de cargos dirigentes; a designada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotada da necessária competência e aptidão para o exercício do cargo, conforme resulta do respetivo resumo curricular, anexo à presente deliberação, podendo exercer a opção prevista no n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro.
 
@@ -111,69 +113,7 @@ A presente designação, que tem cabimento no orçamento de funcionamento do IMT
 
 Nota curricular
 
-I - Dados pessoais
-
-Nome: Mónica Maria Carrasco Clavijo
-
-Data de nascimento: [data]
-
-II - Formação Académica
-
-Licenciatura em Tradução e Assessoria de Direção, na Escola Superior de Educação de Castelo Branco.
-
-III - Formação Profissional
-
-1995 - Certificado do Curso de Windows, [60 horas];
-
-Certificado do Curso de Winword, [35 horas];
-
-Certificado do Curso de Access, [40 horas];
-
-1996 - Certificado do Curso de PowerPoint 4.0, [35 horas];
-
-Certificado do Curso de Winptoject, [40 horas];
-
-2003 - Certificado do Curso de Excel, [24 horas];
-
-Certificado do Curso de Formação Profissional "Regime Jurídico da Função Pública", [30 horas];
-
-2004 - Workshop HIV/SIDA "Comportamentos de Risco - Infeções na Família e Sociedade";
-
-2005 - Workshop sobre Ética, integrado no Projeto INTERREG IIIA - SAUDEE/SP4 P36;
-
-Curso de Formação Profissional "SINUS - Cartão de Utente", [30 horas];
-
-2008 - Ação de Formação "Sistema de Informação do Condutor e Emissão de Títulos de Condução - SICC" (16.ª edição) do Instituto da Mobilidade e dos Transportes Terrestres, I. P., [17,5 horas];
-
-2009 - Participação na sessão de informação sobre "A Reforma da Administração Pública", do Instituto Nacional de Administração, I. P. [7 horas];
-
-2010 - Declaração de Formação de Sistema de Cobrança Direta de Taxas, do Instituto da Mobilidade e dos Transportes Terrestres, I. P., [14 horas];
-
-Ação de Formação Interna sobre o tema "Correio Eletrónico e interligação Word/Excel para Impressão de Documentos em Série" do Instituto da Mobilidade e dos Transportes Terrestres, I. P., [2,5 horas];
-
-2011 - Certificado de Formação Profissional do Curso "Atendimento - IMTT" do Instituto Nacional de Administração, I. P., [21 horas];
-
-2014 - Certificado de Formação Profissional do Curso nível A2-B1 do "Curso de Inglês Contactos Profissionais", do Instituto da Mobilidade e Transportes, I. P., [42 horas];
-
-2015 - Certificado de Formação Profissional do "Código do Procedimento Administrativo", do Significado, Consultoria, Formação e Informática, Lda., [21 horas].
-
-2020 - Certificado de Formação na modalidade de e-learning, do curso "RGPD: Violação de Dados Pessoais", [4 horas];
-
-Certificado de Formação na modalidade de e-learning, do curso "RGPD: Privacidade e Proteção de Dados", [12 horas].
-
-IV - Experiência profissional:
-
-1994 - Incorporada no Batalhão de Informação e Segurança Militar na classe de sargentos do Exército Português.
-
-2002 - Ingresso na Função Pública, através de concurso externo para a categoria de Assistente Administrativo do Ministério da Saúde, colocada no Centro de Saúde de Vila Velha de Ródão.
-
-2003/04 - Responsável pelo gabinete de informática do Centro de Saúde de Idanha-a-Nova.
-
-2005 - Nomeada Assistente Administrativa Principal, da Sub-Região de Saúde de Castelo Branco.
-
-2006 - Nomeada Assistente Administrativa Principal, para o exercício de funções na Delegação Distrital de Viação de Castelo Branco.
-
-2008 - Nomeada definitivamente na categoria de Assistente Administrativa Especialista, da Delegação Distrital de Viação de Castelo Branco.
+[…]
 
 01/04/2015 - consolidada, no Instituto da Mobilidade e dos Transportes, I. P. na carreira de Técnica Superior no IMT de Castelo Branco, por Mobilidade interna intercarreiras dentro do mesmo organismo.
 

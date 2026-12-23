@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 810/2008
 
-Foi requerida ao Instituto da Água, I. P., por Aníbal Pereira da Silva Azinheira, na qualidade de proprietário, a delimitação do domínio público hídrico na confrontação com dois prédios situados em Algerifeira e Medros, Quinta de São Gião, freguesia de Famalicão, concelho de Nazaré. Foi identificado um processo de delimitação iniciado em 1961 em nome dos herdeiros de Adriano Lopes Gomes, relativo a uma vasta área destacada da denominada «Quinta de São Gião», que correu termos na Comissão do Domínio Público Marítimo sob o n.º 2185/61 e que abrange os terrenos objecto da agora requerida delimitação.
+Foi requerida ao Instituto da Água, I. P., por [nome], na qualidade de proprietário, a delimitação do domínio público hídrico na confrontação com dois prédios situados em Algerifeira e Medros, Quinta de São Gião, freguesia de Famalicão, concelho de Nazaré. Foi identificado um processo de delimitação iniciado em 1961 em nome dos herdeiros de [nome], relativo a uma vasta área destacada da denominada «Quinta de São Gião», que correu termos na Comissão do Domínio Público Marítimo sob o n.º 2185/61 e que abrange os terrenos objecto da agora requerida delimitação.
 
 Aquela Comissão proferiu pareceres relativamente a esse processo (pareceres n.os 2830 e 3449), tendo sido depois nomeada a respectiva comissão de delimitação por Portaria de 24 de Agosto de 1961 e homologado o respectivo auto (datado de 7 de Setembro de 1966) pelo Conselho de Ministros, em 28 de Julho de 1967, cuja publicação no então Diário do Governo não foi no entanto possível identificar.
 

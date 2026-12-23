@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,16 +94,16 @@ validation:
 
 Brasão, Bandeira e Selo
 
-Artur Paulo Ricardo Primo, presidente da Junta de Freguesia da União de Freguesias de Vale Flor, Carvalhal e Pai Penela, do município de Meda:
+[nome], presidente da Junta de Freguesia da União de Freguesias de Vale Flor, [nome], do município de Meda:
 
-Torna pública a ordenação heráldica do brasão, bandeira e selo da União das Freguesias de Vale Flor, Carvalhal e Pai Penela, do Município de Meda, tendo em conta o parecer emitido em 10 de abril de 2014, pela Comissão de Heráldica da Associação dos Arqueólogos Portugueses, e que foi estabelecido, nos termos da alínea p), do n.º 1 do artigo 9.º do [Decreto-Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2013-513620) de setembro, sob proposta desta Junta de Freguesia, em sessão da Assembleia de Freguesia de 28 de junho de 2014
+Torna pública a ordenação heráldica do brasão, bandeira e selo da União das Freguesias de Vale Flor, [nome], do Município de Meda, tendo em conta o parecer emitido em 10 de abril de 2014, pela Comissão de Heráldica da Associação dos Arqueólogos Portugueses, e que foi estabelecido, nos termos da alínea p), do n.º 1 do artigo 9.º do [Decreto-Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2013-513620) de setembro, sob proposta desta Junta de Freguesia, em sessão da Assembleia de Freguesia de 28 de junho de 2014
 
-Brasão: escudo de ouro, rosa heráldica de vermelho, botoada de ouro e apontada de verde, dentro de uma capela de ramos de carvalho verde, landados de vermelho; movente da ponta penhasco de negro realçado de prata. Coroa mural de três torres. Listel de prata com legenda em letras a negro maiúsculas "UNIÃO DAS FREGUESIAS DE VALE FLOR, CARVALHAL E PAI PENELA"...
+Brasão: escudo de ouro, rosa heráldica de vermelho, botoada de ouro e apontada de verde, dentro de uma capela de ramos de carvalho verde, landados de vermelho; movente da ponta penhasco de negro realçado de prata. Coroa mural de três torres. Listel de prata com legenda em letras a negro maiúsculas "UNIÃO DAS FREGUESIAS DE VALE FLOR, [nome]"...
 
 Bandeira: de verde. Cordão e borlas de ouro e verde. Haste e lança de ouro.
 
-Selo: nos termos do artigo 18 da [Lei n.º 53/91](https://diariodarepublica.pt/dr/detalhe/lei/53-1991-681597), com legenda "União das Freguesias de Vale Flor, Carvalhal e Pai Penela".
+Selo: nos termos do artigo 18 da [Lei n.º 53/91](https://diariodarepublica.pt/dr/detalhe/lei/53-1991-681597), com legenda "União das Freguesias de Vale Flor, [nome]".
 
-14 de dezembro 2014. - O Presidente, Artur Paulo Ricardo Primo.
+14 de dezembro 2014. - O Presidente, [nome].
 
 308302551

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Centro de Investigação Interdisciplinar Egas Moniz (CiiEM)
 
 Introdução
 
-O Centro de Investigação Interdisciplinar Egas Moniz (CiiEM), constitui um polo estratégico de desenvolvimento científico e formação avançada da Egas Moniz - Cooperativa de Ensino Superior CRL, e das unidades de ensino de que é entidade instituidora, Instituto Universitário Egas Moniz (IUEM) e Escola Superior de Saúde Egas Moniz (ESSEM), com vista ao reconhecimento nacional e internacional e à participação em redes nacionais e Internacionais de excelência.
+O Centro de Investigação Interdisciplinar Egas Moniz (CiiEM), constitui um polo estratégico de desenvolvimento científico e formação avançada da Egas Moniz - Cooperativa de Ensino Superior CRL, e das unidades de ensino de que é entidade instituidora, Instituto Universitário Egas Moniz (IUEM) e Escola Superior de Saúde [nome] (ESSEM), com vista ao reconhecimento nacional e internacional e à participação em redes nacionais e Internacionais de excelência.
 
 O CiiEM, centra a sua atividade em áreas prioritárias para a Egas Moniz, tendo em conta os Objetivos de Desenvolvimento Sustentável (ODS) e as orientações Nacionais e Internacionais.
 
@@ -209,7 +211,7 @@ e) Contribuem para a transmissão do conhecimento e motivação de alunos, entre
 
 8 - Os membros inseridos na dinâmica de investigação são abrangidos pelo Regulamento Código de Ética e de Conduta e pelo Regulamento da Propriedade Intelectual da Egas Moniz.
 
-9 - As Áreas Temáticas de investigação devem promover a captação de financiamento externo nacional e internacional, demonstrar produtividade científica (incluindo publicações científicas em revistas internacionais de referência) e contribuir para a formação a nível pré e pós-graduado, desde que enquadrado com o projeto educativo do Instituto Universitário Egas Moniz (IUEM) e da Escola Superior de Saúde Egas Moniz (ESSEM), e após autorização da entidade instituidora, Egas Moniz - Cooperativa de Ensino Superior (EM).
+9 - As Áreas Temáticas de investigação devem promover a captação de financiamento externo nacional e internacional, demonstrar produtividade científica (incluindo publicações científicas em revistas internacionais de referência) e contribuir para a formação a nível pré e pós-graduado, desde que enquadrado com o projeto educativo do Instituto Universitário Egas Moniz (IUEM) e da Escola Superior de Saúde [nome] (ESSEM), e após autorização da entidade instituidora, Egas Moniz - Cooperativa de Ensino Superior (EM).
 
 ###### Artigo 5.º — Scientific Head
 

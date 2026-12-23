@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 96, de 19 de Maio de 2009, a declaração de rectificação n.º 1294/2009 ao despacho n.º 9975/2009, rectifica-se que no anexo, na epígrafe do artigo 2.º, onde se lê «Cálculo do valor da caução para clientes em MAT, AT, MT e Boletim do Trabalho e Emprego» deve ler-se «Cálculo do valor da caução para clientes em MAT, AT, MT e BTE».
 
-1 de Junho de 2009. - O Conselho de Administração: Vítor Santos - Maria Margarida de Lucena Corrêa de Aguiar - José Braz.
+1 de Junho de 2009. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 201874465

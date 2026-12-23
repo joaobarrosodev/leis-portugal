@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,17 +113,17 @@ Delegação de competências
 
 1.1 - Consideram as seguintes pessoas com condições para movimentar a conta bancária do “Fundo de Compensação do Serviço Universal de Comunicações Eletrónicas”:
 
-João Pedro de Aleluia Gomes Sequeira - Diretor-Geral da Direção Geral de Gestão de Pessoas e de Recursos Financeiros;
+[nome] - Diretor-Geral da Direção Geral de Gestão de Pessoas e de Recursos Financeiros;
 
-Rui Miguel Lopes Ferreira - Diretor-Geral Adjunto da Direção Geral de Gestão Pessoas e de Recursos Financeiros;
+[nome] - Diretor-Geral Adjunto da Direção Geral de Gestão Pessoas e de Recursos Financeiros;
 
-Patrícia Margarida de Oliveira Monteiro - Coordenadora da equipa de contabilidade da Direção Geral de Gestão de Pessoas e de Recursos Financeiros;
+[nome] - Coordenadora da equipa de contabilidade da Direção Geral de Gestão de Pessoas e de Recursos Financeiros;
 
-Patrícia Maria Rodrigues Piedade - Técnico superior da Direção Geral de Gestão de Pessoas e de Recursos Financeiros;
+[nome] - Técnico superior da Direção Geral de Gestão de Pessoas e de Recursos Financeiros;
 
-Sara Vidal Brejo da Fonseca - Coordenadora da equipa de fundos e faturação da Direção Geral de Gestão de Pessoas e de Recursos Financeiros;
+[nome] - Coordenadora da equipa de fundos e faturação da Direção Geral de Gestão de Pessoas e de Recursos Financeiros;
 
-Miguel Carlos Santos Almeida Carvalho Anjos - Técnico superior da Direção Geral de Gestão de Pessoas e de Recursos Financeiros.
+[nome] - Técnico superior da Direção Geral de Gestão de Pessoas e de Recursos Financeiros.
 
 1.2 - Os movimentos devem sempre ser assinados por duas destas pessoas.
 

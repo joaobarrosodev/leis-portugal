@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,13 +164,13 @@ e) Lista completa de documentos apresentados.
 
 11 - O júri do concurso tem a seguinte constituição:
 
-Presidente - Mestre Cristolinda Maria Santos Almeida Costa, professora-adjunta da Escola Superior de Educação da Universidade do Algarve.
+Presidente - Mestre [nome], professora-adjunta da Escola Superior de Educação da Universidade do Algarve.
 
 Vogais efectivos:
 
-1.º Mestre Luciano José Dourado Veia, professor-adjunto da Escola Superior de Educação da Universidade do Algarve.
+1.º Mestre [nome], professor-adjunto da Escola Superior de Educação da Universidade do Algarve.
 
-2.º Mestre Anabela Morais Campos Cavaco, professora-adjunta da Escola Superior de Educação da Universidade do Algarve.
+2.º Mestre [nome], professora-adjunta da Escola Superior de Educação da Universidade do Algarve.
 
 O presidente do júri será substituído nas suas faltas e impedimentos pelo 1.º vogal efectivo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -268,4 +270,4 @@ Modelização do Sector Energético e dos Impactos Ambientais ... 2
 
 (nota *) Os alunos podem optar pela frequência das disciplinas de Complementos de Microeconomia, Complementos de Macroeconomia e Complementos e Econometria do mestrado em Economia, que dão acesso ao programa de doutoramento em Economia."
 
-2 de Abril de 2001. - A Coordenadora do Departamento de Assuntos Académicos, M.ª Lourdes Afonso.
+2 de Abril de 2001. - A Coordenadora do Departamento de Assuntos Académicos, M.ª [nome].

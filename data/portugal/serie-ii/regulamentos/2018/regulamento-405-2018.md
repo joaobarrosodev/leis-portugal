@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ d) Pessoa ou Entidade que, de forma injustificada, não tenha cumprido os horár
 
 ###### Artigo 4.º — Inscrição
 
-1 - A participação no evento implica o preenchimento e assinatura da ficha de inscrição e do pagamento de uma taxa (Anexo I) devendo os interessados em participar efetuar a entrega da respetiva ficha de inscrição, por correio, e-mail ou pessoalmente na sede da União das Freguesias de Faro (Sé e São Pedro), localizada na Rua Reitor Teixeira Guedes, n.º 2 | 8004-026 Faro| Telefone: 289889760 | E-mail: geral@uf-faro.pt até ao dia ... de ...
+1 - A participação no evento implica o preenchimento e assinatura da ficha de inscrição e do pagamento de uma taxa (Anexo I) devendo os interessados em participar efetuar a entrega da respetiva ficha de inscrição, por correio, e-mail ou pessoalmente na sede da União das Freguesias de Faro (Sé e São Pedro), localizada na Rua Reitor Teixeira Guedes, n.º 2 | 8004-026 Faro| Telefone: [número] | E-mail: geral@uf-faro.pt até ao dia ... de ...
 
 2 - A Organização cede aos feirantes uma área aproximada de 9 x 3 e com acesso a electricidade, aos artesãos uma área aproximada de 2 x 1 com acesso a electricidade, aos participantes uma área ou um stand com uma área aproximada de 3x3 com acesso a electricidade e iluminação e às tasquinhas uma área de aproximadamente 9 x 3 para que estas possam colocar um contentor cozinha, com acesso a eletricidade, água e esgotos.
 

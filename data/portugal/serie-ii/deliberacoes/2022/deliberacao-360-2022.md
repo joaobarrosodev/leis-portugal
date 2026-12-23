@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ Professora Maria de Lurdes Reis Rodrigues, Reitora;
 
 Professora Sofia de Sousa Vale, Vice-Reitora para a área da Gestão Financeira;
 
-Doutora Maria Luísa Ferreira Araújo, Administradora;
+Doutora [nome], Administradora;
 
-Dr.ª Célia Maria Fialho Ramalho, funcionária não docente;
+Dr.ª [nome], funcionária não docente;
 
-Inês Quaresma Caldeira como representante dos estudantes.
+[nome] como representante dos estudantes.
 
 14 de março de 2022. - O Presidente do Conselho de Curadores, José António de Melo Pinto Ribeiro.
 

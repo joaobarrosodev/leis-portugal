@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -292,7 +294,7 @@ e) Pertença a um agregado familiar cujo rendimento per capita seja igual ou inf
 
 f) Não possuir dívida para com o Município de Arruda dos Vinhos, bem como qualquer elemento do agregado familiar que conste no processo de candidatura à data da mesma.
 
-2 - Podem ainda ser beneficiários do apoio económico previsto neste regulamento os migrantes residentes no Municípios de Arruda dos Vinhos há pelo menos 12 meses, detentores de título de residência válido e que reúnam as condições gerais definidas nas alíneas b), c), d) e f) do número anterior.
+2 - Podem ainda ser beneficiários do apoio económico previsto neste regulamento os migrantes residentes no [morada] de Arruda dos Vinhos há pelo menos 12 meses, detentores de título de residência válido e que reúnam as condições gerais definidas nas alíneas b), c), d) e f) do número anterior.
 
 ###### Artigo 4.º — Candidatura
 

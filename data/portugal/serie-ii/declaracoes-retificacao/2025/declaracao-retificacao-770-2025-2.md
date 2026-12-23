@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Onde se lê:
 
-«Designação, em regime de substituição, do licenciado Carlos Alberto Pimentel Roque, no cargo de coordenador do Núcleo de Condutores e Contraordenações da Direção Regional de Mobilidade e Transportes do Centro do Instituto da Mobilidade e dos Transportes, I. P.»
+«Designação, em regime de substituição, do licenciado [nome], no cargo de coordenador do Núcleo de Condutores e Contraordenações da Direção Regional de Mobilidade e Transportes do Centro do Instituto da Mobilidade e dos Transportes, I. P.»
 
 deve ler-se:
 
-«Designação em comissão de serviço pelo período de três anos do licenciado Carlos Alberto Pimentel Roque no cargo de Coordenador do Núcleo de Condutores e Contraordenações da Direção Regional de Mobilidade e Transportes do Centro do Instituto da Mobilidade e dos Transportes, I. P.»
+«Designação em comissão de serviço pelo período de três anos do licenciado [nome] no cargo de Coordenador do Núcleo de Condutores e Contraordenações da Direção Regional de Mobilidade e Transportes do Centro do Instituto da Mobilidade e dos Transportes, I. P.»
 
 31 de julho de 2025. - O Conselho Diretivo: João Jesus Caetano, presidente - Maria da Luz António, vogal - Pedro Miguel Silva, vogal.
 

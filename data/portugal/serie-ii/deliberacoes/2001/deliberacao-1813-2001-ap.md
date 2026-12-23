@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 1813/2001 - AP. - Por deliberação do conselho de administração de 19 de Setembro de 2001:
 
-Raquel Carlos Rodrigues Quelhas Lima, assistente de psiquiatria - nomeada, precedendo concurso, assistente de psiquiatria da infância e da adolescência, escalão 2, índice 135, do quadro de pessoal médico deste hospital, ficando exonerada da situação anterior, com efeitos à data da assinatura do termo de aceitação da nomeação.
+[nome], assistente de psiquiatria - nomeada, precedendo concurso, assistente de psiquiatria da infância e da adolescência, escalão 2, índice 135, do quadro de pessoal médico deste hospital, ficando exonerada da situação anterior, com efeitos à data da assinatura do termo de aceitação da nomeação.
 
-Otília Maria Pereira Queirós, assistente eventual - nomeada, precedendo concurso, assistente de psiquiatria da infância e da adolescência, escalão 1, índice 120, do quadro de pessoal médico deste hospital, ficando exonerada da situação anterior, com efeitos à data da assinatura do termo de posse.
+[nome], assistente eventual - nomeada, precedendo concurso, assistente de psiquiatria da infância e da adolescência, escalão 1, índice 120, do quadro de pessoal médico deste hospital, ficando exonerada da situação anterior, com efeitos à data da assinatura do termo de posse.
 
-Florbela Adelaide de Oliveira Pereira Barreira, enfermeira graduada - nomeada, precedendo concurso, especialista de saúde mental e psiquiátrica, escalão 1, índice 153, do quadro de pessoal deste hospital, ficando exonerada da situação anterior, com efeitos à data da assinatura do termo de aceitação de nomeação.
+[nome], enfermeira graduada - nomeada, precedendo concurso, especialista de saúde mental e psiquiátrica, escalão 1, índice 153, do quadro de pessoal deste hospital, ficando exonerada da situação anterior, com efeitos à data da assinatura do termo de aceitação de nomeação.
 
-Lídia dos Anjos Pinto Queirós Pereira - nomeada, precedendo concurso, chefe de secção, escalão 1, índice 330, do quadro de pessoal deste hospital, ficando exonerada da situação anterior, com efeitos à data da assinatura do termo de aceitação de nomeação.
+[nome] - nomeada, precedendo concurso, chefe de secção, escalão 1, índice 330, do quadro de pessoal deste hospital, ficando exonerada da situação anterior, com efeitos à data da assinatura do termo de aceitação de nomeação.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

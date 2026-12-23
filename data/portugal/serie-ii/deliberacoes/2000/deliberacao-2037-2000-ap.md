@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,24 +96,24 @@ Deliberação n.º 2037/2000 - AP. - Por deliberação do conselho de administra
 
 Celebrados contratos administrativos de provimento, ao abrigo do disposto no n.º 2 do artigo 14.º e n.º 1 dos artigos 15.º e 16.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, artigo 66.º, nos seus n.os 15 a 22, do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, por conveniência de serviço, com início de funções a 19 de Julho de 2000, pelo período de um ano, considerando-se tácita e sucessivamente renovável por períodos de idêntica duração, se não for oportunamente denunciado, aos enfermeiros abaixo mencionados:
 
-Ana Cristina Martins de Seixas Fernandes.
+[nome].
 
-Maria do Rosário Rodrigues Baptista.
+[nome].
 
-Sónia Cristina Aparício Pinto Pereira.
+[nome].
 
-João Manuel Ribeiro Baptista.
+[nome].
 
-Cília Maria Rodrigues da Silva.
+[nome].
 
-Anabela de Jesus Ferreira Lopes.
+[nome].
 
-Sandra Maria Antunes da Costa Rodrigues.
+[nome].
 
-Maria Odete Ricardo Rodrigues.
+[nome].
 
-Eduardo Filipe de Almeida Esteves.
+[nome].
 
-Sónia Maria Antunes Ferreira.
+[nome].
 
 2 de Novembro de 2000. - O Chefe da Repartição de Pessoal, António Martins da Silva.

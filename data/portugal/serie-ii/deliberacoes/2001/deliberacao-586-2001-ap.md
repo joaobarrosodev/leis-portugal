@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,83 +86,83 @@ validation:
 
 Deliberação n.º 586/2001 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 1 de Fevereiro de 2001, autorizada a prorrogação por mais um ano do regime de horário acrescido, aos seguintes enfermeiros, a partir de 1 de Fevereiro de 2001:
 
-Alcina de Jesus Sobral Carreira.
+[nome].
 
-Alvarina Augusta Vasconcelos Pinto.
+[nome].
 
-Ana Maria Barrigas Roque.
+[nome].
 
-Ana Maria Breia Lima.
+[nome].
 
-Beatriz Maria Lopes Sacramento Oliveira.
+[nome].
 
-Clementina Odete Costa Ramos Macedo.
+[nome].
 
-Gracinda Freitas Paiva Clemente Peixoto.
+[nome].
 
-Irene Carolina Magalhães Antunes.
+[nome].
 
-Irene Remédios Costa Vieira Lopes Silva.
+[nome].
 
-Jacinta Fátima Morais Pereira.
+[nome].
 
-Maria Angelina Rebelo Soares Neves.
+[nome].
 
-Maria Antónia Silva Pinheiro.
+[nome].
 
-Maria Augusta Meireles Machado Ribeiro.
+[nome].
 
-Maria Aurora Amorim Silva Bastos.
+[nome].
 
-Maria Celeste Conceição Marinho.
+[nome].
 
-Maria Clara Pinho Barros Lopes.
+[nome].
 
-Maria Conceição Marques Fernandes.
+[nome].
 
-Maria Conceiçãp Vidal Tavares Silva Martins.
+[nome].
 
-Maria Eugénia Ferreira Silva Leite.
+[nome].
 
-Maria Fernanda Conceição Ribeiro.
+[nome].
 
-Maria Gorete Ribeiro Magalhães Caetano.
+[nome].
 
-Maria Helena Gomes.
+[nome].
 
-Maria Isabel Silva Mendes Oliveira Sousa.
+[nome].
 
-Maria Lurdes Oliveira Marques.
+[nome].
 
-Maria Manuela Alves Borges.
+[nome].
 
-Maria Margarida Domingues Monteiro Bettencourt.
+[nome].
 
-Maria Severina Rodrigues Lopes Correia.
+[nome].
 
-Palmira Maria Rodrigues Miranda.
+[nome].
 
-Paula Maria Dias Gomes Silva Tavares.
+[nome].
 
-Rosa Jesus Martins Tavares.
+[nome].
 
-Rosa Maria Magalhães Cardoso Sousa.
+[nome].
 
-Senhorinha Helena Freitas Fernandes Garcia Augusto.
+[nome].
 
-Susana Maria Marques Fernandes.
+[nome].
 
-Teresa Conceição Veiga Fernandes.
+[nome].
 
-Teresa Jesus Cardoso Morais.
+[nome].
 
-Teresa Maria Frazão Pinto Hespanhol.
+[nome].
 
-Teresa Maria Soares Pereira Almeida.
+[nome].
 
-Umbelina Rodrigues Silva.
+[nome].
 
-Rosa Maria Carcalho Frasés Castro.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

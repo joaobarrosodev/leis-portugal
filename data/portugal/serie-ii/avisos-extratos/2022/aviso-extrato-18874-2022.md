@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,6 +113,6 @@ Licenciatura na área da Psicologia, com inscrição em vigor na Ordem dos Psic�
 
 5 - Nos termos do n.º 1 do artigo 11.º da Portaria, o procedimento concursal é publicitado: Na 2.ª série do Diário da República (por extrato); Na bolsa de emprego público (BEP), acessível em www.bep.gov.pt (integral); No site da Junta de Freguesia de Vila do Conde em (https://www.jf-viladoconde.pt).
 
-14 de setembro de 2022. - O Presidente da Junta de Freguesia de Vila do Conde, Enf. Isaac Filipe Serrão Braga.
+14 de setembro de 2022. - O Presidente da Junta de Freguesia de Vila do Conde, Enf. [nome].
 
 315717932

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ a) A Iniciativa funciona na dependência direta do Reitor, como um projeto de in
 
 b) A iniciativa rege-se por regulamento aprovado pelo Reitor, em anexo;
 
-c) O Coordenador da Iniciativa é o Doutor António Gomes Martins, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+c) O Coordenador da Iniciativa é o Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-d) A composição inicial da Comissão de Coordenação Científica e de Gestão (CCCG), que deverá promover no espaço de 3 meses a eleição da CCCG, é a seguinte: Aníbal Traça de Almeida; António Barreto Tadeu; António Gomes Martins (coordenador); Carlos Henggeler Antunes; Fausto Seixas Freire; João Paulo Cardielos; Luís Cândido Dias; Manuel Gameiro da Silva.
+d) A composição inicial da Comissão de Coordenação Científica e de Gestão (CCCG), que deverá promover no espaço de 3 meses a eleição da CCCG, é a seguinte: [nome]; [nome]; [nome] (coordenador); [nome]; [nome]; [nome]; [nome]; [nome].
 
 e) A Iniciativa é financeiramente autossustentada, através de iniciativas e projetos por si promovidos, bem como através de proveitos da atividade de formação que enquadra.
 

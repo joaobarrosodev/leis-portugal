@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 185/2010
 
-Alberto Tavares Morais Soares, director deste Agrupamento Vertical de Escolas de Marco de Canaveses, no uso das competências delegadas no despacho n.º 10 969/2008, publicado no Diário da República, 2.ª série, n.º 74, de 15 de Abril de 2008, e de acordo com a alínea e) do n.º 4 do artigo 20.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, pede-se esta rectificação por ter saído com inexactidão no despacho n.º 412/2010 no Diário da República, 2.ª série, n.º 4, de 7 de Janeiro de 2010, na designação como coordenadores de escola e de estabelecimento os seguintes professores.
+[nome], director deste Agrupamento Vertical de Escolas de Marco de Canaveses, no uso das competências delegadas no despacho n.º 10 969/2008, publicado no Diário da República, 2.ª série, n.º 74, de 15 de Abril de 2008, e de acordo com a alínea e) do n.º 4 do artigo 20.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, pede-se esta rectificação por ter saído com inexactidão no despacho n.º 412/2010 no Diário da República, 2.ª série, n.º 4, de 7 de Janeiro de 2010, na designação como coordenadores de escola e de estabelecimento os seguintes professores.
 
 Assim, onde se lê:
 

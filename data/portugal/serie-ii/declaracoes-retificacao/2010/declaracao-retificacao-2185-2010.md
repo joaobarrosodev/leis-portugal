@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ Declaração de rectificação n.º 2185/2010
 
 Por ter sido publicado com inexactidão o despacho n.º 15247/2010 no Diário da República, 2.ª série, n.º 195, de 7 de Outubro de 2010, rectifica-se que onde se lê:
 
-«Por despacho do Presidente do Conselho de Administração do Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E., de 14 de Setembro de 2010, foi, na sequência de concurso interno de acesso limitado, autorizada a celebração de contrato de trabalho em funções públicas, por tempo indeterminado, com Isabel Maria Beleza Ferraz Torres, como, da Carreira Técnica de Diagnóstico e Terapêutica, 35 horas semanais.»
+«Por despacho do Presidente do Conselho de Administração do Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E., de 14 de Setembro de 2010, foi, na sequência de concurso interno de acesso limitado, autorizada a celebração de contrato de trabalho em funções públicas, por tempo indeterminado, com [nome], como, da Carreira Técnica de Diagnóstico e Terapêutica, 35 horas semanais.»
 
 deve ler-se:
 
-«Por despacho do presidente do conselho de administração do Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E., de 14 de Setembro de 2010, foi, na sequência de concurso interno de acesso limitado, autorizada a celebração de contrato de trabalho em funções públicas, por tempo indeterminado, com Isabel Maria Beleza Ferraz Torres, como assistente graduada sénior (chefe de serviço Hospitalar) de endocrinologia, da carreira médica hospitalar, 35 horas semanais.»
+«Por despacho do presidente do conselho de administração do Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E., de 14 de Setembro de 2010, foi, na sequência de concurso interno de acesso limitado, autorizada a celebração de contrato de trabalho em funções públicas, por tempo indeterminado, com [nome], como assistente graduada sénior (chefe de serviço Hospitalar) de endocrinologia, da carreira médica hospitalar, 35 horas semanais.»
 
 7 de Outubro de 2010. - O Presidente do Conselho de Administração, José Maria Laranja Pontes.
 

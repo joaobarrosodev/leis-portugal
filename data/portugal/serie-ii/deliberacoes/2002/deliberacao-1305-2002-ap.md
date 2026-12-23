@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1305/2002 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 8 de Maio de 2002:
 
-Gracinda Sousa Antunes Nunes, Maria dos Anjos Mendes Aguilar, Maria Francelina Machado Chaves Nunes, Maria Luísa de Oliveira Bandola, Palmira Amália Almeida Serrano Pimpista da Silva, Suzete Abrantes Valente e Teresa Amélia do Carmo Carvalho, enfermeiras-chefes, do quadro do Hospital de D. Estefânia - autorizada a prorrogação do regime de trabalho de horário acrescido, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 1 de Junho de 2002.
+[nome], [nome], [nome], [nome], [nome], [nome], enfermeiras-chefes, do quadro do Hospital de D. Estefânia - autorizada a prorrogação do regime de trabalho de horário acrescido, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 1 de Junho de 2002.
 
 15 de Maio de 2002. - Pelo Conselho de Administração, o Presidente, Luís Nunes.

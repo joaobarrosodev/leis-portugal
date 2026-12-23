@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1245062:por
 title: Declaração de Rectificação n.º 1012/2011
 short_title: null
-summary: Declaração de rectificação do despacho (extracto) n.º 19096/2010, relativo a Luís Miguel Durão
+summary: Declaração de rectificação do despacho (extracto) n.º 19096/2010, relativo a [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

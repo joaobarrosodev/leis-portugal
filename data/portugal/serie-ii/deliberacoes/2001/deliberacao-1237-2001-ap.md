@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,25 +86,25 @@ validation:
 
 Deliberação n.º 1237/2001 - AP. - Por deliberações do conselho de administração de 24 de Maio de 2001, são nomeadas assistentes administrativas principais:
 
-Amélia Maria Carmezim Rodrigo Patusco - 1.º escalão.
+[nome] - 1.º escalão.
 
-Ana Paula Teixeira Reis Oliveira - 4.º escalão.
+[nome] - 4.º escalão.
 
-Maria Elisabete Silva Ribeiro - 1.º escalão.
+[nome] - 1.º escalão.
 
-Maria Laura Guedes Pereira Reis Cardoso - 4.º escalão.
+[nome] - 4.º escalão.
 
-Maria Luísa Silva Correia Ferreira Ascenção - 4.º escalão.
+[nome] - 4.º escalão.
 
-Maria Rosa Magalhães Pereira - 4.º escalão.
+[nome] - 4.º escalão.
 
-Maria Sofia Lima Moreira dos Santos - 1.º escalão.
+[nome] - 1.º escalão.
 
-Mercedes Santos Teixeira Coutinho - 1.º escalão.
+[nome] - 1.º escalão.
 
-Sónia Chaves Martins - 1.º escalão.
+[nome] - 1.º escalão.
 
-Susana Maria Amorim Pereira - 1.º escalão.
+[nome] - 1.º escalão.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

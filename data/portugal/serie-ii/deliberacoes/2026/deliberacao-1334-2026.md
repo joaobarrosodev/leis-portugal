@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,75 +98,75 @@ Nos termos do artigo 10.º do [Decreto-Lei n.º 42/2026](https://diariodarepubli
 
 Decorrente, do mesmo artigo, mantiveram-se em exercício de funções nos cargos de direção intermédia de 2.º grau, os trabalhadores infra identificados, que agora cessam funções, com efeitos a 14 de outubro de 2026:
 
-Mário Nuno Mano Maciel, no cargo de Coordenador de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego de Barcelos;
+[nome], no cargo de Coordenador de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego de Barcelos;
 
-Sofia Trindade Fernandes Lucena, no cargo de Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego de Lamego;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego de Lamego;
 
-Diana Teresa Araújo Fonseca, no cargo de Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego da Maia;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego da Maia;
 
-Daniel Augusto Moreira Machado, no cargo de Coordenador de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego de Matosinhos;
+[nome], no cargo de Coordenador de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego de Matosinhos;
 
-Ana Paula Andrade Ferreira, no cargo de Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego do Médio Ave;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego do Médio Ave;
 
-Maria de Fátima Teixeira Martins, no cargo de Coordenadora de Núcleo o Núcleo de Promoção e Acompanhamento, do Centro de Emprego do Médio Ave;
+[nome], no cargo de Coordenadora de Núcleo o Núcleo de Promoção e Acompanhamento, do Centro de Emprego do Médio Ave;
 
-César Paulo Oliveira Ferreira, no cargo de Coordenador de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego de Penafiel;
+[nome], no cargo de Coordenador de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego de Penafiel;
 
-Paula Alexandra Martins dos Santos de Macedo Teixeira, no cargo de Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego da Póvoa de Varzim;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego da Póvoa de Varzim;
 
-Adriana de Castro Araújo, no cargo de Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego de Santo Tirso;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego de Santo Tirso;
 
-Maria Cristina Ferreira Sanches, no cargo de Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego do Tâmega e Sousa;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego do Tâmega e Sousa;
 
-Maria de Lurdes Lopes Pinheiro, no cargo de Coordenadora de Núcleo do Núcleo de Promoção e Acompanhamento, do Centro de Emprego do Tâmega e Sousa;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Promoção e Acompanhamento, do Centro de Emprego do Tâmega e Sousa;
 
-Carlos Fernando Sousa Torres, no cargo de Coordenador de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego de Valongo;
+[nome], no cargo de Coordenador de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego de Valongo;
 
-Maria do Céu Pereira Castro, no cargo de Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego de Vila Nova de Famalicão;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego de Vila Nova de Famalicão;
 
-Maria Nazaré Bonifácio Rodrigues Paquete, no cargo de Coordenadora de Núcleo do Núcleo de Gestão Administrativa e Financeira, do Centro de Emprego e Formação Profissional do Alto Tâmega;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Gestão Administrativa e Financeira, do Centro de Emprego e Formação Profissional do Alto Tâmega;
 
-Artur Manuel Fonseca Salgado, no cargo de Coordenador de Núcleo do Núcleo de Promoção e Acompanhamento, do Centro de Emprego e Formação Profissional do Alto Tâmega;
+[nome], no cargo de Coordenador de Núcleo do Núcleo de Promoção e Acompanhamento, do Centro de Emprego e Formação Profissional do Alto Tâmega;
 
-Paula Maria de Araújo Monteiro, no cargo de Coordenadora de Núcleo do Núcleo de Gestão Administrativa e Financeira, do Centro de Emprego e Formação Profissional de Braga;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Gestão Administrativa e Financeira, do Centro de Emprego e Formação Profissional de Braga;
 
-Jorge Manuel Amorim Carrilho, no cargo de Coordenador de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego e Formação Profissional de Braga;
+[nome], no cargo de Coordenador de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego e Formação Profissional de Braga;
 
-Domingos Anunciação Araújo, no cargo de Coordenador de Núcleo do Núcleo de Gestão da Qualificação, do Centro de Emprego e Formação Profissional de Braga;
+[nome], no cargo de Coordenador de Núcleo do Núcleo de Gestão da Qualificação, do Centro de Emprego e Formação Profissional de Braga;
 
-Natália Maria Rodrigues Igrejas Constâncio, no cargo de Coordenadora de Núcleo do Núcleo de Gestão Administrativa e Financeira, do Centro de Emprego e Formação Profissional de Bragança;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Gestão Administrativa e Financeira, do Centro de Emprego e Formação Profissional de Bragança;
 
-Isabel Teresa Ferreira Pereira, no cargo de Coordenadora de Núcleo do Núcleo de Gestão Administrativa e Financeira, do Centro de Emprego e Formação Profissional de Entre Douro e Vouga;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Gestão Administrativa e Financeira, do Centro de Emprego e Formação Profissional de Entre Douro e Vouga;
 
-Rosa Branca Gomes da Costa Pinto, no cargo de Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego e Formação Profissional de Entre Douro e Vouga;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego e Formação Profissional de Entre Douro e Vouga;
 
-Josué da Costa Vieira, no cargo de Coordenador de Núcleo do Núcleo de Gestão Administrativa e Financeira, do Centro de Emprego e Formação Profissional do Porto;
+[nome], no cargo de Coordenador de Núcleo do Núcleo de Gestão Administrativa e Financeira, do Centro de Emprego e Formação Profissional do Porto;
 
-Sandra Fátima Fonseca Simão, no cargo de Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego e Formação Profissional do Porto;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Gestão do Mercado de Emprego, do Centro de Emprego e Formação Profissional do Porto;
 
-Marta Isabel Venâncio de Almeida, no cargo de Coordenadora de Núcleo do Núcleo de Gestão da Qualificação, do Centro de Emprego e Formação Profissional do Porto;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Gestão da Qualificação, do Centro de Emprego e Formação Profissional do Porto;
 
-Rui Carlos de Almeida Pinto, no cargo de Coordenador de Núcleo do Núcleo de Promoção e Acompanhamento, do Centro de Emprego e Formação Profissional do Porto;
+[nome], no cargo de Coordenador de Núcleo do Núcleo de Promoção e Acompanhamento, do Centro de Emprego e Formação Profissional do Porto;
 
-Carla Alexandra Beirão Neiva, no cargo de Coordenadora de Núcleo do Núcleo de Gestão Administrativa e Financeira, do Centro de Emprego e Formação Profissional de Viana do Castelo;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Gestão Administrativa e Financeira, do Centro de Emprego e Formação Profissional de Viana do Castelo;
 
-Ana Berta Fornelos Sá Sotomaior, no cargo de Coordenadora de Núcleo do Núcleo do Mercado de Emprego, do Centro de Emprego e Formação Profissional de Viana do Castelo;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo do Mercado de Emprego, do Centro de Emprego e Formação Profissional de Viana do Castelo;
 
-Cláudia Alexandra Peixoto Miranda, no cargo de Coordenadora de Núcleo do Núcleo de Gestão da Qualificação, do Centro de Emprego e Formação Profissional de Viana do Castelo;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Gestão da Qualificação, do Centro de Emprego e Formação Profissional de Viana do Castelo;
 
-João Pedro Lopes Fernandes, no cargo de Coordenador de Núcleo do Núcleo de Gestão Administrativa e Financeira, do Centro de Emprego e Formação Profissional de Vila Nova de Gaia;
+[nome], no cargo de Coordenador de Núcleo do Núcleo de Gestão Administrativa e Financeira, do Centro de Emprego e Formação Profissional de Vila Nova de Gaia;
 
-Matilde Cristina Ferreira Santos, no cargo de Coordenadora de Núcleo do Núcleo do Mercado de Emprego, do Centro de Emprego e Formação Profissional de Vila Nova de Gaia;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo do Mercado de Emprego, do Centro de Emprego e Formação Profissional de Vila Nova de Gaia;
 
-Daniela Sofia da Costa Seabra, no cargo de Coordenadora de Núcleo do Núcleo de Gestão da Qualificação, do Centro de Emprego e Formação Profissional de Vila Nova de Gaia;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Gestão da Qualificação, do Centro de Emprego e Formação Profissional de Vila Nova de Gaia;
 
-António José Eiro Ferreira Leandro, no cargo de Coordenador de Núcleo do Núcleo de Gestão Administrativa e Financeira, do Centro de Emprego e Formação Profissional de Vila Real;
+[nome], no cargo de Coordenador de Núcleo do Núcleo de Gestão Administrativa e Financeira, do Centro de Emprego e Formação Profissional de Vila Real;
 
-Hermínia da Graça Alves Lousada, no cargo de Coordenadora de Núcleo do Núcleo de Promoção e Acompanhamento, do Centro de Emprego e Formação Profissional de Vila Real;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Promoção e Acompanhamento, do Centro de Emprego e Formação Profissional de Vila Real;
 
-Sheila Pereira de Oliveira Pereira, no cargo de Coordenadora de Núcleo do Núcleo de Promoção e Acompanhamento, do Centro de Emprego e Formação Profissional de Valença;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Promoção e Acompanhamento, do Centro de Emprego e Formação Profissional de Valença;
 
-Elsa Cristina Malheiro Martins, no cargo de Coordenadora de Núcleo do Núcleo de Promoção e Acompanhamento, do Centro de Emprego e Formação Profissional de Arcos de Valdevez.
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Promoção e Acompanhamento, do Centro de Emprego e Formação Profissional de Arcos de Valdevez.
 
 2026-11-18. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

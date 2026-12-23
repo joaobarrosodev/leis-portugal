@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Retificação ao [Aviso n.º 17063/2022](https://diariodarepublica.pt/dr/detalhe/aviso/17063-2022-200525250), publicado no Diário da República, 2.ª série, n.º 169, de 1 de setembro de 2022
 
-Por ter saído com inexatidão o [Aviso n.º 17063/2022](https://diariodarepublica.pt/dr/detalhe/aviso/17063-2022-200525250), publicado no Diário da República, 2.ª série, n.º 169, de 1 de setembro de 2022, referente à conclusão do período experimental de vínculo na carreira/categoria de assistente técnico de vários trabalhadores, retifica-se que onde se lê «André Matias Evaldt de Barros Costa» deve ler-se «André Matias Evaldt de Barros».
+Por ter saído com inexatidão o [Aviso n.º 17063/2022](https://diariodarepublica.pt/dr/detalhe/aviso/17063-2022-200525250), publicado no Diário da República, 2.ª série, n.º 169, de 1 de setembro de 2022, referente à conclusão do período experimental de vínculo na carreira/categoria de assistente técnico de vários trabalhadores, retifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 1 de setembro de 2022. - O Presidente, João Carlos Barreiros dos Santos.
 

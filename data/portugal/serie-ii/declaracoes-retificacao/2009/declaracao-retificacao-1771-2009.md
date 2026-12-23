@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,8 +89,8 @@ validation:
 
 # Declaração de rectificação n.º 1771/2009
 
-Por existir incorrecção no [Despacho n.º 11974/2009](https://diariodarepublica.pt/dr/detalhe/despacho/11974-2009-2389099), de 10 de Março, publicado no Diário da República, 2.ª Série, n.º 96, de 19 de Maio de 2009, rectifica-se que, onde se lê, na alínea a) do n.º 1 "No 2.º Comandante, Tenente-Coronel TPAA 047950-A, Joaquim Antunes Pereira, até ao montante de (euro) 50.000", deve ler-se "No Comandante do Grupo de Apoio, Tenente-Coronel TPAA 047950-A, Joaquim Antunes Pereira, até ao montante de (euro) 50.000".
+Por existir incorrecção no [Despacho n.º 11974/2009](https://diariodarepublica.pt/dr/detalhe/despacho/11974-2009-2389099), de 10 de Março, publicado no Diário da República, 2.ª Série, n.º 96, de 19 de Maio de 2009, rectifica-se que, onde se lê, na alínea a) do n.º 1 "No 2.º Comandante, Tenente-Coronel TPAA [número], [nome], até ao montante de (euro) 50.000", deve ler-se "No Comandante do Grupo de Apoio, Tenente-Coronel TPAA [número], [nome], até ao montante de (euro) 50.000".
 
-5 de Junho de 2009. - O Comandante, Joaquim Manuel Nunes Borrego, COR/PILAV.
+5 de Junho de 2009. - O Comandante, [nome], COR/PILAV.
 
 202072566

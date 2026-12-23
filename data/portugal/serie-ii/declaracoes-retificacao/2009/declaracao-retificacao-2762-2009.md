@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 2762/2009
 
-Por ter saído com inexactidão o despacho n.º 23077/2009, publicado no Diário da República, 2.ª série, n.º 203, de 20 de Outubro de 2009, rectifica-se que onde se lê «aviso n.º 13000-H/2009» deve ler-se «aviso n.º 13000-J/2009» e na lista unitária de ordenação final do procedimento concursal comum - assistente técnico - onde se lê «Vera Lúcia Correia Gonçalves» deve ler-se «Vera Lúcia Gonçalves Costa».
+Por ter saído com inexactidão o despacho n.º 23077/2009, publicado no Diário da República, 2.ª série, n.º 203, de 20 de Outubro de 2009, rectifica-se que onde se lê «aviso n.º 13000-H/2009» deve ler-se «aviso n.º 13000-J/2009» e na lista unitária de ordenação final do procedimento concursal comum - assistente técnico - onde se lê «[nome]» deve ler-se «[nome]».
 
 23 de Outubro de 2009.- A Directora, Ana Cristina Tiago Martins.
 

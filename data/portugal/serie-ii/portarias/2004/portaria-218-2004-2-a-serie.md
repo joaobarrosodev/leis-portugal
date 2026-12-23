@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 218/2004 (2.ª série)
 
-Portaria n.º 218/2004 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por antiguidade ao posto de capitão-de-fragata, em conformidade com o previsto na alínea b) do artigo 216.º do EMFAR, os capitães-tenentes da classe de Marinha, 23580, João Carlos Agostinho Velez (adido ao quadro), 24080, João Paulo Maria Freire Cardoso (adido ao quadro), e 21280, Nuno Miguel Teixeira Esteves (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 31 de Janeiro de 2004, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao novo posto imediato do 304272, capitão-de-fragata da classe de marinha José Carlos do Vale, ficando colocados no 1.º escalão do novo posto.
+Portaria n.º 218/2004 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por antiguidade ao posto de capitão-de-fragata, em conformidade com o previsto na alínea b) do artigo 216.º do EMFAR, os capitães-tenentes da classe de Marinha, [número], [nome] (adido ao quadro), [número], [nome] (adido ao quadro), e [número], [nome] (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 31 de Janeiro de 2004, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao novo posto imediato do [número], capitão-de-fragata da classe de marinha [nome], ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 20881, capitão-de-fragata da classe de marinha Aníbal Júlio Maurício Soares Ribeiro.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], capitão-de-fragata da classe de marinha [nome].
 
 4 de Fevereiro de 2004. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

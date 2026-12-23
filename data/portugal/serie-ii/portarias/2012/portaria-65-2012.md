@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Manda o Chefe do Estado-Maior do Exército que os oficiais abaixo discriminados,
 
 Nos termos da alínea c) do n.º 1 do Artigo 152.º do EMFAR, conjugado com o n.º 5 do Artigo 3.º do Decreto-Lei n.º 166/05 de 23 de setembro, devendo ser considerados nesta situação na data que cada um se indica:
 
-COR INF 01832183 Fernando José Vicente Freire, 1 de novembro de 2011.
+COR INF [número] [nome], 1 de novembro de 2011.
 
-MAJ SGE 03831075 Victor Manuel Antunes Bastos, 2 de novembro de 2011.
+MAJ SGE [número] [nome], 2 de novembro de 2011.
 
-COR MED 09891181 Luís Manuel Lopes Gusmão, 30 de novembro de 2011.
+COR MED [número] [nome], 30 de novembro de 2011.
 
-5 de dezembro de 2011. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Diretor de Administração de Recursos Humanos, Henrique Augusto Fernandes de Melo Gomes, major-general.
+5 de dezembro de 2011. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Diretor de Administração de Recursos Humanos, [nome], major-general.
 
 205775085

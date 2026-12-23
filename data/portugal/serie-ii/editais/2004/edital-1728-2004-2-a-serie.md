@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -176,4 +178,4 @@ Nome, filiação, naturalidade, residência, bilhete de identidade;
 
 Anexos - certidão comprovativa da titularidade do curso com que se candidata com indicação da classificação final, plano de estudos com indicação da carga horária semanal e regime de frequência (semestral ou anual), programas efectivamente leccionados em todas as disciplinas (detalhados) e currículos profissional e académico.
 
-3 de Setembro 2004. - O Presidente, João Pedro de Barros.
+3 de Setembro 2004. - O Presidente, [nome].

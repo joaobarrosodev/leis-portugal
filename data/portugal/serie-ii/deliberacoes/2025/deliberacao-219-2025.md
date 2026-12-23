@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,13 +112,13 @@ Encontrando-se já através do Despacho n.º 1135/2025, de 24/01/2025, da Secret
 
 Assim, nos termos do n.º 6 do artigo 4.º do Despacho n.º 13266/2023, do Ministro da Saúde, de 29 de dezembro, retificado pela [Declaração de Retificação n.º 30/2024](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/30-2024-837096653), de 18 de janeiro, o Conselho Diretivo delibera designar:
 
-Dr.ª Isaura Pinto Vieira, em representação da ACSS;
+Dr.ª [nome], em representação da ACSS;
 
-Dr.ª Celina Costa Leite, em representação da SPMS;
+Dr.ª [nome], em representação da SPMS;
 
-Prof. Doutor João Nuno Marques da Costa, em representação da Ordem dos Médicos;
+Prof. [nome], em representação da Ordem dos Médicos;
 
-Prof.ª Doutora Isabel Vitória Figueiredo, em representação da Ordem dos Farmacêuticos.
+Prof.ª [nome], em representação da Ordem dos Farmacêuticos.
 
 A presente deliberação entra em vigor no dia seguinte ao da sua publicação.
 

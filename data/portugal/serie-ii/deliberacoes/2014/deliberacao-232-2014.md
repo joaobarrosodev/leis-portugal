@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1407497:por
 title: Deliberação n.º 232/2014
 short_title: null
-summary: Mobilidade interna na categoria - Claudino Jorge Felgueiras Miranda
+summary: Mobilidade interna na categoria - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Por deliberação do conselho diretivo do Instituto Nacional de Medicina Legal e Ciências Forenses, I. P., proferida em sessão de 4 de outubro de 2013:
 
-Claudino Jorge Felgueiras Miranda, assistente operacional do mapa de pessoal do Instituto da Segurança Social, I. P. - autorizada a mobilidade interna na categoria para o Instituto Nacional de Medicina Legal e Ciências Forenses, I. P., nos termos do disposto na alínea b) do n.º 8 do artigo 61.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, na redação dada pelas Leis n.os [55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de dezembro, e [66/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), de 31 de dezembro, pelo prazo máximo de 18 meses, a partir de 1 de dezembro de 2013, mantendo a posição e o nível remuneratório detidos no lugar de origem, por força do disposto na alínea d) do n.º 2 do artigo 35.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente operacional do mapa de pessoal do Instituto da Segurança Social, I. P. - autorizada a mobilidade interna na categoria para o Instituto Nacional de Medicina Legal e Ciências Forenses, I. P., nos termos do disposto na alínea b) do n.º 8 do artigo 61.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, na redação dada pelas Leis n.os [55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de dezembro, e [66/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513), de 31 de dezembro, pelo prazo máximo de 18 meses, a partir de 1 de dezembro de 2013, mantendo a posição e o nível remuneratório detidos no lugar de origem, por força do disposto na alínea d) do n.º 2 do artigo 35.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 8 de janeiro de 2014. - O Diretor do Departamento de Administração Geral, Carlos Dias.
 

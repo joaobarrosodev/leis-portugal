@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Para os devidos efeitos, torna-se público que, por ter sido publicado com inexa
 
 Onde se lê:
 
-"Claudia Sofia Carvalhal Alves, contrato de trabalho em funções públicas por tempo indeterminado"
+"[nome], contrato de trabalho em funções públicas por tempo indeterminado"
 
 deve ler-se:
 
-"Cláudia Sofia Carvalhal Alves, mobilidade interna entre órgãos".
+"[nome], mobilidade interna entre órgãos".
 
 30 de julho de 2024. - A Vereadora do Pelouro de Administração, Finanças e Modernização Administrativa, Sónia Azevedo, Dr.ª
 

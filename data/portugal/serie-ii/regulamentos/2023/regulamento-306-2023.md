@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Maria de Lurdes Carvalho Gomes da Silva Queirós, Presidente da Junta de Fregues
 
 Durante este período poderão os interessados consultar o mencionado projeto de alteração de regulamento nos 3 Polos da Junta de Freguesia, durante o horário, das 9h00 às 12h00 e das 14h00 às 16h00, o qual ficará igualmente disponível na página eletrónica da junta de freguesia (www.perafita-lavra-santacruzbispo.pt).
 
-Os interessados, no decurso desse prazo, poderão dirigir por escrito as suas sugestões ou observações, que entendam por conveniente, as quais deverão ser dirigidas à Senhora Presidente da Junta de Freguesia, para Largo da Igreja, Apartado 2001, 4451-901 Matosinhos, ou para presidencia@perafita-lavra-santacruzbispo.pt. - A Presidente de Junta, Maria de Lurdes Carvalho Gomes da Silva Queirós.
+Os interessados, no decurso desse prazo, poderão dirigir por escrito as suas sugestões ou observações, que entendam por conveniente, as quais deverão ser dirigidas à Senhora Presidente da Junta de Freguesia, para Largo da Igreja, Apartado 2001, 4451-901 Matosinhos, ou para [número]. - A Presidente de Junta, Maria de Lurdes Carvalho Gomes da Silva Queirós.
 
 Regulamento de Taxas e Licenças da União das Freguesias de Perafita, Lavra e Santa Cruz do Bispo
 

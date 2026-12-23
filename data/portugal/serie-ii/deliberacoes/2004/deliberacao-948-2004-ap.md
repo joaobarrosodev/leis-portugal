@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 948/2004 - AP. - Por deliberação de 29 de Março de 2004 do conselho de administração do Hospital do Conde do Bracial:
 
-Teresa Maria Ribeiro da Silva, enfermeira graduada - autorizado o regime de horário acrescido com início a 1 de Abril e até 31 de Dezembro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada - autorizado o regime de horário acrescido com início a 1 de Abril e até 31 de Dezembro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 21 de Abril de 2004. - O Vogal do Conselho de Administração, Varandas de Sousa.

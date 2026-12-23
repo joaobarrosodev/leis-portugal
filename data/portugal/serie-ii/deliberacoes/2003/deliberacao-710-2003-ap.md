@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 710/2003 - AP. - Por deliberação do conselho de administração deste Hospital de 20 de Março de 2003:
 
-Maria da Conceição Lopes Neto Abrantes - nomeada provisoriamente por urgente conveniência de serviço, com efeitos a 1 de Abril de 2003, precedendo concurso, para a categoria de técnico profissional de 2.ª classe da carreira de secretário de serviços de saúde e recepcionista do quadro de pessoal do Hospital de Sousa Martins - Guarda, nos termos dos n.os 1 e 2 dos artigos 6.º e 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, a que corresponde o escalão 1, índice 192.
+[nome] - nomeada provisoriamente por urgente conveniência de serviço, com efeitos a 1 de Abril de 2003, precedendo concurso, para a categoria de técnico profissional de 2.ª classe da carreira de secretário de serviços de saúde e recepcionista do quadro de pessoal do Hospital de Sousa Martins - Guarda, nos termos dos n.os 1 e 2 dos artigos 6.º e 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, a que corresponde o escalão 1, índice 192.
 
 20 de Maio de 2003. - A Presidente do Conselho de Administração, Isabel Maria Raposo Garção Pires.

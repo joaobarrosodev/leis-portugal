@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1785259:por
 title: Declaração n.º 238/2011
 short_title: null
-summary: Torna público que José Alberto Cardoso Marques e Maria Joaquina Rodrigues Sobral de Matos cessaram, por renúncia,
-  as funções de presidente e de vogal do conselho de administração da SPMS, E. P. E., com efeitos reportados a 11 de Agosto
-  de 2011
+summary: Torna público que [nome] cessaram, por renúncia, as funções de presidente e de vogal do conselho de administração
+  da SPMS, E. P. E., com efeitos reportados a 11 de Agosto de 2011
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +102,7 @@ validation:
 
 # Declaração n.º 238/2011
 
-Para os devidos efeitos, torna-se público que, de harmonia com as disposições conjugadas do artigo 13.º, n.º 1 dos Estatutos da SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E., constante do anexo ao [Decreto-Lei n.º 19/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2010-611341), de 22 de Março, do artigo 27.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de Março, e do artigo 404.º, n.º 2 do Código das Sociedades Comerciais, os licenciados José Alberto Cardoso Marques e Maria Joaquina Rodrigues Sobral de Matos cessaram, por renúncia, as funções que vinham exercendo, respectivamente, no cargo de presidente e de vogal do conselho de administração da SPMS, E. P. E., com efeitos reportados a 11 de Agosto de 2011, data em que ocorreu a nomeação dos novos titulares do conselho de administração da referida entidade pública empresarial, através da [Resolução do Conselho de Ministros n.º 15/2011](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/15-2011-278894), publicada no Diário da República, 2.ª série, n.º 162, de 24 de Agosto de 2011.
+Para os devidos efeitos, torna-se público que, de harmonia com as disposições conjugadas do artigo 13.º, n.º 1 dos Estatutos da SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E., constante do anexo ao [Decreto-Lei n.º 19/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2010-611341), de 22 de Março, do artigo 27.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de Março, e do artigo 404.º, n.º 2 do Código das Sociedades Comerciais, os licenciados [nome] cessaram, por renúncia, as funções que vinham exercendo, respectivamente, no cargo de presidente e de vogal do conselho de administração da SPMS, E. P. E., com efeitos reportados a 11 de Agosto de 2011, data em que ocorreu a nomeação dos novos titulares do conselho de administração da referida entidade pública empresarial, através da [Resolução do Conselho de Ministros n.º 15/2011](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/15-2011-278894), publicada no Diário da República, 2.ª série, n.º 162, de 24 de Agosto de 2011.
 
 25 de Agosto de 2011. - A Secretária-Geral-Adjunta, em substituição do Secretário-Geral, Sandra Cavaca.
 

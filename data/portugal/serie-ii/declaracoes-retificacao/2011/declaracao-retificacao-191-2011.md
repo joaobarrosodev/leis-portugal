@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 191/2011
 
-Nos termos da lei se rectifica a declaração de rectificação n.º 28/2011, publicada no Diário da República, 2.ª série, n.º 4, de 6 de Janeiro de 2011, referente ao procedimento concursal para constituir relação jurídica de emprego público por tempo indeterminado, assim, no n.º 23, no nome do júri, onde se lê «Maria Teresa Gomes Figueiredo Gomes Figueiredo» deve ler-se «Maria Teresa Gomes Figueiredo Gomes».
+Nos termos da lei se rectifica a declaração de rectificação n.º 28/2011, publicada no Diário da República, 2.ª série, n.º 4, de 6 de Janeiro de 2011, referente ao procedimento concursal para constituir relação jurídica de emprego público por tempo indeterminado, assim, no n.º 23, no nome do júri, onde se lê «[nome]» deve ler-se «[nome]».
 
 17 de Janeiro de 2011. - O Presidente, José Júlio Garcia Leão.
 

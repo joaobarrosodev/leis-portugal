@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -341,13 +343,13 @@ Mafra, 28 de dezembro de 2015.
 
 Pelo Empregador Público:
 
-António Manuel Ramalho Pereira, Presidente da Junta de Freguesia de Mafra.
+[nome], Presidente da Junta de Freguesia de Mafra.
 
 Pela Associação Sindical:
 
-Alexandra Margarida Cardoso Rebeca Vital, na qualidade de Membro da Direção Nacional e Mandatária do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatária do STAL.
 
-João Carlos Quintino Samina Coelho, na qualidade de Membro da Direção Nacional e Mandatário do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário do STAL.
 
 Depositado em 13 de janeiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 36/2016, a fls. 8 do Livro n.º 2.
 

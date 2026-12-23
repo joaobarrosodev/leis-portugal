@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 215/2003 - AP
 
-Deliberação n.º 215/2003 - AP. - Considerando que o licenciado Fernando Manuel Salgado solicitou em 20 de Setembro de 2002 a cessação de funções como director do Internato Complementar de Clínica Geral da Sub-Região de Lisboa das Unidades B e C, conforme documento junto, o conselho de administração da Região de Saúde de Lisboa e Vale do Tejo deliberou aceitar o referido pedido, com efeitos a partir da data da presente deliberação.
+Deliberação n.º 215/2003 - AP. - Considerando que o licenciado [nome] solicitou em 20 de Setembro de 2002 a cessação de funções como director do Internato Complementar de Clínica Geral da Sub-Região de Lisboa das Unidades B e C, conforme documento junto, o conselho de administração da Região de Saúde de Lisboa e Vale do Tejo deliberou aceitar o referido pedido, com efeitos a partir da data da presente deliberação.
 
 19 de Dezembro de 2002. - Pelo Conselho de Administração, a Presidente, Ana Maria Borja Santos.

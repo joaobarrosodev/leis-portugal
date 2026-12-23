@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 57/2004 (2.ª série)
 
-Portaria n.º 57/2004 (2.ª série). - Considerando que o licenciado Vasco do Carmo Rodrigues, técnico superior de 1.ª classe do quadro de pessoal do Ministério dos Negócios Estrangeiros, iniciou o desempenho de funções como chefe de divisão em 31 de Dezembro de 1990, as quais cessaram em 1 de Março de 1994;
+Portaria n.º 57/2004 (2.ª série). - Considerando que o licenciado [nome], técnico superior de 1.ª classe do quadro de pessoal do Ministério dos Negócios Estrangeiros, iniciou o desempenho de funções como chefe de divisão em 31 de Dezembro de 1990, as quais cessaram em 1 de Março de 1994;
 
 Considerando que iniciou novas funções dirigentes em 1 de Março de 1994 e que, mantendo-se no seu exercício, requereu a criação do lugar de assessor principal;
 

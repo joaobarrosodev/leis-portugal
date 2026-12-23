@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 4/2013
 
-O Antigo Convento Beneditino de Nossa Senhora da Purificação foi fundado no final do século XVI pelo Abade Fernão Mergulhão, recebendo os privilégios da Congregação Beneditina de S. Martinho de Tibães em 1597, por bula papal. Extinta a comunidade conventual no ano de 1812, a igreja passou para a posse da paróquia, tornando-se matriz em 1863, e o restante edificado e cerca foram adquiridos por Rodrigues Sarmento.
+O Antigo Convento Beneditino de Nossa Senhora da Purificação foi fundado no final do século XVI pelo [nome], recebendo os privilégios da Congregação [nome] em 1597, por bula papal. Extinta a comunidade conventual no ano de 1812, a igreja passou para a posse da paróquia, tornando-se matriz em 1863, e o restante edificado e cerca foram adquiridos por [nome].
 
 Na igreja, de estrutura maneirista, destaca-se o erudito portal principal, de duplas colunas jónicas e frontão semicircular, e a varanda-mirante na fachada principal, apoiada em volumosos modilhões de volutas. O interior mantém elevada integridade e autenticidade, apresentando muitos elementos barrocos, sobretudo ao nível do programa decorativo, com altares de estilo nacional e rococó e revestimentos azulejares do tipo tapete. Conserva o coro-alto e o coro-baixo gradeados, edificados originalmente para uso exclusivo das freiras.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ Logo, o júri encarregado de analisar as candidaturas decidiu propor ao plenári
 
 8 - Assim, em conclusão, a Alta Autoridade para a Comunicação Social, confrontada com a obrigação de indicar, nos termos do disposto no n.º 2 do artigo 47.º da Lei da Televisão, [Lei n.º 31-A/98](https://diariodarepublica.pt/dr/detalhe/lei/31-a-1998-601991), de 14 de Julho, a entidade que promova, no que respeita ao ano 2002, a auditoria que avalia a correspondência entre a prestação das missões de serviço público por parte da RTP e o respectivo custo, delibera, seguindo a proposta do júri, indicar a PricewatherhouseCoopers.
 
-Esta deliberação foi aprovada por unanimidade com votos de Sebastião Lima Rego, Maria de Lurdes Monteiro (relatores), Armando Torres Paulo (presidente), José Garibaldi (vice-presidente), João Amaral, Joel Frederico da Silveira e Carlos Veiga Pereira.
+Esta deliberação foi aprovada por unanimidade com votos de [nome], [nome] (relatores), [nome] (presidente), [nome] (vice-presidente), [nome], [nome].
 
 4 de Junho de 2003. - O Presidente, Armando Torres Paulo, juiz conselheiro.
 
@@ -140,7 +142,7 @@ O júri encarregado pelo plenário da Alta Autoridade para a Comunicação Socia
 
 Escolha da quantificação de ponderação das diversas rubricas de valorização mencionadas no n.º 3 do aviso publicado no Diário da República acima referido e dos critérios de avaliação a utilizar na mencionada aplicação.
 
-Estiveram presentes os membros Sebastião Lima Rego, Maria de Lurdes Monteiro e José Manuel Mendes.
+Estiveram presentes os membros [nome], [nome].
 
 O júri decidiu fixar a seguinte ponderação das rubricas de valorização elencadas no n.º 3 do aviso em referência:
 
@@ -158,7 +160,7 @@ Os critérios aprovados foram a objectividade, a não discriminação, a conside
 
 O júri marcou a sua próxima reunião para o dia 6 de Maio de 2003.
 
-5 de Maio de 2003. - Sebastião Lima Rego - Maria de Lurdes Monteiro - José Manuel Mendes.
+5 de Maio de 2003. - [nome] - [nome] - [nome].
 
 Acta n.º 2
 
@@ -166,7 +168,7 @@ O júri encarregado pelo plenário da Alta Autoridade para a Comunicação Socia
 
 Abertura das propostas entradas, em tempo, na Alta Autoridade para a Comunicação Social em sequência do aviso publicado no Diário da República de 26 de Março de 2003.
 
-Estiveram presentes os membros Sebastião Lima Rego, Maria de Lurdes Monteiro e José Manuel Mendes.
+Estiveram presentes os membros [nome], [nome].
 
 Tendo verificado que apenas entrou na Alta Autoridade para a Comunicação Social, no prazo estabelecido pelo aviso em alusão, uma candidatura, a da PricewatherhouseCoopers, o júri procedeu à respectiva abertura, tendo confirmado que dela constam os elementos indicados nos n.os 1 e 2 do aviso publicado em 26 de Março de 2003.
 
@@ -174,7 +176,7 @@ O júri decidiu assim aceitar a candidatura da PricewatherhouseCoopers.
 
 O júri marcou a sua próxima reunião para o dia 13 de Maio de 2003.
 
-6 de Maio de 2003. - Sebastião Lima Rego - Maria de Lurdes Monteiro - José Manuel Mendes.
+6 de Maio de 2003. - [nome] - [nome] - [nome].
 
 Acta n.º 3
 
@@ -182,7 +184,7 @@ O júri encarregado pelo plenário da Alta Autoridade para a Comunicação Socia
 
 Ponto único. Apreciação da candidatura aceite e aprovação da proposta de deliberação a apresentar ao plenário da Alta Autoridade para a Comunicação Social.
 
-Estiveram presentes os membros Sebastião Lima Rego, Maria de Lurdes Monteiro e José Manuel Mendes.
+Estiveram presentes os membros [nome], [nome].
 
 Tendo em consideração a lei, o aviso publicado em 26 de Março de 2003, a grelha de ponderação enunciada na acta n.º 1 e os critérios de avaliação igualmente insertos nessa acta n.º 1, o júri, após apreciar pormenorizadamente todos os elementos instrutórios apresentados pela única candidata aceite, a PricewatherhouseCoopers, deu às várias rubricas de quantificação previstas no n.º 3 do aviso de 26 de Março de 2003 as seguintes valorações:
 
@@ -202,4 +204,4 @@ Total ... 15,75
 
 Assim, em conclusão dos seus trabalhos, o júri decidiu propor ao plenário da Alta Autoridade para a Comunicação Social que a AACS indique, nos termos e para os efeitos do disposto no n.º 2 do artigo 47.º da Lei da Televisão, [Lei n.º 31-A/98](https://diariodarepublica.pt/dr/detalhe/lei/31-a-1998-601991), de 14 de Julho, a empresa de auditoria PricewatherhouseCoopers.
 
-13 de Maio de 2003. - Sebastião Lima Rego - Maria de Lurdes Monteiro - José Manuel Mendes.
+13 de Maio de 2003. - [nome] - [nome] - [nome].

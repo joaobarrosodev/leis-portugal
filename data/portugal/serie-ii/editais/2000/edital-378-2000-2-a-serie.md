@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Edital n.º 378/2000 (2.ª série)
 
-Edital n.º 378/2000 (2.ª série). - O Doutor José David Ferreira, professor catedrático da Faculdade de Medicina da Universidade de Lisboa e vice-reitor da mesma Universidade, faz saber que, nos termos legais, se acha aberto concurso documental, perante esta Reitoria e pelo prazo de 30 dias contados do dia imediato àquele em que este extracto for publicado no Diário da República, para provimento de um lugar de professor catedrático do 2.º grupo - Subgrupo de Microbiologia da Faculdade de Farmácia da Universidade de Lisboa, nas condições estabelecidas no respectivo edital, afixado nesta Reitoria e naquela Faculdade.
+Edital n.º 378/2000 (2.ª série). - O Doutor [nome], professor catedrático da Faculdade de Medicina da Universidade de Lisboa e vice-reitor da mesma Universidade, faz saber que, nos termos legais, se acha aberto concurso documental, perante esta Reitoria e pelo prazo de 30 dias contados do dia imediato àquele em que este extracto for publicado no Diário da República, para provimento de um lugar de professor catedrático do 2.º grupo - Subgrupo de Microbiologia da Faculdade de Farmácia da Universidade de Lisboa, nas condições estabelecidas no respectivo edital, afixado nesta Reitoria e naquela Faculdade.
 
 22 de Maio de 2000. - O Vice-Reitor, Manuel Villaverde Cabral.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,13 +108,13 @@ Oracle (2008), Performance Tuning Guide, retrieved from http://www.oracle.com/pl
 
 Pereira, J. L. (1997), Tecnologia de bases de dados, Lisboa: FCA
 
-Sciore, E. (2009), Database design and implementation, Hoboken, NJ: John Wiley & Sons
+Sciore, E. (2009), Database design and implementation, Hoboken, NJ: [nome] & Sons
 
 Stowe, M. W. (1999), Oracle developer/2000 handbook, New Jersey: Prentice Hall, 2nd Ed.»
 
 deve ler-se:
 
-«Bill English (2007), Microsoft[(ver documento original)](https://files.diariodarepublica.pt/2s/2011/04/070000000/1664116641.pdf) Office SharePoint[(ver documento original)](https://files.diariodarepublica.pt/2s/2011/04/070000000/1664116641.pdf) Server 2007 Administrator's Companion, Microsoft Press.
+«[nome] (2007), Microsoft[(ver documento original)](https://files.diariodarepublica.pt/2s/2011/04/070000000/1664116641.pdf) Office SharePoint[(ver documento original)](https://files.diariodarepublica.pt/2s/2011/04/070000000/1664116641.pdf) Server 2007 Administrator's Companion, Microsoft Press.
 
 Buchner, A. (2008), Moodle Administration: An administrator's guide to configuring, securing, customizing, and extending Moodle, Packt Publishing.
 
@@ -136,11 +138,11 @@ Noel, M. (2007), Microsoft SQL Server 2008 Reporting Services, SAMS.
 
 Riemer, B. & Kezema, C. (2008), Windows Server[(ver documento original)](https://files.diariodarepublica.pt/2s/2011/04/070000000/1664116641.pdf) 2008 Active Directory[(ver documento original)](https://files.diariodarepublica.pt/2s/2011/04/070000000/1664116641.pdf) Resource Kit, Microsoft Press.
 
-Stanek, W. (2009), Microsoft Exchange Server 2010 Administrator's Pocket Consultant, Microsoft Press.
+Stanek, W. (2009), Microsoft Exchange Server 2010 [nome], Microsoft Press.
 
-Stanek, W., Microsoft SQL Server 2008 Administrator's Pocket Consultant, MsPress, ISBN 978-0-672-33044-5.
+Stanek, W., Microsoft SQL Server 2008 [nome], MsPress, ISBN 978-0-672-33044-5.
 
-Stanek, W. (2007), Windows Server[(ver documento original)](https://files.diariodarepublica.pt/2s/2011/04/070000000/1664116641.pdf) 2008 Administrator's Pocket Consultant, Microsoft Press, ISBN 13: 9780735624375, ISBN 10: 0-7356-2437-2.»
+Stanek, W. (2007), Windows Server[(ver documento original)](https://files.diariodarepublica.pt/2s/2011/04/070000000/1664116641.pdf) 2008 [nome], Microsoft Press, ISBN 13: 9780735624375, ISBN 10: 0-7356-2437-2.»
 
 1 de Abril de 2011. - A Administradora, Ângela Noiva Gonçalves.
 

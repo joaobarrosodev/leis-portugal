@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Deliberação n.º 1497/2002 - AP. - Por deliberação do conselho de administra
 
 Nomeados precedendo concurso, para os lugares abaixo indicados, sendo exonerados do lugar que ocupavam a partir da aceitação:
 
-Dr. José Manuel Duarte Pinheiro Cardoso, como chefe do serviço de cirurgia-geral.
+Dr. [nome], como chefe do serviço de cirurgia-geral.
 
-Dr. Luís Miguel Moreira Almeida Santos, como chefe do serviço de medicina interna.
+Dr. [nome], como chefe do serviço de medicina interna.
 
-Dr.ª Maria José Moreira da Silva de Bastos Oliveira, como assistente de oftalmologia, dedicação não exclusiva.
+Dr.ª [nome], como assistente de oftalmologia, dedicação não exclusiva.
 
 (Isento de fiscalização prévia.)
 

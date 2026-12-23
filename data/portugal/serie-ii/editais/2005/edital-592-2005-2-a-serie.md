@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,11 +113,11 @@ validation:
 
 # Edital n.º 592/2005 (2.ª série)
 
-Edital n.º 592/2005 (2.ª série). - Nos termos do disposto no artigo 11.º do [Decreto-Lei n.º 353/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-1999-582195), de 3 de Setembro, e em conformidade com o Regulamento Geral de Pós-Licenciatura de Especialização em Enfermagem, segundo a [Portaria n.º 268/2002](https://diariodarepublica.pt/dr/detalhe/portaria/268-2002-265299), de 13 de Março (e demais disposições aplicáveis), faz-se público que está aberto concurso para candidatura à matrícula e inscrição no curso de pós-licenciatura de especialização em Enfermagem de Saúde Materna e Obstetrícia das quatro escolas superiores de enfermagem públicas de Lisboa - Escola Superior de Enfermagem de Artur Ravara, Escola Superior de Enfermagem de Calouste Gulbenkian de Lisboa, Escola Superior de Enfermagem de Francisco Gentil e Escola Superior de Enfermagem de Maria Fernanda Resende -, aprovado pela [Portaria n.º 297/2005](https://diariodarepublica.pt/dr/detalhe/portaria/297-2005-579102), de 22 de Março, segundo procedimentos e prazos constantes no anexo II, a ministrar na Escola Superior de Enfermagem de Maria Fernanda Resende, com início no ano lectivo de 2005-2006.
+Edital n.º 592/2005 (2.ª série). - Nos termos do disposto no artigo 11.º do [Decreto-Lei n.º 353/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-1999-582195), de 3 de Setembro, e em conformidade com o Regulamento Geral de Pós-Licenciatura de Especialização em Enfermagem, segundo a [Portaria n.º 268/2002](https://diariodarepublica.pt/dr/detalhe/portaria/268-2002-265299), de 13 de Março (e demais disposições aplicáveis), faz-se público que está aberto concurso para candidatura à matrícula e inscrição no curso de pós-licenciatura de especialização em Enfermagem de Saúde Materna e Obstetrícia das quatro escolas superiores de enfermagem públicas de Lisboa - Escola Superior de Enfermagem de [nome], Escola Superior de Enfermagem de Calouste Gulbenkian de Lisboa, Escola Superior de Enfermagem de Francisco Gentil e Escola Superior de Enfermagem de [nome] -, aprovado pela [Portaria n.º 297/2005](https://diariodarepublica.pt/dr/detalhe/portaria/297-2005-579102), de 22 de Março, segundo procedimentos e prazos constantes no anexo II, a ministrar na Escola Superior de Enfermagem de [nome], com início no ano lectivo de 2005-2006.
 
 1 - Candidaturas:
 
-1.1 - As candidaturas deverão ser formalizadas em requerimento dirigido à presidente do conselho directivo da Escola Superior de Enfermagem de Maria Fernanda Resende, segundo modelo publicado no anexo I ao presente edital.
+1.1 - As candidaturas deverão ser formalizadas em requerimento dirigido à presidente do conselho directivo da Escola Superior de Enfermagem de [nome], segundo modelo publicado no anexo I ao presente edital.
 
 1.2 - As candidaturas deverão ser entregues na Secção Académica desta Escola, Avenida do Brasil, 58-B, 1700-063 Lisboa, de 10 a 31 de Maio de 2005, ou enviadas pelo correio, sob registo e com aviso de recepção, desde que o carimbo do correio seja de 31 de Maio de 2005 ou anterior.
 
@@ -197,7 +199,7 @@ Experiências relevantes no exercício profissional.
 
 8 - Reclamações:
 
-8.1 - Do resultado da selecção divulgado a 28 de Julho de 2005 poderão os candidatos apresentar reclamação, devidamente fundamentada, no prazo fixado, de 29 de Julho a 4 de Agosto de 2005 (anexo II), dirigido à presidente do conselho directivo da Escola Superior de Enfermagem de Maria Fernanda Resende.
+8.1 - Do resultado da selecção divulgado a 28 de Julho de 2005 poderão os candidatos apresentar reclamação, devidamente fundamentada, no prazo fixado, de 29 de Julho a 4 de Agosto de 2005 (anexo II), dirigido à presidente do conselho directivo da Escola Superior de Enfermagem de [nome].
 
 8.2 - As decisões sobre as reclamações são da competência deste conselho directivo.
 
@@ -235,7 +237,7 @@ Nos períodos de ensino clínico, trinta e cinco horas semanais.
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2005/05/096000000/0778107784.pdf)
 
-18 de Abril de 2005. - A Presidente do Conselho Directivo da Escola Superior de Enfermagem de Artur Ravara, (Assinatura ilegível.) - Pela Presidente do Conselho Directivo da Escola Superior de Enfermagem de Calouste Gulbenkian de Lisboa, (Assinatura ilegível.) - A Presidente do Conselho Directivo da Escola Superior de Enfermagem de Francisco Gentil, (Assinatura ilegível.) - A Presidente do Conselho Directivo da Escola Superior de Enfermagem de Maria Fernanda Resende, (Assinatura ilegível.)
+18 de Abril de 2005. - A Presidente do Conselho Directivo da Escola Superior de Enfermagem de [nome], (Assinatura ilegível.) - Pela Presidente do Conselho Directivo da Escola Superior de Enfermagem de Calouste Gulbenkian de Lisboa, (Assinatura ilegível.) - A Presidente do Conselho Directivo da Escola Superior de Enfermagem de Francisco Gentil, (Assinatura ilegível.) - A Presidente do Conselho Directivo da Escola Superior de Enfermagem de [nome], (Assinatura ilegível.)
 
 ## ANEXO I — [(ver documento original)](https://files.diariodarepublica.pt/2s/2005/05/096000000/0778107784.pdf)
 

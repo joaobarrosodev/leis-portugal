@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,6 +108,6 @@ Deliberação n.º 57/2000. - Por deliberação de 6 de Dezembro de 1999 do cons
 
 Área de fisioterapia:
 
-Catarina Isabel Cortez Ferreira. (Isento de visto do Tribunal de Contas.)
+[nome]. (Isento de visto do Tribunal de Contas.)
 
 5 de Janeiro de 2000. - Por substituição do Director, o Director de Serviços, Vasco Gervásio.

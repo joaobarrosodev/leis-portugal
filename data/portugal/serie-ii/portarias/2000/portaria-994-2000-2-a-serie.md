@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 994/2000 (2.ª série)
 
-Portaria n.º 994/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo do estabelecido no artigo 235.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de subtenente, em conformidade com o previsto na alínea a) do artigo 370.º do EMFAR, o aspirante da classe de técnicos superiores navais em regime de voluntariado graduado em subtenente 9100599, Maria de Lurdes Gapete Gomes Vermelho, que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, no artigo 60.º e na alínea a) do n.º 1 do artigo 374.º do mencionado Estatuto, a contar de 28 de Maio de 2000, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea a) do n.º 1 do artigo 199.º, e para efeitos do n.º 2 do artigo 70.º, ambos do mesmo Estatuto.
+Portaria n.º 994/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo do estabelecido no artigo 235.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de subtenente, em conformidade com o previsto na alínea a) do artigo 370.º do EMFAR, o aspirante da classe de técnicos superiores navais em regime de voluntariado graduado em subtenente [número], [nome], que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, no artigo 60.º e na alínea a) do n.º 1 do artigo 374.º do mencionado Estatuto, a contar de 28 de Maio de 2000, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea a) do n.º 1 do artigo 199.º, e para efeitos do n.º 2 do artigo 70.º, ambos do mesmo Estatuto.
 
 Este oficial, após a sua promoção, deverá ser colocado na lista de antiguidade do seu posto e classe.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 3906/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/3906-2025-906559973), no Diário da República, 2.ª série, n.º 28, de 10 de fevereiro de 2025, retifica-se que onde se lê:
 
-«Eulália Maria Domingues Policarpo, por reunir os requisitos legais para o efeito, alterou o seu posicionamento remuneratório na carreira e categoria de Técnico Superior, para a posição 4 e nível 8»
+«[nome], por reunir os requisitos legais para o efeito, alterou o seu posicionamento remuneratório na carreira e categoria de Técnico Superior, para a posição 4 e nível 8»
 
 deve ler-se:
 
-«Eulália Maria Domingues Policarpo, por reunir os requisitos legais para o efeito, alterou o seu posicionamento remuneratório na carreira e categoria de Técnico Superior, para a posição 4 e nível 30»
+«[nome], por reunir os requisitos legais para o efeito, alterou o seu posicionamento remuneratório na carreira e categoria de Técnico Superior, para a posição 4 e nível 30»
 
 9 de maio de 2025. - O Diretor da Faculdade de Psicologia da Universidade de Lisboa, Prof. Doutor Telmo Ventura Mourinho Baptista.
 

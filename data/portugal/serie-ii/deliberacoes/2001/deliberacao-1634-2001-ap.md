@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1634/2001 - AP. - Por deliberação do conselho de administração do Hospital do Montijo de 2 de Agosto de 2001:
 
-Ana Isabel Benito Gaspar Pereira - nomeada, precedendo concurso, assistente principal da carreira técnica superior (ramo de farmácia). (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso, assistente principal da carreira técnica superior (ramo de farmácia). (Isento de fiscalização prévia do Tribunal de Contas.)
 
 14 de Agosto de 2001. - Pelo Conselho de Administração, a Enfermeira-Directora, Fernanda Caiado.

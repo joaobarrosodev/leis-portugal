@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 630/2001 - AP. - Por deliberação de 18 de Janeiro de 2001 do conselho de administração:
 
-Maria Goretti Correia Machado Moreira - celebrado, em 12 de Fevereiro de 2001, contrato de trabalho a termo certo por seis meses, eventualmente renováveis até ao limite máximo de dois anos, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo n.º 1 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para o exercício de funções correspondentes à categoria de auxiliar de acção médica.
+[nome] - celebrado, em 12 de Fevereiro de 2001, contrato de trabalho a termo certo por seis meses, eventualmente renováveis até ao limite máximo de dois anos, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo n.º 1 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para o exercício de funções correspondentes à categoria de auxiliar de acção médica.
 
 26 de Fevereiro de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

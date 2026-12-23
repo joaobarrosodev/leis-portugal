@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 723/2002. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 22 de Março de 2002:
 
-Isabel Anjos Mendes Castro, Maria da Glória Ferreira Antunes e Delminda Micaela Dias Perpétua, assistentes administrativas (escalão 2, índice 202) do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Braga - nomeadas, na sequência de concurso de provimento para o mesmo quadro, na categoria de assistente administrativo principal (escalão 1, índice 215), considerando-se exoneradas dos anteriores lugares a partir da data da aceitação dos novos lugares.
+[nome], [nome], assistentes administrativas (escalão 2, índice 202) do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Braga - nomeadas, na sequência de concurso de provimento para o mesmo quadro, na categoria de assistente administrativo principal (escalão 1, índice 215), considerando-se exoneradas dos anteriores lugares a partir da data da aceitação dos novos lugares.
 
-Ana Isabel Silva Coelho, assistente administrativa (escalão 2, índice 202) do quadro de pessoal da Direcção-Geral dos Serviços Prisionais, Estabelecimento Prisional de Lisboa - nomeada, na sequência de concurso de provimento para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Braga, na categoria de assistente administrativo principal (escalão 1, índice 215), considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa (escalão 2, índice 202) do quadro de pessoal da Direcção-Geral dos Serviços Prisionais, Estabelecimento Prisional de Lisboa - nomeada, na sequência de concurso de provimento para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Braga, na categoria de assistente administrativo principal (escalão 1, índice 215), considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

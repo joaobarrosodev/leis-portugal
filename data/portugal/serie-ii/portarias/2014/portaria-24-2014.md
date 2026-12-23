@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Os frades capuchos da Província da Piedade instalaram-se em Faro em 1516, na er
 
 A fachada principal do conjunto corresponde à igreja, cuja estrutura chã e singela frontaria, vazada no piso térreo por triplo pórtico de arcos redondos dando acesso a um nártex, é típica da arquitetura capucha. Na ligação às instalações conventuais, de dois pisos, existe um pequeno claustro em arcos de volta perfeita assentes em pilares de cantaria.
 
-No interior do templo destacam-se os revestimentos cerâmicos setecentistas azuis e brancos, em lambril de azulejos de albarrada nas paredes da nave, azulejos figurativos simulando frontais de altar nas capelas laterais, e grandes painéis ladeando a capela-mor, nos quais se têm descortinado afinidades com os azulejos do claustro da Sé do Porto, sendo por esta razão atribuíveis à oficina de Valentim de Almeida, pintor lisboeta muito ativo na época joanina. O arco triunfal e os retábulos colaterais são revestidos por talha dourada, datada de 1747. A capela-mor, coberta por abóbada de berço, tem paredes revestidas por um alto lambril de azulejos figurativos azuis e brancos, de grande qualidade, rematado por talha e representando passos da vida de Santo António. O retábulo, do primeiro quartel do século XVIII, é igualmente em talha dourada, com tribuna entaipada por uma tela posterior.
+No interior do templo destacam-se os revestimentos cerâmicos setecentistas azuis e brancos, em lambril de azulejos de albarrada nas paredes da nave, azulejos figurativos simulando frontais de altar nas capelas laterais, e grandes painéis ladeando a capela-mor, nos quais se têm descortinado afinidades com os azulejos do claustro da Sé do Porto, sendo por esta razão atribuíveis à oficina de [nome], pintor lisboeta muito ativo na época joanina. O arco triunfal e os retábulos colaterais são revestidos por talha dourada, datada de 1747. A capela-mor, coberta por abóbada de berço, tem paredes revestidas por um alto lambril de azulejos figurativos azuis e brancos, de grande qualidade, rematado por talha e representando passos da vida de Santo António. O retábulo, do primeiro quartel do século XVIII, é igualmente em talha dourada, com tribuna entaipada por uma tela posterior.
 
 A classificação da Igreja e do antigo Convento de Santo António dos Capuchos reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao génio do respetivo criador, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica, urbanística e paisagística e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

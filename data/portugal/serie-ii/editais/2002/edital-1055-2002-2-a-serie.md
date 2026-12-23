@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 1055/2002 (2.ª série)
 
-Edital n.º 1055/2002 (2.ª série). - O Doutor Fernando Manuel da Silva Rebelo, professor catedrático da Faculdade de Letras da Universidade de Coimbra e reitor da mesma Universidade faz saber que, perante esta Reitoria, pelo prazo de 30 dias a contar do dia imediato ao da publicação do presente extracto de edital no Diário da República, está aberto concurso de provas documentais para uma vaga de professor associado do 5.º grupo (Pedagogia e Didáctica) da 3.ª Secção (Ciências da Educação Física) da Faculdade de Ciências do Desporto e Educação Física desta Universidade, nos termos dos artigos 37.º a 52.º do Estatuto da Carreira Docente Universitária, anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, e mais legislação vigente.
+Edital n.º 1055/2002 (2.ª série). - O Doutor [nome], professor catedrático da Faculdade de Letras da Universidade de Coimbra e reitor da mesma Universidade faz saber que, perante esta Reitoria, pelo prazo de 30 dias a contar do dia imediato ao da publicação do presente extracto de edital no Diário da República, está aberto concurso de provas documentais para uma vaga de professor associado do 5.º grupo (Pedagogia e Didáctica) da 3.ª Secção (Ciências da Educação Física) da Faculdade de Ciências do Desporto e Educação Física desta Universidade, nos termos dos artigos 37.º a 52.º do Estatuto da Carreira Docente Universitária, anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, e mais legislação vigente.
 
 O despacho conjunto n.º 373/2000, de 31 de Março, do Ministro da Reforma do Estado e da Administração Pública e da Ministra da Igualdade, determina a obrigatoriedade de nos concursos de ingresso e acesso se proceder à seguinte menção:
 

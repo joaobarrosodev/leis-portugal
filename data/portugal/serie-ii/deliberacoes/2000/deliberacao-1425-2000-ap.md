@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1425/2000 - AP. - Por deliberação do conselho de administração de 15 de Maio de 2000:
 
-Paula Isabel Domingos Mano, assistente administrativa, escalão 1, índice 191, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - nomeada definitivamente, precedendo concurso, técnica superior de 2.ª classe de serviço social, escalão 1, índice 400, do quadro do mesmo Subgrupo Hospitalar, com efeitos desde 15 de Maio de 2000, por ter sido declarada a urgente conveniência de serviço uma vez que foi dispensada do estágio. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa, escalão 1, índice 191, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro - nomeada definitivamente, precedendo concurso, técnica superior de 2.ª classe de serviço social, escalão 1, índice 400, do quadro do mesmo Subgrupo Hospitalar, com efeitos desde 15 de Maio de 2000, por ter sido declarada a urgente conveniência de serviço uma vez que foi dispensada do estágio. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 28 de Julho de 2000. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 879/2000 (2.ª série)
 
-Portaria n.º 879/2000 (2.ª série). - Encontrando-se a exercer funções em regime de requisição no Museu Nacional de Arte Antiga três técnicos superiores de 1.ª classe, Anísio Salazar d'Eça Costa Franco, Maria João Crespo Pimentel Vilhena de Carvalho e Maria Luísa Miranda Mendes Carneiro Pacheco, da carreira técnica superior do quadro de pessoal do Instituto Português do Património Arquitectónico, em lugares criados a extinguir quando vagarem;
+Portaria n.º 879/2000 (2.ª série). - Encontrando-se a exercer funções em regime de requisição no Museu Nacional de Arte Antiga três técnicos superiores de 1.ª classe, [nome], [nome], da carreira técnica superior do quadro de pessoal do Instituto Português do Património Arquitectónico, em lugares criados a extinguir quando vagarem;
 
 Havendo interesse, por parte do Museu Nacional de Arte Antiga, na transferência dos referidos técnicos superiores de 1.ª classe, importa criar os correspondentes lugares no respectivo quadro de pessoal.
 

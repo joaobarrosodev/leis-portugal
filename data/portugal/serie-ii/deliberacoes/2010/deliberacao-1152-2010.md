@@ -4,8 +4,7 @@ id: pt:dre:1451497:por
 title: Deliberação n.º 1152/2010
 short_title: null
 summary: Autoriza o conselho directivo da Administração Regional de Saúde do Norte, I. P., a cessação do cargo de directora
-  do Departamento de Saúde Pública, em regime de comissão de serviço, da Dr.ª Delfina da Luz Meneses Rebelo Antunes Ferreira
-  da Silva
+  do Departamento de Saúde Pública, em regime de comissão de serviço, da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +85,10 @@ validation:
 
 # Deliberação n.º 1152/2010
 
-Por deliberação do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., datada de 11 de Fevereiro de 2010, foi autorizado o pedido de cessação do cargo de Directora do Departamento de Saúde Pública, em regime de Comissão de Serviço, da Dr.ª Delfina da Luz Meneses Rebelo Antunes Ferreira da Silva, com efeitos a 8 de Fevereiro de 2010.
+Por deliberação do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., datada de 11 de Fevereiro de 2010, foi autorizado o pedido de cessação do cargo de Directora do Departamento de Saúde Pública, em regime de Comissão de Serviço, da Dr.ª [nome], com efeitos a 8 de Fevereiro de 2010.
 
-Pela mesma deliberação foi, ainda, nomeada no referido cargo, em regime de substituição e por urgente conveniência de serviço, a Dr.ª Maria Neto Miranda Araújo.
+Pela mesma deliberação foi, ainda, nomeada no referido cargo, em regime de substituição e por urgente conveniência de serviço, a Dr.ª [nome].
 
-Data: 22/06/2010. - Nome: Maria Judite Castro Oliveira, Cargo: Directora do Departamento de Gestão e Administração Geral.
+Data: 22/06/2010. - Nome: [nome]: Directora do Departamento de Gestão e Administração Geral.
 
 203410264

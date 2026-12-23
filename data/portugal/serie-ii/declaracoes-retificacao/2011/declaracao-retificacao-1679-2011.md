@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,15 +87,15 @@ validation:
 
 Declaração de rectificação n.º 1679/2011
 
-Por ter saído com inexactidão o aviso n.º 19258/2011 no Diário da República, 2.ª série, n.º 187, de 28 de Setembro de 2011, relativo à nomeação do adjunto da directora do Agrupamento de Escolas D. José I, rectifica-se que onde se lê:
+Por ter saído com inexactidão o aviso n.º 19258/2011 no Diário da República, 2.ª série, n.º 187, de 28 de Setembro de 2011, relativo à nomeação do adjunto da directora do Agrupamento de Escolas [nome] I, rectifica-se que onde se lê:
 
-«Nomeio para o exercício das funções de subdirector do Agrupamento de Escolas D. José I, de Vila Real de Santo António, Eduardo Jerónimo Gomes Vicente da Cunha, docente do quadro de zona, do grupo de recrutamento 110.
+«Nomeio para o exercício das funções de subdirector do Agrupamento de Escolas [nome] I, de Vila Real de Santo António, [nome], docente do quadro de zona, do grupo de recrutamento 110.
 
 A presente nomeação é valida por um período de quatro anos e produz efeitos a 17 de Agosto de 2011.»
 
 deve ler-se:
 
-«Nomeio para o exercício das funções de adjunto da directora do Agrupamento de Escolas D. José I, de Vila Real de Santo António, Eduardo Jerónimo Gomes Vicente da Cunha, docente do quadro de zona, do grupo de recrutamento 110.
+«Nomeio para o exercício das funções de adjunto da directora do Agrupamento de Escolas [nome] I, de Vila Real de Santo António, [nome], docente do quadro de zona, do grupo de recrutamento 110.
 
 A presente nomeação é válida por um período de quatro anos e produz efeitos a 17 de Agosto de 2011.»
 

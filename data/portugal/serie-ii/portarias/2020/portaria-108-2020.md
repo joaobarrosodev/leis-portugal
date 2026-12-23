@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ Para além da USHE e subunidades que a compõem, o efetivo solípede da GNR inte
 
 Do ponto de vista sanitário, conforme indicado pela Direção da Saúde e Assistência na Doença, podem advir graves consequências de eventuais descontinuidades do serviço de mudança de cama dos solípedes e da ausência da higienização e limpeza das cavalariças.
 
-Considerando o acima exposto, a aquisição dos serviços em apreço é de especial e cuidada preocupação, porquanto podem fazer perigar, além da saúde dos solípedes, a atividade operacional da USHE e dos Destacamentos de Intervenção, colocando em causa o cumprimento das missões que lhe estão cometidas.
+Considerando o acima exposto, a aquisição dos serviços em apreço é de especial e cuidada preocupação, porquanto podem fazer perigar, além da saúde dos solípedes, a atividade operacional da [nome], colocando em causa o cumprimento das missões que lhe estão cometidas.
 
 Considerando que na sequência do procedimento aquisitivo, o contrato a celebrar dará lugar a um encargo orçamental em mais de um ano económico, a respetiva despesa carece de prévia autorização ministerial.
 

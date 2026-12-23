@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor José Maria Ezquiaga Dominguez, professor catedrático da Escola Técnica Superior de Arquitectura da Universidade Politécnica de Madrid.
+Doutor [nome], professor catedrático da Escola Técnica Superior de Arquitectura da Universidade Politécnica de Madrid.
 
-Doutor Jean Paul Laurant Carriére, professor catedrático da Universidade François Rabelais Tours.
+Doutor [nome], professor catedrático da Universidade François Rabelais Tours.
 
-Doutor Fernando Manuel da Silva Rebelo, professor catedrático da Faculdade de Letras da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Letras da Universidade de Coimbra.
 
-Doutor Paulo Manuel Neto da Costa Pinho, professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
 
-Doutor Nuno Rodrigo Martins Portas, professor catedrático da Faculdade de Arquitectura da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Arquitectura da Universidade do Porto.
 
-Doutora Maria Clara Teles Mendes, professora catedrática da Faculdade de Arquitectura da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Arquitectura da Universidade Técnica de Lisboa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

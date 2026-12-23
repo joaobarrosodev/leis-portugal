@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1043/2003 - AP. - Por deliberação de 30 de Julho de 2003 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Rui Manuel Lopes da Silveira - deliberado celebrar o contrato de trabalho a termo certo como motorista, para o projecto autoestima, pelo período de três meses, em trinta e cinco horas semanais, sendo remunerado pelo escalão 1, com efeitos a 6 de Agosto de 2003.
+[nome] - deliberado celebrar o contrato de trabalho a termo certo como motorista, para o projecto autoestima, pelo período de três meses, em trinta e cinco horas semanais, sendo remunerado pelo escalão 1, com efeitos a 6 de Agosto de 2003.
 
 8 de Agosto de 2003. - Pelo Conselho de Administração, o Vogal, Serafim Rebelo.

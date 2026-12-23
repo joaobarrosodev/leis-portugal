@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 168, 
 
 "[...]
 
-Licenciada Catarina Lopes Lima, Procuradora da República, efetiva na comarca de Castelo Branco, colocada em Coimbra - DIAP, comarca de Coimbra, auxiliar;
+Licenciada [nome], Procuradora da República, efetiva na comarca de Castelo Branco, colocada em Coimbra - DIAP, comarca de Coimbra, auxiliar;
 
 [...]
 
-Licenciada Natália Elisabete de Castro Rodrigues, Procuradora da República, auxiliar na comarca de Coimbra, colocada em Castelo Branco - Local Criminal, comarca de Castelo Branco, auxiliar;
+Licenciada [nome], Procuradora da República, auxiliar na comarca de Coimbra, colocada em Castelo Branco - Local Criminal, comarca de Castelo Branco, auxiliar;
 
 [...]"
 
@@ -103,11 +105,11 @@ deve ler-se:
 
 "[...]
 
-Licenciada Catarina Lopes Lima, Procuradora da República, efetiva na comarca de Castelo Branco, movimentada para Coimbra - DIAP, comarca de Coimbra, colocada em Castelo Branco - Local Criminal, comarca de Castelo Branco, auxiliar, por permuta;
+Licenciada [nome], Procuradora da República, efetiva na comarca de Castelo Branco, movimentada para Coimbra - DIAP, comarca de Coimbra, colocada em Castelo Branco - Local Criminal, comarca de Castelo Branco, auxiliar, por permuta;
 
 [...]
 
-Licenciada Natália Elisabete de Castro Rodrigues, Procuradora da República, auxiliar na comarca de Coimbra, movimentada para Castelo Branco - Local Criminal de Castelo Branco, comarca de Castelo Branco, colocada em Coimbra - DIAP, comarca de Coimbra, auxiliar, por permuta;
+Licenciada [nome], Procuradora da República, auxiliar na comarca de Coimbra, movimentada para Castelo Branco - Local Criminal de Castelo Branco, comarca de Castelo Branco, colocada em Coimbra - DIAP, comarca de Coimbra, auxiliar, por permuta;
 
 [...]"
 

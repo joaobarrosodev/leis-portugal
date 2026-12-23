@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,13 +97,13 @@ Onde se lê:
 
 […]
 
-Maria João Vieira Franco»
+[nome]»
 
 deve ler-se:
 
 «Assistente Técnico - Posição 1, nível 7 da tabela remuneratória única
 
-[…] Maria João Ferreira Franco»
+[…] [nome]»
 
 25 de setembro de 2025. - O Presidente da Câmara Municipal, Hugo Martins.
 

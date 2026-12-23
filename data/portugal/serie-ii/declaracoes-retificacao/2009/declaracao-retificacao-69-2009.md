@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 69/2009
 
-Por ter adquirido nova habilitação académica, e de acordo com o artigo 1.º do [Decreto-Lei n.º 432/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/432-1977-279382), de 15 de Outubro, rectifica-se a classificação profissional da docente Maria da Conceição Broa Domingos, realizada no biénio de 1999/2000 e publicada no Diário da República n.º 153, 2.ª série, de 7 de Maio de 2000, pelo que rectifica-se, onde se lê:
+Por ter adquirido nova habilitação académica, e de acordo com o artigo 1.º do [Decreto-Lei n.º 432/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/432-1977-279382), de 15 de Outubro, rectifica-se a classificação profissional da docente [nome], realizada no biénio de 1999/2000 e publicada no Diário da República n.º 153, 2.ª série, de 7 de Maio de 2000, pelo que rectifica-se, onde se lê:
 
 Ensino Secundário
 

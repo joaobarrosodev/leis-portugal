@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Portaria n.º 1115/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o militar em seguida mencionado tenha a situação que a seguir lhe vai indicada:
 
-SMOR AM (31415758) Ezequiel Ferreira Ferro Velho - passagem à situação de reserva, nos termos da alínea a) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 18 de Janeiro de 2000. Fica com a remuneração mensal de 411 719$00. Conta 56 anos, 6 meses e 10 dias de serviço, nos termos do artigo 45.º do EMFAR.
+SMOR AM ([número]) [nome] - passagem à situação de reserva, nos termos da alínea a) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 18 de Janeiro de 2000. Fica com a remuneração mensal de 411 719$00. Conta 56 anos, 6 meses e 10 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
 31 de Maio de 2000. - Pelo Chefe do Estado-Maior do Exército, por subdelegação, o Director de Administração e Mobilização do Pessoal, António Luciano Fontes Ramos, major-general.

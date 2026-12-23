@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 208/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 22 de Dezembro de 1999:
 
-Maria Arminda Amaro Monteiro, enfermeira especialista, do quadro do Hospital de D. Estefânia - autorizado o regime de tempo parcial de 20 horas, com início a 1 de Janeiro de 2000.
+[nome], enfermeira especialista, do quadro do Hospital de D. Estefânia - autorizado o regime de tempo parcial de 20 horas, com início a 1 de Janeiro de 2000.
 
-7 de Janeiro de 2000. - A Enfermeira-Directora, Amélia Cepa Matias.
+7 de Janeiro de 2000. - A Enfermeira-Directora, [nome].

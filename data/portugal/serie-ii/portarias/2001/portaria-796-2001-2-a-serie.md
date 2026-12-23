@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 796/2001 (2.ª série)
 
-Portaria n.º 796/2001 (2.ª série). - Ao abrigo do disposto no n.º 1 do artigo 246.º do Código de Justiça Militar, aprovado pelo [Decreto-Lei n.º 141/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-1977-139922), de 9 de Abril, nomeio o Meritíssimo Juiz de Direito Dr. Leonardo Pereira Queirós para o cargo de juiz auditor do Tribunal Militar Territorial de Coimbra.
+Portaria n.º 796/2001 (2.ª série). - Ao abrigo do disposto no n.º 1 do artigo 246.º do Código de Justiça Militar, aprovado pelo [Decreto-Lei n.º 141/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-1977-139922), de 9 de Abril, nomeio o Meritíssimo Juiz de Direito Dr. [nome] para o cargo de juiz auditor do Tribunal Militar Territorial de Coimbra.
 
-A nomeação é feita em regime de acumulação, com as funções que vem desempenhando de juiz auditor do Tribunal Militar Territorial do Porto e em substituição do juiz de direito Dr. Cândido Amílcar Madeira Bonifácio Gouveia, enquanto durar a suspensão deste magistrado.
+A nomeação é feita em regime de acumulação, com as funções que vem desempenhando de juiz auditor do Tribunal Militar Territorial do Porto e em substituição do juiz de direito Dr. [nome], enquanto durar a suspensão deste magistrado.
 
 O nomeado deverá tomar posse no prazo de oito dias a contar da publicação desta portaria.
 

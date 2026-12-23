@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 # Deliberação n.º 1559/2025
 
-Considerando o disposto no artigo 95.º do Regime Jurídico das Instituições do Ensino Superior (RJIES), aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, nos n.os1 e 2 do artigo 9.º e no artigo 51.º dos Estatutos da Universidade de Coimbra, publicados pelo [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382), na 2.ª série do Diário da República, n.º 168, de 1 de setembro e alterados e republicados pelo [Despacho Normativo n.º 3/2025](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/3-2025-913051908), o Conselho de Gestão delega, nos termos e para os efeitos previstos nos artigos 44.º a 50.º do Código do Procedimento Administrativo, as competências seguidamente enunciadas, nos Diretores das Faculdades de Letras, Direito, Medicina, Ciências e Tecnologia, Farmácia, Economia, Psicologia e de Ciências da Educação e Ciências do Desporto e Educação Física, respetivamente, Doutor Albano António Cabral Figueiredo, Doutor Pedro António Pimenta Costa Gonçalves, Doutor Carlos Manuel Silva Robalo Cordeiro, Doutor Edmundo Heitor da Silva Monteiro, Doutor Fernando Jorge dos Ramos, Doutor José Manuel Oliveira Mendes, Doutor Marco Daniel de Almeida Pereira e Doutor Vasco Parreiral Simões Vaz, bem como nos Diretores do Instituto de Investigação Interdisciplinar, Colégio das Artes e Instituto de Ciências Nucleares Aplicadas à Saúde, respetivamente, Doutor João Ramalho de Sousa Santos, Doutor Pedro Filipe Rodrigues Pousada e Doutor Antero José Pena Afonso de Abrunhosa, com possibilidade de subdelegação, exceto se estiver expressamente referida a impossibilidade de subdelegação, nos termos da lei vigente e das normas e regulamentos internos da Universidade, no que ao âmbito da respetiva Unidade Orgânica diga respeito e desde que esteja assegurada a prévia cabimentação orçamental, nos casos com incidência financeira:
+Considerando o disposto no artigo 95.º do Regime Jurídico das Instituições do Ensino Superior (RJIES), aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, nos n.os1 e 2 do artigo 9.º e no artigo 51.º dos Estatutos da Universidade de Coimbra, publicados pelo [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382), na 2.ª série do Diário da República, n.º 168, de 1 de setembro e alterados e republicados pelo [Despacho Normativo n.º 3/2025](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/3-2025-913051908), o Conselho de Gestão delega, nos termos e para os efeitos previstos nos artigos 44.º a 50.º do Código do Procedimento Administrativo, as competências seguidamente enunciadas, nos Diretores das Faculdades de Letras, Direito, Medicina, Ciências e Tecnologia, Farmácia, Economia, Psicologia e de Ciências da Educação e Ciências do Desporto e Educação Física, respetivamente, Doutor [nome], Doutor [nome], Doutor [nome], Doutor [nome], Doutor [nome], Doutor [nome], Doutor [nome], bem como nos Diretores do Instituto de Investigação Interdisciplinar, Colégio das Artes e Instituto de Ciências Nucleares Aplicadas à Saúde, respetivamente, Doutor [nome], Doutor [nome], com possibilidade de subdelegação, exceto se estiver expressamente referida a impossibilidade de subdelegação, nos termos da lei vigente e das normas e regulamentos internos da Universidade, no que ao âmbito da respetiva Unidade Orgânica diga respeito e desde que esteja assegurada a prévia cabimentação orçamental, nos casos com incidência financeira:
 
 1 - No âmbito da gestão patrimonial:
 
@@ -124,7 +126,7 @@ Considerando o disposto no artigo 95.º do Regime Jurídico das Instituições d
 
 2.2 - Autorizar as prestações de serviços, a venda de produtos próprios e demais atividades relacionadas com a cobrança e arrecadação de receita, fixando os respetivos preços, nos termos do disposto no artigo 11.º dos Estatutos da Universidade de Coimbra.
 
-3 - Consideram-se ratificados todos os atos que, cabendo no âmbito da presente delegação hajam sido praticados pelo Diretor da Faculdade de Psicologia e de Ciências da Educação, Doutor Marco Daniel de Almeida Pereira, desde 29 de outubro de 2025 até à data da publicação da presente deliberação.
+3 - Consideram-se ratificados todos os atos que, cabendo no âmbito da presente delegação hajam sido praticados pelo Diretor da Faculdade de Psicologia e de Ciências da Educação, Doutor [nome], desde 29 de outubro de 2025 até à data da publicação da presente deliberação.
 
 4 - A presente delegação de competências produz efeitos para os mandatos dos delegados que se encontram em curso, bem como para eventuais mandatos que se sucedam, em caso de reeleição ou recondução, desde que o órgão delegante não se altere ou não revogue o presente despacho.
 

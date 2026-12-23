@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:911315651:por
 title: Deliberação n.º 398/2025
 short_title: null
-summary: Designação de Maria Filomena Marques Pinto Ferreira Gonçalves Salazar Oliveira para o cargo de chefe da Equipa de
-  Gestão do Cliente, do Centro Distrital de Braga.
+summary: Designação de [nome] para o cargo de chefe da Equipa de Gestão do Cliente, do Centro Distrital de Braga.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +98,7 @@ validation:
 
 Concluído o procedimento concursal relativo ao cargo de Chefe da Equipa de Gestão do Cliente, do Núcleo de Gestão do Cliente, do Centro Distrital de Braga, divulgado pelo [Aviso n.º 11949/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/11949-2024-868100989), de 06 de junho, tendo o júri apresentado proposta de designação, conforme n.º 6 do artigo 21.º do mesmo Estatuto;
 
-O Conselho Diretivo deliberou, em 2 de janeiro de 2025, nos termos e ao abrigo do disposto na alínea g) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, n.º 9 do artigo 21.º e n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, designar, pelo período de três anos, Maria Filomena Marques Pinto Ferreira Gonçalves Salazar Oliveira, para o cargo de Chefe da Equipa de Gestão do Cliente, do Núcleo de Gestão do Cliente, do Centro Distrital de Braga, constando em anexo a nota curricular.
+O Conselho Diretivo deliberou, em 2 de janeiro de 2025, nos termos e ao abrigo do disposto na alínea g) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, n.º 9 do artigo 21.º e n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, designar, pelo período de três anos, [nome], para o cargo de Chefe da Equipa de Gestão do Cliente, do Núcleo de Gestão do Cliente, do Centro Distrital de Braga, constando em anexo a nota curricular.
 
 A presente Deliberação produz efeitos a 2 de janeiro de 2025.
 
@@ -105,8 +106,6 @@ A presente Deliberação produz efeitos a 2 de janeiro de 2025.
 
 Nota curricular
 
-Maria Filomena Marques Pinto Ferreira Gonçalves Salazar de Oliveira, licenciada em Relações Internacionais - Ramo Políticas e Culturais, pela Universidade do Minho, é Técnica Superior do Centro Distrital de Braga, do Instituto da Segurança Social, I. P.
-
-Desde 1 de fevereiro de 2008, exerce o cargo de Chefe de Equipa de Gestão do Cliente, do Centro Distrital de Braga, competindo-lhe supervisionar, fiscalizar e orientar o encaminhamento e a resposta às reclamações dos clientes, provenientes dos diversos canais de atendimento, bem como emitir pareceres e uniformizar procedimentos e respostas a prestar às mais diversas entidades; gerir e administrar a comunicação proveniente da caixa de correio eletrónico do Centro Distrital de Braga; coordenar e apoiar no tratamento e resposta às interações provenientes do balcão digital da segurança social. Foi, por diversas vezes, orientadora de estágios, de trabalhadores a integrar na carreira e categoria de técnico superior e de assistente técnico.
+[…]
 
 318721866

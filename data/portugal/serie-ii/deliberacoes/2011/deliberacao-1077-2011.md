@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 1077/2011
 
-Nos termos do disposto nos n.os 1 e 3, do artigo 95.º, do Regime Jurídico das Instituições de Ensino Superior, constante da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, no n.º 1 e n.º 2, do artigo 35.º dos Estatutos da Universidade do Algarve e nos artigos 35.º a 41.º do Código de Procedimento Administrativo, o Conselho de Gestão da Universidade do Algarve, em reunião realizada em 28 de Fevereiro de 2011, deliberou delegar no Presidente da Comissão Coordenadora do Departamento de Ciências Biomédicas e Medicina, da Universidade do Algarve, Professor Doutor José Manuel Castelhano Ribeiro Ponte, as competências e os poderes necessários para a prática dos seguintes actos referentes ao Departamento de Ciências Biomédicas e Medicina:
+Nos termos do disposto nos n.os 1 e 3, do artigo 95.º, do Regime Jurídico das Instituições de Ensino Superior, constante da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, no n.º 1 e n.º 2, do artigo 35.º dos Estatutos da Universidade do Algarve e nos artigos 35.º a 41.º do Código de Procedimento Administrativo, o Conselho de Gestão da Universidade do Algarve, em reunião realizada em 28 de Fevereiro de 2011, deliberou delegar no Presidente da Comissão Coordenadora do Departamento de Ciências Biomédicas e Medicina, da Universidade do Algarve, Professor Doutor [nome], as competências e os poderes necessários para a prática dos seguintes actos referentes ao Departamento de Ciências Biomédicas e Medicina:
 
 1 - Autorizar a participação em congressos, seminários, reuniões, colóquios, jornadas e outras actividades no País, de pessoal docente e não docente e as respectivas deslocações, com possibilidade de utilização de veículo próprio, via aérea ou de outro meio de transporte, desde que tenham cobertura orçamental, através da dotação atribuída ao Departamento, ou não envolvam encargos para a Instituição;
 

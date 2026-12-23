@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:837097184:por
 title: Despacho n.º 570/2024
 short_title: null
-summary: Nomeia o professor Jorge Manuel Ferreira Morgado como vice-presidente para a Qualidade, Planeamento e Operações do
-  Instituto Superior Técnico
+summary: Nomeia o professor [nome] como vice-presidente para a Qualidade, Planeamento e Operações do Instituto Superior Técnico
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Despacho n.º 570/2024
 
-Designo, ao abrigo da alínea n) do n.º 4 do Artigo 13.º dos Estatutos do Instituto Superior Técnico, o Professor Jorge Manuel Ferreira Morgado como Vice-Presidente para a Qualidade, Planeamento e Operações deste Instituto.
+Designo, ao abrigo da alínea n) do n.º 4 do Artigo 13.º dos Estatutos do Instituto Superior Técnico, o Professor [nome] como Vice-Presidente para a Qualidade, Planeamento e Operações deste Instituto.
 
 3 de janeiro de 2024. - O Presidente do Instituto Superior Técnico, Rogério Anacleto Cordeiro Colaço.
 

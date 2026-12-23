@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,26 +96,26 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 TPAA:
 
-ASPOFG TPAA 134407-C, Bruno João Goncalves Ribeiro, AT1
+ASPOFG TPAA [número], [nome], AT1
 
-ASPOFG TPAA 134410-C, Nuno Miguel Rodrigues Fernandes, BA4
+ASPOFG TPAA [número], [nome], BA4
 
-ASPOFG TPAA 134408-A, Cláudia Alexandra Malpique Pires, DFFA
+ASPOFG TPAA [número], [nome], DFFA
 
-ASPOFG TPAA 134405-G, Bruno Daniel Pacheco Pinto, CFMTFA
+ASPOFG TPAA [número], [nome], CFMTFA
 
-ASPOFG TPAA 134411-A, Miguel Ângelo Paulino da Silva, CFMTFA
+ASPOFG TPAA [número], [nome], CFMTFA
 
 TABST:
 
-ASPOFG TABST 134446-F, Pedro Jorge de Melo Marques, ISFA
+ASPOFG TABST [número], [nome], ISFA
 
-ASPOFG TABST 134443-K, Liliana Isabel Abrantes Ribeiro, SDFA
+ASPOFG TABST [número], [nome], SDFA
 
-ASPOFG TABST 134442-A, Leonor Pereira Teles de Meneses, DE
+ASPOFG TABST [número], [nome], DE
 
-ASPOFG TABST 134447-B, João Miguel da Luz de Matos, CFMTFA
+ASPOFG TABST [número], [nome], CFMTFA
 
 Contam a antiguidade e os efeitos administrativos desde 08JUL06.
 
-11 de Abril de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+11 de Abril de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

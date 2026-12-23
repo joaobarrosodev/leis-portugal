@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 # Declaração de Retificação n.º 440/2026/2
 
-Retificação ao procedimento concursal comum para a carreira/categoria de técnico superior, área de psicologia, na modalidade de contrato de trabalho em funções públicas, para desempenhar funções no Agrupamento de Escolas Manuel Ferreira Patrício de Évora, tendo em vista o preenchimento dos postos de trabalho infra identificados, previstos e não ocupados:
+Retificação ao procedimento concursal comum para a carreira/categoria de técnico superior, área de psicologia, na modalidade de contrato de trabalho em funções públicas, para desempenhar funções no Agrupamento de Escolas [nome], tendo em vista o preenchimento dos postos de trabalho infra identificados, previstos e não ocupados:
 
 Assim, onde se lê:
 
@@ -96,6 +98,6 @@ deve ler-se:
 
 Em tudo o que não se referencia, vigora o que consta do aviso publicado.
 
-19 de maio de 2026. - O Diretor do Agrupamento de Escolas Manuel Ferreira Patrício, Évora, Manuel Dinis Passinhas Cabeça.
+19 de maio de 2026. - O Diretor do Agrupamento de Escolas [nome], Évora, Manuel Dinis Passinhas Cabeça.
 
 320002037

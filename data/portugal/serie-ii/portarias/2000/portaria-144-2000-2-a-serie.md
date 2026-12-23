@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 # Portaria n.º 144/2000 (2.ª série)
 
-Portaria n.º 144/2000 (2.ª série). - Considerando que o licenciado José Luís Silva Lourenço, ao tempo técnico superior principal do quadro da extinta Direcção-Geral de Inspecção Económica, interpôs recurso contencioso do despacho de 19 de Outubro de 1988, do Secretário de Estado do Comércio Interno, que lhe indeferiu o recurso hierárquico interposto do despacho de 27 de Setembro de 1988, do director-geral de Inspecção Económica, que homologou a lista de classificação final dos candidatos ao concurso interno geral de acesso, aberto por aviso publicado no Diário da República, 2.ª série, n.º 104, de 5 de Maio de 1988, para preenchimento de cinco vagas de assessor da carreira de técnico superior do quadro da Direcção-Geral de Inspecção Económica;
+Portaria n.º 144/2000 (2.ª série). - Considerando que o licenciado [nome], ao tempo técnico superior principal do quadro da extinta Direcção-Geral de Inspecção Económica, interpôs recurso contencioso do despacho de 19 de Outubro de 1988, do Secretário de Estado do Comércio Interno, que lhe indeferiu o recurso hierárquico interposto do despacho de 27 de Setembro de 1988, do director-geral de Inspecção Económica, que homologou a lista de classificação final dos candidatos ao concurso interno geral de acesso, aberto por aviso publicado no Diário da República, 2.ª série, n.º 104, de 5 de Maio de 1988, para preenchimento de cinco vagas de assessor da carreira de técnico superior do quadro da Direcção-Geral de Inspecção Económica;
 
 Considerando que, por Acórdão da 1.ª Secção de 7 de Outubro de 1993, confirmado pelo Acórdão do pleno do Contencioso Administrativo de 25 de Junho de 1996, o Supremo Tribunal Administrativo anulou o acto recorrido;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,15 +91,15 @@ validation:
 
 Portaria n.º 1533/2002 (2.ª série). - Por portaria de 1 de Outubro de 2002 do GEN CEME, ingressaram nos QP no quadro técnico de transportes e foram promovidos ao posto de alferes, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-ASP OF AL GRAD (09588187) Nuno José Lima Morais - BST - 15,36.
+ASP OF AL GRAD ([número]) [nome] - BST - 15,36.
 
-ASP OF AL GRAD (18019687) António Marcelino Monteiro Pereira - EPST - 14,52.
+ASP OF AL GRAD ([número]) [nome] - EPST - 14,52.
 
-ASP OF AL GRAD (13397386) Manuel Pires Lourenço - BST - 14,51.
+ASP OF AL GRAD ([número]) [nome] - BST - 14,51.
 
-ASP OF AL GRAD (07891588) Luís André Lourenço Rodrigues - BatApSvç/BMI - 14,17.
+ASP OF AL GRAD ([número]) [nome] - BatApSvç/BMI - 14,17.
 
-ASP OF AL GRAD (06635485) João Miguel Tavares Gurgo Cirne - EPST - 13,88.
+ASP OF AL GRAD ([número]) [nome] - EPST - 13,88.
 
 Estes oficiais contam a antiguidade desde 1 de Outubro de 2002, data a partir da qual têm direito ao vencimento do novo posto, ficando integrados no escalão 1 da estrutura remuneratória do posto de alferes, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

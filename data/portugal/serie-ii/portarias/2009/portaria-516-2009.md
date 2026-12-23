@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 516/2009
 
-Lotação completa e normal do N. R. P. Bacamarte, patrulhas da classe Cacine, corvetas das classes Baptista de Andrade - Modificadas e João Coutinho, navios hidrográficos da classe D. Carlos I, N. R. P. Schultz Xavier e patrulhas oceânicos da classe Viana do Castelo.
+Lotação completa e normal do N. R. P. Bacamarte, patrulhas da classe Cacine, corvetas das classes [nome] - Modificadas e [nome], navios hidrográficos da classe [nome] I, [nome] e patrulhas oceânicos da classe Viana do Castelo.
 
 Manda o Chefe do Estado-Maior da Armada, no uso da competência que lhe é conferida pelo artigo 8.º da [Lei n.º 111/91](https://diariodarepublica.pt/dr/detalhe/lei/111-1991-404104), de 29 de Agosto (LOBOFA) e nos termos do disposto no artigo 1.11 do Regulamento Interno das Forças e Unidades Navais, o seguinte:
 
@@ -114,11 +116,11 @@ Manda o Chefe do Estado-Maior da Armada, no uso da competência que lhe é confe
 
 2 - No anexo à Portaria de 8 de Junho de 1989 (2.ª série) do Almirante Chefe do Estado-Maior da Armada, publicada em 19 de Junho, com a alteração introduzida pela [Portaria n.º 479/2002](https://diariodarepublica.pt/dr/detalhe/portaria/479-2002-287991) (2.ª série), de 13 de Março, do Almirante Chefe do Estado-Maior da Armada, que estabelece a lotação completa e normal dos navios-patrulha da classe "Cacine", a menção «Enfermeiros: Primeiro-sargento ou segundo-sargento», é substituída por «Enfermeiros e Técnicos de Diagnóstico e Terapêutica: Primeiro-sargento, segundo-sargento ou subsargento».
 
-3 - No anexo à [Portaria n.º 418/99](https://diariodarepublica.pt/dr/detalhe/portaria/418-1999-311202) (2.ª série), de 26 de Abril, do Almirante Chefe do Estado-Maior da Armada, que estabelece a lotação completa e normal dos navios da classe "Baptista de Andrade Mod." e da classe "João Coutinho", a menção «Enfermeiros: Primeiro-sargento ou segundo-sargento» é substituída por «Enfermeiros e Técnicos de Diagnóstico e Terapêutica: Primeiro-sargento, segundo-sargento ou subsargento».
+3 - No anexo à [Portaria n.º 418/99](https://diariodarepublica.pt/dr/detalhe/portaria/418-1999-311202) (2.ª série), de 26 de Abril, do Almirante Chefe do Estado-Maior da Armada, que estabelece a lotação completa e normal dos navios da classe "[nome]." e da classe "[nome]", a menção «Enfermeiros: Primeiro-sargento ou segundo-sargento» é substituída por «Enfermeiros e Técnicos de Diagnóstico e Terapêutica: Primeiro-sargento, segundo-sargento ou subsargento».
 
-4 - No anexo à [Portaria n.º 604/99](https://diariodarepublica.pt/dr/detalhe/portaria/604-1999-426752) (2.ª série), de 12 de Junho, do Almirante Chefe do Estado-Maior da Armada, com a alteração introduzida pela [Portaria n.º 479/2002](https://diariodarepublica.pt/dr/detalhe/portaria/479-2002-287991) (2.ª série), de 13 de Março, do Almirante Chefe do Estado-Maior da Armada, que estabelece a lotação completa e normal dos navios da classe "D. Carlos I", a menção «Enfermeiros: Primeiro-sargento ou segundo-sargento» é substituída por «Enfermeiros e Técnicos de Diagnóstico e Terapêutica: Primeiro-sargento, segundo-sargento ou subsargento».
+4 - No anexo à [Portaria n.º 604/99](https://diariodarepublica.pt/dr/detalhe/portaria/604-1999-426752) (2.ª série), de 12 de Junho, do Almirante Chefe do Estado-Maior da Armada, com a alteração introduzida pela [Portaria n.º 479/2002](https://diariodarepublica.pt/dr/detalhe/portaria/479-2002-287991) (2.ª série), de 13 de Março, do Almirante Chefe do Estado-Maior da Armada, que estabelece a lotação completa e normal dos navios da classe "[nome] I", a menção «Enfermeiros: Primeiro-sargento ou segundo-sargento» é substituída por «Enfermeiros e Técnicos de Diagnóstico e Terapêutica: Primeiro-sargento, segundo-sargento ou subsargento».
 
-5 - No anexo à [Portaria n.º 997/2001](https://diariodarepublica.pt/dr/detalhe/portaria/997-2001-516548) (2.ª série), de 4 de Junho, do Almirante Chefe do Estado-Maior da Armada, com as alterações introduzidas pelas Portarias n.º 1870/2001 (2.ª série), de 20 de Novembro, n.º 479/2002 (2.ª série), de 13 de Março, n.º 1196/2003 (2.ª série), de 24 de Setembro, e n.º 536/2005 (2.ª série), de 4 de Maio, do Almirante Chefe do Estado-Maior da Armada, que estabelece a lotação completa e normal do N.R.P. "Schultz Xavier", a menção «Enfermeiros: Primeiro-sargento ou segundo-sargento» é substituída por «Enfermeiros e Técnicos de Diagnóstico e Terapêutica: Primeiro-sargento, segundo-sargento ou subsargento».
+5 - No anexo à [Portaria n.º 997/2001](https://diariodarepublica.pt/dr/detalhe/portaria/997-2001-516548) (2.ª série), de 4 de Junho, do Almirante Chefe do Estado-Maior da Armada, com as alterações introduzidas pelas Portarias n.º 1870/2001 (2.ª série), de 20 de Novembro, n.º 479/2002 (2.ª série), de 13 de Março, n.º 1196/2003 (2.ª série), de 24 de Setembro, e n.º 536/2005 (2.ª série), de 4 de Maio, do Almirante Chefe do Estado-Maior da Armada, que estabelece a lotação completa e normal do N.R.P. "[nome]", a menção «Enfermeiros: Primeiro-sargento ou segundo-sargento» é substituída por «Enfermeiros e Técnicos de Diagnóstico e Terapêutica: Primeiro-sargento, segundo-sargento ou subsargento».
 
 6 - No anexo à [Portaria n.º 751/2005](https://diariodarepublica.pt/dr/detalhe/portaria/751-2005-245311) (2.ª série), de 19 de Julho, do Almirante Chefe do Estado-Maior da Armada, que estabelece a lotação completa e normal, provisória, dos navios da classe "Viana do Castelo", a menção «Enfermeiros: Primeiro-sargento ou segundo-sargento» é substituída por «Enfermeiros e Técnicos de Diagnóstico e Terapêutica: Primeiro-sargento, segundo-sargento ou subsargento».
 

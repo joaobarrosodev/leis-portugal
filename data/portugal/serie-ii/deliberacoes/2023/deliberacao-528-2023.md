@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 528/2023
 
-Na sequência do Procedimento concursal comum conducente ao preenchimento de 1 (um) posto de trabalho na categoria de enfermeiro gestor, das carreiras de enfermagem e especial de enfermagem, para Serviço da área médica do Hospital Nossa Senhora da Assunção, aberto pelo [Aviso n.º 22895/2022](https://diariodarepublica.pt/dr/detalhe/aviso/22895-2022-204119636), publicado no Diário da República, 2.ª série, n.º 231, de 30 de novembro e, por deliberação do Conselho de Administração da Unidade Local de Saúde da Guarda, E. P. E. de 4 de abril de 2023, é nomeado o enfermeiro especialista, José António da Costa Fonseca, na categoria de enfermeiro gestor, para Serviço da área médica do Hospital Nossa Senhora da Assunção, com efeitos a 17 de março de 2023.
+Na sequência do Procedimento concursal comum conducente ao preenchimento de 1 (um) posto de trabalho na categoria de enfermeiro gestor, das carreiras de enfermagem e especial de enfermagem, para Serviço da área médica do Hospital Nossa Senhora da Assunção, aberto pelo [Aviso n.º 22895/2022](https://diariodarepublica.pt/dr/detalhe/aviso/22895-2022-204119636), publicado no Diário da República, 2.ª série, n.º 231, de 30 de novembro e, por deliberação do Conselho de Administração da Unidade Local de Saúde da Guarda, E. P. E. de 4 de abril de 2023, é nomeado o enfermeiro especialista, [nome], na categoria de enfermeiro gestor, para Serviço da área médica do Hospital Nossa Senhora da Assunção, com efeitos a 17 de março de 2023.
 
 28 de abril de 2023. - A Diretora do Serviço de Recursos Humanos, Dr.ª Isabel Lobão.
 

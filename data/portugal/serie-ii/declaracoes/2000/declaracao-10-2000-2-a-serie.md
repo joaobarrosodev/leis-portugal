@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 10/2000 (2.ª série)
 
-Declaração n.º 10/2000 (2.ª série). - Para os devidos efeitos se declara que Fernando Jorge Caldas Real Nunes, único candidato classificado no concurso interno de acesso geral para o preenchimento de um lugar vago na categoria de programador-adjunto de 1.ª classe da carreira de programador (de dotação global de lugares de programador-adjunto de 2.ª classe até programador-adjunto de 1.ª classe) do grupo de pessoal de informática do quadro de pessoal da Biblioteca Nacional, a que se refere o aviso publicado no Diário da República, 2.ª série, n.º 181, de 5 de Agosto de 1999, rectificado no Diário da República, 2.ª série, n.º 196, de 23 de Agosto de 1999, foi retirado da lista de classificação final, por ter recusado ser provido no lugar a que tem direito de acordo com a sua ordenação, considerando-se desta forma, deserto o referido concurso.
+Declaração n.º 10/2000 (2.ª série). - Para os devidos efeitos se declara que [nome], único candidato classificado no concurso interno de acesso geral para o preenchimento de um lugar vago na categoria de programador-adjunto de 1.ª classe da carreira de programador (de dotação global de lugares de programador-adjunto de 2.ª classe até programador-adjunto de 1.ª classe) do grupo de pessoal de informática do quadro de pessoal da Biblioteca Nacional, a que se refere o aviso publicado no Diário da República, 2.ª série, n.º 181, de 5 de Agosto de 1999, rectificado no Diário da República, 2.ª série, n.º 196, de 23 de Agosto de 1999, foi retirado da lista de classificação final, por ter recusado ser provido no lugar a que tem direito de acordo com a sua ordenação, considerando-se desta forma, deserto o referido concurso.
 
 29 de Dezembro de 1999. - O Chefe de Repartição, Luís R. Aragão.

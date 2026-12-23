@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,7 +145,7 @@ O artigo 18.º do Regulamento do Plano Diretor Municipal de Alcobaça passa a te
 
 «Artigo 18.º
 
-A área abrangida pelo Plano de Recuperação e Ordenamento da Lagoa de Óbidos, Concha de São Martinho do Porto e Orla Litoral Intermédia, delimitada na planta de condicionantes/servidões e restrições de utilidade pública é regulamentada pelo [Decreto Regulamentar n.º 32/93](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/32-1993-668523), de 15 de outubro, e planta de ordenamento, sem prejuízo do Capítulo IV - Regimes de Proteção e Salvaguarda.»
+A área abrangida pelo Plano de Recuperação e Ordenamento da Lagoa de Óbidos, [nome], delimitada na planta de condicionantes/servidões e restrições de utilidade pública é regulamentada pelo [Decreto Regulamentar n.º 32/93](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/32-1993-668523), de 15 de outubro, e planta de ordenamento, sem prejuízo do Capítulo IV - Regimes de Proteção e Salvaguarda.»
 
 ###### Artigo 3.º
 

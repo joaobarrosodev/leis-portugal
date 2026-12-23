@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:167846668:por
 title: Regulamento n.º 680/2021
 short_title: null
-summary: Regulamento dos Concursos Especiais de Acesso e Ingresso no Ensino Superior da Escola Superior de Saúde Egas Moniz
+summary: Regulamento dos Concursos Especiais de Acesso e Ingresso no Ensino Superior da Escola Superior de Saúde [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ Regulamento dos Concursos Especiais de Acesso e Ingresso no Ensino Superior
 
 ###### Artigo 1.º — Objeto e âmbito
 
-1 - O presente Regulamento disciplina os regimes de acesso e ingresso ao ensino superior na Escola Superior de Saúde Egas Moniz (ESSEM), através dos concursos especiais.
+1 - O presente Regulamento disciplina os regimes de acesso e ingresso ao ensino superior na Escola Superior de Saúde [nome] (ESSEM), através dos concursos especiais.
 
 2 - Os regimes regulados pelo presente Regulamento aplicam-se ao acesso e ingresso na ESSEM para a frequência de ciclos de estudos de licenciatura, adiante genericamente designados por cursos.
 

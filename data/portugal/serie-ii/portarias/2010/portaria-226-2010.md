@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3419389:por
 title: Portaria n.º 226/2010
 short_title: null
-summary: Concede a medalha da defesa nacional de 4.ª classe à assistente operacional Maria Adelaide Reis Lucena
+summary: Concede a medalha da defesa nacional de 4.ª classe à assistente operacional [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 226/2010
 
-Louvo a assistente operacional (NMEC 92039681) Maria Adelaide Reis Lucena pela forma extraordinariamente empenhada e muito eficiente como desempenhou as funções que lhe foram cometidas, ao longo de 28 anos e 7 meses que prestou serviço no ex-Instituto de Altos Estudos Militares (ex-IAEM) e, posteriormente, no Instituto de Estudos Superiores Militares (IESM).
+Louvo a assistente operacional (NMEC [número]) [nome] pela forma extraordinariamente empenhada e muito eficiente como desempenhou as funções que lhe foram cometidas, ao longo de 28 anos e 7 meses que prestou serviço no ex-Instituto de Altos Estudos Militares (ex-IAEM) e, posteriormente, no Instituto de Estudos Superiores Militares (IESM).
 
 Dedicando ao serviço um inexcedível zelo e aptidão, demonstrou permanentemente uma elevada competência técnico-profissional que muito contribuiu para a excelência do funcionamento da Lavandaria, de que era responsável, quer na lavagem e engomadoria de roupas quer nas tarefas inerentes à limpeza da antiga CCS/ex-IAEM, onde o seu desempenho constituiu uma mais-valia para o cumprimento da missão do Instituto.
 
-Merece ainda especial realce a disponibilidade que a assistente operacional Maria Adelaide Reis Lucena sempre manifestou quando foi necessário prolongar as suas tarefas para além do seu horário estabelecido, tornando-se uma excelente colaboradora do Instituto.
+Merece ainda especial realce a disponibilidade que a assistente operacional [nome] sempre manifestou quando foi necessário prolongar as suas tarefas para além do seu horário estabelecido, tornando-se uma excelente colaboradora do Instituto.
 
-Atento quanto precede, por ao longo da sua carreira ter revelado elevada competência, excepcional desempenho e relevantes qualidades pessoais, considero que o excelente desempenho da assistente operacional Maria Adelaide Reis Lucena tem contribuído de forma significativa para a eficiência, prestígio e cumprimento da missão do Instituto de Estudos Superiores Militares e consequentemente do Ministério da Defesa Nacional.
+Atento quanto precede, por ao longo da sua carreira ter revelado elevada competência, excepcional desempenho e relevantes qualidades pessoais, considero que o excelente desempenho da assistente operacional [nome] tem contribuído de forma significativa para a eficiência, prestígio e cumprimento da missão do Instituto de Estudos Superiores Militares e consequentemente do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto no artigo 25.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 4.ª classe à assistente operacional Maria Adelaide Reis Lucena.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto no artigo 25.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 4.ª classe à assistente operacional [nome].
 
 2 de Março de 2010. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1235918:por
 title: Portaria n.º 367/2012
 short_title: null
-summary: Concede a medalha naval de Vasco da Gama ao engenheiro José Agostinho Ribau Esteves
+summary: Concede a medalha naval de Vasco da Gama ao engenheiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +84,9 @@ validation:
 
 # Portaria n.º 367/2012
 
-O Senhor Engenheiro José Agostinho Ribau Esteves desempenha as funções de Presidente da Câmara Municipal de Ílhavo desde 1997, e as de Presidente da Direção da Associação Oceano XXI desde o início do corrente ano.
+O Senhor Engenheiro [nome] desempenha as funções de Presidente da Câmara Municipal de Ílhavo desde 1997, e as de Presidente da Direção da Associação Oceano XXI desde o início do corrente ano.
 
-No decurso deste período de cerca de 14 anos ao leme da Câmara de Ílhavo, o Senhor Engenheiro Ribau Esteves foi responsável pelo incremento da extensa relação institucional entre a Edilidade a que preside e a Marinha, nomeadamente na valorização da cultura, da economia e do conhecimento do mar, a que não será alheio o facto de ter estudado na Escola Naval.
+No decurso deste período de cerca de 14 anos ao leme da Câmara de Ílhavo, o Senhor Engenheiro [nome] foi responsável pelo incremento da extensa relação institucional entre a Edilidade a que preside e a Marinha, nomeadamente na valorização da cultura, da economia e do conhecimento do mar, a que não será alheio o facto de ter estudado na Escola Naval.
 
 Com efeito, o excelente nível de cooperação entre as duas instituições tem contribuído assinalavelmente para a resolução de matérias comuns e para o aumento da consciência da sociedade portuguesa para os assuntos relacionados com o mar.
 
@@ -94,11 +96,11 @@ Outros projetos foram sendo desenvolvidos, de que se destacam a cooperação ent
 
 Como corolário de uma relação duradoura e profícua, o Município de Ílhavo agraciou a Marinha, em 2011, com a sua mais importante condecoração honorífica, a medalha de Ouro do Concelho, o que muito honrou a Marinha e estreitou ainda mais os laços de colaboração existentes.
 
-Este extenso rol de ações cooperativas entre as gentes da Ria e a Marinha muito deve à inestimável riqueza humana, invulgar capacidade de iniciativa, empenho e permanente disponibilidade do Senhor Engenheiro Ribau Esteves para, com as suas ideias e propostas, contribuir para o desenvolvimento das atividades relacionadas com o mar.
+Este extenso rol de ações cooperativas entre as gentes da Ria e a Marinha muito deve à inestimável riqueza humana, invulgar capacidade de iniciativa, empenho e permanente disponibilidade do Senhor Engenheiro [nome] para, com as suas ideias e propostas, contribuir para o desenvolvimento das atividades relacionadas com o mar.
 
-Pelo exposto, é de elementar justiça enaltecer a extraordinária obra realizada pelo Senhor Engenheiro Ribau Esteves, no desenvolvimento, promoção e divulgação da história e da cultura naval, na preservação e modernização desse património, clara aposta na transformação e no progresso de Portugal.
+Pelo exposto, é de elementar justiça enaltecer a extraordinária obra realizada pelo Senhor Engenheiro [nome], no desenvolvimento, promoção e divulgação da história e da cultura naval, na preservação e modernização desse património, clara aposta na transformação e no progresso de Portugal.
 
-Assim, manda o Chefe do Estado-Maior da Armada, nos termos do artigo 3.º do Decreto-Lei n.º 49052 de 11 de junho de 1969, conceder a Medalha Naval de "Vasco da Gama" ao Senhor Engenheiro José Agostinho Ribau Esteves.
+Assim, manda o Chefe do Estado-Maior da Armada, nos termos do artigo 3.º do Decreto-Lei n.º 49052 de 11 de junho de 1969, conceder a Medalha Naval de "Vasco da Gama" ao Senhor Engenheiro [nome].
 
 17 de maio de 2012. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

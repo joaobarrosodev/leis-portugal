@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 760/2002 - AP. - Por deliberação de 14 de Fevereiro de 2002 do conselho de administração do Hospital de São Gonçalo:
 
-Jorge Alberto Mendes da Rocha Brochado - nomeado, precedendo concurso, assessor superior - ramo farmacêutico, da carreira técnica superior de saúde, do quadro de pessoal do Hospital de São Gonçalo, por urgente conveniência de serviço, a partir de 15 de Fevereiro de 2002. (Não carece de visto nem anotação do Tribunal de Contas.)
+[nome] - nomeado, precedendo concurso, assessor superior - ramo farmacêutico, da carreira técnica superior de saúde, do quadro de pessoal do Hospital de São Gonçalo, por urgente conveniência de serviço, a partir de 15 de Fevereiro de 2002. (Não carece de visto nem anotação do Tribunal de Contas.)
 
 25 de Fevereiro de 2002. - O Administrador-Delegado, Vítor Manuel da Silva Macedo.

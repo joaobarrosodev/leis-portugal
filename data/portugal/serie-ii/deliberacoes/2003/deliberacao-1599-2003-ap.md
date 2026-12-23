@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1599/2003 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 10 de Outubro de 2003:
 
-Isabel Maria Coelho Martins Pinto Rosa Dias, enfermeira especialista, do quadro do Hospital de D. Estefânia - autorizada a prorrogação do regime de trabalho de horário acrescido (quarenta e duas horas semanais), por mais um ano, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 24 de Maio de 2003.
+[nome], enfermeira especialista, do quadro do Hospital de D. Estefânia - autorizada a prorrogação do regime de trabalho de horário acrescido (quarenta e duas horas semanais), por mais um ano, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 24 de Maio de 2003.
 
 22 de Outubro de 2003. - Pelo Conselho de Administração, a Administradora-Delegada, Fernanda Gíria.

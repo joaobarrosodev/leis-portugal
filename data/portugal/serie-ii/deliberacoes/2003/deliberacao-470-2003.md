@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,39 +94,39 @@ Candidatos aprovados
 
 ... Valores
 
-1.º Paula Cristina Ferraz Pereira Duque Gil ... 16,16
+1.º [nome] ... 16,16
 
-2.º José António de Freitas Serra ... 15,90
+2.º [nome] ... 15,90
 
-3.º António José de Sousa Rocha ... 15,88
+3.º [nome] ... 15,88
 
-4.º Elsi do Carmo Ramos ... 15,83
+4.º [nome] ... 15,83
 
-5.º Jaquelina Maria Silva Guerreiro de Barros ... 14,14
+5.º [nome] ... 14,14
 
-6.º Maria José Delgado Marques Ferreira ... 12,77
+6.º [nome] ... 12,77
 
-7.º Estela Maria Guerreiro Varanda ... 12,63
+7.º [nome] ... 12,63
 
-8.º Domingos Manuel Quintas Malato ... 12,52
+8.º [nome] ... 12,52
 
-9.º Ana Cristina Mendes Gaspar Lousa ... 11,94
+9.º [nome] ... 11,94
 
-10.º Maria de Jesus Maceiras Cabeçadas ... 11,60
+10.º [nome] ... 11,60
 
-11.º Maria Paula Camilo Ribeiro ... 11,10
+11.º [nome] ... 11,10
 
 Candidatos não aprovados
 
-Ana Maria Lanita Pires (ver nota a).
+[nome] (ver nota a).
 
-Maria do Carmo Malagueta Moreno (ver nota a).
+[nome] (ver nota a).
 
-Maria Isabel Dias da Costa Malheiro (ver nota b).
+[nome] (ver nota b).
 
-Paula Alexandre Antunes do Espírito Santo Pinto (ver nota b).
+[nome] (ver nota b).
 
-Rosa Maria Lopes Martins da Silveira Dias Teodoro (ver nota b).
+[nome] (ver nota b).
 
 (nota a) Excluída por não obter classificação superior a 9,50 na prova de avaliação curricular.
 

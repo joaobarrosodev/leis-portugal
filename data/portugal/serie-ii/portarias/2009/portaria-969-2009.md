@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Quadro de Oficiais TABST:
 
 ALF, o:
 
-ALF TABST 133150 H, Rogério Paulo Botas Tomas, BA11.
+ALF TABST [número] H, [nome], BA11.
 
 Conta a antiguidade e os efeitos administrativos desde 01OUT07.
 
 Preenche vaga em aberto no respectivo Quadro.
 
-É colocado na respectiva lista de antiguidade imediatamente à direita do TEN/TABST 130589-D Carlos Alberto da Silva Pereira.
+É colocado na respectiva lista de antiguidade imediatamente à direita do TEN/TABST [número] [nome].
 
 Mantém o escalão remuneratório em que se encontra.
 

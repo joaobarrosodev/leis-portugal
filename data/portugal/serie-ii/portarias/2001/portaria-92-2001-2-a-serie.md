@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Constatando que a estrutura de apoio técnico do Observatório do QCA III já se
 
 Manda o Governo, pela Ministra do Planeamento, ao abrigo do n.º 3 do artigo 21.º do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, o seguinte:
 
-1.º - 1 - A coordenação do Observatório do QCA III, doravante designado Observatório, é assegurada pelo Dr. Nuno Gonçalo Castelo Vitorino.
+1.º - 1 - A coordenação do Observatório do QCA III, doravante designado Observatório, é assegurada pelo Dr. [nome].
 
 2 - O Observatório é composto pelo coordenador, nomeado nos termos do número anterior, e por especialistas em matérias relacionadas com o QCA III, a nomear por despacho do Ministro do Planeamento.
 

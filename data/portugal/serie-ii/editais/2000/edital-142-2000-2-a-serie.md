@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,17 +170,17 @@ c) Experiência em departamento de educação permanente.
 
 13 - O júri do concurso terá a seguinte composição:
 
-Presidente - Dr. Luís Manuel Capelo Martins - subdirector da Escola Superior de Enfermagem da Guarda.
+Presidente - Dr. [nome] - subdirector da Escola Superior de Enfermagem da Guarda.
 
-1.º vogal - Abílio Madeira Figueiredo, professor-adjunto da Escola Superior de Enfermagem da Guarda.
+1.º vogal - [nome], professor-adjunto da Escola Superior de Enfermagem da Guarda.
 
-2.º vogal - Fernanda Maria Trindade Lopes, assistente do 1.º triénio da Escola Superior de Enfermagem da Guarda.
+2.º vogal - [nome], assistente do 1.º triénio da Escola Superior de Enfermagem da Guarda.
 
 Suplentes:
 
-Ezequiel Martins Carrondo, assistente do 1.º triénio da Escola Superior de Enfermagem da Guarda.
+[nome], assistente do 1.º triénio da Escola Superior de Enfermagem da Guarda.
 
-Maria Hermínia Nunes Barbosa, assistente do 1.º triénio da Escola Superior de Enfermagem da Guarda.
+[nome], assistente do 1.º triénio da Escola Superior de Enfermagem da Guarda.
 
 O primeiro vogal efectivo substitui o presidente nas suas faltas e impedimentos.
 

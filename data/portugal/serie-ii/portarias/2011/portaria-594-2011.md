@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3394054:por
 title: Portaria n.º 594/2011
 short_title: null
-summary: Concessão da medalha de serviços distintos, grau ouro, ao general Luís Evangelista Esteves de Araújo
+summary: Concessão da medalha de serviços distintos, grau ouro, ao general [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Portaria n.º 594/2011
 
-Louvo o general Luís Evangelista Esteves de Araújo pela forma notável e extraordinariamente competente como tem vindo a desempenhar as exigentes funções de Chefe do Estado-Maior-General das Forças Armadas.
+Louvo o general [nome] pela forma notável e extraordinariamente competente como tem vindo a desempenhar as exigentes funções de Chefe do Estado-Maior-General das Forças Armadas.
 
-A postura institucional e pessoal do general Luís Evangelista Esteves de Araújo, pautada por um elevadíssimo sentido de serviço público e de salvaguarda dos superiores interesses do País, leva-me a considerar que o valor dos serviços por si prestados devem ser considerados extraordinários, muito relevantes e distintíssimos.
+A postura institucional e pessoal do general [nome], pautada por um elevadíssimo sentido de serviço público e de salvaguarda dos superiores interesses do País, leva-me a considerar que o valor dos serviços por si prestados devem ser considerados extraordinários, muito relevantes e distintíssimos.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, atento o disposto nos artigos 13.º e 14.º do mesmo diploma, concedo a medalha de serviços distintos, grau ouro ao general Luís Evangelista Esteves de Araújo, porquanto considero que da sua acção tem resultado lustre e honra para as Forças Armadas, para a defesa nacional e para Portugal.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, atento o disposto nos artigos 13.º e 14.º do mesmo diploma, concedo a medalha de serviços distintos, grau ouro ao general [nome], porquanto considero que da sua acção tem resultado lustre e honra para as Forças Armadas, para a defesa nacional e para Portugal.
 
 16 de Junho de 2011. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

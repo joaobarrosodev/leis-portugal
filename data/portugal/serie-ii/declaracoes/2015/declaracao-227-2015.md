@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ validation:
 
 # Declaração n.º 227/2015
 
-Por despacho de S. Ex.ª a Ministra da Administração Interna, de 6 de outubro de 2015, foi aplicada a pena disciplinar de separação de serviço, ao Guarda NM 1970372, João Manuel Ferreira Pinto, nos termos do disposto no artigo 27.º, n.º 2 alínea e) e artigo 33.º, conjugados com a alínea c) do n.º 2 do artigo 41.º, todos do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de setembro e alterado pela [Lei n.º 66/2014](https://diariodarepublica.pt/dr/detalhe/lei/66-2014-56376286), de 28 de agosto.
+Por despacho de S. Ex.ª a Ministra da Administração Interna, de 6 de outubro de 2015, foi aplicada a pena disciplinar de separação de serviço, ao Guarda NM [número], [nome], nos termos do disposto no artigo 27.º, n.º 2 alínea e) e artigo 33.º, conjugados com a alínea c) do n.º 2 do artigo 41.º, todos do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de setembro e alterado pela [Lei n.º 66/2014](https://diariodarepublica.pt/dr/detalhe/lei/66-2014-56376286), de 28 de agosto.
 
 (Esta Declaração é feita nos termos do artigo 36.º, n.º 3, do Regulamento de Disciplina da Guarda Nacional Republicana aprovado em anexo à [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620) de 1 de setembro, com as alterações introduzidas pela [Lei n.º 66/2014](https://diariodarepublica.pt/dr/detalhe/lei/66-2014-56376286), de 28 de agosto.)
 
-15 de outubro de 2015. - O Diretor de Justiça e Disciplina, José Carlos Alves Gorgulho Santos, Tenente-Coronel.
+15 de outubro de 2015. - O Diretor de Justiça e Disciplina, [nome], Tenente-Coronel.
 
 209041514

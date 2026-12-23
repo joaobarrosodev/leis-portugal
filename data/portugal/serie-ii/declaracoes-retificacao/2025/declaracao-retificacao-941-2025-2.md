@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,11 +107,11 @@ De acordo com o disposto no n.º 2 e n.º 3 do artigo 11.º do Regulamento de pu
 
 Onde se lê:
 
-«Nuno Miguel Henriques Perdigão»
+«[nome]»
 
 deve ler-se:
 
-«Nuno Gonçalo Henriques Perdigão»
+«[nome]»
 
 7 de outubro de 2025. - O Presidente da Junta de Freguesia de Cortiçadas de Lavre e Lavre, José Maria Barroso Fernandes.
 

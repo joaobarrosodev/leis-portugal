@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ validation:
 
 # Edital n.º 248/2006 (2.ª série) - AP
 
-Edital n.º 248/2006 (2.ª série) - AP. - João Manuel Proença Esgalhado, vice-presidente da Câmara Municipal da Covilhã, torna público que a Câmara Municipal, em reunião ordinária realizada em 17 de Março de 2006, deliberou submeter a apreciação pública, pelo prazo de 30 dias a contar da data de publicação do presente edital Diário da República, 2.ª série, nos termos do artigo 118.º do Código do Procedimento Administrativo, o projecto de regulamento de utilização das infra-estruturas desportivas municipais, anexo a este edital, para posterior sujeição ao órgão deliberativo.
+Edital n.º 248/2006 (2.ª série) - AP. - [nome], vice-presidente da Câmara Municipal da Covilhã, torna público que a Câmara Municipal, em reunião ordinária realizada em 17 de Março de 2006, deliberou submeter a apreciação pública, pelo prazo de 30 dias a contar da data de publicação do presente edital Diário da República, 2.ª série, nos termos do artigo 118.º do Código do Procedimento Administrativo, o projecto de regulamento de utilização das infra-estruturas desportivas municipais, anexo a este edital, para posterior sujeição ao órgão deliberativo.
 
 O referido documento encontra-se à disposição do público para consulta nos serviços de atendimento, durante as horas normais de expediente.
 
@@ -678,13 +680,13 @@ O valor das taxas relativo à utilização das piscinas municipais na modalidade
 
 2 - No caso de violação culposa por parte do utente das normas instituídas no presente regulamento que implique o abandono das piscinas municipais, não haverá lugar à restituição da taxa paga pela entrada nas mesmas.
 
-### CAPÍTULO VII — Complexo Desportivo e Estádio Municipal J. Santos Pinto
+### CAPÍTULO VII — Complexo Desportivo e Estádio Municipal J. [nome]
 
 ###### Artigo 51.º — Modalidades desportivas
 
 1 - O campo de futebol principal relvado está afecto à realização de jogos de futebol.
 
-2 - O Estádio Municipal José Santos Pinto fica afecto principalmente a jogos de futebol de equipas federadas, podendo servir para treinos sempre que se justifique a sua utilização.
+2 - O Estádio Municipal José Santos [nome] fica afecto principalmente a jogos de futebol de equipas federadas, podendo servir para treinos sempre que se justifique a sua utilização.
 
 3 - As pistas de atletismo estão afectas à realização de competições e treinos das várias disciplinas do atletismo, tais como corridas, saltos e lançamentos.
 

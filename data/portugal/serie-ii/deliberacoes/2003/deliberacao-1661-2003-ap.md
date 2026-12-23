@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1661/2003 - AP. - Por deliberação do presidente do conselho de administração da Administração Regional de Saúde do Norte de 16 de Outubro de 2003:
 
-Libânia de Jesus Martins, médica - autorizada a concessão do regime de trabalho de dedicação exclusiva com o horário de quarenta e duas horas semanais. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], médica - autorizada a concessão do regime de trabalho de dedicação exclusiva com o horário de quarenta e duas horas semanais. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 6 de Novembro de 2003. - O Coordenador, Álvaro Redondo Moreira de Sousa.

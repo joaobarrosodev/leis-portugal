@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,10 +93,10 @@ Para os devidos efeitos se rectifica o [Despacho (extracto) n.º 2801/2009](http
 
 Onde se lê:
 
-"Orlanda Aparecida Igerski - Auxiliar Administrativa do Quadro Único de Vinculação do Pessoal dos Serviços Externos do Ministério dos Negócios Estrangeiros..."
+"[nome] - Auxiliar Administrativa do Quadro Único de Vinculação do Pessoal dos Serviços Externos do Ministério dos Negócios Estrangeiros..."
 
 deve ler-se:
 
-"Orlanda Aparecida Igerski - Auxiliar Administrativa do Quadro Único de Contratação do Pessoal dos Serviços Externos do Ministério dos Negócios Estrangeiros".
+"[nome] - Auxiliar Administrativa do Quadro Único de Contratação do Pessoal dos Serviços Externos do Ministério dos Negócios Estrangeiros".
 
 20 de Março de 2009. - O Director, Francisco Guerra Tavares.

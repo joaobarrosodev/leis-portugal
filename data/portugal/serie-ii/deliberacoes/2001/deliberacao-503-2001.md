@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,4 +100,4 @@ Assim, nos termos das disposições conjugadas dos artigos 12.º e 13.º, n.os 1
 
 A referida renovação de AIM é autorizada nos termos em que a mesma de encontrava autorizada, incluindo, portanto, quaisquer alterações que tenham sido, entretanto, aprovadas.
 
-1 de Março de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - C. Laranjeira Henriques, Vogal - Emília Alves, Vogal.
+1 de Março de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - [nome], Vogal - [nome], Vogal.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 625/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 8 de Fevereiro de 2001:
 
-Ana Elena César Taboada - contratada ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, acrescentado ao [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, pelo prazo de três meses renovável por um único e igual período, se necessário, para exercer funções de técnica de análises clínicas e de saúde pública de 2.ª classe, remuneração correspondente ao índice 110 da carreira de técnico de diagnóstico e terapêutica, com efeitos a partir de 1 de Fevereiro de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - contratada ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, acrescentado ao [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, pelo prazo de três meses renovável por um único e igual período, se necessário, para exercer funções de técnica de análises clínicas e de saúde pública de 2.ª classe, remuneração correspondente ao índice 110 da carreira de técnico de diagnóstico e terapêutica, com efeitos a partir de 1 de Fevereiro de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Fevereiro de 2001. - O Chefe de Repartição de Pessoal, António Martins da Silva.

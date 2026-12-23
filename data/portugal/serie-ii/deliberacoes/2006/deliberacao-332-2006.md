@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 332/2006. - Por deliberação do conselho de administração do Instituto da Droga e da Toxicodependência de 23 de Janeiro de 2006:
 
-Maria Joana Pina de Campos Silvestre, estagiária da carreira técnica superior de saúde, área de psicologia clínica, em regime de contrato administrativo de provimento - autorizada a acumulação de funções públicas de quatro horas semanais na Escola Superior de Saúde da Universidade de Aveiro no 1.º semestre do ano lectivo de 2005-2006. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], estagiária da carreira técnica superior de saúde, área de psicologia clínica, em regime de contrato administrativo de provimento - autorizada a acumulação de funções públicas de quatro horas semanais na Escola Superior de Saúde da Universidade de Aveiro no 1.º semestre do ano lectivo de 2005-2006. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-16 de Fevereiro de 2006. - O Delegado Regional, António Carlos Paiva Ramalheira.
+16 de Fevereiro de 2006. - O Delegado Regional, [nome].

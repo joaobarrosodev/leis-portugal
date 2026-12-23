@@ -4,7 +4,7 @@ id: pt:dre:2206237:por
 title: Declaração de Rectificação n.º 812/2009
 short_title: null
 summary: Declaração de rectificação do despacho n.º 20235/2008 - renovação do contrato administrativo de provimento da Doutora
-  Elisabete Clara Bastos do Amaral Alegria
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 812/2009
 
-Por ter saído com inexactidão o [Despacho n.º 18381/2007](https://diariodarepublica.pt/dr/detalhe/despacho/18381-2007-2934183) Publicado no Diário da República 2.ª série, n.º 157, 2.ª série, de 16 de Agosto de 2007, na pág. 23 474, relativo à renovação de contrato administrativo de provimento da Doutora Elisabete Clara Bastos do Amaral Alegria rectifica-se que onde se lê "com início em 25 de Março de 2007" deve ler-se "com início a 26 de Fevereiro de 2007"
+Por ter saído com inexactidão o [Despacho n.º 18381/2007](https://diariodarepublica.pt/dr/detalhe/despacho/18381-2007-2934183) Publicado no Diário da República 2.ª série, n.º 157, 2.ª série, de 16 de Agosto de 2007, na pág. 23 474, relativo à renovação de contrato administrativo de provimento da Doutora [nome] rectifica-se que onde se lê "com início em 25 de Março de 2007" deve ler-se "com início a 26 de Fevereiro de 2007"
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

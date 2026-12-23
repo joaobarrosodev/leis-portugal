@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 592/2003
 
-Deliberação n.º 592/2003. - O conselho de direcção do Instituto Nacional de Emergência Médica delibera, ao abrigo do disposto no n.º 2 do artigo 35.º do Código do Procedimento Administrativo, delegar na Dr.ª Alice da Conceição Zamora Lúzio, na Dr.ª Alexandra Maria Machado Sousa Almeida e na Dr.ª Luísa Mateus, o poder de aprovar os mapas de férias dos serviços do Instituto nas Regiões de Saúde, respectivamente, do Norte, do Centro e do Algarve, bem como as suas alterações, a exercer no âmbito da função de coordenação que lhes foi atribuída.
+Deliberação n.º 592/2003. - O conselho de direcção do Instituto Nacional de Emergência Médica delibera, ao abrigo do disposto no n.º 2 do artigo 35.º do Código do Procedimento Administrativo, delegar na Dr.ª [nome], na Dr.ª [nome] e na Dr.ª [nome], o poder de aprovar os mapas de férias dos serviços do Instituto nas Regiões de Saúde, respectivamente, do Norte, do Centro e do Algarve, bem como as suas alterações, a exercer no âmbito da função de coordenação que lhes foi atribuída.
 
 A presente deliberação produz efeitos desde 6 de Fevereiro de 2003, ficando, desde já, ratificados todos os actos que, dentro do respectivo âmbito, hajam sido praticados.
 

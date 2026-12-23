@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:208093239:por
 title: Portaria n.º 111/2023
 short_title: null
-summary: Nomeação do Capitão-de-Fragata Pedro Alexandre da Silva Melo para o cargo de Representante Nacional no Programa Comum
-  para a Sustentação Logística dos Submarinos (Common In-Service Support Programme), em Koblenz, na Alemanha
+summary: Nomeação do Capitão-de-Fragata [nome] para o cargo de Representante Nacional no Programa Comum para a Sustentação
+  Logística dos Submarinos (Common In-Service Support Programme), em Koblenz, na Alemanha
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior da Armada, nos termos dos artigos 1.º, 3.º e 6.º do [Decreto-Lei n.º 41/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2020-138382325), de 20 de julho, bem como da alínea a) do n.º 3 do artigo 1.º e dos artigos 5.º e 6.º e do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, na sua redação atual, o seguinte:
 
-1 - Nomear o 23390 Capitão-de-Fragata AN Pedro Alexandre da Silva Melo para o cargo de Representante Nacional no Programa Comum para a Sustentação Logística dos Submarinos (Common In-Service Support Programme), junto do Conselho Comum para a Sustentação Logística dos Submarinos (Joint Board for In-Service Support), em Koblenz, na Alemanha.
+1 - Nomear o [número] Capitão-de-Fragata AN [nome] para o cargo de Representante Nacional no Programa Comum para a Sustentação Logística dos Submarinos (Common In-Service Support Programme), junto do Conselho Comum para a Sustentação Logística dos Submarinos (Joint Board for In-Service Support), em Koblenz, na Alemanha.
 
 2 - A duração normal da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

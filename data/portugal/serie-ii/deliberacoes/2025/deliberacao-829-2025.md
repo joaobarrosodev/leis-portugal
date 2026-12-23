@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,15 +113,15 @@ O Conselho Diretivo Nacional (CDN), tendo ainda em conta que a Ordem é uma enti
 
 a) Bastonário, Engenheiro Fernando Manuel de Almeida Santos;
 
-b) Presidente da Região Norte, Engenheiro Bento Adriano de Machado Aires e Aires;
+b) Presidente da Região Norte, Engenheiro [nome];
 
-c) Presidente da Região Centro, Engenheira Isabel Cristina Gaspar Pestana da Lança;
+c) Presidente da Região Centro, Engenheira [nome];
 
-d) Presidente da Região Sul, Engenheiro António José Vieira Alves Carias de Sousa;
+d) Presidente da Região Sul, Engenheiro [nome];
 
-e) Presidente da Região Madeira, Engenheira Beatriz Rodrigues Jardim;
+e) Presidente da Região Madeira, Engenheira [nome];
 
-f) Presidente da Região Açores, Engenheira Teresa Maria Soares Costa,
+f) Presidente da Região Açores, Engenheira [nome],
 
 com faculdade de subdelegação, nos respetivos âmbitos, e dentro das competências financeiras e de gestão próprias fixadas nos termos estatutários para cada Região, sem prejuízo de eventuais comparticipações financeiras do CDN carecerem de deliberação especifica deste órgão nacional, os poderes para contratar as prestações típicas abrangidas pelo objeto dos contratos elencados no n.º 2 do artigo 16.º do CCP e toda a tramitação que lhes é inerente, designadamente, processar e assinar as respetivas peças procedimentais através dos meios necessários, nomeadamente eletrónicos, para cumprimento do disposto nos artigos 54.º e 57.º da [Lei n.º 96/2015](https://diariodarepublica.pt/dr/detalhe/lei/96-2015-70025051), de 17 de agosto.
 

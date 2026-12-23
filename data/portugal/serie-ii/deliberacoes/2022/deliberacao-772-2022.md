@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,15 +105,15 @@ Por deliberação n.º 1124/2020, de 15 de outubro de 2020, publicada na 2.ª s�
 
 Por deliberações do Conselho Diretivo da ESPAP, I. P., 30 de dezembro de 2021 e de 27 de maio de 2022, foram, respetivamente, designados os seguintes diretores:
 
-Licenciado Carlos Filipe Pereira Francisco, Diretor da Direção de Serviços Partilhados de Recursos Humanos; e
+Licenciado [nome], Diretor da Direção de Serviços Partilhados de Recursos Humanos; e
 
-Licenciada Ausenda Marina Nunes Costa Campos da Fonseca Farias Pedro, Diretora da Direção de Planeamento Estratégico e Controlo de Gestão.
+Licenciada [nome], Diretora da Direção de Planeamento Estratégico e Controlo de Gestão.
 
 A designação dos dirigentes acima referidos implica, quanto a estes, a atribuição de novas delegações de competências, considerando a caducidade da delegação constante da deliberação n.º 1124/2020, por mudança dos titulares, em conformidade com o disposto na alínea b) do artigo 50.º do Código do Procedimento Administrativo.
 
 Nestes termos, o Conselho Diretivo da ESPAP, I. P., ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo e do disposto no n.º 3 do artigo 5.º do [Decreto-Lei n.º 117-A/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), de 14 de junho, no âmbito das competências próprias previstas no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, delibera:
 
-1 - Delegar no Diretor da Direção de Serviços Partilhados de Recursos Humanos, o licenciado Carlos Filipe Pereira Francisco, e na Diretora da Direção de Planeamento Estratégico e Controlo de Gestão, a licenciada Ausenda Marina Nunes Costa Campos da Fonseca Farias Pedro, as seguintes competências:
+1 - Delegar no Diretor da Direção de Serviços Partilhados de Recursos Humanos, o licenciado [nome], e na Diretora da Direção de Planeamento Estratégico e Controlo de Gestão, a licenciada [nome], as seguintes competências:
 
 a) Assinar a correspondência relacionada com assuntos inerentes à Direção a seu cargo, com exceção daquela que for dirigida a membros do Governo;
 

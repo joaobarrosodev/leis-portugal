@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,11 +111,11 @@ c) «Pólo de Investigação da Quinta da Fonte-Boa» - Quinta da Fonte-Boa, em 
 
 5 - Por urgente conveniência de serviço e até à competente contratação em regime de comissão de serviço, conforme previsto no n.º 3 do artigo 5.º dos Estatutos do INRB, I. P., nomear, desde já, coordenadores destes Centros de Actividade:
 
-a) «Fruticultura» - engenheiro Rui Manuel Maia de Sousa;
+a) «Fruticultura» - engenheiro [nome];
 
-b) «Pólo de Investigação da Quinta do Marquês» - engenheiro Manuel Inácio Gomes Candeias;
+b) «Pólo de Investigação da Quinta do Marquês» - engenheiro [nome];
 
-c) «Pólo de Investigação da Quinta da Fonte-Boa» - engenheiro José Manuel Bento Santos Silva.
+c) «Pólo de Investigação da Quinta da Fonte-Boa» - engenheiro [nome].
 
 6 - Os coordenadores dos Centros de Actividade mencionados dependem hierárquica e funcionalmente do director do INIA.
 

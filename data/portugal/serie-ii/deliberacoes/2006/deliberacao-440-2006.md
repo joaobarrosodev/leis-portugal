@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 440/2006. - Por deliberação do conselho de administração deste Hospital de 15 de Fevereiro de 2006:
 
-Dr. José Maria Pinto Correia - cessa funções de director de serviço de urgência, com efeitos à data da deliberação do conselho de administração deste Hospital, inclusive. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Dr. [nome] - cessa funções de director de serviço de urgência, com efeitos à data da deliberação do conselho de administração deste Hospital, inclusive. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 17 de Março de 2006. - Pelo Conselho de Administração, a Administradora, Cristina de Carvalho.

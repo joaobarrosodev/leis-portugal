@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,29 +94,29 @@ Onde se lê:
 
 «6 - Comissão de análise - a manifestação de interesse individual será analisada por uma comissão Elementos Efetivos:
 
-Dra. Catarina Maria Gonçalves Faria, Diretora Clínica para a área dos Cuidados de Saúde Hospitalares, da ULS-RL, EPE;
+Dra. [nome], Diretora Clínica para a área dos Cuidados de Saúde Hospitalares, da ULS-RL, EPE;
 
-Dra. Martinha Maria Rita Silva Henrique, Assistente Graduada Sénior de Dermatologia e Diretora do Serviço de Dermatologia da ULS-RL, EPE
+Dra. [nome], Assistente Graduada Sénior de Dermatologia e Diretora do Serviço de Dermatologia da ULS-RL, EPE
 
 Membros suplentes:
 
-Dra. Elisabete Oliveira Valente Cavaco, Assistente Graduada Sénior de Anestesiologia e Diretora do Bloco Operatório da ULS RL, EPE;
+Dra. [nome], Assistente Graduada Sénior de Anestesiologia e Diretora do Bloco Operatório da ULS RL, EPE;
 
-Dr. Ricardo Luis Gonçalves Borges, Assistente Graduado de Urologia e Diretor do Serviço de Urologia da ULS-RL, EPE.»
+Dr. [nome], Assistente Graduado de Urologia e Diretor do Serviço de Urologia da ULS-RL, EPE.»
 
 deve ler-se:
 
 «6 - Comissão de análise - a manifestação de interesse individual será analisada por uma comissão Elementos Efetivos:
 
-Dra. Catarina Maria Gonçalves Faria, Diretora Clinica para a área dos Cuidados de Saúde Hospitalares, da ULS-RL, EPE;
+Dra. [nome], Diretora Clinica para a área dos Cuidados de Saúde Hospitalares, da ULS-RL, EPE;
 
-Dra. Elisabete Oliveira Valente Cavaco, Assistente Graduada Sénior de Anestesiologia e diretora do Bloco Operatório da ULS RL, EPE;
+Dra. [nome], Assistente Graduada Sénior de Anestesiologia e diretora do Bloco Operatório da ULS RL, EPE;
 
 Membros suplentes:
 
-Dra. Martinha Maria Rita Silva Henrique, Assistente Graduada Sénior de Dermatologia e Diretora do Serviço de Dermatologia da ULS-RL, EPE;
+Dra. [nome], Assistente Graduada Sénior de Dermatologia e Diretora do Serviço de Dermatologia da ULS-RL, EPE;
 
-Dr. Ricardo Luis Gonçalves Borges, Assistente Graduado de Urologia e Diretor do Serviço de Urologia da ULS-RL, EPE.»
+Dr. [nome], Assistente Graduado de Urologia e Diretor do Serviço de Urologia da ULS-RL, EPE.»
 
 13 de janeiro de 2025. - O Presidente do Conselho de Administração, Manuel José Santos de Carvalho.
 

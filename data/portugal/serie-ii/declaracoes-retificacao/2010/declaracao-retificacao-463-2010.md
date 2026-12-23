@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1978226:por
 title: Declaração de Rectificação n.º 463/2010
 short_title: null
-summary: Nota curricular referente ao capitão-de-mar-e-guerra Fernando Jorge Pires, referente ao despacho n.º 3197/2010, publicadO
-  no Diário da República, 2.ª série, n.º 36, de 22 de Fevereiro de 2010
+summary: Nota curricular referente ao capitão-de-mar-e-guerra [nome], referente ao despacho n.º 3197/2010, publicadO no Diário
+  da República, 2.ª série, n.º 36, de 22 de Fevereiro de 2010
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -77,7 +79,9 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-10-23T14:26:07Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -91,26 +95,6 @@ Por não ter sido saído no despacho n.º 3197/2010, publicado no Diário da Rep
 
 Nota curricular
 
-Nome: Fernando Jorge Pires.
-
-Nascido em Rio Frio, Bragança, em [data].
-
-Capitão-de-mar-e-guerra engenheiro de material naval desde 2007.
-
-Master of Science in Electrical Engineering.
-
-Ingressou na Escola Naval em 1981.
-
-Foi chefe de departamento e oficial imediato em diversos navios da marinha portuguesa.
-
-Entre 1993 e 2002 exerceu várias funções no âmbito dos Sistemas e Tecnologias de Informação tendo, entre outras, chefiado o Gabinete Engenharia de Sistemas do CITAN e a Divisão de Sistemas de Informação da Direcção das Tecnologias de Informação e Comunicação da Marinha.
-
-Foi director de projecto e membro da equipa de desenvolvimento do Sistema Integrado para a Gestão de Reparações e Afectação de Recursos, em utilização nos navios operacionais da Marinha. Dirigiu diversos projectos de desenvolvimento de sistemas de informação e de comando e controlo.
-
-Fez parte de grupos de trabalho da OTAN na área de Information and Communication Systems tendo sido representante nacional junto do AC/332 - SC/5 (WG/1).
-
-Foi professor na Escola Naval entre 2002 a 2009 e coordenador do Departamento de Engenharia Naval - Armas e Electrónica. Ainda na Escola Naval Chefiou o Gabinete de Estudos e a Gestão Integrada da Qualidade Ambiente e Segurança.
-
-É, desde Setembro de 2009, o responsável pelo Centro de Dados da Defesa.
+[…]
 
 202985753

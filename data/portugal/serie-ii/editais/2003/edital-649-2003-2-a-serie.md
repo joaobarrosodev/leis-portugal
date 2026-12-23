@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,15 +180,15 @@ e) Três exemplares do curriculum vitae.
 
 15 - O júri do concurso para provimento de um assistente do 1.º triénio na área científica de enfermagem - área de especialização em Saúde Materna e Obstétrica - é constituído pelos seguintes docentes:
 
-Presidente - Professora-coordenadora Cândida da Assunção Santos Pinto, da Escola Superior de Enfermagem Cidade do Porto.
+Presidente - Professora-coordenadora [nome], da Escola Superior de Enfermagem Cidade do Porto.
 
-1.º vogal efectivo - Professora-adjunta Maria Edite Ferreira de Castro Gomes de Pina, da Escola Superior de Enfermagem Cidade do Porto.
+1.º vogal efectivo - Professora-adjunta [nome], da Escola Superior de Enfermagem Cidade do Porto.
 
-2.º vogal efectivo - Professora-adjunta Maria Vitória Barros de Castro Parreira, da Escola Superior de Enfermagem Cidade do Porto.
+2.º vogal efectivo - Professora-adjunta [nome], da Escola Superior de Enfermagem Cidade do Porto.
 
 Vogal suplente:
 
-Maria Clementina de Freitas Nóbrega Morna, professora-adjunta da Escola Superior de Enfermagem da Madeira.
+[nome], professora-adjunta da Escola Superior de Enfermagem da Madeira.
 
 15.1 - Nos seus impedimentos e faltas, a presidente do júri será substituída pela 1.ª vogal efectiva.
 

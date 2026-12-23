@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 102/2006 (2.ª série)
 
-Declaração n.º 102/2006 (2.ª série). - Na sequência do despacho reitoral de 25 de Maio de 2006, anula-se o despacho n.º 9529/2006 (2.ª série), publicado no Diário da República, 2.ª série, n.º 83, de 28 de Abril, de 2006, a p. 6229, referente à constituição do júri das provas para obtenção do título de agregado em Engenharia Química, requeridas pelo Doutor Pedro Manuel Tavares Lopes de Andrade Saraiva, professor associado do Departamento de Engenharia Química da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Declaração n.º 102/2006 (2.ª série). - Na sequência do despacho reitoral de 25 de Maio de 2006, anula-se o despacho n.º 9529/2006 (2.ª série), publicado no Diário da República, 2.ª série, n.º 83, de 28 de Abril, de 2006, a p. 6229, referente à constituição do júri das provas para obtenção do título de agregado em Engenharia Química, requeridas pelo Doutor [nome], professor associado do Departamento de Engenharia Química da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
 26 de Maio de 2006. - A Administradora, Margarida Isabel Mano Tavares Simões Lopes Marques de Almeida.

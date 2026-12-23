@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2530458:por
 title: Declaração de Rectificação n.º 1916/2010
 short_title: null
-summary: Correcção da indicação da carreira/categoria do trabalhador Paulo Ricardo Ventura no despacho (extracto) n.º 14189/2010
+summary: Correcção da indicação da carreira/categoria do trabalhador [nome] no despacho (extracto) n.º 14189/2010
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1916/2010
 
-Por ter saído com inexactidão o despacho (extracto) n.º 14189/2010, publicado no Diário da República, 2.ª série, n.º 177, rectifica-se que onde se lê «Paulo Ricardo Sousa Ventura - carreira/categoria de assistente operacional» deve ler-se «Paulo Ricardo Sousa Ventura - carreira/categoria de assistente técnico».
+Por ter saído com inexactidão o despacho (extracto) n.º 14189/2010, publicado no Diário da República, 2.ª série, n.º 177, rectifica-se que onde se lê «[nome] - carreira/categoria de assistente operacional» deve ler-se «[nome] - carreira/categoria de assistente técnico».
 
 11 de Setembro de 2010. - A Directora dos Serviços de Recursos Humanos, Eliana da Costa Barros.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Portaria n.º 142/2000 (2.ª série). - O Festival Cabrilho, manifestação que se vem realizando há mais de três décadas, constitui o culminar da actividade cultural de uma laboriosa comunidade luso-americana residente em São Diego, na Califórnia e assume especial importância, não apenas para a comunidade lusa, como também para os hispânicos, mexicanos e mesmo americanos daquela cidade.
 
-Terry DiMattio, superintendente do Monumento Nacional a Cabrilho e primeiro responsável pelo Parque Nacional onde se encontra erigida a importante estátua de Point Loma, vem desempenhando, graças a um notável dinamismo, um acção de fundamental importância junto das comunidades com quem convive, contribuindo para que a história se mantenha bem viva na memória dos povos e estreitando os laços entre aqueles que, procedentes das mais diversas paragens, o destino juntou na Califórnia e que deste modo se reúnem em torno de um sentimento comum.
+[nome], superintendente do Monumento Nacional a Cabrilho e primeiro responsável pelo Parque Nacional onde se encontra erigida a importante estátua de Point Loma, vem desempenhando, graças a um notável dinamismo, um acção de fundamental importância junto das comunidades com quem convive, contribuindo para que a história se mantenha bem viva na memória dos povos e estreitando os laços entre aqueles que, procedentes das mais diversas paragens, o destino juntou na Califórnia e que deste modo se reúnem em torno de um sentimento comum.
 
-Sendo que da sua acção no decurso das últimas décadas, cuidando para que as memórias dos antigos navegantes não seja esquecida pelas modernas gerações, tem resultado lustre e prestígio para a Marinha de Portugal, nos termos do artigo 3.º do [Decreto n.º 49052](https://diariodarepublica.pt/dr/detalhe/decreto/49052-1969-200818), de 11 de Junho de 1969, concedo a medalha naval de Vasco da Gama ao superintendente Terry DiMattio.
+Sendo que da sua acção no decurso das últimas décadas, cuidando para que as memórias dos antigos navegantes não seja esquecida pelas modernas gerações, tem resultado lustre e prestígio para a Marinha de Portugal, nos termos do artigo 3.º do [Decreto n.º 49052](https://diariodarepublica.pt/dr/detalhe/decreto/49052-1969-200818), de 11 de Junho de 1969, concedo a medalha naval de Vasco da Gama ao superintendente [nome].
 
 17 de Dezembro de 1999. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

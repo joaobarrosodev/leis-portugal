@@ -4,7 +4,7 @@ id: pt:dre:128770432:por
 title: Portaria n.º 111/2020
 short_title: null
 summary: Autoriza o Chefe do Estado-Maior-General das Forças Armadas a proceder à alteração do contributo de Portugal para
-  a operação EUNAVFOR MED SOPHIA
+  a operação [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ validation:
 
 # Portaria n.º 111/2020
 
-A operação militar da União Europeia no domínio da gestão de crises destinada a contribuir para o desmantelamento do modelo de negócio das redes de introdução clandestina de migrantes e de tráfico de pessoas na zona sul do Mediterrâneo central, designada EUNAVFOR MED SOPHIA, decorre da Decisão (PESC) 2015/778, do Conselho, de 18 de maio de 2015.
+A operação militar da União Europeia no domínio da gestão de crises destinada a contribuir para o desmantelamento do modelo de negócio das redes de introdução clandestina de migrantes e de tráfico de pessoas na zona sul do Mediterrâneo central, designada [nome], decorre da Decisão (PESC) 2015/778, do Conselho, de 18 de maio de 2015.
 
-Através da [Portaria n.º 353/2019](https://diariodarepublica.pt/dre/detalhe/portaria/353-2019-122345262), de 3 de maio, publicada no Diário da República, 2.ª série, n.º 97, de 21 de maio de 2019, o Chefe do Estado-Maior-General das Forças Armadas foi autorizado a empregar e a sustentar, como contributo de Portugal para a operação militar da União Europeia EUNAVFOR MED SOPHIA, em 2019, uma aeronave P-3C CUP+ com um destacamento até 30 militares, por um período até 60 dias, com até 160 horas de voo (160 HV); um submarino com um efetivo de 33 militares, por um período de 14 dias (incluindo trânsitos); dois militares no Quartel-General da Operação (Operation Headquarters - OHQ), em Roma, Itália, por um período de 12 meses; e dois militares no Quartel-General da Força (Force Headquarters - FHQ), embarcados, por um período de 12 meses.
+Através da [Portaria n.º 353/2019](https://diariodarepublica.pt/dre/detalhe/portaria/353-2019-122345262), de 3 de maio, publicada no Diário da República, 2.ª série, n.º 97, de 21 de maio de 2019, o Chefe do Estado-Maior-General das Forças Armadas foi autorizado a empregar e a sustentar, como contributo de Portugal para a operação militar da União Europeia [nome], em 2019, uma aeronave P-3C CUP+ com um destacamento até 30 militares, por um período até 60 dias, com até 160 horas de voo (160 HV); um submarino com um efetivo de 33 militares, por um período de 14 dias (incluindo trânsitos); dois militares no Quartel-General da Operação (Operation Headquarters - OHQ), em Roma, Itália, por um período de 12 meses; e dois militares no Quartel-General da Força (Force Headquarters - FHQ), embarcados, por um período de 12 meses.
 
-A 26 de setembro de 2019 o Conselho da União Europeia decidiu prorrogar o mandato da operação militar da União Europeia na zona sul do Mediterrâneo central (operação EUNAVFOR MED SOPHIA) até 31 de março de 2020, alterando para o efeito a Decisão (PESC) 2015/778, do Conselho, de 18 de maio de 2015. Por forma a melhor responder aos constantes desafios encontrados naquele quadrante regional e de maneira a assegurar o cumprimento dos compromissos assumidos por Portugal no âmbito da operação EUNAVFOR MED SOPHIA, torna-se necessário dinamizar os recursos humanos e materiais afetos à operação em apreço.
+A 26 de setembro de 2019 o Conselho da União Europeia decidiu prorrogar o mandato da operação militar da União Europeia na zona sul do Mediterrâneo central (operação [nome]) até 31 de março de 2020, alterando para o efeito a Decisão (PESC) 2015/778, do Conselho, de 18 de maio de 2015. Por forma a melhor responder aos constantes desafios encontrados naquele quadrante regional e de maneira a assegurar o cumprimento dos compromissos assumidos por Portugal no âmbito da operação [nome], torna-se necessário dinamizar os recursos humanos e materiais afetos à operação em apreço.
 
 Nesta conformidade, o Conselho Superior de Defesa Nacional emitiu parecer favorável sobre a alteração dos meios afetos à participação das Forças Armadas na referida operação, nos termos da alínea g) do n.º 1 do artigo 17.º da Lei de Defesa Nacional, aprovada pela [Lei Orgânica n.º 1-B/2009](https://diariodarepublica.pt/dre/detalhe/declaracao-rectificacao/52-2009-492378), de 7 de julho, na sua redação atual.
 
@@ -99,7 +101,7 @@ A presente decisão do Governo foi comunicada à Assembleia da República, nos t
 
 Assim, nos termos do n.º 1 do artigo 12.º e das alíneas f) e n) do n.º 3 do artigo 14.º da Lei de Defesa Nacional, aprovada pela [Lei Orgânica n.º 1-B/2009](https://diariodarepublica.pt/dre/detalhe/declaracao-rectificacao/52-2009-492378), de 7 de julho, na sua redação atual, e nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dre/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, na sua redação atual, manda o Governo, pelo Ministro da Defesa Nacional, em complemento ao previsto na [Portaria n.º 353/2019](https://diariodarepublica.pt/dre/detalhe/portaria/353-2019-122345262), de 3 de maio, publicada no Diário da República, 2.ª série, n.º 97, de 21 de maio de 2019, o seguinte:
 
-1 - Autorizo o Chefe do Estado-Maior-General das Forças Armadas a proceder à alteração do contributo de Portugal para a operação EUNAVFOR MED SOPHIA, nos seguintes termos:
+1 - Autorizo o Chefe do Estado-Maior-General das Forças Armadas a proceder à alteração do contributo de Portugal para a operação [nome], nos seguintes termos:
 
 a) Cancelar a participação do submarino na operação;
 
@@ -107,7 +109,7 @@ b) Reforçar o contingente de destacamento de apoio à aeronave P-3C CUP+ com ma
 
 2 - A participação nacional identificada na alínea b) do número anterior fica na dependência direta do Chefe do Estado-Maior-General das Forças Armadas.
 
-3 - Os encargos decorrentes da participação nacional na operação EUNAVFOR MED SOPHIA são suportados pela dotação orçamental inscrita para as forças nacionais destacadas.
+3 - Os encargos decorrentes da participação nacional na operação [nome] são suportados pela dotação orçamental inscrita para as forças nacionais destacadas.
 
 4 - A presente portaria produz os seus efeitos desde 1 de agosto de 2019.
 

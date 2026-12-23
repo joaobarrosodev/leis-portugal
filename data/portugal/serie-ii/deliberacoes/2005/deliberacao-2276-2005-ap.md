@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2276/2005 - AP. - Por despacho do conselho de administração da Administração Regional de Saúde do Norte de 28 de Abril de 2005:
 
-Eva de Oliveira Castro - autorizada a ratificação do contrato de trabalho a termo certo, pelo período de três meses, renovável por igual período de tempo, a partir de 24 de Dezembro de 2004, para o exercício de funções de auxiliar de acção médica, escalão 1, índice 142.
+[nome] - autorizada a ratificação do contrato de trabalho a termo certo, pelo período de três meses, renovável por igual período de tempo, a partir de 24 de Dezembro de 2004, para o exercício de funções de auxiliar de acção médica, escalão 1, índice 142.
 
 24 de Maio de 2005. - O Presidente do Conselho de Administração, José Alberto Dias dos Santos.

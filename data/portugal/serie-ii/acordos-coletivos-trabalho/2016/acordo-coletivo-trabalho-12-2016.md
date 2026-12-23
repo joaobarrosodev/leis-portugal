@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -313,13 +315,13 @@ Albergaria-a-Velha, 26 de outubro de 2015.
 
 Pelo Empregador Público:
 
-Jorge Manuel Lemos Silva, na qualidade de Presidente da Junta de Freguesia de Albergaria-a-Velha e Valmaior.
+[nome], na qualidade de Presidente da Junta de Freguesia de Albergaria-a-Velha e Valmaior.
 
 Pela Associação Sindical:
 
-António Augusto Pires da Conceição, na qualidade de Tesoureiro, Membro da Direção Nacional e Mandatário do STAL.
+[nome], na qualidade de Tesoureiro, Membro da Direção Nacional e Mandatário do STAL.
 
-João Manuel Claro dos Santos, na qualidade de Membro da Direção Nacional e Mandatário do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário do STAL.
 
 Depositado em 01 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 355/2015, a fls. 82 do Livro n.º 1.
 

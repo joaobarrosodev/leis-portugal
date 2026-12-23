@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -955,7 +957,7 @@ Composição do agregado familiar
 
 Entre:
 
-Município de Peniche, pessoa coletiva de direito público n.º 506 812 820, com sede no Largo do Município, 2520-537 Peniche, neste ato representado pelo Presidente da Câmara Municipal, António José Ferreira Sousa Correia Santos, adiante designado por Primeiro Outorgante ou Senhorio;
+Município de Peniche, pessoa coletiva de direito público n.º 506 812 820, com sede no Largo [morada]-537 Peniche, neste ato representado pelo Presidente da Câmara Municipal, António José Ferreira Sousa Correia Santos, adiante designado por Primeiro Outorgante ou Senhorio;
 
 E
 

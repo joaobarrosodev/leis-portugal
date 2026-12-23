@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -436,7 +438,7 @@ O presente Regulamento e Tabela de Taxas e Preços entra em vigor 10 (dez) dias 
 | Fins Alfandegários | 25,00 € | 35,00 € | 40,00 € |
 | Fins escolares/académicos | Gratuito | Gratuito | Não aplicável |
 | Insuficiência económica (fins judiciais e outros) | Gratuito | Gratuito | Não aplicável |
-| Licença de uso e porte de arma de defesa ou caça | 35,00 € | 50,00 € | Não aplicável |
+| Licença de uso e porte de arma de defesa ou caça | [número],00 € | 50,00 € | Não aplicável |
 | Prova de vida | 3,00 € | 6,00 € | Não aplicável |
 | Residência | 6,00 € | 12,00 € | Não aplicável |
 | Visita de familiares a reclusos | 6,00 € | 12,00 € | Não aplicável |

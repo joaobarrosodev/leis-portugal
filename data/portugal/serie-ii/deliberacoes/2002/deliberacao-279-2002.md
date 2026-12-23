@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 279/2002
 
-Deliberação n.º 279/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 25 de Fevereiro de 2002 (acta n.º 8/CA/2002), analisada a proposta/DOLI/774, de 19 de Fevereiro de 2002, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia Pedra Verde, sita na Rua da Mainça, 50, freguesia de São Mamede de Infesta, concelho de Matosinhos, distrito do Porto, formulado em 1 de Agosto de 2001, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, e considerando que:
+Deliberação n.º 279/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 25 de Fevereiro de 2002 (acta n.º 8/CA/2002), analisada a proposta/DOLI/774, de 19 de Fevereiro de 2002, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia Pedra Verde, sita na Rua [morada], freguesia de São Mamede de Infesta, concelho de Matosinhos, distrito do Porto, formulado em 1 de Agosto de 2001, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, e considerando que:
 
 Para o local pretendido não existe concurso aberto para instalação de farmácia (n.º 16.º, n.º 1, da citada portaria);
 
@@ -98,6 +100,6 @@ Não houve qualquer outra candidatura à pretendida transferência;
 
 Foram ouvidas a Administração Regional de Saúde e a câmara municipal interessadas, tendo os respectivos pareceres sido favoráveis à transferência:
 
-delibera deferir o pedido de transferência da Farmácia Pedra Verde para a Rua da Mainça, 89, freguesia de São Mamede de Infesta, concelho de Matosinhos, distrito do Porto, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
+delibera deferir o pedido de transferência da Farmácia Pedra Verde para a Rua [morada], freguesia de São Mamede de Infesta, concelho de Matosinhos, distrito do Porto, nos termos do n.º 6 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
 
 5 de Março de 2002. - Pelo Conselho de Administração, o Vice-Presidente, Rogério Gaspar.

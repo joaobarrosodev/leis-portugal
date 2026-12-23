@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista n.º 06/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Anderson Oliveira Pereira | 30/06/1993 |
-| Tatiane Oliveira Santos | 09/12/1994 |
-| Josiane de Jesus Almeida | 17/11/1986 |
-| Maria Anildran Ferreira Ribeiro | 02/08/1980 |
-| Jonatas dos Santos Lima | 02/12/1991 |
-| Saulo de Tarso Mendes Carneiro | 07/10/1977 |
-| Dandara Roza | 09/01/1992 |
-| Patricia das Gracas Ribeiro Beltrame | 19/02/1985 |
-| Clayton Baiao Baltrame Ribeiro | 23/07/1984 |
-| Marcelo Andre dos Santos | 09/10/1988 |
-| Camila Macedo de Araujo | 10/06/1995 |
-| Mirlaine Soares da Costa | 12/08/1980 |
-| Kaue Willian Morais Leite | 27/11/1999 |
-| Fabio Ribeiro Porto | 07/07/1977 |
-| Peterson Douglas de Souza | 02/07/1976 |
-| Flávio Roberto dos Santos Cerqueira | 20/07/1985 |
-| Robson Tavares Barbosa | 08/07/1989 |
-| Gabriel Martinez Bonora | 10/10/1996 |
-| Celio Roberto de Paula | 01/10/1982 |
-| Elaine Vieira de Lima Peixoto | 16/08/1979 |
-| Matheus Philipi Valverde Melegário | 23/03/2001 |
-| Welington Batista de Freitas | 24/06/1993 |
-| Magno Oliveira dos Santos | 13/10/1979 |
-| Mariana Martins Rosa | 18/10/1993 |
-| Ester Alcântara Alves | 26/07/1999 |
-| Daniela Guimaraes Calazans | 09/05/1990 |
-| Marcos Vinícius Coutinho Ribeiro | 18/10/2002 |
-| Patrícia de Lima Ramos | 23/07/1994 |
-| Antonio Haroldo Batista Ribeiro Filho | 03/04/1971 |
-| Jedina Motta Souza de Oliveira | 23/09/1970 |
-| Ana Claudia de Oliveira Ribeiro | 14/02/1967 |
-| Jose Roberto Santos dos Reis | 28/04/1959 |
-| Elzie Celani dos Reis | 13/05/1973 |
-| Herbert Franklin da Silva | 23/03/1980 |
-| Alessandra Ruth de Oliveira Melo | 14/06/1999 |
-| Bruno Celso Ferreira de Araújo | 04/02/1977 |
-| Nicole de Oliveira Faria | 05/05/2004 |
-| Lilliam Yamada | 05/06/1982 |
-| Clarice Monica Espíndola Borba | 22/10/1982 |
-| Suelen da Silva Nascimento | 26/09/2003 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 31 de janeiro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 101/2004. - Por deliberação do conselho de administração deste Centro Hospitalar de 11 de Dezembro de 2003:
 
-Rui Manuel Dias Gomes, assistente de cirurgia geral - autorizada a licença parental em tempo parcial por um período de seis meses, ao abrigo do artigo 17.º do [Decreto-Lei n.º 70/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2000-281661), de 4 de Maio, com efeitos a partir de 1 de Janeiro de 2004.
+[nome], assistente de cirurgia geral - autorizada a licença parental em tempo parcial por um período de seis meses, ao abrigo do artigo 17.º do [Decreto-Lei n.º 70/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2000-281661), de 4 de Maio, com efeitos a partir de 1 de Janeiro de 2004.
 
 14 de Janeiro de 2004. - O Vogal do Conselho de Administração, José Torcato M. Marques.

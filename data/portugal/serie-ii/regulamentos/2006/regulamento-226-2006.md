@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,4 +172,4 @@ Este texto deverá ser dado a conhecer a todos os juízes de paz antes do iníci
 
 (Aprovado pelo Conselho de Acompanhamento dos Julgados de Paz em 30 de Novembro de 2006.)
 
-5 de Dezembro de 2006. - O Presidente, J. O. Cardona Ferreira.
+5 de Dezembro de 2006. - O Presidente, [nome].

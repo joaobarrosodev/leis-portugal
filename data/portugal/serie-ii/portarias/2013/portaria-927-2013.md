@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1203001:por
 title: Portaria n.º 927/2013
 short_title: null
-summary: Passagem à situação de reserva do COR INF NIM 16376380, Manuel Caroço Prelhaz
+summary: Passagem à situação de reserva do COR INF NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 ###### Artigo único
 
-Manda o Chefe do Estado-Maior do Exército que o Cor Inf NIM 16376380 Manuel Caroço Prelhaz, transite para a situação de reserva nos termos da alínea c) do n.º 1 do Artigo 152.º do EMFAR, conjugado com o n.º 5 do artigo 3.º do DL-166/05 de 23 de setembro, conjugado com a alínea e) do n.º 2 do artigo 84.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), devendo ser considerado nesta situação desde 17 de novembro de 2013.
+Manda o Chefe do Estado-Maior do Exército que o Cor Inf NIM [número] [nome], transite para a situação de reserva nos termos da alínea c) do n.º 1 do Artigo 152.º do EMFAR, conjugado com o n.º 5 do artigo 3.º do DL-166/05 de 23 de setembro, conjugado com a alínea e) do n.º 2 do artigo 84.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), devendo ser considerado nesta situação desde 17 de novembro de 2013.
 
-8 de novembro de 2013. - Por subdelegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Diretor de Administração de Recursos Humanos, Tiago Maria Chaves de Almeida e Vasconcelos, major-general.
+8 de novembro de 2013. - Por subdelegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Diretor de Administração de Recursos Humanos, [nome], major-general.
 
 207464461

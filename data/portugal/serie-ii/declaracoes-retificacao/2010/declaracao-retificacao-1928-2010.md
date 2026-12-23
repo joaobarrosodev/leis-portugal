@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1928/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 174, de 7 de Setembro de 2010, o aviso (extracto) n.º 17 623/2010, a pp. 46240 e 46251, rectifica-se que onde se lê «[...] Pedro José da Cruz Freire [...] cessa comissão de serviço» deve ler-se «[...] Pedro José da Cruz Freire [...]» e onde se lê «[...] Lídia Maria da Costa Frias Pinto [...]» deve ler-se «[...] Lilia Maria da Costa Frias Pinto [...]».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 174, de 7 de Setembro de 2010, o aviso (extracto) n.º 17 623/2010, a pp. [número] e [número], rectifica-se que onde se lê «[...] [nome] [...] cessa comissão de serviço» deve ler-se «[...] [nome] [...]» e onde se lê «[...] [nome] [...]» deve ler-se «[...] [nome] [...]».
 
 10 de Setembro de 2010. - A Directora de Serviços, Helena Almeida.
 

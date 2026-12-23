@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Deliberação n.º 1081/2004. - Por ter sido publicada com inexactidão no Diár
 
 2 - A competência para autorizar pagamentos, com a assinatura de um dos membros do conselho administrativo, após prévia autorização da despesa.
 
-3 - Em obediência ao princípio da desconcentração administrativa, que permite aos órgãos dirigentes da administração libertar-se de tarefas da gestão corrente a fim de poderem mais eficazmente prosseguir as atribuições que estão a seu cargo e ao abrigo do n.º 2 do artigo 35.º do Código do Procedimento Administrativo e do artigo 29.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho, delega-se em Bernardina do Amparo Gomes da Costa Vilarinho, tesoureira da Faculdade de Belas-Artes, a competência para a emissão dos meios de pagamento, após a formalização dos procedimentos atrás mencionados.
+3 - Em obediência ao princípio da desconcentração administrativa, que permite aos órgãos dirigentes da administração libertar-se de tarefas da gestão corrente a fim de poderem mais eficazmente prosseguir as atribuições que estão a seu cargo e ao abrigo do n.º 2 do artigo 35.º do Código do Procedimento Administrativo e do artigo 29.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho, delega-se em [nome], tesoureira da Faculdade de Belas-Artes, a competência para a emissão dos meios de pagamento, após a formalização dos procedimentos atrás mencionados.
 
 A presente deliberação entra em vigor na presente data."
 

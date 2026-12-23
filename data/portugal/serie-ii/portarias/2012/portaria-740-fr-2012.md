@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1810357:por
 title: Portaria n.º 740-FR/2012
 short_title: null
-summary: Classifica como monumento de interesse público o Palácio Fialho, na Quinta de Santo António do Alto, Faro, freguesia
-  da Sé, concelho e distrito de Faro, e fixa a zona especial de proteção do mesmo monumento
+summary: Classifica como monumento de interesse público o [nome], na Quinta de Santo António do Alto, Faro, freguesia da Sé,
+  concelho e distrito de Faro, e fixa a zona especial de proteção do mesmo monumento
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,11 +108,11 @@ validation:
 
 # Portaria n.º 740-FR/2012
 
-O Palácio Fialho, outra designação do Palácio da Quinta de Santo António do Alto, foi construído no 1.º quartel do século XX, com projeto do arquiteto Norte Júnior, para o grande proprietário, comerciante e industrial João António Júdice Fialho. O edifício, de apreciáveis dimensões e aparato, é um eloquente testemunho da tipologia arquitetónica Beaux-Arts, inspirada no academismo francês oitocentista.
+O [nome], outra designação do Palácio da Quinta de Santo António do Alto, foi construído no 1.º quartel do século XX, com projeto do arquiteto [nome], para o grande proprietário, comerciante e industrial [nome]. O edifício, de apreciáveis dimensões e aparato, é um eloquente testemunho da tipologia arquitetónica Beaux-Arts, inspirada no academismo francês oitocentista.
 
-Formando uma unidade orgânica com o espaço envolvente - com os seus jardins à francesa e à inglesa, largos terraços de balaustrada e varandim, escultura decorativa, horta e pomar -, o Palácio Fialho mantém no interior idêntica tendência para a conceção de espaços de prestígio, na ampla disposição das divisões, escolha criteriosa de materiais e adjetivação ornamental.
+Formando uma unidade orgânica com o espaço envolvente - com os seus jardins à francesa e à inglesa, largos terraços de balaustrada e varandim, escultura decorativa, horta e pomar -, o [nome] mantém no interior idêntica tendência para a conceção de espaços de prestígio, na ampla disposição das divisões, escolha criteriosa de materiais e adjetivação ornamental.
 
-A classificação do Palácio Fialho reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao génio do respetivo criador, ao seu valor estético, técnico e material intrínseco e à sua conceção arquitetónica, urbanística e paisagística.
+A classificação do [nome] reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao génio do respetivo criador, ao seu valor estético, técnico e material intrínseco e à sua conceção arquitetónica, urbanística e paisagística.
 
 A zona especial de proteção (ZEP) tem em consideração a zona envolvente do imóvel, e a sua fixação visa valorizá-lo através da salvaguarda da continuidade do seu enquadramento natural e edificado, de forma a garantir uma adequada leitura de vistas.
 
@@ -122,7 +124,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-É classificado como monumento de interesse público o Palácio Fialho, na Quinta de Santo António do Alto, Faro, freguesia da Sé, concelho e distrito de Faro, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+É classificado como monumento de interesse público o [nome], na Quinta de Santo António do Alto, Faro, freguesia da Sé, concelho e distrito de Faro, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de proteção
 

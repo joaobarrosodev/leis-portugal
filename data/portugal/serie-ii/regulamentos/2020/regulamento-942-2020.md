@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -961,7 +963,7 @@ As Candidaturas serão apresentadas diretamente no Serviço de Ação Social da 
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2020/10/209000000/0042800458.pdf)
 
-###### Artigo 56.º — Limite Máximo do Apoio ao Arrendamento
+###### Artigo 56.º — Limite [nome] ao Arrendamento
 
 1 - O valor mensal do apoio ao arrendamento a atribuir terá como limite máximo 200(euro).
 

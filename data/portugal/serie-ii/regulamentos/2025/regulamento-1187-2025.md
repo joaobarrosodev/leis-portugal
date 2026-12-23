@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -196,6 +198,6 @@ ii) Cargos e funções em organizações científicas ou artísticas nacionais e
 
 O presente Regulamento entre em vigor no dia seguinte à sua publicação no Diário da República.
 
-1 de outubro de 2025, - O Presidente da FMH, Prof. Doutor Pedro José Madaleno Passos.
+1 de outubro de 2025, - O Presidente da FMH, Prof. [nome].
 
 319619516

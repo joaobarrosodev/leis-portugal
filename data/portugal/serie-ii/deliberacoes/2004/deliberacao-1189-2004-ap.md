@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,22 +90,22 @@ Ratificadas as renovações dos contratos de trabalho a termo certo, celebrados 
 
 Centro de Saúde de Baião:
 
-Belta Fernanda Queirós Alves - início em 2 de Março de 2004.
+[nome] - início em 2 de Março de 2004.
 
 Centro de Diagnóstico Pneumológico:
 
-Ana Paula Ribeiro Servo - início em 24 de Fevereiro de 2004.
+[nome] - início em 24 de Fevereiro de 2004.
 
 Centro de Saúde do Castelo da Maia:
 
-Isabel Cristina Almeida Dias - início em 3 de Março de 2004.
+[nome] - início em 3 de Março de 2004.
 
 Centro de Saúde de Soares dos Reis e Oliveira do Douro:
 
-Ângela Maria Moreno Lumiar Santos - início em 22 de Dezembro de 2003.
+[nome] - início em 22 de Dezembro de 2003.
 
 Centro de Saúde de Vila do Conde e Modivas:
 
-Beatriz Teresa Nóbrega Teixeira Andrade - início em 20 de Fevereiro de 2004.
+[nome] - início em 20 de Fevereiro de 2004.
 
 2 de Junho de 2004. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

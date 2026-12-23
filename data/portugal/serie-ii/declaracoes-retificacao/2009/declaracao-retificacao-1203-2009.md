@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1203/2009
 
-Para os devidos efeitos se torna público que o [Aviso n.º 25278/2008](https://diariodarepublica.pt/dr/detalhe/aviso/25278-2008-1418918), publicado na 2.ª série, do Diário da República n.º 203 de 20 de Outubro de 2008, saiu com incorrecção. Assim, onde se lê, "Pedro Filipe de Almeida Mota Santos na categoria de Técnico Superior de 2.ª Classe e com efeitos no próximo dia 1 de Janeiro" deverá ler-se ""Pedro Filipe de Almeida Mota Santos na categoria de Técnico Superior de 2.ª Classe e com efeitos ao próximo dia 31 de Dezembro de 2008".
+Para os devidos efeitos se torna público que o [Aviso n.º 25278/2008](https://diariodarepublica.pt/dr/detalhe/aviso/25278-2008-1418918), publicado na 2.ª série, do Diário da República n.º 203 de 20 de Outubro de 2008, saiu com incorrecção. Assim, onde se lê, "[nome] na categoria de Técnico Superior de 2.ª Classe e com efeitos no próximo dia 1 de Janeiro" deverá ler-se ""[nome] na categoria de Técnico Superior de 2.ª Classe e com efeitos ao próximo dia 31 de Dezembro de 2008".
 
 20 de Abril de 2009. - O Vereador dos Recursos Humanos, por delegação, Marcelo Nuno Gonçalves Pereira.
 

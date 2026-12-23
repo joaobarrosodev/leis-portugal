@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:946246072:por
 title: Aviso (extrato) n.º 28396/2025/2
 short_title: null
-summary: Concessão da Medalha de Ouro de Serviços Distintos ao Sargento-Mor Operador de Comunicações NIP 064957-A, Paulo Jorge
-  Pereira Fernandes.
+summary: Concessão da Medalha de Ouro de Serviços Distintos ao Sargento-Mor Operador de Comunicações NIP [número], [nome].
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -99,4 +100,4 @@ validation:
 
 O Presidente da República decreta, nos termos do artigo 33.º, n.º 1, do Decreto-Lei n.º 316/2002, de 27 de dezembro, o seguinte:
 
-É concedida ao Sargento-Mor Operador de Comunicações, NIP 064957-A, Paulo Jorge Pereira Fernandes, a Medalha de Prata de Serviços Distintos.
+É concedida ao Sargento-Mor Operador de Comunicações, NIP [número], [nome], a Medalha de Prata de Serviços Distintos.

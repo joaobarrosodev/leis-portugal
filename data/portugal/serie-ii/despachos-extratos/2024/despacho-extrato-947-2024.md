@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:838996164:por
 title: Despacho (extrato) n.º 947/2024
 short_title: null
-summary: Licença sem remuneração do assistente técnico Gonçalo Nuno Ribeiro dos Reis
+summary: Licença sem remuneração do assistente técnico [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Despacho (extrato) n.º 947/2024
 
-Autorização de licença sem remuneração do assistente técnico Gonçalo Nuno Ribeiro dos Reis
+Autorização de licença sem remuneração do assistente técnico [nome]
 
-Por meu despacho de 16 de novembro de 2023, foi concedida ao assistente técnico Gonçalo Nuno Ribeiro dos Reis licença sem remuneração por 180 dias, nos termos dos artigos 280.º e 281.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, com efeitos a 1 de dezembro de 2023.
+Por meu despacho de 16 de novembro de 2023, foi concedida ao assistente técnico [nome] licença sem remuneração por 180 dias, nos termos dos artigos 280.º e 281.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, com efeitos a 1 de dezembro de 2023.
 
 29 de dezembro de 2023. - O Diretor-Geral do Património Cultural, João Carlos dos Santos.
 

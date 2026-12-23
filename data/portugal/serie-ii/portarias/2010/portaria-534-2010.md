@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1438842:por
 title: Portaria n.º 534/2010
 short_title: null
-summary: Concessão da medalha MMSD ao SMOR Artur Alberto dos Santos
+summary: Concessão da medalha MMSD ao SMOR [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 534/2010
 
-Louvo o sargento-mor de abastecimento NIP 019039-L Artur Alberto dos Santos pela excepcional dedicação, competência e zelo que tem demonstrado durante os dois anos que tem vindo a desempenhar funções no Serviço Financeiro, do Instituto de Estudos Superiores Militares (IESM).
+Louvo o sargento-mor de abastecimento NIP [número] [nome] pela excepcional dedicação, competência e zelo que tem demonstrado durante os dois anos que tem vindo a desempenhar funções no Serviço Financeiro, do Instituto de Estudos Superiores Militares (IESM).
 
 Da sua acção no âmbito da gestão dos materiais e revelando um elevado sentido do dever, é de realçar a forma como soube implementar e manter em permanência um sistema de elevado controlo e uma eficiente escrituração, que muito contribuíram para alcançar um excelente desempenho no apoio às actividades docentes.
 
@@ -94,9 +96,9 @@ Como responsável pelo processamento de aquisições de bens e serviços, demons
 
 Militar altamente disciplinado, possuidor de uma sólida formação militar, moral e elevados conhecimentos técnicos, soube através do exemplo e de uma acção pedagógica permanente desenvolver nos seus colaboradores as noções de disciplina e camaradagem, que muito contribuíram para o sucesso do seu serviço.
 
-Pelo excelente desempenho e pelas qualidades cívicas e militares evidenciadas, aliadas a um permanente culto da virtude da lealdade e a uma irrepreensível educação, o sargento-mor Artur Alberto dos Santos é merecedor de ser destacado publicamente, devendo os serviços por si prestados ser considerados extraordinários e importantes, dos quais resultou honra e lustre para o Instituto de Estudos Superiores Militares e para o Ministério da Defesa Nacional.
+Pelo excelente desempenho e pelas qualidades cívicas e militares evidenciadas, aliadas a um permanente culto da virtude da lealdade e a uma irrepreensível educação, o sargento-mor [nome] é merecedor de ser destacado publicamente, devendo os serviços por si prestados ser considerados extraordinários e importantes, dos quais resultou honra e lustre para o Instituto de Estudos Superiores Militares e para o Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no artigo 13.º e na alínea a) do n.º 1 do artigo 17.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau cobre, ao sargento-mor Artur Alberto dos Santos.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no artigo 13.º e na alínea a) do n.º 1 do artigo 17.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau cobre, ao sargento-mor [nome].
 
 8 de Julho de 2010. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

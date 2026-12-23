@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1928482:por
 title: Deliberação n.º 1302/2007
 short_title: null
-summary: Nomeação de Manuel Ricardo Zambujo Caixinha e de Manuel da Conceição Silva Ramos na categoria de operário principal
-  fogueiro
+summary: Nomeação de [nome] na categoria de operário principal fogueiro
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 1302/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 11 de Junho de 2007, foram Manuel Ricardo Zambujo Caixinha e Manuel da Conceição Silva Ramos nomeados definitivamente na categoria de operário principal fogueiro do quadro de pessoal do Hospital José Joaquim Fernandes, Beja, tendo precedido concurso interno de acesso limitado, ficando exonerados da anterior categoria à data da tomada de posse. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 11 de Junho de 2007, foram [nome] nomeados definitivamente na categoria de operário principal fogueiro do quadro de pessoal do Hospital José [nome], Beja, tendo precedido concurso interno de acesso limitado, ficando exonerados da anterior categoria à data da tomada de posse. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de Junho de 2007. - O Presidente do Conselho de Administração, Rui Sousa Santos.

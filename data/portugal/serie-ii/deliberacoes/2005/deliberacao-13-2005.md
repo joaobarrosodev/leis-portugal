@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 13/2005. - Por deliberação dos conselhos directivos do Instituto da Segurança Social, I. P., e do Instituto de Gestão Financeira da Segurança Social, I. P., de 17 e de 18 de Novembro de 2004, respectivamente:
 
-Samuel Carvalho Cerqueira, técnico superior principal do quadro de pessoal do Instituto da Segurança Social, I. P. - transferido para idêntico lugar do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., nos termos do disposto no artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com as alterações introduzidas pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com efeitos reportados a 1 de Dezembro de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico superior principal do quadro de pessoal do Instituto da Segurança Social, I. P. - transferido para idêntico lugar do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., nos termos do disposto no artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com as alterações introduzidas pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com efeitos reportados a 1 de Dezembro de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 29 de Novembro de 2004. - A Directora de Carreiras e Desenvolvimento, Isabel Rodrigues.

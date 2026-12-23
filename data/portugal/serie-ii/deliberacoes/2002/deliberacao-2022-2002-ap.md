@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2022/2002 - AP. - Por deliberação do conselho de administração da Região de Saúde de Lisboa e Vale do Tejo de 16 de Julho de 2002 e do parecer favorável do conselho de administração do Hospital de Garcia de Orta de 22 de Janeiro de 2002:
 
-Carlos Manuel Passos Camalhão Oliveira, assistente graduado de nefrologia - autorizada a prorrogação da requisição por mais um ano, com efeitos desde 1 de Janeiro de 2002, do Hospital de Garcia de Orta para o Centro Hospitalar do Médio Tejo - Hospital de Torres Novas. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduado de nefrologia - autorizada a prorrogação da requisição por mais um ano, com efeitos desde 1 de Janeiro de 2002, do Hospital de Garcia de Orta para o Centro Hospitalar do Médio Tejo - Hospital de Torres Novas. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 25 de Setembro de 2002. - O Administrador-Delegado, Silvino Maia Alcaravela.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -209,23 +211,23 @@ VIII - Constituição do júri:
 
 1 - Nos termos do disposto nos artigos 45.º e 46.º do ECDU conjugado com o artigo 14.º do Regulamento, e nos termos do Despacho RT n.º 73/2022, de 7 de outubro, o júri é composto pelos seguintes membros:
 
-Presidente, por delegação do Reitor: Doutora Maria da Conceição Fidalgo Guimarães Costa Azevedo, Professora Catedrática da Escola de Ciências Humanas e Sociais da Universidade de Trás-os-Montes e Alto Douro.
+Presidente, por delegação do Reitor: Doutora [nome], Professora Catedrática da Escola de Ciências Humanas e Sociais da Universidade de Trás-os-Montes e Alto Douro.
 
 Vogais:
 
-Doutor Carlos Jorge Alves Miranda Bandeira Duarte, Professor Catedrático da Universidade de Coimbra;
+Doutor [nome], Professor Catedrático da Universidade de Coimbra;
 
-Doutor Fernando José Cebola Lidon, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
 
-Doutora Paula Maria Lima Castro, Professora Catedrática da Escola Superior de Biotecnologia, Universidade Católica Portuguesa;
+Doutora [nome], Professora Catedrática da Escola Superior de Biotecnologia, Universidade Católica Portuguesa;
 
-Doutor Aires Manuel Pereira de Oliva Teles, Professor Catedrático da Faculdade de Ciências da Universidade do Porto;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências da Universidade do Porto;
 
-Doutora Maria Leonor Quintais Cancela da Fonseca, Professora Catedrática do Departamento de Ciências Biomédicas e Medicina da Universidade do Algarve;
+Doutora [nome], Professora Catedrática do Departamento de Ciências Biomédicas e Medicina da Universidade do Algarve;
 
-Doutora Maria Adelaide de Pinho Almeida, Professora Catedrática do Departamento de Biologia da Universidade de Aveiro;
+Doutora [nome], Professora Catedrática do Departamento de Biologia da Universidade de Aveiro;
 
-Doutora Cândida Manuel Ribeiro Simões Lucas, Professora Catedrática do Departamento de Biologia da Universidade do Minho.
+Doutora [nome], Professora Catedrática do Departamento de Biologia da Universidade do Minho.
 
 2 - Caso o Presidente do Júri não pertença à área ou domínio científico para o qual é aberto o presente concurso, deve, antes do conhecimento da identidade dos candidatos e dos seus curricula, definir os critérios de que se vai socorrer se, eventualmente, for chamado a exercer a competência de desempate, sendo que, caso não o faça, o critério a usar será o tempo na carreira e categoria, preferindo o candidato que tiver maior antiguidade na categoria anterior e, caso se mantenha o empate, a maior antiguidade na respetiva carreira.
 

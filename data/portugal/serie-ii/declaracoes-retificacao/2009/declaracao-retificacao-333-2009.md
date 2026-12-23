@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Declaração de rectificação n.º 333/2009
 
 Por ter saído com inexactidão, no Diário da República n.º 2, 2.ª série de 2009-01-05, pag. 334 o despacho (extracto) n.º 148/2009, onde se lê:
 
-«Júlia Maria Tavares de Sousa... nomeada definitivamente na categoria de Técnica Superior de 2ª classe, da carreira técnica superior...»
+«[nome]... nomeada definitivamente na categoria de Técnica Superior de 2ª classe, da carreira técnica superior...»
 
 deve ler-se:
 
-«Júlia Maria Tavares de Sousa ... nomeada definitivamente na categoria de Técnica de 2ª classe da carreira técnica...»
+«[nome] ... nomeada definitivamente na categoria de Técnica de 2ª classe da carreira técnica...»
 
 (Não carece de fiscalização prévia do Tribunal de Contas)
 

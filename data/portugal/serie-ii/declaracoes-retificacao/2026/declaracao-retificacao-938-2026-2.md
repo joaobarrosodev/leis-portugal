@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Retificação do [Aviso n.º 26354/2026/2](https://diariodarepublica.pt/dr/detal
 
 No seguimento da publicação do [Aviso n.º 26354/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/26354-2026-1184834927), referente à classificação como monumento de interesse municipal (MIM), vimos pelo presente meio publicar a seguinte retificação:
 
-No sumário e no texto o aviso onde se lê «Vila Maria Isidra, situada na Avenida Infante de Sagres, 12» deve-se ler «Vila Maria Izidra, situada na Avenida Infante Sagres, 75, na freguesia de Quarteira, Loulé».
+No sumário e no texto o aviso onde se lê «Vila [nome], situada na Avenida Infante de Sagres, 12» deve-se ler «Vila [nome], situada na Avenida Infante Sagres, 75, na freguesia de Quarteira, Loulé».
 
 23 de outubro de 2026. - O Presidente da Câmara, Telmo Manuel Machado Pinto.
 

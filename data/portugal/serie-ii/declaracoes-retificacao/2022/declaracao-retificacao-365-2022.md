@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por ter saído com inexatidão a [Deliberação (extrato) n.º 498/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/498-2022-182310087), publicada no Diário da República, 2.ª série, n.º 77, de 20 de abril de 2022, retifica-se que, no primeiro parágrafo, onde se lê: «[...] com efeitos a partir de 1 de maio de 2022.» deve ler-se «[...] com efeitos a 26 de abril de 2022.».
 
-26 de abril de 2022. - A Juíza-Secretária do Conselho Superior da Magistratura, Ana Cristina Dias Chambel Matias.
+26 de abril de 2022. - A Juíza-Secretária do Conselho Superior da Magistratura, [nome].
 
 315261723

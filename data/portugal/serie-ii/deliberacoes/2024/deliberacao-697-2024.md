@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:865809884:por
 title: Deliberação n.º 697/2024
 short_title: null
-summary: Designação, em regime de substituição, do licenciado Tiago de Oliveira Lima Monteiro Portugal para o cargo de direção
-  intermédia de 2.º grau de coordenador do Gabinete Logística.
+summary: Designação, em regime de substituição, do licenciado [nome] para o cargo de direção intermédia de 2.º grau de coordenador
+  do Gabinete Logística.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,50 +109,14 @@ Importa, por isso, proceder à designação das(os) Coordenadoras(es) dos Gabine
 
 Assim:
 
-Considerando que, o Licenciado Tiago de Oliveira Lima Monteiro Portugal, Técnico Superior do mapa de pessoal do INEM, I. P., é detentor de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenador do Gabinete de Logística da Área de Suporte, como resulta da nota curricular em anexo à presente Deliberação e que dela faz parte integrante
+Considerando que, o Licenciado [nome], Técnico Superior do mapa de pessoal do INEM, I. P., é detentor de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenador do Gabinete de Logística da Área de Suporte, como resulta da nota curricular em anexo à presente Deliberação e que dela faz parte integrante
 
-O Conselho Diretivo designou, em regime de substituição, o Licenciado Tiago de Oliveira Lima Monteiro Portugal, nos termos e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, para exercer o cargo de Coordenador do Gabinete Logística da Área de Suporte, do Instituto Nacional de Emergência Médica, I. P., com efeitos a 5 de abril de 2024.
+O Conselho Diretivo designou, em regime de substituição, o Licenciado [nome], nos termos e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, para exercer o cargo de Coordenador do Gabinete Logística da Área de Suporte, do Instituto Nacional de Emergência Médica, I. P., com efeitos a 5 de abril de 2024.
 
 6 de maio de 2024. - O Vogal do Conselho Diretivo, Pedro Henrique Pires Lavinha.
 
 ## ANEXO — Nota Curricular
 
-Dados Pessoais:
-
-Nome: Tiago de Oliveira Lima Monteiro Portugal;
-
-Data de Nascimento: [data].
-
-Habilitações Literárias:
-
-Pós-Graduação em Sports Performance pela Universidade Europeia;
-
-Pós-Graduação em Gestão pelo Instituto Superior de Gestão;
-
-Pós-Graduado em Gestão de Recursos Humanos pelo Instituto Superior de Ciências Sociais e Políticas, Universidade Técnica de Lisboa;
-
-Licenciado em Gestão e Administração Pública pelo Instituto Superior de Ciências Sociais e Políticas, Universidade Técnica de Lisboa;
-
-Experiência Profissional:
-
-Desde 7 de dezembro de 2015 Coordenador do Gabinete de Logística e Operações do Instituto Nacional de Emergência Médica, I. P;
-
-De janeiro de 2015 a 6 de dezembro de 2015, Técnico Superior no Departamento de Gestão Financeira do Instituto Nacional de Emergência Médica, I. P;
-
-De junho de 2012 a dezembro 2014, Técnico Superior no Departamento de Gestão de Recursos Humanos do Instituto Nacional de Emergência Médica, I. P;
-
-De agosto de 2011 a junho 2012 exerceu funções de Técnico Superior no Departamento de Gestão de Recursos Humanos do Instituto Nacional de Emergência Médica, I. P;
-
-De 2006 a 2011 Técnico de Ambulância de Emergência do Instituto Nacional de Emergência Médica, I. P.
-
-Formação Profissional Relevante:
-
-PADIS - Programa de Alta Direção Instituições Saúde na AESE;
-
-Curso de Especialização em Compras e Contratação Pública, CEACP;
-
-Forgep - Programa de Formação em Gestão Pública - INA;
-
-Gestão de Projetos, Project Management Institute Framework, (Instituto Nacional de Administração).
+[…]
 
 317684507

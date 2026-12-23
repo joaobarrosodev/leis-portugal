@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,51 +88,51 @@ Deliberação n.º 873/2006. - Por deliberação do conselho de administração 
 
 Enfermeiras especialistas:
 
-Cristina Maria Teixeira Chaves Serrano.
+[nome].
 
-Lúcia Marques Afonso Monteiro.
+[nome].
 
-Margarida Maria Pereira Silva Cardoso.
+[nome].
 
-Maria Carmo Castro Gambôa Correia.
+[nome].
 
-Sandra Cristina Ribeiro Soares Russo.
+[nome].
 
 Enfermeiros graduados:
 
-Ana Paula Teixeira Carvalho.
+[nome].
 
-Anabela Silva Guedes Coelho.
+[nome].
 
-Arlindo Manuel Ferreira Cruz.
+[nome].
 
-Aurora Maria Sá Pereira.
+[nome].
 
-Cecília Conceição Afonso Arieira.
+[nome].
 
-Dalila Rute Cabeda Pereira.
+[nome].
 
-Flávia Miranda Ferreira Carvalho.
+[nome].
 
-Lúcia Fátima Costa Ribas Teixeira.
+[nome].
 
-Manuel António Morais Castro.
+[nome].
 
-Maria Augusta Ribeiro Pereira Valente.
+[nome].
 
-Maria Manuela Moura Mota.
+[nome].
 
-Nélson Clemente Lopes Pires.
+[nome].
 
-Paula Leonor Fernandes Botelho.
+[nome].
 
-Rogério Luís Sampaio.
+[nome].
 
-Rosa Conceição Morais Mendes Silva.
+[nome].
 
-Rui Miguel Moreira Silva.
+[nome].
 
-Susana Januário Freitas.
+[nome].
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

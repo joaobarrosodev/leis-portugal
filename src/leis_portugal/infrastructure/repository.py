@@ -13,7 +13,7 @@ import os
 import threading
 from collections.abc import Callable, Iterator
 from concurrent.futures import ProcessPoolExecutor
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 from typing import Any
 
@@ -326,6 +326,12 @@ class Acervo:
                 body = existing_body if kept is None else kept
                 if existing.summary and record.summary:
                     record.summary = repor_cortes(record.summary, existing.summary) or existing.summary
+                if existing.title and record.title:
+                    record.title = repor_cortes(record.title, existing.title) or existing.title
+                if existing.short_title and record.short_title:
+                    record.short_title = repor_cortes(record.short_title, existing.short_title) or existing.short_title
+                labels = [relation.label for relation in existing.relationships or [] if relation.label]
+                record.relationships = [replace(relation, label=_label_as_cut(relation.label, labels)) for relation in record.relationships or []]
         return limpar_registo(record, body, self.first_names(), self.surnames())[0]
 
     def write(self, record: LegalRecord, body: str, path: Path) -> bool:
@@ -409,6 +415,7 @@ class Acervo:
         """Grava o histórico num só ficheiro ou, se passar de `HISTORY_MAX_BYTES`, num
         índice e em blocos de fragmentos (ver `leis_portugal.domain.history`)."""
         path = self.history_path(record_path)
+        _keep_history_cuts(history, self.read_history(record_path))
         blocks_dir = self.history_blocks_path(record_path)
         fragments = history.get("fragments") or {}
         sizes = fragment_sizes(fragments)
@@ -443,6 +450,24 @@ class Acervo:
                 yield path, json.loads(path.read_text(encoding="utf-8"))
             except (OSError, ValueError):
                 continue
+
+
+def _label_as_cut(label: str | None, existing: list[str]) -> str | None:
+    """O rótulo de uma relação, com os cortes do mesmo rótulo já gravado."""
+    if not label or label in existing:
+        return label
+    return next((kept for old in existing if (kept := repor_cortes(label, old)) not in (None, label)), label)
+
+
+def _keep_history_cuts(history: dict[str, Any], existing: dict[str, Any] | None) -> None:
+    """Tira de cada fragmento o que já se tinha tirado do fragmento gravado com a mesma chave."""
+    saved = (existing or {}).get("fragments") or {}
+    for key, fragment in (history.get("fragments") or {}).items():
+        for name in ("heading", "markdown"):
+            before = saved.get(key, {}).get(name)
+            if before and fragment.get(name):
+                kept = repor_cortes(fragment[name], before)
+                fragment[name] = before if kept is None else kept
 
 
 def _rename_key(data: dict[str, Any], old: str, new: str, value: Any) -> dict[str, Any]:

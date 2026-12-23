@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter saído com inexatidão o [Despacho (extrato) n.º 14716/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/14716-2022-205312140), publicado no Diário da República, 2.ª série, n.º 248, de 27 de dezembro de 2022, a p. 124, retifica-se que onde se lê:
 
-«Dr.ª Joana Filipa Moreno Cosme, contratado como Assistente Convidado a 20 %, da Faculdade de Medicina da Universidade de Lisboa, com efeitos a 01 de fevereiro de 2022»
+«Dr.ª [nome], contratado como Assistente Convidado a 20 %, da Faculdade de Medicina da Universidade de Lisboa, com efeitos a 01 de fevereiro de 2022»
 
 deve ler-se:
 
-«Dr.ª Joana Filipa Moreno Cosme, contratada como assistente convidada a 20 %, da Faculdade de Medicina da Universidade de Lisboa, com efeitos a 1 de setembro de 2022».
+«Dr.ª [nome], contratada como assistente convidada a 20 %, da Faculdade de Medicina da Universidade de Lisboa, com efeitos a 1 de setembro de 2022».
 
 27/03/2023. - A Diretora Executiva, Sandra Marques.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 745/2004 - AP. - Por deliberação do conselho de administração deste Hospital de 19 de Fevereiro de 2004:
 
-António Miguel Correia Reis Carneiro, Antero José Santos Frias Moreira e Vítor Manuel Pinto Baptista - homologadas as actas das comissões de avaliação curricular que concederam a progressão à categoria de assistente graduado.
+[nome], [nome] - homologadas as actas das comissões de avaliação curricular que concederam a progressão à categoria de assistente graduado.
 
 18 de Março de 2004. - O Administrador-Delegado, Carlos Oliveira.

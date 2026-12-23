@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ validation:
 
 # Portaria n.º 715/2012
 
-A casa dos Morgados Cardoso constitui um dos mais aparatosos imóveis de Borba. Foi edificada no último terço de Setecentos, a par de outras construções nobres, inscritas numa dinâmica construtiva que refletia o desenvolvimento de Borba e de algumas das suas mais importantes famílias e que culminou com o vasto plano urbanístico setecentista destinado a criar um novo centro económico, social e político na zona oriental da vila. Os primeiros proprietários do palacete, os morgados Carlos e João Cardoso Moniz de Castelo Branco, foram vereadores municipais em 1783 e 1815, e terão estado diretamente ligados ao projeto de modernização urbana que envolveu a abertura da nova Rua da Cruz e o reordenamento da Rua de São Francisco, em cujo gaveto se levanta o imóvel.
+A casa dos [nome] constitui um dos mais aparatosos imóveis de Borba. Foi edificada no último terço de Setecentos, a par de outras construções nobres, inscritas numa dinâmica construtiva que refletia o desenvolvimento de Borba e de algumas das suas mais importantes famílias e que culminou com o vasto plano urbanístico setecentista destinado a criar um novo centro económico, social e político na zona oriental da vila. Os primeiros proprietários do palacete, os morgados [nome] de Castelo Branco, foram vereadores municipais em 1783 e 1815, e terão estado diretamente ligados ao projeto de modernização urbana que envolveu a abertura da nova Rua da Cruz e o reordenamento da Rua de São Francisco, em cujo gaveto se levanta o imóvel.
 
-Dos alçados independentes destaca-se naturalmente a monumental fachada principal, com janelas de verga curva e molduras em mármore, e um portal de aparato. No interior destaca-se a imponente escadaria de mármore branco, bem como o oratório, da invocação de Nossa Senhora do Carmo, cuja pintura retabular é atribuída ao pintor borbense José da Silva Carvalho.
+Dos alçados independentes destaca-se naturalmente a monumental fachada principal, com janelas de verga curva e molduras em mármore, e um portal de aparato. No interior destaca-se a imponente escadaria de mármore branco, bem como o oratório, da invocação de Nossa Senhora do Carmo, cuja pintura retabular é atribuída ao pintor borbense [nome].
 
-A classificação da Casa Nobre dos Morgados Cardoso reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: valor estético e técnico, e conceção arquitetónica e urbanística do bem.
+A classificação da Casa Nobre dos [nome] reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: valor estético e técnico, e conceção arquitetónica e urbanística do bem.
 
 A zona especial de proteção do bem imóvel agora classificado é fixada por portaria, nos termos do disposto no artigo 43.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro.
 
@@ -110,7 +112,7 @@ Sob proposta dos serviços competentes, ao abrigo do disposto nos artigos 15.º,
 
 ###### Artigo único — Classificação
 
-É classificada como monumento de interesse público a Casa Nobre dos Morgados Cardoso, na Rua da Cruz, Borba, freguesia da Matriz, concelho de Borba, distrito de Évora, conforme planta constante do anexo à presente portaria e que dela faz parte integrante.
+É classificada como monumento de interesse público a Casa Nobre dos [nome], na Rua da Cruz, Borba, freguesia da Matriz, concelho de Borba, distrito de Évora, conforme planta constante do anexo à presente portaria e que dela faz parte integrante.
 
 25 de novembro de 2012. - O Secretário de Estado da Cultura, Jorge Barreto Xavier.
 

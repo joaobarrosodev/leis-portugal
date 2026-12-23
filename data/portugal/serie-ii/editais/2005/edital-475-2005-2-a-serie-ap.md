@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -706,7 +708,7 @@ P2 - Largo Duque d'Ávila e Bolama
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2005/08/157112000/0005000058.pdf)
 
-P3 - Canto Dona Joana
+P3 - Canto [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2005/08/157112000/0005000058.pdf)
 

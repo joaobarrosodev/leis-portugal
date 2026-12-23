@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -773,7 +775,7 @@ Identificação do PRIIP
 | Campo | 1 | 2 | 3 | 4 | 5 |
 | --- | --- | --- | --- | --- | --- |
 | Identificação | Designação | Tipo | ISIN | UPI | Código padrão de PLT |
-| Domínio e Dimensão | Dimensão máxima de 100 carateres | IFD PLT VMD OVD DUA VOP OUT | ISO 6166 | Dimensão máxima de 100 carateres | Dimensão máxima de 100 carateres |
+| Domínio e Dimensão | Dimensão máxima de 100 carateres | [nome] | ISO 6166 | Dimensão máxima de 100 carateres | Dimensão máxima de 100 carateres |
 
 DIF Genérico e MOP
 

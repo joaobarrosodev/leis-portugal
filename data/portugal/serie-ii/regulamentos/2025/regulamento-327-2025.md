@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Nota Justificativa
 
 A Biblioteca Municipal do Funchal, fundada em 1838, é a segunda biblioteca municipal mais antiga do país que presta este serviço público. O acervo da Biblioteca é constituído por mais de 300 mil volumes, edificado ao longo de 184 anos de história.
 
-A construção deste património foi possível através de aquisições, pela Autarquia, de espólios de madeirenses ilustres, assim como através de generosas doações, na maioria anónimas, mas também por parte de figuras de relevância regional e nacional, como sejam os casos de Henry Hinton, Florival de Passos ou Joel Serrão.
+A construção deste património foi possível através de aquisições, pela Autarquia, de espólios de madeirenses ilustres, assim como através de generosas doações, na maioria anónimas, mas também por parte de figuras de relevância regional e nacional, como sejam os casos de [nome], [nome] ou [nome].
 
 A Biblioteca Municipal do Funchal, que integra a Rede Regional de Bibliotecas Públicas, está sob a administração da Câmara Municipal do Funchal, através da Divisão de Bibliotecas e Museus, integrada no Departamento de Cultura.
 
@@ -186,7 +188,7 @@ c) Propor a alteração do Regulamento, sempre que tal se justifique, mediante i
 
 As instalações da BMF estão localizadas na Avenida Calouste Gulbenkian, n.º 9, 9000-011 Funchal, e integram:
 
-a) A Sala Joel Serrão;
+a) A Sala [nome];
 
 b) Uma Sala de Leitura Infantojuvenil;
 
@@ -324,13 +326,13 @@ e) Espaço multimédia e Internet.
 
 5 - A BMF não se responsabiliza por qualquer objeto pessoal esquecido, extraviado ou perdido nas suas instalações.
 
-###### Artigo 16.º — Sala Joel Serrão
+###### Artigo 16.º — Sala [nome]
 
-1 - A Sala Joel Serrão é um espaço reservado aos utilizadores e investigadores que queiram conhecer o Espólio de Joel Serrão.
+1 - A Sala [nome] é um espaço reservado aos utilizadores e investigadores que queiram conhecer o Espólio de [nome].
 
-2 - A Sala Joel Serrão disponibiliza ao utilizador o livre acesso à documentação que se encontra nas estantes.
+2 - A Sala [nome] disponibiliza ao utilizador o livre acesso à documentação que se encontra nas estantes.
 
-3 - Os documentos que se encontram na Sala Joel Serrão, não podem ser objeto de empréstimo domiciliário.
+3 - Os documentos que se encontram na Sala [nome], não podem ser objeto de empréstimo domiciliário.
 
 ###### Artigo 17.º — Consulta Presencial
 

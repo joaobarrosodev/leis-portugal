@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,12 +176,12 @@ Adequação do currículo profissional para se integrar nos projectos de interve
 
 17 - A composição do júri, aprovada pelo conselho científico da Escola Superior de Tecnologia da Saúde de Lisboa em 26 de Janeiro de 2005, é a seguinte:
 
-Presidente - Prof. Doutor João Erse de Goyri O'Neill, professor catedrático da Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
+Presidente - Prof. [nome], professor catedrático da Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
 
 Vogais:
 
 Doutor Manuel de Almeida Correia, professor-coordenador da Escola Superior de Tecnologia da Saúde de Lisboa.
 
-Mestre Maria Madalena Ataíde Ferreira Cabeçadas, professora-adjunta da Escola Superior de Tecnologia da Saúde de Lisboa.
+Mestre [nome], professora-adjunta da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 27 de Janeiro de 2005. - O Presidente do Conselho Directivo, Manuel de Almeida Correia.

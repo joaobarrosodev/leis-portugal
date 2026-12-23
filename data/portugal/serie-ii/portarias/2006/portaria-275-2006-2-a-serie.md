@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,13 +89,13 @@ Portaria n.º 275/2006 (2.ª série). - Por portaria de 14 de Dezembro de 2005 d
 
 ... Classificação - Valores
 
-TEN 33831892, Vítor Manuel Roxo Vicente Custódio ... 13,96
+TEN [número], [nome] ... 13,96
 
-TEN 17357696, Nuno Manuel Gonçalves Casteleiro de Góis ... 13,73
+TEN [número], [nome] ... 13,73
 
-TEN 01066798, Susana Margarida Gomes Pinto ... 13,66
+TEN [número], [nome] ... 13,66
 
-TEN 12567596, Paulo José Francisco Esteves ... 13,31
+TEN [número], [nome] ... 13,31
 
 Contam a antiguidade no posto de alferes desde 1 de Outubro de 2003.
 

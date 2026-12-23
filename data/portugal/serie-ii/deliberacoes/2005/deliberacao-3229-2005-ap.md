@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3229/2005 - AP. - Por despacho do conselho de administração da Administração Regional de Saúde do Norte de 18 de Julho de 2005:
 
-José Ricardo Carvalho Leite Silva e Maria Esmeralda Marinho Pinto - autorizada a ratificação dos contratos de trabalho a termo certo, pelo período de três meses, renovável por igual período de tempo, a partir de 9 de Maio de 2005, para o exercício de funções de auxiliar de apoio e vigilância, escalão 1, índice 142.
+[nome] - autorizada a ratificação dos contratos de trabalho a termo certo, pelo período de três meses, renovável por igual período de tempo, a partir de 9 de Maio de 2005, para o exercício de funções de auxiliar de apoio e vigilância, escalão 1, índice 142.
 
 24 de Agosto de 2005. - Pelo Presidente do Conselho de Administração, (Assinatura ilegível.)

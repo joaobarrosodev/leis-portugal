@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ Deste modo e aproveitando-se o contexto, alterou-se a denominação do Regulamen
 
 O Conselho Diretivo Nacional elabora o presente Regulamento, atendendo ao disposto na alínea z) do n.º 3 do artigo 40.º do EOE, sendo posteriormente aprovado pela Assembleia de Representantes, nos termos da alínea f) do n.º 5 do artigo 39.º do EOE e após verificação da conformidade legal e estatutária pelo Conselho de Supervisão, à semelhança dos restantes Regulamentos.
 
-A presente versão está acessível no portal da Ordem dos Engenheiros para efeito de recolha de sugestões no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: consultapublica@oep.pt.
+A presente versão está acessível no portal da Ordem dos Engenheiros para efeito de recolha de sugestões no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: [número].
 
 ### CAPÍTULO I — INSÍGNIAS DA ORDEM
 
@@ -1007,9 +1009,9 @@ Se for a agradecer o convite feito pela entidade estrangeira, deverá utilizar o
 | Universidades e Politécnicos | Senhor Reitor/Senhor Presidente | Excelentíssimo Senhor Reitor/Presidente | Com os melhores cumprimentos | Senhor Reitor/Senhor Presidente |
 | Outros |  |  |  |  |
 | Bastonários de outras ordens | Senhor Bastonário | Excelentíssimo Senhor Bastonário | Queira aceitar, Senhor Bastonário, a expressão da minha mais alta consideração | Senhor Bastonário |
-| Convidados não institucionais | Caro Senhor (nome da pessoa) | Caro Senhor/Caro convidado/Prezado Senhor | Com os melhores cumprimentos | Caro Senhor (nome da pessoa) |
+| Convidados não institucionais | [nome] (nome da pessoa) | [nome]/Caro convidado/Prezado Senhor | Com os melhores cumprimentos | [nome] (nome da pessoa) |
 | Autoridades religiosas |  |  |  |  |
-|  | Senhor Cardeal… Eminência | Vossa Eminência | Peço aceite, Senhor Cardeal, o testemunho da minha mais alta consideração | Sua Eminência o Cardeal D. … |
+|  | Senhor [nome]… Eminência | Vossa Eminência | Peço aceite, Senhor [nome], o testemunho da minha mais alta consideração | Sua Eminência o Cardeal D. … |
 | Arcebispo e Bispo | Senhor Arcebispo/Bispo…Excelência Reverendíssima | Excelência Reverendíssima | Peço aceite, Senhor Arcebispo/Bispo, o testemunho da minha mais alta consideração | Sua Excelência Reverendíssima, D. …, Arcebispo de… |
 | Núncio Apostólico | Senhor Núncio…Excelência | Vossa Excelência | Queria aceitar, Senhor Núncio, o testemunho da minha mais alta consideração | Sua Excelência Reverendíssima, D. …, Núncio Apostólico. |
 | Padre | Reverendo Padre…Excelência | Vossa Reverência | Queria aceitar, Reverendo Padre, o testemunho da minha maior consideração | Reverendo Padre |
@@ -1034,8 +1036,8 @@ b) Correspondência Interna
 | --- | --- | --- | --- | --- |
 | CDN’s | Exmo. Senhor Bastonário/Exmo. Senhor Vice-Presidente/Exmo Senhor Presidente da Região… | Excelentíssimo Senhor Bastonário/Vice-Presidente | Queira aceitar, Exmo. Senhor Bastonário, a expressão da minha mais alta consideração | Excelentíssimo Senhor Bastonário, nome do próprio,/Excelentíssimo Senhor Vice-Presidente, nome do próprio |
 | CDR’s | Exmo Senhor Presidente/Exmo. Senhor Vice-Presidente | Excelentíssimo Senhor Presidente/Vice-Presidente | Queira aceitar, Exmo. Senhor Presidente, a expressão da minha mais alta consideração | Excelentíssimo Senhor Presidente, nome do próprio,/Excelentíssimo Senhor Vice-Presidente, nome do próprio |
-| Membros Eleitos não Engenheiros | Senhor Dr. …/Exmo Senhor Dr… | Caro Dr./Prezado Dr. | Com os melhores cumprimentos | Senhor Dr. …/Exmo Senhor Dr… |
-| Membros da OE | Senhor Eng./Exmo. Senhor Eng. | Caro Senhor Eng./Prezado Senhor Eng. | Com os melhores cumprimentos | Senhor Eng./Exmo. Senhor Eng. |
+| Membros Eleitos não Engenheiros | Senhor Dr. …/Exmo Senhor Dr… | [nome]./Prezado Dr. | Com os melhores cumprimentos | Senhor Dr. …/Exmo Senhor Dr… |
+| Membros da OE | Senhor Eng./Exmo. Senhor Eng. | [nome]./Prezado Senhor Eng. | Com os melhores cumprimentos | Senhor Eng./Exmo. Senhor Eng. |
 
 2 - a) Convites Externos
 
@@ -1098,7 +1100,7 @@ O Bastonário da Ordem dos Engenheiros, tem a honra de convidar Sua Excelência 
 
 Para atos a que assistam entidades religiosas o modo de tratamento deve ser diferenciado:
 
-… tem a honra de convidar Sua Eminência o Cardeal D. ___ [nome completo] ___
+… tem a honra de convidar Sua Eminência o [nome] ___ [nome completo] ___
 
 … tem a honra de convidar Sua Excelência Reverendíssima D. ___ [nome completo] ___, Arcebispo (ou Bispo) de…
 
@@ -1577,9 +1579,9 @@ Cabedal (Índia);
 
 Objetos eletrónicos (Coreia, Taiwan);
 
-Ásia e Mundo árabe: nada cortante;
+[nome] árabe: nada cortante;
 
-Na China e Japão não se oferecem flores;
+Na [nome] não se oferecem flores;
 
 Islão: corpo feminino = pornografia e nunca ofereça nada com a mão esquerda.
 

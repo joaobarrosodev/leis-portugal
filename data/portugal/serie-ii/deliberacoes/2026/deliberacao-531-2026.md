@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Nomeação de Diretora do Serviço de Estomatologia da ULS TS, E. P. E.
 
-Por deliberação do Conselho de Administração da Unidade Local de Saúde do Tâmega e Sousa, E. P. E., de 27/11/2025, e nos termos do estabelecido no artigo 99.º do Capítulo IV, Subsecção III, do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881) de 4 de agosto, nomeia-se o Sr. Dra. Carina Isadora Pereira Pires Gonçalves, em regime de comissão de serviço, para o cargo de Diretora do Serviço de Estomatologia, na sequência do processo de acolhimento de manifestação de interesse individual conducente ao recrutamento de Diretor(a) do Serviço de Estomatologia, aberto por aviso publicado no sítio institucional na Internet (https://www.chts.min-saude.pt/recrutamento/) em 08 de outubro de 2025.
+Por deliberação do Conselho de Administração da Unidade Local de Saúde do Tâmega e Sousa, E. P. E., de 27/11/2025, e nos termos do estabelecido no artigo 99.º do Capítulo IV, Subsecção III, do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881) de 4 de agosto, nomeia-se o Sr. Dra. [nome], em regime de comissão de serviço, para o cargo de Diretora do Serviço de Estomatologia, na sequência do processo de acolhimento de manifestação de interesse individual conducente ao recrutamento de Diretor(a) do Serviço de Estomatologia, aberto por aviso publicado no sítio institucional na Internet (https://www.chts.min-saude.pt/recrutamento/) em 08 de outubro de 2025.
 
 2 de março de 2026. - O Presidente do Conselho de Administração, Dr. José Luís Gaspar.
 

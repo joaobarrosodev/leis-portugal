@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Designação, em regime de substituição, para o cargo de Diretora do Departame
 
 No âmbito do processo de reestruturação do Instituto de Informática, I. P. e da publicação dos Estatutos através da [Portaria n.º 232/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/232-2026-1126594012), de 26 de maio, foram criadas as unidades nucleares, entre as quais se encontra o do Departamento de Gestão Corporativa e Financeira, pelo que compete, a fim de assegurar o regular funcionamento dos serviços, designar o respetivo Dirigente.
 
-Nos termos das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, a licenciada Helga Patrícia Fino da Silva Beirão Paulo, para exercer, em regime de substituição, o cargo de Diretora do Departamento de Gestão Corporativa e Financeira.
+Nos termos das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, a licenciada [nome], para exercer, em regime de substituição, o cargo de Diretora do Departamento de Gestão Corporativa e Financeira.
 
 A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
@@ -103,22 +105,6 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota curricular
 
-Helga Patrícia Fino da Silva Beirão Paulo, nascida a [data], é licenciada em Auditoria e bacharel em Contabilidade e Administração pelo Instituto Superior de Contabilidade e Administração de Lisboa. Possui um Curso de Estudos Superiores Especializados em Auditoria e Revisão de Contas pelo Instituto Politécnico Autónomo e uma pós-graduação em Alta Direção em Administração Pública pelo ISCTE - Instituto Universitário de Lisboa. Frequentou ainda o 11.º Programa de Gestão e Liderança da AESE Business School.
-
-É técnica superior do mapa de pessoal do Instituto para os Direitos das Pessoas com Deficiência, I. P., e membro da Ordem dos Contabilistas Certificados.
-
-Iniciou funções na Administração Pública em 1996. Entre 28 de novembro de 2000 e 14 de maio de 2006, coordenou a Divisão de Gestão Financeira e Contabilidade e a Secção de Património e Economato do então Secretariado Nacional para a Reabilitação e Integração das Pessoas com Deficiência.
-
-De 15 de maio de 2006 a 30 de novembro de 2008, dirigiu a Divisão de Aprovisionamento da Câmara Municipal de Odivelas, tendo assegurado, em simultâneo, a substituição do Diretor do Departamento de Gestão e Administração Geral nas suas ausências.
-
-De 1 de dezembro de 2008 a 21 de setembro de 2012, dirigiu a Unidade de Compras do Instituto da Segurança Social, I. P.
-
-Entre 13 de novembro de 2012 e 2 de abril de 2013, coordenou a Área Financeira e Administrativa do Departamento de Administração Geral do Instituto de Informática, I. P.
-
-De 3 de abril de 2013 a 30 de maio de 2021, exerceu funções como coordenadora da Área de Organização do Departamento de Organização e Gestão de Pessoas do Instituto de Informática, I. P., com responsabilidades nas áreas administrativa, orçamental, financeira, patrimonial e de contratação pública.
-
-Em 1 de junho de 2021, foi designada, em regime de substituição, Diretora do Departamento de Organização e Gestão de Pessoas do Instituto de Informática, I. P.
-
-Desde 3 de outubro de 2024, exerce funções como Diretora do Departamento de Organização e Gestão de Pessoas do Instituto de Informática, I. P., em regime de comissão de serviço.
+[…]
 
 320065554

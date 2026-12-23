@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Subdelegação de Competências no Coordenador da Unidade de Apoio à Gestão do
 
 Nos termos dos artigos 35.º, n.º 1 e 2, 36.º e 37.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, da [Deliberação n.º 1717/2009](https://diariodarepublica.pt/dr/detalhe/deliberacao/1717-2009-3632412), publicada no Diário da República, 2.º Série n.º 117, de 19 de Junho de 2009.
 
-O Director Executivo do ACES Baixo Mondego II delibera subdelegar no Coordenador da Unidade de Apoio à Gestão do ACES Baixo Mondego II, Dr. Eduardo Manuel Hernandez Tenreiro, as competências necessárias para a prática dos seguintes actos:
+O Director Executivo do ACES Baixo Mondego II delibera subdelegar no Coordenador da Unidade de Apoio à Gestão do ACES Baixo Mondego II, Dr. [nome], as competências necessárias para a prática dos seguintes actos:
 
 No âmbito da gestão dos recursos humanos do respectivo agrupamento de centros de saúde (ACES):
 

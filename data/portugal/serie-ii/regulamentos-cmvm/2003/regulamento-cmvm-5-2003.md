@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ São definidas regras que pretendem assegurar uma negociação eficiente das par
 
 Em matéria de informação a prestar aos investidores, no caso de admissão à negociação em mercado de bolsa, adopta-se o modelo de prospecto de admissão à negociação de participações em organismos de investimento colectivo fechados, estendendo o seu âmbito de aplicação às participações em OICVM abertos, ainda que com natureza societária.
 
-O regulamento foi sujeito a discussão pública, tendo sido ouvidas a Associação Portuguesa das Sociedades Gestoras de Patrimónios e de Fundos de Investimento, a Associação Portuguesa de Bancos, a Associação Portuguesa de Sociedades Corretoras e Financeiras de Corretagem, a Euronext Lisbon, Sociedade Gestora de Mercados Regulamentados, S. A., e a Interbolsa, Sociedade Gestora de Sistemas Centralizados e de Sistemas de Liquidação de Valores Mobiliários, S. A.
+O regulamento foi sujeito a discussão pública, tendo sido ouvidas a Associação Portuguesa das Sociedades Gestoras de Patrimónios e de Fundos de Investimento, a Associação Portuguesa de Bancos, a Associação Portuguesa de Sociedades [nome], a [nome], Sociedade Gestora de Mercados Regulamentados, S. A., e a Interbolsa, Sociedade Gestora de Sistemas Centralizados e de Sistemas de Liquidação de Valores Mobiliários, S. A.
 
 Assim, ao abrigo dos artigos 230.º e 242.º do Código dos Valores Mobiliários, o conselho directivo da CMVM aprova o seguinte regulamento:
 

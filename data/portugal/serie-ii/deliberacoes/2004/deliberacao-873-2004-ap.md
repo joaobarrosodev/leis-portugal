@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 873/2004 - AP. - Por deliberação do conselho de administração de 7 de Abril de 2004:
 
-Lígia Maria Martins Carvalho Lima, técnica superior de 2.ª classe do quadro de pessoal deste Hospital - exonerada a seu pedido a partir de 30 de Abril de 2004.
+[nome], técnica superior de 2.ª classe do quadro de pessoal deste Hospital - exonerada a seu pedido a partir de 30 de Abril de 2004.
 
 12 de Abril de 2004. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

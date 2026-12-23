@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ validation:
 
 A Aldeia de Castelo Novo, no concelho do Fundão, constitui um núcleo urbano de origens muito remotas, com vestígios de ocupação no Neo-Calcolítico, sendo inicialmente referenciada com a sua designação atual em documentação de inícios do século XIII, quando terá passado a integrar os domínios da ordem templária.
 
-A localidade desenvolveu-se à sombra do castelo, cuja estrutura gótica resulta de uma intervenção no reinado de D. Dinis, e o seu traçado apresenta ainda uma estrutura de ocupação predominantemente medieval. O aglomerado urbano, de ruas estreitas e sinuosas, integra, para além do castelo, diversos imóveis de grande interesse histórico e patrimonial, incluindo estruturas da época manuelina e barroca. Destacam-se, dentre o seu riquíssimo património civil e religioso, o conjunto arquitetónico da Casa da Câmara, Cadeia e Pelourinho, os chafarizes de D. João V e da Bica, e a Igreja de Nossa Senhora da Graça, sem esquecer os excelentes exemplares de arquitetura residencial que constituem, entre outras, as casas de São Mateus, da família Falcão ou dos Gamboas.
+A localidade desenvolveu-se à sombra do castelo, cuja estrutura gótica resulta de uma intervenção no reinado de [nome], e o seu traçado apresenta ainda uma estrutura de ocupação predominantemente medieval. O aglomerado urbano, de ruas estreitas e sinuosas, integra, para além do castelo, diversos imóveis de grande interesse histórico e patrimonial, incluindo estruturas da época manuelina e barroca. Destacam-se, dentre o seu riquíssimo património civil e religioso, o conjunto arquitetónico da Casa da Câmara, Cadeia e Pelourinho, os chafarizes de [nome] V e da Bica, e a Igreja de Nossa Senhora da Graça, sem esquecer os excelentes exemplares de arquitetura residencial que constituem, entre outras, as casas de São Mateus, da família Falcão ou dos Gamboas.
 
 Esta emblemática aldeia histórica da Beira Interior, ainda relativamente bem preservada e salvaguardada de elementos dissonantes, conserva igualmente uma importante relação com a paisagem envolvente, constituindo um conjunto de evidente valor patrimonial.
 

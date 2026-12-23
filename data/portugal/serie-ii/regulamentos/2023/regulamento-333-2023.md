@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -286,7 +288,7 @@ c) Utilizar o correio eletrónico profissional para envio de mensagens com conte
 
 2 - A denúncia, participação ou queixa, se meramente verbal, será reduzida a escrito.
 
-3 - A Inspeção-Geral de Finanças e a Autoridade para as Condições do Trabalho, em cumprimento do disposto no n.º 1, do artigo 4.º, da [Lei n.º 73/2017](https://diariodarepublica.pt/dr/detalhe/lei/73-2017-108001409), de 16 de agosto, disponibiliza endereço eletrónico próprio, nomeadamente, ltfp.art4@igf.gov.pt e assedio@act.gov, para a receção de queixas de assédio em contexto laboral no setor público.
+3 - A Inspeção-Geral de Finanças e a Autoridade para as Condições do Trabalho, em cumprimento do disposto no n.º 1, do artigo 4.º, da [Lei n.º 73/2017](https://diariodarepublica.pt/dr/detalhe/lei/73-2017-108001409), de 16 de agosto, disponibiliza endereço eletrónico próprio, nomeadamente, ltfp.art4@igf.gov.pt e [número], para a receção de queixas de assédio em contexto laboral no setor público.
 
 4 - A informação que venha a ser disponibilizada pela Inspeção-Geral de Finanças sobre a identificação de práticas e sobre medidas de prevenção, de combate e reação a situações de assédio, será tida em consideração pelo Município de Gavião no tratamento das situações de assédio de que tome conhecimento.
 

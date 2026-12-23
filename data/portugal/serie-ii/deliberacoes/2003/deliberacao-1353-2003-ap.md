@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1353/2003 - AP. - Por deliberação do conselho de administração de 27 de Agosto de 2003:
 
-Adosinda Maria Carvalho Gomes Sousa, Alice Adelaide Oliveira Evangelista e Sousa, Ana Delcina Fernandes Soares, Armandina da Costa Pereira Borges Barbosa, Isabel Maria Taboaço Mendes Teixeira Pinheiro Monteiro, José Manuel Baltazar Fonseca, Maria Adelaide Pereira Basto Silva, Maria Augusta Cardoso de Magalhães, Maria de Lurdes Heleno Terrinha de Castro Cutelo, Maria de Lurdes Peixoto de Araújo Tinoco Campos, Maria Manuela Bastos Teixeira, Maria Manuela Rosas Gomes Gonçalves dos Santos, Orlando dos Ramos Santos, Rosa Branca de Jesus Oliveira Neves e Teresa de Jesus Salta Silva, assistentes administrativos principais - nomeados definitivamente, precedendo concurso, assistentes administrativos especialistas, do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], assistentes administrativos principais - nomeados definitivamente, precedendo concurso, assistentes administrativos especialistas, do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 28 de Agosto de 2003. - O Administrador-Delegado, Nuno Valença Ferreira.

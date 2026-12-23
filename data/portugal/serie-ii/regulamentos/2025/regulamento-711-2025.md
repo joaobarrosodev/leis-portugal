@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -766,7 +768,7 @@ Nota. - Os tratamentos têm a validade de um mês. Aqueles que não forem realiz
 | Outras técnicas de massagens\| 50 min. | 75,00 € |
 | Outras técnicas de massagens_Rituais\| 90 min. | 100,00 € |
 | Rosto |  |
-| Mimo Facial\| 20 min. | 30,00 € |
+| [nome]\| 20 min. | 30,00 € |
 | Facial Purificante\| 90 min. | 60,00 € |
 | Facial Hidratante\| 90 min. | 60,00 € |
 | Facial - Cuidado masculino\| 50 min. | 60,00 € |

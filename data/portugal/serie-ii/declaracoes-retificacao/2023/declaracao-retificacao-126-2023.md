@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Para os devidos efeitos, retifica-se o [Aviso n.º 1958/2023](https://diariodarepublica.pt/dr/detalhe/aviso/1958-2023-206618890), publicado no Diário da República, 2.ª série, n.º 20, de 27 de janeiro de 2023, deste Município, pelo que onde se lê:
 
-«Coordenador dos Serviços de Gestão da Piscina Municipal (cargo dirigente intermédio de 4.º grau), David José Pereira Pires, a partir de 1 de dezembro de 2022.»
+«Coordenador dos Serviços de Gestão da Piscina Municipal (cargo dirigente intermédio de 4.º grau), [nome], a partir de 1 de dezembro de 2022.»
 
 deve ler-se:
 
-«Coordenador dos Serviços de Gestão da Piscina Municipal (cargo dirigente intermédio de 4.º grau), Mário José Paixão Santos, a partir de 1 de dezembro de 2022.»
+«Coordenador dos Serviços de Gestão da Piscina Municipal (cargo dirigente intermédio de 4.º grau), [nome], a partir de 1 de dezembro de 2022.»
 
 27 de janeiro de 2023. - O Presidente da Câmara, Rui Jorge Cordeiro Gonçalves dos Santos.
 

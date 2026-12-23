@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3067334:por
 title: Declaração n.º 315/2007
 short_title: null
-summary: Vacatura de lugar da ex-Auditoria Jurídica do ex-Ministério do Planeamento - Maria Eduarda Feijão Ehrhartdt Soares
-  Ferreira Costa
+summary: Vacatura de lugar da ex-Auditoria Jurídica do ex-Ministério do Planeamento - [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,6 +100,6 @@ validation:
 
 # Declaração n.º 315/2007
 
-Tendo sido atribuída à Secretaria-Geral do Ministério das Finanças e da Administração Pública a gestão do pessoal da extinta Auditoria Jurídica do ex-Ministério do Planeamento, nos termos do [Decreto-Lei n.º 196/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2002-647503), de 25 de Setembro, publicado no Diário da República, 1.ª série, n.º 222, de 25 de Setembro de 2002, e existindo no referido quadro de pessoal, aprovado pelo [Decreto-Lei n.º 272/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1991-681593), de 7 de Agosto, um lugar de assessora jurídica, da carreira de consultor jurídico, criado pela [Portaria n.º 127/96](https://diariodarepublica.pt/dr/detalhe/portaria/127-1996-571192), de 22 de Agosto, publicado no Diário da República, 2.ª série, n.º 194, de 22 de Agosto de 1996, a extinguir quando vagar, declara-se a sua extinção, em virtude de ter ocorrido a sua vacatura por transferência, nos termos e ao abrigo do artigo 4.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, do respectivo titular, Maria Eduarda Feijão Ehrhartdt Soares Ferreira Costa.
+Tendo sido atribuída à Secretaria-Geral do Ministério das Finanças e da Administração Pública a gestão do pessoal da extinta Auditoria Jurídica do ex-Ministério do Planeamento, nos termos do [Decreto-Lei n.º 196/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2002-647503), de 25 de Setembro, publicado no Diário da República, 1.ª série, n.º 222, de 25 de Setembro de 2002, e existindo no referido quadro de pessoal, aprovado pelo [Decreto-Lei n.º 272/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1991-681593), de 7 de Agosto, um lugar de assessora jurídica, da carreira de consultor jurídico, criado pela [Portaria n.º 127/96](https://diariodarepublica.pt/dr/detalhe/portaria/127-1996-571192), de 22 de Agosto, publicado no Diário da República, 2.ª série, n.º 194, de 22 de Agosto de 1996, a extinguir quando vagar, declara-se a sua extinção, em virtude de ter ocorrido a sua vacatura por transferência, nos termos e ao abrigo do artigo 4.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, do respectivo titular, [nome].
 
-25 de Outubro de 2007. - O Secretário-Geral, J. A. Mendonça de Canteiro.
+25 de Outubro de 2007. - O Secretário-Geral, [nome].

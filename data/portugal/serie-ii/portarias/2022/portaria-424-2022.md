@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181459055:por
 title: Portaria n.º 424/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, de 3.ª classe, à Dr.ª Rute Alexandra Antunes Pereira de Oliveira
-  Camilo
+summary: Louvor e concessão da Medalha da Defesa Nacional, de 3.ª classe, à Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +88,15 @@ validation:
 
 # Portaria n.º 424/2022
 
-Louvo, por proposta do Secretário de Estado Adjunto e da Defesa Nacional, a Dr.ª Rute Alexandra Antunes Pereira de Oliveira Camilo pela extraordinária competência e lealdade com que exerceu as funções de sua secretária pessoal.
+Louvo, por proposta do Secretário de Estado Adjunto e da Defesa Nacional, a Dr.ª [nome] pela extraordinária competência e lealdade com que exerceu as funções de sua secretária pessoal.
 
 No desempenho das suas funções, revelou sempre grande disponibilidade e inquestionável dedicação, demonstrando empenho, espírito de equipa e de colaboração, que foram determinantes para a realização, com êxito, das tarefas que lhe foram incumbidas.
 
 Dotada de forte sentido de serviço público, acumulou as funções de secretária pessoal com as funções de apoio aos membros do Gabinete com enorme competência, espírito de bem servir e zelo, revelando sempre grande dinamismo e empatia, fatores que contribuíram de forma inequívoca para a excelência das relações humanas e profissionais do Gabinete do Secretário de Estado Adjunto e da Defesa Nacional, bem como para a relação profícua com os restantes gabinetes ministeriais do Governo.
 
-Pelas qualidades demonstradas, considero ser de inteira justiça dar público testemunho do apreço e forma excecionalmente meritória como a Dr.ª Rute de Oliveira Camilo soube sempre interpretar e executar as tarefas que lhe foram cometidas, de cuja ação resultou um importante apoio para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas qualidades demonstradas, considero ser de inteira justiça dar público testemunho do apreço e forma excecionalmente meritória como a Dr.ª [nome] soube sempre interpretar e executar as tarefas que lhe foram cometidas, de cuja ação resultou um importante apoio para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do artigo 26.º e n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 3.ª classe, à Dr.ª Rute Alexandra Antunes Pereira de Oliveira Camilo.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do artigo 26.º e n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 3.ª classe, à Dr.ª [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

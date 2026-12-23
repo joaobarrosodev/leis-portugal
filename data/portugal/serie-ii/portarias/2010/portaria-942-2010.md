@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por portaria de 07 de Outubro de 2010 de SExa o general Chefe do Estado-Maior do Exército ingressaram no Quadro Permanente da Arma de transmissões e foram promovidos ao posto de alferes e tenente, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Tenente aluno 16567296, Manuel Vítor Martingo Coelho - 15,04
+Tenente aluno [número], [nome] - 15,04
 
-Tenente aluno 00444702, Fábio Joel Vieira da Silva - 13,64
+Tenente aluno [número], [nome] - 13,64
 
-Tenente aluno 16272696, Ana Margarida Martins da Costa - 13,04
+Tenente aluno [número], [nome] - 13,04
 
 Contam a antiguidade no posto de Alferes desde 01 de Outubro de 2008.
 

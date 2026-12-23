@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2768,7 +2770,7 @@ Investimentos municipais em algumas infraestruturas gerais
 
 2 - Custos das infraestruturas locais
 
-Para obtenção dos valores relativos aos custos em infraestruturas locais recorreu-se ao estudo efetuado no âmbito de uma investigação da Universidade de Aveiro, sob coordenação do Professor Jorge Carvalho, descrito no livro "Ocupação Dispersa - Custos e Benefícios à Escala Local", e editado pela Direção-Geral do Território em 2013.
+Para obtenção dos valores relativos aos custos em infraestruturas locais recorreu-se ao estudo efetuado no âmbito de uma investigação da Universidade de Aveiro, sob coordenação do Professor [nome], descrito no livro "Ocupação Dispersa - Custos e Benefícios à Escala Local", e editado pela Direção-Geral do Território em 2013.
 
 Neste estudo são calculados os custos das infraestruturas locais relativos a cada uma das formas urbanas ali esquematizadas.
 
@@ -2776,7 +2778,7 @@ Identificaram-se na planta do município as zonas que poderiam corresponder àqu
 
 . "Cidade Centro", que relacionámos com as formas clássica de edifícios unifuncionais ou bifuncionais e de edifícios coletivos, com área média por fogo, Sp, de 130m2, correspondente à área do Centro Histórico e respetiva Zona Envolvente de Enquadramento, que inclui a área classificada como Património Mundial da UNESCO e as Áreas de Reabilitação Urbana (ARU);
 
-. "Cidade Consolidada", que relacionámos com as formas clássica de edifícios coletivos (Sp de 130 m2) e modernista de edifícios unifuncionais e bifuncionais (Sp de 276 m2) correspondendo à área delimitada a norte pela Circular Externa, nascente pela ribeira de Chão do Bispo, a sul pelo rio Mondego e a poente pela referida "Cidade Centro";
+. "Cidade Consolidada", que relacionámos com as formas clássica de edifícios coletivos (Sp de 130 m2) e modernista de edifícios unifuncionais e bifuncionais (Sp de 276 m2) correspondendo à área delimitada a norte pela Circular Externa, nascente pela ribeira de [nome], a sul pelo rio Mondego e a poente pela referida "Cidade Centro";
 
 . "Restante Solo Urbano" e "Aglomerados Rurais", que relacionámos com a forma dispersa linear de edificação continuada (Sp de 320m2), correspondente ao solo urbano restante e aos aglomerados rurais identificados no PDMC;
 

@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ b) Negar provimento ao recurso.
 
 Custas pelos recorrentes, fixando-se a taxa de justiça em 25 (vinte e cinco) unidades de conta, ponderados os critérios referidos no artigo 9.º, n.º 1, do [Decreto-Lei n.º 303/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/303-1998-235931), de 4 de outubro (artigo 6.º, n.º 1, do mesmo diploma).
 
-Lisboa, 7 de dezembro de 2023. - Mariana Canotilho - António José da Ascensão Ramos - José Eduardo Figueiredo Dias - Gonçalo Almeida Ribeiro.
+Lisboa, 7 de dezembro de 2023. - [nome] - [nome] - [nome] - [nome].
 
 Acórdão retificado pelo Acórdão n.º 926/2023.
 

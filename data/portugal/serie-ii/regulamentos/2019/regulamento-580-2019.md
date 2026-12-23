@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ Alteração ao Regulamento de Trânsito de Vila Viçosa
 
 Nota Justificativa
 
-1 - O arranjo urbanístico efetuado na zona do Cruzeiro da Lapa e Campos de Jogos, em Vila Viçosa, criou um espaço para a saída de passageiros junto à Escola Secundária Públia Hortênsia de Castro, estando aí colocada a respetiva sinalização vertical e marcação no pavimento com a indicação "BUS". Esta sinalização implica, de acordo com o estabelecido na [Lei n.º 72/2013](https://diariodarepublica.pt/dr/detalhe/lei/72-2013-499526), de 3/9 (Código da Estrada), no seu Artigo 49.º (Proibição de paragem ou estacionamento), n.º 1 alínea cc), que "A menos de 5 m para a frente e 25 m para trás dos sinais indicativos da paragem dos veículos de transporte coletivo de passageiros ou a menos de 6 m para trás daqueles sinais quando os referidos veículos transitem sobre carris".
+1 - O arranjo urbanístico efetuado na zona do [nome], em Vila Viçosa, criou um espaço para a saída de passageiros junto à Escola Secundária Públia Hortênsia de Castro, estando aí colocada a respetiva sinalização vertical e marcação no pavimento com a indicação "BUS". Esta sinalização implica, de acordo com o estabelecido na [Lei n.º 72/2013](https://diariodarepublica.pt/dr/detalhe/lei/72-2013-499526), de 3/9 (Código da Estrada), no seu Artigo 49.º (Proibição de paragem ou estacionamento), n.º 1 alínea cc), que "A menos de 5 m para a frente e 25 m para trás dos sinais indicativos da paragem dos veículos de transporte coletivo de passageiros ou a menos de 6 m para trás daqueles sinais quando os referidos veículos transitem sobre carris".
 
-2 - Na análise efetuada ao Regulamento de Trânsito de Vila Viçosa no que se refere às vias confinantes com o Campo de Futebol João Figueiredo, os campos de jogos e as Piscinas Municipais, foram detetadas algumas inexatidões de escrita que importa corrigir.
+2 - Na análise efetuada ao Regulamento de Trânsito de Vila Viçosa no que se refere às vias confinantes com o Campo de Futebol [nome], os campos de jogos e as Piscinas Municipais, foram detetadas algumas inexatidões de escrita que importa corrigir.
 
 3 - Foi também analisada a melhor acessibilidade de viaturas de maior porte, como viaturas de emergência médica, à Rua Florbela Espanca através da Rua Cistovam de Brito Pereira.
 
@@ -138,7 +140,7 @@ Aditar:
 
 Parque de estacionamento na requalificação urbanística da envolvente aos campos de jogos e Cruzeiro da Lapa, junto à saída, do lado direito.
 
-Avenida Dr. Jeremias Toscano, n.º 6, em Vila Viçosa.
+Avenida [morada], em Vila Viçosa.
 
 1.6 - Passagem para peões
 

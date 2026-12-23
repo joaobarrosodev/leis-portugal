@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 Acordo Coletivo de Empregador Público entre a União das Freguesias de Perafita, Lavra e Santa Cruz do Bispo e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins.
 
-O presente Acordo Coletivo de Empregador Público (ACEP) é celebrado entre a União das Freguesias de Perafita, Lavra e Santa Cruz do Bispo, representado pelo seu Presidente Rodolfo Maia Mesquita e o STAL - Sindicato Nacional do Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado por João Avelino de Oliveira Pereira e Eduardo da Rocha Ferreira na qualidade de Membros da Direção Nacional e mandatários nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+O presente Acordo Coletivo de Empregador Público (ACEP) é celebrado entre a União das Freguesias de Perafita, Lavra e Santa Cruz do Bispo, representado pelo seu Presidente Rodolfo Maia Mesquita e o STAL - Sindicato Nacional do Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado por [nome] na qualidade de Membros da Direção Nacional e mandatários nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 ### Capítulo I — Âmbito e Vigência
 
@@ -354,7 +356,7 @@ Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-João Avelino de Oliveira Pereira e Eduardo da Rocha Ferreira, ambos na qualidade de Membros da Direção Nacional e mandatários nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL).
+[nome], ambos na qualidade de Membros da Direção Nacional e mandatários nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL).
 
 Depositado em 01 de fevereiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 84/ 2016, a fls. 15, do Livro n.º 2.
 

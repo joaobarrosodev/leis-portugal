@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 # Portaria n.º 1214/2001 (2.ª série)
 
-Portaria n.º 1214/2001 (2.ª série). - Louvo o primeiro-tenente 26687, César Manuel Pires Correia, pela forma meritória, muito digna, prestigiante e eficiente como desempenhou as funções de meu ajudante-de-campo.
+Portaria n.º 1214/2001 (2.ª série). - Louvo o primeiro-tenente [número], [nome], pela forma meritória, muito digna, prestigiante e eficiente como desempenhou as funções de meu ajudante-de-campo.
 
 Oficial jovem e dinâmico, com elevado sentido do dever, grande competência profissional e excelente capacidade de trabalho, demonstrou sempre extremo cuidado na preparação e organização das visitas ministeriais, quer no País quer no estrangeiro, assegurando, assim, as boas condições em que decorreram.
 
@@ -92,10 +94,10 @@ Ainda neste âmbito, relevo o seu conhecimento das regras protocolares e a perma
 
 Militar dotado de elevado espírito de sacrifício, de missão e de bem servir, indiscutível lealdade e excepcionais qualidades militares, desenvolveu, em paralelo com as suas funções, outras actividades e trabalhos de que destaco a sua actividade no âmbito do sistema de telecomunicações do meu Gabinete e gestão dos funcionários auxiliares de serviço, onde uma vez mais evidenciou as suas excelentes qualidades pessoais e profissionais, em que sobressaiu o seu bom senso, dedicação e permanente disponibilidade.
 
-Face ao que atrás foi referido, é de inteira justiça considerar o tenente César Correia um excelente oficial, que muito dignifica e enobrece o seu ramo e qualificar os seus serviços, em prol dos superiores interesses nacionais, como relevantes e de elevado mérito, dos quais resultou lustre e honra para as Forças Armadas e para a Defesa Nacional, e que o creditam como oficial digno de ocupar cargos de maior responsabilidade.
+Face ao que atrás foi referido, é de inteira justiça considerar o tenente [nome] um excelente oficial, que muito dignifica e enobrece o seu ramo e qualificar os seus serviços, em prol dos superiores interesses nacionais, como relevantes e de elevado mérito, dos quais resultou lustre e honra para as Forças Armadas e para a Defesa Nacional, e que o creditam como oficial digno de ocupar cargos de maior responsabilidade.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos do artigo 33.º, da alínea c) do n.º 2 do artigo 34.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de mérito militar de 3.ª classe o primeiro-tenente 26687, César Manuel Pires Correia.
+Manda o Ministro da Defesa Nacional, nos termos do artigo 33.º, da alínea c) do n.º 2 do artigo 34.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de mérito militar de 3.ª classe o primeiro-tenente [número], [nome].
 
 29 de Junho de 2001. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

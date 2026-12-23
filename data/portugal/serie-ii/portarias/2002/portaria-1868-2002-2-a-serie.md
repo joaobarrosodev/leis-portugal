@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 1868/2002 (2.ª série)
 
-Portaria n.º 1868/2002 (2.ª série). - Atento o louvor concedido em 11 de Dezembro de 2002 pelo Primeiro-Ministro ao tenente-general João Carlos de Azevedo de Araújo Geraldes, enviado para publicação em Diário da República, 2.ª série, 12 de Dezembro de 2002, e o facto de os serviços prestados terem sido considerados como extraordinários, relevantes e distintíssimos:
+Portaria n.º 1868/2002 (2.ª série). - Atento o louvor concedido em 11 de Dezembro de 2002 pelo Primeiro-Ministro ao tenente-general [nome], enviado para publicação em Diário da República, 2.ª série, 12 de Dezembro de 2002, e o facto de os serviços prestados terem sido considerados como extraordinários, relevantes e distintíssimos:
 
-Manda o Ministro de Estado e da Defesa Nacional, nos termos dos artigos 22.º e 31.º e do n.º 1 do artigo 62.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de ouro de serviços distintos o tenente-general João Carlos de Azevedo de Araújo Geraldes.
+Manda o Ministro de Estado e da Defesa Nacional, nos termos dos artigos 22.º e 31.º e do n.º 1 do artigo 62.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de ouro de serviços distintos o tenente-general [nome].
 
 16 de Dezembro de 2002. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

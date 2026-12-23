@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1042892:por
 title: Portaria n.º 389/2011
 short_title: null
-summary: Portaria de ingresso e promoção ao posto de ALF do ALFG ADMAER 132998-H Luís Filipe dos Santos Rosa
+summary: Portaria de ingresso e promoção ao posto de ALF do ALFG ADMAER [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Quadro de Oficiais ADMAER
 
 ALFERES, o:
 
-ALFG ADMAER 132998 H Luís Filipe dos Santos Rosa, CFMTFA.
+ALFG ADMAER [número] H [nome], CFMTFA.
 
 Conta a antiguidade e os efeitos administrativos desde 01OUT2009.
 
 Preenche vaga em aberto no respectivo quadro.
 
-É colocado na respectiva lista de antiguidade à esquerda do TENG/ADMAER 128163-B Marlene Jorge de Abreu Cotovio.
+É colocado na respectiva lista de antiguidade à esquerda do TENG/ADMAER [número] [nome].
 
 Mantém a posição remuneratória em que se encontra.
 

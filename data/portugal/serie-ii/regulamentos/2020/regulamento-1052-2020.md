@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Regulamento n.º 1052/2020
 
-Isaltino Afonso Morais, Licenciado em Direito, Presidente da Câmara Municipal de Oeiras:
+[nome], Licenciado em Direito, Presidente da Câmara Municipal de Oeiras:
 
 Faz público que a Assembleia Municipal de Oeiras aprovou na sessão extraordinária n.º 16, realizada em 20 de outubro de 2020, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º da Lei n.º 75/13, de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 21 de julho de 2020, o Regulamento do Programa de Cooperação Técnica e Científica entre o Município de Oeiras e as Instituições de Ensino Superior e que seguidamente se transcreve:
 

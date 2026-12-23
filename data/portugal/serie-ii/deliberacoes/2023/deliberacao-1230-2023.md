@@ -4,7 +4,7 @@ id: pt:dre:229977820:por
 title: Deliberação n.º 1230/2023
 short_title: null
 summary: Delegação de competências com faculdade de subdelegação na diretora do Departamento de Gestão do Instituto do Cinema
-  e do Audiovisual, I. P. (ICA, I. P.), a licenciada Ana Catarina Barbosa Costa Correia Botelho de Sousa
+  e do Audiovisual, I. P. (ICA, I. P.), a licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Delegação de competências
 
-1 - Ao abrigo do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, conjugado com a alínea d) do n.º 1 do artigo 7.º, n.º 2 artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, com o n.º 1 do artigo 25.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e com a alínea b) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua versão atual, são delegadas, com faculdade de subdelegação na diretora do Departamento de Gestão do Instituto do Cinema e do Audiovisual, I. P. (ICA, I. P.), a licenciada Ana Catarina Barbosa Costa Correia Botelho de Sousa, as competências que a seguir se descrevem, sem prejuízo das que lhe estão cometidas por lei:
+1 - Ao abrigo do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, conjugado com a alínea d) do n.º 1 do artigo 7.º, n.º 2 artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, com o n.º 1 do artigo 25.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e com a alínea b) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua versão atual, são delegadas, com faculdade de subdelegação na diretora do Departamento de Gestão do Instituto do Cinema e do Audiovisual, I. P. (ICA, I. P.), a licenciada [nome], as competências que a seguir se descrevem, sem prejuízo das que lhe estão cometidas por lei:
 
 a) Autorizar deslocações em serviço dos trabalhadores do ICA, no território do continente e ao estrangeiro, qualquer que seja o meio de transporte, bem como o processamento dos correspondentes abonos ou despesas com a aquisição de bilhetes ou títulos de transporte e de ajudas de custo, antecipadas ou não;
 

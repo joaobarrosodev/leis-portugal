@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 Considerando que:
 
-O Inquérito às Competências dos Adultos, promovido pela Organização para a Cooperação e Desenvolvimento Económico (OCDE) no âmbito do Programa Internacional para a Avaliação das Competências dos Adultos (Programme for the International Assessment of Adult Competencies - PIAAC) é, hoje, aplicado em mais de 40 países, constituindo o instrumento de referência a nível internacional, sendo utilizado em inúmeros estudos de vários departamentos, não apenas da OCDE mas também de outros organismos intergovernamentais, como a União Europeia ou a UNESCO, ou ainda em decisões de investimento no âmbito empresarial; A participação de Portugal no 2.º Ciclo do Programa Internacional para a Avaliação das Competências dos Adultos (Programme for the International Assessment of Adult Competencies - PIAAC) constitui um compromisso assumido pelo Governo português junto da Organização para a Cooperação e Desenvolvimento Económico, pelo que importa adotar todos os procedimentos destinados a promover o Inquérito às Competências dos Adultos a nível nacional, cuja realização visa obter informação relevante para a caracterização em profundidade do perfil e competências da população portuguesa adulta, comparando-as a nível internacional e analisando a sua relação quer com as dinâmicas económicas e dos mercados laborais, quer com as principais tendências de transformação cultural e educativa, quer, mais em concreto, com a participação das pessoas adultas nas diferentes modalidades de educação e formação;
+O Inquérito às Competências dos Adultos, promovido pela Organização para a Cooperação e Desenvolvimento Económico (OCDE) no âmbito do Programa Internacional para a Avaliação das Competências dos Adultos (Programme for the International Assessment of [nome] - PIAAC) é, hoje, aplicado em mais de 40 países, constituindo o instrumento de referência a nível internacional, sendo utilizado em inúmeros estudos de vários departamentos, não apenas da OCDE mas também de outros organismos intergovernamentais, como a União Europeia ou a UNESCO, ou ainda em decisões de investimento no âmbito empresarial; A participação de Portugal no 2.º Ciclo do Programa Internacional para a Avaliação das Competências dos Adultos (Programme for the International Assessment of [nome] - PIAAC) constitui um compromisso assumido pelo Governo português junto da Organização para a Cooperação e Desenvolvimento Económico, pelo que importa adotar todos os procedimentos destinados a promover o Inquérito às Competências dos Adultos a nível nacional, cuja realização visa obter informação relevante para a caracterização em profundidade do perfil e competências da população portuguesa adulta, comparando-as a nível internacional e analisando a sua relação quer com as dinâmicas económicas e dos mercados laborais, quer com as principais tendências de transformação cultural e educativa, quer, mais em concreto, com a participação das pessoas adultas nas diferentes modalidades de educação e formação;
 
 Atentos os valores em causa, torna-se necessário utilizar um procedimento pré-contratual, na modalidade de concurso limitado por prévia qualificação com publicação de anúncio no JOUE, com vista à celebração de um contrato de aquisição de serviços, destinado à realização do referido Inquérito às Competências dos Adultos;
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -560,7 +562,7 @@ a) Zona 1: Aglomerado urbano do Cartaxo, de acordo com a respectiva planta do Pl
 
 b) Zona 2: Aglomerados urbanos de Pontével e Vila Chã de Ourique, de acordo com as respectivas plantas do Plano Director Municipal, e áreas industriais dessas freguesias situadas fora dos perímetros urbanos, de acordo com os Planos Municipais de Ordenamento do Território;
 
-c) Zona 3: Aglomerados urbanos de Ereira, Lapa, Valada, Vale da Pedra, Vale da Pinta, Casais da Amendoeira, Casais dos Lagartos e Casais dos Penedos, de acordo com a respectiva planta do Plano Director Municipal, e áreas industriais das freguesias de Lapa, Vale da Pedra e Vale da Pinta fora dos perímetros urbanos, de acordo com o Plano Director Municipal;
+c) Zona 3: Aglomerados urbanos de Ereira, Lapa, Valada, Vale da Pedra, Vale da Pinta, Casais da Amendoeira, [nome], de acordo com a respectiva planta do Plano Director Municipal, e áreas industriais das freguesias de Lapa, Vale da Pedra e Vale da Pinta fora dos perímetros urbanos, de acordo com o Plano Director Municipal;
 
 d) Zona 4: Aglomerados do nível V, de acordo com a definição constante do n.º 2 do artigo 11.º do Regulamento do Plano Director Municipal;
 

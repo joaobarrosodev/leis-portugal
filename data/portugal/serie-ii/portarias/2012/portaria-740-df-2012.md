@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:2213918:por
 title: Portaria n.º 740-DF/2012
 short_title: null
-summary: Classifica como monumento de interesse público a Villa Beatriz, incluindo a casa e jardins, na Rua Francisco Antunes
-  Guimarães, 30, Vila Seca, freguesia de Santo Emilião, concelho de Póvoa de Lanhoso, distrito de Braga, e fixa a zona especial
-  de proteção do mesmo monumento
+summary: Classifica como monumento de interesse público a [nome], incluindo a casa e jardins, na Rua Francisco Antunes Guimarães,
+  30, Vila Seca, freguesia de Santo Emilião, concelho de Póvoa de Lanhoso, distrito de Braga, e fixa a zona especial de proteção
+  do mesmo monumento
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 740-DF/2012
 
-A Villa Beatriz foi construída entre os finais do século XIX e 1906 por Francisco Antunes Guimarães. É uma típica "casa de brasileiro", percursora de inovações arquitetónicas e construtivas.
+A [nome] foi construída entre os finais do século XIX e 1906 por [nome]. É uma típica "casa de brasileiro", percursora de inovações arquitetónicas e construtivas.
 
 O edifício é composto por corpo quadrangular de dois pisos com mansardas e quatro torres ameadas, com fachada principal recuada integrando átrio e varanda, e janelas abertas a espaços regulares. O acesso faz-se por escadaria de pedra.
 
@@ -107,7 +109,7 @@ O interior é amplo e particularmente requintado, com paredes e tectos pintados 
 
 Os jardins albergam estatuária, integrando uma frondosa mata e uma grande piscina em granito da região.
 
-A classificação da Villa Beatriz, incluindo a casa e jardins, reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o valor estético do bem; a concepção arquitectónica e paisagística.
+A classificação da [nome], incluindo a casa e jardins, reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o valor estético do bem; a concepção arquitectónica e paisagística.
 
 A zona especial de proteção (ZEP) tem em consideração o enquadramento paisagístico e urbano-rural da construção, pelo que integra toda a quinta. A sua fixação visa a salvaguarda do imóvel e da área agrícola que o circunda, bem como de um pequeno conjunto de edifícios implantados a poente, que pela sua escala e autenticidade lhe prestam um bom enquadramento.
 
@@ -119,7 +121,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-É classificada como monumento de interesse público a Villa Beatriz, incluindo a casa e jardins, na Rua Francisco Antunes Guimarães, 30, Vila Seca, freguesia de Santo Emilião, concelho de Póvoa de Lanhoso, distrito de Braga, conforme planta de delimitação constante do Anexo à presente portaria e que desta faz parte integrante.
+É classificada como monumento de interesse público a [nome], incluindo a casa e jardins, na Rua Francisco Antunes Guimarães, 30, Vila Seca, freguesia de Santo Emilião, concelho de Póvoa de Lanhoso, distrito de Braga, conforme planta de delimitação constante do Anexo à presente portaria e que desta faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de proteção
 

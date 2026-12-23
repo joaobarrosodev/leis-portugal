@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2006162:por
 title: Deliberação n.º 2236/2011
 short_title: null
-summary: Redução de horário, para quarenta e uma horas semanais, a José Celso Rodrigues Moreira
+summary: Redução de horário, para quarenta e uma horas semanais, a [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2236/2011
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 09 de Novembro de 2011, foi autorizada a redução de horário, para quarenta e uma horas semanais, ao abrigo do n.º 10 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março a José Celso Rodrigues Moreira, Médico de Clínica Geral. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 09 de Novembro de 2011, foi autorizada a redução de horário, para quarenta e uma horas semanais, ao abrigo do n.º 10 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março a [nome], Médico de Clínica Geral. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 22 de Novembro de 2011. - A Vogal do Conselho de Administração, Dr.ª Maria da Conceição Chagas Saúde.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ Por ter saído com inexactidão o aviso n.º 16025/2011, publicado no Diário da
 
 Carreira/categoria - técnico superior:
 
-Carla Adriana Ascenso da Graça Vinagre.
+[nome].
 
-Carlos Maria Blasques Rosa Leal.
+[nome].
 
-Cristina Maria Gonçalves Esteves.
+[nome].
 
 Carreira/categoria - assistente técnico:
 
-Síbia Maria Moreira Barreto.»
+[nome].»
 
 deve ler-se:
 
@@ -106,15 +108,15 @@ deve ler-se:
 
 Carreira/categoria - técnico superior:
 
-Carla Adriana da Graça Ascenso Vinagre.
+[nome].
 
-Carlos Maria Blasques da Rosa Leal.
+[nome].
 
-Cristina Maria Gonçalves Esteves Medina.
+[nome].
 
 Carreira/categoria - assistente técnico:
 
-Síbia Moreira Gomes Barreto.»
+[nome].»
 
 25 de Agosto de 2011. - O Secretário-Geral, A. Mira dos Santos.
 

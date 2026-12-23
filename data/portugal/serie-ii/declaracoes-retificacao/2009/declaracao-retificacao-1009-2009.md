@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1009/2009
 
-Faz-se público, para os devidos efeitos, que no aviso n.º 6104/2009, publicado no Diário da República n.º 57, 2.ª Série, de 2009/03/23, página 11018, relativo à celebração de contrato de trabalho em funções públicas, onde se lê «Carlos Manuel da Rocha Neves» deve ler-se «Carlos Manuel da Rocha Alves».
+Faz-se público, para os devidos efeitos, que no aviso n.º 6104/2009, publicado no Diário da República n.º 57, 2.ª Série, de 2009/03/23, página [número], relativo à celebração de contrato de trabalho em funções públicas, onde se lê «[nome]» deve ler-se «[nome]».
 
 27 de Março de 2009. - O Vogal do Conselho de Administração, Luís do Paço Simões.
 

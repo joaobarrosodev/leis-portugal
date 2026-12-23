@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,20 +92,20 @@ Deliberação n.º 987/2001 - AP. - Por deliberação do conselho de administra�
 
 Nomeados directores dos serviços hospitalares abaixo mencionados, de acordo com o disposto no n.º 2 do artigo 37.º do [Decreto-Lei n.º 310/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-1982-397295), de 3 de Agosto, e no n.º 9 do artigo 29.º do mesmo decreto-lei:
 
-Dr.ª Zélia Maria Mendes Vaz - anestesiologia.
+Dr.ª [nome] - anestesiologia.
 
-Dr. Pedro Leonel Dias Marques da Cunha - cirurgia geral.
+Dr. [nome] - cirurgia geral.
 
-Dr.ª Teresa Maria Leal Campos Ferreira - imuno-hemoterapia.
+Dr.ª [nome] - imuno-hemoterapia.
 
-Dr.ª Ana Maria Mogo Marques Batista - medicina interna.
+Dr.ª [nome] - medicina interna.
 
-Dr. Fernando Domingues Santos - obstetrícia/ginecologia.
+Dr. [nome] - obstetrícia/ginecologia.
 
-Dr. José Viriato Mesquita Araújo Guedes - ortopedia.
+Dr. [nome] - ortopedia.
 
-Dr.ª Maria Angelina Lameirão Santos - patologia clínica.
+Dr.ª [nome] - patologia clínica.
 
-Dr. Manuel Fernando Silva Freitas Tavares - pediatria.
+Dr. [nome] - pediatria.
 
 27 de Abril de 2001. - O Administrador-Delegado, Vítor Manuel da Silva Macedo.

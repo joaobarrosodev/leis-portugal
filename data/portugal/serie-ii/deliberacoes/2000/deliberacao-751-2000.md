@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 751/2000
 
-Deliberação n.º 751/2000. - Delegação de competências. - 1 - No uso das competências que lhe são atribuídas pelo artigo 10.º e nos termos do artigo 11.º, todos do [Decreto-Lei n.º 260/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1993-346485), de 23 de Julho, conjugados com o artigo 35.º do Código do Procedimento Administrativo, o conselho directivo do Centro Regional de Segurança Social do Alentejo delibera delegar nos directores dos Serviços Sub-Regionais de Beja, Évora e Portalegre, respectivamente licenciados António Francisco Mendes Pinto, Izilda de Lemos Pinto Cardoso e João Soares Palmeiro Novo, a competência que lhe é conferida pelo n.º 3 do artigo 20.º da portaria n.º 237-A/96, publicada no Diário da República, 2.ª série, n.º 150, de 1 de Julho de 1996, relativamente à atribuição das prestações do rendimento mínimo garantido e respectivo pagamento, criado pela [Lei n.º 19-A/96](https://diariodarepublica.pt/dr/detalhe/lei/19-a-1996-306009), de 29 de Junho.
+Deliberação n.º 751/2000. - Delegação de competências. - 1 - No uso das competências que lhe são atribuídas pelo artigo 10.º e nos termos do artigo 11.º, todos do [Decreto-Lei n.º 260/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1993-346485), de 23 de Julho, conjugados com o artigo 35.º do Código do Procedimento Administrativo, o conselho directivo do Centro Regional de Segurança Social do Alentejo delibera delegar nos directores dos Serviços Sub-Regionais de Beja, Évora e Portalegre, respectivamente licenciados [nome], [nome], a competência que lhe é conferida pelo n.º 3 do artigo 20.º da portaria n.º 237-A/96, publicada no Diário da República, 2.ª série, n.º 150, de 1 de Julho de 1996, relativamente à atribuição das prestações do rendimento mínimo garantido e respectivo pagamento, criado pela [Lei n.º 19-A/96](https://diariodarepublica.pt/dr/detalhe/lei/19-a-1996-306009), de 29 de Junho.
 
 2 - Os efeitos desta deliberação serão reportados a 6 de Dezembro de 1999, convalidando-se todos os actos praticados desde aquela data no âmbito dos poderes delegados.
 

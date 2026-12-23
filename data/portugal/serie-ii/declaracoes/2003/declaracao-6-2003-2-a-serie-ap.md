@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 6/2003 (2.ª série) - AP
 
-Declaração n.º 6/2003 (2.ª série) - AP. - Nos termos do artigo 41.º do [Decreto-Lei n.º 515/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/515-1999-643091), de 24 de Novembro, nomeio, em regime de substituição, para exercer funções de encarregada de pessoal auxiliar de acção educativa, Maria Odete Saraiva Lopes Lourenço.
+Declaração n.º 6/2003 (2.ª série) - AP. - Nos termos do artigo 41.º do [Decreto-Lei n.º 515/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/515-1999-643091), de 24 de Novembro, nomeio, em regime de substituição, para exercer funções de encarregada de pessoal auxiliar de acção educativa, [nome].
 
 Às funções desempenhadas cabe o vencimento correspondente ao escalão 1, da categoria de encarregada, índice 225, tendo já sido solicitado o respectivo cabimento de verba. Este despacho produz efeitos desde 17 de Outubro de 2002.
 

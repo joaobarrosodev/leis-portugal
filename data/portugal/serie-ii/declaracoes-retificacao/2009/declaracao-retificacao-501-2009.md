@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Declaração de rectificação n.º 501/2009
 
-Solicito que seja rectificado o índice do professor titular Rui Manuel Fonseca dos Santos Costa, onde se lê índice 340 deve ler-se índice 299, publicado no Diário da República n.º 221 de 13 de Novembro de 2008 no aviso n.º 27175/2008.
+Solicito que seja rectificado o índice do professor titular [nome], onde se lê índice 340 deve ler-se índice 299, publicado no Diário da República n.º 221 de 13 de Novembro de 2008 no aviso n.º 27175/2008.
 
 10 de Fevereiro de 2009. - O Presidente do Conselho Executivo, Aníbal José da Trindade Jesus Mendes.

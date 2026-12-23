@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1630/2005
 
-Deliberação n.º 1630/2005. - A firma AstraZeneca Produtos Farmacêuticos, Lda. titular da autorização de introdução no mercado (AIM) do medicamento Tenormin Injectável, Solução Injectável a 5 mg/10 ml, concedida em 11 de Dezembro de 1984, consubstanciada na autorização com o registo n.º 8604504, requereu ao INFARMED a revogação da mesma, conforme ofício de 30 de Setembro de 2005.
+Deliberação n.º 1630/2005. - A firma AstraZeneca Produtos Farmacêuticos, Lda. titular da autorização de introdução no mercado (AIM) do medicamento [nome], Solução [nome] a 5 mg/10 ml, concedida em 11 de Dezembro de 1984, consubstanciada na autorização com o registo n.º 8604504, requereu ao INFARMED a revogação da mesma, conforme ofício de 30 de Setembro de 2005.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento supramencionado e anular o respectivo registo no INFARMED.
 

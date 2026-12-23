@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -344,7 +346,7 @@ cc) Efetuar trabalhos com rebarbadora, lixadeira ou pinturas à pistola ou com s
 
 III
 
-ACESSO, PERMANÊNCIA E SAÍDA DO PORTO DE RECREIO
+ACESSO, PERMANÊNCIA E [nome]
 
 ###### Artigo 12.º — Acesso à Área Molhada
 
@@ -716,11 +718,11 @@ e) Quando aplicável, documento comprovativo do registo da embarcação e da aut
 
 ###### Artigo 6.º — Regime do Exercício da Atividade Marítimo - Turística
 
-1 - As autorizações de que trata o presente Regulamento serão concedidas de acordo com as características dos projetos de atividade apresentados, tendo em conta quer o interesse económico e social e os locais disponíveis, quer as dimensões e classes permitidas; que vão desde a classe Jet Ski e I à VIII a e de dimensões compreendidas entre os 3 metros e 13 metros respetivamente.
+1 - As autorizações de que trata o presente Regulamento serão concedidas de acordo com as características dos projetos de atividade apresentados, tendo em conta quer o interesse económico e social e os locais disponíveis, quer as dimensões e classes permitidas; que vão desde a classe [nome] e I à VIII a e de dimensões compreendidas entre os 3 metros e 13 metros respetivamente.
 
 2 - As dimensões máximas aplicadas na alínea anterior baseiam-se nas dimensões máximas de fora a fora, e boca.
 
-3 - Para o exercício da atividade, e devido aos condicionalismos naturais e de layout do Porto, e ao facto de existir na zona portuária cais de marítimo turística, somente se poderá licenciar e autorizar para esta atividade os lugares designados pela Direção do PRG, nomeadamente os pontões/plataformas de Jet Ski a sul no Cais exterior, para as atividades de Jet Ski, e os lugares de amarração que venham a ser disponibilizados para tal e contratados com as empresas de Marítimo - Turísticas, com embarque e utilização até máximo de 10 clientes. A Direção do Porto de Recreio do Guadiana reserva-se, no entanto, o direito de designar e ou alterar os lugares de posto de amarração atribuídos.
+3 - Para o exercício da atividade, e devido aos condicionalismos naturais e de layout do Porto, e ao facto de existir na zona portuária cais de marítimo turística, somente se poderá licenciar e autorizar para esta atividade os lugares designados pela Direção do PRG, nomeadamente os pontões/plataformas de [nome] a sul no Cais exterior, para as atividades de [nome], e os lugares de amarração que venham a ser disponibilizados para tal e contratados com as empresas de Marítimo - Turísticas, com embarque e utilização até máximo de 10 clientes. A Direção do Porto de Recreio do Guadiana reserva-se, no entanto, o direito de designar e ou alterar os lugares de posto de amarração atribuídos.
 
 4 - As autorizações serão concedidas através de Contrato de Cedência de Direito de Utilização Temporário e Exclusivo de Posto de Amarração, pelo prazo de 1 (um) ano, prorrogável por iguais períodos, desde que o respetivo titular não avise a Concessionária, por carta registrada com aviso de receção, com a antecedência mínima de sessenta dias em relação ao termo do prazo em curso, de que não pretende renová-lo e pretende denunciá-lo para fim do respetivo prazo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1519/2003 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 24 de Setembro de 2003:
 
-Branca Mafalda Bell Paes de Moura Rodrigues, assistente administrativa principal do quadro de pessoal do Subgrupo Hospitalar dos Capuchos e Desterro, a exercer funções em regime de colaboração no Hospital de D. Estefânia - autorizada a licença parental nos termos do disposto na alínea b) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 70/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2000-281661), de 4 de Maio, com efeitos a 1 de Outubro de 2003.
+Branca [nome], assistente administrativa principal do quadro de pessoal do Subgrupo Hospitalar dos Capuchos e Desterro, a exercer funções em regime de colaboração no Hospital de D. Estefânia - autorizada a licença parental nos termos do disposto na alínea b) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 70/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2000-281661), de 4 de Maio, com efeitos a 1 de Outubro de 2003.
 
 10 de Outubro de 2003. - Pelo Conselho de Administração, a Administradora-Delegada, Fernanda Gíria.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1180906201:por
 title: Deliberação n.º 1166/2026
 short_title: null
-summary: Designação do Doutor João Manuel de Figueiredo Pereira como chefe da Divisão de Modelação e Gestão de Recursos da
-  Pesca.
+summary: Designação do Doutor [nome] como chefe da Divisão de Modelação e Gestão de Recursos da Pesca.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Deliberação n.º 1166/2026
 
-1 - Nos termos e para os efeitos no disposto no n.º 9 do artigo 21.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública - aprovada pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual - torna-se público que, na sequência do procedimento aberto através do [Aviso (extrato) n.º 19786/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/19786-2026-1155718949), publicado no Diário da República, 2.ª série, n.º 154, de 11 de agosto e publicitado na BEP sob a oferta OE202608/0357, foi designado o Doutor João Manuel de Figueiredo Pereira, como Chefe da Divisão de Modelação e Gestão de Recursos da Pesca.
+1 - Nos termos e para os efeitos no disposto no n.º 9 do artigo 21.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública - aprovada pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual - torna-se público que, na sequência do procedimento aberto através do [Aviso (extrato) n.º 19786/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/19786-2026-1155718949), publicado no Diário da República, 2.ª série, n.º 154, de 11 de agosto e publicitado na BEP sob a oferta OE202608/0357, foi designado o Doutor [nome], como Chefe da Divisão de Modelação e Gestão de Recursos da Pesca.
 
 2 - O júri considerou que o ora designado possui o perfil e a experiência necessária e adequada ao desempenho das funções de Chefe de Divisão de Modelação e Gestão de Recursos da Pesca, cargo de Dirigente Intermédio de 2.º grau.
 
@@ -99,7 +100,7 @@ validation:
 
 4 - Em cumprimento do disposto no n.º 11 do citado preceito legal, publicita-se a nota relativa ao currículo académico e profissional do designado:
 
-Nome: João Manuel de Figueiredo Pereira
+Nome: [nome]
 
 Habilitações Académicas:
 
@@ -109,7 +110,7 @@ Doutoramento em Biologia Marinha;
 
 Mestrado em Biologia Marinha; Lisboa, Portugal
 
-Equivalência a Licenciatura em Recursos Faunísticos e Ambiente Cape Town, África do Sul:
+Equivalência a Licenciatura em Recursos Faunísticos e Ambiente [nome], África do Sul:
 
 BSc.(Hons.) em Biologia marinha/Oceanografia e Recursos Marinhos.
 
@@ -123,7 +124,7 @@ Chefe de Divisão de Recursos Internos na Direção-Geral de Recursos Naturais, 
 
 Investigador no IPMA, I. P. (e anterior INRB/IPIMAR/INIP), responsável pela avaliação de stocks pesqueiros, modelação de recursos, e aconselhamento científico internacional;
 
-Delegado nacional, representante nacional em vários grupos de trabalho científicos internacionais no âmbito do Conselho Internacional para a Exploração do Mar (ICES), e Chairman no Working Group on Cephalopod Fisheries and Life History (WGCEPH).
+Delegado nacional, representante nacional em vários grupos de trabalho científicos internacionais no âmbito do Conselho Internacional para a Exploração do Mar (ICES), e Chairman no Working Group on [nome] and Life History (WGCEPH).
 
 Responsável científico por projetos de I&D regionais, nacionais e internacionais, bem como por iniciativas de cooperação internacional no âmbito da Economia Azul.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,12 +90,12 @@ validation:
 
 Edital n.º 346/2000 (2.ª série) - AP. - Maria Amélia Macedo Antunes, presidente da Câmara Municipal do Montijo:
 
-Torna público que, por deliberação tomada em reunião do executivo municipal de 21 de Junho do ano em curso titulada pela proposta n.º 2612/00, foi aprovada a elaboração de um plano de pormenor a executar no prazo máximo de um ano, nos termos do artigo 74.º, n.º 1, do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, para uma propriedade com a área de 16 132 m2 sita em Vaza Borracha, freguesia de Atalaia, deste concelho, melhor identificada na planta apensa à referida deliberação, a confrontar do norte com Manuel Bastos da Rosa, do sul com Maria Gabriela Relógio Machado Freitas, do nascente com estrada municipal n.º 502 e do poente com caminho público.
+Torna público que, por deliberação tomada em reunião do executivo municipal de 21 de Junho do ano em curso titulada pela proposta n.º 2612/00, foi aprovada a elaboração de um plano de pormenor a executar no prazo máximo de um ano, nos termos do artigo 74.º, n.º 1, do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, para uma propriedade com a área de 16 132 m2 sita em Vaza Borracha, freguesia de Atalaia, deste concelho, melhor identificada na planta apensa à referida deliberação, a confrontar do norte com [nome], do sul com [nome], do nascente com estrada municipal n.º 502 e do poente com caminho público.
 
 Mais torna público que se irá dar a devida publicidade no Diário da República e através da comunicação social, bem como conhecimento à Comissão de Coordenação da Região de Lisboa e Vale do Tejo (CCRLVT) para os efeitos previstos nos artigos 74.º, n.º 1, e 75.º, n.º 7, do aludido diploma.
 
 Para constar se publica o presente e outros de igual teor que vão ser afixados nos lugares públicos do costume.
 
-E eu, José António M. da Cunha, director do Departamento Administrativo e Financeiro, o subscrevo.
+E eu, [nome], director do Departamento Administrativo e Financeiro, o subscrevo.
 
 19 de Julho de 2000. - A Presidente da Câmara, Maria Amélia Antunes.

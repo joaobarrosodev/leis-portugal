@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Por deliberação do conselho de administração de 18 de Outubro de 2006, foi autorizada a renovação da acumulação de funções neste Hospital, no ano de 2006, aos funcionários abaixo mencionados:
 
-Carla Judite da Silva Moreira, técnica de 2.ª classe de análises clínicas e de saúde pública e Luís Miguel Teixeira da Cruz Rebelo, técnico de 1.ª classe de análises clínicas e de saúde pública, ambos do Instituto Português do Sangue, em regime de dezanove horas semanais.
+[nome], técnica de 2.ª classe de análises clínicas e de saúde pública e [nome], técnico de 1.ª classe de análises clínicas e de saúde pública, ambos do Instituto Português do Sangue, em regime de dezanove horas semanais.
 
-Emília Maria Ribeiro Vieira, técnica de 1.ª classe de análises clínicas e de saúde pública, e Sandra Maria Teixeira Coutinho Pereira, técnica de 2.ª classe de análises clínicas e de saúde pública, ambas do Instituto de Genética Médica do Dr. Jacinto de Magalhães, em regime de dezanove horas semanais.
+[nome], técnica de 1.ª classe de análises clínicas e de saúde pública, e [nome], técnica de 2.ª classe de análises clínicas e de saúde pública, ambas do Instituto de Genética Médica do Dr. [nome], em regime de dezanove horas semanais.
 
-Rui Manuel Brito Oliveira, técnico principal de análises clínicas e de saúde pública, em regime de dezanove horas semanais, e Carlos Alberto Martins Isidoro, técnico principal de radiologia, Custódio Manuel Alves Rodrigues, técnico principal de radiologia, e José Paulo da Silva Carvalho, técnico de 1.ª classe de radiologia, do Hospital Militar D. Pedro V, em regime de dezoito horas semanais.
+[nome], técnico principal de análises clínicas e de saúde pública, em regime de dezanove horas semanais, e [nome], técnico principal de radiologia, [nome], técnico principal de radiologia, e [nome], técnico de 1.ª classe de radiologia, do Hospital Militar [nome] V, em regime de dezoito horas semanais.
 
 27 de Outubro de 2006. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

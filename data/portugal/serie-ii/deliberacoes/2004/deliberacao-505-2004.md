@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,17 +140,17 @@ Deliberação n.º 505/2004. - Ao abrigo do disposto nos artigos 35.º, 36.º e 
 
 1 - Distribuir pelo presidente do conselho de administração e seus vogais executivos a coordenação das áreas de gestão do Centro Hospitalar de Lisboa, de acordo com o abaixo indicado:
 
-Ao presidente do conselho de administração, Dr. Manuel Guimarães da Rocha, a gestão corrente, a coordenação genérica de todas as áreas, os serviços de acção médica, os serviços culturais, o serviço social, a auditoria interna e a gestão do risco clínico, e, na ausência ou impedimento dos vogais executivos, a responsabilidade por todas as áreas e serviços do Centro Hospitalar;
+Ao presidente do conselho de administração, Dr. [nome], a gestão corrente, a coordenação genérica de todas as áreas, os serviços de acção médica, os serviços culturais, o serviço social, a auditoria interna e a gestão do risco clínico, e, na ausência ou impedimento dos vogais executivos, a responsabilidade por todas as áreas e serviços do Centro Hospitalar;
 
-Ao vogal executivo Dr. Francisco Cunha de Oliveira, a gestão corrente, os serviços complementares de diagnóstico e terapêutica, a área de pessoal, o serviço de expediente e arquivo, a formação, a área de gestão de doentes, o serviços de instalações e equipamentos, os serviços hoteleiros, o serviço de esterilização, o serviço de saúde ocupacional e a gestão da qualidade/risco não clínico;
+Ao vogal executivo Dr. [nome], a gestão corrente, os serviços complementares de diagnóstico e terapêutica, a área de pessoal, o serviço de expediente e arquivo, a formação, a área de gestão de doentes, o serviços de instalações e equipamentos, os serviços hoteleiros, o serviço de esterilização, o serviço de saúde ocupacional e a gestão da qualidade/risco não clínico;
 
-Ao vogal executivo Dr. Joaquim António Pinto de Matos, a gestão corrente, os serviços financeiros, o serviço de aprovisionamento, os serviços farmacêuticos, o serviço de informação para a gestão/informática e o contencioso.
+Ao vogal executivo Dr. [nome], a gestão corrente, os serviços financeiros, o serviço de aprovisionamento, os serviços farmacêuticos, o serviço de informação para a gestão/informática e o contencioso.
 
 2 - Delegar, nos termos do n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, no presidente do conselho de administração e em cada um dos membros executivos e para as áreas e ou serviços sob sua gestão, a prática dos actos necessários ao exercício dos poderes pertencentes ao conselho de administração, em situações que não excedam o valor ou a responsabilidade de Euro 300 000.
 
-3 - Subdelegar no presidente do conselho de administração, Dr. Manuel Guimarães da Rocha, a competência para conferir posse ao pessoal dirigente e de chefia, ao abrigo do artigo 10.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro.
+3 - Subdelegar no presidente do conselho de administração, Dr. [nome], a competência para conferir posse ao pessoal dirigente e de chefia, ao abrigo do artigo 10.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro.
 
-4 - Delegar no vogal executivo Dr. Francisco Cunha de Oliveira:
+4 - Delegar no vogal executivo Dr. [nome]:
 
 4.1 - Acompanhar e avaliar sistematicamente a actividade desenvolvida pelo Centro Hospitalar, designadamente responsabilizando os sectores sob sua gestão pela utilização dos meios postos à sua disposição e pelos resultados atingidos, nomeadamente em termos de qualidade dos serviços prestados;
 
@@ -204,7 +206,7 @@ Ao vogal executivo Dr. Joaquim António Pinto de Matos, a gestão corrente, os s
 
 4.27 - Assinar termos de responsabilidade relativos às deslocações de utentes a outras unidades de saúde para efeitos de realização de exames e ou outros tratamentos que o Centro Hospitalar de Lisboa (Zona Central) não tenha condições de prestar.
 
-5 - Subdelegar no vogal executivo Dr. Francisco Cunha de Oliveira a competência em matéria de pessoal para a prática dos seguintes actos:
+5 - Subdelegar no vogal executivo Dr. [nome] a competência em matéria de pessoal para a prática dos seguintes actos:
 
 5.1 - Autorizar a prestação e o pagamento de trabalho extraordinário, nos termos da alínea d) do n.º 3 do artigo 27.º do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18 de Agosto, para além dos limites fixados nos n.os 1 e 2 da mesma disposição legal;
 
@@ -230,7 +232,7 @@ Ao vogal executivo Dr. Joaquim António Pinto de Matos, a gestão corrente, os s
 
 7.6 - Exarar o visto nas relações mensais de assiduidade.
 
-8 - Delegar e subdelegar no vogal executivo Dr. Joaquim António Pinto de Matos as competências para a prática dos seguintes actos:
+8 - Delegar e subdelegar no vogal executivo Dr. [nome] as competências para a prática dos seguintes actos:
 
 8.1 - Acompanhar e avaliar sistematicamente a actividade desenvolvida pelo Centro Hospitalar, designadamente responsabilizando os sectores sob sua gestão pela utilização dos meios postos à sua disposição e pelos resultados atingidos;
 

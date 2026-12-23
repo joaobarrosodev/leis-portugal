@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -190,19 +192,19 @@ e) Declaração passada pelo órgão ou serviço onde exerce funções da qual c
 
 9 - Composição e identificação do júri - nos termos e para os efeitos do disposto no artigo 20.º da mesma portaria, determina-se que o júri do presente procedimento terá a seguinte composição:
 
-Presidente - Ermelinda Maria Lopes Paiva, coordenadora técnica, ACES Baixo Mondego I.
+Presidente - [nome], coordenadora técnica, ACES Baixo Mondego I.
 
 Vogais efectivos:
 
-1.º Deolinda Fernanda Lima Gonçalves, coordenadora técnica, ACES Baixo Mondego I, que substitui o presidente nas suas faltas e impedimentos legais.
+1.º [nome], coordenadora técnica, ACES Baixo Mondego I, que substitui o presidente nas suas faltas e impedimentos legais.
 
-2.º José Augusto Pinheiro Rodrigues, assistente técnico, Departamento de Estudos, Recursos Humanos e Administração Geral da ARSC, I. P.
+2.º [nome], assistente técnico, Departamento de Estudos, Recursos Humanos e Administração Geral da ARSC, I. P.
 
 Vogais suplentes:
 
-1.º Adelino Fernandes Lopes, coordenador técnico, ACES Dão Lafões I.
+1.º [nome], coordenador técnico, ACES Dão Lafões I.
 
-2.º Maria Manuela Sequeira Ribeiro Lopes, assistente técnica, ACES Pinhal Litoral II.
+2.º [nome], assistente técnica, ACES Pinhal Litoral II.
 
 10 - Métodos de selecção - considerando o carácter urgente do presente procedimento, é adoptado um único método de selecção obrigatório, a saber, a avaliação curricular, sendo o método complementar a entrevista profissional de selecção, nos termos conjugados dos n.os 3 e 4 do artigo 53.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), e do n.º 2 dos artigo 6.º e 7.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro.
 

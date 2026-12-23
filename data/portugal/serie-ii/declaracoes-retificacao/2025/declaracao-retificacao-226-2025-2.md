@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 226/2025/2
 
-Tendo sido publicada com inexatidão, no Diário da República, 2.ª série, n.º 96, de 17 de maio de 2024, a [Deliberação n.º 658/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/658-2024-865171135), que procede à delegação de competências da mestre Maria da Conceição da Silva Nunes de Matos, procede-se à retificação do ato, nos termos do artigo 174.º do Código do Procedimento Administrativo:
+Tendo sido publicada com inexatidão, no Diário da República, 2.ª série, n.º 96, de 17 de maio de 2024, a [Deliberação n.º 658/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/658-2024-865171135), que procede à delegação de competências da mestre [nome], procede-se à retificação do ato, nos termos do artigo 174.º do Código do Procedimento Administrativo:
 
 No n.º 1.15, onde se lê:
 

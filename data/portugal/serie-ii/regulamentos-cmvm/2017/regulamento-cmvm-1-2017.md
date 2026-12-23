@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -188,13 +190,13 @@ A informação requerida nos anexos I e II é enviada à CMVM em ficheiro inform
 
 a) Do domínio de extranet da CMVM, no caso do anexo I;
 
-b) De correio eletrónico (peritos@cmvm.pt), no caso do anexo II.
+b) De correio eletrónico ([número]), no caso do anexo II.
 
 > Revogado pelo/a Artigo 22.º do/a [Regulamento da CMVM n.º 6/2020 - Diário da República n.º 243/2020, Série II de 2020-12-16](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2020-151322794), em vigor a partir de 2021-07-01
 
 ###### Artigo 5.º — Regime transitório
 
-Todos os peritos avaliadores de imóveis registados junto da CMVM comunicam, por correio eletrónico (peritos@cmvm.pt), até 31 março de 2017, a informação referente à atividade de avaliação de imóveis prestada no ano de 2016, nos termos do anexo II.
+Todos os peritos avaliadores de imóveis registados junto da CMVM comunicam, por correio eletrónico ([número]), até 31 março de 2017, a informação referente à atividade de avaliação de imóveis prestada no ano de 2016, nos termos do anexo II.
 
 > Revogado pelo/a Artigo 22.º do/a [Regulamento da CMVM n.º 6/2020 - Diário da República n.º 243/2020, Série II de 2020-12-16](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2020-151322794), em vigor a partir de 2021-07-01
 
@@ -268,7 +270,7 @@ Número de avaliações (Campo 4): Preencher com o número de avaliações por d
 
 (ver documento original)
 
-## Anexo II — Prestação de informação a enviar através de correio eletrónico (peritos@cmvm.pt)
+## Anexo II — Prestação de informação a enviar através de correio eletrónico ([número])
 
 Quanto ao nome do ficheiro:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 980/2001 - AP. - Por deliberação do conselho de administração de 19 de Abril de 2000:
 
-João Nuno de Vilhena Oliveira e Silva Pontes, assistente de cardiologia do Hospital de Santo André - Leiria - nomeado, definitivamente, assistente de cardiologia deste Hospital, em regime de trabalho de tempo completo, trinta e cinco horas por semana.
+[nome], assistente de cardiologia do Hospital de Santo André - Leiria - nomeado, definitivamente, assistente de cardiologia deste Hospital, em regime de trabalho de tempo completo, trinta e cinco horas por semana.
 
-Berta Maria Almeida Dias, assistente de cardiologia do Hospital de São Pedro - Vila Real - nomeada, definitivamente, assistente de cardiologia deste Hospital, em regime de trabalho de tempo completo, trinta e cinco horas por semana.
+[nome], assistente de cardiologia do Hospital de São Pedro - Vila Real - nomeada, definitivamente, assistente de cardiologia deste Hospital, em regime de trabalho de tempo completo, trinta e cinco horas por semana.
 
-Maria Helena Belo Ramos Roberto, assistente eventual de cardiologia do Hospital Distrital de Abrantes - Doutor Manuel Constâncio - nomeada, definitivamente, assistente de cardiologia deste Hospital, em regime de trabalho de tempo completo, trinta e cinco horas por semana.
+[nome], assistente eventual de cardiologia do Hospital Distrital de Abrantes - Doutor [nome] - nomeada, definitivamente, assistente de cardiologia deste Hospital, em regime de trabalho de tempo completo, trinta e cinco horas por semana.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

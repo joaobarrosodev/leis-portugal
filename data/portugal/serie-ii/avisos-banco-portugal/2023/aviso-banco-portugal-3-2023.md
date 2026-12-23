@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -234,7 +236,7 @@ Os instrumentos abrangidos pelas exclusões identificadas nas subalíneas i) e i
 
 A comunicação prevista no artigo 6.º, n.º 1 do RJSPME pode ser realizada:
 
-a) Através do endereço de e-mail: comunicacao.rederestrita@bportugal.pt;
+a) Através do endereço de e-mail: [número];
 
 b) Mediante o envio de comunicação escrita, para o seguinte endereço:
 

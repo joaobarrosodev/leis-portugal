@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,7 +152,7 @@ validation:
 
 Sob proposta da Câmara Municipal, a Assembleia Municipal de Ribeira de Pena aprovou, por deliberação de 29 de Junho de 2009, a proposta final de revisão do Plano Director Municipal respectivo, que substituirá o actualmente em vigor, publicado no Diário da República, 1.ª série B, n.º 9, de 11 de Janeiro de 1995.
 
-A revisão do Plano Director Municipal de Ribeira de Pena, levada a cabo por uma equipa técnica local liderada pelo Arqt.º José Dinis Machado, teve início na vigência do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que definiu o Regime Jurídico dos Instrumentos de Gestão do Território (RJIGT), com as alterações introduzidas pelo [Decreto-Lei n.º 53/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2000-494840) de 7 de Abril e [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407) de 10 de Dezembro, tendo sido cumpridas todas as formalidades legais.
+A revisão do Plano Director Municipal de Ribeira de Pena, levada a cabo por uma equipa técnica local liderada pelo Arqt.º [nome], teve início na vigência do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que definiu o Regime Jurídico dos Instrumentos de Gestão do Território (RJIGT), com as alterações introduzidas pelo [Decreto-Lei n.º 53/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2000-494840) de 7 de Abril e [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407) de 10 de Dezembro, tendo sido cumpridas todas as formalidades legais.
 
 A revisão do Plano Director Municipal de Ribeira de Pena havia sido decidida por deliberação de Câmara de 21 de Abril de 2003, tendo-se considerado que se justificava plenamente proceder à revisão deste instrumento, uma vez que o mesmo se encontrava em plena eficácia desde Janeiro de 1995 e que um conjunto de factores promoveu alterações de fundo no território municipal, na região e no próprio país, fazendo saltar à vista a necessidade imperiosa de uma revisão que fizesse adequar o PDM às novas realidades existentes.
 
@@ -378,7 +380,7 @@ i) Equipamentos Públicos;
 
 j) Marcos Geodésicos;
 
-k) Rede Natura 2000: Sítio PTCON0003;
+k) Rede Natura 2000: Sítio [morada];
 
 l) Regime Florestal;
 
@@ -702,7 +704,7 @@ As áreas agrícolas complementares incluem as áreas de uso agrícola, pastagen
 
 1 - São proibidas as acções que diminuam ou destruam as potencialidades agrícolas dos solos e o seu valor ambiental, paisagístico e ecológico.
 
-2 - Nos Espaços Agrícolas inseridos no Sítio PTCON0003 Alvão - Marão aplicam-se restrições especiais ao uso de agro-químicos.
+2 - Nos Espaços Agrícolas inseridos no Sítio [morada] Alvão - Marão aplicam-se restrições especiais ao uso de agro-químicos.
 
 ###### Artigo 30.º — Regime de Edificabilidade
 
@@ -790,7 +792,7 @@ Os termos da exploração de recursos geológicos regem-se pela legislação em 
 
 ###### Artigo 36.º — Identificação e usos
 
-1 - Os Espaços Naturais compreendem as áreas de ocorrência de recursos e ecossistemas naturais com relevância no contexto da rede ecológica europeia de Zonas Especiais de Conservação e incluem as áreas classificadas pela Directiva Habitats da Rede Natura 2000 - Sítio PTCON0003 Alvão-Marão, os corredores ribeirinhos de formações ripícolas bem conservadas e outras manchas de folhosas autóctones e formações paraclimácicas com interesse florístico ou importância ecológica enquanto área de ocorrência das espécies da fauna e flora protegidas.
+1 - Os Espaços Naturais compreendem as áreas de ocorrência de recursos e ecossistemas naturais com relevância no contexto da rede ecológica europeia de Zonas Especiais de Conservação e incluem as áreas classificadas pela Directiva Habitats da Rede Natura 2000 - Sítio [morada] Alvão-Marão, os corredores ribeirinhos de formações ripícolas bem conservadas e outras manchas de folhosas autóctones e formações paraclimácicas com interesse florístico ou importância ecológica enquanto área de ocorrência das espécies da fauna e flora protegidas.
 
 2 - Estes espaços destinam-se prioritariamente à conservação dos habitats, valores da flora e da fauna identificados no Plano Sectorial da Rede Natura 2000, contribuindo para a salvaguarda dos valores naturais e patrimoniais em presença, salvaguardando a integração das exigências económicas, sociais e culturais características do local.
 
@@ -802,11 +804,11 @@ Os termos da exploração de recursos geológicos regem-se pela legislação em 
 
 a) Áreas de Protecção Prioritária, que compreendem:
 
-i) as áreas de desenvolvimento dos Habitats Naturais presentes no Sítio PTCON0003 Alvão Marão, constantes do anexo BI do [Decreto-Lei n.º 140/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-1999-531828), de 24 de Abril, nomeadamente os carvalhais galaico-portugueses de Quercus robur e Quercus pyrenaica e as Charnecas secas europeias;
+i) as áreas de desenvolvimento dos Habitats Naturais presentes no Sítio [morada] Alvão Marão, constantes do anexo BI do [Decreto-Lei n.º 140/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-1999-531828), de 24 de Abril, nomeadamente os carvalhais galaico-portugueses de Quercus robur e Quercus pyrenaica e as Charnecas secas europeias;
 
-ii) as formações arbóreas ripícolas representativas de ecossistemas ribeirinhos bem conservados, leitos e margens de linhas de água e zonas inundáveis dos trechos fundamentais da rede hidrográfica concelhia, com contributo determinante para a conservação da qualidade da água, defesa das margens e do regime hídrico e protecção de espécies animais que dependem destes habitats, que se estendem por todo o território do concelho, para além dos limites do Sítio da Rede Natura 2000;
+ii) as formações arbóreas ripícolas representativas de ecossistemas ribeirinhos bem conservados, leitos e margens de linhas de água e zonas inundáveis dos trechos fundamentais da rede hidrográfica concelhia, com contributo determinante para a conservação da qualidade da água, defesa das margens e do regime hídrico e protecção de espécies animais que dependem destes habitats, que se estendem por todo o território do concelho, para além dos limites do Sítio [morada];
 
-iii) as formações arbóreas caducifólias de elevado valor dendrológico, formações paraclimácicas e outras de importância estratégica ou elevado valor natural ou paisagístico de âmbito municipal ou supra-municipal, que se estendem por todo o território do concelho, para além dos limites do Sítio da Rede Natura 2000;
+iii) as formações arbóreas caducifólias de elevado valor dendrológico, formações paraclimácicas e outras de importância estratégica ou elevado valor natural ou paisagístico de âmbito municipal ou supra-municipal, que se estendem por todo o território do concelho, para além dos limites do Sítio [morada];
 
 b) Áreas de Protecção Complementar, que abrangem o espaço situado dentro dos limites do Sítio da Rede Natura não integrado na subcategoria anterior e noutras classes de espaço, compreendendo áreas de uso florestal ocupadas por povoamentos de resinosas e áreas de matos e incultos, com ou sem aproveitamento silvopastoril.
 
@@ -904,7 +906,7 @@ b) A cércea dominante seja de 7 metros ou de 2 pisos e nunca superior a 11 metr
 
 2 - A estrutura ecológica municipal em solo rural compreende as áreas de ocorrência de sistemas e valores naturais relevantes e de áreas de elevada sensibilidade ecológica:
 
-a) Valores da Rede Natura protegidos do Sítio PTCON0003 - Alvão-Marão;
+a) Valores da Rede Natura protegidos do Sítio [morada] - Alvão-Marão;
 
 b) Manchas de folhosas autóctones, climácicas e paraclimácicas;
 

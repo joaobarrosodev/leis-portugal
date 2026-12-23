@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:208641375:por
 title: Deliberação (extrato) n.º 295/2023
 short_title: null
-summary: Nomeação na carreira e categoria de técnico superior (regime geral) da trabalhadora Sílvia Maria Martins Santos Marques
+summary: Nomeação na carreira e categoria de técnico superior (regime geral) da trabalhadora [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ validation:
 
 Por deliberação de 10 de dezembro de 2023, do Conselho de Administração da Unidade Local de Saúde de Castelo Branco, EPE:
 
-Na sequência de procedimento concursal para bolsa de recrutamento, após homologação e deliberação do Conselho de Administração datada de 10 de dezembro de 2023, Sílvia Maria Martins Santos Marques é nomeada na categoria de Técnico Superior (Regime Geral) - área de Formação Profissional, em regime de contrato individual de trabalho sem termo no mapa de pessoal da Unidade Local de Saúde de Castelo Branco, com efeitos a 15 de março de 2023, nos termos do art. 28.º/2 da [Lei n.º 24-D/2022](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), de 30.12, art. 132.º do DL. n.º 10/2023, de 08.02 e art. 17.º do DL. n.º 52/2022, de 04.08.
+Na sequência de procedimento concursal para bolsa de recrutamento, após homologação e deliberação do Conselho de Administração datada de 10 de dezembro de 2023, [nome] é nomeada na categoria de Técnico Superior (Regime Geral) - área de Formação Profissional, em regime de contrato individual de trabalho sem termo no mapa de pessoal da Unidade Local de Saúde de Castelo Branco, com efeitos a 15 de março de 2023, nos termos do art. 28.º/2 da [Lei n.º 24-D/2022](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), de 30.12, art. 132.º do DL. n.º 10/2023, de 08.02 e art. 17.º do DL. n.º 52/2022, de 04.08.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 
-03/03/2023. - O Responsável do Serviço de Recursos Humanos, Dr. José António Basílio.
+03/03/2023. - O Responsável do Serviço de Recursos Humanos, Dr. [nome].
 
 316231699

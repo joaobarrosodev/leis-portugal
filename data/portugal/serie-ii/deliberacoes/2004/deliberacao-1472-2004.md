@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ validation:
 
 Deliberação n.º 1472/2004. - O conselho directivo, nos termos e ao abrigo do disposto nos artigos 12.º e 21.º, n.º 3, do Estatuto do Instituto do Emprego e Formação Profissional, aprovado pelo [Decreto-Lei n.º 247/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1985-182655), de 12 de Julho, na redacção resultante do [Decreto-Lei n.º 374/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-1997-419387), de 23 de Dezembro, no artigo 42.º do estatuto do pessoal aprovado pela [Portaria n.º 66/90](https://diariodarepublica.pt/dr/detalhe/portaria/66-1990-335397), de 27 de Janeiro, e no artigo 35.º, n.º 2, do Código do Procedimento Administrativo, delibera delegar, sem prejuízo do direito de avocação, em cada um dos delegados regionais e subdelegado regional seguintes:
 
-Delegado regional do Norte, Dr. Carlos Nuno da Silva Boticas;
+Delegado regional do Norte, Dr. [nome];
 
-Delegado regional do Centro, mestre Joaquim Luís Medeiros Alcoforado;
+Delegado regional do Centro, mestre [nome];
 
-Subdelegado regional de Lisboa e Vale do Tejo, Dr. Félix Reinaldo Ramalho de Sousa Esménio;
+Subdelegado regional de Lisboa e Vale do Tejo, Dr. [nome];
 
-Delegado regional do Alentejo, Dr. Francisco Maria Soares Lopes Figueira;
+Delegado regional do Alentejo, Dr. [nome];
 
-Delegada regional do Algarve, Dr.ª Maria Júlia Gomes Noronha e Ferreira;
+Delegada regional do Algarve, Dr.ª [nome];
 
 a competência para, no âmbito das respectivas regiões, autorizarem a realização de trabalho extraordinário ou suplementar para além de cento e sessenta horas por trabalhador no ano de 2004.
 

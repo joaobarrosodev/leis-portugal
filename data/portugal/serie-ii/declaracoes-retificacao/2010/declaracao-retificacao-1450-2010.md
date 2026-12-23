@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1450/2010
 
-Por ter havido lapso nos valores publicados no aviso n.º 13 581/2010, publicado no Diário da República, 2.ª série, n.º 130, de 7 de Julho, rectifica-se que, no referido aviso, onde se lê «1º Luís Filipe Dionísio da Conceição Jorge - 14,02 valores» deve ler-se «1º Luís Filipe Dionísio da Conceição Jorge - 14,2 valores» e onde se lê «2.º Pedro Manuel Rodrigues Reis dos Santos - 14,020 valores» deve ler-se «2.º Pedro Manuel Rodrigues Reis dos Santos - 14,02 valores».
+Por ter havido lapso nos valores publicados no aviso n.º 13 581/2010, publicado no Diário da República, 2.ª série, n.º 130, de 7 de Julho, rectifica-se que, no referido aviso, onde se lê «1º [nome] - 14,02 valores» deve ler-se «1º [nome] - 14,2 valores» e onde se lê «2.º [nome] - 14,020 valores» deve ler-se «2.º [nome] - 14,02 valores».
 
 8 de Julho de 2010. - O Presidente, Armando Victor Rodrigues Climas.
 

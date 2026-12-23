@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,18 +88,18 @@ Deliberação n.º 929/2000 - AP. - Por deliberação de 11 de Maio de 2000 do c
 
 Nomeados, provisoriamente, precedendo concurso, enfermeiros do quadro deste Centro:
 
-Ana Daniela Soares Ferreira.
+[nome].
 
-Diana Sofia Rodrigues Sousa.
+[nome].
 
-Francisco Javier Sanchez Sanchez.
+[nome].
 
-João Manuel Silva Sousa.
+[nome].
 
-Maria do Céu Santos Sá Imperadeiro.
+[nome].
 
-Patrícia Reis Rodrigues Dias Moreira.
+[nome].
 
-Pedro Nuno Monteiro Vieira Silva.
+[nome].
 
 12 de Maio de 2000. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2588/2010
 
-Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 215, de 5 de Novembro de 2010, o aviso n.º 22 486/2010 - «Lista de candidatos admitidos e excluídos no concurso aberto pelo aviso n.º 13 600/2010, publicado no Diário da República, 2.ª série, n.º 131, de 8 de Julho de 2010, para provimento de 72 postos de trabalho da categoria de enfermeiro da carreira especial de enfermagem, na modalidade de contrato de trabalho em funções públicas, por tempo indeterminado, para o quadro de pessoal da Administração Regional de Saúde do Norte, I. P.», rectifica-se que onde se lê «Lúcia Maria Carvalho Pinto» deve ler-se «Lúcia Maria Carvalho Flávio».
+Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 215, de 5 de Novembro de 2010, o aviso n.º 22 486/2010 - «Lista de candidatos admitidos e excluídos no concurso aberto pelo aviso n.º 13 600/2010, publicado no Diário da República, 2.ª série, n.º 131, de 8 de Julho de 2010, para provimento de 72 postos de trabalho da categoria de enfermeiro da carreira especial de enfermagem, na modalidade de contrato de trabalho em funções públicas, por tempo indeterminado, para o quadro de pessoal da Administração Regional de Saúde do Norte, I. P.», rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 7 de Dezembro de 2010. - O Presidente do Conselho Directivo, Fernando Manuel Ferreira Araújo.
 

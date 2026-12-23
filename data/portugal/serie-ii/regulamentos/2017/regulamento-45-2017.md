@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -901,35 +903,35 @@ Para constar e surtir os devidos efeitos se publica o presente edital, que vai s
 
 ## ANEXO A — Pontos de Apoio Social Descentralizado
 
-Associação de Sol. Social e Cul. para o Desenvolvimento de Rans | Técnico: Daniela Brito; Telefone: 255 720 133/918 655 191 | Email: asscdrans@gmail.com;
+Associação de Sol. Social e Cul. para o Desenvolvimento de Rans | Técnico: [nome]; Telefone: [número]/[número] | Email: [número];
 
-Associação de Solidariedade Social de Vila Cova | Técnico: Carmo Barbosa; Telefone: 255 941 313/924 402 898 | Email: a.s.s.vilacova@gmail.com;
+Associação de Solidariedade Social de Vila Cova | Técnico: [nome]; Telefone: [número]/[número] | Email: [número];
 
-Associação para o Desenvolvimento de Lagares | Técnico: Daniela Pereira; Telefone: 255 752 382/ 912 343 221 | Email: geral.rc@
+Associação para o Desenvolvimento de Lagares | Técnico: [nome]; Telefone: [número]/ [número] | Email: geral.rc@
 
 adlagares.com;
 
-Associação para o Desenvolvimento de Boelhe | Técnico: Liliana Santos; Telefone: 255 941 110 | Email: adfboelhe@gmail.com;
+Associação para o Desenvolvimento de Boelhe | Técnico: [nome]; Telefone: [número] | Email: [número];
 
-Associação para o Desenvolvimento Duas Igrejas | Técnico: Fernanda Nogueira; Telefone: 919 341 334 | Email: addi@sapo.pt;
+Associação para o Desenvolvimento Duas Igrejas | Técnico: [nome]; Telefone: [número] | Email: [número];
 
-Associação para o Desenvolvimento da Freguesia de Rio Mau | Técnico: Daniela Soares; Telefone: 255 677 100/961 026 622 | Email: aapdfriomau@gmail.com;
+Associação para o Desenvolvimento da Freguesia de Rio Mau | Técnico: [nome]; Telefone: [número]/[número] | Email: [número];
 
-Associação para o Desenvolvimento de Paço de Sousa | Técnico: Ana Nunes; Telefone: 255 094 797/912 758195 | Email: assdvps@gmail.com;
+Associação para o Desenvolvimento de Paço de Sousa | Técnico: [nome]; Telefone: [número]/912 [número] | Email: [número];
 
-Associação para o Desenvolvimento de Rio de Moinhos | Técnico: Ana Augusta Silva; Telefone: 255 610 510 | Email: adrm1994@gmail.com;
+Associação para o Desenvolvimento de Rio de Moinhos | Técnico: [nome]; Telefone: [número] | Email: [número];
 
-Associação para o Desenvolvimento de S. Mamede de Canelas | Técnico: Tânia Pinto; Telefone: 255 617 060/968 998 819 | Email: a.d.s.m.c@sapo.pt;
+Associação para o Desenvolvimento de S. Mamede de Canelas | Técnico: [nome]; Telefone: [número]/[número] | Email: [número];
 
-Casa do Povo de Peroselo | Técnico: Liane Correia; Telefone: 255 941 077 | Email: casa.povo.peroselo@mail.telepac.pt;
+Casa do Povo de Peroselo | Técnico: [nome]; Telefone: [número] | Email: [número];
 
-Centro Social e Cultural de Abragão | Técnico: Afonso Rocha; Telefone: 255 942 856 | Email: cscabragao@iol.pt;
+Centro Social e Cultural de Abragão | Técnico: [nome]; Telefone: [número] | Email: [número];
 
-Centro Social e Paroquial Imaculado Coração de Maria de Irivo | Técnico: Margarida Moreira; Telefone: 255 755 900 | Email: geral@cicm.pt;
+Centro Social e Paroquial Imaculado Coração de Maria de Irivo | Técnico: [nome]; Telefone: [número] | Email: geral@cicm.pt;
 
-Centro Social e Paroquial St. Estevão de Oldrões | Técnico: Elisabete Rocha; Telefone: 255 616 633 | Email: csp.oldroes@gmail.com;
+Centro Social e Paroquial St. [nome] | Técnico: [nome]; Telefone: [número] | Email: [número];
 
-Centro Social de Recesinhos - CSR | Técnico: Joana Sousa; Telefone: 255 735 269 | Email: csrecesinhos@gmail.com.
+Centro Social de Recesinhos - CSR | Técnico: [nome]; Telefone: [número] | Email: [número].
 
 ## ANEXO B — Documentos gerais
 
@@ -959,21 +961,21 @@ Outros documentos que a Câmara Municipal de Penafiel considere necessários
 
 ## ANEXO C — Lojas e Balcões Sociais
 
-Balcão Social Associação para o Desenvolvimento de Lagares: Tlf. 255 752 382 - Daniela Pereira; Atendimento: terças e quintas-feiras das 14:30 às 16:30h.
+Balcão Social Associação para o Desenvolvimento de Lagares: Tlf. [número] - [nome]; Atendimento: terças e quintas-feiras das 14:30 às 16:30h.
 
-Loja Social da Associação de Solidariedade Social de Vila Cova: Tlf. 255 941 313 - Carmo Barbosa; Atendimento: quinta-feira das 14:00 às 16:00h.
+Loja Social da Associação de Solidariedade Social de Vila Cova: Tlf. [número] - [nome]; Atendimento: quinta-feira das 14:00 às 16:00h.
 
-Loja Solidária do Pinheiro: Tlf. 255 612 871/255 612 774/918 44 364 -
+[nome]: Tlf. 255 612 871/255 612 774/[número] -
 
-Manuel Luís; Atendimento: terças e quintas-feiras das 20:00 às 21:00h.
+[nome]; Atendimento: terças e quintas-feiras das 20:00 às 21:00h.
 
-Loja Social - Penafiel Solidário em Rio de Moinhos: Tlf. 914 088 670 - Germano Ferreira; Atendimento: terças e quintas-feiras das 16:00 às 18:00h e sábados das 10:00 às 12:00h.
+Loja Social - Penafiel Solidário em Rio de Moinhos: Tlf. [número] - [nome]; Atendimento: terças e quintas-feiras das 16:00 às 18:00h e sábados das 10:00 às 12:00h.
 
 Delegação de Penafiel da Cruz Vermelha Portuguesa: Tlf. 255 213 757 I Tlf. Emergência: 92 535 50 42; Atendimento: segundas-feiras das 09:00h às 12:30h.
 
-Loja Social do Centro Social e Paroquial Sto. Estevão de Oldrões: Tlf. 255 616 633 - Elisabete Rocha; Atendimento: segunda a sexta-feira das 09:00h às 13:00h e das 14:00h às 17:30h.
+Loja Social do Centro Social e Paroquial Sto. Estevão de Oldrões: Tlf. [número] - [nome]; Atendimento: segunda a sexta-feira das 09:00h às 13:00h e das 14:00h às 17:30h.
 
-Loja Social de Paço de Sousa: Tlf. 912 163 569 - Miguel Rodrigues; Atendimento: Sextas e Sábados das 15.00h às 17.00h.
+Loja Social de Paço de Sousa: Tlf. [número] - [nome]; Atendimento: Sextas e Sábados das 15.00h às 17.00h.
 
 ## ANEXO D — [(ver documento original)](https://files.diariodarepublica.pt/2s/2017/01/011000000/0137101380.pdf)
 

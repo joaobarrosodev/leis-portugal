@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -293,7 +295,7 @@ c) São creditadas em caso de inscrição do estudante no ciclo de estudos em ca
 
 ###### Artigo 16.º — Casos omissos
 
-Todas as questões omissas neste regulamento deverão ser resolvidas pelos órgãos da Faculdade de Bela Artes da Universidade do Porto ou pela Universidade do Porto, no respeito pelas suas competências e pela legislação em vigor.
+Todas as questões omissas neste regulamento deverão ser resolvidas pelos órgãos da Faculdade de [nome] da Universidade do Porto ou pela Universidade do Porto, no respeito pelas suas competências e pela legislação em vigor.
 
 ###### Artigo 17.º — Entrada em vigor
 

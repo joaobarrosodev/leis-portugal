@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,27 +84,27 @@ validation:
 
 # Portaria n.º 836/2011
 
-Manda o Chefe do Estado-Maior da Armada, pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela Portaria 471/86, de 28 de Agosto de 1986, abater ao efectivo do Corpo de Alunos da Escola Naval, e ingressar nos quadros permanentes de acordo com o n.º 1, do artigo 167.º, no posto de guarda-marinha da classe de Engenheiros Navais, a contar de 01 de Outubro de 2011, de acordo com o artigo 213.º, ambos do Estatuto dos Militares das Forças Armadas, os seguintes aspirantes do Curso "Comandante Nunes Ribeiro":
+Manda o Chefe do Estado-Maior da Armada, pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela Portaria 471/86, de 28 de Agosto de 1986, abater ao efectivo do Corpo de Alunos da Escola Naval, e ingressar nos quadros permanentes de acordo com o n.º 1, do artigo 167.º, no posto de guarda-marinha da classe de Engenheiros Navais, a contar de 01 de Outubro de 2011, de acordo com o artigo 213.º, ambos do Estatuto dos Militares das Forças Armadas, os seguintes aspirantes do Curso "Comandante [nome]":
 
-20206, Luís Tiago de Matos Filipe.
+[número], [nome].
 
-20006, João Carlos Múrias Trindade.
+[número], [nome].
 
-24205, Gonçalo Colaço da Rocha.
+[número], [nome].
 
-24406, Raul Lourenço Machado.
+[número], [nome].
 
-20706, Tiago Miguel Guia Cavaco.
+[número], [nome].
 
-24906, Luis Filipe Rodrigues Henriques Marques.
+[número], [nome].
 
-24606, Pedro José Tavares Pereira.
+[número], [nome].
 
-23806, Guilherme Barata Correia Pinheiro Simões.
+[número], [nome].
 
-24106, João Filipe Nogueira Penetra.
+[número], [nome].
 
-Estes militares, uma vez ingressados e tal como vão ordenados, deverão ser colocados na escala de antiguidades do seu posto e classe à esquerda do 23204 guarda-marinha da classe de Engenheiros Navais João Francisco Pedro Graça da Mota.
+Estes militares, uma vez ingressados e tal como vão ordenados, deverão ser colocados na escala de antiguidades do seu posto e classe à esquerda do [número] guarda-marinha da classe de Engenheiros Navais [nome].
 
 Os vencimentos do novo posto são devidos a partir de 01 de Outubro de 2011, nos termos do n.º 2, do Artigo 68.º, do Estatuto dos Militares das Forças Armadas.
 

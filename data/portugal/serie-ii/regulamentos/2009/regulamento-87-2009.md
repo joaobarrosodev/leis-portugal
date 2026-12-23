@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -173,7 +175,7 @@ h) (...)
 
 i) (...)
 
-j) Gama DDI: gamas de 10, 100 ou 1000 números contíguos, iniciadas num número que termina respectivamente em 0, 00 e 000, identificando extensões de PPCA. As gamas DDI de um PPCA podem ser contíguas ou não contíguas;
+j) [nome]: gamas de 10, 100 ou 1000 números contíguos, iniciadas num número que termina respectivamente em 0, 00 e 000, identificando extensões de PPCA. As gamas DDI de um PPCA podem ser contíguas ou não contíguas;
 
 k) (...)
 
@@ -741,7 +743,7 @@ g) «Especificação de portabilidade» - conjunto de regras relativas à portab
 
 h) «Extranet de portabilidade» - sítio seguro alojado em anacom.pt, onde é disponibilizada informação pertinente para a portabilidade, e cujo acesso exterior ao regulador é restrito à Entidade de Referência e às empresas com obrigações de portabilidade;
 
-i) «Gama DDI» - gamas de 10, 100 ou 1000 números contíguos, iniciadas num número que termina respectivamente em 0, 00 e 000, identificando extensões de PPCA. As gamas DDI de um PPCA podem ser contíguas ou não contíguas;
+i) «[nome]» - gamas de 10, 100 ou 1000 números contíguos, iniciadas num número que termina respectivamente em 0, 00 e 000, identificando extensões de PPCA. As gamas DDI de um PPCA podem ser contíguas ou não contíguas;
 
 j) «Gama una e indivisível» - gama DDI incluída num mesmo pedido de primeira portabilidade, seja pedido simples ou um dos que constituem um pedido coerente, mantendo-se a gama estável após primeira portabilidade relativa a esse pedido;
 

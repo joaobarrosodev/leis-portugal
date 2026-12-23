@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Regulamento de Funcionamento da Assembleia de Escola do Instituto Superior de Ag
 
 1 - A Assembleia de Escola é o órgão consultivo ao qual compete dar parecer acerca de todas as matérias de interesse relevante para a estratégia e a vida do ISA, nos termos do artigo 15.º dos Estatutos do ISA.
 
-2 - A Assembleia de Escola é composta por todos os docentes e investigadores e por todos os trabalhadores não docentes e não investigadores e ainda pelos estudantes, representados pelos membros dos órgãos diretivos da Associação dos Estudantes do ISA (AEISA), pelos eleitos para os órgãos de gestão do ISA e da Universidade de Lisboa, e pelos elementos das Comissões de Curso.
+2 - A Assembleia de Escola é composta por todos os docentes e investigadores e por todos os trabalhadores não docentes e não investigadores e ainda pelos estudantes, representados pelos membros dos órgãos diretivos da Associação dos Estudantes do ISA (AEISA), pelos eleitos para os órgãos de gestão do [nome], e pelos elementos das Comissões de Curso.
 
 3 - Os restantes estudantes podem participar na Assembleia sem direito a voto.
 

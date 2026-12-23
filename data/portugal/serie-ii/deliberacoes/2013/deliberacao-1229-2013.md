@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -202,7 +204,7 @@ Coluna 4 - Exames terminais de cursos de ensino secundário estrangeiro que subs
 
 3 - Consoante a formação em falta para satisfação da componente de Física e ou de Química, da prova de ingresso de Física e Química. As classificações dos exames das referidas disciplinas de Physics e ou de Chemistry apenas são válidas para os fins previstos na presente Deliberação quando do diploma final do curso com que o estudante se candidata ao ensino superior português não conste classificação de exame final de disciplina homóloga.
 
-4 - Exclusivamente para os estudantes oriundos do Liceu Francês Charles Lepierre de Lisboa e do Liceu Francês Marius Latour do Porto, com base em declaração emitida pela Agência para o Ensino Francês no Estrangeiro (AEFE), organismo dependente dos Ministérios dos Negócios Estrangeiros e da Educação franceses, segundo a qual aos referidos estudantes, das classes "Premiére e Términale ES (Sciences Economiques et Sociales)", será ministrado um ensino complementar em Matemática que lhes permitirá atingir o nível do programa de "Mathématiques série S (Scientifique)", sendo a sua avaliação realizada com base nos conhecimentos exigidos no referido programa.
+4 - Exclusivamente para os estudantes oriundos do [nome], com base em declaração emitida pela Agência para o Ensino Francês no Estrangeiro (AEFE), organismo dependente dos Ministérios dos Negócios Estrangeiros e da Educação franceses, segundo a qual aos referidos estudantes, das classes "[nome] (Sciences Economiques et Sociales)", será ministrado um ensino complementar em Matemática que lhes permitirá atingir o nível do programa de "Mathématiques série S (Scientifique)", sendo a sua avaliação realizada com base nos conhecimentos exigidos no referido programa.
 
 5 - Os exames de acesso ao ensino superior espanhol, referidos nos anexos I e II da presente deliberação, que substituem as provas de ingresso exigidas para acesso no ensino superior português, referem-se às "Pruebas de Acceso a la Universidad (PAU)".
 

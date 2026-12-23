@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1480/2011
 
-Por ter saído com inexactidão o edital n.º 776/2011, publicado no Diário da República, 2.ª série, n.º 152, de 9 de Agosto de 2011, relativo ao concurso documental de recrutamento para a categoria de professor auxiliar, na área disciplinar de Finanças, rectifica-se que no 1.º parágrafo onde se lê «dois postos de trabalhos» deve ler-se «um posto de trabalho» e no n.º vii - Constituição do júri onde se lê «Doutora Maria do Céu Ribeiro Cortez, Professora Associada da Universidade do Minho.» deve ler-se «Doutora Maria do Céu Ribeiro Cortez, professora associada com agregação da Universidade do Minho.».
+Por ter saído com inexactidão o edital n.º 776/2011, publicado no Diário da República, 2.ª série, n.º 152, de 9 de Agosto de 2011, relativo ao concurso documental de recrutamento para a categoria de professor auxiliar, na área disciplinar de Finanças, rectifica-se que no 1.º parágrafo onde se lê «dois postos de trabalhos» deve ler-se «um posto de trabalho» e no n.º vii - Constituição do júri onde se lê «Doutora [nome], Professora Associada da Universidade do Minho.» deve ler-se «Doutora [nome], professora associada com agregação da Universidade do Minho.».
 
 15 de Setembro de 2011. - O Reitor, Luís Antero Reto.
 

@@ -38,7 +38,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -253,7 +255,7 @@ Os estudantes cuja matrícula haja caducado por força da aplicação do regime 
 
 a) Certidão descritiva das unidades curriculares realizadas no curso de origem ou documento comprovativo de matrícula e inscrição no ensino superior;
 
-b) Ficha ENES (Exames Nacionais do Ensino Secundário) ou certificado de conclusão do ensino secundário com classificações por disciplina e certificado da classificação obtida na(s) prova(s) de ingresso ou nas provas de substituição a que se refere o artigo 9.º do presente regulamento com menção da respetiva classificação.
+b) [nome] (Exames Nacionais do Ensino Secundário) ou certificado de conclusão do ensino secundário com classificações por disciplina e certificado da classificação obtida na(s) prova(s) de ingresso ou nas provas de substituição a que se refere o artigo 9.º do presente regulamento com menção da respetiva classificação.
 
 2 - Os requerentes de mudança de par instituição/curso que estejam matriculados e inscritos em curso da ESAG estão dispensados de apresentar os documentos referidos no número anterior.
 

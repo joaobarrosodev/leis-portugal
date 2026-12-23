@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Inspecções periódicas e reinspecções às instalações - por equipamento - 
 
 Inspecções extraordinárias a pedido dos interessados - por equipamento - 150 euros.
 
-Mais se torna público que foi estabelecido entre a Câmara Municipal de Constância e ISQ - Instituto de Soldadura e Qualidade, com sede na Avenida do Professor Cavaco Silva, 33, Tagus Parque, Leião, Oeiras, um contrato de prestação de serviços, com vista à execução, por parte do Instituto de Soldadura e Qualidade, das inspecções periódicas e especiais, previstas no artigo 7.º do [Decreto-Lei n.º 320/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2002-391196), de 28 de Dezembro, cujo teor consta do documento anexo ao presente edital, e do qual faz parte integrante.
+Mais se torna público que foi estabelecido entre a Câmara Municipal de [nome] - Instituto de Soldadura e Qualidade, com sede na Avenida do Professor Cavaco Silva, 33, Tagus Parque, Leião, Oeiras, um contrato de prestação de serviços, com vista à execução, por parte do Instituto de Soldadura e Qualidade, das inspecções periódicas e especiais, previstas no artigo 7.º do [Decreto-Lei n.º 320/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2002-391196), de 28 de Dezembro, cujo teor consta do documento anexo ao presente edital, e do qual faz parte integrante.
 
 A presente publicação tem como objectivo dar cumprimento ao disposto no n.º 4 do artigo 19.º do [Decreto-Lei n.º 320/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2002-391196), de 28 de Dezembro.
 
@@ -104,7 +106,7 @@ Para conhecimento se publica este e outros de igual teor, os quais irão ser afi
 
 Contrato de prestação de serviços
 
-Entre a Câmara Municipal de Constância, com sede na Estrada Nacional n.º 3, 2250-909 em Constância, representada por António Manuel dos Santos Mendes na sua qualidade de presidente da Câmara Municipal, adiante designada por Câmara e ISQ - Instituto de Soldadura e Qualidade, pessoa colectiva n.º 500140022, com sede na Avenida do Professor Cavaco Silva, 33, Tagus Parque, Leião, Oeiras, na qualidade, que lhe foi reconhecida pela Direcção-Geral de Energia, de Associação Inspectora de Elevadores, representado pelo engenheiro Eduardo João Goulão Ferreira, chefe da Divisão de Electricidade, adiante designado por ISQ, é celebrado o presente contrato de prestação de serviços, o qual será regido pelas disposições legais aplicáveis, designadamente o disposto no [Decreto-Lei n.º 320/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2002-391196), de 28 de Dezembro, e pelas cláusulas contratuais seguintes, que ambas as partes se obrigam a cumprir e a respeitar:
+Entre a Câmara Municipal de Constância, com sede na Estrada Nacional n.º 3, 2250-909 em Constância, representada por António Manuel dos Santos Mendes na sua qualidade de presidente da Câmara Municipal, adiante designada por Câmara e ISQ - Instituto de Soldadura e Qualidade, pessoa colectiva n.º 500140022, com sede na Avenida do Professor Cavaco Silva, 33, Tagus Parque, Leião, Oeiras, na qualidade, que lhe foi reconhecida pela Direcção-Geral de Energia, de Associação Inspectora de Elevadores, representado pelo engenheiro [nome], chefe da Divisão de Electricidade, adiante designado por ISQ, é celebrado o presente contrato de prestação de serviços, o qual será regido pelas disposições legais aplicáveis, designadamente o disposto no [Decreto-Lei n.º 320/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2002-391196), de 28 de Dezembro, e pelas cláusulas contratuais seguintes, que ambas as partes se obrigam a cumprir e a respeitar:
 
 Cláusula 1.ª
 
@@ -244,4 +246,4 @@ Resolução do contrato
 
 2 - No caso de resolução do presente contrato, bem como no termo do período de vigência contratual, o ISQ entregará à Câmara, dentro dos 60 dias seguintes, todos os processos, arquivos e demais documentação relativos às suas atribuições contratuais, cujo tempo legal de conservação e guarda ainda não tenha decorrido completamente.
 
-17 de Abril de 2003. - Pela Câmara Municipal de Constância, o Presidente, António Manuel dos Santos Mendes. - Pelo ISQ, Eduardo João Goulão Ferreira.
+17 de Abril de 2003. - Pela Câmara Municipal de Constância, o Presidente, António Manuel dos Santos Mendes. - Pelo ISQ, [nome].

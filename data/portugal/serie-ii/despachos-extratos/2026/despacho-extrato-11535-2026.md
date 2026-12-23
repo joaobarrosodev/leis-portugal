@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,69 +87,69 @@ validation:
 
 Por meu despacho de 25.08.2026 foram autorizadas as renovações dos contratos de trabalho em funções públicas a termo resolutivo certo com a categoria de Professores Adjuntos Convidados para a Escola Superior de Música, no período de 01.09.2026 a 31.08.2027, auferindo o vencimento correspondente ao escalão 1 índice 185 da tabela do pessoal do ensino superior politécnico dos seguintes docentes:
 
-Yan Mikirtumov, em regime de tempo parcial de 20 %;
+[nome], em regime de tempo parcial de 20 %;
 
-Roberto Erculiani, em regime de tempo parcial de 20 %;
+[nome], em regime de tempo parcial de 20 %;
 
-Rui Marcelino Moreira Martins, em regime de tempo parcial de 20 %;
+[nome], em regime de tempo parcial de 20 %;
 
-Vasco Fabião Mendonça, em regime de tempo parcial de 30 %;
+[nome], em regime de tempo parcial de 30 %;
 
-Pedro Ricardo Monteiro Ribeiro, em regime de tempo parcial de 30 %;
+[nome], em regime de tempo parcial de 30 %;
 
-Olavo Tenger da Costa Barros, em regime de tempo parcial de 30 %;
+[nome], em regime de tempo parcial de 30 %;
 
-Maria de Los Angeles Castro Balbi, em regime de tempo parcial de 40 %;
+[nome], em regime de tempo parcial de 40 %;
 
-Maxine Marie Jeannine Aulio, em regime de tempo parcial de 40 %;
+[nome], em regime de tempo parcial de 40 %;
 
-Rui Miguel do Sul Gomes, em regime de tempo parcial de 50 %;
+[nome], em regime de tempo parcial de 50 %;
 
-Ricardo Manuel Santos Ramos, em regime de tempo parcial de 50 %;
+[nome], em regime de tempo parcial de 50 %;
 
-Varoujan Bartiikian, em regime de tempo parcial de 50 %;
+[nome], em regime de tempo parcial de 50 %;
 
-Pedro Miguel Gomes Carneiro, em regime de tempo parcial de 50 %;
+[nome], em regime de tempo parcial de 50 %;
 
-Pedro Lopes e Castro, em regime de tempo parcial de 50 %;
+[nome], em regime de tempo parcial de 50 %;
 
-Pedro Armando Saglimbeni Munoz, em regime de tempo parcial de 50 %;
+[nome], em regime de tempo parcial de 50 %;
 
-Joana Ferreira dos Santos David, em regime de tempo parcial de 50 %;
+[nome], em regime de tempo parcial de 50 %;
 
-João Paulo Fernandes de Mendonça Esteves, em regime de tempo parcial de 50 %;
+[nome], em regime de tempo parcial de 50 %;
 
-José Eduardo Poças Gomes, em regime de tempo parcial de 50 %;
+[nome], em regime de tempo parcial de 50 %;
 
-Marco André Alves Fernandes, em regime de tempo parcial de 50 %;
+[nome], em regime de tempo parcial de 50 %;
 
-Nuno António Simões Inácio, em regime de tempo parcial de 50 %;
+[nome], em regime de tempo parcial de 50 %;
 
-Paulo Jorge Gonçalves Guerreiro, em regime de tempo parcial de 50 %;
+[nome], em regime de tempo parcial de 50 %;
 
-Ricardo Luís Costa Martins, em regime de tempo parcial de 55 %;
+[nome], em regime de tempo parcial de 55 %;
 
-Rodrigo Marques Pires de Lima, em regime de tempo parcial de 60 %;
+[nome], em regime de tempo parcial de 60 %;
 
-Pedro Miguel Pires de Oliveira Neves, em regime de tempo parcial de 60 %;
+[nome], em regime de tempo parcial de 60 %;
 
-Stephen John Mason, em regime de tempo parcial de 60 %;
+[nome], em regime de tempo parcial de 60 %;
 
-João Pedro Vasconcelos Duarte, em regime de tempo parcial de 60 %;
+[nome], em regime de tempo parcial de 60 %;
 
-Manuel Luís Conducto Rêgo, em regime de tempo parcial de 60 %;
+[nome], em regime de tempo parcial de 60 %;
 
-Mário Manuel Barrela da Silva Delgado, em regime de tempo parcial de 60 %;
+[nome], em regime de tempo parcial de 60 %;
 
-Samvel Barsegian, em regime de tempo parcial de 60 %;
+[nome], em regime de tempo parcial de 60 %;
 
-Manon Dina da Cruz de Oliveira Marques, em regime de tempo integral;
+[nome], em regime de tempo integral;
 
-Siphiwe Nandi Onika Mckenzie, em regime de tempo integral, com dedicação exclusiva;
+[nome], em regime de tempo integral, com dedicação exclusiva;
 
-Maria Inês Ferreira Pires de Andrade, em regime de tempo integral, com dedicação exclusiva;
+[nome], em regime de tempo integral, com dedicação exclusiva;
 
-Óscar Marcelino da Graça, em regime de tempo integral, com dedicação exclusiva.
+[nome], em regime de tempo integral, com dedicação exclusiva.
 
 09.09.2026. - O Reitor da Universidade Politécnica de Lisboa, Prof. Doutor António José da Cruz Belo.
 

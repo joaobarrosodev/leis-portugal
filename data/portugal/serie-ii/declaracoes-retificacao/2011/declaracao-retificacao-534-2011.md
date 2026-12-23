@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 534/2011
 
-Para os devidos efeitos se faz público que, no âmbito das competências detidas em matéria de gestão de pessoal [alínea a) do n.º 2 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886)], através de despacho de 23 de Fevereiro de 2011, rectifiquei o meu despacho de 31 de Dezembro de 2010 publicado através do aviso n.º 2203/2011, no Diário da República, 2.ª série, n.º 14, de 20 de Janeiro de 2011, relativo à prorrogação excepcional da mobilidade interna dos trabalhadores Avelino Gonçalves, Maria Manuela Cunha Nogueira, Ondina Gonçalves Carvalho Silva, Albano Oliveira Nogueira e Luís Mário Oliveira Antunes, pelo que onde se lê «Nos termos da alínea d) do artigo 24.º da lei do orçamento, os trabalhadores auferem a remuneração correspondente à categoria de origem» dever-se-á ler «Os trabalhadores auferem a remuneração correspondente à 1.ª posição remuneratória, nível 8 da tabela remuneratória única, actualmente no valor pecuniário de (euro) 837,60, salvo o trabalhador Avelino Gonçalves, que aufere pela 2.ª posição remuneratória, nível 9 da tabela remuneratória única, actualmente no valor pecuniário de (euro) 892,53».
+Para os devidos efeitos se faz público que, no âmbito das competências detidas em matéria de gestão de pessoal [alínea a) do n.º 2 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886)], através de despacho de 23 de Fevereiro de 2011, rectifiquei o meu despacho de 31 de Dezembro de 2010 publicado através do aviso n.º 2203/2011, no Diário da República, 2.ª série, n.º 14, de 20 de Janeiro de 2011, relativo à prorrogação excepcional da mobilidade interna dos trabalhadores [nome], [nome], [nome], [nome], pelo que onde se lê «Nos termos da alínea d) do artigo 24.º da lei do orçamento, os trabalhadores auferem a remuneração correspondente à categoria de origem» dever-se-á ler «Os trabalhadores auferem a remuneração correspondente à 1.ª posição remuneratória, nível 8 da tabela remuneratória única, actualmente no valor pecuniário de (euro) 837,60, salvo o trabalhador [nome], que aufere pela 2.ª posição remuneratória, nível 9 da tabela remuneratória única, actualmente no valor pecuniário de (euro) 892,53».
 
 24 de Fevereiro de 2011. - O Presidente, José Ribeiro.
 

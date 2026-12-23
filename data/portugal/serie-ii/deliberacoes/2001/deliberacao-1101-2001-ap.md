@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,20 +90,20 @@ validation:
 
 Deliberação n.º 1101/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Gonçalo de 11 de Abril de 2001, são nomeados directores dos serviços hospitalares abaixo mencionados, de acordo com o disposto no n.º 2 do artigo 37.º do [Decreto-Lei n.º 310/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-1982-397295), de 3 de Agosto, e no n.º 9 do artigo 29.º do mesmo decreto-lei:
 
-Anestesiologia - Dr.ª Zélia Maria Mendes Vaz.
+Anestesiologia - Dr.ª [nome].
 
-Cirurgia geral - Dr. Pedro Leonel Marques Dias da Cunha.
+Cirurgia geral - Dr. [nome].
 
-Imuno-hemoterapia - Dr.ª Teresa Maria Leal Campos Ferreira.
+Imuno-hemoterapia - Dr.ª [nome].
 
-Medicina interna - Dr.ª Ana Maria Mogo Marques Batista.
+Medicina interna - Dr.ª [nome].
 
-Obstetrícia/ginecologia - Dr. Fernando Domingues Santos.
+Obstetrícia/ginecologia - Dr. [nome].
 
-Ortopedia - Dr. José Viriato Mesquita Araújo Guedes.
+Ortopedia - Dr. [nome].
 
-Patologia clínica - Dr.ª Maria Angelina Lameirão Santos.
+Patologia clínica - Dr.ª [nome].
 
-Pediatria - Dr. Manuel Fernando Silva Freitas Tavares.
+Pediatria - Dr. [nome].
 
 9 de Maio de 2001. - O Administrador-Delegado, Vítor Manuel da Silva Macedo.

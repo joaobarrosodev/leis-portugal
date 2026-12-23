@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,18 +86,18 @@ validation:
 
 Por deliberação do conselho de administração do Hospital de Santa Marta, E. P. E., de 27 de Setembro de 2006, foram autorizadas as prorrogações do regime de horário acrescido (quarenta e duas horas semanais), aos enfermeiros-chefes do quadro deste Hospital abaixo indicados, a partir das datas mencionadas, até 31 de Dezembro de 2006:
 
-Mercedes Bilbao de Carvalho - 1 de Outubro de 2006.
+[nome] - 1 de Outubro de 2006.
 
-Susana Maria Vieira Ramos - 2 de Outubro de 2006.
+[nome] - 2 de Outubro de 2006.
 
-Paula Maria Pereira Santos - 6 de Outubro de 2006.
+[nome] - 6 de Outubro de 2006.
 
-Edite Jesus Pedro Nobre Diniz - 8 de Outubro de 2006.
+[nome] - 8 de Outubro de 2006.
 
-Isidro Francisco Lutas Faustino - 8 de Outubro de 2006.
+[nome] - 8 de Outubro de 2006.
 
-Maria Isabel Coelho Jorge - 8 de Outubro de 2006.
+[nome] - 8 de Outubro de 2006.
 
-Marília Fátima Santos Feteira - 12 de Outubro de 2006.
+[nome] - 12 de Outubro de 2006.
 
 9 de Novembro de 2006. - A Administradora, Laura Silveira.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -228,7 +230,7 @@ f) Rua do Passal;
 
 g) Rua do Rosário;
 
-h) Estrada Regional n.º 1-1ª;
+h) Estrada [morada]-1ª;
 
 i) Rua do Estrela;
 
@@ -256,9 +258,9 @@ b) Rua das Rosas sobre a Travessa da Rua das Rosas;
 
 c) Rua dos Apóstolos sobre o arruamento do bairro a poente da mesma;
 
-d) Rua do Vencimento sobre as Ruas Antero de Quental e Lucindo Machado;
+d) Rua do Vencimento sobre as Ruas Antero de Quental e [nome];
 
-e) Rua Antero de Quental sobre as Ruas Ângelo Pacheco Alfinete, Faustino Teixeira de Lima, dos Apóstolos e sobre um arruamento que dá para um loteamento a norte daquela rua;
+e) Rua Antero de Quental sobre as Ruas Ângelo Pacheco Alfinete, [nome], dos Apóstolos e sobre um arruamento que dá para um loteamento a norte daquela rua;
 
 f) Rua Faustino Teixeira Lima sobre a Rua Maria Germana R. Pereira;
 
@@ -268,13 +270,13 @@ h) Rua Dr. Lucindo Machado sobre a Rua Ezequiel Moreira da Silva;
 
 i) Rua Dr. José Gamboa sobre a Rua Dr. Edmundo Machado Oliveira;
 
-j) Rua Manuel Joaquim Costa Leite sobre as Ruas Cidade de Laval, Dr. Manuel Barbosa e Dr. José Gamboa;
+j) Rua Manuel Joaquim Costa Leite sobre as Ruas Cidade de Laval, Dr. [nome]. [nome];
 
 k) Rua Cidade de Laval sobre a Rua Dr. José Gamboa;
 
-l) Rua da Alameda 29 de Junho sobre as Ruas Manuel Joaquim Costa Leite e Rua Cidade de Laval;
+l) Rua [morada] de Junho sobre as Ruas [nome];
 
-m) Rua Ezequiel Moreira da Silva sobre as Ruas Dr. José Gamboa, Edmundo Machado de Oliveira, Cidade de Laval e Rua Manuel Joaquim Costa Leite;
+m) Rua Ezequiel Moreira da Silva sobre as Ruas Dr. José Gamboa, [nome], Cidade de [nome];
 
 n) Rua do Berquó sobre a Travessa da Rua do Berquó;
 
@@ -312,7 +314,7 @@ dd) Rua João d'Horta sobre a Rua Madre Margarida do Apocalipse, Fundadores da V
 
 ee) Rua Prior Evaristo Carreiro Gouveia sobre a Rua João d'Horta;
 
-ff) Largo Gaspar Frutuoso sobre Ruas da Matriz e Prior Evaristo Carreiro Gouveia;
+ff) Largo Gaspar Frutuoso sobre Ruas da Matriz e [nome];
 
 gg) Rua Medeiros Correia sobre a Rua Prior Evaristo Carreiro Gouveia;
 
@@ -340,7 +342,7 @@ Sentido proibido.
 
 a) Travessa da Rua Trás-os-Mosteiros;
 
-b) Rua de EI-Rei D. Carlos;
+b) Rua de EI-Rei [nome];
 
 c) Rua do Passal;
 
@@ -382,7 +384,7 @@ g) Rua Medeiros Correia;
 
 h) Travessa Nossa Senhora das Dores;
 
-i) Rua Nova, entre a Rua Cónego Cristiano Jesus Borges e as Instalações Industriais do Sr. Alfredo Vieira;
+i) Rua Nova, entre a Rua Cónego Cristiano Jesus Borges e as Instalações Industriais do Sr. [nome];
 
 j) 1.ª Travessa do Conde Jácome Correia;
 
@@ -462,7 +464,7 @@ l) Rua Dr. Oliveira San-Bento, entre a entrada para o Hiper Modelo e a Rua do Es
 
 5 - Na Rua dos Apóstolos, o trânsito far-se-á com entrada pelo lado sul e saída para nascente.
 
-6 - Nos Largos das Freiras e Conselheiro Hintze Ribeiro só se pode circular pela direita do mesmo.
+6 - Nos Largos das Freiras e Conselheiro [nome] só se pode circular pela direita do mesmo.
 
 7 - No cruzamento formado pela Rua de São Francisco, Rua de São Sebastião, Rua Nossa Senhora da Conceição e Rua Infante D. Henrique o trânsito é regulado por sinalização luminosa.
 
@@ -488,7 +490,7 @@ h) Rua do Barracão Velho;
 
 i) 1.ª e 2.ª Travessa da Canada do Rato;
 
-j) Rua Nova, até às instalações industriais do Sr. Alfredo Vieira;
+j) Rua Nova, até às instalações industriais do Sr. [nome];
 
 k) Bairro de Santa Luzia junto à Casa Leo;
 
@@ -498,9 +500,9 @@ m) Canada da Mariana.
 
 ###### Artigo 15.º — Outras restrições à circulação
 
-1 - É proibida a circulação de veículos pesados, excepto para cargas e descargas e na Estrada Regional n.º 3-1.ª
+1 - É proibida a circulação de veículos pesados, excepto para cargas e descargas e na Estrada [morada]-1.ª
 
-2 - É proibida a circulação de tractores e máquinas agrícolas e de motocultivadores nas Ruas de São Francisco, Nossa Senhora da Conceição, D. Carlos I e Largo 5 de Outubro.
+2 - É proibida a circulação de tractores e máquinas agrícolas e de motocultivadores nas Ruas de São Francisco, Nossa Senhora da Conceição, [nome] I e Largo 5 de Outubro.
 
 3 - É proibido o trânsito de gado.
 
@@ -522,9 +524,9 @@ a) Parque da Rua Dr. Oliveira San-Bento;
 
 b) Parque da Rua do Estrela, com entrada de viaturas feita pela Rua da Feira (antigo Mercado do Gado);
 
-c) Parque da Rua do Ouvidor, junto ao estabelecimento da PSP, com entrada pelas Ruas do Ouvidor e Vigário Matias;
+c) Parque da Rua do Ouvidor, junto ao estabelecimento da PSP, com entrada pelas Ruas do [nome];
 
-d) Parque da Rua do Passal, com entrada pelas Ruas do Passal e Frei Agostinho Mont'Alverne.
+d) Parque da Rua do Passal, com entrada pelas Ruas do [nome].
 
 ###### Artigo 18.º — Aprendizagem de condução de motociclos e velocípedes
 
@@ -540,7 +542,7 @@ a) Rua 24 de Agosto;
 
 b) Rua Dr. Dinis Moreira da Mota;
 
-c) Rua 1.º Barão da Fonte Bela;
+c) Rua 1.º [nome];
 
 d) Rua Padre José Manuel Pereira;
 
@@ -552,17 +554,17 @@ g) Caminho do Cascalho;
 
 h) Caminho da Cancela;
 
-i) Estrada Regional n.º 3-1.ª;
+i) Estrada [morada]-1.ª;
 
 j) Avenida da Paz, com excepção do cruzamento com o Largo do Trabalhador;
 
-k) Rua da Saudade, com excepção do cruzamento com a Rua 1.º Barão da Fonte Bela e Rua das Giestas;
+k) Rua da Saudade, com excepção do cruzamento com a Rua 1.º [nome];
 
-l) Rua das Giestas, com excepção do entroncamento com a Estrada Regional n.º 3-1.ª;
+l) Rua das Giestas, com excepção do entroncamento com a Estrada [morada]-1.ª;
 
 m) Caminho do Arco, com excepção do cruzamento com a Rua da Lomba e Caminho do Areeiro e da Furna;
 
-n) Rua Maria do Céu, com excepção do cruzamento com a Canada do Diogo de Baixo e Rua do Cemitério (Calhetas) e do entroncamento com a Rua 24 de Agosto.
+n) Rua Maria do Céu, com excepção do cruzamento com a [nome] (Calhetas) e do entroncamento com a Rua 24 de Agosto.
 
 2 - As seguintes ruas têm prioridade sobre as ruas aqui indicadas:
 
@@ -608,7 +610,7 @@ a) Rua Dr. Dinis Moreira da Mota, em todo o sentido norte/sul e no sentido sul/n
 
 b) Na Rua 24 de Agosto, em todo o sentido norte/sul e no sentido sul/norte, entre os números de polícia 18 A a 36 e 42 a 52;
 
-c) Rua 1.º Barão de Fonte Bela, em todo o sentido nascente/poente e no sentido poente/nascente, até ao número de polícia 12, do 56 ao 70 e da Rua do Foral até ao final da artéria;
+c) Rua 1.º [nome], em todo o sentido nascente/poente e no sentido poente/nascente, até ao número de polícia 12, do 56 ao 70 e da Rua do Foral até ao final da artéria;
 
 d) Avenida da Paz, no sentido poente/nascente desde o número de polícia 31 até ao n.º 3;
 
@@ -738,7 +740,7 @@ a) Rua dos Serafins, entre os números 24 e 66 de polícia;
 
 b) Rua da Inocência.
 
-6 - No parque de estacionamento anexo à Pérola do Norte ficam reservados os primeiros três lugares, sendo dois destinados à farmácia e o outro aos restantes estabelecimentos existentes nas proximidades.
+6 - No parque de estacionamento anexo à [nome] ficam reservados os primeiros três lugares, sendo dois destinados à farmácia e o outro aos restantes estabelecimentos existentes nas proximidades.
 
 ### CAPÍTULO V — Freguesia de Santa Bárbara
 
@@ -748,7 +750,7 @@ Na Rua Cipriano Lima e Foral D. Helena é proibido circular a velocidade superio
 
 ###### Artigo 25.º — Prioridade
 
-1- A Estrada Regional n.º 3-1.ª tem prioridade sobre a Rua de Santa Bárbara e a Mediana.
+1- A Estrada [morada]-1.ª tem prioridade sobre a Rua de Santa Bárbara e a Mediana.
 
 2 - Sem prejuízo do disposto no número anterior, as ruas seguintes têm prioridade sobre as que com elas cruzam e convergem:
 
@@ -916,7 +918,7 @@ m) Rua Mourato, com excepção de transportes colectivos de passageiros;
 
 n) Rua do Saco;
 
-o) Canada Jacinto Vendeiro.
+o) [nome].
 
 ###### Artigo 34.º — Restrições de estacionamento
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,32 +90,32 @@ Ratificados os contratos de trabalho a termo certo, celebrados pelo período de 
 
 Centro de Saúde do Bonfim:
 
-Gisela Alexandra Leitão Cerqueira - início em 1 de Março de 2004.
+[nome] - início em 1 de Março de 2004.
 
-Rui Manuel Pinto Fernandes - início em 23 de Fevereiro de 2004.
+[nome] - início em 23 de Fevereiro de 2004.
 
 Centro de Saúde de Carvalhosa e Foz do Douro:
 
-Marinalva Cruz Gonzaga Santos - início em 1 de Março de 2004.
+[nome] - início em 1 de Março de 2004.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Helena Costa Moreira - início em 16 de Fevereiro de 2004.
+[nome] - início em 16 de Fevereiro de 2004.
 
 Centro de Saúde de Marco de Canavezes:
 
-Leda Maria Ferreira Domingues - início em 16 de Fevereiro de 2004.
+[nome] - início em 16 de Fevereiro de 2004.
 
 Centro de Saúde de Penafiel e Termas de São Vicente:
 
-Isabel Maria Pereira Fernandes - início em 1 de Março de 2004.
+[nome] - início em 1 de Março de 2004.
 
-Lisa Vânia Vaz Escobar - início em 16 de Fevereiro de 2004.
+Lisa [nome] - início em 16 de Fevereiro de 2004.
 
-Vera Lúcia Oliveira Rodrigues - início em 16 de Fevereiro de 2004.
+[nome] - início em 16 de Fevereiro de 2004.
 
 Centro de Saúde da Trofa:
 
-Artur Filipe Azevedo Sá - início em 16 de Fevereiro de 2004.
+[nome] - início em 16 de Fevereiro de 2004.
 
 9 de Junho de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

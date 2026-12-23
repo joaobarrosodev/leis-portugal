@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,7 +184,7 @@ e) no caso de família monoparental, sem o exercício das responsabilidades pare
 
 ###### Artigo 8.º — Instrução do Processo
 
-A candidatura à atribuição do apoio previsto no artigo 4.º deve ser instruída com os seguintes documentos, a entregar na Unidade de Desenvolvimento Social da Câmara Municipal das Caldas da Rainha ou on-line para o e-mail accao.social@mcr.pt:
+A candidatura à atribuição do apoio previsto no artigo 4.º deve ser instruída com os seguintes documentos, a entregar na Unidade de Desenvolvimento Social da Câmara Municipal das Caldas da Rainha ou on-line para o e-mail [número]:
 
 a) [...]
 

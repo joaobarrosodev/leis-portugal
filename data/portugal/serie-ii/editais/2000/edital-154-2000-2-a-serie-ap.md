@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ Nestes termos, devem os interessados dirigir, por escrito, a esta Câmara Munici
 
 E para constar se publica o presente edital, que vai ser afixado nos lugares do estilo.
 
-E eu, Lucinda Maria Silva Simões, chefe da Divisão Administrativa e Financeira, o subscrevi.
+E eu, [nome], chefe da Divisão Administrativa e Financeira, o subscrevi.
 
 27 de Março de 2000. - O Presidente da Câmara, Luís Manuel da Silva Azevedo.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -248,9 +250,9 @@ As omissões e dúvidas na interpretação do presente regulamento serão decidi
 
 5 - Os dados pessoais são conservados pela Freguesia de Marvila pelo período necessário ao tratamento, de acordo com a respetiva finalidade. O prazo de conservação de dados pessoais é o que estiver fixado por norma legal ou regulamentar ou, na falta desta, o que se revele necessário para a prossecução da finalidade que motivou a sua recolha e tratamento.
 
-6 - Nos termos da legislação aplicável, é garantido, a todo o tempo, aos titulares dos dados pessoais o direito de acesso, retificação, atualização e apagamento dos seus dados pessoais, podendo ainda opor-se ao tratamento dos mesmos mediante pedido escrito dirigido à Freguesia de Marvila para a morada sita na Av. Paulo VI, n.º 60, 1950-230 Lisboa ou para o endereço de correio eletrónico: epd@jf-marvila.pt.
+6 - Nos termos da legislação aplicável, é garantido, a todo o tempo, aos titulares dos dados pessoais o direito de acesso, retificação, atualização e apagamento dos seus dados pessoais, podendo ainda opor-se ao tratamento dos mesmos mediante pedido escrito dirigido à Freguesia de Marvila para a morada sita na Av. [morada], [morada] Lisboa ou para o endereço de correio eletrónico: epd@jf-marvila.pt.
 
-7 - Sem prejuízo de envio de notificação direta à Freguesia de Marvila, através dos contactos aqui disponíveis, o titular dos dados pessoais poderá reclamar diretamente junto da Comissão Nacional de Proteção de Dados (CNPD), Av. Dom Carlos I, 134 - 1 º, 1200-651 Lisboa, Telefone 21 392 84 00, correio-electrónico: geral@cnpd.pt acessível em linha em https://www.cnpd.pt.
+7 - Sem prejuízo de envio de notificação direta à Freguesia de Marvila, através dos contactos aqui disponíveis, o titular dos dados pessoais poderá reclamar diretamente junto da Comissão Nacional de Proteção de Dados (CNPD), Av. [morada] - 1 º, [morada] Lisboa, Telefone 21 [número], correio-electrónico: geral@cnpd.pt acessível em linha em https://www.cnpd.pt.
 
 8 - Para garantir a proteção dos dados pessoais tratados, a Freguesia de Marvila implementa regras rigorosas e internacionalmente reconhecidas, que se aplicam a todos os que legalmente manuseiam dados pessoais, adotando-se medidas de segurança, de caráter técnico e organizativo, por forma a proteger os dados pessoais que são disponibilizados, como a confidencialidade, integridade e a autenticidade dos dados tratados.
 

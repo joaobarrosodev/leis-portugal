@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,35 +90,35 @@ Onde se lê:
 
 «Vogais:
 
-Doutor Jaime Maria Monteiro de Carvalho e Silva, Professor Associado Jubilado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutor [nome], Professor Associado Jubilado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutora María Consuelo Cañadas Santiago, Professora Catedrática da Faculdade de Ciências da Educação da Universidade de Granada;
+Doutora [nome], Professora Catedrática da Faculdade de Ciências da Educação da Universidade de Granada;
 
-Doutora Hélia Margarida Aparício Pintão de Oliveira, Professora Associada do Instituto de Educação da Universidade de Lisboa;
+Doutora [nome], Professora Associada do Instituto de Educação da Universidade de Lisboa;
 
-Doutora Susana Paula Graça Carreira, Professora Associada da Faculdade de Ciências e Tecnologia da Universidade do Algarve;
+Doutora [nome], Professora Associada da Faculdade de Ciências e Tecnologia da Universidade do Algarve;
 
-Doutor Reinhard Kahle, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
 
-Doutor Filipe José Gonçalves Pereira Marques, Professor Associado com Agregação da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
+Doutor [nome], Professor Associado com Agregação da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
 
-Doutora Ana Cristina Malheiro Casimiro, Professora Associada da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.»
+Doutora [nome], Professora Associada da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.»
 
 deve ler-se:
 
 «Vogais:
 
-Doutor Jaime Maria Monteiro de Carvalho e Silva, Professor Associado Jubilado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutor [nome], Professor Associado Jubilado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutora María Consuelo Cañadas Santiago, Professora Catedrática da Faculdade de Ciências da Educação da Universidade de Granada;
+Doutora [nome], Professora Catedrática da Faculdade de Ciências da Educação da Universidade de Granada;
 
-Doutora Hélia Margarida Aparício Pintão de Oliveira, Professora Associada do Instituto de Educação da Universidade de Lisboa;
+Doutora [nome], Professora Associada do Instituto de Educação da Universidade de Lisboa;
 
-Doutora Susana Paula Graça Carreira, Professora Associada da Faculdade de Ciências e Tecnologia da Universidade do Algarve;
+Doutora [nome], Professora Associada da Faculdade de Ciências e Tecnologia da Universidade do Algarve;
 
-Doutor Filipe José Gonçalves Pereira Marques, Professor Associado com Agregação da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
+Doutor [nome], Professor Associado com Agregação da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
 
-Doutora Ana Cristina Malheiro Casimiro, Professora Associada da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.»
+Doutora [nome], Professora Associada da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.»
 
 17 de junho de 2026. - O Diretor, Prof. Doutor José Alferes.
 

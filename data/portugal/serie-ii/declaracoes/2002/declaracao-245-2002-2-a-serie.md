@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 245/2002 (2.ª série)
 
-Declaração n.º 245/2002 (2.ª série). - Para os devidos efeitos se declara que Isabel Pereira dos Santos e Maria João Lopes de Almeida Silva Antunes, únicas candidatas admitidas no concurso interno de ingresso para o preenchimento de três lugares na categoria de técnico profissional de 2.ª classe da carreira técnico-profissional de biblioteca e documentação, do quadro de pessoal da Biblioteca Nacional, a que se refere o aviso publicado no Diário da República, 2.ª série, n.º 54, de 5 de Março de 2002, não compareceram à prova de conhecimentos, pelo que ficaram excluídas, considerando-se, desta forma, deserto o referido concurso.
+Declaração n.º 245/2002 (2.ª série). - Para os devidos efeitos se declara que [nome], únicas candidatas admitidas no concurso interno de ingresso para o preenchimento de três lugares na categoria de técnico profissional de 2.ª classe da carreira técnico-profissional de biblioteca e documentação, do quadro de pessoal da Biblioteca Nacional, a que se refere o aviso publicado no Diário da República, 2.ª série, n.º 54, de 5 de Março de 2002, não compareceram à prova de conhecimentos, pelo que ficaram excluídas, considerando-se, desta forma, deserto o referido concurso.
 
 15 de Julho de 2002. - Pelo Director de Serviços de Administração Geral, Abel Carlos R. Santos Martins.

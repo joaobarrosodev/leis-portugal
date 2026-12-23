@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 57/2002 (2.ª série)
 
-Declaração n.º 57/2002 (2.ª série). - Para os devidos efeitos se declara que Maria da Graça Correia Martins Nunes Tomé e Abílio Ângelo Rodrigues da Cruz, candidatos classificados em 2.º e 4.º lugares, respectivamente, no concurso interno de acesso geral para o preenchimento de oito lugares na categoria de assistente administrativo principal da carreira de assistente administrativo do quadro de pessoal da Biblioteca Nacional, a que se refere o aviso publicado no Diário da República, 2.ª série, n.º 131, de 6 de Junho de 2001, foram retirados da lista de classificação final por terem recusado a aceitação dos lugares a que tinham direito de acordo com a sua ordenação.
+Declaração n.º 57/2002 (2.ª série). - Para os devidos efeitos se declara que [nome], candidatos classificados em 2.º e 4.º lugares, respectivamente, no concurso interno de acesso geral para o preenchimento de oito lugares na categoria de assistente administrativo principal da carreira de assistente administrativo do quadro de pessoal da Biblioteca Nacional, a que se refere o aviso publicado no Diário da República, 2.ª série, n.º 131, de 6 de Junho de 2001, foram retirados da lista de classificação final por terem recusado a aceitação dos lugares a que tinham direito de acordo com a sua ordenação.
 
 5 de Fevereiro de 2002. - O Director de Serviços de Administração Geral, Abel Carlos R. Santos Martins.

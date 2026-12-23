@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2353/2009
 
-Por eleição do Conselho Geral Transitório, no dia 2 de Junho de 2009, tomou posse como directora Mónica Alberta Félix de Sousa Sanfins, de acordo com o [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril.
+Por eleição do Conselho Geral Transitório, no dia 2 de Junho de 2009, tomou posse como directora [nome], de acordo com o [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril.
 
 3 de Julho 2009. - A Presidente do Conselho Geral Transitório, Maria Armanda Faria Gomes.
 

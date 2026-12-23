@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1723/2001 - AP. - Por deliberação de 26 de Julho de 2001 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Magda Gonçalves Tavares, Maria João Baptista Colaço, Paulo Jorge Serrano Anastácio e Pedro Miguel Fonseca - nomeados provisoriamente, em resultado de concurso, técnicos de radioterapia de 2.ª classe da carreira do pessoal técnico de diagnóstico e terapêutica do quadro deste Centro, com efeitos reportados a 27 de Julho de 2001.
+[nome], [nome], [nome] - nomeados provisoriamente, em resultado de concurso, técnicos de radioterapia de 2.ª classe da carreira do pessoal técnico de diagnóstico e terapêutica do quadro deste Centro, com efeitos reportados a 27 de Julho de 2001.
 
 21 de Agosto de 2001. - O Administrador-Delegado, Jorge Varanda.

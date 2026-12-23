@@ -4,7 +4,7 @@ id: pt:dre:1583710:por
 title: Declaração de Rectificação n.º 1454/2011
 short_title: null
 summary: Rectifica o aviso (extracto) n.º 13489/2011, publicado no Diário da República, 2.ª série, n.º 124, de 30 de Junho
-  de 2011, relativamente a Maria Cristina Colaço de Lemos Ferreira
+  de 2011, relativamente a [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1454/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 124, de 30 de Junho de 2011, o aviso (extracto) n.º 13489/2011, rectifica-se que onde se lê: «Maria Cristina Colaço de Lemos Ferreira [...] escrivã-adjunta [...] cessa destacamento» deve ler-se «Maria Cristina Colaço de Lemos Ferreira [...] escrivã-adjunta [...] mantém mobilidade interna».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 124, de 30 de Junho de 2011, o aviso (extracto) n.º 13489/2011, rectifica-se que onde se lê: «[nome] [...] escrivã-adjunta [...] cessa destacamento» deve ler-se «[nome] [...] escrivã-adjunta [...] mantém mobilidade interna».
 
 15 de Setembro de 2011. - A Directora de Serviços, Helena de Almeida.
 

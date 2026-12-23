@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2753173:por
 title: Declaração n.º 382/2009
 short_title: null
-summary: Pune com a pena disciplinar de separação de serviço o soldado n.º 2050340, Gonçalo Nuno Nobre de Andrade, da Unidade
-  de Intervenção
+summary: Pune com a pena disciplinar de separação de serviço o soldado n.º [número], [nome], da Unidade de Intervenção
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,10 +88,10 @@ validation:
 
 # Declaração n.º 382/2009
 
-Por despacho de Sua Excelência o Secretario de Estado da Administração Interna, de 14 de Setembro de 2009, foi punido com a pena disciplinar de Separação de Serviço, por violação do Dever de Obediência, previsto na alínea a) do n.º 2, do artigo 9.º, do Dever de Correcção, previsto na alínea j), do n.º 2, do artigo 14.º, do Dever de Disponibilidade, previsto na alínea a), do n.º 2, do artigo 15.º, e do Dever de Aprumo, previsto na alínea h), do n.º 2, do artigo 17.º, todos do Regulamento de Disciplina da Guarda, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o Soldado n.º 2050340 - Gonçalo Nuno Nobre de Andrade, da Unidade de Intervenção da Guarda Nacional Republicana.
+Por despacho de Sua Excelência o Secretario de Estado da Administração Interna, de 14 de Setembro de 2009, foi punido com a pena disciplinar de Separação de Serviço, por violação do Dever de Obediência, previsto na alínea a) do n.º 2, do artigo 9.º, do Dever de Correcção, previsto na alínea j), do n.º 2, do artigo 14.º, do Dever de Disponibilidade, previsto na alínea a), do n.º 2, do artigo 15.º, e do Dever de Aprumo, previsto na alínea h), do n.º 2, do artigo 17.º, todos do Regulamento de Disciplina da Guarda, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o Soldado n.º [número] - [nome], da Unidade de Intervenção da Guarda Nacional Republicana.
 
 (Esta Declaração é feita nos termos do n.º 2 do art.º 36 do referido Regulamento).
 
-25 de Setembro de 2009. - O Director de Justiça e Disciplina, Libertário Poeiras Fróis, TEN COR INF.
+25 de Setembro de 2009. - O Director de Justiça e Disciplina, [nome], TEN COR INF.
 
 202478717

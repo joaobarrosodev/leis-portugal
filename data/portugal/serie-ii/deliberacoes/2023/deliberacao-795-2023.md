@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:220059142:por
 title: Deliberação n.º 795/2023
 short_title: null
-summary: Recondução da diretora do Agrupamento de Escolas Gil Eanes, Lagos
+summary: Recondução da diretora do Agrupamento de Escolas [nome], Lagos
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ validation:
 
 # Deliberação n.º 795/2023
 
-Nos termos do artigo 25.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, na redação dada pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, torna-se público que em reunião do Conselho Geral do Agrupamento de Escolas Gil Eanes realizada a 10 de maio de 2023, foi deliberada a recondução da Diretora do Agrupamento de Escolas Gil Eanes, professora do grupo de recrutamento 540, Maria Paula Dias da Silva Couto, para um novo mandato (quadriénio 2023/2027) com início em 17 de julho de 2023.
+Nos termos do artigo 25.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, na redação dada pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, torna-se público que em reunião do Conselho Geral do Agrupamento de Escolas [nome] realizada a 10 de maio de 2023, foi deliberada a recondução da Diretora do Agrupamento de Escolas [nome], professora do grupo de recrutamento 540, [nome], para um novo mandato (quadriénio 2023/2027) com início em 17 de julho de 2023.
 
-17 de julho de 2023. - O Presidente do Conselho Geral do Agrupamento de Escolas Gil Eanes, Rui Manuel Ribeiro Duarte.
+17 de julho de 2023. - O Presidente do Conselho Geral do Agrupamento de Escolas [nome], Rui Manuel Ribeiro Duarte.
 
 316681816

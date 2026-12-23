@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -285,19 +287,19 @@ Referência C - ...
 
 Referência A:
 
-Presidente - Dr. Nuno Alfredo Castro, director do Departamento de Administração Geral e Financeira.
+Presidente - Dr. [nome], director do Departamento de Administração Geral e Financeira.
 
 Vogais efectivos:
 
-Dr.ª Maria Manuela Castro Gonçalves Lima, técnica superior.
+Dr.ª [nome], técnica superior.
 
-Dr.ª Susana Maria Neves Vidal, técnica superior.
+Dr.ª [nome], técnica superior.
 
 Vogais suplentes:...
 
-Dr. Alberto Manuel Oliveira Laranjeira, técnico superior.
+Dr. [nome], técnico superior.
 
-Dr. Pedro Miguel Carvalho Araújo Horta, técnico superior.
+Dr. [nome], técnico superior.
 
 Referência B:
 

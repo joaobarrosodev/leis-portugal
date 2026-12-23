@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração de Retificação n.º 1069/2024/2
 
-Por ter sido publicado com inexatidão o Despacho n.º 13674/2024, no Diário da República, 2.ª série, n.º 224, de 19 de novembro de 2024, retifica-se que onde se lê «Cecília Isabel Rosado Videira Tavares» deve ler-se «Cecília Isabel Rosado Vieira Tavares.»
+Por ter sido publicado com inexatidão o Despacho n.º 13674/2024, no Diário da República, 2.ª série, n.º 224, de 19 de novembro de 2024, retifica-se que onde se lê «[nome]» deve ler-se «[nome].»
 
 28 de novembro de 2024. - O Vice-Presidente do IPL, Prof. Doutor Manuel Matos.
 

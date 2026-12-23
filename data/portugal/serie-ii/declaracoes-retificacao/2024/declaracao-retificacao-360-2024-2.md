@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 # Declaração de Retificação n.º 360/2024/2
 
-No [Aviso (extrato) n.º 18203/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/18203-2023-221904035), publicado no Diário da República, 2.ª série, n.º 184, de 21 de setembro de 2023, a p. 156, retifica-se que onde se lê "Adjunta: Helena Cristina Dias Gonçalves, Grupo 300" deve ler-se "Adjunta: Helena Cristina Dias de Oliveira Gonçalves, Grupo 300".
+No [Aviso (extrato) n.º 18203/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/18203-2023-221904035), publicado no Diário da República, 2.ª série, n.º 184, de 21 de setembro de 2023, a p. 156, retifica-se que onde se lê "Adjunta: [nome], Grupo 300" deve ler-se "Adjunta: [nome], Grupo 300".
 
 15 de abril de 2024. - A Diretora, Alexandra Sofia Viegas Gonçalves.
 

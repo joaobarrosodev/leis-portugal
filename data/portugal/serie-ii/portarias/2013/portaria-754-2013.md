@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Nestes termos e em conformidade com o disposto no artigo 22.º do [Decreto-Lei n
 
 Manda o Governo, pela Ministra de Estado e das Finanças e pelo Ministro da Administração Interna, o seguinte:
 
-1.º É autorizada a Direção-Geral de Infraestruturas e Equipamentos a celebrar um protocolo com o Município de Arcos de Valdevez, com vista à requalificação do Destacamento da GNR, inscrito na matriz predial sob os artigos 468, 469, 470 e 471, da freguesia de Arcos de Valdevez (S. Paio) e omisso na Conservatória do registo predial, até ao montante global de (euro) 1.715.080,00, o qual inclui o IVA nos termos legais.
+1.º É autorizada a Direção-Geral de Infraestruturas e Equipamentos a celebrar um protocolo com o Município de Arcos de Valdevez, com vista à requalificação do Destacamento da GNR, inscrito na matriz predial sob os artigos [número], da freguesia de Arcos de Valdevez (S. Paio) e omisso na Conservatória do registo predial, até ao montante global de (euro) 1.715.080,00, o qual inclui o IVA nos termos legais.
 
 2.º O encargo orçamental resultante da execução do presente diploma não poderá, em cada ano económico, exceder as seguintes importâncias:
 

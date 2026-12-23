@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:211716458:por
 title: Deliberação n.º 400/2023
 short_title: null
-summary: Delegação de competência no vice-presidente dos Serviços Sociais da Guarda Nacional Republicana, Coronel Arménio
-  Timóteo Pedroso
+summary: Delegação de competência no vice-presidente dos Serviços Sociais da Guarda Nacional Republicana, Coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +100,7 @@ validation:
 
 # Deliberação n.º 400/2023
 
-Delegação de competência no Vice-Presidente dos Serviços Sociais da Guarda Nacional Republicana, Coronel Arménio Timóteo Pedroso
+Delegação de competência no Vice-Presidente dos Serviços Sociais da Guarda Nacional Republicana, Coronel [nome]
 
 Considerando que o Tribunal de Contas estabeleceu um novo regime em matéria de organização e tramitação, com atualização das exigências, designadamente no que respeita aos documentos que devem instruir os processos e ao modo como devem ser apresentados;
 
@@ -109,6 +110,6 @@ Considerando que a Plataforma eContas, disponibiliza serviços relacionados com 
 
 Ao abrigo das disposições conjugadas da alínea a) do artigo 10.º do Estatuto dos Serviços Sociais da Guarda Nacional Republicana, aprovado pelo [Decreto-Lei n.º 262/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1999-374995), de 08 de julho, na sua atual redação, do n.º 4 do artigo 81.º da Lei de Organização e Processo do Tribunal de Contas, [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de agosto, na sua atual redação e n.º 1 do artigo 46.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que aprovou o Código do Procedimento Administrativo, delega-se no Vice-Presidente do Conselho de Direção, Coronel Arménio Timóteo Pedroso, com faculdade de subdelegação, os poderes de representação necessários para a utilização da plataforma eContas, como utilizador autorizado em regime de delegação de competência, em todas as áreas disponíveis, designadamente, prestação de contas, fiscalização prévia e concomitante, processos de visto e submissão de contratos ao abrigo da [Lei n.º 30/2021](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), de 21 de maio, que aprovou medidas especiais de contratação pública.
 
-30 de março de 2023. - O Conselho de Direção dos Serviços Sociais da Guarda Nacional Republicana: José Manuel Lopes dos Santos Correia, Tenente-General, presidente - Arménio Timóteo Pedroso, Coronel, vice-presidente - José Augusto da Silva Borges, Tenente-Coronel, vogal - David Trinta Morais, Major, vogal.
+30 de março de 2023. - O Conselho de Direção dos Serviços Sociais da Guarda Nacional Republicana: [nome], Tenente-General, presidente - [nome], Coronel, vice-presidente - [nome], Tenente-Coronel, vogal - [nome], Major, vogal.
 
 316331125

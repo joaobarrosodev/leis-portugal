@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ Deliberação n.º 1207/2001 - AP. - Por deliberação de 3 de Maio de 2001 do c
 
 Celebrados contratos de trabalho a termo certo ao abrigo da alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, por dois meses, com início em 2 de Maio de 2001, para o exercício de funções correspondentes à categoria de enfermeiro, nível 1:
 
-Jacinto Almeida Gomes.
+[nome].
 
-Susana Daniela Carvalho Sousa.
+[nome].
 
 24 de Maio de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

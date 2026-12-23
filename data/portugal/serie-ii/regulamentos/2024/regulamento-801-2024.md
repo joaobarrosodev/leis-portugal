@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1448,7 +1450,7 @@ O produto das coimas aplicadas reverte para a entidade gestora.
 
 ###### Artigo 78.º — Resolução de litígios e arbitragem necessária
 
-1 - A resolução de eventuais litígios de consumo entre a Câmara Municipal de Vila Nova de Foz Côa e os utilizadores finais estão sujeitos a arbitragem necessária quando, por opção expressa dos utilizadores que sejam pessoas singulares, sejam submetidos à apreciação do tribunal arbitral do Centro Nacional de Informação e Arbitragem (CNIACC), cujo contacto é o seguinte: Rua D. Afonso Henriques, 1, 4700-030 Braga, telefone: 253 619 107, endereço eletrónico: geral@cniacc.pt.
+1 - A resolução de eventuais litígios de consumo entre a Câmara Municipal de Vila Nova de Foz Côa e os utilizadores finais estão sujeitos a arbitragem necessária quando, por opção expressa dos utilizadores que sejam pessoas singulares, sejam submetidos à apreciação do tribunal arbitral do Centro Nacional de Informação e Arbitragem (CNIACC), cujo contacto é o seguinte: Rua D. Afonso Henriques, 1, 4700-030 Braga, telefone: [número], endereço eletrónico: geral@cniacc.pt.
 
 2 - Quando as partes, em caso de litígio resultante do serviço de águas, optem por recorrer a mecanismos de resolução extrajudicial de conflitos, suspendem-se, no seu decurso, os prazos previstos nos n.os 1 e 4 do artigo 10.º da [Lei n.º 23/96](https://diariodarepublica.pt/dr/detalhe/lei/23-1996-408366), de 26 de julho, na redação em vigor.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Nos termos e para os efeitos previstos na alínea b), do n.º 1, do artigo 4.º, da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, faz-se público que foi autorizada a consolidação da mobilidade Intercarreiras e intercategorias, nos termos do artigo 99.º-A do anexo à Lei Geral de Trabalho em Funções Públicas, do trabalhador:
 
-Zélia Maria Relvaixo Pires, na 1.ª posição remuneratória, do nível remuneratório 16, da carreira e categoria de técnico superior, com efeitos a 10 de novembro de 2025.
+[nome], na 1.ª posição remuneratória, do nível remuneratório 16, da carreira e categoria de técnico superior, com efeitos a 10 de novembro de 2025.
 
 24 de novembro de 2025. - O Presidente, Dr. Miguel Almeida.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -444,9 +446,9 @@ Pela Associação Sindical:
 
 Pelo Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Vanda Isabel Costa Figueiredo, na qualidade de Membro da Direção Nacional e Mandatária por efeito do disposto do Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22 de janeiro de 2014.
+[nome], na qualidade de Membro da Direção Nacional e Mandatária por efeito do disposto do Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22 de janeiro de 2014.
 
-Patrícia Maria Marques Teixeira, na qualidade de Membro da Direção Nacional e Mandatária por efeito do disposto do Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22 de janeiro de 2014.
+[nome], na qualidade de Membro da Direção Nacional e Mandatária por efeito do disposto do Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3, de 22 de janeiro de 2014.
 
 ## ANEXO I — (a que se refere o n.º 6 da cláusula 7.ª)
 

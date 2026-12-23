@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Alferes:
 
 Oficiais NAV RC:
 
-ASPOF NAV 128114-D, Manuel Jeremias da Costa Dias Bravo - CFMTFA.
+ASPOF NAV [número], [nome] - CFMTFA.
 
-ASPOF NAV 128156-K, Frederico Alexandre Gomes de Sousa - CFMTFA.
+ASPOF NAV [número], [nome] - CFMTFA.
 
-ASPOF NAV 128159-D, António Alberto Cerqueira Gama - CFMTFA.
+ASPOF NAV [número], [nome] - CFMTFA.
 
-ASPOF NAV 128130-F, Carla Sofia Viola Marques Pinto - CFMTFA.
+ASPOF NAV [número], [nome] - CFMTFA.
 
 Contam a antiguidade e os efeitos administrativos desde 16 de Março de 2000.
 

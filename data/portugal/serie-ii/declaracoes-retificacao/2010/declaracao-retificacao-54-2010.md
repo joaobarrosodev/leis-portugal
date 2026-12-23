@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Mediante declaração da entidade emitente e em virtude de ter sido publicado co
 
 Assim, onde se lê:
 
-«Paula Maria Terenas de Freitas Rodrigues Caetano, enfermeira graduada, do quadro transitório do Instituto da Droga e Toxicodependência, I. P., na situação de mobilidade especial, autorizado a passar à licença extraordinária, pelo período de 10 anos, com início em 25 de Junho de 2008, nos termos do artigo 32.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, com as alterações introduzidas pela [Lei n.º 11/2008](https://diariodarepublica.pt/dr/detalhe/lei/11-2008-247991), de 20 de Fevereiro.»
+«[nome], enfermeira graduada, do quadro transitório do Instituto da Droga e Toxicodependência, I. P., na situação de mobilidade especial, autorizado a passar à licença extraordinária, pelo período de 10 anos, com início em 25 de Junho de 2008, nos termos do artigo 32.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, com as alterações introduzidas pela [Lei n.º 11/2008](https://diariodarepublica.pt/dr/detalhe/lei/11-2008-247991), de 20 de Fevereiro.»
 
 deve ler-se:
 
-«Paula Maria Terenas de Freitas Rodrigues Caetano, enfermeira graduada, do quadro transitório do Instituto da Droga e Toxicodependência, I. P., na situação de mobilidade especial, autorizada a passar à licença extraordinária, pelo período de 18 anos, com início em 25 de Junho de 2008, nos termos do artigo 32.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, com as alterações introduzidas pela [Lei n.º 11/2008](https://diariodarepublica.pt/dr/detalhe/lei/11-2008-247991), de 20 de Fevereiro.»
+«[nome], enfermeira graduada, do quadro transitório do Instituto da Droga e Toxicodependência, I. P., na situação de mobilidade especial, autorizada a passar à licença extraordinária, pelo período de 18 anos, com início em 25 de Junho de 2008, nos termos do artigo 32.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, com as alterações introduzidas pela [Lei n.º 11/2008](https://diariodarepublica.pt/dr/detalhe/lei/11-2008-247991), de 20 de Fevereiro.»
 
 6 de Janeiro de 2010. - O Secretário-Geral, João Nabais.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,4 +106,4 @@ As competências delegadas nos termos da presente deliberação não podem ser s
 
 Ficam ratificados os actos que, no âmbito das competências ora delegadas, tenham sido praticados desde 28 de Outubro de 1999 pelo presidente do conselho administrativo.
 
-13 de Abril de 2000. - O Conselho Administrativo, Joaquim José Brandão Pires - Maria Fernanda Alves de Oliveira - Amélia Maria Adrião Guia Moreira Baptista.
+13 de Abril de 2000. - O Conselho Administrativo, Joaquim José Brandão Pires - [nome] - [nome].

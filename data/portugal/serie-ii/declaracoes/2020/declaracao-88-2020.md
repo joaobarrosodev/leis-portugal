@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração n.º 88/2020
 
-O Conselho dos Julgados de Paz, reunido em pleno, ponderou o pedido da Dr.ª Maria da Conceição Nunes Seixas no sentido de ser renovada a sua nomeação, por cinco anos, como juíza de paz.
+O Conselho dos Julgados de Paz, reunido em pleno, ponderou o pedido da Dr.ª [nome] no sentido de ser renovada a sua nomeação, por cinco anos, como juíza de paz.
 
 O Conselho teve em atenção todos os elementos que conhece acerca da requerente, designadamente os resultados das avaliações que foram ocorrendo, e deliberou, por unanimidade, deferir o pedido e, assim, nos termos e atento o disposto no n.º 3 do artigo 25.º e no n.º 3 a) do artigo 65.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), nas redações da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31 de julho, renovar a respetiva nomeação como juíza de paz, por mais cinco anos, após o termo do seu atual mandato, continuando colocada no Julgado de Paz de Vila Agrupamento de Concelhos de Santa Marta de Penaguião, Alijó, Murça, Peso da Régua, Sabrosa e Vila Real e, por isso, sem necessidade de nova posse.
 

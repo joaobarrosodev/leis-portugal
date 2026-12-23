@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,23 +87,23 @@ validation:
 
 Torna-se público que por despacho de 10.04.2026, do Presidente do Instituto Politécnico de Lisboa foi autorizada a abertura do concurso documental para recrutamento de um Professor Adjunto para a área disciplinar de Teorias da Comunicação para o Departamento de Ciências da Comunicação, correspondente a um posto de trabalho previsto no mapa de pessoal do Instituto Politécnico de Lisboa/Escola Superior de Comunicação Social para o ano de 2026, sendo designadas as seguintes individualidades para integrarem o júri:
 
-Presidente: Jorge Domingos Carapinha Veríssimo, Professor Coordenador da Escola Superior de Comunicação Social, do Instituto Politécnico de Lisboa, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.
+Presidente: [nome], Professor Coordenador da Escola Superior de Comunicação Social, do Instituto Politécnico de Lisboa, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.
 
 Vogais Efetivos:
 
-Catarina Duff Burnay, Professora Associada, da Faculdade de Ciências Humanas da Universidade Católica Portuguesa;
+[nome], Professora Associada, da Faculdade de Ciências Humanas da Universidade Católica Portuguesa;
 
-Dora dos Santos Silva, Professora Associada da Faculdade de Ciências Sociais e Humanas, da Universidade Nova de Lisboa;
+[nome], Professora Associada da Faculdade de Ciências Sociais e Humanas, da Universidade Nova de Lisboa;
 
-Joaquim Luís Rodrigues Bonixe, Professor Coordenador, da Escola Superior de Educação e Ciências Sociais, do Instituto Politécnico de Portalegre.
+[nome], Professor Coordenador, da Escola Superior de Educação e Ciências Sociais, do Instituto Politécnico de Portalegre.
 
-Maria João Anastácio Centeno, Professora Coordenadora Principal, da Escola Superior de Comunicação Social, do Instituto Politécnico de Lisboa.
+[nome], Professora Coordenadora Principal, da Escola Superior de Comunicação Social, do Instituto Politécnico de Lisboa.
 
 Vogais Suplentes:
 
-Víctor Manuel Esteves Flores, Professor Associado, da Universidade Lusófona de Humanidades e Tecnologias.
+[nome], Professor Associado, da Universidade Lusófona de Humanidades e Tecnologias.
 
-Fernanda do Rosário Farinha Bonacho, Professora Coordenadora da Escola Superior de Comunicação Social, do Instituto Politécnico de Lisboa.
+[nome], Professora Coordenadora da Escola Superior de Comunicação Social, do Instituto Politécnico de Lisboa.
 
 10 de abril de 2026. - O Presidente do Instituto Politécnico de Lisboa, Prof. Doutor António José da Cruz Belo.
 

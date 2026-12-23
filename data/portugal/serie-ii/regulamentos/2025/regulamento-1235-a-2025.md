@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ e) O presente Regulamento observa o princípio da adequação procedimental esta
 
 Atento ao enquadramento antecedente, assegurada que foi a apreciação do projeto de regulamento, pelo Conselho Científico, na sua reunião de 18 de maio de 2025, ao abrigo do disposto na alínea q) do n.º 1 do artigo 24.º dos Estatutos da Faculdade de Medicina da Universidade do Porto, homologados pelo Despacho n.º 8497/2022, publicado no Diário da República, 2.ª série, n.º 234, em 11 de julho, com as alterações introduzidas pela [Deliberação n.º 1300/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/1300-2022-203974149), publicada no Diário da República, 2.ª série, n.º 292, de 28 de novembro, e, que se tiveram ainda em consideração os contributos recebidos durante a fase da consulta pública, a que, por trinta dias úteis, se procedeu, nos termos e para os efeitos dos n.os1 e 2 do artigo 101.º do Código do Procedimento Administrativo e n.º 3 do artigo 110.º do Regime Jurídico das Instituições de Ensino Superior, bem como a vontade consensualizada entre todas as Escolas Médicas Portuguesas de uniformização dos procedimentos, aprovo o Regulamento do Processo de Reconhecimento Específico ao Ciclo de Estudos Integrado do Mestrado em Medicina das Escolas Médicas Portuguesas para a Faculdade de Medicina da Universidade do Porto, ao abrigo da alínea s) do n.º 1 do artigo 20.º dos Estatutos da Faculdade de Medicina da Universidade do Porto.
 
-Dando cumprimento ao despacho de homologação do Vice-Reitor Professor Doutor José Castro Lopes, em regime de substituição, conforme n.º 3 do Despacho n.º 9493/2022 de 2 de agosto, de 12 de novembro de 2025, determino a publicação do Regulamento do Procedimento de Reconhecimento Específico ao Ciclo de Estudos Integrado do Mestrado em Medicina das Escolas Médicas Portuguesas para a Faculdade de Medicina da Universidade do Porto, ao abrigo do disposto na alínea s) do n.º 1 do artigo 20.º conjugado com o artigo 139.º do Código do Procedimento Administrativo.
+Dando cumprimento ao despacho de homologação do Vice-Reitor Professor Doutor [nome], em regime de substituição, conforme n.º 3 do Despacho n.º 9493/2022 de 2 de agosto, de 12 de novembro de 2025, determino a publicação do Regulamento do Procedimento de Reconhecimento Específico ao Ciclo de Estudos Integrado do Mestrado em Medicina das Escolas Médicas Portuguesas para a Faculdade de Medicina da Universidade do Porto, ao abrigo do disposto na alínea s) do n.º 1 do artigo 20.º conjugado com o artigo 139.º do Código do Procedimento Administrativo.
 
 12 de novembro de 2025. - O Diretor da Faculdade de Medicina da Universidade do Porto, Prof. Doutor Altamiro da Costa Pereira.
 
@@ -233,15 +235,15 @@ ii) A resposta por escolha múltipla deverá ser dada à hipótese mais correta 
 
 iii) Lista de potenciais livros de referência para a preparação do exame, designadamente:
 
-(1) Ivor, B., Griggs, R., Wing, E., & Fitz, J. (2015). Andreoli and Carpenter’s Cecil Essentials of Medicine. Elsevier Health Sciences. ISBN: 978-1437718997;
+(1) Ivor, B., Griggs, R., Wing, E., & Fitz, J. (2015). Andreoli and [nome] of Medicine. Elsevier Health Sciences. ISBN: 978-1437718997;
 
 (2) Kasper, D., Fauci, A., Hauser, S., Longo, D., Jameson, J., & Loscalzo, J. (2015). Harrison’s principles of internal medicine, 19e. ISBN: 13: 978-0071802154;
 
-(3) Marcdante, K., & Kliegman, R. M. (2014). Nelson Essentials of Pediatrics E-Book. Elsevier Health Sciences. 7e. ISBN:978-1455759804;
+(3) Marcdante, K., & Kliegman, R. M. (2014). [nome] of Pediatrics E-Book. Elsevier Health Sciences. 7e. ISBN:978-1455759804;
 
 (4) Brunicardi, F., Andersen, D., Billiar, T., Dunn, D. L., Hunter, J. G., Matthews, J. B., & Pollock, R. E. (2014). Schwartz’s Principles of Surgery, 10e. McGraw ‐Hill. ISBN: 978-‐0071796750;
 
-(5) Beckmann, C., Herbert, W., Laube, D., Ling, F., & Smith, R. (2013). Obstetrics and Gynecology, 7e. Lippincott Williams & Wilkins. ISBN: 978-1451144314;
+(5) Beckmann, C., Herbert, W., Laube, D., Ling, F., & Smith, R. (2013). Obstetrics and Gynecology, 7e. [nome] & Wilkins. ISBN: 978-1451144314;
 
 (6) Harrison, P., Cowen, P., Burns, T., & Fazel, M. (2017). Shorter Oxford Textbook of Psychiatry, 7e. Oxford University Press. ISBN: 978-0198747437;
 

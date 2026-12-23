@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,139 +111,139 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército, por portaria de 29 de outubro de 2013, promover ao posto de tenente, nos termos dos artigos n.º 56.º, 60.º e 305.º, n.º 1, alínea a), do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, por satisfazer as condições gerais e especiais de promoção, os Alferes em regime de contrato a seguir mencionados:
 
-Alferes 00091899, Vanessa Lourenço Costa.
+Alferes [número], [nome].
 
-Alferes 00454799, Andreia Cristina Gonçalves Matias.
+Alferes [número], [nome].
 
-Alferes 00835601, Aurora Manuela dos Reis Pinto.
+Alferes [número], [nome].
 
-Alferes 00935699, Paulo Jorge Guerra Valério.
+Alferes [número], [nome].
 
-Alferes 01124200, Catarina Montes Canário dos Santos.
+Alferes [número], [nome].
 
-Alferes 01180899, Ângelo Miguel Esaguy Águas.
+Alferes [número], [nome].
 
-Alferes 01197004, Raquel Sofia Gomes Ribeiro.
+Alferes [número], [nome].
 
-Alferes 01205100, Nuno Fernando Pereira Moutinho.
+Alferes [número], [nome].
 
-Alferes 01347898, Andreia Cristina Rautert Ramos Mano.
+Alferes [número], [nome].
 
-Alferes 01618401, Susana Rodrigues Melo.
+Alferes [número], [nome].
 
-Alferes 01780799, Susana Pacheco Frazão.
+Alferes [número], [nome].
 
-Alferes 01989103, Carla Sofia dos Santos Guiomar.
+Alferes [número], [nome].
 
-Alferes 01990300, Sílvio Miguel Batista Horta.
+Alferes [número], [nome].
 
-Alferes 02204798, Alexandra Sofia de Vasconcelos Pinto Monteiro.
+Alferes [número], [nome].
 
-Alferes 02233002, Adriana Andreia Baptista Lopes Antunes.
+Alferes [número], [nome].
 
-Alferes 02773100, Carla Sofia Mendes Pereira.
+Alferes [número], [nome].
 
-Alferes 02879400, Marco Alexandre Ireia Parrulas.
+Alferes [número], [nome].
 
-Alferes 02995999, André Pereira Pinto.
+Alferes [número], [nome].
 
-Alferes 03026602, Ricardo Jorge Lopes Cardoso.
+Alferes [número], [nome].
 
-Alferes 03214898, Ana Rita Alpendre Diogo.
+Alferes [número], [nome].
 
-Alferes 03405399, Carla Sofia Pousão da Silva.
+Alferes [número], [nome].
 
-Alferes 03766399, Sofia Isabel de Matos Lampreia.
+Alferes [número], [nome].
 
-Alferes 04166100, Sara Alexandra Castanheira Baptista.
+Alferes [número], [nome].
 
-Alferes 04485202, Sofia Joaquina Ferreira Mendes.
+Alferes [número], [nome].
 
-Alferes 04551299, Nuno Capão de Oliveira.
+Alferes [número], [nome].
 
-Alferes 04677100, António Abel Nunes de Bessa.
+Alferes [número], [nome].
 
-Alferes 04685801, Nélson de Frias Amaral.
+Alferes [número], [nome].
 
-Alferes 04755102, Armindo João Barbosa Fernandes Caridade.
+Alferes [número], [nome].
 
-Alferes 04785498, Nelson Fernando Garcia Tavares.
+Alferes [número], [nome].
 
-Alferes 04972401, Susana José de Sousa Ornelas.
+Alferes [número], [nome].
 
-Alferes 05308798, Rosa Maria Faria da Costa e Sá.
+Alferes [número], [nome].
 
-Alferes 05434500, Rosa Margarida Mota da Fonseca.
+Alferes [número], [nome].
 
-Alferes 05812499, Lucinda Amorim de Lima.
+Alferes [número], [nome].
 
-Alferes 05813799, Maria Isabel dos Santos Joaquim.
+Alferes [número], [nome].
 
-Alferes 05891101, Carla Alexandra Trindade do Nascimento Almeida.
+Alferes [número], [nome].
 
-Alferes 05912203, Mariana Brás da Costa Queirós Henriques.
+Alferes [número], [nome].
 
-Alferes 06391701, Vanda Cristina Almeida Borges.
+Alferes [número], [nome].
 
-Alferes 06656300, Ricardo António Filipe Ferreira.
+Alferes [número], [nome].
 
-Alferes 06688499, Marco Alexandre de Sousa Pereira.
+Alferes [número], [nome].
 
-Alferes 07271098, Vera Lúcia Alves da Mata Pereira.
+Alferes [número], [nome].
 
-Alferes 07299899, Luís Filipe do Amaral Soares.
+Alferes [número], [nome].
 
-Alferes 08598402, Fernando Henrique Pires Júnior.
+Alferes [número], [nome].
 
-Alferes 09030700, Rui António Gonçalves Feliz.
+Alferes [número], [nome].
 
-Alferes 09236701, Elvis Noel de Castro.
+Alferes [número], [nome].
 
-Alferes 09291899, João Paulo Veloso Sampaio.
+Alferes [número], [nome].
 
-Alferes 09466200, Sónia Mendes Von Doellinger.
+Alferes [número], [nome].
 
-Alferes 09677598, Marina Alexandra Costa Silva.
+Alferes [número], [nome].
 
-Alferes 09820098, Alice Maria Pereira Arantes.
+Alferes [número], [nome].
 
-Alferes 10688901, Marco António Ferraz Afonso.
+Alferes [número], [nome].
 
-Alferes 10802300, Henrique Aires Leal.
+Alferes [número], [nome].
 
-Alferes 11937400, Joaquim Manuel Sousa Pinheiro.
+Alferes [número], [nome].
 
-Alferes 12844201, José Luís Correia Fonseca.
+Alferes [número], [nome].
 
-Alferes 13945399, Ramiro Simão Ferreira Serra Padrão.
+Alferes [número], [nome].
 
-Alferes 14381502, Nuno Miguel de Deus Espada.
+Alferes [número], [nome].
 
-Alferes 14454800, Pedro Virgílio Costa Martins.
+Alferes [número], [nome].
 
-Alferes 14586198, Marco Paulo Amaral Paiva.
+Alferes [número], [nome].
 
-Alferes 14604803, Ivo Miguel Ramos Clemente.
+Alferes [número], [nome].
 
-Alferes 14666299, Augusto dos Santos Ferreira Conceição.
+Alferes [número], [nome].
 
-Alferes 15668099, Rui André Duarte da Silva Marques.
+Alferes [número], [nome].
 
-Alferes 15898401, Diogo Filipe Colaço Luís.
+Alferes [número], [nome].
 
-Alferes 16573399, Fernando Jorge da Silva Araújo.
+Alferes [número], [nome].
 
-Alferes 16822199, José Manuel Gouveia Monteiro.
+Alferes [número], [nome].
 
-Alferes 18138298, Daniel Ribeiro Patriarca.
+Alferes [número], [nome].
 
-Alferes 19440298, José Manuel Sobreirinho Jácome.
+Alferes [número], [nome].
 
-Alferes 19520200, Abílio Henrique de Almeida Rodrigues.
+Alferes [número], [nome].
 
-Alferes 19536198, Paulo Jorge Milho Perdigão.
+Alferes [número], [nome].
 
-Alferes 19849301, Rui Pedro de Sousa Lourenço.
+Alferes [número], [nome].
 
 Os referidos oficiais contam a antiguidade do novo posto desde 14 de abril de 2013, ficando integrados na primeira posição da estrutura remuneratória do posto de Tenente, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Por ter sido publicado com inexactidão o [Aviso n.º 18294/2007](https://diariodarepublica.pt/dr/detalhe/aviso/18294-2007-2673410) Diário da República, 2.ª série, n.º 186 de 26 de Setembro de 2007), relativo à concessão da nacionalidade portuguesa, por naturalização, rectifica-se que:
 
-Onde se lê: "João Soares Tavares"
+Onde se lê: "[nome]"
 
-Deve ler-se: "João Soares"
+Deve ler-se: "[nome]"
 
 23 de Abril de 2009. - Pelo Director Nacional, a Chefe de Departamento de Nacionalidade, Marina Nogueira Portugal.
 

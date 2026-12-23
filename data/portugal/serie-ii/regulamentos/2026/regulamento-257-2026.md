@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Traduz-se num ambiente especificamente equipado que transmite aos seus visitante
 
 ###### Artigo 3.º — Objeto
 
-As presentes normas visam definir as regras de utilização e funcionamento da Sala Multissensorial, situada em Rua Dr. António Gil 1-A, e que se encontra sob gestão municipal.
+As presentes normas visam definir as regras de utilização e funcionamento da Sala Multissensorial, situada em Rua [morada], e que se encontra sob gestão municipal.
 
 ###### Artigo 4.º — Processo de Admissão dos Utentes
 

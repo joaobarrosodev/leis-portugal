@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2658711:por
 title: Deliberação n.º 2107/2008
 short_title: null
-summary: Reinício de funções da assistente administrativa principal Rosa Maria Henriques de Macedo
+summary: Reinício de funções da assistente administrativa principal [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por despacho do Presidente do Conselho Directivo do Instituto Nacional de Medicina Legal, I. P., de 23 de Junho de 2008, ratificado pelo Conselho Directivo, em sessão de 2 de Julho de 2008:
 
-Rosa Maria Henriques de Macedo - com a categoria de assistente administrativa principal, reinicia funções por tempo indeterminado, nos termos do n.º 1 do artigo 27.º e n.º 1 do artigo 33.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, no Instituto Nacional de Medicina Legal, I.P., - Delegação do Sul - a partir de 10 de Julho de 2008, na carreira, categoria, escalão e índice que detinha no serviço de origem, à data da colocação em situação de mobilidade especial, na sequência de procedimento registado no Portal Sigame com o Código de Oferta n.º 20082896. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
+[nome] - com a categoria de assistente administrativa principal, reinicia funções por tempo indeterminado, nos termos do n.º 1 do artigo 27.º e n.º 1 do artigo 33.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, no Instituto Nacional de Medicina Legal, I.P., - Delegação do Sul - a partir de 10 de Julho de 2008, na carreira, categoria, escalão e índice que detinha no serviço de origem, à data da colocação em situação de mobilidade especial, na sequência de procedimento registado no Portal Sigame com o Código de Oferta n.º 20082896. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
 
 15 de Julho de 2008. - O Presidente do Conselho Directivo, Duarte Nuno Vieira.

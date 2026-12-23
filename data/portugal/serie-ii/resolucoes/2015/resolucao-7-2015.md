@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,7 +131,7 @@ validation:
 
 Nos termos do disposto nos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de dezembro, aplicável ao Centro Hospitalar de Vila Nova de Gaia/Espinho, E.P.E., por força da alínea g) do n.º 1 e do n.º 2 do artigo 1.º do Decreto-Lei n.º 50-A/2007, de 28 de fevereiro, conjugados com o artigo 21.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 3 de outubro, alterado pela [Lei n.º 75-A/2014](https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290), de 30 de setembro, e com o n.º 2 do artigo 13.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, resulta que os membros do conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E.P.E, são nomeados por resolução do Conselho de Ministros, sob proposta dos membros do Governo responsáveis pelas áreas das finanças e da saúde, para um mandato de três anos, renovável até ao máximo de três renovações consecutivas.
 
-Atendendo a que a diretora clínica Ana da Natividade Preto Marcos apresentou a renúncia ao cargo, torna-se necessário proceder à sua substituição, nomeando um novo vogal executivo, para completar o mandato em curso dos membros do conselho de administração, que termina em 31 de dezembro de 2016.
+Atendendo a que a diretora clínica [nome] apresentou a renúncia ao cargo, torna-se necessário proceder à sua substituição, nomeando um novo vogal executivo, para completar o mandato em curso dos membros do conselho de administração, que termina em 31 de dezembro de 2016.
 
 A remuneração dos membros do conselho de administração desta entidade pública empresarial obedece ao disposto no n.º 5 da [Resolução do Conselho de Ministros n.º 18/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/18-2012-542993), de 21 de fevereiro, e à classificação atribuída pela [Resolução do Conselho de Ministros n.º 36/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/36-2012-553924), de 26 de março, alterada pelas Resoluções do Conselho de Ministros n.os [97/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/97-2012-191077), de 21 de novembro, [45/2013](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/45-2013-498125), de 19 de julho, e [48/2013](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/48-2013-498720), de 29 de julho.
 
@@ -139,11 +141,11 @@ Assim:
 
 Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de dezembro, dos n.os 2 e 3 do artigo 13.º e da alínea c) do n.º 3 do artigo 20.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta dos Ministros de Estado e das Finanças e da Saúde, Maria de Fátima dos Santos Lima, para o cargo de vogal executivo (diretora clínica) do conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E.P.E., cuja idoneidade, experiência e competência profissional para o desempenho do cargo são evidenciadas na respetiva sinopse curricular, que consta do anexo à presente resolução e da qual faz parte integrante.
+1 - Nomear, sob proposta dos Ministros de Estado e das Finanças e da Saúde, [nome], para o cargo de vogal executivo (diretora clínica) do conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E.P.E., cuja idoneidade, experiência e competência profissional para o desempenho do cargo são evidenciadas na respetiva sinopse curricular, que consta do anexo à presente resolução e da qual faz parte integrante.
 
-2 - Autorizar a nomeada Maria de Fátima dos Santos Lima a optar pelo vencimento do lugar de origem, nos termos do n.º 8 do artigo 28.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro.
+2 - Autorizar a nomeada [nome] a optar pelo vencimento do lugar de origem, nos termos do n.º 8 do artigo 28.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro.
 
-3 - Autorizar a nomeada Maria de Fátima dos Santos Lima a exercer a atividade de docência em estabelecimentos de ensino superior público ou de interesse público.
+3 - Autorizar a nomeada [nome] a exercer a atividade de docência em estabelecimentos de ensino superior público ou de interesse público.
 
 4 - Determinar que a presente resolução produz efeitos no dia seguinte ao da sua aprovação.
 
@@ -151,12 +153,6 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Nota curricular
 
-Maria de Fátima dos Santos Lima
-
-Formação Académica e Carreira Médica: 2010 - Curso de Direito para Executivos Hospitalares no Centro de Simulação Biomédica de Coimbra; 2008 - PADIS, AESE; 2006 - Competência em Gestão das Unidades de Saúde, OM; 2005/2006 - Pós-Graduação em Gestão de Unidades de Saúde, UCP; 2002 - -Grau de Consultor da Carreira Médica Hospitalar; 2001 - Competência em Medicina de Emergência atribuída pela OM; 1996 - Assistente Hospitalar de Anestesiologia, no CHVNGE; 1995 - Título de Especialista da Ordem dos Médicos, CHVNGE; De 1990 a 1994 - Internato Complementar de Anestesiologia, no CHVNGE, concluído com a classificação de 19valores, nas áreas de formação específica; De 1988 a 1990 - Internato Geral no CHVNGE; De 1982 a 1988 -Curso de Medicina, na Faculdade de Medicina da Universidade do Porto.
-
-Desempenho de funções e cargos médicos: Desde 2014 - Diretora do Serviço de Urgência Geral e Unidade de Emergência Médica do CHVNGE e Responsável do Serviço de Anestesia e Emergência Intra-Hospitalar do CHVNGE; De 2007 a 2013 - Adjunta da Direção do Serviço de Anestesia e Emergência Intra-Hospitalar do CHVNGE; Desde 2000 - Diretora do Centro de Formação do INEM - Porto; Desde 1996 - Médica Anestesiologista do CHVNGE.
-
-Atividade Científica: Membro da Ordem dos Médicos; Membro da Sociedade Portuguesa de Anestesia; Realizou mais de 130 ações de formação, cursos e congressos; Proferiu palestras e conferências em vários cursos, congressos (nacionais e internacionais), workshops no âmbito da especialidade de Anestesia e de Cardiologia de Intervenção em congressos nacionais e internacionais. Participação em ações de formação interna em diversas instituições, dirigida a médicos e enfermeiros; Autora e coautora de vários trabalhos apresentados publicamente sob a forma de comunicações orais e posters, com cinco trabalhos premiados; Publicou artigos científicos em revistas da especialidade; Participação em júris e comissões de avaliação técnica; Participou em júris e comissões de avaliação técnica em vários concursos de aquisição de material clínico e equipamento.
+[…]
 
 208379146

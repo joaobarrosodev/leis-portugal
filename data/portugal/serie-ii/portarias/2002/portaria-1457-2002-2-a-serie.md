@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 1457/2002 (2.ª série)
 
-Portaria n.º 1457/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Força Aérea condecorar com a medalha de mérito aeronáutico de 3.ª classe a Security Assistance Program Manager - Julie Coley, nos termos do artigo 1.º, conjugado com o n.º 1, alínea b), do n.º 2, da alínea b) do n.º 3 e da alínea b) do n.º 4 do artigo 3.º do [Decreto-Lei n.º 399/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/399-1985-178475), de 11 de Outubro.
+Portaria n.º 1457/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Força Aérea condecorar com a medalha de mérito aeronáutico de 3.ª classe a Security Assistance Program Manager - [nome], nos termos do artigo 1.º, conjugado com o n.º 1, alínea b), do n.º 2, da alínea b) do n.º 3 e da alínea b) do n.º 4 do artigo 3.º do [Decreto-Lei n.º 399/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/399-1985-178475), de 11 de Outubro.
 
 12 de Setembro de 2002. - O Chefe do Estado-Maior da Força Aérea, António José Vaz Afonso, general.

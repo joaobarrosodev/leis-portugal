@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 388/2001. - Por despacho do Secretário de Estado da Saúde de 11 de Fevereiro de 2000, com fundamento em razões de saúde pública, foi deliberada a suspensão por um período de 90 dias da autorização de introdução no mercado (AIM) do medicamento Raxar b, cuja substância activa é a grepafloxacina, fluoroquinolona indicada no tratamento de diversas doenças infecciosas.
 
-Raxar b tem AIM em Portugal desde 15 de Maio de 1998 através de um processo de reconhecimento mútuo, sendo o titular da AIM a Glaxo Wellcome Farmacêutica.
+Raxar b tem AIM em Portugal desde 15 de Maio de 1998 através de um processo de reconhecimento mútuo, sendo o titular da AIM a [nome].
 
 Considerando o potencial efeito arritmogénico da grepafloxacina, ao provocar prolongamento do intervalo QT no ECG, que poderá dar origem a situações clínicas que podem pôr a vida em risco;
 

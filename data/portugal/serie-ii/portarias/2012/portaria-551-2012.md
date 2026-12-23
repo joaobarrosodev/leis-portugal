@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ Quadro de Oficiais JUR:
 
 Major:
 
-CAP JUR ADCN-e 066556-J, José Manuel Teixeira Martins, PCM.
+CAP JUR ADCN-e [número], [nome], PCM.
 
-CAP JUR Q 037690-G, Vítor Manuel Matos Leitão, DJFA.
+CAP JUR Q [número], [nome], DJFA.
 
 O primeiro militar mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR e o segundo preenche vaga em aberto no respetivo quadro especial.
 
@@ -120,6 +122,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 206437438

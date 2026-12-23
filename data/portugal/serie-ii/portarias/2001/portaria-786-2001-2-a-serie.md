@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 786/2001 (2.ª série)
 
-Portaria n.º 786/2001 (2.ª série). - Por portaria de 13 de Março de 2001 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de coronel e reconstituída a carreira do militar nos diferentes postos, por se encontrar abrangido pelos artigos 1.º, 2.º e 6.º da [Lei n.º 43/99](https://diariodarepublica.pt/dr/detalhe/lei/43-1999-308518), de 11 de Junho, regulamentada pelo [Decreto-Lei n.º 197/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2000-330219), de 24 de Agosto, o TCOR CAV 17310572, Mário Rodrigues.
+Portaria n.º 786/2001 (2.ª série). - Por portaria de 13 de Março de 2001 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de coronel e reconstituída a carreira do militar nos diferentes postos, por se encontrar abrangido pelos artigos 1.º, 2.º e 6.º da [Lei n.º 43/99](https://diariodarepublica.pt/dr/detalhe/lei/43-1999-308518), de 11 de Junho, regulamentada pelo [Decreto-Lei n.º 197/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2000-330219), de 24 de Agosto, o TCOR CAV [número], [nome].
 
 Com a aplicação da citada lei compete-lhe a reconstituição de carreira conforme se indica:
 
@@ -107,7 +109,7 @@ Coronel, com a antiguidade de 12 de Agosto de 1999.
 
 Conta a antiguidade no posto de coronel desde 12 de Agosto de 1999 e tem direito aos vencimentos do novo posto, após a revisão, desde 1 de Setembro de 2000, nos termos do artigo 4.º do [Decreto-Lei n.º 197/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2000-330219), de 24 de Agosto.
 
-Fica posicionado na escala de antiguidade do quadro especial de cavalaria à esquerda do coronel de cavalaria 18318568, Luís dos Santos Ferreira da Silva, e à direita do coronel de cavalaria 14205472, Luís Miguel de Negreiros Morais de Medeiros.
+Fica posicionado na escala de antiguidade do quadro especial de cavalaria à esquerda do coronel de cavalaria [número], [nome], e à direita do coronel de cavalaria [número], [nome].
 
 Fica na situação de supranumerário no respectivo quadro especial desde 13 de Março de 2001, nos termos da alínea g) do n.º 2 do artigo 175.º do EMFAR.
 

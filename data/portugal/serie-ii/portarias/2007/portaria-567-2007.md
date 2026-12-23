@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3255685:por
 title: Portaria n.º 567/2007
 short_title: null
-summary: Promoção ao posto de major do CAP NAV 083113-B, José Gomes de Oliveira
+summary: Promoção ao posto de major do CAP NAV [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais NAV:
 
 Major:
 
-CAP NAV Q 083113-B, José Gomes de Oliveira, BA 1.
+CAP NAV Q [número], [nome], BA 1.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ NAV 062297-E, José Alberto da Silva Nogueira, verificada em 2 de Maio de 2007.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ NAV [número], [nome], verificada em 2 de Maio de 2007.
 
 Conta a antiguidade e os efeitos administrativos desde 2 de Maio de 2007.
 

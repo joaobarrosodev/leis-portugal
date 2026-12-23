@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,9 +112,9 @@ validation:
 
 A Casa de Manoel de Oliveira, assim denominada por ter sido construída, cerca de 1940, para habitação do afamado cineasta portuense, está implantada na área mais elevada de um lote estruturado em plataformas, apresentando dois pisos confinantes com a Rua da Vilarinha e três voltados para o jardim. A planta articula dois corpos retangulares através de um corpo central em forma de leque, cujas superfícies curvas e orgânicas contrastam com a linearidade dos volumes extremos, um deles encimado por terraços.
 
-A conjugação de linhas retas e curvas repete-se nos elementos construtivos e decorativos do interior, onde a distribuição das áreas respeita ainda a funcionalidade modernista, reservando o piso térreo para as zonas de serviço, o intermédio para as funções sociais e o terceiro para as zonas íntimas. A ligação à figura de Manoel de Oliveira determina a dimensão cenográfica da casa, assumida pelo próprio, e plasmada na ausência de portas do projeto original, destinada a ligar visualmente os espaços internos, bem como no caráter centralizado da planta, aberta para a envolvente e intimamente articulada com os jardins.
+A conjugação de linhas retas e curvas repete-se nos elementos construtivos e decorativos do interior, onde a distribuição das áreas respeita ainda a funcionalidade modernista, reservando o piso térreo para as zonas de serviço, o intermédio para as funções sociais e o terceiro para as zonas íntimas. A ligação à figura de [nome] determina a dimensão cenográfica da casa, assumida pelo próprio, e plasmada na ausência de portas do projeto original, destinada a ligar visualmente os espaços internos, bem como no caráter centralizado da planta, aberta para a envolvente e intimamente articulada com os jardins.
 
-Para além da relevância do promotor do projeto, que habitou a casa durante grande parte da sua vida, esta está igualmente ligada a grandes nomes do modernismo português: José Porto, autor do projeto arquitetónico, Viana de Lima, que detalhou o projeto do interior, e Cassiano Branco, a quem se devem os espaços exteriores. A estes nomes somam-se os dos arquitetos responsáveis pelas alterações posteriores da casa e jardins, incluindo Eduardo Souto de Moura, que traçou os campos de jogos, a piscina e o ginásio, Gonçalo Ribeiro Telles, autor de um estudo dos jardins, e Alexandre Burmester, que projetou a recuperação da casa, distinguida com o Prémio João de Almeida.
+Para além da relevância do promotor do projeto, que habitou a casa durante grande parte da sua vida, esta está igualmente ligada a grandes nomes do modernismo português: [nome], autor do projeto arquitetónico, Viana de Lima, que detalhou o projeto do interior, e [nome], a quem se devem os espaços exteriores. A estes nomes somam-se os dos arquitetos responsáveis pelas alterações posteriores da casa e jardins, incluindo [nome], que traçou os campos de jogos, a piscina e o ginásio, [nome], autor de um estudo dos jardins, e [nome], que projetou a recuperação da casa, distinguida com o Prémio [nome].
 
 A classificação da Casa de Manoel de Oliveira reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao génio do respetivo criador, ao seu valor estético, técnico e material intrínseco e à sua conceção arquitetónica, urbanística e paisagística.
 

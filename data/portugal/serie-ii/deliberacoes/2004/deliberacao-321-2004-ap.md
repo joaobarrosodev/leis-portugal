@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 321/2004 - AP. - Por deliberação do conselho de administração do Centro Hospitalar da Póvoa de Varzim da Vila do Conde de 7 de Janeiro de 2004:
 
-Rui Manuel Marinho Monteiro Sanhudo - nomeado, precedendo concurso interno de acesso limitado, para a categoria de técnico principal de fisioterapia da carreira técnica de diagnóstico e terapêutica do quadro de pessoal deste Centro Hospitalar, com efeitos a partir de 2 de Janeiro de 2004, ficando exonerado da categoria de que eram detentores. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, precedendo concurso interno de acesso limitado, para a categoria de técnico principal de fisioterapia da carreira técnica de diagnóstico e terapêutica do quadro de pessoal deste Centro Hospitalar, com efeitos a partir de 2 de Janeiro de 2004, ficando exonerado da categoria de que eram detentores. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 13 de Janeiro de 2004. - O Presidente do Conselho de Administração, Pedro dos Reis Pedroso de Lima.

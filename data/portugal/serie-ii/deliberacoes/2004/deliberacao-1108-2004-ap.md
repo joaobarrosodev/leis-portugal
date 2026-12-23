@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,18 +88,18 @@ Deliberação n.º 1108/2004 - AP. - Por deliberação da comissão de gestão d
 
 Autorizado o exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, pelo prazo de três meses, aos seguintes enfermeiros e a partir das datas indicadas:
 
-Maria Clara Marques Peixoto Martins, enfermeira especialista, a partir de 16 de Maio de 2004.
+[nome], enfermeira especialista, a partir de 16 de Maio de 2004.
 
-Licínia Maria Gonçalves Neves dos Santos, enfermeira graduada, a partir de 16 de Maio de 2004.
+[nome], enfermeira graduada, a partir de 16 de Maio de 2004.
 
-António Manuel Marques Cavaleiro, enfermeiro graduado, a partir de 16 de Maio de 2004.
+[nome], enfermeiro graduado, a partir de 16 de Maio de 2004.
 
-Vítor José Lourenço Pinto, enfermeiro graduado, a partir de 16 de Maio de 2004.
+[nome], enfermeiro graduado, a partir de 16 de Maio de 2004.
 
-Sara Raquel do Nascimento Fagundes Carvalho, enfermeira do nível 1, a partir de 16 de Maio de 2004.
+[nome], enfermeira do nível 1, a partir de 16 de Maio de 2004.
 
-Rogério Paulo Pereira da Silva, enfermeiro graduado, a partir de 1 de Junho de 2004.
+[nome], enfermeiro graduado, a partir de 1 de Junho de 2004.
 
-Sónia Andreia da Silva Ramos, enfermeira graduada, a partir de 1 de Junho de 2004.
+[nome], enfermeira graduada, a partir de 1 de Junho de 2004.
 
 24 de Maio de 2004. - O Vogal Executivo, José Luís Cardoso Prazeres Pais.

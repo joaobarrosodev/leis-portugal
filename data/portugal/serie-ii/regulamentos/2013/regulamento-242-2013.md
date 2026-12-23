@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,7 +148,7 @@ validation:
 
 Torna-se público que a Assembleia Municipal de Lisboa deliberou, na sua reunião de 18 de junho de 2013, através da Deliberação n.º 66/AM/2013, aprovar o Regulamento Municipal para Reconversão Urbanística das Áreas Urbanas de Génese Ilegal no Município de Lisboa, ao abrigo do disposto na alínea a) do n.º 2 do artigo 53.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, com a redação dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de janeiro, no n.º 2 do artigo 46.º e do artigo 49.º da [Lei n.º 91/95](https://diariodarepublica.pt/dr/detalhe/lei/91-1995-547220), de 2 de setembro, alterada pela [Lei n.º 165/99](https://diariodarepublica.pt/dr/detalhe/lei/165-1999-570563) de 14 de setembro, pela [Lei n.º 64/2003](https://diariodarepublica.pt/dr/detalhe/lei/64-2003-655965), de 23 de agosto e pela [Lei n.º 10/2008](https://diariodarepublica.pt/dr/detalhe/lei/10-2008-247995) de 20 de fevereiro, e que, em cumprimento do estatuído no n.º 4 do artigo 3.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro, republicado pelo [Decreto-Lei n.º 26/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), de 30 de março, agora se publica.
 
-21 de junho de 2013. - O Diretor Municipal (por subdelegação de competências - Despacho n.º 122/P/2011, publicado no Boletim Municipal, n.º 923, de 27 de outubro de 2011), Jorge Catarino Tavares.
+21 de junho de 2013. - O Diretor Municipal (por subdelegação de competências - Despacho n.º 122/P/2011, publicado no Boletim Municipal, n.º 923, de 27 de outubro de 2011), [nome].
 
 Regulamento Municipal para Reconversão Urbanística das Áreas Urbanas de Génese Ilegal
 

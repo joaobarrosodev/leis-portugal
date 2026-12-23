@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 929/2011
 
 Para os devidos efeitos, torna-se público que o aviso n.º 10477/2011, publicado no Diário da República, 2.ª série, n.º 90, de 10 de Maio de 2011, saiu com inexactidão.
 
-Assim, rectifica-se que onde se lê «Luís Manuel Lopes da Costa» deve ler-se «Luís Miguel Lopes da Costa».
+Assim, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 13 de Maio de 2011. - O Presidente da Câmara, Luís Manuel Barbosa Marques Leal.
 

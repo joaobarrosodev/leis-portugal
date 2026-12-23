@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,16 +152,16 @@ Presidente - Doutora Maria Ana de Carvalho Viana Baptista, professora-coordenado
 
 Vogais efectivos:
 
-Doutor João António Esteves Ramos, professor-coordenador do Instituto Politécnico de Leiria.
+Doutor [nome], professor-coordenador do Instituto Politécnico de Leiria.
 
-Doutor Manuel Carlos Gameiro da Silva, professor associado com agregação da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor associado com agregação da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor Silvério João Crespo Marques, professor-coordenador do Instituto Superior de Engenharia.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia.
 
-Licenciado António Manuel Matos Guerra, professor-coordenador do Instituto Superior de Engenharia.
+Licenciado [nome], professor-coordenador do Instituto Superior de Engenharia.
 
-Licenciado Francisco Fernandes Severo, professor-adjunto do Instituto Superior de Engenharia.
+Licenciado [nome], professor-adjunto do Instituto Superior de Engenharia.
 
-Vogal suplente - Mestre Paulo Jorge Martins de Carvalho, professor-adjunto do Instituto Superior de Engenharia.
+Vogal suplente - Mestre [nome], professor-adjunto do Instituto Superior de Engenharia.
 
 22 de Abril de 2005. - A Presidente do Conselho Directivo, Maria Ana de Carvalho Viana Baptista.

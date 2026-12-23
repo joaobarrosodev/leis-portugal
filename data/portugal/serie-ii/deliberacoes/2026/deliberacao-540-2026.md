@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Deliberação n.º 540/2026
 
-O Conselho de Administração da Unidade Local de Saúde (ULS) de Coimbra, E. P. E., em reunião de 5 de março de 2026, ao abrigo das disposições conjugadas do n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, que aprova o Estatuto do Serviço Nacional de Saúde, e dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, todos na sua redação atual, deliberou delegar, com faculdade de subdelegação, no Diretor do Departamento de Gestão Financeira e Património, Dr. Fernando Elísio Pedrosa Cravo, as seguintes competências:
+O Conselho de Administração da Unidade Local de Saúde (ULS) de Coimbra, E. P. E., em reunião de 5 de março de 2026, ao abrigo das disposições conjugadas do n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, que aprova o Estatuto do Serviço Nacional de Saúde, e dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, todos na sua redação atual, deliberou delegar, com faculdade de subdelegação, no Diretor do Departamento de Gestão Financeira e Património, Dr. [nome], as seguintes competências:
 
 No domínio da gestão financeira:
 
@@ -181,7 +183,7 @@ c) Proceder à avaliação de desempenho dos profissionais sob a sua responsabil
 
 a) É autorizada a subdelegação de competências, nos termos legais, no Serviço de Gestão Financeira (SGF) e no Serviço de Gestão do Património (SGP), mediante despacho fundamentado e publicitado.
 
-A presente delegação de competências produz efeitos à data da respetiva nomeação, ficando, por este meio, ratificados todos os atos praticados, no âmbito dos poderes ora delegados, pelo Dr. Fernando Elísio Pedrosa Cravo enquanto Diretor do Departamento de Gestão Financeira e Património.
+A presente delegação de competências produz efeitos à data da respetiva nomeação, ficando, por este meio, ratificados todos os atos praticados, no âmbito dos poderes ora delegados, pelo Dr. [nome] enquanto Diretor do Departamento de Gestão Financeira e Património.
 
 30 de abril de 2026. - A Diretora do Departamento de Desenvolvimento de Pessoas, Dr.ª Regina Helena Lopes Dias Bento.
 

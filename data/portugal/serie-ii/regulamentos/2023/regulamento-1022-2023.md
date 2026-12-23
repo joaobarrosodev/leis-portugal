@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -307,7 +309,7 @@ O/a trabalhador/a em regime de teletrabalho mantém-se afeto à Unidade a que pe
 
 3.3 - Informar atempadamente de quaisquer avarias ou defeitos do equipamento e sistemas utilizados na prestação de trabalho;
 
-3.4 - Sempre que se verifique a necessidade de assistência informática, o/a trabalhador/a deverá solicitar apoio através do endereço de correio eletrónico suporte@cimt.pt, pela extensão n.º 43 ou pelo telefone 927409330, devendo, sempre que possível, o referido apoio ser prestado de modo remoto;
+3.4 - Sempre que se verifique a necessidade de assistência informática, o/a trabalhador/a deverá solicitar apoio através do endereço de correio eletrónico suporte@cimt.pt, pela extensão n.º 43 ou pelo telefone [número], devendo, sempre que possível, o referido apoio ser prestado de modo remoto;
 
 3.5 - O/a trabalhador/a é responsável pelas inerentes despesas decorrentes da má utilização dos equipamentos que lhe foram fornecidos pela CIM do Médio Tejo;
 
@@ -399,9 +401,9 @@ Pedido de Exercício de Funções em Teletrabalho em Regime Esporádico/Ocasiona
 
 Entre a
 
-Comunidade Intermunicipal do Médio Tejo, pessoa coletiva n.º 502106506, com sede em Convento de São Francisco, Av. General Bernardo Faria, Tomar, aqui representada por Victor Miguel Martins Arnaut Pombeiro, na qualidade de Secretário Executivo, titular do Cartão do Cidadão n.º [número], com competências delegadas para o efeito, doravante designado por Entidade Empregadora; e
+Comunidade Intermunicipal do Médio Tejo, pessoa coletiva n.º 502106506, com sede em Convento de São Francisco, Av. General Bernardo Faria, Tomar, aqui representada por [nome], na qualidade de Secretário Executivo, titular do Cartão do Cidadão n.º [número], com competências delegadas para o efeito, doravante designado por Entidade Empregadora; e
 
-XXXXXXXXXXXXXX, portador/a do Cartão de Cidadão n.º XXXXXXXX, válido até XXXXXXX, contribuinte fiscal n.º XXXXXXXX, residente em XXXXXXXXXXXXXXXXXXX, doravante designado por Trabalhador/a.
+XXXXXXXXXXXXXX, portador/a do Cartão de Cidadão n.º XXXXXXXX, válido até XXXXXXX, contribuinte fiscal n.º XXXXXXXX, residente em [morada], doravante designado por Trabalhador/a.
 
 Considerando que:
 
@@ -489,7 +491,7 @@ Fornecimento de equipamentos e Acesso a sistemas
 
 3.3 - Informar atempadamente de quaisquer avarias ou defeitos do equipamento e sistemas utilizados na prestação de trabalho;
 
-3.4 - Sempre que se verifique a necessidade de assistência informática, o/a trabalhador/a deverá solicitar apoio através do endereço de correio eletrónico suporte@cimt.pt, pela extensão n.º 43 ou pelo telefone 927409330, devendo, sempre que possível, o referido apoio ser prestado de modo remoto;
+3.4 - Sempre que se verifique a necessidade de assistência informática, o/a trabalhador/a deverá solicitar apoio através do endereço de correio eletrónico suporte@cimt.pt, pela extensão n.º 43 ou pelo telefone [número], devendo, sempre que possível, o referido apoio ser prestado de modo remoto;
 
 3.5 - O/a trabalhador/a é responsável pelas inerentes despesas decorrentes da má utilização dos equipamentos que lhe foram fornecidos pela CIM do Médio Tejo;
 

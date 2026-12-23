@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1020467756:por
 title: Aviso (extrato) n.º 1334/2026/2
 short_title: null
-summary: Homologação da avaliação final do período experimental dos trabalhadores André Dias Amaral, Artur Jorge Branco Andrade,
-  Cátia Sofia Vieira de Sousa, Christel Lucas Soler Gomes, Joana Elisa Fonseca Correia e Mafalda da Rosa Matos na carreira
-  e categoria de técnico superior.
+summary: Homologação da avaliação final do período experimental dos trabalhadores [nome], [nome], [nome], [nome], [nome] na
+  carreira e categoria de técnico superior.
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +89,9 @@ validation:
 
 # Aviso (extrato) n.º 1334/2026/2
 
-Homologação da avaliação final do período experimental dos trabalhadores André Dias Amaral, Artur Jorge Branco Andrade, Cátia Sofia Vieira de Sousa, Christel Lucas Soler Gomes, Joana Elisa Fonseca Correia e Mafalda da Rosa Matos na carreira e categoria de técnico superior
+Homologação da avaliação final do período experimental dos trabalhadores [nome], [nome], [nome], [nome], [nome] na carreira e categoria de técnico superior
 
-Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, conjugado com o disposto no n.º 5 do artigo 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada e publicada em anexo, torna-se público que, por despacho do Sr. Presidente da Autoridade Nacional de Segurança Rodoviária, Professor Doutor Pedro Clemente, de 11 de dezembro de 2025, foram homologadas as avaliações finais, com sucesso, do período experimental dos trabalhadores André Dias Amaral, Artur Jorge Branco Andrade, Cátia Sofia Vieira de Sousa, Christel Lucas Soler Gomes, Joana Elisa Fonseca Correia e Mafalda da Rosa Matos, na sequência da celebração do Contrato de Trabalho em Funções Públicas por Tempo Indeterminado com esta Autoridade, para o desempenho de funções na carreira e categoria de Técnico Superior.
+Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, conjugado com o disposto no n.º 5 do artigo 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada e publicada em anexo, torna-se público que, por despacho do Sr. Presidente da Autoridade Nacional de Segurança Rodoviária, Professor Doutor Pedro Clemente, de 11 de dezembro de 2025, foram homologadas as avaliações finais, com sucesso, do período experimental dos trabalhadores [nome], [nome], [nome], [nome], [nome], na sequência da celebração do Contrato de Trabalho em Funções Públicas por Tempo Indeterminado com esta Autoridade, para o desempenho de funções na carreira e categoria de Técnico Superior.
 
 23 de dezembro de 2025. - O Chefe da Divisão de Apoio e Desenvolvimento Organizacional, Sérgio Miguel Pimpão Manso.
 

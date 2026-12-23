@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Artur Guilherme Gonçalves Vaz Pimentel, Presidente da Câmara Municipal de Vila
 
 A proposta acima referenciada, que integra o presente aviso, encontra-se também disponível para consulta na Secção de Expediente Geral da Divisão Administrativa e Financeira da Câmara Municipal de Vila Flor, sita na Av. Marechal Carmona em Vila Flor.
 
-Os eventuais contributos podem ser dirigidos ao Presidente da Câmara Municipal de Vila Flor, entregues em mão nas instalações da Câmara Municipal de Vila Flor, ou remetidos pelo correio para a seguinte morada: Avª Marechal Carmona - 5360-303 Vila Flor, ou através do e-mail: daf@municipiovilaflor.pt, ou através do fax: 278512380.
+Os eventuais contributos podem ser dirigidos ao Presidente da Câmara Municipal de Vila Flor, entregues em mão nas instalações da Câmara Municipal de Vila Flor, ou remetidos pelo correio para a seguinte morada: Avª Marechal Carmona - 5360-303 Vila Flor, ou através do e-mail: daf@municipiovilaflor.pt, ou através do fax: [número].
 
 Paços do Concelho de Vila Flor, 11 de Junho de 2010. - O Presidente da Câmara Municipal de Vila Flor, Dr. Artur Guilherme Gonçalves Vaz Pimentel.
 

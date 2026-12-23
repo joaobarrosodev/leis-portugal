@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,63 +104,63 @@ Por deliberação do Conselho de Administração da Administração Regional de 
 
 Autorizada a renovação do contrato de trabalho a termo certo, pelo período de três meses, ao abrigo do n.º 3 artigo 18.º e dos n.º s 3 e 4 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção e aditamentos dados pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março e [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril e [Lei n.º 99/2003](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), de 27 de Agosto, com os seguintes profissionais:
 
-- Isabel Patrícia Martins Araújo - técnica superior de 2.ª classe, serviço social;
+- [nome] - técnica superior de 2.ª classe, serviço social;
 
-- Isa Natacha Sousa Campos Xavier Guerra - técnica de farmácia;
+- [nome] - técnica de farmácia;
 
-- Joana Correia de Freitas - terapeuta ocupacional;
+- [nome] - terapeuta ocupacional;
 
-- Teresa Maria Osório Dias Santos - terapeuta ocupacional;
+- [nome] - terapeuta ocupacional;
 
-- Claudia Vanessa Nunes Leal - enfermeira;
+- [nome] - enfermeira;
 
-- Joana Oliveira Neves - enfermeira;
+- [nome] - enfermeira;
 
-- Inês Susana da Silva e Sousa - enfermeira;
+- [nome] - enfermeira;
 
-- Nidia Raquel Morais Ribeiro - enfermeira;
+- [nome] - enfermeira;
 
-- Ruben Ramiro carvalho Gomes de Almeida - enfermeira;
+- [nome] carvalho [nome] - enfermeira;
 
-- Monica Alexandra Ferreira Alves - enfermeira;
+- [nome] - enfermeira;
 
-- Georgina da Silveira Vasconcelos Moniz - enfermeira;
+- [nome] - enfermeira;
 
-- Joana Isabel Lobo Morais - enfermeira;
+- [nome] - enfermeira;
 
-- Luisa Manuela Figueiredo Ervedosa - enfermeira;
+- [nome] - enfermeira;
 
-- Helder Orlando Pimenta Pereira - enfermeiro;
+- [nome] - enfermeiro;
 
-- Sofia Isabel Sampaio Vilar - enfermeira;
+- [nome] - enfermeira;
 
-- Isabel Patrícia Bernardo da Silva - enfermeira;
+- [nome] - enfermeira;
 
-- José Manuel Morais Meira - enfermeiro;
+- [nome] - enfermeiro;
 
-- Ana Cristina Marques Gonçalves - enfermeira;
+- [nome] - enfermeira;
 
-- Barbara Catarina Ribeiro da Silva - enfermeira;
+- [nome] - enfermeira;
 
-- Teresa Alexandra dos Santos Moreira - enfermeira;
+- [nome] - enfermeira;
 
-- Alcina Susana Gonçalves Godinho Valente - auxiliar de acção médica;
+- [nome] - auxiliar de acção médica;
 
-- Ana Paula Neves Bernardo dos Santos - auxiliar de acção médica;
+- [nome] - auxiliar de acção médica;
 
-- Celeste Maria de Jesus Lopes Mota - auxiliar de acção médica;
+- [nome] - auxiliar de acção médica;
 
-- Cristina Maria Mendes Guedes - auxiliar de acção médica;
+- [nome] - auxiliar de acção médica;
 
-- Maria Goreti da Silva Sousa - auxiliar de acção médica;
+- [nome] - auxiliar de acção médica;
 
-- Lélia Maria Martins Rodrigues - auxiliar de acção médica;
+- [nome] - auxiliar de acção médica;
 
-- Tânia Filipa Gonçalves da Rocha Silva - auxiliar de acção médica;
+- [nome] - auxiliar de acção médica;
 
-- Maria Manuela da Rocha dos Santos - auxiliar de acção médica;
+- [nome] - auxiliar de acção médica;
 
-- Cátia Gonçalves Amorim - auxiliar de acção médica;
+- [nome] - auxiliar de acção médica;
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

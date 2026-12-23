@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ São objectivos próprios do curso de pós-graduação em Gestão da Diversidade
 
 ###### Artigo 4.º — Coordenação
 
-O curso será coordenado por uma comissão científica interdepartamental, formada por membros dos departamentos de História, Antropologia, Sociologia e Psicologia Social, e o seu coordenador científico será a Prof.ª Doutora Ângela Barreto Xavier, cabendo-lhes as seguintes competências:
+O curso será coordenado por uma comissão científica interdepartamental, formada por membros dos departamentos de História, Antropologia, Sociologia e Psicologia Social, e o seu coordenador científico será a Prof.ª [nome], cabendo-lhes as seguintes competências:
 
 1 - Compete à comissão científica interdepartamental:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 Em reunião realizada em nove de janeiro de dois mil e catorze, o Conselho Diretivo da Casa Pia de Lisboa, I. P., nos termos e ao abrigo das disposições conjugadas dos artigos 35.º a 41.º do Código do Procedimento Administrativo, do n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, alterada e republicada pelo [Decreto-Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), de 17 de janeiro, pelo [Decreto-Lei n.º 123/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2012-178817), de 20 junho, pela [Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/lei/24-2012-179571), de 9 de junho e [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro e do artigo 109.º do Código dos Contratos Públicos, aprovado pela [Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/lei/18-2008-249977), de 29 de janeiro, deliberou, na sequência da distribuição pelos seus membros da responsabilidade de gestão e coordenação de áreas de atividade da Casa Pia de Lisboa, I. P., delegar nos seus membros a competência para a prática dos seguintes atos:
 
-1 - Na Presidente, licenciada Maria Cristina Ricardo Inês Fangueiro, a competência para a prática de todos os atos necessários à gestão e coordenação das áreas do acolhimento e ação social, promoção da saúde, promoção cultural e artística, planeamento, comunicação interna e externa e dos assuntos jurídicos e contencioso, tendo em conta os objetivos gerais definidos, incluindo a competência para:
+1 - Na Presidente, licenciada [nome], a competência para a prática de todos os atos necessários à gestão e coordenação das áreas do acolhimento e ação social, promoção da saúde, promoção cultural e artística, planeamento, comunicação interna e externa e dos assuntos jurídicos e contencioso, tendo em conta os objetivos gerais definidos, incluindo a competência para:
 
 1.1 - Aprovar as orientações internas necessárias à concretização do modelo sócio -educativo;
 
@@ -130,7 +132,7 @@ Em reunião realizada em nove de janeiro de dois mil e catorze, o Conselho Diret
 
 1.10 - Coordenar os Centros de Educação e Desenvolvimento da Casa Pia de Lisboa, I. P., que ficam na sua dependência hierárquica, sem prejuízo das competências funcionais delgadas nos outros membros do Conselho Diretivo.
 
-2 - No vice-presidente, licenciado Eduardo Alberto Macedo Vilaça, a competência para a prática de todos os atos necessários à gestão e coordenação das áreas da educação e formação, gestão do património imobiliário e obras e dos recursos humanos, emitindo instruções referentes a matérias relativas às atribuições dos respetivos serviços, tendo em conta os objetivos gerais definidos, incluindo a competência para;
+2 - No vice-presidente, licenciado [nome], a competência para a prática de todos os atos necessários à gestão e coordenação das áreas da educação e formação, gestão do património imobiliário e obras e dos recursos humanos, emitindo instruções referentes a matérias relativas às atribuições dos respetivos serviços, tendo em conta os objetivos gerais definidos, incluindo a competência para;
 
 2.1 - Assegurar a coordenação pedagógica da educação pré-escolar, ensino básico e secundário e formação inicial qualificante de dupla certificação;
 
@@ -178,7 +180,7 @@ c) Celebração de acordos de pagamentos no âmbito da recuperação de rendas v
 
 d) Autorizar a alteração fundamentada de rendas apoiadas nos termos previstos na lei.
 
-3 - No vogal, licenciado José Manuel Martins Lucas, a competência para a prática de todos atos necessários à gestão e coordenação das áreas da gestão financeira e orçamental, contratação pública, dos sistemas de informação, desempenho organizacional, auditoria e qualidade, emitindo instruções referentes a matérias relativas às atribuições dos respetivos serviços, tendo em conta os objetivos gerais definidos, incluindo a competência para;
+3 - No vogal, licenciado [nome], a competência para a prática de todos atos necessários à gestão e coordenação das áreas da gestão financeira e orçamental, contratação pública, dos sistemas de informação, desempenho organizacional, auditoria e qualidade, emitindo instruções referentes a matérias relativas às atribuições dos respetivos serviços, tendo em conta os objetivos gerais definidos, incluindo a competência para;
 
 3.1 - Elaborar os projetos de orçamento de funcionamento e de investimento, tendo em conta os planos de atividades e os programas aprovados, e submete-los à aprovação do Conselho Diretivo;
 

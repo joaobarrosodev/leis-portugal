@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Torna público que, de harmonia com o disposto no artigo 118.º do Código do Pr
 
 Alterações à circulação de trânsito na zona circundante da Praça 5 de Outubro
 
-1 - Colocação de um sinal C1 - "Sentido proibido", na Rua das Vacarias, junto do entroncamento com a Calçada da Praça 5 de Outubro.
+1 - Colocação de um sinal C1 - "Sentido proibido", na Rua das Vacarias, junto do entroncamento com a Calçada [morada] de Outubro.
 
 2 - Colocação de um sinal C11a - "Proibição de virar à direita", na Rua das Vacarias, antes do entroncamento da rua que faz a ligação à Praça 5 de Outubro.
 
@@ -98,13 +100,13 @@ Alterações à circulação de trânsito na zona circundante da Praça 5 de Out
 
 5 - Colocação de um sinal C2 - "Trânsito proibido", na Praça 5 de Outubro, junto do entroncamento com a Rua da Feira.
 
-6 - Colocação de um sinal C11a - "Proibição de virar à direita", na Calçada da Praça 5 de Outubro, antes do entroncamento com a Rua das Vacarias.
+6 - Colocação de um sinal C11a - "Proibição de virar à direita", na Calçada [morada] de Outubro, antes do entroncamento com a Rua das Vacarias.
 
-7 - Colocação de um sinal D1b - "Sentido obrigatório para a esquerda", na Calçada da Praça 5 de Outubro, a seguir ao entroncamento com a Rua das Vacarias.
+7 - Colocação de um sinal D1b - "Sentido obrigatório para a esquerda", na Calçada [morada] de Outubro, a seguir ao entroncamento com a Rua das Vacarias.
 
 8 - Colocação de um sinal D1a - "Sentido obrigatório para a direita", no arruamento situado a Norte da Praça 5 de Outubro, em frente da saída do parque de estacionamento subterrâneo.
 
-9 - Marcação de "lugares para estacionamento" no lado direito da Rua das Vacarias, desde o entroncamento com a Travessa 5 de Outubro até ao cruzamento com a Calçada da Praça 5 de Outubro.
+9 - Marcação de "lugares para estacionamento" no lado direito da Rua das Vacarias, desde o entroncamento com a Travessa 5 de Outubro até ao cruzamento com a Calçada [morada] de Outubro.
 
 10 - Pintura de uma "linha em ziguezague de cor amarela", com cerca de cinco metros, no lado direito da Rua das Vacarias, a seguir ao entroncamento com a Travessa 5 de Outubro.
 
@@ -112,7 +114,7 @@ Alterações à circulação de trânsito na zona circundante da Praça 5 de Out
 
 12 - Retirada do sinal C11a - "Proibição de virar à direita", existente na Travessa 5 de Outubro, antes do entroncamento com a Rua das Vacarias.
 
-13 - Retirada do sinal C3c - "Trânsito proibido a automóveis de mercadorias" existente na Calçada da Praça 5 de Outubro, junto do entroncamento com a Rua das Vacarias.
+13 - Retirada do sinal C3c - "Trânsito proibido a automóveis de mercadorias" existente na Calçada [morada] de Outubro, junto do entroncamento com a Rua das Vacarias.
 
 Para constar se passa o presente edital e outros de integral teor, vão ser afixados nos lugares de estilo e procede-se é sua publicação no Diário da República.
 

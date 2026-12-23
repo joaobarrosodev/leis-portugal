@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 Portaria n.º 874/2004 (2.ª série). - 1.º Declaro a classificação como bem de interesse público da pintura abaixo discriminada, a qual integra o acervo do Museu de Évora, nos termos do disposto no n.º 5 do artigo 15.º, na alínea e) do artigo 17.º e no n.º 2 do artigo 28.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro:
 
-Pintura a óleo sobre madeira representando uma "Lamentação de Cristo Morto", provalmente datável de cerca de 1540-1550, atribuída a Diogo Contreiras. A composição está organizada, em primeiro plano, em torno da figura de Cristo jacente, deitado sobre o sudário, suportado por São João. Ao centro, a Virgem dolorosa, apresenta uma contorção do corpo, caindo desamparada, é apoiada por Maria de Magda. Ao lado da Virgem, a outra Maria de mãos postas reclina-se sobre o corpo de Cristo. Aos pés de Jesus, Maria Madalena olha para Cristo, com a mão esquerda segura-lhe um pé e com a direita toca-lhe na perna esquerda. Num plano intermédio, à esquerda, o Calvário, onde estão dois soldados, duas figuras que parecem ser Judeus e um frade Paulista ou Capuchinho. Em último plano, ao centro e à direita, várias construções arquitectónicas renascentistas;
+Pintura a óleo sobre madeira representando uma "[nome]", provalmente datável de cerca de 1540-1550, atribuída a [nome]. A composição está organizada, em primeiro plano, em torno da figura de Cristo jacente, deitado sobre o sudário, suportado por São João. Ao centro, a Virgem dolorosa, apresenta uma contorção do corpo, caindo desamparada, é apoiada por [nome]. Ao lado da Virgem, a outra Maria de mãos postas reclina-se sobre o corpo de Cristo. Aos pés de Jesus, [nome] olha para Cristo, com a mão esquerda segura-lhe um pé e com a direita toca-lhe na perna esquerda. Num plano intermédio, à esquerda, o Calvário, onde estão dois soldados, duas figuras que parecem ser Judeus e um frade Paulista ou Capuchinho. Em último plano, ao centro e à direita, várias construções arquitectónicas renascentistas;
 
 Dimensão: 110 cmx93 cm.
 

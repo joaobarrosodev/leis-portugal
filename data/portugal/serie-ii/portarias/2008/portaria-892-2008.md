@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,31 +86,31 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea a) do n.º 2 do artigo 294.º do Estatuto dos Militares das Forças Armadas (EMFAR) conjugado com o n.º 3 do artigo 69.º e alínea c) do número 1 do artigo 68.º do mesmo Estatuto, graduar no posto de aspirante a oficial os seguintes militares da classe de Fuzileiros em Regime de Contrato
 
-9824406 Miguel Alexandre dos Mártires Paixão
+[número] [nome]
 
-9600808 Fernando Larcher dos Santos Nogueira
+[número] [nome]
 
-23107 Diogo Luís Palmeira de Sousa Marrecas Ferreira
+[número] [nome]
 
-9602108 Carlos David Conceição Rei
+[número] [nome]
 
-9601208 João Miguel Ferro Constantino
+[número] [nome]
 
-9601908 André Filipe Mendes Meira
+[número] [nome]
 
-9601308 Marcos Jorge Moutinho Sequeira
+[número] [nome]
 
-9600508 Cláudio José Barbosa Rodrigues
+[número] [nome]
 
-9601808 Alexandre Manuel Taveira Campos Reis de Freitas
+[número] [nome]
 
-9602208 Bruno Francisco Lopes da Silva Francisco
+[número] [nome]
 
-9600808 David Nuno Casanova Miguens
+[número] [nome]
 
-9600408 António José Pereira Barbosa
+[número] [nome]
 
-9600308 Filipe David Morgado Peres
+[número] [nome]
 
 que iniciaram o curso de Formação de Oficiais, em 22 de Setembro de 2008, data a partir da qual lhes são devidos os vencimentos do posto de graduação, de acordo com o disposto no número 2 do artigo 68.º do EMFAR.
 

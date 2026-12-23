@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Para os devidos efeitos se declara que o [Aviso n.º 793/2023](https://diariodar
 
 Onde se lê:
 
-«Para os efeitos, previstos na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, faz-se público que foram consolidadas as mobilidade internas na categoria das Assistentes Técnicas, Marília Neves Amaral Montez Silva, Dina Isabel Garcia Duarte Cordeiro e Lília Isabel Batista Durão do Carmo, a auferir a remuneração de 757,01(euro), correspondente à 1.ª posição remuneratória, nível 6.º da tabela remuneratória única, com efeitos a 01 de dezembro de 2022.»
+«Para os efeitos, previstos na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, faz-se público que foram consolidadas as mobilidade internas na categoria das Assistentes Técnicas, [nome], [nome], a auferir a remuneração de 757,01(euro), correspondente à 1.ª posição remuneratória, nível 6.º da tabela remuneratória única, com efeitos a 01 de dezembro de 2022.»
 
 deve-se ler:
 
-«Para os efeitos previstos na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, faz-se público que foram consolidadas as mobilidades internas na categoria das assistentes técnicas Dina Isabel Garcia Duarte Cordeiro, a auferir a remuneração de 809,13(euro), correspondente à 2.ª posição remuneratória, nível 7.º da tabela remuneratória única, e Lília Isabel Batista Durão do Carmo, a auferir a remuneração de 757,01(euro), correspondente à 1.ª posição remuneratória, nível 6.º da tabela remuneratória única. Tendo sido também consolidada a mobilidade intercategorias da coordenadora técnica Marília Neves Amaral Montez Silva, a auferir remuneração de 1163,82(euro), correspondente à 1.ª posição remuneratória, nível 14.º da tabela remuneratória única, com efeitos a 1 de dezembro de 2022.»
+«Para os efeitos previstos na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, faz-se público que foram consolidadas as mobilidades internas na categoria das assistentes técnicas [nome], a auferir a remuneração de 809,13(euro), correspondente à 2.ª posição remuneratória, nível 7.º da tabela remuneratória única, e [nome], a auferir a remuneração de 757,01(euro), correspondente à 1.ª posição remuneratória, nível 6.º da tabela remuneratória única. Tendo sido também consolidada a mobilidade intercategorias da coordenadora técnica [nome], a auferir remuneração de 1163,82(euro), correspondente à 1.ª posição remuneratória, nível 14.º da tabela remuneratória única, com efeitos a 1 de dezembro de 2022.»
 
 13 de janeiro de 2023. - A Vereadora dos Recursos Humanos, Cármen Antunes.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,11 +106,11 @@ Tendo presente o quadro atual de atribuições e competências das autarquias lo
 
 Cabe então às autarquias locais o apoio a atividades culturais de interesse municipal, bem como a projetos ou iniciativas, no âmbito cultural e recreativo, que possam ter um contributo significativo na promoção e afirmação do Município das Lajes do Pico, dando-lhe maior visibilidade nesta área.
 
-Tendo em consideração a dinâmica artístico musical do Município das Lajes do Pico, intitulado Concelho da Música, e tendo presente o atual quadro legal de atribuições e competências das autarquias locais, nomeadamente o estabelecido nos arts. 23.º/2, e) e 33.º/1, u) da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, visando-se apoiar ou comparticipar, pelos meios adequados, no apoio a atividades de interesse municipal, de natureza social e cultural, decidiu proceder a uma redação do Regulamento do Festival da Canção Infantil "Baleia de Marfim".
+Tendo em consideração a dinâmica artístico musical do Município das Lajes do Pico, intitulado Concelho da Música, e tendo presente o atual quadro legal de atribuições e competências das autarquias locais, nomeadamente o estabelecido nos arts. 23.º/2, e) e 33.º/1, u) da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, visando-se apoiar ou comparticipar, pelos meios adequados, no apoio a atividades de interesse municipal, de natureza social e cultural, decidiu proceder a uma redação do Regulamento do Festival da Canção Infantil "[nome] de Marfim".
 
-O Festival da Canção Infantil Baleia de Marfim realiza-se desde 1997, com o objetivo de estimular nas crianças o gosto pela música, através da interpretação de temas originais adequados à sua faixa etária, contribuindo também para o aparecimento de novos autores e compositores de temas musicais infantis.
+O Festival da [nome] realiza-se desde 1997, com o objetivo de estimular nas crianças o gosto pela música, através da interpretação de temas originais adequados à sua faixa etária, contribuindo também para o aparecimento de novos autores e compositores de temas musicais infantis.
 
-Nestes termos, a Câmara Municipal aprova e propõe para futura aprovação por parte da Assembleia Municipal, de acordo com o que resulta da aplicação conjugada dos artigos 241.º da Constituição da República Portuguesa e ao abrigo do artigo 33.º, n.º 1, alínea k) da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, o seguinte projeto de Regulamento do Festival da Canção Infantil "Baleia de Marfim" (e que, apesar de se tratar da aprovação de um regulamento municipal, não contempla matéria ou disposições suscetíveis de afetar de modo direto e imediato direitos e interesses legalmente protegidos dos cidadãos; antes pelo contrário, as matérias que visa concretamente disciplinar relevam de uma manifesta liberalidade do Município, o que, por natureza, não é suscetível de ser ajustado com o universo potencial de interessados a que se destina, não tendo repercussão negativa ou condicionante sobre direitos e interesses legalmente protegidos dos cidadãos. Por consequência, à luz do atualmente disposto nos arts. 100.º e 101.º do novo Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, encontram-se dispensadas quer a audiência de interessados, quer a consulta pública).
+Nestes termos, a Câmara Municipal aprova e propõe para futura aprovação por parte da Assembleia Municipal, de acordo com o que resulta da aplicação conjugada dos artigos 241.º da Constituição da República Portuguesa e ao abrigo do artigo 33.º, n.º 1, alínea k) da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, o seguinte projeto de Regulamento do Festival da Canção Infantil "[nome] de Marfim" (e que, apesar de se tratar da aprovação de um regulamento municipal, não contempla matéria ou disposições suscetíveis de afetar de modo direto e imediato direitos e interesses legalmente protegidos dos cidadãos; antes pelo contrário, as matérias que visa concretamente disciplinar relevam de uma manifesta liberalidade do Município, o que, por natureza, não é suscetível de ser ajustado com o universo potencial de interessados a que se destina, não tendo repercussão negativa ou condicionante sobre direitos e interesses legalmente protegidos dos cidadãos. Por consequência, à luz do atualmente disposto nos arts. 100.º e 101.º do novo Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, encontram-se dispensadas quer a audiência de interessados, quer a consulta pública).
 
 ###### Artigo 1.º — Lei habilitante
 
@@ -116,7 +118,7 @@ O presente Regulamento é elaborado ao abrigo e nos termos do disposto nos artig
 
 ###### Artigo 2.º — Natureza e Fim
 
-1 - O Festival da Canção Infantil "Baleia de Marfim" é uma organização anual da Câmara Municipal das Lajes do Pico que tem como fim:
+1 - O Festival da Canção Infantil "[nome] de Marfim" é uma organização anual da Câmara Municipal das Lajes do Pico que tem como fim:
 
 a) Contribuir para a criação e divulgação de temas musicais inéditos compostos para crianças e por elas interpretados publicamente;
 
@@ -142,7 +144,7 @@ a) Pelo Vereador do Pelouro da Cultura da Câmara Municipal das Lajes do Pico;
 
 b) Pelo Animador Sociocultural da Câmara Municipal das Lajes do Pico;
 
-c) Pelo Maestro da Orquestra do Festival da Canção Infantil "Baleia de Marfim";
+c) Pelo Maestro da Orquestra do Festival da Canção Infantil "[nome] de Marfim";
 
 d) Pelo Maestro do Coro que acompanhará os intérpretes no Festival.
 
@@ -158,9 +160,9 @@ d) Pelo Maestro do Coro que acompanhará os intérpretes no Festival.
 
 ###### Artigo 5.º — Inscrições
 
-1 - A inscrição dos participantes é da responsabilidade dos seus Encarregados de Educação, ou seu representante legal, e deve ser feita através do preenchimento de impresso próprio, apenso a este regulamento, e posteriormente entregue diretamente na Câmara Municipal das Lajes do Pico, ao cuidado da comissão organizadora do Festival da Canção Infantil "Baleia de Marfim", até às 16 horas do último dia do prazo estipulado no número anterior, ou remetida por carta registada com aviso de receção, para a seguinte morada:
+1 - A inscrição dos participantes é da responsabilidade dos seus Encarregados de Educação, ou seu representante legal, e deve ser feita através do preenchimento de impresso próprio, apenso a este regulamento, e posteriormente entregue diretamente na Câmara Municipal das Lajes do Pico, ao cuidado da comissão organizadora do Festival da Canção Infantil "[nome] de Marfim", até às 16 horas do último dia do prazo estipulado no número anterior, ou remetida por carta registada com aviso de receção, para a seguinte morada:
 
-Comissão Organizadora do Festival da Canção Infantil "Baleia de Marfim"
+Comissão Organizadora do Festival da Canção Infantil "[nome] de Marfim"
 
 Câmara Municipal das Lajes do Pico
 
@@ -168,7 +170,7 @@ Convento de São Francisco
 
 9930-135 Lajes do Pico
 
-As inscrições podem também ser entregues por correio eletrónico, devendo ser enviadas para o endereço: baleiademarfim@gmail.com
+As inscrições podem também ser entregues por correio eletrónico, devendo ser enviadas para o endereço: [número]
 
 2 - No ato da inscrição devem ser entregues os seguintes elementos:
 
@@ -182,7 +184,7 @@ d) Gravação percetível da canção, interpretada pelo(s) concorrente(s) em fo
 
 e) Partitura com a melodia (voz e piano) e harmonia cifrada (acordes), assim como a letra da canção colocada corretamente debaixo da melodia, com indicação dos autores.
 
-Caso o encarregado de educação tenha alguma dificuldade na apresentação da partitura cifrada, na criação do arranjo instrumental ou na criação da letra da canção, o mesmo poderá, antecipadamente, contatar a Comissão Organizadora do Festival e solicitar ajuda. O Festival da Canção Infantil "Baleia de Marfim" conta com a colaboração de um banco de compositores e autores disponíveis para ajudar nestas questões.
+Caso o encarregado de educação tenha alguma dificuldade na apresentação da partitura cifrada, na criação do arranjo instrumental ou na criação da letra da canção, o mesmo poderá, antecipadamente, contatar a Comissão Organizadora do Festival e solicitar ajuda. O Festival da Canção Infantil "[nome] de Marfim" conta com a colaboração de um banco de compositores e autores disponíveis para ajudar nestas questões.
 
 f) O arranjo instrumental deverá obedecer à seguinte composição da Orquestra: Piano, Guitarra Elétrica, Viola Acústica, Viola Baixo, Flauta, Trompete, Trombone, Bateria de Jazz e Saxofone Alto;
 
@@ -200,7 +202,7 @@ g) Declaração dos autores autorizando a gravação em áudio e vídeo e divulg
 
 4 - Na Pré-seleção o júri terá em conta a música, a letra e a interpretação apresentada na gravação entregue no ato da inscrição.
 
-5 - Após a seleção das canções finalistas será comunicada a decisão aos Encarregados de Educação, ou representantes legais, dos respetivos intérpretes através de carta registada, telefone (292672405) ou correio eletrónico.
+5 - Após a seleção das canções finalistas será comunicada a decisão aos Encarregados de Educação, ou representantes legais, dos respetivos intérpretes através de carta registada, telefone ([número]) ou correio eletrónico.
 
 ###### Artigo 7.º — Júri
 
@@ -228,7 +230,7 @@ g) A sua adequação à temática proposta "temas infantis".
 
 ###### Artigo 8.º — Prémios
 
-1 - Será vencedora e distinguir-se-á com o prémio principal, 1.º Prémio Baleia de Marfim, em cada uma das categorias a concurso, a criança/ jovem ou o grupo que maior pontuação obtiver por parte dos jurados.
+1 - Será vencedora e distinguir-se-á com o prémio principal, 1.º Prémio [nome], em cada uma das categorias a concurso, a criança/ jovem ou o grupo que maior pontuação obtiver por parte dos jurados.
 
 2 - Serão atribuídos ainda os seguintes prémios:
 
@@ -244,7 +246,7 @@ e) Prémio de Participação, a atribuir a todos os intérpretes concorrentes.
 
 ###### Artigo 9.º — Direitos de Autor
 
-1 - As canções, nomeadamente Música e Letra, a interpretar devem ser inéditas e adequadas ao espírito do evento. Aconselha-se a confirmação do título da canção pelos autores junto da SPA (Sociedade Portuguesa de Autores) - Telef. 213 594 400.
+1 - As canções, nomeadamente Música e Letra, a interpretar devem ser inéditas e adequadas ao espírito do evento. Aconselha-se a confirmação do título da canção pelos autores junto da SPA (Sociedade Portuguesa de Autores) - Telef. [número].
 
 2 - Os participantes do Festival e respetivos autores da letra e música das canções apresentadas aceitam tacitamente, no ato da inscrição, a sua divulgação nos órgãos de comunicação social, nomeadamente na rádio, na televisão, nos canais digitais da Câmara Municipal, e a gravação do Festival, sem que destas situações possam exigir quaisquer direitos.
 

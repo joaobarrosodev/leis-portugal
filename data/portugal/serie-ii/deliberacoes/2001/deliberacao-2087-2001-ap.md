@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 2087/2001 - AP
 
-Deliberação n.º 2087/2001 - AP. - Por deliberação de 25 de Setembro de 2001 do conselho de administração do Hospital de Garcia de Orta, foi autorizado o regime de horário acrescido, quarenta e duas horas semanais, com efeitos a 1 de Outubro de 2001, ao enfermeiro Luís Filipe Pina Godinho.
+Deliberação n.º 2087/2001 - AP. - Por deliberação de 25 de Setembro de 2001 do conselho de administração do Hospital de Garcia de Orta, foi autorizado o regime de horário acrescido, quarenta e duas horas semanais, com efeitos a 1 de Outubro de 2001, ao enfermeiro [nome].
 
 14 de Novembro de 2001. - A Chefe de Secção de Administração de Pessoal, Maria Carmo Martins.

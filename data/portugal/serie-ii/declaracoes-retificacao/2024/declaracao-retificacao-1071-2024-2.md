@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,45 +103,45 @@ Tendo sido publicado com inexatidão o [Aviso n.º 25289/2024/2](https://diariod
 | Grupo | Nome | Índice | Agrupamento de escolas/Escola não agrupada (AE/ENA)/QZP - provimento anterior | Agrupamento de escolas/Escola não agrupada (AE/ENA)/QZP - provimento atual |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Designação | Código | Designação | Código |  |  |  |
-| 100 | Maria Margarida Oliveira Figueirinhas Pinto | 272 | Agrupamento de Escolas D. Pedro IV, Vila do Conde | 150848 | AE da Maia | 152020 |
-| 200 | Cristina Maria Valente Viana | 245 | Agrupamento de Escolas de Santa Iria de Azóia, Loures | 172078 | AE da Maia | 152020 |
-| 200 | Dulcinea Maria Ferreira Silva | 272 | Agrupamento de Escolas Gonçalo Mendes da Maia, Maia | 152031 | AE da Maia | 152020 |
-| 200 | Isabel Cristina Caetano dos Santos | 272 | QZP.09 | QZP.09 | AE da Maia | 152020 |
-| 220 | Lizete Martins Freitas dos Santos | 245 | QZP.09 | QZP.09 | AE da Maia | 152020 |
-| 220 | Maria de Fátima Pacheco Rebelo | 245 | Agrupamento de Escolas de Frazão, Paços de Ferreira | 151488 | AE da Maia | 152020 |
-| 230 | António Manuel Mendes Branco | 218 | Agrupamento de Escolas Eng.º Fernando Pinto de Oliveira, Matosinhos | 152092 | AE da Maia | 152020 |
-| 230 | Diana Neves Seabra da Silva Moreira | 218 | QZP.09 | QZP.09 | AE da Maia | 152020 |
-| 240 | Vítor José Fernandes Dionísio | 370 | Agrupamento de Escolas D. Pedro IV, Vila do Conde | 150848 | AE da Maia | 152020 |
-| 260 | Isabel Cristina Afonso de Carvalho | 299 | Agrupamento de Escolas Gonçalo Mendes da Maia, Maia | 152031 | AE da Maia | 152020 |
-| 300 | Ana Margarida Pereira Caeiro de Medinas Guerra | 245 | Agrupamento de Escolas Eng.º Fernando Pinto de Oliveira, Matosinhos | 152092 | AE da Maia | 152020 |
-| 300 | Maria José Leite Oliveira Faria | 245 | Agrupamento de Escolas de Padrão da Légua, Matosinhos | 151403 | AE da Maia | 152020 |
-| 300 | Sónia Alexandra Seabra Lopes | 245 | QZP.09 | QZP.09 | AE da Maia | 152020 |
-| 320 | Margarida da Silva Amorim | 205 | QZP.63 | QZP.63 | AE da Maia | 152020 |
-| 330 | Cristina da Conceição Rodrigues Nogueiro | 272 | Agrupamento de Escolas do Castêlo da Maia, Maia | 152067 | AE da Maia | 152020 |
-| 330 | Isaura Maria de Sousa Magalhães | 272 | Agrupamento de Escolas da Trofa | 152316 | AE da Maia | 152020 |
-| 330 | Thekla Conceição Ferreira Marques | 272 | Agrupamento de Escolas do Viso, Porto | 150400 | AE da Maia | 152020 |
-| 400 | Jorge Alexandre Abreu de Jesus | 218 | QZP.09 | QZP.09 | AE da Maia | 152020 |
-| 410 | Alexandra Maria Pereira Carneiro | 272 | QZP.09 | QZP.09 | AE da Maia | 152020 |
-| 410 | Maria Amélia Ferreira de Castro | 272 | Agrupamento de Escolas Carolina Michaelis, Porto | 152183 | AE da Maia | 152020 |
-| 410 | Maria Luísa Batista Pacheco Valente | 299 | QZP.20 | QZP.20 | AE da Maia | 152020 |
-| 410 | Miguel David Almeida Magalhães Ferreira da Silva Pais | 245 | QZP.20 | QZP.20 | AE da Maia | 152020 |
-| 420 | Bernardo Luís Pais Borges Rodrigues da Silva | 245 | QZP.23 | QZP.23 | AE da Maia | 152020 |
-| 430 | Carlos Alberto Ribeiro | 245 | Agrupamento de Escolas D. António Taipa, Paços de Ferreira | 150769 | AE da Maia | 152020 |
-| 500 | Ana Maria de Lima Alves da Mota | 245 | Agrupamento de Escolas Abel Salazar, Matosinhos | 151610 | AE da Maia | 152020 |
-| 500 | Célia Fernanda dos Santos Ferreira Ramos | 218 | Agrupamento de Escolas Dr. Vieira de Carvalho, Maia | 152055 | AE da Maia | 152020 |
-| 500 | Francisco Jorge Azevedo Amaro Maciel | 205 | Escola Secundária Almeida Garrett, Vila Nova de Gaia | 400798 | AE da Maia | 152020 |
-| 500 | José Manuel dos Santos dos Santos | 340 | Agrupamento de Escolas do Castêlo da Maia, Maia | 152067 | AE da Maia | 152020 |
-| 510 | Carlos Fernando Bastos da Silva | 370 | Escola Secundária Augusto Gomes, Matosinhos | 400956 | AE da Maia | 152020 |
-| 520 | Marta Alexandra Almeida Vergueiro | 245 | Agrupamento de Escolas de Vilela, Paredes | 151555 | AE da Maia | 152020 |
-| 540 | José Manuel Pinto Ferreira | 272 | Escola Secundária Rocha Peixoto, Póvoa de Varzim | 402680 | AE da Maia | 152020 |
-| 540 | José Pedro de Figueiredo Rebelo de Melo Osório | 235 | Agrupamento de Escolas de Ermesinde, Valongo | 152377 | AE da Maia | 152020 |
-| 540 | Maria Manuel Melo Igrejas | 245 | Escola Secundária João Gonçalves Zarco, Matosinhos | 402011 | AE da Maia | 152020 |
-| 620 | Carlos Jorge Campos de Sá Rodrigues | 245 | Agrupamento de Escolas de Alfena, Valongo | 152365 | AE da Maia | 152020 |
-| 620 | Edgar Pinheiro de Castro Rocha | 245 | Agrupamento de Escolas de Alfena, Valongo | 152365 | AE da Maia | 152020 |
-| 620 | Sara Clavel Sobral Torres Mendonça Santos | 245 | Agrupamento de Escolas de Águas Santas, Maia | 152961 | AE da Maia | 152020 |
-| 910 | Cândida da Luz Bastos de Sousa | 299 | Agrupamento de Escolas Eugénio de Andrade, Porto | 151385 | AE da Maia | 152020 |
-| 910 | Jorge Manuel Pereira Pacheco | 218 | Agrupamento de Escolas Gonçalo Mendes da Maia, Maia | 152031 | AE da Maia | 152020 |
-| 910 | Luísa Carla Laiginha Leal | 218 | Agrupamento de Escolas Rio Arade, Lagoa | 145130 | AE da Maia | 152020 |
+| 100 | [nome] | 272 | Agrupamento de Escolas [nome], Vila do Conde | 150848 | AE da Maia | 152020 |
+| 200 | [nome] | 245 | Agrupamento de Escolas de Santa Iria de Azóia, Loures | 172078 | AE da Maia | 152020 |
+| 200 | [nome] | 272 | Agrupamento de Escolas [nome], Maia | 152031 | AE da Maia | 152020 |
+| 200 | [nome] | 272 | QZP.09 | QZP.09 | AE da Maia | 152020 |
+| 220 | [nome] | 245 | QZP.09 | QZP.09 | AE da Maia | 152020 |
+| 220 | [nome] | 245 | Agrupamento de Escolas [nome], Paços de Ferreira | 151488 | AE da Maia | 152020 |
+| 230 | [nome] | 218 | Agrupamento de Escolas Eng.º [nome], Matosinhos | 152092 | AE da Maia | 152020 |
+| 230 | [nome] | 218 | QZP.09 | QZP.09 | AE da Maia | 152020 |
+| 240 | [nome] | 370 | Agrupamento de Escolas [nome], Vila do Conde | 150848 | AE da Maia | 152020 |
+| 260 | [nome] | 299 | Agrupamento de Escolas [nome], Maia | 152031 | AE da Maia | 152020 |
+| 300 | [nome] | 245 | Agrupamento de Escolas Eng.º [nome], Matosinhos | 152092 | AE da Maia | 152020 |
+| 300 | [nome] | 245 | Agrupamento de Escolas de Padrão da Légua, Matosinhos | 151403 | AE da Maia | 152020 |
+| 300 | [nome] | 245 | QZP.09 | QZP.09 | AE da Maia | 152020 |
+| 320 | [nome] | 205 | QZP.63 | QZP.63 | AE da Maia | 152020 |
+| 330 | [nome] | 272 | Agrupamento de Escolas do Castêlo da Maia, Maia | 152067 | AE da Maia | 152020 |
+| 330 | [nome] | 272 | Agrupamento de Escolas da Trofa | 152316 | AE da Maia | 152020 |
+| 330 | [nome] | 272 | Agrupamento de Escolas do Viso, Porto | 150400 | AE da Maia | 152020 |
+| 400 | [nome] | 218 | QZP.09 | QZP.09 | AE da Maia | 152020 |
+| 410 | [nome] | 272 | QZP.09 | QZP.09 | AE da Maia | 152020 |
+| 410 | [nome] | 272 | Agrupamento de Escolas [nome], Porto | 152183 | AE da Maia | 152020 |
+| 410 | [nome] | 299 | QZP.20 | QZP.20 | AE da Maia | 152020 |
+| 410 | [nome] | 245 | QZP.20 | QZP.20 | AE da Maia | 152020 |
+| 420 | [nome] | 245 | QZP.23 | QZP.23 | AE da Maia | 152020 |
+| 430 | [nome] | 245 | Agrupamento de Escolas [nome], Paços de Ferreira | 150769 | AE da Maia | 152020 |
+| 500 | [nome] | 245 | Agrupamento de Escolas Abel Salazar, Matosinhos | 151610 | AE da Maia | 152020 |
+| 500 | [nome] | 218 | Agrupamento de Escolas Dr. [nome], Maia | 152055 | AE da Maia | 152020 |
+| 500 | [nome] | 205 | Escola Secundária Almeida Garrett, Vila Nova de Gaia | 400798 | AE da Maia | 152020 |
+| 500 | [nome] | 340 | Agrupamento de Escolas do Castêlo da Maia, Maia | 152067 | AE da Maia | 152020 |
+| 510 | [nome] | 370 | Escola Secundária Augusto Gomes, Matosinhos | 400956 | AE da Maia | 152020 |
+| 520 | [nome] | 245 | Agrupamento de Escolas [nome], Paredes | 151555 | AE da Maia | 152020 |
+| 540 | [nome] | 272 | Escola Secundária Rocha Peixoto, Póvoa de Varzim | 402680 | AE da Maia | 152020 |
+| 540 | [nome] | 235 | Agrupamento de Escolas de Ermesinde, Valongo | 152377 | AE da Maia | 152020 |
+| 540 | [nome] | 245 | Escola Secundária João Gonçalves Zarco, Matosinhos | 402011 | AE da Maia | 152020 |
+| 620 | [nome] | 245 | Agrupamento de Escolas de Alfena, Valongo | 152365 | AE da Maia | 152020 |
+| 620 | [nome] | 245 | Agrupamento de Escolas de Alfena, Valongo | 152365 | AE da Maia | 152020 |
+| 620 | [nome] | 245 | Agrupamento de Escolas de Águas Santas, Maia | 152961 | AE da Maia | 152020 |
+| 910 | [nome] | 299 | Agrupamento de Escolas [nome], Porto | 151385 | AE da Maia | 152020 |
+| 910 | [nome] | 218 | Agrupamento de Escolas [nome], Maia | 152031 | AE da Maia | 152020 |
+| 910 | [nome] | 218 | Agrupamento de Escolas Rio Arade, Lagoa | 145130 | AE da Maia | 152020 |
 
 29 de novembro de 2024. - O Diretor, Rui Manuel Oliveira Duarte.
 

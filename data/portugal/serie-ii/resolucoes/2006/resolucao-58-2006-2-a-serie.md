@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Resolução n.º 58/2006 (2.ª série)
 
-Resolução n.º 58/2006 (2.ª série). - Designação do provedor do estudante (resolução CG-20/2006). - Nos termos do disposto no n.º 1 do artigo 5.º do Estatuto do Provedor do Estudante, aprovado em reunião do conselho geral de 27 de Julho de 2005 (resolução CG-22/2005), o conselho geral, na sua reunião de 23 de Maio de 2006, por sua iniciativa, resolveu designar provedor do estudante o Prof. Doutor Luís de Jesus Santos Soares.
+Resolução n.º 58/2006 (2.ª série). - Designação do provedor do estudante (resolução CG-20/2006). - Nos termos do disposto no n.º 1 do artigo 5.º do Estatuto do Provedor do Estudante, aprovado em reunião do conselho geral de 27 de Julho de 2005 (resolução CG-22/2005), o conselho geral, na sua reunião de 23 de Maio de 2006, por sua iniciativa, resolveu designar provedor do estudante o Prof. [nome].
 
 A designação produz efeitos a partir da data em que cessarem as actuais funções do designado.
 
-25 de Maio de 2006. - O Presidente, Luís. J. S. Soares.
+25 de Maio de 2006. - O Presidente, Luís. [nome].

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,6 +144,6 @@ Nestes termos, consideram-se reunidas as condições para emissão de um parecer
 
 4 - Nestes termos, analisado o processo relativo ao pedido de renovação do alvará em causa, e encontrando-se satisfeitas as normas legais atinentes, a Alta Autoridade para a Comunicação Social, de acordo com a alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, delibera renovar o alvará para o exercício de radiodifusão sonora, com a denominação MFM, de que é titular Ediberto Lima - Produções em Vídeo e Filme, Lda.
 
-Esta deliberação foi aprovada por unanimidade, com votos de Artur Portela, Sebastião Lima Rego, José Garibaldi, Amândio de Oliveira, Rui Assis Ferreira, Maria de Lurdes Monteiro e José Sasportes.
+Esta deliberação foi aprovada por unanimidade, com votos de [nome], [nome], [nome], [nome], [nome], [nome].
 
 7 de Junho de 2000. - O Presidente, José Maria Gonçalves Pereira.

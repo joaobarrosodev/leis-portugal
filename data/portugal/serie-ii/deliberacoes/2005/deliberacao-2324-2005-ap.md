@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 2324/2005 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Arcozelo e Boa Nova, Unidade de Arcozelo:
 
-Ana Paula Loureiro Vieira - 3 de Janeiro de 2005.
+[nome] - 3 de Janeiro de 2005.
 
-Sónia Isabel Cardoso Valente - 3 de Janeiro de 2005.
+[nome] - 3 de Janeiro de 2005.
 
 Centro de Saúde dos Carvalhos:
 
-Joaquim Cerqueira Oliveira - 17 de Janeiro de 2005.
+[nome] - 17 de Janeiro de 2005.
 
-Tânia Marlene Conceição Guedes - 17 de Janeiro de 2005.
+[nome] - 17 de Janeiro de 2005.
 
 24 de Maio de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

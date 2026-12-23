@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,13 +106,13 @@ c) Centro de Financiamento e Controlo.
 
 Além da coordenação directa das áreas acima referidas, a Presidente do Conselho Directivo assegura a coordenação geral e as relações com o Governo e com entidades no âmbito internacional.
 
-1.2 - À Vogal do Conselho Directivo Dra. Maria Pulquéria Contente Lúcio:
+1.2 - À Vogal do Conselho Directivo Dra. [nome]:
 
 a) Departamento de Distribuição de Serviços Públicos;
 
 b) Departamento de Gestão Financeira e de Recursos Humanos.
 
-1.3 - À Vogal do Conselho Directivo Dra. Maria Cristina da Silva Simões Bento:
+1.3 - À Vogal do Conselho Directivo Dra. [nome]:
 
 a) Centro de Competências de Simplificação Administrativa e Regulatória;
 
@@ -118,11 +120,11 @@ b) Centro de Competências de Planeamento e Gestão do Conhecimento;
 
 c) Departamento de Gestão Logística e de Contratos.
 
-1.4 - Nas faltas ou impedimentos, a presidente é substituída, sucessivamente, pelas Vogais Dra. Pulquéria Lúcio e Dra. Maria Cristina Bento.
+1.4 - Nas faltas ou impedimentos, a presidente é substituída, sucessivamente, pelas Vogais Dra. [nome]. [nome].
 
 2 - Delegar nos seus membros as competências para a prática dos seguintes actos:
 
-2.1 - Na Presidente do conselho directivo, Dra. Anabela Pedroso, sem prejuízo do estabelecido na segunda parte do n.º 1.1:
+2.1 - Na Presidente do conselho directivo, Dra. [nome], sem prejuízo do estabelecido na segunda parte do n.º 1.1:
 
 a) Na área da gestão geral:
 
@@ -148,7 +150,7 @@ ii) Autorizar a utilização em serviço de veículos próprios de trabalhadores
 
 As competências enunciadas na alínea anterior podem ser subdelegadas nos titulares dos órgãos de estrutura.
 
-2.2 - Na vogal do conselho directivo Dra. Pulquéria Lúcio:
+2.2 - Na vogal do conselho directivo Dra. [nome]:
 
 a) Na área de gestão geral:
 
@@ -190,7 +192,7 @@ vii) Autorizar a utilização em serviço de veículos próprios de trabalhadore
 
 As competências enunciadas nas alíneas b) e c) do n.º 2.2 podem ser subdelegadas nos titulares dos órgãos de estrutura.
 
-2.3 - Na vogal do Conselho Directivo Dra. Maria Cristina Bento:
+2.3 - Na vogal do Conselho Directivo Dra. [nome]:
 
 a) Na área de gestão geral:
 

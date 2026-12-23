@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,23 +88,23 @@ validation:
 
 Torna-se público que por meu despacho de 08.01.2024, foi autorizada a abertura do concurso documental para recrutamento de um Professor Adjunto para a secção de media e Jornalismo, grupo disciplinar de Análise e Discurso Jornalístico, Narrativas e Guião para Jornalismo, Teorias do Jornalismo e Desafios Contemporâneos do Jornalismo, correspondente a um posto de trabalho previsto no mapa de pessoal do Instituto Politécnico de Lisboa/Escola Superior de Comunicação Social do ano 2023, sendo designadas as seguintes individualidades para integrarem o júri:
 
-Presidente: Doutor André do Couto Sendin, Presidente da Escola Superior de Comunicação Social, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.
+Presidente: Doutor [nome], Presidente da Escola Superior de Comunicação Social, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.
 
 Vogais Efetivos:
 
-Doutor Jorge Pedro Sousa, Professor Catedrático da Universidade Fernando Pessoa;
+Doutor [nome], Professor Catedrático da Universidade Fernando Pessoa;
 
-Doutora Isabel Maria do Nascimento Simões Ferreira, Professora Coordenadora Principal da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa;
+Doutora [nome], Professora Coordenadora Principal da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa;
 
-Doutor Gil António Baptista Ferreira, Professor Coordenador com Agregação da Escola Superior de Educação do Instituto Politécnico de Coimbra;
+Doutor [nome], Professor Coordenador com Agregação da Escola Superior de Educação do Instituto Politécnico de Coimbra;
 
-Doutora Helena Laura Dias de Lima, Professora Associada da Faculdade de Letras da Universidade do Porto.
+Doutora [nome], Professora Associada da Faculdade de Letras da Universidade do Porto.
 
 Vogais Suplentes:
 
-Doutor Nelson Troca Zagalo, Professor Catedrático da Universidade de Aveiro;
+Doutor [nome], Professor Catedrático da Universidade de Aveiro;
 
-Doutora Sandra Marisa Lopes Miranda, Professora Coordenadora da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa.
+Doutora [nome], Professora Coordenadora da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa.
 
 8 de janeiro de 2024. - O Presidente do Instituto Politécnico de Lisboa, Prof. Doutor Elmano da Fonseca Margato.
 

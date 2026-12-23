@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:947237585:por
 title: Declaração de Retificação n.º 1059/2025/2
 short_title: null
-summary: Retifica e procede à republicação do Regulamento do Museu Nogueira da Silva da Universidade do Minho, aprovado pelo
-  Despacho n.º 10631/2025, publicado no Diário da República, 2.ª série, n.º 173, de 9 de setembro de 2025.
+summary: Retifica e procede à republicação do Regulamento do Museu [nome] da Universidade do Minho, aprovado pelo Despacho
+  n.º 10631/2025, publicado no Diário da República, 2.ª série, n.º 173, de 9 de setembro de 2025.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Declaração de Retificação n.º 1059/2025/2
 
-Por ter sido divulgado com inexatidão o Despacho n.º 10631/2025, que aprova o Regulamento do Museu Nogueira da Silva da Universidade do Minho, publicado Diário da República, 2.ª série, n.º 173, de 9 de setembro de 2025, procede-se à respetiva retificação, republicando-se integralmente o referido regulamento, na versão corrigida, em anexo à presente declaração de retificação, da qual faz parte integrante.
+Por ter sido divulgado com inexatidão o Despacho n.º 10631/2025, que aprova o Regulamento do Museu [nome] da Universidade do Minho, publicado Diário da República, 2.ª série, n.º 173, de 9 de setembro de 2025, procede-se à respetiva retificação, republicando-se integralmente o referido regulamento, na versão corrigida, em anexo à presente declaração de retificação, da qual faz parte integrante.
 
 Assim:
 
@@ -111,31 +113,31 @@ Publique-se no Diário da República.
 
 31 de outubro de 2025. - O Reitor, Prof. Doutor Rui Manuel Costa Vieira de Castro.
 
-## ANEXO — (Republicação do Regulamento do Museu Nogueira da Silva da Universidade do Minho)
+## ANEXO — (Republicação do Regulamento do Museu [nome] da Universidade do Minho)
 
-«Regulamento do Museu Nogueira da Silva da Universidade do Minho
+«Regulamento do Museu [nome] da Universidade do Minho
 
 Preâmbulo
 
 Uma vertente essencial da Universidade do Minho é constituída pelo seu domínio cultural, o qual se realiza, sobretudo, com o trabalho das Unidades Culturais, coordenadas pelo Conselho Cultural, as quais promovem a cultura, a interação com a sociedade, disponibilizam apoio, serviços e consultoria especializada, são interlocutoras no âmbito da dinamização cultural e no desenvolvimento da arte, dos valores humanísticos e da promoção da dignidade da pessoa humana.
 
-António Augusto Nogueira da Silva, cidadão notável, reconhecido pela sua exemplaridade cívica e incomum generosidade, que contribuiu, pelas dádivas que realizou, para o engrandecimento da cidade de Braga, torna-se, igualmente, referência incontornável para o domínio cultural da Universidade do Minho: em 1975, revelando a sua grandeza de espírito, altruísmo, generosidade e dedicação à cultura, deixou em testamento à Universidade do Minho a sua casa com jardim e um conjunto de importantes obras de arte, cuja aceitação foi autorizada em 13 de março de 1977, por despacho ministerial e entregue à UMinho em 13 de setembro de 1977.
+[nome], cidadão notável, reconhecido pela sua exemplaridade cívica e incomum generosidade, que contribuiu, pelas dádivas que realizou, para o engrandecimento da cidade de Braga, torna-se, igualmente, referência incontornável para o domínio cultural da Universidade do Minho: em 1975, revelando a sua grandeza de espírito, altruísmo, generosidade e dedicação à cultura, deixou em testamento à Universidade do Minho a sua casa com jardim e um conjunto de importantes obras de arte, cuja aceitação foi autorizada em 13 de março de 1977, por despacho ministerial e entregue à UMinho em 13 de setembro de 1977.
 
-O Museu Nogueira da Silva possui uma interessante e variada coleção de Artes Decorativas composta por Cerâmica subdividida em porcelana europeia, porcelana da China de encomenda e de consumo interno e faiança; Mobiliário com peças produzidas desde o séc. XV ao séc. XX; Ourivesaria com pratas de uso civil e litúrgico dos séculos XVI a XX; por Tapeçaria destacando-se a produção Flamenga, de Portalegre e Aubusson; Vidros; Numismática; Medalhística; Vestuário; Documentos Pessoais; Fotografia e Desenho. A coleção de Pintura possui um núcleo estrangeiro onde se destaca um conjunto flamengo do séc. XVI, um tríptico maneirista da Escola de Praga de oficina Dirck de Quade van Ravesteyn de cerca de 1600 e também um núcleo de pintura portuguesa dos séculos XVI a XVIII, incluindo uma grande Ceia de Cristo, de André Gonçalves e um retábulo de Pedro Alexandrino. De Escultura possui um importante núcleo de cerâmica de Jorge Barradas e um interessante conjunto de marfins europeus, japoneses, luso-orientais e hispano-filipinos.
+O Museu [nome] possui uma interessante e variada coleção de Artes Decorativas composta por Cerâmica subdividida em porcelana europeia, porcelana da China de encomenda e de consumo interno e faiança; Mobiliário com peças produzidas desde o séc. XV ao séc. XX; Ourivesaria com pratas de uso civil e litúrgico dos séculos XVI a XX; por Tapeçaria destacando-se a produção Flamenga, de Portalegre e Aubusson; Vidros; Numismática; Medalhística; Vestuário; Documentos Pessoais; Fotografia e Desenho. A coleção de Pintura possui um núcleo estrangeiro onde se destaca um conjunto flamengo do séc. XVI, um tríptico maneirista da Escola de Praga de oficina [nome] de cerca de 1600 e também um núcleo de pintura portuguesa dos séculos XVI a XVIII, incluindo uma grande Ceia de Cristo, de [nome] e um retábulo de [nome]. De Escultura possui um importante núcleo de cerâmica de [nome] e um interessante conjunto de marfins europeus, japoneses, luso-orientais e hispano-filipinos.
 
-No plano internacional, o ICOM (“International Council of Museums” ou Conselho Internacional de Museus), constitui a maior organização internacional de museus e profissionais de museus dedicada à preservação e divulgação da património natural e cultural mundial, do presente e do futuro, tangível e intangível, adotou, por unanimidade, o Código do ICOM, na 15.ª Assembleia Geral do ICOM, reunida em Buenos Aires, Argentina, a 4 de Novembro de 1986 e alterado pela 20.ª Assembleia Geral reunida em Barcelona, Espanha, a 6 de Julho de 2001, o qual constitui um texto fundamental que estabelece os padrões mínimos de conduta e prática profissional para os museus, aos quais o MNS também se vincula.
+No plano internacional, o ICOM (“International Council of Museums” ou Conselho Internacional de Museus), constitui a maior organização internacional de museus e profissionais de museus dedicada à preservação e divulgação da património natural e cultural mundial, do presente e do futuro, tangível e intangível, adotou, por unanimidade, o Código do ICOM, na 15.ª Assembleia Geral do ICOM, reunida em [nome], Argentina, a 4 de Novembro de 1986 e alterado pela 20.ª Assembleia Geral reunida em Barcelona, Espanha, a 6 de Julho de 2001, o qual constitui um texto fundamental que estabelece os padrões mínimos de conduta e prática profissional para os museus, aos quais o MNS também se vincula.
 
-No plano nacional, desde logo, a Constituição da República Portuguesa estabelece no seu artigo 73.º o direito de todos os cidadãos à cultura, sendo o Museu Nogueira da Silva um contributo para a realização desse direito.
+No plano nacional, desde logo, a Constituição da República Portuguesa estabelece no seu artigo 73.º o direito de todos os cidadãos à cultura, sendo o Museu [nome] um contributo para a realização desse direito.
 
-Desde a sua integração na Rede Portuguesa de Museus, que o Museu Nogueira da Silva se rege pela Lei-Quadro dos Museus Portugueses ([Lei n.º 47/2004](https://diariodarepublica.pt/dr/detalhe/lei/47-2004-480516) de 19 de agosto), definindo e aprovando o respetivo Regulamento, a Política de Incorporação, as Normas de Conservação Preventiva e o Plano de Segurança.
+Desde a sua integração na Rede Portuguesa de Museus, que o Museu [nome] se rege pela Lei-Quadro dos Museus Portugueses ([Lei n.º 47/2004](https://diariodarepublica.pt/dr/detalhe/lei/47-2004-480516) de 19 de agosto), definindo e aprovando o respetivo Regulamento, a Política de Incorporação, as Normas de Conservação Preventiva e o Plano de Segurança.
 
 Por seu turno, nos Estatutos da Universidade do Minho, alterados e homologados pelo [Despacho Normativo n.º 15/2021](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/15-2021-165201923), de 16 de junho, publicado no Diário da República, 2.ª série, n.º 115, de 16 de junho, os modelos de gestão das unidades culturais são fixados em regulamento próprio e aprovado pelo Reitor, ao abrigo da competência prevista na alínea s) do n.º 1 do artigo 37.º dos referidos Estatutos.
 
-O Regulamento do Museu Nogueira da Silva foi homologado por Despacho RT-67/2006, de 25 de setembro.
+O Regulamento do Museu [nome] foi homologado por Despacho RT-67/2006, de 25 de setembro.
 
-Volvidos mais de 15 anos sobre a respetiva aprovação e tendo em consideração a necessidade de implementar uma gestão integrada de diferentes Unidades Culturais - a saber, o Museu Nogueira da Silva e a Casa Museu de Monção -, acautelando a possibilidade de existência de uma direção conjunta e da existência de pessoal técnico, administrativo e de gestão igualmente afeto a mais do que uma destas Unidades, importa proceder à revisão dos modelos de gestão atualmente em vigor do referido Museu Nogueira da Silva e da Casa Museu de Monção, nos termos expostos no Despacho RT-78/2023, de 12 de outubro de 2023.
+Volvidos mais de 15 anos sobre a respetiva aprovação e tendo em consideração a necessidade de implementar uma gestão integrada de diferentes Unidades Culturais - a saber, o Museu [nome] e a Casa Museu de Monção -, acautelando a possibilidade de existência de uma direção conjunta e da existência de pessoal técnico, administrativo e de gestão igualmente afeto a mais do que uma destas Unidades, importa proceder à revisão dos modelos de gestão atualmente em vigor do referido Museu [nome] e da Casa Museu de Monção, nos termos expostos no Despacho RT-78/2023, de 12 de outubro de 2023.
 
-Assim, após parecer da Comissão de Trabalhadores e promovida a consulta pública do respetivo projeto, conforme estabelecido no n.º 3 do artigo 110.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, em harmonia com os normativos consagrados sobre esta matéria no Código do Procedimento Administrativo, em especial nos artigos 100.º, n.º 3, alínea c), e 101.º, é, nos termos dos Estatutos da Universidade do Minho, aprovado pelo Reitor(a) da Universidade do Minho, o Regulamento do Museu Nogueira da Silva da Universidade do Minho.
+Assim, após parecer da Comissão de Trabalhadores e promovida a consulta pública do respetivo projeto, conforme estabelecido no n.º 3 do artigo 110.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, em harmonia com os normativos consagrados sobre esta matéria no Código do Procedimento Administrativo, em especial nos artigos 100.º, n.º 3, alínea c), e 101.º, é, nos termos dos Estatutos da Universidade do Minho, aprovado pelo Reitor(a) da Universidade do Minho, o Regulamento do Museu [nome] da Universidade do Minho.
 
 CAPÍTULO I
 
@@ -145,21 +147,21 @@ Artigo 1.º
 
 Leis habilitantes
 
-O presente Regulamento do Museu Nogueira da Silva da Universidade do Minho (RMNS) é elaborado ao abrigo do disposto no artigo 73.º da Constituição da República Portuguesa, nos Estatutos da Universidade do Minho, e na Lei-Quadro dos Museus Portugueses, bem como ainda, no Código de Ética para Museus do ICOM (“International Council of Museums”).
+O presente Regulamento do Museu [nome] da Universidade do Minho (RMNS) é elaborado ao abrigo do disposto no artigo 73.º da Constituição da República Portuguesa, nos Estatutos da Universidade do Minho, e na Lei-Quadro dos Museus Portugueses, bem como ainda, no Código de Ética para Museus do ICOM (“International Council of Museums”).
 
 Artigo 2.º
 
 Objeto e âmbito de aplicação
 
-1 - O RMNS estabelece, em cumprimento do regime jurídico mencionado no artigo anterior, as regras aplicáveis ao MNS relativas à missão e vocação, ao enquadramento orgânico, às funções museológicas, ao horário e regime de acesso público e à gestão de recursos humanos e financeiros, aplicáveis ao Museu Nogueira da Silva, doravante também designado pela sigla «MNS» ou «Museu».
+1 - O RMNS estabelece, em cumprimento do regime jurídico mencionado no artigo anterior, as regras aplicáveis ao MNS relativas à missão e vocação, ao enquadramento orgânico, às funções museológicas, ao horário e regime de acesso público e à gestão de recursos humanos e financeiros, aplicáveis ao Museu [nome], doravante também designado pela sigla «MNS» ou «Museu».
 
-2 - O RMNS aplica-se ao Museu Nogueira da Silva, aos seus órgãos, recursos humanos, visitantes, amigos do Museu, voluntários e outros que com o Museu se relacionem.
+2 - O RMNS aplica-se ao Museu [nome], aos seus órgãos, recursos humanos, visitantes, amigos do Museu, voluntários e outros que com o Museu se relacionem.
 
 Artigo 3.º
 
 Natureza e enquadramento orgânico
 
-1 - O Museu Nogueira da Silva decorre do legado feito à Universidade do Minho por Testamento de António Augusto Nogueira da Silva, datado de 22 de setembro de 1975, cuja aceitação foi autorizada em 13 de março de 1977, por despacho ministerial, e entregue à Universidade do Minho em 13 de setembro de 1977.
+1 - O Museu [nome] decorre do legado feito à Universidade do Minho por Testamento de [nome], datado de 22 de setembro de 1975, cuja aceitação foi autorizada em 13 de março de 1977, por despacho ministerial, e entregue à Universidade do Minho em 13 de setembro de 1977.
 
 2 - O MNS integra-se na orgânica da Universidade do Minho constituindo uma Unidade Cultural da Universidade, nos termos previstos nos respetivos Estatutos, com caráter permanente, sem fins lucrativos, ao serviço da Universidade do Minho e da sociedade, aberta ao público e dotada de uma estrutura organizacional que lhe permite adquirir, conservar, estudar e valorizar um conjunto de bens culturais com objetivos museológicos, científicos, pedagógicos, artísticos, lúdicos e patrimoniais.
 
@@ -167,7 +169,7 @@ Artigo 4.º
 
 Identificação, localização e contactos
 
-1 - O Museu denomina-se Museu Nogueira da Silva, também designado pela sigla «MNS».
+1 - O Museu denomina-se Museu [nome], também designado pela sigla «MNS».
 
 2 - O MNS localiza-se na casa que pertenceu ao instituidor do Legado, sita na Avenida Central, n.º 61, 4710-228, Braga, podendo, por despacho do(a) Reitor(a) da UMinho, ser-lhe afetos outros espaços da UMinho para desenvolvimento da sua missão e objetivos.
 
@@ -175,13 +177,13 @@ Identificação, localização e contactos
 
 4 - O endereço de correio eletrónico do MNS é sec@mns.uminho.pt.
 
-5 - O telefone do MNS é +351 253 601275/76/77/78.
+5 - O telefone do MNS é +[número]/76/77/78.
 
 Artigo 5.º
 
 Logótipo
 
-O Museu Nogueira da Silva tem um logótipo próprio, aprovado por despacho Reitoral, que o identifica em qualquer local e em qualquer suporte em que seja aplicado.
+O Museu [nome] tem um logótipo próprio, aprovado por despacho Reitoral, que o identifica em qualquer local e em qualquer suporte em que seja aplicado.
 
 CAPÍTULO II
 
@@ -263,7 +265,7 @@ Incorporação
 
 1 - A incorporação corresponde à integração formal de um bem cultural no acervo do MNS.
 
-2 - A Política de Incorporação do Museu Nogueira da Silva é definida em documento próprio, aprovado pelo(a) Reitor(a), sob proposta do(a) Diretor(a) do Museu, ouvido o Conselho Consultivo do MNS, devendo ser revisto e atualizado, pelo menos, de cinco em cinco anos, nos termos da Lei-Quadro dos Museus Portugueses.
+2 - A Política de Incorporação do Museu [nome] é definida em documento próprio, aprovado pelo(a) Reitor(a), sob proposta do(a) Diretor(a) do Museu, ouvido o Conselho Consultivo do MNS, devendo ser revisto e atualizado, pelo menos, de cinco em cinco anos, nos termos da Lei-Quadro dos Museus Portugueses.
 
 3 - Além das coleções existentes podem ser incorporadas novas coleções ou objetos museológicos, de acordo com a política prevista no número anterior.
 
@@ -297,7 +299,7 @@ Conservação
 
 5 - As intervenções de restauro nos bens culturais só podem ser efetuadas por técnicos(as) qualificados(as).
 
-6 - As normas e procedimentos de conservação devem observar o que está estipulado no Plano de Conservação Preventiva do Museu Nogueira da Silva, conforme estabelecido na Lei-Quadro dos Museus Portugueses.
+6 - As normas e procedimentos de conservação devem observar o que está estipulado no Plano de Conservação Preventiva do Museu [nome], conforme estabelecido na Lei-Quadro dos Museus Portugueses.
 
 Artigo 12.º
 
@@ -371,7 +373,7 @@ b) Assegurar o cumprimento das atribuições do MNS e das funções museológica
 
 c) Dirigir os serviços do MNS;
 
-d) Definir, dentro das linhas gerais da política científica, cultural e pedagógica da UMinho, a política global e setorial do Museu Nogueira da Silva, com o apoio do Conselho Consultivo;
+d) Definir, dentro das linhas gerais da política científica, cultural e pedagógica da UMinho, a política global e setorial do Museu [nome], com o apoio do Conselho Consultivo;
 
 e) Cumprir o regime jurídico decorrente da Lei-Quadro dos Museus Portugueses, do Código de Ética para Museus do ICOM, dos Estatutos, Regulamentos, Códigos de Conduta e demais atos normativos da Universidade do Minho e do presente Regulamento;
 
@@ -725,7 +727,7 @@ Artigo 34.º
 
 Acesso à informação e documentação
 
-1 - O Museu Nogueira da Silva facultará, sempre que possível, a informação (fotográfica ou documental) aos investigadores(as) e instituições que o solicitarem por escrito.
+1 - O Museu [nome] facultará, sempre que possível, a informação (fotográfica ou documental) aos investigadores(as) e instituições que o solicitarem por escrito.
 
 2 - Para apresentações públicas ou publicações deverá ser pedida a respetiva autorização.
 
@@ -845,7 +847,7 @@ Artigo 41.º
 
 Coleções
 
-O Museu Nogueira da Silva incorpora, na atualidade, as seguintes coleções:
+O Museu [nome] incorpora, na atualidade, as seguintes coleções:
 
 a) Coleção de pintura;
 
@@ -865,7 +867,7 @@ h) Coleção de Leques;
 
 i) Coleção de Vidros;
 
-j) Coleção Maria Ondina;
+j) Coleção [nome];
 
 k) Coleção de vestuário;
 
@@ -917,7 +919,7 @@ Cedência de espaços
 
 a) A Sala de Serviço Educativo do rés-do-chão, um espaço polivalente com a capacidade para cerca de 50 pessoas;
 
-b) A Sala Jorge Barradas, situada no primeiro piso, para cerca de 70 pessoas;
+b) A Sala [nome], situada no primeiro piso, para cerca de 70 pessoas;
 
 c) O Jardim para cerca de 150 pessoas sentadas.
 
@@ -937,7 +939,7 @@ Artigo 47.º
 
 Norma revogatória
 
-É revogado o Regulamento Interno do Museu Nogueira da Silva, aprovado por Despacho RT-67/2006, de 25 de setembro.
+É revogado o Regulamento Interno do Museu [nome], aprovado por Despacho RT-67/2006, de 25 de setembro.
 
 Artigo 48.º
 

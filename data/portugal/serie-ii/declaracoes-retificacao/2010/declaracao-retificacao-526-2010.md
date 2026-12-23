@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -269,19 +271,19 @@ EPS = entrevista profissional de selecção.
 
 23 - Composição do júri:
 
-Presidente: Dr.ª Filipa Miguela Meira Guimarães da Costa, chefe de divisão Jurídica, sendo substituída nas faltas e impedimentos pelo 1.º vogal efectivo.
+Presidente: Dr.ª [nome], chefe de divisão Jurídica, sendo substituída nas faltas e impedimentos pelo 1.º vogal efectivo.
 
 Vogais efectivos:
 
-Dr.ª Manuela Amaral da Silva Espojeira, chefe de divisão Administrativa e de Pessoal.
+Dr.ª [nome], chefe de divisão Administrativa e de Pessoal.
 
-Judite Carolina Adães Sá Barbosa Couto Pereira, chefe de divisão de Finanças.
+[nome], chefe de divisão de Finanças.
 
 Vogais suplentes:
 
-Dr.ª Patrícia Alexandra da Costa Serra, técnica superior (área de psicologia das organizações).
+Dr.ª [nome], técnica superior (área de psicologia das organizações).
 
-Dr.ª Elsa Mónica Ferreira de Sá, técnica superior (área de contabilidade).
+Dr.ª [nome], técnica superior (área de contabilidade).
 
 24 - Posicionamento remuneratório: nos termos do artigo 55.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, e ainda conforme a [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de Dezembro, e o [Decreto Regulamentar n.º 14/2008](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/14-2008-454506), de 31 de Julho, o posicionamento dos trabalhadores recrutados numa das posições remuneratórias da categoria é objecto de negociação com a entidade empregadora pública e terá lugar imediatamente após o termo do procedimento concursal.
 

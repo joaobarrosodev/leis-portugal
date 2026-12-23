@@ -4,7 +4,7 @@ id: pt:dre:1692589:por
 title: Declaração de Rectificação n.º 735/2010
 short_title: null
 summary: Rectifica a Portaria n.º 218/2010, publicada no Diário da República, 2.ª série, de 19 de Março, que classifica o
-  Solar do Conde de Bolhão como monumento de interesse público
+  Solar do [nome] como monumento de interesse público
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ Assim, onde se lê
 
 «Artigo único
 
-É classificado como Monumento de Interesse Público (MIP) o Solar do Conde de Bolhão, freguesia de Ildefonso, concelho e distrito do Porto e fixada a respectiva Zona Especial de Protecção, conforme planta de delimitação constante do anexo à presente portaria e da qual faz parte integrante.»
+É classificado como Monumento de Interesse Público (MIP) o Solar do [nome], freguesia de Ildefonso, concelho e distrito do Porto e fixada a respectiva Zona Especial de Protecção, conforme planta de delimitação constante do anexo à presente portaria e da qual faz parte integrante.»
 
 deve ler-se:
 
 «Artigo 1.º
 
-É classificado como Monumento de Interesse Público (MIP) o Solar do Conde de Bolhão, freguesia de Santo Ildefonso, concelho e distrito do Porto.
+É classificado como Monumento de Interesse Público (MIP) o Solar do [nome], freguesia de Santo Ildefonso, concelho e distrito do Porto.
 
 Artigo 2.º
 

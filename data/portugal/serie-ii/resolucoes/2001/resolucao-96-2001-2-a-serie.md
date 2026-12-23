@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Resolução n.º 96/2001 (2.ª série)
 
-Resolução n.º 96/2001 (2.ª série). - Pela resolução n.º 42/SP/2000, da secção pedagógica do senado, em reunião de 28 de Novembro de 2000, foi alterado o artigo 2.º da resolução n.º 22/SP/92, publicada no Diário da República, 2.ª série, n.º 25, de 30 de Janeiro de 1993, relativa ao Regulamento do Prémio Teresa Fonseca, da Faculdade de Ciências desta Universidade, que passa a ter a seguinte redacção "2.º O Prémio Teresa Fonseca é constituído pela quantia de 150 000$, retirados de um fundo depositado para o efeito numa conta bancária à ordem da Faculdade de Ciências do Porto."
+Resolução n.º 96/2001 (2.ª série). - Pela resolução n.º 42/SP/2000, da secção pedagógica do senado, em reunião de 28 de Novembro de 2000, foi alterado o artigo 2.º da resolução n.º 22/SP/92, publicada no Diário da República, 2.ª série, n.º 25, de 30 de Janeiro de 1993, relativa ao Regulamento do Prémio [nome], da Faculdade de Ciências desta Universidade, que passa a ter a seguinte redacção "2.º O Prémio [nome] é constituído pela quantia de 150 000$, retirados de um fundo depositado para o efeito numa conta bancária à ordem da Faculdade de Ciências do Porto."
 
 27 de Julho de 2001. - O Reitor, José Ângelo Novais Barbosa.

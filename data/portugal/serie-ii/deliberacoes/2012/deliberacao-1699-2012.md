@@ -4,7 +4,7 @@ id: pt:dre:1269216:por
 title: Deliberação n.º 1699/2012
 short_title: null
 summary: Denúncia do contrato de trabalho em funções públicas por tempo indeterminado apresentado pelo enfermeiro especialista
-  Valdemar da Silva Cruz
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 1699/2012
 
-Por deliberação de 7 de novembro de 2012 do Conselho de Administração do Hospital Distrital da Figueira da Foz, EPE., foi autorizado o pedido de denúncia do contrato de trabalho em Funções Públicas por tempo indeterminado apresentado pelo Enfermeiro Especialista, Valdemar da Silva Cruz do mapa residual de pessoal, nos termos do disposto na alínea d) do n.º 1 do artigo n.º 37 da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, com efeitos a 26 de setembro de 2012.
+Por deliberação de 7 de novembro de 2012 do Conselho de Administração do Hospital Distrital da Figueira da Foz, EPE., foi autorizado o pedido de denúncia do contrato de trabalho em Funções Públicas por tempo indeterminado apresentado pelo Enfermeiro Especialista, [nome] do mapa residual de pessoal, nos termos do disposto na alínea d) do n.º 1 do artigo n.º 37 da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, com efeitos a 26 de setembro de 2012.
 
 (Isento de fiscalização do Tribunal de Contas.)
 

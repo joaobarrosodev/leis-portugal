@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,28 +88,28 @@ Deliberação n.º 639/2004 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Campanhã:
 
-Maria Fernanda Almeida Moreira Marques - início em 14 de Novembro de 2003.
+[nome] - início em 14 de Novembro de 2003.
 
 Centro de Saúde de Modivas:
 
-Clarisse Conceição Carvalho Monteiro Sousa - início em 13 de Novembro de 2003.
+[nome] - início em 13 de Novembro de 2003.
 
 Centro de Saúde dos Carvalhos:
 
-Filomena Maria Santos Silva - início em 13 de Novembro de 2003.
+[nome] - início em 13 de Novembro de 2003.
 
-Maria Conceição Tavares Silva - início em 13 de Novembro de 2003.
+[nome] - início em 13 de Novembro de 2003.
 
 Centro de Saúde de Paranhos:
 
-Laurinda Lima Martins Teixeira - início em 13 de Novembro de 2003.
+[nome] - início em 13 de Novembro de 2003.
 
-Maria de Lurdes Silva Noval - início em 13 de Novembro de 2003.
+[nome] - início em 13 de Novembro de 2003.
 
-Vânia Emanuela Moreira Silva - início em 14 de Novembro de 2003.
+[nome] - início em 14 de Novembro de 2003.
 
 Centro de Saúde das Termas de São Vicente:
 
-Isaura Natalina Rocha Cancela - início em 15 de Dezembro de 2003.
+[nome] - início em 15 de Dezembro de 2003.
 
 4 de Março de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

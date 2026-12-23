@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1724/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 31 de Julho de 2002:
 
-Cecília Maria dos Santos Oliveira, enfermeira do nível 1 - autorizada a praticar o regime de horário acrescido, quarenta e duas horas semanais, no período de 1 de Julho a 31 de Dezembro de 2002.
+[nome], enfermeira do nível 1 - autorizada a praticar o regime de horário acrescido, quarenta e duas horas semanais, no período de 1 de Julho a 31 de Dezembro de 2002.
 
 1 de Agosto de 2002. - O Director, Jorge Manuel Simões Guerra e Paz.

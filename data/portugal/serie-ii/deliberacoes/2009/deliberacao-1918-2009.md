@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,17 +92,17 @@ Pe. Albino José da Silva Carneiro, Presidente da Câmara Municipal de Vieira do
 
 1.-Consplu-Sociedade de Construções, S.A;
 
-2.- Arlindo Correia & Filhos, S.A;
+2.- [nome] & Filhos, S.A;
 
 3.-Freitas & Costa, Lda.;
 
 4.- FDO- Construções S.A;
 
-5.-Sá Machado & Filhos, S. A.;
+5.-[nome] & Filhos, S. A.;
 
-6.- Imobiliária Abreu & Barroso, S. A.;
+6.- [nome] & Barroso, S. A.;
 
-7.-Felber II- Construtora Lda.;
+7.-Felber II- [nome].;
 
 8.- Barros & Vieira, Lda.
 

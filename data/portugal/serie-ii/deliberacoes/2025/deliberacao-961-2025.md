@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:926353722:por
 title: Deliberação n.º 961/2025
 short_title: null
-summary: Designa a mestre, Leonor Larguinho Maurício Salgueiro, no cargo de coordenadora do Núcleo de Apoio à Gestão e Inovação
-  do Departamento de Formação Profissional.
+summary: Designa a mestre, [nome], no cargo de coordenadora do Núcleo de Apoio à Gestão e Inovação do Departamento de Formação
+  Profissional.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,39 +105,13 @@ A necessidade de refletir na sua organização interna o entendimento do IEFP, I
 
 2 - Criar o Núcleo de Apoio à Gestão e Inovação, na dependência do Departamento de Formação Profissional, com a designação, classificação e competências constantes dos anexos 1 e 2 que fazem parte integrante da presente deliberação;
 
-3 - Designar, em regime de substituição e até à conclusão do respetivo procedimento concursal para da função, cargo ou categoria de origem, conforme previsto no artigo 31.º do EPD, a mestre, Leonor Larguinho Maurício Salgueiro, que detém a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo, como Coordenadora de Núcleo do Núcleo de Apoio à Gestão e Inovação do Departamento de Formação Profissional, dos Serviços Centrais do IEFP, I. P., cargo de direção intermédia de 2.º grau.
+3 - Designar, em regime de substituição e até à conclusão do respetivo procedimento concursal para da função, cargo ou categoria de origem, conforme previsto no artigo 31.º do EPD, a mestre, [nome], que detém a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo, como Coordenadora de Núcleo do Núcleo de Apoio à Gestão e Inovação do Departamento de Formação Profissional, dos Serviços Centrais do IEFP, I. P., cargo de direção intermédia de 2.º grau.
 
 A presente deliberação produz efeitos a partir de 1 de maio de 2025
 
 Nota Curricular
 
-Leonor Larguinho Maurício Salgueiro
-
-Experiência Profissional:
-
-Desde junho 2024, técnica superior, do Departamento de Recursos Humanos, do Instituto do Emprego e Formação Profissional, IP (IEFP, IP);
-
-No período compreendido entre janeiro 2019 e maio 2024, técnica superior, do Departamento de Formação Profissional, do Instituto do Emprego e Formação Profissional, IP (IEFP, IP);
-
-No período compreendido entre novembro 2012 e dezembro 2018, técnica superior, do Centro de Emprego Sul Tejo - Serviço de Emprego do Montijo, do Instituto do Emprego e Formação Profissional, IP (IEFP, IP);
-
-No período compreendido entre setembro 2010 e novembro 2012, exerceu o cargo de Diretora de Centro do Centro de Emprego de Moscavide, do Instituto do Emprego e Formação Profissional, IP;
-
-No período compreendido entre maio 1997 e setembro 2010, Conselheira de Orientação Profissional, no Centro de Emprego do Montijo, do Instituto do Emprego e Formação Profissional, IP;
-
-Educação:
-
-2016/2023
-
-Mestrado em Ciências em Emoções, ISCTE - Instituto Universitário de Lisboa;
-
-2003/2004
-
-Pós-Graduação em Gestão de Recursos Humanos, INDEG - ISCTE Executive Education;
-
-1990/1995
-
-Licenciatura em Psicologia - Orientação Escolar e Profissional (pré Bolonha), pela Faculdade de Psicologia e Ciências da Educação - Universidade de Lisboa.
+[…]
 
 ## ANEXO 1 — Serviços Centrais (SC)
 

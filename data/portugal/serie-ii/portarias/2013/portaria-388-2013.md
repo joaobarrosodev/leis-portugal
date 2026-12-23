@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ validation:
 
 # Portaria n.º 388/2013
 
-A Escola Primária do Cedro, projetada pelo arquiteto Fernando Távora e erguida em 1958-60, representa um dos contributos pioneiros para o desenvolvimento da arquitetura contemporânea em Portugal, na sequência do 1.º Congresso Nacional de Arquitetura de 1948 e da progressiva adoção das teses modernistas. A sua conceção reflete bem a busca de Távora, constante ao longo da sua obra, de uma arquitetura "natural" e orgânica, harmonizadora do espaço onde se insere e de elevada responsabilidade social, bem como o destacado papel do arquiteto no decorrer do Inquérito à Arquitetura Popular Portuguesa de 1955-57.
+A Escola Primária do Cedro, projetada pelo arquiteto [nome] e erguida em 1958-60, representa um dos contributos pioneiros para o desenvolvimento da arquitetura contemporânea em Portugal, na sequência do 1.º Congresso Nacional de Arquitetura de 1948 e da progressiva adoção das teses modernistas. A sua conceção reflete bem a busca de Távora, constante ao longo da sua obra, de uma arquitetura "natural" e orgânica, harmonizadora do espaço onde se insere e de elevada responsabilidade social, bem como o destacado papel do arquiteto no decorrer do Inquérito à Arquitetura Popular Portuguesa de 1955-57.
 
-Perfeitamente integrada na malha regular do Bairro da Quinta do Cedro, de construção coeva, a escola organiza-se em torno do amplo corpo da sala polivalente, a partir da qual se desenvolvem os volumes das salas de aula distribuídos em dois núcleos e abertos sobre os recreios e o pequeno parque anexo. O projeto joga com as distintas escalas dos edifícios, remetendo por vezes para a influência de Alvar Aalto, e com a fusão entre a linguagem moderna e os elementos tradicionais, assumindo aqui o lugar de cruzamento entre a arquitetura vernacular e a arquitetura internacional de cunho modernista. A soma das diversas tendências configura um edifício de escala humanizada, em diálogo com o bairro onde se implanta e com os seus condicionamentos concretos, constituindo uma das obras mais exemplares do percurso de Fernando Távora.
+Perfeitamente integrada na malha regular do Bairro da Quinta do Cedro, de construção coeva, a escola organiza-se em torno do amplo corpo da sala polivalente, a partir da qual se desenvolvem os volumes das salas de aula distribuídos em dois núcleos e abertos sobre os recreios e o pequeno parque anexo. O projeto joga com as distintas escalas dos edifícios, remetendo por vezes para a influência de [nome], e com a fusão entre a linguagem moderna e os elementos tradicionais, assumindo aqui o lugar de cruzamento entre a arquitetura vernacular e a arquitetura internacional de cunho modernista. A soma das diversas tendências configura um edifício de escala humanizada, em diálogo com o bairro onde se implanta e com os seus condicionamentos concretos, constituindo uma das obras mais exemplares do percurso de [nome].
 
 A classificação da Escola Primária do Cedro reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao génio do respetivo criador, ao seu valor estético, técnico e material intrínseco e à sua conceção arquitetónica e urbanística.
 

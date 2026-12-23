@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -271,7 +273,7 @@ c) Monta-cargas, seis anos.
 
 ###### Artigo 11.º — Acidentes
 
-1 - As EMA e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à CMF todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vítimas mortais.
+1 - [nome] e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à CMF todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vítimas mortais.
 
 2 - Sempre que dos acidentes resultem mortes, feridos graves ou prejuízos materiais importantes, deve a instalação ser imobilizada e selada, até ser feita uma inspecção às instalações a fim de ser elaborado um relatório técnico que faça a descrição pormenorizada do acidente.
 
@@ -385,7 +387,7 @@ O produto das coimas aplicadas pelo presidente da Câmara Municipal reverte para
 
 1 - A competência para a fiscalização do cumprimento das disposições relativas às instalações previstas neste diploma compete à CMF, sem prejuízo das competências atribuídas por lei a outras entidades.
 
-2 - O disposto no número anterior não prejudica a execução das acções necessárias à realização de auditorias às EMA e EI no âmbito das competências atribuídas à DGE.
+2 - O disposto no número anterior não prejudica a execução das acções necessárias à realização de auditorias às [nome] no âmbito das competências atribuídas à DGE.
 
 ###### Artigo 24.º — Procedimentos de controlo
 
@@ -393,11 +395,11 @@ O produto das coimas aplicadas pelo presidente da Câmara Municipal reverte para
 
 2 - A primeira lista a apresentar pelos instaladores nos termos do número anterior deve incluir todas as instalações colocadas em serviço após a publicação do [Decreto-Lei n.º 295/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-1998-241646), de 22 de Setembro.
 
-3 - As EMA devem entregar à CMF, em Janeiro de cada ano, uma lista em suporte informático com todas as instalações de cuja manutenção estão encarregadas.
+3 - [nome] devem entregar à CMF, em Janeiro de cada ano, uma lista em suporte informático com todas as instalações de cuja manutenção estão encarregadas.
 
 4 - As listas referidas nos números anteriores devem conter as referências dos processos, bem como a localização dos edifícios ou estabelecimentos onde estão instalados.
 
-5 - As EMA devem participar imediatamente à CMF e à EI, por escrito, sempre que assumam a manutenção de uma instalação, procedendo de igual modo logo que cesse esse encargo.
+5 - [nome] devem participar imediatamente à CMF e à EI, por escrito, sempre que assumam a manutenção de uma instalação, procedendo de igual modo logo que cesse esse encargo.
 
 ### CAPÍTULO VI — Disposições finais
 

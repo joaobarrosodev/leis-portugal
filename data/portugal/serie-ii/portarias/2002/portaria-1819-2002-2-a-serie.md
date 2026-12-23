@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 1819/2002 (2.ª série)
 
-Portaria n.º 1819/2002 (2.ª série). - Considerando que o licenciado Eduardo Alfredo Pereira Rafael Leandro, inspector superior do quadro de pessoal do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho, exercendo funções dirigentes desde 21 de Junho de 1993, sucessivamente em regime de comissão de serviço e gestão corrente, reúne os requisitos legais para provimento na categoria de inspector superior principal, da carreira de inspecção superior, e requereu a criação do correspondente lugar;
+Portaria n.º 1819/2002 (2.ª série). - Considerando que o licenciado [nome], inspector superior do quadro de pessoal do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho, exercendo funções dirigentes desde 21 de Junho de 1993, sucessivamente em regime de comissão de serviço e gestão corrente, reúne os requisitos legais para provimento na categoria de inspector superior principal, da carreira de inspecção superior, e requereu a criação do correspondente lugar;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 3, 5, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

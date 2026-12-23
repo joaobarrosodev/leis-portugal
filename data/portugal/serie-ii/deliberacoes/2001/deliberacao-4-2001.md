@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,4 +126,4 @@ Deliberação n.º 4/2001. - Ao abrigo do disposto nos n.os 2 e 4 do despacho n.
 
 4 - A presente deliberação ratifica todos os actos praticados no âmbito das competências e dos poderes subdelegados e delegados pelo subdirector-geral de Veterinária.
 
-7 de Dezembro de 2000. - O Conselho Administrativo: Francisco José Capela do Carmo Reis - Henrique Luís Rodrigues Sales Henriques - Aida Sebastião Palminha - José Augusto Cardoso Resende.
+7 de Dezembro de 2000. - O Conselho Administrativo: [nome] - Henrique Luís Rodrigues Sales Henriques - [nome] - [nome].

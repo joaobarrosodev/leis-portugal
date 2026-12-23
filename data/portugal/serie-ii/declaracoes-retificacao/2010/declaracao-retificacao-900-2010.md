@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 900/2010
 
-Por ter sido publicado com inexactidão o aviso n.º 8070/2010, no Diário da República, 2.ª série, n.º 78, de 22 de Abril de 2010, referente às nomeações e transferências dos educadores de infância e docentes do 1.º ciclo, com efeitos a 1 de Setembro de 2009, rectifica-se que onde se lê «QZP - Sara Alexandra Alves de Sousa» deve ler-se «QZP - Sara Alexandra Leal de Sousa».
+Por ter sido publicado com inexactidão o aviso n.º 8070/2010, no Diário da República, 2.ª série, n.º 78, de 22 de Abril de 2010, referente às nomeações e transferências dos educadores de infância e docentes do 1.º ciclo, com efeitos a 1 de Setembro de 2009, rectifica-se que onde se lê «QZP - [nome]» deve ler-se «QZP - [nome]».
 
 29 de Abril de 2010. - O Director, José Alberto Alves de Sousa.
 

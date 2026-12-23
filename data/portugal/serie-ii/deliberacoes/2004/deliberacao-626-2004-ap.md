@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 626/2004 - AP. - Por deliberação de 7 de Janeiro de 2004 do
 
 Centro de Saúde de Baião:
 
-Alexandra Sofia Mota Félix Ferreira - início em 11 de Agosto de 2003.
+[nome] - início em 11 de Agosto de 2003.
 
-Carlos Daniel Fernandes Violante - início em 11 de Agosto de 2003.
+[nome] - início em 11 de Agosto de 2003.
 
-Cláudia Andrea Costa Gonçalves - início em 25 de Agosto de 2003.
+[nome] - início em 25 de Agosto de 2003.
 
 27 de Fevereiro de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

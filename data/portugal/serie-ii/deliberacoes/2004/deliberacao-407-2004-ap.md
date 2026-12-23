@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ validation:
 
 Deliberação n.º 407/2004 - AP. - Por deliberação de sessão de 28 de Maio de 2003 do conselho de administração do Hospital de São José, devidamente ratificada por despacho do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 6 de Agosto de 2003, foram celebrados contratos de trabalho a termo certo, nos termos do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, eventualmente renováveis por igual período até ao limite de seis meses, para o exercício de funções correspondentes à categoria de assistente administrativo, com efeitos às datas abaixo indicadas:
 
-Isabel Maria do Rosário Joaquim Ludovice da Paixão - 16 de Junho de 2003.
+[nome] - 16 de Junho de 2003.
 
-Paula Maria de Oliveira Rodrigues - 3 de Junho de 2003.
+[nome] - 3 de Junho de 2003.
 
-Pedro Jorge Cabete Galrito - 5 de Junho de 2003.
+[nome] - 5 de Junho de 2003.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

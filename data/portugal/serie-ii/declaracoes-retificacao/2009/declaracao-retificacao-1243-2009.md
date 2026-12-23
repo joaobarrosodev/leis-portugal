@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1243/2009
 
-Por ter saído com inexactidão o aviso (extracto) n.º 7922/2009, publicado no D.R. n.º 71, de 13.04.09, relativo à nomeação, em regime de substituição, no cargo de adjunto de chefe de finanças, José Humberto Guedes Faria, no S.F. de Monção, por vacatura do lugar, com efeitos a 01.03.09, rectifica-se que onde se lê "José Humberto Guedes Faria", deve ler-se "Jorge Humberto Guedes Faria".
+Por ter saído com inexactidão o aviso (extracto) n.º 7922/2009, publicado no D.R. n.º 71, de 13.04.09, relativo à nomeação, em regime de substituição, no cargo de adjunto de chefe de finanças, [nome], no S.F. de Monção, por vacatura do lugar, com efeitos a 01.03.09, rectifica-se que onde se lê "[nome]", deve ler-se "[nome]".
 
 28 de Abril de 2009. - O Director de Serviços, Laudelino Pinheiro.
 

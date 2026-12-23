@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 867/2004
 
-Deliberação n.º 867/2004. - A firma Alcon Portugal - Produtos e Equipamentos Oftalmológicos, Lda., titular da autorização de introdução no mercado (AIM) do medicamento Fluotest Unidose, colírio, solução 1,25 mg/0,5 ml+2 mg/0,5 ml, concedida em 12 de Fevereiro de 1999, consubstanciada na autorização com o registo n.º 2869980, requereu ao INFARMED a revogação do mesmo.
+Deliberação n.º 867/2004. - A firma Alcon Portugal - Produtos e Equipamentos Oftalmológicos, Lda., titular da autorização de introdução no mercado (AIM) do medicamento [nome], colírio, solução 1,25 mg/0,5 ml+2 mg/0,5 ml, concedida em 12 de Fevereiro de 1999, consubstanciada na autorização com o registo n.º 2869980, requereu ao INFARMED a revogação do mesmo.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento supramencionado e anular o respectivo registo no INFARMED.
 

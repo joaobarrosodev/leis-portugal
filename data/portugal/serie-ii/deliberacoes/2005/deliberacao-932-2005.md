@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 932/2005. - Por deliberação do conselho de administração do Centro Hospitalar do Médio Tejo, S. A., de 16 de Junho de 2005:
 
-Teresa José Padre, Paula Cristina de Oliveira Pereira, Maria do Céu Mourão Simões, Felisbela Gonçalves Gaitas Rebelo, Ana Paula Marques da Costa, Luís António Alcobaça Carreira, António Júlio Gomes Pereira Costa, Maria Amélia Lopes Mineiro, José Veira Neves Lopes, Ana Cristina de Jesus Conceição Pereira, José Paulo dos Santos Alexandre, Justina Maria Ferreira Prucha, Maria do Rosário Martins Magalhães, Gina Maria Jorge Mendes Bruno, Ilda de Jesus da Rosa Alarico Cabaço, Maria Otília Gameiro Costa Rodrigues Bicho, Lúcia Maria da Cruz Silva Gonçalves, Maria Reis de Ascensão, Maria do Carmo Bento Vieira Honório, Maria Ermelinda de Oliveira Fazenda Peres, Susana Maria Marques Aguiar, Maria Ilda Antunes Leal Pereira, Maria Laura Noiva Feliciano da Silva e Maria Helena da Silva Martins Mendes - nomeados, mediante concurso, auxiliares de acção médica principal do Centro Hospitalar do Médio Tejo, S. A. (Unidade de Torres Novas).
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - nomeados, mediante concurso, auxiliares de acção médica principal do Centro Hospitalar do Médio Tejo, S. A. (Unidade de Torres Novas).
 
 21 de Junho de 2005. - O Vogal do Conselho de Administração, João Maria Roxo Vaz Rico.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ O princípio da prossecução do interesse público introduz na administração 
 
 Por outro lado, mas não menos importante, os movimentos associativos expressam o caráter dinâmico, a vontade e o escopo altruísta que as populações colocam à disposição do fomento e do desenvolvimento do interesse público.
 
-Como tal, entende a junta de freguesia da União de Freguesias de Cedofeita, St.º Ildefonso, Sé, Miragaia, S. Nicolau e Vitória que, neste contexto, existe um campo fértil à proliferação de formas de cooperação entre a freguesia e as entidades cujo interesse público seja realidade.
+Como tal, entende a junta de freguesia da União de Freguesias de Cedofeita, St.º Ildefonso, Sé, Miragaia, [nome] que, neste contexto, existe um campo fértil à proliferação de formas de cooperação entre a freguesia e as entidades cujo interesse público seja realidade.
 
 Assim, nos termos do artigo 16.º, n.º 1, alínea h) e v), da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, regulamenta-se o seguinte:
 
@@ -113,13 +115,13 @@ Assim, nos termos do artigo 16.º, n.º 1, alínea h) e v), da [Lei n.º 75/2013
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento estabelece as formas de apoio da União de Freguesias de Cedofeita, St.º Ildefonso, Sé, Miragaia, S. Nicolau e Vitória a entidades legalmente existentes que prossigam na freguesia fins de manifesto interesse público, com vista à valorização da dinâmica das respetivas atividades na sua diversidade e especificidade.
+O presente regulamento estabelece as formas de apoio da União de Freguesias de Cedofeita, St.º Ildefonso, Sé, Miragaia, [nome] a entidades legalmente existentes que prossigam na freguesia fins de manifesto interesse público, com vista à valorização da dinâmica das respetivas atividades na sua diversidade e especificidade.
 
 ###### Artigo 2.º — Âmbito
 
 1 - Podem ser beneficiárias todas as entidades sem fins lucrativos legalmente constituídas com sede na freguesia ou que desenvolvam atividades de interesse para a mesma.
 
-2 - Os apoios que se venham a conceder no âmbito do presente regulamento constituem obrigação da União de Freguesias de Cedofeita, St.º Ildefonso, Sé, Miragaia, S. Nicolau e Vitória, estando os mesmos condicionados às disponibilidades financeiras devidamente inscritas no Orçamento e Grandes Opções do Plano.
+2 - Os apoios que se venham a conceder no âmbito do presente regulamento constituem obrigação da União de Freguesias de Cedofeita, St.º Ildefonso, Sé, Miragaia, [nome], estando os mesmos condicionados às disponibilidades financeiras devidamente inscritas no Orçamento e Grandes Opções do Plano.
 
 ###### Artigo 3.º — Celebração de protocolos ou contratos-programa
 
@@ -283,7 +285,7 @@ As entidades que beneficiem de apoio concedido pela freguesia obrigam-se a:
 
 a) Publicitar e divulgar o apoio financeiro da freguesia em todas as iniciativas ou produtos do projeto, através da inclusão do logótipo da junta de freguesia e a menção expressa: "com o apoio da União de Freguesias";
 
-b) Publicitar no seu sítio da internet e nos respetivos perfis das redes sociais os projetos apoiados através da menção expressa: "com o apoio da União de Freguesias de Cedofeita, St.º Ildefonso, Sé, Miragaia, S. Nicolau e Vitória".
+b) Publicitar no seu sítio da internet e nos respetivos perfis das redes sociais os projetos apoiados através da menção expressa: "com o apoio da União de Freguesias de Cedofeita, St.º Ildefonso, Sé, Miragaia, [nome]".
 
 ###### Artigo 13.º — Incumprimento e sanções
 
@@ -301,7 +303,7 @@ Os casos omissos e as dúvidas serão resolvidas por deliberação da junta de f
 
 1 - O presente regulamento entra em vigor no dia imediato à sua aprovação pela assembleia de freguesia.
 
-2 - O presente regulamento deve ser publicitado nos lugares de estilo da União de Freguesias de Cedofeita, St.º Ildefonso, Sé, Miragaia, S. Nicolau e Vitória.
+2 - O presente regulamento deve ser publicitado nos lugares de estilo da União de Freguesias de Cedofeita, St.º Ildefonso, Sé, Miragaia, [nome].
 
 3 de abril de 2019. - O Presidente, António José Gonçalves Fonseca.
 

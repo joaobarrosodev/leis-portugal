@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,19 +160,19 @@ h) Quatro exemplares dos trabalhos realizados.
 
 14 - Constituição do júri:
 
-Presidente - Elísio Augusto Pinto, professor-coordenador e presidente do conselho directivo da Escola Superior de Enfermagem de Leiria.
+Presidente - [nome], professor-coordenador e presidente do conselho directivo da Escola Superior de Enfermagem de Leiria.
 
 Vogais efectivos:
 
-Maria dos Anjos Coelho Rodrigues Dixe, professora-adjunta da Escola Superior de Enfermagem de Leiria.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Leiria.
 
-José Carlos Quaresma Coelho, professor-adjunto da Escola Superior de Enfermagem de Leiria.
+[nome], professor-adjunto da Escola Superior de Enfermagem de Leiria.
 
 Vogais suplentes:
 
-Elisa Maria da Silva Fernandes Caceiro, professora-adjunta da Escola Superior de Enfermagem de Leiria.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Leiria.
 
-Clementina Maria de Oliveira Gordo, professora-adjunta da Escola Superior de Enfermagem de Leiria.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Leiria.
 
 15 - Em caso de impedimento, o presidente do júri será substituído pelo 1.º vogal.
 

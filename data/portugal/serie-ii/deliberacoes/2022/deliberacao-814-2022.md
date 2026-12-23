@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:186361754:por
 title: Deliberação n.º 814/2022
 short_title: null
-summary: Mobilidade na categoria do assistente técnico José Manuel da Fonseca Conde Alves Pinto
+summary: Mobilidade na categoria do assistente técnico [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 814/2022
 
-Ao abrigo do disposto nos artigos 92.º e seguintes da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na redação atual, foi autorizada a Mobilidade na Categoria, do Assistente Técnico, José Manuel da Fonseca Conde Alves Pinto, pertencente ao Mapa de Pessoal da Câmara Municipal de Mesão Frio, para exercer funções nesta Direção Regional, com efeitos a 01 de julho de 2022.
+Ao abrigo do disposto nos artigos 92.º e seguintes da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na redação atual, foi autorizada a Mobilidade na Categoria, do Assistente Técnico, [nome], pertencente ao Mapa de Pessoal da Câmara Municipal de Mesão Frio, para exercer funções nesta Direção Regional, com efeitos a 01 de julho de 2022.
 
 4 de julho de 2022. - A Diretora Regional de Agricultura e Pescas do Norte, Carla Maria Gonçalves Alves Pereira.
 

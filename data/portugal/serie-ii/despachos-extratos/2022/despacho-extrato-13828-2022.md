@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Despacho (extrato) n.º 13828/2022
 
-Nos termos das disposições conjugadas da alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, que aprova a Lei Geral do Trabalho em Funções Públicas, com os n.os 4 e 5 do artigo 46.º do mesmo diploma, torna-se público que, na sequência de avaliação final obtida e homologada, por despacho de 28.10.2022, foi concluído com sucesso o período experimental, na carreira/categoria de técnico superior do mapa de pessoal do IRN, IP, da Licenciada Vanessa Isabel Oliveira Jauad Dantas. (Não carece do visto do Tribunal de Contas.)
+Nos termos das disposições conjugadas da alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, que aprova a Lei Geral do Trabalho em Funções Públicas, com os n.os 4 e 5 do artigo 46.º do mesmo diploma, torna-se público que, na sequência de avaliação final obtida e homologada, por despacho de 28.10.2022, foi concluído com sucesso o período experimental, na carreira/categoria de técnico superior do mapa de pessoal do IRN, IP, da Licenciada [nome]. (Não carece do visto do Tribunal de Contas.)
 
 14 de novembro de 2022. - A Diretora do Departamento de Recursos Humanos, Licenciada Paula Isabel Duarte Marcelino.
 

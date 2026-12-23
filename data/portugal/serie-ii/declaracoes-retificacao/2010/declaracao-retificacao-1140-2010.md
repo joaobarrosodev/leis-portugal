@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1140/2010
 
-Para os devidos efeitos se torna público que o aviso (extracto), desta autarquia, n.º 10 378/2010, publicado no Diário da República, 2.ª série, n.º 101, de 25 de Maio de 2010, saiu com inexactidão. Assim, rectifica -se que onde se lê «A acta do Júri, donde consta a presente lista, foi homologada por meu despacho datado de 14 de Maio de 2010.» deve ler -se «A acta do júri, donde consta a presente lista, foi homologada por despacho do vice-presidente da Câmara José Francisco Tavares Rolo, no impedimento do presidente de Câmara».
+Para os devidos efeitos se torna público que o aviso (extracto), desta autarquia, n.º 10 378/2010, publicado no Diário da República, 2.ª série, n.º 101, de 25 de Maio de 2010, saiu com inexactidão. Assim, rectifica -se que onde se lê «A acta do Júri, donde consta a presente lista, foi homologada por meu despacho datado de 14 de Maio de 2010.» deve ler -se «A acta do júri, donde consta a presente lista, foi homologada por despacho do vice-presidente da Câmara [nome], no impedimento do presidente de Câmara».
 
 4 de Junho de 2010. - O Presidente da Câmara, José Carlos Alexandrino Mendes.
 

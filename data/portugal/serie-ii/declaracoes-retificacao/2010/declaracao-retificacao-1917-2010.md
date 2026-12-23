@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,13 +87,13 @@ validation:
 
 Declaração de rectificação n.º 1917/2010
 
-Por ter sido publicado com inexactidão o texto das medidas preventivas anexo ao aviso n.º 17980/2010, publicado no Diário da República, 2.ª série, n.º 177, de 10 de Setembro de 2010, rectifica-se o mesmo. Assim, onde se lê «Na sequência do processo de licenciamento titulado por Lusiaves - Indústria e Comércio Agro-Alimentar, S. A. referente ao projecto de execução para implantação de uma Instalação Avícola da Quinta da Charneca, freguesia de Marinha das Ondas, concelho de Figueira da Foz, conclui-se pela incompatibilidade do projecto com o normativo definido no PDM em vigor.» deve ler-se «Na sequência do processo de licenciamento titulado por Lusiaves - Indústria e Comércio Agro-Alimentar, S. A., referente ao projecto de execução para implantação de uma Instalação Avícola da Quinta da Charneca, freguesia de Marinha das Ondas e Lavos, concelho de Figueira da Foz, conclui-se pela incompatibilidade do projecto com o normativo definido no PDM em vigor.» e onde se lê:
+Por ter sido publicado com inexactidão o texto das medidas preventivas anexo ao aviso n.º 17980/2010, publicado no Diário da República, 2.ª série, n.º 177, de 10 de Setembro de 2010, rectifica-se o mesmo. Assim, onde se lê «Na sequência do processo de licenciamento titulado por Lusiaves - Indústria e Comércio Agro-Alimentar, S. A. referente ao projecto de execução para implantação de uma Instalação [nome], freguesia de Marinha das Ondas, concelho de Figueira da Foz, conclui-se pela incompatibilidade do projecto com o normativo definido no PDM em vigor.» deve ler-se «Na sequência do processo de licenciamento titulado por Lusiaves - Indústria e Comércio Agro-Alimentar, S. A., referente ao projecto de execução para implantação de uma Instalação [nome], freguesia de Marinha das Ondas e Lavos, concelho de Figueira da Foz, conclui-se pela incompatibilidade do projecto com o normativo definido no PDM em vigor.» e onde se lê:
 
 «Artigo 1.º
 
 Âmbito Territorial
 
-As medidas preventivas aplicam-se à área de terreno, delimitada na planta anexa e corresponde à designada Quinta da Charneca, freguesia de Marinha das Ondas, possui uma área de 133 137,57 m2 e é pertença da Lusiaves - Indústria e Comércio Agro-Alimentar, S. A.»
+As medidas preventivas aplicam-se à área de terreno, delimitada na planta anexa e corresponde à designada [nome], freguesia de Marinha das Ondas, possui uma área de 133 137,57 m2 e é pertença da Lusiaves - Indústria e Comércio Agro-Alimentar, S. A.»
 
 deve ler-se:
 
@@ -99,7 +101,7 @@ deve ler-se:
 
 Âmbito Territorial
 
-As medidas preventivas aplicam-se à área de terreno, delimitada na planta anexa e corresponde à designada Quinta da Charneca, freguesia de Marinha das Ondas e Lavos, possui uma área de 133 137,57 m2 e é pertença da Lusiaves - Indústria e Comércio Agro-Alimentar, S. A.»
+As medidas preventivas aplicam-se à área de terreno, delimitada na planta anexa e corresponde à designada [nome], freguesia de Marinha das Ondas e Lavos, possui uma área de 133 137,57 m2 e é pertença da Lusiaves - Indústria e Comércio Agro-Alimentar, S. A.»
 
 10 de Setembro de 2010. - O Presidente da Câmara, João Ataíde.
 

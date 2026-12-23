@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,19 +160,19 @@ Presidente do conselho directivo da Escola Superior de Enfermagem de Bissaya Bar
 
 14 - O júri para seriação dos candidatos é constituído pelos seguintes professores da Escola Superior de Enfermagem de Bissaya Barreto:
 
-Presidente - Marília da Conceição Silva Loureiro Simões, professora-coordenadora.
+Presidente - [nome], professora-coordenadora.
 
 Vogais efectivos:
 
-Clarinda Maria dos Prazeres Ferreira da Silva da Rocha Cruzeiro, professora-coordenadora.
+[nome], professora-coordenadora.
 
-Marília Maria Andrade Marques da Conceição e Neves, professora-adjunta.
+[nome], professora-adjunta.
 
 Vogais suplentes:
 
-Cristina Maria Figueira Veríssimo, professora-adjunta.
+[nome], professora-adjunta.
 
-Maria Teresa Oliveira Soares Tanqueiro, professora-adjunta.
+[nome], professora-adjunta.
 
 15 - As reclamações a apresentar devem ser dirigidas à presidente do conselho directivo da Escola Superior de Enfermagem de Bissaya Barreto.
 

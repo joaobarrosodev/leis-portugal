@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter saído com inexatidão, retifica-se o [Despacho n.º 2476/2023](https://
 
 Onde se lê:
 
-«3 - A delegação conferida pelo presente despacho produz efeitos à data da tomada de posse do Professor Emídio Jorge Buchinho de Oliveira como presidente da ESTC, a 4 de janeiro de 2023, considerando-se ratificados todos os atos que, cabendo no âmbito deste despacho, tenham sido praticados, até à publicação do presente despacho no Diário da República.»
+«3 - A delegação conferida pelo presente despacho produz efeitos à data da tomada de posse do Professor [nome] como presidente da ESTC, a 4 de janeiro de 2023, considerando-se ratificados todos os atos que, cabendo no âmbito deste despacho, tenham sido praticados, até à publicação do presente despacho no Diário da República.»
 
 deve ler-se:
 
-«3 - A delegação conferida pelo presente despacho produz efeitos à data da tomada de posse do Professor Emídio Jorge Buchinho de Oliveira como Presidente da ESTC, a 1 de janeiro de 2023, considerando-se ratificados todos os atos que, cabendo no âmbito deste despacho, tenham sido praticados, até à publicação do presente despacho no Diário da República.»
+«3 - A delegação conferida pelo presente despacho produz efeitos à data da tomada de posse do Professor [nome] como Presidente da ESTC, a 1 de janeiro de 2023, considerando-se ratificados todos os atos que, cabendo no âmbito deste despacho, tenham sido praticados, até à publicação do presente despacho no Diário da República.»
 
 1 de março de 2023. - O Presidente do Instituto Politécnico de Lisboa, Prof. Doutor Elmano da Fonseca Margato.
 

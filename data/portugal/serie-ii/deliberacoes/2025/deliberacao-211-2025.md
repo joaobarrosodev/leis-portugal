@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação do Conselho de Gestão da Universidade de Coimbra, tomada na reunião de 22 de janeiro de 2025: Delegação de competências do Conselho de Gestão nos Vice-Reitores
 
-Considerando o disposto no artigo 95.º do Regime Jurídico das Instituições do Ensino Superior (RJIES), aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, do n.º 1 do artigo 9.º e do n.º 2 do artigo 51.º dos Estatutos da Universidade de Coimbra, publicados pelo [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382), na 2.ª série do Diário da República, n.º 168, de 1 de setembro, o Conselho de Gestão delega as competências seguidamente enunciadas, nos termos e para os efeitos previstos nos artigos 44.º a 50.º do Código do Procedimento Administrativo, nos Vice-Reitores, Prof.ª Doutora Patrícia Carla Gama Pinto Pereira Silva Vasconcelos Correia e Doutor Nuno Ricardo Furtado Dias Mendonça, com possibilidade de subdelegação nos dirigentes, a competência para, nos termos da lei vigente e das normas e regulamentos internos da Universidade, no que ao âmbito do respetivo pelouro diga respeito, e desde que esteja assegurada a prévia cabimentação orçamental, nos casos com incidência financeira:
+Considerando o disposto no artigo 95.º do Regime Jurídico das Instituições do Ensino Superior (RJIES), aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, do n.º 1 do artigo 9.º e do n.º 2 do artigo 51.º dos Estatutos da Universidade de Coimbra, publicados pelo [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382), na 2.ª série do Diário da República, n.º 168, de 1 de setembro, o Conselho de Gestão delega as competências seguidamente enunciadas, nos termos e para os efeitos previstos nos artigos 44.º a 50.º do Código do Procedimento Administrativo, nos Vice-Reitores, Prof.ª [nome], com possibilidade de subdelegação nos dirigentes, a competência para, nos termos da lei vigente e das normas e regulamentos internos da Universidade, no que ao âmbito do respetivo pelouro diga respeito, e desde que esteja assegurada a prévia cabimentação orçamental, nos casos com incidência financeira:
 
 1 - No âmbito da gestão patrimonial:
 

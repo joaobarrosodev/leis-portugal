@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -987,7 +989,7 @@ a) Empresas e clubes - 1 hora/semana - 1500$ - 7,5 euros;
 
 b) Particulares - cada pessoa/hora - 300$ - 1,5 euros.
 
-2 - Campo de treinos do Mário Duarte.
+2 - Campo de treinos do [nome].
 
 2.1 - Para treino de 1 hora e 30 minutos:
 
@@ -1003,7 +1005,7 @@ b) Utilização do campo - 10 000$ - 49,9 euros;
 
 c) Utilização de iluminação - 5000$ - 24,9 euros.
 
-3 - Estádio Mário Duarte:
+3 - Estádio [nome]:
 
 3.1 - Treinos de 1 hora e 30 minutos - 25 000$ - 124,7 euros.
 

@@ -4,7 +4,7 @@ id: pt:dre:225125010:por
 title: Deliberação n.º 1206/2023
 short_title: null
 summary: Nomeação na categoria de farmacêutico assessor sénior da área de exercício profissional de análises clínicas, na
-  carreira especial farmacêutica, da Dr.ª Maria da Graça Maciel de Soveral
+  carreira especial farmacêutica, da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 1206/2023
 
-Na sequência do [Despacho n.º 11398-B/2021](https://diariodarepublica.pt/dr/detalhe/despacho/11398-b-2021-174614565), publicado no Diário da República, 2.ª série, n.º 224, de 18 de novembro de 2021, proferido por Suas Excelências o Ministro de Estado e das Finanças, o Secretário de Estado da Administração Pública e o Secretário de Estado Adjunto e da Saúde e ainda, o [Despacho n.º 4047/2022](https://diariodarepublica.pt/dr/detalhe/despacho/4047-2022-181754983), publicado no Diário da República, 2.ª série, n.º 69 de 07 de abril de 2022-Parte C, do Gabinete do Secretário Adjunto e da Saúde e pela deliberação do Conselho de Administração da Unidade Local de Saúde do Alto Minho, E. P. E., de 31 de outubro de 2023, a Dr.ª Maria da Graça Maciel de Soveral, é nomeada na categoria de farmacêutico assessor sénior da área de exercício profissional de análises clínicas, na carreira especial farmacêutica, no mapa de pessoal da Unidade Local de Saúde do Alto Minho, E. P. E., com efeitos à data da publicação, ficando exonerado na categoria anterior.
+Na sequência do [Despacho n.º 11398-B/2021](https://diariodarepublica.pt/dr/detalhe/despacho/11398-b-2021-174614565), publicado no Diário da República, 2.ª série, n.º 224, de 18 de novembro de 2021, proferido por Suas Excelências o Ministro de Estado e das Finanças, o Secretário de Estado da Administração Pública e o Secretário de Estado Adjunto e da Saúde e ainda, o [Despacho n.º 4047/2022](https://diariodarepublica.pt/dr/detalhe/despacho/4047-2022-181754983), publicado no Diário da República, 2.ª série, n.º 69 de 07 de abril de 2022-Parte C, do Gabinete do Secretário Adjunto e da Saúde e pela deliberação do Conselho de Administração da Unidade Local de Saúde do Alto Minho, E. P. E., de 31 de outubro de 2023, a Dr.ª [nome], é nomeada na categoria de farmacêutico assessor sénior da área de exercício profissional de análises clínicas, na carreira especial farmacêutica, no mapa de pessoal da Unidade Local de Saúde do Alto Minho, E. P. E., com efeitos à data da publicação, ficando exonerado na categoria anterior.
 
 8 de novembro de 2023. - O Presidente do Conselho de Administração, Dr. António Franklim Ribeiro Ramos.
 

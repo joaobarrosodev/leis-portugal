@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Designar como representante efectivo do Governo no Conselho Económico e Social a licenciada Alda Caetano de Carvalho, em substituição do Prof. Doutor João Borges de Assunção.
+1 - Designar como representante efectivo do Governo no Conselho Económico e Social a licenciada [nome], em substituição do Prof. [nome].
 
 2 - A presente resolução produz efeitos a partir da data da sua aprovação.
 
@@ -113,58 +115,4 @@ Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Minis
 
 ## ANEXO — Curriculum vitae
 
-Nome: Alda Maria das Neves Carneiro de Caetano Carvalho.
-
-Data de nascimento: [data].
-
-Formação académica: licenciatura em Economia, em 1972, pelo ISCEF.
-
-Carreira profissional (síntese):
-
-Directora-geral do Departamento de Prospectiva e Planeamento;
-
-Representante efectiva do Governo no Conselho Económico e Social;
-
-Membro do conselho de administração do Instituto de Emprego e Formação Profissional;
-
-Membro da delegação portuguesa no Comité de Política Económica da União Europeia;
-
-Representante do MCALHDR no Conselho Superior de Estatística;
-
-Membro do grupo técnico de avaliação do QCA III;
-
-Membro do grupo de coordenação técnica do Plano de Desenvolvimento Regional;
-
-Membro da comissão de acompanhamento do Plano Nacional de Emprego;
-
-Membro do grupo interministerial de coordenação do PNDES;
-
-Coordenadora do secretariado executivo do PNDES;
-
-Membro da Comissão para o Mercado Social de Emprego;
-
-Membro do conselho consultivo do Banco de Portugal;
-
-Directora-geral do Departamento Central de Planeamento;
-
-Consultora do Banco Mundial em missão a Cabo Verde;
-
-Vogal do conselho fiscal da EMEF - Empresa de Manutenção de Equipamento Ferroviário;
-
-Subdirectora-geral do Departamento Central de Planeamento;
-
-Directora de serviços de Planeamento Global do Departamento Central de Planeamento;
-
-Chefe do Gabinete do Secretário de Estado do Planeamento;
-
-Adjunta do Secretário de Estado do Planeamento para a área macroeconómica;
-
-Técnica superior principal da Divisão de Modelos da Direcção de Serviços de Planeamento Global do Departamento Central de Planeamento;
-
-Técnica superior de 1.ª classe/técnica superior principal da Direcção-Geral do Comércio Interno/Direcção-Geral de Coordenação Comercial do Ministério do Comércio;
-
-Técnica superior de 1.ª classe da Direcção-Geral de Planeamento e Integração Económica de Moçambique;
-
-Membro do conselho fiscal dos CTT de Moçambique;
-
-Colaboradora do Centro de Estudos de Planeamento (CEP) da Presidência do Conselho de Ministros.
+[…]

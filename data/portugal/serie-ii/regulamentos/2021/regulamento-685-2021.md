@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -316,7 +318,7 @@ d) Os dados serão tratados por entidades terceiras apenas por força de disposi
 
 e) Os dados pessoais recolhidos serão somente conservados pelo tempo estritamente necessário ao cumprimento de prazo certo expressamente fixado por Lei, ao referido fornecimento de bens e/ou serviços e demais finalidades referidas supra. Por defeito e na falta de prazo expresso, os dados serão guardados por um mínimo de 21 anos após arquivo do processo;
 
-f) O titular dos dados pode exercer os direitos previstos no referido RGPD, designadamente o direito de informação, de acesso, de retificação, de apagamento, de limitação do tratamento, de portabilidade, de oposição, de reclamação para autoridade de controlo - Comissão Nacional de Proteção de Dados - Av. D. Carlos I n.º 134-1.º 1200-651 Lisboa - e-mail: geral@cnpd.pt. - e de ser informado em caso de violação de dados, sem prejuízo das finalidades e prazos de conservação acima referidos;
+f) O titular dos dados pode exercer os direitos previstos no referido RGPD, designadamente o direito de informação, de acesso, de retificação, de apagamento, de limitação do tratamento, de portabilidade, de oposição, de reclamação para autoridade de controlo - Comissão Nacional de Proteção de Dados - Av. [morada]-1.º [morada] Lisboa - e-mail: geral@cnpd.pt. - e de ser informado em caso de violação de dados, sem prejuízo das finalidades e prazos de conservação acima referidos;
 
 g) A comunicação dos dados pessoais recolhidos - a saber: nomes, assinaturas, rúbricas, número de documento de identificação, número de identificação fiscal, endereço, números de telefone, endereços de correio eletrónico e números de identificação bancária) constitui, requisito do fornecimento de bens e/ou serviços, bem como obrigação legal e contratual, pelo que o titular está obrigado a fornecê-los e a atualizá-los.
 

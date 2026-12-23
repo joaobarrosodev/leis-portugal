@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 165/2009
 
-Para os devidos efeitos se rectifica o aviso n.º 29522, publicado no Diário da República, 2.ª série, n.º 241, de 15 de Dezembro de 2008, onde se lê «Carlos Alberto Eugénio com efeitos a partir de dia 21 de Novembro de 2008» deve ler-se «(...) com efeitos a partir do dia 02 de Dezembro de 2008». Onde se lê «José Augusto Carlos com a categoria de Cantoneiro de Cabouqueiro» deve ler-se «(...) com a categoria de cabouqueiro». Onde se lê «José Augusto Carlos (...) categoria de Jardineiro» deve ler-se «(...) com a categoria de Jardineiro Principal». Onde se Lê «Amadeu Gordete Pena (...) categoria de Jardineiro» deve ler-se «(...) com a categoria de Jardineiro Principal».
+Para os devidos efeitos se rectifica o aviso n.º 29522, publicado no Diário da República, 2.ª série, n.º 241, de 15 de Dezembro de 2008, onde se lê «[nome] com efeitos a partir de dia 21 de Novembro de 2008» deve ler-se «(...) com efeitos a partir do dia 02 de Dezembro de 2008». Onde se lê «[nome] com a categoria de Cantoneiro de Cabouqueiro» deve ler-se «(...) com a categoria de cabouqueiro». Onde se lê «[nome] (...) categoria de Jardineiro» deve ler-se «(...) com a categoria de Jardineiro Principal». Onde se Lê «[nome] (...) categoria de Jardineiro» deve ler-se «(...) com a categoria de Jardineiro Principal».
 
 8 de Janeiro de 2009. - O Presidente da Câmara, José Manuel Caldeira Santos.
 

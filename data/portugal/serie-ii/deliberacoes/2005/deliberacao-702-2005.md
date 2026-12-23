@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 702/2005
 
-Deliberação n.º 702/2005. - Por deliberação do conselho de administração de 27 de Abril de 2005, foi homologada a acta da comissão de avaliação curricular, que concede a progressão para a categoria de assistente graduado de medicina interna ao assistente Dr. Abílio Manuel Dias Gonçalves, com efeitos reportados a 30 de Novembro de 2004, data em que perfez oito anos de antiguidade na categoria. (Não carece de visto do Tribunal de Contas.)
+Deliberação n.º 702/2005. - Por deliberação do conselho de administração de 27 de Abril de 2005, foi homologada a acta da comissão de avaliação curricular, que concede a progressão para a categoria de assistente graduado de medicina interna ao assistente Dr. [nome], com efeitos reportados a 30 de Novembro de 2004, data em que perfez oito anos de antiguidade na categoria. (Não carece de visto do Tribunal de Contas.)
 
 5 de Maio de 2005. - O Vogal Executivo, Pedro Roldão.

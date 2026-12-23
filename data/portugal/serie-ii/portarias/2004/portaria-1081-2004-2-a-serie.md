@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TOCART:
 
 Tenente-coronel:
 
-MAJ TOCART Q 045101-A, Rui Alberto Gama Barbosa, EMFA.
+MAJ TOCART Q [número], [nome], EMFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TOCART 029636-J, António Manuel da Conceição da Ponte, verificada em 13 de Julho de 2004.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TOCART [número], [nome], verificada em 13 de Julho de 2004.
 
 Conta a antiguidade e os efeitos administrativos desde 13 de Julho de 2004.
 

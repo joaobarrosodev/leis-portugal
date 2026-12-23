@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,23 +86,23 @@ validation:
 
 Por ter saído com inexatidão o Despacho n.º 8105/2025, publicado no Diário da República, 2.ª série, n.º 134, de 15 de julho de 2025, retifica-se que onde se lê:
 
-«9306797 Rui Paulo Rodrigues Garcia (no quadro)
+«[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 17 de junho de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de reserva do 785389 Sargento-ajudante ETS Carlos Alberto de Jesus Pereira. Este sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 514894 Sargento-ajudante ETC Paulo Martins Barbosa.
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 17 de junho de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de reserva do [número] Sargento-ajudante ETS [nome]. Este sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] Sargento-ajudante ETC [nome].
 
-9314901 Carlos Manuel das Neves Rodrigues (no quadro)
+[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 4 de julho de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do 463590 Sargento-ajudante ETS Paulo Sérgio Trindade Mendes. Este sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 9306797 Sargento-ajudante ETS Rui Paulo Rodrigues Garcia.»
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 4 de julho de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do [número] Sargento-ajudante ETS [nome]. Este sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] Sargento-ajudante ETS [nome].»
 
 deve ler-se:
 
-«9306797 Rui Paulo Rodrigues Garcia (no quadro)
+«[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 1 de janeiro de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do 463590 Sargento-Ajudante ETS Paulo Sérgio Trindade Mendes. Este Sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 514894 Sargento-Ajudante ETC Paulo Martins Barbosa.
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 1 de janeiro de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do [número] Sargento-Ajudante ETS [nome]. Este Sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] Sargento-Ajudante ETC [nome].
 
-9314901 Carlos Manuel das Neves Rodrigues (no quadro)
+[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 17 de junho de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de reserva do 785389 Sargento-Ajudante ETS Carlos Alberto de Jesus Pereira. Este Sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 9306797 Sargento-Ajudante ETS Rui Paulo Rodrigues Garcia.»
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 17 de junho de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de reserva do [número] Sargento-Ajudante ETS [nome]. Este Sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] Sargento-Ajudante ETS [nome].»
 
 Com a delegação de competência conferida no ponto xxxviii) da alínea c) do n.º 2 do Despacho n.º 5609/2025, de 13 de maio, do Superintendente do Pessoal, publicado no Diário da República, 2.ª série, n.º 95, de 19 de maio de 2025.
 

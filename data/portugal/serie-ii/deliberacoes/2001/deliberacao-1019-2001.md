@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1019/2001. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de de 2 de Abril de 2001:
 
-Licenciado Adérito da Conceição Salvador dos Santos, procurador-geral-adjunto - nomeado, em comissão de serviço, juiz auxiliar da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo. Prazo para a posse: cinco dias. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Licenciado [nome], procurador-geral-adjunto - nomeado, em comissão de serviço, juiz auxiliar da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo. Prazo para a posse: cinco dias. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 18 de Junho de 2001. - O Presidente, Manuel Fernando dos Santos Serra.

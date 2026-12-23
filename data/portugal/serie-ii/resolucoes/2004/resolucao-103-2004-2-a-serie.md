@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -78,19 +80,18 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:2407993:por
-  label: "Exonerados os vogais António Alfredo Rosinha e José Manuel Fonseca, pela RES.71/2005(2ªSérie).26.10.2005.PCM, DR.IIS\
-    \ [231] de 02.12.2005\0\0"
+  label: "Exonerados os vogais [nome], pela RES.71/2005(2ªSérie).26.10.2005.PCM, DR.IIS [231] de 02.12.2005\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/71-2005-2407993
   date: '2005-10-26'
 - type: amended_by
   target: pt:dre:1288096:por
-  label: "Exonerado o vogal Miguel Ferreira Setas, pela RES.50/2006(2ªSérie).20.04.2006.PCM, DR.IIS [91] de 11.05.2006\0\0"
+  label: "Exonerado o vogal [nome], pela RES.50/2006(2ªSérie).20.04.2006.PCM, DR.IIS [91] de 11.05.2006\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/50-2006-1288096
   date: '2006-04-20'
 - type: amended_by
   target: pt:dre:3433336:por
-  label: "Exonerado o licenciado António Manuel Palma Ramalho nomeado pelo presente diploma, pela Res.75/2006.13.07.2006.PCM,\
-    \ DR.IIS [150] de 04.08.2006\0\0"
+  label: "Exonerado o licenciado [nome] nomeado pelo presente diploma, pela Res.75/2006.13.07.2006.PCM, DR.IIS [150] de 04.08.2006\0\
+    \0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/75-2006-3433336
   date: '2006-07-13'
 - type: cites
@@ -129,13 +130,13 @@ Assim:
 
 Ao abrigo do n.º 1 do artigo 10.º dos Estatutos da CP - Caminhos de Ferro Portugueses, E. P., aprovados pelo [Decreto-Lei n.º 109/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-1977-139464), de 25 de Março, alterado pelo [Decreto-Lei n.º 116/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-1992-303221), de 20 de Junho, e nos termos das alíneas d) e g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar o licenciado Ernesto Jorge Sanchez Martins de Brito do cargo de presidente do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P.
+1 - Exonerar o licenciado [nome] do cargo de presidente do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P.
 
-2 - Exonerar a seu pedido os licenciados António Alfredo Pais da Silva Rosinha, Manuel Alfredo Aguiar de Carvalho, José Manuel Saraiva Pires da Fonseca e Adriano Rafael de Sousa Moreira dos cargos de vogal do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P.
+2 - Exonerar a seu pedido os licenciados [nome], [nome], [nome] dos cargos de vogal do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P.
 
-3 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, os licenciados António Manuel Palma Ramalho, António Alfredo Pais da Silva Rosinha, Miguel Nuno Simões Nunes Ferreira Setas, José Manuel Saraiva Pires da Fonseca e Adriano Rafael de Sousa Moreira respectivamente para os cargos de presidente e vogais do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P.
+3 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, os licenciados [nome], [nome], [nome], [nome] respectivamente para os cargos de presidente e vogais do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P.
 
-4 - Determinar que, ao abrigo do disposto no artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, o licenciado Miguel Nuno Simões Nunes Ferreira Setas é requisitado à Vodafone Portugal - Comunicações Pessoais, S. A.
+4 - Determinar que, ao abrigo do disposto no artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, o licenciado [nome] é requisitado à Vodafone Portugal - Comunicações Pessoais, S. A.
 
 5 - Estabelecer que a presente resolução produz efeitos a partir da data da sua aprovação.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,25 +134,25 @@ Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Minis
 
 a) Exonerar a seu pedido o seguinte membro do conselho directivo do ICEP, nomeado para o respectivo cargo nos termos da resolução n.º 29/2003 (2.ª série), de 4 de Abril, do Conselho de Ministros:
 
-Presidente - Dr. Pedro Manuel Rocha Líbano Monteiro;
+Presidente - Dr. [nome];
 
 b) Exonerar os seguintes membros do conselho directivo do ICEP, nomeados para os respectivos cargos nos termos da resolução n.º 29/2003 (2.ª série), de 4 de Abril, do Conselho de Ministros:
 
-Vogal - Dr.ª Maria Madalena Monteiro da Mata Torres Pitta e Cunha;
+Vogal - Dr.ª [nome];
 
-Vogal - Dr.ª Maria Cristina Gomes da Silva Cardoso de Albuquerque;
+Vogal - Dr.ª [nome];
 
-Vogal - Dr. Pedro Manuel Vale Cardoso Vicente;
+Vogal - Dr. [nome];
 
 c) Nomear membros do conselho directivo do ICEP as seguintes personalidades:
 
-Presidente - Dr. Manuel Carlos Costa da Silva;
+Presidente - Dr. [nome];
 
-Vogal - Dr. Hélder Manuel Ramos Oliveira;
+Vogal - Dr. [nome];
 
-Vogal - Dr. João Francisco Ferreira de Almada e Quadros Saldanha;
+Vogal - Dr. [nome];
 
-Vogal - Dr.ª Maria José Celestino Soares Rodrigues Pereira Brito;
+Vogal - Dr.ª [nome];
 
 d) Manter a nomeação dos três vice-presidentes do ICEP, nomeados nos termos do n.º 2 da resolução n.º 29/2003 (2.ª série), de 4 de Abril, do Conselho de Ministros.
 
@@ -158,41 +160,41 @@ d) Manter a nomeação dos três vice-presidentes do ICEP, nomeados nos termos d
 
 a) Exonerar a seu pedido os seguintes membros do conselho directivo do IAPMEI, nomeados para os respectivos cargos nos termos da resolução n.º 29/2003 (2.ª série), de 4 de Abril, do Conselho de Ministros:
 
-Presidente - Dr. Pedro Manuel Rocha Líbano Monteiro;
+Presidente - Dr. [nome];
 
-Vogal - Dr.ª Maria Madalena Monteiro da Mata Torres Pitta e Cunha;
+Vogal - Dr.ª [nome];
 
 b) Exonerar os seguintes membros do conselho directivo do IAPMEI, nomeados para os respectivos cargos nos termos da resolução n.º 29/2003 (2.ª série), de 4 de Abril, do Conselho de Ministros:
 
-Vogal - Dr. Rui da Silva Rodrigues;
+Vogal - Dr. [nome];
 
-Vogal - Dr. Pedro Manuel Vale Cardoso Vicente;
+Vogal - Dr. [nome];
 
-Vogal - Dr.ª Maria Cristina Gomes da Silva Cardoso de Albuquerque;
+Vogal - Dr.ª [nome];
 
 c) Nomear membros do conselho directivo do IAPMEI as seguintes personalidades:
 
-Presidente - Dr. Manuel Carlos Costa da Silva;
+Presidente - Dr. [nome];
 
-Vogal - Engenheiro Diogo de Mendonça Rodrigues Tavares;
+Vogal - Engenheiro [nome];
 
-Vogal - Dr. Hélder Manuel Ramos Oliveira;
+Vogal - Dr. [nome];
 
-Vogal - Dr. João Francisco Ferreira de Almada e Quadros Saldanha;
+Vogal - Dr. [nome];
 
-Vogal - Dr.ª Maria José Celestino Soares Rodrigues Pereira Brito;
+Vogal - Dr.ª [nome];
 
-d) Manter a nomeação do vice-presidente e do vogal do IAPMEI, respectivamente Dr. Manuel Godinho de Almeida e Dr. Alfredo Manuel Antas Teles, nomeados nos termos do n.º 1 da resolução n.º 29/2003 (2.ª série), de 4 de Abril, do Conselho de Ministros.
+d) Manter a nomeação do vice-presidente e do vogal do IAPMEI, respectivamente Dr. [nome]. [nome], nomeados nos termos do n.º 1 da resolução n.º 29/2003 (2.ª série), de 4 de Abril, do Conselho de Ministros.
 
 3 - Nos termos do n.º 3 do artigo 9.º do [Decreto-Lei n.º 264/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2000-532862), de 18 de Outubro, com a redacção dada pelo [Decreto-Lei n.º 35-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-a-2003-361880), de 27 de Fevereiro, e pelo [Decreto-Lei n.º 77/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2004-217518), de 31 de Março, bem como do n.º 3 do artigo 7.º do [Decreto-Lei n.º 387/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/387-1988-354114), de 25 de Outubro, com a redacção dada pelo [Decreto-Lei n.º 35-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-a-2003-361880), de 27 de Fevereiro, estabelecer o seguinte:
 
-a) O engenheiro Diogo de Mendonça Rodrigues Tavares e o Dr. Alfredo Manuel Antas Teles, nomeados vice-presidentes no conselho directivo do ICEP, pela resolução n.º 29/2003 (2.ª série), de 4 de Abril, do Conselho de Ministros, acumulam funções como vogais no conselho directivo do IAPMEI;
+a) O engenheiro [nome] e o Dr. [nome], nomeados vice-presidentes no conselho directivo do ICEP, pela resolução n.º 29/2003 (2.ª série), de 4 de Abril, do Conselho de Ministros, acumulam funções como vogais no conselho directivo do IAPMEI;
 
 b) As demais personalidades nomeadas para ambos os conselhos directivos são nomeadas para o IAPMEI acumulando funções no conselho directivo do ICEP.
 
 4 - Determinar que as personalidades nomeadas para os conselhos directivos do ICEP e do IAPMEI em regime de acumulação de funções não têm qualquer acréscimo de remuneração em virtude desta acumulação, nos termos do n.º 3 do artigo 9.º do [Decreto-Lei n.º 264/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2000-532862), de 18 de Outubro, com a redacção dada pelo [Decreto-Lei n.º 35-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-a-2003-361880), de 27 de Fevereiro, e pelo [Decreto-Lei n.º 77/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2004-217518), de 31 de Março, bem como do n.º 3 do artigo 7.º do [Decreto-Lei n.º 387/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/387-1988-354114), de 25 de Outubro, com a redacção dada pelo [Decreto-Lei n.º 35-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-a-2003-361880), de 27 de Fevereiro.
 
-5 - Determinar que, ao abrigo do disposto no artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, o licenciado Manuel Carlos Costa da Silva é requisitado à APICCAPS - Associação Portuguesa dos Industriais de Calçado, Componentes, Artigos de Pele e Seus Sucedâneos.
+5 - Determinar que, ao abrigo do disposto no artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, o licenciado [nome] é requisitado à APICCAPS - Associação Portuguesa dos Industriais de Calçado, Componentes, Artigos de Pele e Seus Sucedâneos.
 
 6 - Estabelecer que a presente resolução produz efeitos desde a data da sua aprovação.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1121647:por
 title: Deliberação n.º 347/2009
 short_title: null
-summary: Acumulação de funções da enfermeira Marta Sousa Marinho
+summary: Acumulação de funções da enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação de 23/12/2008, do Conselho de Administração do Hospital do Litoral Alentejano:
 
-Marta Sousa Ferreira Marinho - Enfermeira, pertencente ao quadro do Exército, autorizada a acumulação de funções nesta Instituição (dezanove horas semanais), por um ano, com início a 01 de Janeiro de 2009.
+[nome] - Enfermeira, pertencente ao quadro do Exército, autorizada a acumulação de funções nesta Instituição (dezanove horas semanais), por um ano, com início a 01 de Janeiro de 2009.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

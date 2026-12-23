@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1890419:por
 title: Regulamento n.º 632/2011
 short_title: null
-summary: Projecto de alteração ao regulamento do Prémio Carlos Paredes
+summary: Projecto de alteração ao regulamento do Prémio [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,9 +101,9 @@ validation:
 
 # Regulamento n.º 632/2011
 
-Nos termos do artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15/11, submete-se a discussão pública, pelo período de trinta dias, o projecto de alteração ao Regulamento do Prémio Carlos Paredes, aprovado pela Câmara Municipal na sua reunião ordinária de 2011/11/30, conforme consta do [Edital n.º 619/2011](https://diariodarepublica.pt/dr/detalhe/edital/619-2011-3605510), datado de 2011/12/05.
+Nos termos do artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15/11, submete-se a discussão pública, pelo período de trinta dias, o projecto de alteração ao Regulamento do Prémio [nome], aprovado pela Câmara Municipal na sua reunião ordinária de 2011/11/30, conforme consta do [Edital n.º 619/2011](https://diariodarepublica.pt/dr/detalhe/edital/619-2011-3605510), datado de 2011/12/05.
 
-Projecto de alteração ao Regulamento do Prémio Carlos Paredes
+Projecto de alteração ao Regulamento do Prémio [nome]
 
 Preâmbulo
 
@@ -109,9 +111,9 @@ Preâmbulo
 
 ###### Artigo 1.º
 
-1 - Podem concorrer ao Prémio Carlos Paredes todos os trabalhos de música não erudita, que contribuam para o reforço da nossa identidade cultural, nomeadamente os de raiz popular portuguesa, que tenham sido editados em CD e ou em DVD.
+1 - Podem concorrer ao Prémio [nome] todos os trabalhos de música não erudita, que contribuam para o reforço da nossa identidade cultural, nomeadamente os de raiz popular portuguesa, que tenham sido editados em CD e ou em DVD.
 
-2 - Só podem concorrer ao Prémio Carlos Paredes a primeira edição dos trabalhos discográficos, com distribuição comercial, no decurso do ano civil anterior a que a edição do prémio diga respeito.
+2 - Só podem concorrer ao Prémio [nome] a primeira edição dos trabalhos discográficos, com distribuição comercial, no decurso do ano civil anterior a que a edição do prémio diga respeito.
 
 3 - O prémio é atribuído ao intérprete da obra que venha a ser distinguida.
 
@@ -159,11 +161,11 @@ Só podem concorrer a este prémio intérpretes portugueses, independentemente d
 
 ###### Artigo 8.º
 
-O valor pecuniário do Prémio Carlos Paredes é de 2.500,00(euro), sendo ainda entregues ao vencedor uma placa alusiva ao galardão e um diploma.
+O valor pecuniário do Prémio [nome] é de 2.500,00(euro), sendo ainda entregues ao vencedor uma placa alusiva ao galardão e um diploma.
 
 ###### Artigo 9.º
 
-1 - O vencedor de cada edição do Prémio Carlos Paredes obriga-se a apresentar, a título gratuito, um apontamento musical com a duração de pelo menos 25 minutos, actuação esta que terá lugar a data, hora e local a acordar com a Câmara Municipal de Vila Franca de Xira, até ao final de cada ano a que a edição diga respeito.
+1 - O vencedor de cada edição do Prémio [nome] obriga-se a apresentar, a título gratuito, um apontamento musical com a duração de pelo menos 25 minutos, actuação esta que terá lugar a data, hora e local a acordar com a Câmara Municipal de Vila Franca de Xira, até ao final de cada ano a que a edição diga respeito.
 
 2 - Na mesma ocasião da iniciativa referida no número anterior, terá ainda lugar a Cerimónia Pública de atribuição do Prémio, conforme estipula o artigo 8.º do presente regulamento.
 
@@ -209,13 +211,13 @@ Data de Inscrição: ...
 
 Assinatura do responsável pela candidatura
 
-Declaro que conheço e aceito as normas estipuladas no presente regulamento do Prémio Carlos Paredes
+Declaro que conheço e aceito as normas estipuladas no presente regulamento do Prémio [nome]
 
 Assinatura do(s) interprete(s)
 
 As candidaturas devem ser enviadas para:
 
-Prémio Carlos Paredes
+Prémio [nome]
 
 Câmara Municipal de Vila Franca de Xira, Departamento de Cultura, Turismo e Actividades Económicas, Rua Serpa Pinto, n.º 65, 2600-263 Vila Franca de Xira.
 

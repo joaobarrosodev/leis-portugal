@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Por ter saído com inexactidão o aviso n.º 4829/2011, publicado no Diário da 
 
 «Nos termos do disposto na alínea b), do n.º 1, do artigo 37.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, foram celebrados os seguintes contratos de trabalho em funções públicas por tempo indeterminado da carreira e categoria de Assistente Técnico com efeitos a 29 de Outubro de 2010, na sequência de procedimento concursal comum, estando posicionados na 1.ª posição remuneratória da categoria e ao nível remuneratório 5 da tabela remuneratória única:
 
-Jorge Ricardo Tavares Gonçalves.
+[nome].
 
-Pedro André Pereira Sousa.»
+[nome].»
 
 deve ler-se:
 
-«Nos termos do disposto na alínea b) do n.º 1 do artigo 37.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, foi celebrado o seguinte contrato de trabalho em funções públicas por tempo indeterminado da carreira e categoria de assistente técnico com efeitos a 29 de Outubro de 2010, na sequência de procedimento concursal comum, estando posicionado na 1.ª posição remuneratória da categoria e ao nível remuneratório 5 da tabela remuneratória única, ao funcionário Jorge Ricardo Tavares Gonçalves.»
+«Nos termos do disposto na alínea b) do n.º 1 do artigo 37.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, foi celebrado o seguinte contrato de trabalho em funções públicas por tempo indeterminado da carreira e categoria de assistente técnico com efeitos a 29 de Outubro de 2010, na sequência de procedimento concursal comum, estando posicionado na 1.ª posição remuneratória da categoria e ao nível remuneratório 5 da tabela remuneratória única, ao funcionário [nome].»
 
 16 de Março de 2011. - O Director, Tiago Manuel Morais Lourenço.
 

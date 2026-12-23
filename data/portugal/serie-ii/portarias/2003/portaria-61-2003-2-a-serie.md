@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,10 +96,10 @@ Portaria n.º 61/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Força A
 
 Quadro de oficiais PILAV:
 
-COR PILAV RES-QPfe 000198 J, José Carlos de Montalvão Fernandes Guimarães, CRMOB.
+COR PILAV RES-QPfe [número] J, [nome], CRMOB.
 
 Conta esta situação desde 25 de Dezembro de 2002.
 
 Transita para o ARQC desde a mesma data.
 
-26 de Dezembro de 2002. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, Luís Filipe Montes Palma de Figueiredo, MGEN/PILAV.
+26 de Dezembro de 2002. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, [nome], MGEN/PILAV.

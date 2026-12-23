@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -546,9 +548,9 @@ n) Mecanismos de resolução alternativa de litígios.
 
 3 - A entidade responsável pela recolha seletiva é a VALORSUL, S. A.:
 
-a) Contactos telefónico: +351 219 535 900
+a) Contactos telefónico: +[número]
 
-b) Contacto fax: +351 219 535 935
+b) Contacto fax: +[número]
 
 c) Comunicação via correio: Plataforma Ribeirinha da CP, Estação de Mercadorias de Bobadela, 2696-801 São João da Talha
 
@@ -1624,9 +1626,9 @@ Tribunal Administrativo do Círculo de Leiria
 
 Rua João Paulo II, CV RC, 2410-112 Leiria
 
-Telefone: 244 870 600
+Telefone: [número]
 
-Fax: 244 870 600
+Fax: [número]
 
 E-mail: leiria.taf@tribunais.org.pt
 

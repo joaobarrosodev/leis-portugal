@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 221/2004. - Por deliberação do conselho de administração do Hospital de São Gonçalo, S. A., de 5 de Fevereiro de 2004:
 
-António José Teixeira Dias - nomeado, precedendo concurso interno limitado de acesso, chefe de secção da área de pessoal do quadro de pessoal do Hospital de São Gonçalo, S. A. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, precedendo concurso interno limitado de acesso, chefe de secção da área de pessoal do quadro de pessoal do Hospital de São Gonçalo, S. A. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 6 de Fevereiro de 2004. - O Presidente do Conselho de Administração, Carlos Alberto Vaz.

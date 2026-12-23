@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Aviso (extrato) n.º 16354/2026/2
 
-Para os devidos efeitos se torna público que, por despacho do Presidente da Câmara datado de 20 de abril de 2026, foi renovada a comissão de serviço do dirigente intermédio de 3.º grau (Desenvolvimento e Controlo de Projetos), Sérgio Nuno Botas da Costa, pelo período de três anos, com efeitos a 22 de maio de 2026, ao abrigo do n.º 2 do artigo 23.º conjugado com o n.º 9 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, adaptada à Administração Local pela [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto.
+Para os devidos efeitos se torna público que, por despacho do Presidente da Câmara datado de 20 de abril de 2026, foi renovada a comissão de serviço do dirigente intermédio de 3.º grau (Desenvolvimento e Controlo de Projetos), [nome], pelo período de três anos, com efeitos a 22 de maio de 2026, ao abrigo do n.º 2 do artigo 23.º conjugado com o n.º 9 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, adaptada à Administração Local pela [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto.
 
 1 de junho de 2026. - O Presidente da Câmara, José Manuel Paulo Trincão Marques.
 

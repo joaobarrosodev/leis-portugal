@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -444,7 +446,7 @@ Tamanho da letra - equivalente a Arial 11
 
 Tamanho da Tese - É desejável que o número de páginas não ultrapasse as 250.
 
-Atenção: Para a elaboração do formato da tese (capa, contracapa e lombada) consultar o link: http://www.itqb.unl.pt/internal/templates/templates e verificar em Thesis Cover Template
+Atenção: Para a elaboração do formato da tese (capa, contracapa e lombada) consultar o link: http://www.itqb.unl.pt/internal/templates/templates e verificar em [nome]
 
 Candidatos que tiveram bolsa da Fundação para a Ciência e a Tecnologia - não esquecer referir na Tese o "apoio financeiro da FCT e do FSE no âmbito do Quadro Comunitário de apoio, SFRH/BD/.../..."
 

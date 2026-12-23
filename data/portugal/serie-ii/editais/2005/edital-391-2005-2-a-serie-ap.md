@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,31 +124,31 @@ Termo da apreciação pública - 18 de Março de 2005.
 
 Sugestões apresentadas - duas:
 
-(ver nota 1) José Luís Ribeiro de Araújo
+(ver nota 1) [nome]
 
-Alameda do Alto da Barra, 9, 3.º, direito
+Alameda [morada]
 
-2780-180 Oeiras
+[morada] Oeiras
 
-(ver nota 2) Mário Miguel N. Ramirez
+(ver nota 2) [nome]
 
-Rua da Medrosa, 17, Cond. do FT, ap. 20
+Rua [morada], Cond. do FT, ap. 20
 
-2780-075 Oeiras
+[morada] Oeiras
 
 Comentários:
 
-(nota 1) Tendo sido analisada a apreciação elaborada por José Luís Ribeiro de Araújo, que se anexa, apraz-nos referir que:
+(nota 1) Tendo sido analisada a apreciação elaborada por [nome], que se anexa, apraz-nos referir que:
 
 a) As sugestões de pormenor de alteração ao corpo do Regulamento, ou se encontram já contempladas no mesmo ou, algumas, serão incluídas nas normas de funcionamento ou, no caso da preferência a conceder aos munícipes para efeito de atribuição de lugares de amarração, não são legal sem constitucionalmente pertinentes;
 
 b) Quanto à análise que é feita dos preços comparados e da forma de cálculo do preço, consideramos não haver razão para alterar o critério estabelecido - base de preço dia, por o considerarmos mais claro.
 
-(nota 2) Tendo sido analisada a apreciação elaborada por Mário Miguel N. Ramirez, apraz-nos referir que as sugestões apresentadas de alteração ao corpo do Regulamento, não se enquadram na legislação aplicável ao funcionamento e gestão deste tipo de equipamentos, sendo que por outro lado, outras já se encontram contempladas no Regulamento, e as mais específicas e de pormenor poderão vir a fazer parte de normas de funcionamento a aprovar posteriormente.
+(nota 2) Tendo sido analisada a apreciação elaborada por [nome], apraz-nos referir que as sugestões apresentadas de alteração ao corpo do Regulamento, não se enquadram na legislação aplicável ao funcionamento e gestão deste tipo de equipamentos, sendo que por outro lado, outras já se encontram contempladas no Regulamento, e as mais específicas e de pormenor poderão vir a fazer parte de normas de funcionamento a aprovar posteriormente.
 
 Conclui-se, assim, não haver alterações significativas ao teor do Regulamento, propostas pelo público.
 
-Contudo, proceder a alguns reajustamentos, aliás pouco significativos, na tabela de preços, tendo em consideração opiniões transmitidas informalmente (designadamente na Nauticampo onde o Regulamento foi divulgado), e uma análise comparativa mais aprofundada com preçários praticados em outros equipamentos análogos (nomeadamente da área de jurisdição da APL e na Marina de Cascais).
+Contudo, proceder a alguns reajustamentos, aliás pouco significativos, na tabela de preços, tendo em consideração opiniões transmitidas informalmente (designadamente na Nauticampo onde o Regulamento foi divulgado), e uma análise comparativa mais aprofundada com preçários praticados em outros equipamentos análogos (nomeadamente da área de jurisdição da APL e na [nome]).
 
 Assim, entendeu-se:
 

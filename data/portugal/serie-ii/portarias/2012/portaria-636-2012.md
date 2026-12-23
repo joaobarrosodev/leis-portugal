@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ validation:
 
 As muralhas, torres, portas, cortinas e baluartes do Centro Histórico de Setúbal são resultado de uma grande obra de fortificação levada a cabo no século xvii, durante as Guerras da Restauração, para reforçar as muralhas medievais.
 
-A linha de muralhas medieval, mandada edificar por D. Afonso IV, cerca o núcleo mais antigo de Setúbal, com uma área quase retangular paralela ao rio. Nos séculos seguintes, com a expansão urbanística para fora das muralhas, foi necessário construir uma estrutura defensiva moderna.
+A linha de muralhas medieval, mandada edificar por [nome], cerca o núcleo mais antigo de Setúbal, com uma área quase retangular paralela ao rio. Nos séculos seguintes, com a expansão urbanística para fora das muralhas, foi necessário construir uma estrutura defensiva moderna.
 
-Em 1642, D. João IV decidiu reformar o sistema defensivo de Setúbal, mandando erigir as novas muralhas, que integravam 11 baluartes e dois meios-baluartes. As obras prolongaram-se até 1696, e parte desta estrutura foi danificada pelos efeitos do terramoto de 1755.
+Em 1642, [nome] decidiu reformar o sistema defensivo de Setúbal, mandando erigir as novas muralhas, que integravam 11 baluartes e dois meios-baluartes. As obras prolongaram-se até 1696, e parte desta estrutura foi danificada pelos efeitos do terramoto de 1755.
 
 Atualmente subsistem alguns postigos do perímetro muralhado medieval e uma parte substancial da fortificação abaluartada seiscentista, que definem o centro histórico. A classificação das muralhas, torres, portas, cortinas e baluartes do Centro Histórico de Setúbal reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, como o interesse do bem como testemunho notável de factos históricos, o valor técnico do bem e a sua conceção arquitetónica.
 

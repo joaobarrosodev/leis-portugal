@@ -4,7 +4,7 @@ id: pt:dre:221430512:por
 title: Deliberação n.º 895/2023
 short_title: null
 summary: Nomeação, em regime de substituição, para o cargo de diretora da Direção de Qualificação e Licenciamento, da licenciada
-  Maria João Cardoso Tavares
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 895/2023
 
-Por deliberação aprovada em reunião do Conselho Diretivo de 07 de junho de 2023, foi designada, em regime de substituição, para o cargo de Diretora da Direção de Qualificação e Licenciamento, cargo de direção intermédia de 1.º grau, a licenciada Maria João Cardoso Tavares, com efeitos a 1 de julho de 2023, de acordo com o estabelecido no artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro.
+Por deliberação aprovada em reunião do Conselho Diretivo de 07 de junho de 2023, foi designada, em regime de substituição, para o cargo de Diretora da Direção de Qualificação e Licenciamento, cargo de direção intermédia de 1.º grau, a licenciada [nome], com efeitos a 1 de julho de 2023, de acordo com o estabelecido no artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro.
 
 A nomeada possui o perfil, a experiência e conhecimentos adequados à prossecução das atribuições e objetivos da unidade em causa e é dotada da necessária competência e aptidão para o exercício do cargo, conforme evidenciado na nota curricular anexa à presente deliberação.
 
@@ -99,16 +101,6 @@ A nomeada possui o perfil, a experiência e conhecimentos adequados à prossecu�
 
 Nota Curricular
 
-Identificação:
-
-Nome: Maria João Cardoso Tavares
-
-Formação académica: Licenciatura em Administração Pública no Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa
-
-Percurso profissional:
-
-No Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P., desde 2002, ligada à área da Regulação dos setores da Construção e Imobiliário, enquanto Técnica Superior afeta à Direção de Qualificação e Licenciamento.
-
-Neste percurso profissional, passou pelas várias áreas, desde as de caráter mais administrativo - onde substituiu, entre 2002 e 2007, nas ausências e impedimentos, a, à data, Chefe de Setor até às de cariz mais estratégico, como a participação em projetos relacionados com o desenvolvimento de aplicações informáticas dedicadas à regulação dos setores da Construção e da Mediação Imobiliária. Ao nível da comunicação externa, no Portal do IMPIC, participou na reestruturação da área dedicada ao setor da construção e no desenvolvimento dos formulários online. Frequentou diversos cursos e ações de formação no Instituto Nacional de Administração, I. P., e noutras instituições de formação, nas áreas de administração pública, informática e, contratação pública.
+[…]
 
 316787651

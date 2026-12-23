@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,9 +91,9 @@ Abertura de procedimento concursal comum para recrutamento excepcional de quatro
 
 Para os devidos efeitos, faz-se pública a rectificação a seguir indicada, referente ao concurso em epígrafe, ao aviso publicado no Diário da República, 2.ª série, n.º 86, de 4 de Maio de 2011. Assim, no artigo 28.º, composição do júri, onde se lê:
 
-«Composição do Júri: Presidente: - Chefe da Divisão de Execução de Obras, César Serrenho Reboleira, será substituído nas faltas e impedimentos pelo 1.º Vogal efectivo.
+«Composição do Júri: Presidente: - Chefe da Divisão de Execução de Obras, [nome], será substituído nas faltas e impedimentos pelo 1.º Vogal efectivo.
 
-1.º Vogal efectivo - João Paulo Neves Marques Santos, Técnico Superior2.º Vogal efectivo - Maria de Lurdes dos Santos Susano Carvalho, Técnica Superior. 1.º Vogal suplente - Vanda Maria Gualter Carlos Patronilho, Técnico Superior. 2.º Vogal suplente - Pascoal Mendes, Assistente Técnico.
+1.º Vogal efectivo - [nome], Técnico Superior2.º Vogal efectivo - [nome], Técnica Superior. 1.º Vogal suplente - [nome], Técnico Superior. 2.º Vogal suplente - [nome], Assistente Técnico.
 
 O Presidente do Júri será substituído, nas suas faltas e impedimentos pelo 1.º vogal efectivo.»
 
@@ -99,15 +101,15 @@ deve ler-se:
 
 «Composição do júri:
 
-Presidente - chefe da Divisão de Execução de Obras, César Serrenho Reboleira.
+Presidente - chefe da Divisão de Execução de Obras, [nome].
 
-1.º vogal efectivo - João Paulo Neves Marques Santos, técnico superior.
+1.º vogal efectivo - [nome], técnico superior.
 
-2.º vogal efectivo - Maria de Lurdes dos Santos Susano Carvalho, técnica superior.
+2.º vogal efectivo - [nome], técnica superior.
 
-1.º vogal suplente - Eugénia Vasques Lopes Sargento Grilo, chefe da Divisão Administrativa e Financeira.
+1.º vogal suplente - [nome], chefe da Divisão Administrativa e Financeira.
 
-2.º vogal suplente - Alberto Carlos Duarte, encarregado operacional.
+2.º vogal suplente - [nome], encarregado operacional.
 
 O presidente do júri será substituído, nas suas faltas e impedimentos, pelo 1.º vogal efectivo.»
 

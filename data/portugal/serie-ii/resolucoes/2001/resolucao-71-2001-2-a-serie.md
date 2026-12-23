@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Assim:
 
 Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1.º Nomear presidente do conselho de administração do INAC, por urgente conveniência de serviço, o engenheiro José Ernesto da Costa Queiroz, que para o efeito é requisitado à TAP - Transportes Aéreos Portugueses, S. A., nos termos do artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro.
+1.º Nomear presidente do conselho de administração do INAC, por urgente conveniência de serviço, o engenheiro [nome], que para o efeito é requisitado à TAP - Transportes Aéreos Portugueses, S. A., nos termos do artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro.
 
 2.º A presente resolução produz efeitos a partir de 8 de Junho de 2001.
 

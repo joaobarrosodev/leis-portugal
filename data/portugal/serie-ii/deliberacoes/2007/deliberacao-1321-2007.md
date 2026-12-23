@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1928507:por
 title: Deliberação n.º 1321/2007
 short_title: null
-summary: Autorização do regime de tempo parcial de vinte e quatro horas semanais à enfermeira graduada Ana Cristina Silva
-  Ferreira
+summary: Autorização do regime de tempo parcial de vinte e quatro horas semanais à enfermeira graduada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +88,6 @@ validation:
 
 # Deliberação n.º 1321/2007
 
-Por deliberação de 12 de Abril de 2007 do conselho de administração deste Instituto, foi Ana Cristina da Silva Ferreira, enfermeira graduada, nível 1, do quadro deste Instituto, de nomeação definitiva, autorizada, nos termos da alínea b) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, a prestar serviço em regime de tempo parcial com a duração de vinte e quatro horas semanais, no período de 7 de Maio a 6 de Junho de 2007. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 12 de Abril de 2007 do conselho de administração deste Instituto, foi [nome], enfermeira graduada, nível 1, do quadro deste Instituto, de nomeação definitiva, autorizada, nos termos da alínea b) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, a prestar serviço em regime de tempo parcial com a duração de vinte e quatro horas semanais, no período de 7 de Maio a 6 de Junho de 2007. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 5 de Junho de 2007. - O Administrador Hospitalar, José Miguel Perpétuo.

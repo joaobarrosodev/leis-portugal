@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1743602:por
 title: Declaração n.º 87/2008
 short_title: null
-summary: Punição aplicada ao militar da GNR cabo n.º 1801321, Duarte de Jesus Ferreira
+summary: Punição aplicada ao militar da GNR cabo n.º [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 87/2008
 
-Por despacho de SS. Ex.ª o Secretário de Estado Adjunto e da Administração Interna, de 31 de Janeiro de 2008, foi punido com a pena disciplinar de Reforma Compulsiva, por violação do n.º 1 e n.º 2, do artigo 9.º, o n.º 1 e n.º 2, alíneas a), b) e i), do artigo 12.º, o n.º 1 e n.º 2, alíneas a), d), i) e j), do artigo 13.º, o n.º 1 e n.º 2, al. a), do artigo 14.º, e o n.º 1 e n.º 2, al. a), do artigo 17.º, todos do RDGNR, o Cabo n.º 1801321, Duarte de Jesus Ferreira, da Brigada de Trânsito da Guarda Nacional Republicana. (Esta Declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento).
+Por despacho de SS. Ex.ª o Secretário de Estado Adjunto e da Administração Interna, de 31 de Janeiro de 2008, foi punido com a pena disciplinar de Reforma Compulsiva, por violação do n.º 1 e n.º 2, do artigo 9.º, o n.º 1 e n.º 2, alíneas a), b) e i), do artigo 12.º, o n.º 1 e n.º 2, alíneas a), d), i) e j), do artigo 13.º, o n.º 1 e n.º 2, al. a), do artigo 14.º, e o n.º 1 e n.º 2, al. a), do artigo 17.º, todos do RDGNR, o Cabo n.º [número], [nome], da Brigada de Trânsito da Guarda Nacional Republicana. (Esta Declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento).
 
 14 de Fevereiro de 2008. - O Chefe do Estado-Maior, José Gabriel Brás Marcos, major-general.

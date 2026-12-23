@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,46 +96,46 @@ Deliberação n.º 1180/2002 - AP. - Por deliberação do conselho de administra
 
 Com efeitos a 17 de Janeiro de 2002:
 
-Eva Maria Marin Sanchez.
+[nome].
 
 Com efeitos a 1 de Fevereiro de 2002:
 
-Maria del Mar Villanueva Rofa.
+[nome].
 
 Com efeitos a 5 de Fevereiro de 2002:
 
-Diana Dominguez Garcia.
+[nome].
 
-Milagros Cojo Sánchez.
+[nome].
 
 Com efeitos a 8 de Fevereiro de 2002:
 
-Virginia Rego Marino.
+[nome].
 
 Com efeitos a 12 de Fevereiro de 2002:
 
-Fernando Levent Labandon.
+[nome].
 
-Francisco Javier Pujante.
+[nome].
 
 Com efeitos a 16 de Fevereiro de 2002:
 
-Margarita Arjona Garcia.
+[nome].
 
 Com efeitos a 19 de Fevereiro de 2002:
 
-Ángel Rogel Gómez.
+[nome].
 
-Maria Teresa Gonzalez Pozo.
+[nome].
 
 Com efeitos a 22 de Fevereiro de 2002:
 
-José Luis Marquez Maqueda.
+[nome].
 
-Maria Carolina Bermejo Santos.
+[nome].
 
-Maria Teresa Clemente Vazquez.
+[nome].
 
-Rebeca Garrido Vicente.
+[nome].
 
 2 de Maio de 2002. - Pelo Conselho de Administração, o Presidente, Luís Nunes.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 300/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 25, de 5 de Fevereiro de 2010, a p. 5719, o despacho n.º 2487/2010, rectifica-se que onde se lê «Susana Clara Louçã» deve ler-se «Susana Clara Louçã Pina».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 25, de 5 de Fevereiro de 2010, a p. 5719, o despacho n.º 2487/2010, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 5 de Fevereiro de 2010. - O Secretário, João Mendes Jacinto.
 

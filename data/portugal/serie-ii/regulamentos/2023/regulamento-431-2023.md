@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1538,7 +1540,7 @@ a) Criação da ficha do bem e associação ao armazém destinado, que consiste 
 
 b) Registo (GES, sistema gestão stocks) do Movimento de Stock de Entrada em Armazém, baseado em guia de remessa ou fatura confirmada;
 
-c) Registo (GES, sistema gestão stocks) do Movimento de Stock de Saída de Armazém, baseado em Pedido satisfeito parcial ou totalmente onde conste a assinatura do responsável pela entrega dos bens e de quem os rececionou.
+c) Registo (GES, sistema gestão stocks) do Movimento de Stock de [nome], baseado em Pedido satisfeito parcial ou totalmente onde conste a assinatura do responsável pela entrega dos bens e de quem os rececionou.
 
 4 - As existências são registadas ao custo de aquisição (incluindo as despesas incorridas até ao armazenamento do bem) através do Sistema de Inventário Permanente, sendo utilizado o custo médio ponderado como método de custeio das saídas.
 

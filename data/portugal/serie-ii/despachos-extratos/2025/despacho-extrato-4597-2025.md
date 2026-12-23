@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista n.º 47/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Katia Jesus dos Santos Rodrigues | 14/12/1974 |
-| Yago Abílio de Araújo Dourado | 03/02/1995 |
-| Oziran Rodrigues da Silva | 23/04/1966 |
-| Gabriel Franco Garcia Rodrigues Paula De | 10/05/2000 |
-| Emilli Patrícia Silva da Conceição | 22/09/1998 |
-| Veronica Viana Guanaes | 30/04/1988 |
-| Brendo Henrique Sousa Silva | 22/05/1995 |
-| Renata Castro dos Santos Silva | 07/04/1993 |
-| Nanghelhy Pereira Fernandes | 23/02/1999 |
-| Juliana de Souza Ribeiro de Lima | 04/10/1989 |
-| Danilo de Oliveira Santos | 05/04/1990 |
-| Bruna Viegas Fernandes | 31/10/1989 |
-| Geziane Roque da Silva | 24/06/1985 |
-| Adriana Maria Silva Rodrigues | 30/04/1986 |
-| Mateus Garcia Eberhardt | 04/09/1990 |
-| Alyne Maria da Silva Ferreira | 24/07/1999 |
-| Patricia Leandra Souza dos Santos | 27/12/1978 |
-| Josilea Furiati dos Santos | 25/04/1978 |
-| Rafaela Furiati Araújo | 09/04/2005 |
-| Reinaldo Oliveira da Silva | 07/01/1987 |
-| Jean Carlos da Silva Oliveira | 16/12/1995 |
-| Djavane Maria dos Santos Lima | 24/07/1979 |
-| Luiz Henrique de Lima | 20/07/1977 |
-| Schirley Moraes de Amorim | 15/10/1987 |
-| Manuela Hiromi Kondo | 04/03/1986 |
-| Luciana de Souza Bento Macedo | 23/09/1978 |
-| Natalia Teixeira dos Santos | 15/03/1994 |
-| Sidnei Pereira Cavalcanti | 24/09/1978 |
-| Isabelly Alves Pereira Cavalcanti | 30/04/1994 |
-| Fabiano Borsati | 14/08/1988 |
-| Ligia Thiago Ferreira Soraggi | 21/11/1992 |
-| Andra Miguel da Silva | 28/06/1978 |
-| Cindy Vitoria Pacheco do Nascimento | 20/04/2003 |
-| Maria Beatriz Farias Duda | 03/06/1993 |
-| Andre de Araujo | 14/04/1982 |
-| Maria Raissa Ludimila Chiarelli dos Santos | 21/05/1995 |
-| Flávio Renato França | 02/12/1982 |
-| Caroline Ferreira Estevam | 30/04/1987 |
-| Daniel Gaban Saravy | 17/12/1983 |
-| Patricia Rocha | 06/11/1987 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 2 de abril de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

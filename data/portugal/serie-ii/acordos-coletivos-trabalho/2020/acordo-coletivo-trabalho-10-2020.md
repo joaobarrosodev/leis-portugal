@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -353,21 +355,21 @@ Pelo Empregador Público:
 
 A Secretária de Estado de Recursos Humanos e Antigos Combatentes, Professora Doutora Catarina Teresa Rola Sarmento e Castro
 
-O Chefe do Estado-Maior-General das Forças Armadas, Almirante António Manuel Fernandes da Silva Ribeiro
+O Chefe do Estado-Maior-General das Forças Armadas, Almirante [nome]
 
-O Chefe do Estado-Maior da Armada, Almirante António Maria Mendes Calado
+O Chefe do Estado-Maior da Armada, Almirante [nome]
 
-O Chefe do Estado-Maior do Exército, General José Nunes da Fonseca
+O Chefe do Estado-Maior do Exército, General [nome]
 
-O Chefe do Estado-Maior da Força Aérea, General Joaquim Manuel Nunes Borrego
+O Chefe do Estado-Maior da Força Aérea, General [nome]
 
 Pelas Associações Sindicais:
 
-O Secretário-Geral do Sindicato Independente dos Médicos, na qualidade de mandatário, Dr. Jorge Paulo Seabra Roque da Cunha
+O Secretário-Geral do Sindicato Independente dos Médicos, na qualidade de mandatário, Dr. [nome]
 
-O Membro do Secretariado Nacional, na qualidade de mandatário, Dr. Nuno Santos Rodrigues
+O Membro do Secretariado Nacional, na qualidade de mandatário, Dr. [nome]
 
-O Presidente da Federação Nacional dos Médicos, na qualidade de mandatário, Dr. Noel Éden Loureiro Carrilho
+O Presidente da Federação Nacional dos Médicos, na qualidade de mandatário, Dr. [nome]
 
 Depositado em 1 de abril de 2020, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 21/2020, a fls. 20 do Livro n.º 3.
 

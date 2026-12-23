@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1659/2003 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 19 de Outubro de 2003:
 
-Jorge Madeira do Carmo e Silva, assistente graduado da carreira médica de clínica geral - autorizada a passagem ao regime de trabalho de dedicação exclusiva de quarenta e duas horas semanais na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Paranhos, a partir de 27 de Outubro de 2003.
+[nome], assistente graduado da carreira médica de clínica geral - autorizada a passagem ao regime de trabalho de dedicação exclusiva de quarenta e duas horas semanais na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Paranhos, a partir de 27 de Outubro de 2003.
 
 31 de Outubro de 2003. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

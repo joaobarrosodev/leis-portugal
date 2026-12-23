@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal I.P, em sessão de 02/09/2008:
 
-Licenciada Lília Joana Batista de Martins Meireles - nomeada coordenadora do Gabinete Médico-Legal de Bragança, em comissão de serviço, por um período de três anos a partir de 2 de Setembro de 2008, nos termos do n.º 1 do artigo 13.º do [Decreto-Lei n.º 131/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2007-521004), de 27 de Abril.
+Licenciada [nome] - nomeada coordenadora do Gabinete Médico-Legal de Bragança, em comissão de serviço, por um período de três anos a partir de 2 de Setembro de 2008, nos termos do n.º 1 do artigo 13.º do [Decreto-Lei n.º 131/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2007-521004), de 27 de Abril.
 
 15 de Setembro de 2008. - O Presidente do Conselho Directivo, Duarte Nuno Pessoa Vieira.

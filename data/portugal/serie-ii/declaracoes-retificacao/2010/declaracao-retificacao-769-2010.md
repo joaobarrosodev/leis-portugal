@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,20 +90,20 @@ Tendo sido publicado com redacção incorrecta, rectifica-se o aviso n.º 7201/2
 
 Assim, onde se lê:
 
-«1.ª Vogal efectiva - Célia Maria Marques Guerreiro, Assistente Técnica;
+«1.ª Vogal efectiva - [nome], Assistente Técnica;
 
-2.ª Vogal efectiva - Alexandra Isabel Martins Rocha Afonso, Técnica Superior;
+2.ª Vogal efectiva - [nome], Técnica Superior;
 
-1.ª Vogal suplente - Maria Filomena Raposo de Oliveira Cruz, Técnica Superior;»
+1.ª Vogal suplente - [nome], Técnica Superior;»
 
 deve ler-se:
 
-«1.ª vogal efectiva - Maria Filomena Raposo de Oliveira Cruz, técnica superior.
+«1.ª vogal efectiva - [nome], técnica superior.
 
-2.ª vogal efectiva - Célia Maria Marques Guerreiro, assistente técnica.
+2.ª vogal efectiva - [nome], assistente técnica.
 
-1.ª vogal suplente - Alexandra Isabel Martins Rocha Afonso, técnica superior.».
+1.ª vogal suplente - [nome], técnica superior.».
 
-14 de Abril de 2010. - Por Delegação de Competências do Presidente da Câmara, a Vereadora do Pelouro dos Recursos Humanos, Ana Pífaro.
+14 de Abril de 2010. - Por Delegação de Competências do Presidente da Câmara, a Vereadora do Pelouro dos Recursos Humanos, [nome].
 
 303142324

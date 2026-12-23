@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:838325679:por
 title: Regulamento n.º 80/2024
 short_title: null
-summary: Aprovação do Regulamento Municipal Macedo Educar
+summary: Aprovação do Regulamento Municipal [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +106,9 @@ validation:
 
 # Regulamento n.º 80/2024
 
-O Presidente da Câmara Municipal de Macedo de Cavaleiros, Benjamim do Nascimento Pereira Rodrigues, torna público, nos termos e para os efeitos previstos no artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, no uso da competência conferida pela alínea t), n.º 1, artigo 35.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, em conjugação com o artigo 56.º da referida Lei, que a Assembleia Municipal em sessão ordinária de 21 de dezembro de 2023 aprovou, sob proposta da Câmara Municipal de 7 de dezembro de 2023, o Regulamento Municipal Macedo Educar, que agora se publica e que entrará em vigor no dia útil seguinte ao da sua publicação no Diário da República.
+O Presidente da Câmara Municipal de Macedo de Cavaleiros, Benjamim do Nascimento Pereira Rodrigues, torna público, nos termos e para os efeitos previstos no artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, no uso da competência conferida pela alínea t), n.º 1, artigo 35.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, em conjugação com o artigo 56.º da referida Lei, que a Assembleia Municipal em sessão ordinária de 21 de dezembro de 2023 aprovou, sob proposta da Câmara Municipal de 7 de dezembro de 2023, o Regulamento Municipal [nome], que agora se publica e que entrará em vigor no dia útil seguinte ao da sua publicação no Diário da República.
 
-Regulamento Municipal Macedo Educar
+Regulamento Municipal [nome]
 
 Preâmbulo
 

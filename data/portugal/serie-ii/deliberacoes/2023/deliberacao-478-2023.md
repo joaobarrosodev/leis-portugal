@@ -31,7 +31,9 @@ legal_status_basis:
   - status: repealed
     provenance: 'norma revogatória: pt:dre:214850039:por#n-4'
     detail: 4 - Por força da presente deliberação é revogada a [Deliberação n.º 478/2023], 8 de maio.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 Deliberação do Conselho de Gestão da Universidade de Coimbra, tomada na reunião de 30 de março de 2023: Delegação de competências do Conselho de Gestão nos Diretores das Unidades de Extensão Cultural e de Apoio à Formação
 
-Ao abrigo do disposto no artigo 95.º do Regime Jurídico das Instituições do Ensino Superior (RJIES), aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, no artigo 9.º e no artigo 51.º dos Estatutos da Universidade de Coimbra, o Conselho de Gestão delega, com possibilidade de subdelegação, as competências seguidamente enunciadas, nos termos e para os efeitos previstos nos artigos 44.º a 50.º do Código do Procedimento Administrativo, nos Diretores da Biblioteca Geral, do Arquivo, da Imprensa, do Museu da Ciência, do Centro Documentação 25 de abril, do Teatro Académico Gil Vicente, do Estádio Universitário, da Biblioteca das Ciências da Saúde e do Jardim Botânico, respetivamente, Doutor João Manuel Filipe Gouveia Monteiro, Doutora Maria Cristina Vieira de Freitas, Prof. Doutor Alexandre Libório Dias Pereira, Prof. Doutor Paulo Renato Pereira Trincão, Doutor Rui Manuel Bebiano do Nascimento, Doutor Fernando Matos de Oliveira, Prof. Doutor António José Barata Figueiredo, Prof. Doutor Manuel Amaro de Matos Santos Rosa e Prof.ª Doutora Maria Teresa Girão da Cruz, no que ao âmbito da respetiva unidade diz respeito e desde que esteja assegurada a prévia cabimentação orçamental, nos casos com incidência financeira:
+Ao abrigo do disposto no artigo 95.º do Regime Jurídico das Instituições do Ensino Superior (RJIES), aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, no artigo 9.º e no artigo 51.º dos Estatutos da Universidade de Coimbra, o Conselho de Gestão delega, com possibilidade de subdelegação, as competências seguidamente enunciadas, nos termos e para os efeitos previstos nos artigos 44.º a 50.º do Código do Procedimento Administrativo, nos Diretores da Biblioteca Geral, do Arquivo, da Imprensa, do Museu da Ciência, do Centro Documentação 25 de abril, do Teatro Académico [nome], do Estádio Universitário, da Biblioteca das Ciências da Saúde e do Jardim Botânico, respetivamente, Doutor [nome], Doutora [nome], Prof. [nome], Prof. [nome], Doutor [nome], Doutor [nome], Prof. [nome], Prof. [nome].ª Doutora [nome], no que ao âmbito da respetiva unidade diz respeito e desde que esteja assegurada a prévia cabimentação orçamental, nos casos com incidência financeira:
 
 1 - No âmbito da gestão patrimonial:
 

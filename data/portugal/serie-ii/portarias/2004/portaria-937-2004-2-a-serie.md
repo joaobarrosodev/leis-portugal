@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 937/2004 (2.ª série)
 
-Portaria n.º 937/2004 (2.ª série). - Manda o Chefe do Estado-Maior do Exército reconduzir, nos termos das disposições conjugadas dos artigos 258.º, 233.º, n.º 2, e 259.º, todos do Código de Justiça Militar vigente, aprovado pelo [Decreto-Lei n.º 141/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-1977-139922), de 9 de Abril, na titularidade do cargo de defensor oficioso junto do Tribunal Militar Territorial de Coimbra, onde se manterá colocado, o coronel ADMIL NIM 00448970, Mário Alexandre Alves de Antunes.
+Portaria n.º 937/2004 (2.ª série). - Manda o Chefe do Estado-Maior do Exército reconduzir, nos termos das disposições conjugadas dos artigos 258.º, 233.º, n.º 2, e 259.º, todos do Código de Justiça Militar vigente, aprovado pelo [Decreto-Lei n.º 141/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-1977-139922), de 9 de Abril, na titularidade do cargo de defensor oficioso junto do Tribunal Militar Territorial de Coimbra, onde se manterá colocado, o coronel ADMIL NIM [número], [nome].
 
 Inicia a comissão de serviço em 12 de Julho de 2004 e termina-a, impreterivelmente, em 13 de Setembro de 2004, por força da entrada em vigor, em 14 de Setembro de 2004, da [Lei n.º 100/2003](https://diariodarepublica.pt/dr/detalhe/lei/100-2003-446475), de 15 de Novembro (diploma que aprova o novo Código de Justiça Militar - que vigorará também a partir de 14 de Setembro de 2004 - e revoga a legislação existente sobre a matéria), da [Lei n.º 101/2003](https://diariodarepublica.pt/dr/detalhe/lei/101-2003-446374), de 15 de Novembro (diploma que aprova o Estatuto dos Juízes Militares e dos Assessores Militares do Ministério Público) e da [Lei n.º 105/2003](https://diariodarepublica.pt/dr/detalhe/lei/105-2003-429400), de 10 de Dezembro [quarta alteração e republicação da [Lei n.º 3/99](https://diariodarepublica.pt/dr/detalhe/lei/3-1999-196220), de 13 de Janeiro (Lei de Organização e Funcionamento dos Tribunais Judiciais)].
 

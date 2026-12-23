@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1030,15 +1032,15 @@ Pelo Empregador Público:
 
 Pelo Município de Oeiras:
 
-Isaltino Afonso de Morais, na qualidade de Presidente do Município de Oeiras.
+[nome], na qualidade de Presidente do Município de Oeiras.
 
 Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-João Carlos Quintino Samina Coelho, na qualidade de Vice-Tesoureiro, Membro da Direcção Nacional e Mandatário do STAL, e
+[nome], na qualidade de Vice-Tesoureiro, Membro da Direcção Nacional e Mandatário do STAL, e
 
-Ludgero Paulo Nascimento Pintão, na qualidade de Membro da Direção Nacional e Mandatário do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário do STAL.
 
 Depositado em 12 de março de 2018, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 48/2018, a fl. 80 do Livro n.º 2.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,16 +92,16 @@ validation:
 
 # Deliberação n.º 789/2002
 
-Deliberação n.º 789/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisada a proposta/DOLI/1027/02, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia Carmo Sobral, considerando que:
+Deliberação n.º 789/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisada a proposta/DOLI/1027/02, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia [nome], considerando que:
 
-Em 16 de Março de 2000, foi solicitada a transferência da Farmácia Carmo Sobral, sita na Rua de Tomás Ribeiro, localidade de Praias do Sado, freguesia de Sado, concelho de Setúbal, distrito de Setúbal, para a Avenida do Coração de Maria, no Bairro da Azeda, localidade de Setúbal, freguesia de São Sebastião, concelho de Setúbal, distrito de Setúbal, ao abrigo do n.º 2.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro;
+Em 16 de Março de 2000, foi solicitada a transferência da Farmácia [nome], sita na Rua de Tomás Ribeiro, localidade de Praias do Sado, freguesia de Sado, concelho de Setúbal, distrito de Setúbal, para a Avenida do Coração de Maria, no Bairro da Azeda, localidade de Setúbal, freguesia de São Sebastião, concelho de Setúbal, distrito de Setúbal, ao abrigo do n.º 2.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro;
 
 A referida transferência foi autorizada em 24 de Novembro de 2000 para a morada indicada, e publicada em 12 de Janeiro de 2001 no Diário da República, sendo a deliberação n.º 82/2001;
 
-Antes da publicação da deliberação no Diário da República, em 24 de Outubro de 2000, a proprietária comunicou que a loja em questão tinha duas entradas, uma pela Avenida do Coração de Maria, 1-C, e outra pela Rua de Carlos Daniel, 10-B, sendo que só a segunda tem acesso directo à via pública, sendo a entrada principal da futura farmácia;
+Antes da publicação da deliberação no Diário da República, em 24 de Outubro de 2000, a proprietária comunicou que a loja em questão tinha duas entradas, uma pela Avenida [morada], e outra pela Rua [morada], sendo que só a segunda tem acesso directo à via pública, sendo a entrada principal da futura farmácia;
 
-As distâncias legais da entrada da Rua de Carlos Daniel, 10-B, são semelhantes às indicadas para a entrada da Avenida do Coração de Maria, 1-C, dado ser a mesma loja, conforme documentação constante no processo, mantendo-se o pedido praticamente no mesmo local:
+As distâncias legais da entrada da Rua [morada], são semelhantes às indicadas para a entrada da Avenida [morada], dado ser a mesma loja, conforme documentação constante no processo, mantendo-se o pedido praticamente no mesmo local:
 
-delibera autorizar a transferência da Farmácia Carmo Sobral, sita na Rua de Tomás Ribeiro, localidade de Praias do Sado, freguesia de Sado, concelho de Setúbal, distrito de Setúbal, para a Rua de Carlos Daniel, 10-B, localidade de Setúbal, freguesia de São Sebastião, concelho de Setúbal, distrito de Setúbal, mantendo a entrada da Avenida do Coração de Maria, 1-C, como porta secundária de acesso à farmácia, nos termos do n.º 2.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro.
+delibera autorizar a transferência da Farmácia [nome], sita na Rua de Tomás Ribeiro, localidade de Praias do Sado, freguesia de Sado, concelho de Setúbal, distrito de Setúbal, para a Rua [morada], localidade de Setúbal, freguesia de São Sebastião, concelho de Setúbal, distrito de Setúbal, mantendo a entrada da Avenida [morada], como porta secundária de acesso à farmácia, nos termos do n.º 2.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro.
 
-5 de Abril de 2002. - O Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente, Emília Alves - vogal.
+5 de Abril de 2002. - O Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente, [nome] - vogal.

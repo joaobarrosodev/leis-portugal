@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ Metodologias de Investigação em Filosofia ... 45 TP ... 5
 
 Variante de Filosofia em Portugal:
 
-O Cursus Eborensis ... 60 T ... 15
+O [nome] ... 60 T ... 15
 
 Variante de Pensamento Estético:
 
@@ -168,7 +170,7 @@ Crítica Textual;
 
 Cultura, Educação e Cidadania em Portugal;
 
-Diálogos Filosóficos Luso-Brasileiros;
+Diálogos [nome];
 
 Filosofia da História em Portugal;
 
@@ -182,7 +184,7 @@ II) Variante de Pensamento Estético:
 
 Estética e Mística;
 
-O Sentido Estético da Vida em J. Ortega y Gasset;
+O Sentido Estético da Vida em [nome];
 
 Pintura e Filosofia Contemporânea;
 

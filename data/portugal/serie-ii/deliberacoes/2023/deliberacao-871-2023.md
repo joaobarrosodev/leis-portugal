@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar Universitário Cova da Beira, E. P. E., de 02 de junho de 2023, e após conclusão do procedimento concursal comum para ocupação dos seguintes postos de trabalho na categoria de enfermeiro especialista:
 
-Em enfermagem em saúde mental e psiquiátrica, com efeitos a 02 de fevereiro de 2023, data da homologação, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com Maria João Rosa Gregório Pessoa e, a celebração de contrato de trabalho sem termo, com Agostinho Gomes de Aguiar.
+Em enfermagem em saúde mental e psiquiátrica, com efeitos a 02 de fevereiro de 2023, data da homologação, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com [nome] e, a celebração de contrato de trabalho sem termo, com [nome].
 
-Em enfermagem em saúde materna e obstétrica, com efeitos a 07 de fevereiro de 2023, data da homologação, foi autorizada a celebração de contratos de trabalho sem termo, com Joana Catarina Pereira Amaral e Carla Susana Marques Pissarra.
+Em enfermagem em saúde materna e obstétrica, com efeitos a 07 de fevereiro de 2023, data da homologação, foi autorizada a celebração de contratos de trabalho sem termo, com [nome].
 
-Em enfermagem em reabilitação, com efeitos a 13 de outubro de 2022, data da homologação, foi autorizada a celebração de contrato de trabalho sem termo, com Gabriel Alexandre Amaro Monteiro.
+Em enfermagem em reabilitação, com efeitos a 13 de outubro de 2022, data da homologação, foi autorizada a celebração de contrato de trabalho sem termo, com [nome].
 
-Em enfermagem em médico-cirúrgica, com efeitos a 02 de fevereiro de 2023, data da homologação, foi autorizada a celebração de contratos de trabalho em funções públicas por tempo indeterminado, com Elisabete Alexandre Gravito Fernandes, Maria Emília Nunes do Couto Pereira, Maria Paula Peres Monteiro, João Manuel Infante Martins, Anabela Correia Santarém Moreira e, a celebração de contratos de trabalho sem termo, com Luís Norberto Rocha da Cruz, Ana Rita Rogeiro Pinto Rojão, Carlos Miguel Gonçalves Dinis e Maria Odete Martins Fernandes Monteiro.
+Em enfermagem em médico-cirúrgica, com efeitos a 02 de fevereiro de 2023, data da homologação, foi autorizada a celebração de contratos de trabalho em funções públicas por tempo indeterminado, com [nome], [nome], [nome], [nome], [nome] e, a celebração de contratos de trabalho sem termo, com [nome], [nome], [nome].
 
 7 de agosto de 2023. - O Presidente do Conselho de Administração, Dr. João José Casteleiro Alves.
 

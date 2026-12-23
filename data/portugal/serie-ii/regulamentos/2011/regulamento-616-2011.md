@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ b) Os Gabinetes de Apoio à Direcção;
 
 c) A Biblioteca Geral;
 
-d) O Museu de História da Medicina Prof. Maximiano Lemos;
+d) O Museu de História da Medicina Prof. [nome];
 
 e) O Departamento de Apoio à Investigação e à Pós-Graduação;
 
@@ -482,13 +484,13 @@ b) Desenvolver e aperfeiçoar as técnicas iconográficas, nomeadamente nos dom�
 
 ###### Artigo 15.º — Direcção do Museu
 
-1 - O Museu de História da Medicina "Maximiano Lemos" é dirigido por um professor com formação e currículo académico em História da Medicina e em Museologia Médica, livremente nomeado e exonerado pelo Director da FMUP.
+1 - O Museu de História da Medicina "[nome]" é dirigido por um professor com formação e currículo académico em História da Medicina e em Museologia Médica, livremente nomeado e exonerado pelo Director da FMUP.
 
 2 - Não havendo professores nas condições previstas no número anterior, a nomeação poderá recair em técnico superior com formação e experiência profissional relevantes nas referidas áreas.
 
 ###### Artigo 16.º — Competências
 
-1 - O Museu de História da Medicina "Maximiano Lemos", a seguir designado somente por Museu, desenvolve as suas actividades nos domínios do apoio ao ensino e à investigação em História da Medicina e em Museologia Médica, da salvaguarda do património médico museológico e documental, e da promoção e divulgação da história e da museologia médicas.
+1 - O Museu de História da Medicina "[nome]", a seguir designado somente por Museu, desenvolve as suas actividades nos domínios do apoio ao ensino e à investigação em História da Medicina e em Museologia Médica, da salvaguarda do património médico museológico e documental, e da promoção e divulgação da história e da museologia médicas.
 
 2 - Ao Museu compete, designadamente:
 

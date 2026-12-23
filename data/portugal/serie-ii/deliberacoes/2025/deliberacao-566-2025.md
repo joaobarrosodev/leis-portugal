@@ -4,7 +4,7 @@ id: pt:dre:915280595:por
 title: Deliberação n.º 566/2025
 short_title: null
 summary: Delegação e subdelegação de competências do conselho diretivo do Instituto do Emprego e da Formação Profissional,
-  I. P., na diretora do Departamento de Formação Profissional, licenciada Maria da Luz Guilherme Rebelo Pessoa e Costa.
+  I. P., na diretora do Departamento de Formação Profissional, licenciada [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 566/2025
 
-O Conselho Diretivo, sem prejuízo do direito de avocação, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 143/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2012-179782), de 11 de julho, na sua redação atual, que aprovou a orgânica do Instituto do Emprego e Formação Profissional, I. P., abreviadamente designado por IEFP, I. P., e do estabelecido nos artigos 44.º e 46.º do Código do Procedimento Administrativo, no uso das competências próprias, deliberou delegar competências na licenciada Maria da Luz Guilherme Rebelo Pessoa e Costa, para, no âmbito das atribuições que incumbem ao Departamento de Formação Profissional, exercer os seguintes poderes:
+O Conselho Diretivo, sem prejuízo do direito de avocação, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 143/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2012-179782), de 11 de julho, na sua redação atual, que aprovou a orgânica do Instituto do Emprego e Formação Profissional, I. P., abreviadamente designado por IEFP, I. P., e do estabelecido nos artigos 44.º e 46.º do Código do Procedimento Administrativo, no uso das competências próprias, deliberou delegar competências na licenciada [nome], para, no âmbito das atribuições que incumbem ao Departamento de Formação Profissional, exercer os seguintes poderes:
 
 1 - No âmbito geral:
 

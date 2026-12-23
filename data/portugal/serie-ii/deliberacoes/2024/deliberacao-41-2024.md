@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:836495466:por
 title: Deliberação n.º 41/2024
 short_title: null
-summary: 70.ª Deliberação da Secção Permanente de Coordenação Estatística - atualização da Norma ISO Alpha 2 para utilização
+summary: 70.ª Deliberação da Secção Permanente de Coordenação Estatística - atualização da Norma [nome] 2 para utilização
   no âmbito do Sistema Estatístico Nacional
 jurisdiction: portugal
 territory: null
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,9 +97,9 @@ validation:
 
 70.ª Deliberação da Secção Permanente de Coordenação Estatística
 
-Atualização da Norma ISO Alpha 2 para utilização no âmbito do Sistema Estatístico Nacional
+Atualização da Norma [nome] 2 para utilização no âmbito do Sistema Estatístico Nacional
 
-Considerando que a Nomenclatura de Países - «Norma ISO Alpha 2» foi aprovada para utilização no Sistema Estatístico Nacional (SEN) pela 198.ª Deliberação do CSE e divulgada por publicação no Diário da República (D.R. n.º 280/2000, de 5 dez., 2.ª série), tendo posteriormente sido objeto de diversas atualizações.
+Considerando que a Nomenclatura de Países - «Norma [nome] 2» foi aprovada para utilização no Sistema Estatístico Nacional (SEN) pela 198.ª Deliberação do CSE e divulgada por publicação no Diário da República (D.R. n.º 280/2000, de 5 dez., 2.ª série), tendo posteriormente sido objeto de diversas atualizações.
 
 Considerando que a nível internacional a responsabilidade de efetuar alterações a esta Nomenclatura é assegurada pela International Standard Organization (ISO), sendo necessário proceder posteriormente à respetiva transposição para adoção pelo SEN.
 
@@ -107,14 +109,14 @@ A Secção Permanente de Coordenação Estatística, nos termos das suas compet�
 
 a) Adotar, para utilização pelo Sistema Estatístico Nacional com efeitos a 1 de janeiro de 2024, a seguinte alteração, introduzida a nível internacional na Nomenclatura de Países - Norma ISO Alpha2:
 
-| Antiga designação em português | Antiga designação em inglês | Nova designação em português | Nova designação em inglês | Código<br>ISO<br>Alpha 2 |
+| Antiga designação em português | Antiga designação em inglês | Nova designação em português | Nova designação em inglês | Código<br>ISO<br>[nome] 2 |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
 | Países Baixos... | Netherlands (the)... | Países Baixos (Reino dos) | Netherlands (Kingdom of the) | NL |
 
 b) Divulgar, nos termos da [Lei n.º 22/2008](https://diariodarepublica.pt/dr/detalhe/lei/22-2008-249237) de 13 de maio e do Regulamento Interno do CSE, esta Deliberação através de publicitação no Diário da República.
 
-A versão integral atualizada da Nomenclatura de Países - Norma ISO Alpha 2 ficará disponível no Portal de Estatísticas Oficiais do Instituto Nacional de Estatística em http://smi.ine.pt, a partir de 1 de janeiro de 2024.
+A versão integral atualizada da Nomenclatura de Países - Norma [nome] 2 ficará disponível no Portal de Estatísticas Oficiais do Instituto Nacional de Estatística em http://smi.ine.pt, a partir de 1 de janeiro de 2024.
 
 27 de dezembro de 2023. - A Presidente da Secção, Maria João Zilhão. - A Secretária do CSE, Maria da Graça Fernandes Caeiro Bento.
 

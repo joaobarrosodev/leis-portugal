@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,6 +120,6 @@ validation:
 
 # Deliberação n.º 1082/2000
 
-Deliberação n.º 1082/2000. - Delegação de competências. - Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo e do artigo 11.º do [Decreto-Lei n.º 260/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1993-346485), de 23 de Julho, o conselho directivo do Centro Regional de Segurança Social do Centro delibera manter as delegações e ou as subdelegações de competências constantes da deliberação tomada em 1 de Junho de 1999 e da publicação subsequente no Diário da República, 2.ª série, n.º 3, de 5 de Janeiro de 2000 (com a rectificação publicada no Diário da República, 2.ª série, n.º 35, de 11 de Fevereiro de 2000), com efeitos retroactivos desde 13 de Dezembro de 1999, nos directores dos Serviços Sub-Regionais da Segurança Social de Aveiro, Castelo Branco, Coimbra, Guarda, Leiria e Viseu, respectivamente licenciados José de Almeida Valente, José Joaquim Gonçalves Antunes, José António de Sousa Alves, António Carlos Camejo Martins, Maria de Lurdes Ferreira da Silva Farinha e Manuel João Leitão Ferreira Dias.
+Deliberação n.º 1082/2000. - Delegação de competências. - Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo e do artigo 11.º do [Decreto-Lei n.º 260/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1993-346485), de 23 de Julho, o conselho directivo do Centro Regional de Segurança Social do Centro delibera manter as delegações e ou as subdelegações de competências constantes da deliberação tomada em 1 de Junho de 1999 e da publicação subsequente no Diário da República, 2.ª série, n.º 3, de 5 de Janeiro de 2000 (com a rectificação publicada no Diário da República, 2.ª série, n.º 35, de 11 de Fevereiro de 2000), com efeitos retroactivos desde 13 de Dezembro de 1999, nos directores dos Serviços Sub-Regionais da Segurança Social de Aveiro, Castelo Branco, Coimbra, Guarda, Leiria e Viseu, respectivamente licenciados [nome], [nome], [nome], [nome], [nome].
 
 3 de Agosto de 2000. - O Presidente, Nuno Augusto Dias Filipe. - A Vogal, Maria Joana A. Cruz.

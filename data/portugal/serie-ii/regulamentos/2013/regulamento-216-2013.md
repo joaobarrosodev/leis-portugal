@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -438,7 +440,7 @@ h) Em situações de acumulação de resíduos, o utilizador deve adotar os proc
 
 2 - Para efeitos do disposto no n.º 1, considera-se disponível o serviço de gestão de resíduos desde que o equipamento de recolha indiferenciada se encontre instalado a uma distância inferior a 100 m do limite do prédio e os SMCB efetuem uma frequência mínima de recolha que salvaguarde a saúde pública, o ambiente e a qualidade de vida dos cidadãos.
 
-3 - O limite previsto no número anterior é aumentado até 200 m nas áreas predominantemente rurais, nas freguesias de Almaceda; S. Vicente da Beira; Louriçal do Campo; Lousa; Lardosa; Ninho do Açor; Póvoa do Rio de Moinhos; Cafede; Juncal do Campo; Sobral do Campo; Freixial do Campo; Salgueiro do Campo; Escalos de Cima; Escalos de Baixo; Mata; Retaxo; Cebolais; Benquerenças; Stº André das Tojeiras; Sarzedas; Monforte da Beira; Malpica do Tejo e Tinalhas.
+3 - O limite previsto no número anterior é aumentado até 200 m nas áreas predominantemente rurais, nas freguesias de Almaceda; S. Vicente da Beira; Louriçal do Campo; Lousa; Lardosa; Ninho do Açor; [nome]; Cafede; Juncal do Campo; Sobral do Campo; Freixial do Campo; Salgueiro do Campo; Escalos de Cima; Escalos de Baixo; Mata; Retaxo; Cebolais; Benquerenças; Stº [nome]; Sarzedas; Monforte da Beira; Malpica do Tejo e Tinalhas.
 
 ###### Artigo 13.º — Direito à informação
 

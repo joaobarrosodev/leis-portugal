@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1484/2004
 
-Deliberação n.º 1484/2004. - Por deliberação de 16 de Novembro de 2004 do conselho de administração do Hospital Garcia de Orta, S. A., foi autorizada a redução de cinco horas do período normal de trabalho semanal, nos termos do artigo 70.º da [Lei n.º 35/2004](https://diariodarepublica.pt/dr/detalhe/lei/35-2004-502399), de 29 de Julho, à enfermeira especialista do quadro público deste Hospital Maria Goretti Pereira Silva.
+Deliberação n.º 1484/2004. - Por deliberação de 16 de Novembro de 2004 do conselho de administração do Hospital Garcia de Orta, S. A., foi autorizada a redução de cinco horas do período normal de trabalho semanal, nos termos do artigo 70.º da [Lei n.º 35/2004](https://diariodarepublica.pt/dr/detalhe/lei/35-2004-502399), de 29 de Julho, à enfermeira especialista do quadro público deste Hospital Maria [nome].
 
 30 de Novembro de 2004. - Pelo Conselho de Administração, o Presidente, Álvaro Carvalho.

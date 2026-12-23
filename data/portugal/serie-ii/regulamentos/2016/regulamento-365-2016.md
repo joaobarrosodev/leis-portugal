@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ As distinções municipais, nas suas diferentes modalidades, destinam-se a galar
 
 1 - As modalidades de distinções municipais são as seguintes:
 
-a) Distinção de Cidadão Honorário de Manteigas;
+a) Distinção de Cidadão Honorário [nome];
 
 b) Distinção de Honra do Município;
 
@@ -128,25 +130,25 @@ d) Distinção Municipal de Bons Serviços e Dedicação.
 
 2 - As distinções municipais são outorgadas sob a forma de atribuição de medalhas e seus respetivos Diplomas.
 
-### CAPÍTULO III — Distinção de Cidadão Honorário de Manteigas e distinção de Honra do Município
+### CAPÍTULO III — Distinção de Cidadão Honorário [nome] e distinção de Honra do Município
 
 ###### Artigo 4.º — Finalidade
 
-1 - A distinção de Cidadão Honorário de Manteigas destina-se a agraciar pessoas singulares ou coletivas, nacionais ou estrangeiras, com reconhecido prestígio que, pelo exercício das suas funções, mereçam o reconhecimento do Município.
+1 - A distinção de Cidadão Honorário [nome] destina-se a agraciar pessoas singulares ou coletivas, nacionais ou estrangeiras, com reconhecido prestígio que, pelo exercício das suas funções, mereçam o reconhecimento do Município.
 
 2 - A distinção de Honra do Município destina-se a agraciar pessoas singulares ou coletivas, nacionais ou estrangeiras, que tenham prestado ao Município de Manteigas serviços de excecional relevância.
 
 ###### Artigo 5.º — Grau
 
-As distinções de Cidadão Honorário de Manteigas e de Honra do Município tem três graus: ouro, prata e cobre.
+As distinções de Cidadão Honorário de [nome] do Município tem três graus: ouro, prata e cobre.
 
 ###### Artigo 6.º — Competência para a atribuição
 
-Cabe à Câmara Municipal, por deliberação aprovada por unanimidade e por escrutínio secreto, a atribuição das distinções de Cidadão Honorário de Manteigas e de Honra do Município, mediante proposta fundamentada de qualquer Membro da Câmara ou da Assembleia Municipal.
+Cabe à Câmara Municipal, por deliberação aprovada por unanimidade e por escrutínio secreto, a atribuição das distinções de Cidadão Honorário de [nome] do Município, mediante proposta fundamentada de qualquer Membro da Câmara ou da Assembleia Municipal.
 
 ###### Artigo 7.º — Modo de atribuição
 
-As distinções de Cidadão Honorário de Manteigas e de Honra do Município serão sempre entregues em cerimónia solene.
+As distinções de Cidadão Honorário de [nome] do Município serão sempre entregues em cerimónia solene.
 
 ###### Artigo 8.º — Características das medalhas
 
@@ -160,7 +162,7 @@ d) Anverso/campo - brasão do Município;
 
 e) Anverso/orla inferior - coroa de louros;
 
-f) Reverso/centro - designação de "Distinção de Cidadão Honorário de Manteigas" ou "Distinção de Honra do Município", em relevo, respetivamente.
+f) Reverso/centro - designação de "Distinção de Cidadão Honorário [nome]" ou "Distinção de Honra do Município", em relevo, respetivamente.
 
 ###### Artigo 9.º — Diploma
 

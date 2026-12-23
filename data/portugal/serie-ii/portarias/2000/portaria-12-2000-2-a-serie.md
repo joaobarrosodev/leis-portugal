@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 12/2000 (2.ª série)
 
-Portaria n.º 12/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por escolha, ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea a) do artigo 217.º do mesmo Estatuto, o n.º 52 567, capitão-de-fragata da classe de marinha Roberto Figueiredo Robles (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 18 de Novembro de 1999, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência de vacatura ocorrida nessa data resultante da passagem ao posto imediato do n.º 41 663, capitão-de-mar-e-guerra da classe de marinha Eurico Ferreira de Carvalho, ficando colocado no 1.º escalão do novo posto.
+Portaria n.º 12/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por escolha, ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea a) do artigo 217.º do mesmo Estatuto, o n.º [número], capitão-de-fragata da classe de marinha [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 18 de Novembro de 1999, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência de vacatura ocorrida nessa data resultante da passagem ao posto imediato do n.º [número], capitão-de-mar-e-guerra da classe de marinha [nome], ficando colocado no 1.º escalão do novo posto.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do n.º 52 467, capitão-de-mar-e-guerra da classe de marinha João Manuel de Andrade Monteiro.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do n.º [número], capitão-de-mar-e-guerra da classe de marinha [nome].
 
 17 de Dezembro de 1999. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

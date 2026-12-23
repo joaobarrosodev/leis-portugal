@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3385/2005 - AP. - Por deliberação de 18 de Agosto de 2005 da Comissão Instaladora do Hospital do Litoral Alentejano:
 
-Carlos César Gonçalves Mendes, capelão - concedida exoneração da função pública a partir de 1 de Setembro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], capelão - concedida exoneração da função pública a partir de 1 de Setembro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 15 de Setembro de 2005. - O Presidente da Comissão Instaladora, Luís Duarte.

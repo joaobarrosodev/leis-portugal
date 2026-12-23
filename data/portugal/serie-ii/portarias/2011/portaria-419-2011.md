@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1185293:por
 title: Portaria n.º 419/2011
 short_title: null
-summary: Passagem à situação de reserva do COR MED 076443-E, José Henrique da Costa Jones
+summary: Passagem à situação de reserva do COR MED [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,12 +90,12 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida mencionado passe à situação de reserva, por declaração expressa, ao abrigo da alínea c) do n.º 1 do artigo 152.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25JUN, com as alterações introduzidas pelo Decreto-Lei n.º 197-A/03, de 30AGO, e pelo Decreto-Lei n.º 166/05, de 23SET, considerando o n.º 3 e 6 do artigo 3.º do último diploma:
 
-Quadro de Oficiais MED
+Quadro de [nome]
 
-COR MED Q 076443-E, José Henrique da Costa Jones - HFA.
+COR MED Q [número], [nome] - HFA.
 
 Conta esta situação desde 31DEZ2010.
 
-31 de Dezembro de 2010. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, Valdemar Oliveira Cabral, MGEN/PILAV.
+31 de Dezembro de 2010. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, [nome], MGEN/PILAV.
 
 204444838

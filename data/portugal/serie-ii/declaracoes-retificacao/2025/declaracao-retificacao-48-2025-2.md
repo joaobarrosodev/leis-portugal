@@ -4,8 +4,7 @@ id: pt:dre:903908155:por
 title: Declaração de Retificação n.º 48/2025/2
 short_title: null
 summary: Retifica o Despacho n.º 295/2025, de 7 de janeiro, referente à delegação de competências no comandante do Comando
-  da Administração dos Recursos Internos, em substituição, Brigadeiro-General Rui Jorge Ferreira Lima Letras, da Guarda Nacional
-  Republicana.
+  da Administração dos Recursos Internos, em substituição, Brigadeiro-General [nome], da Guarda Nacional Republicana.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 48/2025/2
 
-Para os devidos efeitos, observado o disposto nos n.os2, 3, 4, 6 e 7 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, no uso de competência delegada pelo conselho de administração da Imprensa Nacional-Casa da Moeda, S. A., em 30 de julho de 2024, e obtido parecer favorável da entidade emitente, declara-se que a publicação do Despacho n.º 295/2025, no Diário da República, 2.ª série, n.º 4, de 7 de janeiro de 2025, referente à delegação de competências no comandante do Comando da Administração dos Recursos Internos, em substituição, Brigadeiro-General Rui Jorge Ferreira Lima Letras, da Guarda Nacional Republicana, saiu com algumas inexatidões no texto, pelo que se procede à sua retificação, nos seguintes termos:
+Para os devidos efeitos, observado o disposto nos n.os2, 3, 4, 6 e 7 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, no uso de competência delegada pelo conselho de administração da Imprensa Nacional-Casa da Moeda, S. A., em 30 de julho de 2024, e obtido parecer favorável da entidade emitente, declara-se que a publicação do Despacho n.º 295/2025, no Diário da República, 2.ª série, n.º 4, de 7 de janeiro de 2025, referente à delegação de competências no comandante do Comando da Administração dos Recursos Internos, em substituição, Brigadeiro-General [nome], da Guarda Nacional Republicana, saiu com algumas inexatidões no texto, pelo que se procede à sua retificação, nos seguintes termos:
 
 Na subalínea xxxi) da alínea a) do n.º 1, onde se lê:
 

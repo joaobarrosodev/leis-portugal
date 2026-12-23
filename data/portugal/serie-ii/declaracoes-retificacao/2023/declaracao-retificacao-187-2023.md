@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o [Edital n.º 1410/2022](https://diariod
 
 Assim, onde se lê:
 
-«Doutor José Manuel Pereira Carmelo, professor catedrático do Departamento de Física da Escola de Ciências da Universidade do Minho»
+«Doutor [nome], professor catedrático do Departamento de Física da Escola de Ciências da Universidade do Minho»
 
 deve ler-se:
 
-«Doutor José Manuel Pereira Carmelo, professor catedrático jubilado do Departamento de Física da Escola de Ciências da Universidade do Minho»
+«Doutor [nome], professor catedrático jubilado do Departamento de Física da Escola de Ciências da Universidade do Minho»
 
 3 de fevereiro de 2023. - O Reitor, Rui Manuel Costa Vieira de Castro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 1356/2001 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 25 de Junho de 2001, proferida por competência própria:
 
-Anabela Maria Roncon Roxo, assistente graduada de anestesiologia, escalão 6, índice 185, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada definitivamente chefe de serviço de anestesiologia, escalão 3, índice 195, do NSR, do mesmo quadro de pessoal, precedendo concurso, com efeitos à data da publicação da presente nomeação.
+[nome], assistente graduada de anestesiologia, escalão 6, índice 185, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada definitivamente chefe de serviço de anestesiologia, escalão 3, índice 195, do NSR, do mesmo quadro de pessoal, precedendo concurso, com efeitos à data da publicação da presente nomeação.
 
-Maria Amélia Cardoso Rebelo Tavares Quintans, assistente graduada de anestesiologia, escalão 4, índice 175, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada definitivamente chefe de serviço de anestesiologia, escalão 2, índice 185, do NSR, do mesmo quadro de pessoal, precedendo concurso, com efeitos à data de publicação da presente nomeação.
+[nome], assistente graduada de anestesiologia, escalão 4, índice 175, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada definitivamente chefe de serviço de anestesiologia, escalão 2, índice 185, do NSR, do mesmo quadro de pessoal, precedendo concurso, com efeitos à data de publicação da presente nomeação.
 
 27 de Junho de 2001. - O Administrador-Delegado, Leonel Rodrigues.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ Por ter saído com inexatidão a publicação inserta no Diário da República, 
 
 | Nome | Categoria | Posicionamento |
 | --- | --- | --- |
-| Alexandra Paula dos Santos Mendes Vaz | Assessor Superior de Psicologia Clínica | Índice 195 do NSR - entre a pos. rem. 37 e 38 da TRU |
-| Maria de Jesus Lobo Lopes da Costa Correia | Assessor Superior de Psicologia Clínica | Índice 195 do NSR - entre a pos. rem. 37 e 88 da TRU |
+| [nome] | Assessor Superior de Psicologia Clínica | Índice 195 do NSR - entre a pos. rem. 37 e 38 da TRU |
+| [nome] | Assessor Superior de Psicologia Clínica | Índice 195 do NSR - entre a pos. rem. 37 e 88 da TRU |
 
 deve ler-se:
 
 | Nome | Categoria | Posicionamento |
 | --- | --- | --- |
-| Alexandra Paula dos Santos Mendes Vaz | Assessor Superior de Psicologia Clínica | Índice 195 do NSR - entre a pos. rem. 42 e 43 da TRU |
-| Maria de Jesus Lobo Lopes da Costa Correia | Assessor Superior de Psicologia Clínica | Índice 195 do NSR - entre a pos. rem. 42 e 43 da TRU |
+| [nome] | Assessor Superior de Psicologia Clínica | Índice 195 do NSR - entre a pos. rem. 42 e 43 da TRU |
+| [nome] | Assessor Superior de Psicologia Clínica | Índice 195 do NSR - entre a pos. rem. 42 e 43 da TRU |
 
 24 de setembro de 2024. - A Diretora da Área de Gestão de Recursos Humanos, Maria Adelaide Oliveira Canas.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -643,6 +645,6 @@ Identificadores das imagens e respetivos endereços do sítio do SNIT
 
 (conforme o disposto no artigo 14.º da Portaria n.º 245/2011)
 
-51213 - [http://ssaigt.dgterritorio.gov.pt/i/POrd_51213_1012_Ordenamento_POC_ACE.jpg](http://ssaigt.dgterritorio.gov.pt/i/POrd_51213_1012_Ordenamento_POC_ACE.jpg)
+[número] - [http://ssaigt.dgterritorio.gov.pt/i/POrd_[número]_Ordenamento_[nome].jpg](http://ssaigt.dgterritorio.gov.pt/i/POrd_51213_1012_Ordenamento_POC_ACE.jpg)
 
 612619114

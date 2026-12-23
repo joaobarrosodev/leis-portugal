@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:108189749:por
 title: Regulamento n.º 496/2017
 short_title: null
-summary: Alteração ao Regulamento do Prémio Literário Pedro da Fonseca
+summary: Alteração ao Regulamento do Prémio Literário [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,23 +106,23 @@ validation:
 
 # Regulamento n.º 496/2017
 
-João Manuel Ventura Grilo de Melo Lobo, Presidente da Câmara Municipal de Proença-a-Nova torna público, ao abrigo da competência que lhe confere a alínea t) do n.º 1 do artigo 35.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que a Assembleia Municipal de Proença-a-Nova, na sua sessão extraordinária realizada no dia 18 de agosto de 2017, sob proposta da Câmara Municipal, aprovou a Alteração ao Regulamento do Prémio Literário Pedro da Fonseca, a qual foi objeto de consulta pública por um período de 30 dia (úteis), com a respetiva publicação do [Edital n.º 282/2017](https://diariodarepublica.pt/dr/detalhe/edital/282-2017-106989204) no Diário da República, 2.ª série n.º 89, de 9 de maio.
+João Manuel Ventura Grilo de Melo Lobo, Presidente da Câmara Municipal de Proença-a-Nova torna público, ao abrigo da competência que lhe confere a alínea t) do n.º 1 do artigo 35.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que a Assembleia Municipal de Proença-a-Nova, na sua sessão extraordinária realizada no dia 18 de agosto de 2017, sob proposta da Câmara Municipal, aprovou a Alteração ao Regulamento do Prémio Literário [nome], a qual foi objeto de consulta pública por um período de 30 dia (úteis), com a respetiva publicação do [Edital n.º 282/2017](https://diariodarepublica.pt/dr/detalhe/edital/282-2017-106989204) no Diário da República, 2.ª série n.º 89, de 9 de maio.
 
 23 de agosto de 2017. - O Presidente da Câmara Municipal, João Manuel Ventura Grilo de Melo Lobo.
 
-Alteração ao Regulamento do Prémio Literário Pedro da Fonseca
+Alteração ao Regulamento do Prémio Literário [nome]
 
 Nota Justificativa
 
-O Regulamento do Concurso Literário Pedro da Fonseca foi aprovado pela Assembleia Municipal em 25 de setembro de 2015, sob proposta da Câmara Municipal.
+O Regulamento do Concurso Literário [nome] foi aprovado pela Assembleia Municipal em 25 de setembro de 2015, sob proposta da Câmara Municipal.
 
-O propósito do concurso literário é potenciar e aumentar o gosto pela escrita e pela leitura, elevando os padrões de cultura da sociedade que se quer moderna, atual e mais preparada para o futuro, atribuindo no final de cada edição o "Prémio Literário Pedro da Fonseca" que se apresenta não só como um incentivo, mas também como uma recompensa pelo trabalho literário apresentado.
+O propósito do concurso literário é potenciar e aumentar o gosto pela escrita e pela leitura, elevando os padrões de cultura da sociedade que se quer moderna, atual e mais preparada para o futuro, atribuindo no final de cada edição o "Prémio Literário [nome]" que se apresenta não só como um incentivo, mas também como uma recompensa pelo trabalho literário apresentado.
 
 Verificou-se que nesta primeira edição do concurso houve uma adesão acima do expetável, tendo sido rececionados trabalhos dos mais variados locais do país e do mundo, surgindo, igualmente, muitas questões inerentes às disposições regulamentares.
 
-Importa, deste modo, proceder à alteração do Regulamento do Concurso Literário Pedro da Fonseca, com vista à dissolução de todas as dúvidas e questões levantadas pelos participantes e pelo júri do concurso.
+Importa, deste modo, proceder à alteração do Regulamento do Concurso Literário [nome], com vista à dissolução de todas as dúvidas e questões levantadas pelos participantes e pelo júri do concurso.
 
-Altera-se, de igual modo, a denominação do Regulamento que passa a intitular-se Regulamento do Prémio Literário Pedro da Fonseca.
+Altera-se, de igual modo, a denominação do Regulamento que passa a intitular-se Regulamento do Prémio Literário [nome].
 
 Nos termos do artigo 99.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, os regulamentos municipais são aprovados com base num projeto, acompanhado de uma nota justificativa fundamentada, que deve incluir uma ponderação dos custos e benefícios das medidas projetadas.
 
@@ -128,11 +130,11 @@ Os pressupostos subjacentes à elaboração do presente Regulamento mantêm-se, 
 
 Com as alterações projetadas prevê-se um aumento de participantes, não implicando, contudo, um aumento de despesa nem de receita, atentos os incentivos propostos que se mantêm.
 
-Assim, deliberou a Câmara Municipal, em reunião ordinária de 19 de dezembro de 2016, desencadear o procedimento de Alteração ao Regulamento do Concurso Literário Pedro da Fonseca, com publicação do início do procedimento, em 5 de janeiro de 2017, na internet, no sítio institucional do Município de Proença-a-Nova, indicando a forma como se podia processar a constituição de interessados e a apresentação de contributos para a presente alteração, nos termos do n.º 1 do artigo 98.º do CPA, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro.
+Assim, deliberou a Câmara Municipal, em reunião ordinária de 19 de dezembro de 2016, desencadear o procedimento de Alteração ao Regulamento do Concurso Literário [nome], com publicação do início do procedimento, em 5 de janeiro de 2017, na internet, no sítio institucional do Município de Proença-a-Nova, indicando a forma como se podia processar a constituição de interessados e a apresentação de contributos para a presente alteração, nos termos do n.º 1 do artigo 98.º do CPA, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro.
 
 O prazo para a constituição de interessados e apresentação de contributos para a elaboração do Projeto de Alteração do Regulamento decorreu no período compreendido de 5 de janeiro a 19 de janeiro de 2017, durante o qual houve a constituição de dois interessados, que apresentaram os seus contributos para a melhoria do Regulamento.
 
-Assim, no uso do poder regulamentar conferido às autarquias locais pelos artigos 112.º e 241.º da Constituição da República Portuguesa, n.º 1 e alínea e) do n.º 2 do artigo 23.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e tendo sido dado cumprimento ao estipulado no artigo 98.º do Código do Procedimento Administrativo, elaborou-se esta Alteração ao Regulamento do Prémio Literário Pedro da Fonseca, que foi presente na reunião da Câmara Municipal, do dia 3 de abril de 2017 submetida a consulta pública e audiência os interessados nos termos do Código do Procedimento Administrativo, e sancionado pela Assembleia Municipal de Proença-a-Nova, na sua sessão do dia 18 de agosto, no âmbito do n.º 1 da alínea g) do artigo 25.º e n.º 1 da alínea K) do artigo 33.º, todos do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
+Assim, no uso do poder regulamentar conferido às autarquias locais pelos artigos 112.º e 241.º da Constituição da República Portuguesa, n.º 1 e alínea e) do n.º 2 do artigo 23.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e tendo sido dado cumprimento ao estipulado no artigo 98.º do Código do Procedimento Administrativo, elaborou-se esta Alteração ao Regulamento do Prémio Literário [nome], que foi presente na reunião da Câmara Municipal, do dia 3 de abril de 2017 submetida a consulta pública e audiência os interessados nos termos do Código do Procedimento Administrativo, e sancionado pela Assembleia Municipal de Proença-a-Nova, na sua sessão do dia 18 de agosto, no âmbito do n.º 1 da alínea g) do artigo 25.º e n.º 1 da alínea K) do artigo 33.º, todos do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
 ### CAPÍTULO I — Disposições Gerais
 
@@ -142,21 +144,21 @@ O presente Regulamento é elaborado ao abrigo do previsto nos artigos 112.º e 2
 
 ###### Artigo 2.º — Âmbito e objeto
 
-1 - O Município de Proença-a-Nova institui o "Prémio Literário Pedro da Fonseca", no sentido de promover a escrita, incentivar a criatividade literária e o gosto pela leitura, divulgar novos talentos literários e homenagear o insigne filósofo natural deste concelho.
+1 - O Município de Proença-a-Nova institui o "Prémio Literário [nome]", no sentido de promover a escrita, incentivar a criatividade literária e o gosto pela leitura, divulgar novos talentos literários e homenagear o insigne filósofo natural deste concelho.
 
-2 - O "Prémio Literário Pedro da Fonseca" destina-se a premiar trabalhos inéditos nas modalidades de prosa (conto) e poesia.
+2 - O "Prémio Literário [nome]" destina-se a premiar trabalhos inéditos nas modalidades de prosa (conto) e poesia.
 
 3 - Entende-se por trabalho inédito qualquer escrito que nunca tenha sido publicado/divulgado em blogues, internet, livros, revistas, jornais ou qualquer outro meio de informação e conhecimento.
 
 ###### Artigo 3.º — Periodicidade
 
-1 - O "Prémio Literário Pedro da Fonseca" será realizado bienalmente, até deliberação em contrário por parte da Câmara Municipal de Proença-a-Nova.
+1 - O "Prémio Literário [nome]" será realizado bienalmente, até deliberação em contrário por parte da Câmara Municipal de Proença-a-Nova.
 
-2 - O tema para apresentação dos trabalhos será divulgado pela Câmara Municipal de Proença-a-Nova, até ao final da primeira semana de novembro do ano anterior à realização do concurso, assinalando desta forma o dia 4 de novembro de 1599, data da morte de Pedro da Fonseca.
+2 - O tema para apresentação dos trabalhos será divulgado pela Câmara Municipal de Proença-a-Nova, até ao final da primeira semana de novembro do ano anterior à realização do concurso, assinalando desta forma o dia 4 de novembro de 1599, data da morte de [nome].
 
 ###### Artigo 4.º — Destinatários
 
-O "Prémio Literário Pedro da Fonseca" é aberto a todos os cidadãos, desde que os trabalhos apresentados sejam redigidos em língua portuguesa.
+O "Prémio Literário [nome]" é aberto a todos os cidadãos, desde que os trabalhos apresentados sejam redigidos em língua portuguesa.
 
 ### CAPÍTULO II — Do Concurso
 
@@ -204,7 +206,7 @@ iii) Um terceiro envelope fechado, identificado obrigatoriamente no rosto pelo p
 
 Município de Proença-a-Nova
 
-Prémio Literário Pedro da Fonseca
+Prémio Literário [nome]
 
 Av. do Colégio
 
@@ -214,7 +216,7 @@ Av. do Colégio
 
 ###### Artigo 6.º — Comissão Técnica
 
-1 - Em cada edição do "Prémio Literário Pedro da Fonseca", o executivo municipal nomeia uma comissão técnica composta no mínimo por quatro elementos.
+1 - Em cada edição do "Prémio Literário [nome]", o executivo municipal nomeia uma comissão técnica composta no mínimo por quatro elementos.
 
 2 - Dois dos elementos da comissão ficam responsáveis pela receção dos envelopes apresentados no âmbito do Prémio Literário, verificando o cumprimento dos requisitos definidos na alínea b) do n.º 2 do artigo 5.º e pela atribuição de um número de registo interno, pela ordem de entrada dos respetivos envelopes.
 
@@ -282,7 +284,7 @@ Os casos omissos e as dúvidas suscitadas na interpretação e aplicação do pr
 
 ###### Artigo 12.º — Revogação
 
-O Regulamento do Concurso Literário Pedro da Fonseca, publicado no Diário da República 2.ª série n.º 252, de 28 de dezembro de 2015, considera-se revogado com a entrada em vigor do presente Regulamento.
+O Regulamento do Concurso Literário [nome], publicado no Diário da República 2.ª série n.º 252, de 28 de dezembro de 2015, considera-se revogado com a entrada em vigor do presente Regulamento.
 
 ###### Artigo 13.º — Vigência
 

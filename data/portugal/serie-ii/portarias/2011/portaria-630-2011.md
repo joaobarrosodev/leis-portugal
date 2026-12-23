@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1611656:por
 title: Portaria n.º 630/2011
 short_title: null
-summary: Concessão da medalha da defesa nacional de 2.ª classe ao capitão-tenente Luís Miguel Escudeiro da Costa Cabral
+summary: Concessão da medalha da defesa nacional de 2.ª classe ao capitão-tenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ validation:
 
 # Portaria n.º 630/2011
 
-Louvo o capitão-tenente NII 22989, Luís Miguel Escudeiro da Costa Cabral, pela forma altamente competente e proficiente como desempenhou as relevantes e exigentes funções de ajudante-de-campo do Secretário de Estado da Defesa Nacional e dos Assuntos do Mar.
+Louvo o capitão-tenente NII [número], [nome], pela forma altamente competente e proficiente como desempenhou as relevantes e exigentes funções de ajudante-de-campo do Secretário de Estado da Defesa Nacional e dos Assuntos do Mar.
 
-Dotado de excelentes qualidades humanas, militares e profissionais, o capitão-tenente Luís Costa Cabral executou as suas funções de forma cuidada e diligente, consubstanciando a preparação e o apoio muito eficientes às múltiplas deslocações, participação em cerimónias e demais actividades oficiais, evidenciando uma notável aptidão para lidar com problemas novos e diferenciados.
+Dotado de excelentes qualidades humanas, militares e profissionais, o capitão-tenente [nome] executou as suas funções de forma cuidada e diligente, consubstanciando a preparação e o apoio muito eficientes às múltiplas deslocações, participação em cerimónias e demais actividades oficiais, evidenciando uma notável aptidão para lidar com problemas novos e diferenciados.
 
-Mercê do seu dinamismo, espírito de iniciativa e capacidade de trabalho, o capitão-tenente Luís Costa Cabral soube sempre interpretar e desenvolver as tarefas que lhe foram cometidas e estabelecer a ligação entre o Gabinete do Secretário de Estado da Defesa Nacional e dos Assuntos do Mar e todas as entidades e organizações com as quais foram desenvolvidos os mais variados contactos, assegurando uma permanente disponibilidade e prontidão, revelando-se um excelente colaborador.
+Mercê do seu dinamismo, espírito de iniciativa e capacidade de trabalho, o capitão-tenente [nome] soube sempre interpretar e desenvolver as tarefas que lhe foram cometidas e estabelecer a ligação entre o Gabinete do Secretário de Estado da Defesa Nacional e dos Assuntos do Mar e todas as entidades e organizações com as quais foram desenvolvidos os mais variados contactos, assegurando uma permanente disponibilidade e prontidão, revelando-se um excelente colaborador.
 
-O capitão-tenente Luís Costa Cabral demonstrou exemplar correcção e brio, pautando a sua acção pela prática continuada de valores como a simplicidade e a frontalidade, tendo desempenhado as suas funções de forma segura, coerente e orientada de acordo com as determinações superiores.
+O capitão-tenente [nome] demonstrou exemplar correcção e brio, pautando a sua acção pela prática continuada de valores como a simplicidade e a frontalidade, tendo desempenhado as suas funções de forma segura, coerente e orientada de acordo com as determinações superiores.
 
-Atento quanto precede, louvo o capitão-tenente Luís Miguel Escudeiro da Costa Cabral pela elevada competência, extraordinário desempenho e relevantes qualidades pessoais e profissionais evidenciadas na forma como exerceu as funções de ajudante-de-campo do Secretário de Estado da Defesa Nacional e dos Assuntos do Mar, considerando que o seu desempenho contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Atento quanto precede, louvo o capitão-tenente [nome] pela elevada competência, extraordinário desempenho e relevantes qualidades pessoais e profissionais evidenciadas na forma como exerceu as funções de ajudante-de-campo do Secretário de Estado da Defesa Nacional e dos Assuntos do Mar, considerando que o seu desempenho contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea b) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 2.ª classe ao capitão-tenente Luís Miguel Escudeiro da Costa Cabral.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea b) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 2.ª classe ao capitão-tenente [nome].
 
 16 de Junho de 2011. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2663848:por
 title: Deliberação n.º 281/2008
 short_title: null
-summary: Autorizada a praticar o regime de tempo parcial, Carolina Isabel Costa Nascimento Serôdio Lobo Ribeiro, com a duração
-  de vinte horas semanais
+summary: Autorizada a praticar o regime de tempo parcial, [nome], com a duração de vinte horas semanais
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de administração de 28 de Dezembro de 2007:
 
-Carolina Isabel Costa Nascimento Serôdio Lobo Ribeiro, Assistente Eventual, colocada nesta Unidade Hospitalar, autorizada a praticar o regime de tempo parcial, com a duração de vinte horas semanais, ao abrigo do artigo 45º da lei n.º 99/2003, de 27 de Agosto.
+[nome], Assistente Eventual, colocada nesta Unidade Hospitalar, autorizada a praticar o regime de tempo parcial, com a duração de vinte horas semanais, ao abrigo do artigo 45º da lei n.º 99/2003, de 27 de Agosto.
 
 14 de Janeiro de 2008. - A Directora de Serviço, Maria Fernanda Ferreira de Oliveira Manarte.

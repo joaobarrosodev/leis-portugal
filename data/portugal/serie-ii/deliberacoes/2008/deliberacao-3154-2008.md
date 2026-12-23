@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1131565:por
 title: Deliberação n.º 3154/2008
 short_title: null
-summary: Subdelegação de competências do conselho directivo da ACSS no vogal do conselho directivo Dr. Miguel Rodrigues
+summary: Subdelegação de competências do conselho directivo da ACSS no vogal do conselho directivo Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,7 +160,7 @@ validation:
 
 # Deliberação n.º 3154/2008
 
-1 - Nos termos dos n.os 1 e 2 do artigo 35.º e do artigo 36.º do Código do Procedimento Administrativo, o conselho directivo delibera subdelegar, no uso da faculdade conferida pelo [Despacho n.º 10722/2008](https://diariodarepublica.pt/dr/detalhe/despacho/10722-2008-1159455), de 1 de Abril, do Secretário de Estado Adjunto e da Saúde, publicado no Diário da República, 2.ª série, n.º 72, de 11 de Abril de 2008, e delegar no vogal do conselho directivo licenciado Miguel Teixeira Garcia da Rocha Rodrigues, com a faculdade de subdelegar, os poderes necessários para a prática dos seguintes actos:
+1 - Nos termos dos n.os 1 e 2 do artigo 35.º e do artigo 36.º do Código do Procedimento Administrativo, o conselho directivo delibera subdelegar, no uso da faculdade conferida pelo [Despacho n.º 10722/2008](https://diariodarepublica.pt/dr/detalhe/despacho/10722-2008-1159455), de 1 de Abril, do Secretário de Estado Adjunto e da Saúde, publicado no Diário da República, 2.ª série, n.º 72, de 11 de Abril de 2008, e delegar no vogal do conselho directivo licenciado [nome], com a faculdade de subdelegar, os poderes necessários para a prática dos seguintes actos:
 
 1.1 - Subdelegação de competências no âmbito da gestão dos recursos humanos do Serviço Nacional de Saúde:
 

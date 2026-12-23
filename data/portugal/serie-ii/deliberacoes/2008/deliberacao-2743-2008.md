@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1418905:por
 title: Deliberação n.º 2743/2008
 short_title: null
-summary: Pedido de demissão do cargo de director de Serviço de Pediatria, Dr. Jorge Manuel Sales Marques
+summary: Pedido de demissão do cargo de director de Serviço de Pediatria, Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E.P.E. de 11 de Setembro de 2008:
 
-Jorge Manuel Sales Marques, dada por finda a seu pedido, a comissão de serviço no cargo de director de Serviço de Pediatria, com efeitos a 15 de Setembro de 2008.
+[nome], dada por finda a seu pedido, a comissão de serviço no cargo de director de Serviço de Pediatria, com efeitos a 15 de Setembro de 2008.
 
 13 de Outubro de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

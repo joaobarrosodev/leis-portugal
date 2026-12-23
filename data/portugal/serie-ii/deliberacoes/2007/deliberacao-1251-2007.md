@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Nos termos do [Decreto-Lei n.º 85/2007](https://diariodarepublica.pt/dr/detalhe
 
 Assim, o conselho directivo decidiu:
 
-a) Delegar no presidente do conselho directivo em exercício, engenheiro Rui Afonso Lucas, a superintendência do Departamento de Administração Geral do Centro de Tecnologias da Formação, da Secretaria Académica e das equipas multidisciplinares de formação em Sistemas e Tecnologias da Informação, Formação em e-Learning, Pedagogia e Comunicação, Formação de Quadros Administrativos, Investigação e Consultoria, e ainda a competência para a prática dos seguintes actos:
+a) Delegar no presidente do conselho directivo em exercício, engenheiro [nome], a superintendência do Departamento de Administração Geral do Centro de Tecnologias da Formação, da Secretaria Académica e das equipas multidisciplinares de formação em Sistemas e Tecnologias da Informação, Formação em e-Learning, Pedagogia e Comunicação, Formação de Quadros Administrativos, Investigação e Consultoria, e ainda a competência para a prática dos seguintes actos:
 
 i) Autorizar despesas até Euro 50 000;
 
@@ -114,7 +116,7 @@ ii) Autorizar as férias do pessoal afecto às áreas de actividade que supervis
 
 iii) Autorizar a realização de trabalho extraordinário;
 
-b) Delegar no vogal do conselho directivo Prof. Amílcar Arantes a superintendência do Centro de Documentação e das equipas multidisciplinares de formação inicial, formação dos quadros superiores e formação de dirigentes, bem como das actividades de marketing e edições e ainda a competência para prática dos seguintes actos:
+b) Delegar no vogal do conselho directivo Prof. [nome] a superintendência do Centro de Documentação e das equipas multidisciplinares de formação inicial, formação dos quadros superiores e formação de dirigentes, bem como das actividades de marketing e edições e ainda a competência para prática dos seguintes actos:
 
 i) Autorizar despesas até Euro 25 000;
 
@@ -122,4 +124,4 @@ ii) Autorizar as férias do pessoal afecto às áreas de actividade que supervis
 
 As presentes delegações produzem efeitos a partir de 2 de Abril de 2007.
 
-2 de Abril de 2007. - Pelo Conselho Directivo: Rui Afonso Lucas, presidente, em exercício - Amílcar Arantes,vogal.
+2 de Abril de 2007. - Pelo Conselho Directivo: Rui Afonso Lucas, presidente, em exercício - [nome],vogal.

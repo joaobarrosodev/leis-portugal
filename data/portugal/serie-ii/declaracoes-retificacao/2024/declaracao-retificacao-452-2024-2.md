@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -769,7 +771,7 @@ f) Executar outras tarefas relacionadas com o setor.
 
 Ao Setor de Gestão da Marina compete:
 
-a) Superintender a gestão da Marina da Praia da Vitória, cumprindo e fazendo cumprir as disposições legais e regulamentares aplicáveis;
+a) Superintender a gestão da [nome], cumprindo e fazendo cumprir as disposições legais e regulamentares aplicáveis;
 
 b) Efetuar o serviço administrativo inerente à gestão da Marina, nomeadamente, efetuar o check-in e check-out dos utilizadores da Marina e envio de documentos para as entidades competentes;
 
@@ -1677,7 +1679,7 @@ a) Acolher os projetos de negócios em conformidade com o Regulamento de Funcion
 
 b) Desenvolver as ações necessárias ao correto cumprimento dos objetivos e regras de funcionamento da Incubadora;
 
-c) Garantir a implementação dos programas afetos à Incubadora, nomeadamente Praia Links Business, Praia Links Connect e Praia Links EDU;
+c) Garantir a implementação dos programas afetos à Incubadora, nomeadamente Praia Links Business, [nome];
 
 d) Propor e garantir a implementação dos protocolos e parcerias locais, intermunicipais, regionais ou nacionais conducentes à consolidação de um ecossistema de empreendedorismo e inovação no Concelho;
 

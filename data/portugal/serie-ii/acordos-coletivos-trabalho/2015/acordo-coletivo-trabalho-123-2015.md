@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -435,12 +437,12 @@ Pela Associação Sindical:
 
 Pela FESAP:
 
-O Secretário-Geral, Jorge Nobre dos Santos.
+O Secretário-Geral, [nome].
 
-O Vice-Secretário-Geral, José Joaquim Abraão.
+O Vice-Secretário-Geral, [nome].
 
 Depositado em 26 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 131/2015, a fls. 52 do livro n.º 1.
 
-29 de outubro de 2015. - A Subdiretora-Geral, no âmbito de competência delegada, despacho n.º 13824/2013, de 16 de outubro, publicado no Diário da República, 2.ª série, n.º 210, de 30 de outubro, Sílvia Gonçalves.
+29 de outubro de 2015. - A Subdiretora-Geral, no âmbito de competência delegada, despacho n.º 13824/2013, de 16 de outubro, publicado no Diário da República, 2.ª série, n.º 210, de 30 de outubro, [nome].
 
 209076653

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1762/2003. - Por deliberação do conselho directivo de 20 de Outubro de 2003:
 
-Eugénia Maria Lemos Alvelos Cunha Matos, técnica profissional especialista do quadro de pessoal do Instituto Nacional de Medicina Legal - autorizada a praticar o regime de trabalho a meio tempo, nos termos do disposto no n.º 1 do artigo 11.º do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18 de Agosto, com efeitos a partir de 1 de Dezembro de 2003.
+[nome], técnica profissional especialista do quadro de pessoal do Instituto Nacional de Medicina Legal - autorizada a praticar o regime de trabalho a meio tempo, nos termos do disposto no n.º 1 do artigo 11.º do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18 de Agosto, com efeitos a partir de 1 de Dezembro de 2003.
 
 5 de Novembro de 2003. - O Vice-Presidente, Bernardes Tralhão.

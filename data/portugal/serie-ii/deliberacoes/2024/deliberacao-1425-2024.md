@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:894207829:por
 title: Deliberação n.º 1425/2024
 short_title: null
-summary: Renovação da equipa multidisciplinar para Simplificação do Ciclo Contributivo, mantendo o licenciado João Alexandre
-  Lopes de Oliveira como chefe de equipa.
+summary: Renovação da equipa multidisciplinar para Simplificação do Ciclo Contributivo, mantendo o licenciado [nome] como
+  chefe de equipa.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 1425/2024
 
-Ao abrigo do disposto no artigo 1.º, n.º 4 e artigo 3.º dos Estatutos do Instituto de Informática I. P., aprovados pela Portaria n.º 138/2012, de 2 de abril, o Conselho Diretivo do Instituto de Informática, I. P. deliberou, em reunião de 26 de setembro de 2024, a renovação da equipa multidisciplinar para Simplificação do Ciclo Contributivo, mantendo o licenciado João Alexandre Lopes de Oliveira como Chefe de Equipa com efeitos a 1 de outubro de 2024 e pelo período de 24 meses.
+Ao abrigo do disposto no artigo 1.º, n.º 4 e artigo 3.º dos Estatutos do Instituto de Informática I. P., aprovados pela Portaria n.º 138/2012, de 2 de abril, o Conselho Diretivo do Instituto de Informática, I. P. deliberou, em reunião de 26 de setembro de 2024, a renovação da equipa multidisciplinar para Simplificação do Ciclo Contributivo, mantendo o licenciado [nome] como Chefe de Equipa com efeitos a 1 de outubro de 2024 e pelo período de 24 meses.
 
 23 de outubro de 2024. - O Vogal do Conselho Diretivo do Instituto de Informática, I. P., Luís Manuel Lopes de Matos.
 

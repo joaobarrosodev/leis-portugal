@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -186,7 +188,7 @@ h) «Caminho Municipal» Via pertencente à rede rodoviária municipal de hierar
 
 i) «Caminho Vicinal» (CV)» Segundo o Decreto-Lei n.º 34593/45, de 11 de maio, são caminhos públicos rurais, a cargo das Juntas de Freguesia, de ligação entre lugares, admitindo-se que nestes caminhos não existem passeios públicos e destinam-se ao trânsito rural.
 
-j) «Canto ou Cantinho CN» Sítio, espaço urbano pequeno, designação utilizada para esquina.
+j) «Canto ou [nome]» Sítio, espaço urbano pequeno, designação utilizada para esquina.
 
 k) «Carreiro, Carreira ou Carreirinha (CAR)» Caminho estreito, atalho ou vereda
 

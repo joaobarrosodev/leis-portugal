@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 # Declaração n.º 32/2004 (2.ª série)
 
-Declaração n.º 32/2004 (2.ª série). - Designação de um membro do Conselho de Acompanhamento dos Julgados de Paz em representação do Ministério da Justiça. - Para os devidos efeitos se declara que foi designado, nos termos do disposto na alínea c) do n.º 2 do artigo 65.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho, como membro do Conselho de Acompanhamento dos Julgados de Paz em representação do Ministério da Justiça o licenciado Filipe Lobo d'Ávila.
+Declaração n.º 32/2004 (2.ª série). - Designação de um membro do Conselho de Acompanhamento dos Julgados de Paz em representação do Ministério da Justiça. - Para os devidos efeitos se declara que foi designado, nos termos do disposto na alínea c) do n.º 2 do artigo 65.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho, como membro do Conselho de Acompanhamento dos Julgados de Paz em representação do Ministério da Justiça o licenciado [nome].
 
 16 de Fevereiro de 2004. - A Secretária-Geral, Isabel Corte-Real.

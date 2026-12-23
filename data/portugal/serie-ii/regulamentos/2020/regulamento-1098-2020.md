@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:151733892:por
 title: Regulamento n.º 1098/2020
 short_title: null
-summary: Regulamento do Prémio Francisco Tavares Rosa - ISCTE - Instituto Universitário de Lisboa
+summary: Regulamento do Prémio [nome] - ISCTE - Instituto Universitário de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,21 +88,21 @@ validation:
 
 # Regulamento n.º 1098/2020
 
-No uso dos poderes que me são conferidos pelo disposto nas alíneas o) e s) do n.º 1 do artigo 30.º dos Estatutos do ISCTE - Instituto Universitário de Lisboa ([Despacho Normativo n.º 20/2019](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/20-2019-124609184), publicado no Diário da República, 2.ª série, n.º 174, de 19 de setembro), aprovo o Regulamento de Atribuição do Prémio Académico "Francisco Tavares Rosa" do ISCTE - Instituto Universitário de Lisboa, abaixo publicado.
+No uso dos poderes que me são conferidos pelo disposto nas alíneas o) e s) do n.º 1 do artigo 30.º dos Estatutos do ISCTE - Instituto Universitário de Lisboa ([Despacho Normativo n.º 20/2019](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/20-2019-124609184), publicado no Diário da República, 2.ª série, n.º 174, de 19 de setembro), aprovo o Regulamento de Atribuição do Prémio Académico "[nome]" do ISCTE - Instituto Universitário de Lisboa, abaixo publicado.
 
 27 de novembro de 2020. - A Reitora do ISCTE - Instituto Universitário de Lisboa, Maria de Lurdes Rodrigues.
 
-Regulamento do Prémio Francisco Tavares Rosa - ISCTE - Instituto Universitário de Lisboa
+Regulamento do Prémio [nome] - ISCTE - Instituto Universitário de Lisboa
 
 ###### Artigo Primeiro — Objeto
 
-1 - O presente regulamento estabelece as bases e os princípios que regem a atribuição do Prémio Francisco Tavares Rosa - ISCTE - Instituto Universitário de Lisboa, adiante designado por Prémio.
+1 - O presente regulamento estabelece as bases e os princípios que regem a atribuição do Prémio [nome] - ISCTE - Instituto Universitário de Lisboa, adiante designado por Prémio.
 
-2 - O Prémio tem como objetivo distinguir e premiar trabalhos na área científica da Antropologia sobre o transtorno mental em Portugal e, simultaneamente, homenagear Francisco Tavares Rosa, estudante do mestrado de Antropologia do ISCTE - Instituto Universitário de Lisboa.
+2 - O Prémio tem como objetivo distinguir e premiar trabalhos na área científica da Antropologia sobre o transtorno mental em Portugal e, simultaneamente, homenagear [nome], estudante do mestrado de Antropologia do ISCTE - Instituto Universitário de Lisboa.
 
 ###### Artigo Segundo — Entidades Promotoras do Prémio
 
-São entidades promotoras do presente Prémio os familiares de Francisco Tavares Rosa e o Departamento de Antropologia da Escola de Ciências Sociais e Humanas do ISCTE - Instituto Universitário de Lisboa.
+São entidades promotoras do presente Prémio os familiares de [nome] e o Departamento de Antropologia da Escola de Ciências Sociais e Humanas do ISCTE - Instituto Universitário de Lisboa.
 
 ###### Artigo Terceiro — Prémio
 
@@ -192,7 +194,7 @@ Indicam-se, de seguida, os critérios de seleção, por ordem decrescente de rel
 
 4) Potencial de difusão nacional e internacional dos resultados.
 
-5) Em caso de empate será dada prioridade aos trabalhos produzidos por estudantes do ISCTE - Instituto Universitário de Lisboa, alma mater de Francisco Tavares Rosa.
+5) Em caso de empate será dada prioridade aos trabalhos produzidos por estudantes do ISCTE - Instituto Universitário de Lisboa, alma mater de [nome].
 
 ###### Artigo Décimo Primeiro — Atribuição do prémio
 

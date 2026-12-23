@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,7 +176,7 @@ h) Os representantes da Santa Casa da Misericórdia, CRIT, Comissão de Protecç
 
 i) Os representantes do Nersant, ACIS, USTN;
 
-j) Os seguintes cidadãos de reconhecida idoneidade: Carlos Cordeiro Simões, Nuno José Ferreira Lopes e Ramiro Silvestre Lopes Machado.
+j) Os seguintes cidadãos de reconhecida idoneidade: [nome], [nome].
 
 ###### Artigo 5.º — Presidência
 

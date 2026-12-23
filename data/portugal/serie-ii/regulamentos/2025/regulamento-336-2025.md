@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -588,7 +590,7 @@ c) Um corte transversal do arruamento, obtido a partir da planta, no qual se rep
 
 a) Os tapumes devem ser construídos em material resistente e opaco, em bom estado de conservação e limpeza;
 
-b) Os tapumes podem ser de “Oriented Strand Board” (OSB) na cor natural, de material metálico de cor branca ou, ainda, de malha soldada revestida a rede de sombra;
+b) Os tapumes podem ser de “[nome]” (OSB) na cor natural, de material metálico de cor branca ou, ainda, de malha soldada revestida a rede de sombra;
 
 c) Os tapumes devem ter, em toda a sua extensão, uma altura entre 2,00 metros e 2,20 metros;
 
@@ -1170,7 +1172,7 @@ Os atos sujeitos ao pagamento de taxas ou outras receitas para o Município, red
 
 17 - A comunicação prévia relativa a operações urbanísticas é titulada pelo comprovativo da sua apresentação.
 
-18 - O depósito dos montantes das taxas devidas é efetuado na conta bancária do Município de Mação, com o IBAN PT50 0035 0414 00000095330 90 da instituição bancária Caixa Geral de Depósitos à ordem de MUNICÍPIO MACAO.
+18 - O depósito dos montantes das taxas devidas é efetuado na conta bancária do Município de Mação, com o IBAN [número] 90 da instituição bancária Caixa Geral de Depósitos à ordem de MUNICÍPIO MACAO.
 
 ###### Artigo 52.º — Situações especiais
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 417/2010
 
-Rectifica-se que no aviso n.º 3994/2010, publicado no Diário da República, 2.ª série, n.º 38, de 24 de Fevereiro de 2010, onde consta «nomeada subdirectora da mesma Escola, com efeitos a partir de 08.01.2010» deve ler-se «nomeada subdirectora da mesma Escola, Helena Maria Serras Reis Silva Freire Cameron, com efeitos a partir de 8 de Janeiro de 2010».
+Rectifica-se que no aviso n.º 3994/2010, publicado no Diário da República, 2.ª série, n.º 38, de 24 de Fevereiro de 2010, onde consta «nomeada subdirectora da mesma Escola, com efeitos a partir de 08.01.2010» deve ler-se «nomeada subdirectora da mesma Escola, [nome], com efeitos a partir de 8 de Janeiro de 2010».
 
 17 de Fevereiro de 2010. - O Administrador, José Manuel Gomes.
 

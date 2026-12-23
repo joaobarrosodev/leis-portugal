@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 142/2024
 
-Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 2787/2023](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/2787-2023-207941175), no Diário da República, 2.ª série, n.º 42, de 28 de fevereiro de 2023, retifica-se que onde se lê «De 30 de outubro de 2022:» deve ler-se «De 28 de outubro de 2022:» e onde se lê «..., professora adjunta convidada...», deve ler-se «..., professor adjunto convidado...» para o docente «Hugo Miguel Marques das Neves Barata».
+Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 2787/2023](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/2787-2023-207941175), no Diário da República, 2.ª série, n.º 42, de 28 de fevereiro de 2023, retifica-se que onde se lê «De 30 de outubro de 2022:» deve ler-se «De 28 de outubro de 2022:» e onde se lê «..., professora adjunta convidada...», deve ler-se «..., professor adjunto convidado...» para o docente «[nome]».
 
 5 de fevereiro de 2024. - A Administradora, Doutora Lurdes Pedro.
 

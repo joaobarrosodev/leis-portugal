@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -147,7 +149,7 @@ Nos termos do disposto nos artigos 15.º e 16.º da [Lei n.º 1/2009](https://di
 
 O instrumento de delegação de poderes, constituindo um fenómeno de desconcentração administrativa, conferirá uma maior eficácia e eficiência à gestão na AMTP, possibilitando uma maior celeridade na obtenção da competente decisão administrativa e, concomitantemente, à prossecução do interesse público;
 
-Pelo exposto, o Conselho Executivo da AMTP deliberou, nos termos do disposto nos artigos 15.º e 16.º da [Lei n.º 1/2009](https://diariodarepublica.pt/dr/detalhe/lei/1-2009-396960), de 5 de janeiro, o qual estabelece o regime jurídico das Autoridades Metropolitanas de Transportes de Lisboa e do Porto, conjugado com o disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, Delegar no Senhor Presidente da AMTP - Autoridade Metropolitana de Transportes do Porto, e autorizar a sua subdelegação no Vogal Executivo, Prof. Américo Pires da Costa, ou em quem aquele bem entender, as competências a seguir discriminadas, atribuídas por lei, à Autoridade Metropolitana de Transportes do Porto:
+Pelo exposto, o Conselho Executivo da AMTP deliberou, nos termos do disposto nos artigos 15.º e 16.º da [Lei n.º 1/2009](https://diariodarepublica.pt/dr/detalhe/lei/1-2009-396960), de 5 de janeiro, o qual estabelece o regime jurídico das Autoridades Metropolitanas de Transportes de Lisboa e do Porto, conjugado com o disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, Delegar no Senhor Presidente da AMTP - Autoridade Metropolitana de Transportes do Porto, e autorizar a sua subdelegação no Vogal Executivo, Prof. [nome], ou em quem aquele bem entender, as competências a seguir discriminadas, atribuídas por lei, à Autoridade Metropolitana de Transportes do Porto:
 
 1 - Das previstas no artigo 15.º, n.º 10, e 16.º, da [Lei n.º 1/2009](https://diariodarepublica.pt/dr/detalhe/lei/1-2009-396960), de 5 de janeiro:
 
@@ -167,7 +169,7 @@ f) Assinar os pedidos de libertação de créditos previstos no artigo 17.º do 
 
 g) Requisitar as verbas inscritas no Orçamento Geral do Estado a favor da AMTP;
 
-h) Autorizar relativamente à emissão de meios de pagamento, abertura e movimentação de contas bancárias, nomeadamente quanto à emissão de cheques, e não existindo disposição legal que estabeleça a forma de vinculação externa, que estes procedimentos exigem sempre duas assinaturas à data da realização do ato, seja uma obrigatoriamente do Presidente, Eng.º Joaquim Cavalheiro ou do Vogal do Conselho Executivo que o substitui nas suas faltas e impedimentos, Prof. Américo Pires da Costa, e uma outra assinatura, da pessoa responsável pela área financeira e a designar pelo Presidente do Conselho Executivo;
+h) Autorizar relativamente à emissão de meios de pagamento, abertura e movimentação de contas bancárias, nomeadamente quanto à emissão de cheques, e não existindo disposição legal que estabeleça a forma de vinculação externa, que estes procedimentos exigem sempre duas assinaturas à data da realização do ato, seja uma obrigatoriamente do Presidente, Eng.º Joaquim Cavalheiro ou do Vogal do Conselho Executivo que o substitui nas suas faltas e impedimentos, Prof. [nome], e uma outra assinatura, da pessoa responsável pela área financeira e a designar pelo Presidente do Conselho Executivo;
 
 i) Que os pagamentos por transferência bancária no sistema homebanking, sejam efetuados, após autorização da respetiva ordem de pagamento:
 

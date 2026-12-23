@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -153,33 +155,33 @@ I - Nos termos dos n.os 1 e 2 do artigo 35.º e dos artigos 36.º e 37.º do Có
 
 O Conselho Directivo delibera delegar e subdelegar nos directores executivos dos agrupamentos de centros de saúde do SNS da área da Administração Regional de Saúde do Centro:
 
-ACES Baixo Vouga I - Dra. Ana Maria Pires de Oliveira;
+ACES Baixo Vouga I - Dra. [nome];
 
-ACES Baixo Vouga II - Dra. Maria Fernanda de Jesus Loureiro;
+ACES Baixo Vouga II - Dra. [nome];
 
-ACES Baixo Vouga III - Dr. Manuel Duarte de Rezende Pereira Sebe;
+ACES Baixo Vouga III - Dr. [nome];
 
-ACES Cova da Beira -Dr. Manuel Tomás Geraldes;
+ACES Cova da Beira -Dr. [nome];
 
-ACES Baixo Mondego I - Dra. Maria Augusta Mota Faria da Conceição;
+ACES Baixo Mondego I - Dra. [nome];
 
-ACES Baixo Mondego II - Dr. Rui Miguel Bessone Pereira Resendes do Couto;
+ACES Baixo Mondego II - Dr. [nome];
 
-ACES Baixo Mondego III - Dr. Carlos Alberto Castelo- Branco Ordens;
+ACES Baixo Mondego III - Dr. [nome]- Branco Ordens;
 
-ACES Pinhal Interior Norte I - Dr. António José Costa Sequeira;
+ACES Pinhal Interior Norte I - Dr. [nome];
 
-ACES Pinhal Interior Norte II - Dra. Aida Maria Bravo Grilo;
+ACES Pinhal Interior Norte II - Dra. [nome];
 
-ACES Pinhal Litoral I - Dra. Maria Alexandra Liz Cardoso Tomás Borges;
+ACES Pinhal Litoral I - Dra. [nome];
 
-ACES Pinhal Litoral II - Dr. Isidro da Ascensão Costa;
+ACES Pinhal Litoral II - Dr. [nome];
 
-ACES Dão Lafões I - Dr. José Carlos Coelho Ferreira de Almeida;
+ACES Dão Lafões I - Dr. [nome];
 
-ACES Dão Lafões II - Dra. Mercedes Margarida Carracha Parrado de Figueiredo;
+ACES Dão Lafões II - Dra. [nome];
 
-ACES Dão Lafões III - Dr. José Alberto Ramos Craveiro;
+ACES Dão Lafões III - Dr. [nome];
 
 competências para a prática dos seguintes actos no âmbito das respectivas unidades de saúde:
 

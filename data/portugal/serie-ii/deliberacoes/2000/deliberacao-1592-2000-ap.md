@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ Autorizado o regime de horário acrescido, por um período de seis meses, com in
 
 Centro de Saúde de Góis:
 
-Ângela Maria Fernandes Marques da Cunha Neves.
+[nome].
 
-Cristina Maria Dias Baeta Contente.
+[nome].
 
-Maria Celeste dos Santos Morais.
+[nome].
 
-Sandra Maria Fernandes Ribeiro.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

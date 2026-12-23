@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1151/2001
 
-Deliberação n.º 1151/2001. - A empresa Norgine Pharma, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Movicold, pó para solução oral, consubstanciada na autorização com os registos n.os 2670388, 2670487, 2670586, 2670685, 2670784, 2711281, 2670883 e 2670982, concedida em 31 de Outubro de 1996.
+Deliberação n.º 1151/2001. - A empresa [nome], S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Movicold, pó para solução oral, consubstanciada na autorização com os registos n.os 2670388, 2670487, 2670586, 2670685, 2670784, 2711281, 2670883 e 2670982, concedida em 31 de Outubro de 1996.
 
 As AIM dos medicamentos de uso humano têm uma validade de cinco anos, podendo ser renovadas por iguais períodos, a pedido do seu titular, pelo menos 90 dias antes do termo da autorização.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 501/2005. - Por deliberação de 24 de Março de 2005 do conselho directivo:
 
-Nuno Manuel Sousa do Rego, 361187, Cabo L, dos quadros permanentes da Armada, a prestar serviço no Centro Naval de Ensino à Distância, do Ministério da Defesa Nacional - nomeado, precedendo concurso, em comissão de serviço extraordinária, para prestação, pelo período de 12 meses, do serviço legalmente considerado estágio de ingresso na carreira técnica superior, nos termos do disposto nos n.os 1, 3, 4 e 5 do artigo 24.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a redacção que lhe foi conferida pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [número], Cabo L, dos quadros permanentes da Armada, a prestar serviço no Centro Naval de Ensino à Distância, do Ministério da Defesa Nacional - nomeado, precedendo concurso, em comissão de serviço extraordinária, para prestação, pelo período de 12 meses, do serviço legalmente considerado estágio de ingresso na carreira técnica superior, nos termos do disposto nos n.os 1, 3, 4 e 5 do artigo 24.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a redacção que lhe foi conferida pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 28 de Março de 2005. - A Chefe de Divisão do Gabinete de Gestão de Pessoal, Maria Vitória Costa.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -310,15 +312,15 @@ Pelo Empregador Público:
 
 Pela Freguesia de Alvalade:
 
-Rui Manuel da Conceição Madeira dos Santos, na qualidade de Presidente da Junta de Freguesia de Alvalade.
+[nome], na qualidade de Presidente da Junta de Freguesia de Alvalade.
 
 Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Maria João Martinho Queirós Quaresma, na qualidade de Membro da Direção Nacional e mandatária nos termos dos artigos 48.º e 45.º, n.º 2, dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e mandatária nos termos dos artigos 48.º e 45.º, n.º 2, dos Estatutos do STAL.
 
-José Paulo Caetano Gonçalves, na qualidade de Membro da Direcção Nacional e mandatário nos termos dos artigos 48.º e 45.º, n.º 2, dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direcção Nacional e mandatário nos termos dos artigos 48.º e 45.º, n.º 2, dos Estatutos do STAL.
 
 Depositado em 19 de junho de 2017, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 34/2017, a fl. 48 do livro n.º 2, em execução da sentença proferida no processo n.º 459/14.9BEBJA, que correu termos no Tribunal Administrativo e Fiscal de Beja.
 

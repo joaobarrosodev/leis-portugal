@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 Declaração n.º 383/2002 (2.ª série). - Por eleição realizada no dia 11 de Dezembro de 2002:
 
-Dr. Domingos Brandão de Pinho, juiz conselheiro da Secção de Contencioso Tributário do Supremo Tribunal Administrativo - eleito Vice-Presidente do mesmo Tribunal, nos termos do artigo 18.º do Estatuto dos Tribunais Administrativos e Fiscais.
+Dr. [nome], juiz conselheiro da Secção de Contencioso Tributário do Supremo Tribunal Administrativo - eleito Vice-Presidente do mesmo Tribunal, nos termos do artigo 18.º do Estatuto dos Tribunais Administrativos e Fiscais.
 
 11 de Dezembro de 2002. - O Presidente, Manuel Fernando dos Santos Serra.

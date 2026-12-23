@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,21 +116,21 @@ Para prestação de provas em concurso.
 
 4 - Autorizar os técnicos a integrar júris de concursos de recrutamento e selecção de pessoal, a solicitação de outras instituições.
 
-II - No exercício destes poderes, cada CAT e CIAC deve:
+II - No exercício destes poderes, cada [nome] deve:
 
 1 - Discriminar, mensalmente, no verbete de assiduidade de cada funcionário, a remeter à Direcção Regional, as faltas dadas ou as férias gozadas.
 
 2 - Remeter à Direcção Regional até 31 de Dezembro um mapa contendo todas as alterações de férias ao mapa inicialmente aprovado e outro contendo todas as acumulações para o ano seguinte.
 
-3 - Nos termos do disposto no n.º 1 do artigo 140.º e no n.º 1 do artigo 142.º do Código do Procedimento Administrativo, fica revogada a deliberação n.º 1383/2001, publicada no Diário da República, 2.ª série, n.º 199, de 28 de Agosto de 2001, no que respeita às licenciadas Teresa Maria Filipe Nunes Vicente - CAT da Amadora, Maria Isabel Alves Cruz - CAT de Oeiras e licenciado Rui Pedro Ramos Silva - CIAC.
+3 - Nos termos do disposto no n.º 1 do artigo 140.º e no n.º 1 do artigo 142.º do Código do Procedimento Administrativo, fica revogada a deliberação n.º 1383/2001, publicada no Diário da República, 2.ª série, n.º 199, de 28 de Agosto de 2001, no que respeita às licenciadas [nome] - [nome], [nome] - [nome] e licenciado [nome] - CIAC.
 
 III - Produção de efeitos do presente despacho (directores dos CAT referenciados e do CIAC da DRLVT):
 
-CAT da Amadora - licenciada Ana Margarida Pina Massano Amorim, com efeitos a 1 de Janeiro de 2002.
+[nome] - licenciada [nome], com efeitos a 1 de Janeiro de 2002.
 
-CAT de Oeiras - licenciado Victor Fernando Figueiredo de Araújo Corte, com efeitos a 1 de Dezembro de 2001.
+[nome] - licenciado [nome], com efeitos a 1 de Dezembro de 2001.
 
-CIAC - licenciado Mário José Mendes Martins, com efeitos a 17 de Dezembro de 2001.
+CIAC - licenciado [nome], com efeitos a 17 de Dezembro de 2001.
 
 O presente despacho produz efeitos desde as datas acima referenciadas, ficando por este meio ratificados todos os actos praticados no âmbito dos poderes agora delegados.
 

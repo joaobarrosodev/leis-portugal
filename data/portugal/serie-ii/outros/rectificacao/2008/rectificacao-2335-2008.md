@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ Por ter adquirido nova habilitação académica, rectifica-se a classificação 
 
 onde se lê:
 
-Ensino secundário - 5.º grupo - Maria Leonor Braz Costa Lopes Teixeira...15,6
+Ensino secundário - 5.º grupo - [nome]...15,6
 
 deve ler-se:
 
-Ensino secundário - 5.º grupo - Maria Leonor Braz Costa Lopes Teixeira...16,1
+Ensino secundário - 5.º grupo - [nome]...16,1
 
 17 de Outubro de 2008. - O Director-Geral, Jorge Sarmento Morais.

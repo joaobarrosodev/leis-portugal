@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,15 +105,15 @@ Nos termos e na forma prevista no artigo 11.º, n.º 2, do Regulamento de Public
 
 Assim, onde se lê:
 
-«Sumário: Conclusão com sucesso do período experimental na categoria de técnico superior - psicologia, de Lurdes da Conceição Bentos Ferreiro.
+«Sumário: Conclusão com sucesso do período experimental na categoria de técnico superior - psicologia, de [nome].
 
-Para efeitos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que Lurdes da Conceição Bentos Ferreiro concluiu com sucesso o período experimental na carreira/categoria de Técnica superior, área de Psicologia, na sequência de Procedimento concursal comum para preenchimento de um posto de trabalho de Técnico Superior, na área de Psicologia, na modalidade de contrato de trabalho em funções publicas por tempo indeterminado, publicado no Diário da República, 2.ª série, n.º 60 - Aviso extrato n.º 8072/2025/2, de 26 de março de 2026 e na Bolsa de Emprego Público (BEP) sob o n.º OE202503/1031.»
+Para efeitos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que [nome] concluiu com sucesso o período experimental na carreira/categoria de Técnica superior, área de Psicologia, na sequência de Procedimento concursal comum para preenchimento de um posto de trabalho de Técnico Superior, na área de Psicologia, na modalidade de contrato de trabalho em funções publicas por tempo indeterminado, publicado no Diário da República, 2.ª série, n.º 60 - Aviso extrato n.º 8072/2025/2, de 26 de março de 2026 e na Bolsa de Emprego Público (BEP) sob o n.º OE202503/1031.»
 
 deve ler-se:
 
-«Sumário: Conclusão com sucesso do período experimental na categoria de técnico superior - psicologia, de Lurdes da Conceição Bento Ferreiro.
+«Sumário: Conclusão com sucesso do período experimental na categoria de técnico superior - psicologia, de [nome].
 
-Para efeitos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que Lurdes da Conceição Bento Ferreiro concluiu com sucesso o período experimental na carreira/categoria de Técnica superior, área de Psicologia, na sequência de Procedimento concursal comum para preenchimento de um posto de trabalho de Técnico Superior, na área de Psicologia, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, publicado no Diário da República, 2.ª série, n.º 60 - [Aviso (extrato) n.º 8072/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/8072-2025-912464323), de 26 de março de 2026 e na Bolsa de Emprego Público (BEP) sob o n.º OE202503/1031.»
+Para efeitos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que [nome] concluiu com sucesso o período experimental na carreira/categoria de Técnica superior, área de Psicologia, na sequência de Procedimento concursal comum para preenchimento de um posto de trabalho de Técnico Superior, na área de Psicologia, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, publicado no Diário da República, 2.ª série, n.º 60 - [Aviso (extrato) n.º 8072/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/8072-2025-912464323), de 26 de março de 2026 e na Bolsa de Emprego Público (BEP) sob o n.º OE202503/1031.»
 
 2 de setembro de 2026. - O Presidente da Câmara, Artur Jorge Ribeiro Fresco, prof.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:940847889:por
 title: Deliberação n.º 1325/2025
 short_title: null
-summary: Designa Paula Alexandra Lobo de Ascenção coordenadora de equipa de Projeto da Unidade de Comunicação.
+summary: Designa [nome] coordenadora de equipa de Projeto da Unidade de Comunicação.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Designação do Coordenador de Equipa de Projeto da Unidade de Comunicação
 
 Considerando a estrutura organizacional do Secretariado Técnico do Programa Temático Inovação e Transição Digital - PITD/COMPETE 2030, aprovada pela Deliberação da Comissão Diretiva N.º 1/2025;
 
-Considerando que com a cessação da comissão de serviço, a 21 de maio de 2025, a seu pedido, por parte do coordenador de equipa de projeto da Unidade de Comunicação, Lic. Lourenço Carvalho Pinto Napierala Ovídio, torna-se necessário designar um novo Coordenador para a Unidade de Comunicação;
+Considerando que com a cessação da comissão de serviço, a 21 de maio de 2025, a seu pedido, por parte do coordenador de equipa de projeto da Unidade de Comunicação, Lic. [nome], torna-se necessário designar um novo Coordenador para a Unidade de Comunicação;
 
 Considerando que nos termos do n.º 10 do artigo 14.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, os secretários técnicos e os coordenadores de equipas de projeto são designados e exonerados pelas comissões diretivas das autoridades de gestão;
 
@@ -106,7 +108,7 @@ Considerando ainda que nos termos do n.º 22 da [Resolução do Conselho de Mini
 
 Delibera a Comissão Diretiva do COMPETE 2030:
 
-a) Designar a mestre Paula Alexandra Lobo de Ascenção como Coordenadora de Equipa de Projeto da Unidade de Comunicação, com início de funções a partir de 1 de julho de 2025;
+a) Designar a mestre [nome] como Coordenadora de Equipa de Projeto da Unidade de Comunicação, com início de funções a partir de 1 de julho de 2025;
 
 b) Proceder à divulgação no Diário da República da presente Deliberação.
 
@@ -114,40 +116,8 @@ Deliberada pela Comissão Diretiva, em reunião datada de 26 de junho de 2025.
 
 4 de outubro de 2025. - A Presidente da Comissão Diretiva, Maria Alexandra dos Santos Vilela.
 
-## ANEXO — Nota Curricular de Paula Alexandra Lobo de Ascenção
+## ANEXO — Nota Curricular de [nome]
 
-l - Dados Pessoais
-
-Nome: Paula Alexandra Lobo de Ascenção;
-
-Data de Nascimento: [data].
-
-l - Habilitações académicas
-
-Mestrado em Políticas de Desenvolvimento dos Recursos Humanos - 2004-2006 - ISCTE - Instituto Universitário de Lisboa - Universidade de Lisboa;
-
-Pós-Graduação em Ecologia Humana, 1997-99, Universidade Nova de Lisboa; Licenciatura em Licenciatura, História, 1989-1992, Universidade Nova de Lisboa.
-
-lll - Atividade Profissional
-
-Desde setembro de 2023 - Docente na Escola Secundária de Cascais;
-
-De maio de 2015 até julho de 2023 - Coordenadora de Equipa de Projeto da Área de Comunicação - Programa Operacional Competitividade e Internacionalização (POCI/COMPETE 2020) integrado no Portugal 2020;
-
-Entre 2013 e 2021 - nomeada Conselheira - Grupo de trabalho - na Comissão para Igualdade de Oportunidades - em representação do Ministério da Economia;
-
-2009 e maio de 2015 - Responsável pela área da Comunicação - Programa Operacional Fatores de Competitividade (POFC/COMPETE) integrado no QREN;
-
-Entre 2012 e 2014 - Adjunta do Gabinete do Ministro da Economia e Emprego;
-
-De 2005 a 2009 - Assessora de Coordenação de Programas no Gabinete do PRIME e do POFC - Programas Comunitários de Apoio à Economia;
-
-De 2001 a 2005 - Coordenação da área Escolas Tecnológicas, Gabinete de Gestão do PRIME;
-
-De 1997 a 2001 Técnica Superior - Gabinete de Dinamização e Acompanhamento da Formação Profissional - Ministério da Economia;
-
-De 1996 a 2001 - Técnica Superior - Estrutura missão do PEDIP II;
-
-De 1992 a 1995 - Bolseira no Instituto Nacional de Engenharia e Tecnologia Industrial - INETI.
+[…]
 
 319650466

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1890/2002 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 31 de Julho de 2002:
 
-Pedro Manuel Pardelhas Almeida Brazão Santos, assistente hospitalar de otorrinolaringologia do quadro do Hospital de D. Estefânia - autorizada a licença parental pelo período de 15 dias, nos termos do artigo 17.º do [Decreto-Lei n.º 70/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2000-281661), de 4 de Maio, em conjugação com o n.º 2 do artigo 26.º da aludida legislação, com efeitos a 15 de Agosto de 2002.
+[nome], assistente hospitalar de otorrinolaringologia do quadro do Hospital de D. Estefânia - autorizada a licença parental pelo período de 15 dias, nos termos do artigo 17.º do [Decreto-Lei n.º 70/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2000-281661), de 4 de Maio, em conjugação com o n.º 2 do artigo 26.º da aludida legislação, com efeitos a 15 de Agosto de 2002.
 
 21 de Agosto de 2002. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

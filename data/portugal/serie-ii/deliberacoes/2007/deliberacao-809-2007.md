@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2390167:por
 title: Deliberação n.º 809/2007
 short_title: null
-summary: Renovação do contrato de trabalho a termo certo de Rui Manuel Candeias Santana
+summary: Renovação do contrato de trabalho a termo certo de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 809/2007
 
-Por deliberação do conselho directivo da Administração Regional de Saúde do Alentejo de 13 de Abril de 2007, foi a Rui Manuel Candeias Santana autorizada a renovação do contrato de trabalho a termo certo, pelo período de três meses, ao abrigo do Estatuto do Serviço Nacional de Saúde, para exercer funções equiparadas às de administrador hospitalar, na sede da Administração Regional de Saúde do Alentejo, com efeitos a 2 de Maio de 2007.
+Por deliberação do conselho directivo da Administração Regional de Saúde do Alentejo de 13 de Abril de 2007, foi a [nome] autorizada a renovação do contrato de trabalho a termo certo, pelo período de três meses, ao abrigo do Estatuto do Serviço Nacional de Saúde, para exercer funções equiparadas às de administrador hospitalar, na sede da Administração Regional de Saúde do Alentejo, com efeitos a 2 de Maio de 2007.
 
 24 de Abril de 2007. - A Vogal do Conselho Directivo, Maria Conceição Margalha.

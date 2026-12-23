@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Declaração n.º 175/2002 (2.ª série)
 
-Declaração n.º 175/2002 (2.ª série). - Torna-se público que, por despacho do subdirector-geral do Ordenamento do Território e Desenvolvimento Urbano de 3 de Abril de 2002, foi registado o Plano de Pormenor do Calhariz de Benfica, no município de Lisboa, cujo Regulamento, planta de implantação e planta de condicionantes se publicam em anexo.
+Declaração n.º 175/2002 (2.ª série). - Torna-se público que, por despacho do subdirector-geral do Ordenamento do Território e Desenvolvimento Urbano de 3 de Abril de 2002, foi registado o Plano de Pormenor do [nome], no município de Lisboa, cujo Regulamento, planta de implantação e planta de condicionantes se publicam em anexo.
 
 Nos termos da alínea c) do n.º 3 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, publica-se em anexo a esta declaração um extracto da deliberação da Assembleia Municipal de Lisboa de 20 de Fevereiro de 2001 que aprovou o Plano.
 
@@ -111,13 +113,13 @@ O Plano foi registado com o n.º 03.11.06.08/01.02-P.P em 5 de Abril de 2002.
 
 Sessão ordinária da Assembleia Municipal de Lisboa, iniciada no dia 20 de Fevereiro de 2001 - acta n.º 63
 
-No dia 20 de Fevereiro de 2001, reuniu na sua sede, sita no Fórum Lisboa, na Avenida de Roma, a Assembleia Municipal de Lisboa, sob a presidência do seu presidente efectivo, Dr. João António Gonçalves do Amaral, coadjuvado pela Dr.ª Ana Sara Cavalheiro Alves de Brito e pelo engenheiro Carlos Manuel Marques da Silva, respectivamente 1.º e 2.º secretários.
+No dia 20 de Fevereiro de 2001, reuniu na sua sede, sita no Fórum Lisboa, na Avenida de Roma, a Assembleia Municipal de Lisboa, sob a presidência do seu presidente efectivo, Dr. [nome], coadjuvado pela Dr.ª [nome] e pelo engenheiro [nome], respectivamente 1.º e 2.º secretários.
 
-Ponto 2 - proposta n.º 217/2000 - aprovar o Plano de Pormenor do Calhariz de Benfica, ao abrigo da alinea b) do n.º 3 do artigo 53.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro.
+Ponto 2 - proposta n.º 217/2000 - aprovar o Plano de Pormenor do [nome], ao abrigo da alinea b) do n.º 3 do artigo 53.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro.
 
 Proposta n.º 217/2000
 
-Considerando que através da proposta n.º 399/95 foi deliberada pela Câmara Municipal em 8 de Agosto de 1995 a elaboração do Plano de Pormenor do Calhariz de Benfica;
+Considerando que através da proposta n.º 399/95 foi deliberada pela Câmara Municipal em 8 de Agosto de 1995 a elaboração do Plano de Pormenor do [nome];
 
 Considerando que o Plano se encontra aprovado desde 8 de Janeiro, por deliberação que recaiu sobre a proposta n.º 6/97;
 
@@ -129,7 +131,7 @@ Considerando que do inquérito público resultam alguns acertos na zona QR do Pl
 
 Considerando que se mantêm válidos todos os procedimentos anteriores à entrada em vigor do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro:
 
-Tenho a honra de propor que, nos termos do n.º 1 do artigo 79.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, a Câmara aprove submeter à Assembleia Municipal para que esta delibere aprovar, ao abrigo da alínea b) do n.º 3 do artigo 53.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, o Plano de Pormenor do Calhariz de Benfica.
+Tenho a honra de propor que, nos termos do n.º 1 do artigo 79.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, a Câmara aprove submeter à Assembleia Municipal para que esta delibere aprovar, ao abrigo da alínea b) do n.º 3 do artigo 53.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, o Plano de Pormenor do [nome].
 
 O 1.º secretário, que momentaneamente substituía a presidente em exercício, dado que mais ninguém desejou intervir, encerrou o debate e de seguida submeteu à votação a proposta n.º 217/2000, tendo a Assembleia deliberado aprová-la, por maioria, com votos favoráveis do PCP, PS, PEV e UDP, votos contra do PSD e do CDS-PP e a abstenção do PPM.
 
@@ -137,13 +139,13 @@ Por unanimidade das forças políticas presentes, a Assembleia aprovou, em minut
 
 O MPT, a P.XXI e o PCTP/MRPP não votaram por não se encontrarem presentes.
 
-Regulamento do Plano de Pormenor do Calhariz de Benfica
+Regulamento do Plano de Pormenor do [nome]
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Objecto
 
-O Plano de Pormenor do Calhariz de Benfica, adiante designado por Plano, estabelece e define as prescrições que regem a ocupação, uso e transformação do solo na área de intervenção delimitada a:
+O Plano de Pormenor do [nome], adiante designado por Plano, estabelece e define as prescrições que regem a ocupação, uso e transformação do solo na área de intervenção delimitada a:
 
 Norte, pela linha férrea e estação de Benfica;
 

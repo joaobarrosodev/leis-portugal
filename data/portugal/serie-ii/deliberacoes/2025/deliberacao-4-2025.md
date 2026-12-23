@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Por força da referida delegação de competências, cabe ao Conselho Diretivo o
 
 Assim,
 
-Ao abrigo das disposições conjugadas no n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo do IGFSS, IP, em reunião ordinária de 12 de dezembro de 2024, delibera delegar na vogal, Sara Maria Murta Ribeiro, a competência para aprovar e autorizar a realização de trabalhos complementares no âmbito de empreitadas de obras públicas, até ao limite de (euro) 75.000,00 (setenta e cinco mil euros), independentemente do valor da empreitada de obras públicas adjudicada, autorizar a prorrogação de prazo, se aplicável, e aprovar e subscrever a minuta de adenda a outorgar em representação do IGFSS, IP, desde que observados os procedimentos legalmente estabelecidos na contratação pública, bem como a prévia cabimentação orçamental.
+Ao abrigo das disposições conjugadas no n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo do IGFSS, IP, em reunião ordinária de 12 de dezembro de 2024, delibera delegar na vogal, [nome], a competência para aprovar e autorizar a realização de trabalhos complementares no âmbito de empreitadas de obras públicas, até ao limite de (euro) 75.000,00 (setenta e cinco mil euros), independentemente do valor da empreitada de obras públicas adjudicada, autorizar a prorrogação de prazo, se aplicável, e aprovar e subscrever a minuta de adenda a outorgar em representação do IGFSS, IP, desde que observados os procedimentos legalmente estabelecidos na contratação pública, bem como a prévia cabimentação orçamental.
 
 A presente deliberação produz efeitos à data da deliberação.
 

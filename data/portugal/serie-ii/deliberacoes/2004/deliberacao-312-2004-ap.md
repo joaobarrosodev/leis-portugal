@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,12 +90,12 @@ Ratificadas as renovações dos contratos de trabalho a termo certo, pelo perío
 
 Centro de Saúde da Campanhã:
 
-José Tiago Amorim Vigário Silva - início em 8 de Julho de 2003.
+[nome] - início em 8 de Julho de 2003.
 
-Sandra Isabel Todo Bom Gaspar - início em 20 de Junho de 2003.
+[nome] - início em 20 de Junho de 2003.
 
 Centro de Saúde de Paredes:
 
-Maria João Lima Freitas Camões - início em 3 de Junho de 2003.
+[nome] - início em 3 de Junho de 2003.
 
 21 de Janeiro de 2004. - A Coordenadora, Maria Georgina Cruz.

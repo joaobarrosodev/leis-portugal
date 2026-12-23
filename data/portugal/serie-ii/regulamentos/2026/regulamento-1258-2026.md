@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -290,7 +292,7 @@ nn) «Zona urbana consolidada» a área da malha existente que já dispõe de in
 
 1 - Todas as operações urbanísticas sujeitas, ou não a controlo administrativo, prévio ou sucessivo, as operações urbanísticas isentas de qualquer controlo administrativo, prévio ou sucessivo, designadamente as previstas nos artigos 6.º, 6.º-A e 7.º do RJUE ou resultantes de informações prévias previstas no artigo 14.º também do RJUE, bem como quaisquer comunicações, informações ou outros procedimentos, incluindo entrega ou depósito de documentos, previstos no RJUE e que impliquem ações por parte dos serviços municipais, consubstanciem ou não a prática de atos administrativos, bem como a prática de atos certificativos, ou ainda meras ações instrumentais a pedido ou de iniciativa externa aos serviços municipais, estão sujeitas ao pagamento das taxas previstas nas normas regulamentares relativas a Taxas e Preços Municipais, incluindo eventuais cedências ao domínio público, nos termos previstos no RJUE, nos instrumentos municipais de gestão do território e quando sejam consideradas de impacte relevante ou semelhante a loteamento.
 
-2 - Todas as taxas, cauções, compensações urbanísticas e demais pagamentos devidos ao Município, incluindo aquelas em que haja autoliquidação, e sem prejuízo das disposições constantes do RJUE quanto ao dever de informação sobre o pagamento efetuado, podem ser efetuadas por depósito na conta 0087001247130 - EUR, com o IBAN PT50 0035 0087 00001247130 79 e BIC SWIFT CGDIPTPL.
+2 - Todas as taxas, cauções, compensações urbanísticas e demais pagamentos devidos ao Município, incluindo aquelas em que haja autoliquidação, e sem prejuízo das disposições constantes do RJUE quanto ao dever de informação sobre o pagamento efetuado, podem ser efetuadas por depósito na conta [número] - EUR, com o IBAN [número] 79 e BIC SWIFT CGDIPTPL.
 
 ### CAPÍTULO II — DOS PROCEDIMENTOS
 
@@ -706,7 +708,7 @@ c) Nos demais casos, o procedimento previsto no artigo 63.º do RJUE, com as dev
 
 2 - A legalização de operações urbanísticas pode ser sujeita à realização de cedências, caso, pelas suas características, sejam enquadradas em regulamento municipal como operações urbanísticas de impacte relevante ou semelhante a loteamento caso em que estarão ainda sujeitas ao pagamento das taxas a que se refere a alínea a) do artigo 6.º da [Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492), de 29 de dezembro.
 
-3 - Todas as taxas, cauções, compensações urbanísticas e demais pagamentos devidos ao Município, incluindo aquelas em que haja autoliquidação, e sem prejuízo das disposições constantes do RJUE quanto ao dever de informação sobre o pagamento efetuado, podem ser efetuadas por depósito na conta 0087001247130 - EUR, com o IBAN PT50 0035 0087 00001247130 79 e BIC SWIFT CGDIPTPL.
+3 - Todas as taxas, cauções, compensações urbanísticas e demais pagamentos devidos ao Município, incluindo aquelas em que haja autoliquidação, e sem prejuízo das disposições constantes do RJUE quanto ao dever de informação sobre o pagamento efetuado, podem ser efetuadas por depósito na conta [número] - EUR, com o IBAN [número] 79 e BIC SWIFT CGDIPTPL.
 
 4 - Caso o requerente, tendo sido notificado para o pagamento das taxas devidas, não proceda ao respetivo pagamento, é promovido o procedimento de execução fiscal do montante liquidado.
 
@@ -864,7 +866,7 @@ d) Caso não existam planos de urbanização, planos de pormenor ou de alinhamen
 
 1 - As taxas devidas no caso de comunicação prévia, comunicação prévia com prazo, bem como nos casos em que ocorra deferimento tácito da licença ou do pedido de informação prévia e, nos casos de isenção de licença e comunicação prévia podem ser pagas por autoliquidação no prazo máximo de 12 meses, através do recurso ao simulador existente no site oficial da Câmara Municipal, em www.cm-amarante.pt.
 
-2 - O pagamento das taxas pode ser efetuado através de depósito ou transferência ou depósito para a conta bancária 0087001247130 - EUR, com o IBAN PT50 0035 0087 00001247130 79 e BIC SWIFT CGDIPTPL, à ordem do Município de Amarante.
+2 - O pagamento das taxas pode ser efetuado através de depósito ou transferência ou depósito para a conta bancária [número] - EUR, com o IBAN [número] 79 e BIC SWIFT CGDIPTPL, à ordem do Município de Amarante.
 
 3 - Quando o pagamento das taxas não seja efetuado por via da plataforma eletrónica ou referência bancária indicada pela Câmara Municipal, o interessado é obrigado a remeter o comprovativo do pagamento efetuado no prazo de 10 dias, com indicação do procedimento urbanístico a que se reporta.
 
@@ -1013,7 +1015,7 @@ Caso contrário, R1, R2 ou R3 têm o valor zero, consoante a rede pública em fa
 
 2 - Serão devidos juros à taxa legal em relação às prestações em dívida, os quais serão liquidados e pagos conjuntamente com cada prestação.
 
-3 - Os pagamentos em prestações podem ser efetuados por depósito na conta 0087001247130 - EUR, com o IBAN PT50 0035 0087 00001247130 79 e BIC SWIFT CGDIPTPL, sem prejuízo das disposições constantes do RJUE quanto ao dever de informação sobre os pagamentos das prestações efetuados.
+3 - Os pagamentos em prestações podem ser efetuados por depósito na conta [número] - EUR, com o IBAN [número] 79 e BIC SWIFT CGDIPTPL, sem prejuízo das disposições constantes do RJUE quanto ao dever de informação sobre os pagamentos das prestações efetuados.
 
 ###### Artigo III/39.º — Compensação em espécie
 

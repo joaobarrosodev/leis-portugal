@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -641,7 +643,7 @@ O material vegetal para reposição em espaços verdes deverá apresentar-se em 
 
 a) Plantação ou Ressementeira: nas zonas de relvado que por má sementeira ou por desgaste se apresentem “carecas”, dever-se-á realizar uma plantação ou ressementeira, com as mesmas plantas ou mistura de sementes utilizadas (tendo em atenção todos os cuidados prévios ao rápido restabelecimento do relvado);
 
-b) Fertilização: deverão ser feitas fertilizações regulares, no mínimo duas vezes por ano (Primavera e Verão) ou sempre que se justifique;
+b) Fertilização: deverão ser feitas fertilizações regulares, no mínimo duas vezes por ano ([nome]) ou sempre que se justifique;
 
 c) Rega: a rega é uma operação que deve ser efetuada sempre que as condições hídricas do solo o exigirem, qualquer que seja a época do ano. A periodicidade e intensidade da rega devem ser aquelas que o bom estado do relvado exigir. Os períodos do dia mais indicados para regar são o princípio do dia e o fim da tarde se a mesma for manual. No caso dos sistemas automáticos a programação deve ser noturna. Quando se ressemear o relvado, a rega deve ser imediata, mas com as devidas precauções de modo a evitar arrastamentos de terras ou sementes;
 
@@ -693,7 +695,7 @@ b) Limpeza ou poda: a limpeza ou poda dos arbustos só deve efetuar-se quando ne
 
 c) Rega: nos arbustos que não sejam normalmente regados pelo sistema de rega instalado, dever-se-á proceder a uma rega específica destas plantas. Estas regas devem ser abundantes e efetuadas com periodicidade necessária à manutenção do bom equilíbrio hídrico das plantas;
 
-d) Fertilização: a adubação de arbustos é dispensável quando os mesmos estão plantados em relvados, uma vez que beneficiam da adubação deste. Nos outros casos, dever-se-á proceder a duas adubações anuais (Primavera e Outono) ou sempre que se justifique, com adubo composto do tipo 10:10:10 ou outro de acordo com as deficiências apresentadas;
+d) Fertilização: a adubação de arbustos é dispensável quando os mesmos estão plantados em relvados, uma vez que beneficiam da adubação deste. Nos outros casos, dever-se-á proceder a duas adubações anuais ([nome]) ou sempre que se justifique, com adubo composto do tipo 10:10:10 ou outro de acordo com as deficiências apresentadas;
 
 e) Tratamentos fitossanitários: os tratamentos fitossanitários devem ser realizados sempre que necessário, mantendo-se uma vigilância contínua, de forma a detetar e combater qualquer praga ou doença atempadamente.
 
@@ -707,7 +709,7 @@ c) Limpeza ou poda: a limpeza ou poda das árvores só deve efetuar-se quando ne
 
 d) Rega: nas árvores que não sejam normalmente regados pelo sistema de rega instalado, dever-se-á proceder a uma rega específica, pelo menos nos primeiros anos após a sua plantação. Estas regas devem ser abundantes e efetuadas com periodicidade necessária à manutenção do bom equilíbrio hídrico das plantas;
 
-e) Fertilização: a adubação de árvores é dispensável quando as mesmas estão plantadas em relvados, uma vez que beneficiam da adubação deste. Nos outros casos, dever-se-á fazer duas adubações anuais (Primavera e Outono) ou sempre que se justifique, com um adubo composto do tipo 10:10:10 ou outro de acordo com a deficiência apresentada;
+e) Fertilização: a adubação de árvores é dispensável quando as mesmas estão plantadas em relvados, uma vez que beneficiam da adubação deste. Nos outros casos, dever-se-á fazer duas adubações anuais ([nome]) ou sempre que se justifique, com um adubo composto do tipo 10:10:10 ou outro de acordo com a deficiência apresentada;
 
 f) Tratamentos fitossanitários: os tratamentos fitossanitários devem ser realizados sempre que necessário, mantendo-se uma vigilância contínua, de forma a detetar e combater qualquer praga ou doença atempadamente.
 

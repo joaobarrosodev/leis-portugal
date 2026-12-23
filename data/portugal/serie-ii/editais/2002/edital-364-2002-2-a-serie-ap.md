@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Edital n.º 364/2002 (2.ª série) - AP. - Atribuição de mérito excepcional. - Vítor Manuel Pereira de Figueiredo, presidente da Junta de Freguesia de Oliveira do Conde, do município de Carregal do Sal:
 
-Para os devidos efeitos se torna público que esta Junta de Freguesia, na sua reunião ordinária realizada em 23 de Janeiro de 2002, deliberou por unanimidade e escrutínio secreto, nos termos da alínea a) do n.º 1 do artigo 30.º do [Decreto-Lei n.º 184/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1989-609807), de 2 de Junho, atribuir a menção de mérito excepcional à auxiliar administrativa, do quadro privativo, Maria Amabília Nunes Soares da Fonseca, para os efeitos consignados na alínea a) do n.º 4 do artigo 30.º do decreto-lei atrás citado, isto é, para poder transitar de escalão.
+Para os devidos efeitos se torna público que esta Junta de Freguesia, na sua reunião ordinária realizada em 23 de Janeiro de 2002, deliberou por unanimidade e escrutínio secreto, nos termos da alínea a) do n.º 1 do artigo 30.º do [Decreto-Lei n.º 184/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1989-609807), de 2 de Junho, atribuir a menção de mérito excepcional à auxiliar administrativa, do quadro privativo, [nome], para os efeitos consignados na alínea a) do n.º 4 do artigo 30.º do decreto-lei atrás citado, isto é, para poder transitar de escalão.
 
 Para os efeitos do n.º 6 do artigo 30.º do já citado diploma, os motivos da atribuição de menção de mérito excepcional, de forma sucinta, são os seguintes:
 

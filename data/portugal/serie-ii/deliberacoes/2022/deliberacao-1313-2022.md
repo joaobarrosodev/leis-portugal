@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,19 +86,19 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Maria José Moreira Alves Machado, Enfermeira, na Eurodial - Centro de Nefrologia e Diálise de Leiria, S. A., em Beja;
+[nome], Enfermeira, na Eurodial - Centro de Nefrologia e Diálise de Leiria, S. A., em Beja;
 
-Isabel Maria Sevinate Espinho, Técnico Superior de Serviço Social, no Agrupamento de Escolas n.º 1 de Beja;
+[nome], Técnico Superior de Serviço Social, no Agrupamento de Escolas n.º 1 de Beja;
 
-Valter Jorge Rosa Paixão, Médico Interno de Formação Específica de Cirurgia Geral, na Escola Superior de Saúde, do Instituto Politécnico de Beja;
+[nome], Médico Interno de Formação Específica de Cirurgia Geral, na Escola Superior de Saúde, do Instituto Politécnico de Beja;
 
-Idália de Jesus Gavino Baleizão Marcelo, Enfermeira, na Escola Superior de Saúde, do Instituto Politécnico de Beja;
+[nome], Enfermeira, na Escola Superior de Saúde, do Instituto Politécnico de Beja;
 
-Lucinda Maria Marques Jorge, Enfermeira, no Laclibe - Laboratório de Análises Clínicas de Beja;
+[nome], Enfermeira, no Laclibe - Laboratório de Análises Clínicas de Beja;
 
-Vítor Manuel Domingos Barrocas Paixão, Técnico Superior, na Competir em Beja;
+[nome], Técnico Superior, na Competir em Beja;
 
-Maria da Graça Coelho Correia, Assistente Graduada de Medicina Geral e Familiar, no Centro Paroquial e Social do Salvador em Beja, no Centro Social e Paroquial de Brinches, no Instituto de Segurança Social I. P. em Beja e na Santa Casa da Misericórdia de Serpa.
+[nome], Assistente Graduada de Medicina Geral e Familiar, no Centro Paroquial e Social do Salvador em Beja, no Centro Social e Paroquial de Brinches, no Instituto de Segurança Social I. P. em Beja e na Santa Casa da Misericórdia de Serpa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

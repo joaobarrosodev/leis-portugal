@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 2210/2005 - AP. - Por deliberação de 24 de Fevereiro de 2005 da comissão instaladora do Hospital do Litoral Alentejano, ratificada por deliberação de 7 de Abril de 2005 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo:
 
-Serafim Manuel Sampaio Silva, enfermeiro - autorizada a celebração de contrato a termo certo ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, alterado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com início em 7 de Março de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiro - autorizada a celebração de contrato a termo certo ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, alterado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com início em 7 de Março de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 3 de Maio de 2005. - O Presidente da Comissão Instaladora, Luís Duarte.

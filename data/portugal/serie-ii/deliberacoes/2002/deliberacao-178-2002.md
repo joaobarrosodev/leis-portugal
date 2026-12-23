@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 178/2002. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 23 de Janeiro de 2002:
 
-Custódia Satiro Amaral Sacoto Peixoto, assistente administrativa especialista, índice 305, escalão 4, do quadro de pessoal do Governo Militar de Lisboa, Centro de Recrutamento de Lisboa - nomeada para o quadro do Instituto de Gestão Financeira da Segurança Social, para a categoria de assistente administrativo especialista, índice 305, escalão 4, considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa especialista, índice 305, escalão 4, do quadro de pessoal do Governo Militar de Lisboa, Centro de Recrutamento de Lisboa - nomeada para o quadro do Instituto de Gestão Financeira da Segurança Social, para a categoria de assistente administrativo especialista, índice 305, escalão 4, considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 28 de Janeiro de 2002. - O Director de Recursos Humanos, Rui Corrêa de Melo.

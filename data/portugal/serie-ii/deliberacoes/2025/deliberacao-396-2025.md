@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:911131287:por
 title: Deliberação n.º 396/2025
 short_title: null
-summary: Manutenção em funções de Miguel de Andrade Fraga Girão de Sousa no cargo de adido técnico principal na Embaixada
-  de Portugal em Luanda.
+summary: Manutenção em funções de [nome] no cargo de adido técnico principal na Embaixada de Portugal em Luanda.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Deliberação n.º 396/2025
 
-1 - Nos termos do disposto na alínea b) do n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2010-306877), de 30 de novembro, na sua redação atual, cessa a comissão de serviço de Miguel de Andrade Fraga Girão de Sousa, pela sua não renovação, no cargo de adido técnico principal, para a área da Cooperação, na Embaixada de Portugal em Luanda, a 1 de abril de 2025.
+1 - Nos termos do disposto na alínea b) do n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2010-306877), de 30 de novembro, na sua redação atual, cessa a comissão de serviço de [nome], pela sua não renovação, no cargo de adido técnico principal, para a área da Cooperação, na Embaixada de Portugal em Luanda, a 1 de abril de 2025.
 
 2 - Determina-se que a data efetiva de saída do titular do cargo ocorra a 31 de agosto de 2025, nos termos do disposto no n.º 3 do artigo 11.º do mesmo diploma legal.
 

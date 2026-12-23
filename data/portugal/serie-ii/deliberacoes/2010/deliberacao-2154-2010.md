@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:894160:por
 title: Deliberação n.º 2154/2010
 short_title: null
-summary: Nomeação em regime de substituição do licenciado Carlos Manuel Fernandes Rodrigues no cargo de chefe do Departamento
-  Jurídico do Gabinete Jurídico e de Contencioso
+summary: Nomeação em regime de substituição do licenciado [nome] no cargo de chefe do Departamento Jurídico do Gabinete Jurídico
+  e de Contencioso
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,38 +107,14 @@ validation:
 
 Nomeação em regime de substituição
 
-Considerada a vacatura do lugar de Chefe do Departamento Jurídico do Gabinete Jurídico e de Contencioso, unidade orgânica de nível II, a partir de 31 de Outubro de 2010 e prevendo-se que persista para além dos sessenta dias, o Conselho Directivo, no exercício dos poderes que lhe são conferidos pelo [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, que criou o Instituto da Mobilidade e dos Transportes Terrestres, I. P., (IMTT, IP), no desenvolvimento da qual foram aprovados pela Portaria n.º 545/2007, de 30 de Abril os Estatutos que determinam a sua organização interna, e nos termos dos n.os 1 e 2 do artigo 27º,conjugado com o n.º 9 do art. 21º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pela Lei n.º 64 -A/2008, de 31 de Dezembro e pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, articulado com o [Despacho n.º 507/2010](https://diariodarepublica.pt/dr/detalhe/despacho/507-2010-1797459) de 30 de Novembro de 2009, publicado no Diário da República n.º 5,2ª série, de 8 de Janeiro de 2010 e com os artigos 1.º a 8.º do Regulamento que aprova o Regime Retributivo do IMTT,I.P, deliberou, em 20 de Outubro de 2010, nomear o licenciado Carlos Manuel Fernandes Rodrigues, para exercer aquele cargo, em regime de substituição, pelo prazo de 60 dias, salvo se estiver em curso procedimento tendente à nomeação de novo titular.
+Considerada a vacatura do lugar de Chefe do Departamento Jurídico do Gabinete Jurídico e de Contencioso, unidade orgânica de nível II, a partir de 31 de Outubro de 2010 e prevendo-se que persista para além dos sessenta dias, o Conselho Directivo, no exercício dos poderes que lhe são conferidos pelo [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, que criou o Instituto da Mobilidade e dos Transportes Terrestres, I. P., (IMTT, IP), no desenvolvimento da qual foram aprovados pela Portaria n.º 545/2007, de 30 de Abril os Estatutos que determinam a sua organização interna, e nos termos dos n.os 1 e 2 do artigo 27º,conjugado com o n.º 9 do art. 21º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pela Lei n.º 64 -A/2008, de 31 de Dezembro e pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, articulado com o [Despacho n.º 507/2010](https://diariodarepublica.pt/dr/detalhe/despacho/507-2010-1797459) de 30 de Novembro de 2009, publicado no Diário da República n.º 5,2ª série, de 8 de Janeiro de 2010 e com os artigos 1.º a 8.º do Regulamento que aprova o Regime Retributivo do IMTT,I.P, deliberou, em 20 de Outubro de 2010, nomear o licenciado [nome], para exercer aquele cargo, em regime de substituição, pelo prazo de 60 dias, salvo se estiver em curso procedimento tendente à nomeação de novo titular.
 
 A presente nomeação produz efeitos a partir de 1 de Novembro de 2010.
 
-Lisboa, 11 de Novembro de 2010. - O Vogal, Jorge Batista e Silva, Presidente do IMTT, I. P., nos termos do artigo 15.º do C. P. A.
+Lisboa, 11 de Novembro de 2010. - O Vogal, [nome], Presidente do IMTT, I. P., nos termos do artigo 15.º do C. P. A.
 
 Nota Curricular
 
-I - Dados pessoais
-
-Nome: Carlos Manuel Fernandes Rodrigues
-
-Data de nascimento: [data], Torres Novas
-
-II - Habilitações académicas
-
-Licenciatura em Direito, pela Universidade Internacional de Lisboa, concluída em Dezembro de 1991.
-
-Frequência de Pós-Graduação de Actualização sobre "Legística e Ciência da Legislação", pelo Instituto de Ciências Jurídico-Políticas, da Faculdade de Direito de Lisboa.
-
-Curso em Gestão Pública - FORGEP - (Programa de Formação em Gestão Pública para Titulares de Cargos de Direcção Intermédia da Administração Pública), pelo Instituto Nacional de Administração.
-
-III - Experiência Profissional
-
-Ingresso em funções públicas em Agosto de 1983, no cargo de oficial de justiça, na comarca de Lisboa.
-
-Técnico de Reinserção Social, no Instituto de Reinserção Social (Lisboa), entre Novembro de 1994 e Junho de 1995.
-
-Técnico superior do quadro da Direcção-Geral de Transportes Terrestres, desde Julho de 1995 a Outubro de 2007, tendo progredido, mediante concurso, até ao nível de assessor da carreira técnica superior. Desempenhou durante este período funções jurídicas, designadamente, elaboração de pareceres, em especial na área da regulamentação de transportes, acompanhamento de processos judiciais e de contencioso administrativo, feitura de projectos de diplomas legais e regulamentares e transposição de directivas comunitárias.
-
-Em Dezembro de 2003, nomeação no cargo de Chefe da Divisão de Apoio Jurídico, da Direcção de Serviços Jurídicos da Direcção-Geral de Transportes Terrestres e Fluviais, que desempenhou até Outubro de 2007.
-
-Em Novembro de 2007, com a criação do Instituto da Mobilidade e dos Transportes Terrestres, I. P., passou a exercer funções de Chefe do Departamento Jurídico, do Gabinete Jurídico e de Contencioso do IMTT, I. P., em regime de comissão de serviço.
+[…]
 
 203949467

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2432242:por
 title: Deliberação n.º 1290/2010
 short_title: null
-summary: Autorizada a concessão de licença sem remuneração à assistente graduada de pediatria Helena Maria Pereira Faria Jardim
+summary: Autorizada a concessão de licença sem remuneração à assistente graduada de pediatria [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1290/2010
 
-Por deliberação do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., de 16-06-2010, no uso de competência delegada, foi autorizada a concessão de licença sem remuneração à Assistente Graduada de Pediatria Helena Maria Pereira Faria Jardim, do quadro de pessoal do Hospital de São João, E. P. E., com efeitos a 25 de Maio de 2010, para celebração de contrato individual de trabalho com o Centro Hospitalar do Porto, E. P. E., nos termos previstos nos artigos 21.º e 22.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15/01 e de harmonia com o disposto no artigo 18.º do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29/12.
+Por deliberação do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., de 16-06-2010, no uso de competência delegada, foi autorizada a concessão de licença sem remuneração à Assistente [nome], do quadro de pessoal do Hospital de São João, E. P. E., com efeitos a 25 de Maio de 2010, para celebração de contrato individual de trabalho com o Centro Hospitalar do Porto, E. P. E., nos termos previstos nos artigos 21.º e 22.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15/01 e de harmonia com o disposto no artigo 18.º do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29/12.
 
 06 de Julho de 2010. - A Directora do Serviço de Gestão de Recursos Humanos, Maria Fernanda Ferreira de Oliveira Manarte.
 

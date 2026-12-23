@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2108336:por
 title: Declaração de Rectificação n.º 548/2011
 short_title: null
-summary: Declaração de rectificação do licenciado Carlos Alberto Silva Menezes, para rectificar data
+summary: Declaração de rectificação do licenciado [nome], para rectificar data
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 548/2011
 
-Por ter sido publicada com inexactidão no Diário da República, 2.ª série, n.º 168, de 30 de Agosto de 2010, a p. 45432, a dispensa de serviço docente do assistente Carlos Alberto Silva Menezes, rectifica-se que onde se lê «pelo período de seis meses com início em 01.03.2010» deve ler-se «pelo período de seis meses, com início em 1 de Março de 2011».
+Por ter sido publicada com inexactidão no Diário da República, 2.ª série, n.º 168, de 30 de Agosto de 2010, a p. [número], a dispensa de serviço docente do assistente [nome], rectifica-se que onde se lê «pelo período de seis meses com início em 01.03.2010» deve ler-se «pelo período de seis meses, com início em 1 de Março de 2011».
 
 9 de Março de 2011. - O Director de Serviços, Luís Carlos Ferreira Fernandes.
 

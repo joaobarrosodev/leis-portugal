@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Procedimento concursal de seleção internacional para a contratação de um Investigador Auxiliar, por tempo indeterminado
 
-Ana Cristina Moreira Freire, Professora Catedrática e Diretora da Faculdade de Ciências da Universidade do Porto, faço saber que, por meu despacho de 08 de julho de 2024, pelo prazo de 15 dias úteis a contar do dia imediato ao da publicação do presente aviso no Diário da República se abre o procedimento concursal de seleção internacional para contratação de um Investigador Auxiliar, em regime de contrato individual de trabalho, por tempo indeterminado, para o desempenho de atividades de investigação na área científica de Materiais e Tecnologias Quânticas na Faculdade de Ciências da Universidade do Porto (FCUP).
+[nome], Professora Catedrática e Diretora da Faculdade de Ciências da Universidade do Porto, faço saber que, por meu despacho de 08 de julho de 2024, pelo prazo de 15 dias úteis a contar do dia imediato ao da publicação do presente aviso no Diário da República se abre o procedimento concursal de seleção internacional para contratação de um Investigador Auxiliar, em regime de contrato individual de trabalho, por tempo indeterminado, para o desempenho de atividades de investigação na área científica de Materiais e Tecnologias Quânticas na Faculdade de Ciências da Universidade do Porto (FCUP).
 
 O presente recrutamento insere-se no âmbito do apoio institucional da Fundação para a Ciência e Tecnologia (FCT) ao Laboratório de Física para Materiais e Tecnologias Emergentes (LaPMET) [LA/P/0095/2020].
 

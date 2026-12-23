@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ validation:
 
 # Declaração n.º 141/2015
 
-Por despacho de S. Ex.ª a Ministra da Administração Interna, de 29 de maio de 2015, foi aplicada a pena disciplinar de reforma compulsiva, ao abrigo do disposto no artigo 27.º, alínea e), e do artigo 32.º, conjugados com o artigo 41.º, n.º 2, alínea c), todos do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de setembro, ao Guarda n.º 1920179 - José Carlos Pereira Vieira Codesso, do Comando Territorial de Lisboa da Guarda Nacional Republicana.
+Por despacho de S. Ex.ª a Ministra da Administração Interna, de 29 de maio de 2015, foi aplicada a pena disciplinar de reforma compulsiva, ao abrigo do disposto no artigo 27.º, alínea e), e do artigo 32.º, conjugados com o artigo 41.º, n.º 2, alínea c), todos do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de setembro, ao Guarda n.º [número] - [nome], do Comando Territorial de Lisboa da Guarda Nacional Republicana.
 
 (Esta Declaração é feita nos termos do artigo 36.º, n.º 3, do Regulamento de Disciplina da Guarda Nacional Republicana aprovado em anexo à [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620) de 1 de setembro, com as alterações introduzidas pela [Lei n.º 66/2014](https://diariodarepublica.pt/dr/detalhe/lei/66-2014-56376286), de 28 de agosto.)
 
-8 de junho de 2015. - O Diretor de Justiça e Disciplina, José Carlos Alves Gorgulho Santos, Tenente-Coronel.
+8 de junho de 2015. - O Diretor de Justiça e Disciplina, [nome], Tenente-Coronel.
 
 208723509

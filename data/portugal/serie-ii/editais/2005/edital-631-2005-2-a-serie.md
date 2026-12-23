@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,19 +164,19 @@ e) Outras actividades consideradas relevantes.
 
 13 - O júri nomeado para o presente concurso tem a seguinte constituição:
 
-Presidente - Rogério Manuel Ferrinho Ferreira, professor-coordenador da Escola Superior de Saúde de Beja, do Instituto Politécnico de Beja.
+Presidente - [nome], professor-coordenador da Escola Superior de Saúde de Beja, do Instituto Politécnico de Beja.
 
 Vogais efectivos:
 
-Maria das Dores Mesquita Pontes, professora-adjunta da Escola Superior de Saúde de Beja, do Instituto Politécnico de Beja.
+[nome], professora-adjunta da Escola Superior de Saúde de Beja, do Instituto Politécnico de Beja.
 
-Ana Maria Barros Pires, professora-adjunta da Escola Superior de Saúde de Beja, do Instituto Politécnico de Beja.
+[nome], professora-adjunta da Escola Superior de Saúde de Beja, do Instituto Politécnico de Beja.
 
 Vogais suplentes:
 
-Maria Antonieta Carvalho Medeiros, professora-adjunta da Escola Superior de Saúde de Beja, do Instituto Politécnico de Beja.
+[nome], professora-adjunta da Escola Superior de Saúde de Beja, do Instituto Politécnico de Beja.
 
-Maria João Galantinho Lampreia, professora-adjunta da Escola Superior de Saúde de Beja, do Instituto Politécnico de Beja.
+[nome], professora-adjunta da Escola Superior de Saúde de Beja, do Instituto Politécnico de Beja.
 
 13.1 - O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

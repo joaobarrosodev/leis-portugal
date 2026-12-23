@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,6 +162,6 @@ A AACS delibera:
 
 3) Salientar que a presente deliberação tem como pressuposto e condicionante o respeito pelo princípio da não discriminação a que a TV Cabo se encontra vinculada.
 
-Esta deliberação foi aprovada, por maioria, com votos a favor de Armando Torres Paulo, Artur Portela, Sebastião Lima Rego, José Garibaldi, Manuela Matos e José Manuel Mendes, contra de Maria de Lurdes Monteiro e a abstenção de João Amaral.
+Esta deliberação foi aprovada, por maioria, com votos a favor de [nome], [nome], [nome], [nome], [nome], contra de [nome] e a abstenção de [nome].
 
 6 de Abril de 2004. - O Presidente, Armando Torres Paulo.

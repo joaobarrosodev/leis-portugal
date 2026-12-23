@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 # Declaração n.º 71/2005 (2.ª série)
 
-Declaração n.º 71/2005 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 01.13.06.00/OB-05-PD/A, em 8 de Março de 2005, a alteração ao Plano Director Municipal da Maia ratificada pela [Resolução do Conselho de Ministros n.º 47/2005](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/47-2005-584192), publicada no Diário da República, 1.ª série-B, n.º 43, de 2 de Março de 2005.
+Declaração n.º 71/2005 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 01.13.06.00/[número]/A, em 8 de Março de 2005, a alteração ao Plano Director Municipal da Maia ratificada pela [Resolução do Conselho de Ministros n.º 47/2005](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/47-2005-584192), publicada no Diário da República, 1.ª série-B, n.º 43, de 2 de Março de 2005.
 
 9 de Março de 2005. - Pelo Director-Geral, A Subdirectora-Geral, Isabel Moraes Cardoso.

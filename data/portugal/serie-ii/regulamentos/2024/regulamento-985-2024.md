@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1016,7 +1018,7 @@ Lista de verificação das condições mínimas de segurança, salubridade e con
 
 Entre:
 
-Município do Seixal, pessoa coletiva n.º 506 173 968, com sede na Alameda dos Bombeiros Voluntários, 45, 2844-001 Seixal, representado pelo Presidente da Câmara Municipal, Dr. Paulo Alexandre da Conceição Silva, com domicílio escolhido na sede do Município, sito em Alameda dos Bombeiros Voluntários, n.º 45, 2841-001 Seixal, e com poderes para o ato, na qualidade de senhorio e primeiro outorgante;
+Município do Seixal, pessoa coletiva n.º 506 173 968, com sede na Alameda dos Bombeiros Voluntários, 45, 2844-001 Seixal, representado pelo Presidente da Câmara Municipal, Dr. Paulo Alexandre da Conceição Silva, com domicílio escolhido na sede do Município, sito em Alameda [morada], [morada] Seixal, e com poderes para o ato, na qualidade de senhorio e primeiro outorgante;
 
 e
 
@@ -1228,7 +1230,7 @@ O Senhorio
 
 ___
 
-Paulo Alexandre da Conceição Silva
+[nome]
 
 Presidente da Câmara Municipal do Seixal
 

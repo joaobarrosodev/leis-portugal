@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ validation:
 
 # Deliberação n.º 1537/2008
 
-Aníbal Manuel Guerreiro Cordeiro, vice-presidente da Câmara Municipal de Grândola, torna público que o executivo desta Câmara Municipal deliberou por maioria com três abstenções, na sua reunião de 14 de Fevereiro de 2008, aprovar e remeter para aprovação da Assembleia Municipal de Grândola, a proposta de Plano de Pormenor da ADT 3 do Carvalhal.
+[nome], vice-presidente da Câmara Municipal de Grândola, torna público que o executivo desta Câmara Municipal deliberou por maioria com três abstenções, na sua reunião de 14 de Fevereiro de 2008, aprovar e remeter para aprovação da Assembleia Municipal de Grândola, a proposta de Plano de Pormenor da ADT 3 do Carvalhal.
 
 Mais se torna público que a Assembleia Municipal de Grândola, na sua 1.ª sessão extraordinária realizada no dia 12 de Março de 2008, deliberou por unanimidade aprovar a proposta de Plano de Pormenor da ADT 3 do Carvalhal, nos termos do n.º 1 do artigo 79.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019) de 22/99 com a redacção dada pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407) de 10/12 e alterado pelo 316/2007 de 19/09 e declaração de rectificação n.º 104/07 de 6/11.
 

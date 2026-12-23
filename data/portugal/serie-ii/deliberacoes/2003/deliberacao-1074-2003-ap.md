@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1074/2003 - AP. - Por deliberação do conselho de administração de 1 de Abril de 2003 e ratificação de 4 de Junho de 2003 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, no uso de subdelegação de competências:
 
-Ana Paula Fernandes Cartaxo Teixeira, Ana Rita Nunes Barão Claro Maia, Cândida Maria Fonseca Bernardo, Célia Cristina Pereira Siquenique, Claudete Maria Oliveira Monteiro, Cremilde Gamito Calado Pires, Francisco Malheiro Vaz Casal, Lígia Maria Teotónio Cardoso Oliveira Marques, Luzia Guadalupe Amarelinho Cuiça, Maria Conceição Pereira Matias Mendes, Maria de Fátima Patrício Sebastião, Maria de Fátima Rodrigues Barros Santenico, Nuno Miguel Sabino Branco, Pedro Edgar Lopes Pinheiro, Rodrigo Araújo Silvino, Susana Maria Antunes Lameirinhas e Susana Tomé Antão - celebrado contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, eventualmente renovável por um único igual período, com início em 1 de Abril de 2003, para exercerem as funções correspondentes à categoria de auxiliar de acção médica, da carreira de pessoal dos serviços gerais. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - celebrado contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, eventualmente renovável por um único igual período, com início em 1 de Abril de 2003, para exercerem as funções correspondentes à categoria de auxiliar de acção médica, da carreira de pessoal dos serviços gerais. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 22 de Julho de 2003. - A Administradora, Teresa Ribeiro.

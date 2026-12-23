@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1047/2004
 
-Deliberação n.º 1047/2004. - A firma RATIOPHARM - Comércio e Indústria de Produtos Farmacêuticos, Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos Indometacina Ratiopharm 1% Gele, gel, 10 mg/g, concedida em 16 de Setembro de 1998, consubstanciada na autorização com o registo n.º 2785889, e Cotrimoxazol Ratiopharm 960 mg/10 ml Xarope, xarope, 400 mg/5 ml+80 mg/5 ml, concedida em 23 de Outubro de 1997, consubstanciada na autorização com os registos n.os 4502480, 2686483 e 4502589, requereu ao INFARMED a revogação da mesma.
+Deliberação n.º 1047/2004. - A firma RATIOPHARM - Comércio e Indústria de Produtos Farmacêuticos, Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos [nome] 1% Gele, gel, 10 mg/g, concedida em 16 de Setembro de 1998, consubstanciada na autorização com o registo n.º [número], e [nome] 960 mg/10 ml Xarope, xarope, 400 mg/5 ml+80 mg/5 ml, concedida em 23 de Outubro de 1997, consubstanciada na autorização com os registos n.os 4502480, 2686483 e 4502589, requereu ao INFARMED a revogação da mesma.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM dos medicamentos supramencionados e anular os respectivos registos no INFARMED.
 

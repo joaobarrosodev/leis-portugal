@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1237/2001
 
-Deliberação n.º 1237/2001. - Os capitães-de-mar-e-guerra da classe de engenheiros de material naval Carlos José de Almeida Rodrigues Rodolfo, graduado em comodoro (adido ao quadro), e Luís Fernando Pereira da Silva Nunes (no quadro) são promovidos ao posto de contra-almirante, conforme deliberação definitiva do Conselho de Chefes de Estado-Maior em sua reunião de 31 de Maio de 2001, confirmada pelo Conselho Superior de Defesa Nacional em 17 de Julho de 2001, de harmonia com os n.os 2 e 3 do artigo 28.º da [Lei n.º 29/82](https://diariodarepublica.pt/dr/detalhe/lei/29-1982-379327), de 11 de Dezembro, alterada pela [Lei n.º 18/95](https://diariodarepublica.pt/dr/detalhe/lei/18-1995-461220), de 13 de Julho, contando a sua antiguidade desde 31 de Maio de 2001, nos termos do n.º 4 do artigo 215.º do Estatuto dos Militares das Forças Armadas, data a partir da qual lhes são devidos os respectivos vencimentos, nos termos do n.º 2 do artigo 68.º do referido Estatuto, ficando colocados no 1.º escalão do novo posto, ocupando a vacatura criada pela fixação dos quadros especiais aprovados pelo despacho n.º 9/01, de 31 de Janeiro, do almirante Chefe do Estado-Maior da Armada, deixando de estar graduado em comodoro o capitão-de-mar-e-guerra Carlos José de Almeida Rodrigues Rodolfo.
+Deliberação n.º 1237/2001. - Os capitães-de-mar-e-guerra da classe de engenheiros de material naval [nome], graduado em comodoro (adido ao quadro), e [nome] (no quadro) são promovidos ao posto de contra-almirante, conforme deliberação definitiva do Conselho de Chefes de Estado-Maior em sua reunião de 31 de Maio de 2001, confirmada pelo Conselho Superior de Defesa Nacional em 17 de Julho de 2001, de harmonia com os n.os 2 e 3 do artigo 28.º da [Lei n.º 29/82](https://diariodarepublica.pt/dr/detalhe/lei/29-1982-379327), de 11 de Dezembro, alterada pela [Lei n.º 18/95](https://diariodarepublica.pt/dr/detalhe/lei/18-1995-461220), de 13 de Julho, contando a sua antiguidade desde 31 de Maio de 2001, nos termos do n.º 4 do artigo 215.º do Estatuto dos Militares das Forças Armadas, data a partir da qual lhes são devidos os respectivos vencimentos, nos termos do n.º 2 do artigo 68.º do referido Estatuto, ficando colocados no 1.º escalão do novo posto, ocupando a vacatura criada pela fixação dos quadros especiais aprovados pelo despacho n.º 9/01, de 31 de Janeiro, do almirante Chefe do Estado-Maior da Armada, deixando de estar graduado em comodoro o capitão-de-mar-e-guerra [nome].
 
 Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe.
 

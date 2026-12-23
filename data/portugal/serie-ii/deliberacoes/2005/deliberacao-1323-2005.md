@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1323/2005. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 22 de Setembro de 2005:
 
-Alexandra Sofia Simplício Costa Torres, Ana Paula Mendes Silva Couto e Isaura Maria Andrade Gomes dos Santos Faria, assistentes administrativas principais do quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, serviços de âmbito regional - nomeadas, precedendo concurso interno de acesso limitado, assistentes administrativas especialistas do referido quadro, considerando-se exoneradas do anterior lugar com efeitos à data da aceitação do lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], assistentes administrativas principais do quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, serviços de âmbito regional - nomeadas, precedendo concurso interno de acesso limitado, assistentes administrativas especialistas do referido quadro, considerando-se exoneradas do anterior lugar com efeitos à data da aceitação do lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 3 de Outubro de 2005. - A Vogal do Conselho de Administração, Ana Maria dos Santos Pereira Nunes.

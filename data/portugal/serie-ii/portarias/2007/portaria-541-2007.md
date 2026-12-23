@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de oficiais PILAV:
 
 Coronel:
 
-TCOR PILAV ADCN 033948-C, Raimundo Manuel Lourenço Ferreira - MILREP.
+TCOR PILAV ADCN [número], [nome] - MILREP.
 
-TCOR PILAV ADCN 043525-C, Henrique Ferreira Lopes - SHAPE-M.
+TCOR PILAV ADCN [número], [nome] - SHAPE-M.
 
-TCOR PILAV Q 049837-J, Luís Pedro Durães - BA 6.
+TCOR PILAV Q [número], [nome] - BA 6.
 
-Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o terceiro oficial, preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR PILAV 035195-E Luís Manuel Coelho Henriques Antunes, verificada em 21 de Maio de 2007.
+Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o terceiro oficial, preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR PILAV [número] [nome], verificada em 21 de Maio de 2007.
 
 Contam a antiguidade e os efeitos administrativos desde 21 de Maio de 2007.
 

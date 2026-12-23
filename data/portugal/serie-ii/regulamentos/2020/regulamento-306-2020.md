@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:130829721:por
 title: Regulamento n.º 306/2020
 short_title: null
-summary: Alteração do anexo v do Regulamento de Acesso, Visita Pública e Cedência Temporária de Espaços do Palácio dos Marqueses
-  de Pombal
+summary: Alteração do anexo v do Regulamento de Acesso, Visita Pública e Cedência Temporária de Espaços do [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,13 +96,13 @@ validation:
 
 # Regulamento n.º 306/2020
 
-Isaltino Afonso Morais, licenciado em Direito, presidente da Câmara Municipal de Oeiras:
+[nome], licenciado em Direito, presidente da Câmara Municipal de Oeiras:
 
-Faz público que a Assembleia Municipal de Oeiras aprovou na sessão ordinária n.º 01, realizada em 18 de fevereiro de 2020, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º da Lei n.º 75/13, de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 22 de janeiro de 2020, a Alteração do Anexo V do Regulamento de Acesso, Visita Pública e Cedência Temporária de Espaços do Palácio dos Marqueses de Pombal e que seguidamente se transcreve:
+Faz público que a Assembleia Municipal de Oeiras aprovou na sessão ordinária n.º 01, realizada em 18 de fevereiro de 2020, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º da Lei n.º 75/13, de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 22 de janeiro de 2020, a Alteração do Anexo V do Regulamento de Acesso, Visita Pública e Cedência Temporária de Espaços do [nome] e que seguidamente se transcreve:
 
-Alteração do Anexo V do Regulamento de Acesso, Visita Pública e Cedência Temporária de Espaços do Palácio dos Marqueses de Pombal
+Alteração do Anexo V do Regulamento de Acesso, Visita Pública e Cedência Temporária de Espaços do [nome]
 
-Ao abrigo do disposto no artigo 241.º da Constituição da República Portuguesa, alínea g) do n.º 1 do artigo 25.º do Regime Jurídico das Autarquias Locais, aprovado em anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e nos artigos 98.º e seguintes do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, a Assembleia Municipal aprovou em 18 de fevereiro de 2020, sob proposta da Câmara Municipal, a presente alteração ao Regulamento de Acesso, Visita Pública e Cedência Temporária de Espaços do Palácio dos Marqueses de Pombal, n.º 750/2016, publicado na 2.ª série do Diário da República n.º 143, de 27 de julho, que ora se publica.
+Ao abrigo do disposto no artigo 241.º da Constituição da República Portuguesa, alínea g) do n.º 1 do artigo 25.º do Regime Jurídico das Autarquias Locais, aprovado em anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e nos artigos 98.º e seguintes do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, a Assembleia Municipal aprovou em 18 de fevereiro de 2020, sob proposta da Câmara Municipal, a presente alteração ao Regulamento de Acesso, Visita Pública e Cedência Temporária de Espaços do [nome], n.º 750/2016, publicado na 2.ª série do Diário da República n.º 143, de 27 de julho, que ora se publica.
 
 ###### Artigo 1.º — Alteração ao Anexo V
 

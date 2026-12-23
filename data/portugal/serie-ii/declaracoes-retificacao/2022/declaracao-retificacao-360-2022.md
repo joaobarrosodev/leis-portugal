@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ Tendo havido um erro material no [Aviso n.º 3906/2022](https://diariodarepublic
 
 Onde se lê:
 
-«Patrícia de Neves Porto, Ana Filipa Gonçalves da Silva, Mafalda Sofia Coelho Simplício, Joana Margarida Norte da Silva, Maria Sofia Sousa Gonçalves de Almeida Lince Rosa e Ana Sofia Dias da Mota Duarte, com a remuneração mensal ilíquida de (euro)1205,08 correspondente à 2.ª posição e nível remuneratório 15, da tabela remuneratória única dos trabalhadores que exercem funções públicas.»
+«[nome], [nome], [nome], [nome], [nome], com a remuneração mensal ilíquida de (euro)1205,08 correspondente à 2.ª posição e nível remuneratório 15, da tabela remuneratória única dos trabalhadores que exercem funções públicas.»
 
 deve ler-se:
 
-«Patrícia de Neves Porto, Ana Filipa Vieira Alves, Joana Margarida Norte da Silva, Maria Sofia Sousa Gonçalves de Almeida Lince Rosa e Ana Sofia Dias da Mota Duarte, com a remuneração mensal ilíquida de (euro)1205,08 correspondente à 2.ª posição e nível remuneratório 15, da tabela remuneratória única dos trabalhadores que exercem funções públicas, e Mafalda Sofia Coelho Simplício, com a remuneração mensal ilíquida de (euro)1411,67 correspondente à 3.ª posição e nível remuneratório 19, da tabela remuneratória única dos trabalhadores que exercem funções públicas.»
+«[nome], [nome], [nome], [nome], com a remuneração mensal ilíquida de (euro)1205,08 correspondente à 2.ª posição e nível remuneratório 15, da tabela remuneratória única dos trabalhadores que exercem funções públicas, e [nome], com a remuneração mensal ilíquida de (euro)1411,67 correspondente à 3.ª posição e nível remuneratório 19, da tabela remuneratória única dos trabalhadores que exercem funções públicas.»
 
 Competência subdelegada - Despacho n.º 3/DMRH/2022, de 3 de janeiro, publicado no Boletim Municipal n.º 1455, de 6 de janeiro de 2022.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:870572582:por
 title: Deliberação n.º 856/2024
 short_title: null
-summary: Autoriza a licenciada Célia Maria Gomes Roque a exercer as funções de diretora do Centro de Emprego do Oeste Norte.
+summary: Autoriza a licenciada [nome] a exercer as funções de diretora do Centro de Emprego do Oeste Norte.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Considerando:
 
 4 - Que os centros são dirigidos por diretores de centro, cargos de direção intermédia de 1.º grau, de acordo com o previsto no n.º 1 do artigo 14.º da lei orgânica do IEFP, I. P., e no n.º 4 do artigo 5.º dos Estatutos do IEFP, I. P.
 
-Assim, tendo em conta o disposto no n.º 1 do artigo 14.º da lei orgânica do IEFP, I. P., e no n.º 4 do artigo 5.º dos Estatutos do IEFP, I. P., e no n.º 3 e 4 do artigo 24.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com a redação atual, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), o Conselho Diretivo, delibera autorizar, a licenciada, Célia Maria Gomes Roque, a exercer as funções de Diretora de Centro do Centro de Emprego do Oeste Norte, cargo de direção intermédia de 1.º grau, em regime de gestão corrente e pelo prazo máximo de 90 dias, com efeitos a 15 de abril de 2024.
+Assim, tendo em conta o disposto no n.º 1 do artigo 14.º da lei orgânica do IEFP, I. P., e no n.º 4 do artigo 5.º dos Estatutos do IEFP, I. P., e no n.º 3 e 4 do artigo 24.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com a redação atual, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), o Conselho Diretivo, delibera autorizar, a licenciada, [nome], a exercer as funções de Diretora de Centro do Centro de Emprego do Oeste Norte, cargo de direção intermédia de 1.º grau, em regime de gestão corrente e pelo prazo máximo de 90 dias, com efeitos a 15 de abril de 2024.
 
 2024-05-29. - A Diretora de Serviços de Pessoal, Marina Alexandra de Almeida Rana.
 

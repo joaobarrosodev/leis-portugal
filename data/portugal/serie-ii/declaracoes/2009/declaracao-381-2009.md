@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2753172:por
 title: Declaração n.º 381/2009
 short_title: null
-summary: Dispensa de serviço, do soldado n.º 1886184, José da Conceição Camilo, do Comando Territorial de Faro
+summary: Dispensa de serviço, do soldado n.º [número], [nome], do Comando Territorial de Faro
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Declaração n.º 381/2009
 
-Por despacho de Sua Excelência o Secretario de Estado da Administração Interna, de 14 de Setembro de 2009, foi aplicada a medida estatutária de Dispensa de Serviço, nos termos da alínea a) do n.º 1, e do n.º 3, do artigo 75.º do EMGNR, ao Soldado n.º 1886184 - José da Conceição Camilo, do Comando Territorial de Faro da Guarda Nacional Republicana, por o perfil comportamental do referido militar ter deixado claramente de corresponder aos requisitos exigidos a um militar da GNR, previstos no n.º 2, do artigo 2.º do EMGNR.
+Por despacho de Sua Excelência o Secretario de Estado da Administração Interna, de 14 de Setembro de 2009, foi aplicada a medida estatutária de Dispensa de Serviço, nos termos da alínea a) do n.º 1, e do n.º 3, do artigo 75.º do EMGNR, ao Soldado n.º [número] - [nome], do Comando Territorial de Faro da Guarda Nacional Republicana, por o perfil comportamental do referido militar ter deixado claramente de corresponder aos requisitos exigidos a um militar da GNR, previstos no n.º 2, do artigo 2.º do EMGNR.
 
 (Esta Declaração é feita nos termos do art.º 131 do CPA).
 
-25 de Setembro de 2009. - O Director de Justiça e Disciplina, Libertário Poeiras Fróis, TEN COR INF.
+25 de Setembro de 2009. - O Director de Justiça e Disciplina, [nome], TEN COR INF.
 
 202474675

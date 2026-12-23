@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 2188/2004 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 29 de Abril de 2004:
 
-Raul Alfredo Almeida César de Sá, assistente graduado de pneumologia - cessa as funções de adjunto do director clínico, com efeitos a 29 de Abril de 2004.
+[nome], assistente graduado de pneumologia - cessa as funções de adjunto do director clínico, com efeitos a 29 de Abril de 2004.
 
-Raul Alfredo Almeida César de Sá, assistente graduado de pneumologia - nomeado director do serviço de pneumologia, com efeitos a 29 de Abril de 2004.
+[nome], assistente graduado de pneumologia - nomeado director do serviço de pneumologia, com efeitos a 29 de Abril de 2004.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

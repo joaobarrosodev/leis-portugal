@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,401 +96,401 @@ Deliberação n.º 2248/2004 - AP. - Por deliberação de 1 de Outubro de 2004 d
 
 Pessoal dirigente:
 
-Ana Paula Garcia Borges (ver nota a), administradora de 2.ª classe.
+[nome] (ver nota a), administradora de 2.ª classe.
 
-Ana Maria Malvar Trindade Barardo Ribeiro, administradora de 3.ª classe.
+[nome], administradora de 3.ª classe.
 
 Pessoal técnico superior, médico hospitalar:
 
 Anestesiologia:
 
-Maria Ivone Andrade Nabais, assistente.
+[nome], assistente.
 
 Cirurgia geral:
 
-José Augusto Rodrigues Martins, assistente graduado.
+[nome], assistente graduado.
 
-Maria da Conceição Alvarez Santinho, assistente graduada.
+[nome], assistente graduada.
 
-Nuno Manuel Cunha Gomes de Oliveira, assistente graduado.
+[nome], assistente graduado.
 
-José Luís Gomes Costa Mendonça, assistente.
+[nome], assistente.
 
 Fisiatria, medicina física e de reabilitação:
 
-Ana Luísa Andrade Borges, assistente.
+[nome], assistente.
 
 Medicina interna:
 
-Mário de Figueiredo Manso Ribeiro, chefe de serviço.
+[nome], chefe de serviço.
 
-Francisco Manuel Lança de Brito Palma, assistente graduado.
+[nome], assistente graduado.
 
-Maria Luísa Costa Pereira Gonçalves, assistente graduada.
+[nome], assistente graduada.
 
-Maria Margarida Damas de Cavalho (ver nota c), assistente.
+[nome] (ver nota c), assistente.
 
 Patologia clínica:
 
-Maria de Fátima Mendonça Ferreira, chefe de serviço.
+[nome], chefe de serviço.
 
 Pediatria:
 
-Fernando Manuel Casinhas Henriques Simões, chefe de serviço.
+[nome], chefe de serviço.
 
 Radiologia:
 
-Francisco Eduardo Ferreira Ramalho, assistente.
+[nome], assistente.
 
 Urologia:
 
-Francisco José Lança Gonçalves Calca, assistente graduado.
+[nome], assistente graduado.
 
 Técnico superior de saúde:
 
 Laboratório:
 
-Ana Maria de Oliveira Correia Rodrigues, assessora.
+[nome], assessora.
 
 Farmácia:
 
-José Manuel Durão Claro, assistente principal.
+[nome], assistente principal.
 
 Técnicos superiores:
 
 Serviço social:
 
-Isabel Maria, assessora.
+[nome], assessora.
 
 Enfermagem:
 
-Carla Maria Macieira Antunes Dias, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Isabel Pina Martins Gomes Oliveira, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Maria Helena Mira Trigueiros Sampaio Foreid, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Domingas Perpétua Carrasco Cardadeiro, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Helena Cabecinha Guerreiro Lucas, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Susana Maria Garlitos Sanches, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Amaro Silva Pinto, enfermeiro graduado.
+[nome], enfermeiro graduado.
 
-Ana Cristina Duarte Pereira, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Ana Cristina Vieira Guerreiro, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Ana Teresa Lourenço Raposo, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Anabela Luz Francisco, enfermeira graduada.
+[nome], enfermeira graduada.
 
-António Manuel Fernandes César, enfermeiro graduado.
+[nome], enfermeiro graduado.
 
-Célia Maria Lopes Glaziou Silva, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Célia Maria Arsénio Pereira Gonçalves Nicolau, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Custódia Maria Sobral Silva Mancinhos Malveiro Matias, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Delmita Cristina Fernandes Carvalho Polícia Soares Lino, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Dulcínia da Silva Bento Correia, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Emília Maria Correia Espada Ludovino, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Ercília Glória Sota Gonçalves, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Felicidade Sofia Amado Matos Mendes, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Gisele Maria Borralho Silva Martins, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Isaura Maria Gonçalves Albino Marques de Matos, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Isaurinda José Guerreiro Mestre da Silva Salema, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Leonor Alexandra Assis Costa Santiago, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Liliana Cláudia Pina Mendes Guerra, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria da Graça Mira Candeias Carvalhinho Ventura, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Helena Marques da Silva Pereira Neves, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria João Pacheco Batista, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria João da Silva Lopes Sabido, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria José Venturinha Freire, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Manuela Seita Carrasco, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Margarida Santos Pereira Freitas Costa Farto da Silva, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Rosalina Aragão, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Teresinha Correia da Silva, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maribel Susana Pereira Menano Sobral, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Nuno Alexandre Colaço do Cabo, enfermeiro graduado.
+[nome], enfermeiro graduado.
 
-Sandra Isabel Moura Espada, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Solange Marisa Brites Pereira Martins Santos Frieza, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Sónia Maria Sobral Pereira, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Teresa Cristina Beja Simões Salgado Piedade, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Tamara Verbeeck Francisco, enfermeira.
+[nome], enfermeira.
 
-Maria Aires Dias, enfermeira de 3.ª classe.
+[nome], enfermeira de 3.ª classe.
 
-Maria Assunção Sousa Silva Chaveiro, enfermeiro de 3.ª classe.
+[nome], enfermeiro de 3.ª classe.
 
 Pessoal técnico:
 
 Análises clínicas e saúde pública:
 
-Ana Paula Jesus Pacheco Oliveira Paiva Ferreira, técnica especialista.
+[nome], técnica especialista.
 
-Ana Maria Mendes Pereira, técnica principal.
+[nome], técnica principal.
 
-Maria Ângela Simões Silva Carrola, técnica principal.
+[nome], técnica principal.
 
-Joaquina Maria Ribeiro Martins Correia, técnica de 1.ª classe.
+[nome], técnica de 1.ª classe.
 
-Vitória Maria Carneiro, técnica de 1.ª classe.
+[nome], técnica de 1.ª classe.
 
 Cardiopneumologia:
 
-Alexandra Maria Martins Vasco, técnica de 1.ª classe.
+[nome], técnica de 1.ª classe.
 
 Dietética:
 
-Dora Natália Baixinho Carvalho Faria, técnica de 2.ª classe.
+[nome], técnica de 2.ª classe.
 
 Farmácia:
 
-Maria Angelina Prazeres Mouta Carvalho, técnica especialista.
+[nome], técnica especialista.
 
-Paula Alexandra Taveira Domingues Vaz Fernandes, técnica de 2.ª classe.
+[nome], técnica de 2.ª classe.
 
 Fisioterapia:
 
-Isabel Cristina Coelho Lopes, técnica de 2.ª classe.
+[nome], técnica de 2.ª classe.
 
 Radiologia:
 
-Ana Cristina Santos Pinheiro, técnica especialista.
+[nome], técnica especialista.
 
-Maria da Conceição Santos Cortinhas Brissos, técnica especialista.
+[nome], técnica especialista.
 
-Maria Virgínia de Matos Salema, técnica principal.
+[nome], técnica principal.
 
-Lucrécia Maria Silva Lourenço, técnica de 1.ª classe.
+[nome], técnica de 1.ª classe.
 
-João Fernando de Castro Costa, técnica de 2.ª classe.
+[nome], técnica de 2.ª classe.
 
 Administrativo:
 
 Coordenação e chefia:
 
-Maria Fevrónia Gameiro da Silva Gonçalves de Assunção, chefe de repartição.
+[nome], chefe de repartição.
 
-Maria Emília Batista Silva Ferreira, chefe de secção.
+[nome], chefe de secção.
 
-Maria José dos Santos Cavalinhos Pinela do Rosário, chefe de secção.
+[nome], chefe de secção.
 
-António dos Santos Rodrigues Pereira, assistente administrativo especialista.
+[nome], assistente administrativo especialista.
 
-Assunção Maria Abel Silva Marques, assistente administrativa especialista.
+[nome], assistente administrativa especialista.
 
-Ivone Pereira José Chaves Vilhena, assistente administrativa especialista.
+[nome], assistente administrativa especialista.
 
-José Manuel Gamito de Sousa, assistente administrativo especialista.
+[nome], assistente administrativo especialista.
 
-Maria Adélia Gonçalves da Silva, assistente administrativa especialista.
+[nome], assistente administrativa especialista.
 
-Maria Antónia Tomé Daniel Santos, assistente administrativa especialista.
+[nome], assistente administrativa especialista.
 
-Maria Cecília Martins Marreiros Paquito, assistente administrativa especialista.
+[nome], assistente administrativa especialista.
 
-Maria Graça Rodrigues Santos Cavalinhos Estevam, assistente administrativa especialista.
+[nome], assistente administrativa especialista.
 
-Maria Manuela Abel, assistente administrativa especialista.
+[nome], assistente administrativa especialista.
 
-Rosa Maria Marreiros Baião Costa, assistente administrativa especialista.
+[nome], assistente administrativa especialista.
 
-Ana Cristina Santos Sobral, assistente administrativa principal.
+[nome], assistente administrativa principal.
 
-Ana Maria Almeida Sousa (ver nota b), assistente administrativa principal.
+[nome] (ver nota b), assistente administrativa principal.
 
-Carlos Manuel Ludovino Simões Costa, assistente administrativo principal.
+[nome], assistente administrativo principal.
 
-Ermelinda Piedade Batista Costa Dinis, assistente administrativa principal.
+[nome], assistente administrativa principal.
 
-Ivone Rosa Soares Viegas Rodrigues Pereira, assistente administrativa principal.
+[nome], assistente administrativa principal.
 
-Manuel Francisco Santos Limão Alface, assistente administrativo principal.
+[nome], assistente administrativo principal.
 
-Maria Dulce Félix Cândido Lopes, assistente administrativa principal.
+[nome], assistente administrativa principal.
 
-Maria Madalena Jesus Pereira Trinchante, assistente administrativa principal.
+[nome], assistente administrativa principal.
 
-Paula Renato Palmeiro Rodrigues, assistente administrativa principal.
+[nome], assistente administrativa principal.
 
-Rosa Maria Jesus Henriques, assistente administrativa principal.
+[nome], assistente administrativa principal.
 
-Rui Miguel Costa Ventura, assistente administrativo principal.
+[nome], assistente administrativo principal.
 
-Isabel Maria Pires do Carmo Feliciano, assistente administrativa.
+[nome], assistente administrativa.
 
-Maria José Matias Pereira Martins, assistente administrativa.
+[nome], assistente administrativa.
 
-Maria Regina dos Santos Parreira Henriques, assistente administrativa.
+[nome], assistente administrativa.
 
 Operário altamente qualificado:
 
 Serralheiro-mecânico:
 
-Mário Santos Freire, operário.
+[nome], operário.
 
 Operário qualificado:
 
 Pedreiro:
 
-Arménio Matis Candeias Pereira, operário.
+[nome], operário.
 
 Costureira:
 
-Ana Paula Calado Guerreiro Pereira Dâmaso, operário principal.
+[nome], operário principal.
 
 Auxiliar:
 
-Carlos José Martins Guerreiro, motorista de ligeiros.
+[nome], motorista de ligeiros.
 
-Isabel Maria Elias Dâmaso Inês Serrão, telefonista.
+[nome], telefonista.
 
-Maria Fernanda Andrino Pedro Sales Valentim, telefonista.
+[nome], telefonista.
 
 Coordenação e chefia dos serviços gerais:
 
-Maria Manuela Cordeiro Filipe de Almeida, chefe dos serviços gerais.
+[nome], chefe dos serviços gerais.
 
-Odalinda Rosa Palma Silva Maldonado Cordeiro, encarregada de sector.
+[nome], encarregada de sector.
 
 Acção médica:
 
-Ana Paula Marques da Cruz Nunes, auxiliar de acção médica principal.
+[nome], auxiliar de acção médica principal.
 
-Custódia da Conceição Braz Neves, auxiliar de acção médica principal.
+[nome], auxiliar de acção médica principal.
 
-Elisabete da Conceição Rosa Lourenço, auxiliar de acção médica principal.
+[nome], auxiliar de acção médica principal.
 
-Ermelinda Maria Silva Baião, auxiliar de acção médica principal.
+[nome], auxiliar de acção médica principal.
 
-Esmeralda Palminha Ferreira, auxiliar de acção médica principal.
+[nome], auxiliar de acção médica principal.
 
-Etelvina Conceição Sobral Cavalinhos, auxiliar de acção médica principal.
+[nome], auxiliar de acção médica principal.
 
-Fernanda Maria Rodrigues Sobral Gamito Cavalinhos, auxiliar de acção médica principal.
+[nome], auxiliar de acção médica principal.
 
-Henrique do Nascimento Pereira, auxiliar de acção médica principal.
+[nome], auxiliar de acção médica principal.
 
-Irene Maria Simões Pinela Coelho, auxiliar de acção médica principal.
+[nome], auxiliar de acção médica principal.
 
-Isalina José Pereira Rodrigues Aragão, auxiliar de acção médica principal.
+[nome], auxiliar de acção médica principal.
 
-Leolinda Maria Gonçalves da Silva, auxiliar de acção médica principal.
+[nome], auxiliar de acção médica principal.
 
-Maria Alexandrina Neves Pereira Gonçalves, auxiliar de acção médica principal.
+[nome], auxiliar de acção médica principal.
 
-Maria da Conceição de Campos Samoqueira Calado, auxiliar de acção médica principal.
+[nome], auxiliar de acção médica principal.
 
-Maria Fátima Guerreiro Silva Rodrigues, auxiliar de acção médica principal.
+[nome], auxiliar de acção médica principal.
 
-Maria de Fátima da Luz Silva, auxiliar de acção médica principal.
+[nome], auxiliar de acção médica principal.
 
-Maria Martins Nunes Catarino, auxiliar de acção médica principal.
+[nome], auxiliar de acção médica principal.
 
-Mariana Carolina Silva Félix Luz, auxiliar de acção médica principal.
+[nome], auxiliar de acção médica principal.
 
-Natalina Candeias Diogo Sobral, auxiliar de acção médica principal.
+[nome], auxiliar de acção médica principal.
 
-Patrocínia Maria Guerreiro dos Santos Salema, auxiliar de acção médica principal.
+[nome], auxiliar de acção médica principal.
 
-Renato José Sousa Pereira, auxiliar de acção médica principal.
+[nome], auxiliar de acção médica principal.
 
-Alberto Miguel Santos Silva, auxiliar de acção médica.
+[nome], auxiliar de acção médica.
 
-Anabela Oliveira Vielhena, auxiliar de acção médica.
+[nome], auxiliar de acção médica.
 
-Andreia Filipa Sousa Santinhos Soares, auxiliar de acção médica.
+[nome], auxiliar de acção médica.
 
-Célia Margarida da Silva Duarte, auxiliar de acção médica.
+[nome], auxiliar de acção médica.
 
-Filomena dos Ramos Nunes Cândido, auxiliar de acção médica.
+[nome], auxiliar de acção médica.
 
-Irena Conceição Machado Gonçalves Simões Costa, auxiliar de acção médica.
+[nome], auxiliar de acção médica.
 
-Lina Isabel Candeias Mestre Pereira, auxiliar de acção médica.
+[nome], auxiliar de acção médica.
 
-Sílvia Nazaré Filipe Almeida, auxiliar de acção médica.
+[nome], auxiliar de acção médica.
 
-Teresa Margarida Costa Pires do Carmo, auxiliar de acção médica.
+[nome], auxiliar de acção médica.
 
 Alimentação:
 
-Mariana Neves Aleixo Nunes, cozinheira.
+[nome], cozinheira.
 
-Andreia Filipa Pereira Gracinhas, auxiliar de alimentação.
+[nome], auxiliar de alimentação.
 
-Fernanda Margarida Pereira Vidal Barradas, auxiliar de alimentação.
+[nome], auxiliar de alimentação.
 
-Laurinda Maria dos Santos, auxiliar de alimentação.
+[nome], auxiliar de alimentação.
 
-Maria João da Conceição Correia Manso Ribeiro Alves Valente, auxiliar de alimentação.
+[nome], auxiliar de alimentação.
 
-Maria João Gonçalves Pereira, auxiliar de alimentação.
+[nome], auxiliar de alimentação.
 
-Nuna Alexandra Alves Melo Conceição, auxiliar de alimentação.
+[nome], auxiliar de alimentação.
 
-Rui Miguel dos Prazeres Loução, auxiliar de alimentação.
+[nome], auxiliar de alimentação.
 
-Sónia Filipe Gonçalves Cordeiro, auxiliar de alimentação.
+[nome], auxiliar de alimentação.
 
-Susana Cristina Palma Dimas, auxiliar de alimentação.
+[nome], auxiliar de alimentação.
 
 Tratamento de roupa:
 
-Ana Paula Varela de Matos, operadora de lavandaria.
+[nome], operadora de lavandaria.
 
-Clara Jesus Raposo Nogueira César, operadora de lavandaria.
+[nome], operadora de lavandaria.
 
-Maria Leonor Reis Raposo Constantino, operadora de lavandaria.
+[nome], operadora de lavandaria.
 
-Maria Teresa Santos Silva, operadora de lavandaria.
+[nome], operadora de lavandaria.
 
 Aprovisionamento e vigilância:
 
-Carlos Alberto Parreira Sobral, auxiliar de apoio e vigilância.
+[nome], auxiliar de apoio e vigilância.
 
-Luís Miguel de Brito Soares Costa Oliveira, auxiliar de apoio e vigilância.
+[nome], auxiliar de apoio e vigilância.
 
-Maria da Nazaré da Cruz Pereira de Matos Dias, auxiliar de apoio e vigilância.
+[nome], auxiliar de apoio e vigilância.
 
-Mário Matias Balbino Fragoso, auxiliar de apoio e vigilância.
+[nome], auxiliar de apoio e vigilância.
 
-Nélson Moio Ferreira, auxiliar de apoio e vigilância.
+[nome], auxiliar de apoio e vigilância.
 
-Ricardo Jorge Conceição Victor, auxiliar de apoio e vigilância.
+[nome], auxiliar de apoio e vigilância.
 
 Religioso:
 
-Carlos César Gonçalves Mendes, capelão.
+[nome], capelão.
 
 (nota a) Destacada no Hospital de D. Estefânia.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Após homologação por deliberação de 24 de outubro de 2024 do Conselho de Ad
 
 Candidato aprovado:
 
-Carlos Adrian Aldeia de Jesus: 18,88 valores.
+[nome]: 18,88 valores.
 
 Após a publicação da presente deliberação no Diário da República, a mencionada lista é afixada no placard do Serviço de Gestão de Recursos Humanos e disponibilizada na página eletrónica desta entidade empregadora, bem como enviada para o e-mail dos candidatos.
 

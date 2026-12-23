@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ O Santuário de Nossa Senhora de Aires encontra-se classificado como monumento n
 
 O Santuário de Nossa Senhora de Aires é um dos mais interessantes e destacados conjuntos barrocos alentejanos, constituindo um importante ponto de peregrinação na região.
 
-O presente diploma define uma zona especial de proteção (ZEP) que tem em consideração a implantação dos imóveis e a sua relação com o local, bem como a sua proximidade e fortes ligações históricas e simbólicas com a pequena Ermida do Senhor Jesus do Cruzeiro, situada a pouca distância.
+O presente diploma define uma zona especial de proteção (ZEP) que tem em consideração a implantação dos imóveis e a sua relação com o local, bem como a sua proximidade e fortes ligações históricas e simbólicas com a pequena Ermida do Senhor [nome], situada a pouca distância.
 
 A sua fixação visa salvaguardar o santuário na sua envolvente natural, respeitando o entendimento e a continuidade territorial entre o mesmo, o território e a ermida, e garantindo as leituras de vista adequadas.
 

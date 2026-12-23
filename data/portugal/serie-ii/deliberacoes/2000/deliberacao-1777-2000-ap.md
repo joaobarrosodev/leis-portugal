@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1777/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 13 de Setembro de 2000:
 
-Marisa Paula Duarte Fernandes de Andrade Baeta Guerreiro Cebola e Rosa Maria Isaac do Espírito Santo, técnicas de dietética de 2.ª classe do quadro do Hospital de Santa Marta, em regime de tempo completo, trinta e cinco horas semanais - promovidas a técnicas de dietética de 1.ª classe do quadro do mesmo Hospital, em regime de tempo completo, trinta e cinco horas semanais, considerando-se exoneradas da anterior categoria a partir da data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnicas de dietética de 2.ª classe do quadro do Hospital de Santa Marta, em regime de tempo completo, trinta e cinco horas semanais - promovidas a técnicas de dietética de 1.ª classe do quadro do mesmo Hospital, em regime de tempo completo, trinta e cinco horas semanais, considerando-se exoneradas da anterior categoria a partir da data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 15 de Setembro de 2000. - A Administradora-Delegada, Isabel Pinto Monteiro.

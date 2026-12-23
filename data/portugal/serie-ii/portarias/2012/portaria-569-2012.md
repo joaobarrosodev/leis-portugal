@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,15 +114,15 @@ Quadro de Oficiais ENGAER
 
 Tenente-Coronel:
 
-MAJ ENGAER ADCN 100874-K, Ana Rita Duarte Gomes Simões Baltazar IESM
+MAJ ENGAER ADCN [número], [nome]
 
-MAJ ENGAER ADCN 086084-A, João Rui Ramos Nogueira AIRSOU-I
+MAJ ENGAER ADCN [número], [nome]
 
-MAJ ENGAER ADCN 066456-B, Luís António Monteiro Pessanha DGAIED
+MAJ ENGAER ADCN [número], [nome]
 
 Mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, não ocupando vaga em aberto no respetivo quadro especial.
 
-Ficam colocados à esquerda do TCOR ENGAER 099813-D, José Afonso Garcia Gustavo.
+Ficam colocados à esquerda do TCOR ENGAER [número], [nome].
 
 Contam a antiguidade desde 1 de outubro de 2012.
 
@@ -128,6 +130,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 206437187

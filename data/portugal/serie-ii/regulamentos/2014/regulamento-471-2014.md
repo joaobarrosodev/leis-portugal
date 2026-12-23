@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -528,7 +530,7 @@ Máquina reto escavadora - 30,00 (euro)/hora;
 
 Ceifeira normal - 50,00 (euro)/hora;
 
-Camioneta Volvo - 50,00 (euro)/hora;
+[nome] - 50,00 (euro)/hora;
 
 Enfardação - cada fardo - 0,80 (euro)/cada.
 

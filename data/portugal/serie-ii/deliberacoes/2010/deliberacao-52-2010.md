@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Deliberação n.º 52/2010
 
-Ao abrigo do disposto nos n.os 1 e 3 do artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, e em harmonia com os artigos 43.º e 45.º dos Estatutos da Universidade de Lisboa, constantes de anexo ao [Despacho Normativo n.º 36/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/36-2008-2658980), do Ministro da Ciência, Tecnologia e Ensino Superior, publicado no Diário da República, 2.ª série, n.º 148, de 1 de Agosto de 2008, o Conselho de Gestão da Universidade de Lisboa, em reunião realizada no dia 2 de Dezembro de 2009, sob a presidência do Reitor, Prof. Doutor António Manuel Seixas Sampaio da Nóvoa, e com a presença dos vogais, Prof. Doutor Carlos Manuel Baptista Lobo, Vice-Reitor e da Doutora Maria Luísa Machado Cerdeira, Administradora, deliberou, ao abrigo do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, dos artigos 38.º e 109.º do código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2009-603187), de 29 de Janeiro, e dos artigos 35.º e 41.º do Código do Procedimento Administrativo:
+Ao abrigo do disposto nos n.os 1 e 3 do artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, e em harmonia com os artigos 43.º e 45.º dos Estatutos da Universidade de Lisboa, constantes de anexo ao [Despacho Normativo n.º 36/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/36-2008-2658980), do Ministro da Ciência, Tecnologia e Ensino Superior, publicado no Diário da República, 2.ª série, n.º 148, de 1 de Agosto de 2008, o Conselho de Gestão da Universidade de Lisboa, em reunião realizada no dia 2 de Dezembro de 2009, sob a presidência do Reitor, Prof. Doutor António Manuel Seixas Sampaio da Nóvoa, e com a presença dos vogais, Prof. Doutor Carlos Manuel Baptista Lobo, Vice-Reitor e da [nome], Administradora, deliberou, ao abrigo do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, dos artigos 38.º e 109.º do código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2009-603187), de 29 de Janeiro, e dos artigos 35.º e 41.º do Código do Procedimento Administrativo:
 
 1 - Delegar:
 
@@ -109,17 +111,17 @@ b) No Vice-Reitor, Professor Doutor Carlos Manuel Baptista Lobo, a competência 
 
 c) Na Vice-Reitora, Professora Doutora Maria Amélia Botelho de Paulo Martins Campos Loução, a competência para autorizar as despesas previstas na alínea a) do n.º 1, na alínea a) do n.º 2 e na alínea a) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho no âmbito do respectivo pelouro, respeitante à Reitoria e às outras unidades previstas no artigo 3.º do Anexo aos Estatutos da Universidade de Lisboa;
 
-d) Na Administradora, Doutora Maria Luísa Machado Cerdeira, a competência para autorizar despesas previstas na alínea a) do n.º 1, na alínea a) do n.º 2 e alínea a) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, respeitante à Reitoria e às outras unidades previstas no artigo 3.º do Anexo aos Estatutos da Universidade de Lisboa;
+d) Na Administradora, Doutora [nome], a competência para autorizar despesas previstas na alínea a) do n.º 1, na alínea a) do n.º 2 e alínea a) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, respeitante à Reitoria e às outras unidades previstas no artigo 3.º do Anexo aos Estatutos da Universidade de Lisboa;
 
-e) Na Directora de Serviços Administrativos, Licenciada Lídia Soalheiro Manteigas, a competência para autorizar despesas, até ao montante de (euro) 10.000, prevista na alínea a) do n.º 1, na alínea a) do n.º 2 e alínea a) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, respeitante à Reitoria e às outras unidades previstas no artigo 3.º do Anexo aos Estatutos da Universidade de Lisboa, bem como todos os restantes pagamentos respeitantes a despesas já autorizadas;
+e) Na Directora de Serviços Administrativos, Licenciada [nome], a competência para autorizar despesas, até ao montante de (euro) 10.000, prevista na alínea a) do n.º 1, na alínea a) do n.º 2 e alínea a) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, respeitante à Reitoria e às outras unidades previstas no artigo 3.º do Anexo aos Estatutos da Universidade de Lisboa, bem como todos os restantes pagamentos respeitantes a despesas já autorizadas;
 
-f) Na Chefe de Divisão de Recursos Financeiros, Licenciada Sandra Clara Calheiros Mendes Marques a competência para autorizar pagamentos respeitantes a despesas até montante de (euro) 10.000, que na sua ausência será substituída pela licenciada Maria Lurdes Mateus Barata Valente Lino.
+f) Na Chefe de Divisão de Recursos Financeiros, Licenciada [nome] a competência para autorizar pagamentos respeitantes a despesas até montante de (euro) 10.000, que na sua ausência será substituída pela licenciada [nome].
 
-g) Para efeitos de autorização de pagamentos, a Directora de Serviços Administrativos, Licenciada Lídia Soalheiro Manteigas será substituída na sua ausência por qualquer elemento do Conselho de Gestão.
+g) Para efeitos de autorização de pagamentos, a Directora de Serviços Administrativos, Licenciada [nome] será substituída na sua ausência por qualquer elemento do Conselho de Gestão.
 
-h) Na Professora Doutora Ana Maria de Carvalho Barbosa da Cruz de Sousa Eiró a competência para autorizar despesas com a aquisição de bens e serviços nos Museus da Politécnica e no Instituto Geofísico do Infante D. Luís até ao montante de (euro) 10.000.
+h) Na Professora [nome] a competência para autorizar despesas com a aquisição de bens e serviços nos Museus da Politécnica e no Instituto Geofísico do Infante D. Luís até ao montante de (euro) 10.000.
 
-2 - Deliberou, ainda, o Conselho de Gestão que os meios de pagamento apenas serão válidos com as assinaturas de dois dos seus membros ou de um dos seus membros e da Directora dos Serviços Administrativos, Licenciada Lídia Soalheiro Manteigas.
+2 - Deliberou, ainda, o Conselho de Gestão que os meios de pagamento apenas serão válidos com as assinaturas de dois dos seus membros ou de um dos seus membros e da Directora dos Serviços Administrativos, Licenciada [nome].
 
 3 - Consideram-se ratificados todos os actos praticados desde 2 de Dezembro de 2009, pelos supra delegados, no âmbito definido pelo presente despacho.
 

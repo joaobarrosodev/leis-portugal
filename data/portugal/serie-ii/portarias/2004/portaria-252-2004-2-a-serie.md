@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,60 +96,60 @@ Portaria n.º 252/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Força 
 
 a) TOCC:
 
-ASPOFG TOCC 132073 E, Paula Alexandra Matos dos Santos Cunha Fernandes, COFA.
+ASPOFG TOCC [número] E, [nome], COFA.
 
-ASPOFG TOCC 132074 C, Márcio Rafael Rodrigues da Silva, GAEMFA.
+ASPOFG TOCC [número] C, [nome], GAEMFA.
 
-ASPOFG TOCC 132078 F, Paulo Jorge Ferreira dos Santos, BA 4.
+ASPOFG TOCC [número] F, [nome], BA 4.
 
-ASPOFG TOCC 132077 H, Ivo Emanuel Marques Viegas, BA 1.
+ASPOFG TOCC [número] H, [nome], BA 1.
 
 b) TOMET:
 
-ASPOFG TOMET 132081 F, Carlos Miguel Barão Mateus, BA 11.
+ASPOFG TOMET [número] F, [nome], BA 11.
 
-ASPOFG TOMET 132079 D, Ana Isabel Gaspar Volta e Sousa, BA 4.
+ASPOFG TOMET [número] D, [nome], BA 4.
 
-ASPOFG TOMET 132080 H, Pedro Miguel Palma Guerreiro, BA 4.
+ASPOFG TOMET [número] H, [nome], BA 4.
 
 c) TMMA:
 
-ASPOFG TMMA 132096 D, João Nuno Ribeiro Pita, DMA.
+ASPOFG TMMA [número] D, [nome], DMA.
 
-ASPOFG TMMA 132102 B, Arménio António Carvalho da Silva, DMA.
+ASPOFG TMMA [número] B, [nome], DMA.
 
-ASPOFG TMMA 132093 K, João Miguel Rebelo Osório, BA 6.
+ASPOFG TMMA [número] K, [nome], BA 6.
 
-ASPOFG TMMA 132097 B, Eduardo Jorge Moreira Martins Ferreira, BA 6.
+ASPOFG TMMA [número] B, [nome], BA 6.
 
-ASPOFG TMMA 132095 F, Vanda Isabel Durães Geraldes, BA 5.
+ASPOFG TMMA [número] F, [nome], BA 5.
 
-ASPOFG TMMA 132100 F, Pedro Manuel da Ponte Antono, BA 5.
+ASPOFG TMMA [número] F, [nome], BA 5.
 
-ASPOFG TMMA 132099 J, Francisco Miguel Lopes Oliveira Pais, BA 1.
+ASPOFG TMMA [número] J, [nome], BA 1.
 
-ASPOFG TMMA 132094 H, Natércia Maria Veríssimo Teixeira, BA 11.
+ASPOFG TMMA [número] H, [nome], BA 11.
 
-ASPOFG TMMA 132101 D, Susana Isabel Cardoso Teixeira, BA 11.
+ASPOFG TMMA [número] D, [nome], BA 11.
 
 d) TMMEL:
 
-ASPOFG TMMEL 132076 K, Fernando Miguel da Costa Sequeira Leitão, BA 5.
+ASPOFG TMMEL [número] K, [nome], BA 5.
 
-ASPOFG TMMEL 132075 A, Edgardo José Borregana da Costa, DE.
+ASPOFG TMMEL [número] A, [nome], DE.
 
-ASPOFG TMMEL 132071 J, Pedro Rodrigues da Cruz, CFMTFA.
+ASPOFG TMMEL [número] J, [nome], CFMTFA.
 
-ASPOFG TMMEL 132072 G, Stephen Santos Paulo, BA 6.
+ASPOFG TMMEL [número] G, [nome], BA 6.
 
 e) TMAEQ:
 
-ASPOFG TMAEQ 132111 A, Miguel Bruno Ascenção Carneiro, BA 5.
+ASPOFG TMAEQ [número] A, [nome], BA 5.
 
-ASPOFG TMAEQ 131878 A, Ana Lúcia Manique Marques, CFMTFA.
+ASPOFG TMAEQ [número] A, [nome], CFMTFA.
 
-ASPOFG TMAEQ 132098 L, Guida Maria Lourenço Pé Curto dos Santos, DMA/RA.
+ASPOFG TMAEQ [número] L, [nome], DMA/RA.
 
 Contam a antiguidade e dos efeitos administrativos deste 19 de Junho de 2003.
 
-21 de Janeiro de 2004. - Por delegação do Chefe do Estado-Maior da Força Aérea, O Comandante, João Manuel Mendes de Oliveira, TGEN/PILAV.
+21 de Janeiro de 2004. - Por delegação do Chefe do Estado-Maior da Força Aérea, O Comandante, [nome], TGEN/PILAV.

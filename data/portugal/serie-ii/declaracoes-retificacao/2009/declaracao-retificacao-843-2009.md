@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2307853:por
 title: Declaração de Rectificação n.º 843/2009
 short_title: null
-summary: Rectificação da data de início de funções do contrato da docente Sandra Cláudia Chambino Crespo
+summary: Rectificação da data de início de funções do contrato da docente [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Declaração de rectificação n.º 843/2009
 
-No Aviso n.º 2287/2009 publicado no Diário da República n.º 17, 2.º Série de 26 de Janeiro, que homologa os Contratos Administrativos de Provimento do ano 2008/2009, referentes aos professores não pertencentes aos quadros, relativo à Docente Sandra Cláudia Chambino Crespo, na data de inicio de funções onde se lê 13-12-2008, deve ler-se 13-10-2008.
+No Aviso n.º 2287/2009 publicado no Diário da República n.º 17, 2.º Série de 26 de Janeiro, que homologa os Contratos Administrativos de Provimento do ano 2008/2009, referentes aos professores não pertencentes aos quadros, relativo à Docente [nome], na data de inicio de funções onde se lê 13-12-2008, deve ler-se 13-10-2008.
 
 10 de Março de 2009. - O Presidente do Conselho Executivo, Jorge Manuel Gonçalves Sequeira.

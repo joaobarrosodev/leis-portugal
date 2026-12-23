@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Este diploma prevê que a ANACOM aprove as especificações referidas no artigo 
 
 Assim, o presente regulamento visa executar o citado artigo 5.º e complementa o disposto no Regulamento de Execução (UE) 2020/1070 da Comissão, de 20 de julho de 2020, que estabelece especificações físicas e técnicas para a instalação de pontos de acesso sem fios de área reduzida nos termos do Código Europeu das Comunicações Eletrónicas.
 
-Na elaboração das instruções técnicas incorporadas no presente regulamento são também consideradas as orientações técnicas constantes da norma EN 62232:2022, bem como as boas práticas internacionais reconhecidas, nomeadamente as promovidas pela GSMA e pelo Small Cell Forum.
+Na elaboração das instruções técnicas incorporadas no presente regulamento são também consideradas as orientações técnicas constantes da norma EN 62232:2022, bem como as boas práticas internacionais reconhecidas, nomeadamente as promovidas pela GSMA e pelo [nome].
 
 As regras incorporadas no regulamento destinam-se a reger a instalação dos pontos de acesso sem fios de área reduzida, em termos que permitam assegurar a sua ocultação, bem como da cablagem destinada ao fornecimento de energia elétrica e da ligação a redes de comunicações eletrónicas, minimizando o impacto visual daqueles equipamentos, sem deixar de ter em conta as especificidades destes pontos de acesso e das respetivas infraestruturas de suporte.
 
@@ -157,7 +159,7 @@ Perante o acima exposto, o Conselho de Administração da Autoridade Nacional de
 
 Face ao exposto, nos termos previstos no artigo 10.º dos Estatutos e nos artigos 98.º e seguintes do Código do Procedimento Administrativo e para os efeitos previstos no artigo 10.º da LCE, o presente Projeto de Regulamento é submetido ao devido procedimento de consulta pública, mediante publicação no sítio da ANACOM na Internet e na 2.ª série do Diário da República, a decorrer pelo período de 30 dias úteis a contar da publicação no Diário da República, e dado a conhecer ao membro do Governo responsável pela área das comunicações, proporcionando assim a intervenção do Governo, das entidades reguladas e outras entidades destinatárias da sua atividade, das associações de utentes e consumidores de interesse genérico ou específico na área das comunicações, bem como dos utilizadores e do público em geral.
 
-Neste contexto, os interessados podem enviar à ANACOM os respetivos contributos, por escrito e em língua portuguesa, preferencialmente por correio eletrónico para o endereço reg.smallcells@anacom.pt.
+Neste contexto, os interessados podem enviar à ANACOM os respetivos contributos, por escrito e em língua portuguesa, preferencialmente por correio eletrónico para o endereço [número].
 
 Quando seja o caso, a informação considerada confidencial, nos termos legais aplicáveis, deve ser como tal identificada, de forma expressa e fundamentada, devendo ser enviada uma versão não confidencial para publicação, nos termos previstos na lei e na decisão da ANACOM, de 17 de novembro de 2011. Na ausência dessa identificação, a ANACOM tratará os contributos recebidos como não sendo confidenciais.
 
@@ -193,7 +195,7 @@ e) P.I.R.E.: potência isotrópica radiada equivalente, expressa em watt (W), re
 
 1 - Na implantação de pontos de acesso sem fios de área reduzida destinados a integrar redes públicas de comunicações eletrónicas devem ser observadas as instruções previstas no anexo ao presente regulamento que dele constitui parte integrante.
 
-2 - Nas situações que não se encontrem previstas no presente regulamento são aplicáveis, sempre que possível, as orientações técnicas constantes da norma EN 62232:2022, bem como as boas práticas internacionais reconhecidas, nomeadamente as promovidas pela GSMA e pelo Small Cell Forum.
+2 - Nas situações que não se encontrem previstas no presente regulamento são aplicáveis, sempre que possível, as orientações técnicas constantes da norma EN 62232:2022, bem como as boas práticas internacionais reconhecidas, nomeadamente as promovidas pela GSMA e pelo [nome].
 
 ###### Artigo 5.º — Fiscalização
 

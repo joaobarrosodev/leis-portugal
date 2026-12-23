@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -199,7 +201,7 @@ h) Informação da situação cadastral através do Portal das Finanças, devend
 
 3 - A seleção dos candidatos será realizada com base nos critérios estabelecidos no artigo 5.º do presente Regulamento.
 
-4 - Efetuada a atribuição provisória dos lugares por sorteio, será afixada uma listagem ordenada dos candidatos selecionados na entrada do edifício, sito na rua Dr. Manuel de Arriaga, n.º 24 e publicada no site da CMVFX, sem prejuízo do disposto no número seguinte.
+4 - Efetuada a atribuição provisória dos lugares por sorteio, será afixada uma listagem ordenada dos candidatos selecionados na entrada do edifício, sito na rua Dr. [nome], n.º 24 e publicada no site da CMVFX, sem prejuízo do disposto no número seguinte.
 
 5 - Os candidatos a quem forem atribuídos lugares têm 10 dias úteis a contar da data de afixação da listagem na entrada do edifício mencionado no número anterior para se pronunciarem por escrito sobre o projeto de decisão constante da mesma.
 

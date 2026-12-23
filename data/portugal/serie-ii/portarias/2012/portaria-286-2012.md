@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1571424:por
 title: Portaria n.º 286/2012
 short_title: null
-summary: Nomeia o capitão-de-mar-e-guerra M Pedro Manuel Filipe do Amaral Frazão para os cargos de comandante da Zona Marítima
-  da Madeira e, em acumulação, chefe do Departamento Marítimo da Madeira e capitão dos Portos do Funchal e de Porto Santo
+summary: Nomeia o capitão-de-mar-e-guerra M [nome] para os cargos de comandante da Zona Marítima da Madeira e, em acumulação,
+  chefe do Departamento Marítimo da Madeira e capitão dos Portos do Funchal e de Porto Santo
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 286/2012
 
-Manda o Chefe do Estado-Maior da Armada, nomear o 20382 Capitão-de-mar-e-guerra da classe de Marinha Pedro Manuel Filipe do Amaral Frazão, para o cargo de comandante da Zona Marítima da Madeira e, em acumulação, chefe do Departamento Marítimo da Madeira, capitão do Porto do Funchal e capitão do Porto de Porto Santo, em substituição do 21178 Capitão-de-mar-e-guerra da classe de Marinha António Manuel de Carvalho Coelho Cândido, que fica exonerado dos referidos cargos pela presente portaria na data em que o oficial agora nomeado assuma funções.
+Manda o Chefe do Estado-Maior da Armada, nomear o [número] Capitão-de-mar-e-guerra da classe de Marinha [nome], para o cargo de comandante da Zona Marítima da Madeira e, em acumulação, chefe do Departamento Marítimo da Madeira, capitão do Porto do Funchal e capitão do Porto de Porto Santo, em substituição do [número] Capitão-de-mar-e-guerra da classe de Marinha [nome], que fica exonerado dos referidos cargos pela presente portaria na data em que o oficial agora nomeado assuma funções.
 
 16-09-2009. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, Almirante.
 

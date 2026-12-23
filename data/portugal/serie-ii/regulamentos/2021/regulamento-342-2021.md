@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -564,7 +566,7 @@ ___
 
 Declaro ao abrigo do Regulamento Geral sobre Proteção de Dados, que dou o meu consentimento de forma livre, específica, informada e explícita para recolha e tratamento dos meus dados pessoais por parte do Município de Abrantes, incluindo o tratamento informático dos mesmos, abrangendo todas as comunicações realizadas no âmbito desta candidatura, a divulgação de eventos, incentivos, financiamentos de interesse empresarial e de outros assuntos relacionados com a atividade empresarial, ficando os mesmos disponíveis na base de dados do Município de Abrantes, sem serem comunicados ou transmitidos para qualquer outra entidade. Enquanto titular dos dados pessoais, tenho conhecimento que a qualquer momento poderei retirar o consentimento agora facultado, não comprometendo a licitude do tratamento efetuado com base no mesmo, sem prejuízo da necessidade desses dados se manterem arquivados pelo período legal de 3 anos, ou outro imposto por lei.
 
-Tenho ainda conhecimento do direito de obter o acesso aos meus dados pessoais, bem como a sua retificação, apagamento, limitação do tratamento e do direito à portabilidade dos dados. Mais declaro ter conhecimento do direito de apresentar reclamação a uma autoridade de controlo, e que é responsável pelo tratamento de dados recolhidos o encarregado de proteção de dados Hélder Rodrigues contactável através do email helder.rodrigues@cm-abrantes.pt.
+Tenho ainda conhecimento do direito de obter o acesso aos meus dados pessoais, bem como a sua retificação, apagamento, limitação do tratamento e do direito à portabilidade dos dados. Mais declaro ter conhecimento do direito de apresentar reclamação a uma autoridade de controlo, e que é responsável pelo tratamento de dados recolhidos o encarregado de proteção de dados [nome] contactável através do email [número].
 
 Para efeitos apresentação de candidatura a aquisição de lote ou parcela, a comunicação de dados pessoais constitui requisito indispensável, pelo que o titular está obrigado a fornecer os dados pessoais, sob pena de não se efetivar o referido processo (cf. alínea b) n.º 1 artigo 6.º RGPD).
 

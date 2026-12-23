@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ f) Assegurar a recolha e o tratamento de dados físicos, financeiros e estatíst
 
 2- O segundo outorgante, obriga-se ainda a, no âmbito das competências que lhe são delegadas pelo presente contrato:
 
-a) Divulgar o instrumento de política três da Política de Cidades Polis XXI, designado "Acções Inovadoras para o Desenvolvimento Urbano" e estimular os seus potenciais beneficiários;
+a) Divulgar o instrumento de política três da Política de Cidades [nome], designado "Acções Inovadoras para o Desenvolvimento Urbano" e estimular os seus potenciais beneficiários;
 
 b) Assegurar a interface com os beneficiários, em todas as fases de desenvolvimento das operações;
 

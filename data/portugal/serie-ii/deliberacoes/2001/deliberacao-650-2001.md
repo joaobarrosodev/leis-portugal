@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 650/2001. - O conselho directivo do Secretariado Nacional para a Reabilitação e Integração das Pessoas com Deficiência em 9 de Abril de 2001 deliberou aditar à delegação de competências de 1 de Março de 2001, publicada no Diário da República, 2.ª série, n.º 76, de 30 de Março de 2001:
 
-1 - No seu presidente, licenciado Vitorino Vieira Dias, secretário nacional, e nos seus membros licenciado Fernando da Costa Silva, secretário nacional adjunto para a área administrativa, financeira e patrimonial, e licenciado José António de Sousa Alves, secretário nacional adjunto para a área de reabilitação e integração das pessoas com deficiência, a competência para a prática, individualmente, dos seguintes actos:
+1 - No seu presidente, licenciado [nome], secretário nacional, e nos seus membros licenciado [nome], secretário nacional adjunto para a área administrativa, financeira e patrimonial, e licenciado [nome], secretário nacional adjunto para a área de reabilitação e integração das pessoas com deficiência, a competência para a prática, individualmente, dos seguintes actos:
 
 "1.5 - Autorizar despesas com empreitadas e aquisição de serviços e bens até 500 contos, dentro da competência atribuída pela alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;"
 
@@ -96,7 +98,7 @@ e proceder à seguinte rectificação na referida delegação de competências, 
 
 "I - [...]
 
-2.1 - Despachar os assuntos correntes relativos à Direcção de Serviços Técnicos e ao Centro de Informação e Formação Maria Cândida da Cunha"
+2.1 - Despachar os assuntos correntes relativos à Direcção de Serviços Técnicos e ao Centro de Informação e Formação [nome]"
 
 [...]
 
@@ -106,7 +108,7 @@ II - Ser necessária a assinatura de, pelo menos, dois dos seus membros para:
 
 [...]
 
-4.2 - Despachar os assuntos correntes relativos à Direcção de Serviços Técnicos e ao Centro de Informação e Formação Maria Cândida da Cunha e à Direcção de Serviços Administrativos e Financeiros, nas faltas e impedimentos dos membros em que foi delegada essa competência;
+4.2 - Despachar os assuntos correntes relativos à Direcção de Serviços Técnicos e ao Centro de Informação e Formação [nome] e à Direcção de Serviços Administrativos e Financeiros, nas faltas e impedimentos dos membros em que foi delegada essa competência;
 
 [...]
 
@@ -116,7 +118,7 @@ deve ler-se:
 
 "I - [...]
 
-2.1 - Despachar os assuntos correntes relativos à Direcção de Serviços Técnicos e ao Centro de Investigação e Formação Maria Cândida da Cunha;
+2.1 - Despachar os assuntos correntes relativos à Direcção de Serviços Técnicos e ao Centro de Investigação e Formação [nome];
 
 [...]
 
@@ -126,7 +128,7 @@ II - Ser necessária a assinatura de, pelo menos, dois dos seus membros para:
 
 [...]
 
-4.2 - Despachar os assuntos correntes relativos à Direcção de Serviços Técnicos e ao Centro de Investigação e Formação Maria Cândida da Cunha e à Direcção de Serviços Administrativos e Financeiros, nas faltas e impedimentos dos membros em que foi delegada essa competência;
+4.2 - Despachar os assuntos correntes relativos à Direcção de Serviços Técnicos e ao Centro de Investigação e Formação [nome] e à Direcção de Serviços Administrativos e Financeiros, nas faltas e impedimentos dos membros em que foi delegada essa competência;
 
 [...]
 
@@ -134,4 +136,4 @@ III - As requisições de fundos a submeter à autorização de pagamento da com
 
 A presente deliberação, exarada em acta, produz efeitos independentemente da sua publicação no Diário da República, a partir da presente data.
 
-9 de Abril de 2001. - O Conselho Directivo: Vitorino Vieira Dias - Fernando da Costa Silva - José António de Sousa Alves.
+9 de Abril de 2001. - O Conselho Directivo: [nome] - [nome] - [nome].

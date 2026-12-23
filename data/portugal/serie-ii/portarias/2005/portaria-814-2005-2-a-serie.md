@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,58 +86,58 @@ validation:
 
 Portaria n.º 814/2005 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de subtenente os aspirantes da classe de técnicos superiores navais em regime de contrato:
 
-9101304 ASPOF TSN RC, Patrícia Fitas Florêncio de Oliveira.
+[número] ASPOF TSN RC, [nome].
 
-9101704 ASPOF TSN RC, Marcelo Santos Areias.
+[número] ASPOF TSN RC, [nome].
 
-9102904 ASPOF TSN RC, Luísa Maria da Silva Lucas.
+[número] ASPOF TSN RC, [nome].
 
-9101004 ASPOF TSN RC, Filipa Cassiano Marques Pereira.
+[número] ASPOF TSN RC, [nome].
 
-9101904 ASPOF TSN RC, Paulo Manuel Vilas Boas Morais.
+[número] ASPOF TSN RC, [nome].
 
-9101204 ASPOF TSN RC, Ana Catarina de Brito Palma Mendonça.
+[número] ASPOF TSN RC, [nome].
 
-9102804 ASPOF TSN RC, Liliana Sofia Calhau Teixeira.
+[número] ASPOF TSN RC, [nome].
 
-9103004 ASPOF TSN RC, Ivone Cristina Coelho Carapeta.
+[número] ASPOF TSN RC, [nome].
 
-9101604 ASPOF TSN RC, Joana Rita de Almeida Neto Peralta.
+[número] ASPOF TSN RC, [nome].
 
-9103104 ASPOF TSN RC, Pedro Miguel Fernandes da Silva.
+[número] ASPOF TSN RC, [nome].
 
-9100804 ASPOF TSN RC, Andreia Carina Fontinha Oliveira.
+[número] ASPOF TSN RC, [nome].
 
-9101104 ASPOF TSN RC, Mónica Sofia Alves Rodrigues.
+[número] ASPOF TSN RC, [nome].
 
-9102004 ASPOF TSN RC, Marco Alexandre Lopes Campos.
+[número] ASPOF TSN RC, [nome].
 
-9103404 ASPOF TSN RC, Hugo de Oliveira Tavares.
+[número] ASPOF TSN RC, [nome].
 
-9102604 ASPOF TSN RC, Artur Guilherme Torrão da Luz Neto.
+[número] ASPOF TSN RC, [nome].
 
-9100704 ASPOF TSN RC, Vera Cristina Santiago Caeiro.
+[número] ASPOF TSN RC, [nome].
 
-9102404 ASPOF TSN RC, Alice Maria Leitão Granada.
+[número] ASPOF TSN RC, [nome].
 
-9102704 ASPOF TSN RC, Ana Margarida de Oliveira Serra.
+[número] ASPOF TSN RC, [nome].
 
-9102304 ASPOF TSN RC, Sheila Cristina Fernandes Resende.
+[número] ASPOF TSN RC, [nome].
 
-9103204 ASPOF TSN RC, Cátia Andreia Camelo da Cruz Moura.
+[número] ASPOF TSN RC, [nome].
 
-9102504 ASPOF TSN RC, Laura Maria Constante da Rocha Reis.
+[número] ASPOF TSN RC, [nome].
 
-9101504 ASPOF TSN RC, Miriam Tiny da Conceição.
+[número] ASPOF TSN RC, [nome].
 
-9101804 ASPOF TSN RC, Filipe Jorge da Silva Batista Reis.
+[número] ASPOF TSN RC, [nome].
 
-9103304 ASPOF TSN RC, Cátia Filipa Fernandes Romão.
+[número] ASPOF TSN RC, [nome].
 
-9102204 ASPOF TSN RC, Vanda Maria Marau Tomé.
+[número] ASPOF TSN RC, [nome].
 
 que satisfazem as condições gerais de promoção fixadas e previstas no artigo 299.º, conjugado com o artigo 56.º e as condições especiais de promoção fixadas no artigo 305.º do mencionado Estatuto, a contar de 9 de Julho de 2005, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidades do seu posto e classe à esquerda do 9100104, subtenente da classe de técnicos superiores navais em regime de contrato, Viriato Joel da Cunha Veiga.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidades do seu posto e classe à esquerda do [número], subtenente da classe de técnicos superiores navais em regime de contrato, [nome].
 
 11 de Agosto de 2005. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

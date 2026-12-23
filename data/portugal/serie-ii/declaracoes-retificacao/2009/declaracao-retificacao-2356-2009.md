@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2356/2009
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 155, de 12 de Agosto de 2009, a p. 32337), o despacho (extracto) n.º 18632/2009, rectifica-se que onde se lê «delegado de saúde adjunto, o Dr. João Alberto Nunes Lobato» deve ler-se «delegado de saúde adjunto, o Dr. João Alberto Lopes Lobato Nunes».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 155, de 12 de Agosto de 2009, a p. [número]), o despacho (extracto) n.º 18632/2009, rectifica-se que onde se lê «delegado de saúde adjunto, o Dr. [nome]» deve ler-se «delegado de saúde adjunto, o Dr. [nome]».
 
 14 de Setembro de 2009. - O Director-Geral, Francisco George.
 

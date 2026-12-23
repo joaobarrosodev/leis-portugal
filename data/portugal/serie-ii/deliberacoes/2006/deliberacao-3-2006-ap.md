@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3/2006 - AP. - Por deliberação de 23 de Novembro de 2005 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Lúcia Conceição de Jesus Moreira, clínica geral - autorizada a renovação do contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, por três meses, com efeitos a partir de 16 de Novembro de 2005, com colocação no Centro de Saúde de Viseu 1.
+[nome], clínica geral - autorizada a renovação do contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, por três meses, com efeitos a partir de 16 de Novembro de 2005, com colocação no Centro de Saúde de Viseu 1.
 
 6 de Dezembro de 2005. - O Coordenador, José Carlos Coelho Ferreira de Almeida.

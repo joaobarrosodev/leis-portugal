@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ e) A prossecução das competências que estão cometidas ao Gabinete de Documen
 
 f) As decisões de todos os assuntos em que se demonstre a urgência da decisão, relativas às competências constantes das alíneas anteriores;
 
-g) A realização de despesa e respetivos pagamentos até ao limite previsto nas disposições legais em vigor para o Conselho Diretivo do Camões I. P.
+g) A realização de despesa e respetivos pagamentos até ao limite previsto nas disposições legais em vigor para o Conselho Diretivo do [nome]
 
 2 - No Vice-Presidente do Conselho Diretivo, Ricardo de Sousa Meneses Bonnet Victória:
 
@@ -114,7 +116,7 @@ b) A prossecução das competências que estão cometidas à Direção de Servi�
 
 c) À realização de despesa até ao limite de cinco mil euros.
 
-3 - Na Vogal do Conselho Diretivo, Paula Pedro Loureiro:
+3 - Na Vogal do Conselho Diretivo, [nome]:
 
 a) A prossecução das competências que estão cometidas à Direção de Serviços de Planeamento e Gestão e que se encontram definidas n.º 1, 2, 3, 4, e 6 do artigo 5.º do anexo à Portaria n.º 194/2012, de 20 de junho, alterada pela Portaria n.º 215/2018, de 19 de julho;
 
@@ -122,7 +124,7 @@ b) A realização de despesa até ao limite de cinco mil euros, exceto nos proce
 
 c) A autorização de todos os pedidos de pagamento e alterações orçamentais.
 
-4 - No Vogal do Conselho Diretivo, Joaquim José de Sousa Coelho Ramos:
+4 - No Vogal do Conselho Diretivo, [nome]:
 
 a) A prossecução das competências que estão cometidas à Direção de Serviços da Língua e que se encontram definidas no artigo 2.º-C e D do anexo da Portaria n.º 194/2012, de 20 de junho, alterada pela Portaria n.º 215/2018, de 19 de julho;
 

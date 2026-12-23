@@ -4,7 +4,7 @@ id: pt:dre:214476417:por
 title: Deliberação n.º 605/2023
 short_title: null
 summary: Designação, em regime de substituição, para exercer o cargo de direção intermédia de 2.º grau correspondente a chefe
-  de divisão de Apoio a Bolsas, da licenciada Ana Paula Ferreira Rocha
+  de divisão de Apoio a Bolsas, da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,34 +89,12 @@ validation:
 
 # Deliberação n.º 605/2023
 
-Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação estabelece, no n.º 2 do artigo 26.º-A, que as funções de origem de dirigente nomeado em regime de substituição com suspensão de comissão de serviço, são exercidas em regime de substituição, e considerando que o titular do cargo foi designado, igualmente, em regime de substituição para o cargo de Diretor do Departamento de Formação Avançada, deliberou o Conselho Diretivo, nos termos do artigo 27.º do diploma em apreço, em reunião de 27 de abril de 2023, designar em regime de substituição, para exercer o cargo de direção intermédia de 2.º grau correspondente a Chefe de Divisão de Apoio a Bolsas, com efeitos a 1 de maio de 2023, a licenciada Ana Paula Ferreira Rocha, que reúne os requisitos legais exigidos para o provimento do cargo previstos na lei.
+Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação estabelece, no n.º 2 do artigo 26.º-A, que as funções de origem de dirigente nomeado em regime de substituição com suspensão de comissão de serviço, são exercidas em regime de substituição, e considerando que o titular do cargo foi designado, igualmente, em regime de substituição para o cargo de Diretor do Departamento de Formação Avançada, deliberou o Conselho Diretivo, nos termos do artigo 27.º do diploma em apreço, em reunião de 27 de abril de 2023, designar em regime de substituição, para exercer o cargo de direção intermédia de 2.º grau correspondente a Chefe de Divisão de Apoio a Bolsas, com efeitos a 1 de maio de 2023, a licenciada [nome], que reúne os requisitos legais exigidos para o provimento do cargo previstos na lei.
 
 19 de maio de 2023. - O Vogal do Conselho Diretivo, António Bob Santos.
 
 Nota Curricular
 
-1 - Elementos de Identificação:
-
-Nome: Ana Paula Ferreira Rocha
-
-Data de Nascimento: [data]
-
-2 - Formação Académica:
-
-Licenciatura em Direito, Universidade Internacional, 2001.
-
-3 - Experiência Profissional:
-
-De agosto de 2002 à presente data - Técnica Superior na área de Gestão de Ciência e Tecnologia, na Fundação para a Ciência e Tecnologia, I. P. desempenhando funções no acompanhamento da apresentação de candidaturas e respetiva Avaliação, contratualização e início do financiamento das bolsas atribuídas. Durante este período desempenhou de funções de Coordenação da equipa que analisa e prepara os processos de contratualização das candidaturas com proposta favorável de financiamento
-
-De dezembro de 1999 a agosto 2002 - Operador de Sistemas Informáticos (Técnico de Grau 1) na Fundação para a Ciência e Tecnologia, I. P.;
-
-De julho de 1997 a junho de 1998 - Contrato a termo certo no âmbito do Programa Praxis XXI na Fundação para a Ciência e Tecnologia, I. P.;
-
-De setembro de 1994 a julho de 1997 - Trabalhadora Independente como Técnica Auxiliar Especialista na Junta Nacional de Investigação Científica e Tecnológica.
-
-No âmbito das funções exercidas na Administração Pública, durante o seu percurso profissional, desenvolveu sólidos conhecimentos específicos na área de Gestão de Ciência e Tecnologia, nomeadamente em assuntos relacionados com a gestão das bolsas, com o acompanhamento dos concursos anuais para atribuição das várias tipologias de bolsas onde se inclui a preparação e divulgação dos Concursos para Bolsas de Doutoramento, a preparação do processo de avaliação dos Concursos públicos através do acompanhamento logístico e administrativo e do acompanhamento das reuniões de avaliação de painéis de diversas áreas científicas.
-
-Exerceu funções de apoio ao Provedor do Bolseiro através de apoio técnico, administrativo e logístico na resolução das participações apresentadas junto do Provedor do Bolseiro.
+[…]
 
 316489741

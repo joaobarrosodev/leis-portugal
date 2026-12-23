@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 276/2006 - AP. - Por deliberação do conselho de administração deste Hospital de 18 de Janeiro de 2006:
 
-Paula Alexandra Gonçalves Silva, auxiliar de acção médica do quadro de pessoal deste Hospital - autorizada licença sem vencimento de longa duração, ao abrigo do n.º 1 do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 1 de Fevereiro de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de acção médica do quadro de pessoal deste Hospital - autorizada licença sem vencimento de longa duração, ao abrigo do n.º 1 do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 1 de Fevereiro de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 26 de Janeiro de 2006. - O Vogal Executivo, António Augusto Paul.

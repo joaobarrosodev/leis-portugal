@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,70 +96,10 @@ Considerando que o exercício daquele cargo de direcção se efectua em regime d
 
 Considerando por último que o Regulamento do Pessoal de Direcção do IDT, IP, se encontra ainda para aprovação dos Ministros de Estado e das Finanças e da Saúde, em cumprimento do estatuído no artigo 17.º dos Estatutos e sem prejuízo da ulterior aprovação e publicação do mesmo:
 
-O conselho directivo delibera designar o licenciado António Marciano Graça Lopes, assessor da carreira técnica superior, do quadro de pessoal da Sub-Região de Saúde de Beja da Administração Regional de Saúde do Alentejo, em comissão de serviço, mediante cedência especial nos termos previstos no Código do Trabalho e no artigo 9.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, ao abrigo do n.º 7 do artigo 1.º dos Estatutos do IDT, IP, aprovados pela Portaria n.º 648/2007, de 30 de Maio, para as funções de delegado regional da Delegação Regional do Alentejo, cujo perfil e aptidão para o desempenho do cargo são evidenciados na sinopse curricular anexa à presente deliberação, dela fazendo parte integrante, ao qual cabe o exercício das competências previstas no artigo 8.º dos Estatutos do IDT, IP, e as que lhe venham a ser delegadas ou subdelegadas, com efeitos a 1 de Outubro de 2008.
+O conselho directivo delibera designar o licenciado [nome], assessor da carreira técnica superior, do quadro de pessoal da Sub-Região de Saúde de Beja da Administração Regional de Saúde do Alentejo, em comissão de serviço, mediante cedência especial nos termos previstos no Código do Trabalho e no artigo 9.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, ao abrigo do n.º 7 do artigo 1.º dos Estatutos do IDT, IP, aprovados pela Portaria n.º 648/2007, de 30 de Maio, para as funções de delegado regional da Delegação Regional do Alentejo, cujo perfil e aptidão para o desempenho do cargo são evidenciados na sinopse curricular anexa à presente deliberação, dela fazendo parte integrante, ao qual cabe o exercício das competências previstas no artigo 8.º dos Estatutos do IDT, IP, e as que lhe venham a ser delegadas ou subdelegadas, com efeitos a 1 de Outubro de 2008.
 
 25 de Setembro de 2008. - O Conselho Directivo: João Castel-Branco Goulão, presidente - Manuel Ribeiro Cardoso, vogal - Maria do Rosário Torégão Romão Sequeira Gil, vogal.
 
 ## ANEXO — Sinopse curricular
 
-António Marciano Graça Lopes, natural de Vila Verde de Ficalho - Serpa, nascido em [data], residente em Beja
-
-I - Habilitações
-
-Pós-Graduação em Gestão do Sector Público Administrativo, em 2001.
-
-Licenciado em Direito - Faculdade de Direito de Lisboa, em 1988.
-
-Curso de Gestão de Empresas - ISLA, em 1980.
-
-II - Funções actuais
-
-Delegado regional do Alentejo do Instituto da Droga e da Toxicodependência - IDT desde 17 de Julho de 2003.
-
-III - Categoria actual
-
-Assessor da carreira técnica superior, do quadro de pessoal da Sub-Região de Saúde de Beja da ARS do Alentejo.
-
-IV - Funções desempenhadas
-
-Vogal da Direcção Regional do Alentejo do Serviço de Prevenção e Tratamento da Toxicodependência SPTT (cargo equiparado a director de serviços), desde 8 de Fevereiro de 1999 até 17 de Julho de 2003 - área de administração geral e gestão de políticas públicas.
-
-Vogal do conselho de administração da ARS do Alentejo - Administração Regional de Saúde (cargo equiparado a subdirector-geral - área de administração geral e gestão de políticas públicas) desde Janeiro de 1994 a Setembro de 1996.
-
-Vogal da comissão instaladora da ARS de Beja - Administração Regional de Saúde (cargo equiparado a director de serviços - área de administração geral e gestão de políticas públicas) desde 1986 até Janeiro de 1994.
-
-Membro do conselho geral dos Hospitais Distritais de Beja e Serpa, entre 1990 e 1994.
-
-Consultor jurídico da Sub-Região de Saúde de Beja (responsável do núcleo jurídico) de 1996 a 1998.
-
-Vereador da Câmara Municipal de Beja de 1985 a 1989.
-
-Membro do conselho de informação da RDP na Assembleia da República de 1980 a 1984.
-
-V - Actividade docente
-
-Formador de «Acções de formação pedagógica inicial de formadores» nas seguintes áreas: «Métodos e técnicas pedagógicas», «Comunicação e animação de grupos» e «Plano de sessão», no Centro de Formação Profissional de Aljustrel de 1998 a 2001.
-
-Formador na área de «Qualidade» e «Organização e gestão dos serviços de saúde» na Sub-Região de Saúde de Beja, nos anos 1997 e 1998.
-
-Exerceu as funções de assistente da cadeira de"Marketing, no curso de Gestão de Empresas do Instituto Politécnico de Beja no ano de 1991-1992.
-
-Consultor e coordenador de acções de formação profissional/FSE em Beja, em 1986-1987.
-
-Professor do ensino secundário (Matemática e Trabalhos Especiais) durante quatro anos 1980-1984.
-
-V - Outros dados relevantes
-
-Curso de «Introdução à administração dos hospitais e outros serviços de saúde» - Escola Nacional de Saúde Pública, 1989.
-
-Curso «Desburocratizar, como fazer? - INA,1998.
-
-Seminário «A Reinvenção da Função Pública: Da Burocracia à Gestão» - INA, 2002.
-
-Curso «A gestão privada dos serviços públicos, modalidades de parcerias público-privadas - PPP» - INA, 2002.
-
-Seminário «As PPP no Sector da Saúde: Da Formulação Politica à Implementação do Projecto» - INA. 2003.
-
-Seminário de alta direcção - INA, 2006.
-
-Curso «Estrutura de avaliação da qualidade - aplicação prática - (CAF)» - INA, 2006.
+[…]

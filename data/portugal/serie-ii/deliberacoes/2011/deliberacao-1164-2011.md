@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,7 +166,7 @@ c) Índice máximo de implantação (igual ou menor que) 0,90;
 
 d) Número máximo de pisos na Vila da Golegã - 3;
 
-e) Número máximo de pisos na Azinhaga, Mato Miranda, Casal Centeio e São Caetano - 2.
+e) Número máximo de pisos na Azinhaga, [nome], [nome] - 2.
 
 2 - Nas áreas de equipamentos propostos/reserva as novas construções/ampliações ficam sujeitas às seguintes condições:
 
@@ -178,7 +180,7 @@ d) Área mínima de estacionamento no interior da parcela não inferior a 10 % d
 
 e) Número máximo de pisos na Vila da Golegã - 3;
 
-f) Número máximo de pisos na Azinhaga, Mato Miranda, Casal Centeio e São Caetano - 2.
+f) Número máximo de pisos na Azinhaga, [nome], [nome] - 2.
 
 3 - Quando a área da parcela destinada a equipamento for superior a 1 ha, são admitidos outros usos compatíveis, para comércio ou serviços, desde que estes não ocupem mais de 10 % da área do prédio afecta a este uso.
 

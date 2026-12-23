@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 717/2001 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 6 de Março de 2001, no uso das competências delegadas:
 
-Susana Maria Roncon de Sousa - nomeada definitivamente, precedida de concurso, no lugar de assistente de imuno-hemoterapia, da carreira médica hospitalar, em regime de dedicação exclusiva com quarenta e duas horas semanais, do quadro de pessoal deste Centro.
+[nome] - nomeada definitivamente, precedida de concurso, no lugar de assistente de imuno-hemoterapia, da carreira médica hospitalar, em regime de dedicação exclusiva com quarenta e duas horas semanais, do quadro de pessoal deste Centro.
 
-Almerinda Estrela Cardoso Paulino - promovida, precedida de concurso, no lugar de técnica superior de 1.ª classe da carreira de técnico superior de serviço social do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data de aceitação no novo lugar.
+[nome] - promovida, precedida de concurso, no lugar de técnica superior de 1.ª classe da carreira de técnico superior de serviço social do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data de aceitação no novo lugar.
 
-Alberto Manuel Sotto Mayor Júnior - nomeado em comissão de serviço, precedido de concurso, no lugar de motorista de ligeiros do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação no novo lugar.
+[nome] - nomeado em comissão de serviço, precedido de concurso, no lugar de motorista de ligeiros do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação no novo lugar.
 
 7 de Março de 2001. - A Administradora-Delegada, Elizabete Castela.

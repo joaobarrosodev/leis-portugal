@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Deliberação n.º 139/2000 - AP. - Por deliberação do conselho de administra�
 
 Renovados, pelo período de seis meses, a partir das datas indicadas, os contratos de trabalho a termo certo, celebrados ao abrigo do n.º 1 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com os seguintes auxiliares de acção médica:
 
-Maria Manuela Barbosa Costa - 10 de Novembro de 1999.
+[nome] - 10 de Novembro de 1999.
 
-Isabel Maria Paiva Serôdio - 26 de Novembro de 1999.
+[nome] - 26 de Novembro de 1999.
 
-José Seguro da Silva Vicente - 14 de Dezembro de 1999.
+[nome] - 14 de Dezembro de 1999.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

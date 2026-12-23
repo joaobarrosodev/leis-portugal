@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1829541:por
 title: Portaria n.º 267/2012
 short_title: null
-summary: Nomeia o capitão-de-fragata M Paulo Manuel Gonçalves da Silva para o cargo de capitão do Porto de Viana do Castelo
+summary: Nomeia o capitão-de-fragata M [nome] para o cargo de capitão do Porto de Viana do Castelo
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 267/2012
 
-Manda o Chefe do Estado-Maior da Armada, nomear o 21384 Capitão-de-fragata da classe de Marinha Paulo Manuel Gonçalves da Silva, para o cargo de capitão do Porto de Viana do Castelo, em substituição do 20883 Capitão-de-mar-e-guerra da classe de Marinha Vítor Manuel Martins dos Santos, que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
+Manda o Chefe do Estado-Maior da Armada, nomear o [número] Capitão-de-fragata da classe de Marinha [nome], para o cargo de capitão do Porto de Viana do Castelo, em substituição do [número] Capitão-de-mar-e-guerra da classe de Marinha [nome], que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
 
 18-07-2011. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ validation:
 
 # Regulamento n.º 1675/2026
 
-José Fernando Faria Gonçalves da Costa, Presidente da Junta de Freguesia de Navió e Vitorino dos Piães, Concelho de Ponte de Lima, torna público que, a Assembleia de Freguesia, na sua sessão extraordinária de 20 de novembro de 2026, aprovou o Regulamento e Tabela Geral de Taxas e Licenças da Freguesia de Navió e Vitorino dos Piães, nos termos da proposta da Junta de Freguesia de 24 de setembro de 2026, que foi submetido a consulta pública de 04 de agosto de 2026 a 15 de setembro de 2026, publicado no Diário da República, 2.ª série, n.º 149, sob o [Aviso n.º 19376/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/19376-2026-1154234887), de 04 de agosto de 2026, em cumprimento com as disposições legais, nomeadamente no artigo 101.º do Código do Procedimento Administrativo, também designado de CPA.
+José Fernando Faria Gonçalves da Costa, Presidente da Junta de Freguesia de [nome], Concelho de Ponte de Lima, torna público que, a Assembleia de Freguesia, na sua sessão extraordinária de 20 de novembro de 2026, aprovou o Regulamento e Tabela Geral de Taxas e Licenças da Freguesia de Navió e Vitorino dos Piães, nos termos da proposta da Junta de Freguesia de 24 de setembro de 2026, que foi submetido a consulta pública de 04 de agosto de 2026 a 15 de setembro de 2026, publicado no Diário da República, 2.ª série, n.º 149, sob o [Aviso n.º 19376/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/19376-2026-1154234887), de 04 de agosto de 2026, em cumprimento com as disposições legais, nomeadamente no artigo 101.º do Código do Procedimento Administrativo, também designado de CPA.
 
 Considerando a normal atividade e finalidade dos serviços da Freguesia de Navió e Vitorino dos Piães, à luz do respetivo enquadramento jurídico, foi elaborado e publicitado o presente Regulamento.
 
@@ -378,7 +380,7 @@ d) d é a taxa de incentivo ou desincentivo, por parte da Junta de Freguesia, co
 
 ###### Artigo 12.º — Mercados e Feiras
 
-A Junta de Freguesia de Navió e Vitorino dos Piães cobra taxas mediante a realização de mercados e feiras na Freguesia, por m2/dia, com a seguinte fórmula:
+A Junta de Freguesia de [nome] cobra taxas mediante a realização de mercados e feiras na Freguesia, por m2/dia, com a seguinte fórmula:
 
 TCIJF = (cm × co) + d
 
@@ -584,7 +586,7 @@ Só serão aplicados a favor do Estado (v.g. imposto de selo), ou de outras enti
 
 1 - No tratamento de todas as informações e dados que lhe são apresentadas ao abrigo do presente regulamento, a Freguesia de Navió e Vitorino dos Piães garante o cumprimento integral da legislação e regulamentos aplicáveis, designadamente a [Lei n.º 26/2016](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), de 22 de agosto, o Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, da Diretiva (UE) 2016/943 do Parlamento Europeu e do Conselho, de 8 de junho de 2016, e as deliberações que contenham recomendações da Comissão Nacional de Proteção dos Dados Pessoais e da Comissão de Acesso aos Documentos Administrativos.
 
-2 - Os serviços da Junta de Freguesia de Navió e Vitorino dos Piães podem apresentar a documentação solicitada em duas versões, em que uma contém a totalidade da informação para consulta e utilização da Junta de Freguesia e a outra contém a versão expurgada de dos conteúdos considerados sensíveis, confidencialidade, para publicação ou consulta de terceiros.
+2 - Os serviços da Junta de Freguesia de [nome] podem apresentar a documentação solicitada em duas versões, em que uma contém a totalidade da informação para consulta e utilização da Junta de Freguesia e a outra contém a versão expurgada de dos conteúdos considerados sensíveis, confidencialidade, para publicação ou consulta de terceiros.
 
 ### CAPÍTULO IV — DISPOSIÇÕES FINAIS
 
@@ -725,6 +727,6 @@ Nota. - Para utilização das instalações da Freguesia, fica sujeita a verific
 
 * a) Incluído à taxa normal; b) Incluído à taxa reduzida; c) Isento; d) não Sujeito; e) Acresce à taxa normal; f) Acresce à taxa reduzida.
 
-25 de novembro de 2026. - O Presidente da Junta de Freguesia de Navió e Vitorino dos Piães, José Fernando Faria Gonçalves da Costa.
+25 de novembro de 2026. - O Presidente da Junta de Freguesia de [nome], José Fernando Faria Gonçalves da Costa.
 
 320068819

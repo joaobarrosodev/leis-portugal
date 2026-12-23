@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:912293973:por
 title: Regulamento n.º 410/2025
 short_title: null
-summary: Revogação do Regulamento de Venda de Lotes de Terreno da Unidade X da Zona A do Plano Geral de Urbanização da Praia
-  e Lagoa de Mira.
+summary: Revogação do Regulamento de Venda de Lotes de Terreno da Unidade X da Zona A do Plano Geral de Urbanização da [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,19 +96,19 @@ validation:
 
 # Regulamento n.º 410/2025
 
-Revogação do Regulamento de Venda de Lotes de Terreno da Unidade X da Zona A do Plano Geral de Urbanização da Praia e Lagoa de Mira
+Revogação do Regulamento de Venda de Lotes de Terreno da Unidade X da Zona A do Plano Geral de Urbanização da [nome]
 
 Artur Jorge Ribeiro Fresco, Presidente da Câmara Municipal de Mira:
 
-Faz público, nos termos e para os efeitos do disposto o artigo 56.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e nos termos do artigo 139.º do Código do Procedimento Administrativo, que a Assembleia Municipal de Mira, no uso da competência que lhe é conferida pela alínea g) do n.º 1 do artigo 25.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovou na sua sessão ordinária de 26 de fevereiro de 2025, sob proposta da Câmara Municipal de Mira aprovada em reunião ordinária pública de 12 de fevereiro de 2025, a revogação do Regulamento de Venda de Lotes de Terreno da Unidade X da Zona A do Plano Geral de Urbanização da Praia e Lagoa de Mira que entrará em vigor no dia seguinte ao da sua publicação na 2.ª série do Diário da República e que aqui se publica.
+Faz público, nos termos e para os efeitos do disposto o artigo 56.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e nos termos do artigo 139.º do Código do Procedimento Administrativo, que a Assembleia Municipal de Mira, no uso da competência que lhe é conferida pela alínea g) do n.º 1 do artigo 25.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovou na sua sessão ordinária de 26 de fevereiro de 2025, sob proposta da Câmara Municipal de Mira aprovada em reunião ordinária pública de 12 de fevereiro de 2025, a revogação do Regulamento de Venda de Lotes de Terreno da Unidade X da Zona A do Plano Geral de Urbanização da [nome] que entrará em vigor no dia seguinte ao da sua publicação na 2.ª série do Diário da República e que aqui se publica.
 
 19 de março de 2025. - O Presidente da Câmara Municipal, Artur Jorge Ribeiro Fresco.
 
-Regulamento de Venda de Lotes de Terreno da Unidade X da Zona A do Plano Geral de Urbanização da Praia e Lagoa de Mira
+Regulamento de Venda de Lotes de Terreno da Unidade X da Zona A do Plano Geral de Urbanização da [nome]
 
 Nota Justificativa
 
-O Regulamento de Venda de Lotes de Terreno da Unidade X da Zona A do Plano Geral de Urbanização da Praia e Lagoa de Mira, aprovado pela Assembleia Municipal na sua sessão ordinária realizada em 8 de janeiro 1992, estabeleceu o procedimento de venda de lotes na Unidade X da Zona A do Plano Geral de Urbanização da Praia e Lagoa de Mira, nunca tendo sido alterado até à data.
+O Regulamento de Venda de Lotes de Terreno da Unidade X da Zona A do Plano Geral de Urbanização da [nome], aprovado pela Assembleia Municipal na sua sessão ordinária realizada em 8 de janeiro 1992, estabeleceu o procedimento de venda de lotes na Unidade X da Zona A do Plano Geral de Urbanização da [nome], nunca tendo sido alterado até à data.
 
 Decorridos cerca de 32 anos após a sua aprovação, foi possível constatar que estamos perante um regulamento anacrónico, que faz todo o sentido revogar, não deixando, contudo, de ter em consideração os direitos anteriormente adquiridos pelos proprietários dos lotes e principalmente a salvaguarda do interesse público neste âmbito, principalmente no que respeita às atribuições dos Municípios no âmbito da habitação.
 
@@ -121,7 +122,7 @@ Ao abrigo do estatuído no artigo 241.º da Constituição, conjugado com o n.º
 
 ###### Artigo 1.º — Revogação
 
-É expressamente revogado o Regulamento de Venda de Lotes de Terreno da Unidade X da Zona A do Plano Geral de Urbanização da Praia e Lagoa de Mira, aprovado pela Assembleia Municipal em 8 de janeiro 1992.
+É expressamente revogado o Regulamento de Venda de Lotes de Terreno da Unidade X da Zona A do Plano Geral de Urbanização da [nome], aprovado pela Assembleia Municipal em 8 de janeiro 1992.
 
 ###### Artigo 2.º — Revogação expressa
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,15 +111,15 @@ Foi ainda deliberada a afetação dos trabalhadores conforme o Mapa de Pessoal a
 
 Tiago João Matos Rodrigues, Presidente da Comissão de Extinção;
 
-Sandra da Luz da Cunha Martins, Vogal;
+[nome], Vogal;
 
-António Ricardo da Silva Gonçalves Carneiro, Vogal;
+[nome], Vogal;
 
-Abílio de Castro Rodrigues Piairo, Vogal; - David Pereira Dinis, Vogal;
+[nome], Vogal; - [nome], Vogal;
 
-Francisco Bruno da Silva Oliveira, Vogal;
+[nome], Vogal;
 
-Anselmo Rodrigues Martins, Vogal.
+[nome], Vogal.
 
 Os documentos seguintes constituem anexos integrantes da presente publicação, elaborados e aprovados pela Comissão de Extinção e ratificados pela Assembleia de Freguesia, nos termos da [Lei n.º 25-A/2025](https://diariodarepublica.pt/dr/detalhe/lei/25-a-2025-910933580), de 13 de março.
 
@@ -147,7 +149,7 @@ Bens Móveis
 
 1 Altar de Mármore
 
-1 Mixing Console Yamaha MG 12XU
+1 [nome] 12XU
 
 1 Perception Wireless - Microfone
 
@@ -219,7 +221,7 @@ Impressora HP Deskjet1510
 
 Impressora Lexmark 3200
 
-Impressora Oki MC360
+[nome] MC360
 
 Modem Meo
 
@@ -249,13 +251,13 @@ TV LG Preta
 
 Telefone Alcatel
 
-Trator Landini H, matrícula 98-JE-29
+Trator Landini H, matrícula [número]
 
 Três pás
 
-UPS Ondyne Aladin 600 VA
+UPS [nome] 600 VA
 
-UPS Powmax Datasafe 420VA
+UPS [nome] 420VA
 
 Um ficheiro metálico
 
@@ -271,7 +273,7 @@ Máquina de cortar relva Balcão de atendimento
 
 Duas cadeiras de espera
 
-Armário com oito divisões IKEA Kallax
+Armário com oito divisões [nome]
 
 ## ANEXO II — Inventário de bens a transferir para a Freguesia de Sande São Clemente
 
@@ -281,9 +283,9 @@ Prédio Urbano, sede da Junta de Freguesia, situado na Rua Nossa Senhora da Saú
 
 Prédio Urbano com terreno logradouro, situado na Rua do Tapado n.º 156, art. n.º 522
 
-Prédio Urbano com terreno logradouro, situado na Rua do Panco n.º56, art. n.º 649
+Prédio Urbano com terreno logradouro, situado na Rua [morada], art. n.º 649
 
-Prédio Urbano com terreno logradouro, situado na Rua Escola de Vieite n.º260, art. n.º 494
+Prédio Urbano com terreno logradouro, situado na Rua [morada], art. n.º 494
 
 Prédio Urbano com Capela Mortuária e parque de estacionamento, situado na Rua das Quintães, art. n.º 174
 
@@ -311,7 +313,7 @@ Cinquenta e cinco Sepulturas para venda
 
 Bens Móveis
 
-Autocarro de passageiros da marca MAN cinquenta e cinco lugares, matrícula 42-LL-73
+Autocarro de passageiros da marca MAN cinquenta e cinco lugares, matrícula [número]
 
 Fotocopiadora marca MITA DCI 1560
 
@@ -319,7 +321,7 @@ Máquina de plastificar documentos
 
 Máquina de corte de cantos
 
-Caixa CPU Marca Nexus Cor Preta
+Caixa [nome]
 
 Monitor marca Asus Cor Preta
 
@@ -367,7 +369,7 @@ Estante expositora com pastas de vidro
 
 Estantes em dexion para arquivo
 
-Armário com oito divisões IKEA Kallax
+Armário com oito divisões [nome]
 
 Armário de arquivo
 
@@ -419,17 +421,17 @@ Freguesia de Sande Vila Nova - Freguesia de Sande São Clemente
 
 Comissão de Extinção:
 
-Presidente: Tiago João Matos Rodrigues
+Presidente: [nome]
 
-Vogal: Sandra da Luz da Cunha Martins
+Vogal: [nome]
 
-Vogal: António Ricardo da Silva Gonçalves Carneiro
+Vogal: [nome]
 
-Vogal: Abílio de Castro Rodrigues Piairo - Vogal: David Pereira Dinis
+Vogal: [nome] - Vogal: [nome]
 
-Vogal: Francisco Bruno da Silva Oliveira
+Vogal: [nome]
 
-Vogal: Anselmo Rodrigues Martins
+Vogal: [nome]
 
 II. Mapa de Direitos e Obrigações
 

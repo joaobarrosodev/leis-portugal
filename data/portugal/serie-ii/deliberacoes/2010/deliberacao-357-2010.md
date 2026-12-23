@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1401826:por
 title: Deliberação n.º 357/2010
 short_title: null
-summary: Delegação de competências do conselho de gestão na Prof.ª Doutora Teresa Margarida Lopes da Silva Mouga, directora
-  da ESTM
+summary: Delegação de competências do conselho de gestão na Prof.ª [nome], directora da ESTM
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -137,7 +138,7 @@ vi. As normas constantes dos artigos 35.º a 41.º do CPA;
 
 O conselho de gestão do Instituto Politécnico de Leiria, reunido em 3 de Fevereiro de 2010, delibera:
 
-1 - Delegar na Professora Doutora Teresa Margarida Lopes da Silva Mouga, Directora da ESTM, as competências para:
+1 - Delegar na Professora [nome], Directora da ESTM, as competências para:
 
 1.1 - No âmbito da gestão financeira:
 

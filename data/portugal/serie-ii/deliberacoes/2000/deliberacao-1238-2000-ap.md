@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1238/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 30 de Maio de 2000:
 
-Ana Cristina Pereira Lopes Ferreira, enfermeira, nível 1, do quadro de pessoal dos Hospitais da Universidade de Coimbra - nomeada, precedendo concurso público, enfermeira, nível 1, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu, por urgente conveniência de serviço, com efeitos a partir de 17 de Julho de 2000, com exoneração das anteriores funções nesta data. (Isento de visto do Tribunal de Contas.)
+[nome], enfermeira, nível 1, do quadro de pessoal dos Hospitais da Universidade de Coimbra - nomeada, precedendo concurso público, enfermeira, nível 1, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu, por urgente conveniência de serviço, com efeitos a partir de 17 de Julho de 2000, com exoneração das anteriores funções nesta data. (Isento de visto do Tribunal de Contas.)
 
 14 de Junho de 2000. - O Chefe de Repartição de Pessoal, António Martins da Silva.

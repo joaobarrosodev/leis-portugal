@@ -4,7 +4,7 @@ id: pt:dre:3418506:por
 title: Declaração de Rectificação n.º 594/2011
 short_title: null
 summary: Rectificação do aviso n.º 4660/2011, publicado no Diário da República, 2.ª série, n.º 32, de 15 de Fevereiro de 2011,
-  referente à renovação da comissão de serviço de Nuno de Albuquerque Pereira Cardoso de Barros
+  referente à renovação da comissão de serviço de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 594/2011
 
-Por ter saído com inexactidão o aviso n.º 4660/2011, publicado no Diário da República, 2.ª série, n.º 32, de 15 de Fevereiro de 2011, procede-se à rectificação do mesmo. Assim, onde se lê «foi renovada a comissão de serviço a Nuno de Albuquerque Pereira Cardoso de Barros (79527), no cargo de Chefe de Divisão Municipal de Património e Aprovisionamento» deve ler-se «foi renovada a comissão de serviço a Nuno de Albuquerque Pereira Cardoso de Barros (79527), no cargo de chefe de divisão Municipal de Gestão e Avaliação do Património».
+Por ter saído com inexactidão o aviso n.º 4660/2011, publicado no Diário da República, 2.ª série, n.º 32, de 15 de Fevereiro de 2011, procede-se à rectificação do mesmo. Assim, onde se lê «foi renovada a comissão de serviço a [nome] ([número]), no cargo de Chefe de Divisão Municipal de Património e Aprovisionamento» deve ler-se «foi renovada a comissão de serviço a [nome] ([número]), no cargo de chefe de divisão Municipal de Gestão e Avaliação do Património».
 
 28 de Fevereiro de 2011. - A Directora de Departamento Municipal de Gestão de Recursos Humanos, Verónica Torgal Ferreira.
 

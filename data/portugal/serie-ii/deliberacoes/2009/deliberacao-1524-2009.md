@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Nos termos e ao abrigo do disposto nos artigos 35.º, 36.º e 40.º do Código d
 
 I - Revogar a deliberação n.º 344/2009, publicada no Diário da República, 2.ª Série, n.º 21, de 30 de Janeiro.
 
-II - Delegar na Presidente do Conselho Directivo do Instituto de Gestão do Fundo Social Europeu, I. P., Rosa Maria Simões da Silva, os poderes necessários para a prática dos seguintes actos:
+II - Delegar na Presidente do Conselho Directivo do Instituto de Gestão do Fundo Social Europeu, I. P., [nome], os poderes necessários para a prática dos seguintes actos:
 
 1) Submeter à aprovação do membro do Governo competente os planos anuais e plurianuais de actividades, bem como os respectivos relatórios de execução e o balanço social, propor as formas de financiamento mais adequadas e definir e implementar o programa de desenvolvimento do serviço avaliando-o e corrigindo-o em função dos indicadores de gestão recolhidos;
 
@@ -132,7 +134,7 @@ II - Delegar na Presidente do Conselho Directivo do Instituto de Gestão do Fund
 
 10) Assinar a correspondência e expediente necessários ao bom funcionamento dos serviços que superintende, cumprindo as normas legais e de relacionamento interinstitucional.
 
-III - Delegar no Vogal do Conselho Directivo do IGFSE, Joaquim Rafael Costa de Oliveira Moura, os poderes necessários para a prática dos seguintes actos:
+III - Delegar no Vogal do Conselho Directivo do IGFSE, [nome], os poderes necessários para a prática dos seguintes actos:
 
 1) Despachar e decidir os assuntos relativos à Unidade de Sistemas de Informação e à Unidade de Apoio à Gestão;
 
@@ -158,7 +160,7 @@ III - Delegar no Vogal do Conselho Directivo do IGFSE, Joaquim Rafael Costa de O
 
 5.7) Autorizar a constituição do fundo de maneio.
 
-IV - Delegar na Vogal do Conselho Directivo do IGFSE, Maria Manuela do Nascimento Roseiro, os poderes necessários para a prática dos seguintes actos:
+IV - Delegar na Vogal do Conselho Directivo do IGFSE, [nome], os poderes necessários para a prática dos seguintes actos:
 
 1) Despachar e decidir os assuntos relativos à Unidade de Auditoria e à Unidade Jurídica e Contencioso;
 
@@ -172,13 +174,13 @@ V - No uso da faculdade conferida pelo n.º 2 do artigo 36.º do Código do Proc
 
 VI - A delegação de poderes a que se refere a presente deliberação entende-se sempre feita sem prejuízo dos poderes de avocação e supervisão.
 
-VII - Ao abrigo do disposto no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, conferir mandato em representação do Conselho Directivo do IGFSE à licenciada Rosa Maria Simões da Silva e, nas suas ausências, faltas ou impedimentos, sucessivamente, aos licenciados Joaquim Rafael Costa de Oliveira Moura e Maria Manuela do Nascimento Roseiro, para a movimentação electrónica das contas abertas pelo IGFSE no Instituto de Gestão da Tesouraria e do Crédito Público, I.P. em execução do regime da tesouraria do Estado, aprovado pelo [Decreto-Lei n.º 191/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-1999-310379), de 5 de Junho, sem prejuízo da observância prévia das disposições legais em matéria de autorização de despesas.
+VII - Ao abrigo do disposto no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, conferir mandato em representação do Conselho Directivo do IGFSE à licenciada [nome] e, nas suas ausências, faltas ou impedimentos, sucessivamente, aos licenciados [nome], para a movimentação electrónica das contas abertas pelo IGFSE no Instituto de Gestão da Tesouraria e do Crédito Público, I.P. em execução do regime da tesouraria do Estado, aprovado pelo [Decreto-Lei n.º 191/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-1999-310379), de 5 de Junho, sem prejuízo da observância prévia das disposições legais em matéria de autorização de despesas.
 
 VIII - No uso dos poderes conferidos pelos n.os 1 e 3 do artigo 41.º do Código do Procedimento Administrativo:
 
-1) Nos casos de ausência, falta ou impedimento da Presidente do Conselho Directivo, designar como seus substitutos, sucessivamente, o Vogal Joaquim Rafael Costa de Oliveira Moura e a Vogal Maria Manuela do Nascimento Roseiro.
+1) Nos casos de ausência, falta ou impedimento da Presidente do Conselho Directivo, designar como seus substitutos, sucessivamente, o Vogal [nome] e a Vogal [nome].
 
-2) As ausências, faltas ou impedimentos de algum dos Vogais são supridas, sucessivamente, pela Presidente do Conselho Directivo e pelo Vogal presente, com excepção das situações a que se refere o n.º 3 do ponto IV, em que a Vogal Maria Manuela do Nascimento Roseiro é substituída, exclusivamente, pelo Vogal Joaquim Rafael Costa de Oliveira Moura.
+2) As ausências, faltas ou impedimentos de algum dos Vogais são supridas, sucessivamente, pela Presidente do Conselho Directivo e pelo Vogal presente, com excepção das situações a que se refere o n.º 3 do ponto IV, em que a Vogal [nome] é substituída, exclusivamente, pelo Vogal [nome].
 
 IX - A presente deliberação produz efeitos a 7 de Maio de 2009.
 

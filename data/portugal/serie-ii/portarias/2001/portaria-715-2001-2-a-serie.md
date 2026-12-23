@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 715/2001 (2.ª série)
 
-Portaria n.º 715/2001 (2.ª série). - Por despacho de 13 de Março de 2001 do general chefe do Estado-Maior do Exército foi reconstituída a carreira, nos diferentes postos, por se encontrar abrangido pelos artigos 1º, 2.º e 6.º da [Lei n.º 43/99](https://diariodarepublica.pt/dr/detalhe/lei/43-1999-308518), de 11 de Junho, regulamentada pelo [Decreto-Lei n.º 197/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2000-330219), de 24 de Agosto, do SMOR INF 02332065, Henrique António Silvestre.
+Portaria n.º 715/2001 (2.ª série). - Por despacho de 13 de Março de 2001 do general chefe do Estado-Maior do Exército foi reconstituída a carreira, nos diferentes postos, por se encontrar abrangido pelos artigos 1º, 2.º e 6.º da [Lei n.º 43/99](https://diariodarepublica.pt/dr/detalhe/lei/43-1999-308518), de 11 de Junho, regulamentada pelo [Decreto-Lei n.º 197/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2000-330219), de 24 de Agosto, do SMOR INF [número], [nome].
 
 Com a aplicação da citada lei compete-lhe a reconstituição de carreira conforme se indica:
 
@@ -115,7 +117,7 @@ Tem direito à atribuição da gratificação de pára-quedista na totalidade (7
 
 Conta a antiguidade no posto de sargento-mor desde 1 de Novembro de 1992, tem direito aos vencimentos do novo posto, após a revisão, desde 1 de Setembro de 2000, nos termos do artigo 4.º do [Decreto-Lei n.º 197/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2000-330219), de 24 de Agosto. Fica integrado no escalão 2 da estrutura remuneratória no posto de sargento-mor, em conformidade com o disposto no n.º 2 do artigo 3.º, conjugado com a alínea c) do n.º 3 do artigo 25.º, ambos do [Decreto-Lei n.º 329/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/329-1999-434002), de 18 de Agosto.
 
-Fica posicionado na escala de antiguidade do quadro especial de infantaria no posto de SMOR à esquerda do SMOR INF 06432366, José Fernandes Cavaleiro, e à direita do SMOR INF 88036460, Salvador Carrazedo Saldanha.
+Fica posicionado na escala de antiguidade do quadro especial de infantaria no posto de SMOR à esquerda do SMOR INF [número], [nome], e à direita do SMOR INF [número], [nome].
 
 Mantém a situação de reserva desde 19 de Fevereiro de 2001.
 

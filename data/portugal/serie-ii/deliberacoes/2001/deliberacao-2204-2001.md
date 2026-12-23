@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Deliberação n.º 2204/2001
 
-Deliberação n.º 2204/2001. - No seguimento da deliberação n.º 19 deste conselho directivo e em face da demissão do presidente, Dr. João António Fernandes Pedroso, e por não se encontrar ainda nomeado o presidente deste Instituto, delibera-se:
+Deliberação n.º 2204/2001. - No seguimento da deliberação n.º 19 deste conselho directivo e em face da demissão do presidente, Dr. [nome], e por não se encontrar ainda nomeado o presidente deste Instituto, delibera-se:
 
-Nos termos do disposto no artigo 35.º, n.º 2, do Código do Procedimento Administrativo, e no n.º 4 do artigo 38.º do [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, que aprova os Estatutos do Instituto de Solidariedade e Segurança Social, delegar nos vice-presidentes do conselho directivo, Dr. Manuel António Martins Alves e Dr. Luís Manuel de Carvalho Carito, até à entrada em vigor dos regulamentos de pessoal do Instituto de Solidariedade e Segurança Social, a nomeação e fixação de remuneração de assessores e secretariado especializado, em comissão de serviço, nos termos da citada norma dos Estatutos do Instituto de Solidariedade e Segurança Social.
+Nos termos do disposto no artigo 35.º, n.º 2, do Código do Procedimento Administrativo, e no n.º 4 do artigo 38.º do [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, que aprova os Estatutos do Instituto de Solidariedade e Segurança Social, delegar nos vice-presidentes do conselho directivo, Dr. [nome]. [nome], até à entrada em vigor dos regulamentos de pessoal do Instituto de Solidariedade e Segurança Social, a nomeação e fixação de remuneração de assessores e secretariado especializado, em comissão de serviço, nos termos da citada norma dos Estatutos do Instituto de Solidariedade e Segurança Social.
 
 29 de Março de 2001. - O Conselho Directivo: (Assinaturas ilegíveis.)

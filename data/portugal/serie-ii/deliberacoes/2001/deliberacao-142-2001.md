@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ validation:
 
 Deliberação n.º 142/2001. - Em cumprimento do preceituado no artigo 38.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, faz-se pública a lista de classificação final (homologada por deliberação de 16 de Janeiro de 2001 do conselho de administração) relativa ao concurso interno geral de acesso à categoria de enfermeiro especialista em enfermagem de saúde mental e psiquiátrica (concurso E), para provimento de uma vaga, do quadro de pessoal de enfermagem do Hospital de Garcia de Orta, aberto por aviso publicado no Diário da República, 2.ª série, n.º 108, de 10 de Maio de 2000, rectificado pelo aviso publicado no Diário da República, 2.ª série, n.º 144, de 24 de Junho de 2000:
 
-1.º Carlos Lopes Alves Henriques Pina David - 16,7 valores.
+1.º [nome] - 16,7 valores.
 
-2.º Lino Alexandre Andrade Martins dos Ramos - 14,7 valores.
+2.º [nome] - 14,7 valores.
 
 Nos termos do n.º 1 do artigo 39.º do mesmo decreto-lei, os candidatos dispõem de 10 dias úteis, contados nos termos do CPA para recorrerem, com efeito suspensivo, para o Secretário de Estado dos Recursos Humanos e da Modernização da Saúde.
 
-22 de Janeiro de 2001. - A Técnica Superior, Elsa Mesquita.
+22 de Janeiro de 2001. - A Técnica Superior, [nome].

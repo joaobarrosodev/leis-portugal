@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Assim:
 
 Nos termos do n.º 1 do artigo 18.º da [Lei n.º 77/2013](https://diariodarepublica.pt/dr/detalhe/lei/77-2013-503832), de 21 de novembro, e da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Designar fiscal único da Comissão para o Acompanhamento dos Auxiliares da Justiça a sociedade de revisores oficiais de contas Esteves, Pinho & Associados, SROC, inscrita na Ordem dos Revisores Oficiais de Contas sob o n.º 192, registada na Comissão de Mercado de Valores Mobiliários com o n.º 9183, e com o número de pessoa coletiva n.º 507 111 931, representada pelo revisor oficial de contas, Rui Manuel Correia de Pinho, inscrito na referida Ordem com o n.º 989, cuja idoneidade, independência e experiência em matéria de fiscalização de entidades públicas adequadas ao exercício das funções são evidenciadas na nota curricular em anexo à presente resolução e da qual faz parte integrante, por um período de três anos, não renovável.
+1 - Designar fiscal único da Comissão para o Acompanhamento dos Auxiliares da Justiça a sociedade de revisores oficiais de contas Esteves, Pinho & Associados, SROC, inscrita na Ordem dos Revisores Oficiais de Contas sob o n.º 192, registada na Comissão de Mercado de Valores Mobiliários com o n.º 9183, e com o número de pessoa coletiva n.º [número], representada pelo revisor oficial de contas, [nome], inscrito na referida Ordem com o n.º [número], cuja idoneidade, independência e experiência em matéria de fiscalização de entidades públicas adequadas ao exercício das funções são evidenciadas na nota curricular em anexo à presente resolução e da qual faz parte integrante, por um período de três anos, não renovável.
 
 2 - Determinar que a remuneração do fiscal único corresponde a metade do vencimento mensal previsto para um titular de cargo de direção superior de 1.º grau da Administração Pública, pago 12 vezes por ano.
 
@@ -109,36 +111,6 @@ Nos termos do n.º 1 do artigo 18.º da [Lei n.º 77/2013](https://diariodarepub
 
 ## ANEXO — Nota curricular
 
-Nome: Rui Manuel Correia de Pinho
-
-Data de nascimento: [data]
-
-Percurso e experiência profissional:
-
-De outubro de 2004 até à data: revisor oficial de contas e Sócio na Esteves, Pinho & Associados, SROC, membro independente da BKR International;
-
-De outubro de 2004 até à data: sócio na INOBEST - Assessoria e Consultoria de Gestão, Lda.;
-
-Entre 2004 e 2009: controlador-relator no âmbito do controlo de qualidade na Ordem dos Revisores Oficiais de Contas;
-
-Entre 1998 e 2008: docente no ISAG - Instituto Superior de Administração e Gestão na licenciatura em Gestão, ramo de Auditoria, e em diversas pós-graduações na área financeira e de gestão;
-
-Entre 2003 e 2006: membro do grupo de trabalho das entidades públicas, administrativas e empresariais na Ordem dos Revisores Oficiais de Contas;
-
-De maio de 1994 a agosto de 2004: atingiu a categoria de senior manager na área de consultoria de gestão e financeira da PricewaterhouseCoopers (PwC). Após habilitação como Revisor Oficial de Contas, em 1997, foi responsável por trabalhos de auditoria/revisão legal de contas, bem como por trabalhos de auditoria informática;
-
-De setembro de 1989 e abril de 1994: atingiu a categoria de manager na área de auditoria da Coopers & Lybrand (atual PwC).
-
-Formação académica e profissional:
-
-Ao longo do seu percurso profissional tem participado em inúmeras formações profissionais, entre outras, nas áreas da gestão, contabilidade, auditoria, fiscalidade, financeira e sistemas de informação. Em termos académicos possui as seguintes habilitações:
-
-Pós-graduação em Marketing, Universidade Portucalense;
-
-Pós-graduação em Análise Financeira, IESF - Instituto de Estudos Superiores Financeiros e Fiscais;
-
-Licenciatura em Gestão de Empresas, Universidade Portucalense;
-
-Bacharelato em Contabilidade e Administração, ISCAP - Instituto Superior de Contabilidade e Administração do Porto.
+[…]
 
 208623352

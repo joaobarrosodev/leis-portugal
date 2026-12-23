@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 91/2002 (2.ª série)
 
-Portaria n.º 91/2002 (2.ª série). - Manda o Governo, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 7.º, n.º 1, alínea c), 8.º, 9.º e 10.º, n.º 2, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, e da [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de Novembro, com a nova redacção dada pela [Portaria n.º 1108/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1108-2000-593536), de 27 de Novembro, nomear o cidadão moçambicano João Absalame Mathe, portador do bilhete de identidade n.º [número], para o cargo de condutor do gabinete conjunto do adido de defesa junto da Embaixada de Portugal em Maputo, República de Moçambique.
+Portaria n.º 91/2002 (2.ª série). - Manda o Governo, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 7.º, n.º 1, alínea c), 8.º, 9.º e 10.º, n.º 2, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, e da [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de Novembro, com a nova redacção dada pela [Portaria n.º 1108/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1108-2000-593536), de 27 de Novembro, nomear o cidadão moçambicano [nome], portador do bilhete de identidade n.º [número], para o cargo de condutor do gabinete conjunto do adido de defesa junto da Embaixada de Portugal em Maputo, República de Moçambique.
 
 A presente portaria produz efeitos desde 1 de Novembro de 2001. (Isenta de visto do Tribunal de Contas.)
 

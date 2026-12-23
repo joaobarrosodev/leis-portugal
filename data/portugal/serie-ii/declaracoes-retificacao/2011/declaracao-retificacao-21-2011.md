@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,15 +102,15 @@ Presidente: Luís Manuel Carretas Grilo, Assistente Operacional.
 
 Vogais efectivos:
 
-1.º José Manuel Rebolo Ferreira, Aposentado da Função Pública;
+1.º [nome], Aposentado da Função Pública;
 
-2.º Cláudio José Marmelo Nascimento Carapuça, Técnico Superior;
+2.º [nome], Técnico Superior;
 
 Vogais suplentes:
 
-1.º Manuel António Rosa Caleira, Aposentado da Função Pública;
+1.º [nome], Aposentado da Função Pública;
 
-2.º João Ricardo Serra Charruadas, Empresário.»
+2.º [nome], Empresário.»
 
 deve ler-se:
 
@@ -118,15 +120,15 @@ Presidente: Luís Manuel Carretas Grilo, presidente da Junta.
 
 Vogais efectivos:
 
-1.º João Ricardo Serra Charruadas, secretário da Junta.
+1.º [nome], secretário da Junta.
 
-2.º Manuel António Rosa Caleira, tesoureiro da Junta.
+2.º [nome], tesoureiro da Junta.
 
 Vogais suplentes:
 
-1.º José Manuel Rebolo Ferreira, presidente de junta.
+1.º [nome], presidente de junta.
 
-2.º Cláudio José Marmelo Nascimento, presidente de junta.»
+2.º [nome], presidente de junta.»
 
 23 de Dezembro de 2010. - O Presidente, Luís Manuel Carretas Grilo.
 

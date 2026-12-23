@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,6 +130,6 @@ b) Segunda fase: massa de partículas em volume e opacidade dos gases de escape,
 
 15 - A presente deliberação produz efeitos após a data da sua publicação.
 
-15 de março de 2012. - O Conselho Diretivo: Carlos Alberto do Maio Correia, Presidente - Maria Isabel de Jesus da Silva Marques Vicente, Vice-Presidente.
+15 de março de 2012. - O Conselho Diretivo: [nome], Presidente - [nome], Vice-Presidente.
 
 205936226

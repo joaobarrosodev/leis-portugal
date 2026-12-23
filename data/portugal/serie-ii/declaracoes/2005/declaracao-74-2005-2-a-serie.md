@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 74/2005 (2.ª série)
 
-Declaração n.º 74/2005 (2.ª série). - Para os devidos efeitos se declara que o júri respeitante às provas de doutoramento requeridas por Rodrigo Aguiar Sobral de Alexandre Cunha, publicado no Diário da República, 2.ª série, n.º 48, de 9 de Março de 2005 (aviso n.º 2453/2005), inclui o Doutor Manuel Ferreira Patrício, professor catedrático da Universidade de Évora, como vogal.
+Declaração n.º 74/2005 (2.ª série). - Para os devidos efeitos se declara que o júri respeitante às provas de doutoramento requeridas por [nome], publicado no Diário da República, 2.ª série, n.º 48, de 9 de Março de 2005 (aviso n.º 2453/2005), inclui o Doutor [nome], professor catedrático da Universidade de Évora, como vogal.
 
 16 de Março de 2005. - O Director, Florêncio Leite.

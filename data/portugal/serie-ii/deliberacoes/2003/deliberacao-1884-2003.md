@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1884/2003
 
-Deliberação n.º 1884/2003. - O conselho administrativo da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, reunido em 9 de Outubro de 2003, deliberou delegar as seguintes competências no vice-presidente, licenciado António Francisco Costa Silva:
+Deliberação n.º 1884/2003. - O conselho administrativo da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, reunido em 9 de Outubro de 2003, deliberou delegar as seguintes competências no vice-presidente, licenciado [nome]:
 
 a) Promover e fiscalizar a arrecadação de receitas próprias;
 

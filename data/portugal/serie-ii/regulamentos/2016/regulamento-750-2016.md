@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:75045494:por
 title: Regulamento n.º 750/2016
 short_title: null
-summary: Regulamento de Acesso, Visita Pública e Cedência Temporária de Espaços do Palácio dos Marqueses de Pombal
+summary: Regulamento de Acesso, Visita Pública e Cedência Temporária de Espaços do [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,25 +108,25 @@ validation:
 
 # Regulamento n.º 750/2016
 
-Regulamento de Acesso, Visita Pública e Cedência Temporária de Espaços do Palácio dos Marqueses de Pombal
+Regulamento de Acesso, Visita Pública e Cedência Temporária de Espaços do [nome]
 
-O Palácio dos Marqueses de Pombal (PMP), parte integrante da antiga Quinta de Recreio da Casa Pombal, foi edificado no século XVIII, junto à Ribeira da Laje e no centro histórico de Oeiras, constituindo um património cultural de grande valor histórico, arquitetónico, artístico e paisagístico, que é propriedade do Município de Oeiras.
+O [nome] (PMP), parte integrante da antiga Quinta de Recreio da Casa Pombal, foi edificado no século XVIII, junto à Ribeira da Laje e no centro histórico de Oeiras, constituindo um património cultural de grande valor histórico, arquitetónico, artístico e paisagístico, que é propriedade do Município de Oeiras.
 
 A singularidade deste edifício, bem como dos seus jardins e terraços envolventes, entre os quais se destaca a denominada Casa da Pesca e a Cascata, estas localizadas na Quinta de Cima, conduziram à sua classificação em 1940 como Monumento Nacional, classificação esta que perdura por força do disposto no [Decreto n.º 39175](https://diariodarepublica.pt/dr/detalhe/decreto/39175-1953-528063), publicado no Diário do Governo, 1.ª série, n.º 77, de 17 de abril de 1953.
 
-O Palácio dos Marqueses de Pombal permanece como um testemunho da personalidade de Sebastião José de Carvalho e Melo, que pretendeu transformar toda esta área num espaço cultural de cariz profano, interligando num mesmo programa casa e jardins (LEITE; 1988, pp. 115, 200-201).
+O [nome] permanece como um testemunho da personalidade de [nome], que pretendeu transformar toda esta área num espaço cultural de cariz profano, interligando num mesmo programa casa e jardins (LEITE; 1988, pp. 115, 200-201).
 
-É na segunda metade do século XVIII que os edifícios, até então existentes na quinta, são objeto de profundas alterações e ampliações, associadas a uma campanha decorativa (azulejaria, estuques, frescos, conjuntos escultóricos) determinante para a valorização como Monumento Nacional do Palácio e Jardins dos Marqueses de Pombal.
+É na segunda metade do século XVIII que os edifícios, até então existentes na quinta, são objeto de profundas alterações e ampliações, associadas a uma campanha decorativa (azulejaria, estuques, frescos, conjuntos escultóricos) determinante para a valorização como Monumento Nacional do [nome].
 
-No mesmo período, para além da intervenção "monumental", o Marquês de Pombal e Conde de Oeiras leva a cabo uma exemplar estruturação funcional da sua propriedade, sustentada por um plano global integrador, o que viria a fundamentar o processo em curso para a classificação patrimonial do conjunto restante da quinta.
+No mesmo período, para além da intervenção "monumental", o [nome] de Oeiras leva a cabo uma exemplar estruturação funcional da sua propriedade, sustentada por um plano global integrador, o que viria a fundamentar o processo em curso para a classificação patrimonial do conjunto restante da quinta.
 
-Sebastião José de Carvalho e Melo pretendeu criar, não apenas mais uma quinta de recreio nos arredores de Lisboa que servisse os seus interesses culturais e eruditos, mas também uma exploração agrícola modelo (MATOS, 1989, pp. 367-369).
+[nome] pretendeu criar, não apenas mais uma quinta de recreio nos arredores de Lisboa que servisse os seus interesses culturais e eruditos, mas também uma exploração agrícola modelo (MATOS, 1989, pp. 367-369).
 
 Tratando-se de um dos mais importantes testemunhos da herança Pombalina, a sua fruição pelo público em geral é um imperativo cultural, histórico e estratégico do Município pretendendo afirmar a vivência da época pombalina como um distintivo turístico-cultural diferenciador do território concelhio.
 
 Com efeito, é possível compatibilizar a conservação e preservação do património cultural com a eficaz e racional utilização das instalações do PMP, através de um conjunto de princípios e normas que estabeleçam as condições de acesso, de permanência e de utilização, pelo público em geral, de modo a nele se desenvolver uma programação cultural e se prever a cedência de espaços a terceiros para a realização de eventos.
 
-O presente regulamento tem como objetivo disciplinar o acesso e utilização do Palácio dos Marqueses de Pombal, permitindo dar a conhecer a sua história e o seu património, assim como disponibilizar o seu espaço interior e exterior para a fruição cultural e para o lazer, através duma programação abrangente e diversificada.
+O presente regulamento tem como objetivo disciplinar o acesso e utilização do [nome], permitindo dar a conhecer a sua história e o seu património, assim como disponibilizar o seu espaço interior e exterior para a fruição cultural e para o lazer, através duma programação abrangente e diversificada.
 
 O projeto de regulamento foi submetido a apreciação pública durante trinta dias, mediante a publicitação do [Edital n.º 158/2015](https://diariodarepublica.pt/dr/detalhe/edital/158-2015-66640266), no Boletim Municipal de junho/julho de 2015, nos termos e para os efeitos do previsto no artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, por força das regras de aplicação no tempo constantes no n.º 1 do artigo 8.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), não se tendo recebido qualquer contributo.
 
@@ -138,7 +140,7 @@ O presente regulamento é elaborado ao abrigo do artigo 241.º da Constituição
 
 ###### Artigo 2.º — Objeto e âmbito de aplicação
 
-1 - O presente regulamento estabelece as normas de acesso, visita pública e cedência temporária da área delimitada como monumento nacional do Palácio dos Marqueses de Pombal (PMP), sito em Oeiras, no Largo Marquês de Pombal, propriedade do Município de Oeiras, constante da planta do Anexo I ao presente regulamento e que dele faz parte integrante.
+1 - O presente regulamento estabelece as normas de acesso, visita pública e cedência temporária da área delimitada como monumento nacional do [nome] (PMP), sito em Oeiras, no Largo Marquês de Pombal, propriedade do Município de Oeiras, constante da planta do Anexo I ao presente regulamento e que dele faz parte integrante.
 
 2 - O presente regulamento rege-se pelas bases da política e do regime de proteção e valorização do património cultural, nos termos da lei.
 
@@ -158,7 +160,7 @@ e) «Visita Encenada» - Visita na qual se efetua um percurso animado por recria
 
 f) «Visitas Guiadas» - Visitas conduzidas por guias especializados e destinadas ao público mais diverso que possibilitam uma melhor compreensão do valor histórico, arquitetónico, artístico e paisagístico do PMP.
 
-g) «Visita Livre» - Visita efetuada pelo visitante com recurso a um plano-guia e /ou um áudio guia nos jardins e Palácio dos Marqueses de Pombal.
+g) «Visita Livre» - Visita efetuada pelo visitante com recurso a um plano-guia e /ou um áudio guia nos jardins e [nome].
 
 h) «Visitas Temáticas» - Visitas subordinadas a um tema específico que contribui para uma melhor perceção e apreensão da vivência pombalina nomeadamente no âmbito de atividades socioculturais da época ou relacionados com produtos específicos.
 
@@ -364,7 +366,7 @@ iii) Adega.
 
 ###### Artigo 13.º — Horário de Funcionamento
 
-1 - O horário de funcionamento do Palácio dos Marqueses de Pombal é o seguinte:
+1 - O horário de funcionamento do [nome] é o seguinte:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2016/07/143000000/2343223438.pdf)
 
@@ -474,11 +476,11 @@ ii) Salão Nobre e Sala Anexa;
 
 iii) Sala das Tribunas;
 
-iv) Sala Verde e Sala Diana;
+iv) Sala Verde e [nome];
 
 v) Sala da Música;
 
-vi) Sala dos Reis e Sala Adjacente;
+vi) Sala dos [nome];
 
 vii) Sala de Jantar e Salas Anexas;
 
@@ -490,7 +492,7 @@ i) Terraço das Araucárias;
 
 ii) Jardins em frente à Casa do Morgadio;
 
-iii) Jardim em frente à Nora e Cascata dos Poetas;
+iii) Jardim em frente à [nome];
 
 iv) Jardim em frente à Adega;
 
@@ -546,7 +548,7 @@ Plateia - 35 pax.
 
 Dimensões: 33,55 m2.
 
-Sala Diana
+[nome]
 
 Capacidade:
 

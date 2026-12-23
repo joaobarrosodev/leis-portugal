@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,9 +156,9 @@ b) Residência da Escadaria constituído um único Bloco no Campus de Santa Apol
 
 c) Residência Gulbenkian com um único Bloco na Avenida Sá Carneiro n.º 320, 5300-252 Bragança;
 
-d) Residência Domus Universitária I constituído um único Bloco, na Rua Eng. º José Beca, n. º 18-24;
+d) Residência Domus Universitária I constituído um único Bloco, na Rua Eng. º [nome], n. º 18-24;
 
-e) Residência Domus Universitária II constituído um único Bloco - na Rua Serpa Pinto, n.º 22;
+e) Residência Domus Universitária II constituído um único Bloco - na Rua [morada];
 
 f) Pousadinha do Loreto, constituída por um edifício do tipo familiar na Rua a Rotunda Flor da Ponte 5300-271.
 

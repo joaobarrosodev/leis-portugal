@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2423/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 28 de Abril de 2005:
 
-Margarida Rosa de Sousa Vieira - ratificado o contrato de trabalho a termo certo para exercer funções inerentes à categoria de técnica superior de 2.ª classe, área de gestão, no serviço de âmbito sub-regional (sede), ao abrigo do n.º 5 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), por um período de três meses, o qual teve o seu início em 5 de Outubro de 2004. (Isento de fiscalização prévia.)
+[nome] - ratificado o contrato de trabalho a termo certo para exercer funções inerentes à categoria de técnica superior de 2.ª classe, área de gestão, no serviço de âmbito sub-regional (sede), ao abrigo do n.º 5 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), por um período de três meses, o qual teve o seu início em 5 de Outubro de 2004. (Isento de fiscalização prévia.)
 
 28 de Maio de 2005. - Pelo Coordenador, o Director de Serviços da Administração Geral, Virgílio Lopes Miguel.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1701496:por
 title: Deliberação n.º 193/2012
 short_title: null
-summary: Deliberação do conselho diretivo que autoriza a nomeação na categoria de assessor superior do funcionário Luís António
-  Lança Varela Pimentel
+summary: Deliberação do conselho diretivo que autoriza a nomeação na categoria de assessor superior do funcionário [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Deliberação n.º 193/2012
 
-Por deliberação do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., datada de 28 de outubro de 2010, foi autorizada a nomeação na categoria de Assessor Superior, da carreira de Técnico Superior de Saúde, ramo psicologia clínica, com efeitos a 31 de dezembro de 2008, por reclassificação profissional, o funcionário Luís António Lança Varela Pimentel, por aplicação do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de novembro.
+Por deliberação do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., datada de 28 de outubro de 2010, foi autorizada a nomeação na categoria de Assessor Superior, da carreira de Técnico Superior de Saúde, ramo psicologia clínica, com efeitos a 31 de dezembro de 2008, por reclassificação profissional, o funcionário [nome], por aplicação do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de novembro.
 
 25-1-2012. - O Vogal do Conselho Diretivo, Rui Afonso Móia Pereira Cernadas.
 

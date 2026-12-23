@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ Assim, considerando a orgânica do IGFSS, I. P., nos termos da organização int
 
 2 - Proceder à reafetação e redistribuição da gestão das seguintes áreas de atuação, nos seguintes termos:
 
-2.1 - Vice-Presidente - Pedro Nogueira Serrasqueiro:
+2.1 - Vice-Presidente - [nome]:
 
 a) Departamento de Património Imobiliário.
 
-2.2 - Vogal - Margarida Filipe:
+2.2 - Vogal - [nome]:
 
 a) Departamento de Gestão Financeira.
 

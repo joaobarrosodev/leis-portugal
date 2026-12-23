@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Assim, nos termos do disposto na alínea g) do artigo 7.º do [Decreto-Lei n.º 
 
 A proposta do presente Regulamento foi aprovada por despacho do Conselho de Administração da DOCAPESCA - Portos e Lotas, S. A., de 4 de fevereiro de 2025, e submetida a consulta pública, nos termos do disposto do n.º 1 do artigo 101.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, através do [Aviso (extrato) n.º 6836/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/6836-2025-910713802), publicado no Diário da República, 2.ª série, Parte G, n.º 51, de 13 de março de 2025.
 
-30 de abril de 2025. - O Conselho de Administração da DOCAPESCA - Portos e Lotas, S. A.: Prof. Sérgio Miguel Redondo Faias, presidente - Dr.ª Rita de Passos Moreira Jorge Lourenço, vogal - Dr. João Pedro da Silva Correia - vogal.
+30 de abril de 2025. - O Conselho de Administração da DOCAPESCA - Portos e Lotas, S. A.: Prof. Sérgio Miguel Redondo Faias, presidente - Dr.ª Rita de Passos Moreira Jorge Lourenço, vogal - Dr. [nome] - vogal.
 
 Regulamento Específico de Tarifas - 2025
 
@@ -937,7 +939,7 @@ Outras Zonas da Área Dominial e ou exteriores à Zona de Exploração dos Porto
 
 1 - Às embarcações e navios não avençados, acostados ao cais, é cobrada TUP em função do tempo de permanecia, de acordo com o quadro seguinte:
 
-| GT Embarcação | TUP Diária (€) |
+| GT Embarcação | [nome] (€) |
 | --- | --- |
 | Até 10 GT | 1,09 € |
 | De 10,1 a 20 GT | 1,13 € |
@@ -950,7 +952,7 @@ Outras Zonas da Área Dominial e ou exteriores à Zona de Exploração dos Porto
 
 2 - Às embarcações e navios, avençadas, são devidas nos Portos, as seguintes taxas anuais:
 
-| Embarcações avençadas (CFF) | TUP Avença(€) |
+| Embarcações avençadas (CFF) | [nome](€) |
 | --- | --- |
 | Embarcações até 9,99 m | 46,28 € |
 | Embarcações 10-15,99 m | 92,18 € |
@@ -1312,7 +1314,7 @@ Pórtico Auto Rolante
 | 10 - 18,01 a 21,00 m - Qualquer boca | 205,84 € | 33,93 € | 221,55 € | 36,53 € |
 | 11 - Superior a 21,00 m - Qualquer boca | 274,47 € | 37,31 € | 295,41 € | 40,18 € |
 
-Grua Móvel (Portos de Peniche e Nazaré)
+Grua Móvel (Portos de [nome])
 
 | €/h |  |
 | --- | --- |
@@ -1381,7 +1383,7 @@ Tv - Tempo total de ocupação em dias indivisíveis.
 
 a) TUP - Tarifa de Uso de Porto em avença, por embarcação, nos termos do artigo 36.º
 
-3 - Pelo estacionamento das embarcações de apoio à atividade Marítimo-Turística, em pontão específico afeto a esta atividade, é devida nos Portos de Peniche e Nazaré, a taxa anual por estadia, calculada em função da área (Comprimento Fora a Fora × Boca da Embarcação).
+3 - Pelo estacionamento das embarcações de apoio à atividade Marítimo-Turística, em pontão específico afeto a esta atividade, é devida nos Portos de [nome], a taxa anual por estadia, calculada em função da área (Comprimento Fora a Fora × Boca da Embarcação).
 
 | Área(m2) | Taxa(€) | Área(m2) | Taxa(€) | Área(m2) | Taxa(€) | Área(m2) | Taxa(€) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1437,7 +1439,7 @@ a) TUP - Tarifa de Uso de Porto em avença, por embarcação, nos termos do arti
 
 4 - As embarcações marítimo-turística e de tráfego local, que operam no Porto de Peniche, estão sujeitas à taxa anual de resíduos, no valor de 1,10 €, multiplicado pela lotação da embarcação.
 
-5 - Pela utilização de infraestruturas de embarque e desembarque de passageiros e demais fornecimentos e serviços, por embarcações licenciadas para a atividade Marítimo-Turística e por embarcações de tráfego local, nos Portos de Peniche e Nazaré, é devida a seguinte taxa, em Euros, por passageiro: taxa Anual de Tráfego de Passageiros, em função da lotação de passageiros da embarcação, cujo valor é igual a:
+5 - Pela utilização de infraestruturas de embarque e desembarque de passageiros e demais fornecimentos e serviços, por embarcações licenciadas para a atividade Marítimo-Turística e por embarcações de tráfego local, nos Portos de [nome], é devida a seguinte taxa, em Euros, por passageiro: taxa Anual de Tráfego de Passageiros, em função da lotação de passageiros da embarcação, cujo valor é igual a:
 
 UV1*L
 
@@ -1497,7 +1499,7 @@ Ingressos
 
 ###### Artigo 44.º — Tarifa de Utilização de Infraestruturas - Núcleo de Recreio
 
-1 - A Utilização de Infraestruturas no Núcleo de Recreio do Porto de Peniche, está sujeita às regras e procedimentos constantes no Regulamento Específico de Utilização do Núcleo de Recreio do Porto de Peniche “Marina da Ribeira”, aprovado nos termos do Alvará de Licença emitido ao Clube Naval de Peniche, enquanto este se mantiver válido e em vigor.
+1 - A Utilização de Infraestruturas no Núcleo de Recreio do Porto de Peniche, está sujeita às regras e procedimentos constantes no Regulamento Específico de Utilização do Núcleo de Recreio do Porto de Peniche “[nome]”, aprovado nos termos do Alvará de Licença emitido ao Clube Naval de Peniche, enquanto este se mantiver válido e em vigor.
 
 2 - Às embarcações estacionadas, pela gestão de resíduos, é devida a taxa de 8,50 €/ano.
 
@@ -1813,11 +1815,11 @@ Tarifa de Serviços Diversos e Especiais
 
 5 - Os ramais de ligação, quando inexistentes, serão executados por conta dos requerentes, podendo também estes serem autorizados a executar os trabalhos diretamente desde que submetidos à orientação e sob a fiscalização dos serviços competentes da Autoridade Portuária.
 
-6 - Pelo fornecimento de água doce, são devidas as seguintes taxas, em euros, por metro cúbico, estabelecidas a partir da tarifa praticada pelos Serviços Municipalizados de Peniche e da Nazaré, mediante a respetiva afetação por um fator multiplicativo superior à unidade, de forma a que possam ser tidos em consideração: o custo na origem, os encargos com a construção e a manutenção das redes privativas, as modalidades de fornecimento, a natureza das instalações, as perdas que se verificam nas redes e nos aparelhos, os encargos de administração e o pessoal utilizado:
+6 - Pelo fornecimento de água doce, são devidas as seguintes taxas, em euros, por metro cúbico, estabelecidas a partir da tarifa praticada pelos Serviços Municipalizados de [nome], mediante a respetiva afetação por um fator multiplicativo superior à unidade, de forma a que possam ser tidos em consideração: o custo na origem, os encargos com a construção e a manutenção das redes privativas, as modalidades de fornecimento, a natureza das instalações, as perdas que se verificam nas redes e nos aparelhos, os encargos de administração e o pessoal utilizado:
 
 | Fornecimento de Água Potável | Instalações | Embarcações |  |
 | --- | --- | --- | --- |
-| Variável (€/m3) | Nazaré a) | 2,04 € | 3,07 € |
+| Variável (€/m3) | [nome] a) | 2,04 € | 3,07 € |
 | Peniche | 1,93 € | 2,84 € |  |
 
 a) O Fornecimento de água potável, no cais de descarga, a embarcações do arrasto está sujeito à taxa de 30,00€/abastecimento sendo que, para as embarcações de pesca artesanal a taxa é de 10,00 €/abastecimento. Os fornecimentos esporádicos nas restantes zonas portuárias estão sujeitos à taxa de 7,00 €/dia.
@@ -1828,7 +1830,7 @@ Fornecimento de Água Salgada
 
 |  | Instalações de 0 a 200 m³ | Instalações > de 201 m³ | Embarcações |  |
 | --- | --- | --- | --- | --- |
-| Taxa Variável (€/m3) | Nazaré | 0,71 € | 1,83 € | 0,48 € |
+| Taxa Variável (€/m3) | [nome] | 0,71 € | 1,83 € | 0,48 € |
 | Peniche | 0,71 € | 1,83 € | 0,48 € |  |
 
 8 - Sempre que seja solicitado pelo utente a interrupção e o restabelecimento do fornecimento serão devidas as seguintes taxas nos Portos, em Euros:
@@ -1861,7 +1863,7 @@ Tarifa de Serviços Diversos e Especiais
 
 Tarifa de Recursos Hídricos - Água
 
-| €/m3 | Nazaré | 0,04 € |
+| €/m3 | [nome] | 0,04 € |
 | --- | --- | --- |
 | Peniche | 0,0390 € |  |
 
@@ -1891,7 +1893,7 @@ Pelo fornecimento de Pessoal, incluindo a sua deslocação da base ao local da r
 
 Drenagem de Águas Residuais
 
-|  | Nazaré | Peniche | Cascais |
+|  | [nome] | Peniche | Cascais |
 | --- | --- | --- | --- |
 | Fixa €/mês | 0,80 € | 0,62 € | 3,19 € |
 | Variável €/ m³ | 2,00 € | 2,23 € | 90 % de água consumida |
@@ -1904,7 +1906,7 @@ Drenagem de Águas Residuais
 
 Tarifa de Recursos Hídricos - Saneamento
 
-|  | Nazaré | Peniche |
+|  | [nome] | Peniche |
 | --- | --- | --- |
 | €/m³ | 0,017 € | 0,029 € |
 
@@ -1934,7 +1936,7 @@ Recolha de Lixo
 
 |  | 1.º Escalão de 0 a 30 m3 | 2.º Escalão de 31 a 100 m3 | 3.º Escalão de 101 em diante |
 | --- | --- | --- | --- |
-| Nazaré | 15,50 € | 22,50 € | 49,50 € |
+| [nome] | 15,50 € | 22,50 € | 49,50 € |
 | Peniche | 15,50 € | 22,50 € | 49,50 € |
 
 8.1 - Esta taxa é devida mesmo quando se verifique a interrupção do fornecimento
@@ -1943,7 +1945,7 @@ Recolha de Lixo
 
 8.3 - Pela recolha e tratamento de Resíduos Oleosos é devida no Porto de Peniche, a taxa de 0,16 €/litro.
 
-8.4 - Pela recolha e tratamento de Resíduos Sólidos é devida nos Portos de Peniche e Nazaré, a taxa mensal de 15,18€.
+8.4 - Pela recolha e tratamento de Resíduos Sólidos é devida nos Portos de [nome], a taxa mensal de 15,18€.
 
 8.5 - Pela recolha e tratamento de Resíduos Urbanos indiferenciados, provenientes das embarcações do peixe congelado, é devida no Porto de Peniche a taxa de 65,00€ por descarga de peixe.
 
@@ -2016,7 +2018,7 @@ Usos Diversos
 
 Terraplenos na Zona Portuária
 
-| Ocupações a Descoberto €/m2/ano | Nazaré | Peniche |
+| Ocupações a Descoberto €/m2/ano | [nome] | Peniche |
 | --- | --- | --- |
 | Esplanadas | 6,71 € | 6,71 € |
 | Fins Comerciais ou não habitacionais | 5,48 € | 5,48 € |
@@ -2043,7 +2045,7 @@ a) A taxa fixada é referente ao valor mínimo por m² para novas atribuições.
 
 Nota. - As taxas fixadas para os armazéns de aprestos, são incrementadas em 25 % para os titulares não profissionais da pesca.
 
-| Ocupações a Coberto €/m2/ano | Nazaré | Peniche |
+| Ocupações a Coberto €/m2/ano | [nome] | Peniche |
 | --- | --- | --- |
 | Edificações de Particulares: a) |  |  |
 | Armazéns de Aprestos | 6,26 € | 6,26 € |
@@ -2084,7 +2086,7 @@ b) Pela ocupação de área para a realização de exposições ou de outros eve
 
 Até uma Semana = 10 %.
 
-| Ocupações Subterrâneas e Aéreas | Nazaré | Peniche |
+| Ocupações Subterrâneas e Aéreas | [nome] | Peniche |
 | --- | --- | --- |
 | Captação anual de água salgada (potência instalada < 5CV) | 90,10 € | 90,10 € |
 | Condutas de captação/descarga água salgada €/ml/ano | 9,51€ | 9,51 € |

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,25 +108,25 @@ O n.º 1 da Portaria n.º 524/2009, de 29 de Abril, publicada no Diário da Rep�
 
 «Representantes dos caçadores:
 
-Bernardo António Ribeiro Silva.
+[nome].
 
-João Carlos Caramona Ribeiro Duro.
+[nome].
 
-João José Sardoeira Pereira da Silva.
+[nome].
 
 Representantes dos agricultores:
 
-Joaquim de Magalhães Antunes.
+[nome].
 
-Valdemar Pinheiro Colho de Abreu.
+[nome].
 
 Autarca de freguesia:
 
-António Bastos Teixeira.
+[nome].
 
 Representante da Autoridade Florestal Nacional:
 
-Julieta Manuela Ribeiro Sampaio Calçada Duarte.»
+[nome].»
 
 18 de Junho de 2009. - Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Ascenso Luís Seixas Simões, Secretário de Estado do Desenvolvimento Rural e das Florestas.
 

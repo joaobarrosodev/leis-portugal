@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,26 +86,26 @@ validation:
 
 Portaria n.º 479/2003 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente os subtenentes da classe de fuzileiros em regime de contrato:
 
-9601898, Bruno António Gameiro Correia Ratinho.
+[número], [nome].
 
-9601998, Tiago Filipe dos Santos Cardoso Rocha.
+[número], [nome].
 
-9602898, Alexandre Miguel de Oliveira Brás.
+[número], [nome].
 
-9602798, Nélson Alberto Fortes Lima.
+[número], [nome].
 
-9602098, Emanuel de Carvalho Braga Mendes.
+[número], [nome].
 
-9601798, Eduardo Miguel Carvalho dos Santos.
+[número], [nome].
 
-9602398, Moisés da Cruz Rocha.
+[número], [nome].
 
-204495, Adolfo Miguel Borges Pinheiro da Silveira Martins.
+[número], [nome].
 
-9602598, António Júlio Branco Martins.
+[número], [nome].
 
 Satisfazem as condições gerais e especiais de promoção fixadas respectivamente no artigo 56.º e na alínea a) do n.º 1 do artigo 60.º do mencionado Estatuto, a contar de 10 de Janeiro de 2003, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto.
 
-Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9600498, segundo-tenente da classe de fuzileiros em regime de contrato César Daniel Marques Constantino.
+Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], segundo-tenente da classe de fuzileiros em regime de contrato [nome].
 
 3 de Abril de 2003. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ Quadro de Oficiais PILAV
 
 ALF, os:
 
-ASPOFG PILAV 132134 L, Filipe Miguel Vidigal de Oliveira, AFA
+ASPOFG PILAV [número] L, [nome], AFA
 
-ASPOFG PILAV 132915 E, Francisco De Morais Pereira Ferreira, AFA
+ASPOFG PILAV [número] E, [nome], AFA
 
-ASPOFG PILAV 132928 G, Alexandre Augusto de Campos Sampaio e Silva, AFA
+ASPOFG PILAV [número] G, [nome], AFA
 
-ASPOFG PILAV 132939 B, David André Garcia de Quina, AFA
+ASPOFG PILAV [número] B, [nome], AFA
 
-ASPOFG PILAV 132949 K, Joana Candeias da Silva Marques, AFA
+ASPOFG PILAV [número] K, [nome], AFA
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT09.
 

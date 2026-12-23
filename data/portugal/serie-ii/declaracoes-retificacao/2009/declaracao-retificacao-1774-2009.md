@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +96,13 @@ validation:
 
 # Declaração de rectificação n.º 1774/2009
 
-Por despacho da Exma. Vogal do Conselho Directivo da Administração Regional de Saúde do Norte I.P., Dra. Isabel Oliveira foi autorizada a rectificação do [Despacho (extracto) n.º 3298/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/3298-2009-1852656), publicado no Diário da República, 2.ª série, n.º 17, de 26 de Janeiro. Assim, onde se lê:
+Por despacho da Exma. Vogal do Conselho Directivo da Administração Regional de Saúde do Norte I.P., Dra. [nome] foi autorizada a rectificação do [Despacho (extracto) n.º 3298/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/3298-2009-1852656), publicado no Diário da República, 2.ª série, n.º 17, de 26 de Janeiro. Assim, onde se lê:
 
-«... a nomeação para Técnico Superior Principal do Serviço Social - Cármen Dolores dos Santos Ferreira para um lugar de quadro do Centro de Saúde de Oliveira de São João da Madeira»
+«... a nomeação para Técnico Superior Principal do Serviço Social - [nome] para um lugar de quadro do Centro de Saúde de Oliveira de São João da Madeira»
 
 deve ler-se:
 
-«... que a candidata, Cármen Dolores dos Santos Ferreira, transita da modalidade de nomeação, para a modalidade de contrato de trabalho em funções públicas, por tempo indeterminado, para a categoria de Técnico Superior, da carreira geral de técnico de superior, para o nível 25, subnível 105 e posição remuneratório correspondente, nos termos do disposto na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro e da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11 de Setembro, para o mapa de pessoal da Administração Regional de Saúde do Norte, I.P../ Agrupamento de Centro de Saúde Entre Douro e Vouga II - Aveiro Norte /Centro de Saúde de S. João da Madeira
+«... que a candidata, [nome], transita da modalidade de nomeação, para a modalidade de contrato de trabalho em funções públicas, por tempo indeterminado, para a categoria de Técnico Superior, da carreira geral de técnico de superior, para o nível 25, subnível 105 e posição remuneratório correspondente, nos termos do disposto na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro e da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11 de Setembro, para o mapa de pessoal da Administração Regional de Saúde do Norte, I.P../ Agrupamento de Centro de Saúde Entre Douro e Vouga II - Aveiro Norte /Centro de Saúde de S. João da Madeira
 
 15 de Julho de 2009. - O Vice-Presidente do Conselho Directivo, Fernando Manuel Ferreira Araújo.
 

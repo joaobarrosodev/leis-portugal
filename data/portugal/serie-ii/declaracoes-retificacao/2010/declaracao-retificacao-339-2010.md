@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 339/2010
 
-Por ter sido redigido com inexactidão o aviso n.º 2118/2010, publicado no Diário da República, 2.ª série, n.º 20, de 29 de Janeiro de 2010, rectifica-se que onde se lê «adjunta da vereadora Célia Maria Ferreira Azevedo, com efeitos a partir do dia 2 de Dezembro de 2009» deve ler-se «a Dr.ª Célia Maria Ferreira Azevedo, como adjunta da vereadora Dr.ª Ana Maria Ribeiro da Silva, com efeitos a partir do dia 12 de Novembro de 2009».
+Por ter sido redigido com inexactidão o aviso n.º 2118/2010, publicado no Diário da República, 2.ª série, n.º 20, de 29 de Janeiro de 2010, rectifica-se que onde se lê «adjunta da vereadora [nome], com efeitos a partir do dia 2 de Dezembro de 2009» deve ler-se «a Dr.ª [nome], como adjunta da vereadora Dr.ª [nome], com efeitos a partir do dia 12 de Novembro de 2009».
 
 5 de Fevereiro de 2010. - O Vereador, com competência delegada, Domingos Ribeiro Pereira.
 

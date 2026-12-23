@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ validation:
 
 # Edital n.º 208/2003 (2.ª série) - AP
 
-Edital n.º 208/2003 (2.ª série) - AP. - Carlos Manuel Marta Gonçalves, licenciado em Educação Física pelo ISEF de Lisboa e presidente da Câmara Municipal de Tondela:
+Edital n.º 208/2003 (2.ª série) - AP. - [nome], licenciado em Educação Física pelo ISEF de Lisboa e presidente da Câmara Municipal de Tondela:
 
 Torna público que, nos termos do artigo 118.º do Código do Procedimento Administrativo, se encontra para inquérito público, pelo prazo de 30 dias a contar da data da publicação do presente edital no Diário da República, 2.ª série, a proposta de Regulamento Municipal de Urbanização e Edificação, aprovada em reunião de Câmara realizada em 14 de Janeiro de 2003.
 

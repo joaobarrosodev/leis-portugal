@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3201/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 5 de Agosto de 2005:
 
-Carlos Alberto Martins Castro, motorista de ligeiros - autorizada a renovação do contrato de trabalho a termo certo, celebrado por um período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde de Bragança, Centro de Saúde de Macedo de Cavaleiros, com início em 24 de Abril de 2005. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], motorista de ligeiros - autorizada a renovação do contrato de trabalho a termo certo, celebrado por um período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde de Bragança, Centro de Saúde de Macedo de Cavaleiros, com início em 24 de Abril de 2005. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 23 de Agosto de 2005. - O Coordenador, A. Manuel Subtil.

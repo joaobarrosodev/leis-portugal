@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 1168/2005 (2.ª série)
 
-Portaria n.º 1168/2005 (2.ª série). - Manda o Governo, pelo Ministro de Estado e da Administração Interna, ao abrigo da alínea b) do artigo 212.º do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, promover por antiguidade ao posto de tenente-coronel, em conformidade com o previsto na alínea e) do artigo 198.º do mesmo Estatuto, o major de infantaria (1840039) Pedro Manuel Ochôa (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 116.º e 204.º do mencionado Estatuto, a contar de 18 de Setembro de 2003, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o disposto nas alíneas b) e c) do n.º 1 do artigo 125.º do EMGNR, ficando posicionado na lista geral de antiguidade imediatamente à direita do tenente-coronel de infantaria (1840029) Jorge Manuel Viegas Graça, por força do n.º 2 do artigo 129.º do mesmo Estatuto.
+Portaria n.º 1168/2005 (2.ª série). - Manda o Governo, pelo Ministro de Estado e da Administração Interna, ao abrigo da alínea b) do artigo 212.º do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, promover por antiguidade ao posto de tenente-coronel, em conformidade com o previsto na alínea e) do artigo 198.º do mesmo Estatuto, o major de infantaria ([número]) [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 116.º e 204.º do mencionado Estatuto, a contar de 18 de Setembro de 2003, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o disposto nas alíneas b) e c) do n.º 1 do artigo 125.º do EMGNR, ficando posicionado na lista geral de antiguidade imediatamente à direita do tenente-coronel de infantaria ([número]) [nome], por força do n.º 2 do artigo 129.º do mesmo Estatuto.
 
 9 de Novembro de 2005. - O Ministro de Estado e da Administração Interna, António Luís Santos Costa.

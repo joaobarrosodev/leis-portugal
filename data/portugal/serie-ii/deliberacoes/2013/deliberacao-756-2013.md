@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 O Conselho Diretivo do Instituto de Gestão Financeira e Equipamentos da Justiça, I. P., em 04 de janeiro de 2013, deliberou, em reunião ordinária, por unanimidade, ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, e do disposto do n.º 3 do artigo 5.º do [Decreto-Lei n.º 164/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2012-179291), de 3 de junho delegar em cada um dos membros do Conselho Diretivo, com a faculdade de subdelegação, as seguintes competências:
 
-1 - Delegar, com a faculdade de subdelegação, no presidente do conselho diretivo, professor doutor Rui Mateus Pereira, os poderes necessários para, no âmbito dos artigos 3.º, 4.º e 9.º dos Estatutos do Instituto de Gestão Financeira e Equipamentos da Justiça, I. P. aprovados em anexo à Portaria n.º 391/2012, de 29 de novembro:
+1 - Delegar, com a faculdade de subdelegação, no presidente do conselho diretivo, professor doutor [nome], os poderes necessários para, no âmbito dos artigos 3.º, 4.º e 9.º dos Estatutos do Instituto de Gestão Financeira e Equipamentos da Justiça, I. P. aprovados em anexo à Portaria n.º 391/2012, de 29 de novembro:
 
 No âmbito do Departamento de Gestão Financeira (DGF):
 
@@ -188,7 +190,7 @@ f) Autorizar a venda dos bens perecíveis, deterioráveis ou desvalorizáveis, a
 
 g) Autorizar a venda, após trânsito em julgado da sentença, de imóveis ou a sua afetação, bem como autorizar a sua venda ou afetação antecipada quando os mesmos se encontrem em grave risco de perda do seu valor ou coloquem em causa a segurança e saúde pública e que não constituam meio de prova relevante.
 
-2 - Delegar, com a faculdade de subdelegação no vogal do conselho diretivo, engenheiro Joaquim Cardoso, os poderes necessários para no âmbito do artigo 5.º e 6.º dos Estatutos, do IGFEJ, I. P.:
+2 - Delegar, com a faculdade de subdelegação no vogal do conselho diretivo, engenheiro [nome], os poderes necessários para no âmbito do artigo 5.º e 6.º dos Estatutos, do IGFEJ, I. P.:
 
 No âmbito do Departamento de Gestão Patrimonial (DGP):
 
@@ -230,7 +232,7 @@ e) Autorizar as deslocações dos técnicos do DGE, incluindo transportes e esta
 
 f) Aprovar normas/regulamentos relativos a matérias relacionadas com técnicas de construção, caracterização de terrenos e edifícios, gestão e utilização de espaços de segurança de instalações.
 
-3 - Delegar, com a faculdade de subdelegação no vogal do conselho diretivo, licenciado Carlos Brito, os poderes necessários para no âmbito dos artigos 7.º e 8.ª dos Estatutos, do IGFEJ, I. P.:
+3 - Delegar, com a faculdade de subdelegação no vogal do conselho diretivo, licenciado [nome], os poderes necessários para no âmbito dos artigos 7.º e 8.ª dos Estatutos, do IGFEJ, I. P.:
 
 No âmbito do Departamento de Arquitetura de Sistemas (DAS):
 
@@ -258,11 +260,11 @@ f) Promover sessões de esclarecimentos sobre os recursos tecnológicos do Minis
 
 Em caso de falta, ausência ou impedimento de qualquer dos membros do conselho diretivo, as competências nele delegadas são exercidas nos seguintes termos:
 
-a) Na falta, ausência ou impedimento do presidente do conselho diretivo, professor doutor Rui M. Pereira, as suas competências são exercidas pelo vogal, engenheiro Joaquim Cardoso;
+a) Na falta, ausência ou impedimento do presidente do conselho diretivo, professor doutor Rui M. Pereira, as suas competências são exercidas pelo vogal, engenheiro [nome];
 
-b) Na falta, ausência ou impedimento do vogal engenheiro Joaquim Cardoso as suas competências são exercidas pelo presidente do conselho diretivo, professor doutor Rui. M. Pereira;
+b) Na falta, ausência ou impedimento do vogal engenheiro [nome] as suas competências são exercidas pelo presidente do conselho diretivo, professor doutor [nome]. [nome];
 
-c) Na falta, ausência ou impedimento do vogal, licenciado Carlos Brito as suas competências são exercidas pelo presidente do conselho diretivo, professor doutor Rui M. Pereira.
+c) Na falta, ausência ou impedimento do vogal, licenciado [nome] as suas competências são exercidas pelo presidente do conselho diretivo, professor doutor Rui M. Pereira.
 
 Pela presente deliberação ficam ratificados todos os atos praticados pelos membros do conselho diretivo no âmbito das competências delegadas, desde 21 de novembro de 2012.
 

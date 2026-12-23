@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,9 +112,9 @@ validation:
 
 # Regulamento n.º 193/2021
 
-Regulamento do Doutoramento em Biologia Integrativa e Biomedicina do Instituto de Tecnologia Química e Biológica António Xavier da Universidade NOVA de Lisboa
+Regulamento do Doutoramento em Biologia Integrativa e Biomedicina do Instituto de Tecnologia Química e Biológica [nome] NOVA de Lisboa
 
-A Universidade Nova de Lisboa (NOVA), através do Instituto de Tecnologia Química e Biológica António Xavier (ITQB NOVA), ao abrigo do disposto nos artigos 2.º e 21.º dos Estatutos da NOVA, o Instituto Gulbenkian de Ciência (IGC) e o ISPA-Instituto Universitário de Ciências Psicológicas Sociais e da Vida (ISPA), conferem, em regime de associação, o grau de Doutor em Biologia Integrativa e Biomedicina, em cumprimento do disposto no [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na sua versão atualmente em vigor. Nos termos da lei, ouvidos os órgãos estatutariamente competentes e tendo sido observado o disposto nos artigos 98.º e seguintes do Código do Procedimento Administrativo, foi aprovado, pelos Senhores Reitores da NOVA e do ISPA, o Regulamento do 3.º ciclo de estudos intitulado Programa de Doutoramento em Biologia Integrativa e Biomedicina da NOVA e ISPA, publicado em anexo ao presente despacho, de que dele faz parte integrante.
+A Universidade Nova de Lisboa (NOVA), através do Instituto de Tecnologia Química e Biológica [nome] (ITQB NOVA), ao abrigo do disposto nos artigos 2.º e 21.º dos Estatutos da NOVA, o Instituto Gulbenkian de Ciência (IGC) e o ISPA-Instituto Universitário de Ciências Psicológicas Sociais e da Vida (ISPA), conferem, em regime de associação, o grau de Doutor em Biologia Integrativa e Biomedicina, em cumprimento do disposto no [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na sua versão atualmente em vigor. Nos termos da lei, ouvidos os órgãos estatutariamente competentes e tendo sido observado o disposto nos artigos 98.º e seguintes do Código do Procedimento Administrativo, foi aprovado, pelos Senhores Reitores da NOVA e do ISPA, o Regulamento do 3.º ciclo de estudos intitulado Programa de Doutoramento em Biologia Integrativa e Biomedicina da NOVA e ISPA, publicado em anexo ao presente despacho, de que dele faz parte integrante.
 
 Regulamento do 3.º Ciclo de estudos superiores conducente ao grau de doutor em Biologia Integrativa e Biomedicina (Registado na DGES através do número R/A -Cr111/2014)
 
@@ -138,7 +140,7 @@ f) Regulamento de Funcionamento dos Doutoramentos do IGC.
 
 ###### Artigo 1.º — Criação
 
-A Universidade Nova de Lisboa (NOVA), através do Instituto de Tecnologia Química e Biológica António Xavier (ITQB NOVA), o Instituto Gulbenkian de Ciência (IGC) e o ISPA-Instituto Universitário de Ciências Psicológicas Sociais e da Vida (ISPA), promovem, em regime de associação, o programa de Doutoramento em Biologia Integrativa e Biomedicina, sendo o grau de doutor atribuído pela NOVA através do ITQB NOVA ou pelo ISPA, nos termos previstos na alínea c) do n.º 1 do artigo 42.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na sua versão atualmente em vigor.
+A Universidade Nova de Lisboa (NOVA), através do Instituto de Tecnologia Química e Biológica [nome] (ITQB NOVA), o Instituto Gulbenkian de Ciência (IGC) e o ISPA-Instituto Universitário de Ciências Psicológicas Sociais e da Vida (ISPA), promovem, em regime de associação, o programa de Doutoramento em Biologia Integrativa e Biomedicina, sendo o grau de doutor atribuído pela NOVA através do ITQB NOVA ou pelo ISPA, nos termos previstos na alínea c) do n.º 1 do artigo 42.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na sua versão atualmente em vigor.
 
 ###### Artigo 2.º — Área científica predominante
 

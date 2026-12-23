@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,12 +92,12 @@ validation:
 
 # Deliberação n.º 592/2002
 
-Deliberação n.º 592/2002. - Considerando que a firma Pascoe, GmbH, requereu, ao abrigo do [Decreto-Lei n.º 94/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-1995-513873), de 9 de Maio, o registo do produto farmacêutico homeopático Solidago Similiaplex (PFH/862/99) distribuído em Portugal pela firma Pascoe Portugal.
+Deliberação n.º 592/2002. - Considerando que a firma Pascoe, GmbH, requereu, ao abrigo do [Decreto-Lei n.º 94/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-1995-513873), de 9 de Maio, o registo do produto farmacêutico homeopático [nome] (PFH/862/99) distribuído em Portugal pela firma Pascoe Portugal.
 
 Considerando que, por despacho superior, a documentação que consta da instrução do processo de registo, após notificação à firma, não deu entrada neste Instituto;
 
 Considerando que foi promovida a audiência do requerente nos termos do artigo 100.º do Código do Procedimento Administrativo e que o mesmo não se opôs ao indeferimento:
 
-O conselho de administração do INFARMED, por falta de apresentação dos elementos constantes do n.º 2 do artigo 5.º do [Decreto-Lei n.º 94/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-1995-513873), de 9 de Maio, delibera indeferir o pedido de registo do produto farmacêutico homeopático Solidago Similiaplex (PFH/862/99), nos termos do disposto na alínea i) do n.º 2 do artigo 10.º e da alínea a) do n.º 1 do artigo 13.º da Lei Orgânica do INFARMED aprovada pelo [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, concedendo-se ao requerente um prazo de 60 dias para a sua retirada do mercado.
+O conselho de administração do INFARMED, por falta de apresentação dos elementos constantes do n.º 2 do artigo 5.º do [Decreto-Lei n.º 94/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-1995-513873), de 9 de Maio, delibera indeferir o pedido de registo do produto farmacêutico homeopático [nome] (PFH/862/99), nos termos do disposto na alínea i) do n.º 2 do artigo 10.º e da alínea a) do n.º 1 do artigo 13.º da Lei Orgânica do INFARMED aprovada pelo [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, concedendo-se ao requerente um prazo de 60 dias para a sua retirada do mercado.
 
 7 de Março de 2002. - O Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, vogal.

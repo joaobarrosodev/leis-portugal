@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 743/2000
 
-Deliberação n.º 743/2000. - A sociedade Jaba Farmacêutica, S. A., é titular da autorização de introdução no mercado do medicamento Urogene, comprimidos, na apresentação em embalagens de 28 unidades, com a dosagem de 100 mg, consubstanciada na autorização com o registo n.º 9552604.
+Deliberação n.º 743/2000. - A sociedade [nome], S. A., é titular da autorização de introdução no mercado do medicamento Urogene, comprimidos, na apresentação em embalagens de 28 unidades, com a dosagem de 100 mg, consubstanciada na autorização com o registo n.º 9552604.
 
 A titular da AIM vem solicitar o seu cancelamento, uma vez que deixou de comercializar o medicamento Urogene, comprimidos, na apresentação em embalagens de 28 unidades, com a dosagem de 100 mg.
 
-Assim, a pedido da sociedade Jaba Farmacêutica, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Urogene, comprimidos, na apresentação em embalagens de 28 unidades, com a dosagem de 100 mg, consubstanciada no registo n.º 9552604, e anular o respectivo registo no INFARMED.
+Assim, a pedido da sociedade [nome], S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Urogene, comprimidos, na apresentação em embalagens de 28 unidades, com a dosagem de 100 mg, consubstanciada no registo n.º 9552604, e anular o respectivo registo no INFARMED.
 
-25 de Maio de 2000. - O Conselho de Administração: Presidente, Miguel Andrade. - Vice-Presidentes: Rogério Gaspar - Vasco Maria. - Vogais: C. Laranjeira Henriques - Rosário Sobral.
+25 de Maio de 2000. - O Conselho de Administração: Presidente, [nome]. - Vice-Presidentes: [nome] - [nome]. - Vogais: [nome] - [nome].

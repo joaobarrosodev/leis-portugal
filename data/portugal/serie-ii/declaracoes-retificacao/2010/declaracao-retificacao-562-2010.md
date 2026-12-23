@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Declaração de rectificação n.º 562/2010
 
 Rectificação ao aviso n.º 2907/2010 sobre procedimento concursal de recrutamento de pessoal
 
-Em rectificação ao aviso n.º 2907/2010, publicado no Diário da República, 2.ª série, n.º 28, de 10 de Fevereiro de 2010, os Serviços Sociais da GNR declaram que o presidente do júri passa a ser o tenente QTPS José Carlos Galante Nogueira e não o major Rui Jorge Ferreira Lima Letras, conforme foi publicado.
+Em rectificação ao aviso n.º 2907/2010, publicado no Diário da República, 2.ª série, n.º 28, de 10 de Fevereiro de 2010, os Serviços Sociais da GNR declaram que o presidente do júri passa a ser o tenente QTPS [nome] e não o major [nome], conforme foi publicado.
 
-11 de Março de 2010. - Por delegação do Presidente dos SSGNR, o vice-presidente, José Fernandes dos Santos, coronel de AM.
+11 de Março de 2010. - Por delegação do Presidente dos SSGNR, o vice-presidente, [nome], coronel de AM.
 
 203038264

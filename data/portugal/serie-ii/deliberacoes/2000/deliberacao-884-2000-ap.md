@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 884/2000 - AP. - Por despacho do vogal do conselho de administração da Administração Regional de Saúde do Norte de 12 de Abril de 2000, no uso da competência delegada:
 
-Autorizada a transferência da técnica superior de serviço social, Paula Cristina Ribeiro Mota Prada, do quadro de pessoal do Instituto Politécnico de Coimbra, para o quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde de Bragança, Centro de Saúde de Macedo de Cavaleiros. (Isento de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
+Autorizada a transferência da técnica superior de serviço social, [nome], do quadro de pessoal do Instituto Politécnico de Coimbra, para o quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde de Bragança, Centro de Saúde de Macedo de Cavaleiros. (Isento de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
 
 15 de Maio de 2000. - A Coordenadora, Catarina d'Aires P. Domingues.

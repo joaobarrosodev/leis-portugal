@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,8 +95,8 @@ validation:
 
 O Conselho de Acompanhamento dos Julgados de Paz deliberou, em 8 de Fevereiro de 2011, a seguinte nomeação de juíza de paz por um triénio:
 
-Deliberação n.º 7/2011 - A Dr.ª Paula Cristina Portugal Fernandes, nomeada juíza de paz do Julgado de Paz de Vila Nova de Gaia, por um triénio, a partir do que no momento desta deliberação ocorre, conforme requereu, nos termos do artigo 25.º, n.º 1, da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho. Sem necessidade de nova posse, porque continua no mesmo Julgado de Paz.
+Deliberação n.º 7/2011 - A Dr.ª [nome], nomeada juíza de paz do Julgado de Paz de Vila Nova de Gaia, por um triénio, a partir do que no momento desta deliberação ocorre, conforme requereu, nos termos do artigo 25.º, n.º 1, da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho. Sem necessidade de nova posse, porque continua no mesmo Julgado de Paz.
 
-16 de Fevereiro de 2011. - O Presidente, J. O. Cardona Ferreira, juiz conselheiro.
+16 de Fevereiro de 2011. - O Presidente, [nome], juiz conselheiro.
 
 204360476

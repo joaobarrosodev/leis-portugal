@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,10 +94,10 @@ Algicon, comprimidos (registos n.os 8791202 e 8791210; data de AIM - 22 de Agost
 
 Algicon, suspensão oral (registos n.os 8791301 e 8791319; data de AIM - 22 de Agosto de 1991);
 
-indicando como titular a empresa Aventis Pharma, Lda.
+indicando como titular a empresa [nome], Lda.
 
-Verificou-se, no entanto, que se tratava de um lapso, já que o titular das AIM acima referidas não é a empresa Aventis Pharma, Lda., mas sim a Rhône Poulenc Rorer, Lda.
+Verificou-se, no entanto, que se tratava de um lapso, já que o titular das AIM acima referidas não é a empresa [nome], Lda., mas sim a [nome], Lda.
 
-Assim, nos termos do artigo 148.º do Código do Procedimento Administrativo, o conselho de administração delibera rectificar as deliberações de 9 de Março de 2001, passando a referir-se como titular das AIM a empresa Rhône Poulenc Rorer, Lda.
+Assim, nos termos do artigo 148.º do Código do Procedimento Administrativo, o conselho de administração delibera rectificar as deliberações de 9 de Março de 2001, passando a referir-se como titular das AIM a empresa [nome], Lda.
 
 6 de Abril de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - C. Laranjeira Henriques, vogal - Emília Alves, vogal.

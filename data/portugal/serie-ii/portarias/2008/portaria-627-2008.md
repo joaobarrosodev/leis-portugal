@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3088540:por
 title: Portaria n.º 627/2008
 short_title: null
-summary: Ingresso na especialidade ENGAED do ALFG ENGAED 123681-E, Luís Filipe Magalhães Pereira
+summary: Ingresso na especialidade ENGAED do ALFG ENGAED [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Quadro de oficiais ENGAED:
 
 Alferes, o:
 
-ALFG ENGAED 123681-E, Luís Filipe Magalhães Pereira, GEAFA.
+ALFG ENGAED [número], [nome], GEAFA.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Outubro de 2006.
 

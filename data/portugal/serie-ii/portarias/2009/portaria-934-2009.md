@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1533922:por
 title: Portaria n.º 934/2009
 short_title: null
-summary: Ingresso na categoria de oficial da classe de técnico de saúde do primeiro-sargento José António Pinto Pereira
+summary: Ingresso na categoria de oficial da classe de técnico de saúde do primeiro-sargento [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada ao abrigo da alínea c) do n.º 1 do artigo 68.º e de acordo com o artigo 129.º e com o n.º 1 do artigo 167.º do Estatuto dos Militares das Forças Armadas (EMFAR), ingressar na categoria de oficial na classe de Técnicos de Saúde o seguinte militar:
 
-903790 1SAR HE José António Pinto Pereira
+[número] 1SAR HE [nome]
 
 no posto de subtenente, a contar de 21 de Julho de 2009, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os respectivos vencimentos, do novo posto, de acordo com a alínea c) do n.º 1 e n.º 2 do artigo 68.º do EMFAR, ficando colocado no 1.º escalão do novo posto tendo direito, se aplicável, ao diferencial remuneratório nos termos do n.º 2 e 4 do artigo do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-Este militar, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 104190 subtenente da classe de Técnicos de Saúde José Inácio de Almeida Gomes.
+Este militar, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] subtenente da classe de Técnicos de Saúde [nome].
 
 18 de Setembro de 2009. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ validation:
 
 Nos termos do disposto no n.º 5 do artigo 2.º do [Decreto-Lei n.º 15/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2024-837022978), de 17 de janeiro, torna-se público que, por deliberação do Conselho de Administração da Unidade Local de Saúde da Guarda, E. P. E., datada de 21 de janeiro de 2026, foi autorizada a constituição de uma segunda junta médica de avaliação das incapacidades das pessoas com deficiência (JMAI), com a seguinte constituição:
 
-Presidente: Dr.ª Maria Eugénia Serra Pereira Cavaleiro, Assistente Graduada Sénior de Medicina Geral e Familiar;
+Presidente: Dr.ª [nome], Assistente Graduada Sénior de Medicina Geral e Familiar;
 
-1.º Vogal Efetivo: Dr.ª Adriana Manuela Sousa e Silva Gonçalves, Assistente Graduada Sénior de Medicina Geral e Familiar;
+1.º Vogal Efetivo: Dr.ª [nome], Assistente Graduada Sénior de Medicina Geral e Familiar;
 
-2.º Vogal Efetivo: Dr.ª Marta Filipa Costa Martins, Assistente de Medicina Geral e Familiar;
+2.º Vogal Efetivo: Dr.ª [nome], Assistente de Medicina Geral e Familiar;
 
-1.º Vogal Suplente: Dr.ª Margarida Navio Reis Araújo, Assistente de Medicina Geral e Familiar;
+1.º Vogal Suplente: Dr.ª [nome], Assistente de Medicina Geral e Familiar;
 
-2.º Vogal Suplente: Dr. João Pedro Alves da Silva, Assistente de Medicina Geral e Familiar.
+2.º Vogal Suplente: Dr. [nome], Assistente de Medicina Geral e Familiar.
 
 23 de janeiro de 2026. - A Diretora do Serviço de Recursos Humanos, Dr.ª Isabel Lobão.
 

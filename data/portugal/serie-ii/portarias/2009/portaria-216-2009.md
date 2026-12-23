@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1395210:por
 title: Portaria n.º 216/2009
 short_title: null
-summary: Graduação em tenente-coronel do major SAR NIM 19423579, João Rodrigues
+summary: Graduação em tenente-coronel do major SAR NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Por portaria de 02 de Abril de 2008 do major-general director de Administração de Recursos Humanos, no uso da subdelegação de competências do TGEN ajudante-general do Exército por delegação do general Chefe do Estado-Maior do Exército conferida pelo despacho n.º 4316/2007, de 31 de Janeiro, e publicado no Diário da República, 2.º série, n.º 49, de 9 de Março de 2007, foi graduado no posto de Tenente-Coronel, nos termos da alínea d) do n.º 3 do artigo 15.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415) de 26 de Fevereiro, com as alterações introduzidas pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444) de 6 de Março, o:
 
-MAJ SAR 19423579 - João Ferreira Rodrigues.
+MAJ SAR [número] - [nome].
 
 Conta a graduação no posto de tenente-coronel desde 31 de Dezembro de 2007, data a partir da qual lhe são devidos os respectivos vencimentos.
 

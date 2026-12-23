@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1571423:por
 title: Portaria n.º 285/2012
 short_title: null
-summary: Nomeia o capitão-de-mar-e-guerra M Guilherme Adelino Figueiredo Marques Ferreira para os cargos de comandante da
-  Zona Marítima do Sul e, em acumulação, chefe do Departamento Marítimo do Sul e capitão do Porto de Faro
+summary: Nomeia o capitão-de-mar-e-guerra M [nome] para os cargos de comandante da Zona Marítima do Sul e, em acumulação,
+  chefe do Departamento Marítimo do Sul e capitão do Porto de Faro
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 285/2012
 
-Manda o Chefe do Estado-Maior da Armada, exonerar o 292070 capitão-de-mar-e-guerra da classe de Marinha, da reserva na efetividade de serviço, Luís Fernando Tavares Reis Ágoas dos cargos de comandante da Zona Marítima do Sul e, em acumulação, chefe do Departamento Marítimo do Sul e capitão do Porto de Faro, e nomear o 22082 capitão-de-mar-e-guerra da classe de Marinha Guilherme Adelino Figueiredo Marques Ferreira para os referidos cargos.
+Manda o Chefe do Estado-Maior da Armada, exonerar o [número] capitão-de-mar-e-guerra da classe de Marinha, da reserva na efetividade de serviço, [nome] dos cargos de comandante da Zona Marítima do Sul e, em acumulação, chefe do Departamento Marítimo do Sul e capitão do Porto de Faro, e nomear o [número] capitão-de-mar-e-guerra da classe de Marinha [nome] para os referidos cargos.
 
 16-12-2008. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, Almirante.
 

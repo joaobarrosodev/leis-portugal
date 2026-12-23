@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.
 
 Por escolha ao posto de capitão-de-mar-e-guerra, em conformidade com o previsto na alínea a) do artigo 198.º do mesmo Estatuto, o seguinte capitão-de-fragata:
 
-23289, Diogo Inácio da Rocha Guerreiro de Oliveira (no quadro)
+[número], [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 22 de dezembro de 2023, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da passagem à situação de reserva do 25887 Capitão-de-mar-e-guerra da classe de Marinha Raúl Castela Repolho. Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 23188 Capitão-de-mar-e-guerra da classe de Marinha Ricardo Manuel Nunes dos Santos Arrabaça.
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 22 de dezembro de 2023, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da passagem à situação de reserva do [número] Capitão-de-mar-e-guerra da classe de Marinha [nome]. Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] Capitão-de-mar-e-guerra da classe de Marinha [nome].
 
 Por escolha ao posto de capitão-de-fragata, em conformidade com o previsto na alínea b) do artigo 198.º do mesmo Estatuto, a seguinte capitão-tenente:
 
-22100, Sofia Vitoriano Saldanha Junceiro (no quadro)
+[número], [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 22 de dezembro de 2023, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da promoção ao posto imediato do 23289 Capitão-de-fragata da classe de Marinha Diogo Inácio da Rocha Guerreiro de Oliveira. Esta oficial, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do 21901 Capitão-de-fragata da classe de Marinha João Leal de Faria Dias Pinheiro.
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 22 de dezembro de 2023, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da promoção ao posto imediato do [número] Capitão-de-fragata da classe de Marinha [nome]. Esta oficial, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do [número] Capitão-de-fragata da classe de Marinha [nome].
 
 As promoções obedecem ao efetivo autorizado constante no Decreto-Lei n.º 6/2022, de 7 de janeiro, sendo realizadas de acordo com o Plano de Promoções nas Forças Armadas para 2023 e destinam-se a prover necessidades imprescindíveis identificadas na estrutura orgânica ou exercer funções estatutárias de acordo com artigo 205.º do EMFAR, atribuíveis ao posto e classe das presentes vacaturas.
 

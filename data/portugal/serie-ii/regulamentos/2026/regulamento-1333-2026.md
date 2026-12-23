@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -337,7 +339,7 @@ c) A natureza da sessão (ordinária ou extraordinária).
 
 ###### Artigo 16.º — Local das sessões
 
-1 - As sessões da AMJVFC realizam-se, preferencialmente, no Salão Nobre da Câmara Municipal de Vila Franca do Campo.
+1 - As sessões da AMJVFC realizam-se, preferencialmente, no Salão [nome] Municipal de Vila Franca do Campo.
 
 2 - Por razões de natureza pedagógica ou simbólica, as sessões podem realizar-se noutros locais do concelho, mediante deliberação da Mesa.
 

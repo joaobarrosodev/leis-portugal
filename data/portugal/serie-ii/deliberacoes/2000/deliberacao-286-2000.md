@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Deliberação n.º 286/2000. - Por deliberação do conselho directivo do Centro Regional de Segurança Social do Alentejo de 29 de Fevereiro de 2000:
 
-Carolina Fernando Tomásio Paulino Conde, assistente administrativa principal do quadro do Centro Regional de Segurança Social do Alentejo - nomeada em regime de comissão de serviço extraordinária, após concurso, estagiária para ingresso na carreira técnica superior, tendo o júri do estágio a seguinte constituição:
+[nome], assistente administrativa principal do quadro do Centro Regional de Segurança Social do Alentejo - nomeada em regime de comissão de serviço extraordinária, após concurso, estagiária para ingresso na carreira técnica superior, tendo o júri do estágio a seguinte constituição:
 
-Presidente - Licenciada Maria da Graça Correia Silva Miguéns Almeida, chefe de divisão.
+Presidente - Licenciada [nome], chefe de divisão.
 
 Vogais efectivos:
 
-Licenciada Maria Madalena Vaqueiro Barros, chefe de divisão.
+Licenciada [nome], chefe de divisão.
 
-Licenciada Mercedes Rosário Fernandes Feiteira Pinheiro Arez, assessora.
+Licenciada [nome], assessora.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,7 +142,7 @@ O presente Código entra em vigor no dia seguinte ao da sua publicitação no Di
 
 Para constar se publica o presente na 2.ª série do Diário da República, cujo teor será também publicado na página do Município de Matosinhos na Internet em www.cm-matosinhos.pt.
 
-E eu, Deolinda Maria Braga Sousa Coutinho, Chefe de Gabinete de Auditoria, Controlo de Gestão e Excelência, o subscrevi.
+E eu, [nome], Chefe de Gabinete de Auditoria, Controlo de Gestão e Excelência, o subscrevi.
 
 4 de julho de 2022. - A Presidente da Câmara, Dr.ª Luísa Salgueiro.
 

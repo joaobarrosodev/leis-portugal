@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Aviso (extrato) n.º 26428/2024/2
 
-Em cumprimento do disposto no artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, torno público a conclusão com sucesso do período experimental das/os assistentes operacionais, André Filipe Chambel Tiago, Ricardo André Lopes Gomes, Helder Alexandre Guerreiro, Leandro Miguel Simões, Carlos Eduardo Lopes, Luis Miguel Mendes Carreira, Nuno Miguel Parreira, Tiago Filipe Silva, Fábio Iúri Neves, Daniel Santos Costa, Paulo Artur Loureiro, Edgar Oceano Mosso, Ruben Emanuel Pinto, Angêlo Miguel Sousa, Martim Canelhas Relvas, Susana Rodrigues Augusto, Ana Isabel Maurício Marques Leong, Luis Duarte Gouveia Nereu, Nuno Ricardo Santos Belchior, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado.
+Em cumprimento do disposto no artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, torno público a conclusão com sucesso do período experimental das/os assistentes operacionais, [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], na modalidade de contrato de trabalho em funções públicas por tempo indeterminado.
 
 15 de novembro de 2024. - A Vereadora, Maria João Regalo.
 

@@ -32,7 +32,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:991953851:por#n-5'
     detail: 5 - A presente deliberação revoga a [Deliberação n.º 1022/2025], publicada na 2.ª série do Diário da República
       n.º 152/2025, de 8 de agosto.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -207,7 +209,7 @@ b) Autorizar a liberação de cauções, prestadas sob qualquer forma prevista n
 
 c) Promover as iniciativas necessárias à consecução das competências do NPOCI, previstas na alínea b) do n.º 7 do Despacho n.º 340/2013, publicado no Diário da República n.º 5, Série II, de 8 de janeiro de 2013, de acordo com a redação dada pela Deliberação n.º 1104/2016, publicada no Diário da República n.º 132, Série II, de 12 de julho de 2016.
 
-3 - Na Vogal do Conselho Diretivo, Maria Inês Lima de Carvalho Valença Pinto Nunes, os poderes necessários para, no quadro dos artigos 5.º e 6.º dos Estatutos do IGFEJ, aprovados em anexo à Portaria n.º 391/2012, de 29 de novembro:
+3 - Na Vogal do Conselho Diretivo, [nome], os poderes necessários para, no quadro dos artigos 5.º e 6.º dos Estatutos do IGFEJ, aprovados em anexo à Portaria n.º 391/2012, de 29 de novembro:
 
 3.1 - No âmbito do Departamento de Gestão Patrimonial (DGP):
 
@@ -259,7 +261,7 @@ h) Aprovar contas finais no âmbito dos contratos de empreitada;
 
 i) Autorizar a liberação de cauções, prestadas sob qualquer forma prevista na lei, no âmbito dos contratos de aquisição de bens e serviços e empreitadas, celebrados no quadro do artigo 6.º dos Estatutos do IGFEJ.
 
-4 - Na Vogal do Conselho Diretivo, Rosália Celina Ramoa da Silva Rodrigues, os poderes necessários para no âmbito dos artigos 7.º e 8.ª dos Estatutos, do IGFEJ:
+4 - Na Vogal do Conselho Diretivo, [nome], os poderes necessários para no âmbito dos artigos 7.º e 8.ª dos Estatutos, do IGFEJ:
 
 No âmbito do Departamento de Arquitetura de Sistemas (DAS) e do Departamento de Serviço de Suporte Tecnológico (DSST)
 
@@ -285,11 +287,11 @@ j) Autorizar a realização de sessões de esclarecimento sobre os recursos tecn
 
 5 - Em caso de falta, ausência ou impedimento de qualquer dos membros do Conselho Diretivo, as competências nele delegadas são exercidas nos seguintes termos:
 
-a) Na falta, ausência ou impedimento da Vice-Presidente do Conselho Diretivo, Sandra Isabel Pires Silva da Rosa, as suas competências são exercidas pela Vogal Rosália Celina Ramoa da Silva Rodrigues;
+a) Na falta, ausência ou impedimento da Vice-Presidente do Conselho Diretivo, Sandra Isabel Pires Silva da Rosa, as suas competências são exercidas pela Vogal [nome];
 
-b) Na falta, ausência ou impedimento da Vogal, Rosália Celina Ramoa da Silva Rodrigues, as suas competências são exercidas pela Vice-Presidente do Conselho Diretivo, Sandra Isabel Pires Silva da Rosa;
+b) Na falta, ausência ou impedimento da Vogal, [nome], as suas competências são exercidas pela Vice-Presidente do Conselho Diretivo, Sandra Isabel Pires Silva da Rosa;
 
-c) Na falta, ausência ou impedimento da Vogal, Maria Inês Lima de Carvalho Valença Pinto Nunes, as suas competências são exercidas pela VicePresidente, Sandra Isabel Pires Silva da Rosa.
+c) Na falta, ausência ou impedimento da Vogal, [nome], as suas competências são exercidas pela VicePresidente, Sandra Isabel Pires Silva da Rosa.
 
 6 - A presente deliberação revoga a [Deliberação n.º 497/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/497-2025-913778847), publicada na 2.ª série do Diário da República n.º 67/2025, de 4 de abril.
 

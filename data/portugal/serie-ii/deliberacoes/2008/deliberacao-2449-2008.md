@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar do Baixo Alentejo, E.P.E., de 3 de Setembro de 2008.
 
-Alexandra Cristina Gamito Madeira, Ana Maria Afilhado Guerreiro, Maria de Fátima Palma da Cruz Cercas Pinheiro e Maria Paula Pelúcia Canelas, enfermeiros graduados do quadro de pessoal residual do Hospital José Joaquim Fernandes, Beja, - autorizado a atribuição de equiparação a bolseiro, durante o período de estágio de Especialização em Enfermagem Médico-Cirúrgica, ao abrigo do artigo 1.º do Decreto-Lei n.º272/88, de 3 de Agosto.
+[nome], [nome], [nome], enfermeiros graduados do quadro de pessoal residual do Hospital José [nome], Beja, - autorizado a atribuição de equiparação a bolseiro, durante o período de estágio de Especialização em Enfermagem Médico-Cirúrgica, ao abrigo do artigo 1.º do Decreto-Lei n.º272/88, de 3 de Agosto.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,16 +86,16 @@ validation:
 
 Deliberação n.º 2170/2000 - AP. - Por deliberação de 31 de Outubro de 2000, do conselho de administração do Centro:
 
-Ana Maria Pereira Santos Seiça, enfermeira especialista, nível II do quadro deste Centro - autorizada a praticar o regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Novembro de 2000, pelo período de seis meses.
+[nome], enfermeira especialista, nível II do quadro deste Centro - autorizada a praticar o regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Novembro de 2000, pelo período de seis meses.
 
-Maria Margarida Pacheco Rocha F. Mendes, enfermeira graduada, nível I, do quadro deste Centro - autorizada a praticar o regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Novembro de 2000, pelo período de seis meses.
+[nome], enfermeira graduada, nível I, do quadro deste Centro - autorizada a praticar o regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Novembro de 2000, pelo período de seis meses.
 
-Carlos Manuel Videira Correia Góis, enfermeiro especialista, nível II, do quadro deste Centro - autorizado a praticar o regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Novembro de 2000, pelo período de um ano.
+[nome], enfermeiro especialista, nível II, do quadro deste Centro - autorizado a praticar o regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Novembro de 2000, pelo período de um ano.
 
-Maria Atilde Carvalho Inocêncio Soares, enfermeira-chefe, nível II, do quadro deste Centro - autorizada a praticar o regime de horário acrescido, quarenta e duas horas semanais, a partir de 16 de Novembro de 2000, pelo período de um ano.
+[nome], enfermeira-chefe, nível II, do quadro deste Centro - autorizada a praticar o regime de horário acrescido, quarenta e duas horas semanais, a partir de 16 de Novembro de 2000, pelo período de um ano.
 
-Maria Amélia Garcia Barradas Bico dos Santos, enfermeira-chefe, nível II, do quadro deste Centro - autorizada a praticar o regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Novembro de 2000, pelo período de um ano.
+[nome], enfermeira-chefe, nível II, do quadro deste Centro - autorizada a praticar o regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Novembro de 2000, pelo período de um ano.
 
-Maria Helena Alves Pereira, enfermeira-especialista, nível II, do quadro deste Centro - autorizada a praticar o regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Novembro de 2000, pelo período de um ano.
+[nome], enfermeira-especialista, nível II, do quadro deste Centro - autorizada a praticar o regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Novembro de 2000, pelo período de um ano.
 
 15 de Novembro de 2000. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

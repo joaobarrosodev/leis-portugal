@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Deliberação n.º 1393/2005. - Por deliberação de 22 de Setembro de 2005:
 
-Dr.ª Maria da Ascensão Ribeiro Pires Arriaga, juíza de paz colocada no Julgado de Paz de Lisboa - renomeada a seu pedido juíza de paz, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho, pelo Conselho de Acompanhamento dos Julgados de Paz, com efeitos a partir do fim do actual triénio de exercício de funções, para o qual foi nomeada conforme deliberação publicada no Diário da República, 2.ª série, de 18 de Dezembro de 2002, mantendo-se no mesmo Julgado de Paz sem necessidade de nova posse.
+Dr.ª [nome], juíza de paz colocada no Julgado de Paz de Lisboa - renomeada a seu pedido juíza de paz, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho, pelo Conselho de Acompanhamento dos Julgados de Paz, com efeitos a partir do fim do actual triénio de exercício de funções, para o qual foi nomeada conforme deliberação publicada no Diário da República, 2.ª série, de 18 de Dezembro de 2002, mantendo-se no mesmo Julgado de Paz sem necessidade de nova posse.
 
 Esta deliberação terá efeitos se nada obstar em termos de cabimento de verbas e mediante a sua publicação no Diário da República.
 
-27 de Setembro de 2005. - O Presidente, J. O. Cardona Ferreira.
+27 de Setembro de 2005. - O Presidente, [nome].

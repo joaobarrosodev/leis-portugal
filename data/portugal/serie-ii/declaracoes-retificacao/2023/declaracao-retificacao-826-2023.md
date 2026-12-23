@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter sido publicado com inexatidão o edital referente ao concurso documental para promoção para professor coordenador principal para o setor de áreas disciplinares de Métodos Quantitativos e Sistemas de Informação de Gestão para o Instituto Superior de Contabilidade e Administração de Coimbra, publicitado através do [Edital n.º 1442/2023](https://diariodarepublica.pt/dr/detalhe/edital/1442-2023-216597116), publicado no Diário da República, 2.ª série, n.º 149, de 2 de agosto, procede-se à sua retificação.
 
-Assim, onde se lê «Maria Teresa Pedroso de Lima, Professora Catedrática na Faculdade de Economia da Universidade de Coimbra;» deve ler-se «Maria Teresa dos Reis Pedroso de Lima Oliveira, professora catedrática na Faculdade de Economia da Universidade de Coimbra;».
+Assim, onde se lê «[nome], Professora Catedrática na Faculdade de Economia da Universidade de Coimbra;» deve ler-se «[nome], professora catedrática na Faculdade de Economia da Universidade de Coimbra;».
 
 17 de outubro de 2023. - O Vice-Presidente do Instituto Politécnico de Coimbra, Daniel Jorge Roque Martins Gomes.
 

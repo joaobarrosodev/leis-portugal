@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Por deliberação do Conselho Diretivo do Instituto Nacional de Medicina Legal, I. P., proferida em sessão de 18 de maio de 2012:
 
-Licenciado Pedro Manuel Oliveira e Sousa de Albergaria Resende, cessa a comissão de serviço como coordenador do Gabinete Médico-Legal de Penafiel, com efeitos a 31 de maio de 2012.
+Licenciado [nome], cessa a comissão de serviço como coordenador do Gabinete Médico-Legal de Penafiel, com efeitos a 31 de maio de 2012.
 
-Licenciada Teresa Marta Chaves de Paiva Dores Costa Ribeiro, nomeada, em comissão de serviço, por um período de três anos a partir de 1 de junho de 2012, coordenadora do Gabinete Médico-Legal de Penafiel, nos termos do n.º 1 do artigo 13.º do [Decreto-Lei n.º 131/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2007-521004), de 27 de abril, tendo em conta o currículo da nomeada e que estão, para o efeito, preenchidos os requisitos previstos no n.º 2 da mesma norma.
+Licenciada [nome], nomeada, em comissão de serviço, por um período de três anos a partir de 1 de junho de 2012, coordenadora do Gabinete Médico-Legal de Penafiel, nos termos do n.º 1 do artigo 13.º do [Decreto-Lei n.º 131/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2007-521004), de 27 de abril, tendo em conta o currículo da nomeada e que estão, para o efeito, preenchidos os requisitos previstos no n.º 2 da mesma norma.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

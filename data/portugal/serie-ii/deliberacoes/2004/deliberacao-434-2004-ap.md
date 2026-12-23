@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,41 +94,41 @@ validation:
 
 Deliberação n.º 434/2004 - AP. - Por deliberação de sessão de 28 de Maio de 2003 do conselho de administração do Hospital de São José, devidamente ratificado por despacho do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 3 de Setembro de 2003, foram celebrados contratos de trabalho a termo certo, nos termos do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, eventualmente renováveis por igual período até ao limite de seis meses, para o exercício de funções correspondentes à categoria de auxiliar de acção médica, com efeitos às datas abaixo indicadas:
 
-Ana Cristina Pancha Roças - 6 de Junho de 2003.
+[nome] - 6 de Junho de 2003.
 
-Ana Paula da Costa Carapeto Fernandes - 5 de Junho de 2003.
+[nome] - 5 de Junho de 2003.
 
-António Paulo Tavares Moreira - 18 de Junho de 2003.
+[nome] - 18 de Junho de 2003.
 
-Carina Sofia Francisco Fernandes - 12 de Junho de 2003.
+[nome] - 12 de Junho de 2003.
 
-Carla Alexandra Almeida Santos - 4 de Junho de 2003.
+[nome] - 4 de Junho de 2003.
 
-César Filipe Matias Machado - 4 de Junho de 2003.
+[nome] - 4 de Junho de 2003.
 
-Elisa Varela Borges - 20 de Junho de 2003.
+[nome] - 20 de Junho de 2003.
 
-Elsa Maria Pereira Moreno - 12 de Junho de 2003.
+[nome] - 12 de Junho de 2003.
 
-Fábio Cristiano Pinto Vinagre - 4 de Junho de 2003.
+[nome] - 4 de Junho de 2003.
 
-Fátima Fatu Jaló Cambai - 12 de Junho de 2003.
+[nome] - 12 de Junho de 2003.
 
-Maria do Céu Santinhos da Silva Machado - 18 de Junho de 2003.
+[nome] - 18 de Junho de 2003.
 
-Maria Gabriela Neves Brito Santos - 16 de Junho de 2003.
+[nome] - 16 de Junho de 2003.
 
-Maria João Moreira Carvalho Rosa dos Santos - 4 de Junho de 2003.
+[nome] - 4 de Junho de 2003.
 
-Maria Teresa Costa Lima Bertolo Morgado - 20 de Junho de 2003.
+[nome] - 20 de Junho de 2003.
 
-Patrícia Alexandra Cosme de Sousa Dinis - 3 de Junho de 2003.
+[nome] - 3 de Junho de 2003.
 
-Paulo Jorge Rodrigues dos Santos - 12 de Junho de 2003.
+[nome] - 12 de Junho de 2003.
 
-Sara Isabel Rodrigues Frade Câmara Vasconcelos - 20 de Junho de 2003.
+[nome] - 20 de Junho de 2003.
 
-Vanda Sofia Miguel Ramos - 3 de Junho de 2003.
+[nome] - 3 de Junho de 2003.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

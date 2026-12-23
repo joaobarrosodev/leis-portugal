@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Deliberação n.º 1529/2003 - AP. - Por deliberação de sessão de 24 de Janei
 
 Assistente eventual de medicina física e reabilitação:
 
-Raul de Matos César - 24 de Janeiro de 2003.
+[nome] - 24 de Janeiro de 2003.
 
 Assistente eventual de imuno-hemoterapia:
 
-Teresa Luísa Matos de Oliveira Gordalina de Sousa Guerreiro - 24 de Janeiro de 2003.
+[nome] - 24 de Janeiro de 2003.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

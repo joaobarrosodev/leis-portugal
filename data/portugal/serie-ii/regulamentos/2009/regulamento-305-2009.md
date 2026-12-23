@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,13 +146,13 @@ b) Os estudantes que tenham estado matriculados e inscritos em estabelecimentos 
 
 3 - Podem requerer o reingresso os estudantes que tenham estado matriculados e inscritos nas escolas:
 
-Superior de Enfermagem de Artur Ravara;
+Superior de Enfermagem de [nome];
 
 Superior de Enfermagem Calouste Gulbenkian;
 
 Superior de Enfermagem Francisco Gentil;
 
-Superior de Enfermagem Maria Fernanda Resende.
+Superior de Enfermagem [nome].
 
 4 - Os pedidos dos regimes previstos no presente Regulamento estão sujeitos aos emolumentos fixados pela ESEL.
 

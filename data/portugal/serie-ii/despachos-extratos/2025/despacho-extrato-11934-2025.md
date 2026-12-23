@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista n.º 237/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Sandra Marcia Silva Souza Marinho | 04/08/1970 |
-| Ricardo Vinicius Carpes Thume | 31/05/1988 |
-| Antonio Luiz Felix Paixao | 28/10/1998 |
-| Pedro Lemos Eberhardt | 15/09/1997 |
-| Maria Eduarda dos Santos Martins | 13/04/2002 |
-| Joao Paulo Euclides Cordeiro | 30/11/1980 |
-| Gabriel Leandro Silva Santos | 24/07/1998 |
-| Mariana Ferreira Garcia Indi | 14/10/1998 |
-| Carlos Alberto das Neves Junior | 05/08/1984 |
-| Marcos Daniel Sousa Vieira | 02/11/1977 |
-| Viviane França Vieira | 22/08/1981 |
-| Phelipe Teixeira da Costa | 23/10/1998 |
-| Eliane Braga Alves Rosa Luz da Silva | 06/03/1979 |
-| Wilsinei dos Santos Rosa | 04/10/1987 |
-| Alexandre Paulo da Silva Sales | 14/02/1973 |
-| Michelle Nascimento Porto | 21/09/1984 |
-| Tiffany Marques Mota | 16/03/1999 |
-| Gisele Kaminski | 29/05/1992 |
-| Emerson Cleber Silveira | 06/01/1975 |
-| Paulo Sergio Marques | 15/11/1979 |
-| Elisa Daleth de Souza Sarmento | 27/07/1993 |
-| Sérgio Sousa Pereira | 26/08/1989 |
-| Ivaldo Daniel de Lima Filho | 24/08/1990 |
-| Larissa Mendonça | 04/08/1999 |
-| Rafael Rodrigues Gomes | 24/04/1993 |
-| Rosinalva Teixeira da Silva | 20/04/1973 |
-| Luiza Gomes Lengruber Fernandes | 28/01/1994 |
-| Murillo De Sousa Rodrigues | 23/06/1989 |
-| Lucicleide Gomes Ferreira | 21/11/1973 |
-| Cleston Rosa do Nascimento | 20/06/1979 |
-| Mariana Rocha do Nascimento | 26/08/1981 |
-| Marilia Santos dos Anjos Bomfim | 26/05/1986 |
-| Marco Antonio Carneiro da Silva | 06/11/1985 |
-| Ana Clauciany Alves Bezerra de Carvalho | 09/09/1997 |
-| Kaio Miranda Ribeiro | 19/05/1997 |
-| Cibele Nascimento Alves Costa | 23/12/2000 |
-| Marcelo Batista da Silva | 28/10/1982 |
-| Eliane do Nascimento Alves | 09/10/1976 |
-| Jose Aparecido da Conceicao Silva | 29/03/1969 |
-| Maria Eduarda Miranda de Oliveira | 24/02/2006 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 4 de setembro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

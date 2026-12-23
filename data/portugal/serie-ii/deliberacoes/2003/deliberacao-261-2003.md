@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 261/2003. - Por deliberação de 30 de Outubro de 2002 do conselho de administração deste Centro:
 
-Dora Marília Pereira Duarte Leonardo, enfermeira, em regime de CAP, nos HUC - nomeada provisoriamente enfermeira, nível 1, escalão 1, índice 110, do quadro deste Centro, por conveniência de serviço, com efeitos a 11 de Novembro de 2002, mediante prévia aprovação em concurso.
+[nome], enfermeira, em regime de CAP, nos HUC - nomeada provisoriamente enfermeira, nível 1, escalão 1, índice 110, do quadro deste Centro, por conveniência de serviço, com efeitos a 11 de Novembro de 2002, mediante prévia aprovação em concurso.
 
 Por deliberação de 11 de Novembro de 2002 do conselho de administração deste Centro:
 
-Ana Maria das Neves Rocha, enfermeira, em regime de CAP, nos HUC - nomeada provisoriamente enfermeira, nível 1, escalão 1, índice 110, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 2 de Dezembro de 2002, mediante prévia aprovação em concurso.
+[nome], enfermeira, em regime de CAP, nos HUC - nomeada provisoriamente enfermeira, nível 1, escalão 1, índice 110, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 2 de Dezembro de 2002, mediante prévia aprovação em concurso.
 
 (Isentas de fiscalização prévia do Tribunal de Contas.)
 

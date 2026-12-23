@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:912293670:por
 title: Despacho (extrato) n.º 3722/2025
 short_title: null
-summary: Termo do período experimental de Patrícia Helena Carneiro Batista Machado como técnica superior.
+summary: Termo do período experimental de [nome] como técnica superior.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extrato) n.º 3722/2025
 
-Por despacho da Reitora da Universidade de Évora de 30-01-2025, foi homologada a ata de avaliação do período experimental de 180 dias, relativo à trabalhadora Patrícia Helena Carneiro Batista Machado, na categoria de Técnica Superior, em regime de contrato de trabalho em funções públicas a termo resolutivo certo, por ter sido concluído com sucesso, com a classificação de 18 valores.
+Por despacho da Reitora da Universidade de Évora de 30-01-2025, foi homologada a ata de avaliação do período experimental de 180 dias, relativo à trabalhadora [nome], na categoria de Técnica Superior, em regime de contrato de trabalho em funções públicas a termo resolutivo certo, por ter sido concluído com sucesso, com a classificação de 18 valores.
 
 14/03/2025. - A Administradora da Universidade de Évora, Ana Cristina Centeno.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Deliberação n.º 3368/2005 - AP. - Por deliberação do conselho de administra
 
 Sede da Sub-Região de Saúde de Bragança:
 
-Margarida Marques Cordeiro, auxiliar de apoio e vigilância - início a 1 de Julho de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de apoio e vigilância - início a 1 de Julho de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 15 de Setembro de 2005. - O Coordenador, A. Manuel Subtil.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 111/2005. - Considerando que a sociedade Intervet Portuguesa - Produtos Veterinários, Lda., com sede social na Avenida do Conde Valbom, 30, 1.º, 2.º e 3.º, 1069-037 Lisboa, é detentora da autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do [Decreto-Lei n.º 184/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1997-144639), de 26 de Julho, com o registo A013/V/99, de 23 de Novembro, para as instalações sitas no Polígono de Actividades, bloco 3, Estrada Nacional n.º 10, quilómetro 127.2, 2615 Alverca;
 
-Considerando que, em 5 de Abril de 2004, a sociedade Intervet Portuguesa - Produtos Veterinários, Lda., informa que, por escritura de fusão, a sociedade foi incorporada na sociedade Hoechst Marion Russel, Lda., tendo a sociedade Intervet Portuguesa - Produtos Veterinários, Lda., sido dissolvida em 1 de Agosto de 2000;
+Considerando que, em 5 de Abril de 2004, a sociedade Intervet Portuguesa - Produtos Veterinários, Lda., informa que, por escritura de fusão, a sociedade foi incorporada na sociedade [nome], Lda., tendo a sociedade Intervet Portuguesa - Produtos Veterinários, Lda., sido dissolvida em 1 de Agosto de 2000;
 
 Considerando que, em 5 de Abril de 2004, a sociedade Intervet Portuguesa - Produtos Veterinários, Lda., remeteu o original da autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos veterinários, com o registo A013/V/99, de 23 de Novembro, com fundamento no facto de a sociedade ter sido dissolvida e de não estar a exercer a actividade de distribuição na morada acima identificada:
 

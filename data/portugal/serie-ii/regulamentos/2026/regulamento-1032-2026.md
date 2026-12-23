@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -654,7 +656,7 @@ https://apambiente.pt/sites/default/files/_Residuos/Producao_Gest%C3%A3o_Residuo
 
 Documento de Orientação - Operações de remediação de solos - Gestão de solos não contaminados (APA, 2021)
 
-https://apambiente.pt/sites/default/files/_Avaliacao_Gestao_Ambiental/Solos/Documento%20Orienta%C3%A7%C3%A3o_Solos_DRES_2021_08_12_Final.pdf
+https://apambiente.pt/sites/default/files/_[nome]/Solos/Documento%20Orienta%C3%A7%C3%A3o_Solos_DRES_2021_08_12_Final.pdf
 
 Regime Geral de Gestão de Resíduos [Decreto-Lei n.º 102-D/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), de 10 de dezembro
 

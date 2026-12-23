@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ validation:
 
 # Deliberação n.º 2/2006
 
-Deliberação n.º 2/2006. - O conselho geral da Ordem dos Advogados, reunido em sessão plenária de 11 de Fevereiro de 2005, delibera, ao abrigo das disposições conjugadas do n.º 1 do artigo 35.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do n.º 2 do artigo 45.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de Janeiro, delegar, com efeitos imediatos, em cada um dos vogais do conselho geral Dr. António Costeira Faustino, Dr. Almeida Correia, Dr. Miguel Pereira Monteiro, Dr.ª Ana Isabel Barona e Dr. Carlos Santos as competências atribuídas ao conselho geral, pela alínea e) do n.º 1 do artigo 45.º do EOA, em matéria de apreciação e confirmação das inscrições dos advogados e advogados estagiários, efectuadas preparatoriamente pelos conselhos distritais, bem como pelo n.º 5 do artigo 182.º conjugado com a alínea dd) do n.º 1 do artigo 45.º, ambos do EOA, para decidir os recursos das decisões de recusa das inscrições preparatórias.
+Deliberação n.º 2/2006. - O conselho geral da Ordem dos Advogados, reunido em sessão plenária de 11 de Fevereiro de 2005, delibera, ao abrigo das disposições conjugadas do n.º 1 do artigo 35.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do n.º 2 do artigo 45.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de Janeiro, delegar, com efeitos imediatos, em cada um dos vogais do conselho geral Dr. [nome], Dr. [nome], Dr. [nome], Dr.ª [nome]. [nome] as competências atribuídas ao conselho geral, pela alínea e) do n.º 1 do artigo 45.º do EOA, em matéria de apreciação e confirmação das inscrições dos advogados e advogados estagiários, efectuadas preparatoriamente pelos conselhos distritais, bem como pelo n.º 5 do artigo 182.º conjugado com a alínea dd) do n.º 1 do artigo 45.º, ambos do EOA, para decidir os recursos das decisões de recusa das inscrições preparatórias.
 
 11 de Fevereiro de 2005. - O Presidente do Conselho Geral, Rogério Alves.

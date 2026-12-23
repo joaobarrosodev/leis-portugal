@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1601/2005. - Por deliberação do conselho de administração deste Centro Hospitalar de 26 de Outubro de 2005:
 
-Amarina Mirtô Machado Terleira Camacho da Corte, Ana Aurora de Araújo Vieira, Fernanda Maria Pereira Mendes Ferros, Genira Maria dos Santos Quintiães, Margarida Santos Zenha da Costa, Maria Isabel Carvalhido da Silva, Maria Lima de Sousa e Olinda da Costa Ferreira Vintém, enfermeiras especialistas da área de saúde materna e obstétrica - autorizado o regime de trabalho de horário acrescido, por urgente conveniência de serviço, com efeitos a 1 de Novembro de 2005, e pelo período de seis meses, não prorrogável.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], enfermeiras especialistas da área de saúde materna e obstétrica - autorizado o regime de trabalho de horário acrescido, por urgente conveniência de serviço, com efeitos a 1 de Novembro de 2005, e pelo período de seis meses, não prorrogável.
 
 18 de Novembro de 2005. - O Director da Gestão de Recursos Humanos, Amadeu Martins M. Antas.

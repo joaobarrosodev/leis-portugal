@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais PILAV:
 
 Coronel:
 
-TCOR PILAV Q 020843-E, José António Torres Archer de Carvalho - DINST.
+TCOR PILAV Q [número], [nome] - DINST.
 
-Preenche a vaga em aberto no respectivo quadro especial, verificada em 7 de Fevereiro de 2000, pela passagem à situação de reserva da COR PILAV 000261-F, Germano José Pereira Carneiro.
+Preenche a vaga em aberto no respectivo quadro especial, verificada em 7 de Fevereiro de 2000, pela passagem à situação de reserva da COR PILAV [número], [nome].
 
 Conta a antiguidade e os efeitos administrativos desde 7 de Fevereiro de 2000.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 A Antiga Central de Captação de Água da Foz do Sousa, construída para assegurar a captação e distribuição de água à cidade do Porto, constitui hoje um importante documento histórico e um edifício que congrega valor arquitectónico e técnico-construtivo enquanto exemplar notável na tipologia de arquitectura industrial e de equipamentos oitocentistas.
 
-Trata-se de um edifício composto por três núcleos, cuja construção se situa nos fins do século xix, mais concretamente em 1882, a partir de um projecto francês que decorre da concessão de abastecimento domiciliário de água à cidade do Porto, à Compagnie Générale des Eaux pour l'Étranger.
+Trata-se de um edifício composto por três núcleos, cuja construção se situa nos fins do século xix, mais concretamente em 1882, a partir de um projecto francês que decorre da concessão de abastecimento domiciliário de água à cidade do Porto, à [nome] pour l'Étranger.
 
 A presente classificação da Antiga Central de Captação de Água da Foz do Sousa como monumento de interesse público, juntamente com o equipamento que dela fazem parte - maquinaria de captação e elevação, filtros e canais de turbinas - fundamenta-se no inegável interesse arquitectónico do edifício, no modo como se insere no território envolvente, este também carregado de significado paisagístico, devendo ainda, acrescentar-se o interesse histórico relacionado com a história e evolução da cidade do Porto, constituindo um bem de valor técnico-científico com grande relevância para a investigação.
 

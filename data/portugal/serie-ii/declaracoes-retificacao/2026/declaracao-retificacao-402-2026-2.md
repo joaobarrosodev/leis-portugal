@@ -4,7 +4,7 @@ id: pt:dre:1121025532:por
 title: Declaração de Retificação n.º 402/2026/2
 short_title: null
 summary: Retifica o Aviso n.º 8311/2026/2, de 13 de abril, respeitante à consolidação definitiva da mobilidade da técnica
-  superior Anabela Rodrigues Gonçalves.
+  superior [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ validation:
 
 # Declaração de Retificação n.º 402/2026/2
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 71, de 13 de abril de 2026, retifica-se o [Aviso n.º 8311/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/8311-2026-1084096522), respeitante à consolidação definitiva da mobilidade da técnica superior Anabela Rodrigues Gonçalves, na Autoridade Tributária e Aduaneira, nos seguintes termos:
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 71, de 13 de abril de 2026, retifica-se o [Aviso n.º 8311/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/8311-2026-1084096522), respeitante à consolidação definitiva da mobilidade da técnica superior [nome], na Autoridade Tributária e Aduaneira, nos seguintes termos:
 
 Onde se lê:
 
-«Torna-se público que por despacho exarado a 16/01/2026, pelo Magnífico Reitor Interino, Professor Doutor Jorge Ventura Ferreira Cardoso, no uso de competência própria, foi autorizada a consolidação definitiva da mobilidade na categoria de Técnico Superior, da trabalhadora Anabela Rodrigues Gonçalves, no mapa de pessoal da Autoridade Tributária e Aduaneira, com efeitos a 01 de fevereiro de 2026.»
+«Torna-se público que por despacho exarado a 16/01/2026, pelo Magnífico Reitor Interino, Professor Doutor Jorge Ventura Ferreira Cardoso, no uso de competência própria, foi autorizada a consolidação definitiva da mobilidade na categoria de Técnico Superior, da trabalhadora [nome], no mapa de pessoal da Autoridade Tributária e Aduaneira, com efeitos a 01 de fevereiro de 2026.»
 
 deve ler-se:
 
-«Torna-se público que por despacho exarado a 16/01/2026, pelo Magnífico Reitor Interino, Professor Doutor Jorge Ventura Ferreira Cardoso, no uso de competência própria, foi autorizada a consolidação definitiva da mobilidade na categoria de Técnico Superior, da trabalhadora Anabela Rodrigues Gonçalves, no mapa de pessoal da Autoridade Tributária e Aduaneira, com efeitos a 06 de fevereiro de 2026.»
+«Torna-se público que por despacho exarado a 16/01/2026, pelo Magnífico Reitor Interino, Professor Doutor Jorge Ventura Ferreira Cardoso, no uso de competência própria, foi autorizada a consolidação definitiva da mobilidade na categoria de Técnico Superior, da trabalhadora [nome], no mapa de pessoal da Autoridade Tributária e Aduaneira, com efeitos a 06 de fevereiro de 2026.»
 
 27 de abril de 2026. - O Administrador, João Paulo Fonseca da Costa Moura.
 

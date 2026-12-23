@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:923133583:por
 title: Despacho (extrato) n.º 7210/2025
 short_title: null
-summary: Nomeia Hélder António Rosa Caldeira para exercer funções no Grupo Parlamentar do Partido Social Democrata.
+summary: Nomeia [nome] para exercer funções no Grupo Parlamentar do Partido Social Democrata.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -96,4 +98,4 @@ validation:
 
 # Despacho (extrato) n.º 7210/2025
 
-Nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, na sua atual redação, por despacho, datado de 11 de junho de 2025, do presidente do Grupo Parlamentar do Partido Social Democrata, deputado Hugo Soares, é nomeado como motorista do Grupo Parlamentar Hélder António Rosa Caldeira, do mapa de pessoal do PSD, com efeitos a partir de 6 de junho de 2025.
+Nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, na sua atual redação, por despacho, datado de 11 de junho de 2025, do presidente do Grupo Parlamentar do Partido Social Democrata, deputado [nome], é nomeado como motorista do Grupo Parlamentar [nome], do mapa de pessoal do PSD, com efeitos a partir de 6 de junho de 2025.

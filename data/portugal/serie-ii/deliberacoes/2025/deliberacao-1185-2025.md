@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:935740567:por
 title: Deliberação n.º 1185/2025
 short_title: null
-summary: Delegação de competências na diretora de serviços do Arquivo Distrital de Braga, Dr.ª Ana Sandra Castro Meneses.
+summary: Delegação de competências na diretora de serviços do Arquivo Distrital de Braga, Dr.ª [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 Considerando os Estatutos da Fundação da Universidade do Minho, em anexo ao [Decreto-Lei n.º 4/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2016-73115727), de 13 de janeiro, e os Estatutos da Universidade do Minho, homologados pelo [Despacho Normativo n.º 15/2021](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/15-2021-165201923), publicado no Diário da República, 2.ª série, de 16 de junho de 2021;
 
-Assim, de harmonia com o disposto no n.º 3 do artigo 95.º do RJIES, no n.º 2 do artigo 47.º dos Estatutos da Universidade do Minho e no artigo 4.º do Regulamento do Conselho de Gestão da Universidade do Minho, publicado no Diário da República, 2.ª série, de 9 de fevereiro de 2018, ao abrigo das disposições conjugadas nos artigos 44.º a 50.º do Código do Procedimento Administrativo e no artigo 109.º do Código dos Contratos Públicos, o Conselho de Gestão, em reunião de 04 de setembro de 2025, deliberou delegar na Diretora de Serviços do Arquivo Distrital de Braga, em regime de substituição, Dra. Ana Sandra Castro Meneses, a competência para a prática dos atos a seguir indicados:
+Assim, de harmonia com o disposto no n.º 3 do artigo 95.º do RJIES, no n.º 2 do artigo 47.º dos Estatutos da Universidade do Minho e no artigo 4.º do Regulamento do Conselho de Gestão da Universidade do Minho, publicado no Diário da República, 2.ª série, de 9 de fevereiro de 2018, ao abrigo das disposições conjugadas nos artigos 44.º a 50.º do Código do Procedimento Administrativo e no artigo 109.º do Código dos Contratos Públicos, o Conselho de Gestão, em reunião de 04 de setembro de 2025, deliberou delegar na Diretora de Serviços do Arquivo Distrital de Braga, em regime de substituição, Dra. [nome], a competência para a prática dos atos a seguir indicados:
 
 a) Autorizar a realização de chamadas telefónicas internacionais;
 

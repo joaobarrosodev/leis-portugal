@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:860450443:por
 title: Deliberação n.º 465/2024
 short_title: null
-summary: Nomeação da mestre Paula Maria Nunes de Medeiros, em regime de substituição, como coordenadora da Unidade de Apoio
-  à Gestão das Lojas AIMA Sul e Ilhas.
+summary: Nomeação da mestre [nome], em regime de substituição, como coordenadora da Unidade de Apoio à Gestão das Lojas AIMA
+  Sul e Ilhas.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 2024, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da mestre Paula Maria Nunes de Medeiros, em regime de substituição, como Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas V (UGALSI V), na dependência hierárquica da Direção de Serviços das Lojas AIMA Sul e Ilhas (GLASI), do Departamento de Acesso Omnicanal da AIMA, I. P..
+1 - Proceder à nomeação da mestre [nome], em regime de substituição, como Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas V (UGALSI V), na dependência hierárquica da Direção de Serviços das Lojas AIMA Sul e Ilhas (GLASI), do Departamento de Acesso Omnicanal da AIMA, I. P..
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído, à Coordenadora da Unidade de Apoio à Gestão das Lojas AIMA Sul e Ilhas V (UGALSI V), o cargo de dirigente intermédio de 3.º grau.
 
@@ -107,44 +109,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 20
 
 Nota curricular
 
-Paula Maria Nunes de Medeiros
-
-1 - Dados pessoais:
-
-Nasceu a 16 de abril de 1981, natural do concelho de Ponta Delgada, Açores.
-
-2 - Habilitações académicas:
-
-2023 - Discente de Doutoramento em Sociologia, ISEG.
-
-2023 - Mestre em Serviço Social, na Faculdade de Ciências de Educação da Universidade de Coimbra, Tese/Projeto “A Interpretação Intercultural”.
-
-2006 - Licenciatura em Política Social, pelo Instituto de Ciências Sociais e Políticas de Lisboa, da Universidade Técnica.
-
-3 - Experiência profissional:
-
-2023 - Presente - Responsável pela LC Faro, Agência Integração para as Migrações e Asilo.
-
-2021 - 2023 - Responsável pelo Centro Nacional de Apoio à Integração de Migrantes (CNAIM) do Algarve, do Alto Comissariado para as Migrações, I. P. (ACM, I. P.).
-
-2013 - 2020 - Responsável pelos assuntos sociais do Consulado-Geral de Portugal em Toronto, MNE.
-
-2011 - 2013 - Assistente Social no YWCA Toronto, Canadá.
-
-2008 - 2010 - Coordenadora da Casa de Emergência e Transição da Associação Regional de Reabilitação e integração social dos Açores.
-
-2007 - 2008 - Assistente na CPCJ da Ribeira Grande, Açores.
-
-2006 - 2007 - Assistente Social, gestora de projetos sociais, na Associação A Partilha - Amadora, Lisboa.
-
-4 - Outras atividades/cargos:
-
-2022 - Presente - Representante da Assembleia Municipal de Faro na Comissão de Proteção de Jovens e Crianças de Faro, Algarve.
-
-2017 - 2019- Membro da Direção da IPSS Abrigo Center, Canadá.
-
-2017 - 2018 - Membro da Direção da Casa do Alentejo de Toronto, Canadá.
-
-2013 - 2015 - Coordenadora do Núcleo de Leitura do Ontário, Canadá.
+[…]
 
 317526784

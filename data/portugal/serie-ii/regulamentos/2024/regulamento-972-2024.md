@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -217,9 +219,9 @@ Assunto: Concurso de Ideias para a criação do logótipo da União de Freguesia
 
 União das Freguesias da Baixa da Banheira e Vale da Amoreira
 
-Rua Eduardo Mondlane, n.º 2
+Rua [morada]
 
-2835-116 Baixa da Banheira
+[morada] Baixa da Banheira
 
 ###### Artigo 9.º — Elegibilidade das propostas
 

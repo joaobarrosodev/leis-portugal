@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,12 +124,12 @@ Valentim dos Santos Loureiro, presidente da Junta Metropolitana do Porto e presi
 
 d) Câmara das Regiões - substitutos:
 
-João Carlos Cunha e Silva, vice-presidente do Governo Regional da Madeira.
+[nome], vice-presidente do Governo Regional da Madeira.
 
 Roberto de Sousa Rocha Amaral, Secretário Regional da Presidência para as Finanças e Planeamento do Governo da Região Autónoma dos Açores.
 
 Maria Luz Gameiro Rosinha, presidente da Junta Metropolitana de Lisboa e presidente da Câmara Municipal de Vila Franca de Xira.
 
-Teresa Pais Zambujo, vogal da Junta Metropolitana de Lisboa e presidente da Câmara Municipal de Oeiras.
+[nome], vogal da Junta Metropolitana de Lisboa e presidente da Câmara Municipal de Oeiras.
 
 9 de Maio de 2002. - O Primeiro-Ministro, José Manuel Durão Barroso.

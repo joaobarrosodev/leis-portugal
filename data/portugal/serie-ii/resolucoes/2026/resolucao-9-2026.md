@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ Resolução do Conselho Administrativo do Instituto Hidrográfico n.º 18/2026 d
 
 II - Resolução
 
-Nos termos dos artigos 44.º a 50.º do Código do Procedimento Administrativo (CPA), aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o Conselho Administrativo do Instituto Hidrográfico delega a competência para efetuar os registos atinentes à utilização da Plataforma Eletrónica, no âmbito dos processos de despesa com locação, aquisição de bens e serviços e empreitadas, conduzidos pelo Instituto Hidrográfico, na Chefe da Divisão de Aprovisionamento e Património, Primeiro-tenente de Administração Naval Bárbara Filipa Miranda Lopes.
+Nos termos dos artigos 44.º a 50.º do Código do Procedimento Administrativo (CPA), aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o Conselho Administrativo do Instituto Hidrográfico delega a competência para efetuar os registos atinentes à utilização da Plataforma Eletrónica, no âmbito dos processos de despesa com locação, aquisição de bens e serviços e empreitadas, conduzidos pelo Instituto Hidrográfico, na Chefe da Divisão de Aprovisionamento e Património, Primeiro-tenente de Administração Naval [nome].
 
-O Presidente, David Augusto de Almeida Pereira, Comodoro. - O Vogal, Nuno Sacchetti Viana Machado, Capitão de Mar-e-Guerra. - O Secretário, João Pedro Mendes Lousa, Primeiro-Tenente.»
+O Presidente, David Augusto de Almeida Pereira, Comodoro. - O Vogal, [nome], Capitão de Mar-e-Guerra. - O Secretário, [nome], Primeiro-Tenente.»
 
 30 de julho de 2026. - O Diretor-Geral, David Augusto de Almeida Pereira, Comodoro.
 

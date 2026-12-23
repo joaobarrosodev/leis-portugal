@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1570260:por
 title: Deliberação n.º 1213/2010
 short_title: null
-summary: Publicação dos curricula dos gestores da Águas do Norte Alentejano, S. A., respectivas remunerações e cargos acumulados
+summary: Publicação dos curricula dos gestores da [nome], S. A., respectivas remunerações e cargos acumulados
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Deliberação n.º 1213/2010
 
-Nos termos e para os efeitos do disposto no artigo 13.º-B do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, com a redacção que lhe foi aditada pelo Decreto -Lei n.º 300/2007, de 23 de Agosto, informa-se que por deliberação da assembleia geral da Águas do Norte Alentejano, SA., de 30 de Março de 2010, foram eleitos, para o mandato 2010/2012, os seguintes membros do conselho de administração:
+Nos termos e para os efeitos do disposto no artigo 13.º-B do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, com a redacção que lhe foi aditada pelo Decreto -Lei n.º 300/2007, de 23 de Agosto, informa-se que por deliberação da assembleia geral da [nome], SA., de 30 de Março de 2010, foram eleitos, para o mandato 2010/2012, os seguintes membros do conselho de administração:
 
-1 - Senhor Eng.º Artur Pato Mendes de Magalhães
+1 - Senhor Eng.º [nome]
 
 Elementos curriculares
 
@@ -114,17 +116,17 @@ Cargos ocupados noutras empresas: Gestor da Unidade de Negócio de Água - Produ
 
 Remunerações totais, ilíquidas anuais previstas no contrato de gestão: (euro) 30 086,00 (valor pago à AdP, SGPS)
 
-2 - Senhor Dr. Octávio Romeu dos Santos Almeida
+2 - Senhor Dr. [nome]
 
 Elementos curriculares
 
 Licenciado em Economia pela Universidade Técnica de Lisboa em 1976, com Pós-graduação em Ordenamento do Território e Planeamento Ambiental na Perspectiva das Comunidades Europeias em 1994 e Mestrado em Ordenamento do Território e Planeamento Ambiental na Faculdade de Ciências e Tecnologia - Universidade Nova de Lisboa.
 
-. Administrador Executivo da empresa Aguas do Norte Alentejano, do Grupo AdP, desde Julho de 2007;
+. Administrador Executivo da empresa [nome], do Grupo AdP, desde Julho de 2007;
 
 . Administrador não executivo da AdSA - Águas de Santo André, Grupo AdP, desde Julho de 2007;
 
-. Administrador não executivo da Electra, Empresa de Electricidade e Águas de Cabo Verde, desde Outubro de 2006;
+. Administrador não executivo da Electra, Empresa de [nome], desde Outubro de 2006;
 
 . Administrador Executivo da Electra de Janeiro de 2006 a Outubro de 2006;
 
@@ -144,7 +146,7 @@ Cargos ocupados noutras empresas: Administrador Delegado da AdSA - Águas de San
 
 Remunerações totais, ilíquidas anuais previstas no contrato de gestão: (euro) 86 254,00
 
-2 - Senhora Eng.ª Maria Gabriela Pereira Menino Tsukamoto
+2 - Senhora Eng.ª [nome]
 
 Elementos curriculares
 
@@ -198,7 +200,7 @@ Remunerações totais, ilíquidas anuais previstas no contrato de gestão: (euro
 
 Também nos termos do aludido artigo 13.º B, alínea g) informa-se que a remuneração auferida pelo órgão de fiscalização é a seguinte:
 
-Foi feita uma prestação de serviços à empresa Ernest & Young Audit & Associados - SROC, SA pelo valor de (euro) 11 000,00
+Foi feita uma prestação de serviços à empresa Ernest & [nome] & Associados - SROC, SA pelo valor de (euro) 11 000,00
 
 Portalegre, 06 de Julho de 2010. - O Presidente do Conselho de Administração, Artur Pato Mendes de Magalhães.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +110,11 @@ Considerando que:
 
 i) Nos termos do disposto no n.º 3 do artigo 3.º do [Decreto-Lei n.º 34/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2012-543036), de 14 de fevereiro, na redação atualizada, que aprovou a orgânica do Instituto Nacional de Emergência Médica, I. P. (INEM, I. P.), constituem atribuições deste Instituto, a definição dos critérios e requisitos necessários ao exercício da atividade de transporte de doentes, incluídos os respetivos veículos, e proceder ao licenciamento desta atividade e dos veículos a ela afetos, entre outras;
 
-ii) Nos termos do disposto na alínea a) do artigo 7.º da [Portaria n.º 139/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/139-2024-859210656) de 4 de abril, na redação atualizada, que procedeu à aprovação dos Estatutos INEM, I. P. compete ao Gabinete de Regulação do Transporte de Doentes (GRTD), a colaboração na definição dos critérios e requisitos necessários ao exercício da atividade de transporte de doentes, incluindo os dos respetivos veículos, entre outras;
+ii) Nos termos do disposto na alínea a) do artigo 7.º da [Portaria n.º 139/2024/1](https://diariodarepublica.pt/dr/detalhe/portaria/139-2024-859210656) de 4 de abril, na redação atualizada, que procedeu à aprovação dos [nome], I. P. compete ao Gabinete de Regulação do Transporte de Doentes (GRTD), a colaboração na definição dos critérios e requisitos necessários ao exercício da atividade de transporte de doentes, incluindo os dos respetivos veículos, entre outras;
 
 iii) No âmbito do disposto no n.º 1 e 2 do artigo 42.º Artigo do Regulamento de Transporte de Doentes (RTD), publicado pela Portaria n.º 260/2014, de 15 de dezembro, na versão atualizada, compete às entidades transportadoras de doentes assegurarem, perante o INEM, I. P., o registo de todos os tripulantes, nos termos definidos para o efeito, sendo o registo dos tripulantes dos Corpos de Bombeiros e da Cruz Vermelha Portuguesa assegurado pelas próprias entidades, em articulação com os registos das entidades tutelares;
 
-iv) O Instituto Nacional de Emergência Médica, I. P. INEM, I. P., através do Gabinete de Regulação do Transporte de Doentes (GRTD) possuí o Sistema de Controlo da Atividade de Transporte de Doentes (SCATD) onde estão estabelecidos os requisitos e os mecanismos de comunicação entre o regulador e as entidades prestadoras do serviço de transporte de doentes;
+iv) O Instituto Nacional de Emergência Médica, [nome], I. P., através do Gabinete de Regulação do Transporte de Doentes (GRTD) possuí o Sistema de Controlo da Atividade de Transporte de Doentes (SCATD) onde estão estabelecidos os requisitos e os mecanismos de comunicação entre o regulador e as entidades prestadoras do serviço de transporte de doentes;
 
 v) Torna-se necessário proceder à definição das regras exigidas para o registo dos tripulantes que exerçam a atividade de transporte de doentes, pelas entidades transportadoras, junto do INEM, I. P.;
 

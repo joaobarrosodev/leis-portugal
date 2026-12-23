@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 743/2005. - Por deliberação do conselho de administração de 15 de Abril de 2005:
 
-Maria Suzete de Jesus Serra Guimarães, técnica superior de saúde assessora - nomeada directora dos Serviços Farmacêuticos, em comissão de serviço, com duração de três anos, nos termos da alínea b) do artigo 27.º e do artigo 39.º do Decreto-Lei n.º 414/92, de 22 de Outubro, e do n.º 5 do artigo 16.º do [Decreto-Lei n.º 272/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-2002-438215), de 9 de Dezembro, sendo a retribuição calculada de acordo com o anexo n.º 8 do [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica superior de saúde assessora - nomeada directora dos Serviços Farmacêuticos, em comissão de serviço, com duração de três anos, nos termos da alínea b) do artigo 27.º e do artigo 39.º do Decreto-Lei n.º 414/92, de 22 de Outubro, e do n.º 5 do artigo 16.º do [Decreto-Lei n.º 272/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-2002-438215), de 9 de Dezembro, sendo a retribuição calculada de acordo com o anexo n.º 8 do [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 3 de Maio de 2005. - O Presidente do Conselho de Administração, Álvaro de Castro.

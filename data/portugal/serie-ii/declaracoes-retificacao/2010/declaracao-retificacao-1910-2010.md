@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1910/2010
 
 Rectificação do aviso n.º 14 050/2010, publicado no Diário da República, 2.ª série, n.º 135, de 14 de Julho de 2010
 
-Rectifica-se que, no aviso, onde se lê «dos funcionários Francisco Augusto Laurêncio do Rego, Assistente Técnico, para a 14.ª Posição» deve ler-se «9.ª posição» e «do funcionário José Rosa Fernandes, Encarregado Operacional, para a 14.ª Posição» deve ler-se «7.ª posição».
+Rectifica-se que, no aviso, onde se lê «dos funcionários [nome], Assistente Técnico, para a 14.ª Posição» deve ler-se «9.ª posição» e «do funcionário [nome], Encarregado Operacional, para a 14.ª Posição» deve ler-se «7.ª posição».
 
 9 de Setembro de 2010. - O Presidente, Raul Manuel Faias Vitorino.
 

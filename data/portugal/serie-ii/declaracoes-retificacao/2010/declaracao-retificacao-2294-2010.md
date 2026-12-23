@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,21 +92,21 @@ Assim, onde se lê:
 
 «Assistentes técnicos
 
-Belmira Conceição Correia,
+[nome],
 
-Luís Manuel Rodrigues Ferreira Pereira;
+[nome];
 
-A presente lista foi homologada por despacho do Sr.ª Directora, Rossitza Stefanova Alves, tendo sido afixada em placard na entrada principal da escola, publicitada na respectiva página web da Escola e efectuada notificação pessoal aos candidatos.»
+A presente lista foi homologada por despacho do Sr.ª Directora, [nome], tendo sido afixada em placard na entrada principal da escola, publicitada na respectiva página web da Escola e efectuada notificação pessoal aos candidatos.»
 
 deve ler-se:
 
 «Assistentes operacionais:
 
-Belmira Conceição Correia;
+[nome];
 
-Luís Manuel Rodrigues Ferreira Pereira.
+[nome].
 
-A presente lista foi homologada por despacho da directora, Rossitza Stefanova Alves, tendo sido afixada em placard na entrada principal da escola e publicitada na respectiva página Web da escola.»
+A presente lista foi homologada por despacho da directora, [nome], tendo sido afixada em placard na entrada principal da escola e publicitada na respectiva página Web da escola.»
 
 14 de Outubro de 2010. - A Directora, Rossitza Stefanova Alves.
 

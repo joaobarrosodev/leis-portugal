@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 709/2001 - AP. - Por deliberação do conselho de administração deste Hospital de 14 de Dezembro de 2000:
 
-Maria de Fátima Brites Fernandes Fonseca - nomeada, provisoriamente, por urgente conveniência de serviço, com efeitos a 15 de Janeiro de 2001, dietista de 2.ª classe da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal deste Hospital, ao abrigo dos Decretos-Leis n.os [564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro, e [427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a que corresponde o índice 110, escalão 1, da estrutura remuneratória da respectiva carreira.
+[nome] - nomeada, provisoriamente, por urgente conveniência de serviço, com efeitos a 15 de Janeiro de 2001, dietista de 2.ª classe da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal deste Hospital, ao abrigo dos Decretos-Leis n.os [564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro, e [427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a que corresponde o índice 110, escalão 1, da estrutura remuneratória da respectiva carreira.
 
 9 de Março de 2001. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

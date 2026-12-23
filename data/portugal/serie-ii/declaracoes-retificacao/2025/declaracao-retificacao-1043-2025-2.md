@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,45 +99,45 @@ Onde se lê:
 
 «VII - Júri do concurso:
 
-Presidente: Urbano José Carreira Nunes, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Presidente: Urbano [nome], Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
 Vogais efetivos:
 
-Cristiano Premebida, Professor Auxiliar da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+[nome], Professor Auxiliar da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Luís Carlos Artur da Silva Garrote, Professor Auxiliar convidado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+[nome], Professor Auxiliar convidado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Ana Cristina Barata Pires Lopes, Professora Adjunta do Instituto Politécnico de Tomar.
+[nome], Professora Adjunta do Instituto Politécnico de Tomar.
 
 Vogais suplentes:
 
-Rui Paulo Pinto da Rocha, Professor Auxiliar da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+[nome], Professor Auxiliar da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Jorge Manuel Moreira de Campos Pereira Batista, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+[nome], Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Aniana da Rosa de Brito da Cruz, Bolseira de pós-doutoramento no Instituto de Sistemas e Robótica da Universidade de Coimbra;»
+[nome], Bolseira de pós-doutoramento no Instituto de Sistemas e Robótica da Universidade de Coimbra;»
 
 deve ler-se:
 
 «VII - Júri do concurso:
 
-Presidente: Urbano José Carreira Nunes, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Presidente: Urbano [nome], Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
 Vogais efetivos:
 
-Cristiano Premebida, Professor Auxiliar da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+[nome], Professor Auxiliar da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Luís Carlos Artur da Silva Garrote, Professor Auxiliar convidado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+[nome], Professor Auxiliar convidado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Ana Cristina Barata Pires Lopes, Professora Adjunta do Instituto Politécnico de Tomar.
+[nome], Professora Adjunta do Instituto Politécnico de Tomar.
 
 Vogais suplentes:
 
-Rui Paulo Pinto da Rocha, Professor Associado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+[nome], Professor Associado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Jorge Manuel Moreira de Campos Pereira Batista, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+[nome], Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Aniana da Rosa de Brito da Cruz, Bolseira de pós-doutoramento no Instituto de Sistemas e Robótica da Universidade de Coimbra.»
+[nome], Bolseira de pós-doutoramento no Instituto de Sistemas e Robótica da Universidade de Coimbra.»
 
 23 de outubro de 2025. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena da Silva Matos.
 

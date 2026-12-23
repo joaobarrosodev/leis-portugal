@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:117035239:por
 title: Portaria n.º 634/2018
 short_title: null
-summary: Portaria que determina a passagem do NRP Jacinto Cândido ao estado de desarmamento a partir de 15 de novembro de
-  2018
+summary: Portaria que determina a passagem do NRP [nome] ao estado de desarmamento a partir de 15 de novembro de 2018
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Portaria n.º 634/2018
 
-O NRP Jacinto Cândido é uma corveta construída nos estaleiros da Blohm&Voss, Hamburgo, tendo sido aumentada ao efetivo dos navios da Armada em 16 de junho de 1970. Em virtude da necessidade de alterar o estado de armamento do navio, tendo em vista o seu posterior abate ao efetivo dos navios de guerra, estão agora criadas as condições para o seu desarmamento.
+O NRP [nome] é uma corveta construída nos estaleiros da Blohm&Voss, Hamburgo, tendo sido aumentada ao efetivo dos navios da Armada em 16 de junho de 1970. Em virtude da necessidade de alterar o estado de armamento do navio, tendo em vista o seu posterior abate ao efetivo dos navios de guerra, estão agora criadas as condições para o seu desarmamento.
 
 Assim:
 
@@ -91,7 +92,7 @@ Ao abrigo do disposto na alínea a) do n.º 1 do artigo 17.º da [Lei Orgânica 
 
 ###### Artigo único — Passagem ao estado de desarmamento
 
-O NRP Jacinto Cândido passa ao estado de desarmamento para abate, a partir de 15 de novembro de 2018.
+O NRP [nome] passa ao estado de desarmamento para abate, a partir de 15 de novembro de 2018.
 
 07-11-2018. - O Almirante Chefe do Estado-Maior da Armada, António Maria Mendes Calado, Almirante.
 

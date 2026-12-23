@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -196,19 +198,19 @@ g) Quatro exemplares do curriculum vitae detalhado, de acordo com o disposto no 
 
 13 - O júri tem a seguinte composição:
 
-Presidente - Daniel Marques da Silva, professor-adjunto e vice-presidente do conselho directivo da Escola Superior de Enfermagem de Viseu.
+Presidente - [nome], professor-adjunto e vice-presidente do conselho directivo da Escola Superior de Enfermagem de Viseu.
 
 Vogais efectivos:
 
-Carlos Manuel Figueiredo Pereira, professor-adjunto da Escola Superior de Enfermagem de Viseu.
+[nome], professor-adjunto da Escola Superior de Enfermagem de Viseu.
 
-Maria Madalena de Jesus Cunha Nunes, professora-adjunta da Escola Superior de Enfermagem de Viseu.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Viseu.
 
 Vogais suplentes:
 
-Rosa Maria Lopes Martins, professora-adjunta e vice-presidente do conselho directivo da Escola Superior de Enfermagem de Viseu.
+[nome], professora-adjunta e vice-presidente do conselho directivo da Escola Superior de Enfermagem de Viseu.
 
-Carlos Manuel de Sousa Albuquerque, professor-adjunto da Escola Superior de Enfermagem de Viseu.
+[nome], professor-adjunto da Escola Superior de Enfermagem de Viseu.
 
 O presidente do júri será substituído, nas suas faltas e impedimentos, pelo 1.º vogal efectivo.
 

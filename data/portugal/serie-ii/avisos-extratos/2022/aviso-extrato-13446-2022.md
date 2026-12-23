@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:185768517:por
 title: Aviso (extrato) n.º 13446/2022
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas com o Doutor Rui Godinho Lobo Girão Ribeiro como professor
-  catedrático na Faculdade de Ciências e Tecnologia
+summary: Celebração de contrato de trabalho em funções públicas com o Doutor [nome] como professor catedrático na Faculdade
+  de Ciências e Tecnologia
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Por despacho exarado a 12/05/2022, pelo Reitor da Universidade de Coimbra, Prof. Doutor Amílcar Celta Falcão Ramos Ferreira, no uso de competência própria, foi autorizada a celebração do contrato de trabalho em funções públicas, por tempo indeterminado, em regime de tenure, com o seguinte docente:
 
-Rui Godinho Lobo Girão Ribeiro, como Professor Catedrático em dedicação exclusiva, posicionado no 2.º escalão, índice 300, da tabela remuneratória própria da carreira e, bem assim, entre o 87.º e o 88.º níveis remuneratórios da Tabela Remuneratória Única, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31/12, a que corresponde a remuneração base mensal de (euro) 4.969,55, com início a 31/05/2022.
+[nome], como Professor Catedrático em dedicação exclusiva, posicionado no 2.º escalão, índice 300, da tabela remuneratória própria da carreira e, bem assim, entre o 87.º e o 88.º níveis remuneratórios da Tabela Remuneratória Única, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31/12, a que corresponde a remuneração base mensal de (euro) 4.969,55, com início a 31/05/2022.
 
 A contratação resulta da conclusão do concurso documental internacional destinado ao preenchimento de um posto de trabalho da carreira docente universitária do mapa de pessoal da Universidade de Coimbra, para desempenho de funções no Departamento de Engenharia Informática da Faculdade de Ciências e Tecnologia, aberto pelo [Edital n.º 1480/2021](https://diariodarepublica.pt/dr/detalhe/edital/1480-2021-176724115), publicado no Diário da República, 2.ª série, n.º 251, de 29 de dezembro.
 

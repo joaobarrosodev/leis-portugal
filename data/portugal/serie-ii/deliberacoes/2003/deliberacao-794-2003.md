@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 794/2003. - Por deliberação do conselho de administração do Instituto Portugês de Oncologia Francisco Gentil - Centro Regional de Oncologia de Lisboa, S. A., de 20 de Março de 2003:
 
-Licenciado José Manuel Rosa Dionísio Guerreiro - dado por findo, a seu pedido, o exercício das funções que vinha desempenhando de director de serviços de Gestão de Recursos Humanos a partir de 1 de Maio de 2003.
+Licenciado [nome] - dado por findo, a seu pedido, o exercício das funções que vinha desempenhando de director de serviços de Gestão de Recursos Humanos a partir de 1 de Maio de 2003.
 
 7 de Maio de 2003. - A Administradora Executiva, Teresa Delgado.

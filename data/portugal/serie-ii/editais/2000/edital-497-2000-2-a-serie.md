@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 497/2000 (2.ª série)
 
-Edital n.º 497/2000 (2.ª série). - 1 - João Esaú Toste Dinis, director da Escola Superior de Tecnologia da Saúde de Lisboa, faz saber, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, 4.º, 15.º, 16.º, n.º 1, 20.º, 21.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho, que está aberto, pelo prazo de 30 dias consecutivos a partir da data de publicação do presente edital no Diário da República, concurso documental para admissão de um assistente na área científica de Física, do núcleo de Ciências Naturais e Exactas da Escola Superior de Tecnologia da Saúde de Lisboa.
+Edital n.º 497/2000 (2.ª série). - 1 - [nome], director da Escola Superior de Tecnologia da Saúde de Lisboa, faz saber, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, 4.º, 15.º, 16.º, n.º 1, 20.º, 21.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Junho, que está aberto, pelo prazo de 30 dias consecutivos a partir da data de publicação do presente edital no Diário da República, concurso documental para admissão de um assistente na área científica de Física, do núcleo de Ciências Naturais e Exactas da Escola Superior de Tecnologia da Saúde de Lisboa.
 
 2 - Ao presente concurso podem candidatar-se:
 
@@ -154,12 +156,12 @@ Será também considerada na avaliação a disponibilidade para integração na 
 
 10 - Constituição do júri:
 
-Presidente - Prof. Doutor Eduardo Jorge da Costa Alves, professor-coordenador da ESTeSL.
+Presidente - Prof. [nome], professor-coordenador da ESTeSL.
 
 Vogais:
 
-1.º Prof. Doutor Rui Manuel Coelho da Silva, professor auxiliar da Faculdade de Ciências e Tecnologia, da Universidade Nova de Lisboa.
+1.º Prof. [nome], professor auxiliar da Faculdade de Ciências e Tecnologia, da Universidade Nova de Lisboa.
 
-2.º Mestre Nuno José Coelho Gomes Teixeira, professor-adjunto da ESTeSL.
+2.º Mestre [nome], professor-adjunto da ESTeSL.
 
 27 de Junho de 2000. - O Director, João Esaú Toste Dinis.

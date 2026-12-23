@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,15 +140,15 @@ d) Investigação em temáticas da área científica do concurso realizadas sobr
 
 9 - O júri nomeado para o presente concurso tem a seguinte constituição:
 
-Presidente - José António Orta da Encarnação, presidente do conselho científico da Escola Superior de Educação do Instituto Politécnico de Beja.
+Presidente - [nome], presidente do conselho científico da Escola Superior de Educação do Instituto Politécnico de Beja.
 
 Vogais:
 
-Maria de Lurdes Gouveia da Costa Barata, professora-coordenadora da Escola Superior de Educação do Instituto Politécnico de Castelo Branco.
+[nome], professora-coordenadora da Escola Superior de Educação do Instituto Politécnico de Castelo Branco.
 
-José Victor do Carmo Rodrigues Adragão, professor-coordenador da Escola Superior de Educação do Instituto Politécnico de Setúbal.
+[nome], professor-coordenador da Escola Superior de Educação do Instituto Politécnico de Setúbal.
 
-Luís Alberto Seixas Mourão, professor-coordenador da Escola Superior de Educação do Instituto Politécnico de Viana do Castelo.
+[nome], professor-coordenador da Escola Superior de Educação do Instituto Politécnico de Viana do Castelo.
 
 10 - Das decisões finais proferidas pelo júri não cabe recurso, excepto quando arguidas de vício de forma.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3025690:por
 title: Portaria n.º 757/2013
 short_title: null
-summary: Concessão da medalha de serviços distintos, grau prata, ao Capitão-de-Mar-e-Guerra Paulo Alexandre de Almeida Machado
+summary: Concessão da medalha de serviços distintos, grau prata, ao Capitão-de-Mar-e-Guerra [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +84,9 @@ validation:
 
 # Portaria n.º 757/2013
 
-Louvo o capitão-de-mar-e-guerra engenheiro maquinista naval (NII 23683) Paulo Alexandre de Almeida Machado, pelas excelentes qualidades técnico-profissionais e virtudes militares evidenciadas ao longo de cinco anos e três meses no desempenho das suas funções na Missão da Construção dos Submarinos, em Kiel, na Alemanha, onde no último ano e meio exerceu ainda as funções de chefe da delegação.
+Louvo o capitão-de-mar-e-guerra engenheiro maquinista naval (NII [número]) [nome], pelas excelentes qualidades técnico-profissionais e virtudes militares evidenciadas ao longo de cinco anos e três meses no desempenho das suas funções na Missão da Construção dos Submarinos, em Kiel, na Alemanha, onde no último ano e meio exerceu ainda as funções de chefe da delegação.
 
-Ao longo do período em apreço, o engenheiro Almeida Machado, exerceu as funções de oficial responsável pela área da mecânica, produção e distribuição de energia e gestão da qualidade, tendo demonstrado, a par dos seus conhecimentos técnico-navais, um grande dinamismo, permanente disponibilidade para o serviço, elevado espírito de iniciativa e apurado sentido do humano.
+Ao longo do período em apreço, o engenheiro [nome], exerceu as funções de oficial responsável pela área da mecânica, produção e distribuição de energia e gestão da qualidade, tendo demonstrado, a par dos seus conhecimentos técnico-navais, um grande dinamismo, permanente disponibilidade para o serviço, elevado espírito de iniciativa e apurado sentido do humano.
 
 A atuação deste oficial nas suas áreas de responsabilidade contribuiu sobremaneira para a melhoria da especificação técnica contratual, com a consequente obtenção de um produto final que melhor salvaguarda os interesses do Estado português. Destacam-se, entre outras, as melhorias introduzidas no sistema hidráulico, pelo impacto decisivo que este sistema tem no desempenho dos submarinos.
 
@@ -94,11 +96,11 @@ No âmbito da gestão da qualidade, a sua experiência anterior traduziu-se num 
 
 Foi contudo, no decurso das docagens de garantia dos submarinos Tridente e Arpão, que a sua experiência profissional, competência técnica, persistência e capacidade de estudar e propor novas soluções, mais se evidenciaram, conquistando junto do estaleiro e dos subcontratantes o merecido respeito e ascendente técnico, que muito contribuíram para que os submarinos tenham visto melhorada a sua fiabilidade e disponibilidade.
 
-Nestas circunstâncias, e por ser de inteira justiça dar público testemunho do meu apreço pela forma extraordinariamente competente, empenhada, zelosa e consistente com que o engenheiro Paulo Alexandre de Almeida Machado desempenhou as suas funções, devem os serviços por si prestados ser considerados extraordinários, relevantes e distintos, dos quais resultou honra e lustre para a missão da construção dos submarinos, para a Marinha e para o Ministério da Defesa Nacional.
+Nestas circunstâncias, e por ser de inteira justiça dar público testemunho do meu apreço pela forma extraordinariamente competente, empenhada, zelosa e consistente com que o engenheiro [nome] desempenhou as suas funções, devem os serviços por si prestados ser considerados extraordinários, relevantes e distintos, dos quais resultou honra e lustre para a missão da construção dos submarinos, para a Marinha e para o Ministério da Defesa Nacional.
 
 Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto nos artigos 13.º e na alínea a) do n.º 1 do artigo 16.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo Decreto-
 
--Lei n.º 316/2002, de 27 de dezembro, concedo a medalha de serviços distintos, grau prata, ao capitão-de-mar-e-guerra Paulo Alexandre de Almeida Machado.
+-Lei n.º 316/2002, de 27 de dezembro, concedo a medalha de serviços distintos, grau prata, ao capitão-de-mar-e-guerra [nome].
 
 21 de outubro de 2013. - O Ministro da Defesa Nacional, José Pedro Correia de Aguiar-Branco.
 

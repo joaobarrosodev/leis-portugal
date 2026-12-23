@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Declaração n.º 152/2005 (2.ª série)
 
-Declaração n.º 152/2005 (2.ª série). - Declara-se que fica sem efeito a inclusão do ex-subscritor Rogério Santos, primeiro-marinheiro, no Diário da República, 2.ª série, n.º 251, de 30 de Outubro de 1998, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declaração n.º 152/2005 (2.ª série). - Declara-se que fica sem efeito a inclusão do ex-subscritor [nome], primeiro-marinheiro, no Diário da República, 2.ª série, n.º 251, de 30 de Outubro de 1998, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de Maria Clara Henriques Silva Serpa, professora do Agrupamento de Escolas de Alapraia, no Diário da República, 2.ª série, n.º 104, de 31 de Maio de 2005, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], professora do Agrupamento de Escolas de Alapraia, no Diário da República, 2.ª série, n.º 104, de 31 de Maio de 2005, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 16 de Junho de 2005. - O Presidente do Conselho de Administração, Carlos da Silva Costa.

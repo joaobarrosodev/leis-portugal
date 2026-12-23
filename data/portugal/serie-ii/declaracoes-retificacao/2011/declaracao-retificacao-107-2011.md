@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2149037:por
 title: Declaração de Rectificação n.º 107/2011
 short_title: null
-summary: Rectificação da cessação relação jurídica de emprego de Catarina Mealha Martin
+summary: Rectificação da cessação relação jurídica de emprego de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 107/2011
 
-No Diário da República, 2.ª série, n.º 245, de 21 de Dezembro de 2010, a p. 61902, foi publicado com inexactidão o aviso n.º 26790/2010, relativo à cessação da relação jurídica de emprego público da trabalhadora Catarina Mealha Martins.
+No Diário da República, 2.ª série, n.º 245, de 21 de Dezembro de 2010, a p. 61902, foi publicado com inexactidão o aviso n.º 26790/2010, relativo à cessação da relação jurídica de emprego público da trabalhadora [nome].
 
 Assim, onde se lê «com efeitos a partir de 15 de Novembro de 2010» deve ler-se «com efeitos a partir de 01 de Dezembro de 2010».
 

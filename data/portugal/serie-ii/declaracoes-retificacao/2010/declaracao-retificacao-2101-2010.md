@@ -4,7 +4,7 @@ id: pt:dre:2771785:por
 title: Declaração de Rectificação n.º 2101/2010
 short_title: null
 summary: Rectifica o despacho (extracto) n.º 14836/2010, inserto no Diário da República, 2.ª série, n.º 188, de 27 de Setembro
-  de 2010, referente ao provimento da Doutora Fernanda Amélia Fernandes Ferreira
+  de 2010, referente ao provimento da Doutora [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2101/2010
 
-Por ter saído com inexactidão a publicação do despacho (extracto) n.º 14836/2010, inserto no Diário da República, 2.ª série, n.º 188, de 27 de Setembro de 2010, referente ao provimento da Doutora Fernanda Amélia Fernandes Ferreira, rectifica-se que onde se lê «Por despacho do presidente» deve ler-se «Por despacho do vice-presidente».
+Por ter saído com inexactidão a publicação do despacho (extracto) n.º 14836/2010, inserto no Diário da República, 2.ª série, n.º 188, de 27 de Setembro de 2010, referente ao provimento da Doutora [nome], rectifica-se que onde se lê «Por despacho do presidente» deve ler-se «Por despacho do vice-presidente».
 
 4 de Outubro de 2010. - O Vice-Presidente, Venceslau Manuel Magalhães Correia.
 

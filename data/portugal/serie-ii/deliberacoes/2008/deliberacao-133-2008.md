@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -408,7 +410,7 @@ d) Modelar o espaço livre criando áreas mais contidas de coberto e outros espa
 
 a) Os veios húmidos a criar serão revestidos por espécies vegetais, arbóreas ou não, próprias das galerias de caducifólias;
 
-b) Os cabeços e suas lombas serão revestidos por espécies vegetais da formação do Pinhal Manso.
+b) Os cabeços e suas lombas serão revestidos por espécies vegetais da formação do [nome].
 
 6 - Todas as zonas sujeitas a alteração da modulação indispensáveis para a implementação do PP, serão revestidas com adequada vegetação, herbácea ou subarbustiva imediatamente após a obra de terraplanagem, modelação de terreno e deposição da camada de terra viva.
 
@@ -464,7 +466,7 @@ c) Via distribuidora que, a partir da rotunda de «entrada» na UNOP3, assegura 
 
 ###### Artigo 24.º — Via principal da península de Tróia
 
-1 - A Via Principal da Península de Tróia é constituída pela Estrada Municipal de Tróia (lanço da anterior Estrada Regional n.º 253-1, entre o km 8+780 e o km 17+300), com as alterações de traçado previstas no PP de acordo com a Planta de Implantação.
+1 - A Via Principal da Península de Tróia é constituída pela Estrada Municipal de Tróia (lanço da anterior Estrada [morada]-1, entre o km 8+780 e o km 17+300), com as alterações de traçado previstas no PP de acordo com a Planta de Implantação.
 
 2 - A alteração do traçado da Via Principal, nomeadamente com a introdução de um nó alargado, tem como objectivos reduzir a velocidade de circulação e permitir a criação de paragens de transportes colectivos.
 
@@ -574,7 +576,7 @@ Os espaços de propriedade privada necessários para a reformulação da via pri
 
 4 - Na Parcela 2, o polígono máximo de implantação situado a Norte destina-se à instalação de um estabelecimento hoteleiro e o polígono máximo de implantação situado a Sul destina-se à recuperação de um edifício existente para equipamento de estada com materiais naturais.
 
-5 - A Área de Implantação do Estabelecimento Hoteleiro, excluindo-se desta as Áreas de Implantação das construções de apoio tais como portarias, campos de ténis, piscinas e respectivo bar de apoio, instalações sanitárias, vestiários e balneários, não pode ultrapassar 50 % da área do respectivo Polígono Máximo de Implantação.
+5 - A Área de Implantação do Estabelecimento Hoteleiro, excluindo-se desta as Áreas de Implantação das construções de apoio tais como portarias, campos de ténis, piscinas e respectivo bar de apoio, instalações sanitárias, vestiários e balneários, não pode ultrapassar 50 % da área do respectivo Polígono [nome].
 
 6 - O projecto de edificação do estabelecimento hoteleiro deverá prever quebras da continuidade construtiva por forma a existirem corredores no sentido Nascente - Poente que possibilitem a vista do mar, permitindo-se a passagem e ligação entre as várias edificações através da utilização de materiais transparentes.
 

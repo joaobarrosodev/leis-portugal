@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Assim, é elaborado o presente «Regulamento do Cemitério da Freguesia de Nogue
 
 Nota Justificativa
 
-Em conformidade com o artigo 99.º do Código do Procedimento Administrativo” os regulamentos são aprovados com base num projeto, acompanhado de uma nota justificativa fundamentada, que deve incluir uma ponderação dos custos e benefícios das medidas projetadas”. Assim, o presente Regulamento de Funcionamento do Cemitério de Nogueira tem a intenção de:
+Em conformidade com o artigo 99.º do Código do Procedimento Administrativo” os regulamentos são aprovados com base num projeto, acompanhado de uma nota justificativa fundamentada, que deve incluir uma ponderação dos custos e benefícios das medidas projetadas”. Assim, o presente Regulamento de Funcionamento do Cemitério [nome] tem a intenção de:
 
 a) Uniformizar os procedimentos aplicáveis ao cemitério gerido pela Junta de Freguesia de Nogueira no respeito pelo princípio da Igualdade dos cidadãos da freguesia na fruição de direitos e no respeito pelas obrigações inerentes à utilização destes equipamentos públicos;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +95,11 @@ validation:
 
 Considerando que o Regime Jurídico do Processo de Adoção (RJPA), aprovado pela [Lei n.º 143/2015](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247), de 08 de setembro, prevê, no seu artigo 66.º, o exercício da atividade mediadora em Portugal, cujos pressupostos, condições e requisitos são estabelecidos nos artigos 67.º a 75.º do mesmo diploma legal;
 
-Considerando que a associação World Links International Adoption Agency, é uma associação sem fins lucrativos, com sede em 418 Jefferson Avenue, Scranton, Pennsylvania, 18510, Estados Unidos da América, constituída e dotada de personalidade jurídica nos termos da legislação da Pensilvânia e dos Estados Unidos da América, apresentou, junto da Autoridade Central para a Adoção Internacional portuguesa, a sua candidatura ao exercício da atividade mediadora em matéria de adoção internacional em Portugal.
+Considerando que a associação World Links International Adoption Agency, é uma associação sem fins lucrativos, com sede em 418 [nome], Scranton, Pennsylvania, [número], Estados Unidos da América, constituída e dotada de personalidade jurídica nos termos da legislação da Pensilvânia e dos Estados Unidos da América, apresentou, junto da Autoridade Central para a Adoção Internacional portuguesa, a sua candidatura ao exercício da atividade mediadora em matéria de adoção internacional em Portugal.
 
 Considerando que de acordo com a respetiva legislação e com as suas normas estatutárias, a World Links International Adoption Agency propõe-se mediar a adoção de crianças residentes em Portugal por famílias residentes nos Estados Unidos da América, prestando apoio e assistência jurídica, social e psicológica aos candidatos a pais adotivos, bem como prestando aos adotados e respetivas famílias adotivas todo o tipo de assistência necessária à promoção do seu bem-estar pessoal e familiar.
 
-Considerando que a World Links International Adoption Agency foi autorizada pela Intercountry Adoption Accreditation and Mantenance Entity, Inc. (IAAME), devidamente autorizada pelo departamento de Estados dos Estados Unidos da América, que certifica que está acreditada para a adoção internacional em adoções feitas sob a Convenção de Haia Relativa à Proteção das Crianças e à Cooperação em Matéria de Adoção Internacional.
+Considerando que a World Links International Adoption Agency foi autorizada pela [nome] and Mantenance Entity, Inc. (IAAME), devidamente autorizada pelo departamento de Estados dos Estados Unidos da América, que certifica que está acreditada para a adoção internacional em adoções feitas sob a Convenção de Haia Relativa à Proteção das Crianças e à Cooperação em Matéria de Adoção Internacional.
 
 Considerando que após a apreciação da sua candidatura, se verificou que a World Links International Adoption Agency, face aos objetivos que prossegue e aos meios de que dispõe, reúne todos os requisitos definidos no Artigo 67.º e seguintes do Regime Jurídico do Processo de Adoção, aprovado pela [Lei n.º 143/2015](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247) de 8 de setembro.
 

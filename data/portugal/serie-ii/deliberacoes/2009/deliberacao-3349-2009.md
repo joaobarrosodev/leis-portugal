@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,6 +115,6 @@ a) Sendo os requerentes instituições do ensino universitário, entre 9 de Nove
 
 b) Sendo os requerentes instituições do ensino politécnico, ou, conjuntamente, instituições dos ensinos universitário e politécnico, entre 16 de Novembro de 2009 e 5 de Abril de 2010.
 
-Agência de Avaliação e Acreditação do Ensino Superior, 25 de Setembro de 2009. - O Presidente do Conselho de Administração: Alberto Manuel Sampaio de Castro Amaral.
+Agência de Avaliação e Acreditação do Ensino Superior, 25 de Setembro de 2009. - O Presidente do Conselho de Administração: [nome].
 
 202687543

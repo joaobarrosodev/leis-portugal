@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ c) Quatro exemplares do currículo profissional.
 
 7 - A selecção dos candidatos é feita, mediante avaliação curricular, por um júri constituído, pelo menos, por três elementos do corpo docente. É critério de prioridade para a selecção dos candidatos, para além das condições definidas no n.º 3, a experiência prévia nas matérias do ciclo.
 
-8 - A coordenação deste ciclo ficará a cargo do director do serviço de neurologia, professor Dr. Luís Cunha, e dos responsáveis pelas áreas de electroencefalografia/epilepsia/patologia do sono e de electromiografia/doenças neuromusculares, respectivamente Dr. Francisco Sales e Dr. Luís Negrão, assistentes graduados em Neurofisiologia.
+8 - A coordenação deste ciclo ficará a cargo do director do serviço de neurologia, professor Dr. [nome], e dos responsáveis pelas áreas de electroencefalografia/epilepsia/patologia do sono e de electromiografia/doenças neuromusculares, respectivamente Dr. [nome]. [nome], assistentes graduados em Neurofisiologia.
 
 9 - Dado tratar-se de uma matéria com um cada vez mais vasto campo de acção, este ciclo de estudos especiais terá uma duração de 18 meses, destinando-se a fornecer uma adequada formação e experiência em neurofisiologia clínica, nomeadamente na execução e interpretação de exames neurofisiológicos em estreita correlação com a clínica.
 

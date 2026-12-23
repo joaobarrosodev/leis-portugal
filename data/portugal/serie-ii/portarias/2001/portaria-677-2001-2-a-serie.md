@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ validation:
 
 # Portaria n.º 677/2001 (2.ª série)
 
-Portaria n.º 677/2001 (2.ª série). - Alteração do estado de armamento das unidades navais NRP Orion, NRP Pégaso e NRP Sagitário. - Tornando-se necessário armar os NRP Orion, NRP Pégaso e NRP Sagitário na sequência do seu aumento ao efectivo dos navios de guerra em 27 de Março de 2001;
+Portaria n.º 677/2001 (2.ª série). - Alteração do estado de armamento das unidades navais NRP Orion, NRP [nome]. - Tornando-se necessário armar os NRP Orion, NRP [nome] na sequência do seu aumento ao efectivo dos navios de guerra em 27 de Março de 2001;
 
 No uso da competência conferida pelo disposto na alínea a) do n.º 4 do artigo 8.º da [Lei n.º 111/91](https://diariodarepublica.pt/dr/detalhe/lei/111-1991-404104), de 29 de Agosto, e em conformidade com o despacho de 23 de Maio de 1983 do Ministro da Defesa Nacional:
 
-Manda o Chefe do Estado-Maior da Armada passar os NRP Orion, NRP Sagitário e NRP Pégaso ao estado de armamento a partir de 27 de Março de 2001.
+Manda o Chefe do Estado-Maior da Armada passar os NRP Orion, NRP [nome] ao estado de armamento a partir de 27 de Março de 2001.
 
 26 de Março de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

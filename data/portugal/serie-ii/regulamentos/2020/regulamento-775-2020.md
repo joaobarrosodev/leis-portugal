@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:142736480:por
 title: Regulamento n.º 775/2020
 short_title: null
-summary: Regulamento da Carreira do Pessoal Docente da Escola Superior de Saúde Egas Moniz
+summary: Regulamento da Carreira do Pessoal Docente da Escola Superior de Saúde [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,11 +118,11 @@ validation:
 
 # Regulamento n.º 775/2020
 
-Nos termos do artigo 41.º/2 dos Estatutos da Egas Moniz - Cooperativa de Ensino Superior, CRL, publicado na 2.ª série do Diário da República, n.º 123, de 1 de julho de 2019, e em cumprimento do artigo 142.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, promove-se a publicação do Regulamento da Carreira do Pessoal Docente da Escola Superior de Saúde Egas Moniz, aprovado em reunião de Direção da Cooperativa do dia 28 de julho de 2020.
+Nos termos do artigo 41.º/2 dos Estatutos da Egas Moniz - Cooperativa de Ensino Superior, CRL, publicado na 2.ª série do Diário da República, n.º 123, de 1 de julho de 2019, e em cumprimento do artigo 142.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, promove-se a publicação do Regulamento da Carreira do Pessoal Docente da Escola Superior de Saúde [nome], aprovado em reunião de Direção da Cooperativa do dia 28 de julho de 2020.
 
 19 de agosto de 2020. - O Presidente da Direção, José João Baltazar Mendes.
 
-Regulamento da Carreira do Pessoal Docente da Escola Superior de Saúde Egas Moniz
+Regulamento da Carreira do Pessoal Docente da Escola Superior de Saúde [nome]
 
 Preâmbulo
 
@@ -128,21 +130,21 @@ As sociedades atuais comportam em si dinâmicas marcantes para a evolução do e
 
 É neste complexo contexto que as universidades e Escolas Politécnicas têm de assumir os procedimentos adequados a uma política de garantia da qualidade para cumprir a missão de assegurar um ensino de elevado nível aos seus estudantes.
 
-Estes eram os principais motivos para a Direção da Egas Moniz sentir, de há muito, a necessidade de dotar a Escola Superior de Saúde Egas Moniz de um regulamento de carreira docente politécnico próprio que, até ao momento, ainda não tinha sido concretizado.
+Estes eram os principais motivos para a Direção da Egas Moniz sentir, de há muito, a necessidade de dotar a Escola Superior de Saúde [nome] de um regulamento de carreira docente politécnico próprio que, até ao momento, ainda não tinha sido concretizado.
 
 Para este adiamento muito contribuiu que os dois estatutos do ensino superior particular e cooperativo, tanto o de 1989 como o de 1994, bem como o atual regime jurídico das instituições de ensino superior, de 2007, criassem expectativas quanto à implementação da regulação do regime do pessoal docente e de investigação das instituições privadas que, até agora, ainda não foi aprovado.
 
-Considerando o reconhecimento de interesse público da Escola Superior de Saúde Egas Moniz, publicado pelo [Decreto-Lei n.º 388/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/388-1999-667922), de 22 de setembro, quer por força do novo enquadramento legal, entende a Direção da Egas Moniz - Cooperativa de Ensino Superior, CRL, não era saudável adiar por mais tempo a aprovação na ESSEM de um regulamento de carreira docente politécnica.
+Considerando o reconhecimento de interesse público da Escola Superior de Saúde [nome], publicado pelo [Decreto-Lei n.º 388/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/388-1999-667922), de 22 de setembro, quer por força do novo enquadramento legal, entende a Direção da Egas Moniz - Cooperativa de Ensino Superior, CRL, não era saudável adiar por mais tempo a aprovação na ESSEM de um regulamento de carreira docente politécnica.
 
 Até porque o próprio desenvolvimento científico do País e a formação e atração de recursos humanos altamente qualificados, designadamente aqueles habilitados com o grau de doutor, vieram nivelar os critérios de recrutamento, seleção e promoção pelas boas práticas internacionais.
 
-A evolução recente no ensino universitário e politécnico, onde a competitividade espelhada nos rankings internacionais e em que as avaliações e acreditações baseadas em padrões de qualidade globais impõem modelos organizativos eficientes, voltados para a qualidade, para a inovação e para uma cultura de mérito, obriga, não só a um reforço da valorização e qualificação do corpo docente, como a dotar a Escola Superior de Saúde Egas Moniz dos instrumentos normativos fundamentais para a organização e desenvolvimento da atividade politécnica, globalmente considerada.
+A evolução recente no ensino universitário e politécnico, onde a competitividade espelhada nos rankings internacionais e em que as avaliações e acreditações baseadas em padrões de qualidade globais impõem modelos organizativos eficientes, voltados para a qualidade, para a inovação e para uma cultura de mérito, obriga, não só a um reforço da valorização e qualificação do corpo docente, como a dotar a Escola Superior de Saúde [nome] dos instrumentos normativos fundamentais para a organização e desenvolvimento da atividade politécnica, globalmente considerada.
 
 Neste âmbito, consideram-se como grandes orientações do regulamento da carreira docente da ESSEM: a investigação científica, como elemento central da carreira politécnica, o doutoramento, como grau de acesso à carreira, a progressão na carreira, baseada no mérito e a definição de um quadro de pessoal altamente qualificado.
 
 Foram estes os desafios e as premissas que estiveram na origem do regulamento de carreira docente politécnica da ESSEM, o qual, respeitando o regime legal em vigor, contempla, designadamente, as especificidades da Escola e da respetiva entidade instituidora, nomeadamente, a sua história, a sua natureza cooperativa, a sua missão e os valores que fazem dela uma instituição ímpar no panorama do ensino superior português.
 
-Assim, vem a Egas Moniz - Cooperativa de Ensino Superior, CRL, adiante designada, abreviadamente, por Egas Moniz, de conformidade com os seus estatutos, como entidade instituidora da Escola Superior de Saúde Egas Moniz, que é uma instituição orientada para a criação, transmissão e difusão da cultura, do saber e da ciência e tecnologia, de conformidade com o estatuído no [Decreto-Lei n.º 381/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/381-1999-559020), de 22 de setembro, que procedeu ao seu reconhecimento público, que, adiante, é designado, abreviadamente, por ESSEM ou Escola.
+Assim, vem a Egas Moniz - Cooperativa de Ensino Superior, CRL, adiante designada, abreviadamente, por Egas Moniz, de conformidade com os seus estatutos, como entidade instituidora da Escola Superior de Saúde [nome], que é uma instituição orientada para a criação, transmissão e difusão da cultura, do saber e da ciência e tecnologia, de conformidade com o estatuído no [Decreto-Lei n.º 381/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/381-1999-559020), de 22 de setembro, que procedeu ao seu reconhecimento público, que, adiante, é designado, abreviadamente, por ESSEM ou Escola.
 
 E considerando o disposto na Lei de Bases do Sistema Educativo - [Lei n.º 46/86](https://diariodarepublica.pt/dr/detalhe/lei/46-1986-222418), de 14 de outubro - nomeadamente nos seus artigos 11.º, n.º 2 c) e 57.º, no Regime Jurídico das Instituições do Ensino Superior - [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro - nomeadamente nos seus artigos 1.º, 52.º, 53.º e 138.º e seguintes e ainda no Estatuto da Carreira do Pessoal Docente do Ensino Politécnico - [Decreto-Lei n.º 207/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490), de 31 de agosto, alterado pela [Lei n.º 7/2010](https://diariodarepublica.pt/dr/detalhe/lei/7-2010-615030), de 13 de maio - nomeadamente nos seus artigos 30.º-A e 35.º-A;
 
@@ -152,7 +154,7 @@ Considerando por último, que nos termos do artigo 31.º dos Estatutos da ESSEM 
 
 ###### Artigo 1.º — Objeto e âmbito de aplicação
 
-O Regulamento da Carreira do Pessoal Docente da Escola Superior de Saúde Egas Moniz, adiante designado abreviadamente por Regulamento, disciplina o acesso e a carreira profissional docente e regula a prestação de serviço de docência, de conformidade com o preceituado nos diplomas legais e Estatuto da ESSEM mencionados no preâmbulo.
+O Regulamento da Carreira do Pessoal Docente da Escola Superior de Saúde [nome], adiante designado abreviadamente por Regulamento, disciplina o acesso e a carreira profissional docente e regula a prestação de serviço de docência, de conformidade com o preceituado nos diplomas legais e Estatuto da ESSEM mencionados no preâmbulo.
 
 ### CAPÍTULO II — Direitos e deveres dos docentes
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Portaria n.º 1576/2001 (2.ª série). - Por portaria de 11 de Setembro de 2001 do GEN CEME ingressaram nos QP do quadro especial de medicina desde 24 de Agosto de 2001, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, nas vagas autorizadas pelo despacho n.º 19 849/2000, de 21 de Setembro, do MDN e são promovidos ao posto de alferes e tenente os seguintes militares:
 
-ALF GRAD MED 34307491, Nuno Bessa Pinto Leite.
+ALF GRAD MED [número], [nome].
 
-ALF GRAD MED 25450291, Sónia Nogueira Lima da Silva.
+ALF GRAD MED [número], [nome].
 
-ALF GRAD NED 00940093, Isabel Maria Dias Guerreiro.
+ALF GRAD NED [número], [nome].
 
-ALF RC MED 31420392, Carlos Augusto Rodrigo Baleia.
+ALF RC MED [número], [nome].
 
 Contam a antiguidade de alferes desde 1 de Outubro de 1998 e de tenente desde 1 de Outubro de 1999.
 

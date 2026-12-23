@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Após homologação por deliberação de 12 de dezembro de 2024 do Conselho de A
 
 Candidato aprovado:
 
-Antoni Jiminez Garcia: 10,0 valores.
+[nome]: 10,0 valores.
 
 Após a publicação da presente deliberação no Diário da República, a mencionada lista é afixada no placard do Serviço de Gestão de Recursos Humanos e disponibilizada na página eletrónica desta entidade empregadora, bem como enviada para o e-mail dos candidatos.
 

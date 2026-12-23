@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 816/2000
 
-Deliberação n.º 816/2000. - 1 - Nos termos do artigo 35.º do [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do n.º 2 do artigo 32.º do [Decreto-Lei n.º 58/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1995-174313), de 31 de Março, alterado pelo [Decreto-Lei n.º 552/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/552-1999-655934), de 15 de Dezembro, o conselho de gestão deliberou delegar no licenciado Jorge Humberto de Jesus e Oliveira, director do Colégio dos Olivais, com a faculdade de subdelegar, a competência para a prática dos seguintes actos:
+Deliberação n.º 816/2000. - 1 - Nos termos do artigo 35.º do [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do n.º 2 do artigo 32.º do [Decreto-Lei n.º 58/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1995-174313), de 31 de Março, alterado pelo [Decreto-Lei n.º 552/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/552-1999-655934), de 15 de Dezembro, o conselho de gestão deliberou delegar no licenciado [nome], director do Colégio dos Olivais, com a faculdade de subdelegar, a competência para a prática dos seguintes actos:
 
 a) Autorizar a concessão de apoios financeiros a destinatários da acção do Instituto e suas famílias e a outras entidades, até ao limite de 50 contos;
 

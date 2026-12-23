@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,4 +86,4 @@ validation:
 
 Deliberação n.º 1595/2005. - Delegações de competências. - Nos termos do disposto no n.º 3 do artigo 137.º do Código do Procedimento Administrativo, delibera o conselho de administração ratificar todos os actos entretanto praticados pelos seus membros no âmbito das competências originárias conferidas por lei a este órgão, bem como os praticados no âmbito dos poderes que lhe foram subdelegados, com efeitos retroactivos a 21 de Julho de 2005, ficando deste modo sanada a invalidade dos mesmos.
 
-18 de Outubro de 2005. - O Presidente do Conselho de Administração, Luís António Castanheira Nunes. - Os Vogais Executivos: Susana Oliveira - António Monteiro. - O Director Clínico, António Vilarinho. - A Enfermeira Directora, Filomena Macedo.
+18 de Outubro de 2005. - O Presidente do Conselho de Administração, Luís António Castanheira Nunes. - Os Vogais Executivos: [nome] - [nome]. - O Director Clínico, António Vilarinho. - A Enfermeira Directora, [nome].

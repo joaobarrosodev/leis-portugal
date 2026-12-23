@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Por deliberação do Conselho de administração do Hospital de Sousa Martins - 
 
 Nomeado definitivamente, precedendo concurso para a categoria de Técnico de Informática do grau 2, nível 1 do quadro de pessoal do Hospital de Sousa Martins - Guarda ao abrigo do artigo 8º. do Decreto-Lei nº. 427/89, de 7.12. e Decreto-Lei nº. 97/2001, de 26.03
 
-António Manuel Pereira Almeida Xavier - escalão 1 - 470
+[nome] - escalão 1 - 470
 
 O mesmo considerar-se-á exonerado da anterior categoria à data da aceitação do novo lugar.
 

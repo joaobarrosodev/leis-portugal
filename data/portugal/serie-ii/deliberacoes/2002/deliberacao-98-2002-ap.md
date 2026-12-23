@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 98/2002 - AP. - Por deliberação do conselho de administraç
 
 Período de 1 de Dezembro de 2001 a 31 de Maio de 2002:
 
-Helena Maria Leite de Sousa Coelho e Maria Manuela Silva Padrão Silva Barbosa Pinho - enfermeiras especialistas de saúde materna/obstétrica.
+[nome] - enfermeiras especialistas de saúde materna/obstétrica.
 
 Período de 1 de Novembro de 2001 a 30 de Abril de 2002:
 
-Dália Maria Ribeiro da Silva - enfermeira especialista da área médica/cirúrgica.
+[nome] - enfermeira especialista da área médica/cirúrgica.
 
 Período de 1 de Janeiro a 30 de Junho de 2002:
 
-Maria José Carreira Santos Castelo Branco - enfermeira graduada.
+[nome] - enfermeira graduada.
 
 26 de Novembro de 2001. - O Director, Jorge Manuel Simões Guerra e Paz.

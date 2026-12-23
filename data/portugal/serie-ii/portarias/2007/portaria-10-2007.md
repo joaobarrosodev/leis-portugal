@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -133,27 +135,27 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 Representantes dos caçadores:
 
-Álvaro Manuel Gonçalves Arriaga;
+[nome];
 
-António Claro Mergulhão;
+[nome];
 
-João Marques Aço;
+[nome];
 
 > Alterado pelo/a [Portaria n.º 1057/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1057-2009-3227982), publicado em 2009-10-23.
 
 Representantes dos agricultores:
 
-Eduardo António dos Reis Monteiro;
+[nome];
 
-José Casimiro Miranda dos Reis;
+[nome];
 
-Representante das zonas de caça turísticas - Armando da Graça Mendes da Rosa;
+Representante das zonas de caça turísticas - [nome];
 
-Autarca de freguesia - Vitorino Oliveira Carvalho;
+Autarca de freguesia - [nome];
 
-Representante da Autoridade Florestal Nacional - Joaquim Fernando Pinheiro Brito;
+Representante da Autoridade Florestal Nacional - [nome];
 
-Representante do Instituto da Conservação da Natureza e da Biodiversidade - João Mário Madeira Pargana.
+Representante do Instituto da Conservação da Natureza e da Biodiversidade - [nome].
 
 > Alterado pelo/a [Portaria n.º 1057/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1057-2009-3227982), publicado em 2009-10-23.
 

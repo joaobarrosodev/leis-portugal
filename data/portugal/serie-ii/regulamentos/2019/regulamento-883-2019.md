@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -264,7 +266,7 @@ c) Acolhimento personalizado no processo de integração;
 
 d) Acompanhamento e avaliação.
 
-### CAPÍTULO IV — Horário das Refeições e Saída dos Utentes
+### CAPÍTULO IV — Horário das Refeições e [nome]
 
 ###### Artigo 12.º — Refeições
 
@@ -276,7 +278,7 @@ b) 12h30 - Almoço;
 
 c) 16h00 - Lanche da tarde.
 
-###### Artigo 13.º — Saída dos Utentes
+###### Artigo 13.º — [nome]
 
 As saídas dos utentes, sozinhos ou em companhia de familiares e/ou amigos, deve ocorrer com o prévio conhecimento e nas condições acordadas com o responsável.
 

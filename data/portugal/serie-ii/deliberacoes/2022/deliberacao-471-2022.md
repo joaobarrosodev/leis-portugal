@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:182090833:por
 title: Deliberação n.º 471/2022
 short_title: null
-summary: Designação, em regime de substituição, da licenciada Ana Paula Martins Rodrigues no cargo de diretora do Departamento
-  de Alterações Climáticas da Agência Portuguesa do Ambiente, I. P.
+summary: Designação, em regime de substituição, da licenciada [nome] no cargo de diretora do Departamento de Alterações Climáticas
+  da Agência Portuguesa do Ambiente, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Deliberação n.º 471/2022
 
-Designação, em regime de substituição, da Licenciada Ana Paula Martins Rodrigues no cargo de Diretora do Departamento de Alterações Climáticas da Agência Portuguesa do Ambiente, I. P.
+Designação, em regime de substituição, da Licenciada [nome] no cargo de Diretora do Departamento de Alterações Climáticas da Agência Portuguesa do Ambiente, I. P.
 
 Considerando que o [Decreto-Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2012-553603), de 12 de março, alterado pelo [Decreto-Lei n.º 55/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2016-75207498), de 26 de agosto e pelo [Decreto-Lei n.º 108/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), de 31 de dezembro e a Portaria n.º 108/2013, de 15 de março, alterada pela Portaria n.º 170/2019, de 31 de maio, aprovaram, respetivamente a Orgânica e os Estatutos da Agência Portuguesa do Ambiente, I. P. (APA, I. P.);
 
@@ -107,7 +109,7 @@ Considerando a vacatura do lugar de Diretor do Departamento de Alterações Clim
 
 O Conselho Diretivo da APA, I. P. delibera, nos termos dos n.os 1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual:
 
-Proceder à designação, em regime de substituição, como dirigente intermédio de 1.º grau, da Licenciada Ana Paula Martins Rodrigues no cargo de Diretora do Departamento de Alterações Climáticas da APA, IP;
+Proceder à designação, em regime de substituição, como dirigente intermédio de 1.º grau, da Licenciada [nome] no cargo de Diretora do Departamento de Alterações Climáticas da APA, IP;
 
 A designada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotada da necessária competência e aptidão para o exercício do cargo, conforme resulta da respetiva nota curricular, anexa à presente deliberação.
 
@@ -117,42 +119,6 @@ A presente deliberação produz efeitos a 1 de abril de 2022.
 
 Nota curricular
 
-Dados Pessoais:
-
-Nome: Ana Paula Martins Rodrigues.
-
-Data de nascimento: [data].
-
-Naturalidade: Lisboa.
-
-Habilitações académicas:
-
-Pós-graduação em Gestão de Sistemas Ambientais (frequência de mestrado) - Instituto Superior de Ciências do Trabalho e da Empresa, 2003;
-
-Licenciatura em Engenharia do Ambiente, ramo ambiente - Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa, 1994.
-
-Formação complementar relevante:
-
-Curso Auditor do Sistema de Gestão Ambiental ISO 14001-SGS, International Certification Services, Lisboa (1999);
-
-Curso de Técnicas de Previsão da Dispersão de Poluentes (ADIST-IST) integrado no programa de formação profissional do Ministério do Emprego e Segurança Social e da Direção-Geral V das Comunidades Europeias - Fundo Social Europeu (Dezembro 1993 a Junho 1994).
-
-Experiência profissional:
-
-10/2019 - 03/2022: Adjunta do Gabinete do Ministro do Ambiente e da Ação Climática do XXII Governo Constitucional;
-
-10/2018 - 10/2019: Técnica Especialista no Gabinete do Ministro do Ambiente e da Transição Energética do XXI Governo Constitucional;
-
-08/2017 - 10/2018: Técnica Especialista no Gabinete do Ministro do Ambiente do XXI Governo Constitucional;
-
-Desde 09/2018: Técnica superior da Agência Portuguesa do Ambiente, I. P.;
-
-02/2012 [...] 09/2017: Colaborou com a Agência Portuguesa do Ambiente, I. P. no âmbito do desenvolvimento e implementação da política climática e de projetos de mobilidade sustentável; desempenhou funções de assessora do Conselho Diretivo e participou na Comissão Executiva do Plano Nacional de Ação para a Eficiência Energética/Fundo para a Eficiência Energética e no Conselho Consultivo da ERSE, em representação da APA (2012-2013);
-
-10/2007 - 02/2012: Desempenhou funções de Gestora de Projeto Sénior e, posteriormente, de Coordenadora Adjunta no Secretariado Técnico do Comité Executivo da Comissão para as Alterações Climáticas/Fundo Português de Carbono;
-
-02/2007 - 09/2007: Técnica Especialista no Gabinete do Secretário de Estado do Ambiente do XVII Governo Constitucional;
-
-09/2000-01/2007: Auditora Ambiental Adjunta do Ministério do Equipamento Social.
+[…]
 
 315206749

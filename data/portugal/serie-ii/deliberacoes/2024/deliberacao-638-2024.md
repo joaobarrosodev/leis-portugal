@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:864389491:por
 title: Deliberação n.º 638/2024
 short_title: null
-summary: Autoriza o exercício de funções médicas a tempo parcial, vinte horas semanais, da aposentada Alda Maria Lourenço
-  João.
+summary: Autoriza o exercício de funções médicas a tempo parcial, vinte horas semanais, da aposentada [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Deliberação n.º 638/2024
 
-Por deliberação do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., proferido a 21-03-2024, autoriza o exercício de funções médicas, a tempo parcial, 20 horas semanais, até 31-12-2024, pela aposentada Alda Maria Lourenço João, nos termos e para efeitos do estatuído no [Decreto-Lei n.º 89/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2010-334154), de 21 de julho, na sua redação atual e conjugado pelo [Despacho n.º 2498/2024](https://diariodarepublica.pt/dr/detalhe/despacho/2498-2024-854546344), de 8 de março, que determina a operacionalização deste regime.
+Por deliberação do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., proferido a 21-03-2024, autoriza o exercício de funções médicas, a tempo parcial, 20 horas semanais, até 31-12-2024, pela aposentada [nome], nos termos e para efeitos do estatuído no [Decreto-Lei n.º 89/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2010-334154), de 21 de julho, na sua redação atual e conjugado pelo [Despacho n.º 2498/2024](https://diariodarepublica.pt/dr/detalhe/despacho/2498-2024-854546344), de 8 de março, que determina a operacionalização deste regime.
 
 O presente Despacho produz efeitos a partir de 1 de abril de 2024.
 

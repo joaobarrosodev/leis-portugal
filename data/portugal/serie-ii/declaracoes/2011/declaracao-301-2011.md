@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração n.º 301/2011
 
-Torna-se público que o Secretário de Estado da Administração Local e Reforma Administrativa, por despacho de 19 de Outubro de 2011, no exercício das competências previstas no n.º 1 do artigo 3.º do [Decreto-Lei n.º 123/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2010-309323), de 12 de Novembro, e nos termos e para os efeitos previstos no artigos 1.º, 2.º e 3.º, todos do mesmo decreto-lei, sob proposta da Câmara Municipal de Vila Nova de Gaia, aprovou o mapa contendo a identificação das parcelas constante da IT n.º I-001076-2011, de 23 de Setembro de 2011, da Direcção-Geral das Autarquias Locais, cuja expropriação, com carácter urgente, é necessária à execução da "Circular do Centro Histórico - Ligação da Via Rosa Mota à Rua General Torres", com os fundamentos de facto e de direito aí expostos e tendo em consideração os documentos constantes do processo n.º 13.041.11/DMAJ, daquela Direcção-Geral, onde podem ser consultados.
+Torna-se público que o Secretário de Estado da Administração Local e Reforma Administrativa, por despacho de 19 de Outubro de 2011, no exercício das competências previstas no n.º 1 do artigo 3.º do [Decreto-Lei n.º 123/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2010-309323), de 12 de Novembro, e nos termos e para os efeitos previstos no artigos 1.º, 2.º e 3.º, todos do mesmo decreto-lei, sob proposta da Câmara Municipal de Vila Nova de Gaia, aprovou o mapa contendo a identificação das parcelas constante da IT n.º I-001076-2011, de 23 de Setembro de 2011, da Direcção-Geral das Autarquias Locais, cuja expropriação, com carácter urgente, é necessária à execução da "Circular do Centro Histórico - Ligação da Via [nome] à Rua General Torres", com os fundamentos de facto e de direito aí expostos e tendo em consideração os documentos constantes do processo n.º 13.041.11/DMAJ, daquela Direcção-Geral, onde podem ser consultados.
 
 Mapa de parcelas
 

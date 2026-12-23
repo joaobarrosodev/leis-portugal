@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ Considerando, a entrada em vigor, em 21 de fevereiro de 2026, do [Decreto-Lei n.
 
 Nos termos do artigo 10.º do [Decreto-Lei n.º 42/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2026-1051282280), de 16 de fevereiro, os cargos ocupados em comissão de serviço/regime de substituição, nas diversas unidades orgânicas dos Serviços Centrais, cessaram automaticamente, com efeitos a 21 de fevereiro de 2026. Decorrente, do mesmo artigo, mantiveram-se em exercício de funções nos cargos de direção intermédia de 2.º grau, os trabalhadores infra identificados, que cessam funções, com efeitos a 15 de novembro de 2026:
 
-Licenciada, Maria Teresa Esteves Marques, no cargo Coordenadora de Núcleo do Núcleo de Gestão da Promoção do Emprego, da Direção de Serviços de Promoção do Emprego, do Departamento de Emprego;
+Licenciada, [nome], no cargo Coordenadora de Núcleo do Núcleo de Gestão da Promoção do Emprego, da Direção de Serviços de Promoção do Emprego, do Departamento de Emprego;
 
-Doutor, Carlos Alberto Gomes Santana, no cargo de Coordenador de Núcleo do Núcleo de Gestão da Orientação e Colocação, da Direção de Serviços de Orientação e Colocação, do Departamento de Emprego.
+Doutor, [nome], no cargo de Coordenador de Núcleo do Núcleo de Gestão da Orientação e Colocação, da Direção de Serviços de Orientação e Colocação, do Departamento de Emprego.
 
 2026-11-16. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

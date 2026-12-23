@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TPAA:
 
 Tenente-coronel:
 
-MAJ TPAA Q 038727-E, Manuel António Lagarto Estalagem, DP.
+MAJ TPAA Q [número], [nome], DP.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TPAA 010662-D, Rafael da Fonseca Meireles, verificada em 3 de Janeiro de 2005.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TPAA [número], [nome], verificada em 3 de Janeiro de 2005.
 
 Conta a antiguidade e os efeitos administrativos desde 3 de Janeiro de 2005.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 4/2012
 
-Por despacho de S. Ex.ª o Ministro da Administração Interna, de 2 de Dezembro de 2011, foi aplicada a pena de reforma compulsiva, nos termos dos artigos 27.º, alínea e), 32.º, 41.º, n.os 1 e 2, alínea c) e 42.º do Regulamento de Disciplina da Guarda Nacional Republicana, ao Tenente-Coronel de Administração Militar NM 1850029 - Manuel Joaquim Pinheiro, na situação de reserva e adstrito ao Comando Territorial de Lisboa da Guarda Nacional Republicana.
+Por despacho de S. Ex.ª o Ministro da Administração Interna, de 2 de Dezembro de 2011, foi aplicada a pena de reforma compulsiva, nos termos dos artigos 27.º, alínea e), 32.º, 41.º, n.os 1 e 2, alínea c) e 42.º do Regulamento de Disciplina da Guarda Nacional Republicana, ao Tenente-Coronel de Administração Militar NM [número] - [nome], na situação de reserva e adstrito ao Comando Territorial de Lisboa da Guarda Nacional Republicana.
 
 (Declaração feita nos termos do artigo 36.º, n.º 2, do RD/GNR - [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620) de 01 de Setembro)
 

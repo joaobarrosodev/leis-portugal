@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Assim, onde se lê:
 
 «O júri terá a seguinte composição:
 
-Presidente: Vasco José Margalho Capitão (Especialista de Informática, Grau 1).
+Presidente: [nome] (Especialista de Informática, Grau 1).
 
-Vogais efectivos: Florbela Alexandra Nezário Amaro (Técnica Superior), que substitui o Presidente nas suas faltas e impedimentos, e Cláudia Sofia Trindade de Albuquerque.
+Vogais efectivos: [nome] (Técnica Superior), que substitui o Presidente nas suas faltas e impedimentos, e [nome].
 
-Vogais suplentes: Jorge Manuel da Silva Salvador (Técnico Superior) e Rosa Manuela Morais Trole Galante (Técnica Superior).»
+Vogais suplentes: [nome] (Técnico Superior) e [nome] (Técnica Superior).»
 
 deve ler-se:
 
@@ -103,15 +105,15 @@ deve ler-se:
 
 Vogais efectivos:
 
-Vasco José Margalho Capitão, especialista de informática, grau 1, que substitui o presidente nas suas faltas e impedimentos.
+[nome], especialista de informática, grau 1, que substitui o presidente nas suas faltas e impedimentos.
 
-Cláudia Sofia Trindade de Albuquerque, técnica superior.
+[nome], técnica superior.
 
 Vogais suplentes:
 
-Florbela Alexandra Nezário Amaro, técnica superior.
+[nome], técnica superior.
 
-Rosa Manuela Morais Trole Galante, técnica superior.»
+[nome], técnica superior.»
 
 21 de Novembro de 2011. - O Presidente da Câmara Municipal, Manuel Luís da Rosa Narra.
 

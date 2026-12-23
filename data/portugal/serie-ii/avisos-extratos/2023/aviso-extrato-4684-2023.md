@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:208203453:por
 title: Aviso (extrato) n.º 4684/2023
 short_title: null
-summary: Consolidação na categoria de Maria Isabel Ferreira Camilo Carreira
+summary: Consolidação na categoria de [nome]
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Aviso (extrato) n.º 4684/2023
 
-Nos termos da alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, por meu despacho, de 30 de janeiro de 2023, foi autorizada a consolidação definitiva da mobilidade na categoria de assistente técnico, da carreira de assistente técnico, da trabalhadora Maria Isabel Ferreira Camilo Carreira, no mapa de pessoal da Autoridade para as Condições do Trabalho (ACT), nos termos da alínea a) do n.º 3 do artigo 99.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, em conjugação com a alínea b) do n.º 1 do artigo 96.º do mesmo diploma legal, ficando posicionada 1.ª posição da referida carreira, a que corresponde nível 7 da Tabela Remuneratória Única (TRU), tendo sido celebrado o respetivo contrato de trabalho em funções públicas por tempo indeterminado.
+Nos termos da alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, por meu despacho, de 30 de janeiro de 2023, foi autorizada a consolidação definitiva da mobilidade na categoria de assistente técnico, da carreira de assistente técnico, da trabalhadora [nome], no mapa de pessoal da Autoridade para as Condições do Trabalho (ACT), nos termos da alínea a) do n.º 3 do artigo 99.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, em conjugação com a alínea b) do n.º 1 do artigo 96.º do mesmo diploma legal, ficando posicionada 1.ª posição da referida carreira, a que corresponde nível 7 da Tabela Remuneratória Única (TRU), tendo sido celebrado o respetivo contrato de trabalho em funções públicas por tempo indeterminado.
 
 A referida consolidação produz efeitos a 01 de janeiro de 2023.
 

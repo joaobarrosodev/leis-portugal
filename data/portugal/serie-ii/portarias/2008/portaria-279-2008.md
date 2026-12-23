@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,14 +98,14 @@ Quadro de Oficiais TPAA
 
 Tenente, os:
 
-ALF TPAA 126008-B, Nuno Filipe da Silva Rosa, DP
+ALF TPAA [número], [nome], DP
 
-TENG TPAA 131707-F, Samuel da Rocha Pinho, GCEMFA
+TENG TPAA [número], [nome], GCEMFA
 
-ALF TPAA 126110-L, Isabel de Fátima Pires Janeiro, HFA
+ALF TPAA [número], [nome], HFA
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT07.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO, com excepção do segundo militar que mantém o escalão remuneratório em que se encontra.
 
-6 de Dezembro de 2007. - Por Delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+6 de Dezembro de 2007. - Por Delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

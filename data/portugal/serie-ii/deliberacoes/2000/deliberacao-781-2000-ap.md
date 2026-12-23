@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 781/2000 - AP. - Por deliberação de 30 de Março de 2000 do conselho de administração, nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 135/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1996-405373), de 13 de Agosto, conjugado com o n.º 10 do mapa II anexo à [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 
-David de Sousa Gervásio - nomeado, provisoriamente, precedendo concurso, na categoria de estagiário de engenheiro técnico de 2.ª classe, da carreira de engenheiro técnico, área de instalações e equipamentos, com efeitos a partir de 1 de Abril de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, provisoriamente, precedendo concurso, na categoria de estagiário de engenheiro técnico de 2.ª classe, da carreira de engenheiro técnico, área de instalações e equipamentos, com efeitos a partir de 1 de Abril de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 17 de Abril de 2000. - O Chefe de Repartição de Administração de Pessoal, Marcelino Gonçalves.

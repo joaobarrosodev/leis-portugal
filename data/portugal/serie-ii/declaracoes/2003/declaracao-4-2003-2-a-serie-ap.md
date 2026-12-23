@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ Data de decisão ... Beneficiário ... Montante
 
 6-3-2002 ... CONFAP - Confederação Nacional das Associações Pais ... 37 323
 
-6-3-2002 ... CUPAV - Centro Universitário Padre António Vieira ... 18 741
+6-3-2002 ... CUPAV - Centro Universitário [nome] ... 18 741
 
 18-3-2002 ... Fundação da Escola Portuguesa de Macau ... 438 942,24
 
@@ -176,9 +178,9 @@ Escola Portuguesa de Luanda ... 186 176,31
 
 Escola Portuguesa da Guiné Bissau ... 52 623,18
 
-Escola Portuguesa Cabora Bassa ... 33 798,54
+Escola Portuguesa [nome] ... 33 798,54
 
-Instituto Diocesano João Paulo II ... 66 589,50
+Instituto Diocesano [nome] II ... 66 589,50
 
 Observações. - A entidade decisora foi o director do departamento, nos termos do n.º 6 do mapa II ao [Decreto-Lei n.º 323/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-1989-548210) de 26 de Setembro.
 
@@ -250,7 +252,7 @@ Aplicação da [Portaria n.º 1103/97](https://diariodarepublica.pt/dr/detalhe/p
 
 Beneficiário ... Montante
 
-Ext. Ana Sullivan ... 251 034,86
+Ext. [nome] ... 251 034,86
 
 Escola Red. Pedag. das Antas ... 136 190,23
 
@@ -334,9 +336,9 @@ Data de decisão ... Beneficiário ... Montante
 
 29-1; 18-2; 19-6 ... Coop. Vale S. Cosme ... 84 670,62
 
-29-1; 18-2; 19-6 ... Externato Delfim Ferreira ... 24 204,02
+29-1; 18-2; 19-6 ... [nome] ... 24 204,02
 
-29-1; 18-2; 19-6 ... Ext. Inf. D. Henrique ... 83 302,99
+29-1; 18-2; 19-6 ... Ext. Inf. [nome] ... 83 302,99
 
 29-1 ... Ext. S. Miguel Refojos ... 17 492,59
 
@@ -346,17 +348,17 @@ Data de decisão ... Beneficiário ... Montante
 
 29-1; 18-2; 19-6 ... Col. Ultramarino N.ª Sr.ª da Paz ... 14 792,55
 
-29-1; 18-2; 19-6 ... Ext. Lic. Torre D. Chama ... 58 973,44
+29-1; 18-2; 19-6 ... Ext. Lic. [nome] D. Chama ... 58 973,44
 
 29-1; 18-2; 19-6 ... Ext. D. Afonso Henriques ... 25 892,63
 
-29-1 ... Col. Lic. St.ª Maria Lamas ... 22 589,31
+29-1 ... Col. Lic. St.ª [nome] ... 22 589,31
 
 29-1; 18-2; 19-6 ... Ext. Vila Meã ... 174 387,36
 
 29-1; 18-2; 19-6 ... Colégio S. Gonçalo ... 27 480,76
 
-29-1; 18-2; 19-6 ... Instituto Nun'Álvares ... 88 961,27
+29-1; 18-2; 19-6 ... Instituto Nun'[nome] ... 88 961,27
 
 29-1; 18-2; 19-6 ... Grande Col. Universal ... 49 519,54
 
@@ -364,11 +366,11 @@ Data de decisão ... Beneficiário ... Montante
 
 29-1; 18-2; 19-6 ... Coop. Ancorensis ... 7 243,71
 
-29-1; 18-2; 19-6 ... Externato Neves ... 47 687,58
+29-1; 18-2; 19-6 ... [nome] ... 47 687,58
 
 29-1; 18-2; 19-6 ... Col. Salesiano Poiares ... 52 191,20
 
-29-1; 18-2; 19-6 ... Esc. Prof. Minas Borralha ... 28 396,46
+29-1; 18-2; 19-6 ... Esc. Prof. [nome] ... 28 396,46
 
 29-1; 18-2; 19-6 ... Col. N.ª Sr.ª Bovista ... 63 057,97
 
@@ -392,7 +394,7 @@ Data de decisão ... Beneficiário ... Montante
 
 29-1; 6-2; 19-6 ... APECDA - Braga ... 25 110,37
 
-29-1; 6-2; 19-6 ... Creche - Inst. D. João Novais e Sousa - Braga ... 23 359,08
+29-1; 6-2; 19-6 ... Creche - Inst. [nome] - Braga ... 23 359,08
 
 29-1; 6-2; 19-6 ... APPACDM - Matosinhos ... 19 808,46
 
@@ -422,21 +424,21 @@ Academia de Música do Orfeão de Ovar ... 22 248,20
 
 Academia de Música e Danca do Fundão ... 111 338,72
 
-Centro de Cultura Pedro Álvares Cabral ... 43 623,52
+Centro de Cultura [nome] ... 43 623,52
 
 Centro Estudos Educativos de Ançã ... 769 674,22
 
-Centro Social Padres Redentoristas ... 44 859,90
+Centro Social [nome] ... 44 859,90
 
 Colégio Cidade Roda ... 624 120,19
 
-Colégio Conciliar Maria Imaculada ... 834 820,51
+Colégio Conciliar [nome] ... 834 820,51
 
-Colégio D. João II ... 21 883,36
+Colégio [nome] ... 21 883,36
 
-Colégio D. José I ... 778 013,23
+Colégio [nome] I ... 778 013,23
 
-Colégio da Imaculada Conceição - Cernache ... 1 178 187,12
+Colégio da [nome] - Cernache ... 1 178 187,12
 
 Colégio da Rainha Santa Isabel ... 779 803,10
 
@@ -454,13 +456,13 @@ Colégio de S. Martinho ... 990 088,65
 
 Colégio de S. Teotónio ... 714 598,65
 
-Colégio Dinis de Melo ... 958 635,46
+Colégio [nome] ... 958 635,46
 
 Colégio Dr. Luís Pereira da Costa ... 1 793 351,89
 
-Colégio Imaculada Conceição - Viseu ... 455 200,32
+Colégio [nome] - Viseu ... 455 200,32
 
-Colégio João de Barros ... 1 342 043,02
+Colégio [nome] ... 1 342 043,02
 
 Colégio Nossa Senhora da Apresentação ... 2 246 606,54
 
@@ -468,15 +470,15 @@ Colégio Nossa Senhora da Assunção ... 1 174 347,70
 
 Colégio Nossa Senhora de Fátima - Leiria ... 506 041,33
 
-Colégio Salesiano S. João Bosco ... 407 447,79
+Colégio [nome] ... 407 447,79
 
 Colégio Senhor dos Milagres ... 669 256,49
 
-Conservatório de Música David de Sousa ... 158 186
+[nome] ... [número]
 
-Conservatório de Música de Águeda ... 48 327,60
+[nome] ... 48 327,60
 
-Conservatório de Música de Seia - Collegium Musicum ... 18 847,44
+Conservatório de Música de Seia - [nome] ... 18 847,44
 
 Conservatório Regional de Castelo Branco ... 166 359,28
 
@@ -484,7 +486,7 @@ Conservatório Regional de Coimbra ... 76 129,66
 
 Conservatório Regional de Música da Covilhã ... 84 634,43
 
-Conservatório Regional de Música Dr. José Azeredo Perdigão ... 74 813,34
+Conservatório Regional de Música Dr. [nome] ... 74 813,34
 
 Cooperativa de Ensino de Coimbra, CRL ... 426 462,14
 
@@ -504,19 +506,19 @@ Escola Jean Piaget ... 747 114,15
 
 Escola Pedro Teixeira ... 766 380,74
 
-Escola Regional Dr. José Dinis da Fonseca - Arrifana ... 489 037,38
+Escola Regional Dr. [nome] - Arrifana ... 489 037,38
 
-Escola Regional Dr. José Dinis da Fonseca - Cerdeira ... 335 286,98
+Escola Regional Dr. [nome] - Cerdeira ... 335 286,98
 
 Estabelecimento de Ensino Santa Joana ... 243 423,27
 
-Externato Capitão Santiago de Carvalho ... 608 881,85
+[nome] ... 608 881,85
 
-Externato de João XXII ... 15 078,76
+[nome] ... 15 078,76
 
-Externato Feliciano de Castilho ... 44 590,53
+[nome] ... 44 590,53
 
-Externato Liceal Albergaria dos Doze ... 406 998,38
+[nome] ... 406 998,38
 
 Externato Nossa Senhora de Fátima ... 242 312,54
 
@@ -568,21 +570,21 @@ Contratos de desenvolvimento:
 
 Beneficiário ... Montante
 
-Colégio Conciliar Maria Imaculada ... 22 720,23
+Colégio Conciliar [nome] ... 22 720,23
 
-Colégio D. João II ... 22 551,85
+Colégio [nome] ... 22 551,85
 
-Colécio D. José I ... 27 507,24
+[nome] I ... 27 507,24
 
 Colégio de Albergaria ... 45 946,31
 
 Colégio de S. Mamede ... 25 103,10
 
-Colégio Infantil Chi Coração ... 16 618,76
+Colégio Infantil [nome] ... 16 618,76
 
-Escola Reaional Dr. José Dinis da Fonseca ... 16 028,94
+Escola Reaional Dr. [nome] ... 16 028,94
 
-Jardim-de-Infância Joaninha ... 14 798,67
+[nome] ... 14 798,67
 
 Jardim-de-Infância O Miminho ... 15 877,37
 
@@ -596,21 +598,21 @@ CERCIs:
 
 Beneficiário ... Montante
 
-ACM - Associação Cristã da Mocidade da Beira Interior Centro de Educação Especial ... 69 915,97
+ACM - Associação [nome] Centro de Educação Especial ... 69 915,97
 
 ARCIAL - Associação para Recuperação de Crianças Inadaptadas ... 31 793,27
 
-ARCIL - Associaçao para Recuperação de Cidadãos Inadaptados da Lousã ... 100 533,56
+ARCIL - Associaçao para Recuperação de Cidadãos [nome] ... 100 533,56
 
 ASSOL - Associação de Solidariedade Social de Lafões ... 47 278,04
 
 CASCI - Centro de Acção Social do Concelho de Ílhavo ... 108 681,47
 
-CERCIAG - Cooperativa para a Educação e Reabilitação de Crianças Inadptadas de Águeda ... 65 691,39
+CERCIAG - Cooperativa para a Educação e Reabilitação de Crianças [nome] ... 65 691,39
 
 CERCIAV - Cooperativa para a Educação e Reabilitação de Crianças Inadaptadas - Aveiro ... 31 590,30
 
-CERCICAPER - Cooperativa para a Educação e Reabilitação de Crianças Inadaptadas de Castanheira de Pêra ... 18 970,19
+CERCICAPER - Cooperativa para a Educação e Reabilitação de Crianças [nome] ... 18 970,19
 
 CERCIESTA - Cooperativa para a Educação e Reabilitação de Crianças Inadaptadas de Estarreja ... 52 303,24
 
@@ -622,7 +624,7 @@ CERCIMIRA - Cooperativa para a Educação e Reabilitação de Crianças Inadapta
 
 CERCIPENELA - Cooperativa para a Educação e Reabilitação de Crian,cas Inadaptadas - Penela ... 72 220,61
 
-CERCIPOM - Cooperativa de Ensino e Reabilitação de de Crianças Inadaptadas de Pombal, CRL ... 72 152,21
+CERCIPOM - Cooperativa de Ensino e Reabilitação de de Crianças [nome], CRL ... 72 152,21
 
 CERCIVAR - Cooperativa para a Educação e Reabilitação de Crianças Inadaptadas de Ovar, CRL ... 72 042,33
 
@@ -646,11 +648,11 @@ Externato Rainha Santa ... 20 949,51
 
 Colégio de S. Miguel ... 36 529,46
 
-Colégio Coração de Maria ... 17 303,94
+Colégio Coração [nome] ... 17 303,94
 
 Instituto Educativo do Ribatejo ... 16 743,36
 
-Externato Cooperativo da Benedita ... 37 669,45
+[nome] ... 37 669,45
 
 Externato de Penafirme ... 32 268,57
 
@@ -666,7 +668,7 @@ Beneficiário ... Montante
 
 Cooperativa de Ensino de Alvito ... 272 395,06
 
-Externato António Sérgio ... 460 910,70
+[nome] ... 460 910,70
 
 Colégio Nossa Senhora da Graça ... 988 412,22
 
@@ -698,7 +700,7 @@ Cerciago ... 38 151,51
 
 Colégio Luso Britânico ... 34 900,73
 
-Colégio Laura Vicuna ... 49 879,79
+Colégio [nome] ... 49 879,79
 
 Colégio Nossa Senhora da Conceição ... 37 409,84
 
@@ -734,9 +736,9 @@ Escola Internacional do Algarve ... 29 484
 
 Colégio Int. de Vilamoura ... 27 776
 
-Colégio N.ª Sr.ª do Alto ... 16 128
+Colégio N.ª Sr.ª do Alto ... [número]
 
-Externato Menino Jesus ... 21 245
+[nome] ... 21 245
 
 Colégio A Penina ... 22 224
 
@@ -746,7 +748,7 @@ Colégio Santa Terezinha ... 15 883,17
 
 Jardim-de-Infância A Turma Traquinas ... 13 966,34
 
-Jardim-de-Infância A Minha Casinha ... 13 966,34
+Jardim-de-Infância A [nome] ... 13 966,34
 
 Jardim-de-Infância Nova Terra ... 20 949,51
 

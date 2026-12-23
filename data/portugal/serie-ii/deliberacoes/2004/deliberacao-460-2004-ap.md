@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 460/2004 - AP. - Por deliberação do conselho de administração do Hospital Distrital do Montijo de 23 de Setembro de 2003:
 
-Ana Margarida Berardo Lopes Nunes, Anabela dos Santos Dias, Anabela Gomes Faria Almeida, António Bernardo Faia, Carla Maria Paulo Maçano, Carla Maria Rodrigues Couceiro Antunes, Dulce Maria Serranito Andrade, Emanuel Amós Santos, Etelvina Coito Cavaco Benjamim, Fátima Isabel Simões Ramalho Nunes, Hélia Maria Santos Almeida Candeias, Ivone Jesus Marques, Jacinta Maurício Nunes, Joana Maria Rolhas Pires Canto, José Carlos Dias Pinheiro, José Manuel Fernandes Carlos Costa, Lina Isabel Claro dos Santos Pereira, Maria da Glória Cruz Ferreira, Maria Dolores Barroso Oliveira Moreira Pinheiro, Maria Helena Pereira Silvestre Cabral e Sousa, Maria João Dias dos Santos, Maria João Martins Penetra, Paula Cristina Correia Santos Melo, Paula Cristina Vilhena Gonçalves Canhão, Paulo Vítor Rosa Dinis Quinteiro, Rosa Maria dos Santos Almeida, Sandra Cristina Martins Estanislau Machado, Válter Octávio Peliche Cordeiro, Vanda Isabel Lopes Brito Dantas, Vanda Maria Veiga Pereira e Vera Cristina Oliveira Barrinha Graça, enfermeiros graduados - cessam o regime de horário acrescido, com efeitos a 6 de Janeiro de 2004, conforme o estipulado no n.º 5 do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], enfermeiros graduados - cessam o regime de horário acrescido, com efeitos a 6 de Janeiro de 2004, conforme o estipulado no n.º 5 do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 28 de Janeiro de 2004. - O Presidente do Conselho de Administração, Serafim Machado e Sousa.

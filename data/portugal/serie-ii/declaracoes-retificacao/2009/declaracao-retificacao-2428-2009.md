@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,19 +123,19 @@ Para os devidos efeitos, declara-se que o aviso n.º 16635/2009, publicado no Di
 
 6 - O júri, nomeado pelo despacho do reitor da Universidade de Lisboa referido no n.º 1 e publicitado no Diário da República, 2.ª série, n.º 119, de 23 de Junho de 2009, tem a seguinte constituição:
 
-Presidente - Doutor Jorge Manuel Vala Salvador, investigador-coordenador do Instituto de Ciências Sociais da Universidade de Lisboa e presidente do conselho científico.
+Presidente - Doutor [nome], investigador-coordenador do Instituto de Ciências Sociais da Universidade de Lisboa e presidente do conselho científico.
 
 Vogais:
 
-Doutor Fernando José de Almeida Catroga, professor catedrático da Faculdade de Letras da Universidade de Coimbra;
+Doutor [nome], professor catedrático da Faculdade de Letras da Universidade de Coimbra;
 
-Doutor José Esteves Pereira, professor catedrático da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
+Doutor [nome], professor catedrático da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
 
 Doutor Manuel António Garcia Braga da Cruz, reitor da Universidade Católica Portuguesa;
 
-Doutor António Jorge Pais Costa Pinto, investigador-coordenador do Instituto de Ciências Sociais da Universidade de Lisboa;
+Doutor [nome], investigador-coordenador do Instituto de Ciências Sociais da Universidade de Lisboa;
 
-Doutor Manuel Villaverde Cabral, investigador-coordenador do Instituto de Ciências Sociais da Universidade de Lisboa e vice-reitor da mesma Universidade.
+Doutor [nome], investigador-coordenador do Instituto de Ciências Sociais da Universidade de Lisboa e vice-reitor da mesma Universidade.
 
 7 - Os candidatos devem formalizar as respectivas candidaturas, no prazo de 30 dias úteis a contar da data de publicação do presente aviso no Diário da República e na bolsa de emprego público, mediante requerimento, dirigido ao presidente do conselho científico do Instituto de Ciências Sociais da Universidade de Lisboa, Avenida do Professor Aníbal de Bettencourt, 9, 1600-189 Lisboa, dele devendo constar:
 

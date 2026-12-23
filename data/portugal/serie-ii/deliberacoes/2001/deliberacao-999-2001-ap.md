@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 999/2001 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil, de 11 de Abril de 2001, no uso das competências delegadas:
 
-Manuel Francisco Oliveira Trovisqueira Jácome, nomeado definitivamente, precedendo concurso, no lugar de assistente de anatomia patológica da carreira médica hospitalar, do quadro de pessoal deste Centro, em regime de tempo completo, trinta e cinco horas semanais.
+[nome], nomeado definitivamente, precedendo concurso, no lugar de assistente de anatomia patológica da carreira médica hospitalar, do quadro de pessoal deste Centro, em regime de tempo completo, trinta e cinco horas semanais.
 
-Isabela Mónica Macedo Martins Alves Pereira - nomeada provisoriamente, precedendo concurso, no lugar de técnico de análises clínicas e saúde pública de 2.ª classe, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal deste Centro.
+[nome] - nomeada provisoriamente, precedendo concurso, no lugar de técnico de análises clínicas e saúde pública de 2.ª classe, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal deste Centro.
 
-Marília da Graça Lopes Ruano, técnica principal de fisioterapia, da carreira de técnica de diagnóstico e terapêutica, do quadro de pessoal deste Centro - promovida, precedendo concurso, no lugar de técnico especialista de fisioterapia, da mesma carreira e do mesmo quadro de pessoal, ficando exonerada da categoria anterior à data da aceitação do novo lugar.
+[nome], técnica principal de fisioterapia, da carreira de técnica de diagnóstico e terapêutica, do quadro de pessoal deste Centro - promovida, precedendo concurso, no lugar de técnico especialista de fisioterapia, da mesma carreira e do mesmo quadro de pessoal, ficando exonerada da categoria anterior à data da aceitação do novo lugar.
 
-Armanda Maria da Silva Conceição, Helena Maria Silva Pereira, Marta Sofia Pereira Sousa, Silvina Carolina Sanches Mota e Susana Cláudia Carvalho Marta, técnicas de radiologia de 2.ª classe, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal deste Centro - promovidas, precedendo concurso, no lugar de técnico de radiologia de 1.ª classe, da mesma carreira e do mesmo quadro de pessoal, ficando exoneradas da categoria anterior à data da aceitação do novo lugar.
+[nome], [nome], [nome], [nome], técnicas de radiologia de 2.ª classe, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal deste Centro - promovidas, precedendo concurso, no lugar de técnico de radiologia de 1.ª classe, da mesma carreira e do mesmo quadro de pessoal, ficando exoneradas da categoria anterior à data da aceitação do novo lugar.
 
 (Isentas de declaração de conformidade do Tribunal de Contas.)
 

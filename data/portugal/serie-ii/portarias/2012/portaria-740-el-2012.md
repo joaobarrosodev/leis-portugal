@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 O Teatro da Trindade, edificado no início do século XX, destaca-se pela sua arquitetura eclética, com referências neomanuelinas.
 
-Na fachada principal, o piso térreo é rasgado por três portas em arco de volta perfeita, a que corresponde igual número de janelas, de remate idêntico, no piso superior. Todas elas apresentam molduras de gosto neo-manuelino. O alçado termina com platibanda a enquadrar frontão semicircular, coroado por uma figura feminina simbolizando as Artes. O tímpano integra as inscrições THEATRO TRINDADE e F.A.S., iniciais relativas ao nome do seu promotor Fernando Augusto Soares. No interior, a sala de planta em ferradura, com plateia, camarotes e balcões, é coberta por teto com composição em talha dourada decorado por motivos florais e efígies.
+Na fachada principal, o piso térreo é rasgado por três portas em arco de volta perfeita, a que corresponde igual número de janelas, de remate idêntico, no piso superior. Todas elas apresentam molduras de gosto neo-manuelino. O alçado termina com platibanda a enquadrar frontão semicircular, coroado por uma figura feminina simbolizando as Artes. O tímpano integra as inscrições [nome] e F.A.S., iniciais relativas ao nome do seu promotor [nome]. No interior, a sala de planta em ferradura, com plateia, camarotes e balcões, é coberta por teto com composição em talha dourada decorado por motivos florais e efígies.
 
 O Teatro da Trindade reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: valor estético e técnico do bem; concepção arquitectónica.
 

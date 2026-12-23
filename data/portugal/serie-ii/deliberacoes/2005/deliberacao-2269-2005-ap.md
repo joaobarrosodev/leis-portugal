@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,25 +88,25 @@ Deliberação n.º 2269/2005 - AP. - Por deliberação do conselho de administra
 
 Sede da SRS de Bragança:
 
-Francisco Marques Vilela, auxiliar de apoio e vigilância - início em 19 de Novembro de 2004.
+[nome], auxiliar de apoio e vigilância - início em 19 de Novembro de 2004.
 
 Centro de Saúde de Bragança:
 
-Natividade Rodrigues Veiga Mendes, auxiliar de apoio e vigilância - início em 2 de Novembro de 2004.
+[nome], auxiliar de apoio e vigilância - início em 2 de Novembro de 2004.
 
-Maria do Amparo Branco Silva, auxiliar de apoio e vigilância - início em 6 de Dezembro de 2004.
+[nome], auxiliar de apoio e vigilância - início em 6 de Dezembro de 2004.
 
 Centro de Saúde de Macedo de Cavaleiros:
 
-Lucinda da Conceição Carvalho, auxiliar de apoio e vigilância - início em 9 de Novembro de 2004.
+[nome], auxiliar de apoio e vigilância - início em 9 de Novembro de 2004.
 
 Centro de Saúde de Torre de Moncorvo:
 
-Beatriz do Céu Neves Crisóstomo, auxiliar de acção médica - início em 15 de Outubro de 2004.
+[nome], auxiliar de acção médica - início em 15 de Outubro de 2004.
 
-Marta Sofia Britas Teixeira, auxiliar de acção médica - início em 15 de Outubro de 2004.
+[nome], auxiliar de acção médica - início em 15 de Outubro de 2004.
 
-Deolinda da Conceição Soares Ribeiro, auxiliar de acção médica - início em 15 de Outubro de 2004.
+[nome], auxiliar de acção médica - início em 15 de Outubro de 2004.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -5,7 +5,7 @@ title: Declaração de Retificação n.º 614/2023
 short_title: null
 summary: Declaração de retificação do Aviso n.º 13581/2023, publicado no Diário da República, 2.ª série, n.º 136, de 14 de
   julho de 2023, sobre celebração de contrato por tempo indeterminado na carreira (não revista) de especialista de informática
-  com Daniel José dos Santos Roseiro
+  com [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ validation:
 
 # Declaração de Retificação n.º 614/2023
 
-Declaração de Retificação do [Aviso n.º 13581/2023](https://diariodarepublica.pt/dr/detalhe/aviso/13581-2023-215648684), publicado no Diário da República, 2.ª série, n.º 136, de 14/07, sobre Celebração de contrato por tempo indeterminado na carreira (não revista) de especialista de informática com Daniel José dos Santos Roseiro
+Declaração de Retificação do [Aviso n.º 13581/2023](https://diariodarepublica.pt/dr/detalhe/aviso/13581-2023-215648684), publicado no Diário da República, 2.ª série, n.º 136, de 14/07, sobre Celebração de contrato por tempo indeterminado na carreira (não revista) de especialista de informática com [nome]
 
-Tendo-se verificado um erro de escrita no [Aviso n.º 13581/2023](https://diariodarepublica.pt/dr/detalhe/aviso/13581-2023-215648684), publicado no Diário da República, 2.ª série, n.º 136, de 14/07, sobre Celebração de contrato por tempo indeterminado na carreira (não revista) de especialista de informática com Daniel José dos Santos Roseiro, para todos os devidos e legais efeitos, assim se retifica que, onde se lê:
+Tendo-se verificado um erro de escrita no [Aviso n.º 13581/2023](https://diariodarepublica.pt/dr/detalhe/aviso/13581-2023-215648684), publicado no Diário da República, 2.ª série, n.º 136, de 14/07, sobre Celebração de contrato por tempo indeterminado na carreira (não revista) de especialista de informática com [nome], para todos os devidos e legais efeitos, assim se retifica que, onde se lê:
 
 [...] e após negociação do posicionamento remuneratório nos termos previstos na alínea a), do n.º 1, do art. 38.º, da Lei Geral do Trabalho em Funções públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, (índice 400, nos termos do disposto do [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277) de 26 de março, fixado em 1 456,17(euro); sendo este atualizado, após conclusão do estágio de ingresso na carreira com sucesso, para o índice 480, fixado em 1 456,17(euro)), [...]
 

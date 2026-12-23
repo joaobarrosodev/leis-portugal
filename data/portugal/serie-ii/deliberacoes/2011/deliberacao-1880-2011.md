@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Deliberação n.º 1880/2011
 
-1 - Nos termos do disposto conjugadamente no artigo 35.º, n.º 1 do CPA, no artigo 5.º, n.º 4 do [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 29 de Maio, na que lhe foi dada pelo [Decreto-Lei n.º 163/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2008-455128), de 8 de Agosto, e no artigo 28.º, n.º 2, alínea u), dos Estatutos aprovados pela Portaria n.º 638/2007, de 30 de Maio, com a redacção que lhe foi dada pelas Portarias n.º 1460-A/2009, de 31 de Dezembro, e 1329-B/2010, de 30 de Dezembro, o Conselho Directivo do Instituto da Segurança Social, I. P., delibera delegar na Directora Adjunta de segurança social do Centro Distrital de Portalegre, Ana Isabel Belo Costa, com a faculdade de subdelegação, os poderes necessários para, no âmbito geográfico de actuação dos respectivos serviços, praticar os seguintes actos:
+1 - Nos termos do disposto conjugadamente no artigo 35.º, n.º 1 do CPA, no artigo 5.º, n.º 4 do [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 29 de Maio, na que lhe foi dada pelo [Decreto-Lei n.º 163/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2008-455128), de 8 de Agosto, e no artigo 28.º, n.º 2, alínea u), dos Estatutos aprovados pela Portaria n.º 638/2007, de 30 de Maio, com a redacção que lhe foi dada pelas Portarias n.º 1460-A/2009, de 31 de Dezembro, e 1329-B/2010, de 30 de Dezembro, o Conselho Directivo do Instituto da Segurança Social, I. P., delibera delegar na Directora Adjunta de segurança social do Centro Distrital de Portalegre, [nome], com a faculdade de subdelegação, os poderes necessários para, no âmbito geográfico de actuação dos respectivos serviços, praticar os seguintes actos:
 
 1.1 - Em matéria de gestão em geral, de gestão financeira e contabilidade e de administração e património, desde que, precedendo o indispensável e prévio cabimento orçamental, sejam observados os condicionalismos legais, os regulamentos aplicáveis e as orientações técnicas sobre a matéria:
 
@@ -242,6 +244,6 @@ validation:
 
 2 - A presente deliberação produz efeitos imediatos e por força da sua entrada em vigor, ficam desde já ratificados todos os actos entretanto praticados pela dirigente em causa desde o dia 1 de Setembro de 2011, no seu âmbito material e territorial de aplicação.
 
-14.Setembro.2011. - A Vice-Presidente, em substituição do Presidente, Luísa Guimarães.
+14.Setembro.2011. - A Vice-Presidente, em substituição do Presidente, [nome].
 
 205164466

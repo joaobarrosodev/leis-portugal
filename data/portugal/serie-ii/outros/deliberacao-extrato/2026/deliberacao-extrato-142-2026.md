@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -180,7 +182,7 @@ Consideram-se ratificados os atos praticados pelo ora delegado ao abrigo do cons
 
 5 - [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na sua redação atual (regime jurídico dos graus e diplomas do ensino superior)
 
-No âmbito da designação de orientadores e nomeação de membros do júri referentes à elaboração de dissertação ou de trabalho de projeto e a realização do estágio, o Conselho Científico delegou por unanimidade, no Subdiretor, Professor Jorge Miguel Luz Marques da Silva, a competência inerente ao reconhecimento como especialista, ao abrigo do disposto nos artigos 21.º e 22.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na sua redação atual.
+No âmbito da designação de orientadores e nomeação de membros do júri referentes à elaboração de dissertação ou de trabalho de projeto e a realização do estágio, o Conselho Científico delegou por unanimidade, no Subdiretor, Professor [nome], a competência inerente ao reconhecimento como especialista, ao abrigo do disposto nos artigos 21.º e 22.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na sua redação atual.
 
 Consideram-se ratificados os atos praticados pelo ora delegado ao abrigo do constante no ponto cinco, desde 7 de abril de 2025.
 

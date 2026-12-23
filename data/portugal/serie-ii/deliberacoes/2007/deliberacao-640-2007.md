@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1097416:por
 title: Deliberação n.º 640/2007
 short_title: null
-summary: Acumulação de funções privadas de Joaquim José Branco da Rocha
+summary: Acumulação de funções privadas de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 640/2007
 
-Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, E. P. E., de 15 de Março de 2007, Joaquim José Branco da Rocha, assistente graduado de ginecologia/obstetrícia do quadro de pessoal deste Hospital, foi autorizado a exercer funções no Hospital da Confraria da Nossa Senhora da Nazaré, em regime de acumulação de funções privadas, de acordo com o artigo 32.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro (quatro horas semanais). (Isento de fiscalização do Tribunal de Contas.)
+Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, E. P. E., de 15 de Março de 2007, [nome], assistente graduado de ginecologia/obstetrícia do quadro de pessoal deste Hospital, foi autorizado a exercer funções no Hospital da Confraria da Nossa Senhora da Nazaré, em regime de acumulação de funções privadas, de acordo com o artigo 32.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro (quatro horas semanais). (Isento de fiscalização do Tribunal de Contas.)
 
 22 de Março de 2007. - A Vogal do Conselho de Administração, Isabel Bento.

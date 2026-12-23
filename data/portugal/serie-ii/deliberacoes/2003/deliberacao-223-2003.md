@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Considerando que não consta dos registos do INFARMED qualquer autorização de 
 
 Considerando que, nos termos das disposições conjugadas dos artigos 4.º, 54.º, n.º 1, e 54.º, n.º 5, todos do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, a autorização de introdução no mercado de medicamentos, bem como o fabrico de medicamentos, está sujeita a autorização do conselho de administração do INFARMED, sendo que nos casos em que o requerente não é titular de AIM deve fornecer uma declaração ao INFARMED justificando os motivos por que não dispõe da referida autorização;
 
-Considerando que o laboratório ISOVAL não dispõe de qualquer autorização de fabrico relativa às seguintes vacinas: Vacina Antitetânica Diftérica (TD), Vacina Antitetânica Diftérica Pertussis (TDP), Vacina Antitetânica Diftérica Tífica (TDT) e Vacina Antitetânica Tífica T. A. B. (TT);
+Considerando que o laboratório ISOVAL não dispõe de qualquer autorização de fabrico relativa às seguintes vacinas: Vacina Antitetânica Diftérica (TD), Vacina Antitetânica [nome] (TDP), Vacina Antitetânica [nome] (TDT) e Vacina Antitetânica Tífica T. A. B. (TT);
 
 Considerando que algumas das associações de estirpes declaradas no folheto informativo das vacinas fabricadas pelo laboratório ISOVAL não constam da Farmacopeia Portuguesa bem como da Farmacopeia Europeia;
 
@@ -110,6 +112,6 @@ Assim, ao abrigo do disposto nas alíneas h), i), k) e l) do n.º 2 do artigo 10
 
 1.º Ordenar a realização de uma inspecção às instalações do laboratório ISOVAL, Instituto Soro-Vacínico, Lda.;
 
-2.º Para a execução da presente deliberação o conselho de administração do INFARMED credencia os funcionários Luís Aires, Ana Bela Beirão, Gertrudes Salema, Fernanda Ralha, Ana Aires, Pedro Aparício, Catarina Martins e Vasco Bettencourt, ao serviço da Inspecção Farmacêutica, para procederem à fiscalização e ou apreensão de todas as matérias-primas, medicamentos, produtos, produtos acabados, equipamentos, acondicionamentos primários e secundários de medicamentos, dossiers de AIM, documentação técnica e demais documentos, bem como, e em caso de necessidade e como medida cautelar, procederem ao encerramento das instalações, assim como praticarem todos os actos que se afigurem necessários à realização da inspecção às mencionadas instalações.
+2.º Para a execução da presente deliberação o conselho de administração do INFARMED credencia os funcionários [nome], [nome], [nome], [nome], [nome], [nome], [nome], ao serviço da Inspecção Farmacêutica, para procederem à fiscalização e ou apreensão de todas as matérias-primas, medicamentos, produtos, produtos acabados, equipamentos, acondicionamentos primários e secundários de medicamentos, dossiers de AIM, documentação técnica e demais documentos, bem como, e em caso de necessidade e como medida cautelar, procederem ao encerramento das instalações, assim como praticarem todos os actos que se afigurem necessários à realização da inspecção às mencionadas instalações.
 
 29 de Janeiro de 2003. - O Conselho de Administração: Rui Santos Ivo, presidente - A. Marques da Costa, vice-presidente - António Faria Vaz, vice-presidente - Alexandra Bordalo, vogal - Manuel Neves Dias, vogal.

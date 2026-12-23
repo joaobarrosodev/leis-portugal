@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2924569:por
 title: Portaria n.º 647/2009
 short_title: null
-summary: Promove ao posto de capitão-tenente da classe de farmacêuticos navais o primeiro-tenente Helena Maria Garcia Fernandes
+summary: Promove ao posto de capitão-tenente da classe de farmacêuticos navais o primeiro-tenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do EMFAR, a seguinte primeiro-tenente da classe de Farmacêuticos Navais:
 
-7100196 Helena Maria Garcia Fernandes
+[número] [nome]
 
 (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 01 de Janeiro de 2009, data a partir da qual lhe conta a respectiva antiguidade e lhe é devido o vencimento do novo posto, de acordo com a alínea b) do número 1 do artigo 175.º e para efeitos do número 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência de vacatura ocorrida nessa data, resultante de alteração do quadro especial, ficando colocada no 1.º escalão do novo posto.
 
-Esta oficial, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda da 7100493, capitão-tenente da classe de Farmacêuticos Navais Vera Lúcia Mangorrinha Henriques Romão.
+Esta oficial, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda da [número], capitão-tenente da classe de Farmacêuticos Navais [nome].
 
 30 de Junho de 2009. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:964934:por
 title: Portaria n.º 478/2011
 short_title: null
-summary: Passagem à situação de reforma do MAJ PA Q-e 048204-J, Jorge Manuel de Oliveira Freire
+summary: Passagem à situação de reforma do MAJ PA Q-e [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,12 +96,12 @@ Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida menciona
 
 Quadro de Oficiais PA
 
-MAJ PA Q-e 048204-J Jorge Manuel de Oliveira Freire - CA
+MAJ PA Q-e [número] [nome] - CA
 
 Conta esta situação desde 15DEZ2010.
 
 Transita para o ARQC desde a mesma data.
 
-22 de Março de 2011. - Por Delegação do Comandante de Pessoal da Força Aérea, após Delegação do Chefe do Estado-Maior da Força Aérea, o Director, Valdemar Oliveira Cabral, MGEN/PILAV.
+22 de Março de 2011. - Por Delegação do Comandante de Pessoal da Força Aérea, após Delegação do Chefe do Estado-Maior da Força Aérea, o Director, [nome], MGEN/PILAV.
 
 204520661

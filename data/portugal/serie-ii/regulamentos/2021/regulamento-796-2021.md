@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -277,7 +279,7 @@ q) «Animal Potencialmente Perigoso» - qualquer animal que, devido às suas car
 
 r) «Esterilização» - remoção cirúrgica completa dos órgãos com funções exclusivamente reprodutoras;
 
-s) «Programas CED (Captura, Esterilização, Devolução)» - é a estratégia equilibrada e coerente de controlar as populações das colónias de gatos devolvendo à sua origem;
+s) «[nome] (Captura, Esterilização, Devolução)» - é a estratégia equilibrada e coerente de controlar as populações das colónias de gatos devolvendo à sua origem;
 
 t) «Voluntário/a» - individuo que se compromete, de acordo com as suas aptidões e tempo livre, a desenvolver atividade inerente a serviço que se realiza no CAMAC, a título gratuito participando de forma livre, organizada e sob a direção do/a MV;
 

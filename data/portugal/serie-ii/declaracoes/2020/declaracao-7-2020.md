@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ validation:
 
 # Declaração n.º 7/2020
 
-Visto o n.º 3 do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), na redação da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07; considerando a conveniência de serviço; a avaliação do mérito como Juíza de Paz, atento o que é conhecido no Conselho dos Julgados de Paz e o que a seu respeito foi informado na avaliação efetuada, com acrescida relevância da inspeção que vem exercendo nos últimos dois anos; vista a relação entre o número de processos entrados e findos no Julgado de Paz de que é titular; bem como a apreciação global do serviço por si prestado como Inspetora do CJP; o Conselho dos Julgados de Paz defere o requerimento da Sr.ª Juíza de Paz, Dr.ª Maria de Ascensão Ribeiro Pires Arriaga, e renova a sua nomeação como Juíza de Paz, por um período de 5 anos, imediatamente a seguir ao que finda.
+Visto o n.º 3 do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), na redação da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07; considerando a conveniência de serviço; a avaliação do mérito como Juíza de Paz, atento o que é conhecido no Conselho dos Julgados de Paz e o que a seu respeito foi informado na avaliação efetuada, com acrescida relevância da inspeção que vem exercendo nos últimos dois anos; vista a relação entre o número de processos entrados e findos no Julgado de Paz de que é titular; bem como a apreciação global do serviço por si prestado como Inspetora do CJP; o Conselho dos Julgados de Paz defere o requerimento da Sr.ª [nome], Dr.ª [nome], e renova a sua nomeação como Juíza de Paz, por um período de 5 anos, imediatamente a seguir ao que finda.
 
 Sem necessidade de nova posse.
 
-Comunique-se à Sr.ª Juíza de Paz e à Direção-Geral de Politica da Justiça.
+Comunique-se à Sr.ª [nome] e à Direção-Geral de Politica da Justiça.
 
 Publique-se na 2.ª série do Diário da República
 

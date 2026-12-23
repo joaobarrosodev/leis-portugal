@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,18 +86,18 @@ validation:
 
 Deliberação n.º 1072/2004. - Por deliberação de 31 de Maio de 2004 do conselho de administração deste Centro:
 
-Fátima Maria Mendes Hortêncio Sequeira Ribeiro, técnica especialista de 1.ª classe da carreira técnica de diagnóstico e terapêutica do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2004, pelo período de seis meses.
+[nome], técnica especialista de 1.ª classe da carreira técnica de diagnóstico e terapêutica do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2004, pelo período de seis meses.
 
 Por deliberação de 22 de Junho de 2004 do conselho de administração deste Centro:
 
-Maria Adélia Reis Gonçalves, Maria Graciete Neves Seco Lopes e Maria da Conceição Marques Mineiro, enfermeiras especialistas, nível 2, do quadro deste Centro - autorizadas as renovações do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2004, pelo período de seis meses.
+[nome], [nome], enfermeiras especialistas, nível 2, do quadro deste Centro - autorizadas as renovações do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2004, pelo período de seis meses.
 
-Isabel Maria Ribeiro Morais Araújo Santos, enfermeira especialista, nível 2, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2004, pelo período de seis meses.
+[nome], enfermeira especialista, nível 2, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2004, pelo período de seis meses.
 
-Anunciação Ferreira Dionísio, Cristina Maria Ramos Oliveira, Fernando Manuel Trindade Coelho Rego, Maria da Conceição Brito Estevães, Maria Manuela Pereira Ricardo Pires Garimpo e Thea Sheila Charles, enfermeiros graduados, nível 1, do quadro deste Centro - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2004, pelo período de três meses.
+[nome], [nome], [nome], [nome], [nome], enfermeiros graduados, nível 1, do quadro deste Centro - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2004, pelo período de três meses.
 
-Dina Teresa Andrade Baião, Gonçalo Alexandre dos Santos Geraldo e Paula Cristina Cabral Esteves, enfermeiros, nível 1, do quadro deste Centro - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2004, pelo período de três meses.
+[nome], [nome], enfermeiros, nível 1, do quadro deste Centro - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2004, pelo período de três meses.
 
-Alícia Henriques Amigo, enfermeira graduada, nível 1, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2004, pelo período de dois meses.
+[nome], enfermeira graduada, nível 1, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2004, pelo período de dois meses.
 
 20 de Julho de 2004. - O Administrador Hospitalar, Carlos Gante.

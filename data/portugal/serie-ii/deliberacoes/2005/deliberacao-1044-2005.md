@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
 
 # Deliberação n.º 1044/2005
 
-Deliberação n.º 1044/2005. - I - No uso da faculdade conferida pelo n.º 3 do artigo 6.º do [Decreto-Lei n.º 335/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/335-1993-651705), de 29 de Setembro, no artigo 7.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, na [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, e no n.º 2 do despacho n.º 11 222/2004 (2.ª série), publicado no Diário da República, 2.ª série, n.º 96, de 18 de Maio de 2005, do Secretário de Estado da Saúde, e em conformidade com o disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, o conselho de administração deliberou delegar, com a faculdade de subdelegação, e subdelegar em cada um dos seus membros, licenciada Rosa Augusta Valente de Matos Zorrinho, presidente, licenciado José Fernando Gomes Esteves, vogal, e licenciado Rui Manuel Nogueira Sousa Santos, a competência para a prática dos seguintes actos:
+Deliberação n.º 1044/2005. - I - No uso da faculdade conferida pelo n.º 3 do artigo 6.º do [Decreto-Lei n.º 335/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/335-1993-651705), de 29 de Setembro, no artigo 7.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, na [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, e no n.º 2 do despacho n.º 11 222/2004 (2.ª série), publicado no Diário da República, 2.ª série, n.º 96, de 18 de Maio de 2005, do Secretário de Estado da Saúde, e em conformidade com o disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, o conselho de administração deliberou delegar, com a faculdade de subdelegação, e subdelegar em cada um dos seus membros, licenciada [nome], presidente, licenciado [nome], vogal, e licenciado [nome], a competência para a prática dos seguintes actos:
 
 II - Delegação:
 

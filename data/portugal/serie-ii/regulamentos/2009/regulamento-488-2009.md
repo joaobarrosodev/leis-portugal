@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -284,6 +286,6 @@ Disposições Finais e Transitórias
 
 Este Regulamento entra em vigor no dia seguinte ao da sua aprovação por despacho do Reitor e pode ser revisto no prazo de um ano, levando em conta a experiência entretanto adquirida.
 
-Data: 2 de Novembro de 2009. - Nome: Fernando Seabra Santos, Cargo: Reitor.
+Data: 2 de Novembro de 2009. - Nome: [nome]: Reitor.
 
 202649935

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 2903/2005 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 23 de Maio de 2005, proferida por competência própria:
 
-Maria do Rosário Pereira Caldeira Marques, assistente de anestesiologia, escalão 4, índice 140, da carreira médica hospitalar do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - transita, nos termos da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção introduzida pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, para a categoria de assistente graduada de anestesiologia, escalão 1, índice 145, da carreira médica hospitalar do mesmo quadro de pessoal, com produção de efeitos reportada a 1 de Abril de 2004.
+[nome], assistente de anestesiologia, escalão 4, índice 140, da carreira médica hospitalar do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - transita, nos termos da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção introduzida pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, para a categoria de assistente graduada de anestesiologia, escalão 1, índice 145, da carreira médica hospitalar do mesmo quadro de pessoal, com produção de efeitos reportada a 1 de Abril de 2004.
 
 29 de Julho de 2005. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

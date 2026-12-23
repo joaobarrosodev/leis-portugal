@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,19 +98,19 @@ Quadro de oficiais PILAV:
 
 ALF, os:
 
-ASPOFG PILAV 125508 J, Pedro Miguel Miranda de Sousa Pires - AFA.
+ASPOFG PILAV [número] J, [nome] - AFA.
 
-ASPOFG PILAV 111429 J, Natália Azevedo Cardoso - AFA.
+ASPOFG PILAV [número] J, [nome] - AFA.
 
-ASPOFG PILAV 119347 D, João Ricardo Campos Silva - AFA.
+ASPOFG PILAV [número] D, [nome] - AFA.
 
-ASPOFG PILAV 125523 B, Bruno Gonçalo Vieira Torcato - AFA.
+ASPOFG PILAV [número] B, [nome] - AFA.
 
-ASPOFG PILAV 125521 F, Bruno Paulo Tavares da Silva Fernandes - AFA.
+ASPOFG PILAV [número] F, [nome] - AFA.
 
-ASPOFG PILAV 125380 J, Luís Miguel Medeiros Pimenta - AFA.
+ASPOFG PILAV [número] J, [nome] - AFA.
 
-ASPOFG PILAV 111615 A, Fernando Agostinho Almeida da Rocha - AFA.
+ASPOFG PILAV [número] A, [nome] - AFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2000.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2459617:por
 title: Portaria n.º 16/2012
 short_title: null
-summary: Passagem à situação de reserva do TCOR PA 033945-J, Carlos Fernando de Araújo Jorge
+summary: Passagem à situação de reserva do TCOR PA [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,10 +100,10 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de Oficiais PA
 
-TCOR PA SUPRAe 033945-J Carlos Fernando de Araújo Jorge - DP.
+TCOR PA SUPRAe [número] [nome] - DP.
 
 Conta esta situação desde 30 de novembro de 2011.
 
-30 de novembro de 2011. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, Interino, José Alberto Fangueiro da Mata, COR/PILAV.
+30 de novembro de 2011. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, Interino, [nome], COR/PILAV.
 
 205676087

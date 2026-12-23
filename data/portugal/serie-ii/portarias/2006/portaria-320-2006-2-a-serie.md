@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais NAV:
 
 Major:
 
-CAP NAV Q 064913-K, Paulo Manuel Correia Rodrigues Alves, BA 6.
+CAP NAV Q [número], [nome], BA 6.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ NAV 045098-H, Victor Manuel Alves de Almeida, verificada em 14 de Dezembro de 2005.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ NAV [número], [nome], verificada em 14 de Dezembro de 2005.
 
 Contam a antiguidade e os efeitos administrativos desde 14 de Dezembro de 2005.
 

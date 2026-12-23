@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Quadro de Oficiais ENGEL
 
 Desde 17 de dezembro de 2011, Alferes, os:
 
-ALFG ENGEL 133824 C, Renato Isaias Aponte Vieira - DEP
+ALFG ENGEL [número] C, [nome] - DEP
 
-ALFG ENGEL 133803 L, Pedro Luís Martins Móia - DMSA
+ALFG ENGEL [número] L, [nome] - DMSA
 
 Desde 13 de janeiro de 2012, Alferes, o:
 
-ALFG ENGEL 133830 H, Eugénio Filipe Nogueira Costa - DCSI
+ALFG ENGEL [número] H, [nome] - DCSI
 
 Contam a antiguidade e os efeitos administrativos desde 01 de outubro de 2010.
 

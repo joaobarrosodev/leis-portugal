@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -76,15 +78,14 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:2213973:por
-  label: "Exonerados os licenciados Eduardo Manuel Fernandes Graça, Orlanda do Céu Silva Sampaio Pimenta, António Inácio Carvalho\
-    \ Furtado e Luís Filipe Ferreira Simões, nomeados no presente diploma, pela RES.2/96IIS.12.01.1996.PCM, DR.IIS [10] de\
-    \ 12.01.1996\0\0"
+  label: "Exonerados os licenciados [nome], [nome], [nome], nomeados no presente diploma, pela RES.2/96IIS.12.01.1996.PCM,\
+    \ DR.IIS [10] de 12.01.1996\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/2-1996-2213973
   date: '1996-01-12'
 - type: amended_by
   target: pt:dre:3004679:por
-  label: "Exonerados os licenciados Francisco José Machado Norton Brandão e Ana Maria Branco dos Santos Alves Gouveia, nomeados\
-    \ no presente diploma, RES.37/2002(2ªSérie).11.05.2002.PCM, DR.IIS [109] de 11.05.2002\0\0"
+  label: "Exonerados os licenciados [nome], nomeados no presente diploma, RES.37/2002(2ªSérie).11.05.2002.PCM, DR.IIS [109]\
+    \ de 11.05.2002\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/37-2002-3004679
   date: '2002-05-02'
 article_structure:

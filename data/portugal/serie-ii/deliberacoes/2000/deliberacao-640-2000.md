@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,12 +84,12 @@ validation:
 
 # Deliberação n.º 640/2000
 
-Deliberação n.º 640/2000. - Por deliberação do conselho de administração do Hospital José Joaquim Fernandes - Beja de 10 de Maio de 2000 (não carece de fiscalização prévia do Tribunal de Contas):
+Deliberação n.º 640/2000. - Por deliberação do conselho de administração do Hospital José [nome] - Beja de 10 de Maio de 2000 (não carece de fiscalização prévia do Tribunal de Contas):
 
 Homologada a acta da comissão de avaliação curricular que concede a progressão à categoria de assistente graduado ao assistente do quadro deste Hospital, com efeitos a partir da data da homologação:
 
 Cirurgia geral:
 
-João Manuel Victor de Almeida - Aprovado.
+[nome] - Aprovado.
 
 12 de Maio de 2000. - O Administrador Hospitalar, Manuel Guerreiro Milho.

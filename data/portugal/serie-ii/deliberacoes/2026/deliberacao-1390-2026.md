@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Considerando os Estatutos da Fundação da Universidade do Minho, em anexo ao [D
 
 Assim, de harmonia com o disposto no n.º 4 do artigo 95.º do RJIES, no n.º 2 do artigo 47.º, artigo 70.º, artigos 128.º a 130.º, dos Estatutos da Universidade do Minho, e ao abrigo das disposições conjugadas nos artigos 44.º a 50.º do Código do Procedimento Administrativo e no artigo 109.º do Código dos Contratos Públicos, na redação atual, o Conselho de Gestão, em reunião de vinte e seis de novembro de 2026, deliberou, por unanimidade:
 
-1 - Delegar no Provedor do Estudante, Professor Doutor José Alberto Lencastre Freitas Borges Araújo, a competência para a prática dos atos a seguir indicados:
+1 - Delegar no Provedor do Estudante, Professor Doutor [nome], a competência para a prática dos atos a seguir indicados:
 
 a) Autorizar a realização de chamadas telefónicas internacionais;
 

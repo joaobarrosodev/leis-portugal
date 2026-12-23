@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ validation:
 
 O Sítio Arqueológico do Castelo de São Romão localiza-se no topo de um outeiro com excelente visibilidade para o território circundante.
 
-A documentação refere uma longa diacronia ocupacional, ditada pelas excelentes condições naturais de defesa, desde a Idade do Ferro, com a implantação de um castro que terá sido, posteriormente, romanizado. Atualmente, são visíveis estruturas de um castelo roqueiro atribuíveis à época medieval, destacando-se a muralha, que o circunda a oeste e a sul, a base de uma torre, e uma cisterna ou tanque, entre outros vestígios aos quais não foi possível atribuir uma função. Associado a esta última ocupação encontram-se dispersos pelo outeiro inúmeros cilhares e cerâmica medieval, havendo, igualmente, registo da recolha de um numisma do reinado de D. Fernando. As habitações associadas encontravam-se na base da colina.
+A documentação refere uma longa diacronia ocupacional, ditada pelas excelentes condições naturais de defesa, desde a Idade do Ferro, com a implantação de um castro que terá sido, posteriormente, romanizado. Atualmente, são visíveis estruturas de um castelo roqueiro atribuíveis à época medieval, destacando-se a muralha, que o circunda a oeste e a sul, a base de uma torre, e uma cisterna ou tanque, entre outros vestígios aos quais não foi possível atribuir uma função. Associado a esta última ocupação encontram-se dispersos pelo outeiro inúmeros cilhares e cerâmica medieval, havendo, igualmente, registo da recolha de um numisma do reinado de [nome]. As habitações associadas encontravam-se na base da colina.
 
-O local encontra-se referido nas Inquirições de D. Afonso III (1258), designado por Castelo de São Romão da Perafita, e identificado com o reguengo real de S. Romanus.
+O local encontra-se referido nas Inquirições de [nome] (1258), designado por Castelo de São Romão da Perafita, e identificado com o reguengo real de S. Romanus.
 
 A classificação do Sítio Arqueológico do Castelo de São Romão reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao interesse do bem como testemunho notável de vivências e factos históricos e à sua importância do ponto de vista da investigação histórica e científica.
 

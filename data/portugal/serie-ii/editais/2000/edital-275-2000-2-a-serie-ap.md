@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Regulamento do Concurso Municipal Rua Caiada
 
 1 - Designação do concurso - este concurso tem a seguinte designação: Rua Caiada.
 
-2 - Entidade promotora - o concurso é promovido pela Câmara Municipal de Beja e juntas de freguesia dos aglomerados rurais e dos aglomerados do Penedo Gordo, através dos seus Serviços Técnicos.
+2 - Entidade promotora - o concurso é promovido pela Câmara Municipal de Beja e juntas de freguesia dos aglomerados rurais e dos aglomerados do [nome], através dos seus Serviços Técnicos.
 
 3 - Objectivos do concurso - o concurso destina-se a distinguir intervenções colectivas que contribuam para o melhoramento do ambiente urbano através da colaboração dos cidadãos em acções coordenadas com a actuação municipal.
 
@@ -104,7 +106,7 @@ Com este concurso a Câmara Municipal pretende incentivar a participação de to
 
 4 - Abertura do concurso - a atribuição do prémio é bienal correspondendo o intervalo de tempo de dois anos ao período de duração do concurso.
 
-A Câmara Municipal de Beja e as juntas de freguesia dos aglomerados rurais e do aglomerado do Penedo Gordo convidam todos os moradores e proprietários de imóveis, cujo tipo de agrupamento, corresponda a unidades de morfologia urbana bem definida a participar no concurso.
+A Câmara Municipal de Beja e as juntas de freguesia dos aglomerados rurais e do aglomerado do [nome] convidam todos os moradores e proprietários de imóveis, cujo tipo de agrupamento, corresponda a unidades de morfologia urbana bem definida a participar no concurso.
 
 5 - Fases do concurso - o concurso desenvolver-se-á em duas fases:
 

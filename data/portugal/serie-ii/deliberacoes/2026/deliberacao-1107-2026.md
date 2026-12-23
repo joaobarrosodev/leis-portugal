@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1173491524:por
 title: Deliberação n.º 1107/2026
 short_title: null
-summary: Nomeação da Dr.ª Sílvia Dora de Melo Malheiro e da Dr.ª Sandra Margarida Pereira dos Reis Vieira para a categoria
-  de farmacêutica assessora, na área de exercício profissional de análises clínicas, da carreira farmacêutica, do mapa de
-  pessoal da Unidade Local de Saúde do Alto Minho, E. P. E.
+summary: Nomeação da Dr.ª [nome] e da Dr.ª [nome] para a categoria de farmacêutica assessora, na área de exercício profissional
+  de análises clínicas, da carreira farmacêutica, do mapa de pessoal da Unidade Local de Saúde do Alto Minho, E. P. E.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +89,7 @@ validation:
 
 # Deliberação n.º 1107/2026
 
-Na sequência do procedimento concursal comum para preenchimento de dois postos de trabalho na categoria de farmacêutico assessor, na área de exercício profissional de Análises Clínicas, da carreira farmacêutica e da carreira especial farmacêutica, do mapa de pessoal da Unidade Local de Saúde do Alto Minho, E. P. E., aberto pelo [Aviso n.º 30594/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/30594-2025-989267998), publicado no Diário da República, 2.ª série, n.º 242, de 17 de dezembro de 2025, e na sequência da deliberação do Conselho de Administração de 17 de setembro de 2026, foram nomeadas a Dr.ª Sílvia Dora de Melo Malheiro e a Dr.ª Sandra Margarida Pereira dos Reis Vieira na categoria de farmacêutica assessora, na área de exercício profissional de Análises Clínicas, da carreira farmacêutica, do mapa de pessoal da Unidade Local de Saúde do Alto Minho, E. P. E., com efeitos à data da publicação do respetivo ato no Diário da República.
+Na sequência do procedimento concursal comum para preenchimento de dois postos de trabalho na categoria de farmacêutico assessor, na área de exercício profissional de Análises Clínicas, da carreira farmacêutica e da carreira especial farmacêutica, do mapa de pessoal da Unidade Local de Saúde do Alto Minho, E. P. E., aberto pelo [Aviso n.º 30594/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/30594-2025-989267998), publicado no Diário da República, 2.ª série, n.º 242, de 17 de dezembro de 2025, e na sequência da deliberação do Conselho de Administração de 17 de setembro de 2026, foram nomeadas a Dr.ª [nome] e a Dr.ª [nome] na categoria de farmacêutica assessora, na área de exercício profissional de Análises Clínicas, da carreira farmacêutica, do mapa de pessoal da Unidade Local de Saúde do Alto Minho, E. P. E., com efeitos à data da publicação do respetivo ato no Diário da República.
 
 21 de setembro de 2026. - A Vogal Executiva do Conselho de Administração, Dr.ª Lúcia da Silva Marinho.
 

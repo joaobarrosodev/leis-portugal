@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ Publicar o teor desta deliberação de Câmara sob a forma de Declaração no Di
 
 Transmitir à Comissão de Coordenação e Desenvolvimento Regional do Algarve (CCDRALG), a deliberação de Câmara, relativamente à decisão de excecionar a suspensão do regime de uso do solo das áreas urbanizáveis ou de urbanização programada, conforme previsto no n.º 5 do artigo 199.º do [Decreto-Lei n.º 117/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2024-901535572), de 30 de dezembro, na sua redação atual.
 
-Pelos Srs. Vereadores José Carlos Barros e Joel Cruz, foi formulada a seguinte declaração de voto: “Votámos a favor nos termos do relatório de fundamentação da Divisão de Urbanismo, Planeamento e Ordenamento do Território.”
+Pelos Srs. Vereadores [nome], foi formulada a seguinte declaração de voto: “Votámos a favor nos termos do relatório de fundamentação da Divisão de Urbanismo, Planeamento e Ordenamento do Território.”
 
 É quanto me cumpre certificar.
 

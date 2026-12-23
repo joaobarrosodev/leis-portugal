@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1773/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 163, de 23 de Agosto de 2010, o despacho (extracto) n.º 16729/2010, rectifica-se que onde se lê «Ana Sofia Martins Coelho da Veiga, com a remuneração correspondente à 5.ª posição remuneratória da categoria e nível remuneratório 10, com efeitos a 01 de Março de 2010 e Maria de Lurdes Alves Germaninho Correia da Silva, com a remuneração correspondente à 3.ª posição remuneratória da categoria e nível remuneratório 8, com efeitos a 01 de Fevereiro de 2010» deve ler-se «Ana Sofia Martins Coelho da Veiga, com a remuneração correspondente à 5.ª posição remuneratória da categoria e nível remuneratório 10, com efeitos a 01 de Fevereiro de 2010 e Maria de Lurdes Alves Germaninho Carreira da Silva, com a remuneração correspondente à 3.ª posição remuneratória da categoria e nível remuneratório 8, com efeitos a 01 de Fevereiro de 2010».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 163, de 23 de Agosto de 2010, o despacho (extracto) n.º 16729/2010, rectifica-se que onde se lê «[nome], com a remuneração correspondente à 5.ª posição remuneratória da categoria e nível remuneratório 10, com efeitos a 01 de Março de 2010 e [nome], com a remuneração correspondente à 3.ª posição remuneratória da categoria e nível remuneratório 8, com efeitos a 01 de Fevereiro de 2010» deve ler-se «[nome], com a remuneração correspondente à 5.ª posição remuneratória da categoria e nível remuneratório 10, com efeitos a 01 de Fevereiro de 2010 e [nome], com a remuneração correspondente à 3.ª posição remuneratória da categoria e nível remuneratório 8, com efeitos a 01 de Fevereiro de 2010».
 
 (Isento de fiscalização prévia do TC).
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ validation:
 
 # Portaria n.º 456/2012
 
-O Palácio dos Duques de Lafões resulta da transformação de uma primitiva quinta de veraneio situada na atual Rua do Grilo, então banhada pelo Tejo, em residência permanente desta família na capital. Foi edificado nos anos imediatos ao terramoto de 1755 por D. João Mascarenhas da Silva, 2.º duque de Lafões e fundador da Academia Real das Ciências.
+O Palácio dos Duques de Lafões resulta da transformação de uma primitiva quinta de veraneio situada na atual Rua do Grilo, então banhada pelo Tejo, em residência permanente desta família na capital. Foi edificado nos anos imediatos ao terramoto de 1755 por [nome], 2.º duque de Lafões e fundador da Academia Real das Ciências.
 
-A autoria do projeto, do qual se conhecem alguns desenhos de forte influência francesa, é geralmente atribuída ao arquiteto Eugénio dos Santos, principal responsável pela reconstrução da Baixa Pombalina, ou a seu filho, José Manuel de Carvalho e Negreiros.
+A autoria do projeto, do qual se conhecem alguns desenhos de forte influência francesa, é geralmente atribuída ao arquiteto [nome], principal responsável pela reconstrução da Baixa Pombalina, ou a seu filho, [nome].
 
 Ainda que se tenha construído apenas metade do ambicioso programa original, o conjunto oitocentista possui notável qualidade e grandeza. Nele se inclui o palácio, a respetiva capela, o jardim e uma alameda, que se prolongava até ao cais privativo dos duques.
 
-Os riquíssimos espaços interiores destacam-se pela decoração erudita, nomeadamente pintura mural da autoria de Cirilo Wolkmar Machado e azulejaria dos séculos xviii e xix.
+Os riquíssimos espaços interiores destacam-se pela decoração erudita, nomeadamente pintura mural da autoria de [nome] e azulejaria dos séculos xviii e xix.
 
 A capela alberga um retábulo de talha dourada e policromada da segunda metade do século xviii. A quinta anexa desapareceu em finais do século xix, restando hoje uma parte dos magistrais jardins, onde ainda se podem ver interessantes peças decorativas em mármore.
 

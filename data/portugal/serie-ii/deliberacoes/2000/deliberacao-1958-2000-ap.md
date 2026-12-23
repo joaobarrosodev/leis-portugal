@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1958/2000 - AP. - Por deliberação do conselho de administração de 14 de Setembro de 2000:
 
-Ana Luísa Oliveira Conde, enfermeira graduada - promovida, precedendo concurso, por urgente conveniência de serviço, com efeitos desde 15 de Julho de 2000, enfermeira especialista em enfermagem de reabilitação. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada - promovida, precedendo concurso, por urgente conveniência de serviço, com efeitos desde 15 de Julho de 2000, enfermeira especialista em enfermagem de reabilitação. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 23 de Outubro de 2000. - O Presidente, José Manuel Bento Sampaio.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Nos termos do disposto na alínea d) do n.º 4 do artigo 25.º da Lei Orgânica de Bases das Forças Armadas, aprovada em anexo à [Lei Orgânica n.º 2/2021](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2021-169256653), de 9 de agosto, sob proposta do Chefe do Estado-Maior-General das Forças Armadas, ouvido o Conselho de Chefes de Estado-Maior, aprovo:
 
-1 - A exoneração do Comodoro Armando Pereira da Costa Valente Tinoco do cargo de chefe do Centro de Informações e Segurança Militares.
+1 - A exoneração do [nome] do cargo de chefe do Centro de Informações e Segurança Militares.
 
-2 - A nomeação do Capitão-de-Mar-e-Guerra João Paulo da Silva Pereira para o cargo de chefe do Centro de Informações e Segurança Militares.
+2 - A nomeação do Capitão-de-Mar-e-Guerra [nome] para o cargo de chefe do Centro de Informações e Segurança Militares.
 
 3 - O presente despacho produz efeitos a 13 de janeiro de 2023.
 

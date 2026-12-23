@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Onde se lê:
 
 «Vogais suplentes:
 
-1.º Dr.ª Paula Cristina Rocha Teixeira de Oliveira Sobrinhos.»
+1.º Dr.ª [nome].»
 
 deve ler-se:
 
 «Vogais suplentes:
 
-1.º Dr.ª Paula Cristina Rocha Teixeira de Oliveira Sobreiros.»
+1.º Dr.ª [nome].»
 
 12 de setembro de 2025. - O Presidente do Conselho Diretivo do IRN, I. P., e do Conselho do Notariado, Jorge Filipe Santos Rodrigues da Ponte.
 

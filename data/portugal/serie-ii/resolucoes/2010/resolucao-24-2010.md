@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -145,15 +147,15 @@ Nos termos do n.º 1 do artigo 4.º dos estatutos do Metropolitano de Lisboa, E.
 
 1 - Nomear, sob proposta do Ministro de Estado e das Finanças e do Ministro das Obras Públicas, Transportes e Comunicações, para integrarem o conselho de administração do Metropolitano de Lisboa, E. P. E., para o triénio de 2010-2012, os seguintes membros:
 
-a) Presidente - Francisco José Cardoso dos Reis;
+a) Presidente - [nome];
 
-b) Vogal - Carlos José Bento Nunes;
+b) Vogal - [nome];
 
-c) Vogal - Jorge Manuel Quintela de Brito Jacob;
+c) Vogal - [nome];
 
-d) Vogal - Luís Miguel Silva Ribeiro; e
+d) Vogal - [nome]; e
 
-e) Vogal - António Gregório Ventura.
+e) Vogal - [nome].
 
 2 - Determinar que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
 

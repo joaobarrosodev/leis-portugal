@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ c) Ao Gabinete de Planeamento, Programação e Estatística que se encontram def
 
 d) A realização e autorização de despesa até ao limite de cinco mil euros das competências definidas nas alíneas a), b) e c) do ponto 2 da presente deliberação.
 
-3) No Vogal do Conselho Diretivo, Joaquim José de Sousa Coelho Ramos a prossecução das competências que estão cometidas:
+3) No Vogal do Conselho Diretivo, [nome] a prossecução das competências que estão cometidas:
 
 a) À Direção de Serviços da Língua e que se encontram definidas no artigo 2.º-C do anexo da Portaria n.º 194/2012, de 20 de junho, alterada pela Portaria n.º 215/2018, de 19 de julho;
 
@@ -130,7 +132,7 @@ c) Ao Gabinete de Planeamento, Programação e Estatística que se encontram def
 
 d) A realização e autorização de despesa até ao limite de cinco mil euros das competências definidas nas alíneas a), b) e c) do ponto 3 da presente deliberação.
 
-4) No Vogal do Conselho Diretivo, António Miguel Dias Alves de Oliveira a prossecução das competências que estão cometidas:
+4) No Vogal do Conselho Diretivo, [nome] a prossecução das competências que estão cometidas:
 
 a) À Direção de Serviços de Planeamento e Gestão e que se encontram definidas nos n.os 1, 2, 3, 4 e 6 do artigo 5.º do anexo à Portaria n.º 194/2012, de 20 de junho, alterada pela Portaria n.º 215/2018, de 19 de julho, exceto os pareceres, estudos e consultas solicitados pelo Conselho Diretivo, nos termos da alínea a) do n.º 4 do mencionado artigo 5.º;
 

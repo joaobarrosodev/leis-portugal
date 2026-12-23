@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1654862:por
 title: Declaração de Rectificação n.º 2803/2009
 short_title: null
-summary: Rectifica o cargo do administrador dos Serviços de Acção Social do Instituto Politécnico de Coimbra, Dr. Jorge Manuel
-  Gonçalves Pessoa de Oliveira
+summary: Rectifica o cargo do administrador dos Serviços de Acção Social do Instituto Politécnico de Coimbra, Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,25 +96,13 @@ Por ter saído com inexactidão o texto do despacho n.º 24558/2009, publicado n
 
 «Com a eleição dos novos órgãos ao abrigo do Regime Jurídico das Instituições de Ensino Superior e dos Estatutos do Instituto Politécnico de Coimbra, deu-se início a um novo ciclo que terá pressupostos de gestão e de organização diferentes daqueles que caracterizaram o IPC nos últimos anos.
 
-Considerando a necessidade de imprimir nova orientação à gestão dos Serviços de Acção Social do Instituto Politécnico de Coimbra, nomeio, ao abrigo do artigo 47.º, n.º 1, dos Estatutos do Instituto Politécnico de Coimbra, homologados pelo despacho normativo n.º 59-A/2008, de 14 de Novembro, publicado no Diário da República, 2.ª série, n.º 225, de 19 de Novembro de 2008, e de acordo com o disposto no n.º 2, do artigo 19.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 20 de Janeiro, com as alterações decorrentes da [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, o Dr. Jorge Manuel Gonçalves Pessoa de Oliveira para o cargo de administrador dos Serviços de Acção Social do Instituto Politécnico de Coimbra, em regime de comissão de serviço, pelo período de três anos, com efeitos a partir de 1 de Novembro de 2009.»
+Considerando a necessidade de imprimir nova orientação à gestão dos Serviços de Acção Social do Instituto Politécnico de Coimbra, nomeio, ao abrigo do artigo 47.º, n.º 1, dos Estatutos do Instituto Politécnico de Coimbra, homologados pelo despacho normativo n.º 59-A/2008, de 14 de Novembro, publicado no Diário da República, 2.ª série, n.º 225, de 19 de Novembro de 2008, e de acordo com o disposto no n.º 2, do artigo 19.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 20 de Janeiro, com as alterações decorrentes da [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, o Dr. [nome] para o cargo de administrador dos Serviços de Acção Social do Instituto Politécnico de Coimbra, em regime de comissão de serviço, pelo período de três anos, com efeitos a partir de 1 de Novembro de 2009.»
 
 deve ler-se também:
 
-«Nota curricular de Jorge Manuel Gonçalves Pessoa de Oliveira:
+«Nota curricular de [nome]:
 
-Habilitações académicas - licenciatura em Economia pela Faculdade de Economia da Universidade de Coimbra.
-
-Experiência profissional - em 1988, orientou inicialmente a sua actividade profissional para o sector da Banca, onde desenvolveu a sua carreira durante os nove anos seguintes.
-
-Em 1997 viria a assumir a gerência da delegação de Coimbra dos Transportes Guipuzcoana, líder ibérico do seu sector.
-
-Na sequência da integração desta última empresa no Grupo Deutsche Post, viria a desempenhar, entre 2003 e 2005, as funções de director regional da Zona Centro do País da nova DHL.
-
-Nos anos de 2006 e 2007 viria a ser responsável pela delegação de Coimbra da Gil Stauffer, empresa espanhola de transportes, líder ibérica do segmento das mudanças.
-
-Foi ainda quadro técnico da APTE - Associação para a Promoção das Tecnologias da Empresa, desenvolvendo diversos trabalhos na área da consultoria.
-
-Mais recentemente, vinha desempenhando as funções de Director Administrativo-Financeiro da J. C. Ramos de Carvalho, Lda.»
+[…]
 
 6 de Novembro de 2009. - O Presidente, Rui Jorge da Silva Antunes.
 

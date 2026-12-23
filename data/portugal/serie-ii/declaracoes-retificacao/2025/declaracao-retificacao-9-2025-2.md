@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Retifica o [Aviso n.º 26103/2024/2](https://diariodarepublica.pt/dr/detalhe/avi
 
 Por ter saído com inexatidão, onde se lê:
 
-«1.º Vogal Efetivo: Maria Teresa Bettencourt Leal Sampaio Nóvoa, Assistente Graduada Sénior de Reumatologia no Hospital Santo Espírito da Ilha Terceira, EPER»
+«1.º Vogal Efetivo: [nome], Assistente Graduada Sénior de Reumatologia no Hospital Santo Espírito da Ilha Terceira, EPER»
 
 deve ler-se:
 
-«1.º Vogal Efetivo: Maria Teresa Bettencourt Leal Sampaio Nóvoa, Assistente Graduada Sénior de Reumatologia no Hospital do Divino Espírito Santo de Ponta Delgada, EPER»
+«1.º Vogal Efetivo: [nome], Assistente Graduada Sénior de Reumatologia no Hospital do Divino Espírito Santo de Ponta Delgada, EPER»
 
 6 de dezembro de 2024. - O Presidente do Conselho de Administração, Dr. Domingos Sousa.
 

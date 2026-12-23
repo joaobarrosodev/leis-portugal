@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Nos termos do artigo 9.º do Regulamento Geral do Conselho dos Julgados de Paz (aprovado pela Deliberação n.º 31/2013, publicada no Diário da República, 2.ª série, de 03/10/2013, alterada pela [Declaração n.º 239/2015](https://diariodarepublica.pt/dr/detalhe/declaracao/239-2015-71006117), publicada no Diário da República, 2.ª série, de 13/11/2015), compete ao Conselho, sob proposta do presidente, designar o secretário-geral, de entre os funcionários que nele prestam serviço, para exercer funções pelo período de um ano, considerando-se a designação tacitamente renovada enquanto não for alterada. São funções do secretário-geral dirigir e orientar os serviços, de modo a assegurar o desempenho das tarefas administrativas indispensáveis ao regular funcionamento do Conselho.
 
-Atendendo às habilitações e experiência profissional patenteadas no curriculum, às capacidades de direcção e iniciativa reveladas e ao modo leal e empenhado como vem exercendo o cargo, o Conselho delibera renovar a nomeação do Dr. João Carlos Lopes Martins para exercer as funções de secretário-geral do Conselho dos Julgados de Paz no ano de 2021, devendo a situação voltar a ser considerada antes do termo desse período.
+Atendendo às habilitações e experiência profissional patenteadas no curriculum, às capacidades de direcção e iniciativa reveladas e ao modo leal e empenhado como vem exercendo o cargo, o Conselho delibera renovar a nomeação do Dr. [nome] para exercer as funções de secretário-geral do Conselho dos Julgados de Paz no ano de 2021, devendo a situação voltar a ser considerada antes do termo desse período.
 
 Publique-se no Diário da República, 2.ª série.
 

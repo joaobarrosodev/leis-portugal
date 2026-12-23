@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ validation:
 
 # Portaria n.º 81/2019
 
-A Igreja da Sagrada Família, ou Igreja do Bairro da Tabaqueira, construída em 1965, junto ao bairro operário da Tabaqueira, em Albarraque, sob projeto do Arquiteto Jorge Viana, foi uma das primeiras obras a concretizar o espírito da reforma litúrgica Conciliar. Num rasgo de modernidade de conceção chamava a missão de servir de suporte espiritual à relação entre o universo laboral e o social que moldavam a alma do lugar.
+A Igreja da Sagrada Família, ou Igreja do Bairro da Tabaqueira, construída em 1965, junto ao bairro operário da Tabaqueira, em Albarraque, sob projeto do Arquiteto [nome], foi uma das primeiras obras a concretizar o espírito da reforma litúrgica Conciliar. Num rasgo de modernidade de conceção chamava a missão de servir de suporte espiritual à relação entre o universo laboral e o social que moldavam a alma do lugar.
 
-No seu exterior, destacam-se os três elementos que a caracterizam: a galeria porticada; o grande óculo envidraçado na fachada principal (triangular-hexagonal), e o campanário. O acesso ao espaço interior faz-se através de três pórticos. O espaço ocupado pelos fiéis de geometria hexagonal, rejeita o esquema organizativo longitudinal tradicional, optando por uma disposição dos bancos tão larga quanto extensa, mas mais próxima, do altar, respondendo, quer ao programa traçado pelo Secretariado das Novas Igrejas do Patriarcado, quer aos pressupostos resultantes do Concílio Vaticano II (1963).
+No seu exterior, destacam-se os três elementos que a caracterizam: a galeria porticada; o grande óculo envidraçado na fachada principal (triangular-hexagonal), e o campanário. O acesso ao espaço interior faz-se através de três pórticos. O espaço ocupado pelos fiéis de geometria hexagonal, rejeita o esquema organizativo longitudinal tradicional, optando por uma disposição dos bancos tão larga quanto extensa, mas mais próxima, do altar, respondendo, quer ao programa traçado pelo Secretariado das Novas [nome], quer aos pressupostos resultantes do [nome] (1963).
 
-O interior da igreja exibe um rico património integrado, com elementos de azulejaria da autoria de Lima de Freitas e Jorge Viana, calçada portuguesa, vidro colorido, sacrário (Graziela Albino), estatuária (Maria do Carmo d'Orey, e Graça Costa Cabral) e mobiliário diverso.
+O interior da igreja exibe um rico património integrado, com elementos de azulejaria da autoria de [nome], calçada portuguesa, vidro colorido, sacrário ([nome]), estatuária ([nome], e [nome]) e mobiliário diverso.
 
 A classificação da Igreja da Sagrada Família, incluindo o património móvel integrado, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao carácter matricial do bem, ao génio do respetivo criador, ao interesse como testemunho simbólico e religioso, ao valor estético, técnico e material intrínseco, bem como à conceção arquitetónica, urbanística e paisagística.
 

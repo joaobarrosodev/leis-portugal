@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1068097030:por
 title: Deliberação n.º 241/2026
 short_title: null
-summary: Cessação do exercício de funções do dirigente intermédio de 2.º grau mestre Nuno Ricardo Pereira Lopes, com efeitos
-  a 28 de fevereiro de 2026.
+summary: Cessação do exercício de funções do dirigente intermédio de 2.º grau mestre [nome], com efeitos a 28 de fevereiro
+  de 2026.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 241/2026
 
-O Conselho Diretivo do Instituto Português do Mar e da Atmosfera, I. P., deliberou, em 29 de janeiro de 2026, aceitar o pedido de dispensa do exercício de funções de dirigente intermédio de segundo grau, em regime de substituição, da Divisão de Previsão Meteorológica e Vigilância, do Mestre Ricardo Pereira Lopes, com efeitos a 28 de fevereiro de 2026, nos termos do artigo 25.º, n.º 1, alínea i) da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual.
+O Conselho Diretivo do Instituto Português do Mar e da Atmosfera, I. P., deliberou, em 29 de janeiro de 2026, aceitar o pedido de dispensa do exercício de funções de dirigente intermédio de segundo grau, em regime de substituição, da Divisão de Previsão Meteorológica e Vigilância, do Mestre [nome], com efeitos a 28 de fevereiro de 2026, nos termos do artigo 25.º, n.º 1, alínea i) da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual.
 
 27 de fevereiro de 2026. - O Vogal do Conselho Diretivo, Telmo Jorge Alves de Carvalho.
 

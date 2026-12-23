@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -654,9 +656,9 @@ Outros documentos que se julgue relevantes, ou justificações.
 
 1 - Este artigo aplica-se às seguintes ruas de Dornes e Avecasta:
 
-1.1 - Dornes: rua Guilherme Pavia; rua da Barca; rua Rainha Santa Isabel e rua Nossa Senhora do Pranto.
+1.1 - Dornes: rua [nome]; rua da Barca; rua Rainha Santa Isabel e rua Nossa Senhora do Pranto.
 
-1. 2 - Avecasta: rua da Capela de S. João; rua da Moagem; rua dos Chaporros; rua da Abrunheira; Travessa do Robaldo e rua Nova de S. João.
+1. 2 - Avecasta: rua da [nome]; rua da Moagem; rua dos Chaporros; rua da Abrunheira; Travessa do Robaldo e rua Nova de S. João.
 
 2 - O acabamento de portas e caixilharias, serão preferencialmente de madeira, podendo aceitar-se acabamentos com revestimento.
 

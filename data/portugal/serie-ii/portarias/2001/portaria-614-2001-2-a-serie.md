@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Portaria n.º 614/2001 (2.ª série). - Considerando o disposto no artigo 3.º do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que a licenciada Flora Maria de Jesus Garcia Pinheiro Cordeiro foi nomeada, em 12 de Outubro de 1986, em regime de comissão de serviço, no cargo de chefe da Divisão de Organização e Informática do então Centro Regional de Segurança Social de Évora, comissão de serviço que cessou em 27 de Outubro de 1993:
+Considerando que a licenciada [nome] foi nomeada, em 12 de Outubro de 1986, em regime de comissão de serviço, no cargo de chefe da Divisão de Organização e Informática do então Centro Regional de Segurança Social de Évora, comissão de serviço que cessou em 27 de Outubro de 1993:
 
 Manda o Governo, pelos Ministros do Trabalho e da Solidariedade e da Reforma do Estado e da Administração Pública, o seguinte:
 

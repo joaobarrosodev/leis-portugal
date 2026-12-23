@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Deliberação n.º 318/2003
 
-Deliberação n.º 318/2003. - A firma Novartis Farma - Produtos Farmacêuticos, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Fluoresceína Sódica Faure 20%, solução injectável 200 mg/ml, concedida em 5 de Junho de 2002, consubstanciada na autorização com os registos n.os 4018081 e 4018180.
+Deliberação n.º 318/2003. - A firma [nome] - Produtos Farmacêuticos, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento [nome] 20%, solução injectável 200 mg/ml, concedida em 5 de Junho de 2002, consubstanciada na autorização com os registos n.os 4018081 e 4018180.
 
-A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Fluoresceína Sódica Faure 20%, solução injectável 200 mg/ml, nas apresentações ampola - 1 unidade e ampola - 10 unidades.
+A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento [nome] 20%, solução injectável 200 mg/ml, nas apresentações ampola - 1 unidade e ampola - 10 unidades.
 
-Assim, a pedido da sociedade Novartis Farma - Produtos Farmacêuticos, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Fluoresceína Sódica Faure 20%, solução injectável 200 mg/ml, consubstanciada nos registos n.os 4018081 e 4018180, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade [nome] - Produtos Farmacêuticos, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome] 20%, solução injectável 200 mg/ml, consubstanciada nos registos n.os [número] e [número], e anular os respectivos registos no INFARMED.
 
 Mais delibera o conselho de administração do INFARMED, nos termos do artigo 16.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, que a presente revogação seja publicada no Diário da República, 2.ª série.
 

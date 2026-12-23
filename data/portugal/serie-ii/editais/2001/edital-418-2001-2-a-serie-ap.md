@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,12 +94,12 @@ validation:
 
 Edital n.º 418/2001 (2.ª série) - AP. - Maria da Luz Gameiro Beja Ferreira Rosinha, presidente da Câmara Municipal de Vila Franca de Xira:
 
-Faz saber que, em cumprimento do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, e nos termos do n.º 1 do artigo 74.º e n.º 2 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, a Câmara Municipal, na sua reunião de 21 de Março de 2001, deliberou aprovar a elaboração do Plano de Pormenor do Cais da Póvoa, no prazo de dois meses.
+Faz saber que, em cumprimento do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, e nos termos do n.º 1 do artigo 74.º e n.º 2 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, a Câmara Municipal, na sua reunião de 21 de Março de 2001, deliberou aprovar a elaboração do Plano de Pormenor do Cais [nome], no prazo de dois meses.
 
 Os interessados devem dirigir por escrito as suas sugestões, bem como a apresentação de informações sobre quaisquer questões que possam ser consideradas no âmbito do respectivo procedimento de elaboração à Câmara Municipal de Vila Franca de Xira, dentro do prazo de 30 dias contados da data da publicação do presente edital na 2.ª série do Diário da República.
 
 Para constar se publica o presente edital e outros de igual teor que vão ser afixados nos locais do costume e publicado na 2.ª série do Diário da República e num jornal de expansão nacional e regional.
 
-E eu, Maria Paula Cordeiro Ascensão, Directora do Departamento de Administração Geral, o subscrevi.
+E eu, [nome], Directora do Departamento de Administração Geral, o subscrevi.
 
 13 de Setembro de 2001. - A Presidente da Câmara, Maria da Luz Rosinha.

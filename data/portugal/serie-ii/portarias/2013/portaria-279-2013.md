@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,11 +107,11 @@ validation:
 
 # Portaria n.º 279/2013
 
-Com origem antiquíssima e documentada desde a Alta Idade Média, Linhares da Beira era já um reduto fortificado no reinado de D. Sancho I, prova da importância estratégica no contexto regional desta antiga sede de Concelho e de Comarca. Erguida a cerca de 800 metros de altitude, a vila conserva o traçado urbanístico medieval praticamente intacto, genericamente datado do reinado de D. Dinis, e um edificado urbano onde se podem observar diversos elementos arquitetónicos manuelinos presentes em antigas casas nobres, igrejas e vestígios da importante comunidade judaica, uma das forças mais dinâmicas da localidade durante a Baixa Idade Média.
+Com origem antiquíssima e documentada desde a Alta Idade Média, Linhares da Beira era já um reduto fortificado no reinado de [nome] I, prova da importância estratégica no contexto regional desta antiga sede de Concelho e de Comarca. Erguida a cerca de 800 metros de altitude, a vila conserva o traçado urbanístico medieval praticamente intacto, genericamente datado do reinado de [nome], e um edificado urbano onde se podem observar diversos elementos arquitetónicos manuelinos presentes em antigas casas nobres, igrejas e vestígios da importante comunidade judaica, uma das forças mais dinâmicas da localidade durante a Baixa Idade Média.
 
 Linhares da Beira desenvolve-se à sombra do castelo, em traçados sinuosos plenos de pormenores, a partir dos pontos fulcrais de organização da malha urbana constituídos pelo Largo da Misericórdia, pelo Largo de São Pedro e pelo Largo da Igreja. Das igrejas subsistem a Misericórdia seiscentista e a imponente Matriz de origem românica, dedicada a Nossa Senhora da Assunção, ainda hoje centros nevrálgicos da vivência quotidiana. O castelo, com grandiosa torre de menagem, é o principal elemento patrimonial da vila, compondo um conjunto militar medieval de primeira importância na Beira Interior.
 
-Entre o restante edificado da localidade destacam-se a calçada romana, ou Estrada dos Almocreves, a Fonte de Mergulho e vestígios do antigo Fórum romano, a Fonte Babosa, o antigo Hospital e Albergaria de raiz medieval, o pelourinho quinhentista, a Domus Municipalis, ou Casa da Câmara, e a Cadeia, o denominado «arco românico» e a casa com janela manuelina da antiga Rua da Judiaria, bem como algumas casas senhoriais dos séculos XVII e XVIII, nomeadamente os solares barrocos dos Corte-Real e dos Pina de Aragão e Costa, o solar e a cavalariça dos Brandão de Melo e a casa dos Correia Furtado.
+Entre o restante edificado da localidade destacam-se a calçada romana, ou Estrada dos Almocreves, a Fonte de Mergulho e vestígios do antigo Fórum romano, a Fonte Babosa, o antigo Hospital e Albergaria de raiz medieval, o pelourinho quinhentista, a Domus Municipalis, ou Casa da Câmara, e a Cadeia, o denominado «arco românico» e a casa com janela manuelina da antiga Rua da Judiaria, bem como algumas casas senhoriais dos séculos XVII e XVIII, nomeadamente os solares barrocos dos Corte-Real e dos [nome], o solar e a cavalariça dos [nome] e a casa dos [nome].
 
 A antiga vila de Linhares da Beira é ainda notável pelo seu enquadramento paisagístico, com o casario compacto desenvolvendo-se na meia-encosta da vertente nordeste da Serra da Estrela, sob os penedos graníticos escarpados onde se levanta o castelo sobranceiro ao vale do rio Mondego.
 

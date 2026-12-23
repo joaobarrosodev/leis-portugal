@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -644,7 +646,7 @@ Os dirigentes dos serviços envolvidos deverão, quando for caso disso, proceder
 
 ###### Artigo 22.º — Disposição transitória relativa à Divisão de Apoio à Fiscalização Prévia
 
-A Divisão de Apoio à Fiscalização Prévia, a que se refere o artigo 12.º, n.os 2 e 3, é instituída e concretizada, mediante despacho do Presidente, após a entrada em funcionamento da plataforma eletrónica de gestão da circulação dos documentos referentes a processos submetidos a fiscalização prévia, mantendo-se estas tarefas a cargo do DADI e do DECOP até que tal ocorra.
+A Divisão de Apoio à Fiscalização Prévia, a que se refere o artigo 12.º, n.os 2 e 3, é instituída e concretizada, mediante despacho do Presidente, após a entrada em funcionamento da plataforma eletrónica de gestão da circulação dos documentos referentes a processos submetidos a fiscalização prévia, mantendo-se estas tarefas a cargo do [nome] até que tal ocorra.
 
 ###### Artigo 23.º — Entrada em vigor
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,9 +142,9 @@ Nos termos do disposto nos artigos 6.º e 13.º dos Estatutos constantes do anex
 
 3 de outubro, alterado pela [Lei n.º 75-A/2014](https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290), de 30 de setembro, e com o n.º 2 do artigo 13.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, resulta que os membros do conselho de administração do Centro Hospitalar do Baixo Vouga, E. P. E., são nomeados por resolução do Conselho de Ministros, sob proposta dos membros do Governo responsáveis pelas áreas das finanças e da saúde, para um mandato de três anos, renovável até ao máximo de três renovações consecutivas.
 
-Atendendo a que o diretor clínico Paulo Manuel da Graça Ferreira apresentou a renúncia ao cargo, torna-se necessário proceder à nomeação de um novo vogal executivo, para completar o mandato em curso do atual conselho de administração, que termina em 31 de dezembro de 2017.
+Atendendo a que o diretor clínico [nome] apresentou a renúncia ao cargo, torna-se necessário proceder à nomeação de um novo vogal executivo, para completar o mandato em curso do atual conselho de administração, que termina em 31 de dezembro de 2017.
 
-Importa referir que o processo tendente à presente nomeação foi iniciado pelo XX Governo Constitucional, entretanto demitido, o que, até à investidura do XXI Governo Constitucional, impossibilitou a conclusão do processo em causa. Assim, havendo vacatura do cargo em questão, a Resolução que ora se publica, do XXI Governo Constitucional, conclui o processo antes iniciado pelo XX Governo Constitucional, procedendo à nomeação de Anabela Tavares Valadão Barcelos (diretora clínica) para o cargo de vogal executiva do conselho de administração do Centro Hospitalar do Baixo Vouga, E. P. E.
+Importa referir que o processo tendente à presente nomeação foi iniciado pelo XX Governo Constitucional, entretanto demitido, o que, até à investidura do XXI Governo Constitucional, impossibilitou a conclusão do processo em causa. Assim, havendo vacatura do cargo em questão, a Resolução que ora se publica, do XXI Governo Constitucional, conclui o processo antes iniciado pelo XX Governo Constitucional, procedendo à nomeação de [nome] (diretora clínica) para o cargo de vogal executiva do conselho de administração do Centro Hospitalar do Baixo Vouga, E. P. E.
 
 A remuneração dos membros do conselho de administração desta entidade pública empresarial obedece ao disposto no n.º 5 da [Resolução do Conselho de Ministros n.º 18/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/18-2012-542993), de 21 de fevereiro, e à classificação atribuída pela [Resolução do Conselho de Ministros n.º 36/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/36-2012-553924), de 26 de março, alterada pelas Resoluções do Conselho de Ministros n.os [97/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/97-2012-191077), de 21 de novembro, [45/2013](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/45-2013-498125), de 19 de julho, e [48/2013](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/48-2013-498720), de 29 de julho.
 
@@ -154,11 +156,11 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 [Decreto-Lei n.º 183/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2015-70139963), de 31 de agosto, dos n.os 2 e 3 do artigo 13.º e da alínea c) do n.º 3 do artigo 20.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta dos Ministros das Finanças e da Saúde, Anabela Tavares Valadão Barcelos (diretora clínica) para o cargo de vogal executiva do conselho de administração do Centro Hospitalar do Baixo Vouga, E. P. E., cuja idoneidade, experiência e competências profissionais para o desempenho do cargo são evidenciados na respetiva sinopse curricular, que consta do anexo à presente resolução e da qual faz parte integrante.
+1 - Nomear, sob proposta dos Ministros das Finanças e da Saúde, [nome] (diretora clínica) para o cargo de vogal executiva do conselho de administração do Centro Hospitalar do Baixo Vouga, E. P. E., cuja idoneidade, experiência e competências profissionais para o desempenho do cargo são evidenciados na respetiva sinopse curricular, que consta do anexo à presente resolução e da qual faz parte integrante.
 
 2 - Estabelecer, de acordo com o disposto no n.º 1 do artigo 15.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, que a presente nomeação é feita pelo período restante do mandato em curso dos membros do mesmo conselho de administração.
 
-3 - Autorizar a nomeada Anabela Tavares Valadão Barcelos a exercer a atividade de docência em estabelecimentos de ensino superior público ou de interesse público.
+3 - Autorizar a nomeada [nome] a exercer a atividade de docência em estabelecimentos de ensino superior público ou de interesse público.
 
 4 - Determinar que a presente resolução produz efeitos à data da sua aprovação.
 
@@ -166,18 +168,6 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Nota curricular
 
-Anabela Tavares Valadão Barcelos, nascida a [data], na ilha Graciosa, nos Açores.
-
-Habilitações literárias: Licenciada em Medicina, pela Universidade de Coimbra.
-
-Habilitações profissionais: Interna do Internato Geral no Hospital Distrital da Figueira da Foz no período de 01/01/1996 a 31/12/1997.
-
-Interna do Internato Complementar de Reumatologia nos Hospitais da Universidade de Coimbra, de 1998 a 2003.
-
-Conclui com êxito a especialidade de Reumatologia nos Hospitais da Universidade de Coimbra a 11/07/2003.
-
-Assistente Graduada de Reumatologia, após concurso público, em abril de 2015, com o Grau de Consultora de Reumatologia.
-
-Experiência profissional: Diretora do Serviço de Reumatologia do Centro Hospitalar do Baixo Vouga, E.P.E., Diretora do Departamento Médico do Centro Hospitalar do Baixo Vouga, E.P.E. de abril de 2013 a janeiro de 2015; Vice-presidente da Sociedade Portuguesa de Reumatologia, de outubro de 2014 a outubro de 2016.
+[…]
 
 209279356

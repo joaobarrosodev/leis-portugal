@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,8 +91,8 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:545658:por
-  label: "Prorrogada a nomeação do actual encarregado da missão, licenciado Nuno Manuel Franco Peres Caiado, nomeado pelo\
-    \ presente diploma, pela RES.17/2006.12.01.2006.PCM, DR.IS-B [20] de 27.01.2006\0\0"
+  label: "Prorrogada a nomeação do actual encarregado da missão, licenciado [nome], nomeado pelo presente diploma, pela RES.17/2006.12.01.2006.PCM,\
+    \ DR.IS-B [20] de 27.01.2006\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao-conselho-ministros/17-2006-545658
   date: '2006-01-12'
 - type: amended_by
@@ -129,7 +131,7 @@ Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear como encarregado da missão criada pela [Resolução do Conselho de Ministros n.º 1/2001](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/1-2001-238800), de 6 de Janeiro, o licenciado Nuno Manuel Franco Peres Caiado, sendo equiparado a director de serviços para efeitos remuneratórios e de representação.
+1 - Nomear como encarregado da missão criada pela [Resolução do Conselho de Ministros n.º 1/2001](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/1-2001-238800), de 6 de Janeiro, o licenciado [nome], sendo equiparado a director de serviços para efeitos remuneratórios e de representação.
 
 2 - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
 

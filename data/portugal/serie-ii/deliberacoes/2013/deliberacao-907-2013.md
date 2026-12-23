@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Considerando o [Decreto-Lei n.º 147/2012](https://diariodarepublica.pt/dr/detal
 
 Considerando ainda a Portaria n.º 386/2012, de 19 de novembro, que aprovou o novo modelo de organização interna do INPI, IP bem como o [Despacho n.º 2961/2013](https://diariodarepublica.pt/dr/detalhe/despacho/2961-2013-1047159), de 25 de fevereiro, que definiu a sua estrutura nuclear e as suas competências;
 
-Considerado finalmente a necessidade de assegurar o normal funcionamento dos serviços em função da estrutura orgânica aprovada, o Conselho Diretivo deliberou, nos termos do disposto nos artigos 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), com a redação conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado, nomear, em regime de substituição, e até à conclusão do procedimento concursal para recrutamento e provimento do cargo, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, Chefe do Departamento de Sistemas Informáticos do Instituto Nacional da Propriedade Industrial, I. P., o licenciado Rui Pedro Martins Lourenço, que detém a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo.
+Considerado finalmente a necessidade de assegurar o normal funcionamento dos serviços em função da estrutura orgânica aprovada, o Conselho Diretivo deliberou, nos termos do disposto nos artigos 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), com a redação conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado, nomear, em regime de substituição, e até à conclusão do procedimento concursal para recrutamento e provimento do cargo, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, Chefe do Departamento de Sistemas Informáticos do Instituto Nacional da Propriedade Industrial, I. P., o licenciado [nome], que detém a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo.
 
 A presente deliberação produz efeitos a partir de 1 de fevereiro de 2013.
 
@@ -110,28 +112,6 @@ A presente deliberação produz efeitos a partir de 1 de fevereiro de 2013.
 
 Nota curricular
 
-Identificação:
-
-Nome: Rui Pedro Martins Lourenço.
-
-Data de nascimento: [data].
-
-Formação Académica:
-
-Licenciado em Informática pela Faculdade de Ciências da Universidade de Lisboa, em 1997.
-
-Técnico de Integração em Sistemas Informáticos
-
-FORGEP-Formação em Gestão Pública, pelo INA em 2007.
-
-Percurso Profissional Relevante:
-
-Exercício de funções como Chefe do Gabinete de Sistemas Informáticos no Instituto Nacional da Propriedade Industrial, I. P., desde 2005, onde é responsável pela gestão da infraestrutura informática do INPI, definição da estratégia em matéria de tecnologias de informação, acompanhamento e implementação de projetos e elaboração de pareceres sobre soluções técnicas.
-
-Participou e acompanhou projetos de cooperação com entidades nacionais e internacionais no âmbito das tecnologias de informação aplicadas à propriedade industrial.
-
-Interveio em diversas ações, seminários e cursos relacionados com projetos informáticos implementados no INPI, relacionados com a propriedade industrial.
-
-Exerceu ainda funções no grupo Novabase entre 1997 e 2005, como programador, analista programador, analista funcional e analista sénior.
+[…]
 
 206882469

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,9 +101,9 @@ validation:
 
 Deliberação n.º 69/2002. - Na sequência da homologação pelo Secretário de Estado da Solidariedade e Segurança Social das listas de funcionários que transitam para as delegações do IGFSS, o conselho directivo, com vista à gradual implementação do normal funcionamento destas, delibera proceder às seguintes nomeações, em comissão de serviço, nos termos e ao abrigo do [Decreto-Lei n.º 404/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-1991-289071), de 16 de Outubro, com efeitos a 1 de Dezembro:
 
-1) Na Delegação de Aveiro, Departamento Distrital de Contribuintes, Ilícitos Criminais e Contribuintes - director, licenciado José Diegues de Carvalho, que acumula com o cargo de coordenador da Secção de Processo, com efeitos reportados a 27 de Setembro;
+1) Na Delegação de Aveiro, Departamento Distrital de Contribuintes, Ilícitos Criminais e Contribuintes - director, licenciado [nome], que acumula com o cargo de coordenador da Secção de Processo, com efeitos reportados a 27 de Setembro;
 
-2) Na Delegação de Bragança, Núcleo Jurídico-Contencioso, Contra-Ordenações e Ilícitos Criminais - coordenador, licenciado Francisco Joaquim Jerónimo, que acumula com o cargo de coordenador da Secção de Processo, com efeitos a 1 de Dezembro.
+2) Na Delegação de Bragança, Núcleo Jurídico-Contencioso, Contra-Ordenações e Ilícitos Criminais - coordenador, licenciado [nome], que acumula com o cargo de coordenador da Secção de Processo, com efeitos a 1 de Dezembro.
 
 Os responsáveis pelas demais estruturas orgânicas serão oportunamente nomeados.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,6 +140,6 @@ Deliberação n.º 1157/2001. - Renovação para o exercício de radiodifusão s
 
 4 - Nestes termos, analisado o processo relativo ao pedido de renovação do alvará em causa e encontrando-se satisfeitas as normas legais atinentes, a Alta Autoridade para a Comunicação Social, de acordo com a alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, delibera renovar o alvará para o exercício de radiodifusão sonora com a denominação de Rádio Clube de Alvaiázere, de que é titular Rádio Clube de Alvaiázere, Lda.
 
-Esta deliberação foi aprovada por unanimidade com votos a favor de Armando Torres Paulo (presidente), José Garibaldi (vice-presidente), Sebastião Lima Rego, Amândio de Oliveira, Joel Frederico da Silveira, Maria de Lurdes Monteiro e Carlos Veiga Pereira.
+Esta deliberação foi aprovada por unanimidade com votos a favor de [nome] (presidente), [nome] (vice-presidente), [nome], [nome], [nome], [nome].
 
 18 de Julho de 2001. - O Vice-Presidente, José Garibaldi.

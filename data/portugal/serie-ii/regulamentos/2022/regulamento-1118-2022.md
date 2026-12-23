@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -511,7 +513,7 @@ Nota. - Ao valor apurado é aplicado o critério de arredondamento à décima.
 
 ###### Artigo 21.º — Aluguer de Espaços
 
-1 - As taxas referentes ao aluguer de espaços (Salão Nobre, Galeria Arménio Losa e Sala de formação) constam do anexo VIII e têm como base de cálculo o tempo médio do processo administrativo (atendimento, validação, preparação e acompanhamento) e o custo dos materiais serviços despendidos na sua prestação.
+1 - As taxas referentes ao aluguer de espaços (Salão Nobre, Galeria [nome] de formação) constam do anexo VIII e têm como base de cálculo o tempo médio do processo administrativo (atendimento, validação, preparação e acompanhamento) e o custo dos materiais serviços despendidos na sua prestação.
 
 1.1 - A fórmula de cálculo é a seguinte:
 

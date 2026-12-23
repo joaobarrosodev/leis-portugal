@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1013/2011
 
 No Diário da República, 2.ª série, n.º 90, de 10 de Maio de 2011, a p. 20215, foi publicado com inexactidão o aviso n.º 10464/2011.
 
-Assim, onde se lê «Bruno Alexandre Mestre Rosa» deve ler-se «Bruno Alexandre Rosa Mestre».
+Assim, onde se lê «[nome]» deve ler-se «[nome]».
 
 27 de Maio de 2011. - Por delegação do Presidente da Câmara, a Vereadora, Maria Teresa Francisco Menalha.
 

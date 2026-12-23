@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 742/2022
 
-Por ter sido com inexatidão o [Aviso n.º 13404/2022](https://diariodarepublica.pt/dr/detalhe/aviso/13404-2022-185762230), no Diário da República, 2.ª série, n.º 130, de 7 de julho de 2022, procede-se à sua retificação, e assim, onde se lê «tomou posse como Diretora do Agrupamento de Escolas Sá de Miranda, no dia 15 de junho de 2022, em sessão pública, a docente Margarida Antonieta da Costa e Silva» deve ler-se «tomou posse como diretora do Agrupamento de Escolas Sá de Miranda, no dia 15 de junho de 2022, em sessão pública, a docente Margarida Antonieta da Rocha e Silva».
+Por ter sido com inexatidão o [Aviso n.º 13404/2022](https://diariodarepublica.pt/dr/detalhe/aviso/13404-2022-185762230), no Diário da República, 2.ª série, n.º 130, de 7 de julho de 2022, procede-se à sua retificação, e assim, onde se lê «tomou posse como Diretora do Agrupamento de Escolas Sá de Miranda, no dia 15 de junho de 2022, em sessão pública, a docente [nome]» deve ler-se «tomou posse como diretora do Agrupamento de Escolas Sá de Miranda, no dia 15 de junho de 2022, em sessão pública, a docente [nome]».
 
 8 de julho de 2022. - O Presidente do Conselho Geral, Fausto Alves Farinha.
 

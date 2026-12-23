@@ -4,8 +4,8 @@ id: pt:dre:2285627:por
 title: Deliberação n.º 2304/2011
 short_title: null
 summary: Procedimento concursal comum para preenchimento de um posto de trabalho de técnico superior, da carreira técnica
-  superior, autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com Miguel Carvalho
-  Costa, na categoria de técnico superior, da carreira técnica superior área de economia
+  superior, autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome], na categoria
+  de técnico superior, da carreira técnica superior área de economia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Por deliberação do Conselho Directivo da ARSC, I. P., de 02 de Dezembro de 2011:
 
-Na sequência do procedimento concursal comum para preenchimento de 1 posto de trabalho de técnico superior, da carreira técnica superior, autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com Miguel Carvalho Costa, na categoria de técnico superior, da carreira técnica superior área de economia, do mapa de pessoal da ARSC, I. P., posicionado na 2.ª posição remuneratória, nível 15, a que corresponde a remuneração de 1 201,48(euro), com efeitos a 2 de Dezembro de 2011.
+Na sequência do procedimento concursal comum para preenchimento de 1 posto de trabalho de técnico superior, da carreira técnica superior, autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome], na categoria de técnico superior, da carreira técnica superior área de economia, do mapa de pessoal da ARSC, I. P., posicionado na 2.ª posição remuneratória, nível 15, a que corresponde a remuneração de 1 201,48(euro), com efeitos a 2 de Dezembro de 2011.
 
 13 de Dezembro de 2011. - O Presidente do Conselho Directivo, Dr. João Pedro Pimentel.
 

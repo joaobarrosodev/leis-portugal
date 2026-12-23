@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Para conhecimento dos interessados e devidos efeitos se publica a lista de class
 
 Candidatos aprovados:
 
-1.º Ana Maria Maia de Morais e Silva Brás - 17,39 valores.
+1.º [nome] - 17,39 valores.
 
-2.º Eduardo Manuel Torres Dias Ferreira - 15,45 valores.
+2.º [nome] - 15,45 valores.
 
-3.º Alda Susana Freire Dias Ribeiro da Costa Landolt de Sousa - 12,46 valores.
+3.º [nome] - 12,46 valores.
 
 A contar da data da publicação do presente aviso, é concedido aos candidatos o prazo de 10 dias úteis para eventuais recursos, a interpor nos termos do n.º 35 da [Portaria n.º 43/98](https://diariodarepublica.pt/dr/detalhe/portaria/43-1998-222785), de 26 de Janeiro, para o secretário-geral do Ministério da Saúde, que deverão ser entregues no Serviço de Pessoal deste Centro Hospitalar, sito na Rua de Conceição Fernandes, 4434-502 Vila Nova de Gaia, ou enviados pelo correio em carta registada e com aviso de recepção.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1945/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 181, de 16 de Setembro de 2010, a p. 47331, no despacho(extracto) n.º 14468/2010 rectifica-se que onde se lê «Maria do Céu Fernandes Semedo da Silva Geraldes e Maria do Rosário da Costa Rodrigues, estagiárias da carreira dos técnicos superiores de saúde, ramo de genética,» deve ler-se «Maria do Céu Fernandes Semedo da Silva Geraldes e Maria do Rosário da Costa Rodrigues, estagiária da carreira dos técnicos superiores de saúde, ramo de genética e enfermeira graduada, respectivamente».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 181, de 16 de Setembro de 2010, a p. [número], no despacho(extracto) n.º 14468/2010 rectifica-se que onde se lê «[nome], estagiárias da carreira dos técnicos superiores de saúde, ramo de genética,» deve ler-se «[nome], estagiária da carreira dos técnicos superiores de saúde, ramo de genética e enfermeira graduada, respectivamente».
 
 16 de Setembro de 2010. - O Presidente, José Pereira Miguel.
 

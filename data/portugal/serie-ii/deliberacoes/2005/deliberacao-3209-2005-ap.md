@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3209/2005 - AP. - Por deliberação do conselho de administração de 1 de Agosto de 2005:
 
-Xavier Taboada da Costa, técnico de 2.ª classe de farmácia, da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal do Hospital Distrital de Chaves - nomeado, mediante concurso, por urgente conveniência de serviço, a partir de 12 de Julho de 2005, no lugar de técnico de 1.ª classe da mesma carreira e quadro de pessoal, ficando exonerado da categoria anterior a partir da data da aceitação do novo lugar. (Isenta de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
+[nome], técnico de 2.ª classe de farmácia, da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal do Hospital Distrital de Chaves - nomeado, mediante concurso, por urgente conveniência de serviço, a partir de 12 de Julho de 2005, no lugar de técnico de 1.ª classe da mesma carreira e quadro de pessoal, ficando exonerado da categoria anterior a partir da data da aceitação do novo lugar. (Isenta de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
 
 22 de Agosto de 2005. - O Presidente do Conselho de Administração, Amílcar Salomão Pires Salgado.

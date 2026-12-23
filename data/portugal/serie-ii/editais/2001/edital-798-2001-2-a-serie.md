@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,19 +166,19 @@ b) Entrevista profissional de selecção.
 
 12 - O júri terá a seguinte composição:
 
-Presidente - Antónia Maria Nicolau Espadinha, professora-adjunta da Escola Superior de Enfermagem de Francisco Gentil.
+Presidente - [nome], professora-adjunta da Escola Superior de Enfermagem de Francisco Gentil.
 
 Vogais efectivos:
 
-1.º Maria Isabel Félix dos Santos, professora-adjunta da Escola Superior de Enfermagem de Francisco Gentil.
+1.º [nome], professora-adjunta da Escola Superior de Enfermagem de Francisco Gentil.
 
-2.º Maria Augusta Grou Moita Cardoso, professora-adjunta da Escola Superior de Enfermagem de Francisco Gentil.
+2.º [nome], professora-adjunta da Escola Superior de Enfermagem de Francisco Gentil.
 
 Vogais suplentes:
 
-1.º Maria Teresa Pato Pita Negrão Cardoso de Meneses professora-adjunta da Escola Superior de Enfermagem de Francisco Gentil.
+1.º [nome] professora-adjunta da Escola Superior de Enfermagem de Francisco Gentil.
 
-2.º Ana Maria Silva Henriques Diogo, professora-adjunta da Escola Superior de Enfermagem de Francisco Gentil.
+2.º [nome], professora-adjunta da Escola Superior de Enfermagem de Francisco Gentil.
 
 O 1.º vogal efectivo substitui o presidente nas suas faltas e impedimentos.
 

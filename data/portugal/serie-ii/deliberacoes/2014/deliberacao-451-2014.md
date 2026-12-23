@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Considerando o disposto nos artigos 35.º a 40.º do Código do Procedimento Adm
 
 Considerando que nos termos do artigo 11.º dos Estatutos da Resíduos do Nordeste, EIM, S. A., o Conselho de Administração poderá delegar as suas competências em qualquer dos seus membros, ou no Diretor-Geral, definindo em ata os limites e as condições do seu exercício;
 
-O Conselho de Administração da Resíduos do Nordeste, EIM, S. A., reunido em 30 de dezembro de 2013, deliberou, por unanimidade, delegar no Diretor-Geral Lic. Paulo José Gomes Monteiro Praça, sem prejuízo do poder de avocação, as seguintes competências:
+O Conselho de Administração da Resíduos do Nordeste, EIM, S. A., reunido em 30 de dezembro de 2013, deliberou, por unanimidade, delegar no Diretor-Geral Lic. [nome], sem prejuízo do poder de avocação, as seguintes competências:
 
 1 - Praticar atos de mero expediente;
 
@@ -158,6 +160,6 @@ O Conselho de Administração da Resíduos do Nordeste, EIM, S. A., reunido em 3
 
 A presente deliberação é de aplicação imediata e, nos termos do artigo 137.º do Código do Procedimento Administrativo ficam ratificados todos os atos entretanto praticados no âmbito das matérias abrangidas pela presente deliberação.
 
-30 de dezembro de 2013. - O Presidente do Conselho de Administração, António José Pires Almor Branco. - Os Vogais: Hernâni Dinis Venâncio Dias - Francisco José Mateus Albuquerque Guimarães.
+30 de dezembro de 2013. - O Presidente do Conselho de Administração, António José Pires Almor Branco. - Os Vogais: [nome] - [nome].
 
 307619422

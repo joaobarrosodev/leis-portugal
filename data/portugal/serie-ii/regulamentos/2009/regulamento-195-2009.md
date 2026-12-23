@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,7 +170,7 @@ e) O anúncio da abertura de candidatura será ainda remetido a toda a comunidad
 
 3 - O anúncio público da abertura da candidatura deve ser publicitado com 60 dias úteis de antecedência em relação à data de apresentação de candidatura e comunicado, de imediato, pelo Presidente do Conselho Geral, ao Gabinete do Ministro da Tutela com funções na área das relações internacionais, para efeitos da sua divulgação internacional se assim o entender e nos termos que haja por adequados.
 
-4 - Compete ao Presidente do Conselho Geral promover a publicação e divulgação do anúncio, devendo o Presidente do Instituto em funções e os Presidentes dos Conselhos Directivos e Directora das Escolas assegurar o cumprimento do disposto, respectivamente nas alíneas c) e d) do número 2.
+4 - Compete ao Presidente do Conselho Geral promover a publicação e divulgação do anúncio, devendo o Presidente do Instituto em funções e os Presidentes dos Conselhos [nome] assegurar o cumprimento do disposto, respectivamente nas alíneas c) e d) do número 2.
 
 5 - Compete ainda ao Presidente do Conselho Geral promover a elaboração de um comunicado de imprensa a anunciar a abertura de candidaturas.
 

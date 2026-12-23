@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Manda o Governo, pelo Secretário de Estado e das Finanças, o seguinte:
 
 Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, à Freguesia de Mazouco do antigo Posto Fiscal de Mazouco, freguesia de Mazouco, concelho de Freixo de Espada à Cinta, distrito de Bragança;
 
-O imóvel encontra-se inscrito na matriz predial da freguesia de Mazouco sob o artigo 398, descrito na Conservatória do Registo Predial de Freixo de Espada à Cinta sob o n.º 00310/011226 e registado, a favor do Estado, pela inscrição G-2;
+O imóvel encontra-se inscrito na matriz predial da freguesia de Mazouco sob o artigo [número], descrito na Conservatória do Registo Predial de Freixo de Espada à Cinta sob o n.º [número] e registado, a favor do Estado, pela inscrição G-2;
 
 Reconhecer a utilidade pública da cessão em virtude de o imóvel se destinar à instalação de um centro de dia, servindo ainda de apoio a idosos e à Paróquia de Santo Isidoro;
 

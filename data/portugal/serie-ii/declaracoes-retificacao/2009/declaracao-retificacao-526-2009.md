@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter saído com inexactidão, no Diário da República, 2.ª Série, n.º 13,
 
 Onde se lê:
 
-"...nomeio, precedendo concurso (...) a Licenciada Maria Helena Esteves dos Santos Costa (...)"
+"...nomeio, precedendo concurso (...) a Licenciada [nome] (...)"
 
 deve ler-se:
 
-"...foi autorizada a celebração de contrato de trabalho em funções públicas, precedendo concurso (...) com a Licenciada Maria Helena Esteves dos Santos Costa (...)"
+"...foi autorizada a celebração de contrato de trabalho em funções públicas, precedendo concurso (...) com a Licenciada [nome] (...)"
 
 O referido contrato produz efeitos a partir de 23 de Janeiro de 2009
 

@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:66538921:por
 title: Portaria n.º 117/2015
 short_title: null
-summary: Fixa a zona especial de proteção, com restrições, do Antigo Liceu D. Filipa de Lencastre, atual Escola Secundária
-  D. Filipa de Lencastre, na Avenida Magalhães Lima, na Rua Caetano Alberto, na Rua Brás Pacheco e na Rua Fernando Pedroso,
-  Lisboa, freguesia do Areeiro, concelho e distrito de Lisboa
+summary: Fixa a zona especial de proteção, com restrições, do Antigo [nome], atual Escola Secundária D. Filipa de Lencastre,
+  na Avenida Magalhães Lima, na Rua Caetano Alberto, na Rua Brás Pacheco e na Rua Fernando Pedroso, Lisboa, freguesia do Areeiro,
+  concelho e distrito de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,13 +110,13 @@ validation:
 
 # Portaria n.º 117/2015
 
-O Antigo Liceu D. Filipa de Lencastre, atual Escola Secundária D. Filipa de Lencastre, em Lisboa, encontra-se classificado como monumento de interesse público (MIP), conforme [Portaria n.º 740-G/2012](https://diariodarepublica.pt/dr/detalhe/portaria/740-g-2012-2213935), publicada no DR, 2.ª série, n.º 248 (suplemento), de 24 de dezembro.
+O Antigo [nome], atual Escola Secundária D. Filipa de Lencastre, em Lisboa, encontra-se classificado como monumento de interesse público (MIP), conforme [Portaria n.º 740-G/2012](https://diariodarepublica.pt/dr/detalhe/portaria/740-g-2012-2213935), publicada no DR, 2.ª série, n.º 248 (suplemento), de 24 de dezembro.
 
-O imóvel, com projeto de Jorge Segurado, faz parte de um conjunto urbano que agrega igualmente o Bairro do Arco do Cego e a Igreja de São João de Deus, conseguido através da articulação de desenhos e escalas, num esquema de organização urbana que reafirma a indiscutível identidade do local sem anular o contraste entre a lógica racionalista do equipamento escolar e o ecletismo dos edifícios envolventes.
+O imóvel, com projeto de [nome], faz parte de um conjunto urbano que agrega igualmente o Bairro do Arco do Cego e a Igreja de São João de Deus, conseguido através da articulação de desenhos e escalas, num esquema de organização urbana que reafirma a indiscutível identidade do local sem anular o contraste entre a lógica racionalista do equipamento escolar e o ecletismo dos edifícios envolventes.
 
 A zona especial de proteção (ZEP) tem em consideração a implantação do imóvel classificado, a relação particular que detém com a envolvente urbanística, e a génese e identidade histórica e cultural desta.
 
-A sua fixação visa salvaguardar o imóvel no respetivo enquadramento, assegurando as perspetivas de contemplação e contribuindo para a afirmação das características fundamentais do conjunto formado pelo Antigo Liceu D. Filipa de Lencastre, atual Escola Secundária D. Filipa de Lencastre, e pelo seu contexto arquitetónico e urbanístico.
+A sua fixação visa salvaguardar o imóvel no respetivo enquadramento, assegurando as perspetivas de contemplação e contribuindo para a afirmação das características fundamentais do conjunto formado pelo Antigo [nome], atual Escola Secundária D. Filipa de Lencastre, e pelo seu contexto arquitetónico e urbanístico.
 
 Tendo em vista a necessidade de proteger a envolvente do monumento classificado, são fixadas restrições.
 
@@ -128,7 +130,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 43.º d
 
 ###### Artigo único — Zona especial de proteção
 
-1 - É fixada a zona especial de proteção (ZEP) do Antigo Liceu D. Filipa de Lencastre, atual Escola Secundária D. Filipa de Lencastre, na Avenida Magalhães Lima, na Rua Caetano Alberto, na Rua Brás Pacheco e na Rua Fernando Pedroso, Lisboa, freguesia do Areeiro, concelho e distrito de Lisboa, classificado como monumento de interesse público (MIP) pela [Portaria n.º 740-G/2012](https://diariodarepublica.pt/dr/detalhe/portaria/740-g-2012-2213935), publicada no DR, 2.ª série, n.º 248 (suplemento), de 24 de dezembro, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+1 - É fixada a zona especial de proteção (ZEP) do Antigo [nome], atual Escola Secundária D. Filipa de Lencastre, na Avenida Magalhães Lima, na Rua Caetano Alberto, na Rua Brás Pacheco e na Rua Fernando Pedroso, Lisboa, freguesia do Areeiro, concelho e distrito de Lisboa, classificado como monumento de interesse público (MIP) pela [Portaria n.º 740-G/2012](https://diariodarepublica.pt/dr/detalhe/portaria/740-g-2012-2213935), publicada no DR, 2.ª série, n.º 248 (suplemento), de 24 de dezembro, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 2 - Nos termos das alíneas c) i), c) iv), d) e e) do n.º 1 do artigo 43.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, são fixadas as seguintes restrições:
 

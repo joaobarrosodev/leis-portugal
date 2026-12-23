@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração do Hospital de Faro, EPE, de 13.01.2012:
 
-João José Guegues Silva Dias, Assistente Graduado de Ginecologia/Obstetrícia do mapa de pessoal do Hospital de Faro, EPE, nomeado em comissão de serviço, como Diretor do Internato Médico, com efeitos a 18.02.2012.
+[nome], Assistente Graduado de Ginecologia/Obstetrícia do mapa de pessoal do Hospital de Faro, EPE, nomeado em comissão de serviço, como Diretor do Internato Médico, com efeitos a 18.02.2012.
 
 (Não carece de fiscalização prévia do Tribunal de Contas)
 

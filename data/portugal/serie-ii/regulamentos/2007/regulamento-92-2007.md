@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,13 +103,13 @@ validation:
 
 Nota prévia
 
-Nos termos do artigo 6.º do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março, o conselho científico da Escola Superior de Educação João de Deus reunido no dia 10 de Novembro de 2006 aprovou o presente Regulamento da Avaliação da Capacidade para a Frequência dos Cursos Conferentes do Grau de Licenciatura de Gerontologia Social a Maiores de 23 Anos:
+Nos termos do artigo 6.º do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março, o conselho científico da Escola Superior de Educação [nome] reunido no dia 10 de Novembro de 2006 aprovou o presente Regulamento da Avaliação da Capacidade para a Frequência dos Cursos Conferentes do Grau de Licenciatura de Gerontologia Social a Maiores de 23 Anos:
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Âmbito de aplicação
 
-O presente Regulamento aplica-se a todos os candidatos à frequência do ensino superior na Escola Superior de Educação João de Deus maiores de 23 anos que completem essa idade até ao dia 31 de Dezembro do ano que antecede a realização das provas nos termos do estabelecido na Lei de Bases do Sistema Educativo.
+O presente Regulamento aplica-se a todos os candidatos à frequência do ensino superior na Escola Superior de Educação [nome] maiores de 23 anos que completem essa idade até ao dia 31 de Dezembro do ano que antecede a realização das provas nos termos do estabelecido na Lei de Bases do Sistema Educativo.
 
 ###### Artigo 2.º — Objectivos
 
@@ -115,13 +117,13 @@ O presente Regulamento tem como objectivo estabelecer o objecto e estrutura das 
 
 ###### Artigo 3.º — Âmbito
 
-O presente Regulamento só se aplica às provas realizadas pelos candidatos a frequentar os cursos ministrados pela Escola Superior de Educação João de Deus.
+O presente Regulamento só se aplica às provas realizadas pelos candidatos a frequentar os cursos ministrados pela Escola Superior de Educação [nome].
 
 ### CAPÍTULO II — Objecto, organização, realização e estrutura das provas
 
 ###### Artigo 4.º — Objecto das provas
 
-As provas visam avaliar a capacidade para a frequência dos cursos de licenciatura ministrados na Escola Superior de Educação João de Deus.
+As provas visam avaliar a capacidade para a frequência dos cursos de licenciatura ministrados na Escola Superior de Educação [nome].
 
 ###### Artigo 5.º — Forma
 
@@ -159,7 +161,7 @@ Prova - a avaliação dos conhecimentos e competências consideradas indispensá
 
 ###### Artigo 9.º — Júri
 
-A organização e realização da prova é da competência de júris nomeados pelo conselho científico da Escola Superior de Educação João de Deus, compostos por dois elementos - um presidente e um vogal - que integrem o respectivo conselho ou outros docentes da Escola na área da especialidade da respectiva prova.
+A organização e realização da prova é da competência de júris nomeados pelo conselho científico da Escola Superior de Educação [nome], compostos por dois elementos - um presidente e um vogal - que integrem o respectivo conselho ou outros docentes da Escola na área da especialidade da respectiva prova.
 
 ###### Artigo 10.º — Realização das provas
 
@@ -171,7 +173,7 @@ Aos candidatos aprovados é atribuída pelo júri uma classificação final expr
 
 ###### Artigo 12.º — Efeitos e validade
 
-1 - A aprovação nas provas para o acesso ao ensino superior produz efeitos para a candidatura ao ingresso nos cursos ministrados na Escola Superior de Educação João de Deus.
+1 - A aprovação nas provas para o acesso ao ensino superior produz efeitos para a candidatura ao ingresso nos cursos ministrados na Escola Superior de Educação [nome].
 
 2 - À prova efectuada não lhe será concedida qualquer equivalência a habilitações escolares.
 
@@ -189,7 +191,7 @@ Podem inscrever-se para a realização das provas os candidatos que completem 23
 
 ###### Artigo 15.º — Inscrição
 
-A inscrição para a realização da prova é apresentada na Escola Superior de Educação João de Deus mediante o pagamento de uma taxa.
+A inscrição para a realização da prova é apresentada na Escola Superior de Educação [nome] mediante o pagamento de uma taxa.
 
 ###### Artigo 16.º — Documentos
 
@@ -203,7 +205,7 @@ A divulgação das classificações finais será feita 15 dias após a realizaç
 
 ###### Artigo 18.º — Dever de informação
 
-O presente Regulamento será publicado na 2.ª Série do Diário da República, será divulgado ainda num jornal e constará do site da Escola Superior de Educação João de Deus.
+O presente Regulamento será publicado na 2.ª Série do Diário da República, será divulgado ainda num jornal e constará do site da Escola Superior de Educação [nome].
 
 ###### Artigo 19.º — Aplicação supletiva
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1609/2000 - AP. - Por deliberação do conselho de administração de 23 de Maio de 2000:
 
-Nuno Miguel Costa Fernandes - nomeado, provisoriamente, precedendo concurso externo de ingresso, técnico de 2.ª classe de radiologia da carreira técnica de diagnóstico e terapêutica do quadro de pessoal do Hospital Distrital de Lagos. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, provisoriamente, precedendo concurso externo de ingresso, técnico de 2.ª classe de radiologia da carreira técnica de diagnóstico e terapêutica do quadro de pessoal do Hospital Distrital de Lagos. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 30 de Agosto de 2000. - O Administrador-Delegado, Vítor Carvalho Mota.

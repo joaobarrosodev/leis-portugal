@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -742,7 +744,7 @@ C - Delegar no Presidente da Câmara Municipal as competências e poderes no âm
 
 41 - Exercer os deveres de informação e fornecer os elementos estatísticos, nos termos dos artigos 120.º e 126.º
 
-Fica excluída da delegação a competência para decidir sobre pedidos de informação prévia, projetos de arquitetura e a decisão final de pedidos de licenciamento de obras que impliquem a demolição, ampliação ou alteração de fachadas de edifícios ou conjuntos classificados e de edifícios distinguidos com o Prémio Municipal de Arquitetura Januário Godinho.
+Fica excluída da delegação a competência para decidir sobre pedidos de informação prévia, projetos de arquitetura e a decisão final de pedidos de licenciamento de obras que impliquem a demolição, ampliação ou alteração de fachadas de edifícios ou conjuntos classificados e de edifícios distinguidos com o Prémio Municipal de Arquitetura [nome].
 
 D - Delegar no Presidente da Câmara Municipal, nos termos estabelecidos por lei, com possibilidade de subdelegação, as competências e poderes para conceder licenças ou autorizações, prestar informações, emitir pareceres e praticar atos administrativos, nos casos e termos estabelecidos por lei, tendo presente as estatuições em outros diplomas legais, nomeadamente as previstas nas disposições legais que a seguir se indicam:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,20 +88,20 @@ validation:
 
 # Edital n.º 616/2000 (2.ª série)
 
-Edital n.º 616/2000 (2.ª série). - Por despacho de 25 de Julho de 2000 do reitor da Universidade da Madeira, foi constituído, nos termos do artigo 26.º do [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809), de 13 de Outubro, pela forma seguinte, o júri das provas de doutoramento cujo tema é "Geologia e Recursos Hídricos Subterrâneos da Ilha da Madeira" requeridas pela mestre Susana Luísa Rodrigues Nascimento Prada:
+Edital n.º 616/2000 (2.ª série). - Por despacho de 25 de Julho de 2000 do reitor da Universidade da Madeira, foi constituído, nos termos do artigo 26.º do [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809), de 13 de Outubro, pela forma seguinte, o júri das provas de doutoramento cujo tema é "Geologia e Recursos Hídricos Subterrâneos da Ilha da Madeira" requeridas pela mestre [nome]:
 
 Presidente - professor associado com agregação Ruben Antunes Capela, reitor da Universidade da Madeira.
 
 Vogais:
 
-Professor Doutor António Morais Romão Serralheiro, professor catedrático jubilado da Faculdade de Ciências da Universidade de Lisboa.
+Professor Doutor [nome], professor catedrático jubilado da Faculdade de Ciências da Universidade de Lisboa.
 
-Professor Doutor Manuel Oliveira da Silva, professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
+Professor Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
 
-Professor Doutor Vítor Hugo Forjaz, professor associado da Universidade dos Açores.
+Professor Doutor [nome], professor associado da Universidade dos Açores.
 
-Professor Doutor José Virgílio Cruz, professor auxiliar da Universidade dos Açores.
+Professor Doutor [nome], professor auxiliar da Universidade dos Açores.
 
-Professora Doutora Maria Manuela Câmara de Gouveia, professora auxiliar da Universidade da Madeira.
+Professora [nome], professora auxiliar da Universidade da Madeira.
 
 26 de Julho de 2000. - A Administradora, Maria da Graça Moniz.

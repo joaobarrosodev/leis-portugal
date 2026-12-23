@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -232,7 +234,7 @@ IP Version 6 Addressing Architecture, RFC 1884 (online);
 
 Microsoft knowledge Base (online);
 
-The Switch Book: The Complete Guide to LAN Switching Technology, ISBN 0471345865;
+The Switch Book: The Complete Guide to [nome], ISBN 0471345865;
 
 All-in-One CIISP Certification Guide, ISBN 0-07-219353-0;
 
@@ -240,7 +242,7 @@ TPC-IP Network Administration, ISB 0596002971;
 
 The Essencial Guide to Telecommunications, ISBN 0130649074;
 
-Configuring ISA Server 2000, ISBN 1-928994-29-6;
+[nome] 2000, ISBN 1-928994-29-6;
 
 Windows 2000 DNS Server, ISBN 0-07-212432-6;
 
@@ -248,7 +250,7 @@ Analog and Digital Control System Design: Transfer-function, State-space and Alg
 
 Computer Interfacing: A practical Approach to Data Acquisition and Control, ISBN 0-13-288374-0;
 
-SQL Structure Query Language, ISBN 9727221882;
+SQL [nome], ISBN 9727221882;
 
 PHP Manual (online).
 
@@ -298,19 +300,19 @@ Os resultados da frequência de cursos de formação directamente relacionados c
 
 23 - Composição do júri:
 
-Presidente - Engenheiro Pedro Rodrigues, presidente do conselho directivo da Escola Superior Agrária de Viseu.
+Presidente - Engenheiro [nome], presidente do conselho directivo da Escola Superior Agrária de Viseu.
 
 Vogais efectivos:
 
-Engenheiro Hugo Miguel Gonçalves Rego, especialista de informática do grau 1, nível 2.
+Engenheiro [nome], especialista de informática do grau 1, nível 2.
 
-Engenheiro Tiago Henrique Rodrigues dos Santos Leite Moreira, especialista de informática do grau 1, nível 2.
+Engenheiro [nome], especialista de informática do grau 1, nível 2.
 
 Vogais suplentes:
 
-Prof.ª Doutora Helena Maria Vala Correia, vice-presidente do conselho directivo da Escola Superior Agrária de Viseu.
+Prof.ª [nome], vice-presidente do conselho directivo da Escola Superior Agrária de Viseu.
 
-Engenheira Paula Maria dos Reis Correia, vice-presidente do conselho directivo da Escola Superior Agrária de Viseu.
+Engenheira [nome], vice-presidente do conselho directivo da Escola Superior Agrária de Viseu.
 
 O 1.º vogal efectivo substituirá o presidente do júri nas suas faltas e impedimentos.
 

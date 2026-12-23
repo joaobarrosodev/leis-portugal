@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2652538:por
 title: Deliberação n.º 298/2010
 short_title: null
-summary: Acumulação de funções privadas da enfermeira-chefe Maria Paula Madeira Morgado da Silva Gonçalves Franco
+summary: Acumulação de funções privadas da enfermeira-chefe [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 298/2010
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 23 de Dezembro de 2009, Maria Paula Madeira Morgado da Silva Gonçalves Franco, Enfermeira Chefe, foi autorizada a exercer funções no Instituto Piaget de Silves, em regime de acumulação de funções privadas, ao abrigo dos artigos 28.º e 29.º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro. (Isento de fiscalização prévia do Tribunal de Contas)
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 23 de Dezembro de 2009, [nome], Enfermeira Chefe, foi autorizada a exercer funções no Instituto Piaget de Silves, em regime de acumulação de funções privadas, ao abrigo dos artigos 28.º e 29.º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro. (Isento de fiscalização prévia do Tribunal de Contas)
 
 3 de Fevereiro de 2010. - A Vogal do Conselho de Administração, Dr.ª Maria da Conceição Chagas Saúde.
 

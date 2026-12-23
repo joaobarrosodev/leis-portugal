@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1124025243:por
 title: Regulamento n.º 588/2026
 short_title: null
-summary: Regulamento do Cemitério de Fernão Ferro.
+summary: Regulamento do Cemitério de [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ validation:
 
 # Regulamento n.º 588/2026
 
-Regulamento do Cemitério de Fernão Ferro
+Regulamento do Cemitério de [nome]
 
 Nota Justificativa
 
@@ -137,11 +139,11 @@ Embora se trate de uma jovem freguesia, tem tido um crescimento muito acentuado 
 
 A sua atratividade depende, evidentemente, da sua autonomia e da disponibilização pública de todo o tipo de equipamentos necessários à sua população, entre eles, também, um complexo cemiterial.
 
-É conhecido o impacto dos cemitérios no meio ambiente, sendo normalmente fatores de poluição dos solos e lençóis freáticos. Conscientes desta realidade e procurando invertê-la, o poder autárquico municipal e da freguesia pretendem contribuir com o Cemitério Municipal de Fernão Ferro para a criação de um local de inumação assente não no enterramento mas na colocação dos restos humanos em modelos de consumpção aeróbia, segundo as mais modernas técnicas de construção e princípios de enquadramento paisagístico. Este complexo cemiterial constitui um recurso mais ecológico e sustentável, sendo, pois, favorável por todas as razões expostas em termos de ponderação de custos e benefícios.
+É conhecido o impacto dos cemitérios no meio ambiente, sendo normalmente fatores de poluição dos solos e lençóis freáticos. Conscientes desta realidade e procurando invertê-la, o poder autárquico municipal e da freguesia pretendem contribuir com o Cemitério Municipal de [nome] para a criação de um local de inumação assente não no enterramento mas na colocação dos restos humanos em modelos de consumpção aeróbia, segundo as mais modernas técnicas de construção e princípios de enquadramento paisagístico. Este complexo cemiterial constitui um recurso mais ecológico e sustentável, sendo, pois, favorável por todas as razões expostas em termos de ponderação de custos e benefícios.
 
 É neste quadro que, por unanimidade, foi aprovada pela Câmara Municipal do Seixal, em 30.12.2024, a proposta de delegação de competências próprias do Município na Freguesia de Fernão Ferro com o consequente aditamento ao contrato interadministrativo em vigor.
 
-O Cemitério Municipal de Fernão Ferro está integrado no domínio público municipal, é propriedade do Município do Seixal e por delegação de competências compete à Freguesia de Fernão Ferro praticar todos os atos de gestão ordinária e extraordinária do cemitério instalado na freguesia, incluindo a sua conservação, promoção da sua limpeza e cobrança de todas as receitas provenientes do mesmo, assim como as inerentes despesas.
+O Cemitério Municipal de [nome] está integrado no domínio público municipal, é propriedade do Município do Seixal e por delegação de competências compete à Freguesia de Fernão Ferro praticar todos os atos de gestão ordinária e extraordinária do cemitério instalado na freguesia, incluindo a sua conservação, promoção da sua limpeza e cobrança de todas as receitas provenientes do mesmo, assim como as inerentes despesas.
 
 O Direito Mortuário encontra-se regulado de forma dispersa. Assim, o [Decreto-Lei n.º 411/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/411-1998-286106) de 30 de dezembro (alterado pelo [Decreto-Lei n.º 5/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2000-405936), de 29 de janeiro, [Decreto-Lei n.º 138/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2000-319932), de 13 de julho, [Lei n.º 30/2006](https://diariodarepublica.pt/dr/detalhe/lei/30-2006-537249), de 11 de julho; [Decreto-Lei n.º 109/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2010-307671), de 14 de outubro e [Lei n.º 14/2016](https://diariodarepublica.pt/dr/detalhe/lei/14-2016-74661189), de 9 de junho) consignou importantes alterações ao direito mortuário vigente.
 
@@ -151,7 +153,7 @@ A respeito da construção e polícia de Cemitérios regem as normas, ainda vige
 
 A entidade responsável pela administração do Cemitério é a Junta de Freguesia, de conformidade com a delegação de competências e com o artigo 2.º, alínea m) do [Decreto-Lei n.º 411/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/411-1998-286106), de 30 de dezembro.
 
-O adequado funcionamento e gestão do Cemitério Municipal de Fernão Ferro obriga à elaboração de regulamento externo, cuja aprovação compete à Assembleia de Freguesia, sob proposta da Junta de Freguesia, nos termos dos artigos 9.º, n.º 1, alínea f) e 16.º, n.º 1, alíneas h) e hh) do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que aprovou o Regime Jurídico das Autarquias Locais (RJAL).
+O adequado funcionamento e gestão do Cemitério Municipal de [nome] obriga à elaboração de regulamento externo, cuja aprovação compete à Assembleia de Freguesia, sob proposta da Junta de Freguesia, nos termos dos artigos 9.º, n.º 1, alínea f) e 16.º, n.º 1, alíneas h) e hh) do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que aprovou o Regime Jurídico das Autarquias Locais (RJAL).
 
 O projeto de regulamento foi submetido a consulta pública, nos termos do disposto no artigo 101.º, n.º 3 do CPA.
 
@@ -185,7 +187,7 @@ b) Autoridade de Saúde: o Delegado Regional de Saúde, o Delegado Concelhio de 
 
 c) Autoridade judiciária: o Juiz de Instrução e o Ministério Público, cada um relativamente aos atos processuais que cabem na sua competência;
 
-d) Cemitério da Freguesia: Cemitério Municipal de Fernão Ferro;
+d) Cemitério da Freguesia: Cemitério Municipal de [nome];
 
 e) Entidade responsável pela administração do cemitério: Junta de freguesia de Fernão Ferro;
 
@@ -361,7 +363,7 @@ As cinzas resultantes de cremação ordenada nos termos dos artigos 17.º e 19.�
 
 ###### Artigo 19. º — Cremação por iniciativa do cemitério
 
-A Junta de Freguesia de Fernão Ferro pode ordenar a cremação de:
+A Junta de Freguesia de [nome] pode ordenar a cremação de:
 
 a) Cadáveres já inumados ou ossadas que tenham sido considerados abandonados;
 
@@ -439,7 +441,7 @@ c) Fetos mortos abandonados e peças anatómicas.
 
 3 - A concessão de ossários e columbários a pessoas não recenseadas na freguesia de Fernão Ferro, implicará o pagamento acrescido de uma taxa de 50 % do valor da concessão, fixado na tabela de taxas em vigor.
 
-a) Estão isentas da taxa de 50 % os não recenseados naturais de Fernão Ferro, cônjuges, a pessoa que viva em condições análogas às dos cônjuges, pais e filhos;
+a) Estão isentas da taxa de 50 % os não recenseados naturais de [nome], cônjuges, a pessoa que viva em condições análogas às dos cônjuges, pais e filhos;
 
 b) Consideram-se residentes para o efeito do número anterior, todas as pessoas inscritas no recenseamento eleitoral da freguesia de Fernão Ferro, há pelo menos um ano;
 
@@ -665,7 +667,7 @@ Os locais de inumação e depósito serão numerados única e exclusivamente pel
 
 1 - Em tudo o que não estiver expressamente regulado no presente Regulamento são aplicáveis as disposições regulamentares do Capítulo VII do Regulamento de Ocupação do Espaço Público do Município do Seixal, relativamente ao qual o presente Regulamento contém normas especiais, bem como as disposições legais que especificamente regulam esta matéria, as normas do Código de Procedimento Administrativo, com as necessárias adaptações, e na falta delas, os princípios gerais do direito.
 
-2 - Relativamente aos casos omissos no presente regulamento, os mesmos serão resolvidos caso a caso mediante deliberação da Junta de Freguesia de Fernão Ferro.
+2 - Relativamente aos casos omissos no presente regulamento, os mesmos serão resolvidos caso a caso mediante deliberação da Junta de Freguesia de [nome].
 
 3 - Toda e qualquer ação a levar a cabo no interior do cemitério que não se encontre definida no presente regulamento, carece de autorização prévia do Presidente da Junta de Freguesia.
 
@@ -673,10 +675,10 @@ Os locais de inumação e depósito serão numerados única e exclusivamente pel
 
 O presente Regulamento entra em vigor no primeiro dia útil seguinte ao da sua publicação no Diário da República.
 
-Aprovado em reunião da Junta de Freguesia de Fernão Ferro, de 25/02/2025
+Aprovado em reunião da Junta de Freguesia de [nome], de 25/02/2025
 
 Aprovado em Assembleia e de Freguesia de Fernão Ferro, de 09/04/2025
 
-12 de maio de 2026. - O Presidente da Junta de Freguesia de Fernão Ferro, Rui Miguel Pereira Santos.
+12 de maio de 2026. - O Presidente da Junta de Freguesia de [nome], Rui Miguel Pereira Santos.
 
 319998877

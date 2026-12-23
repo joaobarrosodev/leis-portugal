@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1004/2001
 
-Deliberação n.º 1004/2001. - Por deliberação de 10 de Maio de 2001 do conselho de administração deste Centro, de acordo com o despacho do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde de 30 de Março de 2001, foi revogado o despacho de homologação da classificação final de estágio para ingresso na carreira de técnico superior de serviço social de Cândida Maria Lucas Emídio.
+Deliberação n.º 1004/2001. - Por deliberação de 10 de Maio de 2001 do conselho de administração deste Centro, de acordo com o despacho do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde de 30 de Março de 2001, foi revogado o despacho de homologação da classificação final de estágio para ingresso na carreira de técnico superior de serviço social de [nome].
 
 28 de Maio de 2001. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

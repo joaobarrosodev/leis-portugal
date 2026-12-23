@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,13 +119,13 @@ A Incubadora de Valorização dos Recursos Endógenos é um dos elementos desta 
 
 Assim, o Município de Penamacor, com vista à potenciação de recursos endógenos, atração de pessoas, conhecimento e investimento de elevado valor acrescentado, criou uma "Incubadora de Empresas", projeto esse que comportará inúmeros benefícios para a comunidade local, designada por Incubadora de Empresas - Incubadora de Valorização dos Recursos Endógenos.
 
-A Incubadora de Valorização dos Recursos Endógenos a funcionar na Rua do Celeiro, 6090-560, passa a acolher todos os empreendedores interessados em instalar-se em Penamacor. O objetivo desta Incubadora prende-se com a captação de talentos, conhecimento e tecnologia, numa tentativa de travar a desertificação deste território de baixa densidade e alavancar a economia local em projetos inovadores, competitivos, de forte cariz internacional, capazes de promover e incentivar emprego altamente qualificado.
+A Incubadora de Valorização dos Recursos Endógenos a funcionar na Rua [morada]-560, passa a acolher todos os empreendedores interessados em instalar-se em Penamacor. O objetivo desta Incubadora prende-se com a captação de talentos, conhecimento e tecnologia, numa tentativa de travar a desertificação deste território de baixa densidade e alavancar a economia local em projetos inovadores, competitivos, de forte cariz internacional, capazes de promover e incentivar emprego altamente qualificado.
 
 A Incubadora de Valorização dos Recursos Endógenos funcionará como ninho de empresas, por forma a dinamizar a capacidade empreendedora e fomentar as condições de aceleração de novas empresas no Município de Penamacor. Para tal funcionará num modelo de parecerias estratégicas com entidades publicas e/ou privadas, de cariz Nacional, Internacional, académico e empresarial.
 
 Como incubadora estará direcionada e, portanto, aberta, a apresentação de projetos nas áreas da Tecnologia e Conhecimento, Investigação e Desenvolvimento, e em todos os setores que se entendam relevantes. Ademais, acolherá, projetos empreendedores nas áreas das Indústrias Criativas e Culturais. Como infraestrutura de apoio, a Incubadora de Valorização dos Recursos Endógenos, possui competências nas áreas: da Gestão, Marketing, Assessoria Jurídica, Desenvolvimento de produtos e serviços, e Financiamento, por serem estas as necessárias ao arranque de empresas.
 
-Sendo uma das competências da Câmara Municipal, nos termos da alínea ff), do n.º 1 do artigo 33.º do anexo i da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, mais recentemente alterada pela [Lei n.º 42/2016](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), de 28/12 (Regime Jurídico das Autarquias Locais), "promover e apoiar o desenvolvimento de atividades e a realização de eventos relacionados com a atividade económica de interesse municipal", institui-se o presente regulamento, o qual define a estrutura e o funcionamento da Incubadora de Valorização dos Recursos Endógenos, instalada na Rua do Celeiro, 6090-560 Penamacor, determinando as condições para a sua utilização e todos os seus procedimentos de funcionamento.
+Sendo uma das competências da Câmara Municipal, nos termos da alínea ff), do n.º 1 do artigo 33.º do anexo i da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, mais recentemente alterada pela [Lei n.º 42/2016](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), de 28/12 (Regime Jurídico das Autarquias Locais), "promover e apoiar o desenvolvimento de atividades e a realização de eventos relacionados com a atividade económica de interesse municipal", institui-se o presente regulamento, o qual define a estrutura e o funcionamento da Incubadora de Valorização dos Recursos Endógenos, instalada na Rua [morada]-560 Penamacor, determinando as condições para a sua utilização e todos os seus procedimentos de funcionamento.
 
 ### CAPÍTULO I — Disposições Gerais
 

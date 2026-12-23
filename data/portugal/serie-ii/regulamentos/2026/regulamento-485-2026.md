@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -157,7 +159,7 @@ d) Certidão emitida há menos de um mês pela Direção-Geral de Impostos, onde
 
 e) O requerente poderá ainda apresentar outros documentos que entenda necessários ou que lhe sejam solicitados para comprovar o seu estado de necessidade;
 
-3 - A entrega da documentação referida anteriormente poderá ser efetuada presencialmente no Espaço Cidadão “António Duarte Rucha” da junta de Freguesia de Cardosas ou enviada para o endereço de correio eletrónico institucional: geral@jfcardosas.pt.
+3 - A entrega da documentação referida anteriormente poderá ser efetuada presencialmente no Espaço Cidadão “[nome]” da junta de Freguesia de Cardosas ou enviada para o endereço de correio eletrónico institucional: geral@jfcardosas.pt.
 
 4 - Os utilizadores do Transporte Social da Freguesia de Cardosas atualizarão, anualmente, a sua inscrição, mediante a junção dos documentos mencionados no n.º 2 deste Artigo.
 
@@ -211,7 +213,7 @@ d) Outras situações desde que devidamente justificadas.
 
 1 - Após notificação ao utente de que o mesmo foi admitido, este poderá solicitar transportes para os locais de atividades ou serviços nos termos definidos no artigo 4.º
 
-2 - Os pedidos de transporte poderão ser efetuados presencialmente no Espaço Cidadão “António Duarte Rucha”, para o endereço de correio eletrónico geral@jfcardosas.pt ou por telefone para o n.º 263 975 657.
+2 - Os pedidos de transporte poderão ser efetuados presencialmente no Espaço Cidadão “[nome]”, para o endereço de correio eletrónico geral@jfcardosas.pt ou por telefone para o n.º [número].
 
 3 - Os pedidos deverão ser efetuados com a maior antecedência possível e, em todo o caso, pelo menos 48 horas de antecedência da data na qual deverá ocorrer o transporte.
 
@@ -243,7 +245,7 @@ Sem prejuízo do cumprimento do Código da Estrada e demais legislação aplicá
 
 a) Cumprir as regras expressas neste regulamento, tendo em conta a organização e funcionamento do serviço.
 
-b) No caso de desmarcação, informar, com a maior brevidade possível, no Espaço Cidadão “António Duarte Rucha” ou mediante contacto telefónico para o n.º 263 975 657.
+b) No caso de desmarcação, informar, com a maior brevidade possível, no Espaço Cidadão “[nome]” ou mediante contacto telefónico para o n.º [número].
 
 c) Informar a Junta de Freguesia de Cardosas sempre que ocorra alguma alteração relativamente aos dados facultados aquando da inscrição, sem prejuízo da obrigação prevista no n.º 4 do artigo 5.º
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -232,7 +234,7 @@ Introdução de melhorias na informação estatística relativa a "Processos de 
 
 No âmbito da difusão estatística:
 
-Registo de uma taxa de execução de 91.5 % de disponibilização de informação estatística no prazo, para o conjunto do INE e Entidades com delegação de competências (aumento de 1 p.p. face ao ano transato);
+Registo de uma taxa de execução de 91.5 % de disponibilização de informação estatística no prazo, para o conjunto do [nome] com delegação de competências (aumento de 1 p.p. face ao ano transato);
 
 Crescimento de 14.7 % no número de Indicadores disponibilizados no Banco de Dados de Difusão acessível através do Portal do INE, abrangendo os da responsabilidade das entidades com delegação de competências;
 
@@ -248,7 +250,7 @@ Participação em vários ESSnets de importância estratégica para o desenvolvi
 
 Acompanhamento da discussão de 6 de atos legislativos no âmbito do Grupo "Estatísticas" do Conselho da União Europeia;
 
-Desenvolvimento de ações de cooperação com o INE de Moçambique ao abrigo do Fundo Comum para Moçambique;
+Desenvolvimento de ações de cooperação com o [nome] ao abrigo do Fundo Comum para Moçambique;
 
 Aprovação do projeto relativo ao Programa de Capacitação dos Sistemas Estatísticos Nacionais dos PALOP e Timor-Leste, no âmbito da CPLP.
 
@@ -264,7 +266,7 @@ O Banco de Portugal continuou, em 2011, a conferir prioridade elevada à expans�
 
 Em 2011 prosseguiu a modernização dos sistemas de informação que suportam a recolha e o tratamento da informação estatística da responsabilidade do Banco de Portugal, com relevo para a exploração das bases micro dados, nomeadamente a central de balanços, a central de responsabilidades de crédito (CRC) e o Sistema Integrado de Estatísticas de Títulos (SIET). Sublinhe-se a elevada participação das empresas na 1.ª Conferência da Central de Balanços organizada pelo Banco de Portugal.
 
-No âmbito do Comité das Estatísticas Monetárias, Financeiras e da Balança de Pagamentos (CMFB) refira-se o patrocínio pelo Banco de Portugal do livro comemorativo do 20.º aniversário do Comité intitulado "CMFB: 20 Years Promoting Excellence in European Statistics" e a organização em Lisboa de um workshop intitulado "Fostering cooperation between the European Statistical System (ESS) and the European System of Central Banks (ESCB)".
+No âmbito do Comité das Estatísticas Monetárias, Financeiras e da Balança de Pagamentos (CMFB) refira-se o patrocínio pelo Banco de Portugal do livro comemorativo do 20.º aniversário do Comité intitulado "CMFB: 20 [nome] in European Statistics" e a organização em Lisboa de um workshop intitulado "Fostering cooperation between the European Statistical System (ESS) and the European System of Central Banks (ESCB)".
 
 Merece ainda referência as diversas ações de cooperação a nível internacional e a realização de 56 apresentações em seminários e conferências, nacionais e internacionais. Neste domínio destaca-se a participação ativa do Banco de Portugal no 58.º Congresso Mundial de Estatísticas do International Statistical Institute (ISI 2011).
 

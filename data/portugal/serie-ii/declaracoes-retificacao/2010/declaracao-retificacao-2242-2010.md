@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2242/2010
 
-Por ter saído com inexactidão o despacho (extracto) n.º 14026/2010, publicado no Diário da República, 2.ª série, n.º 174, de 7 de Setembro de 2010, rectifica-se na parte que interessa que onde se lê «do cargo de Adjunto do Comandante do Corpo de Alunos do Instituto Superior de Ciências Policiais e Segurança Interna, com efeitos a 6 de Julho de 2010, ao Comissário M/146191 - Pedro Osório Dias Colaço.» deve ler-se «do cargo de adjunto do comandante do Corpo de Alunos do Instituto Superior de Ciências Policiais e Segurança Interna, com efeitos a 6 de Julho de 2010, ao comissário M/146195, Pedro Osório Dias Colaço.»
+Por ter saído com inexactidão o despacho (extracto) n.º 14026/2010, publicado no Diário da República, 2.ª série, n.º 174, de 7 de Setembro de 2010, rectifica-se na parte que interessa que onde se lê «do cargo de Adjunto do Comandante do Corpo de Alunos do Instituto Superior de Ciências Policiais e Segurança Interna, com efeitos a 6 de Julho de 2010, ao Comissário M/[número] - [nome].» deve ler-se «do cargo de adjunto do comandante do Corpo de Alunos do Instituto Superior de Ciências Policiais e Segurança Interna, com efeitos a 6 de Julho de 2010, ao comissário M/[número], [nome].»
 
 29 de Outubro de 2010. - O Director do Departamento de Recursos Humanos, Miguel Mendes.
 

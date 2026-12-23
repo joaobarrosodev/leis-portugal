@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Portaria n.º 173/2000 (2.ª série). - Manda o chefe do Estado-Maior do Exército que o sargento em seguida mencionado tenha a situação que lhe vai indicada:
 
-1SAR SS/MED NIM 08130687, Luís Miguel Janeiro Mós do HMP - passagem à reserva de disponibilidade, nos termos do artigo 5.º da [Lei n.º 30/87](https://diariodarepublica.pt/dr/detalhe/lei/30-1987-420192), de 7 de Julho, devendo ser considerado nesta situação desde 23 de Outubro de 1999.
+1SAR SS/[nome] [número], [nome] - passagem à reserva de disponibilidade, nos termos do artigo 5.º da [Lei n.º 30/87](https://diariodarepublica.pt/dr/detalhe/lei/30-1987-420192), de 7 de Julho, devendo ser considerado nesta situação desde 23 de Outubro de 1999.
 
 30 de Novembro de 1999. - O Chefe do Estado-Maior do Exército, António Eduardo Queiroz Martins Barrento, general.

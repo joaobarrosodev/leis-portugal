@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:72779340:por
 title: Regulamento n.º 824/2015
 short_title: null
-summary: Regulamento Programa Constância Maior Valor
+summary: Regulamento Programa [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
 
 Júlia Maria Gonçalves Lopes de Amorim, Presidente da Câmara Municipal de Constância, torna público que, após concluído o período de consulta pública, a Assembleia Municipal, na sua sessão ordinária de 25 de setembro de 2015, aprovou o seguinte:
 
-Regulamento Programa Constância Maior Valor
+Regulamento Programa [nome]
 
 Introdução
 
@@ -146,19 +148,19 @@ a) Anexo 1: Contactos Úteis
 
 Informações gerais "Constância > Valor"
 
-Através da deliberação 25 de setembro 2015, a Câmara Municipal e a Assembleia Municipal de Constância adotam o Regulamento Programa Constância Maior Valor para o período entre 2015 e 2020.
+Através da deliberação 25 de setembro 2015, a Câmara Municipal e a Assembleia Municipal de Constância adotam o Regulamento Programa [nome] para o período entre 2015 e 2020.
 
 O Programa Constância > Valor pretende dar resposta a nível local às necessidades da população, tendo medidas direcionadas a todos os cidadãos interessados, independentemente das faixas etárias.
 
 Fornece também um importante contributo para a aquisição de competências aos jovens residentes no concelho de Constância e, por sua vez, é um instrumento-chave para proporcionar a Todos oportunidades de aquisição de residência, temporária ou até mesmo definitiva, a possibilidade de implementação de projetos de empreendedorismo e iniciativa económica, no território do concelho de Constância. Pretende-se ainda que C>V seja um instrumento de reforço da cidadania ativa na Comunidade local, valorização do património ora devoluto, dando-lhe sentido e dinâmica.
 
-O Programa Constância Maior Valor assenta na experiência técnica dos quadros da Câmara Municipal, dos dirigentes Associativos, dos Munícipes das mais diversas gerações que de uma forma espontânea têm manifestado opiniões e partilhado ideias com vista à concretização dos objetivos propostos neste Guia, e claro, na experiência Autárquica e visão estratégica do Executivo em funções.
+O Programa [nome] assenta na experiência técnica dos quadros da Câmara Municipal, dos dirigentes Associativos, dos Munícipes das mais diversas gerações que de uma forma espontânea têm manifestado opiniões e partilhado ideias com vista à concretização dos objetivos propostos neste Guia, e claro, na experiência Autárquica e visão estratégica do Executivo em funções.
 
-A implementação do presente Guia (e dos convites específicos adicionais para a apresentação de candidaturas) para o Programa Constância Maior Valor depende da adoção por parte da Câmara Municipal do plano de trabalho anual para implementação do Programa, em consonância com a visão estratégica definida para o território;
+A implementação do presente Guia (e dos convites específicos adicionais para a apresentação de candidaturas) para o Programa [nome] depende da adoção por parte da Câmara Municipal do plano de trabalho anual para implementação do Programa, em consonância com a visão estratégica definida para o território;
 
-Qual é a estrutura do Programa Constância Maior Valor?
+Qual é a estrutura do Programa [nome]?
 
-Para que estes objetivos possam ser atingidos, o Programa Constância Maior Valor prevê 4 (quatro) Ações operacionais:
+Para que estes objetivos possam ser atingidos, o Programa [nome] prevê 4 (quatro) Ações operacionais:
 
 Ação 1 - Viver em Constância
 
@@ -176,7 +178,7 @@ Ação 2 - Investir em Constância
 
 Arrendamento de Espaços Não Habitacionais (ENH) para fins comerciais ou de empreendedorismo:
 
-Tem como objetivo a cedência precária dos espaços não habitacionais devolutos, destinados à livre iniciativa para desenvolvimento de atividades comerciais e de projetos de empreendedorismo de microempresas, por valores de contrapartidas mensais inferiores aos praticados no mercado privado, dando especial enfoco a iniciativas empresariais recentes, ou novos projetos de empreendedorismo jovem, preferencialmente residentes em Constância
+Tem como objetivo a cedência precária dos espaços não habitacionais devolutos, destinados à livre iniciativa para desenvolvimento de atividades comerciais e de projetos de empreendedorismo de microempresas, por valores de contrapartidas mensais inferiores aos praticados no mercado privado, dando especial enfoco a iniciativas empresariais recentes, ou novos projetos de empreendedorismo jovem, preferencialmente residentes em [morada]
 
 Ação 3 - Cidadania Ativa em Constância
 
@@ -418,7 +420,7 @@ As Hortas Comunitárias assumem, na grande maioria das vezes, um papel fundament
 
 A troca de experiências, a aquisição de novos conhecimentos e a revitalização de algumas práticas e saberes julgados esquecidos assumem-se como mais-valias quando se abraça um projeto desta natureza.
 
-Nesta perspetiva, o presente normativo visa a instalação, numa 1.ª fase, de utilização de espaços agrícolas para Hortas Comunitárias no concelho de Constância, especificamente na freguesia de Constância (Constância Sul e Constância), distribuídas por parcelas de terreno com dimensões similares entre elas, todas propriedade da Câmara Municipal, adiante designada por CMC.
+Nesta perspetiva, o presente normativo visa a instalação, numa 1.ª fase, de utilização de espaços agrícolas para Hortas Comunitárias no concelho de Constância, especificamente na freguesia de Constância ([nome]), distribuídas por parcelas de terreno com dimensões similares entre elas, todas propriedade da Câmara Municipal, adiante designada por CMC.
 
 2 - Âmbito
 
@@ -456,7 +458,7 @@ l) Promover valores e/ou atividades que se insiram nos objetivos referidos nas a
 
 No âmbito desta norma, o Projeto Hortas Comunitárias, entende-se por:
 
-a) Horta Comunitária Tradicional - área de regadio cultivada com hortícolas, recorrendo o mínimo à utilização de agroquímicos (pesticidas e adubos químicos), tendo como prática corrente a fertilização orgânica, promovendo a melhoria contínua do solo e dos ecossistemas naturais;
+a) [nome] - área de regadio cultivada com hortícolas, recorrendo o mínimo à utilização de agroquímicos (pesticidas e adubos químicos), tendo como prática corrente a fertilização orgânica, promovendo a melhoria contínua do solo e dos ecossistemas naturais;
 
 b) Utilizador/hortelão/horticultor - pessoa que cultiva e mantém o talhão disponibilizado, seguindo os princípios da agricultura tradicional, as boas práticas de convívio (colaboração com os outros utilizadores) e os direitos e responsabilidades descritos neste documento;
 
@@ -568,7 +570,7 @@ f) A presença de animais, com exceção de cães-guia.
 
 13 - Organização das hortas comunitárias
 
-Cada Horta Comunitária tem áreas de atividades delimitadas:
+Cada [nome] tem áreas de atividades delimitadas:
 
 a) Talhões: parcelas de terreno com cerca de 107, 140 e 223 m2 de área, correspondendo um talhão a uma inscrição. Podem ser partilhados por elementos do mesmo agregado familiar, cumprindo estes as normas constantes do presente normativo;
 
@@ -620,7 +622,7 @@ Arrendamento de Espaços Não Habitacionais (ENH) para fins Comerciais ou de Emp
 
 1 - Objeto
 
-A Ação 2 - Investir em Constância tem como objeto a cedência precária dos espaços não habitacionais devolutos, destinados à livre iniciativa para desenvolvimento de atividades comerciais e de projetos de empreendedorismo de microempresas, mediante sorteio e por valores de contrapartidas mensais inferiores aos praticados no mercado privado, dando especial enfoco a iniciativas empresariais recentes, ou novos projetos de empreendedorismo jovem, preferencialmente residentes em Constância.
+A Ação 2 - Investir em Constância tem como objeto a cedência precária dos espaços não habitacionais devolutos, destinados à livre iniciativa para desenvolvimento de atividades comerciais e de projetos de empreendedorismo de microempresas, mediante sorteio e por valores de contrapartidas mensais inferiores aos praticados no mercado privado, dando especial enfoco a iniciativas empresariais recentes, ou novos projetos de empreendedorismo jovem, preferencialmente residentes em [morada].
 
 2 - Objetivos
 

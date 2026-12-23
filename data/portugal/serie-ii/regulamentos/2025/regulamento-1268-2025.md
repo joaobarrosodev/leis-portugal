@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -184,7 +186,7 @@ c) Empurra.
 
 2 - Inscrições limitadas por escalão:
 
-a) Escalão Júnior e Sénior - 35 equipas a participar, na mesma prova.
+a) Escalão [nome] - 35 equipas a participar, na mesma prova.
 
 3 - Podem inscrever-se na Corrida de Carrinhos de Rolamentos todos os interessados, recenseados e não recenseados, através do preenchimento do formulário para o efeito, onde aceitam de forma expressa e integral tudo o que se encontra clausulado neste Regulamento, incluindo a captação e utilização da sua imagem para as finalidades legítimas.
 
@@ -214,7 +216,7 @@ b) Calçado fechado.
 
 a) Calças;
 
-b) Casaco ou Camisola de Mangas Compridas;
+b) Casaco ou [nome];
 
 c) Cotoveleiras;
 

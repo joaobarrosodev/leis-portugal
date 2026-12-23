@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Declaração de rectificação n.º 836/2011
 
-Por ter saído com inexactidão o despacho n.º 2204/2011, publicado no Diário da República, 2.ª série, n.º 21, de 31 de Janeiro de 2011, rectifica-se que onde se lê «Ao abrigo do n.º 5 do artigo 165.º do EMFAR, ocupa transitoriamente a vaga de SMOR PA que se encontrava ocupada nos mesmos termos pelo SCH PA 037734-B José António Cortes Rodrigues, que foi deixada em aberto pela sua passagem à situação de reserva em 30DEZ2010.» deve ler-se «Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do SCH PA 037734-B, José António Cortes Rodrigues, verificada em 30 de Dezembro de 2010».
+Por ter saído com inexactidão o despacho n.º 2204/2011, publicado no Diário da República, 2.ª série, n.º 21, de 31 de Janeiro de 2011, rectifica-se que onde se lê «Ao abrigo do n.º 5 do artigo 165.º do EMFAR, ocupa transitoriamente a vaga de SMOR PA que se encontrava ocupada nos mesmos termos pelo SCH PA [número] [nome], que foi deixada em aberto pela sua passagem à situação de reserva em 30DEZ2010.» deve ler-se «Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do SCH PA [número], [nome], verificada em 30 de Dezembro de 2010».
 
-4 de Fevereiro de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+4 de Fevereiro de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204659359

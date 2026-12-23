@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1771/2002 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins - Guarda de 18 de Julho de 2002:
 
-Dr.ª Paula Maria Pais Mamede Fonseca - nomeada assistente graduada de anestesiologia, após concurso de habilitação ao grau de consultor da carreira médica hospitalar, na área de anestesiologia, com efeitos a 5 de Junho de 2002.
+Dr.ª [nome] - nomeada assistente graduada de anestesiologia, após concurso de habilitação ao grau de consultor da carreira médica hospitalar, na área de anestesiologia, com efeitos a 5 de Junho de 2002.
 
 23 de Julho de 2002. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

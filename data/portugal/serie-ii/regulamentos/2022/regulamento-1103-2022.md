@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -453,7 +455,7 @@ c)...
 
 ###### Artigo 26.º — [...]
 
-1 - Serão admitidas na incubadora do PEPA e da AAE do Vale Porco empresas e empresários em nome individual.
+1 - Serão admitidas na incubadora do [nome] empresas e empresários em nome individual.
 
 2 - ...
 
@@ -489,9 +491,9 @@ As empresas sedeadas no PEPA e na AAE do Vale Porco têm o direito de usufruir d
 
 ...
 
-a) Assegurar a transparência do processo de acesso, instalação e utilização das instalações e espaços comuns do PEPA e da AAE do Vale Porco;
+a) Assegurar a transparência do processo de acesso, instalação e utilização das instalações e espaços comuns do [nome];
 
-b) Promover a qualificação e o adequado funcionamento do PEPA e da AAE do Vale Porco, assegurando o respeito pelas condições de instalação;
+b) Promover a qualificação e o adequado funcionamento do [nome], assegurando o respeito pelas condições de instalação;
 
 c)...
 
@@ -527,7 +529,7 @@ a)...
 
 b)...
 
-c) Gestão dos meios comuns de sinalização informativa do PEPA e AAE do Vale Porco;
+c) Gestão dos meios comuns de sinalização informativa do [nome];
 
 d)...
 
@@ -549,11 +551,11 @@ d)...
 
 e)...
 
-f) Zelar pelas infraestruturas, equipamentos e outros bens comuns do PEPA e da AAE do Vale Porco;
+f) Zelar pelas infraestruturas, equipamentos e outros bens comuns do [nome];
 
 g)...
 
-h) Comunicar ao Presidente da Câmara quaisquer situações detetadas que possam prejudicar o funcionamento do PEPA e da AAE do Vale Porco ou degradar as infraestruturas e outros bens comuns;
+h) Comunicar ao Presidente da Câmara quaisquer situações detetadas que possam prejudicar o funcionamento do [nome] ou degradar as infraestruturas e outros bens comuns;
 
 i)...
 
@@ -565,7 +567,7 @@ i)...
 
 2 - O estacionamento no interior do PEPA e na AAE do Vale Porco destina-se exclusivamente às viaturas dos trabalhadores das empresas, clientes ou visitantes.
 
-3 - As áreas reservadas a estacionamento e paragem de viaturas ligeiras e pesadas encontram-se definidas junto de cada edifício do PEPA e da AAE do Vale Porco, não sendo permitido o aparcamento ou paragem de viaturas fora destas áreas.
+3 - As áreas reservadas a estacionamento e paragem de viaturas ligeiras e pesadas encontram-se definidas junto de cada edifício do [nome], não sendo permitido o aparcamento ou paragem de viaturas fora destas áreas.
 
 4 - ...
 
@@ -581,7 +583,7 @@ i)...
 
 ###### Artigo 42.º — [...]
 
-1 - Para a descarga de águas residuais no coletor do PEPA e da AAE do Vale Porco a empresa deve ser titular de uma autorização de descarga válida emitida pelo Município, devendo o pedido da mesma ser acompanhado de relatório de análise que comprove que são cumpridos os parâmetros de descarga definidos na legislação em vigor e os valores definidos no Anexo III do Regulamento Municipal do Serviço de Abastecimento Público de Água e de Saneamento de Águas Residuais Urbanas
+1 - Para a descarga de águas residuais no coletor do [nome] a empresa deve ser titular de uma autorização de descarga válida emitida pelo Município, devendo o pedido da mesma ser acompanhado de relatório de análise que comprove que são cumpridos os parâmetros de descarga definidos na legislação em vigor e os valores definidos no Anexo III do Regulamento Municipal do Serviço de Abastecimento Público de Água e de Saneamento de Águas Residuais Urbanas
 
 2 - As empresas que provoquem graus de poluição do meio ou produzam efluentes líquidos não compatíveis com o sistema geral de saneamento do PEPA, da AAE do Vale Porco e da rede municipal, tal como definidos na autorização referida no número anterior, só serão autorizadas a laborar após fazerem prova de que os métodos e sistemas de depuração a introduzir na rede darão plena garantia de compatibilidade com o meio recetor e que são respeitados os parâmetros definidos na legislação em vigor.
 
@@ -1111,7 +1113,7 @@ c) Possibilidade de acesso preferencial a ações de formação, programas de co
 
 ###### Artigo 26.º — Requisitos da candidatura
 
-1 - Serão admitidas na incubadora do PEPA e da AAE do Vale Porco, empresas e empresários em nome individual.
+1 - Serão admitidas na incubadora do [nome], empresas e empresários em nome individual.
 
 2 - Os promotores deverão formalizar a sua candidatura mediante requerimento acompanhado dos seguintes documentos:
 
@@ -1193,9 +1195,9 @@ As empresas sedeadas no PEPA e na AAE do Vale Porco têm o direito de usufruir d
 
 O normativo deste capítulo tem como objetivo:
 
-a) Assegurar a transparência do processo de acesso, instalação e utilização das instalações e espaços comuns do PEPA e da AAE do Vale Porco;
+a) Assegurar a transparência do processo de acesso, instalação e utilização das instalações e espaços comuns do [nome];
 
-b) Promover a qualificação e o adequado funcionamento do PEPA e da AAE do Vale Porco, assegurando o respeito pelas condições de instalação;
+b) Promover a qualificação e o adequado funcionamento do [nome], assegurando o respeito pelas condições de instalação;
 
 c) Favorecer a qualificação das empresas através da promoção da qualidade dos espaços que ocupam;
 
@@ -1231,7 +1233,7 @@ a) Limpeza;
 
 b) Jardinagem e conservação dos espaços verdes existentes;
 
-c) Gestão dos meios comuns de sinalização informativa do PEPA e AAE do Vale Porco;
+c) Gestão dos meios comuns de sinalização informativa do [nome];
 
 d) Coordenação da recolha dos resíduos sólidos urbanos;
 
@@ -1253,11 +1255,11 @@ d) Pagar, nos prazos previstos, a retribuição pela gestão correspondente a po
 
 e) Manter em vigor, seguros de responsabilidade civil e seguros multirriscos sobre as suas instalações que cubram riscos de incêndios, explosão e outros riscos relevantes para as atividades exercidas;
 
-f) Zelar pelas infraestruturas, equipamentos e outros bens comuns do PEPA e da AAE do Vale Porco;
+f) Zelar pelas infraestruturas, equipamentos e outros bens comuns do [nome];
 
 g) Manter em bom estado de conservação as áreas ajardinadas no interior da parcela, as vedações e outros componentes do tratamento paisagístico das instalações;
 
-h) Comunicar ao Presidente da Câmara quaisquer situações detetadas que possam prejudicar o funcionamento do PEPA e da AAE do Vale Porco ou degradar as infraestruturas e outros bens comuns;
+h) Comunicar ao Presidente da Câmara quaisquer situações detetadas que possam prejudicar o funcionamento do [nome] ou degradar as infraestruturas e outros bens comuns;
 
 i) Manter as parcelas desmatadas e vedadas, enquanto não iniciarem a sua instalação ou construção, não sendo permitido o depósito temporário de resíduos nem substância perigosas ou poluentes;
 
@@ -1281,7 +1283,7 @@ i) Manter as parcelas desmatadas e vedadas, enquanto não iniciarem a sua instal
 
 2 - O estacionamento no interior do PEPA e na AAE do Vale Porco destina-se exclusivamente às viaturas dos trabalhadores das empresas, clientes ou visitantes.
 
-3 - As áreas reservadas a estacionamento e paragem de viaturas ligeiras e pesadas encontram-se definidas junto de cada edifício do PEPA e da AAE do Vale Porco, não sendo permitido o aparcamento ou paragem de viaturas fora destas áreas.
+3 - As áreas reservadas a estacionamento e paragem de viaturas ligeiras e pesadas encontram-se definidas junto de cada edifício do [nome], não sendo permitido o aparcamento ou paragem de viaturas fora destas áreas.
 
 4 - Não é permitido e estacionamento de veículos em áreas comuns por períodos superiores a 24 horas, nem a colocação de contentores por períodos superiores a 72 horas.
 
@@ -1307,7 +1309,7 @@ As empresas devem cumprir todos os requisitos legais exigidos em matéria de seg
 
 ###### Artigo 42.º — Águas residuais
 
-1 - Para a descarga de águas residuais no coletor do PEPA e da AAE do Vale Porco a empresa deve ser titular de uma autorização de descarga válida emitida pelo Município, devendo o pedido da mesma ser acompanhado de relatório de análise que comprove que são cumpridos os parâmetros de descarga definidos na legislação em vigor e os valores definidos no Anexo III do Regulamento Municipal do Serviço de Abastecimento Público de Água e de Saneamento de Águas Residuais Urbanas
+1 - Para a descarga de águas residuais no coletor do [nome] a empresa deve ser titular de uma autorização de descarga válida emitida pelo Município, devendo o pedido da mesma ser acompanhado de relatório de análise que comprove que são cumpridos os parâmetros de descarga definidos na legislação em vigor e os valores definidos no Anexo III do Regulamento Municipal do Serviço de Abastecimento Público de Água e de Saneamento de Águas Residuais Urbanas
 
 2 - As empresas que provoquem graus de poluição do meio ou produzam efluentes líquidos não compatíveis com o sistema geral de saneamento do PEPA, da AAE do Vale Porco e da rede municipal, tal como definidos na autorização referida no número anterior, só serão autorizadas a laborar após fazerem prova de que os métodos e sistemas de depuração a introduzir na rede darão plena garantia de compatibilidade com o meio recetor e que são respeitados os parâmetros definidos na legislação em vigor.
 

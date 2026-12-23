@@ -4,7 +4,7 @@ id: pt:dre:224552968:por
 title: Declaração de Retificação n.º 869/2023
 short_title: null
 summary: Retifica o Aviso n.º 20184/2023, publicado no Diário da República, 2.ª série, n.º 205, de 23 de outubro de 2023,
-  respeitante à assistente graduada de saúde pública Celeste Almeida Costa
+  respeitante à assistente graduada de saúde pública [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por ter sido publicado com inexatidão o [Aviso n.º 20184/2023](https://diariodarepublica.pt/dr/detalhe/aviso/20184-2023-223151866) no Diário da República, 2.ª série, n.º 205, de 23 de outubro de 2023, mediante declaração da entidade emitente, assim se retifica:
 
-Onde se lê «Dr.ª Maria Celeste Almeida Costa, Assistente Graduada de Saúde Pública» deve ler-se «Dr.ª Celeste Almeida Costa, Assistente Graduada de Saúde Pública».
+Onde se lê «Dr.ª [nome], Assistente Graduada de Saúde Pública» deve ler-se «Dr.ª [nome], Assistente Graduada de Saúde Pública».
 
 13 de novembro de 2023. - A Presidente do Conselho Diretivo da ARS Centro, I. P., Rosa Maria dos Reis Marques Furtado de Oliveira.
 

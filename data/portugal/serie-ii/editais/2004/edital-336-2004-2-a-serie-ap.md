@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,23 +90,23 @@ validation:
 
 Edital n.º 336/2004 (2.ª série) - AP. - Dr. Carlos Manuel Faia São Martinho Gomes, vice-presidente da Câmara Municipal do Fundão:
 
-Torna público que a Câmara Municipal do Fundão, em sua reunião ordinária de 19 de Março de 2004, no uso da competência atribuída pelo artigo 64.º, n.º 7, alínea a), da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que lhe foi dada pela Lei n.º 5-A/2003, de 11 de Janeiro, aprovou o Regulamento Prémio Literário António Paulouro, depois de terem sido cumpridas as formalidades exigidas pelo Código do Procedimento Administrativo, designadamente no que se refere ao período de apreciação pública, que a seguir se publica.
+Torna público que a Câmara Municipal do Fundão, em sua reunião ordinária de 19 de Março de 2004, no uso da competência atribuída pelo artigo 64.º, n.º 7, alínea a), da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que lhe foi dada pela Lei n.º 5-A/2003, de 11 de Janeiro, aprovou o Regulamento Prémio Literário [nome], depois de terem sido cumpridas as formalidades exigidas pelo Código do Procedimento Administrativo, designadamente no que se refere ao período de apreciação pública, que a seguir se publica.
 
 Para constar e devidos efeitos, se lavrou o presente aviso e outros de igual teor, que vão ser afixados nos lugares de estilo deste município.
 
 29 de Março de 2004. - O Vice-Presidente da Câmara, Carlos Manuel Faia São Martinho Gomes.
 
-Regulamento Prémio Literário António Paulouro
+Regulamento Prémio Literário [nome]
 
 Preâmbulo
 
-O concelho do Fundão perfilou-se desde sempre como rincão de acolhimento ou de berço de individualidades que pontificaram no panteão das letras pátrias; recanto privilegiado que inspirou talentos e despertou para a letra de forma espíritos de nomeada - e sobrevêm-nos, a propósito, nomes como Germano da Cunha, Adolfo Portela, Alfredo da Cunha, Hipólito Raposo, Virgílio Couto, Virgílio Ferreira, Rolão Preto, Eugénio de Andrade, entre outros. Todas estas personalidades, que conferiram ao concelho, cada um a seu modo, com mais ou menos lustre, uma geografia literária peculiar, fazem parte de um património intelectual que se tem em conta de inestimável e que honra sobremaneira estas paragens de inspiração. Todavia, a segunda metade do século pretérito fica iniludivelmente marcado por um empreendimento cultural e literário inaudito: o aparecimento do Jornal do Fundão, órgão fundado pelo insigne jornalista António Paulouro, e que haveria de imprimir uma dinâmica cultural inteiramente nova. Alfobre de talentos, ancoradouro dos mais notáveis artífices do pensamento, foi António Paulouro o grande agente e fautor desta nova visibilidade do Fundão.
+O concelho do Fundão perfilou-se desde sempre como rincão de acolhimento ou de berço de individualidades que pontificaram no panteão das letras pátrias; recanto privilegiado que inspirou talentos e despertou para a letra de forma espíritos de nomeada - e sobrevêm-nos, a propósito, nomes como [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], entre outros. Todas estas personalidades, que conferiram ao concelho, cada um a seu modo, com mais ou menos lustre, uma geografia literária peculiar, fazem parte de um património intelectual que se tem em conta de inestimável e que honra sobremaneira estas paragens de inspiração. Todavia, a segunda metade do século pretérito fica iniludivelmente marcado por um empreendimento cultural e literário inaudito: o aparecimento do Jornal do Fundão, órgão fundado pelo insigne jornalista [nome], e que haveria de imprimir uma dinâmica cultural inteiramente nova. Alfobre de talentos, ancoradouro dos mais notáveis artífices do pensamento, foi [nome] o grande agente e fautor desta nova visibilidade do Fundão.
 
-Assim, ao instituir o prémio literário António Paulouro, não pretende a Câmara Municipal mais do que fazer justiça e prestar um preito de sincera e reconhecida homenagem a alguém que inscreveu honrosamente o seu nome no panorama literário nacional.
+Assim, ao instituir o prémio literário [nome], não pretende a Câmara Municipal mais do que fazer justiça e prestar um preito de sincera e reconhecida homenagem a alguém que inscreveu honrosamente o seu nome no panorama literário nacional.
 
 ###### Artigo 1.º — Âmbito
 
-A Câmara Municipal do Fundão institui o concurso literário "Prémio António Paulouro" prestando desta forma homenagem ao grande jornalista e director do Jornal do Fundão António Paulouro, promovendo simultaneamente o aparecimento de novos talentos escritores.
+A Câmara Municipal do Fundão institui o concurso literário "Prémio [nome]" prestando desta forma homenagem ao grande jornalista e director do Jornal do [nome], promovendo simultaneamente o aparecimento de novos talentos escritores.
 
 ###### Artigo 2.º — Trabalhos
 
@@ -124,7 +126,7 @@ c) Guião - máximo 40 páginas.
 
 ###### Artigo 3.º — Concorrentes
 
-1 - O Premio António Paulouro está aberto a todos os autores.
+1 - O [nome] está aberto a todos os autores.
 
 2 - Os elementos do júri não poderão concorrer.
 
@@ -152,9 +154,9 @@ A inscrição é gratuita, sendo que cada concorrente só poderá apresentar um 
 
 ###### Artigo 7.º — Calendário
 
-1 - Os trabalhos deverão ser entregues, ou enviados pelo correio, à Câmara Municipal do Fundão - Concurso Literário António Paulouro, Praça do Município, 6230-338 Fundão em data a definir.
+1 - Os trabalhos deverão ser entregues, ou enviados pelo correio, à Câmara Municipal do Fundão - Concurso Literário [nome], Praça do Município, 6230-338 Fundão em data a definir.
 
-2 - A entrega dos prémios terá lugar em sessão pública no Salão Nobre da Câmara Municipal.
+2 - A entrega dos prémios terá lugar em sessão pública no Salão [nome] Municipal.
 
 3 - Os trabalhos premiados pelo júri serão expostos publicamente aquando da sessão pública da entrega dos prémios.
 

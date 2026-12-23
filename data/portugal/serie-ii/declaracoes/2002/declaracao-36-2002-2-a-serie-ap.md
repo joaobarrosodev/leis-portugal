@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ Declaração n.º 36/2002 (2.ª série) - AP. - Dr. Manuel da Silva Soares, pres
 
 Torna público que a Assembleia Municipal de Sever do Vouga, através da deliberação tomada em sua sessão ordinária do passado dia 27 de Junho, declarou de utilidade pública, atribuiu carácter urgente à expropriação e autorizou a posse administrativa da parcela abaixo indicada, necessária à conclusão do Centro Cívico da vila, também identificada e localizada na planta parcelar anexa à presente declaração, reportada à escala 1/500:
 
-Identificação da parcela - prédio rústico, sito no Outeiro, freguesia e concelho de Sever do Vouga, a confrontar do norte com estrada, do sul e poente com António Martins, do nascente com David Dias Cabral, inscrito na matriz predial rústica da referida freguesia sob o artigo 4202, omisso na conservatória do registo predial;
+Identificação da parcela - prédio rústico, sito no Outeiro, freguesia e concelho de Sever do Vouga, a confrontar do norte com estrada, do sul e poente com [nome], do nascente com [nome], inscrito na matriz predial rústica da referida freguesia sob o artigo [número], omisso na conservatória do registo predial;
 
-Proprietário - Herdeiros de Maria Augusta Pereira de Bastos;
+Proprietário - Herdeiros de [nome];
 
 Área a expropriar - 491 m2.
 

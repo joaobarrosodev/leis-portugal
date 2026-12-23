@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1396/2009
 
-Por ter saído com inexactidão o despacho n.º 10 600/2009, publicado no Diário da República, 2.ª série, n.º 79, de 23 de Abril de 2009, em seguida se republica o plano de estudos do Mestrado em Migrações, Inter-Etnicidades e Transnacionalismo, onde se confirma a obrigatoriedade de realização da opção livre.
+Por ter saído com inexactidão o despacho n.º 10 600/2009, publicado no Diário da República, 2.ª série, n.º 79, de 23 de Abril de 2009, em seguida se republica o plano de estudos do Mestrado em Migrações, [nome], onde se confirma a obrigatoriedade de realização da opção livre.
 
 Universidade Nova de Lisboa
 

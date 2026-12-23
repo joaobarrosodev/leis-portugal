@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1852891:por
 title: Deliberação n.º 290/2009
 short_title: null
-summary: Nomeação para lugar da categoria de técnico de 1.ª classe, da carreira técnica do regime geral, do engenheiro António
-  João Vinagre Louro
+summary: Nomeação para lugar da categoria de técnico de 1.ª classe, da carreira técnica do regime geral, do engenheiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Deliberação n.º 290/2009
 
-Por deliberação do Conselho de administração do Centro Hospitalar do Barlavento Algarvio, E.P.E., datada de 29 de Dezembro de 2008, António João Vinagre Louro, foi nomeado por urgente conveniência de serviço com efeitos a 31 de Dezembro de 2008, na categoria de Técnico de 1ª Classe, escalão 1, índice 340, precedente concurso n.º 19/08, Interno de Acesso Limitado para provimento de um lugar na categoria de Técnico de 1ª Classe, da carreira Técnica do Regime Geral, do quadro residual de pessoal do Hospital do Barlavento Algarvio, aprovado por Portaria n.º 375/03, publicada no Diário da República n.º 77, 2.ª Série de 1 de Abril.
+Por deliberação do Conselho de administração do Centro Hospitalar do Barlavento Algarvio, E.P.E., datada de 29 de Dezembro de 2008, [nome], foi nomeado por urgente conveniência de serviço com efeitos a 31 de Dezembro de 2008, na categoria de Técnico de 1ª Classe, escalão 1, índice 340, precedente concurso n.º 19/08, Interno de Acesso Limitado para provimento de um lugar na categoria de Técnico de 1ª Classe, da carreira Técnica do Regime Geral, do quadro residual de pessoal do Hospital do Barlavento Algarvio, aprovado por Portaria n.º 375/03, publicada no Diário da República n.º 77, 2.ª Série de 1 de Abril.
 
 (Isento de Fiscalização Prévia do Tribunal de Contas)
 

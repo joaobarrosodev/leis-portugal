@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,6 +106,6 @@ Poente - Avenida dos Bombeiros Voluntários.
 
 Para constar e em cumprimento do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, se publica este e outros de igual teor, que vão ser afixados nos lugares públicos do costume e publicado no jornal Notícias de Castro Daire e na 2.ª série do Diário da República.
 
-E eu, Leonel Marques Ferreira, Chefe da Divisão de Administração Geral, o subscrevi.
+E eu, [nome], Chefe da Divisão de Administração Geral, o subscrevi.
 
 1 de Março de 2004. - O Presidente da Câmara, João Augusto Matias Pereira.

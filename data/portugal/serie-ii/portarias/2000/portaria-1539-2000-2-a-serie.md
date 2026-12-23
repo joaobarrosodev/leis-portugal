@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Quadro de oficiais TMI:
 
 ALF GRAD TEN:
 
-TEN TMMEL 096796 D, Florindo Miguel de Matos Canas - DI.
+TEN TMMEL [número] D, [nome] - DI.
 
 Conta a antiguidade desde 1 de Outubro de 1999 e os efeitos administrativos desde 22 de Novembro de 1999.
 
-É colocado na respectiva lista de antiguidade à esquerda do ALF TMI 057170 K, Adelino Alves.
+É colocado na respectiva lista de antiguidade à esquerda do ALF TMI [número] K, [nome].
 
 Preenche vaga em aberto no respectivo quadro.
 

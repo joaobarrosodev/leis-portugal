@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 638/2001 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 12 de Fevereiro de 2001, proferida por competência própria e tendo sido declarada a urgente conveniência de serviço:
 
-Celebrado contrato administrativo de provimento com Ângela Maria Bastos Dias Pedreira, nos termos do artigo 5.º do [Decreto-Lei n.º 265/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1988-378358), de 28 de Julho, em vigor por força da alínea d) do artigo 36.º do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 10 de Dezembro, para o exercício das funções de técnica superior estagiária do regime geral, área funcional de aprovisionamento, com início em 12 de Fevereiro de 2001 e duração de um ano. [Processo isento de fiscalização do Tribunal de Contas, nos termos da alínea b) do n.º 1 do artigo 114.º da Lei n.º 98/98, de 26 de Agosto.]
+Celebrado contrato administrativo de provimento com [nome], nos termos do artigo 5.º do [Decreto-Lei n.º 265/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1988-378358), de 28 de Julho, em vigor por força da alínea d) do artigo 36.º do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 10 de Dezembro, para o exercício das funções de técnica superior estagiária do regime geral, área funcional de aprovisionamento, com início em 12 de Fevereiro de 2001 e duração de um ano. [Processo isento de fiscalização do Tribunal de Contas, nos termos da alínea b) do n.º 1 do artigo 114.º da Lei n.º 98/98, de 26 de Agosto.]
 
 2 de Março de 2001. - O Administrador-Delegado, Leonel Rodrigues.

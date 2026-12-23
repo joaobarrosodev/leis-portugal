@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 979/2001 - AP. - Por deliberação do conselho de administração de 22 de Março de 2000:
 
-Rogério da Conceição Palma Rodrigues, chefe de serviço de ortopedia - renovada a sua nomeação, em comissão de serviço, como director de serviço de ortopedia deste Hospital, pelo período de três anos, com efeitos a partir de 1 de Abril de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], chefe de serviço de ortopedia - renovada a sua nomeação, em comissão de serviço, como director de serviço de ortopedia deste Hospital, pelo período de três anos, com efeitos a partir de 1 de Abril de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 20 de Abril de 2001. - O Director, Alfredo Lacerda Cabral.

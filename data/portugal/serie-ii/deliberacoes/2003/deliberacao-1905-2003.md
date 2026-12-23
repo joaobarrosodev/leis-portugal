@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1905/2003. - Por deliberação do conselho de administração deste Centro Hospitalar do Alto Minho, S. A., de 16 de Outubro de 2003:
 
-Ana Catarina Barros Vieira, enfermeira especializada - autorizada a licença sem vencimento de longa duração, a partir de 22 de Outubro de 2003.
+[nome], enfermeira especializada - autorizada a licença sem vencimento de longa duração, a partir de 22 de Outubro de 2003.
 
 27 de Outubro de 2003. - O Vogal do Conselho de Administração, José Torcato M. Marques.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 828/2004. - Por deliberação de 12 de Maio de 2004 do conselho de administração deste Centro:
 
-Maria Eduarda Seara das Neves Carneiro, assistente graduada de radiologia do quadro deste Centro de nomeação definitiva - autorizado o gozo de licença sem vencimento, por 90 dias, com efeitos a partir de 17 de Maio de 2004, nos termos dos artigos 74.º e 75.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março.
+[nome], assistente graduada de radiologia do quadro deste Centro de nomeação definitiva - autorizado o gozo de licença sem vencimento, por 90 dias, com efeitos a partir de 17 de Maio de 2004, nos termos dos artigos 74.º e 75.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março.
 
 17 de Maio de 2004. - O Administrador, Carlos Manuel Gregório Santos.

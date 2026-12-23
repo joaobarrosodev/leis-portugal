@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,19 +87,19 @@ validation:
 
 Manda S. Ex.ª o Chefe de Estado Maior do Exército promover ao Posto de Alferes desde 25Ago09, nos termos da alínea a) do N.º 1 do Artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-ASP RC NIM 17990901, Sandra Raquel Lomba Fernandes - RAAA 1;
+ASP RC NIM [número], [nome] - RAAA 1;
 
-ASP RC NIM 03512001, Rosa Maria Pereira Duarte - RAAA 1;
+ASP RC NIM [número], [nome] - RAAA 1;
 
-ASP RC NIM 09051300, Mónica Raquel Oliveira Costa - DGME;
+ASP RC NIM [número], [nome] - DGME;
 
-ASP RC NIM 02537200, Alexandra Isabel Pádua Videira Azevedo - DGME;
+ASP RC NIM [número], [nome] - DGME;
 
-ASP RC NIM 01708501, Sílvia Maria Basto Estrela - UnAp/CmdPess;
+ASP RC NIM [número], [nome] - UnAp/CmdPess;
 
-ASP RC NIM 12811299, João Carlos Chin Correia Pinto - RE 3;
+ASP RC NIM [número], [nome] - RE 3;
 
-ASP RC NIM 02071199, Hugo Miguel Marques Tavares - RMan.
+ASP RC NIM [número], [nome] - RMan.
 
 Por subdelegação do Exmo Major General DARH, após subdelegação do Exmo Tenente General AGE, por delegação de S. Ex.ª o General CEME.
 

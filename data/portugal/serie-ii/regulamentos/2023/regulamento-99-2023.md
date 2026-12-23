@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +106,9 @@ validation:
 
 # Regulamento n.º 99/2023
 
-Regulamento Municipal de Funcionamento do Centro Interpretativo Lapa - Terra, Gente e Bichos
+Regulamento Municipal de Funcionamento do Centro Interpretativo [nome] - Terra, Gente e Bichos
 
-Carlos Silva Santiago, Presidente da Câmara Municipal de Sernancelhe, torna público, ao abrigo e para os efeitos previstos no artigo 139.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que a Assembleia Municipal de Sernancelhe, em sessão ordinária realizada no dia 22-12-2022, sob proposta da Câmara Municipal, decidida em reunião ordinária realizada no dia 11-11-2022, deliberou, no uso da competência conferida pela g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovar o Regulamento Municipal de Funcionamento do Centro Interpretativo Lapa - Terra, Gente e Bichos.
+Carlos Silva Santiago, Presidente da Câmara Municipal de Sernancelhe, torna público, ao abrigo e para os efeitos previstos no artigo 139.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que a Assembleia Municipal de Sernancelhe, em sessão ordinária realizada no dia 22-12-2022, sob proposta da Câmara Municipal, decidida em reunião ordinária realizada no dia 11-11-2022, deliberou, no uso da competência conferida pela g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovar o Regulamento Municipal de Funcionamento do Centro Interpretativo [nome] - Terra, Gente e Bichos.
 
 4 de janeiro de 2023. - O Presidente da Câmara, Carlos Silva Santiago.
 
@@ -158,7 +160,7 @@ A alínea k) do n.º 1 do artigo 33.º do referido diploma legal estabelece que 
 
 Assim, em conformidade com o disposto no artigo 241.º da Constituição da República
 
-Portuguesa, das alíneas a), e) e m) do n.º 2 do artigo 23.º, da alínea g) do n.º 1 do artigo 25.º e da alínea k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de Setembro, a Câmara Municipal de Sernancelhe e em conformidade com os artigos 97.º a 101.º e 135.º a 146.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, é elaborado o presente regulamento de funcionamento e utilização do Centro Interpretativo Lapa - Terra, Gente e Bichos aos visitantes e/ou participantes nas atividades pedagógicas e à utilização do material e equipamentos.
+Portuguesa, das alíneas a), e) e m) do n.º 2 do artigo 23.º, da alínea g) do n.º 1 do artigo 25.º e da alínea k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de Setembro, a Câmara Municipal de Sernancelhe e em conformidade com os artigos 97.º a 101.º e 135.º a 146.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, é elaborado o presente regulamento de funcionamento e utilização do Centro Interpretativo [nome] - Terra, Gente e Bichos aos visitantes e/ou participantes nas atividades pedagógicas e à utilização do material e equipamentos.
 
 ###### Artigo 1.º — Norma habilitante
 
@@ -166,7 +168,7 @@ O presente regulamento tem como lei habilitante as competências previstas na al
 
 ###### Artigo 2.º — Âmbito
 
-O objeto deste regulamento consiste no estabelecimento das normas de funcionamento e utilização do Centro Interpretativo Lapa - Terra, Gente e Bichos pelos visitantes e ou participantes nas atividades pedagógicas bem como a utilização do material e equipamentos.
+O objeto deste regulamento consiste no estabelecimento das normas de funcionamento e utilização do Centro Interpretativo [nome] - Terra, Gente e Bichos pelos visitantes e ou participantes nas atividades pedagógicas bem como a utilização do material e equipamentos.
 
 ###### Artigo 3.º — Instalações
 
@@ -188,7 +190,7 @@ d) 2 Pequenas salas de arrumos.
 
 ###### Artigo 4.º — Missão
 
-O Centro Interpretativo Lapa - Terra, Gente e Bichos pretende ser uma estrutura de suporte e apoio à visitação e interpretação do património cultural, religioso, popular e gastronómico da Aldeia e do Planalto da Lapa de forma a preservar, valorizar e divulgar esse património local.
+O Centro Interpretativo [nome] - Terra, Gente e Bichos pretende ser uma estrutura de suporte e apoio à visitação e interpretação do património cultural, religioso, popular e gastronómico da [nome] de forma a preservar, valorizar e divulgar esse património local.
 
 ###### Artigo 5.º — Acesso e contactos
 
@@ -198,9 +200,9 @@ Câmara Municipal de Sernancelhe
 
 3640-240 Sernancelhe
 
-Telefone: 254 598 300
+Telefone: [número]
 
-Telemóvel: 968 992 073/4
+Telemóvel: [número]/4
 
 Email: geral@cm-sernancelhe.pt e sasc@cm-sernancelhe.pt
 
@@ -286,7 +288,7 @@ Todas as dúvidas que eventualmente surjam na aplicação ou interpretação do 
 
 ###### Artigo 16.º — Dados Pessoais
 
-O Município de Sernancelhe e parcerias garante a proteção dos dados pessoais decorrentes do cumprimento das normas de funcionamento e utilização do Centro Interpretativo Lapa - Terra, Gente e Bichos, pelos visitantes e ou participantes nas atividades pedagógicas bem como na utilização do material e equipamentos, durante o período de tempo necessário e no âmbito da finalidade para o qual são recolhidos.
+O Município de Sernancelhe e parcerias garante a proteção dos dados pessoais decorrentes do cumprimento das normas de funcionamento e utilização do Centro Interpretativo [nome] - Terra, Gente e Bichos, pelos visitantes e ou participantes nas atividades pedagógicas bem como na utilização do material e equipamentos, durante o período de tempo necessário e no âmbito da finalidade para o qual são recolhidos.
 
 ###### Artigo 17.º — Entrada em vigor
 

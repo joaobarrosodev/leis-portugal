@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,34 +86,34 @@ validation:
 
 Deliberação n.º 1910/2001 - AP. - Por despacho da directora de serviços de Saúde, ao abrigo do n.º 2 do artigo 41.º do Código do Procedimento Administrativo, datado de 11 de Setembro de 2001, foi autorizada a nomeação definitiva como assistentes administrativos para o quadro da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, dos funcionários abaixo designados:
 
-Maria Helena Pinto Marques Nunes - Centro de Saúde de Paranhos.
+[nome] - Centro de Saúde de Paranhos.
 
-Luís Manuel Pereira Marques de Moura - Centro de Saúde de Campanhã.
+[nome] - Centro de Saúde de Campanhã.
 
-Patrícia Alexandra Ferreira Correia - Centro de Saúde de Barão do Corvo.
+[nome] - Centro de Saúde de Barão do Corvo.
 
-Elisa Soares Santos - Centro de Saúde de Rio Tinto.
+[nome] - Centro de Saúde de Rio Tinto.
 
-Isabel Maria Barbosa Silva Machado - Centro de Saúde de Campanhã.
+[nome] - Centro de Saúde de Campanhã.
 
-Carolina Manuela Carvalho Pereira Soares - Centro de Saúde de Penafiel.
+[nome] - Centro de Saúde de Penafiel.
 
-Maria Rosa Lima Araújo - Centro de Saúde da Póvoa de Varzim.
+[nome] - Centro de Saúde da Póvoa de Varzim.
 
-Leonardo António da Silva Santos - Centro de Saúde da Boa Nova.
+[nome] - Centro de Saúde da Boa Nova.
 
-Pedro Miguel Santos Silva - Centro de Saúde de Foz do Douro.
+[nome] - Centro de Saúde de Foz do Douro.
 
-Esperança Conceição Carvalho Oliveira Martins - Centro de Saúde de Amarante.
+[nome] - Centro de Saúde de Amarante.
 
-Ana Paula Silva Pereira Gouveia - Centro de Saúde de Santo Tirso.
+[nome] - Centro de Saúde de Santo Tirso.
 
-José Pedro Fernandes Rocha - Centro de Saúde de Paredes.
+[nome] - Centro de Saúde de Paredes.
 
-Carla Sofia Espírito Santo Carvalho Dias - Centro de Saúde de Castelo da Maia.
+[nome] - Centro de Saúde de Castelo da Maia.
 
-Luzia Jesus Martins Silva - Centro de Saúde de Negrelos.
+[nome] - Centro de Saúde de Negrelos.
 
-Esmeralda Cristina Pereira Bernardo Carvalhal - Centro de Saúde de Vila do Conde.
+[nome] - Centro de Saúde de Vila do Conde.
 
 15 de Outubro de 2001. - Pelo Coordenador, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

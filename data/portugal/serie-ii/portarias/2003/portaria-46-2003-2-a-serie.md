@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 46/2003 (2.ª série)
 
-Portaria n.º 46/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército reconduzir, nos termos das disposições conjugadas dos artigos 233.º, n.os 1 e 2, 236.º e 237.º, n.os 1 e 2, todos do Código de Justiça Militar, no cargo de juiz vogal do Tribunal Militar Territorial de Elvas, o TCOR QEO/INF NIM 08971168, Ramiro da Conceição Tavares.
+Portaria n.º 46/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército reconduzir, nos termos das disposições conjugadas dos artigos 233.º, n.os 1 e 2, 236.º e 237.º, n.os 1 e 2, todos do Código de Justiça Militar, no cargo de juiz vogal do Tribunal Militar Territorial de Elvas, o TCOR QEO/INF NIM [número], [nome].
 
 Inicia o biénio em 2 de Janeiro de 2003 e termina-o em 1 de Janeiro de 2005.
 

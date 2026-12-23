@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -200,7 +202,7 @@ d) Todas as pessoas singulares que, a qualquer título, se relacionem com a Câm
 
 ###### Artigo 3.º — Responsável pelo Tratamento
 
-O Município de Figueira da Foz é o responsável pelo Tratamento, com sede na Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, email municipe@cm-figfoz.pt, telefone 233 403 300 ou presencialmente no horário de atendimento do Balcão Único do Município de Figueira da Foz.
+O Município de Figueira da Foz é o responsável pelo Tratamento, com sede na Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, email municipe@cm-figfoz.pt, telefone [número] ou presencialmente no horário de atendimento do Balcão Único do Município de Figueira da Foz.
 
 ###### Artigo 4.º — Encarregado de Proteção de Dados
 
@@ -1178,9 +1180,9 @@ Direito de oposição.
 
 Informações e direitos sobre o tratamento de dados pessoais neste procedimento
 
-Responsável pelo tratamento dos dados: Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: municipe@cm-figfoz.pt ou telefone: 233 403 300 ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
+Responsável pelo tratamento dos dados: Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: municipe@cm-figfoz.pt ou telefone: [número] ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
 
-Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: dpo@cm-figfoz.pt ou telefone: 233 403 300 ou presencialmente na morada indicada.
+Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: dpo@cm-figfoz.pt ou telefone: [número] ou presencialmente na morada indicada.
 
 Finalidade do tratamento: O exercício pelo titular dos dados dos direitos e pelo responsável do tratamento das obrigações previstas na legislação de proteção de dados pessoais.
 
@@ -1306,9 +1308,9 @@ ___
 
 ## ANEXO I-C — Informação sobre o tratamento de dados e direitos dos titulares
 
-Responsável pelo tratamento dos dados: Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: municipe@cm-figfoz.pt ou telefone: 233 403 300 ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
+Responsável pelo tratamento dos dados: Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: municipe@cm-figfoz.pt ou telefone: [número] ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
 
-Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: dpo@cm-figfoz.pt ou telefone: 233 403 300 ou presencialmente na morada indicada.
+Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: dpo@cm-figfoz.pt ou telefone: [número] ou presencialmente na morada indicada.
 
 Finalidade do tratamento: A tramitação nos serviços municipais, por exigência legal, de procedimentos administrativos ou a celebração de contratos, seja oficiosamente ou a requerimento dos titulares dos dados. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 
@@ -1338,9 +1340,9 @@ ___
 
 Titulares dos dados: Pessoas singulares cujos dados pessoais são tratados pelo Município, seja por contactos, celebração de contratos, apresentação de requerimentos ou exercício de direitos e cumprimento de obrigações junto do Município. Nesta subunidade serão essencialmente trabalhadores ou potenciais trabalhadores.
 
-Responsável pelo tratamento dos dados: Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: municipe@cm-figfoz.pt ou telefone: 233 403 300 ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
+Responsável pelo tratamento dos dados: Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: municipe@cm-figfoz.pt ou telefone: [número] ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
 
-Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: dpo@cm-figfoz.pt ou telefone: 233 403 300 ou presencialmente na morada indicada.
+Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: dpo@cm-figfoz.pt ou telefone: [número] ou presencialmente na morada indicada.
 
 Finalidades do tratamento: Relativamente aos dados de categorias especiais (biométricos, estado de saúde ou incapacidades para o trabalho e filiação sindical) as finalidades ficam restritas ao cumprimento de legislação laboral, de segurança social, proteção social, medicina preventiva ou do trabalho, avaliação da capacidade de trabalho e o diagnóstico médico, neste último caso por profissionais submetidos a sigilo profissional. Relativamente aos demais dados as finalidades são a celebração e execução de contratos de trabalho e diligências pré-contratuais necessárias para a celebração desses contratos, aqui se incluindo a gestão de recursos humanos, processamento de remunerações, formação profissional, gestão de sanções disciplinares, seleção e recrutamento de trabalhadores e controlo de horário e assiduidade.
 
@@ -1378,9 +1380,9 @@ ___
 
 Titulares dos dados: Pessoas singulares cujos dados pessoais são tratados pelo Município, seja por contactos, celebração de contratos, apresentação de requerimentos ou exercício de direitos e cumprimento de obrigações junto do Município. Nesta unidade serão essencialmente dados pessoais de concorrentes e adjudicatários, seus legais representantes, trabalhadores e subcontratados.
 
-Responsável pelo tratamento dos dados: Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: municipe@cm-figfoz.pt ou telefone: 233 403 300 ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
+Responsável pelo tratamento dos dados: Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: municipe@cm-figfoz.pt ou telefone: [número] ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
 
-Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: dpo@cm-figfoz.pt ou telefone: 233 403 300 ou presencialmente na morada indicada.
+Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: dpo@cm-figfoz.pt ou telefone: [número] ou presencialmente na morada indicada.
 
 Finalidades do tratamento: A tramitação nos serviços municipais, por exigência legal, de procedimentos administrativos, a celebração e execução de contratos de contratação pública. O cumprimento pelo Município das suas atribuições ou obrigações legais e das suas funções de interesse público ou autoridade pública, enquanto órgão da Administração Pública. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e/ou obrigações previstas na legislação.
 
@@ -1412,9 +1414,9 @@ ___
 
 Titulares dos dados: São as pessoas singulares cujos dados pessoais são tratados pelo Município, seja por contactos, celebração de contratos, apresentação de requerimentos ou exercício de direitos e cumprimento de obrigações junto do Município. Nesta unidade serão essencialmente os candidatos requerentes e beneficiários, seus legais representantes e demais pessoas que constituem o respetivo os agregados familiares dos requerentes.
 
-Responsável pelo tratamento dos dados: Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: municipe@cm-figfoz.pt ou telefone: 233 403 300 ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
+Responsável pelo tratamento dos dados: Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: municipe@cm-figfoz.pt ou telefone: [número] ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
 
-Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: dpo@cm-figfoz.pt ou telefone: 233 403 300 ou presencialmente na morada indicada.
+Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: dpo@cm-figfoz.pt ou telefone: [número] ou presencialmente na morada indicada.
 
 Finalidades do tratamento: O cumprimento pelo Município das suas atribuições legais em matéria de ação social, apoiando atividades de natureza social e de ação social escolar e de Educação, Ensino e Formação Profissional.
 
@@ -1450,11 +1452,11 @@ ___
 
 Titulares dos dados: São as pessoas singulares cujos dados pessoais são tratados pelo Município, no caso da videovigilância todas as pessoas singulares cujas imagens sejam captadas.
 
-Responsável pelo tratamento dos dados: Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: municipe@cm-figfoz.pt ou telefone: 233 403 300 ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
+Responsável pelo tratamento dos dados: Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: municipe@cm-figfoz.pt ou telefone: [número] ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
 
-Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: dpo@cm-figfoz.pt ou telefone: 233 403 300 ou presencialmente na morada indicada.
+Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: dpo@cm-figfoz.pt ou telefone: [número] ou presencialmente na morada indicada.
 
-Subcontratante do tratamento dos dados: encontra-se em vigor até abril de 2024 contrato de manutenção de equipamentos e sistemas de segurança e de ligação a central recetora de alarmes e de manutenção dos equipamentos e sistemas de segurança dos edifícios do Município da Figueira da Foz com a empresa RONSEGUR - Rondas e Segurança, S. A., com sede em Canedo - Santa Maria da Feira e contactos 256922095 e geral@ronsegur.pt.
+Subcontratante do tratamento dos dados: encontra-se em vigor até abril de 2024 contrato de manutenção de equipamentos e sistemas de segurança e de ligação a central recetora de alarmes e de manutenção dos equipamentos e sistemas de segurança dos edifícios do Município da Figueira da Foz com a empresa RONSEGUR - Rondas e Segurança, S. A., com sede em Canedo - Santa Maria da Feira e contactos [número] e geral@ronsegur.pt.
 
 Finalidades do tratamento: O cumprimento pelo Município das suas atribuições legais em matéria de proteção de pessoas e bens.
 
@@ -1484,9 +1486,9 @@ ___
 
 Titulares dos dados: São as pessoas singulares - trabalhadores e colaboradores cujos dados pessoais são tratados pelo Município, no registo e controle de assiduidade.
 
-Responsável pelo tratamento dos dados: Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: municipe@cm-figfoz.pt ou telefone: 233 403 300 ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
+Responsável pelo tratamento dos dados: Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: municipe@cm-figfoz.pt ou telefone: [número] ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
 
-Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: dpo@cm-figfoz.pt ou telefone: 233 403 300 ou presencialmente na morada indicada.
+Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: dpo@cm-figfoz.pt ou telefone: [número] ou presencialmente na morada indicada.
 
 Finalidades do tratamento: O cumprimento pelo Município das suas atribuições legais em matéria de controlo dos acessos e da assiduidade dos trabalhadores.
 
@@ -1518,9 +1520,9 @@ Contactos eletrónicos com o Município: Os contactos eletrónicos com o Municí
 
 Titulares dos dados: São as pessoas singulares cujos dados pessoais são tratados pelo Município, na prossecução das suas atribuições legais.
 
-Responsável pelo tratamento dos dados: Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: municipe@cm-figfoz.pt ou telefone: 233 403 300 ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
+Responsável pelo tratamento dos dados: Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: municipe@cm-figfoz.pt ou telefone: [número] ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
 
-Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: dpo@cm-figfoz.pt ou telefone: 233 403 300 ou presencialmente na morada indicada.
+Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: dpo@cm-figfoz.pt ou telefone: [número] ou presencialmente na morada indicada.
 
 Finalidades do tratamento: A tramitação nos serviços municipais, por exigência legal, de procedimentos administrativos ou a celebração de contratos, seja oficiosamente ou a requerimentos dos titulares dos dados. O cumprimento pelo Município das suas atribuições ou obrigações legais e das suas funções de interesse público ou autoridade pública, enquanto órgão da Administração Pública. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 
@@ -1666,9 +1668,9 @@ ___
 
 ## ANEXO II-A — Cláusula Genérica
 
-Responsável pelo tratamento dos dados: Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: municipe@cm-figfoz.pt ou telefone: 233 403 300 ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
+Responsável pelo tratamento dos dados: Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: municipe@cm-figfoz.pt ou telefone: [número] ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
 
-Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: dpo@cm-figfoz.pt ou telefone: 233 403 300 ou presencialmente na morada indicada.
+Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Figueira da Foz, Av. Saraiva de Carvalho s/n, 3084-501 Figueira da Foz, e-mail: dpo@cm-figfoz.pt ou telefone: [número] ou presencialmente na morada indicada.
 
 Finalidade do tratamento dos dados: A tramitação nos serviços municipais, por exigência legal, de procedimentos administrativos ou a celebração de contratos, seja oficiosamente ou a requerimento dos titulares dos dados. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 

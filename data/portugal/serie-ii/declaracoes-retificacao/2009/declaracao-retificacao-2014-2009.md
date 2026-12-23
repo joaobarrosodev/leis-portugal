@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração de rectificação n.º 2014/2009
 
-Por ter sido publicado com inexactidão o [Despacho n.º 16526/2009](https://diariodarepublica.pt/dr/detalhe/despacho/16526-2009-3108148), publicado no Diário da República, 2.ª série, n.º 139, de 21 de Julho de 2009, rectifica-se mediante declaração da entidade emitente que, onde se lê "a licenciada Sara Luísa Abreu dos Santos Acciaioli" deve ler-se "a licenciada Sara Luísa Abreu dos Santos Acciaioli Gouveia".
+Por ter sido publicado com inexactidão o [Despacho n.º 16526/2009](https://diariodarepublica.pt/dr/detalhe/despacho/16526-2009-3108148), publicado no Diário da República, 2.ª série, n.º 139, de 21 de Julho de 2009, rectifica-se mediante declaração da entidade emitente que, onde se lê "a licenciada [nome]" deve ler-se "a licenciada [nome]".
 
 14 de Agosto de 2009. - O Secretário-Geral-Adjunto, Vicente Martins.
 

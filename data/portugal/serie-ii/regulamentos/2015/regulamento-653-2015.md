@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -199,7 +201,7 @@ O presente regulamento estabelece o regime a que ficam sujeitos os veículos que
 
 ###### Artigo 4.º — Destruição dos veículos
 
-1 - A Câmara Municipal de Santa Cruz obriga-se à destruição dos veículos, nos termos da legislação ambiental em vigor, procedendo para o efeito à entrega dos mesmos nas instalações do "Parque de Gestão de Resíduos" (anteriormente designado por Parque de Sucatas), embora mais conhecido por Parque Intermunicipal do Vasco Gil, localizadas ao sítio do Vasco Gil, freguesia de Santo António, concelho do Funchal.
+1 - A Câmara Municipal de Santa Cruz obriga-se à destruição dos veículos, nos termos da legislação ambiental em vigor, procedendo para o efeito à entrega dos mesmos nas instalações do "Parque de Gestão de Resíduos" (anteriormente designado por Parque de Sucatas), embora mais conhecido por Parque Intermunicipal do [nome], localizadas ao sítio do [nome], freguesia de Santo António, concelho do Funchal.
 
 2 - Para efeitos previstos no número anterior, a Câmara Municipal de Santa Cruz assegura um procedimento para a remoção dos veículos do local onde se encontram estacionados, para instalações de armazenagem e tratamento, em conformidade com os requisitos estabelecidos no [Decreto-Lei n.º 196/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2003-655968), de 23 de Agosto, na sua redação atual resultante da pela Lei n.º 114/2013, de 07 de Agosto, da responsabilidade do operador de tratamento devidamente licenciado.
 
@@ -397,7 +399,7 @@ A entrega do veículo ao proprietário identificado, nos termos do artigo 118.º
 
 ###### Artigo 19.º — Local de remoção
 
-O local (Parque Intermunicipal do Vasco Gil) para onde os veículos são removidos funciona todos os dias, entre as 08h00 e as 18h00, à exceção dos domingos e feriados.
+O local (Parque Intermunicipal do [nome]) para onde os veículos são removidos funciona todos os dias, entre as 08h00 e as 18h00, à exceção dos domingos e feriados.
 
 ###### Artigo 20.º — Publicitação dos veículos não reclamados nem levantados
 

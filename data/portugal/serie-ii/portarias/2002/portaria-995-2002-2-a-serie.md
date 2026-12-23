@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 995/2002 (2.ª série)
 
-Portaria n.º 995/2002 (2.ª série). - O Instituto para a Conservação e Exploração da Rede Rodoviária, do Ministério do Equipamento Social, solicitou a cessão definitiva de uma parcela de terreno com a área de 26 704 m2 a destacar da Mata Nacional de Leiria, a qual está descrita na Conservatória do Registo Predial da Marinha Grande sob o n.º 732 e registada a favor do Estado Português pela inscrição G-1.
+Portaria n.º 995/2002 (2.ª série). - O Instituto para a Conservação e Exploração da Rede Rodoviária, do Ministério do Equipamento Social, solicitou a cessão definitiva de uma parcela de terreno com a área de 26 704 m2 a destacar da Mata Nacional de Leiria, a qual está descrita na Conservatória do Registo Predial da Marinha Grande sob o n.º [número] e registada a favor do Estado Português pela inscrição G-1.
 
 Assim:
 

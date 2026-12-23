@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -266,7 +268,7 @@ Para efeitos do disposto no presente regulamento, entende-se por:
 
 1 - Todos os operadores a que se refere o n.º 2 do artigo 5.º podem requerer a adesão ao Sistema de Transporte Flexível através do preenchimento do formulário de adesão constante do Anexo I ao presente Regulamento.
 
-2 - O formulário preenchido deve ser remetido por correio eletrónico para a CIMBAL, para o endereço de correio eletrónico autoridade.transportes@cimbal.org.pt ou por via postal dirigida à CIMBAL para a seguinte morada: Praceta da Rainha Dona Leonor n. º1, 7800-431 Beja, indicando os meios de contacto para efeitos da execução da Prestação de Serviços, nomeadamente, contacto telefónico e correio eletrónico, para garantir o cumprimento o disposto no artigo 8.º
+2 - O formulário preenchido deve ser remetido por correio eletrónico para a CIMBAL, para o endereço de correio eletrónico [número] ou por via postal dirigida à CIMBAL para a seguinte morada: [morada] para efeitos da execução da Prestação de Serviços, nomeadamente, contacto telefónico e correio eletrónico, para garantir o cumprimento o disposto no artigo 8.º
 
 3 - A CIMBAL procede à verificação do preenchimento dos requisitos de adesão ao Sistema de Transporte Flexível no prazo de 8 (oito) dias úteis após a data de recebimento do formulário referido no número anterior.
 
@@ -707,7 +709,7 @@ k) Usar cinto de segurança.
 
 2 - A linha telefónica de apoio estará disponível todos os dias úteis no período compreendido entre as 09h00 e as 12h30 e das 14h00 às 17h30;
 
-3 - Poderão ainda utilizar como canal de apoio o seguinte endereço de e-mail autoridade.transportes@cimbal.org.pt, devendo para o efeito indicar os seguintes dados: nome, contacto telefónico, morada de residência, motivo de contacto. Caso se encontrem a reportar uma ocorrência relativamente a um dos serviços deverão ainda indicar: data e hora da ocorrência, paragem de origem e destino da viagem e descrição da ocorrência.
+3 - Poderão ainda utilizar como canal de apoio o seguinte endereço de e-mail [número], devendo para o efeito indicar os seguintes dados: nome, contacto telefónico, morada de residência, motivo de contacto. Caso se encontrem a reportar uma ocorrência relativamente a um dos serviços deverão ainda indicar: data e hora da ocorrência, paragem de origem e destino da viagem e descrição da ocorrência.
 
 ###### Artigo 32.º — Proteção de dados pessoais
 
@@ -771,7 +773,7 @@ Os dados pessoais tratados pela CIMBAL neste âmbito são, caso aplicável, o se
 
 Os dados serão conservados durante o período de execução do contrato de prestação de serviços e, após o termo deste período, pelo tempo estritamente necessário ao cumprimento das obrigações legais a que a CIMBAL estiver adstrita, nomeadamente, em matéria fiscal.
 
-Nos termos da legislação aplicável, os titulares dos dados têm direito de acesso, retificação, apagamento, limitação do tratamento, de obter informação sobre os destinatários dos dados, através do responsável pelo tratamento, de portabilidade dos dados, de oposição e de retirar o consentimento prestado, caso aplicável, a qualquer momento, sem comprometer a licitude do tratamento efetuado com base no consentimento previamente dado. Têm ainda direito a receber uma resposta do responsável pelo tratamento nos prazos legais e a serem informados de qualquer violação de dados, bem como, direito a apresentar reclamação perante a Comissão Nacional de Proteção de Dados (CNPD) ou de recorrer aos tribunais comuns. Os direitos podem ser exercidos junto da CIMBAL através do Encarregado de Proteção de Dados designado, via postal para a morada Praceta Rainha D. Leonor, n.º 1, 7800-431 Beja ou via e-mail para o endereço cimbal@cimbal.org.pt
+Nos termos da legislação aplicável, os titulares dos dados têm direito de acesso, retificação, apagamento, limitação do tratamento, de obter informação sobre os destinatários dos dados, através do responsável pelo tratamento, de portabilidade dos dados, de oposição e de retirar o consentimento prestado, caso aplicável, a qualquer momento, sem comprometer a licitude do tratamento efetuado com base no consentimento previamente dado. Têm ainda direito a receber uma resposta do responsável pelo tratamento nos prazos legais e a serem informados de qualquer violação de dados, bem como, direito a apresentar reclamação perante a Comissão Nacional de Proteção de Dados (CNPD) ou de recorrer aos tribunais comuns. Os direitos podem ser exercidos junto da CIMBAL através do Encarregado de Proteção de Dados designado, via postal para a morada Praceta [morada], [morada] Beja ou via e-mail para o endereço [número]
 
 ___
 
@@ -873,9 +875,9 @@ O tratamento dos dados constantes respeitará a legislação em vigor em matéri
 
 Titulares dos dados: São titulares dos dados pessoais as pessoas singulares que utilizem o serviço de Transporte Público Flexível do Baixo Alentejo, disponibilizado pela CIMBAL, bem como os seus encarregados de educação, no caso de menores de idade.
 
-Responsável pelo tratamento dos dados: Comunidade Intermunicipal do Baixo Alentejo (CIMBAL), com sede na Praceta Rainha D. Leonor, n.º 1, 7800-431 Beja, e-mail: cimbal@cimbal.pt, telefone: 284 310 160, NIPC 509 761 534.
+Responsável pelo tratamento dos dados: Comunidade Intermunicipal do Baixo Alentejo (CIMBAL), com sede na Praceta Rainha D. Leonor, n.º 1, 7800-431 Beja, e-mail: [número], telefone: [número], NIPC [número].
 
-Encarregado de Proteção de Dados: Encarregado de Proteção de Dados da Comunidade Intermunicipal do Baixo Alentejo, Praceta Rainha D. Leonor, n.º 1, Apartado 70, 7801-953 Beja, e-mail: cimbal@cimbal.org.pt.
+Encarregado de Proteção de Dados: Encarregado de Proteção de Dados da Comunidade Intermunicipal do Baixo Alentejo, Praceta [morada], Apartado 70, [morada] Beja, e-mail: [número].
 
 Finalidades do tratamento: Gestão da prestação do serviço de Transporte Público Flexível do Baixo Alentejo (TPF); Desenvolvimento de estatísticas sobre a utilização do serviço; Avaliação da qualidade do serviço, através de inquéritos de satisfação.
 
@@ -889,7 +891,7 @@ Transmissão de dados pessoais: Os dados pessoais constantes poderão ser transm
 
 Prazo de conservação dos dados pessoais: Os dados pessoais serão tratados pela CIMBAL durante o período de execução do contrato de prestação de serviços de transporte e, após o termo deste período, pelo tempo estritamente necessário ao cumprimento das obrigações legais, a que a CIMBAL estiver adstrita, período após o qual serão eliminados.
 
-Direitos dos titulares dos dados: Os titulares dos dados têm direito de acesso (artigo 15.º, do RGPD), de retificação (artigo 16.º, do RGPD), de apagamento (artigo 17.º, do RGPD), de limitação do tratamento (artigo 18.º, do RGPD), de obter informação sobre os destinatários dos dados, através do responsável pelo tratamento (artigo 19.º, do RGPD), de portabilidade dos dados (artigo 20.º, do RGPD), de oposição (artigo 21.º, do RGPD) e de retirar o consentimento, a qualquer momento, sem comprometer a licitude do tratamento efetuado com base no consentimento previamente dado. Têm ainda direito a receber uma resposta do responsável pelo tratamento nos prazos legais e a serem informados de qualquer violação de dados, bem como, direito a apresentar reclamação perante a Comissão Nacional de Proteção de Dados (CNPD) através do sítio www.cnpd.pt., ou por carta dirigida para a Av. D. Carlos I, 134, 1.º, 1200-651 Lisboa e os contactos de telefone: 213 928 400, fax: 213 976 832, e-mail geral@cnpd.pt ou de recorrer aos tribunais comuns.
+Direitos dos titulares dos dados: Os titulares dos dados têm direito de acesso (artigo 15.º, do RGPD), de retificação (artigo 16.º, do RGPD), de apagamento (artigo 17.º, do RGPD), de limitação do tratamento (artigo 18.º, do RGPD), de obter informação sobre os destinatários dos dados, através do responsável pelo tratamento (artigo 19.º, do RGPD), de portabilidade dos dados (artigo 20.º, do RGPD), de oposição (artigo 21.º, do RGPD) e de retirar o consentimento, a qualquer momento, sem comprometer a licitude do tratamento efetuado com base no consentimento previamente dado. Têm ainda direito a receber uma resposta do responsável pelo tratamento nos prazos legais e a serem informados de qualquer violação de dados, bem como, direito a apresentar reclamação perante a Comissão Nacional de Proteção de Dados (CNPD) através do sítio www.cnpd.pt., ou por carta dirigida para a Av. [morada], [morada] Lisboa e os contactos de telefone: [número], fax: [número], e-mail geral@cnpd.pt ou de recorrer aos tribunais comuns.
 
 Outras informações: A comunicação dos dados pessoais neste procedimento é necessária para a prossecução das finalidades a que o mesmo se destina. Caso não forneça os dados o seu pedido ou pretensão não poderá ser tratado. Não existem decisões automatizadas, nem a definição de perfis. Para além do cumprimento da obrigação legal de tratamento para arquivo, não haverá tratamento posterior dos dados pessoais para finalidades distintas das que presidiram à recolha. Qualquer violação de dados pessoais suscetíveis de implicar um elevado risco para os direitos e liberdades das pessoas singulares será levada a conhecimento do titular no prazo legal.
 
@@ -902,7 +904,7 @@ Outras informações: A comunicação dos dados pessoais neste procedimento é n
 
 | Município | Lugares Servidos (Período escolar) | Lugares Servidos (Período não escolar) |
 | --- | --- | --- |
-| Almodôvar | Almodôvar, Rosário, A-dos-Neves, Monte Soeiras, S. Barnabé, Felizes, Corte Figueira, Dogueno, Santa Cruz, Fonte Ferrenha, Curvatos, Monte Mestras, Monte Charruas | Almodôvar, A-dos-Neves, Porteirinhos, Monte dos Mestres, Santa Clara-a-Nova, Gomes Aires, Sinceira Grande, Corte Zorrinho, Aldeia dos Fernandes, Monte Soeiras, S. Barnabé, Felizes, Corte Figueira, Dogueno, Santa Cruz, Fonte Ferrenha, Curvatos, Monte Mestras, Monte Charruas, Rosário |
+| Almodôvar | Almodôvar, Rosário, A-dos-Neves, Monte Soeiras, S. Barnabé, Felizes, Corte Figueira, Dogueno, Santa Cruz, Fonte Ferrenha, Curvatos, Monte Mestras, Monte Charruas | Almodôvar, A-dos-Neves, Porteirinhos, Monte dos Mestres, Santa Clara-a-Nova, [nome], Sinceira Grande, Corte Zorrinho, Aldeia dos Fernandes, Monte Soeiras, S. Barnabé, Felizes, Corte Figueira, Dogueno, Santa Cruz, Fonte Ferrenha, Curvatos, Monte Mestras, Monte Charruas, Rosário |
 | Aljustrel | Aljustrel, Carregueiro, Ervidel, Ermidas do Sado (*) | Aljustrel, Carregueiro, Ervidel, Ermidas do Sado (*) |
 | Alvito | Alvito, Vila Nova da Baronia | Alvito, Vila Nova da Baronia |
 | Barrancos | Barrancos | Barrancos |

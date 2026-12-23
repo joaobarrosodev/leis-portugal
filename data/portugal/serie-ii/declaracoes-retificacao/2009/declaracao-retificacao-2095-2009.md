@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Foi publicado no Diário da República, 2.ª série, n.º 156, de 13 de Agosto de 2009, o contrato n.º 250/2009, outorgado entre o Ministério da Educação e o Município de Monção, que define as condições de transferência, para o Município das atribuições a que se referem as alíneas a), c) e d) do artigo 2.º do [Decreto-Lei n.º 144/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2008-454796), de 28 de Julho, com a seguinte inexactidão, que ora se rectifica.
 
-Assim, na nota ao n.º 1 do anexo n.º 3 onde se lê «O edifício da ex-EBI de Pias passa para a posse da Câmara Municipal de Melgaço.» deve ler-se «O edifício da ex-EBI de Pias passa para a posse da Câmara Municipal de Monção.».
+Assim, na nota ao n.º 1 do anexo n.º 3 onde se lê «O edifício da ex-[nome] passa para a posse da Câmara Municipal de Melgaço.» deve ler-se «O edifício da ex-[nome] passa para a posse da Câmara Municipal de Monção.».
 
 17 de Agosto de 2009. - A Chefe de Gabinete da Ministra da Educação, Maria José Morgado.
 

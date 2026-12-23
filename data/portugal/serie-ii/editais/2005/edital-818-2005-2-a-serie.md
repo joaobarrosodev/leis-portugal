@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 818/2005 (2.ª série)
 
-Edital n.º 818/2005 (2.ª série). - Concurso de acesso ao 2.º ciclo das licenciaturas bietápicas para estudantes nas condições definidas nas alíneas a) e b3) da [Portaria n.º 413-A/98](https://diariodarepublica.pt/dr/detalhe/portaria/413-a-1998-429596), de 17 de Julho, com as alterações introduzidas pela [Portaria n.º 533-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/533-a-1999-147873), de 22 de Julho. - A Prof.ª Doutora Idalina de Jesus Domingos, vice-presidente do Instituto Politécnico de Viseu, faz saber que se encontra aberto concurso para acesso ao 2.º ciclo das licenciaturas bietápicas dos seguintes cursos, nos termos da [Portaria n.º 413-A/98](https://diariodarepublica.pt/dr/detalhe/portaria/413-a-1998-429596), de 17 de Julho, com as alterações introduzidas pela [Portaria n.º 533-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/533-a-1999-147873), de 22 de Julho. As candidaturas e demais actos decorrerão nos prazos abaixo mencionados:
+Edital n.º 818/2005 (2.ª série). - Concurso de acesso ao 2.º ciclo das licenciaturas bietápicas para estudantes nas condições definidas nas alíneas a) e b3) da [Portaria n.º 413-A/98](https://diariodarepublica.pt/dr/detalhe/portaria/413-a-1998-429596), de 17 de Julho, com as alterações introduzidas pela [Portaria n.º 533-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/533-a-1999-147873), de 22 de Julho. - A Prof.ª [nome], vice-presidente do Instituto Politécnico de Viseu, faz saber que se encontra aberto concurso para acesso ao 2.º ciclo das licenciaturas bietápicas dos seguintes cursos, nos termos da [Portaria n.º 413-A/98](https://diariodarepublica.pt/dr/detalhe/portaria/413-a-1998-429596), de 17 de Julho, com as alterações introduzidas pela [Portaria n.º 533-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/533-a-1999-147873), de 22 de Julho. As candidaturas e demais actos decorrerão nos prazos abaixo mencionados:
 
 Estudantes nas condições definidas na alínea a) do artigo 13.º - estudantes que tenham concluído o 1.º ciclo do curso na Escola Superior de Tecnologia e Gestão de Lamego (ESTGL) até ao ano lectivo de 2004-2005, inclusive:
 

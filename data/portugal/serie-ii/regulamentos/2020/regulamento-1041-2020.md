@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2209,7 +2211,7 @@ Cadeiras:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2020/11/227000000/0035400412.pdf)
 
-Cadeira Gonçalo em aço (modelo 5008) com assento e encosto metálico ou assento em contraplacado marítimo à cor RAL 7036, 3005 ou 9004;
+[nome] em aço (modelo 5008) com assento e encosto metálico ou assento em contraplacado marítimo à cor RAL 7036, 3005 ou 9004;
 
 Cadeira em ratán à cor preto ou castanho-escuro;
 

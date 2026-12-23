@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2167769:por
 title: Declaração de Rectificação n.º 734/2011
 short_title: null
-summary: Rectifica o despacho (extracto) n.º 6104/2011, referente ao Doutor José Manuel González Meijome
+summary: Rectifica o despacho (extracto) n.º 6104/2011, referente ao Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 734/2011
 
-Por ter saído com inexactidão, no Diário da República, 2.ª série, n.º 69, de 7 de Abril de 2011, a p. 16 138, referente ao Doutor José Manuel González Meijome, o despacho (extracto) n.º 6104/2011, rectifica-se que onde se lê «na categoria de Professor Auxiliar» deve ler-se «na categoria de professor associado».
+Por ter saído com inexactidão, no Diário da República, 2.ª série, n.º 69, de 7 de Abril de 2011, a p. [número], referente ao Doutor [nome], o despacho (extracto) n.º 6104/2011, rectifica-se que onde se lê «na categoria de Professor Auxiliar» deve ler-se «na categoria de professor associado».
 
 8 de Abril de 2011. - O Director de Serviços, Luís Carlos Ferreira Fernandes.
 

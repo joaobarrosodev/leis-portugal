@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,48 +88,48 @@ validation:
 
 # Portaria n.º 1905/2001 (2.ª série)
 
-Portaria n.º 1905/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada promover ao posto de aspirante a oficial os cadetes do curso Valm Magalhães Corrêa que concluíram com aproveitamento o 4.º ano da Escola Naval, pela ordem que vão indicados, a contar de 10 de Setembro de 2001, nos termos do artigo 195.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
+Portaria n.º 1905/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada promover ao posto de aspirante a oficial os cadetes do curso [nome] que concluíram com aproveitamento o 4.º ano da Escola Naval, pela ordem que vão indicados, a contar de 10 de Setembro de 2001, nos termos do artigo 195.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
 
-20596, Ricardo Filipe Pereira Batista (EN-MEC).
+[número], [nome] (EN-MEC).
 
-20097, Miguel Jacinto Morais (EN-MEC).
+[número], [nome] (EN-MEC).
 
-21196, José Pedro Rasteiro da Piedade (AN).
+[número], [nome] (AN).
 
-22796, António Miguel Lopes de Oliveira (EN-MEC).
+[número], [nome] (EN-MEC).
 
-20896, Nélson da Silva Serralha Gonçalves (AN).
+[número], [nome] (AN).
 
-23296, Bruno Alexandre Soares Mercier (AN).
+[número], [nome] (AN).
 
-21796, Artur Jorge Martins Dias Marques.
+[número], [nome].
 
-20597, Pedro Miguel Godinho Almeida e Silva.
+[número], [nome].
 
-20397, Jorge Augusto de Sousa Machado (AN).
+[número], [nome] (AN).
 
-22696, Nuno Manuel Sobral Boavista (EN-AEL).
+[número], [nome] (EN-AEL).
 
-22296, Hugo Alexandre Pinto Ferreira (AN).
+[número], [nome] (AN).
 
-21296, Pedro Alexandre Pereira de Almeida (EN-MEC).
+[número], [nome] (EN-MEC).
 
-20196, Luís Carlos Brandão Marques.
+[número], [nome].
 
-21097, João Frederico Vasconcelos Beleza Vaz.
+[número], [nome].
 
-21896, Ricardo Miguel Abreu Ribeiro de Melo (AN).
+[número], [nome] (AN).
 
-24497, Rui Sérgio Cardoso Fonseca (AN).
+[número], [nome] (AN).
 
-20297, Vânia Filipa Guerreiro de Carvalho.
+[número], [nome].
 
-20497, Nuno Diogo Germino Pinheiro de Almeida Tavares (EN-MEC).
+[número], [nome] (EN-MEC).
 
-22097, Pedro Túlio Loução dos Santos Sobral (EN-MEC).
+[número], [nome] (EN-MEC).
 
-21696, Paulo Alexandre Claro Lourenço.
+[número], [nome].
 
-22797, Rogério Mendes Valente.
+[número], [nome].
 
 9 de Novembro de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 413/2011
 
 Para os devidos efeitos rectifica-se o aviso n.º 27581/2010, publicado no Diário da República, 2.ª série, n.º 251, de 29 de Dezembro de 2010, referente à celebração de vários contratos de trabalho em funções públicas, na modalidade de contrato de trabalho por tempo indeterminado, para a categoria de bombeiro de 3.ª classe, da carreira de bombeiro municipal.
 
-Assim, onde se lê «João Manuel Martins Belela» deve ler-se «João Miguel Martins Belela».
+Assim, onde se lê «[nome]» deve ler-se «[nome]».
 
 24 de Janeiro de 2011. - O Vice-Presidente da Câmara, Rogério Conceição Bacalhau Coelho.
 

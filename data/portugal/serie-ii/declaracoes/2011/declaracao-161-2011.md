@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 161/2011
 
-Declara-se que fica sem efeito a inclusão de Ilda Pais Santos Aveiro Silva, chefe de serviços da administração escolar do Agrupamento de Escolas de António Nobre, no Diário da República, n.º 199, de 29 de Agosto de 2003 (Aviso n.º 9054/2003 da 2.ª série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], chefe de serviços da administração escolar do Agrupamento de Escolas de António Nobre, no Diário da República, n.º 199, de 29 de Agosto de 2003 (Aviso n.º 9054/2003 da 2.ª série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 2011-05-31. - O Presidente do Conselho Directivo, Francisco Bandeira.
 

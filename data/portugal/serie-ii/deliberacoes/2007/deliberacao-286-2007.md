@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1659234:por
 title: Deliberação n.º 286/2007
 short_title: null
-summary: Nomeação de José Luís Pinto Duarte como chefe de serviço de pneumologia, da carreira médica hospitalar
+summary: Nomeação de [nome] como chefe de serviço de pneumologia, da carreira médica hospitalar
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,6 +100,6 @@ validation:
 
 # Deliberação n.º 286/2007
 
-Por deliberação de 4 de Janeiro de 2007 do conselho de administração deste Hospital, foi José Luís Pinto Duarte nomeado definitivamente, precedendo concurso de acesso limitado, na categoria de chefe de serviço de pneumologia, da carreira médica hospitalar, do quadro de pessoal do Hospital Garcia de Orta, E. P. E., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, e alterado pelas Portarias n.os [674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, [988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e [1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro.
+Por deliberação de 4 de Janeiro de 2007 do conselho de administração deste Hospital, foi [nome] nomeado definitivamente, precedendo concurso de acesso limitado, na categoria de chefe de serviço de pneumologia, da carreira médica hospitalar, do quadro de pessoal do Hospital Garcia de Orta, E. P. E., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, e alterado pelas Portarias n.os [674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, [988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e [1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro.
 
 30 de Janeiro de 2007. - O Presidente do Conselho de Administração, Álvaro Carvalho.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,7 +137,7 @@ Desta forma e considerando que, nos termos da [Lei n.º 159/99](https://diarioda
 
 I - Deficiência
 
-1 - Apoio no pagamento de passes sociais para munícipes oriundos de VRSA, portadores de deficiência, que frequentem a Fundação Irene Rolo, Associação de Saúde Mental do Algarve (ASMAL) ou outras que desempenhem funções na área da deficiência;
+1 - Apoio no pagamento de passes sociais para munícipes oriundos de VRSA, portadores de deficiência, que frequentem a Fundação [nome], Associação de Saúde Mental do Algarve (ASMAL) ou outras que desempenhem funções na área da deficiência;
 
 2 - Apoio no pagamento de sessões de terapia da fala;
 
@@ -301,7 +303,7 @@ l) Declaração de compromisso de honra a comprovar os rendimentos auferidos ou 
 
 I - Deficiência
 
-1 - Apoio no pagamento de passes sociais para munícipes oriundos de VRSA, portadores de deficiência, que frequentem a Fundação Irene Rolo, Associação de Saúde Mental do Algarve (ASMAL) ou outras que desempenhem funções na área da deficiência.
+1 - Apoio no pagamento de passes sociais para munícipes oriundos de VRSA, portadores de deficiência, que frequentem a Fundação [nome], Associação de Saúde Mental do Algarve (ASMAL) ou outras que desempenhem funções na área da deficiência.
 
 a) São considerados para atribuição deste apoio, todos os munícipes que, para além de fazerem entrega dos documentos referidos no artigo 8.º, façam ainda prova de:
 

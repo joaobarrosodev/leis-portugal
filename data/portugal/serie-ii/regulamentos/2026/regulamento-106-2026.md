@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1031758729:por
 title: Regulamento n.º 106/2026
 short_title: null
-summary: Regulamento para atribuição do prémio Professor Domingos José da Silva Cravo.
+summary: Regulamento para atribuição do prémio Professor [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,23 +130,23 @@ validation:
 
 # Regulamento n.º 106/2026
 
-Regulamento para atribuição do Prémio Professor Domingos José da Silva Cravo
+Regulamento para atribuição do Prémio Professor Domingos [nome]
 
-O Prémio Professor Domingos José da Silva Cravo, homenageando a memória da personalidade em cujo nome se institui, visa distinguir e incentivar a produção e a publicação de trabalhos científicos originais, na área da contabilidade, que mereçam o reconhecimento generalizado, neste domínio científico e pelas comunidades em que se inscrevem.
+O Prémio Professor Domingos [nome], homenageando a memória da personalidade em cujo nome se institui, visa distinguir e incentivar a produção e a publicação de trabalhos científicos originais, na área da contabilidade, que mereçam o reconhecimento generalizado, neste domínio científico e pelas comunidades em que se inscrevem.
 
-Domingos José da Silva Cravo foi um ilustre professor e estudante do Instituto Superior de Contabilidade e Administração da Universidade de Aveiro (ISCA-UA) ao qual dedicou toda a sua vida académica e profissional com exemplar compromisso. Reconhecido pela sua inteligência, espírito inovador e qualidades de liderança, deixou uma marca indelével na comunidade académica. Era amplamente considerado um docente visionário e um pensador crítico, com valiosas contribuições para a Teoria da Contabilidade e para o Ensino da Contabilidade.
+[nome] foi um ilustre professor e estudante do Instituto Superior de Contabilidade e Administração da Universidade de Aveiro (ISCA-UA) ao qual dedicou toda a sua vida académica e profissional com exemplar compromisso. Reconhecido pela sua inteligência, espírito inovador e qualidades de liderança, deixou uma marca indelével na comunidade académica. Era amplamente considerado um docente visionário e um pensador crítico, com valiosas contribuições para a Teoria da Contabilidade e para o Ensino da Contabilidade.
 
 O seu vasto saber, aliado às suas qualidades pessoais e profissionais, permitiu-lhe destacar-se com inexcedível mérito e rigor no exercício das funções de Técnico Oficial de Contas, atualmente Contabilista Certificado, e de Revisor Oficial de Contas. Colaborou, ainda, ativamente com as Ordens Profissionais que regulam estas profissões, tendo sido ainda membro e Presidente da Comissão de Normalização Contabilística. A sua reconhecida notoriedade permitiu-lhe, igualmente, ser nomeado Representante de Portugal em Bruxelas no processo de convergência da normalização contabilística no seio da União Europeia. Os trabalhos desenvolvidos culminaram, a nível nacional, no Sistema de Normalização Contabilística.
 
-É, pois, com o intuito de divulgar a respetiva obra e o mérito do Prof. Domingos Cravo, enquanto ilustre pedagogo, que a Universidade de Aveiro (UA), através da unidade orgânica de ensino e investigação do ISCA-UA e em parceria com a Ordem dos Revisores Oficiais de Contas (OROC) e a Ordem dos Contabilistas Certificados (OCC), elaboram o presente Regulamento.
+É, pois, com o intuito de divulgar a respetiva obra e o mérito do Prof. [nome], enquanto ilustre pedagogo, que a Universidade de Aveiro (UA), através da unidade orgânica de ensino e investigação do ISCA-UA e em parceria com a Ordem dos Revisores Oficiais de Contas (OROC) e a Ordem dos Contabilistas Certificados (OCC), elaboram o presente Regulamento.
 
 Nesta conformidade, após as devidas pronúncias dos órgãos competentes, promovida a consulta pública do respetivo projeto de Regulamento, nos termos do n.º 3 do artigo 110.º do Regime Jurídico das Instituições do Ensino Superior, aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, de harmonia com a alínea c) do n.º 3 do artigo 100.º e do artigo 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua versão atualizada, e de acordo com o disposto na alínea m) do n.º 3 do artigo 23.º dos Estatutos da Universidade de Aveiro, homologados pelo [Despacho Normativo n.º 2/2025](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/2-2025-905624756), publicado no Diário da República, 2.ª série, n.º 22, de 31 de janeiro, e no artigo 6.º do Estatuto da Ordem dos Revisores Oficiais de Contas, aprovado pela [Lei n.º 140/2015](https://diariodarepublica.pt/dr/detalhe/lei/140-2015-70196967), de 7 de setembro, com as alterações introduzidas pela [Lei n.º 99-A/2021](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), de 31 de dezembro, e pela [Lei n.º 79/2023](https://diariodarepublica.pt/dr/detalhe/lei/79-2023-808125336), de 20 de dezembro, e no artigo 3.º do [Decreto-Lei n.º 452/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/452-1999-693823), de 5 de novembro, que aprovou o Estatuto da Câmara dos Técnicos Oficiais de Contas, alterado pelo [Decreto-Lei n.º 310/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2009-483145), de 26 de outubro, pela [Lei n.º 139/2015](https://diariodarepublica.pt/dr/detalhe/lei/139-2015-70196966), de 7 de setembro, que transforma a Ordem dos Técnicos Oficiais de Contas em Ordem dos Contabilistas Certificados, e altera o respetivo Estatuto, e pelas leis números 119/2019, de 18 de setembro, 12/2022, de 27 de junho, 24-D/2022, de 30 de dezembro e n.º 68/2023, de 7 de dezembro da Ordem dos Contabilistas Certificados, é aprovado o:
 
-Regulamento do Prémio Professor Domingos José da Silva Cravo
+Regulamento do Prémio Professor Domingos [nome]
 
 ###### Artigo 1.º — Objeto
 
-1 - O presente Regulamento tem como objeto estabelecer as normas e condições referentes à atribuição do Prémio Professor Domingos José da Silva Cravo.
+1 - O presente Regulamento tem como objeto estabelecer as normas e condições referentes à atribuição do Prémio Professor Domingos [nome].
 
 2 - O Prémio visa galardoar, bianualmente, trabalhos originais e inéditos na área científica da Contabilidade, áreas emergentes e relacionadas, podendo ser de natureza teórica ou teórico-prática, em língua portuguesa ou inglesa, nos termos consagrados no presente Regulamento.
 

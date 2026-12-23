@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -3244,13 +3246,13 @@ d) Gerir a relação administrativa com as famílias, em articulação com o Ser
 
 e) Elaborar e manter atualizados os sistemas de informação sobre a comunidade escolar, os apoios prestados e os programas educativos municipais, e produzir relatórios periódicos de avaliação da gestão da rede escolar para os órgãos municipais e para as entidades de tutela.
 
-###### Artigo 106.º — Secções de Apoio Administrativo Educacional (Escola Dr. Mário Fonseca, Escola de Lousada, Escola de Lousada Este e Escola de Lousada Oeste) (SAAMF)
+###### Artigo 106.º — Secções de Apoio Administrativo Educacional (Escola Dr. Mário [nome], Escola de Lousada, Escola de Lousada Este e Escola de Lousada Oeste) (SAAMF)
 
-1 - Sem prejuízo das competências comuns aos serviços municipais, as Secções de Apoio Administrativo Educacional (Escola Dr. Mário Fonseca, Escola de Lousada, Escola de Lousada Este e Escola de Lousada Oeste) têm por missão assegurar o apoio administrativo de proximidade aos estabelecimentos de ensino básico e secundário do concelho, garantindo a ligação operacional entre cada agrupamento escolar e o Serviço de Gestão Educativa em matéria de expediente, apoio à ação social escolar e gestão corrente das instalações.
+1 - Sem prejuízo das competências comuns aos serviços municipais, as Secções de Apoio Administrativo Educacional (Escola Dr. Mário [nome], Escola de Lousada, Escola de Lousada Este e Escola de Lousada Oeste) têm por missão assegurar o apoio administrativo de proximidade aos estabelecimentos de ensino básico e secundário do concelho, garantindo a ligação operacional entre cada agrupamento escolar e o Serviço de Gestão Educativa em matéria de expediente, apoio à ação social escolar e gestão corrente das instalações.
 
-2 - Compete, em especial, às Secções de Apoio Administrativo Educacional (Escola Dr. Mário Fonseca, Escola de Lousada, Escola de Lousada Este e Escola de Lousada Oeste):
+2 - Compete, em especial, às Secções de Apoio Administrativo Educacional (Escola Dr. Mário [nome], Escola de Lousada, Escola de Lousada Este e Escola de Lousada Oeste):
 
-a) SAAMF - Secção de Apoio Administrativo Dr. Mário Fonseca, responsável pelo apoio administrativo, gestão de expediente e articulação com a ação social escolar do agrupamento Dr. Mário Fonseca;
+a) SAAMF - Secção de Apoio Administrativo Dr. [nome], responsável pelo apoio administrativo, gestão de expediente e articulação com a ação social escolar do agrupamento Dr. [nome];
 
 b) SAAL - Secção de Apoio Administrativo Lousada, responsável pelo apoio administrativo, gestão de expediente e articulação com a ação social escolar do agrupamento de Lousada;
 
@@ -3588,7 +3590,7 @@ h) Desenvolver ações de prevenção, sensibilização e promoção da saúde p
 
 i) Assegurar a intervenção psicológica/primeiros socorros psicológicos em situações de emergência, calamidade ou catástrofe, assegurando apoio psicológico aos munícipes afetados e colaborando na implementação de medidas de recuperação psicossocial da comunidade em articulação com o Serviço Municipal de Proteção Civil;
 
-j) Colaborar com os serviços municipais de ação social e com as estruturas de apoio especializado às vítimas, designadamente o Serviço Flor de Lis e Comissão de Proteção de Crianças e Jovens em Perigo (CPCJ), na avaliação, acompanhamento psicológico e encaminhamento de vítimas de violência doméstica e de outras formas de violência, contribuindo para a sua proteção, recuperação e reintegração social;
+j) Colaborar com os serviços municipais de ação social e com as estruturas de apoio especializado às vítimas, designadamente o Serviço [nome] de Proteção de Crianças e Jovens em Perigo (CPCJ), na avaliação, acompanhamento psicológico e encaminhamento de vítimas de violência doméstica e de outras formas de violência, contribuindo para a sua proteção, recuperação e reintegração social;
 
 k) Participar em equipas multidisciplinares e redes de intervenção social e comunitária, assegurando apoio técnico especializado no âmbito da psicologia e contribuindo para a definição e implementação de estratégias de promoção do bem-estar e da saúde mental da população;
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:223473285:por
 title: Deliberação n.º 1097/2023
 short_title: null
-summary: Designação em regime de substituição de Sophie Vaz Patrício no cargo de chefe da Divisão de Cooperação e Promoção
-  da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+summary: Designação em regime de substituição de [nome] no cargo de chefe da Divisão de Cooperação e Promoção da Comissão
+  de Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 1097/2023
 
-Deliberação de nomeação: Considerando que se encontra vago, por cessação da comissão de serviço da anterior titular, o lugar de Chefe de Divisão de Cooperação e Promoção, cargo de direção intermédia de 2.º grau, e que importa assegurar a coordenação e a regular prossecução das competências cometidas a esta unidade orgânica, designo, nos termos do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, a licenciada Sophie Vaz Patrício, técnica superior, para exercer, em regime de substituição, o cargo de Chefe de Divisão de Cooperação e Promoção na Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P. A designada possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as competências e objetivos do serviço, conforme é evidenciado na nota curricular anexa à presente deliberação.
+Deliberação de nomeação: Considerando que se encontra vago, por cessação da comissão de serviço da anterior titular, o lugar de Chefe de Divisão de Cooperação e Promoção, cargo de direção intermédia de 2.º grau, e que importa assegurar a coordenação e a regular prossecução das competências cometidas a esta unidade orgânica, designo, nos termos do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, a licenciada [nome], técnica superior, para exercer, em regime de substituição, o cargo de Chefe de Divisão de Cooperação e Promoção na Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P. A designada possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as competências e objetivos do serviço, conforme é evidenciado na nota curricular anexa à presente deliberação.
 
 A presente nomeação produz efeitos a 15 de setembro de 2023.
 
@@ -95,26 +97,6 @@ A presente nomeação produz efeitos a 15 de setembro de 2023.
 
 Nota Curricular
 
-Dados Pessoais:
-
-Nome: Sophie Vaz Patrício
-
-Data de nascimento: [data]
-
-Habilitações Académicas:
-
-Mestrado em Gestão - Faculdade de Economia da Universidade de Coimbra (2014-2016).
-
-Licenciatura em Administração Público-Privada - Faculdade de Direito da Universidade De Coimbra (2011-2014).
-
-Experiência profissional:
-
-Data e cargos e/ou funções desempenhadas relevantes:
-
-Técnica Superior na Direção de Serviços de Desenvolvimento Regional da CCDRC (01/05/2019 - presente)
-
-Prestação de serviços na Direção de Serviços de Desenvolvimento Regional da CCDRC (07/06/2016 - 30/04/2019)
-
-Estágio curricular na Direção de Serviços de Desenvolvimento Regional da CCDRC (1/02/2016 - 6/06/2016)
+[…]
 
 316956933

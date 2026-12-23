@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Deliberação n.º 343/2004. - Por deliberação do Conselho Superior do Ministério Público de 16 de Julho de 2003, complementada pela deliberação de 20 de Janeiro de 2004:
 
-Licenciado Paulo Armínio de Oliveira e Sá, procurador-geral-adjunto - nomeado, em comissão de serviço, vogal do Conselho Consultivo da Procuradoria-Geral da República, com efeitos a partir de 15 de Março de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+Licenciado [nome], procurador-geral-adjunto - nomeado, em comissão de serviço, vogal do Conselho Consultivo da Procuradoria-Geral da República, com efeitos a partir de 15 de Março de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 Prazo para aceitação da nomeação - 5 dias.
 

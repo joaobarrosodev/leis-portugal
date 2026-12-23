@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ Torna público que, por deliberação tomada por esta Câmara Municipal, na reun
 
 Para constar e cumprimento do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, se publica este e outros de igual teor que vão ser afixados nos lugares de estilo.
 
-E eu, Leonel Marques Ferreira, chefe da Divisão de Administração Geral, o subscrevi.
+E eu, [nome], chefe da Divisão de Administração Geral, o subscrevi.
 
 29 de Dezembro de 2000. - A Presidente da Câmara, em exercício, Maria Eulália da Silva Teixeira.

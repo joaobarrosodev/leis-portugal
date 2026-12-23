@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 26/2002 (2.ª série)
 
-Edital n.º 26/2002 (2.ª série). - 1 - Maria de Fátima Carvalho Rosado, directora da Escola Superior de Tecnologia da Saúde de Coimbra, faz saber que, na sequência da publicação da [Portaria n.º 1081/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1081-2001-631210), de 5 de Setembro, e em cumprimento do despacho n.º 24 235/2001, publicado em 28 de Novembro de 2001, vai a Escola Superior de Tecnologia da Saúde de Coimbra (ESTESC) realizar concursos especiais - titulares de cursos pós-secundários, ano lectivo de 2001-2002, para os cursos bietápicos de licenciatura em Tecnologias da Saúde abaixo indicados:
+Edital n.º 26/2002 (2.ª série). - 1 - [nome], directora da Escola Superior de Tecnologia da Saúde de Coimbra, faz saber que, na sequência da publicação da [Portaria n.º 1081/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1081-2001-631210), de 5 de Setembro, e em cumprimento do despacho n.º 24 235/2001, publicado em 28 de Novembro de 2001, vai a Escola Superior de Tecnologia da Saúde de Coimbra (ESTESC) realizar concursos especiais - titulares de cursos pós-secundários, ano lectivo de 2001-2002, para os cursos bietápicos de licenciatura em Tecnologias da Saúde abaixo indicados:
 
 Análises Clínicas e Saúde Pública - duas vagas;
 
@@ -114,22 +116,22 @@ As matrículas e inscrição terão lugar na sede da ESTESC nos dias 21 e 22 de 
 
 3 - Júri:
 
-Presidente - Professor-Adjunto Graciano do Nascimento Nobre Paulo.
+Presidente - Professor-Adjunto [nome].
 
 Vogais efectivos:
 
-Professora-adjunta Zaida Moreira dos Santos Chieira Mariano Pego.
+Professora-adjunta [nome].
 
-Assistente Margarida Maria Fernandes Serrano.
+Assistente [nome].
 
-Professor-adjunto Jorge Manuel dos Santos Conde.
+Professor-adjunto [nome].
 
-Professor-adjunto Rui Santos Cruz.
+Professor-adjunto [nome].
 
-Professor-adjunto Luís Manuel das Neves Silva Cavalheiro.
+Professor-adjunto [nome].
 
-Professor-adjunto António Carlos Peres Saraiva.
+Professor-adjunto [nome].
 
-Local de candidatura - sede da ESTESC, Rua de 5 de Outubro, apartado 7006, 3040-162 Coimbra (telefone: 239802430; fax : 239813395).
+Local de candidatura - sede da ESTESC, Rua de 5 de Outubro, apartado 7006, 3040-162 Coimbra (telefone: [número]; fax : [número]).
 
 21 de Dezembro de 2001. - A Directora, Maria de Fátima C. Rosado.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,7 +168,7 @@ Notas: (1) O sinal positivo indica um montante a transferir dos centros electrop
 
 (4) O ajustamento de faturação aos comercializadores é determinado pela diferença entre os montantes transferidos pelo ORT para os ORD referentes ao financiamento dos comercializadores, em 2024, nos termos da [Diretiva n.º 14/2024](https://diariodarepublica.pt/dr/detalhe/diretiva/14-2024-864088173), e os montantes efetivamente faturados pelo ORT aos Comercializadores.
 
-(5) O total das transferências dos produtores inclui ainda 7870 euros relativos a acertos de faturação da CF Freixial do ano 2023, que foram devidamente redistribuídos pelos restantes produtores com aplicação de taxa de juro de 2025.
+(5) O total das transferências dos produtores inclui ainda 7870 euros relativos a acertos de faturação da [nome] do ano 2023, que foram devidamente redistribuídos pelos restantes produtores com aplicação de taxa de juro de 2025.
 
 (6) O valor da potência unitária mensal dos produtores (EUR/MVA/mês) considera uma potência de ligação, antes da dedução de 10 MVA e da aplicação do fator de ponderação no tempo, de 12 253 MVA.
 
@@ -194,9 +196,9 @@ Notas: (1) O sinal positivo indica um montante a transferir dos centros electrop
 
 (2) No ano de 2024, a repartição foi aplicada sobre os valores reais de custos com a tarifa social (129,776 milhões de euros), que foi reportada pelos operadores das redes de distribuição à ERSE na informação para efeitos do exercício tarifário de 2026.
 
-(3) O ajustamento de 2024 inclui ainda 7870 euros relativos a acertos de faturação da CF Freixial, incluindo juros.
+(3) O ajustamento de 2024 inclui ainda 7870 euros relativos a acertos de faturação da [nome], incluindo juros.
 
-(4) O cálculo dos juros da coluna (f) incide sobre o ajustamento de 2024, com a aplicação da taxa de juro de 2024 e 2025, e com a aplicação da taxa de juro de 2025 sobre o acerto de faturação de CF Freixial.
+(4) O cálculo dos juros da coluna (f) incide sobre o ajustamento de 2024, com a aplicação da taxa de juro de 2024 e 2025, e com a aplicação da taxa de juro de 2025 sobre o acerto de faturação de [nome].
 
 QUADRO IV
 
@@ -214,12 +216,12 @@ Transferências dos centros eletroprodutores a realizar em 2026
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/993078774/993315451.png) |
 | --- |
 
-Notas: 1 - O sinal positivo indica um montante a transferir dos centros eletroprodutores para a REN. 2 - A coluna (d) inclui o acerto de faturação da CF Freixial, em 2023, redistribuídas pelos restantes produtores. 3 - A desagregação mensal depende dos períodos temporais em que a central esteve com Contrato de Aquisição de Energia, solução transitória para segurança de abastecimento (Acordo) e posterior a esse Acordo.
+Notas: 1 - O sinal positivo indica um montante a transferir dos centros eletroprodutores para a REN. 2 - A coluna (d) inclui o acerto de faturação da [nome], em 2023, redistribuídas pelos restantes produtores. 3 - A desagregação mensal depende dos períodos temporais em que a central esteve com Contrato de Aquisição de Energia, solução transitória para segurança de abastecimento (Acordo) e posterior a esse Acordo.
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/993078774/993315452.png) |
 | --- |
 
-Notas: 1 - O sinal positivo indica um montante a transferir dos centros eletroprodutores para a REN. 2 - A coluna (d) inclui o acerto de faturação da CF Freixial, em 2023, redistribuídas pelos restantes produtores.
+Notas: 1 - O sinal positivo indica um montante a transferir dos centros eletroprodutores para a REN. 2 - A coluna (d) inclui o acerto de faturação da [nome], em 2023, redistribuídas pelos restantes produtores.
 
 QUADRO VI
 
@@ -228,17 +230,17 @@ Detalhe do cálculo dos ajustamentos do financiamento da tarifa social por centr
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/993078774/993315453.png) |
 | --- |
 
-Nota: O sinal positivo indica um montante a transferir dos centros eletroprodutores para o para o gestor global do SEN (REN). O ajustamento de 2024 inclui o acerto de faturação (7 870 euros) da CF Freixial em 2023, incluindo juros.
+Nota: O sinal positivo indica um montante a transferir dos centros eletroprodutores para o para o gestor global do SEN (REN). O ajustamento de 2024 inclui o acerto de faturação (7 870 euros) da [nome] em 2023, incluindo juros.
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/993078774/993315454.png) |
 | --- |
 
-Nota: O sinal positivo indica um montante a transferir dos centros eletroprodutores para o para o gestor global do SEN (REN). O ajustamento de 2024 inclui o acerto de faturação (7 870 euros) da CF Freixial em 2023, incluindo juros.
+Nota: O sinal positivo indica um montante a transferir dos centros eletroprodutores para o para o gestor global do SEN (REN). O ajustamento de 2024 inclui o acerto de faturação (7 870 euros) da [nome] em 2023, incluindo juros.
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/993078774/993315455.png) |
 | --- |
 
-Nota: O sinal positivo indica um montante a transferir dos centros eletroprodutores para o para o gestor global do SEN (REN). O ajustamento de 2024 inclui o acerto de faturação (7 870 euros) da CF Freixial em 2023, incluindo juros.
+Nota: O sinal positivo indica um montante a transferir dos centros eletroprodutores para o para o gestor global do SEN (REN). O ajustamento de 2024 inclui o acerto de faturação (7 870 euros) da [nome] em 2023, incluindo juros.
 
 QUADRO VII
 

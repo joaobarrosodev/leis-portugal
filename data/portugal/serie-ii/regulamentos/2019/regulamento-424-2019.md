@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,11 +184,11 @@ Nos termos do artigo 100.º, do Código do Procedimento Administrativo, o presen
 
 Presidente da Junta de Freguesia: Ricardo Jorge Monteiro Lima.
 
-Secretário: Ricardo Alexandre da Silva Bastos.
+Secretário: [nome].
 
-Tesoureira: Eunice Filipa P. A. C. R. Proença.
+Tesoureira: [nome].
 
-Vogal: Tiago Filipe Vaz Batista.
+Vogal: [nome].
 
 ###### Artigo 4.º — Aprovação
 
@@ -194,7 +196,7 @@ Vogal: Tiago Filipe Vaz Batista.
 
 2 - Como evidência de receção e aprovação da Assembleia de Freguesia, assina em baixo, o seu respetivo presidente, no respetivo espaço em baixo.
 
-Presidente da Assembleia de Freguesia: Albertina Filomena P. Guerreiro.
+Presidente da Assembleia de Freguesia: [nome].
 
 ###### Artigo 5.º — Referência à normalização anterior
 

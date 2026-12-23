@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que os oficiais em seguida mencionados sejam promovidos ao posto que lhes vai indicado, nos termos do n.º 1 do artigo 183.º e da alínea a) do artigo 216.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000) de 25JUN, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30AGO, por satisfazerem as condições gerais e especiais de promoção estabelecidas no artigo 56.º, na alínea e) do n.º 1 do artigo 217.º e no n.º 6 do artigo 254.º do mesmo Estatuto:
 
-Quadro de Oficiais MED
+Quadro de [nome]
 
 Coronel:
 
-TCOR MED ADCN 070973-F Paulo Cruz dos Santos Guerra - CASO.
+TCOR MED ADCN [número] [nome] - CASO.
 
-TCOR MED ADCN 070974-D João Manuel Aires de Barros Silva - IASFA.
+TCOR MED ADCN [número] [nome] - IASFA.
 
-TCOR MED Q 070976-L Jorge Manuel Rocha dos Reis Varandas - CMA.
+TCOR MED Q [número] [nome] - CMA.
 
-Os primeiros dois oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o terceiro oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR MED 063560-L Rui Manuel Vieira Gomes Correia, verificada em 31OUT08.
+Os primeiros dois oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o terceiro oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR MED [número] [nome], verificada em 31OUT08.
 
 Contam a antiguidade e os efeitos administrativos desde 31OUT08.
 

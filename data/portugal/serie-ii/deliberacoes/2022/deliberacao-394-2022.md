@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ O [Decreto-Lei n.º 113/2021](https://diariodarepublica.pt/dr/detalhe/decreto-le
 
 Um dos instrumentos de planeamento da política de saúde mental é o Plano Regional de Saúde Mental, que deve ser elaborado, revisto e promovido pela Coordenação Regional de Saúde Mental.
 
-Neste sentido, o Conselho Diretivo deliberou, sob proposta do Senhor Coordenador Dr. Pedro Morgado, como membros da Coordenação Regional de Saúde Mental, a Senhora Dr.ª Ana Sofia Silva Pinto como Psiquiatra; a Senhora Dr.ª Carla Mafalda Castro Ferreira Martins do Rio como Psiquiatra; o Senhor Francisco Miguel Correia Sampaio como Enfermeiro; a Senhora Dr.ª Otília Queirós como Pedopsiquiatra; a Senhora Dr.ª Sara Cristina de Pina Gonçalves de Sousa como Terapeuta Ocupacional; o Senhor Dr. Rui Manuel Campos Macedo Gonçalves como representante dos Agrupamentos de Centros de Saúde; a Senhora Dr.ª Eunice Donzília Rocha da Silva como Psicóloga; a Senhora Dr.ª Maria Teresa Vieira Dolgner como Assistente Social e a Senhora Dr.ª Maria Cristina de Castro Brito Ramos Paz de Amorim como Responsável pelo Acompanhamento do Plano Regional da Saúde para as Demências.
+Neste sentido, o Conselho Diretivo deliberou, sob proposta do Senhor Coordenador Dr. [nome], como membros da Coordenação Regional de Saúde Mental, a Senhora Dr.ª [nome] como Psiquiatra; a Senhora Dr.ª [nome] como Psiquiatra; o Senhor [nome] como Enfermeiro; a Senhora Dr.ª [nome] como Pedopsiquiatra; a Senhora Dr.ª [nome] como Terapeuta Ocupacional; o Senhor Dr. [nome] como representante dos Agrupamentos de Centros de Saúde; a Senhora Dr.ª [nome] como Psicóloga; a Senhora Dr.ª [nome] como Assistente Social e a Senhora Dr.ª [nome] como Responsável pelo Acompanhamento do Plano Regional da Saúde para as Demências.
 
 Por este meio, o Conselho Diretivo reconhece que os profissionais possuem o perfil, experiência e conhecimentos adequados à prossecução das atribuições da Coordenação Regional de Saúde Mental, estando igualmente dotados da necessária competência e aptidão para o exercício das funções.
 

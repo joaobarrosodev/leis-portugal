@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,14 +146,14 @@ h) Três exemplares detalhados do curriculum vitae e quaisquer outros documentos
 
 10 - Júri do concurso:
 
-Presidente - Jorge Manuel Teixeira de Azevedo, professor catedrático do Departamento de Zootecnia da Universidade de Trás-os-Montes e Alto Douro.
+Presidente - [nome], professor catedrático do Departamento de Zootecnia da Universidade de Trás-os-Montes e Alto Douro.
 
 Vogais efectivos:
 
-Alfredo Jorge Costa Teixeira, professor-coordenador do Departamento de Zootecnia da Escola Superior Agrária de Bragança.
+[nome], professor-coordenador do Departamento de Zootecnia da Escola Superior Agrária de Bragança.
 
-António de Fátima de Melo Antunes Pinto, professor-adjunto do Departamento de Produção Vegetal da Escola Superior Agrária de Viseu.
+[nome], professor-adjunto do Departamento de Produção Vegetal da Escola Superior Agrária de Viseu.
 
-Vogal suplente - Paula Maria dos Reis Correia, professora-adjunta do Departamento de Engenharia das Indústrias Agro-Alimentares.
+Vogal suplente - [nome], professora-adjunta do Departamento de Engenharia das Indústrias Agro-Alimentares.
 
 23 de Outubro de 2002. - O Presidente, João Pedro de Barros.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1129/2005. - Por deliberação do conselho directivo do Instituto Nacional de Medicina Legal (INML) de 28 de Julho de 2005:
 
-Dr. Jorge Henrique Cury - autorizada a rescisão do contrato administrativo de provimento celebrado para frequência do internato complementar de medicina legal, com efeitos a partir de 14 de Junho de 2005.
+Dr. [nome] - autorizada a rescisão do contrato administrativo de provimento celebrado para frequência do internato complementar de medicina legal, com efeitos a partir de 14 de Junho de 2005.
 
 28 de Julho de 2005. - O Vice-Presidente do Conselho Directivo, Bernardes Tralhão.

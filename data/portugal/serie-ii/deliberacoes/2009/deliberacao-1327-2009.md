@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2640026:por
 title: Deliberação n.º 1327/2009
 short_title: null
-summary: Construção da escola básica integrada de Portalegre Agrupamento Cristóvão Falcão
+summary: Construção da escola básica integrada de Portalegre Agrupamento [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,27 +102,27 @@ Certifica, que da acta da reunião ordinária desta Câmara Municipal, realizada
 
 Projectos de Iniciativa Municipal:
 
-611 - Presente informação do DUOM, remetendo Programa de Concurso para a Construção da Escola Básica Integrada de Portalegre "Agrupamento Cristóvão Falcão", Freguesia de S. Lourenço, propondo a aprovação do mesmo e a abertura do respectivo procedimento.
+611 - Presente informação do DUOM, remetendo Programa de Concurso para a Construção da Escola Básica Integrada de Portalegre "Agrupamento [nome]", Freguesia de S. Lourenço, propondo a aprovação do mesmo e a abertura do respectivo procedimento.
 
 A Câmara tomou conhecimento e, conforme previsto na alínea q) do n.º 1, do artigo 64.º, da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18-09, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11-01, deliberou:
 
-a) Aprovar a Abertura de Concurso Limitado de Prévia Qualificação, designado por Construção da Escola Básica Integrada de Portalegre "Agrupamento Cristóvão Falcão", nos termos da informação do DUOM supra-referida.
+a) Aprovar a Abertura de Concurso Limitado de Prévia Qualificação, designado por Construção da Escola Básica Integrada de Portalegre "Agrupamento [nome]", nos termos da informação do DUOM supra-referida.
 
 b) Nomear para Júri do Procedimento os seguintes elementos:
 
 Efectivos:
 
-1) Presidente: Eng.º Eduardo Bilé.
+1) Presidente: Eng.º [nome].
 
-2) Secretário: Eng.º José Mário Calha (que substitui o Presidente).
+2) Secretário: Eng.º [nome] (que substitui o Presidente).
 
-3) Vogal: Dr. José Manuel Figueiredo Gandum.
+3) Vogal: Dr. [nome].
 
 Suplentes:
 
-1) Eng.ª Cristina Pascoal.
+1) Eng.ª [nome].
 
-2) Coordenadora Técnica: Maria Rosalina Morgado.
+2) Coordenadora Técnica: [nome].
 
 A presente deliberação foi tomada por unanimidade.
 

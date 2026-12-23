@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 4027/2005 - AP. - Por deliberação do conselho de administração deste Hospital de 25 de Outubro de 2005, foram nomeados definitivamente, precedendo concurso interno geral de acesso, assistentes administrativos especialistas, com efeitos a partir de 1 de Novembro de 2005, ficando exonerados do lugar que ocupam à data da nova aceitação, os seguintes assistente administrativos principais:
 
-Maria Elisabete Dias Reis.
+[nome].
 
-Maria Isabel Gomes Oliveira Pachão.
+[nome].
 
-Maria Luísa Costa Carvalho, Maria Teresa Mendes da Rocha.
+[nome], [nome].
 
-Rosa do Carmo Monteiro Borges Barbosa.
+[nome].
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

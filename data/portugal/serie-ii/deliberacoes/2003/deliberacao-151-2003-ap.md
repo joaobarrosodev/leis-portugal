@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ validation:
 
 Deliberação n.º 151/2003 - AP. - Por deliberações do conselho de administração da Administração Regional de Saúde do Norte de 20 de Outubro de 2002, foram celebrados contratos de trabalho a termo certo, por ratificação, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, conjugado com o n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e legislação complementar, com os seguintes profissionais:
 
-Fátima Maria Soares Barbosa da Silva, auxiliar de acção médica - com efeitos a 1 de Agosto de 2002.
+[nome], auxiliar de acção médica - com efeitos a 1 de Agosto de 2002.
 
-Emília Maria Alves Almeida, auxiliar de acção médica - com efeitos a 18 de Setembro de 2002.
+[nome], auxiliar de acção médica - com efeitos a 18 de Setembro de 2002.
 
-Juliana Andrea Domingues Ferreira e Vera Lúcia de Sá Lopes, enfermeiras - com efeitos a 2 de Setembro de 2002.
+[nome], enfermeiras - com efeitos a 2 de Setembro de 2002.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

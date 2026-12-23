@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -391,17 +393,17 @@ a) Na ferramenta Access 2007;
 
 b) Na ferramenta Excel 2007;
 
-c) No manuseamento com Tabelas Dinâmicas ("Pivot Tables").
+c) No manuseamento com Tabelas Dinâmicas ("[nome]").
 
 10.2.1.5. - Legislação e bibliografia recomendadas:
 
 a) [Decreto-Lei n.º 232/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1997-641123), de 3 de Setembro, que aprova o Plano Oficial de Contabilidade Pública;
 
-b) "Auditoria Financeira - Teoria e Prática", Baptista da Costa & Associados, Editora Rei dos Livros, 2007, 8.ª Edição;
+b) "Auditoria Financeira - Teoria e Prática", [nome] & Associados, Editora Rei dos Livros, 2007, 8.ª Edição;
 
-c) "Análise Financeira: Vol. I - Técnicas Fundamentais", João Carvalho das Neves, Texto Editora, 2000;
+c) "Análise Financeira: Vol. I - Técnicas Fundamentais", [nome], Texto Editora, 2000;
 
-d) "Princípios de Gestão Financeira", H. Caldeira de Menezes, 4.ª Edição, Editorial Presença.
+d) "Princípios de Gestão Financeira", [nome], 4.ª Edição, Editorial Presença.
 
 10.2.2 - Avaliação psicológica (AP) - A avaliação psicológica visa avaliar, através de técnicas de natureza psicológica, aptidões, características de personalidade e competências comportamentais dos candidatos e estabelecer um prognóstico de adaptação às exigências dos postos de trabalho a ocupar, tendo como referência o perfil de competências previamente definido.
 
@@ -449,19 +451,19 @@ c) Obtenham valoração inferior a 9,5 valores num dos métodos de selecção ou
 
 15 - Composição do júri de selecção, de acordo com o artigo 21.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro:
 
-Presidente: Dr. Paulo Guilherme Fernandes Lajoso - Director do Gabinete de Auditoria e Planeamento.
+Presidente: Dr. [nome] - Director do Gabinete de Auditoria e Planeamento.
 
 Vogais efectivas:
 
-1.ª Vogal: Dra. Dulce Maria Almeida Valente - Técnica Superior - Direcção de Serviços de Administração de Benefícios.
+1.ª Vogal: Dra. [nome] - Técnica Superior - Direcção de Serviços de Administração de Benefícios.
 
-2.ª Vogal: Dra. Ana Teresa Nunes dos Reis - Técnica Superior - Gabinete de Auditoria e Planeamento.
+2.ª Vogal: Dra. [nome] - Técnica Superior - Gabinete de Auditoria e Planeamento.
 
 Vogais suplentes:
 
-1.ª Vogal: Dra. Isabel Maria de Almeida Rodrigues - Técnica Superior - Gabinete de Assessoria.
+1.ª Vogal: Dra. [nome] - Técnica Superior - Gabinete de Assessoria.
 
-2.ª Vogal: Dra. Maria de Fátima Pereira Domingos Afonso - Técnica Superior - Gabinete de Assessoria.
+2.ª Vogal: Dra. [nome] - Técnica Superior - Gabinete de Assessoria.
 
 O Presidente do Júri será substituído nas suas faltas ou impedimentos pela primeira Vogal Efectiva.
 

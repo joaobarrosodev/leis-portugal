@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1185913:por
 title: Declaração de Rectificação n.º 560/2011
 short_title: null
-summary: Rectificação da redução de horário do Dr. João José de Almeida Crisóstomo dos Santos
+summary: Rectificação da redução de horário do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 560/2011
 
-Por ter sido publicada com inexactidão no Diário da República, 2.ª série, n.º 41, de 28 de Fevereiro de 2011, a deliberação (extracto) n.º 3870/2011, rectifica-se que onde se lê «foi ao Dr. João José de Almeida Crisóstomo dos Santos, Assistente Graduado Sénior de Cirurgia Geral do mapa de pessoal deste Hospital, autorizada a redução de horário para 35 horas semanais, ao abrigo do n.º 10 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425) de 6/3, por reunir os requisitos estabelecidos por lei.» deve ler-se «foi ao Dr. João José de Almeida Crisóstomo dos Santos, assistente graduado sénior de urologia do mapa de pessoal deste Hospital, autorizada a dispensa de trabalho em serviço de urgência, ao abrigo do n.º 8 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, por reunir os requisitos estabelecidos por lei.».
+Por ter sido publicada com inexactidão no Diário da República, 2.ª série, n.º 41, de 28 de Fevereiro de 2011, a deliberação (extracto) n.º 3870/2011, rectifica-se que onde se lê «foi ao Dr. [nome], Assistente Graduado Sénior de Cirurgia Geral do mapa de pessoal deste Hospital, autorizada a redução de horário para 35 horas semanais, ao abrigo do n.º 10 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425) de 6/3, por reunir os requisitos estabelecidos por lei.» deve ler-se «foi ao Dr. [nome], assistente graduado sénior de urologia do mapa de pessoal deste Hospital, autorizada a dispensa de trabalho em serviço de urgência, ao abrigo do n.º 8 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, por reunir os requisitos estabelecidos por lei.».
 
 11 de Março de 2011. - O Administrador, Licínio Oliveira de Carvalho.
 

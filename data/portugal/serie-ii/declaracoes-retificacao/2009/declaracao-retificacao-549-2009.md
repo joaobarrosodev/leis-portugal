@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3173105:por
 title: Declaração de Rectificação n.º 549/2009
 short_title: null
-summary: Rectificação da indicação do código de recrutamento 100 para 110 da docente Júlia Maria Raposo Conchinha Antunes
+summary: Rectificação da indicação do código de recrutamento 100 para 110 da docente [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 549/2009
 
-Declaro que no meu despacho (extracto) n.º 7749/2008, publicado no D.R n.º 53, 2.ª série, de 14 de Março de 2008, saiu com inexactidão a indicação do código de recrutamento da docente Júlia Maria Raposo Conchinha Antunes. Assim, onde se lê 100 deve ler-se 110.
+Declaro que no meu despacho (extracto) n.º 7749/2008, publicado no D.R n.º 53, 2.ª série, de 14 de Março de 2008, saiu com inexactidão a indicação do código de recrutamento da docente [nome]. Assim, onde se lê 100 deve ler-se 110.
 
 16 de Fevereiro de 2009. - A Presidente do Conselho Executivo, Maria Hélia Rodrigues.

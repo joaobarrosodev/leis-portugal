@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ O Regime do Contrato de Trabalho em Funções Públicas, doravante designado por
 
 Entre as matérias que podem ser objeto de regulamentação coletiva encontram-se, nomeadamente, e nos termos do n.º 2 do artigo 343.º do RCTFP, as que respeitam à duração e organização do tempo de trabalho.
 
-Assim, atendendo às especificidades dos serviços que as autarquias prestam aos seus munícipes e a todos os utentes dos seus serviços públicos, aos meios disponíveis para prossecução das atribuições e competências do Município de Alenquer e aos interesses legítimos dos trabalhadores da Autarquia, é celebrado, ao abrigo do disposto nas alíneas a) e b) do n.º 3 e dos n.os 6 e 9 do artigo 347.º do RCTFP, o presente Acordo Coletivo de Entidade Empregadora Pública entre o Município de Alenquer, representado pelo Presidente da Câmara Municipal, Pedro Miguel Ferreira Folgado, e a FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos, representado pelo Secretário-Geral da FESAP, Jorge Nobre dos Santos e pelo Vice-Secretário Geral da FESAP, José Joaquim Abraão.
+Assim, atendendo às especificidades dos serviços que as autarquias prestam aos seus munícipes e a todos os utentes dos seus serviços públicos, aos meios disponíveis para prossecução das atribuições e competências do Município de Alenquer e aos interesses legítimos dos trabalhadores da Autarquia, é celebrado, ao abrigo do disposto nas alíneas a) e b) do n.º 3 e dos n.os 6 e 9 do artigo 347.º do RCTFP, o presente Acordo Coletivo de Entidade Empregadora Pública entre o Município de Alenquer, representado pelo Presidente da Câmara Municipal, Pedro Miguel Ferreira Folgado, e a FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos, representado pelo Secretário-Geral da FESAP, [nome] e pelo Vice-Secretário Geral da FESAP, [nome].
 
 Neste sentido, é estabelecido o presente Acordo de Entidade Empregadora Pública.
 
@@ -508,7 +510,7 @@ Pela Associação Sindical:
 
 FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos:
 
-Jorge Nobre dos Santos, na qualidade de Secretário-Geral da FESAP e José Joaquim Abraão, na qualidade de Vice-Secretário Geral da FESAP.
+[nome], na qualidade de Secretário-Geral da [nome], na qualidade de Vice-Secretário Geral da FESAP.
 
 Depositado em 20 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 300/2015, a fls. 74 do Livro n.º 1.
 

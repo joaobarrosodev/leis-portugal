@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 621/2002 (2.ª série)
 
-Portaria n.º 621/2002 (2.ª série). - Louvo o capitão-de-mar-e-guerra EMQ RES Carlos Manuel de Vasconcelos Carrasco pela competência, extrema lealdade e grande dedicação com que vem exercendo, desde 1997, as suas funções de assessor na Direcção-Geral de Armamento e Equipamento de Defesa (DGAED).
+Portaria n.º 621/2002 (2.ª série). - Louvo o capitão-de-mar-e-guerra EMQ RES [nome] pela competência, extrema lealdade e grande dedicação com que vem exercendo, desde 1997, as suas funções de assessor na Direcção-Geral de Armamento e Equipamento de Defesa (DGAED).
 
 Oficial distinto e prestigiado, possuidor de uma reconhecida e notável experiência técnica, dotado de elevado sentido de responsabilidade e de excelentes qualidades de trabalho, identificou-se perfeitamente com as exigências técnicas inerentes às suas atribuições e soube em todas as ocasiões obter, de uma forma eficiente e eficaz, o melhor resultado dos parcos recursos materiais e humanos postos à sua disposição.
 
@@ -96,10 +98,10 @@ Pela sua importância e significado é de destacar a sua muito positiva, valiosa
 
 Das diversas e importantes contribuições que vem dando à DGAED, são de realçar o cuidado e rigor posto na elaboração do Plano de Actividades para 2002 e do relatório das actividades desenvolvidas em 2001, bem como a forma segura, perspicaz e consensual como presidiu ao grupo de trabalho interno para a elaboração das instruções permanentes para a utilização da rede informática da DGAED (IP/GTURI), o que permitiu, em curto espaço de tempo, dispor dos elementos fundamentais com vista à publicação do despacho n.º 31/DGAED/2001, de 30 de Novembro. Incumbido, mais recentemente, de presidir ao grupo de trabalho para proceder ao estudo da digitalização do arquivo da DGAED, tem dedicado uma particular e cuidada atenção ao planeamento das várias actividades e tarefas a executar.
 
-Pelo notável conjunto de qualidades militares e humanas e de grande probidade evidenciadas, o CMG EMQ RES Carlos Manuel de Vasconcelos Carrasco muito prestigia a Marinha, ilustra as Forças Armadas e merece o meu público reconhecimento pelos serviços prestados, que classifico de extraordinários, relevantes e distintos.
+Pelo notável conjunto de qualidades militares e humanas e de grande probidade evidenciadas, o CMG EMQ RES [nome] muito prestigia a Marinha, ilustra as Forças Armadas e merece o meu público reconhecimento pelos serviços prestados, que classifico de extraordinários, relevantes e distintos.
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o capitão-de-mar-e-guerra EMQ RES Carlos Manuel de Vasconcelos Carrasco.
+Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o capitão-de-mar-e-guerra EMQ RES [nome].
 
 25 de Março de 2002. - O Ministro da Defesa Nacional, Rui Eduardo Ferreira Rodrigues Pena.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 10/2006 (2.ª série)
 
-Edital n.º 10/2006 (2.ª série). - O Doutor António José Marques Guimarães Rodrigues, professor catedrático e reitor da Universidade do Minho, faz saber que, pelo prazo de 30 dias úteis contados do dia imediato àquele em que o presente edital for publicado no Diário da República, se abre concurso documental para provimento de um lugar de professor-adjunto na área científica das Ciências de Enfermagem com especialização de Saúde Mental e Psiquiátrica e mestrado em Ciências de Educação e Especialização em Educação para a Saúde da Escola Superior de Enfermagem da Universidade do Minho.
+Edital n.º 10/2006 (2.ª série). - O Doutor [nome], professor catedrático e reitor da Universidade do Minho, faz saber que, pelo prazo de 30 dias úteis contados do dia imediato àquele em que o presente edital for publicado no Diário da República, se abre concurso documental para provimento de um lugar de professor-adjunto na área científica das Ciências de Enfermagem com especialização de Saúde Mental e Psiquiátrica e mestrado em Ciências de Educação e Especialização em Educação para a Saúde da Escola Superior de Enfermagem da Universidade do Minho.
 
 Em conformidade com o disposto nos artigos 15.º, 16.º e 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, observar-se-ão as seguintes disposições:
 
@@ -162,15 +164,15 @@ Presidente - Reitor da Universidade do Minho.
 
 Vogais efectivos:
 
-Maria Filomena Pereira Gomes, professora-coordenadora da Escola Superior de Enfermagem da Universidade do Minho.
+[nome], professora-coordenadora da Escola Superior de Enfermagem da Universidade do Minho.
 
-Maria Celeste Capela de Freitas, professora-adjunta da Escola Superior de Enfermagem da Universidade do Minho.
+[nome], professora-adjunta da Escola Superior de Enfermagem da Universidade do Minho.
 
 Vogais suplentes:
 
-Maria Augusta Martinho da Silva, professora-coordenadora da Escola Superior de Enfermagem da Universidade do Minho.
+[nome], professora-coordenadora da Escola Superior de Enfermagem da Universidade do Minho.
 
-Maria Oliveira Carvalho Rito, professora-coordenadora da Escola Superior de Enfermagem da Universidade do Minho.
+[nome], professora-coordenadora da Escola Superior de Enfermagem da Universidade do Minho.
 
 V - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +106,9 @@ Ao abrigo dos artigos 27.º e 40.º da [Lei n.º 54/90](https://diariodarepublic
 
 1 - No presidente do conselho administrativo, professor-coordenador Jorge Alberto Guerra Justino, autorizar vendas, despesas, adjudicações e respectivo pagamento com a aquisição de bens de consumo corrente, serviços e despesas com obras até Euro 25 000.
 
-O presidente será substituído, nas suas faltas ou impedimento temporário, pela vogal do conselho administrativo, professora-adjunta Paula Lúcia da Mata Silvério Ruivo.
+O presidente será substituído, nas suas faltas ou impedimento temporário, pela vogal do conselho administrativo, professora-adjunta [nome].
 
-2 - No secretário da Escola, mestre António Oliveira Louro Almeirão, autorizar a realização de despesas com aquisição de bens de consumo corrente e serviços, até Euro 1500.
+2 - No secretário da Escola, mestre [nome], autorizar a realização de despesas com aquisição de bens de consumo corrente e serviços, até Euro 1500.
 
 3 - Entende-se que a presente delegação é efectuada sem prejuízo dos poderes de avocação, devendo mensalmente ser remetida para o conselho administrativo uma relação de todas as despesas autorizadas e pagamentos efectuados, ao abrigo das competências agora delegadas.
 

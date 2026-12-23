@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,16 +156,16 @@ b) Experiência docente no ensino superior.
 
 Júri do concurso:
 
-Presidente - Prof. Doutor Belmiro Tavares da Silva Rego (professor-coordenador da ESEV).
+Presidente - Prof. [nome] (professor-coordenador da ESEV).
 
 Vogais efectivos:
 
-Prof.ª Doutora Maria José Marcelino, (professora auxiliar da Universidade de Coimbra).
+Prof.ª [nome], (professora auxiliar da Universidade de Coimbra).
 
-Prof.ª Doutora Maria Cristina Azevedo Gomes Santos Silva, (professora-adjunta da ESEV).
+Prof.ª [nome], (professora-adjunta da ESEV).
 
 Vogal suplente:
 
-Prof.ª Doutora Isabel Maria Cabrita dos Reis Pereira (professora auxiliar da Universidade de Aveiro).
+Prof.ª [nome] (professora auxiliar da Universidade de Aveiro).
 
 17 de Julho de 2002. - Pelo Presidente, (Assinatura ilegível.)

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Cláusula 1.ª
 
 Âmbito de aplicação
 
-1 - O presente acordo coletivo de entidade empregadora pública, adiante designado por ACEEP, é celebrado pelo Município de Serpa, adiante designado por Entidade Empregadora Pública (EEP), representado no ato pelo respetivo Presidente da Câmara Municipal, Tomé Alexandre Martins Pires, e pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, no ato representado por Henrique Jesus Robalo Vilallonga e Vasco de Brito Soares Santana, na qualidade de mandatários e em substituição da respetiva Direção, conforme Credenciais emitidas conferindo poderes especificamente para representar o STAL na assinatura do presente ACEEP.
+1 - O presente acordo coletivo de entidade empregadora pública, adiante designado por ACEEP, é celebrado pelo Município de Serpa, adiante designado por Entidade Empregadora Pública (EEP), representado no ato pelo respetivo Presidente da Câmara Municipal, Tomé Alexandre Martins Pires, e pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, no ato representado por [nome], na qualidade de mandatários e em substituição da respetiva Direção, conforme Credenciais emitidas conferindo poderes especificamente para representar o STAL na assinatura do presente ACEEP.
 
 2 - O presente ACEEP é celebrado ao abrigo do disposto no artigo 343.º, n.º 2, do Regime do Contrato de Trabalho em Funções Públicas, adiante designado por RCTFP, aplica-se no âmbito territorial abrangido pela EEP, constituindo um todo orgânico e vinculando, reciprocamente, as partes outorgantes ao seu cumprimento integral.
 
@@ -326,7 +328,7 @@ Pela Associação Sindical:
 
 STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional:
 
-Henrique Jesus Robalo Vilallonga e Vasco de Brito Soares Santana, na qualidade de mandatários e em substituição da respetiva Direção.
+[nome], na qualidade de mandatários e em substituição da respetiva Direção.
 
 Depositado em 24 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 327/2015, a fl. 78 do livro n.º 1.
 

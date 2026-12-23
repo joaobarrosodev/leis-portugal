@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1425/2004
 
-Deliberação n.º 1425/2004. - Por deliberação de 25 de Agosto de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, foi autorizado o reinício de funções/cessação de requisição da enfermeira graduada Helena Maria Sousa Vaz, no Hospital José Joaquim Fernandes, S. A., do quadro público do Hospital Garcia de Orta, S. A., com produção de efeitos a 12 de Setembro de 2004.
+Deliberação n.º 1425/2004. - Por deliberação de 25 de Agosto de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, foi autorizado o reinício de funções/cessação de requisição da enfermeira graduada [nome], no Hospital José [nome], S. A., do quadro público do Hospital Garcia de Orta, S. A., com produção de efeitos a 12 de Setembro de 2004.
 
-22 de Novembro de 2004. - Pelo Conselho de Administração, o Presidente do Conselho de Administração, Álvaro Carvalho.
+22 de Novembro de 2004. - Pelo Conselho de Administração, o Presidente do Conselho de Administração, [nome].

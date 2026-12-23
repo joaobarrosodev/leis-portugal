@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 302/2000 - AP. - Por deliberação da comissão instaladora do Centro Hospitalar da Cova da Beira, Covilhã, de 30 de Novembro de 1999:
 
-Carlos Manuel Casteleiro Alves, assistente de gastrenterologia - autorizada a progressão para a categoria de assistente graduado, com o regime de trabalho de tempo completo de 35 horas semanais, com efeitos a 25 de Maio de 1999, nos termos da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, conforme consta do Aviso n.º 9276/99 (2.ª série), publicado no Diário da República, 2.ª série, n.º 121, de 25 de Maio de 1999. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente de gastrenterologia - autorizada a progressão para a categoria de assistente graduado, com o regime de trabalho de tempo completo de 35 horas semanais, com efeitos a 25 de Maio de 1999, nos termos da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, conforme consta do Aviso n.º 9276/99 (2.ª série), publicado no Diário da República, 2.ª série, n.º 121, de 25 de Maio de 1999. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 20 de Janeiro de 2000. - A Chefe de Repartição de Gestão de Pessoal, Orminda Sucena.

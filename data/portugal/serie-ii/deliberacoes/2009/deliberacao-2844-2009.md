@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,9 +104,9 @@ Prazo de execução de 300 dias
 
 Aprovar a seguinte lista de empresas a convidar:
 
-A. Baptista de Almeida, Lda.
+[nome], Lda.
 
-Ramos Catarino, S. A.
+[nome], S. A.
 
 Oliveiras, S. A.
 

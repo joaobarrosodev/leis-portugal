@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1157899849:por
 title: Despacho (extrato) n.º 10251/2026
 short_title: null
-summary: Cessa a comissão de serviço do mestre Nuno Miguel Cunha dos Santos, no cargo de diretor do Departamento de Administração
-  Geral.
+summary: Cessa a comissão de serviço do mestre [nome], no cargo de diretor do Departamento de Administração Geral.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Despacho (extrato) n.º 10251/2026
 
-Em cumprimento do disposto no artigo 4.º n.º 1 alíneas c) e d), da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se pública a cessação da comissão de serviço do Mestre Nuno Miguel Cunha dos Santos, no cargo de Diretor do Departamento de Administração Geral, para o qual havia sido nomeado, por deliberação do conselho diretivo da AIMA, I. P., de 19 de março de 2025, publicada no Diário da República, 2.ª série, n.º 67, de 4 de abril de 2025, por força do disposto no artigo 25.º n.º 1, alínea b), da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, em virtude de ter sido nomeado em comissão de serviço, no cargo de Diretor de Serviços do Departamento de Operações, Infraestruturas e Desenvolvimento Tecnológico, do IPMA, I. P., cargo de direção intermédia do 1.º grau, publicada no Diário da República, 2.ª série, n.º 125, de 1 de julho de 2026, com efeitos a 19 de junho de 2026.
+Em cumprimento do disposto no artigo 4.º n.º 1 alíneas c) e d), da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se pública a cessação da comissão de serviço do Mestre [nome], no cargo de Diretor do Departamento de Administração Geral, para o qual havia sido nomeado, por deliberação do conselho diretivo da AIMA, I. P., de 19 de março de 2025, publicada no Diário da República, 2.ª série, n.º 67, de 4 de abril de 2025, por força do disposto no artigo 25.º n.º 1, alínea b), da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, em virtude de ter sido nomeado em comissão de serviço, no cargo de Diretor de Serviços do Departamento de Operações, Infraestruturas e Desenvolvimento Tecnológico, do IPMA, I. P., cargo de direção intermédia do 1.º grau, publicada no Diário da República, 2.ª série, n.º 125, de 1 de julho de 2026, com efeitos a 19 de junho de 2026.
 
 7 de agosto de 2026. - A Presidente do Conselho Diretivo, Vera Egreja Barracho.
 

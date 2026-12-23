@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1737998:por
 title: Deliberação n.º 2036/2008
 short_title: null
-summary: Progressão a assistente graduada de anestesiologia da Dr.ª Maria João Carmo
+summary: Progressão a assistente graduada de anestesiologia da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Por deliberação de 16.07.2008 do Conselho de Administração deste Hospital:
 
-Dr.ª Maria João Silva Carmo, Assistente de Anestesiologia do quadro de pessoal deste Hospital - homologada a acta da comissão de avaliação curricular que concede a progressão à categoria de Assistente Graduada da carreira médica hospitalar, nos termos do n.º 4 do artigo. 23.º do Decreto-Lei 73/90 de 6/3 na redacção dada pelo artigo 1.º do [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474) de 12/6 aplicado por força do ar.º 30.º do Decreto-Lei 73/90 de 6/3, com efeitos a partir de 03.08.2005, data a partir da qual completou oito anos de antiguidade na categoria de Assistente.
+Dr.ª [nome], Assistente de Anestesiologia do quadro de pessoal deste Hospital - homologada a acta da comissão de avaliação curricular que concede a progressão à categoria de Assistente Graduada da carreira médica hospitalar, nos termos do n.º 4 do artigo. 23.º do Decreto-Lei 73/90 de 6/3 na redacção dada pelo artigo 1.º do [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474) de 12/6 aplicado por força do ar.º 30.º do Decreto-Lei 73/90 de 6/3, com efeitos a partir de 03.08.2005, data a partir da qual completou oito anos de antiguidade na categoria de Assistente.
 
 (Isento de fiscalização prévia do TC)
 
-21 de Julho de 2008. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+21 de Julho de 2008. - A Técnica Superior de Recursos Humanos, [nome].

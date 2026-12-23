@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais PILAV:
 
 Tenente-coronel:
 
-MAJ PILAV Q 049837-J, Luís Pedro Durães - EMFA.
+MAJ PILAV Q [número], [nome] - EMFA.
 
-MAJ PILAV Q 049806-J, Joaquim Filipe Rodrigues Bentes - IAEFA.
+MAJ PILAV Q [número], [nome] - IAEFA.
 
-Preenchem as vagas em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR PILAV 020839-G, José Joaquim Ramos Tareco, e do TCOR PILAV 020837-L, Fernando Martinho Ramos da Silva Dias, verificadas em 5 de Janeiro de 2000.
+Preenchem as vagas em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR PILAV [número], [nome], e do TCOR PILAV [número], [nome], verificadas em 5 de Janeiro de 2000.
 
 Contam a antiguidade e os efeitos administrativos desde 5 de Janeiro de 2000.
 

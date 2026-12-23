@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -257,7 +259,7 @@ f) Promover a restituição dos animais aos respetivos donos ou detentores, atra
 
 g) As demais funções que lhe sejam atribuídas pela legislação em vigor e pelo executivo municipal.
 
-2 - No âmbito das competências previstas na alínea e) do número anterior, devem ser promovidas medidas que potenciem o combate ao abandono e maus-tratos a animais nomeadamente ações de sensibilização junto da população bem como campanhas destinadas à esterilização dos animais de companhia como forma de potenciar a melhoria da qualidade de vida das famílias, assim como de Programas CED (Capturar-Esterilizar-Devolver).
+2 - No âmbito das competências previstas na alínea e) do número anterior, devem ser promovidas medidas que potenciem o combate ao abandono e maus-tratos a animais nomeadamente ações de sensibilização junto da população bem como campanhas destinadas à esterilização dos animais de companhia como forma de potenciar a melhoria da qualidade de vida das famílias, assim como de [nome] (Capturar-Esterilizar-Devolver).
 
 #### SECÇÃO II — ALOJAMENTO DOS ANIMAIS
 
@@ -447,7 +449,7 @@ c) Os animais em situação de sequestro sanitário ficam alojados nas celas sem
 
 ###### Artigo 22.º — Entregas voluntárias de animais
 
-1 - Qualquer pessoa individual ou coletiva, residente na Moita, pode voluntariamente entregar no CROAE cães e gatos de que seja dono ou detentor, nos seguintes casos, e sempre mediante o preenchimento de impresso próprio e o pagamento prévio da respetiva taxa:
+1 - Qualquer pessoa individual ou coletiva, residente na [morada], pode voluntariamente entregar no CROAE cães e gatos de que seja dono ou detentor, nos seguintes casos, e sempre mediante o preenchimento de impresso próprio e o pagamento prévio da respetiva taxa:
 
 a) Para eutanásia, no caso de lesão ou doença irrecuperável do animal, claramente visível ou devidamente comprovada por atestado do médico veterinário assistente, e que lhe cause significativo sofrimento, ou no caso de perturbações comportamentais graves e persistentes do animal que ponham em causa a integridade física, a saúde ou a segurança de pessoas ou de outros animais, depois de cumpridas as medidas de isolamento e quarentena estabelecidas no Programa Nacional de Luta e Vigilância Epidemiológica da Raiva Animal e Outras Zoonoses (PNLVERAZ) quando aplicáveis;
 

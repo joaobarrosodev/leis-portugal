@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,28 +88,28 @@ Deliberação n.º 2398/2005 - AP. - Por deliberação de 28 de Abril de 2005 do
 
 Serviços de âmbito sub-regional:
 
-Maria Arminda Oliveira Airosa - início em 23 de Fevereiro de 2005.
+[nome] - início em 23 de Fevereiro de 2005.
 
 Centro de Saúde da Carvalhosa e Foz do Douro, Unidade da Foz do Douro:
 
-Elsa Maria Varela Vumbi - início em 7 de Janeiro de 2005.
+[nome] - início em 7 de Janeiro de 2005.
 
-Raquel Maria Souza - início em 7 de Janeiro de 2005.
+[nome] - início em 7 de Janeiro de 2005.
 
-Centro de Saúde de Gondomar e Foz do Sousa, Unidade Gondomar, RRE de Sete Caminhos:
+Centro de Saúde de Gondomar e Foz do Sousa, Unidade Gondomar, [nome]:
 
-Madalena Conceição Ramos Oliveira Santos - início em 2 de Fevereiro de 2005.
+[nome] - início em 2 de Fevereiro de 2005.
 
 Centro de Saúde de Paços de Ferreira:
 
-Antónia Angélica Silva Pais Ferreira - início em 1 de Dezembro de 2004.
+[nome] - início em 1 de Dezembro de 2004.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Alexandrina Maria Fonte Santos Araújo - início em 7 de Dezembro de 2004.
+[nome] - início em 7 de Dezembro de 2004.
 
-Leonédia Augusto Santos Niz - início em 27 de Dezembro de 2004.
+[nome] - início em 27 de Dezembro de 2004.
 
-Olinda Maria Marques Costa Fernandes - início em 6 de Dezembro de 2005.
+[nome] - início em 6 de Dezembro de 2005.
 
 25 de Maio de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

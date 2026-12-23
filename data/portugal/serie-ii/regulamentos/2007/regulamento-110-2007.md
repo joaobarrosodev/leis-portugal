@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -755,15 +757,15 @@ Registam-se nesta conta os valores classificados no reconhecimento inicial a jus
 
 20 000 22 0 - Cobertura de justo valor
 
-(desdobramento igual ao da conta 20 000 204 quando aplicável)
+(desdobramento igual ao da conta [número] quando aplicável)
 
 20 000 22 1 - Cobertura de fluxos de caixa
 
-(desdobramento igual ao da conta 20 000 204 quando aplicável)
+(desdobramento igual ao da conta [número] quando aplicável)
 
 20 000 22 2 - Cobertura de um investimento líquido numa unidade operacional estrangeira
 
-(desdobramento igual ao da conta 20 000 204 quando aplicável)
+(desdobramento igual ao da conta [número] quando aplicável)
 
 20 000 23 - Activos financeiros disponíveis para venda
 
@@ -853,11 +855,11 @@ Nesta conta registam-se os investimentos em empresas do grupo que não sejam par
 
 20 000 252 - Títulos de dívida
 
-(desdobramento igual ao da conta 20 000 202)
+(desdobramento igual ao da conta [número])
 
 20 000 253 - Empréstimos e contas a receber
 
-(desdobramento igual ao da conta 20 000 203)
+(desdobramento igual ao da conta [número])
 
 20 000 255 - Valores cedidos em operações de reporte e empréstimo de valores mobiliários
 
@@ -1027,21 +1029,21 @@ Registam-se nesta conta os valores classificados no reconhecimento inicial a jus
 
 21 000 220 - Cobertura de justo valor
 
-(desdobramento igual ao da conta 21 000 204 quando aplicável)
+(desdobramento igual ao da conta [número] quando aplicável)
 
 21 000 221 - Cobertura de fluxos de caixa
 
-(desdobramento igual ao da conta 21 000 204 quando aplicável)
+(desdobramento igual ao da conta [número] quando aplicável)
 
 21 000 222 - Cobertura de um investimento líquido numa unidade operacional estrangeira
 
-(desdobramento igual ao da conta 21 000 204 quando aplicável)
+(desdobramento igual ao da conta [número] quando aplicável)
 
 21 000 24 - Empréstimos concedidos e contas a receber
 
 21 000 241 - Outros depósitos
 
-São registados nesta conta os depósitos em instituições de crédito, excepto os depósitos à ordem registados na conta 21 000 26, e outros depósitos incluindo, nomeadamente, a Margem Inicial em contratos de instrumentos derivados Futuros depositada em câmaras de compensação.
+São registados nesta conta os depósitos em instituições de crédito, excepto os depósitos à ordem registados na conta [número], e outros depósitos incluindo, nomeadamente, a Margem Inicial em contratos de instrumentos derivados Futuros depositada em câmaras de compensação.
 
 21 000 242 - Empréstimos concedidos
 
@@ -1239,15 +1241,15 @@ Registam-se nesta conta os valores classificados no reconhecimento inicial a jus
 
 22 0 220 - Cobertura de justo valor
 
-(desdobramento igual ao da conta 22 0 204 quando aplicável)
+(desdobramento igual ao da conta [número] quando aplicável)
 
 22 0 221 - Cobertura de fluxos de caixa
 
-(desdobramento igual ao da conta 22 0 204 quando aplicável)
+(desdobramento igual ao da conta [número] quando aplicável)
 
 22 0 222 - Cobertura de um investimento líquido numa unidade operacional estrangeira
 
-(desdobramento igual ao da conta 22 0 204 quando aplicável)
+(desdobramento igual ao da conta [número] quando aplicável)
 
 22 0 23 - Activos financeiros disponíveis para venda
 
@@ -1329,11 +1331,11 @@ Nesta conta registam-se os investimentos em empresas do grupo que não sejam inv
 
 22 0 252 - Títulos de dívida
 
-(desdobramento igual ao da conta 22 0 202)
+(desdobramento igual ao da conta [número])
 
 22 0 253 - Empréstimos concedidos e contas a receber
 
-(desdobramento igual ao da conta 22 0 203)
+(desdobramento igual ao da conta [número])
 
 22 0 255 - Valores cedidos em operações de reporte e empréstimo de valores mobiliários
 
@@ -3991,7 +3993,7 @@ Engloba os diferentes tipos de gastos de comunicação, nomeadamente, selos post
 
 Compreende todos os gastos inerentes às deslocações no país ou ao estrangeiro.
 
-Abrange, nomeadamente, os gastos com o transporte de pessoal, alojamento e alimentação fora do local de trabalho e seguros de viagem. Se tais gastos forem suportados através de ajudas de custo, serão incluídos na conta 68 004 ou na conta 68 011 2.
+Abrange, nomeadamente, os gastos com o transporte de pessoal, alojamento e alimentação fora do local de trabalho e seguros de viagem. Se tais gastos forem suportados através de ajudas de custo, serão incluídos na conta 68 004 ou na conta [número].
 
 68 111 0 - No país
 
@@ -4431,11 +4433,11 @@ Nesta conta registam-se os juros e rendimentos equiparados de títulos e emprés
 
 74 0 000 - Modalidade A
 
-(desdobramento igual ao da conta 20 0 000)
+(desdobramento igual ao da conta [número])
 
 74 0 001 - Modalidade B
 
-(desdobramento igual ao da conta 20 0 001)
+(desdobramento igual ao da conta [número])
 
 ... ...
 
@@ -5295,7 +5297,7 @@ Moedas em que são expressos os compromissos e os investimentos das empresas de 
 
 02 - Coroas Dinamarquesas
 
-03 - Libras Inglesas
+03 - [nome]
 
 04 - Dólares Americanos
 

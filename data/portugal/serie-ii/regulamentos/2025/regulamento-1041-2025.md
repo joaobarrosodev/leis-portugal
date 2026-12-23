@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:933653595:por
 title: Regulamento n.º 1041/2025
 short_title: null
-summary: Aprova o Regulamento de Concessão de Benefícios Sociais aos Bombeiros Voluntários de Mortágua.
+summary: Aprova o Regulamento de Concessão de Benefícios Sociais aos Bombeiros Voluntários [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,15 +121,15 @@ validation:
 
 # Regulamento n.º 1041/2025
 
-Ricardo Sérgio Pardal Marques, Presidente da Câmara Municipal de Mortágua, nos termos e para efeitos do disposto nos artigo 139.º e 140.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, torna público, e da competência que lhe é conferida pelas alíneas c) e t) do artigo 35.º do Regime Jurídico das Autarquias Locais, publicado no Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro (doravante, RJAL), torna público que Assembleia Municipal de Mortágua, na sua sessão ordinária de 27 de junho de 2025, ao abrigo do disposto na alínea g), do n.º 1 do artigo 25.º do RJAL, sob proposta da Câmara Municipal, aprovada em reunião ordinária de 18 de junho de 2025, nos termos da alínea k) do n.º 1 do artigo 33.º do RJAL, aprovou o Regulamento de Concessão de Benefícios Sociais aos Bombeiros Voluntários de Mortágua, que para os devidos efeitos legais a seguir se publica.
+Ricardo Sérgio Pardal Marques, Presidente da Câmara Municipal de Mortágua, nos termos e para efeitos do disposto nos artigo 139.º e 140.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, torna público, e da competência que lhe é conferida pelas alíneas c) e t) do artigo 35.º do Regime Jurídico das Autarquias Locais, publicado no Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro (doravante, RJAL), torna público que Assembleia Municipal de Mortágua, na sua sessão ordinária de 27 de junho de 2025, ao abrigo do disposto na alínea g), do n.º 1 do artigo 25.º do RJAL, sob proposta da Câmara Municipal, aprovada em reunião ordinária de 18 de junho de 2025, nos termos da alínea k) do n.º 1 do artigo 33.º do RJAL, aprovou o Regulamento de Concessão de Benefícios Sociais aos Bombeiros Voluntários [nome], que para os devidos efeitos legais a seguir se publica.
 
 7 de julho de 2025. - O Presidente da Câmara Municipal de Mortágua, Ricardo Sérgio Pardal Marques.
 
-Regulamento de Concessão de Benefícios Sociais aos Bombeiros Voluntários de Mortágua
+Regulamento de Concessão de Benefícios Sociais aos Bombeiros Voluntários [nome]
 
 Preâmbulo/Nota justificativa
 
-O preponderante e insubstituível papel desempenhado pelos Bombeiros Voluntários de Mortágua na prestação de auxílio e socorro às populações em situações de calamidade, incêndio, acidente ou catástrofe natural, é amplamente reconhecido pela sociedade civil. No entanto, as árduas e difíceis condições de trabalho com que homens e mulheres se deparam diariamente no terreno, no cumprimento das suas funções, privilegiando e zelando pelo bem-estar das populações, sempre com elevado espírito de sacrifício pessoal e familiar, é meritório de ser reconhecido.
+O preponderante e insubstituível papel desempenhado pelos Bombeiros Voluntários [nome] na prestação de auxílio e socorro às populações em situações de calamidade, incêndio, acidente ou catástrofe natural, é amplamente reconhecido pela sociedade civil. No entanto, as árduas e difíceis condições de trabalho com que homens e mulheres se deparam diariamente no terreno, no cumprimento das suas funções, privilegiando e zelando pelo bem-estar das populações, sempre com elevado espírito de sacrifício pessoal e familiar, é meritório de ser reconhecido.
 
 A adesão a esta tão nobre causa revela coragem e disponibilidade no serviço ao próximo e em prol do bem comum, sempre com o maior sentido de responsabilidade, abnegação, altruísmo e solidariedade, nunca esperando o que quer que seja em troca, numa atividade que representa grandes riscos, tornando-se assim imperativo de justiça reconhecer e incentivar os bombeiros, bem como as suas famílias, de modo que a causa “vida por vida”, possa alcançar o merecido reconhecimento político.
 
@@ -141,7 +143,7 @@ Ora, para além de muitas outras, constituem atribuições dos municípios a pro
 
 Torna-se, por isso, elementar o estabelecimento, por via regulamentar, da concessão de regalias e benefícios sociais a atribuir aos Bombeiros Voluntários, definindo para o efeito as obrigações e regras a serem observadas, com vista aos apoios que vierem a ser concedidos.
 
-Atualmente, no concelho de Mortágua, existe um corpo de bombeiros, detido pela Associação Humanitária dos Bombeiros Voluntários de Mortágua, fundada em 27 de outubro de 1923, que ao longo da sua existência, e nas diversas gerações que por lá passam, seja nos órgãos sociais, seja no corpo ativo, têm prestado um serviço de excelência e de proximidade às populações do concelho de Mortágua, cujos agentes merecem todo o nosso reconhecimento.
+Atualmente, no concelho de Mortágua, existe um corpo de bombeiros, detido pela Associação Humanitária dos Bombeiros Voluntários [nome], fundada em 27 de outubro de 1923, que ao longo da sua existência, e nas diversas gerações que por lá passam, seja nos órgãos sociais, seja no corpo ativo, têm prestado um serviço de excelência e de proximidade às populações do concelho de Mortágua, cujos agentes merecem todo o nosso reconhecimento.
 
 Mais do que os benefícios económicos objeto do presente Projeto Regulamento, a justificação económica e financeira do presente Regulamento tem o seu escopo na relevante, abnegada e elevada intervenção das mulheres e homens que integram o Corpo de Bombeiros Voluntários do Município de Mortágua, traduzindo-se a mesma no resgate e salvação de bens e vidas humanas, cujo valor, porque incalculável, é incomensuravelmente superior ao benefício que se regista com os apoios constantes do presente Regulamento.
 
@@ -149,7 +151,7 @@ O Regulamento de concessão de benefícios sociais aos bombeiros voluntários do
 
 Tendo em conta que se trata de um regulamento pioneiro no Município de Mortágua, não existe histórico, nem centro de custos implementado na contabilidade de gestão para este fim, pelo que se torna impossível incluir uma ponderação dos custos e benefícios das medidas projetadas, conforme previsto no artigo 99.º do Código do Procedimento Administrativo.
 
-Assim, tendo presente a já referida autonomia normativa das autarquias locais e o poder regulamentar que detêm, fundado na própria Constituição da República Portuguesa (cf. artigos 112.º, n.º 7 e 241.º), das atribuições dos municípios no domínio da proteção civil conforme estabelecido na alínea j) do n.º 2 do artigo 23.º e das competências previstas nas alíneas b) e g) do n.º 1 do artigo 25.º e nas alíneas k) e u) do n.º 1 do artigo 33.º, todos do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e ainda o preceituado no Regime Financeiro das Autarquias Locais e das Entidades Intermunicipais (cf. artigos 15.º, 16.º, 20.º e 21.º) e ainda no Regime Geral das Taxas das Autarquias Locais (cf. artigo 8.º) e no Código do Procedimento Administrativo (cf. artigos 97.º e seguintes), foi pela Câmara Municipal, elaborado o Regulamento de Concessão de Benefícios Sociais aos Bombeiros Voluntários de Mortágua, que foi sujeito a consulta pública, tendo sob proposta da Câmara Municipal de Mortágua aprovada na Reunião ordinária de 19/06/2025, sido aprovado pela Assembleia Municipal em sessão de 27/06/2025, e que se rege nos termos seguintes:
+Assim, tendo presente a já referida autonomia normativa das autarquias locais e o poder regulamentar que detêm, fundado na própria Constituição da República Portuguesa (cf. artigos 112.º, n.º 7 e 241.º), das atribuições dos municípios no domínio da proteção civil conforme estabelecido na alínea j) do n.º 2 do artigo 23.º e das competências previstas nas alíneas b) e g) do n.º 1 do artigo 25.º e nas alíneas k) e u) do n.º 1 do artigo 33.º, todos do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e ainda o preceituado no Regime Financeiro das Autarquias Locais e das Entidades Intermunicipais (cf. artigos 15.º, 16.º, 20.º e 21.º) e ainda no Regime Geral das Taxas das Autarquias Locais (cf. artigo 8.º) e no Código do Procedimento Administrativo (cf. artigos 97.º e seguintes), foi pela Câmara Municipal, elaborado o Regulamento de Concessão de Benefícios Sociais aos Bombeiros Voluntários [nome], que foi sujeito a consulta pública, tendo sob proposta da Câmara Municipal de Mortágua aprovada na Reunião ordinária de 19/06/2025, sido aprovado pela Assembleia Municipal em sessão de 27/06/2025, e que se rege nos termos seguintes:
 
 ### CAPÍTULO I — PRINCÍPIOS GERAIS
 
@@ -159,13 +161,13 @@ O presente Regulamento é aprovado nos termos do art.º n.º 241.º da Constitui
 
 ###### Artigo 2.º — Objeto
 
-O presente regulamento tem por objetivo definir, no âmbito das políticas sociais do município, um conjunto de direitos e regalias inerentes ao exercício de voluntariado no Corpo de Bombeiros Voluntários de Mortágua, e seus agregados familiares, desde que preencham os requisitos do presente Regulamento.
+O presente regulamento tem por objetivo definir, no âmbito das políticas sociais do município, um conjunto de direitos e regalias inerentes ao exercício de voluntariado no Corpo de Bombeiros Voluntários [nome], e seus agregados familiares, desde que preencham os requisitos do presente Regulamento.
 
 ###### Artigo 3.º — Definição
 
 Para efeitos do presente Regulamento, consideram-se:
 
-a) Beneficiários Titulares: os Bombeiros Voluntários, adiante designados abreviadamente por Bombeiros, todos os indivíduos que integrem a Associação Humanitária dos Bombeiros Voluntários de Mortágua e que constem dos quadros homologados pela Autoridade Nacional de Emergência e Proteção Civil, que têm por missão a proteção de vidas humanas e bens em perigo, mediante a prevenção e extinção de incêndios, socorro de feridos e doentes, ou ainda de outros serviços previstos nos regulamentos internos e demais legislação aplicável;
+a) Beneficiários Titulares: os Bombeiros Voluntários, adiante designados abreviadamente por Bombeiros, todos os indivíduos que integrem a Associação Humanitária dos Bombeiros Voluntários [nome] e que constem dos quadros homologados pela Autoridade Nacional de Emergência e Proteção Civil, que têm por missão a proteção de vidas humanas e bens em perigo, mediante a prevenção e extinção de incêndios, socorro de feridos e doentes, ou ainda de outros serviços previstos nos regulamentos internos e demais legislação aplicável;
 
 b) Beneficiários Associados: os filhos ou enteados dos Beneficiários Titulares e os cônjuges destes, ou pessoa que com eles vivam em união de facto, há mais de dois anos.
 
@@ -321,7 +323,7 @@ b) Certidão de registo predial e caderneta predial do prédio onde vão ser efe
 
 2 - O cartão de identificação deverá ser requerido pelos interessados através de formulário próprio elaborado pelos serviços do Município de Mortágua e onde além da identificação completa do requerente, devem ser anexos os seguintes documentos:
 
-a) Declaração emitida pela Associação Humanitária dos Bombeiros Voluntários de Mortágua comprovativa de que o requerente preenche os requisitos referidos no artigo 3.º deste Regulamento.
+a) Declaração emitida pela Associação Humanitária dos Bombeiros Voluntários [nome] comprovativa de que o requerente preenche os requisitos referidos no artigo 3.º deste Regulamento.
 
 b) Fotografias tipo passe, de formato digital;
 
@@ -339,11 +341,11 @@ b) No verso, a data de emissão, o número, data de validade, nome e assinatura 
 
 6 - Os Beneficiários Associados serão identificados mediante cartão de identificação a emitir pelo Município de Mortágua aquando da emissão do Cartão de Identificação do Bombeiro titular a que esteja(m) associado(s).
 
-7 - Os cartões de identificação de Beneficiário Titular e de Beneficiário(s) Associado(s) deve(m) ser devolvido(s) à Associação Humanitária dos Bombeiros Voluntários de Mortágua que o(s) remeterá à Câmara Municipal no prazo de 10 dias, sempre que o Bombeiro seu titular se encontre em situação de inatividade ou que, por qualquer outro motivo, deixe de reunir as condições que levaram à sua atribuição.
+7 - Os cartões de identificação de Beneficiário Titular e de Beneficiário(s) Associado(s) deve(m) ser devolvido(s) à Associação Humanitária dos Bombeiros Voluntários [nome] que o(s) remeterá à Câmara Municipal no prazo de 10 dias, sempre que o Bombeiro seu titular se encontre em situação de inatividade ou que, por qualquer outro motivo, deixe de reunir as condições que levaram à sua atribuição.
 
 ###### Artigo 10.º — Deveres da Associação Humanitária dos Bombeiros Voluntários
 
-A Associação Humanitária dos Bombeiros Voluntários de Mortágua deve, logo que o Bombeiro Voluntário deixe de reunir essa qualidade, comunicar tal facto, por escrito, à Câmara Municipal de Mortágua, no prazo de cinco dias úteis.
+A Associação Humanitária dos Bombeiros Voluntários [nome] deve, logo que o Bombeiro Voluntário deixe de reunir essa qualidade, comunicar tal facto, por escrito, à Câmara Municipal de Mortágua, no prazo de cinco dias úteis.
 
 ### CAPÍTULO IV — DISPOSIÇÕES FINAIS
 

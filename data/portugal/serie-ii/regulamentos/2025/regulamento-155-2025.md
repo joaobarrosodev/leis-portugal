@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:904764317:por
 title: Regulamento n.º 155/2025
 short_title: null
-summary: Divulga o Regulamento do Programa de Voluntariado Estrela Jovem.
+summary: Divulga o Regulamento do Programa de Voluntariado [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,11 +115,11 @@ validation:
 
 # Regulamento n.º 155/2025
 
-Regulamento do Programa de Voluntariado Estrela Jovem
+Regulamento do Programa de Voluntariado [nome]
 
 Preâmbulo e nota justificativa
 
-A Junta de Freguesia de Estrela criou o Programa de Voluntariado Estrela Jovem que tem como incumbência a promoção do voluntariado jovem em diversas áreas de atuação. O voluntariado é uma das áreas que a Junta de Freguesia de Estrela considera fundamental ao nível das políticas de juventude, na medida em que representa uma ferramenta de educação não-formal, com o intuito de promover a cidadania ativa e responsável, enquanto os seus participantes adquirem novas competências, promovendo a aproximação e ligação com a realidade da comunidade local, assim como a promoção de um primeiro contacto com o mercado de trabalho.
+A Junta de Freguesia de Estrela criou o Programa de Voluntariado [nome] que tem como incumbência a promoção do voluntariado jovem em diversas áreas de atuação. O voluntariado é uma das áreas que a Junta de Freguesia de Estrela considera fundamental ao nível das políticas de juventude, na medida em que representa uma ferramenta de educação não-formal, com o intuito de promover a cidadania ativa e responsável, enquanto os seus participantes adquirem novas competências, promovendo a aproximação e ligação com a realidade da comunidade local, assim como a promoção de um primeiro contacto com o mercado de trabalho.
 
 ###### Artigo 1.º — Lei habilitante
 
@@ -125,25 +127,25 @@ O presente regulamento é elaborado ao abrigo do disposto no artigo 241.º da Co
 
 ###### Artigo 2.º — Objeto
 
-O presente regulamento tem por objetivo definir o âmbito, o regime de intervenção e as condições de participação no programa de Voluntariado Estrela Jovem, promovido pela Junta de Freguesia de Estrela.
+O presente regulamento tem por objetivo definir o âmbito, o regime de intervenção e as condições de participação no programa de Voluntariado [nome], promovido pela Junta de Freguesia de Estrela.
 
 ###### Artigo 3.º — Objetivos do programa
 
-O Programa de Voluntariado Estrela Jovem tem como objetivo a sensibilização para a adoção de boas práticas sociais, através da realização de tarefas culturais, lúdicas e educativas, promovendo a cidadania ativa dos participantes. Pretende também capacitar os jovens através do desenvolvimento de competências práticas como espírito de equipa, perseverança, capacidade de resolução de conflitos, gestão de tempo, envolvendo-os em projetos e programas de serviço à comunidade e conferindo-lhes competências profissionais.
+O Programa de Voluntariado [nome] tem como objetivo a sensibilização para a adoção de boas práticas sociais, através da realização de tarefas culturais, lúdicas e educativas, promovendo a cidadania ativa dos participantes. Pretende também capacitar os jovens através do desenvolvimento de competências práticas como espírito de equipa, perseverança, capacidade de resolução de conflitos, gestão de tempo, envolvendo-os em projetos e programas de serviço à comunidade e conferindo-lhes competências profissionais.
 
 ###### Artigo 4.º — Destinatários
 
-Podem beneficiar do Programa de Voluntariado Estrela Jovem, os jovens com idades compreendidas entre os 18 e os 30 anos de idade.
+Podem beneficiar do Programa de Voluntariado [nome], os jovens com idades compreendidas entre os 18 e os 30 anos de idade.
 
 ###### Artigo 5.º — Projetos
 
-1 - O Programa de Voluntariado Estrela Jovem destina-se a atividades englobadas em projetos e eventos desenvolvidos pela Junta de Freguesia de Estrela.
+1 - O Programa de Voluntariado [nome] destina-se a atividades englobadas em projetos e eventos desenvolvidos pela Junta de Freguesia de Estrela.
 
 2 - São atividades/projetos pontuais nas diversas áreas de atuação da Junta de Freguesia de Estrela, nomeadamente nas áreas da educação, desporto, juventudes, cultura, ação social, comunicação, entre outras.
 
 ###### Artigo 6.º — Duração e horários
 
-1 - O Programa de Voluntariado Estrela Jovem decorre de janeiro a dezembro de cada ano civil, sempre que haja necessidade devido a atividades/projetos em curso.
+1 - O Programa de Voluntariado [nome] decorre de janeiro a dezembro de cada ano civil, sempre que haja necessidade devido a atividades/projetos em curso.
 
 2 - As horas serão realizadas em horários a definir, de acordo com o calendário de projetos/atividades promovidas pela Junta de Freguesia de Estrela.
 
@@ -435,11 +437,11 @@ e) Conceber e disponibilizar os formulários de inscrição, para Voluntários;
 
 f) Dinamizar iniciativas de avaliação e de acompanhamento dos programas;
 
-g) Os dados relativos à imagem do participante poderão ser utilizados pela Autarquia no âmbito das atividades a desenvolver ao abrigo do Programa de Voluntariado Estrela Jovem, designadamente através da captação de imagem e som, para efeito de elaboração de relatórios de atividades, e posterior divulgação pública, interna ou externa do programa, bem como a posterior publicação nos locais de estilo da Junta de Freguesia de Estrela, ao abrigo do disposto no artigo 6.º do RGPD.
+g) Os dados relativos à imagem do participante poderão ser utilizados pela Autarquia no âmbito das atividades a desenvolver ao abrigo do Programa de Voluntariado [nome], designadamente através da captação de imagem e som, para efeito de elaboração de relatórios de atividades, e posterior divulgação pública, interna ou externa do programa, bem como a posterior publicação nos locais de estilo da Junta de Freguesia de Estrela, ao abrigo do disposto no artigo 6.º do RGPD.
 
 ###### Artigo 20.º — Proteção de Dados
 
-1 - Os dados fornecidos pelos candidatos destinam-se, exclusivamente, à instrução da candidatura à participação no Programa de Voluntariado Estrela Jovem, sendo os serviços técnicos da Junta responsáveis pelo seu tratamento.
+1 - Os dados fornecidos pelos candidatos destinam-se, exclusivamente, à instrução da candidatura à participação no Programa de Voluntariado [nome], sendo os serviços técnicos da Junta responsáveis pelo seu tratamento.
 
 2 - São garantidos a confidencialidade e o sigilo no tratamento dos dados, em conformidade com a legislação em vigor.
 

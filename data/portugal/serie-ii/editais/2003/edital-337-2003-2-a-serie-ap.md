@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Faz público, em cumprimento do disposto no artigo 11.º do [Decreto-Lei n.º 43
 
 Contrato-programa (texto integral reeditado)
 
-Entre a Câmara Municipal de Ourém, representada pelo seu presidente, Dr. David Pereira Catarino e o Centro Desportivo de Fátima, representado pelo seu presidente, padre António Martins Pereira, é celebrado o presente ao contrato-programa, de acordo com o disposto no [Decreto-Lei n.º 432/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/432-1991-332192), de 6 de Novembro, com referência à [Lei n.º 1/90](https://diariodarepublica.pt/dr/detalhe/lei/1-1990-333524), de 13 de Janeiro, que se regerá pelas disposições das cláusulas seguintes:
+Entre a Câmara Municipal de Ourém, representada pelo seu presidente, Dr. [nome] e o Centro Desportivo de Fátima, representado pelo seu presidente, padre [nome], é celebrado o presente ao contrato-programa, de acordo com o disposto no [Decreto-Lei n.º 432/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/432-1991-332192), de 6 de Novembro, com referência à [Lei n.º 1/90](https://diariodarepublica.pt/dr/detalhe/lei/1-1990-333524), de 13 de Janeiro, que se regerá pelas disposições das cláusulas seguintes:
 
 Cláusula I
 

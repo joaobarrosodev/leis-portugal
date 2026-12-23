@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,14 +94,14 @@ validation:
 
 Deliberação n.º 90/2002 - AP. - Por deliberação de 1 de Novembro de 2001 do presidente do conselho de administração da ARS de Lisboa, nos termos do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, conjugado com o artigo 8.º do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, foram autorizados a acumular funções nesta Sub-Região os técnicos de radiologia do quadro de pessoal do Hospital Distrital de Chaves:
 
-Hélder Pinto Lopes.
+[nome].
 
-Maria de Lurdes Santos.
+[nome].
 
-Rosa Maria Ramos Aleixo.
+[nome].
 
-Rui Jorge da Silva Oliveira Rodrigues.
+[nome].
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 
-11 de Dezembro de 20001. - O Director de Serviços de Administração Geral, Virgílio Lopes Lopes.
+11 de Dezembro de [número]. - O Director de Serviços de Administração Geral, [nome].

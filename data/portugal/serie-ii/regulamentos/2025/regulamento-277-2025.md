@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -167,7 +169,7 @@ A aprovação do presente regulamento foi precedida de consulta pública, nos te
 
 1 - A Junta de Freguesia da Penha de França, com sede na Travessa do Calado, n.º 2, 1170- 070 Lisboa, é a entidade responsável pelo tratamento dos dados pessoais, recolhidos pelos serviços da piscina, no estrito âmbito das atribuições e competências.
 
-2 - As pessoas singulares (titulares dos dados) poderão contactar, por escrito, o Encarregado de Proteção de Dados (EPD) da Junta de Freguesia da Penha de França, sobre todas as questões relacionadas com o tratamento dos seus dados e o exercício dos seus direitos, via correio eletrónico, através do endereço pgd@jf-penhafranca.pt, ou via correio postal, para a morada Travessa do Calado, 2, 1170-070 Lisboa.
+2 - As pessoas singulares (titulares dos dados) poderão contactar, por escrito, o Encarregado de Proteção de Dados (EPD) da Junta de Freguesia da Penha de França, sobre todas as questões relacionadas com o tratamento dos seus dados e o exercício dos seus direitos, via correio eletrónico, através do endereço pgd@jf-penhafranca.pt, ou via correio postal, para a morada Travessa [morada], [morada] Lisboa.
 
 3 - Os dados pessoais são recolhidos pela Junta de Freguesia para efeitos de inscrição na Piscina da Penha de França, de acordo com os artigos do presente Regulamento e ao abrigo da legislação referida no presente preâmbulo, e cujo tratamento é realizado com o consentimento do seu titular, de modo a cumprir as obrigações legais mútuas e com fins legítimos do exercício da atividade e promoção dos serviços.
 

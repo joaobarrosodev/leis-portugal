@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,525 +92,525 @@ Deliberação n.º 433/2005. - Nos termos do disposto no artigo 40.º do [Decret
 
 ... Candidatos ... Pontuação
 
-1 ... Carlos Pedro Saraiva Ribeiro ... 17,850
+1 ... [nome] ... 17,850
 
-2 ... Anabela Pereira Pinto Soares Ferreira ... 17,700
+2 ... [nome] ... 17,700
 
-3 ... Ana Paula Lopes Maurício ... 17,600
+3 ... [nome] ... 17,600
 
-4 ... Ana Paula Ferra Coelho Louro ... 17,550
+4 ... [nome] ... 17,550
 
-5 ... Elisabete de Jesus Boneca dos Santos ... 17,175
+5 ... [nome] ... 17,175
 
-6 ... Maria Inácia da Silva Baptista Castanheira ... 16,825
+6 ... [nome] ... 16,825
 
-7 ... Carla Alexandra Gerardo Marques ... 16,600
+7 ... [nome] ... 16,600
 
-8 ... Maria da Graça Gomes dos Santos Broa ... 16,550
+8 ... [nome] ... 16,550
 
-9 ... Helena Maria Andrade Mendes Vendeira ... 16,450
+9 ... [nome] ... 16,450
 
-10 ... Maria de Lurdes Mateus Rafael Godinho ... 16,400
+10 ... [nome] ... 16,400
 
-11 ... Isabel Maria Luís Martins ... 16,350
+11 ... [nome] ... 16,350
 
-12 ... Paula Cristina Marques Pereira ... 16,325
+12 ... [nome] ... 16,325
 
-13 ... Áurea Fernandes de Sousa ... 16,250
+13 ... [nome] ... 16,250
 
-14 ... Lisete Maria Favinha Domingos Antunes ... 16,200
+14 ... [nome] ... 16,200
 
-15 ... Isabel Maria Angélico ... 16,125
+15 ... [nome] ... 16,125
 
-16 ... Cristina Maria Costa Fernandes Meneses Gaspar ... 16,150
+16 ... [nome] ... 16,150
 
-17 ... Anabela Alves Simões Valente ... 16,105
+17 ... [nome] ... 16,105
 
-18 ... Adélia Delgado dos Santos Duarte Silva ... 16,075
+18 ... [nome] ... 16,075
 
-19 ... José Paulo Gonçalves Vendeira ... 16,050
+19 ... [nome] ... 16,050
 
-20 ... Anabela Brito Rosa Gomes Pratas ... 16,030
+20 ... [nome] ... 16,030
 
-21 ... Helena Cristina Ambrioso Mendes de Almeida ... 16,000
+21 ... [nome] ... 16,000
 
-22 ... António Carlos Marques Mosca ... 15,990
+22 ... [nome] ... 15,990
 
-23 ... Júlia Fátima Varela Abegão Alves ... 15,975
+23 ... [nome] ... 15,975
 
-24 ... Lídia de Fátima Scala Nobre ... 15,925
+24 ... [nome] ... 15,925
 
-25 ... Isidro Silva Marques ... 15,850
+25 ... [nome] ... 15,850
 
-26 ... Maria do Céu Azevedo Martins Carolino ... 15,775
+26 ... [nome] ... 15,775
 
-27 ... Maria de Lurdes Marques Pardal ... 15,725
+27 ... [nome] ... 15,725
 
-28 ... Maria Amália Santos Silva Lopes ... 15,700
+28 ... [nome] ... 15,700
 
-29 ... Rogélia Maria Ferreira Gomes Pais Mamede ... 15,680
+29 ... [nome] ... 15,680
 
-30 ... Maria das Dores Alves Marques Pina Dionísio ... 15,655
+30 ... [nome] ... 15,655
 
-31 ... Lídia de Jesus Sousa Neves da Silva ... 15,650
+31 ... [nome] ... 15,650
 
-32 ... Maria Arlete da Conceição Monteiro Branco Martins ... 15,630
+32 ... [nome] ... 15,630
 
-33 ... Ana Paula Loures Moreira Arana ... 15,625
+33 ... [nome] ... 15,625
 
-34 ... Maria da Conceição da Rocha Silva da Costa ... 15,610
+34 ... [nome] ... 15,610
 
-35 ... Maria do Rosário Prino Califórnia Caldeira ... 15,600
+35 ... [nome] ... 15,600
 
-36 ... Marina do Amparo Silva Gomes ... 15,550
+36 ... [nome] ... 15,550
 
-37 ... João Manuel da Silva ... 15,540
+37 ... [nome] ... 15,540
 
-38 ... Helena Paula Silva Marques Cabral ... 15,515
+38 ... [nome] ... 15,515
 
-39 ... Laurinda dos Prazeres Fiúza da Silva ... 15,500
+39 ... [nome] ... 15,500
 
-40 ... Assunção de Jesus Carvalho ... 15,440
+40 ... [nome] ... 15,440
 
-41 ... Domingas Luísa Marques da Rosa Arrifes ... 15,410
+41 ... [nome] ... 15,410
 
-42 ... Maria José Curto Correia Gonçalves ... 15,375
+42 ... [nome] ... 15,375
 
-43 ... Maria de Fátima Benvinda Martins Balixa ... 15,325
+43 ... [nome] ... 15,325
 
-44 ... Iva Conceição Ramos Cruz ... 15,310
+44 ... [nome] ... 15,310
 
-45 ... Marília da Conceição Ribeiro Samina Caleiro ... 15,300
+45 ... [nome] ... 15,300
 
-46 ... Fernanda Maria Roque Martins ... 15,295
+46 ... [nome] ... 15,295
 
-47 ... Perpétua Deolinda Neto Bonecas dos Santos ... 15,275
+47 ... [nome] ... 15,275
 
-48 ... Angelina Maria Rito Martins Pinto ... 15,250
+48 ... [nome] ... 15,250
 
-49 ... Anabela de Carvalho Coelho David Alves ... 15,200
+49 ... [nome] ... 15,200
 
-50 ... Preciosa Maria Tavares das Neves Celikkaya ... 15,174
+50 ... [nome] ... 15,174
 
-51 ... Maria Fernanda Lobo Barco Longo ... 15,159
+51 ... [nome] ... 15,159
 
-52 ... Beatriz Candeias Henriques ... 15,150
+52 ... [nome] ... 15,150
 
-53 ... Maria Helena Pinto Fonseca Marinheiro ... 15,125
+53 ... [nome] ... 15,125
 
-54 ... Maria João Ferreira Duarte Barros ... 15,115
+54 ... [nome] ... 15,115
 
-55 ... Florina Maria Monteiro Dionísio ... 15,112
+55 ... [nome] ... 15,112
 
-56 ... Edmundo José Xavier Patrício ... 15,100
+56 ... [nome] ... 15,100
 
-57 ... Maria da Conceição Filomena Lopes de Miranda Soeiro ... 15,081
+57 ... [nome] ... 15,081
 
-58 ... Laura Maria Dias Ribeiro Lopes ... 15,075
+58 ... [nome] ... 15,075
 
-59 ... Maria de Lurdes Ferreira Rosa dos Santos Barros ... 15,065
+59 ... [nome] ... 15,065
 
-60 ... Vítor Amadeu Peres de Oliveira ... 15,060
+60 ... [nome] ... 15,060
 
-61 ... Maria Ivone Lucas Mateus Correia ... 15,050
+61 ... [nome] ... 15,050
 
-62 ... Maria Madalena Nunes dos Santos Baptista ... 15,040
+62 ... [nome] ... 15,040
 
-63 ... Ana Paula Gil Beites Salgado ... 15,034
+63 ... [nome] ... 15,034
 
-64 ... Carlos Manuel Tavares da Silva ... 15,025
+64 ... [nome] ... 15,025
 
-65 ... Leontina de Fátima Prates Gomes Robalo ... 15,015
+65 ... [nome] ... 15,015
 
-66 ... Maria Isilda Costa Pires dos Santos Pelica ... 15,000
+66 ... [nome] ... 15,000
 
-67 ... Cecília Maria Carvalho Cruz Almeida ... 14,955
+67 ... [nome] ... 14,955
 
-68 ... Ângela Maria Quaresma de Almeida Abegão ... 14,950
+68 ... [nome] ... 14,950
 
-69 ... Paula Sofia Estrela Carvalho Guerreiro ... 14,925
+69 ... [nome] ... 14,925
 
-70 ... Valdemar António Pereira Rosa ... 14,903
+70 ... [nome] ... 14,903
 
-71 ... Maria do Rosário Henriques ... 14,900
+71 ... [nome] ... 14,900
 
-72 ... Mário Paulo Jude dos Remédios ... 14,880
+72 ... [nome] ... 14,880
 
-73 ... Carolina Magalhães da Costa Rodrigues ... 14,875
+73 ... [nome] ... 14,875
 
-74 ... Otelinda Casal Santos Maximiano ... 14,856
+74 ... [nome] ... 14,856
 
-75 ... Maria da Conceição Carranca Lourenço da Silva ... 14,850
+75 ... [nome] ... 14,850
 
-76 ... Anabela Felicidade Florindo Silva ... 14,840
+76 ... [nome] ... 14,840
 
-77 ... Maria Fernanda de Sousa Fortunato Bernardo ... 14,830
+77 ... [nome] ... 14,830
 
-78 ... Maria Antónia Azedo Gaiato da Silva ... 14,828
+78 ... [nome] ... 14,828
 
-79 ... Maria de Aguiar Sequeira Varelas Paquete ... 14,825
+79 ... [nome] ... 14,825
 
-80 ... João Moreira Figueiredo ... 14,803
+80 ... [nome] ... 14,803
 
-81 ... Natália Cristina Amante Fachadas Borges ... 14,800
+81 ... [nome] ... 14,800
 
-82 ... Fernanda Soares Lopes ... 14,780
+82 ... [nome] ... 14,780
 
-83 ... Felisbela d'Almeida Diogo Marques ... 14,775
+83 ... [nome] ... 14,775
 
-84 ... Maria Isabel Figueiredo ... 14,750
+84 ... [nome] ... 14,750
 
-85 ... Ana Cristina Sales Henriques Pinto ... 14,730
+85 ... [nome] ... 14,730
 
-86 ... Joaquina de Fátima da Fonseca Góis Figueiredo ... 14,720
+86 ... [nome] ... 14,720
 
-87 ... Maria Vitória Carvalho Profeta Rodrigues ... 14,700
+87 ... [nome] ... 14,700
 
-88 ... Matilde dos Santos Faustino Cruz ... 14,675
+88 ... [nome] ... 14,675
 
-89 ... Maria de Fátima Tavares Batista da Silva ... 14,674
+89 ... [nome] ... 14,674
 
-90 ... Maria de Lurdes Martins Pereira ... 14,671
+90 ... [nome] ... 14,671
 
-91 ... Inácia da Conceição Fontes Pacheco ... 14,665
+91 ... [nome] ... 14,665
 
-92 ... Maria Dolores Rocha Dionísio ... 14,650
+92 ... [nome] ... 14,650
 
-93 ... Cristina Maria da Costa Silva Santos ... 14,603
+93 ... [nome] ... 14,603
 
-94 ... Teresa da Conceição António Vilhena Mourinho ... 14,600
+94 ... [nome] ... 14,600
 
-95 ... Teodora Maria Correia dos Santos Nunes ... 14,590
+95 ... [nome] ... 14,590
 
-96 ... Maria de Jesus Carias Florindo ... 14,580
+96 ... [nome] ... 14,580
 
-97 ... Cátia Eunice Lucassa de Freitas Assunção ... 14,575
+97 ... [nome] ... 14,575
 
-98 ... Maria Madalena Brás dos Santos Vaz ... 14,565
+98 ... [nome] ... 14,565
 
-99 ... Lúcia dos Reis Pereira ... 14,553
+99 ... [nome] ... 14,553
 
-100 ... Alzira Brás dos Santos Ferreira ... 14,550
+100 ... [nome] ... 14,550
 
-101 ... Maria Helena Tavares Gaspar Mercier ... 14,545
+101 ... [nome] ... 14,545
 
-102 ... Otília Caldeira Dias Belo ... 14,540
+102 ... [nome] ... 14,540
 
-103 ... Irene Guedes Azevedo Correia Massano ... 14,530
+103 ... [nome] ... 14,530
 
-104 ... Luísa Duarte Simões Balixa ... 14,525
+104 ... [nome] ... 14,525
 
-105 ... Alexandra Maria Veríssimo Robalo ... 14,515
+105 ... [nome] ... 14,515
 
-106 ... Maria Conceição Sousa Azevedo Lurdes ... 14,510
+106 ... [nome] ... 14,510
 
-107 ... Anabela Santos Nobre ... 14,505
+107 ... [nome] ... 14,505
 
-108 ... Miquelina do Carmo Alves Dias Ventura ... 14,500
+108 ... [nome] ... 14,500
 
-109 ... Rute Susana Pereira da Silva ... 14,480
+109 ... [nome] ... 14,480
 
-110 ... Maria da Graça Mexia Dias ... 14,475
+110 ... [nome] ... 14,475
 
-111 ... Maria de Fátima Dias Garcia Galinha ... 14,468
+111 ... [nome] ... 14,468
 
-112 ... Cidália do Carmo Guiomar Ganso Valente ... 14,450
+112 ... [nome] ... 14,450
 
-113 ... António Manuel Firme dos Santos Barradas ... 14,400
+113 ... [nome] ... 14,400
 
-114 ... Teresa Maria Luís ... 14,395
+114 ... [nome] ... 14,395
 
-115 ... Rosália Maria da Conceição Colaço Casmarrinho ... 14,380
+115 ... [nome] ... 14,380
 
-116 ... Luísa Fernanda dos Santos ... 14,365
+116 ... [nome] ... 14,365
 
-117 ... Maria de Fátima Martinho Almada Ferreira ... 14,355
+117 ... [nome] ... 14,355
 
-118 ... Maria Domingas Pereira Martins Ferreira ... 14,350
+118 ... [nome] ... 14,350
 
-119 ... Maria Manuela Bastos Ferreira da Mata ... 14,340
+119 ... [nome] ... 14,340
 
-120 ... Maria Alice de Jesus Porfírio ... 14,325
+120 ... [nome] ... 14,325
 
-121 ... Maria Helena Nunes Henriques Francisco ... 14,300
+121 ... [nome] ... 14,300
 
-122 ... João Pedro Gonçalves Bastos Pais ... 14,275
+122 ... [nome] ... 14,275
 
-123 ... Carla Sofia Cotrim Marques Ribeiro ... 14,250
+123 ... [nome] ... 14,250
 
-124 ... Isabel Maria Ferreira Pinto ... 14,240
+124 ... [nome] ... 14,240
 
-125 ... Teresa de Jesus Teixeira Amaro Galamba ... 14,230
+125 ... [nome] ... 14,230
 
-126 ... Belmira Lourenço Soares ... 14,225
+126 ... [nome] ... 14,225
 
-127 ... Maria Olívia de Jesus Nunes Antunes ... 14,218
+127 ... [nome] ... 14,218
 
-128 ... Vitória Maria Casaca Soares Mira ... 14,215
+128 ... [nome] ... 14,215
 
-129 ... Sandra Paula Rijo Lopes ... 14,200
+129 ... [nome] ... 14,200
 
-130 ... Isabel Maria Pereira da Silva Ferreira ... 14,160
+130 ... [nome] ... 14,160
 
-131 ... Zelinda Isabel Oliveira Fernandes Alves ... 14,150
+131 ... [nome] ... 14,150
 
-132 ... Maria Inácia da Cola Curtinha Fragoso ... 14,140
+132 ... [nome] ... 14,140
 
-133 ... Maria Adalgisa Martins de Aguilar ... 14,131
+133 ... [nome] ... 14,131
 
-134 ... Maria Alice Tomásia Pardal Alves ... 14,125
+134 ... [nome] ... 14,125
 
-135 ... Maria Filomena Guerreiro ... 14,120
+135 ... [nome] ... 14,120
 
-136 ... Paula Maria Marques da Silva ... 14,115
+136 ... [nome] ... 14,115
 
-137 ... Elisabete Garaia Fernandes Serra ... 14,110
+137 ... [nome] ... 14,110
 
-138 ... Maria da Piedade Castanheira Cardoso ... 14,100
+138 ... [nome] ... 14,100
 
-139 ... Maria de Fátima Gomes Gouveia dos Santos ... 14,090
+139 ... [nome] ... 14,090
 
-140 ... João José Dias Guaparrão ... 14,080
+140 ... [nome] ... 14,080
 
-141 ... Lucília Maria Martins Patrício dos Santos ... 14,075
+141 ... [nome] ... 14,075
 
-142 ... Anabela Dias Pereira Ferreira da Costa ... 14,060
+142 ... [nome] ... 14,060
 
-143 ... Cidália Maria Camilo Pimentel ... 14,055
+143 ... [nome] ... 14,055
 
-144 ... Maria Augusta Ferreira do Carmo ... 14,050
+144 ... [nome] ... 14,050
 
-145 ... Isabel Maria Pereira de Sousa Vilela Garrido ... 14,035
+145 ... [nome] ... 14,035
 
-146 ... Maria Teresa de Jesus Amaral Aragonês ... 14,030
+146 ... [nome] ... 14,030
 
-147 ... Nuno Nélson Aço Martins ... 14,025
+147 ... [nome] ... 14,025
 
-148 ... Maria Manuela dos Santos Milheirão ... 14,018
+148 ... [nome] ... 14,018
 
-149 ... Teresa Maria Ferreira ... 14,000
+149 ... [nome] ... 14,000
 
-150 ... Sandra Maria Morais Simões Polena Correia Pedro ... 13,980
+150 ... [nome] ... 13,980
 
-151 ... Luís Filipe Silveira Claudino Dias ... 13,970
+151 ... [nome] ... 13,970
 
-152 ... Maria Julieta Ferreira Pereira ... 13,950
+152 ... [nome] ... 13,950
 
-153 ... Maria Luísa Teixeira de Freitas ... 13,930
+153 ... [nome] ... 13,930
 
-154 ... Maria Manuela Ribeiro Dias Martins ... 13,925
+154 ... [nome] ... 13,925
 
-155 ... Ana Cristina Lamelas Moutinho Dias ... 13,920
+155 ... [nome] ... 13,920
 
-156 ... Francisca Nunes Garcia Frasquilho ... 13,910
+156 ... [nome] ... 13,910
 
-157 ... Iolanda Maria dos Santos Lima Amaro ... 13,905
+157 ... [nome] ... 13,905
 
-158 ... Margarida Maria Peixe Alho Saraiva ... 13,900
+158 ... [nome] ... 13,900
 
-159 ... Cíntia Maria Moreira Soares Lopes Rodrigues ... 13,895
+159 ... [nome] ... 13,895
 
-160 ... Ana Paula Ferreira Rafael Rebelo da Rocha ... 13,885
+160 ... [nome] ... 13,885
 
-161 ... Maria Helena Melo Marques de Oliveira Calisto ... 13,883
+161 ... [nome] ... 13,883
 
-162 ... Amparo Conceição Lopes Lucas ... 13,880
+162 ... Amparo [nome] ... 13,880
 
-163 ... Maria Margarida Valadas Soares Sequeira ... 13,875
+163 ... [nome] ... 13,875
 
-164 ... Emília Maria Quintais Torneiro ... 13,870
+164 ... [nome] ... 13,870
 
-165 ... Mariana Isabel Agostinho dos Reis Figueiredo ... 13,868
+165 ... [nome] ... 13,868
 
-166 ... Luísa Antunes Gomes da Costa Ribeiro ... 13,855
+166 ... [nome] ... 13,855
 
-167 ... Maria de Fátima Ferro Rufino ... 13,850
+167 ... [nome] ... 13,850
 
-168 ... Alda Eduarda Martinho Almeida Ribeiro ... 13,835
+168 ... [nome] ... 13,835
 
-169 ... Isabel Santos Carrasco Pica Conceição Costa ... 13,825
+169 ... [nome] ... 13,825
 
-170 ... Maria Manuela Cipriano dos Santos Luís ... 13,820
+170 ... [nome] ... 13,820
 
-171 ... Fernando Jorge Carreira Ribas ... 13,800
+171 ... [nome] ... 13,800
 
-172 ... Anabela Cuco dos Santos Conceição ... 13,795,
+172 ... [nome] ... 13,795,
 
-173 ... Amélia dos Santos Fonseca Valado Tralhão ... 13,780
+173 ... [nome] ... 13,780
 
-174 ... Berta da Conceição Moreira Alves Coelho Pinto ... 13,775
+174 ... [nome] ... 13,775
 
-175 ... Maria Joaquina Martinho da Costa ... 13,765
+175 ... [nome] ... 13,765
 
-176 ... Aurelina de Carvalho Moranguinho ... 13,760
+176 ... [nome] ... 13,760
 
-177 ... Graça Maria da Silva Gonçalves Leitão ... 13,750
+177 ... [nome] ... 13,750
 
-178 ... Catarina da Silva Rodrigues Coelho Barbosa ... 13,745
+178 ... [nome] ... 13,745
 
-179 ... Maria Cesaltina Antunes Gomes da Costa Clérigo ... 13,730
+179 ... [nome] ... 13,730
 
-180 ... Ana Paula Batista Valente Minas ... 13,700
+180 ... [nome] ... 13,700
 
-181 ... Maria Rosa de Jesus Mariano Quaresma da Silva ... 13,690
+181 ... [nome] ... 13,690
 
-182 ... Madalena de Sousa Cardoso Borges ... 13,680
+182 ... [nome] ... 13,680
 
-183 ... Paulo Jorge Fernandes Loureiro ... 13,670
+183 ... [nome] ... 13,670
 
-184 ... Marília de Matos Silva Couto ... 13,660
+184 ... [nome] ... 13,660
 
-185 ... Paula da Conceição Correia Lima Lavadinho ... 13,650
+185 ... [nome] ... 13,650
 
-186 ... Maria de Fátima Sousa Silva Santos ... 13,640
+186 ... [nome] ... 13,640
 
-187 ... Clotilde dos Santos Neves ... 13,630
+187 ... [nome] ... 13,630
 
-188 ... Maria Adelina Horta Seno Martins ... 13,615
+188 ... [nome] ... 13,615
 
-189 ... Elsa Maria Fragoso Lança Domingos Condenço Caiado ... 13,600
+189 ... [nome] ... 13,600
 
-190 ... Ana Maria Cerdeira Mendes Pereira ... 13,595
+190 ... [nome] ... 13,595
 
-191 ... Felismina do Rosário Lopes Ferreira ... 13,580
+191 ... [nome] ... 13,580
 
-192 ... Maria Conceição Martins Penteado ... 13,575
+192 ... [nome] ... 13,575
 
-193 ... Conceição Marques de Gouveia ... 13,570
+193 ... [nome] ... 13,570
 
-194 ... Lídia Maria Duarte Oleirinha Araújo ... 13,565
+194 ... [nome] ... 13,565
 
-195 ... Aurora Maria Ramos Oliveira Serra e Moura ... 13,550
+195 ... [nome] ... 13,550
 
-196 ... Sónia Lizeth Abrantes Pinto Guimarães Ramos ... 13,540
+196 ... [nome] ... 13,540
 
-197 ... Maria Eugénia Gonçalves Porto Peixinho ... 13,530
+197 ... [nome] ... 13,530
 
-198 ... Maria Anália Moreira Cabral ... 13,525
+198 ... [nome] ... 13,525
 
-199 ... Maria João Costa Picas do Vale Monteiro ... 13,515
+199 ... [nome] ... 13,515
 
-200 ... Ana Paula Fernandes Simões Pina ... 13,510
+200 ... [nome] ... 13,510
 
-201 ... Cecília Maria da Silva Jourdan ... 13,500
+201 ... [nome] ... 13,500
 
-202 ... Aurora Maria Fernandes Pinho Serra ... 13,485
+202 ... [nome] ... 13,485
 
-203 ... Maria José Lopes Veiga Henriques ... 13,475
+203 ... [nome] ... 13,475
 
-204 ... Maria Helena Cordeiro Cristina Parreira ... 13,455
+204 ... [nome] ... 13,455
 
-205 ... Mariana Cortes Guerreiro Oliveira ... 13,440
+205 ... [nome] ... 13,440
 
-206 ... Maria Isolete André da Silva Pereira ... 13,430
+206 ... [nome] ... 13,430
 
-207 ... Ilda de Jesus Machado Reis ... 13,425
+207 ... [nome] ... 13,425
 
-208 ... Adelaide Maria de Almeida Castro Vaz ... 13,405
+208 ... [nome] ... 13,405
 
-209 ... José Manuel Bernardo Pires de Campos ... 13,400
+209 ... [nome] ... 13,400
 
-210 ... Zinália Serra Teixeira Maganoa Oliveira ... 13,350
+210 ... Zinália Serra [nome] ... 13,350
 
-211 ... Maria do Carmo Manuelito Cuco ... 13,325
+211 ... [nome] ... 13,325
 
-212 ... José Manuel Jesus Clemente ... 13,320
+212 ... [nome] ... 13,320
 
-213 ... Anabela Fernandes Almeida Soares ... 13,300
+213 ... [nome] ... 13,300
 
-214 ... Clara Maria Frederico Vidigal ... 13,280
+214 ... [nome] ... 13,280
 
-215 ... Ana Paula Inglez Nunes Nascimento ... 13,260
+215 ... [nome] ... 13,260
 
-216 ... Maria de Fátima Costa Baptista ... 13,235
+216 ... [nome] ... 13,235
 
-217 ... Sónia Alexandra Gomes dos Santos Claro ... 13,200
+217 ... [nome] ... 13,200
 
-218 ... Ana Cristina Russo Metelo Leal ... 13,175
+218 ... [nome] ... 13,175
 
-219 ... Carlos Manuel Cardoso de Oliveira ... 13,160
+219 ... [nome] ... 13,160
 
-220 ... Maria de Lurdes Grãs Duros Cabeções Palrão ... 13,155
+220 ... [nome] ... 13,155
 
-221 ... Olga Maria Figueiras Pereira Lopes ... 13,140
+221 ... [nome] ... 13,140
 
-222 ... Carla Alexandra Pinto de Sousa Costa ... 13,130
+222 ... [nome] ... 13,130
 
-223 ... Sónia Marisa Góis Figueiredo Fonseca ... 13,125
+223 ... [nome] ... 13,125
 
-224 ... Maria Rosa Marques Serra ... 13,100
+224 ... [nome] ... 13,100
 
-225 ... Maria de Fátima Martins Vilão Pereira ... 12,950
+225 ... [nome] ... 12,950
 
-226 ... Ana Paula Amêndoa Ramalho ... 12,935
+226 ... [nome] ... 12,935
 
-227 ... José Luís Domingos Gorgulho ... 12,920
+227 ... [nome] ... 12,920
 
-228 ... Elvira Leonilde Casais da Silva Cunha ... 12,880
+228 ... [nome] ... 12,880
 
-229 ... Virgínia Maria Guerreiro de Jesus ... 12,850
+229 ... [nome] ... 12,850
 
-230 ... Maria Isilda Machado Rijo ... 12,800
+230 ... [nome] ... 12,800
 
-231 ... Inês Flores Quaresma Martins ... 12,795
+231 ... [nome] ... 12,795
 
-232 ... Isabel Maria Ferreira de Oliveira Alves ... 12,750
+232 ... [nome] ... 12,750
 
-233 ... Inácia Maria Prazeres Ramalho ... 12,730
+233 ... [nome] ... 12,730
 
-234 ... Corina Maria Pereira Espada ... 12,680
+234 ... [nome] ... 12,680
 
-235 ... Maria Luísa Carvalho Nunes Matias ... 12,650
+235 ... [nome] ... 12,650
 
-236 ... Ana Cristina dos Santos Almeida Barreto ... 12,630
+236 ... [nome] ... 12,630
 
-237 ... Maria Filomena de Alegria Massano Farrim ... 12,600
+237 ... [nome] ... 12,600
 
-238 ... Anabela Simões Marques ... 12,590
+238 ... [nome] ... 12,590
 
-239 ... Lídia de Jesus Salazar Raimundo ... 12,550
+239 ... [nome] ... 12,550
 
-240 ... Maria Vitória Gonçalves Caeiro ... 12,525
+240 ... [nome] ... 12,525
 
-241 ... Ana da Conceição Baiõa Fonseca Amador ... 12,510
+241 ... [nome] ... 12,510
 
-242 ... Maria Catarina Pestana Baiões de Sousa ... 12,460
+242 ... [nome] ... 12,460
 
-243 ... Sandra Susana Oleirinha Araújo Fernandes ... 12,450
+243 ... [nome] ... 12,450
 
-244 ... Alana Edmunda Saldanha da Silva ... 12,425
+244 ... [nome] ... 12,425
 
-245 ... Luís Filipe Moreira Fernandes Runa ... 12,400
+245 ... [nome] ... 12,400
 
-246 ... Anabela Alcobia de Oliveira Soares ... 12,260
+246 ... [nome] ... 12,260
 
-247 ... Maria de Fátima Carvalho Martinho Ribeiro Henrique ... 12,250
+247 ... [nome] ... 12,250
 
-248 ... Maria Cristina de Moura Pinto Fernandes ... 12,150
+248 ... [nome] ... 12,150
 
-249 ... Maria Thereza Gomes ... 11,925
+249 ... [nome] ... 11,925
 
-250 ... Carlos Manuel Almeida Lavadinho ... 11,830
+250 ... [nome] ... 11,830
 
-251 ... António Carlos Fernandes da Cruz Grillo Evangelista ... 11,800
+251 ... [nome] ... 11,800
 
-252 ... Angélica Maria Rosado Coelho Nunes ... 11,750
+252 ... [nome] ... 11,750
 
-253 ... Carla Manuela Vieira Tomé Mendes de Sousa Lourenço ... 10,700
+253 ... [nome] ... 10,700
 
-254 ... Teresa Maria Calção da Silva Grillo Evangelista ... 9,900
+254 ... [nome] ... 9,900
 
 Candidatos não aprovados:
 
 ... Candidatos ... Pontuação
 
-1 ... Pedro Lourenço Martins Rebelo ... 9,400
+1 ... [nome] ... 9,400
 
-2 ... Isabel Elisa da Conceição Rodrigues Ferreira ... 9,300
+2 ... [nome] ... 9,300
 
-3 ... Sónia Vieira Rainha ... 9,250
+3 ... [nome] ... 9,250
 
-4 ... Maria Helena de Jesus Palma ... 9,230
+4 ... [nome] ... 9,230
 
 Candidatos externos:
 
@@ -616,23 +618,23 @@ Candidatos aprovados:
 
 ... Candidatos ... Pontuação
 
-1 ... Maria João dos Santos Guerra ... 15,6
+1 ... [nome] ... 15,6
 
-2 ... Ana Cristina da Conceição Amaral Freitas ... 15,3
+2 ... [nome] ... 15,3
 
-3 ... António Jorge Mestre Correia ... 15,15
+3 ... [nome] ... 15,15
 
-4 ... Maria João Madeira Guimarães da Silva ... 15,025
+4 ... [nome] ... 15,025
 
-5 ... Adalberta da Conceição Ramos Costa Alves ... 14,875
+5 ... [nome] ... 14,875
 
-6 ... João António Cordeiro da Silva Coelho ... 13,975
+6 ... [nome] ... 13,975
 
-7 ... Maria Lilá da Silva Castro Pimenta ... 13,5
+7 ... [nome] ... 13,5
 
-8 ... Célia Maria Castanheira Dias dos Santos ... 11,5
+8 ... [nome] ... 11,5
 
-9 ... José Fernando Machado Carvalho ... 11,45
+9 ... [nome] ... 11,45
 
 Não há candidatos não aprovados.
 

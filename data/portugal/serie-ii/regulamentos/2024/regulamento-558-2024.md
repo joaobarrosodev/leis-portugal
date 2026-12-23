@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -214,9 +216,9 @@ a) O Presidente da Junta de Freguesia, que preside, ou o seu substituto legal em
 
 b) O Coordenador Operacional - O Presidente: Rui Alexandre da Ressurreição Gabriel;
 
-c) O Vice-Coordenador Operacional - A Secretária: Domitília da Conceição Coutinha Matias;
+c) O Vice-Coordenador Operacional - A Secretária: [nome];
 
-d) Os colaboradores da Junta de Freguesia nomeados para as funções - Assistente Técnica: Maria Eugénia Trindade dos Santos Ruivo Correia;
+d) Os colaboradores da Junta de Freguesia nomeados para as funções - Assistente Técnica: [nome];
 
 e) Os voluntários.
 

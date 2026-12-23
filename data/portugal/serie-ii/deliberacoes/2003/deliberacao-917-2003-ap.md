@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 917/2003 - AP. - Por deliberação de 13 de Junho de 2003 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Rosa Maria Mariz Santos Pinho - autorizada a celebração e ratificação de contrato de trabalho a termo certo com o Centro de Saúde de Celas, na categoria de assistente administrativa, pelo período de três meses, nos termos dos n.os 3 e 4 do artigo 18.º-A, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, ao Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com início em 26 de Junho de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada a celebração e ratificação de contrato de trabalho a termo certo com o Centro de Saúde de Celas, na categoria de assistente administrativa, pelo período de três meses, nos termos dos n.os 3 e 4 do artigo 18.º-A, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, ao Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com início em 26 de Junho de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 7 de Julho de 2003. - O Coordenador, Fernando José Ramos Lopes de Almeida.

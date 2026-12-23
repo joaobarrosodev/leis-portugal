@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -177,15 +179,15 @@ c) No prazo de 30 dias úteis, a contar da data da publicação do presente avis
 
 18 - Composição do Júri:
 
-Presidente - Marília João da Silva Pereira Rocha, Farmacêutica Assessora Sénior, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Saúde de Coimbra, E. P. E.;
+Presidente - [nome], Farmacêutica Assessora Sénior, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Saúde de Coimbra, E. P. E.;
 
-1.ª Vogal efetiva - Virgínia Maria Morais Teixeira, Farmacêutica Assessora, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Viseu Dão Lafões, E. P. E., que substituiu a presidente nas suas faltas e impedimentos;
+1.ª Vogal efetiva - [nome], Farmacêutica Assessora, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Viseu Dão Lafões, E. P. E., que substituiu a presidente nas suas faltas e impedimentos;
 
-2.ª Vogal efetiva - Maria Ângela Correia Ventura, Farmacêutica Assessora, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Saúde de São João, E. P. E.;
+2.ª Vogal efetiva - [nome], Farmacêutica Assessora, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Saúde de São João, E. P. E.;
 
-1.ª Vogal suplente - Patrocínia Maria Pinto de Castro e Rocha, Farmacêutica Assessora, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Saúde de Santo António, E. P. E.;
+1.ª Vogal suplente - [nome], Farmacêutica Assessora, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Saúde de Santo António, E. P. E.;
 
-2.ª Vogal suplente - Maria Teresa Simões Pereira, Farmacêutico Assessor, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Saúde do Baixo Mondego, E. P. E.
+2.ª Vogal suplente - [nome], Farmacêutico Assessor, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Saúde do Baixo Mondego, E. P. E.
 
 9 de dezembro de 2025. - O Diretor do Serviço de Gestão de Recursos Humanos, Miguel Taveira Maravilha.
 

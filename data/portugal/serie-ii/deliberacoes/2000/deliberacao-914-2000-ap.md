@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 914/2000 - AP. - Por deliberação do conselho de administração de 5 de Maio de 2000:
 
-Dr.ª Helena Mendes Jerónimo, assistente eventual de ortopedia do Hospital de Garcia de Orta - nomeada, definitivamente, por urgente conveniência de serviço, na sequência de concurso de provimento, assistente de ortopedia do quadro deste Hospital, em regime de tempo completo, ficando exonerada do cargo anterior com efeitos à data de aceitação.
+Dr.ª [nome], assistente eventual de ortopedia do Hospital de Garcia de Orta - nomeada, definitivamente, por urgente conveniência de serviço, na sequência de concurso de provimento, assistente de ortopedia do quadro deste Hospital, em regime de tempo completo, ficando exonerada do cargo anterior com efeitos à data de aceitação.
 
-Dr. Jorge Manuel Guerreiro dos Santos Martins, assistente de ortopedia do quadro de pessoal do Hospital José Joaquim Fernandes - Beja - nomeado, definitivamente, por urgente conveniência de serviço, na sequência de concurso de provimento, assistente de ortopedia do quadro deste Hospital, em regime de dedicação exclusiva de 42 horas, ficando exonerado do cargo anterior, com efeitos à data de aceitação.
+Dr. [nome], assistente de ortopedia do quadro de pessoal do Hospital José [nome] - Beja - nomeado, definitivamente, por urgente conveniência de serviço, na sequência de concurso de provimento, assistente de ortopedia do quadro deste Hospital, em regime de dedicação exclusiva de 42 horas, ficando exonerado do cargo anterior, com efeitos à data de aceitação.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -202,7 +204,7 @@ f) O Comandante da Divisão de Aveiro da Polícia de Segurança Pública (PSP); 
 
 g) O Comandante da Polícia Municipal de Aveiro;
 
-h) O Comandante da Associação Humanitária de Bombeiros Voluntários de Aveiro - (Bombeiros Velhos); O Comandante da Associação Humanitária de Bombeiros Guilherme Gomes Fernandes - (Bombeiros Novos);
+h) O Comandante da Associação Humanitária de Bombeiros Voluntários de Aveiro - (Bombeiros Velhos); O Comandante da Associação Humanitária de Bombeiros [nome] - (Bombeiros Novos);
 
 i) O Diretor do Serviço Sub-regional de Aveiro da Segurança Social; O representante da Comissão de Dissuasão da Toxicodependência do Distrito de Aveiro; O representante do Centro de Respostas Integradas de Aveiro; O representante das instituições Particulares de Solidariedade Social em Aveiro; O Presidente da Associação de Estudantes da Universidade de Aveiro; Um representante das associações culturais/recreativas da área territorial do Município, entre eles/as designado; Um representante dos clubes e associações desportivas da área territorial do Município, entre eles/as designado;
 

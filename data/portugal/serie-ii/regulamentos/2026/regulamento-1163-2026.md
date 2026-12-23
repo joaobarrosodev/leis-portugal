@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -568,7 +570,7 @@ Nome completo:
 
 ___
 
-Email:
+[nome]:
 
 ___
 
@@ -722,7 +724,7 @@ c) Curriculum Vitae
 
 Entre:
 
-Primeiro Outorgante: Município da Calheta, pessoa coletiva n.º 512 074 089, através da Câmara Municipal da Calheta, com sede na Rua 25 de Abril, Calheta, 9850-020 Açores, representado pelo Senhor Presidente António João Viegas de Sousa, no exercício das competências que se encontram previstas no artigo 35.º, n.º 1, alínea b), e n.º 2, alínea f), do Regime Jurídico das Autarquias Locais, Entidades Intermunicipais e do Associativismo Autárquico (aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual), adiante designado como Entidade Gestora; e
+Primeiro Outorgante: Município da Calheta, pessoa coletiva n.º 512 074 089, através da Câmara Municipal da Calheta, com sede na Rua 25 de Abril, Calheta, 9850-020 Açores, representado pelo Senhor Presidente [nome], no exercício das competências que se encontram previstas no artigo 35.º, n.º 1, alínea b), e n.º 2, alínea f), do Regime Jurídico das Autarquias Locais, Entidades Intermunicipais e do Associativismo Autárquico (aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual), adiante designado como Entidade Gestora; e
 
 Segundo outorgante: ___ (Empresa/Nome), pessoa ___ (coletiva/singular), contribuinte fiscal n.º ___, com sede ___, representada neste ato por ___ (Nome), titular do cartão de cidadão n.º ___, contribuinte fiscal n.º ___, residente ___, com poderes para outorgar o presente contrato na qualidade de representante legal, adiante designado como Utilizador.
 

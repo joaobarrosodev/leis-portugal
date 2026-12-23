@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Atento o disposto na alínea e) do artigo 9.º, do Anexo ao [Decreto-Lei n.º 95
 
 A Reitora do ISCTE, Professora Doutora Maria Helena Chaves Carreiras;
 
-A Administradora, Dr.ª Cláudia Isabel de Viveiros Sá e Santos;
+A Administradora, Dr.ª [nome];
 
 A Vice-Reitora para a área das Finanças e Património, Professora Doutora Sofia de Sousa Vale;
 
-A funcionária não docente, Dr.ª Célia Maria Fialho Ramalho;
+A funcionária não docente, Dr.ª [nome];
 
-O Estudante, Dr. Marco António Borralho de Andrade.
+O Estudante, Dr. [nome].
 
 30 de março de 2026. - O Presidente do Conselho de Curadores, José António de Melo Pinto Ribeiro.
 

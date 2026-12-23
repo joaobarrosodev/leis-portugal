@@ -4,7 +4,7 @@ id: pt:dre:868696774:por
 title: Deliberação n.º 794/2024
 short_title: null
 summary: Delegação de competências do conselho diretivo do Instituto da Segurança Social, I. P., na respetiva vice-presidente,
-  Catarina Marcelino Rosa da Silva.
+  [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Tendo presente a orgânica, missão e atribuições do Instituto da Segurança S
 
 O Conselho Diretivo, nos termos do disposto no n.º 1 do artigo 44.º do Código do Procedimento Administrativo (CPA), conjugado com o disposto no n.º 6 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, delibera:
 
-1 - Delegar na respetiva vice-presidente, Catarina Marcelino Rosa da Silva, no âmbito da respetiva área de atuação, a competência para a representação do Instituto da Segurança Social, I. P. na prática de atos jurídicos, na outorga de contratos, acordos, protocolos, ou outros negócios jurídicos vinculativos, no quadro do Plano de Recuperação e Resiliência.
+1 - Delegar na respetiva vice-presidente, [nome], no âmbito da respetiva área de atuação, a competência para a representação do Instituto da Segurança Social, I. P. na prática de atos jurídicos, na outorga de contratos, acordos, protocolos, ou outros negócios jurídicos vinculativos, no quadro do Plano de Recuperação e Resiliência.
 
 2 - Atribuir efeitos imediatos à presente deliberação, ficando, e por força dela e do disposto no artigo 164.º do CPA, ratificados todos os atos até à data praticados pela ora delegada, no âmbito da aplicação da presente delegação de competências.
 

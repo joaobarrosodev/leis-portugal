@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3300596:por
 title: Portaria n.º 926/2007
 short_title: null
-summary: Promoção a tenente-coronel do major NIM 05047687, Mário Rui Pinto da Silva
+summary: Promoção a tenente-coronel do major NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,12 +89,12 @@ validation:
 
 # Portaria n.º 926/2007
 
-Por portaria de 8 de Agosto de 2007 do major-general director de Administração de Recursos Humanos, no uso da subdelegação de competências do TGEN ajudante-general do Exército, por delegação do general Chefe do Estado-Maior do Exército conferida pelo despacho n.º 4316/2007, de 31 de Janeiro, publicada no Diário da República, 2.ª série, n.º 49, de 9 de Março de 2007, foi promovido ao posto de tenente-coronel, nos termos do n.º 1 do artigo 183.º e da alínea b) do artigo 216.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 217.º, alínea d) do n.º 1, e 241.º do referido Estatuto, o MAJ ART 05047687, Mário Rui Pinto da Silva.
+Por portaria de 8 de Agosto de 2007 do major-general director de Administração de Recursos Humanos, no uso da subdelegação de competências do TGEN ajudante-general do Exército, por delegação do general Chefe do Estado-Maior do Exército conferida pelo despacho n.º 4316/2007, de 31 de Janeiro, publicada no Diário da República, 2.ª série, n.º 49, de 9 de Março de 2007, foi promovido ao posto de tenente-coronel, nos termos do n.º 1 do artigo 183.º e da alínea b) do artigo 216.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 217.º, alínea d) do n.º 1, e 241.º do referido Estatuto, o MAJ ART [número], [nome].
 
 Este oficial conta a antiguidade do novo posto desde 5 de Abril de 2007, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 É promovido para o quadro.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do TCOR ART 11514688, Nuno Miguel Saraiva Sampaio.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do TCOR ART [número], [nome].
 
 19 de Setembro de 2007. - O Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.

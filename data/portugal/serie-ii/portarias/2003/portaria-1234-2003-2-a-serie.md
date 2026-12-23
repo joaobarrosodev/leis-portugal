@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,12 +91,12 @@ validation:
 
 Portaria n.º 1234/2003 (2.ª série). - Por portaria do GEN CEME de 16 de Setembro de 2003, foi promovido ao posto de coronel, nos termos do n.º 1 do artigo 183.º e da alínea a) do artigo 216.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 217.º, alínea e), e 242.º do referido Estatuto, o seguinte militar:
 
-TCOR ENG 02420177, José Manuel Silva da Graça Monteiro.
+TCOR ENG [número], [nome].
 
 Este oficial conta a antiguidade do novo posto desde 15 de Setembro de 2003, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 Mantém a situação de adido ao quadro pelo que, nos termos do artigo 191.º do EMFAR, não encerra a vaga.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do COR ENG 05833576, Manuel Ferreira da Silva e Osório de Castro.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do COR ENG [número], [nome].
 
 19 de Setembro de 2003. - Pelo Chefe da Repartição, (Assinatura ilegível.)

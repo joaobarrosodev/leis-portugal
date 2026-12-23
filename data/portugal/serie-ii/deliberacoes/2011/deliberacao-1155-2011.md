@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ Neste contexto, e considerando que a delegação de competências é um instrume
 
 Assim, ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, e no âmbito das competências próprias constantes do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, do [Decreto-Lei n.º 215/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-2007-638538), de 29 de Maio, da Portaria n.º 639/2007, de 30 de Maio, com as alterações introduzidas pela [Portaria n.º 1329-C/2010](https://diariodarepublica.pt/dr/detalhe/portaria/1329-c-2010-617133), de 30 de Dezembro, do [Decreto-Lei n.º 42/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2001-319948), de 9 de Fevereiro, do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho e do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro que aprovaram, respectivamente, a Lei-quadro dos Institutos Públicos, o diploma orgânico e os estatutos do Instituto de Gestão Financeira da Segurança Social, I. P. (IGFSS, I. P.) e a respectiva alteração, a criação das Secções de Processo Executivo da Segurança Social, o regime das despesas públicas e o Código dos Contratos Públicos, o conselho directivo do mesmo Instituto delibera delegar a competência para a prática dos seguintes actos:
 
-1 - No presidente do conselho directivo, Licenciado José Augusto Antunes Gaspar, no vice-presidente do conselho directivo, Licenciado Nelson da Silva Ferreira e nos vogais do conselho directivo, licenciadas Joaquina Maria Franco e Noémia Silva Goulart:
+1 - No presidente do conselho directivo, Licenciado [nome], no vice-presidente do conselho directivo, Licenciado [nome] e nos vogais do conselho directivo, licenciadas [nome]:
 
 1.1 - Emitir orientações e directrizes específicas nas áreas do IGFSS, I. P. cujo pelouro lhe tenha sido atribuído pelo conselho directivo;
 
@@ -164,25 +166,25 @@ c) Autorizar o gozo de férias, o seu início e gozo interpolado, bem como a sua
 
 d) Autorizar deslocações em serviço em território nacional, ainda que delas resulte o direito a ajudas de custo.
 
-2 - No presidente do conselho directivo, Licenciado José Augusto Antunes Gaspar:
+2 - No presidente do conselho directivo, Licenciado [nome]:
 
 2.1 - Assinar as deliberações do conselho directivo do IGFSS, I. P.;
 
 2.2 - Autorizar, no âmbito do processo executivo, a regularização de dívidas nos termos legais.
 
-3 - No membro do conselho directivo responsável pelo Departamento de Gestão Financeira, Licenciado José Augusto Antunes Gaspar:
+3 - No membro do conselho directivo responsável pelo Departamento de Gestão Financeira, Licenciado [nome]:
 
 3.1 - Assinar ordens de pagamento e de recebimento, emitidas no âmbito das atribuições do departamento do respectivo pelouro;
 
 3.2 - Autorizar a devolução de verbas indevidamente creditadas em contas do IGFSS, I. P.
 
-4 - No membro do conselho directivo responsável pelo Departamento de Orçamento e Conta, Licenciada Noémia Silva Goulart:
+4 - No membro do conselho directivo responsável pelo Departamento de Orçamento e Conta, Licenciada [nome]:
 
 4.1 - Autorizar transferências de verbas nos orçamentos das instituições que integram o perímetro de consolidação da conta da segurança social que não sejam da competência do Governo;
 
 4.2 - Assinar as circulares normativas no âmbito do processo de normalização contabilística.
 
-5 - No membro do conselho directivo responsável pelo Departamento de Património Imobiliário, Licenciada Joaquina Maria Franco:
+5 - No membro do conselho directivo responsável pelo Departamento de Património Imobiliário, Licenciada [nome]:
 
 5.1 - Autorizar o pagamento de despesas extraordinárias com os condomínios, quando aprovadas nas respectivas assembleias de condóminos, até ao limite de (euro)20.000,00 (vinte mil euros) por imóvel;
 
@@ -196,7 +198,7 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 5.6 - Autorizar a regularização de situação habitacional, de acordo com a legislação em vigor.
 
-6 - No membro do conselho directivo responsável pelo Departamento de Gestão da Dívida, Licenciado Nelson da Silva Ferreira:
+6 - No membro do conselho directivo responsável pelo Departamento de Gestão da Dívida, Licenciado [nome]:
 
 6.1 - Autorizar, no âmbito do processo executivo, a regularização de dívidas nos termos legais, até ao limite de (euro)1.000.000,00 (um milhão de euros);
 
@@ -204,7 +206,7 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 6.3 - Autorizar o cancelamento de hipotecas legais constituídas a favor do IGFSS, I. P., no âmbito dos processos legalmente previstos.
 
-7 - No membro do conselho directivo responsável pelo Gabinete de Recursos Humanos, Licenciada Noémia Silva Goulart:
+7 - No membro do conselho directivo responsável pelo Gabinete de Recursos Humanos, Licenciada [nome]:
 
 7.1 - Gerir os recursos humanos do IGFSS, I. P., nomeadamente no que respeita à competência para autorizar a respectiva mobilidade geral, de acordo com os mecanismos legalmente consagrados;
 
@@ -226,17 +228,17 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 7.10 - Praticar todos os actos relativos aos processos de acidentes em serviço e autorizar os pagamentos devidos, nos termos da respectiva legislação.
 
-8 - No membro do conselho directivo responsável pelo Departamento de Apoio Técnico, Licenciado José Augusto Antunes Gaspar:
+8 - No membro do conselho directivo responsável pelo Departamento de Apoio Técnico, [nome]:
 
 8.1 - Praticar todos os actos necessários ao desencadear dos procedimentos legais para autorização de despesa, nos termos da legislação vigente sobre contratação pública;
 
 8.2 - Proceder à instauração de processos de inquérito relativos a acidentes ocorridos com viaturas do Instituto, submetendo os respectivos resultados ao conselho directivo.
 
-9 - Nos directores dos Departamentos do IGFSS, I. P., respectivamente, Licenciados Francisco Fernando Silva Sequeira Alves, Maria Isabel Ponte Duarte Mestre Barreiros, Ana Margarida Magalhães Vasques, Filipe Miguel Almeida e Silva e João André Esteves Martins Margalho, as competências constantes do n.º 2 do artigo 8.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, no âmbito das respectivas unidades orgânicas.
+9 - Nos directores dos Departamentos do IGFSS, I. P., respectivamente, Licenciados [nome], [nome], [nome], [nome], as competências constantes do n.º 2 do artigo 8.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, no âmbito das respectivas unidades orgânicas.
 
-10 - Nos directores dos Gabinetes do IGFSS, I. P., respectivamente, Licenciadas Maria Isabel Galvão Grilo e Paula Cristina Martins Pedro, as competências constantes do n.º 1 do artigo 8.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, no âmbito das respectivas unidades orgânicas.
+10 - Nos directores dos Gabinetes do IGFSS, I. P., respectivamente, Licenciadas [nome], as competências constantes do n.º 1 do artigo 8.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, no âmbito das respectivas unidades orgânicas.
 
-11 - Nos directores dos Departamentos do IGFSS, I. P., respectivamente, Licenciados Francisco Fernando Silva Sequeira Alves, Maria Isabel Ponte Duarte Mestre Barreiros, Ana Margarida Magalhães Vasques, Filipe Miguel Almeida e Silva e João André Esteves Martins Margalho e nos directores dos Gabinetes do IGFSS, I. P., respectivamente, Licenciadas Maria Isabel Galvão Grilo e Paula Cristina Martins Pedro, no âmbito das respectivas unidades orgânicas:
+11 - Nos directores dos Departamentos do IGFSS, I. P., respectivamente, Licenciados [nome], [nome], [nome], [nome] e nos directores dos Gabinetes do IGFSS, I. P., respectivamente, Licenciadas [nome], no âmbito das respectivas unidades orgânicas:
 
 11.1 - Autorizar despesas com a aquisição de bens e serviços decorrentes da actividade da respectiva unidade orgânica até ao limite de (euro)500,00 (quinhentos euros), desde que não se trate de aquisições da competência do Departamento de Apoio Técnico, ou a sua urgência o justifique;
 
@@ -248,7 +250,7 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 11.5 - Assinar com aposição do selo branco em uso no Instituto.
 
-12 - No director do Departamento de Gestão Financeira, Licenciado Francisco Fernando Silva Sequeira Alves:
+12 - No director do Departamento de Gestão Financeira, Licenciado [nome]:
 
 12.1 - Autorizar despesas com o normal funcionamento da tesouraria, até ao montante de (euro) 500,00 (quinhentos euros e cinquenta euros) por despesa, nomeadamente prémios de emissão de vales de correio, taxas de revalidação de vales de correio e transportes;
 
@@ -260,7 +262,7 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 12.5 - Regularizar movimentos contabilísticos, de despesa e ou receita, até ao montante de (euro) 500,00 (quinhentos euros).
 
-13 - Na directora do Departamento de Orçamento e Conta, Licenciada Maria Isabel Ponte Duarte Mestre Barreiros:
+13 - Na directora do Departamento de Orçamento e Conta, Licenciada [nome]:
 
 13.1 - Autorizar transferências de verbas nos orçamentos das instituições que integram o perímetro de consolidação da conta da segurança social, que não sejam da competência do Governo, desde que não alterem os mapas legais;
 
@@ -272,7 +274,7 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 13.5 - Aprovar a contabilização dos factos patrimoniais e financeiros.
 
-14 - Na directora do Departamento de Gestão da Dívida, Licenciada Ana Margarida Magalhães Vasques:
+14 - Na directora do Departamento de Gestão da Dívida, Licenciada [nome]:
 
 14.1 - Autorizar, no âmbito do processo executivo, a regularização de dívidas nos termos legais, até ao limite de (euro)500.000,00, sem prejuízo das competências delegadas no Director da Direcção de Recuperação Executiva e nos Coordenadores das Secções de Processo Executivo;
 
@@ -296,7 +298,7 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 14.11 - Praticar todos os actos que se integrem nas delegações e autorizações ora conferidas;
 
-15 - No director do Departamento de Património Imobiliário, Licenciado Filipe Miguel Almeida e Silva:
+15 - No director do Departamento de Património Imobiliário, Licenciado [nome]:
 
 15.1 - Autorizar a realização de despesas relativas a água, electricidade, taxas de esgoto, condomínio, zeladores ou prestadores de serviços afectos aos imóveis propriedade do IGFSS, I. P., bem como as despesas relativas a materiais de limpeza, ao pagamento de anúncios relacionados com arrendamentos, dações em pagamento, celebração de escrituras e realização de hastas públicas;
 
@@ -336,7 +338,7 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 15.19 - Constituir mandatários, entre os trabalhadores do Departamento de Património Imobiliário, concedendo-lhes poderes para intervir em representação do Instituto nas assembleias de condóminos dos imóveis em que este é proprietário de fracções.
 
-16 - Na directora do Gabinete de Recursos Humanos, Licenciada Maria Isabel Galvão Grilo:
+16 - Na directora do Gabinete de Recursos Humanos, Licenciada [nome]:
 
 16.1 - Praticar os actos necessários ao recrutamento, selecção e admissão de pessoal, quando o conselho directivo delibere sobre a necessidade de admissão de pessoal e de acordo com os requisitos determinados na referida deliberação;
 
@@ -364,7 +366,7 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 16.13 - Emitir certidões e declarações respeitantes à situação jurídico-funcional dos trabalhadores.
 
-17 - No director do Departamento de Apoio Técnico, Licenciado João André Esteves Martins Margalho:
+17 - No director do Departamento de Apoio Técnico, [nome]:
 
 17.1 - Autorizar a realização de despesas e a escolha do procedimento de formação de contratos de empreitadas de obras públicas e de locação ou de aquisição de bens móveis e de aquisição de serviços para o IGFSS, I. P. até ao montante de (euro)25.000,00 (vinte e cinco mil euros), observados que sejam os procedimentos legalmente estabelecidos para a contratação pública, bem como a prévia cabimentação orçamental;
 
@@ -378,7 +380,7 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 17.6 - Exercer as funções de director de fiscalização da obra no âmbito das empreitadas de obras públicas da responsabilidade do Departamento de Apoio Técnico.
 
-18 - No director da Direcção de Gestão de Imóveis (Norte), do IGFSS, I. P., Lic. Paulo Augusto Amaral Gomes, a competência para a prática dos seguintes actos:
+18 - No director da Direcção de Gestão de Imóveis (Norte), do IGFSS, I. P., Lic. [nome], a competência para a prática dos seguintes actos:
 
 18.1 - Autorizar despesas com aquisições de bens e serviços decorrentes da actividade da respectiva unidade orgânica até ao montante de (euro)500,00 (quinhentos euros), desde que não se trate de aquisições da competência do Departamento de Apoio Técnico, ou a sua urgência o justifique;
 
@@ -386,7 +388,7 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 18.3 - Movimentar a conta bancária do IGFSS, I. P. referente à Direcção de Gestão de Imóveis-Norte, assinando e endossando os respectivos cheques, sempre em conjunto com outro trabalhador da Direcção com poderes delegados para o efeito.
 
-19 - Nos trabalhadores Sílvia de Fátima Ribeiro Teixeira Cepeda e António Eusébio Sequeira Saraiva a competência para, em conjunto com o Lic. Paulo Augusto Amaral Gomes, assinar e endossar cheques para movimento da conta bancária do IGFSS, I. P., desta unidade orgânica.
+19 - Nos trabalhadores [nome] a competência para, em conjunto com o Lic. [nome], assinar e endossar cheques para movimento da conta bancária do IGFSS, I. P., desta unidade orgânica.
 
 20 - Nos termos do disposto no n.º 2 do artigo 36.º do Código do Procedimento Administrativo, as competências ora delegadas poderão ser objecto de subdelegação, com excepção das referentes a autorizações para a realização de despesas que não sejam da competência do Departamento de Património Imobiliário ou as previstas no n.º 11.1 no que se refere ao Departamento de Gestão da Dívida.
 

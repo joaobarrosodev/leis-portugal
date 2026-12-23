@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Eng.º Mário Hermenegildo Moreira de Almeida, Presidente da Câmara Municipal d
 
 Durante esse período, poderão os interessados, consultar o projeto de Regulamento Municipal de Atribuição de Apoios e Subsídios Financeiros a Freguesias e Entidades Diversas sem Fins Lucrativos, no Departamento de Administração Geral e Financeira da Câmara Municipal de Vila do Conde, durante as horas de expediente das 9h às 12.30 h e das 14h às 17.30 h, bem como no portal da internet www.cm-viladoconde.pt.
 
-Mais se faz saber que os interessados poderão, querendo, apresentar por escrito, as observações ou sugestões tidas por convenientes, por correio ou ainda através do fax 252 641 853, ou por correio eletrónico para o endereço geral@cm-viladoconde.pt.
+Mais se faz saber que os interessados poderão, querendo, apresentar por escrito, as observações ou sugestões tidas por convenientes, por correio ou ainda através do fax [número], ou por correio eletrónico para o endereço geral@cm-viladoconde.pt.
 
 25 de março de 2013. - O Presidente da Câmara Municipal, Mário Almeida, engenheiro.
 

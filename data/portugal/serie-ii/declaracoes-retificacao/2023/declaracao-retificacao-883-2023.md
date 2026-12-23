@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,39 +92,39 @@ Por ter sido publicado com inexatidão o [Aviso n.º 20810/2023](https://diariod
 
 Assim, onde se lê:
 
-«José Marques Moreira, na carreira/categoria de Técnico Superior, na área funcional de Cultura e Turismo, a partir de 1 de abril de 2023;
+«[nome], na carreira/categoria de Técnico Superior, na área funcional de Cultura e Turismo, a partir de 1 de abril de 2023;
 
-Sofia Alexandra Castro Quelhas, na carreira/categoria de Técnico Superior, na área funcional jurídica, a partir de 10 de maio de 2023;
+[nome], na carreira/categoria de Técnico Superior, na área funcional jurídica, a partir de 10 de maio de 2023;
 
-Mariana Reis Monteiro da Cruz, na carreira/categoria de Técnico Superior, na área funcional de ambiente, a partir de 1 de junho de 2023;
+[nome], na carreira/categoria de Técnico Superior, na área funcional de ambiente, a partir de 1 de junho de 2023;
 
-Fernando Raúl Tavares Pilão Antunes, na carreira/categoria de Técnico Superior, na área funcional de organização e gestão, a partir de 15 de junho de 2023;
+[nome], na carreira/categoria de Técnico Superior, na área funcional de organização e gestão, a partir de 15 de junho de 2023;
 
-Sandra Manuela Ferreira Camilo, na carreira/categoria de Técnico Superior, na área funcional jurídica, a partir de 1 de julho de 2023;
+[nome], na carreira/categoria de Técnico Superior, na área funcional jurídica, a partir de 1 de julho de 2023;
 
-João Miguel das Neves Ferreira, na carreira/categoria de Técnico Superior, na área funcional de SIG, a partir de 4 de julho de 2023;
+[nome], na carreira/categoria de Técnico Superior, na área funcional de SIG, a partir de 4 de julho de 2023;
 
-Marisa Alexandra Dias Pinheiro, na carreira/categoria de Técnico Superior, na área funcional de Cultura e Turismo, a partir de 1 de setembro de 2023;
+[nome], na carreira/categoria de Técnico Superior, na área funcional de Cultura e Turismo, a partir de 1 de setembro de 2023;
 
-Vitor Perfeito de Castro Macedo, na carreira/categoria de Técnico Superior, na área funcional de ambiente, a partir de 5 de setembro de 2023.»
+[nome], na carreira/categoria de Técnico Superior, na área funcional de ambiente, a partir de 5 de setembro de 2023.»
 
 deve ler-se:
 
-«José Marques Moreira, na carreira/categoria de Técnico Superior, na área funcional de Cultura e Turismo, a partir de 1 de abril de 2022;
+«[nome], na carreira/categoria de Técnico Superior, na área funcional de Cultura e Turismo, a partir de 1 de abril de 2022;
 
-Sofia Alexandra Castro Quelhas, na carreira/categoria de Técnico Superior, na área funcional jurídica, a partir de 10 de maio de 2022;
+[nome], na carreira/categoria de Técnico Superior, na área funcional jurídica, a partir de 10 de maio de 2022;
 
-Mariana Reis Monteiro da Cruz, na carreira/categoria de Técnico Superior, na área funcional de ambiente, a partir de 1 de junho de 2022;
+[nome], na carreira/categoria de Técnico Superior, na área funcional de ambiente, a partir de 1 de junho de 2022;
 
-Fernando Raúl Tavares Pilão Antunes Ascensão, na carreira/categoria de Técnico Superior, na área funcional de organização e gestão, a partir de 15 de junho de 2022;
+[nome], na carreira/categoria de Técnico Superior, na área funcional de organização e gestão, a partir de 15 de junho de 2022;
 
-Sandra Manuela Ferreira Camilo, na carreira/categoria de Técnico Superior, na área funcional jurídica, a partir de 1 de julho de 2022;
+[nome], na carreira/categoria de Técnico Superior, na área funcional jurídica, a partir de 1 de julho de 2022;
 
-João Miguel das Neves Ferreira, na carreira/categoria de Técnico Superior, na área funcional de sistemas de informação, a partir de 4 de julho de 2022;
+[nome], na carreira/categoria de Técnico Superior, na área funcional de sistemas de informação, a partir de 4 de julho de 2022;
 
-Marisa Alexandra Dias Pinheiro, na carreira/categoria de Técnico Superior, na área funcional de Cultura e Turismo, a partir de 1 de setembro de 2022;
+[nome], na carreira/categoria de Técnico Superior, na área funcional de Cultura e Turismo, a partir de 1 de setembro de 2022;
 
-Vitor Perfeito de Castro Macedo, na carreira/categoria de Técnico Superior, na área funcional de ambiente, a partir de 5 de setembro de 2022.»
+[nome], na carreira/categoria de Técnico Superior, na área funcional de ambiente, a partir de 5 de setembro de 2022.»
 
 31 de outubro de 2023. - A Primeira-Secretária da Comissão Executiva Metropolitana do Porto, Ariana Pinho.
 

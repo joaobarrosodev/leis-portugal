@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 1/2004 (2.ª série) - AP
 
-Declaração n.º 1/2004 (2.ª série) - AP. - Declaração de utilidade pública com carácter de urgência - expropriação. - Nos termos e para os efeitos do artigo 17.º, n.os 1 e 3, do Código das Expropriações, faz-se público que a Assembleia Municipal de Arouca, reunida em sessão ordinária no dia 29 de Setembro de 2003, deliberou por maioria dos membros em efectividade de funções, declarar a utilidade pública com carácter de urgência da expropriação de uma parcela de terreno com a área de 838 m2, que confronta do norte com a Rua do Dr. Gil da Costa e do sul, nascente e poente com o próprio, a desanexar do prédio misto, sito à Rua do Dr. Gil da Costa, freguesia e concelho de Arouca, descrito na Conservatória de Registo Predial sob o n.º 01083/171100 e inscrito na matriz predial urbana sob o artigo 73.º e na rústica sobre o artigo 202.º, da propriedade de António de Brito Duarte e mulher, Emília de Brito Sousa, casados no regime de comunhão geral de bens, parcela essa devidamente identificada na planta em anexo.
+Declaração n.º 1/2004 (2.ª série) - AP. - Declaração de utilidade pública com carácter de urgência - expropriação. - Nos termos e para os efeitos do artigo 17.º, n.os 1 e 3, do Código das Expropriações, faz-se público que a Assembleia Municipal de Arouca, reunida em sessão ordinária no dia 29 de Setembro de 2003, deliberou por maioria dos membros em efectividade de funções, declarar a utilidade pública com carácter de urgência da expropriação de uma parcela de terreno com a área de 838 m2, que confronta do norte com a Rua do Dr. Gil da Costa e do sul, nascente e poente com o próprio, a desanexar do prédio misto, sito à Rua do Dr. Gil da Costa, freguesia e concelho de Arouca, descrito na Conservatória de Registo Predial sob o n.º [número] e inscrito na matriz predial urbana sob o artigo [número].º e na rústica sobre o artigo 202.º, da propriedade de [nome] e mulher, [nome], casados no regime de comunhão geral de bens, parcela essa devidamente identificada na planta em anexo.
 
 A urgência da expropriação justifica-se no facto da parcela de terreno se destinar à construção de parte da rotunda localizada na citada Rua do Dr. Gil da Costa, em frente ao Palácio da Justiça, rua essa que dá acesso, nomeadamente, ao Palácio da Justiça, às escolas, à zona desportiva, etc., e que, na situação actual constitui um enorme problema à fluidez e ordenamento do trânsito e o único impedimento à criação de um circuito de transportes públicos a partir da central de transportes, passando pelas zonas de maior concentração de serviços e estabelecimentos comerciais.
 

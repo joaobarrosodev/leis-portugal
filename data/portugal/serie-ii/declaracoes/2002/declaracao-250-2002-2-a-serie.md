@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Minuta da acta da sessão ordinária realizada no dia 21 de Dezembro de 2001
 
 6 - Plano de Pormenor da Zona Industrial
 
-Após o Sr. Vereador Santos Costa ter prestado os esclarecimentos necessários, este ponto foi aprovado por unanimidade.
+Após o Sr. [nome] ter prestado os esclarecimentos necessários, este ponto foi aprovado por unanimidade.
 
 E nada mais havendo a tratar, a Assembleia deliberou, por unanimidade, aprovar a presente minuta, nos termos e para os efeitos consignados no n.º 3 do artigo 92.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, a qual vai ser assinada pela mesa da Assembleia Municipal.
 
@@ -121,9 +123,9 @@ Certidão
 
 Certifico que na acta da primeira reunião, da Secção da Assembleia Municipal de Vagos, realizada no dia 28 de Junho de 2002, consta a seguinte deliberação:
 
-"Rectificação da acta da sessão da Assembleia do dia 29 de Dezembro de 2001 - Ponto 6 - Plano de Pormenor da Zona Industrial de Vagos/alteração sujeita a regime simplificado. - O Sr. Presidente da Câmara apresentou à Assembleia uma proposta de rectificação do ponto 6 da acta da Assembleia de 29 de Dezembro de 2001, por estar omisso o teor da proposta deliberativa, segundo informação da DGOTDU. A proposta de rectificação foi aprovada por unanimidade, pelo que o ponto 6 passará a ter a seguinte redacção: 'As explicações sobre este ponto da ordem de trabalhos foram expostos pelo Sr. Vereador Santos Costa, que evidenciou as razões da sua inclusão. Verificando-se uma incorrecção nas medições globais do quadro de síntese regulamentar do Plano de Pormenor da Zona Industrial de Vagos ([Resolução do Conselho de Ministros n.º 61/2001](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/61-2001-332255), publicado no Diário da República, 1.ª série-B, n.º 126, de 31 de Maio de 2001), concretamente o valor que quantifica a área arborizada de protecção é na realidade de 364 977 m2 e não de 372 686 m2, conforme publicado, pretende-se corrigir este lapso através de um processo de alteração sujeito a regime simplificado, nos termos do previsto no artigo 97.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro.
+"Rectificação da acta da sessão da Assembleia do dia 29 de Dezembro de 2001 - Ponto 6 - Plano de Pormenor da Zona Industrial de Vagos/alteração sujeita a regime simplificado. - O Sr. Presidente da Câmara apresentou à Assembleia uma proposta de rectificação do ponto 6 da acta da Assembleia de 29 de Dezembro de 2001, por estar omisso o teor da proposta deliberativa, segundo informação da DGOTDU. A proposta de rectificação foi aprovada por unanimidade, pelo que o ponto 6 passará a ter a seguinte redacção: 'As explicações sobre este ponto da ordem de trabalhos foram expostos pelo Sr. [nome], que evidenciou as razões da sua inclusão. Verificando-se uma incorrecção nas medições globais do quadro de síntese regulamentar do Plano de Pormenor da Zona Industrial de Vagos ([Resolução do Conselho de Ministros n.º 61/2001](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/61-2001-332255), publicado no Diário da República, 1.ª série-B, n.º 126, de 31 de Maio de 2001), concretamente o valor que quantifica a área arborizada de protecção é na realidade de 364 977 m2 e não de 372 686 m2, conforme publicado, pretende-se corrigir este lapso através de um processo de alteração sujeito a regime simplificado, nos termos do previsto no artigo 97.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro.
 
-A propósito manifestou-se o Sr. Dr. Jorge Simões dizendo que lamentava as incorrecções nas medições globais do quadro síntese, já que este facto tinha atrasado todo o processo e precisamente, para que não houvesse mais atrasos, o PSD iria votar favoravelmente esta alteração.'"
+A propósito manifestou-se o Sr. Dr. [nome] dizendo que lamentava as incorrecções nas medições globais do quadro síntese, já que este facto tinha atrasado todo o processo e precisamente, para que não houvesse mais atrasos, o PSD iria votar favoravelmente esta alteração.'"
 
 Por ser verdade, passo a presente certidão que assino e vai autenticada com o selo branco em uso na secretaria da Câmara Municipal.
 

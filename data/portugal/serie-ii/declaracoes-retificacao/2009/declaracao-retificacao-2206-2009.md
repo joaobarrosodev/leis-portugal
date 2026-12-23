@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,13 +99,13 @@ Por ter sido objecto de rectificação, e dada a extensão das alterações a ef
 
 Ao abrigo das disposições conjugadas dos artigos 35.º a 41.º do Código do Procedimento Administrativo, e do n.º 5, do artigo 48.º, dos Estatutos da Universidade de Trás-os-Montes e Alto Douro, homologados pelo [Despacho Normativo n.º 63/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/63-2008-1885683), de 14 de Novembro, sem prejuízo de competências que o Conselho de Gestão venha a delegar e de outras que se verifiquem pertinentes, delego e subdelego, nas seguintes entidades:
 
-Professor Doutor Nuno Manuel Vasconcelos Tavares Moreira - Presidente da Escola de Ciências Agrárias e Veterinárias;
+Professor Doutor [nome] - Presidente da Escola de Ciências Agrárias e Veterinárias;
 
-Professor Doutor Christopher Gerry - Presidente da Escola de Ciências Humanas e Sociais;
+Professor Doutor [nome] - Presidente da Escola de Ciências Humanas e Sociais;
 
-Professor Doutor José Afonso Moreno Bulas Cruz - Presidente da Escola de Ciências e Tecnologia;
+Professor Doutor [nome] - Presidente da Escola de Ciências e Tecnologia;
 
-Professor Doutor António Augusto Fontainhas Fernandes - Presidente da Escola de Ciências da Vida e do Ambiente.
+Professor Doutor [nome] - Presidente da Escola de Ciências da Vida e do Ambiente.
 
 a competência para a prática dos actos a seguir indicados:
 

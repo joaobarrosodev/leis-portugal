@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,8 +87,8 @@ validation:
 
 Manda o Chefe do Estado-Maior do Exército promover ao Posto de Tenente desde 17Mar08, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Alferes a seguir mencionadas:
 
-ALF RC NIM 05217398 Cristóvão Lopes Santos - IMPE;
+ALF RC NIM [número] [nome] - IMPE;
 
-ALF RC NIM 18253096 Pedro Manuel Conceição Pereira Leal Moita - UnAp/EME.
+ALF RC NIM [número] [nome] - UnAp/EME.
 
-23 de Maio de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+23 de Maio de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

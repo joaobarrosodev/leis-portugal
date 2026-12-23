@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -74,8 +76,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:1785259:por
-  label: "Tornada pública a exoneração de José Alberto Cardoso Marques e de Maria Joaquina Rodrigues Sobral de Matos, pela\
-    \ DECL.238/2011.01.09.2011.SG-MS, DR.IIS [168] de 01.09.2011\0\0"
+  label: "Tornada pública a exoneração de [nome], pela DECL.238/2011.01.09.2011.SG-MS, DR.IIS [168] de 01.09.2011\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao/238-2011-1785259
   date: '2011-09-01'
 - type: cites
@@ -110,7 +111,7 @@ Assim:
 
 Nos termos do artigo 7.º dos Estatutos da SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E., aprovados pelo [Decreto-Lei n.º 19/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2010-611341), de 22 de Março, do n.º 2 do artigo 13.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de Março, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro de Estado e das Finanças e da Ministra da Saúde, os licenciados José Alberto Cardoso Marques, Maria Joaquina Rodrigues Sobral de Matos e José Carlos Baptista do Nascimento e Silva para os cargos, respectivamente, de presidente e de vogais do conselho de administração da SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.
+1 - Nomear, sob proposta do Ministro de Estado e das Finanças e da Ministra da Saúde, os licenciados [nome], [nome] para os cargos, respectivamente, de presidente e de vogais do conselho de administração da SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.
 
 2 - Estabelecer que a presente resolução produz efeitos desde 1 de Junho de 2010.
 

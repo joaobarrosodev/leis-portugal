@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3293016:por
 title: Declaração de Rectificação n.º 2156/2010
 short_title: null
-summary: Rectificação do aviso n.º 14980/2010, referente à alteração do posicionamento remuneratório do licenciado Rogério
-  Paulo Rodrigues da Costa
+summary: Rectificação do aviso n.º 14980/2010, referente à alteração do posicionamento remuneratório do licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2156/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 191, de 30 de Setembro de 2010, a p. 48782, o aviso n.º 14980/2010, referente à alteração do posicionamento remuneratório do especialista de informática do grau 3, nível 2, licenciado Rogério Paulo Rodrigues da Costa rectifica-se que onde se lê «em cumprimento do disposto no n.º 6 do artigo 47.º» deve ler-se «em cumprimento do disposto na alínea a) do n.º 1 do artigo 47.º».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 191, de 30 de Setembro de 2010, a p. 48782, o aviso n.º 14980/2010, referente à alteração do posicionamento remuneratório do especialista de informática do grau 3, nível 2, licenciado [nome] rectifica-se que onde se lê «em cumprimento do disposto no n.º 6 do artigo 47.º» deve ler-se «em cumprimento do disposto na alínea a) do n.º 1 do artigo 47.º».
 
 18 de Outubro de 2010. - A Subdirectora-Geral, Maria Júlia Fonseca Cardoso Neves Murta Ladeira.
 

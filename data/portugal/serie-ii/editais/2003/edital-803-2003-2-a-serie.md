@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Edital n.º 803/2003 (2.ª série)
 
-Edital n.º 803/2003 (2.ª série). - 1 - Nos termos do disposto no [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, torna-se público que, por despacho de 4 de Junho de 2003 de Dionísio Afonso Gonçalves, professor catedrático e presidente do Instituto Politécnico de Bragança, sob proposta do conselho directivo da Escola Superior de Enfermagem de Bragança do Instituto Politécnico de Bragança, após parecer favorável do conselho científico, se encontra aberto, pelo prazo de 30 dias seguidos a partir da data da publicação do presente aviso, concurso documental para provimento de três lugares na categoria de professor-adjunto da carreira do pessoal docente do ensino superior politécnico do quadro de pessoal da Escola Superior de Enfermagem de Bragança, aprovado pela [Portaria n.º 986/99](https://diariodarepublica.pt/dr/detalhe/portaria/986-1999-694184), de 3 de Novembro, nas seguintes áreas científicas:
+Edital n.º 803/2003 (2.ª série). - 1 - Nos termos do disposto no [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, torna-se público que, por despacho de 4 de Junho de 2003 de [nome], professor catedrático e presidente do Instituto Politécnico de Bragança, sob proposta do conselho directivo da Escola Superior de Enfermagem de Bragança do Instituto Politécnico de Bragança, após parecer favorável do conselho científico, se encontra aberto, pelo prazo de 30 dias seguidos a partir da data da publicação do presente aviso, concurso documental para provimento de três lugares na categoria de professor-adjunto da carreira do pessoal docente do ensino superior politécnico do quadro de pessoal da Escola Superior de Enfermagem de Bragança, aprovado pela [Portaria n.º 986/99](https://diariodarepublica.pt/dr/detalhe/portaria/986-1999-694184), de 3 de Novembro, nas seguintes áreas científicas:
 
 Toxicodependências e Patologias Psicossociais;
 
@@ -220,13 +222,13 @@ c) Comprovativo a que se refere o artigo 2.º do [Decreto-Lei n.º 319/99](https
 
 16 - O júri tem a seguinte composição:
 
-Presidente - Professora-coordenadora Maria Zita Rodrigues Alves.
+Presidente - Professora-coordenadora [nome].
 
 Vogais:
 
-Professora-adjunta Lucília de Lurdes Gonçalves.
+Professora-adjunta [nome].
 
-Professora-adjunta Ana Maria N. P. Galvão de Graça Santos.
+Professora-adjunta [nome].
 
 Todos os elementos do júri pertencem ao quadro de pessoal docente da Escola Superior de Enfermagem de Bragança.
 

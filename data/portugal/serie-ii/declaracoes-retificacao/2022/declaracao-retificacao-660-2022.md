@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Nos termos da alínea f) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 20/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2012-543880), de 15 de março, conjugada com o disposto no n.º 2 do artigo 12.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 15/2016](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/15-2016-105579672), de 21 de dezembro, declara-se que o Aviso n.º 13582/2022, de 8 de julho, publicado no Diário da República, 2.ª série, n.º 131, de 8 de julho de 2022, saiu com a seguinte inexatidão que, mediante declaração da entidade emitente, assim se retifica:
 
-No corpo do texto, onde se lê «António Jaime Baptista» deve ler-se «Jaime Jesus Baptista».
+No corpo do texto, onde se lê «[nome]» deve ler-se «[nome]».
 
 19 de julho de 2022. - O Diretor do Departamento de Gestão de Recursos Humanos e Gestão Documental, Manuel Alexandre Costa.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -197,7 +199,7 @@ q) Cães que se mostrem agressivos ou que ladrem constantemente devem ser retira
 
 ###### Artigo 9.º — Interdições
 
-1 - Qualquer utente cujo comportamento seja perturbador do normal funcionamento do parque Canino da Granja Park e causador de incidentes, desacatos ou danos no interior do mesmo poderá ser obrigado a sair e ficar interdito, ainda que de forma fundamentada, de voltar a frequentá-lo.
+1 - Qualquer utente cujo comportamento seja perturbador do normal funcionamento do parque [nome] e causador de incidentes, desacatos ou danos no interior do mesmo poderá ser obrigado a sair e ficar interdito, ainda que de forma fundamentada, de voltar a frequentá-lo.
 
 2 - No parque canino é proibido:
 

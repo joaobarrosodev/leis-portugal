@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1579/2001 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 1 de Agosto de 2001:
 
-António Carlos Gonçalves Regueiró, técnico de cardiopneumografia de 2.ª classe do quadro do Sub-Grupo Hospitalar dos Capuchos e Desterro - nomeado técnico de cardiopneumografia de 2.ª classe do quadro do Hospital de Santa Marta, considerando-se exonerado do anterior lugar a partir da data de aceitação da nomeação.
+[nome], técnico de cardiopneumografia de 2.ª classe do quadro do Sub-Grupo Hospitalar dos Capuchos e Desterro - nomeado técnico de cardiopneumografia de 2.ª classe do quadro do Hospital de Santa Marta, considerando-se exonerado do anterior lugar a partir da data de aceitação da nomeação.
 
-Maria de Lourdes Barata Filipe, técnica especialista de cardiopneumografia do quadro do Hospital de Santa Marta, em regime de tempo completo, trinta e cinco horas semanais - promovida a técnica especialista de 1.ª classe de cardiopneumografia, em regime de tempo completo, trinta e cinco horas semanais, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
+[nome], técnica especialista de cardiopneumografia do quadro do Hospital de Santa Marta, em regime de tempo completo, trinta e cinco horas semanais - promovida a técnica especialista de 1.ª classe de cardiopneumografia, em regime de tempo completo, trinta e cinco horas semanais, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

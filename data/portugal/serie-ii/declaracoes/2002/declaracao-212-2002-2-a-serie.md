@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,29 +119,29 @@ Assembleia Municipal da Murtosa
 
 Deliberação
 
-Aos 27 dias do mês de Abril de 2001, pelas 21 horas e 15 minutos, no Salão Nobre do edifício dos Paços do Município, teve início a sessão da Assembleia Municipal, sob a presidência de Virgílio Manuel Martins Marques, secretariado por Horácio Jorge da Rocha Baptista e Hélder Morais da Silva.
+Aos 27 dias do mês de Abril de 2001, pelas 21 horas e 15 minutos, no Salão Nobre do edifício dos Paços do Município, teve início a sessão da Assembleia Municipal, sob a presidência de [nome], secretariado por [nome].
 
-Feita a chamada, verificaram-se as presenças de Domingos Manuel de Oliveira Santos, José Alcides Ramos Pereira, José Eduardo Almeida e Silva, José Manuel Miranda da Cunha, Manuel Cunha da Silva, Manuel Maria Pereira da Cruz, Manuel Maria Salgado Vieira, Manuel Pinto, Miguel Emílio de Abreu Freire, Paulo Miguel da Silva Valente e Gabriela Ramos Pereira, em substituição do Sr. Presidente da Junta de Freguesia da Torreira.
+Feita a chamada, verificaram-se as presenças de [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], em substituição do Sr. Presidente da Junta de Freguesia da Torreira.
 
-Verificaram-se as faltas de Alfredo António Silva Freitas Guimarães, Ana Paula Lopes de Matos, António Manuel Tavares Caravela, Donaciano Manuel Pereira Esteves, José Gonçalo Vieira Marques e Pedro Tomás Pereira Marques.
+Verificaram-se as faltas de [nome], [nome], [nome], [nome], [nome].
 
-Verificaram-se ainda as presenças dos vereadores Manuel Joaquim Lopes dos Santos e Maria Celeste da Cruz Vaz Portugal, tendo o vereador, em regime de permanência, Joaquim Manuel dos Santos Baptista representado o Sr. Presidente da Câmara, ausente no estrangeiro.
+Verificaram-se ainda as presenças dos vereadores [nome], tendo o vereador, em regime de permanência, [nome] representado o Sr. Presidente da Câmara, ausente no estrangeiro.
 
 [...]
 
 7 - Apreciação, discussão e votação da versão final do Plano de Pormenor da Zona Industrial - 2.ª fase - deliberação camarária de 6 de Março de 2001. - Intervenções:
 
-José Manuel Miranda da Cunha: "O artigo 7.º, capítulo III, ponto n.º 2, menciona a reflorestação, eucaliptos, etc. Atendendo a que existe uma legislação própria que classifica e prevê estes solos nas categoria A e B, logo, não é possível plantar eucaliptos."
+[nome]: "O artigo 7.º, capítulo III, ponto n.º 2, menciona a reflorestação, eucaliptos, etc. Atendendo a que existe uma legislação própria que classifica e prevê estes solos nas categoria A e B, logo, não é possível plantar eucaliptos."
 
-Dada a palavra ao Sr. Vereador Joaquim Manuel dos Santos Baptista, em substituição do Sr. Presidente da Câmara, para que respondesse à intervenção anterior: "A Câmara Municipal não irá plantar tal árvore."
+Dada a palavra ao Sr. [nome], em substituição do Sr. Presidente da Câmara, para que respondesse à intervenção anterior: "A Câmara Municipal não irá plantar tal árvore."
 
-Paulo Miguel da Silva Valente: "Posso vir a ser o mau da fita, contudo, relembro, ao analisar o documento, que poder haver omissão, uma vez que, sendo o nível de água no subsolo elevado, a existência de uma cércea e altura máxima de edificação pode levar a pecar por excesso."
+[nome]: "Posso vir a ser o mau da fita, contudo, relembro, ao analisar o documento, que poder haver omissão, uma vez que, sendo o nível de água no subsolo elevado, a existência de uma cércea e altura máxima de edificação pode levar a pecar por excesso."
 
-Dada a palavra ao Sr. Vereador Joaquim Manuel dos Santos Baptista, em substituição do Sr. Presidente da Câmara, para que respondesse à intervenção anterior: "Deverá haver alguma flexibilidade no Plano."
+Dada a palavra ao Sr. [nome], em substituição do Sr. Presidente da Câmara, para que respondesse à intervenção anterior: "Deverá haver alguma flexibilidade no Plano."
 
-Manuel Maria Pereira da Cruz: "Não concordo e penso serem demasiado 3 meses para elaborar o projecto e 16 para a execução das infra-estruturas."
+[nome]: "Não concordo e penso serem demasiado 3 meses para elaborar o projecto e 16 para a execução das infra-estruturas."
 
-Dada a palavra ao Sr. Vereador Joaquim Manuel dos Santos Baptista, em substituição do Sr. Presidente da Câmara, para que respondesse à intervenção anterior: "Quanto às infra-estruturas, o projecto está feito e a aguardar a aprovação para vir a esta Assembleia e ser posto a concurso público. Reconheço, contudo, que tem sido difícil negociar com os proprietários de muitas pequenas parcelas que equivalem a alguns lotes."
+Dada a palavra ao Sr. [nome], em substituição do Sr. Presidente da Câmara, para que respondesse à intervenção anterior: "Quanto às infra-estruturas, o projecto está feito e a aguardar a aprovação para vir a esta Assembleia e ser posto a concurso público. Reconheço, contudo, que tem sido difícil negociar com os proprietários de muitas pequenas parcelas que equivalem a alguns lotes."
 
 Não havendo mais inscrições, foi este ponto a votação, tendo sido aprovado por unanimidade. Por unanimidade foi igualmente aprovado em minuta e para efeitos imediatos.
 

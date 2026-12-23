@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1175483:por
 title: Declaração de Rectificação n.º 900/2011
 short_title: null
-summary: Rectifica a data da deliberação - Jorge Manuel Baptista de Sousa
+summary: Rectifica a data da deliberação - [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 900/2011
 
-Por ter saído com inexactidão a declaração de rectificação n.º 755/2011, inserta no Diário da República, 2.ª série, n.º 81, de 27 de Abril de 2011, a p. 18 442, rectifica-se que onde se lê «Jorge Manuel Baptista de Sousa, Assistente Graduado Sénior de Cirurgia Geral, [...] concedida a redução de horário de trabalho para 39 horas semanais [...] a partir da data da presente deliberação (17/12/2009)» deve ler-se «Jorge Manuel Baptista de Sousa, assistente graduado sénior de cirurgia geral, [...] concedida a redução de horário de trabalho para 39 horas semanais [...] a partir da data da presente deliberação (16 de Dezembro de 2010)».
+Por ter saído com inexactidão a declaração de rectificação n.º 755/2011, inserta no Diário da República, 2.ª série, n.º 81, de 27 de Abril de 2011, a p. 18 442, rectifica-se que onde se lê «[nome], Assistente Graduado Sénior de Cirurgia Geral, [...] concedida a redução de horário de trabalho para 39 horas semanais [...] a partir da data da presente deliberação (17/12/2009)» deve ler-se «[nome], assistente graduado sénior de cirurgia geral, [...] concedida a redução de horário de trabalho para 39 horas semanais [...] a partir da data da presente deliberação (16 de Dezembro de 2010)».
 
 (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto).
 

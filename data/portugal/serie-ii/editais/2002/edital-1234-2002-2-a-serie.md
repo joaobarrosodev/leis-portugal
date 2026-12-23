@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,15 +154,15 @@ c) Experiência profissional relevante.
 
 9 - As candidaturas serão apreciadas pelo júri constituído por:
 
-Doutor Amílcar Gonçalves, professor catedrático convidado do Departamento de Organização e Gestão de Empresas;
+Doutor [nome], professor catedrático convidado do Departamento de Organização e Gestão de Empresas;
 
-Doutora Maria Cristina Vilhena Mendonça, professora auxiliar do Departamento de Organização e Gestão de Empresas;
+Doutora [nome], professora auxiliar do Departamento de Organização e Gestão de Empresas;
 
-Doutor Nuno Oliveira Pinto, professor auxiliar do Departamento de Organização e Gestão de Empresas;
+Doutor [nome], professor auxiliar do Departamento de Organização e Gestão de Empresas;
 
-Doutor Vítor Gomes da Silva, professor auxiliar do Departamento de Organização e Gestão de Empresas;
+Doutor [nome], professor auxiliar do Departamento de Organização e Gestão de Empresas;
 
-Doutor Pedro Teixeira Isaías, professor auxiliar do Departamento de Organização e Gestão de Empresas.
+Doutor [nome], professor auxiliar do Departamento de Organização e Gestão de Empresas.
 
 10 - Os resultados do concurso serão publicitados por afixação e comunicados aos candidatos através de ofício registado.
 

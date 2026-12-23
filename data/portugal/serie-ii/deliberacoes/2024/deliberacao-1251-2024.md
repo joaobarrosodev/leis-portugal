@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:888687063:por
 title: Deliberação n.º 1251/2024
 short_title: null
-summary: Delegação de competências no coordenador do Centro para o Desenvolvimento Rápido e ­Sustentado do Produto.
+summary: Delegação de competências no coordenador do Centro para o Desenvolvimento Rápido e Sustentado do Produto.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ Na sequência da entrada em vigor da alteração aos Estatutos do Instituto Poli
 
 No entanto, ainda que sem estatuto de unidade orgânica, mantêm-se os pressupostos que aconselham a manter esta unidade de investigação com um grau de autonomia reforçada, não só pelo número de projetos de I&D financiados sob sua responsabilidade, mas também pelo facto de ser uma unidade de investigação interna com classificação de excelente, que há muitos anos funciona em instalações próprias, prevendo-se que venha a manter o estatuto de unidade orgânica no novo quadro regulamentar, o que recomenda a continuidade da existência de delegação de competências no respetivo coordenador, de forma a permitir a redução de circuitos de decisão e uma gestão mais célere, baseada na responsabilidade do coordenador da unidade de investigação;
 
-1 - O Conselho de Gestão do Instituto Politécnico de Leiria, reunido em 4 de abril de 2024, delega no Coordenador do Centro para o Desenvolvimento Rápido e Sustentando do Produto, Professor Rui Miguel Barreiros Rúben, as competências para:
+1 - O Conselho de Gestão do Instituto Politécnico de Leiria, reunido em 4 de abril de 2024, delega no Coordenador do Centro para o Desenvolvimento Rápido e Sustentando do Produto, Professor [nome], as competências para:
 
 1.1 - Autorizar despesas da respetiva unidade de investigação até ao limite de (euro) 12.500,00 respeitado o plafond anual a definir pelo Conselho de Gestão;
 

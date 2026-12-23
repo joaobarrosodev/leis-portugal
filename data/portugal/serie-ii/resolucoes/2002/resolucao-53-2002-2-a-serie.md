@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear a licenciada Helena da Conceição Pinheiro Lourenço de Azevedo gestora da Intervenção Operacional da Cultura, com o estatuto de encarregada de missão junto do Ministro da Cultura, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, para proceder à gestão técnica, administrativa e financeira da Intervenção Operacional, nos termos do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, com a remuneração correspondente a presidente do conselho de administração de empresa pública do grupo B, nível 1.
+1 - Nomear a licenciada [nome] gestora da Intervenção Operacional da Cultura, com o estatuto de encarregada de missão junto do Ministro da Cultura, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, para proceder à gestão técnica, administrativa e financeira da Intervenção Operacional, nos termos do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, com a remuneração correspondente a presidente do conselho de administração de empresa pública do grupo B, nível 1.
 
 2 - A presente nomeação produz efeitos a partir de 23 de Maio de 2002.
 

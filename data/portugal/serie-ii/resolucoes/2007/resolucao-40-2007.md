@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,7 +148,7 @@ Pode candidatar-se a bolsa de estudo, através dos SAS.ipp, o estudante que, ins
 
 a) Correio electrónico - para o endereço de e-mail bolsas@sas.ipp.pt;
 
-b) Fax - para o n.º 225573719;
+b) Fax - para o n.º [número];
 
 c) Correio postal - para a sede dos SAS.ipp, Praça do Marquês de Pombal, 94, 4000-390 Porto;
 
@@ -578,7 +580,7 @@ c) Realização de outras actividades escolares que comprovadamente se prolongue
 
 a) Correio electrónico - para o endereço de e-mail bolsa@sas.ipp.pt, devendo o estudante digitalizar o(s) documento(s) que careça de enviar e cumprir o disposto no n.º 6 deste artigo;
 
-b) Fax - para o n.º 225573719;
+b) Fax - para o n.º [número];
 
 c) Correio postal - para a sede dos SAS.ipp, Praça do Marquês de Pombal, 94, 4000-390 Porto; ou
 

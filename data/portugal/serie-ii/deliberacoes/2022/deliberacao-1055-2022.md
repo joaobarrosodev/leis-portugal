@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ validation:
 
 Delegação de competências
 
-I - No uso da faculdade conferida pela alínea t) do artigo 20.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, e em conformidade com o disposto nos artigos 44.º e seguintes do Código do Procedimento Administrativo, o conselho diretivo da Administração Regional de Saúde do Centro, I. P. (ARSC, IP), delibera delegar na diretora executiva do Agrupamentos de Centros de Saúde (ACES) do Dão Lafões, Dr.ª Rita Maria Ferreira Figueiredo, as competências para a prática dos seguintes atos, no âmbito dos respetivos ACES:
+I - No uso da faculdade conferida pela alínea t) do artigo 20.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, e em conformidade com o disposto nos artigos 44.º e seguintes do Código do Procedimento Administrativo, o conselho diretivo da Administração Regional de Saúde do Centro, I. P. (ARSC, IP), delibera delegar na diretora executiva do Agrupamentos de Centros de Saúde (ACES) do Dão Lafões, Dr.ª [nome], as competências para a prática dos seguintes atos, no âmbito dos respetivos ACES:
 
 1 - No âmbito da gestão dos recursos humanos:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 206/2000. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 25 de Outubro de 1999:
 
-Licenciado Lino José Baptista Rodrigues Ribeiro, juiz desembargador da Secção de Contencioso Administrativo do Tribunal Central Administrativo - concedida licença especial, pelo período de 18 meses, nos termos do n.º 1 do artigo 1.º da [Lei n.º 51/99](https://diariodarepublica.pt/dr/detalhe/lei/51-1999-390251), de 24 de Junho, para o exercício transitório das funções de juiz no Tribunal Administrativo de Macau, com início em 20 de Dezembro de 1999.
+Licenciado [nome], juiz desembargador da Secção de Contencioso Administrativo do Tribunal Central Administrativo - concedida licença especial, pelo período de 18 meses, nos termos do n.º 1 do artigo 1.º da [Lei n.º 51/99](https://diariodarepublica.pt/dr/detalhe/lei/51-1999-390251), de 24 de Junho, para o exercício transitório das funções de juiz no Tribunal Administrativo de Macau, com início em 20 de Dezembro de 1999.
 
 22 de Fevereiro de 2000. - O Presidente, Manuel Fernando dos Santos Serra.

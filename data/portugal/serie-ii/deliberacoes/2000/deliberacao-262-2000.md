@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 262/2000
 
-Deliberação n.º 262/2000. - Por deliberação de 18 de Fevereiro de 2000 do conselho directivo do Centro Regional de Segurança Social do Centro, foi renovado por mais um ano o contrato de trabalho a termo certo, na categoria de assistente administrativo, celebrado com Rosa Maria Mendes Dionísio, a partir de 15 de Março de 2000 e até 14 de Março de 2001. (Isento do visto do Tribunal de Contas.)
+Deliberação n.º 262/2000. - Por deliberação de 18 de Fevereiro de 2000 do conselho directivo do Centro Regional de Segurança Social do Centro, foi renovado por mais um ano o contrato de trabalho a termo certo, na categoria de assistente administrativo, celebrado com [nome], a partir de 15 de Março de 2000 e até 14 de Março de 2001. (Isento do visto do Tribunal de Contas.)
 
 1 de Março de 2000. - O Director, José António de Sousa Alves.

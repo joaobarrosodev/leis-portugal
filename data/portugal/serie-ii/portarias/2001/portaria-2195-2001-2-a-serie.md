@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,12 +116,12 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 Representantes dos agricultores:
 
-André Maria de Brito Tavares Assis e Santos.
+[nome].
 
-António Emílio Álvares Santinho.
+[nome].
 
 Representante da Direcção Regional da Agricultura do Alentejo:
 
-José Manuel Baptista Varela Gusmão.
+[nome].
 
 10 de Dezembro de 2001. - Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Victor Manuel Coelho Barros, Secretário de Estado do Desenvolvimento Rural.

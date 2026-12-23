@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,11 +170,11 @@ Presidente - Prof. Paulo Jorge Morais Alexandre, presidente do conselho directiv
 
 Vogais efectivos:
 
-Prof. Filipe Carlos Fonseca da Costa Oliveira, professor-adjunto do quadro da Escola Superior de Teatro e Cinema.
+Prof. [nome], professor-adjunto do quadro da Escola Superior de Teatro e Cinema.
 
-Prof. José Pedro Micael Franco Caiado, professor-adjunto da Escola Superior de Teatro e Cinema.
+Prof. [nome], professor-adjunto da Escola Superior de Teatro e Cinema.
 
-Prof. Doutor João Mateus Ranita da Nazaré, professor catedrático da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
+Prof. [nome], professor catedrático da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
 
 12 - Da decisão do júri não cabe recurso, salvo em caso de vício de forma.
 

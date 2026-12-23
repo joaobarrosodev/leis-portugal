@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Por ter saído com inexactidão o despacho n.º 8091/2009 (2.ª série), Diário da República n.º 56, de 20 de Março de 2009, onde se lê «[Decreto-Lei n.º 50/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-1978-447101), de 28 de Março» deve ler-se «[Decreto-Lei n.º 170/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2008-453538), de 26 de Agosto».
 
-10 de Julho de 2009. - A Juíza-Secretária, Maria João Sousa e Faro.
+10 de Julho de 2009. - A Juíza-Secretária, [nome].
 
 202029669

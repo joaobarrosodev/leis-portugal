@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ validation:
 
 # Portaria n.º 365/2022
 
-O Instituto de Oftalmologia Dr. Gama Pinto foi autorizado a proceder à contratação de packs de cirurgia para vitrectomia com colocação de equipamentos, pelos anos de 2021, 2022 e 2023, mediante a [Portaria n.º 615/2021](https://diariodarepublica.pt/dr/detalhe/portaria/615-2021-174476388), publicada no Diário da República, 2.ª série, n.º 223, Parte C, de 17 de novembro de 2021, no valor total de 359.090 euros, a que acresce IVA à taxa legal em vigor.
+O Instituto de Oftalmologia Dr. [nome] foi autorizado a proceder à contratação de packs de cirurgia para vitrectomia com colocação de equipamentos, pelos anos de 2021, 2022 e 2023, mediante a [Portaria n.º 615/2021](https://diariodarepublica.pt/dr/detalhe/portaria/615-2021-174476388), publicada no Diário da República, 2.ª série, n.º 223, Parte C, de 17 de novembro de 2021, no valor total de 359.090 euros, a que acresce IVA à taxa legal em vigor.
 
 Por motivos relacionados com a necessidade de reprogramação da atividade cirúrgica programada e com a suspensão da atividade cirúrgica adicional decorrentes da crise pandémica provocada pela COVID-19 não foi possível dar cumprimento ao encargo no escalonamento inicialmente previsto, tornando-se necessário proceder ao seu reescalonamento de forma a adaptá-lo à execução prevista para o contrato.
 

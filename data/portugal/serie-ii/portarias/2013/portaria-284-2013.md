@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 A Capela do Senhor do Calvário é uma construção de finais do século XVI, provavelmente erguida pela irmandade da Misericórdia a par da criação da procissão dos Passos, da qual o pequeno templo constituía estação obrigatória. A capela, assente sobre alto pódio ao qual se acede por escadaria, imita, num curioso anacronismo, uma edificação românica em aparelho rústico, com fachada rasgada por portal em arco de volta perfeita e púlpito exterior.
 
-No interior destaca-se o singelo retábulo em talha dourada que enquadra uma tábua seiscentista representando o Calvário, completada por um Cristo Crucificado em madeira, e o teto de caixotões, também em talha dourada, com painéis figurando os Quatro Evangelistas, de execução tardia.
+No interior destaca-se o singelo retábulo em talha dourada que enquadra uma tábua seiscentista representando o Calvário, completada por um [nome] em madeira, e o teto de caixotões, também em talha dourada, com painéis figurando os Quatro Evangelistas, de execução tardia.
 
 A classificação da Capela do Senhor do Calvário reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico ou religioso, ao seu valor estético, técnico e material intrínseco e à sua conceção arquitetônica e urbanística.
 

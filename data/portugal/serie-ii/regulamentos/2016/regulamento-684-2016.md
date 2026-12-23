@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ validation:
 
 # Regulamento n.º 684/2016
 
-Emídio Sousa, Dr., Presidente da Câmara Municipal de Santa Maria da Feira:
+[nome], Dr., Presidente da Câmara Municipal de Santa Maria da Feira:
 
 Faz público que, decorrido o período de consulta pública, foi aprovado, em sessão ordinária da Assembleia Municipal datada de 29 de abril de 2016 sob proposta da Câmara Municipal, o Regulamento e Tabela de Taxas e Outras Receitas Municipais não Urbanísticas do Município de Santa Maria da Feira, o qual se publica, nos termos previstos no artigo 139.º do Código do Procedimento Administrativo, na 2.ª série do Diário da República e se encontra disponível para consulta na Divisão de Administração Geral e no site do Município, em www.cm-feira.pt.
 
@@ -812,7 +814,7 @@ a) Remoção de mobiliário urbano/suportes publicitários (artigo 47.º) - Para
 
 b) Todas as alíneas referentes aos acréscimos, correspondem a um desincentivo à poluição, nomeadamente sonora e visual, de forma a ressarcir a comunidade dos danos ambientais, reais ou potenciais, decorrentes desta atividade. Aplicamos o Princípio do Poluidor Pagador.
 
-Sérgio Vasques (2008: 670) - O licenciamento não visa meras preocupações recolectoras mas a tutela de valores ambientais e urbanísticos, seja o de "não provocar obstrução de perspetivas panorâmicas ou afetar a estética ou o ambiente dos lugares ou da paisagem", seja o de "não prejudicar a beleza ou o enquadramento de monumentos nacionais, de edifícios de interesse público ou outros suscetíveis de ser classificados pelas entidades públicas", seja o "não causar prejuízos a terceiros" ou "afetar a segurança ou a circulação"
+[nome] (2008: 670) - O licenciamento não visa meras preocupações recolectoras mas a tutela de valores ambientais e urbanísticos, seja o de "não provocar obstrução de perspetivas panorâmicas ou afetar a estética ou o ambiente dos lugares ou da paisagem", seja o de "não prejudicar a beleza ou o enquadramento de monumentos nacionais, de edifícios de interesse público ou outros suscetíveis de ser classificados pelas entidades públicas", seja o "não causar prejuízos a terceiros" ou "afetar a segurança ou a circulação"
 
 11 - Ocupação de espaço público (artigos 63.º a 80.º)
 

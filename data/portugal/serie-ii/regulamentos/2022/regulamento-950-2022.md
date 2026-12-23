@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,7 +131,7 @@ d) Estimular o gosto pelas práticas agrícolas saudáveis para consumo, constit
 
 No âmbito deste projeto, entende-se por:
 
-Horta Biológica - espaço cultivado, dividido em talhões, sem a utilização de produtos químicos, em meio de produção biológica.
+[nome] - espaço cultivado, dividido em talhões, sem a utilização de produtos químicos, em meio de produção biológica.
 
 Talhão - espaço demarcado fisicamente para cultivo sem a utilização de produtos químicos, em meio de produção biológica, destinado a um único utilizador.
 
@@ -143,7 +145,7 @@ Acordo de utilização - documento outorgado entre o Município de Penafiel e o 
 
 Equipamentos de uso comum - constituem equipamentos de uso comum abrigos de ferramentas, mesas e bancos.
 
-###### Artigo 4.º — Organização geral da Horta Urbana
+###### Artigo 4.º — Organização geral da [nome]
 
 1 - A Horta 1 é constituída por vinte e dois (22) talhões com 50 m2.
 
@@ -153,7 +155,7 @@ a) Área de abrigo comunitário, que inclui cacifos individuais para armazenamen
 
 b) Zonas de circulação e pontos de acesso a água de rega;
 
-As instalações da Horta Urbana funcionam todos os dias da semana, com horário livre.
+As instalações da [nome] funcionam todos os dias da semana, com horário livre.
 
 ###### Artigo 5.º — Publicitação da abertura do procedimento de candidatura
 
@@ -351,11 +353,11 @@ Código Postal: ___ Localidade: ___
 
 Tlf./Tlm: ___ E-mail: ___
 
-É beneficiário do Rendimento Social de Inserção? Sim___ Não ___
+É beneficiário do Rendimento Social de Inserção? [nome] ___
 
 (Se sim junte em anexo o respetivo comprovativo da Segurança Social)
 
-Encontra-se desempregado? Sim ___ Não ___
+Encontra-se desempregado? [nome] ___
 
 (Se sim junte em anexo o respetivo comprovativo do IEFP)
 
@@ -371,7 +373,7 @@ ___
 
 ___
 
-Possui alguma incapacidade temporária ou permanente? Sim ___Não ___
+Possui alguma incapacidade temporária ou permanente? [nome] ___
 
 (Se sim junte em anexo o respetivo comprovativo)
 
@@ -403,7 +405,7 @@ Acordo de Utilização
 
 Entre:
 
-1.º Outorgante: Município da Penafiel, Pessoa Coletiva n.º 501 073 663 representado pela Sra. Vereadora do Ambiente e Recursos Naturais Dra. Susana Oliveira, adiante designado por Município; e
+1.º Outorgante: Município da Penafiel, Pessoa Coletiva n.º 501 073 663 representado pela Sra. Vereadora do Ambiente e Recursos Naturais Dra. [nome], adiante designado por Município; e
 
 2.º Outorgante: Nome, ___titular do B.I./C.C. n.º ___, Contribuinte Fiscal n.º ___, residente em ___, freguesia de ___, Concelho de Penafiel.
 

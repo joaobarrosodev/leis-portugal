@@ -39,7 +39,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -153,7 +155,7 @@ A transposição da Diretiva 2014/59/UE para o ordenamento jurídico interno rea
 
 Em obediência aos mandatos expressamente previstos na BRRD, a Auto-
 
-ridade Bancária Europeia (EBA) publicou, em 18 de julho de 2014, as «Final Draft Regulatory Technical Standards on the Content of Recovery Plans» (EBA/RTS/2014/11); as «Orientações sobre os diversos cenários a utilizar em planos de recuperação» (EBA/GL/06/2014), também em 18 de julho de 2014; e, em 6 de maio de 2015, as «Orientações sobre a lista mínima de indicadores qualitativos e quantitativos a incluir nos planos de recuperação» (EBA-GL-2015-02). Considerando pertinente assegurar o cumprimento das melhores práticas na elaboração de planos de recuperação, expressas nas referidas orientações da EBA, o presente Aviso vem proceder à sua incorporação no quadro regulamentar nacional.
+ridade Bancária Europeia (EBA) publicou, em 18 de julho de 2014, as «Final [nome] on the Content of Recovery Plans» (EBA/RTS/2014/11); as «Orientações sobre os diversos cenários a utilizar em planos de recuperação» (EBA/GL/06/2014), também em 18 de julho de 2014; e, em 6 de maio de 2015, as «Orientações sobre a lista mínima de indicadores qualitativos e quantitativos a incluir nos planos de recuperação» (EBA-GL-2015-02). Considerando pertinente assegurar o cumprimento das melhores práticas na elaboração de planos de recuperação, expressas nas referidas orientações da EBA, o presente Aviso vem proceder à sua incorporação no quadro regulamentar nacional.
 
 O presente Aviso vem ainda estabelecer elementos adicionais para os planos de recuperação, definir procedimentos relativos à sua apresentação, manutenção e revisão, bem como especificar os procedimentos de determinação de obrigações simplificadas na elaboração e reporte dos planos de recuperação.
 

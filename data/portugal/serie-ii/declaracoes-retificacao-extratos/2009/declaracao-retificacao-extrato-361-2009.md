@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,12 +87,12 @@ validation:
 
 Declaração de rectificação (extracto) n.º 361/2009
 
-Cartório Notarial de Lisboa, na Avenida de 5 de Outubro, 52, 1.º, esquerdo, a cargo do notário Rui Manuel Justino Januário.
+Cartório Notarial de Lisboa, na Avenida de 5 de Outubro, 52, 1.º, esquerdo, a cargo do notário [nome].
 
 Rectifica-se o anúncio (extracto) n.º 6324/2007, publicado no Diário da República, 2.ª série, n.º 180, de 18 de Setembro de 2007, no sentido de nele ficar a contar que o objecto da associação Clube de Golfe do Sindicato Nacional dos Quadros e Técnicos Bancários é a promoção da prática do jogo de golfe e a realização de actividades culturais e recreativas junto dos seus associados.
 
 Está conforme.
 
-20 de Setembro de 2007. - O Colaborador do Notário, Domingos Manuel Ramos Condessa.
+20 de Setembro de 2007. - O Colaborador do Notário, [nome].
 
 1190305170798

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 740-FA/2012
 
-A Casa das Marinhas foi construída em 1953, com base num projeto da autoria do Arquiteto Viana de Lima. O espaço foi desenhado e construído como residência de férias para a família do arquiteto, apresentando referências aos princípios da arquitetura do Movimento Moderno e refletindo a própria vivência do seu autor.
+A Casa das Marinhas foi construída em 1953, com base num projeto da autoria do Arquiteto [nome]. O espaço foi desenhado e construído como residência de férias para a família do arquiteto, apresentando referências aos princípios da arquitetura do Movimento Moderno e refletindo a própria vivência do seu autor.
 
 A casa está implantada num terreno arborizado, inserida no aglomerado das Marinhas. Na época da sua construção foi feita numa pequena elevação voltada para o mar onde existia um moinho de vento cujo volume foi integrado no projeto da habitação. O edifício desenvolve-se no centro da parcela, deixando uma franja de jardim envolvente onde se dispõem a garagem e um anexo. É constituída fundamentalmente por dois corpos, o do edifício novo e o do moinho, com um corredor entre eles. O átrio de entrada e a escada de distribuição localizam-se no volume do moinho enquanto no outro corpo funcionam a sala comum e a cozinha, num espaço único ao nível térreo, e dois quartos e um atelier no piso superior.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,13 +118,13 @@ Princípio da melhoria contínua - a melhoria contínua do desempenho pelo qual 
 
 2 - São residências do IPP as seguintes:
 
-a) Residência Almeida Valente - Rua do Coronel Almeida Valente, 330, Porto;
+a) Residência [nome] - Rua [morada], Porto;
 
-b) Residência da Azenha - Rua da Azenha, 245/247, Porto;
+b) Residência da Azenha - Rua [morada]/247, Porto;
 
-c) Residência Coelho Neto - Rua de Coelho Neto, 78, Porto;
+c) Residência [nome] - Rua [morada], Porto;
 
-d) Residência da Bainharia - Travessa da Bainharia, 16, Porto;
+d) Residência da Bainharia - Travessa [morada], Porto;
 
 e) Residência de Rio Bom - Rua de Rodrigues de Freitas, Porto;
 
@@ -148,9 +150,9 @@ f) Residência S. Roque - Casa de S. Roque - Vila do Conde.
 
 a) E-mail, para o endereço electrónico residências@sas.ipp.pt, devendo, neste caso, cumprir o disposto no n.º 6 deste artigo;
 
-b) Fax, para o n.º 225573719;
+b) Fax, para o n.º [número];
 
-c) Correio postal, para o endereço Praça do Marquês do Pombal, 94, 4000-390 Porto; ou
+c) Correio postal, para o endereço Praça [morada], [morada] Porto; ou
 
 d) Entrega presencial no endereço referido na alínea anterior.
 
@@ -430,7 +432,7 @@ Qualquer situação especial não prevista no presente regulamento será analisa
 
 (Em euros)
 
-Tipo ... Estudantes bolseiros e PALOP ... ERASMUS Outros ... Docentes convidados
+Tipo ... Estudantes bolseiros e PALOP ... [nome] ... Docentes convidados
 
 Mensal - quarto duplo ... 90 ... 100 ... 125
 

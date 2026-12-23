@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 706/2004 - AP. - Por deliberação de 8 de Janeiro de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo:
 
-João António Costa Silva Palmela, operário principal da carreira de operário qualificado, escalão 3, índice 215, e João Fuzeta Luís e Jaime Alberto Amador Paz, operários principais da carreira de operários qualificado, escalão 5, índice 245 - autorizada a reclassificação profissional, na mesma categoria, da carreira de pessoal operário qualificado, para a carreira de pessoal operário altamente qualificado, escalão 1, índice 225, para o primeiro, e escalão 3, índice 245, para os restantes, ao abrigo dos Decretos-Leis n.os [497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro e [518/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/518-1999-632400), de 10 de Dezembro, dos serviços de âmbito sub-regional, com efeitos a 1 de Janeiro de 2000. (Não carece de fiscalização prévia.)
+[nome], operário principal da carreira de operário qualificado, escalão 3, índice 215, e [nome], operários principais da carreira de operários qualificado, escalão 5, índice 245 - autorizada a reclassificação profissional, na mesma categoria, da carreira de pessoal operário qualificado, para a carreira de pessoal operário altamente qualificado, escalão 1, índice 225, para o primeiro, e escalão 3, índice 245, para os restantes, ao abrigo dos Decretos-Leis n.os [497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro e [518/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/518-1999-632400), de 10 de Dezembro, dos serviços de âmbito sub-regional, com efeitos a 1 de Janeiro de 2000. (Não carece de fiscalização prévia.)
 
 24 de Março de 2004. - A Directora de Serviços de Administração Geral, Eduarda Paula Régio.

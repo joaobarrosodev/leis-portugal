@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -444,15 +446,15 @@ c) E-mails
 
 Geral - geral@smas-caldas-rainha.pt
 
-Área Técnica - tecnica@smas-caldas-rainha.pt
+Área Técnica - [número]
 
-Área Comercial - comercial@smas-caldas-rainha.pt
+Área Comercial - [número]
 
 Secretaria - secretaria@smas-caldas-rainha.pt
 
-Contabilidade - contabilidade@smas-caldas-rainha.pt
+Contabilidade - [número]
 
-Recursos Humanos - recursos.humanhos@smas-caldas-rainha.pt
+Recursos Humanos - [número]
 
 d) Internet - www.smas-caldas-rainha.pt
 

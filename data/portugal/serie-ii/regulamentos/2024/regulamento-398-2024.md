@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -209,9 +211,9 @@ O presente regulamento entra em vigor no quinto dia útil após a sua publicita�
 
 Por concessão, tutelada pelo ICNF, estão sediadas quatro zonas de caça municipais em Sever do Vouga:
 
-ZCM de Silva Escura, processo n.º 6762. Gerida pelo CCPSE - Clube de Caça e Pesca de Silva Escura, com área de 3061 ha, que compreende parte da União de Freguesias de Silva Escura e Dornelas, Pessegueiro e Sever do Vouga;
+ZCM de Silva Escura, processo n.º 6762. Gerida pelo CCPSE - Clube de Caça e Pesca de Silva Escura, com área de 3061 ha, que compreende parte da União de Freguesias de Silva Escura e Dornelas, [nome];
 
-ZCM de Rocas e Couto Esteves, processo n.º 3765. Gerida pelo Clube de Caça e Pesca de Rocas do Vouga e Couto Esteves, com área de 2234 ha, que compreende as freguesias de Rocas do Vouga e Couto Esteves;
+ZCM de [nome], processo n.º 3765. Gerida pelo Clube de Caça e Pesca de [nome], com área de 2234 ha, que compreende as freguesias de Rocas do Vouga e [nome];
 
 ZCM de Sever Sul, processo n.º 5489. Gerida pela Associação Desportiva de Caça e Pesca Sever Sul, com área de 4123 ha, que compreende as freguesias de Talhadas e a União das Freguesias de Cedrim e Paradela;
 
@@ -233,7 +235,7 @@ O tratamento dos dados por parte do Município de Sever do Vouga respeitará o R
 
 Responsável pelo tratamento - Câmara Municipal de Sever do Vouga - Largo do Município, n.º 1, 3740-262 Sever do Vouga;
 
-Responsável pela proteção de dados - Encarregada de Proteção de Dados do Município de Sever do Vouga (EPD) - Câmara Municipal de Sever do Vouga - Largo do Município, n.º 1, 3740-262 Sever do Vouga; Telefone: 225323740 (dias úteis entre as 9h00 - 12h00 e das 14h00 às 17h00) e-mail: protecao.dados@cm-sever.pt;
+Responsável pela proteção de dados - Encarregada de Proteção de Dados do Município de Sever do Vouga (EPD) - Câmara Municipal de Sever do Vouga - Largo do Município, n.º 1, 3740-262 Sever do Vouga; Telefone: [número] (dias úteis entre as 9h00 - 12h00 e das 14h00 às 17h00) e-mail: protecao.dados@cm-sever.pt;
 
 Finalidade do tratamento: Os dados pessoais solicitados são os estritamente necessários à apreciação da situação económico-social do candidato e respetivo agregado familiar, tendo por base o disposto no Regulamento Municipal de Atribuição de Bolsas de Estudo.
 

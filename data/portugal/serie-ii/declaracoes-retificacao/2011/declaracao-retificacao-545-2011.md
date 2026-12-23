@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ a) No n.º 8, alínea e), onde se lê «licenciatura na área da Gestão e Admin
 
 b) No n.º 12, onde se lê «o único método de selecção a aplicar é a avaliação curricular» deve ler-se «o único método de selecção a aplicar é a prova de conhecimentos»;
 
-c) No n.º 23, onde se lê «Presidente - Maria Isabel Pimenta Couto Ferreira Mestre, directora de serviços» deve ler-se «Presidente - Paulo Jorge Lopes Simões, chefe de divisão», onde se lê «1.º Vogal efectivo - Ana Regina Freitas Miranda, chefe de divisão» deve ler-se «1.º vogal efectivo - Rui Bentes Martins Simões, técnico superior», onde se lê «2.º Vogal efectivo - Margarida Maria Lança de Matos, técnica superior» deve ler-se «2.º vogal efectivo - Carla Isabel Vicente Martins Rodrigues, técnica superior», onde se lê «1.º Vogal suplente - Francelina Chaves de Jesus, técnica superior» deve ler-se «1.º vogal suplente - Cláudia Raquel Tavares Conde, técnica superior», onde se lê «2.º vogal suplente - Carla Isabel Vicente Martins Rodrigues, técnica superior» deve ler-se «2.º vogal suplente - Anabela Rações Barradas Coelho, técnica superior».
+c) No n.º 23, onde se lê «Presidente - [nome], directora de serviços» deve ler-se «Presidente - [nome], chefe de divisão», onde se lê «1.º Vogal efectivo - [nome], chefe de divisão» deve ler-se «1.º vogal efectivo - [nome], técnico superior», onde se lê «2.º Vogal efectivo - [nome], técnica superior» deve ler-se «2.º vogal efectivo - [nome], técnica superior», onde se lê «1.º Vogal suplente - [nome], técnica superior» deve ler-se «1.º vogal suplente - [nome], técnica superior», onde se lê «2.º vogal suplente - [nome], técnica superior» deve ler-se «2.º vogal suplente - [nome], técnica superior».
 
 2 - São aditados os n.os 12-A e B e 13-A e B, que se encontram inseridos no texto integral do aviso acima identificado, que, pela extensão das rectificações, se republica em anexo.
 
@@ -333,15 +335,15 @@ d) Currículo profissional detalhado e actualizado, acompanhado da documentaçã
 
 23 - Composição do júri do concurso:
 
-Presidente - Paulo Jorge Lopes Simões, chefe de divisão.
+Presidente - [nome], chefe de divisão.
 
-1.º vogal efectivo - Rui Bentes Martins Simões, técnico superior;
+1.º vogal efectivo - [nome], técnico superior;
 
-2.º vogal efectivo - Carla Isabel Vicente Martins Rodrigues, técnica superior;
+2.º vogal efectivo - [nome], técnica superior;
 
-1.º vogal suplente - Cláudia Raquel Tavares Conde, técnica superior;
+1.º vogal suplente - [nome], técnica superior;
 
-2.º vogal suplente - Anabela Rações Barradas Coelho, técnica superior.
+2.º vogal suplente - [nome], técnica superior.
 
 24 - O presidente do júri será substituído, nas suas faltas e impedimentos, pelo 1.º vogal efectivo.
 

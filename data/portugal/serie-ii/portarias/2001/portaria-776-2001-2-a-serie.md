@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 776/2001 (2.ª série)
 
-Portaria n.º 776/2001 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do ISN, que seja concedida a medalha da cruz naval de 4.ª classe ao patrão de salva-vidas Pedro Jorge Casimiro Cardoso, constante da relação adjunta, que faz parte integrante desta portaria.
+Portaria n.º 776/2001 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do ISN, que seja concedida a medalha da cruz naval de 4.ª classe ao patrão de salva-vidas [nome], constante da relação adjunta, que faz parte integrante desta portaria.
 
 5 de Abril de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.
 

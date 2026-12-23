@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 9509/2023](https://diariodarepublica.pt/dr/detalhe/despacho/9509-2023-221642470), publicado no Diário da República, 2.ª série, n.º 180, de 15 de setembro de 2023, a p. 32, retifica-se que onde se lê:
 
-«401386 Manuel José Bia Espada (no quadro)
+«[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 31 de agosto de 2023, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da promoção ao posto imediato do 851290 Sargento-chefe ETI José Filipe de Almeida.»
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 31 de agosto de 2023, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da promoção ao posto imediato do [número] Sargento-chefe [nome].»
 
 deve ler-se:
 
-«401386 Manuel José Bia Espada (no quadro)
+«[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 30 de junho de 2023, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da promoção ao posto imediato do 850689, Sargento-Chefe ETA Jorge Humberto Nóbrega de Sousa.»
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 30 de junho de 2023, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante da promoção ao posto imediato do [número], Sargento-Chefe ETA [nome].»
 
 Com a delegação de competência conferida no ponto xliv), da alínea c) do n.º 2 do Despacho do Almirante CEMA n.º 6359/2022, de 12 de maio, publicado no Diário da República, 2.ª série n.º 98, de 20 de maio de 2022.
 

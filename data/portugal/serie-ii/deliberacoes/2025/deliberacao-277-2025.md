@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ c) Ao Gabinete de Planeamento, Programação e Estatística que se encontram def
 
 2.1 - A realização e autorização de despesa até ao limite de cinco mil euros das competências definidas nas alíneas a), b) e c) do n.º 2 da presente deliberação.
 
-3 - Na Vogal do Conselho Diretivo, Prof. Doutora Ana Paula de Jesus Harfouche:
+3 - Na Vogal do Conselho Diretivo, Prof. [nome]:
 
 3.1 - As competências que estão cometidas à Direção de Serviços de Planeamento e Gestão e que se encontram definidas n.º 1, 2, 3, e 4, e 6 do artigo 5.º do anexo à Portaria n.º 194/2012, de 20 de junho, alterada pela Portaria n.º 215/2018, de 19 de julho, exceto os pareceres, estudos e consultas solicitados pelo Conselho Diretivo, nos termos da alínea a) do n.º 4 do mencionado artigo 5.º;
 
@@ -132,7 +134,7 @@ c) Ao Gabinete de Planeamento, Programação e Estatística que se encontram def
 
 3.4 - As alterações orçamentais relativas a inter-rubricas e entre atividades.
 
-4 - No Vogal do Conselho Diretivo, Doutor Joaquim José de Sousa Coelho Ramos a prossecução das competências que estão cometidas:
+4 - No Vogal do Conselho Diretivo, Doutor [nome] a prossecução das competências que estão cometidas:
 
 a) à Direção de Serviços da Língua e que se encontram definidas no artigo 2.º -C e D do anexo da Portaria n.º 194/2012, de 20 de junho, alterada pela Portaria n.º 215/2018, de 19 de julho;
 
@@ -142,7 +144,7 @@ c) ao Gabinete de Planeamento, Programação e Estatística que se encontram def
 
 4.1 - A realização e autorização de despesa até ao limite de cinco mil euros das competências definidas nas alíneas a), b) e c) do ponto 4 da presente deliberação.
 
-5 - O Conselho Diretivo permite à Presidente do Conselho Diretivo do Camões I. P. a subdelegação de poderes, nos termos do artigo 46.ª e seguintes do CPA:
+5 - O Conselho Diretivo permite à Presidente do Conselho Diretivo do [nome] a subdelegação de poderes, nos termos do artigo 46.ª e seguintes do CPA:
 
 6 - A presente delegação não preclude os poderes de avocação e revogação conferidos por lei ao Conselho Diretivo do Camões, I. P..
 

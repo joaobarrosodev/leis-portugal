@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2133/2001 - AP. - Por deliberação de 24 de Outubro e 9 de Novembro de 2001, respectivamente, do conselho de administração deste Centro:
 
-Ana Sofia Alves Fernandes e Custódia Sofia Santos Batista, enfermeiros, em regime de contrato de trabalho a termo certo neste Centro - autorizada a rescisão dos contratos a partir de 1 de Novembro de 2001.
+[nome], enfermeiros, em regime de contrato de trabalho a termo certo neste Centro - autorizada a rescisão dos contratos a partir de 1 de Novembro de 2001.
 
 12 de Novembro de 2001. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

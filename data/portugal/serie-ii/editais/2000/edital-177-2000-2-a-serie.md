@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Edital n.º 177/2000 (2.ª série)
 
-Edital n.º 177/2000 (2.ª série). - Para os devidos e legais efeitos, torna-se público que, com efeitos a partir de 18 de Julho de 1999, foi levantada a suspensão da inscrição do Dr. Rómulo Martins Gomes, por ter cumprido a pena aplicada no processo n.º 397/D/96 e apensos n.os 398/D/96 e 412/D/96 do conselho distrital de Lisboa.
+Edital n.º 177/2000 (2.ª série). - Para os devidos e legais efeitos, torna-se público que, com efeitos a partir de 18 de Julho de 1999, foi levantada a suspensão da inscrição do Dr. [nome], por ter cumprido a pena aplicada no processo n.º 397/D/96 e apensos n.os 398/D/96 e 412/D/96 do conselho distrital de Lisboa.
 
 28 de Fevereiro de 2000. - O Bastonário, António Pires de Lima.

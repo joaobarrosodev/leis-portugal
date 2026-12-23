@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,15 +108,15 @@ Considerando:
 
 Pela Portaria n.º 406/2023, de 5 de dezembro, complementada com a [Deliberação n.º 155/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/155-2024-839655132), publicada no Diário da República, 2.ª série, de 30 de janeiro, foram aprovados os Estatutos da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., bem como a definição da organização interna dos seus serviços e das competências das suas unidades orgânicas;
 
-Nos termos previstos na alínea c) do n.º 2 do artigo 18.º da Lei Orgânica das CCDR, I. P., aprovada pelo [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio, na sua versão atual, a Vice-Presidente, Carmen de Jesus Geraldo Carvalheira, cessa o seu mandato na CCDR Alentejo, I. P., na sequência da tomada de posse no cargo de Vereadora em regime de permanência na Câmara Municipal de Évora, com efeitos a 31 de outubro;
+Nos termos previstos na alínea c) do n.º 2 do artigo 18.º da Lei Orgânica das CCDR, I. P., aprovada pelo [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio, na sua versão atual, a Vice-Presidente, [nome], cessa o seu mandato na CCDR Alentejo, I. P., na sequência da tomada de posse no cargo de Vereadora em regime de permanência na Câmara Municipal de Évora, com efeitos a 31 de outubro;
 
 O disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, e no n.º 6 do artigo 21.º da Lei-Quadro dos Institutos Públicos aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua versão atual.
 
-O Conselho Diretivo da CCDR Alentejo, I. P., deliberou, em reunião de 29/10/2025, alterar a [Deliberação n.º 147/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/147-2024-839473621), publicada no Diário da República, 2.ª série, de 29 de janeiro, que estabeleceu as delegações de competências do conselho diretivo nos seus membros, na sua versão atualizada pelas Deliberações n.osI01888-2025, de 20 de fevereiro, 989/2025 e 990/2025, publicadas no Diário da República, 2.ª série, de 01 de agosto, relativamente às competências que se encontravam delegadas na Vice-Presidente Carmen Carvalheira, nos seguintes termos:
+O Conselho Diretivo da CCDR Alentejo, I. P., deliberou, em reunião de 29/10/2025, alterar a [Deliberação n.º 147/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/147-2024-839473621), publicada no Diário da República, 2.ª série, de 29 de janeiro, que estabeleceu as delegações de competências do conselho diretivo nos seus membros, na sua versão atualizada pelas Deliberações n.osI01888-2025, de 20 de fevereiro, 989/2025 e 990/2025, publicadas no Diário da República, 2.ª série, de 01 de agosto, relativamente às competências que se encontravam delegadas na Vice-Presidente [nome], nos seguintes termos:
 
-1 - No Vice-Presidente, Dr. Anibal Reis Costa, são delegados os poderes para a prática de todos os atos inerentes à prossecução das atribuições e competências respeitantes à: Unidade de Ordenamento do Território, Unidade de Fiscalização e Unidade de Planeamento e Desenvolvimento Regional, com exceção das competências da Divisão de Cooperação e Dinâmicas Regionais e dos assuntos referentes ao PRR, que serão assumidos pelo Presidente da CCDR;
+1 - No Vice-Presidente, Dr. [nome], são delegados os poderes para a prática de todos os atos inerentes à prossecução das atribuições e competências respeitantes à: Unidade de Ordenamento do Território, Unidade de Fiscalização e Unidade de Planeamento e Desenvolvimento Regional, com exceção das competências da Divisão de Cooperação e Dinâmicas Regionais e dos assuntos referentes ao PRR, que serão assumidos pelo Presidente da CCDR;
 
-2 - No Vice-Presidente, Eng.º José Domingos Negreiros Velez, são delegados os poderes para a prática de todos os atos inerentes à prossecução das atribuições e competências respeitantes à unidade orgânica Divisão de Sistemas de Informação Geográfica.
+2 - No Vice-Presidente, Eng.º [nome], são delegados os poderes para a prática de todos os atos inerentes à prossecução das atribuições e competências respeitantes à unidade orgânica Divisão de Sistemas de Informação Geográfica.
 
 3 - A presente deliberação produz efeitos a 31 de outubro de 2025.
 

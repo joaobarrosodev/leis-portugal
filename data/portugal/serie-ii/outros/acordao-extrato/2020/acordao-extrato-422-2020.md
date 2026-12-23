@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +106,9 @@ III - Decisão
 
 Custas pela Recorrente, fixando-se a taxa de justiça em 30 unidades de conta, tendo em atenção os critérios definidos no artigo 9.º, n.º 1, do [Decreto-Lei n.º 303/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/303-1998-235931), de 7 de outubro (cf. artigo 6.º, n.º 1, do mesmo diploma).
 
-[O relator atesta, nos termos do disposto no artigo 15.º-A do [Decreto-Lei n.º 10-A/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-a-2020-130243053), de 13 de março, aditado pelo artigo 3.º do [Decreto-Lei n.º 20/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2020-132883356), de 1 de maio, o voto de conformidade ao presente Acórdão do Conselheiro Lino Rodrigues Ribeiro]. José António Teles Pereira
+[O relator atesta, nos termos do disposto no artigo 15.º-A do [Decreto-Lei n.º 10-A/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-a-2020-130243053), de 13 de março, aditado pelo artigo 3.º do [Decreto-Lei n.º 20/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2020-132883356), de 1 de maio, o voto de conformidade ao presente Acórdão do Conselheiro [nome]]. [nome]
 
-Lisboa, 15 de julho de 2020. - José Teles Pereira - Fernando Vaz Ventura - Maria de Fátima Mata-Mouros - Gonçalo de Almeida Ribeiro - Joana Fernandes Costa - Maria José Rangel de Mesquita - Pedro Machete - João Pedro Caupers - Manuel da Costa Andrade.
+Lisboa, 15 de julho de 2020. - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome].
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional:
 

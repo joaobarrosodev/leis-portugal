@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ Para os devidos efeitos se torna público que o [Aviso n.º 20899/2024/2](https:
 
 Onde se lê:
 
-"Dr.ª Rita Margarida Barão Lopes Dias - Assistente Graduada de Neuropediatria da Unidade Local de Saúde de Coimbra, E. P. E."
+"Dr.ª [nome] - Assistente Graduada de Neuropediatria da Unidade Local de Saúde de Coimbra, E. P. E."
 
 deve ler-se:
 
-"Dr.ª Rita Margarida Barão Lopes da Silva - assistente graduada de Neuropediatria da Unidade Local de Saúde de São José, E. P. E."
+"Dr.ª [nome] - assistente graduada de Neuropediatria da Unidade Local de Saúde de São José, E. P. E."
 
 Onde se lê:
 
-"Dr.ª Inês da Conceição Cancelo Carrilho - Assistente Graduada de Neuropediatria da Unidade Local de Saúde de Coimbra, E. P.E."
+"Dr.ª [nome] - Assistente Graduada de Neuropediatria da Unidade Local de Saúde de Coimbra, E. P.E."
 
 deve ler-se:
 
-"Dr.ª Inês da Conceição Cancelo Carrilho - assistente graduada de Neuropediatria da Unidade Local de Saúde de Santo António, E. P. E."
+"Dr.ª [nome] - assistente graduada de Neuropediatria da Unidade Local de Saúde de Santo António, E. P. E."
 
 18 de outubro de 2024. - O Diretor do Serviço de Gestão de Recursos Humanos, Carlos Gante.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -860,7 +862,7 @@ Em tudo quanto não estiver especialmente previsto no presente Regulamento recor
 
 1 - É revogada a postura municipal sobre propaganda do município da Figueira da Foz de 1978, bem como todas as disposições regulamentares que contrariem o estabelecido neste Regulamento.
 
-2 - O presente Regulamento não revoga as norma sobre publicidade e de propaganda constantes no Regulamento Municipal Esplanada Silva Guimarães - Zona Comercial - Directivas Regulamentares Especiais para a Instalação de Esplanadas na Zona Comercial e Envolventes da Esplanada Silva Guimarães.
+2 - O presente Regulamento não revoga as norma sobre publicidade e de propaganda constantes no Regulamento Municipal Esplanada [nome] - Zona Comercial - Directivas Regulamentares Especiais para a Instalação de Esplanadas na Zona Comercial e Envolventes da Esplanada [nome].
 
 ###### Artigo 67.º — Entrada em vigor
 

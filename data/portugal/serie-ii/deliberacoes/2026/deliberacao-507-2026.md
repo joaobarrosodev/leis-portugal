@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1095232848:por
 title: Deliberação n.º 507/2026
 short_title: null
-summary: Nomeia Cláudia Margarida Martinho Ribeiro no cargo de chefe da Divisão de Inovação e Sistemas de Informação.
+summary: Nomeia [nome] no cargo de chefe da Divisão de Inovação e Sistemas de Informação.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,34 +92,12 @@ validation:
 
 # Deliberação n.º 507/2026
 
-De acordo com o disposto nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi aberto procedimento concursal, através do [Aviso (extrato) n.º 19313/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/19313-2025-927366376), publicado na 2.ª série do Diário da República, n.º 147, de 01/08/2025, e na Bolsa de Emprego Público com o código BEP OE202508/0051, com vista ao preenchimento do cargo de direção intermédia de 2.º grau, Chefe da Divisão de Inovação e Sistemas de Informação da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P. Cumpridos todos os formalismos legais e concluído o processo de seleção, o júri propôs, fundamentadamente, que a designação para o cargo recaísse sobre a candidata Cláudia Margarida Martinho Ribeiro, por preencher os requisitos legais exigidos e possuir o perfil e as características necessárias ao exercício das atribuições e à prossecução dos objetivos da Divisão de Inovação e Sistemas de Informação, conforme evidencia a nota curricular que se anexa. O Conselho Diretivo, deliberou, assim, nos termos dos n.os9 a 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar para o cargo de Chefe da Divisão de Inovação e Sistemas de Informação, a Eng.ª Cláudia Margarida Martinho Ribeiro, em comissão de serviço, com efeitos a 1 de março de 2026, pelo período de três anos, renovável por iguais períodos de tempo.
+De acordo com o disposto nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi aberto procedimento concursal, através do [Aviso (extrato) n.º 19313/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/19313-2025-927366376), publicado na 2.ª série do Diário da República, n.º 147, de 01/08/2025, e na Bolsa de Emprego Público com o código BEP OE202508/0051, com vista ao preenchimento do cargo de direção intermédia de 2.º grau, Chefe da Divisão de Inovação e Sistemas de Informação da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P. Cumpridos todos os formalismos legais e concluído o processo de seleção, o júri propôs, fundamentadamente, que a designação para o cargo recaísse sobre a candidata [nome], por preencher os requisitos legais exigidos e possuir o perfil e as características necessárias ao exercício das atribuições e à prossecução dos objetivos da Divisão de Inovação e Sistemas de Informação, conforme evidencia a nota curricular que se anexa. O Conselho Diretivo, deliberou, assim, nos termos dos n.os9 a 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar para o cargo de Chefe da Divisão de Inovação e Sistemas de Informação, a Eng.ª [nome], em comissão de serviço, com efeitos a 1 de março de 2026, pelo período de três anos, renovável por iguais períodos de tempo.
 
 23 de abril de 2026. - O Presidente do Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P., José Agostinho Ribau Esteves.
 
 ## ANEXO — Nota Curricular
 
-1 - Elementos de identificação
-
-Nome: Cláudia Margarida Martinho Ribeiro
-
-Data de nascimento: 21de setembro de 1983
-
-2 - Habilitações Académicas e Profissionais:
-
-Curso de Gestão Pública na Administração Local (GEPAL), pela Fundação FEFAL.
-
-Licenciatura em Engenharia Informática e de Sistemas, pelo ISEC - Instituto Superior de Engenharia de Coimbra.
-
-Bacharelato em Engenharia Informática e de Sistemas, pelo ISEC - Instituto Superior de Engenharia de Coimbra.
-
-Formação complementar diversificada nas áreas de informática e tecnologias de informação, inovação e modernização administrativa, proteção de dados Big Data e Power BI, documentação eletrónica, inteligência artificial, territórios inteligentes, cibersegurança.
-
-3 - Experiência Profissional:
-
-Entre 2007 e 2019 exerceu funções como Especialista de Informática na AIRC - Associação de Informática da Região Centro.
-
-Ingressou na Câmara Municipal de Coimbra em 1 de julho de 2019, como Especialista de Informática, em regime de mobilidade, tendo consolidado a mobilidade em 9 de julho de 2020.
-
-De julho de 2021 a fevereiro de 2026 exerceu o cargo de Chefe de Divisão de Modernização Administrativa na Câmara Municipal de Coimbra.
+[…]
 
 319991520

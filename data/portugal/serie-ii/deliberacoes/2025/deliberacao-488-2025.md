@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:913253241:por
 title: Deliberação n.º 488/2025
 short_title: null
-summary: Delegação de competências do Conselho Diretivo no Vice-presidente, Doutor Pedro Serrasqueiro, e na Vogal, licenciada
-  Margarida Filipe.
+summary: Delegação de competências do Conselho Diretivo no Vice-presidente, Doutor [nome], e na Vogal, licenciada [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,7 +126,7 @@ Ao abrigo do disposto no artigo 44.º do Código do Procedimento Administrativo,
 
 1.1.8 - Autorizar o pagamento das despesas com registos, emolumentos, custas, taxas de justiça e outros encargos legais realizados no âmbito da regularização de imóveis, junto dos serviços de finanças, conservatórias, tribunais e outras entidades públicas.
 
-2 - Na vogal do Conselho Diretivo, licenciada Margarida Filipe, os poderes necessários para:
+2 - Na vogal do Conselho Diretivo, licenciada [nome], os poderes necessários para:
 
 2.1 - No âmbito do departamento de gestão financeira (DGF), decidir e gerir todos os processos e assuntos que se situem na respetiva área de intervenção, de acordo com o disposto no artigo 6.º dos Estatutos do IGFSS, I. P., superintender, coordenar e dirigir a atividade do serviço, praticando todos os atos e emitindo as orientações e instruções que tiver por adequadas à sua prossecução, designadamente, para:
 

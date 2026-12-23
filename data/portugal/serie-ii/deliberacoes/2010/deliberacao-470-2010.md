@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2443613:por
 title: Deliberação n.º 470/2010
 short_title: null
-summary: Subdelegação de competências no director da Unidade de Desenvolvimento Social, licenciado Augusto António Morais
-  Carvalho
+summary: Subdelegação de competências no director da Unidade de Desenvolvimento Social, licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 Subdelegação de competências
 
-1 - Nos termos do artigo 35.º, n.º 1 do CPA, no artigo 5.º, n.º 4 do [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 29 de Maio, com a redacção que lhe foi dada pelo Decreto Lei n.º 163/2008, de 08 de Agosto de 2008, n.º 2 alínea u), da Portaria conjunta n.º 638/2007, de 30 de Maio, através da [Deliberação n.º 3396/2009](https://diariodarepublica.pt/dr/detalhe/deliberacao/3396-2009-1034080), publicada no Diário da República, 2.ª série, n.º 252, de 31 de Dezembro de 2009, delego no Director da Unidade de Desenvolvimento Social, licenciado Augusto António Morais Carvalho, com a faculdade de subdelegação, a competência para, no âmbito geográfico da sua intervenção, praticar os seguintes actos:
+1 - Nos termos do artigo 35.º, n.º 1 do CPA, no artigo 5.º, n.º 4 do [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 29 de Maio, com a redacção que lhe foi dada pelo Decreto Lei n.º 163/2008, de 08 de Agosto de 2008, n.º 2 alínea u), da Portaria conjunta n.º 638/2007, de 30 de Maio, através da [Deliberação n.º 3396/2009](https://diariodarepublica.pt/dr/detalhe/deliberacao/3396-2009-1034080), publicada no Diário da República, 2.ª série, n.º 252, de 31 de Dezembro de 2009, delego no Director da Unidade de Desenvolvimento Social, licenciado [nome], com a faculdade de subdelegação, a competência para, no âmbito geográfico da sua intervenção, praticar os seguintes actos:
 
 1.1 - Assinar a correspondência relacionada com assuntos de natureza corrente necessária ao normal funcionamento dos serviços, com excepção da que for dirigida ao Presidente da República, à Assembleia da República, ao Governo, aos Tribunais e aos titulares destes órgãos de soberania, à Provedoria da Justiça e a outras entidades de idêntica ou superior posição na hierarquia do Estado;
 
@@ -161,7 +162,7 @@ Subdelegação de competências
 
 1.33 - Participar, acompanhar e dinamizar a implementação da rede de cuidados continuados integrados, em articulação com os competentes serviços centrais do ISS, I. P e do Ministério da Saúde;
 
-1.34 - Gerir o estabelecimento integrado - Infantário Favo de Mel de Manteigas.
+1.34 - Gerir o estabelecimento integrado - [nome].
 
 2 - A presente deliberação produz efeitos a partir de 01 de Dezembro de 2009, nos termos do n.º 1 do artigo 137 do Código de Procedimento Administrativo ficando assim ratificados todos os actos entretanto praticados no âmbito das matérias abrangidas pela presente delegação de competências.
 

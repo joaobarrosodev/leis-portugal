@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Sob proposta do Ministro da Administração Interna, nos termos do n.º 1 do artigo 3.º do [Decreto-Lei n.º 252/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/252-1992-584790), de 19 de Novembro, exonerar, a seu pedido, do cargo de governador civil de Faro o Dr. António Ventura Pina e nomear para o mesmo cargo a Dr.ª Isilda Maria Prazeres dos Santos Varges Gomes.
+1 - Sob proposta do Ministro da Administração Interna, nos termos do n.º 1 do artigo 3.º do [Decreto-Lei n.º 252/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/252-1992-584790), de 19 de Novembro, exonerar, a seu pedido, do cargo de governador civil de Faro o Dr. [nome] e nomear para o mesmo cargo a Dr.ª [nome].
 
 2 - A presente resolução produz efeitos desde 1 de Junho de 2007.
 

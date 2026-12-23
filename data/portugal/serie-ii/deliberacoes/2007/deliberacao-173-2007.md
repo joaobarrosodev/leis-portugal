@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,29 +86,29 @@ validation:
 
 Por deliberação do conselho de administração de 30 de Novembro de 2006, foram nomeados, em comissão de serviço, os seguintes directores de serviço, por um período de três anos, com efeitos a 30 de Novembro de 2006:
 
-Maria da Graça Fernandes Feteira Simões Lopes - directora do serviço de anestesiologia.
+[nome] - directora do serviço de anestesiologia.
 
-Sérgio Vieira Martins - director do bloco operatório.
+[nome] - director do bloco operatório.
 
-Alberto Ferreira Seabra - director do serviço de cirurgia.
+[nome] - director do serviço de cirurgia.
 
-Maria da Conceição Machado Veloso Gomes Morais - directora do serviço de especialidades médicas.
+[nome] - directora do serviço de especialidades médicas.
 
-Joaquim José Branco da Rocha - director do serviço de ginecologia/obstetrícia.
+[nome] - director do serviço de ginecologia/obstetrícia.
 
-José Miguel Bento Dias Ferreira - director do serviço de imagiologia.
+[nome] - director do serviço de imagiologia.
 
-Maria Eduarda Coelho Castanheira Carvalho d'Antas Ferrão - directora do serviço de imuno-hemoterapia.
+[nome] - directora do serviço de imuno-hemoterapia.
 
-João Manuel Bento Pinto - director do serviço de medicina interna.
+[nome] - director do serviço de medicina interna.
 
-Paulo Filipe Santos Melo Margalho - director do serviço de medicina física e reabilitação.
+[nome] - director do serviço de medicina física e reabilitação.
 
-Fernando Alberto Gonçalves Pereira - director do serviço de ortopedia.
+[nome] - director do serviço de ortopedia.
 
-Maria Natália Pina dos Reis Novais - directora do serviço de patologia clínica.
+[nome] - directora do serviço de patologia clínica.
 
-Nuno Oliveira Figueiredo - director do serviço de pediatria (agregando a valência de pedopsiquiatria).
+[nome] - director do serviço de pediatria (agregando a valência de pedopsiquiatria).
 
 (Não carecem de visto do Tribunal de Contas.)
 

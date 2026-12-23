@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1422243:por
 title: Portaria n.º 605/2012
 short_title: null
-summary: Promoção a tenente RC da alferes RC 08533797, Mónica Martins
+summary: Promoção a tenente RC da alferes RC [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército, por portaria de 12 de outubro de 2012, promover ao posto de tenente, nos termos dos artigos n.º 56.º, 60.º e 305.º, n.º 1, alínea a), do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, por satisfazer as condições gerais e especiais de promoção, o Alferes em regime de contrato a seguir mencionado:
 
-ALF 08533797, Mónica Alexandra Ferreira Martins
+ALF [número], [nome]
 
 O referido oficial conta a antiguidade do novo posto desde 12 de outubro de 2012, ficando integrado na primeira posição da estrutura remuneratória do posto de Tenente, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 715/2005. - Por deliberação do conselho de administração de 27 de Abril de 2005:
 
-Alberto José Domingues Pires, técnico especialista de saúde ambiental - prorrogado, por mais seis meses, a partir de 1 de Junho de 2005, o regime de horário acrescido.
+[nome], técnico especialista de saúde ambiental - prorrogado, por mais seis meses, a partir de 1 de Junho de 2005, o regime de horário acrescido.
 
-José Carlos Silva Lopes, primeiro-sargento, técnico de farmácia do quadro permanente do serviço do Exército Português - autorizada a acumulação de funções a partir de 14 de Maio de 2005, durante um ano.
+[nome], primeiro-sargento, técnico de farmácia do quadro permanente do serviço do Exército Português - autorizada a acumulação de funções a partir de 14 de Maio de 2005, durante um ano.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

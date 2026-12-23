@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -149,7 +151,7 @@ c) Premiar todos os alunos que se destacam pelo seu mérito escolar.
 
 1 - A bolsa de estudo é uma prestação pecuniária equivalente a 50 % do salário mínimo nacional, para comparticipação nos encargos dos estudantes carenciados que frequentam um curso superior;
 
-2 - O número de bolsas de estudo a atribuir é definido anualmente pela Câmara de Castro Daire, no início de cada ano letivo.
+2 - O número de bolsas de estudo a atribuir é definido anualmente pela Câmara de [nome], no início de cada ano letivo.
 
 3 - O número de bolsas referidas no número anterior inclui as renovações das bolsas de estudo;
 

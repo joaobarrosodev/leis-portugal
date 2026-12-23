@@ -4,7 +4,7 @@ id: pt:dre:2382624:por
 title: Declaração de Rectificação n.º 1408/2009
 short_title: null
 summary: Rectifica o aviso (extracto) n.º 1377/2009, publicado no Diário da República, 2.ª série, n.º 9, de 14 de Janeiro
-  de 2009, relativamente à promoção de José Fernando Marques Silva
+  de 2009, relativamente à promoção de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,8 +87,8 @@ validation:
 
 Declaração de rectificação n.º 1408/2009
 
-Por ter saído com inexactidão na 2.ª Série do D.R. n.º 9 de 14/01/2009, o aviso (extracto) n.º 1377/2009, relativamente à promoção de José Fernando Marques Silva, nos termos da alínea b) do n.º 3 do artigo 15.º da Lei 10/2004 de 22/3, rectifica-se que onde se lê:"Técnico Especialista Principal:"deve ler-se "Técnico Especialista:"
+Por ter saído com inexactidão na 2.ª Série do D.R. n.º 9 de 14/01/2009, o aviso (extracto) n.º 1377/2009, relativamente à promoção de [nome], nos termos da alínea b) do n.º 3 do artigo 15.º da Lei 10/2004 de 22/3, rectifica-se que onde se lê:"Técnico Especialista Principal:"deve ler-se "Técnico Especialista:"
 
-25 de Maio de 2009. - A Técnica Superior do Serviço de Gestão de Recursos Humanos, Fernanda Maria Ferreira.
+25 de Maio de 2009. - A Técnica Superior do Serviço de Gestão de Recursos Humanos, [nome].
 
 201835017

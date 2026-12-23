@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ O inquérito público consiste na recolha de observações e sugestões que os i
 
 Para constar e devidos efeitos, se passou o presente e outros de igual teor que vão ser afixados nos lugares públicos do costume, bem como na página oficial desta Câmara Municipal, em www.cm-entroncamento.pt.
 
-E eu, Gilberto Pereira Martinho, Director de Departamento de Administração Geral e Finanças do Município do Entroncamento, o subscrevi.
+E eu, [nome], Director de Departamento de Administração Geral e Finanças do Município do Entroncamento, o subscrevi.
 
 8 de Setembro de 2008. - O Presidente da Câmara, Jaime Manuel Gonçalves Ramos.
 
@@ -152,7 +154,7 @@ O presente Regulamento é elaborado ao abrigo do disposto no artigo 241.º da Co
 
 1 - O presente Regulamento visa estabelecer um conjunto de disposições gerais aplicáveis a todos os lotes que constituem a área empresarial designada por "Zona Industrial - 2.ª Fase", bem como às condições da sua alienação.
 
-2 - A área de intervenção objecto deste Regulamento corresponde à indicada na planta de síntese do Loteamento Municipal n.º 01/2004.
+2 - A área de intervenção objecto deste Regulamento corresponde à indicada na planta de síntese do Loteamento [morada]/2004.
 
 ###### Artigo 3.º — Definições
 
@@ -194,11 +196,11 @@ b) A actividade a exercer pelo candidato ser susceptível de provocar danos ambi
 
 ###### Artigo 6.º — Edificabilidade nos lotes
 
-1 - As áreas máximas de implantação e de construção em cada um dos lotes que constituem esta área empresarial são as estipuladas na planta de síntese do Loteamento Municipal n.º 01/2004.
+1 - As áreas máximas de implantação e de construção em cada um dos lotes que constituem esta área empresarial são as estipuladas na planta de síntese do Loteamento [morada]/2004.
 
-2 - As áreas mínimas de estacionamento e verde dentro de cada lote serão as indicadas na planta de síntese do Loteamento Municipal n.º 01/2004.
+2 - As áreas mínimas de estacionamento e verde dentro de cada lote serão as indicadas na planta de síntese do Loteamento [morada]/2004.
 
-3 - As edificações terão que respeitar os alinhamentos definidos em relação aos arruamentos confinantes e as cotas de soleira, conforme definido na planta de síntese do Loteamento Municipal n.º 01/2004.
+3 - As edificações terão que respeitar os alinhamentos definidos em relação aos arruamentos confinantes e as cotas de soleira, conforme definido na planta de síntese do Loteamento [morada]/2004.
 
 4 - As edificações poderão ocupar mais do que um lote desde que sejam contíguos. Não será no entanto permitida a divisão dos lotes ou a constituição de propriedade horizontal nas edificações a realizar nos lotes.
 
@@ -228,7 +230,7 @@ b) A actividade a exercer pelo candidato ser susceptível de provocar danos ambi
 
 ###### Artigo 10.º — Águas residuais
 
-1 - As empresas que produzam efluentes líquidos só poderão fazer a sua descarga na rede de colectores municipais se esses efluentes cumprirem os valores indicados nos "Regulamentos de Descarga de Águas Residuais Industriais e de Aguas Residuais Domésticas no Sistema de Drenagem Municipal do Concelho do Entroncamento" e demais legislação aplicável.
+1 - As empresas que produzam efluentes líquidos só poderão fazer a sua descarga na rede de colectores municipais se esses efluentes cumprirem os valores indicados nos "Regulamentos de Descarga de Águas Residuais Industriais e de [nome] no Sistema de Drenagem Municipal do Concelho do Entroncamento" e demais legislação aplicável.
 
 2 - As empresas deverão fazer prova que os métodos e sistemas de depuração a introduzir, se necessário com recurso a pré-tratamento, darão plena garantia da compatibilidade do efluente com o meio receptor.
 
@@ -268,7 +270,7 @@ c) A ligação do lote às redes de abastecimento de água, drenagem de águas r
 
 ###### Artigo 15.º — Âmbito de aplicação
 
-As disposições constantes do presente capítulo aplicam-se à candidatura para a aquisição e à transmissão dos direitos de propriedade e posse sobre os lotes de terreno da Zona Industrial - 2.ª fase do Entroncamento incluídos na área do Loteamento Municipal n.º 01/2004, e destinados a actividades admitidas nesta área empresarial.
+As disposições constantes do presente capítulo aplicam-se à candidatura para a aquisição e à transmissão dos direitos de propriedade e posse sobre os lotes de terreno da Zona Industrial - 2.ª fase do Entroncamento incluídos na área do Loteamento [morada]/2004, e destinados a actividades admitidas nesta área empresarial.
 
 ###### Artigo 16.º — Processo de candidatura
 
@@ -348,7 +350,7 @@ O preço de cada um dos lotes será definido previamente pela Câmara Municipal 
 
 ###### Artigo 23.º — Normas aplicáveis
 
-As edificações a construir nos lotes abrangidos pelo presente Regulamento, além das normas técnicas e regulamentares aplicáveis, deverão obedecer ao estipulado no Loteamento Municipal n.º 01/2004, bem como às regras aplicáveis definidas no Plano Director Municipal e ainda às disposições atrás referidas no capítulo III.
+As edificações a construir nos lotes abrangidos pelo presente Regulamento, além das normas técnicas e regulamentares aplicáveis, deverão obedecer ao estipulado no Loteamento [morada]/2004, bem como às regras aplicáveis definidas no Plano Director Municipal e ainda às disposições atrás referidas no capítulo III.
 
 ###### Artigo 24.º — Prazos
 

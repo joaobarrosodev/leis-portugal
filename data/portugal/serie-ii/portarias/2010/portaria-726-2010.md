@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2176865:por
 title: Portaria n.º 726/2010
 short_title: null
-summary: Abate ao QP do CAP NIM 30737491, Paulo Rodrigues
+summary: Abate ao QP do CAP NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Portaria n.º 726/2010
 
-Por Portaria de 23 de Agosto de 2010 do Exmo. tenente-general ajudante-general do Exército, no uso da delegação de competências conferida pelo [Despacho n.º 3686/2010](https://diariodarepublica.pt/dr/detalhe/despacho/3686-2010-3605785) de 27 de Janeiro de 2010 de S. Ex.ª o GEN CEME, inserto no DR n.º 41 - 2.ª série - de 01 de Março de 2010, foi abatido aos Quadros Permanentes o CAP ART NIM 30737491 - Paulo Fernando da Silva Calado Rodrigues, da UnAp/EME, nos termos da alínea d) do n.º 1 do artigo 170.º do EMFAR, a partir de 08 de Junho de 2010, por o ter requerido.
+Por Portaria de 23 de Agosto de 2010 do Exmo. tenente-general ajudante-general do Exército, no uso da delegação de competências conferida pelo [Despacho n.º 3686/2010](https://diariodarepublica.pt/dr/detalhe/despacho/3686-2010-3605785) de 27 de Janeiro de 2010 de S. Ex.ª o GEN CEME, inserto no DR n.º 41 - 2.ª série - de 01 de Março de 2010, foi abatido aos Quadros Permanentes o CAP ART NIM [número] - [nome], da UnAp/EME, nos termos da alínea d) do n.º 1 do artigo 170.º do EMFAR, a partir de 08 de Junho de 2010, por o ter requerido.
 
 DARH, em Porto, 10 de Setembro de 2010. - O Chefe da Repartição, Francisco Xavier Ferreira de Sousa, COR CAV.
 

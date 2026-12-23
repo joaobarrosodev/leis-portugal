@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1579390:por
 title: Deliberação n.º 3136/2008
 short_title: null
-summary: Nomeia Maria Isabel Martins Cristóvão na categoria de assistente administrativo
+summary: Nomeia [nome] na categoria de assistente administrativo
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I. P., em sessão de 7 de Novembro de 2008:
 
-Maria Isabel Martins Cristovão - nomeada, precedendo concurso interno geral de ingresso, na categoria de assistente administrativo, da carreira de assistente administrativo, do quadro de pessoal único do INML, I. P., para exercer funções na Delegação do Norte. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
+[nome] - nomeada, precedendo concurso interno geral de ingresso, na categoria de assistente administrativo, da carreira de assistente administrativo, do quadro de pessoal único do INML, I. P., para exercer funções na Delegação do Norte. (Não carece de visto ou declaração de conformidade do Tribunal de Contas).
 
 14 de Novembro de 2008. - O Presidente do Conselho Directivo, Duarte Nuno Vieira.

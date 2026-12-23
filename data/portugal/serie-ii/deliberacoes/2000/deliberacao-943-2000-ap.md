@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 943/2000 - AP. - Por deliberações do conselho de administração de 18 de Maio de 2000:
 
-António Manuel Ferreira Silva Abreu Couceiro - nomeado chefe de serviço de anatomia patológica, em regime de trabalho de tempo completo.
+[nome] - nomeado chefe de serviço de anatomia patológica, em regime de trabalho de tempo completo.
 
-Helena Maria Moreno Ribeiro Graça - nomeada assistente de anestesiologia, em regime de trabalho de tempo completo.
+[nome] - nomeada assistente de anestesiologia, em regime de trabalho de tempo completo.
 
-João Moutinho da Silva Oliveira - nomeado chefe de serviço de ortopedia, em regime de trabalho de tempo completo.
+[nome] - nomeado chefe de serviço de ortopedia, em regime de trabalho de tempo completo.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

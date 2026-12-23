@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -191,7 +193,7 @@ Coluna 4 - Exames terminais de cursos de ensino secundário estrangeiro que subs
 
 4 - A classificação da prova de ingresso de Matemática A é a resultante da média aritmética das classificações obtidas nos exames de Matematica Aplicada a las Ciencias Sociales I e II.
 
-5 - Exclusivamente para os estudantes oriundos do Liceu Francês Charles Lepierre de Lisboa e do Liceu Francês Marius Latour do Porto, com base em declaração emitida pela Agência para o Ensino Francês no Estrangeiro (AEFE), organismo dependente dos Ministérios dos Negócios Estrangeiros e da Educação franceses, segundo a qual aos referidos estudantes, das classes "Premiére e Términale ES (Sciences Economiques et Sociales)", será ministrado um ensino complementar em Matemática que lhes permitirá atingir o nível do programa de "Mathématiques série S (Scientifique)", sendo a sua avaliação realizada com base nos conhecimentos exigidos no referido programa.
+5 - Exclusivamente para os estudantes oriundos do [nome], com base em declaração emitida pela Agência para o Ensino Francês no Estrangeiro (AEFE), organismo dependente dos Ministérios dos Negócios Estrangeiros e da Educação franceses, segundo a qual aos referidos estudantes, das classes "[nome] (Sciences Economiques et Sociales)", será ministrado um ensino complementar em Matemática que lhes permitirá atingir o nível do programa de "Mathématiques série S (Scientifique)", sendo a sua avaliação realizada com base nos conhecimentos exigidos no referido programa.
 
 6 - As disciplinas do ensino secundário espanhol, referidas nos anexos I e II da presente deliberação, que substituem as provas de ingresso exigidas para ingresso no ensino superior português, referem-se a exames finais do Bachillerato, obrigando à comprovação da aprovação na "fase general" das "Pruebas de Accesso a la Universidad" (PAU).
 

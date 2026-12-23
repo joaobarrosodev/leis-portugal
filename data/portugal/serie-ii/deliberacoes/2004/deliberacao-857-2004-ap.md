@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 857/2004 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 24 de Março de 2004:
 
-Branca Mafalda Bell Paes de Moura Rodrigues, assistente administrativa principal do quadro de pessoal do Centro Hospitalar de Lisboa, Zona Centro, em regime de colaboração no Hospital de D. Estefânia - autorizada a cessação da licença parental a trabalhar em tempo parcial durante seis meses, com um período normal de trabalho igual a metade do tempo completo, desde 1 de Outubro de 2003, que cessará em 31 de Março de 2004, ao abrigo do disposto na alínea b) do artigo 17.º do [Decreto-Lei n.º 70/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2000-281661), de 4 de Maio, e reínicio ao regime de tempo completo (trinta e cinco horas semanais), com efeitos a 1 de Abril de 2004.
+Branca [nome], assistente administrativa principal do quadro de pessoal do Centro Hospitalar de Lisboa, Zona Centro, em regime de colaboração no Hospital de D. Estefânia - autorizada a cessação da licença parental a trabalhar em tempo parcial durante seis meses, com um período normal de trabalho igual a metade do tempo completo, desde 1 de Outubro de 2003, que cessará em 31 de Março de 2004, ao abrigo do disposto na alínea b) do artigo 17.º do [Decreto-Lei n.º 70/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2000-281661), de 4 de Maio, e reínicio ao regime de tempo completo (trinta e cinco horas semanais), com efeitos a 1 de Abril de 2004.
 
 31 de Março de 2004. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

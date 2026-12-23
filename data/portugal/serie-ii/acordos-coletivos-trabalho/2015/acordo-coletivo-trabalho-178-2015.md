@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ Em suma, por um lado o Município não necessita de uma oitava hora de trabalho 
 
 Assim, o Município de Oeiras, por forma a evitar uma externalização dos serviços, entende dever continuar a excecionar os assistentes operacionais das áreas previstas neste ACEEP do limite das 150 horas anuais de trabalho extraordinário, alargando-o até 200 horas anuais.
 
-Neste sentido, é acordada a revisão do Acordo Coletivo de Entidade Empregadora Pública n.º 7/2010, publicado no Diário da República em 4 de agosto, atualmente vigente para o Município de Oeiras, entre o Município de Oeiras, representado pelo seu Presidente, Dr. Paulo Vistas, a FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos, constituída pelo SINTAP - Sindicato dos trabalhadores da Administração Pública e de Entidades com Fins Públicos, FNE - Federação Nacional da Educação, SETAA - Sindicato da Agricultura, Alimentação e Florestas, SNE - Sindicato Nacional dos Engenheiros, SITESE - Sindicato dos Trabalhadores e Técnicos de Serviços e SINDITE - Sindicato dos Técnicos Superiores de Diagnóstico Terapêutica, neste ato representada pelos Srs. Jorge Manuel Soares Nobre dos Santos, Secretário-Geral, e José Abraão, Vice-Secretário Geral, o STE - Sindicato dos Quadros Técnicos do Estado e Entidades Com Fins Públicos, neste ato representado por Maria Helena Rodrigues, Presidente e por Jorge Alves Pereira, Vice-Presidente.
+Neste sentido, é acordada a revisão do Acordo Coletivo de Entidade Empregadora Pública n.º 7/2010, publicado no Diário da República em 4 de agosto, atualmente vigente para o Município de Oeiras, entre o Município de Oeiras, representado pelo seu Presidente, Dr. Paulo Vistas, a FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos, constituída pelo SINTAP - Sindicato dos trabalhadores da Administração Pública e de Entidades com Fins Públicos, FNE - Federação Nacional da Educação, SETAA - Sindicato da Agricultura, Alimentação e Florestas, SNE - Sindicato Nacional dos Engenheiros, SITESE - Sindicato dos Trabalhadores e Técnicos de Serviços e SINDITE - Sindicato dos Técnicos Superiores de Diagnóstico Terapêutica, neste ato representada pelos Srs. [nome], Secretário-Geral, e [nome], Vice-Secretário Geral, o STE - Sindicato dos Quadros Técnicos do Estado e Entidades Com Fins Públicos, neste ato representado por [nome], Presidente e por [nome], Vice-Presidente.
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -629,15 +631,15 @@ Pelas Associações Sindicais:
 
 Pela Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos:
 
-Jorge Manuel Nobre dos Santos, na qualidade de Secretário-Geral.
+[nome], na qualidade de Secretário-Geral.
 
-José Abraão, na qualidade de Vice-Secretário-Geral.
+[nome], na qualidade de Vice-Secretário-Geral.
 
 Pelo Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos:
 
-Maria Helena Rodrigues, na qualidade de Presidente da Direção.
+[nome], na qualidade de Presidente da Direção.
 
-Jorge Alves Pereira, na qualidade de Vice-Presidente da Direção.
+[nome], na qualidade de Vice-Presidente da Direção.
 
 Depositado em 3 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 178/2015, a fl. 58 do livro n.º 1.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 210/2003 (2.ª série)
 
-Declaração n.º 210/2003 (2.ª série). - Para os devidos efeitos se declara que Teresa Maria Custódio Teixeira, classificada em 4.º lugar, e Hélder Fernando Martins Sampaio, classificado em 13.º lugar, de entre os candidatos com vínculo à Administração Pública, não pertencentes ao quadro do Instituto de Acção Social das Forças Armadas, no concurso interno de acesso misto para assistente administrativo principal do quadro de pessoal civil do Instituto de Acção Social das Forças Armadas, aberto por aviso publicado no Diário da República, 2.ª série, n.º 14, de 17 de Janeiro de 2002, desistiram da sua nomeação.
+Declaração n.º 210/2003 (2.ª série). - Para os devidos efeitos se declara que [nome], classificada em 4.º lugar, e [nome], classificado em 13.º lugar, de entre os candidatos com vínculo à Administração Pública, não pertencentes ao quadro do Instituto de Acção Social das Forças Armadas, no concurso interno de acesso misto para assistente administrativo principal do quadro de pessoal civil do Instituto de Acção Social das Forças Armadas, aberto por aviso publicado no Diário da República, 2.ª série, n.º 14, de 17 de Janeiro de 2002, desistiram da sua nomeação.
 
 27 de Maio de 2003. - O Chefe da Repartição de Recursos Humanos, Carlos Eduardo dos Santos Costa e Melo, coronel de artilharia.

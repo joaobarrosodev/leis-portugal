@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -582,7 +584,7 @@ Em casos excecionais e caso o artista/companhia o permita, poderá ser permitida
 
 6 - É expressamente proibido fumar, consumir alimentos ou bebidas no interior no Auditório e em outros espaços de espetáculo.
 
-7 - Pedidos de informação e reservas de bilhetes através dos emails: bilheteira.cae@cm-valececambra.pt ou geral.cae@cm-valedecambra.pt e pelo telefone 256245270
+7 - Pedidos de informação e reservas de bilhetes através dos emails: bilheteira.cae@cm-valececambra.pt ou geral.cae@cm-valedecambra.pt e pelo telefone [número]
 
 8 - Os bilhetes reservados devem ser levantados até 5 dias após a reserva e até pelo menos 48h antes da hora de início do espetáculo. Após estes períodos serão automaticamente cancelados.
 
@@ -664,7 +666,7 @@ ii) Escalão B - 50 %.
 
 ###### Artigo 39.º — Informações
 
-1 - Pedidos de informação sobre bilhetes podem ser obtidos através do email: bilheteira.cae@cm-valedecambra.pt e pelo telefone 256245270
+1 - Pedidos de informação sobre bilhetes podem ser obtidos através do email: bilheteira.cae@cm-valedecambra.pt e pelo telefone [número]
 
 2 - As reservas podem ser efetuadas por telefone ou por email, indicados no número anterior.
 

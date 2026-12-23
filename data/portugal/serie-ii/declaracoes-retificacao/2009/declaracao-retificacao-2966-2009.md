@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,19 +129,19 @@ Concurso interno de ingresso para a categoria de especialista de informática do
 
 6 - Composição do júri:
 
-Presidente - Esmeralda da Conceição Tavares Carvalho, directora de serviços.
+Presidente - [nome], directora de serviços.
 
 Vogais efectivos:
 
-Maria do Céu Gomes de Freitas, técnica superior, que substituirá a presidente nas suas faltas e impedimentos.
+[nome], técnica superior, que substituirá a presidente nas suas faltas e impedimentos.
 
-Armindo Nobre Monteiro, especialista de informática do grau 3, nível 2.
+[nome], especialista de informática do grau 3, nível 2.
 
 Vogais suplentes:
 
-Irene João Saavedra Botelho Rodrigues Carpinteiro, especialista de informática do grau 3, nível 1.
+[nome], especialista de informática do grau 3, nível 1.
 
-Maria Arlete Campos Pacheco Júnior, especialista de informática do grau 2, nível 1.
+[nome], especialista de informática do grau 2, nível 1.
 
 7 - Método de selecção - concurso de prestação de provas nos termos do n.º 2, alínea a), do artigo 8.º do [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de Março.
 
@@ -161,31 +163,31 @@ Auditoria e qualidade em sistemas de informação.
 
 I) Tema «Gestão da informação e conhecimento da organização»:
 
-A Arquitectura da Gestão de Sistemas de Informação, Varajão, João Eduardo Quintela; Ed. Lisboa FCA, 1998;
+A Arquitectura da Gestão de Sistemas de Informação, Varajão, [nome]; Ed. Lisboa FCA, 1998;
 
-Strategic Planing for Information Systems, John Ward and Joe Peppard;
+Strategic Planing for Information Systems, [nome] and [nome];
 
 II) Tema «Planeamento e gestão de projectos informáticos»:
 
-Gestão de Projectos, Victor Sequeira Roldão;
+Gestão de Projectos, [nome];
 
 III) Tema «Telecomunicações e redes de comunicação de dados»:
 
-Engenharia de Redes Informáticas, Edmundo Monteiro e Fernando Boavida, FCA, 2000;
+Engenharia de Redes Informáticas, [nome], FCA, 2000;
 
-NetWork Security Essencials, Applications and Standards, William Stallings, ISBN: 0-13-016093-8, Prentice Hall;
+NetWork Security Essencials, Applications and Standards, [nome], ISBN: 0-13-016093-8, Prentice Hall;
 
 IV) Tema «Gestão e administração de sistemas, base de dados e redes de comunicações»:
 
-Tecnologia de Bases de Dados, José Luís Pereira;
+Tecnologia de Bases de Dados, [nome];
 
 V) Tema «Privacidade, segurança e integridade de sistemas de informação»:
 
-Segurança dos Sistemas e Tecnologias da Informação, Jorge Ferreira e Sebastião Alves, website da Comissão Nacional de Protecção de Dados (http://www.cnpd.pt);
+Segurança dos Sistemas e Tecnologias da Informação, [nome], website da Comissão Nacional de Protecção de Dados (http://www.cnpd.pt);
 
 VI) Tema «Auditoria e qualidade em sistemas de informação»:
 
-Auditoria e Controlo de Sistemas de Informação, Alberto Carneiro.
+Auditoria e Controlo de Sistemas de Informação, [nome].
 
 10 - Sistema de classificação final - a classificação final, expressa na escala de 0 a 20 valores, resultará da classificação obtida no método de selecção, considerando-se não aprovados os candidatos que obtenham classificação inferior a 9,5 valores.
 

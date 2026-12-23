@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,19 +87,19 @@ validation:
 
 Por meu despacho de 22 de julho de 2026, foi alterada a constituição do júri do concurso documental interno de promoção para seis lugares de Professor Associado das Áreas Disciplinares de Astronomia, Física ou Engenharia Física da Faculdade de Ciências desta Universidade, aberto pelo Edital n.º 1444/2019, publicado no Diário da República, 2.ª série, n.º 238, de 11 de dezembro, no âmbito da execução de Acórdão no âmbito do Proc. 1631/21.0BEPRT, que passa a ser a seguinte:
 
-Presidente: Professora Doutora Ana Cristina Moreira Freire, Diretora da Faculdade de Ciências da Universidade do Porto, no uso das competências delegadas pelo Despacho n.º 8944/2026, publicado no Diário da República, 2.ª série, n.º 135, de 15 de julho.
+Presidente: Professora [nome], Diretora da Faculdade de Ciências da Universidade do Porto, no uso das competências delegadas pelo Despacho n.º 8944/2026, publicado no Diário da República, 2.ª série, n.º 135, de 15 de julho.
 
 Vogais:
 
-Doutor Pedro Tonnies Gil Ferreira, Full Professor no Departamento de Física da Universidade de Oxford;
+Doutor [nome], Full Professor no Departamento de Física da Universidade de Oxford;
 
-Doutor José António de Carvalho Paixão, Professor Catedrático no Departamento de Física da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutor [nome], Professor Catedrático no Departamento de Física da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutor Luís António Ferreira Martins Dias Carlos, Professor Catedrático do Departamento de Física da Universidade de Aveiro;
+Doutor [nome], Professor Catedrático do Departamento de Física da Universidade de Aveiro;
 
-Doutor Carlos Alberto Ruivo Herdeiro, Investigador Coordenador no Departamento de Matemática da Universidade de Aveiro;
+Doutor [nome], Investigador Coordenador no Departamento de Matemática da Universidade de Aveiro;
 
-Doutor Miguel Sousa da Costa, Professor Catedrático no Departamento de Física e Astronomia da Faculdade de Ciências da Universidade do Porto.
+Doutor [nome], Professor Catedrático no Departamento de Física e Astronomia da Faculdade de Ciências da Universidade do Porto.
 
 22 de julho de 2026. - O Reitor, Prof. Doutor Pedro Nuno Teixeira.
 

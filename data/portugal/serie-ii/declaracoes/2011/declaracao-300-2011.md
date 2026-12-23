@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Torna-se público que o Secretário de Estado da Administração Local e Reforma Administrativa, por despacho de 19 de Outubro de 2011, no exercício das competências previstas no n.º 1 do artigo 3.º do [Decreto-Lei n.º 123/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2010-309323), de 12 de Novembro, e nos termos e para os efeitos previstos nos artigos 1.º, 2.º, 3.º e 7.º, todos do mesmo decreto-lei, sob proposta da AR-Águas do Ribatejo, EIM, com os fundamentos de facto e de direito expostos na IT n.º I-001099-2011, de 30 de Setembro de 2011, da Direcção-Geral das Autarquias Locais, e tendo em consideração os documentos constantes do processo n.º 13.037.11/DMAJ, daquela Direcção-Geral, onde podem ser consultados, determinou o seguinte:
 
-1 - Ficam oneradas, de modo permanente e com carácter urgente, pela constituição de servidão administrativa de aqueduto público subterrâneo para "Construção da Rede de Drenagem de Paço dos Negros, incluída no Subsistema de Saneamento de Paço dos Negros", as parcelas de terreno identificadas no mapa seguinte:
+1 - Ficam oneradas, de modo permanente e com carácter urgente, pela constituição de servidão administrativa de aqueduto público subterrâneo para "Construção da Rede de Drenagem de [nome], incluída no Subsistema de Saneamento de [nome]", as parcelas de terreno identificadas no mapa seguinte:
 
 Mapa de concretização dos bens a sujeitar a servidão administrativa
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,15 +91,15 @@ validation:
 
 Por ter saído com inexatidão no [Aviso (extrato) n.º 9558/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/9558-2025-914375272) intitulado «Conclusão de vários períodos experimentais com sucesso», publicado no Diário da República, 2.ª série, n.º 70, de 9 de abril de 2025, retifica-se que onde se lê:
 
-«Mauro André Monteiro Pereira, assistente técnico na área administrativa, com 14,00 valores, homologada a 05 de maio de 2024;
+«[nome], assistente técnico na área administrativa, com 14,00 valores, homologada a 05 de maio de 2024;
 
-Marisa Isabel Martins Silva, assistente operacional na área de apoio de eventos, com 14,00 valores, homologada a 02 de julho de 2024;»
+[nome], assistente operacional na área de apoio de eventos, com 14,00 valores, homologada a 02 de julho de 2024;»
 
 deve ler-se:
 
-«Mauro André Monteiro Pereira, assistente operacional na área administrativa, com 14,00 valores, homologada a 05 de maio de 2024;
+«[nome], assistente operacional na área administrativa, com 14,00 valores, homologada a 05 de maio de 2024;
 
-Marisa Isabel Martins Silva, assistente técnica na área de apoio de eventos, com 14,00 valores, homologada a 02 de julho de 2024;»
+[nome], assistente técnica na área de apoio de eventos, com 14,00 valores, homologada a 02 de julho de 2024;»
 
 17 de setembro de 2025. - A Vereadora do Pelouro dos Recursos Humanos, Ana Maduro, Dr.ª
 

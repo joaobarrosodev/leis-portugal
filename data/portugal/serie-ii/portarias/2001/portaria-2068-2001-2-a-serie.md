@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 2068/2001 (2.ª série)
 
-Portaria n.º 2068/2001 (2.ª série). - Por portaria de 16 de Novembro de 2001 e ao abrigo da alínea b) do artigo 212.º do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, é promovido, por antiguidade, ao posto de tenente-coronel, em conformidade com o previsto na alínea e) do artigo 198.º do mesmo Estatuto, o major do SAM (840056) João Carlos Santos Carvalho (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 116.º e 204.º do mencionado Estatuto, a contar de 12 de Julho de 2001, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o disposto na alínea b) do n.º 1 do artigo 125.º do EMGNR, em consequência de vacatura resultante da promoção ao posto imediato do tenente-coronel do SAM (940002) Manuel Simões Neto, ficando colocado na lista de antiguidade do seu posto e quadro à esquerda do tenente-coronel do SAM (720135) Jorge Severiano Pinto Coutinho.
+Portaria n.º 2068/2001 (2.ª série). - Por portaria de 16 de Novembro de 2001 e ao abrigo da alínea b) do artigo 212.º do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, é promovido, por antiguidade, ao posto de tenente-coronel, em conformidade com o previsto na alínea e) do artigo 198.º do mesmo Estatuto, o major do SAM ([número]) [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 116.º e 204.º do mencionado Estatuto, a contar de 12 de Julho de 2001, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o disposto na alínea b) do n.º 1 do artigo 125.º do EMGNR, em consequência de vacatura resultante da promoção ao posto imediato do tenente-coronel do SAM ([número]) [nome], ficando colocado na lista de antiguidade do seu posto e quadro à esquerda do tenente-coronel do SAM ([número]) [nome].
 
 20 de Novembro de 2001. - O Chefe do Estado-Maior, Abílio José Barbosa Monteiro de Macedo, major-general.

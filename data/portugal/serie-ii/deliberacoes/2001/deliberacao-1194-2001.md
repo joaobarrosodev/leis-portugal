@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1194/2001
 
-Deliberação n.º 1194/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisado o parecer/GJU/57, de 6 de Fevereiro de 2001, da Comissão de Avaliação de Transferências, relativo ao pedido de transferência da Farmácia Silva Fernandes, sita na Rua da Escola Velha, na localidade e freguesia de Golpilheira, concelho da Batalha, distrito de Leiria, formulado em 17 de Novembro de 1999, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro:
+Deliberação n.º 1194/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisado o parecer/GJU/57, de 6 de Fevereiro de 2001, da Comissão de Avaliação de Transferências, relativo ao pedido de transferência da Farmácia [nome], sita na Rua da Escola Velha, na localidade e freguesia de Golpilheira, concelho da Batalha, distrito de Leiria, formulado em 17 de Novembro de 1999, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro:
 
 Considerando que:
 
@@ -104,6 +106,6 @@ Que foram ouvidas a ARS e a câmara municipal interessadas, tendo os respectivos
 
 Na Golpilheira existe uma extensão do centro de saúde e que no caso de o pedido ser deferido a população da freguesia fica desprovida de cobertura farmacêutica;
 
-delibera indeferir o pedido de transferência da Farmácia Silva Fernandes para a Rua de Nossa Senhora de Fátima, 4, localidade de São Mamede, freguesia de São Mamede, concelho da Batalha, distrito de Leiria, ao abrigo do n.º 16.º, n.os 4 e 6 da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, conjugado com o artigo 50.º, n.º 2, do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968.
+delibera indeferir o pedido de transferência da Farmácia [nome] para a Rua de Nossa Senhora de Fátima, 4, localidade de São Mamede, freguesia de São Mamede, concelho da Batalha, distrito de Leiria, ao abrigo do n.º 16.º, n.os 4 e 6 da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, conjugado com o artigo 50.º, n.º 2, do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968.
 
 12 de Julho de 2001. - Pelo Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

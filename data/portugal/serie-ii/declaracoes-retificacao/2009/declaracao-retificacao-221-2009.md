@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Declaração de rectificação n.º 221/2009
 
-Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série n.º 6 de 9 de Janeiro de 2009, deliberação (extracto) n.º 43/2009, rectifica-se que onde se lê: "António Manuel Almeida Tavares Sequeira nomeado definitivamente, Enfermeiro Especialista do quadro da Unidade Local de Saúde Guarda, E.P.E escalão 1 índice 153," deve ler-se "António Manuel Almeida Tavares Sequeira, nomeado definitivamente, Enfermeiro Especialista do quadro da Unidade Local de Saúde Guarda, E.P.E escalão 2 índice 160".
+Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série n.º 6 de 9 de Janeiro de 2009, deliberação (extracto) n.º 43/2009, rectifica-se que onde se lê: "[nome] nomeado definitivamente, Enfermeiro Especialista do quadro da Unidade Local de Saúde Guarda, E.P.E escalão 1 índice 153," deve ler-se "[nome], nomeado definitivamente, Enfermeiro Especialista do quadro da Unidade Local de Saúde Guarda, E.P.E escalão 2 índice 160".
 
 19 de Janeiro de 2009. - O Presidente do Conselho de Administração, Fernando Monteiro Girão.

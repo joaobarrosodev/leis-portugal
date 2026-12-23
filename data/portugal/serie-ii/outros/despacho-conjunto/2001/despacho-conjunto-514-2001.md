@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Despacho Conjunto n.º 514/2001
 
-Despacho conjunto n.º 514/2001. - Considerando que o agente Carlos Manuel Guerreiro Jacinto, oriundo da Direcção dos Serviços de Portos, Caminhos de Ferro e Transportes da Província de Moçambique, foi afecto à Direcção-Geral da Administração Pública pelo despacho conjunto n.º 399/99, de 13 de Abril, publicado no Diário da República, 2.ª série, n.º 108, de 10 de Maio de 1999, ao abrigo da alínea c) do artigo 2.º, conjugado com o artigo 3.º, ambos do [Decreto-Lei n.º 13/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-1997-533395), de 17 de Janeiro;
+Despacho conjunto n.º 514/2001. - Considerando que o agente [nome], oriundo da Direcção dos Serviços de Portos, Caminhos de Ferro e Transportes da Província de Moçambique, foi afecto à Direcção-Geral da Administração Pública pelo despacho conjunto n.º 399/99, de 13 de Abril, publicado no Diário da República, 2.ª série, n.º 108, de 10 de Maio de 1999, ao abrigo da alínea c) do artigo 2.º, conjugado com o artigo 3.º, ambos do [Decreto-Lei n.º 13/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-1997-533395), de 17 de Janeiro;
 
 Considerando que, por despacho desta Direcção-Geral de 27 de Junho de 2000, foi autorizada a sua requisição pelo prazo de seis meses, nos termos da alínea b) do n.º 1 do artigo 7.º do [Decreto-Lei n.º 13/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-1997-533395), de 17 de Janeiro, que teve início em 1 de Agosto de 2000, com vista à sua integração em lugar do quadro de pessoal do ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo, que se considera automaticamente criado, a extinguir quando vagar, na categoria de técnico superior de 2.ª classe;
 
@@ -104,12 +106,12 @@ Assim:
 
 Ao abrigo do disposto nos artigos 5.º, 7.º e 8.º do [Decreto-Lei n.º 13/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-1997-533395), de 17 de Janeiro, e no n.º 5 do artigo 16.º do [Decreto-Lei n.º 493/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/493-1999-684843), de 18 de Novembro, determina-se:
 
-1 - A reclassificação de Carlos Manuel Guerreiro Jacinto para a categoria de técnico superior de 2.ª classe do quadro de pessoal do ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo, na seguinte situação jurídico-funcional:
+1 - A reclassificação de [nome] para a categoria de técnico superior de 2.ª classe do quadro de pessoal do ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo, na seguinte situação jurídico-funcional:
 
 Nome ... Carreira ... Categoria ... Escalão ... Índice
 
-Carlos Manuel Guerreiro Jacinto ... Técnico superior ... Técnico superior de 2.ª classe ... 1 ... 400
+[nome] ... Técnico superior ... Técnico superior de 2.ª classe ... 1 ... 400
 
 2 - A reclassificação produz efeitos a 1 de Agosto de 2000.
 
-17 de Maio de 2001. - Pelo Presidente do Conselho Directivo do Ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo, o Adjunto do Administrador-Delegado Regional de Lisboa e Vale do Tejo, J. Cardoso dos Santos. - Pelo Director-Geral da Administração Pública, o Subdirector-Geral, J. E. Lopes Luís.
+17 de Maio de 2001. - Pelo Presidente do Conselho Directivo do Ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo, o Adjunto do Administrador-Delegado Regional de Lisboa e Vale do Tejo, J. Cardoso dos Santos. - Pelo Director-Geral da Administração Pública, o Subdirector-Geral, [nome].

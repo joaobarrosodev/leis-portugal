@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2117/2013
 
-Por deliberação do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E. de 22 de outubro de 2013 foi autorizada a acumulação de funções privadas à Sr.ª enfermeira Teresa Cristina Beja Salgado Piedade, ao abrigo do artigo 28.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27/02.
+Por deliberação do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E. de 22 de outubro de 2013 foi autorizada a acumulação de funções privadas à Sr.ª enfermeira [nome], ao abrigo do artigo 28.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27/02.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

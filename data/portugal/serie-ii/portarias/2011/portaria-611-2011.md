@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3285564:por
 title: Portaria n.º 611/2011
 short_title: null
-summary: Concessão da medalha da defesa nacional de 1.ª classe à licenciada Maria Isabel Lopes Afonso Pereira Leitão
+summary: Concessão da medalha da defesa nacional de 1.ª classe à licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ validation:
 
 # Portaria n.º 611/2011
 
-Louvo a Dr.ª Maria Isabel Lopes Afonso Pereira Leitão pela forma dedicada, competente e exemplar, como tem vindo a exercer as funções de secretária-geral do Ministério da Defesa Nacional.
+Louvo a Dr.ª [nome] pela forma dedicada, competente e exemplar, como tem vindo a exercer as funções de secretária-geral do Ministério da Defesa Nacional.
 
 A Secretaria-Geral, sob sua direcção, tem vindo a assegurar a concepção, execução e coordenação no âmbito do planeamento e gestão dos recursos humanos, financeiros e patrimoniais do Ministério da Defesa Nacional, assegurando ainda o apoio administrativo, protocolar e de informação e relações públicas aos Gabinetes do Ministro da Defesa Nacional e do Secretário de Estado da Defesa Nacional e dos Assuntos do Mar, de modo muito eficaz.
 
-Sustentada nos seus elevados conhecimentos, e sob a direcção da Dr.ª Isabel Leitão, a Secretaria-Geral assegurou o planeamento relativo às previsões orçamentais e à gestão financeira do ministério, bem como a coordenação da execução do orçamento do Ministério da Defesa Nacional, mantendo sempre uma permanente, rigorosa e actualizada informação sobre os níveis de execução.
+Sustentada nos seus elevados conhecimentos, e sob a direcção da Dr.ª [nome], a Secretaria-Geral assegurou o planeamento relativo às previsões orçamentais e à gestão financeira do ministério, bem como a coordenação da execução do orçamento do Ministério da Defesa Nacional, mantendo sempre uma permanente, rigorosa e actualizada informação sobre os níveis de execução.
 
-Mercê do seu sentido de responsabilidade, a Dr.ª Isabel Leitão dedicou igualmente todo o seu esforço, com excelentes resultados, na análise e validação da informação de suporte à decisão em matéria de aquisição de bens e serviços no âmbito da defesa nacional.
+Mercê do seu sentido de responsabilidade, a Dr.ª [nome] dedicou igualmente todo o seu esforço, com excelentes resultados, na análise e validação da informação de suporte à decisão em matéria de aquisição de bens e serviços no âmbito da defesa nacional.
 
-A par das suas qualidades profissionais, enorme disponibilidade, rigor técnico e superior capacidade de gestão, merecem também especial menção as características pessoais de ponderação e afabilidade evidenciadas pela Dr.ª Maria Isabel Lopes Afonso Pereira Leitão, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+A par das suas qualidades profissionais, enorme disponibilidade, rigor técnico e superior capacidade de gestão, merecem também especial menção as características pessoais de ponderação e afabilidade evidenciadas pela Dr.ª [nome], contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 1.ª classe, à Dr.ª Maria Isabel Lopes Afonso Pereira Leitão.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 1.ª classe, à Dr.ª [nome].
 
 16 de Junho de 2011. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

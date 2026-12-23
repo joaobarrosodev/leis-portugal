@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Deliberação n.º 273/2005. - Considerando que a sociedade PROSPA - Laboratórios Farmacêuticos, S. A., com sede social na Rua do Proletariado, 15-C, 2795-648 Carnaxide, é detentora do alvará de armazém de medicamentos especializados e anexos, concedido ao abrigo do disposto nos artigos 99.º e 100.º do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968, com o registo n.º 1071, de 21 de Janeiro de 1986, para as instalações sitas na Rua de Passos Manuel, 40, Porto, e detentora do alvará de armazém de medicamentos concedido ao abrigo do disposto nos artigos 99.º e 100.º do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968, com o registo n.º 1257, de 3 de Março de 1993, para as instalações sitas na Rua do Proletariado, 15-C, 2795-648 Carnaxide;
 
-Considerando que a sociedade PROSPA - Laboratórios Farmacêuticos, S. A., requereu a obtenção da autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, para as instalações sitas na Rua do Proletariado, 15-C, 2795-648 Carnaxide, tendo sido concedida a autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano para a morada sita na Rua do Proletariado, 15-C, 2795-648 Carnaxide;
+Considerando que a sociedade PROSPA - Laboratórios Farmacêuticos, S. A., requereu a obtenção da autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, para as instalações sitas na Rua do Proletariado, 15-C, 2795-648 Carnaxide, tendo sido concedida a autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano para a morada sita na Rua [morada], [morada] Carnaxide;
 
 Considerando que a sociedade PROSPA - Laboratórios Farmacêuticos, S. A., não requereu a obtenção de autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, para as instalações sitas na Rua de Passos Manuel, 40, Porto, e não pretende exercer a actividade de distribuição por grosso de medicamento sde uso humano nas referidas instalações:
 

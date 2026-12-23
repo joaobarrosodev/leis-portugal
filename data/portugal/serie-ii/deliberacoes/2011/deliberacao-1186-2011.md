@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1186/2011
 
-Ana de Lurdes Martins Coelho, directora do Departamento de Administração e Finanças, no uso dos poderes que me foram subdelegados pelo Sr. Director Municipal de Administração Geral, através do seu Despacho n.º 5/DMAG/2009 de 12 de Novembro de 2009, torno público que:
+[nome], directora do Departamento de Administração e Finanças, no uso dos poderes que me foram subdelegados pelo Sr. Director Municipal de Administração Geral, através do seu Despacho n.º 5/DMAG/2009 de 12 de Novembro de 2009, torno público que:
 
 A Câmara Municipal de Almada na sua reunião de 16 de Fevereiro de 2011, deliberou, ao abrigo do disposto no artigo 12.º, n.º 3, do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de Outubro:
 
@@ -104,27 +106,27 @@ Neste contexto e em cumprimento do seu dever de dar execução às referidas del
 
 1 - Propor que a equipa multidisciplinar "Assessoria, Sistemas de Gestão e Inovação" seja constituída por:
 
-Eng. Joaquim Fonseca
+Eng. [nome]
 
-Dra. Catarina Duarte
+Dra. [nome]
 
-Dra. Rosa Afonso
+Dra. [nome]
 
-Eng. José Ceia
+Eng. [nome]
 
-Eng. Teresa Rocha
+Eng. [nome]
 
-Eng. Pedro Duque
+Eng. [nome]
 
-Dra. Paula Castro
+Dra. [nome]
 
-Susana Montalvo
+[nome]
 
-Elisa Matos
+[nome]
 
-Teresa Gomes
+[nome]
 
-1.1 - Que o trabalhador Joaquim Fonseca, cujo curriculum vitae se anexa, seja designado chefe da equipa;
+1.1 - Que o trabalhador [nome], cujo curriculum vitae se anexa, seja designado chefe da equipa;
 
 1.2 - Solicitar à Sra. Presidente da CMA que submeta a proposta indicada no ponto anterior à aprovação da Câmara Municipal.
 

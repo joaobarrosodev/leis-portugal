@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Ricardo Gonçalves Ribeiro Gonçalves, Presidente da Câmara Municipal de Santar
 
 Pela associação sindical:
 
-Mandatário e Secretário-Geral do Sindicato dos Trabalhadores da Administração Pública e Entidades com Fins Públicos, José Joaquim Abraão; Mandatário e Membro do Secretariado Nacional do Sindicato dos Trabalhadores da Administração Pública e Entidades com Fins Públicos, Joaquim Grácio Morgado;
+Mandatário e Secretário-Geral do Sindicato dos Trabalhadores da Administração Pública e Entidades com Fins Públicos, [nome]; Mandatário e Membro do Secretariado Nacional do Sindicato dos Trabalhadores da Administração Pública e Entidades com Fins Públicos, [nome];
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -435,9 +437,9 @@ Pela Associação Sindical:
 
 Pelo Sindicato dos Trabalhadores da Administração Pública e Entidades com Fins Públicos:
 
-José Joaquim Abraão, Mandatário e Secretário-Geral do Sindicato dos Trabalhadores da Administração Pública e Entidades com Fins Públicos.
+[nome], Mandatário e Secretário-Geral do Sindicato dos Trabalhadores da Administração Pública e Entidades com Fins Públicos.
 
-Joaquim Grácio Morgado, Mandatário e Membro do Secretariado Nacional do Sindicato dos Trabalhadores da Administração Pública e Entidades com Fins Públicos.
+[nome], Mandatário e Membro do Secretariado Nacional do Sindicato dos Trabalhadores da Administração Pública e Entidades com Fins Públicos.
 
 Depositado em 5 de fevereiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 99/2016, a fls. 17 do livro n.º 2.
 

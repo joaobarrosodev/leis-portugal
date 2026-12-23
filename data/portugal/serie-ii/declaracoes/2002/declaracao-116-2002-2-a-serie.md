@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ Declaração n.º 116/2002 (2.ª série). - Nos termos do artigo 3.º do [Decret
 
 A Associação Filarmónica e Banda Juvenil de Magueija, com sede em Magueija, Lamego;
 
-A Comissão de Melhoramentos de Sobral Gordo, com sede em São José, Lisboa.
+A Comissão de Melhoramentos de [nome], com sede em São José, Lisboa.
 
 15 de Abril de 2002. - O Secretário-Geral, Alexandre Figueiredo.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:214926186:por
 title: Portaria n.º 309/2023
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional de 2.ª classe à fisioterapeuta especialista Irene Maria Candeias Trindade
-  da Gama Higgs
+summary: Louva e concede a Medalha da Defesa Nacional de 2.ª classe à fisioterapeuta especialista [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Portaria n.º 309/2023
 
-Louvo, por proposta do presidente do conselho diretivo do Instituto de Ação Social das Forças Armadas (IASFA), a fisioterapeuta especialista Irene Maria Candeias Trindade da Gama Higgs pela elevada competência técnico-profissional, relevantes qualidades pessoais e pelos serviços de reconhecido e elevado mérito que prestou ao Serviço de Apoio Médico do Centro de Apoio Social de Oeiras (CASOeiras) e ao IASFA, ao longo de mais de 42 anos de serviço.
+Louvo, por proposta do presidente do conselho diretivo do Instituto de Ação Social das Forças Armadas (IASFA), a fisioterapeuta especialista [nome] pela elevada competência técnico-profissional, relevantes qualidades pessoais e pelos serviços de reconhecido e elevado mérito que prestou ao Serviço de Apoio Médico do Centro de Apoio Social de Oeiras (CASOeiras) e ao IASFA, ao longo de mais de 42 anos de serviço.
 
 Iniciou a sua atividade no CASOeiras a 1 de dezembro de 1980 e desde muito cedo se evidenciou pela sua personalidade determinada e pelas suas qualidades pessoais e humanas imprescindíveis ao melhor desempenho das funções de fisioterapeuta, que conjugava com uma esmerada educação, por todos reconhecida, extrema lealdade, discrição, alto espírito de cooperação e capacidade de trabalho, que já nessa época a apontavam como uma profissional de eleição, de enorme gabarito e de elevado potencial.
 
@@ -101,9 +102,9 @@ A vasta experiência profissional e os relevantes conhecimentos técnico-profiss
 
 Assinala-se ainda o sentido de altruísmo, exemplar dedicação e profissionalismo que evidenciou ao longo do difícil período que o CASOeiras viveu durante a pandemia da COVID-19, virtudes que ficaram bem patentes pela iniciativa que promoveu com a sua equipa de contribuir diariamente para a desinfeção nos pisos da Unidade Funcional 2, enquanto a área que chefiava teve de se manter encerrada, colaborando desta forma para ajudar e reforçar as condições de mitigação de possíveis contágios dentro da ERPI do CASOeiras, contribuindo, assim, para a segurança dos residentes e demais colaboradores.
 
-Face ao anteriormente exposto, é de toda a justiça reconhecer publicamente as excecionais qualidades pessoais, elevada competência técnico-profissional e o extraordinário desempenho evidenciados pela fisioterapeuta especialista Irene Maria Candeias Trindade da Gama Higgs, que a qualificam como uma profissional de elevada craveira e um exemplo de dedicação ao serviço e à causa pública, devendo os serviços por si prestados ser considerados relevantes e de elevado mérito, e como tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Instituto de Ação Social das Forças Armadas e do Ministério da Defesa Nacional.
+Face ao anteriormente exposto, é de toda a justiça reconhecer publicamente as excecionais qualidades pessoais, elevada competência técnico-profissional e o extraordinário desempenho evidenciados pela fisioterapeuta especialista [nome], que a qualificam como uma profissional de elevada craveira e um exemplo de dedicação ao serviço e à causa pública, devendo os serviços por si prestados ser considerados relevantes e de elevado mérito, e como tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Instituto de Ação Social das Forças Armadas e do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea b) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua atual redação, concedo a Medalha da Defesa Nacional de 2.ª classe à fisioterapeuta especialista Irene Maria Candeias Trindade da Gama Higgs.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea b) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua atual redação, concedo a Medalha da Defesa Nacional de 2.ª classe à fisioterapeuta especialista [nome].
 
 9 de junho de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

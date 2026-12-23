@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,7 +160,7 @@ f) Outras instituições.
 
 4 - A data limite para as inscrições é deliberada pelo executivo da Junta de Freguesia;
 
-5 - As inscrições são feitas presencialmente na Junta de Freguesia de Porto Moniz no horário de expediente, ou através do endereço de email fregmoniz@gmail.com;
+5 - As inscrições são feitas presencialmente na Junta de Freguesia de Porto Moniz no horário de expediente, ou através do endereço de email [número];
 
 6 - A validação da inscrição nestes concursos fica sujeita a uma confirmação por parte do executivo desta Junta, em função do cumprimento dos requisitos estabelecidos no presente regulamento.
 

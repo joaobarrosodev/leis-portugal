@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter sido publicado com inexatidões materiais o [Mapa n.º 49/2025](https://diariodarepublica.pt/dr/detalhe/mapa/49-2025-937675892), no Diário da República, 2.ª série, n.º 190, de 2 de outubro de 2025, identificador 319587319, declara-se:
 
-1 - Na página 2, onde se lê «A segunda funcionária, que desempenha funções administrativas genéricas, reside em Penhalonga e já exercia funções nesse polo antes da agregação, o que permite uma maior estabilidade funcional e operacional» deve ler-se «A segunda funcionária, que desempenha funções administrativas genéricas, reside em Penha Longa e possui vasta experiência profissional, o que contribui para uma maior estabilidade funcional e operacional».
+1 - Na página 2, onde se lê «A segunda funcionária, que desempenha funções administrativas genéricas, reside em [morada] e já exercia funções nesse polo antes da agregação, o que permite uma maior estabilidade funcional e operacional» deve ler-se «A segunda funcionária, que desempenha funções administrativas genéricas, reside em Penha Longa e possui vasta experiência profissional, o que contribui para uma maior estabilidade funcional e operacional».
 
 2 - No mapa vi, a universalidade «Independente Clube de Pesca Desportiva de Penhalonga», incluída em Penha Longa, deve considerar-se integrada em Paços de Gaiolo, mantendo-se os restantes elementos.
 

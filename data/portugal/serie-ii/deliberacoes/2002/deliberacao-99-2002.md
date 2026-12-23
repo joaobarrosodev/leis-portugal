@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 99/2002. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 17 de Janeiro de 2002:
 
-António Luciano da Costa Reis Monteiro Pacheco, Manuela Cristina do Vale Teixeira e Pedro Miguel Noronha Lopes Dias, técnicos superiores de 2.ª classe do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeados para o mesmo quadro para a categoria de técnico superior de 1.ª classe, encontrando-se posicionados no índice 415, escalão 2, ficando com a presente nomeação remunerados pelo índice 460, escalão 1, considerando-se exonerados dos anteriores lugares a partir da data da aceitação do novo lugar.
+[nome], [nome], técnicos superiores de 2.ª classe do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeados para o mesmo quadro para a categoria de técnico superior de 1.ª classe, encontrando-se posicionados no índice 415, escalão 2, ficando com a presente nomeação remunerados pelo índice 460, escalão 1, considerando-se exonerados dos anteriores lugares a partir da data da aceitação do novo lugar.
 
-Ilda Manuel Macedo Leão Ferreira da Silva Correia de Carvalho, técnica superior de 1.ª classe, índice 460, escalão 1, do quadro de pessoal do Centro Distrital de Solidariedade e Segurança Social do Porto - nomeada para o quadro do Instituto de Gestão Financeira de Segurança Social, para a categoria de técnico superior de 1.ª classe, índice 460, escalão 1, considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar.
+[nome], técnica superior de 1.ª classe, índice 460, escalão 1, do quadro de pessoal do Centro Distrital de Solidariedade e Segurança Social do Porto - nomeada para o quadro do Instituto de Gestão Financeira de Segurança Social, para a categoria de técnico superior de 1.ª classe, índice 460, escalão 1, considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -611,15 +613,15 @@ Pelas Associações Sindicais:
 
 Pelo STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos:
 
-Maria Helena Rodrigues, na qualidade de Presidente do STE.
+[nome], na qualidade de Presidente do STE.
 
-Jorge Alves Pereira, na qualidade de dirigente mandatado pela Direção.
+[nome], na qualidade de dirigente mandatado pela Direção.
 
 Pela FESAP, Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos:
 
-Jorge Nobre dos Santos, Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos.
+[nome], Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos.
 
-José Joaquim Abraão, Vice-Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário.
+[nome], Vice-Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos, na qualidade de mandatário.
 
 Depositado em 16 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 428/2015, a fls. 92 do Livro n.º 1.
 

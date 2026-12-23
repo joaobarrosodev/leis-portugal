@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,17 +94,17 @@ Presidente do júri - engenheiro Humberto da Silva Marques, vereador em regime d
 
 1.º vogal efectivo - Dr. Telmo Henrique Correia Daniel Faria, professor universitário e investigador e presidente da Câmara Municipal de Óbidos. 2.º vogal efectivo - vereador em regime de permanência da Câmara Municipal de Óbidos, Pedro José de Barros Félix.
 
-1.º vogal suplente - Dr. Paulo Manuel Timóteo Leandro.
+1.º vogal suplente - Dr. [nome].
 
-2.º vogal suplente - Dr.ª Dina Fernanda Pereira Vieira Luiz Gomes, directora do Departamento de Gestão Urbanística e Ambiente, da Câmara Municipal de Santarém.»
+2.º vogal suplente - Dr.ª [nome], directora do Departamento de Gestão Urbanística e Ambiente, da Câmara Municipal de Santarém.»
 
 deve ler-se:
 
 «Presidente do júri: Dr. Telmo Henrique Correia Daniel Faria, presidente da Câmara Municipal de Óbidos.
 
-1.º vogal efectivo - Dr. Acácio Cunha, director de departamento do Munícipio de Torres Vedras.
+1.º vogal efectivo - Dr. [nome], director de departamento do Munícipio de Torres Vedras.
 
-2.º vogal efectivo - Doutora Maria da Conceição da Silva Pequito Teixeira, professora auxiliar no Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa, nas áreas da Ciência Política, Sociologia, Relações Internacionais e Administração Pública.
+2.º vogal efectivo - Doutora [nome], professora auxiliar no Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa, nas áreas da Ciência Política, Sociologia, Relações Internacionais e Administração Pública.
 
 1.º vogal suplente - engenheiro Humberto da Silva Marques, vereador em regime de permanência da Câmara Municipal de Óbidos (que substituirá o presidente do júri nas suas faltas e impedimentos).
 

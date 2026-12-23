@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:920033065:por
 title: Deliberação n.º 721/2025
 short_title: null
-summary: Delegação de competências do conselho geral no vogal tesoureiro, Dr. André Matias de Almeida.
+summary: Delegação de competências do conselho geral no vogal tesoureiro, Dr. [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 721/2025
 
-O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 8 de maio de 2025, deliberou, por unanimidade, ao abrigo das disposições conjugadas do n.º 1, do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e do n.º 2, do artigo 46.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 9 de setembro, com a redação que lhe foi conferida pela [Lei n.º 6/2024](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), de 19 de janeiro, delegar no Senhor Vogal Tesoureiro do Conselho Geral, Dr. André Matias de Almeida, com a faculdade de subdelegar, a competência conferida ao Conselho Geral pela alínea t), do n.º 1, do artigo 46.º do EOA, para cobrar as receitas gerais da Ordem dos Advogados, quando a cobrança não pertença aos Conselhos Regionais ou às Delegações, e as dos Institutos pertencentes à Ordem dos Advogados, podendo, para esse fim, outorgar acordos de pagamento, bem como, emitir certidões de dívida de quotas nos termos do n.º 5, do artigo 180.º do EOA.
+O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 8 de maio de 2025, deliberou, por unanimidade, ao abrigo das disposições conjugadas do n.º 1, do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e do n.º 2, do artigo 46.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 9 de setembro, com a redação que lhe foi conferida pela [Lei n.º 6/2024](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), de 19 de janeiro, delegar no Senhor Vogal Tesoureiro do Conselho Geral, Dr. [nome], com a faculdade de subdelegar, a competência conferida ao Conselho Geral pela alínea t), do n.º 1, do artigo 46.º do EOA, para cobrar as receitas gerais da Ordem dos Advogados, quando a cobrança não pertença aos Conselhos Regionais ou às Delegações, e as dos Institutos pertencentes à Ordem dos Advogados, podendo, para esse fim, outorgar acordos de pagamento, bem como, emitir certidões de dívida de quotas nos termos do n.º 5, do artigo 180.º do EOA.
 
 27 de maio de 2025. - O Presidente do Conselho Geral, João Massano.
 

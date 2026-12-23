@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,13 +126,13 @@ Em face desse regime legal e de acordo com o previsto na [Lei n.º 59/2008](http
 
 Pela entidade empregadora pública
 
-Nuno Filipe André Gaudêncio, Presidente da Junta de Freguesia de Odivelas,
+[nome], Presidente da Junta de Freguesia de Odivelas,
 
 Pelas associações sindicais
 
-Alexandra Margarida Rebeca Vital e João Carlos Quintino Samina Coelho, em representação do STAL - Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas e Afins;
+[nome], em representação do STAL - Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas e Afins;
 
-Jorge Manuel Soares Nobre dos Santos e José Joaquim Abraão, em representação da FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos; SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, SPZN - Sindicato dos Professores Zona Norte, SPZC - Sindicatos dos Professores Zona Centro, SNEET - Sindicato Nacional dos Engenheiros, Engenheiros Técnicos e Arquitectos, SOJ - Sindicato dos Oficiais de Justiça, SETAA - Sindicato da Agricultura, Alimentação e Florestas, SINAPE - Sindicato Nacional dos Profissionais da Educação, STAAE Zona Centro - Sindicato dos Técnicos Superiores, Assistentes e Auxiliares de Educação da Zona Centro, STAAE Zona Sul e RA - Sindicato dos Técnicos Administrativos e Auxiliares de Educação da Zona Sul e Regiões Autónomas, STAAE Zona Norte - Sindicato dos Técnicos Superiores, Assistentes e Auxiliares de Educação da Zona Norte, SDPA - Sindicato Democrático dos Professores dos Açores, SINDITE - Sindicato dos Técnicos Superiores de Diagnóstico e Terapêutica, SINDEP - Sindicato Nacional e Democrático dos Professores.
+[nome], em representação da FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos; SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, SPZN - Sindicato dos Professores Zona Norte, SPZC - Sindicatos dos Professores Zona Centro, SNEET - Sindicato Nacional dos Engenheiros, Engenheiros Técnicos e Arquitectos, SOJ - Sindicato dos Oficiais de Justiça, SETAA - Sindicato da Agricultura, Alimentação e Florestas, SINAPE - Sindicato Nacional dos Profissionais da Educação, STAAE Zona Centro - Sindicato dos Técnicos Superiores, Assistentes e Auxiliares de Educação da Zona Centro, STAAE Zona Sul e RA - Sindicato dos Técnicos Administrativos e Auxiliares de Educação da Zona Sul e Regiões Autónomas, STAAE Zona Norte - Sindicato dos Técnicos Superiores, Assistentes e Auxiliares de Educação da Zona Norte, SDPA - Sindicato Democrático dos Professores dos Açores, SINDITE - Sindicato dos Técnicos Superiores de Diagnóstico e Terapêutica, SINDEP - Sindicato Nacional e Democrático dos Professores.
 
 Doravante designadas partes, quando referidas conjuntamente.
 
@@ -520,21 +522,21 @@ Odivelas, 31 de março de 2014.
 
 Pelo Empregador Público:
 
-Nuno Filipe André Gaudêncio, Presidente da Junta de Freguesia de Odivelas.
+[nome], Presidente da Junta de Freguesia de Odivelas.
 
 Pelas Associações Sindicais:
 
 Pelo STAL - Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas, concessionárias e Afins:
 
-Alexandra Margarida Rebeca Vital, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
-João Carlos Quintino Samina Coelho, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Pela FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos:
 
-Jorge Nobre dos Santos, Secretário-Geral da FESAP.
+[nome], Secretário-Geral da FESAP.
 
-José Joaquim Abraão, Vice-Secretário-Geral da FESAP.
+[nome], Vice-Secretário-Geral da FESAP.
 
 Depositado em 18 de abril de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 185/ 2016, a fls. 30, do Livro n.º 2.
 

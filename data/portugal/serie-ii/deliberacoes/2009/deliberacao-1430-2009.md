@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1430/2009
 
-Por proposta da Direcção Clínica o Conselho de Administração do Hospital Distrital da Figueira da Foz, EPE, deliberou na sua reunião de 07/05/2009, nomear Chefe de Equipa do Serviço de Urgência, com efeitos reportados a 1 de Maio de 2009 a Dr.ª Anabela Cristina Damião Neves Trincão de Oliveira, Assistente Graduada de Anestesiologia. (Isento de fiscalização do Tribunal de Contas)
+Por proposta da Direcção Clínica o Conselho de Administração do Hospital Distrital da Figueira da Foz, EPE, deliberou na sua reunião de 07/05/2009, nomear Chefe de Equipa do Serviço de Urgência, com efeitos reportados a 1 de Maio de 2009 a Dr.ª [nome], Assistente Graduada de Anestesiologia. (Isento de fiscalização do Tribunal de Contas)
 
 15 de Maio de 2009. - A Vogal do Conselho de Administração, Isabel Bento.
 

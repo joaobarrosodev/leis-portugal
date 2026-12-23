@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -641,7 +643,7 @@ Pinhal Interior Sul (cinco municípios): Oleiros, Proença-a-Nova, Sertã, Vila 
 
 Dão-Lafões (quinze municípios): Aguiar da Beira, Carregal do Sal, Castro Daire, Mangualde, Mortágua, Nelas, Oliveira de Frades, Penalva do Castelo, Santa Comba Dão, São Pedro do Sul, Sátão, Tondela, Vila Nova de Paiva, Viseu e Vouzela;
 
-Serra da Estrela (três municípios): Fornos de Algodres, Gouveia e Seia;
+Serra da Estrela (três municípios): Fornos de Algodres, [nome];
 
 Beira Interior Norte (nove municípios): Almeida, Celorico da Beira, Figueira de Castelo Rodrigo, Guarda, Manteigas, Meda, Pinhel, Sabugal e Trancoso;
 
@@ -673,7 +675,7 @@ Baixo Alentejo (treze municípios): Aljustrel, Almodôvar, Alvito, Barrancos, Be
 
 Municípios que integram a região Algarve:
 
-Algarve (dezasseis municípios): Albufeira, Alcoutim, Aljezur, Castro Martim, Faro, Lagoa, Lagos, Loulé, Monchique, Olhão, Portimão, São Brás de Alportel, Silves, Tavira, Vila do Bispo e Vila Real de Santo António.
+Algarve (dezasseis municípios): Albufeira, Alcoutim, Aljezur, [nome], Faro, Lagoa, Lagos, Loulé, Monchique, Olhão, Portimão, São Brás de Alportel, Silves, Tavira, Vila do Bispo e Vila Real de Santo António.
 
 Municípios que integram a Região Autónoma da Madeira:
 

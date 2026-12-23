@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 666/2003 - AP. - Por deliberação do conselho de administração de 4 de Novembro de 2002 e ratificação de 24 de Março de 2003 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, no uso de subdelegação de competências:
 
-Aranzazu Horrillo Carmona Emilio Jesus Macarro Espino, Gabriel Ramirez Dominguez, Jorge Macias Blanco, Marta Magro Pozas, Patrícia Hernandez Pulido, Raquel Gomez Aparício, Ruth Vasquez Pereira, Sandra Garcia Paniagua, Victor Manuel Gonzalez Manzano e Xosé Maria Romero Herves - celebrado contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, eventualmente renovável por um único igual período, com início em 4 de Novembro de 2002, para exercerem as funções correspondentes à categoria de enfermeiro nível 1 da carreira de pessoal de enfermagem. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - celebrado contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, eventualmente renovável por um único igual período, com início em 4 de Novembro de 2002, para exercerem as funções correspondentes à categoria de enfermeiro nível 1 da carreira de pessoal de enfermagem. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 8 de Maio de 2003. - A Administradora, Teresa Ribeiro.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -335,9 +337,9 @@ b) É a classificação resultante da conversão proporcional da classificação
 
 a) Guidelines on the accreditation of prior learning, QAA - Quality Assurance Agency for Higher Education, September 2004;
 
-b) Guidelines for the Recognition of Prior Informal Learning (RPL), SCQF - Scottish Credit and qualifications Framework, July 2005;
+b) Guidelines for the Recognition of [nome] (RPL), SCQF - Scottish Credit and qualifications Framework, July 2005;
 
-c) D4: Recognition of Prior Learning (RPL) for credit: a Guide for Staff, D: Delivery & Management of Programmes and Modules, Quality Framework, Napier University, August 2005;
+c) D4: Recognition of [nome] (RPL) for credit: a Guide for Staff, D: Delivery & Management of Programmes and Modules, Quality Framework, Napier University, August 2005;
 
 d) Parecer n.º 9 sobre o documento intitulado Validação e creditação de formação e experiência no ensino superior - documento de princípios, aprovado pelo CNAVES em 27/02/2002;
 

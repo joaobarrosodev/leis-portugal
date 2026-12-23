@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Declaração de rectificação n.º 192/2011
 
-Por ter saído com inexactidão o despacho n.º 1461/2011, publicado no Diário da República, 2.ª série, n.º 12, de 18 de Janeiro de 2011, procede-se à respectiva rectificação. Assim, onde se lê «O Comandante da Logística da Força Aérea, Victor Manuel Lourenço Morato, MGEN/PILAV» deve ler-se «O Comandante da Logística da Força Aérea, Victor Manuel Lourenço Morato, TGEN/PILAV».
+Por ter saído com inexactidão o despacho n.º 1461/2011, publicado no Diário da República, 2.ª série, n.º 12, de 18 de Janeiro de 2011, procede-se à respectiva rectificação. Assim, onde se lê «O Comandante da Logística da Força Aérea, [nome], MGEN/PILAV» deve ler-se «O Comandante da Logística da Força Aérea, [nome], TGEN/PILAV».
 
-18 de Janeiro de 2011. - O Comandante da Logística da Força Aérea, Victor Manuel Lourenço Morato, TGEN/PILAV.
+18 de Janeiro de 2011. - O Comandante da Logística da Força Aérea, [nome], TGEN/PILAV.
 
 204244719

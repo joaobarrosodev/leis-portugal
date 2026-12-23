@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,14 +96,14 @@ Manda o Chefe do Estado-Maior da Força Aérea que os militares destinados ao re
 
 RHL-OFI:
 
-ASPOFG RHL-OFI 134449-J, Sérgio Miguel Pereira Mota Martins, DINST.
+[nome] [número], [nome], DINST.
 
-ASPOFG RHL-OFI 134448-L, Catarina Guerrilha Jerónimo, BA 11.
+[nome] [número], [nome], BA 11.
 
-ASPOFG RHL-OFI 134450-B, Susana Geralda Dionísio, DGMFA.
+[nome] [número], [nome], DGMFA.
 
-ASPOFG RHL-OFI 133989-D, Rita Sá de Almeida Amaral, DI (*).
+[nome] [número], [nome], DI (*).
 
 Contam a antiguidade e os efeitos administrativos desde 8 de Julho de 2006, excepto o militar indicado com (*), que conta a antiguidade desde 8 de Julho de 2006 e os efeitos administrativos desde 4 de Setembro de 2006.
 
-7 de Dezembro de 2006. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Artur Manuel Garcia Ribeiro Proença Prazeres, TGEN/PILAV.
+7 de Dezembro de 2006. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

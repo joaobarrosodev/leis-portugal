@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1687/2002
 
-Deliberação n.º 1687/2002. - Por deliberação do conselho de administração, em sessão realizada no dia 31 de Outubro de 2002, foi autorizado, nos termos dos n.os 1 e 4 do artigo 21.º da [Portaria n.º 1098/99](https://diariodarepublica.pt/dr/detalhe/portaria/1098-1999-661753), de 21 de Dezembro, reconverter profissionalmente o trabalhador Luís Filipe Fook Coelho, com produção de efeitos a partir de 1 de Novembro de 2002:
+Deliberação n.º 1687/2002. - Por deliberação do conselho de administração, em sessão realizada no dia 31 de Outubro de 2002, foi autorizado, nos termos dos n.os 1 e 4 do artigo 21.º da [Portaria n.º 1098/99](https://diariodarepublica.pt/dr/detalhe/portaria/1098-1999-661753), de 21 de Dezembro, reconverter profissionalmente o trabalhador [nome], com produção de efeitos a partir de 1 de Novembro de 2002:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2002/12/282000000/2009720097.pdf)
 

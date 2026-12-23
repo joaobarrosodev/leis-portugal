@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3132470:por
 title: Portaria n.º 240/2012
 short_title: null
-summary: Passagem à situação de reforma do MAJ Rui Peralta
+summary: Passagem à situação de reforma do [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,12 +93,12 @@ validation:
 
 # Portaria n.º 240/2012
 
-Manda o Chefe do Estado-Maior do Exército que o Maj NIM 06092171 Rui Pereira Peralta transite para a:
+Manda o Chefe do Estado-Maior do Exército que o [nome] [número] [nome] transite para a:
 
 Situação de reforma
 
 Nos termos da alínea a) do n.º 1 do Artigo 17.º conjugado com o n.º 2 do Artigo 16.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415) e com [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942) de 31 de dezembro, devendo ser considerado nesta situação desde 12 de março de 2012.
 
-29 de maio de 2012. - Por delegação do Diretor de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva, Reforma e Disponibilidade, Jorge Ferreira de Brito, COR INF.
+29 de maio de 2012. - Por delegação do Diretor de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva, Reforma e Disponibilidade, [nome], COR INF.
 
 206159365

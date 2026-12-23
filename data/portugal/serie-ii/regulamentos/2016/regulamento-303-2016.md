@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -181,7 +183,7 @@ a) Possuam os documentos legalmente exigíveis;
 
 b) Possuam o certificado de seguro de danos em terceiros ou modalidade superior;
 
-c) Estejam classificadas como operacionais pela Secção de Reparação e Manutenção Mecânica da DIL.
+c) Estejam classificadas como operacionais pela Secção de Reparação e Manutenção Mecânica [nome].
 
 ###### Artigo 8.º — Parqueamento
 

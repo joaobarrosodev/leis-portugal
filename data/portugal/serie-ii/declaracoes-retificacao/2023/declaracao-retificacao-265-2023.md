@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Na descrição da lista B, no que respeita aos juízes dos tribunais da relaçã
 
 Juízes dos Tribunais da Relação
 
-Efetivo: Jorge Miguel Pedro Marques Antunes, Desembargadora da Relação de Lisboa
+Efetivo: [nome], Desembargadora da Relação de Lisboa
 
-Suplente: Maria Margarida Trovão Bacelar Alves, Desembargador da Relação de Évora
+Suplente: [nome], Desembargador da Relação de Évora
 
-Efetivo: Filipe Manuel Nunes Caroço, Desembargador da Relação do Porto
+Efetivo: [nome], Desembargador da Relação do Porto
 
-Suplente: Anizabel Dulce Sousa Pereira, Desembargador da Relação de Coimbra»
+Suplente: [nome], Desembargador da Relação de Coimbra»
 
 dever ler-se:
 
@@ -112,14 +114,14 @@ dever ler-se:
 
 Juízes dos Tribunais da Relação
 
-Efetivo: Jorge Miguel Pedro Marques Antunes, Desembargador da Relação de Lisboa
+Efetivo: [nome], Desembargador da Relação de Lisboa
 
-Suplente: Maria Margarida Trovão Bacelar Alves, Desembargadora da Relação de Évora
+Suplente: [nome], Desembargadora da Relação de Évora
 
-Efetivo: Filipe Manuel Nunes Caroço, Desembargador da Relação do Porto
+Efetivo: [nome], Desembargador da Relação do Porto
 
-Suplente: Anizabel Dulce Sousa Pereira, Desembargadora da Relação de Guimarães»
+Suplente: [nome], Desembargadora da Relação de Guimarães»
 
-27 de março de 2023. - A Juíza-Secretária do Conselho Superior da Magistratura, Ana Cristina Dias Chambel Matias.
+27 de março de 2023. - A Juíza-Secretária do Conselho Superior da Magistratura, [nome].
 
 316314934

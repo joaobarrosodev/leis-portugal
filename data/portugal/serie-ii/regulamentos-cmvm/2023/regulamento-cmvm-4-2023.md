@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -228,9 +230,9 @@ b) Texto que resume de forma sintética e objetiva o conteúdo da informação a
 
 2 - Os emitentes verificam que as informações foram corretamente submetidas no sistema de difusão de informação da CMVM, de forma assegurar que a divulgação no sistema de difusão de informação da CMVM seja efetuada em momento anterior à sua divulgação por outros meios.
 
-3 - Em caso de impossibilidade de envio através do balcão único eletrónico da CMVM, os emitentes enviam as informações a que se refere o artigo 2.º do presente regulamento por correio eletrónico para os endereços cmvm@cmvm.pt ou emitentes@cmvm.pt.
+3 - Em caso de impossibilidade de envio através do balcão único eletrónico da CMVM, os emitentes enviam as informações a que se refere o artigo 2.º do presente regulamento por correio eletrónico para os endereços cmvm@cmvm.pt ou [número].
 
-4 - Em caso de impossibilidade de envio através do balcão único eletrónico da CMVM, os emitentes enviam os comunicados sobre informação privilegiada através do endereço eletrónico factosrelevantes@urgente.cmvm.pt.
+4 - Em caso de impossibilidade de envio através do balcão único eletrónico da CMVM, os emitentes enviam os comunicados sobre informação privilegiada através do endereço eletrónico [número].
 
 5 - Caso o envio de informação privilegiada seja efetuado por correio eletrónico a disponibilização do comunicado sobre informação privilegiada no sítio da CMVM apenas é garantida durante o horário de funcionamento da CMVM.
 

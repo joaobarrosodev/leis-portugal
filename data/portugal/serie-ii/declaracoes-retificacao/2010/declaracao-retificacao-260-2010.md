@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Referência B - um posto de trabalho destinado ao desempenho de funções técni
 
 Referência C - um posto de trabalho destinado ao desempenho de funções técnicas na área da gestão organizacional, no âmbito das competências que estão cometidas à Direcção de Unidade dos Recursos Administrativos, Financeiros e Informacionais, designadamente para o exercício das seguintes actividades: implementar medidas adequadas e assegurar a gestão, conservação e segurança do património, das instalações e equipamento, e proceder à elaboração e manutenção de um inventário permanente, bem como executar as funções de aprovisionamento, património e economato com base numa eficiente gestão de disponibilidades; assegurar a gestão dos pedidos de alteração de mobiliário; assegurar o aprovisionamento de bens e serviços; elaboração dos procedimentos necessários à gestão e aquisição de bens e serviços para o funcionamento das respectivas unidades orgânicas da AFN; assegurar as deslocações dos trabalhadores em serviço externo, gestão da frota automóvel, elaboração de mapas de controlo de custos por viatura, no que diz respeito a manutenção e reparações, combustível e acidentes de viação.
 
-2 - Local de trabalho - referências A, B e C - Autoridade Florestal Nacional, sita na Avenida de João Crisóstomo, 26-28, 1069-040 Lisboa.
+2 - Local de trabalho - referências A, B e C - Autoridade Florestal Nacional, sita na Avenida [morada]-28, [morada] Lisboa.
 
 3 - Legislação aplicável - os presentes procedimentos concursais regem-se pelas disposições constantes na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro (LVCR), com as alterações introduzidas pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, e na [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro.
 
@@ -210,39 +212,39 @@ CF = (70 % x AC) + (30 % x EPS)
 
 13.1 - O júri da referência A do presente procedimento concursal terá a seguinte composição:
 
-Presidente - mestre Maria Isabel Lopes Afonso Pereira Leitão, vice-presidente da AFN.
+Presidente - mestre [nome], vice-presidente da AFN.
 
-1.º vogal efectivo - licenciada Cristina Lourenço Martins, técnica superior da DURAFI, que substitui a presidente nas suas faltas e impedimentos.
+1.º vogal efectivo - licenciada [nome], técnica superior da DURAFI, que substitui a presidente nas suas faltas e impedimentos.
 
-2.º vogal efectivo - licenciado Manuel Augusto Rosa, técnico superior da DAF.
+2.º vogal efectivo - licenciado [nome], técnico superior da DAF.
 
-1.º vogal suplente - licenciada Maria João Feliz Guedes, técnica superior da DAF.
+1.º vogal suplente - licenciada [nome], técnica superior da DAF.
 
-2.º vogal suplente - licenciado João António Reis Lourenço, técnico superior da DAF.
+2.º vogal suplente - licenciado [nome], técnico superior da DAF.
 
 13.2 - O júri da referência B do presente procedimento concursal terá a seguinte composição:
 
-Presidente - mestre Maria Isabel Lopes Afonso Pereira Leitão, vice-presidente da AFN.
+Presidente - mestre [nome], vice-presidente da AFN.
 
-1.º vogal efectivo - licenciada Cristina Lourenço Martins, técnica superior da DURAFI, que substitui a presidente nas suas faltas e impedimentos.
+1.º vogal efectivo - licenciada [nome], técnica superior da DURAFI, que substitui a presidente nas suas faltas e impedimentos.
 
-2.º vogal efectivo - licenciado José Paulo Henriques Freitas, chefe de divisão da DAF.
+2.º vogal efectivo - licenciado [nome], chefe de divisão da DAF.
 
-1.º vogal suplente - licenciado António José Velez Neves, técnico superior da DAF.
+1.º vogal suplente - licenciado [nome], técnico superior da DAF.
 
-2.º vogal suplente - licenciado Aristides Alfredo Curado Silva, técnico superior da DAF.
+2.º vogal suplente - licenciado [nome], técnico superior da DAF.
 
 13.3 - O júri da referência C será constituído como se segue:
 
-Presidente - mestre Maria Isabel Lopes Afonso Pereira Leitão, vice-presidente da AFN.
+Presidente - mestre [nome], vice-presidente da AFN.
 
-1.º vogal efectivo - licenciada Cristina Lourenço Martins, técnica superior da DURAFI, que substitui a presidente nas suas faltas e impedimentos.
+1.º vogal efectivo - licenciada [nome], técnica superior da DURAFI, que substitui a presidente nas suas faltas e impedimentos.
 
-2.º vogal efectivo - licenciado Manuel José Pina da Silva, chefe da Equipa de Projectos e Apoio à Decisão.
+2.º vogal efectivo - licenciado [nome], chefe da Equipa de Projectos e Apoio à Decisão.
 
-1.º vogal suplente - licenciada Maria João Feliz Guedes, técnica superior da DAF.
+1.º vogal suplente - licenciada [nome], técnica superior da DAF.
 
-2.º vogal suplente - licenciado João António Reis Lourenço, técnico superior da DAF.
+2.º vogal suplente - licenciado [nome], técnico superior da DAF.
 
 14 - Igualdade de oportunidades - em cumprimento da alínea h) do artigo 9.º da CRP, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

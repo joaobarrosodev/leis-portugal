@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1040,7 +1042,7 @@ d) Utilizados apenas para fins de armazenamento (designadamente despensas, arrum
 
 2 - As condições de edificabilidade são as constantes no Quadro Síntese da Planta de Implantação.
 
-3 - As edificações existentes a manter são a antiga residência dos engenheiros e o restaurante que servia a Barragem da Hidroeléctrica do Cávado, ambos do ano de 1951, da autoria do arquitecto Januário Godinho. Constituem imóveis de relevante valor arquitectónico e estão identificadas na Planta de Implantação com as designações ET1 e ET3.
+3 - As edificações existentes a manter são a antiga residência dos engenheiros e o restaurante que servia a Barragem da Hidroeléctrica do Cávado, ambos do ano de 1951, da autoria do arquitecto [nome]. Constituem imóveis de relevante valor arquitectónico e estão identificadas na Planta de Implantação com as designações ET1 e ET3.
 
 4 - Nas obras de reconstrução, alteração ou conservação adopta-se a reposição dos materiais original - granito da região, madeiras envernizadas ou pintadas com cores claras, reboco de areia caiados com tintas claras e telha cerâmica.
 

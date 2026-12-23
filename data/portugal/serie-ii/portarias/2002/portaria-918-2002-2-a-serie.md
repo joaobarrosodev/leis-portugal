@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,6 +97,6 @@ Este oficial conta a antiguidade do novo posto desde 17 de Janeiro de 2002, data
 
 Mantém a situação de adido ao quadro, pelo que, nos termos do artigo 192.º do EMFAR, não encerra a vaga.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do TCOR CAV 15050884, José Pedro Leitão do Carmo Costa.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do TCOR CAV [número], [nome].
 
 22 de Maio de 2002. - O Chefe da Repartição, José Caetano de Almeida e Sousa, COR ART.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1961/2009
 
-Por ter sido publicado com inexactidão o despacho n.º 18282/2009, publicado no Diário da República, 2.ª série, n.º 151, de 6 de Agosto de 2009, rectifica-se que, no número 1 foi indicada a docente Carla Maria de Jesus Montez Fernandes, Professora Adjunto, da Escola Superior de Turismo e Tecnologia do Mar de Peniche, a qual não deveria constar, procedendo-se, a seguir, à republicação parcial do acto rectificando, na sua versão corrigida:
+Por ter sido publicado com inexactidão o despacho n.º 18282/2009, publicado no Diário da República, 2.ª série, n.º 151, de 6 de Agosto de 2009, rectifica-se que, no número 1 foi indicada a docente [nome], Professora Adjunto, da Escola Superior de Turismo e Tecnologia do Mar de Peniche, a qual não deveria constar, procedendo-se, a seguir, à republicação parcial do acto rectificando, na sua versão corrigida:
 
 1 - Autorizo a equiparação a bolseiro com dispensa total de serviço pelo período de um ano, correspondente ao ano lectivo de 2009-2010, aos seguintes docentes:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,38 +86,38 @@ validation:
 
 Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por diuturnidade, ao posto de segundo-tenente, em conformidade com o previsto na alínea e) do artigo 216.º do mesmo Estatuto, os seguintes subtenentes da classe de serviço técnico no quadro, que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de Outubro de 2006, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocados no 1.º escalão do novo posto:
 
-850290, STEN STP António Joaquim Courela Alexandre.
+[número], [nome].
 
-918390, STEN STP Pedro Miguel dos Santos Dias.
+[número], [nome].
 
-6302991, STEN STL Mário José de Oliveira Nunes Barra.
+[número], [nome].
 
-6200391, STEN STMEC Alexandre Jorge Martins Sequeira.
+[número], [nome].
 
-6200291, STEN STP Fernando Manuel Pratas Quaresma.
+[número], [nome].
 
-237691, STEN STL António Pedro de Loureiro Ramos.
+[número], [nome].
 
-908890, STEN STAEL Augusto João Bilro Rebola.
+[número], [nome].
 
-772090, STEN STFZ Luís Miguel de Carvalho Fulgêncio.
+[número], [nome].
 
-6200991, STEN STMEC José Manuel Martinho Sequeira.
+[número], [nome].
 
-6202391, STEN STAEL Autílio Veiga Andrade.
+[número], [nome].
 
-907689, STEN STP Fernando Paulo Carvalho Fortaleza.
+[número], [nome].
 
-707989, STEN STP José Alberto Carmelino Albuquerque.
+[número], [nome].
 
-410593, STEN STAEL Victor Manuel e Sá Venda.
+[número], [nome].
 
-907790, STEN STL Hélder António Galamba Fortunato.
+[número], [nome].
 
-173387, STEN STMEC Vítor Manuel Santos Mendes.
+[número], [nome].
 
-404085, STEN STAEL Paulo Manuel Miranda Duarte.
+[número], [nome].
 
-Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela ordem como vão indicados, à esquerda do 501083, segundo-tenente da classe de serviço técnico Paulo Jorge Maria Sá Guerreiro.
+Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela ordem como vão indicados, à esquerda do [número], segundo-tenente da classe de serviço técnico [nome].
 
 19 de Dezembro de 2006. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

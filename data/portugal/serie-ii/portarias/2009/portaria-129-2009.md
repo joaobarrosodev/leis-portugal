@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,22 +98,22 @@ Quadro de Oficiais PILAV:
 
 Tenente, os:
 
-ALF PILAV 130697 K, André Rafael Serrano Raposo Serra - BA11.
+ALF PILAV [número] K, [nome] - BA11.
 
-ALF PILAV 131532 D, José António das Neves Freire Higino Rebelo - BA6.
+ALF PILAV [número] D, [nome] - BA6.
 
-ALF PILAV 130756 J, Ariel Simão Fernandes Morgado Abreu - BA11.
+ALF PILAV [número] J, [nome] - BA11.
 
-ALF PILAV 130757 G, João Pedro Inês - BA11.
+ALF PILAV [número] G, [nome] - BA11.
 
-ALF PILAV 131453 L, Bruno Manuel Valadas Rebocho - BA6.
+ALF PILAV [número] L, [nome] - BA6.
 
-ALF PILAV 131417 D, Nuno Ricardo Monteiro de Carvalho - BA11.
+ALF PILAV [número] D, [nome] - BA11.
 
-ALF PILAV 130762 C, Francisco Miguel Abreu dos Santos Rovisco - BA6.
+ALF PILAV [número] C, [nome] - BA6.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2008.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12 do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-23 de Outubro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+23 de Outubro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

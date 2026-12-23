@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 454/2006. - Classificação final do internato complementar. - Devidamente homologada por deliberação de 27 de Fevereiro de 2006 do conselho de administração deste Hospital, publica-se a classificação da prova de avaliação final global do internato complementar na área da psiquiatria, realizada em 23 de Fevereiro de 2006, tendo a candidata adquirido o grau de assistente de psiquiatria:
 
-Licínia Margarida Dias Carvalho Silva - 19 valores.
+[nome] - 19 valores.
 
 23 de Março de 2006. - O Presidente do Conselho de Administração, José Alberto Coelho.

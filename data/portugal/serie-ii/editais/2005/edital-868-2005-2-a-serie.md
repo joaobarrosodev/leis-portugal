@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,21 +162,21 @@ Os requerentes que tenham obtido o grau de licenciado a que se refere a alínea 
 
 Vogais efectivos:
 
-Fernando Manuel Dias Henriques, professor-coordenador (presidente).
+[nome], professor-coordenador (presidente).
 
-Maria Paula Assis de Almeida Cordeiro, professora-coordenadora.
+[nome], professora-coordenadora.
 
-António José Pinto de Morais, professor-coordenador.
+[nome], professor-coordenador.
 
 Vogais suplentes:
 
-Maria da Graça Campos Oliveira Branco, professora-adjunta.
+[nome], professora-adjunta.
 
-Virgílio da Cruz Conceição, professor-adjunto.
+[nome], professor-adjunto.
 
-Manuel Augusto Duarte Mariz, professor-adjunto.
+[nome], professor-adjunto.
 
-Maria do Rosário Carreiró de Carvalho e Sá, professora-adjunta.
+[nome], professora-adjunta.
 
 16 - As reclamações a apresentar devem ser dirigidas à presidente do conselho directivo da Escola Superior de Enfermagem de Bissaya Barreto.
 

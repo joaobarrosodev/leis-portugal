@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2562/2009
 
-Por ter saído com inexactidão o aviso (extracto) n.º 17 172/2009, publicado no Diário da República, 2.ª série, n.º 191, de 1 de Outubro de 2009, o nome de uma das assistentes operacionais, rectifica-se que onde se lê «Maria Edelina Fernandes Pereira da Silva» deve ler-se «Maria Adelina Fernandes Pereira da Silva».
+Por ter saído com inexactidão o aviso (extracto) n.º 17 172/2009, publicado no Diário da República, 2.ª série, n.º 191, de 1 de Outubro de 2009, o nome de uma das assistentes operacionais, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 2 de Outubro de 2009. - A Directora, Maria de Lurdes Ribeiro de Sousa Ruivo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 917/2005. - Por deliberação do conselho de administração de 17 de Maio de 2005:
 
-Paula do Carmo Afonso Fernandes, enfermeira graduada - nomeada formadora em serviço, com início de 1 de Junho de 2005, inclusive, no serviço de quartos particulares/neurologia/pneumologia/psiquiatria.
+[nome], enfermeira graduada - nomeada formadora em serviço, com início de 1 de Junho de 2005, inclusive, no serviço de quartos particulares/neurologia/pneumologia/psiquiatria.
 
 13 de Junho de 2005. - Pelo Conselho de Administração, a Administradora, Cristina Carvalho.

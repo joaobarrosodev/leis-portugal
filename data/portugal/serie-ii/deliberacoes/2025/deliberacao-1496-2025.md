@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ Atribuídos, por inerência, ao Presidente do Conselho de Administração, desig
 
 A coordenação genérica de todas as Áreas, no sentido de desenvolver a sua eficiência e eficácia e assegurar o seu pleno funcionamento, sem prejuízo das competências atribuídas aos Vogais Executivos nas matérias que lhes sejam especialmente atribuídas.
 
-2 - No Diretor Clínico para a área dos cuidados de saúde hospitalares - Rui Manuel de Carvalho Alves e no Diretor Clínico para a área dos cuidados de saúde primários - Hugo Fernando Lucas Gaspar, para serem exercidas em coordenação, as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
+2 - No Diretor Clínico para a área dos cuidados de saúde hospitalares - [nome] e no Diretor Clínico para a área dos cuidados de saúde primários - [nome], para serem exercidas em coordenação, as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
 
 Coordenar a vertente técnica da Área de Farmácia;
 
@@ -192,7 +194,7 @@ g) Autorizar a disponibilização de dados clínicos relativos à assistência p
 
 h) Acrescem as competências delegadas em todos os membros do Conselho de Administração que, quando referentes aos recursos humanos, se restringem aos profissionais das carreiras acima identificadas na alínea b), independentemente do seu vínculo à instituição, desde que tais competências não estejam expressamente delegadas noutro membro do Conselho de Administração.
 
-2.1 - No Diretor Clínico para a área dos cuidados de saúde hospitalares, Rui Manuel Carvalho Alves as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
+2.1 - No Diretor Clínico para a área dos cuidados de saúde hospitalares, [nome] as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
 
 Áreas Clínicas, sem prejuízo das competências expressamente delegadas noutro membro do Conselho de Administração;
 
@@ -204,9 +206,9 @@ Comissão Transfusional;
 
 Gabinete Coordenador de Colheita e Transplantação.
 
-2.2 - No Diretor Clínico para a área dos cuidados de saúde primários, Hugo Fernando Lucas Gaspar as competências necessárias para a gestão e acompanhamento das matérias relativas às Estruturas e Unidades integradas na área dos cuidados de saúde primários, sem prejuízo das competências expressamente delegadas noutro membro do Conselho de Administração.
+2.2 - No Diretor Clínico para a área dos cuidados de saúde primários, [nome] as competências necessárias para a gestão e acompanhamento das matérias relativas às Estruturas e Unidades integradas na área dos cuidados de saúde primários, sem prejuízo das competências expressamente delegadas noutro membro do Conselho de Administração.
 
-3 - No Vogal Executivo, João Luís da Costa Rito Dias Martins, as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
+3 - No Vogal Executivo, [nome], as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
 
 Área de Gestão Financeira e Contabilidade;
 
@@ -282,7 +284,7 @@ e) O exercício da presente subdelegação é condicionado aos termos e limitaç
 
 f) A subdelegação prevista neste número produz efeitos a 06.06.2025 e ficam por este meio ratificados todos os atos praticados no âmbito das competências identificadas.
 
-4 - Na Vogal Executiva com funções de Enfermeira Diretora, Maria José Martins da Costa Dias, as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
+4 - Na Vogal Executiva com funções de Enfermeira Diretora, [nome], as competências necessárias para a gestão e acompanhamento das matérias relativas às seguintes estruturas:
 
 Área de Gestão da Formação;
 

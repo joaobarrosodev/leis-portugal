@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1727/2011
 
-Por ter saído com inexactidão o despacho (extracto) n.º 12548/2011, publicado no Diário da República, 2.ª série, n.º 182, de 21 de Setembro de 2011, a seguir se rectifica que onde se lê «Dra. Maria do Céu Esteves Pinto Ferreira:» deve ler-se «Dr.ª Maria do Céu Pinto Ferreira Esteves Pires:» e onde se lê:
+Por ter saído com inexactidão o despacho (extracto) n.º 12548/2011, publicado no Diário da República, 2.ª série, n.º 182, de 21 de Setembro de 2011, a seguir se rectifica que onde se lê «Dra. [nome]:» deve ler-se «Dr.ª [nome]:» e onde se lê:
 
 «h) Exercer a vigilância sanitária no território nacional de ocorrências que derivem do tráfego e comércio internacionais; (só se for o caso do ACES).»
 

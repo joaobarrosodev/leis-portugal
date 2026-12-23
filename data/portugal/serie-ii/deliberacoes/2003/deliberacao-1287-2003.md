@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -268,13 +270,13 @@ O montante das propinas será fixado pelo senado, com base em proposta do consel
 
 Docentes responsáveis pelas áreas científicas:
 
-Prof. Doutor Gonçalo José de Vale Peixoto e Vilas-Boas (Drama Alemão e Escandinavo) - coordenador;
+Prof. Doutor [nome] ([nome]) - coordenador;
 
-Prof.ª Doutora Celina Silva (Teoria da Literatura - Faces de Dionysos: o Dramático desde a "Arte sem Nome" à "Performance"), em cooperação com o mestrado em Teoria da Literatura da Faculdade de Letras da Universidade do Porto;
+Prof.ª [nome] (Teoria da Literatura - Faces de Dionysos: o Dramático desde a "Arte sem Nome" à "Performance"), em cooperação com o mestrado em Teoria da Literatura da Faculdade de Letras da Universidade do Porto;
 
-Prof.ª Doutora Cristina Alexandra Monteiro de Marinho (Drama Francês, Drama Italiano, Dramaturgos Estrangeiros em Portugal);
+Prof.ª [nome] ([nome], Drama Italiano, Dramaturgos Estrangeiros em Portugal);
 
-Prof. Doutor Nuno Manuel Dias Pinto Ribeiro (Drama Inglês).
+Prof. [nome] ([nome]).
 
 11 de Agosto de 2003. - O Reitor, José Ângelo Novais Barbosa.
 
@@ -290,11 +292,11 @@ Estrutura curricular
 
 3 - É necessária a aprovação em 19 unidades de crédito, assim ordenadas, de acordo com as áreas específicas ou disciplinas:
 
-Drama Alemão e Escandinavo - 3 unidades de crédito;
+[nome] - 3 unidades de crédito;
 
-Drama Francês - 3 unidades de crédito;
+[nome] - 3 unidades de crédito;
 
-Drama Inglês - 4 unidades de crédito;
+[nome] - 4 unidades de crédito;
 
 Drama Italiano - 2 unidades de crédito;
 
@@ -308,15 +310,15 @@ Teoria da Literatura - 4 unidades de crédito.
 
 1.º semestre:
 
-Drama Francês ... 45 T ... 3
+[nome] ... 45 T ... 3
 
-Drama Inglês ... 60 T ... 4
+[nome] ... 60 T ... 4
 
 Dramaturgos Estrangeiros em Portugal ... 45 T ... 3
 
 2.º semestre:
 
-Drama Alemão e Escandinavo ... 45 ... 3
+[nome] ... 45 ... 3
 
 Drama Italiano ... 30 ... 2
 

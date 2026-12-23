@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -167,7 +169,7 @@ c) Documentos comprovativos de todos os elementos necessários à análise da ca
 
 i) No caso de candidatos do concurso para maiores de 23 anos: certificado de habilitações, curriculum vitae datado e rubricado, e declaração de honra atestando que o candidato não é titular de habilitação de acesso para o(s) curso(s) aos quais se candidata (Anexo I);
 
-ii) No caso dos candidatos titulares de um diploma de especialização tecnológica ou de um diploma de técnico superior profissional: diploma ou certificado de conclusão de Curso e Ficha ENES;
+ii) No caso dos candidatos titulares de um diploma de especialização tecnológica ou de um diploma de técnico superior profissional: diploma ou certificado de conclusão de Curso e [nome];
 
 iii) No caso dos candidatos titulares dos cursos de dupla certificação de nível secundário e cursos artísticos especializados: diploma que ateste a conclusão do nível secundário de educação e indique o curso concluído e a respetiva classificação final, bem como o nível de qualificação de acordo com o Quadro Nacional de Qualificações (QNQ) e o Quadro Europeu de Qualificações (QEQ); um certificado que ateste o nível de qualificação, discrimine as disciplinas/componentes de formação e as respetivas classificações finais, bem como as classificações obtidas na avaliação externa (provas de aptidão ou provas de avaliação final) e o nível de qualificação de acordo com o QNQ e o QEQ;
 

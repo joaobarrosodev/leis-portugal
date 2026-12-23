@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2833/2009
 
-Por ter sido publicado com inexactidão o despacho n.º 21202/2009 (Diário da República, 2.ª série, n.º 183, de 21 de Setembro de 2009, Parte C), relativo à licença sem remuneração de longa duração, rectifica-se que onde se lê «licenciado Nuno Miguel Santos Gomes de Carvalho» deve ler-se «Mestre Nuno Miguel Santos Gomes de Carvalho».
+Por ter sido publicado com inexactidão o despacho n.º 21202/2009 (Diário da República, 2.ª série, n.º 183, de 21 de Setembro de 2009, Parte C), relativo à licença sem remuneração de longa duração, rectifica-se que onde se lê «licenciado [nome]» deve ler-se «Mestre [nome]».
 
 1 de Outubro de 2009. - A Subdirectora-Geral, Inês Dias Costa.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1623729:por
 title: Despacho n.º 10/2008
 short_title: null
-summary: Nomeação da Dr.ª Elsa Maria de Palma Francisco Morais da Silva como directora de serviços de Administração Financeira
+summary: Nomeação da Dr.ª [nome] como directora de serviços de Administração Financeira
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Despacho n.º 10/2008
 
-1 - Nos termos do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, n.º 6 do artigo 23.º do [Decreto-Lei n.º 204/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2006-545648), de 27 de Outubro, n.º 1 e alínea a) do n.º 2 do artigo 19.º do [Decreto-Lei n.º 117/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2007-521015), de 27 de Abril, alínea b) do n.º 3 do artigo 2.º da Portaria n.º 504/2007, de 30 de Abril, determino a nomeação, em regime de substituição, da Inspectora de Finanças Principal do quadro de pessoal da Inspecção-Geral de Finanças, Elsa Maria de Palma Francisco Morais da Silva para o cargo de Directora de Serviços de Administração Financeira do Departamento Geral de Administração da Secretaria-Geral do Ministério dos Negócios Estrangeiros.
+1 - Nos termos do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, n.º 6 do artigo 23.º do [Decreto-Lei n.º 204/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2006-545648), de 27 de Outubro, n.º 1 e alínea a) do n.º 2 do artigo 19.º do [Decreto-Lei n.º 117/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2007-521015), de 27 de Abril, alínea b) do n.º 3 do artigo 2.º da Portaria n.º 504/2007, de 30 de Abril, determino a nomeação, em regime de substituição, da Inspectora de Finanças Principal do quadro de pessoal da Inspecção-Geral de Finanças, [nome] para o cargo de Directora de Serviços de Administração Financeira do Departamento Geral de Administração da Secretaria-Geral do Ministério dos Negócios Estrangeiros.
 
 2 - A funcionária é nomeada para o exercício do referido cargo por possuir reconhecida aptidão e experiência profissional adequada, conforme curriculum vitae, em anexo.
 
@@ -108,34 +110,4 @@ validation:
 
 Sinopse curricular
 
-Identificação:
-
-Nome - Elsa Maria da Palma Francisco Morais da Silva
-
-Data de Nascimento - [data];
-
-Naturalidade - Castro Marim.
-
-Habilitações académicas
-
-Licenciada em Gestão pelo Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa, no ano lectivo 1993-1994, com a média final de 13 valores;
-
-Experiência profissional
-
-Ingressou na Administração Pública em 1996 na Inspecção-Geral de Finanças:
-
-Nomeada Inspectora de Finanças Estagiária em 1996;
-
-Nomeada Inspectora de Finanças em 1997;
-
-Nomeada Inspectora de Finanças Principal em 2001;
-
-Requisitada no Gabinete do Secretário de Estado da Administração Interna como Adjunta entre 2001 e 2002;
-
-Nomeada por despacho ministerial desde 02 de Setembro de 2004, em comissão de serviço por três anos, Chefe de Divisão de Gestão Financeira no Departamento Geral de Administração do Ministério dos Negócios Estrangeiros (MNE);
-
-Nomeada por despacho ministerial desde 01 de Maio de 2007, a manutenção da comissão de serviço, Chefe de Divisão de Gestão Financeira no Departamento Geral de Administração do Ministério dos Negócios Estrangeiros (MNE);
-
-Outras
-
-Inscrita na Ordem dos Economistas e na Câmara dos Técnicos Oficiais de Contas.
+[…]

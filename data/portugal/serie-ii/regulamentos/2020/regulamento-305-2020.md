@@ -4,7 +4,7 @@ id: pt:dre:130829687:por
 title: Regulamento n.º 305/2020
 short_title: null
 summary: Regulamento da «Casa do Conhecimento e da Juventude» - projeto de empreendedorismo em regime de coworking no Município
-  da Batalha (i-Nove Batalha ou i9 Batalha)
+  da Batalha (i-[nome] ou i9 [nome])
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ validation:
 
 Regulamento da "Casa do Conhecimento e da Juventude" - Projeto de empreendedorismo em regime de coworking no Município da Batalha
 
-Paulo Jorge Frazão Batista dos Santos, Presidente da Câmara Municipal da Batalha, torna público, para efeitos do disposto no n.º 3 do artigo 101.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que o projeto de Regulamento da "Casa do Conhecimento e da Juventude" - Projeto de empreendedorismo em regime de coworking no Município da Batalha (i-Nove Batalha ou i9 Batalha) foi sujeito a consulta pública, nos termos do disposto nos n.os 1 e 2 do citado artigo, tendo sido dada a possibilidade dos interessados poderem dirigir, por escrito, as suas sugestões relativamente ao citado documento, devidamente publicitado no site oficial do Município da Batalha, em http://www.cm-batalha.pt/regulamentos e no Boletim Municipal em http://cm-batalha.pt/source/docs/documents/boletim_n60_outubro2019.pdf
+Paulo Jorge Frazão Batista dos Santos, Presidente da Câmara Municipal da Batalha, torna público, para efeitos do disposto no n.º 3 do artigo 101.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que o projeto de Regulamento da "Casa do Conhecimento e da Juventude" - Projeto de empreendedorismo em regime de coworking no Município da Batalha (i-[nome] ou i9 [nome]) foi sujeito a consulta pública, nos termos do disposto nos n.os 1 e 2 do citado artigo, tendo sido dada a possibilidade dos interessados poderem dirigir, por escrito, as suas sugestões relativamente ao citado documento, devidamente publicitado no site oficial do Município da Batalha, em http://www.cm-batalha.pt/regulamentos e no Boletim Municipal em http://cm-batalha.pt/source/docs/documents/boletim_n60_outubro2019.pdf
 
 O Regulamento ora mencionado foi aprovado definitivamente pela Assembleia Municipal realizada em 20/02/2020 (ponto 5), sob proposta da Câmara Municipal em reunião ordinária realizada em 13/01/2020, conforme deliberação n.º 2020/0019/G.A.P.
 
@@ -125,17 +127,17 @@ Regulamento da "Casa do Conhecimento e da Juventude"
 
 Projeto de empreendedorismo em regime de coworking no Município da Batalha
 
-(i-Nove Batalha ou i9 Batalha)
+(i-[nome] ou i9 [nome])
 
 Nota Justificativa
 
 Uma das mais relevantes atribuições dos municípios e demais entes da administração local consiste na promoção e desenvolvimento de ideias e projetos de negócios que visam a criação de empresas inovadoras e que tenham como referencial as características e necessidades locais representando uma mais-valia para o concelho e região em que se inserem.
 
-Um dos meios de que o Município da Batalha detém para promover e apoiar a criação de novas empresas é, inegavelmente, o projeto da Casa do Conhecimento e da Juventude - Projetos de empreendedorismo em regime de coworking no Município da Batalha, designado como "i-Nove Batalha" (de agora em diante abreviadamente designada por "i-Nove Batalha" ou "i9 Batalha"), instalada no edifício pertencente ao Município, sito no Beco Joaquim Salles Simões Carreira, n.º 1, freguesia da Batalha, concelho da Batalha.
+Um dos meios de que o Município da Batalha detém para promover e apoiar a criação de novas empresas é, inegavelmente, o projeto da Casa do Conhecimento e da Juventude - Projetos de empreendedorismo em regime de coworking no Município da Batalha, designado como "i-[nome]" (de agora em diante abreviadamente designada por "i-[nome]" ou "i9 [nome]"), instalada no edifício pertencente ao Município, sito no Beco Joaquim Salles Simões Carreira, n.º 1, freguesia da Batalha, concelho da Batalha.
 
-Considerando que se encontra ultrapassada a fase de implementação do "i9 Batalha", encontrando-se já formalizado o respetivo modelo de gestão e funcionamento, em parceria com a Associação Recreativa Batalhense, cumpre agora providenciar pela formalização das respetivas regras mediante a aprovação do presente Regulamento.
+Considerando que se encontra ultrapassada a fase de implementação do "i9 [nome]", encontrando-se já formalizado o respetivo modelo de gestão e funcionamento, em parceria com a Associação Recreativa Batalhense, cumpre agora providenciar pela formalização das respetivas regras mediante a aprovação do presente Regulamento.
 
-Face ao exposto e tendo por fundamento o artigo 241.º da Constituição da República Portuguesa e as atribuições do Município no domínio da promoção do desenvolvimento, previsto na alínea m), do n.º 2, do artigo 23.º, do Regime Jurídico das Autarquias Locais, das Entidades Intermunicipais e do Associativismo Autárquico, bem como as competências previstas nas alíneas k) e ff), do n.º 1, do artigo 33.º e na alínea g) do n.º 1 do artigo 25.º, do mesmo diploma, a Assembleia Municipal, sob proposta da Câmara Municipal, aprova o seguinte Regulamento da "Casa do Conhecimento e da Juventude" - Projetos de empreendedorismo em regime de coworking (i-Nove Batalha ou i9 Batalha):
+Face ao exposto e tendo por fundamento o artigo 241.º da Constituição da República Portuguesa e as atribuições do Município no domínio da promoção do desenvolvimento, previsto na alínea m), do n.º 2, do artigo 23.º, do Regime Jurídico das Autarquias Locais, das Entidades Intermunicipais e do Associativismo Autárquico, bem como as competências previstas nas alíneas k) e ff), do n.º 1, do artigo 33.º e na alínea g) do n.º 1 do artigo 25.º, do mesmo diploma, a Assembleia Municipal, sob proposta da Câmara Municipal, aprova o seguinte Regulamento da "Casa do Conhecimento e da Juventude" - Projetos de empreendedorismo em regime de coworking (i-[nome] ou i9 [nome]):
 
 ###### Artigo 1.º — Lei Habilitante
 
@@ -143,35 +145,35 @@ O presente Regulamento tem como leis habilitantes o artigo 241.º da Constituiç
 
 ###### Artigo 2.º — Objeto
 
-O presente Regulamento define as condições de acesso e utilização das instalações físicas do Empreende Batalha, nomeadamente, no que concerne aos espaços de coworking, áreas comuns e serviços associados, bem como as normas gerais de funcionamento.
+O presente Regulamento define as condições de acesso e utilização das instalações físicas do [nome], nomeadamente, no que concerne aos espaços de coworking, áreas comuns e serviços associados, bem como as normas gerais de funcionamento.
 
 ###### Artigo 3.º — Objetivos
 
-O "i9 Batalha" tem como objetivos:
+O "i9 [nome]" tem como objetivos:
 
 a) Promover o empreendedorismo ao nível local, através do estímulo à criação de empresas ou do próprio emprego;
 
 b) Apoiar promotores de ideias de negócios desde a fase de gestação, na orientação do desenvolvimento do plano de negócios, na validação de ideias de negócio e na avaliação das capacidades empreendedoras, para além da orientação na área do financiamento e desenvolvimento, apoio técnico ou tecnológico;
 
-c) Organizar iniciativas de identificação e atração de projetos ou empresas inovadoras que possam vir a beneficiar do apoio para incubação no Empreende Batalha;
+c) Organizar iniciativas de identificação e atração de projetos ou empresas inovadoras que possam vir a beneficiar do apoio para incubação no [nome];
 
 d) Disponibilizar às novas empresas infraestruturas físicas que agilizem o arranque da atividade a desenvolver, bem como um conjunto de serviços de apoio, num ambiente empresarial e de desenvolvimento de ideias e negócios.
 
 ###### Artigo 4.º — Entidade Gestora, Parceiros e Equipa de Gestão
 
-1 - A entidade gestora do i9 Batalha é o Município da Batalha, através da Câmara Municipal (CMB), em parceria com a Associação Recreativa Batalhense (ARB) e em articulação com o Instituto Politécnico de Leiria (IPLeiria).
+1 - A entidade gestora do i9 [nome] é o Município da Batalha, através da Câmara Municipal (CMB), em parceria com a Associação Recreativa Batalhense (ARB) e em articulação com o Instituto Politécnico de Leiria (IPLeiria).
 
-2 - O i9 Batalha poderá integrar Rede Nacional de Incubadoras e Aceleradoras, desenvolver outras parcerias ou participar em programas de Erasmus para Jovens Empreendedores, com o objetivo de prestar todo o tipo de apoio que se revele necessário ao desenvolvimento de cada projeto empresarial e/ou de empreendedorismo.
+2 - O i9 [nome] poderá integrar Rede Nacional de Incubadoras e Aceleradoras, desenvolver outras parcerias ou participar em programas de Erasmus para Jovens Empreendedores, com o objetivo de prestar todo o tipo de apoio que se revele necessário ao desenvolvimento de cada projeto empresarial e/ou de empreendedorismo.
 
-3 - O i9 Batalha integra uma equipa de gestão, nomeada por despacho do Presidente da CMB ou Vereador com competência delegada, sendo a mesma constituída por um presidente e dois vogais, à qual compete a avaliação das candidaturas e dos pedidos de prorrogação dos prazos de permanência na Casa do Conhecimento e da Juventude, de acordo com o previsto no presente Regulamento.
+3 - O i9 [nome] integra uma equipa de gestão, nomeada por despacho do Presidente da CMB ou Vereador com competência delegada, sendo a mesma constituída por um presidente e dois vogais, à qual compete a avaliação das candidaturas e dos pedidos de prorrogação dos prazos de permanência na Casa do Conhecimento e da Juventude, de acordo com o previsto no presente Regulamento.
 
 ###### Artigo 5.º — Localização e instalações
 
-1 - O i9 Batalha encontra-se instalada no edifício municipal designado como Casa do Conhecimento e da Juventude (CCJ), sito no Beco Joaquim Salles Simões Carreira, n.º 1, freguesia e concelho da Batalha.
+1 - O i9 [nome] encontra-se instalada no edifício municipal designado como Casa do Conhecimento e da Juventude (CCJ), sito no Beco Joaquim Salles Simões Carreira, n.º 1, freguesia e concelho da Batalha.
 
-2 - Os espaços alocados ao i9 Batalha são os seguintes:
+2 - Os espaços alocados ao i9 [nome] são os seguintes:
 
-a) Rés-do-chão, com a área de 201,70 m2, onde estão instalados espaços polivalentes, bar e wc que permitem a organização de eventos promocionais dos empreendedores instalados e do próprio i9 Batalha;
+a) Rés-do-chão, com a área de 201,70 m2, onde estão instalados espaços polivalentes, bar e wc que permitem a organização de eventos promocionais dos empreendedores instalados e do próprio i9 [nome];
 
 b) Piso 1, com a área de 110,00 m2, que inclui a maioria dos espaços destinados à instalação de empresas e de coworking, bem como espaços comuns como a sala de reuniões e a copa.
 
@@ -181,27 +183,27 @@ b) Piso 1, com a área de 110,00 m2, que inclui a maioria dos espaços destinado
 
 ###### Artigo 6.º — Serviços
 
-O i9 Batalha assegura aos empreendedores instalados o seguinte:
+O i9 [nome] assegura aos empreendedores instalados o seguinte:
 
 a) Serviços gerais - rede telefónica; infraestrutura de dados com pré-conectividade - internet ativa; segurança e vigilância geral das instalações; limpeza das áreas comuns, bem como dos gabinetes de incubação de cada empresa; ligação de voz à rede (interna ou para o exterior); acesso a sala de reuniões partilhada e espaços comuns; manutenção e conservação de áreas e infraestruturas comuns (arruamentos, espaços verdes e zonas de circulação); manutenção e conservação das redes secundárias de serviços de água; eletricidade; telecomunicações; esgotos; manutenção e conservação dos equipamentos de interesse coletivo (sinalização, iluminação exterior e áreas de lazer); água; e demais fornecimentos relativos às áreas de circulação e aos espaços de uso geral, tal como dos espaços ocupados no que destes fornecimentos for aplicável.
 
 b) Serviços administrativos - balcão de atendimento no edifício; atendimento telefónico e encaminhamento de chamadas telefónicas e de e-mails; gestão das reservas dos espaços comuns e de reunião; gestão de entrada e saída de correio, bem como a respetiva receção e distribuição;
 
-c) Serviços técnicos: apoio ao empreendedorismo tendo em vista a prossecução dos objetivos do i9 Batalha descritos no artigo 2.º; rede de mentoring; equipas de apoio nas áreas relacionadas com o negócio; apoio no acesso a fontes de financiamento; e interligação com entidades de interesse para o negócio mediante o acesso a uma rede de parceiros.
+c) Serviços técnicos: apoio ao empreendedorismo tendo em vista a prossecução dos objetivos do i9 [nome] descritos no artigo 2.º; rede de mentoring; equipas de apoio nas áreas relacionadas com o negócio; apoio no acesso a fontes de financiamento; e interligação com entidades de interesse para o negócio mediante o acesso a uma rede de parceiros.
 
 ###### Artigo 7.º — Modelos e Prazos de Incubação
 
-No i9 Batalha existem os seguintes modelos e correspondentes prazos de incubação:
+No i9 [nome] existem os seguintes modelos e correspondentes prazos de incubação:
 
 a) Incubação virtual sem domiciliação postal - incubação não física (sem ocupação de espaço), com acesso à sala de reuniões e aos serviços técnicos referidos na alínea c) do artigo anterior, dedicada a empresas com sede física própria na ilha Terceira. A incubação virtual é contratada por um período de 1 ano, prorrogável por período igual até a um máximo de 3 anos. Esta prorrogação fica sujeita a aprovação do Presidente da CMB ou Vereador com competência delegada mediante proposta da equipa de gestão;
 
-b) Incubação virtual com domiciliação postal - incubação não física (sem ocupação de espaço), que permite domiciliação postal no i9 Batalha, atendimento telefónico geral, serviço de fax e disponibilidade de sala de reuniões. A incubação virtual é contratada por um período de 1 ano, prorrogável por período igual até a um máximo de 3 anos. Esta prorrogação fica sujeita a aprovação do Presidente da CMB ou Vereador com competência delegada mediante proposta da equipa de gestão;
+b) Incubação virtual com domiciliação postal - incubação não física (sem ocupação de espaço), que permite domiciliação postal no i9 [nome], atendimento telefónico geral, serviço de fax e disponibilidade de sala de reuniões. A incubação virtual é contratada por um período de 1 ano, prorrogável por período igual até a um máximo de 3 anos. Esta prorrogação fica sujeita a aprovação do Presidente da CMB ou Vereador com competência delegada mediante proposta da equipa de gestão;
 
 c) Incubação em coworking/open space - neste modelo a incubação desenvolve-se em espaço comum com outras empresas em regime de pré-incubação (fase prévia à constituição efetiva da empresa, com um limite máximo de 6 meses) ou de incubação, correspondendo o espaço a ocupar a uma área de 2 m2. A incubação em coworking é contratada por um período de 1 ano, prorrogável por período igual, num máximo de 3 anos. Esta prorrogação fica sujeita a aprovação do Presidente da CMB ou Vereador com competência delegada mediante proposta da equipa de gestão.
 
 ###### Artigo 8.º — Candidatos
 
-Podem apresentar candidaturas para incubação no i9 Batalha:
+Podem apresentar candidaturas para incubação no i9 [nome]:
 
 a) Pessoas individuais que pretendam desenvolver um novo negócio, visando criar, com esse fim, uma empresa a sediar no Concelho da Batalha;
 
@@ -211,7 +213,7 @@ c) Promotores já em atividade, desde que se encontrem em fase de arranque (meno
 
 ###### Artigo 9.º — Candidatura e Seleção
 
-1 - O processo de candidatura à incubação no i9 Batalha é formalizado com o preenchimento e entrega do formulário de candidatura a disponibilizar pela mesma, acompanhado pelos documentos aí identificados.
+1 - O processo de candidatura à incubação no i9 [nome] é formalizado com o preenchimento e entrega do formulário de candidatura a disponibilizar pela mesma, acompanhado pelos documentos aí identificados.
 
 2 - A equipa de gestão analisa as candidaturas tendo por base o seguinte:
 
@@ -235,11 +237,11 @@ c) Conhecimentos do candidato quanto à adequação do projeto relativamente aos
 
 4 - Caso o projeto de decisão seja em sentido desfavorável deverá ser realizada a audiência prévia do interessado de acordo com o previsto no Código do Procedimento Administrativo.
 
-5 - O prazo para a decisão final e respetiva notificação aos candidatos é de 30 dias úteis, contados após a entrega do formulário de candidatura e respetiva validação pelo i9 Batalha.
+5 - O prazo para a decisão final e respetiva notificação aos candidatos é de 30 dias úteis, contados após a entrega do formulário de candidatura e respetiva validação pelo i9 [nome].
 
 6 - O prazo previsto no número anterior poderá ser dilatado nos casos em que a equipa de gestão entenda solicitar informação ou documentação adicional para uma melhor avaliação da candidatura.
 
-7 - Caso a candidatura não seja aprovada, o i9 Batalha poderá aconselhar a sua reformulação tendo em vista a apresentação de uma nova candidatura.
+7 - Caso a candidatura não seja aprovada, o i9 [nome] poderá aconselhar a sua reformulação tendo em vista a apresentação de uma nova candidatura.
 
 8 - Após a aprovação da candidatura, a empresa/promotor do projeto deverá dar início à respetiva atividade, independentemente do modelo de incubação pretendido e aprovado, no prazo de 60 dias após a formalização do contrato de incubação, sob pena de caducar a decisão de aprovação referida no n.º 5.
 
@@ -261,23 +263,23 @@ c) Conhecimentos do candidato quanto à adequação do projeto relativamente aos
 
 2 - Os promotores/empresas incubadas devem contratar um seguro de responsabilidade civil para cobertura de eventuais danos provocados aos seus colaboradores ou a terceiros, decorrentes do exercício da sua atividade, e de acidentes de trabalho.
 
-3 - Os promotores/empresas incubadas devem disponibilizar-se a participar ativamente nos eventos organizados pelo i9 Batalha.
+3 - Os promotores/empresas incubadas devem disponibilizar-se a participar ativamente nos eventos organizados pelo i9 [nome].
 
 4 - Os promotores/empresas incubadas devem manter boas relações de convivência, manter a disciplina dos seus colaboradores e dos seus clientes, bem como dar uso normal e adequado às instalações comuns, contribuindo para o seu bom funcionamento.
 
-5 - Os promotores/ empresas incubadas são responsáveis pela manutenção, limpeza e bom estado de utilização do espaço disponibilizado, equipamentos e mobiliário, devendo também zelar pela manutenção e limpeza de todas as áreas comuns do i9 Batalha.
+5 - Os promotores/ empresas incubadas são responsáveis pela manutenção, limpeza e bom estado de utilização do espaço disponibilizado, equipamentos e mobiliário, devendo também zelar pela manutenção e limpeza de todas as áreas comuns do i9 [nome].
 
-###### Artigo 12.º — Utilização e acesso ao i9 Batalha
+###### Artigo 12.º — Utilização e acesso ao i9 [nome]
 
-1 - O acesso ao edifício do i9 Batalha será limitado ao horário preestabelecido pelo Presidente da CMB ou Vereador com competência delegada, excetuando-se o acesso, exclusivamente, por parte dos promotores e seus colaboradores, o qual poderá ser feito 24 horas por dia, desde que devidamente identificados através de código pessoal e intransmissível registado no sistema de controlo de acessos do edifício.
+1 - O acesso ao edifício do i9 [nome] será limitado ao horário preestabelecido pelo Presidente da CMB ou Vereador com competência delegada, excetuando-se o acesso, exclusivamente, por parte dos promotores e seus colaboradores, o qual poderá ser feito 24 horas por dia, desde que devidamente identificados através de código pessoal e intransmissível registado no sistema de controlo de acessos do edifício.
 
 2 - A realização de qualquer obra ou alteração no espaço de incubação pelos promotores/empresas incubadas carece de autorização do Presidente da CMB ou Vereador com competência delegada, na sequência de requerimento fundamentado.
 
-3 - A utilização dos espaços e equipamentos do i9 Batalha restringe-se ao desenvolvimento do objeto social e atividade empresarial dos promotores/empresas incubadas, sendo intransmissível o respetivo direito de utilização.
+3 - A utilização dos espaços e equipamentos do i9 [nome] restringe-se ao desenvolvimento do objeto social e atividade empresarial dos promotores/empresas incubadas, sendo intransmissível o respetivo direito de utilização.
 
-4 - A colocação de publicidade no interior ou exterior do edifício fica sujeita a autorização do i9 Batalha.
+4 - A colocação de publicidade no interior ou exterior do edifício fica sujeita a autorização do i9 [nome].
 
-É proibido fumar nas instalações do i9 Batalha, nos termos da [Lei n.º 37/2007](https://diariodarepublica.pt/dr/detalhe/lei/37-2007-636938), de 14.08, na redação da [Lei n.º 109/2015](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), de 26.08, e da [Lei n.º 63/2017](https://diariodarepublica.pt/dr/detalhe/lei/63-2017-107805893), de 3.08.
+É proibido fumar nas instalações do i9 [nome], nos termos da [Lei n.º 37/2007](https://diariodarepublica.pt/dr/detalhe/lei/37-2007-636938), de 14.08, na redação da [Lei n.º 109/2015](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), de 26.08, e da [Lei n.º 63/2017](https://diariodarepublica.pt/dr/detalhe/lei/63-2017-107805893), de 3.08.
 
 ###### Artigo 13.º — Preços
 
@@ -289,7 +291,7 @@ c) Conhecimentos do candidato quanto à adequação do projeto relativamente aos
 
 ###### Artigo 14.º — Isenção de pagamento dos preços
 
-Em casos excecionais devidamente fundamentados, o i9 Batalha pode, na sequência de despacho do Presidente da CMB, isentar promotores/empresas incubadas do pagamento dos preços previstos no artigo anterior.
+Em casos excecionais devidamente fundamentados, o i9 [nome] pode, na sequência de despacho do Presidente da CMB, isentar promotores/empresas incubadas do pagamento dos preços previstos no artigo anterior.
 
 ###### Artigo 15.º — Incumprimento do promotor/empresa incubada
 
@@ -299,11 +301,11 @@ a) A infração pelo promotor/empresa incubada das normas previstas no presente 
 
 b) A violação pelo promotor/empresa incubada das cláusulas do contrato de incubação;
 
-c) A não utilização responsável pelo promotor/empresa incubada dos espaços, meios e equipamentos do i9 Batalha;
+c) A não utilização responsável pelo promotor/empresa incubada dos espaços, meios e equipamentos do i9 [nome];
 
 d) A dissolução e/ou falência da entidade incubada;
 
-e) A recusa ou a não participação sistemáticas e sem justificação pelo promotor/empresa incubada em participar nos eventos promovidos pelo i9 Batalha.
+e) A recusa ou a não participação sistemáticas e sem justificação pelo promotor/empresa incubada em participar nos eventos promovidos pelo i9 [nome].
 
 ###### Artigo 16.º — Isenção de responsabilidades
 
@@ -327,7 +329,7 @@ Em tudo o que não seja regulado no presente regulamento, aplica-se, subsidiaria
 
 ###### Artigo 20.º — Código de Conduta
 
-Sem prejuízo do disposto na legislação aplicável e no presente regulamento, a CMB poderá elaborar um código de conduta com o objetivo de harmonizar os procedimentos do seu funcionamento e da relação com as demais entidades do i9 Batalha.
+Sem prejuízo do disposto na legislação aplicável e no presente regulamento, a CMB poderá elaborar um código de conduta com o objetivo de harmonizar os procedimentos do seu funcionamento e da relação com as demais entidades do i9 [nome].
 
 ###### Artigo 21.º — Entrada em vigor
 

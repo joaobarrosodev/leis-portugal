@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 740-BR/2012
 
-O Cine-Teatro São João, ex-libris da vila de Palmela, teve projeto do arquiteto Wily Brun e do engenheiro Pedro Cavalieri Martinho. Com a sua inauguração, em 1952, Palmela recebeu um cine-teatro ao nível das casas de espetáculos dos grandes centros urbanos, que desempenhou durante muitos anos um papel de relevo na vida cultural local.
+O Cine-Teatro São João, ex-libris da vila de Palmela, teve projeto do arquiteto [nome] e do engenheiro [nome]. Com a sua inauguração, em 1952, Palmela recebeu um cine-teatro ao nível das casas de espetáculos dos grandes centros urbanos, que desempenhou durante muitos anos um papel de relevo na vida cultural local.
 
 Trata-se de um edifício sóbrio e harmonioso, concordante com os valores do Modernismo, dotado de amplos espaços interiores e de elegantes pormenores decorativos da época. As recentes obras de remodelação do imóvel permitiram manter elementos arquitetónicos e decorativos e mobiliário de origem, e ainda máquinas e outro material com valor museológico.
 

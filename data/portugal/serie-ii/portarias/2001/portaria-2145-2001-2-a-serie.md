@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 Portaria n.º 2145/2001 (2.ª série). - Considerando o disposto no n.º 6 do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção que lhe foi conferida pelo artigo único do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, e pelo n.º 2 do artigo 1.º do [Decreto-Lei n.º 59/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1976-505986), de 23 de Janeiro;
 
-Considerando que o licenciado Carlos Manuel dos Santos Vinagre, chefe de serviço da carreira médica de clínica geral, nomeado, em lugar a extinguir quando vagar, no quadro de pessoal da Administração Regional de Saúde do Alentejo, Sub-Região de Saúde de Portalegre, Centro de Saúde de Nisa, requereu a sua transferência para o quadro de pessoal dos serviços de âmbito sub-regional daquela Sub-Região de Saúde:
+Considerando que o licenciado [nome], chefe de serviço da carreira médica de clínica geral, nomeado, em lugar a extinguir quando vagar, no quadro de pessoal da Administração Regional de Saúde do Alentejo, Sub-Região de Saúde de Portalegre, Centro de Saúde de Nisa, requereu a sua transferência para o quadro de pessoal dos serviços de âmbito sub-regional daquela Sub-Região de Saúde:
 
 Manda o Governo, pelos Ministros das Finanças, da Saúde e da Reforma do Estado e da Administração Pública, que seja criado no quadro de pessoal da Administração Regional de Saúde do Alentejo, Sub-Região de Saúde de Portalegre, serviços de âmbito sub-regional, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, um lugar de chefe de serviço da carreira médica de clínica geral, a extinguir quando vagar.
 

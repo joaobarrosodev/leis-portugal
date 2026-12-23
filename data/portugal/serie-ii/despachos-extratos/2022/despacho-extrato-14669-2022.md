@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,33 +86,33 @@ validation:
 
 Por despacho do Presidente do Instituto Politécnico de Lisboa de 17.08.2022, foram autorizadas as renovações dos contratos de trabalho em funções públicas a termo resolutivo certo na categoria de Assistente Convidado para o Instituto Superior de Contabilidade e Administração de Lisboa, auferindo o vencimento correspondente ao escalão 1 índice 100 da tabela do pessoal docente do ensino superior politécnico dos seguintes docentes:
 
-Paula Cristina Mateus de Carvalho, em regime de tempo parcial 25 % no período de 01.09.2022 a 31.08.2023.
+[nome], em regime de tempo parcial 25 % no período de 01.09.2022 a 31.08.2023.
 
-Anabela Monteiro de Paiva, em regime de tempo parcial 35 % no período de 01.09.2022 a 31.08.2023.
+[nome], em regime de tempo parcial 35 % no período de 01.09.2022 a 31.08.2023.
 
-Cláudia Maria Marramaque Afecto Dias, em regime de tempo parcial 50 % no período de 01.10.2022 a 31.09.2023.
+[nome], em regime de tempo parcial 50 % no período de 01.10.2022 a 31.09.2023.
 
-Manuel Furtado do Amaral Martins, em regime de tempo parcial 50 % no período de 01.09.2022 a 31.08.2023.
+[nome], em regime de tempo parcial 50 % no período de 01.09.2022 a 31.08.2023.
 
-Maria de Lourdes Jesus Amâncio, em regime de tempo parcial 50 % no período de 01.09.2022 a 31.08.2023.
+[nome], em regime de tempo parcial 50 % no período de 01.09.2022 a 31.08.2023.
 
-Eduardo Roque do Rosário Rego, em regime de tempo parcial 50 % no período de 01.09.2022 a 31.08.2023.
+[nome], em regime de tempo parcial 50 % no período de 01.09.2022 a 31.08.2023.
 
-Júlio César Nunes Tormenta, em regime de tempo parcial 50 % no período de 01.09.2022 a 31.08.2023.
+[nome], em regime de tempo parcial 50 % no período de 01.09.2022 a 31.08.2023.
 
-Ana Isabel Marinho Pires, em regime de tempo parcial 50 % no período de 01.09.2022 a 31.08.2023.
+[nome], em regime de tempo parcial 50 % no período de 01.09.2022 a 31.08.2023.
 
-Sandra Cristina Antunes Ribeiro, em regime de tempo parcial 50 % no período de 01.09.2022 a 31.08.2023.
+[nome], em regime de tempo parcial 50 % no período de 01.09.2022 a 31.08.2023.
 
-Ricardo Alexandre Gomes Loureiro, em regime de tempo parcial 50 % no período de 01.09.2022 a 31.08.2023.
+[nome], em regime de tempo parcial 50 % no período de 01.09.2022 a 31.08.2023.
 
-José Eduardo Monteiro Agostinho, em regime de tempo parcial 50 % no período de 01.09.2022 a 31.08.2023.
+[nome], em regime de tempo parcial 50 % no período de 01.09.2022 a 31.08.2023.
 
-Elsa Inês Silva do Rosário Negas, em regime de tempo parcial 55 % no período de 01.09.2022 a 31.08.2023.
+[nome], em regime de tempo parcial 55 % no período de 01.09.2022 a 31.08.2023.
 
-André Filipe Geraldes Barba Fernandes Rodrigues, em regime de tempo parcial 55 % no período de 01.09.2022 a 31.08.2023.
+[nome], em regime de tempo parcial 55 % no período de 01.09.2022 a 31.08.2023.
 
-Lúcio Miguel Teixeira Correia, em regime de tempo parcial 55 % no período de 01.09.2022 a 31.08.2023.
+[nome], em regime de tempo parcial 55 % no período de 01.09.2022 a 31.08.2023.
 
 22.11.2022. - O Vice-Presidente, Prof. Doutor António José da Cruz Belo.
 

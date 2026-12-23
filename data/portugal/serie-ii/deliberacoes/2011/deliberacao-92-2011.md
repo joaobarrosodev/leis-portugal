@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -874,7 +876,7 @@ b) Sector de Energias e Eficiência Energética;
 
 c) Sector de Telecomunicações;
 
-d) Sector de Instalações Eléctricas e Electromecânicas.
+d) Sector de Instalações [nome].
 
 ###### Artigo 46.º — Sector de Energias e Eficiência Energética
 
@@ -906,9 +908,9 @@ c) Apoiar outros serviços na análise de projectos de telecomunicações em obr
 
 d) Acompanhar a aquisição de novos equipamentos.
 
-###### Artigo 48.º — Sector de Instalações Eléctricas e Electromecânicas
+###### Artigo 48.º — Sector de Instalações [nome]
 
-Ao Sector de Instalações Eléctricas e Electromecânicas compete:
+[nome] compete:
 
 a) Propor soluções e medidas eficazes que permitam a prevenção atempada de situações de perigo nas instalações eléctricas e electromecânicas;
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1038430:por
 title: Portaria n.º 210/2008
 short_title: null
-summary: Nomeia o capitão-de-mar-e-guerra Bento Manuel Domingues para o cargo de director do Arsenal do Alfeite
+summary: Nomeia o capitão-de-mar-e-guerra [nome] para o cargo de director do Arsenal do Alfeite
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Portaria n.º 210/2008
 
-Manda o Chefe do Estado-Maior da Armada, nos termos do estabelecido no artigo 2.º do [Decreto-Lei n.º 523/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/523-1980-457581), de 05 de Novembro, conjugado com a alínea a) do n.º 4 da [Portaria n.º 1227/91](https://diariodarepublica.pt/dr/detalhe/portaria/1227-1991-402553), de 31 de Dezembro, nomear o 20280 Capitão-de-mar-e-guerra da classe de Engenheiros Construtores Navais Bento Manuel Domingues para o cargo de Director, em comissão de serviço, em lugar além do quadro do pessoal do Arsenal do Alfeite, com início em 27 de Novembro de 2007.
+Manda o Chefe do Estado-Maior da Armada, nos termos do estabelecido no artigo 2.º do [Decreto-Lei n.º 523/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/523-1980-457581), de 05 de Novembro, conjugado com a alínea a) do n.º 4 da [Portaria n.º 1227/91](https://diariodarepublica.pt/dr/detalhe/portaria/1227-1991-402553), de 31 de Dezembro, nomear o [número] Capitão-de-mar-e-guerra da classe de Engenheiros Construtores Navais [nome] para o cargo de Director, em comissão de serviço, em lugar além do quadro do pessoal do Arsenal do Alfeite, com início em 27 de Novembro de 2007.
 
 7 de Fevereiro de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

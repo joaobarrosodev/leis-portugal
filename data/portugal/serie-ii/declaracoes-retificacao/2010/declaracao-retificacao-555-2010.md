@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 555/2010
 
 No número do Diário da República a seguir indicado, deve ser considerada a seguinte rectificação:
 
-Por ter saído com inexactidão o aviso n.º 52/2010, publicado no Diário da República, 2.ª série, n.º 2, de 5 de Janeiro de 2010, rectifica-se, a p. 78, a publicação referente a Celina Pilar Marques Sequeira da Pena Costa, pelo que onde se lê «O presente despacho produz efeitos a 1 de Janeiro de 2009» deve ler-se «O presente despacho produz efeitos a 1 de Janeiro de 2010».
+Por ter saído com inexactidão o aviso n.º 52/2010, publicado no Diário da República, 2.ª série, n.º 2, de 5 de Janeiro de 2010, rectifica-se, a p. 78, a publicação referente a [nome], pelo que onde se lê «O presente despacho produz efeitos a 1 de Janeiro de 2009» deve ler-se «O presente despacho produz efeitos a 1 de Janeiro de 2010».
 
 3 de Março de 2010. - O Secretário-Geral, José de Barros.
 

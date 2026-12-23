@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1354,7 +1356,7 @@ e) Além das competências previstas nas alíneas anteriores, compete-lhe ainda 
 
 ###### Artigo 40.º — Setor de Obras Municipais
 
-1 - O Setor de Obras Municipais (SOM), é um setor operacional na dependência da DOAI, e engloba o Serviço de Construção, o Serviço de Trânsito e o Serviço de Carpintaria e Serralharia.
+1 - O Setor de Obras Municipais (SOM), é um setor operacional na dependência da DOAI, e engloba o Serviço de Construção, o Serviço de Trânsito e o Serviço de [nome].
 
 2 - O Serviço de Construção (SC) tem, designadamente, as seguintes atribuições:
 
@@ -1388,7 +1390,7 @@ d) Gestão operacional da mobilidade urbana de acordo com as atribuições próp
 
 e) Além das competências previstas nas alíneas anteriores, compete-lhe ainda exercer as demais funções, procedimentos, tarefas ou atribuições que lhes forem cometidos por lei, norma, regulamento, deliberação, despacho ou determinação superior.
 
-4 - O Serviço de Carpintaria e Serralharia (SCS) tem, designadamente, as seguintes atribuições:
+4 - O Serviço de [nome] (SCS) tem, designadamente, as seguintes atribuições:
 
 a) Proceder à execução, conservação e reparação de mobiliário e outros;
 

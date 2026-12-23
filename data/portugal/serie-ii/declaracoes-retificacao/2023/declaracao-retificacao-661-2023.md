@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 7049/2023](https://diariodarepublica.pt/dr/detalhe/despacho/7049-2023-215066038), publicado no Diário da República, 2.ª série, n.º 127, de 3 de julho de 2023, a p. 41, retifica-se que onde se lê:
 
-«SCH MARME 066603 D Arlindo do Carmo Madeira CFMTFA
+«SCH MARME [número] D [nome]
 
 Preenche a vaga em aberto na especialidade.
 
@@ -96,7 +98,7 @@ Conta a antiguidade desde 3 de março de 2023.»
 
 deve ler-se:
 
-«SCH MARME 066603 D Arlindo do Carmo Madeira CFMTFA
+«SCH MARME [número] D [nome]
 
 Preenche a vaga em aberto na especialidade.
 

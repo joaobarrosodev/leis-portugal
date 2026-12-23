@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por ter saído com inexatidão o [Aviso (extrato) n.º 5391/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/5391-2026-1070762010), publicado no Diário da República, 2.ª série, n.º 49, de 11 de março de 2026, retifica-se o seguinte:
 
-Onde se lê «Maria Mafalda da Costa e Viseu Lopes Lírio.» deve ler-se «Mafalda da Costa e Viseu Lopes Lírio.».
+Onde se lê «[nome].» deve ler-se «[nome].».
 
 17 de março de 2026. - O Vereador dos Recursos Humanos, Paulo Jorge Pereira Pinto.
 

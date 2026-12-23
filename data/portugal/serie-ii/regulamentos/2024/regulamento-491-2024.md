@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -876,7 +878,7 @@ c) […]
 
 d) […]
 
-e) Estudar, conservar e divulgar o espólio do Mestre Escultor Domingos Soares Branco, do qual a Câmara Municipal é depositária, com o estudo das suas coleções, organização e informatização do inventário, conservação e acondicionamento do seu acervo, realização de exposições, levando a cabo a conservação das suas coleções, mediante o restauro.
+e) Estudar, conservar e divulgar o espólio do Mestre [nome], do qual a Câmara Municipal é depositária, com o estudo das suas coleções, organização e informatização do inventário, conservação e acondicionamento do seu acervo, realização de exposições, levando a cabo a conservação das suas coleções, mediante o restauro.
 
 4 - (Revogado.)
 
@@ -928,7 +930,7 @@ g) […]
 
 a) Gerir os acervos museológicos à guarda do Município de Mafra, afetos aos seus museus e centros de interpretação, adotando medidas indicadas para a sua conservação e acondicionamento, organização e informatização do inventário, estudo das coleções, bem como levar a cabo a sua valorização e enriquecimento, mediante o restauro e a aquisição de bens culturais, de forma seletiva e gradual;
 
-b) Gerir os espólios sob tutela do Município de Mafra, designadamente afetos ao Museu Municipal Prof. Raúl de Almeida, Museu Popular Beatriz Costa, Centro de Interpretação da Vila de Mafra (CIVIMafra) e Centro de Interpretação do Barro de Mafra ou outras futuras instalações desse âmbito, levando a cabo as ações enunciadas na alínea anterior;
+b) Gerir os espólios sob tutela do Município de Mafra, designadamente afetos ao Museu Municipal Prof. Raúl de Almeida, Museu Popular [nome], Centro de Interpretação da Vila de Mafra (CIVIMafra) e Centro de Interpretação do Barro de Mafra ou outras futuras instalações desse âmbito, levando a cabo as ações enunciadas na alínea anterior;
 
 c) (Revogado.)
 
@@ -976,7 +978,7 @@ k) Implementar projetos educativos (para escolas, família ou público em geral)
 
 l) Gerir e divulgar os Centros de Interpretação das Linhas de Torres (Mafra e Serra do Socorro), assim como todas as obras militares do município (monumentos nacionais ao abrigo do [Decreto n.º 10/2019](https://diariodarepublica.pt/dr/detalhe/decreto/10-2019-121579661)), no âmbito da Rota Histórica das Linhas de Torres - Associação para o Desenvolvimento Turístico e Patrimonial das Linhas de Torres Vedras (RHLT);
 
-m) Gerir e divulgar as ações desenvolvidas no âmbito do projeto intermunicipal “Felicitas Iulia Olisipo - Lisboa Romana”;
+m) Gerir e divulgar as ações desenvolvidas no âmbito do projeto intermunicipal “[nome] - Lisboa Romana”;
 
 n) Colaborar na preparação de propostas de instrumentos de gestão territorial com o estabelecimento de normativo de salvaguarda do património arqueológico em termos municipais.
 
@@ -3610,7 +3612,7 @@ e) Participar em grupos de trabalho multidisciplinares e pluri-institucionais, c
 
 f) Garantir a conceção, implementação e avaliação de documentos estratégicos, de diagnóstico e de ação, no âmbito da intervenção social, saúde, emprego e habitação;
 
-g) Prestar apoio e colaborar com instituições do setor social, designadamente Instituições ­Particulares de Solidariedade Social, Organizações Não Governamentais e outras Entidades de natureza social, através da realização de projetos, bem como do atendimento e encaminhamento de situações entre si;
+g) Prestar apoio e colaborar com instituições do setor social, designadamente Instituições Particulares de Solidariedade Social, Organizações Não Governamentais e outras Entidades de natureza social, através da realização de projetos, bem como do atendimento e encaminhamento de situações entre si;
 
 h) Participar na Comissão de Proteção de Crianças e Jovens em perigo, assegurando o apoio logístico e de recursos humanos, conforme disposições regulamentares aplicáveis;
 
@@ -3802,7 +3804,7 @@ ii) Emitir pareceres, quando solicitado, sobre questões relacionadas com o patr
 
 iii) Gerir a Coleção de Arte Municipal (inventariação e acondicionamento), que resulta sobretudo da doação de peças originárias das exposições realizadas nas galerias municipais.
 
-iv) Estudar, conservar e divulgar o espólio do Mestre Escultor Domingos Soares Branco, do qual a Câmara Municipal é depositária, com o estudo das suas coleções, organização e informatização do inventário, conservação e acondicionamento do seu acervo, realização de exposições, levando a cabo a conservação das suas coleções, mediante o restauro.
+iv) Estudar, conservar e divulgar o espólio do Mestre [nome], do qual a Câmara Municipal é depositária, com o estudo das suas coleções, organização e informatização do inventário, conservação e acondicionamento do seu acervo, realização de exposições, levando a cabo a conservação das suas coleções, mediante o restauro.
 
 4 - (Revogado.)
 
@@ -3922,7 +3924,7 @@ c) Propor e implementar modelos de partilha e circulação de informação inter
 
 a) Gerir os acervos museológicos à guarda do Município de Mafra, afetos aos seus museus e centros de interpretação, adotando medidas indicadas para a sua conservação e acondicionamento, organização e informatização do inventário, estudo das coleções, bem como levar a cabo a sua valorização e enriquecimento, mediante o restauro e a aquisição de bens culturais, de forma seletiva e gradual;
 
-b) Gerir os espólios sob tutela do Município de Mafra, designadamente afetos ao Museu Municipal Prof. Raúl de Almeida, Museu Popular Beatriz Costa,, Centro de Interpretação da Vila de Mafra (CIVIMafra) e Centro de Interpretação do Barro de Mafra ou outras futuras instalações desse âmbito, levando a cabo as ações enunciadas na alínea anterior;
+b) Gerir os espólios sob tutela do Município de Mafra, designadamente afetos ao Museu Municipal Prof. Raúl de Almeida, Museu Popular [nome],, Centro de Interpretação da Vila de Mafra (CIVIMafra) e Centro de Interpretação do Barro de Mafra ou outras futuras instalações desse âmbito, levando a cabo as ações enunciadas na alínea anterior;
 
 c) (Revogado.)
 
@@ -3970,7 +3972,7 @@ k) Implementar projetos educativos (para escolas, família ou público em geral)
 
 l) Gerir e divulgar os Centros de Interpretação das Linhas de Torres (Mafra e Serra do Socorro), assim como todas as obras militares do município (monumentos nacionais ao abrigo do [Decreto n.º 10/2019](https://diariodarepublica.pt/dr/detalhe/decreto/10-2019-121579661)), no âmbito da Rota Histórica das Linhas de Torres - Associação para o Desenvolvimento Turístico e Patrimonial das Linhas de Torres Vedras (RHLT);
 
-m) Gerir e divulgar as ações desenvolvidas no âmbito do projeto intermunicipal “Felicitas Iulia Olisipo - Lisboa Romana”;
+m) Gerir e divulgar as ações desenvolvidas no âmbito do projeto intermunicipal “[nome] - Lisboa Romana”;
 
 n) Colaborar na preparação de propostas de instrumentos de gestão territorial com o estabelecimento de normativo de salvaguarda do património arqueológico em termos municipais.
 

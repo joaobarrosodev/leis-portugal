@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 299/2001 (2.ª série)
 
-Declaração n.º 299/2001 (2.ª série). - Torna-se público que é considerado sem efeito o despacho (extracto) n.º 18 887/2001 (2.ª série) publicado no Diário da República, 2.ª série, n.º 211, de 25 de Setembro de 2001, verificada a renúncia de aceitação, após concurso interno de ingresso, em regime de estágio de ingresso na carreira técnica superior, para lugar de técnico superior de 2.ª classe do quadro de pessoal da Comissão para a Igualdade e para os Direitos das Mulheres, pela candidata Cláudia Maria Escobar Meireles Graça.
+Declaração n.º 299/2001 (2.ª série). - Torna-se público que é considerado sem efeito o despacho (extracto) n.º 18 887/2001 (2.ª série) publicado no Diário da República, 2.ª série, n.º 211, de 25 de Setembro de 2001, verificada a renúncia de aceitação, após concurso interno de ingresso, em regime de estágio de ingresso na carreira técnica superior, para lugar de técnico superior de 2.ª classe do quadro de pessoal da Comissão para a Igualdade e para os Direitos das Mulheres, pela candidata [nome].
 
 27 de Setembro de 2001. - A Presidente, Ana Maria Quintans Fernandes Ferreira Braga da Cruz.

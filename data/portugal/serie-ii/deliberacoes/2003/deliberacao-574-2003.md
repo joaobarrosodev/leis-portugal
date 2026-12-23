@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 574/2003. - Ao abrigo do disposto nos n.os 2, 4 e 5 do despacho n.º 5484/2003 (2.ª série), de 10 de Março, do Secretário de Estado Adjunto e das Pescas, publicado na 2.ª série do Diário da República, n.º 67, de 20 de Março de 2003, nos artigos 35.º e 36.º do Código do Procedimento Administrativo e no n.º 6 do artigo 7.º do [Decreto-Lei n.º 106/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1997-381752), de 2 de Maio, o conselho administrativo, na sua reunião de 3 de Abril de 2003, deliberou o seguinte:
 
-1 - Subdelegar no presidente do conselho administrativo, Dr. Carlos Manuel de Agrela Pinheiro, as seguintes competências:
+1 - Subdelegar no presidente do conselho administrativo, Dr. [nome], as seguintes competências:
 
 1.1 - Autorizar despesas com locação e aquisições de bens e serviços, a que se refere a alínea c) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, conjugada com o n.º 3 do artigo 28.º do mesmo diploma, até ao limite de Euro 249 398,95;
 
@@ -106,7 +108,7 @@ Deliberação n.º 574/2003. - Ao abrigo do disposto nos n.os 2, 4 e 5 do despac
 
 1.6 - Autorizar o processamento de despesas resultantes de acidentes em serviço, até ao limite de Euro 4987,98.
 
-2 - Delegar no presidente do conselho administrativo, Dr. Carlos Manuel de Agrela Pinheiro, os seguintes poderes e competências:
+2 - Delegar no presidente do conselho administrativo, Dr. [nome], os seguintes poderes e competências:
 
 2.1 - Zelar pela cobrança das receitas e promover o seu depósito nos prazos legais;
 
@@ -128,4 +130,4 @@ do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei
 
 5 - A presente deliberação ratifica todos os actos praticados pelo presidente do conselho administrativo, no âmbito das competências subdelegadas e delegadas.
 
-31 de Março de 2003. - O Conselho Administrativo: Fernando Manuel d'Almeida Bernardo - Aida Sebastião Palminha - José Augusto Cardoso Resende.
+31 de Março de 2003. - O Conselho Administrativo: [nome] - [nome] - [nome].

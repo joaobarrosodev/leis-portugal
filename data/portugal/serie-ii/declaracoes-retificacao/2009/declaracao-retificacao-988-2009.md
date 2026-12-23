@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Onde se lê:
 
 Área de Saúde Mental e Psiquiátrica:
 
-Maria da Conceição Pereira Ferreira.
+[nome].
 
 ...»
 
@@ -106,7 +108,7 @@ Deve ler-se:
 
 Área de Saúde Mental e Psiquiátrica:
 
-Maria da Conceição Pereira Ferreira - Escalão 3 - Índice 175.
+[nome] - Escalão 3 - Índice 175.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

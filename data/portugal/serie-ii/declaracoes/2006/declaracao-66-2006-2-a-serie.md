@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 # Declaração n.º 66/2006 (2.ª série)
 
-Declaração n.º 66/2006 (2.ª série). - Para os efeitos do disposto no n.º 2 do artigo 6.º da [Lei n.º 43/2004](https://diariodarepublica.pt/dr/detalhe/lei/43-2004-480712), de 18 de Agosto, declara-se que o procurador-geral-adjunto licenciado Amadeu Francisco Ribeiro Guerra renunciou ao cargo de vogal da Comissão Nacional de Protecção de Dados com efeitos a partir de 31 de Março de 2006.
+Declaração n.º 66/2006 (2.ª série). - Para os efeitos do disposto no n.º 2 do artigo 6.º da [Lei n.º 43/2004](https://diariodarepublica.pt/dr/detalhe/lei/43-2004-480712), de 18 de Agosto, declara-se que o procurador-geral-adjunto licenciado [nome] renunciou ao cargo de vogal da Comissão Nacional de Protecção de Dados com efeitos a partir de 31 de Março de 2006.
 
 7 de Abril de 2006. - Pela Secretária-Geral, a Adjunta, Maria do Rosário Boléo.

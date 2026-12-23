@@ -35,7 +35,9 @@ entry_into_force:
     continuidade da vigência do presente Regulamento
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Apreciação pública do projeto de Regulamento do Programa Oportunidades
 
 Em cumprimento da Deliberação n.º 20/CM/2023, de 10/2, publicita-se, para apreciação pública, nos termos dos artigos 100.º e 101.º do Código do Procedimento Administrativo (CPA), o projeto do Regulamento do Programa Municipal "Oportunidades", que se publicita em anexo ao presente aviso.
 
-As sugestões, propostas, pareceres e/ou reclamações, apresentadas obrigatoriamente por escrito no prazo de 30 dias úteis, a contar do dia seguinte à publicação deste aviso no Diário da República (DR), serão dirigidas ao presidente da Câmara Municipal de Barrancos, por via postal para Praça do Município n.º 2, 7230-030 Barrancos, por fax - 285950638 ou e-mail cmb.dasc@cm-barrancos.pt.
+As sugestões, propostas, pareceres e/ou reclamações, apresentadas obrigatoriamente por escrito no prazo de 30 dias úteis, a contar do dia seguinte à publicação deste aviso no Diário da República (DR), serão dirigidas ao presidente da Câmara Municipal de Barrancos, por via postal para Praça do Município n.º 2, 7230-030 Barrancos, por fax - [número] ou e-mail cmb.dasc@cm-barrancos.pt.
 
 O projeto do regulamento do programa citado, anexo, será afixado no átrio do edifício dos Paços do Município e publicado no sítio eletrónico do Município - www.cm-barrancos.pt, no dia de publicação deste aviso no DR.
 
@@ -444,7 +446,7 @@ c) Beneficiário do Rendimento Social de Inserção;
 
 2 - Os requisitos previstos no n.º 1 são cumulativos com as seguintes condições:
 
-a) Residentes em Barrancos há pelo menos 6 meses, situação que deve ser confirmada por declaração emitida pela Junta de Freguesia ou ainda por documento oficial idóneo;
+a) Residentes em [morada] há pelo menos 6 meses, situação que deve ser confirmada por declaração emitida pela Junta de Freguesia ou ainda por documento oficial idóneo;
 
 b) Residência fiscal no concelho e freguesia de Barrancos, há pelo menos 6 meses, confirmada por declaração emitida pela Agência Tributária;
 
@@ -682,7 +684,7 @@ c) Se encontrem à procura de primeiro emprego, sejam desempregados à procura d
 
 2 - Os requisitos previstos no n.º 1 são cumulativos com a seguinte condição:
 
-a) Residentes em Barrancos há pelo menos 6 meses, situação que deve ser confirmada por declaração emitida pela Junta de Freguesia ou por documento oficial idóneo ou;
+a) Residentes em [morada] há pelo menos 6 meses, situação que deve ser confirmada por declaração emitida pela Junta de Freguesia ou por documento oficial idóneo ou;
 
 b) Naturais do Município de Barrancos, ou que não tendo aqui nascido, hajam aqui residido pelo menos por dez anos e que, estando aqui recenseados pretendam voltar a morar no concelho de Barrancos.
 
@@ -948,7 +950,7 @@ i) Outros empreendedores que apresentem iniciativas empresariais privadas desenv
 
 2 - Os requisitos previstos no n.º 1 são cumulativos com a seguinte condição:
 
-a) Residentes em Barrancos há pelo menos 6 meses, situação que deve ser confirmada por declaração emitida pela Junta de Freguesia ou ainda por documento oficial idóneo;
+a) Residentes em [morada] há pelo menos 6 meses, situação que deve ser confirmada por declaração emitida pela Junta de Freguesia ou ainda por documento oficial idóneo;
 
 b) Os empreendedores referidos na alínea b), do n.º 1, deverão estar legalmente constituídas, com sede no concelho de Barrancos e desenvolvam a sua atividade no concelho de Barrancos.
 
@@ -1208,7 +1210,7 @@ a) Tenham idade compreendida entre os 16 e os 26 anos de idade, à data da apres
 
 b) Frequência escolar obrigatória quando aplicável ou ser detentor de escolaridade obrigatória nos demais casos;
 
-c) Residentes em Barrancos há pelo menos 6 meses, situação que deve ser confirmada por declaração emitida pela Junta de Freguesia ou ainda por documento oficial idóneo;
+c) Residentes em [morada] há pelo menos 6 meses, situação que deve ser confirmada por declaração emitida pela Junta de Freguesia ou ainda por documento oficial idóneo;
 
 d) Não se encontrem a exercer qualquer atividade profissional remunerada, independentemente do título ou qualificação do vínculo existente.
 
@@ -1530,7 +1532,7 @@ e) Contribuir para a igualdade de oportunidades.
 
 1 - É destinatário da presente Medida, a pessoa que reúna, cumulativamente, os seguintes requisitos:
 
-a) Seja residente em Barrancos há pelo menos 6 (seis) meses;
+a) Seja residente em [morada] há pelo menos 6 (seis) meses;
 
 b) Ser maior de idade;
 

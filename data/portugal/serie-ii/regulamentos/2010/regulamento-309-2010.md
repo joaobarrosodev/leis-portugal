@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -904,7 +906,7 @@ Nesta Secção, as taxas deste capítulo enquadram-se no Tipo A e no Tipo C - as
 
 Foram apurados os custos de funcionamento anuais dos vários equipamentos municipais incluídos neste Capítulo, nomeadamente de:
 
-Museu Etnográfico de Vilarinho da Furna/Porta do PNPG.
+Museu Etnográfico de [nome]/Porta do PNPG.
 
 Foram apurados os custos de funcionamento com custos com pessoal, fornecimentos e serviços externos, amortizações, custos administrativos com o processamento da receita (componente do Tipo B) e custos indirectos da unidade orgânica à qual está afecta a mão-de-obra do respectivo equipamento, tendo em conta o número de minutos totais anuais ocupados pelos funcionários afectos multiplicou-se esse valor pelo valor do custo por minuto da respectiva unidade orgânica.
 

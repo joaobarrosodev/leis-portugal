@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Homologação da lista de classificação final dos candidatos ao procedimento c
 
 Torna-se público que, por deliberação do Conselho de Administração da Unidade Local de Saúde Almada Seixal, E. P. E. de 30/10/2024, foi homologada alista de classificação final dos candidatos ao procedimento concursal comum para provimento de um lugar de assistente graduado sénior de ginecologia eobstetrícia da carreira médica eespecial médica, aberto pelo [Aviso n.º 14572/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/14572-2024-872279800), publicado no Diário da República, 2.ª série, n.º 137, de 17 de julho de 2024, tendo acandidata única obtido aseguinte classificação:
 
-1.º Cristina Maria Fontes da Silva Leite Cerqueira - 15,38 valores (quinze valores etrinta eoito centésimas).
+1.º [nome] - 15,38 valores (quinze valores etrinta eoito centésimas).
 
 04/11/2024. - A Presidente do Conselho de Administração, Teresa Machado Luciano.
 

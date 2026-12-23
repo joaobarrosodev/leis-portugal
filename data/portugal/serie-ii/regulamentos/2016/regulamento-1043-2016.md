@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -256,6 +258,6 @@ Os casos omissos serão resolvidos pelo CCC.
 
 2 - É revogado o Regulamento de Funcionamento do CCC aprovado pelo conselho diretivo nacional em 4 de fevereiro de 2008.
 
-8 de outubro de 2016. - O Presidente da Mesa da Assembleia de Representantes, Engenheiro Fernando Ferreira Santo. - A Vice-Presidente da Mesa da Assembleia de Representantes, Engenheira Maria Teresa C. P. da Silva Ponce de Leão (em substituição, Engenheiro Gerardo José Sampaio Silva Saraiva de Meneses). - A Secretária da Mesa da Assembleia de Representantes, Engenheira Maria Helena Pêgo Terêncio.
+8 de outubro de 2016. - O Presidente da Mesa da Assembleia de Representantes, Engenheiro Fernando Ferreira Santo. - A Vice-Presidente da Mesa da Assembleia de Representantes, Engenheira Maria Teresa C. P. da Silva Ponce de Leão (em substituição, Engenheiro [nome]). - A Secretária da Mesa da Assembleia de Representantes, Engenheira Maria Helena Pêgo Terêncio.
 
 209987183

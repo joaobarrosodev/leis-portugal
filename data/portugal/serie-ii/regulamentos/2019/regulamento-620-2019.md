@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,11 +119,11 @@ validation:
 
 # Regulamento n.º 620/2019
 
-O ISLA - Instituto Superior de Leiria, Sociedade Unipessoal Lda., entidade instituidora do ISLA - Instituto Superior de Gestão e Administração de Leiria, reconhecida pelo [Despacho n.º 15248/2010](https://diariodarepublica.pt/dr/detalhe/despacho/15248-2010-1532995), de 18 de agosto, procede à publicação, nos termos do n.º 3 do artigo 25.º do Regulamento aprovado pela [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, alterada pela Portaria n.º 305/2016, de 6 de dezembro, do Regulamento dos Regimes de Reingresso e de Mudança de Par Instituição/Curso do ISLA - Instituto Superior de Gestão e Administração de Leiria.
+O ISLA - Instituto Superior de Leiria, Sociedade [nome]., entidade instituidora do ISLA - Instituto Superior de Gestão e Administração de Leiria, reconhecida pelo [Despacho n.º 15248/2010](https://diariodarepublica.pt/dr/detalhe/despacho/15248-2010-1532995), de 18 de agosto, procede à publicação, nos termos do n.º 3 do artigo 25.º do Regulamento aprovado pela [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, alterada pela Portaria n.º 305/2016, de 6 de dezembro, do Regulamento dos Regimes de Reingresso e de Mudança de Par Instituição/Curso do ISLA - Instituto Superior de Gestão e Administração de Leiria.
 
 O presente Regulamento foi aprovado pelos órgãos do ISLA - Instituto Superior de Gestão e Administração de Leiria, estatutariamente competentes.
 
-4 de abril de 2019. - Pela Gerência, Manuel de Almeida Damásio.
+4 de abril de 2019. - Pela Gerência, [nome].
 
 Regulamento dos Regimes de Reingresso e de Mudança de Par Instituição/Curso
 
@@ -243,7 +245,7 @@ c) Uma fotografia;
 
 d) Certidão de habilitações do ensino superior ou declaração de matrícula;
 
-e) Ficha ENES ou declaração comprovativa da forma de ingresso no Ensino Superior, com indicação dos exames de acesso realizados e respetivas classificações;
+e) [nome] ou declaração comprovativa da forma de ingresso no Ensino Superior, com indicação dos exames de acesso realizados e respetivas classificações;
 
 f) Comprovativo de satisfação dos pré-requisitos, quando aplicável.
 

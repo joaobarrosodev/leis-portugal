@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,16 +86,16 @@ validation:
 
 Deliberação n.º 320/2004 - AP. - Por deliberação do conselho de administração do Centro Hospitalar da Póvoa de Varzim/Vila do Conde de 14 de Janeiro de 2004, foi autorizado o regime de horário acrescido, quarenta e duas horas semanais, aos enfermeiros especialistas a seguir indicados no período de 1 de Janeiro a 31 de Março de 2004:
 
-Maria Assunção Gomes Magalhães.
+[nome].
 
-Maria Goretti Pereira de Oliveira.
+[nome].
 
-Isabel Maria Mesquita Gomes Costa.
+[nome].
 
-Maria Conceição Flores da Cunha Bompastor.
+[nome].
 
-Maria de Fátima Ferreira Lopes de Faria.
+[nome].
 
-Maria Manuela Cunha Carvalho Santos.
+[nome].
 
 19 de Janeiro de 2004. - O Presidente do Conselho de Administração, Pedro dos Reis Pedroso de Lima.

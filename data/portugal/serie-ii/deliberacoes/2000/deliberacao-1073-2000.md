@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ validation:
 
 Deliberação n.º 1073/2000. - Nos termos dos artigos 35.º a 41.º do Código do Procedimento Administrativo e no uso da faculdade que lhe foi conferida pelo despacho n.º 5565/2000 (2.ª série), de 4 de Fevereiro, da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000, o conselho de administração do Instituto de Gestão Informática e Financeira da Saúde deliberou, em sessão de 6 de Junho de 2000, delegar e subdelegar as seguintes competências:
 
-1 - No presidente, Dr. Manuel Ferreira Teixeira:
+1 - No presidente, Dr. [nome]:
 
 1.1 - No âmbito da gestão de recursos humanos:
 
@@ -158,7 +160,7 @@ Deliberação n.º 1073/2000. - Nos termos dos artigos 35.º a 41.º do Código 
 
 2.1.5 - Autorizar despesas com empreitadas de obras públicas, locação e aquisição de bens e serviços de instituições e serviços integrados no Serviço Nacional de Saúde até ao montante de 300 000 contos.
 
-3 - Na vogal Dr.ª Maria Suzete Lucas Brandão Tranquada:
+3 - Na vogal Dr.ª [nome]:
 
 3.1 - No âmbito da gestão orçamental e realização de despesas:
 
@@ -166,7 +168,7 @@ Deliberação n.º 1073/2000. - Nos termos dos artigos 35.º a 41.º do Código 
 
 3.1.2 - Autorizar os pagamentos a que se refere o n.º 3 do artigo 4.º do [Decreto-Lei n.º 265/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1978-299226), de 30 de Agosto.
 
-4 - Na vogal Dr.ª Maria Helena Duarte Tavares Lopes Pereira:
+4 - Na vogal Dr.ª [nome]:
 
 4.1 - No âmbito da gestão de recursos humanos:
 
@@ -178,4 +180,4 @@ Deliberação n.º 1073/2000. - Nos termos dos artigos 35.º a 41.º do Código 
 
 5 - A presente deliberação produz efeitos desde 10 de Março de 2000, ficando por este meio ratificados todos os actos que, no âmbito dos poderes delegados e subdelegados, tenham sido praticados.
 
-6 de Junho de 2000. - O Conselho de Administração: Presidente, Manuel Ferreira Teixeira - Vogais: Maria Helena Duarte Tavares Lopes Pereira - Maria Suzete Lucas Brandão Tranquada.
+6 de Junho de 2000. - O Conselho de Administração: Presidente, [nome] - Vogais: [nome] - [nome].

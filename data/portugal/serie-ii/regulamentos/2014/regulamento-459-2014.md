@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -201,7 +203,7 @@ iv) (igual ou maior que) 10 e (menor que) 20 postos de trabalho - 40 %;
 
 v) (igual ou maior que) 1 e (menor que) 10 postos de trabalho - 20 %;
 
-c) Percentagem do número de posto(s) de trabalho(s) criados, com desempregado(s) jovens, com idades compreendidas entre os 18 e os 30 anos, inclusive, detentores de uma qualificação de nível 4, 5, 6, 7 ou 8 do Quadro Nacional de Qualificações (QNQ), inscritos no Centro de Emprego do Baixo Ave, Vila Nova de Famalicão, JD (15 %):
+c) Percentagem do número de posto(s) de trabalho(s) criados, com desempregado(s) jovens, com idades compreendidas entre os 18 e os 30 anos, inclusive, detentores de uma qualificação de nível 4, 5, 6, 7 ou 8 do Quadro Nacional de Qualificações (QNQ), inscritos no Centro de Emprego do [nome], Vila Nova de Famalicão, JD (15 %):
 
 i) = 100 % dos postos de trabalho criados - 100 %;
 

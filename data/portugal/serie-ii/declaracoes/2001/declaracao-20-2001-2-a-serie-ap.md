@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 20/2001 (2.ª série) - AP
 
-Declaração n.º 20/2001 (2.ª série) - AP. - Por despacho de 31 de Janeiro de 2001, o conselho de administração do Hospital Distrital do Montijo, constituiu, nos termos dos artigos 23.º e 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), uma comissão de avaliação curricular para a passagem de um candidato à categoria de assistente graduado da carreira médica hospitalar. Face à acta única, e mediante parecer favorável daquela comissão, o conselho de administração em seu despacho de 20 de Junho de 2001, conferiu à assistente de anestesiologia do quadro deste Hospital, Dr.ª Maria Isabel Silva Duarte, a categoria de assistente graduada de anestesiologia. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Declaração n.º 20/2001 (2.ª série) - AP. - Por despacho de 31 de Janeiro de 2001, o conselho de administração do Hospital Distrital do Montijo, constituiu, nos termos dos artigos 23.º e 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), uma comissão de avaliação curricular para a passagem de um candidato à categoria de assistente graduado da carreira médica hospitalar. Face à acta única, e mediante parecer favorável daquela comissão, o conselho de administração em seu despacho de 20 de Junho de 2001, conferiu à assistente de anestesiologia do quadro deste Hospital, Dr.ª [nome], a categoria de assistente graduada de anestesiologia. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 26 de Junho de 2001. - A Administradora-Delegada, Ana Maria Nunes.

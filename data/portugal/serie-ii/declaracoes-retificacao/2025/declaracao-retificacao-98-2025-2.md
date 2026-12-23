@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -76,7 +78,9 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-10-23T15:02:27Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -88,19 +92,9 @@ Por ter sido publicado com inexatidão, retifica-se o teor do despacho da design
 
 Onde se lê:
 
-«Nota curricular de Marco António Pratas Feteira
+«Nota curricular de [nome]
 
-[…]
-
-De 2019 a 2014 - exerceu funções de assistente técnico na Câmara Municipal de Salvaterra de Magos;»
-
-deve ler-se:
-
-«Nota curricular de Marco António Pratas Feteira
-
-[…]
-
-De 2009 a 2014 - exerceu funções de assistente técnico na Câmara Municipal de Salvaterra de Magos;»
+[[…]
 
 8 de janeiro de 2025. - O Presidente da Câmara, Francisco Silvestre de Oliveira.
 

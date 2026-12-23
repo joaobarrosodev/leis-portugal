@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:908071091:por
 title: Deliberação n.º 251/2025
 short_title: null
-summary: Delegação de competências do conselho diretivo nos vice-presidentes Ana Rita de Sousa Veloso Barradas da Costa Pinheiro
-  e José Bernardo Nunes.
+summary: Delegação de competências do conselho diretivo nos vice-presidentes [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,15 +128,15 @@ Que a mencionada alteração legislativa, no caso da CCDR Lisboa e Vale do Tejo,
 
 Considerando finalmente:
 
-O teor da [Resolução do Conselho de Ministros n.º 1-B/2025](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/1-b-2025-903628802), de 14 de janeiro de 2025, ao abrigo da qual o Governo designou como Vice-Presidente da CCDR Lisboa e Vale do Tejo, I. P., para a área da agricultura, desenvolvimento rural e pescas, o Senhor Dr. José Bernardo Nunes;
+O teor da [Resolução do Conselho de Ministros n.º 1-B/2025](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/1-b-2025-903628802), de 14 de janeiro de 2025, ao abrigo da qual o Governo designou como Vice-Presidente da CCDR Lisboa e Vale do Tejo, I. P., para a área da agricultura, desenvolvimento rural e pescas, o Senhor Dr. [nome];
 
 O teor da delegação de competências do Conselho Diretivo deste Instituto nos seus membros, a saber a constante do Despacho n.º 5895/2024, publicada na 2.ª série do Diário da República, de 24 de maio de 2024.
 
-O Conselho Diretivo da CCDR Lisboa e Vale do Tejo, I. P, em sua reunião extraordinária realizada em 16 de janeiro de 2025, no âmbito das competências próprias constantes do artigo 21.º da Lei-Quadro dos Institutos Públicos, a saber a [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e do [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio, na sua atual redação, e ao abrigo do disposto nos artigos 44.º a 49.º do Código do Procedimento Administrativo, conjugado com o disposto no n.º 2 do artigo 9.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio, deliberou proceder à seguinte delegação de poderes, na Senhora Vice-Presidente Ana Rita de Sousa Veloso Barradas da Costa Pinheiro e no Senhor Vice Vice-Presidente José Bernardo Nunes, com faculdade de subdelegação e sem prejuízo do direito de avocação.
+O Conselho Diretivo da CCDR Lisboa e Vale do Tejo, I. P, em sua reunião extraordinária realizada em 16 de janeiro de 2025, no âmbito das competências próprias constantes do artigo 21.º da Lei-Quadro dos Institutos Públicos, a saber a [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e do [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio, na sua atual redação, e ao abrigo do disposto nos artigos 44.º a 49.º do Código do Procedimento Administrativo, conjugado com o disposto no n.º 2 do artigo 9.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio, deliberou proceder à seguinte delegação de poderes, na Senhora [nome] e no Senhor [nome], com faculdade de subdelegação e sem prejuízo do direito de avocação.
 
 Assim:
 
-1 - Delegar na Vice-Presidente, Ana Rita de Sousa Veloso Barradas da Costa Pinheiro, as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
+1 - Delegar na Vice-Presidente, [nome], as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
 
 a) Unidade de Planeamento e Desenvolvimento Regional;
 
@@ -159,9 +160,9 @@ b) Unidade de Coordenação Territorial;
 
 1.9 - Representar a CCDR Lisboa e Vale do Tejo, I. P. em juízo e fora dele no âmbito dos processos integrados na esfera de competências ora delegadas.
 
-1.10 - Substituir a Presidente do Conselho Diretivo nas suas faltas e impedimentos em caso de ausência e impedimento dos Vice-Presidentes Joaquim Francisco da Silva Sardinha e José Manuel Pereira Alho.
+1.10 - Substituir a Presidente do Conselho Diretivo nas suas faltas e impedimentos em caso de ausência e impedimento dos Vice-Presidentes [nome].
 
-2 - Delegar no Vice-Presidente, José Bernardo Nunes, as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
+2 - Delegar no Vice-Presidente, [nome], as competências para praticar todos os atos inerentes à prossecução das atribuições respeitantes às seguintes unidades orgânicas:
 
 a) Unidade de Investimento na Agricultura e Pescas;
 
@@ -253,7 +254,7 @@ d) Divisão de Controlo na Agricultura e Pescas.
 
 2.12 - Representar a CCDR Lisboa e Vale do Tejo, I. P., na outorga de contratos, protocolos, ou outros instrumentos de idêntica natureza, dos quais não decorram quaisquer compromissos ou apoios financeiros, com conhecimento do Conselho Diretivo quanto à respetiva celebração.
 
-2.13 - Substituir a Presidente do Conselho Diretivo nas suas faltas e impedimentos em caso de ausência e impedimento dos Vice-Presidentes Joaquim Francisco da Silva Sardinha, José Manuel Pereira Alho, Ana Rita de Sousa Veloso Barradas da Costa Pinheiro e de Rui Manuel Palmeiro dos Santos.
+2.13 - Substituir a Presidente do Conselho Diretivo nas suas faltas e impedimentos em caso de ausência e impedimento dos Vice-Presidentes [nome], [nome], [nome].
 
 3 - A presente deliberação altera, na estrita medida das competências aqui delegadas, a delegação de competências conferida aos membros do Conselho Diretivo constante do Despacho n.º 5895/2024, publicado na 2.ª série do Diário da República de 24 de maio de 2024.
 

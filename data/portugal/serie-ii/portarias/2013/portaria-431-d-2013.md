@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 # Portaria n.º 431-D/2013
 
-A Villa Romana do Rabaçal distribui-se pelos concelhos de Condeixa-a-Nova e Penela, no território da antiga civitas de Conimbriga e nas proximidades da importante via romana que ligava Olisipo a Bracara Augusta, no troço entre Sellium e Conimbriga.
+A Villa Romana do Rabaçal distribui-se pelos concelhos de Condeixa-a-Nova e Penela, no território da antiga civitas de Conimbriga e nas proximidades da importante via romana que ligava Olisipo a [nome], no troço entre Sellium e Conimbriga.
 
 O sítio é conhecido pelo menos desde o início do século XX, mas os trabalhos arqueológicos sistemáticos principiaram em 1984. As escavações colocaram a descoberto um importante conjunto de estruturas de uma villa tardo-romana, do século IV d.C, constituída por três espaços arquitetónicos distintos e ocupando uma área com cerca de 40 m de largura por 250 m de comprimento.
 

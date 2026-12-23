@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 234/2024
 
-Na sequência do Concurso interno de acesso geral para 1 (um) posto de trabalho na categoria de assistente principal, da carreira dos técnicos superiores de saúde, ramo de psicologia clínica, aberto pelo [Aviso n.º 17606/2023](https://diariodarepublica.pt/dr/detalhe/aviso/17606-2023-221521380), publicado no Diário da República, 2.ª série, n.º 177, de 12 de setembro e, por deliberação do Conselho de Administração da Unidade Local de Saúde da Guarda, E. P. E. de 1 de fevereiro de 2024, é nomeada na categoria de assistente principal, da carreira dos técnicos superiores de saúde, ramo de psicologia clínica, a candidata selecionada, Dr.ª Celina Isabel Monteiro Gonçalves Curto, com efeitos a 19 de janeiro de 2024.
+Na sequência do Concurso interno de acesso geral para 1 (um) posto de trabalho na categoria de assistente principal, da carreira dos técnicos superiores de saúde, ramo de psicologia clínica, aberto pelo [Aviso n.º 17606/2023](https://diariodarepublica.pt/dr/detalhe/aviso/17606-2023-221521380), publicado no Diário da República, 2.ª série, n.º 177, de 12 de setembro e, por deliberação do Conselho de Administração da Unidade Local de Saúde da Guarda, E. P. E. de 1 de fevereiro de 2024, é nomeada na categoria de assistente principal, da carreira dos técnicos superiores de saúde, ramo de psicologia clínica, a candidata selecionada, Dr.ª [nome], com efeitos a 19 de janeiro de 2024.
 
 2 de fevereiro de 2024. - A Diretora do Serviço de Recursos Humanos, Dr.ª Isabel Lobão.
 

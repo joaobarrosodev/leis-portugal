@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1132875:por
 title: Portaria n.º 957/2010
 short_title: null
-summary: Promoção ao posto de TCOR do MAJ PILAV 092942-F, Alexandre Simões Lourenço
+summary: Promoção ao posto de TCOR do MAJ PILAV [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,16 +98,16 @@ Quadro de Oficiais PILAV
 
 Tenente-coronel:
 
-MAJ PILAVQ 092942-F Alexandre Simões Lourenço CA
+MAJ PILAVQ [número] [nome]
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR PILAV 086047-G Luís Miguel Gomes Graça, verificada em 1 de Setembro de 2010.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR PILAV [número] [nome], verificada em 1 de Setembro de 2010.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Outubro de 2010.
 
-Fica colocado na respectiva lista de antiguidades à esquerda do TCOR MAJ PILAV 095472-B João Miguel Vicente Carita.
+Fica colocado na respectiva lista de antiguidades à esquerda do TCOR MAJ PILAV [número] [nome].
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 de Outubro.
 
-Alfragide, 1 de Outubro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+Alfragide, 1 de Outubro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 203979275

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2281597:por
 title: Deliberação n.º 3311/2008
 short_title: null
-summary: Progressão na categoria de assistente graduada de medicina interna da Dr.ª Luísa Maria Dias Monteiro
+summary: Progressão na categoria de assistente graduada de medicina interna da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 3311/2008
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E.P.E., de 26 de Novembro de 2008, Luísa Maria Dias Monteiro - homologada a acta de comissão de avaliação curricular, com informação de aprovada, à progressão à categoria de Assistente Graduada de Medicina Interna, nos termos do disposto no artigo 30.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425) de 06/03 e artigo 23.º do [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474) de 12/06, com efeitos a partir de 26 de Abril de 2007, data a partir da qual completou 8 anos de antiguidade na categoria de Assistente.
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E.P.E., de 26 de Novembro de 2008, [nome] - homologada a acta de comissão de avaliação curricular, com informação de aprovada, à progressão à categoria de Assistente Graduada de Medicina Interna, nos termos do disposto no artigo 30.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425) de 06/03 e artigo 23.º do [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474) de 12/06, com efeitos a partir de 26 de Abril de 2007, data a partir da qual completou 8 anos de antiguidade na categoria de Assistente.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

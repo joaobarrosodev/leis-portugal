@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,14 +101,14 @@ Por deliberação do Conselho de Gestão:
 
 1 - No uso da competência própria prevista no artigo 41.º dos Estatutos da FL -ULisboa, no artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro e do artigo 17.º n.º 1 alínea b) do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho e do artigo 14.º n.º 1 alínea f) do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro (diploma que aprova o Código dos Contratos Públicos) e para os efeitos previstos no artigo 109.º do Código de Contratos Públicos, são delegadas as seguintes competências:
 
-No Diretor da FL - ULisboa, Professor Doutor Hermenegildo Nuno Goinhas Fernandes as competências para autorizar a realização de despesas com aquisição de bens e serviços e de empreitadas de obras públicas até ao limite previsto na alínea b) do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, no valor de 199.519,15 € (cento e noventa e nove mil quinhentos e dezanove euros e quinze cêntimos), bem como, para decidir a contratação e escolha de procedimentos, aprovar as minutas dos respetivos contratos;
+No Diretor da FL - ULisboa, Professor Doutor [nome] as competências para autorizar a realização de despesas com aquisição de bens e serviços e de empreitadas de obras públicas até ao limite previsto na alínea b) do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, no valor de 199.519,15 € (cento e noventa e nove mil quinhentos e dezanove euros e quinze cêntimos), bem como, para decidir a contratação e escolha de procedimentos, aprovar as minutas dos respetivos contratos;
 
-Na Subdiretora da FL - ULisboa, Prof.ª Doutora Catarina Ferrer Dias Viegas Taveira as competências para autorizar a realização de despesas de aquisição de bens e serviços até ao valor de 74.999,00 € (Setenta e quatro mil novecentos e noventa e nove euros) e de aquisição de empreitadas de obras públicas até ao valor de 149.999,00 € (Cento e quarenta e nove mil novecentos e noventa e nove euros), bem como, para decidir a contratação e escolha dos procedimentos, aprovar as minutas e outorgar os respetivos contratos;
+Na Subdiretora da FL - ULisboa, Prof.ª [nome] as competências para autorizar a realização de despesas de aquisição de bens e serviços até ao valor de 74.999,00 € (Setenta e quatro mil novecentos e noventa e nove euros) e de aquisição de empreitadas de obras públicas até ao valor de 149.999,00 € (Cento e quarenta e nove mil novecentos e noventa e nove euros), bem como, para decidir a contratação e escolha dos procedimentos, aprovar as minutas e outorgar os respetivos contratos;
 
-No Diretor Executivo da FL - ULisboa, Ricardo Manuel Pereira Sousa Reis e na Coordenadora de Divisão de Gestão Financeira desta Faculdade, Margarida Isabel de Matos Mendes Correia Figueiredo, as competências para, individualmente, autorizar a realização de despesas de aquisição de bens e serviços e de empreitadas de obras públicas até 25.000,00 € (Vinte e cinco mil euros), bem como, para decidir a contratação e escolha dos procedimentos, aprovar as minutas e outorgar os respetivos contratos;
+No Diretor Executivo da FL - ULisboa, [nome] e na Coordenadora de Divisão de Gestão Financeira desta Faculdade, [nome], as competências para, individualmente, autorizar a realização de despesas de aquisição de bens e serviços e de empreitadas de obras públicas até 25.000,00 € (Vinte e cinco mil euros), bem como, para decidir a contratação e escolha dos procedimentos, aprovar as minutas e outorgar os respetivos contratos;
 
 2 - A presente deliberação produz efeitos a partir de 8 de fevereiro de 2024.
 
-21 de fevereiro de 2024. - Pelo Conselho de Gestão: Prof. Doutor Hermenegildo Nuno Goinhas Fernandes, presidente - Prof.ª Doutora Catarina Ferreira Dias Viegas Taveira, 1.ª vogal - Ricardo Manuel Pereira Sousa Reis, 2.º vogal.
+21 de fevereiro de 2024. - Pelo Conselho de Gestão: Prof. Doutor Hermenegildo Nuno Goinhas Fernandes, presidente - Prof.ª [nome], 1.ª vogal - [nome], 2.º vogal.
 
 317424756

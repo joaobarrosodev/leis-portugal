@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 15325/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/15325-2026-1134835200), de 22 de junho, publicado no Diário da República, 2.ª série, n.º 118, de 22 de junho de 2026, retifica-se o nome do trabalhador, pelo que onde se lê:
 
-«José Rafael Esteves Atalaio»
+«[nome]»
 
 deverá ler-se:
 
-«Rafael José Esteves Atalaio»
+«[nome]»
 
 6 de agosto de 2026. - A Coordenadora do Setor de Administração de Recursos Humanos, Helena Cristina Almeida Andrade Delca.
 

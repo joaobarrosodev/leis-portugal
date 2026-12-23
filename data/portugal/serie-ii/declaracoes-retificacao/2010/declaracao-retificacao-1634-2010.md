@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ d) Apresentar respostas às reclamações dos utentes dirigidas ao ACES;
 
 e) Realizar avaliações regulares do processo de tratamento das reclamações e sugestões e do desempenho dos gabinetes do utente das unidades de saúde, apresentando propostas correctivas.»
 
-e onde se lê «2.º Vogal - Margarida Sofia Dias Rodrigues, Técnica Superior, do ACES Médio Tejo II - Zêzere» deve ler-se «2.º vogal - Margarida Sofia Dias Rodrigues, técnica superior, do ACES Médio Tejo I - Serra d'Aire».
+e onde se lê «2.º Vogal - [nome], Técnica Superior, do ACES Médio Tejo II - Zêzere» deve ler-se «2.º vogal - [nome], técnica superior, do ACES Médio Tejo I - Serra d'Aire».
 
 Face ao que antecede, o prazo de abertura do procedimento concursal a que respeita a presente declaração rectificativa começa a contar no dia seguinte ao da sua publicação.
 

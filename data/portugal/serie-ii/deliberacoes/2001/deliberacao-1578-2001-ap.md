@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1578/2001 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 1 de Agosto de 2001:
 
-Catarina Matos Isidoro, Tânia Iolanda Monteiro Tavares, Susana Margarida David Domingos, Sónia Manuela dos Santos Vieira, Esther Carril Garcia, Anabela Ferreira Figueiredo e Sandra Teresa Lopes Rosário, enfermeiras de nível 1, em regime de contrato de trabalho a termo certo, no Hospital de Santa Marta - nomeadas enfermeiras de nível 1 do quadro do Hospital de Santa Marta, com efeitos a partir de 1 de Agosto de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], enfermeiras de nível 1, em regime de contrato de trabalho a termo certo, no Hospital de Santa Marta - nomeadas enfermeiras de nível 1 do quadro do Hospital de Santa Marta, com efeitos a partir de 1 de Agosto de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 27 de Julho de 2001. - O Director, João Borges de Oliveira.

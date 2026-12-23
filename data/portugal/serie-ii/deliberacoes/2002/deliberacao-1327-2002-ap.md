@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,97 +86,97 @@ validation:
 
 Deliberação n.º 1327/2002 - AP. - Por deliberação do conselho de administração de 15 de Maio de 2002, os assistentes administrativos, escalão 2, índice 202, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, a seguir indicados, foram nomeados, precedendo concurso, assistentes administrativos principais, escalão 1, índice 215, do quadro do mesmo Subgrupo Hospitalar, ficando exonerados do anterior lugar desde a data de aceitação da nomeação:
 
-Alexandra Lídia Viegas Pinheiro.
+[nome].
 
-Ana Cristina Conceição Inácio Serra.
+[nome].
 
-Ana Cristina Pedrosa Gonçalves Roque.
+[nome].
 
-Ana Maria Martins Cabrita Almeida Ramos.
+[nome].
 
-Ana Paula Teixeira Canteiro.
+[nome].
 
-Anabela Duarte António Fernandes.
+[nome].
 
-Anabela Estêvão Gomes Branquinho.
+[nome].
 
-Anabela Maria Galrito.
+[nome].
 
-António Manuel Ribeiro Marreiros.
+[nome].
 
-Branca Mafalda Bell Paes Moura Rodrigues.
+Branca [nome].
 
-Carla Alexandra Reis Loureiro Rodrigues Freire.
+[nome].
 
-Carla Alexandra Ribeiro Gomes Figueiredo.
+[nome].
 
-Carla Maria Mascarenhas Marques.
+[nome].
 
-Carlos Manuel Freire Osório.
+[nome].
 
-Carlos Miguel Pereira Silva Carvalho.
+[nome].
 
-Cidália Maria Carvalho.
+[nome].
 
-Cristina Isabel Reis Tavares.
+[nome].
 
-Cristina Maria Coreta Miguel Marques Soares.
+[nome].
 
-Elsa Maria Fernandes Caldeira.
+[nome].
 
-Elsa Cristina Matos Mendes Duarte.
+[nome].
 
-Eva Paula Cardim Antunes Eirinhas.
+[nome].
 
-Fernanda Mártires Lampreia.
+[nome].
 
-Fernando Alberto Silvestre Costa.
+[nome].
 
-Inês Catarina Bell Paes de Moura Rodrigues.
+[nome].
 
-Isabel Maria Garcia Gregório Costa.
+[nome].
 
-João Paulo Gouveia Martins.
+[nome].
 
-José Eduardo Cordas Silva Batista.
+[nome].
 
-José Luís Dias Almeida.
+[nome].
 
-José Pedro Pereira Lopes.
+[nome].
 
-Maria de Lurdes Martins.
+[nome].
 
-Maria Gabriela Barbosa Figueiredo.
+[nome].
 
-Maria João Martins Paulo Afonso.
+[nome].
 
-Maria Joaquina Reis Henriques Moura Madeira.
+[nome].
 
-Maria José Saraiva Lameiras.
+[nome].
 
-Maria José Serra Santos Marques.
+[nome].
 
-Maria Luísa Costa Ruivo.
+[nome].
 
-Maria Margarida Silva Sousa.
+[nome].
 
-Maria Mendes Gamas Casfrelas.
+[nome].
 
-Maria Mercês Pestana Serra Pinheiro Feio.
+[nome].
 
-Marina Carla Francisco Manuel.
+[nome].
 
-Ofélia Sousa Santos Guerreiro.
+[nome].
 
-Paula Cristina Cruz Brito Martins.
+[nome].
 
-Paulo Manuel Costa Vello Fernandes.
+[nome].
 
-Sandra Maria Amante Bispo Rodrigues.
+[nome].
 
-Sofia de Jesus Torres Ramalho Rodrigues.
+[nome].
 
-Wanda Elisabete Mascarenhas Marques.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

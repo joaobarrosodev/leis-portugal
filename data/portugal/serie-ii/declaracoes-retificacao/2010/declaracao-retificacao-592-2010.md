@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,35 +99,35 @@ deve ler-se:
 
 e onde se lê, no n.º 19:
 
-«Presidente - Maria de Jesus Silva Lino, enfermeira principal do mapa de pessoal do Hospital de Reynaldo dos Santos.
+«Presidente - [nome], enfermeira principal do mapa de pessoal do Hospital de Reynaldo dos Santos.
 
 Vogais efectivos:
 
-Zélia Maria Lopes Ribeiro Faustino, enfermeira principal do mapa de pessoal do Hospital de Reynaldo dos Santos.
+[nome], enfermeira principal do mapa de pessoal do Hospital de Reynaldo dos Santos.
 
-Paula Maria Correia Miranda, enfermeira do mapa de pessoal do Hospital de Reynaldo dos Santos.
+[nome], enfermeira do mapa de pessoal do Hospital de Reynaldo dos Santos.
 
 Vogais suplentes:
 
-Zélia Maria da Costa Esteves, enfermeira do mapa de pessoal do Hospital de Reynaldo dos Santos.
+[nome], enfermeira do mapa de pessoal do Hospital de Reynaldo dos Santos.
 
-Maria Manuela Pereira Coelho, enfermeira do mapa de pessoal do Hospital de Reynaldo dos Santos.»
+[nome], enfermeira do mapa de pessoal do Hospital de Reynaldo dos Santos.»
 
 deve ler-se:
 
-«Presidente - Maria de Jesus Silva Lino, enfermeira-chefe do mapa de pessoal do Hospital de Reynaldo dos Santos.
+«Presidente - [nome], enfermeira-chefe do mapa de pessoal do Hospital de Reynaldo dos Santos.
 
 Vogais efectivos:
 
-Zélia Maria Lopes Ribeiro Faustino, enfermeira-chefe do mapa de pessoal do Hospital de Reynaldo dos Santos.
+[nome], enfermeira-chefe do mapa de pessoal do Hospital de Reynaldo dos Santos.
 
-Paula Maria Correia Miranda, enfermeira especialista do mapa de pessoal do Hospital de Reynaldo dos Santos.
+[nome], enfermeira especialista do mapa de pessoal do Hospital de Reynaldo dos Santos.
 
 Vogais suplentes:
 
-Zélia Maria da Costa Esteves, enfermeira especialista do mapa de pessoal do Hospital de Reynaldo dos Santos.
+[nome], enfermeira especialista do mapa de pessoal do Hospital de Reynaldo dos Santos.
 
-Maria Manuela Pereira Coelho, enfermeira especialista do mapa de pessoal do Hospital de Reynaldo dos Santos.»
+[nome], enfermeira especialista do mapa de pessoal do Hospital de Reynaldo dos Santos.»
 
 17 de Março de 2010. - Pelo Conselho de Administração, o Vogal Executivo, Lourenço Braga.
 

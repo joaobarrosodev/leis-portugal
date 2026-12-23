@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ validation:
 
 # Portaria n.º 890/2004 (2.ª série)
 
-Portaria n.º 890/2004 (2.ª série). - A Liga dos Combatentes solicitou a cedência do Posto de Vigia da Boavista e casa anexa, sito na Boavista, freguesia e concelho da Marinha Grande, para instalação da sede do Núcleo da Liga dos Combatentes da Marinha Grande.
+Portaria n.º 890/2004 (2.ª série). - A Liga dos Combatentes solicitou a cedência do Posto de Vigia [nome] e casa anexa, sito na Boavista, freguesia e concelho da Marinha Grande, para instalação da sede do Núcleo da Liga dos Combatentes da Marinha Grande.
 
 Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e das Finanças, o seguinte:
 
-1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo à Liga dos Combatentes do Posto de Vigia da Boavista e casa anexa, com as áreas cobertas de, respectivamente, 22 m2 e 56 m2 e logradouro com a área de 352 m2, inscrito na matriz predial urbana da freguesia da Marinha Grande sob o artigo 2677, descrito na Conservatória do Registo Predial da Marinha Grande sob o n.º 14 880/161003, e registado, a favor do Estado, pela inscrição G-1.
+1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo à Liga dos Combatentes do Posto de Vigia [nome] e casa anexa, com as áreas cobertas de, respectivamente, 22 m2 e 56 m2 e logradouro com a área de 352 m2, inscrito na matriz predial urbana da freguesia da Marinha Grande sob o artigo [número], descrito na Conservatória do Registo Predial da Marinha Grande sob o n.º [número] 880/161003, e registado, a favor do Estado, pela inscrição G-1.
 
 2.º Reconhecer a utilidade pública da cessão do imóvel uma vez que o mesmo se destina à instalação da sede do Núcleo da Liga dos Combatentes da Marinha Grande.
 

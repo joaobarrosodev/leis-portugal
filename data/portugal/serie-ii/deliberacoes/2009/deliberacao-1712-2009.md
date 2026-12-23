@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 1712/2009
 
-António Araújo Fonseca Veiga, Presidente da Junta de Freguesia de Celeirós, cumprindo o estipulado no n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, torno público o procedimento por ajuste directo, deliberado em reunião do Executivo, e aprovado em minuta, de 26 de Março de 2009, para execução da empreitada de "Requalificação e ampliação da Escola EB 1 de Cruz, Celeirós", convidando as empresas Campos Silva, S. A., com sede em Braga; CONSTRUBRACA - Construções, Lda., com sede em Braga; FDO - Projectos, com sede em Braga.
+[nome], Presidente da Junta de Freguesia de Celeirós, cumprindo o estipulado no n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, torno público o procedimento por ajuste directo, deliberado em reunião do Executivo, e aprovado em minuta, de 26 de Março de 2009, para execução da empreitada de "Requalificação e ampliação da Escola EB 1 de Cruz, Celeirós", convidando as empresas [nome], S. A., com sede em Braga; CONSTRUBRACA - Construções, Lda., com sede em Braga; FDO - Projectos, com sede em Braga.
 
 26 de Março de 2009. - O Presidente, António Araújo Fonseca Veiga.
 

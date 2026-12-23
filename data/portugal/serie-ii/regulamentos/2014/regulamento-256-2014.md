@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1412,7 +1414,7 @@ Plano de Pormenor da Quinta Dr. Beirão, publicado no Diário da República, 2.�
 
 Plano de Pormenor da Quinta da Pipa, publicado no Diário da República, 2.ª série, n.º 74, de 28 de março de 1992;
 
-Plano de Pormenor da Quinta das Violetas/Dr. Mota, publicado no Diário da República, 2.ª série, n.º 47, de 25 de fevereiro de 1992; e no DR n.º 94, II. Série, de 22/04/1997;
+Plano de Pormenor da Quinta das Violetas/Dr. [nome], publicado no Diário da República, 2.ª série, n.º 47, de 25 de fevereiro de 1992; e no DR n.º 94, II. Série, de 22/04/1997;
 
 Plano de Pormenor da Auto-Mecânica da Beira, publicado no Diário da República, 2.ª série, n.º 133, de 9 de junho de 1992;
 
@@ -1432,9 +1434,9 @@ Plano de Pormenor da Ampliação da Zona Industrial, publicado no Diário da Rep
 
 Revisão do Plano de Pormenor da Ampliação da Zona Industrial, publicado no Diário da República, 2.ª série, n.º 134, de 14 de julho de 2008.
 
-Plano de Pormenor de Recuperação da Tapada das Figueiras, publicado no Diário da República, 2.ª série, n.º 279, de 3 de dezembro de 2001;
+Plano de Pormenor de Recuperação da [nome], publicado no Diário da República, 2.ª série, n.º 279, de 3 de dezembro de 2001;
 
-Plano de Pormenor da Zona Histórica e da Devesa de Castelo Branco, publicado no Diário da República, 1.ª série B, n.º 76, de 31 de março de 2003;
+Plano de Pormenor da Zona Histórica e da [nome], publicado no Diário da República, 1.ª série B, n.º 76, de 31 de março de 2003;
 
 Plano de Pormenor do Vale de Aldeia, Escalos de Baixo, Publicado no Diário da República n.º 152, 1.ª série - B, de 30/06/2004, o qual foi posteriormente alterado através da Declaração n.º 302/2004 da DGOTDU, publicada no Diário da República n.º 281, 2.ª série, de 30/11/2004.
 
@@ -1444,7 +1446,7 @@ Plano de Pormenor da Quinta do Lirião, publicado no Diário da República, 1.ª
 
 Plano de Pormenor da Quinta da Oliveirinha, publicado no Diário da República, 1.ª série, n.º 183, de 21 de setembro de 2006 ([Resolução do Conselho de Ministros n.º 121/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/121-2006-541779)).
 
-Plano de Pormenor da Cruz de Montalvão Norte, publicado no Diário da República, 1.ª série, n.º 37, de 22 de fevereiro de 2011.
+Plano de Pormenor da [nome], publicado no Diário da República, 1.ª série, n.º 37, de 22 de fevereiro de 2011.
 
 Plano de Pormenor do Sítio do Barragão, publicado no Diário da República, 2.ª série, n.º 228, de 28 de novembro de 2011.
 

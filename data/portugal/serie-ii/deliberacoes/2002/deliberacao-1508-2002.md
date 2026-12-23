@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,6 +100,6 @@ Deliberação n.º 1508/2002. - 1 - Como unidade orgânica de natureza técnica,
 
 2 - Contudo, o adequado funcionamento daquela unidade orgânica não se compadece com a continuidade da vacatura daquele lugar dirigente, pelo que, muito em breve, será desencadeada a abertura do pertinente concurso, nos termos da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, com vista ao recrutamento e selecção de um elemento a nomear para aquele lugar.
 
-3 - Entretanto, sendo previsível que a situação de vacatura atrás referida persista por mais 60 dias, e como forma de, no imediato, obviar ao aludido desadequamento, o conselho de administração, no uso de competência subdelegada pelo n.º 1.2 do despacho n.º 21 428/2002 (2.ª série), do Secretário de Estado Adjunto do Ministro da Saúde, publicado no Diário da República, 2.ª série, de 3 de Outubro de 2002, delibera nomear, ao abrigo e nos termos do n.º 1 do artigo 23.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, para aquele lugar, em regime de substituição e pelo prazo de seis meses, a licenciada em Gestão assessora da carreira técnica superior do quadro de pessoal do Hospital de Garcia de Orta, Rosa Maria Costa Pais Monteiro Folgado, com efeitos reportados a 1 de Setembro de 2002.
+3 - Entretanto, sendo previsível que a situação de vacatura atrás referida persista por mais 60 dias, e como forma de, no imediato, obviar ao aludido desadequamento, o conselho de administração, no uso de competência subdelegada pelo n.º 1.2 do despacho n.º 21 428/2002 (2.ª série), do Secretário de Estado Adjunto do Ministro da Saúde, publicado no Diário da República, 2.ª série, de 3 de Outubro de 2002, delibera nomear, ao abrigo e nos termos do n.º 1 do artigo 23.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, para aquele lugar, em regime de substituição e pelo prazo de seis meses, a licenciada em Gestão assessora da carreira técnica superior do quadro de pessoal do Hospital de Garcia de Orta, [nome], com efeitos reportados a 1 de Setembro de 2002.
 
 8 de Outubro de 2002. - O Administrador-Delegado, Francisco Oliveira.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,9 +97,9 @@ validation:
 
 # Declaração de Retificação n.º 1071/2025/2
 
-Torna-se público que o [Aviso (extrato) n.º 28671/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/28671-2025-946840237), com o Sumário: Celebração de contrato de trabalho em funções públicas com Fernando Rafael de Sousa Costa, com a categoria de assistente operacional (funções de cantoneiro de limpeza), publicado no Diário da República, 2.ª série, n.º 224, de 19 de novembro de 2025, foi publicado com erro em todo o seu conteúdo, pelo que vimos pelo presente proceder à sua retificação, e cujo conteúdo deverá ler-se:
+Torna-se público que o [Aviso (extrato) n.º 28671/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/28671-2025-946840237), com o Sumário: Celebração de contrato de trabalho em funções públicas com [nome], com a categoria de assistente operacional (funções de cantoneiro de limpeza), publicado no Diário da República, 2.ª série, n.º 224, de 19 de novembro de 2025, foi publicado com erro em todo o seu conteúdo, pelo que vimos pelo presente proceder à sua retificação, e cujo conteúdo deverá ler-se:
 
-«Em conformidade com o disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, na sequência do procedimento concursal comum para recrutamento de um assistente operacional, (funções de cantoneiro de limpeza), grau de complexidade 1, em regime de contrato de trabalho funções públicas por tempo indeterminado. [Aviso n.º 27929/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/27929-2024-899757400). Oferta B.E. P.:OE202412/0351, foi celebrado um contrato de trabalho em funções públicas por tempo indeterminado, sujeito a período experimental, com a categoria de Assistente Operacional (funções de Cantoneiro de Limpeza), com Fernando Rafael de Sousa Costa, com efeitos ao dia 1 de outubro de 2025, auferindo um vencimento ilíquido mensal de 878,41€ (oitocentos e setenta e oito euros e quarenta e um cêntimos), correspondente à 1.ª posição remuneratória a que corresponde o 5.º nível da tabela remuneratória única dos trabalhadores que exercem funções públicas.»
+«Em conformidade com o disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, na sequência do procedimento concursal comum para recrutamento de um assistente operacional, (funções de cantoneiro de limpeza), grau de complexidade 1, em regime de contrato de trabalho funções públicas por tempo indeterminado. [Aviso n.º 27929/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/27929-2024-899757400). Oferta B.E. P.:OE202412/0351, foi celebrado um contrato de trabalho em funções públicas por tempo indeterminado, sujeito a período experimental, com a categoria de Assistente Operacional (funções de Cantoneiro de Limpeza), com [nome], com efeitos ao dia 1 de outubro de 2025, auferindo um vencimento ilíquido mensal de 878,41€ (oitocentos e setenta e oito euros e quarenta e um cêntimos), correspondente à 1.ª posição remuneratória a que corresponde o 5.º nível da tabela remuneratória única dos trabalhadores que exercem funções públicas.»
 
 19 de novembro de 2025. - O Presidente da Câmara Municipal, Alexandre Almeida, Dr.
 

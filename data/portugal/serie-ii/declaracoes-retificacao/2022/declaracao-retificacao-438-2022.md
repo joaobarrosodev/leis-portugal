@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o [Edital n.º 457/2022](https://diarioda
 
 Onde se lê:
 
-«área disciplinar de Tecnologia e Organização Industrial (TOI_ESTS)»
+«área disciplinar de Tecnologia e Organização Industrial ([nome])»
 
 deve ler-se:
 
-«área disciplinar de Tecnologia e Organização Industrial (TOI_ESTS), grupo de unidades curriculares de Tecnologia Mecânica»
+«área disciplinar de Tecnologia e Organização Industrial ([nome]), grupo de unidades curriculares de Tecnologia Mecânica»
 
 O prazo para apresentação de candidaturas recomeça a sua contagem a partir da data da publicação da presente retificação.
 

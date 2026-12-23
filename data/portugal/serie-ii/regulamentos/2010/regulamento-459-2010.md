@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2236747:por
 title: Regulamento n.º 459/2010
 short_title: null
-summary: Alteração ao regulamento n.º 3/2005 - Regulamento do Prémio Literário Alves Redol
+summary: Alteração ao regulamento n.º 3/2005 - Regulamento do Prémio Literário [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ validation:
 
 # Regulamento n.º 459/2010
 
-Nos termos do artigo 130.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15/11, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, publica-se a alteração ao [Regulamento n.º 3/2005](https://diariodarepublica.pt/dr/detalhe/regulamento/3-2005-2632000) - Regulamento do Prémio Literário "Alves Redol", aprovado pela Assembleia Municipal na sua sessão ordinária realizada no dia 2010/04/20, sob proposta da Câmara Municipal aprovada na sua reunião ordinária de 2010/04/07, conforme consta do edital n.º 116/2010, afixado nos Paços do Município em 2010/04/26.
+Nos termos do artigo 130.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15/11, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, publica-se a alteração ao [Regulamento n.º 3/2005](https://diariodarepublica.pt/dr/detalhe/regulamento/3-2005-2632000) - Regulamento do Prémio Literário "[nome]", aprovado pela Assembleia Municipal na sua sessão ordinária realizada no dia 2010/04/20, sob proposta da Câmara Municipal aprovada na sua reunião ordinária de 2010/04/07, conforme consta do edital n.º 116/2010, afixado nos Paços do Município em 2010/04/26.
 
-Alteração ao [Regulamento n.º 3/2005](https://diariodarepublica.pt/dr/detalhe/regulamento/3-2005-2632000) - Regulamento do Prémio Literário Alves Redol
+Alteração ao [Regulamento n.º 3/2005](https://diariodarepublica.pt/dr/detalhe/regulamento/3-2005-2632000) - Regulamento do Prémio Literário [nome]
 
-1 - A Câmara Municipal de Vila Franca de Xira institui o Prémio Literário "Alves Redol", prestando, desta forma, homenagem à memória do grande romancista vilafranquense, através do incentivo à criatividade literária nos géneros de conto e romance.
+1 - A Câmara Municipal de Vila Franca de Xira institui o Prémio Literário "[nome]", prestando, desta forma, homenagem à memória do grande romancista vilafranquense, através do incentivo à criatividade literária nos géneros de conto e romance.
 
 2 - As modalidades literárias aceites neste Prémio são:
 
@@ -134,7 +136,7 @@ Departamento de Cultura, Turismo e Actividades Económicas
 
 Biblioteca Municipal de Vila Franca de Xira
 
-Prémio Literário "Alves Redol"
+Prémio Literário "[nome]"
 
 Travessa do Curral, n.º 8
 
@@ -178,7 +180,7 @@ Romance - 350 exemplares
 
 Conto - 500 exemplares
 
-18.1 - Para efeitos do apoio à edição, a editora terá de obrigatoriamente incluir no corpo gráfico da obra a menção do Prémio Literário Alves Redol, bem como a entidade organizadora do mesmo: Câmara Municipal de Vila Franca de Xira/Divisão de Bibliotecas.
+18.1 - Para efeitos do apoio à edição, a editora terá de obrigatoriamente incluir no corpo gráfico da obra a menção do Prémio Literário [nome], bem como a entidade organizadora do mesmo: Câmara Municipal de Vila Franca de Xira/Divisão de Bibliotecas.
 
 19 - As obras não premiadas poderão ser levantadas pelos autores na Biblioteca Municipal de Vila Franca de Xira, até dois meses após a divulgação dos prémios, não assumindo a Câmara Municipal de Vila Franca de Xira qualquer responsabilidade findo o prazo.
 

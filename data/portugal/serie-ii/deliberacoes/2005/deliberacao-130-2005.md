@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,9 +144,9 @@ x) Emitir e assinar certidões, reproduções e declarações autenticadas de do
 
 xi) Emitir e assinar documentos de cobrança de certidões, reproduções e declarações autenticadas de documentos;
 
-3) Nas ausências e impedimentos do presidente do conselho de administração, será competente para o exercício dos pelouros atribuídos e dos poderes constantes do n.º 2) do n.º I o vogal do conselho de administração engenheiro Jorge Martins.
+3) Nas ausências e impedimentos do presidente do conselho de administração, será competente para o exercício dos pelouros atribuídos e dos poderes constantes do n.º 2) do n.º I o vogal do conselho de administração engenheiro [nome].
 
-II - No vogal do conselho de administração engenheiro Jorge Martins:
+II - No vogal do conselho de administração engenheiro [nome]:
 
 1) As subunidades orgânicas:
 
@@ -178,7 +180,7 @@ v) Instruções de exploração técnica (IET);
 
 vi) Instruções complementares de exploração técnica (ICET).
 
-4) Nas ausências e impedimentos do vogal do conselho de administração engenheiro Jorge Martins, será competente para o exercício dos pelouros atribuídos e dos poderes constantes dos n.os 2) e 3) do n.º II o presidente do conselho de administração, Dr. António Brito da Silva.
+4) Nas ausências e impedimentos do vogal do conselho de administração engenheiro [nome], será competente para o exercício dos pelouros atribuídos e dos poderes constantes dos n.os 2) e 3) do n.º II o presidente do conselho de administração, Dr. António Brito da Silva.
 
 III - Consideram-se actos de gestão corrente, e como tal da competência de cada um dos membros do conselho de administração, os relativos a:
 
@@ -208,7 +210,7 @@ ii) Vogal do conselho de administração - Euro 7500;
 
 iii) Presidente e vogal - Euro 15 000.
 
-VI - Nos termos do n.º 4 do artigo 23.º dos estatutos anexos ao [Decreto-Lei n.º 299-B/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/299-b-1998-349923), de 29 de Setembro, nas suas ausências e impedimentos, o presidente, nas suas competências próprias, é substituído pelo vogal Jorge Andrade Martins.
+VI - Nos termos do n.º 4 do artigo 23.º dos estatutos anexos ao [Decreto-Lei n.º 299-B/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/299-b-1998-349923), de 29 de Setembro, nas suas ausências e impedimentos, o presidente, nas suas competências próprias, é substituído pelo vogal [nome].
 
 VII - Consideram-se ratificados todos os actos praticados desde 13 de Dezembro, no âmbito da delegação de competências inerente à redistribuição de pelouros e às competências constantes do n.º 2) do n.º I, dos n.os 2) e 3) do n.º II e dos n.os III, IV, V e VI.
 

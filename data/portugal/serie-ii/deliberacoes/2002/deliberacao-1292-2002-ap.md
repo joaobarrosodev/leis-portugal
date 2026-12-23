@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1292/2002 - AP. - Por deliberação de 2 de Abril de 2002, do conselho de administração da Administração Regional de Saúde do Centro:
 
-Maria da Luz Esteves Dinis - reintegrada, após licença sem vencimento de longa duração, em lugar do quadro da Administração Regional de Saúde do Centro, Sub-Região de Saúde de Coimbra, constante da [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, para o Centro de Saúde de Norton de Matos, com efeitos a 2 de Maio de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - reintegrada, após licença sem vencimento de longa duração, em lugar do quadro da Administração Regional de Saúde do Centro, Sub-Região de Saúde de Coimbra, constante da [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, para o Centro de Saúde de Norton de Matos, com efeitos a 2 de Maio de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 7 de Maio de 2002. - A Coordenadora, Maria Hermínia Simões.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,11 +108,11 @@ validation:
 
 # Regulamento n.º 740/2023
 
-Walter Manuel Cavaleiro Chicharro, Presidente da Câmara Municipal da Nazaré, torna público que, ao abrigo da alínea t) do n.º 1 do artigo 35.º, em articulação com o disposto no artigo 56.º, do Regime Jurídico das Autarquias Locais, anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, a Assembleia Municipal da Nazaré, em sessão ordinária, de 27 de abril de 2023, deliberou, por unanimidade, aprovar o Plano Municipal de Defesa da Floresta Contra Incêndios da Nazaré (2021 - 2030), nos termos do n.º 10 do artigo 4.º aprovado pelo [Despacho n.º 443-A/2018](https://diariodarepublica.pt/dr/detalhe/despacho/443-a-2018-114493095), de 9 de janeiro, com as alterações introduzidas pelo [Despacho n.º 1222-B/2018](https://diariodarepublica.pt/dr/detalhe/despacho/1222-b-2018-114631306), de 2 de fevereiro. O Plano é publicado nos termos previstos nos n.os 11 e 12 do artigo 4.º do [Despacho n.º 443-A/2018](https://diariodarepublica.pt/dr/detalhe/despacho/443-a-2018-114493095), de 9 de janeiro, na sua redação atual e entra em vigor no dia seguinte ao da sua publicação. O presente Plano cumpriu todos os procedimentos legais em vigor para a sua formal aprovação. Para constar, publica-se o presente documento (na sua componente não reservada), que vai ser divulgado no site institucional do Município da Nazaré em www.cm-nazare.pt e no Diário da República, 2.ª série,
+Walter Manuel Cavaleiro Chicharro, Presidente da Câmara Municipal da Nazaré, torna público que, ao abrigo da alínea t) do n.º 1 do artigo 35.º, em articulação com o disposto no artigo 56.º, do Regime Jurídico das Autarquias Locais, anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, a Assembleia Municipal da Nazaré, em sessão ordinária, de 27 de abril de 2023, deliberou, por unanimidade, aprovar o Plano Municipal de Defesa da Floresta Contra Incêndios [nome] (2021 - 2030), nos termos do n.º 10 do artigo 4.º aprovado pelo [Despacho n.º 443-A/2018](https://diariodarepublica.pt/dr/detalhe/despacho/443-a-2018-114493095), de 9 de janeiro, com as alterações introduzidas pelo [Despacho n.º 1222-B/2018](https://diariodarepublica.pt/dr/detalhe/despacho/1222-b-2018-114631306), de 2 de fevereiro. O Plano é publicado nos termos previstos nos n.os 11 e 12 do artigo 4.º do [Despacho n.º 443-A/2018](https://diariodarepublica.pt/dr/detalhe/despacho/443-a-2018-114493095), de 9 de janeiro, na sua redação atual e entra em vigor no dia seguinte ao da sua publicação. O presente Plano cumpriu todos os procedimentos legais em vigor para a sua formal aprovação. Para constar, publica-se o presente documento (na sua componente não reservada), que vai ser divulgado no site institucional do Município da Nazaré em www.cm-nazare.pt e no Diário da República, 2.ª série,
 
 6 de junho de 2023. - O Presidente da Câmara Municipal, Walter Manuel Cavaleiro Chicharro.
 
-Plano Municipal de Defesa da Floresta Contra Incêndios da Nazaré
+Plano Municipal de Defesa da Floresta Contra Incêndios [nome]
 
 (2021-2030)
 

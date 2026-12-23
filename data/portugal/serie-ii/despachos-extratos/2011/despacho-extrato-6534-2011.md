@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:870379:por
 title: Despacho (extracto) n.º 6534/2011
 short_title: null
-summary: Designação do Prof. Doutor João António Catita Pereira no cargo de presidente do conselho científico da Escola Nacional
-  de Saúde Pública
+summary: Designação do Prof. [nome] no cargo de presidente do conselho científico da Escola Nacional de Saúde Pública
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Despacho (extracto) n.º 6534/2011
 
-Por despacho de 31 de Março de 2011, do Reitor da Universidade Nova de Lisboa, foi o Doutor João António Catita Pereira, Professor Catedrático e Director da Escola Nacional de Saúde Pública da Universidade Nova de Lisboa, designado Presidente do Conselho Científico da mesma Escola, a partir da data do despacho (Isento de fiscalização prévia do Tribunal de Contas).
+Por despacho de 31 de Março de 2011, do Reitor da Universidade Nova de Lisboa, foi o Doutor [nome], Professor Catedrático e Director da Escola Nacional de Saúde Pública da Universidade Nova de Lisboa, designado Presidente do Conselho Científico da mesma Escola, a partir da data do despacho (Isento de fiscalização prévia do Tribunal de Contas).
 
 6 de Abril de 2011. - A Administradora, Fernanda Cabanelas Antão.
 

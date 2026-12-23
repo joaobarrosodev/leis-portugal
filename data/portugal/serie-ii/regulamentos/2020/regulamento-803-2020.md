@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ validation:
 
 # Regulamento n.º 803/2020
 
-Isaltino Afonso Morais, licenciado em Direito, Presidente da Câmara Municipal de Oeiras
+[nome], licenciado em Direito, Presidente da Câmara Municipal de Oeiras
 
 Faz público que a Assembleia Municipal de Oeiras aprovou na sessão extraordinária n.º 10, realizada em 14 de julho de 2020, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º da Lei n.º 75/13, de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 08 de julho de 2020, o Regulamento das Zonas de Estacionamento de Duração Limitada (ZEDL) do Município de Oeiras e que seguidamente se transcreve:
 
@@ -583,7 +585,7 @@ As coimas a aplicar pelo não cumprimento do presente Regulamento são aquelas q
 
 ###### Artigo 44.º — Desmantelamento por requerimento
 
-Os titulares de veículos que tenham sido objeto de remoção nos termos do artigo anterior, ou os residentes em ZEDL cujos veículos se encontrem em fim de vida ou noutra situação justificativa, podem requer, através de impresso próprio à Parques Tejo a sua entrega e desmantelamento, nos termos legais, ficando isentos do pagamento das respetivas taxas.
+Os titulares de veículos que tenham sido objeto de remoção nos termos do artigo anterior, ou os residentes em [morada] cujos veículos se encontrem em fim de vida ou noutra situação justificativa, podem requer, através de impresso próprio à Parques Tejo a sua entrega e desmantelamento, nos termos legais, ficando isentos do pagamento das respetivas taxas.
 
 ### CAPÍTULO VIII — Disposições finais
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -274,7 +276,7 @@ validation:
 
 # Deliberação n.º 798/2000
 
-Deliberação n.º 798/2000. - Delegação de competências da comissão executiva no delegado regional de Lisboa e Vale do Tejo. - A comissão executiva, sem prejuízo do direito de avocação, e ao abrigo do disposto nos artigos 12.º, n.º 2, e 21.º, n.º 3, do Estatuto do Instituto do Emprego e Formação Profissional (IEFP), aprovado pelo [Decreto-Lei n.º 247/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1985-182655), de 12 de Julho, com as alterações introduzidas pelo [Decreto-Lei n.º 374/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-1997-419387), de 23 de Dezembro, delega no delegado regional de Lisboa e Vale do Tejo, licenciado Manuel Francisco Tomás, competência para, no âmbito da Delegação Regional de Lisboa e Vale do Tejo, exercer os seguintes poderes:
+Deliberação n.º 798/2000. - Delegação de competências da comissão executiva no delegado regional de Lisboa e Vale do Tejo. - A comissão executiva, sem prejuízo do direito de avocação, e ao abrigo do disposto nos artigos 12.º, n.º 2, e 21.º, n.º 3, do Estatuto do Instituto do Emprego e Formação Profissional (IEFP), aprovado pelo [Decreto-Lei n.º 247/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1985-182655), de 12 de Julho, com as alterações introduzidas pelo [Decreto-Lei n.º 374/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-1997-419387), de 23 de Dezembro, delega no delegado regional de Lisboa e Vale do Tejo, licenciado [nome], competência para, no âmbito da Delegação Regional de Lisboa e Vale do Tejo, exercer os seguintes poderes:
 
 1 - No âmbito da gestão corrente:
 

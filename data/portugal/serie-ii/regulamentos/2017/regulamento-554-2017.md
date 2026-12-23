@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 Por deliberação n.º 408.06.P133-A/2017, de 28 de setembro de 2017, do Órgão de Gestão da Comissão para o Acompanhamento dos Auxiliares da Justiça (CAAJ), após audição da Associação Portuguesa dos Administradores Judiciais (APAJ), em sede de cumprimento ao disposto na alínea c) do n.º 3 do artigo 101.º do Código do Procedimento Administrativo (CPA), foi aprovado, ao abrigo do disposto na alínea c) do n.º 2 do artigo 3.º, bem como na alínea b) do artigo 6.º da [Lei n.º 77/2013](https://diariodarepublica.pt/dr/detalhe/lei/77-2013-503832), de 21 de novembro, que criou a CAAJ, o Regulamento da Formação Contínua de Administradores Judiciais, que se publica em anexo.
 
-28 de setembro de 2017. - O Órgão de Gestão: Hugo Lourenço - Mota Gomes - Isabel Valido.
+28 de setembro de 2017. - O Órgão de Gestão: [nome] - [nome] - [nome].
 
 ## ANEXO — Regulamento da Formação Contínua de Administradores Judiciais
 
@@ -188,11 +190,11 @@ b) Seminários, colóquios e outras ações de caráter similar.
 
 ###### Artigo 9.º — Apresentação de comprovativos
 
-A frequência em ações de formação que não sejam promovidas pela CAAJ, obriga os administradores judiciais à apresentação do respetivo comprovativo de frequência, até 30 dias após a conclusão de cada ação de formação e preferencialmente por meios eletrónicos, para o endereço eletrónico aj.geral@caaj.pt, para efeitos do previsto no n.º 10 do artigo 12.º da [Lei n.º 22/2013](https://diariodarepublica.pt/dr/detalhe/lei/22-2013-259235), de 26 de fevereiro.
+A frequência em ações de formação que não sejam promovidas pela CAAJ, obriga os administradores judiciais à apresentação do respetivo comprovativo de frequência, até 30 dias após a conclusão de cada ação de formação e preferencialmente por meios eletrónicos, para o endereço eletrónico [número], para efeitos do previsto no n.º 10 do artigo 12.º da [Lei n.º 22/2013](https://diariodarepublica.pt/dr/detalhe/lei/22-2013-259235), de 26 de fevereiro.
 
 ###### Artigo 10.º — Inscrição e pagamentos
 
-1 - A inscrição em ações de formação organizadas pela CAAJ é efetuada através do endereço eletrónicoaj.geral@caaj.pt.
+1 - A inscrição em ações de formação organizadas pela CAAJ é efetuada através do endereço [número].
 
 2 - A inscrição em ações de formação organizadas pelas entidades formadoras é efetuada junto das mesmas, tendo a CAAJ acesso às listas de inscrição.
 

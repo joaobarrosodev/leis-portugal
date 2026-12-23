@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,45 +94,45 @@ Em reunião de 10 de julho de 2013, o Conselho de Administração do Banco de Po
 
 1 - Os Departamentos e outras estruturas incluídos nos pelouros atribuídos aos membros do Conselho de Administração são os seguintes:
 
-a) Gabinete do Governador e dos Conselhos (GAB): Governador Senhor Dr. Carlos da Silva Costa, substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Prof. Doutor Pedro Miguel de Seabra Duarte Neves;
+a) Gabinete do Governador e dos Conselhos (GAB): Governador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Prof. Doutor [nome];
 
-b) Secretário dos Conselhos (SEC): Governador Senhor Dr. Carlos da Silva Costa, substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Prof. Doutor Pedro Miguel de Seabra Duarte Neves;
+b) Secretário dos Conselhos (SEC): Governador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Prof. Doutor [nome];
 
-c) Departamento de Auditoria (DAU): Governador Senhor Dr. Carlos da Silva Costa, substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Prof. Doutor Pedro Miguel de Seabra Duarte Neves;
+c) Departamento de Auditoria (DAU): Governador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Prof. Doutor [nome];
 
-d) Departamento de Relações Internacionais (DRI): Governador Senhor Dr. Carlos da Silva Costa, substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Dr. José Joaquim Berberan e Santos Ramalho;
+d) Departamento de Relações Internacionais (DRI): Governador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Dr. [nome];
 
-e) Departamento de Gestão de Risco (DGR): Governador Senhor Dr. Carlos da Silva Costa, substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Dr. José Joaquim Berberan e Santos Ramalho;
+e) Departamento de Gestão de Risco (DGR): Governador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Dr. [nome];
 
-f) Departamento de Supervisão Prudencial (DSP): Vice-Governador Senhor Prof. Doutor Pedro Miguel de Seabra Duarte Neves, substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. José António da Silveira Godinho;
+f) Departamento de Supervisão Prudencial (DSP): Vice-Governador Senhor Prof. Doutor [nome], substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. [nome];
 
-g) Departamento de Estudos Económicos (DEE): Vice-Governador Senhor Prof. Doutor Pedro Miguel de Seabra Duarte Neves, substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. João José Amaral Tomaz;
+g) Departamento de Estudos Económicos (DEE): Vice-Governador Senhor Prof. Doutor [nome], substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. [nome];
 
-h) Departamento de Contabilidade e Controlo (DCC): Vice-Governador Senhor Dr. José Joaquim Berberan e Santos Ramalho, substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. João José Amaral Tomaz;
+h) Departamento de Contabilidade e Controlo (DCC): Vice-Governador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. [nome];
 
-i) Departamento de Mercados e Gestão de Reservas (DMR): Vice-Governador Senhor Dr. José Joaquim Berberan e Santos Ramalho, substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. José António da Silveira Godinho;
+i) Departamento de Mercados e Gestão de Reservas (DMR): Vice-Governador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. [nome];
 
-j) Departamento de Estabilidade Financeira (DES): Vice-Governador Senhor Dr. José Joaquim Berberan e Santos Ramalho, substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Prof. Doutor Pedro Miguel de Seabra Duarte Neves;
+j) Departamento de Estabilidade Financeira (DES): Vice-Governador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Prof. Doutor [nome];
 
-k) Departamento de Sistemas de Pagamentos (DPG): Administrador Senhor Dr. José António da Silveira Godinho, substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. João José Amaral Tomaz;
+k) Departamento de Sistemas de Pagamentos (DPG): Administrador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. [nome];
 
-l) Departamento de Serviços de Apoio (DSA): Administrador Senhor Dr. José António da Silveira Godinho, substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. João José Amaral Tomaz;
+l) Departamento de Serviços de Apoio (DSA): Administrador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. [nome];
 
-m) Departamento de Serviços Jurídicos (DJU): Administrador Senhor Dr. José António da Silveira Godinho, substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Prof. Doutor Pedro Miguel de Seabra Duarte Neves;
+m) Departamento de Serviços Jurídicos (DJU): Administrador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Prof. Doutor [nome];
 
-n) Departamento de Averiguação e Ação Sancionatória (DAS): Administrador Senhor Dr. José António da Silveira Godinho, substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Prof. Doutor Pedro Miguel de Seabra Duarte Neves;
+n) Departamento de Averiguação e Ação Sancionatória (DAS): Administrador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Prof. Doutor [nome];
 
-o) Departamento de Emissão e Tesouraria (DET): Administrador Senhor Dr. José António da Silveira Godinho, substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. João José Amaral Tomaz;
+o) Departamento de Emissão e Tesouraria (DET): Administrador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. [nome];
 
-p) Departamento de Supervisão Comportamental (DSC): Administrador Senhor Dr. João José Amaral Tomaz, substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Dr. José Joaquim Berberan e Santos Ramalho;
+p) Departamento de Supervisão Comportamental (DSC): Administrador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Dr. [nome];
 
-q) Departamento de Gestão e Desenvolvimento de Recursos Humanos (DRH): Administrador Senhor Dr. João José Amaral Tomaz, substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Dr. José Joaquim Berberan e Santos Ramalho;
+q) Departamento de Gestão e Desenvolvimento de Recursos Humanos (DRH): Administrador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Dr. [nome];
 
-r) Departamento de Organização, Sistemas e Tecnologias de Informação (DOI): Administrador Senhor Dr. João José Amaral Tomaz, substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. José António da Silveira Godinho;
+r) Departamento de Organização, Sistemas e Tecnologias de Informação (DOI): Administrador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. [nome];
 
-s) Departamento de Estatística (DDE): Administrador Senhor Dr. João José Amaral Tomaz, substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Prof. Doutor Pedro Miguel de Seabra Duarte Neves.
+s) Departamento de Estatística (DDE): Administrador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Prof. Doutor [nome].
 
-2 - São delegados no Vice-Governador Senhor Prof. Doutor Pedro Miguel de Seabra Duarte Neves, enquanto responsável pelo DSP, os seguintes poderes:
+2 - São delegados no Vice-Governador Senhor Prof. Doutor [nome], enquanto responsável pelo DSP, os seguintes poderes:
 
 a) Determinar a realização de inspeções e averiguações e solicitar elementos de informação às entidades sujeitas à supervisão do Banco de Portugal, no âmbito das matérias da área de funções do DSP;
 
@@ -170,7 +172,7 @@ r) Aprovar códigos de conduta dos promotores das instituições de crédito e s
 
 s) Despachar as queixas, denúncias e reclamações sobre atuações das instituições de crédito e sociedades financeiras, relativas a matérias da área de funções do DSP.
 
-3 - São delegados no Vice-Governador Senhor Dr. José Joaquim Berberan e Santos Ramalho, enquanto responsável pelo DES, os seguintes poderes:
+3 - São delegados no Vice-Governador Senhor Dr. [nome], enquanto responsável pelo DES, os seguintes poderes:
 
 a) Autorizar a tomada de posição do Banco de Portugal, relativamente a matérias da área de funções do DES, junto de entidades da União Europeia, designadamente o Conselho Europeu, a Comissão Europeia, o Banco Central Europeu, o Comité Europeu do Risco Sistémico (ESRB) e junto de entidades nacionais;
 
@@ -184,7 +186,7 @@ e) Prestar esclarecimentos e transmitir o entendimento do Banco de Portugal, no 
 
 f) Despachar todos os assuntos relacionados com o apoio técnico a prestar pelo Banco de Portugal ao Fundo de Garantia de Depósitos e Fundo de Resolução, no âmbito das matérias da área de funções do DES.
 
-4 - São delegados no Administrador Senhor Dr. José António da Silveira Godinho, enquanto responsável pelo DAS, os seguintes poderes:
+4 - São delegados no Administrador Senhor Dr. [nome], enquanto responsável pelo DAS, os seguintes poderes:
 
 a) Determinar a realização de inspeções e averiguações e solicitar elementos de informação às entidades sujeitas à supervisão do Banco de Portugal, no âmbito das matérias da área de funções do DAS;
 
@@ -202,13 +204,13 @@ g) Designar o instrutor dos processos de contraordenação em todas as matérias
 
 h) Despachar as respostas aos pedidos de informação ou colaboração das autoridades judiciárias e de outras entidades.
 
-5 - São delegados no Administrador Senhor Dr. José António da Silveira Godinho, enquanto responsável pelo DET, os seguintes poderes:
+5 - São delegados no Administrador Senhor Dr. [nome], enquanto responsável pelo DET, os seguintes poderes:
 
 a) Emitir para as entidades consulentes os pareceres e informações que lhe sejam solicitados, relativos a matérias da área de funções do DET;
 
 b) Despachar as queixas, denúncias e reclamações relativas a matérias da área de funções do DET.
 
-6 - São delegados no Administrador Senhor Dr. José António da Silveira Godinho, enquanto responsável pelo DSA, os seguintes poderes:
+6 - São delegados no Administrador Senhor Dr. [nome], enquanto responsável pelo DSA, os seguintes poderes:
 
 a) Decisão inicial de contratar em empreitadas de valor não superior a 250 000 euros, se a correspondente despesa estiver inscrita no orçamento administrativo, ou de valor não superior a 65 000 euros, se se tratar de aquisição extraordinária;
 
@@ -224,7 +226,7 @@ Resolução unilateral do contrato.
 
 d) Autorização da aquisição de objetos de arte, antiguidades e numismática de valor não superior a 30 000 euros, se a despesa estiver inscrita no orçamento administrativo do Banco, ou de valor não superior a 15 000 euros, no caso contrário.
 
-7 - São delegados no Administrador Senhor Dr. José António da Silveira Godinho, enquanto responsável pelo DPG, os seguintes poderes:
+7 - São delegados no Administrador Senhor Dr. [nome], enquanto responsável pelo DPG, os seguintes poderes:
 
 a) Decidir sobre a remoção do nome ou denominação de entidades que constem da listagem de utilizadores de cheque que oferecem risco;
 
@@ -232,7 +234,7 @@ b) Autorizar a celebração de nova convenção de cheque antes de decorridos do
 
 c) Despachar as queixas, denúncias e reclamações relativas a matérias da área de funções do DPG.
 
-8 - São delegados no Administrador Senhor Dr. João José Amaral Tomaz, enquanto responsável pelo DSC, os seguintes poderes:
+8 - São delegados no Administrador Senhor Dr. [nome], enquanto responsável pelo DSC, os seguintes poderes:
 
 a) Determinar a realização de inspeções e averiguações e solicitar elementos de informação às entidades sujeitas à supervisão do Banco de Portugal, no âmbito das matérias da área de funções do DSC;
 
@@ -250,7 +252,7 @@ g) Emitir declarações ou certidões destinadas a autoridades judiciárias, aut
 
 h) Despachar as respostas aos pedidos de informação ou colaboração da Provedoria de Justiça, das autoridades judiciárias e de outras entidades.
 
-9 - É delegado no Administrador Senhor Dr. João José Amaral Tomaz, enquanto responsável pelo DDE, o poder de despachar as queixas, denúncias e reclamações relativas a matérias da área de funções do DDE.
+9 - É delegado no Administrador Senhor Dr. [nome], enquanto responsável pelo DDE, o poder de despachar as queixas, denúncias e reclamações relativas a matérias da área de funções do DDE.
 
 10 - A subdelegação dos poderes previstos nas alíneas a) e b) do n.º 7 pode envolver a autorização de subdelegação dos mesmos poderes pelo Diretor do DPG, com o acordo prévio do Diretor do DET, no Diretor da Filial, nos Delegados Regionais e nos Gerentes das Agências do Banco de Portugal.
 

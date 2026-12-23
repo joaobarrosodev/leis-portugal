@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ A ENSILIS - Educação e Formação, Unipessoal, Lda., entidade Instituidora da 
 
 Esta mera retificação foi realizada no estrito cumprimento da deliberação 2392/2013, de 26 de dezembro da Agência de Avaliação e Acreditação do Ensino Superior e está conforme com o registo de alteração R/A-Cr 152/2020/AL03, de 06-04-2023.
 
-23 de novembro de 2023. - A Representante Legal da ENSILIS - Educação e Formação, Unipessoal, Lda., Filipa Rocha da Costa Pissarra da Silva.
+23 de novembro de 2023. - A Representante Legal da ENSILIS - Educação e Formação, Unipessoal, Lda., [nome].
 
 ## ANEXO
 

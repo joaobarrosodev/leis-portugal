@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração, de 11 de Julho de 2008:
 
-Laura Elsa Loureiro Paiva Valente, assistente administrativa especialista - nomeada definitivamente precedendo concurso, assistente administrativa especialista, do quadro de pessoal deste Hospital, recrutada através da BEP (sigaME: oferta P20070206).
+[nome], assistente administrativa especialista - nomeada definitivamente precedendo concurso, assistente administrativa especialista, do quadro de pessoal deste Hospital, recrutada através da BEP (sigaME: oferta P20070206).
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -335,6 +337,6 @@ As dispensas de serviço ao abrigo do Artigo 17.º do anterior regulamento de as
 
 Salvo os casos em que a modalidade de horário decorra de uma disposição legal, será definido, nos termos do n.º 1 do antecedente artigo 11.º e para cada trabalhador, a modalidade de horário de trabalho a que este, a partir de 1 de janeiro de 2012, passará a ficar abrangido.
 
-22 de dezembro de 2011. - O Membro do Conselho de Gestão, Prof. Miguel Ayala Botto.
+22 de dezembro de 2011. - O Membro do Conselho de Gestão, Prof. [nome].
 
 205529371

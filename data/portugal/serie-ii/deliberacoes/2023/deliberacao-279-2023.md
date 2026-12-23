@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,21 +86,21 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Sónia Conceição Mestre Jacob, Enfermeira, na Eurodial - Centro de Nefrologia e Diálise de Leiria, S. A. (Davita) em Beja;
+[nome], Enfermeira, na Eurodial - Centro de Nefrologia e Diálise de Leiria, S. A. (Davita) em Beja;
 
-Maria de Jesus Rosa da Costa Lobo, Enfermeira, na Somincor - Sociedade Mineira de Neves Corvo, S. A.;
+[nome], Enfermeira, na Somincor - Sociedade Mineira de [nome], S. A.;
 
-Alexandra Isabel Feio dos Anjos Baptista, Enfermeira, na Escola Superior de Saúde do Instituto Politécnico de Beja;
+[nome], Enfermeira, na Escola Superior de Saúde do Instituto Politécnico de Beja;
 
-Renato Alexandre Serra Coelho, Enfermeiro, na Somincor - Sociedade Mineira de Neves Corvo, S. A.;
+[nome], Enfermeiro, na Somincor - Sociedade Mineira de [nome], S. A.;
 
-Maria da Conceição Gaspar Travanca Crispim, Enfermeira, no seu domicilio, como artesã;
+[nome], Enfermeira, no seu domicilio, como artesã;
 
-Aida Maria de Matos Pardal, Enfermeira, no Centro de Formação Profissional "O Inovinter";
+[nome], Enfermeira, no Centro de Formação Profissional "O Inovinter";
 
-Maria José Raposo Espanhol de Brito, Enfermeira, na Escola Superior de Saúde do Instituto Politécnico de Beja;
+[nome], Enfermeira, na Escola Superior de Saúde do Instituto Politécnico de Beja;
 
-Carla Sofia Farinha Pinheiro, Técnica Superior de Diagnóstico e Terapêutica - profissão Dietista, na Santa Casa da Misericórdia de Serpa;
+[nome], Técnica Superior de Diagnóstico e Terapêutica - profissão Dietista, na Santa Casa da Misericórdia de Serpa;
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

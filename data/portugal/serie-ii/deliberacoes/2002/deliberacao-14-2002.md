@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 14/2002. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 17 de Dezembro de 2001:
 
-Dr. Viriato Manuel Pinheiro de Lima, juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - renovada, pelo período de dois anos, a licença especial para o exercício das funções de juiz no Tribunal de Última Instância da Região Administrativa Especial de Macau, com efeitos a partir de 20 de Dezembro de 2001.
+Dr. [nome], juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - renovada, pelo período de dois anos, a licença especial para o exercício das funções de juiz no Tribunal de Última Instância da Região Administrativa Especial de Macau, com efeitos a partir de 20 de Dezembro de 2001.
 
 19 de Dezembro de 2001. - O Presidente, Manuel Fernando dos Santos Serra.

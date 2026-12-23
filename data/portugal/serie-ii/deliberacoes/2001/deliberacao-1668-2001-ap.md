@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 1668/2001 - AP. - Por deliberação de 26 de Julho de 2001 do conselho de administração:
 
-Ludovina Lisboa Branco Ferreira Pessoa, Maria Cândida Monteiro Vaz e Maria Soledade Correia Neves, enfermeiras-chefe, nível II, do quadro deste Centro, de nomeação definitiva - autorizadas a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Agosto de 2001, pelo período de um ano.
+[nome], [nome], enfermeiras-chefe, nível II, do quadro deste Centro, de nomeação definitiva - autorizadas a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Agosto de 2001, pelo período de um ano.
 
-Maria Júlia de Jesus Carvalho, enfermeira graduada, nível I, do quadro deste Centro, de nomeação definitiva - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Agosto de 2001, pelo período de seis meses.
+[nome], enfermeira graduada, nível I, do quadro deste Centro, de nomeação definitiva - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Agosto de 2001, pelo período de seis meses.
 
-Idalina Cardoso Furtado, enfermeira graduada, nível I, do quadro deste Centro, de nomeação definitiva - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 8 de Agosto de 2001, pelo período de seis meses.
+[nome], enfermeira graduada, nível I, do quadro deste Centro, de nomeação definitiva - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 8 de Agosto de 2001, pelo período de seis meses.
 
 9 de Agosto de 2001. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1766704:por
 title: Declaração de Rectificação n.º 384/2010
 short_title: null
-summary: Rectificação do despacho (extracto) n.º 3205/2010 - Sofia Paula Cristóvão Castelhano Oliveira
+summary: Rectificação do despacho (extracto) n.º 3205/2010 - [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 384/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 36, de 22 de Fevereiro de 2010, o despacho (extracto) n.º 3205/2010, rectifica-se que onde se lê «Sofia Paula Cristóvão Castelhano Oliveira, técnica superior da carreira geral de técnica superior, afecta à Secretaria-Geral do Ministério da Agricultura, Desenvolvimento Rural e Pescas» deve ler-se «Sofia Paula Cristóvão Castelhano Oliveira, técnica superior da carreira geral de técnica superior, afecta à Secretaria-Geral do Ministério da Economia».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 36, de 22 de Fevereiro de 2010, o despacho (extracto) n.º 3205/2010, rectifica-se que onde se lê «[nome], técnica superior da carreira geral de técnica superior, afecta à Secretaria-Geral do Ministério da Agricultura, Desenvolvimento Rural e Pescas» deve ler-se «[nome], técnica superior da carreira geral de técnica superior, afecta à Secretaria-Geral do Ministério da Economia».
 
 22 de Fevereiro de 2010. - O Chefe do Departamento de Gestão e Administração de Recursos Humanos, António José dos Santos Carvalho.
 

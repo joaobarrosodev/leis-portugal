@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 2902/2005 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 12 de Julho de 2005, proferida por competência própria:
 
-Lourdes de Fátima Lima Lourenço Bacelar Gouveia, técnica superior de saúde estagiária, ramo de psicologia clínica - autorizada a renovação da comissão extraordinária de serviço nesta Maternidade, nos termos do n.º 10 do artigo 6.º do [Decreto-Lei n.º 414/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/414-1991-344424), de 22 de Outubro, com a nova redacção introduzida pelo artigo 1.º do [Decreto-Lei n.º 501/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/501-1999-634934), de 19 de Novembro, com produção de efeitos reportada a 1 de Julho de 2005.
+[nome], técnica superior de saúde estagiária, ramo de psicologia clínica - autorizada a renovação da comissão extraordinária de serviço nesta Maternidade, nos termos do n.º 10 do artigo 6.º do [Decreto-Lei n.º 414/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/414-1991-344424), de 22 de Outubro, com a nova redacção introduzida pelo artigo 1.º do [Decreto-Lei n.º 501/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/501-1999-634934), de 19 de Novembro, com produção de efeitos reportada a 1 de Julho de 2005.
 
 21 de Julho de 2005. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

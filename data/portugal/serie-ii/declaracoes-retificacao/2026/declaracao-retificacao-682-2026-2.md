@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Ao abrigo do [Decreto-Lei n.º 99/2025](https://diariodarepublica.pt/dr/detalhe/
 
 1 - Na alínea v) do n.º 1, onde se lê:
 
-«v) A licenciada Maria Margarida Gameiro no cargo de direção intermédia de 2.º grau, como coordenadora da Unidade de Contratação e mobilidade de Técnicos»
+«v) A licenciada [nome] no cargo de direção intermédia de 2.º grau, como coordenadora da Unidade de Contratação e mobilidade de Técnicos»
 
 deve ler-se:
 
-«v) A licenciada Ana Paula Fernandes Monteiro no cargo de direção intermédia de 2.º grau, como coordenadora da Unidade de Contratação e mobilidade de Técnicos»
+«v) A licenciada [nome] no cargo de direção intermédia de 2.º grau, como coordenadora da Unidade de Contratação e mobilidade de Técnicos»
 
 6 de agosto de 2026. - O Presidente do Conselho Diretivo da AGSE, I. P., António Raúl da Costa Torres Capaz Coelho.
 

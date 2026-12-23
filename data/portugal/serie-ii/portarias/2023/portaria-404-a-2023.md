@@ -4,7 +4,7 @@ id: pt:dre:216325998:por
 title: Portaria n.º 404-A/2023
 short_title: null
 summary: Autoriza a Infraestruturas de Portugal, S. A., a proceder à repartição de encargos relativos ao contrato para a empreitada
-  «IP8 (A26) - ligação entre Sines e a A2 - lanço IP8 entre Relvas Verdes e Roncão - aumento da capacidade»
+  «IP8 (A26) - ligação entre Sines e a A2 - lanço IP8 entre [nome] - aumento da capacidade»
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,15 +129,15 @@ O [Decreto-Lei n.º 53-B/2021](https://diariodarepublica.pt/dr/detalhe/decreto-l
 
 Assim, considerando que a Infraestruturas de Portugal, S. A., é uma empresa pública sob forma de sociedade anónima reclassificada para efeitos orçamentais, integrando o perímetro do Orçamento do Estado, sendo-lhe aplicáveis as disposições em matéria de assunção de encargos plurianuais, tendo a seu cargo a administração e gestão da infraestrutura rodoviária e ferroviária nacional;
 
-Considerando que, nesse âmbito, pretende lançar um procedimento para contratualizar uma empreitada a que designou de «IP8 (A26) - ligação entre Sines e a A2 - lanço IP8 entre Relvas Verdes e Roncão - aumento da capacidade»;
+Considerando que, nesse âmbito, pretende lançar um procedimento para contratualizar uma empreitada a que designou de «IP8 (A26) - ligação entre Sines e a A2 - lanço IP8 entre [nome] - aumento da capacidade»;
 
 Considerando que o procedimento em causa, se enquadra no âmbito dos Investimentos em Missing Links e Aumento de Capacidade da Rede da Componente 7 do Plano de Recuperação e Resiliência, com um preço base de (euro) 58 000.000,00;
 
-Considerando que a empreitada da «IP8 (A26) - ligação entre Sines e a A2 - lanço IP8 entre Relvas Verdes e Roncão - aumento da capacidade» tem execução plurianual, abrangendo os anos de 2024 a 2025, torna-se necessário proceder à repartição plurianual dos encargos financeiros do contrato a celebrar:
+Considerando que a empreitada da «IP8 (A26) - ligação entre Sines e a A2 - lanço IP8 entre [nome] - aumento da capacidade» tem execução plurianual, abrangendo os anos de 2024 a 2025, torna-se necessário proceder à repartição plurianual dos encargos financeiros do contrato a celebrar:
 
 Nestes termos, e em conformidade com o disposto na alínea c) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 53-B/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-b-2021-165721068), de 23 de junho, na sua redação atual, na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, na sua redação atual, conjugado com o disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual, manda o Governo, pelo Ministro das Infraestruturas, o seguinte:
 
-1 - Fica a Infraestruturas de Portugal, S. A., autorizada a proceder à repartição de encargos relativos ao contrato para a empreitada «IP8 (A26) - ligação entre Sines e a A2 - lanço IP8 entre Relvas Verdes e Roncão - aumento da capacidade», até ao montante global de (euro) 58 000.000,00.
+1 - Fica a Infraestruturas de Portugal, S. A., autorizada a proceder à repartição de encargos relativos ao contrato para a empreitada «IP8 (A26) - ligação entre Sines e a A2 - lanço IP8 entre [nome] - aumento da capacidade», até ao montante global de (euro) 58 000.000,00.
 
 2 - Os encargos orçamentais decorrentes da execução do contrato acima referido são repartidos da seguinte forma:
 

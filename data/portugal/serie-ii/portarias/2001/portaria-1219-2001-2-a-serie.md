@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 # Portaria n.º 1219/2001 (2.ª série)
 
-Portaria n.º 1219/2001 (2.ª série). - Louvo o primeiro-sargento AMAN 61663773, João Maria Caniço, pela extraordinária e notável dedicação, grande eficiência e elevado profissionalismo no desempenho das funções que lhe estão cometidas no âmbito da Secretaria de Apoio do meu Gabinete.
+Portaria n.º 1219/2001 (2.ª série). - Louvo o primeiro-sargento AMAN [número], [nome], pela extraordinária e notável dedicação, grande eficiência e elevado profissionalismo no desempenho das funções que lhe estão cometidas no âmbito da Secretaria de Apoio do meu Gabinete.
 
-Conforme sempre revelou, nas mais diversas circunstâncias, durante a sua já longa carreira militar, o sargento Caniço demonstrou, para além de elevado espírito de bem servir, boa capacidade de trabalho, grande sentido das responsabilidades e disponibilidade constante, uma excepcional e louvável aptidão técnico-profissional no âmbito das tarefas ligadas à área do secretariado, que lhe permitiram um elevado nível de desempenho nas suas funções.
+Conforme sempre revelou, nas mais diversas circunstâncias, durante a sua já longa carreira militar, o sargento [nome] demonstrou, para além de elevado espírito de bem servir, boa capacidade de trabalho, grande sentido das responsabilidades e disponibilidade constante, uma excepcional e louvável aptidão técnico-profissional no âmbito das tarefas ligadas à área do secretariado, que lhe permitiram um elevado nível de desempenho nas suas funções.
 
 Tais qualidades profissionais, aliadas a uma esmerada educação, grande discrição e contínuo culto das virtudes da lealdade e da sã camaradagem, contribuíram de forma altamente meritória para o bom funcionamento do serviço sob a sua responsabilidade, de que se destaca o arquivamento e correcto tratamento informático dos diversos processos deste Gabinete.
 
@@ -100,6 +102,6 @@ Por tudo o acima exposto é grato considerar que os serviços por si prestados, 
 
 Assim:
 
-Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 26.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecorar com a medalha de cobre de serviços distintos o primeiro-sargento João Maria Caniço.
+Manda o Ministro da Defesa Nacional, nos termos da alínea a) do artigo 26.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecorar com a medalha de cobre de serviços distintos o primeiro-sargento [nome].
 
 29 de Junho de 2001. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

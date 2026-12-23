@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:812462:por
 title: Declaração de Rectificação n.º 1279/2009
 short_title: null
-summary: Rectificação da deliberação (extracto) n.º 2407/2008 - Fernanda Vital
+summary: Rectificação da deliberação (extracto) n.º 2407/2008 - [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1279/2009
 
-Por ter sido publicado com inexactidão a deliberação (extracto) n.º 2407/2008 no Diário da República, 2.ª série n.º 172 de 5/09 de 2008, relativo à Enfermeira Especialista - área Médico Cirúrgica "Fernanda Maria Marques Filipe Vital", do Centro Hospitalar Médio Tejo, E. P. E., rectifica-se onde se lê «com efeitos a 30/07/2008» deve ler-se «com efeitos a partir da data da aceitação do lugar».
+Por ter sido publicado com inexactidão a deliberação (extracto) n.º 2407/2008 no Diário da República, 2.ª série n.º 172 de 5/09 de 2008, relativo à Enfermeira Especialista - área Médico Cirúrgica "[nome]", do Centro Hospitalar Médio Tejo, E. P. E., rectifica-se onde se lê «com efeitos a 30/07/2008» deve ler-se «com efeitos a partir da data da aceitação do lugar».
 
 8 de Maio de 2009. - O Vogal do Conselho de Administração, António Silva Torres.
 

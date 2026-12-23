@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,7 +164,7 @@ Assim, no uso da competência prevista na alínea a) do n.º 6 do artigo 64.º d
 
 3 - A Câmara Municipal de Ourém poderá, sempre que se justifique, alterar a data e o local de realização das feiras e mercados, suprimi-los ou criar novas feiras e mercados, dando conhecimento do facto mediante afixação de editais nos locais do estilo, com a antecedência mínima de 10 dias.
 
-4 - Nas áreas de Fátima e Atouguia, é proibido, desde os dias 10 a 14 de cada mês, realizar mercados e feiras ou exercer qualquer actividade comercial fora dos edifícios a esse fim destinados, salvo as disposições contidas no presente regulamento respeitantes ao exercício da venda ambulante.
+4 - Nas áreas de [nome], é proibido, desde os dias 10 a 14 de cada mês, realizar mercados e feiras ou exercer qualquer actividade comercial fora dos edifícios a esse fim destinados, salvo as disposições contidas no presente regulamento respeitantes ao exercício da venda ambulante.
 
 5 - Nos dias dos mercados e feiras do concelho, é proibido comprar e vender, nas imediações ou ruas de acesso aos locais onde os mesmos se realizam, quaisquer géneros ou produtos que a eles se destinem.
 

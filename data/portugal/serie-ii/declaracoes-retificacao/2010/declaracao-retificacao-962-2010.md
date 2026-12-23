@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 962/2010
 
 Para os devidos efeitos, torna-se público que o aviso n.º 8793/2010, publicado no Diário da República, 2.ª série, n.º 85, parte H, de 3 de Maio de 2010, saiu com inexactidão.
 
-Assim, no n.º 20, onde se lê «informação extraída das FAQ's da DGAEP em 3 de Julho de 2009» deve ler-se «informação extraída das FAQ da DGAEP em 20 de Abril de 2010» e onde se lê «João Manuel Silva Rocha» deve ler-se «João Manuel Rocha Silva».
+Assim, no n.º 20, onde se lê «informação extraída das FAQ's da DGAEP em 3 de Julho de 2009» deve ler-se «informação extraída das FAQ da DGAEP em 20 de Abril de 2010» e onde se lê «[nome]» deve ler-se «João Manuel Rocha Silva».
 
 4 de Maio de 2010. - O Presidente da Câmara, João Manuel Rocha Silva.
 

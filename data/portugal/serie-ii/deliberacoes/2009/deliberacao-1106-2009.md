@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Procedimento de ajuste directo
 
 Dr. Jorge Manuel Fernandes Malheiro de Magalhães, Presidente da Câmara Municipal de Lousada, torno público, nos termos e para os efeitos previstos no n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, a deliberação tomada pela Câmara Municipal em reunião de 16 de Março de 2009, do teor seguinte:
 
-"Escola Básica de Nogueira - Lousada - Presente a informação do Director do Departamento de Obras Municipais, Eng.º José Carlos de Sousa Nogueira, datada de 12 de Março de 2009, do seguinte teor:
+"Escola Básica de Nogueira - Lousada - Presente a informação do Director do Departamento de Obras Municipais, Eng.º [nome], datada de 12 de Março de 2009, do seguinte teor:
 
 Assunto: "Construção da Escola Básica EB2/3 de Nogueira - Decisão de autorização da despesa"
 
@@ -112,7 +114,7 @@ ii) Prestação de serviços para serviços de fiscalização e segurança cujo 
 
 iii) Lançamento do concurso "Construção da Escola Básica de Nogueira", no valor estimado de 3.259.092,00 (euro).
 
-O Sr. Vice-Presidente da Câmara proferiu o seguinte despacho: "À Reunião"
+O Sr. [nome] proferiu o seguinte despacho: "À Reunião"
 
 Tendo subjacente a informação do Departamento de Obras Municipais, deliberou o Órgão Executivo, por unanimidade, reconhecer de interesse público a "Construção da Escola Básica de Nogueira", autorizando o recurso ao Decreto-Lei n.º trinta e quatro barra dois mil e nove, de seis de Fevereiro para proceder ao procedimento de ajuste directo para celebração dos seguintes contratos:
 

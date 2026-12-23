@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ Deliberação n.º 1426/2000 - AP. - Por deliberações do conselho de administr
 
 Celebrados contratos de trabalho a termo certo, em regime de substituição, nos termos do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com as alterações introduzidas pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com os profissionais abaixo mencionados:
 
-Fátima Mariana Macedo dos Santos, técnica de fisioterapia - com início em 24 de Julho de 2000.
+[nome], técnica de fisioterapia - com início em 24 de Julho de 2000.
 
-Ricardo Jorge Silva Carneiro, com funções correspondentes a assistente administrativo - com início em 3 de Julho de 2000.
+[nome], com funções correspondentes a assistente administrativo - com início em 3 de Julho de 2000.
 
 (Isentas de fiscalização prévia do Tribunal de Contas, nos termos do artigo 114.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 

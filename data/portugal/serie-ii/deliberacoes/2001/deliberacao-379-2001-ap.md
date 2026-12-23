@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 379/2001 - AP. - Por deliberação do conselho de administração de 11 de Outubro de 2000, ratificada por despacho do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde de 7 de Dezembro de 2000:
 
-Idalina da Conceição Oliveira Gomes Emílio- autorizada a renovação do contrato de trabalho a termo certo, por urgente conveniência de serviço, como auxiliar de acção médica, pelo período de três meses, com efeitos a partir de 8 de Novembro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome]- autorizada a renovação do contrato de trabalho a termo certo, por urgente conveniência de serviço, como auxiliar de acção médica, pelo período de três meses, com efeitos a partir de 8 de Novembro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 19 de Janeiro de 2001. - O Director, Alfredo Lacerda Cabral.

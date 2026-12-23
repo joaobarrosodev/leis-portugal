@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ No capítulo IX - Composição do júri do concurso:
 
 Onde se lê:
 
-"Doutora Maria Teresa Alves de Araújo, Professora Associada com Agregação da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;"
+"Doutora [nome], Professora Associada com Agregação da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;"
 
 deve ler-se:
 
-"Doutora Maria Isabel do Amaral Antunes Vaz Ponce de Leão, professora catedrática da Universidade Fernando Pessoa;".
+"Doutora [nome], professora catedrática da Universidade Fernando Pessoa;".
 
 20 de setembro de 2024. - A Reitora, Carla Maria Bispo Padrel de Oliveira.
 

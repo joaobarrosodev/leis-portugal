@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,12 +148,12 @@ h) Quatro exemplares do curriculum vitae detalhado, datado e assinado.
 
 9 - O júri é constituído por:
 
-Presidente - Doutora Maria Inês Bamond Sim-Sim, professora-coordenadora da Escola Superior de Educação de Lisboa.
+Presidente - Doutora [nome], professora-coordenadora da Escola Superior de Educação de Lisboa.
 
 Vogais efectivos:
 
-Doutora Otília da Encarnação Costa e Sousa, professora-adjunta da Escola Superior de Educação de Lisboa.
+Doutora [nome], professora-adjunta da Escola Superior de Educação de Lisboa.
 
-Mestre Fátima Boliqueime, professora-adjunta da Escola Superior de Educação de Castelo Branco.
+Mestre [nome], professora-adjunta da Escola Superior de Educação de Castelo Branco.
 
 15 de Fevereiro de 2005. - A Presidente do Conselho Directivo, Maria de Lurdes Marquês Serrazina.

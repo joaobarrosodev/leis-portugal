@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,149 +93,149 @@ Portaria n.º 2009/2001 (2.ª série). - Por portaria de 24 de Outubro de 2001 d
 
 Infantaria:
 
-TEN INF 24846991, João Vasco da Gama de Barros.
+TEN INF [número], [nome].
 
-TEN INF 11857088, Roberto Martins Mariano.
+TEN INF [número], [nome].
 
-TEN INF 05002887, José António Ribeiro Leitão.
+TEN INF [número], [nome].
 
-TEN INF 22592291, Alexandre Manuel Ribeiro Duarte Varino.
+TEN INF [número], [nome].
 
-TEN INF 12472493, Fernando Jorge Fonseca Rijo.
+TEN INF [número], [nome].
 
-TEN INF 38871691, Agostinho Amaral Valente.
+TEN INF [número], [nome].
 
-TEN INF 12404993, Renato Emanuel Carvalho Pessoa dos Santos.
+TEN INF [número], [nome].
 
-TEN INF 38066491, Sérgio Nuno Silvério Castanho.
+TEN INF [número], [nome].
 
-TEN INF 08625188, António Feliciano Mota dos Santos.
+TEN INF [número], [nome].
 
-TEN INF 10672492, Duarte Nuno Carvalho Paiva Cordeiro Dias.
+TEN INF [número], [nome].
 
-TEN INF 11257192, João Filipe Martinho Exposto.
+TEN INF [número], [nome].
 
-TEN INF 29746291, António José Gomes Franco.
+TEN INF [número], [nome].
 
-TEN INF 00329293, Artur Jorge dos Santos Marcos.
+TEN INF [número], [nome].
 
-TEN INF 36740391, Paulo César Pinheiro Roxo.
+TEN INF [número], [nome].
 
-TEN INF 38196291, José Carlos Filipe Lourenço.
+TEN INF [número], [nome].
 
-TEN INF 08778292, João Paulo Alves.
+TEN INF [número], [nome].
 
-TEN INF 04762793, Luís Miguel da Paz Lopes.
+TEN INF [número], [nome].
 
 Artilharia:
 
-TEN ART 19072892, Paulo Jorge Fernandes Gonçalves Balsinhas.
+TEN ART [número], [nome].
 
-TEN ART 39626692, Luís Eduardo da Silva Ferreira Laranjo.
+TEN ART [número], [nome].
 
-TEN ART 14396086, José António Cabral Carreira Coelho.
+TEN ART [número], [nome].
 
-TEN ART 14393193, Nuno Alexandre Rosa Morais dos Santos.
+TEN ART [número], [nome].
 
-TEN ART 16352992, Norberto Francisco Calmeiro Vaz.
+TEN ART [número], [nome].
 
-TEN ART 17485793, Nuno Miguel Pinto Jordão.
+TEN ART [número], [nome].
 
-TEN ART 11547593, Nuno Luís Pereira Monteiro.
+TEN ART [número], [nome].
 
-TEN ART 04009092, João Miguel Louro Dias Ferreira Belo.
+TEN ART [número], [nome].
 
-TEN ART 08454388, António Eduardo Paulo Pires.
+TEN ART [número], [nome].
 
 Cavalaria:
 
-TEN CAV 28642591, Alexandre Jorge dos Santos Moura.
+TEN CAV [número], [nome].
 
-TEN CAV 16008093, Hélio Ferreira Patrício.
+TEN CAV [número], [nome].
 
-TEN CAV 28642591, Alexandre Jorge dos Santos Moura.
+TEN CAV [número], [nome].
 
-TEN CAV 06355793, Rui Jorge Palhoto de Lucena.
+TEN CAV [número], [nome].
 
-TEN CAV 03925293, Hélder José Banha Coelho.
+TEN CAV [número], [nome].
 
 Engenharia:
 
-TEN ENG 32277291, Jorge Lopes Pereira.
+TEN ENG [número], [nome].
 
-TEN ENG 37969791, Tiago Mannuel Baptista Lopes.
+TEN ENG [número], [nome].
 
-TEN ENG 08479589, Miguel Pires Rodrigues.
+TEN ENG [número], [nome].
 
 Transmissões:
 
-TEN TM 00314987, António Jorge de Sousa Narra.
+TEN TM [número], [nome].
 
-TEN TM 02140689, Alberto Lopes Correia.
+TEN TM [número], [nome].
 
-TEN TM 15182893, João Francisco Branco Barreira.
+TEN TM [número], [nome].
 
-TEN TM 08204589, João Manuel Fernandes Correia.
+TEN TM [número], [nome].
 
-TEN TM 18366287, Carlos Manuel Sobral Pinto Nascimento.
+TEN TM [número], [nome].
 
 Medicina:
 
-TEN MED 27848991, Ricardo Jorge Teixeira da Rocha Neto.
+TEN MED [número], [nome].
 
-TEN MED 01926691, António Francisco Martingo Serdoura.
+TEN MED [número], [nome].
 
-TEN MED 05389793, Nuno André Fonseca de Sampaio Gomes.
+TEN MED [número], [nome].
 
-TEN MED 09137090, José Rui Pinheiro de Freitas.
+TEN MED [número], [nome].
 
 Farmácia:
 
-TEN FARM 17350791, João Frederico Albuquerque do Carmo.
+TEN FARM [número], [nome].
 
-TEN FARM 12242093, Maria José Filipe Duarte.
+TEN FARM [número], [nome].
 
-TEN FARM 06611092, Fernanda Paula Amoroso Pires.
+TEN FARM [número], [nome].
 
 Medicina veterinária:
 
-TEN VET 06779492, António Eduardo Bruno Lopes João.
+TEN VET [número], [nome].
 
-TEN VET 05675093, Isabel Maria Monteiro Marques Holbeche Fino da Costa Gabriel.
+TEN VET [número], [nome].
 
 Medicina dentária:
 
-TEN DENT 37612691, Dárcio Luís Fernandes Pinto da Fonseca.
+TEN DENT [número], [nome].
 
-TEN DENT 09713292, Nuno Miguel Oliveira de Sousa Silva.
+TEN DENT [número], [nome].
 
-TEN DENT 19602590, João Gabriel Pacheco Barros.
+TEN DENT [número], [nome].
 
 Administração militar:
 
-TEN ADMIL 31905691, Luís Miguel Pinheiro Dias Fernandes.
+TEN ADMIL [número], [nome].
 
-TEN ADMIL 31787691, Paulo Jorge Alves Gomes.
+TEN ADMIL [número], [nome].
 
-TEN ADMIL 22899391, Carlos Alberto Pires Ferreira.
+TEN ADMIL [número], [nome].
 
-TEN ADMIL 01105992, Fernando Manuel Batista da Costa.
+TEN ADMIL [número], [nome].
 
-TEN ADMIL 02852190, João Henrique Coelho dos Santos.
+TEN ADMIL [número], [nome].
 
 Material:
 
-TEN MAT 01961591, Paulo Jorge do Nascimento Fernandes.
+TEN MAT [número], [nome].
 
-TEN MAT 12399693, Joel António Dias da Luz Santos.
+TEN MAT [número], [nome].
 
-TEN MAT 34657191, Nuno Miguel Viegas Saúde.
+TEN MAT [número], [nome].
 
-TEN MAT 03582492, João Luís Barradas de Oliveira Ramos.
+TEN MAT [número], [nome].
 
-TEN MAT 18516492, António Paulo Bettencourt Pinheiro.
+TEN MAT [número], [nome].
 
-TEN MAT 08775688, José Costa Leandro.
+TEN MAT [número], [nome].
 
 Estes oficiais contam a antiguidade do novo posto desde 1 de Outubro de 2001, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

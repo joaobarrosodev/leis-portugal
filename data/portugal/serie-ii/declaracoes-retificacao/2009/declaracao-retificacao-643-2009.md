@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração de rectificação n.º 643/2009
 
-Por ter sido publicado com inexactidão o [Aviso n.º 20196/2008](https://diariodarepublica.pt/dr/detalhe/aviso/20196-2008-866438) Diário da República, 2.ª série, n.º 136 de 16 de Julho de 2008), relativo à concessão da nacionalidade portuguesa, por naturalização, rectifica-se que, onde se lê: "nascida a 12/03/1986", deve ler-se: "nascida a 12/04/1986".
+Por ter sido publicado com inexactidão o [Aviso n.º 20196/2008](https://diariodarepublica.pt/dr/detalhe/aviso/20196-2008-866438) Diário da República, 2.ª série, n.º 136 de 16 de Julho de 2008), relativo à concessão da nacionalidade portuguesa, por naturalização, rectifica-se que, onde se lê: "nascida a [data]", deve ler-se: "nascida a [data]".
 
 23 de Fevereiro de 2009. - Pelo Director-Geral, a Chefe de Departamento de Nacionalidade, Marina Nogueira Portugal.

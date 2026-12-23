@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,55 +95,55 @@ validation:
 
 Portaria n.º 1420/2000 (2.ª série). - Manda o Chefe de Estado-Maior do Exército promover ao posto de alferes desde 6 de Agosto de 2000, nos termos dos artigos 373.º e 374.º, n.º 1, alínea a), ambos do [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), com as alterações verificadas por força do normativo do artigo 30.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, contando a antiguidade e os efeitos administrativos desde a mesma data, os aspirantes a oficial em seguida mencionados:
 
-ASP EF ed. física RC (33132392) Ana Margarida Narciso Mendes Pereira;
+ASP EF ed. física RC ([número]) [nome];
 
-ASP EF ed. física RC (00466496) Ana Rita Martins Folgado;
+ASP EF ed. física RC ([número]) [nome];
 
-ASP SM tecn. man. mat. AU RC (22428992) Carlos António Jesus Oliveira Bernardes;
+ASP SM tecn. man. mat. AU RC ([número]) [nome];
 
-ASP I atirador RC (18594698) César Rui Salgado Ribeiro;
+ASP I atirador RC ([número]) [nome];
 
-ASP AM intendência RC (22075493) Dália Cristina Barros Carriço;
+ASP AM intendência RC ([número]) [nome];
 
-ASP AM intendência RC (39051992) Eugénia Maria da Silva Martins;
+ASP AM intendência RC ([número]) [nome];
 
-ASP EF ed. física RC (17894196) Francisca Elisabete de Castro Antas;
+ASP EF ed. física RC ([número]) [nome];
 
-ASP C PE RC (25040993) Gilberto Mourato Canilhas Manteiga;
+ASP C PE RC ([número]) [nome];
 
-ASP AM intendência RC (38235292) Henrique Cardoso Ferreira;
+ASP AM intendência RC ([número]) [nome];
 
-ASP A camp. info. obs. LI RC (03046896) Isaac Rúben do Nascimento Costa;
+ASP A camp. info. obs. LI RC ([número]) [nome];
 
-ASP C PE RC (08826694) João Pedro Fernandes Miranda;
+ASP C PE RC ([número]) [nome];
 
-ASP A camp dir tiro RC (19254195) José Carlos da Silva Madeira Nunes;
+ASP A camp dir tiro RC ([número]) [nome];
 
-ASP C PE RC (09595697) Nélson Garcia Jacinto;
+ASP C PE RC ([número]) [nome];
 
-ASP I atirador RC (14736697) Osvaldo Serafim Moreira Dias;
+ASP I atirador RC ([número]) [nome];
 
-ASP I atirador RC (25258093) Paulo Jorge Nunes Nogueira;
+ASP I atirador RC ([número]) [nome];
 
-ASP A camp dir tiro (09084397) Pedro Miguel Ferreira e Silva;
+ASP A camp dir tiro ([número]) [nome];
 
-ASP C PE RC (16485895) Pedro Miguel Trindade Vieitas Antunes;
+ASP C PE RC ([número]) [nome];
 
-ASP C PE RC (02444096) Rui Manuel Pinto Gomes;
+ASP C PE RC ([número]) [nome];
 
-ASP AM intendência RC (16482297) Sandra Isabel Coelho dos Santos;
+ASP AM intendência RC ([número]) [nome];
 
-ASP SP programador RC (39171693) Sandrine Azevedo;
+ASP SP programador RC ([número]) [nome];
 
-ASP AM intendência RC (06030797) Sérgio Dias Pinto;
+ASP AM intendência RC ([número]) [nome];
 
-ASP I transm. infantar RC (09526894) Sónia Inês Lemos Carvalho;
+ASP I transm. infantar RC ([número]) [nome];
 
-ASP AM intendência RC (11082395) Sónia João Fonseca da Silva;
+ASP AM intendência RC ([número]) [nome];
 
-ASP AM intendência RC (04562194) Susana Maria Dantas de Melo Velho;
+ASP AM intendência RC ([número]) [nome];
 
-ASP C PE RC (04776198) Vítor Hugo Duarte Valagão.
+ASP C PE RC ([número]) [nome].
 
 Por subdelegação do major-general DAMP, após subdelegação do tenente-general AGE, por delegação do general CEME.
 

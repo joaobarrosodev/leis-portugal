@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Criação
 
 1 - Esta deliberação é aplicável ao curso de Mestrado Internacional em Processamento de Linguagem Natural e Indústrias da Língua, adiante designado por curso, que é ministrado por um consórcio de Universidades europeias com as quais a Universidade do Algarve estabelece acordos para o efeito.
 
-2 - O curso obedece ao formalismo de um curso Erasmus Mundus, nos termos do [Decreto-Lei n.º 67/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2005-573311), de 15 de Março, alterado pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de Junho.
+2 - O curso obedece ao formalismo de um curso [nome], nos termos do [Decreto-Lei n.º 67/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2005-573311), de 15 de Março, alterado pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de Junho.
 
 3.º
 
@@ -167,7 +169,7 @@ e) Detentores de um currículo escolar, científico ou profissional, que seja re
 
 Normas Regulamentares do Curso
 
-As matérias respeitantes à organização e funcionamento do curso reger-se-ão pelo disposto no Regulamento de Cursos de Actualização, Aperfeiçoamento, Especialização e Formação Especializada e de Programas de Formação Avançada da Universidade do Algarve, aprovado Por despacho reitoral de 8 de Junho de 2007, publicado na 2.ª série do Diário da República n.º 164, de 27 de Agosto. Em casos em que estas normas entrem em conflito com as regras de organização Erasmus Mundus, de acordo com a candidatura aprovada pela União Europeia, tem prevalência a última.
+As matérias respeitantes à organização e funcionamento do curso reger-se-ão pelo disposto no Regulamento de Cursos de Actualização, Aperfeiçoamento, Especialização e Formação Especializada e de Programas de Formação Avançada da Universidade do Algarve, aprovado Por despacho reitoral de 8 de Junho de 2007, publicado na 2.ª série do Diário da República n.º 164, de 27 de Agosto. Em casos em que estas normas entrem em conflito com as regras de organização [nome], de acordo com a candidatura aprovada pela União Europeia, tem prevalência a última.
 
 8.º
 

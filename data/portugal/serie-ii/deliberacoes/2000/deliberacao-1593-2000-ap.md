@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,27 +90,27 @@ Autorizado o regime de horário acrescido, pelo período de seis meses, com iní
 
 Centro de Saúde Fernão de Magalhães:
 
-Delzira Borges Santos Marques.
+[nome].
 
-Maria Anália Batista Fernandes Abrantes.
+[nome].
 
-Henrique Mendes Silva Tinoco.
+[nome].
 
-Joaquim Manuel Oliveira Duarte.
+[nome].
 
-Maria Ascensão de Oliveira Fernandes Matias.
+[nome].
 
-Maria Helena Mendes Lucas Januário.
+[nome].
 
-Maria Raquel Fonseca Campos Rodrigues.
+[nome].
 
-João Lucas Lopes Catulo.
+[nome].
 
-Leandro Ricardo Lopes de Sousa.
+[nome].
 
-Monika Luthe Moreira Gandarez.
+[nome].
 
-Rosa Maria Jesus Gonçalves Rocha.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

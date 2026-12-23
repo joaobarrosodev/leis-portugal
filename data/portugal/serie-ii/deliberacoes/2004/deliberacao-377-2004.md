@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ validation:
 
 # Deliberação n.º 377/2004
 
-Deliberação n.º 377/2004. - 1 - Nos termos do n.º 2 do artigo 35.º do Código do Procedimento Administrativo, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do n.º 2 do artigo 23.º dos Estatutos da Escola Superior de Comunicação Social, o conselho directivo da Escola Superior de Comunicação Social delega no presidente do conselho, professor-adjunto António José da Cruz Belo, a competência para autorizar despesas com locação e aquisição de bens e serviços até ao montante de Euro 199 519, bem como a escolha prévia do tipo de procedimento, de acordo com os critérios fixados no [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho.
+Deliberação n.º 377/2004. - 1 - Nos termos do n.º 2 do artigo 35.º do Código do Procedimento Administrativo, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do n.º 2 do artigo 23.º dos Estatutos da Escola Superior de Comunicação Social, o conselho directivo da Escola Superior de Comunicação Social delega no presidente do conselho, professor-adjunto [nome], a competência para autorizar despesas com locação e aquisição de bens e serviços até ao montante de Euro 199 519, bem como a escolha prévia do tipo de procedimento, de acordo com os critérios fixados no [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho.
 
-2 - O presidente será substituído, nas suas faltas e impedimentos temporários, pela vice-presidente Maria Emília Fialho de Sousa.
+2 - O presidente será substituído, nas suas faltas e impedimentos temporários, pela vice-presidente [nome].
 
 3 - O presidente pode subdelegar a competência referida na alínea a) do n.º 1 até ao limite de Euro 99 760 nos vice-presidentes do conselho directivo.
 

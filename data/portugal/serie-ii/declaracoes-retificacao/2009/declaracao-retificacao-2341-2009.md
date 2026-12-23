@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1896579:por
 title: Declaração de Rectificação n.º 2341/2009
 short_title: null
-summary: Declaração de Rectificação da publicação no Diário da República da celebração de contrato com o licenciado Mário
-  José Martinez Almeida Santos
+summary: Declaração de Rectificação da publicação no Diário da República da celebração de contrato com o licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2341/2009
 
-Por ter saído com inexactidão o Aviso (extracto) N.º 13115/2009, publicado no Diário da República, 2.ª série, n.º 142, de 24 de Julho de 2009, referente ao contrato do licenciado Mário José Martinez de Almeida Santos, onde se lê: "com efeitos a partir de 07.07.2008", deverá ler-se: "com efeitos a partir de 20.04.2009".
+Por ter saído com inexactidão o Aviso (extracto) N.º 13115/2009, publicado no Diário da República, 2.ª série, n.º 142, de 24 de Julho de 2009, referente ao contrato do licenciado [nome], onde se lê: "com efeitos a partir de 07.07.2008", deverá ler-se: "com efeitos a partir de 20.04.2009".
 
 20 de Agosto de 2009. - O Secretário, Luís Filipe Gonçalves Gaspar.
 

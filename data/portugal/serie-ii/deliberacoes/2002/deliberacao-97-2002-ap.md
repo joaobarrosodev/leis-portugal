@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 97/2002 - AP. - Por deliberação do conselho de administração do Centro Hospitalar da Póvoa de Varzim/Vila do Conde, de 27 de Novembro de 2001:
 
-Maria Cristina Fernandes Ferreira da Silva - autorizada a praticar o regime de horário acrescido, quarenta e duas horas semanais, por um período de seis meses, com início em 1 de Dezembro de 2001.
+[nome] - autorizada a praticar o regime de horário acrescido, quarenta e duas horas semanais, por um período de seis meses, com início em 1 de Dezembro de 2001.
 
 13 de Novembro de 2001. - O Director, Jorge Manuel Simões Guerra e Paz.

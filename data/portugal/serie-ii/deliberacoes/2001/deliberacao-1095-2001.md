@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,21 +110,21 @@ Assim, nos termos do n.º 2 do artigo 8.º da [Portaria n.º 72/96](https://diar
 
 3 - A composição do GT-MNSRM é a seguinte:
 
-Professor José Morais (presidente da CAM);
+Professor [nome] (presidente da CAM);
 
-Dr. Caneira da Silva (vice-presidente da CAM);
+Dr. [nome] (vice-presidente da CAM);
 
-Dr. Souto Teixeira;
+Dr. [nome];
 
-Professor Batel Marques;
+Professor [nome];
 
-Professor Fontes Ribeiro;
+Professor [nome];
 
-Professora Cristina Sampaio;
+Professora [nome];
 
-Professor Hélder Mota Filipe;
+Professor [nome];
 
-Professor Américo Figueiredo.
+Professor [nome].
 
 4 - A elaboração de cada parecer será paga pelo montante de 10 000$00.
 

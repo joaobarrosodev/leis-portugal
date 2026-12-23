@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,11 +112,11 @@ Regulamento
 
 1 - A Universidade Nova de Lisboa, através da Faculdade de Ciências Sociais e Humanas, concede o grau de mestre em "Humanidades na Europa: Convergências e Aberturas", nos termos do presente regulamento, em associação com a Universidade de Saint Andrews (Reino Unido), a Universidade de Sheffield (Reino Unido), a Universidade de Perpignan (França) e a Universidade de Bergamo (Itália), ao abrigo da alínea b) do artigo 42.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de Março, alterado pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de Junho.
 
-2 - O curso de mestrado "As Humanidades na Europa: Convergências e Aberturas", adiante designado por curso, é promovido pela Comissão Europeia ao abrigo do programa europeu Erasmus Mundus criado através da Decisão N.º 2317/2003/CE do Parlamento Europeu e do Conselho de 5 de Dezembro de 2003, e prevê a atribuição de bolsas de estudo Erasmus Mundus no valor unitário anual de 21.000,00.
+2 - O curso de mestrado "As Humanidades na Europa: Convergências e Aberturas", adiante designado por curso, é promovido pela Comissão Europeia ao abrigo do programa europeu [nome] criado através da Decisão N.º 2317/2003/CE do Parlamento Europeu e do Conselho de 5 de Dezembro de 2003, e prevê a atribuição de bolsas de estudo [nome] no valor unitário anual de 21.000,00.
 
 3 - O curso tem a designação oficial de "As Hmanidades na Europa: Convergências e Aberturas".
 
-4 - O curso está integrado no programa europeu Erasmus Mundus.
+4 - O curso está integrado no programa europeu [nome].
 
 5 - A Universidade de Perpignan é a instituição coordenadora do curso.
 
@@ -158,11 +160,11 @@ c) Os estudantes que comprovem ter obtido o diploma de licenciatura ou equivalen
 
 d) Podem candidatar-se ao curso os estudantes que, não tendo concluído a licenciatura ou formação legalmente equivalente à data da candidatura, estejam em condições de o fazer até ao final do respectivo ano lectivo, devendo, para o efeito, apresentar comprovativo de conclusão da sua formação até 15 Julho desse ano.
 
-e) Podem candidatar-se ao curso com o estatuto de bolseiros Erasmus Mundus os estudantes que não tiverem a nacionalidade de qualquer dos países que actualmente integram a União Europeia ou que são candidatos à integração à data da candidatura e que não tenham permanecido na Europa durante 12 meses, cumulativamente, nos cinco anos anteriores à data da candidatura, desde que preencham as habilitações de acesso referidas nas alíneas a) e b) do ponto 1 do presente Artigo.
+e) Podem candidatar-se ao curso com o estatuto de bolseiros [nome] os estudantes que não tiverem a nacionalidade de qualquer dos países que actualmente integram a União Europeia ou que são candidatos à integração à data da candidatura e que não tenham permanecido na Europa durante 12 meses, cumulativamente, nos cinco anos anteriores à data da candidatura, desde que preencham as habilitações de acesso referidas nas alíneas a) e b) do ponto 1 do presente Artigo.
 
-f) Podem candidatar-se ao curso sem o estatuto de bolseiros Erasmus Mundus os estudantes de qualquer país, incluindo países europeus, desde que preencham as habilitações de acesso referidas nas alíneas a) e b) do ponto do presente Artigo.
+f) Podem candidatar-se ao curso sem o estatuto de bolseiros [nome] os estudantes de qualquer país, incluindo países europeus, desde que preencham as habilitações de acesso referidas nas alíneas a) e b) do ponto do presente Artigo.
 
-g) As bolsas a que se alude no ponto 2 do Artigo 1.º são atribuídas de acordo com a legislação europeia em vigor para o programa Erasmus Mundus.
+g) As bolsas a que se alude no ponto 2 do Artigo 1.º são atribuídas de acordo com a legislação europeia em vigor para o programa [nome].
 
 2 - Critérios de selecção
 
@@ -180,15 +182,15 @@ c) Os candidatos à matrícula serão seleccionados tendo em conta os seguintes 
 
 3 - Vagas e prazos de candidatura
 
-a) As vagas são definidas anualmente pelo consórcio de acordo com o disposto pela Comissão Europeia para os cursos ao abrigo do programa Erasmus Mundus.
+a) As vagas são definidas anualmente pelo consórcio de acordo com o disposto pela Comissão Europeia para os cursos ao abrigo do programa [nome].
 
 b) Os prazos de candidatura são definidos anualmente pelo consórcio.
 
 c) Anualmente realizam-se duas sessões de candidaturas:
 
-1.ª sessão: dirigida a estudantes bolseiros Erasmus Mundus oriundos de países terceiros;
+1.ª sessão: dirigida a estudantes bolseiros [nome] oriundos de países terceiros;
 
-2.ª sessão: dirigida a estudantes não bolseiros Erasmus Mundus oriundos de países terceiros e de países europeus.
+2.ª sessão: dirigida a estudantes não bolseiros [nome] oriundos de países terceiros e de países europeus.
 
 ###### Artigo 6.º — Condições e início de funcionamento
 
@@ -202,7 +204,7 @@ c) Anualmente realizam-se duas sessões de candidaturas:
 
 2 - Os estudantes que fizeram formação ao nível do Ensino Superior equivalente a licenciatura com a duração de quatro anos poderão beneficiar de uma creditação de formação de 30 ECTS, a qual será da responsabilidade do consórcio no processo de selecção dos candidatos, de acordo com o disposto na alínea c) do ponto 1. do artigo 5.º do presente regulamento. Nos casos em que tal se verifique, o estudante deverá obter um total de 90 créditos ECTS, dos quais 60 serão obtidos em unidades curriculares e 30 na dissertação.
 
-2.1 - De acordo com o programa de mobilidade Erasmus Mundus, o aluno deverá obter 120 ECTS em 3 das universidades do consórcio, segundo o esquema seguinte:
+2.1 - De acordo com o programa de mobilidade [nome], o aluno deverá obter 120 ECTS em 3 das universidades do consórcio, segundo o esquema seguinte:
 
 Semestre 1 (Univ. A) - 20 ECTS (Unidades curriculares)
 
@@ -274,7 +276,7 @@ Semestre 2 e 4
 
 ###### Artigo 10.º — Regime de prescrição do direito à inscrição
 
-1 - Os estudantes têm de concluir o curso no prazo da sua duração normal, findo o qual não terão direito a nova inscrição, segundo o regime estabelecido por acordo do consórcio tendo em atenção as normas de financiamento do programa Erasmus Mundus pela Comissão Europeia.
+1 - Os estudantes têm de concluir o curso no prazo da sua duração normal, findo o qual não terão direito a nova inscrição, segundo o regime estabelecido por acordo do consórcio tendo em atenção as normas de financiamento do programa [nome] pela Comissão Europeia.
 
 ###### Artigo 11.º — Processo de nomeação dos orientadores, condições em que é admitida a co-orientação e regras a observar na orientação
 
@@ -342,9 +344,9 @@ Dos diplomas e cartas de curso constarão os seguintes elementos:
 
 1 - Os numeri clausi são determinados pela Comissão Europeia.
 
-2 - Anualmente, são abertas 26 vagas para alunos bolseiros no âmbito do programa Erasmus Mundus oriundos de países terceiros.
+2 - Anualmente, são abertas 26 vagas para alunos bolseiros no âmbito do programa [nome] oriundos de países terceiros.
 
-3 - Anualmente, são abertas 26 vagas para estudantes não bolseiros no âmbito do programa Erasmus Mundus de países terceiros e de países europeus.
+3 - Anualmente, são abertas 26 vagas para estudantes não bolseiros no âmbito do programa [nome] de países terceiros e de países europeus.
 
 ###### Artigo 21.º — Calendário escolar
 
@@ -364,6 +366,6 @@ O curso é financiado através de verbas atribuídas pelo OE e de receitas próp
 
 ###### Artigo 24.º — Casos omissos
 
-Os casos omissos no presente Regulamento serão regidos pelo previsto na lei para os cursos de mestrado e para os cursos de mestrado ao abrigo do programa europeu Erasmus Mundus ou pelo que for decidido pelo conselho científico da Faculdade de Ciências Sociais e Humanas, ouvida a comissão que assegura a coordenação científica do curso na Faculdade de Ciências Sociais e Humanas.
+Os casos omissos no presente Regulamento serão regidos pelo previsto na lei para os cursos de mestrado e para os cursos de mestrado ao abrigo do programa europeu [nome] ou pelo que for decidido pelo conselho científico da Faculdade de Ciências Sociais e Humanas, ouvida a comissão que assegura a coordenação científica do curso na Faculdade de Ciências Sociais e Humanas.
 
 202977637

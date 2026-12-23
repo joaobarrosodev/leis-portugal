@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Portaria n.º 973/2005 (2.ª série)
 
-Portaria n.º 973/2005 (2.ª série). - Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior da Força Aérea, nos termos da alínea a) do n.º 3 do artigo 1.º, do artigo 2.º e do artigo 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, conjugado com o n.º 3 do artigo 27.º do [Decreto-Lei n.º 48/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1993-657443), de 26 de Fevereiro, nomear o CAP/PILAV 090006-A, Jorge Flávio da Silva Gonçalves, para o cargo AGK O2F 0110 PILOT na NAEW&CF E3A Component, em Geilenkirchen, Alemanha, em substituição da CAP/PILAV 096680-A, Diná Joana Ferreira Gonçalves de Azevedo, que fica exonerada do referido cargo. A presente portaria produz efeitos a partir de 1 de Setembro de 2005.
+Portaria n.º 973/2005 (2.ª série). - Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior da Força Aérea, nos termos da alínea a) do n.º 3 do artigo 1.º, do artigo 2.º e do artigo 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, conjugado com o n.º 3 do artigo 27.º do [Decreto-Lei n.º 48/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1993-657443), de 26 de Fevereiro, nomear o CAP/PILAV [número], [nome], para o cargo AGK O2F 0110 PILOT na NAEW&CF E3A Component, em Geilenkirchen, Alemanha, em substituição da CAP/PILAV [número], [nome], que fica exonerada do referido cargo. A presente portaria produz efeitos a partir de 1 de Setembro de 2005.
 
 12 de Setembro de 2005. - O Ministro de Estado e dos Negócios Estrangeiros, Diogo Pinto de Freitas do Amaral. - O Ministro da Defesa Nacional, Luís Filipe Marques Amado.

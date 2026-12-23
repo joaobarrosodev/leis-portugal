@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -70,8 +72,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:440089:por
-  label: Substituida a Dr.ª Laura Teimão Lopes Costa, nomeada pela presente declaração, pela DECL.11/2008.25.11.2008.AR, DR.IS
-    [229] de 25.11.2008
+  label: Substituida a Dr.ª [nome], nomeada pela presente declaração, pela DECL.11/2008.25.11.2008.AR, DR.IS [229] de 25.11.2008
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao/11-2008-440089
   date: '2008-11-25'
 - type: cites
@@ -100,10 +101,10 @@ validation:
 
 Declaração n.º 128/2005 (2.ª série). - Para os devidos efeitos se declara que, nos termos da alínea c) do artigo 2.º da [Lei n.º 71/78](https://diariodarepublica.pt/dr/detalhe/lei/71-1978-325307), de 27 de Dezembro, alterada pela [Lei n.º 4/2000](https://diariodarepublica.pt/dr/detalhe/lei/4-2000-495748), de 12 de Abril, foram designados para fazer parte da Comissão Nacional de Eleições os seguintes cidadãos:
 
-Jorge Manuel Ferreira Miguéis, em representação do Ministério da Administração Interna;
+[nome], em representação do Ministério da Administração Interna;
 
-Laura Teimão Lopes Costa, em representação do Ministério dos Negócios Estrangeiros;
+[nome], em representação do Ministério dos Negócios Estrangeiros;
 
-Ana Cristina Martinho Ferreira da Costa, em representação da área da comunicação social.
+[nome], em representação da área da comunicação social.
 
 12 de Maio de 2005. - A Secretária-Geral, Isabel Corte-Real.

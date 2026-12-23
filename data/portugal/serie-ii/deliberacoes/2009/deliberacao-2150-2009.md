@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2429405:por
 title: Deliberação n.º 2150/2009
 short_title: null
-summary: Nomeação de adjunta do director do Agrupamento de Escolas de Gouveia
+summary: Nomeação de adjunta do director do Agrupamento de Escolas [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2150/2009
 
-Nos termos e para os efeitos do n.º 5 do artigo 21.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, no âmbito das competências que me são conferidas, designo para o cargo de adjunta do director do Agrupamento de Escolas de Gouveia, a professora titular Amélia Maria Marques Duarte de Sousa, a partir do dia 2 de Julho de 2009.
+Nos termos e para os efeitos do n.º 5 do artigo 21.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, no âmbito das competências que me são conferidas, designo para o cargo de adjunta do director do Agrupamento de Escolas [nome], a professora titular [nome], a partir do dia 2 de Julho de 2009.
 
 2 de Julho de 2009. - O Director, Joaquim Lourenço de Sousa.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,7 +150,7 @@ Projecto de Regulamento do Museu Municipal de Faro
 
 Nota justificativa
 
-Por deliberação de Câmara, de 22 de Fevereiro de 1894, foi criado o Museu Archeológico e Lapidar Infante D. Henrique, Museu Municipal, inaugurado em 4 de Março de 1894, com um acervo inicial exclusivamente arqueológico. A Implantação da República e a necessidade de reorganização administrativa levaram a que, em 1914, o Museu fosse transferido para a Igreja do antigo Convento dos Capuchos, aí permanecendo até 1973. É durante este período que as suas colecções se diversificam, passando de um museu exclusivamente arqueológico para um museu de cidade, com múltiplas incorporações e doações.
+Por deliberação de Câmara, de 22 de Fevereiro de 1894, foi criado o Museu [nome] Infante D. Henrique, Museu Municipal, inaugurado em 4 de Março de 1894, com um acervo inicial exclusivamente arqueológico. A Implantação da República e a necessidade de reorganização administrativa levaram a que, em 1914, o Museu fosse transferido para a Igreja do antigo Convento dos Capuchos, aí permanecendo até 1973. É durante este período que as suas colecções se diversificam, passando de um museu exclusivamente arqueológico para um museu de cidade, com múltiplas incorporações e doações.
 
 Em 1960, o Município de Faro, adquire o antigo Convento de Nossa Senhora da Assunção, classificado desde 1948 como Monumento Nacional, para aí instalar o Museu Municipal. A transferência do espólio começa em 1971 e a abertura definitiva do Museu acontece no ano de 1981.
 
@@ -170,7 +172,7 @@ Ao abrigo do disposto no artigo 241.º da Constituição da República Portugues
 
 ###### Artigo 2.º — Âmbito
 
-O presente Regulamento define as regras relativas à estrutura, gestão e funcionamento, bem como à relação com o público que visita o Museu Municipal de Faro, antigo Museu Archeológico e Lapidar Infante D. Henrique, doravante designado apenas por Museu, localizado no Largo Afonso III, n.º 14, em Faro.
+O presente Regulamento define as regras relativas à estrutura, gestão e funcionamento, bem como à relação com o público que visita o Museu Municipal de Faro, antigo Museu [nome] Infante D. Henrique, doravante designado apenas por Museu, localizado no Largo Afonso III, n.º 14, em Faro.
 
 ###### Artigo 3.º — Definição
 

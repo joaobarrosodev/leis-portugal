@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 748/2003 (2.ª série)
 
-Edital n.º 748/2003 (2.ª série). - 1 - Faz-se público que, por despacho de 5 de Junho de da presidente do conselho directivo da Escola Superior de Enfermagem de D. Ana Guedes, sob proposta do conselho científico e em conformidade com o [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, está aberto concurso de provas públicas, pelo prazo de 30 dias a contar da data de publicação do presente edital no Diário da República, para preenchimento de um lugar na categoria de professor-coordenador da carreira de pessoal docente do ensino superior politécnico.
+Edital n.º 748/2003 (2.ª série). - 1 - Faz-se público que, por despacho de 5 de Junho de da presidente do conselho directivo da Escola Superior de Enfermagem de [nome], sob proposta do conselho científico e em conformidade com o [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, está aberto concurso de provas públicas, pelo prazo de 30 dias a contar da data de publicação do presente edital no Diário da República, para preenchimento de um lugar na categoria de professor-coordenador da carreira de pessoal docente do ensino superior politécnico.
 
 2 - O concurso é aberto na área científica de Ciências Pedagógicas de Enfermagem e áreas científicas afins, nomeadamente Ciências de Enfermagem, Ciências da Educação e Saúde Ocupacional.
 
@@ -118,7 +120,7 @@ e) Dirigir, desenvolver e realizar actividades de investigação científica e d
 
 7 - Os critérios de selecção e ordenação dos candidatos incidirão sobre a capacidade cientifica, técnica e pedagógica para o desempenho das funções de professor-coordenador.
 
-8 - Formalização das candidaturas - as candidaturas deverão ser formalizadas mediante requerimento, segundo as regras estabelecidas no [Decreto-Lei n.º 2/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1988-283365), de 14 de Janeiro, solicitando a admissão ao concurso, identificando o número do aviso e referindo o número e a data do Diário da República, dirigido à presidente do conselho directivo da Escola Superior de Enfermagem de D. Ana Guedes, Rua do Prof. Álvaro Rodrigues, 4100-040 Porto, entregue pessoalmente na Secção de Pessoal ou remetido pelo correio em carta registada, com aviso de recepção, expedido de forma a dar entrada na Escola até ao último dia do prazo de abertura do concurso, dele constando os seguintes elementos:
+8 - Formalização das candidaturas - as candidaturas deverão ser formalizadas mediante requerimento, segundo as regras estabelecidas no [Decreto-Lei n.º 2/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1988-283365), de 14 de Janeiro, solicitando a admissão ao concurso, identificando o número do aviso e referindo o número e a data do Diário da República, dirigido à presidente do conselho directivo da Escola Superior de Enfermagem de [nome], Rua do Prof. Álvaro Rodrigues, 4100-040 Porto, entregue pessoalmente na Secção de Pessoal ou remetido pelo correio em carta registada, com aviso de recepção, expedido de forma a dar entrada na Escola até ao último dia do prazo de abertura do concurso, dele constando os seguintes elementos:
 
 a) Nome completo;
 
@@ -174,22 +176,22 @@ j) Cinco exemplares do curriculum vitae detalhado e quaisquer documentos que fac
 
 15 - O júri terá a seguinte composição:
 
-Presidente - Maria Teresa Braga Maio, presidente do conselho directivo da Escola Superior de Enfermagem de D. Ana Guedes.
+Presidente - [nome], presidente do conselho directivo da Escola Superior de Enfermagem de [nome].
 
 Vogais efectivos:
 
-Nuno Lídio Pinto Rodrigues Grande, professor catedrático do Instituto de Ciências Biomédicas Dr. Abel Salazar.
+[nome], professor catedrático do Instituto de Ciências Biomédicas Dr. Abel Salazar.
 
-Abel Avelino Paiva e Silva, professor-coordenador da Escola Superior de Enfermagem de São João.
+[nome], professor-coordenador da Escola Superior de Enfermagem de São João.
 
-Helena Costa G. Araújo, professora associada da Faculdade de Psicologia de Ciências da Educação do Porto.
+[nome], professora associada da Faculdade de Psicologia de Ciências da Educação do Porto.
 
 Vogais suplentes:
 
-João Manuel da Costa Amado, professor associado do Instituto de Ciências Biomédicas Dr. Abel Salazar.
+[nome], professor associado do Instituto de Ciências Biomédicas Dr. Abel Salazar.
 
-Paulino Artur Ferreira de Sousa, professor-coordenador da Escola Superior de Enfermagem de São João.
+[nome], professor-coordenador da Escola Superior de Enfermagem de São João.
 
-Maria Arminda Mendes Costa, professora-coordenadora da Escola Superior de Enfermagem Cidade do Porto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem Cidade do Porto.
 
 6 de Junho de 2003. - A Presidente do Conselho Directivo, Maria Teresa Braga Maia.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração n.º 20/2000 (2.ª série) - AP
 
-Declaração n.º 20/2000 (2.ª série) - AP. - Torna-se público que a Assembleia Municipal de Vila Nova de Poiares, por deliberação de 13 de Junho de 2000, a pedido da Câmara Municipal de Vila Nova de Poiares, declarou a utilidade pública e atribuiu carácter urgente à expropriação de um prédio inscrito na matriz predial rústica sob o n.º 457 a favor de Mário dos Santos, com a área total de 7290 m2, e descrito na Conservatória do Registo Predial com o n.º 868/210990.
+Declaração n.º 20/2000 (2.ª série) - AP. - Torna-se público que a Assembleia Municipal de Vila Nova de Poiares, por deliberação de 13 de Junho de 2000, a pedido da Câmara Municipal de Vila Nova de Poiares, declarou a utilidade pública e atribuiu carácter urgente à expropriação de um prédio inscrito na matriz predial rústica sob o n.º [número] a favor de [nome], com a área total de 7290 m2, e descrito na Conservatória do Registo Predial com o n.º [número].
 
 A deliberação, e consequentemente a declaração de utilidade pública, teve lugar ao abrigo dos preceitos aplicáveis do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, designadamente dos artigos 1.º, 3.º, n.º 1, 14.º, n.º2, 12.º, n.º 1, e 15.º, e no uso da competência conferida no artigo 53.º, n.º 1, alínea p), da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, e artigo 14.º, n.º 2, do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, e tem os fundamentos de facto e de direito constantes do processo de expropriação.
 

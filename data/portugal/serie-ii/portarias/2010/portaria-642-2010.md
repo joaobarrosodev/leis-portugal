@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1659938:por
 title: Portaria n.º 642/2010
 short_title: null
-summary: Abate do NRP Delfim
+summary: Abate do [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 642/2010
 
-O NRP Delfim é o terceiro submarino da classe Albacora, foi construído nos estaleiros Dubigeon - Normandie em França, tendo sido aumentado ao efectivo dos navios da Armada em 1 de Outubro de 1969.
+O NRP [nome] é o terceiro submarino da classe Albacora, foi construído nos estaleiros Dubigeon - Normandie em França, tendo sido aumentado ao efectivo dos navios da Armada em 1 de Outubro de 1969.
 
 Tendo em vista o seu abate, em 1 de Setembro de 2006 o navio passou ao estado de desarmamento.
 
@@ -98,7 +100,7 @@ Estão agora criadas as condições para se concretizar o seu abate e posterior 
 
 Assim:
 
-Ao abrigo do disposto no artigo 21.º do [Decreto Regulamentar n.º 40/94](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/40-1994-654524), de 1 de Setembro, manda o Governo, pelo Ministro da Defesa Nacional, abater ao efectivo dos navios de guerra o NRP Delfim a partir de 30 de Agosto de 2010.
+Ao abrigo do disposto no artigo 21.º do [Decreto Regulamentar n.º 40/94](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/40-1994-654524), de 1 de Setembro, manda o Governo, pelo Ministro da Defesa Nacional, abater ao efectivo dos navios de guerra o NRP [nome] a partir de 30 de Agosto de 2010.
 
 18 de Agosto de 2010. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

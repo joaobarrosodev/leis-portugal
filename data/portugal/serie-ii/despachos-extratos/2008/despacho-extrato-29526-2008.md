@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3161207:por
 title: Despacho (extracto) n.º 29526/2008
 short_title: null
-summary: Reclassificação profissional de Ana Maria Marques da Costa Leopoldo Dantas de Miranda na categoria de técnico superior
-  de 1.ª classe
+summary: Reclassificação profissional de [nome] na categoria de técnico superior de 1.ª classe
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Despacho (extracto) n.º 29526/2008
 
-Por meu despacho de 6 de Outubro de 2008, foi autorizada a reclassificação de Ana Maria Marques da Costa Leopoldo Dantas de Miranda, Chefe de Repartição do quadro de pessoal do ex - Gabinete de Estudos e Planeamento de Instalações, na categoria de técnico superior de 1.ª classe, da carreira técnica superior de regime geral, escalão 3, índice 500, com efeitos a 1 de Abril de 2007.
+Por meu despacho de 6 de Outubro de 2008, foi autorizada a reclassificação de [nome], Chefe de Repartição do quadro de pessoal do ex - Gabinete de Estudos e Planeamento de Instalações, na categoria de técnico superior de 1.ª classe, da carreira técnica superior de regime geral, escalão 3, índice 500, com efeitos a 1 de Abril de 2007.
 
 3 de Novembro de 2008. - O Director-Geral, José Revez.

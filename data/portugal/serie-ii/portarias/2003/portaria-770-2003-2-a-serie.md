@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Portaria n.º 770/2003 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 3, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que a licenciada Ana Paula Silva Marques, em exercício de funções dirigentes no cargo de presidente da Direcção Regional de Lisboa e Vale do Tejo do ex-Serviço de Prevenção e Tratamento da Toxicodependência, reúne os requisitos necessários para acesso à categoria de assessor superior da carreira técnica superior de saúde, ramo de psicologia clínica, e requereu, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do respectivo lugar:
+Considerando que a licenciada [nome], em exercício de funções dirigentes no cargo de presidente da Direcção Regional de Lisboa e Vale do Tejo do ex-Serviço de Prevenção e Tratamento da Toxicodependência, reúne os requisitos necessários para acesso à categoria de assessor superior da carreira técnica superior de saúde, ramo de psicologia clínica, e requereu, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do respectivo lugar:
 
 Manda o Governo, pelos Ministros de Estado e das Finanças e da Saúde, que seja criado no quadro de pessoal do ex-Serviço de Prevenção e Tratamento da Toxicodependência, Direcção Regional de Lisboa e Vale do Tejo, constante do anexo IV à [Portaria n.º 361/99](https://diariodarepublica.pt/dr/detalhe/portaria/361-1999-323952), de 19 de Maio, mantido em vigor pelo disposto no n.º 3 do artigo 4.º do [Decreto-Lei n.º 269-A/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-a-2002-401909), de 29 de Novembro, um lugar de assessor superior da carreira técnica superior de saúde, ramo de psicologia clínica, a extinguir quando vagar.
 

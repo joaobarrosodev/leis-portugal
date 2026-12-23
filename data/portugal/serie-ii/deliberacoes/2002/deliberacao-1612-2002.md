@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,66 +94,66 @@ Concurso interno geral de ingresso de enfermeiro do nível 1, a que refere o avi
 
 ... Valores
 
-1 - Manuel Ferreira Inocêncio ... 17,0
+1 - [nome] ... 17,0
 
-2 - Cristina Maria Marques Oliveira ... 15,7
+2 - [nome] ... 15,7
 
-3 - Isabel Mónica Gomes de Sá ... 15,6
+3 - [nome] ... 15,6
 
-4 - Carlos do Rosário Duarte ... 15,3
+4 - [nome] ... 15,3
 
-5 - Clara Patrícia Jorge Páscoa ... 15,0
+5 - [nome] ... 15,0
 
-6 - Cristina Isabel Batista Rodrigues dos Santos ... 14,6
+6 - [nome] ... 14,6
 
-7 - Olga Marisa Santos Marques ... 14,5
+7 - [nome] ... 14,5
 
-8 - Célia Catarina Querido Oliveira ... 14,2
+8 - [nome] ... 14,2
 
-9 - Ana Maria Rosado Correia ... 14,0
+9 - [nome] ... 14,0
 
-10 - Sandra Maria Santos Nunes ... 12,7
+10 - [nome] ... 12,7
 
-A candidata Sandra Maria Santos Nunes entregou declaração escrita em como não está interessada na vaga.
+A candidata [nome] entregou declaração escrita em como não está interessada na vaga.
 
 Concurso interno geral de ingresso de técnico de 2.ª classe de fisioterapia (aviso n.º 9101/2002, publicado no Diário da República, 2.ª série, n.º 190, de 19 de Agosto de 2002):
 
 ... Valores
 
-1 - Marta Isabel Ribeiro dos Santos ... 12,5
+1 - [nome] ... 12,5
 
-2 - Anabela Mendes Matos ... 12,0
+2 - [nome] ... 12,0
 
-3 - Ana Paula Cardoso dos Santos ... 10,3
+3 - [nome] ... 10,3
 
-4 - Maritza Flor Domingos Neto ... 10,0
+4 - [nome] ... 10,0
 
 Concurso interno geral de ingresso de auxiliar de acção médica (aviso n.º 7283/2002, publicado no Diário da República, 2.ª série, n.º 127, de 3 de Junho de 2002):
 
 ... Valores
 
-1 - Branca Sofia Marques Ferreira ... 18,0
+1 - Branca [nome] ... 18,0
 
-2 - Paula Maria Marques Timóteo ... 13,5
+2 - [nome] ... 13,5
 
 Concurso interno de ingresso de auxiliar de acção médica (aviso n.º 9021/2002, publicado na Diário da República, 2.ª série, n.º 185, de 12 de Agosto de 2002):
 
 ... Valores
 
-1 - Nuno Marco Salvador Amaro ... 17,00
+1 - [nome] ... 17,00
 
-2 - Carla Sofia Matos Jorge ... 16,25
+2 - [nome] ... 16,25
 
-3 - Maria Amélia Meira Dias ... 15,75
+3 - [nome] ... 15,75
 
-4 - Isabel Maria de Oliveira Almeida Rodrigues ... 13,67
+4 - [nome] ... 13,67
 
-5 - Maria de Fátima Azenha Rodrigues ... 12,90
+5 - [nome] ... 12,90
 
-6 - Maria Isabel do Espírito Santo Faria ... 12,40
+6 - [nome] ... 12,40
 
-7 - Graça Maria Azenha Carromeu ... 11,50
+7 - [nome] ... 11,50
 
-8 - Maria Adalice Marques Carvalheiro ... 11,00
+8 - [nome] ... 11,00
 
 4 de Novembro de 2002. - O Presidente do Conselho de Administração, Carlos Alberto Raposo de Santana Maia.

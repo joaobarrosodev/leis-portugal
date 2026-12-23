@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Deliberação n.º 1120/2001. - Revelando-se de grande interesse prosseguir uma política interna, já anteriormente iniciada, de descongestionamento de poderes e responsabilidades, libertando este órgão, na medida do legalmente possível, da necessidade de intervir em assuntos de alcance meramente operacional e ou táctico, e reservando a sua actuação para o que concerne à gestão estratégica do INEM:
 
-Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo e no n.º 2 do artigo 6.º do [Decreto-Lei n.º 234/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-1981-576950), de 3 de Agosto, este conselho delibera delegar no seu vogal engenheiro Carlos Manuel Antão Pais de Almeida os seguintes poderes, a exercer no âmbito do pelouro que se lhe encontra atribuído (transportes, telecomunicações e informática) e sem prejuízo das demais delegações de competência já concedidas neste organismo:
+Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo e no n.º 2 do artigo 6.º do [Decreto-Lei n.º 234/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-1981-576950), de 3 de Agosto, este conselho delibera delegar no seu vogal engenheiro [nome] os seguintes poderes, a exercer no âmbito do pelouro que se lhe encontra atribuído (transportes, telecomunicações e informática) e sem prejuízo das demais delegações de competência já concedidas neste organismo:
 
 1 - Delegações ao abrigo do n.º 2 do artigo 6.º do [Decreto-Lei n.º 234/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-1981-576950), de 3 de Agosto, conjugado com o n.º 1 do artigo 35.º do Código do Procedimento Administrativo:
 

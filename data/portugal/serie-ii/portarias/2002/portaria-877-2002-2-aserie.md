@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 # Portaria n.º 877/2002 (2.ª série)
 
-Portaria n.º 877/2002 (2.ª série). - Pela portaria n.º 740/75 (2.ª série), de 13 de Dezembro, foi expropriado o prédio rústico denominado "Herdade dos Machados", inscrito na matriz cadastral sob o artigo 1.º da secção 1 a 1-8, da freguesia de Santo Agostinho, do concelho de Moura, com a área de 6101,0825 ha, em nome de Ermelinda Neves Bernardino Santos Jorge.
+Portaria n.º 877/2002 (2.ª série). - Pela portaria n.º 740/75 (2.ª série), de 13 de Dezembro, foi expropriado o prédio rústico denominado "Herdade dos Machados", inscrito na matriz cadastral sob o artigo [número].º da secção 1 a 1-8, da freguesia de Santo Agostinho, do concelho de Moura, com a área de 6101,0825 ha, em nome de [nome].
 
-Na sequência do pedido de reversão, formulado por Nuno Tristão Neves e Arnalda Neves Tavares da Costa, herdeiros do sujeito passivo da expropriação, ao abrigo do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado que o rendeiro do Estado Francisco Manuel Marques Olhicos de uma área de 32,6454 ha (correspondente aos lotes 21-O e 59-A) do supra-identificado prédio, celebrou contrato de arrendamento rural com os referidos herdeiros, considerando estarem expressamente salvaguardados os seus direitos como rendeiro, declarando ainda abdicar dos direitos que o [Decreto-Lei n.º 349/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1991-301654), de 19 de Setembro, possa conferir-lhe, designadamente o de adquirir a área arrendada.
+Na sequência do pedido de reversão, formulado por [nome], herdeiros do sujeito passivo da expropriação, ao abrigo do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado que o rendeiro do Estado [nome] de uma área de 32,6454 ha (correspondente aos lotes 21-O e 59-A) do supra-identificado prédio, celebrou contrato de arrendamento rural com os referidos herdeiros, considerando estarem expressamente salvaguardados os seus direitos como rendeiro, declarando ainda abdicar dos direitos que o [Decreto-Lei n.º 349/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1991-301654), de 19 de Setembro, possa conferir-lhe, designadamente o de adquirir a área arrendada.
 
 Por tal razão, encontram-se preenchidos os pressupostos e requisitos previstos no n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, para efeitos de reversão da mencionada área.
 

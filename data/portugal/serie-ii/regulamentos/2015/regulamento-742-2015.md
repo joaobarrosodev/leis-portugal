@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -208,7 +210,7 @@ i) "Cão para investigação", cão utilizado para experimentação ou investiga
 
 j) "Cão de caça" o cão cujo dono possui carta de caçador atualizada;
 
-k) "Cão de Assistência" todo o cão devidamente treinado através de ensino especializado ministrado através de entidade reconhecida para o efeito para acompanhar pessoas deficientes, nos termos fixados pelo [Decreto-Lei n.º 74/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2007-520261), de 27 de março;
+k) "[nome]" todo o cão devidamente treinado através de ensino especializado ministrado através de entidade reconhecida para o efeito para acompanhar pessoas deficientes, nos termos fixados pelo [Decreto-Lei n.º 74/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2007-520261), de 27 de março;
 
 l) "Cão ou gato comunitário" - todo o cão ou gato expressamente autorizado a permanecer, mediante permissão prévia, no espaço ou na via pública limitada, cuja guarda, detenção, alimentação e cuidados médico-veterinários são assegurados por uma comunidade de moradores ou interessados no seu bem-estar objetivo;
 

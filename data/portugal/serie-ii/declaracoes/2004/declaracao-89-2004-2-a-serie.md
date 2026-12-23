@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -72,8 +74,8 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:115616686:por
-  label: Renovado pelo período de cinco anos, com efeitos a 28.02.2018, o estatuto de utilidade pública da Fundação Jorge
-    Alvares pelo(a) Despacho n.º 6420-D/2018 - Diário da República n.º 124/2018, 1º Suplemento, Série II de 2018-06-29
+  label: Renovado pelo período de cinco anos, com efeitos a 28.02.2018, o estatuto de utilidade pública da Fundação [nome]
+    pelo(a) Despacho n.º 6420-D/2018 - Diário da República n.º 124/2018, 1º Suplemento, Série II de 2018-06-29
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/6420-d-2018-115616686
   date: '2018-06-29'
 - type: cites
@@ -100,7 +102,7 @@ Declaração n.º 89/2004 (2.ª série). - Nos termos do despacho n.º 14 296/20
 
 ANC - Associação Nacional de Cruzeiros, com sede em Lisboa;
 
-Fundação Jorge Álvares, com sede em Lisboa;
+Fundação [nome], com sede em Lisboa;
 
 Sporting Clube de Lourel, com sede em Lourel, Sintra.
 

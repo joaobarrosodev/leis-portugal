@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,103 +90,103 @@ Autorizada, mediante prévia aprovação em concurso, a celebração de contrato
 
 Com efeitos a partir de 16 de Agosto de 1999:
 
-Susana Margarida Ferreira Alves Simões.
+[nome].
 
 Com efeitos a partir de 1 de Setembro de 1999:
 
-Alcina Maria Marques Trindade.
+[nome].
 
-Ana Catarina Paulo Domingues.
+[nome].
 
-Anabela da Rocha Gilvaz.
+[nome].
 
-António José Alves Magalhães.
+[nome].
 
-Célia Sofia Anjos Carvalho.
+[nome].
 
-Cristina Maria Ramos Oliveira.
+[nome].
 
-Elsa Clara Zagalo Miranda.
+[nome].
 
-Fernando Jorge Rodrigues Henriques.
+[nome].
 
-Helena Martins Duarte Conceição.
+[nome].
 
-Isabel Maria Ribeiro Fernandes.
+[nome].
 
-Jacinto Emanuel Nunes Ferreira Carlos.
+[nome].
 
-Marlene João Soares Bernardes.
+[nome].
 
-Patrícia Micaela Pinto Fernandes.
+[nome].
 
-Rosa Maria Pereira Simões.
+[nome].
 
-Sandra Isabel Rodrigues Basílio.
+[nome].
 
-Sandra Isabel Seguro Batista Godinho.
+[nome].
 
-Sérgio Manuel dos Reis Santiago.
+[nome].
 
-Sónia Cristina Sá Casimiro Pereira.
+[nome].
 
 Com efeitos a partir de 20 de Setembro de 1999:
 
-Elizabete da Silva Fernandes.
+[nome].
 
-Maria Sofia Costa Carneirinho.
+[nome].
 
-Sérgio Miguel Ventura Bastos.
+[nome].
 
-Teresa Isabel Corticeiro dos Santos.
+[nome].
 
-Valdemar Henriques Rodrigues.
+[nome].
 
 Com efeitos a partir de 1 de Outubro de 1999:
 
-Ana Isabel Costa Gomes.
+[nome].
 
-Ana Sofia Batista Silva.
+[nome].
 
-Andreia Patrícia Soares Barjona Gomes.
+[nome].
 
-Carina Alexandra Domingues Antunes.
+[nome].
 
-Cláudia Loureiro dos Santos.
+[nome].
 
-Cristina Maria Marques França.
+[nome].
 
-Dina Teresa Andrade Baião.
+[nome].
 
-Dulce Margarida da Costa Pereira de Melo.
+[nome].
 
-Mónica Inês Vieira Faria de Castro.
+[nome].
 
-Sandra Sereno Dias.
+[nome].
 
-Sónia Marisa Silva Barracho.
+[nome].
 
 Com efeitos a partir de 6 de Outubro de 1999:
 
-Pedro Miguel Madaleno Cardoso.
+[nome].
 
-Vítor Miguel Jesus Gomes.
+[nome].
 
 Com efeitos a partir de 2 de Novembro de 1999:
 
-Catarina Alexandra Rodrigues Domingues.
+[nome].
 
-Hélder Filipe Oliveira de Almeida.
+[nome].
 
-Maria Odete Godinho Borges.
+[nome].
 
-Paula Cristina Cabral Esteves.
+[nome].
 
-Raquel Soares Amado.
+[nome].
 
 Com efeitos a partir de 2 de Dezembro de 1999:
 
-Fátima Maria Nogueira Costa.
+[nome].
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

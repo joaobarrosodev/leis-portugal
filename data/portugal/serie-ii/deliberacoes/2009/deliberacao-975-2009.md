@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2254927:por
 title: Deliberação n.º 975/2009
 short_title: null
-summary: Atribuição de licença sem remuneração de longa duração à fisioterapeuta Maria Isabel Viana Ramos de Almeida
+summary: Atribuição de licença sem remuneração de longa duração à fisioterapeuta [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de administração da Maternidade Dr. Alfredo da Costa de 17-03-2009:
 
-Concedida uma licença sem remuneração de longa duração à Fisioterapeuta Principal do mapa de pessoal desta Maternidade - Maria Isabel Viana Ramos de Almeida - nos termos dos artigos. 234.º e 235.º. da Lei 53/08 de 11-09, com produção de efeitos a partir de 01 de Junho de 2009.
+Concedida uma licença sem remuneração de longa duração à Fisioterapeuta Principal do mapa de pessoal desta Maternidade - [nome] - nos termos dos artigos. 234.º e 235.º. da Lei 53/08 de 11-09, com produção de efeitos a partir de 01 de Junho de 2009.
 
 30 de Março de 2009. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.
 

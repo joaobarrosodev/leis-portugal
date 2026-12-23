@@ -4,7 +4,7 @@ id: pt:dre:205378145:por
 title: Deliberação n.º 1392/2022
 short_title: null
 summary: Renovação da comissão de serviço do chefe da Divisão de Obras e Segurança do Departamento do Litoral e Proteção Costeira,
-  António José Alves Nunes Rodrigues
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ validation:
 
 # Deliberação n.º 1392/2022
 
-Renovação da Comissão de Serviço do Chefe da Divisão de Obras e Segurança do Departamento do Litoral e Proteção Costeira, António José Alves Nunes Rodrigues
+Renovação da Comissão de Serviço do Chefe da Divisão de Obras e Segurança do Departamento do Litoral e Proteção Costeira, [nome]
 
-Em reunião realizada por em 30 de setembro de 2022, o Conselho Diretivo da Agência Portuguesa do Ambiente, I. P., representado pelos seus Presidente, Vice-presidente e Vogais, respetivamente Nuno Lacasta, Pimenta Machado, Ana Teresa Perez e Ana Cristina Carrola, no uso das suas competências, ao abrigo do artigo 24.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro (e sucessivas alterações) e atento o disposto no n.º 9 do artigo 21.º e no artigo 23.º ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na última redação dada pela [Lei n.º 128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 3 de setembro, e considerando que foram respeitadas todas as legais exigências para o efeito, delibera:
+Em reunião realizada por em 30 de setembro de 2022, o Conselho Diretivo da Agência Portuguesa do Ambiente, I. P., representado pelos seus Presidente, Vice-presidente e Vogais, respetivamente [nome], [nome], [nome], no uso das suas competências, ao abrigo do artigo 24.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro (e sucessivas alterações) e atento o disposto no n.º 9 do artigo 21.º e no artigo 23.º ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na última redação dada pela [Lei n.º 128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 3 de setembro, e considerando que foram respeitadas todas as legais exigências para o efeito, delibera:
 
-a) Renovar a comissão de serviço de António José Alves Nunes Rodrigues, no cargo de Chefe da Divisão de Obras e Segurança do Departamento do Litoral e Proteção Costeira, cujo términus ocorrerá no próximo dia 12 de dezembro de 2022, pelo período de 3 anos, com efeitos a 13 de dezembro de 2022.
+a) Renovar a comissão de serviço de [nome], no cargo de Chefe da Divisão de Obras e Segurança do Departamento do Litoral e Proteção Costeira, cujo términus ocorrerá no próximo dia 12 de dezembro de 2022, pelo período de 3 anos, com efeitos a 13 de dezembro de 2022.
 
 Da presente deliberação deve ser dado conhecimento ao dirigente em questão até à data limite de 13 de outubro de 2022.
 

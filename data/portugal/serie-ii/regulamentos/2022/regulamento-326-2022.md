@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -258,7 +260,7 @@ f) Não configurar um pedido de apoio ou uma prestação de serviços.
 
 ###### Artigo 11.º — Apresentação de propostas OPM e OPJ
 
-1 - A proposta tem de ser apresentada por um cidadão nacional ou estrangeiro, legalmente residente em Marvila, um grupo de cidadãos ou associação sem fins lucrativos, recenseados ou sediados em Marvila, respetivamente, desde que reunidos os requisitos previstos no artigo anterior e de acordo com os prazos definidos em cronograma publicado em anexo.
+1 - A proposta tem de ser apresentada por um cidadão nacional ou estrangeiro, legalmente residente em [morada], um grupo de cidadãos ou associação sem fins lucrativos, recenseados ou sediados em Marvila, respetivamente, desde que reunidos os requisitos previstos no artigo anterior e de acordo com os prazos definidos em cronograma publicado em anexo.
 
 2 - A apresentação das propostas, por cidadãos, grupo de cidadãos, associação sem fins lucrativos sediados na freguesia é feita através do preenchimento de um formulário próprio para o efeito, de que constem os seguintes dados:
 
@@ -338,7 +340,7 @@ b) Via correio eletrónico para o endereço da freguesia dedicado ao processo de
 
 ###### Artigo 14.º — Votação das propostas
 
-1 - Podem votar no OPM da junta de freguesia de Marvila todos os cidadãos eleitores e residentes em Marvila, a partir dos 18 anos, e associações sem fins lucrativos sedeados na freguesia.
+1 - Podem votar no OPM da junta de freguesia de Marvila todos os cidadãos eleitores e residentes em [morada], a partir dos 18 anos, e associações sem fins lucrativos sedeados na freguesia.
 
 2 - Podem votar no OPJ todos os jovens residentes ou estudantes na freguesia de Marvila com idades compreendidas entre os 14 e os 30 anos.
 

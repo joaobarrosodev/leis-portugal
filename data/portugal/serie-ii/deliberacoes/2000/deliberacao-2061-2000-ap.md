@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2061/2000 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 26 de Outubro de 2000, no uso de competências delegadas:
 
-Raquel Ângela Silva Soares Lino - promovida, precedendo concurso, no lugar de técnico superior de 1.ª classe da carreira técnica superior do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data da aceitação no novo lugar. (Isenta de declaração de conformidade do Tribunal de Contas.)
+[nome] - promovida, precedendo concurso, no lugar de técnico superior de 1.ª classe da carreira técnica superior do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data da aceitação no novo lugar. (Isenta de declaração de conformidade do Tribunal de Contas.)
 
 3 de Novembro de 2000. - O Administrador-Delegado, Manuel Andrade.

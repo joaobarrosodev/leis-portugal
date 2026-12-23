@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1542/2006
 
-Por deliberação de 29 de Setembro de 2006 do conselho de administração da Administração Regional de Saúde do Centro foi a Ibérico Ferreira Pinto, assistente de clínica geral, autorizada a licença sem vencimento de longa duração, com efeitos a partir de 16 de Agosto de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 29 de Setembro de 2006 do conselho de administração da Administração Regional de Saúde do Centro foi a [nome], assistente de clínica geral, autorizada a licença sem vencimento de longa duração, com efeitos a partir de 16 de Agosto de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 24 de Outubro de 2006. - O Coordenador, Humberto Rocha.

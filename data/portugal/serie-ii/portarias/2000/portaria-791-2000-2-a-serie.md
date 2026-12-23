@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Portaria n.º 791/2000 (2.ª série)
 
-Portaria n.º 791/2000 (2.ª série). - O Dr. António João de Oliveira Guimarães Garcia vem prestando assistência médica na Capitania do Porto de Faro ao pessoal da Marinha e seus familiares, desde há cerca de 10 anos, manifestando uma permanente disponibilidade e invulgar dedicação, que aliadas à nobreza de carácter e extrema simpatia no trato o tornaram merecedor da geral estima e consideração.
+Portaria n.º 791/2000 (2.ª série). - O Dr. [nome] vem prestando assistência médica na Capitania do Porto de Faro ao pessoal da Marinha e seus familiares, desde há cerca de 10 anos, manifestando uma permanente disponibilidade e invulgar dedicação, que aliadas à nobreza de carácter e extrema simpatia no trato o tornaram merecedor da geral estima e consideração.
 
-Considerando que o seu extraordinário empenhamento e relevantes qualidades profissionais e pessoais reveladas de modo constante no empenhamento com que cumpre a missão têm contribuído para a eficiência e prestígio da Marinha, nos termos do disposto no n.º 1 do artigo 4.º do [Decreto-Lei n.º 398/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/398-1985-178368), de 11 de Outubro, concedo a medalha da cruz naval de 2.ª classe ao Dr. António João de Oliveira Guimarães Garcia.
+Considerando que o seu extraordinário empenhamento e relevantes qualidades profissionais e pessoais reveladas de modo constante no empenhamento com que cumpre a missão têm contribuído para a eficiência e prestígio da Marinha, nos termos do disposto no n.º 1 do artigo 4.º do [Decreto-Lei n.º 398/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/398-1985-178368), de 11 de Outubro, concedo a medalha da cruz naval de 2.ª classe ao Dr. [nome].
 
 3 de Maio de 2000. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

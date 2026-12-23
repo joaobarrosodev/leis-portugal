@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de Retificação n.º 330/2025/2
 
-Por ter saído com inexatidão o [Aviso n.º 7755/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/7755-2025-911926484), publicado no Diário da República, 2.ª série, n.º 58, de 24 de março de 2025, retifica-se que onde se lê «com efeitos a 28 de janeiro de 2025» deve ler-se «com efeitos a 28 de fevereiro de 2025» e onde se lê «A remuneração mensal corresponde ao nível remuneratório 7 da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, com as devidas atualizações previstas na Lei, no valor de € 979,05 (novecentos e setenta e nove euros e cinco cêntimos).» deve ler-se «A remuneração mensal corresponde ao nível remuneratório 7 da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, com as devidas atualizações previstas na Lei, no valor de € 979,05 (novecentos e setenta e nove euros e cinco cêntimos). A remuneração mensal da trabalhadora Maria do Céu Ferreira Louro será de € 1337,30 (mil trezentos e trinta e sete euros e trinta cêntimos), corresponde ao nível remuneratório 14 da Tabela Remuneratória Única (TRU)».
+Por ter saído com inexatidão o [Aviso n.º 7755/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/7755-2025-911926484), publicado no Diário da República, 2.ª série, n.º 58, de 24 de março de 2025, retifica-se que onde se lê «com efeitos a 28 de janeiro de 2025» deve ler-se «com efeitos a 28 de fevereiro de 2025» e onde se lê «A remuneração mensal corresponde ao nível remuneratório 7 da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, com as devidas atualizações previstas na Lei, no valor de € 979,05 (novecentos e setenta e nove euros e cinco cêntimos).» deve ler-se «A remuneração mensal corresponde ao nível remuneratório 7 da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, com as devidas atualizações previstas na Lei, no valor de € 979,05 (novecentos e setenta e nove euros e cinco cêntimos). A remuneração mensal da trabalhadora [nome] será de € 1337,30 (mil trezentos e trinta e sete euros e trinta cêntimos), corresponde ao nível remuneratório 14 da Tabela Remuneratória Única (TRU)».
 
 24 de março de 2025. - A Vereadora do Pelouro da Educação, Mobilidade, Urbanismo e Recursos Humanos, Maria João Varela Macau.
 

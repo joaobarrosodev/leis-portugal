@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Portaria n.º 1821/2001 (2.ª série)
 
-Portaria n.º 1821/2001 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas, o Chefe do Estado-Maior da Armada e o Chefe do Estado-Maior da Força Aérea exonerar, a contar de 20 de Setembro de 2001, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o 018983-K, CAP TINF Mário Rui Rocha Nogueira, do cargo SJ-6023 Network Specialist, sendo na mesma data substituído pelo 057584-E, CAP TINF Filipe José Galveias da Conceição Mendes dos Reis, no Quartel-General Regional Sul do Atlântico (RHQ-Southlant).
+Portaria n.º 1821/2001 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas, o Chefe do Estado-Maior da Armada e o Chefe do Estado-Maior da Força Aérea exonerar, a contar de 20 de Setembro de 2001, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o [número], CAP TINF [nome], do cargo SJ-6023 Network Specialist, sendo na mesma data substituído pelo [número], CAP TINF [nome], no Quartel-General Regional Sul do Atlântico (RHQ-Southlant).
 
 24 de Outubro de 2001. - O Chefe do Estado-Maior-General das Forças Armadas, Manuel José Alvarenga de Sousa Santos, general. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante. - O Chefe do Estado-Maior da Força Aérea, António José Vaz Afonso, tenente-general.

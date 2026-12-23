@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Procedimento Concursal de Recrutamento e contratação de um Assistente de Inves
 
 Por meu despacho de 09/08/2023, torno público que se encontra aberto, pelo prazo de dez dias úteis a contar da data publicação do presente Aviso, um procedimento concursal de âmbito internacional para a contratação de um Assistente de Investigação, para o exercício de atividades no âmbito da Agenda "H2Driven Green Agenda", n.º C644923817-00000037, projeto de investimento n.º 50, do Sistema de Incentivos "Agendas para a Inovação Empresarial", financiado pelo PRR- Plano de Recuperação e Resiliência e pelos Fundos Europeus NextGeneration EU.
 
-Pelo mesmo despacho, nos termos do disposto na alínea q) do n.º 1 do artigo 17. dos Estatutos da FEUP homologados pelo [Despacho n.º 3232/2016](https://diariodarepublica.pt/dr/detalhe/despacho/3232-2016-73768871), publicado na 2.ª série do Diário da República, n.º 43, de 2 de março, e do n.º 4 do artigo 22.º do Regulamento do Pessoal de Investigação, de Ciência e de Tecnologia da Universidade do Porto, aprovado pelo [Regulamento n.º 487/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/487-2020-134210147), de 22 de maio, conjugados com o dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, alterado pela [Lei n.º 72/2020](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), de 16 de novembro, deleguei no Professor Doutor Adélio Miguel Magalhães Mendes, Coordenador Científico da Unidade de Investigação que enquadra e financia a contratação a competência para presidir ao júri do presente procedimento concursal.
+Pelo mesmo despacho, nos termos do disposto na alínea q) do n.º 1 do artigo 17. dos Estatutos da FEUP homologados pelo [Despacho n.º 3232/2016](https://diariodarepublica.pt/dr/detalhe/despacho/3232-2016-73768871), publicado na 2.ª série do Diário da República, n.º 43, de 2 de março, e do n.º 4 do artigo 22.º do Regulamento do Pessoal de Investigação, de Ciência e de Tecnologia da Universidade do Porto, aprovado pelo [Regulamento n.º 487/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/487-2020-134210147), de 22 de maio, conjugados com o dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, alterado pela [Lei n.º 72/2020](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), de 16 de novembro, deleguei no Professor Doutor [nome], Coordenador Científico da Unidade de Investigação que enquadra e financia a contratação a competência para presidir ao júri do presente procedimento concursal.
 
 O Aviso integral deste procedimento encontra-se disponível na Bolsa de Emprego Público (BEP), sítio eletrónico em https://euraxess.ec.europa.eu e, no sítio da FEUP em https://sigarra.up.pt/feup/pt/noticias_geral.lista_noticias#gruponot15.
 

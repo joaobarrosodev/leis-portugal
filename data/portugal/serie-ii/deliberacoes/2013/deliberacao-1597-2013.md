@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,7 +135,7 @@ Parque Natural do Litoral Norte.
 
 Paisagem Protegida da Albufeira do Azibo;
 
-Paisagem Protegida do Corno do Bico;
+Paisagem Protegida do [nome];
 
 Paisagem Protegida das Lagoas de Bertiandos e S.Pedro de Arcos;
 
@@ -141,7 +143,7 @@ Paisagem Protegida das Lagoas de Bertiandos e S.Pedro de Arcos;
 
 PTCON0001 + PTZPE0002 - serras da Peneda e Gerês + Serra do Gerês;
 
-PTCON0002 + PTCON0002 - Montesinho/Nogueira + ZPE Montesinho;
+PTCON0002 + PTCON0002 - Montesinho/[nome] + ZPE Montesinho;
 
 PTCON0003 - Alvão/Marão;
 
@@ -149,7 +151,7 @@ PTCON0017 - Litoral Norte;
 
 PTCON0020 - Rio Lima;
 
-PTCON0021 + PTZPE0037 - Rios Sabor e Maçãs;
+PTCON0021 + PTZPE0037 - [nome];
 
 PTCON0022 + PTZPE0038 - Douro Internacional + Douro Internacional e Vale do Águeda;
 
@@ -223,19 +225,19 @@ Perímetro Florestal das Serras de Mó e Viso;
 
 Perímetro Florestal das Serras de São Domingos e Escarão;
 
-Perímetro Florestal das Serras de Vieira e Monte Crasto;
+Perímetro Florestal das [nome];
 
 Perímetro Florestal das Serras do Marão e Meia Via;
 
 Perímetro Florestal das Serras do Marão, Vila Real e Ordem;
 
-Perímetro Florestal das Serras do Soajo e Peneda;
+Perímetro Florestal das [nome];
 
 Perímetro Florestal de Chaves;
 
 Perímetro Florestal de Deilão;
 
-Perímetro Florestal de Entre Lima e Neiva;
+Perímetro Florestal de Entre [nome];
 
 Perímetro Florestal de Entre Vez e Coura;
 
@@ -251,9 +253,9 @@ Perímetro Florestal do Alvão;
 
 Perímetro Florestal do Avelanoso;
 
-Perímetro Florestal do Barroso;
+Perímetro Florestal [nome];
 
-Perímetro Florestal do Reboredo;
+Perímetro Florestal [nome];
 
 Propriedade no Parque Natural de Montezinho;
 
@@ -335,7 +337,7 @@ PTZPE0040 - Paul do Taipal
 
 PTCON0047 - serra da Freita e Arada;
 
-PTCON0059 - Rio Paiva.
+PTCON0059 - [nome].
 
 Áreas Florestais
 
@@ -375,13 +377,13 @@ Mata Nacional do Prazo de Santa Marinha;
 
 Mata Nacional do Ravasco;
 
-Mata Nacional do Ribeiro do Freixo;
+Mata Nacional do [nome];
 
 Mata Nacional do Urso;
 
-Perímetro Florestal da Batalha;
+Perímetro Florestal [nome];
 
-Perímetro Florestal da Charneca do Nicho;
+Perímetro Florestal da [nome];
 
 Perímetro Florestal da Penoita;
 
@@ -415,15 +417,15 @@ Perímetro Florestal das Dunas de Ovar;
 
 Perímetro Florestal das Dunas de Vagos;
 
-Perímetro Florestal das Dunas e Pinhais de Mira;
+Perímetro Florestal das Dunas e [nome];
 
-Perímetro Florestal das Matas do Sobral, Braçal e Cabeça Gorda;
+Perímetro Florestal das Matas [nome], Braçal e Cabeça Gorda;
 
 Perímetro Florestal das Serras de São Pedro Dias e Alveite;
 
 Perímetro Florestal de Alcongosta;
 
-Perímetro Florestal de Aldeia de Carvalho;
+Perímetro Florestal de [nome];
 
 Perímetro Florestal de Alge;
 
@@ -431,15 +433,15 @@ Perímetro Florestal de Castanheira de Pera;
 
 Perímetro Florestal de Castelo Novo;
 
-Perímetro Florestal de Góis;
+Perímetro Florestal [nome];
 
 Perímetro Florestal de Louriçal do Campo;
 
-Perímetro Florestal de Manteigas;
+Perímetro Florestal [nome];
 
 Perímetro Florestal de Pampilhosa da Serra;
 
-Perímetro Florestal de Penela;
+Perímetro Florestal [nome];
 
 Perímetro Florestal de Rio Mau;
 
@@ -459,7 +461,7 @@ Perímetro Florestal do Alto Coa;
 
 Perímetro Florestal do Caramulo;
 
-Perímetro Florestal do Carvalhal;
+Perímetro Florestal [nome];
 
 Perímetro Florestal do Ladário;
 
@@ -471,11 +473,11 @@ Perímetro Florestal do Préstimo;
 
 Perímetro Florestal do Rabadão;
 
-Perímetro Florestal do Sameiro;
+Perímetro Florestal [nome];
 
 Perímetro Florestal do Sarzedo;
 
-Perímetro Florestal do Seixo e Facho;
+Perímetro Florestal do [nome];
 
 Perímetro Florestal do Vouga;
 
@@ -531,23 +533,23 @@ Reserva Natural do Estuário do Tejo;
 
 Reserva Natural do Estuário do Sado;
 
-Reserva Natural do Paúl do Boquilobo;
+Reserva Natural do [nome];
 
 Área de Paisagem Protegida da Arriba Fóssil da Costa da Caparica;
 
-Monumento Natural das Pegadas de Dinossáurios de Ourém/Torres Novas;
+Monumento Natural das [nome]/Torres Novas;
 
 Monumento Natural de Carenque;
 
-Monumento Natural da Pedra da Mua;
+Monumento Natural da [nome];
 
 Monumento Natural dos Lagosteiros;
 
-Monumento Natural da Pedreira do Avelino;
+Monumento Natural da [nome];
 
 Áreas que estão a ser reclassificadas para Monumento Natural
 
-Sitio classificado campo de Lapiás da Granja dos Serrões;
+Sitio classificado campo de [nome];
 
 Sitio classificado campo de Lapiás de Negrais;
 
@@ -635,7 +637,7 @@ Perímetro Florestal da Alva Senhora da Vitória;
 
 Perímetro Florestal da Amieira;
 
-Perímetro Florestal da Batalha;
+Perímetro Florestal [nome];
 
 Perímetro Florestal da Penha Longa;
 
@@ -721,7 +723,7 @@ Mata Nacional de Valverde;
 
 Mata Nacional do Cabeção;
 
-Herdade da Nogueira Grande;
+[nome];
 
 Perímetro Florestal da Contenda;
 
@@ -779,7 +781,7 @@ Mata Nacional das Dunas de Vila Real de Santo António;
 
 Mata Nacional das Terras da Ordem;
 
-Perímetro Florestal de Conceição de Tavira;
+Perímetro Florestal de [nome];
 
 Perímetro Florestal de Vila do Bispo;
 

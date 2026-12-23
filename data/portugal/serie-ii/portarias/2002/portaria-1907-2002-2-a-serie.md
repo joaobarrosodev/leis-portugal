@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,18 +106,18 @@ Ao abrigo da competência que me foi delegada pelo Chefe do Estado-Maior da For�
 
 Oficiais PIL RC:
 
-ASPOF PIL 127632-J, Marlene Teresa Baptista Vieira Nogueira - BA 11.
+[nome] [número], [nome] - BA 11.
 
-ASPOF PIL 127789-J, Delfim Miguel Gomes Baptista - BA 6.
+[nome] [número], [nome] - BA 6.
 
-ASPOF PIL 130032-G, Ricardo Nuno Grade Mendes de Carvalho - BA 4.
+[nome] [número], [nome] - BA 4.
 
-ASPOF PIL 130006-H, Pedro Miguel Martins Castro dos Santos - BA 1.
+[nome] [número], [nome] - BA 1.
 
-ASPOF PIL 130031-J, Ricardo César de Almeida Tavares - BA 4.
+[nome] [número], [nome] - BA 4.
 
 Contam a antiguidade e os efeitos administrativos desde 19 de Novembro de 2001.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 Agosto.
 
-4 de Dezembro de 2002. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Rui Alberto Fidalgo Ferreira, TGEN/PILAV.
+4 de Dezembro de 2002. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

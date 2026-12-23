@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Regulamento n.º 1264/2023
 
-Fátima Carla Antunes Borges, Presidente da Câmara Municipal de Tondela, torna público que, por deliberação do executivo municipal de 27 de novembro de 2020 e da Assembleia Municipal de Tondela reunida em 11 de dezembro de 2020, foi aprovado o Regulamento da Biblioteca Municipal Tomaz Ribeiro
+Fátima Carla Antunes Borges, Presidente da Câmara Municipal de Tondela, torna público que, por deliberação do executivo municipal de 27 de novembro de 2020 e da Assembleia Municipal de Tondela reunida em 11 de dezembro de 2020, foi aprovado o Regulamento da Biblioteca Municipal Tomaz [nome]
 
 27 de outubro de 2023. - O Presidente da Câmara, Fátima Carla Antunes Borges.
 
@@ -199,23 +201,23 @@ Nota justificativa
 
 Nos termos previstos no artigo 241.º da Constituição da República Portuguesa e na alínea g), do n.º 1, do artigo 25.º e alínea k), do n.º 1, do artigo 33.º, do Anexo 1, do Regime Jurídico das Autarquias Locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, os municípios detêm atribuições e competências regulamentares em domínios muito diversos, relacionados com os serviços oferecidos às populações. As bibliotecas municipais enquanto bibliotecas de leitura pública, contam-se entre esses serviços.
 
-As referidas competências são de grande importância, pois a Biblioteca Municipal de Tondela desempenha um papel fundamental enquanto espaço público aberto ao conhecimento, à cultura e à informação, garantindo o acesso, igualitário e gratuito, a um grande número de meios de informação e de entretenimento e a conservação da memória local. Atendendo ao relevante papel que a Biblioteca Municipal Tomaz Ribeiro desempenha, o funcionamento e a utilização dos seus serviços deve obedecer a regras rigorosas, previamente definidas e divulgadas, que assegurem a uniformidade de procedimentos a adotar.
+As referidas competências são de grande importância, pois a Biblioteca Municipal de Tondela desempenha um papel fundamental enquanto espaço público aberto ao conhecimento, à cultura e à informação, garantindo o acesso, igualitário e gratuito, a um grande número de meios de informação e de entretenimento e a conservação da memória local. Atendendo ao relevante papel que a Biblioteca Municipal Tomaz [nome] desempenha, o funcionamento e a utilização dos seus serviços deve obedecer a regras rigorosas, previamente definidas e divulgadas, que assegurem a uniformidade de procedimentos a adotar.
 
 O que, só é possível com a definição por parte do Município de um quadro regulamentar que contenha disposições que regulem de forma objetiva, suficiente e pormenorizada o procedimento a adotar na prestação dos serviços assim como os direitos e os deveres dos seus utilizadores.
 
-O presente regulamento e as normas nele contidas revelam-se fundamentais e claramente necessárias para assegurar o interesse público, a imparcialidade e igualdade de tratamento nos serviços prestados pela Biblioteca Municipal Tomaz Ribeiro.
+O presente regulamento e as normas nele contidas revelam-se fundamentais e claramente necessárias para assegurar o interesse público, a imparcialidade e igualdade de tratamento nos serviços prestados pela Biblioteca Municipal Tomaz [nome].
 
 Sendo que, o presente regulamento e as medidas projetadas não representam a assunção pelo Município de qualquer encargo ou custo económico.
 
 Face ao exposto, a Câmara Municipal de Tondela decidiu elaborar este regulamento e, tendo presente os princípios constitucionais da imparcialidade e da colaboração com os interessados, assegurar a participação de todos os interessados, incluindo os estabelecimentos de ensino, escolas, bibliotecas escolares e centros de documentação com que coopera no âmbito da Rede de Bibliotecas de Tondela de forma que a redação final do regulamento cumpra integralmente com os fins a que se destina.
 
-Nestes termos, tendo a Câmara Municipal de Tondela, em 10 de outubro de 2019, deliberado dar início ao procedimento de elaboração de Regulamento nesta matéria, nos termos do disposto no artigo 98.º do Código de Procedimento Administrativo (CPA), e, a partir de 20 de novembro de 2019, submeteu o projeto de Regulamento da Biblioteca Municipal Tomaz Ribeiro a um período de consulta e recolha de sugestões durante um período de 30 dias, pelas entidades identificadas como interessadas, especificamente Agrupamentos de Escolas, Escolas e Centros de Documentação que integram a Rede de Bibliotecas de Tondela, nos termos do disposto no artigo 100.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) (CPA). Findo esse prazo, submeteu o projeto de Regulamento da Biblioteca Municipal Tomaz Ribeiro a deliberação da Câmara Municipal de Tondela, que na reunião n.º 11/2020, realizada a 19 de maio de 2020 o aprovou por unanimidade e deliberou submetê-lo a consulta pública, por um período de 30 dias, conforme estabelece o artigo 101.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) (CPA). O período de consulta pública do Regulamento da Biblioteca Municipal iniciou-se com a publicação do respetivo edital (aviso 9971/2020) no Diário da República, 2.ª série - n.º 127, de 2 de julho de 2020.
+Nestes termos, tendo a Câmara Municipal de Tondela, em 10 de outubro de 2019, deliberado dar início ao procedimento de elaboração de Regulamento nesta matéria, nos termos do disposto no artigo 98.º do Código de Procedimento Administrativo (CPA), e, a partir de 20 de novembro de 2019, submeteu o projeto de Regulamento da Biblioteca Municipal Tomaz [nome] a um período de consulta e recolha de sugestões durante um período de 30 dias, pelas entidades identificadas como interessadas, especificamente Agrupamentos de Escolas, Escolas e Centros de Documentação que integram a Rede de Bibliotecas de Tondela, nos termos do disposto no artigo 100.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) (CPA). Findo esse prazo, submeteu o projeto de Regulamento da Biblioteca Municipal Tomaz [nome] a deliberação da Câmara Municipal de Tondela, que na reunião n.º 11/2020, realizada a 19 de maio de 2020 o aprovou por unanimidade e deliberou submetê-lo a consulta pública, por um período de 30 dias, conforme estabelece o artigo 101.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) (CPA). O período de consulta pública do Regulamento da Biblioteca Municipal iniciou-se com a publicação do respetivo edital (aviso 9971/2020) no Diário da República, 2.ª série - n.º 127, de 2 de julho de 2020.
 
-Durante o período de consulta pública, que decorreu por 30 dias contados a partir da publicação do edital no Diário da República, o Regulamento da Biblioteca Municipal Tomaz Ribeiro esteve disponível, para apreciação e apresentação de propostas, na Biblioteca Municipal e na página eletrónica do Município de Tondela, sem que tenham sido rececionadas quaisquer reclamações ou sugestões de alteração do documento. Nestes termos, na reunião n.º 25/2020 realizada a 27 de novembro de 2020, submeteu-se o Regulamento da Biblioteca Municipal Tomaz Ribeiro a deliberação da Câmara Municipal de Tondela que o aprovou por unanimidade e deliberou submetê-lo a aprovação da Assembleia Municipal de Tondela, no uso das competências e atribuições previstas pelo disposto no artigo 112.º e do artigo 241.º da Constituição da República Portuguesa e alínea k) do n.º 1 do artigo 33.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, nos termos do disposto na alínea g), do n.º 1 do artigo 25.º daquele Regime Jurídico das Autarquias Locais. A Assembleia Municipal de Tondela, em sessão ordinária realizada a 11 de dezembro de 2020, deliberou aprovar por unanimidade o presente Regulamento que, nos termos do disposto no artigo 139.º do CPA, deverá ser objeto de publicitação no Diário da República.
+Durante o período de consulta pública, que decorreu por 30 dias contados a partir da publicação do edital no Diário da República, o Regulamento da Biblioteca Municipal Tomaz [nome] esteve disponível, para apreciação e apresentação de propostas, na Biblioteca Municipal e na página eletrónica do Município de Tondela, sem que tenham sido rececionadas quaisquer reclamações ou sugestões de alteração do documento. Nestes termos, na reunião n.º 25/2020 realizada a 27 de novembro de 2020, submeteu-se o Regulamento da Biblioteca Municipal Tomaz [nome] a deliberação da Câmara Municipal de Tondela que o aprovou por unanimidade e deliberou submetê-lo a aprovação da Assembleia Municipal de Tondela, no uso das competências e atribuições previstas pelo disposto no artigo 112.º e do artigo 241.º da Constituição da República Portuguesa e alínea k) do n.º 1 do artigo 33.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, nos termos do disposto na alínea g), do n.º 1 do artigo 25.º daquele Regime Jurídico das Autarquias Locais. A Assembleia Municipal de Tondela, em sessão ordinária realizada a 11 de dezembro de 2020, deliberou aprovar por unanimidade o presente Regulamento que, nos termos do disposto no artigo 139.º do CPA, deverá ser objeto de publicitação no Diário da República.
 
 Preâmbulo
 
-O presente Regulamento estabelece as normas de funcionamento da Biblioteca Municipal Tomaz Ribeiro, de Tondela. O disposto neste documento prevalece sobre o disposto em anteriores normas regulamentares.
+O presente Regulamento estabelece as normas de funcionamento da Biblioteca Municipal Tomaz [nome], de Tondela. O disposto neste documento prevalece sobre o disposto em anteriores normas regulamentares.
 
 ### CAPÍTULO I — Disposições Gerais
 
@@ -225,7 +227,7 @@ O presente Regulamento é elaborado ao abrigo do artigo 241.º da Constituição
 
 ###### Artigo 2.º — Objeto e âmbito
 
-A Biblioteca Municipal Tomaz Ribeiro, doravante designada BMTR, é um serviço público tutelado pelo Município de Tondela, regendo-se o seu funcionamento pelas normas definidas no presente Regulamento, nomeadamente no que diz respeito ao acesso à biblioteca, consulta e utilização de documentos, requisição e utilização domiciliária e aos direitos e deveres dos utilizadores. Este documento contempla a ação desenvolvida pela BMTR na sua esfera individual, assim como a sua participação em redes, designadamente na Rede Nacional de Bibliotecas Públicas (RNBP) e na Rede de Bibliotecas de Tondela (RBT).
+A Biblioteca Municipal Tomaz [nome], doravante designada BMTR, é um serviço público tutelado pelo Município de Tondela, regendo-se o seu funcionamento pelas normas definidas no presente Regulamento, nomeadamente no que diz respeito ao acesso à biblioteca, consulta e utilização de documentos, requisição e utilização domiciliária e aos direitos e deveres dos utilizadores. Este documento contempla a ação desenvolvida pela BMTR na sua esfera individual, assim como a sua participação em redes, designadamente na Rede Nacional de Bibliotecas Públicas (RNBP) e na Rede de Bibliotecas de Tondela (RBT).
 
 ###### Artigo 3.º — Missões e objetivos
 
@@ -285,7 +287,7 @@ j) Contribuir para a descentralização da leitura a nível concelho, promovendo
 
 ###### Artigo 5.º — Rede Concelhia de Bibliotecas
 
-1 - A Biblioteca Municipal Tomaz Ribeiro, em conjunto, as Bibliotecas Escolares do Agrupamentos de Escolas Tomaz Ribeiro e Cândido de Figueiredo, de Tondela, a Escola Profissional de Tondela, o Museu Terras de Besteiros e o Centro de Formação de Escolas do Planalto Beirão, constituem a Rede de Bibliotecas de Tondela (RBT).
+1 - A Biblioteca Municipal Tomaz [nome], em conjunto, as Bibliotecas Escolares do Agrupamentos de Escolas [nome], de Tondela, a Escola Profissional de Tondela, o Museu Terras de Besteiros e o Centro de Formação de Escolas do Planalto Beirão, constituem a Rede de Bibliotecas de Tondela (RBT).
 
 2 - A Rede de Bibliotecas de Tondela tem como objetivos fomentar a partilha de experiências, a realização de projetos e iniciativas de interesse pedagógico, a animação da leitura, a promoção do livro, o tratamento documental e a integração das tecnologias da informação na gestão e partilha de recursos.
 
@@ -413,7 +415,7 @@ a) Livre acesso: os livros arrumados nas estantes e expositores na sala de leitu
 
 b) Acesso condicionado: os livros e periódicos em depósito são de acesso condicionado, são pesquisáveis através do catálogo bibliográfico e podem ser consultados nas salas de leituras, mediante solicitação. Alguns destes livros estão disponíveis para empréstimo domiciliário.
 
-c) Acesso reservado: os documentos do fundo antigo e reservados (livros, periódicos e documentos antigos) são de acesso reservado, carecendo de autorização para consulta, a qual deve ser solicitado mediante pedido devidamente fundamentado e dirigido ao técnico superior de biblioteca e documentação. Estes documentos não são passíveis de empréstimo domiciliário e só podem ser reproduzidos mediante autorização prévia e com a indicação "reprodução autorizada pela Biblioteca Municipal Tomaz Ribeiro".
+c) Acesso reservado: os documentos do fundo antigo e reservados (livros, periódicos e documentos antigos) são de acesso reservado, carecendo de autorização para consulta, a qual deve ser solicitado mediante pedido devidamente fundamentado e dirigido ao técnico superior de biblioteca e documentação. Estes documentos não são passíveis de empréstimo domiciliário e só podem ser reproduzidos mediante autorização prévia e com a indicação "reprodução autorizada pela Biblioteca Municipal Tomaz [nome]".
 
 ###### Artigo 13.º — Consulta Local
 
@@ -559,7 +561,7 @@ d) Instalar programas de qualquer tipo sem autorização dos colaboradores da BM
 
 ###### Artigo 23.º — Serviços e Áreas Funcionais
 
-A Biblioteca Municipal Tomaz Ribeiro integra uma área de serviços ao público, de acesso livre e uma área de serviços internos, vedada aos utilizadores.
+A Biblioteca Municipal Tomaz [nome] integra uma área de serviços ao público, de acesso livre e uma área de serviços internos, vedada aos utilizadores.
 
 A - Serviços ao Público (Zona de Acesso Livre)
 

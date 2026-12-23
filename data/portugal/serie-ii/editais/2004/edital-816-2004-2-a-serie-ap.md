@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,8 +106,8 @@ Nos termos e para efeitos do disposto nos artigos 74.º, n.º 1, e 77.º, n.º 2
 
 Os cidadãos interessados dispõem do prazo de 45 dias úteis a contar da data de publicação no Diário da República do presente aviso, para formulação de sugestões, bem como apresentação de informações sobre quaisquer questões que entendam dever ser consideradas no âmbito da elaboração do processo de revisão.
 
-As sugestões ou outras informações supra referidas, devem ser apresentadas por escrito, devidamente fundamentadas, sempre que necessário acompanhadas de planta de localização, a solicitar na Câmara Municipal, e entregues no prazo acima referenciado na Secção de Obras Particulares da Câmara Municipal, nos dias úteis, desde as 9 horas às 12 horas e 30 minutos e das 14 horas às 17 horas e 30 minutos, pelo correio, por fax (273431075), ou por e-mail: pdm@cm-mdouro.pt
+As sugestões ou outras informações supra referidas, devem ser apresentadas por escrito, devidamente fundamentadas, sempre que necessário acompanhadas de planta de localização, a solicitar na Câmara Municipal, e entregues no prazo acima referenciado na Secção de Obras Particulares da Câmara Municipal, nos dias úteis, desde as 9 horas às 12 horas e 30 minutos e das 14 horas às 17 horas e 30 minutos, pelo correio, por fax ([número]), ou por e-mail: pdm@cm-mdouro.pt
 
-Quaisquer outras informações que se mostrem necessárias poderão ser obtidas no Gabinete Técnico Local de Miranda do Douro, ou através do telefone 273430022.
+Quaisquer outras informações que se mostrem necessárias poderão ser obtidas no Gabinete Técnico Local de Miranda do Douro, ou através do telefone [número].
 
 15 de Novembro de 2004. - O Presidente da Câmara, Manuel Rodrigo Martins.

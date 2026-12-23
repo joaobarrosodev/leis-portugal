@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2502963:por
 title: Deliberação n.º 1055/2010
 short_title: null
-summary: Cessação das funções de coordenação do Gabinete Médico-Legal da Figueira da Foz da licenciada Natividade do Rosário
-  Vale Caveiro Lemos da Silva
+summary: Cessação das funções de coordenação do Gabinete Médico-Legal da Figueira da Foz da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I. P., em sessão de 26 de Abril de 2010:
 
-Licenciada Natividade do Rosário Vale Caveiro Lemos da Silva - cessa a comissão de serviço como coordenadora do Gabinete Médico-Legal da Figueira da Foz, a seu pedido, com efeitos a partir de 30 de Abril de 2010.
+Licenciada [nome] - cessa a comissão de serviço como coordenadora do Gabinete Médico-Legal da Figueira da Foz, a seu pedido, com efeitos a partir de 30 de Abril de 2010.
 
 19 de Maio de 2010. - O Director do Departamento de Administração Geral, Carlos Dias.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 642/2000. - Por deliberação do conselho directivo do Centro Regional de Segurança Social do Alentejo de 14 de Março de 2000:
 
-Maria Bárbara Simão Pereira - contratada a termo certo, por seis meses, com início em 14 de Março de 2000, para o desempenho de funções técnicas superiores, área de serviço social.
+[nome] - contratada a termo certo, por seis meses, com início em 14 de Março de 2000, para o desempenho de funções técnicas superiores, área de serviço social.
 
-Ana Isabel Cruz Batista Raposo Lopes, Paula Alexandra Velhinho Simenta e Sandra de Jesus Carvalho Silveira - contratadas a termo certo, por seis meses, com início em 20 de Março de 2000, para o desempenho de funções técnicas superiores, área de serviço social.
+[nome], [nome] - contratadas a termo certo, por seis meses, com início em 20 de Março de 2000, para o desempenho de funções técnicas superiores, área de serviço social.
 
-Sandra Cristina Rebocho Fragoso - contratada a termo certo, por seis meses, com início em 20 de Março de 2000, para o desempenho de funções técnicas superiores de serviço social, no âmbito do PEPT.
+[nome] - contratada a termo certo, por seis meses, com início em 20 de Março de 2000, para o desempenho de funções técnicas superiores de serviço social, no âmbito do PEPT.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

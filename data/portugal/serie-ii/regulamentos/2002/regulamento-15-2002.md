@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ O Instituto de Seguros de Portugal, ao abrigo do disposto no artigo 4.º do seu 
 
 1 - É alterado o n.º 10 da norma regulamentar n.º 16/2001-R, de 21 de Novembro:
 
-"10 - O montante cobrado na Região Autónoma dos Açores correspondente à taxa a favor do SNB deverá ser depositado pelas empresas de seguros, à ordem do Serviço Regional de Protecção Civil e Bombeiros dos Açores, no decurso do segundo mês seguinte àquele em que se efectuar a cobrança, na conta n.º 95334995302 do Banco Comercial dos Açores."
+"10 - O montante cobrado na Região Autónoma dos Açores correspondente à taxa a favor do SNB deverá ser depositado pelas empresas de seguros, à ordem do Serviço Regional de Protecção Civil e Bombeiros dos Açores, no decurso do segundo mês seguinte àquele em que se efectuar a cobrança, na conta n.º [número] do Banco Comercial dos Açores."
 
 2 - Os mapas modelo SNB-A1/2 anexos à norma n.º 16/2001-R, de 21 de Novembro, são substituídos pelos modelos que se anexam.
 

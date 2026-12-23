@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,6 +114,6 @@ validation:
 
 3 - As candidaturas apresentadas após a publicação do [Aviso n.º 19294/2023](https://diariodarepublica.pt/dr/detalhe/aviso/19294-2023-222514912), publicado no Diário da República, 2.ª série, n.º 195, de 9 de outubro de 2023, dentro do prazo estabelecido pelo mesmo, serão consideradas para apreciação pelo júri do procedimento.
 
-23 de outubro de 2023. - O Chefe do Departamento de Recursos Humanos do Hospital das Forças Armadas, José Jorge de Sousa Marinho, Coronel de Infantaria.
+23 de outubro de 2023. - O Chefe do Departamento de Recursos Humanos do Hospital das Forças Armadas, [nome], Coronel de Infantaria.
 
 316985656

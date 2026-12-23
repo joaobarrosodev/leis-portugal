@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais TINF:
 
 Major:
 
-CAP TINF 064543-F, Luís Miguel Sardinha Caraças Bravo Cordeiro, BALUM.
+CAP TINF [número], [nome], BALUM.
 
-CAP TINF 064536-C, Vítor Manuel da Silva Viana Pinto, EMFA.
+CAP TINF [número], [nome], EMFA.
 
-CAP TINF 064542-H, Francisco José de Carvalho Cosme, DINFA.
+CAP TINF [número], [nome], DINFA.
 
 Preenchem as vagas em aberto no respectivo quadro especial criadas pelo despacho n.º 32/05/A, de 29 de Julho, do CEMFA.
 

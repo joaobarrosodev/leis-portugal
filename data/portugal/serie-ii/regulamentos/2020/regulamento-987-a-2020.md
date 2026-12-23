@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -438,7 +440,7 @@ c) Quando o licitante vencedor tenha efetuado o depósito nos termos do artigo 3
 
 1 - Os interessados podem solicitar esclarecimentos sobre quaisquer dúvidas surgidas na interpretação de quaisquer documentos conformadores do processo de leilão, dentro do prazo de apresentação das candidaturas e até ao oitavo dia após o início deste prazo.
 
-2 - Os pedidos de esclarecimento são dirigidos ao Presidente do Conselho de Administração da ANACOM e apresentados, por escrito e em língua portuguesa, por via eletrónica, para o endereço leilao-esclarecimentos@anacom.pt.
+2 - Os pedidos de esclarecimento são dirigidos ao Presidente do Conselho de Administração da ANACOM e apresentados, por escrito e em língua portuguesa, por via eletrónica, para o endereço [número].
 
 3 - Os esclarecimentos são prestados pelo Conselho de Administração da ANACOM, no prazo máximo de 3 dias, contado da data de receção referida no número anterior, e por via eletrónica, para o endereço de correio eletrónico que, para o efeito, deve ser indicado nos pedidos.
 
@@ -978,7 +980,7 @@ ii) Cobertura de 95 % de cada uma das autoestradas do país.
 
 iii) Cobertura de 85 % de cada um dos itinerários principais rodoviários do país.
 
-iv) Cobertura de 85 % da Estrada Nacional 1 e da Estrada Nacional 2.
+iv) Cobertura de 85 % da Estrada [morada] e da Estrada [morada].
 
 v) Cobertura de 95 % de cada um dos itinerários ferroviários incluídos no Corredor Atlântico, na parte relativa ao território nacional, da ligação Braga-Lisboa, da ligação Lisboa-Faro e das ligações urbanas e suburbanas de Lisboa e Porto.
 
@@ -1254,9 +1256,9 @@ O relatório ECC 254 "Operational guidelines for spectrum sharing to support the
 
 Para: Autoridade Nacional de Comunicações (ANACOM)
 
-Avenida José Malhoa, n.º 12
+Avenida [morada]
 
-1099-017 Lisboa
+[morada] Lisboa
 
 Garantia número [a preencher pelo Banco]
 
@@ -1282,9 +1284,9 @@ Modelo 2 de Garantia Bancária
 
 Para: Autoridade Nacional de Comunicações (ANACOM)
 
-Avenida José Malhoa, n.º 12
+Avenida [morada]
 
-1099-017 Lisboa
+[morada] Lisboa
 
 Garantia número [a preencher pelo Banco]
 
@@ -1338,9 +1340,9 @@ O presente Seguro-Caução entrará em vigor na data da sua emissão e permanece
 
 Para: Autoridade Nacional de Comunicações (ANACOM)
 
-Avenida José Malhoa, n.º 12
+Avenida [morada]
 
-1099-017 Lisboa
+[morada] Lisboa
 
 Garantia número [a preencher pelo Banco]
 
@@ -1756,7 +1758,7 @@ Setúbal - Elvas
 
 Lisboa - Pampilhosa
 
-Pampilhosa - Vilar Formoso
+Pampilhosa - [nome]
 
 Pampilhosa - Aveiro
 
@@ -1792,7 +1794,7 @@ Linha do Oeste (Cacém-Meleças)
 
 Linha do Alentejo (Barreiro-Pinhal Novo)
 
-Linha do Sul (Pinhal Novo-Setúbal/Praias Sado)
+Linha do Sul ([nome]/Praias Sado)
 
 Comboios urbanos e suburbanos do Porto
 
@@ -1820,11 +1822,11 @@ Linha do Oeste (Meleças-Figueira da Foz)
 
 Linha da Matinha
 
-Linha do Alentejo (Vendas Novas-Beja e Funcheira-Ourique)
+Linha do Alentejo (Vendas [nome])
 
 Linha de Évora
 
-Ramal Neves Corvo
+Ramal [nome]
 
 Linha do Algarve (Lagos-Tunes e Faro-Vila Real de Sto. António)
 
@@ -1876,7 +1878,7 @@ Concordância de Verride
 
 Concordância de Agualva
 
-Concordância de Águas de Moura
+Concordância de [nome]
 
 Concordância de Bombel
 
@@ -2342,6 +2344,6 @@ Vouzela
 
 59 - Viseu
 
-Fonte: INE Censos de 2011, CAOP 2013.
+Fonte: [nome] de 2011, CAOP 2013.
 
 313704952

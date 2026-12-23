@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 507/2001 (2.ª série)
 
-Edital n.º 507/2001 (2.ª série). - Referência CD-Q-10-DRH/2001. - A Doutora Maria Isabel Lobo de Alarcão e Silva Tavares, professora catedrática e reitora em exercício da Universidade de Aveiro, designada por despacho de 2 de Julho de 2001, de acordo com o disposto nos artigos 21.º, n.º 1, da [Lei n.º 108/88](https://diariodarepublica.pt/dr/detalhe/lei/108-1988-355494), de 24 de Setembro, e 13.º dos Estatutos da Universidade, publicados em anexo ao [Despacho Normativo n.º 52/89](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/52-1989-620717), de 21 de Junho, no uso da competência que lhe foi conferida pelo artigo 12.º dos Estatutos da Universidade de Aveiro, conjugado com o artigo 20.º da [Lei n.º 108/88](https://diariodarepublica.pt/dr/detalhe/lei/108-1988-355494), de 24 de Setembro, nos termos do disposto nos artigos 37.º e 38.º e nos n.os 2 e 3 do artigo 39.º do Estatuto da Carreira Docente Universitária, publicado em anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, faz saber que, pelo prazo de 30 dias contados do dia imediato àquele em que o presente edital for publicado no Diário da República, se abre concurso documental para o preenchimento de um lugar de professora catedrático do grupo/subgrupo 4, Matemática.
+Edital n.º 507/2001 (2.ª série). - Referência CD-Q-10-DRH/2001. - A Doutora [nome], professora catedrática e reitora em exercício da Universidade de Aveiro, designada por despacho de 2 de Julho de 2001, de acordo com o disposto nos artigos 21.º, n.º 1, da [Lei n.º 108/88](https://diariodarepublica.pt/dr/detalhe/lei/108-1988-355494), de 24 de Setembro, e 13.º dos Estatutos da Universidade, publicados em anexo ao [Despacho Normativo n.º 52/89](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/52-1989-620717), de 21 de Junho, no uso da competência que lhe foi conferida pelo artigo 12.º dos Estatutos da Universidade de Aveiro, conjugado com o artigo 20.º da [Lei n.º 108/88](https://diariodarepublica.pt/dr/detalhe/lei/108-1988-355494), de 24 de Setembro, nos termos do disposto nos artigos 37.º e 38.º e nos n.os 2 e 3 do artigo 39.º do Estatuto da Carreira Docente Universitária, publicado em anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, faz saber que, pelo prazo de 30 dias contados do dia imediato àquele em que o presente edital for publicado no Diário da República, se abre concurso documental para o preenchimento de um lugar de professora catedrático do grupo/subgrupo 4, Matemática.
 
 I - Requisitos gerais e especiais de admissão - em conformidade com o disposto nos artigos 40.º, 42.º e 43.º e no n.º 1 do artigo 44.º do Estatuto da Carreira Docente Universitária (ECDU), publicado em anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, poderão apresentar-se ao concurso:
 

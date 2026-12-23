@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,7 +166,7 @@ O plano de estudos do mestrado consta do anexo II a este regulamento, do qual fa
 
 Coordenação
 
-O mestrado será coordenado pela comissão científica da UCE de Ciências de Gestão e o seu coordenador científico será a Prof.ª Doutora Virgínia Trigo, cabendo-lhes as seguintes competências:
+O mestrado será coordenado pela comissão científica da UCE de Ciências de Gestão e o seu coordenador científico será a Prof.ª [nome], cabendo-lhes as seguintes competências:
 
 a) Ao coordenador científico:
 

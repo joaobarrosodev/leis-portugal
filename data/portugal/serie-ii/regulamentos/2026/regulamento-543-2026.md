@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,7 +166,7 @@ d) Caso o requerente ou requerentes não tenham idade para o recenseamento, deve
 
 ###### Artigo 7.º — Processo de Candidatura
 
-1 - A candidatura deve ser formalizada através de impresso próprio, fornecido gratuitamente aos interessados pela Junta da União de Freguesias de Areias de Vilar e Encourados, sita na Rua Central, n.º 933, 4755-043 Areias Vilar - Barcelos, entregue, presencialmente nas secretarias desta mesma Autarquia Local.
+1 - A candidatura deve ser formalizada através de impresso próprio, fornecido gratuitamente aos interessados pela Junta da União de Freguesias de Areias de Vilar e Encourados, sita na Rua Central, n.º 933, 4755-043 [nome] - Barcelos, entregue, presencialmente nas secretarias desta mesma Autarquia Local.
 
 2 - A candidatura deverá ser acompanhada com os seguintes documentos:
 

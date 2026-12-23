@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:905121098:por
 title: Despacho (extrato) n.º 1222/2025
 short_title: null
-summary: Nomeia Madalena Pé-Curto Figueira para exercer funções no Grupo Parlamentar do Bloco de Esquerda.
+summary: Nomeia [nome] para exercer funções no Grupo Parlamentar do Bloco de Esquerda.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Despacho (extrato) n.º 1222/2025
 
-Nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de julho, na sua atual redação, por despacho, datado de 6 de janeiro de 2025, do presidente do Grupo Parlamentar do Bloco de Esquerda, Deputado Fabian Figueiredo, é nomeada Madalena Pé-Leve Figueira, para o cargo de assessora, com efeitos a partir de 15 de janeiro de 2025.
+Nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela [Lei n.º 28/2003](https://diariodarepublica.pt/dr/detalhe/lei/28-2003-651724), de 30 de julho, na sua atual redação, por despacho, datado de 6 de janeiro de 2025, do presidente do Grupo Parlamentar do Bloco de Esquerda, Deputado [nome], é nomeada [nome], para o cargo de assessora, com efeitos a partir de 15 de janeiro de 2025.
 
 A nomeada fica autorizada a exercer atividades de docência e de investigação, em regime de tempo integral ou tempo parcial, em instituições de ensino superior, bem como exercer atividades compreendidas nas respetivas especialidades profissionais, nos termos das alíneas a) e b) do n.º 3 do artigo 7.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, com efeitos à data da nomeação.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 783/2003 (2.ª série)
 
-Edital n.º 783/2003 (2.ª série). - Concurso de acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde criados pela [Portaria n.º 505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho, para candidatos nas condições definidas no Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde para o ano lectivo de 2003-2004, aprovado pela [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro. - O licenciado João Esaú Toste Dinis, director da Escola Superior de Tecnologia da Saúde de Lisboa (ESTeSL), tendo em conta as deliberações do conselho científico da ESTeSL e para as vagas a aprovar por parte da tutela ministerial, faz saber que se encontra aberto concurso relativo ao ano lectivo de 2003-2004 para acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em tecnologias da saúde dos cursos abaixo discriminados (criados pela [Portaria n.º 505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho), nos termos da [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro, que aprovou o Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde:
+Edital n.º 783/2003 (2.ª série). - Concurso de acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde criados pela [Portaria n.º 505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho, para candidatos nas condições definidas no Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde para o ano lectivo de 2003-2004, aprovado pela [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro. - O licenciado [nome], director da Escola Superior de Tecnologia da Saúde de Lisboa (ESTeSL), tendo em conta as deliberações do conselho científico da ESTeSL e para as vagas a aprovar por parte da tutela ministerial, faz saber que se encontra aberto concurso relativo ao ano lectivo de 2003-2004 para acesso ao 2.º ciclo dos cursos bietápicos de licenciatura em tecnologias da saúde dos cursos abaixo discriminados (criados pela [Portaria n.º 505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho), nos termos da [Portaria n.º 3/2000](https://diariodarepublica.pt/dr/detalhe/portaria/3-2000-510269), de 4 de Janeiro, que aprovou o Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde:
 
 Análises Clínicas e de Saúde Pública;
 
@@ -410,19 +412,19 @@ Metro mais próximo - Estação do Oriente; comboios mais próximos - Estação 
 
 8 - Constituição do júri:
 
-Presidente - João Esaú Toste Dinis, director.
+Presidente - [nome], director.
 
 Vogais:
 
-Luísa Veiga, professora-adjunta.
+[nome], professora-adjunta.
 
-Anabela Graça, professora-adjunta.
+[nome], professora-adjunta.
 
-Dr.ª Manuela Madureira, secretária.
+Dr.ª [nome], secretária.
 
-Pedro Rebelo, assistente.
+[nome], assistente.
 
-Luís Lança, assistente.
+[nome], assistente.
 
 9 - Calendário escolar. - Datas de funcionamento do ano lectivo para os 2.ºs ciclos:
 

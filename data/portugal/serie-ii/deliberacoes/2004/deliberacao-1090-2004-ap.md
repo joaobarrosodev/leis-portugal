@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1090/2004 - AP. - Por deliberação de 11 de Março de 2004 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Adriana Filipa Ramos Azevedo Neves Silva, enfermeira - ratificado o contrato de trabalho a termo certo, celebrado pelo período de três meses com a Administração Regional de Saúde do Norte/Sub-Região de Saúde do Porto, Centro de Saúde da Póvoa de Varzim, com início em 12 de Dezembro de 2003.
+[nome], enfermeira - ratificado o contrato de trabalho a termo certo, celebrado pelo período de três meses com a Administração Regional de Saúde do Norte/Sub-Região de Saúde do Porto, Centro de Saúde da Póvoa de Varzim, com início em 12 de Dezembro de 2003.
 
 19 de Maio de 2004. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

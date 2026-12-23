@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1649/2003 - AP. - Por deliberação de 24 de Outubro de 2003 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Maria Celeste Dinis Estêvão - ratificada a renovação do CTTC, celebrado ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, com efeitos a 28 de Outubro de 2003, para o exercício de funções inerentes à categoria de motorista de ligeiros no Centro de Saúde da Figueira da Foz. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - ratificada a renovação do CTTC, celebrado ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, com efeitos a 28 de Outubro de 2003, para o exercício de funções inerentes à categoria de motorista de ligeiros no Centro de Saúde da Figueira da Foz. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 31 de Outubro de 2003. - O Coordenador, Fernando José Lopes de Almeida.

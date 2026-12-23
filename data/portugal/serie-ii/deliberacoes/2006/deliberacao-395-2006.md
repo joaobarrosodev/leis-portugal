@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,12 +96,12 @@ validation:
 
 # Deliberação n.º 395/2006
 
-Deliberação n.º 395/2006. - Considerando que o detentor de autorização de introdução no mercado (AIM) do medicamento Flurop (Fluorometolona) 1 mg/ml Colírio, em Portugal, a sociedade Dávi Farmacêutica, Lda., comunicou ao Instituto Nacional da Farmácia e do Medicamento (INFARMED) que durante o programa de estabilidade do medicamento para o lote A3127, validade 10/2008, detectou que o ensaio de doseamento não cumpre as especificações autorizadas em sede de AIM;
+Deliberação n.º 395/2006. - Considerando que o detentor de autorização de introdução no mercado (AIM) do medicamento Flurop (Fluorometolona) 1 mg/ml Colírio, em Portugal, a sociedade [nome], Lda., comunicou ao Instituto Nacional da Farmácia e do Medicamento (INFARMED) que durante o programa de estabilidade do medicamento para o lote A3127, validade 10/2008, detectou que o ensaio de doseamento não cumpre as especificações autorizadas em sede de AIM;
 
-Considerando que a sociedade Dávi Farmacêutica, Lda., confirmou ao INFARMED a intenção de proceder à recolha voluntária do lote em causa:
+Considerando que a sociedade [nome], Lda., confirmou ao INFARMED a intenção de proceder à recolha voluntária do lote em causa:
 
-Assim, por razões de precaução e zelo pela saúde pública, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 2, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, nos termos das disposições conjugadas do artigo 15.º, n.º 1, alínea d), do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, delibera ordenar a retirada do mercado do lote A3127, validade 10/2008, do medicamento Flurop (Fluorometolona) 1 mg/ml Colírio, Suspensão, cujo titular de AIM é a sociedade Dávi Farmacêutica, Lda., bem como comunicar às entidades envolvidas no circuito de distribuição deste medicamento a suspensão da sua comercialização.
+Assim, por razões de precaução e zelo pela saúde pública, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 2, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, nos termos das disposições conjugadas do artigo 15.º, n.º 1, alínea d), do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, delibera ordenar a retirada do mercado do lote A3127, validade 10/2008, do medicamento Flurop (Fluorometolona) 1 mg/ml Colírio, Suspensão, cujo titular de AIM é a sociedade [nome], Lda., bem como comunicar às entidades envolvidas no circuito de distribuição deste medicamento a suspensão da sua comercialização.
 
-A presente deliberação deve ser notificada à sociedade Dávi Farmacêutica, Lda.
+A presente deliberação deve ser notificada à sociedade [nome], Lda.
 
 9 de Março de 2006. - O Conselho de Administração: Hélder Mota Filipe, vice-presidente - Emília Alves da Silva, vogal - Fernando Bello, vogal.

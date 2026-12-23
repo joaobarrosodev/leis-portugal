@@ -1,7 +1,7 @@
 ---
 schema_version: '1.0'
 id: pt:dre:3579963:por
-title: Regulamento n.º 214-M/2007
+title: Regulamento n.º 214-M/[número]
 short_title: null
 summary: Regime de transição do curso de licenciatura em Línguas e Literaturas Modernas (variantes de Línguas Estrangeiras)
 jurisdiction: portugal
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
   errors: []
 ---
 
-# Regulamento n.º 214-M/2007
+# Regulamento n.º 214-M/[número]
 
 Nos termos da deliberação n.º 13/07 do senado universitário, aprovada em sessão de 31 de Maio de 2007, e ao abrigo do disposto no artigo 43.º do [Decreto-Lei n.º 42/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2005-606304), de 22 de Fevereiro, e do artigo 66.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de Março, e ainda no despacho n.º 6110/2007 (2.ª série), de 26 de Março, homologo o regime de transição do curso de licenciatura em Línguas e Literaturas Modernas (variantes de Línguas Estrangeiras) para o curso de licenciatura em Línguas, Literaturas e Culturas - variante de Línguas Estrangeiras (1.º ciclo) (registo n.º R/B-AD-470/2007), aprovado pelo conselho científico da Universidade Aberta, em 14 de Maio de 2007 (deliberação n.º 174/07).
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,9 +87,9 @@ validation:
 
 Declaração de rectificação n.º 2546/2010
 
-Por ter saído com inexactidão o aviso (extracto) n.º 24468/2010, publicado no Diário da República, 2.ª série, n.º 230, de 26 de Novembro de 2010, a p. 57834, referente à celebração de contrato por tempo indeterminado para o exercício de funções públicas com Catina Saloio Ribeiro Fonseca, para ocupação de um posto de trabalho na categoria e carreira de técnico superior, posição remuneratória 2, no mapa de pessoal deste Instituto - Centro Distrital de Setúbal, rectifica-se como se segue:
+Por ter saído com inexactidão o aviso (extracto) n.º 24468/2010, publicado no Diário da República, 2.ª série, n.º 230, de 26 de Novembro de 2010, a p. [número], referente à celebração de contrato por tempo indeterminado para o exercício de funções públicas com [nome], para ocupação de um posto de trabalho na categoria e carreira de técnico superior, posição remuneratória 2, no mapa de pessoal deste Instituto - Centro Distrital de Setúbal, rectifica-se como se segue:
 
-Onde se lê «Catina Saloio Ribeiro Fonseca» deve ler-se «Catina Saloio Ribeiro Faneca».
+Onde se lê «[nome]» deve ler-se «[nome]».
 
 26 de Novembro de 2010. - A Directora de Unidade de Gestão Administrativa de Recursos Humanos do Departamento de Recursos Humanos, Lurdes Lourenço.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,18 +99,18 @@ validation:
 
 # Despacho Conjunto n.º 60/2002
 
-Despacho conjunto n.º 60/2002. - Considerando que, ao abrigo da alínea a) do artigo 2.º e nos termos do disposto no artigo 3.º, ambos do [Decreto-Lei n.º 13/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-1997-533395), de 17 de Janeiro, e no n.º 1 do artigo 12.º do [Decreto-Lei n.º 493/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/493-1999-684843), de 18 de Novembro, em conjugação com os n.os 1 e 2 do artigo 2.º do [Decreto-Lei n.º 416/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/416-1999-667353), de 21 de Outubro, e pelo despacho conjunto n.º 553/2001, de 29 de Maio, publicado no Diário da República, 2.ª série, n.º 142, de 21 de Junho de 2001, foi afecta à Direcção-Geral da Administração Pública a agente Maria Manuela de Fátima de Jesus Babo;
+Despacho conjunto n.º 60/2002. - Considerando que, ao abrigo da alínea a) do artigo 2.º e nos termos do disposto no artigo 3.º, ambos do [Decreto-Lei n.º 13/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-1997-533395), de 17 de Janeiro, e no n.º 1 do artigo 12.º do [Decreto-Lei n.º 493/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/493-1999-684843), de 18 de Novembro, em conjugação com os n.os 1 e 2 do artigo 2.º do [Decreto-Lei n.º 416/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/416-1999-667353), de 21 de Outubro, e pelo despacho conjunto n.º 553/2001, de 29 de Maio, publicado no Diário da República, 2.ª série, n.º 142, de 21 de Junho de 2001, foi afecta à Direcção-Geral da Administração Pública a agente [nome];
 
-Considerando que o Instituto de Desenvolvimento e Inspecção das Condições de Trabalho requereu a integração de Maria Manuela de Fátima de Jesus Babo;
+Considerando que o Instituto de Desenvolvimento e Inspecção das Condições de Trabalho requereu a integração de [nome];
 
 Ao abrigo do disposto no n.º 1 do artigo 15.º do [Decreto-Lei n.º 493/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/493-1999-684843), de 18 de Novembro:
 
-Determina-se que seja integrada no quadro de pessoal do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho a técnica profissional principal Maria Manuela de Fátima de Jesus Babo, em lugar automaticamente criado para o efeito e a extinguir quando vagar, na seguinte situação jurídico-funcional:
+Determina-se que seja integrada no quadro de pessoal do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho a técnica profissional principal [nome], em lugar automaticamente criado para o efeito e a extinguir quando vagar, na seguinte situação jurídico-funcional:
 
 Nome ... Carreira/categoria de ingresso ... Escalão/índice (ver nota a)
 
-Maria Manuela de Fátima de Jesus Babo. ... Técnica profissional principal. ... 3/285
+[nome]. ... Técnica profissional principal. ... 3/285
 
 (nota a) Escala indiciária da categoria de técnico profissional especialista, nos termos da alínea b) do n.º 2 do artigo 2.º do [Decreto-Lei n.º 416/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/416-1999-667353), de 21 de Outubro.
 
-2 de Janeiro de 2002. - O Presidente do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho, (Assinatura ilegível.) - Pelo Director-Geral da Administração Pública, o Subdirector-Geral, J. E. Lopes Luís.
+2 de Janeiro de 2002. - O Presidente do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho, (Assinatura ilegível.) - Pelo Director-Geral da Administração Pública, o Subdirector-Geral, [nome].

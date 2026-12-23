@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,9 +118,9 @@ Quadro de oficiais TMMT:
 
 Coronel:
 
-TCOR TMMT Q (002891-G) Francisco António da Silva, RT.
+TCOR TMMT Q ([número]) [nome], RT.
 
-Preenche a vaga de COR TMMT que, nos termos do n.º 5 do artigo 166.º do EMFAR, se encontrava transitoriamente ocupada pelo TCOR TMMT (026002-K) Jorge Manuel de Oliveira, o qual passa a preencher a vaga de TCOR deixada em aberto por esta promoção.
+Preenche a vaga de COR TMMT que, nos termos do n.º 5 do artigo 166.º do EMFAR, se encontrava transitoriamente ocupada pelo TCOR TMMT ([número]) [nome], o qual passa a preencher a vaga de TCOR deixada em aberto por esta promoção.
 
 Conta a antiguidade e os efeitos administrativos desde 8 de Março de 2002.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Nos termos da alínea f) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 20/2021](
 
 deve ler-se:
 
-«Os encargos com a remuneração do designado são assegurados pelo Agrupamento de Escolas de Canedo e pelo orçamento do meu Gabinete, nos termos dos n.os 12 e 13 do artigo 13.º do mesmo decreto-lei.»
+«Os encargos com a remuneração do designado são assegurados pelo Agrupamento de Escolas [nome] e pelo orçamento do meu Gabinete, nos termos dos n.os 12 e 13 do artigo 13.º do mesmo decreto-lei.»
 
 2 - No n.º i da nota curricular, onde se lê:
 

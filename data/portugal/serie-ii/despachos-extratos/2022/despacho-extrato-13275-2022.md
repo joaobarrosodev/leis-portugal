@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:203474537:por
 title: Despacho (extrato) n.º 13275/2022
 short_title: null
-summary: Consolidação da mobilidade da técnica superior Berta Silvério do Instituto Politécnico de Santarém
+summary: Consolidação da mobilidade da técnica superior [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Despacho (extrato) n.º 13275/2022
 
-No uso da competência própria constante na alínea d) do n.º 2 do artigo 27.º dos Estatutos do IPSantarém, aprovados pelo [Despacho Normativo n.º 56/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/56-2008-3639904), de 23 de outubro, publicado no DR - 2.ª série N.º 214, de 4 de novembro, e por meu despacho de 29 de setembro de 2022, autorizo a consolidação da mobilidade interna na categoria da Técnica Superior Berta da Conceição Ramos Ribeiro Silvério, dos serviços centrais do Instituto Politécnico de Santarém, com efeitos a 18 de julho de 2022.
+No uso da competência própria constante na alínea d) do n.º 2 do artigo 27.º dos Estatutos do IPSantarém, aprovados pelo [Despacho Normativo n.º 56/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/56-2008-3639904), de 23 de outubro, publicado no DR - 2.ª série N.º 214, de 4 de novembro, e por meu despacho de 29 de setembro de 2022, autorizo a consolidação da mobilidade interna na categoria da Técnica Superior [nome], dos serviços centrais do Instituto Politécnico de Santarém, com efeitos a 18 de julho de 2022.
 
 7 de novembro de 2022. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João Miguel Raimundo Peres Moutão.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,9 +129,9 @@ validation:
 
 # Regulamento n.º 320/2022
 
-Regulamento de Utilização e de Funcionamento do Parque Municipal Alzira Cláudio
+Regulamento de Utilização e de Funcionamento do Parque Municipal Alzira [nome]
 
-Paulo Jorge Catalino de Almeida Ferraz, Presidente da Câmara Municipal de Carregal do Sal, torna público, nos termos e para os efeitos do artigo 139.º do Código do Procedimento Administrativo e do regime Jurídico das Autarquias locais, que a Assembleia Municipal, sob proposta da Câmara Municipal, aprovada na reunião ordinária realizada em 10 de fevereiro de 2022 e no uso das disposições constantes da alínea g) do n.º 1 do artigo 25.º, conjugado com a alínea k) do n.º 1 do artigo 33.º do anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovou o Regulamento de Utilização e de Funcionamento do Parque Municipal Alzira Cláudio, na sessão ordinária realizada em 25 de fevereiro de 2022.
+Paulo Jorge Catalino de Almeida Ferraz, Presidente da Câmara Municipal de Carregal do Sal, torna público, nos termos e para os efeitos do artigo 139.º do Código do Procedimento Administrativo e do regime Jurídico das Autarquias locais, que a Assembleia Municipal, sob proposta da Câmara Municipal, aprovada na reunião ordinária realizada em 10 de fevereiro de 2022 e no uso das disposições constantes da alínea g) do n.º 1 do artigo 25.º, conjugado com a alínea k) do n.º 1 do artigo 33.º do anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovou o Regulamento de Utilização e de Funcionamento do Parque Municipal Alzira [nome], na sessão ordinária realizada em 25 de fevereiro de 2022.
 
 O Regulamento ora aprovado, a seguir transcrito, não foi sujeito a audiência prévia dos interessados (apreciação pública), conforme n.º 3 do artigo 100.º do Código do Procedimento Administrativo, dado o caráter de urgência do mesmo e por não conter disposições que afetem de modo direto e imediato direitos e interesses legalmente protegidos.
 
@@ -141,15 +143,15 @@ Preâmbulo
 
 Com o objetivo de contribuir para o desenvolvimento ambientalmente sustentado do Concelho, o Município de Carregal do Sal tem apostado na criação, promoção e preservação de parques e espaços ajardinados, constituindo um imperativo coletivo harmonizar a utilização desses mesmos parques, onde direitos e deveres possam ser o mote sem quaisquer sobressaltos associados.
 
-O presente Regulamento Municipal visa estabelecer regras e condutas do usufruto coletivo do Parque Municipal Alzira Cláudio, fomentando regras de convivência, respeito e socialização entre todos os utilizadores, quer estes sejam munícipes do Concelho de Carregal do Sal, quer estes sejam apenas visitantes ocasionais.
+O presente Regulamento Municipal visa estabelecer regras e condutas do usufruto coletivo do Parque Municipal Alzira [nome], fomentando regras de convivência, respeito e socialização entre todos os utilizadores, quer estes sejam munícipes do Concelho de Carregal do Sal, quer estes sejam apenas visitantes ocasionais.
 
-Trazer à colação a recordação do já longínquo ano de 1986, quando, através de protocolo celebrado entre as partes, a benemérita Maria Alzira Azevedo Cláudio doou ao Município de Carregal do Sal o terreno na altura considerado como um "pulmão verde" da Vila Sede, para anos mais tarde e em data recente se concretizar uma obra emblemática e de singular qualidade.
+Trazer à colação a recordação do já longínquo ano de 1986, quando, através de protocolo celebrado entre as partes, a benemérita [nome] doou ao Município de Carregal do Sal o terreno na altura considerado como um "pulmão verde" da Vila Sede, para anos mais tarde e em data recente se concretizar uma obra emblemática e de singular qualidade.
 
-É indelével o gesto altruísta e desinteressado da doadora que ficará para sempre associado ao Parque Municipal Alzira Cláudio.
+É indelével o gesto altruísta e desinteressado da doadora que ficará para sempre associado ao Parque Municipal Alzira [nome].
 
 Pretende-se, pois, com o presente normativo dar suporte à referida utilização, sem descurar a conservação do coberto vegetal e das árvores existentes, dos equipamentos e das infraestruturas que, no seu todo, urge preservar, a par do incremento das boas práticas amigas do convívio e do Ambiente.
 
-É incontornável que se deve promover a definição de normas orientadoras e princípios reguladores de utilização e fruição do Parque Municipal Alzira Cláudio e das suas valências, independentemente da natureza das atividades a levar a efeito, lúdicas e/ou desportivas, individuais e/ou coletivas, espetáculos de natureza artística ou outras, não excluindo a entrada e permanência de animais de companhia/estimação.
+É incontornável que se deve promover a definição de normas orientadoras e princípios reguladores de utilização e fruição do Parque Municipal Alzira [nome] e das suas valências, independentemente da natureza das atividades a levar a efeito, lúdicas e/ou desportivas, individuais e/ou coletivas, espetáculos de natureza artística ou outras, não excluindo a entrada e permanência de animais de companhia/estimação.
 
 É inquestionável que os equipamentos coletivos municipais disponibilizados às populações assumem um papel determinante e decisivo na saúde, bem-estar e participação coletiva das comunidades locais em múltiplos aspetos do seu dia-a-dia.
 
@@ -161,7 +163,7 @@ De salientar que o regime jurídico de gestão do arvoredo urbano, aprovado pela
 
 Por se tratar de um Regulamento cuja elaboração e aprovação tem natureza urgente, incide sobre um espaço de recreio e lazer há muito inaugurado e há muito ao serviço das populações, em que as normas agora elaboradas estão consonantes com a prática seguida e não contém, no que à parte normativa diz respeito, a imposição e a afetação de modo direto e imediato de direitos ou interesses legalmente protegidos dos cidadãos, foi proposta a dispensa da realização da audiência prévia, com enquadramento no n.º 3 do artigo 100.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro.
 
-Face ao que antecede, de harmonia com o disposto nos artigos 112.º, n.º 7, 235.º, n.º 2 e 241.º da Constituição da República Portuguesa, em execução das atribuições e competências constantes do artigo 25.º, n.º 1, alínea g), conjugado com o artigo 33.º, n.º 1, alínea qq), ambos do anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, é elaborado o presente Regulamento de Utilização e de Funcionamento do Parque Municipal Alzira Cláudio, que, sob proposta da Câmara, aprovada na reunião ordinária realizada em 10 de fevereiro de 2022, foi submetido à Assembleia Municipal para efeitos de aprovação, o que ocorreu na sua sessão ordinária de 25 de fevereiro de 2022.
+Face ao que antecede, de harmonia com o disposto nos artigos 112.º, n.º 7, 235.º, n.º 2 e 241.º da Constituição da República Portuguesa, em execução das atribuições e competências constantes do artigo 25.º, n.º 1, alínea g), conjugado com o artigo 33.º, n.º 1, alínea qq), ambos do anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, é elaborado o presente Regulamento de Utilização e de Funcionamento do Parque Municipal Alzira [nome], que, sob proposta da Câmara, aprovada na reunião ordinária realizada em 10 de fevereiro de 2022, foi submetido à Assembleia Municipal para efeitos de aprovação, o que ocorreu na sua sessão ordinária de 25 de fevereiro de 2022.
 
 Lei Habilitante
 
@@ -179,9 +181,9 @@ c) Na [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499
 
 ###### Artigo 1.º — Objeto
 
-1 - O presente Regulamento tem por objeto estabelecer um conjunto de normas e condições de funcionamento que regulem o funcionamento e a utilização do Parque Municipal Alzira Cláudio, doravante também designado apenas por Parque Municipal ou Parque, localizado na Vila de Carregal do Sal, que é propriedade e se encontra sob gestão direta do Município de Carregal do Sal.
+1 - O presente Regulamento tem por objeto estabelecer um conjunto de normas e condições de funcionamento que regulem o funcionamento e a utilização do Parque Municipal Alzira [nome], doravante também designado apenas por Parque Municipal ou Parque, localizado na Vila de Carregal do Sal, que é propriedade e se encontra sob gestão direta do Município de Carregal do Sal.
 
-2 - O Regulamento aplica-se a todas as áreas, equipamentos e valências do Parque Municipal Alzira Cláudio, constituindo obrigação dos utentes o cumprimento dessas mesmas normas e condições.
+2 - O Regulamento aplica-se a todas as áreas, equipamentos e valências do Parque Municipal Alzira [nome], constituindo obrigação dos utentes o cumprimento dessas mesmas normas e condições.
 
 ###### Artigo 2.º — Atribuições
 
@@ -193,7 +195,7 @@ c) Na [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499
 
 1 - Nos termos do artigo 33.º, n.º 1, alínea qq, do anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, compete à Câmara Municipal administrar os bens do domínio público municipal, exercendo as competências legalmente confiadas para o prosseguimento normal da sua atribuição nesta matéria.
 
-2 - Em obediência ao número anterior, as regras de abertura, encerramento, utilização de bens do domínio público, utilização de equipamentos, entre outros, do Parque Municipal Alzira Cláudio, são especialmente balizados por este Regulamento Municipal, sem embargo, quanto à sua complementaridade e operacionalização, pelas competências dos órgãos do Município de Carregal do Sal que estes têm por obrigação exercer.
+2 - Em obediência ao número anterior, as regras de abertura, encerramento, utilização de bens do domínio público, utilização de equipamentos, entre outros, do Parque Municipal Alzira [nome], são especialmente balizados por este Regulamento Municipal, sem embargo, quanto à sua complementaridade e operacionalização, pelas competências dos órgãos do Município de Carregal do Sal que estes têm por obrigação exercer.
 
 3 - É da responsabilidade direta da Câmara Municipal a verificação do cumprimento das regras e disposições regulamentares de utilização dos espaços e suas valências do Parque Municipal, sem prejuízo da missão da Guarda Nacional Republicana, entidade à qual a Câmara Municipal poderá pedir apoio, sempre que se mostre necessário.
 
@@ -201,11 +203,11 @@ c) Na [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499
 
 ###### Artigo 4.º — Utentes
 
-Para efeitos do presente Regulamento, os utentes do Parque Municipal Alzira Cláudio são todas as pessoas singulares e coletivas que possam utilizar ou usufruir dos respetivos espaços e das valências nele instalados.
+Para efeitos do presente Regulamento, os utentes do Parque Municipal Alzira [nome] são todas as pessoas singulares e coletivas que possam utilizar ou usufruir dos respetivos espaços e das valências nele instalados.
 
 ###### Artigo 5.º — Horário de funcionamento
 
-1 - O Parque Municipal Alzira Cláudio está aberto todo o ano e em todos os dias da semana, adotando dois horários distintos: o horário de inverno e o horário de verão.
+1 - O Parque Municipal Alzira [nome] está aberto todo o ano e em todos os dias da semana, adotando dois horários distintos: o horário de inverno e o horário de verão.
 
 2 - O horário de inverno decorre de 1 de novembro a 31 de março, das 10 horas às 21 horas de todos os dias da semana.
 
@@ -217,7 +219,7 @@ Para efeitos do presente Regulamento, os utentes do Parque Municipal Alzira Clá
 
 2 - Excetua-se do disposto no número anterior, o espaço atualmente concessionado correspondente ao bar e a eventual cobrança de taxas devidas pela utilização dos campos de jogos, que no âmbito da alteração da Tabela de Taxas, Licenças e Prestação de Serviços, será objeto de apreciação casuística e devidamente fundamentada.
 
-3 - Não obstante o expendido no artigo anterior, os espaços e as valências do Parque Municipal Alzira Cláudio poderão ser encerrados, temporariamente, para a realização de trabalhos de conservação, manutenção e restauro, ou outras ações consideradas prementes e necessárias, sempre que se verifique tal necessidade.
+3 - Não obstante o expendido no artigo anterior, os espaços e as valências do Parque Municipal Alzira [nome] poderão ser encerrados, temporariamente, para a realização de trabalhos de conservação, manutenção e restauro, ou outras ações consideradas prementes e necessárias, sempre que se verifique tal necessidade.
 
 4 - Os utentes do Parque deverão ser portadores, nos termos da lei em vigor, do documento de identificação civil válido ou de outro documento que legalmente o substitua.
 
@@ -229,7 +231,7 @@ Para efeitos do presente Regulamento, os utentes do Parque Municipal Alzira Clá
 
 ###### Artigo 7.º — Deveres gerais dos utentes
 
-1 - Os utentes do Parque Municipal Alzira Cláudio encontram-se obrigados ao cumprimento do presente Regulamento e demais normas que venham a ser elaboradas e aprovadas.
+1 - Os utentes do Parque Municipal Alzira [nome] encontram-se obrigados ao cumprimento do presente Regulamento e demais normas que venham a ser elaboradas e aprovadas.
 
 2 - São deveres gerais de todos os utentes, para além dos previstos em outros regulamentos em vigor:
 
@@ -257,7 +259,7 @@ f) O respeito e zelo pela manutenção continuada da higiene e limpeza do Parque
 
 ###### Artigo 8.º — Seguros
 
-1 - Em caso de acidente, os utentes e visitantes do Parque Municipal Alzira Cláudio estão abrangidos por seguro de responsabilidade civil geral, no que possa ser imputável ao Município de Carregal do Sal nos termos da Lei Civil, designadamente dos artigos 483.º e seguintes do Código Civil e da [Lei n.º 67/2007](https://diariodarepublica.pt/dr/detalhe/lei/67-2007-628004), de 31 de dezembro, na sua redação atual.
+1 - Em caso de acidente, os utentes e visitantes do Parque Municipal Alzira [nome] estão abrangidos por seguro de responsabilidade civil geral, no que possa ser imputável ao Município de Carregal do Sal nos termos da Lei Civil, designadamente dos artigos 483.º e seguintes do Código Civil e da [Lei n.º 67/2007](https://diariodarepublica.pt/dr/detalhe/lei/67-2007-628004), de 31 de dezembro, na sua redação atual.
 
 2 - Os utilizadores do parque infantil e dos campos de jogos beneficiam, ainda, de um seguro de acidentes pessoais, nos termos e para os efeitos do [Decreto-Lei n.º 10/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2009-397323), de 12 de janeiro, sem prejuízo da faculdade da sua aplicabilidade aos restantes espaços e valências do Parque Municipal.
 
@@ -265,7 +267,7 @@ f) O respeito e zelo pela manutenção continuada da higiene e limpeza do Parque
 
 ###### Artigo 9.º — Interdições/proibições
 
-1 - No Parque Municipal Alzira Cláudio são interditas/proibidas as seguintes ações:
+1 - No Parque Municipal Alzira [nome] são interditas/proibidas as seguintes ações:
 
 a) Cortar quaisquer árvores ou arbustos;
 
@@ -281,9 +283,9 @@ f) Depositar, ainda que temporariamente, quaisquer objetos ou materiais nos espa
 
 g) Ocupar ou utilizar os espaços para o exercício de quaisquer atividades ou serviços, mesmo a título gratuito ou ocasional, ainda que temporária ou transitoriamente, sem previsão regulamentar nas disposições do presente Regulamento;
 
-h) Efetuar qualquer tipo de pintura ou sinalética nos diversos dispositivos existentes no Parque Municipal Alzira Cláudio.
+h) Efetuar qualquer tipo de pintura ou sinalética nos diversos dispositivos existentes no Parque Municipal Alzira [nome].
 
-2 - São ainda interditas/proibidas no Parque Municipal Alzira Cláudio, designadamente as seguintes ações:
+2 - São ainda interditas/proibidas no Parque Municipal Alzira [nome], designadamente as seguintes ações:
 
 a) Entrar e circular com qualquer tipo de veículo, excetuando-se:
 
@@ -349,7 +351,7 @@ s) Difundir música ou produzir ruído que perturbe os restantes utentes.
 
 ###### Artigo 11.º — Finalidade
 
-1 - O anfiteatro é uma valência do Parque Municipal Alzira Cláudio e destina-se, preferencialmente, a acolher iniciativas e eventos em espaço aberto e ar livre do Movimento Associativo Concelhio, mormente de natureza cultural, teatral, musical, recreativa e de lazer, proporcionando um salutar convívio comunitário.
+1 - O anfiteatro é uma valência do Parque Municipal Alzira [nome] e destina-se, preferencialmente, a acolher iniciativas e eventos em espaço aberto e ar livre do Movimento Associativo Concelhio, mormente de natureza cultural, teatral, musical, recreativa e de lazer, proporcionando um salutar convívio comunitário.
 
 2 - O anfiteatro poderá ainda ser utilizado para iniciativas institucionais e político-partidárias, visando o debate sobre temas nacionais e internacionais que se considerem oportunos, proporcionando a informação, o esclarecimento, o debate institucional, cívico e democrático.
 
@@ -359,7 +361,7 @@ s) Difundir música ou produzir ruído que perturbe os restantes utentes.
 
 ###### Artigo 12.º — Horário de funcionamento
 
-O horário de funcionamento do anfiteatro, acompanha o horário do Parque Municipal Alzira Cláudio, sendo que os eventos suscetíveis de provocar atividade ruidosa ficam condicionados aos limites da Lei Geral do Ruído, quer em termos de ruído propriamente dito, quer em termos de limite de horário.
+O horário de funcionamento do anfiteatro, acompanha o horário do Parque Municipal Alzira [nome], sendo que os eventos suscetíveis de provocar atividade ruidosa ficam condicionados aos limites da Lei Geral do Ruído, quer em termos de ruído propriamente dito, quer em termos de limite de horário.
 
 ###### Artigo 13.º — Pedidos de utilização
 
@@ -415,13 +417,13 @@ b) Classes ou grupos promovidos e ou apoiados pelo Agrupamento de Escolas de Car
 
 ###### Artigo 15.º — Horário de funcionamento
 
-O horário de funcionamento do parque infantil, acompanha o horário do Parque Municipal Alzira Cláudio.
+O horário de funcionamento do parque infantil, acompanha o horário do Parque Municipal Alzira [nome].
 
 #### SECÇÃO III — Parque de merendas
 
 ###### Artigo 16.º — Finalidade
 
-1 - Faz parte integrante do Parque Municipal Alzira Cláudio, uma zona designada por parque de merendas, composto por grelhadores, mesas e bancos.
+1 - Faz parte integrante do Parque Municipal Alzira [nome], uma zona designada por parque de merendas, composto por grelhadores, mesas e bancos.
 
 2 - Os utentes podem usufruir livre e gratuitamente desta zona, para a realização dos seus convívios gastronómicos com familiares e amigos, permanecendo o tempo que entendam por necessário, sem quaisquer condicionalismos, estando, no entanto, obrigados ao cumprimento das respetivas disposições dos artigos 7.º e 9.º do presente Regulamento e do mencionado nos números seguintes.
 
@@ -441,7 +443,7 @@ c) Varrer ou amontoar detritos no interior do Parque.
 
 ###### Artigo 17.º — Horário de funcionamento
 
-1 - O horário de funcionamento do parque de merendas, acompanha o horário do Parque Municipal Alzira Cláudio, mas a sua utilização no final do dia não pode ultrapassar as 20 horas no horário de inverno e as 22 horas no horário de verão.
+1 - O horário de funcionamento do parque de merendas, acompanha o horário do Parque Municipal Alzira [nome], mas a sua utilização no final do dia não pode ultrapassar as 20 horas no horário de inverno e as 22 horas no horário de verão.
 
 2 - Aplica-se à utilização desta valência o preceituado no n.º 5 do artigo 13.º deste Regulamento, constituindo especial obrigação do trabalhador da Câmara Municipal que estiver de serviço fazer cumprir a norma em apreço.
 
@@ -451,7 +453,7 @@ c) Varrer ou amontoar detritos no interior do Parque.
 
 ###### Artigo 18.º — Polidesportivo/campo de jogos
 
-O polidesportivo, também designado por campo de jogos, encontra-se instalado numa zona envolvente de arvoredo e é uma das valências do Parque Municipal Alzira Cláudio, capaz de responder e proporcionar aos seus utilizadores, recreação e entretimento, essencialmente nas modalidades de ténis, andebol, basquetebol, voleibol, badminton e futsal.
+O polidesportivo, também designado por campo de jogos, encontra-se instalado numa zona envolvente de arvoredo e é uma das valências do Parque Municipal Alzira [nome], capaz de responder e proporcionar aos seus utilizadores, recreação e entretimento, essencialmente nas modalidades de ténis, andebol, basquetebol, voleibol, badminton e futsal.
 
 ###### Artigo 19.º — Tipos de atividades
 
@@ -509,7 +511,7 @@ g) Preenchimento e consentimento do termo de responsabilidade que assegure o cum
 
 ###### Artigo 23.º — Seguro de acidentes pessoais
 
-1 - O polidesportivo ou campo de jogos insere-se na apólice de seguro aplicável ao Parque Municipal Alzira Cláudio, a que se refere o artigo 8.º deste Regulamento e da legislação em vigor, designadamente do [Decreto-Lei n.º 10/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2009-397323), de 12 de janeiro.
+1 - O polidesportivo ou campo de jogos insere-se na apólice de seguro aplicável ao Parque Municipal Alzira [nome], a que se refere o artigo 8.º deste Regulamento e da legislação em vigor, designadamente do [Decreto-Lei n.º 10/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2009-397323), de 12 de janeiro.
 
 2 - Caso as entidades/pessoas requerentes e/ou utilizadores já estiverem abrangidos por contrato de seguro que cubra os riscos de acidentes pessoais, devem os mesmos declarar a assunção de tais responsabilidades no ato de reserva do espaço desportivo, apresentando o respetivo documento comprovativo.
 
@@ -533,7 +535,7 @@ As entidades/pessoas requerentes e/ou utilizadores do campo de jogos são civilm
 
 ###### Artigo 26.º — Horário de funcionamento
 
-O horário de funcionamento do polidesportivo, acompanha o horário do Parque Municipal Alzira Cláudio, mas a sua utilização no final do dia não pode ultrapassar as 20 horas no horário de inverno e as 22 horas no horário de verão.
+O horário de funcionamento do polidesportivo, acompanha o horário do Parque Municipal Alzira [nome], mas a sua utilização no final do dia não pode ultrapassar as 20 horas no horário de inverno e as 22 horas no horário de verão.
 
 ###### Artigo 27.º — Publicidade temporária
 
@@ -557,7 +559,7 @@ d) Utilizar patins ou outro equipamento que contenha rodas.
 
 ###### Artigo 29.º — Finalidade
 
-1 - O Parque Municipal Alzira Cláudio está dotado de dois minicampos de streetbasket, compostos de duas tabelas distintas, cada uma com garrafão, capazes de responder e proporcionar aos seus utilizadores, recreação e entretimento na modalidade de basquetebol.
+1 - O Parque Municipal Alzira [nome] está dotado de dois minicampos de streetbasket, compostos de duas tabelas distintas, cada uma com garrafão, capazes de responder e proporcionar aos seus utilizadores, recreação e entretimento na modalidade de basquetebol.
 
 2 - Aplicam-se, com as necessárias adaptações, aos minicampos de streetbasket as disposições dos artigos 18.º a 28.º do presente Regulamento.
 
@@ -567,13 +569,13 @@ d) Utilizar patins ou outro equipamento que contenha rodas.
 
 ###### Artigo 30.º — Finalidade
 
-1 - O circuito de manutenção é uma valência do Parque Municipal Alzira Cláudio, que tem como propósito essencial permitir aos utilizadores, em contexto individualizado, a prática de exercício físico, num tempo em que o sedentarismo provoca problemas de saúde.
+1 - O circuito de manutenção é uma valência do Parque Municipal Alzira [nome], que tem como propósito essencial permitir aos utilizadores, em contexto individualizado, a prática de exercício físico, num tempo em que o sedentarismo provoca problemas de saúde.
 
 2 - Tem como objetivos essenciais criar as melhores condições para o exercício físico, incentivar a sua prática regular e promover hábitos de vida ativos.
 
 ###### Artigo 31.º — Horário de funcionamento
 
-O horário de funcionamento do circuito de manutenção, acompanha o horário do Parque Municipal Alzira Cláudio.
+O horário de funcionamento do circuito de manutenção, acompanha o horário do Parque Municipal Alzira [nome].
 
 ###### Artigo 32.º — Utilização
 
@@ -605,7 +607,7 @@ d) Grupos ou pessoas.
 
 ###### Artigo 34.º — Horário de funcionamento
 
-1 - O horário de funcionamento da zona para utilização de bicicletas, skates e trotinetes, acompanha o horário do Parque Municipal Alzira Cláudio, mas a sua utilização no final do dia não pode ultrapassar as 20 horas no horário de inverno e as 22 horas no horário de verão.
+1 - O horário de funcionamento da zona para utilização de bicicletas, skates e trotinetes, acompanha o horário do Parque Municipal Alzira [nome], mas a sua utilização no final do dia não pode ultrapassar as 20 horas no horário de inverno e as 22 horas no horário de verão.
 
 2 - Aplica-se à utilização desta valência o preceituado no n.º 5 do artigo 13.º deste Regulamento, constituindo especial obrigação do trabalhador da Câmara Municipal que estiver de serviço fazer cumprir a norma em apreço.
 
@@ -613,7 +615,7 @@ d) Grupos ou pessoas.
 
 ###### Artigo 35.º — Funcionamento
 
-1 - O bar do Parque Municipal Alzira Cláudio é constituído pelas instalações do bar propriamente dito e por uma zona designada por esplanada.
+1 - O bar do Parque Municipal Alzira [nome] é constituído pelas instalações do bar propriamente dito e por uma zona designada por esplanada.
 
 2 - O bar do Parque Municipal encontra-se concessionado e o seu funcionamento é regulado pelas disposições do [Decreto-Lei n.º 10/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), de 16 de janeiro, que aprovou o regime jurídico de acesso e exercício de atividades de comércio, serviços e restauração.
 
@@ -625,9 +627,9 @@ d) Grupos ou pessoas.
 
 ###### Artigo 36.º — Enquadramento e princípios
 
-1 - As árvores e espaços verdes que fazem parte integrante do Parque Municipal Alzira Cláudio são bens do domínio público municipal e contribuem para o "pulmão verde" da Vila Sede de Carregal do Sal.
+1 - As árvores e espaços verdes que fazem parte integrante do Parque Municipal Alzira [nome] são bens do domínio público municipal e contribuem para o "pulmão verde" da Vila Sede de Carregal do Sal.
 
-2 - A Câmara Municipal de Carregal do Sal está vinculada ao regime jurídico de gestão do arvoredo urbano, aprovado pela [Lei n.º 59/2021](https://diariodarepublica.pt/dr/detalhe/lei/59-2021-169780050), de 18 de agosto e aos princípios gerais que lhe estão associados, aplicável, no caso em apreço, às árvores e coberto vegetal existente no Parque Municipal Alzira Cláudio.
+2 - A Câmara Municipal de Carregal do Sal está vinculada ao regime jurídico de gestão do arvoredo urbano, aprovado pela [Lei n.º 59/2021](https://diariodarepublica.pt/dr/detalhe/lei/59-2021-169780050), de 18 de agosto e aos princípios gerais que lhe estão associados, aplicável, no caso em apreço, às árvores e coberto vegetal existente no Parque Municipal Alzira [nome].
 
 ###### Artigo 37.º — Proibições
 
@@ -639,7 +641,7 @@ Para além das obrigações e interdições/proibições genéricas, constantes 
 
 ###### Artigo 38.º — Permissão de entrada
 
-1 - É permitida a entrada no Parque Municipal Alzira Cláudio de animais de companhia/estimação (cães e gatos) e a sua permanência, desde a abertura até ao encerramento do Parque.
+1 - É permitida a entrada no Parque Municipal Alzira [nome] de animais de companhia/estimação (cães e gatos) e a sua permanência, desde a abertura até ao encerramento do Parque.
 
 2 - Qualquer ocorrência de conflitos entre os animais de estimação é da responsabilidade exclusiva dos seus detentores ou tratadores.
 
@@ -695,7 +697,7 @@ g) Tosa inu.
 
 ###### Artigo 42.º — Parque canino
 
-1 - No Parque Municipal Alzira Cláudio está previsto um espaço, designado por parque canino, especialmente destinado à libertação dos cães, de modo a proporcionar mais bem-estar e conforto para animais devidamente socializados com outros e ou pessoas.
+1 - No Parque Municipal Alzira [nome] está previsto um espaço, designado por parque canino, especialmente destinado à libertação dos cães, de modo a proporcionar mais bem-estar e conforto para animais devidamente socializados com outros e ou pessoas.
 
 2 - O disposto no número antecedente não é aplicável aos cães perigosos ou potencialmente perigosos, referenciados no artigo 41.º do presente Regulamento, pelo que estes não poderão aceder ao parque canino.
 
@@ -705,7 +707,7 @@ g) Tosa inu.
 
 ###### Artigo 43.º — Processo de remoção de dejetos de animais
 
-1 - Os detentores ou tratadores de animais devem proceder à limpeza e remoção imediata dos dejetos produzidos por estes animais no Parque Municipal Alzira Cláudio.
+1 - Os detentores ou tratadores de animais devem proceder à limpeza e remoção imediata dos dejetos produzidos por estes animais no Parque Municipal Alzira [nome].
 
 2 - Os dejetos de animais devem, aquando da sua limpeza e remoção, ser devidamente acondicionados de forma hermética, nomeadamente em sacos de plástico, para evitar qualquer género de insalubridade.
 
@@ -743,19 +745,19 @@ A verificação do cumprimento deste Regulamento compete aos serviços da Câmar
 
 ###### Artigo 47.º — Sanções acessórias
 
-1 - Qualquer utente, cujo comportamento seja perturbador do normal funcionamento do Parque Municipal Alzira Cláudio, poderá ser obrigado a sair.
+1 - Qualquer utente, cujo comportamento seja perturbador do normal funcionamento do Parque Municipal Alzira [nome], poderá ser obrigado a sair.
 
-2 - A violação reiterada do cumprimento das normas do presente Regulamento será suscetível de originar a sanção acessória de restrição de entrada e permanência no Parque Municipal Alzira Cláudio, por um período não inferior a 30 dias e não superior a 180 dias.
+2 - A violação reiterada do cumprimento das normas do presente Regulamento será suscetível de originar a sanção acessória de restrição de entrada e permanência no Parque Municipal Alzira [nome], por um período não inferior a 30 dias e não superior a 180 dias.
 
 ### CAPÍTULO VII — Disposições Finais
 
 ###### Artigo 48.º — Taxas
 
-Como incremento da utilização do Parque Municipal Alzira Cláudio e tendo em conta que a situação pós pandémica só ocorrerá nos próximos meses, as taxas previstas no artigo 67.º da Tabela de Taxas em vigor, não serão cobradas e serão estudadas, em sede da alteração regulamentar a levar a efeito durante o corrente ano de 2022, os valores a aplicar.
+Como incremento da utilização do Parque Municipal Alzira [nome] e tendo em conta que a situação pós pandémica só ocorrerá nos próximos meses, as taxas previstas no artigo 67.º da Tabela de Taxas em vigor, não serão cobradas e serão estudadas, em sede da alteração regulamentar a levar a efeito durante o corrente ano de 2022, os valores a aplicar.
 
 ###### Artigo 49.º — Publicidade
 
-Face a eventuais interessados, poderão vir a ser autorizadas formas de publicidade no Parque Municipal Alzira Cláudio, no estrito cumprimento dos princípios que norteiam a ação da Administração Pública e do Regulamento Municipal de Ocupação de Espaço Público e Publicidade do Município de Carregal do Sal.
+Face a eventuais interessados, poderão vir a ser autorizadas formas de publicidade no Parque Municipal Alzira [nome], no estrito cumprimento dos princípios que norteiam a ação da Administração Pública e do Regulamento Municipal de Ocupação de Espaço Público e Publicidade do Município de Carregal do Sal.
 
 ###### Artigo 50.º — Omissões
 

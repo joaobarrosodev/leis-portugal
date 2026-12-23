@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ O presente regulamento tem por objeto estabelecer as regras a que deve obedecer 
 
 3 - A memória descritiva deverá referir obrigatoriamente o tipo ou tipos de material utilizados, a técnica de construção, o prazo e o custo estimados de execução da obra.
 
-4 - Quaisquer outros esclarecimentos adicionais deverão ser dirigidos a: gab.presidente@cm-grandola.pt.
+4 - Quaisquer outros esclarecimentos adicionais deverão ser dirigidos a: [número].
 
 ###### Artigo 4.º — Participação
 
@@ -202,7 +204,7 @@ O artista cujo projeto tenha sido selecionado receberá um prémio no valor de 1
 
 ###### Artigo 12.º — Dúvidas ou omissões
 
-Quaisquer dúvidas ou omissões deverão ser expostas, fundamentadas e dirigidas por correio eletrónico ao gab.presidente@cm-grandola.pt, sendo resolvidas e respondidas pela mesma via pela Câmara Municipal de Grândola.
+Quaisquer dúvidas ou omissões deverão ser expostas, fundamentadas e dirigidas por correio eletrónico ao [número], sendo resolvidas e respondidas pela mesma via pela Câmara Municipal de Grândola.
 
 ###### Artigo 13.º — Calendário do concurso
 

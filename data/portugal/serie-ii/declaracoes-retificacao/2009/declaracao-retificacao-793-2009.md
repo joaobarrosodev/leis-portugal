@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:992612:por
 title: Declaração de Rectificação n.º 793/2009
 short_title: null
-summary: Rectificação da publicação da classificação profissional do docente Jorge Ricardo dos Santos Oliveira publicada com
-  inexactidão no Diário da República, 2.ª série, n.º 9, de 12 de Janeiro de 1998
+summary: Rectificação da publicação da classificação profissional do docente [nome] publicada com inexactidão no Diário da
+  República, 2.ª série, n.º 9, de 12 de Janeiro de 1998
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração de rectificação n.º 793/2009
 
-Por terem sido publicados incorrectamente no Diário da República n.º 9, 2.ª Série, de 12 de Janeiro de 1998, dados referentes ao docente Jorge Ricardo dos Santos Oliveira que realizou a profissionalização em serviço no ano 1996/1997, nos termos do [Decreto-Lei n.º 287/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1988-380135), de 19 de Agosto, com a redacção dada pelo [Decreto-Lei n.º 127/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2000-301017), de 6 de Julho rectifica-se:
+Por terem sido publicados incorrectamente no Diário da República n.º 9, 2.ª Série, de 12 de Janeiro de 1998, dados referentes ao docente [nome] que realizou a profissionalização em serviço no ano 1996/1997, nos termos do [Decreto-Lei n.º 287/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1988-380135), de 19 de Agosto, com a redacção dada pelo [Decreto-Lei n.º 127/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2000-301017), de 6 de Julho rectifica-se:
 
 Onde se lê:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,267 +92,267 @@ Deliberação n.º 2040/2000 - AP. - Por deliberação do conselho de administra
 
 Autorizada a transição de acordo com o n.º 3 do artigo 3.º do [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro, para a categoria de auxiliar de acção médica principal do grupo de pessoal auxiliar do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Julho de 2000, dos seguintes auxiliares de acção médica:
 
-Adelaide da Costa Campos Marques.
+[nome].
 
-Adelino Costa Lopes.
+[nome].
 
-Adelino Lopes Peixoto.
+[nome].
 
-Afonso dos Santos Rodrigues.
+[nome].
 
-Albano de Melo Coelho da Silva.
+[nome].
 
-Alcina de Oliveira Saraiva.
+[nome].
 
-Álvaro de Figueiredo Loureiro.
+[nome].
 
-Álvaro Marques Loureiro.
+[nome].
 
-Alzira Correia de Oliveira.
+[nome].
 
-Alzira de Jesus Lopes.
+[nome].
 
-Alzira de Jesus Lopes Coelho da Silva.
+[nome].
 
-Ana dos Santos Fernandes.
+[nome].
 
-Ana Lopes dos Santos.
+[nome].
 
-Ana Maria Ferreira da Silva.
+[nome].
 
-Angelina de Oliveira Martins.
+[nome].
 
-António de Sousa Aguiar.
+[nome].
 
-António Jorge de Carvalho Ferreira.
+[nome].
 
-António Lopes do Amaral.
+[nome].
 
-António Mateus Lopes.
+[nome].
 
-António Oliveira Lourenço.
+[nome].
 
-António Tavares de Oliveira.
+[nome].
 
-Arlete Marques dos Santos.
+[nome].
 
-Armanda Simões Azevedo Torres.
+[nome].
 
-Baltazar Rodrigues Correia.
+[nome].
 
-Beatriz da Silva Pereira Ferreira.
+[nome].
 
-Belarmina dos Santos Costa.
+[nome].
 
-Cândida de Jesus dos Santos Saraiva Sampaio.
+[nome].
 
-Cândido do Nascimento Benigno.
+[nome].
 
-Celso Figueiredo Matos.
+[nome].
 
-Deolinda de Jesus Loureiro de Oliveira.
+[nome].
 
-Elvira Esteves Sá Bento.
+[nome].
 
-Emília Batista da Silva.
+[nome].
 
-Emília de Jesus Santo Figueiredo.
+[nome].
 
-Ercília Correia de Oliveira.
+[nome].
 
-Ercília Correia Marques.
+[nome].
 
-Ermelinda Simões da Silva Dias.
+[nome].
 
-Ernestina Sousa Saraiva.
+[nome].
 
-Ester da Conceição de Carvalho Quinteiro.
+[nome].
 
-Eugénia Lopes Marques Martins.
+[nome].
 
-Eurico Mercier de Almeida.
+[nome].
 
-Fernando de Jesus.
+[nome].
 
-Fernando José de Sousa Campos.
+[nome].
 
-Glória de Jesus Pereira.
+[nome].
 
-Idália Leitão Rodrigues.
+[nome].
 
-Idalina de Melo Cardoso.
+[nome].
 
-Idílio Lopes dos Santos.
+[nome].
 
-Jerónima da Conceição Murteira Barreiros Albuquerque.
+[nome].
 
-João de Jesus de Almeida.
+[nome].
 
-Joaquina Rosa Gomes Lopes Silva.
+[nome].
 
-José António de Almeida Marques.
+[nome].
 
-José Barros Borges.
+[nome].
 
-José Correia Soares.
+[nome].
 
-José de Almeida Fernandes.
+[nome].
 
-José de Almeida Lemos.
+[nome].
 
-José de Sousa Pereira.
+[nome].
 
-José dos Prazeres Cardoso.
+[nome].
 
-José Lopes Rodrigues.
+[nome].
 
-José Marcelo da Natividade Lopes.
+[nome].
 
-José Santana Ferreira Ramos.
+[nome].
 
-Júlia da Purificação Figueiredo.
+[nome].
 
-Júlia dos Santos Martins.
+[nome].
 
-Julieta de Campos e Sousa.
+[nome].
 
-Júlio da Silva Lopes.
+[nome].
 
-Laurinda Teixeira Carpinteiro.
+[nome].
 
-Lídia Silva Fernandes Moutinho.
+[nome].
 
-Lucília Fernandes Cardoso Lima.
+[nome].
 
-Lucília Maria de Melo Gomes.
+[nome].
 
-Lucinda Celeste Esteves de Matos.
+[nome].
 
-Lucinda Lopes Neto Figueiredo.
+[nome].
 
-Mabília Gomes de Carvalho do Vale.
+[nome].
 
-Madalena do Carmo Matos Lopes.
+[nome].
 
-Mafalda Ribeiro Pedro.
+[nome].
 
-Manuel Eduardo Loureiro Rodrigues da Silva.
+[nome].
 
-Manuel Ferreira Ribeiro.
+[nome].
 
-Manuel Simões Pereira Saraiva.
+[nome].
 
-Manuela Rosa Oliveira Carvalho Marques Espírito Santo.
+[nome].
 
-Maria Alice de Almeida Cardoso.
+[nome].
 
-Maria Alice Soares.
+[nome].
 
-Maria Amália de Almeida Leitão.
+[nome].
 
-Maria Amélia Correia Soares.
+[nome].
 
-Maria Amélia do Carmo Costa Marinho.
+[nome].
 
-Maria Augusta Mendes Figueiredo.
+[nome].
 
-Maria Cecília Correia de Oliveira.
+[nome].
 
-Maria Celestina Ferreira da Ponte.
+[nome].
 
-Maria Cidália Cardoso Lopes.
+[nome].
 
-Maria Clara Soares de Lemos.
+[nome].
 
-Maria Clementina Soares Lopes Fernandes.
+[nome].
 
-Maria da Conceição Ribeiro Pedro.
+[nome].
 
-Maria da Conceição Rodrigues da Cruz.
+[nome].
 
-Maria da Encarnação Lopes da Costa.
+[nome].
 
-Maria da Glória Figueiredo Santos.
+[nome].
 
-Maria da Graça Pais Sílvio.
+[nome].
 
-Maria da Luz Amaral Cardoso.
+[nome].
 
-Maria da Luz Batista Lopes.
+[nome].
 
-Maria da Natividade Almeida Aparício.
+[nome].
 
-Maria de Fátima Rego de Almeida Correia.
+[nome].
 
-Maria de Fátima Simões Duarte.
+[nome].
 
-Maria de Lurdes de Jesus Gouveia e Silva.
+[nome].
 
-Maria de Lurdes de Matos Gouveia.
+[nome].
 
-Maria de Lurdes Gomes Rebelo Carvalho.
+[nome].
 
-Maria de Lurdes Mendes da Silva.
+[nome].
 
-Maria Deolinda Redinha Monteiro.
+[nome].
 
-Maria do Carmo Pereira Gonçalo.
+[nome].
 
-Maria do Céu Costa Ribeiro Carrilho.
+[nome].
 
-Maria do Céu de Jesus Pereira Oliveira.
+[nome].
 
-Maria do Nascimento Marques Figueiredo.
+[nome].
 
-Maria Donzília de Oliveira Coelho.
+[nome].
 
-Maria Emília da Silva Saraiva.
+[nome].
 
-Maria Emília Sequeira Gomes Ferreira.
+[nome].
 
-Maria Ester do Amaral Vieira.
+[nome].
 
-Maria Fernanda Duarte da Silva Cardoso.
+[nome].
 
-Maria Graciete do Amaral Saraiva.
+[nome].
 
-Maria Helena Rebelo Loureiro Carvalho.
+[nome].
 
-Maria Helena Rodrigues Marques.
+[nome].
 
-Maria Ilda de Matos Gouveia.
+[nome].
 
-Maria Ilda Rodrigues da Cruz.
+[nome].
 
-Maria Lucinda de Almeida Carreira.
+[nome].
 
-Maria Odete Fernandes Nunes Campos.
+[nome].
 
-Maria Ramos Pinto Fernandes.
+[nome].
 
-Maria Rosa Correia Rodrigues.
+[nome].
 
-Maria Rosa Martins.
+[nome].
 
-Maria Teresa Figueiredo Coelho.
+[nome].
 
-Marília de Jesus Correia dos Santos.
+[nome].
 
-Marília Narciso Rodrigues Santos.
+[nome].
 
-Mário Maio Parente.
+[nome].
 
-Miguel de Albuquerque Fernandes.
+[nome].
 
-Nélson Melo Dias.
+[nome].
 
-Olívia de Jesus Fernandes.
+[nome].
 
-Regina de Figueiredo.
+[nome].
 
-Regina Fátima Pereira Fernandes Dias.
+[nome].
 
-Violante de Jesus Figueiredo.
+[nome].
 
 Nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro, é considerado automaticamente alterado o quadro de pessoal na parte correspondente a estas transições.
 

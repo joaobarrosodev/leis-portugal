@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter saído com inexatidão no [Aviso n.º 21438/2022](https://diariodarepublica.pt/dr/detalhe/aviso/21438-2022-203285167), publicado no Diário da República, 2.ª série, n.º 218, de 11 de novembro de 2022, retifica-se que onde se lê:
 
-«[...] foi autorizada a consolidação definitiva da mobilidade interna na categoria de técnico superior, de Susana Raquel Martins Nóbrega Coelho,»
+«[...] foi autorizada a consolidação definitiva da mobilidade interna na categoria de técnico superior, de [nome],»
 
 deve ler-se:
 
-«[...] foi autorizada a consolidação definitiva da mobilidade interna na categoria de assistente técnico, de Susana Raquel Martins Nóbrega Coelho,»
+«[...] foi autorizada a consolidação definitiva da mobilidade interna na categoria de assistente técnico, de [nome],»
 
 11 de novembro de 2022. - O Chefe de Divisão, Manuel Pinheiro.
 

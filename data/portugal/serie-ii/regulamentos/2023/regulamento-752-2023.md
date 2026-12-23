@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ O presente Regulamento estabelece as normas gerais de acesso, funcionamento e co
 
 a) Comunidade Intermunicipal do Médio Tejo, Convento de São Francisco, Av.ª General Bernardo Faria, 2330-535 Tomar;
 
-b) CENPRE - Rua Infante Sagres n.º 41-A, 2330-165 Entroncamento.
+b) CENPRE - Rua [morada], [morada] Entroncamento.
 
 2 - Para o efeito da alínea b) do número anterior o município do Entroncamento, mediante Protocolo de Cedência de Imóvel, cedeu o espaço à CIM do Médio Tejo que é a entidade gestora e promotora do espaço.
 
@@ -274,7 +276,7 @@ b) A cada utilizador é entregue uma chave do módulo de gavetas e/ou armário i
 
 ###### Artigo 14.º — Cessação da Utilização
 
-1 - O Temo de Utilização do "Espaço Cowork da CIM do Médio Tejo" pelos utilizadores pode cessar por:
+1 - O [nome] do "Espaço Cowork da CIM do Médio Tejo" pelos utilizadores pode cessar por:
 
 a) Caducidade, no termo do prazo acordado e sem necessidade de aviso prévio ou denúncia do Termo de Utilização;
 

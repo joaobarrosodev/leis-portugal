@@ -4,7 +4,7 @@ id: pt:dre:1422484:por
 title: Deliberação n.º 1448/2012
 short_title: null
 summary: Delegação de competências do conselho diretivo do Instituto da Segurança Social, I. P., no respetivo vice-presidente,
-  Miguel Alexandre Teixeira Coelho
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 No quadro das orientações definidas no Programa do XIX Governo Constitucional transpostas para a respetiva orgânica, aprovada pelo [Decreto-Lei n.º 86-A/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-a-2011-622306), de 12 de julho, no que respeita à necessidade de se promover uma maior eficácia governativa e eficiência operacional assente na estrutura dos serviços e organismos atualmente existentes e até que se estabeleçam novos modelos de organização; tendo presente a orgânica do Instituto da Segurança Social, I. P. (ISS, I. P.), aprovada pelo [Decreto-Lei n.º 83/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2012-553887), de 30 de março, bem como a respetiva missão, atribuições e organização interna, constante dos Estatutos aprovados em anexo à Portaria n.º 135/2012, de 8 de maio; em consonância com as mencionadas orientações e ao abrigo do disposto no artigo 21.º, n.º 1, alínea i) da lei Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, pela deliberação n.º 116/2012, de 18 de setembro, Conselho Diretivo procedeu à distribuição, pelos respetivos membros, da gestão das áreas de atuação deste organismo, amplamente divulgada pela sua Intranet, tornando-se necessário proceder às subsequentes delegações de competências.
 
-1 - Nestes termos, o Conselho Diretivo delibera delegar no respetivo Vice-presidente, doutorado Miguel Alexandre Teixeira Coelho, com a faculdade de subdelegação, ao abrigo e nos termos das normas constantes dos artigos 35.º n.º 1 do Código do Procedimento Administrativo e 21.º, n.º 6 da lei acima citada, os poderes necessários para:
+1 - Nestes termos, o Conselho Diretivo delibera delegar no respetivo Vice-presidente, doutorado [nome], com a faculdade de subdelegação, ao abrigo e nos termos das normas constantes dos artigos 35.º n.º 1 do Código do Procedimento Administrativo e 21.º, n.º 6 da lei acima citada, os poderes necessários para:
 
 2 - No âmbito do Centro Nacional de Pensões (CNP), decidir todos os processos e assuntos que se insiram nas respetivas áreas de intervenção, enunciadas no artigo 20.º dos Estatutos do ISS, I. P., e que não sejam da competência própria do seu diretor; para superintender e coordenar a atividade deste serviço, praticando os atos e emitindo as instruções e orientações que entender por necessárias e convenientes à boa prossecução das suas finalidades que se destinem, designadamente, a uniformizar e melhorar procedimentos, circuitos e maneiras de agir, quer ao nível dos próprios serviços quer a nível nacional, bem como a divulgar medidas específicas no âmbito das competências da respetiva área, deduzir recursos hierárquicos e aprovar os correspondentes plano de ação anual e relatório de atividades.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,59 +86,59 @@ validation:
 
 Deliberação n.º 536/2003. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia Francisco Gentil, S. A., de 26 de Março de 2003, no uso das competências delegadas, são nomeados provisoriamente, precedidos de concurso, no lugar de enfermeiro, nível I, do quadro de pessoal deste Centro, os quais deverão aceitar no prazo de 20 dias a contar da data da publicação do presente aviso no Diário da República:
 
-Isabel Alexandra Ribeiro Silva.
+[nome].
 
-Mónica Cristina Ferraz de Pinho.
+[nome].
 
-Sandra Catarina Fonseca Simões Silva.
+[nome].
 
-José Fernando Gomes da Silva.
+[nome].
 
-Paula Manuela Oliveira Teixeira Soares Campos.
+[nome].
 
-Violeta Maria Lira de Moreira.
+[nome].
 
-Elsa Cristina Ferreira Gonçalves.
+[nome].
 
-Chantal Rodrigues Prudêncio.
+[nome].
 
-Susana Carla Leite de Moura.
+[nome].
 
-Carla Cristina Pereira Araújo.
+[nome].
 
-Susana Cláudia Fernandes Gonçalves.
+[nome].
 
-Carla Isabel Campos Teixeira.
+[nome].
 
-Judite Martins Rodrigues.
+[nome].
 
-Mónica Maria Rodrigues da Silva.
+[nome].
 
-Susana Alexandra Moura Oliveira Silva.
+[nome].
 
-Ana Cláudia Meireles Vas.
+[nome].
 
-Cristiana Raquel Santos Machado.
+[nome].
 
-Marta Alexandra Guimarães Freitas.
+[nome].
 
-Maria Angélica Pinto Rua.
+[nome].
 
-Isabel Maria Lima Gonçalves Silva Garrido.
+[nome].
 
-Elizabete Palmira Santulão Pinto Nogueira.
+[nome].
 
-Alexandra Mónica Santos Silva.
+[nome].
 
-Isabel da Silva Moreira.
+[nome].
 
-Susana Manuela Lamego Braga Leal.
+[nome].
 
-Irene da Conceição Lopes Martins.
+[nome].
 
-Débora Lúcia Azevedo Costa.
+[nome].
 
-Felsimina Mariela Moreira Guedes.
+[nome].
 
 (Isentos de declaração de conformidade do Tribunal de Contas.)
 

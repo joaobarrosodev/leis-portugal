@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 934/2003 - AP. - Por deliberação de 4 de Junho de 2003 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, exarada por competência subdelegada:
 
-Eva Maria Silva Pereira e Júlia Cláudia Pereira Vinhas Martins de Faria - ratificados os contratos de trabalho a termo certo por três meses, celebrados ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março e [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, para desempenharem funções inerentes à categoria de técnica superior, área da psicologia, no Centro de Aconselhamento e Detecção Precoce da Infecção pelo HIV do Distrito de Setúbal, com a remuneração mensal de Euro 1 241,32, com efeitos a 1 de Julho de 2003. (Não carece de fiscalização prévia.)
+[nome] - ratificados os contratos de trabalho a termo certo por três meses, celebrados ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março e [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, para desempenharem funções inerentes à categoria de técnica superior, área da psicologia, no Centro de Aconselhamento e Detecção Precoce da Infecção pelo HIV do Distrito de Setúbal, com a remuneração mensal de Euro 1 241,32, com efeitos a 1 de Julho de 2003. (Não carece de fiscalização prévia.)
 
 7 de Julho de 2003. - O Chefe de Divisão de Gestão de Recursos Humanos, Agostinho Ribeiro da Silva.

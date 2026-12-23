@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:875590573:por
 title: Deliberação n.º 1024/2024
 short_title: null
-summary: Designação de Maria de Fátima Tição Pereira no cargo de diretora do Núcleo de Apoio à Direção do Centro Distrital
-  de Beja.
+summary: Designação de [nome] no cargo de diretora do Núcleo de Apoio à Direção do Centro Distrital de Beja.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +98,7 @@ validation:
 
 Concluído o procedimento concursal relativo ao cargo de Diretor do Núcleo de Apoio à Direção do Centro Distrital de Beja, divulgado pelo [Aviso n.º 23717/2023](https://diariodarepublica.pt/dr/detalhe/aviso/23717-2023-225392142), de 7 de dezembro, tendo o júri apresentado proposta fundamentada de designação;
 
-O Conselho Diretivo deliberou, em 29 de maio de 2024, nos termos e ao abrigo do disposto na alínea g) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, n.º 9 do artigo 21.º e n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, designar, pelo período de três anos, a licenciada Maria de Fátima Tição Pereira, no cargo de Diretora do Núcleo de Apoio à Direção, do Centro Distrital de Beja, constando em anexo à presente Deliberação a nota curricular da mesma.
+O Conselho Diretivo deliberou, em 29 de maio de 2024, nos termos e ao abrigo do disposto na alínea g) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, n.º 9 do artigo 21.º e n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, designar, pelo período de três anos, a licenciada [nome], no cargo de Diretora do Núcleo de Apoio à Direção, do Centro Distrital de Beja, constando em anexo à presente Deliberação a nota curricular da mesma.
 
 A presente Deliberação produz efeitos a 29 de maio de 2024.
 
@@ -105,22 +106,6 @@ A presente Deliberação produz efeitos a 29 de maio de 2024.
 
 Nota Curricular
 
-Maria de Fátima Tição Pereira, Licenciada em Direito pela Faculdade de Direito da Universidade de Lisboa, Pós-Graduação em Relações Internacionais e Estudos Europeus pela Universidade de Évora, é técnica superior do ISS, I. P.
-
-De 24/09/2012 até à presente data, Diretora do Núcleo de Apoio à Direção do Centro Distrital de Beja.
-
-De 01/01/2008 até 23/09/2012, Diretora do Núcleo de Apoio à Gestão do Centro Distrital de Beja do ISS, I. P.
-
-De 14/05/2004 a 31/12/2007 jurista/advogada no Núcleo de Investigação Criminal dos Serviços de Fiscalização do Alentejo.
-
-De 01/10/2001 a 13/05/2004, jurista/advogada no Núcleo de Contencioso, Contraordenações e Ilícitos Criminais da Delegação de Beja do IGFSS, I. P.
-
-De 14/06/1999 a 30/09/2001, jurista/advogada no Núcleo de Averiguações de Ilícitos Criminais do Centro Regional de Segurança Social do Alentejo.
-
-De 11/2004 a 06/1999, exercício da advocacia.
-
-De 10/1993 a 12/2007 docente na Universidade Moderna.
-
-Curso de Formação em Gestão Pública (FORGEP) 2008, INA.
+[…]
 
 317907516

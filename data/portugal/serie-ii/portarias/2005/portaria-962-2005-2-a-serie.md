@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,8 +96,8 @@ validation:
 
 # Portaria n.º 962/2005 (2.ª série)
 
-Portaria n.º 962/2005 (2.ª série). - Manda o almirante Chefe do Estado-Maior, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, e atento o disposto no n.º 1 do artigo 4.º deste mesmo decreto-lei, conjugado com o artigo 166.º e o n.º 1 do artigo 167.º do EMFAR, ingressar no quadro especial da classe de médicos navais, no posto de segundo-tenente, nos termos do n.º 26.º da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, os candidatos licenciados em Medicina, graduados em subtenente, 7100105, Paulo Sérgio Alves Vera-Cruz Pinto, especialista em ORL, e 7100205, Nélson Nuno Pita de Olim, especialista em cirurgia geral, a contar de 19 de Agosto de 2005, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os respectivos vencimentos do novo posto, nos termos do n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do posto.
+Portaria n.º 962/2005 (2.ª série). - Manda o almirante Chefe do Estado-Maior, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, e atento o disposto no n.º 1 do artigo 4.º deste mesmo decreto-lei, conjugado com o artigo 166.º e o n.º 1 do artigo 167.º do EMFAR, ingressar no quadro especial da classe de médicos navais, no posto de segundo-tenente, nos termos do n.º 26.º da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, os candidatos licenciados em Medicina, graduados em subtenente, [número], [nome], especialista em ORL, e [número], [nome], especialista em cirurgia geral, a contar de 19 de Agosto de 2005, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os respectivos vencimentos do novo posto, nos termos do n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do posto.
 
-Estes oficiais, após o seu ingresso, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da 7100904, segundo-tenente da classe de médicos navais Mafalda Beatriz da Silva Miranda.
+Estes oficiais, após o seu ingresso, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da [número], segundo-tenente da classe de médicos navais [nome].
 
 12 de Setembro de 2005. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

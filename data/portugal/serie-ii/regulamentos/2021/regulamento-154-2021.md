@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -300,7 +302,7 @@ O presente Regulamento entra em vigor quinze dias após a sua publicação do Di
 
 Por último, torna público que o presente regulamento para além de ser publicado na 2.ª série do Diário da República e na página do Município, também será afixado nos lugares públicos de estilo.
 
-E eu, Paula Mateus, Chefe da Divisão Administrativa Geral da Câmara Municipal de Valença o subscrevi.
+E eu, [nome], Chefe da Divisão Administrativa Geral da Câmara Municipal de Valença o subscrevi.
 
 8 de fevereiro de 2021. - O Presidente da Câmara, Manuel Rodrigues Lopes.
 

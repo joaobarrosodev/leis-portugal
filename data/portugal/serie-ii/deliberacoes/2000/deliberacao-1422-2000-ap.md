@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1422/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 3 de Maio de 2000:
 
-Dr.ª Elisa Nunes Rodrigues Dinis Jorge Silva, assessora de farmácia do quadro do Hospital de Santa Marta - nomeada, em regime de substituição, directora dos serviços farmacêuticos, ao abrigo do disposto no n.º 1 do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, pelo prazo de seis meses, com início em 1 de Maio de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Dr.ª [nome], assessora de farmácia do quadro do Hospital de Santa Marta - nomeada, em regime de substituição, directora dos serviços farmacêuticos, ao abrigo do disposto no n.º 1 do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, pelo prazo de seis meses, com início em 1 de Maio de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 24 de Julho de 2000. - A Administradora-Delegada, Isabel Pinto Monteiro.

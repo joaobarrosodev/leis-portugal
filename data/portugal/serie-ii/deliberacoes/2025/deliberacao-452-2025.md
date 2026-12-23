@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Nos termos dos artigos 44.º e seguintes do Código do Procedimento Administrati
 
 1.3 - As competências do IAPMEI, I. P. previstas [Decreto-Lei n.º 372/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/372-2007-629439), de 6 de novembro, na redação atual.
 
-2 - Delegar no Vice-Presidente, Nuno Gonçalves, as competências para:
+2 - Delegar no Vice-Presidente, [nome], as competências para:
 
 2.1 - Decidir os assuntos relativos às áreas de missão e de atividade do IAPMEI, I. P. prosseguidas pelas seguintes unidades orgânicas: Direção de Capacitação Empresarial (DCE), Departamento de Instrumentos Financeiros e Transmissão Empresarial (DpIF); Departamento de Sistemas de Informação (DpSI) e Departamento de Suporte Operacional de Programas (DpOP);
 
@@ -124,7 +126,7 @@ Nos termos dos artigos 44.º e seguintes do Código do Procedimento Administrati
 
 2.5 - As competências próprias ou delegadas do IAPMEI, I. P. no âmbito das medidas do PRR Digital Innovation Hubs e Rede Nacional de Test Beds;
 
-3 - Delegar na Vogal do Conselho Diretivo, Carla Branco Santos, as competências para:
+3 - Delegar na Vogal do Conselho Diretivo, [nome], as competências para:
 
 3.1 - Decidir os assuntos relativos às áreas de missão e de atividade do IAPMEI, I. P. prosseguidos pelas seguintes unidades orgânicas: Direção de Investimento para a Inovação e Competitividade Empresarial (DIN); Direção de Empreendedorismo e Inovação (DEM); Direção de Gestão e Organização de Recursos (DGR); Departamento de Gestão de Participadas (DpGP) e Departamento Financeiro (DpFI), com exceção das relativas à contratação pública, património e respetivas unidades orgânicas;
 
@@ -136,7 +138,7 @@ Nos termos dos artigos 44.º e seguintes do Código do Procedimento Administrati
 
 3.5 - Autorizar, dentro dos limites estabelecidos pelo orçamento anual, as alterações orçamentais cuja competência esteja cometida ao Instituto, nos termos estabelecidos nas Leis do Orçamento de Estado e nos respetivos decretos-lei de execução orçamental.
 
-4 - Delegar no Vogal do Conselho Diretivo, Paulo Mauritti, as competências para:
+4 - Delegar no Vogal do Conselho Diretivo, [nome], as competências para:
 
 4.1 - Decidir os assuntos relativos às áreas de missão e de atividade do IAPMEI, I. P. prosseguidos pelas seguintes unidades orgânicas: Direção Jurídica e de Contencioso (DJC); Departamento de Fiscalização e Controlo (DpFC); Departamento de Recursos Humanos (DpRH); Departamento de Contratação Pública e Património (DpCP) e Departamento de Gestão do Património Imobiliário (DpPI);
 
@@ -144,7 +146,7 @@ Nos termos dos artigos 44.º e seguintes do Código do Procedimento Administrati
 
 4.3 - Autorizar a prática de horário de trabalho em regime de jornada contínua;
 
-4.4 - As competências inerentes ao exercício da função acionista do IAPMEI na AICEP Global Parques, S. A., na Geral Lazarim - Compra, Venda e Exploração de Imóveis S.A e Laborim Moveis - Compra, Venda e Exploração de Imóveis, S. A.
+4.4 - As competências inerentes ao exercício da função acionista do IAPMEI na AICEP Global Parques, S. A., na Geral Lazarim - Compra, Venda e Exploração de Imóveis S.A e [nome] - Compra, Venda e Exploração de Imóveis, S. A.
 
 5 - Delegar em todos os membros do Conselho Diretivo, no âmbito da sua área de atuação, as seguintes competências:
 
@@ -174,17 +176,17 @@ Nos termos dos artigos 44.º e seguintes do Código do Procedimento Administrati
 
 5.13 - Em conjunto, dois membros do Conselho Diretivo, autorizarem os pagamentos, a movimentação de contas tituladas pelo IAPMEI e, em geral assinar e praticar os atos necessários à movimentação dessas contas.
 
-6 - Delegar no Diretor de Gestão e Organização de Recursos (DGR), António Almeida, os poderes para a prática dos seguintes atos:
+6 - Delegar no Diretor de Gestão e Organização de Recursos (DGR), [nome], os poderes para a prática dos seguintes atos:
 
-6.1 - Autorizar a realização de despesas, decidir contratar, escolher o procedimento, escolher as entidades convidadas a apresentar proposta nos procedimentos de ajuste direto, aprovar as peças do procedimento, designar o júri do procedimento, aprovar a minuta de contrato e adjudicar, para aquisição de bens e serviços até ao limite de € 5.000,00 e empreitadas de obras públicas até ao limite de € 10.000,00, devendo até ao 10.º dia do mês seguinte apresentar à Vogal do Conselho Diretivo, Carla Branco Santos, uma relação dos atos praticados ao abrigo desta delegação;
+6.1 - Autorizar a realização de despesas, decidir contratar, escolher o procedimento, escolher as entidades convidadas a apresentar proposta nos procedimentos de ajuste direto, aprovar as peças do procedimento, designar o júri do procedimento, aprovar a minuta de contrato e adjudicar, para aquisição de bens e serviços até ao limite de € 5.000,00 e empreitadas de obras públicas até ao limite de € 10.000,00, devendo até ao 10.º dia do mês seguinte apresentar à Vogal do Conselho Diretivo, [nome], uma relação dos atos praticados ao abrigo desta delegação;
 
 6.2 - Autorizar, com a faculdade de subdelegar, a utilização e condução dos veículos da frota IAPMEI, I. P. pelos trabalhadores.
 
-6.3 - Conjuntamente com a Chefe do departamento Financeiro, Sónia Pinheiro, as autorizações de pagamento e assinatura de cheques ou ordens de transferência, até ao valor de € 50.000,00, devendo até ao 10.º dia do mês seguinte apresentar à Vogal do Conselho Diretivo, Carla Branco Santos, uma relação dos atos praticados ao abrigo desta delegação.
+6.3 - Conjuntamente com a Chefe do departamento Financeiro, [nome], as autorizações de pagamento e assinatura de cheques ou ordens de transferência, até ao valor de € 50.000,00, devendo até ao 10.º dia do mês seguinte apresentar à Vogal do Conselho Diretivo, [nome], uma relação dos atos praticados ao abrigo desta delegação.
 
-7 - Delegar no Diretor de Gestão e Organização de Recursos, António Almeida, na Chefe do Departamento Financeiro, Sónia Pinheiro e na Tesoureira, Paula Lemos as competências para a assinatura da faturação emitida pelo IAPMEI, I. P., as autorizações de pagamento, incluindo a assinatura de cheques ou ordens de transferência, até ao valor de € 15.000, bastando para o exercício dos poderes ora delegados a assinatura conjunta de dois dos referidos delegados, devendo até ao 10.º dia do mês seguinte apresentar à Vogal do Conselho Diretivo, Carla Branco Santos, uma relação dos atos praticados ao abrigo desta delegação.
+7 - Delegar no Diretor de Gestão e Organização de Recursos, [nome], na Chefe do Departamento Financeiro, [nome] e na Tesoureira, [nome] as competências para a assinatura da faturação emitida pelo IAPMEI, I. P., as autorizações de pagamento, incluindo a assinatura de cheques ou ordens de transferência, até ao valor de € 15.000, bastando para o exercício dos poderes ora delegados a assinatura conjunta de dois dos referidos delegados, devendo até ao 10.º dia do mês seguinte apresentar à Vogal do Conselho Diretivo, [nome], uma relação dos atos praticados ao abrigo desta delegação.
 
-8 - Delegar conjuntamente no Diretor de Gestão e Organização de Recursos (DGR), António Almeida e na Diretora Jurídica e de Contencioso (DJC), Ana Abrantes, relativamente aos processos que se encontrem na respetiva unidade orgânica, os poderes para:
+8 - Delegar conjuntamente no Diretor de Gestão e Organização de Recursos (DGR), [nome] e na Diretora Jurídica e de Contencioso (DJC), [nome], relativamente aos processos que se encontrem na respetiva unidade orgânica, os poderes para:
 
 8.1 - Negociar e celebrar acordos tendentes à regularização de dívidas até ao valor de 375.000,00, com exceção dos acordos no âmbito do Regime Extrajudicial de Recuperação de Empresas (RERE);
 

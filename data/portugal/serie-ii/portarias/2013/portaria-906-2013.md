@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2284852:por
 title: Portaria n.º 906/2013
 short_title: null
-summary: É concedida a medalha de filantropia e dedicação, grau cobre, à assistente operacional Maria Teresa Costa Mendes
-  Ambrósio
+summary: É concedida a medalha de filantropia e dedicação, grau cobre, à assistente operacional [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +96,7 @@ O Almirante Autoridade Marítima Nacional, nos termos definidos na [Portaria n.�
 
 ###### Artigo único
 
-É concedida a medalha de filantropia e dedicação, grau cobre, à 2157693 assistente operacional Maria Teresa Costa Mendes Ambrósio, pelos importantes serviços prestados ao Instituto de Socorros a Náufragos.
+É concedida a medalha de filantropia e dedicação, grau cobre, à [número] assistente operacional [nome], pelos importantes serviços prestados ao Instituto de Socorros a Náufragos.
 
 29 de novembro de 2013. - O Almirante Autoridade Marítima Nacional, José Carlos Torrado Saldanha Lopes, almirante.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,7 +176,7 @@ Mais torna público que, em cumprimento do disposto no artigo 101.º do Código 
 
 Para constar e surtir efeitos, se publica o presente edital, que vai ser afixado nos locais de estilo e disponibilizado na página eletrónica do Município (www.cm-amarante.pt).
 
-E eu, Carla Mónica Marques Teixeira Pereira Afonso, Chefe da Divisão Administrativa e de Recursos Humanos, o subscrevo.
+E eu, [nome], Chefe da Divisão Administrativa e de Recursos Humanos, o subscrevo.
 
 28 de janeiro de 2020. - O Presidente da Câmara, Dr. José Luís Gaspar Jorge.
 
@@ -494,7 +496,7 @@ r) Vila Caiz;
 
 s) União de Freguesias de Aboadela, Sanche e Várzea;
 
-t) União de Freguesias de Bustelo, Carneiro e Carvalho Rei;
+t) União de Freguesias de Bustelo, Carneiro e [nome];
 
 u) União de Freguesias de Ôlo e Canadelo;
 
@@ -1514,7 +1516,7 @@ Contactos:
 
 Município de Amarante - Alameda Teixeira de Pascoaes, 4600-011 Amarante
 
-Tel: 255 420 200 |Fax: 255 420 201
+Tel: [número] |Fax: [número]
 
 Email: geral@cm-amarante.pt
 

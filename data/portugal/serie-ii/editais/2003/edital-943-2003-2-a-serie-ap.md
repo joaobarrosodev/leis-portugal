@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Faz público, que a Câmara Municipal, na sua reunião ordinária realizada no d
 
 Para constar e legais efeitos se torna público este edital e outros de igual teor que vão ser afixados nos lugares de estilo.
 
-E eu, Eduardo Manuel Ramos Teixeira, director do Departamento Administrativo e Financeiro, o subscrevi.
+E eu, [nome], director do Departamento Administrativo e Financeiro, o subscrevi.
 
 10 de Novembro de 2003. - O Presidente da Câmara, Armando França.
 

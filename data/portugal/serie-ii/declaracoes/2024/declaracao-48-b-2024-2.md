@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:873180923:por
 title: Declaração n.º 48-B/2024/2
 short_title: null
-summary: Renúncia às funções como vogal da Entidade das Contas e Financiamentos Políticos da Dr.ª Lígia Ferro
+summary: Renúncia às funções como vogal da Entidade das Contas e Financiamentos Políticos da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 48-B/2024/2
 
-Informa-se que a Mestre Lígia Ferro da Costa apresentou, a 1 de julho de 2024, declaração escrita de renúncia às suas funções como vogal da Entidade das Contas e Financiamentos Políticos, cessando as respetivas funções com a tomada de posse do membro designado para ocupar o respetivo lugar, em conformidade com o princípio da continuidade da ação administrativa, subjacente ao disposto no inciso final do n.º 3 do artigo 5.º da [Lei Orgânica n.º 2/2005](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2005-457047), de 10 de janeiro.
+Informa-se que a Mestre [nome] apresentou, a 1 de julho de 2024, declaração escrita de renúncia às suas funções como vogal da Entidade das Contas e Financiamentos Políticos, cessando as respetivas funções com a tomada de posse do membro designado para ocupar o respetivo lugar, em conformidade com o princípio da continuidade da ação administrativa, subjacente ao disposto no inciso final do n.º 3 do artigo 5.º da [Lei Orgânica n.º 2/2005](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2005-457047), de 10 de janeiro.
 
 2 de julho de 2024. - O Presidente do Tribunal Constitucional, José João Abrantes.
 

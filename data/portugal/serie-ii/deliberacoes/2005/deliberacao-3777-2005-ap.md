@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 3777/2005 - AP. - Por deliberação de 1 de Agosto de 2005 do conselho de administração do Instituto da Droga e da Toxicodependência:
 
-André de São José Simões e Alda Maria Correia Amado Simões, enfermeiros especialistas do quadro de pessoal do Hospital de Sobral Cid - autorizada a sua requisição, pelo período de um ano, ao abrigo do artigo 27.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, para a Delegação Regional do Centro do Instituto da Droga e da Toxicodependência, com efeitos a 1 de Novembro de 2005, cessando o regime de acumulação com efeitos à data do início do regime de requisição. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiros especialistas do quadro de pessoal do Hospital de Sobral Cid - autorizada a sua requisição, pelo período de um ano, ao abrigo do artigo 27.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, para a Delegação Regional do Centro do Instituto da Droga e da Toxicodependência, com efeitos a 1 de Novembro de 2005, cessando o regime de acumulação com efeitos à data do início do regime de requisição. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-21 de Outubro de 2005. - O Delegado Regional, António Carlos Paiva Ramalheira.
+21 de Outubro de 2005. - O Delegado Regional, [nome].

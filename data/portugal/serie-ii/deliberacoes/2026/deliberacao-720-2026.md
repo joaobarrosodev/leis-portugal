@@ -3,10 +3,10 @@ schema_version: '1.0'
 id: pt:dre:1138713426:por
 title: Deliberação n.º 720/2026
 short_title: null
-summary: Delegação no membro do Conselho de Administração da Comissão do Mercado de Valores Mobiliários (CMVM), Doutor José
-  Carlos Fernandes de Azevedo Pereira, dos poderes para praticar todos os atos necessários à emissão do parecer de completude
-  formal relativo à autorização de prestador de serviços de criptoativos, nos termos e para os efeitos do disposto nas alíneas
-  a) e b) do n.º 3 do artigo 6.º da Lei n.º 69/2025, de 22 de dezembro.
+summary: Delegação no membro do Conselho de Administração da Comissão do Mercado de Valores Mobiliários (CMVM), Doutor [nome],
+  dos poderes para praticar todos os atos necessários à emissão do parecer de completude formal relativo à autorização de
+  prestador de serviços de criptoativos, nos termos e para os efeitos do disposto nas alíneas a) e b) do n.º 3 do artigo 6.º
+  da Lei n.º 69/2025, de 22 de dezembro.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 Delegação de poderes
 
-O Conselho de Administração da Comissão do Mercado de Valores Mobiliários (CMVM) deliberou, em reunião de 18 de junho de 2026, delegar, nos termos da alínea y) do artigo 12.º e do n.º 2 do artigo 14.º, ambos dos Estatutos da CMVM, aprovados pelo [Decreto-Lei n.º 5/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), de 8 de janeiro, na sua última redação, no membro do Conselho de Administração, Doutor José Carlos Fernandes de Azevedo Pereira, os poderes necessários para praticar todos os atos necessários à emissão do parecer de completude formal relativo à autorização de prestador de serviços de criptoativos, nos termos e para os efeitos do disposto nas alíneas a) e b) do n.º 3 do artigo 6.º da [Lei n.º 69/2025](https://diariodarepublica.pt/dr/detalhe/lei/69-2025-992098939), de 22 de dezembro.
+O Conselho de Administração da Comissão do Mercado de Valores Mobiliários (CMVM) deliberou, em reunião de 18 de junho de 2026, delegar, nos termos da alínea y) do artigo 12.º e do n.º 2 do artigo 14.º, ambos dos Estatutos da CMVM, aprovados pelo [Decreto-Lei n.º 5/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), de 8 de janeiro, na sua última redação, no membro do Conselho de Administração, Doutor [nome], os poderes necessários para praticar todos os atos necessários à emissão do parecer de completude formal relativo à autorização de prestador de serviços de criptoativos, nos termos e para os efeitos do disposto nas alíneas a) e b) do n.º 3 do artigo 6.º da [Lei n.º 69/2025](https://diariodarepublica.pt/dr/detalhe/lei/69-2025-992098939), de 22 de dezembro.
 
 A presente deliberação substitui a delegação de poderes constante da [Deliberação n.º 248/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/248-2026-1068900241), publicada no Diário da República n.º 47/2026, Série II de 2026-03-09, e produz efeitos a partir da data de publicação.
 

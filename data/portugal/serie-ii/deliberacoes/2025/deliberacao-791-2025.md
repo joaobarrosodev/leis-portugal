@@ -4,7 +4,7 @@ id: pt:dre:922400160:por
 title: Deliberação n.º 791/2025
 short_title: null
 summary: Delegação da competência fixada na alínea k) do n.º 1 do artigo 54.º do Estatuto da Ordem dos Advogados no vogal
-  tesoureiro do Conselho Regional de Coimbra da Ordem dos Advogados, Dr. Filipe Veiga de Oliveira.
+  tesoureiro do Conselho Regional de Coimbra da Ordem dos Advogados, Dr. [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,9 +97,9 @@ validation:
 
 # Deliberação n.º 791/2025
 
-Deliberou o Conselho Regional, ao abrigo das disposições conjugadas do n.º 1 do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), publicado no Diário da República, 1.º Série, n.º 4, de 7 de janeiro de 2015, e do n.º 2 do artigo 54.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 09 de setembro, na redação da [Lei n.º 6/2024](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), de 19 de janeiro, delegar, com efeitos imediatos, no seu Vogal Tesoureiro, Senhor Dr. Filipe Veiga de Oliveira, a competência para autorizar despesas, nos termos do orçamento e de créditos extraordinários, que lhe é atribuída pela alínea k) do n.º 1 do artigo 54.º do EOA, desde que as mesmas despesas não excedam o valor de cinco mil euros (€ 5000,00).
+Deliberou o Conselho Regional, ao abrigo das disposições conjugadas do n.º 1 do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), publicado no Diário da República, 1.º Série, n.º 4, de 7 de janeiro de 2015, e do n.º 2 do artigo 54.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 09 de setembro, na redação da [Lei n.º 6/2024](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), de 19 de janeiro, delegar, com efeitos imediatos, no seu Vogal Tesoureiro, Senhor Dr. [nome], a competência para autorizar despesas, nos termos do orçamento e de créditos extraordinários, que lhe é atribuída pela alínea k) do n.º 1 do artigo 54.º do EOA, desde que as mesmas despesas não excedam o valor de cinco mil euros (€ 5000,00).
 
-Mais deliberou o Conselho Regional de Coimbra ratificar todos os atos que, no âmbito da competência agora delegada, tenham sido praticados pelo Senhor Dr. Filipe Veiga de Oliveira desde o dia 22 de maio de 2025.
+Mais deliberou o Conselho Regional de Coimbra ratificar todos os atos que, no âmbito da competência agora delegada, tenham sido praticados pelo Senhor Dr. [nome] desde o dia 22 de maio de 2025.
 
 11 de junho de 2025. - A Presidente do Conselho Regional de Coimbra da Ordem dos Advogados, Teresa Letras.
 

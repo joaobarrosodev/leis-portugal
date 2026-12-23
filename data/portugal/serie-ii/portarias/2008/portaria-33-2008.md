@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2265930:por
 title: Portaria n.º 33/2008
 short_title: null
-summary: Promoção ao posto de ASPOF do ASPOFG RHL-OFI 134727-G, Ilda Carina Pinheiro da Silva Pereira
+summary: Promoção ao posto de [nome] [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,10 +96,10 @@ Manda o Chefe do Estado-Maior da Força Aérea, que o militar destinado ao regim
 
 RHL-OFI:
 
-ASPOFG RHL-OFI 134727 G, Ilda Carina Pinheiro da Silva Pereira, CFMTFA
+[nome] [número] G, [nome], CFMTFA
 
-Fica colocado na lista de antiguidade imediatamente à esquerda do ASPOF RHL-OFI 134914-H, Ana Cristina Sá Oliveira da DS.
+Fica colocado na lista de antiguidade imediatamente à esquerda do [nome] [número], [nome].
 
 Conta a antiguidade e os efeitos administrativos desde 01DEZ06.
 
-8 de Novembro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+8 de Novembro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

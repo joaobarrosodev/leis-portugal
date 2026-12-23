@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:74490814:por
 title: Regulamento n.º 494/2016
 short_title: null
-summary: Regulamento de Funcionamento e Utilização do Parque de Estacionamento Nossa Senhora das Dores e Dr. Lima Carneiro
+summary: Regulamento de Funcionamento e Utilização do Parque de Estacionamento Nossa Senhora das Dores e Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,17 +104,17 @@ validation:
 
 # Regulamento n.º 494/2016
 
-Sérgio Humberto Pereira da Silva, Presidente da Câmara Municipal da Trofa, torna público, nos termos e para os efeitos do disposto no artigo 56.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e nos termos do artigo 139.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que a Assembleia Municipal da Trofa, no uso da competência que lhe é conferida pela alínea g) do n.º 1 do artigo 25.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovou, na sua sessão ordinária de 26 de abril de 2016, sob proposta da Câmara Municipal da Trofa aprovada em reunião ordinária de 14 de abril de 2016, o Regulamento de Funcionamento e Utilização do Parque de Estacionamento Nossa Senhora das Dores e Dr. Lima Carneiro, que a seguir se transcreve, entrando em vigor 5 dias após a data da sua publicação na 2.ª série do Diário da República.
+Sérgio Humberto Pereira da Silva, Presidente da Câmara Municipal da Trofa, torna público, nos termos e para os efeitos do disposto no artigo 56.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e nos termos do artigo 139.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que a Assembleia Municipal da Trofa, no uso da competência que lhe é conferida pela alínea g) do n.º 1 do artigo 25.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovou, na sua sessão ordinária de 26 de abril de 2016, sob proposta da Câmara Municipal da Trofa aprovada em reunião ordinária de 14 de abril de 2016, o Regulamento de Funcionamento e Utilização do Parque de Estacionamento Nossa Senhora das Dores e Dr. [nome], que a seguir se transcreve, entrando em vigor 5 dias após a data da sua publicação na 2.ª série do Diário da República.
 
 Para constar e para os demais efeitos se publica o presente Aviso na 2.ª série do Diário da República, e outros de igual teor vão ser afixados nos locais de costume e divulgados através do sítio eletrónico do Município da Trofa.
 
 4 de maio de 2016. - O Presidente da Câmara Municipal, Sérgio Humberto Pereira da Silva.
 
-Regulamento de Funcionamento e Utilização do Parque de Estacionamento Nossa Senhora das Dores e Dr. Lima Carneiro
+Regulamento de Funcionamento e Utilização do Parque de Estacionamento Nossa Senhora das Dores e Dr. [nome]
 
 Preâmbulo e norma habilitante
 
-Com a construção do Parque de Estacionamento Subterrâneo do Parque Nossa Senhora das Dores e Dr. Lima Carneiro pretendeu-se dotar a cidade da Trofa de um espaço moderno e funcional assim como criar melhores condições de estacionamento para todas as pessoas que, diária ou ocasionalmente, se desloquem ao centro da cidade da Trofa.
+Com a construção do Parque de Estacionamento Subterrâneo do Parque Nossa Senhora das Dores e Dr. [nome] pretendeu-se dotar a cidade da Trofa de um espaço moderno e funcional assim como criar melhores condições de estacionamento para todas as pessoas que, diária ou ocasionalmente, se desloquem ao centro da cidade da Trofa.
 
 Não obstante, para um eficaz e eficiente funcionamento desta infraestrutura, torna-se necessário e imprescindível, definir um conjunto de normas que possibilitem a todo e qualquer utilizador saber, em cada momento, quais os seus direitos, deveres e obrigações decorrentes da utilização deste espaço.
 
@@ -124,7 +126,7 @@ O presente Regulamento foi aprovado pela Assembleia Municipal da Trofa, na sua s
 
 ###### Artigo 1.º — Objeto
 
-O presente documento estabelece o regulamento de utilização e funcionamento do Parque de Estacionamento Subterrâneo Nossa Senhora das Dores e Dr. Lima Carneiro, adiante designado por Parque.
+O presente documento estabelece o regulamento de utilização e funcionamento do Parque de Estacionamento Subterrâneo Nossa Senhora das Dores e Dr. [nome], adiante designado por Parque.
 
 ###### Artigo 2.º — Âmbito de aplicação
 
@@ -142,7 +144,7 @@ Na receção do Parque está à disposição dos utilizadores um livro de reclam
 
 ###### Artigo 5.º — Caracterização do Parque
 
-1 - O Parque de estacionamento subterrâneo Nossa Senhora das Dores e Dr. Lima Carneiro tem 148 lugares de estacionamento distribuídos por dois pisos:
+1 - O Parque de estacionamento subterrâneo Nossa Senhora das Dores e Dr. [nome] tem 148 lugares de estacionamento distribuídos por dois pisos:
 
 a) Piso (-1) - composto por 59 lugares destinados a utilizadores ocasionais, estando 5 lugares reservados a deficientes, grávidas, acompanhantes de crianças de colo e pessoas com mobilidade reduzida, 1 lugar para famílias numerosas e 1 lugar para motociclos, assim como 4 lugares reservados para a paróquia de São Martinho de Bougado e 3 lugares para a junta de freguesia de Bougado;
 
@@ -430,7 +432,7 @@ c) A utilização abusiva do parque de estacionamento, nos termos do artigo 15.�
 
 ###### Artigo 31.º — Sanção acessória
 
-Pode ainda, ser aplicada, em processo contraordenacional, em função da gravidade da infração ou em caso de reincidência, a sanção acessória de interdição temporária de entrada no Parque de Estacionamento Nossa Senhora das Dores e Dr. Lima Carneiro, até ao limite máximo de dois anos.
+Pode ainda, ser aplicada, em processo contraordenacional, em função da gravidade da infração ou em caso de reincidência, a sanção acessória de interdição temporária de entrada no Parque de Estacionamento Nossa Senhora das Dores e Dr. [nome], até ao limite máximo de dois anos.
 
 ###### Artigo 32.º — Omissões
 

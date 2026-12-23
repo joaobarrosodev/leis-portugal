@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ validation:
 
 # Portaria n.º 155/2002 (2.ª série)
 
-Portaria n.º 155/2002 (2.ª série). - Considerando que o licenciado Artur Manuel Galvão Teles Carrondo Tomé, consultor jurídico de 1.ª classe do quadro de pessoal da Direcção-Geral do Património, vem exercendo funções dirigentes, em regime de comissão de serviço, contínua e ininterruptamente, desde 1 de Fevereiro de 1993, e que requereu a criação do lugar de assessor principal;
+Portaria n.º 155/2002 (2.ª série). - Considerando que o licenciado [nome], consultor jurídico de 1.ª classe do quadro de pessoal da Direcção-Geral do Património, vem exercendo funções dirigentes, em regime de comissão de serviço, contínua e ininterruptamente, desde 1 de Fevereiro de 1993, e que requereu a criação do lugar de assessor principal;
 
 Considerando o disposto no n.º 1 do artigo 3.º do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, mantido em vigor nos termos da alínea b) do artigo 40.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 

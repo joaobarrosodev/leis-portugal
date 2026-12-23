@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 565/2005 (2.ª série)
 
-Portaria n.º 565/2005 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do almirante Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 1, alínea a), 3.º, 7.º, 8.º, n.º 1, e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, e da [Portaria n.º 390/2002](https://diariodarepublica.pt/dr/detalhe/portaria/390-2002-303379) (2.ª série), de 6 de Fevereiro, nomear o capitão-de-fragata M (387877) Edgar Marcos de Bastos Ribeiro no cargo de adjunto da UE na Missão Militar OTAN e UE, em Bruxelas, Reino da Bélgica, em substituição do tenente-coronel PILAV (043503-B) Luís Filipe de Sousa dos Santos Margarido, que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
+Portaria n.º 565/2005 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do almirante Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 1, alínea a), 3.º, 7.º, 8.º, n.º 1, e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, e da [Portaria n.º 390/2002](https://diariodarepublica.pt/dr/detalhe/portaria/390-2002-303379) (2.ª série), de 6 de Fevereiro, nomear o capitão-de-fragata M ([número]) [nome] no cargo de adjunto da UE na Missão Militar OTAN e UE, em Bruxelas, Reino da Bélgica, em substituição do tenente-coronel PILAV ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
 
 Nos termos do artigo 8.º, n.º 1, do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste o decurso normal da mesma.
 

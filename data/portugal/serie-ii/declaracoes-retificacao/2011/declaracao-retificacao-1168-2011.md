@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2545055:por
 title: Declaração de Rectificação n.º 1168/2011
 short_title: null
-summary: Declaração de rectificação do louvor à licenciada Carolina Rego Costa
+summary: Declaração de rectificação do louvor à licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1168/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 131, de 11 de Julho de 2011, o louvor n.º 1355/2011, rectifica-se que onde se lê «Ana Carolina da Câmara Rego Costa Lobo Antunes» deve ler-se «Ana Carolina da Câmara Rego Costa».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 131, de 11 de Julho de 2011, o louvor n.º 1355/2011, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 15 de Julho de 2011. - O Secretário-Geral, António Raul Capaz Coelho.
 

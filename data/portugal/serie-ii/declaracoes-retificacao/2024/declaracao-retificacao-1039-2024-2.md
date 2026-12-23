@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Para os devidos efeitos se declara que o [Aviso n.º 24647/2024/2](https://diari
 
 Onde se lê:
 
-«do trabalhador Ruben Miguel Inácio dos Santos»
+«do trabalhador [nome]»
 
 deve ler-se:
 
-«do trabalhador Ruben Miguel Inácio de Matos».
+«do trabalhador [nome]».
 
 19 de novembro de 2024. - O Presidente, Vítor Manuel Pinheiro Pereira.
 

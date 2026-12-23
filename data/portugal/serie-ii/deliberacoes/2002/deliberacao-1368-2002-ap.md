@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1368/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 15 de Maio de 2002:
 
-Sandra Cristina Pinto Cordeiro, técnica de 2.ª classe de cardiopneumologia, da carreira de técnico de diagnóstico e terapêutica - nomeada, precedendo concurso, técnica de 1.ª classe de cardiopneumologia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Junho de 2002. (Isento de visto do Tribunal de Contas.)
+[nome], técnica de 2.ª classe de cardiopneumologia, da carreira de técnico de diagnóstico e terapêutica - nomeada, precedendo concurso, técnica de 1.ª classe de cardiopneumologia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Junho de 2002. (Isento de visto do Tribunal de Contas.)
 
 16 de Maio de 2002. - O Chefe de Repartição de Pessoal, António Martins da Silva.

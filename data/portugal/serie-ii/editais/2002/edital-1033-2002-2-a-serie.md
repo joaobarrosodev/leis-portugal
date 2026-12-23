@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,13 +162,13 @@ Presidente - Presidente do Instituto Politécnico do Cávado e do Ave, Prof. Dou
 
 Vogais:
 
-Prof. Doutor Daniel Bessa Fernandes Coelho.
+Prof. [nome].
 
-Prof.ª Doutora Lúcia Maria Portela Lima Rodrigues.
+Prof.ª [nome].
 
-Prof.ª Doutora Carolina Feleciana de Sá Cunha Machado.
+Prof.ª [nome].
 
-Mestre Maria José da Silva Fernandes.
+Mestre [nome].
 
 10 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

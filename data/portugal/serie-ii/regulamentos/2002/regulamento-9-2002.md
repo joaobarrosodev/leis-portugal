@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,7 +152,7 @@ Contacto.
 
 A disquete ou o CD-ROM deverá ser entregue directamente ou enviado por correio para o Departamento de Mediadores do Instituto de Seguros de Portugal.
 
-Envio por e-mail. - O e-mail, cujo assunto deverá referenciar "Ficheiro mediadores - comissões e montantes fixos", deverá ser enviado para: mediadoresg@isp.pt
+Envio por e-mail. - O e-mail, cujo assunto deverá referenciar "Ficheiro mediadores - comissões e montantes fixos", deverá ser enviado para: [número]
 
 O e-mail deverá conter as seguintes informações:
 

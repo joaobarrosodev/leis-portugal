@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,45 +102,45 @@ Lista n.º 32/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Rafael do Nascimento Lima | 03/06/1985 |
-| Olavo Gomes Pereira | 11/01/1966 |
-| Ana Carolina Oliveira Rios Andrade | 24/04/1992 |
-| Iara Cerqueira Santi | 09/07/1962 |
-| Stephania Melo Ferraz Amazonas | 29/04/1987 |
-| Andre dos Santos Mota | 11/12/1974 |
-| Juliana Benigna de Oliveira Correa | 04/05/1969 |
-| Candace Alves dos Santos | 16/10/1995 |
-| Thiara Rezende Pinto Korez Amorim | 25/06/1983 |
-| Renato Andrade Domingos | 18/03/1988 |
-| Edvaldo Pereira de Souza | 08/02/1973 |
-| Carlos Braz Nascimento de Jesus | 30/03/1987 |
-| Leandro Aleixo dos Santos | 02/04/1991 |
-| Reginaldo Alves de Assis | 09/07/1977 |
-| Edilson Francisco dos Santos | 11/02/1988 |
-| Joedinar Julieta da Costa Santos | 27/05/1992 |
-| Victor Hugo da Silva Soares | 11/06/2000 |
-| Paulo Guilherme de Oliveira e Silva | 11/08/1965 |
-| Carla Maria de Souza Garcia | 16/10/1985 |
-| Diego Pereira Garcia | 04/06/1986 |
-| Luis Eduardo Santana da Silva | 06/08/1985 |
-| Alex Sandro Leonel Andrade | 07/01/1993 |
-| Paulo David Alencar da Silveira | 07/02/1966 |
-| Jennifer Milena Ramos | 24/08/1983 |
-| Liliane Viana Cassiano | 11/05/1982 |
-| Alex Ferreira da Silva | 31/08/1990 |
-| Renata dos Santos Ferreira | 16/03/1988 |
-| Haneley Barbosa Evangelista | 25/01/1990 |
-| Samia Maria Ricardo de Freitas | 01/09/1990 |
-| Danielle da Silva Ferreira de Moura | 07/03/1988 |
-| Halima Fabiane Hamballah Paungartner | 12/04/1973 |
-| Thais Malta Jacques Fragoso | 15/07/1984 |
-| Melissa Hamdallah Paungartner | 01/06/1996 |
-| Regina Emanoela Almeida Pires | 29/10/1991 |
-| Danilo de Oliveira Pires | 11/10/1993 |
-| Ivanice Silva dos Santos | 02/12/1992 |
-| Sheila Batista do Nascimento Menezes | 17/06/1988 |
-| Biliane Moreira Dantas da Silva | 12/12/1988 |
-| Amanda Sousa Rodrigues | 21/05/1982 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 12 de março de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

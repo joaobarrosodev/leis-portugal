@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -284,7 +286,7 @@ v) Se localizem fora das áreas urbanas ou urbanizáveis definidas no Plano Dire
 
 vi) No prédio exista edifício destinado a habitação;
 
-vii) Não se localizem em Áreas de Reserva Ecológica Nacional, Reserva Agrícola Nacional, Parque Natural do Sudoeste Alentejano e Costa Vicentina, Rede Natura 2000, Perímetro de Rega do Mira, Perímetro de Emparcelamento da Várzea de Aljezur e restantes Servidões e Restrições de Utilidade Pública;
+vii) Não se localizem em Áreas de Reserva Ecológica Nacional, Reserva Agrícola Nacional, Parque Natural do Sudoeste Alentejano e Costa Vicentina, Rede Natura 2000, Perímetro de Rega [nome], Perímetro de Emparcelamento da Várzea de Aljezur e restantes Servidões e Restrições de Utilidade Pública;
 
 h) Todas as obras até 90 cm de altura e de área não superior a 5 m2;
 
@@ -662,7 +664,7 @@ Quando o destaque incida sobre prédio em área situada fora do perímetro urban
 
 Pedido de certidão comprovativa de construção anterior à entrada em vigor do Decreto-Lei n.º 38 382 de 7 de agosto de 1951 (RGEU), ou da Postura Municipal de 4 de fevereiro de 1964, ou da Postura Municipal de 6 de julho de 1965.
 
-1 - O pedido de emissão de certidão comprovativa de construção de edifício em data anterior à entrada em vigor do Decreto-Lei n.º 38 382 de 7 de agosto de 1951 (RGEU), no caso de se localizar no perímetro urbano da sede do Concelho de Aljezur, ou em data anterior à Postura Municipal aprovada na reunião de Câmara de 4 de fevereiro de 1964, no caso de se localizar nos perímetros urbanos de Odeceixe, Bordeira, Carrapateira, Rogil, Maria Vinagre, Praia de Odeceixe, Monte Clérigo e Arrifana, ou ainda em data anterior à Postura Municipal de 6 de julho de 1965 no caso de se localizar no restante território do Concelho, deve ser instruído com os seguintes elementos:
+1 - O pedido de emissão de certidão comprovativa de construção de edifício em data anterior à entrada em vigor do Decreto-Lei n.º 38 382 de 7 de agosto de 1951 (RGEU), no caso de se localizar no perímetro urbano da sede do Concelho de Aljezur, ou em data anterior à Postura Municipal aprovada na reunião de Câmara de 4 de fevereiro de 1964, no caso de se localizar nos perímetros urbanos de Odeceixe, Bordeira, Carrapateira, Rogil, [nome], Praia de Odeceixe, Monte Clérigo e Arrifana, ou ainda em data anterior à Postura Municipal de 6 de julho de 1965 no caso de se localizar no restante território do Concelho, deve ser instruído com os seguintes elementos:
 
 a) Certidão da descrição e de todas as inscrições em vigor emitida pela Conservatória do Registo Predial, referente ao prédio ou códigos de acesso às respetivas certidões permanentes de registo predial;
 

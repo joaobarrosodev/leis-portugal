@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 845/2002
 
-Deliberação n.º 845/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 15 de Abril de 2002 (acta n.º 14/CA/2002), analisada a proposta/DOLI/1473, de 8 de Abril de 2002, da comissão de avaliação de transferências de farmácias, relativa ao pedido de transferência da Farmácia da Tapada, sita na Calçada da Tapada, 83-A, freguesia de Alcântara, concelho e distrito de Lisboa, formulado em 28 de Dezembro de 2001, ouvida a ARS e as câmaras municipais competentes, deliberou autorizar a sua transferência, conforme proposto, para a Avenida dos Aliados, lote 1021, Boa-Água 1, freguesia da Quinta do Conde, concelho de Sesimbra, distrito de Setúbal, nos termos do disposto nos n.os 1.º a 6.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro.
+Deliberação n.º 845/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, na sua sessão de 15 de Abril de 2002 (acta n.º 14/CA/2002), analisada a proposta/DOLI/1473, de 8 de Abril de 2002, da comissão de avaliação de transferências de farmácias, relativa ao pedido de transferência da Farmácia da Tapada, sita na Calçada [morada], freguesia de Alcântara, concelho e distrito de Lisboa, formulado em 28 de Dezembro de 2001, ouvida a ARS e as câmaras municipais competentes, deliberou autorizar a sua transferência, conforme proposto, para a Avenida dos Aliados, lote 1021, Boa-Água 1, freguesia da Quinta do Conde, concelho de Sesimbra, distrito de Setúbal, nos termos do disposto nos n.os 1.º a 6.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro.
 
 22 de Abril de 2002. - Pelo Conselho de Administração, o Vice-Presidente, Rogério Gaspar.

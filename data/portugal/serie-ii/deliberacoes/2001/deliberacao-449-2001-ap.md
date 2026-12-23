@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 449/2001 - AP. - Por deliberação de 4 de Janeiro de 2001 do conselho de administração:
 
-Maria José Teixeira Cabral Costeira Paulo, assistente de pediatria (com perfil em neonatologia) do quadro de pessoal deste Hospital, a exercer fnções em regime de tempo completo (trinta e cinco horas/semana) - autorizada a atribuição do regime de trabalho de quarenta e duas horas/semana, em dedicação exclusiva, a partir de 1 de Fevereiro de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente de pediatria (com perfil em neonatologia) do quadro de pessoal deste Hospital, a exercer fnções em regime de tempo completo (trinta e cinco horas/semana) - autorizada a atribuição do regime de trabalho de quarenta e duas horas/semana, em dedicação exclusiva, a partir de 1 de Fevereiro de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
 
-24 de Janeiro de 2001. - O Administrado-Delegado, Luís Gonzaga Machado Ferreira.
+24 de Janeiro de 2001. - O Administrado-Delegado, [nome].

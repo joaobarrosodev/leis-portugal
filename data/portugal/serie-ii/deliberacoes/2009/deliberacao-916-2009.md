@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ Por deliberação do Conselho de Administração da Unidade Local de Saúde do B
 
 Foi autorizada a acumulação de funções privadas no Centro de Saúde de Almodôvar, para orientação do ensino clínico de alunos do Instituto Piaget de Silves, ao seguinte pessoal de enfermagem do mapa de pessoal residual do Centro de Saúde de Almodôvar da ex-Sub-Região de Saúde de Beja:
 
-Marília Madeira da Cruz - Enfermeira Especialista;
+[nome] - Enfermeira Especialista;
 
-Catarina Maria Martins Pereira Colaço - Enfermeira Graduada;
+[nome] - Enfermeira Graduada;
 
-Ângela Maria de Jesus Soares Martins - Enfermeira Graduada;
+[nome] - Enfermeira Graduada;
 
-Lucinda Maria Marques Jorge - Enfermeira Graduada;
+[nome] - Enfermeira Graduada;
 
-Maria Edviges Pereira Canário Luzia - Enfermeira Graduada;
+[nome] - Enfermeira Graduada;
 
-Fátima Isabel Guerreiro Ribeiro - Enfermeira.
+[nome] - Enfermeira.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

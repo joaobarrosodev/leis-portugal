@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2150218:por
 title: Deliberação n.º 105/2010
 short_title: null
-summary: Autoriza a concessão de licença sem remuneração à enfermeira graduada, Susana Cristina Soares de Almeida Pinho de
-  Sousa
+summary: Autoriza a concessão de licença sem remuneração à enfermeira graduada, [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,8 +88,8 @@ validation:
 
 # Deliberação n.º 105/2010
 
-Por deliberação de 25 de Fevereiro de 2009 do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., foi autorizada a concessão de licença sem remuneração, nos termos do n.º 1 do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11 de Setembro, à Enfermeira Graduada, Susana Cristina Soares de Almeida Pinho de Sousa, com efeitos a partir de 01 de Março de 2009.
+Por deliberação de 25 de Fevereiro de 2009 do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., foi autorizada a concessão de licença sem remuneração, nos termos do n.º 1 do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11 de Setembro, à Enfermeira Graduada, [nome], com efeitos a partir de 01 de Março de 2009.
 
-06/01/2010. - Maria Judite Castro Oliveira, a Directora do Departamento de Gestão e Administração Geral.
+06/01/2010. - [nome], a Directora do Departamento de Gestão e Administração Geral.
 
 202776708

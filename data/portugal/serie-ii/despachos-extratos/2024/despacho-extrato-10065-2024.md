@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,21 +89,21 @@ Por despachos da presidente do Instituto Politécnico de Setúbal, proferidos na
 
 De 18 de julho de 2024:
 
-Josefa Maria Martins Azevedo da Cruz, assistente convidada, a exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico - autorizada a prorrogação até 31/08/2024, do contrato de trabalho em funções públicas a termo resolutivo certo, em regime de acumulação, a tempo parcial a 30 %.
+[nome], assistente convidada, a exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico - autorizada a prorrogação até 31/08/2024, do contrato de trabalho em funções públicas a termo resolutivo certo, em regime de acumulação, a tempo parcial a 30 %.
 
 De 30 de julho de 2024:
 
-Vítor Manuel dos Ramos Caldeirinha - autorizado, pelo período de 01/10/2024 a 30/09/2025, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como professor adjunto convidado, em regime de tempo parcial de 50 % para 25 %, em acumulação, com a remuneração mensal de 541,97 €, correspondente ao escalão 1, índice 185, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
+[nome] - autorizado, pelo período de 01/10/2024 a 30/09/2025, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como professor adjunto convidado, em regime de tempo parcial de 50 % para 25 %, em acumulação, com a remuneração mensal de 541,97 €, correspondente ao escalão 1, índice 185, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
 
 De 01 de agosto de 2024:
 
-Augusto Eduardo de Jesus Durand - autorizado, pelo período de 06/08/2024 a 28/02/2026, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial de 50 % para 55 %, com a remuneração mensal de 652,06 €, correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
+[nome] - autorizado, pelo período de 06/08/2024 a 28/02/2026, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial de 50 % para 55 %, com a remuneração mensal de 652,06 €, correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
 
 De 06 de agosto de 2024:
 
-Hugo Miguel da Silva Carvalho - autorizado, pelo período de 01/10/2024 a 30/09/2025, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como professor adjunto convidado, em regime de tempo parcial de 80 % para 30 %, com a remuneração mensal de 650,36 €, correspondente ao escalão 1, índice 185, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
+[nome] - autorizado, pelo período de 01/10/2024 a 30/09/2025, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como professor adjunto convidado, em regime de tempo parcial de 80 % para 30 %, com a remuneração mensal de 650,36 €, correspondente ao escalão 1, índice 185, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
 
-Jorge Miguel Caiado Soares - autorizado, pelo período de 01/10/2024 a 30/09/2025, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial de 55 % para 25 %, com a remuneração mensal de 296,39 €, correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
+[nome] - autorizado, pelo período de 01/10/2024 a 30/09/2025, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial de 55 % para 25 %, com a remuneração mensal de 296,39 €, correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
 
 9 de agosto de 2024. - A Administradora, Doutora Lurdes Pedro.
 

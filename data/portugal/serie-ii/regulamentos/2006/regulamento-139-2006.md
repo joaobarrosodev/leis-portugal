@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Podem inscrever-se para a realização das provas os candidatos que completem 23
 
 ###### Artigo 3.º — Inscrição
 
-1 - A inscrição para a realização das provas é apresentada junto da Repartição Académica do ISCAL, sita na Avenida de Miguel Bombarda, 20, em Lisboa.
+1 - A inscrição para a realização das provas é apresentada junto da Repartição Académica do ISCAL, sita na Avenida [morada], em Lisboa.
 
 2 - A inscrição será efectuada mediante entrega de requerimento, em modelo próprio fornecido pela Repartição Académica, e pagamento das taxas e emolumentos devidos.
 

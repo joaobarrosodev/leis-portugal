@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por eleição realizada no dia 24 de janeiro de 2018:
 
-Juiz Conselheiro Manuel Joaquim de Oliveira Pinto Hespanhol - eleito Vice-Presidente do Supremo Tribunal de Justiça, nos termos do artigo 63.º da [Lei n.º 62/2013](https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514), de 26 de agosto (Lei da Organização do Sistema Judiciário).
+Juiz Conselheiro [nome] - eleito Vice-Presidente do Supremo Tribunal de Justiça, nos termos do artigo 63.º da [Lei n.º 62/2013](https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514), de 26 de agosto (Lei da Organização do Sistema Judiciário).
 
 14 de fevereiro de 2018. - O Administrador do Supremo Tribunal de Justiça, Paulo Barreto.
 

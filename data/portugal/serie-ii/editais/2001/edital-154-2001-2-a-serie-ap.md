@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Edital n.º 154/2001 (2.ª série) - AP. - António Augusto Guedes Barbosa, vereador em exercício, com competências delegadas pelo presidente da Câmara Municipal de Vila Nova de Gaia, pelo Despacho n.º 32/00, de 18 de Dezembro de 2000:
 
-Torna público que, por deliberação camarária, tomada na sua reunião pública realizada em 19 de Janeiro de 2001, foi aprovado proceder à elaboração do Plano de Urbanização da Zona Envolvente VL9 de acordo com delimitação indicada na planta anexa.
+Torna público que, por deliberação camarária, tomada na sua reunião pública realizada em 19 de Janeiro de 2001, foi aprovado proceder à elaboração do Plano de Urbanização [morada] de acordo com delimitação indicada na planta anexa.
 
 Para todos os efeitos legais se publica o presente edital no Diário da República, 2.ª série, em cumprimento da alínea b) do n.º 3 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro.
 

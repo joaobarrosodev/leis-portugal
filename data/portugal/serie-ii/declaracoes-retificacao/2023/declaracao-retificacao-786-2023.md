@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o nome de um dos membros do júri, inform
 
 No n.º 2, «Júri do concurso», onde se lê:
 
-«Doutor Fernando Moreira da Silva, Professor Catedrático Emérito da Faculdade de Arquitetura da Universidade de Lisboa;»
+«Doutor [nome], Professor Catedrático Emérito da Faculdade de Arquitetura da Universidade de Lisboa;»
 
 deve ler-se:
 
-«Doutor Fernando José Carneiro Moreira da Silva, professor catedrático emérito da Faculdade de Arquitetura da Universidade de Lisboa.»
+«Doutor [nome], professor catedrático emérito da Faculdade de Arquitetura da Universidade de Lisboa.»
 
 25 de setembro de 2023. - O Reitor, Rui Manuel Costa Vieira de Castro.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1830430:por
 title: Portaria n.º 442/2013
 short_title: null
-summary: Promove ao posto imediato o TCOR TABST Henrique Manuel Oliveira Pereira
+summary: Promove ao posto imediato o TCOR TABST [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ Quadro de Oficiais TABST
 
 Coronel:
 
-TCOR TABSTQ 040452-H Henrique Manuel Oliveira Ferreira - DAT.
+TCOR TABSTQ [número] [nome] - DAT.
 
-Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de reserva do COR TABST 018029-H Armindo Ferreira Gomes, ocorrida em 29 de dezembro de 2011.
+Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de reserva do COR TABST [número] [nome], ocorrida em 29 de dezembro de 2011.
 
 Conta a antiguidade desde 29 de janeiro de 2013.
 

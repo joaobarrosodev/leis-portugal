@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2020326:por
 title: Portaria n.º 744/2007
 short_title: null
-summary: Passagem à situação de reserva do COR MED (020994-F) Francisco da Conceição Oliveira
+summary: Passagem à situação de reserva do COR MED ([número]) [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,10 +100,10 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de oficiais MED:
 
-COR MED ADCN (020994-F) Francisco da Conceição Oliveira, CASO.
+COR MED ADCN ([número]) [nome], CASO.
 
 Conta esta situação desde 31 de Maio de 2007.
 
 Que fique nulo e sem efeito a portaria n.º 569/2007, publicada no Diário da República, 2.ª série, n.º 133, de 12 de Julho de 2007.
 
-17 de Julho de 2007. - Por subdelegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, Américo Vilarinho Fernandes Alves, MGEN/PILAV.
+17 de Julho de 2007. - Por subdelegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, [nome], MGEN/PILAV.

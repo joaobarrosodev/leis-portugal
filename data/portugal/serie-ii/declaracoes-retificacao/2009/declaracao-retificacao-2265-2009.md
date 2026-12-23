@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,277 +89,277 @@ Declaração de rectificação n.º 2265/2009
 
 Por ter sido publicado com inexactidão no DR, 2.ª série, n.º 157, de 14 de Agosto de 2009, a página 33141, a deliberação n.º 2357/2009, rectifica-se que, onde se lê:
 
-«Aline Rosa de Oliveira Cravo Calrão Duarte, Assistente Administrativa Especialista;
+«[nome], Assistente Administrativa Especialista;
 
-Maria Helena da Conceição Martins Alves, Técnico de Informática Adjunto 2.ª;
+[nome], Técnico de Informática Adjunto 2.ª;
 
-Maria José Neves Lopes Pires Andrade, Técnico Especialista Principal;
+[nome], Técnico Especialista Principal;
 
-Maria Teresa Rodrigues Tavares Correia, Assistente Administrativo Especialista;
+[nome], Assistente Administrativo Especialista;
 
-Lino Manuel de Jesus Teque, Assistente Administrativo Especialista;
+[nome], Assistente Administrativo Especialista;
 
-Maria Amélia Mendes Cameira, Assistente Administrativa Principal;
+[nome], Assistente Administrativa Principal;
 
-Maria Clara Ramos Bastos Coelho, Assistente Administrativa Especialista;
+[nome], Assistente Administrativa Especialista;
 
-Rosa Rodrigues Pereira, Assistente Administrativo;
+[nome], Assistente Administrativo;
 
-Pedro José Garcia Baptista Nogueira, Assessor;
+[nome], Assessor;
 
-Virgínia Maria Pereira, Técnico Superior 1.ª Classe;
+[nome], Técnico Superior 1.ª Classe;
 
-Alfredo Costa, Operador de Reprografia;
+[nome], Operador de Reprografia;
 
-Mário Caldeira Dias, Assessor;
+[nome], Assessor;
 
-Rogério Monteiro Duarte, Assistente Administrativo Especialista;
+[nome], Assistente Administrativo Especialista;
 
-Vítor Manuel Lourenço Machado, Assistente Administrativo Especialista;
+[nome], Assistente Administrativo Especialista;
 
-Maria Elisabeth Borges da Costa, Assistente Administrativo;
+[nome], Assistente Administrativo;
 
-Alice Magro Andrade, Técnico de Emprego 1.ª Classe;
+[nome], Técnico de Emprego 1.ª Classe;
 
-Fernanda Rodrigues Gomes e Silva, Técnico de Emprego Especial;
+[nome], Técnico de Emprego Especial;
 
-Virgínia Cruz Vasconcelos Silva, Assistente Administrativo;
+[nome], Assistente Administrativo;
 
-Dalila Antonieta Rodrigues Costa, Assistente Administrativo Especialista;
+[nome], Assistente Administrativo Especialista;
 
-Maria Manuela Félix Veríssimo dos Santos Assistente Administrativo Especialista;
+[nome];
 
-Celeste Maria Garcia Loureiro Sapateiro, Técnico de Emprego 1.ª Classe;
+[nome], Técnico de Emprego 1.ª Classe;
 
-Miquelina José Santos, Técnico de Emprego 1.ª Classe;
+[nome], Técnico de Emprego 1.ª Classe;
 
-Vitália Maria Pinheiro Santos Borges Travassos, Técnico de Emprego 1.ª Classe;
+[nome], Técnico de Emprego 1.ª Classe;
 
-Elza Rufino Afonso de Jesus Vitorio, Assessor;
+[nome], Assessor;
 
-Albertino Lopes Neves, Técnico de Emprego 1.ª Classe;
+[nome], Técnico de Emprego 1.ª Classe;
 
-Maria José Franco Bento Mesquita Técnico Emprego 1.ª Classe;
+[nome] Técnico Emprego 1.ª Classe;
 
-Carlos José Jacinto Pereira Assistente Administrativo Especialista;
+[nome];
 
-Maria Cristina Santos Costa Cristo, Auxiliar Administrativo;
+[nome], Auxiliar Administrativo;
 
-Maria Fernanda Pisco Amaral Vidazinha, Ajudante Cozinheiro;
+[nome], Ajudante Cozinheiro;
 
-Maria Idalina dos Santos da Rua Mouzinho, Auxiliar Administrativo;
+[nome], Auxiliar Administrativo;
 
-Maria de Jesus Fernandes Silveira Pacheco Gonçalves, Assistente Administrativo Especialista;
+[nome], Assistente Administrativo Especialista;
 
-Maria José Borges Amado Lebre, Ajudante Cozinheiro;
+[nome], Ajudante Cozinheiro;
 
-Maria Adriana Paz Amieira, Auxiliar Limpeza;
+[nome], Auxiliar Limpeza;
 
-Leopoldo José Ferraz Almeida Coutinho, Assessor;
+[nome], Assessor;
 
-Odete Eugenia Samorinho Trigo, Auxiliar Administrativo;
+[nome], Auxiliar Administrativo;
 
-Cláudio Manuel Fernandes, Assistente Administrativo Especialista;
+[nome], Assistente Administrativo Especialista;
 
-Deolinda Pereira Santos Silva, Ajudante;
+[nome], Ajudante;
 
-Fernanda Maria Santos Rodrigues, Ajudante;
+[nome], Ajudante;
 
-Álvaro Mateus Mendes, Conselheiro Orientação Profissional Principal;
+[nome], Conselheiro Orientação Profissional Principal;
 
-Manuel Joaquim Roupa Martins, Técnico Emprego Principal;
+[nome], Técnico Emprego Principal;
 
-Mariana Vicência Carmo Cardoso Conceição, Auxiliar Limpeza;
+[nome], Auxiliar Limpeza;
 
-Alda Maria Pereira Costa Correia Lopes Gonçalves, Assistente Administrativo;
+[nome], Assistente Administrativo;
 
-Alice Antónia Guerreiro, Auxiliar Limpeza;
+[nome], Auxiliar Limpeza;
 
-José Reis Gonçalves, Guarda-Nocturno;
+[nome], Guarda-Nocturno;
 
-Mateus Francisco Piedade Indiano, Guarda-Nocturno;
+[nome], Guarda-Nocturno;
 
-Ana Maria Ferias Paixão Duarte, Conselheiro Orientação Profissional 2.ª Classe;
+[nome], Conselheiro Orientação Profissional 2.ª Classe;
 
-Maria do Céu Torres Soares Ferreira de Oliveira, Assistente Administrativo;
+[nome], Assistente Administrativo;
 
-Maria José Lampreia Malveiro Baião Parreira Técnico Emprego 1.ª Classe;
+[nome] Técnico Emprego 1.ª Classe;
 
-Maria Conceição Santos Gonçalves Carmona Pereira Vicente Técnico Profissional Principal;
+[nome];
 
-António Pinto Almeida Carvalho, Conselheiro Orientação Profissional 1.ª Classe;
+[nome], Conselheiro Orientação Profissional 1.ª Classe;
 
-Eduardo Gilberto Firmino Pacheco, Assessor Principal;
+[nome], Assessor Principal;
 
-Idalina da Conceição Lima Cerqueira, Assistente Administrativo Especialista;
+[nome], Assistente Administrativo Especialista;
 
-José Alberto Bastos Carvalho, Técnico Emprego 1.ª Classe;
+[nome], Técnico Emprego 1.ª Classe;
 
-Maria Graça Pereira Costa Santos Técnico Emprego 1.ª Classe;
+[nome] Emprego 1.ª Classe;
 
-Daniel Braz Henrique, Assistente Administrativo Principal;
+[nome], Assistente Administrativo Principal;
 
-Vítor Hugo Santos Coelho, Assessor;
+[nome], Assessor;
 
-António Joaquim Teixeira Isidorinho, Técnico Emprego 1.ª Classe;
+[nome], Técnico Emprego 1.ª Classe;
 
-João António Almeida Ensina, Técnico Emprego 1.ª Classe;
+[nome], Técnico Emprego 1.ª Classe;
 
-João Leocádio Correia Ricardo, Técnico Emprego 1.ª Classe;
+[nome], Técnico Emprego 1.ª Classe;
 
-Jorge Alberto Nunes Pereira Silva, Motorista de Ligeiros;
+[nome], Motorista de Ligeiros;
 
-José Tomás Rodrigues Viana, Técnico Emprego 1.ª Classe;
+[nome], Técnico Emprego 1.ª Classe;
 
-Maria Helena Chaves Garcia Marques, Assistente Administrativo Especialista;
+[nome], Assistente Administrativo Especialista;
 
-José Eduardo Pires Fortunato, Assistente Administrativo Principal;
+[nome], Assistente Administrativo Principal;
 
-Mário Jorge Fernandes Matos, Técnico Profissional Principal;
+[nome], Técnico Profissional Principal;
 
-Maria João Pinheiro Fernandes Técnico Profissional Especialista;
+[nome];
 
-Efigénia Florinda Monteiro Pires Francisco, Servente;
+[nome], Servente;
 
-Justino Dias da Costa, Motorista de Pesados;
+[nome], Motorista de Pesados;
 
-Maria Isabel das Dores Conduto, Tesoureira.»
+[nome], Tesoureira.»
 
 deve ler-se:
 
-«Aline Rosa de Oliveira Cravo Calrão Duarte, Assistente Administrativa Especialista;
+«[nome], Assistente Administrativa Especialista;
 
-Maria Helena da Conceição Martins Alves, Técnico de Informática Adjunto 2.ª;
+[nome], Técnico de Informática Adjunto 2.ª;
 
-Maria José Neves Lopes Pires Andrade, Técnico Especialista Principal;
+[nome], Técnico Especialista Principal;
 
-Maria Teresa Rodrigues Tavares Correia, Assistente Administrativo Especialista;
+[nome], Assistente Administrativo Especialista;
 
-Lino Manuel de Jesus Teque, Assistente Administrativo Especialista;
+[nome], Assistente Administrativo Especialista;
 
-Maria Amélia Mendes Cameira, Assistente Administrativa Principal;
+[nome], Assistente Administrativa Principal;
 
-Maria Clara Ramos Bastos Coelho, Assistente Administrativa Especialista;
+[nome], Assistente Administrativa Especialista;
 
-Rosa Rodrigues Pereira, Assistente Administrativo;
+[nome], Assistente Administrativo;
 
-Pedro José Garcia Baptista Nogueira, Assessor;
+[nome], Assessor;
 
-Virgínia Maria Pereira, Técnico Superior 1.ª Classe;
+[nome], Técnico Superior 1.ª Classe;
 
-Alfredo Costa, Operador de Reprografia;
+[nome], Operador de Reprografia;
 
-Mário Caldeira Dias, Assessor;
+[nome], Assessor;
 
-Rogério Monteiro Duarte, Assistente Administrativo Especialista;
+[nome], Assistente Administrativo Especialista;
 
-Vítor Manuel Lourenço Machado, Assistente Administrativo Especialista;
+[nome], Assistente Administrativo Especialista;
 
-Maria Elisabeth Borges da Costa, Assistente Administrativo;
+[nome], Assistente Administrativo;
 
-Alice Magro Andrade, Técnico de Emprego 1.ª Classe;
+[nome], Técnico de Emprego 1.ª Classe;
 
-Fernanda Rodrigues Gomes e Silva, Técnico de Emprego Especial;
+[nome], Técnico de Emprego Especial;
 
-Virgínia Cruz Vasconcelos Silva, Assistente Administrativo;
+[nome], Assistente Administrativo;
 
-Dalila Antonieta Rodrigues Costa, Assistente Administrativo Especialista;
+[nome], Assistente Administrativo Especialista;
 
-Maria Manuela Félix Veríssimo dos Santos, Assistente Administrativo Especialista;
+[nome], Assistente Administrativo Especialista;
 
-Celeste Maria Garcia Loureiro Sapateiro, Técnico de Emprego 1.ª Classe;
+[nome], Técnico de Emprego 1.ª Classe;
 
-Miquelina José Santos, Técnico de Emprego 1.ª Classe;
+[nome], Técnico de Emprego 1.ª Classe;
 
-Vitália Maria Pinheiro Santos Borges Travassos, Técnico de Emprego 1.ª Classe;
+[nome], Técnico de Emprego 1.ª Classe;
 
-Elza Rufino Afonso de Jesus Vitorio, Assessor;
+[nome], Assessor;
 
-Albertino Lopes Neves, Técnico de Emprego 1.ª Classe;
+[nome], Técnico de Emprego 1.ª Classe;
 
-Maria José Franco Bento Mesquita, Técnico Emprego 1.ª Classe;
+[nome], Técnico Emprego 1.ª Classe;
 
-Carlos José Jacinto Pereira, Assistente Administrativo Especialista;
+[nome], Assistente Administrativo Especialista;
 
-Maria Fernanda Pisco Amaral Vidazinha, Ajudante Cozinheiro;
+[nome], Ajudante Cozinheiro;
 
-Maria Idalina dos Santos da Rua Mouzinho, Auxiliar Administrativo;
+[nome], Auxiliar Administrativo;
 
-Maria de Jesus Fernandes Silveira Pacheco Gonçalves, Assistente Administrativo Especialista;
+[nome], Assistente Administrativo Especialista;
 
-Maria José Borges Amado Lebre, Ajudante Cozinheiro;
+[nome], Ajudante Cozinheiro;
 
-Maria Adriana Paz Amieira, Auxiliar Limpeza;
+[nome], Auxiliar Limpeza;
 
-Leopoldo José Ferraz Almeida Coutinho, Assessor;
+[nome], Assessor;
 
-Odete Eugenia Samorinho Trigo, Auxiliar Administrativo;
+[nome], Auxiliar Administrativo;
 
-Cláudio Manuel Fernandes, Assistente Administrativo Especialista;
+[nome], Assistente Administrativo Especialista;
 
-Deolinda Pereira Santos Silva, Ajudante;
+[nome], Ajudante;
 
-Fernanda Maria Santos Rodrigues, Ajudante;
+[nome], Ajudante;
 
-Álvaro Mateus Mendes, Conselheiro Orientação Profissional Principal;
+[nome], Conselheiro Orientação Profissional Principal;
 
-Manuel Joaquim Roupa Martins, Técnico Emprego Principal;
+[nome], Técnico Emprego Principal;
 
-Mariana Vicência Carmo Cardoso Conceição, Auxiliar Limpeza;
+[nome], Auxiliar Limpeza;
 
-Alda Maria Pereira Costa Correia Lopes Gonçalves, Assistente Administrativo;
+[nome], Assistente Administrativo;
 
-Alice Antónia Guerreiro, Auxiliar Limpeza;
+[nome], Auxiliar Limpeza;
 
-José Reis Gonçalves, Guarda-Nocturno;
+[nome], Guarda-Nocturno;
 
-Mateus Francisco Piedade Indiano, Guarda-Nocturno;
+[nome], Guarda-Nocturno;
 
-Ana Maria Ferias Paixão Duarte, Conselheiro Orientação Profissional 2.ª Classe;
+[nome], Conselheiro Orientação Profissional 2.ª Classe;
 
-Maria do Céu Torres Soares Ferreira de Oliveira, Assistente Administrativo;
+[nome], Assistente Administrativo;
 
-Maria José Lampreia Malveiro Baião Parreira, Técnico Emprego 1.ª Classe;
+[nome], Técnico Emprego 1.ª Classe;
 
-Maria Conceição Santos Gonçalves Carmona Pereira Vicente, Técnico Profissional Principal;
+[nome], Técnico Profissional Principal;
 
-António Pinto Almeida Carvalho, Conselheiro Orientação Profissional 1.ª Classe;
+[nome], Conselheiro Orientação Profissional 1.ª Classe;
 
-Eduardo Gilberto Firmino Pacheco, Assessor Principal;
+[nome], Assessor Principal;
 
-Idalina da Conceição Lima Cerqueira, Assistente Administrativo Especialista;
+[nome], Assistente Administrativo Especialista;
 
-José Alberto Bastos Carvalho, Técnico Emprego 1.ª Classe;
+[nome], Técnico Emprego 1.ª Classe;
 
-Maria Graça Pereira Costa Santos Técnico Emprego 1.ª Classe;
+[nome] Emprego 1.ª Classe;
 
-Daniel Braz Henrique, Assistente Administrativo Principal;
+[nome], Assistente Administrativo Principal;
 
-Vítor Hugo Santos Coelho, Assessor;
+[nome], Assessor;
 
-António Joaquim Teixeira Isidorinho, Técnico Emprego 1.ª Classe;
+[nome], Técnico Emprego 1.ª Classe;
 
-João António Almeida Ensina, Técnico Emprego 1.ª Classe;
+[nome], Técnico Emprego 1.ª Classe;
 
-João Leocádio Correia Ricardo, Técnico Emprego 1.ª Classe;
+[nome], Técnico Emprego 1.ª Classe;
 
-Jorge Alberto Nunes Pereira Silva, Motorista de Ligeiros;
+[nome], Motorista de Ligeiros;
 
-José Tomás Rodrigues Viana, Técnico Emprego 1.ª Classe;
+[nome], Técnico Emprego 1.ª Classe;
 
-Maria Helena Chaves Garcia Marques, Assistente Administrativo Especialista;
+[nome], Assistente Administrativo Especialista;
 
-José Eduardo Pires Fortunato, Assistente Administrativo Principal;
+[nome], Assistente Administrativo Principal;
 
-Mário Jorge Fernandes Matos, Técnico Profissional Principal;
+[nome], Técnico Profissional Principal;
 
-Maria João Pinheiro Fernandes, Técnico Profissional Especialista;
+[nome], Técnico Profissional Especialista;
 
-Efigénia Florinda Monteiro Pires Francisco, Servente;
+[nome], Servente;
 
-Justino Dias da Costa, Motorista de Pesados;
+[nome], Motorista de Pesados;
 
-Maria Isabel das Dores Conduto, Tesoureira.»
+[nome], Tesoureira.»
 
 7 de Setembro de 2009. - A Directora, Sara Maria Murta Ribeiro.
 

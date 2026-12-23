@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1613688:por
 title: Deliberação n.º 1774/2008
 short_title: null
-summary: Delegação de competências na coordenadora do Núcleo de Fiscalização e Contra-Ordenações da DRMTC, licenciada Ana
-  Cristina Rijo de Araújo e Silva
+summary: Delegação de competências na coordenadora do Núcleo de Fiscalização e Contra-Ordenações da DRMTC, licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +104,7 @@ Delegação de Competências Núcleo de Fiscalização e Contra-Ordenações da 
 
 Ao abrigo do disposto no n.º 2 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, nos artigos 35.º a 40.º do Código do Procedimento Administrativo e tendo em conta o disposto nas alíneas f) e g) do n.º 3 do artigo 5.º do [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril e no n.º 1 do artigo 15.º dos Estatutos aprovados pela Portaria n.º 545/2007, de 30 de Abril, o conselho directivo do Instituto da Mobilidade e dos Transportes Terrestres delibera:
 
-1 - Delegar na Coordenadora do Núcleo de Fiscalização e Contra-Ordenações do Centro, licenciada Ana Cristina Rijo de Araújo e Silva os poderes para, no âmbito da actividade contra-ordenacional da competência do IMTT, I. P., e na respectiva área de jurisdição, promover a instrução dos processos de contra-ordenação, aplicar as correspondentes coimas e, no que respeita aos processos contra-ordenacionais previstos na [Lei n.º 28/2006](https://diariodarepublica.pt/dr/detalhe/lei/28-2006-538026), de 4 de Julho, decidir o seu arquivamento;
+1 - Delegar na Coordenadora do Núcleo de Fiscalização e Contra-Ordenações do Centro, licenciada [nome] os poderes para, no âmbito da actividade contra-ordenacional da competência do IMTT, I. P., e na respectiva área de jurisdição, promover a instrução dos processos de contra-ordenação, aplicar as correspondentes coimas e, no que respeita aos processos contra-ordenacionais previstos na [Lei n.º 28/2006](https://diariodarepublica.pt/dr/detalhe/lei/28-2006-538026), de 4 de Julho, decidir o seu arquivamento;
 
 2 - A presente deliberação produz efeitos desde 1 de Fevereiro de 2008, considerando-se ratificados todos os actos anteriormente praticados no âmbito das competências do IMTT, I. P.
 

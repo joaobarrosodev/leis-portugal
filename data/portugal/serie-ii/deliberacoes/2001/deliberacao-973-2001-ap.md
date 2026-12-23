@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 973/2001 - AP. - Por deliberação do conselho de administração de 3 de Abril de 2001, está autorizada a praticar o regime de horário acrescido a seguinte enfermeira, com efeitos a partir de 1 de Abril de 2001:
 
-Susana Alexandra Sorribas Santos.
+[nome].
 
 20 de Abril de 2001. - A Chefe de Secção, Maria Carolina Mestre.

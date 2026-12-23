@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 788/2003. - Por deliberação do conselho de administração do Hospital de Santa Marta, S. A., de 30 de Abril de 2003:
 
-Maria Isabel da Silva Sousa e Maria do Rosário Rosado Fachadas, técnicas de radiologia de 2.ª classe do quadro do Hospital de São José - nomeadas técnicas de radiologia de 2.ª classe do quadro do Hospital de Santa Marta, S. A., considerando-se exoneradas do anterior lugar a partir da data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnicas de radiologia de 2.ª classe do quadro do Hospital de São José - nomeadas técnicas de radiologia de 2.ª classe do quadro do Hospital de Santa Marta, S. A., considerando-se exoneradas do anterior lugar a partir da data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 12 de Maio de 2003. - A Presidente do Conselho de Administração, Teresa Sustelo.

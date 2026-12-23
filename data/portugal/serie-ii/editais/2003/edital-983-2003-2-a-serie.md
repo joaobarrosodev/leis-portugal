@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 983/2003 (2.ª série)
 
-Edital n.º 983/2003 (2.ª série). - Dionísio Afonso Gonçalves, professor catedrático e presidente do Instituto Politécnico de Bragança, torna público, nos termos dos artigos 5.º, 7.º, 10.º, 15.º e 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, o seguinte:
+Edital n.º 983/2003 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico de Bragança, torna público, nos termos dos artigos 5.º, 7.º, 10.º, 15.º e 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, o seguinte:
 
 1 - Autorizado por seu despacho de 11 de Agosto de 2003, encontra-se aberto concurso documental para recrutamento de um professor-adjunto para a Escola Superior de Educação de Bragança deste Instituto, no Departamento de Educação Musical, pelo prazo de 30 dias seguidos a partir da publicação do presente edital no Diário da República.
 
@@ -160,13 +162,13 @@ Entrevista.
 
 9 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Maria da Graça Figueiredo Mota, professora-coordenadora da Escola Superior de Educação do Porto.
+Presidente - [nome], professora-coordenadora da Escola Superior de Educação do Porto.
 
 Vogais:
 
-Rui Manuel Pinto Oliveira Ferreira, professor-adjunto da Escola Superior de Educação do Porto.
+[nome], professor-adjunto da Escola Superior de Educação do Porto.
 
-Graça Maria Boal Palheiros, professora-adjunta da Escola Superior de Educação do Porto.
+[nome], professora-adjunta da Escola Superior de Educação do Porto.
 
 10 - O não cumprimento do estipulado no presente edital implica a exclusão dos candidatos.
 

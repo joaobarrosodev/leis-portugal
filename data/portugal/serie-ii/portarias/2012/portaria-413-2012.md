@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2797747:por
 title: Portaria n.º 413/2012
 short_title: null
-summary: Nomeia o capitão-de-mar-e-guerra da classe de Marinha Filipe Alexandre Silvestre Matos Nogueira para o cargo de capitão
-  do Porto de Ponta Delgada e de Vila do Porto e, em acumulação, 2.º comandante da Zona Marítima dos Açores
+summary: Nomeia o capitão-de-mar-e-guerra da classe de Marinha [nome] para o cargo de capitão do Porto de Ponta Delgada e
+  de Vila do Porto e, em acumulação, 2.º comandante da Zona Marítima dos Açores
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 413/2012
 
-Manda o chefe do Estado-Maior da Armada e Autoridade Marítima Nacional, nomear o 20983 Capitão-de-mar-e-guerra da classe de Marinha Filipe Alexandre Silvestre Matos Nogueira, para o cargo de capitão do Porto de Ponta Delgada e de Vila do Porto e, em acumulação, 2.º comandante da Zona Marítima dos Açores, em substituição do 20481 Capitão-de-mar-e-guerra da classe de Marinha João António da Cruz Rodrigues Gonçalves, que fica exonerado dos referidos cargos pela presente portaria na data em que o oficial agora nomeado assuma funções.
+Manda o chefe do Estado-Maior da Armada e Autoridade Marítima Nacional, nomear o [número] Capitão-de-mar-e-guerra da classe de Marinha [nome], para o cargo de capitão do Porto de Ponta Delgada e de Vila do Porto e, em acumulação, 2.º comandante da Zona Marítima dos Açores, em substituição do [número] Capitão-de-mar-e-guerra da classe de Marinha [nome], que fica exonerado dos referidos cargos pela presente portaria na data em que o oficial agora nomeado assuma funções.
 
 21-08-2012. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,9 +99,9 @@ Para prosseguir esta missão, o Camões, I. P., tem à sua guarda o arquivo defi
 
 Para além do seu valor histórico, este espólio documenta as transformações que ocorreram no panorama científico, tecnológico, cultural, artístico, social, político e económico durante o século xx, em Portugal, incluindo documentação de organismos que antecederam ao Camões, I. P., nomeadamente: JEN - Junta de Educação Nacional (1929-1936); IAC - Instituto para a Alta Cultura (1936-1952); IAC - Instituto de Alta Cultura (1952-1976); ICAP - Instituto de Cultura Portuguesa (1976-1980); ICALP - Instituto de Cultura e Língua Portuguesa (1980-1992); IC - Instituto Camões (1992 a 2012). Inclui ainda documentação produzida pelos seguintes organismos: Instituto Nacional de Investigação Científica (INIC) e Junta Nacional de Investigação Científica e Tecnológica (JNICT).
 
-No âmbito do Plano de Recuperação e Resiliência (PRR), o Camões, I. P., irá desenvolver o projeto 11867 - Camões ID/Digitalização do Acervo Documental do Instituto Camões, que consiste na digitalização de 29.315 processos do ex-Instituto Camões, que compreendem 2.287.000 folhas soltas inferiores a A3 e 160.000 folhas encadernadas, recortes de jornais, mapas, entre outros documentos de vários formatos. Visa-se melhorar o acesso e a consulta eletrónica ao acervo de conteúdos existentes, assim como disponibilizar na Internet, de forma simples e gratuita, informação arquivística de caráter público.
+No âmbito do Plano de Recuperação e Resiliência (PRR), o Camões, I. P., irá desenvolver o projeto [número] - [nome]/Digitalização do Acervo Documental do Instituto Camões, que consiste na digitalização de 29.315 processos do ex-Instituto Camões, que compreendem 2.287.000 folhas soltas inferiores a A3 e 160.000 folhas encadernadas, recortes de jornais, mapas, entre outros documentos de vários formatos. Visa-se melhorar o acesso e a consulta eletrónica ao acervo de conteúdos existentes, assim como disponibilizar na Internet, de forma simples e gratuita, informação arquivística de caráter público.
 
-Assim sendo, foi submetido, no âmbito do PRR, o Pedido de Antecipação de Inscrição Orçamental e de Assunção de Encargos Plurianuais (PAIAP), nos termos do artigo 4.º da [Portaria n.º 48/2021](https://diariodarepublica.pt/dr/detalhe/portaria/48-2021-158772231), de 4 de março, o qual foi objeto do Despacho n.º 1203/2021/SEO exarado pela Secretária de Estado de Orçamento.
+Assim sendo, foi submetido, no âmbito do PRR, o Pedido de Antecipação de Inscrição Orçamental e de [nome] (PAIAP), nos termos do artigo 4.º da [Portaria n.º 48/2021](https://diariodarepublica.pt/dr/detalhe/portaria/48-2021-158772231), de 4 de março, o qual foi objeto do Despacho n.º 1203/2021/SEO exarado pela Secretária de Estado de Orçamento.
 
 Nestes termos, considerando que o encargo orçamental decorrente do contrato de aquisição de serviços de digitalização do acervo documental será repartido pelos anos de 2022 e 2023, torna-se necessária a autorização para a extensão dos respetivos encargos.
 

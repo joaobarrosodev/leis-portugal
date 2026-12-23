@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,23 +114,23 @@ Ponto 7 - análise, discussão e votação da nova versão do Plano de Pormenor 
 
 Na discussão deste assunto usaram da palavra os seguintes membros:
 
-António Lourenço - lamentando que este Plano de Pormenor não tenha sido analisado na Comissão de Urbanismo e Ambiente;
+[nome] - lamentando que este Plano de Pormenor não tenha sido analisado na Comissão de Urbanismo e Ambiente;
 
-Joaquim Pereira - questionou o Presidente da Comissão de Urbanismo por não ter havido discussão deste Plano na Comissão;
+[nome] - questionou o Presidente da Comissão de Urbanismo por não ter havido discussão deste Plano na Comissão;
 
-Luís Rodrigues - lembrou ao anterior membro que este Plano já esteve presente numa das reuniões da Comissão;
+[nome] - lembrou ao anterior membro que este Plano já esteve presente numa das reuniões da Comissão;
 
-Joaquim Pereira - informou que não sabe qual a versão que foi discutida anteriormente, embora nunca tenha faltado a nenhuma reunião da Comissão. Afirmou que o que está para ser aprovado nesta sessão é a nova versão do Plano, e essa não foi discutida;
+[nome] - informou que não sabe qual a versão que foi discutida anteriormente, embora nunca tenha faltado a nenhuma reunião da Comissão. Afirmou que o que está para ser aprovado nesta sessão é a nova versão do Plano, e essa não foi discutida;
 
 Presidente da Câmara - esclareceu que não houve alterações significativas ao Plano no que concerne a índices de construção;
 
-António Lourenço - considerou-se elucidado com os esclarecimentos prestados pelo Presidente.
+[nome] - considerou-se elucidado com os esclarecimentos prestados pelo Presidente.
 
-Submetida à votação, a nova versão do referido Plano de Pormenor foi aprovada por maioria, com duas abstenções (de António Maduro e António Lourenço) e 21 votos a favor:
+Submetida à votação, a nova versão do referido Plano de Pormenor foi aprovada por maioria, com duas abstenções (de [nome]) e 21 votos a favor:
 
-António Maduro fez declaração de voto, que fica anexa como documento n.º 10.
+[nome] fez declaração de voto, que fica anexa como documento n.º 10.
 
-António Lourenço fez declaração de voto no sentido de corroborar a declaração de voto do Presidente da Assembleia Municipal.
+[nome] fez declaração de voto no sentido de corroborar a declaração de voto do Presidente da Assembleia Municipal.
 
 (Assinatura ilegível.)
 

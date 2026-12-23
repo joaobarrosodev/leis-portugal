@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1326/2003. - Por deliberação do conselho de administração do Hospital de Santa Marta, S. A., de 13 de Agosto de 2003:
 
-Ana Isabel Venâncio Oliveira Galrinho, assistente hospitalar de cardiologia do quadro do Hospital de Curry Cabral, em regime de tempo completo, trinta e cinco horas semanais - nomeada assistente hospitalar de cardiologia do quadro do Hospital de Santa Marta, S. A., em regime de tempo completo, trinta e cinco horas semanais, considerando-se exonerada do anterior lugar a partir da data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente hospitalar de cardiologia do quadro do Hospital de Curry Cabral, em regime de tempo completo, trinta e cinco horas semanais - nomeada assistente hospitalar de cardiologia do quadro do Hospital de Santa Marta, S. A., em regime de tempo completo, trinta e cinco horas semanais, considerando-se exonerada do anterior lugar a partir da data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 22 de Agosto de 2003. - A Presidente do Conselho de Administração, Teresa Sustelo.

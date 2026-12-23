@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:183242185:por
 title: Deliberação (extrato) n.º 577/2022
 short_title: null
-summary: Nomeação de Dr. Manuel Justino Matos Cunha para o cargo de assistente graduado sénior de hematologia clínica
+summary: Nomeação de Dr. [nome] para o cargo de assistente graduado sénior de hematologia clínica
 jurisdiction: portugal
 territory: null
 document_type: deliberacao-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Transição para a Categoria de Assistente Graduado Sénior de Hematologia Clínica
 
-Na sequência de procedimento concursal, aberto por aviso (extrato) n.º 769/2022, publicado no Diário da República, 2.ª série, n.º 9, de 13 de janeiro de 2022 e por deliberação do Conselho Administração do Centro Hospitalar Trás-os-Montes e Alto Douro, EPE, datada de 21 de abril de 2022, o Dr. Manuel Justino Matos Cunha, assistente graduado de Hematologia Clínica, transita para a categoria de assistente graduado sénior de Hematologia Clínica regime de contrato trabalho em funções públicas por tempo indeterminado e com o regime de trabalho em 42 horas semanais em dedicação exclusiva do mapa de pessoal deste Centro Hospitalar, com efeitos ao primeiro dia do mês seguinte à publicação deste aviso.
+Na sequência de procedimento concursal, aberto por aviso (extrato) n.º 769/2022, publicado no Diário da República, 2.ª série, n.º 9, de 13 de janeiro de 2022 e por deliberação do Conselho Administração do Centro Hospitalar Trás-os-Montes e Alto Douro, EPE, datada de 21 de abril de 2022, o Dr. [nome], assistente graduado de Hematologia Clínica, transita para a categoria de assistente graduado sénior de Hematologia Clínica regime de contrato trabalho em funções públicas por tempo indeterminado e com o regime de trabalho em 42 horas semanais em dedicação exclusiva do mapa de pessoal deste Centro Hospitalar, com efeitos ao primeiro dia do mês seguinte à publicação deste aviso.
 
 27-04-2022. - O Diretor do Serviço de Gestão e Recursos Humanos, Miguel Taveira Maravilha.
 

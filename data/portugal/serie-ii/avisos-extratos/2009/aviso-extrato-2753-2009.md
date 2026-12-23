@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1122272:por
 title: Aviso (extracto) n.º 2753/2009
 short_title: null
-summary: Equiparação a bolseiro da licenciada Bernardina da Silva Gonçalves
+summary: Equiparação a bolseiro da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Por despacho do Sr. Director de 07/01/2008 proferido por delegação de competê
 
 Concedida a equiparação a bolseiro, fora do país à funcionária não docente da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa abaixo indicada:
 
-Licenciada Bernardina da Silva Gonçalves - Técnica superior de 1.ª classe, no período de 16 a 25.01.2008.
+Licenciada [nome] - Técnica superior de 1.ª classe, no período de 16 a 25.01.2008.
 
 21 de Janeiro de 2009. - O Secretário, Luís Filipe G. Gaspar.

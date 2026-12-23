@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181568446:por
 title: Deliberação n.º 432/2022
 short_title: null
-summary: Acumulação de funções de António Alberto Santos Oliveira
+summary: Acumulação de funções de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,8 +94,8 @@ validation:
 
 Por deliberação do Conselho de Administração de 17/02/2022:
 
-António Alberto Santos Oliveira, Assistente Graduado, de Cirurgia Geral, em regime de contrato de trabalho em funções públicas no Centro Hospitalar do Baixo Vouga, E. P. E., autorizada a acumulação de funções privadas, nos termos da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho. (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de agosto.)
+[nome], Assistente Graduado, de Cirurgia Geral, em regime de contrato de trabalho em funções públicas no Centro Hospitalar do Baixo Vouga, E. P. E., autorizada a acumulação de funções privadas, nos termos da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho. (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de agosto.)
 
-23/02/2022. - A Técnica Superior do Serviço de Gestão de Recursos Humanos, Aida Maria Marques Teixeira Valente Monteiro.
+23/02/2022. - A Técnica Superior do Serviço de Gestão de Recursos Humanos, [nome].
 
 315056786

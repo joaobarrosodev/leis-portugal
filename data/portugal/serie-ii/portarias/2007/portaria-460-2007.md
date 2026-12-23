@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:946872:por
 title: Portaria n.º 460/2007
 short_title: null
-summary: Promoção a alferes do ASP RC NIM 06093398, Emanuel Arnaldo Sardo Fidalgo
+summary: Promoção a alferes do ASP RC NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Portaria n.º 460/2007
 
-Manda o Chefe de Estado-Maior do Exército promover ao posto de alferes desde 17 de Agosto de 2006, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, o aspirante a oficial 06093398 ASP RC, Emanuel Arnaldo Sardo Fidalgo - ETP.
+Manda o Chefe de Estado-Maior do Exército promover ao posto de alferes desde 17 de Agosto de 2006, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, o aspirante a oficial [número] ASP RC, [nome] - ETP.
 
-9 de Maio de 2007. - Por subdelegação do Major General DARH, após subdelegação do Tenente General AGE, por delegação do General CEME, o Chefe da Repartição, José Manuel P. Esperança da Silva, COR INF.
+9 de Maio de 2007. - Por subdelegação do Major General DARH, após subdelegação do Tenente General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

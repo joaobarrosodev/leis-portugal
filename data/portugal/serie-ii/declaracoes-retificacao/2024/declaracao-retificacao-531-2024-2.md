@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Declaração de Retificação n.º 531/2024/2
 
-Tendo sido publicado com inexatidão o [Despacho n.º 6917/2024](https://diariodarepublica.pt/dr/detalhe/despacho/6917-2024-869608359), no Diário da República, 2.ª série, n.º 119, de 21 de junho de 2024, relativo à nomeação da mestre Inês Simões Farinha como inspetora da Inspeção-Geral da Administração Interna, retifica-se que onde se lê "nos termos do n.º 1 e da alínea b) do n.º 2 do artigo 13.º do [Decreto-Lei n.º 170/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2009-493034), de 3 de agosto" deve ler-se "nos termos do disposto nos artigos 11.º e 13.º do [Decreto-Lei n.º 22/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2021-159432385), de 15 de março".
+Tendo sido publicado com inexatidão o [Despacho n.º 6917/2024](https://diariodarepublica.pt/dr/detalhe/despacho/6917-2024-869608359), no Diário da República, 2.ª série, n.º 119, de 21 de junho de 2024, relativo à nomeação da mestre [nome] como inspetora da Inspeção-Geral da Administração Interna, retifica-se que onde se lê "nos termos do n.º 1 e da alínea b) do n.º 2 do artigo 13.º do [Decreto-Lei n.º 170/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2009-493034), de 3 de agosto" deve ler-se "nos termos do disposto nos artigos 11.º e 13.º do [Decreto-Lei n.º 22/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2021-159432385), de 15 de março".
 
 3 de julho de 2024. - A Ministra da Administração Interna, Maria Margarida Blasco Martins Augusto.
 

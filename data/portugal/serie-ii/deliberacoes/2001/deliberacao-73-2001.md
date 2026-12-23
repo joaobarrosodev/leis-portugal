@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 73/2001
 
-Deliberação n.º 73/2001. - Delegação de competências. - 1 - No uso dos poderes que lhe são conferidos pelo artigo 11.º do [Decreto-Lei n.º 260/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1993-346485), de 23 de Julho, e ao abrigo do disposto no artigo 15.º do [Decreto-Lei n.º 64/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-1989-612243), de 25 de Fevereiro, o conselho directivo delega no licenciado José Fernando Monteiro Queirós, director do Lar das Fontainhas, competências para:
+Deliberação n.º 73/2001. - Delegação de competências. - 1 - No uso dos poderes que lhe são conferidos pelo artigo 11.º do [Decreto-Lei n.º 260/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1993-346485), de 23 de Julho, e ao abrigo do disposto no artigo 15.º do [Decreto-Lei n.º 64/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-1989-612243), de 25 de Fevereiro, o conselho directivo delega no licenciado [nome], director do Lar das Fontainhas, competências para:
 
 1.1 - Subscrever a correspondência oficial do estabelecimento, qualquer que seja o suporte, com excepção da que for endereçada aos gabinetes dos membros do Governo, Governo Civil, direcções-gerais e Instituto de Gestão Financeira da Segurança Social;
 

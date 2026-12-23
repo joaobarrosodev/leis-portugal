@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:924997:por
 title: Deliberação n.º 2013/2008
 short_title: null
-summary: Autorizada a renovação de licença sem vencimento por mais um ano a Susana Maria Carvalho Rocha Freitas
+summary: Autorizada a renovação de licença sem vencimento por mais um ano a [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 2013/2008
 
-Por deliberação do conselho directivo da Administração Regional de Saúde do Norte, I.P. de 2008-02-07, foi autorizada a renovação da Licença sem Vencimento por mais um ano, à Enfermeira Susana Maria Carvalho Rocha Freitas, nos termos do n.º 1 do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777) de 31 de Março, com efeitos a 01 de Fevereiro de 2008.
+Por deliberação do conselho directivo da Administração Regional de Saúde do Norte, I.P. de 2008-02-07, foi autorizada a renovação da Licença sem Vencimento por mais um ano, à Enfermeira [nome], nos termos do n.º 1 do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777) de 31 de Março, com efeitos a 01 de Fevereiro de 2008.
 
 18 de Julho de 2008. - O Vice-Presidente do Conselho Directivo, Fernando Manuel Ferreira Araújo.

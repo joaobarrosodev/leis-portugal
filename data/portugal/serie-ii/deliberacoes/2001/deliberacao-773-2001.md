@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 773/2001
 
-Deliberação n.º 773/2001. - Considerando que a sociedade Davi Farmacêutica, Lda., é titular da autorização de introdução no mercado do medicamento Cromex 2%, colírio, na apresentação de frascos de 10 ml, consubstanciada na autorização com o registo n.º 9526301;
+Deliberação n.º 773/2001. - Considerando que a sociedade [nome], Lda., é titular da autorização de introdução no mercado do medicamento Cromex 2%, colírio, na apresentação de frascos de 10 ml, consubstanciada na autorização com o registo n.º 9526301;
 
 Considerando que o Instituto Nacional da Farmácia e do Medicamento (INFARMED) recebeu um alerta de uma farmácia sita na cidade de Vila Nova de Gaia comunicando que tinha detectado uma embalagem do medicamento Cromex 2%, colírio, lote G 073, validade "Março de 2002", com precipitação, sendo este medicamento uma solução aquosa, de acordo com o descrito na sua autorização de introdução no mercado;
 
@@ -100,7 +102,7 @@ Considerando que, em face do exposto, se concluiu que o produto apresentava risc
 
 Considerando que em 27 de Março de 2001 o INFARMED recebeu outros dois alertas, provenientes um de uma farmácia sita na cidade de Coimbra e outro de uma farmácia do Algarve;
 
-Considerando que os alertas das farmácias referiam que tinham detectado uma embalagem do lote n.º 92 039, de Cromex 2%, colírio, solução 10 ml, validade "2001", da firma Davi Farmacêutica, Lda., com precipitação, sendo este medicamento uma solução aquosa, como está descrito na sua AIM;
+Considerando que os alertas das farmácias referiam que tinham detectado uma embalagem do lote n.º 92 039, de Cromex 2%, colírio, solução 10 ml, validade "2001", da firma [nome], Lda., com precipitação, sendo este medicamento uma solução aquosa, como está descrito na sua AIM;
 
 Considerando que no seguimento dos alertas o INFARMED procedeu ao registo das ocorrências;
 
@@ -108,6 +110,6 @@ Considerando que, em face do exposto, se conclui que o produto apresenta risco p
 
 O conselho de administração do INFARMED, ao abrigo das disposições conjugadas dos artigos 15.º, n.º 1, alínea a), 11.º, n.º 1, alínea e), e 15.º, n.º 6, todos do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, com as alterações introduzidas pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, e do n.º 3.1 do despacho n.º 6099/2000, de 8 de Fevereiro, do Secretário de Estado da Saúde, publicado no Diário da República, 2.ª série, n.º 65, de 17 de Março de 2000, delibera ordenar a retirada do mercado de todos os lotes em todas as apresentações do medicamento Cromex 2%, colírio.
 
-A presente deliberação deve ser notificada à sociedade Davi Farmacêutica, Lda.
+A presente deliberação deve ser notificada à sociedade [nome], Lda.
 
 27 de Março de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - C. Laranjeira Henriques, vogal - Emília Alves, vogal.

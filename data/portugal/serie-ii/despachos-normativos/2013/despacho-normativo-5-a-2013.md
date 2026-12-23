@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -147,7 +149,7 @@ Tendo sido criada uma nova instituição denominada Universidade de Lisboa, que 
 
 Considerando que, nos termos do artigo 11.º do referido diploma, que procedeu à fusão das Universidades de Lisboa e Técnica de Lisboa, foi constituída uma assembleia estatutária composta pelos reitores e conselhos gerais daquelas universidades;
 
-Considerando que a assembleia estatutária reunida no passado dia 16 de abril de 2013 aprovou, por unanimidade, os estatutos da Universidade de Lisboa, tendo os mesmo sido submetidos, pelos Senhores Reitores das Universidades de Lisboa e Técnica de Lisboa, Professores Doutores António Sampaio da Nóvoa e António Cruz Serra, respetivamente, a homologação ministerial;
+Considerando que a assembleia estatutária reunida no passado dia 16 de abril de 2013 aprovou, por unanimidade, os estatutos da Universidade de Lisboa, tendo os mesmo sido submetidos, pelos Senhores Reitores das Universidades de Lisboa e Técnica de Lisboa, Professores Doutores [nome], respetivamente, a homologação ministerial;
 
 Considerando o despacho do Senhor Secretário de Estado do Ensino Superior, Professor Doutor João Filipe Queiró, exarado sobre parecer da Secretaria Geral do Ministério da Educação e Ciência que procedeu à verificação da conformidade legal dos mesmos estatutos, no sentido favorável à homologação, com o seguinte teor "Concordo com a proposta de homologação dos estatutos da Universidade de Lisboa, que submeto à consideração do Senhor Ministro da Educação e Ciência". Ao abrigo do artigo 69.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro: Determino:
 

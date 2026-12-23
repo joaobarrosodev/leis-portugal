@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1016,7 +1018,7 @@ As situações não contempladas no presente Regulamento serão resolvidas, casu
 
 ###### Artigo 81.º — Norma revogatória
 
-São expressamente revogados os Regulamentos dos Cemitérios do Montijo e do Pinhal do Fidalgo aprovados em Assembleia Municipal de 26 de Maio de 1969 e 23 de Setembro de 1994, respectivamente, bem como todas as respectivas alterações.
+São expressamente revogados os Regulamentos dos Cemitérios do [nome] aprovados em Assembleia Municipal de 26 de Maio de 1969 e 23 de Setembro de 1994, respectivamente, bem como todas as respectivas alterações.
 
 ###### Artigo 82.º — Entrada em vigor
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,4 +172,4 @@ O relatório de avaliação a que se reporta o n.º 3 do artigo 65.º da [Lei n.
 
 2 - Os respectivos Serviços Administrativos funcionam, provisoriamente, na Rua Augusta, 118, 4.º, 1100-054 Lisboa.
 
-18 de Dezembro de 2001. - O Presidente do Conselho de Acompanhamento dos Julgados de Paz, J. O. Cardona Ferreira.
+18 de Dezembro de 2001. - O Presidente do Conselho de Acompanhamento dos Julgados de Paz, [nome].

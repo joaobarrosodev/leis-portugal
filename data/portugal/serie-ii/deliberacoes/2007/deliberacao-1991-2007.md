@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1081107:por
 title: Deliberação n.º 1991/2007
 short_title: null
-summary: Acumulação de funções de Maria Alexandra André
+summary: Acumulação de funções de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1991/2007
 
-Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, E. P. E., de 20 de Setembro de 2007, foi Maria Alexandra de Albuquerque André, técnica de 2.ª classe de radiologia do quadro de pessoal deste Hospital, autorizada a acumular de funções na Escola Superior de Tecnologia de Saúde de Coimbra pelo período de um ano. (Isento de fiscalização do Tribunal de Contas.)
+Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, E. P. E., de 20 de Setembro de 2007, foi [nome], técnica de 2.ª classe de radiologia do quadro de pessoal deste Hospital, autorizada a acumular de funções na Escola Superior de Tecnologia de Saúde de Coimbra pelo período de um ano. (Isento de fiscalização do Tribunal de Contas.)
 
 26 de Setembro de 2007. - A Vogal do Conselho de Administração, Isabel Bento.

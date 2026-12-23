@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Deliberação n.º 1449/2004. - Considerando que, de acordo com o n.º 1 do arti
 
 Considerando que foram cumpridos os procedimentos de selecção determinados nos n.os 1 e 2 do artigo 21.º e nos termos do disposto no n.º 5 do mesmo artigo da citada lei:
 
-Nomeio directora do Serviço de Aprovisionamento e Stocks, em comissão de serviço, pelo período de três anos, a licenciada Maria do Carmo Soares Ferreira, com efeitos a partir de 18 de Novembro de 2004.
+Nomeio directora do Serviço de Aprovisionamento e Stocks, em comissão de serviço, pelo período de três anos, a licenciada [nome], com efeitos a partir de 18 de Novembro de 2004.
 
 A nomeada tem o perfil pretendido para prosseguir as atribuições e os objectivos do Serviço e é dotada da necessária competência para o exercício do cargo, conforme é amplamente confirmado pelo curriculum vitae anexo.
 
@@ -98,68 +100,4 @@ A nomeada tem o perfil pretendido para prosseguir as atribuições e os objectiv
 
 ## ANEXO — Curriculum vitae
 
-I - Dados pessoais - Maria do Carmo Soares Ferreira, nascida em [data], solteira.
-
-II - Habilitações literárias:
-
-Bacharelato em Enfermagem pela ESE Calouste Gulbenkian de Lisboa;
-
-Licenciatura em Direito pela Faculdade de Direito da Universidade de Lisboa;
-
-Estágio em advocacia;
-
-Pós-graduação em Administração Hospitalar.
-
-III - Formação profissional - participação em diversos cursos, seminários e congressos e acções de formação sobre os seguintes temas:
-
-Qualidade;
-
-Gestão de serviços;
-
-Informática;
-
-Formação de formadores;
-
-Regime jurídico.
-
-IV - Experiência profissional:
-
-1) Antiguidade na função pública:
-
-Ingressou na função pública como enfermeira em 1981, carreira em que se manteve até 1990;
-
-Desde 1995 exerce funções como administradora hospitalar;
-
-2) Categoria actual - administradora hospitalar de 3.ª classe, 4.º grau;
-
-3) Cargos desempenhados:
-
-Directora do Serviço de Informática e Estatística de 1 de Maio de 1999 a 18 de Dezembro de 2002;
-
-Responsável pelo Serviço de Aprovisionamento e Stocks desde 18 de Dezembro de 2002 até à data;
-
-4) No exercício das funções destacam-se as seguintes actividades relevantes:
-
-Administração hospitalar nas áreas de prestação de cuidados;
-
-Gestão global do Serviço de Aprovisionamento do HSM;
-
-Direcção no Serviço de Informática e Estatística do HSM;
-
-Participação na concepção e implementação de melhoramentos nos Serviços de Aprovisionamento e de Informática e Estatística do HSM;
-
-Participação em júris de pessoal, como presidente e vogal efectiva;
-
-Participação em júris para aquisição de produtos, bens e serviços;
-
-Membro da comissão de controlo da infecção hospitalar;
-
-Membro da comissão de informática;
-
-Membro da comissão responsável pela elaboração do plano de contingência de 2000;
-
-Membro da comissão de informática dos blocos operatórios e reorganização do sistema de registo de informação;
-
-Membro do núcleo de telemedicina do HSM;
-
-Membro da comissão para a elaboração do plano de contingência do euro.
+[…]

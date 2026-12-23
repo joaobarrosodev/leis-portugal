@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,7 +152,7 @@ O montante das propinas será igual ao previsto para a licenciatura.
 
 A promoção do curso contará com os mecanismos habitualmente utilizados na Faculdade de Letras da Universidade do Porto.
 
-27 de Abril de 2006. - O Professor Responsável, John Greenfield.
+27 de Abril de 2006. - O Professor Responsável, [nome].
 
 ## ANEXO I — 1.º semestre
 

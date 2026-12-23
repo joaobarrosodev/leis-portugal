@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,19 +150,19 @@ h) Certidão do registo criminal.
 
 7 - A constituição do júri de selecção e ordenação é a seguinte:
 
-Presidente - Professor catedrático Manuel Ferreira Patrício.
+Presidente - Professor catedrático [nome].
 
 Vogais efectivos:
 
-Professor auxiliar José Manuel de Barros Dias.
+Professor auxiliar [nome].
 
-Professora auxiliar Margarida Isaura Almeida Amoedo.
+Professora auxiliar [nome].
 
 Vogais suplentes:
 
-Professora auxiliar Irene Borges Duarte.
+Professora auxiliar [nome].
 
-Professor auxiliar Olivier Feron.
+Professor auxiliar [nome].
 
 8 - A lista final dos candidatos admitidos e excluídos será afixada nos seguinte locais:
 

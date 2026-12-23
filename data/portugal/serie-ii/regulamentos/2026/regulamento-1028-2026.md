@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -403,19 +405,19 @@ ANEXOS
 | Emissão de Alvará e/ou averbamento de concessão de terreno a familiar (parentesco) ou herdeiro | 24,00 |
 | Averbamento de Concessão de terreno a mais do que um concessionário (cada) | 6,00 |
 | Concessão de Terreno |  |
-| Concessão Perpétua de Terreno de uma sepultura (base de licitação) | 5 600,00 |
-| Concessão Perpétua de Terreno de duas sepulturas (base de licitação) | 7 800,00 |
-| Concessão Perpétua de Terreno de três sepulturas (base de licitação) | 9 000,00 |
-| Concessão Perpétua de Jazigo-Capela (base de licitação) | 15 000,00 |
-| Concessão Perpétua de Ossários | 250,00 |
-| Concessão Perpétua de Columbários | 200,00 |
+| Concessão [nome] de uma sepultura (base de licitação) | 5 600,00 |
+| Concessão [nome] de duas sepulturas (base de licitação) | 7 800,00 |
+| Concessão [nome] de três sepulturas (base de licitação) | 9 000,00 |
+| Concessão [nome] (base de licitação) | 15 000,00 |
+| Concessão [nome] | 250,00 |
+| Concessão [nome] | 200,00 |
 
 ## ANEXO IV — Taxas de Cedência de Espaços e Equipamentos (Artigo 8.º)
 
 | Designação | Valor (€) |
 | --- | --- |
-| Sala do Auditório Maestro José Gomes (por dia, acrescido de IVA se aplicável) | 350,00 |
-| Sala do Auditório Maestro José Gomes (por dia, em dias de feriado e fim de semana, acrescido de IVA se aplicável) | 400,00 |
+| Sala do Auditório [nome] (por dia, acrescido de IVA se aplicável) | 350,00 |
+| Sala do Auditório [nome] (por dia, em dias de feriado e fim de semana, acrescido de IVA se aplicável) | 400,00 |
 | Polidesportivo de Corveiros (por hora) | 15,00 |
 | Recinto do Pavilhão Municipal Dr. Manuel Ramos (por hora) | 40,00 |
 | Salas do Pavilhão Municipal Dr. Manuel Ramos (por hora) | 20,00 |
@@ -431,8 +433,8 @@ ANEXOS
 | Utilização de grades (por dia) | 10,00 |
 | Utilização de videoprojetor (por dia) | 10,00 |
 | Livro “O Caminho de Santiago em Vila Nova de Gaia” | 10,00 |
-| Livro “Raízes”, de Filipa Júlio | 10,00 |
-| Livro “Memórias de Grijó - A Alma de um Povo”, de David Pedrosa | 10,00 |
+| Livro “Raízes”, de [nome] | 10,00 |
+| Livro “Memórias de Grijó - A Alma de um Povo”, de [nome] | 10,00 |
 
 ## ANEXO V — Universidade dos Avós (Artigo 9.º)
 
@@ -502,8 +504,8 @@ Taxas de Cedência Bens e Equipamentos (Artigo 8.º)
 
 | Designação | Min | TME/H | VH/KM | CT | Total | Arred. | TC |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Sala do Auditório Maestro José Gomes (por dia, das 9h às 18h) | 60 | 1 | 300,00 | 50,00 | 350,00 | 0,00 | 350,00 |
-| Sala do Auditório Maestro José Gomes (por dia, em dias de feriado e fim de semana) | 60 | 1 | 300,00 | 100,00 | 400,00 | 0,00 | 400,00 |
+| Sala do Auditório [nome] (por dia, das 9h às 18h) | 60 | 1 | 300,00 | 50,00 | 350,00 | 0,00 | 350,00 |
+| Sala do Auditório [nome] (por dia, em dias de feriado e fim de semana) | 60 | 1 | 300,00 | 100,00 | 400,00 | 0,00 | 400,00 |
 | Polidesportivo de Corveiros (por hora) | 60 | 1 | 10,50 | 6,00 | 16,50 | -1,50 | 15,00 |
 | Recinto do Pavilhão Municipal Dr. Manuel Ramos (por hora) | 60 | 1 | 30,00 | 10,00 | 40,00 | 0,00 | 40,00 |
 | Salas do Pavilhão Municipal Dr. Manuel Ramos (por hora) | 60 | 1 | 12,00 | 8,45 | 20,45 | -0,45 | 20,00 |

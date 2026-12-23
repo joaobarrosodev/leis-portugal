@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 489/2002
 
-Deliberação n.º 489/2002. - A firma FINADIL - Produtos Químicos e Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Meloxicam Finadil, cápsula dura - 15 mg, concedida em 8 de Dezembro de 1999, consubstanciada na autorização com os registos n.os 3057981, 3058088, 3058187, 3058286, 3058385, 3058484, 3058583, 3058682, 3058781, 3058880, 3058989 e 3059086.
+Deliberação n.º 489/2002. - A firma FINADIL - Produtos Químicos e Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento [nome], cápsula dura - 15 mg, concedida em 8 de Dezembro de 1999, consubstanciada na autorização com os registos n.os [número], 3058088, 3058187, 3058286, 3058385, 3058484, 3058583, 3058682, 3058781, 3058880, 3058989 e 3059086.
 
-A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Meloxicam Finadil, cápsula dura - 15 mg, nas apresentações de blister - 10 unidades, blister - 20 unidades, blister - 30 unidades, blister - 300 unidades, frasco - 10 unidades, frasco - 20 unidades, frasco - 30 unidades, frasco - 300 unidades, recipiente para comprimidos - 10 unidades e recipiente para comprimidos - 20 unidades.
+A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento [nome], cápsula dura - 15 mg, nas apresentações de blister - 10 unidades, blister - 20 unidades, blister - 30 unidades, blister - 300 unidades, frasco - 10 unidades, frasco - 20 unidades, frasco - 30 unidades, frasco - 300 unidades, recipiente para comprimidos - 10 unidades e recipiente para comprimidos - 20 unidades.
 
-Assim, a pedido da sociedade FINADIL - Produtos Químicos e Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Meloxicam Finadil, cápsula dura - 15 mg, consubstanciada nos registos n.os 3057981, 3058088, 3058187, 3058286, 3058385, 3058484, 3058583, 3058682, 3058781, 3058880, 3058989 e 3059086, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade FINADIL - Produtos Químicos e Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome], cápsula dura - 15 mg, consubstanciada nos registos n.os [número], [número], [número], [número], [número], [número], [número], 3058682, 3058781, 3058880, 3058989 e 3059086, e anular os respectivos registos no INFARMED.
 
 14 de Fevereiro de 2002. - O Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, vogal.

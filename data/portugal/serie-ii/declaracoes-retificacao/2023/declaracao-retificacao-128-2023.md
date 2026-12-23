@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,23 +89,23 @@ validation:
 
 # Declaração de Retificação n.º 128/2023
 
-Retifica-se a [Deliberação (extrato) n.º 1333/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1333-2022-204552299), publicada no Diário da República, 2.ª série, n.º 237, de 12 de dezembro de 2022, referente à nomeação do júri das provas de habilitação para o exercício de funções de coordenação científica da Doutora Anabela Pacheco de Oliveira, por ter sido incluído o Professor Catedrático João Miguel Sequeira Silva Dias da Universidade de Aveiro no júri, republicando-se, assim, a constituição do referido júri:
+Retifica-se a [Deliberação (extrato) n.º 1333/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1333-2022-204552299), publicada no Diário da República, 2.ª série, n.º 237, de 12 de dezembro de 2022, referente à nomeação do júri das provas de habilitação para o exercício de funções de coordenação científica da Doutora [nome], por ter sido incluído o Professor Catedrático [nome] da Universidade de Aveiro no júri, republicando-se, assim, a constituição do referido júri:
 
-Para os devidos efeitos, se publica que o júri para as provas públicas de habilitação para o exercício de funções de coordenação científica da investigadora principal Anabela Pacheco de Oliveira nomeado por deliberação do Conselho Diretivo de 2023-01-13, tem a seguinte composição:
+Para os devidos efeitos, se publica que o júri para as provas públicas de habilitação para o exercício de funções de coordenação científica da investigadora principal [nome] nomeado por deliberação do Conselho Diretivo de 2023-01-13, tem a seguinte composição:
 
 Presidente: Investigadora Coordenadora Laura Maria Mello Saraiva Caldeira, Presidente do Conselho Diretivo do Laboratório Nacional de Engenharia Civil, I. P.;
 
-Vogais: Professora Catedrática Maria da Conceição Pombo de Freitas, Faculdade de Ciências da Universidade de Lisboa;
+Vogais: Professora Catedrática [nome], Faculdade de Ciências da Universidade de Lisboa;
 
-Professor Catedrático Francisco de Almeida Taveira Pinto, Faculdade de Engenharia da Universidade do Porto;
+Professor Catedrático [nome], Faculdade de Engenharia da Universidade do Porto;
 
-Professor Catedrático João Miguel Sequeira Silva Dias, Universidade de Aveiro;
+Professor Catedrático [nome], Universidade de Aveiro;
 
-Professor Catedrático aposentado António Eugénio de Melo Baptista, Oregon Health & Science University (OHSU);
+Professor Catedrático aposentado [nome], Oregon Health & Science University (OHSU);
 
-Investigador Coordenador José Manuel Rosado Catarino, Laboratório Nacional de Engenharia Civil, I. P.;
+Investigador Coordenador [nome], Laboratório Nacional de Engenharia Civil, I. P.;
 
-Investigadora Coordenadora Maria Rafaela de Saldanha Gonçalves Matos, Laboratório Nacional de Engenharia Civil, I. P.
+Investigadora Coordenadora [nome], Laboratório Nacional de Engenharia Civil, I. P.
 
 18 de janeiro de 2023. - A Diretora de Serviços de Recursos Humanos e Logística, Ana Paula Seixas Morais.
 

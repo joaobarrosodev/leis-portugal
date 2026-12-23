@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 235/2001 (2.ª série)
 
-Declaração n.º 235/2001 (2.ª série). - Declara-se que, nos termos do n.º 1 do artigo 21.º dos Estatutos da Escola Superior de Música, homologados pelo despacho n.º 51/94-IPL, de 28 de Dezembro, foi eleita directora da Escola Superior de Música de Lisboa, em regime de comissão de serviço, a professora Cremilde Maria de Oliveira Rosado Fernandes Doderer, com efeitos a partir de 15 de Setembro de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Declaração n.º 235/2001 (2.ª série). - Declara-se que, nos termos do n.º 1 do artigo 21.º dos Estatutos da Escola Superior de Música, homologados pelo despacho n.º 51/94-IPL, de 28 de Dezembro, foi eleita directora da Escola Superior de Música de Lisboa, em regime de comissão de serviço, a professora [nome], com efeitos a partir de 15 de Setembro de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 12 de Julho de 2001. - O Administrador, António José Carvalho Marques.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,17 +102,17 @@ Quadro de oficiais PILAV:
 
 Alferes:
 
-ASPOF G PILAV 119298-B, Nuno Gonçalo Caseiro Miguel - AFA.
+ASPOF G PILAV [número], [nome] - AFA.
 
-ASPOF G PILAV 119304-L, Gonçalo Paleta Allen Revez - AFA.
+ASPOF G PILAV [número], [nome] - AFA.
 
-ASPOF G PILAV 119295-H, Nuno Miguel Fernandes Alves - AFA.
+ASPOF G PILAV [número], [nome] - AFA.
 
-ASPOF G PILAV 119345-H, João Manuel Borba Meira - AFA.
+ASPOF G PILAV [número], [nome] - AFA.
 
-ASPOF G PILAV 111595-C, Pedro Miguel Freitas Gonçalves - AFA.
+ASPOF G PILAV [número], [nome] - AFA.
 
-ASPOF G PILAV 111452-C, Luís Carlos Frutuoso da Silva - AFA.
+ASPOF G PILAV [número], [nome] - AFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 1999.
 

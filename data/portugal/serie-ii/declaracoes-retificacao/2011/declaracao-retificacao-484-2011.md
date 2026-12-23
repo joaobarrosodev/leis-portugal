@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 484/2011
 
-Por ter saído com inexactidão o despacho n.º 3536/2011, publicado no Diário da República, 2.ª série, n.º 37, de 22 de Fevereiro de 2011, rectifica-se que onde se lê «Na Subdirectora Maria Fernanda Lopes da Silva Oliveira Branco, a competência da avaliação doa Assistentes Operacionais em exercício na EB 2,3 Cego do Maio, do Coordenador Técnico e do Psicólogo» deve ler-se «Na subdirectora Maria Fernanda Lopes da Silva Oliveira Branco a competência da avaliação dos assistentes operacionais em exercício na EB 2,3 Cego do Maio, da chefe de serviços de Administração Escolar e do Psicólogo».
+Por ter saído com inexactidão o despacho n.º 3536/2011, publicado no Diário da República, 2.ª série, n.º 37, de 22 de Fevereiro de 2011, rectifica-se que onde se lê «Na [nome], a competência da avaliação doa Assistentes Operacionais em exercício na EB 2,3 Cego do Maio, do Coordenador Técnico e do Psicólogo» deve ler-se «Na subdirectora [nome] a competência da avaliação dos assistentes operacionais em exercício na EB 2,3 Cego do Maio, da chefe de serviços de Administração Escolar e do Psicólogo».
 
 22 de Fevereiro de 2011. - A Directora, Maria Manuela Brandão Pereira Marques.
 

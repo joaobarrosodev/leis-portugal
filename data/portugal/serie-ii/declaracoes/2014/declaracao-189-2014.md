@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:58600115:por
 title: Declaração n.º 189/2014
 short_title: null
-summary: Declaração de conclusão do período experimental de Margarida Maria dos Reis Bento
+summary: Declaração de conclusão do período experimental de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Declaração de Conclusão do Período Experimental
 
-Para efeitos do disposto nos artigos 45.º e 46.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que a trabalhadora Margarida Maria dos Reis Bento concluiu, com sucesso, o período experimental na carreira e categoria de técnico superior, com a avaliação final de 16 valores, na sequência da celebração com este Instituto, de contrato de trabalho em funções públicas por tempo indeterminado. A presente declaração de conclusão do período experimental foi homologada por despacho de 19/08/2014 do Vice-Presidente do Conselho Diretivo deste Instituto.
+Para efeitos do disposto nos artigos 45.º e 46.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que a trabalhadora [nome] concluiu, com sucesso, o período experimental na carreira e categoria de técnico superior, com a avaliação final de 16 valores, na sequência da celebração com este Instituto, de contrato de trabalho em funções públicas por tempo indeterminado. A presente declaração de conclusão do período experimental foi homologada por despacho de 19/08/2014 do Vice-Presidente do Conselho Diretivo deste Instituto.
 
 17/10/2014. - O Presidente do Conselho Diretivo do IFAP, I. P., Luís Souto Barreiros.
 

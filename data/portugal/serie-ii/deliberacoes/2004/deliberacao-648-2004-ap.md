@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 648/2004 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 18 de Fevereiro de 2004:
 
-Nádia Cristina de Oliveira Basílio, enfermeira de nível 1 do quadro do Hospital de Júlio de Matos - autorizada a seu pedido a rescisão da acumulação de funções públicas na base das dezanove horas semanais com o Hospital de D. Estefânia, com efeitos a 6 de Fevereiro de 2004.
+[nome], enfermeira de nível 1 do quadro do Hospital de Júlio de Matos - autorizada a seu pedido a rescisão da acumulação de funções públicas na base das dezanove horas semanais com o Hospital de D. Estefânia, com efeitos a 6 de Fevereiro de 2004.
 
 5 de Março de 2004. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

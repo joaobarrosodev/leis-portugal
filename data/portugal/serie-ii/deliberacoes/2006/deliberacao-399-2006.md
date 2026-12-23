@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 399/2006. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 26 de Janeiro de 2006:
 
-Maria da Luz Figueiredo Dias Teixeira Pedro, assistente administrativa especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P. - nomeada, em comissão de serviço extraordinária, na categoria de técnico superior estagiário, com vista à reclassificação profissional na carreira técnica superior, nos termos do disposto no n.º 2 do artigo 6.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P. - nomeada, em comissão de serviço extraordinária, na categoria de técnico superior estagiário, com vista à reclassificação profissional na carreira técnica superior, nos termos do disposto no n.º 2 do artigo 6.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de Março de 2006. - A Directora de Carreiras e Desenvolvimento, Isabel Grilo.

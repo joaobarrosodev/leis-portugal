@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Regulamento n.º 60/2008
 
-Luís Manuel Fernandes Caramelo, presidente da Junta de Freguesia das Lajes das Flores, torna público, de harmonia com o disposto no artigo 118.º do Código do Procedimento Administrativo, que se encontra em apreciação pública, pelo prazo de 30 dias contados da data de publicação deste aviso no Diário de República, 2.ª série, o Projecto de Regulamento de Atribuição de Fogos de Habitação Social da freguesia das Lajes das Flores, que a seguir se transcreve, aprovado pela Junta de Freguesia em reunião ordinária de 6 de Dezembro de 2007, e pela Assembleia de Freguesia na sua reunião extraordinária de 17 de Dezembro de 2007, devendo os interessados apresentar, por escrito, as suas sugestões ao presidente da Junta de Freguesia de Lajes das Flores, Avenida do Emigrante, 9960-431 Lajes das Flores.
+Luís Manuel Fernandes Caramelo, presidente da Junta de Freguesia das Lajes das Flores, torna público, de harmonia com o disposto no artigo 118.º do Código do Procedimento Administrativo, que se encontra em apreciação pública, pelo prazo de 30 dias contados da data de publicação deste aviso no Diário de República, 2.ª série, o Projecto de Regulamento de Atribuição de Fogos de Habitação Social da freguesia das Lajes das Flores, que a seguir se transcreve, aprovado pela Junta de Freguesia em reunião ordinária de 6 de Dezembro de 2007, e pela Assembleia de Freguesia na sua reunião extraordinária de 17 de Dezembro de 2007, devendo os interessados apresentar, por escrito, as suas sugestões ao presidente da Junta de Freguesia de Lajes das Flores, Avenida [morada]-431 Lajes das Flores.
 
 31 de Dezembro de 2007. - O Presidente, Luís Manuel Fernandes Caramelo.
 

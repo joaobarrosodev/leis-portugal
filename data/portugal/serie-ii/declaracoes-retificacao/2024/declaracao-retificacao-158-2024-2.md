@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 158/2024/2
 
-Por ter saído com inexatidão o Aviso 2928/2024, publicado no Diário da República, 2.ª série, n.º 26, de 6 de fevereiro de 2024, retifica-se que, a p. 270, no procedimento concursal comum para a contratação em funções públicas por tempo indeterminado, aberto por aviso publicado no Diário da República, 2.ª série, n.º 86, de 4 de maio de 2022, para a categoria de assistente técnico (na área de apoio administrativo - expediente geral), onde se lê "Albertina Helena Bongue Santiago Calimina Pedro com efeitos a 13 de novembro de 2023" deve ler-se "Ana Isabel Bárbara Rodrigues com efeitos a 6 de novembro de 2023".
+Por ter saído com inexatidão o Aviso 2928/2024, publicado no Diário da República, 2.ª série, n.º 26, de 6 de fevereiro de 2024, retifica-se que, a p. 270, no procedimento concursal comum para a contratação em funções públicas por tempo indeterminado, aberto por aviso publicado no Diário da República, 2.ª série, n.º 86, de 4 de maio de 2022, para a categoria de assistente técnico (na área de apoio administrativo - expediente geral), onde se lê "[nome] com efeitos a 13 de novembro de 2023" deve ler-se "[nome] com efeitos a 6 de novembro de 2023".
 
 8 de fevereiro de 2024. - A Vereadora Responsável pela Área de Recursos Humanos, Susana Santos Nogueira.
 

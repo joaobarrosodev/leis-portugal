@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1254/2009
 
 Para os devidos efeitos se faz público que, por lapso, o aviso publicado no Diário da República, 2.ª série, n.º 62, de 30 de Março de 2009, referente à Contratação por Tempo Indeterminado de um Técnico Superior - Jurista, saiu com o erro que seguidamente se rectifica.
 
-Assim, onde se lê "Manuel de Jesus, Tesoureiro da Junta de Freguesia", deve ler-se "Dr.ª Maria Carolina Neves Carvalho, Directora do Departamento de Habitação, Saúde e Acção Social da Câmara Municipal de Vila Franca de Xira".
+Assim, onde se lê "[nome], Tesoureiro da Junta de Freguesia", deve ler-se "Dr.ª [nome], Directora do Departamento de Habitação, Saúde e Acção Social da Câmara Municipal de Vila Franca de Xira".
 
 30 de Abril de 2009. - O Presidente, Jorge Nuno Vieira Silva Ribeiro.
 

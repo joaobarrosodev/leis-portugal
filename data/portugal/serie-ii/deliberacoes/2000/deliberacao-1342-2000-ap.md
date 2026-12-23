@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ validation:
 
 Deliberação n.º 1342/2000 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 29 de Junho de 2000, proferida por competência própria e por urgente conveniência de serviço:
 
-Ana Cristina Fernandes Évora, Cristina Maria Moreira Figueiredo, Dina Lopes Calado, Helena Margarida da Câmara Pires Plantier Martins de Sousa, Helena Maria Merendeiro Ribau, Isabel Maria Duarte Viçoso e Sandra Cristina da Conceição Branquinho, enfermeiras, a exercer funções na Maternidade do Dr. Alfredo da Costa em regime de contrato administrativo de provimento - nomeadas definitivamente enfermeiras, escalão 1, índice 107, do NSR do quadro de pessoal daquela Maternidade, precedendo concurso externo, com efeitos a partir de 10 de Julho de 2000.
+[nome], [nome], [nome], [nome], [nome], [nome], enfermeiras, a exercer funções na Maternidade do Dr. Alfredo da Costa em regime de contrato administrativo de provimento - nomeadas definitivamente enfermeiras, escalão 1, índice 107, do NSR do quadro de pessoal daquela Maternidade, precedendo concurso externo, com efeitos a partir de 10 de Julho de 2000.
 
-Ana Maria Boleto de Brito, enfermeira, a exercer funções na Maternidade do Dr. Alfredo da Costa em regime de contrato de trabalho a termo certo - nomeada provisoriamente enfermeira, escalão 1, índice 107, do NSR do quadro de pessoal daquela Maternidade, precedendo concurso, com efeitos a partir de 10 de Julho de 2000.
+[nome], enfermeira, a exercer funções na Maternidade do Dr. Alfredo da Costa em regime de contrato de trabalho a termo certo - nomeada provisoriamente enfermeira, escalão 1, índice 107, do NSR do quadro de pessoal daquela Maternidade, precedendo concurso, com efeitos a partir de 10 de Julho de 2000.
 
-Maria Margarida Moreno Ramalho, enfermeira, a exercer funções no Hospital de São José em regime de contrato de trabalho a termo certo - nomeada provisoriamente enfermeira, escalão 1, índice 107, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso externo, com efeitos a partir de 20 de Julho de 2000.
+[nome], enfermeira, a exercer funções no Hospital de São José em regime de contrato de trabalho a termo certo - nomeada provisoriamente enfermeira, escalão 1, índice 107, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso externo, com efeitos a partir de 20 de Julho de 2000.
 
-Paula Natacha Baptista Bordalo, enfermeira, a exercer funções no Hospital de Santa Maria em regime de contrato administrativo de provimento - nomeada definitivamente enfermeira, escalão 1, índice 107, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso externo, com efeitos a partir de 10 de Julho de 2000.
+[nome], enfermeira, a exercer funções no Hospital de Santa Maria em regime de contrato administrativo de provimento - nomeada definitivamente enfermeira, escalão 1, índice 107, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso externo, com efeitos a partir de 10 de Julho de 2000.
 
-Maria Joana Paulo Quimpolo, enfermeira - nomeada provisoriamente enfermeira, escalão 1, índice 107, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso externo, com efeitos a partir de 11 de Julho de 2000.
+[nome], enfermeira - nomeada provisoriamente enfermeira, escalão 1, índice 107, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso externo, com efeitos a partir de 11 de Julho de 2000.
 
 [Processo isento de fiscalização prévia do Tribunal de Contas, nos termos do disposto na alínea b) do n.º 1 do artigo 114.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.]
 

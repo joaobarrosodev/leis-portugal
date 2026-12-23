@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 909/2004 - AP. - Por deliberação de 27 de Fevereiro de 2004 do conselho de administração da Administração Regional de Saúde do Centro, foram autorizadas e ratificadas as celebrações dos contratos de trabalho a termo certo, ao abrigo do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, pelo período de três meses, a partir de 15 de Março de 2004, às profissionais abaixo indicadas, para exercerem as funções inerentes à categoria de auxiliar de apoio e vigilância:
 
-Anabela Lourenço Soto Maior, no Centro de Saúde da Figueira da Foz.
+[nome], no Centro de Saúde da Figueira da Foz.
 
-Márcia Sofia Marques Machado Marcelino, no Centro de Saúde da Figueira da Foz.
+[nome], no Centro de Saúde da Figueira da Foz.
 
-Maria Isabel de Sousa Almeida, no Centro de Saúde da Figueira da Foz.
+[nome], no Centro de Saúde da Figueira da Foz.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

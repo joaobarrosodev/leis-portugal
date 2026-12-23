@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Autorizados e ratificados os contratos de trabalho a termo certo, celebrados por
 
 Centro de Saúde de Alfândega da Fé:
 
-Filipe Daniel Coelho Lemos, técnico de diagnóstico e terapêutica - início de funções em 2 de Setembro de 2002.
+[nome], técnico de diagnóstico e terapêutica - início de funções em 2 de Setembro de 2002.
 
 Centro de Saúde de Mogadouro:
 
-Fernanda Celeste Vicente Marcelino, cozinheira - início de funções em 2 de Setembro de 2002.
+[nome], cozinheira - início de funções em 2 de Setembro de 2002.
 
 (Isenta de fiscalização do Tribunal de Contas.)
 

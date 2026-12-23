@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ Assim, onde se lê:
 
 | Nome | Categoria/Carreira | Data do despacho | Classificação<br>final do P.E. |
 | --- | --- | --- | --- |
-| André Filipe da Conceição Franco | Técnico Superior | 30/10/2023 | 17,00 |
+| [nome] | Técnico Superior | 30/10/2023 | 17,00 |
 
 deve ler-se:
 
 | Nome | Categoria/Carreira | Data do despacho | Classificação<br>final do P.E. |
 | --- | --- | --- | --- |
-| André Filipe da Conceição Franco | Assistente Técnico | 30/10/2023 | 17,00 |
+| [nome] | Assistente Técnico | 30/10/2023 | 17,00 |
 
 29 de abril de 2024. - A Diretora de Serviços de Recursos Humanos, Maria José Cruz e Silva.
 

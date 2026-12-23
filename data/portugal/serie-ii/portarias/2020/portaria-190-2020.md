@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ validation:
 
 # Portaria n.º 190/2020
 
-O Centro de Medicina de Reabilitação da Região Centro - Rovisco Pais foi autorizado a proceder à aquisição de Projeto n.º Centro - 05-4842 - FEDER - 000021 «Expansão da Capacidade do Centro de Medicina de Reabilitação da Região Centro - Rovisco Pais», pelos anos de 2019 e 2020, mediante a [Portaria n.º 118/2019](https://diariodarepublica.pt/dr/detalhe/portaria/118-2019-119190238), publicada no Diário da República, 2.ª série, n.º 26, de 6 fevereiro 2019.
+O Centro de Medicina de Reabilitação da Região Centro - [nome] foi autorizado a proceder à aquisição de Projeto n.º Centro - 05-4842 - FEDER - [número] «Expansão da Capacidade do Centro de Medicina de Reabilitação da Região Centro - [nome]», pelos anos de 2019 e 2020, mediante a [Portaria n.º 118/2019](https://diariodarepublica.pt/dr/detalhe/portaria/118-2019-119190238), publicada no Diário da República, 2.ª série, n.º 26, de 6 fevereiro 2019.
 
 Por motivos relacionados com a instrução do procedimento concursal não foi possível dar cumprimento à execução financeira no escalonamento previsto. Neste contexto, torna-se necessário proceder ao reescalonamento do encargo plurianual autorizado pela referida portaria, de forma a adaptá-lo à execução prevista para o contrato.
 

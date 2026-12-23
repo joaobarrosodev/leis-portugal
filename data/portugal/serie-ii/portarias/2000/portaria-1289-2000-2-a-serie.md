@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Portaria n.º 1289/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exérc
 
 Abatido ao QP:
 
-Capitão do serviço de saúde/medicina CMD NIM 10492281, Marcos Aurélio Matos Pinto de Miranda, nos termos da alínea d) do n.º 1 do artigo 171.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com efeitos desde 4 de Agosto de 2000.
+Capitão do serviço de saúde/medicina CMD NIM [número], [nome], nos termos da alínea d) do n.º 1 do artigo 171.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com efeitos desde 4 de Agosto de 2000.
 
 2 de Agosto de 2000. - O Chefe do Estado-Maior do Exército, António Eduardo Queiroz Martins Barrento, general.

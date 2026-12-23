@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ A aldeia de Castelo Mendo encontra-se classificada como imóvel de interesse pú
 
 O Castelo de Castelo Mendo encontra-se classificado como monumento nacional (MN), conforme [Decreto n.º 35 443](https://diariodarepublica.pt/dr/detalhe/decreto/35443-1946-235678), publicado no Diário do Governo, 1.ª série, n.º 1, de 2 de janeiro de 1946.
 
-A importância de Castelo Mendo na defesa da fronteira do território nacional determinou a doação do seu primeiro foral em 1229, sendo provável que também date desta época a edificação primitiva do reduto muralhado, ampliado no reinado de D. Dinis. O desenvolvimento da povoação fez-se, a partir de então, em dois núcleos distintos, o burgo velho, área de configuração oval que integra o edifício do castelo e a igreja de Santa Maria, e o burgo novo, de dimensões bastante superiores e traçado irregular delineado pelas muralhas de finais do século xiii, cuja malha urbana se foi consolidando até ao século xvii.
+A importância de Castelo Mendo na defesa da fronteira do território nacional determinou a doação do seu primeiro foral em 1229, sendo provável que também date desta época a edificação primitiva do reduto muralhado, ampliado no reinado de [nome]. O desenvolvimento da povoação fez-se, a partir de então, em dois núcleos distintos, o burgo velho, área de configuração oval que integra o edifício do castelo e a igreja de Santa Maria, e o burgo novo, de dimensões bastante superiores e traçado irregular delineado pelas muralhas de finais do século xiii, cuja malha urbana se foi consolidando até ao século xvii.
 
 Das fortificações medievais restam apenas as muralhas dionisinas e o castelo propriamente dito, de traçado gótico e cariz baixo-medieval, com torre de menagem associada a um pano de muralha. O restante espaço deste primeiro núcleo, de ocupação relativamente diluída, é composto por um pequeno bairro associado ao templo primitivo da vila.
 

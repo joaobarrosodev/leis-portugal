@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ Nos termos do disposto no n.º 2 do artigo 11.º do Regulamento de Publicação 
 
 1 - No n.º 1, onde se lê:
 
-«1 - Ao abrigo do disposto na alínea b) do n.º 1 do artigo 3.º, nos n.os1 a 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo para exercer as funções de técnica especialista no meu Gabinete a licenciada Maria Inácia Nogueira de Sousa Gomes, técnica superior do Instituto da Conservação da Natureza e das Florestas, IP.»
+«1 - Ao abrigo do disposto na alínea b) do n.º 1 do artigo 3.º, nos n.os1 a 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo para exercer as funções de técnica especialista no meu Gabinete a licenciada [nome], técnica superior do Instituto da Conservação da Natureza e das Florestas, IP.»
 
 deve ler-se:
 
-«1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os1 a 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo para exercer as funções de técnica especialista no meu Gabinete a licenciada Maria Inácia Nogueira de Sousa Gomes, técnica superior do Instituto da Conservação da Natureza e das Florestas, I. P.»
+«1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os1 a 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo para exercer as funções de técnica especialista no meu Gabinete a licenciada [nome], técnica superior do Instituto da Conservação da Natureza e das Florestas, I. P.»
 
 2 - Os n.os2, 3 e 4 são renumerados, passando a corresponder aos n.os4, 5 e 6, respetivamente.
 

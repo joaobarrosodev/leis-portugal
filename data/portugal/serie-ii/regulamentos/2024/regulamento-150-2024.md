@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -500,7 +502,7 @@ h) Croqui, desenho ou fotografia da instalação.
 
 7 - No que às regras para liquidação, cobrança e pagamento das taxas diz respeito, aplicam-se as condições estipuladas no Regulamento de Taxas Municipais do Município de Santa Cruz.
 
-8 - Os pagamentos podem ser efetuados nos balcões de atendimento da Câmara Municipal de Santa Cruz ou na Loja do Munícipe do Caniço e Junta de Freguesia Camacha.
+8 - Os pagamentos podem ser efetuados nos balcões de atendimento da Câmara Municipal de Santa Cruz ou na [nome] e Junta de Freguesia Camacha.
 
 9 - Caso o/a comerciante contemplado/a, não proceda ao pagamento do valor para ocupação do espaço público, da forma e no período estipulado no cronograma ou no Regulamento de Taxas Municipais do Município de Santa Cruz, a atribuição poderá ficar sem efeito.
 

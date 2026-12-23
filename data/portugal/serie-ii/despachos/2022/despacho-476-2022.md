@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,43 +112,43 @@ Ao abrigo do ponto xxxvii), da alínea c), do n.º 2, do [Despacho n.º 9587/202
 
 Da classe de Eletricistas:
 
-9330098, Frederico Emanuel Palma Baião (no quadro)
+[número], [nome] (no quadro)
 
-635693, Pedro Manuel Marques Salvador (no quadro)
+[número], [nome] (no quadro)
 
-que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 30 de dezembro de 2021, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º, e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas nessa data, resultantes da passagem à situação de reserva do 302587 Sargento-Ajudante E Nuno José Catita Marchante e da promoção ao posto imediato do 234589 Sargento-Ajudante E António Francisco Lança Casimiro. Estes Sargentos, uma vez promovidos e tal como vão ordenados deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 501095 Sargento-Ajudante E Rui Manuel da Costa Portela Ribeiro.
+que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 30 de dezembro de 2021, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º, e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas nessa data, resultantes da passagem à situação de reserva do [número] Sargento-Ajudante E [nome] e da promoção ao posto imediato do [número] Sargento-Ajudante E [nome]. Estes Sargentos, uma vez promovidos e tal como vão ordenados deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] Sargento-Ajudante E [nome].
 
 Da classe de Enfermeiros:
 
-9300805, Sara Cristina Fonseca Saraiva (no quadro)
+[número], [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 31 de dezembro de 2021, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de reserva do 227986 Sargento-Ajudante H Paulo Jorge da Silva Coelho. Esta Sargento, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do 6304992 Sargento-Ajudante H Teotónio Fernandes Veva Batista.
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 31 de dezembro de 2021, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de reserva do [número] Sargento-Ajudante H [nome]. Esta Sargento, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do [número] Sargento-Ajudante H [nome].
 
 Da classe de Abastecimento:
 
-914490, Vítor Alberto Tavares Ferreira (no quadro)
+[número], [nome] (no quadro)
 
-9339896, Miguel Ângelo Rodrigues Dias (no quadro)
+[número], [nome] (no quadro)
 
-que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 30 de dezembro de 2021, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas nessa data, resultantes das promoções ao posto imediato do 409287 Sargento-Ajudante L Manuel Fernando Rodrigues Tavares e do 408186 Sargento-Ajudante L José Alberto Lopes Ribeiro. Estes Sargentos, uma vez promovidos e tal como vão ordenados deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 410788 Sargento-Ajudante L Victor Manuel do Carmo José.
+que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 30 de dezembro de 2021, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência das vacaturas ocorridas nessa data, resultantes das promoções ao posto imediato do [número] Sargento-Ajudante L [nome] e do [número] Sargento-Ajudante L [nome]. Estes Sargentos, uma vez promovidos e tal como vão ordenados deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] Sargento-Ajudante L [nome].
 
 Da classe de Mergulhadores:
 
-724195, Idelfride Miguel Mansinho Zuzarte de Mendonça (no quadro)
+[número], [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 30 de dezembro de 2021, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º, e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do 447988 Sargento-Ajudante U José Manuel de Jesus Ferreira. Este Sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 109797 Sargento-Ajudante U José Manuel Tavares Dias.
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 30 de dezembro de 2021, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º, e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do [número] Sargento-Ajudante U [nome]. Este Sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] Sargento-Ajudante U [nome].
 
 Da classe de Taifa:
 
-135289, Paulo Alexandre Antunes Ribeiro (adido ao quadro)
+[número], [nome] (adido ao quadro)
 
-248291, Carlos Manuel da Costa Penelas (no quadro)
+[número], [nome] (no quadro)
 
-que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 30 de dezembro de 2021, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º, e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de reserva do 260187 Sargento-Ajudante TF Rui Manuel Lima Barroso. Estes Sargentos, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9311096 Sargento-Ajudante TF Nuno Paulo Aranda Pimentel.
+que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 30 de dezembro de 2021, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º, e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de reserva do [número] Sargento-Ajudante TF [nome]. Estes Sargentos, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] Sargento-Ajudante TF [nome].
 
-9336195, Nelson José Casaca Felício (no quadro)
+[número], [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 31 de dezembro de 2021, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º, e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de reserva do 418985 Sargento-Ajudante TF João António Martins Rodrigues Massa. Este Sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 248291 Sargento-Ajudante TF Carlos Manuel da Costa Penelas.
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 31 de dezembro de 2021, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º, e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de reserva do [número] Sargento-Ajudante TF [nome]. Este Sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] Sargento-Ajudante TF [nome].
 
 As promoções obedecem ao efetivo autorizado constante no [Decreto-Lei n.º 104/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2020-151865082), de 22 de dezembro, sendo realizadas de acordo com a fundamentação constante do n.º 1 do Anexo A, do Memorando n.º 003/CCEM/2021, de 7 de abril, do Conselho de Chefes de Estado-Maior e destinam-se a prover necessidades imprescindíveis identificadas na estrutura orgânica ou exercer funções estatutárias de acordo com o artigo 236.º do EMFAR, atribuíveis ao posto e classe das presentes vacaturas.
 

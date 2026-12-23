@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ Luísa Maria Neves Salgueiro, Presidente da Câmara Municipal de Matosinhos, ao 
 
 Assim, nos termos e para os efeitos do disposto nos artigos 139.º e 140.º do CPA, publica-se em anexo a versão final do Código de Conduta e Ética do Município de Matosinhos, que entrará em vigor no dia seguinte ao da sua publicação no Diário da República, podendo ser consultado no site institucional do Município em www.cm-matosinhos.pt, assim como no Boletim Municipal.
 
-E eu, Ana Cristina Freitas Moreira, Diretora do Departamento Jurídico, subscrevi o presente aviso.
+E eu, [nome], Diretora do Departamento Jurídico, subscrevi o presente aviso.
 
 15 de maio de 2026. - A Presidente da Câmara, Dra. Luísa Salgueiro.
 

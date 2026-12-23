@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,8 +94,8 @@ validation:
 
 Deliberação n.º 13/2000 - AP. - Por deliberação do conselho de administração de 24 de Novembro de 1999:
 
-Lurdes Alves Moreira da Silva, Maria Ludovina Ferreira Soares e Maria Luísa Pereira Faria - nomeadas, definitivamente, auxiliares de acção médica, escalão 1, índice 130, do quadro de pessoal deste Hospital, precedendo concurso interno de ingresso nos termos dos Decretos-Leis n.os [81-A/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-a-1996-485381), de 21 de Junho, e [195/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-1997-142112), de 31 de Julho, ficando exoneradas da situação anterior com efeitos à data da assinatura do termo de posse.
+[nome], [nome] - nomeadas, definitivamente, auxiliares de acção médica, escalão 1, índice 130, do quadro de pessoal deste Hospital, precedendo concurso interno de ingresso nos termos dos Decretos-Leis n.os [81-A/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-a-1996-485381), de 21 de Junho, e [195/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-1997-142112), de 31 de Julho, ficando exoneradas da situação anterior com efeitos à data da assinatura do termo de posse.
 
-Ana Maria Pereira Rodrigues Correia - nomeada, definitivamente, auxiliar de apoio e vigilância, escalão 1, índice 130, do quadro de pessoal deste Hospital, precedendo concurso interno de ingresso nos termos dos Decretos-Leis n.os [81-A/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-a-1996-485381), de 21 de Junho, e [195/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-1997-142112), de 31 de Julho, ficando exonerada da situação anterior com efeitos à data da assinatura do termo de posse. (Isentos de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, definitivamente, auxiliar de apoio e vigilância, escalão 1, índice 130, do quadro de pessoal deste Hospital, precedendo concurso interno de ingresso nos termos dos Decretos-Leis n.os [81-A/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-a-1996-485381), de 21 de Junho, e [195/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-1997-142112), de 31 de Julho, ficando exonerada da situação anterior com efeitos à data da assinatura do termo de posse. (Isentos de fiscalização prévia do Tribunal de Contas.)
 
 26 de Novembro de 1999. - O Administrador-Delegado, Jorge Caneca.

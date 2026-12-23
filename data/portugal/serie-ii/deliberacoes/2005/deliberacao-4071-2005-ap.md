@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ Deliberação n.º 4071/2005 - AP. - Por deliberação do conselho de administra
 
 Nome ... Categoria ... Autorização ... Ratificação ... Efeitos
 
-Dilar Fátima Batista Ferreira ... Assistente administrativo ... 27-7-2005 ... 7-10-2005 ... 8-8-2005
+[nome] ... Assistente administrativo ... 27-7-2005 ... 7-10-2005 ... 8-8-2005
 
-Duarte Miguel Raposinho Justo ... Assistente administrativo ... 17-8-2005 ... 7-10-2005 ... 29-8-2005
+[nome] ... Assistente administrativo ... 17-8-2005 ... 7-10-2005 ... 29-8-2005
 
-Paula Apolónia Pereira Silva Fernandes ... Assistente administrativo ... 17-8-2005 ... 7-10-2005 ... 29-8-2005
+[nome] ... Assistente administrativo ... 17-8-2005 ... 7-10-2005 ... 29-8-2005
 
-Rosa Alexandra Santana Soares Vigário ... Assistente administrativo ... 17-8-2005 ... 7-10-2005 ... 29-8-2005
+[nome] ... Assistente administrativo ... 17-8-2005 ... 7-10-2005 ... 29-8-2005
 
-Patrícia Isabel Brito Monteiro ... Assistente administrativo ... 8-9-2005 ... 13-10-2005 ... 19-9-2005
+[nome] ... Assistente administrativo ... 8-9-2005 ... 13-10-2005 ... 19-9-2005
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

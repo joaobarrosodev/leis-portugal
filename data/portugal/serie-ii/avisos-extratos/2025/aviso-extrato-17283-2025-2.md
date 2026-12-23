@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Abertura de procedimentos concursais para contratação de assistentes operacionais e técnicos superiores
 
-Enf. Jorge Henrique Fernandes de Almeida, Sr. Presidente da Câmara Municipal de Águeda, faz público que:
+Enf. [nome], Sr. Presidente da Câmara Municipal de Águeda, faz público que:
 
 1 - Nos termos do disposto no n.º 4 do artigo 30.º e artigo 33.º da Lei do Trabalho em Funções Públicas (LTFP), aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, conjugados com a subalínea i) da alínea a) do n.º 1 do artigo 11.º da Portaria n.º 233/2022, de 9 de setembro, torna-se público que na sequência da proposta do Senhor Presidente da Câmara, aprovada em reunião do Executivo Municipal de 08 de maio de 2025 (proposta n.º 165/25), conforme previsto nos artigos 4.º e 9.º do [Decreto-Lei n.º 209/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2009-489486), de 3 de setembro, se encontra aberto pelo prazo de 15 dias úteis, a contar do dia seguinte ao da publicação do presente aviso no Diário da República, procedimento concursal comum, de recrutamento de trabalhadores, com vista ao preenchimento de 20 (vinte) postos de trabalho, previstos e não ocupados no mapa de pessoal da Câmara Municipal de Águeda (CMA), na modalidade de relação jurídica de emprego público a constituir por contrato de trabalho em funções públicas por tempo indeterminado para:
 
@@ -117,6 +119,6 @@ Referência P - 1 posto de trabalho na categoria e carreira geral de Técnico Su
 
 3 - Prazo e forma de apresentação da candidatura: as candidaturas deverão se apresentadas no prazo de 10 dias úteis contados da data da publicação do aviso na Bolsa de Emprego Público (BEP), em suporte eletrónico, através do preenchimento de formulário disponível na página eletrónica da Autarquia.. Não serão aceites candidaturas entregues em suporte de papel
 
-3 de julho de 2025. - O Presidente da Câmara Municipal de Águeda, Enf. Jorge Henrique Fernandes de Almeida.
+3 de julho de 2025. - O Presidente da Câmara Municipal de Águeda, Enf. [nome].
 
 319262613

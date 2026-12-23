@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,23 +114,23 @@ Quadro de oficiais PILAV:
 
 Major:
 
-CAP PILAV Q 074377-B, Francisco Miguel Fiúza Martins Rodrigues - EMFA.
+CAP PILAV Q [número], [nome] - EMFA.
 
-CAP PILAV Q 076446-K, Carlos Alberto Serralheiro Marques - BA5.
+CAP PILAV Q [número], [nome] - BA5.
 
-CAP PILAV Q 074421-C, Miguel Brandão Custódio Correia de Aguiar - BA11.
+CAP PILAV Q [número], [nome] - BA11.
 
-CAP PILAV Q 074410-H, Paulo Alexandre Pinto Lopes - BA6.
+CAP PILAV Q [número], [nome] - BA6.
 
-CAP PILAV Q 074389-F, Paulino José da Silva Honrado - BA5.
+CAP PILAV Q [número], [nome] - BA5.
 
-CAP PILAV Q 070833-L, António Augusto Azevedo dos Santos - BA6.
+CAP PILAV Q [número], [nome] - BA6.
 
-CAP PILAV Q 074398-E, João Manuel Cardeiro Caldas - BA5.
+CAP PILAV Q [número], [nome] - BA5.
 
-CAP PILAV Q 074378-L, Armando José Bispo dos Santos - BA6.
+CAP PILAV Q [número], [nome] - BA6.
 
-CAP PILAV Q 070818-G, António Manuel de Sousa Sampaio - BA4.
+CAP PILAV Q [número], [nome] - BA4.
 
 Preenchem vagas em aberto no respectivo quadro especial. Conta a antiguidade e os efeitos administrativos desde 1 de Outubro de 2001.
 

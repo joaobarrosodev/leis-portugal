@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Delegação de competências
 
-Ao abrigo do n.º 4, do artigo 6.º do Decreto Lei n.º 188/2003 de 20 de agosto e nos termos do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, o Conselho de Administração do Hospital José Luciano de Castro, delibera delegar na Presidente do Conselho de Administração, Maria João Passão Bolas, competências para:
+Ao abrigo do n.º 4, do artigo 6.º do Decreto Lei n.º 188/2003 de 20 de agosto e nos termos do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, o Conselho de Administração do Hospital José [nome], delibera delegar na Presidente do Conselho de Administração, Maria João Passão Bolas, competências para:
 
 1 - Praticar todos os atos atinentes à execução das políticas referentes aos recursos humanos, designadamente as relativas à sua admissão, nomeação, dispensa, avaliação, regimes de trabalho e horários, faltas, formação, segurança e incentivos;
 
@@ -94,7 +96,7 @@ Ao abrigo do n.º 4, do artigo 6.º do Decreto Lei n.º 188/2003 de 20 de agosto
 
 4 - Autorizar despesas com aquisição de bens e serviços até ao montante de 5.000,00 (euro).
 
-As competências da Presidente do Conselho de Administração, nas suas ausências ou impedimentos, serão exercidas pelo vogal Pedro Manuel dos Santos Nogueira.
+As competências da Presidente do Conselho de Administração, nas suas ausências ou impedimentos, serão exercidas pelo vogal [nome].
 
 A presente deliberação produz efeitos a 30 de março de 2012, data de início de funções do Conselho de Administração, considerando-se ratificados todos os atos praticados no âmbito das competências agora atribuídas.
 

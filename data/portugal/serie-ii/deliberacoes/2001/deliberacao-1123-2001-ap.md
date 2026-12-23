@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1123/2001 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 9 de Maio de 2001:
 
-Nuno Miguel Magalhães da Cruz, telefonista, em regime de contrato de trabalho a termo certo no Hospital de Santa Marta - nomeado telefonista do quadro do mesmo Hospital.
+[nome], telefonista, em regime de contrato de trabalho a termo certo no Hospital de Santa Marta - nomeado telefonista do quadro do mesmo Hospital.
 
-Teresa Alexandra Freire Leal Mateus, técnica de cardiopneumografia de 2.ª classe, em regime de contrato de trabalho a termo certo no Hospital de Santa Marta - nomeada técnica de cardiopneumografia de 2.ª classe do mesmo Hospital.
+[nome], técnica de cardiopneumografia de 2.ª classe, em regime de contrato de trabalho a termo certo no Hospital de Santa Marta - nomeada técnica de cardiopneumografia de 2.ª classe do mesmo Hospital.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

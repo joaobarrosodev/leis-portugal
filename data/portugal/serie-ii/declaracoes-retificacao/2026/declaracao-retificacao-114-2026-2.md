@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter sido publicado com inexatidão o Despacho n.º 14041/2025, no Diário da República, 2.ª série, n.º 228, de 25 de novembro de 2025, retifica-se que onde se lê:
 
-«Nos termos e para os efeitos do disposto no artigo 23.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, aprovada pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual e ao abrigo da alínea j) do n.º 1 do artigo 38.º dos Estatutos do Instituto Politécnico de Viseu, torna-se público que o Senhor Presidente do Instituto Politécnico de Viseu, por despacho de 20/10/2025, autorizou a renovação da comissão de serviço do licenciado Carlos Alberto Vieira da Silva, como dirigente intermédio de 1.º grau, no cargo de Diretor de Serviços dos Serviços de Manutenção na Escola Superior de Tecnologia e Gestão de Viseu do Instituto Politécnico de Viseu, pelo período de três anos, com efeitos a 4 de novembro de 2025.»
+«Nos termos e para os efeitos do disposto no artigo 23.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, aprovada pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual e ao abrigo da alínea j) do n.º 1 do artigo 38.º dos Estatutos do Instituto Politécnico de Viseu, torna-se público que o Senhor Presidente do Instituto Politécnico de Viseu, por despacho de 20/10/2025, autorizou a renovação da comissão de serviço do licenciado [nome], como dirigente intermédio de 1.º grau, no cargo de Diretor de Serviços dos Serviços de Manutenção na Escola Superior de Tecnologia e Gestão de Viseu do Instituto Politécnico de Viseu, pelo período de três anos, com efeitos a 4 de novembro de 2025.»
 
 deve ler-se:
 
-«Nos termos e para os efeitos do disposto no artigo 23.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, aprovada pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, e ao abrigo da alínea j) do n.º 1 do artigo 38.º dos Estatutos do Instituto Politécnico de Viseu, torna-se público que o presidente do Instituto Politécnico de Viseu, por despacho de 20 de outubro de 2025, autorizou a renovação da comissão de serviço do licenciado Carlos Alberto Vieira da Silva, como dirigente intermédio de 1.º grau, no cargo de diretor de serviços dos Serviços Técnicos da Escola Superior de Tecnologia e Gestão de Viseu, do Instituto Politécnico de Viseu, pelo período de três anos, com efeitos a 4 de novembro de 2025.»
+«Nos termos e para os efeitos do disposto no artigo 23.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, aprovada pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, e ao abrigo da alínea j) do n.º 1 do artigo 38.º dos Estatutos do Instituto Politécnico de Viseu, torna-se público que o presidente do Instituto Politécnico de Viseu, por despacho de 20 de outubro de 2025, autorizou a renovação da comissão de serviço do licenciado [nome], como dirigente intermédio de 1.º grau, no cargo de diretor de serviços dos Serviços Técnicos da Escola Superior de Tecnologia e Gestão de Viseu, do Instituto Politécnico de Viseu, pelo período de três anos, com efeitos a 4 de novembro de 2025.»
 
 26 de janeiro de 2026. - A Administradora do Instituto Politécnico de Viseu, Carla Arminda Resende Coimbra.
 

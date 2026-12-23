@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1072578691:por
 title: Regulamento n.º 255/2026
 short_title: null
-summary: Aprova o Regulamento do Prémio Maria Barroso.
+summary: Aprova o Regulamento do Prémio [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,15 +114,15 @@ validation:
 
 # Regulamento n.º 255/2026
 
-Regulamento do Prémio Maria Barroso
+Regulamento do Prémio [nome]
 
-O Presidente da Câmara Municipal de Lagoa, Luís António Alves da Encarnação, torna público, nos termos do artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, no uso da competência conferida pela alínea t) do n.º 1 do artigo 35.º do Anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, em conjugação com o artigo 56.º da referida Lei, que a Assembleia Municipal em sessão ordinária realizada no dia 25 de fevereiro de 2026, aprovou, sob proposta da Câmara Municipal de 16 de dezembro de 2025, o Regulamento do Prémio Maria Barroso, que ora se publica e que entrará em vigor, cinco dias após a sua publicação no Diário da República, conforme o disposto no artigo 15.º do Regulamento, conjugado com os artigos 139.º e 140.º, ambos do supracitado Código do Procedimento Administrativo.
+O Presidente da Câmara Municipal de Lagoa, Luís António Alves da Encarnação, torna público, nos termos do artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, no uso da competência conferida pela alínea t) do n.º 1 do artigo 35.º do Anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, em conjugação com o artigo 56.º da referida Lei, que a Assembleia Municipal em sessão ordinária realizada no dia 25 de fevereiro de 2026, aprovou, sob proposta da Câmara Municipal de 16 de dezembro de 2025, o Regulamento do Prémio [nome], que ora se publica e que entrará em vigor, cinco dias após a sua publicação no Diário da República, conforme o disposto no artigo 15.º do Regulamento, conjugado com os artigos 139.º e 140.º, ambos do supracitado Código do Procedimento Administrativo.
 
 Mais torna público que, em cumprimento do disposto no artigo 101.º do CPA foi a respetiva proposta de Regulamento submetida a consulta pública pelo período de 30 (trinta) dias.
 
 27 de fevereiro de 2026. - O Presidente da Câmara, Luís António Alves da Encarnação.
 
-Regulamento do Prémio Maria Barroso
+Regulamento do Prémio [nome]
 
 Preâmbulo
 
@@ -146,15 +148,15 @@ Considerando ainda que, de acordo com a lei-quadro da organização e funcioname
 
 Competindo ainda ao Município de Lagoa a intervenção direta nas áreas da cidadania, igualdade de género e não-discriminação dentro do seu território, constitui-se este prémio como um instrumento de intervenção para reconhecer o trabalho no âmbito da sensibilização, redução das desigualdades e promoção da diversidade e inclusão.
 
-O Prémio Maria Barroso visa premiar e dar visibilidade a pessoas e instituições que, de forma relevante e diferenciada, contribuam para a promoção da igualdade de oportunidades entre mulheres e homens, e para a implementação de práticas de não discriminação, respeitando os princípios universais dos Direitos Humanos.
+O Prémio [nome] visa premiar e dar visibilidade a pessoas e instituições que, de forma relevante e diferenciada, contribuam para a promoção da igualdade de oportunidades entre mulheres e homens, e para a implementação de práticas de não discriminação, respeitando os princípios universais dos Direitos Humanos.
 
-A sua designação presta homenagem a Maria Barroso, uma mulher algarvia de dimensão nacional e europeia, cuja ação cívica, democrática e cultural deixou uma marca indelével no nosso país. Através deste prémio, o Município de Lagoa pretende sublinhar a importância do papel das pessoas e das instituições da sociedade civil que, com os seus atos e intervenções, promovem e defendem a igualdade de género, contribuindo para a construção de uma sociedade mais justa e inclusiva, onde os estereótipos de género são desafiados e a cidadania é efetivamente vivida em toda a sua plenitude.
+A sua designação presta homenagem a [nome], uma mulher algarvia de dimensão nacional e europeia, cuja ação cívica, democrática e cultural deixou uma marca indelével no nosso país. Através deste prémio, o Município de Lagoa pretende sublinhar a importância do papel das pessoas e das instituições da sociedade civil que, com os seus atos e intervenções, promovem e defendem a igualdade de género, contribuindo para a construção de uma sociedade mais justa e inclusiva, onde os estereótipos de género são desafiados e a cidadania é efetivamente vivida em toda a sua plenitude.
 
-A atribuição do Prémio Maria Barroso, de periodicidade bienal, visa identificar e premiar aqueles e aquelas que se destacam pelo seu compromisso com a eliminação das desigualdades de género e pela sua atuação na promoção da cidadania ativa, englobando tanto ações pontuais de grande impacto, como percursos consistentes e marcantes nesta área.
+A atribuição do Prémio [nome], de periodicidade bienal, visa identificar e premiar aqueles e aquelas que se destacam pelo seu compromisso com a eliminação das desigualdades de género e pela sua atuação na promoção da cidadania ativa, englobando tanto ações pontuais de grande impacto, como percursos consistentes e marcantes nesta área.
 
 Este prémio é, assim, uma ferramenta importante para reconhecer o trabalho daqueles que, em diferentes contextos e territórios, contribuem de forma decisiva para a construção de uma sociedade mais igualitária e livre de discriminação.
 
-Com o Prémio Maria Barroso, o Município de Lagoa não só reconhece publicamente essas contribuições, mas também reforça o seu compromisso com a promoção da igualdade e da cidadania, elementos essenciais para o desenvolvimento e a coesão social da nossa comunidade e do nosso país.
+Com o Prémio [nome], o Município de Lagoa não só reconhece publicamente essas contribuições, mas também reforça o seu compromisso com a promoção da igualdade e da cidadania, elementos essenciais para o desenvolvimento e a coesão social da nossa comunidade e do nosso país.
 
 Nota justificativa
 
@@ -170,13 +172,13 @@ Assim, e ao abrigo do disposto nos artigos 241.º da CRP, alínea g) do n.º 1 d
 
 ###### Artigo 1.º — Objeto
 
-1 - O Prémio Maria Barroso foi instituído em 2018 pela Câmara Municipal de Lagoa do Algarve e pretende distinguir contributos relevantes de mulheres e de homens para a construção e valorização da igualdade de género e da cidadania proativa no mundo contemporâneo.
+1 - O Prémio [nome] foi instituído em 2018 pela Câmara Municipal de Lagoa do Algarve e pretende distinguir contributos relevantes de mulheres e de homens para a construção e valorização da igualdade de género e da cidadania proativa no mundo contemporâneo.
 
-2 - Pelo presente regulamento estabelecem-se as normas relativas às condições e aos procedimentos inerentes à atribuição do Prémio Maria Barroso.
+2 - Pelo presente regulamento estabelecem-se as normas relativas às condições e aos procedimentos inerentes à atribuição do Prémio [nome].
 
 ###### Artigo 2.º — Periodicidade do Prémio
 
-1 - O Prémio Maria Barroso tem caráter bienal, decorrendo a atribuição do Prémio nos anos ímpares.
+1 - O Prémio [nome] tem caráter bienal, decorrendo a atribuição do Prémio nos anos ímpares.
 
 2 - De acordo com o número anterior, o período de candidaturas decorrerá de 8 de março a 30 de novembro do ano anterior ao da atribuição do Prémio.
 
@@ -214,13 +216,13 @@ c) Identificação do endereço de correio eletrónico do candidato, através do
 
 ###### Artigo 5.º — Composição e funcionamento do júri
 
-1 - O Prémio será atribuído por um Júri a designar em cada edição do Prémio Maria Barroso através de deliberação da Câmara Municipal de Lagoa.
+1 - O Prémio será atribuído por um Júri a designar em cada edição do Prémio [nome] através de deliberação da Câmara Municipal de Lagoa.
 
 2 - O júri terá a seguinte composição:
 
 Presidente da Câmara Municipal de Lagoa do Algarve, com a possibilidade de delegação no Vereador ou na Vereadora do pelouro, que presidirá ao Júri;
 
-Elemento a designar pela família de Maria Barroso;
+Elemento a designar pela família de [nome];
 
 Representante governamental que tutela a área da Cidadania e Igualdade de Género;
 
@@ -232,7 +234,7 @@ Conselheiro/a Externa para a Igualdade.
 
 ###### Artigo 6.º — Abertura e divulgação do concurso
 
-1 - A abertura do concurso do Prémio Maria Barroso é objeto de aviso a publicitar através de Edital, em dois jornais de âmbito nacional e em dois jornais de âmbito regional, na página do Município em www.lagoa.pt, bem como noutros meios de comunicação entendidos por convenientes, do qual deve constar, pelo menos:
+1 - A abertura do concurso do Prémio [nome] é objeto de aviso a publicitar através de Edital, em dois jornais de âmbito nacional e em dois jornais de âmbito regional, na página do Município em www.lagoa.pt, bem como noutros meios de comunicação entendidos por convenientes, do qual deve constar, pelo menos:
 
 a) A indicação da data de abertura do procedimento e respetivos prazos de apresentação das ações candidatas;
 
@@ -264,7 +266,7 @@ d) A constituição do júri de apreciação das candidaturas.
 
 ###### Artigo 8.º — Âmbito de atribuição do Prémio
 
-O Prémio Maria Barroso será concedido à candidatura, que reúna as condições previstas no artigo 4.º, e que receba a maioria dos votos emitidos pelos membros do Júri.
+O Prémio [nome] será concedido à candidatura, que reúna as condições previstas no artigo 4.º, e que receba a maioria dos votos emitidos pelos membros do Júri.
 
 ###### Artigo 9.º — Anúncio da deliberação do júri
 
@@ -274,19 +276,19 @@ O Prémio Maria Barroso será concedido à candidatura, que reúna as condiçõe
 
 ###### Artigo 10.º — Especificidades do Prémio
 
-1 - O Prémio Maria Barroso é em princípio, indivisível. No entanto, em casos excecionais, em que, no decorrer de votações sucessivas, se mantenha um equilíbrio entre duas candidaturas, o Júri poderá decidir que seja partilhado.
+1 - O Prémio [nome] é em princípio, indivisível. No entanto, em casos excecionais, em que, no decorrer de votações sucessivas, se mantenha um equilíbrio entre duas candidaturas, o Júri poderá decidir que seja partilhado.
 
-2 - O Prémio Maria Barroso não tem caráter de atribuição a título póstumo, exceto em casos excecionais, cujo falecimento tenha ocorrido no período que dista da atribuição do último prémio, com caráter de menção honrosa e sem dotação de verba.
+2 - O Prémio [nome] não tem caráter de atribuição a título póstumo, exceto em casos excecionais, cujo falecimento tenha ocorrido no período que dista da atribuição do último prémio, com caráter de menção honrosa e sem dotação de verba.
 
-3 - A candidatura vencedora fica obrigada a colaborar com a Câmara Municipal de Lagoa na elaboração de um artigo a constar do Livro de Honra do Prémio Maria Barroso, bem como na participação em ações de sensibilização e outras que concorram para a promoção da cidadania e da não discriminação no concelho de Lagoa.
+3 - A candidatura vencedora fica obrigada a colaborar com a Câmara Municipal de Lagoa na elaboração de um artigo a constar do Livro de Honra do Prémio [nome], bem como na participação em ações de sensibilização e outras que concorram para a promoção da cidadania e da não discriminação no concelho de Lagoa.
 
 ###### Artigo 11.º — Valor do Prémio
 
-O Prémio Maria Barroso será constituído por uma dotação em dinheiro no valor de 15 000 € (quinze mil euros), que serão suportados pelo orçamento municipal.
+O Prémio [nome] será constituído por uma dotação em dinheiro no valor de 15 000 € (quinze mil euros), que serão suportados pelo orçamento municipal.
 
 ###### Artigo 12.º — Proteção de dados
 
-1 - Todos os dados pessoais das pessoas titulares disponibilizados na candidatura serão tratados exclusivamente para o efeito de gestão da atribuição do Prémio Maria Barroso pela Câmara Municipal de Lagoa, enquanto entidade responsável pelo tratamento dos dados.
+1 - Todos os dados pessoais das pessoas titulares disponibilizados na candidatura serão tratados exclusivamente para o efeito de gestão da atribuição do Prémio [nome] pela Câmara Municipal de Lagoa, enquanto entidade responsável pelo tratamento dos dados.
 
 2 - Os dados pessoais dos e das titulares das candidaturas serão conservados pelo período de tempo necessário para atribuição e gestão deste Prémio, exceto nos casos em que outro período seja exigido pela legislação aplicável.
 
@@ -302,7 +304,7 @@ O Prémio Maria Barroso será constituído por uma dotação em dinheiro no valo
 
 ###### Artigo 13.º — Cerimónia de entrega do Prémio
 
-A cerimónia pública de entrega do Prémio Maria Barroso decorre no mês de março do ano seguinte ao do período de candidatura, em local a indicar pela Câmara Municipal de Lagoa.
+A cerimónia pública de entrega do Prémio [nome] decorre no mês de março do ano seguinte ao do período de candidatura, em local a indicar pela Câmara Municipal de Lagoa.
 
 ###### Artigo 14.º — Dúvidas e omissões
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,7 +152,7 @@ h) Gabinete de Controlo Interno;
 
 i) Secretariado-Geral do Conselho de Administração.
 
-2 - Delegar no Vogal do Conselho de Administração, José Diogo Duarte Santos de Alarcão e Silva, com a faculdade de subdelegar, os poderes e as competências para os atos de orientação e gestão das seguintes unidades e áreas de intervenção da ASF:
+2 - Delegar no Vogal do Conselho de Administração, [nome], com a faculdade de subdelegar, os poderes e as competências para os atos de orientação e gestão das seguintes unidades e áreas de intervenção da ASF:
 
 a) Departamento de Compras e Património;
 
@@ -162,7 +164,7 @@ d) Departamento de Supervisão Comportamental;
 
 e) Gabinete de Organização e Planeamento.
 
-3 - Delegar no Vogal do Conselho de Administração, Manuel de Herédia Caldeira Cabral, com a faculdade de subdelegar, os poderes e as competências para os atos de orientação e gestão das seguintes unidades e áreas de intervenção da ASF:
+3 - Delegar no Vogal do Conselho de Administração, [nome], com a faculdade de subdelegar, os poderes e as competências para os atos de orientação e gestão das seguintes unidades e áreas de intervenção da ASF:
 
 a) Departamento de Estatística;
 
@@ -174,7 +176,7 @@ d) Unidade de Apoio ao Fundo de Acidentes de Trabalho;
 
 e) Unidade de Apoio ao Fundo de Garantia Automóvel.
 
-4 - Delegar na Presidente, Maria Margarida de Lucena de Castelo Branco Corrêa de Aguiar, no Vogal José Diogo Duarte Santos de Alarcão e Silva e no Vogal Manuel de Herédia Caldeira Cabral, os seguintes poderes e competências previstos nos números e alíneas abaixo mencionados do artigo 16.º dos Estatutos da ASF, que podem ser exercidos por cada um individualmente, e ser objeto de subdelegação:
+4 - Delegar na Presidente, Maria Margarida de Lucena de Castelo Branco Corrêa de Aguiar, no Vogal [nome] e no Vogal [nome], os seguintes poderes e competências previstos nos números e alíneas abaixo mencionados do artigo 16.º dos Estatutos da ASF, que podem ser exercidos por cada um individualmente, e ser objeto de subdelegação:
 
 a) Constituir mandatários da ASF ou dos Fundos por ela geridos, em juízo e fora dele, incluindo a faculdade de substabelecer, ao abrigo da alínea l) do n.º 1, e com respeito pelo disposto no n.º 1 do artigo 50.º dos Estatutos da ASF;
 
@@ -206,7 +208,7 @@ i) Designar os representantes da ASF junto de outras entidades, ao abrigo da al�
 
 j) Facultar o acesso público ao registo de entidades supervisionadas, ao abrigo da alínea h) do n.º 8.
 
-6 - Os poderes delegados, com a faculdade de subdelegar, no Vogal José Diogo Duarte Santos de Alarcão e Silva, abrangem todos os poderes de direção, instrução e decisão dos procedimentos atribuídos às unidades e áreas de intervenção da ASF pelas quais é responsável nos termos do n.º 2 da presente deliberação e ainda os poderes e as competências previstos nos números e alíneas abaixo mencionados do artigo 16.º dos Estatutos da ASF, quando estejam em causa processos ou procedimentos atribuídos àquelas unidades e áreas de intervenção:
+6 - Os poderes delegados, com a faculdade de subdelegar, no Vogal [nome], abrangem todos os poderes de direção, instrução e decisão dos procedimentos atribuídos às unidades e áreas de intervenção da ASF pelas quais é responsável nos termos do n.º 2 da presente deliberação e ainda os poderes e as competências previstos nos números e alíneas abaixo mencionados do artigo 16.º dos Estatutos da ASF, quando estejam em causa processos ou procedimentos atribuídos àquelas unidades e áreas de intervenção:
 
 a) Exercer os poderes de direção do pessoal, nos termos da alínea i) do n.º 1;
 
@@ -244,7 +246,7 @@ q) Salvaguardado o dever de sigilo, garantir a prestação de informações e es
 
 r) Determinar a abertura de processos de averiguações preliminares, nos termos do artigo 2.º do regime aprovado pelo artigo 3.º da [Lei n.º 147/2015](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), de 9 de setembro.
 
-7 - Os poderes delegados, com a faculdade de subdelegar, no Vogal Manuel de Herédia Caldeira Cabral, abrangem todos os poderes de direção, instrução e decisão dos procedimentos atribuídos às unidades e áreas de intervenção da ASF pelas quais é responsável nos termos do n.º 3 da presente deliberação e ainda os poderes e as competências previstos nos números e alíneas abaixo mencionados do artigo 16.º dos Estatutos da ASF, quando estejam em causa processos ou procedimentos atribuídos àquelas unidades e áreas de intervenção:
+7 - Os poderes delegados, com a faculdade de subdelegar, no Vogal [nome], abrangem todos os poderes de direção, instrução e decisão dos procedimentos atribuídos às unidades e áreas de intervenção da ASF pelas quais é responsável nos termos do n.º 3 da presente deliberação e ainda os poderes e as competências previstos nos números e alíneas abaixo mencionados do artigo 16.º dos Estatutos da ASF, quando estejam em causa processos ou procedimentos atribuídos àquelas unidades e áreas de intervenção:
 
 a) Exercer os poderes de direção do pessoal, nos termos da alínea i) do n.º 1;
 
@@ -276,7 +278,7 @@ e) Assegurar a representação da ASF na Organização para a Cooperação e Des
 
 f) Sem prejuízo da sua competência própria para representar a ASF no Conselho Nacional de Supervisores Financeiros - CNSF, nos termos da alínea c) do n.º 1 do artigo 4.º do [Decreto-Lei n.º 228/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2000-558978), de 23 de setembro, na redação dada pela [Lei n.º 118/2015](https://diariodarepublica.pt/dr/detalhe/lei/118-2015-70139954), de 31 de agosto, designar o seu suplente, para efeitos do disposto no n.º 6 do artigo 4.º do mesmo diploma.
 
-9 - Delegar no Vogal Manuel de Herédia Caldeira Cabral, ao abrigo da alínea a) do n.º 6 do artigo 16.º dos Estatutos da ASF, os poderes para assegurar a representação da ASF na Associação de Supervisores de Seguros da América Latina - ASSAL.
+9 - Delegar no Vogal [nome], ao abrigo da alínea a) do n.º 6 do artigo 16.º dos Estatutos da ASF, os poderes para assegurar a representação da ASF na Associação de Supervisores de Seguros da América Latina - ASSAL.
 
 10 - As delegações e subdelegações de competências para a autorização de despesas e pagamentos são objeto de deliberações autónomas.
 
@@ -286,61 +288,61 @@ II. Regras de substituição
 
 a) Nas situações de falta ou impedimento da Presidente Maria Margarida de Lucena de Castelo Branco Corrêa de Aguiar, a sua substituição, na prática dos atos de orientação e gestão das unidades e áreas de intervenção pelas quais é responsável, nos termos do n.º 1 e do n.º 5 da presente deliberação, é assegurada nos seguintes termos:
 
-i) Departamento de Análise de Riscos e Solvência, a sua substituição é assegurada pelo Vogal Manuel de Herédia Caldeira Cabral;
+i) Departamento de Análise de Riscos e Solvência, a sua substituição é assegurada pelo Vogal [nome];
 
-ii) Departamento de Autorizações e Registos, a sua substituição é assegurada pelo Vogal José Diogo Duarte Santos de Alarcão e Silva;
+ii) Departamento de Autorizações e Registos, a sua substituição é assegurada pelo Vogal [nome];
 
-iii) Departamento de Comunicação, a sua substituição é assegurada pelo Vogal José Diogo Duarte Santos de Alarcão e Silva;
+iii) Departamento de Comunicação, a sua substituição é assegurada pelo Vogal [nome];
 
-iv) Departamento Financeiro, a sua substituição é assegurada pelo Vogal Manuel de Herédia Caldeira Cabral;
+iv) Departamento Financeiro, a sua substituição é assegurada pelo Vogal [nome];
 
-v) Departamento de Política Regulatória, a sua substituição é assegurada pelo Vogal José Diogo Duarte Santos de Alarcão e Silva;
+v) Departamento de Política Regulatória, a sua substituição é assegurada pelo Vogal [nome];
 
-vi) Departamento de Sistemas de Informação, a sua substituição é assegurada pelo Vogal Manuel de Herédia Caldeira Cabral;
+vi) Departamento de Sistemas de Informação, a sua substituição é assegurada pelo Vogal [nome];
 
-vii) Departamento de Supervisão Prudencial de Empresas de Seguros, a sua substituição é assegurada pelo Vogal Manuel de Herédia Caldeira Cabral;
+vii) Departamento de Supervisão Prudencial de Empresas de Seguros, a sua substituição é assegurada pelo Vogal [nome];
 
-viii) Gabinete de Controlo Interno, a sua substituição é assegurada pelo Vogal José Diogo Duarte Santos de Alarcão e Silva;
+viii) Gabinete de Controlo Interno, a sua substituição é assegurada pelo Vogal [nome];
 
-ix) Secretariado-Geral do Conselho de Administração, a sua substituição é assegurada pelo Vogal José Diogo Duarte Santos de Alarcão e Silva.
+ix) Secretariado-Geral do Conselho de Administração, a sua substituição é assegurada pelo Vogal [nome].
 
-b) Nas situações de falta ou impedimento do Vogal José Diogo Duarte Santos de Alarcão e Silva, a sua substituição, na prática dos atos de orientação e gestão das unidades e áreas de intervenção pelas quais é responsável, nos termos do n.º 2 e do n.º 6 da presente deliberação, é assegurada nos seguintes termos:
+b) Nas situações de falta ou impedimento do Vogal [nome], a sua substituição, na prática dos atos de orientação e gestão das unidades e áreas de intervenção pelas quais é responsável, nos termos do n.º 2 e do n.º 6 da presente deliberação, é assegurada nos seguintes termos:
 
-i) Departamento de Compras e Património, a sua substituição é assegurada pelo Vogal Manuel de Herédia Caldeira Cabral;
+i) Departamento de Compras e Património, a sua substituição é assegurada pelo Vogal [nome];
 
 ii) Departamento de Desenvolvimento de Recursos Humanos, a sua substituição é assegurada pela Presidente Maria Margarida de Lucena de Castelo Branco Corrêa de Aguiar;
 
 iii) Departamento Jurídico, a sua substituição é assegurada pela Presidente Maria Margarida de Lucena de Castelo Branco Corrêa de Aguiar;
 
-iv) Departamento de Supervisão Comportamental, a sua substituição é assegurada pelo Vogal Manuel de Herédia Caldeira Cabral;
+iv) Departamento de Supervisão Comportamental, a sua substituição é assegurada pelo Vogal [nome];
 
 v) Gabinete de Organização e Planeamento, a sua substituição é assegurada pela Presidente Maria Margarida de Lucena de Castelo Branco Corrêa de Aguiar.
 
-c) Nas situações de falta ou impedimento do Vogal Manuel de Herédia Caldeira Cabral, a sua substituição, na prática dos atos de orientação e gestão das unidades e áreas de intervenção pelas quais é responsável, nos termos do n.º 3 e do n.º 7 da presente deliberação, é assegurada nos seguintes termos:
+c) Nas situações de falta ou impedimento do Vogal [nome], a sua substituição, na prática dos atos de orientação e gestão das unidades e áreas de intervenção pelas quais é responsável, nos termos do n.º 3 e do n.º 7 da presente deliberação, é assegurada nos seguintes termos:
 
 i) Departamento de Estatística, a sua substituição é assegurada pela Presidente Maria Margarida de Lucena de Castelo Branco Corrêa de Aguiar;
 
-ii) Departamento de Mediação e Novos Canais, a sua substituição é assegurada pelo Vogal José Diogo Duarte Santos de Alarcão e Silva;
+ii) Departamento de Mediação e Novos Canais, a sua substituição é assegurada pelo Vogal [nome];
 
 iii) Departamento de Supervisão Prudencial de Fundos de Pensões, a sua substituição é assegurada pela Presidente Maria Margarida de Lucena de Castelo Branco Corrêa de Aguiar;
 
-iv) Unidade de Apoio ao Fundo de Acidentes de Trabalho, a sua substituição é assegurada pelo Vogal José Diogo Duarte Santos de Alarcão e Silva;
+iv) Unidade de Apoio ao Fundo de Acidentes de Trabalho, a sua substituição é assegurada pelo Vogal [nome];
 
-v) Unidade de Apoio ao Fundo de Garantia Automóvel, a sua substituição é assegurada pelo Vogal José Diogo Duarte Santos de Alarcão e Silva.
+v) Unidade de Apoio ao Fundo de Garantia Automóvel, a sua substituição é assegurada pelo Vogal [nome].
 
 12 - Ao abrigo do n.º 3 do artigo 20.º e do n.º 1 do artigo 42.º, ambos do CPA, o Conselho de Administração aprova as seguintes regras especiais de substituição, com natureza regimental:
 
-a) Nas situações de falta ou impedimento da Presidente Maria Margarida de Lucena de Castelo Branco Corrêa de Aguiar, a sua substituição na Comissão de Coordenação de Políticas de Prevenção e Combate ao Branqueamento de Capitais e ao Financiamento do Terrorismo é assegurada pelo Vogal José Diogo Duarte Santos de Alarcão e Silva;
+a) Nas situações de falta ou impedimento da Presidente Maria Margarida de Lucena de Castelo Branco Corrêa de Aguiar, a sua substituição na Comissão de Coordenação de Políticas de Prevenção e Combate ao Branqueamento de Capitais e ao Financiamento do Terrorismo é assegurada pelo Vogal [nome];
 
-b) Sem prejuízo da sua competência própria para representar a ASF no Conselho de Supervisores da EIOPA, nos termos da alínea b) do n.º 1 do artigo 40.º do Regulamento (UE) n.º 1094/2010, do Parlamento Europeu e do Conselho, de 24 de Novembro de 2010, que cria a Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma), em caso de falta ou impedimento da Presidente Maria Margarida de Lucena de Castelo Branco Corrêa de Aguiar, a sua substituição é assegurada pelo Diretor do Departamento de Análise de Riscos e Solvência, Hugo Miguel Moreira Borginho, para efeitos do disposto no n.º 2 do artigo 40.º do mesmo regulamento;
+b) Sem prejuízo da sua competência própria para representar a ASF no Conselho de Supervisores da EIOPA, nos termos da alínea b) do n.º 1 do artigo 40.º do Regulamento (UE) n.º 1094/2010, do Parlamento Europeu e do Conselho, de 24 de Novembro de 2010, que cria a Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma), em caso de falta ou impedimento da Presidente Maria Margarida de Lucena de Castelo Branco Corrêa de Aguiar, a sua substituição é assegurada pelo Diretor do Departamento de Análise de Riscos e Solvência, [nome], para efeitos do disposto no n.º 2 do artigo 40.º do mesmo regulamento;
 
-c) Nas situações de falta ou impedimento da Presidente Maria Margarida de Lucena de Castelo Branco Corrêa de Aguiar, a sua substituição na Organização para a Cooperação e Desenvolvimento Económico é assegurada pelo Vogal Manuel de Herédia Caldeira Cabral;
+c) Nas situações de falta ou impedimento da Presidente Maria Margarida de Lucena de Castelo Branco Corrêa de Aguiar, a sua substituição na Organização para a Cooperação e Desenvolvimento Económico é assegurada pelo Vogal [nome];
 
-d) Nas situações de falta ou impedimento da Presidente Maria Margarida de Lucena de Castelo Branco Corrêa de Aguiar, a sua substituição na Associação Internacional de Supervisores de Seguros - IAIS é assegurada pelo Vogal Manuel de Herédia Caldeira Cabral;
+d) Nas situações de falta ou impedimento da Presidente Maria Margarida de Lucena de Castelo Branco Corrêa de Aguiar, a sua substituição na Associação Internacional de Supervisores de Seguros - IAIS é assegurada pelo Vogal [nome];
 
-e) Nas situações de falta ou impedimento da Presidente Maria Margarida de Lucena de Castelo Branco Corrêa de Aguiar, a sua substituição na Associação de Supervisores de Seguros Lusófonos - ASEL é assegurada pelo Vogal Manuel de Herédia Caldeira Cabral;
+e) Nas situações de falta ou impedimento da Presidente Maria Margarida de Lucena de Castelo Branco Corrêa de Aguiar, a sua substituição na Associação de Supervisores de Seguros Lusófonos - ASEL é assegurada pelo Vogal [nome];
 
-f) Nas situações de falta ou impedimento do Vogal Manuel de Herédia Caldeira Cabral, a sua substituição na Associação de Supervisores de Seguros da América Latina - ASSAL é assegurada pelo Vogal José Diogo Duarte Santos de Alarcão e Silva.
+f) Nas situações de falta ou impedimento do Vogal [nome], a sua substituição na Associação de Supervisores de Seguros da América Latina - ASSAL é assegurada pelo Vogal [nome].
 
 III. Produção de efeitos, ratificação de atos praticados e publicação
 
@@ -352,13 +354,13 @@ III. Produção de efeitos, ratificação de atos praticados e publicação
 
 a) Delegação de poderes no âmbito da gestão do Fundo de Acidentes de Trabalho, aprovada pela [Deliberação n.º 1160/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/1160-2023-224661367) do Conselho de Administração, de 11 de outubro de 2023, publicada no Diário da República, 2.ª série, N.º 227, de 23 de novembro de 2023;
 
-b) Subdelegação de poderes no âmbito da gestão do Fundo de Acidentes de Trabalho, aprovada pelo Despacho n.º 133/2024 do Vogal do Conselho de Administração Manuel de Herédia Caldeira Cabral, de 23 de novembro de 2023, publicada no Diário da República, 2.ª série, N.º 6, de 9 de janeiro de 2024;
+b) Subdelegação de poderes no âmbito da gestão do Fundo de Acidentes de Trabalho, aprovada pelo Despacho n.º 133/2024 do Vogal do Conselho de Administração [nome], de 23 de novembro de 2023, publicada no Diário da República, 2.ª série, N.º 6, de 9 de janeiro de 2024;
 
-c) Subdelegação de poderes no âmbito da gestão do Fundo de Acidentes de Trabalho, aprovada pelo Despacho n.º 1992/2024 da Diretora do Fundo de Acidentes de Trabalho Célia Maria de Jesus Correia de Matos, de 16 de janeiro de 2024, publicada no Diário da República, 2.ª série, N.º 37, de 21 de fevereiro de 2024;
+c) Subdelegação de poderes no âmbito da gestão do Fundo de Acidentes de Trabalho, aprovada pelo Despacho n.º 1992/2024 da Diretora do Fundo de Acidentes de Trabalho [nome], de 16 de janeiro de 2024, publicada no Diário da República, 2.ª série, N.º 37, de 21 de fevereiro de 2024;
 
 d) Delegação de poderes no âmbito da gestão do Fundo de Garantia Automóvel, aprovada pela [Deliberação n.º 646/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/646-2024-864845890) do Conselho de Administração, de 20 de março de 2024, publicada no Diário da República, 2.ª série, N.º 94, de 15 de maio de 2024;
 
-e) Subdelegação de poderes no âmbito da gestão do Fundo de Garantia Automóvel, aprovada pelo Despacho n.º 6509/2024 da Diretora do Fundo de Garantia Automóvel Isabel Cristina Baptista Carrola, de 16 de maio de 2024, publicada no Diário da República, 2.ª série, N.º 111, de 11 de junho de 2024.
+e) Subdelegação de poderes no âmbito da gestão do Fundo de Garantia Automóvel, aprovada pelo Despacho n.º 6509/2024 da Diretora do Fundo de Garantia Automóvel [nome], de 16 de maio de 2024, publicada no Diário da República, 2.ª série, N.º 111, de 11 de junho de 2024.
 
 Aprovada na reunião do Conselho de Administração de 9 de setembro de 2024.
 

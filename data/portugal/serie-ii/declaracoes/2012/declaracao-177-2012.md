@@ -4,7 +4,7 @@ id: pt:dre:1321250:por
 title: Declaração n.º 177/2012
 short_title: null
 summary: Processo disciplinar instaurado por despacho de 2 janeiro de 2012 do Comandante do Comando Territorial de Portalegre,
-  do qual foi deduzida acusação contra o segundo-sargento de infantaria n.º 1970225, Edgar Guimarães da Silva Correia
+  do qual foi deduzida acusação contra o segundo-sargento de infantaria n.º [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 177/2012
 
-Para os efeitos consignados no n.º 4 do artigo 98.º do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620) de 1 de setembro, faz-se saber ao 2.º Sargento Infantaria n.º 1970225 - Edgar Guimarães da Silva Correia, em serviço no Comando Territorial de Portalegre, contra o qual corre termos neste Comando o Processo Disciplinar n.º PD006/12CTPLG, o qual foi instaurado por Despacho de 2 de janeiro de 2012 do Comandante do Comando Territorial de Portalegre que foi deduzida contra ele acusação, citando-o para apresentar defesa no prazo de 45 dias a contar da data da publicação deste Aviso no Diário da República.
+Para os efeitos consignados no n.º 4 do artigo 98.º do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620) de 1 de setembro, faz-se saber ao 2.º Sargento Infantaria n.º [número] - [nome], em serviço no Comando Territorial de Portalegre, contra o qual corre termos neste Comando o Processo Disciplinar n.º PD006/12CTPLG, o qual foi instaurado por Despacho de 2 de janeiro de 2012 do Comandante do Comando Territorial de Portalegre que foi deduzida contra ele acusação, citando-o para apresentar defesa no prazo de 45 dias a contar da data da publicação deste Aviso no Diário da República.
 
 24 de agosto de 2012. - O Comandante, em substituição, Mário João Parente Monteiro, tenente-coronel de infantaria.
 

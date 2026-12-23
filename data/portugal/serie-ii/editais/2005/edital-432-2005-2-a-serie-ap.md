@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,7 +170,7 @@ a) Com carácter regular, durante um(a) ano lectivo/época desportiva ou parte d
 
 b) Com carácter pontual.
 
-6 - Os pedidos de cedência/locação devem ser dirigidos, por escrito, ao Pelouro do Desporto, Piscina Municipal de Óbidos, Bairro dos Arcos, 2510-000 Óbidos, do seguinte modo:
+6 - Os pedidos de cedência/locação devem ser dirigidos, por escrito, ao Pelouro do Desporto, Piscina Municipal de Óbidos, Bairro [morada]-000 Óbidos, do seguinte modo:
 
 a) Com carácter regular, até 31 de Agosto de cada ano, salvo situações devidamente justificadas;
 

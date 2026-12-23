@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1397,7 +1399,7 @@ Posição lateral de segurança
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2021/09/185000000/0022000263.pdf)
 
-Compressões Torácicas.
+[nome].
 
 Salienta-se que a presença de vários elementos no local deve ser utilizada para que um deles contacte os serviços de emergência, enquanto outro inicia as manobras de SBV;
 
@@ -1791,7 +1793,7 @@ Se a situação se alterar antes da chegada dos meios de socorro, ligue novament
 
 9 - Siglas
 
-CDI - Cardioversor Desfibrilhador Implantado
+CDI - [nome]
 
 CODU - Centro de Orientação de Doentes Urgentes
 
@@ -1801,7 +1803,7 @@ DAE - Desfibrilhador Automático Externo
 
 ERC - European Resuscitation Council
 
-FV - Fibrilhação Ventricular
+FV - [nome]
 
 ILCOR - International Liaison Committee On Resuscitation
 

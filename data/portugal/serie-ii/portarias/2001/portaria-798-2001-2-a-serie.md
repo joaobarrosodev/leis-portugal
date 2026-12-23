@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,50 +106,50 @@ Tenente:
 
 Oficiais ADMAER PPDQPRC:
 
-ALF AL ADMAER 112236-D, Luís Manuel Madeira Godinho - AFA.
+ALF AL ADMAER [número], [nome] - AFA.
 
 Oficiais NAV RC:
 
-ALF NAV 112323-J, António José Bravo Palma - BA1.
+ALF NAV [número], [nome] - BA1.
 
-ALF NAV 125390-F, Mauro Filipe Romeiras Dias - BA1.
+ALF NAV [número], [nome] - BA1.
 
 Oficiais TOCART RC:
 
-ALF TOCART 112226-G, Fernando Miguel Cristino Monteiro - BA1.
+ALF TOCART [número], [nome] - BA1.
 
-ALF TOCART 112229-A, Rui Alexandre Murcela Sacristão - BA11.
+ALF TOCART [número], [nome] - BA11.
 
-ALF TOCART 112228-C, Sérgio Paulo Correia Fernandes - BA11.
+ALF TOCART [número], [nome] - BA11.
 
-ALF TOCART 112231-C, Sara Maria Pereira Ramalho - BA1.
+ALF TOCART [número], [nome] - BA1.
 
 Oficiais TMMA RC:
 
-ALF TMMA 112241-L, Nuno Alexandre Marques Ribeiro - DMA.
+ALF TMMA [número], [nome] - DMA.
 
-ALF TMMA 125421-K, Sérgio André dos Santos Curado - BA6.
+ALF TMMA [número], [nome] - BA6.
 
-ALF TMMA 112242-J, David Manuel Bacalhau da Silva Cordeiro - BA5.
+ALF TMMA [número], [nome] - BA5.
 
 Oficiais TPAA RC:
 
-ALF TPAA 125346-J, Luís Miguel Teixeira Tomás - DF.
+ALF TPAA [número], [nome] - DF.
 
-ALF TPAA 112232-A, Artur Jorge Mimoso da Luz Guerreiro - BA11.
+ALF TPAA [número], [nome] - BA11.
 
-ALF TPAA 125384-A, Lino André Sousa da Silva - AM1.
+ALF TPAA [número], [nome] - AM1.
 
-ALF TPAA 112233-K, Alexandra Frederico da Mesquita e Oliveira Marques - CFMTFA.
+ALF TPAA [número], [nome] - CFMTFA.
 
-ALF TPAA 112235-F, Rui Jorge Coelho Guerra dos Santos - SAS.
+ALF TPAA [número], [nome] - SAS.
 
-ALF TPAA 125632-H, Rui Miguel Rodrigues Matos - AFA.
+ALF TPAA [número], [nome] - AFA.
 
-ALF TPAA 112234-H, Hugo Miguel de Oliveira Rocha Almeida - AFA.
+ALF TPAA [número], [nome] - AFA.
 
 Contam a antiguidade e os efeitos administrativos deste 7 de Fevereiro de 2001.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-8 de Março de 2001. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal da Força Aérea, Rui Alberto Fidalgo Ferreira, TGEN/PILAV.
+8 de Março de 2001. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal da Força Aérea, [nome], TGEN/PILAV.

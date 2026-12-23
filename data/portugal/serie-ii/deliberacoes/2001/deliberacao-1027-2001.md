@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 1027/2001. - Para os devidos efeitos publica-se a lista final homologada em 4 de Junho de 2001 pelo conselho de administração referente ao concurso interno geral de provimento para um lugar de chefe de serviço de gastrenterologia do quadro de pessoal deste Hospital:
 
-José de Almeida Berkeley Cotter - 20 valores.
+[nome] - 20 valores.
 
 Da presente lista cabe recurso, a interpor nos termos do n.º 67 da secção VII da [Portaria n.º 177/97](https://diariodarepublica.pt/dr/detalhe/portaria/177-1997-515026), de 11 de Março.
 

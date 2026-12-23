@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -223,21 +225,21 @@ Presidente: Jorge Manuel dos Santos Conde, Presidente do Instituto Politécnico 
 
 Vogais efetivos:
 
-Paulo José Tente da Rocha Santos Osório, Professor Catedrático na Universidade da Beira Interior;
+[nome], Professor Catedrático na Universidade da Beira Interior;
 
-Manuel Célio Conceição, Professor Associado na Faculdade de Ciências Humanas e Sociais da Universidade do Algarve;
+[nome], Professor Associado na Faculdade de Ciências Humanas e Sociais da Universidade do Algarve;
 
-Otília da Encarnação da Costa e Sousa, Professora Coordenadora Principal na Escola Superior de Educação do Instituto Politécnico de Lisboa;
+[nome], Professora Coordenadora Principal na Escola Superior de Educação do Instituto Politécnico de Lisboa;
 
-Alexandra Soares Rodrigues, Professora Coordenadora c/Agregação na Escola Superior de Educação do Instituto Politécnico de Bragança;
+[nome], Professora Coordenadora c/Agregação na Escola Superior de Educação do Instituto Politécnico de Bragança;
 
-Pedro Balaus Custódio, Professor Coordenador c/Agregação na Escola Superior de Educação do Instituto Politécnico de Coimbra.
+[nome], Professor Coordenador c/Agregação na Escola Superior de Educação do Instituto Politécnico de Coimbra.
 
 Vogais suplentes:
 
-João Paulo Rodrigues Balula, Professor Coordenador na Escola Superior de Educação do Instituto Politécnico de Viseu;
+[nome], Professor Coordenador na Escola Superior de Educação do Instituto Politécnico de Viseu;
 
-Maria Madalena Belo da Silveira Baptista, Professora Coordenadora na Escola Superior de Educação do Instituto Politécnico de Coimbra.
+[nome], Professora Coordenadora na Escola Superior de Educação do Instituto Politécnico de Coimbra.
 
 30/01/2023. - O Vice-Presidente do Instituto Politécnico de Coimbra, Prof. Doutor José de Jesus Gaspar.
 

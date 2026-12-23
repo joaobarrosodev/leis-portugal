@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1378/2000 - AP. - Por deliberação do conselho de administração de 13 de Julho de 2000:
 
-Maria de Fátima Silva Cruz, enfermeira graduada - nomeada enfermeira especialista em enfermagem de saúde materna e obstétrica, por urgente conveniência de serviço, com efeitos a 17 de Julho de 2000, precedendo concurso, ficando exonerada da categoria anterior a partir da data da aceitação do novo lugar. (Não carece de visto do Tribunal de Contas.)
+[nome], enfermeira graduada - nomeada enfermeira especialista em enfermagem de saúde materna e obstétrica, por urgente conveniência de serviço, com efeitos a 17 de Julho de 2000, precedendo concurso, ficando exonerada da categoria anterior a partir da data da aceitação do novo lugar. (Não carece de visto do Tribunal de Contas.)
 
 24 de Julho de 2000. - A Administradora-Delegada, Isabel Neves.

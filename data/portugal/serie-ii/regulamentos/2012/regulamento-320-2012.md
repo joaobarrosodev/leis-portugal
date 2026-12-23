@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -631,7 +633,7 @@ A resolução dos casos omissos neste Regulamento deverá ser feita pela Comiss�
 
 Este Regulamento com as alterações introduzidas, entrará em vigor no dia seguinte ao da sua publicação no Diário da República e deverá ser divulgado no portal eletrónico da Ordem e publicado na Revista INGENIUM ou publicação equivalente a nível nacional.
 
-21 de julho de 2012. - A Mesa da Assembleia de Representantes: Eng. Celestino Flórido Quaresma - Eng. José Manuel Pinto Ferreira Lemos - Eng. Francisco La Fuente Sanchez (em substituição do Eng. António Coelho dos Santos).
+21 de julho de 2012. - A Mesa da Assembleia de Representantes: Eng. [nome] - Eng. [nome] - Eng. [nome] (em substituição do Eng. [nome]).
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2012/08/148000000/2716327171.pdf)
 

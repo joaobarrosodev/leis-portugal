@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -285,7 +287,7 @@ a) No Serviço de Atendimento ao Munícipe (Loja do Munícipe);
 
 b) Por via postal, mediante o envio de cheque ou vale postal, à ordem do Município de Oliveira de Azeméis, mencionando a finalidade a que se refere o pagamento;
 
-c) Por transferência bancária para o IBAN da CGD - PT50 0035 0558 00002397830 31, devendo enviar cópia do recibo de pagamento para o correio eletrónico gae@cm-oaz.pt, fazendo constar o número de contribuinte ou nome em que se encontra o pedido, sob pena de o mesmo não ser considerado;
+c) Por transferência bancária para o IBAN da CGD - [número] 31, devendo enviar cópia do recibo de pagamento para o correio eletrónico gae@cm-oaz.pt, fazendo constar o número de contribuinte ou nome em que se encontra o pedido, sob pena de o mesmo não ser considerado;
 
 d) Outro meio/plataforma que venha a ser disponibilizado para o efeito.
 
@@ -365,7 +367,7 @@ a) No Serviço de Atendimento ao Munícipe (Loja do Munícipe);
 
 b) Por via postal, mediante o envio de cheque ou vale postal, à ordem do Município de Oliveira de Azeméis, mencionando a finalidade para que se refere o pagamento;
 
-c) Por transferência bancária para o IBAN da CGD - PT50 0035 0558 00002397830 31, devendo enviar cópia do recibo de pagamento para o correio eletrónico gae@cm-oaz.pt, fazendo constar o número de contribuinte ou nome em que se encontra o pedido;
+c) Por transferência bancária para o IBAN da CGD - [número] 31, devendo enviar cópia do recibo de pagamento para o correio eletrónico gae@cm-oaz.pt, fazendo constar o número de contribuinte ou nome em que se encontra o pedido;
 
 d) Outro meio/plataforma que venha a ser disponibilizado para o efeito.
 

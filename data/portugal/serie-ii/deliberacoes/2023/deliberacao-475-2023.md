@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Deliberação do Conselho de Gestão da Universidade de Coimbra, tomada na reunião de 30 de março de 2023: Delegação de competências do Conselho de Gestão nos Membros do Conselho de Gestão
 
-Considerando o disposto no artigo 95.º do Regime Jurídico das Instituições do Ensino Superior (RJIES), aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, e no artigo 51.º dos Estatutos da Universidade de Coimbra, publicados pelo [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382), na 2.ª série do Diário da República, n.º 168, de 1 de setembro, na sua redação atual, o Conselho de Gestão delibera delegar nos seus membros, Doutor Amílcar Celta Falcão Ramos Ferreira, Reitor, Doutor Luís José Proença de Figueiredo Neves, Vice-Reitor, e Mestre Luís Carlos Bento Rodrigues, Administrador, as competências seguidamente enunciadas, nos termos e para os efeitos previstos nos artigos 44.º a 50.º do Código do Procedimento Administrativo, com possibilidade de subdelegação nos dirigentes, exceto se estiver expressamente indicado o contrário, nos termos da lei vigente e das normas e regulamentos internos da Universidade, desde que esteja assegurada a conformidade legal e a regularidade financeira:
+Considerando o disposto no artigo 95.º do Regime Jurídico das Instituições do Ensino Superior (RJIES), aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, e no artigo 51.º dos Estatutos da Universidade de Coimbra, publicados pelo [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382), na 2.ª série do Diário da República, n.º 168, de 1 de setembro, na sua redação atual, o Conselho de Gestão delibera delegar nos seus membros, Doutor Amílcar Celta Falcão Ramos Ferreira, Reitor, Doutor Luís José Proença de Figueiredo Neves, Vice-Reitor, e Mestre [nome], Administrador, as competências seguidamente enunciadas, nos termos e para os efeitos previstos nos artigos 44.º a 50.º do Código do Procedimento Administrativo, com possibilidade de subdelegação nos dirigentes, exceto se estiver expressamente indicado o contrário, nos termos da lei vigente e das normas e regulamentos internos da Universidade, desde que esteja assegurada a conformidade legal e a regularidade financeira:
 
 1 - No âmbito da gestão patrimonial:
 
@@ -140,7 +142,7 @@ Considerando o disposto no artigo 95.º do Regime Jurídico das Instituições d
 
 3.3 - Determina-se que todas as propostas de pagamento que se enquadrem no âmbito da presente delegação devem, obrigatoriamente, ser assinadas em conjunto, por dois membros do Conselho de Gestão, sem prejuízo da possibilidade de subdelegação.
 
-4 - Consideram-se ratificados todos os atos praticados no âmbito da presente delegação pelos membros Doutor Amílcar Celta Falcão Ramos Ferreira, Reitor, e Doutor Luís José Proença de Figueiredo Neves, Vice-Reitor, desde o dia 1 de março de 2023, e pelo Mestre Luís Carlos Bento Rodrigues, Administrador, desde o dia 3 de março de 2023.
+4 - Consideram-se ratificados todos os atos praticados no âmbito da presente delegação pelos membros Doutor Amílcar Celta Falcão Ramos Ferreira, Reitor, e Doutor Luís José Proença de Figueiredo Neves, Vice-Reitor, desde o dia 1 de março de 2023, e pelo Mestre [nome], Administrador, desde o dia 3 de março de 2023.
 
 5 - Por força da presente deliberação é revogada a deliberação n.º 685/2019, de 7 de junho, e a deliberação n.º 07/2022, de 11 de julho.
 

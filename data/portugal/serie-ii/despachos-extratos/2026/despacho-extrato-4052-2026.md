@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1078476075:por
 title: Despacho (extrato) n.º 4052/2026
 short_title: null
-summary: Conclusão do período experimental com o técnico superior Jorge Alexandre Conceição Croner dos Santos Costa.
+summary: Conclusão do período experimental com o técnico superior [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Despacho (extrato) n.º 4052/2026
 
-Torna-se público que, nos termos dos artigos 45.º e seguintes da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, o período experimental de função, na categoria de Técnico Superior, cumprido pelo trabalhador Jorge Alexandre Conceição Croner dos Santos Costa, na sequência da celebração de contrato de trabalho em funções públicas por tempo indeterminado, com o Instituto Politécnico de Lisboa, foi concluído com sucesso e homologado, por delegação de competências do Presidente do Instituto Politécnico de Lisboa, pelo Presidente do Instituto Superior de Contabilidade e Administração de Lisboa em 10.03.2026, com efeitos a 01.02.2026.
+Torna-se público que, nos termos dos artigos 45.º e seguintes da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, o período experimental de função, na categoria de Técnico Superior, cumprido pelo trabalhador [nome], na sequência da celebração de contrato de trabalho em funções públicas por tempo indeterminado, com o Instituto Politécnico de Lisboa, foi concluído com sucesso e homologado, por delegação de competências do Presidente do Instituto Politécnico de Lisboa, pelo Presidente do Instituto Superior de Contabilidade e Administração de Lisboa em 10.03.2026, com efeitos a 01.02.2026.
 
 16.03.2026. - A Administradora do IPL, Dr.ª Sílvia Sousa Alves.
 

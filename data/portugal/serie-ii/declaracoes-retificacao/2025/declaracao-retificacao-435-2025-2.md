@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Retifica o [Aviso n.º 10448/2025/2](https://diariodarepublica.pt/dr/detalhe/avi
 
 Por ter sido publicado com inexatidão o [Aviso n.º 10448/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/10448-2025-915280585), no Diário da República, 2.ª série, n.º 76, de 17 de abril de 2025, relativo à publicitação da lista unitária de ordenação final do procedimento concursal para constituição de reservas de recrutamento, com vista ao preenchimento de postos de trabalho na categoria e carreira de assistente técnico, no mapa de pessoal do Instituto da Segurança Social, I. P., referência DRH/AT/6/2024, aberto pelo [Aviso (extrato) n.º 25657/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/25657-2024-896828857), publicado no Diário da República, 2.ª série, n.º 223, de 18 de novembro de 2024, cumpre proceder à respetiva retificação.
 
-Onde se lê «Helena Cristina Ferreira Santos» deve ler-se «Helena Cristina Oliveira Marques».
+Onde se lê «[nome]» deve ler-se «[nome]».
 
 21 de abril de 2025. - O Presidente do Conselho Diretivo, Octávio Félix de Oliveira.
 

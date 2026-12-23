@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,27 +88,27 @@ Deliberação n.º 1635/2003. - Por deliberação do conselho de administração
 
 Autorizadas as prorrogações do regime de horário acrescido (quarenta e duas horas semanais) aos enfermeiros do quadro deste Hospital abaixo indicados, pelo prazo de 90 dias, a partir das datas adiante indicadas:
 
-Mercedes Gallego Bilbao de Carvalho - 1 de Outubro de 2003.
+[nome] - 1 de Outubro de 2003.
 
-Susana Maria Vieira Ramos - 2 de Outubro de 2003.
+[nome] - 2 de Outubro de 2003.
 
-Paula Maria Pereira Santos - 6 de Outubro de 2003.
+[nome] - 6 de Outubro de 2003.
 
-Edite Pedro Nobre Diniz - 8 de Outubro de 2003.
+[nome] - 8 de Outubro de 2003.
 
-Isidro Francisco Lutas Faustino - 8 de Outubro de 2003.
+[nome] - 8 de Outubro de 2003.
 
-Maria Isabel Coelho Jorge - 8 de Outubro de 2003.
+[nome] - 8 de Outubro de 2003.
 
-Marília Maria Santos Feteira - 12 de Outubro de 2003.
+[nome] - 12 de Outubro de 2003.
 
-João Luís Brito Lobato - 1 de Novembro de 2003.
+[nome] - 1 de Novembro de 2003.
 
-Lucinda Maria Valério Pacheco - 1 de Novembro de 2003.
+[nome] - 1 de Novembro de 2003.
 
-Mónica Alexandra Miranda Pereira - 1 de Novembro de 2003.
+[nome] - 1 de Novembro de 2003.
 
-Anabela David Caetano Madaleno - 13 de Novembro de 2003.
+[nome] - 13 de Novembro de 2003.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

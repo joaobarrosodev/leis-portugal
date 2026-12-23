@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 747/2000 (2.ª série)
 
-Portaria n.º 747/2000 (2.ª série). - Considerando que o licenciado Joaquim Pereira do Cruzeiro, assessor da carreira técnica superior do quadro de pessoal do Instituto de Reinserção Social, a exercer em comissão de serviço o cargo de delegado regional de Coimbra, reúne os requisitos necessários para o acesso à categoria de assessor principal;
+Portaria n.º 747/2000 (2.ª série). - Considerando que o licenciado [nome], assessor da carreira técnica superior do quadro de pessoal do Instituto de Reinserção Social, a exercer em comissão de serviço o cargo de delegado regional de Coimbra, reúne os requisitos necessários para o acesso à categoria de assessor principal;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
@@ -104,7 +106,7 @@ Manda o Governo, pelos Ministros da Justiça e da Reforma do Estado e da Adminis
 
 Nota justificativa
 
-A portaria visa criar um lugar de assessor principal da carreira técnica superior no quadro de pessoal do Instituto de Reinserção Social constante do mapa anexo à [Portaria n.º 686/95](https://diariodarepublica.pt/dr/detalhe/portaria/686-1995-476723), de 30 de Junho, nos termos dos n.os 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, para o licenciado Joaquim Pereira do Cruzeiro, assessor desde 5 de Julho de 1995 da carreira técnica superior do regime geral, que exerceu ininterruptamente as funções de delegado regional de Coimbra.
+A portaria visa criar um lugar de assessor principal da carreira técnica superior no quadro de pessoal do Instituto de Reinserção Social constante do mapa anexo à [Portaria n.º 686/95](https://diariodarepublica.pt/dr/detalhe/portaria/686-1995-476723), de 30 de Junho, nos termos dos n.os 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, para o licenciado [nome], assessor desde 5 de Julho de 1995 da carreira técnica superior do regime geral, que exerceu ininterruptamente as funções de delegado regional de Coimbra.
 
 O referido licenciado exerceu funções de delegado regional de Coimbra até 5 de Julho de 1998, data em que por despacho da mesma data foi renovada a comissão de serviço como delegado regional de Coimbra, situação em que se encontra na presente data.
 

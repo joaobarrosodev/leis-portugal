@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:902108:por
 title: Deliberação n.º 1917/2012
 short_title: null
-summary: Denúncia de contrato de trabalho de Domingos Rodrigues Lopes
+summary: Denúncia de contrato de trabalho de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do conselho de administração deste Centro Hospitalar de 19 de junho de 2012:
 
-Domingos Rodrigues Lopes, Capelão, em regime de contrato de trabalho em funções públicas por tempo indeterminado - foi aceite a denúncia do contrato de trabalho, a partir de 1 de outubro de 2012, nos termos do disposto no artigo 286.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro.
+[nome], Capelão, em regime de contrato de trabalho em funções públicas por tempo indeterminado - foi aceite a denúncia do contrato de trabalho, a partir de 1 de outubro de 2012, nos termos do disposto no artigo 286.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro.
 
 6 de dezembro de 2012. - O Presidente do Conselho de Administração, António Henrique Machado Capelas.
 

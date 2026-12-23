@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1941107:por
 title: Deliberação n.º 1122/2008
 short_title: null
-summary: Requisição por um ano da técnica de diagnóstico e terapêutica de 1.ª classe, área de terapia ocupacional - Maria
-  Inês Costa Leite Correia Silva
+summary: Requisição por um ano da técnica de diagnóstico e terapêutica de 1.ª classe, área de terapia ocupacional - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Administração Regional de Saúde do Norte, de 13 de Março de 2008:
 
-Maria Inês Costa Leite Correia Silva, técnica de diagnóstico e terapêutica de 1.ª classe, área de terapia ocupacional, do quadro de pessoal do Hospital de São Marcos - autorizada a exercer funções neste Hospital, em regime de requisição pelo período de 1 ano.
+[nome], técnica de diagnóstico e terapêutica de 1.ª classe, área de terapia ocupacional, do quadro de pessoal do Hospital de São Marcos - autorizada a exercer funções neste Hospital, em regime de requisição pelo período de 1 ano.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ Prof.ª Doutora Maria Emília Carreira Saraiva Monteiro, Vice-Reitora da Univers
 
 Prof.ª Doutora Isabel Cristina Almeida Pereira Rocha, Vice-Reitora da Universidade NOVA de Lisboa;
 
-Mestre José Francisco Angelino Branco, Pró-Reitor da Universidade NOVA de Lisboa;
+Mestre [nome], Pró-Reitor da Universidade NOVA de Lisboa;
 
-Dr.ª Ana Rita Raposo Pereira Marante Rodrigues, Administradora da Universidade NOVA de Lisboa.
+Dr.ª [nome], Administradora da Universidade NOVA de Lisboa.
 
 A presente nomeação produz efeitos a partir da data de 7 de outubro de 2025, considerando-se ratificados todos os atos entretanto praticados.
 

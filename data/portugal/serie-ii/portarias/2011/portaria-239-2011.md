@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3179380:por
 title: Portaria n.º 239/2011
 short_title: null
-summary: Nomeação do sargento-ajudante de cavalaria Honório José Garcia Rodrigues
+summary: Nomeação do sargento-ajudante de cavalaria [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ validation:
 
 Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 7.º, n.º 1, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, com a redacção dada pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro:
 
-Exonerar o sargento-ajudante pára-quedista (12421384) Nuno Manuel dos Santos Lopes da Silva do cargo EXC/175 - Clerk Public Disclosure Programme, no International Military Staff (IMS), em Bruxelas, Reino da Bélgica, com efeitos desde 1 de Setembro de 2010;
+Exonerar o sargento-ajudante pára-quedista ([número]) [nome] do cargo EXC/175 - [nome], no International Military Staff (IMS), em Bruxelas, Reino da Bélgica, com efeitos desde 1 de Setembro de 2010;
 
-Nomear o sargento-ajudante de cavalaria (14433584) Honório José Garcia Rodrigues para o cargo EXC/175 - Assistant, Long Term Information Processing, no referido IMS, com efeitos a partir de 4 de Outubro de 2010.
+Nomear o sargento-ajudante de cavalaria ([número]) [nome] para o cargo EXC/175 - Assistant, Long Term Information Processing, no referido IMS, com efeitos a partir de 4 de Outubro de 2010.
 
 Nos termos do artigo 6.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 1 de Agosto, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao decurso normal da mesma. (Isenta de visto do Tribunal de Contas.)
 

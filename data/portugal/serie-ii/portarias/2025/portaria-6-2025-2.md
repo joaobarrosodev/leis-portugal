@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ validation:
 
 A [Portaria n.º 562/2023](https://diariodarepublica.pt/dr/detalhe/portaria/562-2023-223414275), publicada no Diário da República, 2.ª série, n.º 209, de 27 de outubro de 2023, alterada pela [Portaria n.º 149/2024](https://diariodarepublica.pt/dr/detalhe/portaria/149-2024-838325382), publicada no Diário da República, 2.ª série, n.º 15, de 22 de janeiro de 2024, autorizou a assunção de encargos nos anos económicos de 2023 e 2024 com a aquisição de serviços jurídicos externos no âmbito do diferendo desencadeado ao abrigo do Acordo entre a República Portuguesa e a República das Maurícias sobre a Promoção e Proteção Recíproca de Investimentos.
 
-As vicissitudes inerentes a um processo contencioso arbitral internacional de grande complexidade e a circunstância de o contrato apenas ter iniciado a sua execução em 23 de outubro de 2024, na sequência do visto do Tribunal de Contas, levam a que nem o Tribunal Arbitral a funcionar junto do International Centre fot Settlent of Investiment Disputes ICSID), nem as Demandantes, nem a República Portuguesa possam prenunciar o momento em que esta ação terá o seu termo final, com a prolação de um acórdão pelo Tribunal Arbitral.
+As vicissitudes inerentes a um processo contencioso arbitral internacional de grande complexidade e a circunstância de o contrato apenas ter iniciado a sua execução em 23 de outubro de 2024, na sequência do visto do Tribunal de Contas, levam a que nem o Tribunal Arbitral a funcionar junto do International Centre fot Settlent of [nome]), nem as Demandantes, nem a República Portuguesa possam prenunciar o momento em que esta ação terá o seu termo final, com a prolação de um acórdão pelo Tribunal Arbitral.
 
 Por conseguinte, torna-se necessário proceder à reprogramação dos encargos plurianuais anteriormente autorizados, pelas referidas portarias, ademais adequando-os ao valor da adjudicação emitida na sequência do concurso público internacional limitado por prévia qualificação 1/2024, prolongando-os para o ano de 2025, por forma a adaptá-los à execução do contrato subjacente.
 

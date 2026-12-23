@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Portaria n.º 697/2002 (2.ª série)
 
-Portaria n.º 697/2002 (2.ª série). - Manda o Chefe do Estado-General das Forças Armadas, nos termos do artigo 4.º do [Decreto-Lei n.º 325/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-2000-660484), de 22 de Dezembro, condecorar com a Cruz de São Jorge, 4.ª classe, ao sargento-ajudante de infantaria Mário José Bonfim Lopes.
+Portaria n.º 697/2002 (2.ª série). - Manda o Chefe do Estado-General das Forças Armadas, nos termos do artigo 4.º do [Decreto-Lei n.º 325/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-2000-660484), de 22 de Dezembro, condecorar com a Cruz de São Jorge, 4.ª classe, ao sargento-ajudante de infantaria [nome].
 
 A portaria n.º 441/2002 (2.ª série), de 8 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 59, de 11 de Março de 2002, é declarada nula e de nenhum efeito.
 

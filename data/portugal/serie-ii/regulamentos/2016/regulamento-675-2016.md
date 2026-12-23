@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -320,7 +322,7 @@ iv) Aplicar as Regras Portuguesas de Catalogação;
 
 v) Operar diferentes softwares biblioteconómicos (Millenium; Bibliobase, DocBase, Aleph, DSpace, etc...), particular o software Koha;
 
-vi) Aplicar critérios MARC - Machine Readable Cataloging (Catalogação legível por computador), em particular MARC21 e UNIMARC.
+vi) Aplicar critérios MARC - [nome] (Catalogação legível por computador), em particular MARC21 e UNIMARC.
 
 2) Em termos de Classificação e Indexação:
 
@@ -336,7 +338,7 @@ v) Aplicar os requisitos funcionais dos registos bibliográficos; a ISBD - Inter
 
 vi) Operar diferentes softwares biblioteconómicos (Millenium; Bibliobase, DocBase, Aleph, DSpace, etc...), particular o software Koha;
 
-vii) Aplicar critérios MARC - Machine Readable Cataloging (Catalogação legível por computador), em particular MARC21 e UNIMARC;
+vii) Aplicar critérios MARC - [nome] (Catalogação legível por computador), em particular MARC21 e UNIMARC;
 
 viii) Promover ações de formação, internas e externas, na sua área de atuação.
 

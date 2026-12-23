@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Deliberação n.º 884/2000
 
-Deliberação n.º 884/2000. - A firma Bristol - Myers Squibb Farmacêutica Portuguesa, Lda., é detentora da autorização de introdução no mercado (AIM) do medicamento Diclocil, suspensão oral, 25 mg/ml, consubstanciada na autorização com o número de registo 9178814, concedida em 25 de Março de 1974. Esta autorização foi renovada em 27 de Setembro de 1990.
+Deliberação n.º 884/2000. - A firma Bristol - [nome], Lda., é detentora da autorização de introdução no mercado (AIM) do medicamento Diclocil, suspensão oral, 25 mg/ml, consubstanciada na autorização com o número de registo 9178814, concedida em 25 de Março de 1974. Esta autorização foi renovada em 27 de Setembro de 1990.
 
 Este medicamento obteve AIM em data anterior a 27 de Janeiro de 1988. No entanto, e de acordo com o n.º 1.º da [Portaria n.º 259/91](https://diariodarepublica.pt/dr/detalhe/portaria/259-1991-621764), de 30 de Março, que estabelece que "As especialidades farmacêuticas cuja autorização ou renovação de autorização de introdução no mercado tenha sido obtida em data anterior à publicação da [Portaria n.º 57/88](https://diariodarepublica.pt/dr/detalhe/portaria/57-1988-282695), de 27 de Janeiro, têm de ser revistas nos termos deste diploma", as respectivas AIM por terem sido renovadas em data posterior à publicação da [Portaria n.º 57/88](https://diariodarepublica.pt/dr/detalhe/portaria/57-1988-282695), de 27 de Janeiro, não se encontram abrangidas pela revisão das especialidades farmacêuticas.
 
@@ -116,4 +118,4 @@ O facto de o requerimento não ter sido apresentado no prazo referido, tem como 
 
 Assim, com base no n.º 1, do artigo 13.º do [Decreto-Lei n.º 71/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-1991-478262), de 8 de Fevereiro, na redacção dada pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, que determina a caducidade da autorização, o conselho de administração do INFARMED delibera anular o respectivo registo no INFARMED, devendo os serviços competentes actuar em conformidade com a presente decisão, praticando os actos conducentes à sua plena concretização.
 
-15 de Junho de 2000. - O Conselho de Administração: Presidente, Miguel Andrade - Vice-Presidentes: Rogério Gaspar - Vasco Maria - Vogais: C. Laranjeira Henriques - Rosário Sobral.
+15 de Junho de 2000. - O Conselho de Administração: Presidente, [nome] - Vice-Presidentes: [nome] - [nome] - Vogais: [nome] - [nome].

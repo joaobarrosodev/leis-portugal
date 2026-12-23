@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1789/2001 - AP. - Por deliberação do conselho de administração deste Centro de 4 de Setembro de 2001:
 
-Manuel Várzeas Simões Cardoso, assistente administrativo principal da carreira de assistente administrativo, escalão 4, índice 245, de nomeação definitiva - promovido, mediante prévia aprovação em concurso, a assistente administrativo especialista, escalão 1, índice 260, do mesmo quadro, considerando-se exonerado do anterior lugar a partir da data de aceitação de nomeação da nova categoria.
+[nome], assistente administrativo principal da carreira de assistente administrativo, escalão 4, índice 245, de nomeação definitiva - promovido, mediante prévia aprovação em concurso, a assistente administrativo especialista, escalão 1, índice 260, do mesmo quadro, considerando-se exonerado do anterior lugar a partir da data de aceitação de nomeação da nova categoria.
 
-Maria das Dores Ferreira, assistente administrativa principal da carreira de assistente administrativo, escalão 1, índice 280, de nomeação definitiva - promovida, mediante prévia aprovação em concurso, a assistente administrativa especialista, escalão 4, índice 305, do mesmo quadro, considerando-se exonerada do anterior lugar a partir da data de aceitação de nomeação da nova categoria.
+[nome], assistente administrativa principal da carreira de assistente administrativo, escalão 1, índice 280, de nomeação definitiva - promovida, mediante prévia aprovação em concurso, a assistente administrativa especialista, escalão 4, índice 305, do mesmo quadro, considerando-se exonerada do anterior lugar a partir da data de aceitação de nomeação da nova categoria.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -300,7 +302,7 @@ Desde que justificada pela necessidade de garantir a eficácia da recolha de RSU
 
 3 - Os equipamentos referidos no ponto anterior destinam-se exclusivamente aos pequenos produtores de materiais recicláveis, não tendo a Câmara Municipal qualquer obrigação de proceder à sua colocação nas proximidades de qualquer estabelecimento comercial e ou industrial produtora destes resíduos.
 
-4 - Os grandes produtores de materiais recicláveis são responsáveis pela sua gestão, podendo proceder à entrega dos mesmos na estação de triagem do aterro sanitário do Barlavento Algarvio.
+4 - Os grandes produtores de materiais recicláveis são responsáveis pela sua gestão, podendo proceder à entrega dos mesmos na estação de triagem do aterro sanitário do [nome].
 
 5 - A Câmara Municipal de Silves poderá definir sistemas complementares de recolha selectiva a implementar em zonas específicas do Município, que serão fixadas por edital.
 

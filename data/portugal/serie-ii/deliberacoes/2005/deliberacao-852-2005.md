@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Deliberação n.º 852/2005. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 26 de Maio de 2005:
 
-Maria Leonilda Bettencourt Silva - nomeada na categoria de assessora do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., nos termos da alínea b) do n.º 3 do artigo 15.º da [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de Março, ficando posicionada no escalão 1, índice 610, com efeitos reportados a 30 de Abril de 2005, considerando-se exonerada do anterior lugar a partir da data da aceitação da nomeação.
+[nome] - nomeada na categoria de assessora do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., nos termos da alínea b) do n.º 3 do artigo 15.º da [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de Março, ficando posicionada no escalão 1, índice 610, com efeitos reportados a 30 de Abril de 2005, considerando-se exonerada do anterior lugar a partir da data da aceitação da nomeação.
 
-Maria da Graça Alvito - nomeada na categoria de técnica profissional especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., nos termos da alínea b) do n.º 3 do artigo 15.º da [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de Março, ficando posicionada no escalão 4, índice 316, com efeitos reportados a 30 de Abril de 2005, considerando-se exonerada do anterior lugar a partir da data da aceitação da nomeação.
+[nome] - nomeada na categoria de técnica profissional especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., nos termos da alínea b) do n.º 3 do artigo 15.º da [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de Março, ficando posicionada no escalão 4, índice 316, com efeitos reportados a 30 de Abril de 2005, considerando-se exonerada do anterior lugar a partir da data da aceitação da nomeação.
 
-Cristina Maria Leonardo Henriques Carvalho - nomeada na categoria de assistente administrativo especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., nos termos da alínea b) do n.º 3 do artigo 15.º da [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de Março, ficando posicionada no escalão 1, índice 269, com efeitos reportados a 30 de Abril de 2005, considerando-se exonerada do anterior lugar a partir da data da aceitação da nomeação.
+[nome] - nomeada na categoria de assistente administrativo especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., nos termos da alínea b) do n.º 3 do artigo 15.º da [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de Março, ficando posicionada no escalão 1, índice 269, com efeitos reportados a 30 de Abril de 2005, considerando-se exonerada do anterior lugar a partir da data da aceitação da nomeação.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

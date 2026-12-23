@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:69986567:por
 title: Regulamento n.º 538/2015
 short_title: null
-summary: Aprovação do Regulamento de Apoio à Reabilitação de Fachadas - Programa «Horta ConVida»
+summary: Aprovação do Regulamento de Apoio à Reabilitação de Fachadas - Programa «[nome]»
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,13 +106,13 @@ validation:
 
 # Regulamento n.º 538/2015
 
-José Leonardo Goulart da Silva, Presidente da Câmara Municipal da Horta, torna público, que a Assembleia Municipal da Horta, em sua sessão ordinária realizada em 29 de junho do corrente ano, no uso da competência que lhe é conferida pela alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovou o Regulamento de Apoio à Reabilitação de Fachadas - Programa «Horta ConVida», que a seguir se transcreve.
+José Leonardo Goulart da Silva, Presidente da Câmara Municipal da Horta, torna público, que a Assembleia Municipal da Horta, em sua sessão ordinária realizada em 29 de junho do corrente ano, no uso da competência que lhe é conferida pela alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovou o Regulamento de Apoio à Reabilitação de Fachadas - Programa «[nome]», que a seguir se transcreve.
 
 14 de julho de 2015. - O Presidente da Câmara, José Leonardo Goulart da Silva.
 
 Regulamento de Apoio à Reabilitação de Fachadas
 
-Programa «Horta ConVida»
+Programa «[nome]»
 
 Preâmbulo
 
@@ -122,21 +124,21 @@ Parte deste património construído apresenta patologias várias e avançado est
 
 Seguindo esta lógica, tem a Câmara Municipal da Horta o intuito de incentivar os particulares, cooperando com eles, numa atitude que, considera, verdadeiramente exemplar.
 
-O Programa Horta ConVida pretende melhorar a ambiência e a qualidade de circulação dos munícipes e pessoas em geral através de mais oportunidades de deslocação, aumentando a circulação pedonal e a vivência do espaço público, proporcionando uma melhoria na qualidade de vida e a potencialização do crescimento económico.
+O Programa [nome] pretende melhorar a ambiência e a qualidade de circulação dos munícipes e pessoas em geral através de mais oportunidades de deslocação, aumentando a circulação pedonal e a vivência do espaço público, proporcionando uma melhoria na qualidade de vida e a potencialização do crescimento económico.
 
 No âmbito do presente regulamento o Programa traduz-se também numa aposta clara na reabilitação do conjunto urbano e memória coletiva do concelho da Horta. O potencial turístico desta cidade-mar é por todos nós conhecido. Pretende-se conceder um complemento à iniciativa privada.
 
-Cuidar da estética dos edifícios de relevância arquitetónica, urbana, cultural e simbólica é, inevitavelmente uma responsabilidade de todos, e que a todos beneficiará. Em suma, o Horta ConVida representa, assim, o empenho direto e o esforço desta Câmara na conservação do património do seu concelho, e uma campanha de sensibilização e motivação para a prossecução deste objetivo comum à comunidade.
+Cuidar da estética dos edifícios de relevância arquitetónica, urbana, cultural e simbólica é, inevitavelmente uma responsabilidade de todos, e que a todos beneficiará. Em suma, o [nome] representa, assim, o empenho direto e o esforço desta Câmara na conservação do património do seu concelho, e uma campanha de sensibilização e motivação para a prossecução deste objetivo comum à comunidade.
 
 Assim, para os efeitos do disposto no n.º 8 do artigo 112.º da Constituição da República Portuguesa e com fundamento no artigo 241.º do mesmo diploma, no artigo 75.º, n.º 1, do [Decreto-Lei n.º 307/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/307-2009-483155), de 23 de outubro, alterado pelo [Decreto-Lei n.º 136/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), de 9 de setembro, no artigo 23.º, n.º 2, alínea i), artigo 25.º, n.º 1, alínea g) e artigo 33.º, n.º 1, alínea k), da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, sob proposta da Câmara Municipal, a Assembleia Municipal da Horta, aprovou o seguinte Regulamento.
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento define o regime a que obedece o apoio à reabilitação de fachadas no âmbito do Programa «Horta ConVida», enquanto medida de incentivo na conservação dos edifícios situados na área de intervenção do mesmo.
+O presente regulamento define o regime a que obedece o apoio à reabilitação de fachadas no âmbito do Programa «[nome]», enquanto medida de incentivo na conservação dos edifícios situados na área de intervenção do mesmo.
 
 ###### Artigo 2.º — Âmbito
 
-A câmara municipal concede apoio destinado à pintura de fachadas dos edifícios dentro da área de intervenção do Programa «Horta ConVida» e confinantes com as ruas ou troços de rua que definem o seu limite, cuja representação cartográfica constitui o Anexo I do presente regulamento, e isenção das respetivas taxas de ocupação do domínio público.
+A câmara municipal concede apoio destinado à pintura de fachadas dos edifícios dentro da área de intervenção do Programa «[nome]» e confinantes com as ruas ou troços de rua que definem o seu limite, cuja representação cartográfica constitui o Anexo I do presente regulamento, e isenção das respetivas taxas de ocupação do domínio público.
 
 ###### Artigo 3.º — Destinatários
 

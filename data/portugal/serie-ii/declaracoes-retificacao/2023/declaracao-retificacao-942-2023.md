@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração de Retificação n.º 942/2023
 
-No [Aviso n.º 17746/2023](https://diariodarepublica.pt/dr/detalhe/aviso/17746-2023-221610962), de 14 de setembro, publicado no Diário da República, 2.ª série, n.º 179, de 14 de setembro de 2023, com o título extinção do vínculo de emprego público, por iniciativa dos trabalhadores, onde se lê «torna-se público que foi extinto, em 27 de agosto de 2023, o vínculo de emprego público, por denúncia do contrato de trabalho em funções públicas por tempo indeterminado, de acordo com a alínea d) do n.º 1 do artigo 289.º e o n.º 1 do artigo 304.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, da carreira de técnico superior de José Samuel Ramos Pereira e Filipa Maria do Nascimento Inocêncio Vidal» deve ler-se «torna-se público que foi extinto, em 31 de agosto de 2023, o vínculo de emprego público, por denúncia do contrato de trabalho em funções públicas por tempo indeterminado, de acordo com a alínea d) do n.º 1 do artigo 289.º e o n.º 1 do artigo 304.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, da carreira de técnico superior de José Samuel Ramos Pereira e Filipa Maria do Nascimento Inocêncio Vidal».
+No [Aviso n.º 17746/2023](https://diariodarepublica.pt/dr/detalhe/aviso/17746-2023-221610962), de 14 de setembro, publicado no Diário da República, 2.ª série, n.º 179, de 14 de setembro de 2023, com o título extinção do vínculo de emprego público, por iniciativa dos trabalhadores, onde se lê «torna-se público que foi extinto, em 27 de agosto de 2023, o vínculo de emprego público, por denúncia do contrato de trabalho em funções públicas por tempo indeterminado, de acordo com a alínea d) do n.º 1 do artigo 289.º e o n.º 1 do artigo 304.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, da carreira de técnico superior de [nome]» deve ler-se «torna-se público que foi extinto, em 31 de agosto de 2023, o vínculo de emprego público, por denúncia do contrato de trabalho em funções públicas por tempo indeterminado, de acordo com a alínea d) do n.º 1 do artigo 289.º e o n.º 1 do artigo 304.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, da carreira de técnico superior de [nome]».
 
 5 de dezembro de 2023. - O Diretor, Jorge Manuel de Jesus Ventura.
 

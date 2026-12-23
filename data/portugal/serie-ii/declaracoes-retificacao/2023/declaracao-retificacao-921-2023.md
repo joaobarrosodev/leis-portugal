@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,13 +89,13 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 «Por despacho do presidente do Instituto Superior Técnico de 3 de maio de 2023:
 
-Doutora Marta Ramilo Abrantes - autorizado o contrato de trabalho em funções públicas por tempo indeterminado, em regime de exclusividade, na categoria de na categoria de professora auxiliar, na área disciplinar de Ciências da Engenharia Química do Departamento de Engenharia Química, do mapa de pessoal do Instituto Superior Técnico, na sequência de procedimento concursal, com direito à remuneração correspondente ao 1.º escalão e ao nível remuneratório entre o 53 e o 54 da tabela remuneratória única.»
+Doutora [nome] - autorizado o contrato de trabalho em funções públicas por tempo indeterminado, em regime de exclusividade, na categoria de na categoria de professora auxiliar, na área disciplinar de Ciências da Engenharia Química do Departamento de Engenharia Química, do mapa de pessoal do Instituto Superior Técnico, na sequência de procedimento concursal, com direito à remuneração correspondente ao 1.º escalão e ao nível remuneratório entre o 53 e o 54 da tabela remuneratória única.»
 
 deve ler-se:
 
 «Por despacho do presidente do Instituto Superior Técnico de 1 de setembro de 2023:
 
-Doutora Marta Ramilo Abrantes - autorizado o contrato de trabalho em funções públicas por tempo indeterminado, em regime de exclusividade, na categoria de professora auxiliar, na área disciplinar de Ciências da Engenharia Química do Departamento de Engenharia Química, do mapa de pessoal do Instituto Superior Técnico, na sequência de procedimento concursal, com direito à remuneração correspondente ao 1.º escalão e ao nível remuneratório entre o 53 e o 54 da tabela remuneratória única.»
+Doutora [nome] - autorizado o contrato de trabalho em funções públicas por tempo indeterminado, em regime de exclusividade, na categoria de professora auxiliar, na área disciplinar de Ciências da Engenharia Química do Departamento de Engenharia Química, do mapa de pessoal do Instituto Superior Técnico, na sequência de procedimento concursal, com direito à remuneração correspondente ao 1.º escalão e ao nível remuneratório entre o 53 e o 54 da tabela remuneratória única.»
 
 21 de novembro de 2023. - A Vice-Presidente para a Gestão Administrativa, Prof.ª Helena Geirinhas Ramos.
 

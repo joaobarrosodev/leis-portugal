@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Portaria n.º 845/2008
 
-Manda o Chefe do Estado-Maior da Armada graduar no posto de aspirante a oficial o cadete do curso ALM Roboredo e Silva, que concluiu com aproveitamento o 4.º ano da Escola Naval, a contar de 8 de Setembro de 2008, nos termos do artigo 198.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto.
+Manda o Chefe do Estado-Maior da Armada graduar no posto de aspirante a oficial o cadete do curso [nome], que concluiu com aproveitamento o 4.º ano da Escola Naval, a contar de 8 de Setembro de 2008, nos termos do artigo 198.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto.
 
 Fuzileiros
 
-20104 - Carlos Fernando Ribeiro Ferreira.
+[número] - [nome].
 
 O vencimento do novo posto é devido a partir de 8 de Setembro de 2008, nos termos do n.º 2 do artigo 69.º do Estatuto dos Militares das Forças Armadas.
 

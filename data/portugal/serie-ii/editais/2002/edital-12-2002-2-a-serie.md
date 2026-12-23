@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ validation:
 
 # Edital n.º 12/2002 (2.ª série)
 
-Edital n.º 12/2002 (2.ª série). - Por despacho de 11 de Abril de 2001 do reitor da Universidade da Madeira, é constituído, nos termos do artigo 26.º do [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809), de 13 de Outubro, pela forma seguinte o júri das provas de mestrado em Matemática para o Ensino, cujo tema é "Geometria no mathematica", requeridas pela Dr.ª Ana Isabel Xavier Correia:
+Edital n.º 12/2002 (2.ª série). - Por despacho de 11 de Abril de 2001 do reitor da Universidade da Madeira, é constituído, nos termos do artigo 26.º do [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809), de 13 de Outubro, pela forma seguinte o júri das provas de mestrado em Matemática para o Ensino, cujo tema é "Geometria no mathematica", requeridas pela Dr.ª [nome]:
 
-Presidente - Prof.ª Doutora Margarida Maria Coelho Ribeiro de Faria, professora associada do Departamento de Matemática da Universidade da Madeira (coordenadora do mestrado em Matemática para o Ensino).
+Presidente - Prof.ª [nome], professora associada do Departamento de Matemática da Universidade da Madeira (coordenadora do mestrado em Matemática para o Ensino).
 
 Vogais:
 
-Prof. Doutor José Manuel Cunha Leal Molarinho do Carmo (orientador), professor catedrático da Universidade da Madeira.
+Prof. [nome] (orientador), professor catedrático da Universidade da Madeira.
 
-Prof.ª Doutora Maria Paula Antunes Abrantes Gouveia, professora auxiliar do Instituto Superior Técnico.
+Prof.ª [nome], professora auxiliar do Instituto Superior Técnico.
 
-Prof. Doutor José Manuel Nunes Castanheira da Costa, professor associado da Universidade da Madeira.
+Prof. [nome], professor associado da Universidade da Madeira.
 
-7 de Dezembro de 2001. - A Responsável pelo Sector Académico, Maria Lurdes Cunha e Silva.
+7 de Dezembro de 2001. - A Responsável pelo Sector Académico, [nome].

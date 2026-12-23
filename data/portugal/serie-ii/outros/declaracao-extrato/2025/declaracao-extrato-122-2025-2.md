@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,12 +95,12 @@ Torna-se público que o Ministro da Economia e da Coesão Territorial, por despa
 | --- | --- | --- | --- | --- | --- |
 | Rústica | Urbana |  |  |  |  |
 | 1 | Biah Investimentos Imobiliários, S. A. | 6.061,00 | 2084 | – | 1374 |
-| 2 | Maria Luísa Paixão de Queirós Gomes casada com Valdemar Jorge Queirós Gomes | 2.724,00 | 1116 | – | 474 |
+| 2 | [nome] casada com [nome] | 2.724,00 | 1116 | – | 474 |
 | 3-A | Suave Mar - Imobiliária, L.da | 4.667,65 | – | 2335 | 1643 |
 | 3-B | Suave Mar - Imobiliária, L.da | 10.087,65 | – | 2335 | 1643 |
-| 7 | Manuel Neves Alves casado com Maria Arminda Pereira Maciel | 4.860,00 | 1126 | – | Não descrita |
-| 11 | Maria Arminda Pereira Maciel casada com Manuel Neves Alves | 3.478,00 | 1134 | – | 134 |
-| 13 | Herdeiros de António Inácio da Costa e de Celestina Martins Gonçalves Zão:António Manuel Zão da Costa;Rosa Maria Zão da Costa Rocha Martins casada com António Carlos da Rocha Martins | 8.861,00 | 1138 | – | Não descrita |
+| 7 | [nome] casado com [nome] | 4.860,00 | 1126 | – | Não descrita |
+| 11 | [nome] casada com [nome] | 3.478,00 | 1134 | – | 134 |
+| 13 | Herdeiros de [nome]:[nome];[nome] casada com [nome] | 8.861,00 | 1138 | – | Não descrita |
 
 A expropriação destina-se à construção do Parque Cidade de Esposende.
 

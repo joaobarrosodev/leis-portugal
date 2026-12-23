@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +103,11 @@ Sem prejuízo do exercício colegial das competências legalmente conferidas ao 
 
 Neste circunstancialismo, dada a transformação do modelo de governação do Centro Hospitalar Universitário do Algarve (CHUA), E. P. E., em Unidades Autónomas de Gestão e agora em CRI, é deliberado pelo Conselho de Administração (CA), em 13 de abril de 2023, o presente aditamento à [Deliberação n.º 1250/2020](https://diariodarepublica.pt/dr/detalhe/deliberacao/1250-2020-151035990), de 14 de dezembro, as delegações de competências infra descritas:
 
-1 - No Vogal Executivo, Dr. Paulo Neves, e sem prejuízo das competências próprias conferidas por lei e pela citada deliberação:
+1 - No Vogal Executivo, Dr. [nome], e sem prejuízo das competências próprias conferidas por lei e pela citada deliberação:
 
 a) A responsabilidade e competências de gestão pela Administração do Centro de Medicina Física de Reabilitação do Sul (CMFR SUL);
 
-2 - Na Vogal Executiva, Dra. Patrícia Rego, e sem prejuízo das competências próprias conferidas por lei e pala citada deliberação:
+2 - Na Vogal Executiva, Dra. [nome], e sem prejuízo das competências próprias conferidas por lei e pala citada deliberação:
 
 a) A responsabilidade e competências de gestão pela Administração do Hospital Terras do Infante (HTI);
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,17 +108,17 @@ Onde se lê, no n.º 22:
 
 Referência 1)
 
-Presidente - Licenciada Carmelita Helena Fernandes Gonçalves Andrade Papoula, directora de serviços do Gabinete Jurídico e de Contencioso
+Presidente - Licenciada [nome], directora de serviços do Gabinete Jurídico e de Contencioso
 
-1.º Vogal efectivo - Licenciado José Castela Viegas, director de serviços do Gabinete de Planeamento, Inovação e Avaliação, que substituirá o presidente do júri nas suas faltas e impedimentos
+1.º Vogal efectivo - Licenciado [nome], director de serviços do Gabinete de Planeamento, Inovação e Avaliação, que substituirá o presidente do júri nas suas faltas e impedimentos
 
-2.º Vogal efectivo - Licenciado José Guilherme Ribeiro Graça, coordenador do departamento de Autorização de Serviços de Transporte Público
+2.º Vogal efectivo - Licenciado [nome], coordenador do departamento de Autorização de Serviços de Transporte Público
 
 1.º Vogal suplente - ...
 
 Referência 2)
 
-1.º Vogal suplente - Licenciada Maria Luísa Glória Pinto, técnica superior
+1.º Vogal suplente - Licenciada [nome], técnica superior
 
 2.º Vogal suplente - ...»
 
@@ -126,17 +128,17 @@ deve ler-se:
 
 Referência 1):
 
-Presidente - Licenciada Carmelita Helena Fernandes Gonçalves Andrade Papoula, directora de serviços do Gabinete Jurídico e de Contencioso.
+Presidente - Licenciada [nome], directora de serviços do Gabinete Jurídico e de Contencioso.
 
-1.º vogal efectivo - Licenciado José Castela Viegas, chefe do Departamento de Programas e Avaliação, que substituirá a presidente do júri nas suas faltas e impedimentos.
+1.º vogal efectivo - Licenciado [nome], chefe do Departamento de Programas e Avaliação, que substituirá a presidente do júri nas suas faltas e impedimentos.
 
-2.º vogal efectivo - Licenciado José Guilherme Ribeiro Graça, chefe do Departamento de Autorização de Serviços de Transporte Público.
+2.º vogal efectivo - Licenciado [nome], chefe do Departamento de Autorização de Serviços de Transporte Público.
 
 1.º vogal suplente - ...»
 
 Referência 2):
 
-1.º vogal suplente - Licenciada Luísa Maria Glória Pinto, técnica superior.
+1.º vogal suplente - Licenciada [nome], técnica superior.
 
 2.º vogal suplente - ...»
 

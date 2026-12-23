@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 532/2003. - Por deliberação de 19 de Março de 2003 do conselho de administração deste Hospital:
 
-Amélia Maria Silva Ferreira Neves, Ana Cláudia Meireles Vaz, Ana Teresa Vitorino Grandão Teixeira, Fernanda Adelaide Lisboa Pacheco, Isabel Alexandra São Vicente Vaz Sá, Leonor Gonçalves Neves, Manuela Luísa Sá Paiva Silva, Maria Carolina Jesus Soares Rodrigues, Maria Céu Soares Valega Pinto, Maria Clara Silva Cunha Soares, Maria Judite Rodrigues Vidal, Maria Luísa Gaspar Monteiro, Maria Manuela Martins Canavarro e Paula Cristina Monteiro Silva, enfermeiras graduadas do Hospital Pedro Hispano, S. A. - autorizadas a acumular funções.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], enfermeiras graduadas do Hospital Pedro Hispano, S. A. - autorizadas a acumular funções.
 
-Ana Alexandra Ferreira Santos Estêvão, Maria Assunção Rodrigues Monteiro, Maria João Pereira Marques Silva Santos e Maria José Alves Santos, enfermeiras do Hospital Pedro Hispano, S. A. - autorizadas a acumular funções.
+[nome], [nome], [nome], enfermeiras do Hospital Pedro Hispano, S. A. - autorizadas a acumular funções.
 
 (Isentas de fiscalização prévia do Tribunal de Contas.)
 

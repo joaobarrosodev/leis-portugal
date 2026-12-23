@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2471456:por
 title: Deliberação n.º 1884/2010
 short_title: null
-summary: Nomeia Odete Luísa Vicente de Sousa técnica de diagnóstico e terapêutica especialista de 1.ª classe, área de dietética
+summary: Nomeia [nome] técnica de diagnóstico e terapêutica especialista de 1.ª classe, área de dietética
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por deliberação do Conselho de Administração, de 04 de Outubro de 2010:
 
-Odete Luisa Vicente de Sousa - nomeada, precedendo concurso, técnica de diagnóstico e terapêutica especialista de 1:º classe, área de diétetica, do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas)
+[nome] - nomeada, precedendo concurso, técnica de diagnóstico e terapêutica especialista de 1:º classe, área de diétetica, do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas)
 
-11 de Outubro de 2010. - Margarida Madalena Martins França, Vogal Executiva.
+11 de Outubro de 2010. - [nome], Vogal Executiva.
 
 203787807

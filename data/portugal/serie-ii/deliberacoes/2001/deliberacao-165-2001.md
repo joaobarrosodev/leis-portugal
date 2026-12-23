@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 165/2001. - Por deliberação de 22 de Janeiro de 2001 do conselho directivo:
 
-Maria do Céu Agostinho Miguel Tavares, Regina Monteiro de Sousa Van Cauteren Peres, Fernanda Luísa Lima Sequeira Nunes Matias e Carla Sofia de Abreu Severino Cadete, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeadas assistentes administrativas principais do mesmo quadro, ficando posicionadas no escalão 1, índice 215.
+[nome], [nome], [nome], do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeadas assistentes administrativas principais do mesmo quadro, ficando posicionadas no escalão 1, índice 215.
 
-Maria do Carmo Ramos Caldeira Roque, do quadro do Instituto de Gestão Financeira da Segurança Social - nomeada assistente administrativa principal, ficando posicionada no escalão 4, índice 245.
+[nome], do quadro do Instituto de Gestão Financeira da Segurança Social - nomeada assistente administrativa principal, ficando posicionada no escalão 4, índice 245.
 
-Sandra Maria da Costa Batista, do quadro de pessoal do Centro Nacional de Protecção Contra os Riscos Profissionais - nomeada assistente administrativa principal para o quadro deste Instituto, ficando posicionada no escalão 1, índice 215.
+[nome], do quadro de pessoal do Centro Nacional de Protecção Contra os Riscos Profissionais - nomeada assistente administrativa principal para o quadro deste Instituto, ficando posicionada no escalão 1, índice 215.
 
 (Exoneradas dos lugares anteriores a partir da aceitação do novo lugar.) (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-23 de Janeiro de 2001. - O Assessor do Conselho Directivo, Rui Corrêa de Mello.
+23 de Janeiro de 2001. - O Assessor do Conselho Directivo, [nome].

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1594754:por
 title: Deliberação n.º 1953/2007
 short_title: null
-summary: Promoção de Adelina Ferreira da Rocha Antunes à categoria de assistente administrativa especialista, no âmbito do
-  mérito e excelência
+summary: Promoção de [nome] à categoria de assistente administrativa especialista, no âmbito do mérito e excelência
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +88,6 @@ validation:
 
 # Deliberação n.º 1953/2007
 
-Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 11 de Setembro de 2007, proferida por competência própria, foi Adelina Ferreira da Rocha Antunes, assistente administrativa principal, escalão 1, índice 222, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, promovida à categoria de assistente administrativa especialista, escalão 1, índice 269, do NSR, do mesmo quadro de pessoal, por aplicação do previsto no n.º 2 da alínea b) do n.º 3 do artigo 15.º da [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de Março, publicada no Diário da República, 1.ª série-A, n.º 69, de 22 de Março de 2004, com produção de efeitos à data de publicação da presente nomeação.
+Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 11 de Setembro de 2007, proferida por competência própria, foi [nome], assistente administrativa principal, escalão 1, índice 222, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, promovida à categoria de assistente administrativa especialista, escalão 1, índice 269, do NSR, do mesmo quadro de pessoal, por aplicação do previsto no n.º 2 da alínea b) do n.º 3 do artigo 15.º da [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de Março, publicada no Diário da República, 1.ª série-A, n.º 69, de 22 de Março de 2004, com produção de efeitos à data de publicação da presente nomeação.
 
 18 de Setembro de 2007. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

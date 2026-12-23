@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1364353:por
 title: Portaria n.º 747/2009
 short_title: null
-summary: Promoção ao posto de TCOR dos MAJ TABST 045212-C, José Carlos Laranjeiro Pereira, do MAJ TABST 045183-F, Manuel João
-  de Oliveira Baptista, e do MAJ TABST 045155-L, Luís António Cardoso Fernandes
+summary: Promoção ao posto de TCOR dos MAJ TABST [número], [nome], do MAJ TABST [número], [nome], e do MAJ TABST [número],
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,18 +103,18 @@ Quadro de Oficiais TABST
 
 Tenente-coronel:
 
-MAJ TABSTADCN 045212-C José Carlos Laranjeiro Pereira, IASFA
+[nome] [número] [nome], IASFA
 
-MAJ TABSTADCN 045183-F Manuel João De Oliveira Baptista, IASFA
+[nome] [número] [nome], IASFA
 
-MAJ TABST Q 045155-L Luis António Cardoso Fernandes, DA
+MAJ TABST Q [número] [nome], DA
 
-Os primeiros dois oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o terceiro oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TABST 045237-J António Jorge Lopes de Oliveira, verificada em 04MAI09.
+Os primeiros dois oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o terceiro oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TABST [número] [nome], verificada em 04MAI09.
 
 Contam a antiguidade e os efeitos administrativos desde 04MAI09.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-4 de Maio de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+4 de Maio de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 202138719

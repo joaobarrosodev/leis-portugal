@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,9 +162,9 @@ t) Apoiar o Conselho Diretivo nas tarefas associadas à representação instituc
 
 2 - É revogado o ponto 2 da Deliberação n.º 05/2020, do Conselho Diretivo, de 20/01, publicada pela [Deliberação n.º 232/2020](https://diariodarepublica.pt/dr/detalhe/deliberacao/232-2020-129295737), 18/02, no DR 2.ª série, n.º 34/2020, de 18/02.
 
-3 - Fazer cessar a comissão de serviço do licenciado Rui Almeida, com efeitos à produção de efeitos da presente deliberação, ao abrigo da competência prevista na alínea g) do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, em conjugação com a alínea c) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro.
+3 - Fazer cessar a comissão de serviço do licenciado [nome], com efeitos à produção de efeitos da presente deliberação, ao abrigo da competência prevista na alínea g) do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, em conjugação com a alínea c) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro.
 
-4 - Manter a comissão de serviço do mestre Tiago Alexandre Nogueira do Nascimento, como Coordenador do Núcleo de Infraestruturas Técnicas, Sistemas de Informação e Gestão Documental da Direção de Qualidade e Comunicação, integrada no departamento de Gestão e Administração.
+4 - Manter a comissão de serviço do mestre [nome], como Coordenador do Núcleo de Infraestruturas Técnicas, Sistemas de Informação e Gestão Documental da Direção de Qualidade e Comunicação, integrada no departamento de Gestão e Administração.
 
 5 - A presente deliberação produz efeitos a partir de 01 de outubro de 2023.
 

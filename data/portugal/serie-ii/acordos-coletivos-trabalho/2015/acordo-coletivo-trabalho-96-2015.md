@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,13 +113,13 @@ Neste sentido, é estabelecido o presente Acordo Coletivo de Entidade Empregador
 
 A entidade empregadora pública:
 
-Maria da Graça Resende Pinto Ferreira, Presidente da Junta de Freguesia de Santa Clara.
+[nome], Presidente da Junta de Freguesia de Santa Clara.
 
 A associação sindical:
 
-Mário Henriques dos Santos, na qualidade de membro do Secretariado Nacional do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP;
+[nome], na qualidade de membro do Secretariado Nacional do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP;
 
-Pedro Manuel Dias Salvado, na qualidade de Dirigente do Secretariado Nacional do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP;
+[nome], na qualidade de Dirigente do Secretariado Nacional do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP;
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -593,13 +595,13 @@ Pela Entidade Empregadora Pública:
 
 José Leite Martins, na qualidade de Secretário de Estado da Administração Pública
 
-Maria da Graça Pinto Ferreira, na qualidade de Presidente da Junta de Freguesia de Santa Clara
+[nome], na qualidade de Presidente da Junta de Freguesia de Santa Clara
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-José Joaquim Abraão, na qualidade de Mandatário e Secretário-Geral do SINTAP
+[nome], na qualidade de Mandatário e Secretário-Geral do SINTAP
 
-Pedro Manuel Dias Salvado, na qualidade de Mandatário e de membro do Secretariado Nacional do Sindicato
+[nome], na qualidade de Mandatário e de membro do Secretariado Nacional do Sindicato
 
 Depositado em 20 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 97/2015, a fls. 47 do livro n.º 1.
 

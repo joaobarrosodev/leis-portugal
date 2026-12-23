@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,6 +93,6 @@ validation:
 
 Portaria n.º 280/2000 (2.ª série). - Nos termos do disposto no artigo 158.º, n.º 2, do Código Civil, no artigo 17.º do [Decreto-Lei n.º 215/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1987-421775), de 29 de Maio, e ao abrigo do despacho de delegação de competências n.º 24 662/99 (2.ª série), publicado no Diário da República, 2.ª série, n.º 290, de 15 de Dezembro de 1999:
 
-Manda o Governo, pelo Secretário de Estado da Administração Interna, reconhecer a Fundação D. António Ribeiro.
+Manda o Governo, pelo Secretário de Estado da Administração Interna, reconhecer a Fundação [nome].
 
 25 de Janeiro de 2000. - O Secretário de Estado da Administração Interna, Luís Manuel dos Santos Silva Patrão.

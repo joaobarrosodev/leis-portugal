@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,9 +101,9 @@ Ao abrigo do disposto nos artigos 44.º a 50.º do Código do Procedimento Admin
 
 1.1 - O Presidente do Conselho de Administração, Pedro Miguel Meleiro Sobrado, assume a responsabilidade pelo Pelouro de Atividade e pelo Pelouro de Comunicação, Relações Externas e Mediação Cultural, gerindo e coordenando os assuntos relacionados com a atividade pública, programação cultural e comunicação.
 
-1.2 - A Vogal Cláudia Teixeira Leite assume a responsabilidade pelo Pelouro de Planeamento, Contratação e Controlo de Gestão, gerindo e coordenando os assuntos relacionados com a área orçamental e financeira e com a contratação pública. É ainda da sua responsabilidade o Pelouro de Recursos Humanos.
+1.2 - A Vogal [nome] assume a responsabilidade pelo Pelouro de Planeamento, Contratação e Controlo de Gestão, gerindo e coordenando os assuntos relacionados com a área orçamental e financeira e com a contratação pública. É ainda da sua responsabilidade o Pelouro de Recursos Humanos.
 
-1.3 - O Vogal Nuno Alexandre de Araújo Mendes Mouro assume a responsabilidade pelo Pelouro de Tecnologias e pelo Pelouro de Património e Infraestruturas, gerindo e coordenando os assuntos relacionados com a gestão das tecnologias e dos sistemas de informação, bem como com a preservação e beneficiação patrimonial dos edifícios sob gestão do TNSJ.
+1.3 - O Vogal [nome] assume a responsabilidade pelo Pelouro de Tecnologias e pelo Pelouro de Património e Infraestruturas, gerindo e coordenando os assuntos relacionados com a gestão das tecnologias e dos sistemas de informação, bem como com a preservação e beneficiação patrimonial dos edifícios sob gestão do TNSJ.
 
 3 - Vinculação do TNSJ, E. P. E.
 
@@ -125,27 +127,27 @@ Ao abrigo do disposto nos artigos 44.º a 50.º do Código do Procedimento Admin
 
 5 - Delegação de competências
 
-5.1 - Delegar, com faculdade de subdelegar, na Vogal Cláudia Teixeira Leite, responsável pela Contratação Pública, as competências para tomar as decisões de contratar, escolher o procedimento a adotar para a formação do contrato em cada caso concreto, aprovar as peças do procedimento e tomar a decisão de adjudicação, assinando tudo o que necessário for aos indicados fins nos termos previstos no artigo 109.º do Código dos Contratos Públicos.
+5.1 - Delegar, com faculdade de subdelegar, na Vogal [nome], responsável pela Contratação Pública, as competências para tomar as decisões de contratar, escolher o procedimento a adotar para a formação do contrato em cada caso concreto, aprovar as peças do procedimento e tomar a decisão de adjudicação, assinando tudo o que necessário for aos indicados fins nos termos previstos no artigo 109.º do Código dos Contratos Públicos.
 
-5.2 - Delegar, com faculdade de subdelegar, na Vogal Cláudia Teixeira Leite, que exerce as competências financeiras previstas no n.º 4 do artigo 31.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215) de 3 de outubro, na sua redação atual, as competências para a autorização de realização de todas as despesas inerentes aos contratos a celebrar e de qualquer despesa inerente às aquisições de bens ou serviços de montante inferior a cinco mil euros.
+5.2 - Delegar, com faculdade de subdelegar, na Vogal [nome], que exerce as competências financeiras previstas no n.º 4 do artigo 31.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215) de 3 de outubro, na sua redação atual, as competências para a autorização de realização de todas as despesas inerentes aos contratos a celebrar e de qualquer despesa inerente às aquisições de bens ou serviços de montante inferior a cinco mil euros.
 
-5.3 - Na ausência da Vogal Cláudia Teixeira Leite e em sua substituição, estas competências serão exercidas pelo Presidente do Conselho de Administração, Pedro Miguel Meleiro Sobrado.
+5.3 - Na ausência da Vogal [nome] e em sua substituição, estas competências serão exercidas pelo Presidente do Conselho de Administração, Pedro Miguel Meleiro Sobrado.
 
-5.4 - Delegar na Técnica de Contratação Publica, Susana Cristina da Rocha Cruz, a competência para, nos termos e para os efeitos do n.º 3 do artigo 55.º do Código do Procedimento Administrativo, realizar todas as formalidades procedimentais em matéria de contratação pública conducentes à realização de despesas, assim como as restantes diligências administrativas e processuais instrutórias específicas, em respeito pelo estipulado no artigo cento e nove do Código dos Contratos Públicos, na sua versão atual.
+5.4 - Delegar na Técnica de Contratação Publica, [nome], a competência para, nos termos e para os efeitos do n.º 3 do artigo 55.º do Código do Procedimento Administrativo, realizar todas as formalidades procedimentais em matéria de contratação pública conducentes à realização de despesas, assim como as restantes diligências administrativas e processuais instrutórias específicas, em respeito pelo estipulado no artigo cento e nove do Código dos Contratos Públicos, na sua versão atual.
 
 5.5 - Considerando ainda que, para efeitos de contratação e realização de despesas urgentes, se justifica a existência de responsáveis pelos fundos de maneio, existentes nos três edifícios administrados pelo TNSJ:
 
-A) No que respeita ao Fundo de Maneio Geral, existente no Mosteiro de São Bento da Vitória, no valor de dois mil euros, delegar na Técnica de Contabilidade Cecília Micaela Coelho de Freitas da Silva Ferreira Gonçalves as competências para tomar a decisão de contratar, autorizar a despesa e realizar o pagamento de despesas, através do referido fundo de maneio, até ao valor máximo de duzentos e cinquenta euros cada, nos termos previstos no artigo cento e nove do Código dos Contratos Públicos;
+A) No que respeita ao Fundo de Maneio Geral, existente no Mosteiro de São Bento da Vitória, no valor de dois mil euros, delegar na Técnica de Contabilidade [nome] as competências para tomar a decisão de contratar, autorizar a despesa e realizar o pagamento de despesas, através do referido fundo de maneio, até ao valor máximo de duzentos e cinquenta euros cada, nos termos previstos no artigo cento e nove do Código dos Contratos Públicos;
 
-B) No que respeita ao Fundo de Maneio existente no edifício do Teatro São João, no valor de mil euros, delegar na Técnica Administrativa Diná Filipa Batista Gonçalves as competências para tomar a decisão de contratar, autorizar a despesa e realizar o pagamento de despesas, através do referido fundo de maneio, até ao valor máximo de duzentos e cinquenta euros cada, nos termos previstos no artigo n.º cento e nove do Código dos Contratos Públicos;
+B) No que respeita ao Fundo de Maneio existente no edifício do Teatro São João, no valor de mil euros, delegar na Técnica Administrativa [nome] as competências para tomar a decisão de contratar, autorizar a despesa e realizar o pagamento de despesas, através do referido fundo de maneio, até ao valor máximo de duzentos e cinquenta euros cada, nos termos previstos no artigo n.º cento e nove do Código dos Contratos Públicos;
 
-C) No que respeita ao Fundo de Maneio existente no Teatro Carlos Alberto, no valor de trezentos euros, delegar na Técnica de Produção Teresa Conceição Pinto Batista as competências para tomar a decisão de contratar, autorizar a despesa e realizar o pagamento de despesas, através do referido fundo de maneio, até ao valor máximo de duzentos e cinquenta euros cada, nos termos previstos no artigo cento e nove do Código dos Contratos Públicos.
+C) No que respeita ao Fundo de Maneio existente no Teatro [nome], no valor de trezentos euros, delegar na Técnica de Produção [nome] as competências para tomar a decisão de contratar, autorizar a despesa e realizar o pagamento de despesas, através do referido fundo de maneio, até ao valor máximo de duzentos e cinquenta euros cada, nos termos previstos no artigo cento e nove do Código dos Contratos Públicos.
 
 6 - Regras de movimentação das contas bancárias
 
-6.1 - Que se alterem os dados relativos à conta bancária do TNSJ, E. P. E., ajustando-os à nova constituição do Conselho de Administração, fazendo dela parte o Presidente Pedro Miguel Meleiro Sobrado, a Vogal Cláudia Teixeira Leite, o Vogal Nuno Alexandre de Araújo Mendes Mouro, e mantendo na conta Domingos Joaquim Ferreira da Costa, Diretor do Departamento de Contabilidade e Controlo de Gestão, e Cecília Micaela Coelho de Freitas da Silva Ferreira, Técnica de Contabilidade do TNSJ.
+6.1 - Que se alterem os dados relativos à conta bancária do TNSJ, E. P. E., ajustando-os à nova constituição do Conselho de Administração, fazendo dela parte o Presidente Pedro Miguel Meleiro Sobrado, a Vogal [nome], o Vogal [nome], e mantendo na conta [nome], Diretor do Departamento de Contabilidade e Controlo de Gestão, e [nome], Técnica de Contabilidade do TNSJ.
 
-6.2 - Que a movimentação da conta se faça com duas assinaturas, sendo uma delas obrigatoriamente do Presidente Pedro Sobrado ou da Vogal Cláudia Leite e que, para requisição e levantamento de livros de cheques e pedidos de saldos, seja suficiente uma só assinatura.
+6.2 - Que a movimentação da conta se faça com duas assinaturas, sendo uma delas obrigatoriamente do Presidente [nome] ou da Vogal [nome] e que, para requisição e levantamento de livros de cheques e pedidos de saldos, seja suficiente uma só assinatura.
 
 As decisões constantes da presente deliberação produzem efeitos a 17 de junho de 2024, nos termos do da Resolução de Conselho de Ministros n.º 78/2024 publicada no Diário da República, 2.ª série, n.º 116 de 18 de junho de 2024, ficando ratificados nos termos do artigo 164.º do Código do Procedimento Administrativo, todos os atos que, no âmbito das competências delegadas e subdelegadas, tenham sido praticados.
 

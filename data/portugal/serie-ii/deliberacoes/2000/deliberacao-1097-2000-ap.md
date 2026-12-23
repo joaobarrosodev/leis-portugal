@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1097/2000 - AP. - Por deliberação de 30 de Maio de 2000 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Joaquim José Jesus de Sá Vieira Mouta - nomeado, em comissão de serviço, técnico adjunto do coordenador do Centro Regional de Saúde Pública, nos termos do n.º 2 do artigo 9.º do [Decreto-Lei n.º 286/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/286-1999-352956), de 27 de Julho.
+[nome] - nomeado, em comissão de serviço, técnico adjunto do coordenador do Centro Regional de Saúde Pública, nos termos do n.º 2 do artigo 9.º do [Decreto-Lei n.º 286/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/286-1999-352956), de 27 de Julho.
 
 12 de Junho de 2000. - O Vogal do Conselho de Administração, Jorge Caneca.

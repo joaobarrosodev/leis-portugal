@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1810350:por
 title: Portaria n.º 740-FJ/2012
 short_title: null
-summary: Classifica como monumento de interesse público a Igreja de Nossa Senhora da Conceição da Ulgueira, no Largo Dr. Carlos
-  França, Ulgueira, freguesia de Colares, concelho de Sintra, distrito de Lisboa
+summary: Classifica como monumento de interesse público a Igreja de Nossa Senhora da [nome], no Largo Dr. Carlos França, Ulgueira,
+  freguesia de Colares, concelho de Sintra, distrito de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,13 +103,13 @@ validation:
 
 # Portaria n.º 740-FJ/2012
 
-A Igreja de Nossa Senhora da Conceição da Ulgueira, na freguesia de Colares, data de meados do século XVI, época na qual a região de Sintra conhecia um surto construtivo relacionado com as frequentes estadias da Corte na região. Apesar de descaracterizado por uma campanha de obras setecentista, o templo ainda constitui uma característica construção maneirista.
+A Igreja de Nossa Senhora da [nome], na freguesia de Colares, data de meados do século XVI, época na qual a região de Sintra conhecia um surto construtivo relacionado com as frequentes estadias da Corte na região. Apesar de descaracterizado por uma campanha de obras setecentista, o templo ainda constitui uma característica construção maneirista.
 
 Da estrutura original conserva o magnífico portal, datado de 1566 e inserido num frontão recortado com decoração inspirada em gravuras flamengas, cujo programa erudito constitui o seu elemento de maior interesse.
 
 No interior destaca-se uma original pia de água benta, provavelmente quinhentista, e a decoração da capela-mor, já de finais do século XVIII, que inclui um revestimento de painéis de azulejos com temas marianos e um retábulo em talha dourada e policromada com a imagem de roca de Nossa Senhora da Conceição.
 
-A classificação da Igreja de Nossa Senhora da Conceição da Ulgueira reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o interesse do bem como testemunho religioso, o seu valor estético e material intrínseco e a sua conceção arquitetónica e urbanística.
+A classificação da Igreja de Nossa Senhora da [nome] reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o interesse do bem como testemunho religioso, o seu valor estético e material intrínseco e a sua conceção arquitetónica e urbanística.
 
 A zona especial de proteção do bem imóvel agora classificado é fixada por portaria, nos termos do disposto no artigo 43.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro.
 
@@ -119,7 +121,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo único — Classificação
 
-É classificada como monumento de interesse público a Igreja de Nossa Senhora da Conceição da Ulgueira, no Largo Dr. Carlos França, Ulgueira, freguesia de Colares, concelho de Sintra, distrito de Lisboa, conforme planta constante do anexo à presente portaria e que dela faz parte integrante.
+É classificada como monumento de interesse público a Igreja de Nossa Senhora da [nome], no Largo Dr. Carlos França, Ulgueira, freguesia de Colares, concelho de Sintra, distrito de Lisboa, conforme planta constante do anexo à presente portaria e que dela faz parte integrante.
 
 13 de dezembro de 2012. - O Secretário de Estado da Cultura, Jorge Barreto Xavier.
 

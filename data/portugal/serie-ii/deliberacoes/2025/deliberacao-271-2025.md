@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Nos termos da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na redação atual, dos Estatutos do Instituto Nacional da Propriedade Industrial, I. P., aprovados pela Portaria n.º 386/2012, de 29 de novembro e alterados pela Portaria n.º 326/2019, de 23 de setembro, do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo e nos n.os1 e 3 do artigo 109.º do Código dos Contratos Públicos, na sua redação atual, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, o Conselho Diretivo do Instituto Nacional da Propriedade Industrial, I. P. (INPI, I. P.) deliberou alterar o n.º 1.3 da [Deliberação n.º 290/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/290-2024-854545686), de 7 de março, publicada no Diário da República, 2.ª série, n.º 48, de 7 de março de 2024, nos seguintes termos:
 
-1.3 - Delegar, com a faculdade de subdelegar, no Vogal do Conselho Diretivo Luís Manuel de Oliveira Metelo:
+1.3 - Delegar, com a faculdade de subdelegar, no Vogal do Conselho Diretivo [nome]:
 
 1.3.1 - Todas as competências necessárias para o exercício dos poderes de direção, excluindo os de natureza disciplinar, relacionadas com as áreas de sistemas e tecnologias de informação e comunicação, de aplicação transversal e abrangente, ao nível de toda a orgânica do INPI, com a supervisão direta no que concerne ao Departamento de Sistemas Informáticos (DSI), bem como os recursos respeitantes a projetos nessas áreas de sistemas e tecnologias da informação e cibersegurança, ainda que realizados em colaboração ou parceria com outras entidades, nacionais ou internacionais;
 

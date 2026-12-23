@@ -4,8 +4,8 @@ id: pt:dre:2262002:por
 title: Declaração n.º 1/2014
 short_title: null
 summary: Declara-se que na sequência da celebração de contrato de trabalho em funções públicas por tempo indeterminado com
-  a Secretaria-Geral do MDN, a trabalhadora Eugénia Maria Ramos Lérias concluiu, com sucesso, o seu período experimental na
-  carreira de assistente técnico
+  a Secretaria-Geral do MDN, a trabalhadora [nome] concluiu, com sucesso, o seu período experimental na carreira de assistente
+  técnico
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 Conclusão do Período Experimental
 
-Para efeitos do disposto no n.º 6 do artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, conjugado com o consignado no artigo 73.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, declara-se que na sequência da celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Secretaria-Geral do MDN, a trabalhadora Eugénia Maria Ramos Lérias concluiu, com sucesso, o seu período experimental na carreira de assistente técnico, nos termos do n.º 4 do artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, sendo o respetivo tempo de duração do período experimental contado para efeitos da atual carreira e categoria.
+Para efeitos do disposto no n.º 6 do artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, conjugado com o consignado no artigo 73.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, declara-se que na sequência da celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Secretaria-Geral do MDN, a trabalhadora [nome] concluiu, com sucesso, o seu período experimental na carreira de assistente técnico, nos termos do n.º 4 do artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, sendo o respetivo tempo de duração do período experimental contado para efeitos da atual carreira e categoria.
 
 23 de dezembro de 2013. - A Diretora de Serviços de Gestão de Recursos Humanos, Ana Isabel Correia Lagartinho Fernandes.
 

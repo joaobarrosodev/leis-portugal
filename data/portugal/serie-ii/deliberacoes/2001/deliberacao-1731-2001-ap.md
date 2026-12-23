@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 1731/2001 - AP
 
-Deliberação n.º 1731/2001 - AP. - A Junta de Freguesia de Monforte, no uso da competência que lhe é conferida pela alínea d) do n.º 1 do artigo 34.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, e ainda nos termos da alínea a) do n.º 1 do artigo 30.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, deliberou deferir o pedido de termo de contrato de trabalho a termo certo, com efeitos a partir de 1 de Setembro de 2001, com a trabalhadora Rosa Maria Trindade Portilheiro Serrano, contratada a termo certo, com a categoria de auxiliar de serviços gerais.
+Deliberação n.º 1731/2001 - AP. - A Junta de Freguesia de Monforte, no uso da competência que lhe é conferida pela alínea d) do n.º 1 do artigo 34.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, e ainda nos termos da alínea a) do n.º 1 do artigo 30.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, deliberou deferir o pedido de termo de contrato de trabalho a termo certo, com efeitos a partir de 1 de Setembro de 2001, com a trabalhadora [nome], contratada a termo certo, com a categoria de auxiliar de serviços gerais.
 
 28 de Junho de 2001. - O Presidente da Junta, José António Patinhas Mendes.

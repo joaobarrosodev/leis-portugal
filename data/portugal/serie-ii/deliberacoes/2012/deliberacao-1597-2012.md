@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Delegação de competências
 
 Ao abrigo do disposto nos artigos 35.º a 37.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, com a nova redação dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, e do disposto no n.º 4 do artigo 5.º do [Decreto-Lei n.º 216/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-2007-638544), de 29 de maio, na redação que lhe foi dada pelo [Decreto-Lei n.º 39/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2011-278754), de 21 de março, o conselho diretivo do instituto de gestão de fundos de capitalização da segurança social, I. P. delibera:
 
-1 - Delegar, sem prejuízo das competências previstas na lei n.º 2/2004, de 15 de janeiro, republicada pela lei n.º 64/2011, de 22 de dezembro, em cada um dos diretores dos departamentos do Instituto, mestres Ana Maria Oliveira Abreu e José António da Silva Vidrago, e licenciado Pedro Manuel Gomes Costa Gomes Andrade, os poderes necessários para, no âmbito dos departamentos que dirigem, respetivamente, de Investimento, de Estudos, Planeamento e Controlo, e de Apoio à Gestão, praticarem os seguintes atos:
+1 - Delegar, sem prejuízo das competências previstas na lei n.º 2/2004, de 15 de janeiro, republicada pela lei n.º 64/2011, de 22 de dezembro, em cada um dos diretores dos departamentos do Instituto, mestres [nome], e licenciado [nome], os poderes necessários para, no âmbito dos departamentos que dirigem, respetivamente, de Investimento, de Estudos, Planeamento e Controlo, e de Apoio à Gestão, praticarem os seguintes atos:
 
 1.1 - Autorizar a realização de despesas com a aquisição de bens e serviços para o IGFCSS, I. P., dentro do orçamento parcial atribuído a cada departamento, até ao limite de 1.250 (euro);
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,14 +92,14 @@ Declaração n.º 185/2001 (2.ª série). - Por ter sido detectada irregularidad
 
 "Por despacho de 15 de Maio de 2001 do presidente do conselho directivo da Faculdade de Belas-Artes da Universidade do Porto, proferido por delegação de competências:
 
-Constituído, nos termos do n.º 3 do artigo 9.º do [Decreto-Lei n.º 283/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-1983-452538), de 21 de Junho, por força do estabelecido no n.º 2 do artigo 17.º do referido diploma, pela forma seguinte o júri de reconhecimento de habilitações, a nível de mestrado, da Faculdade de Belas-Artes da Universidade do Porto, requerido pela licenciada Joana de Abreu e Lima Mendes Rêgo:
+Constituído, nos termos do n.º 3 do artigo 9.º do [Decreto-Lei n.º 283/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-1983-452538), de 21 de Junho, por força do estabelecido no n.º 2 do artigo 17.º do referido diploma, pela forma seguinte o júri de reconhecimento de habilitações, a nível de mestrado, da Faculdade de Belas-Artes da Universidade do Porto, requerido pela licenciada [nome]:
 
-Presidente - Prof. Pintor Victor Pedro Pereira Dias Rocha, professor associado da Faculdade de Belas-Artes da Universidade do Porto.
+Presidente - Prof. [nome], professor associado da Faculdade de Belas-Artes da Universidade do Porto.
 
 Vogais:
 
-Prof. Pintor Jorge Vidal Correia da Silva, professor associado da Faculdade de Belas-Artes da Universidade de Lisboa.
+Prof. [nome], professor associado da Faculdade de Belas-Artes da Universidade de Lisboa.
 
-Prof. Pintor António Quadros Ferreira, professor auxiliar com agregação da Faculdade de Belas-Artes da Universidade do Porto."
+Prof. [nome], professor auxiliar com agregação da Faculdade de Belas-Artes da Universidade do Porto."
 
 16 de Maio de 2001. - O Presidente do Conselho Directivo, Rodrigo Cabral.

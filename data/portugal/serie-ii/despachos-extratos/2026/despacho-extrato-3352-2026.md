@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Considerando o teor do Despacho do Reitor da Universidade de Lisboa, de 6 de fev
 
 Nos termos dos artigos 44.º a 47.º, do Código do Procedimento Administrativo, conjugados com o artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro:
 
-1 - Delego no Diretor Executivo do Instituto de Educação da Universidade de Lisboa, Lic. Nuno Joel Lopes Fernandes Cavalheiro, as seguintes competências:
+1 - Delego no Diretor Executivo do Instituto de Educação da Universidade de Lisboa, Lic. [nome], as seguintes competências:
 
 a) Autorizar a emissão de certidões e de declarações de documentos arquivados;
 
@@ -102,13 +104,13 @@ c) Aprovar o plano de férias do pessoal não docente e não investigador;
 
 d) Aprovar a justificação de faltas do pessoal não docente e não investigador.
 
-2 - Delego na Subdiretora deste Instituto, Prof.ª Doutora Maria Benedicta de Lemos Portugal e Melo, no Diretor Executivo, Lic. Nuno Joel Lopes Fernandes Cavalheiro, e na Coordenadora da Divisão Académica, Mestre Andreia Filipa Duarte Rosado, as seguintes competências:
+2 - Delego na Subdiretora deste Instituto, Prof.ª Doutora [nome], no Diretor Executivo, Lic. [nome], e na Coordenadora da Divisão Académica, Mestre [nome], as seguintes competências:
 
 a) Emitir certificados, certidões e declarações de matrícula, inscrição, frequência e aproveitamento de disciplinas realizadas e respetivas classificações;
 
 b) Assinar certidões e outras declarações relativas a estudantes.
 
-3 - Subdelego na Subdiretora deste Instituto, Prof.ª Doutora Maria Benedicta de Lemos Portugal e Melo, no Diretor Executivo, Lic. Nuno Joel Lopes Fernandes Cavalheiro, e na Coordenadora da Divisão Académica, Mestre Andreia Filipa Duarte Rosado, as seguintes competências:
+3 - Subdelego na Subdiretora deste Instituto, Prof.ª Doutora [nome], no Diretor Executivo, Lic. [nome], e na Coordenadora da Divisão Académica, Mestre [nome], as seguintes competências:
 
 a) Emitir certidões de curso, após o interessado fazer prova documental de que requereu a certidão de registo;
 

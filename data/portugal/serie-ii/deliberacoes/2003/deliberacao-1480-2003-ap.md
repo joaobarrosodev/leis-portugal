@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1480/2003 - AP. - Por deliberação de 12 de Fevereiro de 2003 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, por competência delegada:
 
-Maria Romana Farinha Lemos, assistente administrativa - nomeada em regime de substituição, ao abrigo do artigo 23.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, para o lugar de chefe de secção do Centro de Saúde do Barreiro, com efeitos à data do despacho. (Não carece de fiscalização prévia.)
+[nome], assistente administrativa - nomeada em regime de substituição, ao abrigo do artigo 23.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, para o lugar de chefe de secção do Centro de Saúde do Barreiro, com efeitos à data do despacho. (Não carece de fiscalização prévia.)
 
 29 de Setembro de 2003. - A Directora de Serviços de Administração Geral, Eduarda Paula Régio.

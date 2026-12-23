@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Declaração n.º 24/2001 (2.ª série) - AP. - Torna-se público que a Assembleia Municipal de Viseu, em sessão ordinária realizada no dia 29 de Junho de 2001, deliberou aprovar por unanimidade, a proposta da Câmara Municipal, onde é requerida a declaração de utilidade pública da parcela identificada na planta anexa.
 
-Parcela de terreno com 7575 m2 de área que faz parte do artigo rústico n.º 645, da freguesia de Ranhados, com a área de 50 750 m2 e pertencente a Maria do Rosário Gonçalves Pinto Coelho.
+Parcela de terreno com 7575 m2 de área que faz parte do artigo rústico n.º [número], da freguesia de Ranhados, com a área de [número] m2 e pertencente a [nome].
 
 A expropriação destina-se à construção da escola básica e jardim-de-infância de Jugueiros. A referida autorização foi proferida ao abrigo do n.º 2 do artigo 14.º do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, no uso da competência determinada no n.º 7, alínea c), do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro.
 

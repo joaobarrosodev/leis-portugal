@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 # Portaria n.º 1386/2000 (2.ª série)
 
-Portaria n.º 1386/2000 (2.ª série). - Considerando que o licenciado António da Silva Pereira, pertencente ao quadro de pessoal do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho, exerceu, em comissão de serviço, a cargo de delegado do IDICT, equiparado para todos os efeitos legais a director de serviços, nos termos do n.º 1 artigo 21.º do [Decreto-Lei n.º 219/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-1993-265699), de 16 de Junho, seguido do exercício de funções em gestão corrente, reúne os requisitos legais para provimento na categoria de assessor principal e requereu a criação do respectivo lugar;
+Portaria n.º 1386/2000 (2.ª série). - Considerando que o licenciado [nome], pertencente ao quadro de pessoal do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho, exerceu, em comissão de serviço, a cargo de delegado do IDICT, equiparado para todos os efeitos legais a director de serviços, nos termos do n.º 1 artigo 21.º do [Decreto-Lei n.º 219/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-1993-265699), de 16 de Junho, seguido do exercício de funções em gestão corrente, reúne os requisitos legais para provimento na categoria de assessor principal e requereu a criação do respectivo lugar;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho.
 

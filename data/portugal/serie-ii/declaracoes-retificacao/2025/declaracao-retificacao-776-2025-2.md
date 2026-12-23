@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 19846/2025/2](https://diari
 
 Onde se lê:
 
-«Jéssica Andreia Gonçalves Alves, na carreira e categoria de Técnico Superior, com início a 01/06/2025, auferindo o vencimento correspondente à 1.ª posição remuneratória, nível remuneratório 16 da tabela remuneratória única.»
+«[nome], na carreira e categoria de Técnico Superior, com início a 01/06/2025, auferindo o vencimento correspondente à 1.ª posição remuneratória, nível remuneratório 16 da tabela remuneratória única.»
 
 deve ler-se:
 
-«Jéssica Andreia Gonçalves Alves, na carreira e categoria de Técnico Superior, com início a 01/08/2025, auferindo o vencimento correspondente à 1.ª posição remuneratória, nível remuneratório 16 da tabela remuneratória única.»
+«[nome], na carreira e categoria de Técnico Superior, com início a 01/08/2025, auferindo o vencimento correspondente à 1.ª posição remuneratória, nível remuneratório 16 da tabela remuneratória única.»
 
 7 de agosto de 2025. - O Vice-Presidente, Prof. Doutor Albano Agostinho Gomes Alves.
 

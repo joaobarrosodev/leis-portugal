@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 314/2005
 
-Deliberação n.º 314/2005. - A firma Neo-Farmacêutica, Lda., titular da autorização de introdução no mercado (AIM) do medicamento Legalon Sil, pó e solvente para solução injectável 50 mg, concedida em 18 de Outubro de 1990, consubstanciada na autorização com os registos n.os 8757815 e 8757823, requereu ao INFARMED a revogação do mesmo.
+Deliberação n.º 314/2005. - A firma Neo-Farmacêutica, Lda., titular da autorização de introdução no mercado (AIM) do medicamento [nome], pó e solvente para solução injectável 50 mg, concedida em 18 de Outubro de 1990, consubstanciada na autorização com os registos n.os 8757815 e 8757823, requereu ao INFARMED a revogação do mesmo.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento supramencionado e anular os respectivos registos no INFARMED.
 

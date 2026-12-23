@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:862537556:por
 title: Deliberação n.º 526/2024
 short_title: null
-summary: Nomeação da licenciada Tânia Sofia Teixeira Fernandes, em regime de substituição, como coordenadora da Unidade de
-  Assessoria ao Conselho Diretivo.
+summary: Nomeação da licenciada [nome], em regime de substituição, como coordenadora da Unidade de Assessoria ao Conselho
+  Diretivo.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo, I. P. (AIMA, I. P.), na sua sessão de 4 de dezembro de 2023, ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da Licenciada Tânia Sofia Teixeira Fernandes, em regime de substituição, como Coordenadora da Unidade de Assessoria ao Conselho Diretivo (UACD), na dependência hierárquica do Conselho Diretivo.
+1 - Proceder à nomeação da Licenciada [nome], em regime de substituição, como Coordenadora da Unidade de Assessoria ao Conselho Diretivo (UACD), na dependência hierárquica do Conselho Diretivo.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Coordenadora da Unidade de Assessoria ao Conselho Diretivo (UACD), da AIMA, I. P., o cargo de dirigente intermédio de 3.º grau.
 
@@ -111,22 +113,6 @@ Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo,
 
 Nota curricular
 
-Tânia Sofia Teixeira Fernandes.
-
-Nascida a [data], em Lamego. Licenciada em Estudos Europeus pela Faculdade de Letras em colaboração com a Faculdade de Direito da Universidade de Lisboa, desde 2006.
-
-De 2013 a 2021, através de um procedimento concursal do Ministério dos Negócios Estrangeiros, exerceu funções no Consulado de Portugal em Toulouse, França, onde, para além de desempenhar funções no âmbito de registos de notariado e identificação civil e da tradução de documentos oficiais, foi responsável pelo serviço jurídico na Chancelaria.
-
-Durante o exercício destas funções, frequentou formações e-learning do Instituto Diplomático nas áreas da Notificação sobre o Procedimento Administrativo e da Segurança da Informação - Matérias classificadas.
-
-Em 2021 iniciou funções no Alto Comissariado para as Migrações, I. P., tendo acompanhado vários projetos nacionais e internacionais no âmbito da integração e do acolhimento de migrantes, tais como os Planos Municipais para a Integração de Migrantes, o projeto Equalcity, e o projeto Coop4Int, prestando ainda apoio à implementação do projeto “Planos Municipais Participativos para a Integração de Migrantes: Aprendendo com as melhores práticas e construindo pontes entre os EUA e Portugal” (ACM, CITTA-UC, US DoS).
-
-No ACM, I. P., desenhou, implementou e monitorizou o Projeto-piloto Integrar Valoriza (ACM, AMA, ACT, CoLABOR, DGADR, DGES, DGEstE, IEFP, IHRU e 54 municípios) que teve uma duração de 18 meses e o objetivo de reforçar as políticas de integração das pessoas imigrantes.
-
-Nesta instituição exerceu ainda funções de conceção e realização de iniciativas de âmbito cultural e organizacional, tais como organização da Conferência Internacional “Planos Municipais Participativos para a Integração de Migrantes: Aprendendo com as melhores práticas e construindo pontes entre os EUA e Portugal” no dia 2 de maio de 2023, na Fundação Calouste Gulbenkian, em Lisboa; organização do Encontro Nacional da Rede dos Centros Locais para a Integração de Migrantes nos dias 24 e 25 de maio de 2023 em Leiria; organização de cerimónias de inauguração de diversos CLAIM; conceção da Newsletter da Rede CLAIM.
-
-A 20 de setembro de 2023, integrou o Grupo de Trabalho do Processo de Fusão do Alto Comissariado para as Migrações, I. P. e do Serviço de Estrangeiros e Fronteiras, incluindo a prática de atos necessários a assegurar o funcionamento da Agência para a Integração, Migrações e Asilo, I. P.
-
-Está habilitada a exercer a atividade de formadora concedida pela Formação Pedagógica Inicial de Formadores, tendo ministrado vários cursos de Formação na Língua Francesa.
+[…]
 
 317557418

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter sido publicada com inexatidão no Diário da República, 2.ª série, n.º 21, de 30 de janeiro de 2025, a [Deliberação (extrato) n.º 148/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/148-2025-905459908), retifica-se a mesma e, assim, onde se lê:
 
-«Lic. Manuel Eduardo de Matos Santa, Procurador-Geral-Adjunto em exercício de funções como Inspetor do Ministério Público, até 31/12/2025.»
+«Lic. [nome], Procurador-Geral-Adjunto em exercício de funções como Inspetor do Ministério Público, até 31/12/2025.»
 
 deve ler-se:
 
-«Lic. Manuel Eduardo de Matos Santa, Procurador-Geral-Adjunto em exercício de funções como Inspetor do Ministério Público, até 31/01/2025.»
+«Lic. [nome], Procurador-Geral-Adjunto em exercício de funções como Inspetor do Ministério Público, até 31/01/2025.»
 
 30 de janeiro de 2025. - A Secretária-Geral da Procuradoria-Geral da República, Carla Botelho.
 

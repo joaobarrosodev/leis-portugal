@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1324/2000 - AP. - Por deliberação do conselho de administração de 12 de Julho de 2000:
 
-Manuel Gomes Ribeiro - nomeado provisoriamente, após concurso externo de ingresso, motorista de pesados do quadro deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado provisoriamente, após concurso externo de ingresso, motorista de pesados do quadro deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 17 de Julho de 2000. - O Director, Alfredo Lacerda Cabral.

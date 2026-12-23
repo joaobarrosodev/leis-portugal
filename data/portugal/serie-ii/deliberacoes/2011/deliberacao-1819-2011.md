@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2530737:por
 title: Deliberação n.º 1819/2011
 short_title: null
-summary: Autoriza a nomeação do engenheiro José Teotónio Rangel Rodrigues para o cargo de director do Departamento de Instalações
-  e Equipamentos
+summary: Autoriza a nomeação do engenheiro [nome] para o cargo de director do Departamento de Instalações e Equipamentos
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Deliberação n.º 1819/2011
 
-Por deliberação de 6 de Janeiro de 2011, do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., foi autorizada, nos termos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, a nomeação do Eng.º José Teotónio Rangel Rodrigues para o cargo de Director do Departamento de Instalações e Equipamentos da ARSN, I. P., em regime de substituição, com efeitos a 1 de Janeiro de 2011.
+Por deliberação de 6 de Janeiro de 2011, do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., foi autorizada, nos termos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, a nomeação do Eng.º [nome] para o cargo de Director do Departamento de Instalações e Equipamentos da ARSN, I. P., em regime de substituição, com efeitos a 1 de Janeiro de 2011.
 
 20/04/2011. - O Presidente do Conselho Directivo, Fernando Manuel Ferreira Araújo.
 

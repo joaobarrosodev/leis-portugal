@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 680/2003 - AP. - Por deliberação do conselho de administração de 28 de Abril de 2003:
 
-Dr.ª Maria Aida Fraga Botelho de Sousa, assistente graduada de hematologia, escalão 4, índice 175, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de dedicação exclusiva (quarenta e duas horas) - nomeada, precedendo concurso, chefe de serviço de hematologia, escalão 2, índice 185, do quadro do mesmo Subgrupo Hospitalar, mantendo o mesmo regime, ficando exonerada do anterior lugar desde a data da aceitação da nomeação.
+Dr.ª [nome], assistente graduada de hematologia, escalão 4, índice 175, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de dedicação exclusiva (quarenta e duas horas) - nomeada, precedendo concurso, chefe de serviço de hematologia, escalão 2, índice 185, do quadro do mesmo Subgrupo Hospitalar, mantendo o mesmo regime, ficando exonerada do anterior lugar desde a data da aceitação da nomeação.
 
 20 de Maio de 2003. - A Administradora do Serviços de Gestão de Recursos Humanos, Teresa Ribeiro.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Lista de classificação final homologada
 
 | Ordem | Nome | Classificação |
 | --- | --- | --- |
-| 1.º | Raquel Constantino Pardal | 15,88 valores |
-| 2.º | Maria Luísa Marreiros Duarte | 13,92 valores |
-| 3.º | Raquel Alexandra Lampreia Carochinho | 13,85 valores |
-| 4.º | António Manuel Parreira Pascoa | 13,30 valores |
-| 5.º | Rita Isabel Guerreiro Almeida | 12,26 valores |
+| 1.º | [nome] | 15,88 valores |
+| 2.º | [nome] | 13,92 valores |
+| 3.º | [nome] | 13,85 valores |
+| 4.º | [nome] | 13,30 valores |
+| 5.º | [nome] | 12,26 valores |
 
 9 de julho de 2026. - O Diretor de Serviços de Recursos Humanos, Vítor Barrocas Paixão.
 

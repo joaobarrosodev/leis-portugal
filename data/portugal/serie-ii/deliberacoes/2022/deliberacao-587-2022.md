@@ -4,7 +4,7 @@ id: pt:dre:183640997:por
 title: Deliberação n.º 587/2022
 short_title: null
 summary: Designação em regime de substituição no cargo de diretor técnico do Centro de Educação e Desenvolvimento de Santa
-  Catarina e de Pina Manique
+  Catarina e de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ validation:
 
 De acordo com o [Decreto-Lei n.º 77/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2012-553937), de 26 de março, a Casa Pia de Lisboa, I. P. (CPL, IP) tem por missão integrar crianças e adolescentes, designadamente as desprovidas de meio familiar adequado, garantindo-lhes percursos educativos inclusivos, assentes, nomeadamente, numa escolaridade prolongada, num ensino profissional de qualidade e numa aposta na integração profissional e, sempre que necessário, acolhendo-os.
 
-Nesta conformidade, compete, nomeadamente, ao Centro de Educação e Desenvolvimento de Santa Catarina (CED SCT), assegurar o acolhimento de crianças e jovens em perigo, e ao Centro de Educação e Desenvolvimento de Pina Manique, a educação e formação das crianças e jovens que frequentam esta resposta, nos termos do disposto no Anexo I a que alude o art. 1.º, n.º 2 dos Estatutos da Casa Pia de Lisboa, aprovados pela Portaria n.º 24/2013, de 24 de janeiro.
+Nesta conformidade, compete, nomeadamente, ao Centro de Educação e Desenvolvimento de Santa Catarina (CED SCT), assegurar o acolhimento de crianças e jovens em perigo, e ao Centro de Educação e Desenvolvimento de [nome], a educação e formação das crianças e jovens que frequentam esta resposta, nos termos do disposto no Anexo I a que alude o art. 1.º, n.º 2 dos Estatutos da Casa Pia de Lisboa, aprovados pela Portaria n.º 24/2013, de 24 de janeiro.
 
 Destarte, e tendo em vista recompor a direção técnica dos suprarreferidos CED de SCT e de PM, o Conselho Diretivo, ao abrigo do disposto no art. 27.º, n.º 2 do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado (doravante EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação vigente, em reunião realizada no dia 12/04/2022, deliberou designar em regime de substituição os trabalhadores a seguir melhor identificados:
 
-Vanda Marina Pereira Fonseca, no cargo de Diretor Técnico do CED SCT;
+[nome], no cargo de Diretor Técnico do CED SCT;
 
-Jorge Manuel da Silva Frias, no cargo de Diretor Técnico do CED PM.
+[nome], no cargo de Diretor Técnico do CED PM.
 
 Acrescendo que a presente designação produz efeitos a 01/05/2022, sendo autorizado nesse ato a opção pelo vencimento ou retribuição base da situação jurídico-funcional de origem dos designados, ao abrigo do disposto no art. 31.º, n.º 3 do EPD.
 
@@ -107,7 +109,7 @@ Acrescendo que a presente designação produz efeitos a 01/05/2022, sendo autori
 
 Nota relativa ao currículo académico e profissional
 
-Nome: Vanda Marina Pereira Fonseca
+Nome: [nome]
 
 Habilitações académicas e profissionais
 
@@ -131,7 +133,7 @@ Entre 2013 e 2017, exerceu funções de Polícia Municipal na Câmara Municipal 
 
 Animadora Social, entre 2005 e 2010, exercendo funções de Coordenadora de Centros de Apoio à Família (C.A.F), na Associação Escola Comvida.
 
-Nome:Jorge Manuel da Silva Frias
+Nome:[nome]
 
 Habilitações Académicas e Profissionais
 
@@ -147,7 +149,7 @@ Professor avaliador do desempenho docente da CPL, IP (2019/2022);
 
 Diretor do curso de especialização tecnológica de nível V - Técnico Especialista em Exercício Físico, da CPL, IP (2017/2022);
 
-Coordenador da Área de Desporto do CED de Pina Manique, da CPL, IP (2017/2022);
+Coordenador da Área de Desporto do [nome], da CPL, IP (2017/2022);
 
 Membro da equipa de trabalho da Noite Luso-Brasileira (três elementos) da Federação de Ginástica de Portugal na Gymnaestrada Mundial - Helsínquia 2015, Finlândia (2014/2015);
 
@@ -165,9 +167,9 @@ Membro do Comité Organizador da "Gymnaestrada Mundial - Lisboa 2003", como resp
 
 Coordenador Técnico Desportivo do Clube Atlético de Queluz (1994/1998);
 
-Membro da Comissão Técnica da Federação Europeia de Desportos Acrobáticos (1994);
+Membro da Comissão Técnica da Federação Europeia de Desportos [nome] (1994);
 
-Diretor Técnico Nacional de Desportos Acrobáticos, na Federação Portuguesa de Trampolins e Desportos Acrobáticos (1993/1994);
+Diretor Técnico Nacional de Desportos [nome], na Federação Portuguesa de [nome] (1993/1994);
 
 Membro da Comissão Nacional, responsável pelo "Plano Nacional de Formação de Treinadores de Ginástica" (1993/1994);
 

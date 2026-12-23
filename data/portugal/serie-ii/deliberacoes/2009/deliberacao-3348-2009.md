@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,6 +113,6 @@ Nos termos do n.º 4 do artigo 7.º do [Decreto-Lei n.º 369/2007](https://diari
 
 3 - Os referidos montantes são pagos à Agência de Avaliação e Acreditação do Ensino Superior por transferência interbancária ou outro meio equivalente até ao momento da entrega do respectivo pedido de acreditação, sendo o pagamento condição da sua aceitação.
 
-Agência de Avaliação e Acreditação do Ensino Superior, 25 de Setembro de 2009. - O Presidente do Conselho de Administração: Alberto Manuel Sampaio de Castro Amaral.
+Agência de Avaliação e Acreditação do Ensino Superior, 25 de Setembro de 2009. - O Presidente do Conselho de Administração: [nome].
 
 202687527

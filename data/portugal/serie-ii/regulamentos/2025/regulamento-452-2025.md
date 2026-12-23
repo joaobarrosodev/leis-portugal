@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -194,7 +196,7 @@ d) Todas as pessoas singulares que, a qualquer título, se relacionem com a Câm
 
 ###### Artigo 3.º — Responsável pelo Tratamento
 
-O responsável pelo tratamento é o Município de Condeixa-a-Nova sito no Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail geral@cm-condeixa.pt, contacto telefónico 239949120 ou presencialmente no horário de atendimento do Balcão Único do Município de Condeixa-a-Nova.
+O responsável pelo tratamento é o Município de Condeixa-a-Nova sito no Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail geral@cm-condeixa.pt, contacto telefónico [número] ou presencialmente no horário de atendimento do Balcão Único do Município de Condeixa-a-Nova.
 
 ###### Artigo 4.º — Encarregado de Proteção de Dados
 
@@ -1204,9 +1206,9 @@ Direitos que pode exercer (assinalar):
 
 Informações e direitos sobre o tratamento de dados pessoais neste procedimento
 
-Responsável pelo tratamento dos dados: Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: geral@cm-condeixa.pt ou telefone: 239949120 ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
+Responsável pelo tratamento dos dados: Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: geral@cm-condeixa.pt ou telefone: [número] ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
 
-Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: dpo@cm-condeixa.pt ou telefone: 239949120 ou presencialmente na morada indicada.
+Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: dpo@cm-condeixa.pt ou telefone: [número] ou presencialmente na morada indicada.
 
 Finalidade do tratamento: O exercício pelo titular dos dados dos direitos e pelo responsável do tratamento das obrigações previstas na legislação de proteção de dados pessoais.
 
@@ -1330,9 +1332,9 @@ O(A) Funcionário(a),
 
 ## ANEXO I - C — Informação sobre o tratamento de dados e direitos dos titulares
 
-Responsável pelo tratamento dos dados: Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: geral@cm-condeixa.pt ou telefone: 239949120 ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
+Responsável pelo tratamento dos dados: Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: geral@cm-condeixa.pt ou telefone: [número] ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
 
-Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: dpo@cm-condeixa.pt ou telefone: 239949120 ou presencialmente na morada indicada.
+Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: dpo@cm-condeixa.pt ou telefone: [número] ou presencialmente na morada indicada.
 
 Finalidade do tratamento: A tramitação nos serviços municipais, por exigência legal, de procedimentos administrativos ou a celebração de contratos, seja oficiosamente ou a requerimento dos titulares dos dados. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 
@@ -1362,9 +1364,9 @@ O(A) Requerente,
 
 Titulares dos dados: Pessoas singulares cujos dados pessoais são tratados pelo Município, seja por contactos, celebração de contratos, apresentação de requerimentos ou exercício de direitos e cumprimento de obrigações junto do Município. Nesta Secção serão essencialmente trabalhadores ou potenciais trabalhadores.
 
-Responsável pelo tratamento dos dados: Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: geral@cm-condeixa.pt ou telefone: 239949120 ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
+Responsável pelo tratamento dos dados: Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: geral@cm-condeixa.pt ou telefone: [número] ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
 
-Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: dpo@cm-condeixa.pt ou telefone: 239949120 ou presencialmente na morada indicada.
+Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: dpo@cm-condeixa.pt ou telefone: [número] ou presencialmente na morada indicada.
 
 Finalidades do tratamento: Relativamente aos dados de categorias especiais (biométricos, estado de saúde ou incapacidades para o trabalho e filiação sindical) as finalidades ficam restritas ao cumprimento de legislação laboral, de segurança social, proteção social, medicina preventiva ou do trabalho, avaliação da capacidade de trabalho e o diagnóstico médico, neste último caso por profissionais submetidos a sigilo profissional. Relativamente aos demais dados as finalidades são a celebração e execução de contratos de trabalho e diligências pré-contratuais necessárias para a celebração desses contratos, aqui se incluindo a gestão de recursos humanos, processamento de remunerações, formação profissional, gestão de sanções disciplinares, seleção e recrutamento de trabalhadores e controlo de horário e assiduidade.
 
@@ -1398,9 +1400,9 @@ O(A) Titular,
 
 Titulares dos dados: Pessoas singulares cujos dados pessoais são tratados pelo Município, seja por contactos, celebração de contratos, apresentação de requerimentos ou exercício de direitos e cumprimento de obrigações junto do Município. Neste Serviço serão essencialmente dados pessoais de concorrentes e adjudicatários, seus legais representantes, trabalhadores e subcontratados.
 
-Responsável pelo tratamento dos dados: Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: geral@cm-condeixa.pt ou telefone: 239949120 ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
+Responsável pelo tratamento dos dados: Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: geral@cm-condeixa.pt ou telefone: [número] ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
 
-Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: dpo@cm-condeixa.pt ou telefone: 239949120 ou presencialmente na morada indicada.
+Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: dpo@cm-condeixa.pt ou telefone: [número] ou presencialmente na morada indicada.
 
 Finalidades do tratamento: A tramitação nos serviços municipais, por exigência legal, de procedimentos administrativos, a celebração e execução de contratos de contratação pública. O cumprimento pelo Município das suas atribuições ou obrigações legais e das suas funções de interesse público ou autoridade pública, enquanto órgão da Administração Pública. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e/ou obrigações previstas na legislação.
 
@@ -1432,9 +1434,9 @@ O(A) Titular,
 
 Titulares dos dados: São as pessoas singulares cujos dados pessoais são tratados pelo Município, seja por contactos, celebração de contratos, apresentação de requerimentos ou exercício de direitos e cumprimento de obrigações junto do Município. Nesta Divisão e Unidade serão essencialmente os candidatos requerentes e beneficiários, seus legais representantes e demais pessoas que constituem o respetivos agregados familiares dos requerentes.
 
-Responsável pelo tratamento dos dados: Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: geral@cm-condeixa.pt ou telefone: 239949120 ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
+Responsável pelo tratamento dos dados: Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: geral@cm-condeixa.pt ou telefone: [número] ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
 
-Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: dpo@cm-condeixa.pt ou telefone: 239949120 ou presencialmente na morada indicada.
+Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: dpo@cm-condeixa.pt ou telefone: [número] ou presencialmente na morada indicada.
 
 Finalidades do tratamento: O cumprimento pelo Município das suas atribuições legais em matéria de ação social, apoiando atividades de natureza social e de ação social escolar e de Educação, Ensino e Formação Profissional.
 
@@ -1470,9 +1472,9 @@ O(A) Titular,
 
 Titulares dos dados: São as pessoas singulares cujos dados pessoais são tratados pelo Município, no caso da videovigilância todas as pessoas singulares cujas imagens sejam captadas.
 
-Responsável pelo tratamento dos dados: Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: geral@cm-condeixa.pt ou telefone: 239949120 ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
+Responsável pelo tratamento dos dados: Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: geral@cm-condeixa.pt ou telefone: [número] ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
 
-Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: dpo@cm-condeixa.pt ou telefone: 239949120 ou presencialmente na morada indicada.
+Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: dpo@cm-condeixa.pt ou telefone: [número] ou presencialmente na morada indicada.
 
 Subcontratante do tratamento dos dados:
 
@@ -1504,9 +1506,9 @@ O(A) Titular,
 
 Titulares dos dados: São as pessoas singulares cujos dados pessoais são tratados pelo Município, no caso da videovigilância todas as pessoas singulares cujas imagens sejam captadas.
 
-Responsável pelo tratamento dos dados: Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: geral@cm-condeixa.pt ou telefone: 239949120 ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
+Responsável pelo tratamento dos dados: Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: geral@cm-condeixa.pt ou telefone: [número] ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
 
-Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: dpo@cm-condeixa.pt ou telefone: 239949120 ou presencialmente na morada indicada.
+Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: dpo@cm-condeixa.pt ou telefone: [número] ou presencialmente na morada indicada.
 
 Finalidades do tratamento: O cumprimento pelo Município das suas atribuições legais em matéria de controlo dos acessos e da assiduidade dos trabalhadores.
 
@@ -1534,9 +1536,9 @@ Contactos eletrónicos com o Município: Os contactos eletrónicos com o Municí
 
 Titulares dos dados: São as pessoas singulares cujos dados pessoais são tratados pelo Município, na prossecução das suas atribuições legais.
 
-Responsável pelo tratamento dos dados: Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: geral@cm-condeixa.pt ou telefone: 239949120 ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
+Responsável pelo tratamento dos dados: Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: geral@cm-condeixa.pt ou telefone: [número] ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
 
-Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: dpo@cm-condeixa.pt ou telefone: 239949120 ou presencialmente na morada indicada.
+Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: dpo@cm-condeixa.pt ou telefone: [número] ou presencialmente na morada indicada.
 
 Finalidades do tratamento: A tramitação nos serviços municipais, por exigência legal, de procedimentos administrativos ou a celebração de contratos, seja oficiosamente ou a requerimentos dos titulares dos dados. O cumprimento pelo Município das suas atribuições ou obrigações legais e das suas funções de interesse público ou autoridade pública, enquanto órgão da Administração Pública. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 
@@ -1690,9 +1692,9 @@ O(A) Funcionário(a),
 
 ## ANEXO II - A — Cláusula genérica
 
-Responsável pelo tratamento dos dados: Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: geral@cm-condeixa.pt ou telefone: 239949120 ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
+Responsável pelo tratamento dos dados: Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: geral@cm-condeixa.pt ou telefone: [número] ou presencialmente no horário de atendimento do nosso balcão único de atendimento.
 
-Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: dpo@cm-condeixa.pt ou telefone: 239949120 ou presencialmente na morada indicada.
+Encarregado de Proteção de Dados: Encarregado de Proteção de Dados do Município de Condeixa-a-Nova, Largo Artur Barreto, 3150-124 Condeixa-a-Nova, e-mail: dpo@cm-condeixa.pt ou telefone: [número] ou presencialmente na morada indicada.
 
 Finalidade do tratamento dos dados: A tramitação nos serviços municipais, por exigência legal, de procedimentos administrativos ou a celebração de contratos, seja oficiosamente ou a requerimento dos titulares dos dados. O exercício pelo titular dos dados ou pelo responsável pelo tratamento de direitos e ou obrigações previstas em legislação.
 

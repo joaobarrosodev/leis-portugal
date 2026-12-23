@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Subdelegação de competências da Área de Aprovisionamento e Logística - Unidade Local de Saúde da Lezíria
 
-Ao abrigo do disposto nos artigos 44.º e seguintes do Código do Procedimento Administrativo e do estatuído no artigo 7.º, n.º 3 dos Estatutos constantes do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04-08-2022, alterado pelo [Decreto-Lei n.º 102/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2023-223906278), de 07-11-2023, conjugado com o n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 03 de outubro, que aprova o regime jurídico do sector público empresarial e ainda nos termos da delegação de competências do Conselho de Administração da Unidade Local de Saúde da Lezíria, E. P. E., deliberada em reunião de 08 de fevereiro de 2024, a Presidente do Conselho de Administração, Dr.ª Tatiana Filipa Palão Silvestre, subdelega, sem faculdade de subdelegar, no Diretor do Serviço de Aprovisionamento e Logística, Dr. Rúben Joaquim Pinto Loureiro, os seguintes poderes, nos termos e com as limitações expressas na presente decisão:
+Ao abrigo do disposto nos artigos 44.º e seguintes do Código do Procedimento Administrativo e do estatuído no artigo 7.º, n.º 3 dos Estatutos constantes do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04-08-2022, alterado pelo [Decreto-Lei n.º 102/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2023-223906278), de 07-11-2023, conjugado com o n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 03 de outubro, que aprova o regime jurídico do sector público empresarial e ainda nos termos da delegação de competências do Conselho de Administração da Unidade Local de Saúde da Lezíria, E. P. E., deliberada em reunião de 08 de fevereiro de 2024, a Presidente do Conselho de Administração, Dr.ª Tatiana Filipa Palão Silvestre, subdelega, sem faculdade de subdelegar, no Diretor do Serviço de Aprovisionamento e Logística, Dr. [nome], os seguintes poderes, nos termos e com as limitações expressas na presente decisão:
 
 1) Autorizar as despesas até ao montante de 20.000 € na aquisição de bens e serviços, bem como a escolha dos respetivos procedimentos, excluindo a introdução de novos materiais de consumo novos equipamentos e novos investimentos;
 
@@ -132,6 +134,6 @@ Ao abrigo do disposto nos artigos 44.º e seguintes do Código do Procedimento A
 
 17) O presente despacho produz efeitos desde 09 de maio de 2024, ficando por este meio ratificados todos os atos praticados no âmbito das competências ora subdelegadas.
 
-23 de maio de 2024. - A Presidente do Conselho de Administração Dr.ª Tatiana Silvestre.
+23 de maio de 2024. - A Presidente do Conselho de Administração Dr.ª [nome].
 
 317733852

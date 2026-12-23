@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,24 +86,24 @@ validation:
 
 Deliberação n.º 2018/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 4 de Setembro de 2002 foi autorizada a nomeação definitiva como técnicos superiores de 2.ª classe do serviço social para o quadro da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, das funcionárias abaixo designadas, para os centros de saúde indicados:
 
-Cidália do Carmo Santos Silva - Centro de Saúde da Boa Nova.
+[nome] - Centro de Saúde da Boa Nova.
 
-Alzira Luísa Pereira Resende - Centro de Saúde de Águas Santas.
+[nome] - Centro de Saúde de Águas Santas.
 
-Edite Estrela Torres Andrade - Centro de Saúde de Negrelos.
+[nome] - Centro de Saúde de Negrelos.
 
-Eugénia Maria Moreira Pinto - Centro de Saúde de Marco de Canaveses.
+[nome] - Centro de Saúde de Marco de Canaveses.
 
-Alice Ribeiro Gonçalves - Centro de Saúde de Penafiel.
+[nome] - Centro de Saúde de Penafiel.
 
-Dulce Maria Santos Figueiredo - Centro de Saúde de Santo Tirso.
+[nome] - Centro de Saúde de Santo Tirso.
 
-Alexandra Cecília Fânzeres Correia - Centro de Saúde de Felgueiras.
+[nome] - Centro de Saúde de Felgueiras.
 
-Maria Teresa Oliveira Ribeiro da Gama Barbosa - Centro de Saúde de Campanhã.
+[nome] - Centro de Saúde de Campanhã.
 
-Maria de Fátima Bourbon Couto Castro Meireles - Centro de Saúde de Paredes.
+[nome] - Centro de Saúde de Paredes.
 
-Marta Luísa Santos Mendes - Centro de Saúde de Baião.
+[nome] - Centro de Saúde de Baião.
 
 23 de Setembro de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

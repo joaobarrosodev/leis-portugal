@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 1611/2001
 
-Deliberação n.º 1611/2001. - A firma António Pacheco Agostinho, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Norflex, comprimido de acção prolongada, 100 mg, concedida em 31 de Dezembro de 1965, consubstanciada na autorização com o registo n.º 8133207.
+Deliberação n.º 1611/2001. - A firma [nome], S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Norflex, comprimido de acção prolongada, 100 mg, concedida em 31 de Dezembro de 1965, consubstanciada na autorização com o registo n.º 8133207.
 
 A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Norflex, comprimido de acção prolongada, 100 mg, apresentação de blister de 20 unidades.
 
-Assim, a pedido da sociedade António Pacheco Agostinho, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Norflex, comprimido de acção prolongada, 100 mg, consubstanciada no registo n.º 8133207, e anular o respectivo registo no INFARMED.
+Assim, a pedido da sociedade [nome], S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Norflex, comprimido de acção prolongada, 100 mg, consubstanciada no registo n.º 8133207, e anular o respectivo registo no INFARMED.
 
 5 de Setembro de 2001. - O Conselho de Administração: Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

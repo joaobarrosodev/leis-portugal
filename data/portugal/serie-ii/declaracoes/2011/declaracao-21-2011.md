@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2628661:por
 title: Declaração n.º 21/2011
 short_title: null
-summary: Aplica punição ao guarda (2000244) Manuel António Exposto Tavares
+summary: Aplica punição ao guarda ([número]) [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ validation:
 
 # Declaração n.º 21/2011
 
-Por despacho de S. Ex.ª o Ministro da Administração Interna, de 26 de Novembro de 2010, foi punido com a pena disciplinar de Separação de Serviço, por violação, do Dever Geral, previsto no n.º 1, do artigo 8.º do RDGNR, conjugado com os artigos 21.º, n.º 1 e 24.º, alíneas c) e d), ambos do [Decreto-Lei n.º 15/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1993-585178), de 22JAN, e do Dever de Obediência, previsto no n.º 1, e na alínea a), do n.º 2, do artigo 9.º, do Dever de Proficiência, previsto no n.º 1, e na alínea a), do n.º 2, do artigo 11.º, do Dever de Zelo, previsto no n.º 1, e na alínea a), do n.º 2, do artigo 12.º, do Dever de Isenção, previsto no n.º 1, e na alínea a), do n.º 2, do artigo 13.º, do Dever de Correcção, previsto no n.º 1, e nas alíneas a) e l), do n.º 2, do artigo 14.º, e do Dever de Aprumo, previsto no n.º 1, e na alínea a), do n.º 2, do artigo 17.º, todos do Regulamento de Disciplina da Guarda, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o Guarda n.º 2000244 - Manuel António Exposto Tavares, do Comando Territorial de Leiria da Guarda Nacional Republicana. (Esta Declaração é feita nos termos do n.º 2 do artigo 36 do referido Regulamento.)
+Por despacho de S. Ex.ª o Ministro da Administração Interna, de 26 de Novembro de 2010, foi punido com a pena disciplinar de Separação de Serviço, por violação, do Dever Geral, previsto no n.º 1, do artigo 8.º do RDGNR, conjugado com os artigos 21.º, n.º 1 e 24.º, alíneas c) e d), ambos do [Decreto-Lei n.º 15/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1993-585178), de 22JAN, e do Dever de Obediência, previsto no n.º 1, e na alínea a), do n.º 2, do artigo 9.º, do Dever de Proficiência, previsto no n.º 1, e na alínea a), do n.º 2, do artigo 11.º, do Dever de Zelo, previsto no n.º 1, e na alínea a), do n.º 2, do artigo 12.º, do Dever de Isenção, previsto no n.º 1, e na alínea a), do n.º 2, do artigo 13.º, do Dever de Correcção, previsto no n.º 1, e nas alíneas a) e l), do n.º 2, do artigo 14.º, e do Dever de Aprumo, previsto no n.º 1, e na alínea a), do n.º 2, do artigo 17.º, todos do Regulamento de Disciplina da Guarda, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o Guarda n.º [número] - [nome], do Comando Territorial de Leiria da Guarda Nacional Republicana. (Esta Declaração é feita nos termos do n.º 2 do artigo 36 do referido Regulamento.)
 
-14 de Dezembro de 2010. - O Director de Justiça e Disciplina, Libertário Poeiras Fróis, Cor. Inf.ª
+14 de Dezembro de 2010. - O Director de Justiça e Disciplina, [nome], Cor. Inf.ª
 
 204233443

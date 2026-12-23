@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +110,11 @@ Quadro de oficiais ENGEL:
 
 Coronel:
 
-TCOR ENGEL ADCN 018582-F, João Manuel da Silva Cândido - EMGFA.
+TCOR ENGEL ADCN [número], [nome] - EMGFA.
 
-TCOR ENGEL Q 020828-A, José Coelho Albuquerque - EMFA.
+TCOR ENGEL Q [número], [nome] - EMFA.
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, e o segundo preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR ENGEL 001381-B, António Germano Esteves, verificada em 1 de Dezembro de 2000.
+O primeiro oficial mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, e o segundo preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR ENGEL [número], [nome], verificada em 1 de Dezembro de 2000.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Dezembro de 2000.
 

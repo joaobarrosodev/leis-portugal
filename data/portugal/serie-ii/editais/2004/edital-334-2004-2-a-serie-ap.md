@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Edital n.º 334/2004 (2.ª série) - AP. - Dr. Armando França Rodrigues Alves, 
 
 Faz público, em cumprimento do disposto no artigo 91.º, n.º 1, da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, conjugado com o disposto no artigo 118.º, n.º 1, do [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, que, cumpridas as formalidades exigidas pelo Código de Procedimento Administrativo, a Assembleia Municipal de Ovar, na sua reunião ordinária realizada no dia 12 de Março de 2004, aprovou, sob proposta da Câmara Municipal, ao abrigo do estabelecido nos artigos 53.º, n.º 2, alíneas a) e e), e 64.º, n.º 6, alínea a), da [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, o Regulamento Municipal de Inspecção de Ascensores, Monta-Cargas, Escadas Mecânicas e Tapetes Rolantes e tabela de taxas, o qual foi publicado no apêndice n.º 176 ao Diário da República, 2.ª série, n.º 273, de 25 de Novembro de 2003, e que se dá aqui por inteiramente reproduzido.
 
-E para constar se passou este e outros de igual teor que vão ser afixados nos lugares de estilo e ainda publicados nos jornais Jornal de Ovar, João Semana, Praça Pública, Tribuna Press, A Voz de Esmoriz, O Povo de Cortegaça, O Jornal de Válega e Jornal de Notícias.
+E para constar se passou este e outros de igual teor que vão ser afixados nos lugares de estilo e ainda publicados nos jornais Jornal de Ovar, [nome], Praça Pública, Tribuna Press, A Voz de Esmoriz, O Povo de Cortegaça, O Jornal de Válega e Jornal de Notícias.
 
 E eu, (Assinatura ilegível), chefe de repartição, substituta legal do director do Departamento Administrativo e Financeiro, o subscrevi.
 

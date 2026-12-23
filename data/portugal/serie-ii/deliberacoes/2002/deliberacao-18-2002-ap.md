@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 18/2002 - AP. - Por deliberação do conselho de administração de 22 de Outubro de 2001:
 
-Dr.ª Maria José Narciso Reis Goes, assistente de medicina interna, do quadro do Subgrupo Hospitalar Capuchos e Desterro - autorizada a passagem ao regime de dedicação exclusiva, com horário acrescido, quarenta e duas horas semanais, com efeitos a 1 de Novembro de 2001.
+Dr.ª [nome], assistente de medicina interna, do quadro do Subgrupo Hospitalar Capuchos e Desterro - autorizada a passagem ao regime de dedicação exclusiva, com horário acrescido, quarenta e duas horas semanais, com efeitos a 1 de Novembro de 2001.
 
 27 de Novembro de 2001. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

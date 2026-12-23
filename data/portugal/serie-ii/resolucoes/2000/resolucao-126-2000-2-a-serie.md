@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,15 +117,15 @@ Assim:
 
 Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1.º Nomear vogais executivos do conselho de administração do Instituto das Estradas de Portugal - IEP o arquitecto Guilherme Luís Faria Câncio Martins e o licenciado Rui Filipe de Moura Gomes.
+1.º Nomear vogais executivos do conselho de administração do Instituto das Estradas de Portugal - IEP o arquitecto [nome] e o licenciado [nome].
 
-2.º Nomear administrador-delegado e vogal executivo do conselho de administração do Instituto para a Construção Rodoviáriar - ICOR, respectivamente, o arquitectoGuilherme Luís Faria Câncio Martins e o licenciado Rui Filipe de Moura Gomes.
+2.º Nomear administrador-delegado e vogal executivo do conselho de administração do Instituto para a Construção Rodoviáriar - ICOR, respectivamente, o arquitectoGuilherme [nome] e o licenciado [nome].
 
-3.º Nomear vogais executivos do conselho de administração do Instituto para a Conservação e Exploração da Rede Rodoviária - ICERR o arquitecto Guilherme Luís Faria Câncio Martins e o licenciado Rui Filipe de Moura Gomes.
+3.º Nomear vogais executivos do conselho de administração do Instituto para a Conservação e Exploração da Rede Rodoviária - ICERR o arquitecto [nome] e o licenciado [nome].
 
 4.º Os ora nomeados exercem as suas funções em regime de acumulação, nos termos do artigo 7.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, e da [Resolução do Conselho de Ministros n.º 29/89](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/29-1989-618336), de 26 de Agosto, auferindo por esse facto uma remuneração adicional a fixar por despacho conjunto dos Ministros das Finanças e do Equipamento Social.
 
-5.º Para os efeitos dos números anteriores, o licenciado Rui Filipe de Moura Gomes é requisitado aos CTT - Correios de Portugal, S. A.
+5.º Para os efeitos dos números anteriores, o licenciado [nome] é requisitado aos CTT - Correios de Portugal, S. A.
 
 6.º A presente resolução produz efeitos a partir de 1 de Setembro de 2000.
 

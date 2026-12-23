@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Declara-se que fica sem efeito a inclusão do subscritor abaixo referido, na res
 
 [Aviso n.º 19399/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/19399-2026-1154310760) (DR n.º 150, 2.ª série, de 5 de agosto de 2026)
 
-José Paulo Pacheco de Sales Luís, Professor Catedrático da Faculdade de Medicina Veterinária da Universidade de Lisboa.
+[nome], Professor Catedrático da Faculdade de Medicina Veterinária da Universidade de Lisboa.
 
 31-08-2026. - A Diretora Adjunta, Ana Brígida Nunes.
 

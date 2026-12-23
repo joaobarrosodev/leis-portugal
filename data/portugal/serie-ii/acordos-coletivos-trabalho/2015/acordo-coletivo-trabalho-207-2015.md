@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Acordo Coletivo de Empregador Público entre a Junta de Freguesia de Sarnadas de Ródão e o Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos
 
-Acordo coletivo de empregador público, sobre duração e organização do tempo de trabalho, celebrado entre a Junta de Freguesia de Sarnadas de Ródão, representada pelo Presidente da Junta de Freguesia, Sr. Vergílio Jorge Pires, e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado pelos Srs. José Alberto Valente Rocha e Guilhermina Maria Homem Bispo Leite Marques, dirigentes nacionais do STAL na qualidade de mandatários.
+Acordo coletivo de empregador público, sobre duração e organização do tempo de trabalho, celebrado entre a Junta de Freguesia de Sarnadas de Ródão, representada pelo Presidente da Junta de Freguesia, Sr. [nome], e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado pelos Srs. [nome], dirigentes nacionais do STAL na qualidade de mandatários.
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -567,15 +569,15 @@ Sarnadas de Ródão, aos 5 dias do mês de janeiro de 2015.
 
 Pelo Empregador Público:
 
-O Presidente da Junta de Freguesia, Vergílio Jorge Pires.
+O Presidente da Junta de Freguesia, [nome].
 
 Pela Associação Sindical:
 
 Pelo Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-José Alberto Valente Rocha, Dirigente Nacional do STAL, na qualidade de mandatário.
+[nome], Dirigente Nacional do STAL, na qualidade de mandatário.
 
-Guilhermina Maria Homem Bispo Leite Marques, Dirigente Nacional do STAL, na qualidade de mandatário.
+[nome], Dirigente Nacional do STAL, na qualidade de mandatário.
 
 Depositado em 26 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 127/2015, a fl. 51 do livro n.º 1.
 

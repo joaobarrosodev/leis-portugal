@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -260,6 +262,6 @@ f) Assegurar a arrecadação da receita e a emissão das faturas decorrentes da 
 
 A presente alteração produz efeitos no primeiro dia útil subsequente à sua publicitação no Diário da República.
 
-7 de julho de 2025. - O Presidente da Câmara João Francisco Efigénio Palma.
+7 de julho de 2025. - O Presidente da Câmara [nome].
 
 319275622

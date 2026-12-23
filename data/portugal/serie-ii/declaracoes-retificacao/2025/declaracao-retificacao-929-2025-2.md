@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter saído com inexatidão o [Aviso n.º 23916/2025/2](https://diariodarepub
 
 Onde se lê:
 
-«Carlos Manuel Brito Palma, em regime de substituição Chefe de Finanças Adjunto nível 2, do Serviço de Finanças Aljustrel, por vacatura do lugar, em regime de acumulação com o cargo de Chefe de Finanças nível 2 do Serviço de Finanças de Castro Verde, com efeitos a 01-09-2025.»
+«[nome], em regime de substituição Chefe de Finanças Adjunto nível 2, do Serviço de Finanças Aljustrel, por vacatura do lugar, em regime de acumulação com o cargo de Chefe de Finanças nível 2 do Serviço de Finanças de Castro Verde, com efeitos a 01-09-2025.»
 
 deve ler-se:
 
-«Carlos Manuel Brito Palma, em regime de substituição Chefe de Finanças Adjunto nível 2, do Serviço de Finanças Aljustrel, por vacatura do lugar, em regime de acumulação com o cargo de Chefe de Finanças Adjunto nível 2 do Serviço de Finanças de Castro Verde, com efeitos a 01-09-2025.»
+«[nome], em regime de substituição Chefe de Finanças Adjunto nível 2, do Serviço de Finanças Aljustrel, por vacatura do lugar, em regime de acumulação com o cargo de Chefe de Finanças Adjunto nível 2 do Serviço de Finanças de Castro Verde, com efeitos a 01-09-2025.»
 
 1 de outubro de 2025. - A Diretora de Serviços, Maria João Rocha.
 

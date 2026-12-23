@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,4 +92,4 @@ Deliberação n.º 1729/2002 - AP. - Por deliberação do conselho de administra
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2002/09/203120000/0002700027.pdf)
 
-12 de Julho de2002. - O Administrador-Delegado, António Marques Violante.
+12 de Julho de2002. - O Administrador-Delegado, [nome].

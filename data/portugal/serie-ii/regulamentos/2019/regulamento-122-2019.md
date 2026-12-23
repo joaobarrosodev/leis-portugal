@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,7 +174,7 @@ i) O Comandante da Polícia de Segurança Pública;
 
 j) Um representante dos Serviços de Proteção Civil,
 
-k) O Comandante dos Bombeiros Voluntários de Moura;
+k) O Comandante dos Bombeiros Voluntários [nome];
 
 l) Um representante do Sindicato dos Trabalhadores da Administração Local;
 
@@ -186,13 +188,13 @@ p) Um representante do DICAD-Divisão de Intervenção nos Comportamentos Aditiv
 
 q) Um representante do Centro de Saúde de Moura;
 
-r) Um representante da Moura Salúquia-Associação de Mulheres do Concelho de Moura;
+r) Um representante da [nome] do Concelho de Moura;
 
 s) Um representante da APPACDM;
 
-t) Um representante da Unidade de Cuidados Continuados Integrados de Moura;
+t) Um representante da Unidade de Cuidados Continuados Integrados [nome];
 
-u) Um representante do Instituto de Segurança Social, I. P. Beja-SLAS Moura;
+u) Um representante do Instituto de Segurança Social, [nome];
 
 v) Um representante da Comissão da Proteção de Crianças e Jovens;
 
@@ -206,19 +208,19 @@ III. Escola Secundária de Moura
 
 x) Um conjunto de cidadãos de reconhecida idoneidade, designados pela Assembleia Municipal:
 
-I. Francisco Manuel Canudo Sena
+[nome]
 
-II. Joaquim Mário da Silva Ferreira
+II. [nome]
 
-III. José Francisco Lúcio Galego
+III. [nome]
 
-IV. António Domingos Combadão Ramalho
+IV. [nome]
 
-V. Francisco Correia Farinho
+[nome]
 
-VI. Antónia de Jesus Vilar Baião
+VI. [nome]
 
-VII. Rui Manuel Ramalho Almeida
+VII. [nome]
 
 2 - O Presidente da Câmara pode ser substituído no Conselho nos termos da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:203043629:por
 title: Portaria n.º 746/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, 2.ª classe, à Major Ana Margarida Martins da Costa
+summary: Louvor e concessão da Medalha da Defesa Nacional, 2.ª classe, à Major [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ validation:
 
 # Portaria n.º 746/2022
 
-Louvo, por proposta do Diretor-Geral de Recursos da Defesa Nacional, a Major de Transmissões, NIM 16272696, Ana Margarida Martins da Costa, pela elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais demonstradas ao longo dos últimos quatro anos, no exercício do cargo de diretora da Estação Comunicações Satélite Ibéria NATO (EINATO).
+Louvo, por proposta do Diretor-Geral de Recursos da Defesa Nacional, a Major de Transmissões, NIM [número], [nome], pela elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais demonstradas ao longo dos últimos quatro anos, no exercício do cargo de diretora da Estação Comunicações Satélite Ibéria NATO (EINATO).
 
-Ao longo de toda a sua comissão na EINATO, a Major Ana Costa evidenciou um extraordinário desempenho, fruto da sua excelente capacidade de trabalho, objetividade, bom senso, disciplina e um elevado sentido de organização e análise, qualidades fundamentais no cargo de comandante de uma estação de satélite, a que acresce um profundo conhecimento em áreas como as comunicações de Satélite, a administração de pessoal, de infraestruturas, de logística e de segurança.
+Ao longo de toda a sua comissão na EINATO, a Major [nome] evidenciou um extraordinário desempenho, fruto da sua excelente capacidade de trabalho, objetividade, bom senso, disciplina e um elevado sentido de organização e análise, qualidades fundamentais no cargo de comandante de uma estação de satélite, a que acresce um profundo conhecimento em áreas como as comunicações de Satélite, a administração de pessoal, de infraestruturas, de logística e de segurança.
 
 Militar extremamente metódica, cuidadosa, atenta e com uma elevada capacidade de trabalho, durante toda a sua comissão foi considerada um elemento de grande valia para o planeamento e condução das diversas operações da EINATO e da NATO Communications and Information Agency destacando-se no acompanhamento das diversas reuniões no âmbito da Aliança Atlântica e a disponibilidade para prestar todo o apoio, quer aos seus subordinados, quer aos seus superiores, considerando-se assim como uma militar voluntariosa e proativa, mantendo todos os seus subordinados motivados e em segurança, mesmo em tempos de pandemia, tomando as devidas precauções e mantendo a EINATO em ambiente seguro, garantindo sempre a sua operacionalidade.
 
-Possuidora de conhecimentos técnicos e inexcedível vontade de bem servir, a Major Ana Costa constituiu-se uma referência para todos os elementos da EINATO a par de uma conduta que denota relevantes qualidades pessoais e que é um exemplo de sã camaradagem, patenteado na forma natural como cultiva e mantém as suas relações pessoais, promotoras de um ambiente de trabalho saudável, granjeando assim a estima, consideração e respeito de todos os que com ela privam.
+Possuidora de conhecimentos técnicos e inexcedível vontade de bem servir, a Major [nome] constituiu-se uma referência para todos os elementos da EINATO a par de uma conduta que denota relevantes qualidades pessoais e que é um exemplo de sã camaradagem, patenteado na forma natural como cultiva e mantém as suas relações pessoais, promotoras de um ambiente de trabalho saudável, granjeando assim a estima, consideração e respeito de todos os que com ela privam.
 
-Pelas razões expostas, manifesto o meu reconhecimento público pelas excecionais qualidades pessoais e profissionais evidenciadas pela Major Ana Costa no desempenho das suas funções, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional através da EINATO.
+Pelas razões expostas, manifesto o meu reconhecimento público pelas excecionais qualidades pessoais e profissionais evidenciadas pela Major [nome] no desempenho das suas funções, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional através da EINATO.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea b) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e da Medalha Comemorativa das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Defesa Nacional de 2.ª classe à Major de Transmissões, NIM 16272696, Ana Margarida Martins da Costa.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea b) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e da Medalha Comemorativa das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Defesa Nacional de 2.ª classe à Major de Transmissões, NIM [número], [nome].
 
 27 de outubro de 2022. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

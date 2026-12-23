@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2310236:por
 title: Deliberação n.º 489/2009
 short_title: null
-summary: Autoriza o regime de trabalho de horário acrescido a Ana Luísa de Oliveira Conde
+summary: Autoriza o regime de trabalho de horário acrescido a [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação de 30/12/2008 do Conselho Directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.:
 
-Enfermeira Chefe, Ana Luísa de Oliveira Conde, a exercer funções no Centro de Saúde de Torres Novas, autorizada a prorrogação do regime de trabalho de horário acrescido, com início em 01/01/2009 e termo a 30/06/2009.
+Enfermeira Chefe, [nome], a exercer funções no Centro de Saúde de Torres Novas, autorizada a prorrogação do regime de trabalho de horário acrescido, com início em 01/01/2009 e termo a 30/06/2009.
 
 5 de Fevereiro de 2009. - O Director de Serviços de Administração Geral, Carlos Manuel Marques Ferreira.

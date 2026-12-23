@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Visando prosseguir esse objetivo, na sequência de reuniões entre a Câmara Mun
 
 A outorga deste ACEEP pretende ter em vista uma melhor e mais adequada gestão dos Recursos Humanos, bem como a melhoria da qualidade dos serviços prestados às populações e a racionalização dos recursos disponíveis.
 
-Neste sentido, é estabelecido o presente ACEEP entre o Município de Cascais, representado pelo Presidente da Câmara, Carlos Manuel Lavrador de Jesus Carreiras, e a FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos, representada por Jorge Nobre dos Santos e José Joaquim Abraão.
+Neste sentido, é estabelecido o presente ACEEP entre o Município de Cascais, representado pelo Presidente da Câmara, Carlos Manuel Lavrador de Jesus Carreiras, e a FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos, representada por [nome].
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -566,9 +568,9 @@ Pela Associação Sindical:
 
 Pela FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos:
 
-Jorge Nobre dos Santos, Secretário-Geral.
+[nome], Secretário-Geral.
 
-José Joaquim Abraão, Vice-Secretário-Geral, na qualidade de mandatário.
+[nome], Vice-Secretário-Geral, na qualidade de mandatário.
 
 Depositado em 11 de janeiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 30/2016, a fls. 7 do Livro n.º 2.
 

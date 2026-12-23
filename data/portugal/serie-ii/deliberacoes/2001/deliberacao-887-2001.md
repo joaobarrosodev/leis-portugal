@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ Deliberação n.º 887/2001. - Por deliberação do conselho de administração 
 
 ... Valores
 
-1.º José Alberto Rogeiro Roseta Duarte ....... 15,46
+1.º [nome] ....... 15,46
 
-2.º Isabel Maria da Silva Figueiredo Jorge ... 14,2
+2.º [nome] ... 14,2
 
 Da presente lista, nos termos legais, há direito a recurso.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Delegação de competências
 
-I - No âmbito do Decreto-Lei n.º.22/2012, de 30 de janeiro, da Portaria n.º.157/2012, de 22 de maio, nos termos dos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, o Conselho Diretivo delibera delegar nos diretores do Departamento de Saúde Pública e Planeamento, do Departamento de Contratualização, do Departamento de Gestão e Administração Geral e na Coordenadora do Gabinete de Instalações e Equipamentos, respetivamente, Dra. Filomena Maria Micaela Oliveira Araújo, Dr. António Armando Sousa Duarte, Dr. Luís Manuel da Silva Pereira e Arq. Maria Manuela Varela Teles de Macedo e Sousa, as competências e concede-se as autorizações para a prática dos seguintes atos:
+I - No âmbito do Decreto-Lei n.º.22/2012, de 30 de janeiro, da Portaria n.º.157/2012, de 22 de maio, nos termos dos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, o Conselho Diretivo delibera delegar nos diretores do Departamento de Saúde Pública e Planeamento, do Departamento de Contratualização, do Departamento de Gestão e Administração Geral e na Coordenadora do Gabinete de Instalações e Equipamentos, respetivamente, Dra. [nome], Dr. [nome], Dr. [nome]. [nome], as competências e concede-se as autorizações para a prática dos seguintes atos:
 
 1 - No âmbito da gestão de recursos humanos:
 

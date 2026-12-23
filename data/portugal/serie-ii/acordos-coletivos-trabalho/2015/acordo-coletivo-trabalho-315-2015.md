@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Acordo coletivo de trabalho n.º 315/2015
 
-Acordo Coletivo de Entidade Empregadora Pública entre o Município de Évora, pessoa coletiva de direito público, n.º 504828576, representada por Carlos Pinto de Sá, que outorga na qualidade de Presidente da Câmara e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, pessoa coletiva de direito público, n.º 500912742 representada por Vítor Manuel Carrasco e por José Manuel Batista Leitão, que outorgam na qualidade de membros da Direção Nacional do STAL, mandatados para o efeito.
+Acordo Coletivo de Entidade Empregadora Pública entre o Município de Évora, pessoa coletiva de direito público, n.º [número], representada por [nome], que outorga na qualidade de Presidente da Câmara e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, pessoa coletiva de direito público, n.º [número] representada por [nome] e por [nome], que outorgam na qualidade de membros da Direção Nacional do STAL, mandatados para o efeito.
 
 ### Capítulo I — Âmbito e Vigência
 
@@ -370,9 +372,9 @@ Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Vítor Manuel Carrasco (membro da Direção Nacional do STAL, mandatado para o efeito).
+[nome] (membro da Direção Nacional do STAL, mandatado para o efeito).
 
-José Manuel Batista Leitão (membro da Direção Nacional do STAL, mandatado para o efeito).
+[nome] (membro da Direção Nacional do STAL, mandatado para o efeito).
 
 Depositado em 20 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 310/2015, a fls. 75 do livro n.º 1.
 

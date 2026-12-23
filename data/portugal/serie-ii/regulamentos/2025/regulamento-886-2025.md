@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ O presente regulamento destina-se à definição de critérios de atribuição e
 
 ###### Artigo 2.º — Âmbito
 
-O Cartão Lagoa+ Saúde destina-se a apoiar os idosos com mais de 65 anos ou indivíduos com idade igual ou superior a 45 anos portadores de deficiência com um grau de invalidez igual ou superior a 70 % de incapacidade ou mobilidade reduzida, economicamente mais carenciados que, por falta de meios, estão impossibilitados de terem acesso a uma situação financeira mais digna e que sejam residentes na Cidade de Lagoa há pelo menos 3 anos.
+O Cartão Lagoa+ Saúde destina-se a apoiar os idosos com mais de 65 anos ou indivíduos com idade igual ou superior a 45 anos portadores de deficiência com um grau de invalidez igual ou superior a 70 % de incapacidade ou mobilidade reduzida, economicamente mais carenciados que, por falta de meios, estão impossibilitados de terem acesso a uma situação financeira mais digna e que sejam residentes na [morada] há pelo menos 3 anos.
 
 ###### Artigo 3.º — Beneficiários
 

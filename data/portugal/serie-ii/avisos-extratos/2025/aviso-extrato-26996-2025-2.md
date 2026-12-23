@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -108,20 +110,20 @@ Assistente técnico:
 
 | Nome | Posição remuneratória | Nível remuneratório | Data de produção de efeitos |
 | --- | --- | --- | --- |
-| Ana Filipa Sá Correia Carvalho | 3.ª | 9 | 01/11/2024 |
-| Henrique Miguel Bessa Vieira | 2.ª | 8 | 01/02/2025 |
+| [nome] | 3.ª | 9 | 01/11/2024 |
+| [nome] | 2.ª | 8 | 01/02/2025 |
 
 Técnico Superior:
 
 | Nome | Posição remuneratória | Nível remuneratório | Data de produção de efeitos |
 | --- | --- | --- | --- |
-| Abílio Manuel Pires Fidalgo | 1.ª | 16 | 01/01/2025 |
-| António José Rodrigues Guiomar Cano de Brito | 1.ª | 16 | 01/04/2024 |
-| Carla Gisela da Cruz e Silva | 10.ª | 45 | 06/01/2022 |
-| Helena Filipa Ferreira Silva | Entre a 3.ª e 4.ª | 28 | 01/01/2025 |
-| Maria Francisca Magalhães Pavia Cumbre da Costa Lima | Entre a 2.ª e 3.ª | 24 | 01/04/2024 |
-| Sandra Maria Melo dos Santos Caldas | 4.ª | 23 | 01/11/2021 |
-| Jorge Humberto da Fonseca Freitas Dias | 8.ª | 39 | 01/04/2021 |
+| [nome] | 1.ª | 16 | 01/01/2025 |
+| [nome] | 1.ª | 16 | 01/04/2024 |
+| [nome] | 10.ª | 45 | 06/01/2022 |
+| [nome] | Entre a 3.ª e 4.ª | 28 | 01/01/2025 |
+| [nome] | Entre a 2.ª e 3.ª | 24 | 01/04/2024 |
+| [nome] | 4.ª | 23 | 01/11/2021 |
+| [nome] | 8.ª | 39 | 01/04/2021 |
 
 > Retificado pelo/a [Declaração de Retificação n.º 19/2026/2 - Diário da República n.º 5/2026, Série II de 2026-01-08](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/19-2026-1001066499), com efeitos a partir de 2025-10-28.
 

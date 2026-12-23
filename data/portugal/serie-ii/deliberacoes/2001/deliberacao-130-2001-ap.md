@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 130/2001 - AP. - Por deliberação do conselho de administração do Instituto Português de Oncologia de Francisco Gentil, Centro Regional do Porto, de 30 de Novembro de 2000, no uso de competências delegadas:
 
-Paula Maria Rodrigues Ramos Genésio, técnica de 1.ª classe de radioterapia do quadro de pessoal deste Centro - autorizada a sua passagem ao regime especial de trabalho a tempo parcial com a duração de vinte e quatro horas semanais, nos termos do artigo 74.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro, com efeitos a partir de 1 de Dezembro de 2000.
+[nome], técnica de 1.ª classe de radioterapia do quadro de pessoal deste Centro - autorizada a sua passagem ao regime especial de trabalho a tempo parcial com a duração de vinte e quatro horas semanais, nos termos do artigo 74.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro, com efeitos a partir de 1 de Dezembro de 2000.
 
 14 de Dezembro de 2000. - O Administrador-Delegado, Manuel Andrade.

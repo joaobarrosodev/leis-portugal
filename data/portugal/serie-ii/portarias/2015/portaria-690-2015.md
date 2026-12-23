@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 A Misericórdia de Viseu terá sido fundada em 1510, ou nos anos imediatamente anteriores, não sendo impossível que ainda date do bispado do Cardeal de Alpedrinha. A construção da igreja é igualmente de datação incerta, podendo a atual edificação seiscentista ter substituído um templo anterior. Certo é que a magnífica fachada rocaille, o elemento de maior destaque do conjunto, resulta das grandes obras iniciadas em 1775, prolongadas até ao século XIX, que devem ser compreendidas no contexto da renovação urbana que Viseu conheceu em meados do século XVIII.
 
-Desenvolvida num único plano, a fachada da Misericórdia, onde sobressai o portal, encimado pela bacia da varanda superior e flanqueado pelas robustas pilastras avançadas que a suportam, assemelha-se à frontaria de um palácio barroco, sendo possível cotejá-la com diversas casas senhoriais da região de Viseu, Aveiro e Guarda, apesar da presença de duas imponentes torres sineiras que projetam o edifício na vertical. Os pormenores decorativos que, por sua vez, aproximam esta obra com a da Igreja de Nossa Senhora dos Remédios de Lamego, constituem, juntamente com a estrutura chã à qual foram apostos, testemunho do forte ecletismo da arquitetura de Setecentos. O adro sobrelevado que antecede o templo e o escadório de acesso terão sido desenhados e executados em 1749, pelo pedreiro António de Almeida.
+Desenvolvida num único plano, a fachada da Misericórdia, onde sobressai o portal, encimado pela bacia da varanda superior e flanqueado pelas robustas pilastras avançadas que a suportam, assemelha-se à frontaria de um palácio barroco, sendo possível cotejá-la com diversas casas senhoriais da região de Viseu, Aveiro e Guarda, apesar da presença de duas imponentes torres sineiras que projetam o edifício na vertical. Os pormenores decorativos que, por sua vez, aproximam esta obra com a da Igreja de Nossa Senhora dos Remédios de Lamego, constituem, juntamente com a estrutura chã à qual foram apostos, testemunho do forte ecletismo da arquitetura de Setecentos. O adro sobrelevado que antecede o templo e o escadório de acesso terão sido desenhados e executados em 1749, pelo pedreiro [nome].
 
 O interior, de nave única, com panos murários rasgados por portas e janelas de sacada com balaustrada, abriga altares e retábulos já neoclássicos, de talha dourada e policromada, remontando às intervenções ocorridas ao longo do século XIX. Do conjunto do património integrado merecem destaque a apurada obra de cantaria do arco cruzeiro, bem como o púlpito, a tribuna e o coro-alto, e ainda o órgão barroco, notável peça de talha e mármore fingido proveniente do desaparecido convento franciscano de Santo António do Mançorim.
 

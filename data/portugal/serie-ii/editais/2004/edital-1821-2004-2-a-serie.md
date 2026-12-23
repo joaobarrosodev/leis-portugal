@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,13 +100,13 @@ validation:
 
 # Edital n.º 1821/2004 (2.ª série)
 
-Edital n.º 1821/2004 (2.ª série). - 1 - Faz-se público que, por deliberação do conselho directivo de 26 de Maio de 2004, no uso de competência própria, nos termos do n.º 1 do artigo 4.º do Decreto-lei n.º 166/92, de 5 de Agosto, conjugado com a alínea i) do artigo 23.º do [Despacho Normativo n.º 13/2000](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/13-2000-402683), de 16 de Fevereiro, e dos artigos 15.º e seguintes do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, no seguimento da proposta do Conselho científico de 24 de Maio de 2004, se encontra aberto, pelo prazo de 30 dias contínuos a contar da data da publicação do presente edital no Diário da República, concurso documental interno geral para provimento de uma vaga de professor-adjunto do quadro da Escola Superior de Enfermagem de Artur Ravara, aprovado pela [Portaria n.º 744/98](https://diariodarepublica.pt/dr/detalhe/portaria/744-1998-242183), de 12 de Setembro.
+Edital n.º 1821/2004 (2.ª série). - 1 - Faz-se público que, por deliberação do conselho directivo de 26 de Maio de 2004, no uso de competência própria, nos termos do n.º 1 do artigo 4.º do Decreto-lei n.º 166/92, de 5 de Agosto, conjugado com a alínea i) do artigo 23.º do [Despacho Normativo n.º 13/2000](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/13-2000-402683), de 16 de Fevereiro, e dos artigos 15.º e seguintes do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, no seguimento da proposta do Conselho científico de 24 de Maio de 2004, se encontra aberto, pelo prazo de 30 dias contínuos a contar da data da publicação do presente edital no Diário da República, concurso documental interno geral para provimento de uma vaga de professor-adjunto do quadro da Escola Superior de Enfermagem de [nome], aprovado pela [Portaria n.º 744/98](https://diariodarepublica.pt/dr/detalhe/portaria/744-1998-242183), de 12 de Setembro.
 
 2 - O concurso é aberto para a área das Ciências de Enfermagem, na vertente de Fundamentos de Enfermagem e serão admitidos os candidatos que se encontrem nas condições previstas no artigo 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
 3 - O conteúdo funcional é o descrito no n.º 4 do artigo 3.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
-4 - O requerimento a solicitar admissão ao concurso é dirigido ao presidente do conselho directivo da Escola Superior de Enfermagem de Artur Ravara, entregue pessoalmente no serviço de pessoal desta Escola ou remetido pelo correio, em carta registada e com aviso de recepção, para a referida Escola, Avenida de D. João II, lote 4.69-01, Parque das Nações, 1990-096 Lisboa, dele constando:
+4 - O requerimento a solicitar admissão ao concurso é dirigido ao presidente do conselho directivo da Escola Superior de Enfermagem de [nome], entregue pessoalmente no serviço de pessoal desta Escola ou remetido pelo correio, em carta registada e com aviso de recepção, para a referida Escola, Avenida de D. João II, lote 4.69-01, Parque das Nações, 1990-096 Lisboa, dele constando:
 
 a) Nome completo;
 
@@ -202,19 +204,19 @@ OE = outras experiências relevantes [critério referenciado na alínea j) do n.
 
 9 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Isabel Carvalho Beato Ferraz Pereira, professora-coordenadora da Escola Superior de Enfermagem de Artur Ravara.
+Presidente - [nome], professora-coordenadora da Escola Superior de Enfermagem de [nome].
 
 Vogais efectivos:
 
-Maria Gabriela Mouga Fernandes, professora-adjunta da Escola Superior de Enfermagem de Artur Ravara.
+[nome], professora-adjunta da Escola Superior de Enfermagem de [nome].
 
-Maria Deolinda Antunes da Luz Lopes Dias Maurício, professora-adjunta da Escola Superior de Enfermagem de Artur Ravara.
+[nome], professora-adjunta da Escola Superior de Enfermagem de [nome].
 
 Vogais suplentes:
 
-Joaquim Paulo Cabral de Oliveira, professor-coordenador da Escola Superior de Enfermagem de Artur Ravara.
+[nome], professor-coordenador da Escola Superior de Enfermagem de [nome].
 
-Elisa Maria Bernardo Garcia, professora-coordenadora da Escola Superior de Enfermagem de Artur Ravara.
+Elisa Maria Bernardo Garcia, professora-coordenadora da Escola Superior de Enfermagem de [nome].
 
 O 1.º vogal efectivo substitui o presidente nas suas faltas e impedimentos.
 

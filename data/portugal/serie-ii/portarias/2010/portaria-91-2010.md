@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2013989:por
 title: Portaria n.º 91/2010
 short_title: null
-summary: Nomeia o CAP/PILAV Luís Carlos Frutuoso da Silva no cargo de oficial para intercâmbio, treino e formação junto da
-  Força Aérea Belga
+summary: Nomeia o CAP/PILAV [nome] no cargo de oficial para intercâmbio, treino e formação junto da Força Aérea Belga
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior da Força Aérea, nos termos do artigo 2.º do [Decreto-Lei n.º 172/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2000-336153), de 8 de Agosto, e do artigo 8.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, conjugado com o despacho n.º 276/2007, de 10 de Dezembro, dos Ministros das Finanças e Administração Pública e da Defesa Nacional:
 
-1.º Nomear o CAP/PILAV (111452-C) Luís Carlos Frutuoso da Silva no cargo de oficial para intercâmbio, treino e formação junto da Força Aérea Belga, em substituição do CAP/PILAV (106137-C) Afonso Miguel dos Santos Gaiolas, que cessou as suas funções em 31 de Setembro de 2008 e que fica, pela presente portaria, exonerado.
+1.º Nomear o CAP/PILAV ([número]) [nome] no cargo de oficial para intercâmbio, treino e formação junto da Força Aérea Belga, em substituição do CAP/PILAV ([número]) [nome], que cessou as suas funções em 31 de Setembro de 2008 e que fica, pela presente portaria, exonerado.
 
 2.º A presente portaria produz efeitos desde 1 de Setembro de 2009.
 

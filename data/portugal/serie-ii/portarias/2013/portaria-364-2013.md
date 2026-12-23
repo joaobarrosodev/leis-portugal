@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,49 +94,49 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), após despacho conjunto n.º 7178/2013, de 24 de maio, do Ministro de Estado e das Finanças e do Ministro da Defesa Nacional, promover por diuturnidade ao posto de segundo-tenente, em conformidade com o previsto na alínea e) do artigo 216.º do mesmo estatuto, os guardas-marinhas da classe de Marinha:
 
-20106, Rui Miguel Aleixo Miguel Cândido.
+[número], [nome].
 
-20906, Tiago José Mendes Lança.
+[número], [nome].
 
-20306, Rui Miguel Santos Esteves.
+[número], [nome].
 
-20606, Hugo Daniel Almeida de Melo.
+[número], [nome].
 
-24005, Marcos André Patronilho Duarte.
+[número], [nome].
 
-21706, João dos Santos Guerreiro.
+[número], [nome].
 
-24006, Tiago Filipe de Carvalho Correia.
+[número], [nome].
 
-25105, Luís António Cuco de Jesus.
+[número], [nome].
 
-24505, João Manuel Cruz Lourenço.
+[número], [nome].
 
-25505, Bruno Miguel Tristão de Brito.
+[número], [nome].
 
-23905, Ana Sofia Bouca Junqueiro Vilas.
+[número], [nome].
 
-22806, Tiago Filipe das Chagas Fernandes.
+[número], [nome].
 
-25705, Ricardo Alexandre de Sousa Nunes.
+[número], [nome].
 
-22906, Vilma Maria Gaspar Amigo.
+[número], [nome].
 
-23006, João Samuel Pereira David.
+[número], [nome].
 
-22606, Bruno José da Cunha Teixeira.
+[número], [nome].
 
-24506, Marlene do Nascimento Góis.
+[número], [nome].
 
-21906, Renato Pinto Rosa Casimiro Gronita.
+[número], [nome].
 
-23606, Cátia Sofia de Jesus Pacheco.
+[número], [nome].
 
-23906, Marta Filipa Gonçalves Simões.
+[número], [nome].
 
 (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 56.º e 227.º do mencionado estatuto, a contar de 1 de janeiro de 2013, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos daquele estatuto. As promoções produzem efeitos remuneratórios no dia seguinte ao da publicação da presente portaria, nos termos da alínea a) do n.º 7 do artigo 35.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro, ficando colocados na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da 21905, segundo-tenente da classe de Marinha Sofia Alexandre dos Santos.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da [número], segundo-tenente da classe de Marinha [nome].
 
 5 de junho de 2013. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

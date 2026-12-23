@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:905324684:por
 title: Regulamento n.º 174/2025
 short_title: null
-summary: Aprova o regulamento de utilização, funcionamento e cedência do auditório Dr. Emídio Ribeiro do Centro de Animação
-  Turística do Município de Terras de Bouro sito na Vila do Gerês.
+summary: Aprova o regulamento de utilização, funcionamento e cedência do auditório Dr. [nome] do Município de Terras de Bouro
+  sito na Vila do Gerês.
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,17 +102,17 @@ validation:
 
 # Regulamento n.º 174/2025
 
-Manuel João Sampaio Tibo, Presidente da Câmara Municipal de Terras de Bouro, em cumprimento do disposto na alínea t) do n.º 1 do artigo 35.º conjugado com o artigo 56.º da Lei n.º 75/5013, de 12 de setembro, torna público que a Câmara Municipal, na sua reunião ordinária realizada no dia 10 de maio de 2024 e a Assembleia Municipal, em sessão de 28 de junho de 2024, ao abrigo das competências que lhe são cometidas em matéria regulamentar, previstas na alínea k) do n.º 1 do artigo 33.º conjugado com a alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovaram o Regulamento de utilização, funcionamento e cedência do auditório Dr. Emídio Ribeiro do Centro de Animação Turística do Município de Terras de Bouro sito na Vila do Gerês, que a seguir se publica.
+Manuel João Sampaio Tibo, Presidente da Câmara Municipal de Terras de Bouro, em cumprimento do disposto na alínea t) do n.º 1 do artigo 35.º conjugado com o artigo 56.º da Lei n.º 75/5013, de 12 de setembro, torna público que a Câmara Municipal, na sua reunião ordinária realizada no dia 10 de maio de 2024 e a Assembleia Municipal, em sessão de 28 de junho de 2024, ao abrigo das competências que lhe são cometidas em matéria regulamentar, previstas na alínea k) do n.º 1 do artigo 33.º conjugado com a alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, aprovaram o Regulamento de utilização, funcionamento e cedência do auditório Dr. [nome] do Município de Terras de Bouro sito na Vila do Gerês, que a seguir se publica.
 
 Para constar se lavrou o presente, e outros de igual teor, que vão ser afixados nos lugares de estilo.
 
 23 de janeiro de 2025. - O Presidente da Câmara Municipal, Manuel João Sampaio Tibo.
 
-Regulamento de utilização, funcionamento e cedência do auditório Dr. Emídio Ribeiro do Centro de Animação Turística do Município de Terras de Bouro sito na Vila do Gerês
+Regulamento de utilização, funcionamento e cedência do auditório Dr. [nome] do Município de Terras de Bouro sito na Vila do Gerês
 
 Preâmbulo
 
-O Auditório Dr. Emídio Ribeiro, cuja denominação resultou de uma ilustre homenagem a este geresiano, que teve lugar no dia 20 de outubro de 2010, no âmbito das comemorações do Dia do Município, localiza-se no edifício do Centro de Animação Turística, em pleno coração da Vila do Gerês. Trata-se de um equipamento municipal que se reveste de enorme utilidade, quer pela sua localização privilegiada, quer pela sua utilidade para a dinamização de atividades municipais e privadas com relevantes interesses para a população local.
+O Auditório Dr. Emídio [nome], cuja denominação resultou de uma ilustre homenagem a este geresiano, que teve lugar no dia 20 de outubro de 2010, no âmbito das comemorações do Dia do Município, localiza-se no edifício do Centro de Animação Turística, em pleno coração da Vila do Gerês. Trata-se de um equipamento municipal que se reveste de enorme utilidade, quer pela sua localização privilegiada, quer pela sua utilidade para a dinamização de atividades municipais e privadas com relevantes interesses para a população local.
 
 Este espaço dá um grande input para o desenvolvimento da Vila do Gerês, por se tratar de um espaço dinâmico, agregador e polivalente de promoção e divulgação de atividades culturais no nosso concelho, na área do cinema, teatro, música, dança, leituras ou recitais poéticos, conferências, workshops, debates e colóquios sobre temas científicos ou artísticos e exposições.
 
@@ -118,7 +120,7 @@ Este espaço dá um grande input para o desenvolvimento da Vila do Gerês, por s
 
 Posto isto, considerando que estamos perante um equipamento municipal, cujas potencialidades se pretendem maximizar, será necessário criar um documento que regule as normas de funcionamento, utilização e eventuais cedências daquele espaço.
 
-Nesse desiderato, a Câmara Municipal em cumprimento do disposto nos artigos 112.º e 241.º da Constituição da República Portuguesa, conjugados com a alínea k) do n.º 1 do artigo 33.º, alínea e) do n.º 2 do artigo 23.º e da alínea g) do n.º 1 do artigo 25.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação que estabelece o Regime Jurídico das Autarquias Locais, elaborou o presente Regulamento de Utilização, Funcionamento e Cedência do Auditório Dr. Emídio Ribeiro do Centro de Animação Turística do Município de Terras de Bouro sito na Vila do Gerês, o qual foi sujeito a consulta pública, através da sua publicação no Diário da República, por prazo não inferior a 30 dias, conforme previsto nos artigos 100.º e 101.º do Código do Procedimento Administrativo, anexo à [Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), de 7 de janeiro, na sua atual redação, para recolha de sugestões dos demais interessados, não tendo sido apresentadas quaisquer sugestões pelos interessados.
+Nesse desiderato, a Câmara Municipal em cumprimento do disposto nos artigos 112.º e 241.º da Constituição da República Portuguesa, conjugados com a alínea k) do n.º 1 do artigo 33.º, alínea e) do n.º 2 do artigo 23.º e da alínea g) do n.º 1 do artigo 25.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação que estabelece o Regime Jurídico das Autarquias Locais, elaborou o presente Regulamento de Utilização, Funcionamento e Cedência do Auditório Dr. Emídio [nome] do Centro de Animação Turística do Município de Terras de Bouro sito na Vila do Gerês, o qual foi sujeito a consulta pública, através da sua publicação no Diário da República, por prazo não inferior a 30 dias, conforme previsto nos artigos 100.º e 101.º do Código do Procedimento Administrativo, anexo à [Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), de 7 de janeiro, na sua atual redação, para recolha de sugestões dos demais interessados, não tendo sido apresentadas quaisquer sugestões pelos interessados.
 
 Assim, no uso do poder regulamentar conferido às autarquias locais pelo artigo 241.º da CRP e do estabelecido na alínea k) do n.º 1 do artigo 33.º conjugado com a alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, a Câmara Municipal de Terras de Bouro, em reunião de 10 de maio de 2024 e a Assembleia Municipal, em sessão 28 de junho de 2024, aprovaram o presente regulamento.
 
@@ -130,7 +132,7 @@ Constitui legislação habilitante do presente Regulamento a competência regula
 
 ###### Artigo 2.º — Objeto
 
-1 - O presente Regulamento estabelece as normas de gestão, funcionamento e utilização, do Auditório Dr. Emídio Ribeiro do Centro de Animação Turística sito na Vila do Gerês, propriedade do Município de Terras de Bouro.
+1 - O presente Regulamento estabelece as normas de gestão, funcionamento e utilização, do Auditório Dr. Emídio [nome] do Centro de Animação Turística sito na Vila do Gerês, propriedade do Município de Terras de Bouro.
 
 2 - O Regulamento estabelece ainda as normas relativas à cedência do Auditório a outras entidades.
 
@@ -146,7 +148,7 @@ Constitui legislação habilitante do presente Regulamento a competência regula
 
 ###### Artigo 4.º — Áreas Funcionais
 
-O Auditório Dr. Emídio Ribeiro possui as seguintes áreas funcionais:
+O Auditório Dr. Emídio [nome] possui as seguintes áreas funcionais:
 
 a) Auditório com capacidade para 151 lugares;
 
@@ -162,7 +164,7 @@ f) Cabine para operacionalização e controlo de som e projeção de imagem.
 
 ###### Artigo 5.º — Material de Apoio
 
-1 - O Auditório Dr. Emídio Ribeiro dispõe do seguinte equipamento:
+1 - O Auditório Dr. Emídio [nome] dispõe do seguinte equipamento:
 
 a) 151 Cadeiras Fixas
 

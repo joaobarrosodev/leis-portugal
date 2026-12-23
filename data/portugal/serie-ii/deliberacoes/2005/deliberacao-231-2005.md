@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 231/2005
 
-Deliberação n.º 231/2005. - Na minha ausência por gozo de férias no dia 7 de Fevereiro do ano em curso, e no uso da competência própria, nos termos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, designo a vogal do conselho de direcção licenciada Maria Luísa Baptista Ribeiro Pereira minha substituta legal.
+Deliberação n.º 231/2005. - Na minha ausência por gozo de férias no dia 7 de Fevereiro do ano em curso, e no uso da competência própria, nos termos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, designo a vogal do conselho de direcção licenciada [nome] minha substituta legal.
 
 4 de Fevereiro de 2005. - O Presidente do Conselho de Direcção, João Paulo Barata Catarino Tavares.

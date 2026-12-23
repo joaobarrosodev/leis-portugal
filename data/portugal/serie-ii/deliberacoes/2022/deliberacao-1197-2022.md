@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,67 +97,13 @@ validation:
 
 # Deliberação n.º 1197/2022
 
-Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, na última redação que lhe foi dada pelo [Decreto-Lei n.º 239/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133), de 14 de outubro e tendo em consideração a proposta da Diretora Executiva, Dr.ª Judite Maria Silva Morais Neves do ACES Grande Porto IV - Póvoa de Varzim/Vila do Conde, por deliberação de 1 de julho de 2022 do Conselho Diretivo da ARS do Norte, IP, foi designada, a título excecional, a profissional abaixo identificada como Presidente do Conselho Clínico e de Saúde, pelo período de 3 anos, com efeitos a partir de 1 de junho de 2022, em função de reconhecida competência e experiência profissional para o exercício das funções inerentes ao cargo, conforme nota curricular em anexo:
+Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, na última redação que lhe foi dada pelo [Decreto-Lei n.º 239/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133), de 14 de outubro e tendo em consideração a proposta da Diretora Executiva, Dr.ª [nome] Grande Porto IV - Póvoa de Varzim/Vila do Conde, por deliberação de 1 de julho de 2022 do Conselho Diretivo da ARS do Norte, IP, foi designada, a título excecional, a profissional abaixo identificada como Presidente do Conselho Clínico e de Saúde, pelo período de 3 anos, com efeitos a partir de 1 de junho de 2022, em função de reconhecida competência e experiência profissional para o exercício das funções inerentes ao cargo, conforme nota curricular em anexo:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2022/11/212000000/0011600117.pdf)
 
 Nota Curricular
 
-Vera Mónica Nogueira Pires, nascida em [data].
-
-1 - Habilitações literárias
-
-Desde 2016, licenciatura em Medicina pelo Instituto de Ciências Biomédicas de Abel Salazar da Universidade do Porto.
-
-2 - Atividade profissional
-
-2007 - Ano Comum no Hospital de São Marcos, em Braga.
-
-2008 a 2010 - Internato de Medicina Geral e Familiar na Unidade de Cuidados de Saúde Personalizados (UCSP) de Lordelo do Ouro, no Agrupamento de Centros de Saúde (ACES) Porto Ocidental.
-
-2009-2013 - Médica do Serviço de Urgência do Centro Hospitalar do Porto, no Hospital de Santo António.
-
-2011 - Grau de Assistente de Medicina Geral e Familiar.
-
-2011-2012 - Unidade de Cuidados de Saúde Personalizados das Caldas da Saúde, ACES Santo Tirso/Trofa.
-
-2012 até ao momento - USF Casa dos Pescadores, ACES Póvoa de Varzim/Vila do Conde.
-
-2011, 2012 e 2016 - Orientadora de Formação de alunos de Medicina.
-
-2013 - Conselho Técnico na USF Casa dos Pescadores.
-
-2015 - Equipa para a prevenção da violência em adultos do ACES Póvoa de Varzim/Vila do Conde.
-
-2015 - Orientadora de Formação de Médicos Internos de Medicina Geral e Familiar.
-
-2017 - Diretora de Internato de Medicina Geral e Familiar da Direção Corino de Andrade.
-
-2021 - Assistente Graduada de Medicina Geral e Familiar.
-
-3 - Formação Contínua
-
-2013 - Acreditação nas Unidades de Saúde - Gestão clínica, Gestão integrada em Saúde, Contratualização e Técnicas de negociação, Aplicação do Sistema integrado de Avaliação de Desempenho dos Médicos em contrato de Trabalho em Funções Publicas e em Contrato Individual de Trabalho - Avaliados.
-
-2015 - Euract nível 1 para Orientadores de MGF, Formação inicial das Equipas para a prevenção da violência em adultos.
-
-2016 - Euract sobre avaliação para formadores de MGF.
-
-2017 - Formação avançada equipas prevenção da violência em adultos - análise de situa-ções críticas.
-
-2018 - Formação Pedagógica Inicial de Formadores - certificação de competências pedagógicas.
-
-4 - Atividade Científica
-
-Colaboração em Estudos de Investigação.
-
-Participação ativa em Jornadas, Congressos e Encontros.
-
-Júri de Apreciação de Resumos dos trabalhos submetidos para aprovação nos Encontros de Medicina Geral e Familiar da Zona Norte de 2017 a 2021, Jornadas do Baixo Cávado e Corino de Andrade.
-
-Comissão de Avaliadores do Internato de MGF da Direção Corino de Andrade desde 2017.
-
-Membro de júri de avaliação final da especialidade: 2013 e 2017 - como suplente; 2019 - como primeira vogal efetiva.
+[…]
 
 24/10/2022. - A Vice-Presidente do Conselho Diretivo, Dr.ª Maria Clara Vieira Castro Cabanas.
 

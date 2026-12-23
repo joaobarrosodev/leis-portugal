@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2525714:por
 title: Deliberação n.º 680/2008
 short_title: null
-summary: Nomeação de António Rosa Roque na categoria de técnico principal de fisioterapia da carreira de pessoal técnico de
-  diagnóstico e terapêutica
+summary: Nomeação de [nome] na categoria de técnico principal de fisioterapia da carreira de pessoal técnico de diagnóstico
+  e terapêutica
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho de Administração de 12 de Fevereiro de 2008:
 
-António Rosa Roque, técnico de 1ª classe de fisioterapia da carreira de pessoal técnico de diagnóstico e terapêutica deste Hospital - nomeado definitivamente, precedendo concurso, na categoria de técnico principal de fisioterapia, escalão 1, índice 155, da carreira de pessoal técnico de diagnóstico e terapêutica do quadro de pessoal deste Hospital, ficando exonerado do lugar que ocupa, com efeitos à data da aceitação de nomeação do novo lugar.
+[nome], técnico de 1ª classe de fisioterapia da carreira de pessoal técnico de diagnóstico e terapêutica deste Hospital - nomeado definitivamente, precedendo concurso, na categoria de técnico principal de fisioterapia, escalão 1, índice 155, da carreira de pessoal técnico de diagnóstico e terapêutica do quadro de pessoal deste Hospital, ficando exonerado do lugar que ocupa, com efeitos à data da aceitação de nomeação do novo lugar.
 
 (Isentos de fiscalização prévia do Tribunal de Contas).
 

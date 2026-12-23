@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Edital n.º 446/2003 (2.ª série) - AP. - José Dias Inocêncio, presidente da 
 
 Torna público, nos termos do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que se encontrará patente, para discussão pública, no edifício dos Paços do Concelho de Alcochete e na Junta de Freguesia de Alcochete, por um período de 60 dias úteis, com início 15 dias após a publicação deste edital no Diário da República, o Plano de Pormenor da Zona Envolvente ao Parque Urbano - Alcochete.
 
-As reclamações, observações ou sugestões poderão ser apresentadas por escrito nos locais indicados, por correio, dirigidas ao presidente da Câmara Municipal de Alcochete - Largo de São João, 2894-001 Alcochete, por fax: 212348690, ou e-mail: geral@cmalcochete.pt.
+As reclamações, observações ou sugestões poderão ser apresentadas por escrito nos locais indicados, por correio, dirigidas ao presidente da Câmara Municipal de Alcochete - Largo de São João, 2894-001 Alcochete, por fax: [número], ou e-mail: geral@cmalcochete.pt.
 
 7 de Maio de 2003. - O Presidente da Câmara, José Dias Inocêncio.

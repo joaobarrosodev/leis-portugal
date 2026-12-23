@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -77,14 +79,12 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:1152818:por
-  label: "Renovado o mandato do licenciado António Abel Sancho Pontes Correia, pela RES.12/2007.01.02.2007.PCM, DR.IIS [65]\
-    \ de 02.04.2007\07\0"
+  label: "Renovado o mandato do licenciado [nome], pela RES.12/2007.01.02.2007.PCM, DR.IIS [65] de 02.04.2007\07\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/12-2007-1152818
   date: '2007-02-01'
 - type: amended_by
   target: pt:dre:3476075:por
-  label: "Renovado o mandato do licenciado António Abel Sancho Pontes Correia, pela RES.3/2011.18.02.2011.PCM, DR.IIS [35]\
-    \ de 18.02.2011\0\0"
+  label: "Renovado o mandato do licenciado [nome], pela RES.3/2011.18.02.2011.PCM, DR.IIS [35] de 18.02.2011\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/3-2011-3476075
   date: '2011-02-18'
 - type: cites
@@ -125,9 +125,9 @@ Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1.º Nomear, sob proposta da Ministra de Estado e das Finanças, o Dr. Vasco Manuel da Silva Pereira para o cargo de presidente do conselho directivo do Instituto de Gestão do Crédito Público.
+1.º Nomear, sob proposta da Ministra de Estado e das Finanças, o Dr. [nome] para o cargo de presidente do conselho directivo do Instituto de Gestão do Crédito Público.
 
-2.º Nomear o Dr. António Abel Sancho Pontes Correia e o Dr. Emanuel Augusto dos Santos para os cargos de vogais do conselho directivo do Instituto de Gestão do Crédito Público.
+2.º Nomear o Dr. [nome] e o Dr. [nome] para os cargos de vogais do conselho directivo do Instituto de Gestão do Crédito Público.
 
 3.º A presente resolução produz efeitos a partir do dia seguinte ao da sua publicação.
 

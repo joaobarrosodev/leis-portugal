@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Deliberação n.º 143/2000 - AP. - Por deliberação do conselho de administra�
 
 Renovados, pelo período de seis meses, a partir das datas indicadas, os contratos de trabalho a termo certo, celebrados ao abrigo do n.º 1 do artigo 18.º-A, do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com os seguintes enfermeiros:
 
-Ana Gabriela Borges Mendes - 2 de Janeiro de 2000.
+[nome] - 2 de Janeiro de 2000.
 
-Paulo Jorge Gaspar da Graça - 20 de Janeiro de 2000.
+[nome] - 20 de Janeiro de 2000.
 
-Sílvia Margarida Zagalo Gouveia - 20 de Janeiro de 2000.
+[nome] - 20 de Janeiro de 2000.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

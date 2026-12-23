@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 124/2000 (2.ª série) - AP
 
-Edital n.º 124/2000 (2.ª série) - AP. - Dr. Hélio Fausto Moita dos Santos Fresco, vice-presidente da Câmara Municipal do concelho de São Pedro do Sul:
+Edital n.º 124/2000 (2.ª série) - AP. - Dr. [nome], vice-presidente da Câmara Municipal do concelho de São Pedro do Sul:
 
 Torna público que, em cumprimento das deliberações desta Câmara Municipal de 25 de Agosto de 1998 e 9 de Novembro de 1999, bem como das deliberações da Assembleia Municipal de 18 de Setembro de 1998 e 30 de Dezembro de 1999, foi aprovado o Código de Posturas do Município de São Pedro do Sul bem como as alterações, os quais entram em vigor 15 dias após a sua publicação no Diário da República.
 

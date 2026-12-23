@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -294,9 +296,9 @@ Entende-se por Programas Sociais as respostas criadas pela União das Freguesias
 
 13 - A todos os beneficiários deste programa será entregue o cartão "Farmácia Solidária" que concede o acesso à medicação com dez por cento de desconto, nas farmácias protocoladas com esta União das Freguesias.
 
-###### Artigo 13.º — Olá Bebé
+###### Artigo 13.º — [nome]
 
-1 - O projeto "Olá Bebé", visa garantir o acesso a alimentação necessária para o desenvolvimento e crescimento harmonioso das crianças e aplica-se a crianças até um ano de idade.
+1 - O projeto "[nome]", visa garantir o acesso a alimentação necessária para o desenvolvimento e crescimento harmonioso das crianças e aplica-se a crianças até um ano de idade.
 
 2 - O número de beneficiários é limitado ao número de vagas existentes;
 
@@ -318,11 +320,11 @@ Entende-se por Programas Sociais as respostas criadas pela União das Freguesias
 
 5.1 - Aceder à realização de visitas domiciliárias aquando a abertura de processo e sempre que a equipa do Gabinete Técnico de Intervenção Comunitária considere pertinente para o estudo do caso;
 
-5.2 - Os beneficiários comprometem-se a participar nas ações informativas, promovidas pela autarquia local para as famílias integradas no projeto "Olá Bebé";
+5.2 - Os beneficiários comprometem-se a participar nas ações informativas, promovidas pela autarquia local para as famílias integradas no projeto "[nome]";
 
 5.3 - O não cumprimento (sem justificação) dos deveres dos beneficiários compromete a continuidade do apoio.
 
-6 - O apoio em leite artificial, proveniente do projeto "Olá Bebé" será automaticamente cessado quando a criança integrada completar um ano de idade.
+6 - O apoio em leite artificial, proveniente do projeto "[nome]" será automaticamente cessado quando a criança integrada completar um ano de idade.
 
 ###### Artigo 14.º — Banco de Ajudas Técnicas
 
@@ -380,9 +382,9 @@ b) Refeições confecionadas;
 
 A Viatura de Ação Social dispõe de normas regulamentares específicas.
 
-###### Artigo 17.º — Loja Solidária Recicl(Arte)
+###### Artigo 17.º — [nome](Arte)
 
-A Loja Solidária Recicl(Arte) dispõe de normas regulamentares especificas.
+A [nome](Arte) dispõe de normas regulamentares especificas.
 
 ### Capítulo III — Declarações de Insuficiência Económica
 

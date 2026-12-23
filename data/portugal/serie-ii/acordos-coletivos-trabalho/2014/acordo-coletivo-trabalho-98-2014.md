@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -434,13 +436,13 @@ Pela Entidade Empregadora Pública:
 
 Sérgio Humberto Rocha de Ávila, Vice-Presidente do Governo Regional.
 
-Ilda Margarida de Sousa Batista, Diretora Regional do Emprego e Qualificação Profissional.
+[nome], Diretora Regional do Emprego e Qualificação Profissional.
 
 Pela Associação Sindical:
 
-Maria Helena Correia Silva Rodrigues, na qualidade de Presidente da Direção do Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
+[nome], na qualidade de Presidente da Direção do Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
 
-Ana Cristina Sampaio de Simas e Leonor da Conceição de Almeida Rocha, na qualidade de mandatárias pelo Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
+[nome], na qualidade de mandatárias pelo Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
 
 Depositado em 8 de julho de 2014, ao abrigo do artigo 356.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, sob o n.º 98/2014, a fl. 22 do Livro n.º 1.
 

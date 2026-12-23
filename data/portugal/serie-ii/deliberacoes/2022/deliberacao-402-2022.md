@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1632,7 +1634,7 @@ g) Colaborar na elaboração do Plano de Atividades Culturais do Município e ga
 
 1) No âmbito dos museus municipais compete-lhe:
 
-a) Assegurar a gestão dos museus municipais, designadamente A Cidade do Açúcar e o Museu Henrique e Francisco Franco, a Capela da Boa Viagem e o Centro Interpretativo do Monte, coordenando a conservação, investigação, dinamização e segurança de todos os bens culturais sob sua alçada;
+a) Assegurar a gestão dos museus municipais, designadamente A Cidade do Açúcar e o Museu [nome], a Capela da Boa Viagem e o Centro Interpretativo do Monte, coordenando a conservação, investigação, dinamização e segurança de todos os bens culturais sob sua alçada;
 
 b) Recolher todos os testemunhos que documentem a história e património do município do Funchal;
 
@@ -1690,7 +1692,7 @@ m) Promover exposições, colóquios, conferências, sessões de leitura e outra
 
 11.2 - À Divisão de Dinamização Cultural compete:
 
-a) Gerir e acompanhar as atividades realizadas no Teatro Municipal Baltazar Dias, no Cineteatro Municipal de Santo António, no Balcão Cristal, no Auditório do Jardim Municipal, no Cais do Carvão e no Centro Cultural do Funchal, nomeadamente espetáculos nas áreas da música, dança e teatro, conferências e palestras, reuniões, seminários, colóquios, tertúlias, exposições, ações de formação e colaborar na respetiva programação e controlo da bilheteira;
+a) Gerir e acompanhar as atividades realizadas no Teatro Municipal Baltazar Dias, no Cineteatro Municipal de Santo António, no [nome], no Auditório do Jardim Municipal, no Cais do Carvão e no Centro Cultural do Funchal, nomeadamente espetáculos nas áreas da música, dança e teatro, conferências e palestras, reuniões, seminários, colóquios, tertúlias, exposições, ações de formação e colaborar na respetiva programação e controlo da bilheteira;
 
 b) Assegurar a compatibilidade do espetáculo com as caraterísticas físicas e históricas do teatro;
 
@@ -1704,7 +1706,7 @@ f) Apoiar a realização de ações culturais dos diversos serviços do Municíp
 
 g) Solicitar para efeitos de apreciação o material de divulgação de qualquer espetáculo ou atuação de qualquer grupo, no âmbito do direito de análise prévia reservado ao Município do Funchal;
 
-h) Solicitar o uso da imagem do Teatro Municipal Baltazar Dias, do Cineteatro Municipal de Santo António, do Balcão Cristal, do Auditório do Jardim Municipal, do Cais do Carvão e do Centro Cultural do Funchal, interna ou externa, para fins comerciais ou institucionais, em produtos, serviços, ou espetáculos realizados com o patrocínio do Município do Funchal;
+h) Solicitar o uso da imagem do Teatro Municipal Baltazar Dias, do Cineteatro Municipal de Santo António, do [nome], do Auditório do Jardim Municipal, do Cais do Carvão e do Centro Cultural do Funchal, interna ou externa, para fins comerciais ou institucionais, em produtos, serviços, ou espetáculos realizados com o patrocínio do Município do Funchal;
 
 i) Assegurar o bom funcionamento dos mecanismos de informação geral cultural, produzir agendas municipais e outros materiais informativos e de promoção.
 

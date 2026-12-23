@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Para cumprimento daquele preceito legal, designadamente da alínea a), tornou-se
 
 Durante este “Primeiro Ano como Membro Efetivo” haverá lugar a um acompanhamento por um membro sénior na integração do novo membro, designado “Membro efetivo (primeiro ano)”, que por sua vez, tem durante esse lapso temporal competências limitadas de atuação ao nível da prática de atos de engenharia tendo em vista a integração dos conhecimentos adquiridos na formação académica e a experiência da sua aplicação prática, mas também a perceção das condicionantes de natureza deontológica, legal, económica, ambiental, de recursos humanos, de segurança e de gestão, em geral, que caracterizam o exercício da profissão de engenheiro e, na mesma medida, haverá lugar a uma diferenciação de valor no que respeita ao pagamento de quotas.
 
-A presente versão encontra-se patente no portal da Ordem dos Engenheiros para efeito de recolha de sugestões no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: consultapublica@oep.pt.
+A presente versão encontra-se patente no portal da Ordem dos Engenheiros para efeito de recolha de sugestões no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: [número].
 
 ### CAPÍTULO I — DISPOSIÇÕES GERAIS
 

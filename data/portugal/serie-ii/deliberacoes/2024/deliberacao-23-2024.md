@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Neste quadro, a delegação e a subdelegação de competências constituem instr
 
 Assim, nos termos do n.º 2 do artigo 9.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, aprovado pela Lei n.º 2/2004, de 15 de janeiro, na sua redação atual, conjugado com os artigos 44.º e seguintes do Código do Procedimento Administrativo, aprovado em anexo ao Decreto-Lei n.º 4/2015, de 7 de janeiro, na sua redação atual, o Conselho Diretivo da FCT, I. P. deliberou o seguinte:
 
-1 - Delegar no Diretor do Departamento de Programas e Projetos, Pedro Vasco Grilo da Costa Leite, na Diretora do Departamento de Apoio às Instituições, Vanessa de Jesus Sergeira, no Diretor do Departamento de Formação Avançada, Rodrigo Nuno Godinho Santos, na Diretora do Departamento das Relações Internacionais, Ana Carla Pereira Quartin de Assunção, na Diretora do Departamento de Gestão e Administração, Joana Sofia Silvestre Miranda, a competência para, no quadro das atribuições das respetivas unidades orgânicas:
+1 - Delegar no Diretor do Departamento de Programas e Projetos, [nome], na Diretora do Departamento de Apoio às Instituições, [nome], no Diretor do Departamento de Formação Avançada, [nome], na Diretora do Departamento das Relações Internacionais, [nome], na Diretora do Departamento de Gestão e Administração, [nome], a competência para, no quadro das atribuições das respetivas unidades orgânicas:
 
 a) Assinar documentos que comuniquem despachos;
 
@@ -100,7 +102,7 @@ c) Autenticar fotocópias de documentos, a partir dos originais existentes nos p
 
 2 - A competência prevista no número anterior pode ser subdelegada nos titulares dos cargos de direção intermédia de unidades orgânicas flexíveis cujas atribuições se insiram no âmbito do respetivo Departamento.
 
-3 - Delegar na Diretora do Departamento de Gestão e Administração, Joana Sofia Silvestre Miranda, a competência para:
+3 - Delegar na Diretora do Departamento de Gestão e Administração, [nome], a competência para:
 
 a) Assinar documentos a emitir em prazos certos, cujo preenchimento resulte da compilação de elementos existentes na FCT;
 

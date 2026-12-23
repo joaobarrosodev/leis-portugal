@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração n.º 11/2013
 
-Por despacho de S. Ex.ª o Ministro da Administração Interna, de 24 de outubro de 2012, foi aplicada a pena disciplinar de 121 dias de suspensão agravada, nos termos da alínea d), do artigo 27.º, e artigo 31.º, conjugados com o disposto na alínea b) do n.º 2 e n.º 1, do artigo 41.º, por violação dos deveres gerais de obediência, de proficiência, de zelo e de correção, nos termos dos artigos 8.º, n.º 1 e n.º 2, alíneas a), c), d) e f), 9.º, n.º 1 e n.º 2 alínea a), 11.º, n.º 1, alínea a) e n.º 2, alíneas c) e d), 12.º, n.º 1 e n.º 2, alínea b) e 14.º, n.º 2, alínea a), todos do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de setembro e, ainda, o disposto nos artigos 3.º, 7.º, 8.º e 9.º, do Código Deontológico do Serviço Policial, aprovado pela [Resolução do Conselho de Ministros n.º 37/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/37-2002-254790), de 07FEV e artigo 272.º da Constituição da República Portuguesa, a Furriel n.º 2070110 - Maria do Rosário Ferreira Coelho, do Comando Territorial de Braga da Guarda Nacional Republicana.
+Por despacho de S. Ex.ª o Ministro da Administração Interna, de 24 de outubro de 2012, foi aplicada a pena disciplinar de 121 dias de suspensão agravada, nos termos da alínea d), do artigo 27.º, e artigo 31.º, conjugados com o disposto na alínea b) do n.º 2 e n.º 1, do artigo 41.º, por violação dos deveres gerais de obediência, de proficiência, de zelo e de correção, nos termos dos artigos 8.º, n.º 1 e n.º 2, alíneas a), c), d) e f), 9.º, n.º 1 e n.º 2 alínea a), 11.º, n.º 1, alínea a) e n.º 2, alíneas c) e d), 12.º, n.º 1 e n.º 2, alínea b) e 14.º, n.º 2, alínea a), todos do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de setembro e, ainda, o disposto nos artigos 3.º, 7.º, 8.º e 9.º, do Código Deontológico do Serviço Policial, aprovado pela [Resolução do Conselho de Ministros n.º 37/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/37-2002-254790), de 07FEV e artigo 272.º da Constituição da República Portuguesa, a Furriel n.º [número] - [nome], do Comando Territorial de Braga da Guarda Nacional Republicana.
 
 (Declaração é feita nos termos do artigo 36.º, n.º 2, do RD/GNR - [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620) de 01 de Setembro.)
 

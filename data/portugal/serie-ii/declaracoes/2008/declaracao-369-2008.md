@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3018452:por
 title: Declaração n.º 369/2008
 short_title: null
-summary: Plano de Urbanização de Fontão e Arcos
+summary: Plano de Urbanização de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:73331177:por
-  label: Procedida a correção material do Plano de Urbanização de Fontão e Arcos, retirando na Planta de zonamento a classificação
+  label: Procedida a correção material do Plano de Urbanização de [nome], retirando na Planta de zonamento a classificação
     do uso do solo "Equipamento de Utilização Coletiva existente com a tipologia Assistência Social" pelo(a) Aviso n.º 980/2016
     - Diário da República n.º 19/2016, Série II de 2016-01-28
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/aviso/980-2016-73331177
@@ -92,18 +94,18 @@ relationships:
 - type: amended_by
   target: pt:dre:114748966:por
   label: Tornada pública a aprovação da suspensão parcial, e o estabelecimento de medidas preventivas, do Plano de Urbanização
-    de Fontão e Arcos pelo(a) Aviso (extrato) n.º 2568/2018 - Diário da República n.º 38/2018, Série II de 2018-02-22
+    de [nome] pelo(a) Aviso (extrato) n.º 2568/2018 - Diário da República n.º 38/2018, Série II de 2018-02-22
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/aviso-extrato/2568-2018-114748966
   date: '2018-02-22'
 - type: amended_by
   target: pt:dre:115578184:por
-  label: Tornada pública a alteração do Regulamento do Plano de Urbanização de Fontão e Arcos pelo(a) Aviso (extrato) n.º
-    8657/2018 - Diário da República n.º 120/2018, Série II de 2018-06-25
+  label: Tornada pública a alteração do Regulamento do Plano de Urbanização de [nome] pelo(a) Aviso (extrato) n.º 8657/2018
+    - Diário da República n.º 120/2018, Série II de 2018-06-25
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/aviso-extrato/8657-2018-115578184
   date: '2018-06-25'
 - type: amended_by
   target: pt:dre:116093996:por
-  label: Tornada pública a alteração ao Plano de Urbanização de Fontão e Arcos, Município de Ponte de Lima pelo(a) Aviso (extrato)
+  label: Tornada pública a alteração ao Plano de Urbanização de [nome], Município de Ponte de Lima pelo(a) Aviso (extrato)
     n.º 11586/2018 - Diário da República n.º 158/2018, Série II de 2018-08-17
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/aviso-extrato/11586-2018-116093996
   date: '2018-08-17'
@@ -139,9 +141,9 @@ validation:
 
 # Declaração n.º 369/2008
 
-José Daniel Rosas Campelo da Rocha, Presidente da Câmara Municipal de Ponte de Lima, torna público, para os efeitos previstos no n.º 4 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, alterado e republicado pelo [Decreto-Lei n.º 316/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), de 19 de Setembro, que a Câmara Municipal de Ponte de Lima deliberou, na sua reunião ordinária de 19 de Julho de 2004, aprovar a proposta do Plano de Urbanização de Fontão e Arcos, e remeter o processo à Assembleia Municipal. Posteriormente, em 19 de Maio de 2008 e no âmbito do mesmo plano deliberou, por unanimidade, aprovar as alterações e correcções suscitadas pela Direcção-Geral do Ordenamento do Território e Desenvolvimento Urbano e promover o procedimento de Discussão Pública, mais deliberou, na sua reunião ordinária de 8 de Setembro de 2008, aprovar as alterações requeridas na Discussão Pública e remeter o Plano para a aprovação da Assembleia Municipal.
+José Daniel Rosas Campelo da Rocha, Presidente da Câmara Municipal de Ponte de Lima, torna público, para os efeitos previstos no n.º 4 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, alterado e republicado pelo [Decreto-Lei n.º 316/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), de 19 de Setembro, que a Câmara Municipal de Ponte de Lima deliberou, na sua reunião ordinária de 19 de Julho de 2004, aprovar a proposta do Plano de Urbanização de [nome], e remeter o processo à Assembleia Municipal. Posteriormente, em 19 de Maio de 2008 e no âmbito do mesmo plano deliberou, por unanimidade, aprovar as alterações e correcções suscitadas pela Direcção-Geral do Ordenamento do Território e Desenvolvimento Urbano e promover o procedimento de Discussão Pública, mais deliberou, na sua reunião ordinária de 8 de Setembro de 2008, aprovar as alterações requeridas na Discussão Pública e remeter o Plano para a aprovação da Assembleia Municipal.
 
-Mais torna público que a Assembleia Municipal de Ponte de Lima, na sessão ordinária de 25 de Fevereiro de 2005 e, posteriormente, também em sessão ordinária de 12 de Setembro de 2008, aprovou o Plano de Urbanização de Fontão e Arcos.
+Mais torna público que a Assembleia Municipal de Ponte de Lima, na sessão ordinária de 25 de Fevereiro de 2005 e, posteriormente, também em sessão ordinária de 12 de Setembro de 2008, aprovou o Plano de Urbanização de [nome].
 
 Nos termos da alínea d) do n.º 4 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro com a redacção dada pelo [Decreto-Lei n.º 316/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), de 19 de Setembro, e para efeitos de eficácia, publica-se em anexo as aprovações da Assembleia Municipal de Ponte de Lima de 25 de Fevereiro de 2005 e de 12 de Setembro de 2008, bem como o respectivo Regulamento, a Planta de Zonamento e Planta de Condicionantes.
 
@@ -151,7 +153,7 @@ Certidão
 
 Dr. Abel Lima Baptista, presidente da Assembleia Municipal de Ponte de Lima, certifico:
 
-Que na sessão ordinária de vinte e cinco de Fevereiro do ano de dois mil e cinco, a Assembleia Municipal de Ponte de Lima apreciou e votou favoravelmente o "Plano de Urbanização de Fontão e S. Pedro d'Arcos". A proposta foi aprovada por unanimidade.
+Que na sessão ordinária de vinte e cinco de Fevereiro do ano de dois mil e cinco, a Assembleia Municipal de Ponte de Lima apreciou e votou favoravelmente o "Plano de Urbanização de [nome]". A proposta foi aprovada por unanimidade.
 
 Por ser verdade e me ter sido pedida, passo a presente Certidão que assino e autentico com selo branco em uso nesta Assembleia Municipal.
 
@@ -161,7 +163,7 @@ Certidão
 
 Dr. Abel Lima Baptista, presidente da Assembleia Municipal de Ponte de Lima, certifico:
 
-Que na sessão ordinária de doze de Setembro do ano de dois mil e oito, a Assembleia Municipal de Ponte de Lima apreciou e votou favoravelmente o "Plano de Urbanização de Fontão e Arcos", tendo sido aprovado por unanimidade.
+Que na sessão ordinária de doze de Setembro do ano de dois mil e oito, a Assembleia Municipal de Ponte de Lima apreciou e votou favoravelmente o "Plano de Urbanização de [nome]", tendo sido aprovado por unanimidade.
 
 Por ser verdade e me ter sido pedida, passo a presente Certidão que assino e autentico com selo branco em uso nesta Assembleia Municipal.
 
@@ -171,7 +173,7 @@ Por ser verdade e me ter sido pedida, passo a presente Certidão que assino e au
 
 ###### Artigo 1.º — Composição e natureza jurídica
 
-1 - O Plano de Urbanização de Fontão e Arcos, adiante designado por Plano de Urbanização, é composto pelo presente Regulamento, Planta de Zonamento, Planta de Condicionantes.
+1 - O Plano de Urbanização de [nome], adiante designado por Plano de Urbanização, é composto pelo presente Regulamento, Planta de Zonamento, Planta de Condicionantes.
 
 2 - Fazem ainda parte do Plano de Urbanização:
 
@@ -249,7 +251,7 @@ Reserva Agrícola Nacional;
 
 Reserva Ecológica Nacional;
 
-Imóvel de Interesse Público - Cruzeiro de S. Pedro de Arcos - [Decreto n.º 27397](https://diariodarepublica.pt/dr/detalhe/decreto/27397-1936-331776), de 26 de Dezembro de 1936.
+Imóvel de Interesse Público - [nome] - [Decreto n.º 27397](https://diariodarepublica.pt/dr/detalhe/decreto/27397-1936-331776), de 26 de Dezembro de 1936.
 
 Escola 1.º Ciclo do Ensino Básico;
 
@@ -413,7 +415,7 @@ b) Área de Edificação de nível 2 (Estrutura a consolidar).
 
 2 - Corresponde ao seguinte imóvel classificado como Imóvel de Interesse Público:
 
-Cruzeiro de S. Pedro de Arcos.
+[nome].
 
 ###### Artigo 22.º — Valores Arquitectónicos e Arqueológicos
 

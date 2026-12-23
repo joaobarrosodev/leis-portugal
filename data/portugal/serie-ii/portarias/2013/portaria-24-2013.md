@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3405840:por
 title: Portaria n.º 24/2013
 short_title: null
-summary: Promoção ao posto de TEN da ALF RHL - OFI 135688-H, Sílvia Torres
+summary: Promoção ao posto de TEN da ALF RHL - OFI [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em regime de contra
 
 Tenente:
 
-ALF RHL-OFI 135688 H Sílvia Manuela Marques Torres CRFA
+ALF RHL-OFI [número] H [nome]
 
 Conta a antiguidade desde 28 de dezembro de 2012.
 
@@ -118,6 +120,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 É integrada na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-28 de dezembro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+28 de dezembro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 206653279

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ validation:
 
 # Deliberação n.º 54/2004 - AP
 
-Deliberação n.º 54/2004 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 3 de Novembro de 2003, foi nomeada definitivamente, por urgente conveniência de serviço, a candidata ao concurso interno geral de ingresso para a categoria de enfermeira nível I do quadro de pessoal do Hospital de Sousa Martins, na Guarda, nos termos do n.º 2 do artigo 6.º e do artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a data a seguir indicada:
+Deliberação n.º 54/2004 - AP. - Por deliberação do conselho de administração do Hospital de Sousa [nome], Guarda, de 3 de Novembro de 2003, foi nomeada definitivamente, por urgente conveniência de serviço, a candidata ao concurso interno geral de ingresso para a categoria de enfermeira nível I do quadro de pessoal do Hospital de Sousa [nome], na Guarda, nos termos do n.º 2 do artigo 6.º e do artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a data a seguir indicada:
 
 Nome ... Categoria ... Com efeitos ... Escalão/índice
 
-Catarina Isabel Martins Alves Pires ... Enfermeira ... 19-11-2003 ... 2/117
+[nome] ... Enfermeira ... 19-11-2003 ... 2/117
 
 24 de Novembro de 2003. - A Presidente do Conselho de Administração, Isabel Maria Raposo Garção Pires.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,15 +102,15 @@ Quadro de oficiais TABST:
 
 Major:
 
-CAP TABST Q 040453-F, João Manuel Narciso Alagoa - DA.
+CAP TABST Q [número], [nome] - DA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TABST 003225-F, Humberto Seabra Gonçalves, verificada em 18 de Setembro de 1999.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TABST [número], [nome], verificada em 18 de Setembro de 1999.
 
 Conta a antiguidade e os efeitos administrativos desde 18 de Setembro de 1999.
 
-CAP TABST Q 045237-J, António Jorge Lopes de Oliveira - DA.
+CAP TABST Q [número], [nome] - DA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TABST 003261-B, António Pires Teixeira Pinto, verificada em 30 de Novembro de 1999.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ TABST [número], [nome], verificada em 30 de Novembro de 1999.
 
 Conta a antiguidade e os efeitos administrativos desde 30 de Novembro de 1999.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -238,7 +240,7 @@ Fica revogado o Regulamento Geral das Especialidades, aprovado em sessão plená
 
 1 - O presente regulamento aplica-se aos processos de candidatura que sejam autuados após a sua entrada em vigor.
 
-2 - A confirmação dos títulos de Advogado especialista atribuídos ao abrigo do [Regulamento n.º 15/2004](https://diariodarepublica.pt/dr/detalhe/regulamento/15-2004-3670744), de 9 de janeiro e do [Regulamento n.º 204/2006](https://diariodarepublica.pt/dr/detalhe/regulamento/204-2006-2755189), de 30 de outubro, será feita com observância e cominação do disposto no n.º 2, do artigo 4.º, e nas alíneas a), b) e c), do n.º 1 e do n.º 2, do artigo 13.º, do presente Regulamento.
+2 - A confirmação dos títulos de Advogado especialista atribuídos ao abrigo do [Regulamento n.º [número]](https://diariodarepublica.pt/dr/detalhe/regulamento/15-2004-3670744), de 9 de janeiro e do [Regulamento n.º 204/2006](https://diariodarepublica.pt/dr/detalhe/regulamento/204-2006-2755189), de 30 de outubro, será feita com observância e cominação do disposto no n.º 2, do artigo 4.º, e nas alíneas a), b) e c), do n.º 1 e do n.º 2, do artigo 13.º, do presente Regulamento.
 
 ###### Artigo 16.º — Entrada em vigor
 

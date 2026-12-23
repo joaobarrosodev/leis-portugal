@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -167,7 +169,7 @@ e) O calendário das diferentes fases do OPJ será fixado anualmente por deliber
 
 ###### Artigo 8.º — Apresentação das propostas
 
-1 - A apresentação das propostas deverá ser feita dentro dos prazos definidos no artigo anterior, redigido em formulário próprio disponível no site do Município www.cm-marco-canaveses.pt, através do endereço de correio eletrónico juventude@cm-marco-canaveses.pt, ou entregues num envelope fechado na receção da Câmara Municipal de Marco de Canaveses, no Espaço Municipal da Juventude (edifício Marco Fórum XXI), no Gabinete do Munícipe na Freguesia de Alpendorada, Várzea e Torrão e nos Espaços do Cidadão.
+1 - A apresentação das propostas deverá ser feita dentro dos prazos definidos no artigo anterior, redigido em formulário próprio disponível no site do Município www.cm-marco-canaveses.pt, através do endereço de correio eletrónico juventude@cm-marco-canaveses.pt, ou entregues num envelope fechado na receção da Câmara Municipal de Marco de Canaveses, no Espaço Municipal da Juventude (edifício [nome]), no Gabinete do Munícipe na Freguesia de Alpendorada, Várzea e Torrão e nos Espaços do Cidadão.
 
 2 - As propostas apresentadas deverão ser acompanhadas de informação complementar que comprove a viabilidade e exequibilidade da mesma (orçamentos, plantas, memórias descritivas, etc.).
 
@@ -193,7 +195,7 @@ f) Que beneficiem interesses privados em detrimento do interesse público.
 
 ###### Artigo 10.º — Votação das propostas
 
-1 - A votação será feita de acordo com o calendário estabelecido, através do site do município ou presencialmente nas instalações: na receção da Câmara Municipal de Marco de Canaveses, no Espaço Municipal da Juventude (edifício Marco Fórum XXI), no Gabinete do Munícipe na Freguesia de Alpendorada, Várzea e Torrão e nos Espaços do Cidadão.
+1 - A votação será feita de acordo com o calendário estabelecido, através do site do município ou presencialmente nas instalações: na receção da Câmara Municipal de Marco de Canaveses, no Espaço Municipal da Juventude (edifício [nome]), no Gabinete do Munícipe na Freguesia de Alpendorada, Várzea e Torrão e nos Espaços do Cidadão.
 
 2 - As propostas vencedoras serão publicadas no site do Município e na imprensa local.
 

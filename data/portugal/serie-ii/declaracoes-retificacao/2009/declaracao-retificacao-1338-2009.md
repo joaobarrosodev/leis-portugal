@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ validation:
 
 Por ter saído com inexactidão o [Despacho (extracto) n.º 11872/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/11872-2009-2245180), publicado no Diário da República 2.ª série, n.º 95, de 18 de Maio, rectifica-se que onde se lê "Despacho (extracto)" deve ler-se "Despacho", onde se lê "a competência" deve ler-se "a minha competência enquanto Ministro coordenador e Tutela do Ministério das Finanças e da Administração Pública".
 
-19 de Maio de 2009. - O Secretário-Geral, J. A. de Mendonça Canteiro.
+19 de Maio de 2009. - O Secretário-Geral, [nome].
 
 201815375

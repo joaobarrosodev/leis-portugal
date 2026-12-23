@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 769/2006. - Por deliberação do conselho de administração do Hospital de São Gonçalo, E. P. E., de 16 de Maio de 2006, após parecer favorável da comissão de avaliação curricular, nomeada nos termos do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março:
 
-Nuno Gomes da Silva Quaresma - nomeado assistente graduado de ortopedia do quadro de pessoal do Hospital de São Gonçalo, E. P. E., ficando exonerado do lugar que ocupava anteriormente. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado assistente graduado de ortopedia do quadro de pessoal do Hospital de São Gonçalo, E. P. E., ficando exonerado do lugar que ocupava anteriormente. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 23 de Maio de 2006. - O Presidente do Conselho de Administração, Albano Quintino Granja Tamegão.

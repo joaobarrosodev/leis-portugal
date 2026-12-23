@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -71,7 +73,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:3174363:por
-  label: "Confirmado o estatuto de utilidade pública da Fundação Mário Soares, pelo DESP.1921/2013.01.02.2013.SEPCM-PCM, DR.IIS\
+  label: "Confirmado o estatuto de utilidade pública da Fundação [nome], pelo DESP.1921/2013.01.02.2013.SEPCM-PCM, DR.IIS\
     \ [23] de 01.02.2013\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/1921-2013-3174363
   date: '2013-02-01'

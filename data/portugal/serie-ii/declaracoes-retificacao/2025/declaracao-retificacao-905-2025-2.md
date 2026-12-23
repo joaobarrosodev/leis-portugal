@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ Onde se lê:
 
 | Nome | Carreira | Posição remuneratória anterior | Nível remuneratório anterior | Posição remuneratória a 01/01/2025 | Nível remuneratório a 01/01/2025 |
 | --- | --- | --- | --- | --- | --- |
-| Carla Cláudio da Cruz Farto | Técnico Superior | Entre 6 e 7 | 40 | 8 | 46 |
+| [nome] | Técnico Superior | Entre 6 e 7 | 40 | 8 | 46 |
 
 deve ler-se:
 
 | Nome | Carreira | Posição remuneratória anterior | Nível remuneratório anterior | Posição remuneratória a 01/01/2025 | Nível remuneratório a 01/01/2025 |
 | --- | --- | --- | --- | --- | --- |
-| Carla Cláudio da Cruz Farto | Técnico superior | Entre 6 e 7 | 40 | 7-A | 43 |
+| [nome] | Técnico superior | Entre 6 e 7 | 40 | 7-A | 43 |
 
 29 de setembro de 2025. - A Diretora-Geral do Consumidor, Carla Barata.
 

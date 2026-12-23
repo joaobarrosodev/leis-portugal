@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,20 +90,20 @@ Ratificadas as renovações dos contratos de trabalho a termo certo, pelo perío
 
 Centro de Saúde de Foz do Douro:
 
-Sónia Maria Monteiro Correia Rei - início em 19 de Agosto de 2003.
+[nome] - início em 19 de Agosto de 2003.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Carla Sofia Gonçalves Delgado - início em 27 de Agosto de 2003.
+[nome] - início em 27 de Agosto de 2003.
 
-Vera Lúcia Sá Lopes - início em 15 de Julho de 2003.
+[nome] - início em 15 de Julho de 2003.
 
 Centro de Saúde de Marco de Canaveses:
 
-André Filipe da Cunha Martins - início em 8 de Outubro de 2003.
+[nome] - início em 8 de Outubro de 2003.
 
-Anabela do Sameiro Afonso Fernandes - início em 10 de Junho de 2003.
+[nome] - início em 10 de Junho de 2003.
 
-Graça Maria Almeida Fernandes Loureiro - início em 1 de Julho de 2003.
+[nome] - início em 1 de Julho de 2003.
 
 20 de Janeiro de 2004. - A Coordenadora, Maria Georgina Cruz.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,4 +116,4 @@ b) Ano económico de 2009 - (euro) 6 944 096,52 (sem IVA) e (euro) 7 778 958,84 
 
 3 - Os encargos emergentes da presente portaria são satisfeitos pelas adequadas verbas inscritas para o ano de 2008 e a inscrever para o ano de 2009 no orçamento da Direcção Regional de Educação do Norte, na rubrica 02.01.05.
 
-27 de Março de 2008. - O Ministro de Estado e das Finanças, Fernando Teixeira dos Santos. - Pela Ministra da Educação, o Secretário de Estado Adjunto e da Educação, Jorge Miguel de Melo Viana Pedreira.
+27 de Março de 2008. - O Ministro de Estado e das Finanças, Fernando Teixeira dos Santos. - Pela Ministra da Educação, o Secretário de Estado Adjunto e da Educação, [nome].

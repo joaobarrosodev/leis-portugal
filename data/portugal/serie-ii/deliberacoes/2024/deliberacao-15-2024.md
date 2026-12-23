@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Delegação de poderes do Conselho de Administração da Entidade Reguladora dos
 
 Ao abrigo do disposto no n.º 3 do artigo 32.º dos Estatutos da Entidade Reguladora dos Serviços Energéticos (ERSE), aprovados pelo [Decreto-Lei n.º 97/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2002-303200), de 12 de abril, na sua redação atual, o Conselho de Administração da ERSE, nos termos do disposto no n.º 1 do artigo 44.º e dos artigos 46.º e 47.º, todos do Código do Procedimento Administrativo, delibera, proceder à delegação de poderes, mais ratificando todos os atos praticados desde 4 de outubro de 2023, nos seguintes termos:
 
-1 - Delegar no Presidente do Conselho de Administração (CA), Pedro Geraldes Martins Verdelho, com a faculdade de subdelegar, os seguintes poderes, no âmbito da responsabilidade de acompanhamento da Direção de Serviços Jurídicos (DSJ):
+1 - Delegar no Presidente do Conselho de Administração (CA), [nome], com a faculdade de subdelegar, os seguintes poderes, no âmbito da responsabilidade de acompanhamento da Direção de Serviços Jurídicos (DSJ):
 
 a) Solicitar elementos e informações às entidades sujeitas à regulação ou supervisão da ERSE, bem como a terceiros, no âmbito das matérias da área das funções da DSJ;
 
@@ -129,13 +131,13 @@ i) Prestar esclarecimentos e transmitir o entendimento da ERSE, sobre casos indi
 
 j) Assinar correspondência e expediente necessários à execução de deliberações e decisões superiormente tomadas em procedimentos cuja direção seja da responsabilidade da DSJ.
 
-2 - Delegar no Presidente do CA, Pedro Geraldes Martins Verdelho, no âmbito da responsabilidade de acompanhamento da Direção de Administração Geral (DAG), os poderes para aprovar quer as ações de formação aprovadas no plano interno de formação, quer as ações de formação não previstas no respetivo plano.
+2 - Delegar no Presidente do CA, [nome], no âmbito da responsabilidade de acompanhamento da Direção de Administração Geral (DAG), os poderes para aprovar quer as ações de formação aprovadas no plano interno de formação, quer as ações de formação não previstas no respetivo plano.
 
-3 - Delegar no Presidente do CA, Pedro Geraldes Martins Verdelho, com a faculdade de subdelegar, no âmbito da responsabilidade de acompanhamento da Direção de Administração Geral (DAG), a assinatura de correspondência e expediente necessários à execução de deliberações e decisões superiormente tomadas em procedimentos cuja direção seja da responsabilidade da DAG.
+3 - Delegar no Presidente do CA, [nome], com a faculdade de subdelegar, no âmbito da responsabilidade de acompanhamento da Direção de Administração Geral (DAG), a assinatura de correspondência e expediente necessários à execução de deliberações e decisões superiormente tomadas em procedimentos cuja direção seja da responsabilidade da DAG.
 
-4 - Delegar no vogal do CA, Ricardo Jorge Sobral Marques Loureiro, no âmbito da responsabilidade de acompanhamento da Direção de Infraestruturas e Redes (DIR), quanto aos Eventos Excecionais do Setor Elétrico que incluam vertente técnica da qualidade de serviço, previstos no Regulamento da Qualidade de Serviço (RQS) e no Manual de Procedimentos da Qualidade de Serviço (MPQS), previstos respetivamente no [Decreto-Lei n.º 15/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016) de 14 de janeiro e no referido regulamento, os poderes para a avaliação e emissão de propostas de decisão sujeitas a audiência prévia dos interessados e decisões finais, para efeitos do procedimento de classificação de um evento como excecional que não atinja o nível de incidente de grande impacto.
+4 - Delegar no vogal do CA, [nome], no âmbito da responsabilidade de acompanhamento da Direção de Infraestruturas e Redes (DIR), quanto aos Eventos Excecionais do Setor Elétrico que incluam vertente técnica da qualidade de serviço, previstos no Regulamento da Qualidade de Serviço (RQS) e no Manual de Procedimentos da Qualidade de Serviço (MPQS), previstos respetivamente no [Decreto-Lei n.º 15/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016) de 14 de janeiro e no referido regulamento, os poderes para a avaliação e emissão de propostas de decisão sujeitas a audiência prévia dos interessados e decisões finais, para efeitos do procedimento de classificação de um evento como excecional que não atinja o nível de incidente de grande impacto.
 
-5 - Delegar no vogal do CA, Ricardo Jorge Sobral Marques Loureiro, com a faculdade de subdelegar, os seguintes poderes, no âmbito da responsabilidade de acompanhamento da Direção de Infraestruturas e Redes (DIR):
+5 - Delegar no vogal do CA, [nome], com a faculdade de subdelegar, os seguintes poderes, no âmbito da responsabilidade de acompanhamento da Direção de Infraestruturas e Redes (DIR):
 
 a) Solicitar elementos e informações às entidades sujeitas à regulação ou supervisão da ERSE, bem como a terceiros, no âmbito das matérias da área das funções da DIR;
 
@@ -143,7 +145,7 @@ b) Prestar esclarecimentos e transmitir o entendimento da ERSE nas matérias da 
 
 c) Assinar correspondência e expediente necessários à execução de deliberações e decisões superiormente tomadas em procedimentos cuja direção seja da responsabilidade da DIR.
 
-6 - Delegar no vogal do CA, Ricardo Jorge Sobral Marques Loureiro, com a faculdade de subdelegar, no âmbito da responsabilidade de acompanhamento da Direção Financeira e Económica (DFE), poderes para:
+6 - Delegar no vogal do CA, [nome], com a faculdade de subdelegar, no âmbito da responsabilidade de acompanhamento da Direção Financeira e Económica (DFE), poderes para:
 
 a) Assinar a correspondência mensal, prevista no n.º 3 do artigo 6.º do [Decreto-Lei n.º 240/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2004-353945), de 27 de dezembro, na redação vigente, relativa aos custos de manutenção do equilíbrio contratual, em face do disposto nos documentos tarifários aprovados pela ERSE e da informação sobre as quantidades reais faturadas mensalmente;
 
@@ -153,7 +155,7 @@ c) Prestar esclarecimentos e transmitir o entendimento da ERSE nas matérias da 
 
 d) Assinar correspondência e expediente necessários à execução de deliberações e decisões superiormente tomadas em procedimentos cuja direção seja da responsabilidade da DFE.
 
-7 - Delegar no vogal do CA, Ricardo Jorge Sobral Marques Loureiro, com a faculdade de subdelegar, no âmbito da responsabilidade de acompanhamento da Comissão Interna do Sistema Petrolífero Nacional (CISPN), os poderes para:
+7 - Delegar no vogal do CA, [nome], com a faculdade de subdelegar, no âmbito da responsabilidade de acompanhamento da Comissão Interna do Sistema Petrolífero Nacional (CISPN), os poderes para:
 
 a) Emitir pareceres relativos aos procedimentos de licenciamento de grandes instalações petrolíferas que a ERSE seja competente, ao abrigo do artigo 9.º do [Decreto-Lei n.º 267/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/267-2002-447916), de 26 de novembro na redação vigente, e do artigo 3.º, n.º 3, alínea h) dos Estatutos da ERSE;
 
@@ -163,7 +165,7 @@ c) Prestar esclarecimentos e transmitir o entendimento da ERSE nas matérias da 
 
 d) Assinar correspondência e expediente necessários à execução de deliberações e decisões superiormente tomadas em procedimentos cuja direção seja da responsabilidade da CISPN.
 
-8 - Delegar na vogal do CA, Isabel Alexandra Guerreiro Apolinário, com a faculdade de subdelegar, no âmbito da responsabilidade de acompanhamento da Direção de Tarifas, Preços e Eficiência Energética (DTPE), quanto ao procedimento de aprovação das ordens de pagamento no âmbito do Plano de Promoção da Eficiência no Consumo de Energia (PPEC), previsto no [Decreto-Lei n.º 15/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), de 14 de janeiro, desde que verificados todos os requisitos legais e condições estabelecidas contratualmente, os poderes para:
+8 - Delegar na vogal do CA, [nome], com a faculdade de subdelegar, no âmbito da responsabilidade de acompanhamento da Direção de Tarifas, Preços e Eficiência Energética (DTPE), quanto ao procedimento de aprovação das ordens de pagamento no âmbito do Plano de Promoção da Eficiência no Consumo de Energia (PPEC), previsto no [Decreto-Lei n.º 15/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), de 14 de janeiro, desde que verificados todos os requisitos legais e condições estabelecidas contratualmente, os poderes para:
 
 a) A avaliação e emissão de propostas de decisão sujeitas a audiência prévia dos interessados e decisões finais relativamente ao pagamento do incentivo, nos termos do Regulamento do PPEC, aprovado pelo [Regulamento n.º 343/2021](https://diariodarepublica.pt/dr/detalhe/regulamento/343-2021-161433229), de 15 de abril;
 
@@ -173,7 +175,7 @@ c) Praticar todos os atos de gestão relativos ao (PPEC), na perspetiva da regul
 
 d) Assinar as notificações e comunicações necessárias à execução do PPEC.
 
-9 - Delegar na vogal do CA, Isabel Alexandra Guerreiro Apolinário, com a faculdade de subdelegar, os seguintes poderes, no âmbito da responsabilidade de acompanhamento da DTPE:
+9 - Delegar na vogal do CA, [nome], com a faculdade de subdelegar, os seguintes poderes, no âmbito da responsabilidade de acompanhamento da DTPE:
 
 a) Solicitar elementos e informações às entidades sujeitas à regulação ou supervisão da ERSE, bem como a terceiros, no âmbito das matérias da área das funções da DTPE;
 
@@ -181,7 +183,7 @@ b) Prestar esclarecimentos e transmitir o entendimento da ERSE nas matérias da 
 
 c) Assinar correspondência e expediente necessários à execução de deliberações e decisões superiormente tomadas em procedimentos cuja direção seja da responsabilidade da DTPE.
 
-10 - Delegar na vogal do CA, Isabel Alexandra Guerreiro Apolinário, com a faculdade de subdelegar, os seguintes poderes, no âmbito da responsabilidade de acompanhamento da Direção de Consumidores de Energia (DCE):
+10 - Delegar na vogal do CA, [nome], com a faculdade de subdelegar, os seguintes poderes, no âmbito da responsabilidade de acompanhamento da Direção de Consumidores de Energia (DCE):
 
 a) Solicitar elementos e informações às entidades sujeitas à regulação ou supervisão da ERSE, bem como a terceiros, no âmbito das matérias da área das funções da DCE;
 
@@ -193,7 +195,7 @@ d) Prestar esclarecimentos e transmitir o entendimento da ERSE nas matérias da 
 
 e) Assinar correspondência e expediente necessários à execução de deliberações e decisões superiormente tomadas em procedimentos cuja direção seja da responsabilidade da DCE.
 
-11 - Delegar na vogal do CA, Isabel Alexandra Guerreiro Apolinário, com a faculdade de subdelegar, os seguintes poderes, no âmbito da responsabilidade de acompanhamento da Direção de Mercados e Concorrência (DMC):
+11 - Delegar na vogal do CA, [nome], com a faculdade de subdelegar, os seguintes poderes, no âmbito da responsabilidade de acompanhamento da Direção de Mercados e Concorrência (DMC):
 
 a) Solicitar elementos e informações às entidades sujeitas à regulação ou supervisão da ERSE, bem como a terceiros, no âmbito das matérias da área das funções da DMC;
 

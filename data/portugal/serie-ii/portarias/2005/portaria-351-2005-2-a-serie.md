@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ validation:
 
 # Portaria n.º 351/2005 (2.ª série)
 
-Portaria n.º 351/2005 (2.ª série). - O Dr. Manuel Filipe Correia de Jesus, deputado à Assembleia da República, é um dos parlamentares mais conhecidos e prestigiados da área de segurança e defesa, e desempenhou, na última legislatura, as funções de presidente da Comissão de Defesa Nacional. É ainda membro do Conselho Superior de Defesa Nacional e chefe da delegação portuguesa à Assembleia Parlamentar da NATO.
+Portaria n.º 351/2005 (2.ª série). - O Dr. [nome], deputado à Assembleia da República, é um dos parlamentares mais conhecidos e prestigiados da área de segurança e defesa, e desempenhou, na última legislatura, as funções de presidente da Comissão de Defesa Nacional. É ainda membro do Conselho Superior de Defesa Nacional e chefe da delegação portuguesa à Assembleia Parlamentar da NATO.
 
 A sua carreira política e os cargos que tem desempenhado em prol da Defesa Nacional e de assuntos no âmbito das Forças Armadas e da ligação à NATO patenteiam bem o mérito e o reconhecimento que granjeia junto dos seus pares quer a nível nacional, quer internacionalmente.
 
-O Dr. Manuel Correia de Jesus, para além de um invulgar currículo de elevado destaque na área política, com realce para inúmeros cargos de extrema responsabilidade, demonstrou ser possuidor de um profundo sentido de estado e conhecedor dos assuntos actuais de defesa nacional. A liderança da Comissão de Defesa, em período especialmente rico nas opções de defesa e segurança, foi assegurada com exemplar lealdade, pluralismo, responsabilidade de Estado e sensibilidade democrática.
+O Dr. [nome], para além de um invulgar currículo de elevado destaque na área política, com realce para inúmeros cargos de extrema responsabilidade, demonstrou ser possuidor de um profundo sentido de estado e conhecedor dos assuntos actuais de defesa nacional. A liderança da Comissão de Defesa, em período especialmente rico nas opções de defesa e segurança, foi assegurada com exemplar lealdade, pluralismo, responsabilidade de Estado e sensibilidade democrática.
 
 Estas suas características pessoais e profissionais aliadas a um sentido de dever e bem-servir ficaram bem patentes na forma como apresentou e defendeu os mais altos interesses das Forças Armadas nos vários fora em que se apresentou.
 
 Assim:
 
-Manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e do n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da Defesa Nacional de 1.ª classe o Dr. Manuel Filipe Correia de Jesus.
+Manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e do n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da Defesa Nacional de 1.ª classe o Dr. [nome].
 
 11 de Março de 2005. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

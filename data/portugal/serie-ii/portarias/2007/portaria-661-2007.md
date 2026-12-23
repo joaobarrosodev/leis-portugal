@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,26 +86,26 @@ validation:
 
 Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º, conjugado com a alínea a) do artigo 304.º, do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante a oficial os cadetes da classe de técnicos superiores navais em regime de contrato a seguir indicados:
 
-9102407, Susana Alexandra Coelho Duarte;
+[número], [nome];
 
-9102707, João Carlos Monteiro Madeira Rosendo;
+[número], [nome];
 
-9102607, Cátia Sofia dos Santos Martins;
+[número], [nome];
 
-9102507, Fernanda Maria Costa e Costa;
+[número], [nome];
 
-9102207, Teresa Maria Feliciano Roque;
+[número], [nome];
 
-9102307, Vanessa Sofia Correia Abade;
+[número], [nome];
 
-9102907, Ricardo José Simões Borges;
+[número], [nome];
 
-9103007, Hugo Jorge Gomes de Castro;
+[número], [nome];
 
-9102807, Jairson Carlos Indequi;
+[número], [nome];
 
 que concluíram com aproveitamento o curso de formação básica de oficiais, a contar de 30 de Maio de 2007, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9100807, aspirante da classe de técnicos superiores navais em regime de contrato Sandra Cristina Pacheco da Silva.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], aspirante da classe de técnicos superiores navais em regime de contrato [nome].
 
 25 de Junho de 2007. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 773/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 19 de Abril de 2000:
 
-Ezequiel António Marques Pessoa, enfermeiro, em regime de contrato de trabalho a termo certo, no Hospital de Santa Marta - nomeado enfermeiro, nível 1, do quadro do Hospital de Santa Marta.
+[nome], enfermeiro, em regime de contrato de trabalho a termo certo, no Hospital de Santa Marta - nomeado enfermeiro, nível 1, do quadro do Hospital de Santa Marta.
 
-Maria Leonor Pereira Ruivo Duarte, enfermeira, em regime de contrato de trabalho a termo certo, no Hospital de Egas Moniz - nomeada enfermeira, nível 1, do quadro do Hospital de Santa Marta.
+[nome], enfermeira, em regime de contrato de trabalho a termo certo, no Hospital de Egas Moniz - nomeada enfermeira, nível 1, do quadro do Hospital de Santa Marta.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

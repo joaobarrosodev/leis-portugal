@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,20 +136,20 @@ Presidente - Doutor José Manuel Torres Farinha, presidente do Instituto Polité
 
 Vogais efectivos:
 
-Doutor João Manuel Candeias Travassos, professor coordenador do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor coordenador do Instituto Superior de Engenharia de Lisboa.
 
-Doutor José António Martins Ferreira, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Mestre Lourenço Manuel da Costa Pinho, professor-coordenador do Instituto Superior de Engenharia do Porto.
+Mestre [nome], professor-coordenador do Instituto Superior de Engenharia do Porto.
 
-Doutor Manuel José Moreira Freitas, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Paulo Manuel Salgado Tavares de Castro, professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
 
 Vogais suplentes:
 
-Doutor Alfredo da Silva Ribeiro, professor associado com agregação da Universidade de Trás-os-Montes e Alto Douro.
+Doutor [nome], professor associado com agregação da Universidade de Trás-os-Montes e Alto Douro.
 
-Doutor Joaquim João Machado Sabino Domingues, professor-coordenador do Instituto Superior de Engenharia do Porto.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia do Porto.
 
 10 de Maio de 2004. - O Presidente, José Manuel Torres Farinha.

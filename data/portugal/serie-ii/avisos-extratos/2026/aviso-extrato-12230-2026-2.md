@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ validation:
 
 Em cumprimento do disposto na alínea d) do n.º 1 do artigo 4.º da parte preambular da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, que aprovou em anexo a Lei Geral de Trabalho em Funções Públicas (abreviadamente designada por LTFP), e artigos 45.º e seguintes da LTFP, torna-se público que foi homologada a avaliação final da conclusão com sucesso do período experimental referente ao procedimento concursal aberto por aviso publicado no Diário da República, [Aviso (extrato) n.º 26925/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/26925-2024-898480816), para a carreira/categoria de Técnico superior, com os seguintes trabalhadores:
 
-Cátia Andreia Araújo Fernandes - homologada por despacho de 20 de novembro de 2025,
+[nome] - homologada por despacho de 20 de novembro de 2025,
 
-Jéssica Filipa Figueiredo Ferreira - homologada por despacho de 20 de novembro de 2025,
+[nome] - homologada por despacho de 20 de novembro de 2025,
 
-Raquel Noémia Almeida Félix Almeida - homologada por despacho de 20 de novembro de 2025
+[nome] - homologada por despacho de 20 de novembro de 2025
 
 12 de maio de 2026. - O Presidente da Câmara Municipal, João Manuel dos Santos Lopes Gonçalves.
 

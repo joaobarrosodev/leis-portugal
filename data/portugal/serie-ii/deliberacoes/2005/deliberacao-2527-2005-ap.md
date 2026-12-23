@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 2527/2005 - AP
 
-Deliberação n.º 2527/2005 - AP. - Por deliberação de 5 de Maio de 2005 do conselho de administração da Administração Regional de Saúde do Norte, foi ratificado o contrato de trabalho a termo resolutivo certo, celebrado pelo período de três meses, em regime de trinta e cinco horas semanais, com o assistente de saúde pública Nuno Miguel Jazelino Silva Vieira da Costa, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Lousada, com efeitos a 3 de Janeiro de 2005.
+Deliberação n.º 2527/2005 - AP. - Por deliberação de 5 de Maio de 2005 do conselho de administração da Administração Regional de Saúde do Norte, foi ratificado o contrato de trabalho a termo resolutivo certo, celebrado pelo período de três meses, em regime de trinta e cinco horas semanais, com o assistente de saúde pública [nome], para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Lousada, com efeitos a 3 de Janeiro de 2005.
 
 1 de Junho de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

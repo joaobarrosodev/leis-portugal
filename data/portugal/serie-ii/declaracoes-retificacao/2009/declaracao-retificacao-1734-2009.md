@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1734/2009
 
-Para os devidos efeitos se declara que na deliberação n.º 1988/2009, publicada no Diário da República 2.ª série n.º 131 de 09 de Julho de 2009, onde é nomeado para o cargo de Adjunto da Directora, ao abrigo do disposto no artigo 24 do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril, o professor Orlandino Sérgio Barreira da Silva, saiu com a seguinte incorrecção que assim se rectifica:
+Para os devidos efeitos se declara que na deliberação n.º 1988/2009, publicada no Diário da República 2.ª série n.º 131 de 09 de Julho de 2009, onde é nomeado para o cargo de Adjunto da Directora, ao abrigo do disposto no artigo 24 do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril, o professor [nome], saiu com a seguinte incorrecção que assim se rectifica:
 
 Onde se lê "...que iniciará funções no dia 1 de Julho de 2009", deve ler-se: "...iniciará funções no dia 1 de Agosto de 2009"
 

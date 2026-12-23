@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 1461/2001 (2.ª série)
 
-Portaria n.º 1461/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada exonerar o 26858, capitão-de-mar-e-guerra da reserva, na efectividade de serviço, António Luís Santarém da Cruz, do cargo de juiz militar do Tribunal Militar da Marinha (presidente), a contar de 7 de Outubro de 2001, mantendo-se contudo em funções como juiz ad hoc, nos termos do n.º 3 do artigo 237.º do Código de Justiça Militar, para o julgamento dos casos que foram presentes ao Tribunal Militar da Marinha no lapso de tempo em que esteve investido no referido cargo, e nomear em sua substituição o 86363, capitão-de-mar-e-guerra da classe de administração naval da reserva, na efectividade de serviço, Manuel de Campos Pereira Bento, para o referido cargo.
+Portaria n.º 1461/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada exonerar o [número], capitão-de-mar-e-guerra da reserva, na efectividade de serviço, [nome], do cargo de juiz militar do Tribunal Militar da Marinha (presidente), a contar de 7 de Outubro de 2001, mantendo-se contudo em funções como juiz ad hoc, nos termos do n.º 3 do artigo 237.º do Código de Justiça Militar, para o julgamento dos casos que foram presentes ao Tribunal Militar da Marinha no lapso de tempo em que esteve investido no referido cargo, e nomear em sua substituição o [número], capitão-de-mar-e-guerra da classe de administração naval da reserva, na efectividade de serviço, [nome], para o referido cargo.
 
 20 de Agosto de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

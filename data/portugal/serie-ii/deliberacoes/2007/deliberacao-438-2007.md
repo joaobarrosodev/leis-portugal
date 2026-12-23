@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2526951:por
 title: Deliberação n.º 438/2007
 short_title: null
-summary: Exoneração do assistente graduado de pediatria Abílio Jorge da Silva Guimarães
+summary: Exoneração do assistente graduado de pediatria [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 438/2007
 
-Por deliberação do conselho de administração de 6 de Dezembro de 2006, foi autorizada a exoneração, a seu pedido, ao assistente graduado de pediatria Abílio Jorge da Silva Guimarães, com efeitos a partir de 4 de Janeiro de 2007. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração de 6 de Dezembro de 2006, foi autorizada a exoneração, a seu pedido, ao assistente graduado de pediatria [nome], com efeitos a partir de 4 de Janeiro de 2007. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de Fevereiro de 2007. - A Vogal Executiva, Ana Lúcia Castro.

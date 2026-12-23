@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Deliberação n.º 4160/2005 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Macedo de Cavaleiros:
 
-Mónica Alexandra Antunes Baptista, TDT/saúde ambiental - início em 7 de Junho de 2005.
+[nome], TDT/saúde ambiental - início em 7 de Junho de 2005.
 
 Sede da Sub-Região de Saúde de Bragança:
 
-Ana Denise Fernandes de Morais, técnica superior de 2.ª classe - início em 19 de Julho de 2005.
+[nome], técnica superior de 2.ª classe - início em 19 de Julho de 2005.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

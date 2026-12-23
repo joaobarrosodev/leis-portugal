@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -258,23 +260,23 @@ VII.4 - O processo integral do concurso pode ser consultado pelos candidatos, me
 
 VIII - Júri do concurso:
 
-Presidente: Luís Filipe Menezes, Professor Catedrático e Vice-Reitor da Universidade de Coimbra;
+Presidente: [nome], Professor Catedrático e Vice-Reitor da Universidade de Coimbra;
 
 Vogais:
 
-Doutor António Muro Alvarez, Professor Catedrático da Universidade de Salamanca;
+Doutor [nome], Professor Catedrático da Universidade de Salamanca;
 
-Doutora Maria de Lurdes Pinho de Almeida Souteiro Bastos, Professora Catedrática da Faculdade de Farmácia da Universidade do Porto;
+Doutora [nome], Professora Catedrática da Faculdade de Farmácia da Universidade do Porto;
 
-Doutora Dora Maria Tuna de Oliveira Brites, Investigadora Coordenadora com Agregação e Professora Catedrática Convidada da Faculdade de Farmácia da Universidade do Porto;
+Doutora [nome], Investigadora Coordenadora com Agregação e Professora Catedrática Convidada da Faculdade de Farmácia da Universidade do Porto;
 
-Doutora Cecília Maria Pereira Rodrigues, Professora Catedrática da Faculdade de Farmácia da Universidade do Porto;
+Doutora [nome], Professora Catedrática da Faculdade de Farmácia da Universidade do Porto;
 
-Doutor Francisco José de Baptista Veiga, Professor Catedrático da Faculdade de Farmácia da Universidade de Coimbra;
+Doutor [nome], Professor Catedrático da Faculdade de Farmácia da Universidade de Coimbra;
 
-Doutor João António Nave Laranjinha, Professor Catedrático da Faculdade de Farmácia da Universidade de Coimbra.
+Doutor [nome], Professor Catedrático da Faculdade de Farmácia da Universidade de Coimbra.
 
-Nas suas faltas e impedimentos, o Presidente do Júri será substituído pelo Doutor Francisco José de Baptista Veiga, Professor Catedrático da Faculdade de Farmácia da Universidade de Coimbra que, em igual caso de impedimento, será substituído pelo Vogal Doutor João António Nave Laranjinha, Professor Catedrático da Faculdade de Farmácia da Universidade de Coimbra.
+Nas suas faltas e impedimentos, o Presidente do Júri será substituído pelo Doutor [nome], Professor Catedrático da Faculdade de Farmácia da Universidade de Coimbra que, em igual caso de impedimento, será substituído pelo Vogal Doutor [nome], Professor Catedrático da Faculdade de Farmácia da Universidade de Coimbra.
 
 Para constar se lavrou o presente Edital, que vai ser publicado na 2.ª série do Diário da República, na Bolsa de Emprego Público (BEP), e em língua portuguesa e inglesa no sítio da Internet da Universidade de Coimbra, em http://www.uc.pt/emprego, e no pan-European Researcher's Mobility Portal, em http://www.eracareers.pt/.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,17 +116,17 @@ validation:
 
 Regulamento e Tabela Geral de Taxas
 
-Em conformidade com o disposto nas alíneas d) e f), do n.º 1, do artigo 9.º, conjugadas com a alínea h), do n.º 1, do artigo 16.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro que estabelece o Regime Jurídico das Autarquias Locais, e tendo em vista o estabelecido nos n.os 23.º e 24.º da Lei que estabelece o Regime Financeiro das Autarquias Locais, ([Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro) e no Regime Geral de Taxas das Autarquias Locais ([Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492), de 29 de dezembro), é aprovado o Regulamento e Tabela de Taxas em vigor na União das Freguesias de Ovar, São João, Arada e São Vicente de Pereira Jusã.
+Em conformidade com o disposto nas alíneas d) e f), do n.º 1, do artigo 9.º, conjugadas com a alínea h), do n.º 1, do artigo 16.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro que estabelece o Regime Jurídico das Autarquias Locais, e tendo em vista o estabelecido nos n.os 23.º e 24.º da Lei que estabelece o Regime Financeiro das Autarquias Locais, ([Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro) e no Regime Geral de Taxas das Autarquias Locais ([Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492), de 29 de dezembro), é aprovado o Regulamento e Tabela de Taxas em vigor na União das Freguesias de Ovar, São João, Arada e São Vicente de [nome].
 
 ### CAPÍTULO I — Disposições Gerais
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento e tabelas anexas têm por finalidade fixar os quantitativos a cobrar por todas as atividades da União de Freguesias de Ovar, São João, Arada e São Vicente de Pereira Jusã no que se refere à prestação concreta de um serviço público local, na utilização de bens do domínio público e privado da Freguesia.
+O presente Regulamento e tabelas anexas têm por finalidade fixar os quantitativos a cobrar por todas as atividades da União de Freguesias de Ovar, São João, Arada e São Vicente de [nome] no que se refere à prestação concreta de um serviço público local, na utilização de bens do domínio público e privado da Freguesia.
 
 ###### Artigo 2.º — Sujeitos
 
-1 - O sujeito ativo da relação jurídico-tributária, titular do direito de exigir aquela prestação é a União de Freguesias de Ovar, São João, Arada e São Vicente de Pereira Jusã.
+1 - O sujeito ativo da relação jurídico-tributária, titular do direito de exigir aquela prestação é a União de Freguesias de Ovar, São João, Arada e São Vicente de [nome].
 
 2 - O sujeito passivo é a pessoa singular ou coletiva e outras entidades legalmente equiparadas que estejam vinculadas ao cumprimento da prestação tributária.
 
@@ -142,7 +144,7 @@ O presente Regulamento e tabelas anexas têm por finalidade fixar os quantitativ
 
 ###### Artigo 4.º — Taxas
 
-A Junta de Freguesia de Ovar, São João, Arada e São Vicente de Pereira Jusã cobra as seguintes taxas:
+A Junta de Freguesia de Ovar, São João, Arada e São Vicente de [nome] cobra as seguintes taxas:
 
 a) Serviços administrativos;
 
@@ -516,6 +518,6 @@ As taxas identificadas nesta tabela encontram-se sustentadas no custo de contrap
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2022/04/083000000/0041600432.pdf)
 
-29 de março de 2022. - O Presidente da União das Freguesias de Ovar, São João, Arada e São Vicente de Pereira Jusã, Bruno Manuel Martins Oliveira e Silva.
+29 de março de 2022. - O Presidente da União das Freguesias de Ovar, São João, Arada e São Vicente de [nome], Bruno Manuel Martins Oliveira e Silva.
 
 315173499

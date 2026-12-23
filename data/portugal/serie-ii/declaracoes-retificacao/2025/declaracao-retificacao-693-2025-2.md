@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Faz-se público que, no âmbito do procedimento concursal nacional de habilitaç
 
 Onde se lê:
 
-«Presidente: Dr. António Luís Rita Moreira - Assistente Graduada Sénior - Instituto Português de Oncologia de Lisboa Francisco Gentil, EPE;»
+«Presidente: Dr. [nome] - Assistente Graduada Sénior - Instituto Português de Oncologia de Lisboa Francisco Gentil, EPE;»
 
 deve ler-se:
 
-«Presidente: Dr.ª Sandra Isabel Silva Custódio - assistente graduado sénior - Unidade Local de Saúde de Gaia e Espinho, EPE;»
+«Presidente: Dr.ª [nome] - assistente graduado sénior - Unidade Local de Saúde de Gaia e Espinho, EPE;»
 
 23 de julho de 2025. - A Vogal do Conselho Diretivo, Paula Cabral Oliveira.
 

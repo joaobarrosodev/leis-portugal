@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Deliberação n.º 2067/2001 - AP. - Por deliberação de 4 de Outubro de 2001 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Joaquim José Jesus de Sá Vieira Mouta - exonerado, a seu pedido, do cargo de técnico-adjunto do coordenador do Centro Regional de Saúde Pública, com efeitos a partir de 5 de Outubro de 2001.
+[nome] - exonerado, a seu pedido, do cargo de técnico-adjunto do coordenador do Centro Regional de Saúde Pública, com efeitos a partir de 5 de Outubro de 2001.
 
-Maria do Carmo Moreira Ferreira - nomeada, em comissão de serviço, técnica-adjunta não médica, do coordenador do Centro Regional de Saúde Pública, nos termos do n.º 2 do artigo 9.º do [Decreto-Lei n.º 286/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/286-1999-352956), de 27 de Julho.
+[nome] - nomeada, em comissão de serviço, técnica-adjunta não médica, do coordenador do Centro Regional de Saúde Pública, nos termos do n.º 2 do artigo 9.º do [Decreto-Lei n.º 286/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/286-1999-352956), de 27 de Julho.
 
 6 de Novembro de 2001. - Pelo Conselho de Administração, a Vogal, Olímpia Oliveira Aleixo.

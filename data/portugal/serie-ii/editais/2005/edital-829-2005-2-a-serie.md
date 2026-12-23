@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,16 +156,16 @@ Presidente - Doutora Maria Ana de Carvalho Viana Baptista, professora-coordenado
 
 Vogais:
 
-Adolfo Steiger Garção, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+[nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Moisés Simões Piedade, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+[nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Carlos Alberto Caridade Monteiro Couto, professor catedrático da Universidade do Minho.
+[nome], professor catedrático da Universidade do Minho.
 
-Maria Manuela de Almeida Carvalho Vieira, professora-coordenadora com agregação do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
+[nome], professora-coordenadora com agregação do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
 
-Manuel Martins Barata, professor-coordenador do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
+[nome], professor-coordenador do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
 
-Suplente - José Manuel Proença Cameira, professor-coordenador do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
+Suplente - [nome], professor-coordenador do Instituto Superior de Engenharia, do Instituto Politécnico de Lisboa.
 
 31 de Agosto de 2005. - A Presidente do Conselho Directivo, Maria Ana de Carvalho Viana Baptista.

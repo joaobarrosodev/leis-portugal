@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Onde se lê:
 
-«[...] foi extinto o vínculo de emprego público do técnico de justiça Cláudio Marcos Fernandes Costa, do mapa de pessoal do núcleo de Lisboa do Tribunal Judicial da Comarca de Lisboa Norte [...]»
+«[...] foi extinto o vínculo de emprego público do técnico de justiça [nome], do mapa de pessoal do núcleo de Lisboa do Tribunal Judicial da Comarca de Lisboa Norte [...]»
 
 deve ler-se:
 
-«[...] foi extinto o vínculo de emprego público do técnico de justiça Cláudio Marcos Fernandes Costa, do mapa de pessoal do núcleo de Loures do Tribunal Judicial da Comarca de Lisboa Norte [...]»
+«[...] foi extinto o vínculo de emprego público do técnico de justiça [nome], do mapa de pessoal do núcleo de Loures do Tribunal Judicial da Comarca de Lisboa Norte [...]»
 
 6 de outubro de 2026. - A Diretora de Serviços de Recursos Humanos, Susana Ribeiro.
 

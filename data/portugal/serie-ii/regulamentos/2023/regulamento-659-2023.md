@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:214252615:por
 title: Regulamento n.º 659/2023
 short_title: null
-summary: Aprovação do Regulamento do Orçamento Participativo Jovem de Manteigas
+summary: Aprovação do Regulamento do Orçamento Participativo Jovem [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Regulamento n.º 659/2023
 
-Regulamento do Orçamento Participativo Jovem de Manteigas
+Regulamento do Orçamento Participativo Jovem [nome]
 
 A Constituição da República Portuguesa estabelece, no seu artigo 48.º, que "todos os cidadãos têm o direito de tomar parte na vida política e na direção dos assuntos públicos do país, diretamente ou por intermédio de representantes livremente eleitos".
 

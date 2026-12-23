@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:212905247:por
 title: Deliberação n.º 505/2023
 short_title: null
-summary: Delegação de competências do conselho de administração no presidente, Dr. António José da Silva Pimenta Marinho
+summary: Delegação de competências do conselho de administração no presidente, Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 505/2023
 
-Deliberação do Conselho de Administração da ERS de delegação de competências no Presidente, Dr. António José da Silva Pimenta Marinho
+Deliberação do Conselho de Administração da ERS de delegação de competências no Presidente, Dr. [nome]
 
 Nos termos do disposto no n.º 1 do artigo 44.º do Código de Procedimento Administrativo, conjugado com o estabelecido no n.º 6 do artigo 40.º dos Estatutos da ERS, aprovados em anexo ao [Decreto-Lei n.º 126/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2014-56304800), de 22 de agosto, o Conselho de Administração delibera delegar no Presidente do Conselho de Administração da Entidade Reguladora da Saúde, Dr. António José da Silva Pimenta Marinho, com a faculdade de subdelegar, os poderes necessários para a prática dos atos previstos nos artigos 15.º e 22.º da [Lei n.º 26/2016](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), de 22 de agosto:
 

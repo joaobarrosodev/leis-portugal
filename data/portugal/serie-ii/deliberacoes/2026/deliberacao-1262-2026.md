@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,7 +148,7 @@ d) As competências cometidas à Direção de Desenvolvimento de Serviços Digit
 
 e) As competências cometidas à Direção de Operação de Serviços Digitais.
 
-2 - Delegar no Vogal do Conselho Diretivo, Luís de Bernardes Rebelo, as competências para decidir os assuntos relativos às áreas de missão e de atividade da ARTE, I. P.:
+2 - Delegar no Vogal do Conselho Diretivo, [nome], as competências para decidir os assuntos relativos às áreas de missão e de atividade da ARTE, I. P.:
 
 a) As competências cometidas à Direção de Administração Geral;
 
@@ -160,13 +162,13 @@ e) As competências cometidas à Direção de Infraestruturas Tecnológicas;
 
 f) As competências cometidas à Direção de Marketing e Comunicação.
 
-3 - Delegar na Vogal do Conselho Diretivo, Mónica Catarina Pinheiro Letra, as competências para decidir os assuntos relativos às áreas de missão e de atividade da ARTE, I. P.:
+3 - Delegar na Vogal do Conselho Diretivo, [nome], as competências para decidir os assuntos relativos às áreas de missão e de atividade da ARTE, I. P.:
 
 a) As competências cometidas à Direção de Gestão de Atendimento;
 
 b) As competências cometidas à Direção de Expansão de Rede.
 
-4 - Delegar no Presidente Manuel Inácio Veladas Dias, na Vogal Mónica Catarina Pinheiro Letra e no Vogal Luís de Bernardes Rebelo as competências cometidas à Equipa de Apoio ao Conselho Diretivo, devendo decidir de forma articulada sobre as mesmas.
+4 - Delegar no Presidente Manuel Inácio Veladas Dias, na Vogal [nome] e no Vogal [nome] as competências cometidas à Equipa de Apoio ao Conselho Diretivo, devendo decidir de forma articulada sobre as mesmas.
 
 5 - Delegar em cada um dos membros do Conselho Diretivo, no âmbito da respetiva área de atuação, as competências para:
 
@@ -208,7 +210,7 @@ r) Autenticar o livro de reclamações, nos termos do n.º 2 do artigo 38.º do 
 
 s) Assinar e visar a correspondência relacionada com assuntos inerentes aos atos ora delegados, com exceção da correspondência direta com o Presidente da República, o Presidente da Assembleia da República, os Presidentes dos Tribunais Superiores, do Tribunal Constitucional e do Tribunal de Contas, o Primeiro-Ministro e membros do Governo, o Procurador-Geral da República e os Presidentes de outros institutos públicos.
 
-6 - No âmbito dos artigos 4.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 107/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2012-551977), de 18 de maio, e do artigo 6.º do [Decreto-Lei n.º 49/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2024-875899341), de 8 de agosto, delegar no Vogal Luís de Bernardes Rebelo as competências para:
+6 - No âmbito dos artigos 4.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 107/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2012-551977), de 18 de maio, e do artigo 6.º do [Decreto-Lei n.º 49/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2024-875899341), de 8 de agosto, delegar no Vogal [nome] as competências para:
 
 a) Decidir a comunicação de sujeição, ou não, a parecer prévio da ARTE, I. P., às entidades sujeitas no âmbito de aplicação e instrução do referido diploma;
 
@@ -224,15 +226,15 @@ f) Fiscalizar o cumprimento das regras do [Decreto-Lei n.º 49/2024](https://dia
 
 7 - No âmbito do artigo 42.º do Código do Procedimento Administrativo, nas ausências, faltas e impedimentos de qualquer dos membros do Conselho Diretivo, as competências neles delegadas são exercidas nos seguintes termos:
 
-a) Na falta, ausência ou impedimento do Presidente do Conselho Diretivo, Manuel Inácio Veladas Dias, as suas competências são exercidas pela Vogal Mónica Catarina Pinheiro Letra e, na falta desta, pelo Vogal Luís de Bernardes Rebelo;
+a) Na falta, ausência ou impedimento do Presidente do Conselho Diretivo, Manuel Inácio Veladas Dias, as suas competências são exercidas pela Vogal [nome] e, na falta desta, pelo Vogal [nome];
 
-b) Na falta, ausência ou impedimento da Vogal Mónica Catarina Pinheiro Letra, as suas competências são exercidas pelo Presidente Manuel Inácio Veladas Dias e, na falta deste, pelo Vogal Luís de Bernardes Rebelo;
+b) Na falta, ausência ou impedimento da Vogal [nome], as suas competências são exercidas pelo Presidente Manuel Inácio Veladas Dias e, na falta deste, pelo Vogal [nome];
 
-c) Na falta, ausência ou impedimento do Vogal Luís de Bernardes Rebelo, as suas competências são exercidas pelo Presidente Manuel Inácio Veladas Dias e, na falta deste, pela Vogal Mónica Catarina Pinheiro Letra;
+c) Na falta, ausência ou impedimento do Vogal [nome], as suas competências são exercidas pelo Presidente Manuel Inácio Veladas Dias e, na falta deste, pela Vogal [nome];
 
 d) A respetiva suplência, quando solicitada, é assegurada pelo diretor mais antigo na ARTE, I. P.
 
-8 - No âmbito da alínea o) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, designar como secretário Francisco Jorge Gonçalves, Diretor da Direção Jurídica, a quem caberá certificar atos e deliberações e autorizar a restituição de documentos aos interessados.
+8 - No âmbito da alínea o) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, designar como secretário [nome], Diretor da Direção Jurídica, a quem caberá certificar atos e deliberações e autorizar a restituição de documentos aos interessados.
 
 9 - Todas as delegações de competências do Conselho Diretivo nos seus membros são subdelegáveis.
 

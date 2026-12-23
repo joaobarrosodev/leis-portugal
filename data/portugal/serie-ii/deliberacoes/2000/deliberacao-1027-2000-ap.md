@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ Deliberação n.º 1027/2000 - AP. - Por deliberação do conselho de administra
 
 Autorizada a prorrogação, por mais um ano, do regime de trabalho de horário acrescido, aos seguintes técnicos de diagnóstico e terapêutica, área de radiologia, com efeitos a 1 de Abril de 2000:
 
-Fátima Maria Pinho Dias - técnica de 1.ª classe.
+[nome] - técnica de 1.ª classe.
 
-José Simão Alves Barbosa - técnico principal.
+[nome] - técnico principal.
 
-Mónica Maria Moreira Guedes - técnica de 1.ª classe.
+[nome] - técnica de 1.ª classe.
 
-Pedro Abílio Soares Meireles - técnico de 2.ª classe.
+[nome] - técnico de 2.ª classe.
 
-Rui Amadeu Capelas Quintã - técnico de 1.ª classe.
+[nome] - técnico de 1.ª classe.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

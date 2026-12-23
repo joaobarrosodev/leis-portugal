@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:800754:por
 title: Deliberação n.º 69/2010
 short_title: null
-summary: Autoriza a atribuição do regime de horário acrescido de 42 horas semanais aos enfermeiros Maria José Jesus Topa e
-  José Rolando Brás Azevedo, da Unidade de Saúde Familiar Nova Salus
+summary: Autoriza a atribuição do regime de horário acrescido de 42 horas semanais aos enfermeiros [nome], da Unidade de Saúde
+  Familiar Nova Salus
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,8 +85,8 @@ validation:
 
 # Deliberação n.º 69/2010
 
-Por deliberação do Conselho de Administração de 09 de Fevereiro de 2007, da Administração Regional de Saúde do Norte, foi autorizada a atribuição do regime de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 02 de Janeiro de 2007, aos Enfermeiros Maria José Jesus Topa e José Rolando Brás Azevedo a exercer funções na Administração Regional de Saúde do Norte, Centro de Saúde de Soares dos Reis e Oliveira do Douro, Unidade de Saúde Familiar de Nova Salus.
+Por deliberação do Conselho de Administração de 09 de Fevereiro de 2007, da Administração Regional de Saúde do Norte, foi autorizada a atribuição do regime de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a 02 de Janeiro de 2007, aos Enfermeiros [nome] a exercer funções na Administração Regional de Saúde do Norte, Centro de Saúde de Soares dos Reis e Oliveira do Douro, Unidade de Saúde Familiar de Nova Salus.
 
-Data: 11/12/2009. - Nome: Maria Judite Castro Oliveira, Cargo: Directora do Departamento de Gestão e Administração Geral.
+Data: 11/12/2009. - Nome: [nome]: Directora do Departamento de Gestão e Administração Geral.
 
 202763553

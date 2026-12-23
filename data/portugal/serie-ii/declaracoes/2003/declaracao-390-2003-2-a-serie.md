@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ validation:
 
 Declaração n.º 390/2003 (2.ª série). - Declara-se que nos termos dos n.os 1 e 2 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e por despacho de 10 de Dezembro de 2003 do presidente do conselho de direcção destes Serviços Sociais, foram convertidas em definitivas, com efeitos a partir de 1 de Dezembro de 2003, as nomeações provisórias dos seguintes assistentes administrativos deste organismo:
 
-Maria de Fátima Silva Neves Cardoso, assistente administrativa em regime de contrato administrativo de provimento no Instituto de Solidariedade e Segurança Social.
+[nome], assistente administrativa em regime de contrato administrativo de provimento no Instituto de Solidariedade e Segurança Social.
 
-Maria do Carmo de Jesus Paulino, assistente administrativa em regime de contrato administrativo de provimento na Escola Secundária de Camões.
+[nome], assistente administrativa em regime de contrato administrativo de provimento na Escola Secundária de Camões.
 
-Ana Catarina Pires Machado Gonçalves Martins, em regime de contrato administrativo de provimento na Escola Secundária de Camilo Castelo Branco.
+[nome], em regime de contrato administrativo de provimento na Escola Secundária de Camilo Castelo Branco.
 
 10 de Dezembro de 2003. - O Presidente do Conselho de Direcção, João Inácio Simões de Almeida.

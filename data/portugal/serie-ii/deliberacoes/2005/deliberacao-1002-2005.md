@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1002/2005. - Por deliberação do conselho de administração do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia do Porto, S. A., de 7 de Junho de 2005, no uso das competências delegadas:
 
-Fernando Manuel de Castro Campilho - promovido, precedido de concurso, no lugar de chefe de serviço de medicina interna, da carreira médica hospitalar, em regime de tempo completo, com quarenta e duas horas semanais, com dedicação exclusiva, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação do novo lugar. (Isento de declaração de conformidade do Tribunal de Contas.)
+[nome] - promovido, precedido de concurso, no lugar de chefe de serviço de medicina interna, da carreira médica hospitalar, em regime de tempo completo, com quarenta e duas horas semanais, com dedicação exclusiva, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação do novo lugar. (Isento de declaração de conformidade do Tribunal de Contas.)
 
 21 de Junho de 2005. - A Administradora, Marta Araújo.

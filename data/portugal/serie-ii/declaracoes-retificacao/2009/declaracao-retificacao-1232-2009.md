@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,19 +98,19 @@ c) Valor da actividade pedagógica do candidato - até 0,30
 
 III - O júri tem a seguinte constituição:
 
-Presidente: Presidente do conselho científico da Faculdade de Medicina da Universidade de Coimbra, Professora Doutora Catarina Isabel Neno Resende de Oliveira, por despacho de subdelegação de competências, publicado no Diário da República, 2.ª série, n.º 119, de 22 de Junho de 2007.
+Presidente: Presidente do conselho científico da Faculdade de Medicina da Universidade de Coimbra, Professora [nome], por despacho de subdelegação de competências, publicado no Diário da República, 2.ª série, n.º 119, de 22 de Junho de 2007.
 
 Vogais:
 
-Doutora Maria do Carmo Fonseca, Professora Catedrática da Faculdade de Medicina da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática da Faculdade de Medicina da Universidade de Lisboa;
 
-Doutora Maria Dulce Cordeiro Madeira, Professora Catedrática da Faculdade de Medicina da Universidade do Porto;
+Doutora [nome], Professora Catedrática da Faculdade de Medicina da Universidade do Porto;
 
-Doutor Rogério Alves Ferreira Monteiro, Professor Catedrático do Instituto de Ciências Biomédicas da Universidade do Porto;
+Doutor [nome], Professor Catedrático do Instituto de Ciências Biomédicas da Universidade do Porto;
 
-Doutor Salvador Manuel Correia Massano Cardoso, Professor Catedrático da Faculdade de Medicina da Universidade de Coimbra;
+Doutor [nome], Professor Catedrático da Faculdade de Medicina da Universidade de Coimbra;
 
-Doutor Manuel Amaro Matos Santos Rosa, Professor Catedrático da Faculdade de Medicina da Universidade de Coimbra;
+Doutor [nome], Professor Catedrático da Faculdade de Medicina da Universidade de Coimbra;
 
 (Não carece de verificação prévia do Tribunal de Contas)
 

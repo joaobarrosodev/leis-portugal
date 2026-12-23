@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 784/2003 (2.ª série)
 
-Portaria n.º 784/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército abater aos quadros permanentes o SAJ SGE NIM 05877386, Adérito Duarte Simões Tostão, nos termos da alínea d) do n.º 1 do artigo 171.º do EMFAR, a partir de 22 de Abril de 2003.
+Portaria n.º 784/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército abater aos quadros permanentes o SAJ SGE NIM [número], [nome], nos termos da alínea d) do n.º 1 do artigo 171.º do EMFAR, a partir de 22 de Abril de 2003.
 
 2 de Junho de 2003. - O Chefe do Estado-Maior do Exército, José Manuel da Silva Viegas, general.

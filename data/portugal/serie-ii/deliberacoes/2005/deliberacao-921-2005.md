@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 921/2005
 
-Deliberação n.º 921/2005. - Delegação de poderes. - O conselho directivo da Comissão do Mercado de Valores Mobiliários (CMVM) deliberou, em reunião de 23 de Junho de 2005, conforme consta da acta n.º 26/2005, delegar, nos termos dos artigos 9.º, alínea l), e 11.º, n.º 1, do Estatuto da CMVM, aprovado pelo [Decreto-Lei n.º 473/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/473-1999-682985), de 8 de Novembro, conjugados com o artigo 35.º, n.º 1, do Código do Procedimento Administrativo, no Dr. Francisco José Neto Melro, director do Departamento Administrativo e Financeiro da CMVM, todos os poderes necessários para a percepção das taxas devidas à CMVM, previstas nos artigos 9.º, 25.º-A e 26.º do Estatuto da CMVM, nomeadamente:
+Deliberação n.º 921/2005. - Delegação de poderes. - O conselho directivo da Comissão do Mercado de Valores Mobiliários (CMVM) deliberou, em reunião de 23 de Junho de 2005, conforme consta da acta n.º 26/2005, delegar, nos termos dos artigos 9.º, alínea l), e 11.º, n.º 1, do Estatuto da CMVM, aprovado pelo [Decreto-Lei n.º 473/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/473-1999-682985), de 8 de Novembro, conjugados com o artigo 35.º, n.º 1, do Código do Procedimento Administrativo, no Dr. [nome], director do Departamento Administrativo e Financeiro da CMVM, todos os poderes necessários para a percepção das taxas devidas à CMVM, previstas nos artigos 9.º, 25.º-A e 26.º do Estatuto da CMVM, nomeadamente:
 
 a) Receber declarações e suas alterações;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,24 +88,24 @@ Deliberação n.º 255/2000 - AP. - Por deliberação de 25 de Novembro de 1999 
 
 Autorizada a prorrogação do regime de horário acrescido, 42 horas semanais, por um período de seis meses, com efeitos a partir de 1 de Dezembro de 1999, ao seguinte pessoal de enfermagem:
 
-Anabela de Sousa Fernandes - enfermeira, nível 1.
+[nome] - enfermeira, nível 1.
 
-Ana Maria Silva Cerqueira - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Claudina Eduarda Pereira da Silva Dias Pimenta - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Fernanda Maria Guimarães Dias Pereira - enfermeira, nível 1.
+[nome] - enfermeira, nível 1.
 
-Maria Alice de Magalhães Teixeira Pinto dos Santos - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Maria de Fátima Linhares Sendim de Passos - enfermeira, nível 1.
+[nome] - enfermeira, nível 1.
 
-Maria Isabel de Oliveira Carvalho - parteira.
+[nome] - parteira.
 
-Maria Joaquina Pedrosa Lourenço Godinho - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Maria Manuela da Silva Carvalho - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Teresa Maria Salvado Correia Gomes - enfermeira graduada.
+[nome] - enfermeira graduada.
 
 6 de Janeiro de 2000. - O Administrador Hospitalar, Américo Fernando Sereno Afonso.

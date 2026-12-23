@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 46/2000 (2.ª série)
 
-Edital n.º 46/2000 (2.ª série). - O Doutor Júlio Domingos Pedrosa da Luz de Jesus, professor catedrático e reitor da Universidade de Aveiro, no uso da competência que lhe foi conferida pelo artigo 12.º dos Estatutos da Universidade de Aveiro, conjugado com o artigo 20.º da [Lei n.º 108/88](https://diariodarepublica.pt/dr/detalhe/lei/108-1988-355494), de 24 de Setembro, nos termos do disposto no artigo 37.º e nos n.os 2 e 3 do artigo 39.º do Estatuto da Carreira Docente Universitária, publicado em anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, faz saber que, pelo prazo de 30 dias contados do dia imediato àquele em que o presente edital for publicado no Diário da República se abre concurso documental para preenchimento de um lugar de professor associado do grupo/subgrupo 3 - Economia e Gestão.
+Edital n.º 46/2000 (2.ª série). - O Doutor [nome], professor catedrático e reitor da Universidade de Aveiro, no uso da competência que lhe foi conferida pelo artigo 12.º dos Estatutos da Universidade de Aveiro, conjugado com o artigo 20.º da [Lei n.º 108/88](https://diariodarepublica.pt/dr/detalhe/lei/108-1988-355494), de 24 de Setembro, nos termos do disposto no artigo 37.º e nos n.os 2 e 3 do artigo 39.º do Estatuto da Carreira Docente Universitária, publicado em anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, faz saber que, pelo prazo de 30 dias contados do dia imediato àquele em que o presente edital for publicado no Diário da República se abre concurso documental para preenchimento de um lugar de professor associado do grupo/subgrupo 3 - Economia e Gestão.
 
 I - Requisitos gerais e especiais de admissão - em conformidade com o disposto nos artigos 41.º, 42.º, 43.º e 44.º, n.os 1 e 2, do Estatuto da Carreira Docente Universitária (ECDU), publicado em anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, poderão apresentar-se ao concurso:
 

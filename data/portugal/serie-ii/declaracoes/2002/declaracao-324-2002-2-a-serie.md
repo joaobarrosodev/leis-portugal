@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,11 +109,11 @@ Não havendo mais intervenções entrou-se na ordem de trabalhos:
 
 4 - Informação pelo Sr. Presidente sobre a actividade da Câmara Municipal.
 
-Quanto ao primeiro ponto "Alteração sujeita a regime simplificado do Plano Director Municipal do Concelho de Vila Real de Santo António - erro material na representação cartográfica" o Sr. Presidente da Mesa leu uma proposta vinda da Câmara que propõe uma alteração ao regime simplificado do PDM devido ao erro material da representação cartográfica da Guadimonte, a qual é fundamentada pelos pareceres técnicos da Dr.ª Ana Rita A. Costa, da chefe de divisão de Planeamento e Urbanismo e do técnico responsável pelo PDM.
+Quanto ao primeiro ponto "Alteração sujeita a regime simplificado do Plano Director Municipal do Concelho de Vila Real de Santo António - erro material na representação cartográfica" o Sr. Presidente da Mesa leu uma proposta vinda da Câmara que propõe uma alteração ao regime simplificado do PDM devido ao erro material da representação cartográfica da Guadimonte, a qual é fundamentada pelos pareceres técnicos da Dr.ª [nome], da chefe de divisão de Planeamento e Urbanismo e do técnico responsável pelo PDM.
 
-O Sr. João Rodrigues pediu a palavra dizendo que tendo em conta todos os pareceres que acompanhavam a proposta não lhe oferecia dúvidas nenhuma as alterações propostas ao PDM.
+O Sr. [nome] pediu a palavra dizendo que tendo em conta todos os pareceres que acompanhavam a proposta não lhe oferecia dúvidas nenhuma as alterações propostas ao PDM.
 
-O Sr. António Cabrita perguntou quais os sócios que compunham a sociedade que requeria aquela alteração ao que o vice-presidente respondeu que não tinha o processo em seu poder para lhe poder responder. Finalmente encontrou a escritura de compra e venda, e então respondeu.
+O Sr. [nome] perguntou quais os sócios que compunham a sociedade que requeria aquela alteração ao que o vice-presidente respondeu que não tinha o processo em seu poder para lhe poder responder. Finalmente encontrou a escritura de compra e venda, e então respondeu.
 
 Não havendo mais inscrições, este ponto foi posto à votação tendo sido aprovado por 20 votos favoráveis e com duas abstenções.
 

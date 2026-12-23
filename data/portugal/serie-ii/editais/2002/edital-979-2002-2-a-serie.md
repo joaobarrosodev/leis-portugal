@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ Entrevista, se necessário.
 
 8 - A lista de candidatos e de classificação final será afixada no departamento da correspondente área científica e nos Serviços Académicos (Sector de Concursos e Actos Académicos).
 
-9 - O formulário encontra-se disponível nos Serviços Académicos da Universidade da Beira Interior, para onde poderão ser solicitados exemplares de segunda-feira a sexta-feira, das 9 horas às 17 horas e 30 minutos (telefone: 275319736 e 275319737; telefaxe: 275319737, e na Internet, no endereço http://www.academicos.ubi.pt), na secção de recrutamento de docentes.
+9 - O formulário encontra-se disponível nos Serviços Académicos da Universidade da Beira Interior, para onde poderão ser solicitados exemplares de segunda-feira a sexta-feira, das 9 horas às 17 horas e 30 minutos (telefone: [número] e [número]; telefaxe: 275319737, e na Internet, no endereço http://www.academicos.ubi.pt), na secção de recrutamento de docentes.
 
 10 - As candidaturas deverão ser apresentadas, dentro do prazo do concurso, nos Serviços Académicos da Universidade da Beira Interior (Sector de Concursos e Actos Académicos), Rua do Marquês de Ávila e Bolama, 6201-001 Covilhã, pessoalmente, no horário de atendimento ao público, das 10 horas e 30 minutos às 16 horas, ou pelo correio, com aviso de recepção.
 

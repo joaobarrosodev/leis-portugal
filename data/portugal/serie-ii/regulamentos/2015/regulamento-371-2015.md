@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -698,7 +700,7 @@ A seleção do pessoal docente e não docente do IPCA para bolsa de mobilidade �
 
 ###### Artigo 52.º — Assinatura do contrato
 
-O pessoal docente e não docente selecionado para receber uma bolsa de mobilidade terá que assinar um contrato que lhe confere o estatuto de pessoal docente e não docente Erasmus+ perante a Agência Nacional.
+O pessoal docente e não docente selecionado para receber uma bolsa de mobilidade terá que assinar um contrato que lhe confere o estatuto de pessoal docente e não docente [nome]+ perante a Agência Nacional.
 
 #### SECÇÃO VII — Outros programas
 

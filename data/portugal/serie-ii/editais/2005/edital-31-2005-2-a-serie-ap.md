@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Edital n.º 31/2005 (2.ª série) - AP
 
-Edital n.º 31/2005 (2.ª série) - AP. - Pedro Luís Filipe, director do Departamento de Administração Geral e Finanças, no uso dos poderes que me foram delegados pela presidente da Câmara Municipal de Almada, através do seu despacho n.º 165/2002, de 26 de Março:
+Edital n.º 31/2005 (2.ª série) - AP. - [nome], director do Departamento de Administração Geral e Finanças, no uso dos poderes que me foram delegados pela presidente da Câmara Municipal de Almada, através do seu despacho n.º 165/2002, de 26 de Março:
 
 Torno público que a Câmara Municipal de Almada, na sua reunião de 24 de Novembro de 2004, aprovou o projecto de Regulamento dos Mercados Retalhistas Municipais previsto no [Decreto-Lei n.º 340/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/340-1982-396530), de 25 de Agosto, e no [Decreto-Lei n.º 433/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/433-1982-376273), de 27 de Outubro, na sua actual redacção, e que o mesmo é sujeito a apreciação pública.
 

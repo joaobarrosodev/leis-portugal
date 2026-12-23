@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Por ter sido publicado com inexactidão o despacho n.º 12702/2009 no Diário da
 
 Onde se lê
 
-240 Carla Alexandra Tavares Rocha 1-9-12008
+240 [nome] 1-9-12008
 
 Deve ler-se
 
-240 Carla Alexandra Tavares Rocha 11-9-2008
+240 [nome] 11-9-2008
 
 28 de Maio de 2009. - O Presidente do Conselho Executivo, Eduardo José Alves Carreira da Fonseca.
 

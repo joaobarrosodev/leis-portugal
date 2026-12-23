@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ A Casa de Pielas, já referida em documentação de finais do século XVI, foi m
 
 A casa volta-se para um pátio murado, aberto por portal com frontão barroco e centrado por um chafariz de taça circular. Um dos volumes edificados, de possível datação quinhentista, articula-se com um segundo corpo, de planta em L e desenvolvimento horizontal, típico da arquitetura solarenga do norte de Portugal. No piso superior do primeiro edifício encontra-se um oratório neoclássico.
 
-O jardim, em cota inferior em relação à frontaria, constitui um importante testemunho da tradição das «esculturas verdes» em Terras de Basto. Sob a orientação de Dona Justina Pinto Basto, proprietária em meados do século XIX, os jardins da casa foram ornados com teixos, buxos e camélias podados de acordo com a tradição inglesa da topiária, arte que se espalhou pela região a partir de então, granjeando fama aos chamados «Jardins de Basto» e formando sucessivas gerações de jardineiros locais.
+O jardim, em cota inferior em relação à frontaria, constitui um importante testemunho da tradição das «esculturas verdes» em Terras de Basto. Sob a orientação de [nome], proprietária em meados do século XIX, os jardins da casa foram ornados com teixos, buxos e camélias podados de acordo com a tradição inglesa da topiária, arte que se espalhou pela região a partir de então, granjeando fama aos chamados «Jardins de Basto» e formando sucessivas gerações de jardineiros locais.
 
 A classificação da Casa de Pielas, incluindo os jardins e anexos agrícolas reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao valor estético, técnico e material intrínseco do bem, à sua conceção arquitetónica e paisagística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

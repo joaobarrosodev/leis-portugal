@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,27 +120,27 @@ Preâmbulo
 
 Considerando que:
 
-1 - O Arruda Lab é o projeto promovido pela Câmara Municipal que pretende instalar em Arruda dos Vinhos um polo/núcleo de formação da Escola Superior Agrária de Santarém, Instituto Politécnico de Santarém, e outras parcerias com Universidades e Politécnicos, com o objetivo de proporcionar formação superior; criar uma incubadora para a vertente agroindustrial que inclua um laboratório específico; implementar um centro de inovação e tecnologia com ligação ao meio académico científico e tecnológico e proporcionar formação superior e ao longo da vida.
+1 - O [nome] é o projeto promovido pela Câmara Municipal que pretende instalar em Arruda dos Vinhos um polo/núcleo de formação da Escola Superior Agrária de Santarém, Instituto Politécnico de Santarém, e outras parcerias com Universidades e Politécnicos, com o objetivo de proporcionar formação superior; criar uma incubadora para a vertente agroindustrial que inclua um laboratório específico; implementar um centro de inovação e tecnologia com ligação ao meio académico científico e tecnológico e proporcionar formação superior e ao longo da vida.
 
 2 - O Município de Arruda dos Vinhos crê que o foco agroindustrial deste projeto permitirá valorizar os recursos endógenos (nomeadamente a vinha, a carne, as hortícolas e o pão) e assim contribuir para a riqueza e incorporação de mais-valias nos processos produtivos, favorecendo todo o tecido económico local, e a transição para o bio-território e para a bio-economia.
 
-3 - Com a implementação do Arruda Lab, o concelho de Arruda dos Vinhos conseguirá disponibilizar o ensino das ciências desde o pré-escolar até ao ensino superior.
+3 - Com a implementação do [nome], o concelho de Arruda dos Vinhos conseguirá disponibilizar o ensino das ciências desde o pré-escolar até ao ensino superior.
 
 4 - Que se deve proceder à inclusão das seguintes taxas na Tabela de Taxas Municipais:
 
-a) Utilização do Arruda Lab, que se situará, numa primeira fase, no antigo edifício dos paços do concelho onde, depois das obras de requalificação, ficarão instalados o laboratório, incubadora, centro de formação e centro de inovação e tecnologia, podendo alargar-se a outros edifícios municipais;
+a) Utilização do [nome], que se situará, numa primeira fase, no antigo edifício dos paços do concelho onde, depois das obras de requalificação, ficarão instalados o laboratório, incubadora, centro de formação e centro de inovação e tecnologia, podendo alargar-se a outros edifícios municipais;
 
 b) Utilização de terrenos agrícolas, situados na Quinta da Murzinheira, imóvel municipal com cerca de 30ha, ou de outros terrenos municipais ou cedidos ao Município, para a implementação de projetos de âmbito agro-industrial.
 
 Considerando ainda que:
 
-1 - O edifício municipal que acolherá, numa primeira fase, o Arruda Lab, podendo alargar-se a outros edifícios municipais, encontra-se em fase de obra, não tendo ainda sido adquiridos os equipamentos que o apetrecharão, designadamente o mobiliário, iluminação e máquinas de ar condicionado, que permitam efetuar os cálculos respeitantes às amortizações bem como aos respetivos consumos.
+1 - O edifício municipal que acolherá, numa primeira fase, o [nome], podendo alargar-se a outros edifícios municipais, encontra-se em fase de obra, não tendo ainda sido adquiridos os equipamentos que o apetrecharão, designadamente o mobiliário, iluminação e máquinas de ar condicionado, que permitam efetuar os cálculos respeitantes às amortizações bem como aos respetivos consumos.
 
 2 - Por uma questão de coerência com os valores praticados para os serviços da incubadora de empresas e cowork do invest arruda, cujo estudo económico realizado em 2014 (aprovado em reunião de câmara de 15 de setembro de 2014 - ponto n.º 9), refletiu a análise dos encargos inerentes ao funcionamento dos serviços da incubadora de empresas e cowork do invest arruda, com o objetivo de calcular o valor unitário de cada encargo e, posteriormente, o valor a cobrar pelos diversos serviços.
 
 3 - Os valores do estudo supra referido foram objeto de atualização anual, com base no IPC - Índice de Preços ao Consumidor, cuja última atualização para o ano de 2022, foi levado para conhecimento da Câmara Municipal, em reunião de câmara de 29 de novembro de 2021.
 
-4 - O Arruda Lab ficará instalado, numa primeira fase, num espaço com características diferentes do invest arruda, donde se destaca a dimensão das salas de incubação (com mais do dobro da dimensão das do invest arruda) e o facto das salas (incubadora e cowork) estarem equipadas com ar condicionado conferindo-lhe maior conforto e consequentemente mais custos, pese embora a inexistência de copa.
+4 - O [nome] ficará instalado, numa primeira fase, num espaço com características diferentes do invest arruda, donde se destaca a dimensão das salas de incubação (com mais do dobro da dimensão das do invest arruda) e o facto das salas (incubadora e cowork) estarem equipadas com ar condicionado conferindo-lhe maior conforto e consequentemente mais custos, pese embora a inexistência de copa.
 
 5 - Poderão ser afetos a espaços de incubação outros imóveis municipais que reúnam os requisitos para o efeito, nomeadamente dimensão e equipamentos das salas de incubação.
 
@@ -154,7 +156,7 @@ O presente regulamento foi aprovado nos termos do disposto na alínea g) do n.º
 
 ###### Artigo 1.º — Aditamento à Tabela de Taxas Municipais
 
-É aditado o Artigo 12.º-A - Arruda Lab e incubadoras em imóveis municipais, com a seguinte redação:
+É aditado o Artigo 12.º-A - [nome] e incubadoras em imóveis municipais, com a seguinte redação:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2022/07/140000000/0022900232.pdf)
 
@@ -170,17 +172,17 @@ A 10.ª alteração/aditamento ao Regulamento de Taxas do Município de Arruda d
 
 ## ANEXO I — Fundamentação económico-financeira
 
-Arruda Lab (incubadora e cowork)
+[nome] (incubadora e cowork)
 
 1 - Considerando que:
 
-a) O edifício municipal que acolherá, numa primeira fase, o Arruda Lab, podendo alargar-se a outros edifícios municipais, encontra-se em fase de obra, não tendo ainda sido adquiridos os equipamentos que o apetrecharão, designadamente o mobiliário, iluminação e máquinas de ar condicionado, que permitam efetuar os cálculos respeitantes às amortizações bem como aos respetivos consumos.
+a) O edifício municipal que acolherá, numa primeira fase, o [nome], podendo alargar-se a outros edifícios municipais, encontra-se em fase de obra, não tendo ainda sido adquiridos os equipamentos que o apetrecharão, designadamente o mobiliário, iluminação e máquinas de ar condicionado, que permitam efetuar os cálculos respeitantes às amortizações bem como aos respetivos consumos.
 
 b) Por uma questão de coerência com os valores praticados para os serviços da incubadora de empresas e cowork do invest arruda, cujo estudo económico realizado em 2014 (aprovado em reunião de câmara de 15 de setembro de 2014 - ponto n.º 9), refletiu a análise dos encargos inerentes ao funcionamento dos serviços da incubadora de empresas e cowork do invest arruda, com o objetivo de calcular o valor unitário de cada encargo e, posteriormente, o valor a cobrar pelos diversos serviços.
 
 c) Os valores do estudo supra referido foram objeto de atualização anual, com base no IPC - Índice de Preços ao Consumidor, cuja última atualização para o ano de 2022, foi levado para conhecimento da Câmara Municipal, em reunião de câmara de 29 de novembro de 2021.
 
-d) O Arruda Lab ficará instalado, numa primeira fase, num espaço com características diferentes do invest arruda, donde se destaca a dimensão das salas de incubação (com mais do dobro da dimensão das do invest arruda) e o facto das salas (incubadora e cowork) estarem equipadas com ar condicionado conferindo-lhe maior conforto e consequentemente mais custos, pese embora a inexistência de copa.
+d) O [nome] ficará instalado, numa primeira fase, num espaço com características diferentes do invest arruda, donde se destaca a dimensão das salas de incubação (com mais do dobro da dimensão das do invest arruda) e o facto das salas (incubadora e cowork) estarem equipadas com ar condicionado conferindo-lhe maior conforto e consequentemente mais custos, pese embora a inexistência de copa.
 
 e) Poderão ser afetos a espaços de incubação outros imóveis municipais que reúnam os requisitos para o efeito, nomeadamente dimensão e equipamentos das salas de incubação.
 

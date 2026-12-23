@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Quadro de Oficiais TOCC
 
 Alferes graduada em Tenente, a:
 
-TEN TOCC 134484 G Carla Sofia Fialho Sebastião CFMTFA.
+TEN TOCC [número] G [nome].
 
 Conta a antiguidade e os efeitos administrativos desde 1 de outubro de 2011.
 
 Preenche vaga em aberto no respetivo Quadro.
 
-É colocada na respetiva lista de antiguidade imediatamente à esquerda do TEN/TOCC 133506-F Filipa Isabel Carneiro Ferreira Aires.
+É colocada na respetiva lista de antiguidade imediatamente à esquerda do TEN/TOCC [número] [nome].
 
 Mantém a posição remuneratória em que se encontra.
 

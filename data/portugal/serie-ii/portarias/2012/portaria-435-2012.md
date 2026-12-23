@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1315703:por
 title: Portaria n.º 435/2012
 short_title: null
-summary: Fixa a zona especial de proteção do Celeiro do Marquês de Pombal (antigo), também denominado «Celeiro da Quinta da
-  Gramela», na Praça do Marquês de Pombal, Pombal, freguesia e concelho de Pombal, distrito de Leiria, classificado como imóvel
-  de interesse público pelo Decreto n.º 67/97, de 31 de dezembro
+summary: Fixa a zona especial de proteção do Celeiro do Marquês de Pombal (antigo), também denominado «[nome]», na Praça do
+  Marquês de Pombal, Pombal, freguesia e concelho de Pombal, distrito de Leiria, classificado como imóvel de interesse público
+  pelo Decreto n.º 67/97, de 31 de dezembro
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Portaria n.º 435/2012
 
-O Celeiro do Marquês de Pombal (antigo), também denominado «Celeiro da Quinta da Gramela», na Praça do Marquês de Pombal, Pombal, freguesia e concelho de Pombal, distrito de Leiria, encontra-se classificado como imóvel de interesse público (IIP) pelo [Decreto n.º 67/97](https://diariodarepublica.pt/dr/detalhe/decreto/67-1997-321683), de 31 de dezembro.
+O Celeiro do Marquês de Pombal (antigo), também denominado «[nome]», na Praça do Marquês de Pombal, Pombal, freguesia e concelho de Pombal, distrito de Leiria, encontra-se classificado como imóvel de interesse público (IIP) pelo [Decreto n.º 67/97](https://diariodarepublica.pt/dr/detalhe/decreto/67-1997-321683), de 31 de dezembro.
 
 O imóvel situa-se na malha urbana consolidada da cidade, que inclui outros edifícios classificados. A sua envolvente próxima reveste notória importância e representatividade a nível local, nela se situando edifícios históricos adaptados a funções e usos públicos, e centrando parte da vivência cultural local.
 
@@ -114,7 +116,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no n.º 2 do arti
 
 ###### Artigo único — Zona especial de proteção
 
-É fixada a zona especial de proteção do Celeiro do Marquês de Pombal (antigo), também denominado «Celeiro da Quinta da Gramela», na Praça do Marquês de Pombal, Pombal, freguesia e concelho de Pombal, distrito de Leiria, classificado como imóvel de interesse público pelo [Decreto n.º 67/97](https://diariodarepublica.pt/dr/detalhe/decreto/67-1997-321683), de 31 de dezembro, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+É fixada a zona especial de proteção do Celeiro do Marquês de Pombal (antigo), também denominado «[nome]», na Praça do Marquês de Pombal, Pombal, freguesia e concelho de Pombal, distrito de Leiria, classificado como imóvel de interesse público pelo [Decreto n.º 67/97](https://diariodarepublica.pt/dr/detalhe/decreto/67-1997-321683), de 31 de dezembro, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
 27 de agosto de 2012. - O Secretário de Estado da Cultura, Francisco José Viegas.
 

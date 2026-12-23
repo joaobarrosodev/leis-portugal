@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,17 +86,17 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Daniela Alexandra Paixão Fernandes, Interna de MGF - Carreira Médica, exercendo funções na USF Alfa Beja, acumulando funções na empresa Knower.
+[nome], Interna de MGF - Carreira Médica, exercendo funções na USF Alfa Beja, acumulando funções na empresa Knower.
 
-Maria Cidália Saturnino Rato, Enfermeira, exercendo funções na UCSP de Ferreira do Alentejo, acumulando funções no Serviço de Hemodialise-Clinica Davita Beja.
+[nome], Enfermeira, exercendo funções na UCSP de Ferreira do Alentejo, acumulando funções no Serviço de Hemodialise-Clinica Davita Beja.
 
-Maria do Céu Seita Monge, Enfermeira, exercendo funções no Serviço de Urgência Básica de Castro Verde, acumulando funções na Santa Casa da Misericórdia de Serpa.
+[nome], Enfermeira, exercendo funções no Serviço de Urgência Básica de Castro Verde, acumulando funções na Santa Casa da Misericórdia de Serpa.
 
-Maria Conceição Gaspar Travanca Crispim, Enfermeira, exercendo funções na Cirurgia de Ambulatório, acumulando funções como Artesã.
+[nome], Enfermeira, exercendo funções na Cirurgia de Ambulatório, acumulando funções como Artesã.
 
-Tetiana Mykhailyshyn, Interna de MGF - Carreira Médica, exercendo funções na USF Alfa Beja, acumulando funções na ULS Algarve e no Lar da Misericórdia de Messejana.
+[nome], Interna de MGF - Carreira Médica, exercendo funções na USF Alfa Beja, acumulando funções na ULS Algarve e no Lar da Misericórdia de Messejana.
 
-Isabel Maria Sevinate Espinho, Técnica Superior de Serviço social, exercendo funções acumulando funções no Agrupamento de Escolas n.º 1 de Beja.
+[nome], Técnica Superior de Serviço social, exercendo funções acumulando funções no Agrupamento de Escolas n.º 1 de Beja.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

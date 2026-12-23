@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ Quadro de oficiais ENGEL:
 
 ALF GRAD em TEN:
 
-TENG ENGEL (112062-L) Gonçalo Correia Fernandes Beato de Carvalho, DE.
+TENG ENGEL ([número]) [nome], DE.
 
-TENG ENGEL (125396-E) António Pedro Ribeiro Boaventura e Silva, DE.
+TENG ENGEL ([número]) [nome], DE.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2001.
 

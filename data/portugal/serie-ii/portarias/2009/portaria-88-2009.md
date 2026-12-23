@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,35 +98,35 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que os militares em seguida mencionados, que concluíram o curso de Licenciatura em Ciências Militares Aeronáuticas da especialidade de Piloto Aviador em 24 de Outubro de 2008, tenham o posto e ingressem no quadro que lhes vai indicado, desde 25 de Outubro de 2008, nos termos do n.º 1 e 2 do artigo 213.º e do artigo 248.º do EMFAR aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto.
 
-Quadro de Oficiais PILAV ALF, os:
+Quadro de Oficiais [nome], os:
 
-ASPOFG PILAV 132279 G Tiago Bento Pereira AFA
+ASPOFG PILAV [número] G [nome]
 
-ASPOFG PILAV 131464 F Pedro Miguel Rosa Andrade AFA
+ASPOFG PILAV [número] F [nome]
 
-ASPOFG PILAV 131972 J João Filipe Dias Gaião Ribeiro Valente AFA
+ASPOFG PILAV [número] J [nome]
 
-ASPOFG PILAV 131898 F Karl Christoffer Luís Matos Axelsson AFA
+ASPOFG PILAV [número] F [nome]
 
-ASPOFG PILAV 132130 H David Jorge Madeira Fernandes AFA
+ASPOFG PILAV [número] H [nome]
 
-ASPOFG PILAV 132114 F Gonçalo Pacheco da Cunha Dias de Carvalho AFA
+ASPOFG PILAV [número] F [nome]
 
-ASPOFG PILAV 131946 K Rafael Cabido Sá e Melo AFA
+ASPOFG PILAV [número] K [nome]
 
-ASPOFG PILAV 131903 F Bruno dos Santos Silveira AFA
+ASPOFG PILAV [número] F [nome]
 
-ASPOFG PILAV 131445 K Luís Miguel Marques Bernardino AFA
+ASPOFG PILAV [número] K [nome]
 
-ASPOFG PILAV 132117 L Miguel Ângelo Paulo Pousa AFA
+ASPOFG PILAV [número] L [nome]
 
-ASPOFG PILAV 131863 C Jorge Filipe Andres dos Reis Lesiário AFA
+ASPOFG PILAV [número] C [nome]
 
-ASPOFG PILAV 129838 A Noel José Alves Ferreira AFA
+ASPOFG PILAV [número] A [nome]
 
-ASPOFG PILAV 131787 D Luís Carlos de Jesus Batista Henriques AFA
+ASPOFG PILAV [número] D [nome]
 
-ASPOFG PILAV 131415 H Telmo Filipe Lourenço Martins AFA
+ASPOFG PILAV [número] H [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2008.
 

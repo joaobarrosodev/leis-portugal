@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2470805:por
 title: Portaria n.º 743/2010
 short_title: null
-summary: Promoção a coronel do tenente-coronel NIM 11719782, António Araújo
+summary: Promoção a coronel do tenente-coronel NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Por portaria de 20 de Setembro de 2010 do Chefe do Estado-Maior do Exército, foi promovido ao posto de coronel, nos termos do n.º 1 do artigo 183.º e da alínea a) do artigo 216.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas respectivamente nos artigos 56.º e 242.º do referido Estatuto, o:
 
-TCOR INF 11719782, António Alberto dos Santos Araújo.
+TCOR INF [número], [nome].
 
 Este oficial conta a antiguidade no novo posto desde 02 de Agosto de 2010, em consequência de vacatura ocorrida nessa data e a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado na primeira posição da estrutura remuneratória do novo posto conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de Outubro.
 
 É promovido para o Quadro.
 
-Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do COR INF 10884983, Nuno Domingos Marques Cardoso.
+Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do COR INF [número], [nome].
 
 DARH, em Porto 22 de Setembro de 2010. - O Chefe da Repartição, Francisco Xavier Ferreira de Sousa, COR CAV.
 

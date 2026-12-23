@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -72,8 +74,8 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:25681864:por
-  label: "Determinado que se mantenha em exercício de funções Carlos António Lopes Pereira, pelo DESP.5418/2014.17.04.2014.MAOTE,\
-    \ DR.IIS [76] de 17.04.2014\0\0"
+  label: "Determinado que se mantenha em exercício de funções [nome], pelo DESP.5418/2014.17.04.2014.MAOTE, DR.IIS [76] de\
+    \ 17.04.2014\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/5418-2014-25681864
   date: '2014-04-17'
 - type: cites
@@ -104,7 +106,7 @@ Assim:
 
 Nos termos do n.º 2 do artigo 12.º do [Decreto-Lei n.º 277/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/277-2009-491175), de 2 de Outubro, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta da Ministra do Ambiente e do Ordenamento do Território, o licenciado Carlos António Lopes Pereira, para o cargo de vogal do conselho directivo da Entidade Reguladora dos Serviços de Águas e Resíduos, I. P.
+1 - Nomear, sob proposta da Ministra do Ambiente e do Ordenamento do Território, o licenciado [nome], para o cargo de vogal do conselho directivo da Entidade Reguladora dos Serviços de Águas e Resíduos, I. P.
 
 2 - Determinar que a presente resolução produz efeitos a 15 de Julho de 2010.
 

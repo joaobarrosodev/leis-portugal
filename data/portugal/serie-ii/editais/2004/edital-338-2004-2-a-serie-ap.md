@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ validation:
 
 # Edital n.º 338/2004 (2.ª série) - AP
 
-Edital n.º 338/2004 (2.ª série) - AP. - José Arménio Lopes Neno, vice-presidente da Câmara Municipal de Oeiras:
+Edital n.º 338/2004 (2.ª série) - AP. - [nome], vice-presidente da Câmara Municipal de Oeiras:
 
 Faz público que a Assembleia Municipal de Oeiras, aprovou na 2.ª reunião da sessão ordinária n.º 1, realizada em 8 de Março de 2004, nos termos do preceituado na alínea a) do n.º 2 do artigo 53.º da Lei 169/99, de 18 de Setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária, datada de 11 de Fevereiro de 2004, o Regulamento sobre o Licenciamento de Actividades Diversas, que seguidamente se transcreve:
 

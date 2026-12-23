@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Portaria n.º 1062/2000 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que a licenciada Anabela Lima de Resende Oliveira Gomes Monteiro, em exercício de funções dirigentes no cargo de chefe da Divisão de Relações Internacionais do Departamento de Relações Internacionais de Segurança Social, reúne os requisitos legais para provimento na categoria de assessor principal da carreira técnica superior e requereu a criação do respectivo lugar:
+Considerando que a licenciada [nome], em exercício de funções dirigentes no cargo de chefe da Divisão de Relações Internacionais do Departamento de Relações Internacionais de Segurança Social, reúne os requisitos legais para provimento na categoria de assessor principal da carreira técnica superior e requereu a criação do respectivo lugar:
 
 Manda o Governo, pelos Ministros do Trabalho e da Solidariedade e da Reforma do Estado e da Administração Pública, que seja criado no quadro de pessoal do Departamento de Relações Internacionais de Segurança Social, aprovado pela [Portaria n.º 304/98](https://diariodarepublica.pt/dr/detalhe/portaria/304-1998-524638), de 20 de Maio, um lugar de assessor principal da carreira técnica superior, a extinguir quando vagar.
 

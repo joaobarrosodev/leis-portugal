@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -268,7 +270,7 @@ iv) No estrato subarbustivo a altura máxima de vegetação não pode exceder os
 
 De acordo com o ponto IV do anexo do [Decreto-Lei n.º 124/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2006-358491), de 28 de junho, na atual redação, que define os critérios para a gestão de combustíveis no âmbito das redes secundárias de gestão de combustíveis, foram propostas as seguintes medidas de exceção para o perímetro florestal das Dunas de Mira, considerando-se que:
 
-O perímetro florestal se inscreve em SNAC, SIC - Sítio Dunas de Mira, Gândara e Gafanha. O sítio caracteriza-se por um cordão dunar litoral continuo formando uma planície de substrato arenoso com um povoamento vegetal de resinosas e matos, com pequenas lagoas abastecidas por linhas secundárias de água doce;
+O perímetro florestal se inscreve em SNAC, SIC - Sítio Dunas [nome], Gândara e Gafanha. O sítio caracteriza-se por um cordão dunar litoral continuo formando uma planície de substrato arenoso com um povoamento vegetal de resinosas e matos, com pequenas lagoas abastecidas por linhas secundárias de água doce;
 
 A tipologia das dunas, a especificidade dos espaços interdunares, a pujança das dunas primarias e a excelência das dunas longitudinais associada ao bom estado de conservação, conferem-lhe, no contexto europeu a primazia quer em termos de desenvolvimento espacial, quer em termos de unidade sedimentar e ecológica. Sendo um sítio que como o nome indica, é dominado pela presença de dunas, abrange 4 tipos de habitats prioritários, destacando-se pela sua representatividade, o habitat 2270 - florestas dunares de Pinus pinea e Pinus pinaster. Por outras razões destaca-se também o habitat prioritário 2190 - depressões húmidas intra dunares, que devido à sua distribuição geográfica esta insuficientemente representado. Este tipo de habitat é formado por pequenos planos de água pouco profundos que existem apenas durante o inverno ou no fim da Primavera, com uma flora bastante característica e capaz de resistir aos períodos de seca estival. É um dos dois únicos sítios onde ocorre o habitat 2170 (dunas de Salix arenaria). Possuem ainda particular interesse as lagoas de água doce e os charcos mediterrânicos temporários (habitat prioritário 3170). Esta área é também importante para repouso e alimentação de aves migradoras e invernantes, nomeadamente anatídeos e larídeos (caso das lagoas e praias) e passeriformes (caso das matas);
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 83/2011
 
-Por ter sido publicada com inexactidão a deliberação n.º 2673/2010 no Diário da República, 2.ª série, n.º 253, de 31 de Dezembro de 2010, rectifica-se que onde se lê «Maria José Casas Novas Patacão, para exercer funções como técnica, da carreira de técnico de diagnóstico e terapêutica, área de dietista,» deve ler-se «Maria José Casas Novas Patacão, para exercer funções de técnica, equiparadas à categoria de técnico de 2.ª classe, da carreira de técnico de diagnóstico e terapêutica, área de dietética,».
+Por ter sido publicada com inexactidão a deliberação n.º 2673/2010 no Diário da República, 2.ª série, n.º 253, de 31 de Dezembro de 2010, rectifica-se que onde se lê «[nome], para exercer funções como técnica, da carreira de técnico de diagnóstico e terapêutica, área de dietista,» deve ler-se «[nome], para exercer funções de técnica, equiparadas à categoria de técnico de 2.ª classe, da carreira de técnico de diagnóstico e terapêutica, área de dietética,».
 
 4 de Janeiro de 2011. - O Presidente do Conselho de Administração, António Henriques Martins Guerreiro.
 

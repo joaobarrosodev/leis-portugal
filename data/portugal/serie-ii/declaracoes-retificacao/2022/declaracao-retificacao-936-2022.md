@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,25 +95,25 @@ Por ter sido publicado com inexatidão o [Aviso n.º 19239/2022](https://diariod
 
 «7 - Comissão de análise: A manifestação de interesse individual será analisada por uma comissão ad-hoc composta pelos seguintes elementos:
 
-a) Presidente - Dr.ª Ivone Maria Curado Esperança Caçador - Assistente Graduado de Ginecologia/Obstetrícia e Diretora Clínica do Centro Hospitalar do Médio Tejo, E. P. E.;
+a) Presidente - Dr.ª [nome] - Assistente Graduado de Ginecologia/Obstetrícia e Diretora Clínica do Centro Hospitalar do Médio Tejo, E. P. E.;
 
 b) Vogais efetivos:
 
-1.º Vogal - Dr. Manuel Paulo de Almeida da Silva - Assistente Graduado Sénior de Oftalmologia do Centro Hospitalar do Médio Tejo, E. P. E.;
+1.º Vogal - Dr. [nome] - Assistente Graduado Sénior de Oftalmologia do Centro Hospitalar do Médio Tejo, E. P. E.;
 
-2.º Vogal - Dr.ª Isabel Maria Filipe Martins - Assistente Graduado de Medicina Interna do Centro Hospitalar do Médio Tejo, E. P. E..»
+2.º Vogal - Dr.ª [nome] - Assistente Graduado de Medicina Interna do Centro Hospitalar do Médio Tejo, E. P. E..»
 
 deve ler-se:
 
 «7 - Comissão de análise: A manifestação de interesse individual será analisada por uma comissão ad-hoc composta pelos seguintes elementos:
 
-a) Presidente - Dr.ª Ivone Maria Curado Esperança Caçador - Assistente Graduado de Ginecologia/Obstetrícia e Diretora Clínica do Centro Hospitalar do Médio Tejo, E. P. E.;
+a) Presidente - Dr.ª [nome] - Assistente Graduado de Ginecologia/Obstetrícia e Diretora Clínica do Centro Hospitalar do Médio Tejo, E. P. E.;
 
 b) Vogais efetivos:
 
-1.º Vogal - Dr. Manuel Paulo de Almeida da Silva - Assistente Graduado Sénior de Oftalmologia do Centro Hospitalar do Médio Tejo, E. P. E.;
+1.º Vogal - Dr. [nome] - Assistente Graduado Sénior de Oftalmologia do Centro Hospitalar do Médio Tejo, E. P. E.;
 
-2.º Vogal - Dr. Artur José Serrão Bonito Vítor - Assistente Graduado Sénior de Pediatria do Centro Hospitalar do Médio Tejo, E. P. E..»
+2.º Vogal - Dr. [nome] - Assistente Graduado Sénior de Pediatria do Centro Hospitalar do Médio Tejo, E. P. E..»
 
 Sem prejuízo do prazo para apresentação de candidaturas fixado no [Aviso n.º 19239/2022](https://diariodarepublica.pt/dr/detalhe/aviso/19239-2022-201961826), de 7 de outubro, o mesmo é prorrogado por mais cinco dias úteis, mantendo-se válidas todas as candidaturas já apresentadas, podendo os candidatos, caso entendam, proceder à entrega de documentação complementar que considerem relevante.
 

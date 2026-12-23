@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -746,6 +748,6 @@ Foi aprovado pelo Conselho de Gestão em 5 de abril de 2022 e 12 de março de 20
 
 (2) Com as alterações determinadas pela Deliberação de 15 de novembro de 2023, do CSTAF.
 
-12 de março de 2024. - O Juiz Desembargador Presidente, Antero Pires Salvador.
+12 de março de 2024. - O Juiz Desembargador Presidente, [nome].
 
 318190351

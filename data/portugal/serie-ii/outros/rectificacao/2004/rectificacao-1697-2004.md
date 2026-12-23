@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Rectificação n.º 1697/2004
 
-Rectificação n.º 1697/2004. - Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 187, de 10 de Agosto de 2004, a p. 12 038, a portaria n.º 874/2004, do Ministra da Cultura, na descrição da pintura a óleo declarada como bem de interesse público, rectifica-se que onde se lê "Ao centro, a Virgem dolorosa, apresenta uma contorção do corpo, caindo desamparada, é apoiada por Maria de Magda" deve ler-se "Ao centro, a Virgem dolorosa apresenta uma contorção do corpo, caindo desamparada, é apoiada por Maria de Magdala".
+Rectificação n.º 1697/2004. - Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 187, de 10 de Agosto de 2004, a p. 12 038, a portaria n.º 874/2004, do Ministra da Cultura, na descrição da pintura a óleo declarada como bem de interesse público, rectifica-se que onde se lê "Ao centro, a Virgem dolorosa, apresenta uma contorção do corpo, caindo desamparada, é apoiada por [nome]" deve ler-se "Ao centro, a Virgem dolorosa apresenta uma contorção do corpo, caindo desamparada, é apoiada por [nome]".
 
 23 de Agosto de 2004. - A Secretária-Geral, Fernanda Soares Heitor.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ validation:
 
 # Portaria n.º 695/2018
 
-Considerando que o OPART, E. P. E., é a entidade responsável pela aquisição de prestação de serviços de segurança para os edifícios que lhe estão afetos - Teatro Nacional de São Carlos, Teatro Camões e Estúdios Victor Córdon.
+Considerando que o OPART, E. P. E., é a entidade responsável pela aquisição de prestação de serviços de segurança para os edifícios que lhe estão afetos - Teatro Nacional de São Carlos, Teatro [nome].
 
 Considerando que é assim necessário assumir um encargo plurianual na execução da despesa;
 

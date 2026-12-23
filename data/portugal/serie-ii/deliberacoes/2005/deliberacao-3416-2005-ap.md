@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 3416/2005 - AP. - Por deliberação de 8 de Agosto de 2005 da
 
 Centro de Saúde do Castelo da Maia:
 
-Maria Dulce Gomes Sousa Pereira - início em 16 de Junho de 2005.
+[nome] - início em 16 de Junho de 2005.
 
 Centro de Saúde de Valongo e Ermesinde - Unidade de Ermesinde:
 
-Porfíria Paula Reis Ferreira Silva - início em 28 de Junho de 2005.
+[nome] - início em 28 de Junho de 2005.
 
 12 de Setembro de 2005. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

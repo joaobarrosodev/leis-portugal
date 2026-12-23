@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Mais torna público que, em cumprimento do disposto no artigo 101.º do Código 
 
 Para constar e surtir efeitos, se publica o presente edital, que vai ser afixado nos locais de estilo e disponibilizado na página eletrónica do Município (www.cm-amarante.pt).
 
-E eu, Carla Mónica Marques Teixeira Pereira Afonso, Chefe da Divisão Administrativa e de Recursos Humanos, o subscrevo.
+E eu, [nome], Chefe da Divisão Administrativa e de Recursos Humanos, o subscrevo.
 
 9 de maio de 2023. - O Presidente da Câmara, Dr. José Luís Gaspar Jorge.
 
@@ -1190,7 +1192,7 @@ Artigo VI/145.º
 
 Inscrições
 
-1 - As inscrições, gratuitas, serão efetuadas na Divisão de Juventude e Desporto (Casa da Portela, Rua Dr. Miguel Pinto Martins, n.º 35, S. Gonçalo), em formulário próprio a disponibilizar pelos serviços.
+1 - As inscrições, gratuitas, serão efetuadas na Divisão de Juventude e Desporto (Casa da Portela, Rua [morada], S. Gonçalo), em formulário próprio a disponibilizar pelos serviços.
 
 2 - No ato de inscrição deverão ser entregues, obrigatoriamente, fotocópias dos seguintes documentos: bilhete de identidade ou cartão de cidadão, número de identificação fiscal, número de identificação bancária, fotografia e autorização do encarregado de educação.
 

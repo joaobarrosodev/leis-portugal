@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,12 +92,12 @@ validation:
 
 # Deliberação n.º 823/2005
 
-Deliberação n.º 823/2005. - Considerando que a sociedade Glaxo Wellcome Farmacêutica, Lda., com sede social na Rua do Dr. António Loureiro Borges, 3, ARQUIPARQUE, 1495 Algés, é detentora da autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, concedida ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, com o registo A025/97, de 31 de Julho, para as instalações sitas na Estrada de Alfragide, lote 107, Pavilhão A-2, cave, Alfragide, 2700 Amadora;
+Deliberação n.º 823/2005. - Considerando que a sociedade [nome], Lda., com sede social na Rua do Dr. António Loureiro Borges, 3, ARQUIPARQUE, 1495 Algés, é detentora da autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, concedida ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, com o registo A025/97, de 31 de Julho, para as instalações sitas na Estrada de Alfragide, lote 107, Pavilhão A-2, cave, Alfragide, 2700 Amadora;
 
-Considerando que a sociedade Glaxo Wellcome Farmacêutica, Lda., não procedeu à submissão de processo para obtenção de autorização definitiva para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do disposto no [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho;
+Considerando que a sociedade [nome], Lda., não procedeu à submissão de processo para obtenção de autorização definitiva para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do disposto no [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho;
 
-Considerando que a sociedade Glaxo Wellcome Farmacêutica, Lda., não está a exercer a actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, e que procedeu ao envio do original da autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, com o registo A025/97, de 31 de Julho, concedida ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho:
+Considerando que a sociedade [nome], Lda., não está a exercer a actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, e que procedeu ao envio do original da autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, com o registo A025/97, de 31 de Julho, concedida ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho:
 
-Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, delibera revogar a autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos de uso humano com o registo A025/97, de 31 de Julho, emitida à sociedade Glaxo Wellcome Farmacêutica, Lda., para as instalações sitas na Estrada de Alfragide, lote 107, Pavilhão A-2, cave, Alfragide, freguesia de Alfragide, concelho da Amadora, distrito de Lisboa.
+Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, delibera revogar a autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos de uso humano com o registo A025/97, de 31 de Julho, emitida à sociedade [nome], Lda., para as instalações sitas na Estrada de Alfragide, lote 107, Pavilhão A-2, cave, Alfragide, freguesia de Alfragide, concelho da Amadora, distrito de Lisboa.
 
 27 de Maio de 2005. - O Conselho de Administração: Rui Santos Ivo, presidente - António Faria Vaz, vice-presidente - Manuel M. Neves Dias, vogal.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Por deliberação do Conselho de Administração de 20.08.2008, prorrogado o regime de horário acrescido às Técnicas Superiores de Saúde do Quadro deste Hospital abaixo mencionadas, até 31.12.2008:
 
-Brigitte Maria Viegas, Assessora de Saúde - Ramo Farmacêutico
+[nome], Assessora de Saúde - Ramo Farmacêutico
 
-Carminda Maria Bento Martins, Assessora Superior de Saúde - Ramo Farmacêutico
+[nome], Assessora Superior de Saúde - Ramo Farmacêutico
 
-Maria Rosa Nogueira Coelho Ferreira da Silva, Assessora Superior de Saúde - Ramo Farmacêutico
+[nome], Assessora Superior de Saúde - Ramo Farmacêutico
 
-4 de Setembro de 2008. - A Técnica Superior de 1.ª Classe, Jacinta Charneca.
+4 de Setembro de 2008. - A Técnica Superior de 1.ª Classe, [nome].

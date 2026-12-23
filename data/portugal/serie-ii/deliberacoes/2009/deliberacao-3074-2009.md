@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2547237:por
 title: Deliberação n.º 3074/2009
 short_title: null
-summary: Cessação de redução de horário do enfermeiro Paulo Pires
+summary: Cessação de redução de horário do enfermeiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por despacho do Conselho de Administração deste Hospital de 01/09/2009:
 
-Paulo Alexandre Fernandes Pires, Enfermeiro Graduado, deste Hospital - cessa a redução de 1 hora semanal, a partir de 12/10/2009, uma vez que já não reúne os requisitos constantes no Decreto Lei n.º 437/91 de 08/11, no n.º 3 do artigo 57.º, por ter sido transferido de serviço.
+[nome], Enfermeiro Graduado, deste Hospital - cessa a redução de 1 hora semanal, a partir de 12/10/2009, uma vez que já não reúne os requisitos constantes no Decreto Lei n.º 437/91 de 08/11, no n.º 3 do artigo 57.º, por ter sido transferido de serviço.
 
-29 de Outubro de 2009. - A Técnica Superior, Maria Noémia R. S. Santos.
+29 de Outubro de 2009. - A Técnica Superior, [nome].
 
 202542828

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -208,7 +210,7 @@ d) "Indexante dos apoios sociais" - o valor fixado nos termos da Lei.
 
 1 - Haverá atribuição de auxílio económico para aquisição de fichas de apoio aos manuais e materiais escolares aos alunos dos escalões A e B do Ensino Básico e Secundário.
 
-2 - O valor do apoio anual máximo será atribuído de acordo com a relação de auxílios económicos, remetida pelo Agrupamento de Escolas de Manteigas, no início de cada ano letivo, e obedece aos montantes indicados na seguinte tabela:
+2 - O valor do apoio anual máximo será atribuído de acordo com a relação de auxílios económicos, remetida pelo Agrupamento de Escolas [nome], no início de cada ano letivo, e obedece aos montantes indicados na seguinte tabela:
 
 | Grau de ensino | Valor do Subsídio |  |
 | --- | --- | --- |
@@ -218,7 +220,7 @@ d) "Indexante dos apoios sociais" - o valor fixado nos termos da Lei.
 | 2.º e 3.º CEB... | 70 (euro) | 35 (euro) |
 | Ensino Secundário... | 100 (euro) | 50 (euro) |
 
-3 - Os alunos do Ensino Secundário que se encontrem matriculados em estabelecimentos de ensino localizados fora do concelho, em áreas de ensino não disponibilizadas pelo Agrupamento de Escolas de Manteigas, poderão ser abrangidos pelo apoio descrito no presente artigo, desde que apresentem comprovativo de frequência e de escalão.
+3 - Os alunos do Ensino Secundário que se encontrem matriculados em estabelecimentos de ensino localizados fora do concelho, em áreas de ensino não disponibilizadas pelo Agrupamento de Escolas [nome], poderão ser abrangidos pelo apoio descrito no presente artigo, desde que apresentem comprovativo de frequência e de escalão.
 
 4 - Os encarregados de educação, cujos educandos se encontrem inseridos nos escalões A e B, deverão requerer o apoio, conforme previsto no artigo 5.º do presente Regulamento, até ao dia 15 de outubro de cada ano civil, e devem apresentar os comprovativos das despesas, documento comprovativo do número internacional de conta bancária (IBAN) e uma certidão de situação tributária regularizada à Autoridade Tributária e Aduaneira.
 
@@ -232,7 +234,7 @@ a) Diploma e prémio surpresa;
 
 b) Entrada gratuita, durante um ano, em todas as infraestruturas geridas pelo Município e eventos da sua iniciativa;
 
-c) Vale para aquisição de livros na Feira do Livro de Manteigas até 25 % do IAS por aluno.
+c) Vale para aquisição de livros na Feira do Livro [nome] até 25 % do IAS por aluno.
 
 3 - Para efeitos de atribuição dos prémios escolares, a Câmara Municipal solicitará, em tempo útil, a informação necessária aos estabelecimentos de ensino do concelho.
 
@@ -258,7 +260,7 @@ c) Certificado de conclusão do grau académico, com menção de média.
 
 1 - O Programa de Estágios de Verão consiste numa experiência em contexto de emprego, com duração de dez dias, a decorrer nos meses de junho a setembro, junto de entidades públicas ou privadas, com vista ao desenvolvimento de competências pessoais, sociais e profissionais dos jovens.
 
-2 - Podem inscrever-se os estudantes do concelho de Manteigas, que frequentem o ensino secundário (aqui ou fora quando em áreas de ensino não disponibilizadas pelo Agrupamento de Escolas de Manteigas) e o ensino superior, e tenham entre os 16 e os 25 anos de idade.
+2 - Podem inscrever-se os estudantes do concelho de Manteigas, que frequentem o ensino secundário (aqui ou fora quando em áreas de ensino não disponibilizadas pelo Agrupamento de Escolas [nome]) e o ensino superior, e tenham entre os 16 e os 25 anos de idade.
 
 3 - As inscrições serão feitas até março, unicamente através de formulário online, a disponibilizar na página do Município e ao qual deverão ser juntos cópia do documento de identificação e certificado de frequência do ensino secundário ou superior.
 
@@ -290,7 +292,7 @@ Ensino Superior
 
 4 - Poderão ter acesso a 50 % da bolsa de estudo, os estudantes residentes nos concelhos vizinhos/limítrofes, que tenham completado, pelo menos, os três últimos anos de escolaridade anteriores à candidatura numa das escolas do concelho de Manteigas e disso façam prova, através de declaração emitida por estabelecimento de ensino do concelho.
 
-5 - Os alunos, residentes no concelho, que tenham completado o ensino secundário num estabelecimento de ensino fora de Manteigas, com exceção dos que o tenham feito por terem enveredado para áreas de ensino não disponibilizadas pelo Agrupamento de Escolas de Manteigas, terão uma dedução de 50 % no valor da bolsa de estudo.
+5 - Os alunos, residentes no concelho, que tenham completado o ensino secundário num estabelecimento de ensino fora de Manteigas, com exceção dos que o tenham feito por terem enveredado para áreas de ensino não disponibilizadas pelo Agrupamento de Escolas [nome], terão uma dedução de 50 % no valor da bolsa de estudo.
 
 ###### Artigo 12.º — Condições de admissão
 

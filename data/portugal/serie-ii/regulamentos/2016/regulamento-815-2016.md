@@ -4,7 +4,7 @@ id: pt:dre:75155627:por
 title: Regulamento n.º 815/2016
 short_title: null
 summary: Regulamento que procede à criação de um ciclo de estudos superiores não conferente de grau académico, designado por
-  técnico superior profissional na Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado
+  técnico superior profissional na Escola Superior de Enfermagem Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,17 +110,17 @@ validation:
 
 # Regulamento n.º 815/2016
 
-Regulamento dos Cursos Técnicos Superiores Profissionais na Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado
+Regulamento dos Cursos Técnicos Superiores Profissionais na Escola Superior de Enfermagem Dr. [nome]
 
 Preâmbulo
 
 O [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937), de 18 de março, que procede à criação e regulamentação de um ciclo de estudos superiores não conferente de grau académico, designado por curso técnico superior profissional, atribui às instituições de ensino superior a competência para elaborar os regulamentos necessários para a execução do diploma legal, designadamente em matéria de condições de ingresso, descrição da estrutura da prova de acesso e seus referenciais de avaliação.
 
-Assim, e nos termos do artigo 92.º, n.º 1, alínea o) da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, e da alínea b), do ponto 2, do artigo 12.º dos Estatutos da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado (ESEJTMM), publicadas no Diário da República, 2.ª série, n.º 196, [Aviso n.º 17765/2009](https://diariodarepublica.pt/dr/detalhe/aviso/17765-2009-2418604), de 9 de outubro de 2009, é da competência do Presidente do Conselho de Direção aprovar e fazer cumprir as normas regulamentares do funcionamento da ESEDJTMM, após parecer favorável do Conselho Técnico Científico e, por despacho do Conselho de Direção de 3 de julho de 2014, (n.º 7/2014), foi aprovado o Regulamento dos Cursos Técnicos Superiores Profissionais, que se publica em anexo.
+Assim, e nos termos do artigo 92.º, n.º 1, alínea o) da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, e da alínea b), do ponto 2, do artigo 12.º dos Estatutos da Escola Superior de Enfermagem Dr. [nome] (ESEJTMM), publicadas no Diário da República, 2.ª série, n.º 196, [Aviso n.º 17765/2009](https://diariodarepublica.pt/dr/detalhe/aviso/17765-2009-2418604), de 9 de outubro de 2009, é da competência do Presidente do Conselho de Direção aprovar e fazer cumprir as normas regulamentares do funcionamento da ESEDJTMM, após parecer favorável do Conselho Técnico Científico e, por despacho do Conselho de Direção de 3 de julho de 2014, (n.º 7/2014), foi aprovado o Regulamento dos Cursos Técnicos Superiores Profissionais, que se publica em anexo.
 
 ###### Artigo 1.º — Objeto e âmbito
 
-O presente regulamento aplica-se aos Cursos Técnicos Superiores Profissionais (TeSP) a funcionar na Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado (ESEDJTMM), de acordo com o regulamentado no [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937) de 18 de março.
+O presente regulamento aplica-se aos Cursos Técnicos Superiores Profissionais (TeSP) a funcionar na Escola Superior de Enfermagem Dr. [nome] (ESEDJTMM), de acordo com o regulamentado no [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937) de 18 de março.
 
 ###### Artigo 2.º — Cursos Técnicos Superiores Profissionais
 

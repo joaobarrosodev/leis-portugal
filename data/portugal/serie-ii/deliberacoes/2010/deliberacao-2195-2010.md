@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2007375:por
 title: Deliberação n.º 2195/2010
 short_title: null
-summary: Nomeação em regime de substituição do licenciado Jorge Manuel Domingues Branco no cargo de director de serviços da
-  Direcção de Serviços de Processamento e Atendimento
+summary: Nomeação em regime de substituição do licenciado [nome] no cargo de director de serviços da Direcção de Serviços
+  de Processamento e Atendimento
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,38 +111,14 @@ validation:
 
 Nomeação em regime de substituição
 
-Considerada a vacatura do lugar de Director de Serviços da Direcção de Serviços de Processamento e Atendimento, unidade orgânica de nível I, a partir de 31 de Outubro de 2010 e prevendo-se que persiste para além dos sessenta dias, o Conselho Directivo, no exercício dos poderes que lhe são conferidos pelo [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, que criou o Instituto da Mobilidade e dos Transportes Terrestres, I. P., (IMTT, IP), no desenvolvimento da qual foram aprovados pela Portaria n.º 545/2007, de 30 de Abril os Estatutos que determinam a sua organização interna, e nos termos dos n.os 1 e 2 do artigo 27.º, conjugado com o n.º 9 do artigo 21.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, articulado com o [Despacho n.º 507/2010](https://diariodarepublica.pt/dr/detalhe/despacho/507-2010-1797459) de 30 de Novembro de 2009, publicado no Diário da República n.º 5, 2.ª série, de 8 de Janeiro de 2010 e com os artigos 1.º a 8.º do Regulamento que aprova o Regime Retributivo do IMTT,I. P., deliberou, em 20 de Outubro de 2010, nomear o licenciado Jorge Manuel Domingues Branco, para exercer aquele cargo, em regime de substituição, pelo prazo de 60 dias, salvo se estiver em curso procedimento tendente à nomeação de novo titular.
+Considerada a vacatura do lugar de Director de Serviços da Direcção de Serviços de Processamento e Atendimento, unidade orgânica de nível I, a partir de 31 de Outubro de 2010 e prevendo-se que persiste para além dos sessenta dias, o Conselho Directivo, no exercício dos poderes que lhe são conferidos pelo [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, que criou o Instituto da Mobilidade e dos Transportes Terrestres, I. P., (IMTT, IP), no desenvolvimento da qual foram aprovados pela Portaria n.º 545/2007, de 30 de Abril os Estatutos que determinam a sua organização interna, e nos termos dos n.os 1 e 2 do artigo 27.º, conjugado com o n.º 9 do artigo 21.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, articulado com o [Despacho n.º 507/2010](https://diariodarepublica.pt/dr/detalhe/despacho/507-2010-1797459) de 30 de Novembro de 2009, publicado no Diário da República n.º 5, 2.ª série, de 8 de Janeiro de 2010 e com os artigos 1.º a 8.º do Regulamento que aprova o Regime Retributivo do IMTT,I. P., deliberou, em 20 de Outubro de 2010, nomear o licenciado [nome], para exercer aquele cargo, em regime de substituição, pelo prazo de 60 dias, salvo se estiver em curso procedimento tendente à nomeação de novo titular.
 
 A presente nomeação produz efeitos a partir de 1 de Novembro de 2010
 
-Lisboa, 16 de Novembro de 2010. - O Vogal, Jorge Batista e Silva, Presidente do IMTT, I. P., nos termos do artigo 15.º do C.P.A.
+Lisboa, 16 de Novembro de 2010. - O Vogal, [nome], Presidente do IMTT, I. P., nos termos do artigo 15.º do C.P.A.
 
 Nota curricular
 
-Dados Pessoais:
-
-Nome: Jorge Manuel Domingues Branco
-
-Nascimento: Lisboa, 9 de Junho de 1960
-
-Nacionalidade: Portuguesa
-
-Formação Académica:
-
-Licenciatura em Engenharia Electrotécnica (ramo Telecomunicações e Electrónica), Instituto Superior Técnico, 1986.
-
-Programa Avançado de Gestão para Executivos (PAGE), Universidade Católica Portuguesa, 1995
-
-Experiência Profissional:
-
-Ingressou no Instituto de Informática do Ministério das Finanças em 1988 como Técnico Superior de Informática, desempenhando as suas funções na Direcção de Serviços de Suportes Lógicos (DSSL) do Departamento de Produção daquele Instituto.
-
-Entre 1994 e 1999, esteve colocado na Direcção-Geral de Viação (DGV), nomeado em Comissão de Serviço como Chefe da Divisão de Gestão do Sistema Informático (DGSI), da Direcção de Serviços de Informática, tendo a seu cargo a gestão da rede informática da DGV nas componentes da Infra-estrutura de comunicações, administração e exploração dos sistemas informáticos existentes e exploração de aplicações.
-
-De Maio de 1999 a Março de 2001, exerceu as funções de Chefe da Divisão de Infra-estruturas da Direcção de Serviços de Informática (DSI) da Direcção-Geral de Transportes Terrestres e Fluviais (DGTTF), tendo, posteriormente, chefiado a mesma Direcção de Serviços entre Abril de 2001 e Outubro de 2007.
-
-No exercício destas suas competências, coordenou a DSI, garantindo a disponibilidade dos meios informáticos da Direcção-Geral, tendo colaborado na definição das linhas de evolução da Informática da DGTTF e assegurado a participação da DSI nos grandes projectos em desenvolvimento na Direcção-Geral, de que se podem destacar, nomeadamente, a Renovação da Rede e Parque Informático da DGTTF, a Instalação do novo Centro de Informática, o Registo Nacional de Transportador (RNT), o novo Sistema de Informação de Gestão de Processos de Contra-Ordenações (SISCO) e o Sistema Português do Tacógrafo Digital (SPTD).
-
-Desde Novembro de 2007, tem vindo a exercer as funções de Director de Serviços de Processamento e Atendimento (DSPA) do Instituto da Mobilidade e dos Transportes Terrestres (IMTT), tendo coordenado, entre outros projectos, a implementação dos serviços Online do Instituto (SOIS), o serviço de Call Center, a participação do IMTT nas lojas do Cidadão e o desenvolvimento da Intranet.
+[…]
 
 203960271

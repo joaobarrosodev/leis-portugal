@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Preâmbulo
 
 A Educação é um dos pilares de qualquer civilização e é sobretudo através dela que construímos a nossa sociedade e que marcamos a nossa identidade coletiva.
 
-A Freguesia do Beato tem vindo a dar cada vez mais respostas lúdico-pedagógicas à sua população educativa. Assim, e no sentido de apoiar os pais e encarregados de educação a encontrar soluções adequadas para os períodos não curriculares, a Junta de Freguesia implementou o projeto Componente de Apoio à Família criado para preenchimento e ocupação desses períodos. Neste âmbito, foi estabelecido um protocolo de colaboração com a Câmara Municipal de Lisboa e com os Agrupamentos de Escolas Luís António Verney e das Olaias, no qual assumiu a implementação, concretização e desenvolvimento das AAAF/CAF.
+A Freguesia do Beato tem vindo a dar cada vez mais respostas lúdico-pedagógicas à sua população educativa. Assim, e no sentido de apoiar os pais e encarregados de educação a encontrar soluções adequadas para os períodos não curriculares, a Junta de Freguesia implementou o projeto Componente de Apoio à Família criado para preenchimento e ocupação desses períodos. Neste âmbito, foi estabelecido um protocolo de colaboração com a Câmara Municipal de Lisboa e com os Agrupamentos de Escolas [nome], no qual assumiu a implementação, concretização e desenvolvimento das AAAF/CAF.
 
 De acordo com a [Portaria n.º 644-A/2015](https://diariodarepublica.pt/dr/detalhe/portaria/644-a-2015-70095687), de 24 de agosto, que define as regras a observar no funcionamento das Atividades de Animação e de Apoio à Família (AAAF) e da Componente de Apoio à Família (CAF), foi elaborado o Projeto de Regulamento das AAAF/CAF da Freguesia do Beato, o qual foi submetido a Consulta Pública, nos termos do artigo 101.º, do Código do Procedimento Administrativo.
 
@@ -134,7 +136,7 @@ Constitui a política de qualidade das AAAF/CAF proporcionar plena satisfação 
 
 1 - As AAAF/CAF tem como entidade financiadora a Câmara Municipal de Lisboa e como entidade executora a Junta de Freguesia do Beato.
 
-2 - A Autarquia tem como parceiros os Agrupamentos de Escolas Luís António Verney e das Olaias, nomeadamente os seus professores, educadores, pessoal não docente e monitores.
+2 - A Autarquia tem como parceiros os Agrupamentos de Escolas [nome], nomeadamente os seus professores, educadores, pessoal não docente e monitores.
 
 ###### Artigo 5.º — Destinatários
 
@@ -176,7 +178,7 @@ A Junta de Freguesia reserva-se ao direito de recolher imagem e vídeo para regi
 
 ###### Artigo 9.º — Locais das atividades
 
-Na sequência do protocolo estabelecido entre a Junta de Freguesia do Beato, a Câmara Municipal de Lisboa e os Agrupamentos de Escolas Luís António Verney e das Olaias, a AAAF/CAF funciona nas instalações da Escola EB1 do Bairro Madre de Deus, na Escola EB1 do Beato e na Escola EB1 Engenheiro Duarte Pacheco, quer na valência de Jardim-de-infância, quer de valência de 1.º Ciclo.
+Na sequência do protocolo estabelecido entre a Junta de Freguesia do Beato, a Câmara Municipal de Lisboa e os Agrupamentos de Escolas [nome], a AAAF/CAF funciona nas instalações da Escola EB1 do Bairro Madre de Deus, na Escola EB1 do Beato e na Escola EB1 Engenheiro Duarte Pacheco, quer na valência de Jardim-de-infância, quer de valência de 1.º Ciclo.
 
 ###### Artigo 10.º — Funcionamento
 

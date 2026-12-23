@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,27 +152,27 @@ b) (Revogado.)
 
 1 - A seleção dos alunos com melhores resultados de cada um dos anos indicados cabe exclusivamente à direção de cada Agrupamento de escolas, Escola não agrupada ou outro estabelecimento de ensino, tendo em consideração as três melhores classificações médias finais dos anos de escolaridade indicados. Operacionalizando-se do seguinte modo:
 
-a) Prémio de mérito atribuído aos/às três estudantes com as melhores classificações médias finais do 6.º ano de escolaridade do Agrupamento de Escolas General Serpa Pinto, Cinfães;
+a) Prémio de mérito atribuído aos/às três estudantes com as melhores classificações médias finais do 6.º ano de escolaridade do Agrupamento de Escolas General [nome], Cinfães;
 
 b) Prémio de mérito atribuído aos/às três estudantes com as melhores classificações médias finais do 6.º ano de escolaridade do Agrupamento de Escolas de Souselo;
 
-c) Prémio de mérito atribuído aos/às três estudantes com as melhores classificações médias finais do 9.º ano de escolaridade do Agrupamento de Escolas General Serpa Pinto, Cinfães;
+c) Prémio de mérito atribuído aos/às três estudantes com as melhores classificações médias finais do 9.º ano de escolaridade do Agrupamento de Escolas General [nome], Cinfães;
 
 d) Prémio de mérito atribuído aos/às três estudantes com as melhores classificações médias finais do 9.º ano de escolaridade do Agrupamento de Escolas de Souselo;
 
-e) Prémio de mérito atribuído aos/às três estudantes com as melhores classificações médias finais do 10.º ano de escolaridade do ensino regular da Escola Secundária/3 Prof. Dr. Flávio F. Pinto Resende;
+e) Prémio de mérito atribuído aos/às três estudantes com as melhores classificações médias finais do 10.º ano de escolaridade do ensino regular da Escola Secundária/3 Prof. Dr. [nome];
 
-f) Prémio de mérito atribuído aos/às três estudantes com as melhores classificações médias finais do 10.º ano de escolaridade do ensino regular da Escola Secundária/3 Prof. Dr. Flávio F. Pinto Resende;
+f) Prémio de mérito atribuído aos/às três estudantes com as melhores classificações médias finais do 10.º ano de escolaridade do ensino regular da Escola Secundária/3 Prof. Dr. [nome];
 
-g) Prémio de mérito atribuído aos/às três estudantes com as melhores classificações médias finais do 10.º ano de escolaridade do ensino profissional da Escola Secundária/3 Prof. Dr. Flávio F. Pinto Resende;
+g) Prémio de mérito atribuído aos/às três estudantes com as melhores classificações médias finais do 10.º ano de escolaridade do ensino profissional da Escola Secundária/3 Prof. Dr. [nome];
 
-h) Prémio de mérito atribuído aos/às três estudantes com as melhores classificações médias finais do 11.º ano de escolaridade do ensino regular da Escola Secundária/3 Prof. Dr. Flávio F. Pinto Resende;
+h) Prémio de mérito atribuído aos/às três estudantes com as melhores classificações médias finais do 11.º ano de escolaridade do ensino regular da Escola Secundária/3 Prof. Dr. [nome];
 
-i) Prémio de mérito atribuído aos/às três estudantes com as melhores classificações médias finais do 11.º ano de escolaridade do ensino profissional da Escola Secundária/3 Prof. Dr. Flávio F. Pinto Resende;
+i) Prémio de mérito atribuído aos/às três estudantes com as melhores classificações médias finais do 11.º ano de escolaridade do ensino profissional da Escola Secundária/3 Prof. Dr. [nome];
 
-j) Prémio de mérito atribuído aos/às três estudantes com as melhores classificações médias finais do 12.º ano de escolaridade do ensino regular da Escola Secundária/3 Prof. Dr. Flávio F. Pinto Resende;
+j) Prémio de mérito atribuído aos/às três estudantes com as melhores classificações médias finais do 12.º ano de escolaridade do ensino regular da Escola Secundária/3 Prof. Dr. [nome];
 
-k) Prémio de mérito atribuído aos/às três estudantes com as melhores classificações médias finais do 12.º ano de escolaridade do ensino profissional da Escola Secundária/3 Prof. Dr. Flávio F. Pinto Resende;
+k) Prémio de mérito atribuído aos/às três estudantes com as melhores classificações médias finais do 12.º ano de escolaridade do ensino profissional da Escola Secundária/3 Prof. Dr. [nome];
 
 l) Prémio de mérito atribuído aos/às três estudantes com as melhores classificações médias finais do 1.º ano (equivalente ao 10.º ano de escolaridade) do ensino profissional da Escola Profissional de Cinfães;
 

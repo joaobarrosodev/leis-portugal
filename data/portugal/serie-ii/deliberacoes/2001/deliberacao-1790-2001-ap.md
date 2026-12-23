@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 1790/2001 - AP. - Por deliberação de 26 de Julho de 2001 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-António Javier Fernandez Gomez, Bruno Miguel Nogueira Matos, José Manuel Novo Costa Passos, Paulo Jorge Martins Rodrigues, Rui Alexandre Albasini Oliveira Pegado, Rute Isabel Gomes Bruno, Ruth Vanessa Lopez Fenoy e Sónia Mourão Oliveira - nomeados provisoriamente, em resultado de concurso, enfermeiros do quadro deste Centro, com efeitos reportados a 1 de Agosto de 2001.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome] - nomeados provisoriamente, em resultado de concurso, enfermeiros do quadro deste Centro, com efeitos reportados a 1 de Agosto de 2001.
 
-Núria Gonzalez Sanchez - nomeada provisoriamente, em resultado de concurso, enfermeira do quadro deste Centro, com efeitos reportados a 7 de Agosto de 2001.
+[nome] - nomeada provisoriamente, em resultado de concurso, enfermeira do quadro deste Centro, com efeitos reportados a 7 de Agosto de 2001.
 
-Rafael David Arcas Lopez - nomeado provisoriamente, em resultado de concurso, enfermeiro do quadro deste Centro, com efeitos reportados a 20 de Agosto de 2001.
+[nome] - nomeado provisoriamente, em resultado de concurso, enfermeiro do quadro deste Centro, com efeitos reportados a 20 de Agosto de 2001.
 
 24 de Agosto de 2001. - O Administrador-Delegado, Jorge Varanda.

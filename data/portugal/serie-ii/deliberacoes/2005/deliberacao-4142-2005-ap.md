@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 Deliberação n.º 4142/2005 - AP. - Foi autorizada por deliberação de 11 de Novembro de 2005 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, por subdelegação, a renovação dos contratos de trabalho a termo certo por três meses, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com:
 
-Marta Miguel Calado Bilro, enfermeira.
+[nome], enfermeira.
 
-Pedro Miguel de Sousa Sá Maia, enfermeiro.
+[nome], enfermeiro.
 
 Os contratos têm por objecto o desempenho de funções inerentes à categoria de enfermeiro, no Centro de Saúde da Cova da Piedade, com a remuneração mensal de Euro 376,97, correspondente a catorze horas semanais, com efeitos a 27 de Outubro de 2005.
 

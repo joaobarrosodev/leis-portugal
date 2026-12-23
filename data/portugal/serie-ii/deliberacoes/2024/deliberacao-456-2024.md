@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Subdelegação de competências
 
 Autorizar transportes não urgentes
 
-Ao abrigo do disposto nos artigos 44.º a 49.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro e no uso das competências que me foram facultadas pela Deliberação do Conselho de Administração da Unidade Local da Lezíria E. P. E. em 8 de fevereiro de 2024,subdelego nos Gestores e Administradores Hospitalares Dr.ª Ana Cristina Paulino da Costa, Dr.ª Ana Isabel Fernandes da Silva Bento, Dr.ª Maria do Rosário Silva Sabino, Dr.ª Marta Manuela da Silva Barros Bacelar, Dr. Pedro Miguel Duarte Rodrigues Marques e Dr.ª Susana Margarida Agostinho dos Santos a competência para autorizar os transportes não urgentes de doentes, no âmbito das áreas que lhes estejam distribuídas pelo Conselho de Administração. Os referidos Gestores e Administradores Hospitalares podem ainda autorizar os de outras áreas, no caso de falta ou impedimento de qualquer uma delas, por forma a não prejudicar a necessária e atempada prestação de cuidados de saúde aos utentes. O presente despacho produz efeitos a 01 de fevereiro de 2024, ficando por ele ratificados todos os atos que, no âmbito dos poderes delegados, tenham entretanto, sido praticados.
+Ao abrigo do disposto nos artigos 44.º a 49.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro e no uso das competências que me foram facultadas pela Deliberação do Conselho de Administração da Unidade Local da Lezíria E. P. E. em 8 de fevereiro de 2024,subdelego nos Gestores e Administradores Hospitalares Dr.ª [nome], Dr.ª [nome], Dr.ª [nome], Dr.ª [nome], Dr. [nome].ª [nome] a competência para autorizar os transportes não urgentes de doentes, no âmbito das áreas que lhes estejam distribuídas pelo Conselho de Administração. Os referidos Gestores e Administradores Hospitalares podem ainda autorizar os de outras áreas, no caso de falta ou impedimento de qualquer uma delas, por forma a não prejudicar a necessária e atempada prestação de cuidados de saúde aos utentes. O presente despacho produz efeitos a 01 de fevereiro de 2024, ficando por ele ratificados todos os atos que, no âmbito dos poderes delegados, tenham entretanto, sido praticados.
 
 22 de março de 2024. - O Vogal Executivo, Dr. Sério João de Domingos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 783/2000 - AP. - Por deliberação de 6 de Abril de 2000 do conselho de administração do Hospital de Garcia de Orta:
 
-Susana Isabel Mendes Neves dos Santos, enfermeira - autorizado o regime de horário acrescido de 42 horas semanais, com efeitos a 1 de Setembro de 1999.
+[nome], enfermeira - autorizado o regime de horário acrescido de 42 horas semanais, com efeitos a 1 de Setembro de 1999.
 
 19 de Abril de 2000. - O Chefe de Repartição de Administração de Pessoal, Marcelino Gonçalves.

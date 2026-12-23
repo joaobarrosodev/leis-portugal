@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 2210/2001
 
-Deliberação n.º 2210/2001. - Delegação de competências no administrador-delegado da Solidariedade e Segurança Social do Centro - empreitada de remodelação do ex-SSR Leiria. - O conselho directivo do Instituto de Solidariedade e Segurança Social, ao abrigo das disposições conjugadas dos artigos 35.º, n.º 1, do Código do Procedimento Administrativo e 7.º, n.º 2, do [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, delibera delegar no administrador-delegado regional de Solidariedade e Segurança Social do Centro, Dr. Nuno Augusto Dias Filipe, a competência para proceder à adjudicação da empreitada de remodelação do edifício sede do Serviço Sub-Regional de Leiria do ex-Centro Regional de Segurança Social do Centro, actual Centro Distrital de Solidariedade e Segurança Social de Leiria.
+Deliberação n.º 2210/2001. - Delegação de competências no administrador-delegado da Solidariedade e Segurança Social do Centro - empreitada de remodelação do ex-SSR Leiria. - O conselho directivo do Instituto de Solidariedade e Segurança Social, ao abrigo das disposições conjugadas dos artigos 35.º, n.º 1, do Código do Procedimento Administrativo e 7.º, n.º 2, do [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, delibera delegar no administrador-delegado regional de Solidariedade e Segurança Social do Centro, Dr. [nome], a competência para proceder à adjudicação da empreitada de remodelação do edifício sede do Serviço Sub-Regional de Leiria do ex-Centro Regional de Segurança Social do Centro, actual Centro Distrital de Solidariedade e Segurança Social de Leiria.
 
 13 de Setembro de 2001. - O Conselho Directivo: (Assinaturas ilegíveis.)

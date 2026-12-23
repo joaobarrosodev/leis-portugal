@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -130,41 +132,41 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 Representantes dos caçadores:
 
-Carlos Gomes Viegas.
+[nome].
 
-Vítor Manuel da Conceição Rodrigues.
+[nome].
 
 > Alterado pelo/a [Portaria n.º 1038/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1038-2009-2325584), publicado em 2009-10-22.
 
 Representantes dos agricultores:
 
-José António Domingos.
+[nome].
 
-Manuel Rodrigues Vaz.
+[nome].
 
 > Alterado pelo/a [Portaria n.º 1038/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1038-2009-2325584), publicado em 2009-10-22.
 
 Representante das associações de defesa do ambiente:
 
-Ana Lídia Freitas Monteiro do Valle Fernandes.
+[nome].
 
 > Alterado pelo/a [Portaria n.º 1038/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1038-2009-2325584), publicado em 2009-10-22.
 
 Autarca de freguesia:
 
-José Manuel Madeira Neto.
+[nome].
 
 > Alterado pelo/a [Portaria n.º 1038/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1038-2009-2325584), publicado em 2009-10-22.
 
 Representante da Autoridade Florestal Nacional:
 
-Aníbal António Vidigal Vinhas.
+[nome].
 
 Representante do Instituto da Conservação da Natureza e da Biodiversidade:
 
 > Alterado pelo/a [Portaria n.º 1038/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1038-2009-2325584), publicado em 2009-10-22.
 
-Nuno José Silva Grade.
+[nome].
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 

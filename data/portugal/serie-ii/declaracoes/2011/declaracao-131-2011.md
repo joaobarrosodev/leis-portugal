@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ validation:
 
 # Declaração n.º 131/2011
 
-Por despacho de S. Ex.ª o Ministro da Administração Interna, de 19 de Abril de 2011, foi aplicada a medida estatutária de Dispensa de Serviço, nos termos do artigo 43.º do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 01 de Setembro, ao Cabo n.º 1860307 - Carlos Fernandes Monteiro, do Comando Territorial de Beja da Guarda Nacional Republicana, por ter deixado de satisfazer os requisitos exigidos a um militar da Guarda, previstos no n.º 2, do artigo 2.º, do Estatuto dos Militares da Guarda Nacional Republicana, aprovado pelo [Decreto-Lei n.º 297/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), de 14 de Outubro.
+Por despacho de S. Ex.ª o Ministro da Administração Interna, de 19 de Abril de 2011, foi aplicada a medida estatutária de Dispensa de Serviço, nos termos do artigo 43.º do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 01 de Setembro, ao Cabo n.º [número] - [nome], do Comando Territorial de Beja da Guarda Nacional Republicana, por ter deixado de satisfazer os requisitos exigidos a um militar da Guarda, previstos no n.º 2, do artigo 2.º, do Estatuto dos Militares da Guarda Nacional Republicana, aprovado pelo [Decreto-Lei n.º 297/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), de 14 de Outubro.
 
 (Esta Declaração é feita nos termos do artigo 131 do CPA).
 
-4 de Maio de 2011. - O Director de Justiça e Disciplina, Libertário Poeiras Fróis, Cor. Inf.ª
+4 de Maio de 2011. - O Director de Justiça e Disciplina, [nome], Cor. Inf.ª
 
 204685295

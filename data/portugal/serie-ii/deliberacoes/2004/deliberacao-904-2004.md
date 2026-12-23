@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 904/2004. - Por deliberação do conselho de administração deste Hospital de 26 de Maio de 2004:
 
-Maria de Fátima Rodrigues Matos de Abreu Lemos, técnica principal de diagnóstico e terapêutica, área de radiologia, do quadro de pessoal deste Hospital - nomeada coordenadora do serviço de imagiologia, ao abrigo do disposto no artigo 82.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro, com efeitos a 1 de Junho de 2004.
+[nome], técnica principal de diagnóstico e terapêutica, área de radiologia, do quadro de pessoal deste Hospital - nomeada coordenadora do serviço de imagiologia, ao abrigo do disposto no artigo 82.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro, com efeitos a 1 de Junho de 2004.
 
 7 de Junho de 2004. - Pelo Conselho de Administração, Cristina Carvalho.

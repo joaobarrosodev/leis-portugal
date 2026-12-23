@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -944,7 +946,7 @@ A faturação dos serviços objeto do presente regulamento terá periodicidade m
 
 1 - As tarifas de distribuição de água são expressas através da emissão mensal de fatura/recibo, que poderá ser liquidada:
 
-a) Na secção de Gestão Comercial da VRSA-SGU situada na «Loja da Água», sita, na Rua José Barão, n.º 24, Vila Real de Santo António, (das 9,30 às 15,00 horas);
+a) Na secção de Gestão Comercial da VRSA-SGU situada na «Loja da Água», sita, na Rua [morada], Vila Real de Santo António, (das 9,30 às 15,00 horas);
 
 b) Através de Transferência Bancária para o seguinte NIB: 000700000087967428023 BES;
 
@@ -980,7 +982,7 @@ O atendimento ao público será realizado no local e horários referidos na alí
 
 a) No posto de atendimento ao público da EG;
 
-b) Através de carta dirigida à morada da EG: Rua José Barão, 4, 1.º Andar, Apartado 30, 8900-316 Vila Real de Santo António;
+b) Através de carta dirigida à morada da EG: Rua [morada], Apartado 30, [morada] Vila Real de Santo António;
 
 c) Através de correio eletrónico dirigido ao endereço lojadaagua@sgu.cm-vrsa.pt;
 

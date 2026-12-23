@@ -4,8 +4,7 @@ id: pt:dre:1990672:por
 title: Rectificação n.º 16/2009
 short_title: null
 summary: Rectificação ao despacho n.º 10 614/2008, publicado no Diário da República, 2.ª série, n.º 71, de 10 de Abril de
-  2008, que determinou a reclassificação profissional do docente Feliciano Gomes Coelho Mendes ao abrigo do Decreto-Lei n.º
-  314/2007, de 17 de Setembro
+  2008, que determinou a reclassificação profissional do docente [nome] ao abrigo do Decreto-Lei n.º 314/2007, de 17 de Setembro
 jurisdiction: portugal
 territory: null
 document_type: rectificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

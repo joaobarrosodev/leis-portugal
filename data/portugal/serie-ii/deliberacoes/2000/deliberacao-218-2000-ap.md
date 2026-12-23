@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 218/2000 - AP. - Por deliberação do conselho de administra�
 
 Autorizada a concessão do regime de horário acrescido (42 horas semanais), às enfermeiras, abaixo indicadas, pelo período de um ano, a partir das datas adiante indicadas:
 
-Maria Lucília Cardoso Rodrigues Pereira Matos - 1 de Outubro de 1999.
+[nome] - 1 de Outubro de 1999.
 
-Maria Benvinda Carapinha Teles Ferreira - 7 de Outubro de 1999.
+[nome] - 7 de Outubro de 1999.
 
 Por despacho da administradora-delegada do Hospital de Santa Marta de 25 de Outubro de 1999:
 
-Autorizada a concessão do regime de horário acrescido (42 horas semanais), pelo período de um ano, à enfermeira, Maria Florinda Abrantes Candeias Miguel, a partir de 1 de Novembro de 1999.
+Autorizada a concessão do regime de horário acrescido (42 horas semanais), pelo período de um ano, à enfermeira, [nome], a partir de 1 de Novembro de 1999.
 
 5 de Janeiro de 2000. - A Administradora-Delegada, Isabel Pinto Monteiro.

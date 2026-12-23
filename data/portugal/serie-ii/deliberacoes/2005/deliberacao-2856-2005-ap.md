@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2856/2005 - AP. - Por deliberação do conselho de administração de 13 de Julho de 2005:
 
-Guilherme Manuel Ribeiro Castro Noval, Natália Alves Magalhães Dias, Carlos Filipe Guerra Soares, Maria Glória Gomes Fernandes, Emília Piedade Monteiro Carvalho, Ana Paula Mendes Oliveira, Estefânia Nogueira Rodrigues, Elsa Maria Castro Jordão, Ana Sofia Rodrigues Alves, Cidália Alves Carvalho, Carla Marisa Alves Baptista e Nuno Cristóvão Alves Ferreira, enfermeiro especialista, enfermeiros graduados e enfermeiros do quadro de pessoal do Hospital de São José de Fafe - autorizado o regime de trabalho de horário acrescido de quarenta e duas horas semanais, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, pelo período de seis meses, com início em 1 de Julho de 2005.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], enfermeiro especialista, enfermeiros graduados e enfermeiros do quadro de pessoal do Hospital de São José de Fafe - autorizado o regime de trabalho de horário acrescido de quarenta e duas horas semanais, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, pelo período de seis meses, com início em 1 de Julho de 2005.
 
 19 de Julho de 2005. - O Presidente do Conselho de Administração, José Alberto Dias dos Santos.

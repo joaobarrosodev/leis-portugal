@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 3726/2023](https://diariodarepublica.pt/dr/detalhe/despacho/3726-2023-210543505), publicado no Diário da República, 2.ª série, n.º 59, de 23 de março de 2023, a p. 142, procede-se à seguinte retificação:
 
-Onde se lê «torna-se público que o trabalhador José Eduardo Barroso Almeida Cruz, concluiu com sucesso, com a nota final 17,02 valores» deve ler-se «torna-se público que o trabalhador José Eduardo Barroso Almeida Cruz, concluiu com sucesso, com a nota final 17,20 valores».
+Onde se lê «torna-se público que o trabalhador [nome], concluiu com sucesso, com a nota final 17,02 valores» deve ler-se «torna-se público que o trabalhador [nome], concluiu com sucesso, com a nota final 17,20 valores».
 
 28 de março de 2023. - A Diretora-Geral da Saúde, Maria da Graça Gregório de Freitas.
 

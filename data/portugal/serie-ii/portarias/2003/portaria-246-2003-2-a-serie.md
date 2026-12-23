@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,16 +95,16 @@ validation:
 
 Portaria n.º 246/2003 (2.ª série). - Manda o Chefe do Estado Maior do Exército promover ao posto de tenente desde 28 de Janeiro de 2003, nos termos dos artigos 395.º e 396.º, n.º 1, alínea a), ambos do [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), com as alterações verificadas por força do normativo do artigo 30.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, contando a antiguidade e efeitos administrativos desde a mesma data, os alferes em seguida mencionados:
 
-ALF C PE RC (23684393) Ana Patrícia Pereira Coutinho.
+ALF C PE RC ([número]) [nome].
 
-ALF AM ADM. FINANÇAS RC (29798193) Cláudia Maria da Cunha Madalena.
+ALF AM ADM. FINANÇAS RC ([número]) [nome].
 
-ALF C PE RC (18647996) Éric Pinto dos Santos.
+ALF C PE RC ([número]) [nome].
 
-ALF C PE RC (13510497) João Manuel Mendes Santos.
+ALF C PE RC ([número]) [nome].
 
-ALF I ATIRADOR RC (39549391) Nicolau Farias Dehanov.
+ALF I ATIRADOR RC ([número]) [nome].
 
-ALF I ATIRADOR RC (09232497) Sérgio Martins Mendes.
+ALF I ATIRADOR RC ([número]) [nome].
 
-29 de Janeiro de 2003. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Jorge Manuel Álvaro Conde Rendeiro, COR INF.
+29 de Janeiro de 2003. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

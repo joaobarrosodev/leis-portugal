@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 4004/2005 - AP. - Por despacho de 12 de Setembro de 2005 da v
 
 Centro de Saúde de Vila do Conde e Modivas - Unidade de Modivas:
 
-Marta Alexandra Oliveira Rocha - início em 20 de Julho de 2005.
+[nome] - início em 20 de Julho de 2005.
 
 Centro de Saúde de Vila do Conde e Modivas - Unidade de Vila do Conde:
 
-Alba Suzana Antunes Avelino - início em 21 de Julho de 2005.
+[nome] - início em 21 de Julho de 2005.
 
-Maria José Silva Augusto - início em 25 de Julho de 2005.
+[nome] - início em 25 de Julho de 2005.
 
 21 de Novembro de 2005. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

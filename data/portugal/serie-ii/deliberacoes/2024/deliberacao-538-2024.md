@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -383,7 +385,7 @@ k) Emitir pareceres, em matéria de fracionamento de prédios rústicos, utiliza
 
 l) Preparar e submeter à apreciação da Entidade Regional da RAN os pedidos de parecer prévio vinculativos, a elaborar nos termos do regime legal da RAN;
 
-m) Preparar e submeter à apreciação governativa as ações de relevante interesse público nos termos dos regimes legais da REN e da RAN;
+m) Preparar e submeter à apreciação governativa as ações de relevante interesse público nos termos dos regimes legais da [nome];
 
 n) Comunicar à administração fiscal a inutilização de terras e solos para atividade agrícola, nos termos do regime legal da RAN;
 

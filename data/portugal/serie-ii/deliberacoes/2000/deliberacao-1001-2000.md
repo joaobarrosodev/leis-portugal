@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,23 +92,23 @@ Deliberação n.º 1001/2000. - Por deliberação do conselho de administração
 
 Agente de exploração:
 
-Carlos Jorge Ferreira Pinto - GP 5A, GD 1, BR 17;
+[nome] - GP 5A, GD 1, BR 17;
 
-Jorge Emanuel Rodrigues da Silva - GP 5A, GD 1, BR 17.
+[nome] - GP 5A, GD 1, BR 17.
 
-Manuel Jesus Matos Silva - GP 5A, GD 1, BR 17.
+[nome] - GP 5A, GD 1, BR 17.
 
 Marinheiro:
 
-João Caneco Formiga - GP 5B, GD 1, BR 15.
+[nome] - GP 5B, GD 1, BR 15.
 
 Lubrificador:
 
-José Lança Pereira - GP 5B, GD 2, BR 12.
+[nome] - GP 5B, GD 2, BR 12.
 
 Telefonista/recepcionista:
 
-Ana Paula André Sousa Varela - GP 6, GD 2, BR 10.
+[nome] - GP 6, GD 2, BR 10.
 
 (Não carece de visto do Tribunal de Contas.)
 

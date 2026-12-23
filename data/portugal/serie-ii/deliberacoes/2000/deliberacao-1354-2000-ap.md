@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ Autorizado o regime de horário acrescido, pelo período de seis meses, com iní
 
 Centro de Saúde de Góis:
 
-Maria Cristina Machado Cera. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome]. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 19 de Julho de 2000. - A Coordenadora Sub-Regional, Maria Hermínia Simões.

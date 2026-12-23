@@ -4,8 +4,7 @@ id: pt:dre:108098929:por
 title: Portaria n.º 259-A/2017
 short_title: null
 summary: Autoriza a Direção-Geral dos Estabelecimentos Escolares a proceder à repartição plurianual dos encargos orçamentais
-  decorrentes da empreitada a celebrar para a realização de obras de conservação na Escola Básica Navegador Rodrigues Soromenho,
-  em Sesimbra
+  decorrentes da empreitada a celebrar para a realização de obras de conservação na Escola Básica Navegador [nome], em Sesimbra
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +115,7 @@ validation:
 
 Nos termos das alíneas e) e f) do n.º 2 do artigo 3.º do [Decreto-Lei n.º 266-F/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-f-2012-632418), de 31 de dezembro, são atribuições da Direção-Geral dos Estabelecimentos Escolares assegurar a concretização da política nacional no domínio das instalações e dos equipamentos escolares e definir, gerir e acompanhar a requalificação, modernização e conservação da rede de escolas.
 
-No âmbito destas atribuições e na sequência da avaliação efetuada ao estado das instalações da Escola Básica Navegador Rodrigues Soromenho, no concelho de Sesimbra, considera-se necessário realizar obras de conservação das mesmas, com caráter de urgência, de forma a garantir o normal funcionamento da escola em condições de operacionalidade, de segurança e de conforto para toda a população escolar.
+No âmbito destas atribuições e na sequência da avaliação efetuada ao estado das instalações da Escola Básica Navegador [nome], no concelho de Sesimbra, considera-se necessário realizar obras de conservação das mesmas, com caráter de urgência, de forma a garantir o normal funcionamento da escola em condições de operacionalidade, de segurança e de conforto para toda a população escolar.
 
 Prevê-se que a intervenção, a realizar nos anos de 2017, 2018 e 2019, tenha um custo máximo de (euro) 3.000.000,00, incluindo IVA à taxa legal em vigor.
 
@@ -122,7 +123,7 @@ Considerando que há lugar a encargos orçamentais em mais de um ano económico,
 
 Nestes termos, em conformidade com o disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, conjugado com o artigo 25.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 8 de julho, e considerando o disposto na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, nas suas redações atuais, e ao abrigo das competências delegadas nos termos do [Despacho n.º 3485/2016](https://diariodarepublica.pt/dr/detalhe/despacho/3485-2016-73825252), de 9 de março, e do [Despacho n.º 1009-A/2016](https://diariodarepublica.pt/dr/detalhe/despacho/1009-a-2016-73203129), de 20 de janeiro, manda o Governo, pelo Secretário de Estado do Orçamento e pela Secretária de Estado Adjunta e da Educação, o seguinte:
 
-1) Fica a Direção-Geral dos Estabelecimentos Escolares autorizada a proceder à repartição plurianual dos encargos orçamentais decorrentes do contrato de empreitada a celebrar para efeitos de realização de obras de conservação na Escola Básica Navegador Rodrigues Soromenho, no concelho de Sesimbra, até ao montante máximo de (euro) 3.000.000,00 (três milhões de euros) incluindo IVA à taxa legal em vigor, que em cada ano económico não pode exceder:
+1) Fica a Direção-Geral dos Estabelecimentos Escolares autorizada a proceder à repartição plurianual dos encargos orçamentais decorrentes do contrato de empreitada a celebrar para efeitos de realização de obras de conservação na Escola Básica Navegador [nome], no concelho de Sesimbra, até ao montante máximo de (euro) 3.000.000,00 (três milhões de euros) incluindo IVA à taxa legal em vigor, que em cada ano económico não pode exceder:
 
 a) Ano de 2017: (euro) 200.000,00 (duzentos mil euros);
 

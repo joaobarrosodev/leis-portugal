@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 132/2001 (2.ª série)
 
-Declaração n.º 132/2001 (2.ª série). - Sob proposta da comissão directiva dos centros de gastrenterologia, oftalmologia e pneumologia (ex-INIC), no uso dos poderes que me foram delegados como presidente do conselho directivo da Faculdade de Medicina da Universidade de Coimbra, por despacho do reitor da Universidade de Coimbra, publicado no Diário da República, 2.ª série, n.º 13, de 16 de Janeiro de 2001, subdelego, respectivamente, nos professores catedráticos Doutor Dinis da Silva Freitas e Doutor José Guilherme Fernandes da Cunha Vaz e professor associado Doutor Luís Alberto Cardoso de Oliveira a competência para autorização de despesas com aquisição de bens e serviços dentro do orçamento do respectivo projecto, até ao montante de 2 500 000$00, e para pagamento das mesmas, até ao montante de 1 000 000$00.
+Declaração n.º 132/2001 (2.ª série). - Sob proposta da comissão directiva dos centros de gastrenterologia, oftalmologia e pneumologia (ex-INIC), no uso dos poderes que me foram delegados como presidente do conselho directivo da Faculdade de Medicina da Universidade de Coimbra, por despacho do reitor da Universidade de Coimbra, publicado no Diário da República, 2.ª série, n.º 13, de 16 de Janeiro de 2001, subdelego, respectivamente, nos professores catedráticos Doutor [nome] e professor associado [nome] a competência para autorização de despesas com aquisição de bens e serviços dentro do orçamento do respectivo projecto, até ao montante de 2 500 000$00, e para pagamento das mesmas, até ao montante de 1 000 000$00.
 
 Fica revogado o anterior despacho de delegação de competências.
 

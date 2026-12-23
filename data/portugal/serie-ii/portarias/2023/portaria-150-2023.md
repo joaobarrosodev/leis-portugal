@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 A Quinta do Ervedal, implantada na base da vertente sul da serra da Gardunha, na proximidade da ribeira de Alpreade, constitui uma antiga exploração agrícola em cujos terrenos existem vestígios de uma ocupação romana distribuídos por uma área de cerca de dez hectares. Os dados recolhidos nas escavações arqueológicas apontam para a existência neste local de um aglomerado urbano secundário, do tipo vicus, com ocupação balizada entre o início do século i d.C. e o século vi/vii, situado na vizinhança de outros sítios arqueológicos com cronologia coeva e de vários troços das vias romanas de Alpedrinha a Castelo Novo.
 
-A existência de uma ocupação romana na área meridional da serra da Gardunha é referida em várias publicações desde o século xviii, embora a sua localização fosse incerta. Ao longo do século xx foi exumado espólio da Idade do Bronze Final, composto por machados de talão, braceletes, lingotes e fragmentos de diversos objetos, incluindo armas e escórias, então incorporados no Museu Tavares Proença Júnior, e cerâmica atribuível ao período romano, assim como fragmentos de colunas. As campanhas mais recentes confirmaram a existência do antigo povoamento, colocando a descoberto dois complexos termais, o de menores dimensões apresentando características de uma estrutura privada, integrado numa domus, e o segundo correspondendo a um equipamento público com distintas fases de ocupação e funcionalidades, incluindo salas com piso em mosaico.
+A existência de uma ocupação romana na área meridional da serra da Gardunha é referida em várias publicações desde o século xviii, embora a sua localização fosse incerta. Ao longo do século xx foi exumado espólio da Idade do Bronze Final, composto por machados de talão, braceletes, lingotes e fragmentos de diversos objetos, incluindo armas e escórias, então incorporados no Museu [nome], e cerâmica atribuível ao período romano, assim como fragmentos de colunas. As campanhas mais recentes confirmaram a existência do antigo povoamento, colocando a descoberto dois complexos termais, o de menores dimensões apresentando características de uma estrutura privada, integrado numa domus, e o segundo correspondendo a um equipamento público com distintas fases de ocupação e funcionalidades, incluindo salas com piso em mosaico.
 
 A tipologia e extensão deste aglomerado urbano, que teria assumido considerável relevância no contexto do povoamento regional de Idanha-a-Velha, a antiga Egitânia romana, faz já desta estação arqueológica um ponto de referência na arqueologia da Beira Interior, sendo expectável que a continuação das intervenções proporcione descobertas de novas estruturas e contextos.
 

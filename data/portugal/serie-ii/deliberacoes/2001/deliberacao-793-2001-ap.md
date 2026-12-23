@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 793/2001 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 21 de Março de 2001:
 
-Ana Cristina Ribeiro Silva, Ana Paula de Araújo Ribeiro Martins, José Manuel da Trindade Viegas d'Abreu, Carla Alexandra Cruz Santos Rossini e Anabela Trigueiros da Cruz Ramos Correia, técnicos de análises clínicas e saúde pública de 2.ª classe do quadro do Hospital de Santa Marta - promovidos a técnicos de análises clínicas e saúde pública de 1.ª classe do quadro do mesmo Hospital, considerando-se exonerados da anterior categoria a partir da data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], técnicos de análises clínicas e saúde pública de 2.ª classe do quadro do Hospital de Santa Marta - promovidos a técnicos de análises clínicas e saúde pública de 1.ª classe do quadro do mesmo Hospital, considerando-se exonerados da anterior categoria a partir da data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 21 de Março de 2001. - A Administradora-Delegada, Isabel Pinto Monteiro.

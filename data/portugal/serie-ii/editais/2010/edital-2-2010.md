@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -453,9 +455,9 @@ Serviço de cedência de viaturas
 
 (Valor por km)
 
-Iveco 9 lugares (78-BQ-59) - (euro)0,50
+Iveco 9 lugares ([número]) - (euro)0,50
 
-Nissan 4x4 (11-38-NT) e Toyota Dyna 150D (11-38-NT) - (euro)0,30
+Nissan 4x4 ([número]) e [nome] 150D ([número]) - (euro)0,30
 
 Outros serviços
 

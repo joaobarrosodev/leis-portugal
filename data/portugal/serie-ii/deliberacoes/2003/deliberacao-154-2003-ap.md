@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,66 +88,66 @@ Deliberação n.º 154/2003 - AP. - Por deliberação do conselho de administra�
 
 Autorizado o regime de horário acrescido pelo período de 6 meses com efeitos a partir de 1 de Setembro de 2002, aos seguintes enfermeiros:
 
-Ana Maria Gil Santos Silva Figueiredo.
+[nome].
 
-Ana Paula Costa Gouveia Silva.
+[nome].
 
-Ana Paula Martins Borges Paulino.
+[nome].
 
-Anabela Marques Oliveira.
+[nome].
 
-Balbina Rosa Martins da Silva Varela.
+[nome].
 
-Cacilda Maria Antunes Gomes.
+[nome].
 
-Cidália Maria Monteiro Costa.
+[nome].
 
-Cláudia de Fátima Azevedo de Almeida.
+[nome].
 
-Cristina Conceição Carneiro Matos.
+[nome].
 
-Elisabete Maria Gonçalves Cruz Moreira Silva.
+[nome].
 
-Elisabete Pereira Fernandes.
+[nome].
 
-Guilhermina Moreira Martins.
+[nome].
 
-José de Oliveira Teixeira.
+[nome].
 
-Liliana Cláudia Braz Fernandes.
+[nome].
 
-Liliana Marlene Reis Mendes.
+[nome].
 
-Lina Maria Azevedo Moreira Dinis.
+[nome].
 
-Manuela do Carmo Peixoto Carneiro.
+[nome].
 
-Maria Celeste Gonçalves Lima.
+[nome].
 
-Maria Cristina Fernandes Neto.
+[nome].
 
-Maria da Conceição Antunes Ribeiro Carneiro.
+[nome].
 
-Maria de Lurdes Lopes Teixeira Magalhães.
+[nome].
 
-Maria do Carmo Lopes Sousa Nogueira.
+[nome].
 
-Maria do Sameiro Varela Martins Oliveira.
+[nome].
 
-Maria Júlia Silva Dias.
+[nome].
 
-Maria Luísa Carneiro Ferreira.
+[nome].
 
-Maria Luísa Marques Coelho.
+[nome].
 
-Ricardo Jorge Castro Selas.
+[nome].
 
-Rosa Maria Azevedo Monteiro Alves.
+[nome].
 
-Sónia Alexandra Ramos Miranda Domingues.
+[nome].
 
-Verónica Maria Silva Azevedo.
+[nome].
 
-Victor Amável da Costa Ferreira Lobo.
+[nome].
 
 4 de Dezembro de 2002. - O Administrador-Delegado, Carlos Oliveira.

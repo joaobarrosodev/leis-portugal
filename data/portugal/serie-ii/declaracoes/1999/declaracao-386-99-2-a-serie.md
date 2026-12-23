@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -73,7 +75,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:515417:por
-  label: Ratificada a alteração ao plano de pormenor aprovado por despacho de 10-Out de 1979, tornado público pela Decl DDECL
+  label: Ratificada a alteração ao plano de pormenor aprovado por despacho de 10-Out de 1979, tornado público pela [nome]
     66/92 de 05-Mai, alterado pela deliberação da Assembleia Municipal de Portalegre, tornada pública pelo presente diploma,
     pela Res.121/2004.15.07.2004.PCM, DR.IS-B [186] de 09.08.2004
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao-conselho-ministros/121-2004-515417

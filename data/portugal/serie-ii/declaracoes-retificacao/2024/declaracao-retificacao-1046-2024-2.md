@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 1046/2024/2
 
-Para os devidos e legais efeitos, retifica-se o Aviso n.º 24204/2024/2, referente a consolidação de mobilidade da técnica superior Maria Dulce Dinis Costa, publicado no Diário da República, 2.ª série, n.º 211, de 30 de outubro de 2024, assim, onde se lê «Maria Dulce Dinis Costa Dulce» deve ler-se «Maria Dulce Dinis Costa».
+Para os devidos e legais efeitos, retifica-se o Aviso n.º 24204/2024/2, referente a consolidação de mobilidade da técnica superior [nome], publicado no Diário da República, 2.ª série, n.º 211, de 30 de outubro de 2024, assim, onde se lê «[nome]» deve ler-se «[nome]».
 
 8 de novembro de 2024. - O Presidente da Câmara, Luís António Pita Ameixa.
 

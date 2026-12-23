@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3428159:por
 title: Portaria n.º 879/2008
 short_title: null
-summary: Condecoração do tenente-coronel Pedro Manuel de Oliveira Guimarães
+summary: Condecoração do tenente-coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,24 +88,24 @@ validation:
 
 # Portaria n.º 879/2008
 
-Louvo o tenente-coronel de administração militar NIM 16223186, Pedro Manuel de Oliveira Guimarães, pela elevada competência, profissionalismo, lealdade e espírito de iniciativa que vem revelando, há cerca de três anos, nas funções que exerce na Divisão de Estatística e Análise Financeira da Secretaria-Geral do Ministério da Defesa Nacional.
+Louvo o tenente-coronel de administração militar NIM [número], [nome], pela elevada competência, profissionalismo, lealdade e espírito de iniciativa que vem revelando, há cerca de três anos, nas funções que exerce na Divisão de Estatística e Análise Financeira da Secretaria-Geral do Ministério da Defesa Nacional.
 
-Responsável pela elaboração e apresentação dos Anuários Estatísticos da Defesa Nacional, o tenente-coronel Oliveira Guimarães empenhou-se de forma particularmente distinta e criativa na reestruturação do Anuário Estatístico da Defesa Nacional, realizando uma actualização muito significativa da sua estrutura original, com mais de 15 anos, adequando-a às novas exigências.
+Responsável pela elaboração e apresentação dos Anuários Estatísticos da Defesa Nacional, o tenente-coronel [nome] empenhou-se de forma particularmente distinta e criativa na reestruturação do Anuário Estatístico da Defesa Nacional, realizando uma actualização muito significativa da sua estrutura original, com mais de 15 anos, adequando-a às novas exigências.
 
 Como responsável pela compilação e fornecimento dos dados financeiros para a elaboração dos DPQ (Defense Planning Questionaries), demonstrou boa capacidade de planeamento e organização, competência profissional, espírito de sacrifício e um elevado sentido do dever, contribuindo decisivamente, ao seu nível de intervenção, para a boa imagem da defesa nacional.
 
-Como vogal do Ministério da Defesa Nacional no Conselho Superior de Estatística, o tenente-coronel Oliveira Guimarães operacionalizou a necessária participação da defesa nacional no Sistema Estatístico Nacional, constituindo-se, neste âmbito, como o interlocutor da defesa para a elaboração dos censos 2011.
+Como vogal do Ministério da Defesa Nacional no Conselho Superior de Estatística, o tenente-coronel [nome] operacionalizou a necessária participação da defesa nacional no Sistema Estatístico Nacional, constituindo-se, neste âmbito, como o interlocutor da defesa para a elaboração dos censos 2011.
 
-É ainda importante destacar a actividade desenvolvida pelo tenente-coronel Oliveira Guimarães na construção e implementação dos relatórios de análise financeira para os Serviços e Fundos Autónomos da Defesa, a par dos indicadores de gestão financeira da Secretaria-Geral, proporcionando, pela primeira vez no Ministério da Defesa, a possibilidade de avaliar a qualidade da gestão nos diferentes serviços de forma comparativa e sistematizada.
+É ainda importante destacar a actividade desenvolvida pelo tenente-coronel [nome] na construção e implementação dos relatórios de análise financeira para os Serviços e Fundos Autónomos da Defesa, a par dos indicadores de gestão financeira da Secretaria-Geral, proporcionando, pela primeira vez no Ministério da Defesa, a possibilidade de avaliar a qualidade da gestão nos diferentes serviços de forma comparativa e sistematizada.
 
-Oficial disciplinado e disciplinador, dotado de excelentes qualidades militares, o tenente-coronel Oliveira Guimarães contribuiu de forma significativa para a eficiência e prestígio dos serviços que dirige, o que foi amplamente reconhecido, constituindo um exemplo a seguir.
+Oficial disciplinado e disciplinador, dotado de excelentes qualidades militares, o tenente-coronel [nome] contribuiu de forma significativa para a eficiência e prestígio dos serviços que dirige, o que foi amplamente reconhecido, constituindo um exemplo a seguir.
 
-Em todas as circunstâncias, o tenente-coronel Oliveira Guimarães demonstrou uma permanente disponibilidade para o serviço, elevado espírito de missão, capacidade de trabalho e comprovado sentido das responsabilidades e de camaradagem, revelando excepcionais qualidades e virtudes militares, pela afirmação constante de elevados dotes de carácter, lealdade, abnegação, espírito de sacrifício e de obediência e competência profissional, creditando-o como um oficial muito completo.
+Em todas as circunstâncias, o tenente-coronel [nome] demonstrou uma permanente disponibilidade para o serviço, elevado espírito de missão, capacidade de trabalho e comprovado sentido das responsabilidades e de camaradagem, revelando excepcionais qualidades e virtudes militares, pela afirmação constante de elevados dotes de carácter, lealdade, abnegação, espírito de sacrifício e de obediência e competência profissional, creditando-o como um oficial muito completo.
 
-Pelas excepcionais qualidades pessoais e competência profissional reveladas, o tenente-coronel Oliveira Guimarães dignificou a instituição a que pertence e é justamente merecedor que os serviços por si prestados, de que resultou honra e lustre para as Forças Armadas e para a defesa nacional, sejam considerados como relevantes e de muito elevado mérito.
+Pelas excepcionais qualidades pessoais e competência profissional reveladas, o tenente-coronel [nome] dignificou a instituição a que pertence e é justamente merecedor que os serviços por si prestados, de que resultou honra e lustre para as Forças Armadas e para a defesa nacional, sejam considerados como relevantes e de muito elevado mérito.
 
 Assim:
 
-Nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto do n.º 2 do artigo 23.º, ambos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de mérito militar de 2.ª classe ao tenente-coronel de administração militar NIM 16223186, Pedro Manuel de Oliveira Guimarães.
+Nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto do n.º 2 do artigo 23.º, ambos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de mérito militar de 2.ª classe ao tenente-coronel de administração militar NIM [número], [nome].
 
 16 de Outubro de 2008. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.

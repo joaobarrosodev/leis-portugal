@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2106/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 4 de Junho de 2002, ratificado pelo conselho de administração da Administração Regional de Saúde do Centro em 2 de Julho 2002:
 
-Andreia Grilo Santos Bem, enfermeira de nível 1 - de celebrado contrato de trabalho a termo certo, por urgente conveniência de serviço, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com este Centro Hospitalar, com efeitos de 5 de Junho a 4 de Setembro de 2002. (Naõ carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira de nível 1 - de celebrado contrato de trabalho a termo certo, por urgente conveniência de serviço, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com este Centro Hospitalar, com efeitos de 5 de Junho a 4 de Setembro de 2002. (Naõ carece de fiscalização prévia do Tribunal de Contas.)
 
 2 de Outubro de 2002. - A Administradora-Delegada, Maria do Rosário Sabino.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Para os devidos efeitos, declara-se que o aviso acima identificado foi publicado
 
 Candidatos aprovados:
 
-1 - Onde se lê: "2.º Tiago Silvino Martins Ribeiro (a) - 4,85
+1 - Onde se lê: "2.º [nome] (a) - 4,85
 
-3.º Duarte Jaime Machado Vieira (a) - 4,68"
+3.º [nome] (a) - 4,68"
 
-Deve ler-se: "2.º Tiago Silvino Martins Ribeiro a) - 14,85
+Deve ler-se: "2.º [nome] a) - 14,85
 
-3.º Duarte Jaime Machado Vieira a) - 14,68"
+3.º [nome] a) - 14,68"
 
 2 - Onde se lê: "(a)" deve ler-se: "a)"
 

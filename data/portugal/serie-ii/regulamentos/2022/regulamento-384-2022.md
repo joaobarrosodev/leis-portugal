@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Investir nas nossas crianças e jovens terá um retorno garantido através da co
 
 É reconhecido o envolvimento necessário de todos os agentes educativos, sendo o bom desempenho dos alunos o reflexo do investimento efetuado pela escola e pela família, a melhor compensação que se pode obter.
 
-A União das Freguesias de Ovar, São João, Arada e São Vicente de Pereira Jusã (adiante designada por UFO), reconhecendo o papel decisivo da educação no pleno desenvolvimento das potencialidades do indivíduo ao longo da vida e, defendendo uma cultura da valorização da excelência edificada também na solidariedade e na participação cívica, decide instituir a atribuição de Prémios de Mérito Escolar e Excelência, de âmbito escolar, para os 1.º, 2.º, 3.º Ciclos do Ensino Básico e Secundário.
+A União das Freguesias de Ovar, São João, Arada e São Vicente de [nome] (adiante designada por UFO), reconhecendo o papel decisivo da educação no pleno desenvolvimento das potencialidades do indivíduo ao longo da vida e, defendendo uma cultura da valorização da excelência edificada também na solidariedade e na participação cívica, decide instituir a atribuição de Prémios de Mérito Escolar e Excelência, de âmbito escolar, para os 1.º, 2.º, 3.º Ciclos do Ensino Básico e Secundário.
 
 Assim, nos termos das competências e atribuições das freguesias, nomeadamente na [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, artigo 7.º, n.º 2 alínea C), cabe às freguesias criar políticas e estratégias de apoio à educação, de modo a incentivar, estimular e reconhecer o esforço e desempenho escolar.
 
@@ -178,6 +180,6 @@ Aprovado em reunião de Junta de Freguesia em 16/03/2022.
 
 Aprovado em reunião da Assembleia de Freguesia em 28/03/2022.
 
-29 de março de 2022. - O Presidente da União das Freguesias de Ovar, São João, Arada e São Vicente de Pereira Jusã, Bruno Manuel Martins Oliveira e Silva.
+29 de março de 2022. - O Presidente da União das Freguesias de Ovar, São João, Arada e São Vicente de [nome], Bruno Manuel Martins Oliveira e Silva.
 
 315173611

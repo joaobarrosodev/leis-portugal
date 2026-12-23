@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2235/2010
 
-Por ter saído com inexactidão o despacho (extracto) n.º 15160/2010, publicado no Diário da República, 2.ª série, n.º 194, de 6 de Outubro de 2010, respeitante à consolidação da mobilidade interna da assistente de medicina geral e familiar Paula Maria Gonçalves Mourão Moreira, rectifica-se que onde se lê «Assistente da Carreira Médica de Saúde Pública» deve ler-se «assistente da carreira médica de medicina geral e familiar». (Isento de fiscalização prévia do Tribunal de Contas.)
+Por ter saído com inexactidão o despacho (extracto) n.º 15160/2010, publicado no Diário da República, 2.ª série, n.º 194, de 6 de Outubro de 2010, respeitante à consolidação da mobilidade interna da assistente de medicina geral e familiar [nome], rectifica-se que onde se lê «Assistente da Carreira Médica de Saúde Pública» deve ler-se «assistente da carreira médica de medicina geral e familiar». (Isento de fiscalização prévia do Tribunal de Contas.)
 
 14 de Outubro de 2010. - O Presidente do Conselho Directivo, Rui Gentil de Portugal e Vasconcelos Fernandes.
 

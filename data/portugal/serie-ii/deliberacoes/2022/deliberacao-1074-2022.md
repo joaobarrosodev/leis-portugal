@@ -4,7 +4,7 @@ id: pt:dre:202015212:por
 title: Deliberação n.º 1074/2022
 short_title: null
 summary: Delegação de competências para remessa de processos de fiscalização prévia e/ou concomitante ao Tribunal de Contas
-  nas juristas Sandra Alves e Mariana Silva
+  nas juristas [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 1074/2022
 
-Nos termos do disposto nos n.os 1 e 3 do artigo 44.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e ao abrigo das atribuições e competências previstas no artigo 3.º, n.º 1, do [Decreto-Lei n.º 339/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/339-1998-223017), de 3 de novembro e nas alíneas v), x) e z) do artigo 10.º dos Estatutos que lhe são anexos, o Conselho de Administração da APA - Administração do Porto de Aveiro S. A., em sua reunião de 22 de setembro de 2022, deliberou delegar nas Juristas, Sandra Cristina da Cruz Alves e Mariana Oliveira Marques da Silva, as seguintes competências:
+Nos termos do disposto nos n.os 1 e 3 do artigo 44.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e ao abrigo das atribuições e competências previstas no artigo 3.º, n.º 1, do [Decreto-Lei n.º 339/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/339-1998-223017), de 3 de novembro e nas alíneas v), x) e z) do artigo 10.º dos Estatutos que lhe são anexos, o Conselho de Administração da APA - Administração do Porto de Aveiro S. A., em sua reunião de 22 de setembro de 2022, deliberou delegar nas Juristas, [nome], as seguintes competências:
 
 Submeter e remeter processos de fiscalização prévia e/ou concomitante ao Tribunal de Contas, bem como quaisquer outros elementos ou documentos com eles relacionados, podendo praticar e assinar tudo o que necessário se mostre ao pleno cumprimento dos mencionados fins.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -846,11 +848,11 @@ B) Da ocupação da Casa dos Bernardos em Santa Isabel do Monte (ocupação diá
 
 3.3 - Por dia ... 207,50
 
-###### Artigo 50.º — Do Clube de Saúde do CAT do Gerês e marina de Rio Caldo
+###### Artigo 50.º — Do Clube de Saúde do [nome] e marina de Rio Caldo
 
-Utilização do Clube de Saúde do CAT do Gerês e marina de Rio Caldo:
+Utilização do Clube de Saúde do [nome] e marina de Rio Caldo:
 
-1 - Clube de Saúde CAT Gerês:
+1 - Clube de Saúde [nome]:
 
 1.1 - Por cada entrada isolada:
 
@@ -958,7 +960,7 @@ Utilização do Clube de Saúde do CAT do Gerês e marina de Rio Caldo:
 
 1.4.8 - Senha total ... 14,20
 
-2 - Marina de Rio Caldo:
+2 - [nome]:
 
 2.1 - Plataforma de ancoragem com finger:
 

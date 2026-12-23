@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Para os devidos efeitos, declara-se que o despacho n.º 11496/2008, de 4 de Mar�
 
 Assim, onde se lê:
 
-«4 - No director de serviços de Apoio e Gestão de Recursos, licenciado José António Marques dos Santos, as seguintes competências no âmbito dos respectivos serviços:
+«4 - No director de serviços de Apoio e Gestão de Recursos, licenciado [nome], as seguintes competências no âmbito dos respectivos serviços:
 
 ...
 
@@ -98,13 +100,13 @@ k) Autorizar a realização de despesas com a aquisição de bens e serviços, a
 
 deve ler-se:
 
-«4 - No director de serviços de Apoio e Gestão de Recursos, licenciado José António Marques dos Santos, as seguintes competências no âmbito dos respectivos serviços:
+«4 - No director de serviços de Apoio e Gestão de Recursos, licenciado [nome], as seguintes competências no âmbito dos respectivos serviços:
 
 ...
 
 k) Autorizar a realização de despesas com a aquisição de bens e serviços, a que se refere a alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, com excepção das que respeitem à aquisição de mobiliários, equipamentos informáticos e comunicações, até ao limite máximo de (euro) 500;»
 
-Pela presente, ficam ratificados todos os actos entretanto praticados pelo referido director de serviços de Apoio e Gestão de Recursos, licenciado José António Marques dos Santos, no âmbito dos poderes ora delegados.
+Pela presente, ficam ratificados todos os actos entretanto praticados pelo referido director de serviços de Apoio e Gestão de Recursos, licenciado [nome], no âmbito dos poderes ora delegados.
 
 13 de Junho de 2011. - O Director Regional, Rui Salgueiro Ramos Moreira.
 

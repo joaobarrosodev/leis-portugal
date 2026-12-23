@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ validation:
 
 # Portaria n.º 184/2004 (2.ª série)
 
-Portaria n.º 184/2004 (2.ª série). - O capitão-tenente José Paulo Prazeres Coutinho de Lucena está prestes a deixar o meu Gabinete, onde durante cerca de 21 meses exerceu as exigentes funções de ajudante de campo.
+Portaria n.º 184/2004 (2.ª série). - O capitão-tenente [nome] está prestes a deixar o meu Gabinete, onde durante cerca de 21 meses exerceu as exigentes funções de ajudante de campo.
 
-Ao longo deste período, este oficial demonstrou ser possuidor de elevadas qualidades militares e pessoais, deixando bem marcado o seu carácter frontal e leal, inteligência, total devoção à causa pública e consequente disponibilidade para o serviço e sentido de dever. A par de um relacionamento pessoal afável, o comandante Lucena demonstrou ainda em diversas situações a experiência já acumulada ao longo de 18 anos de serviço na Marinha, não só pela expressão da sua cultura geral e profissional, mas também pela maturidade revelada perante as situações complexas que no exercício das suas funções teve que ultrapassar.
+Ao longo deste período, este oficial demonstrou ser possuidor de elevadas qualidades militares e pessoais, deixando bem marcado o seu carácter frontal e leal, inteligência, total devoção à causa pública e consequente disponibilidade para o serviço e sentido de dever. A par de um relacionamento pessoal afável, o comandante [nome] demonstrou ainda em diversas situações a experiência já acumulada ao longo de 18 anos de serviço na Marinha, não só pela expressão da sua cultura geral e profissional, mas também pela maturidade revelada perante as situações complexas que no exercício das suas funções teve que ultrapassar.
 
-O comandante Coutinho de Lucena, para além da sua dimensão humana e militar, manifestou ainda grande desembaraço, capacidade de decisão, serenidade e generosidade, quando confrontado com a necessidade de socorrer pessoas, o que sem dúvida sublinha as qualidade acima mencionadas.
+O comandante [nome], para além da sua dimensão humana e militar, manifestou ainda grande desembaraço, capacidade de decisão, serenidade e generosidade, quando confrontado com a necessidade de socorrer pessoas, o que sem dúvida sublinha as qualidade acima mencionadas.
 
-A actuação do comandante Lucena constituiu não só um importante apoio na execução das múltiplas tarefas de governação cometidas ao Ministro de Estado e da Defesa Nacional mas também constituiu um excelente contributo para a eficácia do Gabinete.
+A actuação do comandante [nome] constituiu não só um importante apoio na execução das múltiplas tarefas de governação cometidas ao Ministro de Estado e da Defesa Nacional mas também constituiu um excelente contributo para a eficácia do Gabinete.
 
-Pelo que aqui fica dito, é-me muito grato louvar o capitão-tenente José Paulo Prazeres Coutinho de Lucena pela forma competente, honesta, dedicada e leal com que exerceu as funções de meu ajudante de campo, de onde resultou honra e lustre para as Forças Armadas e para a defesa nacional, pelo que classifico os serviços prestados como extraordinários, relevantes e distintos.
+Pelo que aqui fica dito, é-me muito grato louvar o capitão-tenente [nome] pela forma competente, honesta, dedicada e leal com que exerceu as funções de meu ajudante de campo, de onde resultou honra e lustre para as Forças Armadas e para a defesa nacional, pelo que classifico os serviços prestados como extraordinários, relevantes e distintos.
 
-Assim, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, nos termos do artigo 13.º, da alínea b) do n.º 1 do artigo 16.º e do n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar o capitão-tenente José Paulo Prazeres Coutinho de Lucena com a medalha de prata de serviços distintos.
+Assim, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, nos termos do artigo 13.º, da alínea b) do n.º 1 do artigo 16.º e do n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar o capitão-tenente [nome] com a medalha de prata de serviços distintos.
 
 16 de Janeiro de 2004. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

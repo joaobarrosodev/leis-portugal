@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1594755:por
 title: Deliberação n.º 1954/2007
 short_title: null
-summary: Passagem ao regime de meio tempo da assistente de ginecologia/obstetrícia Maria Manuela da Silva Costa
+summary: Passagem ao regime de meio tempo da assistente de ginecologia/obstetrícia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1954/2007
 
-Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 11 de Setembro de 2007, proferido por competência própria, foi autorizada à assistente de ginecologia/obstetrícia da carreira médica hospitalar Maria Manuela da Silva Costa a passagem ao regime de meio tempo de dezassete horas e trinta minutos semanais, com efeitos reportados a 1 de Setembro de 2007 e pelo período de dois anos, nos termos da alínea a) do artigo 11.º do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18 de Agosto.
+Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 11 de Setembro de 2007, proferido por competência própria, foi autorizada à assistente de ginecologia/obstetrícia da carreira médica hospitalar [nome] a passagem ao regime de meio tempo de dezassete horas e trinta minutos semanais, com efeitos reportados a 1 de Setembro de 2007 e pelo período de dois anos, nos termos da alínea a) do artigo 11.º do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18 de Agosto.
 
 18 de Setembro de 2007. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1594/2011
 
-Para os devidos efeitos se rectifica o aviso n.º 9989/2011, publicado no Diário da República, 2.ª série, n.º 84, de 2 de Maio de 2011. Onde se lê «Procedimento concursal para preenchimento de dois postos de trabalho de Técnico Superior, na (área de Professores do 1.º Ciclo) - candidatos - Cláudia Filipa Rodrigues Silva» deve ler-se «Procedimento concursal para preenchimento de dois postos de trabalho de técnico superior, na (área de professores do 1.º ciclo) - candidatos - Cláudia Filipa Rodrigues Ramos».
+Para os devidos efeitos se rectifica o aviso n.º 9989/2011, publicado no Diário da República, 2.ª série, n.º 84, de 2 de Maio de 2011. Onde se lê «Procedimento concursal para preenchimento de dois postos de trabalho de Técnico Superior, na (área de Professores do 1.º Ciclo) - candidatos - [nome]» deve ler-se «Procedimento concursal para preenchimento de dois postos de trabalho de técnico superior, na (área de professores do 1.º ciclo) - candidatos - [nome]».
 
 2 de Maio de 2011. - A Vereadora dos Recursos Humanos, Catarina Maia (com competência delegada e subdelegada por via do despacho n.º 81/P, de 2 de Setembro de 2010, do presidente da Câmara).
 

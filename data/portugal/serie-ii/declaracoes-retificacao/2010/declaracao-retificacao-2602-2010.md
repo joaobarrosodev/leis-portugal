@@ -4,7 +4,7 @@ id: pt:dre:2283464:por
 title: Declaração de Rectificação n.º 2602/2010
 short_title: null
 summary: Rectificação do aviso publicado no Diário da República, 2.ª série, n.º 189, de 28 de Setembro de 2010 - licença sem
-  vencimento - António Joaquim Moreira Pereira
+  vencimento - [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 2602/2010
 
 Por ter saído com inexactidão, rectifica-se o aviso n.º 19225/2010, publicado no Diário da República, 2.ª série, n.º 189, de 28 de Setembro de 2010, a p. 48571.
 
-Assim, onde se lê «o regresso da Licença Sem Vencimento por um ano, ao Assistente Operacional - António Joaquim Moreira Pereira, com início 2010-11-22.» deve ler-se «o regresso da licença sem vencimento, por um ano, ao assistente operacional António Joaquim Moreira Pereira, com início em 17 de Novembro de 2010.».
+Assim, onde se lê «o regresso da Licença Sem Vencimento por um ano, ao Assistente Operacional - [nome], com início 2010-11-22.» deve ler-se «o regresso da licença sem vencimento, por um ano, ao assistente operacional [nome], com início em 17 de Novembro de 2010.».
 
 6 de Dezembro de 2010. - O Presidente, José Ribeiro.
 

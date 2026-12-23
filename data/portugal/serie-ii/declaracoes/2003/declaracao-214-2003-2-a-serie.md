@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ A alteração foi registada com n.º 04.12.14.00/01.03.PP/A, em 30 de Maio de 20
 
 4.ª sessão ordinária da Assembleia Municipal de Portalegre, realizada em 30 de Setembro de 2002
 
-Aos 30 dias do mês de Setembro do 2002, nesta cidade de Portalegre, no auditório do Museu de Tapeçaria Guy Fino, reuniu a Assembleia Municipal de Portalegre, sob a presidência do Sr. Dr. António Jaime Correiad Azedo, com a presença dos Srs. José Manuel Marques de Matos Rosa, António Francisco Correia Realinho, Francisco José Meira Martins da Silva, Dr. Fernando Santos Caetano, Elisa Celeste Cassola Ribeiro, Dr. João Filipe Gonçalves Jesus, engenheiro Rui Fernando Antão Silva, Dr. Carlos Alberto Martins Vintém, engenheira Maria Alexandra Marques Gueifão Carrilho Barata, Luís David Trindade Moreira Testa, Dr. António José Calado Carreiras, José Chambel Tomé, Altino José Pinheiro Barradas, Manuel Alberto Bagina Garcia, Dr.ª Maria Luísa Galiano Tavares Moreira, Manuel Jesus Nicolau Marques, Francisco da Fonseca Almeida, Alfredo Ventura Nunes, João Manuel Nogueira Falcato, Dr. António Manuel Lameira Dias, Valentim Manuel Mourato Nunes, José Cardoso Castanho, António Joaquim André Tavares Oliveira, Dr.ª Maria da Piedade Falcão Murta e José Maria Videira Fitas.
+Aos 30 dias do mês de Setembro do 2002, nesta cidade de Portalegre, no auditório do Museu de [nome], reuniu a Assembleia Municipal de Portalegre, sob a presidência do Sr. Dr. [nome], com a presença dos Srs. [nome], [nome], [nome], Dr. [nome], [nome], Dr. [nome], engenheiro [nome], Dr. [nome], engenheira [nome], [nome], Dr. [nome], [nome], [nome], [nome], Dr.ª [nome], [nome], [nome], [nome], [nome], Dr. [nome], [nome], [nome], [nome], Dr.ª [nome].
 
 Plano de Pormenor da Avenida de Frei Amador Arrais. - A presente proposta de alteração sujeita a regime simplificado ao Plano de Pormenor do Prolongamento da Avenida de Frei Amador Arrais, aprovada em reunião extraordinária realizada em 4 de Setembro do corrente ano.
 

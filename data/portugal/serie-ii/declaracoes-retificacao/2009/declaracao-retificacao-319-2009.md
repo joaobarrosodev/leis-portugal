@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3184700:por
 title: Declaração de Rectificação n.º 319/2009
 short_title: null
-summary: Rectificação do júri das provas de agregação do Prof. Raul
+summary: Rectificação do júri das provas de agregação do Prof. [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 319/2009
 
-Por ter saído com inexactidão, no Diário da República 2.ª série n.º 213 de 3 de Novembro de 2008, despacho (extracto) n.º 28216/2008 (2.ª série) onde se lê Doutor João Luís Marques Luís Marques Pereira Monteiro, professor catedrático da Universidade do Minho deverá ler-se Doutor João Luís Marques Pereira Monteiro, professor catedrático da Universidade do Minho.
+Por ter saído com inexactidão, no Diário da República 2.ª série n.º 213 de 3 de Novembro de 2008, despacho (extracto) n.º 28216/2008 (2.ª série) onde se lê Doutor [nome], professor catedrático da Universidade do Minho deverá ler-se Doutor [nome], professor catedrático da Universidade do Minho.
 
 Não carece de "Visto ou Anotação" do Tribunal de Contas.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 723/2009
 
-Para os devidos efeitos se rectifica o [Aviso n.º 2215/2009](https://diariodarepublica.pt/dr/detalhe/aviso/2215-2009-3192648), publicado no D. R., 2.ª série, n.º 16 de 23 de Janeiro de 2009, onde se lê "Por meu despacho de 30 de Dezembro de 2008, decido nomear,... ficando posicionados no escalão 1, índice 204, a que corresponde a remuneração mensal de (euro) 680,56.", deverá ler-se, "Por meu despacho de 30 de Dezembro de 2008, decido nomear,... ficando posicionados no escalão 1, índice 204, a que corresponde a remuneração mensal de (euro) 680,56 e António Manuel Alves Cândido, ficando posicionado no escalão 4, índice 238 a que corresponde a remuneração mensal de (euro) 793,99."
+Para os devidos efeitos se rectifica o [Aviso n.º 2215/2009](https://diariodarepublica.pt/dr/detalhe/aviso/2215-2009-3192648), publicado no D. R., 2.ª série, n.º 16 de 23 de Janeiro de 2009, onde se lê "Por meu despacho de 30 de Dezembro de 2008, decido nomear,... ficando posicionados no escalão 1, índice 204, a que corresponde a remuneração mensal de (euro) 680,56.", deverá ler-se, "Por meu despacho de 30 de Dezembro de 2008, decido nomear,... ficando posicionados no escalão 1, índice 204, a que corresponde a remuneração mensal de (euro) 680,56 e [nome], ficando posicionado no escalão 4, índice 238 a que corresponde a remuneração mensal de (euro) 793,99."
 
 17 de Fevereiro de 2009. - O Presidente da Câmara, Francisco José Fernandes Leal.
 

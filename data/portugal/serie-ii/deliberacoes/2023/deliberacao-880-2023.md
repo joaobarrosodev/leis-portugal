@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,21 +107,21 @@ Nos termos do disposto no n.º 2 do artigo 27.º EPD, a designação em regime d
 
 Considerando:
 
-O pedido de mobilidade apresentado pela Licenciada Diana Rodrigues Simões que determinou a cessação da comissão de serviço no exercício no cargo de Coordenadora do Departamento de Relações Públicas e Comunicação, com efeitos a 28 de fevereiro de 2023;
+O pedido de mobilidade apresentado pela Licenciada [nome] que determinou a cessação da comissão de serviço no exercício no cargo de Coordenadora do Departamento de Relações Públicas e Comunicação, com efeitos a 28 de fevereiro de 2023;
 
 A necessidade de assegurar a regularidade de funcionamento do Departamento de Relações Públicas e Comunicação, até à concretização dos procedimentos necessários ao recrutamento para o respetivo cargo de dirigente intermédio de 2.º grau do IHRU, I. P.;
 
-Que a Licenciada Ana Cristina Freire Soares de Carvalho, a desempenhar funções na carreira técnica superior no Departamento de Relações Públicas e Comunicação, possui:
+Que a Licenciada [nome], a desempenhar funções na carreira técnica superior no Departamento de Relações Públicas e Comunicação, possui:
 
 Licenciatura em Marketing pelo IADE (Instituto de Arte e Design, Publicidade e marketing) e Pós-Graduação em Marketing pelo Instituto Superior de Gestão (ISG);
 
-Mais de quatro anos de experiência profissional em funções e postos de trabalho em diversas empresas (J. Walter Thompson, Vinalda, S. A., Brand Manager, Lusomundo Audiovisuais, S. A., Sony Computer Entertainment Portugal, Microsoft Portugal, Grupo Watch Planet - Eurocrono Portugal, S. A. e Watch Planet II, Relógios, Lda.), para cujo provimento é, hoje, à luz das exigências de especialização no domínio das qualificações profissionais, exigível uma licenciatura;
+Mais de quatro anos de experiência profissional em funções e postos de trabalho em diversas empresas ([nome], Vinalda, S. A., Brand Manager, Lusomundo Audiovisuais, S. A., Sony Computer Entertainment Portugal, Microsoft Portugal, Grupo Watch Planet - Eurocrono Portugal, S. A. e Watch Planet II, Relógios, Lda.), para cujo provimento é, hoje, à luz das exigências de especialização no domínio das qualificações profissionais, exigível uma licenciatura;
 
 Reconhecida competência técnica e aptidão para o exercício de funções de coordenação e controlo, correspondendo ao perfil pretendido e evidenciado na nota curricular em anexo à presente deliberação, da qual faz parte integrante;
 
 O Conselho Diretivo, na sua reunião de 23 de julho de 2023, deliberou:
 
-1 - Designar, em regime de substituição, para o cargo de direção intermédia de 2.º Grau de Coordenadora do Departamento de Relações Públicas e Comunicação, a licenciada Ana Cristina Freire Soares de Carvalho, ao abrigo do disposto nos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação.
+1 - Designar, em regime de substituição, para o cargo de direção intermédia de 2.º Grau de Coordenadora do Departamento de Relações Públicas e Comunicação, a licenciada [nome], ao abrigo do disposto nos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação.
 
 2 - Que a presente designação produza efeitos, a 1 de agosto de 2023.
 

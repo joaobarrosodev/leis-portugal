@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,21 +84,21 @@ validation:
 
 # Portaria n.º 259/2008
 
-Manda o Chefe do Estado-Maior da Força Aérea que os militares em seguida mencionados, que concluíram o Estágio Técnico-Militar da especialidade de Técnicos de Operações de Detecção e Conduta de Intercepção, em 13JUL07, tenham o posto e ingressem no quadro que lhes vai indicado, desde 14JUL07, nos termos do nº 1 do artigo 167º, dos nºs 1 e 2 do artigo 213º e do nº 2 do artigo 250º, do Estatuto dos Militares das Forças Armadas, aprovado pelo Decreto-Lei nº 236/99, de 25JUN, com as alterações introduzidas pelo Decreto-Lei nº 197-A/2003, de 30 de Agosto.
+Manda o Chefe do Estado-Maior da Força Aérea que os militares em seguida mencionados, que concluíram o Estágio Técnico-Militar da especialidade de Técnicos de Operações de [nome], em 13JUL07, tenham o posto e ingressem no quadro que lhes vai indicado, desde 14JUL07, nos termos do nº 1 do artigo 167º, dos nºs 1 e 2 do artigo 213º e do nº 2 do artigo 250º, do Estatuto dos Militares das Forças Armadas, aprovado pelo Decreto-Lei nº 236/99, de 25JUN, com as alterações introduzidas pelo Decreto-Lei nº 197-A/2003, de 30 de Agosto.
 
 Quadro de Oficiais TODCI
 
 ALF GRAD TEN, os:
 
-TEN TODCI 131708 D, Carla Alexandra Marques Benedito, COFA.
+TEN TODCI [número] D, [nome], COFA.
 
-TEN TODCI 131739 D, Nuno Filipe Gaspar Paulo Paixão, COFA.
+TEN TODCI [número] D, [nome], COFA.
 
 Contam a antiguidade desde 01OUT06 e os efeitos administrativos desde 2 de Outubro de 2006.
 
 Preenchem vaga em aberto no respectivo quadro.
 
-São colocados na respectiva lista de antiguidade pela ordem indicada, imediatamente à direita do ALF/TODCI 130013-L Jorge Amaro Pereira Durão.
+São colocados na respectiva lista de antiguidade pela ordem indicada, imediatamente à direita do ALF/TODCI [número] [nome].
 
 Mantêm o escalão remuneratório em que se encontram.
 

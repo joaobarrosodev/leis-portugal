@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Alteração de posicionamento remuneratório por opção gestionária
 
 Para os efeitos previsto n.º 4 do artigo 48 da Lei n.º 12-A, de 27 de Fevereiro, torna-se público que o Executivo da Junta de Freguesia de Pias, na reunião de 19 de Março de 2009, deliberou como medida gestionária que assiste a este Organismo, o disposto n.º 2 do artigo 48.º do diploma supramencionado, ou seja que possam usufruir de uma alteração de posicionamento remuneratório na sua categoria para a primeira posição imediatamente a seguir aquela em que actualmente se encontra o seguinte funcionário:
 
-Domingos António Pepe Reis, para o índice 170.
+[nome], para o índice 170.
 
 Esta deliberação produz efeito a 1 de Janeiro de 2009.
 
@@ -116,7 +118,7 @@ Considerando que:
 
 Face ao acima mencionado, o executivo da Junta de Freguesia de Pias, na reunião de 19 de Fevereiro de 2009, deliberou, como medida gestionária que assiste a este organismo, o disposto no n.º 2 do artigo 48.º do diploma supra mencionado, ou seja, que possam usufruir de uma alteração de posicionamento remuneratório na sua categoria para a terceira posição imediatamente a seguir aquela em que actualmente se encontram os seguintes funcionários:
 
-Maria Mestre Moita Coelho, para o índice 332.
+[nome], para o índice 332.
 
 Esta deliberação produz efeitos a 01 de Janeiro de 2009.
 
@@ -126,7 +128,7 @@ Parecer do Conselho de Coordenação da Avaliação
 
 Considerando:
 
-O desempenho obtido, menção imediatamente inferior à máxima pelos funcionários Maria Mestre Moita Coelho e Maria Bárbara Conceição Alcântara Cachola nas suas últimas avaliações de desempenho referente ao ano de 2007;
+O desempenho obtido, menção imediatamente inferior à máxima pelos funcionários [nome] nas suas últimas avaliações de desempenho referente ao ano de 2007;
 
 As funcionárias sempre revelaram um elevado nível de desempenho.
 

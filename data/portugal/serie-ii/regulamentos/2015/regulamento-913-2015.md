@@ -4,7 +4,7 @@ id: pt:dre:72970479:por
 title: Regulamento n.º 913/2015
 short_title: null
 summary: Regulamento que define as normas a aplicar aos pedidos de creditação de formação e experiência profissional anterior,
-  para efeitos de obtenção de grau académico ou diploma, na Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado
+  para efeitos de obtenção de grau académico ou diploma, na Escola Superior de Enfermagem Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ validation:
 
 # Regulamento n.º 913/2015
 
-Regulamento para Creditação de Formação e Experiência Profissional anterior para obtenção de grau ou diploma na Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado
+Regulamento para Creditação de Formação e Experiência Profissional anterior para obtenção de grau ou diploma na Escola Superior de Enfermagem Dr. [nome]
 
 Preâmbulo
 
@@ -138,7 +140,7 @@ Considerando que, nos termos do artigo 45.º A do supracitado [Decreto-Lei n.º 
 
 É anulado o Despacho n.º 5-A/2013, de 19 de março de 2013 da Presidente do Conselho de Direção, e publica-se:
 
-O presente regulamento estabelece as normas relativas aos processos de creditação na Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado (ESEDJTMM), tal como consignado nos artigos 45.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação que lhe foi dada pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de junho, artigo 5.º, artigos 18.º e 28.º do [Decreto-Lei n.º 88/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2006-633289), artigo 13.º do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de março, artigo 8.º da Portaria n.º 401/2007, de 5 de abril, e [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto, nomeadamente os artigos 45.º, 45.º-A e 45.º-B, tendo em qualquer dos casos em vista o prosseguimento de estudos para a obtenção de grau académico ou diploma na ESEDJTMM.
+O presente regulamento estabelece as normas relativas aos processos de creditação na Escola Superior de Enfermagem Dr. [nome] (ESEDJTMM), tal como consignado nos artigos 45.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação que lhe foi dada pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de junho, artigo 5.º, artigos 18.º e 28.º do [Decreto-Lei n.º 88/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2006-633289), artigo 13.º do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de março, artigo 8.º da Portaria n.º 401/2007, de 5 de abril, e [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto, nomeadamente os artigos 45.º, 45.º-A e 45.º-B, tendo em qualquer dos casos em vista o prosseguimento de estudos para a obtenção de grau académico ou diploma na ESEDJTMM.
 
 ###### Artigo 1.º — Objeto
 

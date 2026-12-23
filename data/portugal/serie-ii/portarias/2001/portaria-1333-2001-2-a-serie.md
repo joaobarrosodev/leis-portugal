@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,17 +86,17 @@ validation:
 
 Portaria n.º 1333/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo do estabelecido no artigo 235.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de subtenente, em conformidade com o previsto na alínea a) do artigo 370.º do EMFAR os aspirantes da classe de fuzileiros em regime de voluntariado:
 
-9600299, Vítor Fernando Rodrigues da Silva;
+[número], [nome];
 
-9600799, Sérgio Ricardo de Assunção Lopes;
+[número], [nome];
 
-9600399, Luís Miguel Carapinha Tarugo da Luz Beltrão;
+[número], [nome];
 
-9600599, Henrique José Duarte Monteiro;
+[número], [nome];
 
-9600899, Bruno Manuel do Vale;
+[número], [nome];
 
-9600699, António Fernando Magalhães Costa, que satisfazem as condições gerais e especiais de promoção fixadas respectivamente no artigo 60.º e na alínea a) do n.º 1 do artigo 374.º do mencionado Estatuto, a contar de 6 de Janeiro de 2001, data a partir da qual contam a respectiva antiguidade, e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do n.º 1 do artigo 199.º e para efeitos do n.º 2 do artigo 70.º ambos do mesmo Estatuto.
+[número], [nome], que satisfazem as condições gerais e especiais de promoção fixadas respectivamente no artigo 60.º e na alínea a) do n.º 1 do artigo 374.º do mencionado Estatuto, a contar de 6 de Janeiro de 2001, data a partir da qual contam a respectiva antiguidade, e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do n.º 1 do artigo 199.º e para efeitos do n.º 2 do artigo 70.º ambos do mesmo Estatuto.
 
 Estes oficiais após a sua promoção deverão ser colocados na lista de antiguidade do seu posto e classe.
 

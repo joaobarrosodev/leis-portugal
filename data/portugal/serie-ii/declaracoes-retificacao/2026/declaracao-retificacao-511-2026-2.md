@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Por ter saído com inexatidão o [Aviso n.º 14164/2026/2](https://diariodarepub
 
 Onde se lê:
 
-«[…] foi autorizada a consolidação definitiva da mobilidade na categoria do assistente técnico Rui Queiróz Lourenço dos Santos no mapa de pessoal da Autoridade Tributária e Aduaneira, colocado nos serviços centrais, nos termos do disposto no artigo 99.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho.»
+«[…] foi autorizada a consolidação definitiva da mobilidade na categoria do assistente técnico [nome] no mapa de pessoal da Autoridade Tributária e Aduaneira, colocado nos serviços centrais, nos termos do disposto no artigo 99.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho.»
 
 deve ler-se:
 
-«[…] foi autorizada a consolidação definitiva da mobilidade na categoria do assistente técnico Rui Manuel Queiróz Lourenço dos Santos no mapa de pessoal da Autoridade Tributária e Aduaneira, colocado nos serviços centrais, nos termos do disposto no artigo 99.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho.»
+«[…] foi autorizada a consolidação definitiva da mobilidade na categoria do assistente técnico [nome] no mapa de pessoal da Autoridade Tributária e Aduaneira, colocado nos serviços centrais, nos termos do disposto no artigo 99.º da Lei Geral do Trabalho em Funções Públicas (LTFP), aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho.»
 
 9 de junho de 2026. - A Subdiretora-Geral da Área de Recursos Humanos e Formação, Ângela Santos.
 

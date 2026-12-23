@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 796/2000. - Por deliberação do conselho directivo deste Centro Regional de 5 de Junho de 2000:
 
-Aldina Francisca Delgadinho Pacheco, Ana Celina Caetano Dias, Ana Isabel Pereira Pinela, Ana Maria Oliveira Almeida, Ana Paula Santos David Gomes Pinto, Cidália Silva Ferreira Tomé, Cristina Maria Pimentel Afonso, Francisca Teresa Fragoso Raminho, Helga Alexandra Nunes Rodrigues, Hélia Edith Cadete Campina, Lúcia Maria Almeida Amaral, Luís Manuel Palma Nero, Manuela Jesus Serafim Marques Almeida, Maria João Mendes Chouriço Marques, Maria João Teixeira Dias Anjos, Maria Josefina Barradas Porto, Maria Júlia Santos, Maria Margarida Afonso Santos, Mónica Isabel Marques Palma Fernandes, Noélia Maria Reis Vargas Branco Oliveira, Ofélia Maria Sousa Cevadinha, Paula Maria Ribeiro Melo, Raul José Batista Cunha e Rosa Maria Morais Carvalho - nomeados, precedendo concurso, na categoria de técnico superior de 2.ª classe de Serviço Social, área de serviço social, carreira técnica superior, do quadro de pessoal do Centro Regional de Segurança Social do Algarve, a título definitivo, em virtude de terem sido dispensados da parte restante do estágio.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - nomeados, precedendo concurso, na categoria de técnico superior de 2.ª classe de Serviço Social, área de serviço social, carreira técnica superior, do quadro de pessoal do Centro Regional de Segurança Social do Algarve, a título definitivo, em virtude de terem sido dispensados da parte restante do estágio.
 
 12 de Junho de 2000. - Pelo Conselho Directivo, o Vogal, Jorge Manuel do Nascimento Botelho.

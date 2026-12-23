@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 # Portaria n.º 820/2003 (2.ª série)
 
-Portaria n.º 820/2003 (2.ª série). - Pela portaria n.º 740/75, de 13 de Dezembro, foi expropriado o prédio rústico denominado "Herdade dos Machados", inscrito na matriz cadastral sob o artigo 1 da secção 1 a 1-8 da freguesia de Santo Agostinho do concelho de Moura, com a área de 6101,0825 ha, em nome de Ermelinda Neves Bernardino Santos Jorge.
+Portaria n.º 820/2003 (2.ª série). - Pela portaria n.º 740/75, de 13 de Dezembro, foi expropriado o prédio rústico denominado "Herdade dos Machados", inscrito na matriz cadastral sob o artigo [número] da secção [número] a [número] da freguesia de Santo Agostinho do concelho de Moura, com a área de 6101,0825 ha, em nome de [nome].
 
-Na sequência do pedido de reversão dos lotes 16-OL, 7-P, 37-A, 91-OL, 99-F, 100-F, 52-OL, 73-OL, 95-F e 101-F, do atrás citado prédio, apresentado por Arnalda Tavares da Costa e Nuno Tristão das Neves, na qualidade de legítimos herdeiros do sujeito passivo da expropriação, ao abrigo do n.os 1 e 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado que os rendeiros do Estado, Bento Monteiro Fachadas, dos lotes 37-A, 91-OL, 99-F e 100-F, com as áreas de 27,8500 ha, 11,4576 ha, 3,4150 ha e 3,4650 ha, e Antónia Maria dos Santos Sebastião, dos lotes 52-OL, 73-OL, 95-F e 101-F, com as áreas de 11,1871 ha, 10,5046 ha, 2,6500 ha e 3,4430 ha, respectivamente, consideram estarem salvaguardados os seus direitos como rendeiros, declarando ainda abdicar dos direitos que o [Decreto-Lei n.º 349/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1991-301654), de 19 de Setembro, lhes confere, designadamente o de adquirirem os lotes arrendados. No que concerne à Casa Agrícola Santos Jorge, S. A., procedeu esta entidade à transferência de posse a favor dos requerentes dos lotes 16-OL e 7-P, com as áreas de 9,7528 ha e 68,0625 ha, respectivamente, que integram a reserva da exploração de que é titular.
+Na sequência do pedido de reversão dos lotes 16-OL, 7-P, 37-A, 91-OL, 99-F, 100-F, 52-OL, 73-OL, 95-F e 101-F, do atrás citado prédio, apresentado por [nome], na qualidade de legítimos herdeiros do sujeito passivo da expropriação, ao abrigo do n.os 1 e 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado que os rendeiros do Estado, [nome], dos lotes 37-A, 91-OL, 99-F e 100-F, com as áreas de 27,8500 ha, 11,4576 ha, 3,4150 ha e 3,4650 ha, e [nome], dos lotes 52-OL, 73-OL, 95-F e 101-F, com as áreas de 11,1871 ha, 10,5046 ha, 2,6500 ha e 3,4430 ha, respectivamente, consideram estarem salvaguardados os seus direitos como rendeiros, declarando ainda abdicar dos direitos que o [Decreto-Lei n.º 349/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1991-301654), de 19 de Setembro, lhes confere, designadamente o de adquirirem os lotes arrendados. No que concerne à Casa Agrícola [nome], S. A., procedeu esta entidade à transferência de posse a favor dos requerentes dos lotes 16-OL e 7-P, com as áreas de 9,7528 ha e 68,0625 ha, respectivamente, que integram a reserva da exploração de que é titular.
 
 Nestes termos:
 

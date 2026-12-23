@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:871917098:por
 title: Deliberação n.º 897/2024
 short_title: null
-summary: Nomeia, em regime de substituição, Nuno José de Campos Nogueira Cortez no cargo de chefe de divisão de Gestão Financeira.
+summary: Nomeia, em regime de substituição, [nome] no cargo de chefe de divisão de Gestão Financeira.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 03/01/2024, deliberou:
 
-1 - Nomear em regime de substituição Nuno José de Campos Nogueira Cortez, no cargo de Chefe de Divisão de Gestão Financeira.
+1 - Nomear em regime de substituição [nome], no cargo de Chefe de Divisão de Gestão Financeira.
 
 2 - O nomeado possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -124,36 +126,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota Curricular
 
-1 - Dados biográficos:
-
-Nome: Nuno José de Campos Nogueira Cortez;
-
-Data de nascimento: [data].
-
-2 - Habilitações literárias:
-
-Licenciatura em Economia.
-
-3 - Experiência profissional (percurso mais relevante):
-
-1998-2005 - Formador externo do Centro de Estudos e Formação Autárquico;
-
-1999-2002 - Formador externo da Direção Regional da Administração Pública da Região Autónoma da Madeira;
-
-1999-2002 - Representante do Centro de Estudos e Formação Autárquica no Subgrupo de Apoio Técnico na Aplicação do POCAL (SATAPOCAL), criado pela Secretaria de Estado da Administração Local e Ordenamento do Território;
-
-2000-2001 - Formador externo da Comissão de Coordenação da Região do Algarve;
-
-2000-2003 - Formador externo da Direção Regional de Organização e Administração Pública - Açores;
-
-2001-2002 - Colaborador no Centro de Estudos e Formação Autárquico;
-
-2001-2003 - Colaborador na Câmara Municipal de Góis, na implementação e aplicação do POCAL;
-
-2002-2003 - Colaborador na Câmara Municipal de Oleiros, na implementação e aplicação do POCAL;
-
-2003-2009 - Técnico Superior de Economia na Câmara Municipal de Oleiros;
-
-2009 até à presente data - Chefe da Divisão de Gestão Financeira e Patrimonial da Comissão de Coordenação e Desenvolvimento Regional do Centro.
+[…]
 
 317765401

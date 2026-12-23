@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,16 +86,16 @@ validation:
 
 Deliberação n.º 232/2003 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 18 de Dezembro de 2002, foram autorizados a praticar o regime de horário acrescido, quarenta e duas horas semanais, os enfermeiros a seguir indicados, no período de 1 de Janeiro a 30 de Junho de 2003:
 
-José Carlos Costa Almeida - enfermeiro graduado.
+[nome] - enfermeiro graduado.
 
-Alice Maria Silva Ferreira da Costa - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Helena Maria Cardoso Vieira - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Emília Maria Fernandes Ramos - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Ana Maria Gonçalves Canavarro - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Aida Maria Martins da Silva - enfermeira graduada.
+[nome] - enfermeira graduada.
 
 14 de Janeiro de 2003. - O Director, Pedro dos Reis Pedroso de Lima.

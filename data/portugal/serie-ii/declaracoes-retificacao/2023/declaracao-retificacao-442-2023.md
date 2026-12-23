@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Aviso n.º 9279/2023](https://diariodarepublica.pt/dr/detalhe/aviso/9279-2023-212905525) no Diário da República, 2.ª série, n.º 91, de 11 de maio de 2023, retifica-se que onde se lê:
 
-«Cristina Andreia Monteiro Aguiar Esteves Sarmento»
+«[nome]»
 
 deve ler-se:
 
-«Cristiana Andreia Monteiro Aguiar Esteves Sarmento»
+«[nome]»
 
 18 de maio de 2023. - A Diretora do Serviço de Gestão Recursos Humanos, Ilda Maria Correia Magalhães.
 

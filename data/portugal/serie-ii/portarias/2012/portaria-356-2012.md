@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1078583:por
 title: Portaria n.º 356/2012
 short_title: null
-summary: Passagem à situação de reserva do MGEN ENGEL 020828-A, José Coelho Albuquerque
+summary: Passagem à situação de reserva do MGEN ENGEL [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de Oficiais ENGEL
 
-MGEN ENGEL Q-e 020828-A, José Coelho Albuquerque - CLAFA.
+MGEN ENGEL Q-e [número], [nome] - CLAFA.
 
 Conta esta situação desde 29 de junho de 2012.
 

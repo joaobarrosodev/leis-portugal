@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1660,7 +1662,7 @@ O disposto neste Aviso não prejudica nem é prejudicado pela vigência de outra
 
 ###### Artigo 59.º — Apoio informativo
 
-As instituições financeiras devem dirigir ao Departamento de Averiguação e Ação Sancionatória do Banco de Portugal, Núcleo de Prevenção do Branqueamento, eventuais pedidos de informação ou esclarecimento relacionados com a aplicação deste Aviso, através do endereço de correio eletrónico das.aia.npb@bportugal.pt.
+As instituições financeiras devem dirigir ao Departamento de Averiguação e Ação Sancionatória do Banco de Portugal, Núcleo de Prevenção do Branqueamento, eventuais pedidos de informação ou esclarecimento relacionados com a aplicação deste Aviso, através do endereço de correio eletrónico [número].
 
 ## TÍTULO IV — Disposições transitórias e finais
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -208,11 +210,11 @@ o) Prestar apoio ao Conselho Diretivo e às demais unidades orgânicas em matér
 
 3.1 - Nos termos do n.º 2 do artigo 15.º-A do [Decreto-Lei n.º 203/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2012-174784), de 28 de agosto, na redação conferida pelo [Decreto-Lei n.º 38/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2026-1049254410), de 13 de fevereiro, são designados os coordenadores das equipas multidisciplinares, nos seguintes termos:
 
-a) Equipa de Apoio ao Conselho Diretivo, Planeamento e Relação com Subscritores - Sónia Lopes;
+a) Equipa de Apoio ao Conselho Diretivo, Planeamento e Relação com Subscritores - [nome];
 
-b) Equipa Jurídica, de Recursos Humanos e Contratação Pública - Miguel Moreira;
+b) Equipa Jurídica, de Recursos Humanos e Contratação Pública - [nome];
 
-c) Equipa de Controlo, Financeira e Sistemas de Informação - Pedro Andrade.
+c) Equipa de Controlo, Financeira e Sistemas de Informação - [nome].
 
 3.2 - Aos coordenadores compete assegurar a orientação técnica e funcional das respetivas equipas, bem como a articulação com as demais unidades orgânicas do Instituto.
 

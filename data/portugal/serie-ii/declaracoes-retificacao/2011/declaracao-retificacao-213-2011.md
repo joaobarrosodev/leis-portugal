@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3668249:por
 title: Declaração de Rectificação n.º 213/2011
 short_title: null
-summary: Rectifica a publicação referente a Patrícia Carvalho Teixeira Queirós
+summary: Rectifica a publicação referente a [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 213/2011
 
-Por ter saído com inexactidão o despacho (extracto) n.º 1291/2011 no Diário da República, 2.ª série, n.º 10, de 14 de Janeiro de 2011, rectifica-se que onde se lê «Instituto Nacional de Estatística» deve ler-se «Instituto Nacional de Administração» e onde se lê «Patrícia Carvalho Teixeira Queiroz» deve ler-se «Patrícia Carvalho Teixeira Queirós».
+Por ter saído com inexactidão o despacho (extracto) n.º 1291/2011 no Diário da República, 2.ª série, n.º 10, de 14 de Janeiro de 2011, rectifica-se que onde se lê «Instituto Nacional de Estatística» deve ler-se «Instituto Nacional de Administração» e onde se lê «[nome]» deve ler-se «[nome]».
 
 20 de Janeiro de 2011. - O Director, Francisco Cordovil.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 83/2003 (2.ª série)
 
-Declaração n.º 83/2003 (2.ª série). - Torna-se público que por despacho do subdirector-geral de 3 de Fevereiro de 2003 foi registada a alteração ao Plano Director Municipal de Tomar respeitante ao aglomerado urbano de Casal Pinheiro.
+Declaração n.º 83/2003 (2.ª série). - Torna-se público que por despacho do subdirector-geral de 3 de Fevereiro de 2003 foi registada a alteração ao Plano Director Municipal de Tomar respeitante ao aglomerado urbano de [nome].
 
 Trata-se de uma alteração sujeita a regime simplificado, enquadrável na alínea a) do n.º 2 do artigo 97.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, publicando-se em anexo a esta declaração, nos termos da alínea c) do n.º 3 do artigo 148.º do mesmo diploma, a deliberação da Assembleia Municipal de Tomar de 29 de Junho de 2000 que aprovou a alteração e ainda a planta de ordenamento alterada.
 
@@ -101,7 +103,7 @@ Assembleia Municipal de Tomar
 
 Minuta de deliberação
 
-Entrando no ponto oito da ordem de trabalhos, discussão e votação da deliberação de câmara tomada na reunião de 5 de Junho de 2000 sobre a alteração ao PDM sujeita a regime simplificado, ao abrigo da alínea b) do n.º 3 do artigo 53.º da Lei 169/99, de 18 de Setembro, o presidente da Assembleia Municipal abriu inscrições para o uso da palavra, tendo-se verificado as seguintes intervenções: presidente da Câmara Municipal, José António Ribeiro Mendes, do Partido Socialista; Miguel Freire, presidente da Junta de Freguesia de Asseiceira; António Eduardo Gonçalves Marques, do Partido Socialista; José Nunes Serra, presidente da Junta de Freguesia de Carregueiros; Manuel Jorge Godinho, da Coligação Democrática Unitária; Adelino Duarte, presidente da Junta de Freguesia de Sabacheira; António José Ribeiro Mendes, do Partido Socialista; presidente da Câmara Municipal (2.ª intervenção); Filipe Antunes, presidente da Junta de Freguesia de Junceira; Custódio da Silva Ferreira, presidente da Junta de Freguesia de Paialvo; Manuel Gonçalves Gomes, presidente da Junta de Freguesia de Olalhas; José António Ribeiro Mendes, do Partido Socialista (2.ª intervenção); José Nunes Serra, presidente da Junta de Freguesia de Carregueiros (2.ª intervenção); e Custódio da Silva Ferreira, presidente da Junta de Freguesia de Paialvo (2.ª intervenção).
+Entrando no ponto oito da ordem de trabalhos, discussão e votação da deliberação de câmara tomada na reunião de 5 de Junho de 2000 sobre a alteração ao PDM sujeita a regime simplificado, ao abrigo da alínea b) do n.º 3 do artigo 53.º da Lei 169/99, de 18 de Setembro, o presidente da Assembleia Municipal abriu inscrições para o uso da palavra, tendo-se verificado as seguintes intervenções: presidente da Câmara Municipal, José António Ribeiro Mendes, do Partido Socialista; [nome], presidente da Junta de Freguesia de Asseiceira; [nome], do Partido Socialista; [nome], presidente da Junta de Freguesia de Carregueiros; [nome], da Coligação Democrática Unitária; [nome], presidente da Junta de Freguesia de Sabacheira; [nome], do Partido Socialista; presidente da Câmara Municipal (2.ª intervenção); [nome], presidente da Junta de Freguesia de Junceira; [nome], presidente da Junta de Freguesia de Paialvo; [nome], presidente da Junta de Freguesia de Olalhas; José António Ribeiro Mendes, do Partido Socialista (2.ª intervenção); [nome], presidente da Junta de Freguesia de Carregueiros (2.ª intervenção); e [nome], presidente da Junta de Freguesia de Paialvo (2.ª intervenção).
 
 Não havendo mais inscrições, o presidente da Assembleia Municipal passou à votação, tendo sido aprovada com 5 abstenções e 25 votos a favor.
 

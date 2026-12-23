@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 341/2004 - AP. - Por deliberação do conselho de administração de 19 de Dezembro de 2003:
 
-Ana Maria Castel-Branco Cabral Barata, Ana Paula Galamba Latourrette Martins, Eurico Ferreira Santos, Isabel Maria Almeida Lopes Fernandes, José Manuel Rodrigues Gonzaga Machado, Luís António Marques Vieira Polido, Maria da Conceição Pereira Borges Reis Faria, Maria da Conceição Silva Martins, Maria Edite Alves Nunes, Maria João Guerreiro Martins, Maria João Taia Cascais Viegas dos Santos, Maria Oliveira Augusto, Maria Teresa Lopes dos Anjos Machado, Marisa de Fátima Lopes Pereira Santos, Natividade Olinda Vasques da Silva, Paula Cristina Fonseca da Costa Vale Loureiro e Paula Fernanda de Sá Pinto e Araújo, enfermeiros graduados deste Hospital - autorizados a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de um ano, com início em 1 de Janeiro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], enfermeiros graduados deste Hospital - autorizados a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de um ano, com início em 1 de Janeiro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 8 de Janeiro de 2004. - O Presidente do Conselho de Administração, Alfredo Lacerda Cabral.

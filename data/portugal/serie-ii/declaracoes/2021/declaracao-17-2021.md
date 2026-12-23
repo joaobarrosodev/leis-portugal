@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 17/2021
 
-Declara-se que fica sem efeito a inclusão de Esmeralda Maria Amendoeira Pedro Esteves, professora do Agrup Escolas Sá da Bandeira, publicada no Diário da República, 2.ª série, n.º 196, de 8 de outubro de 2020 ([Aviso n.º 15843/2020](https://diariodarepublica.pt/dr/detalhe/aviso/15843-2020-144877785)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], professora do Agrup Escolas Sá da Bandeira, publicada no Diário da República, 2.ª série, n.º 196, de 8 de outubro de 2020 ([Aviso n.º 15843/2020](https://diariodarepublica.pt/dr/detalhe/aviso/15843-2020-144877785)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 2021-02-04. - O Diretor Central, Vasco Sérgio Costa.
 

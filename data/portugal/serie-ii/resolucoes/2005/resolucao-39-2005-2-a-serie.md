@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Princípios orientadores
 
 1 - O Regulamento deverá obedecer aos princípios e normas constantes do [Decreto-Lei n.º 42/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2005-606304) e proceder ao desenvolvimento adequado das normas nele constantes.
 
-2 - O Regulamento deverá igualmente reflectir os resultados dos estudos que, desde a aprovação da Declaração de Bolonha em 1999, têm vindo a ser realizados com vista ao estabelecimento do espaço europeu de ensino superior, nomeadamente o do projecto "Tuning" (Tuning Educacional Structures in Europe).
+2 - O Regulamento deverá igualmente reflectir os resultados dos estudos que, desde a aprovação da Declaração de Bolonha em 1999, têm vindo a ser realizados com vista ao estabelecimento do espaço europeu de ensino superior, nomeadamente o do projecto "Tuning" ([nome] in Europe).
 
 3 - O Regulamento deverá fomentar uma reavaliação do processo de ensino-aprendizagem de forma integrada, repensando as respectivas estruturas, metodologias e instrumentos de reconhecimentos académico e profissional.
 

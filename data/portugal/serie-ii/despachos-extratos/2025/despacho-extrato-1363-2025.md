@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,36 +102,36 @@ Lista n.º 463/2024
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Verónica Reis Conceição | 05/07/1989 |
-| Flávia Martins Guimarães | 01/12/1976 |
-| Carlos Esron Rufino Silva | 03/03/2000 |
-| Gabriela Cavalcanti | 16/10/1994 |
-| Lays Servio Tensoli | 20/03/1994 |
-| Edemir Santiago da Silva | 20/01/1990 |
-| José Roberto da Silva Monteiro | 01/08/1982 |
-| Vinicius Gabriel Rodrigues de Brito | 09/06/1996 |
-| Evandro Rodrigo Benedito Moreira | 09/06/1987 |
-| Alvanir Pedrosa da Silva | 12/02/1992 |
-| Uaklas Klinger Almeida da Silva | 28/08/2002 |
-| Sandro de Souza Fernandes | 23/04/1972 |
-| Joelson Chaves da Silva | 29/04/1976 |
-| Maria Telma Prado de Oliveira | 03/11/1983 |
-| Oziel Augusto da Silva | 26/07/1981 |
-| Diego Migliorini Neto | 15/09/1991 |
-| Marília de Fontes Braga Azevedo | 05/09/1984 |
-| Michele Gomes dos Santos de Farias | 01/09/1996 |
-| Danilo Carrijo Vigilato de Castro | 15/09/1987 |
-| Loraine Zanella Pinhata Bernsdorf | 05/09/1984 |
-| Maria Eduarda Silvério Costa | 29/07/2003 |
-| Alice Severo Silva | 24/04/1990 |
-| Cristina Isabela Araújo Santos Braga | 10/02/1990 |
-| Lucas Lima da Costa | 02/02/1995 |
-| Francisco Fábio Braga Viana | 18/03/1986 |
-| Ana Clara Dantas de Souza | 09/05/1990 |
-| Marlene Ramos da Silva | 23/07/1989 |
-| Lívia Gabriela Lopes de Freitas | 30/03/1997 |
-| Marcos José Mendonça | 13/12/1984 |
-| Lucas Augusto da Costa Oliveira | 24/04/1997 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 24 de janeiro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

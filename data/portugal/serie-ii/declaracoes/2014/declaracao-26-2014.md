@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,10 +97,10 @@ validation:
 
 # Declaração n.º 26/2014
 
-Dr.ª Maria Fernanda Tripa Carretas, Juiz de Paz do Julgado de Paz do Seixal, renovada a sua nomeação como Juiz de Paz, agora por um período de cinco anos, nos termos do n.º 3 do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), na redação da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07, por Deliberação do Conselho dos Julgados de Paz de 21 de janeiro de 2014.
+Dr.ª [nome], Juiz de Paz do Julgado de Paz do Seixal, renovada a sua nomeação como Juiz de Paz, agora por um período de cinco anos, nos termos do n.º 3 do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), na redação da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07, por Deliberação do Conselho dos Julgados de Paz de 21 de janeiro de 2014.
 
 Sem necessidade de nova posse, visto que continua colocada no Julgado de Paz do Seixal.
 
-31 de janeiro de 2014. - O Presidente, J. O. Cardona Ferreira, juiz conselheiro.
+31 de janeiro de 2014. - O Presidente, [nome], juiz conselheiro.
 
 207586059

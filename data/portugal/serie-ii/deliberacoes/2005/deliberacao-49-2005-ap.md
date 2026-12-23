@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,23 +94,23 @@ validation:
 
 Deliberação n.º 49/2005 - AP. - Por deliberação de sessão de 9 de Março de 2004 do conselho de administração do Hospital de São José, devidamente ratificado por despacho do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 15 de Julho de 2004, foram celebrados contratos de trabalho a termo certo, nos termos do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, eventualmente renováveis por igual período até ao limite de seis meses, para o exercício de funções correspondentes à categoria de assistente administrativo, com efeitos às datas abaixo indicadas:
 
-Cláudia Filipa Brigolas Silva - 23 de Março de 2004.
+[nome] - 23 de Março de 2004.
 
-Fernanda Maria Correia Mendes - 9 de Março de 2004.
+[nome] - 9 de Março de 2004.
 
-Lídia Maria Ornelas Galinho - 15 de Março de 2004.
+[nome] - 15 de Março de 2004.
 
-Marco António Carrila Silva Machado - 9 de Março de 2004.
+[nome] - 9 de Março de 2004.
 
-Natacha Grossinho Graça - 15 de Março de 2004.
+[nome] - 15 de Março de 2004.
 
-Nélia Alexandra Lucrécio Ginja - 25 de Março de 2004.
+[nome] - 25 de Março de 2004.
 
-Rita Marisa Fernandes Reis - 29 de Março de 2004.
+[nome] - 29 de Março de 2004.
 
-Sílvia Gomes Barreira - 22 de Março de 2004.
+[nome] - 22 de Março de 2004.
 
-Suzete Marina Ferreira Menezes de Pinho - 17 de Março de 2004.
+[nome] - 17 de Março de 2004.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

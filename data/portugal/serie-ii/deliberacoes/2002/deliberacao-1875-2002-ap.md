@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 1875/2002 - AP. - Por deliberação do conselho de administra
 
 Autorizado o exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Setembro de 2002, por seis meses, aos seguintes enfermeiros:
 
-Maria Alcinda Silva Alexandre Figueiredo.
+[nome].
 
-Palmira Conceição Soares dos Santos Vaz.
+[nome].
 
-Jacinta Ramos Figueiredo.
+[nome].
 
-Sara Teles Furtado Campos Caiado.
+[nome].
 
-Maria José Bernardino Santos Costa.
+[nome].
 
 30 de Agosto de 2002. - O Presidente do Conselho de Administração, Vasco Rui Rodrigues de Noronha Trancoso.

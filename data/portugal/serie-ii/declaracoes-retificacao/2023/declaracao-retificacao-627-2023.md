@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:220341168:por
 title: Declaração de Retificação n.º 627/2023
 short_title: null
-summary: Retifica o Despacho n.º 5861/2023, de 24 de maio, que nomeia a técnica especialista Rita Penela Feliciano Sequeira,
-  publicado no Diário da República, 2.ª série, n.º 100, de 24 de maio de 2023
+summary: Retifica o Despacho n.º 5861/2023, de 24 de maio, que nomeia a técnica especialista [nome], publicado no Diário da
+  República, 2.ª série, n.º 100, de 24 de maio de 2023
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +93,15 @@ validation:
 
 # Declaração de Retificação n.º 627/2023
 
-Tendo sido publicado com inexatidão no Diário da República, 2.ª série, n.º 100, de 24 de maio de 2023, o [Despacho n.º 5861/2023](https://diariodarepublica.pt/dr/detalhe/despacho/5861-2023-213462891), relativo à nomeação da técnica especialista Rita Penela Feliciano Sequeira, vem proceder-se à seguinte retificação:
+Tendo sido publicado com inexatidão no Diário da República, 2.ª série, n.º 100, de 24 de maio de 2023, o [Despacho n.º 5861/2023](https://diariodarepublica.pt/dr/detalhe/despacho/5861-2023-213462891), relativo à nomeação da técnica especialista [nome], vem proceder-se à seguinte retificação:
 
 No n.º 1 do referido despacho, onde se lê:
 
-«Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os 1 e 2 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como técnica especialista do meu Gabinete, na área da sua especialidade, Rita Penela Feliciano Sequeira, com efeitos a 04 de janeiro de 2023, inclusive»
+«Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os 1 e 2 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como técnica especialista do meu Gabinete, na área da sua especialidade, [nome], com efeitos a 04 de janeiro de 2023, inclusive»
 
 deve ler-se:
 
-«Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os 1 e 2 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como técnica especialista do meu Gabinete, na área da sua especialidade, Rita Penela Feliciano Sequeira, com efeitos a 10 de janeiro de 2023, inclusive.»
+«Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os 1 e 2 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como técnica especialista do meu Gabinete, na área da sua especialidade, [nome], com efeitos a 10 de janeiro de 2023, inclusive.»
 
 17 de julho de 2023. - O Ministro das Infraestruturas, João Saldanha de Azevedo Galamba.
 

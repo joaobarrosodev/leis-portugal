@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:891453554:por
 title: Regulamento n.º 1197/2024
 short_title: null
-summary: Aprova o Regulamento do Transporte Solidário da Estrela.
+summary: Aprova o Regulamento do Transporte Solidário [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Regulamento n.º 1197/2024
 
-Regulamento do Transporte Solidário da Estrela
+Regulamento do Transporte Solidário [nome]
 
 Nota justificativa
 
@@ -104,9 +106,9 @@ Segundo as alíneas f) e k) do n.º 2 do artigo 7.º da RJAL as freguesias disp�
 
 Compete à Junta de Freguesia promover e executar projetos de intervenção comunitária nas áreas da ação social, cultura e desporto, de acordo com o plasmado na alínea t) do artigo 16.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12/09.
 
-Este regulamento foi criado com a intenção de estabelecer as normas e os princípios gerais que regem o funcionamento do Transporte Solidário da Estrela, visando garantir a organização e o bom funcionamento desta atividade.
+Este regulamento foi criado com a intenção de estabelecer as normas e os princípios gerais que regem o funcionamento do Transporte Solidário [nome], visando garantir a organização e o bom funcionamento desta atividade.
 
-Salientamos que o cumprimento deste regulamento é essencial para o bom funcionamento do Transporte Solidário da Estrela, e a sua observância é da responsabilidade de todos os utentes. Por esta razão, é indispensável que quem beneficia esteja ciente das normas aqui estabelecidas:
+Salientamos que o cumprimento deste regulamento é essencial para o bom funcionamento do Transporte Solidário [nome], e a sua observância é da responsabilidade de todos os utentes. Por esta razão, é indispensável que quem beneficia esteja ciente das normas aqui estabelecidas:
 
 ###### Artigo 1.º — Definição
 
@@ -130,7 +132,7 @@ O TSE funciona em dias úteis das 9h00 às 12h30 e das 13h30 às 17h00.
 
 ###### Artigo 5.º — Funcionamento
 
-1 - Após a informação ao utente de que o seu pedido foi validado, este poderá solicitar transporte dentro do horário de funcionamento, através de contacto telefónico com a UDSS (contactos telefónicos do SOS Estrela).
+1 - Após a informação ao utente de que o seu pedido foi validado, este poderá solicitar transporte dentro do horário de funcionamento, através de contacto telefónico com a UDSS (contactos telefónicos do [nome]).
 
 2 - No ato do pedido o utente será informado da matrícula da viatura de transporte e tempo de recolha expectável.
 

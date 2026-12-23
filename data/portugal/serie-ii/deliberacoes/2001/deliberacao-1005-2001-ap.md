@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1005/2001 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 15 de Março de 2001:
 
-Maria Helena Paiva Custódio Niza de Seixas - nomeada por urgente conveniência de serviço, com efeitos a partir de 15 de Março de 2001, assistente graduada de cardiologia, escalão 1, índice 145, em regime tempo completo, trinta e cinco horas semanais, do quadro de pessoal deste Centro Hospitalar.
+[nome] - nomeada por urgente conveniência de serviço, com efeitos a partir de 15 de Março de 2001, assistente graduada de cardiologia, escalão 1, índice 145, em regime tempo completo, trinta e cinco horas semanais, do quadro de pessoal deste Centro Hospitalar.
 
 26 de Abril de 2001. - A Administradora-Delegada, Maria do Rosário Sabino.

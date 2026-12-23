@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -188,7 +190,7 @@ Este conjunto de intervenções proporcionará a renovação de mais de 1/3 da t
 
 a) Centro Hospitalar Lisboa Central, que integra: Hospital S. José; Hospital D. Estefânia, Hospital Santo António dos Capuchos; Hospital Santa Marta; Hospital de Curry Cabral; Maternidade Dr. Alfredo da Costa.
 
-b) Centro Hospitalar Lisboa Norte, que integra: Hospital de Santa Maria; Hospital Pulido Valente.
+b) Centro Hospitalar Lisboa Norte, que integra: Hospital de Santa Maria; Hospital Pulido [nome].
 
 c) Centro Hospitalar Lisboa Ocidental, que integra: Hospital de Egas Moniz; Hospital de Santa Cruz; Hospital São Francisco Xavier.
 
@@ -204,7 +206,7 @@ h) Hospital Beatriz Ângelo, em Loures.
 
 i) Instituto Português de Oncologia de Lisboa Francisco Gentil.
 
-j) Instituto Oftalmológico Dr. Gama Pinto.
+j) Instituto Oftalmológico Dr. [nome].
 
 5.2 - Na Península de Setúbal:
 
@@ -340,9 +342,9 @@ g) Criação de uma unidade de internamento para adolescentes no Centro Hospital
 
 h) Requalificação do Instituto Português de Oncologia Dr. Francisco Gentil, com a construção de novo edifício do ambulatório e as obras de remodelação de diversos serviços, designadamente do bloco operatório;
 
-i) Reforço do papel do Instituto Oftalmológico Dr. Gama Pinto na diferenciação da resposta regional na área da Oftalmologia;
+i) Reforço do papel do Instituto Oftalmológico Dr. [nome] na diferenciação da resposta regional na área da Oftalmologia;
 
-j) Desenvolvimento do Parque da Saúde Pulido Valente na ótica da integração de cuidados.
+j) Desenvolvimento do Parque da Saúde [nome] na ótica da integração de cuidados.
 
 1.2 - Na Península de Setúbal:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 1250/2005 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 19 de Agosto de 2005:
 
-Susana Alexandra Fernandes Correia, enfermeira de nível 1 do quadro de pessoal do Hospital de D. Estefânia - autorizada a acumulação de funções públicas, de dezanove horas semanais, com o Hospital Júlio de Matos, ao abrigo do disposto no artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a redacção introduzida pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, e pelo artigo 8.º do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, com data de início a 27 de Setembro de 2004.
+[nome], enfermeira de nível 1 do quadro de pessoal do Hospital de D. Estefânia - autorizada a acumulação de funções públicas, de dezanove horas semanais, com o Hospital Júlio de Matos, ao abrigo do disposto no artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a redacção introduzida pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, e pelo artigo 8.º do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, com data de início a 27 de Setembro de 2004.
 
 23 de Março de 2005. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

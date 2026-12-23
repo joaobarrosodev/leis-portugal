@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por antiguidade ao posto de Capitão-de-fragata, em conformidade com o previsto na alínea b) do artigo 216.º do EMFAR, os seguintes Capitães-tenentes da classe de Marinha:
 
-22287 Eduardo José Rodrigues Ribeiro (adido ao quadro)
+[número] [nome] (adido ao quadro)
 
-23587 Paulo Jorge Salgueiro Frutuoso (no quadro)
+[número] [nome] (no quadro)
 
-que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 06 de Outubro de 2010, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida nessa data, em consequência da passagem à situação de adido ao quadro do 24286 Capitão-de-fragata da classe de Marinha Manuel João Ribeiro Parracha, ficando colocados na 1.ª posição remuneratória do novo posto.
+que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 06 de Outubro de 2010, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência da vacatura ocorrida nessa data, em consequência da passagem à situação de adido ao quadro do [número] Capitão-de-fragata da classe de Marinha [nome], ficando colocados na 1.ª posição remuneratória do novo posto.
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 25587 Capitão-de-fragata da classe de Marinha Luís Filipe Patrocínio Tomás.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] Capitão-de-fragata da classe de Marinha [nome].
 
 Ministério da Defesa Nacional - Marinha, 29-10-2010. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

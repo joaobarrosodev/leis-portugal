@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -519,7 +521,7 @@ c) Exames finais nacionais, em duas fases, com uma única chamada.
 
 3 - As provas de aferição têm como referencial de avaliação as Aprendizagens Essenciais relativas aos ciclos em que se inscrevem.
 
-4 - Têm por referência o Perfil dos Alunos à Saída da Escolaridade Obrigatória e as Aprendizagens Essenciais relativas à totalidade dos anos em que as disciplinas são lecionadas:
+4 - Têm por referência o Perfil dos Alunos à [nome] e as Aprendizagens Essenciais relativas à totalidade dos anos em que as disciplinas são lecionadas:
 
 a) As provas finais do ensino básico;
 

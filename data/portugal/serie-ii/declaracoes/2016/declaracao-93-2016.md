@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração n.º 93/2016
 
-Por despacho de S. Ex.ª a Secretária de Estado Adjunta e da Administração Interna, de 3 de junho de 2016, foi aplicada ao Guarda principal NM 1980891, Saúdio Nanú de Almeida, a pena disciplinar de suspensão pelo período de 10 (dez) dias, suspensa na sua execução, pelo período de 1 (um) ano nos termos do disposto no artigo 44.º, n.º 1 do Regulamento de Disciplina da Guarda Nacional Republicana.
+Por despacho de S. Ex.ª a Secretária de Estado Adjunta e da Administração Interna, de 3 de junho de 2016, foi aplicada ao Guarda principal NM [número], [nome], a pena disciplinar de suspensão pelo período de 10 (dez) dias, suspensa na sua execução, pelo período de 1 (um) ano nos termos do disposto no artigo 44.º, n.º 1 do Regulamento de Disciplina da Guarda Nacional Republicana.
 
 (Esta Declaração é feita nos termos do artigo 36.º, n.º 3, do Regulamento de Disciplina da Guarda Nacional Republicana aprovado em anexo à [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620) de 1 de setembro, com as alterações introduzidas pela [Lei n.º 66/2014](https://diariodarepublica.pt/dr/detalhe/lei/66-2014-56376286), de 28 de agosto).
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1751/2001 - AP. - Por deliberação do conselho de administração de 16 de Agosto de 2001:
 
-Ana Cecília Marques Correia, Ana Pereira Costa Almeida, Betty Andrade Rodrigues, Cláudia Maria Estima Bento, Lucibel Domingues Carvalhais, Luís Miguel Mendes Canas, Maria de Fátima Ferreira, Maria Emília Assunção Mendes, Maria João Marques Mateus, Sara Raquel Santos Loureiro da Silva Ferreira e Sónia Catarina Tavares Barbosa, enfermeiros - celebrados contratos de trabalho a termo certo ao abrigo dos n.os 2 e 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, aditado ao Estatuto do Serviço Nacional de Saúde e alterado pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, por um período de três meses, eventualmente renovável por um único e igual período, a partir de 3 de Setembro de 2001. (Isenta de visto do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], enfermeiros - celebrados contratos de trabalho a termo certo ao abrigo dos n.os 2 e 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, aditado ao Estatuto do Serviço Nacional de Saúde e alterado pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, por um período de três meses, eventualmente renovável por um único e igual período, a partir de 3 de Setembro de 2001. (Isenta de visto do Tribunal de Contas.)
 
 6 de Setembro de 2001. - O Director do Serviço de Gestão de Recursos Humanos, Fernando Augusto Paulo Neto.

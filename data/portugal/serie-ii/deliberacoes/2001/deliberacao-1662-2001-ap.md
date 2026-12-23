@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 1662/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 16 de Agosto de 2001:
 
-Maria da Conceição da Costa Cabrita Rodrigues e Cristina Isabel dos Santos Guerreiro Madeira, técnicas superiores de serviço social de 2.ª classe - nomeadas, precedendo concurso público, técnicas superiores de serviço social de 1.ª classe, da carreira técnica superior de serviço social, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data da aceitação do novo lugar. (Isento de visto do Tribunal de Contas.)
+[nome], técnicas superiores de serviço social de 2.ª classe - nomeadas, precedendo concurso público, técnicas superiores de serviço social de 1.ª classe, da carreira técnica superior de serviço social, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data da aceitação do novo lugar. (Isento de visto do Tribunal de Contas.)
 
-João do Amaral Baptista, pintor da carreira de operário qualificado - nomeado, precedendo concurso público, operário principal, pintor, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data da aceitação do novo lugar. (Isento de visto do Tribunal de Contas.)
+[nome], pintor da carreira de operário qualificado - nomeado, precedendo concurso público, operário principal, pintor, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data da aceitação do novo lugar. (Isento de visto do Tribunal de Contas.)
 
 20 de Agosto de 2001. - Pelo Conselho de Administração, o Administrador-Delegado, Fernando José A. Ferreira de Almeida.

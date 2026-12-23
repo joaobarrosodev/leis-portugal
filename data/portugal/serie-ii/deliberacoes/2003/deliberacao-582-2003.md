@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,18 +90,18 @@ Deliberação n.º 582/2003. - Por deliberação do conselho de administração 
 
 Pediatria médica - 25 de Fevereiro de 2003:
 
-Mário Jorge Osório Araújo Correia ... 19
+[nome] ... 19
 
-Mónica Costa Dias de Sousa ... 18,7
+[nome] ... 18,7
 
-Sílvia Paula Encarnação Pereira ... 18,7
+[nome] ... 18,7
 
 Imunoalergologia - 25 de Fevereiro de 2003:
 
-Elsa Sofia Alves Domingues Júdice Pargana ... 18,8
+[nome] ... 18,8
 
 Anestesiologia - 27 de Fevereiro de 2003:
 
-Adolfo Pedro Barriga Dominguez ... 18,2
+[nome] ... 18,2
 
 9 de Abril de 2003. - Pelo Conselho de Administração, a Administradora-Delegada, Fernanda Gíria.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3665254:por
 title: Despacho (extracto) n.º 10826/2009
 short_title: null
-summary: Denúncia do contrato administrativo de provimento do licenciado José Afonso Nogueira Aires de Sá
+summary: Denúncia do contrato administrativo de provimento do licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extracto) n.º 10826/2009
 
-Foi denunciado o Contrato Administrativo de Provimento ao licenciado José Afonso Nogueira Ayres de Sá, Assistente Convidado a tempo parcial (40%), além quadro de pessoal docente desta Universidade, com efeitos a partir do dia 1 de Março de 2009.
+Foi denunciado o Contrato Administrativo de Provimento ao licenciado [nome], Assistente Convidado a tempo parcial (40%), além quadro de pessoal docente desta Universidade, com efeitos a partir do dia 1 de Março de 2009.
 
 (Não carece de Visto ou Anotação do Tribunal de Contas).
 

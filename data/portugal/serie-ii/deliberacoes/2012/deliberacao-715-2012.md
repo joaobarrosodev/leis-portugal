@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1174005:por
 title: Deliberação n.º 715/2012
 short_title: null
-summary: Autorizada a dispensa de prestação de serviço de urgência noturno ao assistente graduado de cirurgia geral José Aníbal
-  Fernandes Soares
+summary: Autorizada a dispensa de prestação de serviço de urgência noturno ao assistente graduado de cirurgia geral [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, EPE de 9 de maio de 2012.
 
-José Aníbal Fernandes Soares, assistente graduado de cirurgia geral, do mapa de pessoal do Hospital José Joaquim Fernandes, Beja, desta Unidade Local de Saúde do Baixo Alentejo, EPE, autorizada a dispensa de prestação de serviço de urgência noturno, a partir de 1 de abril de 2012, nos termos do disposto no n.º 5 da cláusula 41.ª do Acordo Coletivo de Trabalho n.º 2/2009.
+[nome], assistente graduado de cirurgia geral, do mapa de pessoal do Hospital José [nome], Beja, desta Unidade Local de Saúde do Baixo Alentejo, EPE, autorizada a dispensa de prestação de serviço de urgência noturno, a partir de 1 de abril de 2012, nos termos do disposto no n.º 5 da cláusula 41.ª do Acordo Coletivo de Trabalho n.º 2/2009.
 
 (Não carece de fiscalização prévia do Tribunal de Contas).
 

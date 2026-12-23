@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Deliberação n.º 1790/2000 - AP. - Por deliberação do conselho de administra
 
 Renovados os contratos de trabalho a termo certo, por um período de seis meses, com efeitos a partir de 15 de Setembro de 2000:
 
-Ana Paula Miranda Moreira.
+[nome].
 
-Florinda Cristina Oliveira e Paredes.
+[nome].
 
 3 de Outubro de 2000. - O Administrador-Delegado, Carlos Alberto.

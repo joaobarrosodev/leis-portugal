@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,13 +103,13 @@ Onde se lê:
 
 | Nome | Data Nascimento |
 | --- | --- |
-| Luciana Fereira Leite | 07/02/1977 |
+| [nome] | [data] |
 
 deve ler-se:
 
 | Nome | Data Nascimento |
 | --- | --- |
-| Luciana Ferreira Leite | 07/02/1977 |
+| [nome] | [data] |
 
 13 de fevereiro de 2026. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Deliberação n.º 887/2004 - AP. - Por deliberação do conselho de administração do Hospital de Nossa Senhora da Asssunção - Seia de 1 de Setembro de 2003, ratificada pelo conselho de administração da Administração Regional de Saúde do Centro de 18 de Março de 2004, foram renovados os contratos de trabalho a termo certo, por um período de três meses, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, entre o Hospital e as seguintes enfermeiras:
 
-Patrícia Marisa Abrantes Duarte - com efeitos a 13 de Janeiro de 2004.
+[nome] - com efeitos a 13 de Janeiro de 2004.
 
-Joana Margarida Monteiro Mendes - com efeitos a 15 de Janeiro de 2004.
+[nome] - com efeitos a 15 de Janeiro de 2004.
 
-Mara Lúcia Garcia Marçalino - com efeitos a 21 de Janeiro de 2004.
+[nome] - com efeitos a 21 de Janeiro de 2004.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,19 +164,19 @@ e) O presidente da Junta de Freguesia de Vila Nova da Baronia;
 
 f) Um representante do ministério público da comarca;
 
-g) O comandante da Guarda Nacional Republicana do Posto de Alvito;
+g) O comandante da Guarda Nacional [nome];
 
 h) O responsável pelos serviços municipais de proteção civil;
 
-i) O comandante dos Bombeiros Voluntários de Alvito;
+i) O comandante dos Bombeiros Voluntários [nome];
 
 j) A provedora da Santa Casa da Misericórdia de Alvito;
 
-k) Representante do Grupo Desportivo e Cultural de Alvito;
+k) Representante do Grupo Desportivo e Cultural [nome];
 
 l) Representante do Grupo Desportivo Baronia;
 
-m) Diretora do Agrupamento de Escolas de Alvito;
+m) Diretora do Agrupamento de Escolas [nome];
 
 n) Representante da Escola Profissional de Alvito;
 
@@ -306,7 +308,7 @@ a) O presidente da câmara municipal;
 
 b) O vereador responsável pelo acompanhamento das questões de segurança, ou outro vereador indicado pelo presidente da câmara municipal, caso seja este o responsável por esta área;
 
-c) O comandante do Posto da GNR de Alvito.
+c) O comandante do Posto da GNR [nome].
 
 2 - O conselho restrito pode convidar a participar nas suas reuniões entidades e personalidades cuja intervenção considere relevante em função da matéria.
 

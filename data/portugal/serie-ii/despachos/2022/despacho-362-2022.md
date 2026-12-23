@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 Presidência do júri do concurso documental para a categoria de professor associado, no ramo de Ciências Biomédicas, grupos disciplinares de Oncobiologia, Biologia de Células Estaminais ou Neurociências, da Faculdade de Medicina e Ciências Biomédicas - Delegação de competências.
 
-Considerando que o concurso documental internacional para a categoria de professor associado, no ramo de Ciências Biomédicas - grupos disciplinares de Oncobiologia, Biologia de Células Estaminais ou Neurociências, da Faculdade de Medicina e Ciências Biomédicas ([Edital n.º 452/2021](https://diariodarepublica.pt/dr/detalhe/edital/452-2021-162022064), publicado no Diário da República, 2.ª série, de 23 de abril de 2021), se encontra numa fase adiantada do procedimento e por forma a que haja continuidade no acompanhamento do processo, delego a competência para presidir o respetivo júri, no Doutor Saúl Neves de Jesus, Professor Catedrático da Faculdade de Ciências Humanas e Sociais da Universidade do Algarve, nos termos conjugados das disposições dos artigos 42.º, 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, com a redação conferida pela [Lei n.º 72/2020](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), de 16 de novembro, da alínea a) do n.º 1 do artigo 50.º do Estatuto da Carreira Docente Universitária e do n.º 1 do artigo 8.º do Regulamento dos concursos para a contratação de pessoal das carreiras docentes na Universidade do Algarve, publicado no Diário da República, 2.ª série, n.º 111, de 9 de junho de 2010.
+Considerando que o concurso documental internacional para a categoria de professor associado, no ramo de Ciências Biomédicas - grupos disciplinares de Oncobiologia, Biologia de Células Estaminais ou Neurociências, da Faculdade de Medicina e Ciências Biomédicas ([Edital n.º 452/2021](https://diariodarepublica.pt/dr/detalhe/edital/452-2021-162022064), publicado no Diário da República, 2.ª série, de 23 de abril de 2021), se encontra numa fase adiantada do procedimento e por forma a que haja continuidade no acompanhamento do processo, delego a competência para presidir o respetivo júri, no Doutor [nome], Professor Catedrático da Faculdade de Ciências Humanas e Sociais da Universidade do Algarve, nos termos conjugados das disposições dos artigos 42.º, 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, com a redação conferida pela [Lei n.º 72/2020](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), de 16 de novembro, da alínea a) do n.º 1 do artigo 50.º do Estatuto da Carreira Docente Universitária e do n.º 1 do artigo 8.º do Regulamento dos concursos para a contratação de pessoal das carreiras docentes na Universidade do Algarve, publicado no Diário da República, 2.ª série, n.º 111, de 9 de junho de 2010.
 
 A presente delegação produz efeitos a partir da data da sua publicação no Diário da República, considerando-se ratificados todos os atos entretanto praticados no âmbito do procedimento.
 

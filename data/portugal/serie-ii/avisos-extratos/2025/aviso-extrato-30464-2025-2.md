@@ -4,7 +4,7 @@ id: pt:dre:986438889:por
 title: Aviso (extrato) n.º 30464/2025/2
 short_title: null
 summary: Consolidação definitiva, no mapa de pessoal da Autoridade Nacional de Segurança Rodoviária, da mobilidade na categoria
-  da técnica superior Rute Marina Teixeira Simões.
+  da técnica superior [nome].
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +93,9 @@ validation:
 
 # Aviso (extrato) n.º 30464/2025/2
 
-Consolidação definitiva, no mapa de pessoal da Autoridade Nacional de Segurança Rodoviária, da mobilidade na categoria da Técnica Superior Rute Marina Teixeira Simões
+Consolidação definitiva, no mapa de pessoal da Autoridade Nacional de Segurança Rodoviária, da mobilidade na categoria da Técnica Superior [nome]
 
-Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, torna-se público que, por despacho da Vice-Presidente da Autoridade Nacional de Segurança Rodoviária, Eng.ª Ana Tomaz, de 20 de outubro de 2025, e após anuência do serviço de origem, foi autorizada a consolidação definitiva, no mapa de pessoal desta Autoridade, da mobilidade na categoria da Técnica Superior Rute Marina Teixeira Simões, com efeitos a 26 de novembro de 2025.
+Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, torna-se público que, por despacho da Vice-Presidente da Autoridade Nacional de Segurança Rodoviária, Eng.ª Ana Tomaz, de 20 de outubro de 2025, e após anuência do serviço de origem, foi autorizada a consolidação definitiva, no mapa de pessoal desta Autoridade, da mobilidade na categoria da Técnica Superior [nome], com efeitos a 26 de novembro de 2025.
 
 Nos termos do n.º 5 do artigo 99.º da Lei Geral do Trabalho em Funções Públicas, aprovada e publicada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, a trabalhadora mantém o posicionamento remuneratório detido na situação jurídico-funcional de origem, ou seja, entre 3.ª e 4.ª posição remuneratória, nível remuneratório 28 da Tabela Remuneratória Única, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua redação atual.
 

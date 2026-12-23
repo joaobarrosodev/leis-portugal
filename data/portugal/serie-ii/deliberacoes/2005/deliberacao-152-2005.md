@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 152/2005. - Por deliberação do conselho de administração do Hospital de Santa Marta, S. A., de 19 de Janeiro de 2005:
 
-Paula Alexandra de Oliveira Monteiro, técnica superior de 2.ª classe, área de recursos humanos, do quadro do Hospital de Santa Marta, S. A. - promovida a técnica superior de 1.ª classe, área de recursos humanos do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
+[nome], técnica superior de 2.ª classe, área de recursos humanos, do quadro do Hospital de Santa Marta, S. A. - promovida a técnica superior de 1.ª classe, área de recursos humanos do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
 
-Ana Maria Martins Vaz Pereira, técnica superior de 2.ª classe, área de formação e aperfeiçoamento profissional, do quadro do Hospital de Santa Marta, S. A. - promovida a técnica superior de 1.ª classe, área de formação e aperfeiçoamento profissional, do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
+[nome], técnica superior de 2.ª classe, área de formação e aperfeiçoamento profissional, do quadro do Hospital de Santa Marta, S. A. - promovida a técnica superior de 1.ª classe, área de formação e aperfeiçoamento profissional, do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
 
-José Carlos Andrade Rodrigues, técnico superior de 2.ª classe, área de instalação e equipamentos, do quadro do Hospital de Santa Marta, S. A. - promovido a técnico superior de 1.ª classe, área de instalação e equipamentos, do quadro do mesmo Hospital, considerando-se exonerado da anterior categoria a partir da data de aceitação da nomeação.
+[nome], técnico superior de 2.ª classe, área de instalação e equipamentos, do quadro do Hospital de Santa Marta, S. A. - promovido a técnico superior de 1.ª classe, área de instalação e equipamentos, do quadro do mesmo Hospital, considerando-se exonerado da anterior categoria a partir da data de aceitação da nomeação.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 248, de 24 de Dezembro de 2010, a p. 62377, o despacho (extracto) n.º 19086/2010, rectifica-se que onde se lê:
 
-«Ao abrigo do disposto nos n.os 5 e 6 do artigo 4.º do [Decreto-Lei n.º 82/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2009-603229), de 2 de Abril, designo, em comissão de serviço, delegada de saúde-adjunta a assistente da carreira médica de saúde pública Dr.ª Maria Rosa Rodriguez Crespo, sob proposta do conselho directivo da Administração Regional de Saúde do Norte, I. P., ouvido o director executivo do Agrupamento.
+«Ao abrigo do disposto nos n.os 5 e 6 do artigo 4.º do [Decreto-Lei n.º 82/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2009-603229), de 2 de Abril, designo, em comissão de serviço, delegada de saúde-adjunta a assistente da carreira médica de saúde pública Dr.ª [nome], sob proposta do conselho directivo da Administração Regional de Saúde do Norte, I. P., ouvido o director executivo do Agrupamento.
 
 A presente nomeação produz efeitos a 1 de Agosto de 2010.»
 
 deve ler-se:
 
-«Ao abrigo do disposto nos n.os 5 e 6 do artigo 4.º do [Decreto-Lei n.º 82/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2009-603229), de 2 de Abril, designo, em comissão de serviço, delegada de saúde-adjunta, a assistente da carreira médica de saúde pública, Dr.ª Maria Rosa Rodriguez Crespo, sob proposta do conselho directivo da Administração Regional de Saúde do Norte, I. P., ouvido o director executivo do Agrupamento de Centros de Saúde - ACES Alto Trás-os-Montes II - Alto Tâmega e Barroso.
+«Ao abrigo do disposto nos n.os 5 e 6 do artigo 4.º do [Decreto-Lei n.º 82/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2009-603229), de 2 de Abril, designo, em comissão de serviço, delegada de saúde-adjunta, a assistente da carreira médica de saúde pública, Dr.ª [nome], sob proposta do conselho directivo da Administração Regional de Saúde do Norte, I. P., ouvido o director executivo do Agrupamento de Centros de Saúde - ACES Alto Trás-os-Montes II - Alto Tâmega e Barroso.
 
 A presente nomeação produz efeitos a 1 de Agosto de 2010.»
 

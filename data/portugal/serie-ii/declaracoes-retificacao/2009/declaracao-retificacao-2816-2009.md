@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3068688:por
 title: Declaração de Rectificação n.º 2816/2009
 short_title: null
-summary: Rectificação do cargo do administrador do Instituto Politécnico de Coimbra, Dr. Manuel Filipe Mateus dos Reis
+summary: Rectificação do cargo do administrador do Instituto Politécnico de Coimbra, Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,31 +96,13 @@ Por ter saído com inexactidão o texto do despacho n.º 21960/2009, publicado n
 
 «Com a eleição dos novos órgãos ao abrigo do Regime Jurídico das Instituições de Ensino Superior e dos Estatutos do Instituto Politécnico de Coimbra, deu-se início a um novo ciclo que terá pressupostos de gestão e de organização diferentes daqueles que caracterizaram o IPC nos últimos anos.
 
-Considerando a necessidade de imprimir nova orientação à gestão dos serviços da presidência do Instituto Politécnico de Coimbra, nomeio, ao abrigo dos artigos 22.º n.º 1, alínea k), e 23.º, n.º 2, dos Estatutos do Instituto Politécnico de Coimbra, homologados pelo despacho normativo n.º 59-A/2008, de 14 de Novembro, publicado no Diário da República, 2.ª série, n.º 225, de 19 de Novembro de 2008, e de acordo com o disposto no n.º 2 do artigo 19.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 20 de Janeiro, com as alterações decorrentes da [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, o Dr. Manuel Filipe Mateus dos Reis para o cargo de administrador dos Serviços da Presidência, em regime de comissão de serviço, pelo período de três anos, com efeitos a partir de 1 de Outubro de 2009.»
+Considerando a necessidade de imprimir nova orientação à gestão dos serviços da presidência do Instituto Politécnico de Coimbra, nomeio, ao abrigo dos artigos 22.º n.º 1, alínea k), e 23.º, n.º 2, dos Estatutos do Instituto Politécnico de Coimbra, homologados pelo despacho normativo n.º 59-A/2008, de 14 de Novembro, publicado no Diário da República, 2.ª série, n.º 225, de 19 de Novembro de 2008, e de acordo com o disposto no n.º 2 do artigo 19.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 20 de Janeiro, com as alterações decorrentes da [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, o Dr. [nome] para o cargo de administrador dos Serviços da Presidência, em regime de comissão de serviço, pelo período de três anos, com efeitos a partir de 1 de Outubro de 2009.»
 
 deve ler-se também:
 
 «Nota curricular
 
-Manuel Filipe Mateus dos Reis.
-
-Data de nascimento: [data].
-
-Habilitações académicas: licenciado em Economia pela Faculdade de Economia da Universidade de Coimbra.
-
-Actividade profissional:
-
-Docente convidado, desde Setembro de 2002, no Instituto Superior de Contabilidade e Administração de Coimbra.
-
-Sócio gerente da empresa de consultoria de gestão FUTURFORMA - Formação, Gestão e Informação, Lda., de Março de 1999 a Setembro de 2009, tendo desenvolvido actividade em organizações como a ENATUR, S. A. (Pousadas de Portugal), TC - Turismo de Coimbra, E. M., Industrial Metrology, Delegação Regional do Centro do IEFP e Centro de Psicopedagogia da Universidade de Coimbra, entre outras.
-
-Vogal do conselho fiscal do Clube de Empresários de Coimbra (2009) e membro da direcção da associação Agir pelos Animais (de 1995 a 1997 e 2009).
-
-Director administrativo financeiro da empresa HEMAPALI - Montagens Eléctricas, Lda., entre Janeiro de 2004 e Agosto de 2006.
-
-Outros elementos:
-
-Exercício de funções de analista de projectos de investimento para o Conselho Empresarial do Centro (Programa RIME) e para o IEFP (programas de investimento/emprego) e de consultor para o investimento da ADICES - Associação de Desenvolvimento Local, desenvolvendo actividade entre 1994 e 1996 nas Câmaras Municipais de Tondela, Mortágua, Carregal do Sal e Santa Comba Dão.»
+[…]
 
 6 de Novembro de 2009. - O Presidente, Rui Jorge da Silva Antunes.
 

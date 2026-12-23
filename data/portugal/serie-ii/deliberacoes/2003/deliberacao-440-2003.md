@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 440/2003
 
-Deliberação n.º 440/2003. - Por deliberação do conselho de administração de 26 de Fevereiro de 2003 do Hospital Pedro Hispano, S. A., foi prorrogado, por mais seis meses, a partir de 6 de Maio de 2003, o regime de horário acresido concedido à técnica especialista de 1.ª classe de análises clínicas e de saúde pública Maria Odete Fernandes Matos Faria. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 440/2003. - Por deliberação do conselho de administração de 26 de Fevereiro de 2003 do Hospital Pedro Hispano, S. A., foi prorrogado, por mais seis meses, a partir de 6 de Maio de 2003, o regime de horário acresido concedido à técnica especialista de 1.ª classe de análises clínicas e de saúde pública [nome]. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 28 de Fevereiro de 2003. - A Vogal Executiva, Cristina Fiuza Branco.

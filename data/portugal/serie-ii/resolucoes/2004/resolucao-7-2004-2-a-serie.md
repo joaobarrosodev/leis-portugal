@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,9 +104,9 @@ Resolução n.º 7/2004 (2.ª série). - Delegação de competências. - Ao abri
 
 1 - Na presidente do conselho administrativo, professora-adjunta Maria Fernanda Pires da Silva Fernandes Ribeiro - autorizar vendas, despesas, adjudicações e respectivo pagamento com a aquisição de bens de consumo corrente, serviços e despesas com obras, até Euro 25 000.
 
-A presidente será substituída, nas suas faltas ou impedimento temporário, pela vogal do conselho administrativo professora-adjunta Maria Adelaide Mota Oliveira.
+A presidente será substituída, nas suas faltas ou impedimento temporário, pela vogal do conselho administrativo professora-adjunta [nome].
 
-2 - No secretário da Escola, mestre António Oliveira Louro Almeirão - autorizar a realização de despesas com aquisição de bens de consumo corrente e serviços, até Euro 1500.
+2 - No secretário da Escola, mestre [nome] - autorizar a realização de despesas com aquisição de bens de consumo corrente e serviços, até Euro 1500.
 
 3 - Entende-se que a presente delegação é efectuada sem prejuízo dos poderes de avocação, devendo mensalmente ser remetida para o conselho administrativo uma relação de todas as despesas autorizadas e dos pagamentos efectuados ao abrigo das competências agora delegadas.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ validation:
 
 Quadro de Oficiais ENGEL
 
-ALFG ENGEL 135432 K, Marco André Lourenço Nunes, DMSA
+ALFG ENGEL [número] K, [nome], DMSA
 
-ALFG ENGEL 134724 B, David Freire Lazera, DMSA
+ALFG ENGEL [número] B, [nome], DMSA
 
 2 - Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2012.
 

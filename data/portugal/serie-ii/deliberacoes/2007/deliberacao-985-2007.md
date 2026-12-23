@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:947039:por
 title: Deliberação n.º 985/2007
 short_title: null
-summary: Celebração de contrato a termo certo, ao abrigo do Estatuto do Serviço Nacional de Saúde, com Susana Cristina Cabo
-  Cardoso Quintano
+summary: Celebração de contrato a termo certo, ao abrigo do Estatuto do Serviço Nacional de Saúde, com [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 985/2007
 
-Por deliberação do conselho directivo da Administração Regional de Saúde do Alentejo de 24 de Abril de 2007, foi a Susana Cristina Cabo Cardoso Quintano autorizada a celebração de contrato de trabalho a termo certo, pelo período de três meses, ao abrigo do Estatuto do Serviço Nacional de Saúde, para exercer funções equiparadas às de técnico superior, na sede da Administração Regional de Saúde do Alentejo, com efeitos a 2 de Maio de 2007.
+Por deliberação do conselho directivo da Administração Regional de Saúde do Alentejo de 24 de Abril de 2007, foi a [nome] autorizada a celebração de contrato de trabalho a termo certo, pelo período de três meses, ao abrigo do Estatuto do Serviço Nacional de Saúde, para exercer funções equiparadas às de técnico superior, na sede da Administração Regional de Saúde do Alentejo, com efeitos a 2 de Maio de 2007.
 
 9 de Maio de 2007. - A Vogal do Conselho Directivo, Maria Conceição Margalha.

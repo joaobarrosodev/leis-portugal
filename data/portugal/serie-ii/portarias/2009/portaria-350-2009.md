@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de Oficiais PILAV
 
 Coronel:
 
-TCOR PILAV ADCN 062279-G António Carlos da Costa Nascimento - SHAPE-M
+TCOR PILAV ADCN [número] [nome] - SHAPE-M
 
-TCOR PILAV ADCN 062305-K Rui José Dos Santos Pedroso Pinheiro de Freitas - MILREP
+TCOR PILAV ADCN [número] [nome] - MILREP
 
-TCOR PILAV Q 062309-B José Henrique Dias Gois - AFA
+TCOR PILAV Q [número] [nome] - AFA
 
-Os primeiros dois oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o terceiro oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR PILAV 049806-J Joaquim Filipe Rodrigues Bentes, verificada em 21SET08.
+Os primeiros dois oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o terceiro oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR PILAV [número] [nome], verificada em 21SET08.
 
 Contam a antiguidade e os efeitos administrativos desde 21SET08.
 

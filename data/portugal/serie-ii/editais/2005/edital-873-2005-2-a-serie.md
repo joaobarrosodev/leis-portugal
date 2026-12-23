@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -278,19 +280,19 @@ e) Outros documentos que o candidato entenda dever apresentar para apreciação 
 
 14 - A constituição do júri será a seguinte:
 
-Presidente - Prof. Doutor Paulo Jorge Pinto Leitão, vice-presidente do conselho directivo da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Bragança.
+Presidente - Prof. [nome], vice-presidente do conselho directivo da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Bragança.
 
 Vogais efectivos:
 
-Dr.ª Arminda dos Santos Martins Ferreira, assistente administrativa principal.
+Dr.ª [nome], assistente administrativa principal.
 
-Dr.ª Fátima Jesus Henriques Silva, técnica superior de 1.ª classe.
+Dr.ª [nome], técnica superior de 1.ª classe.
 
 Vogais suplentes:
 
-Fernanda Maria Topete Maçorano, técnica de 1.ª classe.
+[nome], técnica de 1.ª classe.
 
-Elizabeth Alves da Silva Lima Pereira, assistente administrativa especialista.
+[nome], assistente administrativa especialista.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

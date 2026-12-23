@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -151,7 +153,7 @@ Assim:
 
 Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de dezembro, alterado e republicado pelo [Decreto-Lei n.º 12/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236), de 26 de janeiro, e alterado pelo [Decreto-Lei n.º 183/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2015-70139963), de 31 de agosto, dos n.os 2 e 3 do artigo 13.º e da alínea c) do n.º 3 do artigo 20.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, e alterado pelo [Decreto-Lei n.º 39/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2016-75049338), de 28 de julho, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta dos Ministros das Finanças e da Saúde, João Manuel Gonçalves Miranda, para o cargo de vogal executivo do conselho de administração do Hospital da Senhora da Oliveira, Guimarães, E. P. E., cuja idoneidade, experiência e competências profissionais para o desempenho do cargo são evidenciados na respetiva nota curricular, que consta do anexo à presente resolução e da qual faz parte integrante.
+1 - Nomear, sob proposta dos Ministros das Finanças e da Saúde, [nome], para o cargo de vogal executivo do conselho de administração do Hospital da Senhora da Oliveira, Guimarães, E. P. E., cuja idoneidade, experiência e competências profissionais para o desempenho do cargo são evidenciados na respetiva nota curricular, que consta do anexo à presente resolução e da qual faz parte integrante.
 
 2 - Estabelecer, de acordo com o disposto no n.º 1 do artigo 15.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, e alterado pelo [Decreto-Lei n.º 39/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2016-75049338), de 28 de julho, que a presente nomeação é feita pelo período restante do mandato em curso dos membros do mesmo conselho de administração.
 
@@ -163,42 +165,6 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Nota curricular
 
-João Manuel Gonçalves Miranda, nascido a [data], residente em Pencelo, Guimarães.
-
-Formação académica:
-
-Mestrado em Engenharia e Gestão de Sistemas de Informação pela Universidade do Minho Guimarães, e licenciatura em Tecnologias e Sistemas de Informação pela mesma universidade.
-
-Formação profissional mais relevante:
-
-Certificação "Information Technology Infrastructure Library (ITIL) V3 Foundation", pelo Examination Institute for Information Science - Holanda.
-
-Análise Financeira de Empresas, Universidade do Minho - Executive Business Education.
-
-Gestão de Serviços de Tecnologias de Informação conforme a Norma ISO/IEC 20000, Associação Portuguesa para a Qualidade (APQ).
-
-ISO 27001:2013 - Requisitos para Sistemas de Gestão de Segurança da Informação, APQ
-
-Experiência profissional mais relevante:
-
-De março de 2016 até ao presente, diretor do Serviço de Gestão de Tecnologias e Sistemas de Informação (SGTSI) do Hospital da Senhora da Oliveira - Guimarães (HSOG).
-
-De 2006 até março de 2016, técnico coordenador do SGTSI do HSOG, onde desempenhou também as funções de técnico entre 1992 e 2005.
-
-De 2015 até ao presente, coordenador da Comissão de Informatização Clínica do HSOG.
-
-De 2010 até ao presente, membro do grupo "Gestão da Comunicação e da Informação" no processo de acreditação do HSOG.
-
-De 2010 até 2016, docente na pós-graduação em Gestão de Unidades de Saúde e na licenciatura de Secretariado Clínico, no Instituto Politécnico de Saúde do Norte - Escola Superior de Saúde do Vale do Ave.
-
-Em 2015, docente na pós-graduação "Executive Master in Health Management and Administration", na CESPU - Angola (Benguela).
-
-Desde 2015, membro da Assembleia Geral do Movimento Associação de Sistemas de Informação em Saúde (E-MAIS).
-
-Desde 2015, sócio fundador da Sociedade Ibérica de Telemedicina e Telesaúde.
-
-Desde 2015, vice presidente da Direção da Associação Humanitária dos Bombeiros Voluntários de Guimarães, tendo desempenhado outros cargos de direção entre 2004 e 2014.
-
-Desde 2005, Secretário da Junta de Freguesia de Pencelo.
+[…]
 
 209930944

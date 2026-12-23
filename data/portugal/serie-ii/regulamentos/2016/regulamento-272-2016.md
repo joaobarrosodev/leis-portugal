@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1120,7 +1122,7 @@ d) Manter o seu local de venda em funcionamento durante pelo menos dois dias por
 
 1 - Sempre que após a adjudicação subsistam Lojas e Bancas livres, por falta de concorrentes interessados, e nos períodos que medeiem entre uma e outra adjudicação, poderá o Presidente da Câmara Municipal, permitir a ocupação diária desses lugares livres, mediante o pagamento de taxa para tal fixada, acrescida dos encargos com água e luz.
 
-2 - A ocupação acidental, das bancas destinadas à venda de produtos agrícolas ou de outra natureza cultivados ou produzidos na área do Município, carece de autorização do Presidente da Câmara Municipal, devendo o respetivo pagamento ser efetuado mensalmente no SAM da Câmara Municipal.
+2 - A ocupação acidental, das bancas destinadas à venda de produtos agrícolas ou de outra natureza cultivados ou produzidos na área do Município, carece de autorização do Presidente da Câmara Municipal, devendo o respetivo pagamento ser efetuado mensalmente no [nome] Municipal.
 
 3 - Aos ocupantes referidos no número anterior não titulados por arrematação, será concedida carteira de utilização do Mercado, que deverão manter atualizada.
 
@@ -1528,7 +1530,7 @@ O vendedor ambulante, sempre que lhe seja exigido pelas autoridades policiais e 
 
 ###### Artigo 112.º — Pagamento de taxas
 
-1 - O pagamento das taxas devidas será feito, mensalmente, trimestralmente ou semestralmente, no SAM da Câmara Municipal até ao dia 10 do primeiro mês do período a que respeita. Transferindo-se o termo do prazo que caia em dia em que o Serviço não esteja aberto ao público, ou não funcione durante o período normal, para o primeiro dia útil seguinte.
+1 - O pagamento das taxas devidas será feito, mensalmente, trimestralmente ou semestralmente, no [nome] Municipal até ao dia 10 do primeiro mês do período a que respeita. Transferindo-se o termo do prazo que caia em dia em que o Serviço não esteja aberto ao público, ou não funcione durante o período normal, para o primeiro dia útil seguinte.
 
 2 - A falta de pagamento no prazo estabelecido no número anterior confere ao Presidente da Câmara Municipal, ou do Vereador com competências delegadas, o direito de declarar unilateralmente a vacatura do lugar.
 

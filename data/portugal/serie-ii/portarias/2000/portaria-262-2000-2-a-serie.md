@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 262/2000 (2.ª série)
 
-Portaria n.º 262/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o COR ART (04061263) José Manuel Salgado Martins passe à situação de reserva, nos termos da alínea a) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 15 de Outubro de 1999, fica com a remuneração mensal de 578 150$00 e conta 48 anos e 7 meses de serviço, nos termos do artigo 45.º do EMFAR.
+Portaria n.º 262/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o COR ART ([número]) [nome] passe à situação de reserva, nos termos da alínea a) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 15 de Outubro de 1999, fica com a remuneração mensal de 578 150$00 e conta 48 anos e 7 meses de serviço, nos termos do artigo 45.º do EMFAR.
 
 25 de Novembro de 1999. - Pelo Chefe do Estado-Maior do Exército, por delegação, o Ajudante-General, José Pedro da Cruz, tenente-general.

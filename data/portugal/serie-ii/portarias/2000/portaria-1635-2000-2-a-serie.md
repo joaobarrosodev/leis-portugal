@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,18 +86,18 @@ validation:
 
 Portaria n.º 1635/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por diuturnidade, ao posto de primeiro-tenente da mesma classe, de acordo com a alínea a) do n.º 1 do artigo 176.º do EMFAR e a alínea d) do artigo 217.º do mesmo Estatuto, os seguintes segundos-tenentes da classe de serviço especial:
 
-162581, 2TEN SEE Adelino João.
+[número], 2TEN SEE [nome].
 
-408386, 2TEN SEL Manuel Maria Rebocho Paulo.
+[número], 2TEN SEL [nome].
 
-224682, 2TEN SEE Adelino de Jesus da Costa Bernardo.
+[número], 2TEN SEE [nome].
 
-195980, 2TEN SEE Rui Manuel Sousa Pires.
+[número], 2TEN SEE [nome].
 
-408686, 2TEN SEL Francisco José Gaspar Carapinha.
+[número], 2TEN SEL [nome].
 
 Estes oficiais satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 2 de Outubro de 2000, data a partir da qual contam a respectiva antiguidade e lhes é devido o vencimento do novo posto, nos termos do n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela ordem como vão indicados à esquerda do 500982, primeiro-tenente da classe de serviço especial Luís Manuel Lucas Leitão Augusto.
+Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela ordem como vão indicados à esquerda do [número], primeiro-tenente da classe de serviço especial [nome].
 
 12 de Outubro de 2000. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

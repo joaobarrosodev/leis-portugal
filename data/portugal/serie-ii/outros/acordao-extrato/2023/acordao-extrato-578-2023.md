@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ b) Julgar o recurso procedente, determinando-se a reforma da decisão recorrida 
 
 Sem custas.
 
-Lisboa, 27 de setembro de 2023. - João Carlos Loureiro - Joana Fernandes Costa - Afonso Patrão (vencido, conforme declaração junta) - Carlos Medeiros de Carvalho (vencido, acompanhando e nos termos da declaração de voto do Conselheiro Afonso Patrão) - José João Abrantes.
+Lisboa, 27 de setembro de 2023. - [nome] - [nome] - [nome] (vencido, conforme declaração junta) - [nome] (vencido, acompanhando e nos termos da declaração de voto do Conselheiro [nome]) - [nome].
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional:
 

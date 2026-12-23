@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -343,7 +345,7 @@ h) O Código do Procedimento Administrativo.
 
 O presente regulamento e tabela de taxas e licenças entram em vigor 1 de janeiro de 2015.
 
-29 dezembro 2014. - O Presidente, António Manuel Antunes Marçal.
+29 dezembro 2014. - O Presidente, [nome].
 
 Tabela de Taxas 2015
 

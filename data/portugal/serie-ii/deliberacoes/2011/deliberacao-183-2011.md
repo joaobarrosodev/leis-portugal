@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,37 +101,13 @@ validation:
 
 # Deliberação n.º 183/2011
 
-Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 22 de Novembro de 2010, nos termos e ao abrigo dos Estatutos do IEFP, I. P., aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeado, em regime de comissão de serviço, pelo período de 3 anos, o licenciado, Damião Elói Garrido de Castro, no cargo de Chefe de Divisão da Divisão Financeira da Direcção de Serviços de Gestão da Delegação Regional do Norte, cargo de direcção intermédia de 2.º grau.
+Por deliberação do Conselho Directivo do Instituto do Emprego e Formação Profissional, I. P., de 22 de Novembro de 2010, nos termos e ao abrigo dos Estatutos do IEFP, I. P., aprovados pela Portaria n.º 637/2007, de 30 de Maio, e republicados em anexo à Portaria n.º 570/2009, de 29 de Maio, rectificada pela Declaração de Rectificação n.º 42/2009, de 23 de Junho, e da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e alterada pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado (EPD), conjugado com o disposto no artigo 6.º, da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, foi nomeado, em regime de comissão de serviço, pelo período de 3 anos, o licenciado, [nome], no cargo de Chefe de Divisão da Divisão Financeira da Direcção de Serviços de Gestão da Delegação Regional do Norte, cargo de direcção intermédia de 2.º grau.
 
 A presente nomeação é fundamentada no facto de, em sede de procedimento concursal, o licenciado ter revelado comprovada experiência profissional na área de actuação do cargo, formação profissional nas áreas de interesse do lugar a prover, forte motivação, sentido de organização e capacidade de liderança.
 
 Nota Curricular
 
-Damião Elói Garrido de Castro, nascido a [data].
-
-Licenciado em Gestão de Empresas pelo ISLA - Instituto Superior de Línguas e Administração e bacharel em Contabilidade e Administração pelo ISCAP - Instituto Superior de Contabilidade e Administração do Porto.
-
-No período compreendido entre 1985 a 1987, contabilista e Chefe de escritório de uma empresa da indústria de confecções.
-
-Ingresso no IEFP, I. P., em 1987.
-
-No período de 1987 a 1989, exerceu funções de Técnico Superior na Área Financeira.
-
-No período compreendido entre 1989 e 1992, exerceu as funções de coordenador da Contabilidade da Delegação Regional do Norte.
-
-No período compreendido entre 1992 até 31 de Maio de 2007, exerceu as funções de Chefe de Divisão da Divisão Financeira da Delegação Regional do Norte do IEFP, IP.
-
-No período compreendido entre 01 de Junho de 2007 a 28 de Dezembro de 2009, exerceu as funções de Director de Serviços da Direcção de Serviços de Gestão da Delegação Regional do Norte.
-
-De 29 de Dezembro de 2009 e até à presente data, exerceu funções de Técnico Superior Consultor na Direcção de Serviços de Gestão da Delegação Regional do Norte.
-
-Desde 1996 e até à presente data, Presidente da Comissão de Fiscalização do Centro de Formação Profissional das Indústrias da Madeira e Mobiliário - CFPIMM
-
-Participação em vários grupos de trabalho, nomeadamente a implementação do SIGOFA.
-
-Formador em várias acções de formação.
-
-Inscrito na Ordem dos Técnicos Oficiais de Contas.
+[…]
 
 2011-01-11. - A Directora de Serviços, Maria Teresa Gonçalves de Matos Vitorino.
 

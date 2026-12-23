@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ As normas constantes dos artigos 44.º a 50.º do Código do Procedimento Admini
 
 O Conselho de Gestão do Politécnico de Leiria, reunido em 18 de agosto de 2023 delibera:
 
-1 - Delegar no Diretor dos Serviços de Documentação, Doutor Romain Gillain, a competência para autorizar a aquisição de bens e serviços enquadráveis no respetivo fundo de maneio e a competência para a movimentação das contas bancárias abertas em nome do Instituto Politécnico de Leiria afetas ao mesmo.
+1 - Delegar no Diretor dos Serviços de Documentação, Doutor [nome], a competência para autorizar a aquisição de bens e serviços enquadráveis no respetivo fundo de maneio e a competência para a movimentação das contas bancárias abertas em nome do Instituto Politécnico de Leiria afetas ao mesmo.
 
 2 - A delegação de competências é efetuada sem prejuízo dos poderes de avocação e superintendência, devendo os atos praticados ao abrigo desta deliberação fazer menção do uso da competência delegada, nos termos do artigo 48.º do CPA.
 

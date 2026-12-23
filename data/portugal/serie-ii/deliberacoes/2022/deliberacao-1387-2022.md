@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,15 +91,15 @@ validation:
 
 Para conhecimento dos interessados torna -se pública a lista unitária de ordenação final devidamente homologada por Deliberação do Conselho de Administração do Centro Hospitalar do Tâmega e Sousa, E. P. E., de 5 de dezembro 2022, do procedimento concursal comum, para o preenchimento de um posto de trabalho da categoria de assistente graduado sénior de Cirurgia Geral da carreira médica, aberto pelo [Aviso n.º 16962/2022](https://diariodarepublica.pt/dr/detalhe/aviso/16962-2022-200477444), publicado no Diário da República, 2.ª série, n.º 168 de 31 de agosto de 2022:
 
-1.º Dr.ª Maria de Jesus Reis Queirós de Mesquita Dantas - 14,4 valores;
+1.º Dr.ª [nome] - 14,4 valores;
 
-2.º Dr.ª Carla Augusta Fernandes Rodrigues Freitas - 13,33 valores;
+2.º Dr.ª [nome] - 13,33 valores;
 
-3.º Dr.ª Susana Gabriela Santos da Costa Teixeira de Melo - 12,06 valores;
+3.º Dr.ª [nome] - 12,06 valores;
 
-4.º Dr. Jorge Humberto Gomes Carrapita - 11,33 valores;
+4.º Dr. [nome] - 11,33 valores;
 
-5.º Dr.ª Carolina Paula Tavares Guedes - 9,14 valores.
+5.º Dr.ª [nome] - 9,14 valores.
 
 Da presente lista, cabe recurso nos termos da legislação em vigor. (Isento de fiscalização prévia do Tribunal de Contas)
 

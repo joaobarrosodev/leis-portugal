@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,10 +96,10 @@ Portaria n.º 1242/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Força
 
 Quadro de oficiais TMMA:
 
-CAP TMMA RES-QPe (005779-H) José Maria Ramos Duarte - COFA.
+CAP TMMA RES-QPe ([número]) [nome] - COFA.
 
 Conta esta situação desde 23 de Julho de 2000.
 
 Transita para o ARQC desde a mesma data.
 
-24 de Julho de 2000. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director de Pessoal da Força Aérea, João Manuel Mendes de Oliveira, MGEN/PILAV.
+24 de Julho de 2000. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director de Pessoal da Força Aérea, [nome], MGEN/PILAV.

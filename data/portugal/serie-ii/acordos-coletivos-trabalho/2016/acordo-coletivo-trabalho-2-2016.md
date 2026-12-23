@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,9 +109,9 @@ O Regime do Contrato de Trabalho em Funções Públicas, doravante abreviadament
 
 Atendendo às especificidades dos serviços que o Município de Azambuja presta aos seus munícipes e utentes, aos meios disponíveis para a prossecução dos objetivos, e ainda aos interesses legítimos dos trabalhadores, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública, entre:
 
-O Município de Azambuja, adiante designado por Município, aqui representado pelo seu Presidente o Senhor Luís Manuel Abreu de Sousa, com poderes para o ato, e o
+O Município de Azambuja, adiante designado por Município, aqui representado pelo seu Presidente o Senhor [nome], com poderes para o ato, e o
 
-Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas, aqui representado pela Senhora Ana Cristina Santos Banito Lopes Tomé, na qualidade de dirigente e Senhor Ápio Cláudio d'Almeida Pinto Santos, na qualidade de dirigente com poderes para o ato.
+Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas, aqui representado pela Senhora [nome], na qualidade de dirigente e Senhor [nome], na qualidade de dirigente com poderes para o ato.
 
 ### Capítulo I — Âmbito e Vigência
 
@@ -505,13 +507,13 @@ Pelo Empregador Público:
 
 O Presidente do Município de Azambuja
 
-Luís Manuel Abreu de Sousa
+[nome]
 
 Pela Associação Sindical:
 
 Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas
 
-Ana Cristina Santos Banito Lopes Tomé e Ápio Cláudio d'Almeida Pinto Santos, na qualidade de mandatários.
+[nome], na qualidade de mandatários.
 
 Depositado em 27 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 341/2015, a fls. 80 do livro n.º 1.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,22 +86,22 @@ validation:
 
 Deliberação n.º 28/2004. - Por deliberação do conselho de administração deste Centro Hospitalar de 30 de Outubro de 2003, terminam o regime de trabalho de horário acrescido, a partir de 1 de Janeiro de 2004, os enfermeiros que a seguir se indicam:
 
-Artur João Barros Marinho.
+[nome].
 
-Maria do Carmo Pereira F. Rocha.
+[nome].
 
-Maria Fátima Morais P. Lima.
+[nome].
 
-Maria Glória Rodrigues G. Barros.
+[nome].
 
-Paula Cristina Gonçalves Araújo.
+[nome].
 
-Vera Lúcia Pontes Vieira.
+[nome].
 
-Isilda Maria Soares Barbosa.
+[nome].
 
-Carla Maria Rodrigues P. B. Silva.
+[nome].
 
-Ana Conceição Rodrigues Lima.
+[nome].
 
 15 de Dezembro de 2003. - O Vogal do Conselho de Administração, José Torcato M. Marques.

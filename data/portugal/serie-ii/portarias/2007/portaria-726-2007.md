@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 726/2007
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 25, de 30 de Janeiro de 2003, a p. 1432, a portaria n.º 167/2003 (2.ª série), que efectuou o ingresso na categoria de oficial na classe de músicos do 6312991 1SAR B Délio Alexandre Coelho Gonçalves a subtenente da classe de músicos, solicita-se anular e considerar sem efeito a referida portaria.
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 25, de 30 de Janeiro de 2003, a p. 1432, a portaria n.º 167/2003 (2.ª série), que efectuou o ingresso na categoria de oficial na classe de músicos do [número] 1SAR B [nome] a subtenente da classe de músicos, solicita-se anular e considerar sem efeito a referida portaria.
 
 20 de Agosto de 2007. - O Chefe do Gabinete, José Monteiro Montenegro, contra-almirante.

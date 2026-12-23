@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,30 +86,30 @@ validation:
 
 Portaria n.º 595/2006 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º, conjugado com a alínea a) do artigo 304.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante a oficial os cadetes da classe de técnico superior naval em regime de contrato, que concluíram com aproveitamento o curso de formação básica de oficiais, a contar de 10 de Fevereiro de 2006, data a partir da qual lhes contam a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR:
 
-9101406 CAD TSN RC, Ricardo Lourenço Viegas.
+[número] CAD TSN RC, [nome].
 
-9101106 CAD TSN RC, Joana Cristina Mano Lucas dos Reis.
+[número] CAD TSN RC, [nome].
 
-9100406 CAD TSN RC, Rui Pedro Xavier Guerreiro.
+[número] CAD TSN RC, [nome].
 
-9102106 CAD TSN RC, Afonso Emanuel da Cruz Jordão.
+[número] CAD TSN RC, [nome].
 
-9100606 CAD TSN RC, Filipe Miguel Pereira Mano.
+[número] CAD TSN RC, [nome].
 
-9100906 CAD TSN RC, Patrícia Domingues Pereira.
+[número] CAD TSN RC, [nome].
 
-9101706 CAD TSN RC, Sónia Alexandra Pereira Godinho.
+[número] CAD TSN RC, [nome].
 
-9100506 CAD TSN RC, Mário Filipe Duarte Dias.
+[número] CAD TSN RC, [nome].
 
-9102006 CAD TSN RC, Michael Sá de Araújo.
+[número] CAD TSN RC, [nome].
 
-9101506 CAD TSN RC, Tânia Alexandra da Fonseca Moedas.
+[número] CAD TSN RC, [nome].
 
-9100806 CAD TSN RC, Hugo António Ribeiro Mendes.
+[número] CAD TSN RC, [nome].
 
-9101206 CAD TSN RC, Cláudio Luís Neves Domingos.
+[número] CAD TSN RC, [nome].
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9103605, aspirante da classe de técnico superior naval em regime de contrato Hugo César da Cruz Lourenço Ferreira.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], aspirante da classe de técnico superior naval em regime de contrato [nome].
 
 1 de Março de 2006. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.###

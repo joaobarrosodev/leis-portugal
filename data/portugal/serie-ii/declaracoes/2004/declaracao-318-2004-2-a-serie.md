@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,6 +112,6 @@ Esta deliberação foi aprovada por unanimidade (48 presenças).
 
 Por ser verdade, passo a presene certidão, que assino, a qual leva aposto o selo oficial em uso privativo no município de Loures.
 
-25 de Maio de 2004. - O 1.º Secretário, Francisco Pererira Vaz vitorino.
+25 de Maio de 2004. - O 1.º Secretário, [nome] vitorino.
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2004/12/294000000/1884918850.pdf)

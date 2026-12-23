@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1594106:por
 title: Deliberação n.º 2610/2008
 short_title: null
-summary: Licença sem vencimento de longa duração do auxiliar Marco Martins
+summary: Licença sem vencimento de longa duração do auxiliar [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 16.07.2008:
 
-Marco José Martins, Auxiliar de Acção Médica do Quadro deste Hospital -autorizada a licença sem vencimento de longa duração ao abrigo do artigo 78.º do DL 100/99 de 31 de Março, com início 22/10/2008.
+[nome], Auxiliar de Acção Médica do Quadro deste Hospital -autorizada a licença sem vencimento de longa duração ao abrigo do artigo 78.º do DL 100/99 de 31 de Março, com início 22/10/2008.
 
 19 de Setembro de 2008. - A Chefe de Repartição, Maria Noémia R. Sequeira Santos.

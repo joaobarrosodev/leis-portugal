@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:863070:por
 title: Deliberação n.º 1232/2010
 short_title: null
-summary: Denuncia do CTFPTI da enfermeira graduada Ana Belén Garcia Limones
+summary: Denuncia do CTFPTI da enfermeira graduada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 1232/2010
 
-Por deliberação de 8 de Julho de 2010 do conselho de administração, foi a Ana Belén Garcia Limones, enfermeira graduada do Mapa de Pessoal deste Hospital, deferida a denúncia do contrato de trabalho em funções públicas por tempo indeterminado, a partir 24 de Agosto de 2010.
+Por deliberação de 8 de Julho de 2010 do conselho de administração, foi a [nome], enfermeira graduada do Mapa de Pessoal deste Hospital, deferida a denúncia do contrato de trabalho em funções públicas por tempo indeterminado, a partir 24 de Agosto de 2010.
 
-09.07.2010 - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+09.07.2010 - A Técnica Superior de Recursos Humanos, [nome].
 
 203471858

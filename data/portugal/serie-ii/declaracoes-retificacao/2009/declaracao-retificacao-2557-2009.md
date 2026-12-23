@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1464444:por
 title: Declaração de Rectificação n.º 2557/2009
 short_title: null
-summary: Rectificação do despacho n.º 10 344/2009 - contrato administrativo de provimento da mestre Alda Cristina Jesus Valentim
-  Nunes de Carvalho
+summary: Rectificação do despacho n.º 10 344/2009 - contrato administrativo de provimento da mestre [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2557/2009
 
-Por ter saído com inexactidão o despacho n.º 10 344/2009 publicado no Diário da República, 2.ª série, n.º 76, de 20 de Abril de 2009, a p. 15 907, relativo ao contrato administrativo de provimento da mestre Alda Cristina Jesus Valentim Nunes de Carvalho, rectifica-se que onde se lê «pelo período de dois anos, com início em 1 de Outubro de 2008» deve ler-se «pelo período de dois anos, com início em 1 de Setembro de 2008»". (Isento de fiscalização prévia do Tribunal de Contas.)
+Por ter saído com inexactidão o despacho n.º 10 344/2009 publicado no Diário da República, 2.ª série, n.º 76, de 20 de Abril de 2009, a p. [número], relativo ao contrato administrativo de provimento da mestre [nome], rectifica-se que onde se lê «pelo período de dois anos, com início em 1 de Outubro de 2008» deve ler-se «pelo período de dois anos, com início em 1 de Setembro de 2008»". (Isento de fiscalização prévia do Tribunal de Contas.)
 
 9 de Outubro de 2009. - O Presidente do Conselho Directivo, José Carlos Lourenço Quadrado.
 

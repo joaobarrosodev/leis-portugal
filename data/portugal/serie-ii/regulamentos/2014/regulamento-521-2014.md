@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:58899007:por
 title: Regulamento n.º 521/2014
 short_title: null
-summary: Regulamento do Hospital Veterinário da Universidade de Trás-os-Montes e Alto Douro «Professor Doutor Joaquim Lima
-  Pereira»
+summary: Regulamento do Hospital Veterinário da Universidade de Trás-os-Montes e Alto Douro «Professor Doutor [nome]»
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,13 +108,13 @@ validation:
 
 Considerando a necessidade de regulamentar o funcionamento e organização do Hospital Veterinário da Universidade de Trás-os-Montes e Alto Douro, no uso dos poderes que para o efeito me são conferidos, designadamente pelo artigo 48.º, n.º 1, alínea n), dos Estatutos da Universidade, aprovo o seguinte:
 
-Regulamento do Hospital Veterinário da Universidade de Trás-os-Montes e Alto Douro "Professor Doutor Joaquim Lima Pereira"
+Regulamento do Hospital Veterinário da Universidade de Trás-os-Montes e Alto Douro "Professor Doutor [nome]"
 
 ### CAPÍTULO I — Natureza e missão
 
 ###### Artigo 1.º — Identidade
 
-O Hospital Veterinário da Universidade de Trás-os-Montes e Alto Douro "Professor Doutor Joaquim Lima Pereira" (HVUTAD ou Hospital - é uma estrutura especializada da Universidade de Trás-os-Montes e Alto Douro (UTAD), associada à Escola de Ciências Agrárias e Veterinárias (ECAV), conforme o disposto na alínea c), do ponto 2, do artigo 31.º dos Estatutos da UTAD.
+O Hospital Veterinário da Universidade de Trás-os-Montes e Alto Douro "Professor Doutor [nome]" (HVUTAD ou Hospital - é uma estrutura especializada da Universidade de Trás-os-Montes e Alto Douro (UTAD), associada à Escola de Ciências Agrárias e Veterinárias (ECAV), conforme o disposto na alínea c), do ponto 2, do artigo 31.º dos Estatutos da UTAD.
 
 ###### Artigo 2.º — Missão do Hospital
 

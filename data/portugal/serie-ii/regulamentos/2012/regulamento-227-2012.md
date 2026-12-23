@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -610,7 +612,7 @@ a) Função ATP (Automatic Train Protection);
 
 b) Função ATO (Automatic Train Operation);
 
-c) Função ATS (Automatic Train Supervision).
+c) Função ATS ([nome]).
 
 2 - Todos os sinais correspondentes à função ATP (Automatic Train Protection) devem ser de segurança intrínseca (fail-safe) ou redundantes, sendo continuamente transmitido para o exterior do veículo um sinal vital, indicando que todas as condições existentes no mesmo permitem uma operação segura.
 
@@ -628,7 +630,7 @@ a) A programação da lei de paragens nas estações;
 
 b) O comando do funcionamento das portas dos veículos e das estações.
 
-5 - A função ATS (Automatic Train Supervision) deve, pelo menos, permitir:
+5 - A função ATS ([nome]) deve, pelo menos, permitir:
 
 a) A monitorização do funcionamento e a atuação dos sistemas de alarme face a situações perigosas, devendo esta última ser objeto de registo permanente;
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Dispositivos de segurança (safety nets)
 
-O alerta de conflito, comummente denominado Short Term Conflit Alert (abreviadamente STCA), constitui uma funcionalidade associada a dados de vigilância integrados nos sistemas de controlo de tráfego aéreo, que, mediante parametrizações apropriadas, gera alertas.
+O alerta de conflito, comummente denominado [nome] (abreviadamente STCA), constitui uma funcionalidade associada a dados de vigilância integrados nos sistemas de controlo de tráfego aéreo, que, mediante parametrizações apropriadas, gera alertas.
 
 A funcionalidade STCA constitui um meio auxiliar para o controlador de tráfego aéreo na sua missão de evitar colisão entre aeronaves ao gerar, em tempo útil, alertas relacionados com potenciais ou efectivas infracções de mínimos de separação aplicáveis entre aeronaves.
 
@@ -112,7 +114,7 @@ Quando seja previsível que possa ocorrer uma redução da mínima separação a
 
 Insere-se também no âmbito dos dispositivos de segurança, a que respeita o presente regulamento, a função aviso de altitude mínima de segurança, comummente denominado Minimum Safe Altitude Warning (abreviadamente MSAW).
 
-O MSAW constitui uma função associada aos sistemas de processamento de dados de radar do controlo de tráfego aéreo, destinada a apoiar na prevenção de acidente, qualificado como colisão de aeronave sob controlo de uma tripulação com o terreno ou água, comummente denominado Controlled Flight Into Terrain (CFIT).
+O MSAW constitui uma função associada aos sistemas de processamento de dados de radar do controlo de tráfego aéreo, destinada a apoiar na prevenção de acidente, qualificado como colisão de aeronave sob controlo de uma tripulação com o terreno ou água, comummente denominado [nome] (CFIT).
 
 Nesta função, os níveis reportados pelas aeronaves com capacidade de reporte de altitude de pressão são monitorizados no confronto com as altitudes mínimas de segurança., gerando-se, em tempo útil, alertas relacionados com potenciais situações de infracção de altitudes mínimas de segurança.
 
@@ -156,7 +158,7 @@ g) «PANS» (Procedures for Air Navigation Services), procedimentos para os serv
 
 h) «Segurança operacional (safety)», a combinação de medidas, de recursos humanos e técnicos destinados a minimizar os riscos de danos pessoais e materiais nas actividades aeronáuticas;
 
-i) «STCA» (Short Term Conflit Alert), a função alerta de conflito;
+i) «STCA» ([nome]), a função alerta de conflito;
 
 j) «Vectorização», o fornecimento de guiamento de navegação a aeronave sob a forma de rumos específicos, com base no uso de radar.
 

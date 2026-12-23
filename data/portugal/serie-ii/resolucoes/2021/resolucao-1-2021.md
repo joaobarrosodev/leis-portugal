@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ O Conselho de Gestão, ao abrigo do disposto nos artigos 44.º a 50.º do Códig
 
 1 - No âmbito da gestão patrimonial:
 
-Delegar no Administrador dos SAS.IPP, Ivo Luís Azevedo da Costa Santos, a competência para:
+Delegar no Administrador dos SAS.IPP, [nome], a competência para:
 
 a) Autorizar a cedência temporária de espaços ou bens móveis afetos aos SAS.IPP a entidades terceiras, para a realização de eventos ou outras atividades, desde que para utilização adequada aos fins ou atividades para os quais foram adquiridos;
 

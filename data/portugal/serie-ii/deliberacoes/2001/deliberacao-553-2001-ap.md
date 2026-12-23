@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 553/2001 - AP. - Por deliberação do conselho de administração de 8 de Fevereiro de 2001:
 
-Carlos Alberto dos Santos Monteiro, chefe de secção, autorizada a licença sem vencimento por 90 dias, com início em 1 de Março de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], chefe de secção, autorizada a licença sem vencimento por 90 dias, com início em 1 de Março de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de Fevereiro de 2001. - O Administrador-Delegado, Luís Fernandes Gonçalves.

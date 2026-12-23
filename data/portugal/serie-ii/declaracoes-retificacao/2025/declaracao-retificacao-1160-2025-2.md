@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ Por ter sido publicado com inexatidão o [Aviso n.º 30143/2025/2](https://diari
 
 Onde se lê:
 
-«Ana Paula Fernandes Pires, Técnica Superior, área de História, posicionada na 1.ª posição remuneratória/nível remuneratório 16, a que corresponde a remuneração base de 1.442,47€, com efeitos a 7 de março de 2025;
+«[nome], Técnica Superior, área de História, posicionada na 1.ª posição remuneratória/nível remuneratório 16, a que corresponde a remuneração base de 1.442,47€, com efeitos a 7 de março de 2025;
 
-Gil Henrique Gonçalves, Técnico Superior, área de Turismo, posicionado na 1.ª posição remuneratória/nível remuneratório 16, a que corresponde a remuneração base de 1.442,47€, com efeitos a 12 de março de 2025;
+[nome], Técnico Superior, área de Turismo, posicionado na 1.ª posição remuneratória/nível remuneratório 16, a que corresponde a remuneração base de 1.442,47€, com efeitos a 12 de março de 2025;
 
-Maria do Céu Carvalho Alves, Técnica Superior, área de Educação Social, posicionada na 1.ª posição remuneratória/nível remuneratório 16, a que corresponde a remuneração base de 1.442,47€, com efeitos a 21 de março de 2025;»
+[nome], Técnica Superior, área de Educação Social, posicionada na 1.ª posição remuneratória/nível remuneratório 16, a que corresponde a remuneração base de 1.442,47€, com efeitos a 21 de março de 2025;»
 
 deve ler-se:
 
-«Ana Paula Fernandes Pires, técnica superior, área de Economia, posicionada na 1.ª posição remuneratória/nível remuneratório 16, a que corresponde a remuneração base de 1442,47 €, com efeitos a 7 de março de 2025;
+«[nome], técnica superior, área de Economia, posicionada na 1.ª posição remuneratória/nível remuneratório 16, a que corresponde a remuneração base de 1442,47 €, com efeitos a 7 de março de 2025;
 
-Gil Henrique Gonçalves Lopes, técnico superior, área de turismo, posicionado na 1.ª posição remuneratória/nível remuneratório 16, a que corresponde a remuneração base de 1442,47 €, com efeitos a 12 de março de 2025;
+[nome], técnico superior, área de turismo, posicionado na 1.ª posição remuneratória/nível remuneratório 16, a que corresponde a remuneração base de 1442,47 €, com efeitos a 12 de março de 2025;
 
-Maria do Céu Carvalho Alves, técnica superior, área de serviço social, posicionada na 1.ª posição remuneratória/nível remuneratório 16, a que corresponde a remuneração base de 1442,47 €, com efeitos a 21 de março de 2025.»
+[nome], técnica superior, área de serviço social, posicionada na 1.ª posição remuneratória/nível remuneratório 16, a que corresponde a remuneração base de 1442,47 €, com efeitos a 21 de março de 2025.»
 
 11 de dezembro de 2025. - O Presidente da Câmara, João Noronha.
 

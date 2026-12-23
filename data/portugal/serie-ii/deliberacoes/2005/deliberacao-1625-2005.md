@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1625/2005. - Por deliberação do conselho de administração do Hospital de Santa Marta, S. A., de 16 de Novembro de 2005:
 
-Sara Luísa Fevereiro Marques Laborinho Rodrigues, assistente principal de farmácia, da carreira dos técnicos superiores de saúde, do quadro do Hospital de Santa Marta, S. A. - promovida a assessora de farmácia, da carreira dos técnicos superiores de saúde, do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
+[nome], assistente principal de farmácia, da carreira dos técnicos superiores de saúde, do quadro do Hospital de Santa Marta, S. A. - promovida a assessora de farmácia, da carreira dos técnicos superiores de saúde, do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
 
 17 de Novembro de 2005. - Pelo Conselho de Administração, a Presidente, Teresa Sustelo.

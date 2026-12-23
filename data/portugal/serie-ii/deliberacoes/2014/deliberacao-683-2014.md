@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Delegação de competências
 
-Nos termos do disposto nos n.os 1 e 3, do artigo 95.º, do Regime Jurídico das Instituições de Ensino Superior, constante da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, no n.º 1 e n.º 2, do artigo 35.º dos Estatutos da Universidade do Algarve e nos artigos 35.º a 41.º do Código de Procedimento Administrativo, o Conselho de Gestão da Universidade do Algarve, em reunião realizada em 29 de outubro de 2012, deliberou delegar na Presidente da Comissão Coordenadora do Departamento de Ciências Biomédicas e Medicina, da Universidade do Algarve, Professora Doutora Maria Leonor Quintais Cancela Fonseca, as competências e os poderes necessários para a prática dos seguintes atos referentes ao Departamento de Ciências Biomédicas e Medicina:
+Nos termos do disposto nos n.os 1 e 3, do artigo 95.º, do Regime Jurídico das Instituições de Ensino Superior, constante da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, no n.º 1 e n.º 2, do artigo 35.º dos Estatutos da Universidade do Algarve e nos artigos 35.º a 41.º do Código de Procedimento Administrativo, o Conselho de Gestão da Universidade do Algarve, em reunião realizada em 29 de outubro de 2012, deliberou delegar na Presidente da Comissão Coordenadora do Departamento de Ciências Biomédicas e Medicina, da Universidade do Algarve, Professora [nome], as competências e os poderes necessários para a prática dos seguintes atos referentes ao Departamento de Ciências Biomédicas e Medicina:
 
 1 - Autorizar a participação em congressos, seminários, reuniões, colóquios, jornadas e outras atividades no País, de pessoal docente e não docente e as respetivas deslocações, com possibilidade de utilização de veículo próprio, via aérea ou de outro meio de transporte, desde que tenham cobertura orçamental, através da dotação atribuída ao Departamento, ou não envolvam encargos para a Instituição;
 

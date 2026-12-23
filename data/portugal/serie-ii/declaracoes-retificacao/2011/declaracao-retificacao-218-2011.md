@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,10 +89,10 @@ Declaração de rectificação n.º 218/2011
 
 Processo de prestação de contas n.º 7703/09.2TBBRG-C
 
-Insolvente: Estruturas Silva & Casado, Lda., titular do número de identificação fiscal 508572185, com sede no Centro Negócios Ideias Atlântico, Ala Nascente, 3.º, Tenões, Braga.
+Insolvente: [nome] & Casado, Lda., titular do número de identificação fiscal [número], com sede no [morada].
 
 Por ter sido publicado por inexactidão o número de processo no anúncio n.º 12487/2010, publicado no Diário da República, 2.ªsérie, n.º 247, de 23 de Dezembro de 2010, rectifica-se que onde se lê «3801/09.9TBBRG-C» deve ler-se «7703/09.2TBBRG-C».
 
-21 de Janeiro de 2011. - O Juiz de Direito, Dr. Pedro Miguel Silva Rodrigues. - O Oficial de Justiça, Liliana M. A. S. S. Fernandes.
+21 de Janeiro de 2011. - O Juiz de Direito, Dr. [nome]. - O Oficial de Justiça, [nome].
 
 304248307

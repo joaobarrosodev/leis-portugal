@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Portaria n.º 851/2000 (2.ª série)
 
-Portaria n.º 851/2000 (2.ª série). - A Câmara Municipal de Miranda do Douro solicitou a cedência de uma parcela de terreno com a área de 11 000 m2, sita no lugar do Toural, freguesia e concelho de Miranda do Douro, a desanexar do prédio urbano inscrito na matriz predial urbana daquela freguesia sob o n.º 1929, descrito na Conservatória do Registo Predial de Miranda do Douro sob o n.º 00718/150198 e registado, a favor do Estado, sob a inscrição G-3.
+Portaria n.º 851/2000 (2.ª série). - A Câmara Municipal de Miranda do Douro solicitou a cedência de uma parcela de terreno com a área de 11 000 m2, sita no lugar do Toural, freguesia e concelho de Miranda do Douro, a desanexar do prédio urbano inscrito na matriz predial urbana daquela freguesia sob o n.º [número], descrito na Conservatória do Registo Predial de Miranda do Douro sob o n.º [número] e registado, a favor do Estado, sob a inscrição G-3.
 
 Assim:
 

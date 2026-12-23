@@ -4,7 +4,7 @@ id: pt:dre:838996415:por
 title: Deliberação n.º 122/2024
 short_title: null
 summary: Designação, em comissão de serviço, para o exercício de funções de coordenação das áreas de diagnóstico e terapêutica
-  de Isabel Cristina Vinhais Dionísio no Agrupamento de Centros de Saúde Douro I - Marão e Douro Norte
+  de [nome] no Agrupamento de Centros de Saúde Douro I - Marão e Douro Norte
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 122/2024
 
-Faz-se público que, por deliberação do Conselho Diretivo desta Administração Regional de Saúde do Norte, I. P., exarada em ata de reunião havida em 2023.10.12, foi, nos termos do n.º 2 do artigo 12.º do [Decreto-Lei n.º 111/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2017-108079190), de 31 de agosto, designada, em regime de comissão de serviço, a técnica superior especialista das áreas de diagnóstico e terapêutica Isabel Cristina Vinhais Dionísio, para o exercício de funções de coordenação no Agrupamento de Centros de Saúde Douro I - Marão e Douro Norte, pelo período de três anos, com efeitos àquela data.
+Faz-se público que, por deliberação do Conselho Diretivo desta Administração Regional de Saúde do Norte, I. P., exarada em ata de reunião havida em 2023.10.12, foi, nos termos do n.º 2 do artigo 12.º do [Decreto-Lei n.º 111/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2017-108079190), de 31 de agosto, designada, em regime de comissão de serviço, a técnica superior especialista das áreas de diagnóstico e terapêutica [nome], para o exercício de funções de coordenação no Agrupamento de Centros de Saúde Douro I - Marão e Douro Norte, pelo período de três anos, com efeitos àquela data.
 
 16 de janeiro de 2024. - A Vice-Presidente do Conselho Diretivo, Maria Clara Vieira de Castro Cabanas.
 

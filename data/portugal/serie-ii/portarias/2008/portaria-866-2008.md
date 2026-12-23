@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3277358:por
 title: Portaria n.º 866/2008
 short_title: null
-summary: Graduação do capelão titular Licínio Luís Assunção da Silva ao posto de capitão-tenente
+summary: Graduação do capelão titular [nome] ao posto de capitão-tenente
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 866/2008
 
-Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo das disposições conjugadas do número 3 do artigo 69.º e da alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), graduar no posto de capitão-tenente, o capelão titular graduado em primeiro-tenente 4400696 Licínio Luís Assunção da Silva (no quadro), nos termos da alínea c) do número 3 do artigo 15.º do Dec. [Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/lei/93-1991-674183), de 26 de Fevereiro, com a redacção que lhe foi dada pelo Dec. [Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/lei/54-1997-153533), de 06 de Março, a contar de 20 de Setembro de 2008, data a partir da qual lhe são devidos os vencimentos correspondentes ao 1.º escalão do posto de graduação nos termos do número 2 do artigo 68.º do Estatuto dos Militares das Forças Armadas.
+Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo das disposições conjugadas do número 3 do artigo 69.º e da alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), graduar no posto de capitão-tenente, o capelão titular graduado em primeiro-tenente [número] [nome] (no quadro), nos termos da alínea c) do número 3 do artigo 15.º do Dec. [Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/lei/93-1991-674183), de 26 de Fevereiro, com a redacção que lhe foi dada pelo Dec. [Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/lei/54-1997-153533), de 06 de Março, a contar de 20 de Setembro de 2008, data a partir da qual lhe são devidos os vencimentos correspondentes ao 1.º escalão do posto de graduação nos termos do número 2 do artigo 68.º do Estatuto dos Militares das Forças Armadas.
 
 Este capelão, uma vez graduado, deverá ser colocado na lista de antiguidade do seu posto e classe.
 

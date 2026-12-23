@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1575/2000 - AP. - Por deliberação do conselho de administração de 29 de Junho de 2000:
 
-Sandra Cristina Sanches Antunes - autorizada a celebração de contrato de trabalho a termo certo, ao abrigo da alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, para a categoria de assistente administrativa, por um período de seis meses, com efeitos a 3 de Julho de 2000.
+[nome] - autorizada a celebração de contrato de trabalho a termo certo, ao abrigo da alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, para a categoria de assistente administrativa, por um período de seis meses, com efeitos a 3 de Julho de 2000.
 
 9 de Agosto de 2000. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

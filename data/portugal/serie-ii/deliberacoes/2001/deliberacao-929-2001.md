@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Deliberação n.º 929/2001. - Deliberação sobre a transmissão do alvará para o exercício de radiodifusão sonora, com a denominação de Rádio Altitude, a favor da RADIALTITUDE - Sociedade de Comunicação da Guarda, Lda. - I - Factos:
 
-I.1 - O pedido de transmissão do alvará da Rádio Altitude em favor da RADIALTITUDE - Sociedade de Comunicação da Guarda, Lda., foi submetida à apreciação da Alta Autoridade para a Comunicação Social (AACS) pela comissão liquidatária do Centro Educacional e Recuperador dos Internatos no Sanatório Sousa Martins (CERISM) na sequência de um processo complexo que já originou quatro tomadas de posição deste órgão regulador.
+I.1 - O pedido de transmissão do alvará da Rádio Altitude em favor da RADIALTITUDE - Sociedade de Comunicação da Guarda, Lda., foi submetida à apreciação da Alta Autoridade para a Comunicação Social (AACS) pela comissão liquidatária do Centro Educacional e Recuperador dos Internatos no [nome] (CERISM) na sequência de um processo complexo que já originou quatro tomadas de posição deste órgão regulador.
 
 I.2 - Sucintamente, podem estabelecer-se os seguintes momentos da intervenção da AACS no âmbito do processo de transmissão da Rádio Altitude:
 
@@ -142,6 +144,6 @@ III - Conclusão:
 
 Apreciado um pedido da comissão liquidatária do CERISM no sentido de ser transmitida para a RADIALTITUDE - Sociedade de Comunicação da Guarda, Lda., 2.ª classificada na consulta pública oportunamente conduzida por essa comissão, a titularidade do alvará da Rádio Altitude, a Alta Autoridade para a Comunicação Social delibera autorizar essa transmissão condicionando a entrega do respectivo alvará a uma posterior apresentação, pelos interessados, das declarações dos sócios da RADIALTITUDE de não deterem participação no capital social de mais de cinco rádios, conforme estabelece e exige o artigo 3.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, ao definir os limites à concentração dos operadores de radiodifusão.
 
-Esta deliberação foi aprovada por unanimidade com votos de José Garibaldi (relator), Artur Portela, Sebastião Lima Rego, Amândio de Oliveira, Carlos Veiga Pereira, Maria de Lurdes Monteiro e Pegado Liz.
+Esta deliberação foi aprovada por unanimidade com votos de [nome] (relator), [nome], [nome], [nome], [nome], [nome].
 
 15 de Fevereiro de 2001. - Pelo Presidente, (Assinatura ilegível.)

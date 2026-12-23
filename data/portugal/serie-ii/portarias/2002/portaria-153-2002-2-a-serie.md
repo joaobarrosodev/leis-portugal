@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 153/2002 (2.ª série)
 
-Portaria n.º 153/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante o cadete da classe de técnico naval em regime de contrato Rui Pedro Pousadas da Rosa Canha Couteiro (9101401), que concluiu com aproveitamento a instrução militar, a contar de 14 de Dezembro de 2001, data a partir da qual lhe é contada a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
+Portaria n.º 153/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante o cadete da classe de técnico naval em regime de contrato [nome] ([número]), que concluiu com aproveitamento a instrução militar, a contar de 14 de Dezembro de 2001, data a partir da qual lhe é contada a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
 Este oficial, após a sua promoção, deverá ser colocado na lista de antiguidade do seu posto e classe.
 

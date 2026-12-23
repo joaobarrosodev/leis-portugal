@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 235/2003 - AP. - Por deliberaçlão do conselho de administração do Hospital de D. Estefânia de 27 de Novembro de 2002:
 
-Maria Rita Teixeira Cabrita Carneiro, assistente hospitalar de radiologia do quadro do Hospital de D. Estefânia - autorizada a licença parental por três meses, nos termos do disposto na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 70/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2000-281661), de 4 de Maio, com início em 10 de Dezembro de 2002.
+[nome], assistente hospitalar de radiologia do quadro do Hospital de D. Estefânia - autorizada a licença parental por três meses, nos termos do disposto na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 70/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2000-281661), de 4 de Maio, com início em 10 de Dezembro de 2002.
 
 9 de Janeiro de 2003. - Pelo Conselho de Administração, o Presidente, Luís Nunes.

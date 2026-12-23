@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -342,12 +344,12 @@ Paulo Jorge Mira Lucas Cegonho Queimado, Presidente da Câmara Municipal.
 
 Pelo STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas:
 
-Sr. Manuel Augusto Venâncio Bernardino, dirigente.
+Sr. [nome], dirigente.
 
-Ana Cristina dos Santos Banito Lopes Tomé, dirigente.
+[nome], dirigente.
 
 Depositado em 26 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 132/2015, a fls. 52 do Livro n.º 1.
 
-29 de outubro de 2015. - A Subdiretora-Geral, no âmbito de competência delegada - [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado em DR 2.ª série, n.º 210, de 30 de outubro, Sílvia Gonçalves.
+29 de outubro de 2015. - A Subdiretora-Geral, no âmbito de competência delegada - [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado em DR 2.ª série, n.º 210, de 30 de outubro, [nome].
 
 209077325

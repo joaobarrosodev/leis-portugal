@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ validation:
 
 A Igreja de São Julião encontra-se classificada como imóvel de interesse público, conforme [Decreto n.º 39 521](https://diariodarepublica.pt/dr/detalhe/decreto/39521-1954-215715), publicado no Diário do Governo, 1.ª série, n.º 21, de 30 de janeiro de 1954, e dispõe de uma zona especial de proteção (ZEP), fixada por portaria de 2 de dezembro de 1958, publicada no Diário do Governo, 2.ª série, n.º 67, de 20 de março de 1959, que inclui uma zona non aedificandi (ZNA).
 
-A atual igreja matriz de Constância encontra-se sedeada no templo seiscentista outrora dedicado a Nossa Senhora dos Mártires, que recebeu este título após a demolição da velha igreja de São Julião, da qual herdou igualmente o orago, em 1833. A morosa campanha edificativa do templo determinou a convivência entre a ampla estrutura, de gosto maneirista com elementos barrocos, e um programa decorativo que alcança o período rococó, completado por excelente pintura anterior à sua elevação a matriz (Nossa Senhora da Conceição, tela atribuída a Domingos Sequeira) e posterior (Assunção de Nossa Senhora junto aos rios de Constância, pintada no teto da nave por José Malhoa, entre 1897 e 1899).
+A atual igreja matriz de Constância encontra-se sedeada no templo seiscentista outrora dedicado a Nossa Senhora dos Mártires, que recebeu este título após a demolição da velha igreja de São Julião, da qual herdou igualmente o orago, em 1833. A morosa campanha edificativa do templo determinou a convivência entre a ampla estrutura, de gosto maneirista com elementos barrocos, e um programa decorativo que alcança o período rococó, completado por excelente pintura anterior à sua elevação a matriz (Nossa Senhora da Conceição, tela atribuída a [nome]) e posterior ([nome] Senhora junto aos rios de Constância, pintada no teto da nave por [nome], entre 1897 e 1899).
 
 A necessidade premente de se proceder a uma ampliação do cemitério local determinou que o Município de Constância desencadeasse um processo de revisão do polígono da ZNA, que resultou numa proposta de alteração da ZEP. Este procedimento proporcionou a oportunidade de ser considerada a alteração da categoria de classificação, de forma a adequá-la ao atual enquadramento legal.
 
@@ -142,7 +144,7 @@ Ao abrigo do disposto no n.º 2 do artigo 28.º da [Lei n.º 107/2001](https://d
 
 2 - Nos termos do n.º 1 do artigo 43.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, são fixadas as seguintes restrições:
 
-a) Zona non aedificandi, relativa a toda a zona envolvente à Igreja de São Julião, respetivo largo e logradouros, construções anexas e prédios rústicos correspondentes aos artigos matriciais n.os38, 41, 98 e 99 da secção 004 da freguesia de Constância, conforme planta constante do anexo à presente portaria, da qual faz parte integrante, em que:
+a) Zona non aedificandi, relativa a toda a zona envolvente à Igreja de São Julião, respetivo largo e logradouros, construções anexas e prédios rústicos correspondentes aos artigos matriciais n.os[número] da secção 004 da freguesia de Constância, conforme planta constante do anexo à presente portaria, da qual faz parte integrante, em que:
 
 i) Só é admitida a infraestruturação, designadamente ao nível da iluminação e do mobiliário urbano;
 

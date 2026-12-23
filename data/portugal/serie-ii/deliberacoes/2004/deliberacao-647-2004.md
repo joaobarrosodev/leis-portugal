@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 647/2004. - De acordo com o disposto no [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 3 de Agosto, e regulamentado pelo despacho n.º 92/SESS/90, os funcionários e agentes da Administração Pública podem requerer a equiparação a bolseiro no País quando se proponham realizar mestrados de reconhecido interesse público;
 
-Neste contexto, a técnica superior Tânia Daniela Gomes Fernandes, integrada no Departamento de Planeamento e Sistemas de Informação dos Serviços Centrais do ISSS, vem requerer equiparação a bolseiro, com dispensa parcial do exercício de funções, tendo em vista a realização da dissertação, no âmbito do mestrado em Estatística e Gestão de Informação no Instituto de Estatística e Gestão de Informação - ISEGI, da Universidade Nova de Lisboa, intitulada Rede Social de Equipamentos: Abordagem Multicritério de Apoio à Decisão em Investimento;
+Neste contexto, a técnica superior [nome], integrada no Departamento de Planeamento e Sistemas de Informação dos Serviços Centrais do ISSS, vem requerer equiparação a bolseiro, com dispensa parcial do exercício de funções, tendo em vista a realização da dissertação, no âmbito do mestrado em Estatística e Gestão de Informação no Instituto de Estatística e Gestão de Informação - ISEGI, da Universidade Nova de Lisboa, intitulada Rede Social de Equipamentos: Abordagem Multicritério de Apoio à Decisão em Investimento;
 
 Considerando que esse estudo se reveste de interesse para esta instituição e que a dispensa solicitada não envolve prejuízo para o normal funcionamento do serviço onde presta funções;
 
@@ -96,7 +98,7 @@ Considerando que a directora do Departamento de Planeamento e Sistemas de Inform
 
 Ao abrigo do disposto no regime supramencionado e no uso da delegação de competências conferida pelo despacho n.º 21 651/2003, publicado no Diário da República, 2.ª série, n.º 259, de 8 de Novembro, da Secretária de Estado da Segurança Social, o conselho directivo delibera o seguinte:
 
-1 - Conceder equiparação a bolseiro no País à técnica superior Tânia Daniela Gomes Fernandes pelo período de sete meses.
+1 - Conceder equiparação a bolseiro no País à técnica superior [nome] pelo período de sete meses.
 
 2 - A presente equiparação a bolseiro implica dispensa parcial do exercício de funções todas as segundas-feiras e terças-feiras e produz efeitos desde 1 de Janeiro de 2004.
 

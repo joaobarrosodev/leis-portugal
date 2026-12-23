@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Declaração de rectificação ao [Aviso (extracto) n.º 7447/2009](https://diariodarepublica.pt/dr/detalhe/aviso-extracto/7447-2009-2255294) Diário da República, 2.ª Série - N.º 66 - 3 de Abril de 2009
 
-Onde se lê Escola Secundária de D. Pedro I, deve ler-se Agrupamento de Escolas D. Pedro I.
+Onde se lê Escola Secundária de D. Pedro I, deve ler-se Agrupamento de Escolas [nome]
 
-Onde se lê..., um concurso para provimento do lugar de director do Agrupamento de Escolas D. Pedro I, deve ler-se...o procedimento concursal para recrutamento de Director do Agrupamento de Escolas D. Pedro I Alcobaça.
+Onde se lê..., um concurso para provimento do lugar de director do Agrupamento de Escolas [nome] I, deve ler-se...o procedimento concursal para recrutamento de Director do Agrupamento de Escolas [nome] I Alcobaça.
 
 7 de Abril de 2009. - A Presidente do Conselho Geral Transitório, Maria da Graça Nunes Metelo e Silva.
 

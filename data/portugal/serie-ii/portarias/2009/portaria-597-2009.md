@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2942914:por
 title: Portaria n.º 597/2009
 short_title: null
-summary: Abate aos quadros permanentes do 1SAR SGE NIM 09476387, Álvaro Pires
+summary: Abate aos quadros permanentes do 1SAR SGE NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 597/2009
 
-Por portaria de 19 de Fevereiro de 2009 do Ajudante General do Exército, no uso da delegação de competências conferida pelo despacho n.º 4316/2007 de 22SET06 de S. Ex.ª o GEN CEME, inserto no Diário da República n. 49 - 2.ª série - de 09MAR07, é abatido aos Quadros Permanentes o 1SAR SGE NIM 09476387 Álvaro David Esteves Pires, da RRD/CMDPESS, nos termos do n.º 6 do artigo 206.º conjugado com a alínea e) do n.º 1 do artigo 170.º, ambos do EMFAR, a partir de 01 de Fevereiro de 2009, por não ter efectuado a sua apresentação da situação de licença ilimitada.
+Por portaria de 19 de Fevereiro de 2009 do Ajudante General do Exército, no uso da delegação de competências conferida pelo despacho n.º 4316/2007 de 22SET06 de S. Ex.ª o GEN CEME, inserto no Diário da República n. 49 - 2.ª série - de 09MAR07, é abatido aos Quadros Permanentes o 1SAR SGE NIM [número] [nome], da RRD/CMDPESS, nos termos do n.º 6 do artigo 206.º conjugado com a alínea e) do n.º 1 do artigo 170.º, ambos do EMFAR, a partir de 01 de Fevereiro de 2009, por não ter efectuado a sua apresentação da situação de licença ilimitada.
 
 29 de Abril de 2009. - O Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
 

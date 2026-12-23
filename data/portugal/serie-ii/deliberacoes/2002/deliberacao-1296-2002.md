@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 1296/2002
 
-Deliberação n.º 1296/2002. - A firma IREX - Produção e Comercialização de Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Ciprofloxacina Irex 500 mg Comprimidos Revestidos, comprimidos revestidos de 500 mg, concedida em 27 de Janeiro de 2001, consubstanciada na autorização com os registos n.os 3446887, 3446986, 3447083, 3447182, 3447281, 3450384, 3450483, 3450582, 3446895, 3446994, 3447091, 3447190, 3447299, 3450392, 3450491 e 3450590.
+Deliberação n.º 1296/2002. - A firma IREX - Produção e Comercialização de Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento [nome] 500 mg Comprimidos Revestidos, comprimidos revestidos de 500 mg, concedida em 27 de Janeiro de 2001, consubstanciada na autorização com os registos n.os 3446887, 3446986, 3447083, 3447182, 3447281, 3450384, 3450483, 3450582, 3446895, 3446994, 3447091, 3447190, 3447299, 3450392, 3450491 e 3450590.
 
-A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Ciprofloxacina Irex 500 mg Comprimidos Revestidos, comprimidos revestidos de 500 mg, nas apresentações blister-8, 10, 12, 14, 16, 20, 28 e 100 unidades.
+A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento [nome] 500 mg Comprimidos Revestidos, comprimidos revestidos de 500 mg, nas apresentações blister-8, 10, 12, 14, 16, 20, 28 e 100 unidades.
 
-Assim, a pedido da sociedade IREX - Produção e Comercialização de Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Ciprofloxacina Irex 500 mg Comprimidos Revestidos, comprimidos revestidos de 500 mg, consubstanciada nos registos n.os 3446887, 3446986, 3447083, 3447182, 3447281, 3450384, 3450483, 3450582, 3446895, 3446994, 3447091, 3447190, 3447299, 3450392, 3450491 e 3450590, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade IREX - Produção e Comercialização de Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome] 500 mg Comprimidos Revestidos, comprimidos revestidos de 500 mg, consubstanciada nos registos n.os [número], [número], 3447083, 3447182, 3447281, 3450384, 3450483, 3450582, 3446895, 3446994, 3447091, 3447190, 3447299, 3450392, 3450491 e 3450590, e anular os respectivos registos no INFARMED.
 
 1 de Julho de 2002. - Pelo Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, vogal.

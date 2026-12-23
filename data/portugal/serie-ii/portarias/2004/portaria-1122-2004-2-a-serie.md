@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 1122/2004 (2.ª série)
 
-Portaria n.º 1122/2004 (2.ª série). - Louvo o capitão-de-mar-e-guerra QP NII 24957, José António Teixeira Cervaens Rodrigues pela forma excepcionalmente competente, dedicada e leal como, durante mais de 10 anos, desempenhou funções de assessor de estudos no Instituto da Defesa Nacional (IDN), as quais em breve terminará por força da sua passagem à situação de reforma.
+Portaria n.º 1122/2004 (2.ª série). - Louvo o capitão-de-mar-e-guerra [nome] [número], [nome] pela forma excepcionalmente competente, dedicada e leal como, durante mais de 10 anos, desempenhou funções de assessor de estudos no Instituto da Defesa Nacional (IDN), as quais em breve terminará por força da sua passagem à situação de reforma.
 
 Oficial de grande inteligência e invulgar cultura, com uma notável capacidade de entrega, participou com assinalável grau de responsabilidade em inúmeras actividades do IDN, a todas se devotando com profundo rigor e sentido crítico, tendo a sua acção invariavelmente contribuído para a dignificação deste Instituto.
 
@@ -102,10 +104,10 @@ Possuidor de uma sólida formação moral e grande discrição, alia esses atrib
 
 Militar dotado de sólidos dotes de carácter e elevado espírito de missão, a sua conduta foi, em todas as circunstâncias, pautada pelo rigor, correcção e lealdade. A competência, discrição, bom senso e afabilidade constituíram factores determinantes na criação de um são, agradável e motivador ambiente de trabalho com todos aqueles que tiveram o privilégio de o contactar.
 
-Pelo que aqui fica expresso, é muito grato ao Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar reconhecer publicamente as excelentes qualidades pessoais e profissionais patenteadas pelo capitão-de-mar-e-guerra Cervaens Rodrigues e considerar os serviços por si prestados como extraordinários, relevantes e distintos, dos quais resultaram honra e lustre para o Instituto da Defesa Nacional.
+Pelo que aqui fica expresso, é muito grato ao Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar reconhecer publicamente as excelentes qualidades pessoais e profissionais patenteadas pelo capitão-de-mar-e-guerra [nome] e considerar os serviços por si prestados como extraordinários, relevantes e distintos, dos quais resultaram honra e lustre para o Instituto da Defesa Nacional.
 
 Assim:
 
-Atento o presente louvor, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, ao abrigo do artigo 34.º, do artigo 13.º, da alínea a) do n.º 1 do artigo 16.º e do artigo 18.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de prata de serviços distintos o capitão-de-mar-e-guerra José António Teixeira Cervaens Rodrigues.
+Atento o presente louvor, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, ao abrigo do artigo 34.º, do artigo 13.º, da alínea a) do n.º 1 do artigo 16.º e do artigo 18.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de prata de serviços distintos o capitão-de-mar-e-guerra [nome].
 
 6 de Outubro de 2004. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

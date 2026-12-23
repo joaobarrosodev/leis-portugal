@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 1479/2000 - AP. - 1 - Ao abrigo e nos termos dos n.os 4 e 5 do despacho da Ministra da Saúde n.º 12 095/99 (2.ª série), publicado no Diário da República, 2.ª série, n.º 145, de 24 de Junho de 1999, sob proposta da coordenadora do Internato Complementar de Clínica Geral da Zona Sul (ICCGZS), o conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, em reunião de 3 de Agosto de 2000, deliberou:
 
-a) Nomear o Dr. António Carlos de Sousa Moeda, a exercer funções no Centro de Saúde de Alvalade, para o exercício do cargo de director do internato de clínica geral da Sub-Região de Saúde de Lisboa para as unidades A e D;
+a) Nomear o Dr. [nome], a exercer funções no Centro de Saúde de Alvalade, para o exercício do cargo de director do internato de clínica geral da Sub-Região de Saúde de Lisboa para as unidades A e D;
 
-b) Nomear o Dr. Fernando Manuel Pinto Salgado, a exercer funções no Centro de Saúde da Lapa, para o exercício do cargo de director do internato de clínica geral da Sub-Região de Saúde de Lisboa para as unidades B, C, E e F;
+b) Nomear o Dr. [nome], a exercer funções no Centro de Saúde da Lapa, para o exercício do cargo de director do internato de clínica geral da Sub-Região de Saúde de Lisboa para as unidades B, C, E e F;
 
-c) Exonerar, a seu pedido, a Dr.ª Cristina Maria Tavares Carvalho do exercício do cargo de directora do internato de clínica geral;
+c) Exonerar, a seu pedido, a Dr.ª [nome] do exercício do cargo de directora do internato de clínica geral;
 
-d) Exonerar a Dr.ª Ricardina Ribeiro dos Santos Barroso do exercício do cargo de directora do internato de clínica geral da Sub-Região de Saúde de Lisboa e nomeá-la directora do internato de clínica geral prestando assessoria directa à coordenadora do ICCGZS.
+d) Exonerar a Dr.ª [nome] do exercício do cargo de directora do internato de clínica geral da Sub-Região de Saúde de Lisboa e nomeá-la directora do internato de clínica geral prestando assessoria directa à coordenadora do ICCGZS.
 
 2 - O tempo destinado ao exercício de funções dos directores de internato agora nomeados é de vinte horas semanais, abrangendo a dispensa do exercício das funções inerentes aos respectivos lugares de origem, proporcionalmente, as actividades assistenciais e não assistenciais.
 

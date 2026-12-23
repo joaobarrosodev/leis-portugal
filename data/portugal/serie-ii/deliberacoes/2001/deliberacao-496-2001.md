@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 496/2001. - Pela deliberação n.º 73/CD/2000, de 29 de Dezembro, do conselho directivo do ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo:
 
-Licenciada Aida Veríssimo Venâncio Rodrigues Rosado, técnica superior principal da carreira técnica superior de serviço social do quadro de pessoal da Casa Pia de Lisboa - nomeada directora da Casa do Lago, com efeitos reportados a 1 de Janeiro de 2001, cargo equiparado para efeitos remuneratórios a assessor da carreira técnica superior, escalão 1, índice 610, nos termos da alínea b) do n.º 1 do artigo 2.º do [Decreto Regulamentar n.º 30/97](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/30-1997-144837), de 29 de Julho. Este estabelecimento foi integrado no Centro Distrital de Solidariedade e Segurança Social de Lisboa, nos termos do n.º 6 da [Resolução do Conselho de Ministros n.º 108/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/108-2000-324374), publicada no Diário da República, 1.ª série-B, n.º 191, de 19 de Agosto de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Licenciada [nome], técnica superior principal da carreira técnica superior de serviço social do quadro de pessoal da Casa Pia de Lisboa - nomeada directora da Casa do Lago, com efeitos reportados a 1 de Janeiro de 2001, cargo equiparado para efeitos remuneratórios a assessor da carreira técnica superior, escalão 1, índice 610, nos termos da alínea b) do n.º 1 do artigo 2.º do [Decreto Regulamentar n.º 30/97](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/30-1997-144837), de 29 de Julho. Este estabelecimento foi integrado no Centro Distrital de Solidariedade e Segurança Social de Lisboa, nos termos do n.º 6 da [Resolução do Conselho de Ministros n.º 108/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/108-2000-324374), publicada no Diário da República, 1.ª série-B, n.º 191, de 19 de Agosto de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 12 de Fevereiro de 2001. - Pelo Administrador-Delegado de Lisboa e Vale do Tejo, o Vogal do Conselho Directivo, J. Cardoso dos Santos.

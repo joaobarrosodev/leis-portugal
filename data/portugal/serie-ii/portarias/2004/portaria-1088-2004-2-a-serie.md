@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e das Finanças, o seguinte:
 
-1.º Autorizar, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, ao município da Nazaré do prédio misto inscrito na matriz rústica sob o artigo 33, secção L, e matriz predial urbana sob os artigos 774, 775 e 806, todos na freguesia de Valado de Frades, encontrando-se descrito na Conservatória do Registo Predial de Alcobaça nas fichas n.os 00492/300392, 00493/300392, 00494/300392 e 00495/300392 e registado a favor do Estado pela inscrição G1.
+1.º Autorizar, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, ao município da Nazaré do prédio misto inscrito na matriz rústica sob o artigo [número], secção L, e matriz predial urbana sob os artigos 774, 775 e 806, todos na freguesia de Valado de Frades, encontrando-se descrito na Conservatória do Registo Predial de Alcobaça nas fichas n.os 00492/300392, 00493/300392, 00494/300392 e 00495/300392 e registado a favor do Estado pela inscrição G1.
 
 2.º Reconhecer o interesse público da cessão uma vez que se destina à instalação de um centro de dia ecológico.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Edital n.º 6/2002 (2.ª série) - AP
 
-Edital n.º 6/2002 (2.ª série) - AP. - Rui António Pinto da Silva, licenciado em História e presidente da Câmara Municipal de Penafiel:
+Edital n.º 6/2002 (2.ª série) - AP. - [nome], licenciado em História e presidente da Câmara Municipal de Penafiel:
 
 Torna público que esta Câmara Municipal em suas reuniões ordinárias realizadas nos dias 28 de Outubro de 1996 e 16 de Julho do ano em curso e deliberação da Assembleia Municipal de 12 de Outubro corrente deliberou aprovar, nos termos do [Decreto-Lei n.º 319/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/319-1995-626587), de 28 de Novembro, o Regulamento para Atribuição das Licenças de Aluguer em Veículos Ligeiros de Passageiros e estipulou o regime de praça livre condicionada para funcionar na área geográfica da cidade definida no plano estratégico, respectivamente, de acordo com a seguinte redacção:
 

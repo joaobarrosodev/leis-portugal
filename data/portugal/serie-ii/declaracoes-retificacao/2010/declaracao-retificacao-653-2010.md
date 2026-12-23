@@ -4,7 +4,7 @@ id: pt:dre:1113847:por
 title: Declaração de Rectificação n.º 653/2010
 short_title: null
 summary: Rectificação ao acto com o aviso n.º 21072/2009, referente à autorização de celebração de contrato de trabalho em
-  funções públicas por tempo indeterminado com Rosa Cecília Prates Fragoso Calhau
+  funções públicas por tempo indeterminado com [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 653/2010
 
-No aviso n.º 21 072/2009, publicado no Diário da República, n.º 226, de 20 de Novembro de 2009, respeitante à autorização de celebração de contrato de trabalho em funções públicas por tempo indeterminado com Rosa Cecília Prates Fragoso Calhau, onde se lê «Por meu despacho de 14 de Abril de 2009» deve ler-se «Por meu despacho de 3 de Julho de 2009» e onde se lê «de todos estes trabalhadores» deve ler-se «desta trabalhadora».
+No aviso n.º 21 072/2009, publicado no Diário da República, n.º 226, de 20 de Novembro de 2009, respeitante à autorização de celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome], onde se lê «Por meu despacho de 14 de Abril de 2009» deve ler-se «Por meu despacho de 3 de Julho de 2009» e onde se lê «de todos estes trabalhadores» deve ler-se «desta trabalhadora».
 
 23 de Março de 2010. - O Director Municipal de Recursos Humanos, Rui Mateus Pereira.
 

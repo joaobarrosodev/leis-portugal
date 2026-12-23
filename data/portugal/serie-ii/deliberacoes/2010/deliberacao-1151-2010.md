@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1613126:por
 title: Deliberação n.º 1151/2010
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas, por tempo indeterminado, com Maria José Coelho Barroso Alves
-  Janeiro na categoria de chefe de serviço de ginecologia/obstetrícia
+summary: Celebração de contrato de trabalho em funções públicas, por tempo indeterminado, com [nome] na categoria de chefe
+  de serviço de ginecologia/obstetrícia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 1151/2010
 
-Por deliberação de 22 de Junho de 2010 do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., e procedendo concurso interno de acesso limitado, foi autorizada a celebração de contrato de trabalho em funções públicas, por tempo indeterminado, com Maria José Coelho Barroso Alves Janeiro na categoria de Chefe de Serviço de Ginecologia/Obstetrícia, do Mapa residual de pessoal Médico do Hospital José Joaquim Fernandes, Beja, com efeitos à data da publicação. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 22 de Junho de 2010 do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., e procedendo concurso interno de acesso limitado, foi autorizada a celebração de contrato de trabalho em funções públicas, por tempo indeterminado, com [nome] na categoria de Chefe de Serviço de Ginecologia/Obstetrícia, do Mapa residual de pessoal Médico do Hospital José [nome], Beja, com efeitos à data da publicação. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 24 de Junho de 2010. - O Presidente do Conselho de Administração, Rui Sousa Santos.
 

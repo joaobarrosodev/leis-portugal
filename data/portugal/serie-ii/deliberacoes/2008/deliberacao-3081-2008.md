@@ -4,7 +4,7 @@ id: pt:dre:910234:por
 title: Deliberação n.º 3081/2008
 short_title: null
 summary: Delegação de competências do conselho directivo no director do Departamento de Formação Profissional, licenciado
-  José Alberto das Neves Leitão, para exercer os poderes enquadrados no âmbito da Tipologia de Intervenção 6.4
+  [nome], para exercer os poderes enquadrados no âmbito da Tipologia de Intervenção 6.4
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 # Deliberação n.º 3081/2008
 
-O conselho directivo, sem prejuízo do direito de avocação, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 213/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2007-638534), de 29 de Maio, que aprovou a orgânica do Instituto do Emprego e Formação Profissional, IP, abreviadamente designado por IEFP, IP, e do estabelecido nos n.os 1 e 2 do artigo 35.º do Código do Procedimento Administrativo, delibera delegar no director do Departamento de Formação Profissional, licenciado José Alberto das Neves Leitão, competência para exercer os seguintes poderes:
+O conselho directivo, sem prejuízo do direito de avocação, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 213/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2007-638534), de 29 de Maio, que aprovou a orgânica do Instituto do Emprego e Formação Profissional, IP, abreviadamente designado por IEFP, IP, e do estabelecido nos n.os 1 e 2 do artigo 35.º do Código do Procedimento Administrativo, delibera delegar no director do Departamento de Formação Profissional, licenciado [nome], competência para exercer os seguintes poderes:
 
 Assinar a correspondência e expediente relacionado com as candidaturas enquadradas no âmbito da Tipologia de Intervenção 6.4.a) - Qualidade dos Serviços e Organizações, especificamente, acções de formação e sensibilização dirigidas a técnicos e outros profissionais de reabilitação profissional, eixos 6, 8 e 9, referente ao ano de 2008, nos termos do contrato de delegação de competências, celebrado entre o POPH - Programa Operacional Potencial Humano e o Instituto do Emprego e Formação Profissional, IP, na qualidade de organismo intermédio.
 

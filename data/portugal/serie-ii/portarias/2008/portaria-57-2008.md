@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ O n.º 2 do artigo 70.º do [Decreto-Lei n.º 172/2006](https://diariodarepublic
 
 Por sua vez os números 5 e 6 do mesmo artigo 70.º determinam que os leilões supracitados consistem em processos concorrenciais de licitação de opções de compra de uma determinada capacidade de produção de energia eléctrica, as quais podem ser exercidas ao longo de um período de entrega definido, devendo as respectivas regras ser estabelecidas através de Portaria do membro do Governo responsável pela área de energia.
 
-As referidas disposições surgem na sequência do plano de compatibilização regulatória estabelecido, em 8 de Março de 2007, entre os ministros responsáveis pela área da energia em Portugal e Espanha, com vista à implementação de uma nova etapa na concretização e aprofundamento do Mercado Ibérico de Electricidade (MIBEL), nele se prevendo a realização de leilões de capacidade virtual em quantidades a definir de forma proporcional ao peso relativo de cada sistema nacional no âmbito global do MIBEL. Nesse sentido e em conformidade com o mencionado documento, a REN Trading, S. A., entidade designada pela concessionária da RNT para realizar a gestão da energia dos centros electroprodutores cujos CAE se mantêm em vigor, já procede à venda da referida energia eléctrica, tendo para o efeito organizado dois leilões, nos quais foram disponibilizadas as quantidades de 100 MW e de 140 MW, para entrega, respectivamente, nos terceiro e quarto trimestre de 2007.
+As referidas disposições surgem na sequência do plano de compatibilização regulatória estabelecido, em 8 de Março de 2007, entre os ministros responsáveis pela área da energia em Portugal e Espanha, com vista à implementação de uma nova etapa na concretização e aprofundamento do Mercado Ibérico de Electricidade (MIBEL), nele se prevendo a realização de leilões de capacidade virtual em quantidades a definir de forma proporcional ao peso relativo de cada sistema nacional no âmbito global do MIBEL. Nesse sentido e em conformidade com o mencionado documento, a [nome], S. A., entidade designada pela concessionária da RNT para realizar a gestão da energia dos centros electroprodutores cujos CAE se mantêm em vigor, já procede à venda da referida energia eléctrica, tendo para o efeito organizado dois leilões, nos quais foram disponibilizadas as quantidades de 100 MW e de 140 MW, para entrega, respectivamente, nos terceiro e quarto trimestre de 2007.
 
 Importa agora consolidar as regras e procedimentos já postos em prática com a realização de leilões virtuais de capacidade de produção de energia eléctrica, estabelecer medidas de promoção da concorrência e de incentivo à entrada de novos operadores através do alargamento do âmbito de aplicação deste mecanismo às demais entidades produtoras de energia eléctrica em regime ordinário. Para este efeito, cumpre definir o quadro normativo aplicável, segundo o qual se regerá a organização e a realização dos aludidos leilões, assim como o quadro contratual a estabelecer entre a entidade oferente e a entidade participante, e entre estas e as entidades responsáveis pela gestão e organização do leilão.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3582179:por
 title: Declaração de Rectificação n.º 1123/2009
 short_title: null
-summary: Rectificação do aviso (extracto) n.º 7470/09, referente à alteração da carreira do Dr. José Paulo Correia Almeida,
-  publicado no Diário da República, 2.ª série, n.º 66, de 3 de Abril de 2009
+summary: Rectificação do aviso (extracto) n.º 7470/09, referente à alteração da carreira do Dr. [nome], publicado no Diário
+  da República, 2.ª série, n.º 66, de 3 de Abril de 2009
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,8 +87,8 @@ validation:
 
 Declaração de rectificação n.º 1123/2009
 
-Por ter saído com inexactidão na 2.ª Série do Diário da República, . n.º 66 de 03/04/2009, o aviso (extracto) n.º 7470/2009, relativamente à alteração do ramo de psicologia do regime geral para o ramo de psicologia clínica do Dr. José Paulo Correia Almeida, rectifica-se que onde se lê: «Assessor:» deve ler-se «Assessor Principal:».
+Por ter saído com inexactidão na 2.ª Série do Diário da República, . n.º 66 de 03/04/2009, o aviso (extracto) n.º 7470/2009, relativamente à alteração do ramo de psicologia do regime geral para o ramo de psicologia clínica do Dr. [nome], rectifica-se que onde se lê: «Assessor:» deve ler-se «Assessor Principal:».
 
-17 de Abril de 2009. - A Técnica Superior do Serviço de Gestão de Recursos Humanos, Fernanda Maria Ferreira.
+17 de Abril de 2009. - A Técnica Superior do Serviço de Gestão de Recursos Humanos, [nome].
 
 201695528

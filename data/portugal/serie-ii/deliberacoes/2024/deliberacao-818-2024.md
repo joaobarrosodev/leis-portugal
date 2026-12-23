@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,10 +104,10 @@ Nos termos do disposto no n.º 3 do artigo 95.º do Regime Jurídico das Institu
 |  |  | (Em euros) |  |
 | --- | --- | --- | --- |
 | Unidade Orgânica \| Serviço \| Projeto ou Atividade | Responsável | Valor inicial | Valor anual |
-| Faculdade de Ciências e Tecnologia | Prof. Doutor Edmundo Heitor da Silva Monteiro | 1 500 | 5 000 |
-| Observatório Geofísico e Astronómico | Doutor Ricardo Jorge Maranhas Gafeira | 1 000 | 1 000 |
-| Faculdade de Economia | Prof. Doutor José Manuel Oliveira Mendes | 500 | 2 500 |
-| Projeto especial Gestão da Inovação | Dr. Ricardo Santos Silva Dias | 500 | 1 000 |
+| Faculdade de Ciências e Tecnologia | Prof. [nome] | 1 500 | 5 000 |
+| Observatório Geofísico e Astronómico | Doutor [nome] | 1 000 | 1 000 |
+| Faculdade de Economia | Prof. [nome] | 500 | 2 500 |
+| Projeto especial Gestão da Inovação | Dr. [nome] | 500 | 1 000 |
 |  |  | 3 500 | 9 500 |
 
 2 - Autorizar os/as responsáveis identificados/as no número anterior a realizar e pagar despesas através de fundo de maneio constituído, por conta das seguintes rubricas orçamentais:

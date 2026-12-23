@@ -4,7 +4,7 @@ id: pt:dre:902131392:por
 title: Deliberação n.º 31/2025
 short_title: null
 summary: Homologação da lista de classificação final dos candidatos ao procedimento concursal comum para provimento de um
-  lugar de assistente graduado sénior de cirurgia geral, da ­carreira médica e especial médica.
+  lugar de assistente graduado sénior de cirurgia geral, da carreira médica e especial médica.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ Homologação da lista de classificação final dos candidatos ao procedimento c
 
 Torna-se público que, por deliberação do Conselho de Administração da Unidade Local de Saúde Almada Seixal, E. P. E., de 18/12/2024, foi homologada a lista de classificação final dos candidatos ao procedimento concursal comum para provimento de um lugar de assistente graduado sénior de cirurgia geral da carreira médica e especial médica, aberto pelo [Aviso n.º 19619/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/19619-2024-886696869), no Diário da República, 2.ª série, n.º 170, de 03/09/2024, com a retificação de júri conforme o [Aviso n.º 21977/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/21977-2024-889767676), no Diário da República n.º 192, de 03/10/2024, tendo os candidatos ficado assim ordenados:
 
-1.º Carlos Luz Correia - 17,31 valores (dezassete valores e trinta e uma centésima).
+1.º [nome] - 17,31 valores (dezassete valores e trinta e uma centésima).
 
-2.º Nuno Manuel Carvalho - 15,65 (quinze valores e sessenta e cinco centésimas).
+2.º [nome] - 15,65 (quinze valores e sessenta e cinco centésimas).
 
-3.º Pedro Ferreira Moniz Pereira - 15,44 (quinze valores e quarenta e quatro centésimas).
+3.º [nome] - 15,44 (quinze valores e quarenta e quatro centésimas).
 
 20/12/2024. - A Presidente do Conselho de Administração, Teresa Machado Luciano.
 

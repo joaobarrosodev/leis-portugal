@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Retifica o [Aviso (extrato) n.º 1334/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/1334-2026-1020467756), publicado no Diário da República, 2.ª série, n.º 16, de 23 de janeiro de 2026
 
-Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 1334/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/1334-2026-1020467756) no Diário da República, 2.ª série, n.º 16, de 23 de janeiro de 2026, relativo à homologação da avaliação final do período experimental de vários trabalhadores, retifica-se que onde se lê «Cátia Sofia Vieira de Sousa» deve ler-se «Cátia Isabel Vieira de Sousa» e onde se lê «Mafalda da Rosa Matos» deve ler-se «Mafalda da Rosa Matos Mendes».
+Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 1334/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/1334-2026-1020467756) no Diário da República, 2.ª série, n.º 16, de 23 de janeiro de 2026, relativo à homologação da avaliação final do período experimental de vários trabalhadores, retifica-se que onde se lê «[nome]» deve ler-se «[nome]» e onde se lê «[nome]» deve ler-se «[nome]».
 
 4 de fevereiro de 2026. - O Chefe da Divisão de Apoio e Desenvolvimento Organizacional, Sérgio Miguel Pimpão Manso.
 

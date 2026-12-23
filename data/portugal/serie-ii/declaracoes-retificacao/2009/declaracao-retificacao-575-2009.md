@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 575/2009
 
-Por ter saído com inexactidão o anúncio n.º 2629/2009, publicado no Diário da República n.º 13, de 20 de Janeiro de 2009, onde se lê : "Grupo 500 Silvina Cristina Sá Oliveira", deve ler-se: "Grupo 500 Sílvia Cristina Sá Oliveira".
+Por ter saído com inexactidão o anúncio n.º 2629/2009, publicado no Diário da República n.º 13, de 20 de Janeiro de 2009, onde se lê : "Grupo 500 [nome]", deve ler-se: "Grupo 500 [nome]".
 
 18 de Fevereiro de 2009. - A Presidente do Conselho Executivo, Lucinda Júlia Sobral Henriques.

@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -131,9 +133,9 @@ validation:
 
 No quadro do compromisso para uma "Better Regulation", assumido pelo Conselho Nacional de Supervisores Financeiros, foi decidida a convergência das práticas do Banco de Portugal, da Comissão do Mercado de Valores Mobiliários e do Instituto de Seguros de Portugal, no que respeita à avaliação prudencial dos projectos de aquisição e de aumento de participações qualificadas em entidades do sector financeiro, designadamente através da adopção de uma lista comum dos elementos e informações que devem acompanhar as comunicações de aquisição ou de aumento de participações qualificadas.
 
-Para o efeito, foram tidos em conta os critérios estabelecidos na Directiva n.º 2007/44/CE, do Parlamento Europeu e do Conselho, de 5 de Setembro (também denominada "Directiva das Fusões e Aquisições no Sector Financeiro" ou "Directiva das Participações Qualificadas", doravante designada por "Directiva"), transposta para o ordenamento jurídico nacional pelo [Decreto-Lei n.º 52/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2010-332702), de 26 de Maio, que introduziu alterações legislativas, entre outros diplomas legais, no Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo [Decreto-Lei n.º 298/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/298-1992-448953), de 31 de Dezembro.
+Para o efeito, foram tidos em conta os critérios estabelecidos na Directiva n.º 2007/44/CE, do Parlamento Europeu e do Conselho, de 5 de Setembro (também denominada "[nome] no Sector Financeiro" ou "Directiva das Participações Qualificadas", doravante designada por "Directiva"), transposta para o ordenamento jurídico nacional pelo [Decreto-Lei n.º 52/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2010-332702), de 26 de Maio, que introduziu alterações legislativas, entre outros diplomas legais, no Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo [Decreto-Lei n.º 298/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/298-1992-448953), de 31 de Dezembro.
 
-Foram igualmente consideradas as "Guidelines for the prudential assessment of acquisitions and increases in holdings in the financial sector required by Directive 2007/44/EC" ("Orientações para a avaliação prudencial das aquisições e dos aumentos de participações no sector financeiro"), aprovadas e divulgadas pela "3L3 Cross Border Merger and Acquisition Task Force" a 18 de Dezembro de 2008.
+Foram igualmente consideradas as "Guidelines for the prudential assessment of acquisitions and increases in holdings in the financial sector required by Directive 2007/44/EC" ("Orientações para a avaliação prudencial das aquisições e dos aumentos de participações no sector financeiro"), aprovadas e divulgadas pela "3L3 [nome] and Acquisition Task Force" a 18 de Dezembro de 2008.
 
 A Directiva tem como objectivo essencial a definição de critérios idênticos e pormenorizados para a avaliação prudencial das propostas de aquisição e de aumento de participação em entidades do sector financeiro, a fim de garantir a necessária segurança jurídica, clareza e previsibilidade, no que diz respeito tanto ao processo de avaliação como ao resultado deste.
 

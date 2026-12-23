@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 Declaração de rectificação n.º 3/2010
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 223, de 17 de Novembro de 2009, o parecer n.º 25/2009, rectifica-se que onde se lê, no ponto v, «tal como refere Pedro Patto» deve ler-se «tal como refere Costa Pinto» e, na nota n.º 83 do mesmo parecer, onde se lê «"O Regime do Segredo de Justiça no Código de Processo Penal Revisto", Revista do CEJ, 1.º Semestre de 2008, - Jornadas sobre a Revisão do Código de Processo Penal, pp. 45 e ss» deve ler-se «"Publicidade e Segredo na última Revisão do Código de Processo Penal", Revista do CEJ, 1.º semestre de 2008 - Jornadas sobre a revisão do Código de Processo Penal, p. 26.».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 223, de 17 de Novembro de 2009, o parecer n.º 25/2009, rectifica-se que onde se lê, no ponto v, «tal como refere [nome]» deve ler-se «tal como refere Costa Pinto» e, na nota n.º 83 do mesmo parecer, onde se lê «"O Regime do Segredo de Justiça no Código de Processo Penal Revisto", Revista do CEJ, 1.º Semestre de 2008, - Jornadas sobre a Revisão do Código de Processo Penal, pp. 45 e ss» deve ler-se «"Publicidade e Segredo na última Revisão do Código de Processo Penal", Revista do CEJ, 1.º semestre de 2008 - Jornadas sobre a revisão do Código de Processo Penal, p. 26.».
 
 22 de Dezembro de 2009. - O Secretário, Carlos José de Sousa Mendes.
 

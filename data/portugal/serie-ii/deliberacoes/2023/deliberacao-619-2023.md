@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Tendo ocorrido alteração de dirigentes naquele departamento torna-se necessár
 
 Assim, o Conselho Diretivo do IGFSS, I. P., em reunião ordinária de 04 de maio de 2023, ao abrigo do disposto no artigo 44.º do Código do Procedimento Administrativo, do n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, do n.º 1 do artigo 109.º do Código dos Contratos Públicos, e no uso das competências cometidas por lei delibera:
 
-1 - Delegar na presidente do Conselho Diretivo, licenciada Teresa Maria da Silva Fernandes, no vice-presidente do Conselho Diretivo, licenciado Nuno Miguel da Costa Santos, na vogal do Conselho Diretivo, licenciada Sara Maria Murta Ribeiro, na vogal do Conselho Diretivo, licenciada Margarida Maria Chaves Pratas Ferreira Filipe, na diretora do departamento de gestão financeira, licenciada Anabela de Almeida Costa e nos diretores de direção do departamento de gestão financeira, licenciados Pedro Manuel Correia Casimiro, Fátima do Rosário Gaspar de Moura e Sónia Alexandra Alves Fraga, as necessárias competências para autorizar pagamentos nos seguintes termos:
+1 - Delegar na presidente do Conselho Diretivo, licenciada Teresa Maria da Silva Fernandes, no vice-presidente do Conselho Diretivo, licenciado Nuno Miguel da Costa Santos, na vogal do Conselho Diretivo, licenciada [nome], na vogal do Conselho Diretivo, licenciada [nome], na diretora do departamento de gestão financeira, licenciada [nome] e nos diretores de direção do departamento de gestão financeira, licenciados [nome], [nome], as necessárias competências para autorizar pagamentos nos seguintes termos:
 
 1.1 - Qualquer montante conjuntamente por dois elementos do Conselho Diretivo;
 

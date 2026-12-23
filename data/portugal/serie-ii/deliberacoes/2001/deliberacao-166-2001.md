@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,21 +90,21 @@ validation:
 
 Deliberação n.º 166/2001. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 13 de Dezembro de 2000, são nomeados para a categoria de chefe de serviço da carreira médica de saúde pública, com produção de efeitos a 1 de Janeiro de 2001, nos termos do n.º 2 do artigo 128.º, conjugado com o disposto no n.º 1 do artigo 127.º do CPA, na sequência de concurso interno geral para provimento em lugares do quadro da Administração Regional de Saúde de Lisboa e Vale do Tejo, Sub-Região de Saúde de Lisboa, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro:
 
-3.º classificado - António Luís da Conceição Luz - optou pela vaga do Centro de Saúde da Reboleira.
+3.º classificado - [nome] - optou pela vaga do Centro de Saúde da Reboleira.
 
-5.ª classificada - Maria Portugal Castro Oliveira Ramos Pinto Coelho - optou pela vaga do Centro de Saúde de Queluz.
+5.ª classificada - [nome] - optou pela vaga do Centro de Saúde de Queluz.
 
-6.º classificado - António Virgílio Ramalhete Suspiro - optou pela vaga do Centro de Saúde do Lumiar.
+6.º classificado - [nome] - optou pela vaga do Centro de Saúde do Lumiar.
 
-7.º classificado - Carlos José Pereira da Silva Santos - optou pela vaga da Sub-Região de Saúde de Lisboa.
+7.º classificado - [nome] - optou pela vaga da Sub-Região de Saúde de Lisboa.
 
-8.º classificado - Manuel Schiappa Theriaga Mendes - optou pela vaga do Centro de Saúde da Venda Nova.
+8.º classificado - [nome] - optou pela vaga do Centro de Saúde da Venda Nova.
 
-10.ª classificada - Maria Francisca Costa de Albuquerque Rebelo Christellys Soromenho - optou pela vaga do Centro de Saúde da Parede.
+10.ª classificada - [nome] - optou pela vaga do Centro de Saúde da Parede.
 
-11.ª classificada - Maria da Luz Craveiro Fernandes Duarte Jorge Duque - optou pela vaga do Centro de Saúde de Carnaxide.
+11.ª classificada - [nome] - optou pela vaga do Centro de Saúde de Carnaxide.
 
-12.º classificado - Rui Manuel Domingues Calado - optou pela vaga do Centro de Saúde de Loures.
+12.º classificado - [nome] - optou pela vaga do Centro de Saúde de Loures.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

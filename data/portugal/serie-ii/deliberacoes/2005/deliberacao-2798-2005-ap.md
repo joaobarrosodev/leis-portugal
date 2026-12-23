@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2798/2005 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 22 de Junho de 2005:
 
-Carla Sofia da Fonseca Rainha, enfermeira de nível 1 do quadro do Hospital de D. Estefânia - autorizada a prorrogação do regime de trabalho de horário acrescido, quarenta e duas horas semanais, por um ano, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 1 de Fevereiro de 2005.
+[nome], enfermeira de nível 1 do quadro do Hospital de D. Estefânia - autorizada a prorrogação do regime de trabalho de horário acrescido, quarenta e duas horas semanais, por um ano, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 1 de Fevereiro de 2005.
 
 4 de Julho de 2005. - Pelo Conselho de Administração, o Vogal Executivo, Sentieiro de Almeida.

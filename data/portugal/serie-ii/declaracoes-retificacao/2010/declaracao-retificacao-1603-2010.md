@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1603/2010
 
-Para os devidos efeitos, torna-se público que o aviso n.º 13520/2010, publicado no Diário da República, 2.ª série, n.º 129, parte H, de 6 de Julho de 2010, saiu com inexactidão, porque foi deliberado a alteração dos membros do júri. Assim, onde se lê «Vogais efectivos - Norine da Cruz Brito, chefe de Divisão de Gestão dos Recursos Humanos do Município de Serpa» deve ler-se «Vogais efectivos - Ana Luísa dos Santos Malveiro - técnica superior do Município de Serpa».
+Para os devidos efeitos, torna-se público que o aviso n.º 13520/2010, publicado no Diário da República, 2.ª série, n.º 129, parte H, de 6 de Julho de 2010, saiu com inexactidão, porque foi deliberado a alteração dos membros do júri. Assim, onde se lê «Vogais efectivos - [nome], chefe de Divisão de Gestão dos Recursos Humanos do Município de Serpa» deve ler-se «Vogais efectivos - [nome] - técnica superior do Município de Serpa».
 
 4 de Agosto de 2010. - O Presidente da Freguesia, António Manuel Ruivo Arruda.
 

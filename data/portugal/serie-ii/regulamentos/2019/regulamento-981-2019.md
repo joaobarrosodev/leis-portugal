@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ validation:
 
 # Regulamento n.º 981/2019
 
-José da Silva Nunes, Presidente da Junta de Freguesia da Sertã, do Município da Sertã.
+[nome], Presidente da Junta de Freguesia da Sertã, do Município da Sertã.
 
 Torna público o Regulamento e Tabela Geral das Taxas da Freguesia da Sertã, para discussão pública no prazo de 30 dias após a publicação no Diário da República.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1504/2003 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 12 de Agosto de 2003:
 
-Maria João Almeida Coelho Roque Magalhães Filipe e Ana Isabel dos Anjos Filipe da Fonseca, enfermeiras - autorizada a prorrogação do exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, de 1 de Setembro de 2003 a 30 de Abril de 2004.
+[nome], enfermeiras - autorizada a prorrogação do exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, de 1 de Setembro de 2003 a 30 de Abril de 2004.
 
 6 de Outubro de 2003. - A Administradora-Delegada, Maria do Rosário Sabino.

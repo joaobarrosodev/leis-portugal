@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 953/2002 - AP. - Por deliberação do conselho de administração de 28 de Março de 2002, foi autorizada a passagem ao regime de dedicação exclusiva, de quarenta e duas horas, com efeitos a 1 de Março de 2002, às médicas a seguir mencionadas:
 
-Maria Raquel Figueiredo de Carvalho Neto Félix Alves - assistente graduada de estomatologia.
+[nome] - assistente graduada de estomatologia.
 
-Teresa Maria Gomes Soares da Costa - assistente de otorrinolaringologia.
+[nome] - assistente de otorrinolaringologia.
 
 2 de Abril de 2002. - A Administradora-Delegada, Maria Regina Vieira.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -246,7 +248,7 @@ c) Os animais resultantes de ações de despejo, pelo período legal estabelecid
 
 d) Os animais recolhidos por determinação da autoridade competente, nomeadamente, por razões de bem-estar animal e, ainda, de segurança de bens;
 
-e) Os animais entregues pelos munícipes residentes nos Concelhos de Sátão, Aguiar da Beira, Penalva do Castelo e Mangualde nos casos e para os efeitos previstos nos n.os 1 e 7 do artigo19.º do presente regulamento;
+e) Os animais entregues pelos munícipes residentes nos [morada] de Sátão, Aguiar da Beira, Penalva do Castelo e Mangualde nos casos e para os efeitos previstos nos n.os 1 e 7 do artigo19.º do presente regulamento;
 
 f) Os animais domésticos, de espécies pecuárias, perigosos ou outros, que sejam encontrados em espaços públicos e se torne necessário capturar e recolher por questões de salubridade ou segurança das pessoas e outros animais, desde que exista alojamento disponível nos compartimentos existentes.
 
@@ -406,7 +408,7 @@ c) Desde que estejam asseguradas as condições legalmente exigidas para a deten
 
 Entregas voluntárias de animais:
 
-1 - Qualquer pessoa individual ou coletiva, residente em Sátão, Aguiar da Beira, Penalva do Castelo e Mangualde, pode voluntariamente entregar no CROI cães e gatos de que seja dono ou detentor, sempre mediante o preenchimento de impresso próprio e o pagamento prévio da respetiva taxa (isenção de pagamento de taxas na entrega de animais de companhia entregues pelos proprietário, sem possibilidades financeiras, comprovada pela entrega de uma declaração passada pelo Presidente da Câmara do Concelho em questão, conforme aprovado na reunião do Conselho Executivo de 21 de maio de 2020), quando se encontrarem em situações que impossibilitem a manutenção do seu animal, nomeadamente por morte, comprovada por certidão de óbito, doença incapacitante, comprovada por atestado médico que ateste que não lhe é possível continuar a prestar os cuidados ao animal, ou detenção judicial.
+1 - Qualquer pessoa individual ou coletiva, residente em [morada], Aguiar da Beira, Penalva do Castelo e Mangualde, pode voluntariamente entregar no CROI cães e gatos de que seja dono ou detentor, sempre mediante o preenchimento de impresso próprio e o pagamento prévio da respetiva taxa (isenção de pagamento de taxas na entrega de animais de companhia entregues pelos proprietário, sem possibilidades financeiras, comprovada pela entrega de uma declaração passada pelo Presidente da Câmara do Concelho em questão, conforme aprovado na reunião do Conselho Executivo de 21 de maio de 2020), quando se encontrarem em situações que impossibilitem a manutenção do seu animal, nomeadamente por morte, comprovada por certidão de óbito, doença incapacitante, comprovada por atestado médico que ateste que não lhe é possível continuar a prestar os cuidados ao animal, ou detenção judicial.
 
 2 - O CROI pode recolher animais para os efeitos previstos no n.º 1 e os cadáveres de animais no domicílio ou sede dos interessados, desde que solicitado para tal e mediante o pagamento da respetiva taxa.
 

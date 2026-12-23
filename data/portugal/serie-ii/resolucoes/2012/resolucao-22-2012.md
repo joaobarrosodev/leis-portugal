@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ De acordo com o Regulamento (CE) n.º 999/2001, do Parlamento Europeu e do Conse
 
 O Regulamento (CE) n.º 1069/2009, do Parlamento Europeu e do Conselho, de 21 de outubro, que estabelece as regras sanitárias relativas aos subprodutos animais não destinados ao consumo humano, nomeadamente as relativas à recolha, ao transporte, à armazenagem, à transformação e à utilização ou eliminação de subprodutos animais, determina a obrigatoriedade da recolha de animais mortos e o seu posterior tratamento e eliminação, tendo em vista salvaguardar a saúde pública, a saúde animal e o ambiente.
 
-Ao abrigo da [Resolução do Conselho de Ministros n.º 33/2009](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/33-2009-604240), de 22 de abril, e na sequência do procedimento de concurso público com publicação no Jornal Oficial da União Europeia (JOUE), foi celebrado um contrato de prestação de serviços entre o Instituto de Financiamento da Agricultura e Pescas., I. P. (IFAP, I. P.), e o consórcio constituído por ITS - Indústria Transformadora de Subprodutos, S. A., e Luís Leal e Filhos, S. A., tendo por objeto a recolha de animais mortos na exploração, no transporte para o matadouro e na abegoaria, bem como o respetivo tratamento e eliminação, no âmbito do sistema de identificação e recolha de cadáveres de animais mortos na exploração (SIRCA), com um prazo de vigência de dois anos, com início em 1 de julho de 2009 e termo em 30 de junho de 2011 ou quando atingida a despesa máxima, pelos serviços prestados, de (euro) 31 690 682,49, consoante o que ocorresse em primeiro lugar.
+Ao abrigo da [Resolução do Conselho de Ministros n.º 33/2009](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/33-2009-604240), de 22 de abril, e na sequência do procedimento de concurso público com publicação no Jornal Oficial da União Europeia (JOUE), foi celebrado um contrato de prestação de serviços entre o Instituto de Financiamento da Agricultura e Pescas., I. P. (IFAP, I. P.), e o consórcio constituído por ITS - Indústria Transformadora de Subprodutos, S. A., e [nome], S. A., tendo por objeto a recolha de animais mortos na exploração, no transporte para o matadouro e na abegoaria, bem como o respetivo tratamento e eliminação, no âmbito do sistema de identificação e recolha de cadáveres de animais mortos na exploração (SIRCA), com um prazo de vigência de dois anos, com início em 1 de julho de 2009 e termo em 30 de junho de 2011 ou quando atingida a despesa máxima, pelos serviços prestados, de (euro) 31 690 682,49, consoante o que ocorresse em primeiro lugar.
 
 Existindo a necessidade de se proceder a nova contratação após o termo do referido contrato, o IFAP, I. P., iniciou, ao abrigo da [Resolução do Conselho de Ministros n.º 11/2011](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/11-2011-280501), de 2 de fevereiro, um procedimento de concurso público, com publicação no JOUE, para a aquisição dos mencionados serviços no âmbito do SIRCA, o qual, por circunstâncias supervenientes, relacionadas com o facto de a única proposta apresentada não cumprir os requisitos do caderno de encargos, designadamente quanto ao valor, ficou prejudicado, tendo sido proferida decisão de não adjudicação.
 

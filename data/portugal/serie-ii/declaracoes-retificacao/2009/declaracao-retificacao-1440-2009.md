@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ Declaração de Rectificação do [Aviso n.º 10093/2009](https://diariodarepubl
 
 - Na página 20946, em 9., onde se lê « (...)17 de Setembro de 2009 - Prova de Aptidão Militar (apenas para candidatos civis), .(...) », deve ler-se « (...)21 de Setembro a 1 de Outubro de 2009 - Prova de Aptidão Militar (apenas para candidatos civis), .(...) ».
 
-28 de Maio de 2009. - O Presidente da Comissão de Admissão, José Manuel Pinheiro Serôdio Fernandes, MGEN/PILAV.
+28 de Maio de 2009. - O Presidente da Comissão de Admissão, [nome], MGEN/PILAV.
 
 201857017

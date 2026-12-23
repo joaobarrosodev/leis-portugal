@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1732120:por
 title: Deliberação n.º 1628/2007
 short_title: null
-summary: Autorização do pedido de licença sem vencimento de longa duração a Maria Lúcia Martins Antunes, auxiliar de acção
-  médica principal
+summary: Autorização do pedido de licença sem vencimento de longa duração a [nome], auxiliar de acção médica principal
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +88,6 @@ validation:
 
 # Deliberação n.º 1628/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar do Médio Ave, E. P. E., de 19 de Abril de 2007, foi autorizado o pedido de licença sem vencimento de longa duração a Maria Lúcia Martins Antunes, auxiliar de acção médica principal, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a 1 de Julho de 2007.
+Por deliberação do conselho de administração do Centro Hospitalar do Médio Ave, E. P. E., de 19 de Abril de 2007, foi autorizado o pedido de licença sem vencimento de longa duração a [nome], auxiliar de acção médica principal, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a 1 de Julho de 2007.
 
 23 de Julho de 2007. - O Presidente do Conselho de Administração, José Maria Dias.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,10 +87,10 @@ validation:
 
 Manda S. Exa. o Chefe de Estado-Maior do Exército promover ao Posto de Tenente desde 10 de Julho de 2010, nos termos da alínea a) do N.º 1 do Artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Alferes a seguir mencionados:
 
-ALF RC NIM 09539399, Sofia Conceição Gaspar - UnAp/EME;
+ALF RC NIM [número], [nome] - UnAp/EME;
 
-ALF RC NIM 07592798, Marisa Isabel Jacinto Bento - UnAp/EME.
+ALF RC NIM [número], [nome] - UnAp/EME.
 
-Ministério da Defesa Nacional, 30 de Setembro de 2010. - Por subdelegação do Exmo. Major General DARH, após subdelegação do Exmo. Tenente General AGE, por delegação de S. Exa. o General CEME, o Chefe da Repartição, Francisco Xavier Ferreira de Sousa, COR CAV.
+Ministério da Defesa Nacional, 30 de Setembro de 2010. - Por subdelegação do Exmo. Major General DARH, após subdelegação do Exmo. Tenente General AGE, por delegação de S. Exa. o General CEME, o Chefe da Repartição, [nome], COR CAV.
 
 203791979

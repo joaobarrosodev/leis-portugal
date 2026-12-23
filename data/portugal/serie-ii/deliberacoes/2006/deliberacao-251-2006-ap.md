@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,39 +86,13 @@ validation:
 
 Deliberação n.º 251/2006 - AP. - Por deliberação de 8 de Novembro de 2005 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Maria de Lurdes Pereira Teixeira Dias - nomeada, em regime de substituição, para o cargo de chefe de divisão da Gestão de Recursos Humanos da Sub-Região de Saúde de Braga, com efeitos a 21 de Novembro de 2005. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
+[nome] - nomeada, em regime de substituição, para o cargo de chefe de divisão da Gestão de Recursos Humanos da Sub-Região de Saúde de Braga, com efeitos a 21 de Novembro de 2005. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
 
 12 de Janeiro de 2006. - O Coordenador, José Agostinho Dias de Castro e Freitas.
 
 Nota curricular
 
-1 - Dados pessoais:
-
-Nome - Maria de Lurdes Pereira Teixeira Dias;
-
-Naturalidade - Braga;
-
-Data de nascimento - [data];
-
-Estado civil - casada.
-
-2 - Habilitações académicas - licenciatura em Administração Pública, Regional e Local, da Universidade do Minho, efectuada como trabalhadora-estudante entre 1988 e 1993.
-
-3 - Formação profissional mais relevante:
-
-"O balanço social na Administração Pública" ministrada pelo IGAP;
-
-"Gestão integrada de recursos humanos, formação pedagógica de formadores preparação de júris de concurso", ministrada pela ARS do Norte;
-
-"Curso para técnicos superiores estagiários", ministrado pelo INA;
-
-"Auditoria interna, concepção e escolha de projectos"; "Os concursos de pessoal na Administração Pública"; "O novo regime de avaliação de desempenho"; "Gestão do tempo", ministrada pelo STE;
-
-"A dimensão comportamental da liderança", ministrada pela SRS de Braga;
-
-Participou em vários encontros e seminários sobre matérias diversificadas inseridas na área da saúde e da Administração Pública em geral.
-
-4 - Carreira profissional:
+[…]
 
 1 de Maio de 1974 - admitida na Caixa de Previdência e Abono de Família do Distrito de Braga, com a categoria de escriturária-dactilógrafa de 2.ª classe, na secção de Juntas Médicas;
 

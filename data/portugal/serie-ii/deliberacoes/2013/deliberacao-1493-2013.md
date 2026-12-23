@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,27 +114,27 @@ validation:
 
 1 - Nos termos do disposto no artigo 35.º do Código do Procedimento Administrativo e no n.º 2 do artigo 48.º dos Estatutos da Universidade do Minho, homologados pelo [Despacho Normativo n.º 61/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/61-2008-975668), publicado no Diário da República, 2.ª série, de 5 de dezembro de 2008, e ainda ao abrigo do estabelecido no artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, republicado pelo [Decreto-Lei n.º 278/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), de 2 de outubro e com as alterações introduzidas pela [Lei n.º 3/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-2010-614148), de 27 de abril, pelo [Decreto-Lei n.º 131/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2010-307201), de 14 de dezembro, pela [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), de 30 de dezembro e pelo [Decreto-Lei n.º 149/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2012-179776), de 12 de julho, o Conselho de Gestão, em reunião de 13 de junho de 2013, deliberou delegar nos seguintes titulares:
 
-Doutor Vincenzo Rizo - Presidente da Escola de Arquitetura;
+Doutor [nome] - Presidente da Escola de Arquitetura;
 
-Doutora Maria Cecília Lemos Pinto Estrela Leão - Presidente da Escola de Ciências da Saúde;
+Doutora [nome] - Presidente da Escola de Ciências da Saúde;
 
-Doutora Estelita Graça Lopes Rodrigues Vaz - Presidente da Escola de Ciências;
+[nome] - Presidente da Escola de Ciências;
 
-Doutor Mário João Ferreira Monte - Presidente da Escola de Direito;
+Doutor [nome] - Presidente da Escola de Direito;
 
-Doutor Manuel José Rocha Armada - Presidente da Escola de Economia e Gestão;
+Doutor [nome] - Presidente da Escola de Economia e Gestão;
 
-Doutor João Luís Marques Pereira Monteiro - Presidente da Escola de Engenharia;
+Doutor [nome] - Presidente da Escola de Engenharia;
 
-Doutora Maria Isabel Gomes Sousa Lage - Presidente da Escola Superior de Enfermagem;
+Doutora [nome] - Presidente da Escola Superior de Enfermagem;
 
-Doutor Isabel Maria Costa Soares - Presidente da Escola de Psicologia;
+Doutor [nome] - Presidente da Escola de Psicologia;
 
-Doutora Maria Helena Costa Carvalho Sousa- Presidente do Instituto de Ciências Sociais;
+Doutora [nome]- Presidente do Instituto de Ciências Sociais;
 
-Doutora Eunice Maria Silva Ribeiro - Presidente do Instituto de Letras e Ciências Humanas;
+Doutora [nome] - Presidente do Instituto de Letras e Ciências Humanas;
 
-Doutor José Augusto Brito Pacheco - Presidente do Instituto de Educação;
+Doutor [nome] - Presidente do Instituto de Educação;
 
 No âmbito da competência administrativa e competência de gestão das unidades orgânicas de ensino e investigação, a competência para a prática dos atos a seguir indicados:
 

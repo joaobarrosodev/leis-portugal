@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ validation:
 
 # Edital n.º 243/2003 (2.ª série) - AP
 
-Edital n.º 243/2003 (2.ª série) - AP. - Rufino Manuel Martins Filipe, presidente da Junta de Freguesia de São Salvador, concelho de Ílhavo:
+Edital n.º 243/2003 (2.ª série) - AP. - [nome], presidente da Junta de Freguesia de São Salvador, concelho de Ílhavo:
 
 Torna público, nos termos da alínea b) do n.º 1 do artigo 38.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e para os efeitos do artigo 91.º do diploma legal atrás citado, que a Junta de Freguesia de São Salvador, na sua reunião de 3 de Dezembro de 2002, sancionada pela Assembleia de Freguesia, na sua reunião realizada no dia 6 de Fevereiro de 2003, numa sessão extraordinária do mês de Fevereiro, aprovou por unanimidade, o Regulamento dos Cemitérios de Ílhavo e Vale de Ílhavo.
 

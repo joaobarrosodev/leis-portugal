@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 1134/2009
 
-Pe Albino José da Silva Carneiro, Presidente da Câmara Municipal de Vieira do Minho, cumprindo o estipulado no n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 de Fevereiro, torno público o procedimento por ajuste directo, deliberado em reunião de executivo de 2 de Abril de 2009, para execução da empreitada de construção do Centro Escolar EB1/JI da Zona Ribeira Cávado, convidando as empresas Aníbal Fernandes Lda., com sede no lugar de Figueiró, Mosteiro, concelho de Vieira do Minho; Arlindo Correia & Filhos, S. A., com sede na Rua António Fernandes Ferreira Gomes, n.º s 1 e 3, Ferreiros, Braga; Construbracara - Construções, Lda., com sede no Parque Industrial de Sequeira- Quinta da Marvila, lote 16-B, Braga; FDO- Construções, S.A, com sede na Praceta Beato Inácio Azevedo, 5, Braga; Mendanha & Sousa Construções, S. A., com sede na Rua Dr. José Júlio Vieira Ramos, n.º 212, Arcozelo - Barcelos e Sá Machado, S. A., com sede em Veiga do Inso, Prado (Santa Maria), Vila Verde.
+Pe Albino José da Silva Carneiro, Presidente da Câmara Municipal de Vieira do Minho, cumprindo o estipulado no n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 de Fevereiro, torno público o procedimento por ajuste directo, deliberado em reunião de executivo de 2 de Abril de 2009, para execução da empreitada de construção do Centro Escolar EB1/JI da Zona Ribeira Cávado, convidando as empresas [nome]., com sede no lugar de Figueiró, Mosteiro, concelho de Vieira do Minho; [nome] & Filhos, S. A., com sede na Rua António Fernandes Ferreira Gomes, n.º s 1 e 3, Ferreiros, Braga; Construbracara - Construções, Lda., com sede no Parque Industrial de Sequeira- Quinta da Marvila, lote 16-B, Braga; FDO- Construções, S.A, com sede na Praceta Beato Inácio Azevedo, 5, Braga; Mendanha & [nome], S. A., com sede na Rua Dr. José Júlio Vieira Ramos, n.º 212, Arcozelo - Barcelos e [nome], S. A., com sede em [nome], Prado (Santa Maria), Vila Verde.
 
 7 de Abril de 2009. - O Presidente da Câmara, Padre Albino José da Silva Carneiro.
 

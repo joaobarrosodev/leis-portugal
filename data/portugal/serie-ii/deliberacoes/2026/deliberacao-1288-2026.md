@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1196087050:por
 title: Deliberação n.º 1288/2026
 short_title: null
-summary: Cessação da comissão de serviço da licenciada Ana Filipa dos Santos Cação Luz no cargo de coordenadora da Unidade
-  de Formação e Desenvolvimento de Recursos Humanos.
+summary: Cessação da comissão de serviço da licenciada [nome] no cargo de coordenadora da Unidade de Formação e Desenvolvimento
+  de Recursos Humanos.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 1288/2026
 
-Nos termos do disposto no artigo 4.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, e da alínea i) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, que aprova o Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública (EPD) na sua redação atual, torna-se público que, por deliberação do Conselho Diretivo de 24 de setembro de 2026, foi autorizada, a cessação da comissão de serviço da licenciada Ana Filipa dos Santos Cação Luz, no cargo de Coordenadora da Unidade de Formação e Desenvolvimento de Recursos Humanos, com efeitos a 9 de novembro de 2026.
+Nos termos do disposto no artigo 4.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, e da alínea i) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, que aprova o Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública (EPD) na sua redação atual, torna-se público que, por deliberação do Conselho Diretivo de 24 de setembro de 2026, foi autorizada, a cessação da comissão de serviço da licenciada [nome], no cargo de Coordenadora da Unidade de Formação e Desenvolvimento de Recursos Humanos, com efeitos a 9 de novembro de 2026.
 
 10 de novembro de 2026. - O Presidente do Conselho Diretivo, André Trindade.
 

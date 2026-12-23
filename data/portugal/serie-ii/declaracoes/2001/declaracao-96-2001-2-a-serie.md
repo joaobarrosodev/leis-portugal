@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,55 +98,55 @@ Escola Portuguesa de Moçambique ... Maputo, Moçambique ... 474 240$00
 
 Direcção Regional de Educação do Norte:
 
-ES Alcaides de Faria ... Barcelos ... 2 325 000$00
+[nome] ... Barcelos ... 2 325 000$00
 
-EB 2, 3 Bento Carqueja ... Oliveira de Azeméis ... 5 000 000$00
+EB 2, 3 [nome] ... Oliveira de Azeméis ... 5 000 000$00
 
 EB 2, 3 da Corga ... Lobão ... 4 780 000$00
 
-ES/3 Diogo de Macedo ... Olival ... 1 988 421$00
+ES/3 [nome] ... Olival ... 1 988 421$00
 
-EB 2, 3 Domingos Capela ... Espinho ... 1 865 945$00
+EB 2, 3 [nome] ... Espinho ... 1 865 945$00
 
-EB 2, 3 Dr. Ferreira da Silva ... Cucujães ... 3 150 000$00
+EB 2, 3 Dr. [nome] ... Cucujães ... 3 150 000$00
 
-ES/3 Dr.Joaquim Gomes Ferreira Alves ... Valadares ... 700 000$00
+ES/3 Dr.[nome] ... Valadares ... 700 000$00
 
 EB 2, 3 de Gueifães ... Gueifães ... 2 000 000$00
 
-ES Serafim Leite ... São João da Madeira ... 4 800 000$00
+ES [nome] ... São João da Madeira ... 4 800 000$00
 
-ES Soares Basto ... Oliveira de Azeméis ... 1 946 950$00
+ES [nome] ... Oliveira de Azeméis ... 1 946 950$00
 
 Direcção Regional de Educação do Centro:
 
-EB 2, 3 João Afonso de Aveiro ... Aveiro ... 830 000$00
+EB 2, 3 [nome] ... Aveiro ... 830 000$00
 
 EB 2, 3/S de Oliveira de Frades ... Oliveira de Frades ... 4 987 500$00
 
 Direcção Regional de Educação de Lisboa:
 
-EB 2, 3 António Gedeão ... Odivelas ... 1 660 826$00
+EB 2, 3 [nome] ... Odivelas ... 1 660 826$00
 
-EB 2, 3 Aristides Sousa Mendes ... Póvoa de Santa Iria ... 842 400$00
+EB 2, 3 [nome] ... Póvoa de Santa Iria ... 842 400$00
 
 ES D. Dinis ... Lisboa ... 5 000 000$00
 
-EB 2, 3 D. Francisco Manuel de Melo ... Amadora ... 4 994 500$00
+EB 2, 3 [nome] ... Amadora ... 4 994 500$00
 
-ES D. Inês de Castro ... Alcobaça ... 4 995 900$00
+ES D. [nome] ... Alcobaça ... 4 995 900$00
 
 ES D. João V ... Damaia ... 144 723$00
 
-EB 2, 3 Dr. António Augusto Louro ... Seixal ... 4 914 000$00
+EB 2, 3 Dr. [nome] ... Seixal ... 4 914 000$00
 
 ES de Santa Maria ... Sintra ... 1 359 072$00
 
-EB 2, 3 Soeiro Pereira Gomes ... Alhandra ... 730 000$00
+EB 2, 3 [nome] ... Alhandra ... 730 000$00
 
 Direcção Regional de Educação do Alentejo:
 
-ES André de Gouveia ... Évora ... 5 000 000$00
+ES [nome] ... Évora ... 5 000 000$00
 
 EB 2, 3 de Cercal do Alentejo ... Cercal do Alentejo ... 631 000$00
 

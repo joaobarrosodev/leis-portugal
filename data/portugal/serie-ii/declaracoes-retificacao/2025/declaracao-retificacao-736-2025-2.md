@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,23 +96,23 @@ Referência A - Sede do Centro Distrital de Viseu, em Viseu
 
 | Posição | Nome | Classificação final |
 | --- | --- | --- |
-| 1 | Helena Cristina Ferreira Santos | 19,04 |
-| 2 | Rui Filipe Simões Caetano | 16,64 |
-| 3 | Susana Margarida Fonseca Marques | 16,48 |
-| 4 | Paula Alexandra Andrade Amaral Gerardo | 16,41 |
-| 5 | Ana Catarina Alves Cortez | 15,96 |
-| 6 | Eufémia Maria Santos Almeida Lopes | 15,24 |
-| 7 | Manuel José Correia Silva | 14,72 |
-| 8 | Mónica Sofia Timóteo Osório | 14,60 |
-| 9 | Sara Raquel Araújo Gomes | 14,48 |
-| 10 | Carmina Maria Antunes Oliveira | 13,73 |
-| 11 | Nuno Miguel Cáceres Roque | 13,68 |
-| 12 | Ana Margarida Chacoto Piedade Moura | 13,32 |
-| 13 | Vânia Isabel Pais Ferreira | 13,08 |
-| 14 | Augusto Jorge Jesus Pereira | 12,61 |
-| 15 | Emília Maria Matos Fernandes Alves | 12,35 |
-| 16 | Tânia Jesus Henriques | 12,32 |
-| 17 | Sandra Isabel Sares Inácio Dias | 12,16 |
+| 1 | [nome] | 19,04 |
+| 2 | [nome] | 16,64 |
+| 3 | [nome] | 16,48 |
+| 4 | [nome] | 16,41 |
+| 5 | [nome] | 15,96 |
+| 6 | [nome] | 15,24 |
+| 7 | [nome] | 14,72 |
+| 8 | [nome] | 14,60 |
+| 9 | [nome] | 14,48 |
+| 10 | [nome] | 13,73 |
+| 11 | [nome] | 13,68 |
+| 12 | [nome] | 13,32 |
+| 13 | [nome] | 13,08 |
+| 14 | [nome] | 12,61 |
+| 15 | [nome] | 12,35 |
+| 16 | [nome] | 12,32 |
+| 17 | [nome] | 12,16 |
 
 deve ler-se:
 
@@ -118,22 +120,22 @@ Referência A - Sede do Centro Distrital de Viseu, em Viseu
 
 | Posição | Nome | Classificação final |
 | --- | --- | --- |
-| 1 | Helena Cristina Ferreira Santos | 19,04 |
-| 2 | Rui Filipe Simões Caetano | 16,64 |
-| 3 | Susana Margarida Fonseca Marques | 16,48 |
-| 4 | Paula Alexandra Andrade Amaral Gerardo | 16,41 |
-| 5 | Ana Catarina Alves Cortez | 15,96 |
-| 6 | Eufémia Maria Santos Almeida Lopes | 15,24 |
-| 7 | Manuel José Correia Silva | 14,72 |
-| 8 | Mónica Sofia Timóteo Osório | 14,60 |
-| 9 | Sara Raquel Araújo Gomes | 14,48 |
-| 10 | Carmina Maria Antunes Oliveira | 13,73 |
-| 11 | Nuno Miguel Cáceres Roque | 13,68 |
-| 12 | Vânia Isabel Pais Ferreira | 13,08 |
-| 13 | Augusto Jorge Jesus Pereira | 12,61 |
-| 14 | Emília Maria Matos Fernandes Alves | 12,35 |
-| 15 | Tânia Jesus Henriques | 12,32 |
-| 16 | Sandra Isabel Sares Inácio Dias | 12,16 |
+| 1 | [nome] | 19,04 |
+| 2 | [nome] | 16,64 |
+| 3 | [nome] | 16,48 |
+| 4 | [nome] | 16,41 |
+| 5 | [nome] | 15,96 |
+| 6 | [nome] | 15,24 |
+| 7 | [nome] | 14,72 |
+| 8 | [nome] | 14,60 |
+| 9 | [nome] | 14,48 |
+| 10 | [nome] | 13,73 |
+| 11 | [nome] | 13,68 |
+| 12 | [nome] | 13,08 |
+| 13 | [nome] | 12,61 |
+| 14 | [nome] | 12,35 |
+| 15 | [nome] | 12,32 |
+| 16 | [nome] | 12,16 |
 
 E onde se lê:
 
@@ -141,12 +143,12 @@ Referência I - Serviço de Atendimento da Loja do Cidadão de Viseu
 
 | Posição | Nome | Classificação final |
 | --- | --- | --- |
-| 1 | Eufémia Maria Santos Almeida Lopes | 15,24 |
-| 2 | Manuel José Correia Silva | 14,72 |
-| 3 | Mónica Sofia Timóteo Osório | 14,60 |
-| 4 | Ana Margarida Chacoto Piedade Moura | 13,32 |
-| 5 | Augusto Jorge Jesus Pereira | 12,61 |
-| 6 | Sandra Isabel Sares Inácio Dias | 12,61 |
+| 1 | [nome] | 15,24 |
+| 2 | [nome] | 14,72 |
+| 3 | [nome] | 14,60 |
+| 4 | [nome] | 13,32 |
+| 5 | [nome] | 12,61 |
+| 6 | [nome] | 12,61 |
 
 deve ler-se:
 
@@ -154,11 +156,11 @@ Referência I - Serviço de Atendimento da Loja do Cidadão de Viseu
 
 | Posição | Nome | Classificação final |
 | --- | --- | --- |
-| 1 | Eufémia Maria Santos Almeida Lopes | 15,24 |
-| 2 | Manuel José Correia Silva | 14,72 |
-| 3 | Mónica Sofia Timóteo Osório | 14,60 |
-| 4 | Augusto Jorge Jesus Pereira | 12,61 |
-| 5 | Sandra Isabel Sares Inácio Dias | 12,61 |
+| 1 | [nome] | 15,24 |
+| 2 | [nome] | 14,72 |
+| 3 | [nome] | 14,60 |
+| 4 | [nome] | 12,61 |
+| 5 | [nome] | 12,61 |
 
 1 de agosto de 2025. - O Vice-Presidente do Conselho Diretivo, Telmo Antunes.
 

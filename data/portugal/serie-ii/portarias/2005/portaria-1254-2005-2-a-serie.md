@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,16 +96,16 @@ Portaria n.º 1254/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Força
 
 PA-OFI:
 
-ASPOFG PA-OFI 132421-H, Eduardo Filipe Areia da Silva Brás, CFMTFA.
+ASPOFG PA-OFI [número], [nome], CFMTFA.
 
-ASPOFG PA-OFI 133182-F, Mauro Linares Mendes Fernandes, DGMFA.
+ASPOFG PA-OFI [número], [nome], DGMFA.
 
-ASPOFG PA-OFI 133186-J, Bruno Luís Salvador Domingos, AFA.
+ASPOFG PA-OFI [número], [nome], AFA.
 
-ASPOFG PA-OFI 133183-D, Vítor Manuel Ribeiro Ferreira, BA 4.
+ASPOFG PA-OFI [número], [nome], BA 4.
 
-ASPOFG PA-OFI 133184-B, Belmiro Sebastião Pinto, BA 4.
+ASPOFG PA-OFI [número], [nome], BA 4.
 
 Contam a antiguidade e os efeitos administrativos desde 18 de Dezembro de 2004.
 
-22 de Novembro de 2005. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, João Manuel Mendes de Oliveira, TGEN/PILAV.
+22 de Novembro de 2005. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -190,18 +192,18 @@ d) Curriculum vitae detalhado, datado e assinado pelo candidato.
 
 17 - O júri terá a constituição que a seguir se refere sendo o respectivo presidente substituído nas suas faltas e impedimentos pelo 1.º vogal efectivo.
 
-Presidente - Dr. Álvaro Manuel Teixeira Bonito, vice-presidente da Escola Superior de Educação.
+Presidente - Dr. [nome], vice-presidente da Escola Superior de Educação.
 
 Vogais efectivos:
 
-Dr.ª Ana Isabel Bernardino Rodrigues Medeiros, técnica superior de 2.ª classe do IPV.
+Dr.ª [nome], técnica superior de 2.ª classe do IPV.
 
-Maria de Lurdes Martins de Almeida Neves, chefe de repartição da ESEV.
+[nome], chefe de repartição da ESEV.
 
 Vogais suplentes:
 
-Maria Luísa Marques Pereira, chefe de secção do IPV.
+[nome], chefe de secção do IPV.
 
-João Pais Antunes Cruz, assistente administrativo especialista do IPV.
+[nome], assistente administrativo especialista do IPV.
 
 17 de Dezembro de 1999. - O Presidente, João Pedro de Barros.

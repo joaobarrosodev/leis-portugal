@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ Quadro de oficiais TMAEQ:
 
 ALF:
 
-1SAR MELIAV (059558-G) José Emanuel Camarate Franca dos Santos, BA4.
+1SAR MELIAV ([número]) [nome], BA4.
 
-1SAR PA (045078-C) Manuel Noval Baptista, BA1.
+1SAR PA ([número]) [nome], BA1.
 
 Contam a antiguidade desde 1 de Outubro de 2001 e os efeitos administrativos desde 14 de Julho de 2001.
 

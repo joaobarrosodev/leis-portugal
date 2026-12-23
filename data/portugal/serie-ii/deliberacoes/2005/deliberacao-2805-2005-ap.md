@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ validation:
 
 # Deliberação n.º 2805/2005 - AP
 
-Deliberação n.º 2805/2005 - AP. - Por deliberação do vogal do conselho de administração da Administração Regional de Saúde do Norte de 21 de Junho de 2005, foi renovada a ratificação do contrato de trabalho a termo certo, por igual período, nos temos do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, aditado pelo n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, com a Dr.ª Alzira Glória Sarmento, com efeitos a 23 de Maio de 2005, para desempenhar funções correspondentes a assistente de pediatria médica. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 2805/2005 - AP. - Por deliberação do vogal do conselho de administração da Administração Regional de Saúde do Norte de 21 de Junho de 2005, foi renovada a ratificação do contrato de trabalho a termo certo, por igual período, nos temos do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, aditado pelo n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, com a Dr.ª [nome], com efeitos a 23 de Maio de 2005, para desempenhar funções correspondentes a assistente de pediatria médica. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 1 de Julho de 2005. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

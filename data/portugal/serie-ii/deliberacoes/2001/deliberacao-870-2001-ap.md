@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,17 +86,17 @@ validation:
 
 Deliberação n.º 870/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 29 de Março de 2001:
 
-Fernanda Maria Ribeiro de Oliveira - nomeada, precedendo concurso público, auxiliar de apoio e vigilância do quadro de pessoal do Hospital de São Teotónio - Viseu, por conveniência de serviço, com efeitos reportados a 1 de Abril de 2001.
+[nome] - nomeada, precedendo concurso público, auxiliar de apoio e vigilância do quadro de pessoal do Hospital de São Teotónio - Viseu, por conveniência de serviço, com efeitos reportados a 1 de Abril de 2001.
 
-Carmina Almeida do Amaral - nomeada, precedendo concurso público, auxiliar de acção médica do quadro de pessoal do Hospital de São Teotónio - Viseu, por conveniência de serviço, com efeitos reportados a 1 de Abril de 2001.
+[nome] - nomeada, precedendo concurso público, auxiliar de acção médica do quadro de pessoal do Hospital de São Teotónio - Viseu, por conveniência de serviço, com efeitos reportados a 1 de Abril de 2001.
 
-Maria Odete Mira dos Santos, técnica especialista de análises clínicas e de saúde pública, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeada, precedendo concurso público, técnica especialista de 1.ª classe de análises clínicas e de saúde pública de 1.ª classe, com exoneração das actuais funções à data de aceitação do novo lugar.
+[nome], técnica especialista de análises clínicas e de saúde pública, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeada, precedendo concurso público, técnica especialista de 1.ª classe de análises clínicas e de saúde pública de 1.ª classe, com exoneração das actuais funções à data de aceitação do novo lugar.
 
-Olinda de Jesus Coelho Viana, auxiliar de acção médica do quadro de pessoal deste Hospital - nomeada encarregada de sector, área de acção médica, da carreira de pessoal dos serviços gerais, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar.
+[nome], auxiliar de acção médica do quadro de pessoal deste Hospital - nomeada encarregada de sector, área de acção médica, da carreira de pessoal dos serviços gerais, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar.
 
-Álvaro Marques Loureiro, auxiliar de acção médica principal do quadro de pessoal deste Hospital - nomeado encarregado de sector, área de acção médica, da carreira de pessoal dos serviços gerais do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar.
+[nome], auxiliar de acção médica principal do quadro de pessoal deste Hospital - nomeado encarregado de sector, área de acção médica, da carreira de pessoal dos serviços gerais do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar.
 
-João de Oliveira Lopes, auxiliar de acção médica do quadro de pessoal deste Hospital - nomeado encarregado de sector, área de acção médica, da carreira de pessoal dos serviços gerais, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar.
+[nome], auxiliar de acção médica do quadro de pessoal deste Hospital - nomeado encarregado de sector, área de acção médica, da carreira de pessoal dos serviços gerais, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar.
 
 (Isenta de visto do Tribunal de Contas.)
 

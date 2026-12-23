@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ Nesta conformidade, procede-se à republicação nos seguintes termos:
 
 4 - Âmbito de recrutamento: Nos termos do disposto no n.º 4 do artigo 6.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, o recrutamento faz-se de entre trabalhadores com relação jurídica de emprego público por tempo indeterminado previamente estabelecida.
 
-5 - Local de Trabalho: GPEARI/MCTES, sito na Rua das Praças, 13-B, Lisboa.
+5 - Local de Trabalho: GPEARI/MCTES, sito na Rua [morada], Lisboa.
 
 6 - Nível habilitacional e caracterização do posto de trabalho a ocupar.
 
@@ -211,7 +213,7 @@ b) Entrevista profissional de selecção - é avaliada segundo os níveis classi
 
 20 - Composição do júri:
 
-20.1 - O júri do concurso é presidido pelo Licenciado João Miguel Cortês Trigo Pereira, Chefe de Divisão, tendo como vogais efectivos o Técnico Superior Nelson Lourenço e a Coordenadora Técnica Maria Teresa Mendes Marques Moura Trindade e como suplentes a Assistente Técnica Paula Maria Martins Rodrigues dos Santos e a técnica superior Otília Maria Gomes Caetano.
+20.1 - O júri do concurso é presidido pelo Licenciado [nome], Chefe de Divisão, tendo como vogais efectivos o Técnico Superior [nome] e a Coordenadora Técnica [nome] e como suplentes a Assistente Técnica [nome] e a técnica superior [nome].
 
 20.2 - O Presidente do júri será substituído, nas suas faltas e impedimentos, pelo vogal efectivo identificado em primeiro lugar.
 

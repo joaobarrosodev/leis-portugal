@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ Quadro de oficiais TOCART:
 
 ALF GRAD TEN:
 
-TEN TOCART 120309 G, Carla Isabel Cunha de Carvalho Pereira - COFA.
+TEN TOCART [número] G, [nome] - COFA.
 
 ALF:
 
-ASPOFG TOCART 119335 L, João Paulo Ferreira Lourenço - COFA.
+ASPOFG TOCART [número] L, [nome] - COFA.
 
 Contam a antiguidade desde 1 de Outubro de 2002 e os efeitos administrativos desde 29 de Junho de 2002.
 

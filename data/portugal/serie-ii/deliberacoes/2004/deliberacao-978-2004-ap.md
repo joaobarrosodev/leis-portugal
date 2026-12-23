@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 978/2004 - AP. - Por deliberação de 31 de Março de 2004 do
 
 Centro de Saúde de Arcozelo e Boa Nova:
 
-Maria Teresa Figueiredo Silva Sampaio - início em 27 de Janeiro de 2004.
+[nome] - início em 27 de Janeiro de 2004.
 
 Centro de Saúde da Maia e Águas Santas:
 
-Cátia Madalena Couto Sanfins - início em 1 de Janeiro de 2004.
+[nome] - início em 1 de Janeiro de 2004.
 
 18 de Maio de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

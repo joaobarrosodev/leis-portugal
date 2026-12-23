@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -258,7 +260,7 @@ e) Agências Funerárias.
 
 1 - Os estabelecimentos localizados em lugares onde se realizam arraiais ou festas populares, determinados pelo Município ou pela respectiva Freguesia, podem estar abertos nesses dias, independentemente das prescrições deste Regulamento.
 
-2 - Nos períodos festivos de Natal, passagem de ano, Páscoa e Festas Populares, poderão ser estabelecidos horários especiais de abertura e encerramento dos estabelecimentos, mediante requerimento.
+2 - Nos períodos festivos de Natal, passagem de ano, [nome], poderão ser estabelecidos horários especiais de abertura e encerramento dos estabelecimentos, mediante requerimento.
 
 ###### Artigo 14.º — Da permanência nos estabelecimentos no período de encerramento
 

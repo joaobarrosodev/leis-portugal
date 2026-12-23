@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Delegação de Competências do Conselho de Gestão no Diretor do Centro para o 
 
 Considerando:
 
-a) A nomeação de Artur Jorge dos Santos Mateus para Diretor do Centro para o Desenvolvimento Rápido e Sustentado de Produto (CDRSP) do Politécnico de Leiria, constante do [Despacho n.º 167/2022](https://diariodarepublica.pt/dr/detalhe/despacho/167-2022-177201923), de 5 de julho, publicitada no Diário da República, 2.ª série, n.º 140, em 21 de julho de 2022, através do [Aviso (extrato) n.º 14420/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/14420-2022-186429408);
+a) A nomeação de [nome] para Diretor do Centro para o Desenvolvimento Rápido e Sustentado de Produto (CDRSP) do Politécnico de Leiria, constante do [Despacho n.º 167/2022](https://diariodarepublica.pt/dr/detalhe/despacho/167-2022-177201923), de 5 de julho, publicitada no Diário da República, 2.ª série, n.º 140, em 21 de julho de 2022, através do [Aviso (extrato) n.º 14420/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/14420-2022-186429408);
 
 b) A consequente caducidade das anteriores Deliberações, operada por força da mudança dos titulares do órgão delegado, nos termos da alínea b) do artigo 50.º do Código do Procedimento Administrativo (CPA);
 
@@ -135,7 +137,7 @@ iv) O disposto nos artigos 32.º e seguintes do [Decreto-Lei n.º 155/92](https:
 
 v) As normas constantes dos artigos 44.º a 50.º do CPA;
 
-1 - O Conselho de Gestão do Politécnico de Leiria, reunido em 8 de setembro de 2022, delega no Doutor Artur Jorge dos Santos Mateus, Diretor do CDRSP, as competências para:
+1 - O Conselho de Gestão do Politécnico de Leiria, reunido em 8 de setembro de 2022, delega no Doutor [nome], Diretor do CDRSP, as competências para:
 
 a) Autorizar despesas da respetiva unidade orgânica até ao limite de (euro)12.500, respeitado o plafond anual a definir pelo Conselho de Gestão;
 

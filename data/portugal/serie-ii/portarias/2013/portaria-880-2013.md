@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:853982:por
 title: Portaria n.º 880/2013
 short_title: null
-summary: Promoção ao posto de major do CAP JUR 130003-C Alexandre M. Fazendas Borges Leite
+summary: Promoção ao posto de major do CAP JUR [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,9 +116,9 @@ Quadro de Oficiais JUR
 
 Major:
 
-CAP JUR Q-e 130003 C Alexandre M. Fazendas Borges Leite - DJFA.
+CAP JUR Q-e [número] C [nome] - DJFA.
 
-2 - Ocupa a vaga em aberto pela passagem à situação de adido em comissão normal do TCOR JUR 108138-B Nuno Manuel Antunes Pires, verificada em 2 de novembro de 2011.
+2 - Ocupa a vaga em aberto pela passagem à situação de adido em comissão normal do TCOR JUR [número] [nome], verificada em 2 de novembro de 2011.
 
 3 - A presente promoção é realizada ao abrigo do n.º 2 do artigo 6.º da [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, para satisfazer necessidades de cariz operacional da Força Aérea, nomeadamente de desempenho de funções de comando e chefia em unidades operacionais e para a formação, treino, aprontamento e sustentação operacional, e que são indispensáveis para o cumprimento da missão.
 
@@ -126,6 +128,6 @@ CAP JUR Q-e 130003 C Alexandre M. Fazendas Borges Leite - DJFA.
 
 6 - É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-27 de novembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+27 de novembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207432814

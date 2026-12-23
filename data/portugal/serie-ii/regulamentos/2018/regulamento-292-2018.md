@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Regulamento n.º 292/2018
 
-José Manuel Barbosa de Almeida e Costa, Dr., torna público, dando cumprimento à alínea t), do n.º 1, do artigo 35.º , em conjugação com o artigo 56.º do anexo I, ambos da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que por deliberação da Câmara Municipal do dia 11 de abril de 2018, foi elaborada a versão final do projeto da 3.ª alteração ao Regulamento do Loteamento da Zona Industrial de Cedrim, que foi submetida e apreciada na sessão da Assembleia Municipal do dia 27 de abril de 2018, tendo sido aprovada a respetiva versão final.
+[nome], Dr., torna público, dando cumprimento à alínea t), do n.º 1, do artigo 35.º , em conjugação com o artigo 56.º do anexo I, ambos da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que por deliberação da Câmara Municipal do dia 11 de abril de 2018, foi elaborada a versão final do projeto da 3.ª alteração ao Regulamento do Loteamento da Zona Industrial de Cedrim, que foi submetida e apreciada na sessão da Assembleia Municipal do dia 27 de abril de 2018, tendo sido aprovada a respetiva versão final.
 
 Assim, nos termos do artigo 139.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, se publica este edital nos locais de estilo das Juntas de Freguesia, átrio do Município, página da internet do Município, Jornal Beira Vouga, no Diário de Aveiro, bem como no Diário da República, 2.ª série, entrando em vigor no primeiro dia útil após a respetiva publicação no Diário da República.
 

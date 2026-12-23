@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ b) Alterações de tipo II ou alterações maiores, constituídas pelas alteraç
 
 c) Alterações de valor equivalente a uma nova autorização constituídas pelas alterações descritas no anexo II da referida portaria e que, por modificarem de modo substancial os termos da autorização, importam a apresentação de um novo pedido de autorização de introdução do medicamento em questão no mercado.
 
-A Plough Farma, Lda., é titular da AIM do medicamento Anti-Gripe Asclepius, comprimidos a 500 mg de paracetamol, 35 mg de cafeína, 10 mg codeína, 10 mg de acónito, 10 mg de beladona e 10 mg de pós de dower, o qual obteve AIM em 6 de Dezembro de 1988.
+A [nome], Lda., é titular da AIM do medicamento Anti-Gripe Asclepius, comprimidos a 500 mg de paracetamol, 35 mg de cafeína, 10 mg codeína, 10 mg de acónito, 10 mg de beladona e 10 mg de pós de dower, o qual obteve AIM em 6 de Dezembro de 1988.
 
 Em 5 de Junho de 2000, o titular da AIM do medicamento Anti-Gripe Asclepius solicitou uma alteração de valor equivalente a uma nova autorização de introdução no mercado de acordo com o estabelecido no n.º 1, alínea ii), do anexo II da [Portaria n.º 78/96](https://diariodarepublica.pt/dr/detalhe/portaria/78-1996-533068), de 11 de Março - supressão de uma ou mais substâncias activas, incluindo componentes antigénicos de vacinas. Nesta alteração, o titular da AIM solicitou a supressão das substâncias activas cafeína, codeína, acónito, beladona e pós de dower.
 
@@ -116,6 +118,6 @@ Mais delibera, nos termos do disposto no despacho n.º 1/88, do Ministro da Saú
 
 De igual modo, e de acordo com o n.º 2 do citado despacho n.º 1/88, de 3 de Junho, a retirada do mercado do medicamento com fundamento na alteração da fórmula acarreta a obrigação, para o titular de AIM, do lançamento em simultâneo no mercado do medicamento com a nova fórmula.
 
-Mais delibera que a presente deliberação deverá ser notificada ao titular de AIM - Plough Farma, Lda.
+Mais delibera que a presente deliberação deverá ser notificada ao titular de AIM - [nome], Lda.
 
 5 de Agosto de 2003. - O Conselho de Administração: António Faria Vaz, vice-presidente - A. Marques da Costa, vice-presidente - Manuel M. Neves Dias, vogal - Alexandra Bordalo, vogal.

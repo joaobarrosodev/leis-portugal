@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2403894:por
 title: Portaria n.º 873/2010
 short_title: null
-summary: Promoção ao posto de TCOR do MAJ ADMAER 059643-E, António Marques Martins
+summary: Promoção ao posto de TCOR do MAJ ADMAER [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,16 +98,16 @@ Quadro de Oficiais ADMAER
 
 Tenente-coronel:
 
-MAJADMAER Q 059643-E, António Marques Martins, DFFA.
+MAJADMAER Q [número], [nome], DFFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR ADMAER 079247-A, João Carlos Marques Serrão Guedes Jorge, verificada em 01 de Setembro 2010.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR ADMAER [número], [nome], verificada em 01 de Setembro 2010.
 
 Conta a antiguidade e os efeitos administrativos desde 01 de Outubro de 2010.
 
-Fica colocado na respectiva lista de antiguidades à esquerda do TCOR ADMAER 083337-B, José Joaquim Marques Chambel.
+Fica colocado na respectiva lista de antiguidades à esquerda do TCOR ADMAER [número], [nome].
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 de Outubro.
 
-Alfragide, 1 de Outubro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+Alfragide, 1 de Outubro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 203969669

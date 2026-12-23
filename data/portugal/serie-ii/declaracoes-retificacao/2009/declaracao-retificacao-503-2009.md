@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por ter sido publicado com inexactidão, a estrutura curricular e o plano de estudos do curso de pós-graduação em Sistemas de Automação, anexo ao despacho n.º 31948/2008, publicado no Diário da República, 2.ª série, n.º 241, de 15 de Dezembro, rectifica-se agora através da republicação integral do referido anexo.
 
-9 de Fevereiro de 2009, - O Presidente, Luciano Rodrigues de Almeida.
+9 de Fevereiro de 2009, - O Presidente, [nome].
 
 ## ANEXO
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,18 +164,18 @@ Presidente - Mestre Luís Manuel Vicente Ferreira Simões, professor-coordenador
 
 Vogais efectivos:
 
-Prof.ª Doutora Helena Margarida Pereira, professora catedrática no Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Prof.ª [nome], professora catedrática no Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Prof.ª Doutora Maria Margarida Lopes Figueiredo, professora catedrática na Faculdade de Ciências e Tecnologia, da Universidade de Coimbra.
+Prof.ª [nome], professora catedrática na Faculdade de Ciências e Tecnologia, da Universidade de Coimbra.
 
-Prof. Doutor José Virgílio de Sousa Coelho Prata, professor-coordenador no Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
+Prof. [nome], professor-coordenador no Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
 
-Prof. Doutor José Augusto Paixão Coelho, professor-coordenador no Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
+Prof. [nome], professor-coordenador no Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
 
 Vogais suplentes:
 
-Prof. Doutor Amin Mahamed Sadrudine Vissanji Karmali, professor-coordenador com agregação no Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
+Prof. [nome], professor-coordenador com agregação no Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
 
-Prof. Doutor João Miguel Alves da Silva, professor-coordenador no Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
+Prof. [nome], professor-coordenador no Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
 
 22 de Maio de 2002. - O Presidente do Conselho Directivo, Luís Manuel Vicente Ferreira Simões.

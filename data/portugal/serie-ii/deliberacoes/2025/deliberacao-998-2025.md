@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:927624561:por
 title: Deliberação n.º 998/2025
 short_title: null
-summary: Delegação de competências do conselho diretivo no vice-presidente José Domingos Negreiros Velez relativamente à Unidade
-  de Ambiente, Conservação da Natureza e Biodiversidade.
+summary: Delegação de competências do conselho diretivo no vice-presidente [nome] relativamente à Unidade de Ambiente, Conservação
+  da Natureza e Biodiversidade.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Considerando ainda o disposto nos artigos 44.º a 50.º do Código do Procedimen
 
 O Conselho Diretivo da CCDR Alentejo, IP, em reunião de 25/06/2025 deliberou alterar a [Deliberação n.º 147/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/147-2024-839473621), publicada no Diário da República, 2.ª série, de 29 de janeiro, que estabeleceu as delegações de competências do conselho diretivo nos seus membros, na sua versão atualizada pela Deliberação n.º I01888-2025, de 20 de fevereiro, nos seguintes termos:
 
-1 - No Vice-Presidente, Eng.º José Domingos Negreiros Velez, são delegados os poderes para a prática de todos os atos inerentes à prossecução das atribuições e competências respeitantes à unidade orgânica Unidade de Ambiente, Conservação da Natureza e Biodiversidade (UACNB).
+1 - No Vice-Presidente, Eng.º [nome], são delegados os poderes para a prática de todos os atos inerentes à prossecução das atribuições e competências respeitantes à unidade orgânica Unidade de Ambiente, Conservação da Natureza e Biodiversidade (UACNB).
 
 2 - A presente deliberação produz efeitos a 01 de julho de 2025.
 

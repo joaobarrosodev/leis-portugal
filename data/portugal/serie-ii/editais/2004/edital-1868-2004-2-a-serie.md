@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,12 +162,12 @@ Os candidatos que sejam docentes do Instituto Politécnico de Viseu estão dispe
 
 10 - O júri será constituído pelos seguintes elementos:
 
-Presidente - Prof. Doutor Jorge Manuel Rodrigues Ricardo da Silva, professor associado com agregação do Departamento de Agro-Indústrias e Agronomia Tropical do Instituto Superior de Agronomia.
+Presidente - Prof. [nome], professor associado com agregação do Departamento de Agro-Indústrias e Agronomia Tropical do Instituto Superior de Agronomia.
 
 Vogais efectivos:
 
-Mestre Paula Maria dos Reis Correia, professora-adjunta de nomeação definitiva do Departamento de Indústrias Agro-Alimentares da Escola Superior Agrária do Instituto Politécnico de Viseu.
+Mestre [nome], professora-adjunta de nomeação definitiva do Departamento de Indústrias Agro-Alimentares da Escola Superior Agrária do Instituto Politécnico de Viseu.
 
-Prof.ª Doutora Dulcineia Maria de Sousa Ferreira, professora-adjunta de nomeação definitiva do Departamento de Indústrias Agro-Alimentares da Escola Superior Agrária do Instituto Politécnico de Viseu.
+Prof.ª [nome], professora-adjunta de nomeação definitiva do Departamento de Indústrias Agro-Alimentares da Escola Superior Agrária do Instituto Politécnico de Viseu.
 
 18 de Outubro de 2004. - O Presidente, João Pedro de Barros.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 995/2011
 
 Para os devidos efeitos, torna-se público que, relativamente ao conteúdo do seguinte aviso publicado no Diário da República, 2.ª série, n.º 96, de 18 de Maio de 2011, aviso n.º 11091/2011, é feita a seguinte rectificação:
 
-Onde se lê «Carla Isabel Palminha da Silva, Licenciatura em Gestão de Empresas» deve ler-se «Carla Isabel Palminha da Silva, licenciatura em Economia».
+Onde se lê «[nome], Licenciatura em Gestão de Empresas» deve ler-se «[nome], licenciatura em Economia».
 
 23 de Maio de 2011. - A Vereadora, com competências delegadas, Marisa Rodrigues dos Santos.
 

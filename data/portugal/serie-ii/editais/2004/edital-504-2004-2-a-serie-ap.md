@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Edital n.º 504/2004 (2.ª série) - AP. - Dr. David Pereira Catarino, presidente da Câmara Municipal de Ourém:
 
-Faz público que, por deliberação tomada na reunião ordinária realizada no dia 14 de Junho do ano em curso, esta Câmara Municipal deliberou desafectar do domínio público e integrar no domínio privado do município uma parcela de terreno, com a área de 865,33 m2, sita no lugar de Tomaréis, da freguesia de Olival, deste concelho, identificada na planta anexa e que se destina à integração em terreno privado, na Quinta da Granja, com vista à alteração do traçado da Estrada Municipal 534 (Estrada dos Tomaréis).
+Faz público que, por deliberação tomada na reunião ordinária realizada no dia 14 de Junho do ano em curso, esta Câmara Municipal deliberou desafectar do domínio público e integrar no domínio privado do município uma parcela de terreno, com a área de 865,33 m2, sita no lugar de Tomaréis, da freguesia de Olival, deste concelho, identificada na planta anexa e que se destina à integração em terreno privado, na Quinta da Granja, com vista à alteração do traçado da Estrada [morada] (Estrada dos Tomaréis).
 
 Mais faz saber que qualquer reclamação a apresentar terá de dar entrada no Departamento de Administração e Planeamento (Secção de Expediente - Divisão Administrativa e Financeira) deste município, no prazo de 30 dias, a contar da data da publicação no Diário da República, 2.ª série.
 

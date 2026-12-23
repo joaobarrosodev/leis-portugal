@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -232,6 +234,6 @@ Publique-se na 2.ª série do Diário da República, nos termos do artigo 9.º, 
 
 (1) No caso de existência de gerências partidas, conforme previsto no artigo 52.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), o valor anual de receita ou despesa a ter em conta será o orçamentado para o ano económico a que se reporta a gerência.
 
-27 de novembro de 2014. - O Conselheiro Presidente, Guilherme d' Oliveira Martins.
+27 de novembro de 2014. - O Conselheiro Presidente, Guilherme d' [nome].
 
 208269456

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Colégio Nossa Senhora da Assunção ... 59 192 704$00
 
 Estabelecimento de Ensino Santa Joana ... 9 154 008$00
 
-Colégio Salesiano S. João Bosco ... 21 293 134$00
+Colégio [nome] ... 21 293 134$00
 
-Colégio D. José I ... 16 706 888$00
+Colégio [nome] I ... 16 706 888$00
 
 Instituto Duarte de Lemos ... 33 553 192$00
 
-Externato Capitão Santiago de Carvalho ... 34 119 074$00
+[nome] ... 34 119 074$00
 
 Externato Nossa Senhora do Incenso ... 34 111 544$00
 
@@ -120,7 +122,7 @@ Instituto de Almalaguês ... 53 370 846$00
 
 Centro de Estudos Educativos de Ançã ... 29 220 732$00
 
-Colégio da Imaculada Conceição ... 70 623 602$00
+Colégio da [nome] ... 70 623 602$00
 
 Instituto Pedro Hispano ... 63 867 926$00
 
@@ -142,9 +144,9 @@ Colégio de Quiaios ... 34 246 286$00
 
 Colégio de S. Martinho ... 39 473 314$00
 
-Escola Regional Dr. José Dinis Fonseca ... 16 388 742$00
+Escola Regional Dr. [nome] ... 16 388 742$00
 
-Escola Regional Dr. José Dinis Fonseca ... 25 556 166$00
+Escola Regional Dr. [nome] ... 25 556 166$00
 
 Escola Evaristo Nogueira ... 58 839 488$00
 
@@ -152,15 +154,15 @@ Externato Nossa Senhora de Fátima ... 9 450 340$00
 
 Externato Secundário do Soito ... 3 322 536$00
 
-Externato Liceal de Albergaria dos Doze ... 19 723 570$00
+[nome] ... 19 723 570$00
 
 Colégio Cidade Roda ... 33 905 994$00
 
-Colégio Dinis de Melo ... 62 818 120$00
+Colégio [nome] ... 62 818 120$00
 
 Instituto D. João V ... 168 616 934$00
 
-Colégio João de Barros ... 85 658 788$00
+Colégio [nome] ... 85 658 788$00
 
 Instituto Educativo do Juncal ... 101 943 692$00
 
@@ -168,7 +170,7 @@ Instituto Vasco da Gama ... 34 671 604$00
 
 Colégio Dr. Luís Pereira da Costa ... 97 086 454$00
 
-Colégio Conciliar Maria Imaculada ... 44 135 544$00
+Colégio Conciliar [nome] ... 44 135 544$00
 
 Colégio Nossa Senhora de Fátima ... 22 342 750$00
 
@@ -178,7 +180,7 @@ Colégio S. Mamede ... 12 510 468$00
 
 Colégio da Via Sacra ... 2 795 876$00
 
-Colégio da Imaculada Conceição ... 11 385 370$00
+Colégio da [nome] ... 11 385 370$00
 
 Escola Jean Piaget ... 13 539204$00
 

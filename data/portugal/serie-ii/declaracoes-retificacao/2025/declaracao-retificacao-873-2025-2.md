@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:935954468:por
 title: Declaração de Retificação n.º 873/2025/2
 short_title: null
-summary: Retifica o Despacho n.º 9851/2025, que nomeia o júri das provas de agregação requeridas pelo Doutor Carlos Francisco
-  Gonçalves Aguiar, professor coordenador na Universidade de Trás-os-Montes e Alto Douro.
+summary: Retifica o Despacho n.º 9851/2025, que nomeia o júri das provas de agregação requeridas pelo Doutor [nome], professor
+  coordenador na Universidade de Trás-os-Montes e Alto Douro.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,41 +85,41 @@ validation:
 
 # Declaração de Retificação n.º 873/2025/2
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 158, de 19 de agosto de 2025, o Despacho n.º 9851/2025, que nomeia o júri das provas de agregação requeridas pelo Doutor Carlos Francisco Gonçalves Aguiar, professor coordenador, Universidade de Trás-os-Montes e Alto Douro, retifica-se o seguinte:
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 158, de 19 de agosto de 2025, o Despacho n.º 9851/2025, que nomeia o júri das provas de agregação requeridas pelo Doutor [nome], professor coordenador, Universidade de Trás-os-Montes e Alto Douro, retifica-se o seguinte:
 
 Onde se lê:
 
-«Doutora Cristina Maria Branquinho Fernandes, Professora Catedrática, Faculdade de Ciências, Universidade de Lisboa;
+«Doutora [nome], Professora Catedrática, Faculdade de Ciências, Universidade de Lisboa;
 
-Doutora Maria Teresa Marques Ferreira, Professora Catedrática, Instituto Superior de Agronomia, Universidade de Lisboa;
+Doutora [nome], Professora Catedrática, Instituto Superior de Agronomia, Universidade de Lisboa;
 
-Doutor Nuno Miguel dos Santos Ferrand de Almeida, Professor Catedrático, Departamento de Biologia, Faculdade de Ciências, Universidade do Porto;
+Doutor [nome], Professor Catedrático, Departamento de Biologia, Faculdade de Ciências, Universidade do Porto;
 
-Doutor António Paulo Pereira de Mira, Professor Catedrático, Departamento de Biologia, Universidade de Évora;
+Doutor [nome], Professor Catedrático, Departamento de Biologia, Universidade de Évora;
 
-Doutora Ana Paula Calvão Moreira da Silva, Professor Catedrático, Universidade de Trás-os-Montes e Alto Douro;
+Doutora [nome], Professor Catedrático, Universidade de Trás-os-Montes e Alto Douro;
 
-Doutor José Tadeu Marques Aranha, Professor Catedrático, Universidade de Trás-os-Montes e Alto Douro;
+Doutor [nome], Professor Catedrático, Universidade de Trás-os-Montes e Alto Douro;
 
-Doutor Luís Miguel Mendes Ferreira, Professor Catedrático, Universidade de Trás-os-Montes e Alto Douro.»
+Doutor [nome], Professor Catedrático, Universidade de Trás-os-Montes e Alto Douro.»
 
 deve ler-se:
 
-«Doutora Helena Maria de Oliveira Freitas, Professora Catedrática, Departamento das Ciências da Vida, Faculdade de Ciências e Tecnologia, Universidade de Coimbra;
+«Doutora [nome], Professora Catedrática, Departamento das Ciências da Vida, Faculdade de Ciências e Tecnologia, Universidade de Coimbra;
 
-Doutora Cristina Maria Branquinho Fernandes, Professora Catedrática, Faculdade de Ciências, Universidade de Lisboa;
+Doutora [nome], Professora Catedrática, Faculdade de Ciências, Universidade de Lisboa;
 
-Doutora Maria Teresa Marques Ferreira, Professora Catedrática, Instituto Superior de Agronomia, Universidade de Lisboa;
+Doutora [nome], Professora Catedrática, Instituto Superior de Agronomia, Universidade de Lisboa;
 
-Doutor Nuno Miguel dos Santos Ferrand de Almeida, Professor Catedrático, Departamento de Biologia, Faculdade de Ciências, Universidade do Porto;
+Doutor [nome], Professor Catedrático, Departamento de Biologia, Faculdade de Ciências, Universidade do Porto;
 
-Doutor António Paulo Pereira de Mira, Professor Catedrático, Departamento de Biologia, Universidade de Évora;
+Doutor [nome], Professor Catedrático, Departamento de Biologia, Universidade de Évora;
 
-Doutora Ana Paula Calvão Moreira da Silva, Professora Catedrática, Universidade de Trás-os-Montes e Alto Douro;
+Doutora [nome], Professora Catedrática, Universidade de Trás-os-Montes e Alto Douro;
 
-Doutor José Tadeu Marques Aranha, Professor Catedrático, Universidade de Trás-os-Montes e Alto Douro;
+Doutor [nome], Professor Catedrático, Universidade de Trás-os-Montes e Alto Douro;
 
-Doutor Luís Miguel Mendes Ferreira, Professor Catedrático, Universidade de Trás-os-Montes e Alto Douro.»
+Doutor [nome], Professor Catedrático, Universidade de Trás-os-Montes e Alto Douro.»
 
 8 de setembro de 2025. - O Reitor, Emídio Ferreira dos Santos Gomes.
 

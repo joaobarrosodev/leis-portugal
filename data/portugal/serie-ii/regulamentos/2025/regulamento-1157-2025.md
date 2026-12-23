@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:939941307:por
 title: Regulamento n.º 1157/2025
 short_title: null
-summary: Aprova o Regulamento Municipal da Horta Comunitária de Peniche.
+summary: Aprova o Regulamento Municipal da [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Regulamento n.º 1157/2025
 
-Regulamento Municipal da Horta Comunitária de Peniche
+Regulamento Municipal da [nome]
 
 Preâmbulo
 
@@ -109,11 +111,11 @@ O presente Regulamento tem por lei habilitante o artigo 241.º da Constituição
 
 ###### Artigo 2.º — Âmbito
 
-O presente Regulamento visa estabelecer as normas de acesso e funcionamento da Horta Comunitária de Peniche.
+O presente Regulamento visa estabelecer as normas de acesso e funcionamento da [nome].
 
 ###### Artigo 3.º — Objetivos
 
-A Horta Comunitária de Peniche tem por objetivos:
+A [nome] tem por objetivos:
 
 a) Fomentar a prática da agricultura dando a oportunidade aos munícipes de cultivar os seus próprios produtos, privilegiando os mais desfavorecidos;
 
@@ -135,9 +137,9 @@ i) Preservar práticas agrícolas tradicionais.
 
 ###### Artigo 4.º — Definições
 
-No âmbito do Regulamento da Horta Comunitária de Peniche, entende-se por:
+No âmbito do Regulamento da [nome], entende-se por:
 
-a) Horta Comunitária - espaços de convívio, lazer e aprendizagem, com um forte potencial sociocultural e de incremento da qualidade de vida dos seus utilizadores;
+a) [nome] - espaços de convívio, lazer e aprendizagem, com um forte potencial sociocultural e de incremento da qualidade de vida dos seus utilizadores;
 
 b) Parcela de terreno - espaço de terreno cultivável, com área de 30 m2, para a prática de agricultura de subsistência;
 
@@ -151,11 +153,11 @@ e) Espaço de Compostagem - espaço dedicado à reciclagem de matéria orgânica
 
 ###### Artigo 5.º — Localização
 
-A Horta Comunitária de Peniche desenvolve-se em terreno situado na Casa do Sítio da Bica, na freguesia de Peniche, cidade de Peniche, propriedade do Município de Peniche, descrito na conservatória do registo predial de Peniche sob o n.º 2034.
+A [nome] desenvolve-se em terreno situado na Casa do Sítio da Bica, na freguesia de Peniche, cidade de Peniche, propriedade do Município de Peniche, descrito na conservatória do registo predial de Peniche sob o n.º [número].
 
 ###### Artigo 6.º — Obrigações do Município de Peniche
 
-O Município de Peniche disponibiliza aos utilizadores da Horta Comunitária os seguintes recursos e equipamentos:
+O Município de Peniche disponibiliza aos utilizadores da [nome] os seguintes recursos e equipamentos:
 
 a) Parcelas de terreno agrícola, devidamente delimitadas pelo Município de Peniche, com área de 3 0m2 cada, inserida numa área circunscrita, a título gratuito e temporário;
 
@@ -173,7 +175,7 @@ f) Espaço de compostagem.
 
 ###### Artigo 7.º — Condições de participação
 
-Pode candidatar-se a Utilizador da Horta Comunitária qualquer munícipe residente no concelho de Peniche, mediante preenchimento da ficha de candidatura instruída com os elementos solicitados pelo Município de Peniche na qualidade de promotor da Horta Comunitária, nos termos do disposto no artigo seguinte e sob pena de exclusão.
+Pode candidatar-se a Utilizador da [nome] qualquer munícipe residente no concelho de Peniche, mediante preenchimento da ficha de candidatura instruída com os elementos solicitados pelo Município de Peniche na qualidade de promotor da [nome], nos termos do disposto no artigo seguinte e sob pena de exclusão.
 
 ###### Artigo 8.º — Candidaturas
 
@@ -189,9 +191,9 @@ Pode candidatar-se a Utilizador da Horta Comunitária qualquer munícipe residen
 
 ###### Artigo 9.º — Seleção dos utilizadores
 
-1 - A Subunidade Orgânica de Desenvolvimento Social faz a seleção dos candidatos à Horta Comunitária dando prioridade aos munícipes e interessados que se enquadrem, pelo menos, numa das seguintes situações:
+1 - A Subunidade Orgânica de Desenvolvimento Social faz a seleção dos candidatos à [nome] dando prioridade aos munícipes e interessados que se enquadrem, pelo menos, numa das seguintes situações:
 
-a) Proximidade de residência ao local de implementação da Horta Comunitária;
+a) Proximidade de residência ao local de implementação da [nome];
 
 b) Beneficiários do Rendimento Social de Inserção (RSI);
 
@@ -221,7 +223,7 @@ e) Idosos (> = 65 anos).
 
 2 - Os candidatos admitidos são convocados para a realização do sorteio, mediante notificação, não obstando, contudo, a não comparência a realização do sorteio.
 
-3 - Caso os candidatos admitidos já tenham sido utilizadores da Horta Comunitária no ano antecedente podem manter-se no mesmo parcela de terreno.
+3 - Caso os candidatos admitidos já tenham sido utilizadores da [nome] no ano antecedente podem manter-se no mesmo parcela de terreno.
 
 4 - Os candidatos que não assinarem o Acordo de Utilização no dia da realização do sorteio, são notificados para comparecer, no prazo de cinco dias, na Subunidade Orgânica de Desenvolvimento Social, para procederem à assinatura do mesmo. Caso não comparecem serão considerados excluídos.
 
@@ -231,7 +233,7 @@ e) Idosos (> = 65 anos).
 
 7 - O Acordo de Utilização da parcela de terreno prevê a renúncia expressa, pelos utilizadores de qualquer tipo de indemnização por eventuais obras de beneficiação do espaço que estes efetuem e lhes seja devida pelo Município de Peniche.
 
-8 - O Acordo de Utilização da parcela de terreno prevê que os utilizadores assumam total responsabilidade sobre acidentes pessoais ou provocados a terceiros, no âmbito da sua intervenção na Horta Comunitária de Peniche.
+8 - O Acordo de Utilização da parcela de terreno prevê que os utilizadores assumam total responsabilidade sobre acidentes pessoais ou provocados a terceiros, no âmbito da sua intervenção na [nome].
 
 9 - O Município de Peniche não se responsabiliza, sob qualquer forma, pelos prejuízos decorrentes da ocorrência de eventuais furtos ou atos de vandalismo praticados por terceiros, os quais devem ser participados às forças de segurança policiais.
 
@@ -267,7 +269,7 @@ a) Iniciar as práticas agrícolas num prazo máximo de vinte dias após assinat
 
 b) Utilizar e zelar pelas boas condições de salubridade e segurança da parcela de terreno de sua responsabilidade;
 
-c) Ser cordiais com os demais utilizadores da Horta Comunitária e com os visitantes;
+c) Ser cordiais com os demais utilizadores da [nome] e com os visitantes;
 
 d) Manter em boas condições quaisquer equipamentos ou infraestruturas de uso comum, tais como, sistema de água, acessos, entre outros;
 
@@ -279,7 +281,7 @@ g) Zelar pela qualidade dos produtos cultivados, sem deixar que os mesmos ocupem
 
 h) Avisar o Município de qualquer irregularidade que contrarie os princípios expressos do presente Regulamento;
 
-i) Não levar animais para a Horta Comunitária;
+i) Não levar animais para a [nome];
 
 j) Utilizar racionalmente os recursos;
 
@@ -287,9 +289,9 @@ k) Não construir ou edificar qualquer estrutura, exceto estacarias e estruturas
 
 l) Dentro das hortas, não jogar à bola, não utilizar bicicletas e skates ou praticar outras atividades que possam danificar o espaço;
 
-m) Proceder ao pagamento mensal da água, que deve ser dividido de acordo com o número de utilizadores da Horta Comunitária à data de cada faturação;
+m) Proceder ao pagamento mensal da água, que deve ser dividido de acordo com o número de utilizadores da [nome] à data de cada faturação;
 
-n) Utilizar de forma disciplinada o espaço de arrecadação de utensílios agrícolas, sendo a guarda dos mesmos da inteira responsabilidade dos utilizadores da Horta Comunitária;
+n) Utilizar de forma disciplinada o espaço de arrecadação de utensílios agrícolas, sendo a guarda dos mesmos da inteira responsabilidade dos utilizadores da [nome];
 
 o) Utilizar os espaços de arrecadação comunitária apenas para fins de armazenamento de utensílios ou produtos relacionados com o cultivo;
 
@@ -303,13 +305,13 @@ s) Promover a gestão e resíduos orgânicos através da reciclagem e reutiliza�
 
 t) Promover a recolha e eliminação dos resíduos inorgânicos associados à exploração, fazer a sua triagem/separação e depositá-las em locais destinados ao efeito;
 
-u) Frequentar ações de formação disponibilizadas para os utilizadores da Horta Comunitária;
+u) Frequentar ações de formação disponibilizadas para os utilizadores da [nome];
 
 v) Respeitar as indicações e recomendações da Subunidade Orgânica de Desenvolvimento Social;
 
 w) Informar o Gestor de eventuais anomalias que impliquem o não cumprimento dos direitos e deveres dos utilizadores;
 
-x) Cumprir os horários de funcionamento da Horta Comunitária;
+x) Cumprir os horários de funcionamento da [nome];
 
 y) Permitir a realização de visitas pedagógicas por parte das escolas ou outras coletividades com vista à sensibilização da população para esta temática.
 
@@ -321,7 +323,7 @@ a) A prática de atos contrários à ordem pública;
 
 b) A entrada e circulação de qualquer veículo motorizado, sem autorização do Município de Peniche;
 
-c) A comercialização de produtos e sementes, destinando-se a produção da Horta Comunitária exclusivamente para consumo próprio, troca com outros Utilizadores ou em eventos de promoção da horticultura, não podendo ser comercializados;
+c) A comercialização de produtos e sementes, destinando-se a produção da [nome] exclusivamente para consumo próprio, troca com outros Utilizadores ou em eventos de promoção da horticultura, não podendo ser comercializados;
 
 d) Fumar, foguear, ou realizar qualquer tipo de queimada;
 
@@ -335,7 +337,7 @@ h) A utilização de qualquer produto químico ou fazer uso de práticas agríco
 
 i) Utilizar produtos fitofarmacêuticos não homologados para agricultura biológica.
 
-2 - É estritamente proibido, sendo motivo de expulsão da Horta Comunitária e de participação às autoridades policiais, o cultivo de espécies vegetais legalmente proibidas, dadas as suas características estupefacientes.
+2 - É estritamente proibido, sendo motivo de expulsão da [nome] e de participação às autoridades policiais, o cultivo de espécies vegetais legalmente proibidas, dadas as suas características estupefacientes.
 
 ### CAPÍTULO V — DO ACORDO DE UTILIZAÇÃO
 
@@ -382,7 +384,7 @@ O presente Regulamento entra em vigor no primeiro dia útil imediatamente a segu
 
 | Critérios | Categoria | Pontos | Classificação |
 | --- | --- | --- | --- |
-| Proximidade de residência ao local de implementação da Horta Comunitária | < ou igual a 500 m | 3 |  |
+| Proximidade de residência ao local de implementação da [nome] | < ou igual a 500 m | 3 |  |
 | > 500 m < a 2 km | 2 |  |  |
 | > a 2 km | 1 |  |  |
 | Beneficiários do Rendimento Social de Inserção (RSI) |  | 3 |  |
@@ -402,7 +404,7 @@ E
 
 ___, titular do Cidadão, n.º ___, residente na ___, freguesia de ___ Concelho de Peniche, doravante designado por segundo Outorgante.
 
-É celebrado o presente Acordo de Utilização nos termos do artigo 15.º do Regulamento Municipal da Horta Comunitária de Peniche (designado a diante por Regulamento) que se regerá pelas seguintes cláusulas:
+É celebrado o presente Acordo de Utilização nos termos do artigo 15.º do Regulamento Municipal da [nome] (designado a diante por Regulamento) que se regerá pelas seguintes cláusulas:
 
 1.ª
 

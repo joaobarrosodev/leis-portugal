@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1631/2011
 
-Por ter saído com inexactidão o despacho n.º 10010/2011, no Diário da República, 2.ª série, n.º 153, de 10 de Agosto de 2011, rectifica-se que onde se lê «Nos termos do disposto no n.º 8 e n.º 9 do artigo 21.º da lei acima citada, nomeio em comissão de serviço, pelo período de três anos, renováveis por iguais períodos de tempo, no cargo de Chefe de Divisão de Qualificação e Desenvolvimento de Competências do Departamento de Gestão e Desenvolvimento dos Recursos Humanos da Administração Pública da Direcção-Geral da Administração e do Emprego Público, o licenciado Nuno Luís Flores Baltazar Lopes, técnico superior do mapa de pessoal da Direcção-Geral da Administração e do Emprego Público» deve ler-se «Nos termos do disposto nos n.os 8 e 9 do artigo 21.º da lei acima citada, foi nomeado, por despacho da directora-geral de 24 de Maio de 2011, em comissão de serviço, pelo período de três anos, renováveis por iguais períodos de tempo, no cargo de chefe de divisão de Qualificação e Desenvolvimento de Competências do Departamento de Gestão e Desenvolvimento dos Recursos Humanos da Administração Pública da Direcção-Geral da Administração e do Emprego Público, o licenciado Nuno Luís Flores Baltazar Lopes, técnico superior do mapa de pessoal da Direcção-Geral da Administração e do Emprego Público».
+Por ter saído com inexactidão o despacho n.º 10010/2011, no Diário da República, 2.ª série, n.º 153, de 10 de Agosto de 2011, rectifica-se que onde se lê «Nos termos do disposto no n.º 8 e n.º 9 do artigo 21.º da lei acima citada, nomeio em comissão de serviço, pelo período de três anos, renováveis por iguais períodos de tempo, no cargo de Chefe de Divisão de Qualificação e Desenvolvimento de Competências do Departamento de Gestão e Desenvolvimento dos Recursos Humanos da Administração Pública da Direcção-Geral da Administração e do Emprego Público, o licenciado [nome], técnico superior do mapa de pessoal da Direcção-Geral da Administração e do Emprego Público» deve ler-se «Nos termos do disposto nos n.os 8 e 9 do artigo 21.º da lei acima citada, foi nomeado, por despacho da directora-geral de 24 de Maio de 2011, em comissão de serviço, pelo período de três anos, renováveis por iguais períodos de tempo, no cargo de chefe de divisão de Qualificação e Desenvolvimento de Competências do Departamento de Gestão e Desenvolvimento dos Recursos Humanos da Administração Pública da Direcção-Geral da Administração e do Emprego Público, o licenciado [nome], técnico superior do mapa de pessoal da Direcção-Geral da Administração e do Emprego Público».
 
 25 de Outubro de 2011. - Pela Directora-Geral, a Subdirectora-Geral, Maria do Rosário Gomes da Silva Branco Raposo.
 

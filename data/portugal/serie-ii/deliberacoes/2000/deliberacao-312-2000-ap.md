@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 312/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 26 de Janeiro de 2000:
 
-Dr. António Alberto Bastos Gomes da Cruz, assistente hospitalar graduado de cirurgia cardiotorácica, do quadro do Hospital de Santa Marta, em regime de dedicação exclusiva, 42 horas semanais - promovido a chefe de serviço de cirurgia cardiotorácica, do quadro do mesmo Hospital, em regime de dedicação exclusiva, 42 horas semanais, com efeitos a partir de 26 de Janeiro de 2000, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerado da anterior categoria a partir da mesma data. (Isento de fiscalização prévia do Tribunal de Contas.)
+Dr. [nome], assistente hospitalar graduado de cirurgia cardiotorácica, do quadro do Hospital de Santa Marta, em regime de dedicação exclusiva, 42 horas semanais - promovido a chefe de serviço de cirurgia cardiotorácica, do quadro do mesmo Hospital, em regime de dedicação exclusiva, 42 horas semanais, com efeitos a partir de 26 de Janeiro de 2000, por ter sido declarada a urgente conveniência de serviço, considerando-se exonerado da anterior categoria a partir da mesma data. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 31 de Janeiro de 2000. - A Administradora-Delegada, Isabel Pinto Monteiro.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Maria Cristina Milheiro de Mira Galvão, Assistente Graduada de MGF, exercendo funções no serviço de Serviço Integrado de Cuidados Paliativos Beja+, acumulando funções no Instituto Politécnico de Leiria, Escola Superior de Saúde; no Instituto Politécnico de Castelo Branco; na Universidade Católica Portuguesa (Palma de Cima - Lisboa) e na Faculdade de Medicina da Universidade Católica Portuguesa.
+[nome], Assistente Graduada de MGF, exercendo funções no serviço de Serviço Integrado de Cuidados Paliativos Beja+, acumulando funções no Instituto Politécnico de Leiria, Escola Superior de Saúde; no Instituto Politécnico de Castelo Branco; na Universidade Católica Portuguesa (Palma de Cima - Lisboa) e na Faculdade de Medicina da Universidade Católica Portuguesa.
 
-Maria do Céu Seita Monge, Enfermeira, exercendo funções no Serviço de Urgência Básica de Castro Verde, acumulando funções no Serviço de Hemodialise-Clinica Dávita Beja.
+[nome], Enfermeira, exercendo funções no Serviço de Urgência Básica de Castro Verde, acumulando funções no Serviço de [nome].
 
-Maria Teresa Carapinha Baltazar Ameixa, Enfermeira, exercendo funções na UCSP Cuba, acumulando funções no Lar de Santo António, Santa Casa da Misericórdia de Vila Alva.
+[nome], Enfermeira, exercendo funções na UCSP Cuba, acumulando funções no Lar de Santo António, Santa Casa da Misericórdia de Vila Alva.
 
-Alexandra Isabel Feio Anjos Batista, Enfermeira Gestora, exercendo funções na Medicina I, acumulando funções no Instituto Politécnico de Beja.
+[nome], Enfermeira Gestora, exercendo funções na Medicina I, acumulando funções no Instituto Politécnico de Beja.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

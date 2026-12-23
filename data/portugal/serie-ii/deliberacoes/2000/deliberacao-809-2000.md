@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 809/2000. - Por deliberação de 15 de Junho de 2000 do conselho directivo:
 
-José Júlio Alves Gonçalves e Manuel Marques Martins, técnicos profissionais especialistas de 1.ª classe da carreira de fiscal técnico de obras do quadro do Instituto de Gestão Financeira da Segurança Social - nomeados técnicos profissionais especialistas principais do referido quadro, precedendo concurso de provimento, ficando posicionados no escalão 4, índice 345, considerando-se exonerados dos lugares anteriores a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnicos profissionais especialistas de 1.ª classe da carreira de fiscal técnico de obras do quadro do Instituto de Gestão Financeira da Segurança Social - nomeados técnicos profissionais especialistas principais do referido quadro, precedendo concurso de provimento, ficando posicionados no escalão 4, índice 345, considerando-se exonerados dos lugares anteriores a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-19 de Junho de 2000. - O Assessor do Conselho Directivo, Rui Corrêa de Mello.
+19 de Junho de 2000. - O Assessor do Conselho Directivo, [nome].

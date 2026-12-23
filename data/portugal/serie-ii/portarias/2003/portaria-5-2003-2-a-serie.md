@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Portaria n.º 5/2003 (2.ª série)
 
-Portaria n.º 5/2003 (2.ª série). - Pela portaria n.º 1409/2000 (2.ª série), publicada no Diário da República, 2.ª série, n.º 217, de 19 de Setembro de 2000, foi autorizada a cessão à Junta de Freguesia de Bico, concelho de Paredes de Coura, a título definitivo e nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, da antiga Casa Florestal de Bico, situada no lugar de Túmio, freguesia de Bico, concelho de Paredes de Coura, inscrita na matriz predial urbana sob o artigo 283, descrita na Conservatória do Registo Predial sob n.º 430/971016. O imóvel destina-se à instalação de serviços culturais.
+Portaria n.º 5/2003 (2.ª série). - Pela portaria n.º 1409/2000 (2.ª série), publicada no Diário da República, 2.ª série, n.º 217, de 19 de Setembro de 2000, foi autorizada a cessão à Junta de Freguesia de Bico, concelho de Paredes de Coura, a título definitivo e nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, da antiga Casa Florestal de Bico, situada no lugar de Túmio, freguesia de Bico, concelho de Paredes de Coura, inscrita na matriz predial urbana sob o artigo [número], descrita na Conservatória do Registo Predial sob n.º [número]. O imóvel destina-se à instalação de serviços culturais.
 
 Pelo n.º 5.º da referida portaria, concedeu-se àquela autarquia o prazo de dois anos para conferir ao prédio o fim de utilidade pública que justifica a cessão, prazo este que a Junta de Freguesia de Bico solicitou que fosse prorrogado devido a atrasos na atribuição dos respectivos subsídios concedidos no âmbito dos programas da Comunidade Europeia, pelo que não foi possível iniciar a obra de reconstrução.
 

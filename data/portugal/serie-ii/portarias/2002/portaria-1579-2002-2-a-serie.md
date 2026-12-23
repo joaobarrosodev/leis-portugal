@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 1579/2002 (2.ª série)
 
-Portaria n.º 1579/2002 (2.ª série). - Considerando que a licenciada Maria Augusta de Jesus Cardoso Duarte Veríssimo Cavaco, chefe da Divisão de Candidaturas do Regime Especial da Direcção de Serviços de Acesso ao Ensino Superior, do Ministério da Educação, reúne os requisitos necessários para o acesso à categoria de assessor principal da carreira técnica superior e requereu a criação do respectivo lugar;
+Portaria n.º 1579/2002 (2.ª série). - Considerando que a licenciada [nome], chefe da Divisão de Candidaturas do Regime Especial da Direcção de Serviços de Acesso ao Ensino Superior, do Ministério da Educação, reúne os requisitos necessários para o acesso à categoria de assessor principal da carreira técnica superior e requereu a criação do respectivo lugar;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 4, 5, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

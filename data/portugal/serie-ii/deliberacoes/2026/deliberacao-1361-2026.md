@@ -4,7 +4,7 @@ id: pt:dre:1201630199:por
 title: Deliberação n.º 1361/2026
 short_title: null
 summary: Delegação de competências do conselho diretivo da Casa Pia de Lisboa, I. P., na diretora executiva de nível 1 do
-  Centro de Educação e Desenvolvimento de Santa Catarina, Renata Barbosa Varandas Pinto.
+  Centro de Educação e Desenvolvimento de Santa Catarina, [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Deliberação n.º 1361/2026
 
-Em reunião ordinária realizada no dia 5 de novembro de 2026, em que estiveram presentes todos os seus membros, o Conselho Diretivo da Casa Pia de Lisboa, I. P., nos termos e ao abrigo das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, do n.º 6 do artigo 1.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, todos nas suas versões atualizadas, deliberou delegar, com a faculdade de subdelegar, na Diretora Executiva de nível 1 do Centro de Educação e Desenvolvimento (CED) de Santa Catarina, licenciada Renata Barbosa Varandas Pinto, a competência para, no âmbito de atuação do respetivo CED, praticar os seguintes atos:
+Em reunião ordinária realizada no dia 5 de novembro de 2026, em que estiveram presentes todos os seus membros, o Conselho Diretivo da Casa Pia de Lisboa, I. P., nos termos e ao abrigo das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, do n.º 6 do artigo 1.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, todos nas suas versões atualizadas, deliberou delegar, com a faculdade de subdelegar, na Diretora Executiva de nível 1 do Centro de Educação e Desenvolvimento (CED) de Santa Catarina, licenciada [nome], a competência para, no âmbito de atuação do respetivo CED, praticar os seguintes atos:
 
 1 - Em matéria de gestão de recursos humanos e desde que observados os condicionalismos legais, os regulamentos aplicáveis e as orientações do Conselho Diretivo sobre a matéria:
 

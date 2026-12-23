@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1157/2001 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil, de 9 de Maio de 2001, no uso das competências delegadas:
 
-Regina Maria Ferreira Pires - promovida, precedido de concurso, com efeitos a 14 de Dezembro de 2000, no lugar de enfermeira especialista, área de enfermagem de saúde mental e psiquiátrica da carreira de pessoal de enfermagem, do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data de aceitação no novo lugar. (Isento de declaração de conformidade do Tribunal de Contas.)
+[nome] - promovida, precedido de concurso, com efeitos a 14 de Dezembro de 2000, no lugar de enfermeira especialista, área de enfermagem de saúde mental e psiquiátrica da carreira de pessoal de enfermagem, do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data de aceitação no novo lugar. (Isento de declaração de conformidade do Tribunal de Contas.)
 
 15 de Maio de 2001. - A Administradora-Delegada, Elizabete Castela.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2348200:por
 title: Declaração n.º 435/2009
 short_title: null
-summary: Punido com a pena disciplinar de reforma compulsiva, o soldado n.º 2010519 - Sérgio Luís da Silva Teixeira, do Comando
-  Territorial de Beja
+summary: Punido com a pena disciplinar de reforma compulsiva, o soldado n.º [número] - [nome], do Comando Territorial de Beja
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,10 +88,10 @@ validation:
 
 # Declaração n.º 435/2009
 
-Por despacho do Secretario de Estado da Administração Interna, de 7 de Setembro de 2009, foi punido com a pena disciplinar de Reforma Compulsiva, por violação do Dever de Proficiência, previsto no n.º 1, e n.º 2, alínea a), do artigo 11.º, do Dever de Zelo, previsto no n.º 1, e n.º 2, alíneas a) e l), artigo 12.º, do Dever de Isenção, previsto no n.º 1 e n.º 2, alínea a), do artigo 13.º, e do Dever de Correcção, previsto no n.º 2, alíneas a), j) e l), do artigo 14.º, todos do Regulamento de Disciplina da Guarda, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o soldado n.º 2010519 - Sérgio Luís da Silva Teixeira, do Comando Territorial de Beja da Guarda Nacional Republicana.
+Por despacho do Secretario de Estado da Administração Interna, de 7 de Setembro de 2009, foi punido com a pena disciplinar de Reforma Compulsiva, por violação do Dever de Proficiência, previsto no n.º 1, e n.º 2, alínea a), do artigo 11.º, do Dever de Zelo, previsto no n.º 1, e n.º 2, alíneas a) e l), artigo 12.º, do Dever de Isenção, previsto no n.º 1 e n.º 2, alínea a), do artigo 13.º, e do Dever de Correcção, previsto no n.º 2, alíneas a), j) e l), do artigo 14.º, todos do Regulamento de Disciplina da Guarda, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o soldado n.º [número] - [nome], do Comando Territorial de Beja da Guarda Nacional Republicana.
 
 (Esta declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento).
 
-Comando-Geral da Guarda em Lisboa, 21 de Setembro de 2009. - O Director de Justiça e Disciplina, Libertário Poeiras Fróis, Ten. Cor. Inf.ª
+Comando-Geral da Guarda em Lisboa, 21 de Setembro de 2009. - O Director de Justiça e Disciplina, [nome], Ten. Cor. Inf.ª
 
 202682642

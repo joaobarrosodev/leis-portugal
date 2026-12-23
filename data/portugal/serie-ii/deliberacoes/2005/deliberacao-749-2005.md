@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 749/2005. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 6 de Maio de 2005:
 
-Raul de Matos César, assistente eventual de medicina física e reabilitação do Hospital de São Teotónio, S. A. - rescindido, a seu pedido, o contrato administrativo de provimento, a partir de 1 de Maio de 2005.
+[nome], assistente eventual de medicina física e reabilitação do Hospital de São Teotónio, S. A. - rescindido, a seu pedido, o contrato administrativo de provimento, a partir de 1 de Maio de 2005.
 
 16 de Maio de 2005. - O Administrador de Recursos Humanos, Luís Botelho.

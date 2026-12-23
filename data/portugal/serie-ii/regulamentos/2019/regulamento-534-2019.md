@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,7 +145,7 @@ h) Polidesportivo de Ar Livre
 
 i) Estádio Municipal
 
-j) Pavilhão David Correia de Andrade
+j) Pavilhão [nome]
 
 k) Pavilhão Desportivo de Santa Cruz da Trapa;
 
@@ -567,11 +569,11 @@ c) Fora destes horários para provas no âmbito de competições organizadas por
 
 2 - Os utilizadores deverão utilizar material desportivo adequado às instalações, nomeadamente calçado próprio, sendo proibido o uso de pítons de alumínio, ou qualquer outro material passível de danificar o piso.
 
-### CAPÍTULO XIV — Utilização do Pavilhão David Correia de Andrade
+### CAPÍTULO XIV — Utilização do Pavilhão [nome]
 
 ###### Artigo 44.º — Utilização
 
-À utilização do Pavilhão David Correia de Andrade é aplicado o disposto no capítulo V do presente regulamento, com as necessárias adaptações de acordo com as necessidades.
+À utilização do Pavilhão [nome] é aplicado o disposto no capítulo V do presente regulamento, com as necessárias adaptações de acordo com as necessidades.
 
 ### CAPÍTULO XV — Utilização do Pavilhão Desportivo de Santa Cruz da Trapa
 

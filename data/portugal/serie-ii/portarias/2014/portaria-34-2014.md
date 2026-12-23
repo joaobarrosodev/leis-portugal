@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ Quadro de oficiais PA
 
 Alferes graduados em tenente:
 
-TEN PA-OFI 134406-E, Vasco Rafael Rodrigues Nunes - CT.
+TEN PA-OFI [número], [nome] - CT.
 
-TEN PA-OFI 133516-C, Luís Miguel Ribeiro Louro Pinto - BA4
+TEN PA-OFI [número], [nome] - BA4
 
 2 - São colocados na respetiva lista de antiguidade, pela ordem indicada.
 

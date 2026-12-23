@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,19 +96,19 @@ validation:
 
 # Portaria n.º 650/2012
 
-Manda o Chefe do Estado-Maior da Armada, pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela Portaria 471/86, de 28 de agosto de 1986, abater ao efetivo do Corpo de Alunos da Escola Naval, e ingressar nos quadros permanentes de acordo com o n.º 1 do artigo 167.º, no posto de guarda-marinha da classe de Engenheiros Navais, a contar de 01 de outubro de 2012, de acordo com o artigo 213.º, ambos do Estatuto dos Militares das Forças Armadas (EMFAR), os seguintes aspirantes do Curso "D. Rodrigo de Sousa Coutinho":
+Manda o Chefe do Estado-Maior da Armada, pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela Portaria 471/86, de 28 de agosto de 1986, abater ao efetivo do Corpo de Alunos da Escola Naval, e ingressar nos quadros permanentes de acordo com o n.º 1 do artigo 167.º, no posto de guarda-marinha da classe de Engenheiros Navais, a contar de 01 de outubro de 2012, de acordo com o artigo 213.º, ambos do Estatuto dos Militares das Forças Armadas (EMFAR), os seguintes aspirantes do Curso "[nome]":
 
-24807 Manuel Dias Godinho.
+[número] [nome].
 
-20607 Gilberto Martinho Cerqueira Malheiro.
+[número] [nome].
 
-23907 Nuno Miguel Xavier Marques.
+[número] [nome].
 
-23207 Patrícia Margarida Soeiro Neto.
+[número] [nome].
 
 O ingresso produz efeitos remuneratórios no dia seguinte ao da publicação da presente portaria, nos termos do n.º 1 e n.º 3 do artigo 20.º-A da [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), de 30 de dezembro, aditado pela [Lei n.º 20/2012](https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023), de 14 de maio, ficando colocados na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-Estes militares, uma vez ingressados, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 24106 guarda-marinha da classe de Engenheiros Navais João Filipe Nogueira Penetra.
+Estes militares, uma vez ingressados, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] guarda-marinha da classe de Engenheiros Navais [nome].
 
 25-10-2012. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

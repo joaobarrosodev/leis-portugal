@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 2085/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 22 de Agosto de 2002:
 
-Ratificada a deliberação do conselho de administração de 26 de Junho de 2002, que autorizou a celebração de contrato de trabalho a termo certo com Cristina Maria Teixeira Mósca, ao abrigo do n.os 3 e 4 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aditado ao [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, por um período de três meses, para exercer funções de técnica de radiologia da carreira técnica de diagnóstico e terapêutica, com efeitos a partir de 17 de Junho de 2002. (Isento de visto do Tribunal de Contas.)
+Ratificada a deliberação do conselho de administração de 26 de Junho de 2002, que autorizou a celebração de contrato de trabalho a termo certo com [nome], ao abrigo do n.os 3 e 4 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aditado ao [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, por um período de três meses, para exercer funções de técnica de radiologia da carreira técnica de diagnóstico e terapêutica, com efeitos a partir de 17 de Junho de 2002. (Isento de visto do Tribunal de Contas.)
 
 3 de Outubro de 2002. - O Chefe da Repartição de Pessoal, António Martins da Silva.

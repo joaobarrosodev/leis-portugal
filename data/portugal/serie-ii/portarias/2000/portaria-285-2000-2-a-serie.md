@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Portaria n.º 285/2000 (2.ª série)
 
-Portaria n.º 285/2000 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior do Exército, nos termos do artigo 275.º do Código de Justiça Militar, nomear o tenente-general António Gabriel de Albuquerque Gonçalves para o cargo de vogal militar do Supremo Tribunal Militar que se encontra vago. A presente portaria produz efeitos a partir de 7 de Fevereiro de 2000. (Não carece de visto do Tribunal de Contas.)
+Portaria n.º 285/2000 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior do Exército, nos termos do artigo 275.º do Código de Justiça Militar, nomear o tenente-general [nome] para o cargo de vogal militar do Supremo Tribunal Militar que se encontra vago. A presente portaria produz efeitos a partir de 7 de Fevereiro de 2000. (Não carece de visto do Tribunal de Contas.)
 
 18 de Janeiro de 2000. - O Chefe do Estado-Maior-General das Forças Armadas, Gabriel Augusto do Espírito Santo, general. - O Chefe do Estado-Maior do Exército, António Eduardo Queiroz Maritns Barrento, general.

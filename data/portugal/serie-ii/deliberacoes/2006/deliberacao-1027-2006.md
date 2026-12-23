@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1027/2006
 
-Por deliberação do conselho de administração de 23 de Maio de 2006, José Pedro Nunes de Oliveira Cadilhe, assistente eventual de urologia, colocado no Hospital Distrital de Chaves, ao abrigo da alínea b) do n.º 1 do artigo 9.º do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, cessa funções a partir de 4 de Maio de 2006, a seu pedido.
+Por deliberação do conselho de administração de 23 de Maio de 2006, [nome], assistente eventual de urologia, colocado no Hospital Distrital de Chaves, ao abrigo da alínea b) do n.º 1 do artigo 9.º do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, cessa funções a partir de 4 de Maio de 2006, a seu pedido.
 
 16 de Junho de 2006. - O Presidente do Conselho de Administração, Amílcar Salomão Pires Salgado.

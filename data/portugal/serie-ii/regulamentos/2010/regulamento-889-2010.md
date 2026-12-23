@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -404,7 +406,7 @@ h) Emissão de pareceres de Florestação/Reflorestação.
 
 1 - O Departamento de Administração Geral (DAG), dirigido por um Director de Departamento, cargo de direcção intermédia de 1.º grau, tem por missão apoiar técnico-administrativamente as actividades desenvolvidas pelos Órgãos e Serviços Municipais.
 
-2 - Ao DAG compete:
+2 - [nome] compete:
 
 a) Assegurar a assessoria técnico-administrativa à Câmara Municipal;
 

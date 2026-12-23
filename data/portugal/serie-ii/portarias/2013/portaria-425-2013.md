@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3392524:por
 title: Portaria n.º 425/2013
 short_title: null
-summary: Promoção ao posto de MAJ do CAP PILAV 111615-A, Fernando Agostinho Almeida da Rocha
+summary: Promoção ao posto de MAJ do CAP PILAV [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Quadro de Oficiais PILAV
 
 Major:
 
-CAP PILAV Q 111615-A, Fernando Agostinho Almeida da Rocha - BA11
+CAP PILAV Q [número], [nome] - BA11
 
 Preenche vaga em aberto no respetivo quadro especial
 
@@ -118,6 +120,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-17 de junho de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+17 de junho de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207053572

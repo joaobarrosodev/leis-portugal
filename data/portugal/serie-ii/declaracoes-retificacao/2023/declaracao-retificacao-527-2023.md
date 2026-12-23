@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 527/2023
 
-Retifica o [Aviso (extrato) n.º 11479/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11479-2023-214315158), publicado no Diário da República, 2.ª série, n.º 114, de 14 de junho de 2023. Onde se lê «conclusão com sucesso de período experimental na categoria de assistente operacional de Paula Cristina Domingues Nogueira,» deve ler-se «conclusão com sucesso de período experimental na categoria de assistente técnica de Paula Cristina Domingues Nogueira,».
+Retifica o [Aviso (extrato) n.º 11479/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11479-2023-214315158), publicado no Diário da República, 2.ª série, n.º 114, de 14 de junho de 2023. Onde se lê «conclusão com sucesso de período experimental na categoria de assistente operacional de [nome],» deve ler-se «conclusão com sucesso de período experimental na categoria de assistente técnica de [nome],».
 
 21 de junho de 2023. - A Vereadora, Maria João Regalo.
 

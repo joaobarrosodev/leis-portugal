@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1977041:por
 title: Portaria n.º 73/2012
 short_title: null
-summary: Passagem à situação de reserva do MAJ TMMA 041945-B Alfredo Manuel Ventura Pires
+summary: Passagem à situação de reserva do MAJ TMMA [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,10 +100,10 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de Oficiais TMMA
 
-MAJ TMMA Q 041945-B, Alfredo Manuel Ventura Pires - IGFA
+MAJ TMMA Q [número], [nome] - IGFA
 
 Conta esta situação desde 30 de dezembro 2011
 
-2 de janeiro de 2012. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor Interino, José Alberto Fangueiro da Mata, COR/PILAV.
+2 de janeiro de 2012. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor Interino, [nome], COR/PILAV.
 
 205803045

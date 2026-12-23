@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,14 +92,14 @@ validation:
 
 # Deliberação n.º 1352/2005
 
-Deliberação n.º 1352/2005. - Por deliberação de 15 de Setembro de 2005 do conselho de administração do Hospital do Espírito Santo - Évora, foi constituída da seguinte forma, nos termos da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, a comissão de avaliação curricular para a progressão a assistente graduado de patologia clínica requerida pelo Dr. Rodrigo Manuel Louro Ramalho Gusmão:
+Deliberação n.º 1352/2005. - Por deliberação de 15 de Setembro de 2005 do conselho de administração do Hospital do Espírito Santo - Évora, foi constituída da seguinte forma, nos termos da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, a comissão de avaliação curricular para a progressão a assistente graduado de patologia clínica requerida pelo Dr. [nome]:
 
-Presidente - Dr. Luís Guilherme Sobreira Leal Pereira, assistente graduado de medicina interna do Hospital do Espírito Santo - Évora.
+Presidente - Dr. [nome], assistente graduado de medicina interna do Hospital do Espírito Santo - Évora.
 
 Vogais efectivos:
 
-Dr.ª Maria de Fátima Camacho Rosado Fonseca, chefe de serviço de patologia clínica do Hospital do Espírito Santo - Évora.
+Dr.ª [nome], chefe de serviço de patologia clínica do Hospital do Espírito Santo - Évora.
 
-Dr. António Manuel Santos Sousa, assistente graduado de medicina interna do Hospital do Espírito Santo - Évora.
+Dr. [nome], assistente graduado de medicina interna do Hospital do Espírito Santo - Évora.
 
 23 de Setembro de 2005. - O Administrador Hospitalar, José Hermano Cosinha.

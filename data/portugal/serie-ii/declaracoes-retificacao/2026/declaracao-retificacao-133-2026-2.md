@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Joaquim Manuel de Deus Catalão, presidente da Câmara Municipal de Almeirim, co
 
 [...]
 
-1.º Vogal Efetivo - Sofia Pereira Morgado, Técnico Superior, na Unidade de 3.º Grau de Educação, do Município de Almeirim, a qual substitui a Presidente do júri, nas suas faltas e impedimentos;
+1.º Vogal Efetivo - [nome], Técnico Superior, na Unidade de 3.º Grau de Educação, do Município de Almeirim, a qual substitui a Presidente do júri, nas suas faltas e impedimentos;
 
-2.º Vogal Efetivo - Hélia Cristina Pratas Lucrécio, Técnico Superior, Unidade de 3.º grau de Ação Social do Município de Almeirim;
+2.º Vogal Efetivo - [nome], Técnico Superior, Unidade de 3.º grau de Ação Social do Município de Almeirim;
 
-1.º Vogal Suplente - Lígia Tomé Rodrigues das Neves Maia, Técnico Superior, Unidade de 3.º grau de Ação Social do Município de Almeirim;
+1.º Vogal Suplente - [nome], Técnico Superior, Unidade de 3.º grau de Ação Social do Município de Almeirim;
 
-2.º Vogal Suplente - Carla Sofia Galão Lopes, Dirigente Intermédia na Unidade de 3.º grau de Educação e Serviços de Saúde do Município de Almeirim.»
+2.º Vogal Suplente - [nome], Dirigente Intermédia na Unidade de 3.º grau de Educação e Serviços de Saúde do Município de Almeirim.»
 
 deve ler-se:
 
@@ -114,13 +116,13 @@ deve ler-se:
 
 [...]
 
-1.ª Vogal efetiva - Hélia Cristina Partas Lucrécio - técnica superior, Unidade de 3.º Grau de Ação Social;
+1.ª Vogal efetiva - [nome] - técnica superior, Unidade de 3.º Grau de Ação Social;
 
-2.ª Vogal efetiva - Lígia Tomé Rodrigues das Neves Maia - técnica superior, Unidade de 3.º Grau de Ação Social;
+2.ª Vogal efetiva - [nome] - técnica superior, Unidade de 3.º Grau de Ação Social;
 
-1.ª Vogal suplente - Sofia Pereira Morgado - técnica superior, Unidade de 3.º Grau de Ação Social;
+1.ª Vogal suplente - [nome] - técnica superior, Unidade de 3.º Grau de Ação Social;
 
-2.ª Vogal suplente - Carla Sofia Galão Lopes - dirigente intermédia da Unidade de 3.º Grau de Educação e Serviços de Saúde do Município de Almeirim.»
+2.ª Vogal suplente - [nome] - dirigente intermédia da Unidade de 3.º Grau de Educação e Serviços de Saúde do Município de Almeirim.»
 
 5 de fevereiro de 2026. - O Presidente do Município, Joaquim Manuel de Deus Catalão.
 

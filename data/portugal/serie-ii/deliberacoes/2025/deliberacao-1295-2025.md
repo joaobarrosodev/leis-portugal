@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,78 +145,42 @@ SubUnidade UCE - gestão operacional sistemas de apoio Ações Coletivas e siste
 
 7.1 - Mantêm-se, a partir de 15 de janeiro, as nomeações nos respetivos cargos, para as Unidades e Subunidades abaixo identificadas, os seguintes elementos:
 
-Margarida Alexandra Themudo da Silva Santos Pinto Lopes - Secretaria Técnica da UID
+[nome] - Secretaria Técnica da UID
 
-Ana Isabel dos Santos Correia Alves - Secretária Técnica da UIE
+[nome] - Secretária Técnica da UIE
 
-Maria José de Carvalho Caçador Vivo - Secretária Técnica da UCE
+[nome] - Secretária Técnica da UCE
 
-José Manuel Agostinho Neves - Secretário Técnico da USI
+[nome] - Secretário Técnico da USI
 
-Teresa Maria Dionísio Tomé - Secretária Técnica da UGFM
+[nome] - Secretária Técnica da UGFM
 
-Francisco Jorge Samúdio Gomes Ramires - Secretário Técnico da UPCA
+[nome] - Secretário Técnico da UPCA
 
-Lourenço Carvalho Pinto Napierala Ovídio - Coordenador de Equipa de Projeto UC
+[nome] - Coordenador de Equipa de Projeto UC
 
-Cármen Sofia Vieira Lopes - Coordenadora de Equipa de Projeto da UGR
+[nome] - Coordenadora de Equipa de Projeto da UGR
 
-José Miguel Marques - Coordenador de Equipa de Projeto SubUIE
+[nome] - Coordenador de Equipa de Projeto SubUIE
 
-Ana Cristina Lucas Prudêncio - Coordenadora de Equipa de Projeto SubUCE
+[nome] - Coordenadora de Equipa de Projeto SubUCE
 
 7.2 - São exonerados de Secretário Técnico e Coordenadores de Equipa de Projeto para que estavam designados, os seguintes elementos:
 
-Ana Margarida Vieira Mouraz - a partir de 15 de janeiro;
+[nome] - a partir de 15 de janeiro;
 
-Nuno Miguel dos Santos Lourenço Lopes Amado - a partir da designação de Secretário Técnico para a UJCR;
+[nome] - a partir da designação de Secretário Técnico para a UJCR;
 
-Eugénia Maria Lucas Ribeiro - a partir da designação de Secretário Técnico para a UJCR.
+[nome] - a partir da designação de Secretário Técnico para a UJCR.
 
-7.3 - É designada como Secretária Técnica da UCAC, Isabel Maria Rufino Gaspar, com efeitos a partir de 15 de janeiro de 2025, cuja nota curricular consta em anexo a esta deliberação.
+7.3 - É designada como Secretária Técnica da UCAC, [nome], com efeitos a partir de 15 de janeiro de 2025, cuja nota curricular consta em anexo a esta deliberação.
 
 7.4 - A presente deliberação deve ser objeto de divulgação no Diário da República.
 
 4 de outubro de 2025. ― Pela Comissão Diretiva, Maria Alexandra dos Santos Vilela, presidente.
 
-## ANEXO — Nota curricular de Isabel Maria Rufino Gaspar
+## ANEXO — Nota curricular de [nome]
 
-I - Dados pessoais:
-
-Nome: Isabel Maria Rufino Gaspar;
-
-Data de nascimento: [data].
-
-II - Habilitações académicas:
-
-2020 - Pós-Graduação Gestão e Controlo Financeiro e Orçamental pela NOVA IMS Information Management School.
-
-1996 - Licenciatura em Organização e Gestão de Empresas pelo Instituto Superior de Ciências do Trabalho e da Empresa (ISCTE).
-
-III - Atividade profissional:
-
-Desde 1 de outubro de 2024 - Técnica Superior no Mapa de Pessoal do Programa Mar 2030 - integrado no Portugal 2030;
-
-De 21 de maio de 2023 a 30 de setembro de 2024 - Secretária Técnica responsável pela Unidade de Compliance, e Controlo do Programa Temático Inovação e Transição Digital - PITD-COMPETE 2030, integrado no Portugal 2030;
-
-De 28 de maio de 2015 a 21 de maio de 2023-Secretária Técnica responsável pela área de auditoria e controlo do Programa Operacional Competitividade e Internacionalização (POCI/COMPETE 2020), integrado no Portugal 2020 (2014/2020);
-
-De 1 de outubro de 2012 a 27 de maio de 2015 - Secretária Técnica responsável pela área de Gestão e Controlo Interno do Programa Operacional Fatores de Competitividade (POFC/COMPETE), integrado no QREN (2007/2013);
-
-De 1 de outubro de 2008 a 30 de setembro de 2012-Secretária Técnica responsável pela área do Controlo Interno do Programa Operacional Fatores de Competitividade (POFC/COMPETE), integrado no QREN (2007/2013);
-
-De 1 de julho de 2001 a 30 de setembro de 2008 - Assessora da Área de Coordenação Sectorial do Comércio e Serviços, desempenhando funções de apoio e coordenação técnica no Gabinete de Gestão do Programa de Incentivos à Modernização da Economia (PRIME), anterior Programa Operacional da Economia (POE), integrado no QCA III (2000/2006);
-
-De 1 de setembro de 1996 a 30 de junho de 2001 - Pertencente à Estrutura de Apoio Técnico da Intervenção Operacional do Comércio e Serviços (IOCS) - Ministério da Economia, com as categorias de assessora e técnica superior, desempenhando funções ao nível do apoio e coordenação técnica ao Gestor da IOCS, integrado no QCA II (1994/1999);
-
-De 1 de junho de 1996 a 31 de agosto de 1996 - Consultora na empresa FITAGEST II, L.da com funções na área da análise técnico-financeira de projetos de investimento.
-
-IV - Outras atividades:
-
-De 1999 a 2001 - Secretária da Mesa da Assembleia Geral da Sociedade Instaladora dos Mercados Abastecedores, S.A (SIMAB, S. A.);
-
-De 1 de outubro de 1996 a 31 de julho de 1997 - Assistente Estagiária do ISCTE - Instituto Superior de Ciências do Trabalho e da Empresa, na área de Métodos Quantitativos, lecionando as disciplinas de Matemática (1.º e 2.º Anos) e Investigação Operacional (3.º Ano);
-
-Contabilista Certificada inscrita com o n.º 2143 na Ordem dos Contabilistas Certificados; Membro n.º 5185 da Ordem dos Economistas.
+[…]
 
 319632962

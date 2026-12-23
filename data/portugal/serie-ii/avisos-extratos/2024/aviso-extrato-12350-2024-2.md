@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ As parcelas a expropriar, necessárias à execução do mencionado empreendiment
 
 De acordo com o Plano Diretor Municipal de Pampilhosa da Serra, as parcelas a expropriar estão integradas em Estrutura Ecológica Municipal, Estrutura Ecológica Municipal - Linhas de Água, em Limite da Área de Intervenção do POA de Cabril, Bouçã e Santa Luzia, em Solo Rural - Espaços Agrícolas, em Solo Rural - Espaços Florestais de Produção, em Solo Rural - Espaços Florestais de Proteção, em Solo Rural - Espaços Florestais de Produção Condicionada, em Recursos Hídricos - Leitos dos Cursos de Água e Faixa de Proteção, em Recursos Hídricos - Albufeiras, Cursos de Água Navegáveis ou Flutuáveis à Faixa de Proteção, em Recursos Hídricos - Zona Reservada das Albufeiras do Cabril e Santa Luzia, em Recursos Hídricos - Zona de Proteção das Albufeiras do Cabril e Santa Luzia, na Reserva Ecológica Nacional - Albufeiras, na Reserva Ecológica Nacional - Faixa de Proteção às Albufeiras, na Reserva Ecológica Nacional - Leitos dos Cursos de Água, na Reserva Ecológica Nacional - Áreas com Risco de Erosão, e na Reserva Agrícola Nacional.
 
-A previsão do montante máximo dos encargos a suportar com as expropriações atrás referidas é de 30.326,00 € (trinta mil, trezentos e vinte e seis euros), encontrando-se asseguradas as dotações orçamentais para o pagamento das indemnizações a apurar na rubrica orçamental 0102 06020305 2021/2039.
+A previsão do montante máximo dos encargos a suportar com as expropriações atrás referidas é de 30.326,00 € (trinta mil, trezentos e vinte e seis euros), encontrando-se asseguradas as dotações orçamentais para o pagamento das indemnizações a apurar na rubrica orçamental 0102 [número]/2039.
 
 20 de maio de 2024. - O Presidente da Câmara Municipal de Pampilhosa da Serra, Jorge Alves Custódio.
 

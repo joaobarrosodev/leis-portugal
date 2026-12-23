@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 474/2003. - Por deliberação de 8 de Janeiro de 2003 do conselho de administração do Hospital de Pedro Hispano, S. A.:
 
-Fernando Jesus Silva Carreira, chefe de serviço de urologia - concedido, a partir de 1 de Março de 2003, o regime de exclusividade, com o horário de quarenta e duas horas semanais. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], chefe de serviço de urologia - concedido, a partir de 1 de Março de 2003, o regime de exclusividade, com o horário de quarenta e duas horas semanais. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 10 de Março de 2003. - A Administradora, Cristina Fiúza Branco.

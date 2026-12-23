@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Deliberação n.º 2/2003. - Por despacho do presidente do Conselho Superior dos Tribunais Administrativos e Fiscais de 18 de Julho de 2002, ratificado por deliberação deste Conselho de 7 de Outubro de 2002:
 
-Dr.ª Anabela Ferreira Alves e Russo, juíza de direito, a exercer funções na 13.ª Vara Cível de Lisboa - nomeada, em comissão permanente de serviço, juíza do Tribunal Administrativo de Círculo de Lisboa.
+Dr.ª [nome], juíza de direito, a exercer funções na 13.ª Vara Cível de Lisboa - nomeada, em comissão permanente de serviço, juíza do Tribunal Administrativo de Círculo de Lisboa.
 
 (Prazo para a posse - cinco dias.) (Isento de fiscalização prévia do Tribunal de Contas.)
 

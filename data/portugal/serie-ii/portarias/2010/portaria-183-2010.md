@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3054372:por
 title: Portaria n.º 183/2010
 short_title: null
-summary: Graduação em tenente RC do alferes SAR RC NIM 01907297, António Dias
+summary: Graduação em tenente RC do alferes SAR RC NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Manda S. Ex.ª o Chefe de Estado-Maior do Exército Graduar ao Posto de Tenente desde 16Set09, nos termos da alínea a) do N.º 1 do Artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, o Alferes Graduado a seguir mencionado:
 
-ALF SAR RC NIM 01907297, António Joaquim Pinto Dias - RI 19.
+ALF SAR RC NIM [número], [nome] - RI 19.
 
 Por subdelegação do Exmo. Major General DARH, após subdelegação do Exmo. Tenente General AGE, por delegação de S. Ex.ª o General CEME.
 

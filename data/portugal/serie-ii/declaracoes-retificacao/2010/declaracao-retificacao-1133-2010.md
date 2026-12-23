@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1133/2010
 
-Por ter sido indevidamente publicado no Diário da República, 2.ª série, n.º 107, de 2 de Junho de 2010, através do aviso n.º 11017/2010, rectifica-se que onde se lê «tendo em vista o preenchimento de 40 (quarenta) postos de trabalho» deve ler-se «tendo em vista o preenchimento de 20 postos de trabalho», na referência A - Sector alimentar, onde se lê «Vinte e quatro postos de trabalho», deve ler-se «Sete postos de trabalho», na referência B - Sector de alojamento, onde se lê «Dezasseis postos de trabalho» deve ler-se «Treze postos de trabalho», na referência B 1, onde se lê «(3)» deve ler-se «(2)», na referência B 3, onde se lê «(5)» deve ler-se «(3)» e, na composição do júri, onde se lê «1.º Vogal - Ana Lúcia Sousa Fortunato, técnica superior da DSRH/IPL.» deve ler-se «1.º vogal - Úrsula Valente Salvadinho, coordenadora técnica da DSRH/IPL.».
+Por ter sido indevidamente publicado no Diário da República, 2.ª série, n.º 107, de 2 de Junho de 2010, através do aviso n.º 11017/2010, rectifica-se que onde se lê «tendo em vista o preenchimento de 40 (quarenta) postos de trabalho» deve ler-se «tendo em vista o preenchimento de 20 postos de trabalho», na referência A - Sector alimentar, onde se lê «Vinte e quatro postos de trabalho», deve ler-se «Sete postos de trabalho», na referência B - Sector de alojamento, onde se lê «Dezasseis postos de trabalho» deve ler-se «Treze postos de trabalho», na referência B 1, onde se lê «(3)» deve ler-se «(2)», na referência B 3, onde se lê «(5)» deve ler-se «(3)» e, na composição do júri, onde se lê «1.º Vogal - [nome], técnica superior da DSRH/IPL.» deve ler-se «1.º vogal - [nome], coordenadora técnica da DSRH/IPL.».
 
 2 de Junho de 2010. - O Presidente, Nuno André Oliveira Mangas Pereira.
 

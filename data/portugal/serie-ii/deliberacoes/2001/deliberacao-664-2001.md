@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,7 +162,7 @@ f) Entrevista individual [sobretudo para apreciação dos aspectos referidos nas
 
 Caso se mantenham vagas por preencher, após a primeira seriação, poderá ser aberto, para este conjunto de vagas, um segundo período de candidaturas, que será igualmente divulgado.
 
-1.1 - Local de entrega da candidatura - Universidade da Madeira, Sector Académico, Rua do Castanheiro, 9000 Funchal (telefone: 291209444; fax: 291209440).
+1.1 - Local de entrega da candidatura - Universidade da Madeira, Sector Académico, Rua do Castanheiro, 9000 Funchal (telefone: [número]; fax: [número]).
 
 2 - Documentos necessários para a inscrição/matrícula:
 

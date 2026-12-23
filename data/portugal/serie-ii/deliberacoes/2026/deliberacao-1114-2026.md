@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ validation:
 
 Ao abrigo dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e no uso da faculdade de subdelegação conferida pela [Deliberação n.º 954/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/954-2026-1162133499), do Conselho Diretivo do Instituto Nacional de Estatística, I. P., publicada no Diário da República, 2.ª série, n.º 165, de 26 de agosto de 2026, os abaixo-assinados determinam o seguinte:
 
-1 - Paulo Jorge da Conceição Henriques, Diretor-Adjunto do Departamento de Administração Financeira e Patrimonial, subdelega no Diretor do Serviço de Logística, José Júlio da Costa Robalo, a competência para autorizar despesas correntes inscritas no orçamento de funcionamento, até ao montante de 2 500,00 €, acrescido de IVA à taxa legal em vigor, por despesa.
+1 - [nome], Diretor-Adjunto do Departamento de Administração Financeira e Patrimonial, subdelega no Diretor do Serviço de Logística, [nome], a competência para autorizar despesas correntes inscritas no orçamento de funcionamento, até ao montante de 2 500,00 €, acrescido de IVA à taxa legal em vigor, por despesa.
 
-2 - Ana Maria Fortuna Andrade, Diretora-Adjunta do Departamento de Recursos Humanos, subdelega no Diretor do Serviço de Recursos Humanos, Rui Filipe Vieira Pedroso Pimenta, as seguintes competências:
+2 - [nome], Diretora-Adjunta do Departamento de Recursos Humanos, subdelega no Diretor do Serviço de Recursos Humanos, [nome], as seguintes competências:
 
 a) Autorizar as dispensas de trabalho para efeitos de amamentação e aleitação;
 
@@ -106,13 +108,13 @@ b) Autorizar, a título excecional, as despesas de táxi efetuadas em deslocaç�
 
 c) Qualificar os acidentes de serviço e autorizar o processamento das respetivas despesas.
 
-3 - Paulo de Jesus Saraiva dos Santos, Diretor do Departamento de Recolha e Gestão de Dados, subdelega:
+3 - [nome], Diretor do Departamento de Recolha e Gestão de Dados, subdelega:
 
-a) Na Diretora-Adjunta do Departamento de Recolha e Gestão de Dados, Sofia Isabel Sales Grade Reis Rodrigues; no Delegado da Delegação do Porto, António Pedro Mendonça Martins Remelhe; no Delegado da Delegação de Coimbra, Paulo José Gomes Brito; no Delegado da Delegação de Évora, Gilberto Inácio Cavaco e no Delegado da Delegação de Faro, Nuno Brito Simões Vasco, a competência para assinar, alterar e rescindir contratos de prestação de serviços a celebrar com entrevistadores e recenseadores, prevista no n.º 4 da [Deliberação n.º 954/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/954-2026-1162133499), em todo o território nacional;
+a) Na Diretora-Adjunta do Departamento de Recolha e Gestão de Dados, [nome]; no Delegado da Delegação do Porto, [nome]; no Delegado da Delegação de Coimbra, [nome]; no Delegado da Delegação de Évora, [nome] e no Delegado da Delegação de Faro, [nome], a competência para assinar, alterar e rescindir contratos de prestação de serviços a celebrar com entrevistadores e recenseadores, prevista no n.º 4 da [Deliberação n.º 954/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/954-2026-1162133499), em todo o território nacional;
 
-b) Na Diretora-Adjunta do Departamento de Recolha e Gestão de Dados, Sofia Isabel Sales Grade Reis Rodrigues a instrução dos processos de contraordenação estatística e para a prática dos atos instrutórios necessários à respetiva tramitação, prevista no n.º 5 da [Deliberação n.º 954/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/954-2026-1162133499);
+b) Na Diretora-Adjunta do Departamento de Recolha e Gestão de Dados, [nome] a instrução dos processos de contraordenação estatística e para a prática dos atos instrutórios necessários à respetiva tramitação, prevista no n.º 5 da [Deliberação n.º 954/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/954-2026-1162133499);
 
-c) Na Diretora do Núcleo de Comunicação às Empresas do Departamento de Recolha e Gestão de Dados, Glória Jesus Santos Carrilho, a competência para a assinatura de atos relativos à instrução dos processos de contraordenação estatística, designadamente:
+c) Na Diretora do Núcleo de Comunicação às Empresas do Departamento de Recolha e Gestão de Dados, [nome], a competência para a assinatura de atos relativos à instrução dos processos de contraordenação estatística, designadamente:
 
 i) Notificações dos processos de contraordenação estatística e respetivo expediente;
 

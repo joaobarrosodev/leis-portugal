@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 405/2023](https://diariodar
 
 No ponto 16 do referido aviso, onde se lê:
 
-«Nos termos e para os efeitos previstos na alínea c) do n.º 1 do artigo 4.º, da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, torna -se público que por Despacho do Sr. Presidente Ricardo Rio, datado de 22 de novembro de 2022, foi designado o licenciado António da Silva Correia, em comissão de serviço pelo período de três anos, com efeitos a 1 de janeiro de 2023, como Chefe de Divisão do Arquivo Municipal no cargo de Direção Intermédia de 2.º grau, por possuir a competência e o perfil exigido, vasta e comprovada aptidão e experiência profissional.»
+«Nos termos e para os efeitos previstos na alínea c) do n.º 1 do artigo 4.º, da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, torna -se público que por Despacho do Sr. Presidente [nome], datado de 22 de novembro de 2022, foi designado o licenciado [nome], em comissão de serviço pelo período de três anos, com efeitos a 1 de janeiro de 2023, como Chefe de Divisão do Arquivo Municipal no cargo de Direção Intermédia de 2.º grau, por possuir a competência e o perfil exigido, vasta e comprovada aptidão e experiência profissional.»
 
 deve ler-se:
 
-«Nos termos e para os efeitos previstos na alínea c) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que por Despacho do presidente Ricardo Rio, datado de 22 de novembro de 2022, foi designado o licenciado Porfírio António da Silva Correia, em comissão de serviço pelo período de três anos, com efeitos a 1 de janeiro de 2023, como chefe de divisão do Arquivo Municipal no cargo de direção intermédia de 2.º grau, por possuir a competência e o perfil exigido, vasta e comprovada aptidão e experiência profissional.»
+«Nos termos e para os efeitos previstos na alínea c) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que por Despacho do presidente [nome], datado de 22 de novembro de 2022, foi designado o licenciado [nome], em comissão de serviço pelo período de três anos, com efeitos a 1 de janeiro de 2023, como chefe de divisão do Arquivo Municipal no cargo de direção intermédia de 2.º grau, por possuir a competência e o perfil exigido, vasta e comprovada aptidão e experiência profissional.»
 
 11 de janeiro de 2023. - A Vice-Presidente e Vereadora do Pelouro dos Recursos Humanos, Dr.ª Maria do Sameiro Macedo Araújo.
 

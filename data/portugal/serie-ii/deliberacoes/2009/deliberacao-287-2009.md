@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E.P.E., datada de 23 de Dezembro de 2008, foram nomeados por urgente conveniência de serviço com efeitos a 31 de Dezembro de 2008, na categoria de Técnico Profissional Principal, escalão 1, índice 238precedente concurso n.º 06/08, Interno de Acesso Limitado para provimento de cinco lugares na categoria de Técnico Profissional Principal da carreira de Secretária - Recepcionista, do quadro residual de pessoal do Hospital do Barlavento Algarvio, aprovado por Portaria n.º 375/03, publicada no Diário da República n.º 77, 2.ª série de 1 de Abril:
 
-Julieta da Glória Gonçalves.
+[nome].
 
-Sílvia da Conceição Afonso Mitelo Rodrigues.
+[nome].
 
-Carla Cristina Gonçalves Nobre.
+[nome].
 
-Maria Irene Sousa Horta Messias.
+[nome].
 
-Sandra Isabel Rodrigues Boto Duarte.
+[nome].
 
 (Isento de Fiscalização Prévia do Tribunal de Contas.)
 

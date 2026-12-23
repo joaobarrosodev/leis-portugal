@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:836630775:por
 title: Portaria n.º 51/2024
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional, 2.ª classe, ao Capitão-de-Fragata Paulo César Mosca Rodrigues
+summary: Louva e concede a Medalha da Defesa Nacional, 2.ª classe, ao Capitão-de-Fragata [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,21 +88,21 @@ validation:
 
 # Portaria n.º 51/2024
 
-Louvo, por proposta do diretor-geral de Recursos da Defesa Nacional, o 067790 Capitão-de-Fragata, Serviço Especial, Paulo César Mosca Rodrigues, pela elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais demonstradas, ao longo dos últimos cinco anos, nas funções que lhe foram confiadas na Comissão de Educação Física e Desporto Militar.
+Louvo, por proposta do diretor-geral de Recursos da Defesa Nacional, o [número] Capitão-de-Fragata, Serviço Especial, [nome], pela elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais demonstradas, ao longo dos últimos cinco anos, nas funções que lhe foram confiadas na Comissão de Educação Física e Desporto Militar.
 
 Dotado de elevado sentido de responsabilidade, lealdade e disponibilidade, merecedor da consideração e estima de todos os que com ele privam, cumpriu exemplarmente todas as tarefas que lhe estão atribuídas.
 
-No decorrer das suas funções de vogal da Comissão de Educação Física e Desporto Militar, o contributo do Capitão-de-Fragata Paulo Rodrigues foi particularmente determinante no apoio e acompanhamento das competições desportivas militares assim como na colaboração com as várias entidades organizadoras, nacionais e internacionais, tendo desenvolvido um trabalho eficaz e de grande qualidade, cujo sucesso enaltece as mulheres e os homens que integram o desporto militar na defesa nacional.
+No decorrer das suas funções de vogal da Comissão de Educação Física e Desporto Militar, o contributo do Capitão-de-Fragata [nome] foi particularmente determinante no apoio e acompanhamento das competições desportivas militares assim como na colaboração com as várias entidades organizadoras, nacionais e internacionais, tendo desenvolvido um trabalho eficaz e de grande qualidade, cujo sucesso enaltece as mulheres e os homens que integram o desporto militar na defesa nacional.
 
 Merece particular destaque o seu indelével cunho na organização da missão portuguesa ao 24.º Campeonato Mundial Militar de Triatlo, realizado em França, em maio de 2023, no qual foi conquistada a primeira medalha de ouro do presente século em competições internacionais de desporto militar.
 
 De assinalar o trabalho prestado nas comissões técnicas das diversas modalidades desportivas, como a elaboração de regulamentação de diversas competições, acautelando a sua proximidade aos regulamentos vigentes, quer nas respetivas federações desportivas, quer no Conselho Internacional do Desporto Militar, e para o qual demonstrou conhecimentos sólidos a nível da sua formação militar e técnica, imprimindo um contributo genuíno e líquido para o sistema desportivo nacional.
 
-O Capitão-de-Fragata Paulo Rodrigues contribuiu, ainda, para a edificação e manutenção do acervo histórico de mais de 60 anos da Comissão de Educação Física e Desporto Militar, salvaguardando a memória de todos os que têm colaborado e participado em competições desportivas militares, no âmbito das Forças Armadas e das Forças de Segurança.
+O Capitão-de-Fragata [nome] contribuiu, ainda, para a edificação e manutenção do acervo histórico de mais de 60 anos da Comissão de Educação Física e Desporto Militar, salvaguardando a memória de todos os que têm colaborado e participado em competições desportivas militares, no âmbito das Forças Armadas e das Forças de Segurança.
 
-Pelas razões expostas, manifesto o meu reconhecimento público pelas excecionais qualidades pessoais e profissionais evidenciadas no desempenho das suas funções pelo Capitão-de-Fragata Paulo César Mosca Rodrigues, que tem contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas razões expostas, manifesto o meu reconhecimento público pelas excecionais qualidades pessoais e profissionais evidenciadas no desempenho das suas funções pelo Capitão-de-Fragata [nome], que tem contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea b) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e da Medalha Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha da Defesa Nacional, de 2.ª classe, ao Capitão-de-Fragata, Serviço Especial, Paulo César Mosca Rodrigues.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto nos artigos 25.º e 26.º e na alínea b) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e da Medalha Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha da Defesa Nacional, de 2.ª classe, ao Capitão-de-Fragata, Serviço Especial, [nome].
 
 11 de dezembro de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

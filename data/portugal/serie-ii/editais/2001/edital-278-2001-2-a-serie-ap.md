@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -667,9 +669,9 @@ Avenida do Dr. Germano Vieira.
 
 Zona 3
 
-A zona 3, localizada na freguesia de Gemunde, será limitada pela Via Engenheiro Belmiro Mendes de Azevedo, Rua do Bairro, Rua do Engenheiro Frederico Ulrich, Rua do Professor Elísio de Moura, Avenida do Bairro, Rua da Estação e Rua de Augusto Nogueira da Silva.
+A zona 3, localizada na freguesia de Gemunde, será limitada pela Via Engenheiro [nome], Rua do Bairro, Rua do Engenheiro Frederico Ulrich, Rua do Professor Elísio de Moura, Avenida do Bairro, Rua da Estação e Rua de Augusto Nogueira da Silva.
 
-Nesta, serão instalados parquímetros colectivos no seguinte arruamento - Via do Engenheiro Belmiro Mendes de Azevedo.
+Nesta, serão instalados parquímetros colectivos no seguinte arruamento - Via do Engenheiro [nome].
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2001/07/158084000/0004000048.pdf)
 

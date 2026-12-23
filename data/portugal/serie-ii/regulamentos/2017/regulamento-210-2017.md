@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -344,6 +346,6 @@ d) Utilizar o equipamento de registo segundo as informações da estrutura orgâ
 
 O presente Regulamento entra em vigor no dia seguinte à sua publicação
 
-22 de março de 2017. - O Juiz Secretário, Carlos Castelo Branco.
+22 de março de 2017. - O Juiz Secretário, [nome].
 
 310388464

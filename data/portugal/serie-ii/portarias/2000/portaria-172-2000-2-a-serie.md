@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Portaria n.º 172/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o sargento em seguida mencionado tenha a situação que lhe vai indicada:
 
-1SAR SS/MED NIM 08130687, Luís Miguel Janeiro Mós do HMP - abatido ao quadro permanente, nos termos da alínea d) do n.º 1 do artigo 171.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 23 de Outubro de 1999.
+1SAR SS/[nome] [número], [nome] - abatido ao quadro permanente, nos termos da alínea d) do n.º 1 do artigo 171.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 23 de Outubro de 1999.
 
 30 de Novembro de 1999. - O Chefe do Estado-Maior do Exército, António Eduardo Queiroz Martins Barrento, general.

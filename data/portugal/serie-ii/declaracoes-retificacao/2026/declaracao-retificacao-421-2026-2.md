@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ Por ter sido publicado com inexatidão o Despacho n.º 6116/2026, no Diário da 
 
 Onde se lê:
 
-«Sumário: Conclusão do período experimental do contrato de trabalho em funções públicas por tempo indeterminado, celebrado com Carlos Filipe Rios Santos.
+«Sumário: Conclusão do período experimental do contrato de trabalho em funções públicas por tempo indeterminado, celebrado com [nome].
 
-Torna-se público que foi concluído com sucesso o período experimental do contrato de trabalho em funções públicas por tempo indeterminado, celebrado com Carlos Filipe Rios Santos, no âmbito de procedimento concursal, [...]»
+Torna-se público que foi concluído com sucesso o período experimental do contrato de trabalho em funções públicas por tempo indeterminado, celebrado com [nome], no âmbito de procedimento concursal, [...]»
 
 deve ler-se:
 
-«Sumário: Conclusão do período experimental do contrato de trabalho em funções públicas por tempo indeterminado celebrado com Carlos Filipe Ferreira Rios Santos Rocha.
+«Sumário: Conclusão do período experimental do contrato de trabalho em funções públicas por tempo indeterminado celebrado com [nome].
 
-Torna-se público que foi concluído com sucesso o período experimental do contrato de trabalho em funções públicas por tempo indeterminado celebrado com Carlos Filipe Ferreira Rios Santos Rocha, no âmbito de procedimento concursal, [...]»
+Torna-se público que foi concluído com sucesso o período experimental do contrato de trabalho em funções públicas por tempo indeterminado celebrado com [nome], no âmbito de procedimento concursal, [...]»
 
 13 de maio de 2026. - A Administradora do Instituto Politécnico de Viseu, Carla Arminda Resende Coimbra.
 

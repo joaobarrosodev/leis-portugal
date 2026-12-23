@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:897660867:por
 title: Despacho (extrato) n.º 13909/2024
 short_title: null
-summary: Nomeação do escrivão de direito Carlos Manuel Gonçalves Marques como secretário de inspeção no Conselho Superior
-  da Magistratura.
+summary: Nomeação do escrivão de direito [nome] como secretário de inspeção no Conselho Superior da Magistratura.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,8 +84,8 @@ validation:
 
 # Despacho (extrato) n.º 13909/2024
 
-Por despacho do Ex.mo Senhor Vice-Presidente Conselho Superior da Magistratura, de 15 de novembro de 2024, no uso de competência delegada, foi o Escrivão de Direito Carlos Manuel Gonçalves Marques, nomeado em comissão de serviço, para exercer funções de Secretário de Inspeção no Conselho Superior da Magistratura, com efeitos a 1 de fevereiro de 2024.
+Por despacho do Ex.mo Senhor Vice-Presidente Conselho Superior da Magistratura, de 15 de novembro de 2024, no uso de competência delegada, foi o Escrivão de Direito [nome], nomeado em comissão de serviço, para exercer funções de Secretário de Inspeção no Conselho Superior da Magistratura, com efeitos a 1 de fevereiro de 2024.
 
-15 de novembro de 2024. - A Juíza Secretária do Conselho Superior da Magistratura, Ana Cristina Dias Chambel Matias.
+15 de novembro de 2024. - A Juíza Secretária do Conselho Superior da Magistratura, [nome].
 
 318367548

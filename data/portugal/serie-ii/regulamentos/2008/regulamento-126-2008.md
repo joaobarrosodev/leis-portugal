@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -318,7 +320,7 @@ A requisição de documentos ao Arquivo é efectuada através do preenchimento d
 
 ###### Artigo 28.º
 
-1 - A consulta pública de documentos em arquivo, seja qual for a sua idade, efectua-se na Biblioteca Municipal - Arquivo Histórico, localizados na Casa-Museu Braancamp Freire, Rua Braancamp Freire, 2000 - 094 Santarém.
+1 - A consulta pública de documentos em arquivo, seja qual for a sua idade, efectua-se na Biblioteca Municipal - Arquivo Histórico, localizados na Casa-Museu [nome], Rua Braancamp Freire, 2000 - 094 Santarém.
 
 2 - Cabe aos serviços do arquivo corrente e intermédio assegurar a transferência temporária da documentação para esse espaço, bem como a sua recolha findo o período de consulta.
 

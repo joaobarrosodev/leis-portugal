@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ O presente Regulamento foi publicado no Diário da República, 2.ª série, n.º
 
 De seguida apresenta-se o Anexo I e apenas os artigos que foram revistos, mantendo-se os restantes sem alteração.
 
-30 de Janeiro de 2009. - Pela Câmara, Francisco Moita Flores.
+30 de Janeiro de 2009. - Pela Câmara, [nome].
 
 ## ANEXO I — Regulamento de Obras e Trabalhos na Via Pública, Construção, Instalação, Uso e Conservação de Infra-Estruturas no Município de Santarém
 

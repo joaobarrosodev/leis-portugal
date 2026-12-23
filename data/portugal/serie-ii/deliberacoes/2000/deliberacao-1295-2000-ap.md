@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 1295/2000 - AP. - Por deliberações do conselho de administração deste Centro Hospitalar de 27 de Junho de 2000:
 
-Acúrsio Almeida Mesquita Marcos e Maria Júlia de Carvalho Caldas - nomeados técnicos especialistas, área de cardiopneumografia, escalão 2, por urgente conveniência de serviço, com efeitos a 27 de Junho de 2000.
+[nome] - nomeados técnicos especialistas, área de cardiopneumografia, escalão 2, por urgente conveniência de serviço, com efeitos a 27 de Junho de 2000.
 
-Américo Mário Santos Macedo - nomeado técnico especialista de 1.ª classe, área de radiologia, escalão 3, por urgente conveniência de serviço, com efeitos a 27 de Junho de 2000.
+[nome] - nomeado técnico especialista de 1.ª classe, área de radiologia, escalão 3, por urgente conveniência de serviço, com efeitos a 27 de Junho de 2000.
 
-Helena Maria Correia Pinho Coelho Amaro - nomeada técnica principal, área de anatomia patológica, citológica e tanatológica, escalão 2.
+[nome] - nomeada técnica principal, área de anatomia patológica, citológica e tanatológica, escalão 2.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

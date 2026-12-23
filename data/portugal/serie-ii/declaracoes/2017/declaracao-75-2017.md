@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 Alteração por adaptação do Plano Diretor Municipal de Avis
 
-Nuno Paulo Augusto da Silva, Presidente da Câmara Municipal de Avis, em cumprimento do disposto no n.º 3, do artigo 121.º, do Regime Jurídico dos Instrumentos de Gestão Territorial, publicado pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, torna público que a Câmara Municipal, na sua reunião ordinária realizada em 24 de maio de 2017, deliberou aprovar a alteração por adaptação ao Plano Diretor Municipal e emitir a presente declaração, para a transposição das normas dos Planos de Ordenamento das Albufeiras de Maranhão e de Montargil, planos especiais aprovados respetivamente pela [Resolução do Conselho de Ministros n.º 117/99](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/117-1999-672379), publicado na 1.ª série-B, n.º 233, do Diário da República, de 6 de outubro de 1999 e [Resolução do Conselho de Ministros n.º 94/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/94-2002-369412), publicado na 1.ª série-B, n.º 106, do Diário da República, de 8 de maio de 2002.
+Nuno Paulo Augusto da Silva, Presidente da Câmara Municipal de Avis, em cumprimento do disposto no n.º 3, do artigo 121.º, do Regime Jurídico dos Instrumentos de Gestão Territorial, publicado pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, torna público que a Câmara Municipal, na sua reunião ordinária realizada em 24 de maio de 2017, deliberou aprovar a alteração por adaptação ao Plano Diretor Municipal e emitir a presente declaração, para a transposição das normas dos Planos de Ordenamento das Albufeiras de [nome], planos especiais aprovados respetivamente pela [Resolução do Conselho de Ministros n.º 117/99](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/117-1999-672379), publicado na 1.ª série-B, n.º 233, do Diário da República, de 6 de outubro de 1999 e [Resolução do Conselho de Ministros n.º 94/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/94-2002-369412), publicado na 1.ª série-B, n.º 106, do Diário da República, de 8 de maio de 2002.
 
 Com a transposição das normas dos respetivos Planos de Ordenamento são introduzidas as correspondentes alterações ao regulamento do PDM de Avis e republicadas as suas Plantas de Ordenamento e de Condicionantes à escala 1:25000.
 
@@ -339,7 +341,7 @@ a) UG1 - Núcleo do Clube Náutico - é permitida a remodelação, beneficiaçã
 
 b) A UG 2 - Núcleo Turístico da Cortesia - corresponde à área regulamentada pelo Plano de Pormenor da Herdade da Cortesia;
 
-c) A UG3 - Núcleo turístico de Fonte Ferreira - obedece ao cumprimento das seguintes disposições:
+c) A UG3 - Núcleo turístico de [nome] - obedece ao cumprimento das seguintes disposições:
 
 c.1) Índice de construção máximo (referido à totalidade da área da UG) e tendo em conta a ocupação já existente é 0,015;
 
@@ -355,7 +357,7 @@ c.6) Materiais de revestimento que garantam uma correta integração paisagísti
 
 c.7) Na margem da albufeira abrangida pela UG poderão ainda localizar-se zonas de acostagem e amarração de apoio à navegação, devendo o seu número e localização ser devidamente justificados no âmbito de plano de pormenor ou projeto.
 
-d) UG4 - Núcleo Turístico de Carapeta - obedece ao cumprimento das seguintes disposições:
+d) UG4 - Núcleo Turístico [nome] - obedece ao cumprimento das seguintes disposições:
 
 d.1) Índice de construção máximo (referido à totalidade da área da UG) - 0,015;
 
@@ -367,7 +369,7 @@ d.4) Materiais de revestimento que garantam uma correta integração paisagísti
 
 d.5) Na margem da albufeira abrangida pela UG poderão ainda localizar-se zonas de acostagem e amarração de apoio à navegação, devendo o seu número e localização ser devidamente justificados no âmbito de plano de pormenor ou projeto.
 
-e) UG5 - Núcleo Turístico de Maranhão - obedece ao cumprimento das seguintes disposições:
+e) UG5 - Núcleo Turístico [nome] - obedece ao cumprimento das seguintes disposições:
 
 e.1) Índice de construção máximo (referido à totalidade da área da UG) - 0,015;
 

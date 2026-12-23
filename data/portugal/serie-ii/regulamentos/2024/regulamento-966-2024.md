@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Estatuto do Membro Eleito vigora desde a sua aprovação pela Assembleia de Re
 
 A competência para a elaboração do Estatuto do Membro Eleito da Ordem dos Engenheiros, agora, renove-se, Estatuto dos Titulares de Cargos nos Órgãos da Ordem dos Engenheiros, de acordo a alínea z) do n.º 3 do artigo 40.º do EOE pertence ao Conselho Diretivo Nacional, sendo posteriormente aprovado pela Assembleia de Representantes, nos termos da alínea f) do n.º 5 do artigo 39.º do EOE, após verificação da conformidade legal e estatutária pelo Conselho de Supervisão, ao abrigo da alínea d) do n.º 10 do artigo 40.º-A do EOE.
 
-A presente versão encontra-se patente no portal da Ordem dos Engenheiros para efeito de recolha de sugestões no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: consultapublica@oep.pt.
+A presente versão encontra-se patente no portal da Ordem dos Engenheiros para efeito de recolha de sugestões no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: [número].
 
 ###### Artigo 1.º — Objeto
 

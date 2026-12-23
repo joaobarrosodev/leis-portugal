@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2048178:por
 title: Portaria n.º 67/2012
 short_title: null
-summary: Passagem à situação de reforma extraordinária do TCOR SGPQ NIM 15765179, João Manuel Adão de Castro Lousada
+summary: Passagem à situação de reforma extraordinária do TCOR SGPQ NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,8 +85,8 @@ validation:
 
 # Portaria n.º 67/2012
 
-Manda o Chefe do Estado-Maior do Exército que o TCor SGPQ NIM 15765179 João Manuel Adão de Castro Lousada transite para a situação de reforma extraordinária, nos termos da alínea a) do Artigo 160 do EMFAR, devendo ser considerado nesta situação desde 7 de maio de 2009.
+Manda o Chefe do Estado-Maior do Exército que o TCor SGPQ NIM [número] [nome] transite para a situação de reforma extraordinária, nos termos da alínea a) do Artigo 160 do EMFAR, devendo ser considerado nesta situação desde 7 de maio de 2009.
 
-22 de fevereiro de 2012. - Por delegação do Diretor de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva Reforma e Disponibilidade, Jorge Ferreira de Brito, COR INF.
+22 de fevereiro de 2012. - Por delegação do Diretor de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva Reforma e Disponibilidade, [nome], COR INF.
 
 205779468

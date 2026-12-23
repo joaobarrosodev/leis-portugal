@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,9 +194,9 @@ Eu (nome completo) ___, portador(a) do cartão de cidadão/bilhete de identidade
 
 3 - Informação nos termos do artigo 13.º do Regulamento Geral de Proteção de Dados:
 
-a) Identificação e contactos do responsável: Junta de Freguesia de Avenidas Novas, NIF PT 510 856 861, com sede social na Avenida de Berna n.º 1, 1050-036 Lisboa, com o contacto geral +351 219 363 060, e-mail geral@jf-avenidasnovas.pt, que se compromete a respeitar a confidencialidade da sua informação de caráter pessoal e garantir o exercício dos seus direitos;
+a) Identificação e contactos do responsável: Junta de Freguesia de Avenidas Novas, NIF PT 510 856 861, com sede social na Avenida de Berna n.º 1, 1050-036 Lisboa, com o contacto geral +[número], e-mail geral@jf-avenidasnovas.pt, que se compromete a respeitar a confidencialidade da sua informação de caráter pessoal e garantir o exercício dos seus direitos;
 
-b) Finalidades de tratamento: a filmagem e transmissão áudio e vídeo, em direto e online, das sessões plenárias da Assembleia de Freguesia de Avenidas Novas, bem como a posterior disponibilização em plataforma on-line - página de You Tube da Junta de Freguesia de Avenidas Novas ou outra - das referidas sessões.
+b) Finalidades de tratamento: a filmagem e transmissão áudio e vídeo, em direto e online, das sessões plenárias da Assembleia de Freguesia de Avenidas Novas, bem como a posterior disponibilização em plataforma on-line - página de [nome] da Junta de Freguesia de Avenidas Novas ou outra - das referidas sessões.
 
 c) Fundamento jurídico para o tratamento: Consentimento do titular de dados;
 
@@ -208,7 +210,7 @@ g) A comunicação de dados: Não há obrigação legal de nos fornecer os seus 
 
 h) Decisões automatizadas: Não há;
 
-4 - O titular dos dados tem direito de apresentar reclamação junto da Comissão Nacional de Proteção de Dados - CNPD - Rua de São Bento n.º 148 - 3.º, 1200-821 Lisboa, contacto +351 213 928 400, e-mail geral@cnpd.pt.
+4 - O titular dos dados tem direito de apresentar reclamação junto da Comissão Nacional de Proteção de Dados - CNPD - Rua de São Bento n.º 148 - 3.º, 1200-821 Lisboa, contacto +[número], e-mail geral@cnpd.pt.
 
 5 - Para solicitar o exercício de qualquer um dos seus direitos, o titular dos dados poderá fazê-lo através do envio de uma mensagem de correio eletrónico para o Encarregado de Proteção de Dados (EPD): epd@jf-avenidasnovas.pt
 
@@ -232,9 +234,9 @@ Eu (nome completo) ___, portador(a) do cartão de cidadão/bilhete de identidade
 
 2 - Informação nos termos do artigo 13.º do Regulamento Geral de Proteção de Dados:
 
-a) Identificação e contactos do responsável: Junta de Freguesia de Avenidas Novas, NIF PT 510 856 861, com sede social na Avenida de Berna n.º 1, 1050-036 Lisboa, com o contacto geral +351 219 363 060, e-mail geral@jf-avenidasnovas.pt, que se compromete a respeitar a confidencialidade da sua informação de caráter pessoal e garantir o exercício dos seus direitos;
+a) Identificação e contactos do responsável: Junta de Freguesia de Avenidas Novas, NIF PT 510 856 861, com sede social na Avenida de Berna n.º 1, 1050-036 Lisboa, com o contacto geral +[número], e-mail geral@jf-avenidasnovas.pt, que se compromete a respeitar a confidencialidade da sua informação de caráter pessoal e garantir o exercício dos seus direitos;
 
-b) Finalidades de tratamento: a filmagem e transmissão áudio e vídeo, em direto e online, das sessões plenárias da Assembleia de Freguesia de Avenidas Novas, bem como a posterior disponibilização em plataforma on-line - página de You Tube da Junta de Freguesia de Avenidas Novas ou outra - das referidas sessões.
+b) Finalidades de tratamento: a filmagem e transmissão áudio e vídeo, em direto e online, das sessões plenárias da Assembleia de Freguesia de Avenidas Novas, bem como a posterior disponibilização em plataforma on-line - página de [nome] da Junta de Freguesia de Avenidas Novas ou outra - das referidas sessões.
 
 c) Fundamento jurídico para o tratamento: Consentimento do titular de dados;
 
@@ -248,7 +250,7 @@ g) A comunicação de dados: Não há obrigação legal de nos fornecer os seus 
 
 h) Decisões automatizadas: Não há;
 
-3 - O titular dos dados tem direito de apresentar reclamação junto da Comissão Nacional de Proteção de Dados - CNPD - Rua de São Bento n.º 148 - 3.º, 1200-821 Lisboa, contacto +351 213 928 400, e-mail geral@cnpd.pt.
+3 - O titular dos dados tem direito de apresentar reclamação junto da Comissão Nacional de Proteção de Dados - CNPD - Rua de São Bento n.º 148 - 3.º, 1200-821 Lisboa, contacto +[número], e-mail geral@cnpd.pt.
 
 4 - Para solicitar o exercício de qualquer um dos seus direitos, o titular dos dados poderá fazê-lo através do envio de uma mensagem de correio eletrónico para o Encarregado de Proteção de Dados (EPD): epd@jf-avenidasnovas.pt
 

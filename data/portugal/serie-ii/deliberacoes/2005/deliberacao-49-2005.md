@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 49/2005. - Por deliberação de 20 de Dezembro de 2004 do conselho de administração do Hospital Garcia de Orta, S. A.:
 
-José Manuel Cano Coelho, interno do internato complementar de radiologia do quadro público do Hospital Garcia de Orta, S. A. - exonerado a seu pedido, com produção de efeitos a 1 de Janeiro de 2005.
+[nome], interno do internato complementar de radiologia do quadro público do Hospital Garcia de Orta, S. A. - exonerado a seu pedido, com produção de efeitos a 1 de Janeiro de 2005.
 
 3 de Janeiro de 2005. - Pelo Conselho de Administração, o Presidente, Álvaro Carvalho.

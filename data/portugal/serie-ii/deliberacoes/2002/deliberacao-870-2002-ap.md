@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Deliberação n.º 870/2002 - AP. - Por deliberação de 3 de Janeiro de 2002 do
 
 Nome ... Categoria ... Data
 
-Ilda Maria Mendes Tavares Andrade ... Auxiliar de apoio e vigilância ... 9-2-2002
+[nome] ... Auxiliar de apoio e vigilância ... 9-2-2002
 
-Lúcia Margarida Figueiredo Alves Castanheira ... Auxiliar de apoio e vigilância ... 1-2-2002
+[nome] ... Auxiliar de apoio e vigilância ... 1-2-2002
 
-Luisete Batista Martins Abreu Ferreira ... Auxiliar de apoio e vigilância ... 1-2-2002
+[nome] ... Auxiliar de apoio e vigilância ... 1-2-2002
 
-Maria José silva Campos Trindade ... Auxiliar de apoio e vigilância ... 2-2-2002
+[nome] silva [nome] ... Auxiliar de apoio e vigilância ... 2-2-2002
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

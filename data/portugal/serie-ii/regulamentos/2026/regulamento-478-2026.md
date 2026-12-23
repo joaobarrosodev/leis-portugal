@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1977,7 +1979,7 @@ n) Águas residuais que contenham óleos e gorduras de origem vegetal ou animal 
 
 Valores máximos admissíveis a que fica condicionada a autorização de descarga de águas residuais industriais
 
-| Parâmetros | Expressão dos Resultados | Valor Máximo Admissível (VMA) |
+| Parâmetros | Expressão dos Resultados | Valor [nome] (VMA) |
 | --- | --- | --- |
 | pH | Escala de Sorensen | 5,5 |
 | Temperatura | °C | 30 |

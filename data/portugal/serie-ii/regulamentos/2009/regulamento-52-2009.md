@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3192913:por
 title: Regulamento n.º 52/2009
 short_title: null
-summary: Regulamento municipal para a atribuição de bolsas de estudo a alunos a frequentar o lugar presente - Companhia Paulo
-  Ribeiro
+summary: Regulamento municipal para a atribuição de bolsas de estudo a alunos a frequentar o lugar presente - Companhia [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +101,13 @@ validation:
 
 # Regulamento n.º 52/2009
 
-Regulamento Municipal para Atribuição de Bolsas de Estudo a Alunos a Frequentar o Lugar Presente - Companhia Paulo Ribeiro
+Regulamento Municipal para Atribuição de Bolsas de Estudo a Alunos a Frequentar o Lugar Presente - Companhia [nome]
 
 Preâmbulo
 
 Considerando que, segundo o quadro legal de atribuições das autarquias locais, aos Municípios incumbe prosseguir os interesses próprios, comuns e específicos das populações respectivas, designadamente no que respeita à educação, cultura e tempos livres.
 
-Considerando a importância que reveste a formação integral, como factor de valorização cultural, académica e profissional, o município de Viseu empenhado em encorajar e desenvolver os valores culturais, de solidariedade social e o apoio a jovens que demonstram talento e aptidão na área da dança, institui a bolsa de estudo por frequência do Lugar Presente - Companhia Paulo Ribeiro.
+Considerando a importância que reveste a formação integral, como factor de valorização cultural, académica e profissional, o município de Viseu empenhado em encorajar e desenvolver os valores culturais, de solidariedade social e o apoio a jovens que demonstram talento e aptidão na área da dança, institui a bolsa de estudo por frequência do Lugar Presente - Companhia [nome].
 
 Assim, no uso da competência prevista nos artigos 112.º e 241.º da Constituição da Republica Portuguesa, e conferida pela alínea a) do n.º 2 do artigo 53.º e alíneas b) e a) do n.º 4 do artigo 64.º, ambos da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886) de 18 de Setembro, alterada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, é elaborado o presente regulamento Municipal, que estabelece a condições e os procedimentos necessários para a atribuição de bolsas de estudo.
 
@@ -114,7 +115,7 @@ I - Disposições Gerais
 
 ###### Artigo 1.º
 
-1 - A Câmara Municipal de Viseu concede bolsas de estudo para frequência de aulas no Lugar Presente - Companhia Paulo Ribeiro.
+1 - A Câmara Municipal de Viseu concede bolsas de estudo para frequência de aulas no Lugar Presente - Companhia [nome].
 
 2 - Para esse efeito, será aberto concurso em cada ano, publicitado através de anúncios publicados na imprensa local e regional.
 
@@ -122,7 +123,7 @@ I - Disposições Gerais
 
 ###### Artigo 2.º
 
-As bolsas a que se refere este Regulamento, cujo número será definido anualmente por deliberação de Câmara Municipal de Viseu, em consonância com a direcção da Companhia Paulo Ribeiro, têm a natureza de uma comparticipação nos encargos com a formação na área da dança.
+As bolsas a que se refere este Regulamento, cujo número será definido anualmente por deliberação de Câmara Municipal de Viseu, em consonância com a direcção da Companhia [nome], têm a natureza de uma comparticipação nos encargos com a formação na área da dança.
 
 ###### Artigo 3.º
 
@@ -164,7 +165,7 @@ III - Da Atribuição das Bolsas
 
 1 - O facto de o requerente ser admitido a concurso não lhe confere direito automático a uma bolsa de estudo.
 
-2 - As bolsas serão atribuídas aos concorrentes que a Câmara Municipal de Viseu seleccionar de entre os admitidos ao concurso, mediante parecer da Companhia Paulo Ribeiro, após realização de audições com os professores da disciplina a que se candidataram.
+2 - As bolsas serão atribuídas aos concorrentes que a Câmara Municipal de Viseu seleccionar de entre os admitidos ao concurso, mediante parecer da Companhia [nome], após realização de audições com os professores da disciplina a que se candidataram.
 
 3 - A duração das bolsas de estudo é de 10 meses.
 
@@ -194,13 +195,13 @@ VI - Dos Deveres dos Bolseiros
 
 ###### Artigo 10.º
 
-Constituem deveres de todos os bolseiros da Câmara Municipal de Viseu no Lugar Presente - Companhia Paulo Ribeiro:
+Constituem deveres de todos os bolseiros da Câmara Municipal de Viseu no Lugar Presente - Companhia [nome]:
 
 a) Entregar na Câmara Municipal de Viseu, consoante a periodicidade da avaliação, um certificado comprovativo dos resultados obtidos;
 
 b) Esforçar-se por tirar o melhor proveito do benefício que lhe foi concedido;
 
-c) Mencionar na sua biografia, programa e material publicitários dos concertos ou manifestações artísticas em que colaborar, durante a vigência da bolsa, a qualidade de bolseiro da Câmara Municipal de Viseu/Companhia Paulo Ribeiro.
+c) Mencionar na sua biografia, programa e material publicitários dos concertos ou manifestações artísticas em que colaborar, durante a vigência da bolsa, a qualidade de bolseiro da Câmara Municipal de Viseu/Companhia [nome].
 
 ###### Artigo 11.º
 

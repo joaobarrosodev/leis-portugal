@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1914/2003. - Por deliberação de 15 de Outubro de 2003 do conselho de administração da Unidade Local de Saúde de Matosinhos, S. A.:
 
-Rui Manuel Pereira Fonseca, clínico geral - concedida licença sem vencimento de longa duração, a partir de 1 de Dezembro de 2003. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], clínico geral - concedida licença sem vencimento de longa duração, a partir de 1 de Dezembro de 2003. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 2 de Dezembro de 2003. - A Administradora, Cristina Fiuza Branco.

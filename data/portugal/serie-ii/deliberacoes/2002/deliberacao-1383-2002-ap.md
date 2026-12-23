@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1383/2002 - AP. - Por despacho de 6 de Maio de 2002 da administradora-delegada do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil, no uso das competências delegadas:
 
-Dr.ª Carla Rosália Sequeira Costa - autorizada a equiparação a bolseiro durante o período de 3 de Junho de 2002 a 28 de Fevereiro de 2003. (Isento de declaração de conformidade do Tribunal de Contas.)
+Dr.ª [nome] - autorizada a equiparação a bolseiro durante o período de 3 de Junho de 2002 a 28 de Fevereiro de 2003. (Isento de declaração de conformidade do Tribunal de Contas.)
 
-16 de Maio de 2002. - O Administrador Hospitalar, J. M. Aguiar Coelho.
+16 de Maio de 2002. - O Administrador Hospitalar, [nome].

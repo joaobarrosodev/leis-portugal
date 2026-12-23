@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ Ratificadas as renovações dos contratos de trabalho a termo certo, celebradas 
 
 Serviço de Âmbito Sub-Regional:
 
-Elisabete Sousa Reis, com início em 11 de Dezembro de 2001.
+[nome], com início em 11 de Dezembro de 2001.
 
 Centro de Saúde de Águas Santas:
 
-Idília Maria Ribeiro Guimarães, com início em 14 de Dezembro de 2001.
+[nome], com início em 14 de Dezembro de 2001.
 
 26 de Agosto de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

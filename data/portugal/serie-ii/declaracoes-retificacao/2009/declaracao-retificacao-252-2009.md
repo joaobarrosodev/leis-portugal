@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,16 +87,16 @@ validation:
 
 Declaração de rectificação n.º 252/2009
 
-Por ter saído com inexactidão o aviso n.º 1747/2009, publicado no Diário da República, 2.ª série, n.º 13, de 20 de Janeiro de 2009, referente à delegação e subdelegação de competências do director da Unidade de Prestações e Atendimento, José de Oliveira Gomes, rectifica-se que:
+Por ter saído com inexactidão o aviso n.º 1747/2009, publicado no Diário da República, 2.ª série, n.º 13, de 20 de Janeiro de 2009, referente à delegação e subdelegação de competências do director da Unidade de Prestações e Atendimento, [nome], rectifica-se que:
 
 Onde se lê «nos termos do disposto no n.º 2 do artigo 35.º do CPA» deve ler-se «nos termos do disposto no n.º 2 do artigo 36.º do CPA».
 
 Onde se lê «delego e subdelego» deve ler-se «subdelego».
 
-Onde se lê «No director de Núcleo de Prestações do sistema, licenciada Sandra Manuela Fernandes de Araújo, a competência para:» deve ler-se «Na directora de Núcleo de Prestações do Sistema Previdencial, licenciada Sandra Manuela Fernandes de Araújo, a competência para:».
+Onde se lê «No director de Núcleo de Prestações do sistema, licenciada [nome], a competência para:» deve ler-se «Na directora de Núcleo de Prestações do Sistema Previdencial, licenciada [nome], a competência para:».
 
-Onde se lê «No director de Núcleo de Prestações Familiares e da Deficiência, licenciada Maria Angelina Rodrigues Ferreira a competência para:» deve ler-se «Na directora de Núcleo de Prestações Familiares e da Deficiência, licenciada Maria Angelina Rodrigues Ferreira a competência para:».
+Onde se lê «No director de Núcleo de Prestações Familiares e da Deficiência, licenciada [nome] a competência para:» deve ler-se «Na directora de Núcleo de Prestações Familiares e da Deficiência, licenciada [nome] a competência para:».
 
-Onde se lê «No director de Núcleo de Gestão do Atendimento, licenciada Rita Cristina de Castro Ferreira Paiva, a competência para:» deve ler-se «Na directora de Núcleo de Gestão do Atendimento, licenciada Rita Cristina de Castro Ferreira Paiva, a competência para:»
+Onde se lê «No director de Núcleo de Gestão do Atendimento, licenciada [nome], a competência para:» deve ler-se «Na directora de Núcleo de Gestão do Atendimento, licenciada [nome], a competência para:»
 
 20 de Janeiro de 2009. - O Director da Unidade de Prestações e Atendimento, José de Oliveira Gomes.

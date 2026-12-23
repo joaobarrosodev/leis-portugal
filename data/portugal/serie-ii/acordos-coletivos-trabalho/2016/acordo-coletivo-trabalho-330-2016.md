@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Em face do exposto e de acordo com o previsto na LTFP, é estabelecido o present
 
 A Freguesia da Penha de França, pessoa coletiva de direito público n.º 510.833.454, com sede na Travessa do Calado, n.º 2, 1170-070 Lisboa, através do seu órgão executivo, Junta de Freguesia da Penha de França, neste ato representada pela sua Presidente, Sofia Oliveira Dias, adiante designada por Empregador Público; e
 
-O Sindicato dos Trabalhadores da Administração Pública e de Entidades com fins Públicos, neste ato representado por Pedro Manuel Dias Salvado, na qualidade de Mandatário e Dirigente Sindical, e Mário Henriques dos Santos, na qualidade de Mandatário e Membro do Secretariado Nacional, adiante designado por SINTAP.
+O Sindicato dos Trabalhadores da Administração Pública e de Entidades com fins Públicos, neste ato representado por [nome], na qualidade de Mandatário e Dirigente Sindical, e [nome], na qualidade de Mandatário e Membro do Secretariado Nacional, adiante designado por SINTAP.
 
 ### CAPÍTULO I — Âmbito e vigência
 
@@ -532,12 +534,12 @@ Pela associação sindical:
 
 Pelo Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP
 
-Pedro Manuel Dias Salvado, na qualidade de Mandatário e dirigente sindical.
+[nome], na qualidade de Mandatário e dirigente sindical.
 
-Mário Henriques dos Santos, na qualidade de Mandatário e Membro do Secretariado Nacional.
+[nome], na qualidade de Mandatário e Membro do Secretariado Nacional.
 
 Depositado em 18 de maio de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 203/2016, a fl. 32 do Livro n.º 2.
 
-18 de maio de 2016. - A Subdiretora-Geral (no âmbito da competência delegada - [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado no DR 2.ª série, de 30 de outubro), Sílvia Gonçalves.
+18 de maio de 2016. - A Subdiretora-Geral (no âmbito da competência delegada - [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado no DR 2.ª série, de 30 de outubro), [nome].
 
 209602131

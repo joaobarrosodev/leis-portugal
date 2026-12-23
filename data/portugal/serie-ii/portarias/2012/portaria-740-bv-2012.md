@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 740-BV/2012
 
-A ponte lançada sobre a ribeira do Enxoé, entre Moura e Serpa, é referenciada pela primeira vez nas Memórias Paroquiais de Serpa, de 1758, mas as suas características construtivas medievais e modernas apontam para uma construção original bastante mais recuada. Embora atualmente em desuso, esta ponte possui considerável interesse para a compreensão do antigo sistema viário pré e proto-industrial na região.
+A ponte lançada sobre a ribeira do Enxoé, entre [nome], é referenciada pela primeira vez nas Memórias Paroquiais de Serpa, de 1758, mas as suas características construtivas medievais e modernas apontam para uma construção original bastante mais recuada. Embora atualmente em desuso, esta ponte possui considerável interesse para a compreensão do antigo sistema viário pré e proto-industrial na região.
 
 Inteiramente rebocada, é composta por tabuleiro com cerca de 60 m de comprimento e perfil em cavalete pouco pronunciado, com pavimento em lajeado de pedra protegido por guardas de alvenaria. O tabuleiro assenta em seis arcos com arquivoltas de tijolo, ficando os pilares protegidos por três pequenos talha-mares triangulares. Conserva, como único registo decorativo, as molduras dos arcos em tijolo aparente.
 

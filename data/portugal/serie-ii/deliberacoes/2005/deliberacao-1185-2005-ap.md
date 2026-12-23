@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1185/2005 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 23 de Fevereiro de 2005:
 
-Maria das Neves Cerveira Tavares Martins, assistente graduada de pediatria médica do quadro do Hospital de D. Estefânia - autorizada a redução de uma hora no seu horário de quarenta e uma horas semanais, ao abrigo do n.º 10 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com efeitos a 17 de Novembro de 2004.
+[nome], assistente graduada de pediatria médica do quadro do Hospital de D. Estefânia - autorizada a redução de uma hora no seu horário de quarenta e uma horas semanais, ao abrigo do n.º 10 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com efeitos a 17 de Novembro de 2004.
 
 21 de Março de 2005. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ Rectificação do aviso publicado no Diário da República 2.ª Série, n.º 248
 
 Tendo sido publicado o aviso supra-referido e verificando-se inexactidão no seu conteúdo, torna-se necessário a sua rectificação. Assim, passa a ter a seguinte redacção:
 
-Onde se lê "faz-se público que por despacho do Sr. Presidente do Conselho de Administração de 11 de Dezembro de 2008, foi deferido o posicionamento de José Carlos Sotto Mayor Gancho na categoria de Especialista de Informática do grau 3, nível - escalão 1" deve ler-se "faz-se público que por despacho do Sr. Presidente do Conselho de Administração de 11 de Dezembro de 2008, foi deferido o posicionamento de José Carlos Sotto Mayor Gancho na categoria de Especialista de Informática do grau 2, nível 2 - escalão 3".
+Onde se lê "faz-se público que por despacho do Sr. Presidente do Conselho de Administração de 11 de Dezembro de 2008, foi deferido o posicionamento de [nome] na categoria de Especialista de Informática do grau 3, nível - escalão 1" deve ler-se "faz-se público que por despacho do Sr. Presidente do Conselho de Administração de 11 de Dezembro de 2008, foi deferido o posicionamento de [nome] na categoria de Especialista de Informática do grau 2, nível 2 - escalão 3".
 
 29 de Dezembro de 2008. - O Presidente do Conselho de Administração, Nuno Vitorino.
 

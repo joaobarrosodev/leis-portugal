@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2499062:por
 title: Deliberação n.º 1677/2008
 short_title: null
-summary: Autorizada a acumulação de funções privadas à assistente graduada de ginecologia/obstetrícia Maria José Coelho Barroso
-  Alves Janeiro
+summary: Autorizada a acumulação de funções privadas à assistente graduada de ginecologia/obstetrícia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar do Baixo Alentejo, E.P.E., de 30 de Maio de 2008.
 
-Maria José Coelho Barroso Alves Janeiro, Assistente Graduada de Ginecologia/Obstetrícia do quadro de pessoal do Hospital José Joaquim Fernandes, Beja, foi autorizada a acumulação de funções privadas em profissão liberal.
+[nome], Assistente Graduada de Ginecologia/Obstetrícia do quadro de pessoal do Hospital José [nome], Beja, foi autorizada a acumulação de funções privadas em profissão liberal.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

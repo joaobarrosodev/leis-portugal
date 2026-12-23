@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2050/2000 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 3 de Novembro de 2000, proferida por competência própria e tendo sido declarada a urgente conveniência de serviço:
 
-Alice das Graças Rodrigues Vaz Amaro, Maria Fernanda da Conceição Braga Ferreira e Maria Fernanda da Purificação Monteiro Andrade Amaral, técnicas principais de diagnóstico e terapêutica, área de análises clínicas e de saúde pública, escalão 5, índice 190 do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeadas técnicas especialistas de análises clínicas e de saúde pública, escalão 3, índice 195 do NSR, da carreira técnica de diagnóstico e terapêutica do quadro de pessoal desta Maternidade, precedendo concurso, com pordução de efeitos reportada a 4 de Novembro de 2000.
+[nome], [nome], técnicas principais de diagnóstico e terapêutica, área de análises clínicas e de saúde pública, escalão 5, índice 190 do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeadas técnicas especialistas de análises clínicas e de saúde pública, escalão 3, índice 195 do NSR, da carreira técnica de diagnóstico e terapêutica do quadro de pessoal desta Maternidade, precedendo concurso, com pordução de efeitos reportada a 4 de Novembro de 2000.
 
 6 de Novembro de 2000. - O Administrador-Delegado, Leonel Rodrigues.

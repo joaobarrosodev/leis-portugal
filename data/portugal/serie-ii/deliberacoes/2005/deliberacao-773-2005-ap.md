@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 773/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 7 de Janeiro de 2005, por delegação:
 
-Maria Manuela Loureiro Santos - contratada, em regime de contrato de trabalho a termo certo, pelo período de três meses, com a categoria de auxiliar de apoio e vigilância, para o Centro de Saúde de Viseu n.º 3, com efeitos a partir de 14 de Fevereiro de 2005.
+[nome] - contratada, em regime de contrato de trabalho a termo certo, pelo período de três meses, com a categoria de auxiliar de apoio e vigilância, para o Centro de Saúde de Viseu n.º 3, com efeitos a partir de 14 de Fevereiro de 2005.
 
 16 de Fevereiro de 2005. - O Coordenador, José Manuel Henriques Mota de Faria.

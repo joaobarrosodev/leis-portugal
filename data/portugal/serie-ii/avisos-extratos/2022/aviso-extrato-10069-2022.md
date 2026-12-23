@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:183691083:por
 title: Aviso (extrato) n.º 10069/2022
 short_title: null
-summary: Conclusão, com sucesso, do período experimental de vínculo na categoria e carreira de técnico superior de Viviana
-  Lestre da Silva, após procedimento de recrutamento centralizado
+summary: Conclusão, com sucesso, do período experimental de vínculo na categoria e carreira de técnico superior de [nome],
+  após procedimento de recrutamento centralizado
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 No cumprimento do disposto do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que a trabalhadora abaixo identificada concluiu, com sucesso, o período experimental de vínculo na categoria e carreira de técnico superior, após procedimento de recrutamento centralizado de trabalhadores, aberto em 2019, para constituição de reservas de recrutamento para a carreira geral de técnico superior:
 
-Viviana Lestre da Silva.
+[nome].
 
 28 de abril de 2022. - A Vice-Presidente do Conselho Diretivo, Catarina Marcelino.
 

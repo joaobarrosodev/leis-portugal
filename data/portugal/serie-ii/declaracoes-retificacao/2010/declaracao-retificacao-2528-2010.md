@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 2528/2010
 
 Declara-se que no aviso n.º 22396/2010, de 28 de Outubro, publicado no Diário da República, 2.ª série, n.º 214, de 4 de Novembro de 2010, foi incorrectamente indicado o nome da candidata identificada com o n.º 2.
 
-Assim, onde se lê «Luzia Raquel Duarte Pacheco» deve ler-se «Luzia Raquel Duarte Porto».
+Assim, onde se lê «[nome]» deve ler-se «[nome]».
 
 26 de Novembro de 2010. - A Directora, Maria Hélia Albuquerque da Silva Rodrigues.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ validation:
 
 Deliberação n.º 314/2002. - Por deliberação de 1 de Março de 2002 do conselho de administração do Instituto Marítimo-Portuário:
 
-Amândio Jorge Gonçalves Vieira - nomeado, precedendo concurso, técnico profissional especialista da carreira de técnico profissional, do quadro especial transitório, constante do anexo I, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, precedendo concurso, técnico profissional especialista da carreira de técnico profissional, do quadro especial transitório, constante do anexo I, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-Maria Eugénia Martins Cabração - nomeada, precedendo concurso, técnica profissional especialista principal, da carreira de técnico profissional, do quadro especial transitório, constante do anexo I, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso, técnica profissional especialista principal, da carreira de técnico profissional, do quadro especial transitório, constante do anexo I, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-Elsa Maria Sénica Areias - nomeada, precedendo concurso, técnica profissional especialista principal, da carreira de técnico profissional, do quadro especial transitório, constante do anexo I, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso, técnica profissional especialista principal, da carreira de técnico profissional, do quadro especial transitório, constante do anexo I, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 2 de Março de 2002. - O Presidente do Conselho de Administração, Eduardo da Silva Martins.

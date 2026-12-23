@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2643241:por
 title: Deliberação n.º 1051/2013
 short_title: null
-summary: Atribuição de pelouro ao vogal do conselho de administração Luís Manuel Flores de Carvalho
+summary: Atribuição de pelouro ao vogal do conselho de administração [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1051/2013
 
-Ao abrigo do disposto no n.º 2 do artigo 8.º dos Estatutos da Parque Escolar, E. P. E., aprovados pelo Decreto -[Lei n.º 41/2007](https://diariodarepublica.pt/dr/detalhe/lei/41-2007-640915), de 21 de fevereiro, alterado e republicado pelo Decreto -[Lei n.º 83/2009](https://diariodarepublica.pt/dr/detalhe/lei/83-2009-488791), de 2 de abril, e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo e do artigo 109.º do Código dos Contratos Públicos, o Conselho de Administração da Parque Escolar, E. P. E., deliberou, em 7 de março de 2013, atribuir, com efeitos imediatos, o pelouro relativo à Direção-Geral de Operação ao Vogal Dr. Luís Manuel Flores de Carvalho.
+Ao abrigo do disposto no n.º 2 do artigo 8.º dos Estatutos da Parque Escolar, E. P. E., aprovados pelo Decreto -[Lei n.º 41/2007](https://diariodarepublica.pt/dr/detalhe/lei/41-2007-640915), de 21 de fevereiro, alterado e republicado pelo Decreto -[Lei n.º 83/2009](https://diariodarepublica.pt/dr/detalhe/lei/83-2009-488791), de 2 de abril, e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo e do artigo 109.º do Código dos Contratos Públicos, o Conselho de Administração da Parque Escolar, E. P. E., deliberou, em 7 de março de 2013, atribuir, com efeitos imediatos, o pelouro relativo à Direção-Geral de Operação ao Vogal Dr. [nome].
 
 24 de abril de 2013. - A Secretária-Geral, Leonor Maria Barros de Castro Relvas de Assunção, no uso de competência delegada.
 

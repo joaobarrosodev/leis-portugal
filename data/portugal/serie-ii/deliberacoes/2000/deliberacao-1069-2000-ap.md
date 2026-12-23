@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ Deliberação n.º 1069/2000 - AP. - Por deliberação do conselho de administra
 
 Nomeados, precedendo concurso e por urgente conveniência de serviço, a partir de 30 de Maio de 2000, os seguintes funcionários dos serviços gerais:
 
-Ana Maria Ribeiro Alves Carvalho - auxiliar de acção médica.
+[nome] - auxiliar de acção médica.
 
-Maria Armanda Pinto da Costa - auxiliar de apoio e vigilância.
+[nome] - auxiliar de apoio e vigilância.
 
-Maria Cândida Fonseca Medeiros - costureira.
+[nome] - costureira.
 
-Maria do Rosário Pinto Pereira - operadora de lavandaria.
+[nome] - operadora de lavandaria.
 
-Maria Manuela Azevedo Morais - auxiliar de apoio e vigilância.
+[nome] - auxiliar de apoio e vigilância.
 
-Rosa Maria Mendes - auxiliar de apoio e vigilância.
+[nome] - auxiliar de apoio e vigilância.
 
-Susana Maria Marinho Varejão - auxiliar de acção médica.
+[nome] - auxiliar de acção médica.
 
 (Não carecem de visto nem anotação do Tribunal de Contas.)
 

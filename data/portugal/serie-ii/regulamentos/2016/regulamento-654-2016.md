@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,7 +168,7 @@ b) Fotocópia simples do documento de identificação e cartão de contribuinte;
 
 c) Certificado do 10.º, 11.º e 12.º ano com as disciplinas discriminadas e respetiva média;
 
-d) Documento comprovativo da realização e obtenção das classificações mínimas exigidas nos exames nacionais estipulados como provas de ingresso para o curso a que concorre (Ficha ENES) ou documento que o substitua de acordo com o artigo 10.º e o artigo 12.º da Portaria n.º 181- D/2015, de 19 de junho;
+d) Documento comprovativo da realização e obtenção das classificações mínimas exigidas nos exames nacionais estipulados como provas de ingresso para o curso a que concorre ([nome]) ou documento que o substitua de acordo com o artigo 10.º e o artigo 12.º da Portaria n.º 181- D/2015, de 19 de junho;
 
 e) Documento comprovativo da média de ingresso no ensino superior, ou equivalente (historial de candidatura);
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2773865:por
 title: Portaria n.º 693/2013
 short_title: null
-summary: Passagem à situação de reforma extraordinária do major Floriano dos Santos
+summary: Passagem à situação de reforma extraordinária do major [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,8 +85,8 @@ validation:
 
 # Portaria n.º 693/2013
 
-Manda o Chefe do Estado-Maior do Exército que o Maj NIM 14618174, Floriano dos Santos transite para a para a situação de reforma extraordinária, nos termos da alínea a) do artigo 160.º do EMFAR, conjugado com o Decreto-Lei n.º 166/05, de 23 de setembro, devendo ser considerado nesta situação desde 14 de julho de 2011.
+Manda o Chefe do Estado-Maior do Exército que o [nome] [número], [nome] transite para a para a situação de reforma extraordinária, nos termos da alínea a) do artigo 160.º do EMFAR, conjugado com o Decreto-Lei n.º 166/05, de 23 de setembro, devendo ser considerado nesta situação desde 14 de julho de 2011.
 
-3 de outubro de 2013. - Por subdelegação do Diretor de Administração dos Recursos Humanos, após subdelegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva, Reforma e Disponibilidade, Jorge Ferreira de Brito, COR INF.
+3 de outubro de 2013. - Por subdelegação do Diretor de Administração dos Recursos Humanos, após subdelegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva, Reforma e Disponibilidade, [nome], COR INF.
 
 207304461

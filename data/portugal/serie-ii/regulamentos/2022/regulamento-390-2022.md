@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ José Alberto Quintino, Presidente da Câmara Municipal de Sobral de Monte Agra�
 
 Mais se torna público que, após a publicação do Regulamento supra referido no Diário da República, o mesmo ficará disponível na página da Câmara Municipal de Sobral de Monte Agraço, na Internet.
 
-E eu, Ana Maria Pereira Caiado Lousa, Chefe de Divisão Administrativa e Financeira da Câmara Municipal, o subscrevi.
+E eu, [nome], Chefe de Divisão Administrativa e Financeira da Câmara Municipal, o subscrevi.
 
 30 de março de 2022. - O Presidente da Câmara Municipal, José Alberto Quintino, eng.º
 

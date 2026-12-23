@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -641,7 +643,7 @@ f) Autoridade Marítima - Capitania do Porto do Douro ou representante;
 
 g) Representante da Polícia Municipal;
 
-h) Autoridade de Saúde do Marco de Canaveses ou representante;
+h) Autoridade de Saúde do [nome] ou representante;
 
 i) Dirigente máximo da unidade de saúde local ou o diretor do centro de saúde e o diretor do hospital da área de influência do município, designados pelo diretor-geral da Saúde, ou representante;
 
